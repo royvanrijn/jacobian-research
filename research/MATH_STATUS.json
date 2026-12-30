@@ -203870,6 +203870,117 @@
           "external_review": false,
           "review_status": "internal_only",
           "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/KEMPE_ADJACENT.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-ADJACENT-TRANSFER",
+          "title": "Moving the uncoloured vertex across a singleton spoke",
+          "scope": "On a simple sphere triangulation, transfer a trapped deletion colouring across a singleton spoke. One round holding a bit cannot free the new hole. After switches avoiding the transferred colour, one switch can always destroy its uniqueness on the new rim.",
+          "proof_type": "written",
+          "verification_note": "Written restriction and disk separation proof. Creating a second contact does not prove a filling.",
+          "sources": [
+            {
+              "path": "combinatorics/KEMPE_ADJACENT.md",
+              "sha256": "b27a11ef495b6df8857ff04a267190868edbbede004ddfbc6b87c641935c57fa",
+              "locator": "Proposition (Leaving the singleton condition)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_kempe_adjacent.py",
+          "artifact_hash": "sha256:5cdce7b738ee0a6cf5bab48c9ecc6cc04b59e738c09efca5e9f9714f022c88d7",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/KEMPE_ADJACENT.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_kempe_adjacent.py",
+            "combinatorics/replay/check_kempe_cuts.py",
+            "combinatorics/replay/check_kempe_span.py",
+            "combinatorics/replay/check_kempe_ring_controls.py"
+          ],
+          "id": "COMB-ADJACENT-EXAMPLES",
+          "title": "Switch distances after moving the uncoloured vertex on eight examples",
+          "scope": "For each of the five spokes in the eight specified trapped classes, minimize over all eligible transfers. On the new deletion the minimum number of individual switches freeing the new centre is two in 37 cases and three for spoke 3 at orders 81, 87 and 99.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal CPython 3.12.3 breadth-first search over the stored and constructed classes, with direct checks of the completed colourings.",
+          "sources": [
+            {
+              "path": "combinatorics/KEMPE_ADJACENT.md",
+              "sha256": "b27a11ef495b6df8857ff04a267190868edbbede004ddfbc6b87c641935c57fa",
+              "locator": "Proposition (Distances on the eight examples)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_kempe_adjacent.py",
+          "artifact_hash": "sha256:5cdce7b738ee0a6cf5bab48c9ecc6cc04b59e738c09efca5e9f9714f022c88d7",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/KEMPE_ADJACENT.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_kempe_adjacent.py",
+            "combinatorics/replay/check_kempe_cuts.py",
+            "combinatorics/replay/check_kempe_span.py",
+            "combinatorics/replay/check_kempe_ring_controls.py"
+          ],
+          "id": "COMB-ADJACENT-HEXAGON",
+          "title": "A lower bound of 72 for an unfillable hexagon class",
+          "scope": "In a simple sphere triangulation of minimum degree five with all triangles facial, delete adjacent degree-five vertices. A Kempe class of the exterior with no simultaneous filling has size 18k modulo permutation, each single-vertex lift has size 10k and 6k states allow transfers. The integer k is even and at least four.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Exact six-position orbit equations and a written exclusion of k=2 by the parities of both lifts and the triangle-free graph of interior switches. No existence or upper bound is asserted.",
+          "sources": [
+            {
+              "path": "combinatorics/KEMPE_ADJACENT.md",
+              "sha256": "b27a11ef495b6df8857ff04a267190868edbbede004ddfbc6b87c641935c57fa",
+              "locator": "Theorem (Size of a bad hexagon class)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_kempe_adjacent.py",
+          "artifact_hash": "sha256:5cdce7b738ee0a6cf5bab48c9ecc6cc04b59e738c09efca5e9f9714f022c88d7",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/KEMPE_ADJACENT.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_kempe_adjacent.py",
+            "combinatorics/replay/check_kempe_cuts.py",
+            "combinatorics/replay/check_kempe_span.py",
+            "combinatorics/replay/check_kempe_ring_controls.py"
+          ],
+          "id": "COMB-ADJACENT-HEPTAGON",
+          "title": "Shared transfer counts for adjacent vertices of degrees five and six",
+          "scope": "For the analogous exterior with degrees five and six, an unfillable class has transfer counts b,d,u,z of multiplicities 4,6,2,2 with u+z=b. The lift adding the degree-six vertex has size 10(b+d), and b+d is even.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "The rational equations project to dimension six before nonnegativity. The checker verifies the counts on a basis. Evenness uses the trapped pentagon theorem.",
+          "sources": [
+            {
+              "path": "combinatorics/KEMPE_ADJACENT.md",
+              "sha256": "b27a11ef495b6df8857ff04a267190868edbbede004ddfbc6b87c641935c57fa",
+              "locator": "Proposition (Shared heptagon counts)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
           "canonical_source": "combinatorics/PARITY_JOINS.md",
           "state": "proved",
           "evidence": [],
@@ -204273,6 +204384,12 @@
           "source": "combinatorics/KEMPE_SPAN.md"
         },
         {
+          "node": "GAP-COMB-KEMPE-ADJACENT",
+          "kind": "mathematical",
+          "question": "Can one find a transfer and a filling in the same exterior class at some edge of type 5,5 or 5,6 after the elementary reductions, without a catalogue?",
+          "source": "combinatorics/KEMPE_ADJACENT.md"
+        },
+        {
           "node": "GAP-COMB-PARITY-FIVE",
           "kind": "mathematical",
           "question": "After the small separator reductions, does every four-colouring of a degree-five deletion using four rim colours have a successful first bit at the centre, either directly or after one alternating exchange through an equal-bit spoke?",
@@ -204335,6 +204452,7 @@
       ],
       "gap_ids": [
         "GAP-COMB-KEMPE-TRIPLE",
+        "GAP-COMB-KEMPE-ADJACENT",
         "GAP-COMB-PARITY-FIVE",
         "GAP-COMB-PARITY-SHARED",
         "GAP-COMB-PARITY-THREE",
@@ -204374,7 +204492,8 @@
         "One ternary column gives T_L(N) ≥ c√N (9/5)^(N/4) for large N. Additive inner codes over nine symbols cannot beat (25/81)^n through length 115 or at any length with ternary codimension at most 106. The strict linear rate question remains open here.",
         "Contraction leaves at most two odd cycles joined by a marked matching edge. One exchange works on the eight trapped classes and their indicated continuations. It fails in general, even without separating triangles. Disjoint exchanges can cost arbitrarily many cycles when two successive exchanges suffice. At degree five, a local degree condition and a construction with boundary length at most seven give repairs. All three exterior pairings can be prescribed independently even with internal six-connectivity. A local contact condition gives a direct repair. A common second bit can fail at order 42. Allowing all three initial projections still fails at order 45. The one-of-four question remains open.",
         "The repair polynomial counts disjoint alternating cycles. Its least exponent is unbounded even at minimum degree five without separating triangles. The examples still have separating quadrilaterals. They do not bound the number of successive exchanges using intermediate matchings.",
-        "A strict projective witness requires rank at least seven and nullity at least nine. At length sixteen only rank seven remains. The two-basis minima at ranks seven and eight are 85291 and 390625. Sparse rows or columns, point gluing and the specified complete Tetra couplings give no strict gain at any length."
+        "A strict projective witness requires rank at least seven and nullity at least nine. At length sixteen only rank seven remains. The two-basis minima at ranks seven and eight are 85291 and 390625. Sparse rows or columns, point gluing and the specified complete Tetra couplings give no strict gain at any length.",
+        "Moving the uncoloured vertex escapes each of eight stored trapped classes. At two adjacent degree-five vertices an unfillable exterior class would have at least 72 members. For degrees five and six the transfer counts satisfy a six-dimensional system after projection. The choice of an exterior class with a filling remains open."
       ]
     },
     {
@@ -530638,6 +530757,75 @@
         "evidence_type": "written_proof"
       },
       {
+        "id": "SRC-COMB-ADJACENT-TRANSFER",
+        "title": "Restrictions of a single contraction colouring",
+        "scope": "A singleton neighbour at a deletion gives a reversible change of omitted vertex. Each state shares the same exterior colouring on deleting both vertices. Restricting switches preserves the exterior class.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/KEMPE_ADJACENT.md",
+            "sha256": "b27a11ef495b6df8857ff04a267190868edbbede004ddfbc6b87c641935c57fa",
+            "locator": "A switch that changes the deletion problem"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "SRC-COMB-ADJACENT-EQUATIONS",
+        "title": "Interval bijections within one exterior class",
+        "scope": "For a disk with specified proper boundary word and held direction, each actual pairing gives reversible translations on the paired intervals. The class counts split over supports and the interior components in the held partition are preserved.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/KEMPE_ADJACENT.md",
+            "sha256": "b27a11ef495b6df8857ff04a267190868edbbede004ddfbc6b87c641935c57fa",
+            "locator": "Equations within one exterior class"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "SRC-COMB-ADJACENT-TEST",
+        "title": "Six and seven boundary positions and eight transfer searches",
+        "scope": "Exact rational elimination on the two boundary lengths and enumeration of the lifted apices and orbit supports. Breadth-first searches after transferring from all eligible members of the eight stored classes.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_kempe_adjacent.py",
+            "sha256": "5cdce7b738ee0a6cf5bab48c9ecc6cc04b59e738c09efca5e9f9714f022c88d7",
+            "locator": "hexagon, heptagon and examples"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_ring_controls.py",
+            "sha256": "d6aed286434a13c0f174fd2eb2f0b078a649aba126242ccc172ba9d4d65e7575",
+            "locator": "normalized, ring_words and matchings"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_cuts.py",
+            "sha256": "ad7dd5cf45cc2d34e2159ea5f4c453290ddd0bb9ec401c5e7fa0a691ef83c8b6",
+            "locator": "DATA, kempe and bit-mask operations"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_span.py",
+            "sha256": "21dcf3d614f7200fd2ebc13fada8d4277db5a8b581be6acb47f7cf9d67f12f66",
+            "locator": "fixture and modified_disk"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
         "id": "SRC-COMB-KEMPE-CUTS",
         "title": "Six planar triangulations and the two local contact tables",
         "scope": "Generate each trapped Kempe class from one seed, enumerate all sums by minimum length, solve both first-bit lifts and all second bits, verify every edge and count distinct planes. Check both local replacements and the initial disk and class.",
@@ -530845,10 +531033,36 @@
             "path": "combinatorics/KEMPE_PARITY.md",
             "sha256": "c4528a80ae00ed6864a71f74b6da2701ff3166740f352d231d1930846148b39d",
             "locator": "What would finish a direct proof"
+          },
+          {
+            "path": "combinatorics/KEMPE_ADJACENT.md",
+            "sha256": "b27a11ef495b6df8857ff04a267190868edbbede004ddfbc6b87c641935c57fa",
+            "locator": "What would finish the induction"
           }
         ],
-        "next_action": "Choose or change the class directly, or settle GAP-COMB-PARITY-FIVE and apply degree-five induction after the elementary reductions.",
+        "next_action": "Compare the two lifts of one exterior class in GAP-COMB-KEMPE-ADJACENT, or settle GAP-COMB-PARITY-FIVE for the separate marked-cycle route.",
         "assessment": "COMB-KEMPE-CHOICE uses unavoidability. COMB-KEMPE-SPAN refutes fixing an arbitrary trapped class even with unlimited sums. COMB-PARITY-EXCHANGE refutes universal one-cycle repair. A direct argument with a choice of class remains open."
+      },
+      {
+        "id": "GAP-COMB-KEMPE-ADJACENT",
+        "title": "A transfer and a filling in one exterior class",
+        "topic": "combinatorics",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "scope": "Without a catalogue or the Four Colour Theorem, on every simple sphere triangulation after the small separator reductions with four-colourable contractions, find some edge of type 5,5 or 5,6 and a Kempe class of the double deletion containing both a transfer and a filling.",
+        "sources": [
+          {
+            "path": "combinatorics/KEMPE_ADJACENT.md",
+            "sha256": "b27a11ef495b6df8857ff04a267190868edbbede004ddfbc6b87c641935c57fa",
+            "locator": "What would finish the induction"
+          }
+        ],
+        "next_action": "Refine the support equations by numbers of interior components in the held direction. Test k=4 for adjacent pentagons and b+d=2 for the heptagon before seeking an argument at arbitrary scale.",
+        "assessment": "The eight transfer searches are finite. The hexagon obstruction starts at 72 members and the heptagon has six dimensions of count data before inequalities. Neither observation forces a filling."
       },
       {
         "id": "GAP-COMB-PARITY-FIVE",
@@ -850509,6 +850723,90 @@
         }
       },
       {
+        "id": "RULE-COMB-ADJACENT-TRANSFER",
+        "premises": [
+          "SRC-COMB-ADJACENT-TRANSFER"
+        ],
+        "conclusion": "COMB-ADJACENT-TRANSFER",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/KEMPE_ADJACENT.md",
+          "sha256": "b27a11ef495b6df8857ff04a267190868edbbede004ddfbc6b87c641935c57fa",
+          "locator": "Proposition (Leaving the singleton condition)."
+        }
+      },
+      {
+        "id": "RULE-COMB-ADJACENT-EXAMPLES",
+        "premises": [
+          "SRC-COMB-ADJACENT-TRANSFER",
+          "COMB-KEMPE-SIX",
+          "COMB-KEMPE-SPAN",
+          "SRC-COMB-ADJACENT-TEST"
+        ],
+        "conclusion": "COMB-ADJACENT-EXAMPLES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/KEMPE_ADJACENT.md",
+          "sha256": "b27a11ef495b6df8857ff04a267190868edbbede004ddfbc6b87c641935c57fa",
+          "locator": "Proposition (Distances on the eight examples)."
+        }
+      },
+      {
+        "id": "RULE-COMB-ADJACENT-HEXAGON",
+        "premises": [
+          "SRC-COMB-ADJACENT-TRANSFER",
+          "SRC-COMB-ADJACENT-EQUATIONS",
+          "COMB-KEMPE-INTERVALS",
+          "SRC-COMB-ADJACENT-TEST",
+          "COMB-SWITCH-TWENTY",
+          "COMB-SWITCH-EQUALITY"
+        ],
+        "conclusion": "COMB-ADJACENT-HEXAGON",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/KEMPE_ADJACENT.md",
+          "sha256": "b27a11ef495b6df8857ff04a267190868edbbede004ddfbc6b87c641935c57fa",
+          "locator": "Theorem (Size of a bad hexagon class)."
+        }
+      },
+      {
+        "id": "RULE-COMB-ADJACENT-HEPTAGON",
+        "premises": [
+          "SRC-COMB-ADJACENT-TRANSFER",
+          "SRC-COMB-ADJACENT-EQUATIONS",
+          "COMB-KEMPE-INTERVALS",
+          "SRC-COMB-ADJACENT-TEST",
+          "COMB-SWITCH-TWENTY"
+        ],
+        "conclusion": "COMB-ADJACENT-HEPTAGON",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/KEMPE_ADJACENT.md",
+          "sha256": "b27a11ef495b6df8857ff04a267190868edbbede004ddfbc6b87c641935c57fa",
+          "locator": "Proposition (Shared heptagon counts)."
+        }
+      },
+      {
+        "id": "RULE-GAP-COMB-KEMPE-ADJACENT",
+        "premises": [
+          "SRC-COMB-KEMPE-SEPARATORS",
+          "SRC-COMB-ADJACENT-TRANSFER",
+          "GAP-COMB-KEMPE-ADJACENT"
+        ],
+        "conclusion": "GAP-COMB-KEMPE-TRIPLE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/KEMPE_ADJACENT.md",
+          "sha256": "b27a11ef495b6df8857ff04a267190868edbbede004ddfbc6b87c641935c57fa",
+          "locator": "What would finish the induction"
+        }
+      },
+      {
         "id": "RULE-COMB-PARITY-JOINS",
         "premises": [
           "SRC-COMB-PARITY-DUAL"
@@ -1027967,6 +1028265,14 @@
               "nodes": [
                 "COMB-SWITCH-EQUALITY"
               ]
+            },
+            {
+              "path": "combinatorics/KEMPE_ADJACENT.md",
+              "locator": "Which information to keep",
+              "role": "context",
+              "nodes": [
+                "COMB-ADJACENT-EXAMPLES"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1028058,6 +1028364,14 @@
               "role": "context",
               "nodes": [
                 "COMB-SWITCH-BALANCE"
+              ]
+            },
+            {
+              "path": "combinatorics/KEMPE_ADJACENT.md",
+              "locator": "Equations within one exterior class",
+              "role": "context",
+              "nodes": [
+                "SRC-COMB-ADJACENT-EQUATIONS"
               ]
             }
           ],
@@ -1028471,6 +1028785,14 @@
               "nodes": [
                 "SRC-COMB-PARITY-TEST",
                 "COMB-PARITY-DEFICIT"
+              ]
+            },
+            {
+              "path": "combinatorics/KEMPE_ADJACENT.md",
+              "locator": "A switch that changes the deletion problem",
+              "role": "context",
+              "nodes": [
+                "COMB-ADJACENT-TRANSFER"
               ]
             }
           ],
@@ -1439934,6 +1440256,95 @@
               "title": "Theorem (Joining prescribed Kempe classes).",
               "nodes": [
                 "COMB-SWITCH-CYLINDER"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_kempe_adjacent.py",
+          "sha256": "5cdce7b738ee0a6cf5bab48c9ecc6cc04b59e738c09efca5e9f9714f022c88d7",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-COMB-ADJACENT-TEST",
+            "SRC-COMB-KEMPE-CUTS",
+            "SRC-COMB-KEMPE-SPAN",
+            "SRC-COMB-KEMPE-RINGS"
+          ],
+          "gaps": [],
+          "explanation": "Exact rational elimination on the two boundary lengths and enumeration of the lifted apices and orbit supports. Breadth-first searches after transferring from all eligible members of the eight stored classes.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/KEMPE_ADJACENT.md",
+          "sha256": "b27a11ef495b6df8857ff04a267190868edbbede004ddfbc6b87c641935c57fa",
+          "role": "evidence",
+          "claims": [
+            "COMB-ADJACENT-TRANSFER",
+            "COMB-ADJACENT-EXAMPLES",
+            "COMB-ADJACENT-HEXAGON",
+            "COMB-ADJACENT-HEPTAGON"
+          ],
+          "dependencies": [
+            "SRC-COMB-ADJACENT-TEST",
+            "SRC-COMB-ADJACENT-TRANSFER",
+            "SRC-COMB-ADJACENT-EQUATIONS",
+            "SRC-COMB-KEMPE-SEPARATORS",
+            "COMB-PLANAR-INCIDENCES",
+            "COMB-SWITCH-TWENTY",
+            "COMB-SWITCH-EQUALITY",
+            "COMB-KEMPE-SIX",
+            "COMB-KEMPE-SPAN",
+            "COMB-KEMPE-INTERVALS",
+            "COMB-DYADIC-SWITCHES",
+            "COMB-CUTS-CHROMATIC",
+            "COMB-FIVE-NOCOMMON",
+            "COMB-FIVE-THREE"
+          ],
+          "gaps": [
+            "GAP-COMB-KEMPE-ADJACENT",
+            "GAP-COMB-KEMPE-TRIPLE"
+          ],
+          "explanation": "Two deletions of adjacent vertices, the transfer of a singleton colour and simultaneous restrictions on a bad exterior class.",
+          "statements": [
+            {
+              "locator": "Proposition (Leaving the singleton condition).",
+              "kind": "proposition",
+              "line": 58,
+              "title": "Proposition (Leaving the singleton condition).",
+              "nodes": [
+                "COMB-ADJACENT-TRANSFER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Distances on the eight examples).",
+              "kind": "proposition",
+              "line": 101,
+              "title": "Proposition (Distances on the eight examples).",
+              "nodes": [
+                "COMB-ADJACENT-EXAMPLES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Size of a bad hexagon class).",
+              "kind": "theorem",
+              "line": 200,
+              "title": "Theorem (Size of a bad hexagon class).",
+              "nodes": [
+                "COMB-ADJACENT-HEXAGON"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Shared heptagon counts).",
+              "kind": "proposition",
+              "line": 312,
+              "title": "Proposition (Shared heptagon counts).",
+              "nodes": [
+                "COMB-ADJACENT-HEPTAGON"
               ],
               "mapping_kind": "exact-statement"
             }

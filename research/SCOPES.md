@@ -132812,7 +132812,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
-**Computed obligation progress:** 3 falsified; 11 open.
+**Computed obligation progress:** 3 falsified; 12 open.
 
 Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.
 
@@ -132863,6 +132863,8 @@ Contraction leaves at most two odd cycles joined by a marked matching edge. One 
 The repair polynomial counts disjoint alternating cycles. Its least exponent is unbounded even at minimum degree five without separating triangles. The examples still have separating quadrilaterals. They do not bound the number of successive exchanges using intermediate matchings.
 
 A strict projective witness requires rank at least seven and nullity at least nine. At length sixteen only rank seven remains. The two-basis minima at ranks seven and eight are 85291 and 390625. Sparse rows or columns, point gluing and the specified complete Tetra couplings give no strict gain at any length.
+
+Moving the uncoloured vertex escapes each of eight stored trapped classes. At two adjacent degree-five vertices an unfillable exterior class would have at least 72 members. For degrees five and six the transfer counts satisfy a six-dimensional system after projection. The choice of an exterior class with a filling remains open.
 
 ### COMB-PETERSEN-52
 
@@ -135500,6 +135502,62 @@ A strict projective witness requires rank at least seven and nullity at least ni
 
 **Verification limits:** Written proof using a star difference or a filling for the exceptional tips. Internal CPython 3.12.3 replay checks the separate 20-vertex instance.
 
+### COMB-ADJACENT-TRANSFER
+
+[Moving the uncoloured vertex across a singleton spoke](combinatorics/KEMPE_ADJACENT.md)
+
+**Exact scope:** On a simple sphere triangulation, transfer a trapped deletion colouring across a singleton spoke. One round holding a bit cannot free the new hole. After switches avoiding the transferred colour, one switch can always destroy its uniqueness on the new rim.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written restriction and disk separation proof. Creating a second contact does not prove a filling.
+
+### COMB-ADJACENT-EXAMPLES
+
+[Switch distances after moving the uncoloured vertex on eight examples](combinatorics/KEMPE_ADJACENT.md)
+
+**Exact scope:** For each of the five spokes in the eight specified trapped classes, minimize over all eligible transfers. On the new deletion the minimum number of individual switches freeing the new centre is two in 37 cases and three for spoke 3 at orders 81, 87 and 99.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal CPython 3.12.3 breadth-first search over the stored and constructed classes, with direct checks of the completed colourings.
+
+### COMB-ADJACENT-HEXAGON
+
+[A lower bound of 72 for an unfillable hexagon class](combinatorics/KEMPE_ADJACENT.md)
+
+**Exact scope:** In a simple sphere triangulation of minimum degree five with all triangles facial, delete adjacent degree-five vertices. A Kempe class of the exterior with no simultaneous filling has size 18k modulo permutation, each single-vertex lift has size 10k and 6k states allow transfers. The integer k is even and at least four.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Exact six-position orbit equations and a written exclusion of k=2 by the parities of both lifts and the triangle-free graph of interior switches. No existence or upper bound is asserted.
+
+### COMB-ADJACENT-HEPTAGON
+
+[Shared transfer counts for adjacent vertices of degrees five and six](combinatorics/KEMPE_ADJACENT.md)
+
+**Exact scope:** For the analogous exterior with degrees five and six, an unfillable class has transfer counts b,d,u,z of multiplicities 4,6,2,2 with u+z=b. The lift adding the degree-six vertex has size 10(b+d), and b+d is even.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The rational equations project to dimension six before nonnegativity. The checker verifies the counts on a basis. Evenness uses the trapped pentagon theorem.
+
 ### COMB-PARITY-JOINS
 
 [A linear cost gap for joins inside dual perfect matchings](combinatorics/PARITY_JOINS.md)
@@ -135758,6 +135816,7 @@ A strict projective witness requires rank at least seven and nullity at least ni
 ### Topic obligations
 
 - **GAP-COMB-KEMPE-TRIPLE** (mathematical; open): Without invoking the Four Colour Theorem or a catalogue of unavoidable configurations, give a direct argument at a degree-five vertex of a simple sphere triangulation with four-colourable deletion finding some Kempe class and at most three of its cuts whose sum lifts to a first bit with bipartite equal-bit graph.
+- **GAP-COMB-KEMPE-ADJACENT** (mathematical; open): Without a catalogue or the Four Colour Theorem, on every simple sphere triangulation after the small separator reductions with four-colourable contractions, find some edge of type 5,5 or 5,6 and a Kempe class of the double deletion containing both a transfer and a filling.
 - **GAP-COMB-PARITY-FIVE** (mathematical; open): Give a catalogue-free proof or counterexample. In a simple sphere triangulation of minimum degree five without separating 3- or 4-cycles or a 5-cycle with at least two vertices on each open side, take any degree-five deletion colouring with four rim colours. Choose one of the two partitions in which the singleton pair is nonadjacent and give the centre its bit. The resulting dual matching succeeds or can be made successful by one alternating cycle through one of its two equal-bit spokes.
 - **GAP-COMB-PARITY-SHARED** (mathematical; falsified): Under the hypotheses of GAP-COMB-PARITY-FIVE, whenever both immediate tests fail, one admissible starting bit admits a single-cycle repair through a mark whose target cut shares a companion with that starting bit on the induced exterior after deleting the centre and its five neighbours.
 - **GAP-COMB-PARITY-THREE** (mathematical; falsified): Under the hypotheses of GAP-COMB-PARITY-FIVE, whenever both immediate tests fail, some ordinary repair of either admissible start has a target cut sharing a companion on the exterior with some initial projection, allowing the sum projection and a choice independent of the start.
@@ -135775,6 +135834,7 @@ A strict projective witness requires rank at least seven and nullity at least ni
 Tracked obligations from the catalogue:
 
 - **GAP-COMB-KEMPE-TRIPLE — mathematical; open.** [Can one choose a class directly at a degree-five deletion and find a successful sum of at most three cuts without an unavoidable set? A prescribed class can fail even with arbitrary sums.](combinatorics/KEMPE_SPAN.md)
+- **GAP-COMB-KEMPE-ADJACENT — mathematical; open.** [Can one find a transfer and a filling in the same exterior class at some edge of type 5,5 or 5,6 after the elementary reductions, without a catalogue?](combinatorics/KEMPE_ADJACENT.md)
 - **GAP-COMB-PARITY-FIVE — mathematical; open.** [After the small separator reductions, does every four-colouring of a degree-five deletion using four rim colours have a successful first bit at the centre, either directly or after one alternating exchange through an equal-bit spoke?](combinatorics/KEMPE_PARITY.md)
 - **GAP-COMB-PAIRING-STRICT — mathematical; open.** [Can one show directly that 60 times the rank-four star sum exceeds the number of Petersen maps for every sphere triangulation of order at least nine, without a catalogue?](combinatorics/PAIRING_COLOURS.md)
 - **GAP-COMB-CODE-LINEAR-CUBE — mathematical; open.** [Can O(m+1) distinct primes in disjoint blocks realise all the prescribed elementary groups simultaneously at rank zero on the full cube for every length-m code?](combinatorics/CODE_L_VALUES.md)

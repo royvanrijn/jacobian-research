@@ -196,6 +196,10 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | A disconnected difference for every target with a common companion | Internal result | proved | [Source](KEMPE_COMMON.md) |
 | Three initial projections can all fail to give a repairing cut | Internal result | proved | [Source](KEMPE_THREE.md) |
 | A repair by recolouring the contacts of the repeated pair | Internal result | proved | [Source](KEMPE_THREE.md) |
+| Moving the uncoloured vertex across a singleton spoke | Internal result | proved | [Source](KEMPE_ADJACENT.md) |
+| Switch distances after moving the uncoloured vertex on eight examples | Internal result | proved | [Source](KEMPE_ADJACENT.md) |
+| A lower bound of 72 for an unfillable hexagon class | Internal result | proved | [Source](KEMPE_ADJACENT.md) |
+| Shared transfer counts for adjacent vertices of degrees five and six | Internal result | proved | [Source](KEMPE_ADJACENT.md) |
 | A linear cost gap for joins inside dual perfect matchings | Internal result | proved | [Source](PARITY_JOINS.md) |
 | A joint determinant coefficient for complementary parity and alternating cycles | Internal result | proved | [Source](REPAIR_POLYNOMIAL.md) |
 | A two-by-two recurrence and the cost of incompatible turns | Internal result | proved | [Source](REPAIR_POLYNOMIAL.md) |
@@ -213,7 +217,7 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Four binary queries remain optimal under adaptive choice | Internal result | proved | [Source](SPLIT_READINGS.md) |
 | Census of the 374 binary observation kernels | Internal result | proved | [Source](SPLIT_READINGS.md) |
 
-**Computed obligations:** 11 unresolved; 3 resolved within their exact scope.
+**Computed obligations:** 12 unresolved; 3 resolved within their exact scope.
 
 
 Scope limits:
@@ -243,10 +247,12 @@ Scope limits:
 - Contraction leaves at most two odd cycles joined by a marked matching edge. One exchange works on the eight trapped classes and their indicated continuations. It fails in general, even without separating triangles. Disjoint exchanges can cost arbitrarily many cycles when two successive exchanges suffice. At degree five, a local degree condition and a construction with boundary length at most seven give repairs. All three exterior pairings can be prescribed independently even with internal six-connectivity. A local contact condition gives a direct repair. A common second bit can fail at order 42. Allowing all three initial projections still fails at order 45. The one-of-four question remains open.
 - The repair polynomial counts disjoint alternating cycles. Its least exponent is unbounded even at minimum degree five without separating triangles. The examples still have separating quadrilaterals. They do not bound the number of successive exchanges using intermediate matchings.
 - A strict projective witness requires rank at least seven and nullity at least nine. At length sixteen only rank seven remains. The two-basis minima at ranks seven and eight are 85291 and 390625. Sparse rows or columns, point gluing and the specified complete Tetra couplings give no strict gain at any length.
+- Moving the uncoloured vertex escapes each of eight stored trapped classes. At two adjacent degree-five vertices an unfillable exterior class would have at least 72 members. For degrees five and six the transfer counts satisfy a six-dimensional system after projection. The choice of an exterior class with a filling remains open.
 
 Tracked obligations (computed states):
 
 - **mathematical / open:** [Can one choose a class directly at a degree-five deletion and find a successful sum of at most three cuts without an unavoidable set? A prescribed class can fail even with arbitrary sums.](KEMPE_SPAN.md) — GAP-COMB-KEMPE-TRIPLE
+- **mathematical / open:** [Can one find a transfer and a filling in the same exterior class at some edge of type 5,5 or 5,6 after the elementary reductions, without a catalogue?](KEMPE_ADJACENT.md) — GAP-COMB-KEMPE-ADJACENT
 - **mathematical / open:** [After the small separator reductions, does every four-colouring of a degree-five deletion using four rim colours have a successful first bit at the centre, either directly or after one alternating exchange through an equal-bit spoke?](KEMPE_PARITY.md) — GAP-COMB-PARITY-FIVE
 - **mathematical / open:** [Can one show directly that 60 times the rank-four star sum exceeds the number of Petersen maps for every sphere triangulation of order at least nine, without a catalogue?](PAIRING_COLOURS.md) — GAP-COMB-PAIRING-STRICT
 - **mathematical / open:** [Can O(m+1) distinct primes in disjoint blocks realise all the prescribed elementary groups simultaneously at rank zero on the full cube for every length-m code?](CODE_L_VALUES.md) — GAP-COMB-CODE-LINEAR-CUBE
