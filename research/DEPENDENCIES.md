@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 24494 claim/source nodes, 19333 implication rules and 154 documented equivalence components. conditional: 268; falsified: 51; open: 998; proved: 23177.
+The graph contains 24504 claim/source nodes, 19339 implication rules and 154 documented equivalence components. conditional: 268; falsified: 51; open: 999; proved: 23186.
 
-The complete endpoint inventory contains 1204 records. Curated topic obligation lists omit 159 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 1205 records. Curated topic obligation lists omit 159 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -36,12 +36,12 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Hessian and Schur reductions | 25 | 4 | 0 | 21 | 10 | 12 |
 | Factorial moments and rigidity | 207 | 84 | 2 | 121 | 34 | 34 |
 | Dixmier and Weyl algebras | 33 | 8 | 2 | 23 | 1 | 11 |
-| Meridional rank | 24 | 3 | 3 | 18 | 4 | 3 |
+| Meridional rank | 25 | 3 | 3 | 19 | 4 | 3 |
 | Arithmetic fibres, discriminants and restricted-prime sums | 668 | 151 | 3 | 514 | 70 | 316 |
 | Combinatorics | 8 | 0 | 0 | 8 | 2 | 5 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
 | Set theory and determinacy | 6 | 0 | 0 | 6 | 0 | 3 |
-| **Distinct endpoints** | 1204 | 314 | 30 | 860 | 159 | 485 |
+| **Distinct endpoints** | 1205 | 314 | 30 | 861 | 159 | 485 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -8431,7 +8431,7 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 Knot-group representations, branched-cover bounds and explicit sharp families.
 
-**Computed obligation progress:** 3 falsified; 14 open; 1 proved / discharged.
+**Computed obligation progress:** 3 falsified; 15 open; 1 proved / discharged.
 
 **Authored scope assessment:** The disjoint named collections of 20, 24, 24, 3 and 50 knots give 121 retained sharp-four values. Of these, 66 belong to the known BJW graph-cover family, 52 have mixed non-graph double covers, and three binary cases have unresolved family comparisons.
 
@@ -8593,6 +8593,10 @@ Knot-group representations, branched-cover bounds and explicit sharp families.
 | [JONES-FOUR-BRAID-FOLD-RESTRICTIONS](jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md) | proved | partial | none in declared routes |
 | [JONES-FOUR-BRAID-TRACE-ZERO](jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md) | proved | partial | none in declared routes |
 | [JONES-FOUR-BRAID-VISIBLE-CROSSING](jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md) | proved | partial | none in declared routes |
+| [JONES-FOUR-BRAID-LAURENT-ADJUGATE](jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md) | proved | partial | none in declared routes |
+| [JONES-FOUR-BRAID-DETERMINANT-LIMIT](jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md) | proved | partial | none in declared routes |
+| [JONES-FOUR-BRAID-TRACE-SIX-PELL](jones-unknot/FOUR_BRAID_PELL.md) | proved | partial | none in declared routes |
+| [JONES-FOUR-BRAID-ARC-RIGIDITY](jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md) | proved | partial | none in declared routes |
 | [JONES-FOUR-BRAID-BAND-POWERS](jones-unknot/FOUR_BRAID_BAND_POWERS.md) | proved | partial | none in declared routes |
 | [JONES-FOUR-BRAID-BAND-DERIVATIVES](jones-unknot/FOUR_BRAID_BAND_POWERS.md) | proved | partial | none in declared routes |
 | [JONES-STRONG-INVERSION-CRITERION](jones-unknot/STRONG_INVERSION_JONES.md) | proved | partial | none in declared routes |
@@ -8661,7 +8665,7 @@ Knot-group representations, branched-cover bounds and explicit sharp families.
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
-| GAP-JONES-FOUR-BRAID-UNKNOTTING-ONE | mathematical | open | partial | There exists a knot of braid index at most four with unknotting number exactly one and Jones polynomial 1. | GAP-JONES-FOUR-BRAID-UNKNOTTING-ONE (open) |
+| GAP-JONES-FOUR-BRAID-VISIBLE-CROSSING | mathematical | open | partial | There is a four-braid L and a positive half twist X such that one of LX and LX⁻¹ closes to the unknot and the other closes to a nontrivial knot with Jones polynomial 1. | GAP-JONES-FOUR-BRAID-VISIBLE-CROSSING (open) |
 | GAP-JONES-NONZERO-FLOER-SLOPE | mathematical | open | partial | There exists a genuine preferred strong inversion quotient with positive mod-two Watson rank, zero integer Watson Euler polynomial and nonzero Floer slope. | GAP-JONES-NONZERO-FLOER-SLOPE (open) |
 | GAP-MERIDIONAL-RANK-3 | verification | open | partial | Worldwide priority and remaining method/family comparisons are open for 121 named thirteen-crossing certificates plus the explicit prime hyperbolic 17-crossing sharp-four knot. The latter lies outside the bounded audited graph-cover, Coxeter-producing and positive/symmetric-braid criteria; no exhaustion of all earlier equality theorems is claimed. | GAP-MERIDIONAL-RANK-3 (open) |
 | GAP-MRC-INTERLEAVED-PLAT-THREE-MERIDIAN-TUPLE | mathematical | falsified | partial | The proposed generating triple of one unknot and two trefoil meridians cannot exist. Theorem P1 forces four meridians even when conjugation and orientation are unrestricted. | none in declared routes |
@@ -8670,16 +8674,17 @@ Knot-group representations, branched-cover bounds and explicit sharp families.
 | GAP-MRC-STRONGER-LOWER-BOUNDS | mathematical | open | partial | Stronger group lower bounds and universal finite-target detection remain open. The explicit 17-crossing knot and its trefoil sums now have sharp bounds beyond every Coxeter reflection-class method. The sixteen alternating examples have stronger paired-span, invariant-form and finite complex reflection limitations; full G31 quotients are dominated by S6. | GAP-MRC-STRONGER-LOWER-BOUNDS (open) |
 | GOAL-MRC | goal | open | partial | For every classical knot, meridional rank equals bridge number. | GOAL-MRC (open) |
 | VERIFY-MRC-UNDISTRIBUTED-COMPANIONS | verification | open | partial | Supply the precise companion proof and complete frozen inputs needed to revalidate reported formal-deformation,Whitehead-iteration and finite quotient-panel statements whose retained synthesis names undistributed work. Retained sharp graph-cover proofs remain separate. | VERIFY-MRC-UNDISTRIBUTED-COMPANIONS (open) |
+| GAP-JONES-FOUR-BRAID-UNKNOTTING-ONE | mathematical | open | partial | There exists a knot of braid index at most four with unknotting number exactly one and Jones polynomial 1. | GAP-JONES-FOUR-BRAID-VISIBLE-CROSSING (open) |
 | GAP-MRC-THREE-MERIDIAN-DECK-SPLITTING | mathematical | open | partial | For every classical knot with mr(K)<=3, prove existence of a genus-two splitting of the actual double branched cover, invariant under its deck involution, whose two quotients are trivial three-string tangles. This formulation concerns the actual involution and allows any suitable splitting. | GOAL-MRC (open); MRC-THREE-MERIDIAN-DECK-SPLITTING-EQUIVALENCE (open) |
 | GAP-MRC-THREE-MERIDIAN-FRONTIER | mathematical | open | partial | For every classical knot K, prove that mr(K)<=3 implies b(K)<=3. The graph-manifold double-cover case has a published theorem. The universal implication remains open. | GOAL-MRC (open); MRC-THREE-MERIDIAN-DECK-SPLITTING-EQUIVALENCE (open) |
 | GAP-MRC-T4522-FINITE-MONODROMY-ORBIT-CERTIFICATE | mathematical | falsified | partial | There exist two fibre words c1,c2 and a finite J whose stated phi-orbits generate F16. This existence assertion is false: the exact monodromy-orbit equivalence would produce an original meridian triple, excluded by the direct braid trace certificate. | none in declared routes |
 | GAP-MRC-T4522-THREE-MERIDIAN-GENERATION | mathematical | falsified | partial | There exists a triple of meridians generating the group of the literal knot closure sigma1^4*(sigma1 sigma2 sigma3)^5. This existence assertion is false: the direct F13 braid representation changes a parity-kernel trace under actual meridian conjugation, whereas every inversion of a two-generator group preserves all SL2 word traces. Consequently mr=b=4 from the four-braid upper bound. | none in declared routes |
 | GAP-MRC-LINK-BRIDGE-MERIDIONAL-SEPARATION | mathematical | open | partial | Find a link with an unrestricted meridional generating tuple whose length is smaller than a proved lower bound for bridge number, equivalently for the minimum plain sphere number. | GAP-MRC-INTERLEAVED-PLAT-THREE-MERIDIAN-TUPLE (falsified) |
-| GAP-JONES-NONSPLIT-UNKNOT-BAND | mathematical | open | partial | Construct a nonsplit oriented two-component link with the unlink Jones polynomial that bands to the unknot. A surviving EKT-type Hopf clasp needs a nonrational tangle of denominator determinant zero, and the named EKT families are excluded. With unknotted numerator closures such a nonsplit Hopf clasp requires reduced mod-two Khovanov rank at least 66. | GAP-JONES-FOUR-BRAID-UNKNOTTING-ONE (open); JONES-UNKNOTTING-ONE-AND-ORIENTED-BAND (open); GAP-JONES-NONZERO-FLOER-SLOPE (open) |
-| GAP-JONES-STRONG-INVERSION-REALIZATION | mathematical | open | partial | Does a nontrivial strongly invertible J with Δ″_J(1)=0 have a relative Watson Euler polynomial S equal up to a signed monomial to (1+t+t²)(1−(−t)^d)/(1+t), with d the absolute value of S(−1)? This includes S=0. | GAP-JONES-FOUR-BRAID-UNKNOTTING-ONE (open); JONES-UNKNOTTING-ONE-AND-ORIENTED-BAND (open); GAP-JONES-NONZERO-FLOER-SLOPE (open) |
-| GAP-JONES-UNKNOTTING-NUMBER-ONE | mathematical | open | partial | There exists a knot with unknotting number exactly one and Jones polynomial 1. | GAP-JONES-FOUR-BRAID-UNKNOTTING-ONE (open); JONES-UNKNOTTING-ONE-AND-ORIENTED-BAND (open); GAP-JONES-NONZERO-FLOER-SLOPE (open) |
-| GAP-JONES-ZERO-WATSON-EULER | mathematical | open | partial | Can a strong inversion have positive Watson rank over F₂ and zero integer graded Euler polynomial? This is equivalent to the unknotting-number-one Jones counterexample problem. The rank must be at least 24 by the nearly fibered obstruction, regardless of special lengths. If the Floer parameter is 16 then at least one branch component must be nontrivial. For nonzero Floer slope a genus-one smaller neighbor forces top rank at least four from the third positive twist onward, after mirroring to positive slope. Through rank 28 that neighbor must have genus at least two. Geometric realization at rank 24 and above remains open. | GAP-JONES-NONZERO-FLOER-SLOPE (open); GAP-JONES-FOUR-BRAID-UNKNOTTING-ONE (open); JONES-UNKNOTTING-ONE-AND-ORIENTED-BAND (open) |
-| GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT | mathematical | open | partial | Find a nontrivial knot with unit Jones polynomial or prove unknot detection. More general four-braid scalar trace cancellation remains open here. | GAP-JONES-FOUR-BRAID-UNKNOTTING-ONE (open); JONES-UNKNOTTING-ONE-AND-ORIENTED-BAND (open); GAP-JONES-NONZERO-FLOER-SLOPE (open) |
+| GAP-JONES-NONSPLIT-UNKNOT-BAND | mathematical | open | partial | Construct a nonsplit oriented two-component link with the unlink Jones polynomial that bands to the unknot. A surviving EKT-type Hopf clasp needs a nonrational tangle of denominator determinant zero, and the named EKT families are excluded. With unknotted numerator closures such a nonsplit Hopf clasp requires reduced mod-two Khovanov rank at least 66. | GAP-JONES-FOUR-BRAID-VISIBLE-CROSSING (open); JONES-UNKNOTTING-ONE-AND-ORIENTED-BAND (open); GAP-JONES-NONZERO-FLOER-SLOPE (open) |
+| GAP-JONES-STRONG-INVERSION-REALIZATION | mathematical | open | partial | Does a nontrivial strongly invertible J with Δ″_J(1)=0 have a relative Watson Euler polynomial S equal up to a signed monomial to (1+t+t²)(1−(−t)^d)/(1+t), with d the absolute value of S(−1)? This includes S=0. | GAP-JONES-FOUR-BRAID-VISIBLE-CROSSING (open); JONES-UNKNOTTING-ONE-AND-ORIENTED-BAND (open); GAP-JONES-NONZERO-FLOER-SLOPE (open) |
+| GAP-JONES-UNKNOTTING-NUMBER-ONE | mathematical | open | partial | There exists a knot with unknotting number exactly one and Jones polynomial 1. | GAP-JONES-FOUR-BRAID-VISIBLE-CROSSING (open); JONES-UNKNOTTING-ONE-AND-ORIENTED-BAND (open); GAP-JONES-NONZERO-FLOER-SLOPE (open) |
+| GAP-JONES-ZERO-WATSON-EULER | mathematical | open | partial | Can a strong inversion have positive Watson rank over F₂ and zero integer graded Euler polynomial? This is equivalent to the unknotting-number-one Jones counterexample problem. The rank must be at least 24 by the nearly fibered obstruction, regardless of special lengths. If the Floer parameter is 16 then at least one branch component must be nontrivial. For nonzero Floer slope a genus-one smaller neighbor forces top rank at least four from the third positive twist onward, after mirroring to positive slope. Through rank 28 that neighbor must have genus at least two. Geometric realization at rank 24 and above remains open. | GAP-JONES-NONZERO-FLOER-SLOPE (open); GAP-JONES-FOUR-BRAID-VISIBLE-CROSSING (open); JONES-UNKNOTTING-ONE-AND-ORIENTED-BAND (open) |
+| GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT | mathematical | open | partial | Find a nontrivial knot with unit Jones polynomial or prove unknot detection. More general four-braid scalar trace cancellation remains open here. | GAP-JONES-FOUR-BRAID-VISIBLE-CROSSING (open); JONES-UNKNOTTING-ONE-AND-ORIENTED-BAND (open); GAP-JONES-NONZERO-FLOER-SLOPE (open) |
 | GAP-MRC-PROTECTED-ORDINARY-FOUR | mathematical | open | partial | Exhibit b>=5 and k>=0 such that the group of K_(b,k) has ordinary rank four. R2 leaves only three and four. A uniform generating triple would refute this existence target. | GAP-MRC-PROTECTED-SUBGROUP-BETTI (open) |
 | GAP-MRC-RATIONAL-REPLACEMENTS | mathematical | proved / discharged | partial | 13a373 admits no rank-four-preserving BBK rational-tangle construction whose retained meridional lower certificate is a rank-four Coxeter reflection quotient. The comparison is all-diagram at this exact proof-family scope; arbitrary unlabeled substitutions are not inferred. | none in declared routes |
 | GAP-MRC-PRIME-GAP-TWO-REALIZATION | mathematical | open | partial | Construct a hyperbolic prime knot with mr-ar_C>=2. Two-sided protected U defects prove ar<=b-k, but the complete31-type DT classification and exact stabilizer theorem now force v<=2b-2k+2 for every exact protected knot tail. Therefore the DT support lower bound cannot certify gap2 for ANY number of disjoint U blocks, including all former12/22,16/28 and20/34 targets. Alternatively, keep the known sharp lower bound for a single protected block and improve the augmentation upper bound by one. The E5 unit-ideal test gives this route for K_(b,k), now known hyperbolic for the entire parameter range. Actual prime/hyperbolic gap2 existence remains open. For the stated four-bridge and uniform companion families, every odd-slope two-cable has ACTUAL gap<=1; it cannot amplify their gap to2. Odd-p cables using the same natural companion representation also have no rank-one extension, but other companion representations are not bounded by that obstruction. Rank-one cohomology is also excluded as an amplifier of the known protected bound: universal affine extension forces dimZ1-dimV+1<=b-k over every field, including reducible/unipotent modules. A cohomology approach must use meridian displacement rank at least2 or change the architecture. For the clipped GGLW certificate, every finite-dimensional module is bounded by one of its irreducible composition factors. Trivial/root-affine cocycle extensions cannot improve the certificate; the reverse uniform-bound equivalence makes irreducible modules the sufficient search domain. This does not rule out a new irreducible module. On an exact protected-U knot closure, any cohomology certificate above c=b-k obtained at meridian displacement rank at most two is achieved or exceeded by the unique nontrivial irreducible rank-two composition factor. Its integer cocycle defect must be at least 2c-1 to exceed c, or at least 2c+1 to certify a lower bound c+2 and hence obtain gap two from ar_C<=c. Existence of the requisite coefficient module and realization by a prime hyperbolic knot remain open. | GAP-MRC-PROTECTED-UNIT-IDEAL (open) |
@@ -8688,10 +8693,10 @@ Knot-group representations, branched-cover bounds and explicit sharp families.
 ```mermaid
 flowchart LR
   subgraph e39["EQUIV-MRC-EXACT-STABILIZER-<br/>DECOMPOSITION<br/>independent grounding required"]
-  n30["MRC-EXACT-FREE-MERIDIAN-<br/>STABILIZER<br/>proved"]
-  class n30 proved
-  n31["MRC-EXACT-STABILIZER-MOBILE-<br/>DECOMPOSITION<br/>proved<br/>OR routes"]
-  class n31 proved
+  n32["MRC-EXACT-FREE-MERIDIAN-<br/>STABILIZER<br/>proved"]
+  class n32 proved
+  n33["MRC-EXACT-STABILIZER-MOBILE-<br/>DECOMPOSITION<br/>proved<br/>OR routes"]
+  class n33 proved
   r0{"AND<br/>MRC-DECOMPOSITION-TO-EXACT-<br/>STABILIZER<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r0 proved
   r1{"AND<br/>MRC-EXACT-STABILIZER-TO-<br/>DECOMPOSITION<br/>+1 pinned source<br/>proved"}
@@ -8711,167 +8716,167 @@ flowchart LR
   class n5 proved
   n6["JONES-FOUR-BRAID-BAND-POWERS<br/>proved"]
   class n6 proved
-  n7["JONES-FOUR-BRAID-TRACE-ZERO<br/>proved"]
+  n7["JONES-FOUR-BRAID-LAURENT-<br/>ADJUGATE<br/>proved"]
   class n7 proved
-  n8["JONES-FOUR-LONGITUDE-<br/>OBSTRUCTION<br/>proved"]
+  n8["JONES-FOUR-BRAID-TRACE-ZERO<br/>proved"]
   class n8 proved
-  n9["JONES-FOUR-BRAID-FOLD-<br/>RESTRICTIONS<br/>proved"]
+  n9["JONES-FOUR-LONGITUDE-<br/>OBSTRUCTION<br/>proved"]
   class n9 proved
-  n10["JONES-STRONG-INVERSION-<br/>CRITERION<br/>proved"]
+  n10["JONES-FOUR-BRAID-FOLD-<br/>RESTRICTIONS<br/>proved"]
   class n10 proved
-  n11["JONES-FOUR-BRAID-TWIST-<br/>EXCLUSION<br/>proved"]
+  n11["JONES-STRONG-INVERSION-<br/>CRITERION<br/>proved"]
   class n11 proved
-  n12["JONES-EKT-TWO-UNKNOT-<br/>NUMERATOR-REDUCTION<br/>proved"]
+  n12["JONES-FOUR-BRAID-TWIST-<br/>EXCLUSION<br/>proved"]
   class n12 proved
-  n13["JONES-UNKNOT-BAND-SKEIN-<br/>TRANSFER<br/>proved"]
+  n13["JONES-EKT-TWO-UNKNOT-<br/>NUMERATOR-REDUCTION<br/>proved"]
   class n13 proved
-  n14["JONES-FORMAL-WATSON-<br/>CANCELLATION<br/>proved"]
+  n14["JONES-UNKNOT-BAND-SKEIN-<br/>TRANSFER<br/>proved"]
   class n14 proved
-  n15["JONES-WATSON-CANCELLATION-<br/>BOUNDS<br/>proved"]
+  n15["JONES-FORMAL-WATSON-<br/>CANCELLATION<br/>proved"]
   class n15 proved
-  n16["JONES-FOUR-BRAID-VISIBLE-<br/>CROSSING<br/>proved"]
+  n16["JONES-WATSON-CANCELLATION-<br/>BOUNDS<br/>proved"]
   class n16 proved
   n17["JONES-BAND-FLOER-RANK<br/>proved"]
   class n17 proved
-  n18["JONES-UNKNOTTING-TOP-RANK<br/>proved"]
+  n18["JONES-FOUR-BRAID-DETERMINANT-<br/>LIMIT<br/>proved"]
   class n18 proved
-  n19["JONES-PRIME-LIFTS-THROUGH-NINE<br/>proved"]
+  n19["JONES-UNKNOTTING-TOP-RANK<br/>proved"]
   class n19 proved
-  n20["JONES-EKT-BAND-EXCLUSION<br/>proved"]
+  n20["JONES-FOUR-BRAID-TRACE-SIX-<br/>PELL<br/>proved"]
   class n20 proved
-  n21["JONES-REFLECTION-ZERO-EULER<br/>proved"]
+  n21["JONES-PRIME-LIFTS-THROUGH-NINE<br/>proved"]
   class n21 proved
-  n22["JONES-SEVEN-BRAID-EXCLUSION<br/>proved"]
+  n22["JONES-EKT-BAND-EXCLUSION<br/>proved"]
   class n22 proved
-  n23["JONES-ALL-SHORT-MODELS<br/>proved"]
+  n23["JONES-REFLECTION-ZERO-EULER<br/>proved"]
   class n23 proved
-  n24["JONES-FORMAL-SPLITTING-LIMIT<br/>proved"]
+  n24["JONES-SEVEN-BRAID-EXCLUSION<br/>proved"]
   class n24 proved
-  n25["JONES-WATSON-MODEL-COMPONENTS<br/>proved"]
+  n25["JONES-ALL-SHORT-MODELS<br/>proved"]
   class n25 proved
-  n26["JONES-GEOMETRIC-WATSON-SPAN<br/>proved"]
+  n26["JONES-FORMAL-SPLITTING-LIMIT<br/>proved"]
   class n26 proved
-  n27["JONES-SPLIT-COMPONENT-RANKS<br/>proved"]
+  n27["JONES-WATSON-MODEL-COMPONENTS<br/>proved"]
   class n27 proved
-  n28["JONES-ENCIRCLING-RANK<br/>proved"]
+  n28["JONES-GEOMETRIC-WATSON-SPAN<br/>proved"]
   class n28 proved
-  n29["JONES-WATSON-CONCATENATION<br/>proved"]
+  n29["JONES-SPLIT-COMPONENT-RANKS<br/>proved"]
   class n29 proved
-  n32["JONES-WATSON-RANK-SIXTEEN<br/>proved"]
-  class n32 proved
-  n33["JONES-PROJECTED-TORSION<br/>proved"]
-  class n33 proved
-  n34["JONES-WATSON-HALF-RANK<br/>proved"]
+  n30["JONES-ENCIRCLING-RANK<br/>proved"]
+  class n30 proved
+  n31["JONES-WATSON-CONCATENATION<br/>proved"]
+  class n31 proved
+  n34["JONES-WATSON-RANK-SIXTEEN<br/>proved"]
   class n34 proved
-  n35["JONES-WATSON-SMALL-COMPONENTS<br/>proved"]
+  n35["JONES-FOUR-BRAID-VISIBLE-<br/>CROSSING<br/>proved"]
   class n35 proved
-  n36["MRC-FINITE-AFFINE-COVER-<br/>REALIZATION<br/>proved"]
+  n36["JONES-PROJECTED-TORSION<br/>proved"]
   class n36 proved
-  n37["JONES-CLASP-RANK<br/>proved"]
+  n37["JONES-WATSON-HALF-RANK<br/>proved"]
   class n37 proved
-  n38["JONES-FLOER-FILLING-RANKS<br/>proved"]
+  n38["JONES-WATSON-SMALL-COMPONENTS<br/>proved"]
   class n38 proved
-  n39["JONES-WRAPPING-DESCENT<br/>proved"]
+  n39["JONES-CLASP-RANK<br/>proved"]
   class n39 proved
-  n40["JONES-WATSON-RANK-TWELVE<br/>proved"]
+  n40["JONES-FLOER-FILLING-RANKS<br/>proved"]
   class n40 proved
-  n41["JONES-SMALL-BRANCH-BRAID<br/>proved"]
+  n41["JONES-WRAPPING-DESCENT<br/>proved"]
   class n41 proved
-  n42["JONES-WATSON-COMPONENT-<br/>ALEXANDER<br/>proved"]
+  n42["JONES-FOUR-BRAID-ARC-RIGIDITY<br/>proved"]
   class n42 proved
-  n43["JONES-WATSON-FLOER-BOUND<br/>proved"]
+  n43["JONES-WATSON-RANK-TWELVE<br/>proved"]
   class n43 proved
-  n44["MRC-COVER-BOUNDS<br/>proved"]
+  n44["JONES-SMALL-BRANCH-BRAID<br/>proved"]
   class n44 proved
-  n45["MRC-A6-AFFINE-EXAMPLES<br/>proved"]
+  n45["JONES-WATSON-COMPONENT-<br/>ALEXANDER<br/>proved"]
   class n45 proved
-  n46["MRC-A7-BINARY-EXAMPLES<br/>proved"]
+  n46["JONES-WATSON-FLOER-BOUND<br/>proved"]
   class n46 proved
-  n47["MRC-A8-SIMPLE-QUOTIENTS<br/>proved"]
+  n47["MRC-COVER-BOUNDS<br/>proved"]
   class n47 proved
-  n48["MRC-A6-COVER-TOPOLOGY<br/>proved"]
+  n48["MRC-A6-AFFINE-EXAMPLES<br/>proved"]
   class n48 proved
-  n49["JONES-HOPF-MAP-SLOPE<br/>proved"]
+  n49["MRC-A7-BINARY-EXAMPLES<br/>proved"]
   class n49 proved
-  n50["JONES-RATIONAL-UPSILON<br/>proved"]
+  n50["MRC-A8-SIMPLE-QUOTIENTS<br/>proved"]
   class n50 proved
-  n51["JONES-FOUR-BRAID-BAND-<br/>DERIVATIVES<br/>proved"]
+  n51["MRC-A6-COVER-TOPOLOGY<br/>proved"]
   class n51 proved
-  n52["JONES-FOUR-BRAID-BAND-<br/>REDUCTION<br/>proved"]
+  n52["JONES-HOPF-MAP-SLOPE<br/>proved"]
   class n52 proved
-  n53["JONES-WATSON-MODEL-EXCLUSION<br/>proved"]
+  n53["JONES-RATIONAL-UPSILON<br/>proved"]
   class n53 proved
-  n54["JONES-WATSON-TWO-UNKNOTS<br/>proved"]
+  n54["JONES-FOUR-BRAID-BAND-<br/>DERIVATIVES<br/>proved"]
   class n54 proved
-  n55["JONES-WRAPPING-TWO-SATELLITES<br/>proved"]
+  n55["JONES-FOUR-BRAID-BAND-<br/>REDUCTION<br/>proved"]
   class n55 proved
-  n56["MRC-COHOMOLOGY-IRREDUCIBLE-<br/>FACTOR-REDUCTION<br/>proved"]
+  n56["JONES-WATSON-MODEL-EXCLUSION<br/>proved"]
   class n56 proved
-  n57["MRC-COMPLETE-PROTECTED-DT-<br/>COLORING-BARRIER<br/>proved"]
+  n57["JONES-WATSON-TWO-UNKNOTS<br/>proved"]
   class n57 proved
-  n58["JONES-ABSOLUTE-FILLING-<br/>GRADINGS<br/>proved"]
+  n58["JONES-WRAPPING-TWO-SATELLITES<br/>proved"]
   class n58 proved
-  n59["JONES-TWIST-TOP-RANK<br/>proved"]
+  n59["MRC-COHOMOLOGY-IRREDUCIBLE-<br/>FACTOR-REDUCTION<br/>proved"]
   class n59 proved
-  n60["MRC-EVERY-PROTECTED-FAMILY-<br/>MEMBER-PRIME<br/>proved"]
+  n60["MRC-COMPLETE-PROTECTED-DT-<br/>COLORING-BARRIER<br/>proved"]
   class n60 proved
-  n61["JONES-WATSON-TWO-UNKNOTS-<br/>THROUGH-TWENTY<br/>proved"]
+  n61["JONES-ABSOLUTE-FILLING-<br/>GRADINGS<br/>proved"]
   class n61 proved
-  n62["JONES-DOUBLE-FILLING-LAW<br/>proved"]
+  n62["JONES-TWIST-TOP-RANK<br/>proved"]
   class n62 proved
-  n63["JONES-TWIST-GENUS-COST<br/>proved"]
+  n63["MRC-EVERY-PROTECTED-FAMILY-<br/>MEMBER-PRIME<br/>proved"]
   class n63 proved
-  n64["MRC-ALT-PRIME-FAMILIES<br/>proved"]
+  n64["JONES-WATSON-TWO-UNKNOTS-<br/>THROUGH-TWENTY<br/>proved"]
   class n64 proved
-  n65["MRC-A6-RANK-THREE-<br/>AUGMENTATIONS<br/>proved"]
+  n65["JONES-DOUBLE-FILLING-LAW<br/>proved"]
   class n65 proved
-  n66["MRC-FINITE-THREE-DIMENSIONAL-<br/>LIFTS<br/>proved"]
+  n66["JONES-TWIST-GENUS-COST<br/>proved"]
   class n66 proved
-  n67["MRC-FINITE-COMPLEX-REFLECTION-<br/>BOUNDARY<br/>proved"]
+  n67["MRC-ALT-PRIME-FAMILIES<br/>proved"]
   class n67 proved
-  n68["JONES-CONWAY-CLOSURES<br/>proved"]
+  n68["MRC-A6-RANK-THREE-<br/>AUGMENTATIONS<br/>proved"]
   class n68 proved
-  n69["JONES-FLOER-TWO-DIAGONALS<br/>proved"]
+  n69["JONES-CONWAY-CLOSURES<br/>proved"]
   class n69 proved
-  n70["JONES-FORMAL-FILLING-MAPS<br/>proved"]
+  n70["JONES-FLOER-TWO-DIAGONALS<br/>proved"]
   class n70 proved
-  n71["MRC-ALL-PARAMETER-HYPERBOLIC-<br/>DOUBLE-COVERS<br/>proved"]
+  n71["JONES-FORMAL-FILLING-MAPS<br/>proved"]
   class n71 proved
-  n72["JONES-NEIGHBOR-TUNNEL-NUMBER<br/>proved"]
+  n72["MRC-ALL-PARAMETER-HYPERBOLIC-<br/>DOUBLE-COVERS<br/>proved"]
   class n72 proved
-  n73["JONES-NONZERO-FLOER-TWISTS<br/>proved"]
+  n73["JONES-NEIGHBOR-TUNNEL-NUMBER<br/>proved"]
   class n73 proved
-  n74["JONES-RANK-SIXTEEN-SPECIALS<br/>proved"]
+  n74["JONES-NONZERO-FLOER-TWISTS<br/>proved"]
   class n74 proved
-  n75["JONES-WATSON-RANK-TWENTY-FOUR<br/>proved"]
+  n75["JONES-RANK-SIXTEEN-SPECIALS<br/>proved"]
   class n75 proved
-  n76["MRC-COFINITE-PRIME-FAMILY-<br/>NONGRAPH<br/>proved<br/>OR routes"]
+  n76["JONES-WATSON-RANK-TWENTY-FOUR<br/>proved"]
   class n76 proved
-  n77["JONES-ALL-SHORT-SPLITTING<br/>proved"]
+  n77["MRC-COFINITE-PRIME-FAMILY-<br/>NONGRAPH<br/>proved<br/>OR routes"]
   class n77 proved
-  n78["JONES-Y2-ORDINARY-LIFTS<br/>proved"]
+  n78["JONES-ALL-SHORT-SPLITTING<br/>proved"]
   class n78 proved
-  n79["JONES-Y2-NEIGHBOR-TORSION<br/>proved"]
+  n79["JONES-Y2-ORDINARY-LIFTS<br/>proved"]
   class n79 proved
-  n80["MRC-FINITE-COMPLEX-<br/>AUGMENTATION-DOMINATION<br/>proved"]
+  n80["JONES-Y2-NEIGHBOR-TORSION<br/>proved"]
   class n80 proved
-  n31 --> r0
-  r0 --> n30
-  n30 --> r1
-  r1 --> n31
+  n33 --> r0
+  r0 --> n32
+  n32 --> r1
+  r1 --> n33
   r2{"AND<br/>DERIVE-JONES-ABSOLUTE-FILLING-<br/>GRADINGS<br/>+3 pinned sources<br/>proved"}
   class r2 proved
-  n50 --> r2
-  n38 --> r2
-  r2 --> n58
+  n53 --> r2
+  n40 --> r2
+  r2 --> n61
   r3{"AND<br/>DERIVE-JONES-ALL-SHORT-MODELS<br/>+1 pinned source<br/>proved"}
   class r3 proved
-  n14 --> r3
-  r3 --> n23
+  n15 --> r3
+  r3 --> n25
   r4{"AND<br/>DERIVE-JONES-ALL-SHORT-<br/>SPLITTING<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r4 proved
-  n74 --> r4
-  r4 --> n77
+  n75 --> r4
+  r4 --> n78
   r5{"AND<br/>DERIVE-JONES-BAND-FLOER-RANK<br/>+1 pinned source<br/>proved"}
   class r5 proved
   n3 --> r5
@@ -8881,41 +8886,41 @@ flowchart LR
   r6 --> n4
   r7{"AND<br/>DERIVE-JONES-CLASP-RANK<br/>+1 pinned source<br/>proved"}
   class r7 proved
-  n28 --> r7
-  n32 --> r7
-  n12 --> r7
-  r7 --> n37
+  n30 --> r7
+  n34 --> r7
+  n13 --> r7
+  r7 --> n39
   r8{"AND<br/>DERIVE-JONES-CONWAY-CLOSURES<br/>+1 omitted proof premise<br/>proved"}
   class r8 proved
-  n61 --> r8
+  n64 --> r8
   n17 --> r8
-  n38 --> r8
-  n13 --> r8
-  r8 --> n68
+  n40 --> r8
+  n14 --> r8
+  r8 --> n69
   r9{"AND<br/>DERIVE-JONES-DOUBLE-FILLING-<br/>LAW<br/>+6 pinned sources<br/>proved"}
   class r9 proved
-  n58 --> r9
-  n10 --> r9
+  n61 --> r9
+  n11 --> r9
   n17 --> r9
-  n41 --> r9
-  r9 --> n62
+  n44 --> r9
+  r9 --> n65
   r10{"AND<br/>DERIVE-JONES-EKT-BAND-<br/>EXCLUSION<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
   class r10 proved
-  n13 --> r10
-  r10 --> n20
+  n14 --> r10
+  r10 --> n22
   r11{"AND<br/>DERIVE-JONES-EKT-TWO-UNKNOT-<br/>NUMERATOR-REDUCTION<br/>+2 pinned sources<br/>proved"}
   class r11 proved
-  r11 --> n12
+  r11 --> n13
   r12{"AND<br/>DERIVE-JONES-ENCIRCLING-RANK<br/>proved"}
   class r12 proved
-  n10 --> r12
-  n15 --> r12
-  r12 --> n28
+  n11 --> r12
+  n16 --> r12
+  r12 --> n30
   r13{"AND<br/>DERIVE-JONES-FLOER-FILLING-<br/>RANKS<br/>proved"}
   class r13 proved
-  n32 --> r13
+  n34 --> r13
   n17 --> r13
-  r13 --> n38
+  r13 --> n40
   r14{"AND<br/>DERIVE-JONES-FLOER-SPARSE-<br/>SEVEN<br/>+1 pinned source<br/>proved"}
   class r14 proved
   r14 --> n2
@@ -8924,306 +8929,312 @@ flowchart LR
   r15 --> n3
   r16{"AND<br/>DERIVE-JONES-FLOER-TWO-<br/>DIAGONALS<br/>+2 omitted proof premises<br/>proved"}
   class r16 proved
-  n61 --> r16
+  n64 --> r16
   n17 --> r16
-  n32 --> r16
-  n38 --> r16
-  r16 --> n69
+  n34 --> r16
+  n40 --> r16
+  r16 --> n70
   r17{"AND<br/>DERIVE-JONES-FORMAL-FILLING-<br/>MAPS<br/>+5 pinned sources<br/>proved"}
   class r17 proved
-  n62 --> r17
-  n14 --> r17
-  r17 --> n70
+  n65 --> r17
+  n15 --> r17
+  r17 --> n71
   r18{"AND<br/>DERIVE-JONES-FORMAL-SPLITTING-<br/>LIMIT<br/>+1 pinned source<br/>proved"}
   class r18 proved
-  n14 --> r18
-  r18 --> n24
+  n15 --> r18
+  r18 --> n26
   r19{"AND<br/>DERIVE-JONES-FORMAL-WATSON-<br/>CANCELLATION<br/>+1 pinned source<br/>proved"}
   class r19 proved
-  r19 --> n14
-  r20{"AND<br/>DERIVE-JONES-FOUR-BRAID-BAND-<br/>DERIVATIVES<br/>+1 pinned source<br/>proved"}
+  r19 --> n15
+  r20{"AND<br/>DERIVE-JONES-FOUR-BRAID-ARC-<br/>RIGIDITY<br/>+7 pinned sources<br/>+1 omitted proof premise<br/>proved"}
   class r20 proved
-  n6 --> r20
-  n41 --> r20
-  r20 --> n51
-  r21{"AND<br/>DERIVE-JONES-FOUR-BRAID-BAND-<br/>POWERS<br/>+2 pinned sources<br/>proved"}
+  n7 --> r20
+  n10 --> r20
+  n35 --> r20
+  n20 --> r20
+  r20 --> n42
+  r21{"AND<br/>DERIVE-JONES-FOUR-BRAID-BAND-<br/>DERIVATIVES<br/>+1 pinned source<br/>proved"}
   class r21 proved
-  r21 --> n6
-  r22{"AND<br/>DERIVE-JONES-FOUR-BRAID-BAND-<br/>REDUCTION<br/>+3 pinned sources<br/>proved"}
+  n6 --> r21
+  n44 --> r21
+  r21 --> n54
+  r22{"AND<br/>DERIVE-JONES-FOUR-BRAID-BAND-<br/>POWERS<br/>+2 pinned sources<br/>proved"}
   class r22 proved
-  n1 --> r22
-  n41 --> r22
-  n13 --> r22
-  r22 --> n52
-  r23{"AND<br/>DERIVE-JONES-FOUR-BRAID-FOLD-<br/>RESTRICTIONS<br/>+3 pinned sources<br/>proved"}
+  r22 --> n6
+  r23{"AND<br/>DERIVE-JONES-FOUR-BRAID-BAND-<br/>REDUCTION<br/>+3 pinned sources<br/>proved"}
   class r23 proved
-  r23 --> n9
-  r24{"AND<br/>DERIVE-JONES-FOUR-BRAID-TRACE-<br/>ZERO<br/>+3 pinned sources<br/>proved"}
+  n1 --> r23
+  n44 --> r23
+  n14 --> r23
+  r23 --> n55
+  r24{"AND<br/>DERIVE-JONES-FOUR-BRAID-<br/>DETERMINANT-LIMIT<br/>+2 pinned sources<br/>proved"}
   class r24 proved
-  r24 --> n7
-  r25{"AND<br/>DERIVE-JONES-FOUR-BRAID-TWIST-<br/>EXCLUSION<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
+  n7 --> r24
+  r24 --> n18
+  r25{"AND<br/>DERIVE-JONES-FOUR-BRAID-FOLD-<br/>RESTRICTIONS<br/>+3 pinned sources<br/>proved"}
   class r25 proved
-  r25 --> n11
-  r26{"AND<br/>DERIVE-JONES-FOUR-BRAID-<br/>VISIBLE-CROSSING<br/>+4 pinned sources<br/>proved"}
+  r25 --> n10
+  r26{"AND<br/>DERIVE-JONES-FOUR-BRAID-<br/>LAURENT-ADJUGATE<br/>+2 pinned sources<br/>proved"}
   class r26 proved
-  r26 --> n16
-  r27{"AND<br/>DERIVE-JONES-FOUR-BRAID-<br/>WRITHE-FIVE<br/>+2 pinned sources<br/>proved"}
+  r26 --> n7
+  r27{"AND<br/>DERIVE-JONES-FOUR-BRAID-TRACE-<br/>SIX-PELL<br/>+5 pinned sources<br/>proved"}
   class r27 proved
-  r27 --> n1
-  r28{"AND<br/>DERIVE-JONES-FOUR-LONGITUDE-<br/>OBSTRUCTION<br/>+1 pinned source<br/>proved"}
+  n10 --> r27
+  r27 --> n20
+  r28{"AND<br/>DERIVE-JONES-FOUR-BRAID-TRACE-<br/>ZERO<br/>+3 pinned sources<br/>proved"}
   class r28 proved
   r28 --> n8
-  r29{"AND<br/>DERIVE-JONES-GEOMETRIC-WATSON-<br/>SPAN<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
+  r29{"AND<br/>DERIVE-JONES-FOUR-BRAID-TWIST-<br/>EXCLUSION<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
   class r29 proved
-  r29 --> n26
-  r30{"AND<br/>DERIVE-JONES-HOPF-MAP-SLOPE<br/>+1 pinned source<br/>proved"}
+  r29 --> n12
+  r30{"AND<br/>DERIVE-JONES-FOUR-BRAID-<br/>VISIBLE-CROSSING<br/>+3 pinned sources<br/>+1 omitted proof premise<br/>proved"}
   class r30 proved
-  n38 --> r30
-  r30 --> n49
-  r31{"AND<br/>DERIVE-JONES-LINKING-ONE-TOP-<br/>RANK<br/>+1 pinned source<br/>proved"}
+  r30 --> n35
+  r31{"AND<br/>DERIVE-JONES-FOUR-BRAID-<br/>WRITHE-FIVE<br/>+2 pinned sources<br/>proved"}
   class r31 proved
-  r31 --> n5
-  r32{"AND<br/>DERIVE-JONES-NEIGHBOR-TUNNEL-<br/>NUMBER<br/>proved"}
+  r31 --> n1
+  r32{"AND<br/>DERIVE-JONES-FOUR-LONGITUDE-<br/>OBSTRUCTION<br/>+1 pinned source<br/>proved"}
   class r32 proved
-  n55 --> r32
-  n69 --> r32
-  n32 --> r32
-  r32 --> n72
-  r33{"AND<br/>DERIVE-JONES-NONZERO-FLOER-<br/>TWISTS<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
+  r32 --> n9
+  r33{"AND<br/>DERIVE-JONES-GEOMETRIC-WATSON-<br/>SPAN<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
   class r33 proved
-  n69 --> r33
-  n68 --> r33
-  n38 --> r33
-  n17 --> r33
-  n50 --> r33
-  r33 --> n73
-  r34{"AND<br/>DERIVE-JONES-PRIME-LIFTS-<br/>THROUGH-NINE<br/>+1 pinned source<br/>proved"}
+  r33 --> n28
+  r34{"AND<br/>DERIVE-JONES-HOPF-MAP-SLOPE<br/>+1 pinned source<br/>proved"}
   class r34 proved
-  n10 --> r34
-  r34 --> n19
-  r35{"AND<br/>DERIVE-JONES-PROJECTED-TORSION<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
+  n40 --> r34
+  r34 --> n52
+  r35{"AND<br/>DERIVE-JONES-LINKING-ONE-TOP-<br/>RANK<br/>+1 pinned source<br/>proved"}
   class r35 proved
-  n0 --> r35
-  n15 --> r35
-  r35 --> n33
-  r36{"AND<br/>DERIVE-JONES-RANK-SIXTEEN-<br/>SPECIALS<br/>+1 omitted proof premise<br/>proved"}
+  r35 --> n5
+  r36{"AND<br/>DERIVE-JONES-NEIGHBOR-TUNNEL-<br/>NUMBER<br/>proved"}
   class r36 proved
-  n32 --> r36
-  n54 --> r36
+  n58 --> r36
+  n70 --> r36
   n34 --> r36
-  n26 --> r36
-  n27 --> r36
-  n53 --> r36
-  n2 --> r36
-  n61 --> r36
-  n69 --> r36
-  n33 --> r36
-  r36 --> n74
-  r37{"AND<br/>DERIVE-JONES-RATIONAL-UPSILON<br/>+1 pinned source<br/>proved"}
+  r36 --> n73
+  r37{"AND<br/>DERIVE-JONES-NONZERO-FLOER-<br/>TWISTS<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
   class r37 proved
-  n38 --> r37
-  n10 --> r37
-  r37 --> n50
-  r38{"AND<br/>DERIVE-JONES-REFLECTION-ZERO-<br/>EULER<br/>+1 pinned source<br/>proved"}
+  n70 --> r37
+  n69 --> r37
+  n40 --> r37
+  n17 --> r37
+  n53 --> r37
+  r37 --> n74
+  r38{"AND<br/>DERIVE-JONES-PRIME-LIFTS-<br/>THROUGH-NINE<br/>+1 pinned source<br/>proved"}
   class r38 proved
-  n10 --> r38
-  n13 --> r38
+  n11 --> r38
   r38 --> n21
-  r39{"AND<br/>DERIVE-JONES-SEVEN-BRAID-<br/>EXCLUSION<br/>+2 pinned sources<br/>proved"}
+  r39{"AND<br/>DERIVE-JONES-PROJECTED-TORSION<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
   class r39 proved
-  n10 --> r39
-  n13 --> r39
-  r39 --> n22
-  r40{"AND<br/>DERIVE-JONES-SMALL-BRANCH-<br/>BRAID<br/>proved"}
+  n0 --> r39
+  n16 --> r39
+  r39 --> n36
+  r40{"AND<br/>DERIVE-JONES-RANK-SIXTEEN-<br/>SPECIALS<br/>+1 omitted proof premise<br/>proved"}
   class r40 proved
-  n35 --> r40
-  r40 --> n41
-  r41{"AND<br/>DERIVE-JONES-SPLIT-COMPONENT-<br/>RANKS<br/>+1 omitted proof premise<br/>proved"}
+  n34 --> r40
+  n57 --> r40
+  n37 --> r40
+  n28 --> r40
+  n29 --> r40
+  n56 --> r40
+  n2 --> r40
+  n64 --> r40
+  n70 --> r40
+  n36 --> r40
+  r40 --> n75
+  r41{"AND<br/>DERIVE-JONES-RATIONAL-UPSILON<br/>+1 pinned source<br/>proved"}
   class r41 proved
-  r41 --> n27
-  r42{"AND<br/>DERIVE-JONES-SPLIT-FIRST-<br/>DIFFERENTIAL<br/>+1 pinned source<br/>proved"}
+  n40 --> r41
+  n11 --> r41
+  r41 --> n53
+  r42{"AND<br/>DERIVE-JONES-REFLECTION-ZERO-<br/>EULER<br/>+1 pinned source<br/>proved"}
   class r42 proved
-  r42 --> n0
-  r43{"AND<br/>DERIVE-JONES-STRONG-INVERSION-<br/>CRITERION<br/>+3 pinned sources<br/>proved"}
+  n11 --> r42
+  n14 --> r42
+  r42 --> n23
+  r43{"AND<br/>DERIVE-JONES-SEVEN-BRAID-<br/>EXCLUSION<br/>+2 pinned sources<br/>proved"}
   class r43 proved
-  r43 --> n10
-  r44{"AND<br/>DERIVE-JONES-TWIST-GENUS-COST<br/>+1 omitted proof premise<br/>proved"}
+  n11 --> r43
+  n14 --> r43
+  r43 --> n24
+  r44{"AND<br/>DERIVE-JONES-SMALL-BRANCH-<br/>BRAID<br/>proved"}
   class r44 proved
-  n59 --> r44
   n38 --> r44
-  n17 --> r44
-  n35 --> r44
-  r44 --> n63
-  r45{"AND<br/>DERIVE-JONES-TWIST-TOP-RANK<br/>+1 pinned source<br/>proved"}
+  r44 --> n44
+  r45{"AND<br/>DERIVE-JONES-SPLIT-COMPONENT-<br/>RANKS<br/>+1 omitted proof premise<br/>proved"}
   class r45 proved
-  n50 --> r45
-  n5 --> r45
-  n38 --> r45
-  n35 --> r45
-  n10 --> r45
-  r45 --> n59
-  r46{"AND<br/>DERIVE-JONES-UNKNOT-BAND-<br/>SKEIN-TRANSFER<br/>+2 pinned sources<br/>proved"}
+  r45 --> n29
+  r46{"AND<br/>DERIVE-JONES-SPLIT-FIRST-<br/>DIFFERENTIAL<br/>+1 pinned source<br/>proved"}
   class r46 proved
-  r46 --> n13
-  r47{"AND<br/>DERIVE-JONES-UNKNOTTING-TOP-<br/>RANK<br/>+2 pinned sources<br/>proved"}
+  r46 --> n0
+  r47{"AND<br/>DERIVE-JONES-STRONG-INVERSION-<br/>CRITERION<br/>+3 pinned sources<br/>proved"}
   class r47 proved
-  n8 --> r47
-  r47 --> n18
-  r48{"AND<br/>DERIVE-JONES-WATSON-<br/>CANCELLATION-BOUNDS<br/>+2 pinned sources<br/>proved"}
+  r47 --> n11
+  r48{"AND<br/>DERIVE-JONES-TWIST-GENUS-COST<br/>+1 omitted proof premise<br/>proved"}
   class r48 proved
-  r48 --> n15
-  r49{"AND<br/>DERIVE-JONES-WATSON-COMPONENT-<br/>ALEXANDER<br/>proved"}
+  n62 --> r48
+  n40 --> r48
+  n17 --> r48
+  n38 --> r48
+  r48 --> n66
+  r49{"AND<br/>DERIVE-JONES-TWIST-TOP-RANK<br/>+1 pinned source<br/>proved"}
   class r49 proved
-  n35 --> r49
-  n25 --> r49
-  n27 --> r49
-  r49 --> n42
-  r50{"AND<br/>DERIVE-JONES-WATSON-<br/>CONCATENATION<br/>+1 pinned source<br/>proved"}
+  n53 --> r49
+  n5 --> r49
+  n40 --> r49
+  n38 --> r49
+  n11 --> r49
+  r49 --> n62
+  r50{"AND<br/>DERIVE-JONES-UNKNOT-BAND-<br/>SKEIN-TRANSFER<br/>+2 pinned sources<br/>proved"}
   class r50 proved
-  n14 --> r50
-  n15 --> r50
-  r50 --> n29
-  r51{"AND<br/>DERIVE-JONES-WATSON-FLOER-<br/>BOUND<br/>+1 pinned source<br/>proved"}
+  r50 --> n14
+  r51{"AND<br/>DERIVE-JONES-UNKNOTTING-TOP-<br/>RANK<br/>+2 pinned sources<br/>proved"}
   class r51 proved
-  n3 --> r51
-  n35 --> r51
-  r51 --> n43
-  r52{"AND<br/>DERIVE-JONES-WATSON-HALF-RANK<br/>+1 omitted proof premise<br/>proved"}
+  n9 --> r51
+  r51 --> n19
+  r52{"AND<br/>DERIVE-JONES-WATSON-<br/>CANCELLATION-BOUNDS<br/>+2 pinned sources<br/>proved"}
   class r52 proved
-  n15 --> r52
-  r52 --> n34
-  r53{"AND<br/>DERIVE-JONES-WATSON-MODEL-<br/>COMPONENTS<br/>+1 pinned source<br/>proved"}
+  r52 --> n16
+  r53{"AND<br/>DERIVE-JONES-WATSON-COMPONENT-<br/>ALEXANDER<br/>proved"}
   class r53 proved
-  n14 --> r53
-  r53 --> n25
-  r54{"AND<br/>DERIVE-JONES-WATSON-MODEL-<br/>EXCLUSION<br/>+1 pinned source<br/>proved"}
+  n38 --> r53
+  n27 --> r53
+  n29 --> r53
+  r53 --> n45
+  r54{"AND<br/>DERIVE-JONES-WATSON-<br/>CONCATENATION<br/>+1 pinned source<br/>proved"}
   class r54 proved
-  n0 --> r54
-  n25 --> r54
-  n3 --> r54
-  n42 --> r54
-  n26 --> r54
-  r54 --> n53
-  r55{"AND<br/>DERIVE-JONES-WATSON-RANK-<br/>SIXTEEN<br/>proved"}
+  n15 --> r54
+  n16 --> r54
+  r54 --> n31
+  r55{"AND<br/>DERIVE-JONES-WATSON-FLOER-<br/>BOUND<br/>+1 pinned source<br/>proved"}
   class r55 proved
-  n17 --> r55
-  n10 --> r55
-  n15 --> r55
-  r55 --> n32
-  r56{"AND<br/>DERIVE-JONES-WATSON-RANK-<br/>TWELVE<br/>+1 omitted proof premise<br/>proved"}
+  n3 --> r55
+  n38 --> r55
+  r55 --> n46
+  r56{"AND<br/>DERIVE-JONES-WATSON-HALF-RANK<br/>+1 omitted proof premise<br/>proved"}
   class r56 proved
-  n34 --> r56
-  n26 --> r56
-  n15 --> r56
-  r56 --> n40
-  r57{"AND<br/>DERIVE-JONES-WATSON-RANK-<br/>TWENTY-FOUR<br/>proved"}
+  n16 --> r56
+  r56 --> n37
+  r57{"AND<br/>DERIVE-JONES-WATSON-MODEL-<br/>COMPONENTS<br/>+1 pinned source<br/>proved"}
   class r57 proved
-  n18 --> r57
-  n38 --> r57
-  n69 --> r57
-  n68 --> r57
-  n61 --> r57
   n15 --> r57
-  r57 --> n75
-  r58{"AND<br/>DERIVE-JONES-WATSON-SMALL-<br/>COMPONENTS<br/>+1 omitted proof premise<br/>proved"}
+  r57 --> n27
+  r58{"AND<br/>DERIVE-JONES-WATSON-MODEL-<br/>EXCLUSION<br/>+1 pinned source<br/>proved"}
   class r58 proved
+  n0 --> r58
   n27 --> r58
-  n10 --> r58
-  n15 --> r58
-  r58 --> n35
-  r59{"AND<br/>DERIVE-JONES-WATSON-TWO-<br/>UNKNOTS<br/>+2 pinned sources<br/>proved"}
+  n3 --> r58
+  n45 --> r58
+  n28 --> r58
+  r58 --> n56
+  r59{"AND<br/>DERIVE-JONES-WATSON-RANK-<br/>SIXTEEN<br/>proved"}
   class r59 proved
-  n43 --> r59
-  n42 --> r59
-  n2 --> r59
-  r59 --> n54
-  r60{"AND<br/>DERIVE-JONES-WATSON-TWO-<br/>UNKNOTS-THROUGH-TWENTY<br/>+1 omitted proof premise<br/>proved"}
+  n17 --> r59
+  n11 --> r59
+  n16 --> r59
+  r59 --> n34
+  r60{"AND<br/>DERIVE-JONES-WATSON-RANK-<br/>TWELVE<br/>+1 omitted proof premise<br/>proved"}
   class r60 proved
-  n38 --> r60
-  n35 --> r60
-  n42 --> r60
-  n3 --> r60
-  n2 --> r60
-  r60 --> n61
-  r61{"AND<br/>DERIVE-JONES-WRAPPING-DESCENT<br/>proved"}
+  n37 --> r60
+  n28 --> r60
+  n16 --> r60
+  r60 --> n43
+  r61{"AND<br/>DERIVE-JONES-WATSON-RANK-<br/>TWENTY-FOUR<br/>proved"}
   class r61 proved
-  n28 --> r61
-  n32 --> r61
-  n13 --> r61
-  r61 --> n39
-  r62{"AND<br/>DERIVE-JONES-WRAPPING-TWO-<br/>SATELLITES<br/>+1 pinned source<br/>proved"}
+  n19 --> r61
+  n40 --> r61
+  n70 --> r61
+  n69 --> r61
+  n64 --> r61
+  n16 --> r61
+  r61 --> n76
+  r62{"AND<br/>DERIVE-JONES-WATSON-SMALL-<br/>COMPONENTS<br/>+1 omitted proof premise<br/>proved"}
   class r62 proved
-  n28 --> r62
   n29 --> r62
-  n43 --> r62
-  n3 --> r62
-  r62 --> n55
-  r63{"AND<br/>DERIVE-JONES-Y2-NEIGHBOR-<br/>TORSION<br/>+1 pinned source<br/>proved"}
+  n11 --> r62
+  n16 --> r62
+  r62 --> n38
+  r63{"AND<br/>DERIVE-JONES-WATSON-TWO-<br/>UNKNOTS<br/>+2 pinned sources<br/>proved"}
   class r63 proved
-  n78 --> r63
-  n32 --> r63
-  r63 --> n79
-  r64{"AND<br/>DERIVE-JONES-Y2-ORDINARY-LIFTS<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
+  n46 --> r63
+  n45 --> r63
+  n2 --> r63
+  r63 --> n57
+  r64{"AND<br/>DERIVE-JONES-WATSON-TWO-<br/>UNKNOTS-THROUGH-TWENTY<br/>+1 omitted proof premise<br/>proved"}
   class r64 proved
-  n74 --> r64
-  n33 --> r64
-  n0 --> r64
-  r64 --> n78
-  r65{"AND<br/>SOURCE-ROUTE-MRC-A6-AFFINE-<br/>EXAMPLES<br/>+2 omitted proof premises<br/>proved"}
+  n40 --> r64
+  n38 --> r64
+  n45 --> r64
+  n3 --> r64
+  n2 --> r64
+  r64 --> n64
+  r65{"AND<br/>DERIVE-JONES-WRAPPING-DESCENT<br/>proved"}
   class r65 proved
-  r65 --> n45
-  r66{"AND<br/>SOURCE-ROUTE-MRC-A6-COVER-<br/>TOPOLOGY<br/>+3 omitted proof premises<br/>proved"}
+  n30 --> r65
+  n34 --> r65
+  n14 --> r65
+  r65 --> n41
+  r66{"AND<br/>DERIVE-JONES-WRAPPING-TWO-<br/>SATELLITES<br/>+1 pinned source<br/>proved"}
   class r66 proved
-  r66 --> n48
-  r67{"AND<br/>SOURCE-ROUTE-MRC-A6-RANK-<br/>THREE-AUGMENTATIONS<br/>+3 omitted proof premises<br/>proved"}
+  n30 --> r66
+  n31 --> r66
+  n46 --> r66
+  n3 --> r66
+  r66 --> n58
+  r67{"AND<br/>DERIVE-JONES-Y2-NEIGHBOR-<br/>TORSION<br/>+1 pinned source<br/>proved"}
   class r67 proved
-  r67 --> n65
-  r68{"AND<br/>SOURCE-ROUTE-MRC-A7-BINARY-<br/>EXAMPLES<br/>+2 omitted proof premises<br/>proved"}
+  n79 --> r67
+  n34 --> r67
+  r67 --> n80
+  r68{"AND<br/>DERIVE-JONES-Y2-ORDINARY-LIFTS<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r68 proved
-  r68 --> n46
-  r69{"AND<br/>SOURCE-ROUTE-MRC-A8-SIMPLE-<br/>QUOTIENTS<br/>+3 omitted proof premises<br/>proved"}
+  n75 --> r68
+  n36 --> r68
+  n0 --> r68
+  r68 --> n79
+  r69{"AND<br/>SOURCE-ROUTE-MRC-A6-AFFINE-<br/>EXAMPLES<br/>+2 omitted proof premises<br/>proved"}
   class r69 proved
-  r69 --> n47
-  r70{"AND<br/>SOURCE-ROUTE-MRC-ALL-<br/>PARAMETER-HYPERBOLIC-DOUBLE-<br/>COVERS<br/>+12 omitted proof premises<br/>proved"}
+  r69 --> n48
+  r70{"AND<br/>SOURCE-ROUTE-MRC-A6-COVER-<br/>TOPOLOGY<br/>+3 omitted proof premises<br/>proved"}
   class r70 proved
-  r70 --> n71
-  r71{"AND<br/>SOURCE-ROUTE-MRC-ALT-PRIME-<br/>FAMILIES<br/>+9 omitted proof premises<br/>proved"}
+  r70 --> n51
+  r71{"AND<br/>SOURCE-ROUTE-MRC-A6-RANK-<br/>THREE-AUGMENTATIONS<br/>+3 omitted proof premises<br/>proved"}
   class r71 proved
-  r71 --> n64
-  r72{"AND<br/>ALL-COVERS-ALTERNATIVE-<br/>COFINITE-PRINCIPAL<br/>+3 omitted proof premises<br/>proved"}
+  r71 --> n68
+  r72{"AND<br/>SOURCE-ROUTE-MRC-A7-BINARY-<br/>EXAMPLES<br/>+2 omitted proof premises<br/>proved"}
   class r72 proved
-  r72 --> n76
-  r73{"AND<br/>SOURCE-ROUTE-MRC-COFINITE-<br/>PRIME-FAMILY-NONGRAPH<br/>+10 omitted proof premises<br/>proved"}
+  r72 --> n49
+  r73{"AND<br/>SOURCE-ROUTE-MRC-A8-SIMPLE-<br/>QUOTIENTS<br/>+3 omitted proof premises<br/>proved"}
   class r73 proved
-  r73 --> n76
-  r74{"AND<br/>DERIVE-MRC-COHOMOLOGY-<br/>IRREDUCIBLE-FACTOR-REDUCTION<br/>+1 pinned source<br/>+5 omitted proof premises<br/>proved"}
+  r73 --> n50
+  r74{"AND<br/>SOURCE-ROUTE-MRC-ALL-<br/>PARAMETER-HYPERBOLIC-DOUBLE-<br/>COVERS<br/>+12 omitted proof premises<br/>proved"}
   class r74 proved
-  r74 --> n56
-  r75{"AND<br/>DERIVE-MRC-COMPLETE-PROTECTED-<br/>DT-COLORING-BARRIER<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
+  r74 --> n72
+  r75{"AND<br/>SOURCE-ROUTE-MRC-ALT-PRIME-<br/>FAMILIES<br/>+9 omitted proof premises<br/>proved"}
   class r75 proved
-  n30 --> r75
-  r75 --> n57
-  r76{"AND<br/>SOURCE-ROUTE-MRC-COVER-BOUNDS<br/>+1 pinned source<br/>+6 omitted proof premises<br/>proved"}
+  r75 --> n67
+  r76{"AND<br/>ALL-COVERS-ALTERNATIVE-<br/>COFINITE-PRINCIPAL<br/>+3 omitted proof premises<br/>proved"}
   class r76 proved
-  r76 --> n44
-  r77{"AND<br/>MRC-EVERY-PROTECTED-FAMILY-<br/>MEMBER-PRIME-PROOF<br/>+3 omitted proof premises<br/>proved"}
+  r76 --> n77
+  r77{"AND<br/>SOURCE-ROUTE-MRC-COFINITE-<br/>PRIME-FAMILY-NONGRAPH<br/>+10 omitted proof premises<br/>proved"}
   class r77 proved
-  r77 --> n60
-  r78{"AND<br/>SOURCE-ROUTE-MRC-FINITE-<br/>AFFINE-COVER-REALIZATION<br/>+1 omitted proof premise<br/>proved"}
+  r77 --> n77
+  r78{"AND<br/>DERIVE-MRC-COHOMOLOGY-<br/>IRREDUCIBLE-FACTOR-REDUCTION<br/>+1 pinned source<br/>+5 omitted proof premises<br/>proved"}
   class r78 proved
-  r78 --> n36
-  r79{"AND<br/>SOURCE-ROUTE-MRC-FINITE-<br/>COMPLEX-AUGMENTATION-<br/>DOMINATION<br/>+8 omitted proof premises<br/>proved"}
+  r78 --> n59
+  r79{"AND<br/>DERIVE-MRC-COMPLETE-PROTECTED-<br/>DT-COLORING-BARRIER<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r79 proved
-  r79 --> n80
-  r80{"AND<br/>SOURCE-ROUTE-MRC-FINITE-<br/>COMPLEX-REFLECTION-BOUNDARY<br/>+3 omitted proof premises<br/>proved"}
+  n32 --> r79
+  r79 --> n60
+  r80{"AND<br/>SOURCE-ROUTE-MRC-COVER-BOUNDS<br/>+1 pinned source<br/>+6 omitted proof premises<br/>proved"}
   class r80 proved
-  r80 --> n67
-  r81{"AND<br/>SOURCE-ROUTE-MRC-FINITE-THREE-<br/>DIMENSIONAL-LIFTS<br/>+5 omitted proof premises<br/>proved"}
+  r80 --> n47
+  r81{"AND<br/>MRC-EVERY-PROTECTED-FAMILY-<br/>MEMBER-PRIME-PROOF<br/>+3 omitted proof premises<br/>proved"}
   class r81 proved
-  r81 --> n66
+  r81 --> n63
   r82{"AND<br/>DERIVE-MRC-EXACT-STABILIZER-<br/>MOBILE-DECOMPOSITION<br/>+1 pinned source<br/>proved"}
   class r82 proved
-  r82 --> n31
+  r82 --> n33
   classDef proved fill:#e6f4ea,stroke:#2e7d32
   classDef conditional fill:#fff8e1,stroke:#a66b00
   classDef open fill:#fff4e5,stroke:#bf6a00
@@ -9232,7 +9243,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 81 statements and 83 routes (862 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 81 statements and 83 routes (872 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

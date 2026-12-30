@@ -22,7 +22,12 @@ with \(z=-t\). Write \(n(\beta)=\operatorname{tr}N(\beta)(-1)\).
 * **If the changed crossing is visible in the four-braid**, apply
   a different test to its smoothing braid \(L\). The trace difference
   \(|2-n(L)|\) must be a square. The cases \(n(L)=2,1\) force two
-  unknots. The proof uses the same faithfulness input.
+  unknots. The [integral and arc tests](FOUR_BRAID_ARC_RIGIDITY.md)
+  also give detection when the trace changes by at most one on
+  inserting the crossing, by two at smoothing writhe zero, and
+  for a family of arc pairs with no
+  bound on the hyperbolic trace. The geometric conclusions use the
+  same faithfulness input.
 * [Long powers in the folding kernel](FOUR_BRAID_BAND_POWERS.md)
   give an explicit class of unknotting-number-one knots with nonunit
   Jones polynomial. They also show that arbitrarily many prescribed
@@ -334,25 +339,73 @@ Compare \(LB\) with \(A^\epsilon C^\eta B\). Directly this gives
  \det(I-M(L))=0,\qquad
  \det(I-M(LB))=t^{u/2-1}(1+t)(1+t^2).
 \]
-At \(-1\) the vector \(e=(1,0,1)^T\) is fixed and the quotient via
-\((x,y,z)\mapsto(x-z,y)\) gives \(N(-1)\). Assume \(n(L)\ne2\),
-so 1 is a simple eigenvalue. Choose a column \(v(t)\) of
-\(\operatorname{adj}(I-M(L))\) nonzero there, with \(v(-1)=a e\)
-for some nonzero integer \(a\). On the nearby unit circle
-\(e^*H=(1,-1,1)\), so \(v^*Hv\to2a^2\) by expanding about \(ae\)
-(the pole of \(H\) is simple). Also \(q^*Hv\to b\in\mathbb Z\),
-by dividing the vanishing Laurent numerator by \(1+t\).
 
-The adjugate on that arc is the orthogonal projection onto \(v\)
-times the product \(\kappa\) of \(1-\lambda\) for the two other
-eigenvalues, since the orthogonal complement is invariant. Thus
-\(\kappa\to2-n(L)\). The rank-one determinant update gives
+### The integral adjugate
+
+Keep the full identities over \(R=\mathbb Z[t^{\pm1}]\), with
+\(\bar t=t^{-1}\) and star denoting conjugate transpose. Write
 \[
- \frac{\det(I-M(LB))}{1+t}=\kappa\frac{|q^*Hv|^2}{v^*Hv}.
+ P=1+t,\quad G=PH,\quad D=\det G=P(1+t^2),\quad
+ T=t^{u/2-1},\quad J=\operatorname{adj}(I-M(L)).
 \]
-Taking limits gives \(2(-1)^{u/2-1}=(2-n(L))b^2/(2a^2)\).
-In particular \(b\ne0\), and an integer which is a rational square
-is an integer square. This proves (3).
+There is a unique fixed row \(w\) with \(wq=1\), and it is integral.
+In fact
+\[
+             J=T\,v w,\qquad v=\operatorname{adj}(G)w^*,
+             \qquad Gv=Dw^*.                                    \tag{4}
+\]
+If \(c_0\) is the gcd of the entries of \(v\), the primitive
+factorization is \(J=T c_0(v/c_0)w\). The content \(c_0\) divides
+\(D\), the primitive right evaluation is \(q^*G(v/c_0)=D/c_0\),
+and the primitive left evaluation is 1. Thus the two factors of
+\(D\) are distributed without overlap between the scalar and the
+right evaluation. This holds even when the specialization at
+\(-1\) has higher nullity.
+
+Indeed \(M(B)=I-qq^*G\) gives
+\[
+             q^*GJq=\det(I-M(LB))=TD
+\]
+by the rank-one update and \(JM(L)=J\). In particular \(I-M(L)\)
+has rank two over \(\mathbb Q(t)\). Choose a primitive right
+fixed column \(x\), and let \(g\) be the gcd of the entries of
+\(Gx\). Multiplying by the adjugate shows \(g\mid D\). Invariance
+\(M(L)^*G M(L)=G\) and \(G^*=t^{-1}G\) give the primitive left
+row \((Gx)^*/\bar g\). Thus
+\[
+                 J=c\, x (Gx)^*/\bar g,\qquad c\in R.
+\]
+The two lines give this formula over the field, and no prime can
+remain in a denominator because each primitive vector has an entry
+coprime to that prime. This uses unique factorization, without a
+Bézout assumption.
+
+Put \(z=q^*Gx\). Then \(g\mid z\) and
+\(c z\bar z=TD\bar g\). Away from the primes of \(D\) all the
+valuations of \(z,c\) vanish. At either self-reciprocal prime of
+\(D\) the valuations satisfy
+\(\nu(c)+2\nu(z)=1+\nu(g)\), with \(\nu(z)\ge\nu(g)\).
+Thus \(z\) and \(g\) are associates. Taking \(w=(Gx)^*/\bar z\)
+gives the claimed integral normalization. Now \(v=Dx/z\) and
+the determinant fixes the scalar in (4). In particular both
+determinant identities alone suffice for (4).
+
+At \(-1\), \(e=(1,0,1)^t\) is fixed, the quotient by \(e\) via
+\((x_1,x_2,x_3)\mapsto(x_1-x_3,x_2)\) gives \(N(-1)\), and
+\(\operatorname{adj}(G)(-1)=ee^t\). Hence taking traces in (4)
+gives (3) directly with \(s=w(-1)e\), including \(s=0\).
+
+There is also a Laurent norm test using only the smoothing fold.
+Set \(r=u/2,\ c_t=t+t^{-1},\ d=1+c_t\). Then
+\[
+ K=t^{-r}\operatorname{tr}J
+ =w\,t^{-1}\operatorname{adj}(G)w^*
+ =c_t+2+\frac{t^{-r}\operatorname{tr}N(L)-(t^r+t^{-r})}{d}.       \tag{5}
+\]
+Indeed \(\operatorname{tr}J=2-\operatorname{tr}M(L)+t^u\) by
+the eigenvalue 1. Compare the smoothing traces with the same
+two-letter unlink as above. The last equality of (5) uses the
+Jones condition in addition to the determinants.
 
 Every square actually occurs on trivial pairs. Take
 \(L=A^\epsilon B^s C B^{-s}, X=B\), with \(\epsilon=\pm1\),
@@ -779,6 +832,8 @@ It remains to exclude an essential unknotting crossing for a solution
 of (2) with a surviving parabolic or primitive hyperbolic fold.
 For a visible crossing (3) still leaves \(n(L)=2+s^2\) with
 \(|s|\ge1\) or \(n(L)=2-s^2\) with \(|s|\ge2\).
+The [arc restrictions](FOUR_BRAID_ARC_RIGIDITY.md) further require
+\(|n(LX)-n(L)|\ge2\) (at least three for \(u=0\)) and exclude the indicated family of arc pairs.
 A crossing on another diagram supplies no such smoothing braid.
 In particular, one would need a way to control the position of the
 band relative to the braid axis, or an obstruction on the original

@@ -98939,6 +98939,78 @@
           "graph_scope_note": "For a four-braid L of writhe 0 or ±2 and a positive half twist X, if LX and LX⁻¹ close to unit-Jones knots and tr N(L)(−1) is 1 or 2, both are unknots. This concerns the smoothing of a crossing visible on four strands."
         },
         {
+          "id": "JONES-FOUR-BRAID-LAURENT-ADJUGATE",
+          "title": "Integral adjugate at a visible crossing",
+          "state": "proved",
+          "scope": "For L of writhe u=0,±2 and X=B, the smoothing and positive-neighbor determinant identities force an integral fixed row w with we₂=1 and adj(I−M(L))=t^(u/2−1) adj((1+t)H) w* w. The right content divides (1+t)(1+t²), with complementary primitive evaluation. For two unit-Jones knot closures the smoothing fold gives the norm (5).",
+          "canonical_source": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
+          "checker": "jones-unknot/verify_four_braid_arcs.py",
+          "artifact_hash": "sha256:81f87176856e253cee7ef46327c583fb80ddbf8f6a641bdf2d4cb090c40dec33",
+          "evidence": [],
+          "proof_type": "written proof with symbolic controls",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal symbolic checks in Python 3.12.3 with SymPy 1.14.0. The determinant arguments do not require faithfulness.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For L of writhe u=0,±2 and X=B, the smoothing and positive-neighbor determinant identities force an integral fixed row w with we₂=1 and adj(I−M(L))=t^(u/2−1) adj((1+t)H) w* w. The right content divides (1+t)(1+t²), with complementary primitive evaluation. For two unit-Jones knot closures the smoothing fold gives the norm (5)."
+        },
+        {
+          "id": "JONES-FOUR-BRAID-DETERMINANT-LIMIT",
+          "title": "Essential crossings satisfying both Laurent determinants",
+          "state": "proved",
+          "scope": "The visible writhe-zero family W=(AC)ʲ, L=W⁻¹ A⁻¹BC W B⁻¹, j≥2, has unknot and nonunit-Jones neighbors, the two unknot determinants, a primitive adjugate and n(L)=2+(2j+1)². A writhe-two example even matches the full fold of a trivial pair up to simultaneous conjugation.",
+          "canonical_source": "jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md",
+          "checker": "jones-unknot/verify_four_braid_arcs.py",
+          "artifact_hash": "sha256:81f87176856e253cee7ef46327c583fb80ddbf8f6a641bdf2d4cb090c40dec33",
+          "evidence": [],
+          "proof_type": "written proof with symbolic controls",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal symbolic checks in Python 3.12.3 with SymPy 1.14.0. The determinant arguments do not require faithfulness.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "The visible writhe-zero family W=(AC)ʲ, L=W⁻¹ A⁻¹BC W B⁻¹, j≥2, has unknot and nonunit-Jones neighbors, the two unknot determinants, a primitive adjugate and n(L)=2+(2j+1)². A writhe-two example even matches the full fold of a trivial pair up to simultaneous conjugation."
+        },
+        {
+          "id": "JONES-FOUR-BRAID-TRACE-SIX-PELL",
+          "title": "An integral centralizer argument at folded smoothing trace six",
+          "state": "proved",
+          "scope": "For a four-braid L of writhe zero, X a positive half twist and both LX and LX⁻¹ closing to unit-Jones knots, |n(LX)−n(L)|=2 implies n(L)=6 and both knots are unknots. After possibly inverting L the pair is conjugate to (A⁻¹B²CB⁻²,B).",
+          "canonical_source": "jones-unknot/FOUR_BRAID_PELL.md",
+          "checker": "jones-unknot/verify_four_braid_pell.py",
+          "artifact_hash": "sha256:3e5f7d15c62cbda0ab96cc3967580e50273bc0aadfcb22ad9132e26b6fb5a166",
+          "evidence": [],
+          "proof_type": "written proof with symbolic controls",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal symbolic checks in Python 3.12.3 with SymPy 1.14.0. Uses generic four-strand faithfulness from Bharathram, Birman and Brendle v2.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For a four-braid L of writhe zero, X a positive half twist and both LX and LX⁻¹ closing to unit-Jones knots, |n(LX)−n(L)|=2 implies n(L)=6 and both knots are unknots. After possibly inverting L the pair is conjugate to (A⁻¹B²CB⁻²,B)."
+        },
+        {
+          "id": "JONES-FOUR-BRAID-ARC-RIGIDITY",
+          "title": "Detection by the folded trace change and the crossing arc",
+          "state": "proved",
+          "scope": "For four-braid unit-Jones knot neighbors LX and LX⁻¹ with X a positive half twist and w(L)=0,±2, both are unknots if ρ=|n(LX)−n(L)|≤1, if ρ=2 and w(L)=0, or if (X,LXL⁻¹) is conjugate to (A,BᵇCB⁻ᵇ) for any integer b. At w(L)=2,ρ=2 an essential change requires n(L)=−14 and cancellation in the lifted intersection of arcs with distinct endpoints.",
+          "canonical_source": "jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md",
+          "checker": "jones-unknot/verify_four_braid_arcs.py",
+          "artifact_hash": "sha256:81f87176856e253cee7ef46327c583fb80ddbf8f6a641bdf2d4cb090c40dec33",
+          "evidence": [],
+          "proof_type": "written proof with symbolic controls",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal symbolic checks in Python 3.12.3 with SymPy 1.14.0. Uses generic four-strand faithfulness from Bharathram, Birman and Brendle v2.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For four-braid unit-Jones knot neighbors LX and LX⁻¹ with X a positive half twist and w(L)=0,±2, both are unknots if ρ=|n(LX)−n(L)|≤1, if ρ=2 and w(L)=0, or if (X,LXL⁻¹) is conjugate to (A,BᵇCB⁻ᵇ) for any integer b. At w(L)=2,ρ=2 an essential change requires n(L)=−14 and cancellation in the lifted intersection of arcs with distinct endpoints."
+        },
+        {
           "id": "JONES-FOUR-BRAID-BAND-POWERS",
           "title": "Jones degree for a conjugated unknotting crossing",
           "state": "proved",
@@ -100384,6 +100456,12 @@
           "source": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md"
         },
         {
+          "node": "GAP-JONES-FOUR-BRAID-VISIBLE-CROSSING",
+          "kind": "mathematical",
+          "question": "Can a visible four-braid crossing change the unknot to a nontrivial unit-Jones knot? At folded trace change two the remaining case up to mirror has smoothing writhe 2, trace −14 and cancellations in the arc intersection polynomial.",
+          "source": "jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md"
+        },
+        {
           "node": "GAP-JONES-NONZERO-FLOER-SLOPE",
           "kind": "mathematical",
           "question": "Can an actual preferred quotient with positive Watson rank and zero integer Watson Euler polynomial have nonzero Floer slope? Equivalently, can the four pointed Hopf maps from the meridian have combined rank zero or eight?",
@@ -100466,6 +100544,7 @@
         "GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT",
         "GAP-JONES-NONSPLIT-UNKNOT-BAND",
         "GAP-JONES-FOUR-BRAID-UNKNOTTING-ONE",
+        "GAP-JONES-FOUR-BRAID-VISIBLE-CROSSING",
         "GAP-JONES-NONZERO-FLOER-SLOPE",
         "GAP-MRC-INTERLEAVED-PLAT-THREE-MERIDIAN-TUPLE",
         "GAP-MRC-PROTECTED-UNIT-IDEAL",
@@ -395262,7 +395341,7 @@
         "sources": [
           {
             "path": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
-            "sha256": "b6b82583e96ad06e9a36d99380902faf2e317561712b47cf7a0c8f7e8a7ff5e3",
+            "sha256": "1785ca2ab66bc032b9b54510b00acb11ee036de27b67af770250387c2bbff510",
             "locator": "Which data survive twisting?"
           }
         ]
@@ -395279,7 +395358,7 @@
         "sources": [
           {
             "path": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
-            "sha256": "b6b82583e96ad06e9a36d99380902faf2e317561712b47cf7a0c8f7e8a7ff5e3",
+            "sha256": "1785ca2ab66bc032b9b54510b00acb11ee036de27b67af770250387c2bbff510",
             "locator": "Which data survive twisting?"
           }
         ]
@@ -395296,7 +395375,7 @@
         "sources": [
           {
             "path": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
-            "sha256": "b6b82583e96ad06e9a36d99380902faf2e317561712b47cf7a0c8f7e8a7ff5e3",
+            "sha256": "1785ca2ab66bc032b9b54510b00acb11ee036de27b67af770250387c2bbff510",
             "locator": "The integral form of the fold"
           }
         ]
@@ -395313,7 +395392,7 @@
         "sources": [
           {
             "path": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
-            "sha256": "b6b82583e96ad06e9a36d99380902faf2e317561712b47cf7a0c8f7e8a7ff5e3",
+            "sha256": "1785ca2ab66bc032b9b54510b00acb11ee036de27b67af770250387c2bbff510",
             "locator": "Consequences for normal forms"
           }
         ]
@@ -395330,7 +395409,7 @@
         "sources": [
           {
             "path": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
-            "sha256": "b6b82583e96ad06e9a36d99380902faf2e317561712b47cf7a0c8f7e8a7ff5e3",
+            "sha256": "1785ca2ab66bc032b9b54510b00acb11ee036de27b67af770250387c2bbff510",
             "locator": "Lifting matrix relations"
           }
         ]
@@ -395386,7 +395465,7 @@
         "sources": [
           {
             "path": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
-            "sha256": "b6b82583e96ad06e9a36d99380902faf2e317561712b47cf7a0c8f7e8a7ff5e3",
+            "sha256": "1785ca2ab66bc032b9b54510b00acb11ee036de27b67af770250387c2bbff510",
             "locator": "Which data survive twisting?, degree argument"
           }
         ]
@@ -395403,10 +395482,120 @@
         "sources": [
           {
             "path": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
-            "sha256": "b6b82583e96ad06e9a36d99380902faf2e317561712b47cf7a0c8f7e8a7ff5e3",
+            "sha256": "1785ca2ab66bc032b9b54510b00acb11ee036de27b67af770250387c2bbff510",
             "locator": "A square at a visible crossing"
           }
         ]
+      },
+      {
+        "id": "JONES-HALF-TWIST-ARCS",
+        "kind": "source",
+        "title": "Half twists and their supporting arcs",
+        "scope": "Bell–Margalit v2, Lemmas 4.8 and 4.9 and following remark. In B₄ distinct commuting positive half twists have disjoint supporting two-curves. Distinct positive half twists satisfying the braid relation have adjacent arcs.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md",
+            "sha256": "3ee66c5bcd755116234b9fa15bed5258d4886ac80a35541dbaa9cdb706540088",
+            "locator": "From small trace changes to actual arcs"
+          }
+        ]
+      },
+      {
+        "id": "JONES-FIGURE-EIGHT-INSERTION",
+        "kind": "source",
+        "title": "Half twists in the total-winding cover",
+        "scope": "Bigelow, proof of Theorem 1.4, Figures 1 and 2. A lifted half twist inserts the lifted figure eight of the supporting arc at a transverse passage, with deck shift and orientation.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md",
+            "sha256": "3ee66c5bcd755116234b9fa15bed5258d4886ac80a35541dbaa9cdb706540088",
+            "locator": "Intersection numbers and cancellation, (12)"
+          }
+        ]
+      },
+      {
+        "id": "JONES-FOLDING-KERNEL-CENTRALIZERS",
+        "kind": "source",
+        "title": "Centralizers in the four-strand folding kernel",
+        "scope": "The free folding kernel and action (V3) give the two-generator fixed subgroups for A and B. An element commuting with A and folding to Aʲ has the stated normal form in A,C,hCh⁻¹.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
+            "sha256": "1785ca2ab66bc032b9b54510b00acb11ee036de27b67af770250387c2bbff510",
+            "locator": "Lifting matrix relations, Smoothing exponent zero and The case of folded smoothing trace one"
+          }
+        ]
+      },
+      {
+        "id": "JONES-ARC-MATRIX-IDENTITIES",
+        "kind": "source",
+        "title": "Laurent identities for ordered pairs of arcs",
+        "scope": "Exact products for two essential crossing constructions, the comparison braids with a symbolic middle power, Gram norms on the models, two phase corrections and the projection table.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/verify_four_braid_arcs.py",
+            "sha256": "81f87176856e253cee7ef46327c583fb80ddbf8f6a641bdf2d4cb090c40dec33",
+            "locator": "check_obstructions and check_arcs"
+          },
+          {
+            "path": "jones-unknot/verify_four_braid_bands.py",
+            "sha256": "98198d64427544849cb3693797f2d7b59d2dbcbdd89a577faef929013b0c8692",
+            "locator": "A, B, C, d, I, t and equal"
+          }
+        ]
+      },
+      {
+        "id": "JONES-PELL-MATRIX-IDENTITIES",
+        "kind": "source",
+        "title": "Trace-six centralizer word and polynomial Pell identities",
+        "scope": "Exact model matrices, a 23-letter word, trace and Pell identities and a separate control at t=7 for all 126 signed tuples of span 12.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/verify_four_braid_pell.py",
+            "sha256": "3e5f7d15c62cbda0ab96cc3967580e50273bc0aadfcb22ad9132e26b6fb5a166",
+            "locator": "check_model, check_pell and check_cyclic_words"
+          }
+        ]
+      },
+      {
+        "id": "GAP-JONES-FOUR-BRAID-VISIBLE-CROSSING",
+        "kind": "gap",
+        "title": "Unit Jones polynomial with a visible four-braid unknotting crossing",
+        "scope": "There is a four-braid L and a positive half twist X such that one of LX and LX⁻¹ closes to the unknot and the other closes to a nontrivial knot with Jones polynomial 1.",
+        "status": "open",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md",
+            "sha256": "3ee66c5bcd755116234b9fa15bed5258d4886ac80a35541dbaa9cdb706540088",
+            "locator": "The first remaining trace change and Remaining obligation"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "next_action": "At u=2 and ρ=2 decide whether the fold B² h A⁻⁶ and the integral Gram data permit a monomial equivariant intersection with at least three crossings. For ρ≥3 control pairs outside (6)."
       },
       {
         "id": "GAP-JONES-FOUR-BRAID-UNKNOTTING-ONE",
@@ -395420,13 +395609,13 @@
         "sources": [
           {
             "path": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
-            "sha256": "b6b82583e96ad06e9a36d99380902faf2e317561712b47cf7a0c8f7e8a7ff5e3",
+            "sha256": "1785ca2ab66bc032b9b54510b00acb11ee036de27b67af770250387c2bbff510",
             "locator": "Remaining obligation"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Control the band relative to a four-braid axis without assuming visibility. For visible crossings test folded smoothing traces 2+s² with |s|≥1 and 2−s² with |s|≥2."
+        "next_action": "Control the band relative to a four-braid axis without assuming visibility. The separate visible-crossing gap retains the arc and trace restrictions."
       },
       {
         "id": "JONES-FIFTH-ORBIT-SEARCH",
@@ -722733,7 +722922,7 @@
         "status": "proved",
         "proof": {
           "path": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
-          "sha256": "b6b82583e96ad06e9a36d99380902faf2e317561712b47cf7a0c8f7e8a7ff5e3",
+          "sha256": "1785ca2ab66bc032b9b54510b00acb11ee036de27b67af770250387c2bbff510",
           "locator": "Which data survive twisting? and (1)"
         },
         "dependency_coverage": "partial"
@@ -722749,7 +722938,7 @@
         "status": "proved",
         "proof": {
           "path": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
-          "sha256": "b6b82583e96ad06e9a36d99380902faf2e317561712b47cf7a0c8f7e8a7ff5e3",
+          "sha256": "1785ca2ab66bc032b9b54510b00acb11ee036de27b67af770250387c2bbff510",
           "locator": "The integral form of the fold, Consequences for normal forms and A square condition beyond cyclicity"
         },
         "dependency_coverage": "partial"
@@ -722765,7 +722954,7 @@
         "status": "proved",
         "proof": {
           "path": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
-          "sha256": "b6b82583e96ad06e9a36d99380902faf2e317561712b47cf7a0c8f7e8a7ff5e3",
+          "sha256": "1785ca2ab66bc032b9b54510b00acb11ee036de27b67af770250387c2bbff510",
           "locator": "Trace zero on the original braid and the palindrome argument after (V4)"
         },
         "dependency_coverage": "partial"
@@ -722782,8 +722971,111 @@
         "status": "proved",
         "proof": {
           "path": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
-          "sha256": "b6b82583e96ad06e9a36d99380902faf2e317561712b47cf7a0c8f7e8a7ff5e3",
+          "sha256": "1785ca2ab66bc032b9b54510b00acb11ee036de27b67af770250387c2bbff510",
           "locator": "A rigidity theorem for a visible crossing and The case of folded smoothing trace one"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-FOUR-BRAID-LAURENT-ADJUGATE",
+        "premises": [
+          "JONES-GENERIC-FOUR-BRAID-TRACE",
+          "JONES-ARC-MATRIX-IDENTITIES"
+        ],
+        "conclusion": "JONES-FOUR-BRAID-LAURENT-ADJUGATE",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
+          "sha256": "1785ca2ab66bc032b9b54510b00acb11ee036de27b67af770250387c2bbff510",
+          "locator": "A square at a visible crossing and The integral adjugate, (4)–(5)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-FOUR-BRAID-DETERMINANT-LIMIT",
+        "premises": [
+          "JONES-GENERIC-FOUR-BRAID-TRACE",
+          "JONES-FOUR-BRAID-LAURENT-ADJUGATE",
+          "JONES-ARC-MATRIX-IDENTITIES"
+        ],
+        "conclusion": "JONES-FOUR-BRAID-DETERMINANT-LIMIT",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md",
+          "sha256": "3ee66c5bcd755116234b9fa15bed5258d4886ac80a35541dbaa9cdb706540088",
+          "locator": "Why the determinant cannot force triviality"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-FOUR-BRAID-TRACE-SIX-PELL",
+        "premises": [
+          "JONES-GENERIC-FOUR-BRAID-TRACE",
+          "JONES-FOUR-POINT-INTERPOLATION",
+          "JONES-FOUR-BRAID-FOLD-RESTRICTIONS",
+          "JONES-GENERIC-BURAU-FAITHFULNESS",
+          "JONES-FOLDING-KERNEL-CENTRALIZERS",
+          "JONES-PELL-MATRIX-IDENTITIES"
+        ],
+        "conclusion": "JONES-FOUR-BRAID-TRACE-SIX-PELL",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/FOUR_BRAID_PELL.md",
+          "sha256": "086f3849e61a75186270382154f3d6c8e99adf3371252f99753379bcea4e7259",
+          "locator": "The model and the conjugating matrix through The remaining isometry"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-FOUR-BRAID-ARC-RIGIDITY",
+        "premises": [
+          "JONES-FOUR-BRAID-LAURENT-ADJUGATE",
+          "JONES-VISIBLE-SMOOTHING-SQUARE",
+          "JONES-GENERIC-FOUR-BRAID-TRACE",
+          "JONES-FOUR-POINT-INTERPOLATION",
+          "JONES-FOUR-BRAID-FOLD-RESTRICTIONS",
+          "JONES-FOUR-BRAID-VISIBLE-CROSSING",
+          "JONES-FOUR-BRAID-TRACE-SIX-PELL",
+          "JONES-GENERIC-BURAU-FAITHFULNESS",
+          "JONES-HALF-TWIST-ARCS",
+          "JONES-FIGURE-EIGHT-INSERTION",
+          "JONES-FOLDING-KERNEL-CENTRALIZERS",
+          "JONES-ARC-MATRIX-IDENTITIES"
+        ],
+        "conclusion": "JONES-FOUR-BRAID-ARC-RIGIDITY",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md",
+          "sha256": "3ee66c5bcd755116234b9fa15bed5258d4886ac80a35541dbaa9cdb706540088",
+          "locator": "The second pairing through Writhe zero and many intersections, (6)–(15)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "JONES-ADJUGATE-TO-SQUARE",
+        "premises": [
+          "JONES-FOUR-BRAID-LAURENT-ADJUGATE"
+        ],
+        "conclusion": "JONES-VISIBLE-SMOOTHING-SQUARE",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
+          "sha256": "1785ca2ab66bc032b9b54510b00acb11ee036de27b67af770250387c2bbff510",
+          "locator": "The integral adjugate, specialization of (4) at −1"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "JONES-VISIBLE-TO-FOUR-BRAID",
+        "premises": [
+          "GAP-JONES-FOUR-BRAID-VISIBLE-CROSSING"
+        ],
+        "conclusion": "GAP-JONES-FOUR-BRAID-UNKNOTTING-ONE",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md",
+          "sha256": "3ee66c5bcd755116234b9fa15bed5258d4886ac80a35541dbaa9cdb706540088",
+          "locator": "Opening hypotheses and Remaining obligation. A single visible change to the unknot gives unknotting number one for the nontrivial neighbor."
         },
         "dependency_coverage": "partial"
       },
@@ -722827,7 +723119,7 @@
         "status": "proved",
         "proof": {
           "path": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
-          "sha256": "b6b82583e96ad06e9a36d99380902faf2e317561712b47cf7a0c8f7e8a7ff5e3",
+          "sha256": "1785ca2ab66bc032b9b54510b00acb11ee036de27b67af770250387c2bbff510",
           "locator": "Open target and Remaining obligation, forgetting the braid-index bound"
         },
         "dependency_coverage": "partial"
@@ -952310,7 +952602,9 @@
           "citation": "Vasudha Bharathram, Joan S. Birman and Tara E. Brendle, arXiv:2607.05283v2, Main Theorem and Corollary 1.1.",
           "urls": [
             "https://arxiv.org/html/2607.05283v2",
-            "https://arxiv.org/html/2607.05283v2#S1"
+            "https://arxiv.org/html/2607.05283v2#S1",
+            "https://arxiv.org/pdf/2607.05283v2",
+            "https://arxiv.org/pdf/2607.05283v2#page=7"
           ],
           "local_sources": [],
           "identifiers": {},
@@ -952331,10 +952625,51 @@
               "nodes": [
                 "JONES-GENERIC-BURAU-FAITHFULNESS"
               ]
+            },
+            {
+              "path": "jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md",
+              "locator": "Detection theorem and geometric lifting",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-GENERIC-BURAU-FAITHFULNESS",
+                "JONES-FOUR-BRAID-ARC-RIGIDITY"
+              ]
+            },
+            {
+              "path": "jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md",
+              "locator": "Intersection numbers and cancellation, §§3–4 and Lemma 4.2",
+              "role": "context",
+              "nodes": [
+                "JONES-FOUR-BRAID-ARC-RIGIDITY"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Primary text checked at the stated locator."
+          "verification_basis": "Read the generic Main Theorem and the signed disk argument in §§2–4. The joining-arc parity implication is supplied locally. Generic faithfulness is an imported preprint theorem."
+        },
+        {
+          "id": "REF-JONES-BELL-MARGALIT",
+          "title": "Braid groups and the co-Hopfian property",
+          "title_status": "source_title",
+          "citation": "Robert W. Bell and Dan Margalit, arXiv:math/0403145v2, §4, Lemmas 4.8–4.9 and following remark.",
+          "urls": [
+            "https://arxiv.org/pdf/math/0403145v2#page=12"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md",
+              "locator": "From small trace changes to actual arcs",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-HALF-TWIST-ARCS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked adjacency on p. 8, the branched double-cover reduction and twist relations on pp. 10–12 and the remark for Bₙ with n≥4."
         },
         {
           "id": "REF-JONES-KORZUN-LANINA-SLEPTSOV",
@@ -953580,7 +953915,8 @@
           "title_status": "source_title",
           "citation": "Stephen Bigelow, Geom. Topol. 3 (1999), 397–404, proof of Theorem 1.2, pp. 403–404.",
           "urls": [
-            "https://arxiv.org/pdf/math/9904100#page=7"
+            "https://arxiv.org/pdf/math/9904100#page=7",
+            "https://arxiv.org/pdf/math/9904100#page=4"
           ],
           "local_sources": [],
           "identifiers": {},
@@ -953594,10 +953930,18 @@
                 "JONES-SEVEN-BRAID-COEFFICIENTS",
                 "JONES-SEVEN-BRAID-EXCLUSION"
               ]
+            },
+            {
+              "path": "jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md",
+              "locator": "Intersection numbers and cancellation, proof of Theorem 1.4, pp. 400–401",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-FIGURE-EIGHT-INSERTION"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked the two six-strand conjugators after Figure 4. Commutation of their Burau matrices is verified directly."
+          "verification_basis": "Checked the two six-strand conjugators after Figure 4. Commutation of their Burau matrices is verified directly. Checked the lift of the half twist and figure-eight insertion in Figures 1–2 and the following homology calculation."
         },
         {
           "id": "REF-JONES-GONG-MARENGON",
@@ -1230609,16 +1230953,18 @@
         },
         {
           "path": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
-          "sha256": "b6b82583e96ad06e9a36d99380902faf2e317561712b47cf7a0c8f7e8a7ff5e3",
+          "sha256": "1785ca2ab66bc032b9b54510b00acb11ee036de27b67af770250387c2bbff510",
           "role": "proof",
-          "explanation": "Skein reduction, integral form of the fold, central powers, square test and rigidity at small traces.",
+          "explanation": "Skein reduction, integral form of the fold, central powers, full Laurent adjugate, square specialization, folding kernel and rigidity at small traces.",
           "claims": [
             "JONES-FOUR-BRAID-BAND-REDUCTION",
             "JONES-FOUR-BRAID-FOLD-RESTRICTIONS",
             "JONES-FOUR-BRAID-TRACE-ZERO",
             "JONES-FOUR-BRAID-VISIBLE-CROSSING",
             "JONES-VISIBLE-SMOOTHING-SQUARE",
-            "JONES-FOUR-POINT-INTERPOLATION"
+            "JONES-FOUR-POINT-INTERPOLATION",
+            "JONES-FOUR-BRAID-LAURENT-ADJUGATE",
+            "JONES-FOLDING-KERNEL-CENTRALIZERS"
           ],
           "dependencies": [
             "JONES-FOUR-BRAID-WRITHE-FIVE",
@@ -1230630,7 +1230976,8 @@
             "JONES-SEIFERT-FORMULAS",
             "JONES-GENERIC-BURAU-FAITHFULNESS",
             "JONES-GENERIC-FOUR-BRAID-TRACE",
-            "JONES-BAND-MATRIX-IDENTITIES"
+            "JONES-BAND-MATRIX-IDENTITIES",
+            "JONES-ARC-MATRIX-IDENTITIES"
           ],
           "gaps": [
             "GAP-JONES-FOUR-BRAID-UNKNOTTING-ONE",
@@ -1230644,6 +1230991,93 @@
               ]
             }
           ]
+        },
+        {
+          "path": "jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md",
+          "sha256": "3ee66c5bcd755116234b9fa15bed5258d4886ac80a35541dbaa9cdb706540088",
+          "role": "proof",
+          "explanation": "Integral Gram equations, essential determinant examples, arc geometry and detection for all middle powers.",
+          "claims": [
+            "JONES-FOUR-BRAID-DETERMINANT-LIMIT",
+            "JONES-FOUR-BRAID-ARC-RIGIDITY"
+          ],
+          "dependencies": [
+            "JONES-FOUR-BRAID-LAURENT-ADJUGATE",
+            "JONES-GENERIC-FOUR-BRAID-TRACE",
+            "JONES-VISIBLE-SMOOTHING-SQUARE",
+            "JONES-FOUR-POINT-INTERPOLATION",
+            "JONES-FOUR-BRAID-FOLD-RESTRICTIONS",
+            "JONES-FOUR-BRAID-VISIBLE-CROSSING",
+            "JONES-FOUR-BRAID-TRACE-SIX-PELL",
+            "JONES-GENERIC-BURAU-FAITHFULNESS",
+            "JONES-HALF-TWIST-ARCS",
+            "JONES-FIGURE-EIGHT-INSERTION",
+            "JONES-FOLDING-KERNEL-CENTRALIZERS",
+            "JONES-ARC-MATRIX-IDENTITIES"
+          ],
+          "gaps": [
+            "GAP-JONES-FOUR-BRAID-VISIBLE-CROSSING",
+            "GAP-JONES-FOUR-BRAID-UNKNOTTING-ONE"
+          ],
+          "statements": []
+        },
+        {
+          "path": "jones-unknot/FOUR_BRAID_PELL.md",
+          "sha256": "086f3849e61a75186270382154f3d6c8e99adf3371252f99753379bcea4e7259",
+          "role": "proof",
+          "explanation": "Recognition of a crossing centralizer word and a polynomial Pell argument at folded trace six.",
+          "claims": [
+            "JONES-FOUR-BRAID-TRACE-SIX-PELL"
+          ],
+          "dependencies": [
+            "JONES-GENERIC-FOUR-BRAID-TRACE",
+            "JONES-FOUR-POINT-INTERPOLATION",
+            "JONES-FOUR-BRAID-FOLD-RESTRICTIONS",
+            "JONES-GENERIC-BURAU-FAITHFULNESS",
+            "JONES-FOLDING-KERNEL-CENTRALIZERS",
+            "JONES-PELL-MATRIX-IDENTITIES"
+          ],
+          "gaps": [
+            "GAP-JONES-FOUR-BRAID-VISIBLE-CROSSING"
+          ],
+          "statements": [
+            {
+              "locator": "Proposition.** Suppose \\(L B^{\\pm1}\\) both close to knots with Jones",
+              "nodes": [
+                "JONES-FOUR-BRAID-TRACE-SIX-PELL"
+              ]
+            }
+          ]
+        },
+        {
+          "path": "jones-unknot/verify_four_braid_arcs.py",
+          "sha256": "81f87176856e253cee7ef46327c583fb80ddbf8f6a641bdf2d4cb090c40dec33",
+          "role": "evidence",
+          "explanation": "Symbolic products with independent Laurent power parameters and a matching folded pair.",
+          "claims": [
+            "JONES-ARC-MATRIX-IDENTITIES",
+            "JONES-FOUR-BRAID-LAURENT-ADJUGATE",
+            "JONES-FOUR-BRAID-DETERMINANT-LIMIT",
+            "JONES-FOUR-BRAID-ARC-RIGIDITY"
+          ],
+          "dependencies": [
+            "JONES-BAND-MATRIX-IDENTITIES"
+          ],
+          "gaps": [],
+          "statements": []
+        },
+        {
+          "path": "jones-unknot/verify_four_braid_pell.py",
+          "sha256": "3e5f7d15c62cbda0ab96cc3967580e50273bc0aadfcb22ad9132e26b6fb5a166",
+          "role": "evidence",
+          "explanation": "Exact centralizer matrices, a palindrome, trace and polynomial Pell identities and cyclic tuple control.",
+          "claims": [
+            "JONES-PELL-MATRIX-IDENTITIES",
+            "JONES-FOUR-BRAID-TRACE-SIX-PELL"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": []
         },
         {
           "path": "jones-unknot/FOUR_BRAID_BAND_POWERS.md",

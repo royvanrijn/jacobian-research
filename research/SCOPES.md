@@ -69066,7 +69066,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Knot-group representations, branched-cover bounds and explicit sharp families.
 
-**Computed obligation progress:** 3 falsified; 14 open; 1 proved / discharged.
+**Computed obligation progress:** 3 falsified; 15 open; 1 proved / discharged.
 
 **Authored scope assessment:** The disjoint named collections of 20, 24, 24, 3 and 50 knots give 121 retained sharp-four values. Of these, 66 belong to the known BJW graph-cover family, 52 have mixed non-graph double covers, and three binary cases have unresolved family comparisons.
 
@@ -70109,6 +70109,62 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal symbolic checks in Python 3.12.3 with SymPy 1.14.0. Uses the generic faithfulness theorem of Bharathram, Birman and Brendle v2.
+
+### JONES-FOUR-BRAID-LAURENT-ADJUGATE
+
+[Integral adjugate at a visible crossing](jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md)
+
+**Exact scope:** For L of writhe u=0,±2 and X=B, the smoothing and positive-neighbor determinant identities force an integral fixed row w with we₂=1 and adj(I−M(L))=t^(u/2−1) adj((1+t)H) w* w. The right content divides (1+t)(1+t²), with complementary primitive evaluation. For two unit-Jones knot closures the smoothing fold gives the norm (5).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal symbolic checks in Python 3.12.3 with SymPy 1.14.0. The determinant arguments do not require faithfulness.
+
+### JONES-FOUR-BRAID-DETERMINANT-LIMIT
+
+[Essential crossings satisfying both Laurent determinants](jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md)
+
+**Exact scope:** The visible writhe-zero family W=(AC)ʲ, L=W⁻¹ A⁻¹BC W B⁻¹, j≥2, has unknot and nonunit-Jones neighbors, the two unknot determinants, a primitive adjugate and n(L)=2+(2j+1)². A writhe-two example even matches the full fold of a trivial pair up to simultaneous conjugation.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal symbolic checks in Python 3.12.3 with SymPy 1.14.0. The determinant arguments do not require faithfulness.
+
+### JONES-FOUR-BRAID-TRACE-SIX-PELL
+
+[An integral centralizer argument at folded smoothing trace six](jones-unknot/FOUR_BRAID_PELL.md)
+
+**Exact scope:** For a four-braid L of writhe zero, X a positive half twist and both LX and LX⁻¹ closing to unit-Jones knots, |n(LX)−n(L)|=2 implies n(L)=6 and both knots are unknots. After possibly inverting L the pair is conjugate to (A⁻¹B²CB⁻²,B).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal symbolic checks in Python 3.12.3 with SymPy 1.14.0. Uses generic four-strand faithfulness from Bharathram, Birman and Brendle v2.
+
+### JONES-FOUR-BRAID-ARC-RIGIDITY
+
+[Detection by the folded trace change and the crossing arc](jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md)
+
+**Exact scope:** For four-braid unit-Jones knot neighbors LX and LX⁻¹ with X a positive half twist and w(L)=0,±2, both are unknots if ρ=|n(LX)−n(L)|≤1, if ρ=2 and w(L)=0, or if (X,LXL⁻¹) is conjugate to (A,BᵇCB⁻ᵇ) for any integer b. At w(L)=2,ρ=2 an essential change requires n(L)=−14 and cancellation in the lifted intersection of arcs with distinct endpoints.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal symbolic checks in Python 3.12.3 with SymPy 1.14.0. Uses generic four-strand faithfulness from Bharathram, Birman and Brendle v2.
 
 ### JONES-FOUR-BRAID-BAND-POWERS
 
@@ -71549,6 +71605,7 @@ Tracked obligations from the catalogue:
 - **GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT** (mathematical; open): Find a nontrivial knot with unit Jones polynomial or prove unknot detection. More general four-braid scalar trace cancellation remains open here.
 - **GAP-JONES-NONSPLIT-UNKNOT-BAND** (mathematical; open): Construct a nonsplit oriented two-component link with the unlink Jones polynomial that bands to the unknot. A surviving EKT-type Hopf clasp needs a nonrational tangle of denominator determinant zero, and the named EKT families are excluded. With unknotted numerator closures such a nonsplit Hopf clasp requires reduced mod-two Khovanov rank at least 66.
 - **GAP-JONES-FOUR-BRAID-UNKNOTTING-ONE** (mathematical; open): There exists a knot of braid index at most four with unknotting number exactly one and Jones polynomial 1.
+- **GAP-JONES-FOUR-BRAID-VISIBLE-CROSSING** (mathematical; open): There is a four-braid L and a positive half twist X such that one of LX and LX⁻¹ closes to the unknot and the other closes to a nontrivial knot with Jones polynomial 1.
 - **GAP-JONES-NONZERO-FLOER-SLOPE** (mathematical; open): There exists a genuine preferred strong inversion quotient with positive mod-two Watson rank, zero integer Watson Euler polynomial and nonzero Floer slope.
 - **GAP-MRC-INTERLEAVED-PLAT-THREE-MERIDIAN-TUPLE** (mathematical; falsified): The proposed generating triple of one unknot and two trefoil meridians cannot exist. Theorem P1 forces four meridians even when conjugation and orientation are unrestricted.
 - **GAP-MRC-PROTECTED-UNIT-IDEAL** (mathematical; open): Exhibit b>=5, k>=0 and a rational polynomial identity 1=sum h_i P_i for the E5 equations at rank b−1. This would give a prime gap of at least two by E1. Corollary E6 can eliminate progressions using positive complex witnesses. A failed bounded search is insufficient.
@@ -71565,6 +71622,7 @@ Tracked obligations from the catalogue:
 - **GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT — mathematical; open.** [Find a nontrivial knot with unit Jones polynomial or prove unknot detection. A four-braid counterexample must avoid both the retained seven-block family and writhe 5 modulo 10. A candidate needs a separate proof of knot nontriviality.](jones-unknot/FOUR_BRAID_TRACE_CANCELLATION.md)
 - **GAP-JONES-NONSPLIT-UNKNOT-BAND — mathematical; open.** [Construct a nonsplit oriented two-component link with the unlink Jones polynomial that bands to the unknot. A surviving EKT-type Hopf clasp needs a nonrational tangle of denominator determinant zero, and the named EKT families are excluded.](jones-unknot/EKT_BAND_HOMOLOGY.md)
 - **GAP-JONES-FOUR-BRAID-UNKNOTTING-ONE — mathematical; open.** [Does a knot of braid index at most four and unknotting number one have unit Jones polynomial? The surviving folds are parabolic or primitive hyperbolic. The banding braid indices tend to infinity.](jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md)
+- **GAP-JONES-FOUR-BRAID-VISIBLE-CROSSING — mathematical; open.** [Can a visible four-braid crossing change the unknot to a nontrivial unit-Jones knot? At folded trace change two the remaining case up to mirror has smoothing writhe 2, trace −14 and cancellations in the arc intersection polynomial.](jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md)
 - **GAP-JONES-NONZERO-FLOER-SLOPE — mathematical; open.** [Can an actual preferred quotient with positive Watson rank and zero integer Watson Euler polynomial have nonzero Floer slope? Equivalently, can the four pointed Hopf maps from the meridian have combined rank zero or eight?](jones-unknot/RATIONAL_HOPF_MAPS.md)
 - **GAP-MRC-PROTECTED-UNIT-IDEAL — mathematical; open.** [Exhibit b>=5, k>=0 and a rational polynomial identity 1=sum h_i P_i for the E5 equations at rank b−1. This would give a prime gap of at least two by E1. Corollary E6 can eliminate progressions using positive complex witnesses. A failed bounded search is insufficient.](meridional-rank/representations/EFFECTIVE_PROTECTED_FILLINGS.md)
 - **GAP-MRC-PROTECTED-ORDINARY-FOUR — mathematical; open.** [Exhibit b>=5 and k>=0 such that the group of K_(b,k) has ordinary rank four. R2 leaves only three and four. A uniform generating triple would refute this existence target.](meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md)
