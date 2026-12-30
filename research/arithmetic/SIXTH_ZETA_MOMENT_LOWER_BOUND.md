@@ -17,6 +17,11 @@ The certificate is an internal computational proof with an imported
 analytic theorem. Neither independent review nor priority is claimed.
 The limit \(42\) remains open.
 
+The [central-region analysis](SIXTH_ZETA_MOMENT_CENTRAL_REGION.md)
+bounds every value of Wang v2 (9) by \(42-6\pi/715\). It also gives
+a strict gain over the exact \(C\) below by testing a nonpolynomial
+direction near a different face, and a zero-shift criterion for 42.
+
 There is a separate arithmetic opportunity. On a small part of the
 fifth cell the remaining barrier in the marked test is \(AD=\sqrt T\).
 Section 3 specifies the shifted sums for the full pairing and §4
@@ -424,7 +429,9 @@ patches. Complex linear extension and density of compact smooth
 profiles finish the proof. \(\square\)
 
 A direct alternative for **any** compact patch in (1) is useful
-where \(z\le k\) prevents (5). Put \(c=V\psi\),
+where \(z\le k\) prevents the short-modulus proof of (5).
+For a different marked pairing covering this range see
+[LongMarkedPairing](SIXTH_ZETA_MOMENT_CENTRAL_REGION.md#4-a-marked-pairing-without-a-short-modulus-hypothesis). Put \(c=V\psi\),
 \(F_\omega(v,w)=\int c(v,w,z)e^{\omega(1-z)}\,dz\) and
 \(\mathbf s=(u_1,u_2,u_3,\omega)\in(i\mathbb R)^4\).
 The required four-shift row pairs
