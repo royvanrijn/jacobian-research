@@ -37,7 +37,11 @@ them, $d^2\max_{i\ne j}|R_{ij}|\to\infty$ while the root mean square
 of the scaled off-diagonal entries tends to zero. Thus possible
 exceptions to [Lu, Question 40.4](https://arxiv.org/pdf/2612.31389)
 must have a vanishing fraction of large entries in each row.
-[The paired case](PAIRED_SIMPLEX.md) treats one such pattern.
+[The cluster comparison](TRANSITIVE_CLUSTERS.md) strengthens this
+restriction to a polynomial lower bound on the number of exceptions
+per row at each fixed cutoff, with vanishing scaled moments of every
+fixed positive order. [The paired case](PAIRED_SIMPLEX.md)
+gives a sharp calculation for one pattern.
 
 The proof first evaluates the cost of the covariance itself. We then
 compare the rule with its fitted winner. Two uniformity issues are
@@ -1042,7 +1046,8 @@ winners. The same test on a fit suffices for arbitrary cyclic rules.
   Its nonconstant eigenvalues are
   $1+2t\cos(2\pi h/k)+2t(1+2\cos(2\pi h/k))/(k-3)$, positive
   eventually. Here $\eta\to0$ and (W) fails. Thus the Fourier mean square test alone leaves even a fixed number
-  of exceptional lags to analyze.
+  of exceptional lags to analyze. EC now handles this example and
+  the same degree test on a nonlinear fit.
 
 ### A bounded number of correlated neighbors
 
@@ -1143,15 +1148,16 @@ $(1+t)\mathbb E a^{1+h^2}-2\mathbb E a^{h^2}$ with $a$ gamma of
 shape $\alpha$ and rate one, up to $o(1)$ as in the paired proof.
 For negative $t$ the expression after division by $D/k$ is
 $\mathbb E[a+b-(a+b)^2/2]$ for two independent such variables.
-These give (C22). This last test concerns linear winners only.
+These give (C22). Formula (C22) concerns linear winners only.
 
 ## Scope and evidence
 
 These are analytic tests. TC does not control arbitrary systems of
 large positive or negative entries on a vanishing fraction of pairs.
-A general proof along this route would need an agreement deficit and
-a compatible bound for the conditional ordering error in that regime,
-including when many exceptional pairs share a label. No general
-counterexample or solution of Question 40.4 is claimed. This is a
+The [exceptional-neighborhood argument](TRANSITIVE_CLUSTERS.md)
+proves both the agreement deficit and the conditional ordering bound
+up to a positive power of the label count in degree. Larger degrees
+remain open. No general counterexample or solution of Question 40.4
+is claimed. This is a
 written internal argument using the cited preprint inputs, without
 external review, formal verification or a numerical threshold.

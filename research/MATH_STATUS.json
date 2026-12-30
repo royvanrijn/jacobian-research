@@ -51302,6 +51302,23 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Analytic comparison. The graph calculation uses the bivariate tail estimates of the paired proof. No classification of every circulant spectrum or all cyclic rules."
+        },
+        {
+          "id": "PIS-TRANSITIVE-CLUSTERS",
+          "title": "Simplex optimality with growing exceptional covariance neighborhoods",
+          "state": "proved",
+          "scope": "EC. For fixed 0<r<1 and B≥1, some ε(r,B)>0 suffices at all sufficiently large k. A transitive equivariant Gaussian probability-vector rule with a fit (F) having at most k^ε entries of d²|R_ij|>B per row off the diagonal has stability at most s_k(r), with equality only for an intertwining simplex. Linear winners may use their own normalized scores. This includes arbitrary bounded degree. Every fit on a sequence of exceptions has vanishing scaled off-diagonal moments of every fixed positive order. The stabilizer-orbit corollary also gives the limiting plurality comparison under Lu (35.1).",
+          "canonical_source": "plurality-stability/TRANSITIVE_CLUSTERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal analytic argument. Equations (E1)–(E12), (L) and (R1)–(R6) treat joint competition, ordinary ties and the ordering error. Neither the exponent nor the count threshold is explicit. No unrestricted comparison, external review or formal verification."
         }
       ],
       "open_questions": [
@@ -51392,8 +51409,8 @@
         {
           "node": "GAP-PIS-LABEL-TRANSITIVITY",
           "kind": "mathematical",
-          "question": "At fixed 0<rho<1 and all sufficiently large k, does transitivity on labels imply the simplex bound? TB2, EP1 and TC cover two equal blocks, many exchangeable pairs, and all actions with uniformly positive unordered pair orbit fractions. Any sequence of exceptions requires fits with vanishing root mean square but unbounded maximum of d²-scaled off-diagonal entries. General transitive actions, including unrestricted cyclic rules, remain open.",
-          "source": "plurality-stability/TRANSITIVE_COVARIANCE.md"
+          "question": "At fixed 0<rho<1 and all sufficiently large k, does transitivity on labels imply the simplex bound? EC covers bounded degree and degree up to k^ε(rho,B) in the exceptional graph of a fit. For every fixed B≥1 any sequence of violations or nonsimplex ties must eventually exceed that degree in every fit, with at least half the threshold count at correlations bounded away from ±1, despite vanishing d²-scaled off-diagonal moments of every fixed positive order. General transitive actions, including unrestricted cyclic rules, remain open.",
+          "source": "plurality-stability/TRANSITIVE_CLUSTERS.md"
         },
         {
           "node": "GAP-PIS-ALL-CELL-POSITIVE-CORRELATION-INTERFACE-KERNEL",
@@ -553704,7 +553721,7 @@
         "id": "GAP-PIS-LABEL-TRANSITIVITY",
         "title": "Transitivity on single labels",
         "kind": "gap",
-        "scope": "At fixed 0<rho<1 and all sufficiently large k, does transitivity on labels imply the simplex bound? TB2, EP1 and TC cover two equal blocks, many exchangeable pairs, and all actions with uniformly positive unordered pair orbit fractions. Any sequence of exceptions requires fits with vanishing root mean square but unbounded maximum of d²-scaled off-diagonal entries. General transitive actions, including unrestricted cyclic rules, remain open.",
+        "scope": "At fixed 0<rho<1 and all sufficiently large k, does transitivity on labels imply the simplex bound? EC covers bounded degree and degree up to k^ε(rho,B) in the exceptional graph of a fit. For every fixed B≥1 any sequence of violations or nonsimplex ties must eventually exceed that degree in every fit, with at least half the threshold count at correlations bounded away from ±1, despite vanishing d²-scaled off-diagonal moments of every fixed positive order. General transitive actions, including unrestricted cyclic rules, remain open.",
         "topic": "moments",
         "status": "open",
         "origin": "internal",
@@ -553727,19 +553744,24 @@
           },
           {
             "path": "plurality-stability/TRANSITIVE_COVARIANCE.md",
-            "sha256": "6dd1f07a271ddf714d5978f0a2e679400508a9bc1a752b781a18345d8d96474e",
+            "sha256": "a503383c77ac2c96bec0188091eb810621c11273ec0fa174f56005191465c3f3",
             "locator": "TC, large stabilizer orbits, (C20)–(C23) and scope"
           },
           {
             "path": "plurality-stability/TRANSITIVE_MAXIMUM.md",
             "sha256": "93469d6ffa723c9c666134adcf6d29e7f20ec0868bc0102ad8d097f7c3b58543",
             "locator": "(1) and the distinction between maxima and agreement"
+          },
+          {
+            "path": "plurality-stability/TRANSITIVE_CLUSTERS.md",
+            "sha256": "75bd0cea499bb294cd9d42303e1011edce71e99a10bd49a3d3abe4afcdf20a9b",
+            "locator": "EC, the stabilizer-orbit application and (E11)"
           }
         ],
         "endpoint_role": "active_goal",
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
-        "next_action": "Control the two-column agreement loss and the conditional ordering error together for sparse large fitted correlations, especially many exceptional cyclic lags incident to each label. The uniform one-column maximum deficit alone does not compare agreement."
+        "next_action": "Control ordinary tie tests, conditional ordering and transverse covariance for polynomially many moderately correlated neighbors. By (E11) the scores at correlations tending to ±1 alone cannot supply the required exceptional degree."
       },
       {
         "id": "GAP-PIS-SEVERAL-EXCEPTIONAL-CELLS",
@@ -580735,7 +580757,7 @@
         "sources": [
           {
             "path": "plurality-stability/TRANSITIVE_COVARIANCE.md",
-            "sha256": "6dd1f07a271ddf714d5978f0a2e679400508a9bc1a752b781a18345d8d96474e",
+            "sha256": "a503383c77ac2c96bec0188091eb810621c11273ec0fa174f56005191465c3f3",
             "locator": "Locating the fit and Linear scores through (C20)"
           }
         ],
@@ -580753,7 +580775,7 @@
         "sources": [
           {
             "path": "plurality-stability/TRANSITIVE_COVARIANCE.md",
-            "sha256": "6dd1f07a271ddf714d5978f0a2e679400508a9bc1a752b781a18345d8d96474e",
+            "sha256": "a503383c77ac2c96bec0188091eb810621c11273ec0fa174f56005191465c3f3",
             "locator": "Covariance comparison, (C1)–(C7)"
           }
         ],
@@ -893589,7 +893611,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/TRANSITIVE_COVARIANCE.md",
-          "sha256": "6dd1f07a271ddf714d5978f0a2e679400508a9bc1a752b781a18345d8d96474e",
+          "sha256": "a503383c77ac2c96bec0188091eb810621c11273ec0fa174f56005191465c3f3",
           "locator": "TC, (F), (W), (C8)–(C19), conclusion and large stabilizer orbits"
         },
         "dependency_coverage": "partial"
@@ -893607,8 +893629,27 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/TRANSITIVE_COVARIANCE.md",
-          "sha256": "6dd1f07a271ddf714d5978f0a2e679400508a9bc1a752b781a18345d8d96474e",
+          "sha256": "a503383c77ac2c96bec0188091eb810621c11273ec0fa174f56005191465c3f3",
           "locator": "Linear scores through (C20), cyclic spectra (C21) and bounded neighbor comparison (C22)–(C23)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-TRANSITIVE-CLUSTERS",
+        "premises": [
+          "PIS-TRANSITIVE-COVARIANCE",
+          "PIS-TRANSITIVE-LINEAR-WINNERS",
+          "PIS-EXCHANGEABLE-PAIRS",
+          "EXT-PIS-LU-SCORE-ALIGNMENT-INPUTS",
+          "EXT-PIS-LU-PROJECTION-EXTREMES",
+          "EXT-PIS-LU-BALLOT-REPLACEMENT"
+        ],
+        "conclusion": "PIS-TRANSITIVE-CLUSTERS",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/TRANSITIVE_CLUSTERS.md",
+          "sha256": "75bd0cea499bb294cd9d42303e1011edce71e99a10bd49a3d3abe4afcdf20a9b",
+          "locator": "EC, (E1)–(E12), (L), (R1)–(R6) and consequences"
         },
         "dependency_coverage": "partial"
       },
@@ -998973,11 +999014,43 @@
               "locator": "Nearby results checked and distinguished, Theorem 1.1 of arXiv:2609.28452v2",
               "role": "context",
               "nodes": []
+            },
+            {
+              "path": "plurality-stability/TRANSITIVE_CLUSTERS.md",
+              "locator": "EC, one-column comparison and Theorem 1.1",
+              "role": "context",
+              "nodes": [
+                "PIS-TRANSITIVE-CLUSTERS"
+              ]
             }
           ],
           "verification": "source_read",
           "title_status": "source_title",
           "verification_basis": "Inspected the stated unit-variance correlation-matrix hypotheses, singular scope, and proof passages. The local deduction uses the stochastic inequality, not equality."
+        },
+        {
+          "id": "REF-PIS-DRS-CONCURRENCE",
+          "title": "Probabilities of concurrent extremes",
+          "title_status": "source_title",
+          "citation": "Clément Dombry, Mathieu Ribatet and Stilian Stoev, arXiv:1503.05748v1, Theorems 1–2.",
+          "identifiers": {},
+          "urls": [
+            "https://arxiv.org/pdf/1503.05748v1"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "plurality-stability/TRANSITIVE_CLUSTERS.md",
+              "locator": "EC, concurrence and iid sample hitting partitions",
+              "role": "context",
+              "nodes": [
+                "PIS-TRANSITIVE-CLUSTERS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the iid sample setting, domain-of-attraction assumption and limiting hitting partition in Theorem 1 and the max-stable formula in Theorem 2. Context only. The finite dependent estimates are proved directly."
         },
         {
           "id": "EXT-PAPER-PONCE-2004-NONLOCAL-POINCARE",
@@ -1029740,6 +1029813,14 @@
                 "EXT-PIS-LU-BALLOT-REPLACEMENT",
                 "PIS-TRANSITIVE-COVARIANCE",
                 "PIS-TRANSITIVE-LINEAR-WINNERS"
+              ]
+            },
+            {
+              "path": "plurality-stability/TRANSITIVE_CLUSTERS.md",
+              "locator": "Reduction and scales, Theorem 17.1 under (17.1), Question 40.4 and Lemma 35.3 under (35.1)",
+              "role": "mathematical_input",
+              "nodes": [
+                "PIS-TRANSITIVE-CLUSTERS"
               ]
             }
           ],
@@ -1440108,7 +1440189,7 @@
         },
         {
           "path": "plurality-stability/TRANSITIVE_COVARIANCE.md",
-          "sha256": "6dd1f07a271ddf714d5978f0a2e679400508a9bc1a752b781a18345d8d96474e",
+          "sha256": "a503383c77ac2c96bec0188091eb810621c11273ec0fa174f56005191465c3f3",
           "role": "proof",
           "claims": [
             "PIS-TRANSITIVE-COVARIANCE-EXPANSION",
@@ -1440127,6 +1440208,27 @@
           ],
           "statements": [],
           "explanation": "The bounded covariance comparison and nonlinear fit imply TC. The linear tests and Fourier formulas leave general cyclic symmetry open."
+        },
+        {
+          "path": "plurality-stability/TRANSITIVE_CLUSTERS.md",
+          "sha256": "75bd0cea499bb294cd9d42303e1011edce71e99a10bd49a3d3abe4afcdf20a9b",
+          "role": "proof",
+          "claims": [
+            "PIS-TRANSITIVE-CLUSTERS"
+          ],
+          "dependencies": [
+            "PIS-TRANSITIVE-COVARIANCE",
+            "PIS-TRANSITIVE-LINEAR-WINNERS",
+            "PIS-EXCHANGEABLE-PAIRS",
+            "EXT-PIS-LU-SCORE-ALIGNMENT-INPUTS",
+            "EXT-PIS-LU-PROJECTION-EXTREMES",
+            "EXT-PIS-LU-BALLOT-REPLACEMENT"
+          ],
+          "gaps": [
+            "GAP-PIS-LABEL-TRANSITIVITY"
+          ],
+          "statements": [],
+          "explanation": "EC compares transitive winners and arbitrary equivariant rules on a fit with sparse exceptional correlations. The cap and moment bounds apply to all candidate counterexample sequences."
         },
         {
           "path": "combinatorics/replay/check_kempe_compatibility.py",
