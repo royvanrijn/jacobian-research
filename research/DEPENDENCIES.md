@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 24332 claim/source nodes, 19221 implication rules and 154 documented equivalence components. conditional: 266; falsified: 51; open: 980; proved: 23035.
+The graph contains 24336 claim/source nodes, 19225 implication rules and 154 documented equivalence components. conditional: 266; falsified: 51; open: 980; proved: 23039.
 
 The complete endpoint inventory contains 1186 records. Curated topic obligation lists omit 157 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -9836,6 +9836,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** For each finite étale algebra A of rank N>=3 over a characteristic-zero field K, exactly card(K) stable polynomial left–right classes over K have a full-degree fibre Spec A. A single family of determinant-one maps of affine three-space has generic degree N, fixed maximum coordinate degree and a common restriction over P=1. Distinct parameters remain inequivalent over the algebraic closure after arbitrary identity stabilization. The multiplicity proof is internal and has no end-to-end formal certificate.
 
+**Authored scope assessment:** At 431 an isolated edge keeps the Selmer classes on the fixed vertices. The next coefficient bits on all old nonedges are independent and uniform in the row. At each fixed height H, with 2H−1 extra fixed transposition primes and one varying prime, all assignments of paired two-primary groups through exponent 2^H occur with positive upper density. The approximation to the higher law uses common subsequences of cutoffs. The bare two-prime row is separate.
+
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
 | [ARITHMETIC-COMMON-ARITHMETIC-FIBERS](../unpublished/common-arithmetic-fibers/main.tex) | proved | partial | none in declared routes |
@@ -13016,6 +13018,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-RADO-EXAMPLES](arithmetic/HECKE_RADO_VALUES.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-431-ORDINARY-TWO-PART](arithmetic/HECKE_431_ORDINARY.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-RADO-GEOMETRIC](arithmetic/HECKE_RADO_COLOURS.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-SHA-ROW](arithmetic/HECKE_SHA_PROGRAMMING.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-SHA-EDGE](arithmetic/HECKE_SHA_PROGRAMMING.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-SHA-CANCELLATION](arithmetic/HECKE_SHA_PROGRAMMING.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-SHA-PROGRAMMING](arithmetic/HECKE_SHA_PROGRAMMING.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-RADO-COLOURS](arithmetic/HECKE_RADO_COLOURS.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-RADO-COEFFICIENTS](arithmetic/HECKE_RADO_COLOURS.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-RADO-SUBPRODUCT-RANKS](arithmetic/HECKE_RADO_COLOURS.md) | proved | partial | none in declared routes |
@@ -14776,7 +14782,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (9149 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (9153 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

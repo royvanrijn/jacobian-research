@@ -3186,6 +3186,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Exact central values on two finite prime graphs at 431 | Internal result | proved | [Source](HECKE_RADO_VALUES.md) |
 | The ordinary two-part for all odd twists away from 431 | Internal result | proved | [Source](HECKE_431_ORDINARY.md) |
 | Exact geometric valuations from one common auxiliary twist | Internal result | proved | [Source](HECKE_RADO_COLOURS.md) |
+| Simultaneous next bits at a fixed transposition row | Internal result | proved | [Source](HECKE_SHA_PROGRAMMING.md) |
+| An edge preserving Selmer spaces under Weil restriction | Internal result | proved | [Source](HECKE_SHA_PROGRAMMING.md) |
+| Higher pairing cancellation with finite choices before a final prime | Internal result | proved | [Source](HECKE_SHA_PROGRAMMING.md) |
+| Prescribing two-primary Sha with one moving vertex | Internal result | proved | [Source](HECKE_SHA_PROGRAMMING.md) |
 | Countably many exact central valuations on a universal graph at 431 | Internal result | proved | [Source](HECKE_RADO_COLOURS.md) |
 | Every countable array of positive valuations in a fixed Fourier expansion | Internal result | proved | [Source](HECKE_RADO_COLOURS.md) |
 | Simultaneous analytic and rational ranks for both subproduct signs | Internal result | proved | [Source](HECKE_RADO_COLOURS.md) |
@@ -4191,6 +4195,7 @@ Scope limits:
 - SP1–SP3 concern a Prym isogenous to E⁶ in the minimal genus seven. SP4 covers one genus-nine construction with all six branch values on the line rational. The variable-target construction remains open, separately from rank jumps for the fixed curve of Long.
 - For the Riemann zeta function, liminf as T tends to infinity of 9! integral_0^T |zeta(1/2+it)|^6 dt / (a3 T (log T)^9) exceeds 41.8019420743949853186. This uses Wang v2 Proposition 7.1 on its original region and a degree-19 positive definite rational witness. The full asymptotic and further marked pairings remain open. Internal source and hypothesis review with exact integer and rational replay in both triangulation orders. Solver status unknown has no proof role. The analytic input is an imported preprint theorem. No independent review, formal verification or priority claim.
 - For each finite étale algebra A of rank N>=3 over a characteristic-zero field K, exactly card(K) stable polynomial left–right classes over K have a full-degree fibre Spec A. A single family of determinant-one maps of affine three-space has generic degree N, fixed maximum coordinate degree and a common restriction over P=1. Distinct parameters remain inequivalent over the algebraic closure after arbitrary identity stabilization. The multiplicity proof is internal and has no end-to-end formal certificate.
+- At 431 an isolated edge keeps the Selmer classes on the fixed vertices. The next coefficient bits on all old nonedges are independent and uniform in the row. At each fixed height H, with 2H−1 extra fixed transposition primes and one varying prime, all assignments of paired two-primary groups through exponent 2^H occur with positive upper density. The approximation to the higher law uses common subsequences of cutoffs. The bare two-prime row is separate.
 
 Tracked obligations (computed states):
 

@@ -169646,6 +169646,193 @@
           ]
         },
         {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_sha_programming.py",
+          "artifact_hash": "sha256:03fce837bcc427c0c0e4b772332a569fe041236dfc7fd517891b9760a83c9dd2",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_SHA_PROGRAMMING.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_sha_programming.py",
+            "combinatorics/replay/check_pfaffian_coefficients.py",
+            "../unpublished/universal-binary-codes/verify.py",
+            "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp"
+          ],
+          "id": "ARITH-HECKE-SHA-ROW",
+          "title": "Simultaneous next bits at a fixed transposition row",
+          "scope": "For old odd subsets whose kernels each detect the fixed row, the first pairings are uniform on the affine restrictions of a common exterior functional in each refined progression. With independent wedges they are independent uniform forms in the row. On planes the first nonzero form at r gives rank zero, Sha[2∞] isomorphic to (Z/2^r)^2 and coefficient valuation s+r on 2s primes.",
+          "proof_type": "written with finite examples",
+          "verification_note": "Internal proof using local vanishing at both moving primes, including one prime of bad reduction on the reference twist. The finite counts in Section 6 give all eight next-bit patterns for a star and five different valuations on one fixed triple.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SHA_PROGRAMMING.md",
+              "sha256": "32bafe64b01fb1622c28d5e447755ce70ca96cc6f5ee9bded879f4492b6dd7b3",
+              "locator": "Sections 1 and 2, Theorem 1 and equations (1)–(6)"
+            },
+            {
+              "path": "../unpublished/universal-binary-codes/main.tex",
+              "sha256": "b6afcb137986c63e87045f778650a8915a65b1e1094f0bf269130cd850d3844d",
+              "locator": "Sections 5–6 and Appendix A, coefficient normalization and local lines"
+            },
+            {
+              "path": "../results/hecke-algebras-and-arithmetic-at-2/volume-iv/pairings.tex",
+              "sha256": "57a27e2903a9c58315fdac6117d01a5342f83ef2650ec80d81bc655cf6a3a978",
+              "locator": "One lifting rule and Theorem G, evaluation and exterior-square arguments"
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "combinatorics/replay/check_pfaffian_coefficients.py",
+              "sha256": "79836a622c1181553b98357d91cf27b76de9c205e532490d68bed4cc08256612"
+            },
+            {
+              "path": "../unpublished/universal-binary-codes/verify.py",
+              "sha256": "bc745f26244482ea37587871507af32a494ad511d63daa83bc2c88aa5e2850b6"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
+              "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe"
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_sha_programming.py",
+          "artifact_hash": "sha256:03fce837bcc427c0c0e4b772332a569fe041236dfc7fd517891b9760a83c9dd2",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_SHA_PROGRAMMING.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_sha_programming.py",
+            "combinatorics/replay/check_pfaffian_coefficients.py",
+            "../unpublished/universal-binary-codes/verify.py",
+            "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp"
+          ],
+          "id": "ARITH-HECKE-SHA-EDGE",
+          "title": "An edge preserving Selmer spaces under Weil restriction",
+          "scope": "For any finite list of restrictions as in Section 4, two new split transposition primes can be chosen to meet just one another among the old and new vertices. All old Selmer classes vanish locally there and twisting by the signed pair preserves each full marked two-Selmer space. The second vertex ranges over a positive density Frobenius set.",
+          "proof_type": "written with finite examples",
+          "verification_note": "Internal proof. The examples check edges over the rational base only. Preservation over comparison fields is proved by the action of a two-group on ramification coordinates.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SHA_PROGRAMMING.md",
+              "sha256": "32bafe64b01fb1622c28d5e447755ce70ca96cc6f5ee9bded879f4492b6dd7b3",
+              "locator": "Section 4, Lemma 3 and the proof over K"
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "combinatorics/replay/check_pfaffian_coefficients.py",
+              "sha256": "79836a622c1181553b98357d91cf27b76de9c205e532490d68bed4cc08256612"
+            },
+            {
+              "path": "../unpublished/universal-binary-codes/verify.py",
+              "sha256": "bc745f26244482ea37587871507af32a494ad511d63daa83bc2c88aa5e2850b6"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
+              "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe"
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_sha_programming.py",
+          "artifact_hash": "sha256:03fce837bcc427c0c0e4b772332a569fe041236dfc7fd517891b9760a83c9dd2",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_SHA_PROGRAMMING.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_sha_programming.py",
+            "combinatorics/replay/check_pfaffian_coefficients.py",
+            "../unpublished/universal-binary-codes/verify.py",
+            "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp"
+          ],
+          "id": "ARITH-HECKE-SHA-CANCELLATION",
+          "title": "Higher pairing cancellation with finite choices before a final prime",
+          "scope": "In the finite array of Section 4 the limsup over the last prime of each weighted character average in (10) tends to zero as the width tends to infinity, provided the sum of the full projections in the exterior square is nonzero. Weights can depend on all earlier choices and the cutoff.",
+          "proof_type": "written with finite examples",
+          "verification_note": "Internal proof using the isogeny comparison from Volume IV. Finite coefficient examples do not test the limiting estimate or the auxiliary restrictions.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SHA_PROGRAMMING.md",
+              "sha256": "32bafe64b01fb1622c28d5e447755ce70ca96cc6f5ee9bded879f4492b6dd7b3",
+              "locator": "Sections 4–5, Lemma 4, comparison (9) and induction (10)–(12)"
+            },
+            {
+              "path": "../results/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex",
+              "sha256": "f96b21db28b3fd4574ca07a4adc09b0201531b6a0c5d4e3b5aa7e68cc7585a63",
+              "locator": "Proof of Theorem H, comparison, first forms and reducing the step"
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "combinatorics/replay/check_pfaffian_coefficients.py",
+              "sha256": "79836a622c1181553b98357d91cf27b76de9c205e532490d68bed4cc08256612"
+            },
+            {
+              "path": "../unpublished/universal-binary-codes/verify.py",
+              "sha256": "bc745f26244482ea37587871507af32a494ad511d63daa83bc2c88aa5e2850b6"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
+              "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe"
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_sha_programming.py",
+          "artifact_hash": "sha256:03fce837bcc427c0c0e4b772332a569fe041236dfc7fd517891b9760a83c9dd2",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_SHA_PROGRAMMING.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_sha_programming.py",
+            "combinatorics/replay/check_pfaffian_coefficients.py",
+            "../unpublished/universal-binary-codes/verify.py",
+            "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp"
+          ],
+          "id": "ARITH-HECKE-SHA-PROGRAMMING",
+          "title": "Prescribing two-primary Sha with one moving vertex",
+          "scope": "For every fixed H and finite list of old even subsets satisfying (4), 2H−1 extra fixed transposition vertices suffice to realize every simultaneous history through H with one final prime. The frequencies approximate the successive uniform alternating law along common cutoffs to any prescribed tolerance with a pool depending on the tolerance. Each history has positive upper density. On all old nonedges one can simultaneously specify any r from 1 through H, giving rank zero, Sha[2∞] isomorphic to (Z/2^r)^2 and coefficient valuation H+1+r.",
+          "proof_type": "written with finite examples",
+          "verification_note": "Internal written proof. The replay verifies 96 edge tests and 45 distinct four-prime coefficients including one with r=7 and all nine ordered pairs of exponents through three. No independent descent, full higher natural density, uniform fixed pool for unbounded heights or result on the bare pair is claimed.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SHA_PROGRAMMING.md",
+              "sha256": "32bafe64b01fb1622c28d5e447755ce70ca96cc6f5ee9bded879f4492b6dd7b3",
+              "locator": "Section 3, Theorem 2 and (7), with proof in Sections 4–5 through (13) and examples in Section 6"
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "combinatorics/replay/check_pfaffian_coefficients.py",
+              "sha256": "79836a622c1181553b98357d91cf27b76de9c205e532490d68bed4cc08256612"
+            },
+            {
+              "path": "../unpublished/universal-binary-codes/verify.py",
+              "sha256": "bc745f26244482ea37587871507af32a494ad511d63daa83bc2c88aa5e2850b6"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
+              "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe"
+            }
+          ]
+        },
+        {
           "id": "ARITH-HECKE-RADO-COLOURS",
           "title": "Countably many exact central valuations on a universal graph at 431",
           "state": "proved",
@@ -191851,7 +192038,8 @@
         "For Maeda's conjecture, M27–M31 combine the local denominator tests on a single vector of bounded Hecke traces. The weight-128 exclusions measure the saving from compatibility. The loss of exponent in (56) is still uncontrolled as the weight grows.",
         "SP1–SP3 concern a Prym isogenous to E⁶ in the minimal genus seven. SP4 covers one genus-nine construction with all six branch values on the line rational. The variable-target construction remains open, separately from rank jumps for the fixed curve of Long.",
         "For the Riemann zeta function, liminf as T tends to infinity of 9! integral_0^T |zeta(1/2+it)|^6 dt / (a3 T (log T)^9) exceeds 41.8019420743949853186. This uses Wang v2 Proposition 7.1 on its original region and a degree-19 positive definite rational witness. The full asymptotic and further marked pairings remain open. Internal source and hypothesis review with exact integer and rational replay in both triangulation orders. Solver status unknown has no proof role. The analytic input is an imported preprint theorem. No independent review, formal verification or priority claim.",
-        "For each finite étale algebra A of rank N>=3 over a characteristic-zero field K, exactly card(K) stable polynomial left–right classes over K have a full-degree fibre Spec A. A single family of determinant-one maps of affine three-space has generic degree N, fixed maximum coordinate degree and a common restriction over P=1. Distinct parameters remain inequivalent over the algebraic closure after arbitrary identity stabilization. The multiplicity proof is internal and has no end-to-end formal certificate."
+        "For each finite étale algebra A of rank N>=3 over a characteristic-zero field K, exactly card(K) stable polynomial left–right classes over K have a full-degree fibre Spec A. A single family of determinant-one maps of affine three-space has generic degree N, fixed maximum coordinate degree and a common restriction over P=1. Distinct parameters remain inequivalent over the algebraic closure after arbitrary identity stabilization. The multiplicity proof is internal and has no end-to-end formal certificate.",
+        "At 431 an isolated edge keeps the Selmer classes on the fixed vertices. The next coefficient bits on all old nonedges are independent and uniform in the row. At each fixed height H, with 2H−1 extra fixed transposition primes and one varying prime, all assignments of paired two-primary groups through exponent 2^H occur with positive upper density. The approximation to the higher law uses common subsequences of cutoffs. The bare two-prime row is separate."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -874563,6 +874751,86 @@
           "locator": "Section 4, Theorem 4, bounds in the opening table and decoding algorithms"
         },
         "assessment": "Count collisions, internal pairings and cuts of paired colour classes. Connected bounded-size replacements preserve expansion. Marking and peeling or majority flipping correct the base errors, then restore partial sums and copies."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-SHA-ROW",
+        "premises": [
+          "ARITH-UBC-GRAPH-KERNEL",
+          "ARITH-HECKE-RADO-SELMER",
+          "EXT-HECKE-CT-SUM-INTERSECTION",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "SRC-HECKE-SEL-WEDGE-COMMUTATORS"
+        ],
+        "conclusion": "ARITH-HECKE-SHA-ROW",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_SHA_PROGRAMMING.md",
+          "sha256": "32bafe64b01fb1622c28d5e447755ce70ca96cc6f5ee9bded879f4492b6dd7b3",
+          "locator": "Sections 1 and 2, Theorem 1 and equations (1)–(6)"
+        },
+        "assessment": "Border the matrix to force zero moving coordinate. Apply the induced sum and intersection pairing with local coboundary lifts. The invariant quadratic refinement treats wedge relations and commutators produce all translations."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-SHA-EDGE",
+        "premises": [
+          "ARITH-UBC-GRAPH-KERNEL",
+          "ARITH-HECKE-RADO-SELMER",
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "EXT-HECKE-RADO-UNCHANGED-PLACES",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-SHA-EDGE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_SHA_PROGRAMMING.md",
+          "sha256": "32bafe64b01fb1622c28d5e447755ce70ca96cc6f5ee9bded879f4492b6dd7b3",
+          "locator": "Section 4, Lemma 3 and the proof over K"
+        },
+        "assessment": "Combine complex conjugation on old cocycles with compatible residues. Inertia at the first new vertex sets the edge. A nonzero extra ramification image would have a nonzero invariant vector, excluded by transversality at the two new primes."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-SHA-CANCELLATION",
+        "premises": [
+          "ARITH-HECKE-SHA-ROW",
+          "ARITH-HECKE-SHA-EDGE",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-CT-SUM-INTERSECTION",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "SRC-HECKE-SEL-TRIPLE-COMMUTATOR"
+        ],
+        "conclusion": "ARITH-HECKE-SHA-CANCELLATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_SHA_PROGRAMMING.md",
+          "sha256": "32bafe64b01fb1622c28d5e447755ce70ca96cc6f5ee9bded879f4492b6dd7b3",
+          "locator": "Sections 4–5, Lemma 4, comparison (9) and induction (10)–(12)"
+        },
+        "assessment": "Use the norm commutator on the last prime while fixing every selection condition. Cauchy–Schwarz in the first remaining choice produces pair fields. The multiplier-two isogeny lowers the index and preserves the translation character."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-SHA-PROGRAMMING",
+        "premises": [
+          "ARITH-HECKE-SHA-ROW",
+          "ARITH-HECKE-SHA-EDGE",
+          "ARITH-HECKE-SHA-CANCELLATION",
+          "ARITH-UBC-GRAPH-KERNEL",
+          "ARITH-UBC-THETA-RATIO",
+          "ARITH-UBC-ORDINARY-RATIO",
+          "EXT-HECKE-FOUR-SELMER-RADICAL"
+        ],
+        "conclusion": "ARITH-HECKE-SHA-PROGRAMMING",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_SHA_PROGRAMMING.md",
+          "sha256": "32bafe64b01fb1622c28d5e447755ce70ca96cc6f5ee9bded879f4492b6dd7b3",
+          "locator": "Section 3, Theorem 2 and (7), with proof in Sections 4–5 through (13) and examples in Section 6"
+        },
+        "assessment": "Weighted inversion bounds the mean total variation over fixed choices after taking the prime limsup. One prefix recurs along unbounded cutoffs. Pairing radicals read off the cyclic factors and the ordinary comparison reads off the valuation."
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -999210,6 +999478,16 @@
                 "ARITH-HECKE-THREE-PRIMARY-PENCIL",
                 "ARITH-HECKE-THREE-PRIMARY-DETERMINANT"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_SHA_PROGRAMMING.md",
+              "locator": "Sections 1 and 5, Theorem 1.3 and Example 1.4 for lifting and naturality",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-SHA-ROW",
+                "ARITH-HECKE-SHA-CANCELLATION",
+                "ARITH-HECKE-SHA-PROGRAMMING"
+              ]
             }
           ],
           "verification": "source_read",
@@ -999690,6 +999968,16 @@
               "nodes": [
                 "ARITH-HECKE-WATKINS-TORSION-SELMER"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_SHA_PROGRAMMING.md",
+              "locator": "Section 1, Corollary 7 for the polarization from a rational divisor",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-SHA-ROW",
+                "ARITH-HECKE-SHA-CANCELLATION",
+                "ARITH-HECKE-SHA-PROGRAMMING"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1000128,6 +1000416,14 @@
               "nodes": [
                 "ARITH-HECKE-BOUNDED-PAIRING-TRANSLATIONS",
                 "EXT-HECKE-FOUR-SELMER-RADICAL"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_SHA_PROGRAMMING.md",
+              "locator": "Section 2, adaptation of the proof of Proposition 3.3, equations (3.5)–(3.6), using common locally trivial inputs at transpositions",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SHA-ROW"
               ]
             }
           ],
@@ -1002939,6 +1003235,16 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-TILTED-PATHS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_SHA_PROGRAMMING.md",
+              "locator": "Section 2, sum on common classes in (8.4), and Section 4, Kummer conditions under Shapiro in Theorem 4.5 and Example 4.6",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-SHA-ROW",
+                "ARITH-HECKE-SHA-EDGE",
+                "ARITH-HECKE-SHA-CANCELLATION"
               ]
             }
           ]
@@ -1407996,6 +1408302,88 @@
           ],
           "gaps": [],
           "explanation": "Lattice counts for all 119 pairs and 96 selected readings of the eleven-prime example.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_SHA_PROGRAMMING.md",
+          "sha256": "32bafe64b01fb1622c28d5e447755ce70ca96cc6f5ee9bded879f4492b6dd7b3",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-SHA-ROW",
+            "ARITH-HECKE-SHA-PROGRAMMING",
+            "ARITH-HECKE-SHA-EDGE",
+            "ARITH-HECKE-SHA-CANCELLATION"
+          ],
+          "dependencies": [
+            "ARITH-UBC-GRAPH-KERNEL",
+            "ARITH-HECKE-RADO-SELMER",
+            "EXT-HECKE-CT-SUM-INTERSECTION",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "SRC-HECKE-SEL-WEDGE-COMMUTATORS",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "EXT-HECKE-RADO-UNCHANGED-PLACES",
+            "SRC-HECKE-SEL-TRIPLE-COMMUTATOR",
+            "ARITH-UBC-THETA-RATIO",
+            "ARITH-UBC-ORDINARY-RATIO"
+          ],
+          "gaps": [],
+          "explanation": "One moving vertex, exact first forms, preservation over comparison fields, higher cancellation and simultaneous finite-height prescriptions.",
+          "statements": [
+            {
+              "locator": "Theorem 1 (the next bit).",
+              "kind": "theorem",
+              "line": 111,
+              "title": "Theorem 1 (the next bit).",
+              "nodes": [
+                "ARITH-HECKE-SHA-ROW"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 2 (one varying prime at any fixed height).",
+              "kind": "theorem",
+              "line": 285,
+              "title": "Theorem 2 (one varying prime at any fixed height).",
+              "nodes": [
+                "ARITH-HECKE-SHA-PROGRAMMING"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma 3 (adjoining an edge).",
+              "kind": "lemma",
+              "line": 357,
+              "title": "Lemma 3 (adjoining an edge).",
+              "nodes": [
+                "ARITH-HECKE-SHA-EDGE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma 4 (cancellation on the array).",
+              "kind": "lemma",
+              "line": 534,
+              "title": "Lemma 4 (cancellation on the array).",
+              "nodes": [
+                "ARITH-HECKE-SHA-CANCELLATION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_sha_programming.py",
+          "sha256": "03fce837bcc427c0c0e4b772332a569fe041236dfc7fd517891b9760a83c9dd2",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "ARITH-HECKE-SHA-ROW",
+            "ARITH-HECKE-SHA-PROGRAMMING",
+            "ARITH-UBC-GRAPH-KERNEL"
+          ],
+          "gaps": [],
+          "explanation": "Exact pair and four-prime coefficients for the examples of Section 6. The proof supplies the group conclusions.",
           "statements": []
         }
       ]

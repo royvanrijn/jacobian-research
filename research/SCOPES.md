@@ -71905,6 +71905,8 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** For each finite étale algebra A of rank N>=3 over a characteristic-zero field K, exactly card(K) stable polynomial left–right classes over K have a full-degree fibre Spec A. A single family of determinant-one maps of affine three-space has generic degree N, fixed maximum coordinate degree and a common restriction over P=1. Distinct parameters remain inequivalent over the algebraic closure after arbitrary identity stabilization. The multiplicity proof is internal and has no end-to-end formal certificate.
 
+**Authored scope assessment:** At 431 an isolated edge keeps the Selmer classes on the fixed vertices. The next coefficient bits on all old nonedges are independent and uniform in the row. At each fixed height H, with 2H−1 extra fixed transposition primes and one varying prime, all assignments of paired two-primary groups through exponent 2^H occur with positive upper density. The approximation to the higher law uses common subsequences of cutoffs. The bare two-prime row is separate.
+
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
 [Over Characteristic Zero, Every Finite Etale Algebra of Rank at Least Three Is a Full Keller Fiber](../unpublished/common-arithmetic-fibers/main.tex)
@@ -116470,6 +116472,62 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Use the independence of the nonedge wedges on the marked planes and the lifting rule through the prescribed height. The auxiliary population consists of three-cycle products locally square at the excluded places.
+
+### ARITH-HECKE-SHA-ROW
+
+[Simultaneous next bits at a fixed transposition row](arithmetic/HECKE_SHA_PROGRAMMING.md)
+
+**Exact scope:** For old odd subsets whose kernels each detect the fixed row, the first pairings are uniform on the affine restrictions of a common exterior functional in each refined progression. With independent wedges they are independent uniform forms in the row. On planes the first nonzero form at r gives rank zero, Sha[2∞] isomorphic to (Z/2^r)^2 and coefficient valuation s+r on 2s primes.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof using local vanishing at both moving primes, including one prime of bad reduction on the reference twist. The finite counts in Section 6 give all eight next-bit patterns for a star and five different valuations on one fixed triple.
+
+### ARITH-HECKE-SHA-EDGE
+
+[An edge preserving Selmer spaces under Weil restriction](arithmetic/HECKE_SHA_PROGRAMMING.md)
+
+**Exact scope:** For any finite list of restrictions as in Section 4, two new split transposition primes can be chosen to meet just one another among the old and new vertices. All old Selmer classes vanish locally there and twisting by the signed pair preserves each full marked two-Selmer space. The second vertex ranges over a positive density Frobenius set.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof. The examples check edges over the rational base only. Preservation over comparison fields is proved by the action of a two-group on ramification coordinates.
+
+### ARITH-HECKE-SHA-CANCELLATION
+
+[Higher pairing cancellation with finite choices before a final prime](arithmetic/HECKE_SHA_PROGRAMMING.md)
+
+**Exact scope:** In the finite array of Section 4 the limsup over the last prime of each weighted character average in (10) tends to zero as the width tends to infinity, provided the sum of the full projections in the exterior square is nonzero. Weights can depend on all earlier choices and the cutoff.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof using the isogeny comparison from Volume IV. Finite coefficient examples do not test the limiting estimate or the auxiliary restrictions.
+
+### ARITH-HECKE-SHA-PROGRAMMING
+
+[Prescribing two-primary Sha with one moving vertex](arithmetic/HECKE_SHA_PROGRAMMING.md)
+
+**Exact scope:** For every fixed H and finite list of old even subsets satisfying (4), 2H−1 extra fixed transposition vertices suffice to realize every simultaneous history through H with one final prime. The frequencies approximate the successive uniform alternating law along common cutoffs to any prescribed tolerance with a pool depending on the tolerance. Each history has positive upper density. On all old nonedges one can simultaneously specify any r from 1 through H, giving rank zero, Sha[2∞] isomorphic to (Z/2^r)^2 and coefficient valuation H+1+r.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. The replay verifies 96 edge tests and 45 distinct four-prime coefficients including one with r=7 and all nine ordered pairs of exponents through three. No independent descent, full higher natural density, uniform fixed pool for unbounded heights or result on the bare pair is claimed.
 
 ### ARITH-HECKE-RADO-COLOURS
 
