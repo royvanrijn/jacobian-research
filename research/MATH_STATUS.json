@@ -203100,7 +203100,7 @@
           "sources": [
             {
               "path": "combinatorics/KEMPE_COMMON.md",
-              "sha256": "2d138c869b598a6ce0ffc11b3d76d3d668f7a10824f358d73892cc9de18b9076",
+              "sha256": "8b0e81d966de4aa56aaa0b6cc2700af85e5ebfb9cbdf576bd066c43bba92a558",
               "locator": "Lemma (Strand parities)."
             }
           ]
@@ -203124,7 +203124,7 @@
           "sources": [
             {
               "path": "combinatorics/KEMPE_COMMON.md",
-              "sha256": "2d138c869b598a6ce0ffc11b3d76d3d668f7a10824f358d73892cc9de18b9076",
+              "sha256": "8b0e81d966de4aa56aaa0b6cc2700af85e5ebfb9cbdf576bd066c43bba92a558",
               "locator": "Lemma (Number of rounds)."
             }
           ]
@@ -203152,7 +203152,7 @@
           "sources": [
             {
               "path": "combinatorics/KEMPE_COMMON.md",
-              "sha256": "2d138c869b598a6ce0ffc11b3d76d3d668f7a10824f358d73892cc9de18b9076",
+              "sha256": "8b0e81d966de4aa56aaa0b6cc2700af85e5ebfb9cbdf576bd066c43bba92a558",
               "locator": "Theorem (No common coordinate)."
             }
           ]
@@ -203180,8 +203180,66 @@
           "sources": [
             {
               "path": "combinatorics/KEMPE_COMMON.md",
-              "sha256": "2d138c869b598a6ce0ffc11b3d76d3d668f7a10824f358d73892cc9de18b9076",
+              "sha256": "8b0e81d966de4aa56aaa0b6cc2700af85e5ebfb9cbdf576bd066c43bba92a558",
               "locator": "Proposition (An isolated pair)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_kempe_three.py",
+          "artifact_hash": "sha256:6197cd767d18c31ccb415a491e8a7008a882ff8db67f35e2b0236fae73f34a26",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/KEMPE_THREE.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_kempe_three.py",
+            "combinatorics/replay/check_kempe_common.py",
+            "combinatorics/replay/check_kempe_five.py",
+            "combinatorics/replay/check_kempe_cuts.py"
+          ],
+          "id": "COMB-FIVE-THREE",
+          "title": "Three initial projections can all fail to give a repairing cut",
+          "scope": "On an internally six-connected sphere of order 45 both starts fail immediately. Every one of the 63 full target cuts at exterior distance at most two from the initial triple gives a disconnected difference side for both starts. Of the 230 full colourings reachable in three exterior rounds, eight have another cut repairing both through both marks. The minimum distance to a repairing cut is three.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Written proof and internal CPython 3.12.3 replay. Component flips and testing 62370 full cuts by strand parities give identical sets. No minimum order claim.",
+          "sources": [
+            {
+              "path": "combinatorics/KEMPE_THREE.md",
+              "sha256": "7822a5e1cc6c6e02946d74c2a578b9f23686bd3375370481109984d76deec200",
+              "locator": "Theorem (Three projections fail)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_kempe_three.py",
+          "artifact_hash": "sha256:6197cd767d18c31ccb415a491e8a7008a882ff8db67f35e2b0236fae73f34a26",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/KEMPE_THREE.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_kempe_three.py",
+            "combinatorics/replay/check_kempe_common.py",
+            "combinatorics/replay/check_kempe_five.py",
+            "combinatorics/replay/check_kempe_cuts.py"
+          ],
+          "id": "COMB-FIVE-EXTERIOR",
+          "title": "A repair by recolouring the contacts of the repeated pair",
+          "scope": "For rim 0,3,0,2,1 take the exterior 2-neighbours of the first 0 and the exterior 1-neighbours of the second 0. If their union has no exterior 0 neighbour and, when it contains an edge, has no exterior 0 within distance two, there is a repair sharing a companion with the start. A 20-vertex example has neighbour degree sum 30 and both starts fail immediately.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Written proof using a star difference or a filling for the exceptional tips. Internal CPython 3.12.3 replay checks the separate 20-vertex instance.",
+          "sources": [
+            {
+              "path": "combinatorics/KEMPE_THREE.md",
+              "sha256": "7822a5e1cc6c6e02946d74c2a578b9f23686bd3375370481109984d76deec200",
+              "locator": "Proposition (A contact condition)."
             }
           ]
         },
@@ -203660,6 +203718,7 @@
         "GAP-COMB-KEMPE-TRIPLE",
         "GAP-COMB-PARITY-FIVE",
         "GAP-COMB-PARITY-SHARED",
+        "GAP-COMB-PARITY-THREE",
         "GAP-COMB-PAIRING-STRICT",
         "GAP-COMB-PARITY-CYCLE",
         "GAP-COMB-CODE-LINEAR-CUBE",
@@ -203694,7 +203753,7 @@
         "The two deterministic prime constructions at 431 attain limiting rate log₂(4/3)/2. Classical density suffices for termination. Polynomial prime sizes use the 31/32 zero-free region and quantitative Chebotarev. Both selection algorithms take exponential time.",
         "At a degree-five deletion a class can be chosen by the configuration proof. A prescribed trapped class can lose every first bit in its span, even at minimum degree five.",
         "One ternary column gives T_L(N) ≥ c√N (9/5)^(N/4) for large N. Additive inner codes over nine symbols cannot beat (25/81)^n through length 115 or at any length with ternary codimension at most 106. The strict linear rate question remains open here.",
-        "Contraction leaves at most two odd cycles joined by a marked matching edge. One exchange works on the eight trapped classes and their indicated continuations. It fails in general, even without separating triangles. Disjoint exchanges can cost arbitrarily many cycles when two successive exchanges suffice. At degree five, a local degree condition and a construction with boundary length at most seven give repairs. All three exterior pairings can be prescribed independently even with internal six-connectivity. A common exterior second bit can fail for both starts at order 42. The one-of-four question remains open.",
+        "Contraction leaves at most two odd cycles joined by a marked matching edge. One exchange works on the eight trapped classes and their indicated continuations. It fails in general, even without separating triangles. Disjoint exchanges can cost arbitrarily many cycles when two successive exchanges suffice. At degree five, a local degree condition and a construction with boundary length at most seven give repairs. All three exterior pairings can be prescribed independently even with internal six-connectivity. A local contact condition gives a direct repair. A common second bit can fail at order 42. Allowing all three initial projections still fails at order 45. The one-of-four question remains open.",
         "The repair polynomial counts disjoint alternating cycles. Its least exponent is unbounded even at minimum degree five without separating triangles. The examples still have separating quadrilaterals. They do not bound the number of successive exchanges using intermediate matchings.",
         "A strict projective witness requires rank at least seven and nullity at least nine. At length sixteen only rank seven remains. The two-basis minima at ranks seven and eight are 85291 and 390625. Sparse rows or columns, point gluing and the specified complete Tetra couplings give no strict gain at any length."
       ]
@@ -529979,12 +530038,17 @@
           },
           {
             "path": "combinatorics/KEMPE_COMMON.md",
-            "sha256": "2d138c869b598a6ce0ffc11b3d76d3d668f7a10824f358d73892cc9de18b9076",
+            "sha256": "8b0e81d966de4aa56aaa0b6cc2700af85e5ebfb9cbdf576bd066c43bba92a558",
+            "locator": "Replay and remaining question"
+          },
+          {
+            "path": "combinatorics/KEMPE_THREE.md",
+            "sha256": "7822a5e1cc6c6e02946d74c2a578b9f23686bd3375370481109984d76deec200",
             "locator": "Replay and remaining question"
           }
         ],
-        "next_action": "Allow the first held exterior cut to be any of the three original projections, independently of the admissible start whose difference must be connected and cross a mark. Alternatively use the five remaining degree-sum 27 triples and the second-ring degree bound of 44. Degree sums at least 28 still occur when choosing the repeated pair in the induction.",
-        "assessment": "COMB-FIVE-LOCAL, COMB-FIVE-SEVEN and COMB-FIVE-THIRD give sufficient conditions of unbounded order. COMB-KEMPE-PAIRINGS and COMB-KEMPE-RESPONSE allow arbitrary triples and one chosen response. COMB-FIVE-NOCOMMON and COMB-FIVE-ISLAND refute the common-coordinate strengthening suggested by COMB-FIVE-SHARED. Both examples admit ordinary repairs. No general proof or counterexample here."
+        "next_action": "Allow the repairing cut to be any projection of a full colouring whose restriction is reachable in at most three exterior rounds, independently of the last held cut. The general question also allows longer sequences or leaving the exterior class. For induction with a chosen repeated pair, degree sums at least 28 remain.",
+        "assessment": "COMB-FIVE-LOCAL, COMB-FIVE-SEVEN, COMB-FIVE-THIRD and COMB-FIVE-EXTERIOR give sufficient conditions of unbounded order. COMB-FIVE-NOCOMMON and COMB-FIVE-ISLAND refute the common-coordinate requirement. COMB-FIVE-THREE excludes all three initial projections with a prescribed last held repair cut, even dropping the mark condition. Its order 45 example admits ordinary repairs. No general proof or counterexample here."
       },
       {
         "id": "GAP-COMB-PARITY-SHARED",
@@ -530000,12 +530064,12 @@
         "sources": [
           {
             "path": "combinatorics/KEMPE_COMMON.md",
-            "sha256": "2d138c869b598a6ce0ffc11b3d76d3d668f7a10824f358d73892cc9de18b9076",
+            "sha256": "8b0e81d966de4aa56aaa0b6cc2700af85e5ebfb9cbdf576bd066c43bba92a558",
             "locator": "Theorem (No common coordinate)."
           },
           {
             "path": "combinatorics/KEMPE_COMMON.md",
-            "sha256": "2d138c869b598a6ce0ffc11b3d76d3d668f7a10824f358d73892cc9de18b9076",
+            "sha256": "8b0e81d966de4aa56aaa0b6cc2700af85e5ebfb9cbdf576bd066c43bba92a558",
             "locator": "Proposition (An isolated pair)."
           },
           {
@@ -530015,6 +530079,31 @@
           }
         ],
         "assessment": "Refuted by COMB-FIVE-NOCOMMON even without the mark and single-cycle conditions. COMB-FIVE-ISLAND gives a separate obstruction from a disconnected difference when shared targets cross marks."
+      },
+      {
+        "id": "GAP-COMB-PARITY-THREE",
+        "title": "A last held repair cut from any of the three initial projections",
+        "scope": "Under the hypotheses of GAP-COMB-PARITY-FIVE, whenever both immediate tests fail, some ordinary repair of either admissible start has a target cut sharing a companion on the exterior with some initial projection, allowing the sum projection and a choice independent of the start.",
+        "topic": "combinatorics",
+        "kind": "gap",
+        "status": "falsified",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "sources": [
+          {
+            "path": "combinatorics/KEMPE_THREE.md",
+            "sha256": "7822a5e1cc6c6e02946d74c2a578b9f23686bd3375370481109984d76deec200",
+            "locator": "Theorem (Three projections fail)."
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_three.py",
+            "sha256": "6197cd767d18c31ccb415a491e8a7008a882ff8db67f35e2b0236fae73f34a26",
+            "locator": "Python 3 checker"
+          }
+        ],
+        "assessment": "Refuted by COMB-FIVE-THREE even without requiring a mark. A projection other than the last held one can still repair both starts."
       },
       {
         "id": "GAP-COMB-PAIRING-STRICT",
@@ -530711,6 +530800,39 @@
         "origin": "internal",
         "dependency_coverage": "complete",
         "sources": [
+          {
+            "path": "combinatorics/replay/check_kempe_common.py",
+            "sha256": "4ab2a825d9aed8e8d29bc71f38ca93884874660f4064b97d62e2a675c992be95",
+            "locator": "Python 3 checker"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_five.py",
+            "sha256": "e0aefe65528240fd53da4c436f54281c643eb0070f45d643eb9b0163a0d61d58",
+            "locator": "Python 3 checker"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_cuts.py",
+            "sha256": "ad7dd5cf45cc2d34e2159ea5f4c453290ddd0bb9ec401c5e7fa0a691ef83c8b6",
+            "locator": "Python 3 checker"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-COMB-FIVE-THREE",
+        "title": "A sphere of order 45 and the three initial projections",
+        "scope": "Verify internal six-connectivity and the prescribed deletion. Compare exterior switches with strand parities on all full projections, check separated pairs for both differences, enumerate reachable colourings and verify the alternative output cut. Check the 20-vertex contact example.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_kempe_three.py",
+            "sha256": "6197cd767d18c31ccb415a491e8a7008a882ff8db67f35e2b0236fae73f34a26",
+            "locator": "Python 3 checker"
+          },
           {
             "path": "combinatorics/replay/check_kempe_common.py",
             "sha256": "4ab2a825d9aed8e8d29bc71f38ca93884874660f4064b97d62e2a675c992be95",
@@ -849127,7 +849249,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_COMMON.md",
-          "sha256": "2d138c869b598a6ce0ffc11b3d76d3d668f7a10824f358d73892cc9de18b9076",
+          "sha256": "8b0e81d966de4aa56aaa0b6cc2700af85e5ebfb9cbdf576bd066c43bba92a558",
           "locator": "Lemma (Strand parities)."
         }
       },
@@ -849141,7 +849263,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_COMMON.md",
-          "sha256": "2d138c869b598a6ce0ffc11b3d76d3d668f7a10824f358d73892cc9de18b9076",
+          "sha256": "8b0e81d966de4aa56aaa0b6cc2700af85e5ebfb9cbdf576bd066c43bba92a558",
           "locator": "Lemma (Number of rounds)."
         }
       },
@@ -849159,7 +849281,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_COMMON.md",
-          "sha256": "2d138c869b598a6ce0ffc11b3d76d3d668f7a10824f358d73892cc9de18b9076",
+          "sha256": "8b0e81d966de4aa56aaa0b6cc2700af85e5ebfb9cbdf576bd066c43bba92a558",
           "locator": "Theorem (No common coordinate)."
         }
       },
@@ -849176,8 +849298,42 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_COMMON.md",
-          "sha256": "2d138c869b598a6ce0ffc11b3d76d3d668f7a10824f358d73892cc9de18b9076",
+          "sha256": "8b0e81d966de4aa56aaa0b6cc2700af85e5ebfb9cbdf576bd066c43bba92a558",
           "locator": "Proposition (An isolated pair)."
+        }
+      },
+      {
+        "id": "RULE-COMB-FIVE-THREE",
+        "premises": [
+          "COMB-FIVE-PHASES",
+          "COMB-FIVE-ROUNDS",
+          "SRC-COMB-KEMPE-COMMON-CUT",
+          "SRC-COMB-PARITY-DUAL",
+          "SRC-COMB-FIVE-THREE"
+        ],
+        "conclusion": "COMB-FIVE-THREE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/KEMPE_THREE.md",
+          "sha256": "7822a5e1cc6c6e02946d74c2a578b9f23686bd3375370481109984d76deec200",
+          "locator": "Theorem (Three projections fail)."
+        }
+      },
+      {
+        "id": "RULE-COMB-FIVE-EXTERIOR",
+        "premises": [
+          "SRC-COMB-KEMPE-COMMON-CUT",
+          "SRC-COMB-PARITY-DUAL",
+          "SRC-COMB-FIVE-THREE"
+        ],
+        "conclusion": "COMB-FIVE-EXTERIOR",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/KEMPE_THREE.md",
+          "sha256": "7822a5e1cc6c6e02946d74c2a578b9f23686bd3375370481109984d76deec200",
+          "locator": "Proposition (A contact condition)."
         }
       },
       {
@@ -1026043,6 +1026199,14 @@
               "nodes": [
                 "COMB-FIVE-NOCOMMON"
               ]
+            },
+            {
+              "path": "combinatorics/KEMPE_THREE.md",
+              "locator": "The exact requirement",
+              "role": "context",
+              "nodes": [
+                "COMB-FIVE-THREE"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1026080,7 +1026244,8 @@
           "citation": "Zdeněk Dvořák and Bernard Lidický, arXiv:1907.04066v2, §1.2, Observation 4, Theorem 5 and §3, Lemma 7.",
           "identifiers": {},
           "urls": [
-            "https://arxiv.org/pdf/1907.04066#page=4"
+            "https://arxiv.org/pdf/1907.04066#page=4",
+            "https://arxiv.org/pdf/1907.04066#page=5"
           ],
           "local_sources": [],
           "resource_type": "paper",
@@ -1026117,6 +1026282,14 @@
               "role": "context",
               "nodes": [
                 "COMB-DYADIC-SWITCHES"
+              ]
+            },
+            {
+              "path": "combinatorics/KEMPE_THREE.md",
+              "locator": "The exact requirement",
+              "role": "context",
+              "nodes": [
+                "COMB-FIVE-THREE"
               ]
             }
           ],
@@ -1436829,7 +1437002,7 @@
         },
         {
           "path": "combinatorics/KEMPE_COMMON.md",
-          "sha256": "2d138c869b598a6ce0ffc11b3d76d3d668f7a10824f358d73892cc9de18b9076",
+          "sha256": "8b0e81d966de4aa56aaa0b6cc2700af85e5ebfb9cbdf576bd066c43bba92a558",
           "role": "evidence",
           "claims": [
             "COMB-FIVE-PHASES",
@@ -1436840,11 +1437013,13 @@
           "dependencies": [
             "SRC-COMB-KEMPE-COMMON-CUT",
             "SRC-COMB-PARITY-DUAL",
-            "SRC-COMB-FIVE-COMMON"
+            "SRC-COMB-FIVE-COMMON",
+            "COMB-FIVE-THREE"
           ],
           "gaps": [
             "GAP-COMB-PARITY-SHARED",
-            "GAP-COMB-PARITY-FIVE"
+            "GAP-COMB-PARITY-FIVE",
+            "GAP-COMB-PARITY-THREE"
           ],
           "explanation": "All switches on one exterior by strand parities, a round distance formula and two exact counterexamples to a common second coordinate.",
           "statements": [
@@ -1436987,6 +1437162,61 @@
               "title": "Corollary (Simultaneous fixed precision).",
               "nodes": [
                 "COMB-DYADIC-FIXED"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_kempe_three.py",
+          "sha256": "6197cd767d18c31ccb415a491e8a7008a882ff8db67f35e2b0236fae73f34a26",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-COMB-FIVE-THREE"
+          ],
+          "gaps": [],
+          "explanation": "Verify internal six-connectivity and the prescribed deletion. Compare exterior switches with strand parities on all full projections, check separated pairs for both differences, enumerate reachable colourings and verify the alternative output cut. Check the 20-vertex contact example.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/KEMPE_THREE.md",
+          "sha256": "7822a5e1cc6c6e02946d74c2a578b9f23686bd3375370481109984d76deec200",
+          "role": "evidence",
+          "claims": [
+            "COMB-FIVE-THREE",
+            "COMB-FIVE-EXTERIOR"
+          ],
+          "dependencies": [
+            "SRC-COMB-KEMPE-COMMON-CUT",
+            "SRC-COMB-PARITY-DUAL",
+            "COMB-FIVE-PHASES",
+            "COMB-FIVE-ROUNDS",
+            "SRC-COMB-FIVE-THREE"
+          ],
+          "gaps": [
+            "GAP-COMB-PARITY-THREE",
+            "GAP-COMB-PARITY-FIVE"
+          ],
+          "explanation": "All six choices of first projection and admissible start, a different output coordinate after three rounds and a positive case by contact recolouring.",
+          "statements": [
+            {
+              "locator": "Theorem (Three projections fail).",
+              "kind": "theorem",
+              "line": 71,
+              "title": "Theorem (Three projections fail).",
+              "nodes": [
+                "COMB-FIVE-THREE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (A contact condition).",
+              "kind": "proposition",
+              "line": 223,
+              "title": "Proposition (A contact condition).",
+              "nodes": [
+                "COMB-FIVE-EXTERIOR"
               ],
               "mapping_kind": "exact-statement"
             }

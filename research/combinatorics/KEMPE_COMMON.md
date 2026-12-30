@@ -276,11 +276,9 @@ The internal check uses CPython 3.12.3 with the standard library,
 The rotation systems and words suffice to reproduce the proofs.
 No minimality or frequency claim is made.
 
-A sufficient question left by these examples is whether, whenever
-both starts fail, an ordinary repair of some \(a\in\{x,y\}\) can
-be chosen with its target \(z\) sharing an exterior companion with
-**some** \(f\in\{x,y,x+y\}\), allowing \(f\ne a\). This decouples
-the first held cut from the bit whose difference must be connected.
-The witness above needs that freedom. The general one-of-four
-conjecture places no restriction on exterior rounds. Neither a proof
-of that conjecture nor a catalogue-free induction follows here.
+Allowing the first held cut to be any of the three original
+projections, independently of the admissible bit being repaired,
+also [fails at order 45](KEMPE_THREE.md). The same example shows
+that a different output coordinate of a reachable colouring can
+repair both starts. The general one-of-four conjecture places no
+restriction on exterior rounds and remains open here.
