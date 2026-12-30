@@ -3288,6 +3288,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Isolating a higher pairing on one edge of a simple graph at 431 | Internal result | proved | [Source](HECKE_TWO_SHA_GRAPH.md) |
 | Independent splitting of the lifting colour at every fixed depth | Internal result | proved | [Source](HECKE_TWO_SHA_GRAPH.md) |
 | A random graph of entire two-primary Tate–Shafarevich groups at 431 | Internal result | proved | [Source](HECKE_TWO_SHA_GRAPH.md) |
+| The joint first Cassels–Tate forms of every even subproduct at 431 | Internal result | proved | [Source](HECKE_EVEN_SUBPRODUCTS.md) |
+| Independent lifting histories for the pairs and the four-prime twist at 431 | Internal result | proved | [Source](HECKE_EVEN_SUBPRODUCTS.md) |
 | Independent differences across fixed 431 bases in arbitrary fibres | Internal result | proved | [Source](HECKE_TWO_FIXED.md) |
 | Positive frequencies of all finite colours for one of two fixed bases | Internal result | proved | [Source](HECKE_TWO_FIXED.md) |
 | Random prime subsequences realize all countable graphs outside at most two bases at 431 | Internal result | proved | [Source](HECKE_TWO_FIXED.md) |
@@ -3997,7 +3999,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Optimal number of pair-direction counts modulo 11 and 121 | Internal result | proved | [Source](LEHMER_FIVE_SQUARES.md) |
 | Conditional variation of the five-square test at every fixed depth | Internal result | proved | [Source](LEHMER_FIVE_SQUARES.md) |
 
-**Computed obligations:** 462 unresolved; 108 resolved within their exact scope.
+**Computed obligations:** 464 unresolved; 108 resolved within their exact scope.
 
 
 Scope limits:
@@ -4362,6 +4364,7 @@ Scope limits:
 - The 431 random graph law gives relative product frequencies for all patterns of any prescribed size o(log X) at prime scale X for almost all zero two-Selmer bases up to X. The ordered universality thresholds have distinct Poisson laws for three colours and rank-zero copies. For each fixed nonsquare residue and deterministic schedule, one random prime per interval almost surely gives ordered countable universality on subsequences outside at most two bases in Z. Exact fixed-base frequencies remain open. The absolute sign reduces to a scalar Rédei symbol over the fixed cubic, a fixed-module evaluation and separate vertex factors.
 - For a relative density-one set of zero two-Selmer bases at 431, the pairs of a fixed sample in one cell at Y=d have independent limiting two-primary groups (ℤ/2^j)² with probabilities 2^(−j−1) for j≥0. All sampled ranks are zero with probability tending to one. The explicit growing sample range applies to fixed depth. The individual fixed-base limit remains open.
 - For 431 twisted by k→∞ interval primes with k=X^{o(1)}, the normalized prime sum is Gaussian independently of the full marked two-power Selmer tower. Under elliptic RH the shifted laws, central upper tails and a quarter-Gaussian lower bound for odd derivative intervals follow. The central joint laws are equivalent to one sign-averaged upper estimate on O(log L) translated prime bands. This estimate and the shrinking ratio limit remain open. The half-support laws alone permit sharp nonzero ratio losses.
+- At 431 the first pairings on all even subproducts have the affine law (1) on the induced kernels, with exact relations including an odd sum on the Petersen graph. Given six active pair groups in the growing-base limit, the four-prime twist has independent uniform forms on successive radicals. Higher tests in the kernel of (4) for larger samples remain open.
 
 Tracked obligations (computed states):
 
@@ -4536,6 +4539,8 @@ Tracked obligations (computed states):
 - **mathematical / conditional:** [Can every finite graph be realized on distinct primes 13 modulo 3448 with V=0 on edges and V=2 on every nonedge?](HECKE_RADO_COLOURS.md) — GAP-ARITH-HECKE-RADO-TWO-NONEDGES
 - **mathematical / open:** [For each fixed H≥1, any finite list of distinct old primes p_i congruent to 13 modulo 3448 and every choice 0≤k_i≤H, are there arbitrarily large primes q in that progression with V(p_i q)=2k_i for all i?](HECKE_RADO_COLOURS.md) — GAP-ARITH-HECKE-RADO-PRIME-ROWS
 - **verification / open:** [Independently audit the simultaneous edge comparison and full two-primary graph law. Check the orthogonal lifts, the two inertia groups, ramification after label expansion, the nonnegative average and the two limits.](HECKE_TWO_SHA_GRAPH.md) — VERIFY-ARITH-HECKE-TWO-SHA-GRAPH
+- **mathematical / open:** [Determine the joint higher pairing and entire two-primary group law for every even subproduct of a fixed sample when the vertex test (4) has kernel.](HECKE_EVEN_SUBPRODUCTS.md) — GAP-ARITH-HECKE-EVEN-TOWERS
+- **verification / open:** [Independently audit the local carries, the eight-corner formula, Koymans–Smith admissibility and the higher comparison on the glued variety.](HECKE_EVEN_SUBPRODUCTS.md) — VERIFY-ARITH-HECKE-EVEN-SUBPRODUCTS
 - **mathematical / open:** [Is there a density-one subset of Z such that for each fixed d in it the three-colour product law of Theorem 1 holds for every fixed sample size in each cell as Y tends to infinity?](HECKE_TWO_RANDOM.md) — GAP-ARITH-HECKE-TWO-FIXED-BASE
 - **mathematical / open:** [For each fixed finite graph on primes 13 modulo 3448, is there a bound depending only on those primes for the number of admissible three-cycle factors of one common m realizing every assignment of positive heights on the nonedges in (4), with d_ij=1?](HECKE_RADO_COLOURS.md) — GAP-ARITH-HECKE-RADO-COMMON-BUDGET
 - **mathematical / open:** [Can every finite symmetric array of nonnegative off-diagonal integers k_ij occur with normalized valuation 2k_ij at all bare pair twists D=p_i p_j, using distinct primes 13 modulo 3448 and no auxiliary factors?](HECKE_RADO_COLOURS.md) — GAP-ARITH-HECKE-RADO-PRIME-COLOURS
