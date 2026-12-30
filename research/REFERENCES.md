@@ -10,7 +10,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 
 ## Classical background and novelty limits
 
-346 scoped comparisons name 939 DAG nodes, including 438 of 9202 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+346 scoped comparisons name 939 DAG nodes, including 438 of 9203 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|

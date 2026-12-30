@@ -205678,8 +205678,35 @@
           "sources": [
             {
               "path": "combinatorics/KEMPE_SINGLE.md",
-              "sha256": "5ede1fee8f3a5b6445185c142eb2dcde4954caa853d3224a703eb00a085d43e9",
+              "sha256": "49f12720b6bec37aeaf04b0df4459b2002ff59b1df1e783f8b357a07e5c4285e",
               "locator": "Theorem (Matching on a high link)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_kempe_fringe.py",
+          "artifact_hash": "sha256:2a81f8486146f1cb1915903707ef111dd5336d8af28dadda4c9ad60c49998a47",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/KEMPE_FRINGE.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_kempe_fringe.py",
+            "combinatorics/replay/check_kempe_rings.cpp"
+          ],
+          "id": "COMB-KEMPE-FRINGE",
+          "title": "Charge at isolated vertices and leaves of the high subgraph",
+          "scope": "In a least triangulated counterexample the high vertices cannot be independent. Every isolated high vertex and every leaf above degree seven has nonpositive refined charge, as does each endpoint of a component consisting of two sevens. Other leaves contribute at most one. At least eight high vertices contribute positively, all of degrees seven to nine. If the high subgraph is a matching with isolated vertices, at least twenty-four edges join a seven to a vertex of higher degree.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal CPython and C++20 replay of the generated interval rankings with a written path lengthening and matching argument. Contributions within larger high components and at mixed degree edges remain open.",
+          "sources": [
+            {
+              "path": "combinatorics/KEMPE_FRINGE.md",
+              "sha256": "caa955ea4d2ed3445273836553523848b7ac66b23d3c76f503e815be4df3d9c1",
+              "locator": "Theorem (Isolated vertices and leaves)."
             }
           ]
         },
@@ -206204,7 +206231,7 @@
         "The repair polynomial counts disjoint alternating cycles. Its least exponent is unbounded even at minimum degree five without separating triangles. The examples still have separating quadrilaterals. They do not bound the number of successive exchanges using intermediate matchings.",
         "A strict projective witness requires at least 40 points, rank at least twelve and nullity at least fourteen. Pairwise independence detects the fractional family even in projection. Disjoint supports of weights at most seven covering 20/21 of the positions exclude a gain in every dimension. At rank seven and length sixteen N≥43543. The two-basis minima at ranks seven and eight are 85291 and 390625.",
         "At degrees five and five or five and six a prescribed transfer can lie in a bad exterior class even when a transfer with identical contacts succeeds. A single deletion class can fail at both low neighbours. Bad classes containing transfers have at least 72 and 104 members respectively. Choosing a successful class without a catalogue remains open.",
-        "The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour. A separate charge bound rules out independent high vertices all of degree seven. Matching second units to adjacent sixes along alternating strings bounds the degree plus the number of high neighbours by eleven at any remaining positive contribution."
+        "The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour. Matching extra units along alternating strings and testing isolated vertices and leaves confine positive refined charge to degrees seven through nine with at least one high neighbour. At least eight such terms are needed. Bounding their total is open."
       ]
     },
     {
@@ -533036,6 +533063,29 @@
         "evidence_type": "exact_certificate"
       },
       {
+        "id": "SRC-COMB-FRINGE-TEST",
+        "title": "Interval rankings at isolated high vertices and leaves",
+        "scope": "Generate isolated low links and matched private fives at leaves. Test the exposed walks with up to two blocks of additional tips and the two-seven component by two-interval rankings of length at most sixteen. Only tests with complete rankings remove cases.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_kempe_fringe.py",
+            "sha256": "2a81f8486146f1cb1915903707ef111dd5336d8af28dadda4c9ad60c49998a47",
+            "locator": "isolated, leaves, leaf_masks, grow, disks, search and double_wheels"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_rings.cpp",
+            "sha256": "59d4b7374c2d2bd1d770a88adf78514755adc7daa83b846a3218aa2823b40e81",
+            "locator": "Disk, Table, Ring, Fill and solve before main"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
         "id": "SRC-COMB-KEMPE-CUTS",
         "title": "Six planar triangulations and the two local contact tables",
         "scope": "Generate each trapped Kempe class from one seed, enumerate all sums by minimum length, solve both first-bit lifts and all second bits, verify every edge and count distinct planes. Check both local replacements and the initial disk and class.",
@@ -533292,11 +533342,16 @@
           },
           {
             "path": "combinatorics/KEMPE_SINGLE.md",
-            "sha256": "5ede1fee8f3a5b6445185c142eb2dcde4954caa853d3224a703eb00a085d43e9",
+            "sha256": "49f12720b6bec37aeaf04b0df4459b2002ff59b1df1e783f8b357a07e5c4285e",
+            "locator": "Replay and remaining charge"
+          },
+          {
+            "path": "combinatorics/KEMPE_FRINGE.md",
+            "sha256": "caa955ea4d2ed3445273836553523848b7ac66b23d3c76f503e815be4df3d9c1",
             "locator": "Replay and remaining charge"
           }
         ],
-        "next_action": "Use the matching of extra units to adjacent sixes to control the remaining contributions at vertices with degree plus high-neighbour count at most eleven. Seek a transfer along edges between high vertices.",
+        "next_action": "Offset the unit contributions of degree-seven leaves and the remaining positive terms at degrees seven to nine using contraction weights on both sides of high edges. Target components containing sevens with two high neighbours.",
         "assessment": "Prescribing the transfer fails at both edge types even with identical contacts. Prescribing one starting class and allowing both low neighbours can also fail. All three spheres have successful classes on the same edges."
       },
       {
@@ -854706,8 +854761,27 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_SINGLE.md",
-          "sha256": "5ede1fee8f3a5b6445185c142eb2dcde4954caa853d3224a703eb00a085d43e9",
+          "sha256": "49f12720b6bec37aeaf04b0df4459b2002ff59b1df1e783f8b357a07e5c4285e",
           "locator": "Theorem (Matching on a high link)."
+        }
+      },
+      {
+        "id": "RULE-COMB-KEMPE-FRINGE",
+        "premises": [
+          "SRC-COMB-FRINGE-TEST",
+          "COMB-KEMPE-SINGLE",
+          "COMB-KEMPE-CHARGE",
+          "COMB-KEMPE-SEVEN",
+          "SRC-COMB-KEMPE-SEPARATORS",
+          "COMB-KEMPE-INTERVALS"
+        ],
+        "conclusion": "COMB-KEMPE-FRINGE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/KEMPE_FRINGE.md",
+          "sha256": "caa955ea4d2ed3445273836553523848b7ac66b23d3c76f503e815be4df3d9c1",
+          "locator": "Theorem (Isolated vertices and leaves)."
         }
       },
       {
@@ -1448725,7 +1448799,7 @@
         },
         {
           "path": "combinatorics/KEMPE_SINGLE.md",
-          "sha256": "5ede1fee8f3a5b6445185c142eb2dcde4954caa853d3224a703eb00a085d43e9",
+          "sha256": "49f12720b6bec37aeaf04b0df4459b2002ff59b1df1e783f8b357a07e5c4285e",
           "role": "evidence",
           "claims": [
             "COMB-KEMPE-SINGLE"
@@ -1448752,6 +1448826,50 @@
               "title": "Theorem (Matching on a high link).",
               "nodes": [
                 "COMB-KEMPE-SINGLE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_kempe_fringe.py",
+          "sha256": "2a81f8486146f1cb1915903707ef111dd5336d8af28dadda4c9ad60c49998a47",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-COMB-FRINGE-TEST"
+          ],
+          "gaps": [],
+          "explanation": "Generate isolated low links and matched private fives at leaves. Test the exposed walks with up to two blocks of additional tips and the two-seven component by two-interval rankings of length at most sixteen. Only tests with complete rankings remove cases.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/KEMPE_FRINGE.md",
+          "sha256": "caa955ea4d2ed3445273836553523848b7ac66b23d3c76f503e815be4df3d9c1",
+          "role": "evidence",
+          "claims": [
+            "COMB-KEMPE-FRINGE"
+          ],
+          "dependencies": [
+            "SRC-COMB-FRINGE-TEST",
+            "COMB-KEMPE-SINGLE",
+            "COMB-KEMPE-CHARGE",
+            "COMB-KEMPE-SEVEN",
+            "SRC-COMB-KEMPE-SEPARATORS",
+            "COMB-KEMPE-INTERVALS"
+          ],
+          "gaps": [
+            "GAP-COMB-KEMPE-ADJACENT"
+          ],
+          "explanation": "Lengthening exterior paths and exposing matched tips to bound charge on isolated vertices and leaves of the high subgraph.",
+          "statements": [
+            {
+              "locator": "Theorem (Isolated vertices and leaves).",
+              "kind": "theorem",
+              "line": 33,
+              "title": "Theorem (Isolated vertices and leaves).",
+              "nodes": [
+                "COMB-KEMPE-FRINGE"
               ],
               "mapping_kind": "exact-statement"
             }

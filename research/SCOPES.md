@@ -133597,7 +133597,7 @@ A strict projective witness requires at least 40 points, rank at least twelve an
 
 At degrees five and five or five and six a prescribed transfer can lie in a bad exterior class even when a transfer with identical contacts succeeds. A single deletion class can fail at both low neighbours. Bad classes containing transfers have at least 72 and 104 members respectively. Choosing a successful class without a catalogue remains open.
 
-The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour. A separate charge bound rules out independent high vertices all of degree seven. Matching second units to adjacent sixes along alternating strings bounds the degree plus the number of high neighbours by eleven at any remaining positive contribution.
+The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour. Matching extra units along alternating strings and testing isolated vertices and leaves confine positive refined charge to degrees seven through nine with at least one high neighbour. At least eight such terms are needed. Bounding their total is open.
 
 ### COMB-PETERSEN-52
 
@@ -136458,6 +136458,20 @@ The rank-four weights give a strict comparison at every positively charged verte
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Written induction on strings of arbitrary length using ten internal exact rational projections on rims of lengths eight to thirteen. Keeping negative charge at shared fives further restricts isolated elevens. The total on the remaining links is open.
+
+### COMB-KEMPE-FRINGE
+
+[Charge at isolated vertices and leaves of the high subgraph](combinatorics/KEMPE_FRINGE.md)
+
+**Exact scope:** In a least triangulated counterexample the high vertices cannot be independent. Every isolated high vertex and every leaf above degree seven has nonpositive refined charge, as does each endpoint of a component consisting of two sevens. Other leaves contribute at most one. At least eight high vertices contribute positively, all of degrees seven to nine. If the high subgraph is a matching with isolated vertices, at least twenty-four edges join a seven to a vertex of higher degree.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal CPython and C++20 replay of the generated interval rankings with a written path lengthening and matching argument. Contributions within larger high components and at mixed degree edges remain open.
 
 ### COMB-PARITY-JOINS
 

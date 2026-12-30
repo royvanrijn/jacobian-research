@@ -301,8 +301,7 @@ python3 -B research/combinatorics/replay/check_kempe_single.py
 ~~~
 
 The matching gives the upper bound \(12-d-q\) at each vertex
-in \(B\). Positive terms may still occur at sevens with one to
-four high neighbours, eights with at most three, nines with at
-most two, tens with at most one, and isolated elevens. Bounding
-their sum remains open. The argument uses finite local projections
-and no list of unavoidable configurations.
+in \(B\). The [test for isolated vertices and leaves](KEMPE_FRINGE.md)
+now excludes every isolated high vertex from positive charge.
+Of the leaves only sevens can contribute positively, by at most
+one unit. Bounding the total on the remaining components is open.
