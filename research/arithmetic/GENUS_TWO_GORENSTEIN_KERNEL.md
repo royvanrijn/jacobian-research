@@ -1,5 +1,12 @@
 # The genus-two Gorenstein kernel for all numbers of markings
 
+At seven markings the socle pairing is perfect. At eight its kernel
+has dimension 14. For every number of markings we describe the kernel
+as a square-zero ideal and give a minimal set of generators. The same
+answer holds in tautological Chow and tautological cohomology. The
+passage to Chow uses a relation on **four** markings, tracked before
+the separating boundary is pushed forward.
+
 Work over \(\mathbb C\), with rational coefficients on stacks. Put
 \(X_n=\mathcal M^{\rm ct}_{2,n}\), \(R^d=R^d(X_n)\) in Chow and
 \(RH^{2d}=\operatorname{cl}R^d\). Use \(K^d\) and \(K_H^d\) for the
@@ -8,34 +15,83 @@ in both cases. We use the socle and its cycle isomorphism in
 [Canning–Larson–Schmitt (CLS), v2, (3)–(4)](https://arxiv.org/pdf/2607.02249).
 All assertions about Chow below concern the tautological subring.
 
-**Theorem G1 (Generation).** For every \(n\ge0\), cycle class gives an
-isomorphism \(R^*(X_n)\simeq RH^{2*}(X_n)\). For \(0\le d\le n+1\),
-in either theory,
+On a subset of \(4a\) labels let \(M\) be a perfect matching.
+Write \(\Delta_M\) for the pullback of \(\Delta_{2,2a}\) retaining
+these labels in paired order. The rows of the Abel–Jacobi matrix are
+the differences of the two marks in each pair. Changing a row sign or
+permuting the rows preserves the zero insertions and the determinant
+correction. Call \(M\) noncrossing if no two pairs have endpoints
+\(i<j<k<l\) paired as \(ik,jl\), using
+the inherited order.
+
+**Theorem G1 (Generation).**
+For every \(n\ge0\), cycle class gives an isomorphism
+\(R^*(X_n)\simeq RH^{2*}(X_n)\). In either theory a minimal homogeneous
+generating set for the radical as an ideal on \(X_n\) consists of the
+\(\Delta_M\) for all noncrossing matchings on all \(4a\)-subsets,
+\(a\ge2\). Thus in codimension \(2a+1\) one needs exactly
+\[
+             \binom n{4a}\frac{1}{2a+1}\binom{4a}{2a}
+\]
+generators, and none in other degrees. The radical is nonzero
+precisely in codimensions \(5\le d\le n-3\).
+
+There is a second formula using just **one** ordered class per \(a\).
+Let \(P,Q\) keep respectively the first \(4a\) and last \(n\) markings.
+For \(0\le d\le n+1\),
 \[
  K^d(X_n)=
  \sum_{\substack{a\ge2\\4a\le \min(n,2d-2,2n+2-2d)}}
  Q_*\left(P^*\Delta_{2,2a}\cdot R^{d+2a-1}(X_{n+4a})\right).
  \tag{1}
 \]
-Here \(P,Q\) keep respectively the first \(4a\) and last \(n\) markings.
-The rows of the Abel–Jacobi matrix are disjoint differences, as in
-[Canning et al. (C), v3, (58), §6.4 and Speculation 53](https://arxiv.org/pdf/2601.04353).
-We use a single ordered elliptic factor for all zero coordinates as in
-C, §5.7, p. 48. Empty sums vanish. Above the socle the rings vanish.
-On the cohomology side of (1) take cycle classes throughout and read \(K^d\) as \(K_H^d\).
+Empty sums vanish. Above the socle degree the rings vanish.
+In cohomology take cycle classes throughout and use \(K_H^d\).
+The [fixed-marking proof](#minimal-generators-on-each-space) explains
+why the auxiliary markings and pushforward can be dispensed with
+once the labelled matchings are allowed.
 
-Thus the genus-two component of P2 follows already using operations
-(i)–(iii) of C, §1.11, with the displayed generators. Indeed each
-forgetful map is a composition of single forgetful maps. Relabeling can
-equivalently be incorporated in the choice of matrix. For the statement
-about the *global* smallest system one also uses P1 in all genera
-([U2](UNIVERSAL_HODGE_PAIRING.md)) and closure of the radicals under
-(i)–(v). The latter follows by testing against complementary classes,
-using the projection formula and factorization of the Hodge evaluation
-at a separating node. In (v) the test on the first factor is paired with
-the specified test on the second and pushed forward by gluing.
-Consequently allowing the other operations and genera cannot enlarge
-(1). The theorem makes no claim of generation in higher genus.
+### Which product and which generation question?
+
+Use [Canning et al. (C), v3, (58), §5.7, Proposition 47 and §§6.2–6.4](https://arxiv.org/pdf/2601.04353).
+On an ordered product \(E\times E'\) set all the indicated coordinates
+on the **same** \(E\) equal to zero. This is the family used in the
+projection calculation on p. 48. Explicitly, on the \(s\)-fold
+power of the universal abelian surface, let \(P_s\) be the push
+of \((0\times E')^s\) from this family, with \(P_0\) the ordered
+product pushforward. For the disjoint differences map \(b\) on
+\(X_{2s}\), the difference is
+\[
+ \Delta_{2,s}=b^*(P_s-10\lambda_1 Z_s),\qquad
+ Z_s=\frac{\det(\Theta)}{\prod_{j=0}^{s-1}(2+j/2)},\qquad
+ \Theta_{ii}=\theta_i,\quad\Theta_{ij}=\eta_{ij}/2\quad(i\ne j).
+\]
+Here \(\theta_i\) and \(\eta_{ij}\) are the symmetric theta and
+Poincaré classes rigidified at zero, as in C, Theorem 12.
+
+The distinction matters in reading C, Definition 11, (18). For \(s>0\),
+choosing a splitting independently in each slot would give a different
+construction. Over the ordered double cover of the split divisor \(D\)
+there are then \(2^s\) choices. Their sum is
+\(\prod_i(\theta_i^E+\theta_i^{E'})=\prod_i\theta_i\), since the
+elliptic zero divisors are rigidified theta classes rationally.
+Pushing down and dividing by the cover degree gives
+\([D]\prod_i\theta_i\), already tautological since \([D]=5\lambda_1\).
+Its difference from its own tautological projection would be zero.
+
+With the common splitting, (1) gives the genus-two component of both
+C, Question 20 and Speculation 53, P2. Indeed the ordered disjoint
+differences of Question 20 are among the integral zero-row-sum
+matrices of P1. Starting with just those ordered classes, operations
+(i)–(iii) of §1.11 suffice by (1), even without a separate relabelling
+operation. For the reverse inclusion in the **global** smallest
+systems, [U2](UNIVERSAL_HODGE_PAIRING.md) puts all the P1 classes in
+the radicals. The radicals satisfy (i)–(v) by projection formula and
+factorization of Hodge evaluation at a separating node. In (v),
+evaluation on the second factor uses \(\lambda_{g_2}\). Testing the
+result on the first factor amounts to testing the original class
+against the glued product. Thus both systems lie in the radicals,
+with equality in genus two. Generation in higher genus remains separate.
 
 ## Classification for compact type
 
@@ -112,7 +168,11 @@ For this proper map from a smooth stack, Leray degenerates and
  R^j f_{n*}\mathbb Q\simeq A_n^j\oplus i_*B_n^j .
  \tag{3}
 \]
-Here \(A_n^j\) and \(B_n^j\) are pure of weight \(j\). The map to \(A_n^j\)
+Purity here concerns the actual stalks. In the proof of P, Theorem
+2.1(ii), the splitting is in mixed Hodge modules. After the shifts
+the variations \(A_n^j,B_n^j\) have weight \(j\) on their smooth
+supports. At a point of \(D\) both give ordinary fibres, so proper
+base change gives pure cohomology in degree \(j\). The map to \(A_n^j\)
 is canonical by restriction off \(D\) and extension, since separating
 monodromy acts trivially. For a geometric fibre \(Y_n\) over \(D\) it gives
 the specialization map from special to nearby cohomology
@@ -289,8 +349,9 @@ Using \(Q_*(P^*(-)\,\alpha)\) as in (1) gives every vector of
 \(L_a\otimes M_{n,a}^q\) separately.
 
 Start on the \(s\)-fold fibre power of the universal abelian surface over \(S\).
-As in [D5](COMPACT_TYPE_DELTA.md), multiplication by two splits
-Leray by fibre degree. The product class is the push from the ordered
+Multiplication by two acts by \(2^j\) in fibre degree \(j\), so
+distinct eigenvalues split Leray by fibre degree, as in
+[D5](COMPACT_TYPE_DELTA.md). The product class is the push from the ordered
 divisor of the product of the \(s\) first-elliptic point classes.
 Its symbol on the unordered divisor, before Gysin, is
 \[
@@ -301,11 +362,42 @@ Indeed each zero divisor is rigidified theta on the elliptic family
 (\(\lambda_1=0\) there rationally), of fibre degree two.
 The ordered trace adds the two choices. Gysin shifts base degree by
 two with the indicated coefficient, since its Thom class comes from
-the base and commutes with fibre projection. The determinant correction
-in C, Theorem 12 has invariant fibre tensor times a base divisor,
-so has zero projection to \(V_{s,s}\) for \(s>0\).
+the base and commutes with fibre projection.
 
-Project each factor to \(W\), symmetrize and use (5). For even \(s\) the result is
+First check radical membership, allowing arbitrary \(s\ge0\) for
+this step. Write \(z_s\) for the fibre class of \(Z_s\).
+On \(S\) we have \(2[D]=10\lambda_1\) in Chow. Indeed,
+for \(s=0\) the ordered class is \(2[D]\) and its difference from
+the projection vanishes by C, Theorem 52(i) and CLS, Theorem 2 at
+\((2,0)\). By the projection formula the correction \(10\lambda_1 Z_s\)
+is the push of \(2Z_s|_D\). Consequently the corrected tensor before
+Gysin is
+\[
+               u^{\otimes s}+v^{\otimes s}-2z_s .
+\]
+All three terms have fibre degree \(2s\) under multiplication by two.
+By C, Propositions 36 and 47, \(z_s\) pairs with every complementary
+\(G\)-invariant just as \(u^{\otimes s}\) does. In fact invariant
+cohomology on the abelian power is the cycle image of the tautological
+ring of the polarized fibre, and Proposition 47 computes the projection
+for that pairing. The same holds for \(v\) by swap. Since fibre duality
+is perfect on invariants, the corrected tensor has zero trivial
+projection.
+
+It follows already that every Abel–Jacobi pullback of this difference
+with integral rows of sum zero belongs to the genus-two radical.
+It is tautological by C, Theorem 51. Pullback over \(S\) preserves the
+Leray filtration, and on the full-support degree-two symbol acts by
+the equivariant map on smooth fibres. It cannot create a trivial
+constituent. Thus G2 applies, and the socle cycle isomorphism gives
+the Chow assertion. In particular \(\Delta_{2,2}=0\) in Chow by
+perfection at \((2,4)\). This recovers the genus-two vanishing in
+C, Theorem 52(ii) without using its computation. For general \(s\)
+the correction \(z_s\) itself is invariant, so only (8) matters for
+the nontrivial projection.
+
+Project each factor to \(W\), symmetrize and use (5). For even \(s>0\)
+the result is
 \[
                   2^{1-s}(u-v)^s\bmod\mathbf q .
  \tag{9}
@@ -369,9 +461,7 @@ base index. All maps (10) may therefore be used, in particular
 ones zero on every other isotypic component. Semisimplicity and the
 nonzero projected vector give every requested multiplicity vector.
 
-Finally [D3 and its application](COMPACT_TYPE_DELTA.md) put the
-disjoint differences in the Chow radical in genus two. Pullback,
-multiplication and pushforward preserve the radical by projection
+Pullback, multiplication and pushforward preserve the radical by projection
 formula and the change of socle degree. Together with G2 this proves
 (1) in cohomology. The range in (1) follows from the weight bound on
 \(A_n^q\).
@@ -395,12 +485,20 @@ fibre followed by cycle class induces
 
 Surjectivity was recalled above. First consider \(n\le6\).
 CLS, Theorem 2 gives cycle injectivity here, including \(n=0\).
+There is also a route avoiding the genus-two relation ranks. Use
+[the stable comparison in Lemma 2](../../unpublished/compact-type-gorenstein/main.tex)
+at seven marks. Pullback along each single forgetful map \(\pi\)
+from \(j+1\) marks to \(j\) is injective in Chow since
+\(\pi_*(\psi_{j+1}\pi^*x)=(2+j)x\). Thus a class with zero cycle
+class vanishes after pullback to seven marks and hence already below.
+Together with G2 this also gives perfection at \((2,4)\) as used in G3.
+
 If smooth-fibre restriction vanishes, the remaining edge is a
 boundary edge, lifted by gluings as in G2. Subtract these lifts.
 In filtration two only the trivial term of (6) occurs since \(n<8\).
 It is lifted by \(f_n^*[D]\) times smooth-fibre lifts, hence again
-in \(J_n\). This proves (11) in the small range. We do not use
-cycle injectivity at seven markings.
+in \(J_n\). This proves (11) in the small range. The direct CLS route requires
+no input at seven markings.
 
 Now write \(D_I\) for the rational-tail divisor with labels
 \(I\subseteq[n]\), \(|I|\ge2\), and set
@@ -568,9 +666,7 @@ swap. Put
  \qquad \kappa_{2,2}=2(2+1/2)=5 .
 \]
 By C, Theorem 12 and §5.7 the subtracted term is \(10\lambda_1 Z\).
-On \(S\) one has \(10\lambda_1=2[D]\) in Chow since the \(s=0\)
-ordered product is \(2[D]\), and its difference vanishes by C,
-Theorem 52(i) and CLS, Theorem 2. Hence the boundary representative
+Using \(10\lambda_1=2[D]\) from G3, the boundary representative
 of \(P^*\Delta_{2,2}\), in the half-sum convention, is the restriction
 to each component of
 \[
@@ -602,7 +698,7 @@ flag is stable. Its image under \(\Phi\) is
 \[
            Q_*(\alpha P^*\Delta_{2,2})=0\quad\text{in Chow},       \tag{19}
 \]
-by C, Theorem 52(ii) and CLS, Theorem 2 at \((2,4)\).
+by the four-mark vanishing proved in G3.
 
 The key point is the value of the tuple **before** (19). Identify
 the cohomology of the abelian power over a transverse disk by parallel
@@ -661,22 +757,134 @@ G4 adds \(\dim(A_n^t)^G\) to the bound in G5. Subtracting the
 The cycle map onto this image must therefore be an isomorphism.
 For \(d=0\) use the unit. Above \(n+1\) both (11) and the groups
 on the normalized boundary vanish by fibre dimension. This proves
-the Chow assertion of G1 and transports (1) from cohomology.
+the cycle isomorphism of G1 and transports (1) from cohomology.
 
-For a second way to see the dimension squeeze, the edge lifts in
-G2 give the first row of (6). Multiplication by \(f_n^*[D]\) gives
-independent filtration-two symbols of trivial type. G3 produces the
-other symbols independently by P, Theorem 5.1. Together they attain
-the Chow upper bound. Even the initial small case of G4 can be
-obtained without the full Theorem 3.4. For at most six markings
-smooth-fibre vanishing gives vanishing on rational tails by P,
-Proposition 3.1(ii). By P, Lemma 3.3, the class then lifts in
-cohomology from the normalization by Gysin. By strictness for weights
-one may take a pure lift. In this range the pure even cohomology on
-the normalization is tautological by P, Propositions 2.4 and 3.1(i)
-and the genus-one calculation preceding §3. In fact there are too
-few labels to reach weight 20 in the nontrivial coefficient systems
-on the elliptic product. CLS then gives the Chow equality.
+In particular (14) is an equality. Write \(U_n^q\) for the
+\(H\)-fixed part of the \(V_{2,2}\)-isotypic summand of \(A_n^q\).
+For \(1\le d\le n+1\) we have proved the exact sequence
+\[
+ 0\longrightarrow U_n^q\xrightarrow{\iota}
+ (H^r(Y_n)^H)^\vee\xrightarrow{\Phi}R^d(X_n)
+ \longrightarrow (A_n^{2d})^G\longrightarrow0 .
+\]
+Indeed (11) gives the last kernel \(J_n^d\), (15) maps onto it,
+and (19)–(20) account for the full dimension lost in (14). Thus
+relations among the normalized separating tuples are generated by
+the double-intersection differences and the transported four-mark
+relations. This assertion concerns the tuples of actual tautological
+classes on the products.
+
+One can also check the count in (6) from below. The edge lifts of
+G2 give its first row. Multiplying smooth-fibre lifts by \(f_n^*[D]\)
+gives the trivial symbols of the second, and the projected classes in
+G3 attain every other listed multiplicity. Together they reach the
+Chow upper bound. In particular (21) below uses the Gysin **image**
+for each type, even if its ambient cohomology is larger.
+
+## Minimal generators on each space
+
+**Corollary G8 (Minimal generators).**
+Write \(K=\bigoplus_d K^d(X_n)\) and \(R_+=R^{>0}(X_n)\). Then \(J_nK=0\) and \(K^2=0\). As an
+\(S_n\)-module the quotient \(K/R_+K\) in degree \(2a+1\) is
+\[
+ \operatorname{Ind}_{S_{4a}\times S_{n-4a}}^{S_n}
+          \bigl(S^{(2^{2a})}\boxtimes\mathbf 1\bigr)
+             \qquad(a\ge2,\ 4a\le n),                         \tag{21}
+\]
+and it vanishes in all remaining degrees. The noncrossing classes
+in G1 give a basis of this quotient. The same holds in cohomology.
+
+**How multiplication acts.** By the cycle isomorphism work in
+cohomology and call the \(a\)-summand of (2) \(K_a\).
+Multiplication of a class in \(K_a\) by \(x\in R\) acts on its
+symbol by cup product with \(x|_{F_n}\). Indeed the source is
+in filtration two, so only the edge of \(x\) enters. A sheaf
+supported on \(D\) has zero map to the full-support local system
+in the target. The remaining map is determined on the smooth
+locus, and there is no higher tautological filtration by (6).
+In particular the action factors through (11) and preserves each
+type \(a\). This proves \(J_nK=0\), and \(K\subseteq J_n\) gives
+\(K^2=0\).
+
+**Generation from the first degree of a type.** Fix \(s=2a\),
+\(m=2s\) and \(U=V_{s,s}\). We show that all copies of \(U\) in
+\(A_n^q\) come from copies in \(V^{\otimes m}\) on \(m\) distinct
+labels by multiplication with smooth-fibre invariants. By the proof
+of PT, Proposition 4.2, \(H^*(F_n)\) is generated over \(H^*(C_0^n)\)
+by invariant rational-tail divisors. In degree \(q\) this gives a
+surjection from a sum of shifted copies of \(H^*(C_0^n)\), one per
+divisor monomial of bounded degree. Semisimplicity lifts any map from
+\(U\) through it. Remove the point and unit factors from each Künneth
+term. It remains to produce the maps \(U\to V^{\otimes k}\).
+Only even \(k\) occur since \(q\) and the removed degrees are even.
+
+Fix a copy \(U\hookrightarrow V^{\otimes m}\) and extend such a map
+to \(V^{\otimes m}\) by semisimplicity. Identify \(V^\vee\) with
+\(V\) by the polarization. The resulting invariant tensors are spanned
+by pairings of all \(m+k\) positions. Indeed project PT, Proposition
+4.1 on \(C_0^{m+k}\) to the all-ones Künneth summand. A monomial in
+\((m+k)/2\) point or diagonal classes can touch all positions only
+by using disjoint diagonals. Their projections are the pairing
+tensors, up to Künneth signs. Pairing two inputs kills \(U\), since
+\(V^{\otimes(m-2)}\) cannot contain weight of size \(m\).
+Each surviving diagram sends the \(m\) inputs to distinct output
+labels and inserts \(b_{ij}\) from (12) on the other pairs.
+The point, diagonal and tail multipliers all lift by (11).
+The forgetful maps on the fibres commute with projection to the
+curve powers, so these labelled insertions are precisely pullbacks
+followed by multiplication.
+
+In the first possible degree \(q=m\), all \(m\) units of cohomological
+degree must go to odd factors. The copies therefore come from
+\(m\)-subsets of labels, with no tail or point multiplier. They are
+independent by the Künneth decomposition and the degree-one map
+\(F_n\to C_0^n\). On each subset G3 gives \(S^{(2^s)}\).
+All later degrees use positive-degree multipliers, and earlier
+degrees contain no copy of this type. Since multiplication preserves
+type, this proves (21).
+
+**Choosing actual classes.** On one \(m\)-subset G3 gives a nonzero
+type-\(a\) vector for the reference matching. Fixing a basis of \(L_a\)
+and a highest vector in \(U\) identifies this multiplicity vector with
+a highest-weight tensor, equivariantly for permutations. In the
+highest-weight model of G3 write \(x,y\) for the two positive basis vectors.
+Swapping the ends of a pair fixes the class. In fact it negates
+one Abel–Jacobi coordinate, preserving the zero insertion and
+conjugating the determinant matrix by a diagonal sign. The odd
+Künneth sign therefore forces antisymmetry on the corresponding
+two tensor positions. As \(\bigwedge^2\langle x,y\rangle\) is a
+line, the vector for a matching is proportional, with nonzero
+scalar, to
+\[
+                     \prod_{\{i,j\}\in M,\ i<j}(x_i y_j-y_i x_j).
+\]
+In lexicographic order with \(x>y\), the leading word puts \(x\)
+at the left endpoints. For a noncrossing matching the word recovers
+every pair, since each right endpoint closes the last unmatched
+left endpoint. The words are the balanced words with no prefix
+having more right than left endpoints. Reflection up to the first
+bad prefix gives their count
+\(\binom{2s}s-\binom{2s}{s-1}=\binom{2s}s/(s+1)\), exactly the
+dimension from G3. Thus these projections form a basis. Lower types
+in \(\Delta_M\) already lie in \(R_+K\) in this degree.
+Lifting the basis generates \(K\) by induction on degree, and
+removing any member loses a basis vector. This finishes G1.
+
+**Which pairings fail?** The range in (1) is exact for each type.
+For \(2a+1\le d\le n+1-2a\), take \(4a\) odd factors and
+\(d-1-2a\) point factors on distinct labels. When \(4a\le n\)
+this realizes at least
+\[
+ \frac{\binom{4a}{2a}}{2a+1}\binom n{4a}
+                         \binom{n-4a}{d-1-2a}
+\]
+copies, already on the curve power. Taking \(a=2\) gives precisely
+the claimed total support. In particular both radicals of the pairing
+in degrees \(i,n+1-i\) vanish for \(i\le3\). For \(i=4\) the left
+radical vanishes and the right has dimension \(14\binom n8\), by
+duality \(A_n^{2n-8}\simeq (A_n^8)^\vee\) up to twist.
+This proves the genus-two case of CLS, Conjecture 3 in both theories,
+for pairs in range.
 
 ## Twelve markings
 
@@ -690,6 +898,10 @@ on the elliptic product. CLS then gives the Chow equality.
 | 7 | 816453 | 132 | 816585 |
 | 8 | 261558 | 0 | 261558 |
 | 9 | 6930 | 0 | 6930 |
+
+Thus the \(816\,585\)-dimensional kernel in degree seven requires
+only 132 new generators. The other \(816\,453\) dimensions come
+from multiplying the \(6930=14\binom{12}8\) degree-five generators.
 
 Here is a direct count. For a forest with \(c\) roots and total
 decoration \(e\), take \(k\) odd factors and \(p=d-1-e-k/2\) point
@@ -739,12 +951,19 @@ python3 research/arithmetic/check_genus_two_gorenstein_kernel.py
 python3 research/arithmetic/check_genus_two_gorenstein_kernel.py 12
 ```
 
+The checker also enumerates all 105 and 10,395 perfect matchings on
+eight and twelve labels. It rejects crossings and expands each remaining
+bracket product as a signed sum of binary words. The 14 and 132 leading
+words are distinct within each size. The test compares these counts
+times the number of subsets with the first degree of each type in
+the forest calculation and checks the exact degree support.
+
 The integer checks through twelve marks passed, including the empty
 range through seven, the \(S^{(2^4)}\) defect of dimension 14 at eight
 (compare P, Table 2), and the displayed twelve-mark table. The checks
 include tensor dimensions, degree symmetry, excluded binary vertices
 and rejection of negative arity. These calculations test the
-multiplicity formula only. The proof for all \(n\) uses no finite
+multiplicities and leading words only. The proof for all \(n\) uses no finite
 cutoff.
 
 ## Scope of verification
@@ -752,10 +971,12 @@ cutoff.
 This is an internal written proof. The small-marking input is CLS,
 Theorem 2, including its computational part, used only in genera zero
 and one and in genus two through six markings. No relation-rank
-calculation from that paper has been replayed here. The low-degree vanishing in C, Theorem 52(ii) is also used as
-an imported result. The geometric comparisons to check independently are the edge and trace in G2,
+calculation from that paper has been replayed here. G4 gives an
+alternative for the genus-two input. The geometric comparisons to
+check independently are the edge and trace in G2,
 the full-support projection in G3, the lift modulo \(J_n\) in G4,
-and the normalization, double intersections and specialization in
-(15)–(20). No identification of all Chow groups with cohomology,
+the normalization, double intersections and specialization in
+(15)–(20), and the passage from equivariant maps to actual labelled
+multipliers in (21). No identification of all Chow groups with cohomology,
 completeness of 3-spin relations, or generation in other genera is
 asserted.

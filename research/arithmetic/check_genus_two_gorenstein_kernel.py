@@ -1,4 +1,4 @@
-"""Exact genus-two kernel dimensions from (2) in GENUS_TWO_GORENSTEIN_KERNEL.md.
+"""Exact genus-two dimensions and matching checks from (2) and (21) in GENUS_TWO_GORENSTEIN_KERNEL.md.
 
 No geometry is checked here. Run without arguments for the controls through
 twelve markings. An optional n prints the nonzero (codimension, a) entries.
@@ -70,6 +70,38 @@ def kernel(n):
     return out
 
 
+def matchings(labels):
+    """All perfect matchings, in order of increasing left endpoint."""
+    if not labels:
+        yield ()
+        return
+    for i in range(1, len(labels)):
+        for rest in matchings(labels[1:i] + labels[i+1:]):
+            yield ((labels[0], labels[i]),) + rest
+
+
+def check_matching_basis(s):
+    """Expand bracket products on 2s labels, with x=1 and y=0."""
+    leading = set()
+    total = 0
+    for pairs in matchings(tuple(range(2*s))):
+        total += 1
+        if any(i < k < j < l for i, j in pairs for k, l in pairs):
+            continue
+        terms = {0: 1}
+        for i, j in pairs:
+            terms = {word | (1 << (2*s-1-pos)): sign * coeff
+                     for word, coeff in terms.items()
+                     for pos, sign in ((i, 1), (j, -1))}
+        assert len(terms) == 2**s
+        first = max(terms)
+        assert terms[first] == 1 and first not in leading
+        leading.add(first)
+    assert total == {4: 105, 6: 10395}[s]
+    assert len(leading) == comb(2*s, s) // (s + 1)
+    return len(leading)
+
+
 def check():
     if not __debug__:
         raise RuntimeError("run without -O to enable the exact checks")
@@ -85,11 +117,16 @@ def check():
         # Test all irreducibles together against the dimension of V^tensor k.
         assert sum(count * (i-j+1)*(i+j+3)*(i+2)*(j+1)
                    for (i, j), count in mult.items()) == 6 * 4**k
+    generators = {s: check_matching_basis(s) for s in (4, 6)}
     for n in range(13):
         ranks = kernel(n)
         assert all(size > 0 and size == ranks[n+2-d, a]
                    and 4*a <= min(n, 2*d-2, 2*n+2-2*d)
                    for (d, a), size in ranks.items())
+        assert set(ranks) == {(d, a) for a in range(2, n // 4 + 1)
+                              for d in range(2*a + 1, n + 2 - 2*a)}
+        for a in range(2, n // 4 + 1):
+            assert ranks[2*a + 1, a] == comb(n, 4*a) * generators[2*a]
         if n < 8:
             assert not ranks
         if n == 8:
@@ -97,6 +134,7 @@ def check():
         if n == 12:
             assert ranks == {(5, 2): 6930, (6, 2): 261558, (7, 2): 816453,
                              (7, 3): 132, (8, 2): 261558, (9, 2): 6930}
+    print("Noncrossing leading words on 8 and 12 labels:", generators[4], generators[6])
     print("Exact dimension checks passed for n = 0,...,12.")
 
 

@@ -10,7 +10,11 @@ the middle rank of 52,330. Canning–Larson–Schmitt v2 give the other cases.
 ## Proof and scope
 
 The [general genus-two kernel theorem](../../research/arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md)
-gives the exceptional case by an empty sum. The paper has a shorter proof
+gives the exceptional case by an empty sum. It also describes where
+perfection fails from eight marks onward. Its [minimal generators](../../research/arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md#minimal-generators-on-each-space)
+are the noncrossing pairings on each subset of \(4a\) labels, \(a\ge2\),
+using the same elliptic factor for every pair. At eight marks all 14
+generators are in codimension five. The five-page paper has a shorter proof
 independent of the all-markings Chow and generation arguments. Its proof of
 perfection does not use a computed rank at seven markings.
 

@@ -36,6 +36,17 @@ after scalar extension. The report distinguishes checking challenge
 files from interpreting the paper. We did not rerun Lean, and these
 checks do not cover the cubic density argument.
 
+## Passing to finite layers
+
+The [inheritance theorem and cubic application](../../research/arithmetic/GREENBERG_DECOMPOSITION.md#what-follows-for-cubic-fields)
+apply the same lower bounds to bases for which generalized Greenberg
+holds throughout every finite chain of layers, forming the full tower
+again at each step. This argument uses the logarithm theorem.
+For complex cubics the [first passage to all finite layers](../../research/arithmetic/GREENBERG_CUBIC_PROPAGATION.md)
+also has a proof independent of it. Inheritance works at any prime
+once the starting field satisfies generalized Greenberg there.
+The density estimates in this paper are at two.
+
 ## Application to division fields
 
 In the [height theorem](../../research/arithmetic/HECKE_GREENBERG_HEIGHT.md#a-height-count-for-residual-fields),
