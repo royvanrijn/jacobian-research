@@ -12,9 +12,9 @@ $$
 $$
 for an absolute $c>0$. The codes are ternary minimal codes.
 
-**Theorem (Short inner codes).** For every $1\le n\le115$ and every
-additive $C\le G^n$ we have $F(C)\ge p^n$. The full space attains
-equality.
+**Theorem (Inner codes).** Let $C\le G^n$ be additive, $n\ge1$.
+If $n\le115$ **or** the ternary codimension $r=2n-\dim C$ is at
+most 106, then $F(C)\ge p^n$. The full space attains equality.
 
 The first theorem improves the prefactor in
 [Bishnoi, D’haeseleer, Gijswijt and Potukuchi, Theorem 1.5](https://arxiv.org/pdf/2301.09457#page=4).
@@ -154,9 +154,15 @@ $Y_a\ge(2/25)^{w(a)}$ for each odd-weight word.
 
 ## Restrictions on a shortest counterexample
 
-Suppose $n$ is the shortest positive length with $F(C)<p^n$ and
-$k=\dim C$. Use $F=1$ at length zero. For any nonempty set $S$ of
-coordinates write $l=\dim C|_S$. Conditional on $s$ and on failure off
+Take a code with $F(C)<p^n$ for which no shorter such code has
+ternary codimension at most $r=2n-k$, where $k=\dim C$. If any
+counterexample exists, choose one of minimum length among those with
+codimension no larger than that of the original counterexample. Use $F=1$ at
+length zero.
+
+For a nonempty set $S$ of coordinates write $l=\dim C|_S$. Puncturing
+on $S$ loses at most $2|S|$ dimensions and hence cannot increase
+codimension. Conditional on $s$ and on failure off
 $S$, $x$ is uniform on a subspace, and $x|_S=0$ has
 probability at least $3^{-l}$. Thus $F(C)\ge3^{-l}p^{n-|S|}$ and
 $$
@@ -175,8 +181,10 @@ $G$-symbol and padding a leftover scalar by zero. This map on $V$
 is injective. Failure of a triple after combining implies failure
 before combining. The length drops by $g=n_0+\lfloor n_1/2\rfloor$.
 The two translated words both lie in $V$ with probability $3^{-2h}$.
-If $g>0$ minimality gives $p^n>3^{-2h}p^{n-g}$. Together with (4)
-this gives, also when $g=0$,
+The compressed code has codimension $r+h-2g$. If $2g\ge h$,
+its length is strictly smaller and minimality gives
+$p^n>3^{-2h}p^{n-g}$, hence $g<2h/\log_3(81/25)<1.87h$.
+If $2g<h$ the last bound holds directly. Together with (4) this gives
 $$
  n_0\le \lfloor h/1.07\rfloor,\qquad
  2n_0+n_1\le 2\lfloor1.87h\rfloor+1 .                            \tag{5}
@@ -218,8 +226,8 @@ possibly multiplied inside the expectation by $\mathbf1_{L(I)=0}$.
 Expanding this indicator averages three character means, each at least
 $-2/25$. In particular $Q(L(I)=0)\le0.34$ as well.
 
-For an unselected block of rank $r$, character orthogonality bounds
-its zero probability by $3^{-r}(1+(3^r-1)/100)$. Thus its cost in
+For an unselected block of rank $e$, character orthogonality bounds
+its zero probability by $3^{-e}(1+(3^e-1)/100)$. Thus its cost in
 the negative of the right side of (6) is at most $1.022,0.297,0.055$
 in ranks $0,1,2$ respectively. The entropy cost splits over the
 chosen blocks by the product of conditional densities. Each block
@@ -239,24 +247,26 @@ $$
  \ge w\ln(25/2)-h\ln3-0.055n-0.242 n_1-0.967 n_0+0.0275(k-h).        \tag{7}
 $$
 
-For odd $w$, set $j=w-1\ge2$. Substitute (4) and (5) in (7), grouping
-the two deficiency costs as $0.242(2n_0+n_1)+0.483n_0$. The result
-is strictly greater than
+For odd $w$, set $j=w-1\ge2$. Use (5) in (7), grouping the two
+deficiency costs as $0.242(2n_0+n_1)+0.483n_0$. The length terms
+combine to $-0.0275r$ exactly. The result is strictly greater than
 $$
  2.5257(j+1)-1.12612j-0.242(2\lfloor1.87j\rfloor+1)
-           -0.483\lfloor j/1.07\rfloor-0.025575 n .                 \tag{8}
+           -0.483\lfloor j/1.07\rfloor-0.0275r .                 \tag{8}
 $$
-At $n=115$ the values for $j=2,4,6,8,10,12,14$ are respectively
-$0.206735,0.103895,0.001055,0.382215,0.279375,0.176535,0.073695$.
+At $r=106$ the values for $j=2,4,6,8,10,12,14$ are respectively
+$0.23286,0.13002,0.02718,0.40834,0.30550,0.20266,0.09982$.
 Dropping the floors gives a lower bound with slope above $0.043$
-and value above $0.032$ at $j=16$. All logarithmic comparisons here
+and value above $0.058$ at $j=16$. All logarithmic comparisons here
 can be made with rationals. For $x>1$ put $u=(x-1)/(x+1)$ and use
 $2\sum_{i=0}^{79}u^{2i+1}/(2i+1)$ with remainder between zero and
 $2u^{161}/(161(1-u^2))$ for $\ln x$.
 
-Thus for $n\le115$ the nonnegative corrections in (3) cover all
-negative terms, a contradiction. This proves the short inner bound.
-The loss proportional to $n$ in (8) prevents an unrestricted conclusion.
+Thus $r\le106$ would make the corrections in (3) cover all
+negative terms, a contradiction. By (4) we have $r<0.93n$, so
+$r\ge107$ forces $n\ge116$. These two necessary inequalities pass
+back to the original code since neither parameter increased.
+The loss proportional to $r$ in (8) prevents an unrestricted conclusion.
 
 ## Parity constraints at arbitrary length
 
@@ -299,7 +309,7 @@ of the respective families.
 Does $\limsup_N N^{-1}\log_3 T_L(N)>\log_3(9/5)/4$?
 The factor $\sqrt N$ makes no change to this limit superior.
 One sufficient route is still to find an additive block with
-$F(C)<p^n$ at $n\ge116$. A shortest witness must satisfy (4) and
+$F(C)<p^n$ at $n\ge116$ and $r\ge107$. A shortest witness must satisfy (4) and
 have an odd dual word for which (8) is negative. To exclude the
 route in full, it would suffice to cover the odd-weight deficit in
 (3) in aggregate, even where individual estimates (7) are too small.

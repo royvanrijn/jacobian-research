@@ -66,7 +66,7 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | A logarithmic saving in the size of universal prime pools | Internal result | proved | [Source](BINARY_ONE_COLUMN.md) |
 | A logarithmic term for the binary two-wise Davenport constant | Internal result | proved | [Source](BINARY_ONE_COLUMN.md) |
 | A square-root factor for linear trifferent codes | Internal result | proved | [Source](LINEAR_TRIFFERENT.md) |
-| No additive improvement through 115 nine-letter positions | Internal result | proved | [Source](LINEAR_TRIFFERENT.md) |
+| No additive gain through length 115 or ternary codimension 106 | Internal result | proved | [Source](LINEAR_TRIFFERENT.md) |
 | Affine subcodes of the parity and matching families | Internal result | proved | [Source](LINEAR_TRIFFERENT.md) |
 | Distance and intersection thresholds for prime columns of the 431 graph | Internal result | proved | [Source](THETA_PRIME_CODES.md) |
 | Deterministic minimal codes from greedy prime columns | Internal result | proved | [Source](THETA_DETERMINISTIC_CODES.md) |
@@ -176,7 +176,7 @@ Scope limits:
 - With consecutive prime columns in the 431 graph and independently sampled row primes, the threshold for eventual minimality is log₂(4/3)/2. At equality the limiting relative minimum intersection is zero. This uses the imported Dedekind ERH theorem.
 - The two deterministic prime constructions at 431 attain limiting rate log₂(4/3)/2. Classical density suffices for termination. Polynomial prime sizes use the 31/32 zero-free region and quantitative Chebotarev. Both selection algorithms take exponential time.
 - At a degree-five deletion a class can be chosen by the configuration proof. A prescribed trapped class can lose every first bit in its span, even at minimum degree five.
-- One ternary column gives T_L(N) ≥ c√N (9/5)^(N/4) for large N. Additive inner codes over nine symbols cannot beat (25/81)^n through length 115. The strict linear rate question remains open here.
+- One ternary column gives T_L(N) ≥ c√N (9/5)^(N/4) for large N. Additive inner codes over nine symbols cannot beat (25/81)^n through length 115 or at any length with ternary codimension at most 106. The strict linear rate question remains open here.
 
 Tracked obligations (computed states):
 

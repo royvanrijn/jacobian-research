@@ -197375,7 +197375,7 @@
           "sources": [
             {
               "path": "combinatorics/LINEAR_TRIFFERENT.md",
-              "sha256": "4afb63e2f34e2d47d0565ee67cb5e50f2125653977cf147cb8f28e1eeb58eda6",
+              "sha256": "057ca80d9d3c65fdd9cc49b55ca9fe13e2b2c386b7c6286845a7f0402dea8435",
               "locator": "Theorem (Linear size bound), Tetra expansion, repair and padding"
             }
           ],
@@ -197391,9 +197391,9 @@
         },
         {
           "id": "COMB-TRIFFERENT-SHORT",
-          "title": "No additive improvement through 115 nine-letter positions",
+          "title": "No additive gain through length 115 or ternary codimension 106",
           "state": "proved",
-          "scope": "For every 1≤n≤115 and every additive C≤(𝔽₃²)^n, three independent uniform words fail to separate with probability at least (25/81)^n. The full space attains equality.",
+          "scope": "For additive C≤(𝔽₃²)^n with n≥1, if n≤115 or 2n−dim C≤106, three independent uniform words fail to separate with probability at least (25/81)^n. The full space attains equality.",
           "canonical_source": "combinatorics/LINEAR_TRIFFERENT.md",
           "checker": null,
           "artifact_hash": null,
@@ -197404,18 +197404,18 @@
           "external_review": false,
           "review_status": "internal_only",
           "dependency_coverage": "complete",
-          "verification_note": "Use a shortest counterexample and compress deficient projections. Rational bounds cover every odd dual weight through this length. The result gives no general rate upper bound.",
+          "verification_note": "Minimize length subject to a codimension bound. Compression either preserves this bound or already satisfies the required estimate. Rational comparisons cover all odd weights in scope. The result gives no general rate upper bound.",
           "sources": [
             {
               "path": "combinatorics/LINEAR_TRIFFERENT.md",
-              "sha256": "4afb63e2f34e2d47d0565ee67cb5e50f2125653977cf147cb8f28e1eeb58eda6",
-              "locator": "Theorem (Short inner codes), projection bounds (4)–(5) and comparison (8)"
+              "sha256": "057ca80d9d3c65fdd9cc49b55ca9fe13e2b2c386b7c6286845a7f0402dea8435",
+              "locator": "Theorem (Inner codes), projection bounds (4)–(5) and comparison (8)"
             }
           ],
           "bounds": [
             {
               "quantity": "Minimum probability of failure to separate three draws",
-              "domain": "Additive codes over ternary pairs of length 1≤n≤115, independent uniform draws with replacement",
+              "domain": "Additive codes over ternary pairs with n≥1 and either n≤115 or ternary codimension ≤106, independent uniform draws with replacement",
               "sense": "exact",
               "expression": "(25/81)^n",
               "units": "probability"
@@ -197441,7 +197441,7 @@
           "sources": [
             {
               "path": "combinatorics/LINEAR_TRIFFERENT.md",
-              "sha256": "4afb63e2f34e2d47d0565ee67cb5e50f2125653977cf147cb8f28e1eeb58eda6",
+              "sha256": "057ca80d9d3c65fdd9cc49b55ca9fe13e2b2c386b7c6286845a7f0402dea8435",
               "locator": "Proposition (Affine subcodes), direction count and projection onto inactive positions"
             }
           ],
@@ -200197,7 +200197,7 @@
         "With consecutive prime columns in the 431 graph and independently sampled row primes, the threshold for eventual minimality is log₂(4/3)/2. At equality the limiting relative minimum intersection is zero. This uses the imported Dedekind ERH theorem.",
         "The two deterministic prime constructions at 431 attain limiting rate log₂(4/3)/2. Classical density suffices for termination. Polynomial prime sizes use the 31/32 zero-free region and quantitative Chebotarev. Both selection algorithms take exponential time.",
         "At a degree-five deletion a class can be chosen by the configuration proof. A prescribed trapped class can lose every first bit in its span, even at minimum degree five.",
-        "One ternary column gives T_L(N) ≥ c√N (9/5)^(N/4) for large N. Additive inner codes over nine symbols cannot beat (25/81)^n through length 115. The strict linear rate question remains open here."
+        "One ternary column gives T_L(N) ≥ c√N (9/5)^(N/4) for large N. Additive inner codes over nine symbols cannot beat (25/81)^n through length 115 or at any length with ternary codimension at most 106. The strict linear rate question remains open here."
       ]
     },
     {
@@ -572784,7 +572784,7 @@
         "sources": [
           {
             "path": "combinatorics/LINEAR_TRIFFERENT.md",
-            "sha256": "4afb63e2f34e2d47d0565ee67cb5e50f2125653977cf147cb8f28e1eeb58eda6",
+            "sha256": "057ca80d9d3c65fdd9cc49b55ca9fe13e2b2c386b7c6286845a7f0402dea8435",
             "locator": "Repairing all remaining triples, relation count, (2) and the equal-plane case"
           }
         ],
@@ -572802,7 +572802,7 @@
         "sources": [
           {
             "path": "combinatorics/LINEAR_TRIFFERENT.md",
-            "sha256": "4afb63e2f34e2d47d0565ee67cb5e50f2125653977cf147cb8f28e1eeb58eda6",
+            "sha256": "057ca80d9d3c65fdd9cc49b55ca9fe13e2b2c386b7c6286845a7f0402dea8435",
             "locator": "Counting failure with the dual, (3)"
           }
         ],
@@ -572820,7 +572820,7 @@
         "sources": [
           {
             "path": "combinatorics/LINEAR_TRIFFERENT.md",
-            "sha256": "4afb63e2f34e2d47d0565ee67cb5e50f2125653977cf147cb8f28e1eeb58eda6",
+            "sha256": "057ca80d9d3c65fdd9cc49b55ca9fe13e2b2c386b7c6286845a7f0402dea8435",
             "locator": "A lower bound on each correction, (6)–(7)"
           }
         ],
@@ -572838,7 +572838,7 @@
         "sources": [
           {
             "path": "combinatorics/LINEAR_TRIFFERENT.md",
-            "sha256": "4afb63e2f34e2d47d0565ee67cb5e50f2125653977cf147cb8f28e1eeb58eda6",
+            "sha256": "057ca80d9d3c65fdd9cc49b55ca9fe13e2b2c386b7c6286845a7f0402dea8435",
             "locator": "Parity constraints at arbitrary length, character sum in characteristic two"
           }
         ],
@@ -572856,7 +572856,7 @@
         "sources": [
           {
             "path": "combinatorics/LINEAR_TRIFFERENT.md",
-            "sha256": "4afb63e2f34e2d47d0565ee67cb5e50f2125653977cf147cb8f28e1eeb58eda6",
+            "sha256": "057ca80d9d3c65fdd9cc49b55ca9fe13e2b2c386b7c6286845a7f0402dea8435",
             "locator": "From blocks to a ternary code, (1)"
           }
         ],
@@ -572876,11 +572876,11 @@
         "sources": [
           {
             "path": "combinatorics/LINEAR_TRIFFERENT.md",
-            "sha256": "4afb63e2f34e2d47d0565ee67cb5e50f2125653977cf147cb8f28e1eeb58eda6",
+            "sha256": "057ca80d9d3c65fdd9cc49b55ca9fe13e2b2c386b7c6286845a7f0402dea8435",
             "locator": "Open rate question"
           }
         ],
-        "next_action": "A shortest witness needs n≥116 and an odd dual weight violating the nonnegativity test (8). Try summing (3) by common annihilator subspace."
+        "next_action": "A shortest witness needs n≥116, ternary codimension ≥107 and an odd dual weight violating the nonnegativity test (8). Try summing (3) by common annihilator subspace."
       },
       {
         "id": "GAP-COMB-TRIFFERENT-RATE",
@@ -572896,7 +572896,7 @@
         "sources": [
           {
             "path": "combinatorics/LINEAR_TRIFFERENT.md",
-            "sha256": "4afb63e2f34e2d47d0565ee67cb5e50f2125653977cf147cb8f28e1eeb58eda6",
+            "sha256": "057ca80d9d3c65fdd9cc49b55ca9fe13e2b2c386b7c6286845a7f0402dea8435",
             "locator": "Open rate question"
           }
         ],
@@ -882910,7 +882910,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/LINEAR_TRIFFERENT.md",
-          "sha256": "4afb63e2f34e2d47d0565ee67cb5e50f2125653977cf147cb8f28e1eeb58eda6",
+          "sha256": "057ca80d9d3c65fdd9cc49b55ca9fe13e2b2c386b7c6286845a7f0402dea8435",
           "locator": "Theorem (Linear size bound), Tetra expansion, repair and padding"
         },
         "assessment": "Prescribe one ternary functional on the independent bases. The argument is existential and leaves the limiting rate bound unchanged."
@@ -882926,10 +882926,10 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/LINEAR_TRIFFERENT.md",
-          "sha256": "4afb63e2f34e2d47d0565ee67cb5e50f2125653977cf147cb8f28e1eeb58eda6",
-          "locator": "Theorem (Short inner codes), projection bounds (4)–(5) and comparison (8)"
+          "sha256": "057ca80d9d3c65fdd9cc49b55ca9fe13e2b2c386b7c6286845a7f0402dea8435",
+          "locator": "Theorem (Inner codes), projection bounds (4)–(5) and comparison (8)"
         },
-        "assessment": "Use a shortest counterexample and compress deficient projections. Rational bounds cover every odd dual weight through this length. The result gives no general rate upper bound."
+        "assessment": "Minimize length subject to a codimension bound. Compression either preserves this bound or already satisfies the required estimate. Rational comparisons cover all odd weights in scope. The result gives no general rate upper bound."
       },
       {
         "id": "RULE-COMB-TRIFFERENT-PARITY",
@@ -882941,7 +882941,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/LINEAR_TRIFFERENT.md",
-          "sha256": "4afb63e2f34e2d47d0565ee67cb5e50f2125653977cf147cb8f28e1eeb58eda6",
+          "sha256": "057ca80d9d3c65fdd9cc49b55ca9fe13e2b2c386b7c6286845a7f0402dea8435",
           "locator": "Proposition (Affine subcodes), direction count and projection onto inactive positions"
         },
         "assessment": "Count incidences with a basis of the span of active forms and use collisions. Applies to any local relabeling of the parity family or simple bipartite matching words."
@@ -882957,7 +882957,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/LINEAR_TRIFFERENT.md",
-          "sha256": "4afb63e2f34e2d47d0565ee67cb5e50f2125653977cf147cb8f28e1eeb58eda6",
+          "sha256": "057ca80d9d3c65fdd9cc49b55ca9fe13e2b2c386b7c6286845a7f0402dea8435",
           "locator": "From blocks to a ternary code, (1) and Open rate question"
         },
         "assessment": "Combine the hypothetical strict inequality with the proved linear concatenation estimate. Other routes are possible."
@@ -1423494,7 +1423494,7 @@
         },
         {
           "path": "combinatorics/LINEAR_TRIFFERENT.md",
-          "sha256": "4afb63e2f34e2d47d0565ee67cb5e50f2125653977cf147cb8f28e1eeb58eda6",
+          "sha256": "057ca80d9d3c65fdd9cc49b55ca9fe13e2b2c386b7c6286845a7f0402dea8435",
           "claims": [
             "COMB-TRIFFERENT-FLAGS",
             "COMB-TRIFFERENT-DUAL",
@@ -1423522,10 +1423522,10 @@
               "mapping_kind": "exact-statement"
             },
             {
-              "locator": "Theorem (Short inner codes).** For every $1\\le n\\le115$ and every",
+              "locator": "Theorem (Inner codes).** Let $C\\le G^n$ be additive, $n\\ge1$.",
               "kind": "theorem",
               "line": 14,
-              "title": "Theorem (Short inner codes).** For every $1\\le n\\le115$ and every",
+              "title": "Theorem (Inner codes).** Let $C\\le G^n$ be additive, $n\\ge1$.",
               "nodes": [
                 "COMB-TRIFFERENT-SHORT"
               ],
@@ -1423534,7 +1423534,7 @@
             {
               "locator": "Proposition (Affine subcodes).** Let $A$ be an affine ternary",
               "kind": "proposition",
-              "line": 262,
+              "line": 272,
               "title": "Proposition (Affine subcodes).** Let $A$ be an affine ternary",
               "nodes": [
                 "COMB-TRIFFERENT-PARITY"

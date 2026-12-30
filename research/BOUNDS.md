@@ -1608,7 +1608,7 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | COMB-THETA-LOG-POOL | proved | Minimum universal pool size N(h) | One moving prime in the matching model at 431, integer dimension limit h≥64 | upper: 1 + ceil((2h−log₂ h+1)/log₂(4/3)) |  |
 | COMB-BINARY-TWO-WISE-DAVENPORT | proved | Two-wise Davenport constant D₂(C₂^r) | Elementary abelian 2-groups of integer rank r≥256, ordinary zero sums | lower: 1 + floor((2r+log₂ r−4)/log₂ 3) |  |
 | COMB-TRIFFERENT-SIZE | proved | Maximum size of a linear trifferent code | Ternary linear codes of sufficiently large length N | lower: c√N (9/5)^(N/4), c>0 absolute |  |
-| COMB-TRIFFERENT-SHORT | proved | Minimum probability of failure to separate three draws | Additive codes over ternary pairs of length 1≤n≤115, independent uniform draws with replacement | exact: (25/81)^n |  |
+| COMB-TRIFFERENT-SHORT | proved | Minimum probability of failure to separate three draws | Additive codes over ternary pairs with n≥1 and either n≤115 or ternary codimension ≤106, independent uniform draws with replacement | exact: (25/81)^n |  |
 | COMB-TRIFFERENT-PARITY | proved | Affine dimension | Affine ternary subspaces on n≥1 pairs with covering prescribed-letter parity constraints | upper: n |  |
 | COMB-THETA-PARITY-FIELDS | proved | Governing field degree | Nonempty parity support T in the transposition graph at 431, product P_T and dyadic ramification indicator eta_T | exact: 24 |  |
 | COMB-THETA-PARITY-FIELDS | proved | Absolute governing field discriminant | Nonempty parity support T in the transposition graph at 431, product P_T and dyadic ramification indicator eta_T | exact: 2^(24 eta_T)(431 P_T)^12 |  |

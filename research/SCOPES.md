@@ -131519,7 +131519,7 @@ The two deterministic prime constructions at 431 attain limiting rate log₂(4/3
 
 At a degree-five deletion a class can be chosen by the configuration proof. A prescribed trapped class can lose every first bit in its span, even at minimum degree five.
 
-One ternary column gives T_L(N) ≥ c√N (9/5)^(N/4) for large N. Additive inner codes over nine symbols cannot beat (25/81)^n through length 115. The strict linear rate question remains open here.
+One ternary column gives T_L(N) ≥ c√N (9/5)^(N/4) for large N. Additive inner codes over nine symbols cannot beat (25/81)^n through length 115 or at any length with ternary codimension at most 106. The strict linear rate question remains open here.
 
 ### COMB-PETERSEN-52
 
@@ -132339,9 +132339,9 @@ One ternary column gives T_L(N) ≥ c√N (9/5)^(N/4) for large N. Additive inne
 
 ### COMB-TRIFFERENT-SHORT
 
-[No additive improvement through 115 nine-letter positions](combinatorics/LINEAR_TRIFFERENT.md)
+[No additive gain through length 115 or ternary codimension 106](combinatorics/LINEAR_TRIFFERENT.md)
 
-**Exact scope:** For every 1≤n≤115 and every additive C≤(𝔽₃²)^n, three independent uniform words fail to separate with probability at least (25/81)^n. The full space attains equality.
+**Exact scope:** For additive C≤(𝔽₃²)^n with n≥1, if n≤115 or 2n−dim C≤106, three independent uniform words fail to separate with probability at least (25/81)^n. The full space attains equality.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 
@@ -132349,7 +132349,7 @@ One ternary column gives T_L(N) ≥ c√N (9/5)^(N/4) for large N. Additive inne
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Use a shortest counterexample and compress deficient projections. Rational bounds cover every odd dual weight through this length. The result gives no general rate upper bound.
+**Verification limits:** Minimize length subject to a codimension bound. Compression either preserves this bound or already satisfies the required estimate. Rational comparisons cover all odd weights in scope. The result gives no general rate upper bound.
 
 ### COMB-TRIFFERENT-PARITY
 
