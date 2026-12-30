@@ -9994,7 +9994,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** M71–M77 give the dyadic comparison, a sixteen-value test and complete nonvanishing for all four twists with odd part p for half the primes p≡15 modulo 16. The composite family includes odd part 33p for every prime p≡287 modulo 528.
 
-**Authored scope assessment:** M78–M79 settle discriminant 17 in every admissible weight and give lower proportion at least 3/16 outside Xue among all positive fundamental discriminants. Eventual nonvanishing for every fixed fundamental discriminant stays open.
+**Authored scope assessment:** M78–M79 settle discriminant 17 in every admissible weight and give lower proportion at least 3/16 outside Xue among all positive fundamental discriminants. Eventual nonvanishing for every fixed fundamental discriminant stays open. The same bound holds under fixed local conditions away from three. At split three, boundary functions obstruct the direct period argument.
 
 **Authored scope assessment:** M42–M47 test block discriminant characters simultaneously. On one unbounded sequence every embedded quadratic field has discriminant above exp(c√log m) and every fixed nontrivial field is eventually excluded. Full symmetry still requires transitivity and control of varying fields. The sign certificates at 388 and 772 concern known weights.
 

@@ -388,6 +388,13 @@ nonvanishing has lower natural density at least \(3/16\).
 Already among fundamental \(D\equiv17\bmod24\), all outside that
 list, the relative lower density is at least \(1/2\).
 
+Both bounds admit finite local conditions. Fix any compatible
+specifications of the quadratic algebras at finitely many primes
+other than three, allowing sets of local types. Inside this family
+the lower proportion outside Xue with complete nonvanishing is
+at least \(3/16\), or at least \(1/2\) if we further restrict the
+denominator to \(D\equiv2\bmod3\).
+
 *Proof.* The map \(D\mapsto -3D\) bijects positive fundamental
 \(D\equiv2\bmod3\) with negative fundamental discriminants of
 fields whose completion at three is \(\mathbb Q_3(\sqrt3)\).
@@ -416,10 +423,86 @@ have at most two prime factors, a set of density zero. Indeed
 for products of two primes sum \(\pi(X/p)\) over \(p\le\sqrt X\)
 prime to get \(O(X\log\log X/\log X)\) by the prime number theorem
 and partial summation. Also no odd part \(1\bmod8\) except 1
-belongs to that list. Applying M78 gives both claims. \(\square\)
+belongs to that list. Applying M78 gives the first two claims.
+
+For the local assertion, the prescribed squareclasses of \(D\)
+are carried to the squareclasses multiplied by \(-3\) at each
+specified prime. This is a permutation, including at two. Thus
+Corollary 4(a) applies to each resulting local specification with
+the same mean, and hence to their disjoint union. To check the
+denominator, write \(D=d\) or \(4d\) with \(d\) squarefree
+according as \(d\equiv1\) or \(2,3\bmod4\). The conditions on
+\(d\) are unions of residue classes modulo a fixed \(M\) coprime
+to three. Use 16 at two and \(q^2\) at each prescribed odd prime
+\(q\), excluding residues divisible by its square. These moduli
+determine the valuation and the unit squareclass. On each allowed
+class, squarefree sieving away from \(3M\) gives the same positive
+main term for each of the eight allowed lifts modulo \(9M\)
+by the Chinese remainder theorem and the same tail estimate.
+Exactly three of these eight give \(D\equiv2\bmod3\).
+The zero-density exclusion remains negligible in every such fixed
+positive-density family. \(\square\)
 
 A zero residue in (152) does not imply vanishing. For example
 \(h(-87)=6\) gives zero at \(D=29\), a case covered by Xue.
+
+## What changes when three splits
+
+Take a positive fundamental \(D>1\) with \(D\equiv1\bmod3\).
+Now \(s_D^2D=4\), \(s_D\equiv1\bmod3\) puts the forms on
+\(ac-b^2=-1\). There is an obstruction to using Lemma M78.1 here.
+For every \(r\ge1\) define the following functions over \(\mathbb F_3\)
+on this split surface:
+\[
+ \Psi_r(Q)=b\,{\bf1}_{3^r\mid a},\qquad
+ H_r(Q)=\Psi_r(Q)-\Psi_r(Q*S)
+       =b({\bf1}_{3^r\mid a}+{\bf1}_{3^r\mid c}).
+\]
+They are odd under negation and satisfy **all** of (A) with scalars
+\(1+\ell\), even allowing every prime \(\ell\ne3\). Yet every
+closed cycle evaluates to zero on each \(H_r\).
+
+Indeed an upper triangular matrix with diagonal units \(x,t\) and
+upper right entry \(y\) sends \(a,b\) to \(ax/t,b+ay/t\), preserving
+\(\Psi_r\). Consequently \(\Psi_r(Q*g)\) depends only on the
+endpoint \(g\infty\) for \(g\in\mathrm{GL}_2(\mathbb Z_3)\).
+An edge value \(H_r(Q*g)\) is the potential at its end minus the
+potential at its start. This proves reversal and the triangle
+relation, and the formula gives the \(R\) sign directly. In the
+Hecke sum the first edge and each of the \(\ell\) transformed
+paths run from zero to infinity. Each contributes \(H_r(Q)\).
+A closing matrix fixing \(Q\) gives equal potentials at both ends.
+Finally \([0,1,0]\) and \([3^{r-1},1,0]\) agree modulo \(3^{r-1}\)
+but their \(H_r\) values differ. This also proves linear independence
+by testing the largest index of a finite relation. Thus no uniform
+modulus follows from these equations on the split surface.
+
+The obstruction occurs for an actual cusp period. In weight twelve
+put \(I_j=\int_0^{i\infty}\Delta(z)z^j\,dz\). Reversal gives
+\(I_j=I_{10-j}\) for odd \(j\). In the triangle identity at
+\([1,0,0]\) and \([1,0,1]\), expansion gives two linear equations
+in \(I_1,I_3,I_5\) with rows \((-20,-240,-252)\) and
+\((-340,-1600,-1184)\). They give \(I_1/I_5=12/5,\ I_3/I_5=-5/4\).
+Thus the integral polynomial \(P_0=H/(2I_5)\) is
+\[
+ b\big(12(a^4+c^4)-25ac(a^2+c^2)-50b^2(a^2+c^2)
+      +30a^2c^2+80acb^2+16b^4\big).
+\]
+On the split surface it reduces to \(-H_1\). Indeed if \(b\)
+is a unit then \(ac=0\bmod3\) and the parenthesis reduces to
+\(1+a^2+c^2\), and otherwise both sides vanish. This reduction
+is nonzero on edges but gives no unit on closed cycles.
+
+The weight-twelve coefficient still detects the class number after
+division by three. In the Bernoulli calculation above one now has
+\(A_0=A_1=-A_2/2\), and the three weighted sums are \(-1,-1,2\).
+Hence \(h(-3D)=-A_2\) and
+\(L(-1,\chi_D)\equiv-(A_1+A_2)/(2D)\equiv -A_2\bmod3\).
+The same bracket calculation gives \(c(D)/3\equiv h(-3D)\bmod3\).
+Extending this step to arbitrary weights would require control of
+the first contribution surviving cycle summation. The boundary
+functions above neither prove nor refute such a comparison.
+The proposed lower density \(3/8\) remains open by this route.
 
 ## Exact checks
 
@@ -430,10 +513,21 @@ repository root with CPython 3.12.3 and the standard library.
 python3 research/arithmetic/check_maeda_twist_three.py
 ```
 
-The three rank calculations use elimination over \(\mathbb F_3\).
+The rank calculations use elimination over \(\mathbb F_3\).
 The degree argument in M78.1 is what makes the finite tests sufficient
 for arbitrary weights. The checker also verifies the two cycle rows
 and compares the bracket, divisor sum and Bernoulli formulas at
-\(D=5,8,17,29,44,65,77\), including zero residues. These examples
-do not establish the density claim. This is an internal calculation.
+\(D=5,8,17,29,44,65,77\), including zero residues. It tests the split calculation at
+\(D=13,37,85\) and checks the boundary functions through modulus 27.
+These examples do not establish the density claim. This is an internal calculation.
+
+As a second internal check, the full group calculation keeps all 24
+cosets and imposes the signs as equations. It uses upper, diagonal,
+lower coordinates with diagonal \(\operatorname{diag}(1,4^x)\), and a
+different choice of paths at seven. On 840 variables the right
+relations have rank 808. The stabilizer raises this to 816 and
+killing degree four leaves 816. Using all 486 forms modulo 27
+with oddness as equations gives rank 485, increasing to 486 with
+the cycle at 17 along \(25/16,14/9,3/2,2,\infty\).
+Both calculations use the same elimination routine.
 Independent review remains open.

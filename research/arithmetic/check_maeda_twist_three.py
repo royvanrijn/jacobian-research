@@ -210,8 +210,132 @@ def forms():
         require(values == expected and sum(values) % 3 == 2, d, values)
 
 
+def full_group_check():
+    """Repeat the rank tests without eliminating sign orbits."""
+    def edge(x, y):
+        a, c = y
+        b, d = x
+        s = a * d - b * c
+        require(s in (-1, 1))
+        return (a, s * b, c, s * d)
+
+    def path(*xs):
+        return [edge(x, y) for x, y in zip(xs, xs[1:])]
+
+    def hecke(ell):
+        paths = [(), ((0, 1),)] if ell == 2 else [(), ((0, 1),), ((1, 3), (0, 1)), ((1, 2), (0, 1)), ((1, 2), (1, 1)), ((2, 3), (1, 1)), ((1, 1),)]
+        return [(1, 0, 0, ell)] + [mul((ell, -i, 0, 1), e) for i, mid in enumerate(paths) for e in path((i, ell if i else 1), *mid, (1, 0))]
+    I = (1, 0, 0, 1)
+    S = (0, 1, -1, 0)
+    R = (1, 0, 0, -1)
+    V = (0, 1, -1, 1)
+    rels = [[S, I], [R, I, I], [I, V, mul(V, V)], hecke(2), hecke(7) + [I]]
+    Bs = [t for t in product(range(5), repeat=3) if sum(t) <= 4]
+    points = [(1 + 9 * y * z * pow(4, x), 3 * y * pow(4, x), 3 * z * pow(4, x), pow(4, x)) for x, y, z in Bs]
+    G = sorted({red(g) for g in product(range(3), repeat=4) if det(g) % 3})
+    require(len(G) == 24 and len(Bs) == 35)
+
+    @cache
+    def coords(g):
+        h = red(g)
+        a, b, c, d = mul(g, adj(h))
+        e = pow(d, -1, 27)
+        x = next((n for n in range(9) if (pow(4, n) * (a * d - b * c) - d * d) % 27 == 0))
+        y = b * e % 27 // 3
+        z = c * e % 27 // 3
+        return (G.index(h) * 35, [comb(x, i) * comb(y, j) * comb(z, k) % 3 for i, j, k in Bs])
+
+    def functionrow(gs, n, coord):
+        row = [0] * n
+        for g in gs:
+            a, r = coord(g)
+            for i, t in enumerate(r):
+                row[a + i] = (row[a + i] + t) % 3
+        return row
+
+    def aug():
+        A = []
+        for rel in rels:
+            for h in G:
+                for g in points:
+                    x = mul(g, h)
+                    A.append(functionrow([mul(x, b) for b in rel], 840, coords))
+        require(rank(A, len(A[0])) == 808)
+        for m in range(24):
+            for i, j, k in Bs:
+                if i + j + k == 3:
+                    v = [0] * 840
+                    v[m * 35 + Bs.index((i, j + 1, k))] = 1
+                    v[m * 35 + Bs.index((i, j, k + 1))] = 2
+                    A.append(v)
+        require(rank(A, len(A[0])) == 816)
+        for m in range(24):
+            for l, t in enumerate(Bs):
+                if sum(t) == 4:
+                    v = [0] * 840
+                    v[m * 35 + l] = 1
+                    A.append(v)
+        require(rank(A, len(A[0])) == 816)
+
+    def level27():
+        Qs = [(a, b, (1 + b * b) * pow(a, -1, 27) % 27) for a, b in product(range(27), repeat=2) if a % 3]
+        indices = {Q: i for i, Q in enumerate(Qs)}
+
+        def act(X, h):
+            a, b, c = X
+            g = mul(mul((h[0], h[2], h[1], h[3]), (a, b, b, c)), h)
+            return (indices[tuple((g[j] * pow(det(h), -1, 27) % 27 for j in (0, 1, 3)))], [1])
+        A = [functionrow([Q, tuple((-x % 27 for x in Q))], 486, lambda q: (indices[q], [1])) for Q in Qs]
+        for rel in rels:
+            for Q in Qs:
+                A.append(functionrow([(Q, h) for h in rel], 486, lambda x: act(*x)))
+        require(rank(A, len(A[0])) == 485)
+        C = path((25, 16), (14, 9), (3, 2), (2, 1), (1, 0))
+        T = (7, 17, 26)
+        require((T[0] * T[2] - T[1] ** 2) % 27 == 1)
+        A.append(functionrow(C, 486, lambda h: act(T, h)))
+        require(rank(A, len(A[0])) == 486)
+    aug()
+    level27()
+    coords.cache_clear()
+
+
+def split_control():
+    # Weight twelve, odd moments in the order I_1, I_3, I_5.
+    rows = []
+    for q in [(1, 0, 0), (1, 0, 1)]:
+        row = [0]*3
+        for g, _ in TRIANGLE:
+            a, b, c = ((x+13) % 27-13 for x in transform(q, g))
+            for i in range(6):
+                for j in range(1, 6-i, 2):
+                    k = 5-i-j
+                    row[min(2*i+j, 2*k+j)//2] += (
+                        comb(5, i)*comb(5-i, j)*a**i*(2*b)**j*c**k)
+        rows.append(row)
+    require(rows == [[-20, -240, -252], [-340, -1600, -1184]])
+    require(all(48*x-25*y+20*z == 0 for x, y, z in rows))
+    require(rows[0][0]*rows[1][1] != rows[1][0]*rows[0][1])
+
+    def boundary(q, mod):
+        a, b, c = q
+        return b*((a % mod == 0)+(c % mod == 0))
+
+    for a, b, c in product(range(27), repeat=3):
+        if (a*c-b*b+1) % 27:
+            continue
+        q = a, b, c
+        p = b*(12*(a**4+c**4)-25*a*c*(a*a+c*c)-50*b*b*(a*a+c*c)
+               + 30*a*a*c*c+80*a*c*b*b+16*b**4)
+        require((p+boundary(q, 3)) % 3 == 0)
+        for terms in ([(I, 1), (S, 1)], TRIANGLE, [(I, 1), (R, -1)], hecke(2), hecke(7)):
+            for mod in (3, 9, 27):
+                require(sum(w*boundary(transform(q, g), mod) for g, w in terms) % 3 == 0)
+
+
 def reference():
-    for d, h in ((5, 2), (8, 2), (17, 2), (29, 6), (44, 4), (65, 4), (77, 12)):
+    for d, h in ((5, 2), (8, 2), (17, 2), (29, 6), (44, 4), (65, 4), (77, 12),
+                 (13, 4), (37, 8), (85, 12)):
         require(-power_sums(-3*d)[1] == 3*d*h, d)
         ell = special(d, 2)
         require(residue(ell, 3) == h % 3, d)
@@ -228,5 +352,7 @@ if __name__ == "__main__":
     degree_four()
     forms()
     reference()
+    split_control()
+    full_group_check()
     print("Mod 3 passed. Degree-four rank 186 before and after the top rows.")
     print("Form rank 242 of 243. Cycle sums at 5 and 17 both equal 2 modulo 3.")

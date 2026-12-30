@@ -72685,7 +72685,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** M71–M77 give the dyadic comparison, a sixteen-value test and complete nonvanishing for all four twists with odd part p for half the primes p≡15 modulo 16. The composite family includes odd part 33p for every prime p≡287 modulo 528.
 
-**Authored scope assessment:** M78–M79 settle discriminant 17 in every admissible weight and give lower proportion at least 3/16 outside Xue among all positive fundamental discriminants. Eventual nonvanishing for every fixed fundamental discriminant stays open.
+**Authored scope assessment:** M78–M79 settle discriminant 17 in every admissible weight and give lower proportion at least 3/16 outside Xue among all positive fundamental discriminants. Eventual nonvanishing for every fixed fundamental discriminant stays open. The same bound holds under fixed local conditions away from three. At split three, boundary functions obstruct the direct period argument.
 
 **Authored scope assessment:** M42–M47 test block discriminant characters simultaneously. On one unbounded sequence every embedded quadratic field has discriminant above exp(c√log m) and every fixed nontrivial field is eventually excluded. Full symmetry still requires transitivity and control of varying fields. The sign certificates at 388 and 772 concern known weights.
 
@@ -128415,7 +128415,7 @@ Tracked obligations from the catalogue:
 
 [Complete nonvanishing outside Xue for at least 3/16 of positive discriminants](arithmetic/MAEDA_TWIST_THREE.md)
 
-**Exact scope:** Among positive fundamental discriminants, the lower proportion outside Xue (1.10) with complete nonvanishing in every admissible level-one weight is at least 3/16. Among those congruent to 17 modulo 24 the lower proportion is at least half.
+**Exact scope:** Among positive fundamental discriminants, the lower proportion outside Xue (1.10) with complete nonvanishing in every admissible level-one weight is at least 3/16. Among those congruent to 17 modulo 24 the lower proportion is at least half. The 3/16 lower bound holds with any compatible fixed local conditions away from three. Further conditioning on three inert gives at least half.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
