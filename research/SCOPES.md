@@ -71373,7 +71373,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 429 open; 106 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 430 open; 106 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -72046,6 +72046,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** For each finite étale algebra A of rank N>=3 over a characteristic-zero field K, exactly card(K) stable polynomial left–right classes over K have a full-degree fibre Spec A. A single family of determinant-one maps of affine three-space has generic degree N, fixed maximum coordinate degree and a common restriction over P=1. Distinct parameters remain inequivalent over the algebraic closure after arbitrary identity stabilization. The multiplicity proof is internal and has no end-to-end formal certificate.
 
 **Authored scope assessment:** At 431 an isolated edge keeps the Selmer classes on the fixed vertices. The next coefficient bits on all old nonedges are independent and uniform in the row. At each fixed height H, with 2H−1 extra fixed transposition primes and one varying prime, all assignments of paired two-primary groups through exponent 2^H occur with positive upper density. The approximation to the higher law uses common subsequences of cutoffs. The bare two-prime row is separate.
+
+**Authored scope assessment:** With four transposition factors at 431 and an old nonedge a,b, the second stopping event and survival past it each have relative upper density at least 1/64 for every isolated third vertex except possibly one in each of two types. For a,b equal to 13,137 at least two of 73,181,193 work. Infinitude for the named third prime 181 is still open.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -116669,6 +116671,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof. The replay verifies 96 edge tests and 45 distinct four-prime coefficients including one with r=7 and all nine ordered pairs of exponents through three. No independent descent, full higher natural density, uniform fixed pool for unbounded heights or result on the bare pair is claimed.
 
+### ARITH-HECKE-FOUR-COMPARISON
+
+[A two-entry test for comparing second pairings at four factors](arithmetic/HECKE_FIXED_FOUR.md)
+
+**Exact scope:** For a fixed nonedge a,b and two distinct isolated third primes of equal first type, the second bits on their common surviving row differ by a Frobenius test whenever two prescribed first-pairing entries vanish.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof using fixed lifts and a two-dimensional diagonal quotient. Checked all 64 choices of blocks and lift shifts. Of the 40 satisfying the two-entry test, every comparison was correct.
+
+### ARITH-HECKE-FOUR-TRANSLATIONS
+
+[Uniform comparison tests in a star and fair endpoint products](arithmetic/HECKE_FIXED_FOUR.md)
+
+**Exact scope:** For a fixed finite list of third primes of one type, condition on the common first survival bit and incidence with the moving prime. The two-entry tests around any present vertex are independent uniform binary pairs. In a component of the graph of successful tests, each distinct endpoint sign product is fair conditionally on the graph.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal argument by translations on a finite quotient. The arithmetic sample does not replay the limiting prime law. No independence around cycles is assumed.
+
+### ARITH-HECKE-FOUR-EXCEPTIONS
+
+[A bounded exceptional set for the second pairing on four prime factors](arithmetic/HECKE_FIXED_FOUR.md)
+
+**Exact scope:** For any nonedge a,b all isolated third primes except at most one per first type give relative upper density at least 1/64 to both r=2 and r>2 on the row hitting just that third vertex. Within a type the limsup of the sum of squared empirical r=2 deviations from 1/4 is at most 1/2 for every fixed finite list. For 13,137 at least two among 73,181,193 have infinitely many stops at two.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof and finite direct counts. All 567 coefficients through q=200000 for the third vertex 181 gave 160 stops at two, two at six and 16 zeros. This does not resolve the individual infinitude or density.
+
 ### ARITH-HECKE-RADO-COLOURS
 
 [Countably many exact central valuations on a universal graph at 431](arithmetic/HECKE_RADO_COLOURS.md)
@@ -129810,6 +129854,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-BUZZARD-RAMIFICATION** (mathematical; open): Decide whether ramification indices in level-one coefficient fields at two are unbounded. QF4 realizes index two at arbitrarily large residue degree.
 - **GAP-ARITH-BUZZARD-MAXIMUM-DEGREE** (mathematical; open): Determine the optimal growth of the running maximum of the full local degree over level-one forms up to weight X. QF5 gives an exact staircase only for the degree of the normalized a₂ residue.
 - **GAP-ARITH-BUZZARD-AVERAGE-DEGREE-LAW** (mathematical; open): Determine convergence of the distribution of full local degrees over level-one forms after weight averaging or along dyadically convergent weight sequences at fixed e. QF6 gives tightness and solves these problems for the normalized a₂ residue degree.
+- **GAP-ARITH-HECKE-FOUR-181** (mathematical; open): With a=13, b=137 and p=181 fixed, prove infinitely many q in the row missing a,b and meeting p with c(abpq) equal to 16 modulo 32. More generally, is the relative natural density of stopping at r equal to 2^(-r) for every positive r?
 
 Tracked obligations from the catalogue:
 
@@ -130168,6 +130213,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-BUZZARD-RAMIFICATION — mathematical; open.** [Decide whether ramification indices in level-one coefficient fields at two are unbounded. QF4 realizes index two at arbitrarily large residue degree.](arithmetic/BUZZARD_FIELD_DENSITY.md)
 - **GAP-ARITH-BUZZARD-MAXIMUM-DEGREE — mathematical; open.** [Determine the optimal growth of the running maximum of the full local degree over level-one forms up to weight X. QF5 gives an exact staircase only for the degree of the normalized a₂ residue.](arithmetic/BUZZARD_FIELD_DENSITY.md)
 - **GAP-ARITH-BUZZARD-AVERAGE-DEGREE-LAW — mathematical; open.** [Determine convergence of the distribution of full local degrees over level-one forms after weight averaging or along dyadically convergent weight sequences at fixed e. QF6 gives tightness and solves these problems for the normalized a₂ residue degree.](arithmetic/BUZZARD_FIELD_DENSITY.md)
+- **GAP-ARITH-HECKE-FOUR-181 — mathematical; open.** [With a=13, b=137 and p=181 fixed, prove infinitely many q in the row missing a,b and meeting p with c(abpq) equal to 16 modulo 32. More generally, is the relative natural density of stopping at r equal to 2^(-r) for every positive r?](arithmetic/HECKE_FIXED_FOUR.md)
 
 ## Combinatorics
 

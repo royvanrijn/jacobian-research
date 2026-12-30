@@ -170013,6 +170013,125 @@
           ]
         },
         {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_fixed_sha_row.py",
+          "artifact_hash": "sha256:940952b82190e191756386cfea74d7a15d009f36db9d666ece3b5945710ac168",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_FIXED_FOUR.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_fixed_sha_row.py",
+            "../unpublished/universal-binary-codes/verify.py",
+            "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp"
+          ],
+          "id": "ARITH-HECKE-FOUR-COMPARISON",
+          "title": "A two-entry test for comparing second pairings at four factors",
+          "scope": "For a fixed nonedge a,b and two distinct isolated third primes of equal first type, the second bits on their common surviving row differ by a Frobenius test whenever two prescribed first-pairing entries vanish.",
+          "proof_type": "written with finite examples",
+          "verification_note": "Internal proof using fixed lifts and a two-dimensional diagonal quotient. Checked all 64 choices of blocks and lift shifts. Of the 40 satisfying the two-entry test, every comparison was correct.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FIXED_FOUR.md",
+              "sha256": "a91fa522cb07a3bf1b75c3d35379a4615446d91d1162292529a2118b642016f2",
+              "locator": "Sections 2 and 3, Lemma 2 and (3)–(6)"
+            },
+            {
+              "path": "arithmetic/HECKE_SHA_PROGRAMMING.md",
+              "sha256": "845196116ed6ba17b8e7322ef4e35f54fb7743ae5cf14ffadf5e252720a05629",
+              "locator": "Equation (9), sum and difference isogeny, and local comparison (5)–(6)"
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "../unpublished/universal-binary-codes/verify.py",
+              "sha256": "bc745f26244482ea37587871507af32a494ad511d63daa83bc2c88aa5e2850b6"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
+              "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe"
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_fixed_sha_row.py",
+          "artifact_hash": "sha256:940952b82190e191756386cfea74d7a15d009f36db9d666ece3b5945710ac168",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_FIXED_FOUR.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_fixed_sha_row.py",
+            "../unpublished/universal-binary-codes/verify.py",
+            "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp"
+          ],
+          "id": "ARITH-HECKE-FOUR-TRANSLATIONS",
+          "title": "Uniform comparison tests in a star and fair endpoint products",
+          "scope": "For a fixed finite list of third primes of one type, condition on the common first survival bit and incidence with the moving prime. The two-entry tests around any present vertex are independent uniform binary pairs. In a component of the graph of successful tests, each distinct endpoint sign product is fair conditionally on the graph.",
+          "proof_type": "written with finite examples",
+          "verification_note": "Internal argument by translations on a finite quotient. The arithmetic sample does not replay the limiting prime law. No independence around cycles is assumed.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FIXED_FOUR.md",
+              "sha256": "a91fa522cb07a3bf1b75c3d35379a4615446d91d1162292529a2118b642016f2",
+              "locator": "Section 4, Lemma 3"
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "../unpublished/universal-binary-codes/verify.py",
+              "sha256": "bc745f26244482ea37587871507af32a494ad511d63daa83bc2c88aa5e2850b6"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
+              "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe"
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_fixed_sha_row.py",
+          "artifact_hash": "sha256:940952b82190e191756386cfea74d7a15d009f36db9d666ece3b5945710ac168",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_FIXED_FOUR.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_fixed_sha_row.py",
+            "../unpublished/universal-binary-codes/verify.py",
+            "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp"
+          ],
+          "id": "ARITH-HECKE-FOUR-EXCEPTIONS",
+          "title": "A bounded exceptional set for the second pairing on four prime factors",
+          "scope": "For any nonedge a,b all isolated third primes except at most one per first type give relative upper density at least 1/64 to both r=2 and r>2 on the row hitting just that third vertex. Within a type the limsup of the sum of squared empirical r=2 deviations from 1/4 is at most 1/2 for every fixed finite list. For 13,137 at least two among 73,181,193 have infinitely many stops at two.",
+          "proof_type": "written with finite examples",
+          "verification_note": "Internal proof and finite direct counts. All 567 coefficients through q=200000 for the third vertex 181 gave 160 stops at two, two at six and 16 zeros. This does not resolve the individual infinitude or density.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FIXED_FOUR.md",
+              "sha256": "a91fa522cb07a3bf1b75c3d35379a4615446d91d1162292529a2118b642016f2",
+              "locator": "Theorem 1 in Section 1 with proof in Section 5 and the three types checked in Section 6"
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "../unpublished/universal-binary-codes/verify.py",
+              "sha256": "bc745f26244482ea37587871507af32a494ad511d63daa83bc2c88aa5e2850b6"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
+              "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe"
+            }
+          ]
+        },
+        {
           "id": "ARITH-HECKE-RADO-COLOURS",
           "title": "Countably many exact central valuations on a universal graph at 431",
           "state": "proved",
@@ -191881,6 +192000,12 @@
           "kind": "mathematical",
           "question": "Determine convergence of the distribution of full local degrees over level-one forms after weight averaging or along dyadically convergent weight sequences at fixed e. QF6 gives tightness and solves these problems for the normalized a₂ residue degree.",
           "source": "arithmetic/BUZZARD_FIELD_DENSITY.md"
+        },
+        {
+          "node": "GAP-ARITH-HECKE-FOUR-181",
+          "kind": "mathematical",
+          "question": "With a=13, b=137 and p=181 fixed, prove infinitely many q in the row missing a,b and meeting p with c(abpq) equal to 16 modulo 32. More generally, is the relative natural density of stopping at r equal to 2^(-r) for every positive r?",
+          "source": "arithmetic/HECKE_FIXED_FOUR.md"
         }
       ],
       "scope_notes": [
@@ -192219,7 +192344,8 @@
         "SP1–SP3 concern a Prym isogenous to E⁶ in the minimal genus seven. SP4 covers one genus-nine construction with all six branch values on the line rational. The variable-target construction remains open, separately from rank jumps for the fixed curve of Long.",
         "For the Riemann zeta function, liminf as T tends to infinity of 9! integral_0^T |zeta(1/2+it)|^6 dt / (a3 T (log T)^9) exceeds 41.8019420743949853186. This uses Wang v2 Proposition 7.1 on its original region and a degree-19 positive definite rational witness. The full asymptotic and further marked pairings remain open. Internal source and hypothesis review with exact integer and rational replay in both triangulation orders. Solver status unknown has no proof role. The analytic input is an imported preprint theorem. No independent review, formal verification or priority claim.",
         "For each finite étale algebra A of rank N>=3 over a characteristic-zero field K, exactly card(K) stable polynomial left–right classes over K have a full-degree fibre Spec A. A single family of determinant-one maps of affine three-space has generic degree N, fixed maximum coordinate degree and a common restriction over P=1. Distinct parameters remain inequivalent over the algebraic closure after arbitrary identity stabilization. The multiplicity proof is internal and has no end-to-end formal certificate.",
-        "At 431 an isolated edge keeps the Selmer classes on the fixed vertices. The next coefficient bits on all old nonedges are independent and uniform in the row. At each fixed height H, with 2H−1 extra fixed transposition primes and one varying prime, all assignments of paired two-primary groups through exponent 2^H occur with positive upper density. The approximation to the higher law uses common subsequences of cutoffs. The bare two-prime row is separate."
+        "At 431 an isolated edge keeps the Selmer classes on the fixed vertices. The next coefficient bits on all old nonedges are independent and uniform in the row. At each fixed height H, with 2H−1 extra fixed transposition primes and one varying prime, all assignments of paired two-primary groups through exponent 2^H occur with positive upper density. The approximation to the higher law uses common subsequences of cutoffs. The bare two-prime row is separate.",
+        "With four transposition factors at 431 and an old nonedge a,b, the second stopping event and survival past it each have relative upper density at least 1/64 for every isolated third vertex except possibly one in each of two types. For a,b equal to 13,137 at least two of 73,181,193 work. Infinitude for the named third prime 181 is still open."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -192760,7 +192886,8 @@
         "GAP-ARITH-BUZZARD-RESIDUE-DEGREE",
         "GAP-ARITH-BUZZARD-RAMIFICATION",
         "GAP-ARITH-BUZZARD-MAXIMUM-DEGREE",
-        "GAP-ARITH-BUZZARD-AVERAGE-DEGREE-LAW"
+        "GAP-ARITH-BUZZARD-AVERAGE-DEGREE-LAW",
+        "GAP-ARITH-HECKE-FOUR-181"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -568222,6 +568349,27 @@
             "locator": "Section 1, the two spanning conditions"
           }
         ]
+      },
+      {
+        "id": "GAP-ARITH-HECKE-FOUR-181",
+        "title": "Individual second stopping event at the fixed triple 13,137,181",
+        "scope": "With a=13, b=137 and p=181 fixed, prove infinitely many q in the row missing a,b and meeting p with c(abpq) equal to 16 modulo 32. More generally, is the relative natural density of stopping at r equal to 2^(-r) for every positive r?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "mathematical_obligation",
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_FIXED_FOUR.md",
+            "sha256": "a91fa522cb07a3bf1b75c3d35379a4615446d91d1162292529a2118b642016f2",
+            "locator": "Section 6, Open problem"
+          }
+        ],
+        "next_action": "Control the absolute second pairing for p=181. The edge observations of Section 4 allow one arbitrary sign on each component and do not by themselves exclude a fixed exceptional member."
       }
     ],
     "implications": [
@@ -875416,6 +875564,65 @@
           "locator": "Section 8, thm:next and Sections 8.1 and 8.4"
         },
         "assessment": "Preserve one common pairing on the planes cut by the row. Contraction of three triple wedges gives the sharp upper bound."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-FOUR-COMPARISON",
+        "premises": [
+          "ARITH-UBC-GRAPH-KERNEL",
+          "ARITH-HECKE-RADO-SELMER",
+          "ARITH-UBC-PAIRING-ROW",
+          "ARITH-HECKE-SHA-ROW",
+          "ARITH-HECKE-SHA-CANCELLATION",
+          "EXT-HECKE-CT-SUM-INTERSECTION",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "EXT-HECKE-RADO-UNCHANGED-PLACES"
+        ],
+        "conclusion": "ARITH-HECKE-FOUR-COMPARISON",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_FIXED_FOUR.md",
+          "sha256": "a91fa522cb07a3bf1b75c3d35379a4615446d91d1162292529a2118b642016f2",
+          "locator": "Sections 2 and 3, Lemma 2 and (3)–(6)"
+        },
+        "assessment": "Correct the old lifts by a diagonal class to kill their unramified localization. With the two entries zero their differences from orthogonal lifts lie in an isotropic space."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-FOUR-TRANSLATIONS",
+        "premises": [
+          "ARITH-HECKE-FOUR-COMPARISON",
+          "ARITH-UBC-PAIRING-ROW",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "SRC-HECKE-SEL-TRIPLE-COMMUTATOR"
+        ],
+        "conclusion": "ARITH-HECKE-FOUR-TRANSLATIONS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_FIXED_FOUR.md",
+          "sha256": "a91fa522cb07a3bf1b75c3d35379a4615446d91d1162292529a2118b642016f2",
+          "locator": "Section 4, Lemma 3"
+        },
+        "assessment": "Ordinary commutators translate one star entry. A nested inertia commutator flips all comparison signs incident with one vertex while preserving every test."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-FOUR-EXCEPTIONS",
+        "premises": [
+          "ARITH-HECKE-FOUR-COMPARISON",
+          "ARITH-HECKE-FOUR-TRANSLATIONS",
+          "ARITH-HECKE-SHA-ROW",
+          "ARITH-UBC-GRAPH-KERNEL"
+        ],
+        "conclusion": "ARITH-HECKE-FOUR-EXCEPTIONS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_FIXED_FOUR.md",
+          "sha256": "a91fa522cb07a3bf1b75c3d35379a4615446d91d1162292529a2118b642016f2",
+          "locator": "Theorem 1 in Section 1 with proof in Section 5 and the three types checked in Section 6"
+        },
+        "assessment": "Each sign product occurs on a positive proportion of shared rows. Count components by reciprocal closed degrees and use Cauchy with cancellation of within-component products."
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -971215,6 +971422,14 @@
               "nodes": [
                 "COMB-UBC-MATCHINGS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_FIXED_FOUR.md",
+              "locator": "Section 3, Lemma 2.10(v) on unramified twists at good places",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-FOUR-COMPARISON"
+              ]
             }
           ],
           "verification": "source_read",
@@ -999606,6 +999821,14 @@
               "nodes": [
                 "COMB-UBC-TWO-VERTICES"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_FIXED_FOUR.md",
+              "locator": "Section 1, Assumption 1.1 and Theorem 1.5 on the unrestricted family",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-FOUR-EXCEPTIONS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1004323,6 +1004546,14 @@
               "nodes": [
                 "ARITH-UBC-PAIRING-ROW",
                 "ARITH-UBC-KEEP-PAIRING"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_FIXED_FOUR.md",
+              "locator": "Sections 2–3, Example 4.6 and Theorem 8.4 with (8.2)–(8.4) for lifts and the local sum",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-FOUR-COMPARISON"
               ]
             }
           ]
@@ -1409652,6 +1409883,79 @@
           "statements": [],
           "role": "evidence",
           "explanation": "Binary plane evaluations, mixture laws and contraction bound in Section 8."
+        },
+        {
+          "path": "arithmetic/HECKE_FIXED_FOUR.md",
+          "sha256": "a91fa522cb07a3bf1b75c3d35379a4615446d91d1162292529a2118b642016f2",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-FOUR-EXCEPTIONS",
+            "ARITH-HECKE-FOUR-COMPARISON",
+            "ARITH-HECKE-FOUR-TRANSLATIONS"
+          ],
+          "dependencies": [
+            "ARITH-UBC-GRAPH-KERNEL",
+            "ARITH-HECKE-RADO-SELMER",
+            "ARITH-UBC-PAIRING-ROW",
+            "ARITH-HECKE-SHA-ROW",
+            "ARITH-HECKE-SHA-CANCELLATION",
+            "EXT-HECKE-CT-SUM-INTERSECTION",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "EXT-HECKE-RADO-UNCHANGED-PLACES",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "SRC-HECKE-SEL-TRIPLE-COMMUTATOR"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-FOUR-181"
+          ],
+          "explanation": "Four-factor comparison of second pairings, uniformity of differences on a graph, bounded exceptions and the exact fixed-prime question.",
+          "statements": [
+            {
+              "locator": "Theorem 1 (an exceptional set for the third prime).",
+              "kind": "theorem",
+              "line": 66,
+              "title": "Theorem 1 (an exceptional set for the third prime).",
+              "nodes": [
+                "ARITH-HECKE-FOUR-EXCEPTIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma 2 (a comparison on fixed classes).",
+              "kind": "lemma",
+              "line": 137,
+              "title": "Lemma 2 (a comparison on fixed classes).",
+              "nodes": [
+                "ARITH-HECKE-FOUR-COMPARISON"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma 3 (translations).",
+              "kind": "lemma",
+              "line": 221,
+              "title": "Lemma 3 (translations).",
+              "nodes": [
+                "ARITH-HECKE-FOUR-TRANSLATIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_fixed_sha_row.py",
+          "sha256": "940952b82190e191756386cfea74d7a15d009f36db9d666ece3b5945710ac168",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "ARITH-HECKE-FOUR-EXCEPTIONS",
+            "ARITH-HECKE-FOUR-COMPARISON",
+            "ARITH-UBC-GRAPH-KERNEL"
+          ],
+          "gaps": [],
+          "explanation": "Direct lattice counts through the full row to 200000, the common witness at 367 and 64 binary lift checks.",
+          "statements": []
         }
       ]
     },
