@@ -187941,6 +187941,11 @@
               "path": "arithmetic/BUZZARD_CALEGARI.md",
               "sha256": "dfbe84144575787004f676fa08a3d97f1af84836553878ba652fb19938fd8d04",
               "locator": "Theorem BC1, (1)–(17) including (14a)–(14b), Returning to the classical space and Review, replay and limits"
+            },
+            {
+              "path": "../unpublished/buzzard-calegari/main.tex",
+              "sha256": "f7f457b1f3a51adc3f30634ac6af1aedf47872708b405059102556b1a8be9c88",
+              "locator": "thm:polygon"
             }
           ],
           "verification_note": "A separate internal AI reviewer found the reversed endpoint inequality and rechecked the repair in (14a)–(14b). Both agents ran the three checks in the same WSL environment. The original 131 weights, 60 trace ranks and 40 rational prefixes passed. Direct polynomial minors tested seven parameter sets in both orientations. PARI checked the same 131 weights in its own basis. No external review or formal verification. A further internal reconstruction checked the revised induction and specialization and reran all three controls."
@@ -187967,6 +187972,11 @@
               "path": "arithmetic/BUZZARD_SLOPES.md",
               "sha256": "36355cd6a1bfca358a341aca31ec082b002be96d9e45de5293364bd29eb7b6d8",
               "locator": "BC2 (18)–(23), Legendre reduction and binary pairing across each suffix"
+            },
+            {
+              "path": "../unpublished/buzzard-calegari/slopes.tex",
+              "sha256": "bd988e33d0dd4e25e60787c8a393712b3a7eb8b1d6bcadf95ab19b517d4571df",
+              "locator": "thm:maximum, lem:digit-pair"
             }
           ],
           "verification_note": "Written proof from BC1. Internal PARI checks of 49,152 digit comparisons and 68 level-one weights, including the increment overshoot at 372.",
@@ -188001,6 +188011,11 @@
               "path": "arithmetic/BUZZARD_SLOPES.md",
               "sha256": "36355cd6a1bfca358a341aca31ec082b002be96d9e45de5293364bd29eb7b6d8",
               "locator": "BC3 (24)–(25), carry counts, endpoint bounds, coupling and centered intervals of growing span"
+            },
+            {
+              "path": "../unpublished/buzzard-calegari/slopes.tex",
+              "sha256": "bd988e33d0dd4e25e60787c8a393712b3a7eb8b1d6bcadf95ab19b517d4571df",
+              "locator": "thm:distribution"
             }
           ],
           "verification_note": "Internal PARI checks on the level-one spectra and on 32 centered intervals. The unrestricted lower bound uses the persistent blocks of BC1.",
@@ -188053,6 +188068,11 @@
               "path": "arithmetic/BUZZARD_SLOPES.md",
               "sha256": "36355cd6a1bfca358a341aca31ec082b002be96d9e45de5293364bd29eb7b6d8",
               "locator": "BC4 (26)–(28), old quadratic, Fricke trace on the quotient and coupling"
+            },
+            {
+              "path": "../unpublished/buzzard-calegari/slopes.tex",
+              "sha256": "bd988e33d0dd4e25e60787c8a393712b3a7eb8b1d6bcadf95ab19b517d4571df",
+              "locator": "thm:leveltwo"
             }
           ],
           "verification_note": "Internal PARI comparisons of the exact cusp and full characteristic polynomials at 64 level-two weights. External scrutiny remains open.",
@@ -563468,6 +563488,16 @@
             "path": "arithmetic/MAEDA_PERIOD_ORDERS.md",
             "sha256": "258c85891a06dd3923a68c79faf70c55062672363540fefdb900720c75587aa8",
             "locator": "M3, the level-two identities for E₄ and Δ following (5)"
+          },
+          {
+            "path": "../unpublished/buzzard-calegari/factors.tex",
+            "sha256": "354a1a90f92518dc40f3bd17a0f8da9c0fe86101ce03debc60117746b8780d55",
+            "locator": "prop:factors, lem:column-residue"
+          },
+          {
+            "path": "../unpublished/buzzard-calegari/main.tex",
+            "sha256": "f7f457b1f3a51adc3f30634ac6af1aedf47872708b405059102556b1a8be9c88",
+            "locator": "eq:trace, lem:schur"
           }
         ],
         "evidence_type": "written_proof"
@@ -563486,6 +563516,11 @@
             "path": "arithmetic/BUZZARD_CALEGARI.md",
             "sha256": "dfbe84144575787004f676fa08a3d97f1af84836553878ba652fb19938fd8d04",
             "locator": "Refining the weight disc, (11)–(17) and The instant of merging"
+          },
+          {
+            "path": "../unpublished/buzzard-calegari/main.tex",
+            "sha256": "f7f457b1f3a51adc3f30634ac6af1aedf47872708b405059102556b1a8be9c88",
+            "locator": "prop:blocks"
           }
         ],
         "evidence_type": "written_proof"
@@ -1031509,7 +1031544,8 @@
           "citation": "K. Buzzard and F. Calegari, arXiv:math/0311364v1, §2, Lemma 1.",
           "urls": [
             "https://arxiv.org/pdf/math/0311364",
-            "https://arxiv.org/pdf/math/0311364#page=3"
+            "https://arxiv.org/pdf/math/0311364#page=3",
+            "https://arxiv.org/abs/math/0311364v1"
           ],
           "verification": "source_read",
           "resource_type": "paper",
@@ -1031583,6 +1031619,23 @@
               "nodes": [
                 "ARITH-EIGENCURVE-CLASSICAL",
                 "ARITH-EIGENCURVE-CLASSICAL-CUT"
+              ]
+            },
+            {
+              "path": "../unpublished/buzzard-calegari/main.tex",
+              "locator": "bibitem BC §1, Conjecture 1 and Theorem 1 in weight zero",
+              "role": "context",
+              "nodes": [
+                "ARITH-BUZZARD-CALEGARI-CLASSICAL"
+              ]
+            },
+            {
+              "path": "../unpublished/buzzard-calegari/main.tex",
+              "locator": "bibitem BC §2, Lemma 2.1 uses §2 Lemma 1 for the sum and product of the two branches",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-BUZZARD-CALEGARI-SUM",
+                "ARITH-BUZZARD-CALEGARI-REFLECTION"
               ]
             }
           ]
@@ -1031882,7 +1031935,9 @@
           "title": "Newton Polygons of Hecke Operators",
           "citation": "L. Chiriac and A. Jorza, arXiv:1912.02909, introduction.",
           "urls": [
-            "https://arxiv.org/pdf/1912.02909"
+            "https://arxiv.org/pdf/1912.02909",
+            "https://arxiv.org/abs/1912.02909v2",
+            "https://doi.org/10.1007/s40316-020-00149-z"
           ],
           "verification": "source_read",
           "resource_type": "paper",
@@ -1031911,6 +1031966,14 @@
               "nodes": [
                 "ARITH-BUZZARD-CALEGARI-CLASSICAL"
               ]
+            },
+            {
+              "path": "../unpublished/buzzard-calegari/main.tex",
+              "locator": "bibitem CJ §1.3, Theorem 2 and the full comparison through abscissa four on p. 2 of v2",
+              "role": "context",
+              "nodes": [
+                "ARITH-BUZZARD-CALEGARI-CLASSICAL"
+              ]
             }
           ]
         },
@@ -1031923,7 +1031986,8 @@
             "https://arxiv.org/pdf/2302.07697#page=54",
             "https://arxiv.org/pdf/2302.07697#page=90",
             "https://arxiv.org/pdf/2302.07697#page=28",
-            "https://arxiv.org/pdf/2302.07697#page=99"
+            "https://arxiv.org/pdf/2302.07697#page=99",
+            "https://arxiv.org/abs/2302.07697v4"
           ],
           "verification": "source_read",
           "resource_type": "paper",
@@ -1031981,6 +1032045,14 @@
               "nodes": [
                 "ARITH-EIGENCURVE-MONODROMY"
               ]
+            },
+            {
+              "path": "../unpublished/buzzard-calegari/main.tex",
+              "locator": "bibitem LTXZ §1.3, v4 Theorem 1.3 and the rank comparison in §6",
+              "role": "context",
+              "nodes": [
+                "ARITH-BUZZARD-CALEGARI-CLASSICAL"
+              ]
             }
           ]
         },
@@ -1032033,7 +1032105,8 @@
           "title": "Where the Slopes Are",
           "citation": "Fernando Q. Gouvêa, arXiv:math/0009046v1, §§1–2, pp. 3–9.",
           "urls": [
-            "https://arxiv.org/pdf/math/0009046"
+            "https://arxiv.org/pdf/math/0009046",
+            "https://arxiv.org/abs/math/0009046v1"
           ],
           "resource_type": "paper",
           "verification": "source_read",
@@ -1032049,6 +1032122,15 @@
                 "ARITH-BUZZARD-CALEGARI-DISTRIBUTION",
                 "ARITH-BUZZARD-CALEGARI-LEVEL-TWO"
               ]
+            },
+            {
+              "path": "../unpublished/buzzard-calegari/main.tex",
+              "locator": "bibitem Gou §1.3, pp. 5–9 on the normalized old measure",
+              "role": "context",
+              "nodes": [
+                "ARITH-BUZZARD-CALEGARI-DISTRIBUTION",
+                "ARITH-BUZZARD-CALEGARI-LEVEL-TWO"
+              ]
             }
           ]
         },
@@ -1032059,7 +1032141,8 @@
           "urls": [
             "https://www.numdam.org/article/AST_2005__298__1_0.pdf#page=14",
             "https://www.numdam.org/item/AST_2005__298__1_0.pdf#page=13",
-            "https://www.numdam.org/article/AST_2005__298__1_0.pdf#page=15"
+            "https://www.numdam.org/article/AST_2005__298__1_0.pdf#page=15",
+            "https://www.numdam.org/item/AST_2005__298__1_0"
           ],
           "resource_type": "paper",
           "verification": "source_read",
@@ -1032116,6 +1032199,16 @@
               "nodes": [
                 "ARITH-BUZZARD-QUARTIC",
                 "ARITH-BUZZARD-UNBOUNDED-DEGREES"
+              ]
+            },
+            {
+              "path": "../unpublished/buzzard-calegari/main.tex",
+              "locator": "bibitem Buz §1.3, Questions 4.9–4.10 on the recursive recipe",
+              "role": "context",
+              "nodes": [
+                "ARITH-BUZZARD-CALEGARI-MAXIMUM",
+                "ARITH-BUZZARD-CALEGARI-DISTRIBUTION",
+                "ARITH-BUZZARD-CALEGARI-LEVEL-TWO"
               ]
             }
           ]
@@ -1032362,7 +1032455,8 @@
           "title": "Slopes of modular forms and the ghost conjecture, II",
           "citation": "John Bergdall and Robert Pollack, arXiv:1710.01572v2, §§2–3, Theorem 3.1 and Corollaries 3.2–3.3.",
           "urls": [
-            "https://arxiv.org/pdf/1710.01572"
+            "https://arxiv.org/pdf/1710.01572",
+            "https://arxiv.org/abs/1710.01572v2"
           ],
           "resource_type": "paper",
           "verification": "source_read",
@@ -1032375,6 +1032469,15 @@
               "role": "context",
               "nodes": [
                 "ARITH-BUZZARD-CALEGARI-MAXIMUM",
+                "ARITH-BUZZARD-CALEGARI-DISTRIBUTION",
+                "ARITH-BUZZARD-CALEGARI-LEVEL-TWO"
+              ]
+            },
+            {
+              "path": "../unpublished/buzzard-calegari/main.tex",
+              "locator": "bibitem BP §1.3, Theorem 3.1 and Corollaries 3.2–3.3 for abstract ghost slopes",
+              "role": "context",
+              "nodes": [
                 "ARITH-BUZZARD-CALEGARI-DISTRIBUTION",
                 "ARITH-BUZZARD-CALEGARI-LEVEL-TWO"
               ]
@@ -1055277,15 +1055380,239 @@
             "ARITH-FROBENIUS-TRACE-DENSITY",
             "COMB-PETERSEN-52",
             "COMB-PETERSEN-FOLDS",
-            "COMB-UBC-UNIVERSAL"
+            "COMB-UBC-UNIVERSAL",
+            "ARITH-BUZZARD-CALEGARI-CLASSICAL"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
           "role": "documentation",
           "explanation": "Index of manuscripts in preparation with links to their current bundles.",
-          "sha256": "5286f56c307cb35b075cfe631e9ed0f0be3cbdd385e325f98aa6d22672c0e640",
+          "sha256": "9a57276169cc7d2820b727db02ca96b7aeaada95661b4a6df488a3e607a56c32",
           "unmapped_statements": []
+        },
+        {
+          "path": "../unpublished/buzzard-calegari/README.md",
+          "sha256": "9e687e9336b5ac4c2483af8f686370daa0227d903c59aae38b36a627ab1ee564",
+          "role": "documentation",
+          "claims": [
+            "ARITH-BUZZARD-CALEGARI-CLASSICAL",
+            "ARITH-BUZZARD-CALEGARI-MAXIMUM",
+            "ARITH-BUZZARD-CALEGARI-DISTRIBUTION",
+            "ARITH-BUZZARD-CALEGARI-LEVEL-TWO"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-BUZZARD-SLOPES-EXTERNAL"
+          ],
+          "statements": [],
+          "explanation": "Build, proof sources, literature comparison and scope of the internal checks and PDF readings."
+        },
+        {
+          "path": "../unpublished/buzzard-calegari/factors.tex",
+          "sha256": "354a1a90f92518dc40f3bd17a0f8da9c0fe86101ce03debc60117746b8780d55",
+          "role": "manuscript",
+          "claims": [
+            "ARITH-BUZZARD-CALEGARI-REFLECTION"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-BUZZARD-SLOPES-EXTERNAL"
+          ],
+          "statements": [
+            {
+              "locator": "prop:factors",
+              "kind": "proposition",
+              "line": 12,
+              "title": "prop:factors",
+              "nodes": [
+                "ARITH-BUZZARD-CALEGARI-REFLECTION"
+              ],
+              "mapping_kind": "proof-component"
+            },
+            {
+              "locator": "lem:column-residue",
+              "kind": "lemma",
+              "line": 132,
+              "title": "lem:column-residue",
+              "nodes": [
+                "ARITH-BUZZARD-CALEGARI-REFLECTION"
+              ],
+              "mapping_kind": "proof-component"
+            }
+          ],
+          "explanation": "Direct rational factorization and propagation of column residues in both parities."
+        },
+        {
+          "path": "../unpublished/buzzard-calegari/main.tex",
+          "sha256": "f7f457b1f3a51adc3f30634ac6af1aedf47872708b405059102556b1a8be9c88",
+          "role": "manuscript",
+          "claims": [
+            "ARITH-BUZZARD-CALEGARI-CLASSICAL",
+            "ARITH-BUZZARD-CALEGARI-REFLECTION",
+            "ARITH-BUZZARD-CALEGARI-BLOCKS"
+          ],
+          "dependencies": [
+            "EXT-ARITH-BUZZARD-CALEGARI-SUM"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-BUZZARD-SLOPES-EXTERNAL"
+          ],
+          "statements": [
+            {
+              "locator": "thm:polygon",
+              "kind": "theorem",
+              "line": 61,
+              "title": "Classical Buzzard--Calegari polygon",
+              "nodes": [
+                "ARITH-BUZZARD-CALEGARI-CLASSICAL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "eq:trace",
+              "kind": "lemma",
+              "line": 248,
+              "title": "eq:trace",
+              "nodes": [
+                "ARITH-BUZZARD-CALEGARI-REFLECTION"
+              ],
+              "mapping_kind": "proof-component"
+            },
+            {
+              "locator": "lem:schur",
+              "kind": "lemma",
+              "line": 311,
+              "title": "Reflected Schur complement",
+              "nodes": [
+                "ARITH-BUZZARD-CALEGARI-REFLECTION"
+              ],
+              "mapping_kind": "proof-component"
+            },
+            {
+              "locator": "prop:blocks",
+              "kind": "proposition",
+              "line": 390,
+              "title": "Block bounds",
+              "nodes": [
+                "ARITH-BUZZARD-CALEGARI-BLOCKS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Classical polygon from the level-two trace, reflected Schur complements, hull induction and specialization."
+        },
+        {
+          "path": "../unpublished/buzzard-calegari/metadata.json",
+          "sha256": "c7e8a021977ff61ba41f4d87788c0a95887ac513e37fa6c1a3a2976f2bfee3d3",
+          "role": "documentation",
+          "claims": [
+            "ARITH-BUZZARD-CALEGARI-CLASSICAL",
+            "ARITH-BUZZARD-CALEGARI-MAXIMUM",
+            "ARITH-BUZZARD-CALEGARI-DISTRIBUTION",
+            "ARITH-BUZZARD-CALEGARI-LEVEL-TWO"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-BUZZARD-SLOPES-EXTERNAL"
+          ],
+          "statements": [],
+          "explanation": "Edition, build, source and PDF hashes, scope and review tasks."
+        },
+        {
+          "path": "../unpublished/buzzard-calegari/paper.pdf",
+          "sha256": "0c5f391d2ab9f4a54200cb3a656d224d809555076b84a76ec38fe586753deaa1",
+          "role": "manuscript",
+          "claims": [
+            "ARITH-BUZZARD-CALEGARI-CLASSICAL",
+            "ARITH-BUZZARD-CALEGARI-MAXIMUM",
+            "ARITH-BUZZARD-CALEGARI-DISTRIBUTION",
+            "ARITH-BUZZARD-CALEGARI-LEVEL-TWO"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-BUZZARD-SLOPES-EXTERNAL"
+          ],
+          "statements": [],
+          "explanation": "Typeset article on the classical polygon, its sharp slope bounds and the level-two spectrum."
+        },
+        {
+          "path": "../unpublished/buzzard-calegari/slopes.tex",
+          "sha256": "bd988e33d0dd4e25e60787c8a393712b3a7eb8b1d6bcadf95ab19b517d4571df",
+          "role": "manuscript",
+          "claims": [
+            "ARITH-BUZZARD-CALEGARI-MAXIMUM",
+            "ARITH-BUZZARD-CALEGARI-DISTRIBUTION",
+            "ARITH-BUZZARD-CALEGARI-LEVEL-TWO"
+          ],
+          "dependencies": [
+            "ARITH-BUZZARD-CALEGARI-CLASSICAL",
+            "ARITH-BUZZARD-CALEGARI-REFLECTION",
+            "ARITH-BUZZARD-CALEGARI-BLOCKS"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-BUZZARD-SLOPES-EXTERNAL"
+          ],
+          "statements": [
+            {
+              "locator": "thm:maximum",
+              "kind": "theorem",
+              "line": 12,
+              "title": "thm:maximum",
+              "nodes": [
+                "ARITH-BUZZARD-CALEGARI-MAXIMUM"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "lem:digit-pair",
+              "kind": "lemma",
+              "line": 72,
+              "title": "lem:digit-pair",
+              "nodes": [
+                "ARITH-BUZZARD-CALEGARI-MAXIMUM"
+              ],
+              "mapping_kind": "proof-component"
+            },
+            {
+              "locator": "thm:distribution",
+              "kind": "theorem",
+              "line": 136,
+              "title": "thm:distribution",
+              "nodes": [
+                "ARITH-BUZZARD-CALEGARI-DISTRIBUTION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "thm:leveltwo",
+              "kind": "theorem",
+              "line": 248,
+              "title": "thm:leveltwo",
+              "nodes": [
+                "ARITH-BUZZARD-CALEGARI-LEVEL-TWO"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Suffix digit inequality, long segments, discrepancy, signed spectrum and limiting measures."
+        },
+        {
+          "path": "../unpublished/buzzard-calegari/source.zip",
+          "sha256": "88ae8ad89d11d7d021e865f4e2412be8b00eb4834ebe7b3ce15af154e24cf914",
+          "role": "manuscript",
+          "claims": [
+            "ARITH-BUZZARD-CALEGARI-CLASSICAL",
+            "ARITH-BUZZARD-CALEGARI-MAXIMUM",
+            "ARITH-BUZZARD-CALEGARI-DISTRIBUTION",
+            "ARITH-BUZZARD-CALEGARI-LEVEL-TWO"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-BUZZARD-SLOPES-EXTERNAL"
+          ],
+          "statements": [],
+          "explanation": "Buildable archive of the three LaTeX sources with inline bibliography."
         },
         {
           "path": "../unpublished/transcendental-frobenius-traces/main.tex",
@@ -1437419,6 +1437746,34 @@
           "proof_locator": "proof of cancel beginning at ../unpublished/prescribing-sha/main.tex:925",
           "routes": [
             "RULE-ARITH-HECKE-SHA-CANCELLATION"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/buzzard-calegari/main.tex",
+          "source_path": "../unpublished/buzzard-calegari/main.tex",
+          "locator": "proof of thm:polygon; reference lem:column-residue at line 836",
+          "conclusion": "ARITH-BUZZARD-CALEGARI-CLASSICAL",
+          "conclusion_path": "../unpublished/buzzard-calegari/main.tex",
+          "dependency": "ARITH-BUZZARD-CALEGARI-REFLECTION",
+          "dependency_path": "../unpublished/buzzard-calegari/factors.tex",
+          "reference": "lem:column-residue",
+          "proof_locator": "proof of thm:polygon beginning at ../unpublished/buzzard-calegari/main.tex:822",
+          "routes": [
+            "RULE-ARITH-BUZZARD-CALEGARI-CLASSICAL"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/buzzard-calegari/main.tex",
+          "source_path": "../unpublished/buzzard-calegari/slopes.tex",
+          "locator": "proof of thm:leveltwo; reference thm:maximum at line 326",
+          "conclusion": "ARITH-BUZZARD-CALEGARI-LEVEL-TWO",
+          "conclusion_path": "../unpublished/buzzard-calegari/slopes.tex",
+          "dependency": "ARITH-BUZZARD-CALEGARI-MAXIMUM",
+          "dependency_path": "../unpublished/buzzard-calegari/slopes.tex",
+          "reference": "thm:maximum",
+          "proof_locator": "proof of thm:leveltwo beginning at ../unpublished/buzzard-calegari/slopes.tex:284",
+          "routes": [
+            "RULE-ARITH-BUZZARD-CALEGARI-LEVEL-TWO"
           ]
         }
       ],

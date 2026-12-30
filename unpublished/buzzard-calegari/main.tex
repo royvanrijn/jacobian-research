@@ -1,0 +1,956 @@
+\documentclass[11pt,reqno]{amsart}
+\ifdefined\pdftrailerid
+  \pdftrailerid{<\pdfmdfivesum file {main.tex}><\pdfmdfivesum file {main.tex}>}
+\fi
+\usepackage[hmargin=1.08in,vmargin=1.02in]{geometry}
+\usepackage{amssymb,booktabs}
+\usepackage[expansion=false]{microtype}
+\usepackage{xcolor}
+\definecolor{ink}{RGB}{19,67,103}
+\usepackage[colorlinks=true,allcolors=ink]{hyperref}
+\hypersetup{pdftitle={The Buzzard-Calegari polygon and classical slopes at two},pdfauthor={Roy van Rijn}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\DeclareMathOperator{\res}{res}
+\DeclareMathOperator{\Tr}{Tr}
+\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\diag}{diag}
+\numberwithin{equation}{section}
+\title[The Buzzard--Calegari polygon]{The Buzzard--Calegari polygon\\and classical slopes at two}
+\author{Roy van Rijn}
+\subjclass[2020]{11F33, 11F25, 11F30}
+\keywords{Hecke operators, Newton polygons, classical modular forms, $2$-adic slopes}
+\begin{document}
+\raggedbottom
+\begin{abstract}
+We prove the Buzzard--Calegari formula for the $2$-adic Newton polygon
+of $T_2$ on level-one cusp forms of every even weight $k\ge12$.
+The valuations of the successive factorial quotients can decrease.
+We group the corresponding pivots along the lower convex hull and
+use the trace from level two to control the poles of the triangular
+factors on each group. All slopes are integers. We give a sharp bound
+for the last slope in each even weight class modulo twelve.
+The largest slope multiplicity has limsup $1/2$ after division by
+$\log_2 k$. For the slopes divided by $k-1$, the discrepancy
+from the uniform law on $[0,1/3]$ is $O((\log k)/k)$ and
+has limsup $3$ after multiplication by $k/\log_2 k$.
+On the full cusp space of level two the limiting measure also has
+a reflected component and an atom of mass $1/3$ at $1/2$.
+\end{abstract}
+\maketitle
+
+\section{The classical polygon}
+
+Can one determine the $2$-adic valuations of the Hecke eigenvalues
+in every weight without computing a Hecke matrix? Buzzard and Calegari
+\cite[Conjecture~1]{BC} proposed a formula involving only factorials.
+It predicts every valuation, including its multiplicity.
+
+Let $k\ge12$ be even, $S_k=S_k(\mathrm{SL}_2(\Z))$ and $d=\dim S_k$.
+Write $v=v_2$, with $v(2)=1$ and $v(0)=+\infty$.
+For a polynomial $\sum a_n X^n$ we take the lower convex hull of
+the points $(n,v(a_n))$, omitting zero coefficients.
+For $\det(1-XT_2\mid S_k)$ the slopes from left to right, each
+repeated according to horizontal length, are the valuations
+$s_1\le\cdots\le s_d$ of the eigenvalues, with algebraic multiplicity.
+
+\begin{theorem}[Classical Buzzard--Calegari polygon]\label{thm:polygon}
+For every even $k\ge12$, the Newton polygon of $\det(1-XT_2\mid S_k)$
+equals that of
+\begin{equation}\label{eq:factorial}
+ 1+\sum_{n=1}^{d}X^n\prod_{i=1}^{n}
+ 2^{2i}\frac{(k-8i)!\,(k-8i-3)!\,(k-12i-2)}
+                  {(k-12i)!\,(k-6i-1)!}.
+\end{equation}
+All its slopes are integers.
+\end{theorem}
+
+For example, in weight $148$ the first three factors have valuations
+$3,12,6$. The corresponding points after the origin are
+$(1,3),(2,15),(3,21)$. The line from the first to the third passes
+through $(2,12)$, three units below the second. The fourth increment
+is $16$ by \eqref{eq:digits} and subsequent ones are at least $12$
+by the carry bound in Section~\ref{sec:distribution}. Thus the
+first slopes are $3,9,9$. The same loss of three appears in elimination.
+In the triangular factors below, the entries connecting indices
+$2$ and $3$ both have valuation $-3$. Yet the two-by-two matrix
+left on these indices after eliminating the first has determinant
+of valuation $18$ and all entries divisible by $2^9$.
+
+\subsection{Consequences}
+We use the parameters
+\[
+ k=4K+2e=12d+6e+4z,\qquad K=3d+e+z,\qquad
+ e\in\{0,1\},\quad z\in\{0,1,2\},\quad w=k-1.
+\]
+Write $\sigma$ for binary digit sum. When $d>0$ the last slope satisfies
+\[
+ s_d\le 4d-1+e+\sigma(z)\le\lfloor w/3\rfloor .
+\]
+Theorem~\ref{thm:maximum} gives the equality criterion and infinitely many
+attaining weights for the first bound in each class. The last slope
+is a maximum of averages over final stretches of factors. Even a single
+factor can exceed the weaker bound.
+
+Let $M(k)$ be the largest slope multiplicity, and let $D_k$ be the
+supremum distance between the distribution functions of the $s_i/w$
+with equal masses and the uniform law on $[0,1/3]$.
+Theorem~\ref{thm:distribution} gives
+\[
+ \limsup_{k\to\infty}\frac{M(k)}{\log_2 k}=\frac12,\qquad
+ \limsup_{k\to\infty}\frac{kD_k}{\log_2 k}=3 .
+\]
+The same sequence of weights attains both limiting constants.
+Theorem~\ref{thm:leveltwo} determines the classical $U_2$-slopes on
+$\Gamma_0(2)$ with trivial character. The two old slopes from each
+eigenvalue give the uniform law on the two outer thirds in the limit.
+The remaining cusp forms contribute a moving atom whose position
+tends to $1/2$ and whose mass tends to $1/3$.
+
+\subsection{The idea of the proof}
+We realize the even Fourier coefficients by a matrix whose entries
+are polynomials in a variable $Z$ replacing $K$. Its triangular
+factorization over $\Q(Z)$ has the desired pivot valuations at $K$.
+There are two difficulties. The pivots can occur out of order, and
+the two triangular factors can have poles near $K$. Both problems
+arise at the same indices.
+
+To see the connection, approach $K$ through successively smaller
+$2$-adic discs. A pole at $Z=t$ couples index $i$ to its reflection
+$t-i$. On the interval where this can change the hull, the two halves
+of the list of pivot valuations move towards each other. When two
+slopes meet we combine their indices, keeping any intervening block
+of the same slope. This works only if the triangular factors between
+the blocks stay integral up to the moment of contact.
+
+The key is an identity for a whole square after elimination.
+At $Z=t$ the trace to level one forces this square to be a scalar
+times the reversal matrix. Solving for its lower left corner
+expresses the relevant residue through the inverse of an entire
+block. This replaces a bound on individual residues by a bound
+involving their \emph{average} valuation. Section~\ref{sec:residues}
+explains why this gain is necessary even for a block of length two.
+Section~\ref{sec:motion} controls the boundaries between moving
+blocks, and Section~\ref{sec:classical} recovers the classical Hecke
+matrix, including its second Fourier term.
+
+\subsection{Related results}
+Buzzard and Calegari \cite[Theorem~1 and \S2]{BC} factor the matrix
+in overconvergent weight zero. There the slopes
+$1+2v((3i)!/i!)$ increase strictly. In classical weights,
+Chiriac and Jorza \cite[Theorem~2 and p.~2 of the preprint]{CJ} show for sufficiently
+large half-weight that the predicted polygon has a vertex with
+$7\le n\le15$ and that at each such vertex its initial part agrees
+with the polygon of the degree-$n$ truncation of the Hecke polynomial.
+They also obtain agreement of the full polygons through abscissa four
+in that range of weights. A later coefficient can lower an earlier
+part of a hull. Our proof controls the full polynomial at every
+block boundary.
+
+Gouv\^ea \cite[pp.~5--9 of the preprint]{Gou} asks about the distribution of the
+normalized old slopes. Buzzard \cite[Questions~4.9--4.10]{Buz}
+discusses the upper bound and the central atom in connection with
+his recursive recipe. We deduce the spectral assertions at two and
+tame level one directly from \eqref{eq:factorial}. We do not compare
+the two recipes.
+
+For abstract ghost series, Bergdall and Pollack
+\cite[Theorem~3.1 and Corollaries~3.2--3.3]{BP} obtain linear growth
+with logarithmic error in the first range and a limiting law under
+their hypotheses (G), (ND) and (LG). Their verification of (ND) for
+the level example assumes $pN>3$.
+A related use of a low-rank difference from an Atkin--Lehner matrix
+appears in Liu, Truong, Xiao and Zhao \cite[\S6]{LTXZ}.
+Their Theorem~1.3 assumes $p\ge11$ and local genericity conditions.
+Here the matrix and the residue estimates are specific to two.
+The polygon by itself gives neither a splitting theorem over $\Q_2$
+nor irreducibility over $\Q$.
+
+\section{The even Fourier coefficients at level two}\label{sec:matrix}
+
+Let $E_j$ denote the Eisenstein series of even weight $j\ge4$
+with constant term one, and put $\Delta=(E_4^3-E_6^2)/1728$.
+For integers $t\ge1$ set $d_t=\lfloor(t-e)/3\rfloor$.
+A basis of $S_{4t+2e}$ is
+\begin{equation}\label{eq:basis}
+ \Delta^j E_4^{t-3j-e} E_6^e,\qquad 1\le j\le d_t .
+\end{equation}
+Indeed, these forms start with $q^j$. After subtracting successive
+multiples, a remainder of order at least $d_t+1$ could be divided
+by $\Delta^{d_t+1}$ to give a holomorphic form of negative weight
+or weight two. Both spaces vanish by the level-one valence formula.
+Here $q=\exp(2\pi i\tau)$ and we use the product expansion
+$\Delta=q\prod_{m\ge1}(1-q^m)^{24}$. This proves $d=d_K$.
+For $d=0$ Theorem~\ref{thm:polygon} is immediate.
+
+\subsection{Coordinates and the trace}
+Write $U(\sum a_m q^m)=\sum a_{2m}q^m$. At level two we use
+\[
+ F=\frac{\Delta(q^2)}{\Delta(q)},\qquad G=64F,\qquad
+ B=\frac{E_4}{1+4G},\qquad A=\frac{E_6}{B(1-8G)}.
+\]
+We take the weight-$j$ slash action with multiplier
+$\det(\gamma)^{j/2}(c\tau+d')^{-j}$ for a matrix $\gamma$
+with bottom row $(c,d')$. Write
+$W=\left(\begin{smallmatrix}0&-1\\2&0\end{smallmatrix}\right)$.
+The transformation law of $\Delta$ gives $G|W=1/G$.
+Thus $F$ has a simple zero at infinity and a simple pole at zero,
+the two cusps of $X_0(2)$. It has no zeros or poles elsewhere.
+
+We claim that
+\begin{equation}\label{eq:coordinate}
+ B^3=\Delta/F,\qquad A^2=B(1+G),\qquad B|W=GB,\qquad A|W=-A.
+\end{equation}
+For the first identity compare $F E_4^3/\Delta$ with $(1+256F)^3$.
+Each function has only a possible pole of order at most three at
+zero, since $\Delta|W=2^6\Delta(q^2)$. They agree through $q^3$ by
+$F=q+24q^2+300q^3+2624q^4+\cdots$ and the Fourier series for $E_4$.
+A nonzero difference would have more zeros than poles.
+The identity for $A^2$ follows from
+$(1+4G)^3-27G=(1+G)(1-8G)^2$.
+These power identities imply holomorphy of the meromorphic forms
+$B,A$ of weights four and two. In particular $B$ has order one at
+zero. Cubing gives the transformation of $B$ up to a cube root of
+unity, which is one by the rational expansions at infinity.
+Squaring gives the transformation of $A$ up to sign, and
+$E_6|W=8E_6(q^2)$ gives the minus sign.
+
+For $1\le j<t$ we now have cusp forms
+\[
+ f_j=B^t A^e G^j,\qquad f_j|W=(-1)^e f_{t-j}.
+\]
+Let $c_t=2t-1+e$. For a cusp form $f$ of this weight and level,
+the trace to level one satisfies
+\[
+ \Tr(f|W)=f|W+2^{-c_t}Uf.
+\]
+Indeed representatives of $\Gamma_0(2)\backslash\mathrm{SL}_2(\Z)$
+are $1,S,ST$, with $S$ inversion and $T$ translation by one.
+Up to scalar, $WS$ and $WST$ act by $\tau\mapsto(\tau+b)/2$
+for $b=0,1$. Summing their slash actions gives the indicated factor.
+
+\subsection{A polynomial matrix}
+Use positive integer row and column indices, and set
+\begin{equation}\label{eq:matrix}
+ C_{ij}(Z)=\frac{4^{i+j}}2[u^{2i-j}]
+ P_e(u)(1+u)^{i+j-Z-1},\qquad
+ P_0(u)=2+u,\quad P_1(u)=2(1+2u).
+\end{equation}
+Coefficient indices below zero give zero. In particular row $i$
+stops at column $2i$. All triangular products below have finite
+sums in each entry.
+
+\newpage
+\begin{lemma}
+For every $j\ge1$ one has the formal expansion
+\[
+ U(B^t A^e G^j)=B^t A^e\sum_{i\ge1}C_{ij}(t)G^i.
+\]
+On the square with indices $1,\ldots,t-1$, writing $J$ for reversal,
+\begin{equation}\label{eq:trace}
+ \rank\big(C(t)+(-1)^e2^{c_t}J\big)\le d_t .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Put $y=256F(q^2)$. By Buzzard and Calegari \cite[\S2, Lemma~1]{BC},
+$16F(q),16F(-q)$ have sum $3y+y^2$ and product $-y$.
+The product follows by cancellation in the infinite products, and
+the sum is their identity $UF=24F+2048F^2$.
+Parametrize these roots by
+\[
+ y=\frac{u^2}{1+u},\qquad
+ 16F(q)=u(1+u),\qquad 16F(-q)=-\frac{u}{(1+u)^2}.
+\]
+Indeed the second equation defines $u=16q+\cdots$ uniquely and
+the proposed $y$ solves the quadratic relation for this root
+with zero constant term. The involution $u\mapsto-u/(1+u)$ exchanges
+the roots. From \eqref{eq:coordinate}, by cubing and then squaring
+and comparing constant terms, we obtain
+\[
+ \frac{B(q)}{B(q^2)}=\frac1{1+u},\qquad
+ \frac{A(q)}{A(q^2)}=\frac{2(1+2u)}{2+u}.
+\]
+The even part divided by $B(q^2)^t A(q^2)^e$ is the average, over
+the two branches, of
+\[
+ H(u)=(1+u)^{-t}\left(\frac{2(1+2u)}{2+u}\right)^e
+                       (4u(1+u))^j .
+\]
+To extract its coefficient of $G(q^2)^i=(y/4)^i$, use
+$dy/y=(2+u)\,du/(u(1+u))$. Pulling back a residue in $y$
+multiplies it by two because $y$ has order two in $u$.
+The two residues are equal by the involution. Hence the coefficient
+is $4^i/2$ times the residue of $H(u)y^{-i}\,dy/y$ at $u=0$,
+which gives \eqref{eq:matrix}. Finally, apply the trace formula to
+$f_j$, $1\le j<t$, and take the first $t-1$ coefficients in these
+coordinates. The image lies in the image of $S_{4t+2e}$, proving
+\eqref{eq:trace}.
+\end{proof}
+
+\input{factors}
+
+\section{Elimination at a reflected pair}\label{sec:blocks}
+
+For an interval $I=[a,b]$ of indices, use subscripts for submatrices
+and put
+\[
+ B_I=L_{II}D_I R_{II},\qquad
+ P^N_{h,I}=N_{h,I}N_{II}^{-1}\quad(h>b,\ N=L,R^{\mathsf T}),
+\]
+where $D_I$ denotes the diagonal restricted to $I$. Thus $B_I$
+is the Schur complement left on $I$ after eliminating the indices
+less than $a$. The vectors $P^N_{h,I}$ are the rows below the
+diagonal block when we factor $N_{II}$ out on the right.
+We perform all eliminations over $\Q(Z)$ before evaluating at $t$.
+
+\begin{lemma}[Reflected Schur complement]\label{lem:schur}
+Suppose $d_t<a\le t/2$ and $H=[a,t-a]$. Then $B_H$ is regular at
+$t$ and
+\begin{equation}\label{eq:schur}
+ B_H(t)=(-1)^{e+1}2^{c_t}J ,
+\end{equation}
+where $J$ reverses $H$. For $d_t<i<t/2$ and $j=t-i$ we have
+\begin{equation}\label{eq:derivative}
+ v(D_i'(t))=c_t-E_i(t),\qquad v(\res_t D_j)=c_t+E_i(t).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+For $i<t/2$ the denominator in \eqref{eq:diagonal} is nonzero
+at $t$. The rising numerator has a simple zero there precisely when
+$2i+1\le t\le3i+e-1$, equivalently $i>d_t$ in this range.
+The leading determinant of size $a-1$ thus vanishes to order
+$a-1-d_t$.
+
+Add the constant reversal term in \eqref{eq:trace} to $C(Z)$ and
+restrict to the leading square of size $t-a$. Only $H\times H$
+changes. Border the first $a-1$ rows and columns by any row and
+column of $H$. At $t$ the resulting square has rank at most $d_t$,
+so its determinant vanishes to order at least $a-d_t$.
+Indeed a term using more than $d_t$ constant columns vanishes.
+Division by the leading determinant gives the corresponding entry
+of $B_H$ plus the added term. This quotient vanishes at $t$, proving
+\eqref{eq:schur} even though the eliminated matrix can be singular
+there.
+
+For $a=i$ the bottom left entry is $L_{ji}D_i$. Taking its value
+at $t$ and using \eqref{eq:residue} gives the first identity
+in \eqref{eq:derivative}. The quotient of the determinants on
+$[i,j]$ and $[i+1,j-1]$ is $D_iD_j$ and has valuation $2c_t$
+at $t$ by \eqref{eq:schur}. This gives the second identity.
+We use determinant one on the empty interval.
+\end{proof}
+
+\subsection{The bounds to be propagated}
+Fix the classical parameter $K$. For real $s\ge1$ put
+$v_s(x)=\min(v(x),s)$ and use the Gauss valuation
+\[
+ w_s\left(\sum_\ell a_\ell(Z-K)^\ell\right)
+   =\min_\ell\{v(a_\ell)+\ell s\}.
+\]
+It is multiplicative in the valuation sense, by taking the least
+minimizing index in each factor, so extends to quotients by
+subtraction. On matrices we take the minimum over entries.
+In particular $w_s(Z-u)=v_s(K-u)$.
+
+We will repeatedly use a simple observation about the open disc
+$v(Z-K)>p$. If a rational function with split denominator is regular
+there, then its $w_s$ is nondecreasing for $s\ge p$, and its value
+anywhere in the disc has valuation at least $w_p$. After cancellation
+all denominator factors have constant valuation. If the numerator
+also splits and has no zero there, equality holds throughout.
+For a pole $t$ in the disc the principal part $b/(Z-t)$ has valuation
+$v(b)-p$ at depth $p$.
+
+The powers of two and the even factors of \eqref{eq:diagonal} give
+\begin{equation}\label{eq:pivots}
+ \begin{split}
+ \lambda_i(s):=w_s(D_i)={}&4i-1+e-\left\lfloor\frac{i-1+e}{2}\right\rfloor\\
+ &+\sum_{u=2i+1}^{3i+e-1}v_s(K-u)
+ -\sum_{u=\lfloor(3i-e)/2\rfloor+1}^{2i-1}v_s(K-u).
+ \end{split}
+\end{equation}
+For each $s$ draw the lower hull of the partial sums of these
+numbers starting at $(0,0)$. Its maximal straight segments partition
+the indices into consecutive \emph{blocks}. For fixed $s$ the terms
+grow linearly to infinity. Indeed at each of the finitely many
+binary levels counted in $v_s$, the longer positive range contains
+at least as many multiples as the negative range up to a bounded
+rounding error. The hull is thus locally finite. Its partition is
+characterized by two conditions. The block means $\mu_I$ increase
+strictly, and the mean of every nonempty initial part of $I$ is at
+least $\mu_I$. These express convexity and the condition that each
+point lies on or above its chord.
+
+\begin{proposition}[Block bounds]\label{prop:blocks}
+For every depth $s\ge1$, each block $I$ satisfies
+\begin{equation}\label{eq:bounds}
+ w_s(B_I)\ge\mu_I,\qquad
+ w_s(P^N_{h,I})>0\quad(h>\max I,\ N=L,R^{\mathsf T}).
+\end{equation}
+Moreover $w_s(\det B_I)=|I|\mu_I$. As $s$ increases, blocks can
+merge but never split.
+\end{proposition}
+
+The determinant identity follows from triangularity. We prove the
+other assertions by induction from each integer depth $p$ to $p+1$.
+Section~\ref{sec:motion} determines the partition without using the
+matrix bounds. Section~\ref{sec:residues} then propagates both bounds
+on exactly that partition.
+
+For the initial depth $1$, consecutive differences of
+\eqref{eq:pivots} are at least $3-2=1$, as the negative terms in
+\eqref{eq:gaps} below have total at most two. Thus all blocks are
+singletons. In \eqref{eq:triangular}, at least $r$ factors of $H$
+and $\lfloor(r-1)/2\rfloor$ of $M$ have valuation at least one.
+The rising denominator contributes at most $\lceil r/2\rceil$.
+Together with $r-v(r!)>0$ this gives strict positivity below the
+diagonal in each $N$, proving \eqref{eq:bounds} at depth one.
+
+\section{How the lower hull changes with depth}\label{sec:motion}
+
+Throughout this section $p$ is a positive integer,
+$p\le s\le p+1$ and $m=2^{p+1}$. Call $t$ close if
+$t\equiv K\pmod m$. These are exactly the integer offsets for which
+$v_s(K-t)$ varies during the step. Our first task is to isolate
+the indices at which a merger is possible.
+
+\subsection{Intervals of reflection}
+For each close $t\ge3$, take the largest interval $[a,t-a]$ with
+$1\le a<t/2$ for which
+\[
+ Q_a(t)=[3a+e-t,2t-3a+e)\cap\Z
+\]
+contains no multiple of $m$. Call this the interval at $t$, and omit
+it if there is no such $a$. The sets $Q_i(t)$ are nested as $i$
+approaches $t/2$ from the left. The span $r=t-2a$ of the interval
+satisfies $3r<m$ by the length of $Q_a(t)$, and $a>d_t$ since
+$Q_a(t)$ omits zero. The intervals for distinct close integers are
+disjoint, as their midpoints are separated by at least $m/2$.
+
+To compare successive pivots, subtract \eqref{eq:pivots} at $h$
+from the formula at $h+1$. The following display lists the summands
+of $\lambda_{h+1}-\lambda_h$, with repetitions.
+\begin{equation}\label{eq:gaps}
+ \begin{array}{ll}
+ \text{constant}&4-\lfloor(h+e)/2\rfloor+\lfloor(h-1+e)/2\rfloor,\\
+ +v_s(K-u)&3h+e\le u<3h+3+e,\\
+ +v_s(K-u)&\lfloor(3h-e)/2\rfloor<u\le\lfloor(3h+3-e)/2\rfloor,\\
+ -v_s(K-u)&u=2h,\,2h+1,\,2h+1,\,2h+2 .
+ \end{array}
+\end{equation}
+After cancellation these lists also give the zeros and poles of
+$D_{h+1}/D_h$ on the integral disc, by \eqref{eq:diagonal}.
+
+Inside the interval at $t$, substitute $q=u-t$ and $q=2t-2u$
+in the first and second positive lists. We get the ranges
+\[
+ [3h+e-t,3h+3+e-t),\qquad [2t-3h-3+e,2t-3h+e),
+\]
+taking only the even integers in the second. Both ranges lie in
+$Q_a(t)$, so all their integers have valuation at most $p$.
+The second list contributes $v(q)-1$ per even integer.
+The constant is two plus the number of these even integers.
+Thus the constant and positive terms together equal two plus the
+sum of $v(q)$ over \emph{both} three-term ranges. Reflection
+$h\mapsto t-1-h$ interchanges these ranges. It also preserves
+the negative contribution, since all nonzero offsets from $t$
+have absolute value at most $r<m$.
+
+It follows that the pivot valuations at reflected indices have a
+common midpoint $M_t(s)$, the middle valuation if $t$ is even.
+For $a\le i<t/2$, put $j=t-i$ and $R=j-i$. Summing the gaps
+from $i$ to $j-1$ makes each positive range traverse $Q_i(t)$
+once. The negative terms have total magnitude
+$2s+2v(R!)+2v((R-1)!)$, by counting distances from $t$.
+Hence $\lambda_j-\lambda_i=2(E_i(t)-s)$, or
+\begin{equation}\label{eq:reflection}
+ \lambda_i=M_t(s)+s-E_i(t),\qquad
+ \lambda_j=M_t(s)-s+E_i(t).
+\end{equation}
+
+\subsection{Which boundaries can disappear?}
+We retain the following information in the induction. Every
+nonsingleton block $[a_0,b_0]$ formed during a step from $p_0$
+to $p_0+1$ lies in the interval at $t_0=a_0+b_0$ for that step,
+with $t_0\equiv K\bmod 2^{p_0+1}$. Its span is less than
+$2^{p_0+1}/3$, and each positive term of every internal gap in
+\eqref{eq:gaps} has untruncated valuation at most $p_0$.
+There are no such blocks initially.
+
+No block present at depth $p$ can cross a boundary of a current
+interval. Indeed extending the interval by one index on either side
+introduces a multiple of $m$ in one of the two new three-term
+ranges. This gives a positive term of valuation at least $p+1$
+at one boundary and at least $p$ at its reflection, where the
+second list divides the offset by two. Both exceed $p_0$ for an
+old block. If the left endpoint is one, extending to zero introduces
+the multiple zero and only the right boundary is needed.
+Also, if a close $t$ lies in $[2a_0,2b_0]$, then $t=t_0$, since
+their difference is divisible by $2^{p_0+1}$ and bounded by the
+old span. The old block then lies inside the current interval
+at $t$, as avoiding multiples of $2^{p_0+1}$ implies avoiding
+multiples of $m$.
+
+At depth $p$ the partition inside each interval is symmetric.
+Reversing the list and subtracting each term from $2M_t$ preserves
+both hull conditions, since a final part has mean at most the whole
+mean. Now use \eqref{eq:reflection}, uniqueness and the boundary cuts.
+
+Construct a candidate partition for the step as follows.
+Relative to $M_t$, each left block moves up at speed one and its
+reflection moves down at speed one. When the innermost pair reaches
+the midpoint, merge the pair and the central block if present.
+At contact the initial-sum inequalities hold by concatenation.
+They persist because each proper nonempty initial part of a centered
+block contains more left than right indices. Its total relative
+to the midpoint stays zero. All other blocks in the interval
+translate rigidly until absorbed. Blocks outside the intervals
+also translate rigidly. Their positive internal terms are fixed,
+and a varying negative term would put a close integer between twice
+their endpoints. Thus the initial-sum inequalities hold everywhere
+and the means are strictly ordered within each interval.
+It remains to order the means across the exterior cuts.
+
+\subsection{The cost at each end of a block}
+For a proposed block $I=[a,b]$ of span $r=b-a>0$ put $t_0=a+b$.
+Its two endpoint deviations satisfy
+\begin{equation}\label{eq:loss}
+ \eta_I:=\lambda_a-\mu_I=\mu_I-\lambda_b
+           =v_s(K-t_0)-E_a(t_0)\ge0 .
+\end{equation}
+Set $\eta_I=0$ on singletons. Formula \eqref{eq:reflection} proves
+the identities at formation and in any step where $t_0$ remains
+close. In a later step with $t_0$ no longer close, both the deviation
+and the truncated valuation stay fixed until absorption. This proves
+\eqref{eq:loss} inductively before comparing exterior means.
+Nonnegativity follows from the initial-sum condition.
+By \eqref{eq:energy} and divisibility of a consecutive product,
+\begin{equation}\label{eq:lowerE}
+ E_a(t_0)\ge r+v((3r)!)-v(r!)-v((r-1)!)\ge2r+v(r).
+\end{equation}
+For the second inequality use $(2r)!\,r!\mid(3r)!$.
+At a cut after $h$ between proposed blocks $I,J$ in that order,
+the difference that must be positive is
+\begin{equation}\label{eq:cut}
+ \mu_J-\mu_I=\lambda_{h+1}-\lambda_h-\eta_I-\eta_J.
+\end{equation}
+In weight $148$ the block $[2,3]$ has deviation three. Dropping
+even one deviation could give an incorrect comparison.
+
+\emph{A close integer without an interval.}
+Suppose $t\in[2h,2h+2]$ is close but has no interval. No old block
+contains the cut by the span argument above. A new one containing
+it would also have to be centered at $t/2$, by the same argument.
+Neither endpoint can belong to a nonsingleton of span $R$ with
+endpoint sum $t_0$. Otherwise $0<|t-t_0|\le R+2$ and
+\[
+ v_s(K-t_0)\le v(t-t_0)\le (R+2)/2<2R,
+\]
+contradicting \eqref{eq:loss} and \eqref{eq:lowerE}. Here
+$v(K-t)\ge p+1\ge s$ and $v(n)\le |n|/2$ for nonzero integers.
+Thus both deviations vanish.
+
+For odd $t$ the innermost range of three integers contains a multiple
+of $m$. The two positive lists in \eqref{eq:gaps} contribute at
+least $s+p$ against $2s$ from the negative list. For even $t\ge4$
+the innermost six integers include such a multiple, giving at each
+of the two central gaps a positive contribution at least $p$
+against $s+1$. If $t=2$, only $h=1$ occurs and the second positive
+list includes $u=2$. In all cases the constant is at least three,
+so \eqref{eq:cut} is positive.
+
+\emph{An interval that has merged in full.}
+Suppose one side of the cut is the whole interval at $t$, of span
+$r$. Its deviation is at most $p+1-2r$. At either boundary the
+magnitude of the negative contribution in \eqref{eq:gaps} is
+\[
+ v(r)+2v(r+1)+v(r+2)\le r+1 .
+\]
+Indeed $r+2<m$, and we use $v(n)\le n/2$ on the even terms.
+The boundary multiple contributes at least $p$ on the positive
+side. Thus the pivot gap is at least $p+2-r$. A neighboring block
+of positive span $R$ has endpoint sum $t_0$ with
+$|t-t_0|=r+2+R$. Its deviation is at most
+\[
+ v(t-t_0)-2R\le (r+2+R)/2-2R\le r .
+\]
+The bound $r$ holds also for a singleton. The difference of means
+is at least $(p+2-r)-(p+1-2r)-r=1$, including simultaneous mergers.
+
+\emph{All remaining exterior cuts.}
+A decreasing pivot gap would require a close $t$ in $[2h,2h+2]$.
+If there is an interval at $t$, the cut is internal to it.
+Otherwise the first case applies. Thus the remaining exterior gaps
+are nondecreasing. Their endpoint deviations stay constant until an
+adjacent interval merges in full, since its outermost block is the
+last to be absorbed. At that time the second case applies.
+Consequently strict order at depth $p$ persists at every exterior cut.
+
+This proves that the proposed partition is the hull partition. All
+new blocks have the stated span and internal gap properties for the
+next step. The argument includes contacts at $s=p+1$.
+
+\section{Residues of the triangular factors}\label{sec:residues}
+
+We prove the induction step for \eqref{eq:bounds}. Keep the notation
+$p,m,s$ of Section~\ref{sec:motion}. For a block already present
+at depth $p$, first propagate the estimates until it meets another
+block. At contact we need integrality between the participating
+blocks and \emph{strict} positivity in all rows past their union.
+
+\subsection{The diagonal blocks}
+Let $I=[a,b]$ be an old block with no close $t$ in $[2a,2b]$.
+Then $B_I/D_a$ is regular on the open disc $v(Z-K)>p$.
+Indeed $L_{II},R_{II}$ have no poles there by \eqref{eq:triangular},
+and by \eqref{eq:gaps} the ratios $D_i/D_a$ for $i\in I$ have
+no zeros or poles there. The latter fact uses the bound on positive
+terms of old internal gaps. In particular the determinant of $B_I/D_a$
+has constant valuation. Since $\mu_I-\lambda_a$ is constant, the
+Gauss bound at $p$ propagates as long as $I$ stays separate.
+On any singleton $B_I/D_a=1$.
+
+For a centered nonsingleton $I=[a,t-a]$ in the interval at $t$,
+use instead
+\begin{equation}\label{eq:centered}
+ (Z-t)B_I/D_a .
+\end{equation}
+By \eqref{eq:triangular} and \eqref{eq:gaps} the only possible pole
+in the disc is $t$. At $t$, Lemma~\ref{lem:schur} and the simple
+zero of $D_a$ prove regularity. Since
+$\mu_I-\lambda_a+s=E_a(t)$ by \eqref{eq:reflection}, the required
+lower bound on \eqref{eq:centered} is constant. Thus a bound at any
+depth of the step persists at all larger depths while this block
+remains. This also applies at the formation of a new block.
+
+\subsection{Which poles remain?}
+Fix $N=L$ or $R^{\mathsf T}$ and a row $h>b$. The only possible
+poles of $P^N_{h,I}$ in the open disc are close integers $t>2a$.
+For $2a<t\le2b$ we necessarily have $t=a+b$ by the span argument.
+For every $i<t/2$ in $I$, subtract $\rho_i/(Z-t)$ times column
+$t-i$ of $N$ from column $i$, on all rows. The reflected columns
+are regular at $t$. By \eqref{eq:residue} these operations remove
+the poles, leaving a regular unit lower triangular square on $I$.
+The same column operations on the numerator row and the square
+leave $P^N_{h,I}$ unchanged. This cancellation also works immediately
+after a merger.
+
+For $t>2b$ the inverse $N_{II}^{-1}$ is regular at $t$, so the
+remaining poles are at most simple. We distinguish two cases according
+as $I$ is outside or inside the interval at $t$, counting the absence
+of such an interval as the first case.
+
+\subsection{Poles outside the interval of reflection}
+Consider a nonzero contribution from index $i\in I$ to the residue
+of $P^N_{h,I}$. Put $j=t-i\le h$ and $r=j-i$.
+Here $Q_i(t)$ contains a multiple of $m$, so
+\begin{equation}\label{eq:far}
+ E_i(t)\ge2r+v(r)+p+1-\lfloor\log_2(3r)\rfloor .
+\end{equation}
+Indeed, counting multiples in $3r$ consecutive integers gives at least
+$v((3r)!)$. If $p+1>\lfloor\log_2(3r)\rfloor$, the indicated
+multiple contributes at every extra level up to $p+1$.
+Now apply the calculation of \eqref{eq:lowerE}.
+
+By \eqref{eq:residue} the contribution is the product of $\rho_i$,
+$N_{h,j}(t)$ and row $i$ of $N_{II}^{-1}(t)$. Each of the last two
+factors has valuation at least $1-\sigma(r)$. To see this for the
+inverse, expand an entry as a sum over strictly increasing chains
+from $\ell\le i$ to $i$, of total length $u=i-\ell$. A jump
+$x\to y$ uses offsets $t-z$ with $2x<z\le x+y$ in the rising
+denominator of \eqref{eq:triangular}. These sets are disjoint along
+the chain and contained in $[r+1,r+2u]$. Their valuation sum is at most
+\[
+ v((r+2u)!/r!)=2u+\sigma(r)-\sigma(r+2u).
+\]
+The numerators contribute at least $2u$ by \eqref{eq:numerator}.
+A single jump from $j$ to $h$ has the same bound, using absolute
+offsets on the other side of $t$. This includes the empty jump.
+
+It follows that the residue has valuation strictly greater than
+$p+1$, since
+\[
+ 2r+v(r)+2-2\sigma(r)>\lfloor\log_2(3r)\rfloor .
+\]
+For $r=1,2,3$ the left sides are $2,5,4$. For $r\ge4$ use
+$2\sigma(r)\le r+1$, since the least number with $l$ ones is
+$2^l-1$, and $3r<2^{r+1}$.
+
+\subsection{The residue on a reflected block}
+Suppose now that $I$ is a left block inside the interval at $t$.
+Its reflection $I'=[t-b,t-a]$ is a block at depth $p$. Define
+\[
+ \overline E=\frac1{|I|}\sum_{i\in I} E_i(t).
+\]
+We claim that
+\begin{equation}\label{eq:average}
+ v(\res_t P^N_{h,I})\ge\overline E,
+ \qquad\text{strictly if }h>\max I'.
+\end{equation}
+This is the step where it matters that the trace controls an entire
+Schur complement.
+
+As $t>2b$ and $I$ is inside the interval at $t$, no other close
+integer lies in $[2a,2b]$. Thus $B_I/D_a$ is regular on the open
+disc with determinant of constant valuation, by the diagonal argument.
+All $D_i$ on $I$ have simple zeros at $t$. Set
+\[
+ V=\left.\frac{B_I}{Z-t}\right|_{Z=t}.
+\]
+Since $\det B_I=\prod_{i\in I}D_i$, we have
+$\det V=\prod_{i\in I}D_i'(t)\ne0$.
+Evaluate $B_I/D_a$ using its bound at $p$ and multiply by $D_a'(t)$.
+Equations \eqref{eq:derivative} and \eqref{eq:reflection} give
+\[
+ \begin{aligned}
+ v(V)&\ge\mu_I(p)-\lambda_a(p)+c_t-E_a(t)=c_t-\overline E,\\
+ v(\det V)&=|I|(c_t-\overline E),\qquad
+ v(V^{-1})\ge\overline E-c_t ,
+ \end{aligned}
+\]
+the last inequality by cofactors.
+
+In $B_{[a,t-a]}$ the submatrix with rows $I'$ and columns $I$
+equals $P^L_{I',I} B_I$, where a row set denotes stacked rows.
+At $t$ the submatrix is a scalar times the reversal by
+\eqref{eq:schur}. Taking the constant term of the product and then
+doing the same in the transpose gives
+\begin{equation}\label{eq:inverse}
+ \res_t P^L_{I',I}=(-1)^{e+1}2^{c_t}J V^{-1},\qquad
+ \res_t P^{R^{\mathsf T}}_{I',I}=(-1)^{e+1}2^{c_t}J V^{-\mathsf T}.
+\end{equation}
+This proves \eqref{eq:average} on $I'$.
+
+\subsection{Rows beyond the reflection}
+Rows before $I'$ have zero residue. Put
+$T_{ji}=\rho_i\mathbf1_{j=t-i}$ for $j\in I'$, $i\in I$.
+By \eqref{eq:residue} the residue on $I'$ is
+$N_{I'I'}(t)T N_{II}^{-1}(t)$, and beyond it the corresponding
+row is $N_{h,I'}(t)T N_{II}^{-1}(t)$. Hence the latter is obtained
+by multiplying the former on the left by $P^N_{h,I'}(t)$.
+We need this multiplier to have strictly positive valuation.
+
+Write $b'=t-a$ and $r_*=2b'-t<m/3$. If $h+b'<t+m$, the possible
+poles for this right block lie strictly between $t$ and $t+m$,
+so there is no pole in the open disc. We may therefore evaluate
+using \eqref{eq:bounds} for $I'$ at the \emph{start} of the step.
+For $h+b'\ge t+m$, fix $j\in I'$ and put $r=2j-t$, $u=h-j$.
+Then $u\ge m-r_*>2r_*$. The absolute denominator offsets for
+$N_{h,j}(t)$ are $r+1,\ldots,r+u$. Their valuation sum is at most
+\[
+ v((u-1)!)+\lfloor\log_2(r+u)\rfloor ,
+\]
+since at each level there are at most $\lfloor(u-1)/2^\ell\rfloor+1$
+multiples of $2^\ell$. By \eqref{eq:numerator} the entry has valuation
+at least $2u-\lfloor\log_2(r+u)\rfloor\ge u$.
+In row $j$ of $N_{I'I'}^{-1}(t)$, a chain of length $w'$ ending
+at $j$ uses disjoint offsets in $[r-2w'+1,r]$, all positive.
+Their valuation sum is at most $v(r!)<r$. Each product contributing
+to the multiplier thus has valuation greater than $u-r>0$.
+This proves the strict part of \eqref{eq:average} for all later rows.
+
+
+\subsection{At the moment of contact}
+As long as the left block is separate its mean is
+$M_t(s)+s-\overline E$. Consequently $\overline E>p$, and if
+contact occurs in this step it is exactly at $s=\overline E$.
+By \eqref{eq:average} the principal part has positive valuation
+before contact, nonnegative valuation at contact and strictly
+positive valuation past $I'$ even then. Every other possible
+principal part has strictly positive valuation throughout the step
+by \eqref{eq:far} and the chain estimate. For a fixed entry subtract
+all these finitely many principal parts. The regular remainder
+has positive valuation at $p$ by the induction hypothesis and
+retains it throughout the step.
+
+Let $H$ be the union of the blocks meeting at the common mean $M_t$.
+For each $N$ write
+\[
+ N_{HH}=U_N\diag_{I\subset H}(N_{II}),
+\]
+where the diagonal runs over the participating blocks just before
+contact. The block lower triangular matrix $U_N$ has identity
+diagonal and entries $P^N$ below it. At contact it and its inverse
+are integral for $w_s$. Hence
+\[
+ B_H=U_L\diag_{I\subset H}(B_I) U_{R^{\mathsf T}}^{\mathsf T}
+\]
+has valuation at least $M_t$, with the required determinant valuation.
+For $h>\max H$ the new $P^N_{h,H}$ is the concatenation of the old
+rows multiplied by $U_N^{-1}$. These old rows all have strictly
+positive valuation, by the strict part of \eqref{eq:average} for
+the left block and the exterior estimates for the others.
+
+The new diagonal block continues by \eqref{eq:centered}.
+Its central pole cancels in $P^N$ by the column operations above.
+It is outside every other close interval, so \eqref{eq:far} and
+the chain bound apply to all remaining poles. Subtract their
+principal parts starting at the contact depth, where strictness
+has just been proved. This proves \eqref{eq:bounds} until the next
+contact. Each interval has only finitely many mergers during a step,
+and the argument for any given row uses only finitely many poles.
+This completes the proof of Proposition~\ref{prop:blocks}.
+
+\subsection{Why the average is needed}
+Take $e=0$, $K=2^{19}+29$ and $t=29$. At depths $18$ to $19$
+the interval at $t$ is $[10,19]$, with midpoint valuation $57$.
+Here are the left half of the interval and the offsets given by
+\eqref{eq:energy} and \eqref{eq:reflection}.
+\[
+ \begin{array}{crrrrr}
+ i&10&11&12&13&14\\ \midrule
+ E_i(29)&18&20&13&10&2\\
+ \lambda_i(18)-57&0&-2&5&8&16\\
+ \lambda_i(19)-57&1&-1&6&9&17
+ \end{array}
+\]
+The right half has the opposite offsets in reverse order.
+At depth $18$ the blocks are $[10,11]$, $[12,17]$ and $[18,19]$.
+Their means are $56,57,58$. At depth $19$ all ten indices form
+one block. The residue at $(19,10)$ in the original triangular
+factor has valuation $18$, one short of what is needed at contact.
+For $I=[10,11]$ formula \eqref{eq:inverse} gives the required
+bound $(18+20)/2=19$.
+
+\section{Specialization to the classical Hecke matrix}\label{sec:classical}
+
+\begin{proof}[Proof of Theorem~\ref{thm:polygon}]
+We first show that the cut after $d=d_K>0$ is never lost.
+A merger with endpoints $a\le d<b$ would have $t=a+b\equiv K\bmod m$
+and would require
+\[
+ Q_a(t)=[3a+e-t,3b+e-t)\cap\Z
+\]
+to contain no multiple of $m$. But $3a+e\le K<3b+e$, so this set
+contains $K-t$.
+
+The grouping on the first $d$ indices stabilizes since all offsets
+in \eqref{eq:pivots} there are strictly below $K$. The leading
+triangular squares are regular at $K$ because $2d<K$. Even in the
+upper rectangle through column $2d$ a possible pole at $K$ is
+removable by Lemma~\ref{lem:column-residue}, since $i\le d_K$.
+For a rational function regular at $K$ the Gauss valuation eventually
+equals the valuation at $K$ if the value is nonzero and tends to
+infinity otherwise. Thus \eqref{eq:bounds} holds on this rectangle
+at $K$, with strict positivity on the exterior factors.
+
+\emph{Identification of the pivots.}
+Write $Y=2K+e$. Extracting the even factors of the factorials
+in the $i$th factor of \eqref{eq:factorial} gives its valuation as
+\[
+ 3i+v\left(
+ \frac{(Y-4i)!\,(Y-4i-2)!\,(Y-6i-1)}
+ {(Y-6i)!\,(Y-3i-1)!}\right).
+\]
+Cancel $Y-4i$ and $Y-4i-1$ in the two products. In the remaining
+factors $Y-u$ the numerator offsets are $4i+2,\ldots,6i-1$
+and $6i+1$, and the denominator offsets are $3i+1,\ldots,4i-1$.
+Extracting the factors with $u\equiv e\bmod2$ yields precisely
+\eqref{eq:pivots} at $s=\infty$. Empty products are one.
+
+\emph{The rectangle and the correction.}
+Scale column $j$ of the classical basis \eqref{eq:basis} at $t=K$
+by $64^j$. After division by $B^K A^e$ the resulting forms are
+\[
+ G^j(1+4G)^{K-3j-e}(1-8G)^e.
+\]
+Let $V$ be their coefficient matrix in powers $G^1,\ldots,G^{2d}$
+and $V_0$ its top square. Modulo two, $V$ is the identity padded
+by zeros. Since $G$ has order one and $C_{ij}=0$ for $j>2i$,
+the coordinates recovered from the first $d$ output coefficients
+of $U$ are the columns of
+\[
+ V_0^{-1}C_{[1,d],[1,2d]}(K)V .
+\]
+This accounts for the even Fourier coefficients only. For $T_2$
+we must add the contribution of $2^{k-1}f(q^2)$.
+The first $d$ Fourier rows of the unscaled basis are integral unit
+triangular. Therefore the added matrix after scaling has valuation
+at least $k-1+6-6d\ge6d+5$.
+
+Every pivot valuation is smaller. The positive sum of \eqref{eq:pivots}
+counts at most $i$ consecutive positive integers below $K$.
+Counting multiples as in Section~\ref{sec:residues} bounds it by
+$v((i-1)!)+\lfloor\log_2 K\rfloor$. Use $K\le3d+3$ and
+$\lfloor\log_2 K\rfloor\le d+2$ to obtain $\lambda_i\le6d+1$.
+
+\emph{The vertices.}
+Factor the diagonal blocks out of $L,R^{\mathsf T}$ as at contact,
+retaining the $2d$ rows of $R^{\mathsf T}$. After the two changes
+of coordinates the matrix for the even coefficients has the form
+\[
+ \mathcal L\,\mathcal B\,\mathcal R,\qquad
+ \mathcal B=\diag_I(B_I(K)),\qquad
+ \mathcal L,\mathcal R\equiv 1\pmod2 .
+\]
+Indeed the exterior matrices are integral and reduce to the identity
+or its zero-padded version by \eqref{eq:bounds}. Each $\mu_I$ is an
+integer. Otherwise the integral valuations of the entries would
+all be strictly greater than $\mu_I$, contrary to
+$v(\det B_I(K))=|I|\mu_I$. Thus $2^{-\mu_I}B_I(K)$ is invertible
+over $\Z_2$. For the correction matrix $E$, the product
+$\mathcal B^{-1}\mathcal L^{-1} E$ has positive valuation. Adding
+it to $\mathcal R$ gives the same factorization for $T_2$ with
+the same reductions.
+
+With $\mathcal R$ now including the correction, put
+$\mathcal S=\diag_I(2^{\mu_I}\mathrm{Id}_{|I|})$. Conjugating and dividing
+each column by its block power gives
+\[
+ (\mathcal R T_2\mathcal R^{-1})\mathcal S^{-1}
+ =\mathcal R\mathcal L\mathcal B \mathcal S^{-1}
+ \equiv \diag_I\big(2^{-\mu_I}B_I(K)\big)\pmod2 .
+\]
+This is block diagonal modulo two with invertible blocks.
+Consequently every principal minor of size $n$ has valuation at
+least the sum of the first $n$ grouped slopes. At a block end the
+leading minor attains this value. Every other principal minor of
+that size uses a column of strictly higher slope in place of a
+lower one. The coefficient of $X^n$ is the signed sum of these
+minors, so equality holds at every block end. These lower bounds
+and vertex equalities prove the polygon identity, regardless of
+the heights of intermediate coefficients.
+\end{proof}
+
+\input{slopes}
+
+\paragraph{AI assistance and review.}
+ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
+exposition, proof review and verification code.
+
+\begin{thebibliography}{LTXZ}
+\bibitem[BP]{BP} J.~Bergdall and R.~Pollack,
+\emph{Slopes of modular forms and the ghost conjecture, II},
+Trans. Amer. Math. Soc. \textbf{372} (2019), 357--388.
+\href{https://arxiv.org/abs/1710.01572v2}{arXiv:1710.01572v2}.
+
+\bibitem[Buz]{Buz} K.~Buzzard,
+\emph{Questions about slopes of modular forms},
+\href{https://www.numdam.org/item/AST_2005__298__1_0/}{Ast\'erisque
+\textbf{298} (2005), 1--15}.
+
+\bibitem[BC]{BC} K.~Buzzard and F.~Calegari,
+\emph{Slopes of overconvergent $2$-adic modular forms},
+Compos. Math. \textbf{141} (2005), 591--604.
+\href{https://arxiv.org/abs/math/0311364v1}{arXiv:math/0311364v1}.
+
+\bibitem[CJ]{CJ} L.~Chiriac and A.~Jorza,
+\emph{Newton polygons of Hecke operators},
+\href{https://doi.org/10.1007/s40316-020-00149-z}{Ann. Math. Qu\'e.
+\textbf{45} (2021), 271--290}.
+\href{https://arxiv.org/abs/1912.02909v2}{arXiv:1912.02909v2}.
+
+\bibitem[Gou]{Gou} F.~Q.~Gouv\^ea, \emph{Where the slopes are},
+J. Ramanujan Math. Soc. \textbf{16} (2001), 75--99.
+\href{https://arxiv.org/abs/math/0009046v1}{arXiv:math/0009046v1}.
+
+\bibitem[LTXZ]{LTXZ} R.~Liu, N.~X.~Truong, L.~Xiao and B.~Zhao,
+\emph{Slopes of modular forms and geometry of eigencurves},
+\href{https://arxiv.org/abs/2302.07697v4}{arXiv:2302.07697v4} (2026).
+\end{thebibliography}
+\end{document}

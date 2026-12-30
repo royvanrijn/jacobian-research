@@ -1,0 +1,387 @@
+\section{The largest slope in each weight class}\label{sec:maximum}
+
+In this section and the next assume $d>0$, so that among the even
+weights $k\ge12$ only $14$ is excluded. Recall that
+\[
+ K=3d+e+z,\qquad k=12d+6e+4z,\qquad
+ e\in\{0,1\},\quad z\in\{0,1,2\}.
+\]
+The six pairs $(e,z)$ distinguish the six even classes modulo $12$.
+Write $\sigma$ for binary digit sum, with $\sigma(0)=0$.
+
+\begin{theorem}\label{thm:maximum}
+Put $B_*=d+e+z$. The largest slope satisfies
+\begin{equation}\label{eq:maximum}
+ s_d\le H:=4d-1+e+\sigma(z)
+          =\left\lfloor\frac{k-1}{3}\right\rfloor-e-z.
+\end{equation}
+Equality $s_d=H$ holds if and only if
+\begin{equation}\label{eq:top-equality}
+ \sigma(3B_*-1-z)=\sigma(B_*-1)+\sigma(B_*).
+\end{equation}
+In this case the largest slope is simple. In each class equality holds
+whenever $d+e=2^a$ with $a\ge2$.
+In particular, $s_d=\lfloor(k-1)/3\rfloor$ exactly when $e=z=0$
+and adding $d-1$ to $2d$ produces no binary carries.
+\end{theorem}
+
+\subsection{Which increments determine the last slope?}
+Let $\lambda_i$ denote the valuation of the $i$th factor in
+\eqref{eq:factorial}. By Theorem~\ref{thm:polygon},
+\begin{equation}\label{eq:suffix}
+ s_d=\max_{1\le m\le d}\frac1m\sum_{j=0}^{m-1}\lambda_{d-j}.
+\end{equation}
+Indeed, the line through the last segment of the polygon lies below
+all the partial sums. The chord from each earlier partial sum to the final
+point therefore has slope at most $s_d$, with equality at the start
+of the last segment.
+
+An individual increment can exceed even the coarser bound
+$\lfloor(k-1)/3\rfloor$. At $k=372$ the last three increments are
+$115,124,118$. The preceding ones are at most $119$ by the carry
+estimate in Section~\ref{sec:distribution}. Thus $s_d=121$, although
+one increment exceeds $\lfloor371/3\rfloor=123$.
+
+To estimate a whole suffix, write
+\[
+ x=K-3i-e,\qquad n=i+e,\qquad b=x+n,\qquad
+ q=\lfloor(n-1)/2\rfloor.
+\]
+At the classical parameter in \eqref{eq:pivots} the positive sum
+runs over $x+1,\ldots,b-1$ and the negative sum over $b+1,\ldots,b+q$.
+It follows that
+\begin{align}
+ \lambda_i
+ &=4i-1+e-q+v\left(\frac{(b-1)!\,b!}{x!\,(b+q)!}\right)\notag\\
+ &=4i-1+e+\sigma(x)+\sigma(2x+3n-1)
+                     -\sigma(b)-\sigma(b-1).\label{eq:digits}
+\end{align}
+Here $v(u!)=u-\sigma(u)$, by summing $\lfloor u/2^j\rfloor$ over
+$j\ge1$, and $2x+3n-1=2(b+q)+(n-1-2q)$ incorporates the remaining
+parity bit. Substituting $i=d-j$ gives
+\begin{equation}\label{eq:suffix-digits}
+ \begin{split}
+ \lambda_{d-j}={}&4(d-j)-1+e+\sigma(3j+z)+\sigma(3(B_*+j)-1-z)\\
+                 &\hspace{18mm}-\sigma(B_*+2j)-\sigma(B_*+2j-1).
+ \end{split}
+\end{equation}
+Over a suffix of length $m$ the two negative digit sums together
+use every integer in $[B_*-1,B_*+2m-2]$ once. We pair each integer
+in the first half of this interval with the one $m$ places ahead.
+
+\begin{lemma}\label{lem:digit-pair}
+Let $N\ge0$, $m\ge1$ be integers and $c\in\{0,1,2\}$. Put
+$h=\lceil\log_2 m\rceil$ and let $r$ be the least nonnegative
+residue of $N$ modulo $2^h$. Then
+\[
+ \sigma(3N+c)\le \sigma(N)+\sigma(N+m)+h-\sigma(r).
+\]
+\end{lemma}
+
+\begin{proof}
+For $m=1$ the cases $c=1,2$ follow by subadditivity from
+$2N+(N+1)$ and $N+2(N+1)$, respectively. If the binary expansion
+of $N$ has at most one trailing one, then $\sigma(N)\le\sigma(N+1)$,
+so $3N=2N+N$ gives the case $c=0$. Otherwise $3N\equiv1\bmod4$,
+whence $\sigma(3N+2)=\sigma(3N)+1$, and the case $c=2$ suffices.
+
+In general write $N=2^h q+r$. Above the lowest $h$ bits, $3N+c$
+has the digits of $3q+c'$ with $0\le c'\le2$. The low bits contribute
+at most $h$. If $r+m\ge2^h$, the high parts of $N$ and $N+m$ are
+$q$ and $q+1$, so the case $m=1$ bounds $\sigma(3q+c')$ by their
+combined digit sum. If $r+m<2^h$, the high parts are both $q$.
+Now $\sigma(3q+c')\le2\sigma(q)+1$, and $\sigma(r+m)\ge1$.
+In both cases we have left the $\sigma(r)$ low ones of $N$ unused.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:maximum}]
+Use Lemma~\ref{lem:digit-pair} with $N=B_*+j-1$ and $c=2-z$.
+Summing for $0\le j<m$ pairs the two halves as above.
+Since $\sigma(3j+z)\le2\sigma(j)+\sigma(z)\le2j+\sigma(z)$,
+equation~\eqref{eq:suffix-digits} yields
+\[
+ \sum_{j=0}^{m-1}(\lambda_{d-j}-H)
+   \le mh-2\sum_{j=0}^{m-1}j=m(h-m+1)\le0.
+\]
+For $m>1$ the first inequality is strict. Indeed $h\ge1$, and one of
+the consecutive values of $N$ is odd, so its discarded term
+$\sigma(r)$ is positive. Thus only a suffix of length one can
+attain $H$. This proves the bound by \eqref{eq:suffix}, the criterion
+\eqref{eq:top-equality} by setting $j=0$, and simplicity at equality
+because the entire last segment gives an attaining suffix.
+
+If $d+e=2^a$ with $a\ge2$, then $B_*=2^a+z$. Expanding in binary
+gives both sides of \eqref{eq:top-equality} equal to $a+1,3,4$
+for $z=0,1,2$, respectively. Finally, substituting the three values
+of $z$ gives the identity in \eqref{eq:maximum}. When $e=z=0$,
+\eqref{eq:top-equality} says that digit sum is additive on
+$(d-1)+2d$. This is precisely the no-carry condition and holds,
+in particular, at every weight $12\cdot2^a$ with $a\ge0$.
+\end{proof}
+
+\section{Individual slopes and their distribution}\label{sec:distribution}
+
+Write $M(k)$ for the largest multiplicity of a slope and
+$\nu_k=d^{-1}\sum_{i=1}^d\delta_{s_i/w}$ for the empirical measure,
+where $w=k-1$. Denote by $U_-$ and $U_+$ the uniform probability
+measures on $[0,1/3]$ and $[2/3,1]$. For probability measures
+$\mu,\nu$ on the line put
+\[
+ D(\mu,\nu)=\sup_x\big|\mu((-\infty,x])-\nu((-\infty,x])\big|.
+\]
+A long segment of the polygon forces many consecutive slopes to be
+equal. We will use the same segments to show sharpness of three
+bounds, including the rate at which $\nu_k$ tends to $U_-$.
+
+\begin{theorem}\label{thm:distribution}
+Let $L=\lceil\log_2(k/2)\rceil$ and $A_k=L+13/3$. For $d>0$ we have
+\begin{align}
+ |s_i-(4i-1+e)|&\le L \qquad(1\le i\le d),\label{eq:individual}\\
+ M(k)&\le1+\left\lfloor\tfrac12\log_2(K-2)\right\rfloor,
+       \label{eq:multiplicity}\\
+ D(\nu_k,U_-)&\le\frac{3A_k}{w}=\frac{3L+13}{k-1}.\label{eq:discrepancy}
+\end{align}
+For arbitrary intervals the discrepancy bound doubles.
+As $k$ runs through even weights,
+\begin{equation}\label{eq:optimal}
+ \limsup_{k\to\infty}\frac{\max_i|s_i-4i|}{\log_2 k}=1,\qquad
+ \limsup_{k\to\infty}\frac{M(k)}{\log_2 k}=\frac12,\qquad
+ \limsup_{k\to\infty}\frac{kD(\nu_k,U_-)}{\log_2 k}=3.
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+\emph{Two additions with the same total.}
+Let $C(u,y)$ count the carries in adding $u$ and $y$ in binary,
+one for each column with an outgoing carry. Summing the column
+equations gives $C(u,y)=\sigma(u)+\sigma(y)-\sigma(u+y)$.
+In the notation of \eqref{eq:digits} we have
+\[
+ x+(2x+3n-1)=(b-1)+2b=3b-1.
+\]
+Hence
+\[
+ \lambda_i-(4i-1+e)=C(x,2x+3n-1)-C(b-1,2b).
+\]
+Since $b=K-2i$, the common total is at most $3K-7<2^{L+1}$.
+With the units bit numbered zero there can be no carry into bit $L+1$
+or higher. Both counts therefore lie in $[0,L]$, so the absolute
+error is at most $L$.
+
+Now take a segment with indices $a,\ldots,b$ and mean $\mu$.
+The partial sums lie above its chord, giving
+$\lambda_b\le\mu\le\lambda_a$. Thus
+\[
+ 4b-1+e-L\le\mu\le4a-1+e+L.
+\]
+This proves \eqref{eq:individual} at every index of the segment.
+For $a<b$, equations \eqref{eq:loss} and \eqref{eq:lowerE} at
+the classical parameter also give
+\[
+ 2(b-a)\le E_a(a+b)\le v(K-a-b)\le\log_2(K-2),
+\]
+since $2\le a+b\le2d<K$. Collinear pieces have been joined and
+the cut after $d$ persists by Section~\ref{sec:classical}.
+The segment lengths therefore give \eqref{eq:multiplicity}.
+
+\emph{Coupling with uniform measure.}
+For $u$ uniform on $(0,1]$, take $i=\lceil du\rceil$.
+The variables $s_i/w$ and $u/3$ have laws $\nu_k$ and $U_-$.
+By the weight formula,
+\[
+ 4i-1+e-wu/3=4(i-du)-1+e-(6e+4z-1)u/3.
+\]
+Here $0\le4(i-du)<4$, and the remaining affine expression has
+endpoint values $-1+e$ and $-(2+3e+4z)/3$, both in $[-13/3,0]$.
+By \eqref{eq:individual} the two variables differ by at most $A_k/w$.
+Translating the endpoint of a half-line by this amount changes its
+$U_-$ probability by at most $3A_k/w$, proving \eqref{eq:discrepancy}.
+Taking differences of distribution functions or their left limits
+gives the assertion for intervals.
+
+\emph{Long segments.}
+Given an integer $r\ge1$, choose
+\[
+ \begin{gathered}
+ t=3r+2,\qquad a=r+1,\qquad b=2r+1,\\
+ \ell=1+\lfloor\log_2(3r)\rfloor,\qquad p=2r+1+3\ell,\qquad
+ K=t+2^p,\qquad k=4K.
+ \end{gathered}
+\]
+In the step from depth $p-1$ to $p$ of Section~\ref{sec:motion},
+the interval at $t$ is exactly $[a,b]$. Indeed,
+$Q_a(t)=[1,3r+1)\cap\Z$ contains no multiple of $2^p$, and
+$Q_{a-1}(t)$ contains zero. Also $3b\le K$, so $b\le d$.
+
+For $a\le i<t/2$, put $R=t-2i$. The $3R$ consecutive integers
+in $Q_i(t)$ lie between $1$ and $3r$. At most $3R/2^j+1$ of
+them are divisible by $2^j$, and none for $j>\ell$. Hence their
+valuations sum to at most $3R+\ell$. By \eqref{eq:energy},
+\[
+ E_i(t)\le 2R+1+\ell+\sigma(R)+\sigma(R-1)\le p.
+\]
+At depth $p$, equation~\eqref{eq:reflection} puts every left
+pivot valuation at or above the common midpoint and every right
+one at its reflection. Subtracting the midpoint leaves all initial
+sums nonnegative and total sum zero. Since both boundary cuts are
+present, the interval forms one segment. Subsequent steps can only
+merge blocks, so $s_a=s_b$ in the classical polygon.
+
+We have obtained $M(k)\ge r+1$ with
+$\log_2 k=2r+O(\log(r+1))$. Also $\max_i|s_i-4i|\ge2r$,
+since the two comparison values $4a$ and $4b$ differ by $4r$.
+Finally a jump of size $M(k)/d$ puts the empirical distribution
+function at distance at least $M(k)/(2d)$ from every continuous
+distribution function. As $k/d\to12$, these lower bounds attain
+the three upper limits from
+\eqref{eq:individual}--\eqref{eq:discrepancy}.
+\end{proof}
+
+\section{The spectrum at level two}\label{sec:leveltwo}
+
+At level two each level-one slope has a reflected partner, while
+all slopes on the quotient by the old space coincide.
+After normalization this central slope approaches $1/2$ from the
+left. Its multiplicity makes the choice of distance between measures
+important.
+
+\begin{theorem}\label{thm:leveltwo}
+Put $D_2=K-1$, $n=D_2-2d$ and $c_K=(k-2)/2$. The full list
+of $U_2$-slopes on $S_k(\Gamma_0(2))$ with trivial character is
+\begin{equation}\label{eq:spectrum}
+ s_1,\ldots,s_d,\qquad
+ \underbrace{c_K,\ldots,c_K}_{n},\qquad
+ w-s_d,\ldots,w-s_1 .
+\end{equation}
+For $\epsilon=(-1)^{e+1}\mathbf{1}_{2\mid K}$, the multiplicities
+of $+2^{c_K}$ and $-2^{c_K}$ are $(n+\epsilon)/2$ and
+$(n-\epsilon)/2$, respectively. When $d=0$ only the middle group
+occurs. On $M_k(\Gamma_0(2))$ one adjoins the eigenvalues $1,2^w$.
+
+Give each slope equal mass after division by $w$, and write
+$\xi_k^{\mathrm{old}}$ and $\xi_k$ for the resulting probability
+measures on the old space (when $d>0$) and the full cusp space.
+For $d>0$,
+\[
+ D\left(\xi_k^{\mathrm{old}},\tfrac12(U_-+U_+)\right)
+     =\tfrac12 D(\nu_k,U_-)\le\frac{3A_k}{2w}.
+\]
+On the full cusp space,
+\begin{equation}\label{eq:full-limit}
+ \xi_k\ \Longrightarrow\ \xi=\tfrac13(U_-+\delta_{1/2}+U_+),
+ \qquad D(\xi_k,\xi)\longrightarrow\tfrac13.
+\end{equation}
+More precisely, for $d>0$ the Wasserstein distance of order one
+satisfies
+\begin{equation}\label{eq:transport}
+ W_1(\xi_k,\xi)\le
+ \frac{2d}{D_2}\frac{A_k}{w}+\frac{n}{2wD_2}
+    +2\left|\frac{d}{D_2}-\frac13\right|
+ =O\left(\frac{\log k}{k}\right).
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+\emph{Dimension and trace.}
+The $K-1$ cusp forms $B^K A^e G^j$, $1\le j<K$, have distinct
+orders at infinity. If a nonzero cusp form $f$ of this weight
+and level had order at least $K$ there, the product
+$f(f|S)(f|ST)$ over the three cosets would be a nonzero
+level-one form of weight $3k$ and order at least $K+1$. The last
+two factors each contribute at least $1/2$ because the cusp zero
+has width two. But a level-one form of weight $3k$ has order
+at most $\lfloor3k/12\rfloor=K$, by division by powers of $\Delta$
+and the absence of holomorphic forms of negative weight.
+Consequently the first $K-1$ Fourier coefficients determine $f$,
+and the displayed forms are a basis. In that basis $W$ acts by
+reversal times $(-1)^e$, so its trace is
+$(-1)^e\mathbf{1}_{2\mid K}$.
+
+\emph{The two old copies.}
+Write $Vf(\tau)=f(2\tau)$. The images of level-one cusp forms under
+$1,V$ intersect trivially. Indeed, a level-one form in the intersection
+has period $1/2$. Its stabilizer for the weight-$k$ slash action
+therefore contains all factors of the product
+\[
+ \begin{pmatrix}1&1/2\\0&1\end{pmatrix}
+ \begin{pmatrix}1&0\\-2&1\end{pmatrix}
+ \begin{pmatrix}1&1/2\\0&1\end{pmatrix} S
+    =\begin{pmatrix}1/2&0\\0&2\end{pmatrix}.
+\]
+The right side divides the first positive Fourier order by four,
+impossible for a nonzero cusp form fixed by this action. Thus the
+old space has dimension $2d$. Its $W$-trace vanishes because
+$f|W=2^{k/2}Vf$ for level-one forms and $W^2$ acts as the identity,
+so the two copies are exchanged.
+
+Write $U=U_2$. On the old space the identities
+$Uf=T_2 f-2^w Vf$ and $U(Vf)=f$ give
+\[
+ \det(X-U|_{\mathrm{old}})
+  =\det\begin{pmatrix}XI-T_2&-I\\2^w I&XI\end{pmatrix}
+  =X^d P(X+2^w/X),\qquad P(X)=\det(XI-T_2).
+\]
+Thus every eigenvalue $\alpha$ of $T_2$ contributes the two roots
+of $X^2-\alpha X+2^w$, with multiplicity. The unscaled triangular
+Fourier basis makes $T_2$ integral. By Theorem~\ref{thm:maximum},
+$0\le v(\alpha)\le w/3<c_K<w/2$. The middle point in the quadratic
+Newton polygon lies strictly below the endpoint chord, giving the
+two valuations $v(\alpha)$ and $w-v(\alpha)$ on opposite sides of $c_K$.
+
+\emph{The two quotients.}
+For a cusp form $f$ at level two the trace formula giving
+\eqref{eq:trace} reads
+\[
+ \operatorname{Tr}(f|W)=f|W+2^{-c_K}Uf .
+\]
+The trace has level one. Consequently on the quotient by the old
+space $U=-2^{c_K}W$. The involution on this quotient has the trace
+computed on the full cusp space, since its old trace is zero. Its
+two eigenspace dimensions give the asserted sign counts and complete
+\eqref{eq:spectrum}, without assuming that $T_2$ is semisimple.
+
+The holomorphic space modulo cusp forms has dimension at most two,
+by the constant terms at the two cusps. The normalized Eisenstein
+series $E_k,VE_k$ have constant terms $1,1$ at infinity and
+$2^{k/2},2^{-k/2}$ after $W$, so they span this quotient.
+For the divisor sum $\sigma_w(m)=\sum_{a\mid m}a^w$ we have
+\[
+ \sigma_w(2m)=(1+2^w)\sigma_w(m)-2^w\sigma_w(m/2)
+\]
+with a zero last divisor sum for odd $m$. Thus
+$T_2 E_k=(1+2^w)E_k$, and the same quadratic gives the remaining
+eigenvalues $1,2^w$.
+
+\emph{The moving atom.}
+Denote the reflection of $\nu_k$ under $x\mapsto1-x$ by $\nu_k^*$.
+For $d>0$ we have $\xi_k^{\mathrm{old}}=(\nu_k+\nu_k^*)/2$.
+Reflection preserves $D$, as one sees by taking left limits of
+distribution functions. The two outer intervals are disjoint and
+contain the respective supports by \eqref{eq:maximum}. Thus the
+old distance is exactly half the distance in \eqref{eq:discrepancy},
+with limsup $3/2$ after multiplication by $k/\log_2 k$.
+
+By \eqref{eq:spectrum},
+\[
+ \xi_k=\frac{d}{D_2}(\nu_k+\nu_k^*)
+      +\frac{n}{D_2}\delta_{1/2-1/(2w)},
+\]
+where the first term is omitted when $d=0$.
+To bound $W_1$, the infimum of mean absolute displacement over
+couplings, use the coupling of Section~\ref{sec:distribution}
+and its reflection for the outer intervals. Move the central atom
+to $1/2$. Changing the three masses to thirds then requires moving
+$2|d/D_2-1/3|$ units of mass a distance at most one. This proves
+\eqref{eq:transport} since $D_2=3d+e+z-1$. The same bound controls
+the difference of the integrals of every real $1$-Lipschitz function.
+Uniform approximation by piecewise linear functions gives weak
+convergence. Adding the Eisenstein slopes changes a $1$-Lipschitz
+average by at most $2/(D_2+2)$.
+
+Finally, if we move only the central atom to $1/2$, the resulting
+measure tends to $\xi$ in $D$ by \eqref{eq:discrepancy} and
+convergence of the masses. The move itself has distance exactly
+$n/D_2$ in $D$, attained between the two atom locations.
+The triangle inequality now gives the second limit
+in \eqref{eq:full-limit}.
+\end{proof}

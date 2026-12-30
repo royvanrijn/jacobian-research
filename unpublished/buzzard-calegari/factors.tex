@@ -1,0 +1,177 @@
+\section{Triangular factors and reflected columns}\label{sec:factors}
+
+We factor \(C\) over \(\Q(Z)\) before choosing a weight. The columns
+of \(L\) and \(R^{\mathsf T}\) satisfy recurrences with the same parameter
+\(p_n=n(n-Z)\). At \(Z=t\) this parameter takes the same value at
+\(i\) and \(t-i\). This explains why a pole in column \(i\) will
+have residue proportional to the reflected column.
+
+Write \((x)_r=\prod_{\ell=0}^{r-1}(x+\ell)\) and
+\([x]_{r,2}=\prod_{\ell=0}^{r-1}(x+2\ell)\).
+
+\begin{proposition}\label{prop:factors}
+We have \(C=LDR\), with \(L\) unit lower triangular, \(R\) unit upper
+triangular and \(D\) diagonal with entries
+\begin{equation}\label{eq:diagonal}
+ D_i=4^{2i}2^{i+e-1}\frac{i!}{(2i)!}
+ [2i+1-2Z]_{i,2}
+ \frac{(2i+1-Z)_{i-1+e}}{(3i+1-e-2Z)_{i-1+e}} .
+\end{equation}
+For \(N=L\) or \(R^{\mathsf T}\), and \(j=i+r\) with \(r>0\), we have
+\begin{equation}\label{eq:triangular}
+ N_{ji}=\frac{2^r H M}{r!\,(2i+1-Z)_r\, S},
+\end{equation}
+where the factors are
+\[
+\begin{array}{cccc}
+ N&H&M&S\\ \midrule
+ L &(i-Z-r+1)_{2r}
+   &(3i+1-Z)_{r-1}(3i+3er-Z)&[2i+1]_{r,2}\\
+ R^{\mathsf T} &(i-r+1)_{2r}
+   &(3i+1-2Z)_{r-1}(3j-3er-2Z)&[2i+1-2Z]_{r,2}.
+\end{array}
+\]
+In particular \(R_{ij}=0\) for \(j>2i\).
+\end{proposition}
+
+\begin{proof}
+Put \(A_i=(2(Z-3i))^e\), \(B_j=(2Z-3j)^{1-e}\). Expanding the two
+binomial coefficients in \eqref{eq:matrix} gives
+\[
+ C_{ij}=\tfrac12 4^{i+j} A_i B_j\, T_{ij},\qquad
+ T_{ij}=(-1)^j\frac{(y+1)_h}{x\,h!},\qquad
+ h=2i-j,\quad y=Z-i-j,\quad x=y+h,
+\]
+with \(T_{ij}=0\) for \(h<0\). To remove these row and column
+multipliers from the proposed factors, define unit lower triangular
+matrices \(X,Y\) by
+\[
+ X_{ji}=4^{-r}\frac{A_i}{A_j}L_{ji},\qquad
+ Y_{ji}=4^{-r}\frac{B_i}{B_j}R_{ij}\qquad (j=i+r).
+\]
+In \eqref{eq:triangular} this replaces \(2^r\) by \(2^{-r}\) and
+\(M\) by \((3i-Z)_r\) and \((3i-2Z)_r\), respectively.
+Both matrices are now independent of \(e\).
+
+To show that \(T\) is a weighted sum of the outer products of matching
+columns of \(X,Y\), put
+\[
+ z_i=Z^2-(i-1)^2,\quad w_j=Z^2-(j-1-Z)^2,\qquad
+ a_i=\frac{i-Z}{2(2i-1)},\quad b_j=\frac{j}{2(2j-1-2Z)}.
+\]
+Consecutive factors give
+\begin{equation}\label{eq:column-recursions}
+ \begin{aligned}
+ (p_i-p_n)X_{in}&=a_i(z_i+4p_n)X_{i-1,n},\\
+ (p_j-p_n)Y_{jn}&=b_j(w_j+4p_n)Y_{j-1,n}.
+ \end{aligned}
+\end{equation}
+Indeed the two quadratic factors on the right are
+\((Z-2n-i+1)(Z-2n+i-1)\) and
+\((2n-j+1)(2n+j-1-2Z)\). The second vanishes at \(j=2n+1\),
+so the recurrence continues across the boundary of the support.
+Use zero for entries with an index zero.
+
+Eliminating \(p_n\) by cross multiplication shows that
+\(F_{ij}=X_{in}Y_{jn}\) satisfies
+\begin{equation}\label{eq:outer-recurrence}
+ \begin{aligned}
+ 0={}&(p_i-p_j)F_{ij}-a_i(z_i+4p_j)F_{i-1,j}\\
+ &+b_j(w_j+4p_i)F_{i,j-1}
+       +4a_ib_j(w_j-z_i)F_{i-1,j-1}.
+ \end{aligned}
+\end{equation}
+The same identity holds for \(T\). Indeed, for \(j\le 2i\) the
+ratios of the three preceding entries to \(T_{ij}\), in order,
+are
+\[
+ \frac{h(h-1)}{(x-1)(y+1)},\qquad
+ -\frac{x(x+1)}{(y+1)(h+1)},\qquad
+ -\frac{xh}{(y+1)(y+2)}
+\]
+when the indices are positive. Substitution and multiplication
+by \(y+1\) give the identity
+\[
+ \begin{aligned}
+ 0={}&(p_i-p_j)(y+1)+a_i(i+2j-Z-1)h(h-1)\\
+    &-b_j(2i+j-1-2Z)x(x+1)+4a_ib_j(Z+i-j)xh ,
+ \end{aligned}
+\]
+by expansion using \(2(2i-1)a_i=i-Z\) and
+\(2(2j-1-2Z)b_j=j\). For \(j=1\) the last two terms cancel,
+so the zero column convention is valid. For \(i=1\) the terms
+from row zero that remain have vanishing numerators. For \(j>2i\)
+only \(T_{i,2i}\) could enter, at \(j=2i+1\), where its multiplier
+vanishes.
+
+Off the diagonal \(p_i-p_j=(i-j)(i+j-Z)\ne0\) in \(\Q(Z)\).
+Hence \eqref{eq:outer-recurrence} determines all entries from the
+diagonal by induction on \(i+j\). Since \(X,Y\) are unit lower
+triangular, we can match the diagonal successively to obtain
+\(T=X D'Y^{\mathsf T}\) for some diagonal \(D'\).
+At \(j=2i\) only column \(i\) contributes, giving
+\[
+ D'_i=\frac{1}{(Z-3i)Y_{2i,i}},\qquad
+ Y_{2i,i}=\frac{(3i-2Z)_i(2i)!}
+ {(2i+1-Z)_i\,2^i[2i+1-2Z]_{i,2}\,i!}.
+\]
+Restoring the multipliers gives \(D_i=4^{2i}A_i B_i D'_i/2\),
+which reduces to \eqref{eq:diagonal}.
+\end{proof}
+
+For \(Z\in\Z_2\) the factor \(S\) in \eqref{eq:triangular} is a
+unit. The only possible poles on this disc are therefore simple
+and lie at \(2i+1,\ldots,2i+r\). We will use the estimate
+\begin{equation}\label{eq:numerator}
+ v(2^r H M/r!)\ge 2r+v((r-1)!)\qquad(Z\in\Z_2).
+\end{equation}
+Indeed a product of \(m\) consecutive \(2\)-adic integers is divisible
+by \(m!\), by counting multiples of each power of two. Use this for
+\(2r\) and \(r-1\), together with \(v((2r)!)=r+v(r!)\).
+
+\begin{lemma}\label{lem:column-residue}
+Let \(t>2i\) be an integer and put \(j=t-i\), \(r=j-i\). Define
+\begin{equation}\label{eq:energy}
+ \begin{aligned}
+ Q_i(t)&=[i-r+e,i+2r+e)\cap\Z,\\
+ E_i(t)&=r+\sum_{q\in Q_i(t)}v(q)-v(r!)-v((r-1)!).
+ \end{aligned}
+\end{equation}
+For either \(N=L\) or \(R^{\mathsf T}\), let
+\(\rho_i=\res_t N_{ji}\), where \(\res_t\) extracts the coefficient
+of \((Z-t)^{-1}\). Then
+\begin{equation}\label{eq:residue}
+ v(\rho_i)=E_i(t),\qquad
+ \res_t N_{hi}=\rho_i N_{hj}(t)\quad(h\ge j).
+\end{equation}
+In particular the entire column is regular at \(t\) if \(i\le d_t\).
+\end{lemma}
+
+\begin{proof}
+At \(Z=t\) we have \(HM=\pm(i-r+e)_{3r}\). Indeed, up to sign,
+\(H\) and the first product in \(M\) contribute
+\((i)_{2r}(i-r+1)_{r-1}\) for \(L\) and
+\((i-r+1)_{2r}(i+r+1)_{r-1}\) for \(R^{\mathsf T}\).
+Both products equal \((i-r+1)_{3r-1}\). The remaining factor
+selects the endpoint \(i-r\) for \(e=0\) or \(i+2r\) for \(e=1\),
+again up to sign.
+Removing the vanishing factor of \((2i+1-Z)_r\) leaves
+\((r-1)!\) up to sign. This proves the valuation formula,
+including the case \(0\in Q_i(t)\), equivalent to \(i\le d_t\).
+
+For propagation write \(N_{hi}=4^{h-i}m_h F_{hi}/m_i\),
+where \((F,m)=(X,A)\) or \((Y,B)\).
+For \(h\ge j\), \(F_{hi}/m_i\) has at most a simple pole at \(t\).
+In fact the first factor of \((3i-Z)_{h-i}\) or
+\((3i-2Z)_{h-i}\) cancels any nonconstant \(m_i\) up to a scalar.
+For \(h>j\) the recurrence \eqref{eq:column-recursions} has
+\(p_h-p_i=(h-i)(h-j)\ne0\) at \(t\). Since \(p_i=p_j\) there,
+the residues of \(F_{hi}/m_i\) follow exactly the same recurrence
+as the regular values \(F_{hj}(t)\), starting with \(F_{jj}(t)=1\).
+Thus \(\res_t(F_{hi}/m_i)=F_{hj}(t)\res_t(F_{ji}/m_i)\).
+Restoring the multipliers gives \eqref{eq:residue} whenever
+\(m_j(t)\ne0\). The only exception is \(N=R^{\mathsf T}\),
+\(e=0\), \(j=2i\). Then \(m_j(t)=0\) kills the residue in row
+\(j\), and all further entries vanish by support. Rows \(h<j\)
+have no pole at \(t\) by \eqref{eq:triangular}.
+\end{proof}

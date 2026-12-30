@@ -1,0 +1,33 @@
+{
+  "title": "The Buzzard–Calegari polygon and classical slopes at two",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "summary": "The classical Buzzard–Calegari Newton polygon for level-one T₂ in all even weights at least 12, integral slopes, a sharp maximum in each weight class modulo 12, sharp limsups for multiplicity and discrepancy, and the complete classical level-two slope law with trivial character.",
+  "status": "ready-for-review",
+  "published": false,
+  "catalogued_on": "2026-12-30",
+  "source": "main.tex",
+  "pdf": "paper.pdf",
+  "source_bundle": "source.zip",
+  "build": "SOURCE_DATE_EPOCH=1798588800 FORCE_SOURCE_DATE=1 latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex",
+  "abstract": "We prove the Buzzard--Calegari formula for the $2$-adic Newton polygon\nof $T_2$ on level-one cusp forms of every even weight $k\\ge12$.\nThe valuations of the successive factorial quotients can decrease.\nWe group the corresponding pivots along the lower convex hull and\nuse the trace from level two to control the poles of the triangular\nfactors on each group. All slopes are integers. We give a sharp bound\nfor the last slope in each even weight class modulo twelve.\nThe largest slope multiplicity has limsup $1/2$ after division by\n$\\log_2 k$. For the slopes divided by $k-1$, the discrepancy\nfrom the uniform law on $[0,1/3]$ is $O((\\log k)/k)$ and\nhas limsup $3$ after multiplication by $k/\\log_2 k$.\nOn the full cusp space of level two the limiting measure also has\na reflected component and an atom of mass $1/3$ at $1/2$.",
+  "abstract_format": "latex",
+  "abstract_source": "main.tex",
+  "verification": {
+    "scope": "Written proofs of BC1–BC4. Internal source and proof checks, four finite replays, two isolated PDF readings and visual inspection of the 18-page PDF. A clean archive build matched byte for byte. See README.md for the scope of each check and the reader reports.",
+    "sha256": {
+      "main.tex": "f7f457b1f3a51adc3f30634ac6af1aedf47872708b405059102556b1a8be9c88",
+      "factors.tex": "354a1a90f92518dc40f3bd17a0f8da9c0fe86101ce03debc60117746b8780d55",
+      "slopes.tex": "bd988e33d0dd4e25e60787c8a393712b3a7eb8b1d6bcadf95ab19b517d4571df",
+      "paper.pdf": "0c5f391d2ab9f4a54200cb3a656d224d809555076b84a76ec38fe586753deaa1",
+      "source.zip": "88ae8ad89d11d7d021e865f4e2412be8b00eb4834ebe7b3ce15af154e24cf914"
+    },
+    "limits": "No independent computational replay, formal verification, external mathematical review, submission, deposit or priority claim."
+  },
+  "next_steps": [
+    "Obtain specialist review of the factorization, exterior cuts, reflected block residues, strict bounds on later rows and specialization through column 2d.",
+    "Have the suffix pairing, equality cases, long-segment construction, signs at level two and two modes of convergence checked independently."
+  ]
+}
