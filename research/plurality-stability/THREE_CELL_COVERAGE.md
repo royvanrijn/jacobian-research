@@ -125,8 +125,16 @@ For \(.999\le r<1\) such a contact requires **at least two trivalent
 junctions**. [MJ1–MJ2](THREE_CELL_MIDPOINT_JUNCTION_COMPARISON.md)
 allow a displaced junction, and [MCL1–MCL3](THREE_CELL_MIDPOINT_CYCLES.md)
 include closed curves, four-valent cusps and an explicit finite disk
-in the remaining interval. Neither the general multiple-junction
-comparison nor the unrestricted slope bound below .999 follows.
+in the remaining interval. [JSC1–JSC4](THREE_CELL_STRAND_CLOSURE.md)
+give a further restriction. If exactly two trivalent vertices lie
+in the disk of radius 4.2, every strand joining them has physical
+length greater than .678. For
+\(8.82\cdot10^{-16}\le1-r\le5\cdot10^{-6}\), if exactly two lie
+in the disk of radius 19, at least two distinct strands join them
+there. Their distance exceeds .263 and every joining strand has
+length greater than .79. This leaves long cycles through both
+vertices, larger networks and the unrestricted slope bound below
+.999 open.
 
 ## A test over the whole open interval
 

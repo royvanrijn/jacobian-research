@@ -454814,7 +454814,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "ca7cf8d19780ec2b30de24331faa15c4bca9913e9ba516bf631100ece4fea238",
+            "sha256": "7edb223afe3ae8da3298f26e3268eab92ffbc23d24c3966aaf83adbcc1e92e06",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -461519,7 +461519,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "ca7cf8d19780ec2b30de24331faa15c4bca9913e9ba516bf631100ece4fea238",
+            "sha256": "7edb223afe3ae8da3298f26e3268eab92ffbc23d24c3966aaf83adbcc1e92e06",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -473255,7 +473255,7 @@
         "id": "GAP-PIS-THREE-CELL-CONSTRAINED-ADAPTIVE-SLOPE",
         "kind": "gap",
         "title": "Strict constrained adaptive comparison at a right contact",
-        "scope": "At a balanced three-cell simplex tie approached by higher simplex-optimal correlations, prove that a nonsimplex actual maximizer has squared adaptive energy strictly larger than the simplex correlation derivative. This would exclude the tie because normal saturation and the one-sided contact slope give the opposite bound. Local calibration is proved. Fixed-shape saturation isolation and the joint cut conditions leave comparison of different maximizing shapes open. MW1–MW4 recover the full adaptive tests from one matched pair. For r >= .999 the strict slope holds with at most one trivalent vertex in the finite disk of MCL3, including arbitrary binary cycles and four-valent cusps. For 8.82*10^(-16) <= 1-r <= 5*10^(-6) TVS2 forces two trivalent vertices in the disk of radius 19 more than .001 sqrt((1-r^2)/r) apart.",
+        "scope": "At a balanced three-cell simplex tie approached by higher simplex-optimal correlations, prove that a nonsimplex actual maximizer has squared adaptive energy strictly larger than the simplex correlation derivative. This would exclude the tie because normal saturation and the one-sided contact slope give the opposite bound. Local calibration is proved. Fixed-shape saturation isolation and the joint cut conditions leave comparison of different maximizing shapes open. MW1–MW4 recover the full adaptive tests from one matched pair. For r >= .999 the strict slope holds with at most one trivalent vertex in the finite disk of MCL3, including arbitrary binary cycles and four-valent cusps. For 8.82*10^(-16) <= 1-r <= 5*10^(-6) TVS2 forces two trivalent vertices in the disk of radius 19 more than .001 sqrt((1-r^2)/r) apart. On the TVS2 band, exactly two trivalent vertices in B19 at a nonsimplex right contact must be joined there by at least two strands, each longer than .79, with separation above .263.",
         "status": "open",
         "topic": "moments",
         "origin": "internal",
@@ -473317,9 +473317,14 @@
             "path": "plurality-stability/THREE_CELL_TRIVALENT_SEPARATION.md",
             "sha256": "848706ca2268d72d7d344e2b3cfca2337ca6939c3604c2ae5e089dd5289bb51c",
             "locator": "TVS1–TVS2, continuation of the two-arm comparison, short returns and parity"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_STRAND_CLOSURE.md",
+            "sha256": "1b9de91c5eac07bda1326226b01b4f34c4f773dbb67c3f7176c7d482524b13d3",
+            "locator": "JSC1–JSC4, common closure and exclusion of zero or one joining strand in the two-vertex case"
           }
         ],
-        "next_action": "Obtain a lower bound for the adaptive energy on distant actual maximizing partitions with the exact simplex stability. The compensated value secant and radial probes control responses, while the slope comparison at the base tie is unresolved. For the finite-arm route, certify score winding and genuine-junction confinement at radii paying the explicit truncation loss. The small noncyclic-energy case gives a core tagged chart through radius .12. The full-angular-kernel propagation bypasses the finite-arm test when b<=1.08e-5. Geometric entry for larger noncyclic norm still needs proof. Use the explicit quadratic finite-arm comparison FP4 after verifying nonzero outer score winding and a triple-free annulus at affordable radii. Unselected arcs pay their signed flux using short prefixes. VM3–VM7 retain the complete common latent profile and negative curvature in the calibration upper comparison. Actual maximizing constraints still need to bound the resulting common profile. For multiple trivalent vertices control the competing endpoint terms on finite strands. For lower correlations bound the quota loss in MJ2 or violate MW4 by using the posterior area and conditional cost of CWA2."
+        "next_action": "Obtain a lower bound for the adaptive energy on distant actual maximizing partitions with the exact simplex stability. The compensated value secant and radial probes control responses, while the slope comparison at the base tie is unresolved. For the finite-arm route, certify score winding and genuine-junction confinement at radii paying the explicit truncation loss. The small noncyclic-energy case gives a core tagged chart through radius .12. The full-angular-kernel propagation bypasses the finite-arm test when b<=1.08e-5. Geometric entry for larger noncyclic norm still needs proof. Use the explicit quadratic finite-arm comparison FP4 after verifying nonzero outer score winding and a triple-free annulus at affordable radii. Unselected arcs pay their signed flux using short prefixes. VM3–VM7 retain the complete common latent profile and negative curvature in the calibration upper comparison. Actual maximizing constraints still need to bound the resulting common profile. For exactly two vertices on the TVS2 band, treat the long lens or three joining strands left by JSC1. For larger networks bound the common correction in JSC3. For lower correlations bound the quota loss in MJ2 or violate MW4 by using the posterior area and conditional cost of CWA2."
       },
       {
         "id": "FACT-FURTER-TWO-FACTOR-RIGIDITY",
@@ -501702,7 +501707,7 @@
       {
         "id": "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED",
         "title": "Unrestricted balanced three-cell comparison between the two certified intervals",
-        "scope": "For all d>=2 and 1867/2000<rho<1-8.82*10^(-16), show that the regular simplex maximizes Gaussian noise stability over ordinary measurable balanced three-cell partitions, with equality only on its orbit up to null sets. For r >= .999 a nonsimplex right contact must have at least two trivalent vertices in the disk of MCL3.",
+        "scope": "For all d>=2 and 1867/2000<rho<1-8.82*10^(-16), show that the regular simplex maximizes Gaussian noise stability over ordinary measurable balanced three-cell partitions, with equality only on its orbit up to null sets. For r >= .999 a nonsimplex right contact must have at least two trivalent vertices in the disk of MCL3. On the TVS2 band, exactly two trivalent vertices in B19 at a nonsimplex right contact must be joined there by at least two strands, each longer than .79, with separation above .263.",
         "kind": "gap",
         "status": "open",
         "topic": "moments",
@@ -501711,7 +501716,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "ca7cf8d19780ec2b30de24331faa15c4bca9913e9ba516bf631100ece4fea238",
+            "sha256": "7edb223afe3ae8da3298f26e3268eab92ffbc23d24c3966aaf83adbcc1e92e06",
             "locator": "Unrestricted intervals, displayed open interval"
           },
           {
@@ -502023,10 +502028,15 @@
             "path": "plurality-stability/THREE_CELL_MIDPOINT_CYCLES.md",
             "sha256": "2379b9aeb41d696a351a79f8d14d553dc6abaf168b9d8e635d1c7ee65a935b0b",
             "locator": "MCL1–MCL3, continuation through cusps, erasure of cycles and truncation in a finite disk"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_STRAND_CLOSURE.md",
+            "sha256": "1b9de91c5eac07bda1326226b01b4f34c4f773dbb67c3f7176c7d482524b13d3",
+            "locator": "JSC1–JSC4, common closure and exclusion of zero or one joining strand in the two-vertex case"
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "Quantify MC4 at finite distance, using (4) and (10)–(11) with the same input moments at all radii and times. Use AHL1–AHL3 to bound the remainder in (9) while retaining the same angular ranks across time and radius. Use WAP1 (2) to charge the same angular deficit across rates and WAP3 (10) to test general width changes. Force a violation for profiles with nonnegative, slowly growing aligned gain outside the WAP5 regions. Optimize shared flows (10) and the radial triple weights in EAB8 against the entire AK3 excess. Pair tests such as (9) alone cannot suffice. Make the one-circle comparison UQ3–UQ6 effective or exclude competitors separated by a fixed Gaussian distance from the tripod orbit. Control the raw origin score and radial band shortfalls of AT1–AT6, or bound the cost of the first band that fails. Use the global angular estimate PN3 and the signed balance term PN5 (14) to control the translated error in (11) beyond the local neighborhood. Find a nonpositive combination in OWC5 (6) at centers balanced in translated mass, retaining the actual angular loss and the last square in (4). Price the actual angular placements on the noise-scale annulus in AWC2, keeping signed mixed terms (4) and controlling the missing-label charge in (2). Control defects spread along the arms beyond RDC2, using oriented label cancellation in the centered quadratic form and the signed comparison in RDC3. Compare actual central gain to the shared exterior flux in DAC1 (4) on general cores, retaining near-missing labels or controlling (1). Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8). Control nearby trivalent stars with shared edges and the quota losses below .999."
+        "next_action": "Quantify MC4 at finite distance, using (4) and (10)–(11) with the same input moments at all radii and times. Use AHL1–AHL3 to bound the remainder in (9) while retaining the same angular ranks across time and radius. Use WAP1 (2) to charge the same angular deficit across rates and WAP3 (10) to test general width changes. Force a violation for profiles with nonnegative, slowly growing aligned gain outside the WAP5 regions. Optimize shared flows (10) and the radial triple weights in EAB8 against the entire AK3 excess. Pair tests such as (9) alone cannot suffice. Make the one-circle comparison UQ3–UQ6 effective or exclude competitors separated by a fixed Gaussian distance from the tripod orbit. Control the raw origin score and radial band shortfalls of AT1–AT6, or bound the cost of the first band that fails. Use the global angular estimate PN3 and the signed balance term PN5 (14) to control the translated error in (11) beyond the local neighborhood. Find a nonpositive combination in OWC5 (6) at centers balanced in translated mass, retaining the actual angular loss and the last square in (4). Price the actual angular placements on the noise-scale annulus in AWC2, keeping signed mixed terms (4) and controlling the missing-label charge in (2). Control defects spread along the arms beyond RDC2, using oriented label cancellation in the centered quadratic form and the signed comparison in RDC3. Compare actual central gain to the shared exterior flux in DAC1 (4) on general cores, retaining near-missing labels or controlling (1). Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8). Treat cycles through both junctions and networks with a third trivalent vertex beyond JSC1, and bound the quota losses below .999."
       },
       {
         "id": "EXT-FACT-COMPLEX-SCHANUEL-0A7D702B",
@@ -585628,6 +585638,144 @@
             "path": "plurality-stability/check_three_cell_junction_arclength.py",
             "sha256": "a62310bbf2a24eb297e7c96d29d44c21f4936bee57c85762b7d1b57d0494839c",
             "locator": "Inherited JA5 and JA8 scalar bounds only. Internal replay with .venv/bin/python -B research/plurality-stability/check_three_cell_junction_arclength.py. No independent review."
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-CUT-STRAND-FLUX",
+        "title": "Score flux at artificially closed strand ends",
+        "kind": "claim",
+        "scope": "For a balanced planar Gaussian three-cell maximizer at 0 < r < 1, JSC2 (1) extends TVS3 to finite selections with paired signed cut ends. Inequality (2) excludes a single strand with chord at most .4 and length plus chord in [2.4,5] in units h/sqrt(r), when exp(beta R^2) <= 1.00047, allowing arbitrary four-valent contacts.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_STRAND_CLOSURE.md",
+            "sha256": "1b9de91c5eac07bda1326226b01b4f34c4f773dbb67c3f7176c7d482524b13d3",
+            "locator": "JSC2 (1)–(2), closing flux, integer levels and the norm of the chord"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_TRIVALENT_SEPARATION.md",
+            "sha256": "848706ca2268d72d7d344e2b3cfca2337ca6939c3604c2ae5e089dd5289bb51c",
+            "locator": "TVS3, path integration with integer jumps and the Laplacian bound"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_JUNCTION_ARCLENGTH.md",
+            "sha256": "fc6cbb8820e2de9c7b23f4eba1b893d7c9b5b24b3869a1881d79ec9620e8bce7",
+            "locator": "JA6, rescaled extra-coordinate stability on compact arcs"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_CONNECTED_NETWORK_TOPOLOGY.md",
+            "sha256": "9952294d3b9ce2f54c1b7a6b5f31bf764e321951b741de7528527087a3cc12d5",
+            "locator": "Local graph before the connected face count"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-COMMON-TAG-CLOSURE",
+        "title": "A Gaussian length bound for closing three integer tag potentials",
+        "kind": "claim",
+        "scope": "For a balanced planar Gaussian three-cell maximizer with fixed-cell derivative at most that of the tripod and .999 <= r < 1, JSC3 (3) bounds the net cost of a common correction in B4 in terms of the number of trivalent vertices in B4.2. If exactly two lie in B4.2, every joining strand has Gaussian length in B4 above .108 and physical length above .678. Opposite signs force distance above .226. Arbitrary four-valent contacts and exterior topology are allowed.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_STRAND_CLOSURE.md",
+            "sha256": "1b9de91c5eac07bda1326226b01b4f34c4f773dbb67c3f7176c7d482524b13d3",
+            "locator": "JSC3 (3)–(6) and JSC1 metric conclusions, relative Gaussian coarea, common correction and ordered midpoint pairs"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_TRIVALENT_SEPARATION.md",
+            "sha256": "848706ca2268d72d7d344e2b3cfca2337ca6939c3604c2ae5e089dd5289bb51c",
+            "locator": "TVS3, path integration with integer jumps and the Laplacian bound"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_CONNECTED_NETWORK_TOPOLOGY.md",
+            "sha256": "9952294d3b9ce2f54c1b7a6b5f31bf764e321951b741de7528527087a3cc12d5",
+            "locator": "Local graph before the connected face count"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_MIDPOINT_CYCLES.md",
+            "sha256": "2379b9aeb41d696a351a79f8d14d553dc6abaf168b9d8e635d1c7ee65a935b0b",
+            "locator": "MCL1–MCL3, continuation by tag, loop sweep and the spatial and temporal cuts"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_ORIGIN_ARM_SURFACE_COMPARISON.md",
+            "sha256": "e4bda9a6fa005d6f297addd1ae676641f93565224596a3cd748bd686bc84cfb0",
+            "locator": "OA2, fixed-partition slope dominates the unoriented interaction"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_MIDPOINT_JUNCTION_COMPARISON.md",
+            "sha256": "bf23cbcf01c819f9d890b97a920871ce5eca66f01fe64f8cf2f17acc701df89b",
+            "locator": "MJ2, reference difference and cross terms, MJ (5)–(7) and the two-scale mass estimate"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_NETWORK_INTERACTIONS.md",
+            "sha256": "be6e56c9b1aeb2f1e25a942e026a559e01ca5b4195758e64b472a94baa00fdab",
+            "locator": "NI1, symmetric diagonal density calculation only"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-TRANSLATED-TRIPOD-MASS-COST",
+        "title": "A quadratic bound for Gaussian tripod perimeter loss at unequal masses",
+        "kind": "claim",
+        "scope": "For any planar three-cell partition of arbitrary Gaussian masses, perimeter counted once is at least 3 phi(0)/2 minus 1.55 times the squared Euclidean distance of the mass vector from balance.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_STRAND_CLOSURE.md",
+            "sha256": "1b9de91c5eac07bda1326226b01b4f34c4f773dbb67c3f7176c7d482524b13d3",
+            "locator": "JSC4 (7), translation derivative of the prescribed-mass minimum and binary large-error bound"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-TWO-JUNCTION-CYCLE",
+        "title": "Exactly two trivalent junctions in the radius-19 disk must share a cycle on the TVS2 band",
+        "kind": "claim",
+        "scope": "For a balanced planar Gaussian three-cell maximizer with fixed-cell derivative at most that of the regular tripod and 8.82*10^(-16) <= 1-r <= 5*10^(-6), if exactly two trivalent vertices lie in B19, at least two distinct continued strands join them in B19. They are more than .263 apart and every joining strand has Gaussian length in B4 above .126 and physical length above .79. This allows arbitrary four-valent contacts and exterior topology.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_STRAND_CLOSURE.md",
+            "sha256": "1b9de91c5eac07bda1326226b01b4f34c4f773dbb67c3f7176c7d482524b13d3",
+            "locator": "JSC1, JSC3 and (8)–(13), changing one star, paying for the new links and absorbing the mass error"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_MIDPOINT_CYCLES.md",
+            "sha256": "2379b9aeb41d696a351a79f8d14d553dc6abaf168b9d8e635d1c7ee65a935b0b",
+            "locator": "MCL1–MCL3, continuation by tag, loop sweep and the spatial and temporal cuts"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_MIDPOINT_JUNCTION_COMPARISON.md",
+            "sha256": "bf23cbcf01c819f9d890b97a920871ce5eca66f01fe64f8cf2f17acc701df89b",
+            "locator": "MJ2, reference difference and cross terms, MJ (5)–(7) and the two-scale mass estimate"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_AFFINE_WITNESS_COST.md",
+            "sha256": "2a608d0534da77860ba73bf2a0772971713d9ae8494bda624fa3b108dbad3a51",
+            "locator": "AW2, strict residual, and the row estimate used for loop erasures"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_CONNECTED_NETWORK_TOPOLOGY.md",
+            "sha256": "9952294d3b9ce2f54c1b7a6b5f31bf764e321951b741de7528527087a3cc12d5",
+            "locator": "Local graph before the connected face count"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_CONDITIONAL_NORMALS.md",
+            "sha256": "07f492661d0fa6ec78cff3f9b585805fcea798e0c7718423887f4d3320b75cd5",
+            "locator": "CN1, two-scale quota conversion as used in MJ (7)"
           }
         ]
       },
@@ -829681,7 +829829,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "ca7cf8d19780ec2b30de24331faa15c4bca9913e9ba516bf631100ece4fea238",
+          "sha256": "7edb223afe3ae8da3298f26e3268eab92ffbc23d24c3966aaf83adbcc1e92e06",
           "locator": "Unrestricted intervals. Union of the two closed inner endpoints and the intervening open interval, followed by fixed-rate balanced voting transfer."
         },
         "dependency_coverage": "partial"
@@ -829696,7 +829844,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "ca7cf8d19780ec2b30de24331faa15c4bca9913e9ba516bf631100ece4fea238",
+          "sha256": "7edb223afe3ae8da3298f26e3268eab92ffbc23d24c3966aaf83adbcc1e92e06",
           "locator": "Opening target. Specialize k=3 and d>=2, then apply the balanced voting implication."
         },
         "dependency_coverage": "partial"
@@ -901212,6 +901360,79 @@
           "path": "plurality-stability/THREE_CELL_TRIVALENT_SEPARATION.md",
           "sha256": "848706ca2268d72d7d344e2b3cfca2337ca6939c3604c2ae5e089dd5289bb51c",
           "locator": "TVS1–TVS2, continuation of the two-arm comparison, short returns and parity"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-CUT-STRAND-FLUX",
+        "premises": [
+          "PIS-THREE-CELL-COMPACT-STRAND-SELECTION",
+          "PIS-THREE-CELL-MAXIMIZER-EXTRINSIC-GAP-AND-FLUX",
+          "PIS-THREE-CELL-MAXIMIZER-REGULAR-TRIPLE-STRUCTURE",
+          "PIS-THREE-CELL-CONNECTED-WINNER-INTERFACE-TOPOLOGY"
+        ],
+        "conclusion": "PIS-THREE-CELL-CUT-STRAND-FLUX",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_STRAND_CLOSURE.md",
+          "sha256": "1b9de91c5eac07bda1326226b01b4f34c4f773dbb67c3f7176c7d482524b13d3",
+          "locator": "JSC2 (1)–(2), closing flux, integer levels and the norm of the chord"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-COMMON-TAG-CLOSURE",
+        "premises": [
+          "EXT-PIS-MILMAN-NEEMAN-PERIMETER-MINIMUM-AND-UNIQUENESS",
+          "PIS-THREE-CELL-COMPACT-STRAND-SELECTION",
+          "PIS-THREE-CELL-MAXIMIZER-REGULAR-TRIPLE-STRUCTURE",
+          "PIS-THREE-CELL-CONNECTED-WINNER-INTERFACE-TOPOLOGY",
+          "PIS-THREE-CELL-ORIGIN-ARM-DERIVATIVE-LOWER-BOUND",
+          "PIS-THREE-CELL-MIDPOINT-JUNCTION-INTERACTION"
+        ],
+        "conclusion": "PIS-THREE-CELL-COMMON-TAG-CLOSURE",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_STRAND_CLOSURE.md",
+          "sha256": "1b9de91c5eac07bda1326226b01b4f34c4f773dbb67c3f7176c7d482524b13d3",
+          "locator": "JSC3 (3)–(6) and JSC1 metric conclusions, relative Gaussian coarea, common correction and ordered midpoint pairs"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-TRANSLATED-TRIPOD-MASS-COST",
+        "premises": [
+          "EXT-PIS-MILMAN-NEEMAN-PERIMETER-MINIMUM-AND-UNIQUENESS"
+        ],
+        "conclusion": "PIS-THREE-CELL-TRANSLATED-TRIPOD-MASS-COST",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_STRAND_CLOSURE.md",
+          "sha256": "1b9de91c5eac07bda1326226b01b4f34c4f773dbb67c3f7176c7d482524b13d3",
+          "locator": "JSC4 (7), translation derivative of the prescribed-mass minimum and binary large-error bound"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-TWO-JUNCTION-CYCLE",
+        "premises": [
+          "PIS-THREE-CELL-COMMON-TAG-CLOSURE",
+          "PIS-THREE-CELL-TRANSLATED-TRIPOD-MASS-COST",
+          "PIS-THREE-CELL-FINITE-DISK-TRIVALENT-OBSTRUCTION",
+          "PIS-THREE-CELL-MIDPOINT-JUNCTION-INTERACTION",
+          "PIS-THREE-CELL-MIDPOINT-TRIPOD-SLOPE",
+          "PIS-THREE-CELL-EXPLICIT-UNORIENTED-INTERACTION-GAP",
+          "PIS-THREE-CELL-CONDITIONAL-NORMAL-MEANS",
+          "PIS-THREE-CELL-RANK-ROUNDING",
+          "PIS-THREE-CELL-MAXIMIZER-REGULAR-TRIPLE-STRUCTURE",
+          "PIS-THREE-CELL-CONNECTED-WINNER-INTERFACE-TOPOLOGY"
+        ],
+        "conclusion": "PIS-THREE-CELL-TWO-JUNCTION-CYCLE",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_STRAND_CLOSURE.md",
+          "sha256": "1b9de91c5eac07bda1326226b01b4f34c4f773dbb67c3f7176c7d482524b13d3",
+          "locator": "JSC1, JSC3 and (8)–(13), changing one star, paying for the new links and absorbing the mass error"
         },
         "dependency_coverage": "partial"
       },
@@ -1003268,6 +1003489,16 @@
                 "EXT-PIS-MILMAN-NEEMAN-PERIMETER-MINIMUM-AND-UNIQUENESS"
               ],
               "role": "mathematical_input"
+            },
+            {
+              "path": "plurality-stability/THREE_CELL_STRAND_CLOSURE.md",
+              "locator": "Theorem 1.1 at two and three cells in the plane, prescribed masses in JSC3 and JSC4",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PIS-MILMAN-NEEMAN-PERIMETER-MINIMUM-AND-UNIQUENESS",
+                "PIS-THREE-CELL-COMMON-TAG-CLOSURE",
+                "PIS-THREE-CELL-TRANSLATED-TRIPOD-MASS-COST"
+              ]
             }
           ]
         },
@@ -1003576,6 +1003807,12 @@
                 "EXT-PIS-HEILMAN-TARTER-MAXIMIZER-DIMENSION-REDUCTION"
               ],
               "role": "mathematical_input"
+            },
+            {
+              "path": "plurality-stability/THREE_CELL_STRAND_CLOSURE.md",
+              "locator": "Theorem 1.9, dimension reduction of maximizers as context for the planar problem",
+              "role": "context",
+              "nodes": []
             }
           ]
         },
@@ -1361753,7 +1361990,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "ca7cf8d19780ec2b30de24331faa15c4bca9913e9ba516bf631100ece4fea238",
+          "sha256": "7edb223afe3ae8da3298f26e3268eab92ffbc23d24c3966aaf83adbcc1e92e06",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -1362327,7 +1362564,9 @@
             "PIS-THREE-CELL-CONDITIONAL-WITNESS-AREA",
             "PIS-THREE-CELL-MIDPOINT-JUNCTION-INTERACTION",
             "PIS-THREE-CELL-MIDPOINT-TRIPOD-SLOPE",
-            "PIS-THREE-CELL-FINITE-DISK-TRIVALENT-OBSTRUCTION"
+            "PIS-THREE-CELL-FINITE-DISK-TRIVALENT-OBSTRUCTION",
+            "PIS-THREE-CELL-COMMON-TAG-CLOSURE",
+            "PIS-THREE-CELL-TWO-JUNCTION-CYCLE"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -1453742,6 +1453981,37 @@
           ],
           "statements": [],
           "explanation": "TVS1–TVS3 separate trivalent vertices using signed jumps, even with arbitrary four-valent contacts. Multiple separated stars and chains of short connections remain open."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_STRAND_CLOSURE.md",
+          "sha256": "1b9de91c5eac07bda1326226b01b4f34c4f773dbb67c3f7176c7d482524b13d3",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-CUT-STRAND-FLUX",
+            "PIS-THREE-CELL-COMMON-TAG-CLOSURE",
+            "PIS-THREE-CELL-TRANSLATED-TRIPOD-MASS-COST",
+            "PIS-THREE-CELL-TWO-JUNCTION-CYCLE"
+          ],
+          "dependencies": [
+            "EXT-PIS-MILMAN-NEEMAN-PERIMETER-MINIMUM-AND-UNIQUENESS",
+            "PIS-THREE-CELL-COMPACT-STRAND-SELECTION",
+            "PIS-THREE-CELL-CONDITIONAL-NORMAL-MEANS",
+            "PIS-THREE-CELL-CONNECTED-WINNER-INTERFACE-TOPOLOGY",
+            "PIS-THREE-CELL-EXPLICIT-UNORIENTED-INTERACTION-GAP",
+            "PIS-THREE-CELL-FINITE-DISK-TRIVALENT-OBSTRUCTION",
+            "PIS-THREE-CELL-MAXIMIZER-EXTRINSIC-GAP-AND-FLUX",
+            "PIS-THREE-CELL-MAXIMIZER-REGULAR-TRIPLE-STRUCTURE",
+            "PIS-THREE-CELL-MIDPOINT-JUNCTION-INTERACTION",
+            "PIS-THREE-CELL-MIDPOINT-TRIPOD-SLOPE",
+            "PIS-THREE-CELL-ORIGIN-ARM-DERIVATIVE-LOWER-BOUND",
+            "PIS-THREE-CELL-RANK-ROUNDING"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-CONSTRAINED-ADAPTIVE-SLOPE",
+            "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED"
+          ],
+          "statements": [],
+          "explanation": "JSC1–JSC4 treat cut ends, a common correction in a disk and two trivalent vertices. Long cycles and larger networks remain open."
         },
         {
           "path": "arithmetic/HECKE_KUMMER_PENCIL.md",
