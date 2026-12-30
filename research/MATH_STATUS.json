@@ -198669,7 +198669,7 @@
           "sources": [
             {
               "path": "combinatorics/KEMPE_CUTS.md",
-              "sha256": "2f5f6a6a8fc781a6a3d647f5ebaa4d76e2e30c9cd5656de32f3a80aecdd432bc",
+              "sha256": "a428b79d2d07f8dab49eff36ad6d5e1a53b8369e652a1493d0b49ace91549762",
               "locator": "Theorem (Two cuts cannot escape)."
             }
           ]
@@ -198695,7 +198695,7 @@
           "sources": [
             {
               "path": "combinatorics/KEMPE_CUTS.md",
-              "sha256": "2f5f6a6a8fc781a6a3d647f5ebaa4d76e2e30c9cd5656de32f3a80aecdd432bc",
+              "sha256": "a428b79d2d07f8dab49eff36ad6d5e1a53b8369e652a1493d0b49ace91549762",
               "locator": "Proposition (Cuts retained on six examples)."
             }
           ]
@@ -198721,7 +198721,7 @@
           "sources": [
             {
               "path": "combinatorics/KEMPE_CUTS.md",
-              "sha256": "2f5f6a6a8fc781a6a3d647f5ebaa4d76e2e30c9cd5656de32f3a80aecdd432bc",
+              "sha256": "a428b79d2d07f8dab49eff36ad6d5e1a53b8369e652a1493d0b49ace91549762",
               "locator": "Theorem (Forty colourings throughout the family)."
             }
           ]
@@ -198745,7 +198745,7 @@
           "sources": [
             {
               "path": "combinatorics/KEMPE_CUTS.md",
-              "sha256": "2f5f6a6a8fc781a6a3d647f5ebaa4d76e2e30c9cd5656de32f3a80aecdd432bc",
+              "sha256": "a428b79d2d07f8dab49eff36ad6d5e1a53b8369e652a1493d0b49ace91549762",
               "locator": "Corollary (A positive contribution at 431)."
             }
           ]
@@ -199175,7 +199175,7 @@
           "sources": [
             {
               "path": "combinatorics/KEMPE_RINGS.md",
-              "sha256": "f2e3891b9273230c7deeb0988392467301387c310149f13e5d3cb9b4d6e730a3",
+              "sha256": "eb455d31a2b1c8e00391c968e2cd69044b167c89ed75a27450bd0b8d3948110d",
               "locator": "Lemma (Intervals available in an exterior)."
             }
           ]
@@ -199203,7 +199203,7 @@
           "sources": [
             {
               "path": "combinatorics/KEMPE_RINGS.md",
-              "sha256": "f2e3891b9273230c7deeb0988392467301387c310149f13e5d3cb9b4d6e730a3",
+              "sha256": "eb455d31a2b1c8e00391c968e2cd69044b167c89ed75a27450bd0b8d3948110d",
               "locator": "Theorem (Two intervals on 2,822 rings)."
             }
           ]
@@ -199227,8 +199227,62 @@
           "sources": [
             {
               "path": "combinatorics/KEMPE_RINGS.md",
-              "sha256": "f2e3891b9273230c7deeb0988392467301387c310149f13e5d3cb9b4d6e730a3",
+              "sha256": "eb455d31a2b1c8e00391c968e2cd69044b167c89ed75a27450bd0b8d3948110d",
               "locator": "Theorem (Existence with a choice of class)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_kempe_span.py",
+          "artifact_hash": "sha256:21dcf3d614f7200fd2ebc13fada8d4277db5a8b581be6acb47f7cf9d67f12f66",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/KEMPE_SPAN.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_kempe_span.py",
+            "combinatorics/replay/check_kempe_cuts.py"
+          ],
+          "id": "COMB-KEMPE-SPAN",
+          "title": "A trapped Kempe class can lose its entire span",
+          "scope": "Four-colourable sphere triangulations on 237 and 307 vertices have a degree-five deletion with a trapped class of size twenty. No first bit of a full colouring restricts into its rank-14 span. Both have only facial triangles. Minimum degree five holds at order 307. The obstruction persists at all orders from 237 by stacking and at orders 307+9k with minimum degree five by splitting.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal CPython 3.12.3 replay checks both graphs, all switches, every binary sum with both lifts, and full colourings. The unbounded extensions use the written split lemma.",
+          "sources": [
+            {
+              "path": "combinatorics/KEMPE_SPAN.md",
+              "sha256": "69cef4f744e3097c527d1af3fd2216a855b173cad68445be00fa8f122b9a4731",
+              "locator": "Theorem (Failure of the entire span)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_kempe_span.py",
+          "artifact_hash": "sha256:21dcf3d614f7200fd2ebc13fada8d4277db5a8b581be6acb47f7cf9d67f12f66",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/KEMPE_SPAN.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_kempe_span.py",
+            "combinatorics/replay/check_kempe_cuts.py"
+          ],
+          "id": "COMB-KEMPE-PROTECTION",
+          "title": "Triangles can protect every successful first cut under splitting",
+          "scope": "If every pair of edge differences distinct in each class member occurs together on a disk triangle, stacking and the permitted splits preserve all successful first cuts and their second bits through arbitrary finite sequences. The 137-vertex first seed satisfies this condition.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal CPython 3.12.3 replay checks all 90 compatible pairs among 45 differences and the twenty successes on the 137-vertex seed. Iteration follows by the written argument.",
+          "sources": [
+            {
+              "path": "combinatorics/KEMPE_SPAN.md",
+              "sha256": "69cef4f744e3097c527d1af3fd2216a855b173cad68445be00fa8f122b9a4731",
+              "locator": "Proposition (Protection by triangles)."
             }
           ]
         },
@@ -199539,8 +199593,8 @@
         {
           "node": "GAP-COMB-KEMPE-TRIPLE",
           "kind": "mathematical",
-          "question": "Can the direct three-cut method work at the given degree-five deletion without an unavoidable set? In particular, can every prescribed trapped class supply a successful triple? Existence with a free choice of class follows via Steinberger unavoidability.",
-          "source": "combinatorics/KEMPE_RINGS.md"
+          "question": "Can one choose a class directly at a degree-five deletion and find a successful sum of at most three cuts without an unavoidable set? A prescribed class can fail even with arbitrary sums.",
+          "source": "combinatorics/KEMPE_SPAN.md"
         },
         {
           "node": "GAP-COMB-CODE-LINEAR-CUBE",
@@ -199601,7 +199655,8 @@
         "When the first bit vanishes identically, the next bit reads every binary linear code directly. Every output belongs to the code, and selection by two adjacencies gives uniform words on three quarters of admissible primes. This is optimal for the parity code under selection by rows and fixed congruences.",
         "The dimension-eleven minimum lies between 33 and 35. Length 33 requires an odd word. Below 35 a projective example must have trivial coordinate automorphism group.",
         "With consecutive prime columns in the 431 graph and independently sampled row primes, the threshold for eventual minimality is log₂(4/3)/2. At equality the limiting relative minimum intersection is zero. This uses the imported Dedekind ERH theorem.",
-        "The two deterministic prime constructions at 431 attain limiting rate log₂(4/3)/2. Classical density suffices for termination. Polynomial prime sizes use the 31/32 zero-free region and quantitative Chebotarev. Both selection algorithms take exponential time."
+        "The two deterministic prime constructions at 431 attain limiting rate log₂(4/3)/2. Classical density suffices for termination. Polynomial prime sizes use the 31/32 zero-free region and quantitative Chebotarev. Both selection algorithms take exponential time.",
+        "At a degree-five deletion a class can be chosen by the configuration proof. A prescribed trapped class can lose every first bit in its span, even at minimum degree five."
       ]
     },
     {
@@ -524663,7 +524718,7 @@
         "sources": [
           {
             "path": "combinatorics/KEMPE_CUTS.md",
-            "sha256": "2f5f6a6a8fc781a6a3d647f5ebaa4d76e2e30c9cd5656de32f3a80aecdd432bc",
+            "sha256": "a428b79d2d07f8dab49eff36ad6d5e1a53b8369e652a1493d0b49ace91549762",
             "locator": "Keeping one coordinate"
           }
         ],
@@ -524844,7 +524899,7 @@
       {
         "id": "GAP-COMB-KEMPE-TRIPLE",
         "title": "A direct three-cut argument at a degree-five vertex",
-        "scope": "Without using the Four Colour Theorem, prove that at a degree-five vertex of a simple sphere triangulation with four-colourable deletion, some Kempe class supplies at most three cuts whose sum lifts to a first bit with bipartite equal-bit graph. The stronger version asks this of each trapped class.",
+        "scope": "Without invoking the Four Colour Theorem or a catalogue of unavoidable configurations, give a direct argument at a degree-five vertex of a simple sphere triangulation with four-colourable deletion finding some Kempe class and at most three of its cuts whose sum lifts to a first bit with bipartite equal-bit graph.",
         "topic": "combinatorics",
         "kind": "gap",
         "status": "open",
@@ -524855,7 +524910,7 @@
         "sources": [
           {
             "path": "combinatorics/KEMPE_CUTS.md",
-            "sha256": "2f5f6a6a8fc781a6a3d647f5ebaa4d76e2e30c9cd5656de32f3a80aecdd432bc",
+            "sha256": "a428b79d2d07f8dab49eff36ad6d5e1a53b8369e652a1493d0b49ace91549762",
             "locator": "The direct three-cut question"
           },
           {
@@ -524865,12 +524920,47 @@
           },
           {
             "path": "combinatorics/KEMPE_RINGS.md",
-            "sha256": "f2e3891b9273230c7deeb0988392467301387c310149f13e5d3cb9b4d6e730a3",
-            "locator": "What is still missing at a prescribed class"
+            "sha256": "eb455d31a2b1c8e00391c968e2cd69044b167c89ed75a27450bd0b8d3948110d",
+            "locator": "Why the choice of class matters"
+          },
+          {
+            "path": "combinatorics/KEMPE_SPAN.md",
+            "sha256": "69cef4f744e3097c527d1af3fd2216a855b173cad68445be00fa8f122b9a4731",
+            "locator": "A parity check on the last thirty"
           }
         ],
-        "next_action": "Prove three-cut escape from each prescribed trapped class on the original deletion or exhibit a counterexample. In particular control long boundaries without passing to a different exterior. The universal matching test on the pentagon alone has five surviving states.",
-        "assessment": "The existential statement follows from COMB-KEMPE-CHOICE via the structural catalogue. The direct approach and the prescribed-class question are still open."
+        "next_action": "Find a rule for choosing or changing the class on the deletion. One equivalent test for the resulting bit is absence of constant triangles and even ambient degree sum on each equal-bit component.",
+        "assessment": "COMB-KEMPE-CHOICE proves existence using unavoidability. COMB-KEMPE-SPAN refutes fixing an arbitrary trapped class even with unlimited sums. A direct argument with a choice of class remains open."
+      },
+      {
+        "id": "GAP-COMB-KEMPE-PRESCRIBED",
+        "title": "A successful triple in every prescribed trapped class",
+        "scope": "For every simple sphere triangulation and degree-five vertex, every trapped Kempe class on the deletion supplies at most three cuts whose sum extends to a first bit of a proper four-colouring.",
+        "topic": "combinatorics",
+        "kind": "gap",
+        "status": "falsified",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "gap_kind": "mathematical",
+        "endpoint_role": "stronger_theorem",
+        "sources": [
+          {
+            "path": "combinatorics/KEMPE_SPAN.md",
+            "sha256": "69cef4f744e3097c527d1af3fd2216a855b173cad68445be00fa8f122b9a4731",
+            "locator": "Theorem (Failure of the entire span)."
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_span.py",
+            "sha256": "21dcf3d614f7200fd2ebc13fada8d4277db5a8b581be6acb47f7cf9d67f12f66",
+            "locator": "Python 3 checker"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_cuts.py",
+            "sha256": "ad7dd5cf45cc2d34e2159ea5f4c453290ddd0bb9ec401c5e7fa0a691ef83c8b6",
+            "locator": "Seed and edge data for order 142"
+          }
+        ],
+        "assessment": "Refuted by COMB-KEMPE-SPAN even for arbitrary sums at minimum degree five."
       },
       {
         "id": "SRC-COMB-FLOWER-TRANSFER",
@@ -524950,6 +525040,65 @@
             "path": "combinatorics/replay/check_kempe_winding.py",
             "sha256": "eb0a59d5df04fe14ce2369de4e14ee3eab8d1cb639862dc22e68beb829fab279",
             "locator": "Python 3 checker"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-COMB-KEMPE-SPLIT",
+        "title": "Lifting a Kempe class through a stack or a split",
+        "scope": "Stacking and the two splits at a corner with three distinct colours throughout the class preserve the class and lengths under the linear lift. A split excludes exactly the previously successful first bits constant at the corner. Stacking excludes none.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/KEMPE_SPAN.md",
+            "sha256": "69cef4f744e3097c527d1af3fd2216a855b173cad68445be00fa8f122b9a4731",
+            "locator": "Lemma (Effect of a split)."
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "SRC-COMB-KEMPE-PARITY",
+        "title": "Component parity for a bit on the sphere",
+        "scope": "With no constant triangle, the equal-bit graph of a simple sphere triangulation is bipartite exactly when every component contains evenly many vertices of odd ambient degree.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/KEMPE_SPAN.md",
+            "sha256": "69cef4f744e3097c527d1af3fd2216a855b173cad68445be00fa8f122b9a4731",
+            "locator": "Lemma (Component parity)."
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "SRC-COMB-KEMPE-SPAN",
+        "title": "Exact span and split checks on two trapped classes",
+        "scope": "From the stored 137 and 142 vertex seeds check triangle witnesses and the ten exclusions. Build both expanded triangulations, verify the rim, links, class, full colourings and failure of all 32768 lifts per graph by alternation. Check component parities separately.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_kempe_span.py",
+            "sha256": "21dcf3d614f7200fd2ebc13fada8d4277db5a8b581be6acb47f7cf9d67f12f66",
+            "locator": "Python 3 checker"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_cuts.py",
+            "sha256": "ad7dd5cf45cc2d34e2159ea5f4c453290ddd0bb9ec401c5e7fa0a691ef83c8b6",
+            "locator": "Graph and seed data, switch generation, distances and completion"
           }
         ],
         "evidence_type": "exact_certificate"
@@ -525232,7 +525381,7 @@
         "sources": [
           {
             "path": "combinatorics/KEMPE_RINGS.md",
-            "sha256": "f2e3891b9273230c7deeb0988392467301387c310149f13e5d3cb9b4d6e730a3",
+            "sha256": "eb455d31a2b1c8e00391c968e2cd69044b167c89ed75a27450bd0b8d3948110d",
             "locator": "The structural input"
           }
         ],
@@ -525250,7 +525399,7 @@
         "sources": [
           {
             "path": "combinatorics/KEMPE_RINGS.md",
-            "sha256": "f2e3891b9273230c7deeb0988392467301387c310149f13e5d3cb9b4d6e730a3",
+            "sha256": "eb455d31a2b1c8e00391c968e2cd69044b167c89ed75a27450bd0b8d3948110d",
             "locator": "The boundary operation"
           }
         ],
@@ -841082,7 +841231,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_CUTS.md",
-          "sha256": "2f5f6a6a8fc781a6a3d647f5ebaa4d76e2e30c9cd5656de32f3a80aecdd432bc",
+          "sha256": "a428b79d2d07f8dab49eff36ad6d5e1a53b8369e652a1493d0b49ace91549762",
           "locator": "Theorem (Two cuts cannot escape)."
         }
       },
@@ -841097,7 +841246,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_CUTS.md",
-          "sha256": "2f5f6a6a8fc781a6a3d647f5ebaa4d76e2e30c9cd5656de32f3a80aecdd432bc",
+          "sha256": "a428b79d2d07f8dab49eff36ad6d5e1a53b8369e652a1493d0b49ace91549762",
           "locator": "Proposition (Cuts retained on six examples)."
         }
       },
@@ -841112,7 +841261,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_CUTS.md",
-          "sha256": "2f5f6a6a8fc781a6a3d647f5ebaa4d76e2e30c9cd5656de32f3a80aecdd432bc",
+          "sha256": "a428b79d2d07f8dab49eff36ad6d5e1a53b8369e652a1493d0b49ace91549762",
           "locator": "Theorem (Forty colourings throughout the family)."
         }
       },
@@ -841128,7 +841277,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_CUTS.md",
-          "sha256": "2f5f6a6a8fc781a6a3d647f5ebaa4d76e2e30c9cd5656de32f3a80aecdd432bc",
+          "sha256": "a428b79d2d07f8dab49eff36ad6d5e1a53b8369e652a1493d0b49ace91549762",
           "locator": "Corollary (A positive contribution at 431)."
         }
       },
@@ -841419,7 +841568,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_RINGS.md",
-          "sha256": "f2e3891b9273230c7deeb0988392467301387c310149f13e5d3cb9b4d6e730a3",
+          "sha256": "eb455d31a2b1c8e00391c968e2cd69044b167c89ed75a27450bd0b8d3948110d",
           "locator": "Lemma (Intervals available in an exterior)."
         }
       },
@@ -841434,7 +841583,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_RINGS.md",
-          "sha256": "f2e3891b9273230c7deeb0988392467301387c310149f13e5d3cb9b4d6e730a3",
+          "sha256": "eb455d31a2b1c8e00391c968e2cd69044b167c89ed75a27450bd0b8d3948110d",
           "locator": "Theorem (Two intervals on 2,822 rings)."
         }
       },
@@ -841449,8 +841598,40 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_RINGS.md",
-          "sha256": "f2e3891b9273230c7deeb0988392467301387c310149f13e5d3cb9b4d6e730a3",
+          "sha256": "eb455d31a2b1c8e00391c968e2cd69044b167c89ed75a27450bd0b8d3948110d",
           "locator": "Theorem (Existence with a choice of class)."
+        }
+      },
+      {
+        "id": "RULE-COMB-KEMPE-SPAN",
+        "premises": [
+          "SRC-COMB-KEMPE-SPLIT",
+          "SRC-COMB-KEMPE-CUTS",
+          "SRC-COMB-KEMPE-SPAN"
+        ],
+        "conclusion": "COMB-KEMPE-SPAN",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/KEMPE_SPAN.md",
+          "sha256": "69cef4f744e3097c527d1af3fd2216a855b173cad68445be00fa8f122b9a4731",
+          "locator": "Theorem (Failure of the entire span)."
+        }
+      },
+      {
+        "id": "RULE-COMB-KEMPE-PROTECTION",
+        "premises": [
+          "SRC-COMB-KEMPE-SPLIT",
+          "SRC-COMB-KEMPE-CUTS",
+          "SRC-COMB-KEMPE-SPAN"
+        ],
+        "conclusion": "COMB-KEMPE-PROTECTION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/KEMPE_SPAN.md",
+          "sha256": "69cef4f744e3097c527d1af3fd2216a855b173cad68445be00fa8f122b9a4731",
+          "locator": "Proposition (Protection by triangles)."
         }
       },
       {
@@ -1015222,6 +1015403,15 @@
               "nodes": [
                 "COMB-KEMPE-WINDING"
               ]
+            },
+            {
+              "path": "combinatorics/KEMPE_SPAN.md",
+              "locator": "Proof of the theorem",
+              "role": "context",
+              "nodes": [
+                "COMB-KEMPE-SPAN",
+                "COMB-KEMPE-PROTECTION"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1015254,6 +1015444,14 @@
               "role": "context",
               "nodes": [
                 "COMB-KEMPE-WINDING"
+              ]
+            },
+            {
+              "path": "combinatorics/KEMPE_SPAN.md",
+              "locator": "Replay and scope",
+              "role": "context",
+              "nodes": [
+                "SRC-COMB-KEMPE-SPAN"
               ]
             }
           ],
@@ -1382337,7 +1382535,7 @@
         },
         {
           "path": "combinatorics/KEMPE_CUTS.md",
-          "sha256": "2f5f6a6a8fc781a6a3d647f5ebaa4d76e2e30c9cd5656de32f3a80aecdd432bc",
+          "sha256": "a428b79d2d07f8dab49eff36ad6d5e1a53b8369e652a1493d0b49ace91549762",
           "role": "evidence",
           "claims": [
             "COMB-KEMPE-LOWER",
@@ -1382350,17 +1382548,18 @@
             "SRC-COMB-KEMPE-CUTS",
             "COMB-CUTS-CODES",
             "COMB-CUTS-UNIVERSAL",
-            "COMB-KEMPE-CHOICE"
+            "COMB-KEMPE-CHOICE",
+            "COMB-KEMPE-SPAN"
           ],
           "gaps": [
             "GAP-COMB-KEMPE-TRIPLE"
           ],
-          "explanation": "Sharp lower bound for sums of cuts from one Kempe class, six exact enumerations, an all-length disk replacement argument and its ordered-pair consequence at 431. Prescribed-class existence remains open.",
+          "explanation": "Sharp lower bound for sums of cuts from one Kempe class, six exact enumerations, an all-length disk replacement argument and its ordered-pair consequence at 431. The universal prescribed-class claim fails by the span examples.",
           "statements": [
             {
               "locator": "Theorem (Two cuts cannot escape).",
               "kind": "theorem",
-              "line": 49,
+              "line": 50,
               "title": "Theorem (Two cuts cannot escape).",
               "nodes": [
                 "COMB-KEMPE-LOWER"
@@ -1382370,7 +1382569,7 @@
             {
               "locator": "Proposition (Cuts retained on six examples).",
               "kind": "proposition",
-              "line": 110,
+              "line": 111,
               "title": "Proposition (Cuts retained on six examples).",
               "nodes": [
                 "COMB-KEMPE-SIX"
@@ -1382380,7 +1382579,7 @@
             {
               "locator": "Theorem (Forty colourings throughout the family).",
               "kind": "theorem",
-              "line": 166,
+              "line": 167,
               "title": "Theorem (Forty colourings throughout the family).",
               "nodes": [
                 "COMB-KEMPE-FAMILY"
@@ -1382390,7 +1382589,7 @@
             {
               "locator": "Corollary (A positive contribution at 431).",
               "kind": "corollary",
-              "line": 252,
+              "line": 253,
               "title": "Corollary (A positive contribution at 431).",
               "nodes": [
                 "COMB-KEMPE-431"
@@ -1382621,7 +1382820,7 @@
           "gaps": [
             "GAP-COMB-KEMPE-TRIPLE"
           ],
-          "explanation": "Two explicit triple sums per consecutive short pair. The general three-cut goal remains open.",
+          "explanation": "Two explicit triple sums per consecutive short pair. The short-pair hypothesis is sufficient. No guarantee for arbitrary trapped classes follows.",
           "statements": [
             {
               "locator": "Theorem (Consecutive short cuts).",
@@ -1382879,7 +1383078,7 @@
         },
         {
           "path": "combinatorics/KEMPE_RINGS.md",
-          "sha256": "f2e3891b9273230c7deeb0988392467301387c310149f13e5d3cb9b4d6e730a3",
+          "sha256": "eb455d31a2b1c8e00391c968e2cd69044b167c89ed75a27450bd0b8d3948110d",
           "role": "evidence",
           "claims": [
             "COMB-KEMPE-INTERVALS",
@@ -1382891,12 +1383090,13 @@
             "EXT-COMB-STEINBERGER-UNAVOIDABILITY",
             "SRC-COMB-KEMPE-RINGS",
             "COMB-KEMPE-LOWER",
-            "COMB-KEMPE-WINDING"
+            "COMB-KEMPE-WINDING",
+            "COMB-KEMPE-SPAN"
           ],
           "gaps": [
             "GAP-COMB-KEMPE-TRIPLE"
           ],
-          "explanation": "Sharp two-interval budget for this family in the matching game. Induction using imported unavoidability proves existence with a free choice of class. No prescribed-class conclusion.",
+          "explanation": "Sharp two-interval budget for this family in the matching game. Induction using imported unavoidability proves existence with a free choice of class. The prescribed-class strengthening fails elsewhere.",
           "statements": [
             {
               "locator": "Lemma (Intervals available in an exterior).",
@@ -1420726,6 +1420926,82 @@
             }
           ],
           "explanation": "Positive quadrature and one assignment per rational prime. No assertion about a fixed global compatible family."
+        },
+        {
+          "path": "combinatorics/replay/check_kempe_span.py",
+          "sha256": "21dcf3d614f7200fd2ebc13fada8d4277db5a8b581be6acb47f7cf9d67f12f66",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-COMB-KEMPE-SPAN",
+            "SRC-COMB-KEMPE-CUTS"
+          ],
+          "gaps": [],
+          "explanation": "From the stored 137 and 142 vertex seeds check triangle witnesses and the ten exclusions. Build both expanded triangulations, verify the rim, links, class, full colourings and failure of all 32768 lifts per graph by alternation. Check component parities separately.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/KEMPE_SPAN.md",
+          "sha256": "69cef4f744e3097c527d1af3fd2216a855b173cad68445be00fa8f122b9a4731",
+          "role": "evidence",
+          "claims": [
+            "COMB-KEMPE-SPAN",
+            "COMB-KEMPE-PROTECTION",
+            "SRC-COMB-KEMPE-SPLIT",
+            "SRC-COMB-KEMPE-PARITY"
+          ],
+          "dependencies": [
+            "SRC-COMB-KEMPE-SPAN",
+            "SRC-COMB-KEMPE-CUTS",
+            "COMB-KEMPE-CHOICE"
+          ],
+          "gaps": [
+            "GAP-COMB-KEMPE-TRIPLE",
+            "GAP-COMB-KEMPE-PRESCRIBED"
+          ],
+          "explanation": "A split preserves the entire class and the span but may exclude successful lifts. Ten local tests eliminate all of them for one seed. Triangle witnesses protect them for another.",
+          "statements": [
+            {
+              "locator": "Theorem (Failure of the entire span).",
+              "kind": "theorem",
+              "line": 7,
+              "title": "Theorem (Failure of the entire span).",
+              "nodes": [
+                "COMB-KEMPE-SPAN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Effect of a split).",
+              "kind": "lemma",
+              "line": 60,
+              "title": "Lemma (Effect of a split).",
+              "nodes": [
+                "SRC-COMB-KEMPE-SPLIT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Component parity).",
+              "kind": "lemma",
+              "line": 190,
+              "title": "Lemma (Component parity).",
+              "nodes": [
+                "SRC-COMB-KEMPE-PARITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Protection by triangles).",
+              "kind": "proposition",
+              "line": 219,
+              "title": "Proposition (Protection by triangles).",
+              "nodes": [
+                "COMB-KEMPE-PROTECTION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
         }
       ]
     },

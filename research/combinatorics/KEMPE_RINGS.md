@@ -8,12 +8,12 @@ does not invoke the Four Colour Theorem as a premise. It is a variation
 of the classical proof by reducible configurations. The calculation
 gives a specific bound on the boundary changes within that proof.
 
-If we must **keep a prescribed class** of the graph with just the
-degree-five vertex removed, the question remains open here. The reason
-for the distinction can already be seen in a small check. For a single
-pentagon with one central vertex, five boundary states survive the
-reduction test forever. For each of the 2,822 larger configurations,
-none do. A reduction can temporarily delete a different set of vertices.
+A **prescribed class** of the graph with just the degree-five vertex
+removed [can fail even with unlimited sums](KEMPE_SPAN.md).
+For a single pentagon with one central vertex, five boundary states
+survive the reduction test forever. For each of the 2,822 larger
+configurations, none do. A reduction can temporarily delete a different
+set of vertices.
 
 ## The boundary operation
 
@@ -338,7 +338,7 @@ exterior and combines at most three second cuts there. This finishes
 the induction. Restrict its output to \(G-v\) to obtain the asserted
 class and cut. \(\square\)
 
-## What is still missing at a prescribed class
+## Why the choice of class matters
 
 The rank descent works for **every** exterior colouring at a listed
 configuration. Its exterior need not be \(G-v\). When \(v\) is among
@@ -357,12 +357,11 @@ a proof by that boundary game alone. It does not rule out using
 relationships among *different* colourings of the deletion, as in
 [the consecutive short cuts theorem](KEMPE_WINDING.md).
 
-The remaining direct question is whether every trapped class \(K\)
-on \(G-v\) admits a sum of three of its cuts that extends as a first
-bit. The [two-cut lower bound](KEMPE_CUTS.md) applies to that
-question. The present proof neither establishes nor refutes it.
-A proof avoiding the configuration catalogue would also be a separate
-advance. There is no arithmetic hypothesis in the argument here.
+For a prescribed class the [full-span counterexamples](KEMPE_SPAN.md)
+exclude every sum, even when the second coordinate is unrestricted.
+The remaining direct question is how to choose a successful class at
+the given deletion without the configuration catalogue. There is no
+arithmetic hypothesis in the argument here.
 
 ## Data, comparison and replay
 

@@ -131291,6 +131291,8 @@ With consecutive prime columns in the 431 graph and independently sampled row pr
 
 The two deterministic prime constructions at 431 attain limiting rate log₂(4/3)/2. Classical density suffices for termination. Polynomial prime sizes use the 31/32 zero-free region and quantitative Chebotarev. Both selection algorithms take exponential time.
 
+At a degree-five deletion a class can be chosen by the configuration proof. A prescribed trapped class can lose every first bit in its span, even at minimum degree five.
+
 ### COMB-PETERSEN-52
 
 [Rigidity of the two Petersen counterexamples of order 52](../unpublished/petersen-rigidity/main.tex)
@@ -133031,6 +133033,34 @@ The two deterministic prime constructions at 431 attain limiting rate log₂(4/3
 
 **Verification limits:** Variant of the discharging and reducibility proof. No invocation of the Four Colour Theorem as a premise. The structural discharging computation is imported, not rerun. Internal only.
 
+### COMB-KEMPE-SPAN
+
+[A trapped Kempe class can lose its entire span](combinatorics/KEMPE_SPAN.md)
+
+**Exact scope:** Four-colourable sphere triangulations on 237 and 307 vertices have a degree-five deletion with a trapped class of size twenty. No first bit of a full colouring restricts into its rank-14 span. Both have only facial triangles. Minimum degree five holds at order 307. The obstruction persists at all orders from 237 by stacking and at orders 307+9k with minimum degree five by splitting.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal CPython 3.12.3 replay checks both graphs, all switches, every binary sum with both lifts, and full colourings. The unbounded extensions use the written split lemma.
+
+### COMB-KEMPE-PROTECTION
+
+[Triangles can protect every successful first cut under splitting](combinatorics/KEMPE_SPAN.md)
+
+**Exact scope:** If every pair of edge differences distinct in each class member occurs together on a disk triangle, stacking and the permitted splits preserve all successful first cuts and their second bits through arbitrary finite sequences. The 137-vertex first seed satisfies this condition.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal CPython 3.12.3 replay checks all 90 compatible pairs among 45 differences and the twenty successes on the 137-vertex seed. Iteration follows by the written argument.
+
 ### COMB-SPLIT-SPECTRUM-GLUING
 
 [Two bounds for gluing split witnesses](combinatorics/SPLIT_SPECTRUM.md)
@@ -133206,6 +133236,7 @@ The two deterministic prime constructions at 431 attain limiting rate log₂(4/3
 | COMB-BINARY-BAD-PAIR-INDEPENDENCE | claim | proved / complete | For k≥64 and n=ceil((2k−log₂ k+1)/log₂(4/3)), a uniform binary k by n matrix has rank k and linearly independent endpoint occurrences over all unordered disjoint pairs of distinct nonzero messages with positive probability and with failure probability at most (6), exponentially small in k. The pair count divided by its mean tends to one in probability. | [combinatorics/BINARY_ONE_COLUMN.md](combinatorics/BINARY_ONE_COLUMN.md): Counting dependent families and Summing the probabilities, (2)–(6) and variance estimate |
 | COMB-BINARY-MINIMAL-SPANS | claim | proved / partial | In a rank-k generator matrix of a minimal binary code, for each nonzero word the columns on its support span the entire space and the columns off its support span a hyperplane. Each nonzero weight lies between k and n−k+1. | [../unpublished/universal-binary-codes/main.tex](../unpublished/universal-binary-codes/main.tex): Section 4, proof of Lemma 4.2, the support and zero columns; [combinatorics/THETA_DIMENSION_TEN.md](combinatorics/THETA_DIMENSION_TEN.md): Section 1, the two spanning conditions |
 | COMB-BINARY-RADIUS-28 | claim | proved / partial | Every even binary linear code of length 28, dimension ten and distance at least ten containing the all-ones vector has covering radius at most eight. | [combinatorics/THETA_DIMENSION_TEN.md](combinatorics/THETA_DIMENSION_TEN.md): Section 2, covering radius by two shortenings and coset enumeration; [combinatorics/replay/check_binary_ten.cpp](combinatorics/replay/check_binary_ten.cpp): Seed, run and check24 including the final coset test |
+| GAP-COMB-KEMPE-PRESCRIBED | gap | falsified / complete | For every simple sphere triangulation and degree-five vertex, every trapped Kempe class on the deletion supplies at most three cuts whose sum extends to a first bit of a proper four-colouring. | [combinatorics/KEMPE_SPAN.md](combinatorics/KEMPE_SPAN.md): Theorem (Failure of the entire span).; [combinatorics/replay/check_kempe_span.py](combinatorics/replay/check_kempe_span.py): Python 3 checker; [combinatorics/replay/check_kempe_cuts.py](combinatorics/replay/check_kempe_cuts.py): Seed and edge data for order 142 |
 | GAP-COMB-THETA-SHARP-TUPLES | gap | open / partial | For every fixed t>=2 and every prescribed list with the fixed theta multipliers, does the number of ordered tuples of diameter at most lambda times the mean gap satisfy the liminf lower bound (3) of THETA_CONSECUTIVE with a positive constant independent of lambda along arbitrarily small fixed lambda? | [combinatorics/THETA_SHORT_TUPLES.md](combinatorics/THETA_SHORT_TUPLES.md): What the sharper estimate would cost |
 | GAP-COMB-THETA-SIGNED-TESTS | gap | open / partial | For each fixed t>=2 with the same code, multipliers and residue, can one choose a fixed J as in the one-span theorem so that its simultaneous inequalities (2) hold at arbitrarily large X? | [combinatorics/THETA_SHORT_TUPLES.md](combinatorics/THETA_SHORT_TUPLES.md): Theorem (Finite signed tests at one span). |
 | COMB-UBC-MATCHINGS | claim | proved / partial | On even sets of transposition primes at 431, insert 3 exactly when the product is 1 modulo 4. The divided coefficient reads the corresponding principal determinant. New adjacency columns are uniform also within compatible fixed progressions in either residue class. | [../unpublished/universal-binary-codes/main.tex](../unpublished/universal-binary-codes/main.tex): thm:graph, Sections 2 and 6 |
@@ -133216,7 +133247,7 @@ The two deterministic prime constructions at 431 attain limiting rate log₂(4/3
 
 ### Topic obligations
 
-- **GAP-COMB-KEMPE-TRIPLE** (mathematical; open): Without using the Four Colour Theorem, prove that at a degree-five vertex of a simple sphere triangulation with four-colourable deletion, some Kempe class supplies at most three cuts whose sum lifts to a first bit with bipartite equal-bit graph. The stronger version asks this of each trapped class.
+- **GAP-COMB-KEMPE-TRIPLE** (mathematical; open): Without invoking the Four Colour Theorem or a catalogue of unavoidable configurations, give a direct argument at a degree-five vertex of a simple sphere triangulation with four-colourable deletion finding some Kempe class and at most three of its cuts whose sum lifts to a first bit with bipartite equal-bit graph.
 - **GAP-COMB-CODE-LINEAR-CUBE** (mathematical; open): Can O(m+1) distinct primes in disjoint blocks realise all the prescribed elementary groups simultaneously at rank zero on the full cube for every length-m code?
 - **VERIFY-COMB-CODE-LOCAL-PAIRINGS** (verification; open): Independently check the reference curve and local lifts in (3)–(6), the disappearance of quadratic terms on new left coordinates and the noncircular construction (7).
 - **GAP-COMB-THETA-CONSECUTIVE** (mathematical; open): With the same fixed theta multipliers for a nontrivial code and one fixed eligible residue modulo 1724, does every ordered list of arbitrary finite length occur on consecutive primes of that class?
@@ -133225,7 +133256,7 @@ The two deterministic prime constructions at 431 attain limiting rate log₂(4/3
 
 Tracked obligations from the catalogue:
 
-- **GAP-COMB-KEMPE-TRIPLE — mathematical; open.** [Can the direct three-cut method work at the given degree-five deletion without an unavoidable set? In particular, can every prescribed trapped class supply a successful triple? Existence with a free choice of class follows via Steinberger unavoidability.](combinatorics/KEMPE_RINGS.md)
+- **GAP-COMB-KEMPE-TRIPLE — mathematical; open.** [Can one choose a class directly at a degree-five deletion and find a successful sum of at most three cuts without an unavoidable set? A prescribed class can fail even with arbitrary sums.](combinatorics/KEMPE_SPAN.md)
 - **GAP-COMB-CODE-LINEAR-CUBE — mathematical; open.** [Can O(m+1) distinct primes in disjoint blocks realise all the prescribed elementary groups simultaneously at rank zero on the full cube for every length-m code?](combinatorics/CODE_L_VALUES.md)
 - **VERIFY-COMB-CODE-LOCAL-PAIRINGS — verification; open.** [Independently check the reference curve and local lifts in (3)–(6), the disappearance of quadratic terms on new left coordinates and the noncircular construction (7).](combinatorics/CODE_L_VALUES.md)
 - **GAP-COMB-THETA-CONSECUTIVE — mathematical; open.** [With the same fixed theta multipliers for a nontrivial code and one fixed eligible residue modulo 1724, does every ordered list of arbitrary finite length occur on consecutive primes of that class?](combinatorics/THETA_CONSECUTIVE.md)

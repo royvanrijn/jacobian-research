@@ -7,13 +7,14 @@ The question here is how much of a trapped class can be reused.
 
 Take one binary coordinate from each of three colourings in the class,
 add them over \(\mathbb F_2\), and solve a linear system for the other
-coordinate. **Three is best possible.** Fewer never suffice for a trapped
-class on a triangulated disk containing a triangle. Three work on each of the six specified
+coordinate. **Three is sharp on these examples.** Fewer never
+suffice for a trapped class when every disk edge belongs to a triangle.
+Three work on each of the six specified
 examples below and on the whole family of order \(81+6k\). In this
 family even the full linear span of the class cannot supply both
 coordinates. The argument uses no Four Colour Theorem. The [ring argument](KEMPE_RINGS.md)
 settles existence with a free choice of class using unavoidability.
-The question for a prescribed trapped class remains open here.
+A [prescribed class can fail even with unlimited sums](KEMPE_SPAN.md).
 
 ## Keeping one coordinate
 
@@ -286,8 +287,9 @@ solvable on the full graph, with some choice of bit at the deleted
 vertex. The [two-interval argument](KEMPE_RINGS.md) proves this
 existence using Steinberger’s structural theorem. It selects a class
 by restricting a full colouring. A direct argument at the given
-deleted vertex and the stronger demand that every trapped class
-supply such a triple remain open here.
+deleted vertex without the catalogue remains open here. The stronger
+demand that every trapped class supply such a triple is
+[false even for sums of arbitrary length](KEMPE_SPAN.md).
 
 Indeed, augment a simple plane graph on at least four vertices to a
 triangulation and induct on the number of vertices. Euler's formula
@@ -303,7 +305,7 @@ The examples here have other classes which already extend. They test
 a method for leaving a specific trapped class. No argument here forces
 a successful sum for an arbitrary disk. In particular the arithmetic
 realisation supplies no extra restriction on the binary cut space.
-An approach using the span must allow the second class to leave it.
+A general approach must allow the choice of a different class.
 
 ## Reproduction and sources
 

@@ -132,6 +132,8 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Boundary intervals available with a fixed first cut | Internal result | proved | [Source](KEMPE_RINGS.md) |
 | Two intervals suffice on every Steinberger ring | Internal result | proved | [Source](KEMPE_RINGS.md) |
 | Existence of a successful cut when the Kempe class may be chosen | Internal result | proved | [Source](KEMPE_RINGS.md) |
+| A trapped Kempe class can lose its entire span | Internal result | proved | [Source](KEMPE_SPAN.md) |
+| Triangles can protect every successful first cut under splitting | Internal result | proved | [Source](KEMPE_SPAN.md) |
 | Two bounds for gluing split witnesses | Internal result | proved | [Source](SPLIT_SPECTRUM.md) |
 | Every dimension from three to ten on one snark | Internal result | proved | [Source](SPLIT_SPECTRUM.md) |
 | All alignments for a fixed list of local matching data | Internal result | proved | [Source](SPLIT_SPECTRUM.md) |
@@ -170,10 +172,11 @@ Scope limits:
 - The dimension-eleven minimum lies between 33 and 35. Length 33 requires an odd word. Below 35 a projective example must have trivial coordinate automorphism group.
 - With consecutive prime columns in the 431 graph and independently sampled row primes, the threshold for eventual minimality is log₂(4/3)/2. At equality the limiting relative minimum intersection is zero. This uses the imported Dedekind ERH theorem.
 - The two deterministic prime constructions at 431 attain limiting rate log₂(4/3)/2. Classical density suffices for termination. Polynomial prime sizes use the 31/32 zero-free region and quantitative Chebotarev. Both selection algorithms take exponential time.
+- At a degree-five deletion a class can be chosen by the configuration proof. A prescribed trapped class can lose every first bit in its span, even at minimum degree five.
 
 Tracked obligations (computed states):
 
-- **mathematical / open:** [Can the direct three-cut method work at the given degree-five deletion without an unavoidable set? In particular, can every prescribed trapped class supply a successful triple? Existence with a free choice of class follows via Steinberger unavoidability.](KEMPE_RINGS.md) — GAP-COMB-KEMPE-TRIPLE
+- **mathematical / open:** [Can one choose a class directly at a degree-five deletion and find a successful sum of at most three cuts without an unavoidable set? A prescribed class can fail even with arbitrary sums.](KEMPE_SPAN.md) — GAP-COMB-KEMPE-TRIPLE
 - **mathematical / open:** [Can O(m+1) distinct primes in disjoint blocks realise all the prescribed elementary groups simultaneously at rank zero on the full cube for every length-m code?](CODE_L_VALUES.md) — GAP-COMB-CODE-LINEAR-CUBE
 - **verification / open:** [Independently check the reference curve and local lifts in (3)–(6), the disappearance of quadratic terms on new left coordinates and the noncircular construction (7).](CODE_L_VALUES.md) — VERIFY-COMB-CODE-LOCAL-PAIRINGS
 - **mathematical / open:** [With the same fixed theta multipliers for a nontrivial code and one fixed eligible residue modulo 1724, does every ordered list of arbitrary finite length occur on consecutive primes of that class?](THETA_CONSECUTIVE.md) — GAP-COMB-THETA-CONSECUTIVE
