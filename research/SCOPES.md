@@ -71897,7 +71897,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 466 open; 106 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 467 open; 106 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -72609,7 +72609,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** For the 431 twists with four transpositions and sole edge pq, the eighth law is conditional on short character sums and takes the q limit before the p limit. The common box and the full geometric law remain open. The unconditional common-box eighth laws use either one split place supplying both marks or a plane at two with a transposition edge and two three-cycles. With the plane at two and only eligible three-cycles, uniform subsets of a single interval give the full geometric law and rank-zero proportion tending to one when both the selected and omitted counts grow.
 
-**Authored scope assessment:** For uniform products of k primes in one interval, k→∞, the 431 twists of either sign have the full alternating Selmer law for k=X^{o(1)} without RH, and for k=o(√X/(log X)²) under Dedekind ERH. The low-corank converse gives both rank densities. In the subpower range elliptic RH then gives every fixed positive analytic rank moment 1/2. With fixed symmetric-square nonvanishing, all fixed orthogonal densities hold up to total Fourier support 1/2. Joint Selmer and zero laws have separate support and input requirements. For 431, Taylor supplies the symmetric-square input unconditionally. Under elliptic RH unrestricted densities are equivalent to a real shift estimate. Termwise absolute values fail exponentially for density one of the subset sizes beyond half support, unconditionally. The signed problem reduces under Dedekind ERH to balanced products on open bands above 1/2. Elliptic RH gives odd-sign lower bounds at separated frequencies and, with strong elliptic BSD, the signed asymptotic on moving bands of exponential width. Fixed exterior tests remain open. The model is determined by raw statistics at half bandwidth, sharply. Under elliptic RH it suffices to prove all mixed moments with each coordinate below 1/2. Under both RH inputs, balanced coefficient reflection shortens the one-level reduction below one. Growing mixed moments approach total support one with shrinking individual bands under (D), (E) and fixed symmetric-square RH. Under (E), resampling and translated averages give partial box estimates. One-sided upper bounds on sparse blocks of orders suffice for the fixed box and remain open.
+**Authored scope assessment:** For uniform products of k primes in one interval, k→∞, the 431 twists of either sign have the full alternating Selmer law for k=X^{o(1)} without RH, and for k=o(√X/(log X)²) under Dedekind ERH. The low-corank converse gives both rank densities. In the subpower range elliptic RH then gives every fixed positive analytic rank moment 1/2. With fixed symmetric-square nonvanishing, all fixed orthogonal densities hold up to total Fourier support 1/2. Joint Selmer and zero laws have separate support and input requirements. For 431, Taylor supplies the symmetric-square input unconditionally. Under elliptic RH unrestricted densities are equivalent to a real shift estimate. Termwise absolute values fail exponentially for density one of the subset sizes beyond half support, unconditionally. The signed problem reduces under Dedekind ERH to balanced products on open bands above 1/2. Elliptic RH gives odd-sign lower bounds at separated frequencies and, with strong elliptic BSD, the signed asymptotic on moving bands of exponential width. Fixed exterior tests remain open. The model is determined by raw statistics at half bandwidth, sharply. Under elliptic RH it suffices to prove all mixed moments with each coordinate below 1/2. Under elliptic RH alone, balanced coefficient reflection shortens the one-level reduction below one. Growing mixed moments approach total support one with shrinking individual bands under (D), (E) and fixed symmetric-square RH. Under (E), resampling and translated averages give partial box estimates. One-sided upper bounds on sparse blocks of orders suffice for the fixed box and remain open.
 
 **Authored scope assessment:** For every fixed (C13) cutoff and window, the pooled real remainder equals a signed Dirichlet moment (C20) or a second cusp sum (C22) up to a power saving. Conductors below T^(1/2−α) save a power for fixed 0<α<1/10. The exchanged cuspidal terms obey (C25). The one-sided sign (C14) remains open. Internal written reduction using the two cusp expansions, the full ternary polar term and even characters including induced ones. No lower bound on the retained sum or independent verification.
 
@@ -72621,7 +72621,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** For a relative density-one set of zero two-Selmer bases at 431, the pairs of a fixed sample in one cell at Y=d have independent limiting two-primary groups (ℤ/2^j)² with probabilities 2^(−j−1) for j≥0. All sampled ranks are zero with probability tending to one. The explicit growing sample range applies to fixed depth. The individual fixed-base limit remains open.
 
-**Authored scope assessment:** For 431 twisted by k→∞ interval primes with k=X^{o(1)}, the normalized prime sum is Gaussian independently of the full marked two-power Selmer tower. Under elliptic RH the shifted laws, central upper tails and a quarter-Gaussian lower bound for odd derivative intervals follow. The central joint laws are equivalent to one sign-averaged upper estimate on O(log L) translated prime bands. This estimate and the shrinking ratio limit remain open. The half-support laws alone permit sharp nonzero ratio losses.
+**Authored scope assessment:** For 431 twisted by k→∞ interval primes with k=X^{o(1)}, the normalized prime sum is Gaussian independently of the full marked two-power Selmer tower. Under elliptic RH the shifted laws, central upper tails and a quarter-Gaussian lower bound for odd derivative intervals follow. The central joint laws are equivalent to one sign-averaged upper estimate on O(log L) translated prime bands. This estimate and the shrinking ratio limit remain open. The half-support laws alone permit sharp nonzero ratio losses. At even sign the three-quarter test reduces to two and three factors under elliptic RH. The upper bound 11/6 needed for a factor 1/12 remains open. Reflection models have an excess even strictly inside the band.
 
 **Authored scope assessment:** At 431 the first pairings on all even subproducts have the affine law (1) on the induced kernels, with exact relations including an odd sum on the Petersen graph. Given six active pair groups in the growing-base limit, the four-prime twist has independent uniform forms on successive radicals. Higher tests in the kernel of (4) for larger samples remain open.
 
@@ -117863,33 +117863,47 @@ Tracked obligations from the catalogue:
 
 [Reflection for balanced products of ordinary and inverse coefficients](arithmetic/HECKE_DYADIC_BALANCE.md)
 
-**Exact scope:** For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, separately by root sign, under Dedekind ERH and elliptic RH every fixed smooth sum with equally many ordinary and inverse factors has bounded fixed moment norms and obeys signed reflection in each ordinary log coordinate with error O(1/log X), with no relative length restriction.
+**Exact scope:** For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, separately by root sign, under elliptic RH every fixed smooth sum with equally many ordinary and inverse factors has bounded fixed moment norms and obeys signed reflection in each ordinary log coordinate with error O(1/log X), with no relative length restriction.
 
 **Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** Dedekind ERH (OpenAI, 11 December 2026, Theorem 1.1) (open); Elliptic RH (OpenAI, 19 December 2026, Theorem 1.1) (open).
+**Current blockers:** Elliptic RH (OpenAI, 19 December 2026, Theorem 1.1) (open).
 
-**Conditional assumptions:** Dedekind ERH (OpenAI, 11 December 2026, Theorem 1.1); Elliptic RH (OpenAI, 19 December 2026, Theorem 1.1).
+**Conditional assumptions:** Elliptic RH (OpenAI, 19 December 2026, Theorem 1.1).
 
-**Verification limits:** Control normalized ratios on contours with increasing real part by a short prime moment bound and zero counts. Sum the exceptional tails after Mellin inversion.
+**Verification limits:** Use the quadratic large sieve for growing prime moments, retaining paired variances. Bound normalized ratios on moving contours before inversion.
+
+### ARITH-HECKE-DYADIC-SIGNED-SMALL-KERNELS
+
+[Small squarefree kernels in a separated coefficient sum](arithmetic/HECKE_DYADIC_BALANCE.md)
+
+**Exact scope:** For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, L=2k log X, on either sign, the smooth inverse and ordinary coefficient sum with v−u≥β>0, u+v≤1 and squarefree kernel outside {2,431} at most exp((1/2−ε)L) is exponentially small in mean for fixed 0<ε<1/64, even with a fixed polynomial in G_D. No RH input.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Shift the fixed symmetric square series at prescribed kernel, then use the real large sieve for the larger kernels. The kernel cutoff is on the coefficient product before including the polynomial.
 
 ### ARITH-HECKE-DYADIC-SIGNED-SHORTENING
 
 [Shorter factors in the signed one-level criterion](arithmetic/HECKE_DYADIC_BALANCE.md)
 
-**Exact scope:** For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, separately by root sign, under (D) and (E) the signed criterion on each patch inside (1/2,1) needs only two or four factors with each log coordinate ≤1/2+ε. The remaining signed sum is open.
+**Exact scope:** For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, separately by root sign, under (E) the signed criterion on each patch inside (1/2,1) needs only two or four factors with each log coordinate ≤1/2+ε. The remaining signed sum is open.
 
 **Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** Dedekind ERH (OpenAI, 11 December 2026, Theorem 1.1) (open); Elliptic RH (OpenAI, 19 December 2026, Theorem 1.1) (open).
+**Current blockers:** Elliptic RH (OpenAI, 19 December 2026, Theorem 1.1) (open).
 
-**Conditional assumptions:** Dedekind ERH (OpenAI, 11 December 2026, Theorem 1.1); Elliptic RH (OpenAI, 19 December 2026, Theorem 1.1).
+**Conditional assumptions:** Elliptic RH (OpenAI, 19 December 2026, Theorem 1.1).
 
-**Verification limits:** Smooth the inverse cutoff, then reflect any ordinary coordinate above 1/2+ε with both diagonals exponentially small.
+**Verification limits:** Use the exact convolution part of S(11). After reflection every kernel of the short-complement term lies below half support. Fold the remaining long ordinary coordinates.
 
 ### ARITH-HECKE-DYADIC-ZERO-SPARSE-BLOCKS
 
@@ -118076,6 +118090,52 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Mix the two reflection projections and compensate their means on an alternating lattice. At most one parity-dependent cumulant survives within the bandwidth budget before averaging.
+
+### ARITH-HECKE-DYADIC-LOG-REFLECTED-MODELS
+
+[Obstructions at the edge and inside the three-quarter band](arithmetic/HECKE_DYADIC_LOG_MODELS.md)
+
+**Exact scope:** Two even polynomial models match restricted moments through total support 1/2, reciprocity, smooth ratio bounds and limiting Gaussian diagonals. Their excesses over 11/6 for squared sinc at bandwidth 3/4 are 8/9 from frequency 1/2 and 8/27 from 2/3. No interval-prime character realization is asserted.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Check finite trace moments below total index 2N, the fixed-line ratio bound and Gaussian subtraction before imposing cyclic relations.
+
+### ARITH-HECKE-DYADIC-LOG-TRIANGLE-BOUNDS
+
+[How much error the even central intervals allow](arithmetic/HECKE_DYADIC_TRIANGLE.md)
+
+**Exact scope:** For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, L=2k log X, under (E), the conditional squared-sinc excess Δ_I over 11/6 at bandwidth 3/4 is at most 8/9. A common upper bound below 320/1719 would give positive even interval proportions. A nonpositive excess would give a lower factor 1/12 and the marked-event subtraction in (3). Neither sufficient estimate is proved.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Elliptic RH (OpenAI, 19 December 2026, Theorem 1.1) (open).
+
+**Conditional assumptions:** Elliptic RH (OpenAI, 19 December 2026, Theorem 1.1).
+
+**Verification limits:** Condition all fixed restricted moments on the Gaussian prime interval. Use a random nonnegative test with a correction of total bandwidth 1/8. Only the long square is unknown.
+
+### ARITH-HECKE-DYADIC-LOG-TRIANGLE-FOLD
+
+[A signed three-quarter test with at most three factors](arithmetic/HECKE_DYADIC_TRIANGLE.md)
+
+**Exact scope:** For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, L=2k log X, under (E), the upper estimate Δ_I≤0 for every even-sign prime-sum interval is equivalent to (9). The residual uses kernels above exp((1/2−ε)L), two coordinates bounded by 3/8+ε and 1/2+ε in the pair, and three bounded by 3/8+ε in the triple. The estimate itself is open.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Elliptic RH (OpenAI, 19 December 2026, Theorem 1.1) (open).
+
+**Conditional assumptions:** Elliptic RH (OpenAI, 19 December 2026, Theorem 1.1).
+
+**Verification limits:** Truncate both the inverse and the logarithmic derivative. Reflect only the pair, removing discarded kernels on both changed pieces. Preserve frequency 1/2 in smoothing.
 
 ### ARITH-HECKE-FOUR-JOINT
 
@@ -130236,6 +130296,7 @@ Tracked obligations from the catalogue:
 | ARITH-QUADRATIC-TEN-ISOGENY | claim | proved / partial | Over K = Q(√2740223761) quotient the specified Voznyy curve E by its rational subgroup of order ten to get A. Both prime forward Selmer groups vanish. The quotient is onto on K-points and identifies Sha(E/K) with 10 Sha(A/K). For rank r the two and five dimensions of Sha(A/K)[10] are 9−r and 11−r, with all binary classes fixed and two positive dimensions at five. At least 234,360 classes have exact period ten, at least 360 of these are fixed, and none of period ten restricts from rational Sha. Sel_10 is C2^10 ⊕ C5^11 and Sel_(2^a) is C_(2^a)^5 ⊕ C2^5 for all a ≥ 1. No finiteness input. | [arithmetic/QUADRATIC_TEN_ISOGENY.md](arithmetic/QUADRATIC_TEN_ISOGENY.md): The local ratios through The full tower at two |
 | ARITH-QUADRATIC-TEN-TORSION-RANK | claim | proved / partial | For the same explicit model over Q(√2740223761), using the cited finiteness theorem for the rational twist, the rank is 3 + 2 = 5 and all three 2-primary Tate–Shafarevich groups vanish. The quartic of class −6651218 has a rational point. Neither a height nor identity with the model used in the personal communications is asserted. | [arithmetic/QUADRATIC_TEN_TORSION_DESCENT.md](arithmetic/QUADRATIC_TEN_TORSION_DESCENT.md): Coranks, finite levels and rational points and A covering for the missing direction |
 | ARITH-GENUS-THREE-HG11-FIVE-INTEGRAL-TWO-TORSION-BOUND | claim | proved / partial | For a rational HG11 parameter integral at5, the displayed septic has smooth reduction only for a=1 mod5. It factors there as irreducible degrees2+5, so J(F5)[2] has dimension1 and rational two-rank is at most1. Dropping only the modulo37 condition cannot yield [6,6]. Singular reduction of this particular model at5 and parameters with5 in the denominator remain outside this restriction. | [arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md](arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md): HG11: five-integral parameter restriction after the theorem; [arithmetic/verify_genus_three_two_norm_family.py](arithmetic/verify_genus_three_two_norm_family.py): All five residue classes and irreducible quadratic/quintic factorization |
+| ARITH-HECKE-DYADIC-SIGNED-INVERSE-PAIR | claim | conditional / partial | For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, separately by root sign, under (E) the nondiagonal sum with test ρ(v)F(1+u−v) tends to wF(0) in fixed moment norms. The two and four factor tests in (9) satisfy signed reflection modulo o(1). | [arithmetic/HECKE_DYADIC_BALANCE.md](arithmetic/HECKE_DYADIC_BALANCE.md): A signed evaluation, (7)–(9); [arithmetic/HECKE_DYADIC_SIGNED.md](arithmetic/HECKE_DYADIC_SIGNED.md): Original diagonal calculation S(8) only |
 | ARITH-ERDOS943-ASYMMETRIC-HEIGHT | claim | proved / partial | For uP+vQ=N as in (7a), with positive integral P<=X and positive square-full Q, either the count is bounded or max Q/G <= (2X rad(G))^O(1) where G=gcd(u,N). Three marked lines or sharp five-term abc suffice. | [arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md](arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md): Only one input bounded, two endpoints as fixed factors and (7b) |
 | ARITH-D5-IMAGINARY-ARBITRARY-CONDUCTOR-COUNT | claim | conditional / partial | With imaginary quadratic subfield and arbitrary relative ramification, the counts in degree 5 and regular degree 10 are respectively of order Y^(1/2), Y^(1/5), without epsilon. The unramified subfamilies have leading constants 3/(4 pi^2). | [arithmetic/GENERALIZED_DIHEDRAL_COUNTS_FROM_QUADRATIC_TORSION.md](arithmetic/GENERALIZED_DIHEDRAL_COUNTS_FROM_QUADRATIC_TORSION.md): The dihedral quintic count |
 | ARITH-ABC-SPLIT-QUARTIC-CYCLIC-ORDER-DISCRIMINANT-LOSS | claim | proved / partial | On full-degree cyclic fibres the finite order–field discriminant difference outside S is sum_p ((1−1/k)m_p−1+gcd(k,m_p)/k) log p and can be proportional to log u on an explicit primitive family. The archimedean diagonal term is (1−1/k)log(u/s)+O(1). Combined with K7 this yields the arithmetic-discriminant inequality without constraining the field-discriminant deficit for such fibres. | [arithmetic/ABC_SQUAREFREE_KERNEL_PROJECTIVE_LOCKS.md](arithmetic/ABC_SQUAREFREE_KERNEL_PROJECTIVE_LOCKS.md): The normalization cost in the arithmetic discriminant |
@@ -130637,7 +130698,6 @@ Tracked obligations from the catalogue:
 | ARITH-ABC-COHERENT-NORM-FROBENIUS-CLASS-LABEL-COST | claim | proved / partial | For imaginary quadratic K with D<-4, conductor f coprime to 6D, and a prime divisors of f split in the reflected quadratic field, the kernel of the first color map on Cl(K)[3] has size h_0>=\|Cl(K)[3]\|/3^a. It supplies (h_0-1)(h_0-3) independent ordered pairs as soon as h_0>=9, whose four lines pass all the prescribed first-color tests. In polynomial conductor ranges on polynomially large torsion groups the loss in class-pair counts is subpower. This concerns class labels before matching any prime norms. | [arithmetic/ABC_COHERENT_NORM_RING_CLASS_RESIDUES.md](arithmetic/ABC_COHERENT_NORM_RING_CLASS_RESIDUES.md): Cost of the Frobenius conditions on class labels |
 | ARITH-WEIERSTRASS-SMALL-FACTORS-MIRROR-RANK-PAIR-COUNT | claim | proved / partial | With all factors of the odd-degree polynomial of degree at most six, W2 gives ≫ X^(1/(g+1)) pairs. Distinct imaginary quadratic K of absolute fundamental discriminant <=X paired with real k=K mirrored by -3, \|disc k\|<=3X. Both class 3-ranks >=r, with an everywhere unramified elementary rank-r quotient split over S on the real side. Any fixed W1 prescriptions on K. | [arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md](arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md): Theorem W2, final paragraph, signed cone in the positive-coordinate theorem |
 | ARITH-HECKE-DYADIC-SIGNED-EDGE | claim | conditional / partial | For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, under (D) and (E), given (1) on the open patches of (11), one further bump nonzero at 1/2 suffices for the unrestricted one-level law, separately by sign. | [arithmetic/HECKE_DYADIC_SIGNED.md](arithmetic/HECKE_DYADIC_SIGNED.md): The possible edge term |
-| ARITH-HECKE-DYADIC-SIGNED-INVERSE-PAIR | claim | conditional / partial | For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, separately by root sign, under (D) and (E) the nondiagonal sum with test ρ(v)F(1+u−v) tends to wF(0) in fixed moment norms. The two and four factor tests in (9) satisfy signed reflection modulo o(1). | [arithmetic/HECKE_DYADIC_BALANCE.md](arithmetic/HECKE_DYADIC_BALANCE.md): A signed evaluation, (7)–(9) |
 | ARITH-MS-EXACT-THM-MINUS7-EXACT | claim | proved / partial | Exact -7 core sumset excludes only11,29 among7-unit targets; primitive sumset excludes7,77,203 among49-unit targets. Every eligible N>=2^69 has at leastN^(2/3)/20000 ordered numerical-value pairs. | [../results/eisenstein-restricted-prime-sums/sections/minus7-exact.tex](../results/eisenstein-restricted-prime-sums/sections/minus7-exact.tex): thm:minus7-exact |
 | ARITH-MS-EXACT-THM-MINUS11 | claim | proved / partial | Exact -11 core sumset is every even11-unit target>=2, and primitive self-sumset is every even target>=2 not divisible121; all finite, interval, infinite and descent ranges are covered. | [../results/eisenstein-restricted-prime-sums/sections/minus11-exact.tex](../results/eisenstein-restricted-prime-sums/sections/minus11-exact.tex): thm:minus11 |
 | ARITH-MS-EXACT-THM-MINUS8-EXACT | claim | proved / partial | Exact -8 core identities C+C={evenN>=2:8 not dividingN}, C+2C={oddN>=3}; primitive self-sums are exactlyN>=2 with16 not dividingN. Numerical pair lower boundN^(2/3)/4800 at every eligibleN>=2^78. | [../results/eisenstein-restricted-prime-sums/sections/minus8-exact.tex](../results/eisenstein-restricted-prime-sums/sections/minus8-exact.tex): thm:minus8-exact |
@@ -131601,6 +131661,7 @@ Tracked obligations from the catalogue:
 | ARITH-ABC-EXACT-VALUATION-RAYS | claim | proved / partial | On each collinear repeat ray, a prime dividing a free power factor on either copy lies in the intersection of their exact valuation groups, outside a fixed finite exceptional set. The minimum retained index in the intersection is the fullness of the ray multiplier, with seven for the tail. Disjoint groups leave only subpolynomially many multipliers. Both modular and short-strip counts yield affine branches. | [arithmetic/ABC_OMITTED_COORDINATE_GRAPH.md](arithmetic/ABC_OMITTED_COORDINATE_GRAPH.md): Exact valuation support in a mixed residue ray |
 | ARITH-ABC-SLICED-DIFFERENT-POWER-REPEAT-LATTICE | claim | proved / partial | With lifted root exponents rho1 and rho2 and lock exponent w>max(rho1,rho2), put t=rho1+rho2−w. A reduced-basis slicing and the affine rectangle bound improve the rank-two arm to t/2+min(r1/Q,r2/P). The collinear arm is unchanged. An exact unit profile improves the best same-lock unsliced cap 1073/2000 to 641/1200. | [arithmetic/ABC_OMITTED_COORDINATE_GRAPH.md](arithmetic/ABC_OMITTED_COORDINATE_GRAPH.md): Slicing the rank-two lattice for unequal lifted powers |
 | ARITH-MIXED-FIELD-REFINED-23-56-EXAMPLES | claim | proved / partial | Relative errors are O(ell^(7/6)/L^(1/3)) for minus23/Gaussian, O(ell^(1/8)/L^(1/4)) for minus56/Gaussian, and O(ell^(1/4)/L^(1/4)) for minus56/minus7. The last is a concrete failure of unconditional density halving. Minus23/Gaussian has an admissible attaining primorial sequence with J12=1, showing the product cannot be absorbed into a larger shadow-count normalization. | [arithmetic/PRIMITIVE_NORM_TARGET_FACTOR_REFINEMENT.md](arithmetic/PRIMITIVE_NORM_TARGET_FACTOR_REFINEMENT.md): Section6, three comparisons and normalization obstruction |
+| GAP-ARITH-HECKE-DYADIC-LOG-EVEN-INTERVALS | gap | open / partial | For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, L=2k log X, prove (3) under elliptic RH for every fixed interval and uniformly over marked events, with subtraction of 11/12 in the joint bound. | [arithmetic/HECKE_DYADIC_TRIANGLE.md](arithmetic/HECKE_DYADIC_TRIANGLE.md): Even central interval bounds (3) |
 | ARITH-HEIMRATH-ANCHORED-FIRST-MOMENT | claim | proved / partial | For every fixed genus or class, the expected number of further values in a window of fixed mean-spacing length lambda to the right of a uniformly chosen represented value tends to lambda. | [arithmetic/HEIMRATH_PALM_TRANSFER.md](arithmetic/HEIMRATH_PALM_TRANSFER.md): The finite difference in window length, (P.2) for k=1 |
 | ARITH-HEIMRATH-FOLLOWING-NEIGHBOR-LIMITING-TAIL | claim | proved / partial | For any fixed genus or class and r>=1, at every fixed t>=4r the limsup represented-start probability that the normalized rth following-neighbor distance exceeds t is at most 16r/t^2. The statement gives the corresponding bound for subsequential laws. | [arithmetic/HEIMRATH_PALM_TRANSFER.md](arithmetic/HEIMRATH_PALM_TRANSFER.md): Gap bounds from positive occupancy and pair variance, (P.5) |
 | GAP-ARITH-HECKE-THREE-PRIMARY-NONIC | gap | open / partial | Negative squarefree t ≡ 5 mod 12. Is limsup E_X N_t < 1/3, equivalently is the limsup number of fields in (8) through absolute discriminant Z divided by Z^(1/4) strictly below 1/(36π²)? | [arithmetic/HECKE_THREE_PRIMARY_TWISTS.md](arithmetic/HECKE_THREE_PRIMARY_TWISTS.md): Corollary (Nonic counting criterion), (12)–(13) and the single-occurrence argument |
@@ -132613,6 +132674,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-HECKE-DYADIC-LOW-ZEROS** (verification; open): Independently check the two tail estimates, large sieve norm and threshold, paired zero convention, weighted squaring, final bundle character and mesoscopic cutoff.
 - **GAP-ARITH-HECKE-DYADIC-LOW-ZEROS-FULL** (mathematical; open): Does (3) hold for every coordinatewise even Schwartz test, for the two root signs of the 431 curve with k→∞ and k=X^{o(1)}?
 - **GAP-ARITH-HECKE-DYADIC-LOG-RATIO** (mathematical; open): For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, L=2k log X, V=log L, prove E_b Q_D(exp(−ε√V))→1 on both signs for every fixed ε>0.
+- **GAP-ARITH-HECKE-DYADIC-LOG-TRIANGLE** (mathematical; open): For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, L=2k log X, prove under elliptic RH that limsup E[Z(f_{3/4}) given even sign and G_D in I] ≤ 11/6 for each fixed interval I of positive Gaussian mass.
 
 Tracked obligations from the catalogue:
 
@@ -133008,6 +133070,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-HECKE-DYADIC-LOW-ZEROS — verification; open.** [Independently check the two tail estimates, large sieve norm and threshold, paired zero convention, weighted squaring, final bundle character and mesoscopic cutoff.](arithmetic/HECKE_DYADIC_ZEROS.md)
 - **GAP-ARITH-HECKE-DYADIC-LOW-ZEROS-FULL — mathematical; open.** [Does (3) hold for every coordinatewise even Schwartz test, for the two root signs of the 431 curve with k→∞ and k=X^{o(1)}?](arithmetic/HECKE_DYADIC_ZEROS.md)
 - **GAP-ARITH-HECKE-DYADIC-LOG-RATIO — mathematical; open.** [For E=\[1,−1,1,−9,−8\], fixed δ and uniform products of k distinct primes in \[X,2X\], k→∞ and k=X^{o(1)}, L=2k log X, V=log L, prove E_b Q_D(exp(−ε√V))→1 on both signs for every fixed ε>0.](arithmetic/HECKE_DYADIC_LOGARITHMS.md)
+- **GAP-ARITH-HECKE-DYADIC-LOG-TRIANGLE — mathematical; open.** [For E=\[1,−1,1,−9,−8\], fixed δ and uniform products of k distinct primes in \[X,2X\], k→∞ and k=X^{o(1)}, L=2k log X, prove under elliptic RH that limsup E\[Z(f_{3/4}) given even sign and G_D in I\] ≤ 11/6 for each fixed interval I of positive Gaussian mass.](arithmetic/HECKE_DYADIC_TRIANGLE.md)
 
 ## Combinatorics
 

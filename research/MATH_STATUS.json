@@ -171822,7 +171822,7 @@
           "id": "ARITH-HECKE-DYADIC-SIGNED-SMOOTH-REFLECTION",
           "title": "Reflection for balanced products of ordinary and inverse coefficients",
           "state": "proved",
-          "scope": "For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, separately by root sign, under Dedekind ERH and elliptic RH every fixed smooth sum with equally many ordinary and inverse factors has bounded fixed moment norms and obeys signed reflection in each ordinary log coordinate with error O(1/log X), with no relative length restriction.",
+          "scope": "For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, separately by root sign, under elliptic RH every fixed smooth sum with equally many ordinary and inverse factors has bounded fixed moment norms and obeys signed reflection in each ordinary log coordinate with error O(1/log X), with no relative length restriction.",
           "canonical_source": "arithmetic/HECKE_DYADIC_BALANCE.md",
           "checker": null,
           "artifact_hash": null,
@@ -171832,13 +171832,57 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Control normalized ratios on contours with increasing real part by a short prime moment bound and zero counts. Sum the exceptional tails after Mellin inversion.",
+          "verification_note": "Use the quadratic large sieve for growing prime moments, retaining paired variances. Bound normalized ratios on moving contours before inversion.",
           "dependency_coverage": "partial",
           "sources": [
             {
               "path": "arithmetic/HECKE_DYADIC_BALANCE.md",
-              "sha256": "a2347a4368900d8715d8e30db31a1398ea344f5ca0ec5ad5f83ee0d07996a077",
+              "sha256": "9e9bfb3c554cfef7f5687840d585b45c5386ed21876206cb4f41ae0490a4c9ab",
               "locator": "Smooth reflection and contour proof, (1)–(6)"
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
+              "sha256": "b2a355e38bb5e96d58efe40cdac1b265abbb17704cab57f12ed20f3817564494",
+              "locator": "Subset estimate and growing moment sieve Z(12)–(13)"
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_SIGNED.md",
+              "sha256": "1f3a2c659cc3a1628bb36bd4d7e4c8970aa1105777a0dd42f3607feadec42c28",
+              "locator": "Primitive twists and functional equation S(2)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-DYADIC-SIGNED-SMALL-KERNELS",
+          "title": "Small squarefree kernels in a separated coefficient sum",
+          "state": "proved",
+          "scope": "For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, L=2k log X, on either sign, the smooth inverse and ordinary coefficient sum with v−u≥β>0, u+v≤1 and squarefree kernel outside {2,431} at most exp((1/2−ε)L) is exponentially small in mean for fixed 0<ε<1/64, even with a fixed polynomial in G_D. No RH input.",
+          "canonical_source": "arithmetic/HECKE_DYADIC_BALANCE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Shift the fixed symmetric square series at prescribed kernel, then use the real large sieve for the larger kernels. The kernel cutoff is on the coefficient product before including the polynomial.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_BALANCE.md",
+              "sha256": "9e9bfb3c554cfef7f5687840d585b45c5386ed21876206cb4f41ae0490a4c9ab",
+              "locator": "Discarding small kernels for a separated ordinary factor"
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_SIGNED.md",
+              "sha256": "1f3a2c659cc3a1628bb36bd4d7e4c8970aa1105777a0dd42f3607feadec42c28",
+              "locator": "The Euler identity and original line shift in S(10) only"
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
+              "sha256": "b2a355e38bb5e96d58efe40cdac1b265abbb17704cab57f12ed20f3817564494",
+              "locator": "Large sieve estimates in the proof of Z(13)"
             }
           ]
         },
@@ -171846,7 +171890,7 @@
           "id": "ARITH-HECKE-DYADIC-SIGNED-SHORTENING",
           "title": "Shorter factors in the signed one-level criterion",
           "state": "proved",
-          "scope": "For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, separately by root sign, under (D) and (E) the signed criterion on each patch inside (1/2,1) needs only two or four factors with each log coordinate ≤1/2+ε. The remaining signed sum is open.",
+          "scope": "For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, separately by root sign, under (E) the signed criterion on each patch inside (1/2,1) needs only two or four factors with each log coordinate ≤1/2+ε. The remaining signed sum is open.",
           "canonical_source": "arithmetic/HECKE_DYADIC_BALANCE.md",
           "checker": null,
           "artifact_hash": null,
@@ -171856,13 +171900,18 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Smooth the inverse cutoff, then reflect any ordinary coordinate above 1/2+ε with both diagonals exponentially small.",
+          "verification_note": "Use the exact convolution part of S(11). After reflection every kernel of the short-complement term lies below half support. Fold the remaining long ordinary coordinates.",
           "dependency_coverage": "partial",
           "sources": [
             {
               "path": "arithmetic/HECKE_DYADIC_BALANCE.md",
-              "sha256": "a2347a4368900d8715d8e30db31a1398ea344f5ca0ec5ad5f83ee0d07996a077",
+              "sha256": "9e9bfb3c554cfef7f5687840d585b45c5386ed21876206cb4f41ae0490a4c9ab",
               "locator": "Shortening the factors, (10)–(11)"
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_SIGNED.md",
+              "sha256": "1f3a2c659cc3a1628bb36bd4d7e4c8970aa1105777a0dd42f3607feadec42c28",
+              "locator": "Exact convolution and short complement algebra in S(11), shift in S(10)"
             }
           ]
         },
@@ -172149,8 +172198,85 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_DYADIC_LOG_MODELS.md",
-              "sha256": "76652cab2231d6a3b794bffe09ea824a13f9f4d3b0e997bd24cff2b2bff1086f",
+              "sha256": "e4254ecbb4ed6bfcbd652f5c64524e8025ba7936177417e6d2057da9ee1e1511",
               "locator": "Lattice construction (1), restricted cumulants (2)–(4) and separation"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-DYADIC-LOG-REFLECTED-MODELS",
+          "title": "Obstructions at the edge and inside the three-quarter band",
+          "state": "proved",
+          "scope": "Two even polynomial models match restricted moments through total support 1/2, reciprocity, smooth ratio bounds and limiting Gaussian diagonals. Their excesses over 11/6 for squared sinc at bandwidth 3/4 are 8/9 from frequency 1/2 and 8/27 from 2/3. No interval-prime character realization is asserted.",
+          "canonical_source": "arithmetic/HECKE_DYADIC_LOG_MODELS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Check finite trace moments below total index 2N, the fixed-line ratio bound and Gaussian subtraction before imposing cyclic relations.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_LOG_MODELS.md",
+              "sha256": "e4254ecbb4ed6bfcbd652f5c64524e8025ba7936177417e6d2057da9ee1e1511",
+              "locator": "Reflection and the three-quarter test (5)–(8)"
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_TRIANGLE.md",
+              "sha256": "e209ff09e462cf9368ab71f3a88938d75f8ed4f474a371db6e335d60ee336423",
+              "locator": "Formal coefficient identity before imposing the kernel cutoff"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-DYADIC-LOG-TRIANGLE-BOUNDS",
+          "title": "How much error the even central intervals allow",
+          "state": "proved",
+          "scope": "For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, L=2k log X, under (E), the conditional squared-sinc excess Δ_I over 11/6 at bandwidth 3/4 is at most 8/9. A common upper bound below 320/1719 would give positive even interval proportions. A nonpositive excess would give a lower factor 1/12 and the marked-event subtraction in (3). Neither sufficient estimate is proved.",
+          "canonical_source": "arithmetic/HECKE_DYADIC_TRIANGLE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Condition all fixed restricted moments on the Gaussian prime interval. Use a random nonnegative test with a correction of total bandwidth 1/8. Only the long square is unknown.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_TRIANGLE.md",
+              "sha256": "e209ff09e462cf9368ab71f3a88938d75f8ed4f474a371db6e335d60ee336423",
+              "locator": "Error allowed in the triangle (1)–(5)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-DYADIC-LOG-TRIANGLE-FOLD",
+          "title": "A signed three-quarter test with at most three factors",
+          "state": "proved",
+          "scope": "For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, L=2k log X, under (E), the upper estimate Δ_I≤0 for every even-sign prime-sum interval is equivalent to (9). The residual uses kernels above exp((1/2−ε)L), two coordinates bounded by 3/8+ε and 1/2+ε in the pair, and three bounded by 3/8+ε in the triple. The estimate itself is open.",
+          "canonical_source": "arithmetic/HECKE_DYADIC_TRIANGLE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Truncate both the inverse and the logarithmic derivative. Reflect only the pair, removing discarded kernels on both changed pieces. Preserve frequency 1/2 in smoothing.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_TRIANGLE.md",
+              "sha256": "e209ff09e462cf9368ab71f3a88938d75f8ed4f474a371db6e335d60ee336423",
+              "locator": "Reflected triangular sum (6)–(11)"
             }
           ]
         },
@@ -197310,6 +197436,12 @@
           "kind": "mathematical",
           "question": "For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, L=2k log X, V=log L, prove E_b Q_D(exp(−ε√V))→1 on both signs for every fixed ε>0.",
           "source": "arithmetic/HECKE_DYADIC_LOGARITHMS.md"
+        },
+        {
+          "node": "GAP-ARITH-HECKE-DYADIC-LOG-TRIANGLE",
+          "kind": "mathematical",
+          "question": "For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, L=2k log X, prove under elliptic RH that limsup E[Z(f_{3/4}) given even sign and G_D in I] ≤ 11/6 for each fixed interval I of positive Gaussian mass.",
+          "source": "arithmetic/HECKE_DYADIC_TRIANGLE.md"
         }
       ],
       "scope_notes": [
@@ -197668,13 +197800,13 @@
         "For every finite real polynomial certificate in Wang v2 Proposition 7.1, the integrated cost on a concentric copy of scale t is 42t^9. The loss on E star is at least 6π/715, and at least (6π/715)(12/17)^(9/2) survives removing all dominant shapes and their reflections. These are method bounds. Internal written argument using six-slot symmetry and an explicit spherical integral. No optimality claim, independent review or formal verification.",
         "Every concentric chamber deletion of width u in [0,1] leaves a genuine joint sixth moment on all real shifts. With Wang v2 symmetry, trace, support and projection tests (P2)–(P3), a filtered positive representation allows the larger deficit 557223601558/27572864474169. Even all nonnegative sextics together with these tests cannot force 42. Whether they can improve on the polynomial ceiling 42−6π/715 remains open. Internal written proof with exact polynomial integration and a rational quadrature check. No zeta upper bound, independent replay, formal verification or external review.",
         "For the 431 twists with four transpositions and sole edge pq, the eighth law is conditional on short character sums and takes the q limit before the p limit. The common box and the full geometric law remain open. The unconditional common-box eighth laws use either one split place supplying both marks or a plane at two with a transposition edge and two three-cycles. With the plane at two and only eligible three-cycles, uniform subsets of a single interval give the full geometric law and rank-zero proportion tending to one when both the selected and omitted counts grow.",
-        "For uniform products of k primes in one interval, k→∞, the 431 twists of either sign have the full alternating Selmer law for k=X^{o(1)} without RH, and for k=o(√X/(log X)²) under Dedekind ERH. The low-corank converse gives both rank densities. In the subpower range elliptic RH then gives every fixed positive analytic rank moment 1/2. With fixed symmetric-square nonvanishing, all fixed orthogonal densities hold up to total Fourier support 1/2. Joint Selmer and zero laws have separate support and input requirements. For 431, Taylor supplies the symmetric-square input unconditionally. Under elliptic RH unrestricted densities are equivalent to a real shift estimate. Termwise absolute values fail exponentially for density one of the subset sizes beyond half support, unconditionally. The signed problem reduces under Dedekind ERH to balanced products on open bands above 1/2. Elliptic RH gives odd-sign lower bounds at separated frequencies and, with strong elliptic BSD, the signed asymptotic on moving bands of exponential width. Fixed exterior tests remain open. The model is determined by raw statistics at half bandwidth, sharply. Under elliptic RH it suffices to prove all mixed moments with each coordinate below 1/2. Under both RH inputs, balanced coefficient reflection shortens the one-level reduction below one. Growing mixed moments approach total support one with shrinking individual bands under (D), (E) and fixed symmetric-square RH. Under (E), resampling and translated averages give partial box estimates. One-sided upper bounds on sparse blocks of orders suffice for the fixed box and remain open.",
+        "For uniform products of k primes in one interval, k→∞, the 431 twists of either sign have the full alternating Selmer law for k=X^{o(1)} without RH, and for k=o(√X/(log X)²) under Dedekind ERH. The low-corank converse gives both rank densities. In the subpower range elliptic RH then gives every fixed positive analytic rank moment 1/2. With fixed symmetric-square nonvanishing, all fixed orthogonal densities hold up to total Fourier support 1/2. Joint Selmer and zero laws have separate support and input requirements. For 431, Taylor supplies the symmetric-square input unconditionally. Under elliptic RH unrestricted densities are equivalent to a real shift estimate. Termwise absolute values fail exponentially for density one of the subset sizes beyond half support, unconditionally. The signed problem reduces under Dedekind ERH to balanced products on open bands above 1/2. Elliptic RH gives odd-sign lower bounds at separated frequencies and, with strong elliptic BSD, the signed asymptotic on moving bands of exponential width. Fixed exterior tests remain open. The model is determined by raw statistics at half bandwidth, sharply. Under elliptic RH it suffices to prove all mixed moments with each coordinate below 1/2. Under elliptic RH alone, balanced coefficient reflection shortens the one-level reduction below one. Growing mixed moments approach total support one with shrinking individual bands under (D), (E) and fixed symmetric-square RH. Under (E), resampling and translated averages give partial box estimates. One-sided upper bounds on sparse blocks of orders suffice for the fixed box and remain open.",
         "For every fixed (C13) cutoff and window, the pooled real remainder equals a signed Dirichlet moment (C20) or a second cusp sum (C22) up to a power saving. Conductors below T^(1/2−α) save a power for fixed 0<α<1/10. The exchanged cuspidal terms obey (C25). The one-sided sign (C14) remains open. Internal written reduction using the two cusp expansions, the full ternary polar term and even characters including induced ones. No lower bound on the retained sum or independent verification.",
         "For the retained conductor blocks H of (C10) or (C13), lift with J=max(X/Q,T/H). At cost Oη(T^η√(TH)) remove (C37), including n≪c, and the smooth union minᵢ ℓuᵢ≤J√(H/T) in (C30). On (C10) this also removes f≥T^0.64. The signed remainder (C38), the pooled sign and the lower constant 42 remain open. Internal proof by a large sieve and double Poisson summation with the original even conductor projection. Python 3.12.3 integer checks cover finite instances of (C28), (C30), (C31) and (C35) only. No independent review or formal verification.",
         "For the pooled (C13) weights, (C39) removes the lift for every J≥1 with the exact conductor projection. After pooling nonprincipal conductors, (C44) and (C46) reduce (C14) to the signed cosine sum (C48) with a power-saving error. The balanced range, the sign and the lower constant 42 remain open. Internal proof using Poisson summation, character fourth moments and Pascadi v1 (4.11). Python 3.12.3 integer checks cover 10,120 shift fibres and 6,898 centered Fourier transforms only. No independent review or formal verification.",
         "The 431 random graph law gives relative product frequencies for all patterns of any prescribed size o(log X) at prime scale X for almost all zero two-Selmer bases up to X. The ordered universality thresholds have distinct Poisson laws for three colours and rank-zero copies. For each fixed nonsquare residue and deterministic schedule, one random prime per interval almost surely gives ordered countable universality on subsequences outside at most two bases in Z. Exact fixed-base frequencies remain open. The absolute sign reduces to a scalar Rédei symbol over the fixed cubic, a fixed-module evaluation and separate vertex factors.",
         "For a relative density-one set of zero two-Selmer bases at 431, the pairs of a fixed sample in one cell at Y=d have independent limiting two-primary groups (ℤ/2^j)² with probabilities 2^(−j−1) for j≥0. All sampled ranks are zero with probability tending to one. The explicit growing sample range applies to fixed depth. The individual fixed-base limit remains open.",
-        "For 431 twisted by k→∞ interval primes with k=X^{o(1)}, the normalized prime sum is Gaussian independently of the full marked two-power Selmer tower. Under elliptic RH the shifted laws, central upper tails and a quarter-Gaussian lower bound for odd derivative intervals follow. The central joint laws are equivalent to one sign-averaged upper estimate on O(log L) translated prime bands. This estimate and the shrinking ratio limit remain open. The half-support laws alone permit sharp nonzero ratio losses.",
+        "For 431 twisted by k→∞ interval primes with k=X^{o(1)}, the normalized prime sum is Gaussian independently of the full marked two-power Selmer tower. Under elliptic RH the shifted laws, central upper tails and a quarter-Gaussian lower bound for odd derivative intervals follow. The central joint laws are equivalent to one sign-averaged upper estimate on O(log L) translated prime bands. This estimate and the shrinking ratio limit remain open. The half-support laws alone permit sharp nonzero ratio losses. At even sign the three-quarter test reduces to two and three factors under elliptic RH. The upper bound 11/6 needed for a factor 1/12 remains open. Reflection models have an excess even strictly inside the band.",
         "At 431 the first pairings on all even subproducts have the affine law (1) on the induced kernels, with exact relations including an odd sum on the Petersen graph. Given six active pair groups in the growing-base limit, the four-prime twist has independent uniform forms on successive radicals. Higher tests in the kernel of (4) for larger samples remain open."
       ],
       "gap_ids": [
@@ -198253,7 +198385,8 @@
         "VERIFY-ARITH-HECKE-DYADIC-GOLDFELD",
         "VERIFY-ARITH-HECKE-DYADIC-LOW-ZEROS",
         "GAP-ARITH-HECKE-DYADIC-LOW-ZEROS-FULL",
-        "GAP-ARITH-HECKE-DYADIC-LOG-RATIO"
+        "GAP-ARITH-HECKE-DYADIC-LOG-RATIO",
+        "GAP-ARITH-HECKE-DYADIC-LOG-TRIANGLE"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -525064,7 +525197,7 @@
           },
           {
             "path": "arithmetic/HECKE_DYADIC_BALANCE.md",
-            "sha256": "a2347a4368900d8715d8e30db31a1398ea344f5ca0ec5ad5f83ee0d07996a077",
+            "sha256": "9e9bfb3c554cfef7f5687840d585b45c5386ed21876206cb4f41ae0490a4c9ab",
             "locator": "Smooth reflection, signed evaluation and remaining sum (11)"
           },
           {
@@ -525114,7 +525247,7 @@
           },
           {
             "path": "arithmetic/HECKE_DYADIC_BALANCE.md",
-            "sha256": "a2347a4368900d8715d8e30db31a1398ea344f5ca0ec5ad5f83ee0d07996a077",
+            "sha256": "9e9bfb3c554cfef7f5687840d585b45c5386ed21876206cb4f41ae0490a4c9ab",
             "locator": "Smooth reflection, signed evaluation and remaining sum (11)"
           },
           {
@@ -525227,6 +525360,46 @@
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
         "next_action": "Estimate the signed average before separating signs. The continuous logarithmic average in (9) suffices under elliptic RH."
+      },
+      {
+        "id": "GAP-ARITH-HECKE-DYADIC-LOG-TRIANGLE",
+        "title": "Upper estimate for the even three-quarter triangle",
+        "scope": "For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, L=2k log X, prove under elliptic RH that limsup E[Z(f_{3/4}) given even sign and G_D in I] ≤ 11/6 for each fixed interval I of positive Gaussian mass.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_DYADIC_TRIANGLE.md",
+            "sha256": "e209ff09e462cf9368ab71f3a88938d75f8ed4f474a371db6e335d60ee336423",
+            "locator": "The target in (1) and the signed estimate (9)"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "next_action": "Bound (7) from below against polynomial squares, including the corner (0,1/2). A loss δ₀/2 with δ₀<320/1719 already suffices for positive interval proportions."
+      },
+      {
+        "id": "GAP-ARITH-HECKE-DYADIC-LOG-EVEN-INTERVALS",
+        "title": "One twelfth of Gaussian mass on even central intervals",
+        "scope": "For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, L=2k log X, prove (3) under elliptic RH for every fixed interval and uniformly over marked events, with subtraction of 11/12 in the joint bound.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_DYADIC_TRIANGLE.md",
+            "sha256": "e209ff09e462cf9368ab71f3a88938d75f8ed4f474a371db6e335d60ee336423",
+            "locator": "Even central interval bounds (3)"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "next_action": "Establish the single triangular bound, or use the stronger central law."
       },
       {
         "id": "EXT-ARITH-HKPV-DETERMINANTAL-PROJECTION",
@@ -525432,7 +525605,7 @@
       {
         "id": "ARITH-HECKE-DYADIC-SIGNED-INVERSE-PAIR",
         "title": "Signed nondiagonal estimates with balanced factors",
-        "scope": "For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, separately by root sign, under (D) and (E) the nondiagonal sum with test ρ(v)F(1+u−v) tends to wF(0) in fixed moment norms. The two and four factor tests in (9) satisfy signed reflection modulo o(1).",
+        "scope": "For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, separately by root sign, under (E) the nondiagonal sum with test ρ(v)F(1+u−v) tends to wF(0) in fixed moment norms. The two and four factor tests in (9) satisfy signed reflection modulo o(1).",
         "kind": "claim",
         "status": "proved",
         "topic": "arithmetic",
@@ -525441,8 +525614,13 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DYADIC_BALANCE.md",
-            "sha256": "a2347a4368900d8715d8e30db31a1398ea344f5ca0ec5ad5f83ee0d07996a077",
+            "sha256": "9e9bfb3c554cfef7f5687840d585b45c5386ed21876206cb4f41ae0490a4c9ab",
             "locator": "A signed evaluation, (7)–(9)"
+          },
+          {
+            "path": "arithmetic/HECKE_DYADIC_SIGNED.md",
+            "sha256": "1f3a2c659cc3a1628bb36bd4d7e4c8970aa1105777a0dd42f3607feadec42c28",
+            "locator": "Original diagonal calculation S(8) only"
           }
         ],
         "assessment": "Reflect the ordinary factor, then collapse by inverse convolution. Compute the diagonal support separately at two and four factors."
@@ -893420,7 +893598,7 @@
       {
         "id": "RULE-ARITH-HECKE-DYADIC-SIGNED-SMOOTH-REFLECTION",
         "premises": [
-          "ARITH-HECKE-DYADIC-SUBSET-CHARACTERS",
+          "EXT-ARITH-HEATH-BROWN-REAL-LARGE-SIEVES",
           "EXT-ARITH-OPENAI-ELLIPTIC-RH",
           "EXT-ARITH-MASON-SNAITH-TWIST-SIGN"
         ],
@@ -893429,19 +893607,32 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_DYADIC_BALANCE.md",
-          "sha256": "a2347a4368900d8715d8e30db31a1398ea344f5ca0ec5ad5f83ee0d07996a077",
+          "sha256": "9e9bfb3c554cfef7f5687840d585b45c5386ed21876206cb4f41ae0490a4c9ab",
           "locator": "Smooth reflection and contour proof, (1)–(6)"
         },
-        "assessment": "Control normalized ratios on contours with increasing real part by a short prime moment bound and zero counts. Sum the exceptional tails after Mellin inversion.",
-        "assumptions": [
-          "Dedekind ERH (OpenAI, 11 December 2026, Theorem 1.1)"
-        ]
+        "assessment": "Use the quadratic large sieve for growing prime moments, retaining paired variances. Bound normalized ratios on moving contours before inversion."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-DYADIC-SIGNED-SMALL-KERNELS",
+        "premises": [
+          "EXT-ARITH-HEATH-BROWN-REAL-LARGE-SIEVES",
+          "EXT-ARITH-THORNER-SYMMETRIC-SQUARE-431",
+          "EXT-ARITH-MASON-SNAITH-TWIST-SIGN"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-SIGNED-SMALL-KERNELS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_BALANCE.md",
+          "sha256": "9e9bfb3c554cfef7f5687840d585b45c5386ed21876206cb4f41ae0490a4c9ab",
+          "locator": "Discarding small kernels for a separated ordinary factor"
+        },
+        "assessment": "Shift the fixed symmetric square series at prescribed kernel, then use the real large sieve for the larger kernels. The kernel cutoff is on the coefficient product before including the polynomial."
       },
       {
         "id": "RULE-ARITH-HECKE-DYADIC-SIGNED-INVERSE-PAIR",
         "premises": [
           "ARITH-HECKE-DYADIC-SIGNED-SMOOTH-REFLECTION",
-          "ARITH-HECKE-DYADIC-SIGNED-REFLECTION",
           "EXT-ARITH-TAYLOR-MULTIPLICATIVE-SYMMETRIC-POWER"
         ],
         "conclusion": "ARITH-HECKE-DYADIC-SIGNED-INVERSE-PAIR",
@@ -893449,16 +893640,16 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_DYADIC_BALANCE.md",
-          "sha256": "a2347a4368900d8715d8e30db31a1398ea344f5ca0ec5ad5f83ee0d07996a077",
+          "sha256": "9e9bfb3c554cfef7f5687840d585b45c5386ed21876206cb4f41ae0490a4c9ab",
           "locator": "A signed evaluation, (7)–(9)"
         },
-        "assessment": "Reflect the ordinary factor, then collapse by inverse convolution. Compute the diagonal support separately at two and four factors."
+        "assessment": "Reflect and convolve. Only the diagonal Euler calculation of S(8) enters from the long coefficient proof."
       },
       {
         "id": "RULE-ARITH-HECKE-DYADIC-SIGNED-SHORTENING",
         "premises": [
           "ARITH-HECKE-DYADIC-SIGNED-SMOOTH-REFLECTION",
-          "ARITH-HECKE-DYADIC-SIGNED-BALANCED",
+          "ARITH-HECKE-DYADIC-SIGNED-SMALL-KERNELS",
           "EXT-ARITH-THORNER-SYMMETRIC-SQUARE-431"
         ],
         "conclusion": "ARITH-HECKE-DYADIC-SIGNED-SHORTENING",
@@ -893466,10 +893657,10 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_DYADIC_BALANCE.md",
-          "sha256": "a2347a4368900d8715d8e30db31a1398ea344f5ca0ec5ad5f83ee0d07996a077",
+          "sha256": "9e9bfb3c554cfef7f5687840d585b45c5386ed21876206cb4f41ae0490a4c9ab",
           "locator": "Shortening the factors, (10)–(11)"
         },
-        "assessment": "Smooth the inverse cutoff, then reflect any ordinary coordinate above 1/2+ε with both diagonals exponentially small."
+        "assessment": "Use the exact convolution part of S(11). After reflection every kernel of the short-complement term lies below half support. Fold the remaining long ordinary coordinates."
       },
       {
         "id": "RULE-ARITH-HECKE-DYADIC-ZERO-SPARSE-BLOCKS",
@@ -893730,10 +893921,92 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_DYADIC_LOG_MODELS.md",
-          "sha256": "76652cab2231d6a3b794bffe09ea824a13f9f4d3b0e997bd24cff2b2bff1086f",
+          "sha256": "e4254ecbb4ed6bfcbd652f5c64524e8025ba7936177417e6d2057da9ee1e1511",
           "locator": "Lattice construction (1), restricted cumulants (2)–(4) and separation"
         },
         "assessment": "Mix the two reflection projections and compensate their means on an alternating lattice. At most one parity-dependent cumulant survives within the bandwidth budget before averaging."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-DYADIC-LOG-REFLECTED-MODELS",
+        "premises": [
+          "ARITH-HECKE-DYADIC-LOG-SHARP-MODELS"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-LOG-REFLECTED-MODELS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_LOG_MODELS.md",
+          "sha256": "e4254ecbb4ed6bfcbd652f5c64524e8025ba7936177417e6d2057da9ee1e1511",
+          "locator": "Reflection and the three-quarter test (5)–(8)"
+        },
+        "assessment": "Check finite trace moments below total index 2N, the fixed-line ratio bound and Gaussian subtraction before imposing cyclic relations."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-DYADIC-LOG-TRIANGLE-BOUNDS",
+        "premises": [
+          "ARITH-HECKE-DYADIC-LOG-GAUSSIAN-TRANSFER",
+          "ARITH-HECKE-DYADIC-LOG-MIXED-ZERO",
+          "ARITH-HECKE-DYADIC-ZERO-SIEVE-431",
+          "ARITH-HECKE-DYADIC-LOG-REFLECTED-MODELS"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-LOG-TRIANGLE-BOUNDS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_TRIANGLE.md",
+          "sha256": "e209ff09e462cf9368ab71f3a88938d75f8ed4f474a371db6e335d60ee336423",
+          "locator": "Error allowed in the triangle (1)–(5)"
+        },
+        "assessment": "Condition all fixed restricted moments on the Gaussian prime interval. Use a random nonnegative test with a correction of total bandwidth 1/8. Only the long square is unknown."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-DYADIC-LOG-TRIANGLE-FOLD",
+        "premises": [
+          "ARITH-HECKE-DYADIC-LOG-TRIANGLE-BOUNDS",
+          "ARITH-HECKE-DYADIC-SIGNED-SMOOTH-REFLECTION",
+          "ARITH-HECKE-DYADIC-SIGNED-SMALL-KERNELS",
+          "ARITH-HECKE-DYADIC-LOG-PRIME-TOWER"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-LOG-TRIANGLE-FOLD",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_TRIANGLE.md",
+          "sha256": "e209ff09e462cf9368ab71f3a88938d75f8ed4f474a371db6e335d60ee336423",
+          "locator": "Reflected triangular sum (6)–(11)"
+        },
+        "assessment": "Truncate both the inverse and the logarithmic derivative. Reflect only the pair, removing discarded kernels on both changed pieces. Preserve frequency 1/2 in smoothing."
+      },
+      {
+        "id": "RULE-GAP-ARITH-HECKE-DYADIC-LOG-TRIANGLE-TO-INTERVALS",
+        "premises": [
+          "GAP-ARITH-HECKE-DYADIC-LOG-TRIANGLE",
+          "ARITH-HECKE-DYADIC-LOG-TRIANGLE-BOUNDS"
+        ],
+        "conclusion": "GAP-ARITH-HECKE-DYADIC-LOG-EVEN-INTERVALS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_TRIANGLE.md",
+          "sha256": "e209ff09e462cf9368ab71f3a88938d75f8ed4f474a371db6e335d60ee336423",
+          "locator": "Theorem (2)–(3) and conditioning"
+        },
+        "assessment": "A tiny pair costs two units. Use the central approximation on the complementary samples and subtract the whole exceptional mass for marked events."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-DYADIC-CENTRE-TO-EVEN-INTERVALS",
+        "premises": [
+          "GAP-ARITH-HECKE-DYADIC-LOG-CENTRE"
+        ],
+        "conclusion": "GAP-ARITH-HECKE-DYADIC-LOG-EVEN-INTERVALS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_TRIANGLE.md",
+          "sha256": "e209ff09e462cf9368ab71f3a88938d75f8ed4f474a371db6e335d60ee336423",
+          "locator": "Marked interval bounds (3) and comparison to the full central law"
+        },
+        "assessment": "The full joint law on both signs implies the two lower bounds directly on even sign."
       },
       {
         "id": "RULE-ARITH-HECKE-FOUR-JOINT",
@@ -947277,6 +947550,16 @@
                 "EXT-ARITH-HEATH-BROWN-REAL-LARGE-SIEVES",
                 "ARITH-HECKE-DYADIC-LOG-PRIME-TOWER",
                 "ARITH-HECKE-DYADIC-LOG-SMOOTH-PRIMES"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_BALANCE.md",
+              "locator": "(3) and Corollary 2, short moments (3) and the small-kernel lemma",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HEATH-BROWN-REAL-LARGE-SIEVES",
+                "ARITH-HECKE-DYADIC-SIGNED-SMOOTH-REFLECTION",
+                "ARITH-HECKE-DYADIC-SIGNED-SMALL-KERNELS"
               ]
             }
           ],
@@ -1028475,7 +1028758,8 @@
           "urls": [
             "https://arxiv.org/abs/2308.00169",
             "https://arxiv.org/pdf/2308.00169",
-            "https://arxiv.org/pdf/2308.00169#page=3"
+            "https://arxiv.org/pdf/2308.00169#page=3",
+            "https://arxiv.org/pdf/2308.00169#page=11"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -1028514,6 +1028798,15 @@
               "nodes": [
                 "ARITH-HECKE-DYADIC-LOG-GAUSSIAN-TRANSFER",
                 "ARITH-HECKE-DYADIC-LOG-BOUNDS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_TRIANGLE.md",
+              "locator": "Theorem 1, Propositions 2–3 and the Poisson step (24)–(25)",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-LOG-TRIANGLE-BOUNDS",
+                "ARITH-HECKE-DYADIC-LOG-TRIANGLE-FOLD"
               ]
             }
           ]
@@ -1066719,7 +1067012,7 @@
           "proof_sources": [
             {
               "path": "arithmetic/HECKE_DYADIC_BALANCE.md",
-              "sha256": "a2347a4368900d8715d8e30db31a1398ea344f5ca0ec5ad5f83ee0d07996a077",
+              "sha256": "9e9bfb3c554cfef7f5687840d585b45c5386ed21876206cb4f41ae0490a4c9ab",
               "locator": "Smooth reflection, (1)–(6)"
             }
           ]
@@ -1066930,7 +1067223,7 @@
             },
             {
               "path": "arithmetic/HECKE_DYADIC_LOG_MODELS.md",
-              "sha256": "76652cab2231d6a3b794bffe09ea824a13f9f4d3b0e997bd24cff2b2bff1086f",
+              "sha256": "e4254ecbb4ed6bfcbd652f5c64524e8025ba7936177417e6d2057da9ee1e1511",
               "locator": "Lattice projection (1)–(4)"
             }
           ]
@@ -1094895,16 +1095188,17 @@
         },
         {
           "path": "arithmetic/HECKE_DYADIC_LOG_MODELS.md",
-          "sha256": "76652cab2231d6a3b794bffe09ea824a13f9f4d3b0e997bd24cff2b2bff1086f",
+          "sha256": "e4254ecbb4ed6bfcbd652f5c64524e8025ba7936177417e6d2057da9ee1e1511",
           "role": "proof",
           "claims": [
-            "ARITH-HECKE-DYADIC-LOG-SHARP-MODELS"
+            "ARITH-HECKE-DYADIC-LOG-SHARP-MODELS",
+            "ARITH-HECKE-DYADIC-LOG-REFLECTED-MODELS"
           ],
           "dependencies": [
             "EXT-ARITH-HUGHES-RUDNICK-ORTHOGONAL"
           ],
           "gaps": [],
-          "explanation": "Finite lattice projection and sharp obstruction for both root signs.",
+          "explanation": "Half-support lattice processes and reciprocal polynomials with two different excesses for squared sinc at bandwidth 3/4.",
           "statements": [
             {
               "locator": "Theorem.** For either $b$ there is a sequence of configurations",
@@ -1094913,6 +1095207,63 @@
               "title": "Theorem.** For either $b$ there is a sequence of configurations",
               "nodes": [
                 "ARITH-HECKE-DYADIC-LOG-SHARP-MODELS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Reflected coefficient models).",
+              "kind": "proposition",
+              "line": 246,
+              "title": "Proposition (Reflected coefficient models).",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-LOG-REFLECTED-MODELS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_DYADIC_TRIANGLE.md",
+          "sha256": "e209ff09e462cf9368ab71f3a88938d75f8ed4f474a371db6e335d60ee336423",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-DYADIC-LOG-TRIANGLE-BOUNDS",
+            "ARITH-HECKE-DYADIC-LOG-TRIANGLE-FOLD"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-DYADIC-LOG-GAUSSIAN-TRANSFER",
+            "ARITH-HECKE-DYADIC-LOG-PRIME-TOWER",
+            "ARITH-HECKE-DYADIC-LOG-MIXED-ZERO",
+            "ARITH-HECKE-DYADIC-ZERO-SIEVE-431",
+            "ARITH-HECKE-DYADIC-SIGNED-SMOOTH-REFLECTION",
+            "ARITH-HECKE-DYADIC-SIGNED-SMALL-KERNELS",
+            "ARITH-HECKE-DYADIC-LOG-REFLECTED-MODELS"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-DYADIC-LOG-TRIANGLE",
+            "GAP-ARITH-HECKE-DYADIC-LOG-EVEN-INTERVALS",
+            "GAP-ARITH-HECKE-DYADIC-LOG-CENTRE",
+            "GAP-ARITH-HECKE-DYADIC-LOG-SIGNED"
+          ],
+          "explanation": "Even interval lower bounds conditional on a triangular excess estimate, and a reduction to signed coefficient sums retaining the endpoint.",
+          "statements": [
+            {
+              "locator": "Theorem (Error allowed in the triangle).",
+              "kind": "theorem",
+              "line": 51,
+              "title": "Theorem (Error allowed in the triangle).",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-LOG-TRIANGLE-BOUNDS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Reflected triangular sum).",
+              "kind": "theorem",
+              "line": 251,
+              "title": "Theorem (Reflected triangular sum).",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-LOG-TRIANGLE-FOLD"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -1095448,32 +1095799,32 @@
         },
         {
           "path": "arithmetic/HECKE_DYADIC_BALANCE.md",
-          "sha256": "a2347a4368900d8715d8e30db31a1398ea344f5ca0ec5ad5f83ee0d07996a077",
+          "sha256": "9e9bfb3c554cfef7f5687840d585b45c5386ed21876206cb4f41ae0490a4c9ab",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-DYADIC-SIGNED-SMOOTH-REFLECTION",
             "ARITH-HECKE-DYADIC-SIGNED-INVERSE-PAIR",
+            "ARITH-HECKE-DYADIC-SIGNED-SMALL-KERNELS",
             "ARITH-HECKE-DYADIC-SIGNED-SHORTENING"
           ],
           "dependencies": [
-            "ARITH-HECKE-DYADIC-SUBSET-CHARACTERS",
+            "EXT-ARITH-HEATH-BROWN-REAL-LARGE-SIEVES",
             "EXT-ARITH-OPENAI-ELLIPTIC-RH",
             "EXT-ARITH-MASON-SNAITH-TWIST-SIGN",
-            "ARITH-HECKE-DYADIC-SIGNED-REFLECTION",
             "EXT-ARITH-TAYLOR-MULTIPLICATIVE-SYMMETRIC-POWER",
-            "ARITH-HECKE-DYADIC-SIGNED-BALANCED",
-            "EXT-ARITH-THORNER-SYMMETRIC-SQUARE-431"
+            "EXT-ARITH-THORNER-SYMMETRIC-SQUARE-431",
+            "ARITH-HECKE-DYADIC-LOG-PRIME-TOWER"
           ],
           "gaps": [
             "VERIFY-ARITH-HECKE-DYADIC-LOW-ZEROS",
             "GAP-ARITH-HECKE-DYADIC-LOW-ZEROS-FULL"
           ],
-          "explanation": "Variable contour bounds for smooth products, signed reflection without length assumptions and shortening of the remaining factors.",
+          "explanation": "Smooth reflection under elliptic RH, diagonal calculations, unconditional small-kernel estimate and shortening of the balanced sums below one.",
           "statements": [
             {
               "locator": "Theorem (Smooth reflection).",
               "kind": "theorem",
-              "line": 26,
+              "line": 28,
               "title": "Theorem (Smooth reflection).",
               "nodes": [
                 "ARITH-HECKE-DYADIC-SIGNED-SMOOTH-REFLECTION"
@@ -1095483,7 +1095834,7 @@
             {
               "locator": "Corollary (A signed evaluation).",
               "kind": "corollary",
-              "line": 263,
+              "line": 304,
               "title": "Corollary (A signed evaluation).",
               "nodes": [
                 "ARITH-HECKE-DYADIC-SIGNED-INVERSE-PAIR"
@@ -1095491,9 +1095842,19 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "Lemma (Kernels below half support).",
+              "kind": "lemma",
+              "line": 386,
+              "title": "Lemma (Kernels below half support).",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-SIGNED-SMALL-KERNELS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "Corollary (Shortening the factors).",
               "kind": "corollary",
-              "line": 341,
+              "line": 464,
               "title": "Corollary (Shortening the factors).",
               "nodes": [
                 "ARITH-HECKE-DYADIC-SIGNED-SHORTENING"

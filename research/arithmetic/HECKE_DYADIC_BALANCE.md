@@ -4,10 +4,12 @@ Use $E=[1,-1,1,-9,-8]$, fixed $\delta=\pm1$ and $D=\delta P$ for
 a uniform product of $k$ distinct primes in $[X,2X]$,
 $k\to\infty$, $k=X^{o(1)}$. Put $L=2k\log X$, $x_n=\log n/L$,
 $w=W(E_D)=(-1)^b$ and use the law conditional on either sign.
-We assume [Dedekind ERH (D) and elliptic RH (E)](HECKE_DYADIC_ZEROS.md#inputs-and-comparison)
-as external inputs. The former gives Z(6) for growing products of
-primes, the latter locates the zeros of every twist. Z refers to
-the zero density note and S to [the signed sums note](HECKE_DYADIC_SIGNED.md).
+We assume [elliptic RH (E)](HECKE_DYADIC_ZEROS.md#inputs-and-comparison)
+for the twists. Smooth reflection uses the quadratic large sieve.
+The shortening below one also works without a separate Dedekind
+ERH assumption. The small-kernel estimate itself is unconditional.
+Z refers to the zero density note and S to
+[the signed sums note](HECKE_DYADIC_SIGNED.md).
 There is no BSD or rank converse input.
 
 Use the primitive character $\chi_d$, coefficients $\mu,\lambda$
@@ -71,21 +73,59 @@ uniformly at all heights. We can take $M\ge10$ and $V_0\ge10M$.
 
 ### Short sums and counts
 
-For $V\le B\le L$ take $m$ even with $cB/2\le m\le cB$,
-$c>0$ a sufficiently small absolute constant. For real prime
-weights outside the fixed exceptional set $\Sigma$ with
-$p\le e^{C_0 L/B}$ and $\sum|a_p|\le C_0 e^{C_0 L/B}$,
+Fix a sufficiently large $C_0$ for the applications, then take
+$c>0$ sufficiently small. For $V\le B\le L$ take $m$ even with
+$cB/2\le m\le cB$. Use real weights outside $\Sigma$, supported on
+$p\le e^{C_0 L/B}$, with
+\[
+ |a_p|\le C_0 p^{-1/2}\min(1,Q\log p/L),\qquad
+ 1\le Q\le e^{C_0 B},\qquad S^2=\sum_p a_p^2 .
+\]
+Then
 \[
      \left\|\sum a_p\chi_d(p)\right\|_m
-                 \ll \sqrt m\,(\sum a_p^2)^{1/2}+e^{-c_1 L/m}. \tag{3}
+                       \ll \sqrt m\,(S+m^{1/10}).                \tag{3}
 \]
-Here $C_0$ is a fixed sufficiently large constant for the
-applications, chosen before $c$. Indeed each nonsquare product
-in the moment costs $e^{-L/4+o(L)}$ by
-[Z(6)](HECKE_DYADIC_ZEROS.md#a-character-average-without-replacement),
-uniformly also conditional on sign by mixing profiles. Every
-square product admits a pairing and the character is bounded
-by one. This proves (3) after reducing $c$.
+It matters here that the loss $m^{1/10}$ is additive. We keep
+the variance weight for every paired position in the moment.
+
+Work on any profile fixing the sign. For the squarefree kernel
+$l>1$ of a tuple product, let $\mu_l$ be the maximum absolute
+mean of $(q/l)$ over the prime cells. By the coefficient estimate
+in [Z(12)–(13)](HECKE_DYADIC_ZEROS.md#a-large-sieve-alternative-for-growing-subsets),
+the absolute character mean is $\ll\mu_l^{3k/4}+X^{-k/4}$.
+Indeed with $U=\max(\mu_l,X^{-1/3})$ and cell sizes $\asymp J=X/\log X$,
+the bound there is $U^k\exp(O(k^2/(JU^2)+km/(JU)))$, still
+$O(U^k)$ since $m\le L=X^{o(1)}$. The threshold term costs
+$X^{-k/4}(\sum|a_p|)^m\ll e^{-c_1 L}$ since
+$\sum|a_p|\le 2C_0 e^{C_0L/(2B)}$ and $c$ is small.
+For dyadic $T<l\le2T$ up to $l\le e^{cC_0L}$, the estimates
+around Z(13) from [Heath-Brown, (3) and Corollary 2](https://matwbn.icm.edu.pl/ksiazki/aa/aa72/aa7234.pdf#page=4)
+give
+\[
+ \sum_l\mu_l^{3k/4}\ll
+ \begin{cases}
+ \log X,& T\le X^{1/3},\\
+ T^{1/10},& T>X^{1/3}.
+ \end{cases}
+\]
+Here $2cC_0<1/4$, so $\lceil\log_X T\rceil\le\lfloor3k/8\rfloor$
+for large $k$.
+
+For $s=\omega(l)$ leave one position per prime of $l$ unpaired
+and pair the remaining positions. There are at most
+$m^s m^{(m-s)/2}$ choices. Thus for this $l$ the total absolute
+coefficient is at most
+\[
+ C_0^s m^{(m+s)/2} S^{m-s} l^{-1/2}\min(1,Q\log l/L).
+\]
+Since $l\ge s!$, summing the last two factors against $\mu_l^{3k/4}$
+costs $\ll (1+Q\log X/L)(s!)^{-2/5}$ by dyadic summation,
+using $\log(2T)\ll T^{1/10}$ on the small blocks. The prefactor
+is at most $C^m$. As $m^s/s!\le e^m$, the contribution at each
+$s$ is bounded by $C^m m^{m/2}S^{m-s}m^{s/10}$. Square products
+cost at most $m^{m/2}S^m$ by pairing. Sum over $s$ and mix the
+profiles to obtain (3).
 
 Write
 \[
@@ -105,9 +145,9 @@ Schwartz majorant, adding its reflection. Sum with weights
 $O((1+l^2)^{-1})$. The conductor costs $O(B)$, the gamma term
 $O((1+\log(2+|t|+B))/H)$ after summation and prime powers of
 exponent at least two cost $O(1)$. The prime term on each
-window has (3) with $\sum a_p^2\ll1$ by partial summation,
+window has (3) with $Q=B$ and $\sum a_p^2\ll1$ by partial summation,
 uniformly under translation. The weighted sum has moment norm
-$O(\sqrt m)$ by Minkowski, giving (4).
+$O(m^{3/5})$ by Minkowski, giving (4) by Markov's inequality.
 
 Take (4) simultaneously at $(j,B_j)$ and $(0,B_j)$ for $B_j<L$,
 and at $(0,B)$ on the dyadic scales from $V$ through $L$,
@@ -187,8 +227,8 @@ at 2 if the split is lower. The prime terms have coefficients
      \lambda_p p^{-1/2} e^{-au_p}
              (\cos(tu_p)-1)\zeta_0(Bu_p),\qquad u_p=\log p/L.
 \]
-Their squared norm is $O(1+\log(2+j))$ by (6), and their
-absolute sum is $\ll e^{C_0 L/B}$ after adjusting constants.
+Their squared norm is $O(1+\log(2+j))$ by (6), and the
+coefficient bound in (3) holds with $Q=1+j$.
 These bounds hold also after one derivative in either variable
 and after the mixed derivative, since $u_p\le2/B$ and the
 $t$ derivative retains a factor $\sin(tu_p)$.
@@ -197,8 +237,9 @@ On each of $O(1+M)$ rectangles of side lengths at most one
 covering the specified $(a,t)$ range, (3) and integration of
 the derivatives from one corner bound the $m$-norm of the
 supremum of the absolute prime sum by
-$C\sqrt{m(1+\log(2+j))}+O(1)\ll B/\sqrt M$. The constants here
-are independent of $M$. By Markov the probability it exceeds
+$C\sqrt{m(1+\log(2+j))}+C m^{3/5}\ll B/\sqrt M$,
+taking $V_0\ge M^{5/4}$. The constants here are independent
+of $M$. By Markov the probability it exceeds
 $B$ anywhere on these rectangles is
 $\ll(1+M)(C'/\sqrt M)^m$. Choose $M$ so large that these
 probabilities sum over $j$ to $\ll_A e^{-AV}$, then $V_0$
@@ -337,6 +378,88 @@ the largest coordinates exceed $.05$. Thus (9) gives signed
 cancellation within the two and four factor regions of S(11),
 where the long coefficient theorem S(3) does not apply.
 
+## Discarding small kernels for a separated ordinary factor
+
+For $r=1$ write $\kappa(n)$ for the squarefree kernel outside
+$S=\{2,431\}$ and $G_D$ for the
+[short normalized prime sum](HECKE_DYADIC_PRIME_LOG.md#statements).
+
+**Lemma (Kernels below half support).**
+Fix $0<\beta\le1/4$, $0<\epsilon<1/64$ and a smooth compact test
+supported on $v-u\ge\beta$ and $u+v\le1$ in the positive quadrant.
+In $T_D(\Phi)$ restrict to $\kappa(mn)\le e^{(1/2-\epsilon)L}$.
+On either sign, the mean of this restricted sum with any fixed
+polynomial weight $q(G_D)$, is $O(e^{-\eta L})$ for some $\eta>0$. This
+estimate uses no RH assumption. We estimate the very small kernels
+before averaging and use the large sieve for the rest.
+
+First fix $a=\kappa(mn)\le e^{\beta L/64}$ and $m$. Put
+$t=\kappa(m)$ and $r=\kappa(am)$, so $t/a\le r\le at$.
+The $n$-series is [S(10)](HECKE_DYADIC_SIGNED.md#power-saving-below-the-transition)
+with prescribed kernel $r$. That Euler identity and its line
+shift use only the fixed symmetric square, independently of
+the character estimate S(6). In detail the series in
+$\lambda(n)\chi_d(n)n^{-1/2-z}$ is
+\[
+ B_{D,S}(z)\frac{\chi_d(r)}{r^{1/2+z}}
+ \frac{L_2^{(SP)}(1+2z)}{\zeta^{(SP)}(2+4z)}
+ \prod_{p\mid r}\frac{\lambda_p}{1+p^{-1-2z}},\qquad S=\{2,431\},
+\]
+with notation as there. This includes zero if $r$ meets $P$.
+Cut the test off smoothly below $v=\beta/2$, retaining it for
+$v\ge\beta$, which changes no term on the positive quadrant.
+Shift the smooth Mellin inversion to $\Re z=-h_0=-1/16$.
+There are no poles and growth in height is polynomial as in
+S(10). The transform saves $e^{-h_0L(x_m+\beta)}$ by the support, up to
+a polynomial in $L$ and arbitrary height decay. Since
+$r^{-1/2+h_0}\le a^{1/2+h_0}t^{-1/2}m^{h_0}$, the sum on this
+kernel is bounded, uniformly in the twist, by
+\[
+ e^{-\beta L/16+o(L)} a^{1/2+1/16}
+     \sum_{m\le e^L}\frac{\tau(m)^C}{\sqrt{m\kappa(m)}} .
+\]
+Here the extra divisor powers of $a$ are $e^{o(L)}$. The sum
+is polynomial in $L$ by writing $m=m_S\kappa(m)j^2$ and using
+harmonic divisor sums. Thus even summing over all such $a$
+saves exponentially since $|q(G_D)|\le e^{o(L)}$
+by the prime cutoff and $(3/2+1/16)/64<1/16$.
+
+For $e^{\beta L/64}<a\le e^{(1/2-\epsilon)L}$ we use the sieve.
+Expand $q(G_D)$ into terms with characters $\chi_d(l)$, where
+$l=e^{o(L)}$ and the total absolute coefficient is $e^{o(L)}$
+by the prime cutoff. Fix one such $l$. The kernel $a'=\kappa(al)$
+is between $e^{\beta L/75}$ and $e^{(1/2-\epsilon/2)L}$ eventually.
+For each $a'$ the original $a$ is determined by $l$, with
+$a^{-1/2}\le\sqrt l\,(a')^{-1/2}$. The absolute coefficient
+on this kernel is at most $e^{o(L)}(a')^{-1/2}$ by writing
+$mn=2^i431^j a z^2$, summing $1/z$ and bounding the
+factorizations and coefficients by fixed divisor powers.
+
+Work on cells specifying just the residues modulo $8\cdot431$,
+then mix profiles of the required sign. They fix the local
+characters on $S$. Use the maximum absolute cell mean $\mu_{a'}$
+of $(q'/a')$ over the interval primes $q'$. As in (3), the
+additional zeros in the character from square factors number
+$O(L)$, which does not affect the coefficient bound since
+$L=X^{o(1)}$. Thus for any fixed $\alpha<1/2$, $\alpha>0$,
+the absolute character mean is
+$\ll\mu_{a'}^k+X^{-\alpha k}$. In fact the bound with
+$U=\max(\mu_{a'},X^{-\alpha})$ is
+$U^k\exp(O((k^2/U^2+kL/U)\log X/X))$.
+For dyadic $T<a'\le2T$ the proof of Z(13) gives
+\[
+ \sum_{a'}\mu_{a'}^k\ll_\xi
+      T^\xi(1+T X^{-\lfloor k/2\rfloor})
+\]
+for every fixed $\xi>0$. This uses the
+[quadratic large sieve, Corollary 2](https://matwbn.icm.edu.pl/ksiazki/aa/aa72/aa7234.pdf#page=4)
+on the $\min(\lceil\log_X T\rceil,\lfloor k/2\rfloor)$-th
+power, as in Z(13). Multiplying by $T^{-1/2}$ gives exponential
+saving throughout the indicated range for sufficiently small
+$\xi$. The threshold term costs $e^{o(L)}T^{1/2}X^{-\alpha k}$
+on each block, also exponentially small for
+$1/2-\epsilon/2<\alpha<1/2$. This proves the lemma.
+
 ## Shortening the factors in the remaining one-level test
 
 **Corollary (Shortening the factors).**
@@ -374,12 +497,25 @@ pieces have total size reduced by at least $\epsilon$. The
 complement of every coordinate still has positive size bounded
 below by $\min(h_0,1-b_0)$.
 
-**Proof.** Step 1 preserves S(11) with its exponential error.
-The convolution difference still has two factors supported
-strictly above $e^{cL}$. In the terms discarded by the cutoff
-$G$ the distinguished factor cannot be a truncated inverse
-since $c+\eta<a_0-h_1$, and the other factors are unchanged
+**Proof.** Step 1 preserves the convolution decomposition in
+the proof of S(11). The convolution difference still has two
+factors supported strictly above $e^{cL}$. In the terms discarded
+by the cutoff $G$ the distinguished factor cannot be a truncated
+inverse since $c+\eta<a_0-h_1$, and the other factors are unchanged
 since $h_1<c$.
+
+Here we need only $O(1/\log X)$ in place of the exponential error
+of S(11). As in that proof the discarded terms combine to the
+nondiagonal part of the mean of $T_D$ with test
+$G(u)(u+v)F(u+v)$, where $v-u\ge a_0-2h_1>1/2$ and $u+v\le b_0<1$.
+The original diagonal is exponentially small by the lemma
+(the case $a=1$ of its first estimate). Reflect the full sum
+by (1). The reflected total size is at most $1-a_0+2h_1<1/2$,
+and the reflected ordinary coordinate exceeds $u$ by at least
+$1-b_0$. Choose $\epsilon$ in the lemma small enough to include
+every reflected kernel. Thus its entire mean is exponentially
+small and the only larger error is the one in (1). This recovers
+the needed reduction without the pointwise hypothesis (D).
 
 For step 2 at most one $U(v_j)$ is nonzero. Put $v=v_j$ and
 let $u$ be the sum of all other coordinates. On that piece
@@ -404,6 +540,8 @@ bound. This proves (11).
 
 This reduction still requires $2Q'_2-Q'_4=o(1)$ to give the
 one-level law in these bands. In particular (9) does not bound
-the component invariant under **signed** reflection. The
+the component invariant under **signed** reflection. For even sign,
+[the triangular test](HECKE_DYADIC_TRIANGLE.md) retains the edge
+at $1/2$ and uses at most three factors. The
 [half-bandwidth criterion](HECKE_DYADIC_RIGIDITY.md#consequence-for-interval-twists)
 requires mixed moments of all orders, which are also open.

@@ -235,3 +235,224 @@ $O(a^2\sum_{m\ge1}m^{-2})$. The table follows by averaging
 $4^{-R}$ and $1_{R>0}$. These processes can also be taken
 independent of any auxiliary random data. The construction
 leaves the arithmetic estimate for the actual twists open.
+
+## Reflection and the three-quarter test
+
+The obstruction persists for ordinary and inverse coefficients satisfying
+smooth reflection. It can occur strictly inside the missing band. We use
+additive indices $j$ with size $j/H$, in place of $\log n/L$. This
+models convolution and reflection. It supplies neither an Euler product
+over primes nor an interval character average.
+
+**Proposition (Reflected coefficient models).**
+There are two even models with the half-support statistics above, exact polynomial
+reciprocity and the smooth moment bounds of
+[balanced reflection (1)](HECKE_DYADIC_BALANCE.md). Their Gaussian subtraction gives the
+same limiting two- and four-factor diagonals as the twists. For the normalized
+test $f_\sigma(x)=(\sin(\pi\sigma x)/(\pi\sigma x))^2$ at $\sigma=3/4$,
+the limiting excess of $\mathbb E Z(f_\sigma)$ over $11/6$ is $8/9$
+in the first model and $8/27$ in the second. In the second model the
+entire excess comes from frequency $2/3$, with none at $1/2$.
+
+### Cyclic coefficients
+
+Keep $N,P_s,I_m,c_s$ as above. In the first model take $H=4N$
+and (1) with $b=0$, before separating the pairs. In the second
+take $H=3N$ and
+\[
+ n_m=1+A(-1)^m+c_s1_{N\mid m}+(1+1_{N\mid m})I_m.
+\]
+Here $A=0$ for $s=-1$ and $A$ is an independent fair sign
+conditional on $s=+1$. Use sites $Hm/(2N)$ on the line. In either
+case $0\le n_m\le4$, $n_0$ is even and the total multiplicity in
+one period is $H+1$ since $2\operatorname{rank}P_s=N+s$.
+Put $\zeta_m=e^{\pi i m/N}$ and define
+\[
+ B(q)=\prod_{m\bmod 2N}(1-\zeta_m q)^{n_m},\qquad
+ p_j=\sum_{m\bmod 2N} n_m\zeta_m^j,\qquad
+ \log B(q)=-\sum_{j\ge1}p_j q^j/j .
+\]
+Conjugate roots pair and the multiplicity at $1$ is even, so
+$B(q)=q^{H+1}B(1/q)$. All $p_j$ are real. For $j>0$,
+\[
+ \mathbb E p_j=e_j+H1_{2N\mid j},\qquad e_j=1_{2\mid j}.           \tag{5}
+\]
+Indeed the conditional mean of the occupation term is
+$N1_{2N\mid j}+s e_j$ by the trace calculation preceding (2).
+The endpoint correction adds $(1-s)e_j$ and the alternating
+term averages to zero.
+
+In products with $\sum_i j_i<2N$ the $p_{j_i}$ have exactly
+the moments of independent real Gaussians indexed by $j$, of
+mean $e_j$ and variance $j$ (repeated indices use the same variable).
+Apply (3) to the individual cosines of indices $j_i$. The ordinary
+trace calculation gives covariance $j1_{j=k}$ and no higher
+cumulants. Each reflected cumulant of order at least two costs
+index sum at least $N$ and is linear in $s$. Each alternating
+mean costs at least $N$ too. At most one such term can occur in
+the moment expansion and it averages to zero.
+
+For even Schwartz $f$ the periodic sum is
+\[
+ Z(f)=\frac{H+1}{H}\widehat f(0)
+                 +\frac2H\sum_{j>0}p_j\widehat f(j/H).
+\]
+Thus the same Gaussian moments as above follow by Riemann sums
+at total bandwidth below $1/2$, and the unit count bound again
+permits dilation to the boundary. For $f_\sigma$ the formula holds
+by the absolutely convergent periodization and the finite Fourier
+series with coefficients from
+$\widehat f_\sigma(u)=\sigma^{-1}(1-|u|/\sigma)_+$.
+By (5) the extra term below bandwidth one is
+$2\widehat f_\sigma(2N/H)$, giving the asserted excesses.
+An independent Gaussian variable preserves both discrepancies on
+conditioning on any fixed interval of positive mass.
+
+### Smooth moments
+
+Let $\lambda_j,\mu_j$ be the coefficients of $B,1/B$ respectively.
+For fixed $r$ write
+\[
+ T_H(\Phi)=\sum_{\mathbf i,\mathbf j\ge0}
+    \Phi(\mathbf i/H,\mathbf j/H)\prod_{\ell=1}^r\mu_{i_\ell}\lambda_{j_\ell}
+\]
+for smooth tests in a fixed compact box, with inverse coordinates
+$u_\ell$ and ordinary coordinates $v_\ell$. Reflection in any
+ordinary coordinate $v\mapsto 1+1/H-v$ is exact by reciprocity.
+We show $\|T_H(\Phi)\|_p\ll_{p,r,\mathrm{box}}\|\Phi\|_{C^d}$ for
+some $d$ and every fixed $1\le p<\infty$. This permits replacing
+$1+1/H$ by $1$ at cost $O_{L^p}(H^{-1})$ for each fixed test.
+
+Set $B_z=B(e^{-z/H})$ and $Y(t)=\log|B_{1+it}/B_1|$.
+Moving the real part from $1$ to $a\in[1,H]$ costs $O(a)$
+uniformly in height. Indeed for $\rho=e^{-a/H}$ the derivative
+of each log modulus is
+\[
+ \frac1{2H}\left(\frac{1-\rho^2}{|1-\rho e^{i\theta}|^2}-1\right),
+ \qquad \theta=\pi m/N-t/H .
+\]
+The positive kernel is $\ll (H/a)(1+(H\theta/a)^2)^{-1}$
+for angles reduced to $[-\pi,\pi]$. Its sum is $O(H)$ by the
+grid spacing and bounded multiplicities.
+
+Take a smooth real cutoff $\psi$ equal to one near zero and
+supported in $(-1/8,1/8)$. Then
+\[
+ Y(t)=\sum_{j\ge1}\frac{p_j}{j}e^{-aj/H}
+           (1-\cos(jt/H))\psi(aj/H)+O(a).                       \tag{6}
+\]
+For the discarded part set $\Delta=a/H$ and
+$h(y)=1_{y>0}e^{-y}(1-\psi(y))/y$, extended by zero at zero.
+Poisson summation for this Schwartz function bounds
+$\sum_j\Delta h(j\Delta)e^{ij\theta}$ by
+$O((1+\mathrm{dist}(\theta,2\pi\mathbb Z)/\Delta)^{-2})$.
+Summing on either translated grid costs $O(1+H\Delta)=O(a)$.
+
+The sum in (6) has Gaussian moments through order $2\lfloor a\rfloor$
+since the total index is at most $H/4$. Its absolute mean and
+variance are $O(\log(2+|t|))$ by
+$1-\cos y\ll\min(1,y^2)$, splitting at $H/(1+|t|)$.
+For any $K>0$ and $a\ge C_K\log(2+|t|)$ the probability that
+the sum exceeds $a$ in modulus is $\le e^{-Ka}$. Indeed its
+$2\lfloor a\rfloor$ norm is
+$O(\log(2+|t|)+\sqrt{a\log(2+|t|)})$, so take $C_K$ sufficiently
+large and use Markov. At $a=H$ the sum is empty. Hence $|Y(t)|$
+is deterministically $O(H)$ and integrating the tails in (6)
+gives $\mathbb E e^{p|Y(t)|}\ll_p(2+|t|)^{C_p}$.
+Invert $\Phi$ as in
+[balanced reflection](HECKE_DYADIC_BALANCE.md#mellin-inversion-and-reflection)
+on lines of real part one. In the product of $r$ ratios the
+normalizations by $B_1$ cancel. Hölder gives polynomial moment
+growth in the heights, absorbed by integrating by parts sufficiently
+many times in the test. This proves the claimed bound.
+
+### Gaussian subtraction and balanced products
+
+Form the coefficients of $B$ and $1/B$ first by exponentiating
+the formal log series with indeterminates $p_j$. On these polynomials
+let $\mathbb E$ use the cyclic traces and $\mathcal D$ use the
+independent Gaussians. In particular no cyclic relation is imposed
+before applying $\mathcal D$. By the Gaussian exponential formula,
+\[
+ \mathcal D\prod_{i=1}^r\frac{B(y_i)}{B(x_i)}
+ =\frac{\prod_{i,j}(1-x_i y_j)}
+        {\prod_i(1-x_i^2)\prod_{i<j}(1-x_i x_j)(1-y_i y_j)}.      \tag{7}
+\]
+Indeed for $d_k=\sum_i(x_i^k-y_i^k)$ the logarithm on the right
+is $\sum_{k\ge1}(e_k d_k+d_k^2/2)/k$. This series for the
+ratios agrees with the actual expectation in total degree $<2N$.
+On substituting $x_i=e^{-s_i/H}$ and $y_i=e^{-t_i/H}$,
+the limits at $r=1,2$ are
+\[
+ \frac{s_1+t_1}{2s_1},\qquad
+ \frac{\prod_{i,j}(s_i+t_j)}{4s_1s_2(s_1+s_2)(t_1+t_2)} .
+\]
+These are the [two-factor](HECKE_DYADIC_SIGNED.md#the-two-diagonal-calculations)
+and [four-factor](HECKE_DYADIC_BALANCE.md#signed-consequences-with-the-diagonal-removed)
+diagonals, also after smooth inversion. On scaled lines of real
+part one each denominator factor is $\gg H^{-1}$ and each numerator
+factor is $\le |s_i+t_j|/H$, giving uniform polynomial domination.
+
+Write $\mathcal C=\mathbb E-\mathcal D$. For $r=1$ the original
+diagonal in (7) vanishes off $v=0,1/H$. On a fixed compact patch
+of $v-u>1/2$ reflection puts the total size strictly below $1/2$
+for large $H$. Thus the full expectation there is exactly the
+reflected Gaussian diagonal. In particular $\mathcal C T_H$
+vanishes there if $u+v<1$ as well.
+
+For a smooth $F$ supported in $(a_0,b_0)\subset(1/2,1)$ take
+the cutoffs of the [balanced products](HECKE_DYADIC_SIGNED.md#a-reduction-to-two-and-four-factors).
+Use additive convolution, replacing every $x_n$ by $j/H$ and
+the nondiagonal average by $\mathcal C$ on the coefficient
+product, with no other weights than the stated tests and cutoffs.
+Call the resulting sums $Q_{2,H},Q_{4,H}$. For large $H$ one has
+\[
+ -2(2Q_{2,H}-Q_{4,H})
+   =\frac2H\sum_{j>0} F(j/H)(\mathbb E p_j-e_j)
+   =2F(2N/H).                                                    \tag{8}
+\]
+Indeed with $T_j=(j/H)\lambda_j$ and $M$ the truncated inverse,
+$J=\mu*T$ has $J_j=-p_j/H$ for $j>0$.
+Through size $b_0$ one has $J=2M*T-M*M*\lambda*T$ since
+$(1-M*\lambda)^{*2}$ vanishes there, writing $1$ for the
+convolution unit. The omitted short complements combine as in
+the balanced products proof to give $\mathcal C T_H$ on
+$G(u)(u+v)F(u+v)$, zero by the preceding paragraph. These
+convolution identities hold before either expectation is applied.
+The [smooth shortening](HECKE_DYADIC_BALANCE.md#shortening-the-factors-in-the-remaining-one-level-test)
+also preserves (8) up to $O(H^{-1})$. On each reflected piece the
+ordinary coordinate stays separated from zero and, for $r=2$,
+from the other ordinary coordinate on both sides of reflection.
+By (7) the four-factor diagonal is confined to $|v_1-v_2|\le2/H$.
+
+Thus a smooth bump around $2/3$ with value one there gives
+$2Q_{2,H}-Q_{4,H}=-1$ in the second model. The first model
+gives zero on every such open patch, while retaining its edge
+term in the triangular test.
+
+One can also test the [two- and three-factor combination (7)](HECKE_DYADIC_TRIANGLE.md#a-reduction-with-at-most-three-factors)
+directly. Use the same additive convention, omitting the arithmetic
+kernel restriction for which this model has no analogue. At fixed
+$0<\epsilon<1/64$ its $\mathcal C$ value is
+\[
+                  -F_\epsilon(2N/H)+O_\epsilon(H^{-1}),
+\]
+so the two limits are $-4/9$ and $-4/27$. Indeed before folding,
+the coefficient identity in that proof applies to the two formal
+series, giving $-H^{-1}\sum_j F_\epsilon(j/H)(\mathbb E p_j-e_j)$.
+Folding changes only an ordinary index bounded away from zero
+on both sides. The Gaussian term there vanishes by (7), and
+the true mean changes by $O_\epsilon(H^{-1})$ by smooth reflection.
+
+The limiting obstruction also holds with simple points and no
+central copies. Set $L=H$ and split the sites by distinct offsets
+of size $O(H^{-3})$ in the scaled coordinate, preserving reflection
+and period. At zero use opposite offsets, and at $H/2$ retain a
+single fixed point if its multiplicity is odd. Reciprocity persists.
+Each phase changes by $O(H^{-4})$, so on $\Re z=1$ the relative
+change in $B_z$ is $O(H^{-2})$ since each factor has modulus
+$\gg H^{-1}$. The same inversion thus preserves every fixed smooth
+coefficient statistic up to $O_{L^p}(H^{-2})$. The traces change
+by $O(H^{-2})$ for $j=O(H)$, which preserves the limiting excesses.
+In the first model every sample still has a pair within the
+shrinking window of the theorem.
