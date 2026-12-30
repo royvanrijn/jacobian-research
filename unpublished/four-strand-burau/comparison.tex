@@ -1,0 +1,345 @@
+\section{One finite test for the congruence closure}\label{sec:finite-test}
+
+We now solve the conditions imposed by \(E\) on a neighbourhood
+of the identity. We work in reduced coordinates upstairs, and
+identify profinite elements with their images under \(c_{\mathcal G}\)
+when evaluating congruence tests.
+
+\subsection{Changing just the derivative at one}
+By \eqref{eq:exponents} take \(g\in\ker\lambda\) with
+\(\sigma(g)=(8,-8)\). Then \(j(g)\) has determinant one and
+trivial first jet at \(-1\) by \eqref{eq:jetminus}. Both small
+specializations of Section~\ref{sec:jetskernel} are trivial.
+At \(1\) the value is \(I\) and the edge vector has entries
+\(8,-8\) on \(12,23\), with all others zero, by the definition
+of \(j\). Conjugating by braids gives the scaled differences of
+any two edges sharing a vertex. The graph on edges defined by
+this adjacency is connected. Adding along paths and taking
+profinite powers, we can thus realize every sum-zero vector in
+\(8\widehat\Z^{\,6}\) in \(Q\), with all other tests unchanged.
+
+For the other corrections put
+\[
+ u=[x,y],\quad v=[x,u],\quad w=[y,u],\quad z=[xy,u],\qquad
+ D_\circ=t^{16} W_0 .
+\]
+The scalar is central by Section~\ref{sec:target}. The five
+matrices have determinant one and value \(I\) at \(1,-1\).
+Here are their remaining tests. The second column uses
+\eqref{eq:jetminus} and the fourth is the action modulo the radical.
+\begin{equation}\label{eq:correctiontable}
+\begin{array}{c@{\quad}r@{\quad}ccr}
+\toprule
+ & (a,r,s)&\bmod\rho&i&(\ell_{12},\ell_{13},\ell_{14},\ell_{23},\ell_{24},\ell_{34})\\
+\midrule
+ D_\circ &(-2,-102,0)&t^2I&-I&(3,3,-13,-3,5,5)\\
+ u&(-2,6,6)&t^2 I&-I&(-1,1,1,-1,-1,1)\\
+ v&(0,0,6)&I&I&(0,-2,-2,2,2,0)\\
+ w&(0,6,6)&I&I&(2,0,-2,2,0,-2)\\
+ z&(0,6,12)&I&I&(2,-2,0,0,2,-2)\\
+\bottomrule
+\end{array}
+\end{equation}
+These identities follow by multiplying \eqref{eq:construction}
+and the two translation words in the indicated rings. For the last
+column one can check the weighted sum of edge matrices on each
+of the three consecutive differences against the derivative.
+
+\subsection{Proof of Theorem~\ref{thm:open}}
+Take a discrete matrix congruent to \(I\) modulo
+\(\mathfrak a\) in \eqref{eq:oneideal}. Put \(n=2304=48^2\).
+The value at \(1\) is a permutation and therefore exactly \(I\).
+The determinant is \(t^k\) with \(n\mid k\) by its derivative.
+The value modulo \(\rho\) and the action modulo the radical at
+\(i\) are also exactly trivial. In fact the diagonalization by
+\(S\) of Section~\ref{sec:target} makes \(G/(1+t)\) positive
+definite at both values after removing any radical. Integral
+isometries of these imaginary quadratic lattices form finite
+groups by boundedness. At \(i\) the quotient lattice is free
+since the radical vector has a unit coordinate. On a free integral
+lattice the kernel of reduction modulo three is torsion-free.
+For a prime-order element \(I+3^a U\), with \(a\ge1\) maximal,
+the first nonconstant term in the binomial expansion of that
+power has valuation \(a\) or, for order three, \(a+1\).
+All later terms have higher valuation. This proves the assertion
+since \(3\mid n\).
+
+We remove factors of \(Q\) on the right, keeping these three
+values fixed. We track the divisibility of both derivatives.
+
+\smallskip
+\noindent\emph{Determinant and plane action.}
+Divide by \(t^{k/3}I\), a central braid scalar with exponent
+divisible by twelve. Both jets still equal the identity modulo
+\(n/3\), and the value at \(-1\) is unchanged. Its plane action
+lies in the principal subgroup of level \(n\), hence equals
+\(\lambda(g)\) for some \(g\in\ker\sigma\) by the proof of
+\eqref{eq:exponents}. Divide by \(j(g)\). Its determinant is one,
+both small specializations are trivial, and its derivative is
+zero at \(1\) and divisible by \(n/2\) at \(-1\) by the constant
+last row calculation following \eqref{eq:jetminus}. The remaining
+value at \(-1\) is a translation of level \(n\), since the
+radical vector is fixed.
+
+\smallskip
+\noindent\emph{Translation.}
+Remove it using powers of \(x,y\) with exponents in \(n\widehat\Z\),
+since their two rows are an integral basis. Their orders divide
+\(2,3,4\) respectively at the three fixed tests by the generator
+formulas. At \(1\) the derivatives of these powers are divisible
+by \(n/2\). Modulo \((t+1)^2\) we have \((x-I)^4=(y-I)^4=0\),
+since the squares vanish at \(-1\). The first three positive-degree
+binomial coefficients of an integer multiple of \(n\) are divisible
+by \(n/6\), and the same holds by continuity for profinite powers.
+Thus the values at \(1,-1\) are now \(I\), with derivatives
+divisible by \(384=n/6\).
+
+\smallskip
+\noindent\emph{The two derivatives.}
+In \eqref{eq:correctiontable} use exponent \(-a/2\) on \(u\)
+to remove the diagonal at \(-1\). This is a multiple of \(192\)
+and hence of six. Divide the remaining two bottom entries by six
+and use the unimodular rows \((0,1),(1,1)\) of \(v,w\).
+The resulting exponents are multiples of eight and all these
+corrections preserve the three fixed values. At \(1\) the initial
+divisibility by \(384\) gave edge coefficients divisible by \(96\)
+even allowing for the denominator four. The corrections preserve
+divisibility by eight. The coefficients sum to zero by the
+determinant, so the adjacent-edge correction finishes the matching.
+
+The remainder belongs to \(Q\) by \eqref{eq:test}. Discrete points
+of the kernel of reduction modulo \(\mathfrak a\) are dense in the
+completed kernel since it is open. Thus this whole kernel lies
+in \(Q\). This proves the claimed inverse image description, also
+under restriction and in the central quotients since the centre
+lies in the braids. We make no minimality claim for \(\mathfrak a\).
+
+\subsection{The reflection itself}
+By \eqref{eq:correctiontable} the only nontrivial test for
+\(D_\circ u^{-1}v^{-17}w^{18}\) is the derivative at \(1\),
+with vector \((40,36,-16,0,-28,-32)\). The word \(vwz^{-1}\)
+also has just that derivative, with vector \((0,0,-4,4,0,0)\).
+Subtract the latter after interchanging labels \(3,4\) by braid
+conjugation. All entries are now divisible by eight. The same
+edge correction and \eqref{eq:test} put \(D_\circ\), hence \(W_0\),
+in \(c_{\mathcal G}^{-1}(Q)\). This completes the proof of
+Theorem~\ref{thm:open}. Section~\ref{sec:triangle} now gives
+all pairs \((1,k)\), \(k\in\mathcal K_{10}\), on discrete
+elements passing the congruence tests.
+
+\section{The exact modular image}\label{sec:lee}
+
+To attain the upper bound in \eqref{eq:sandwich} we must supply
+all of \(\mathcal A\) in \eqref{eq:exponents}. For example the
+edge vector of \(D_\circ\) forces \((0,-24)\) on a matching
+profinite braid by \eqref{eq:edges}. Its conjugates give only
+multiples of \(24\). A three-strand example of Lee supplies
+the missing classes modulo three.
+
+\subsection{An integral matrix}
+We spell out the product from Lee \cite[Definition~4.8 and
+p.~32]{L3} to fix both the rational parameters and the signs.
+Put
+\[
+  \Phi=1+t+t^{-1},\qquad
+  G(r)=\begin{pmatrix}t-r^2&r\\-\Phi r&t^{-1}-r^2\end{pmatrix}.
+\]
+Form a list of forty rationals in the following order.
+\begin{enumerate}
+\item For \(k=1,\ldots,9\) use \(-1/k\) for odd \(k\) and \(k\)
+for even \(k\).
+\item Append
+\[
+ -\tfrac{11}8,\ \tfrac{13}{17},\ -\tfrac{18}{19},\
+ \tfrac{25}9,\ \tfrac8{31},\ -\tfrac{41}{17},\
+ \tfrac{31}{46},\ -\tfrac{38}{43},\ \tfrac{29}{37},\
+ -\tfrac{20}{23}.
+\]
+\item For \(k=21,20,\ldots,1\) use \(-k\) for odd \(k\)
+and \(1/k\) for even \(k\).
+\end{enumerate}
+For \(r=n/m\) in lowest terms use \(m^2G(r)\) at odd positions
+and its adjugate at even positions. Multiply from left to right
+and divide by the positive gcd of all Laurent coefficients.
+Direct multiplication gives
+\[
+ \begin{pmatrix}a&b\\-\Phi\bar b&\bar a\end{pmatrix},
+ \qquad a\bar a+\Phi b\bar b=1.
+\]
+Conjugate by \(\diag(-\Phi,1)\) over the fraction field, then
+change basis to obtain
+\[
+ S_2=\begin{pmatrix}1&1\\0&1+t\end{pmatrix},\qquad
+ M_2=S_2\begin{pmatrix}a&-\Phi b\\\bar b&\bar a\end{pmatrix}S_2^{-1}.
+\]
+This preserves the leading plane form \(G_2\) since
+\(S_2^*G_2S_2=(1+t)\diag(1,\Phi)\).
+Use \(\diag(M_2,1)\) in the basis
+\([e_1-e_2,e_2-e_3,(1,t,t^2)^T]\) in three strands, then append
+a fixed fourth strand. Cancelling denominators gives an integral
+matrix preserving the unreduced form and fixing the distinguished
+vector. Denote its restriction by \(D_L\).
+The determinant is one. The other identities needed from the
+product are
+\[
+ \begin{gathered}
+ D_L(1)=D_L(i)=I,\qquad D_L\equiv I\bmod\rho,\\
+ M_2(-1)=\begin{pmatrix}1&3600\\0&1\end{pmatrix}=a_0^{3600},
+ \qquad M_2'(1)=\begin{pmatrix}-8&16\\8&8\end{pmatrix},\\
+ \ell(D_L)=(-8,8,0,0,0,0).
+ \end{gathered}
+\]
+In particular \(D_L\in\Gamma'\). For the singular change of basis
+at \(-1\), one finds \(a(-1)=1,\ b(-1)=0,\ a'(-1)=-900\)
+and \(b'(-1)=900\). Thus the upper right entry is
+\(-2a'(-1)+2b'(-1)=3600\), giving \(\tau(D_L)=X^{1800}\).
+
+\subsection{Correcting the matrix}
+Choose \(g\in F\) with \(\lambda(g)=a_0^{3600}\) and
+\(\sigma(g)=(-16,-8)\). This is possible by \eqref{eq:exponents}
+since the change from \(X^{1800}\) is \((-1816,-8)\in\mathcal A\).
+Put \(h=j(g)(AB)^{24}\in P\). Its determinant is one. Each
+three-strand full twist adds one on \(12,13,23\), so
+\(\ell(h)=\ell(D_L)\). The small values agree by
+Section~\ref{sec:jetskernel}, since \((AB)^3\) acts by \(t^3I\)
+on the plane. At \(-1\) the plane actions agree and so do the
+actions on the fixed complement, since both use the same
+three-strand lift, invertible there. The ratio has constant
+last row, so \eqref{eq:jetminus} gives equality of the first
+jets there as well.
+
+By \eqref{eq:test} we can divide \(D_Lh^{-1}\) by an element
+of \(\overline L\) with the same congruence image. We obtain
+\(c\in\mathcal C\) with \(\sigma\tau(c)=(1816,8)\), since
+\(\tau\) kills \(L\) and the three-strand full twist.
+Conjugating by braids permutes the three pair classes modulo
+the diagonal. After division by eight the resulting vectors
+are \((r-s,q-s)\) for permutations \((r,q,s)\) of \((227,1,0)\).
+Their coordinate sums vanish modulo three and the gcd of their
+two-row minors is three. Hence the closed span before division
+is all of \(\mathcal A\). Since \(\tau(\mathcal C)\) already
+contains \(D\) by \eqref{eq:sandwich}, we have proved
+\begin{equation}\label{eq:modularimage}
+ \tau(\mathcal C)=\ker\lambda,\quad
+ \tau(\mathcal C_B)=D,\quad
+ \tau(\mathcal C)/D\cong\mathcal A\cong\widehat\Z^{\,2}.
+\end{equation}
+The last isomorphism uses the completion of a rank-two integral
+lattice of index \(192\). Thus \(\sigma\tau\) gives the group
+quotient of Theorem~\ref{thm:comparison}.
+
+\section{The joint comparison}\label{sec:joint}
+
+Write \(K_5=\mathcal K_{10}=\Delta(5,5,5)\) and
+\(K'_5=[K_5,K_5]\), of index \(25\). All finite-index subgroups
+here have the full induced profinite topology by taking cores.
+Abbreviate the two completed comparisons by
+\(\alpha=\alpha_{10},\ \beta=\beta_{10}\).
+On the inverse image of \(F\) under \(\tau\) we have
+\(\alpha=\pi\tau\), where
+\[
+   \pi:F\longrightarrow\widehat K_5
+\]
+imposes \(X^5=Y^5=(XY)^5=1\) by Section~\ref{sec:triangle}.
+We use the same letters for the generators and their images.
+Projectivizing \(\lambda\) modulo five gives a surjection
+\(\chi:\widehat K_5\to\PSL_2(\F_5)\). Indeed the shears
+generate modulo five and satisfy the relations projectively
+since their product has trace \(-2\). Put \(R=\ker\chi\).
+
+\subsection{The first comparison}
+We claim that
+\begin{equation}\label{eq:firstimage}
+      \pi(D)=R\cap\widehat{K'_5},\qquad \pi(\ker\lambda)=R .
+\end{equation}
+For the first equality the inclusion follows from the two
+defining conditions on \(D\). The image \(F/D\) in
+\(H\times\widehat\Z^{\,2}\) is a product of the closed local
+images of the two marked generators. Indeed taking profinite
+powers supported at just one prime isolates precisely that
+component of each generator by unipotence. In
+\(\widehat K_5/\pi(D)\) every factor except that at five dies
+since both generators have order dividing five.
+
+At five we have \(\SL_2(\Z_5)\times\Z_5^2\) by the commutator
+calculation for \eqref{eq:exponents}. Commuting the fifth powers
+of the generators with \(\diag(2,1/2)\) kills both level-five
+shears separately from the abelian part, since the multipliers
+\(4-1,1/4-1\) are units. Their normal closure contains the full
+principal subgroup of level five. To see the diagonal step,
+write \(U(b),V(c)\) for upper and lower shears. For \(a=1+5c\),
+\[
+  \diag(a,a^{-1})=V(-c/a)\,U(5)\,V(c)\,U(-5/a).
+\]
+After killing level-five shears this reduces to \(V(c-c/a)\),
+also of level five. Ordinary elimination now gives the assertion.
+Thus the fifth-power relations kill \(5\Z_5^2\) as well.
+Finally \((XY)^5\) kills \(-I\) modulo five by the trace
+calculation. The quotient is therefore at most
+\(\PSL_2(\F_5)\times\F_5^2\), and maps onto that product by
+\(\chi\) and abelianization, using the full local product.
+This proves the first equality of \eqref{eq:firstimage}. For the
+second, \(\pi(\ker\lambda)\) lies in \(R\), contains \(\pi(D)\)
+and maps onto all of \(\F_5^2\) by \eqref{eq:exponents}.
+
+\subsection{The second comparison}
+We first show \(\beta(\mathcal C)\subseteq\widehat{K'_5}\).
+The permutation test already gives containment in \(\widehat K_5\).
+For the abelianization take a discrete element congruent to \(I\)
+at \(t_{10}\) modulo \((1-t_{10})^2\). Choose a braid realizing
+this specialization by Proposition~\ref{prop:ten}. It is pure by
+faithful permutation reduction modulo \(1-t_{10}\). Taylor expansion
+now makes its derivative at \(1\) vanish modulo five, since
+\(\Z[t_{10}]/(1-t_{10})=\F_5\). All six edge coefficients vanish
+modulo five as four is a unit. By \eqref{eq:edges} and agreement
+of the folds on braids, its class in \(K_5/K'_5\) vanishes.
+The kernel of this finite Laurent test is open, so the inclusion
+follows by density.
+
+For the converse use the approximation of \(D_*=[W_0,L_0]\)
+by \(M(N)\subseteq L\) in Section~\ref{sec:closures}. Dividing
+by a matching limit gives an element of
+\(\mathcal C\cap\ker\tau\), since \(\tau(W_0)=1\).
+Both comparisons kill \(L\). Thus by Section~\ref{sec:retract}
+the second comparison still gives
+\[
+                       [Y,Y^{-1}X^{-1}Y^{-3}] .
+\]
+Its normal closure in \(K_5\) is \(K'_5\), since killing it
+makes \(X,Y\) commute. Pure braid conjugations realize all of
+\(K_5\). Taking closures gives the full second axis. Together
+with \eqref{eq:modularimage} and agreement on \(P\) this gives
+\begin{equation}\label{eq:jointimage}
+ \begin{aligned}
+ (\tau,\beta)(\mathcal C)&=\ker\lambda\times\widehat{K'_5},\\
+ (\tau,\beta)(\mathcal C_B)&=\{(d,\pi(d)):d\in D\}.
+ \end{aligned}
+\end{equation}
+In particular \eqref{eq:firstimage} gives the two order-ten images
+\[
+ (\alpha,\beta)(\mathcal C)=R\times\widehat{K'_5},\qquad
+ (\alpha,\beta)(\mathcal C_B)=\diag(R\cap\widehat{K'_5}).
+\]
+
+\subsection{Which cosets the two comparisons distinguish}
+The exact quotient of \eqref{eq:cosets} seen by \eqref{eq:jointimage}
+is the compact space
+\begin{equation}\label{eq:relative}
+ \begin{gathered}
+ \{(v,k)\in\mathcal A\times\widehat K_5:
+                       [k]_{\rm ab}=-v\bmod5\},\\
+ c\mathcal C_B\longmapsto
+      \bigl(\sigma\tau(c),\,\beta(c)\alpha(c)^{-1}\bigr).
+ \end{gathered}
+\end{equation}
+The formula is constant on right multiplication by \(\mathcal C_B\).
+For a prescribed pair choose \(n\in\ker\lambda\) with
+\(\sigma(n)=v\). Then \(k\pi(n)\in\widehat{K'_5}\), so take
+\((n,k\pi(n))\) in \eqref{eq:jointimage}. Two pairs in the first
+image in \eqref{eq:jointimage} with the same invariant differ on
+the right by an element of the graph in its second line. Thus the
+induced map from the coset space of those images is a continuous
+bijection of compact Hausdorff spaces. Projection to \(\widehat K_5\)
+is onto since \(\mathcal A\) surjects modulo five. This completes
+the proof of Theorem~\ref{thm:comparison}. Whether these comparisons
+separate all points of \eqref{eq:cosets} is a further question.

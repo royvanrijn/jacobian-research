@@ -1,33 +1,41 @@
 # The profinite and congruence closures of the four-strand Burau image
 
-[Article](four-strand-burau.pdf) · [Main source](main.tex) · [Small orders](exceptional.tex) · [Large orders](ordinary.tex) · [Exact calculations](verify.py) · [Edition metadata](metadata.json)
+[Article](four-strand-burau.pdf) · [Main source](main.tex) · [Small orders](exceptional.tex) · [Large orders](ordinary.tex) · [Kernel](modular.tex) · [Closure comparison](comparison.tex) · [Separability](separation.tex) · [Exact calculations](verify.py) · [Edition metadata](metadata.json)
 
-**Ready for mathematical review.** Theorem 1 compares the profinite
-and Laurent congruence closures for an explicit free subgroup of rank
-four in Salter’s four-strand targets, including their central quotients.
-Each nonidentity word can be separated from all braids in a finite group.
-No finite Laurent reduction separates it. A second copy of the free
-profinite group, obtained by correcting the four generators, lies in
-the congruence kernel.
+**Ready for mathematical review.** In Salter’s four-strand targets
+one finite Laurent test determines the open congruence braid closure
+\(Q\). The profinite braid closure \(P\) has infinite index. The
+congruence kernel \(\mathcal C\) and its braid part
+\(\mathcal C_B=\mathcal C\cap P\) both have free profinite quotients
+of countably infinite rank. Their difference is measured on the
+coset space \(\mathcal C/\mathcal C_B\). The statements about
+closures hold also modulo the centre.
 
 | Where | Result |
 |---|---|
-| Theorem 1 and §8 | Separation for all words surviving a given finite test of the free group. The example over \(\mathbb F_{16}\) reduces the matrices after folding. |
-| Theorem 2 and §§9–13 | A single injective braid approximation for all words given any finite list of finite Laurent tests and any integral Taylor order. |
-| Theorem 3 and §§5–7 | Exact triangle fibre product over \(S_3\), retraction at index 150 and a quotient onto \(F_4\times F_4\) at index 3750 preserving the braid diagonal. |
-| Theorem 4 and §§2–4 | Infinite index, a disjoint free subgroup and powers giving distinct double cosets. |
-| Proposition 5 and §5 | Linear index 10 and projective index 5 at order ten. The specialized reduced Salter target equals the specialized braid image. |
-| Theorem 14 and Proposition 15 in §14 | Discreteness and finite index at orders 8, 10 and 18, then a virtual quotient onto \(F_2^{12}\) by folding and deleting strands. |
+| Theorem 1 and §§15–17 | Both kernels map onto the free profinite group on a sequence tending to one, hence onto \(\prod_{m\ge5} A_m^{\mathbb N}\). Lemma 20 and §15 also give a direct proof for twelve copies in every degree from 49 on an open subgroup. |
+| Theorem 2 and §18 | The braid image modulo \((2304,(t^2-1)^2(t^2-t+1)(t^2+1))\) determines \(Q\). The reflection word \(W_0\) passes all the congruence tests. |
+| Theorem 3 and §§19–20 | Exact modular and order-ten images. The quotient in (23) maps onto the profinite completion of \(\Delta(5,5,5)\). An abelian quotient of \(\mathcal C\) kills \(\mathcal C_B\) and realizes an index-192 lattice. |
+| Theorem 4 and §8 | A rank-four free virtual retract has profinite closure disjoint from \(P\) away from the identity. Correcting its generators gives a closed free profinite subgroup in \(\mathcal C\). |
+| Theorem 5 and §§9–13 | One injective braid approximation for all words at any prescribed finite Laurent tests and integral Taylor order at \(1\). |
+| Theorem 6 and §§5–7 | Triangle fibre product over \(S_3\), retraction at index 150 and a quotient onto \(F_4\times F_4\) at index 3750 preserving the braid diagonal. |
+| Theorem 7 and §21 | One braid matches the determinant, jets, small values and full matrices at orders 8, 10 and 18 of \(-t\) for any discrete point of \(P\) upstairs. Equation (24) isolates the remaining closure condition. |
+| Theorem 8 and §§2–4 | Infinite index, a disjoint free subgroup and powers giving distinct double cosets. |
+| Proposition 9 and §5 | Linear index 10 and projective index 5 at order ten. The specialized reduced Salter target equals the specialized braid image. |
+| Theorem 18 and Proposition 19 in §14 | Discreteness and finite index at orders 8, 10 and 18, then a virtual quotient onto \(F_2^{12}\) by folding and deleting strands. |
 
-The virtual product result is a lower bound. The approximating map and
-finite separating quotient can depend on the tests. The arguments use
-no generic faithfulness assumption and do not determine the full
-closure of the braid image in either topology.
+**Open questions.** The comparison in (23) classifies cosets in
+the joint image. It is unknown here whether it distinguishes all
+cosets in (1). Full separability of the braid image in the ambient
+profinite topology remains open. The arguments use no generic
+faithfulness assumption. They do not establish minimality of the
+finite test, maximality of the twelve factors or integral Taylor
+density in the whole target.
 
 ## Build and verification
 
 Run in this directory with latexmk 4.83, pdfTeX 1.40.25 and TeX Live
-2023/Debian. The three TeX files include the bibliography and the TikZ
+2023/Debian. The six TeX files include the bibliography and the TikZ
 diagram. The separate supplement needs Python 3.12.3 and SymPy 1.14.0
 in the tested environment. It uses no files or online services.
 
@@ -36,11 +44,12 @@ SOURCE_DATE_EPOCH=1798588800 FORCE_SOURCE_DATE=1 latexmk -pdf -jobname=four-stra
 python3 -I verify.py
 ~~~
 
-A clean build using only the three TeX sources reproduced the designated
-PDF byte for byte. All 28 pages were rendered and inspected, including the
-disk sectors on page 6, the initial word, the Smith and binary tables, the
-worked transition and the bibliography. The final log had no warnings,
-unresolved references or bad boxes. All nine bibliography links were
+A clean build using only the six TeX sources reproduced the designated
+PDF byte for byte. All 40 pages were rendered and inspected, including the
+disk sectors on page 8, the initial word, the Smith and binary tables, the
+worked transition, correction table (19), Lee product, joint images and the
+bibliography. The final log had no warnings,
+unresolved references or bad boxes. All thirteen bibliography links were
 present in the PDF and the fonts were embedded.
 
 The isolated supplement run ended with “All exact checks passed”.
@@ -57,11 +66,20 @@ internally during development. The supplement is self-contained.
 | §10.3 | Both eight-row matrices have binary rank eight. The divided operations on Av reproduce CBAv. Duplicating a row drops rank. |
 | §13 | Dominant eigenrows and all required cross terms of the conjugating powers. |
 | §14 | Pure lifts at all three orders. The order-eight boundary scalar survives linearly and dies projectively. The order-eighteen deletion test fails as predicted. |
+| §§15–16 and 20 | Translation basis at \(-1\), shears and their commutator modulo 8 and 16, reductions at 3 and 5, and the two small specializations. |
+| §18 | All five rows of (19) and both correction vectors. Omitting the swap fails modulo eight. Binomial divisibility at level 2304 and the five unit Smith entries of the edge differences. |
+| §19 | Lee’s 40 ordered factors, norm, integral lift and edge coefficients. The plane shear is 3600, the discrepancy is \((1816,8)\) and the gcd of the orbit minors is 192. |
+| §21 | Common permutation images, exceptional order-eight twist and isolation of the squares at all three orders. |
 
 The supplement checks finite identities and initial lattices. The
 descent and coset argument, retractions, profinite section, local
 induction, independence of residue orbits, two ping-pong arguments
 and passage from pairs to a finite-index product are written proofs.
+The extension to completed local points in (14), the lift of finite
+embedding problems in §17, the passage from (19) to all congruence
+levels and the closure argument in §21 likewise require the text.
+Internal negative controls also rejected changes in a jet, a correction
+exponent, the order or signs in Lee’s product and an isolation exponent.
 
 ## Sources and scope of comparison
 
@@ -82,7 +100,7 @@ and passage from pairs to a finite-index product are written proofs.
   arXiv:math/9801088, Theorem 0.2.
 - Koike, arXiv:math/0009200, Theorem 3.1(1), gives the arithmetic
   context for the five-point permutation quotient, with the sign
-  adjoined. Proposition 5 computes the indices directly in the Burau
+  adjoined. Proposition 9 computes the indices directly in the Burau
   lattice.
 - Funar and Kohno, arXiv:0907.0568v4, Definition 3.1 and Proposition
   3.4, give the complete projective presentation on the squares for
@@ -95,12 +113,26 @@ and passage from pairs to a finite-index product are written proofs.
   arXiv:1203.5210v2, Theorem 1.1. Checked primitivity, dimension,
   semisimplicity, order and the exclusion of the small exceptional case.
   The original classification proof was not independently reconstructed.
+- Everitt, arXiv:math/9907148, theorem on p. 1, treats all sufficiently
+  large degrees for finitely generated non-elementary Fuchsian groups.
+  Larsen and Pink, Theorem 0.2, supplies the comparison with bounded
+  dimensional linear groups over fields. Section 15 proves the explicit
+  section bound and independence directly.
+- Mel’nikov, Math. USSR-Izv. 12 (1978), p. 17 after Proposition 4.2,
+  uses the centre of the congruence quotient in the classical case.
+  Section 17 gives the lifting proof with the additional abelian test.
+- Lee, arXiv:2405.16607v3, Definition 4.8 and the example on p. 32,
+  supplies the three-strand parameters. The ordered product, signs,
+  normalization and lift are checked directly. No classification of
+  three-strand elements is used.
 
 ## PDF-only readings and technical review
 
-Two fresh internal AI readers each received only a compiled PDF under a
+Fresh internal AI readers each received only a compiled PDF under a
 generic filename and the five reader questions. They had no research
 history, source, supplement or accompanying mathematical explanation.
+
+### Earlier edition
 
 The first read the 28-page PDF with SHA-256
 `fa04ea896b84bf1484ec4dde8d483ba1d605d5a0a20df73920fd8c8dbba09013`.
@@ -123,7 +155,7 @@ review also covered the two indices at ten, the common permutation
 map, the normal core, the scalar discrepancy at eight and all types
 of coordinate pairs.
 
-The second reader received the final PDF with SHA-256
+The second reader received the revised 28-page PDF with SHA-256
 `9025a0e988c5f3936d04398028c4aa3bf2835172c6af1fa361f86c293a6783a5`.
 
 - It identified the explicit free virtual retract, the contrast
@@ -141,10 +173,46 @@ The second reader received the final PDF with SHA-256
   theorems. The source checks and supplement run above are separate
   internal checks.
 
+### Current edition
+
+A fresh reader of the 40-page PDF with SHA-256
+`00bde22793900b4bfaf3fa9a0f35e6efb4f07ce26e4fbe94f5ad367ca92bffdb`
+identified the single finite test, infinite index, two countable-rank
+quotients, joint comparison and rank-four witnesses. It explained
+why the folds distinguish elements while local corrections approximate
+them. It located the key extension at (14) on p. 31 and the hardest
+steps in Lemma 13 on pp. 17–19 and Proposition 14 on pp. 19–24.
+It distinguished (23) from full separation of cosets and (24) from a
+solution of separability. It found no definite error. External inputs
+and the longer finite calculations required separate checking. It
+also pointed out that the supplement was unnamed. The revised p. 40
+names the supplied file. The other 39 pages rendered identically.
+
+A second fresh PDF-only reader reviewed the current 40-page PDF,
+SHA-256 `1aa2c92d139527ef626b32afb48ad40f9d0880ad81f98d431a0462c33300aaac`.
+
+- It identified the finite closure criterion, infinite index, two
+  free profinite quotients, joint images and explicit rank-four
+  subgroup. It could not assess priority from the PDF.
+- It explained how the folds agree on braids, how the reflection
+  gives the pure triangle image and how the retraction separates
+  words. It related the local corrections to the jet tests.
+- It traced (14) to the two successive commutators of Lemma 13
+  and to the action on Sylow abelianizations in Proposition 14.
+- It noted the two open questions on pp. 38–40 and the dependence
+  of the approximating homomorphism on the tests.
+- It found no definite internal error. The Smith forms, binary data,
+  integral word and 40-factor product still require arithmetic
+  replay, and the classification and specialization hypotheses
+  require the sources. The reader recognized the projective treatment
+  of the order-eight exponent on p. 27. The supplement run and
+  literature checks above were separate from this reading.
+
 ## Before submission
 
 Obtain specialist review of the descent, folds and deletions, profinite
-section and the lifting and independence arguments of §§10–11. Obtain an
+section, the lifting and independence arguments of §§10–11, the extension
+to completed points, the finite criterion and §§17–21. Obtain an
 independent replay of the finite inputs. The author should review the
 arguments and disclosure and check the chosen venue’s requirements before
 release. No external human review, independent replay, formal verification,

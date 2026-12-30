@@ -24,6 +24,7 @@
 \DeclareMathOperator{\diag}{diag}
 \DeclareMathOperator{\ord}{ord}
 \DeclareMathOperator{\PGL}{PGL}
+\DeclareMathOperator{\PSL}{PSL}
 \title[Closures of the four-strand Burau image]{The profinite and congruence closures\\
 of the four-strand Burau image}
 \author{Roy van Rijn}
@@ -32,20 +33,23 @@ of the four-strand Burau image}
 
 \begin{document}
 \begin{abstract}
-In Salter's four-strand unitary targets we construct a free subgroup
-of rank four whose nonidentity elements can each be separated from
-all braid matrices by a finite group quotient. Every finite reduction
-of the Laurent entries, however, puts the whole subgroup inside the
-braid image. One injective homomorphism into the braid image matches
-all words for any prescribed finite list of such reductions and any
-integral Taylor order at \(t=1\). The free subgroup is a virtual
-retract. Its profinite closure meets the braid closure trivially,
-and the congruence kernel contains a closed free profinite group of
-rank four. We prove these assertions also modulo the centre.
-The key is a pair of projective folds whose joint image is a fibre
-product of triangle groups. Further specializations and strand
-deletions give a virtual surjection onto twelve copies of the free
-group of rank two.
+We compare the profinite and Laurent congruence closures of the
+Burau image in Salter's four-strand targets, also modulo the centre.
+One explicit finite ring determines the congruence closure, which
+is open. The profinite closure has infinite index. The congruence
+kernel and its intersection with the profinite braid closure each
+map onto the free profinite group of countably infinite rank.
+To distinguish these two kernels we compute their joint images
+under a modular fold and a triangle group comparison. Their coset
+space maps onto the profinite completion of \(\Delta(5,5,5)\),
+and a rank-two abelian quotient of the larger kernel kills the
+smaller one. An explicit free subgroup of rank four meets the
+profinite braid closure trivially, yet a single injective braid
+approximation works for all its words at any prescribed finite
+list of Laurent reductions and integral Taylor orders at \(1\).
+We reduce separability of the braid image to a closure problem
+inside the simultaneous kernel of a finite list of specializations
+and first derivatives.
 \end{abstract}
 \maketitle
 
@@ -78,7 +82,64 @@ all finite quotient rings of \(\Lambda\). In the central quotient
 we divide each finite image by the image of the centre.
 Let \(c_{\mathcal G}:\widehat{\mathcal G}\to\mathcal G_{\rm cong}\)
 be the natural surjection. Bars on subgroups denote closure in
-the profinite completion.
+the profinite completion. Put
+\[
+  P=\overline{\mathcal B},\qquad Q=c_{\mathcal G}(P),\qquad
+  \mathcal C=\ker c_{\mathcal G},\qquad \mathcal C_B=\mathcal C\cap P.
+\]
+By compactness \(Q\) is the congruence closure of the braid image.
+All homomorphisms between profinite groups below are continuous.
+
+\begin{theorem}\label{thm:kernel}
+Both \(\mathcal C\) and \(\mathcal C_B\) surject onto the free
+profinite group of countably infinite rank, with a countable free
+basis converging to the identity. In particular each surjects onto
+\[
+                      \prod_{m\ge5} A_m^{\mathbb N}.
+\]
+\end{theorem}
+
+The size of the congruence kernel alone therefore says little
+about which braid cosets escape detection by Laurent reductions.
+The relevant object is the compact space
+\begin{equation}\label{eq:cosets}
+   c_{\mathcal G}^{-1}(Q)/P=\mathcal C P/P
+                \ \cong\ \mathcal C/\mathcal C_B.
+\end{equation}
+Indeed \(c\mathcal C_B\mapsto cP\) is a continuous bijection
+between compact Hausdorff spaces. We use cosets \(gH\) throughout
+and make no assumption of normality.
+
+\begin{theorem}\label{thm:open}
+In the reduced target \(Q\) is the inverse image of the braid
+image under reduction modulo the single ideal
+\begin{equation}\label{eq:oneideal}
+        \mathfrak a=(2304,(t^2-1)^2(t^2-t+1)(t^2+1)).
+\end{equation}
+The same holds after restriction from the unreduced target and
+after dividing by the image of the centre. In particular \(Q\)
+is open. The matrix \(W_0\) itself belongs to
+\(c_{\mathcal G}^{-1}(Q)\).
+\end{theorem}
+
+\begin{theorem}\label{thm:comparison}
+The space \eqref{eq:cosets} maps continuously onto the profinite
+completion of the orientation-preserving triangle group
+\(\Delta(5,5,5)\). Already the discrete elements passing all
+finite Laurent braid tests realize every element of this triangle
+group. Also there is a group epimorphism
+\(\mathcal C\to\widehat\Z^{\,2}\) killing \(\mathcal C_B\).
+In particular \(P\) has infinite index.
+\end{theorem}
+
+We compute the joint image of these invariants in
+Section~\ref{sec:joint}. The group epimorphism measures a defect
+in abelianization after folding at \(-1\). The triangle coordinate
+compares that fold with a second route through a root of unity.
+
+\subsection*{A free subgroup in the difference}
+Here is a family of discrete witnesses which can be tested
+simultaneously.
 
 \begin{theorem}\label{thm:closures}
 The four conjugates \(D_0,\ldots,D_3\) of \(D_*\) in
@@ -163,15 +224,10 @@ A subgroup of index \(150\) in \(\mathcal G\) retracts onto
 \]
 \end{theorem}
 
-Sections~\ref{sec:target}--\ref{sec:disk} prove infinite index
-directly. Sections~\ref{sec:ten}--\ref{sec:retract} identify the
-joint image and construct the retraction. Section~\ref{sec:closures}
-uses the two coordinates to prove Theorem~\ref{thm:closures}
-assuming Theorem~\ref{thm:approx}. The latter has a separate proof
-in Sections~\ref{sec:local}--\ref{sec:free}. Finally,
-Section~\ref{sec:twelve} obtains a product of twelve free groups as a quotient
-of a finite-index subgroup. That argument is independent of
-congruence approximation.
+The subgroup generated by the braids and \(W_0\) already realizes
+this fibre product. Thus Theorem~\ref{thm:open} will give the
+discrete assertion of Theorem~\ref{thm:comparison} by taking
+the pointwise difference \(\beta_{10}\alpha_{10}^{-1}\).
 
 \subsection*{Why congruences miss the obstruction}
 In finite rings one must match local conditions simultaneously.
@@ -191,6 +247,48 @@ alter the approximant by words invisible to all the prescribed tests.
 At an auxiliary real parameter these words have rank-one limits,
 allowing a second ping-pong argument, this time \emph{inside} the braid image.
 
+\subsection*{The remaining separation problem}
+Is every discrete element of \(P\) a braid matrix? Equivalently,
+is \(\mathcal B\) closed in the topology on \(\mathcal G\) defined
+by all its finite group quotients? The following simultaneous
+condition reduces the problem. A first jet records both value
+and first derivative. Set \(t_d=-\exp(2\pi i/d)\).
+
+\begin{theorem}\label{thm:match}
+In the reduced target before the central quotient, let a discrete
+element have image in \(P\). One braid matches its determinant,
+first jets at \(1,-1\), value modulo \(t^2-t+1\), action modulo
+the radical at \(i\), and full matrices at \(t_8,t_{10},t_{18}\).
+\end{theorem}
+
+The three full specializations here have infinite image. The
+difficulty is to realize them together with the integral conditions.
+Section~\ref{sec:separability} gives the precise remaining closure
+problem in \eqref{eq:reduction}. We leave it open.
+
+\subsection*{Plan of the proof}
+We reserve \(P,Q\) for the two closures in the introduction
+and from Section~\ref{sec:modular} onwards. In the intervening
+matrix calculations these letters have local meanings.
+Sections~\ref{sec:target}--\ref{sec:disk} prove infinite index
+directly. Sections~\ref{sec:ten}--\ref{sec:retract} identify the
+joint image and construct the retraction. Section~\ref{sec:closures}
+proves Theorem~\ref{thm:closures} assuming Theorem~\ref{thm:approx},
+proved in Sections~\ref{sec:local}--\ref{sec:free}.
+
+There are two routes to alternating quotients.
+Sections~\ref{sec:twelve} and~\ref{sec:modular} use twelve free
+factors and a Sylow obstruction for linear groups of degree at most
+four. This gives a direct argument in degrees at least \(49\).
+For Theorem~\ref{thm:kernel} we return to approximation.
+The local proof shows that a short list of tests suffices for
+membership in the congruence closure of \(M(K)\). It allows us
+to lift a normal subgroup of a free profinite group through
+\(\mathcal C_B\). We then solve the tests explicitly to prove
+Theorem~\ref{thm:open} in Section~\ref{sec:finite-test}.
+To compute the two kernel images exactly we need one further
+integral matrix, obtained from a three-strand example of Lee.
+
 \subsection*{Relation to earlier results}
 Lee \cite[Theorems~1.1 and~1.2]{L} gives four-strand counterexamples
 assuming faithfulness of Burau, including one commuting with a
@@ -202,8 +300,9 @@ Salter \cite[Theorem~A and Corollary~B]{S} proves density for the
 \((t-1)\)-adic topology for at least five strands.
 Theorem~\ref{thm:approx} concerns a specified subgroup at four
 strands, keeps the fold trivial and includes arbitrary finite ring
-tests. Density in the whole four-strand target remains a separate
-question.
+tests. The finite criterion of Theorem~\ref{thm:open} concerns
+the Laurent congruence topology. It does not settle density in
+the integral \((t-1)\)-adic topology.
 
 \section{The integral target and its centre}\label{sec:target}
 
@@ -1475,23 +1574,25 @@ finite-index domain. This proves Theorem~\ref{thm:twelve},
 since all coordinates kill the centre. This is a lower bound
 on the number of factors.
 
+\input{modular}
+\input{comparison}
+\input{separation}
+
 \paragraph{Exact calculations.}
-The accompanying Python supplement uses SymPy for the Laurent
-identities, the specialization and trace calculations, the integral
-word \eqref{eq:witness}, the Smith forms and the two binary tables
-in Section~\ref{sec:small}. It also checks the specialized pure
-lifts, reflection and descent identities, permutation groups
-of orders \(24,120\) and detection over \(\F_{16}\).
-All input matrices and words are specified
-above. The calculations supply finite identities and initial lattices.
-The arguments extending them to arbitrary depths, simultaneous tests
-and all reduced words are given in the text.
+The supplement \texttt{verify.py} uses SymPy to verify
+the Laurent, specialization and descent identities, the permutation
+groups of orders \(24,120\), detection over \(\F_{16}\), the word
+\eqref{eq:witness}, the Smith forms and the binary tables.
+It also checks the modular calculations, \eqref{eq:correctiontable},
+Lee's product, lift and minors, and the powers isolating the three
+specializations. The proofs for arbitrary depths, simultaneous tests
+and all reduced words are in the text.
 
 \paragraph{AI assistance and review.}
 ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
 exposition, proof review and verification code.
 
-\begin{thebibliography}{9}
+\begin{thebibliography}{99}
 
 \bibitem{BBB}
 V.~Bharathram, J.~S.~Birman and T.~E.~Brendle,
@@ -1517,6 +1618,11 @@ Algebr. Geom. Topol. \textbf{24} (2024), 2787--2805.
 We use the numbering of
 \href{https://arxiv.org/abs/2210.06561v2}{arXiv:2210.06561v2}.
 
+\bibitem{Ev}
+B.~Everitt,
+\emph{Alternating quotients of Fuchsian groups},
+\href{https://arxiv.org/abs/math/9907148}{arXiv:math/9907148} (1999).
+
 \bibitem{FK}
 L.~Funar and T.~Kohno,
 \emph{On Burau's representations at roots of unity},
@@ -1530,10 +1636,27 @@ K.~Koike,
 modular forms on the ball},
 \href{https://arxiv.org/abs/math/0009200}{arXiv:math/0009200} (2000).
 
+\bibitem{LP}
+M.~J.~Larsen and R.~Pink,
+\emph{Finite subgroups of algebraic groups},
+\href{https://people.math.ethz.ch/~pink/ftp/LP5.pdf}{J. Amer. Math. Soc.
+\textbf{24} (2011), 1105--1158}.
+
+\bibitem{L3}
+D.~Lee,
+\emph{Salter's question on the image of the Burau representation of \(B_3\)},
+\href{https://arxiv.org/abs/2405.16607v3}{arXiv:2405.16607v3} (2024).
+
 \bibitem{L}
 D.~Lee,
 \emph{Salter's question on the image of the Burau representation of \(B_4\)},
 \href{https://arxiv.org/abs/2412.11853v2}{arXiv:2412.11853v2} (2024).
+
+\bibitem{Mel}
+O.~V.~Mel'nikov,
+\emph{Normal subgroups of free profinite groups},
+\href{https://doi.org/10.1070/IM1978v012n01ABEH002289}{Math. USSR-Izv.
+\textbf{12} (1978), 1--20}.
 
 \bibitem{S}
 N.~Salter,

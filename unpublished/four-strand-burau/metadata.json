@@ -4,29 +4,32 @@
     "name": "Roy van Rijn",
     "orcid": "0009-0000-2808-0645"
   },
-  "summary": "An explicit free subgroup of rank four meets the profinite braid closure trivially and lies in the Laurent congruence closure. Two projective folds give a virtual retraction and finite separating quotients. The congruence kernel contains a free profinite group of rank four.",
+  "summary": "One finite Laurent test determines the open four-strand congruence braid closure. The ambient profinite braid closure has infinite index. Both the congruence kernel and its braid part surject onto the free profinite group of countably infinite rank. Their exact modular and triangle images distinguish cosets. Full braid separability remains open.",
   "status": "ready-for-review",
   "published": false,
   "catalogued_on": "2026-12-30",
   "source": "main.tex",
   "pdf": "four-strand-burau.pdf",
   "build": "SOURCE_DATE_EPOCH=1798588800 FORCE_SOURCE_DATE=1 latexmk -pdf -jobname=four-strand-burau -interaction=nonstopmode -halt-on-error main.tex",
-  "abstract": "In Salter's four-strand unitary targets we construct a free subgroup\nof rank four whose nonidentity elements can each be separated from\nall braid matrices by a finite group quotient. Every finite reduction\nof the Laurent entries, however, puts the whole subgroup inside the\nbraid image. One injective homomorphism into the braid image matches\nall words for any prescribed finite list of such reductions and any\nintegral Taylor order at \\(t=1\\). The free subgroup is a virtual\nretract. Its profinite closure meets the braid closure trivially,\nand the congruence kernel contains a closed free profinite group of\nrank four. We prove these assertions also modulo the centre.\nThe key is a pair of projective folds whose joint image is a fibre\nproduct of triangle groups. Further specializations and strand\ndeletions give a virtual surjection onto twelve copies of the free\ngroup of rank two.",
+  "abstract": "We compare the profinite and Laurent congruence closures of the\nBurau image in Salter's four-strand targets, also modulo the centre.\nOne explicit finite ring determines the congruence closure, which\nis open. The profinite closure has infinite index. The congruence\nkernel and its intersection with the profinite braid closure each\nmap onto the free profinite group of countably infinite rank.\nTo distinguish these two kernels we compute their joint images\nunder a modular fold and a triangle group comparison. Their coset\nspace maps onto the profinite completion of \\(\\Delta(5,5,5)\\),\nand a rank-two abelian quotient of the larger kernel kills the\nsmaller one. An explicit free subgroup of rank four meets the\nprofinite braid closure trivially, yet a single injective braid\napproximation works for all its words at any prescribed finite\nlist of Laurent reductions and integral Taylor orders at \\(1\\).\nWe reduce separability of the braid image to a closure problem\ninside the simultaneous kernel of a finite list of specializations\nand first derivatives.",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification": {
-    "scope": "Internal proof and primary-source checks, two isolated PDF-only AI readings including the current edition, and source-aware technical review. Exact symbolic and integer calculations including order-ten descent, triangle words and detection over the field of sixteen elements. Reproducible clean build and inspection of all 28 pages.",
+    "scope": "Internal proof and primary-source checks, isolated PDF-only AI readings and source-aware technical review. Exact symbolic and integer checks include order-ten descent, the two jets, the level-2304 corrections, Lee’s 40 factors and integral lift, orbit index 192 and isolation at orders 8, 10 and 18. Reproducible clean build and inspection of all 40 pages.",
     "sha256": {
-      "main.tex": "4a4c34546f9ed8cd0bc808ac2bde558ecf8396af6b615e6ffcedc4c4e1cd5e42",
+      "main.tex": "1773599a62cd87dbd8a3420a981f5374a1b1cae29b47b2a2c7171b253e126150",
       "exceptional.tex": "792ebdc1a30803388b0fdb6740dd6ee6abea9cadcef6e1387c068851fdaa68d4",
       "ordinary.tex": "036378a9a5cdece6600ab7c65e7eb694ac4794ff88398b0b9f7a761ee07840c5",
-      "verify.py": "09b19836cdfc02a2261a3ebe4273247e9f99ff00374dab2f28c5e4107098b88b",
-      "four-strand-burau.pdf": "9025a0e988c5f3936d04398028c4aa3bf2835172c6af1fa361f86c293a6783a5"
+      "modular.tex": "eacd3e6baf02581e5e03418f2482dab3c37051e99e083aea1cb6fc90f6e33af2",
+      "comparison.tex": "460165d3707d084eaebfdd9648864c4bc93cd81356c70459ae5d1c94c0254dd9",
+      "separation.tex": "b17788a41cc0a2ae527a4793c81c628f4d86ae3c88c08e44a0e33bbe1da9f374",
+      "verify.py": "9cfb8274a570bb63310970b78851e95c1416329aec60f7151857912bd36eb890",
+      "four-strand-burau.pdf": "1aa2c92d139527ef626b32afb48ad40f9d0880ad81f98d431a0462c33300aaac"
     },
-    "limits": "External inputs include Dlugie, Funar and Kohno, Thurston and the classification stated by Brunat and Marin. No independent replay, formal verification, external review, submission or deposit."
+    "limits": "External inputs include Dlugie, Funar and Kohno, Thurston and the classification stated by Brunat and Marin. No independent replay, formal verification, external review, submission or deposit. The joint comparison describes a quotient of the coset space. Full separability remains open."
   },
   "next_steps": [
-    "Obtain specialist review of the order-ten descent, projective folds and deletions, profinite section, and simultaneous approximation at small and large residue orders.",
+    "Obtain specialist review of the descent, folds and deletions, simultaneous local approximation, profinite lifting, finite closure criterion and separability reduction.",
     "Independently replay the finite inputs, then review the author disclosure and venue requirements before release."
   ]
 }
