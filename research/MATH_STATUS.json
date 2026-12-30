@@ -198065,7 +198065,7 @@
           "sources": [
             {
               "path": "combinatorics/PAIRING_DYADIC.md",
-              "sha256": "7a929fdb1f5fa5030fec0f0fa2fc06867490115ba25d235be970a49cd9a7c343",
+              "sha256": "16388f7547d39869885e5370f480de07ed0a83e33c146e6e16a5c984a4225875",
               "locator": "Theorem (Packing vertices and edges)."
             }
           ]
@@ -198089,7 +198089,7 @@
           "sources": [
             {
               "path": "combinatorics/PAIRING_DYADIC.md",
-              "sha256": "7a929fdb1f5fa5030fec0f0fa2fc06867490115ba25d235be970a49cd9a7c343",
+              "sha256": "16388f7547d39869885e5370f480de07ed0a83e33c146e6e16a5c984a4225875",
               "locator": "Proposition (A row residue)."
             }
           ]
@@ -198116,7 +198116,7 @@
           "sources": [
             {
               "path": "combinatorics/PAIRING_DYADIC.md",
-              "sha256": "7a929fdb1f5fa5030fec0f0fa2fc06867490115ba25d235be970a49cd9a7c343",
+              "sha256": "16388f7547d39869885e5370f480de07ed0a83e33c146e6e16a5c984a4225875",
               "locator": "Theorem (Parity after exposing one triangle)."
             }
           ]
@@ -198140,7 +198140,7 @@
           "sources": [
             {
               "path": "combinatorics/PAIRING_DYADIC.md",
-              "sha256": "7a929fdb1f5fa5030fec0f0fa2fc06867490115ba25d235be970a49cd9a7c343",
+              "sha256": "16388f7547d39869885e5370f480de07ed0a83e33c146e6e16a5c984a4225875",
               "locator": "Corollary (Even counts on smaller graphs)."
             }
           ]
@@ -198167,7 +198167,7 @@
           "sources": [
             {
               "path": "combinatorics/PAIRING_DYADIC.md",
-              "sha256": "7a929fdb1f5fa5030fec0f0fa2fc06867490115ba25d235be970a49cd9a7c343",
+              "sha256": "16388f7547d39869885e5370f480de07ed0a83e33c146e6e16a5c984a4225875",
               "locator": "Theorem (Valuation on a cylinder)."
             }
           ]
@@ -198194,8 +198194,179 @@
           "sources": [
             {
               "path": "combinatorics/PAIRING_DYADIC.md",
-              "sha256": "7a929fdb1f5fa5030fec0f0fa2fc06867490115ba25d235be970a49cd9a7c343",
+              "sha256": "16388f7547d39869885e5370f480de07ed0a83e33c146e6e16a5c984a4225875",
               "locator": "Corollary (Simultaneous fixed precision)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/PAIRING_SWITCHES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-SWITCH-TWENTY",
+          "title": "Twenty divides the size of every trapped pentagon class",
+          "scope": "For a simple triangulated disk with pentagonal rim, a Kempe class in which every member uses all four rim colours has size divisible by twenty modulo colour permutation. At each apex the count is divisible by four and the two parities of the sum of the six component counts occur equally often.",
+          "proof_type": "written",
+          "verification_note": "Written cap argument and a fixed-point-free involution on incidences with interior components.",
+          "sources": [
+            {
+              "path": "combinatorics/PAIRING_SWITCHES.md",
+              "sha256": "343033e8db80b82a138518a5b4f09b7e87efa3829f0a81daf44aed25fda31629",
+              "locator": "Theorem (Twenty divides the class size)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_pairing_switches.py",
+          "artifact_hash": "sha256:132da74eecb7716fc97aca92b06e6c932a78f0e945622b21d68773af7f78d8d6",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/PAIRING_SWITCHES.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_pairing_switches.py",
+            "combinatorics/replay/check_kempe_cuts.py"
+          ],
+          "id": "COMB-SWITCH-EQUALITY",
+          "title": "The cycle and word rules follow from equality at twenty",
+          "scope": "Every trapped pentagon class of size twenty has a single twenty-cycle of the specified switches. It alternates totals eight and nine of two-colour components. The odd states at each apex differ by one interior switch. The cycle satisfies the cut and word conditions used for consecutive short cuts.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Written argument and binary rank certificate excluding a ten-cycle. The word recognition uses the previous winding proof.",
+          "sources": [
+            {
+              "path": "combinatorics/PAIRING_SWITCHES.md",
+              "sha256": "343033e8db80b82a138518a5b4f09b7e87efa3829f0a81daf44aed25fda31629",
+              "locator": "Theorem (Structure at twenty)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/PAIRING_SWITCHES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-SWITCH-REPAIR",
+          "title": "A repair test using just five interior components",
+          "scope": "In a trapped pentagon class of size twenty with interior minimum degree at least five, two consecutive apex positions whose odd states have interior components with at most eight outgoing edges suffice for a length-three repair and a colouring of the cone.",
+          "proof_type": "written",
+          "verification_note": "Application of the consecutive short cuts theorem. The shortness condition need not hold.",
+          "sources": [
+            {
+              "path": "combinatorics/PAIRING_SWITCHES.md",
+              "sha256": "343033e8db80b82a138518a5b4f09b7e87efa3829f0a81daf44aed25fda31629",
+              "locator": "Corollary (A test on five interior components)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/PAIRING_SWITCHES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-SWITCH-ZERO",
+          "title": "A stronger degree-five test for rank-four incidences",
+          "scope": "On simple sphere triangulations with minimum degree five, facial triangles and no induced quadrilateral, simultaneous vanishing forces 20 to divide N_v, 12 to divide every S_vw and 5·2^(n−4) to divide R_v at each degree-five vertex v and each neighbour w. When N_v=20 at most two of the five interior boundaries are short and they cannot be consecutive.",
+          "proof_type": "written",
+          "verification_note": "Written consequence of the class count and the vertex formulas, with the equality case using the repair test. The restrictions still permit positive numerical data.",
+          "sources": [
+            {
+              "path": "combinatorics/PAIRING_SWITCHES.md",
+              "sha256": "343033e8db80b82a138518a5b4f09b7e87efa3829f0a81daf44aed25fda31629",
+              "locator": "Corollary (A stronger divisibility at degree five)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/PAIRING_SWITCHES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-SWITCH-BALANCE",
+          "title": "Balancing every prefix within a Kempe class",
+          "scope": "In a triangulated disk of rim length q≥5 each four-colouring class under Kempe switches admits a representative with every prefix letter count within two of one third of the prefix length, in the three nonzero binary increments. Full counts differ by at most two.",
+          "proof_type": "written",
+          "verification_note": "Written proof using noncrossing signed pairs, four relations on five heights and repeated balancing.",
+          "sources": [
+            {
+              "path": "combinatorics/PAIRING_SWITCHES.md",
+              "sha256": "343033e8db80b82a138518a5b4f09b7e87efa3829f0a81daf44aed25fda31629",
+              "locator": "Lemma (Balanced representative)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/PAIRING_SWITCHES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-SWITCH-EXCHANGE",
+          "title": "Parallel swaps in two triangular layers",
+          "scope": "On a closed increment word using all three letters, disjoint adjacent swaps followed by one shift can be realized in two layers when each cyclic gap between successive occurrences of each letter contains at most one swap of the other two letters.",
+          "proof_type": "written",
+          "verification_note": "Written common output construction and reversal.",
+          "sources": [
+            {
+              "path": "combinatorics/PAIRING_SWITCHES.md",
+              "sha256": "343033e8db80b82a138518a5b4f09b7e87efa3829f0a81daf44aed25fda31629",
+              "locator": "Lemma (Parallel exchanges in two layers)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/PAIRING_SWITCHES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-SWITCH-CYLINDER",
+          "title": "Colouring a cylinder with prescribed Kempe classes on both disks",
+          "scope": "For two triangulated disks of equal rim length q≥5 joined by m≥220 uniform triangular layers, any pair of four-colouring Kempe classes on the disks admits a joint extension. Each pair gives at least 2^(⌊(m−220)/4⌋ max(1,⌊q/42⌋)) colourings up to permutation, hence positive rank-four incidences when both disks are colourable.",
+          "proof_type": "written",
+          "verification_note": "Written balancing, eleven phases of sorting and ten sets of parallel exchanges per phase. Small enumerations are tests only. No claim that every sphere has such a cylinder.",
+          "sources": [
+            {
+              "path": "combinatorics/PAIRING_SWITCHES.md",
+              "sha256": "343033e8db80b82a138518a5b4f09b7e87efa3829f0a81daf44aed25fda31629",
+              "locator": "Theorem (Joining prescribed Kempe classes)."
             }
           ]
         },
@@ -530144,22 +530315,32 @@
           },
           {
             "path": "combinatorics/PAIRING_DYADIC.md",
-            "sha256": "7a929fdb1f5fa5030fec0f0fa2fc06867490115ba25d235be970a49cd9a7c343",
+            "sha256": "16388f7547d39869885e5370f480de07ed0a83e33c146e6e16a5c984a4225875",
             "locator": "Proposition (A row residue)."
           },
           {
             "path": "combinatorics/PAIRING_DYADIC.md",
-            "sha256": "7a929fdb1f5fa5030fec0f0fa2fc06867490115ba25d235be970a49cd9a7c343",
+            "sha256": "16388f7547d39869885e5370f480de07ed0a83e33c146e6e16a5c984a4225875",
             "locator": "Corollary (Even counts on smaller graphs)."
           },
           {
             "path": "combinatorics/PAIRING_DYADIC.md",
-            "sha256": "7a929fdb1f5fa5030fec0f0fa2fc06867490115ba25d235be970a49cd9a7c343",
+            "sha256": "16388f7547d39869885e5370f480de07ed0a83e33c146e6e16a5c984a4225875",
             "locator": "Theorem (Valuation on a cylinder)."
+          },
+          {
+            "path": "combinatorics/PAIRING_SWITCHES.md",
+            "sha256": "343033e8db80b82a138518a5b4f09b7e87efa3829f0a81daf44aed25fda31629",
+            "locator": "Corollary (A stronger divisibility at degree five)."
+          },
+          {
+            "path": "combinatorics/PAIRING_SWITCHES.md",
+            "sha256": "343033e8db80b82a138518a5b4f09b7e87efa3829f0a81daf44aed25fda31629",
+            "locator": "Theorem (Joining prescribed Kempe classes)."
           }
         ],
-        "next_action": "On internally six-connected spheres show that 2^(n−5) fails to divide R_v at one vertex of degree five or six. A possible alternative is to violate the even counts forced on smaller planar graphs by the trapped class conditions.",
-        "assessment": "When t>0 the valuation of R_v is below n−3−⌈(n+18)/43⌉ log₂(4/3) at degree five or six. Simultaneous vanishing would force it to be at least n−5. Positive examples exceed n/6 by unbounded additive amounts. The vertex, adjacent pair and nonspanning plane counts can vanish modulo any fixed power of 30 even on four-colourable internally six-connected spheres."
+        "next_action": "On an internally six-connected least counterexample exclude divisibility of R_v by 5·2^(n−4) at one degree-five vertex or by 2^(n−5) at one degree-six vertex. Alternatively extend the disk joining argument to nonuniform triangulated annuli.",
+        "assessment": "When t>0 the valuation of R_v is below n−3−⌈(n+18)/43⌉ log₂(4/3) at degree five or six. Simultaneous vanishing forces at least n−4 at degree five and n−5 at degree six. Each trapped pentagon class contributes a multiple of twenty to N_v. A cylinder of 220 uniform triangular layers between colourable disks excludes vanishing, independently of circumference. Positive examples exceed n/6 in valuation by unbounded additive amounts and fixed powers of 30 can miss the vertex, pair and nonspanning plane counts."
       },
       {
         "id": "GAP-COMB-PARITY-CYCLE",
@@ -530538,8 +530719,80 @@
         "sources": [
           {
             "path": "combinatorics/PAIRING_DYADIC.md",
-            "sha256": "7a929fdb1f5fa5030fec0f0fa2fc06867490115ba25d235be970a49cd9a7c343",
+            "sha256": "16388f7547d39869885e5370f480de07ed0a83e33c146e6e16a5c984a4225875",
             "locator": "An exponential reduction in the number of colourings"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "SRC-COMB-SWITCH-WORDS",
+        "title": "Ten apex positions and the disk boundary",
+        "scope": "Binary elimination on all 46 possible apex words for a circuit of length ten raises the triangle boundary rank from 149 to 150 upon adjoining the rim. Separate tests reconstruct six classes from the stored graphs and check small rings and the height relations.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_pairing_switches.py",
+            "sha256": "132da74eecb7716fc97aca92b06e6c932a78f0e945622b21d68773af7f78d8d6",
+            "locator": "check_ten, check_classes, check_heights, check_layers and check_sorting"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-COMB-SWITCH-PARITY",
+        "title": "Two-colour component parity with a shared colour class",
+        "scope": "Euler's formula on the sphere fixes the parity of the sum of the six two-colour component counts given any one colour class. Capping the pentagon compares disk states.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/PAIRING_SWITCHES.md",
+            "sha256": "343033e8db80b82a138518a5b4f09b7e87efa3829f0a81daf44aed25fda31629",
+            "locator": "The parity of the number of components"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "SRC-COMB-SWITCH-PATHS",
+        "title": "Switching pairs of rim increments",
+        "scope": "Paths across triangles at the changes of a binary bit give noncrossing pairs of the positions carrying either of two increments. Switching the other bit on one side of a path exchanges those increments at its two ends within the disk Kempe class.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/PAIRING_SWITCHES.md",
+            "sha256": "343033e8db80b82a138518a5b4f09b7e87efa3829f0a81daf44aed25fda31629",
+            "locator": "Balancing every prefix of a rim"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "SRC-COMB-SWITCH-LAYER",
+        "title": "Transition across one triangular layer",
+        "scope": "Equation (4) characterizes a layer between consistently indexed cyclic increment words. A transition always exists, and reversing one shifts the original word once.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/PAIRING_SWITCHES.md",
+            "sha256": "343033e8db80b82a138518a5b4f09b7e87efa3829f0a81daf44aed25fda31629",
+            "locator": "Moving across a triangular annulus"
           }
         ],
         "evidence_type": "written_proof"
@@ -847302,7 +847555,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/PAIRING_DYADIC.md",
-          "sha256": "7a929fdb1f5fa5030fec0f0fa2fc06867490115ba25d235be970a49cd9a7c343",
+          "sha256": "16388f7547d39869885e5370f480de07ed0a83e33c146e6e16a5c984a4225875",
           "locator": "Theorem (Packing vertices and edges)."
         }
       },
@@ -847318,7 +847571,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/PAIRING_DYADIC.md",
-          "sha256": "7a929fdb1f5fa5030fec0f0fa2fc06867490115ba25d235be970a49cd9a7c343",
+          "sha256": "16388f7547d39869885e5370f480de07ed0a83e33c146e6e16a5c984a4225875",
           "locator": "Proposition (A row residue)."
         }
       },
@@ -847333,7 +847586,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/PAIRING_DYADIC.md",
-          "sha256": "7a929fdb1f5fa5030fec0f0fa2fc06867490115ba25d235be970a49cd9a7c343",
+          "sha256": "16388f7547d39869885e5370f480de07ed0a83e33c146e6e16a5c984a4225875",
           "locator": "Theorem (Parity after exposing one triangle)."
         }
       },
@@ -847350,7 +847603,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/PAIRING_DYADIC.md",
-          "sha256": "7a929fdb1f5fa5030fec0f0fa2fc06867490115ba25d235be970a49cd9a7c343",
+          "sha256": "16388f7547d39869885e5370f480de07ed0a83e33c146e6e16a5c984a4225875",
           "locator": "Corollary (Even counts on smaller graphs)."
         }
       },
@@ -847367,7 +847620,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/PAIRING_DYADIC.md",
-          "sha256": "7a929fdb1f5fa5030fec0f0fa2fc06867490115ba25d235be970a49cd9a7c343",
+          "sha256": "16388f7547d39869885e5370f480de07ed0a83e33c146e6e16a5c984a4225875",
           "locator": "Theorem (Valuation on a cylinder)."
         }
       },
@@ -847383,8 +847636,115 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/PAIRING_DYADIC.md",
-          "sha256": "7a929fdb1f5fa5030fec0f0fa2fc06867490115ba25d235be970a49cd9a7c343",
+          "sha256": "16388f7547d39869885e5370f480de07ed0a83e33c146e6e16a5c984a4225875",
           "locator": "Corollary (Simultaneous fixed precision)."
+        }
+      },
+      {
+        "id": "RULE-COMB-SWITCH-TWENTY",
+        "premises": [
+          "SRC-COMB-SWITCH-PARITY"
+        ],
+        "conclusion": "COMB-SWITCH-TWENTY",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/PAIRING_SWITCHES.md",
+          "sha256": "343033e8db80b82a138518a5b4f09b7e87efa3829f0a81daf44aed25fda31629",
+          "locator": "Theorem (Twenty divides the class size)."
+        }
+      },
+      {
+        "id": "RULE-COMB-SWITCH-EQUALITY",
+        "premises": [
+          "COMB-SWITCH-TWENTY",
+          "SRC-COMB-SWITCH-WORDS",
+          "COMB-KEMPE-WINDING"
+        ],
+        "conclusion": "COMB-SWITCH-EQUALITY",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/PAIRING_SWITCHES.md",
+          "sha256": "343033e8db80b82a138518a5b4f09b7e87efa3829f0a81daf44aed25fda31629",
+          "locator": "Theorem (Structure at twenty)."
+        }
+      },
+      {
+        "id": "RULE-COMB-SWITCH-REPAIR",
+        "premises": [
+          "COMB-SWITCH-EQUALITY",
+          "COMB-KEMPE-WINDING"
+        ],
+        "conclusion": "COMB-SWITCH-REPAIR",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/PAIRING_SWITCHES.md",
+          "sha256": "343033e8db80b82a138518a5b4f09b7e87efa3829f0a81daf44aed25fda31629",
+          "locator": "Corollary (A test on five interior components)."
+        }
+      },
+      {
+        "id": "RULE-COMB-SWITCH-ZERO",
+        "premises": [
+          "COMB-PLANAR-INCIDENCES",
+          "COMB-LOOP-PLANE",
+          "COMB-SWITCH-TWENTY",
+          "COMB-SWITCH-REPAIR"
+        ],
+        "conclusion": "COMB-SWITCH-ZERO",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/PAIRING_SWITCHES.md",
+          "sha256": "343033e8db80b82a138518a5b4f09b7e87efa3829f0a81daf44aed25fda31629",
+          "locator": "Corollary (A stronger divisibility at degree five)."
+        }
+      },
+      {
+        "id": "RULE-COMB-SWITCH-BALANCE",
+        "premises": [
+          "SRC-COMB-SWITCH-PATHS"
+        ],
+        "conclusion": "COMB-SWITCH-BALANCE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/PAIRING_SWITCHES.md",
+          "sha256": "343033e8db80b82a138518a5b4f09b7e87efa3829f0a81daf44aed25fda31629",
+          "locator": "Lemma (Balanced representative)."
+        }
+      },
+      {
+        "id": "RULE-COMB-SWITCH-EXCHANGE",
+        "premises": [
+          "SRC-COMB-SWITCH-LAYER"
+        ],
+        "conclusion": "COMB-SWITCH-EXCHANGE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/PAIRING_SWITCHES.md",
+          "sha256": "343033e8db80b82a138518a5b4f09b7e87efa3829f0a81daf44aed25fda31629",
+          "locator": "Lemma (Parallel exchanges in two layers)."
+        }
+      },
+      {
+        "id": "RULE-COMB-SWITCH-CYLINDER",
+        "premises": [
+          "COMB-SWITCH-EXCHANGE",
+          "COMB-SWITCH-BALANCE",
+          "COMB-PLANAR-INCIDENCES",
+          "COMB-LOOP-PLANE"
+        ],
+        "conclusion": "COMB-SWITCH-CYLINDER",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/PAIRING_SWITCHES.md",
+          "sha256": "343033e8db80b82a138518a5b4f09b7e87efa3829f0a81daf44aed25fda31629",
+          "locator": "Theorem (Joining prescribed Kempe classes)."
         }
       },
       {
@@ -1026207,6 +1026567,14 @@
               "nodes": [
                 "COMB-FIVE-THREE"
               ]
+            },
+            {
+              "path": "combinatorics/PAIRING_SWITCHES.md",
+              "locator": "What equality forces",
+              "role": "context",
+              "nodes": [
+                "COMB-SWITCH-EQUALITY"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1026291,6 +1026659,14 @@
               "nodes": [
                 "COMB-FIVE-THREE"
               ]
+            },
+            {
+              "path": "combinatorics/PAIRING_SWITCHES.md",
+              "locator": "Balancing every prefix of a rim",
+              "role": "context",
+              "nodes": [
+                "COMB-SWITCH-BALANCE"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1026343,6 +1026719,81 @@
           ],
           "verification": "source_read",
           "verification_basis": "Read the extremal statement for simple sphere triangulations of order at least five, its non-biwheel estimate and triangle ordering argument. The restricted exponential estimate is proved directly."
+        },
+        {
+          "id": "REF-COMB-SWITCH-TUTTE",
+          "title": "On the Four-Colour Conjecture",
+          "title_status": "source_title",
+          "citation": "W. T. Tutte, 1945, §§2–5, Theorems II, IV and V.",
+          "identifiers": {},
+          "urls": [
+            "https://homepages.math.uic.edu/~kauffman/Tutte.pdf"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "combinatorics/PAIRING_SWITCHES.md",
+              "locator": "The parity of the number of components",
+              "role": "context",
+              "nodes": [
+                "COMB-SWITCH-TWENTY",
+                "COMB-SWITCH-EQUALITY"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the shared-class parity, pentagonal circuit construction, divisibility by ten and length-ten obstruction. We give the parity proof, an incidence count for an entire class and a binary check for ten."
+        },
+        {
+          "id": "REF-COMB-SWITCH-MOHAR",
+          "title": "Kempe Equivalence of Colorings",
+          "title_status": "source_title",
+          "citation": "Bojan Mohar, Graph Theory, Trends in Mathematics (2006), 287–297, Proposition 4.3.",
+          "identifiers": {},
+          "urls": [
+            "https://users.fmf.uni-lj.si/mohar/Reprints/2006/BM06_GTP06_Bondy_KempeEquivalence.pdf#page=7"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "combinatorics/PAIRING_SWITCHES.md",
+              "locator": "A uniform bound independent of the circumference",
+              "role": "context",
+              "nodes": [
+                "COMB-SWITCH-CYLINDER"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the filling proposition for a facial cycle and two colourings of one planar graph. Our extension concerns two disks and a fixed intervening triangulation."
+        },
+        {
+          "id": "REF-COMB-SWITCH-ALBERT",
+          "title": "Permutations as product of parallel transpositions",
+          "title_status": "source_title",
+          "citation": "Chase Albert, Chi-Kwong Li, Gilbert Strang and Gexin Yu, Theorem 2.1, DOI 10.1137/100807478.",
+          "identifiers": {
+            "doi": "10.1137/100807478"
+          },
+          "urls": [
+            "https://gyu.people.wm.edu/Permutations%20as%20product%20of%20parallel%20transpositions.pdf"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "combinatorics/PAIRING_SWITCHES.md",
+              "locator": "Eleven sorting phases",
+              "role": "context",
+              "nodes": [
+                "COMB-SWITCH-CYLINDER"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the greedy factorization theorem with at most 2b−1 steps for bandwidth b. We prove a bound for alternating odd and even phases from prefix counts directly."
         },
         {
           "id": "REF-COMB-KEMPE-DIAMOND",
@@ -1437080,7 +1437531,7 @@
         },
         {
           "path": "combinatorics/PAIRING_DYADIC.md",
-          "sha256": "7a929fdb1f5fa5030fec0f0fa2fc06867490115ba25d235be970a49cd9a7c343",
+          "sha256": "16388f7547d39869885e5370f480de07ed0a83e33c146e6e16a5c984a4225875",
           "role": "evidence",
           "claims": [
             "COMB-DYADIC-PACKING",
@@ -1437098,7 +1437549,8 @@
             "COMB-PLANAR-RECONSTRUCTION",
             "COMB-PLANAR-CONGRUENCES",
             "COMB-PLANAR-RESIDUE",
-            "COMB-PLANAR-DIVISIBILITY"
+            "COMB-PLANAR-DIVISIBILITY",
+            "COMB-SWITCH-ZERO"
           ],
           "gaps": [
             "GAP-COMB-PAIRING-STRICT"
@@ -1437148,7 +1437600,7 @@
             {
               "locator": "Theorem (Valuation on a cylinder).",
               "kind": "theorem",
-              "line": 344,
+              "line": 348,
               "title": "Theorem (Valuation on a cylinder).",
               "nodes": [
                 "COMB-DYADIC-TUBES"
@@ -1437158,7 +1437610,7 @@
             {
               "locator": "Corollary (Simultaneous fixed precision).",
               "kind": "corollary",
-              "line": 400,
+              "line": 404,
               "title": "Corollary (Simultaneous fixed precision).",
               "nodes": [
                 "COMB-DYADIC-FIXED"
@@ -1437217,6 +1437669,121 @@
               "title": "Proposition (A contact condition).",
               "nodes": [
                 "COMB-FIVE-EXTERIOR"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_pairing_switches.py",
+          "sha256": "132da74eecb7716fc97aca92b06e6c932a78f0e945622b21d68773af7f78d8d6",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-COMB-SWITCH-WORDS",
+            "SRC-COMB-KEMPE-CUTS"
+          ],
+          "gaps": [],
+          "explanation": "Binary elimination on all 46 possible apex words for a circuit of length ten raises the triangle boundary rank from 149 to 150 upon adjoining the rim. Separate tests reconstruct six classes from the stored graphs and check small rings and the height relations.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/PAIRING_SWITCHES.md",
+          "sha256": "343033e8db80b82a138518a5b4f09b7e87efa3829f0a81daf44aed25fda31629",
+          "role": "evidence",
+          "claims": [
+            "COMB-SWITCH-TWENTY",
+            "COMB-SWITCH-EQUALITY",
+            "COMB-SWITCH-REPAIR",
+            "COMB-SWITCH-ZERO",
+            "COMB-SWITCH-BALANCE",
+            "COMB-SWITCH-EXCHANGE",
+            "COMB-SWITCH-CYLINDER"
+          ],
+          "dependencies": [
+            "SRC-COMB-SWITCH-WORDS",
+            "SRC-COMB-SWITCH-PARITY",
+            "SRC-COMB-SWITCH-PATHS",
+            "SRC-COMB-SWITCH-LAYER",
+            "COMB-PLANAR-INCIDENCES",
+            "COMB-LOOP-PLANE",
+            "COMB-KEMPE-WINDING",
+            "COMB-KEMPE-SPAN",
+            "COMB-KEMPE-SIX",
+            "COMB-DYADIC-ZERO"
+          ],
+          "gaps": [
+            "GAP-COMB-PAIRING-STRICT"
+          ],
+          "explanation": "The size and structure of trapped pentagon classes, the resulting divisibility and a uniform cylinder extension for two prescribed Kempe classes.",
+          "statements": [
+            {
+              "locator": "Theorem (Twenty divides the class size).",
+              "kind": "theorem",
+              "line": 25,
+              "title": "Theorem (Twenty divides the class size).",
+              "nodes": [
+                "COMB-SWITCH-TWENTY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Structure at twenty).",
+              "kind": "theorem",
+              "line": 94,
+              "title": "Theorem (Structure at twenty).",
+              "nodes": [
+                "COMB-SWITCH-EQUALITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (A test on five interior components).",
+              "kind": "corollary",
+              "line": 156,
+              "title": "Corollary (A test on five interior components).",
+              "nodes": [
+                "COMB-SWITCH-REPAIR"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (A stronger divisibility at degree five).",
+              "kind": "corollary",
+              "line": 178,
+              "title": "Corollary (A stronger divisibility at degree five).",
+              "nodes": [
+                "COMB-SWITCH-ZERO"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Balanced representative).",
+              "kind": "lemma",
+              "line": 209,
+              "title": "Lemma (Balanced representative).",
+              "nodes": [
+                "COMB-SWITCH-BALANCE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Parallel exchanges in two layers).",
+              "kind": "lemma",
+              "line": 302,
+              "title": "Lemma (Parallel exchanges in two layers).",
+              "nodes": [
+                "COMB-SWITCH-EXCHANGE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Joining prescribed Kempe classes).",
+              "kind": "theorem",
+              "line": 338,
+              "title": "Theorem (Joining prescribed Kempe classes).",
+              "nodes": [
+                "COMB-SWITCH-CYLINDER"
               ],
               "mapping_kind": "exact-statement"
             }

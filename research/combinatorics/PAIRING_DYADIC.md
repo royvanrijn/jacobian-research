@@ -339,6 +339,10 @@ linear equations is excluded. The constant 42 still passes the
 displayed divisibilities and lower bounds. Take \(A=14\) at
 degree five and \(a=b=6,\ y_j=4,\ x_j=8\) at degree six. This
 is a check of the numerical restrictions alone.
+The [interior component count](PAIRING_SWITCHES.md#effect-on-rank-four-incidences)
+strengthens the degree-five divisibility to \(12\mid S_{vw}\),
+ruling out 42 as well. It also raises the bound in the second
+line of (1) to \(n-4\) at degree five.
 
 ## A linear obstruction on hexagonal tubes
 

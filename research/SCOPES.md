@@ -133017,6 +133017,104 @@ A strict projective witness requires rank at least seven and nullity at least ni
 
 **Verification limits:** Exact gcd of the integral word transfer and the previous disk construction. No assertion about spanning plane counts.
 
+### COMB-SWITCH-TWENTY
+
+[Twenty divides the size of every trapped pentagon class](combinatorics/PAIRING_SWITCHES.md)
+
+**Exact scope:** For a simple triangulated disk with pentagonal rim, a Kempe class in which every member uses all four rim colours has size divisible by twenty modulo colour permutation. At each apex the count is divisible by four and the two parities of the sum of the six component counts occur equally often.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written cap argument and a fixed-point-free involution on incidences with interior components.
+
+### COMB-SWITCH-EQUALITY
+
+[The cycle and word rules follow from equality at twenty](combinatorics/PAIRING_SWITCHES.md)
+
+**Exact scope:** Every trapped pentagon class of size twenty has a single twenty-cycle of the specified switches. It alternates totals eight and nine of two-colour components. The odd states at each apex differ by one interior switch. The cycle satisfies the cut and word conditions used for consecutive short cuts.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument and binary rank certificate excluding a ten-cycle. The word recognition uses the previous winding proof.
+
+### COMB-SWITCH-REPAIR
+
+[A repair test using just five interior components](combinatorics/PAIRING_SWITCHES.md)
+
+**Exact scope:** In a trapped pentagon class of size twenty with interior minimum degree at least five, two consecutive apex positions whose odd states have interior components with at most eight outgoing edges suffice for a length-three repair and a colouring of the cone.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Application of the consecutive short cuts theorem. The shortness condition need not hold.
+
+### COMB-SWITCH-ZERO
+
+[A stronger degree-five test for rank-four incidences](combinatorics/PAIRING_SWITCHES.md)
+
+**Exact scope:** On simple sphere triangulations with minimum degree five, facial triangles and no induced quadrilateral, simultaneous vanishing forces 20 to divide N_v, 12 to divide every S_vw and 5·2^(n−4) to divide R_v at each degree-five vertex v and each neighbour w. When N_v=20 at most two of the five interior boundaries are short and they cannot be consecutive.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written consequence of the class count and the vertex formulas, with the equality case using the repair test. The restrictions still permit positive numerical data.
+
+### COMB-SWITCH-BALANCE
+
+[Balancing every prefix within a Kempe class](combinatorics/PAIRING_SWITCHES.md)
+
+**Exact scope:** In a triangulated disk of rim length q≥5 each four-colouring class under Kempe switches admits a representative with every prefix letter count within two of one third of the prefix length, in the three nonzero binary increments. Full counts differ by at most two.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof using noncrossing signed pairs, four relations on five heights and repeated balancing.
+
+### COMB-SWITCH-EXCHANGE
+
+[Parallel swaps in two triangular layers](combinatorics/PAIRING_SWITCHES.md)
+
+**Exact scope:** On a closed increment word using all three letters, disjoint adjacent swaps followed by one shift can be realized in two layers when each cyclic gap between successive occurrences of each letter contains at most one swap of the other two letters.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written common output construction and reversal.
+
+### COMB-SWITCH-CYLINDER
+
+[Colouring a cylinder with prescribed Kempe classes on both disks](combinatorics/PAIRING_SWITCHES.md)
+
+**Exact scope:** For two triangulated disks of equal rim length q≥5 joined by m≥220 uniform triangular layers, any pair of four-colouring Kempe classes on the disks admits a joint extension. Each pair gives at least 2^(⌊(m−220)/4⌋ max(1,⌊q/42⌋)) colourings up to permutation, hence positive rank-four incidences when both disks are colourable.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written balancing, eleven phases of sorting and ten sets of parallel exchanges per phase. Small enumerations are tests only. No claim that every sphere has such a cylinder.
+
 ### COMB-CDC-PENROSE
 
 [Five ordered covers from the binary matroid Penrose polynomial](combinatorics/CYCLE_COVERS.md)

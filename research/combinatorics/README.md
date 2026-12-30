@@ -39,6 +39,13 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Extra powers of two forced by simultaneous vanishing | Internal result | proved | [Source](PAIRING_DYADIC.md) |
 | Exact incidence valuations on capped hexagonal cylinders | Internal result | proved | [Source](PAIRING_DYADIC.md) |
 | Simultaneous vanishing at fixed precision for three primes | Internal result | proved | [Source](PAIRING_DYADIC.md) |
+| Twenty divides the size of every trapped pentagon class | Internal result | proved | [Source](PAIRING_SWITCHES.md) |
+| The cycle and word rules follow from equality at twenty | Internal result | proved | [Source](PAIRING_SWITCHES.md) |
+| A repair test using just five interior components | Internal result | proved | [Source](PAIRING_SWITCHES.md) |
+| A stronger degree-five test for rank-four incidences | Internal result | proved | [Source](PAIRING_SWITCHES.md) |
+| Balancing every prefix within a Kempe class | Internal result | proved | [Source](PAIRING_SWITCHES.md) |
+| Parallel swaps in two triangular layers | Internal result | proved | [Source](PAIRING_SWITCHES.md) |
+| Colouring a cylinder with prescribed Kempe classes on both disks | Internal result | proved | [Source](PAIRING_SWITCHES.md) |
 | Five ordered covers from the binary matroid Penrose polynomial | Internal result | proved | [Source](CYCLE_COVERS.md) |
 | An affine count and odd-cut test for five covers | Internal result | proved | [Source](CYCLE_COVERS.md) |
 | Prescribed three-bit flows that no five-cover span contains | Internal result | proved | [Source](CYCLE_COVERS.md) |
