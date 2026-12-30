@@ -6,7 +6,7 @@ This index maps the retained current research and paper sources to graph stateme
 
 Generated navigation, tooling guides and immutable deposited archives are excluded from this current-source inventory. Archived publication integrity is checked separately.
 
-**Inventory:** 11544/11544 documents; 13030 explicit source declarations indexed. Current mappings pass.
+**Inventory:** 11547/11547 documents; 13032 explicit source declarations indexed. Current mappings pass.
 
 [Dependency graph](DEPENDENCIES.md) · [Exact scopes](SCOPES.md) · [Maintenance guide](DEPENDENCY_GUIDE.md)
 
@@ -8283,7 +8283,9 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [jones-unknot/FILLING_TRIANGLES.md](jones-unknot/FILLING_TRIANGLES.md) | proof | 0 | JONES-FLOER-FILLING-RANKS, GAP-JONES-ZERO-WATSON-EULER | Heegaard Floer curve counts and oriented skein triangles for the fillings. |
 | [jones-unknot/FLOER_NEIGHBORS.md](jones-unknot/FLOER_NEIGHBORS.md) | proof | 0 | JONES-FLOER-TWO-DIAGONALS, GAP-JONES-ZERO-WATSON-EULER | Two filtrations and actual link Floer dimensions, knot genera and the norm of the straight exterior. |
 | [jones-unknot/FLOER_SLOPE.md](jones-unknot/FLOER_SLOPE.md) | proof | 0 | JONES-NONZERO-FLOER-TWISTS, GAP-JONES-ZERO-WATSON-EULER | Odd twist triangle and vertical survivor for the rank-fifteen side at nonzero Floer slope. |
+| [jones-unknot/FOUR_BRAID_BAND_POWERS.md](jones-unknot/FOUR_BRAID_BAND_POWERS.md) | proof | 1 | JONES-FOUR-BRAID-BAND-POWERS, JONES-FOUR-BRAID-BAND-DERIVATIVES, GAP-JONES-FOUR-BRAID-UNKNOTTING-ONE | Uniform highest degree and simultaneous derivative congruences for the band family. |
 | [jones-unknot/FOUR_BRAID_TRACE_CANCELLATION.md](jones-unknot/FOUR_BRAID_TRACE_CANCELLATION.md) | proof | 0 | JONES-FOUR-BRAID-TWIST-EXCLUSION, JONES-BIGELOW-SPECIALIZED-WITNESS-POWERS, JONES-EVEN-TWIST-TRACE-QUADRATIC, GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT | Trace reduction, exact family coverage and the specialized witness exclusion. |
+| [jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md](jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md) | proof | 1 | JONES-FOUR-BRAID-BAND-REDUCTION, JONES-FOUR-BRAID-FOLD-RESTRICTIONS, JONES-FOUR-BRAID-TRACE-ZERO, JONES-FOUR-BRAID-VISIBLE-CROSSING, JONES-VISIBLE-SMOOTHING-SQUARE, JONES-FOUR-POINT-INTERPOLATION, GAP-JONES-FOUR-BRAID-UNKNOTTING-ONE, GAP-JONES-UNKNOTTING-NUMBER-ONE | Skein reduction, integral form of the fold, central powers, square test and rigidity at small traces. |
 | [jones-unknot/FOUR_BRAID_WRITHE_FIVE.md](jones-unknot/FOUR_BRAID_WRITHE_FIVE.md) | proof | 0 | JONES-FOUR-BRAID-WRITHE-FIVE, JONES-FIFTH-HEIGHT-REDUCTION, JONES-FIFTH-ORBIT-SEARCH, GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT | Trace target, finite stabilizer, displacement bound and coverage of the writhe congruence class. |
 | [jones-unknot/GENUS_ONE_BAND.md](jones-unknot/GENUS_ONE_BAND.md) | proof | 0 | JONES-WRAPPING-TWO-SATELLITES, JONES-NEIGHBOR-TUNNEL-NUMBER, GAP-JONES-ZERO-WATSON-EULER | Satellite inequalities and restrictions on unknotting and tunnel number for the genus-one neighbor. |
 | [jones-unknot/GEOMETRIC_SPLITTING.md](jones-unknot/GEOMETRIC_SPLITTING.md) | proof | 0 | JONES-GEOMETRIC-WATSON-SPAN, JONES-SPLIT-COMPONENT-RANKS, JONES-WATSON-MODEL-COMPONENTS, JONES-FORMAL-SPLITTING-LIMIT, JONES-CURVED-SPLITTING, JONES-SPLIT-CYCLE-OBSTRUCTION, JONES-STRAIGHT-IDEMPOTENT-RANK, GAP-JONES-ZERO-WATSON-EULER | Splitting deformation, support and component restrictions for zero Watson Euler polynomial, and formal examples satisfying the deformation test. |
@@ -8309,6 +8311,7 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [jones-unknot/verify_clasp_collapse.py](jones-unknot/verify_clasp_collapse.py) | evidence | 0 | JONES-CLASP-COLLAPSE-OBSTRUCTION | Writhe-normalized bracket and coefficient checks for the trefoil exterior at three odd lengths. |
 | [jones-unknot/verify_ekt_band_homology.py](jones-unknot/verify_ekt_band_homology.py) | evidence | 0 | JONES-EKT-BAND-EXCLUSION | Exact integral coloring and Smith-form regression checks. |
 | [jones-unknot/verify_fifth_geometry.py](jones-unknot/verify_fifth_geometry.py) | evidence | 0 | JONES-FIFTH-HEIGHT-REDUCTION | Planar closure trace verification and finite Hermitian frame and direction counts. |
+| [jones-unknot/verify_four_braid_bands.py](jones-unknot/verify_four_braid_bands.py) | evidence | 0 | JONES-BAND-MATRIX-IDENTITIES, JONES-FOUR-BRAID-FOLD-RESTRICTIONS, JONES-FOUR-BRAID-TRACE-ZERO, JONES-FOUR-BRAID-VISIBLE-CROSSING, JONES-FOUR-BRAID-BAND-POWERS | Exact symbolic controls for the two braid arguments. |
 | [jones-unknot/verify_mixed_specials.py](jones-unknot/verify_mixed_specials.py) | evidence | 0 | JONES-Y2-ORDINARY-LIFTS, GAP-JONES-ZERO-WATSON-EULER | Curved square, homotopy and support tests on unbounded integer degrees for all three partition pairs. |
 | [jones-unknot/verify_rank_sixteen.py](jones-unknot/verify_rank_sixteen.py) | evidence | 0 | JONES-RANK-SIXTEEN-SPECIALS | Moment enumeration, mixed length matrices, perfect matching and diagonal tests on unbounded integer gradings. |
 | [jones-unknot/verify_strong_inversions.py](jones-unknot/verify_strong_inversions.py) | evidence | 0 | JONES-PRIME-LIFT-GRIDS, JONES-PRIME-LIFTS-THROUGH-NINE | Closure words and grading grids with exact Burau coefficients and signed Euler supports. |

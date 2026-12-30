@@ -69066,7 +69066,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Knot-group representations, branched-cover bounds and explicit sharp families.
 
-**Computed obligation progress:** 3 falsified; 12 open; 1 proved / discharged.
+**Computed obligation progress:** 3 falsified; 13 open; 1 proved / discharged.
 
 **Authored scope assessment:** The disjoint named collections of 20, 24, 24, 3 and 50 knots give 121 retained sharp-four values. Of these, 66 belong to the known BJW graph-cover family, 52 have mixed non-graph double covers, and three binary cases have unresolved family comparisons.
 
@@ -70045,6 +70045,90 @@ Tracked obligations from the catalogue:
 [Oriented link bands and Jones counterexamples of unknotting number one](jones-unknot/EKT_BAND_HOMOLOGY.md)
 
 **Exact scope:** A nonsplit oriented two-component link with the unlink Jones polynomial admitting an oriented band to the unknot gives a Jones counterexample of unknotting number one and infinitely many distinct unit-Jones full-twist bandings. Its double branched cover is zero surgery on a knot in S³. Conversely, a counterexample of unknotting number one has such a nonsplit smoothing.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof.
+
+### JONES-FOUR-BRAID-BAND-REDUCTION
+
+[HOMFLY-PT and braid indices in the unknotting family](jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md)
+
+**Exact scope:** A unit-Jones knot of unknotting number one and braid index at most four must have index four, |w|=1 or 3, and unit HOMFLY-PT throughout each unknotting band family. Its braid indices tend to infinity as |j| grows.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof.
+
+### JONES-FOUR-BRAID-FOLD-RESTRICTIONS
+
+[Signature and integral obstructions on the folded three-braid](jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md)
+
+**Exact scope:** For a four-braid knot with Alexander polynomial one and w=1 or 3 after mirroring, the folded symmetrized form splits off the original, coker(I−N(−1)) is cyclic and folded signature has magnitude at most one. If m=2−tr N(−1) is nonzero, J adj(I−N(−1)) is a signed outer square modulo |m| with a diagonal lift modulo 2|m|. A hyperbolic fold is primitive projectively with the stated central powers. The parabolic list is A, hA⁻⁵, hA⁻³.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal symbolic checks in Python 3.12.3 with SymPy 1.14.0. Internal written proof.
+
+### JONES-FOUR-BRAID-TRACE-ZERO
+
+[Detection for folded trace zero](jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md)
+
+**Exact scope:** A four-braid knot with |w|=1 or 3, folded trace zero at −1 and unit Jones polynomial is an unknot. No visibility assumption is made.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal symbolic checks in Python 3.12.3 with SymPy 1.14.0. Uses the generic faithfulness theorem of Bharathram, Birman and Brendle v2.
+
+### JONES-FOUR-BRAID-VISIBLE-CROSSING
+
+[Detection at a visible crossing of folded smoothing trace one or two](jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md)
+
+**Exact scope:** For a four-braid L of writhe 0 or ±2 and a positive half twist X, if LX and LX⁻¹ close to unit-Jones knots and tr N(L)(−1) is 1 or 2, both are unknots. This concerns the smoothing of a crossing visible on four strands.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal symbolic checks in Python 3.12.3 with SymPy 1.14.0. Uses the generic faithfulness theorem of Bharathram, Birman and Brendle v2.
+
+### JONES-FOUR-BRAID-BAND-POWERS
+
+[Jones degree for a conjugated unknotting crossing](jones-unknot/FOUR_BRAID_BAND_POWERS.md)
+
+**Exact scope:** For every nonempty alternating list of k powers of X=AC⁻¹ and Y=BXB⁻¹ with |mᵢ|≥3, the knot WB^(2ε)W⁻¹B^(−ε)AC has unknotting number one and Jones degree 2Σ|mᵢ|−k plus 4+[first letter Y] for ε=1 or 2 for ε=−1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal symbolic checks in Python 3.12.3 with SymPy 1.14.0. Internal written proof.
+
+### JONES-FOUR-BRAID-BAND-DERIVATIVES
+
+[Finite root-of-unity tests on the entire band family](jones-unknot/FOUR_BRAID_BAND_POWERS.md)
+
+**Exact scope:** For any N,r≥1 and either sign there are infinitely many distinct braid-index-four knots of unknotting number one with fixed fold B^εA² and visible smoothing fold A² such that all bandings satisfy (t^N−1)^r dividing P(v,x−x⁻¹)−1 for t=x². The original Jones polynomial is nonunit.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -71408,6 +71492,7 @@ Tracked obligations from the catalogue:
 - **GAP-MRC-LINK-BRIDGE-MERIDIONAL-SEPARATION** (mathematical; open): Find a link with an unrestricted meridional generating tuple whose length is smaller than a proved lower bound for bridge number, equivalently for the minimum plain sphere number.
 - **GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT** (mathematical; open): Find a nontrivial knot with unit Jones polynomial or prove unknot detection. More general four-braid scalar trace cancellation remains open here.
 - **GAP-JONES-NONSPLIT-UNKNOT-BAND** (mathematical; open): Construct a nonsplit oriented two-component link with the unlink Jones polynomial that bands to the unknot. A surviving EKT-type Hopf clasp needs a nonrational tangle of denominator determinant zero, and the named EKT families are excluded. With unknotted numerator closures such a nonsplit Hopf clasp requires reduced mod-two Khovanov rank at least 66.
+- **GAP-JONES-FOUR-BRAID-UNKNOTTING-ONE** (mathematical; open): There exists a knot of braid index at most four with unknotting number exactly one and Jones polynomial 1.
 - **GAP-MRC-INTERLEAVED-PLAT-THREE-MERIDIAN-TUPLE** (mathematical; falsified): The proposed generating triple of one unknot and two trefoil meridians cannot exist. Theorem P1 forces four meridians even when conjugation and orientation are unrestricted.
 - **GAP-MRC-PROTECTED-UNIT-IDEAL** (mathematical; open): Exhibit b>=5, k>=0 and a rational polynomial identity 1=sum h_i P_i for the E5 equations at rank b−1. This would give a prime gap of at least two by E1. Corollary E6 can eliminate progressions using positive complex witnesses. A failed bounded search is insufficient.
 - **GAP-MRC-PROTECTED-ORDINARY-FOUR** (mathematical; open): Exhibit b>=5 and k>=0 such that the group of K_(b,k) has ordinary rank four. R2 leaves only three and four. A uniform generating triple would refute this existence target.
@@ -71422,6 +71507,7 @@ Tracked obligations from the catalogue:
 - **GAP-MRC-LINK-BRIDGE-MERIDIONAL-SEPARATION — mathematical; open.** [Find a link with an unrestricted meridional generating tuple whose length is smaller than a proved lower bound for bridge number, equivalently for the minimum plain sphere number.](meridional-rank/LINK_COMPONENT_COVER_BOUNDS.md)
 - **GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT — mathematical; open.** [Find a nontrivial knot with unit Jones polynomial or prove unknot detection. A four-braid counterexample must avoid both the retained seven-block family and writhe 5 modulo 10. A candidate needs a separate proof of knot nontriviality.](jones-unknot/FOUR_BRAID_TRACE_CANCELLATION.md)
 - **GAP-JONES-NONSPLIT-UNKNOT-BAND — mathematical; open.** [Construct a nonsplit oriented two-component link with the unlink Jones polynomial that bands to the unknot. A surviving EKT-type Hopf clasp needs a nonrational tangle of denominator determinant zero, and the named EKT families are excluded.](jones-unknot/EKT_BAND_HOMOLOGY.md)
+- **GAP-JONES-FOUR-BRAID-UNKNOTTING-ONE — mathematical; open.** [Does a knot of braid index at most four and unknotting number one have unit Jones polynomial? The surviving folds are parabolic or primitive hyperbolic. The banding braid indices tend to infinity.](jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md)
 - **GAP-MRC-PROTECTED-UNIT-IDEAL — mathematical; open.** [Exhibit b>=5, k>=0 and a rational polynomial identity 1=sum h_i P_i for the E5 equations at rank b−1. This would give a prime gap of at least two by E1. Corollary E6 can eliminate progressions using positive complex witnesses. A failed bounded search is insufficient.](meridional-rank/representations/EFFECTIVE_PROTECTED_FILLINGS.md)
 - **GAP-MRC-PROTECTED-ORDINARY-FOUR — mathematical; open.** [Exhibit b>=5 and k>=0 such that the group of K_(b,k) has ordinary rank four. R2 leaves only three and four. A uniform generating triple would refute this existence target.](meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md)
 

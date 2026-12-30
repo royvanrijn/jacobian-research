@@ -72,6 +72,12 @@ Knot-group representations, branched-cover bounds and explicit sharp families.
 | Jones unknot detection in a four-braid twist family | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_TRACE_CANCELLATION.md) |
 | Jones trace of Bigelow’s specialized witness powers | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_TRACE_CANCELLATION.md) |
 | Oriented link bands and Jones counterexamples of unknotting number one | Internal result | proved | [Source](../jones-unknot/EKT_BAND_HOMOLOGY.md) |
+| HOMFLY-PT and braid indices in the unknotting family | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md) |
+| Signature and integral obstructions on the folded three-braid | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md) |
+| Detection for folded trace zero | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md) |
+| Detection at a visible crossing of folded smoothing trace one or two | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md) |
+| Jones degree for a conjugated unknotting crossing | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_BAND_POWERS.md) |
+| Finite root-of-unity tests on the entire band family | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_BAND_POWERS.md) |
 | An Alexander and stable Khovanov criterion for the unknot band | Internal result | proved | [Source](../jones-unknot/STRONG_INVERSION_JONES.md) |
 | No prime lift through nine crossings for the unknot band | Internal result | proved | [Source](../jones-unknot/STRONG_INVERSION_JONES.md) |
 | Reflection reduces the unknotting-number-one problem to zero Watson Euler polynomial | Internal result | proved | [Source](../jones-unknot/ZERO_WATSON_EULER.md) |
@@ -132,7 +138,7 @@ Knot-group representations, branched-cover bounds and explicit sharp families.
 | Uniform rank bounds for cyclic branched covers of the protected knots | Internal result | proved | [Source](representations/PROTECTED_RANK_AND_COVERS.md) |
 | Smooth concordance separation for fixed bridge number | Internal result | proved | [Source](representations/PROTECTED_RANK_AND_COVERS.md) |
 
-**Computed obligations:** 12 unresolved; 4 resolved within their exact scope.
+**Computed obligations:** 13 unresolved; 4 resolved within their exact scope.
 
 
 Scope limits:
@@ -195,6 +201,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Find a link with an unrestricted meridional generating tuple whose length is smaller than a proved lower bound for bridge number, equivalently for the minimum plain sphere number.](LINK_COMPONENT_COVER_BOUNDS.md) — GAP-MRC-LINK-BRIDGE-MERIDIONAL-SEPARATION
 - **mathematical / open:** [Find a nontrivial knot with unit Jones polynomial or prove unknot detection. A four-braid counterexample must avoid both the retained seven-block family and writhe 5 modulo 10. A candidate needs a separate proof of knot nontriviality.](../jones-unknot/FOUR_BRAID_TRACE_CANCELLATION.md) — GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT
 - **mathematical / open:** [Construct a nonsplit oriented two-component link with the unlink Jones polynomial that bands to the unknot. A surviving EKT-type Hopf clasp needs a nonrational tangle of denominator determinant zero, and the named EKT families are excluded.](../jones-unknot/EKT_BAND_HOMOLOGY.md) — GAP-JONES-NONSPLIT-UNKNOT-BAND
+- **mathematical / open:** [Does a knot of braid index at most four and unknotting number one have unit Jones polynomial? The surviving folds are parabolic or primitive hyperbolic. The banding braid indices tend to infinity.](../jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md) — GAP-JONES-FOUR-BRAID-UNKNOTTING-ONE
 - **mathematical / open:** [Exhibit b>=5, k>=0 and a rational polynomial identity 1=sum h_i P_i for the E5 equations at rank b−1. This would give a prime gap of at least two by E1. Corollary E6 can eliminate progressions using positive complex witnesses. A failed bounded search is insufficient.](representations/EFFECTIVE_PROTECTED_FILLINGS.md) — GAP-MRC-PROTECTED-UNIT-IDEAL
 - **mathematical / open:** [Exhibit b>=5 and k>=0 such that the group of K_(b,k) has ordinary rank four. R2 leaves only three and four. A uniform generating triple would refute this existence target.](representations/PROTECTED_RANK_AND_COVERS.md) — GAP-MRC-PROTECTED-ORDINARY-FOUR
 

@@ -98867,6 +98867,114 @@
           "graph_scope_note": "A nonsplit oriented two-component link with the unlink Jones polynomial admitting an oriented band to the unknot gives a Jones counterexample of unknotting number one and infinitely many distinct unit-Jones full-twist bandings. Its double branched cover is zero surgery on a knot in S³. Conversely, a counterexample of unknotting number one has such a nonsplit smoothing."
         },
         {
+          "id": "JONES-FOUR-BRAID-BAND-REDUCTION",
+          "title": "HOMFLY-PT and braid indices in the unknotting family",
+          "state": "proved",
+          "scope": "A unit-Jones knot of unknotting number one and braid index at most four must have index four, |w|=1 or 3, and unit HOMFLY-PT throughout each unknotting band family. Its braid indices tend to infinity as |j| grows.",
+          "canonical_source": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "A unit-Jones knot of unknotting number one and braid index at most four must have index four, |w|=1 or 3, and unit HOMFLY-PT throughout each unknotting band family. Its braid indices tend to infinity as |j| grows."
+        },
+        {
+          "id": "JONES-FOUR-BRAID-FOLD-RESTRICTIONS",
+          "title": "Signature and integral obstructions on the folded three-braid",
+          "state": "proved",
+          "scope": "For a four-braid knot with Alexander polynomial one and w=1 or 3 after mirroring, the folded symmetrized form splits off the original, coker(I−N(−1)) is cyclic and folded signature has magnitude at most one. If m=2−tr N(−1) is nonzero, J adj(I−N(−1)) is a signed outer square modulo |m| with a diagonal lift modulo 2|m|. A hyperbolic fold is primitive projectively with the stated central powers. The parabolic list is A, hA⁻⁵, hA⁻³.",
+          "canonical_source": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
+          "checker": "jones-unknot/verify_four_braid_bands.py",
+          "artifact_hash": "sha256:98198d64427544849cb3693797f2d7b59d2dbcbdd89a577faef929013b0c8692",
+          "evidence": [],
+          "proof_type": "written proof with symbolic controls",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal symbolic checks in Python 3.12.3 with SymPy 1.14.0. Internal written proof.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For a four-braid knot with Alexander polynomial one and w=1 or 3 after mirroring, the folded symmetrized form splits off the original, coker(I−N(−1)) is cyclic and folded signature has magnitude at most one. If m=2−tr N(−1) is nonzero, J adj(I−N(−1)) is a signed outer square modulo |m| with a diagonal lift modulo 2|m|. A hyperbolic fold is primitive projectively with the stated central powers. The parabolic list is A, hA⁻⁵, hA⁻³."
+        },
+        {
+          "id": "JONES-FOUR-BRAID-TRACE-ZERO",
+          "title": "Detection for folded trace zero",
+          "state": "proved",
+          "scope": "A four-braid knot with |w|=1 or 3, folded trace zero at −1 and unit Jones polynomial is an unknot. No visibility assumption is made.",
+          "canonical_source": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
+          "checker": "jones-unknot/verify_four_braid_bands.py",
+          "artifact_hash": "sha256:98198d64427544849cb3693797f2d7b59d2dbcbdd89a577faef929013b0c8692",
+          "evidence": [],
+          "proof_type": "written proof with symbolic controls",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal symbolic checks in Python 3.12.3 with SymPy 1.14.0. Uses the generic faithfulness theorem of Bharathram, Birman and Brendle v2.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "A four-braid knot with |w|=1 or 3, folded trace zero at −1 and unit Jones polynomial is an unknot. No visibility assumption is made."
+        },
+        {
+          "id": "JONES-FOUR-BRAID-VISIBLE-CROSSING",
+          "title": "Detection at a visible crossing of folded smoothing trace one or two",
+          "state": "proved",
+          "scope": "For a four-braid L of writhe 0 or ±2 and a positive half twist X, if LX and LX⁻¹ close to unit-Jones knots and tr N(L)(−1) is 1 or 2, both are unknots. This concerns the smoothing of a crossing visible on four strands.",
+          "canonical_source": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
+          "checker": "jones-unknot/verify_four_braid_bands.py",
+          "artifact_hash": "sha256:98198d64427544849cb3693797f2d7b59d2dbcbdd89a577faef929013b0c8692",
+          "evidence": [],
+          "proof_type": "written proof with symbolic controls",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal symbolic checks in Python 3.12.3 with SymPy 1.14.0. Uses the generic faithfulness theorem of Bharathram, Birman and Brendle v2.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For a four-braid L of writhe 0 or ±2 and a positive half twist X, if LX and LX⁻¹ close to unit-Jones knots and tr N(L)(−1) is 1 or 2, both are unknots. This concerns the smoothing of a crossing visible on four strands."
+        },
+        {
+          "id": "JONES-FOUR-BRAID-BAND-POWERS",
+          "title": "Jones degree for a conjugated unknotting crossing",
+          "state": "proved",
+          "scope": "For every nonempty alternating list of k powers of X=AC⁻¹ and Y=BXB⁻¹ with |mᵢ|≥3, the knot WB^(2ε)W⁻¹B^(−ε)AC has unknotting number one and Jones degree 2Σ|mᵢ|−k plus 4+[first letter Y] for ε=1 or 2 for ε=−1.",
+          "canonical_source": "jones-unknot/FOUR_BRAID_BAND_POWERS.md",
+          "checker": "jones-unknot/verify_four_braid_bands.py",
+          "artifact_hash": "sha256:98198d64427544849cb3693797f2d7b59d2dbcbdd89a577faef929013b0c8692",
+          "evidence": [],
+          "proof_type": "written proof with symbolic controls",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal symbolic checks in Python 3.12.3 with SymPy 1.14.0. Internal written proof.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For every nonempty alternating list of k powers of X=AC⁻¹ and Y=BXB⁻¹ with |mᵢ|≥3, the knot WB^(2ε)W⁻¹B^(−ε)AC has unknotting number one and Jones degree 2Σ|mᵢ|−k plus 4+[first letter Y] for ε=1 or 2 for ε=−1."
+        },
+        {
+          "id": "JONES-FOUR-BRAID-BAND-DERIVATIVES",
+          "title": "Finite root-of-unity tests on the entire band family",
+          "state": "proved",
+          "scope": "For any N,r≥1 and either sign there are infinitely many distinct braid-index-four knots of unknotting number one with fixed fold B^εA² and visible smoothing fold A² such that all bandings satisfy (t^N−1)^r dividing P(v,x−x⁻¹)−1 for t=x². The original Jones polynomial is nonunit.",
+          "canonical_source": "jones-unknot/FOUR_BRAID_BAND_POWERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For any N,r≥1 and either sign there are infinitely many distinct braid-index-four knots of unknotting number one with fixed fold B^εA² and visible smoothing fold A² such that all bandings satisfy (t^N−1)^r dividing P(v,x−x⁻¹)−1 for t=x². The original Jones polynomial is nonunit."
+        },
+        {
           "id": "JONES-STRONG-INVERSION-CRITERION",
           "title": "An Alexander and stable Khovanov criterion for the unknot band",
           "state": "proved",
@@ -100198,6 +100306,12 @@
           "source": "jones-unknot/EKT_BAND_HOMOLOGY.md"
         },
         {
+          "node": "GAP-JONES-FOUR-BRAID-UNKNOTTING-ONE",
+          "kind": "mathematical",
+          "question": "Does a knot of braid index at most four and unknotting number one have unit Jones polynomial? The surviving folds are parabolic or primitive hyperbolic. The banding braid indices tend to infinity.",
+          "source": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md"
+        },
+        {
           "question": "Exhibit b>=5, k>=0 and a rational polynomial identity 1=sum h_i P_i for the E5 equations at rank b−1. This would give a prime gap of at least two by E1. Corollary E6 can eliminate progressions using positive complex witnesses. A failed bounded search is insufficient.",
           "kind": "mathematical",
           "source": "meridional-rank/representations/EFFECTIVE_PROTECTED_FILLINGS.md",
@@ -100273,6 +100387,7 @@
         "GAP-MRC-LINK-BRIDGE-MERIDIONAL-SEPARATION",
         "GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT",
         "GAP-JONES-NONSPLIT-UNKNOT-BAND",
+        "GAP-JONES-FOUR-BRAID-UNKNOTTING-ONE",
         "GAP-MRC-INTERLEAVED-PLAT-THREE-MERIDIAN-TUPLE",
         "GAP-MRC-PROTECTED-UNIT-IDEAL",
         "GAP-MRC-PROTECTED-ORDINARY-FOUR"
@@ -393860,6 +393975,184 @@
             "locator": "Planar trace identities, integral frames and directions for both signs"
           }
         ]
+      },
+      {
+        "id": "JONES-SLICE-BENNEQUIN-WRITHE",
+        "kind": "source",
+        "title": "Slice-Bennequin bound on writhe",
+        "scope": "For an n-braid with knot closure, |w| ≤ 2g₄+n−1. Feller v2, equation (1), p. 2.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
+            "sha256": "b6b82583e96ad06e9a36d99380902faf2e317561712b47cf7a0c8f7e8a7ff5e3",
+            "locator": "Which data survive twisting?"
+          }
+        ]
+      },
+      {
+        "id": "JONES-BRAID-GENUS-FINITENESS",
+        "kind": "source",
+        "title": "Bounded genus and braid index",
+        "scope": "Only finitely many knot types have bounded Seifert genus and braid index. Birman–Menasco as stated by Ito v3, Theorem 1, also a consequence of Theorem 2.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
+            "sha256": "b6b82583e96ad06e9a36d99380902faf2e317561712b47cf7a0c8f7e8a7ff5e3",
+            "locator": "Which data survive twisting?"
+          }
+        ]
+      },
+      {
+        "id": "JONES-SEIFERT-FORMULAS",
+        "kind": "source",
+        "title": "Seifert matrices for knots",
+        "scope": "For a Seifert matrix S, det(tS−Sᵀ) gives the Alexander polynomial up to units and sign(S+Sᵀ) gives the ordinary signature. Conway §2.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
+            "sha256": "b6b82583e96ad06e9a36d99380902faf2e317561712b47cf7a0c8f7e8a7ff5e3",
+            "locator": "The integral form of the fold"
+          }
+        ]
+      },
+      {
+        "id": "JONES-ERLE-FOLDED-SIGNATURE",
+        "kind": "source",
+        "title": "Signature of folded three-braid links",
+        "scope": "Erle Theorem 2.6(ii)–(iv) gives signature 2k−w for a mixed alternating three-braid with central power k or a nonzero single power with odd central exponent k.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
+            "sha256": "b6b82583e96ad06e9a36d99380902faf2e317561712b47cf7a0c8f7e8a7ff5e3",
+            "locator": "Consequences for normal forms"
+          }
+        ]
+      },
+      {
+        "id": "JONES-GENERIC-BURAU-FAITHFULNESS",
+        "kind": "source",
+        "title": "Generic four-strand Burau faithfulness",
+        "scope": "Bharathram, Birman and Brendle v2, Main Theorem. Equality of reduced generic Burau matrices implies equality of four-braids. Imported preprint theorem, with the change of basis to M given here.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
+            "sha256": "b6b82583e96ad06e9a36d99380902faf2e317561712b47cf7a0c8f7e8a7ff5e3",
+            "locator": "Lifting matrix relations"
+          }
+        ]
+      },
+      {
+        "id": "JONES-GENERIC-FOUR-BRAID-TRACE",
+        "kind": "source",
+        "title": "Generic four-strand closure trace",
+        "scope": "With z=−t the scalar, reduced and folded blocks give the normalized Jones trace over the rational function field in the square root of t.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/FOUR_BRAID_WRITHE_FIVE.md",
+            "sha256": "457584f6b71d5d91b29eaa52928723cbf6b70733df701ecaf49363eec112a823",
+            "locator": "A necessary trace equation, (1) and the planar identities"
+          },
+          {
+            "path": "jones-unknot/verify_fifth_geometry.py",
+            "sha256": "056e1d191a2fad9a55d5309f4aaf76fe4999957597440df7c879eb78baa4a9c0",
+            "locator": "check_trace"
+          }
+        ]
+      },
+      {
+        "id": "JONES-BAND-MATRIX-IDENTITIES",
+        "kind": "source",
+        "title": "Symbolic controls for four-braid bands",
+        "scope": "Hermitian and comparison identities, central elements, seven folded controls, a symbolic obstruction modulo five, six nonsingular residue controls, all 90 nonzero table entries with degree variations and twelve degree controls.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/verify_four_braid_bands.py",
+            "sha256": "98198d64427544849cb3693797f2d7b59d2dbcbdd89a577faef929013b0c8692",
+            "locator": "check_models, check_residues, check_degrees and check_examples"
+          }
+        ]
+      },
+      {
+        "id": "JONES-FOUR-POINT-INTERPOLATION",
+        "kind": "source",
+        "title": "Four values in the HOMFLY-PT braid degree window",
+        "scope": "At four strands and |w|≤3, v^(3−w)(P−1) is cubic or lower in v² for knot closures. At v²=t,t⁻¹,t²,t⁻² its values follow from component parity and Jones specialization.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
+            "sha256": "b6b82583e96ad06e9a36d99380902faf2e317561712b47cf7a0c8f7e8a7ff5e3",
+            "locator": "Which data survive twisting?, degree argument"
+          }
+        ]
+      },
+      {
+        "id": "JONES-VISIBLE-SMOOTHING-SQUARE",
+        "kind": "source",
+        "title": "Visible smoothing square test",
+        "scope": "If LX and LX⁻¹ are four-braids closing to unit-Jones knots, X a positive half twist and u=w(L)=0,±2, then 2−tr N(L)(−1)=(−1)^(u/2−1)s² for an integer s.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
+            "sha256": "b6b82583e96ad06e9a36d99380902faf2e317561712b47cf7a0c8f7e8a7ff5e3",
+            "locator": "A square at a visible crossing"
+          }
+        ]
+      },
+      {
+        "id": "GAP-JONES-FOUR-BRAID-UNKNOTTING-ONE",
+        "kind": "gap",
+        "title": "Unit Jones polynomial at braid index four and unknotting number one",
+        "scope": "There exists a knot of braid index at most four with unknotting number exactly one and Jones polynomial 1.",
+        "status": "open",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
+            "sha256": "b6b82583e96ad06e9a36d99380902faf2e317561712b47cf7a0c8f7e8a7ff5e3",
+            "locator": "Remaining obligation"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "next_action": "Control the band relative to a four-braid axis without assuming visibility. For visible crossings test folded smoothing traces 2+s² with |s|≥1 and 2−s² with |s|≥2."
       },
       {
         "id": "JONES-FIFTH-ORBIT-SEARCH",
@@ -720553,6 +720846,119 @@
         "dependency_coverage": "partial"
       },
       {
+        "id": "DERIVE-JONES-FOUR-BRAID-BAND-REDUCTION",
+        "premises": [
+          "JONES-SLICE-BENNEQUIN-WRITHE",
+          "JONES-FOUR-BRAID-WRITHE-FIVE",
+          "JONES-FOUR-POINT-INTERPOLATION",
+          "JONES-SMALL-BRANCH-BRAID",
+          "JONES-UNKNOT-BAND-SKEIN-TRANSFER",
+          "JONES-BRAID-GENUS-FINITENESS"
+        ],
+        "conclusion": "JONES-FOUR-BRAID-BAND-REDUCTION",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
+          "sha256": "b6b82583e96ad06e9a36d99380902faf2e317561712b47cf7a0c8f7e8a7ff5e3",
+          "locator": "Which data survive twisting? and (1)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-FOUR-BRAID-FOLD-RESTRICTIONS",
+        "premises": [
+          "JONES-SEIFERT-FORMULAS",
+          "JONES-ERLE-FOLDED-SIGNATURE",
+          "JONES-BAND-MATRIX-IDENTITIES"
+        ],
+        "conclusion": "JONES-FOUR-BRAID-FOLD-RESTRICTIONS",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
+          "sha256": "b6b82583e96ad06e9a36d99380902faf2e317561712b47cf7a0c8f7e8a7ff5e3",
+          "locator": "The integral form of the fold, Consequences for normal forms and A square condition beyond cyclicity"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-FOUR-BRAID-TRACE-ZERO",
+        "premises": [
+          "JONES-GENERIC-BURAU-FAITHFULNESS",
+          "JONES-GENERIC-FOUR-BRAID-TRACE",
+          "JONES-BAND-MATRIX-IDENTITIES"
+        ],
+        "conclusion": "JONES-FOUR-BRAID-TRACE-ZERO",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
+          "sha256": "b6b82583e96ad06e9a36d99380902faf2e317561712b47cf7a0c8f7e8a7ff5e3",
+          "locator": "Trace zero on the original braid and the palindrome argument after (V4)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-FOUR-BRAID-VISIBLE-CROSSING",
+        "premises": [
+          "JONES-GENERIC-BURAU-FAITHFULNESS",
+          "JONES-GENERIC-FOUR-BRAID-TRACE",
+          "JONES-BAND-MATRIX-IDENTITIES",
+          "JONES-VISIBLE-SMOOTHING-SQUARE"
+        ],
+        "conclusion": "JONES-FOUR-BRAID-VISIBLE-CROSSING",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
+          "sha256": "b6b82583e96ad06e9a36d99380902faf2e317561712b47cf7a0c8f7e8a7ff5e3",
+          "locator": "A rigidity theorem for a visible crossing and The case of folded smoothing trace one"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-FOUR-BRAID-BAND-POWERS",
+        "premises": [
+          "JONES-GENERIC-FOUR-BRAID-TRACE",
+          "JONES-BAND-MATRIX-IDENTITIES"
+        ],
+        "conclusion": "JONES-FOUR-BRAID-BAND-POWERS",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/FOUR_BRAID_BAND_POWERS.md",
+          "sha256": "fd008eaaaf364ad31630b6140f76c8c50637a728ccee63a8392d48cc8d73f1ad",
+          "locator": "A unique term of highest degree"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-FOUR-BRAID-BAND-DERIVATIVES",
+        "premises": [
+          "JONES-FOUR-BRAID-BAND-POWERS",
+          "JONES-FOUR-POINT-INTERPOLATION",
+          "JONES-SMALL-BRANCH-BRAID"
+        ],
+        "conclusion": "JONES-FOUR-BRAID-BAND-DERIVATIVES",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/FOUR_BRAID_BAND_POWERS.md",
+          "sha256": "fd008eaaaf364ad31630b6140f76c8c50637a728ccee63a8392d48cc8d73f1ad",
+          "locator": "Matching any finite set of derivatives"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "FOUR-BRAID-TO-UNKNOTTING-ONE",
+        "premises": [
+          "GAP-JONES-FOUR-BRAID-UNKNOTTING-ONE"
+        ],
+        "conclusion": "GAP-JONES-UNKNOTTING-NUMBER-ONE",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
+          "sha256": "b6b82583e96ad06e9a36d99380902faf2e317561712b47cf7a0c8f7e8a7ff5e3",
+          "locator": "Open target and Remaining obligation, forgetting the braid-index bound"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
         "id": "DERIVE-JONES-STRONG-INVERSION-CRITERION",
         "premises": [
           "JONES-NEIGHBOR-CASSON-JET",
@@ -949147,7 +949553,8 @@
           "title_status": "source_title",
           "citation": "Vasudha Bharathram, Joan S. Birman and Tara E. Brendle, arXiv:2607.05283v2, Main Theorem and Corollary 1.1.",
           "urls": [
-            "https://arxiv.org/html/2607.05283v2"
+            "https://arxiv.org/html/2607.05283v2",
+            "https://arxiv.org/html/2607.05283v2#S1"
           ],
           "local_sources": [],
           "identifiers": {},
@@ -949160,6 +949567,14 @@
               "nodes": [
                 "GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT"
               ]
+            },
+            {
+              "path": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
+              "locator": "Lifting matrix relations and applications of faithfulness",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-GENERIC-BURAU-FAITHFULNESS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -949171,7 +949586,8 @@
           "title_status": "source_title",
           "citation": "Dmitriy Korzun, Elena Lanina and Alexey Sleptsov, Theorems 3.1 and 3.2 and Section 4.1.",
           "urls": [
-            "https://ems.press/content/serial-article-files/53933?nt=1"
+            "https://ems.press/content/serial-article-files/53933?nt=1",
+            "https://arxiv.org/pdf/2402.02553#page=11"
           ],
           "local_sources": [],
           "identifiers": {},
@@ -949192,10 +949608,148 @@
               "nodes": [
                 "GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT"
               ]
+            },
+            {
+              "path": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
+              "locator": "Which data survive twisting?, Theorem 3.2 and §4.1",
+              "role": "context",
+              "nodes": [
+                "JONES-FOUR-BRAID-BAND-REDUCTION"
+              ]
             }
           ],
           "verification": "source_read",
           "verification_basis": "Primary text checked at the stated locator."
+        },
+        {
+          "id": "REF-JONES-FELLER-SLICE",
+          "title": "The slice-Bennequin inequality for the fractional Dehn twist coefficient",
+          "title_status": "source_title",
+          "citation": "Peter Feller, arXiv:2204.05288v2, equation (1), p. 2.",
+          "urls": [
+            "https://arxiv.org/pdf/2204.05288v2#page=2"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
+              "locator": "Which data survive twisting?",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-SLICE-BENNEQUIN-WRITHE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the ordinary writhe inequality and knot specialization preceding Theorem 3."
+        },
+        {
+          "id": "REF-JONES-ITO-FINITENESS",
+          "title": "A quantitative Birman-Menasco finiteness theorem and its application to crossing number",
+          "title_status": "source_title",
+          "citation": "Tetsuya Ito, arXiv:2010.12150v3, Theorems 1 and 2.",
+          "urls": [
+            "https://arxiv.org/pdf/2010.12150v3#page=1"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
+              "locator": "Which data survive twisting?, braid index limit",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-BRAID-GENUS-FINITENESS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the Birman–Menasco statement and quantitative bound. Only finiteness for knots is used."
+        },
+        {
+          "id": "REF-JONES-CONWAY-SIGNATURE",
+          "title": "The Levine-Tristram signature: a survey",
+          "title_status": "source_title",
+          "citation": "Anthony Conway, arXiv:1903.04477, §2.",
+          "urls": [
+            "https://arxiv.org/pdf/1903.04477#page=2"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
+              "locator": "The integral form of the fold",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-SEIFERT-FORMULAS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the Seifert matrix conventions for signature and normalized Alexander polynomial."
+        },
+        {
+          "id": "REF-JONES-ERLE-SIGNATURE",
+          "title": "Calculation of the signature of a 3-braid link",
+          "title_status": "source_title",
+          "citation": "Dieter Erle, Kobe J. Math. 16 (1999), Theorem 2.6, p. 166.",
+          "urls": [
+            "https://da.lib.kobe-u.ac.jp/da/kernel/E0003685/E0003685.pdf#page=7"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
+              "locator": "Consequences for normal forms",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-ERLE-FOLDED-SIGNATURE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the normal forms, signature signs and parity alternatives in Theorem 2.6(ii)–(iv) and the Goeritz reductions in §3."
+        },
+        {
+          "id": "REF-JONES-RIDEOUT-FOUR-BRAIDS",
+          "title": "How Many Jones Derivatives Detect the Unknot?",
+          "title_status": "source_title",
+          "citation": "Philip Rideout, note 0009, Theorems 1–2 and Lemma 1.",
+          "urls": [
+            "https://github.com/prideout/math/blob/main/notes/0009/four-braid-reduction.md",
+            "https://github.com/prideout/math/blob/main/notes/0009/four-braid-reduction.md#trace-formulas-and-the-degree-bound",
+            "https://github.com/prideout/math/blob/main/notes/0009/four-braid-reduction.md#matching-derivatives-on-four-strands"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
+              "locator": "Which data survive twisting?, degree comparison",
+              "role": "context",
+              "nodes": [
+                "JONES-FOUR-POINT-INTERPOLATION"
+              ]
+            },
+            {
+              "path": "jones-unknot/FOUR_BRAID_BAND_POWERS.md",
+              "locator": "Opening comparison and Matching any finite set of derivatives",
+              "role": "context",
+              "nodes": [
+                "JONES-FOUR-BRAID-BAND-DERIVATIVES"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the four-strand commutator construction and degree reduction. Both arguments used here are supplied locally."
         },
         {
           "id": "REF-JONES-CARMI-COHEN-JVP",
@@ -949526,6 +950080,14 @@
               "nodes": [
                 "JONES-SMALL-BRANCH-BRAID",
                 "JONES-SEVEN-BRAID-EXCLUSION"
+              ]
+            },
+            {
+              "path": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
+              "locator": "Lifting matrix relations, unreduced basis convention",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-GENERIC-BURAU-FAITHFULNESS"
               ]
             }
           ],
@@ -1226080,6 +1226642,87 @@
           "gaps": [
             "GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT"
           ]
+        },
+        {
+          "path": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
+          "sha256": "b6b82583e96ad06e9a36d99380902faf2e317561712b47cf7a0c8f7e8a7ff5e3",
+          "role": "proof",
+          "explanation": "Skein reduction, integral form of the fold, central powers, square test and rigidity at small traces.",
+          "claims": [
+            "JONES-FOUR-BRAID-BAND-REDUCTION",
+            "JONES-FOUR-BRAID-FOLD-RESTRICTIONS",
+            "JONES-FOUR-BRAID-TRACE-ZERO",
+            "JONES-FOUR-BRAID-VISIBLE-CROSSING",
+            "JONES-VISIBLE-SMOOTHING-SQUARE",
+            "JONES-FOUR-POINT-INTERPOLATION"
+          ],
+          "dependencies": [
+            "JONES-FOUR-BRAID-WRITHE-FIVE",
+            "JONES-UNKNOT-BAND-SKEIN-TRANSFER",
+            "JONES-SMALL-BRANCH-BRAID",
+            "JONES-SLICE-BENNEQUIN-WRITHE",
+            "JONES-BRAID-GENUS-FINITENESS",
+            "JONES-ERLE-FOLDED-SIGNATURE",
+            "JONES-SEIFERT-FORMULAS",
+            "JONES-GENERIC-BURAU-FAITHFULNESS",
+            "JONES-GENERIC-FOUR-BRAID-TRACE",
+            "JONES-BAND-MATRIX-IDENTITIES"
+          ],
+          "gaps": [
+            "GAP-JONES-FOUR-BRAID-UNKNOTTING-ONE",
+            "GAP-JONES-UNKNOTTING-NUMBER-ONE"
+          ],
+          "statements": [
+            {
+              "locator": "Proposition.** Let \\(X\\) be a positive half twist and \\(L\\in B_4\\) have",
+              "nodes": [
+                "JONES-FOUR-BRAID-VISIBLE-CROSSING"
+              ]
+            }
+          ]
+        },
+        {
+          "path": "jones-unknot/FOUR_BRAID_BAND_POWERS.md",
+          "sha256": "fd008eaaaf364ad31630b6140f76c8c50637a728ccee63a8392d48cc8d73f1ad",
+          "role": "proof",
+          "explanation": "Uniform highest degree and simultaneous derivative congruences for the band family.",
+          "claims": [
+            "JONES-FOUR-BRAID-BAND-POWERS",
+            "JONES-FOUR-BRAID-BAND-DERIVATIVES"
+          ],
+          "dependencies": [
+            "JONES-FOUR-POINT-INTERPOLATION",
+            "JONES-SMALL-BRANCH-BRAID",
+            "JONES-GENERIC-FOUR-BRAID-TRACE",
+            "JONES-BAND-MATRIX-IDENTITIES"
+          ],
+          "gaps": [
+            "GAP-JONES-FOUR-BRAID-UNKNOTTING-ONE"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem.** These knots have unknotting number one. In the",
+              "nodes": [
+                "JONES-FOUR-BRAID-BAND-POWERS"
+              ]
+            }
+          ]
+        },
+        {
+          "path": "jones-unknot/verify_four_braid_bands.py",
+          "sha256": "98198d64427544849cb3693797f2d7b59d2dbcbdd89a577faef929013b0c8692",
+          "role": "evidence",
+          "explanation": "Exact symbolic controls for the two braid arguments.",
+          "claims": [
+            "JONES-BAND-MATRIX-IDENTITIES",
+            "JONES-FOUR-BRAID-FOLD-RESTRICTIONS",
+            "JONES-FOUR-BRAID-TRACE-ZERO",
+            "JONES-FOUR-BRAID-VISIBLE-CROSSING",
+            "JONES-FOUR-BRAID-BAND-POWERS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": []
         },
         {
           "path": "jones-unknot/FOUR_BRAID_TRACE_CANCELLATION.md",
