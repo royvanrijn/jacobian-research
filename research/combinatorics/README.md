@@ -137,6 +137,10 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Existence of a successful cut when the Kempe class may be chosen | Internal result | proved | [Source](KEMPE_RINGS.md) |
 | A trapped Kempe class can lose its entire span | Internal result | proved | [Source](KEMPE_SPAN.md) |
 | Triangles can protect every successful first cut under splitting | Internal result | proved | [Source](KEMPE_SPAN.md) |
+| A marked pair of odd cycles and a one-unit cut deficit | Internal result | proved | [Source](KEMPE_PARITY.md) |
+| Exact matching deficit for an external bisection | Internal result | proved | [Source](KEMPE_PARITY.md) |
+| A single alternating cycle repairs the eight trapped examples | Internal result | proved | [Source](KEMPE_PARITY.md) |
+| A linear cost gap for joins inside dual perfect matchings | Internal result | proved | [Source](PARITY_JOINS.md) |
 | Two bounds for gluing split witnesses | Internal result | proved | [Source](SPLIT_SPECTRUM.md) |
 | Every dimension from three to ten on one snark | Internal result | proved | [Source](SPLIT_SPECTRUM.md) |
 | All alignments for a fixed list of local matching data | Internal result | proved | [Source](SPLIT_SPECTRUM.md) |
@@ -150,7 +154,7 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Four binary queries remain optimal under adaptive choice | Internal result | proved | [Source](SPLIT_READINGS.md) |
 | Census of the 374 binary observation kernels | Internal result | proved | [Source](SPLIT_READINGS.md) |
 
-**Computed obligations:** 8 unresolved; 0 resolved within their exact scope.
+**Computed obligations:** 9 unresolved; 0 resolved within their exact scope.
 
 
 Scope limits:
@@ -177,10 +181,12 @@ Scope limits:
 - The two deterministic prime constructions at 431 attain limiting rate log₂(4/3)/2. Classical density suffices for termination. Polynomial prime sizes use the 31/32 zero-free region and quantitative Chebotarev. Both selection algorithms take exponential time.
 - At a degree-five deletion a class can be chosen by the configuration proof. A prescribed trapped class can lose every first bit in its span, even at minimum degree five.
 - One ternary column gives T_L(N) ≥ c√N (9/5)^(N/4) for large N. Additive inner codes over nine symbols cannot beat (25/81)^n through length 115 or at any length with ternary codimension at most 106. The strict linear rate question remains open here.
+- Contraction leaves at most two odd cycles joined by a marked matching edge. A single alternating cycle repairs every tested input from the eight trapped classes and the three indicated families. The general repair remains open. Minimum-weight joins can miss the extendible optimum by a linear amount.
 
 Tracked obligations (computed states):
 
 - **mathematical / open:** [Can one choose a class directly at a degree-five deletion and find a successful sum of at most three cuts without an unavoidable set? A prescribed class can fail even with arbitrary sums.](KEMPE_SPAN.md) — GAP-COMB-KEMPE-TRIPLE
+- **mathematical / open:** [Can a single alternating cycle through a matching edge joining the only two odd complementary cycles always repair the parity defect in the dual of a sphere triangulation, without using the Four Colour Theorem or an unavoidable set?](KEMPE_PARITY.md) — GAP-COMB-PARITY-CYCLE
 - **mathematical / open:** [Can O(m+1) distinct primes in disjoint blocks realise all the prescribed elementary groups simultaneously at rank zero on the full cube for every length-m code?](CODE_L_VALUES.md) — GAP-COMB-CODE-LINEAR-CUBE
 - **verification / open:** [Independently check the reference curve and local lifts in (3)–(6), the disappearance of quadratic terms on new left coordinates and the noncircular construction (7).](CODE_L_VALUES.md) — VERIFY-COMB-CODE-LOCAL-PAIRINGS
 - **mathematical / open:** [With the same fixed theta multipliers for a nontrivial code and one fixed eligible residue modulo 1724, does every ordered list of arbitrary finite length occur on consecutive primes of that class?](THETA_CONSECUTIVE.md) — GAP-COMB-THETA-CONSECUTIVE
