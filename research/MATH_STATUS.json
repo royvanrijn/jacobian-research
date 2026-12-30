@@ -2337,6 +2337,54 @@
           "graph_scope_note": "In the complex W-affine quadratic-fibre phase with constant a and m>=2, let c lie in C[Z^m], and let h and u be equivariant under simultaneous rotation of Z by m-th roots of unity. The polynomial k is arbitrary and u may be nonzero for every m. Under the stated rescaled nonnegative aperiodic quotient hypothesis, or the distinct-critical-value-modulus condition on the simple-root quotient, the actual unit diverges and the original periods of 1 and P are independent over C(t). The latter quotient condition is Euclidean-open dense in the stated fixed-degree rotation class. Purity and safety both fail. No assertion is made about general nonsymmetric inverse equations."
         },
         {
+          "id": "GAUSSIAN-ALGEBRAIC-DERIVATIVE-DESCENT",
+          "title": "Algebraic derivatives determine the field of a Gaussian primitive",
+          "scope": "For an actual Gaussian Laurent period h over a characteristic-zero field K with polynomial phase and nonsingular rational symmetric covariance, D^j h algebraic for some j≥1 implies h belongs to K(t,D^j h). The given elliptic Gaussian unit admits no primitive in any such image.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "moments/vanishing/GAUSSIAN_REGULAR_TRIANGULAR_SYSTEMS.md",
+              "sha256": "5945c7f4bec1916d93a2d945e54104af6e9cd78315a92b0c30d40bebbacf219a",
+              "locator": "Theorem 1 and proof including the elliptic differential dt/y"
+            }
+          ],
+          "state": "proved",
+          "canonical_source": "moments/vanishing/GAUSSIAN_REGULAR_TRIANGULAR_SYSTEMS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof with the indicated classical inputs. The general GLn curvature implication is separate."
+        },
+        {
+          "id": "GAUSSIAN-REGULAR-TRIANGULAR-ALGEBRAIC",
+          "title": "Regular Gaussian systems that triangularize on a finite cover are algebraic over number fields",
+          "scope": "Over a number field K, every element of a globally regular actual Gaussian submodule with a full differential flag over a finite extension of K(t) is algebraic over K(t). Over arbitrary characteristic-zero fields the same holds when the graded lines become trivial on a further finite cover. Polynomial phases and nonsingular rational symmetric covariance.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "moments/vanishing/GAUSSIAN_REGULAR_TRIANGULAR_SYSTEMS.md",
+              "sha256": "5945c7f4bec1916d93a2d945e54104af6e9cd78315a92b0c30d40bebbacf219a",
+              "locator": "Theorem 2, summable nonnilpotent primes, trivialization of the diagonal and integration of the actual column"
+            }
+          ],
+          "state": "proved",
+          "canonical_source": "moments/vanishing/GAUSSIAN_REGULAR_TRIANGULAR_SYSTEMS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof with the indicated classical inputs. The general GLn curvature implication is separate."
+        },
+        {
           "id": "GAUSSIAN-WICK-BINOMIAL-MOMENT-CLASSIFICATION",
           "title": "Hamburger and Stieltjes classification of a normalized Wick sequence",
           "state": "proved",
@@ -51320,6 +51368,12 @@
           "source": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
           "kind": "mathematical",
           "node": "GAP-PIS-MAX-4-CUT-GLOBAL-TETRAHEDRON"
+        },
+        {
+          "node": "GAP-GAUSSIAN-REGULAR-TRANSCENDENTAL",
+          "kind": "mathematical",
+          "question": "Can a globally regular actual Gaussian submodule contain a transcendental period? Over number fields a regular transcendental submodule must resist triangularization on every finite algebraic cover. In rank two its two basis entries must be algebraically independent over K(t).",
+          "source": "moments/vanishing/GAUSSIAN_REGULAR_TRIANGULAR_SYSTEMS.md"
         }
       ],
       "scope_notes": [
@@ -51437,7 +51491,8 @@
         "Actual Gaussian kernels and their source torsion are computable for each rational phase. The split quartic has zero kernel on the exact source. The algorithm supplies no uniform classification of safe phases.",
         "For balanced planar three-colourings, WAP1–WAP5 compare a single angular configuration across radii and noise levels. Both stored adverse profiles and their full amplitude segments from equal widths have a strict ordinary deficit at nonzero amplitude throughout [.95,.97]. The cumulative and quadratic tests allow unequal widths. The global worst-ratio comparison remains open.",
         "AHL1–AHL3 express the full angular loss by a positive measure common to all noise scales. Higher correlations constrain the early part of that measure. The remaining gradient comparison is open for general profiles.",
-        "MC1–MC6 couple the first angular moments to the heat flow. Each nonsimplex maximizer must have angular centre motion on every open smoothing interval. Near equal widths, MC6 compares the actual deficits across a compact band and transfers second-order angular optimality from one rate to the whole band. The unrestricted sign remains open."
+        "MC1–MC6 couple the first angular moments to the heat flow. Each nonsimplex maximizer must have angular centre motion on every open smoothing interval. Near equal widths, MC6 compares the actual deficits across a compact band and transfers second-order angular optimality from one rate to the whole band. The unrestricted sign remains open.",
+        "Algebraic derivatives of actual Gaussian periods descend to the same function field in characteristic zero. Over number fields a regular transcendental submodule must resist triangularization on every finite algebraic cover. In rank two its two basis entries must be algebraically independent over K(t). The GLn formal solution clause is used only for the separate curvature test."
       ],
       "gap_ids": [
         "MOMENTS-SAFETY-PURITY",
@@ -201562,6 +201617,54 @@
           "verification_note": "Written proof with internal audit."
         },
         {
+          "id": "CM-RM-SPLIT-ONE-FAILURE-MOMENT-MATCHING",
+          "title": "Exact product semicircle moments with one prescribed nonordinary factor",
+          "scope": "For F totally real cubic and every large split rational p, prescribe a failed label and trace class modulo D coprime to p. A probability measure on simple local threefold traces with just that failure matches the product semicircle law for all polynomials of individual degrees ≤L whenever 1≤L≤c_F p^(1/12)/√D.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_SPLIT_MOMENT_MATCHING.md",
+              "sha256": "fdd6fbefbcc0edd766dc25a60adf1cb88dc5fbb74e2c70261a186cb5bd7a19b1",
+              "locator": "Exact moments at one split prime, torus estimate and positive quadrature"
+            }
+          ],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_SPLIT_MOMENT_MATCHING.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument on local isogeny classes only. No GLn hypothesis or global realization is used."
+        },
+        {
+          "id": "CM-RM-SPLIT-ONE-FAILURE-CHARACTER-SUMS",
+          "title": "Square-root character sums on local traces with one failure at every split prime",
+          "scope": "Fix 0≤η<1/6 and D_p≤p^η. With the prescribed labels and congruences, one local choice per large split rational prime has log-weighted dyadic prefix sums O(√Y log²Y) for all nonconstant product SU(2) characters of individual degrees ≤(c_F/2)Y^(1/12−η/2), eventually for each of countably many preassigned bounded weights of modulus at most one. No fixed global system is asserted.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_SPLIT_MOMENT_MATCHING.md",
+              "sha256": "fdd6fbefbcc0edd766dc25a60adf1cb88dc5fbb74e2c70261a186cb5bd7a19b1",
+              "locator": "One deterministic sequence of local traces, orthogonality and dyadic selection"
+            }
+          ],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_SPLIT_MOMENT_MATCHING.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument on local isogeny classes only. No GLn hypothesis or global realization is used."
+        },
+        {
           "id": "CM-SPHERE-FULL-WIDTH-COHERENT-INPUT-STRIP",
           "title": "Full-width even-conductor coherent input moment tests",
           "scope": "The full even-conductor strip has only accumulated literal monomial gaps 0, 1 and 2. With full coherent source rank R and source index at most half the conductor, R unmarked moments detect the coherent inputs for arbitrary compatible subleading terms. For upper-half indices the same holds if the odd deficit-one coefficients at angles 0 through R−2 vanish.",
@@ -207743,7 +207846,7 @@
           "node": "GAP-HOPF-ODD-START-UNIT-CENTER-CLASSIFICATION"
         },
         {
-          "question": "Determine whether one failed pair occurs with density zero for a fixed variety with three independent balanced projective factors, in particular on the real-cubic split identity class. Cofactor bounds and short returns restrict low-growth subloci. The varying quadratic norm and genus-character laws constrain Frobenius cofactors. The exact Hodge tensor denominator identity reformulates the density question. The trace-dual criterion reduces split ordinarity to specific moving Fourier sums of frequency p^(1/6); the matching one-failure lattice spacing is sharp, and the requisite cancellation for fixed systems remains open. The thin-set sieve excludes fixed algebraic restrictions on those traces and cofactors, but the set of local candidates is itself nonthin. Passing to abelian tensor realizations after adjoining potentially toric auxiliary systems adds only copies of the original non-CM variety and CM factors. Sub-Weil cofactor ranges have relative density zero over totally real bases by pairwise Sato–Tate. The remaining split diagonal includes the interior where both cofactors have full Weil order. Residue-prime division-field ramification detects the failed type exactly, and split one-failure places of local residue degree at most p^θ for θ<1/6 are density zero. The growing residue-degree range remains open. The higher torsion levels have identical projective line discriminants for a nonordinary factor and an ordinary factor with wild mod-p image. Growingly small cofactor order, and small torsion residue degree jointly with small ordinary residue ratio order, give further density-zero subloci. The split primes with large orders remain open. Finite-field realizability persists uniformly with simultaneously large residue orders, in shrinking trace boxes and with growing auxiliary congruences. A positive-proportion one-failure locus would supply growing disjoint augmented Frobenius-field families. The adjoint projective trace bound proves potential ordinarity with at most two active labels per rational A1 factor. Its split cubic specialization still permits one failure. Narrow moving cofactor profiles have density zero, including fixed-width strips at the full Weil scale. The density of the unrestricted one-failure locus is still unknown. The full-jet comparison has a fixed projection obstruction. Conjugate line ranks lower the sufficient disk threshold to A>2−(3D−1)/(2s). Cusp omission excludes this threshold in genus zero, even with a finite-place gap. Together with the positive-genus primitive bound this rules out the disk criterion in all genera. Moving lists of up to X^δ discriminant classes for δ<1/13 are sparse. A positive failure proportion forces polynomially many independent degree-32 augmented fields.",
+          "question": "Determine whether one failed pair occurs with density zero for a fixed variety with three independent balanced projective factors, in particular on the real-cubic split identity class. Cofactor bounds and short returns restrict low-growth subloci. The varying quadratic norm and genus-character laws constrain Frobenius cofactors. The exact Hodge tensor denominator identity reformulates the density question. The trace-dual criterion reduces split ordinarity to specific moving Fourier sums of frequency p^(1/6); the matching one-failure lattice spacing is sharp, and the requisite cancellation for fixed systems remains open. The thin-set sieve excludes fixed algebraic restrictions on those traces and cofactors, but the set of local candidates is itself nonthin. Passing to abelian tensor realizations after adjoining potentially toric auxiliary systems adds only copies of the original non-CM variety and CM factors. Sub-Weil cofactor ranges have relative density zero over totally real bases by pairwise Sato–Tate. The remaining split diagonal includes the interior where both cofactors have full Weil order. Residue-prime division-field ramification detects the failed type exactly, and split one-failure places of local residue degree at most p^θ for θ<1/6 are density zero. The growing residue-degree range remains open. The higher torsion levels have identical projective line discriminants for a nonordinary factor and an ordinary factor with wild mod-p image. Growingly small cofactor order, and small torsion residue degree jointly with small ordinary residue ratio order, give further density-zero subloci. The split primes with large orders remain open. Finite-field realizability persists uniformly with simultaneously large residue orders, in shrinking trace boxes and with growing auxiliary congruences. A positive-proportion one-failure locus would supply growing disjoint augmented Frobenius-field families. The adjoint projective trace bound proves potential ordinarity with at most two active labels per rational A1 factor. Its split cubic specialization still permits one failure. Narrow moving cofactor profiles have density zero, including fixed-width strips at the full Weil scale. The density of the unrestricted one-failure locus is still unknown. The full-jet comparison has a fixed projection obstruction. Conjugate line ranks lower the sufficient disk threshold to A>2−(3D−1)/(2s). Cusp omission excludes this threshold in genus zero, even with a finite-place gap. Together with the positive-genus primitive bound this rules out the disk criterion in all genera. Moving lists of up to X^δ discriminant classes for δ<1/13 are sparse. A positive failure proportion forces polynomially many independent degree-32 augmented fields. Local traces with a prescribed single failure can match growing sets of product semicircle moments and give square-root cancellation up to logarithms for the indicated character sums. Realization by one fixed global variety remains essential.",
           "source": "../unpublished/cm-newton-polygon-constraints/global.tex",
           "kind": "mathematical",
           "node": "GAP-CM-THREE-BALANCED-PAIR-DENSITY"
@@ -207797,7 +207900,8 @@
         "A deck normalizer can link the selected Hasse–Witt line to every mixed primitive pair. The degree-nine, movable degree-seven and single-orbit degree-eleven and degree-twenty-one leading faces and their positive powers have infinitely many nonzero moments with arbitrary lower sphere degrees.",
         "In the doubled-Keller Schur construction an explicit source isomorphism transfers the entire map and all fibres for each choice of parameters. The version with k pivots requires joint affine dependence on the k source coordinates.",
         "For the fixed opposite-root conductor-18 top with degree-(5,1) lower support and three correction columns, fourteen shifts are necessary and sufficient for uniform formal coherent detection. For a known phase in that family, the fourteen-row marker matrix has rank five for nonzero B and rank two for B=0. On the separate fixed-boundary stratum all-order detection allows six correction columns.",
-        "Split cubic ordinarity remains open. On the independent Dickson fiber at z=2 a ramified parameter proves positive lower density for one specified ordinary factor among split primes. Failure at label r is exactly p dividing the central Delannoy number D_{⌊rp/14⌋}. The prime-power valuations refine each local test. Joint nonvanishing remains open. On the real quadratic families over W₁₃ and W₁₇ the reciprocal quotient gives exact quarter and three-quarter termination degrees. Padé denominators recover the reduced loci. Every smooth rational center works for both families where both are smooth. Over the respective quadratic fields the only affine smooth exception is (208−64√13)/1755 for D=13, of ordinary density 1/4. Otherwise the split and inert exceptional prime counts have logarithmic savings 1/4 and 2/7 up to iterated logarithms, with corresponding Taylor prefix estimates at regular centers. The progression b=4+402781k works for every integer k by explicit Frobenius tests alone. At u=4 every complete Taylor block has positive linear projective height even after charging all eligible failures. Choosing a subsequence of these blocks cannot close the elementary product formula. Conjugate line ranks improve the disk threshold. The threshold is unattainable in every genus by abelian integrals and cusp omission, even in the presence of a strict projective radius gap. Separate orders escape fixed projection, but the dyadic box has bounded local comparison gaps at bounded placements in all fixed rational frames for parameters with simple poles. The moving squareclass sieves use the imported Dedekind ERH theorem. No local verification of that external formal development is claimed."
+        "Split cubic ordinarity remains open. On the independent Dickson fiber at z=2 a ramified parameter proves positive lower density for one specified ordinary factor among split primes. Failure at label r is exactly p dividing the central Delannoy number D_{⌊rp/14⌋}. The prime-power valuations refine each local test. Joint nonvanishing remains open. On the real quadratic families over W₁₃ and W₁₇ the reciprocal quotient gives exact quarter and three-quarter termination degrees. Padé denominators recover the reduced loci. Every smooth rational center works for both families where both are smooth. Over the respective quadratic fields the only affine smooth exception is (208−64√13)/1755 for D=13, of ordinary density 1/4. Otherwise the split and inert exceptional prime counts have logarithmic savings 1/4 and 2/7 up to iterated logarithms, with corresponding Taylor prefix estimates at regular centers. The progression b=4+402781k works for every integer k by explicit Frobenius tests alone. At u=4 every complete Taylor block has positive linear projective height even after charging all eligible failures. Choosing a subsequence of these blocks cannot close the elementary product formula. Conjugate line ranks improve the disk threshold. The threshold is unattainable in every genus by abelian integrals and cusp omission, even in the presence of a strict projective radius gap. Separate orders escape fixed projection, but the dyadic box has bounded local comparison gaps at bounded placements in all fixed rational frames for parameters with simple poles. The moving squareclass sieves use the imported Dedekind ERH theorem. No local verification of that external formal development is claimed.",
+        "Local traces with a prescribed single failure can match growing sets of product semicircle moments and give square-root cancellation up to logarithms for the indicated character sums. Realization by one fixed global variety remains essential."
       ],
       "gap_ids": [
         "FORMAL-BINARY-GVC-COMPLETE",
@@ -225655,19 +225759,25 @@
         "id": "GAP-GAUSSIAN-REGULAR-TRANSCENDENTAL",
         "kind": "gap",
         "title": "Higher-rank regular realization",
-        "scope": "Construct an original Gaussian image with a genuinely transcendental globally regular actual submodule of rank at least two, or prove an obstruction. The selected action must vanish. Over number fields any candidate submodule must lie in the all-embedding convergent Laurent-series core.",
+        "scope": "Construct an original Gaussian image with a genuinely transcendental globally regular actual submodule of rank at least two, or prove an obstruction. The selected action must vanish. Over number fields any candidate submodule must lie in the all-embedding convergent Laurent-series core. Over number fields a regular transcendental submodule must resist triangularization on every finite algebraic cover. In rank two its two basis entries must be algebraically independent over K(t).",
         "status": "open",
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_G_FUNCTIONS_AND_GLOBAL_REGULAR_CORE.md",
             "sha256": "68270647c4fbe6379ddfb5d8aede7c29a1e31f2a4dda380eb4af631c477175c6",
             "locator": "Section6"
+          },
+          {
+            "path": "moments/vanishing/GAUSSIAN_REGULAR_TRIANGULAR_SYSTEMS.md",
+            "sha256": "5945c7f4bec1916d93a2d945e54104af6e9cd78315a92b0c30d40bebbacf219a",
+            "locator": "Theorem 2, rank-two corollary and partial solution matrices"
           }
         ],
         "topic": "moments",
         "origin": "internal",
         "gap_kind": "mathematical",
-        "dependency_coverage": "partial"
+        "dependency_coverage": "partial",
+        "next_action": "Isolate the minimal system of a nonalgebraic regular candidate. Test for an invariant line after finite pullback in rank two. Otherwise seek additional integral solution columns of that same system and check a surviving minor and a horizontal symmetric pairing. General zero-curvature algebraicity is a separate conditional step."
       },
       {
         "id": "GAP-GAUSSIAN-SAFE-NORMAL-FORMS",
@@ -396967,7 +397077,7 @@
       {
         "id": "GAP-CM-THREE-BALANCED-PAIR-DENSITY",
         "title": "Ordinarity with three balanced pairs and no additional symmetry",
-        "scope": "Determine whether one failed pair occurs with density zero for a fixed variety with three independent balanced projective factors, in particular on the real-cubic split identity class. Cofactor bounds and short returns restrict low-growth subloci. The varying quadratic norm and genus-character laws constrain Frobenius cofactors. The exact Hodge tensor denominator identity reformulates the density question. The trace-dual criterion reduces split ordinarity to specific moving Fourier sums of frequency p^(1/6); the matching one-failure lattice spacing is sharp, and the requisite cancellation for fixed systems remains open. The thin-set sieve excludes fixed algebraic restrictions on those traces and cofactors, but the set of local candidates is itself nonthin. Passing to abelian tensor realizations after adjoining potentially toric auxiliary systems adds only copies of the original non-CM variety and CM factors. Sub-Weil cofactor ranges have relative density zero over totally real bases by pairwise Sato–Tate. The remaining split diagonal includes the interior where both cofactors have full Weil order. Residue-prime division-field ramification detects the failed type exactly, and split one-failure places of local residue degree at most p^θ for θ<1/6 are density zero. The growing residue-degree range remains open. The higher torsion levels have identical projective line discriminants for a nonordinary factor and an ordinary factor with wild mod-p image. Growingly small cofactor order, and small torsion residue degree jointly with small ordinary residue ratio order, give further density-zero subloci. The split primes with large orders remain open. Finite-field realizability persists uniformly with simultaneously large residue orders, in shrinking trace boxes and with growing auxiliary congruences. A positive-proportion one-failure locus would supply growing disjoint augmented Frobenius-field families. The adjoint projective trace bound proves potential ordinarity with at most two active labels per rational A1 factor. Its split cubic specialization still permits one failure. Narrow moving cofactor profiles have density zero, including fixed-width strips at the full Weil scale. The density of the unrestricted one-failure locus is still unknown. The full-jet comparison has a fixed projection obstruction. Conjugate line ranks lower the sufficient disk threshold to A>2−(3D−1)/(2s). Cusp omission excludes this threshold in genus zero, even with a finite-place gap. Together with the positive-genus primitive bound this rules out the disk criterion in all genera. Moving lists of up to X^δ discriminant classes for δ<1/13 are sparse. A positive failure proportion forces polynomially many independent degree-32 augmented fields. Separate orders escape fixed projection. On a rational base the full dyadic box loses the same leading geometric term for either reduction type at bounded placements. A growing two-site test is paid for by row heights. A linked Legendre control shows that the sign can change with the frame. With simple parameter poles on the neat family, the bounded-placement obstruction holds in every fixed rational frame in any genus. Moving infinity removes the linked Legendre divisibility. For the independent Jacobian Y²=D₇(X)−6 a ramified parameter gives relative lower density above 0.01525 for ordinarity of one specified differential among split rational primes. Simultaneous ordinarity remains open.",
+        "scope": "Determine whether one failed pair occurs with density zero for a fixed variety with three independent balanced projective factors, in particular on the real-cubic split identity class. Cofactor bounds and short returns restrict low-growth subloci. The varying quadratic norm and genus-character laws constrain Frobenius cofactors. The exact Hodge tensor denominator identity reformulates the density question. The trace-dual criterion reduces split ordinarity to specific moving Fourier sums of frequency p^(1/6); the matching one-failure lattice spacing is sharp, and the requisite cancellation for fixed systems remains open. The thin-set sieve excludes fixed algebraic restrictions on those traces and cofactors, but the set of local candidates is itself nonthin. Passing to abelian tensor realizations after adjoining potentially toric auxiliary systems adds only copies of the original non-CM variety and CM factors. Sub-Weil cofactor ranges have relative density zero over totally real bases by pairwise Sato–Tate. The remaining split diagonal includes the interior where both cofactors have full Weil order. Residue-prime division-field ramification detects the failed type exactly, and split one-failure places of local residue degree at most p^θ for θ<1/6 are density zero. The growing residue-degree range remains open. The higher torsion levels have identical projective line discriminants for a nonordinary factor and an ordinary factor with wild mod-p image. Growingly small cofactor order, and small torsion residue degree jointly with small ordinary residue ratio order, give further density-zero subloci. The split primes with large orders remain open. Finite-field realizability persists uniformly with simultaneously large residue orders, in shrinking trace boxes and with growing auxiliary congruences. A positive-proportion one-failure locus would supply growing disjoint augmented Frobenius-field families. The adjoint projective trace bound proves potential ordinarity with at most two active labels per rational A1 factor. Its split cubic specialization still permits one failure. Narrow moving cofactor profiles have density zero, including fixed-width strips at the full Weil scale. The density of the unrestricted one-failure locus is still unknown. The full-jet comparison has a fixed projection obstruction. Conjugate line ranks lower the sufficient disk threshold to A>2−(3D−1)/(2s). Cusp omission excludes this threshold in genus zero, even with a finite-place gap. Together with the positive-genus primitive bound this rules out the disk criterion in all genera. Moving lists of up to X^δ discriminant classes for δ<1/13 are sparse. A positive failure proportion forces polynomially many independent degree-32 augmented fields. Separate orders escape fixed projection. On a rational base the full dyadic box loses the same leading geometric term for either reduction type at bounded placements. A growing two-site test is paid for by row heights. A linked Legendre control shows that the sign can change with the frame. With simple parameter poles on the neat family, the bounded-placement obstruction holds in every fixed rational frame in any genus. Moving infinity removes the linked Legendre divisibility. For the independent Jacobian Y²=D₇(X)−6 a ramified parameter gives relative lower density above 0.01525 for ordinarity of one specified differential among split rational primes. Simultaneous ordinarity remains open. Local traces with a prescribed single failure can match growing sets of product semicircle moments and give square-root cancellation up to logarithms for the indicated character sums. Realization by one fixed global variety remains essential.",
         "kind": "gap",
         "status": "open",
         "topic": "foundations",
@@ -397163,10 +397273,15 @@
             "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_DENSITY.md",
             "sha256": "b036666941fa9119db2b78bd927a51bd2943c03ecc95aa9995756edca8807914",
             "locator": "Evidence and limits, surface argument versus the real cubic problem"
+          },
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_SPLIT_MOMENT_MATCHING.md",
+            "sha256": "fdd6fbefbcc0edd766dc25a60adf1cb88dc5fbb74e2c70261a186cb5bd7a19b1",
+            "locator": "Scope of the obstruction and deterministic selection"
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "For a fixed exact real-cubic system on the split identity class, prove cancellation for each fixed harmonic of the balanced trace-dual character at actual frequency of order p^(1/6), or an equivalent fixed-variety estimate. Keep the one-failure bulk where both cofactors have full Weil order. Any further analytic transfer needs an estimate outside the obstructed disk score, for example an arithmetic bound directly on projected coefficient minors. For separated orders test constraints on projective directions with distant single coefficients beyond the row and full-rank window bounds. For the Dickson fiber bound the split primes where exactly one of D_{⌊rp/14⌋}, r=1,3,5, vanishes modulo p. The digit laws at a fixed p do not control that frequency."
+        "next_action": "For a fixed exact real-cubic system on the split identity class, prove cancellation for each fixed harmonic of the balanced trace-dual character at actual frequency of order p^(1/6), or an equivalent fixed-variety estimate. Keep the one-failure bulk where both cofactors have full Weil order. Any further analytic transfer needs an estimate outside the obstructed disk score, for example an arithmetic bound directly on projected coefficient minors. For separated orders test constraints on projective directions with distant single coefficients beyond the row and full-rank window bounds. For the Dickson fiber bound the split primes where exactly one of D_{⌊rp/14⌋}, r=1,3,5, vanishes modulo p. The digit laws at a fixed p do not control that frequency. Test any proposed argument using only fixed product characters against the one-failure moment construction. Identify the global relation across primes or the moving trace test that it uses."
       },
       {
         "id": "EXT-CM-NEWTON-OORT-INTEGRAL-VERTICES",
@@ -572124,6 +572239,149 @@
           }
         ],
         "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ANDRE-TRIVIAL-EXTENSION-CURVATURE",
+        "title": "André on extensions of trivial connections",
+        "scope": "On a smooth geometrically connected variety in characteristic zero, an extension of trivial connections with zero curvature in all closed fibres of a finitely generated model after localization becomes trivial on a finite étale cover.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "moments/vanishing/GAUSSIAN_REGULAR_TRIANGULAR_SYSTEMS.md",
+            "sha256": "5945c7f4bec1916d93a2d945e54104af6e9cd78315a92b0c30d40bebbacf219a",
+            "locator": "Arithmetic of one branch, André §§3.1–3.2 and Corollaries 4.3.4 and 7.1.3"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "moments",
+        "origin": "external",
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-CHUDNOVSKY-GALOCHKIN-COLUMN",
+        "title": "Chudnovsky on a column of independent G-functions",
+        "scope": "For a column of strict G-functions linearly independent over Qbar(t) and satisfying Y′=GY with coefficients in Qbar(t), the simultaneous denominators of q^n G_n/n! through N are at most exponential in N for a fixed polynomial denominator q.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "moments/vanishing/GAUSSIAN_REGULAR_TRIANGULAR_SYSTEMS.md",
+            "sha256": "5945c7f4bec1916d93a2d945e54104af6e9cd78315a92b0c30d40bebbacf219a",
+            "locator": "Proof of Theorem 2, Lepetit Definition 13 and Theorem 14, §§2.2.1–2.2.2"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "moments",
+        "origin": "external",
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-BOST-MULTIPLICATIVE-SUMMABLE-EXCEPTIONS",
+        "title": "Bost on multiplicative connections with summable exceptions",
+        "scope": "A flat multiplicative bundle on a smooth connected curve over a number field becomes trivial on a finite étale cover if p-curvature vanishes at every place outside primes over S with sum(log p / p, p in S) finite.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "moments/vanishing/GAUSSIAN_REGULAR_TRIANGULAR_SYSTEMS.md",
+            "sha256": "5945c7f4bec1916d93a2d945e54104af6e9cd78315a92b0c30d40bebbacf219a",
+            "locator": "Proof of Theorem 2, Bost Theorem 2.9 and §3.4 following (3.4), pp. 178 and 189"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "moments",
+        "origin": "external",
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "GAUSSIAN-INTEGRAL-LAURENT-PRIMITIVE",
+        "title": "A primitive in the function field of its derivative",
+        "scope": "Over a characteristic-zero field K, if all coefficients of f in K((u)) lie in one finitely generated Z-subalgebra of K and f′ is algebraic, then f lies in K(u,f′).",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "moments/vanishing/GAUSSIAN_REGULAR_TRIANGULAR_SYSTEMS.md",
+            "sha256": "5945c7f4bec1916d93a2d945e54104af6e9cd78315a92b0c30d40bebbacf219a",
+            "locator": "Lemma (Primitive on the selected curve), embedding every closed fibre and taking normalized trace"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "moments",
+        "origin": "internal"
+      },
+      {
+        "id": "GAUSSIAN-REGULAR-RANK-TWO-DICHOTOMY",
+        "title": "Rank-two regular Gaussian bases are algebraic or algebraically independent",
+        "scope": "Over a number field K a basis of a rank-two globally regular actual Gaussian submodule either has both entries algebraic or is algebraically independent over K(t).",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "moments/vanishing/GAUSSIAN_REGULAR_TRIANGULAR_SYSTEMS.md",
+            "sha256": "5945c7f4bec1916d93a2d945e54104af6e9cd78315a92b0c30d40bebbacf219a",
+            "locator": "Corollary (Rank two), linear factors of the leading binary form"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "moments",
+        "origin": "internal"
+      },
+      {
+        "id": "GAUSSIAN-PARTIAL-SOLUTION-CURVATURE-RANK",
+        "title": "Curvature rank bound from a partial matrix of Laurent solutions",
+        "scope": "For a rank-r system over a number field with k independent Laurent solution columns integral off a finite set, the reduced curvature rank is at most r−k over every sufficiently large rational prime. A preserved nondegenerate symmetric pairing forces even rank.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "moments/vanishing/GAUSSIAN_REGULAR_TRIANGULAR_SYSTEMS.md",
+            "sha256": "5945c7f4bec1916d93a2d945e54104af6e9cd78315a92b0c30d40bebbacf219a",
+            "locator": "Proposition (Curvature rank test), minor, pairing and rank-one control"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "moments",
+        "origin": "internal"
+      },
+      {
+        "id": "HYP-GLN-FORMAL-SOLUTIONS-ZERO-CURVATURE",
+        "title": "GLn formal solution clause over number fields",
+        "scope": "For qY′=AY with polynomial data over the integers of a number field and nonzero q, assume coefficientwise p-divisibility of H_p at every sufficiently large rational prime implies algebraicity of all formal power series solutions at zero, including singular centers.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "moments/vanishing/GAUSSIAN_REGULAR_TRIANGULAR_SYSTEMS.md",
+            "sha256": "5945c7f4bec1916d93a2d945e54104af6e9cd78315a92b0c30d40bebbacf219a",
+            "locator": "Conditional consequence, PCurvatureTheory.Grothendieck at 9924a353b78b, Challenge.lean lines 35722–35747. No kernel replay or full audit."
+          }
+        ],
+        "kind": "claim",
+        "status": "unverified",
+        "topic": "moments",
+        "origin": "external",
+        "evidence_type": "external_statement"
+      },
+      {
+        "id": "GAUSSIAN-CURVATURE-ALGEBRAICITY-TEST",
+        "title": "Conditional Laurent algebraicity from a full or orthogonal partial matrix",
+        "scope": "Under the GLn formal solution clause, all Laurent solutions over the number field are algebraic given r independent S-integral Laurent solution columns, or r−1 with a preserved nondegenerate rational symmetric pairing.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "moments/vanishing/GAUSSIAN_REGULAR_TRIANGULAR_SYSTEMS.md",
+            "sha256": "5945c7f4bec1916d93a2d945e54104af6e9cd78315a92b0c30d40bebbacf219a",
+            "locator": "Conditional consequence, scalar gauge and unramified coefficientwise divisibility"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "moments",
+        "origin": "internal",
+        "assumptions": [
+          "HYP-GLN-FORMAL-SOLUTIONS-ZERO-CURVATURE"
+        ]
       }
     ],
     "implications": [
@@ -881155,6 +881413,111 @@
           "locator": "A prime pool of small bias and keeping every column in the prime prefix"
         },
         "assessment": "Balance short message sums by high moments and control dense combinations by Walsh inversion. An exact integer table derandomizes the joint bound separately at each size. Classical density suffices without the prime and time bounds."
+      },
+      {
+        "id": "DERIVE-GAUSSIAN-INTEGRAL-LAURENT-PRIMITIVE",
+        "premises": [
+          "EXT-ANDRE-TRIVIAL-EXTENSION-CURVATURE"
+        ],
+        "conclusion": "GAUSSIAN-INTEGRAL-LAURENT-PRIMITIVE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "moments/vanishing/GAUSSIAN_REGULAR_TRIANGULAR_SYSTEMS.md",
+          "sha256": "5945c7f4bec1916d93a2d945e54104af6e9cd78315a92b0c30d40bebbacf219a",
+          "locator": "Lemma (Primitive on the selected curve), embedding every closed fibre and taking normalized trace"
+        }
+      },
+      {
+        "id": "DERIVE-GAUSSIAN-ALGEBRAIC-DERIVATIVE-DESCENT",
+        "premises": [
+          "GAUSSIAN-INTEGRAL-LAURENT-PRIMITIVE",
+          "GAUSSIAN-NONZERO-ACTION-NO-REGULAR",
+          "GAUSSIAN-CRITICAL-NORMALIZATION"
+        ],
+        "conclusion": "GAUSSIAN-ALGEBRAIC-DERIVATIVE-DESCENT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "moments/vanishing/GAUSSIAN_REGULAR_TRIANGULAR_SYSTEMS.md",
+          "sha256": "5945c7f4bec1916d93a2d945e54104af6e9cd78315a92b0c30d40bebbacf219a",
+          "locator": "Theorem 1 and proof including the elliptic differential dt/y"
+        }
+      },
+      {
+        "id": "DERIVE-GAUSSIAN-REGULAR-TRIANGULAR-ALGEBRAIC",
+        "premises": [
+          "GAUSSIAN-NONZERO-ACTION-NO-REGULAR",
+          "GAUSSIAN-CRITICAL-NORMALIZATION",
+          "GAUSSIAN-EXACT-REGULAR-CORE",
+          "EXT-CHUDNOVSKY-GALOCHKIN-COLUMN",
+          "EXT-BOST-MULTIPLICATIVE-SUMMABLE-EXCEPTIONS",
+          "GAUSSIAN-INTEGRAL-LAURENT-PRIMITIVE"
+        ],
+        "conclusion": "GAUSSIAN-REGULAR-TRIANGULAR-ALGEBRAIC",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "moments/vanishing/GAUSSIAN_REGULAR_TRIANGULAR_SYSTEMS.md",
+          "sha256": "5945c7f4bec1916d93a2d945e54104af6e9cd78315a92b0c30d40bebbacf219a",
+          "locator": "Theorem 2, summable nonnilpotent primes, trivialization of the diagonal and integration of the actual column"
+        }
+      },
+      {
+        "id": "DERIVE-GAUSSIAN-REGULAR-RANK-TWO-DICHOTOMY",
+        "premises": [
+          "GAUSSIAN-REGULAR-TRIANGULAR-ALGEBRAIC"
+        ],
+        "conclusion": "GAUSSIAN-REGULAR-RANK-TWO-DICHOTOMY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "moments/vanishing/GAUSSIAN_REGULAR_TRIANGULAR_SYSTEMS.md",
+          "sha256": "5945c7f4bec1916d93a2d945e54104af6e9cd78315a92b0c30d40bebbacf219a",
+          "locator": "Corollary (Rank two), linear factors of the leading binary form"
+        }
+      },
+      {
+        "id": "DERIVE-GAUSSIAN-CURVATURE-ALGEBRAICITY-TEST",
+        "premises": [
+          "GAUSSIAN-PARTIAL-SOLUTION-CURVATURE-RANK"
+        ],
+        "conclusion": "GAUSSIAN-CURVATURE-ALGEBRAICITY-TEST",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "moments/vanishing/GAUSSIAN_REGULAR_TRIANGULAR_SYSTEMS.md",
+          "sha256": "5945c7f4bec1916d93a2d945e54104af6e9cd78315a92b0c30d40bebbacf219a",
+          "locator": "Conditional consequence, scalar gauge and unramified coefficientwise divisibility"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RM-SPLIT-ONE-FAILURE-MOMENT-MATCHING",
+        "premises": [
+          "CM-RM-SPLIT-ONE-FAILURE-TRACE-LATTICE-SCALE"
+        ],
+        "conclusion": "CM-RM-SPLIT-ONE-FAILURE-MOMENT-MATCHING",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_SPLIT_MOMENT_MATCHING.md",
+          "sha256": "fdd6fbefbcc0edd766dc25a60adf1cb88dc5fbb74e2c70261a186cb5bd7a19b1",
+          "locator": "Exact moments at one split prime, torus estimate and positive quadrature"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RM-SPLIT-ONE-FAILURE-CHARACTER-SUMS",
+        "premises": [
+          "CM-RM-SPLIT-ONE-FAILURE-MOMENT-MATCHING"
+        ],
+        "conclusion": "CM-RM-SPLIT-ONE-FAILURE-CHARACTER-SUMS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_SPLIT_MOMENT_MATCHING.md",
+          "sha256": "fdd6fbefbcc0edd766dc25a60adf1cb88dc5fbb74e2c70261a186cb5bd7a19b1",
+          "locator": "One deterministic sequence of local traces, orthogonality and dyadic selection"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -895470,7 +895833,8 @@
             "arxiv": "2109.10239"
           },
           "urls": [
-            "https://arxiv.org/html/2109.10239v1"
+            "https://arxiv.org/html/2109.10239v1",
+            "https://arxiv.org/pdf/2109.10239v1"
           ],
           "local_sources": [],
           "uses": [
@@ -895481,6 +895845,15 @@
               "nodes": [
                 "EXT-ACK-GFUNCTION"
               ]
+            },
+            {
+              "path": "moments/vanishing/GAUSSIAN_REGULAR_TRIANGULAR_SYSTEMS.md",
+              "locator": "Theorem 2, Chudnovsky in Definition 13 and Theorem 14, compare Proposition 27",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CHUDNOVSKY-GALOCHKIN-COLUMN",
+                "GAUSSIAN-REGULAR-TRIANGULAR-ALGEBRAIC"
+              ]
             }
           ],
           "verification": "source_read",
@@ -895489,7 +895862,7 @@
           "id": "EXT-PAPER-ARXIV-2109-10239",
           "title_status": "source_title",
           "verification_basis": "Scoped source inspection of the strict-case exposition.",
-          "retained_review_scope": "Theorem 5 introduction and proof outline, with Katz and André–Bombieri identified in the proof chain."
+          "retained_review_scope": "Theorem 5 introduction and proof outline, with Katz and André–Bombieri identified in the proof chain. For the triangular case see also Definition 13, Theorem 14 and its denominator bound, and the proof of Proposition 27 on p. 54."
         },
         {
           "title": "Hodge properties of Airy moments",
@@ -958697,7 +959070,7 @@
         {
           "id": "EXT-CM-BOST-ALGEBRAIC-LEAVES",
           "title": "Algebraic leaves of algebraic foliations over number fields",
-          "citation": "J.-B. Bost, Publ. Math. IHÉS 93 (2001), Theorem 2.1.",
+          "citation": "J.-B. Bost, Publ. Math. IHÉS 93 (2001), Theorems 2.1, 2.9 and §3.4.",
           "urls": [
             "https://numdam.org/articles/10.1007/s10240-001-8191-3/",
             "https://numdam.org/item/10.1007/s10240-001-8191-3.pdf"
@@ -958729,6 +959102,15 @@
               "nodes": [
                 "EXT-BOST-SOLVABLE-STRUCTURE-PCURVATURE",
                 "HOPF-WINDING-ONE-CUBIC-QUARTIC-BOUNDARY-CARTIER-RESIDUE-CONDITION"
+              ]
+            },
+            {
+              "path": "moments/vanishing/GAUSSIAN_REGULAR_TRIANGULAR_SYSTEMS.md",
+              "locator": "Multiplicative bundles on a curve and summable exceptions, Theorem 2.9 and §3.4 after (3.4)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-BOST-MULTIPLICATIVE-SUMMABLE-EXCEPTIONS",
+                "GAUSSIAN-REGULAR-TRIANGULAR-ALGEBRAIC"
               ]
             }
           ]
@@ -988062,7 +988444,8 @@
             "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L18584-L18592",
             "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L18558-L18570",
             "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/Clauses/IntegralRepresentations/RiemannHypothesis.lean#L130-L195",
-            "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L18498-L18519"
+            "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L18498-L18519",
+            "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L35722-L35747"
           ],
           "local_sources": [],
           "uses": [
@@ -988093,6 +988476,15 @@
               "nodes": [
                 "HYP-GLN-EVEN-WEIGHT-PRIME-SUM",
                 "ARITH-K3-SHORT-INTERVAL-AGREEMENT"
+              ]
+            },
+            {
+              "path": "moments/vanishing/GAUSSIAN_REGULAR_TRIANGULAR_SYSTEMS.md",
+              "locator": "Conditional consequence, PCurvatureTheory.Grothendieck and ZeroCurvature",
+              "role": "application_unverified",
+              "nodes": [
+                "HYP-GLN-FORMAL-SOLUTIONS-ZERO-CURVATURE",
+                "GAUSSIAN-CURVATURE-ALGEBRAICITY-TEST"
               ]
             }
           ],
@@ -1036052,6 +1036444,91 @@
               ]
             }
           ]
+        },
+        {
+          "id": "REF-ANDRE-GROTHENDIECK-KATZ-DWORK",
+          "title": "Sur la conjecture des p-courbures de Grothendieck–Katz et un problème de Dwork",
+          "citation": "Yves André, Geometric Aspects of Dwork Theory (2004), 55–112.",
+          "urls": [
+            "https://doi.org/10.1515/9783110198133.1.55"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "moments/vanishing/GAUSSIAN_REGULAR_TRIANGULAR_SYSTEMS.md",
+              "locator": "Primitive lemma, §§3.1–3.2 and Corollaries 4.3.4 and 7.1.3",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ANDRE-TRIVIAL-EXTENSION-CURVATURE",
+                "GAUSSIAN-INTEGRAL-LAURENT-PRIMITIVE"
+              ]
+            },
+            {
+              "path": "moments/vanishing/GAUSSIAN_REGULAR_TRIANGULAR_SYSTEMS.md",
+              "locator": "Proposition 5.3.3, full basis and Wronskian",
+              "role": "context",
+              "nodes": [
+                "GAUSSIAN-PARTIAL-SOLUTION-CURVATURE-RANK"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Checked the characteristic-zero model convention, the extension of trivial lines, reduction to number fields and the full-basis argument, pp. 64–65, 68, 75, 80 and 82."
+        },
+        {
+          "id": "REF-SAHA-GLN-SURVEY",
+          "title": "Reciprocity, functoriality and the zeros of L-functions",
+          "citation": "Abhishek Saha with Astra 6.3, survey v3, 30 December 2026, on constantterm/gln 9924a353b78b. SHA-256 a8436f523ae2d70fbfd40c9d4616666f3ea810e7770bc2ebe307ca9fc9a2e67a.",
+          "urls": [
+            "https://drive.google.com/file/d/1nDNHbssd7UH2sUpFBiCtylaklH9fvTDu/view"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "moments/vanishing/GAUSSIAN_REGULAR_TRIANGULAR_SYSTEMS.md",
+              "locator": "§9, differential systems and solutions",
+              "role": "context",
+              "nodes": [
+                "GAUSSIAN-PARTIAL-SOLUTION-CURVATURE-RANK",
+                "GAUSSIAN-CURVATURE-ALGEBRAICITY-TEST"
+              ]
+            },
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_SPLIT_MOMENT_MATCHING.md",
+              "locator": "§§6.1–6.2, product semicircle laws and dependence of prime sum errors on representations",
+              "role": "context",
+              "nodes": [
+                "CM-RM-SPLIT-ONE-FAILURE-MOMENT-MATCHING",
+                "CM-RM-SPLIT-ONE-FAILURE-CHARACTER-SUMS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Survey read for mechanisms and scopes. The separate Lean statement is tracked as a hypothesis. No verification or priority is inferred."
+        },
+        {
+          "id": "REF-FILBIR-MHASKAR-MEASURES",
+          "title": "Marcinkiewicz–Zygmund measures on manifolds",
+          "citation": "F. Filbir and H. N. Mhaskar, arXiv:1006.5123v2 (2010), Theorem 5.5.",
+          "urls": [
+            "https://arxiv.org/pdf/1006.5123"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_SPLIT_MOMENT_MATCHING.md",
+              "locator": "Exact moments at one split prime, positive quadrature comparison",
+              "role": "context",
+              "nodes": [
+                "CM-RM-SPLIT-ONE-FAILURE-MOMENT-MATCHING"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Theorem 5.5 supplies a comparison for diffusion polynomials under the paper’s hypotheses. The product semicircle estimate has its own proof."
         }
       ],
       "internal_citations": [
@@ -1419812,6 +1420289,116 @@
           "statements": [],
           "role": "evidence",
           "explanation": "Generate the first 11 by 1331 prime rectangle and verify the integer score, distance and first-hit counts on every pair."
+        },
+        {
+          "path": "moments/vanishing/GAUSSIAN_REGULAR_TRIANGULAR_SYSTEMS.md",
+          "sha256": "5945c7f4bec1916d93a2d945e54104af6e9cd78315a92b0c30d40bebbacf219a",
+          "role": "proof",
+          "claims": [
+            "GAUSSIAN-ALGEBRAIC-DERIVATIVE-DESCENT",
+            "GAUSSIAN-REGULAR-TRIANGULAR-ALGEBRAIC",
+            "GAUSSIAN-INTEGRAL-LAURENT-PRIMITIVE",
+            "GAUSSIAN-REGULAR-RANK-TWO-DICHOTOMY",
+            "GAUSSIAN-PARTIAL-SOLUTION-CURVATURE-RANK",
+            "GAUSSIAN-CURVATURE-ALGEBRAICITY-TEST"
+          ],
+          "dependencies": [
+            "GAUSSIAN-NONZERO-ACTION-NO-REGULAR",
+            "GAUSSIAN-CRITICAL-NORMALIZATION",
+            "GAUSSIAN-EXACT-REGULAR-CORE",
+            "EXT-ANDRE-TRIVIAL-EXTENSION-CURVATURE",
+            "EXT-CHUDNOVSKY-GALOCHKIN-COLUMN",
+            "EXT-BOST-MULTIPLICATIVE-SUMMABLE-EXCEPTIONS",
+            "HYP-GLN-FORMAL-SOLUTIONS-ZERO-CURVATURE"
+          ],
+          "gaps": [
+            "GAP-GAUSSIAN-REGULAR-TRANSCENDENTAL"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem 1 (Algebraic derivatives).** For \\(h\\in V\\) and \\(j\\ge1\\),",
+              "kind": "theorem",
+              "title": "Theorem 1 (Algebraic derivatives).** For \\(h\\in V\\) and \\(j\\ge1\\),",
+              "nodes": [
+                "GAUSSIAN-ALGEBRAIC-DERIVATIVE-DESCENT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 2 (Triangular systems).** Suppose \\(K\\) is a number field",
+              "kind": "theorem",
+              "title": "Theorem 2 (Triangular systems).** Suppose \\(K\\) is a number field",
+              "nodes": [
+                "GAUSSIAN-REGULAR-TRIANGULAR-ALGEBRAIC"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Primitive on the selected curve).** If \\(f\\in K((u))\\) has",
+              "kind": "lemma",
+              "title": "Lemma (Primitive on the selected curve).** If \\(f\\in K((u))\\) has",
+              "nodes": [
+                "GAUSSIAN-INTEGRAL-LAURENT-PRIMITIVE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Rank two).** For a globally regular \\(W\\) of dimension",
+              "kind": "corollary",
+              "title": "Corollary (Rank two).** For a globally regular \\(W\\) of dimension",
+              "nodes": [
+                "GAUSSIAN-REGULAR-RANK-TWO-DICHOTOMY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Curvature rank test).** For a number-field system",
+              "kind": "proposition",
+              "title": "Proposition (Curvature rank test).** For a number-field system",
+              "nodes": [
+                "GAUSSIAN-PARTIAL-SOLUTION-CURVATURE-RANK"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "The additive and multiplicative classical inputs are separate. The formal GLn hypothesis enters only the Laurent algebraicity consequence."
+        },
+        {
+          "path": "foundations/extended-geometry/CM_NEWTON_SPLIT_MOMENT_MATCHING.md",
+          "sha256": "fdd6fbefbcc0edd766dc25a60adf1cb88dc5fbb74e2c70261a186cb5bd7a19b1",
+          "role": "proof",
+          "claims": [
+            "CM-RM-SPLIT-ONE-FAILURE-MOMENT-MATCHING",
+            "CM-RM-SPLIT-ONE-FAILURE-CHARACTER-SUMS"
+          ],
+          "dependencies": [
+            "CM-RM-SPLIT-ONE-FAILURE-TRACE-LATTICE-SCALE",
+            "CM-RM-SPLIT-TRACE-SHORT-DUAL-CHARACTERS"
+          ],
+          "gaps": [
+            "GAP-CM-THREE-BALANCED-PAIR-DENSITY"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem.** There is a constant \\(c_F>0\\) such that for every sufficiently",
+              "kind": "theorem",
+              "title": "Theorem.** There is a constant \\(c_F>0\\) such that for every sufficiently",
+              "nodes": [
+                "CM-RM-SPLIT-ONE-FAILURE-MOMENT-MATCHING"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary.** There is one choice \\(x_p\\in E_p\\) for each \\(p\\in\\mathcal P\\)",
+              "kind": "corollary",
+              "title": "Corollary.** There is one choice \\(x_p\\in E_p\\) for each \\(p\\in\\mathcal P\\)",
+              "nodes": [
+                "CM-RM-SPLIT-ONE-FAILURE-CHARACTER-SUMS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Positive quadrature and one assignment per rational prime. No assertion about a fixed global compatible family."
         }
       ]
     },

@@ -143,6 +143,9 @@ forces before using positivity this way.
   even for fixed \(m\), the additive character changes with each prime and
   has frequency of order \(p^{1/6}\) in normalized coordinates. The missing
   step is cancellation in the real part of the sum for each fixed \(m\ge1\).
+  Test a proposed estimate on the [local threefolds with one prescribed failure](../research/foundations/extended-geometry/CM_NEWTON_SPLIT_MOMENT_MATCHING.md).
+  They can match a growing range of moments at every split prime. Which
+  step uses the fact that the reductions come from one global variety?
 - **How many independent solutions?** For the [scalar criterion in §9.1](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L35784-L35790),
   an order-\(r\) equation over \(\mathbf Z[X]\) needs \(r\) polynomial
   solutions for every sufficiently large prime. Check independence over
@@ -151,9 +154,12 @@ forces before using positivity this way.
   [Gaussian period](../research/arithmetic/GLN_TRANSFER.md#other-possible-transfers)
   over a number field, identify the minimal system. The [regularity argument](../research/moments/vanishing/GAUSSIAN_G_FUNCTIONS_AND_GLOBAL_REGULAR_CORE.md#2-classical-imports-and-the-density-convention)
   gives nilpotent \(p\)-curvature on a density-one set. The [system criterion](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L35722-L35747)
-  asks for vanishing at every sufficiently large rational prime. Can we
-  construct a polynomial solution matrix with nonzero determinant modulo
-  each prime ideal outside a finite set?
+  asks for vanishing at every sufficiently large rational prime.
+  First test for a [triangular system on a finite cover](../research/moments/vanishing/GAUSSIAN_REGULAR_TRIANGULAR_SYSTEMS.md#proof-of-theorem-2).
+  In that case the classical rank-one results already give algebraicity.
+  Otherwise count independent columns for the same system. A
+  [preserved symmetric pairing](../research/moments/vanishing/GAUSSIAN_REGULAR_TRIANGULAR_SYSTEMS.md#partial-solution-matrices-and-the-remaining-case)
+  can lower the number of columns needed for zero curvature by one.
 
 ## When to extend a search
 

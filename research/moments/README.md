@@ -87,6 +87,8 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Conditional EVEN algebraic-spline amplification with one all-order unit marker | Internal result | proved | [Source](../foundations/extended-geometry/ALGEBRAIC_SPLINE_ENDPOINT_AMPLIFICATION_COUNTEREXAMPLES.md) |
 | All-field strong product counterexamples on arbitrary compact rational coadjoint and line-preserving homogeneous models | Internal result | proved | [Source](../foundations/extended-geometry/UNIVERSAL_COMPACT_RATIONAL_COADJOINT_PRODUCT_COUNTEREXAMPLES.md) |
 | Actual Gaussian-unit divergence for a rotation orbit of dominant points | Internal result | proved | [Source](vanishing/GAUSSIAN_W_AFFINE_ROTATIONAL_DIVERGENCE.md) |
+| Algebraic derivatives determine the field of a Gaussian primitive | Internal result | proved | [Source](vanishing/GAUSSIAN_REGULAR_TRIANGULAR_SYSTEMS.md) |
+| Regular Gaussian systems that triangularize on a finite cover are algebraic over number fields | Internal result | proved | [Source](vanishing/GAUSSIAN_REGULAR_TRIANGULAR_SYSTEMS.md) |
 | Hamburger and Stieltjes classification of a normalized Wick sequence | Internal result | proved | [Source](vanishing/GAUSSIAN_W_AFFINE_ROTATIONAL_DIVERGENCE.md) |
 | Conditional polyhedral polynomial-density normalizer with one all-order unit marker | Internal result | proved | [Source](../foundations/extended-geometry/POLYHEDRAL_PIECEWISE_DENSITY_NORMALIZER_CRITERION.md) |
 | All-field strong counterexamples on compact rational torus-normalizer quotients and homogeneous sources | Internal result | proved | [Source](../foundations/extended-geometry/COMPACT_RATIONAL_TORUS_NORMALIZER_PRODUCT_COUNTEREXAMPLES.md) |
@@ -2323,6 +2325,7 @@ Scope limits:
 - For balanced planar three-colourings, WAP1–WAP5 compare a single angular configuration across radii and noise levels. Both stored adverse profiles and their full amplitude segments from equal widths have a strict ordinary deficit at nonzero amplitude throughout [.95,.97]. The cumulative and quadratic tests allow unequal widths. The global worst-ratio comparison remains open.
 - AHL1–AHL3 express the full angular loss by a positive measure common to all noise scales. Higher correlations constrain the early part of that measure. The remaining gradient comparison is open for general profiles.
 - MC1–MC6 couple the first angular moments to the heat flow. Each nonsimplex maximizer must have angular centre motion on every open smoothing interval. Near equal widths, MC6 compares the actual deficits across a compact band and transfers second-order angular optimality from one rate to the whole band. The unrestricted sign remains open.
+- Algebraic derivatives of actual Gaussian periods descend to the same function field in characteristic zero. Over number fields a regular transcendental submodule must resist triangularization on every finite algebraic cover. In rank two its two basis entries must be algebraically independent over K(t). The GLn formal solution clause is used only for the separate curvature test.
 
 Tracked obligations (computed states):
 
@@ -2348,5 +2351,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Sharp integrated three-cell Borell comparison on a common history](../plurality-stability/THREE_CELL_JOINT_BORELL_STACKING.md) — GAP-PIS-THREE-CELL-JOINT-BORELL-INTEGRATED-COMPARISON
 - **mathematical / open:** [Sharp label-plane surface interaction at an unrestricted right contact](../plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md) — GAP-PIS-THREE-CELL-SHARP-LABEL-PLANE-SURFACE-STRESS
 - **mathematical / open:** [Does the regular tetrahedral partition minimize S_{-1/3} over all measurable four-label Gaussian partitions in arbitrary finite dimension with unrestricted masses?](../plurality-stability/MAX_K_CUT_THRESHOLD.md) — GAP-PIS-MAX-4-CUT-GLOBAL-TETRAHEDRON
+- **mathematical / open:** [Can a globally regular actual Gaussian submodule contain a transcendental period? Over number fields a regular transcendental submodule must resist triangularization on every finite algebraic cover. In rank two its two basis entries must be algebraically independent over K(t).](vanishing/GAUSSIAN_REGULAR_TRIANGULAR_SYSTEMS.md) — GAP-GAUSSIAN-REGULAR-TRANSCENDENTAL
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.
