@@ -51319,6 +51319,57 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal analytic argument. Equations (E1)–(E12), (L) and (R1)–(R6) treat joint competition, ordinary ties and the ordering error. Neither the exponent nor the count threshold is explicit. No unrestricted comparison, external review or formal verification."
+        },
+        {
+          "id": "PIS-TRANSITIVE-HITS",
+          "title": "Suppression of noisy exceptional hits without a degree bound",
+          "state": "proved",
+          "scope": "H1 and H6. For transitive distinct Gaussian directions with δ+D/k→0 at fixed B, where δ is the positive exceptional hit probability at a pin of height d and D the exceptional degree, a noisy hit on scaled positive correlations ≥L≥B costs at most C exp(−cL)(δ+D/k)+o(δ+D/k) for fixed noise correlation in [0,1). Fixed positive moments on that tail satisfy (H6). The signed estimate (H7) retains the diagonal term.",
+          "canonical_source": "plurality-stability/TRANSITIVE_HITS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The proof uses the elementary union shift estimate EC (E4), isolation, transport and a change of noise correlation. It gives no unconditional comparison of winners."
+        },
+        {
+          "id": "PIS-HIERARCHICAL-SIMPLEX",
+          "title": "Simplex optimality for all regular hierarchies of equal blocks",
+          "state": "proved",
+          "scope": "HT. For fixed 0<r<1 and all sufficiently large k depending only on r, every equivariant Gaussian probability-vector rule under the full leaf action of a regular rooted tree satisfies S(f)≤s_k(r), with equality only for an intertwining simplex winner. The depth, branching numbers and input representation are unrestricted. A transitive rule may instead have a fit with covariance depending only on the depth of the last common ancestor. Linear winners may use their own normalized scores. Includes all S_m wr S_n and the limiting voting comparison under Lu (35.1). (H2) and (H15) control near equality and the two-level subcritical loss.",
+          "canonical_source": "plurality-stability/HIERARCHICAL_SIMPLEX.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal analytic argument. Child splitting controls all depths and a restricted surface estimate controls the smoothed test on near ties. The threshold is ineffective. This proof is independent of the comparison for general transitive actions."
+        },
+        {
+          "id": "PIS-TRANSITIVE-SIMPLEX",
+          "title": "Simplex optimality for every action transitive on labels",
+          "state": "proved",
+          "scope": "TS. For each fixed 0<r<1 and all sufficiently large k depending only on r, every measurable equivariant Gaussian probability-vector rule under a transitive action on k labels and an orthogonal action on a finite dimensional input satisfies S(f)≤s_k(r). Equality holds exactly for an intertwining simplex winner up to null sets. The nonlinear deficit is at least c_r times the deficit of any fitted winner with distinct scores, with factor 1−o(1) if the fitted deficit tends to zero. Includes the limiting voting comparison under Lu (35.1). No conclusion for nontransitive actions, fixed small k or moving r.",
+          "canonical_source": "plurality-stability/TRANSITIVE_SIMPLEX.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Proposed internal written proof for Lu v1, Question 40.4. The moving cutoff comparison, rare deletion estimate and nonlinear transfer require independent mathematical review. No effective threshold, computation, formal verification or external review."
         }
       ],
       "open_questions": [
@@ -51407,10 +51458,10 @@
           "source": "plurality-stability/MANY_LABEL_TRANSITIONS.md"
         },
         {
-          "node": "GAP-PIS-LABEL-TRANSITIVITY",
-          "kind": "mathematical",
-          "question": "At fixed 0<rho<1 and all sufficiently large k, does transitivity on labels imply the simplex bound? EC covers bounded degree and degree up to k^ε(rho,B) in the exceptional graph of a fit. For every fixed B≥1 any sequence of violations or nonsimplex ties must eventually exceed that degree in every fit, with at least half the threshold count at correlations bounded away from ±1, despite vanishing d²-scaled off-diagonal moments of every fixed positive order. General transitive actions, including unrestricted cyclic rules, remain open.",
-          "source": "plurality-stability/TRANSITIVE_CLUSTERS.md"
+          "node": "VERIFY-PIS-TRANSITIVE-SIMPLEX",
+          "kind": "verification",
+          "question": "Independently review the transitive Gaussian comparison and the separate equal-block proof. Reconstruct the moving-window estimates, telescoping tree bound, noisy-hit transport, steering multiplicities, signed pin cancellations, shared-neighbor and rare-deletion estimates, and nonlinear correction at the deficit scale. Check the imported location theorems and all uniformity assertions as the label count grows.",
+          "source": "plurality-stability/TRANSITIVE_SIMPLEX.md"
         },
         {
           "node": "GAP-PIS-ALL-CELL-POSITIVE-CORRELATION-INTERFACE-KERNEL",
@@ -51684,7 +51735,8 @@
         "GAP-PIS-LABEL-TRANSITIVITY",
         "GAP-PIS-SEVERAL-EXCEPTIONAL-CELLS",
         "GAP-PIS-FAILURE-SET-CONNECTEDNESS",
-        "GAP-PIS-LEAST-FAILING-LABEL-COUNT"
+        "GAP-PIS-LEAST-FAILING-LABEL-COUNT",
+        "VERIFY-PIS-TRANSITIVE-SIMPLEX"
       ],
       "scope_note": " Any specified compact semisimple G/Q and positive-dimensional Qtorus S; full H normalizingS. Marker t^dimS is least unsafe, not all larger markers classified. Native all-char0 pair versus formally-real individual factors; no arbitrary old-phase descent or worldwide-priority assertion. Actual compactQ G/H with positive-dimensionalh and xQ in hperp Lie-free. One-point zero-submersion versus globalregularzero distinct; no generalleast=e, allH classification or complex-priority claim. NativeQ/allchar0 pair and formallyreal factors separately scoped. Actual E=Qsqrt(-d),positive rationalq and chosenrationalP; no allAIform classification. Purea>=3 families have leastunsafe2 and exacteveryorder ranges. Nativeallchar0 versusformalreal factors; complexunit/geometricstrength already has known-pair antecedents.Principal-face route has no CDKW or normal-delta premise. Exact input existence iff nonideal is distinct from product-failure classification. Only stated actual rational models and their scalar extensions are covered.Exact ALG cell/action input and native moment access are assumptions for finite reconstruction; additional positive-strata hypotheses gate finite amplification. No automatic computation or nonsymmetric-measure coefficient claim. UnsafeIFFell>=2;EVERYorderseedIFF2..a,modifiedIFF2..a+1 for a>=D,notasharpgeneralDpuritycutoff. Nativeallchar0pair versusformallyrealindividualMathieufactors; honestnonsphericitybounds. ScalarcoefficientsinKonly,notO(X). EventualsafetyIFFsupport<=1;initialcancellationspreventaneveryordernonmonomialclassification. Existingall-nconstructionandsourcepinsunchanged.Promises and finite Hopf/matrix input format are explicit. Raw original PS remains guarded source/resource evidence outside document-inventory suffixes, with no coverage entry. No first-DH-algorithm or converse classification is claimed. Specificone-variableGaussian+CTansatzwithrealamplifier; noarbitrarycomplexf, fullGaussianMathieuclassificationorJacobianresolution. DLMFcontextonly,allneededidentitieslocallyderived.The sharp boundary requires at least one Laurent variable. Formal-real positivity concerns the separate Gaussian factor only. Structured Gaussian classification keeps fixed degree in EACH constrained circular pair and the full rotational weights; no arbitrary ternary/higher or r=0 arbitrary-field classification.Affine criterion allows Laurent rank zero and variance cancellation. The degree boundary requires positive Laurent rank; degree-bounded phase classes are not algebras, and no rank-zero all-field arbitrary-degree boundary or minimal ordinary total degree is asserted. DG8 gives the optimal first-moment norm-and-closure coefficient near balanced circular profiles and repairs one explicit profile at3/5, but certifies failure of its separated upper-bound criterion at7/10. The all-positive-correlation target remains open; DG10 now gives the direct lower interval through11/25. DG9 retains the exact arc interaction with a globally valid mass-dependent secant penalty. It proves the explicit restricted profile comparison at9/10, but its sufficient all-profile criterion fails at99/100 for the different bounded six-exponential profile. The all-positive-correlation target remains open. DG10 proves every balanced competitor for0<rho<=11/25 by a complete directed isolated-eigenvalue certificate; the intermediate gap before the separate qualitative near-one interval remains unresolved. The adopted ST1-ST6 proof gives a qualitatively longer direct interval strictly beyond the first scalar obstruction rho_s in(11/25,1/2); no new numerical cutoff or all-rho closure is asserted. FA1-FA7 and DG17 now give the explicit all-partition direct cutoff221/500=.442 by finite-amplitude radial/angular domination. This is global in partition distance and uses no continuation. The all-positive-correlation target remains open. GAC7 now improves the all-amplitude angular bound by preserving common moments across radii; its sharp three-type boundary loss is invisible to pairwise optimization. GAC13 gives a global finite-angular-order error uniform over all profiles on compact correlation ranges, but the coupled radial sign remains open. TME1-TME11 sharpen the first/second-harmonic tradeoff to its optimal constant, add a global shared second-mode loss, and certify the explicit radial family at3/5 for all centered unit label directions and|epsilon|<=1/40. TME6 excludes exact shared first moments as a repair for the DG39 witness. These statements do not close all positive correlations. DG20 now adopts the stronger current unrestricted all-mass scalar interval through53/100 from GH1-GH10. Earlier221/500 and finite-amplitude endpoints retain their original scopes; no all-rho closure is inferred."
     },
@@ -555045,9 +555097,9 @@
         "id": "GAP-PIS-LABEL-TRANSITIVITY",
         "title": "Transitivity on single labels",
         "kind": "gap",
-        "scope": "At fixed 0<rho<1 and all sufficiently large k, does transitivity on labels imply the simplex bound? EC covers bounded degree and degree up to k^ε(rho,B) in the exceptional graph of a fit. For every fixed B≥1 any sequence of violations or nonsimplex ties must eventually exceed that degree in every fit, with at least half the threshold count at correlations bounded away from ±1, despite vanishing d²-scaled off-diagonal moments of every fixed positive order. General transitive actions, including unrestricted cyclic rules, remain open.",
+        "scope": "Lu v1, Question 40.4. For fixed 0<r<1 and all sufficiently large k, transitivity on single labels suffices for the Gaussian simplex bound. TS gives an internal written proof with rigidity. HT treats all regular rooted hierarchies separately. The threshold is ineffective and the preprint inputs retain their original assurance.",
         "topic": "moments",
-        "status": "open",
+        "status": "proved",
         "origin": "internal",
         "dependency_coverage": "partial",
         "sources": [
@@ -555080,12 +555132,22 @@
             "path": "plurality-stability/TRANSITIVE_CLUSTERS.md",
             "sha256": "75bd0cea499bb294cd9d42303e1011edce71e99a10bd49a3d3abe4afcdf20a9b",
             "locator": "EC, the stabilizer-orbit application and (E11)"
+          },
+          {
+            "path": "plurality-stability/HIERARCHICAL_SIMPLEX.md",
+            "sha256": "84b6656260cb53f03775d1ad337c85de7af0d0cf41c5c4cfb87d494215320b1d",
+            "locator": "HT, (H2) and (H15)"
+          },
+          {
+            "path": "plurality-stability/TRANSITIVE_SIMPLEX.md",
+            "sha256": "e873b2698d6a2b7a879440eaa1606ce24f4a1416f0efaa17e846d8f5f34c92b4",
+            "locator": "TS and (13)–(16), transfer to all transitive rules"
           }
         ],
         "endpoint_role": "active_goal",
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
-        "next_action": "Control ordinary tie tests, conditional ordering and transverse covariance for polynomially many moderately correlated neighbors. By (E11) the scores at correlations tending to ±1 alone cannot supply the required exceptional degree."
+        "next_action": "Independent review remains open in VERIFY-PIS-TRANSITIVE-SIMPLEX. Check the two-cutoff argument separately from the hierarchy proof."
       },
       {
         "id": "GAP-PIS-SEVERAL-EXCEPTIONAL-CELLS",
@@ -582652,6 +582714,123 @@
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
         "next_action": "After (F20) the remaining determinant is uq′−vq. Control the interactions of (F22) with its complement in (C13) and the remaining square, especially the middle third. The two short pairs in (F24) evaluate the localized self-pairing only."
+      },
+      {
+        "id": "EXT-PIS-MULGUND-UNSMOOTHED-MAXIMUM",
+        "title": "Regular simplex stochastic domination of Gaussian maxima",
+        "kind": "source",
+        "scope": "Mulgund arXiv:2609.28452v2, Theorem 1.1, inequality (1.4). For every correlation matrix of size at least two, including singular matrices, the centered unit Gaussian maximum is stochastically dominated by the regular simplex maximum. Applied after removing the independent mean of a subtree.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/HIERARCHICAL_SIMPLEX.md",
+            "sha256": "84b6656260cb53f03775d1ad337c85de7af0d0cf41c5c4cfb87d494215320b1d",
+            "locator": "The cost of duplicates, (H3)"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "PIS-GREM-WINDOW",
+        "title": "Noisy leaf agreement across the two-level Gaussian transition",
+        "kind": "source",
+        "scope": "GW1–GW2. Fixed 0<r<1, n,m tending to infinity in arbitrary proportions, k=nm and 0<t<1 varying. For independent Gaussian blocks with within-block correlation t, (G1) gives the agreement ratio throughout the moving window of width 2√(τ(1−τ))/d about τ=log n/log k and its subcritical limit. Formula (G2) gives an equivalent above the window, where the ratio tends to zero.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/GREM_WINDOW.md",
+            "sha256": "bb8280cefc7f2b2937dbeffd75bd256699feb0220223c9cde988087dc36667ee",
+            "locator": "GW1, GW2, (G1)–(G4) and matching"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "PIS-TRANSITIVE-STEERING",
+        "title": "Steering an exceptional hit past weak competitors",
+        "kind": "source",
+        "scope": "S1. For a transitive array of distinct Gaussian score directions at fixed cutoff B≥1, let A be the sum of positive hit probability δ, exceptional row fraction and weak scaled second moment. If A→0 and δ≥c A then the positive-height integral of the iid weight times the conditional probability of a positive exceptional hit with all weak competitors beaten exceeds A^(1+ξ) eventually for each fixed ξ>0 and noise correlation in (0,1).",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/TRANSITIVE_STEERING.md",
+            "sha256": "7aaee84d3e39affc97c241379d3afc8f6a6fcee193ef814d52ea2224dbb5ac06",
+            "locator": "S1, (S1)–(S7) and the two moves"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "PIS-TRANSITIVE-TRANSFER",
+        "title": "Nonlinear transfer for a transitive exceptional graph",
+        "kind": "source",
+        "scope": "T1–T3. On asymptotically saturating fitted sequences at fixed 0<r<1 with kA≥k^ε for fixed ε>0, the nonlinear correction preserves a linear relative deficit of order P satisfying (T1). The bound retains a positive multiple of the ordered score loss J. No degree or tree assumption.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/TRANSITIVE_TRANSFER.md",
+            "sha256": "eb9924dde388d9d922f43373fb729ea2e933c3a9dd1d3d311e2fb1b99490d189",
+            "locator": "Transfer, (T1)–(T7) and proof of the three errors"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "VERIFY-PIS-TRANSITIVE-SIMPLEX",
+        "kind": "gap",
+        "title": "Independent review of the transitive simplex proof",
+        "scope": "Independently review the transitive Gaussian comparison and the separate equal-block proof. Reconstruct the moving-window estimates, telescoping tree bound, noisy-hit transport, steering multiplicities, signed pin cancellations, shared-neighbor and rare-deletion estimates, and nonlinear correction at the deficit scale. Check the imported location theorems and all uniformity assertions as the label count grows.",
+        "status": "open",
+        "topic": "moments",
+        "origin": "internal",
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/TRANSITIVE_SIMPLEX.md",
+            "sha256": "e873b2698d6a2b7a879440eaa1606ce24f4a1416f0efaa17e846d8f5f34c92b4",
+            "locator": "TS, (1)–(16)"
+          },
+          {
+            "path": "plurality-stability/TRANSITIVE_TRANSFER.md",
+            "sha256": "eb9924dde388d9d922f43373fb729ea2e933c3a9dd1d3d311e2fb1b99490d189",
+            "locator": "Transfer and (T1)–(T7)"
+          },
+          {
+            "path": "plurality-stability/TRANSITIVE_HITS.md",
+            "sha256": "c34d7c8a0c65e6645567a6efe0e18fd170189e58816321ed74e751904d9b7a3a",
+            "locator": "H1 and H6"
+          },
+          {
+            "path": "plurality-stability/TRANSITIVE_STEERING.md",
+            "sha256": "7aaee84d3e39affc97c241379d3afc8f6a6fcee193ef814d52ea2224dbb5ac06",
+            "locator": "S1"
+          },
+          {
+            "path": "plurality-stability/HIERARCHICAL_SIMPLEX.md",
+            "sha256": "84b6656260cb53f03775d1ad337c85de7af0d0cf41c5c4cfb87d494215320b1d",
+            "locator": "HT, (H1)–(H15)"
+          },
+          {
+            "path": "plurality-stability/GREM_WINDOW.md",
+            "sha256": "bb8280cefc7f2b2937dbeffd75bd256699feb0220223c9cde988087dc36667ee",
+            "locator": "GW1–GW2 and matching"
+          }
+        ],
+        "next_action": "Check TS (5), (8)–(12), (14)–(15) and transfer (T2) against their proofs and the precise Lu inputs. Audit HT and GW separately. Internal checks of the repository do not review these arguments."
       }
     ],
     "implications": [
@@ -896548,6 +896727,130 @@
           "locator": "Section 6, NumeratorEnergyCriterion, (F16)–(F18)"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-GREM-WINDOW",
+        "premises": [
+          "EXT-PIS-PREKOPA-LOG-CONCAVE-MARGINAL"
+        ],
+        "conclusion": "PIS-GREM-WINDOW",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/GREM_WINDOW.md",
+          "sha256": "bb8280cefc7f2b2937dbeffd75bd256699feb0220223c9cde988087dc36667ee",
+          "locator": "GW1, GW2, (G1)–(G4) and matching"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-TRANSITIVE-HITS",
+        "premises": [
+          "PIS-TRANSITIVE-CLUSTERS"
+        ],
+        "conclusion": "PIS-TRANSITIVE-HITS",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/TRANSITIVE_HITS.md",
+          "sha256": "c34d7c8a0c65e6645567a6efe0e18fd170189e58816321ed74e751904d9b7a3a",
+          "locator": "H1 and H6, (H1)–(H7)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-HIERARCHICAL-SIMPLEX",
+        "premises": [
+          "PIS-TRANSITIVE-CLUSTERS",
+          "PIS-GREM-WINDOW",
+          "EXT-PIS-MULGUND-UNSMOOTHED-MAXIMUM",
+          "EXT-PIS-PREKOPA-LOG-CONCAVE-MARGINAL",
+          "EXT-PIS-NELSON-GAUSSIAN-HYPERCONTRACTIVITY",
+          "PIS-TRANSITIVE-COVARIANCE",
+          "PIS-TRANSITIVE-LINEAR-WINNERS",
+          "EXT-PIS-LU-SCORE-ALIGNMENT-INPUTS",
+          "EXT-PIS-LU-PROJECTION-EXTREMES",
+          "EXT-PIS-LU-BALLOT-REPLACEMENT"
+        ],
+        "conclusion": "PIS-HIERARCHICAL-SIMPLEX",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/HIERARCHICAL_SIMPLEX.md",
+          "sha256": "84b6656260cb53f03775d1ad337c85de7af0d0cf41c5c4cfb87d494215320b1d",
+          "locator": "HT, (H1)–(H15), nonlinear correction and two-level specialization"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-TRANSITIVE-STEERING",
+        "premises": [
+          "PIS-TRANSITIVE-CLUSTERS"
+        ],
+        "conclusion": "PIS-TRANSITIVE-STEERING",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/TRANSITIVE_STEERING.md",
+          "sha256": "7aaee84d3e39affc97c241379d3afc8f6a6fcee193ef814d52ea2224dbb5ac06",
+          "locator": "S1, (S1)–(S7) and the two moves"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-TRANSITIVE-TRANSFER",
+        "premises": [
+          "PIS-TRANSITIVE-CLUSTERS",
+          "PIS-TRANSITIVE-COVARIANCE",
+          "PIS-TRANSITIVE-HITS",
+          "PIS-HIERARCHICAL-SIMPLEX",
+          "EXT-PIS-PREKOPA-LOG-CONCAVE-MARGINAL",
+          "EXT-PIS-NELSON-GAUSSIAN-HYPERCONTRACTIVITY",
+          "EXT-PIS-LU-SCORE-ALIGNMENT-INPUTS",
+          "EXT-PIS-LU-PROJECTION-EXTREMES"
+        ],
+        "conclusion": "PIS-TRANSITIVE-TRANSFER",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/TRANSITIVE_TRANSFER.md",
+          "sha256": "eb9924dde388d9d922f43373fb729ea2e933c3a9dd1d3d311e2fb1b99490d189",
+          "locator": "Transfer, (T1)–(T7) and proof of the three errors"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-TRANSITIVE-SIMPLEX",
+        "premises": [
+          "PIS-TRANSITIVE-COVARIANCE",
+          "PIS-TRANSITIVE-CLUSTERS",
+          "PIS-TRANSITIVE-HITS",
+          "PIS-TRANSITIVE-STEERING",
+          "PIS-TRANSITIVE-TRANSFER",
+          "PIS-HIERARCHICAL-SIMPLEX",
+          "EXT-PIS-PREKOPA-LOG-CONCAVE-MARGINAL",
+          "EXT-PIS-NELSON-GAUSSIAN-HYPERCONTRACTIVITY",
+          "EXT-PIS-LU-SCORE-ALIGNMENT-INPUTS",
+          "EXT-PIS-LU-PROJECTION-EXTREMES",
+          "EXT-PIS-LU-BALLOT-REPLACEMENT"
+        ],
+        "conclusion": "PIS-TRANSITIVE-SIMPLEX",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/TRANSITIVE_SIMPLEX.md",
+          "sha256": "e873b2698d6a2b7a879440eaa1606ce24f4a1416f0efaa17e846d8f5f34c92b4",
+          "locator": "TS, (1)–(16) and the final application of (T3)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "PIS-TRANSITIVE-SIMPLEX-TO-LABEL-TRANSITIVITY",
+        "premises": [
+          "PIS-TRANSITIVE-SIMPLEX"
+        ],
+        "conclusion": "GAP-PIS-LABEL-TRANSITIVITY",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "plurality-stability/TRANSITIVE_SIMPLEX.md",
+          "sha256": "e873b2698d6a2b7a879440eaa1606ce24f4a1416f0efaa17e846d8f5f34c92b4",
+          "locator": "TS, statement and conclusion for Lu v1, Question 40.4"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1001204,6 +1001507,42 @@
                 "PIS-PAPER-SIMPLEX-INTERFACE"
               ],
               "application_locator": "Theorem 6 applied to the translated Gaussian measure of a convex simplex facet."
+            },
+            {
+              "path": "plurality-stability/GREM_WINDOW.md",
+              "locator": "Estimates for maxima and agreement, part 2",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PIS-PREKOPA-LOG-CONCAVE-MARGINAL",
+                "PIS-GREM-WINDOW"
+              ]
+            },
+            {
+              "path": "plurality-stability/HIERARCHICAL_SIMPLEX.md",
+              "locator": "Conditional rectangles, lower tails",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PIS-PREKOPA-LOG-CONCAVE-MARGINAL",
+                "PIS-HIERARCHICAL-SIMPLEX"
+              ]
+            },
+            {
+              "path": "plurality-stability/TRANSITIVE_TRANSFER.md",
+              "locator": "Survival bounds after conditioning",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PIS-PREKOPA-LOG-CONCAVE-MARGINAL",
+                "PIS-TRANSITIVE-TRANSFER"
+              ]
+            },
+            {
+              "path": "plurality-stability/TRANSITIVE_SIMPLEX.md",
+              "locator": "Convex restriction and the variance inequality after (12)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PIS-PREKOPA-LOG-CONCAVE-MARGINAL",
+                "PIS-TRANSITIVE-SIMPLEX"
+              ]
             }
           ],
           "local_sources": [
@@ -1001813,6 +1002152,33 @@
                 "EXT-PIS-NELSON-GAUSSIAN-HYPERCONTRACTIVITY",
                 "PIS-THREE-CELL-INTEGER-TRANSFER-ROTATION-RECURRENCE"
               ]
+            },
+            {
+              "path": "plurality-stability/HIERARCHICAL_SIMPLEX.md",
+              "locator": "Restricted surface estimate (H13), conditional score estimate (H14)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PIS-NELSON-GAUSSIAN-HYPERCONTRACTIVITY",
+                "PIS-HIERARCHICAL-SIMPLEX"
+              ]
+            },
+            {
+              "path": "plurality-stability/TRANSITIVE_TRANSFER.md",
+              "locator": "Conditional score and restricted surface estimates",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PIS-NELSON-GAUSSIAN-HYPERCONTRACTIVITY",
+                "PIS-TRANSITIVE-TRANSFER"
+              ]
+            },
+            {
+              "path": "plurality-stability/TRANSITIVE_SIMPLEX.md",
+              "locator": "Shared neighbors (10), rare deletions (11)–(12)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PIS-NELSON-GAUSSIAN-HYPERCONTRACTIVITY",
+                "PIS-TRANSITIVE-SIMPLEX"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1002037,6 +1002403,15 @@
               "role": "context",
               "nodes": [
                 "PIS-TRANSITIVE-CLUSTERS"
+              ]
+            },
+            {
+              "path": "plurality-stability/HIERARCHICAL_SIMPLEX.md",
+              "locator": "The cost of duplicates, Theorem 1.1 (1.4)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PIS-MULGUND-UNSMOOTHED-MAXIMUM",
+                "PIS-HIERARCHICAL-SIMPLEX"
               ]
             }
           ],
@@ -1032929,6 +1033304,38 @@
               "nodes": [
                 "PIS-TRANSITIVE-CLUSTERS"
               ]
+            },
+            {
+              "path": "plurality-stability/HIERARCHICAL_SIMPLEX.md",
+              "locator": "HT, Question 40.4, Theorem 17.1 under (17.1), comparison with Theorem 22.1 and voting via Lemma 35.3",
+              "role": "mathematical_input",
+              "nodes": [
+                "PIS-HIERARCHICAL-SIMPLEX"
+              ]
+            },
+            {
+              "path": "plurality-stability/GREM_WINDOW.md",
+              "locator": "Question 40.4",
+              "role": "context",
+              "nodes": [
+                "PIS-GREM-WINDOW"
+              ]
+            },
+            {
+              "path": "plurality-stability/TRANSITIVE_TRANSFER.md",
+              "locator": "Transfer, location and extremes via Theorem 17.1 and (17.3)–(17.4)",
+              "role": "mathematical_input",
+              "nodes": [
+                "PIS-TRANSITIVE-TRANSFER"
+              ]
+            },
+            {
+              "path": "plurality-stability/TRANSITIVE_SIMPLEX.md",
+              "locator": "TS, Question 40.4, Theorem 22.1 and Lemma 35.3 under (35.1)",
+              "role": "mathematical_input",
+              "nodes": [
+                "PIS-TRANSITIVE-SIMPLEX"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1055516,6 +1055923,30 @@
               ]
             }
           ]
+        },
+        {
+          "id": "REF-PIS-BOVIER-KURKOVA-GREM",
+          "title": "Derrida’s generalised random energy models 1: models with finitely many hierarchies",
+          "citation": "Anton Bovier and Irina Kurkova, Annales de l’Institut Henri Poincaré B 40 (2004), 439–480, Theorems 1.1–1.3 and (1.15).",
+          "urls": [
+            "https://www.numdam.org/article/AIHPB_2004__40_4_439_0.pdf"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "plurality-stability/GREM_WINDOW.md",
+              "locator": "The transition, fixed variance and branching shares, (1.8) and (1.15)",
+              "role": "context",
+              "nodes": [
+                "PIS-GREM-WINDOW"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "title_status": "source_title",
+          "verification_basis": "Inspected Theorems 1.1–1.3 and the grouping rule (1.15). They identify the one-column intensity transition and point processes for fixed parameters. The moving two-column probabilities use a separate direct proof."
         }
       ],
       "internal_citations": [
@@ -1445397,6 +1445828,133 @@
           "gaps": [],
           "explanation": "Generate the two private endpoints and the shared endpoint after a run of fives. Evaluate all three edge weights on the projected support bases.",
           "statements": []
+        },
+        {
+          "path": "plurality-stability/GREM_WINDOW.md",
+          "sha256": "bb8280cefc7f2b2937dbeffd75bd256699feb0220223c9cde988087dc36667ee",
+          "role": "proof",
+          "claims": [
+            "PIS-GREM-WINDOW"
+          ],
+          "dependencies": [
+            "EXT-PIS-PREKOPA-LOG-CONCAVE-MARGINAL"
+          ],
+          "gaps": [
+            "VERIFY-PIS-TRANSITIVE-SIMPLEX"
+          ],
+          "statements": [],
+          "explanation": "Direct Gaussian integrals for linear winners, including moving variance shares. (H15) in HT controls the smaller subcritical loss."
+        },
+        {
+          "path": "plurality-stability/TRANSITIVE_HITS.md",
+          "sha256": "c34d7c8a0c65e6645567a6efe0e18fd170189e58816321ed74e751904d9b7a3a",
+          "role": "proof",
+          "claims": [
+            "PIS-TRANSITIVE-HITS"
+          ],
+          "dependencies": [
+            "PIS-TRANSITIVE-CLUSTERS"
+          ],
+          "gaps": [
+            "GAP-PIS-LABEL-TRANSITIVITY",
+            "VERIFY-PIS-TRANSITIVE-SIMPLEX"
+          ],
+          "statements": [],
+          "explanation": "The proof uses the elementary union shift estimate EC (E4), isolation, transport and a change of noise correlation. It gives no unconditional comparison of winners."
+        },
+        {
+          "path": "plurality-stability/HIERARCHICAL_SIMPLEX.md",
+          "sha256": "84b6656260cb53f03775d1ad337c85de7af0d0cf41c5c4cfb87d494215320b1d",
+          "role": "proof",
+          "claims": [
+            "PIS-HIERARCHICAL-SIMPLEX"
+          ],
+          "dependencies": [
+            "PIS-TRANSITIVE-CLUSTERS",
+            "PIS-GREM-WINDOW",
+            "EXT-PIS-MULGUND-UNSMOOTHED-MAXIMUM",
+            "EXT-PIS-PREKOPA-LOG-CONCAVE-MARGINAL",
+            "EXT-PIS-NELSON-GAUSSIAN-HYPERCONTRACTIVITY",
+            "PIS-TRANSITIVE-COVARIANCE",
+            "PIS-TRANSITIVE-LINEAR-WINNERS",
+            "EXT-PIS-LU-SCORE-ALIGNMENT-INPUTS",
+            "EXT-PIS-LU-PROJECTION-EXTREMES",
+            "EXT-PIS-LU-BALLOT-REPLACEMENT"
+          ],
+          "gaps": [
+            "GAP-PIS-LABEL-TRANSITIVITY",
+            "VERIFY-PIS-TRANSITIVE-SIMPLEX"
+          ],
+          "statements": [],
+          "explanation": "Internal analytic argument. Child splitting controls all depths and a restricted surface estimate controls the smoothed test on near ties. The threshold is ineffective. This proof is independent of the comparison for general transitive actions."
+        },
+        {
+          "path": "plurality-stability/TRANSITIVE_STEERING.md",
+          "sha256": "7aaee84d3e39affc97c241379d3afc8f6a6fcee193ef814d52ea2224dbb5ac06",
+          "role": "proof",
+          "claims": [
+            "PIS-TRANSITIVE-STEERING"
+          ],
+          "dependencies": [
+            "PIS-TRANSITIVE-CLUSTERS"
+          ],
+          "gaps": [
+            "GAP-PIS-LABEL-TRANSITIVITY",
+            "VERIFY-PIS-TRANSITIVE-SIMPLEX"
+          ],
+          "statements": [],
+          "explanation": "Internal analytic bound by moving a label and a trigger together, controlling the number of preimages and restarting on stronger edges."
+        },
+        {
+          "path": "plurality-stability/TRANSITIVE_TRANSFER.md",
+          "sha256": "eb9924dde388d9d922f43373fb729ea2e933c3a9dd1d3d311e2fb1b99490d189",
+          "role": "proof",
+          "claims": [
+            "PIS-TRANSITIVE-TRANSFER"
+          ],
+          "dependencies": [
+            "PIS-TRANSITIVE-CLUSTERS",
+            "PIS-TRANSITIVE-COVARIANCE",
+            "PIS-TRANSITIVE-HITS",
+            "PIS-HIERARCHICAL-SIMPLEX",
+            "EXT-PIS-PREKOPA-LOG-CONCAVE-MARGINAL",
+            "EXT-PIS-NELSON-GAUSSIAN-HYPERCONTRACTIVITY",
+            "EXT-PIS-LU-SCORE-ALIGNMENT-INPUTS",
+            "EXT-PIS-LU-PROJECTION-EXTREMES"
+          ],
+          "gaps": [
+            "GAP-PIS-LABEL-TRANSITIVITY",
+            "VERIFY-PIS-TRANSITIVE-SIMPLEX"
+          ],
+          "statements": [],
+          "explanation": "Internal analytic reduction using restricted tie surfaces and conditional maximal-margin estimates. A lower bound on the linear deficit is a separate hypothesis."
+        },
+        {
+          "path": "plurality-stability/TRANSITIVE_SIMPLEX.md",
+          "sha256": "e873b2698d6a2b7a879440eaa1606ce24f4a1416f0efaa17e846d8f5f34c92b4",
+          "role": "proof",
+          "claims": [
+            "PIS-TRANSITIVE-SIMPLEX"
+          ],
+          "dependencies": [
+            "PIS-TRANSITIVE-COVARIANCE",
+            "PIS-TRANSITIVE-CLUSTERS",
+            "PIS-TRANSITIVE-HITS",
+            "PIS-TRANSITIVE-STEERING",
+            "PIS-TRANSITIVE-TRANSFER",
+            "PIS-HIERARCHICAL-SIMPLEX",
+            "EXT-PIS-PREKOPA-LOG-CONCAVE-MARGINAL",
+            "EXT-PIS-NELSON-GAUSSIAN-HYPERCONTRACTIVITY",
+            "EXT-PIS-LU-SCORE-ALIGNMENT-INPUTS",
+            "EXT-PIS-LU-PROJECTION-EXTREMES",
+            "EXT-PIS-LU-BALLOT-REPLACEMENT"
+          ],
+          "gaps": [
+            "GAP-PIS-LABEL-TRANSITIVITY",
+            "VERIFY-PIS-TRANSITIVE-SIMPLEX"
+          ],
+          "statements": [],
+          "explanation": "Proposed internal written proof for Lu v1, Question 40.4. The moving cutoff comparison, rare deletion estimate and nonlinear transfer require independent mathematical review. No effective threshold, computation, formal verification or external review."
         }
       ]
     },
