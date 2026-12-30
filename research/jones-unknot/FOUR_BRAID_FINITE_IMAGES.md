@@ -437,10 +437,9 @@ descriptions. Hence the simultaneous image in distinct characteristics
 is the product by coprime orders. Characteristic two has no element
 of order four. Combining these corrections with the integral witness
 and then the proposition for the larger orders proves the assertion.
-This proves the assertion over dual numbers. The
-[congruence theorem](FOUR_BRAID_CONGRUENCE.md) uses the integral
-witness modulo \(V^2\) and its translation at the fourth roots
-to extend the conclusion to arbitrary finite commutative quotients.
+It concerns the dual numbers over finite fields. It does not assert
+agreement at higher derivatives, over all finite rings or at complex
+roots of unity.
 
 ## Exact checks
 

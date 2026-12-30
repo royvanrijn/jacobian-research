@@ -99120,24 +99120,6 @@
           "graph_scope_note": "For determinant-one integral Laurent Burau isometries, deleting all tests at ord(−t)≥5 leaves simultaneous membership in ⟨M(x),M(y)⟩ at finite-field values and first jets unchanged. For R a word in Y, F=E ZY Z E and (−t)I, every such finite list admits a common word for the difference from the model with matched fold, including M_*M(L₀)⁻¹. The word can depend on the list."
         },
         {
-          "id": "JONES-FOUR-BRAID-CONGRUENCE",
-          "title": "Finite congruences do not recognize the four-strand Burau image",
-          "state": "proved",
-          "scope": "For every finite list of finite commutative quotients of ℤ[t,t⁻¹], a single word in [K,[K,K]] matches D_* = M_* L₀⁻¹, although D_* is outside the reduced Burau image of B₄. Both the four-strand image and its folding-kernel subgroup are nonclosed for reduced and unreduced Burau. In the reduced representation the entire matched-fold sign family D_R passes all finite congruences, and for determinant-one Laurent isometries tests at residue orders ord(−t)≥5 can be discarded.",
-          "canonical_source": "jones-unknot/FOUR_BRAID_CONGRUENCE.md",
-          "checker": "jones-unknot/verify_four_braid_congruence.py",
-          "artifact_hash": "sha256:b52cefd7422ce3cb98883012dbf39c36877f336fe546809dd15c5335c64320ac",
-          "evidence": [],
-          "proof_type": "written proof with exact integral lattice checks",
-          "independent_replay": false,
-          "formal_verification": false,
-          "external_review": false,
-          "review_status": "internal_only",
-          "verification_note": "Internal replay with Python 3.12.3 and SymPy 1.14.0 of the image, jet and congruence checkers. Internal argument review of the exceptional layers, the mixed-characteristic lift and the product step. The all-depth inductions are written proofs. Uses the earlier specialized kernel and finite reflection group inputs.",
-          "dependency_coverage": "partial",
-          "graph_scope_note": "For every finite list of finite commutative quotients of ℤ[t,t⁻¹], a single word in [K,[K,K]] matches D_* = M_* L₀⁻¹, although D_* is outside the reduced Burau image of B₄. Both the four-strand image and its folding-kernel subgroup are nonclosed for reduced and unreduced Burau. In the reduced representation the entire matched-fold sign family D_R passes all finite congruences, and for determinant-one Laurent isometries tests at residue orders ord(−t)≥5 can be discarded."
-        },
-        {
           "id": "JONES-FOUR-BRAID-SPAN-SIX",
           "title": "Detection through plane span six at folded trace minus fourteen",
           "state": "proved",
@@ -190577,6 +190559,326 @@
           ]
         },
         {
+          "id": "ARITH-MAEDA-MERSENNE-BLOCK",
+          "title": "The unique dyadic block in Mersenne dimensions",
+          "scope": "Level one, d=2^m−1, k=12d+10, m an odd prime. For every proper system of q blocks of size b, both degrees are ≥2m+1. The only fixed block contains the singleton and the ramified pair. Under transitivity the block field has dyadic type 1·2^((q−1)/2), discriminant (84) modulo 8 and some odd ramification prime satisfying (85).",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_MERSENNE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_MERSENNE.md",
+              "sha256": "de511b776a5a887ae2a04febb0618f9fbdc800ee552f11e9df273a4acf51bb5b",
+              "locator": "M48, (84)–(85), local converse and volume bound"
+            },
+            {
+              "path": "arithmetic/MAEDA_INTERMEDIATE_ORDERS.md",
+              "sha256": "479dac27e61bb06c2b5f15b91466e2933a9f3c78d0ac1909d6fce849344a8609",
+              "locator": "M36 and M41, inertia orbits and real lattice argument"
+            }
+          ],
+          "verification_note": "Internal written argument. See VERIFY-ARITH-MAEDA-MERSENNE. Full symmetry for infinitely many weights remains open.",
+          "bounds": [
+            {
+              "quantity": "minimum-prime-divisor",
+              "domain": "Level one, d=2^m−1, k=12d+10, m an odd prime. All prime exponents in M48.",
+              "sense": "lower",
+              "expression": "2m+1"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-MAEDA-MERSENNE-LOCAL",
+          "title": "Decomposition orbits and discriminant signs on odd blocks",
+          "scope": "Level one, d=2^m−1, k=12d+10, m an odd prime. For a proper block field, (86)–(89) constrain a single sign character, even with wild odd ramification. The orbit maps (88) are necessary and sufficient for the indicated local block actions. Passing the local tests does not establish a field.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_MERSENNE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_MERSENNE.md",
+              "sha256": "de511b776a5a887ae2a04febb0618f9fbdc800ee552f11e9df273a4acf51bb5b",
+              "locator": "M49, simultaneous orbit maps, quadratic signs and the Hasse product"
+            },
+            {
+              "path": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md",
+              "sha256": "22d0aff3b72f38401d932fdc69f5e01b07d4825e0bdfa542c4369d0d04c54995",
+              "locator": "M42–M43, local characters and odd-degree base change for the Hasse invariant"
+            }
+          ],
+          "verification_note": "Internal written argument. See VERIFY-ARITH-MAEDA-MERSENNE. Full symmetry for infinitely many weights remains open."
+        },
+        {
+          "id": "ARITH-MAEDA-MERSENNE-ORDERS",
+          "title": "Intermediate orders and relative traces in Mersenne dimensions",
+          "scope": "Level one, d=2^m−1, k=12d+10, m an odd prime. The last r regular trace Smith factors of a witness order have odd product of logarithm ≥r k log k−O(rk) for 1≤r<q. In the field case (91) controls the support and odd denominator of Tr_{A/B}(T₂) even when the lowest slope misses the top block.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_MERSENNE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_MERSENNE.md",
+              "sha256": "de511b776a5a887ae2a04febb0618f9fbdc800ee552f11e9df273a4acf51bb5b",
+              "locator": "M50, (90)–(95), rank transfer, two-sided projector bound and the high interval minor"
+            },
+            {
+              "path": "arithmetic/MAEDA_INTERMEDIATE_ORDERS.md",
+              "sha256": "479dac27e61bb06c2b5f15b91466e2933a9f3c78d0ac1909d6fce849344a8609",
+              "locator": "M36–M39, lattice proof, interval rank estimates and determinant argument"
+            },
+            {
+              "path": "arithmetic/MAEDA_PAIR_TRACES.md",
+              "sha256": "d3400356832ba0ae6a4ebd63eb74d9584f9e93ccada1b048d172bfdc52aa18a0",
+              "locator": "M32–M33, first-slope separation, adjugate and support arguments"
+            },
+            {
+              "path": "arithmetic/MAEDA_PROJECTORS.md",
+              "sha256": "e44f8b40861d680f82357ab8b7e9806fe075897d9369f35700763130b254378e",
+              "locator": "M11 and M13, Petersson strip and odd slash sums"
+            },
+            {
+              "path": "arithmetic/MAEDA_SQUARE_ZERO.md",
+              "sha256": "c8cb3906c2698e3484e983787b8a1c347b8c7c253b6b507b3c17adbcf2c64d2f",
+              "locator": "M24–M25, truncated dual, halving and (49)"
+            }
+          ],
+          "verification_note": "Internal written argument. See VERIFY-ARITH-MAEDA-MERSENNE. Full symmetry for infinitely many weights remains open.",
+          "bounds": [
+            {
+              "quantity": "odd-block-trace-smith-log-product",
+              "domain": "Level one, d=2^m−1, k=12d+10, m an odd prime. Either witness, last r factors, 1≤r<q.",
+              "sense": "lower",
+              "expression": "r k log k−O(rk)"
+            },
+            {
+              "quantity": "relative-trace-last-index",
+              "domain": "Level one, d=2^m−1, k=12d+10, m an odd prime. Proper field witness, bq=d.",
+              "sense": "lower",
+              "expression": "c max(d/q²,d/b²) for absolute c>0"
+            },
+            {
+              "quantity": "odd-relative-trace-log-denominator",
+              "domain": "Level one, d=2^m−1, k=12d+10, m an odd prime. Proper field witness, bq=d.",
+              "sense": "lower",
+              "expression": "(k/2)log k−k log min(b,q)−O(k)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-MAEDA-MERSENNE-CORANK",
+          "title": "Discounting low trace coranks in the block index",
+          "scope": "Level one, d=2^m−1, k=12d+10, m an odd prime. Intransitivity forces log E≥(k/2)log k−O(k). Proper field witnesses force (96), with each odd index exponent weighted by min(1,r_p/(q−1)). Transitivity and (97) on the same sequence suffice for eventual full symmetry. The requisite upper bounds are open.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_MERSENNE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_MERSENNE.md",
+              "sha256": "de511b776a5a887ae2a04febb0618f9fbdc800ee552f11e9df273a4acf51bb5b",
+              "locator": "M51, injection on p-torsion, ramification sum and sufficient limsup"
+            },
+            {
+              "path": "arithmetic/MAEDA_INTERMEDIATE_ORDERS.md",
+              "sha256": "479dac27e61bb06c2b5f15b91466e2933a9f3c78d0ac1909d6fce849344a8609",
+              "locator": "M36, M40, trace lattice, local discriminant bounds and maximality"
+            },
+            {
+              "path": "arithmetic/MAEDA_DYADIC_EXPONENT.md",
+              "sha256": "5afbaa0381b27a760eb86ad12ac65034915da1c4f6dc761944babd01d5c09b65",
+              "locator": "M20, general odd-prime trace Smith bound"
+            }
+          ],
+          "verification_note": "Internal written argument. See VERIFY-ARITH-MAEDA-MERSENNE. Full symmetry for infinitely many weights remains open.",
+          "bounds": [
+            {
+              "quantity": "weighted-odd-index-and-ramification",
+              "domain": "Level one, d=2^m−1, k=12d+10, m an odd prime. Field witness, W_q+S_b/(2d) in (96).",
+              "sense": "lower",
+              "expression": "(k/2)log k−O(k)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-MAEDA-MERSENNE-PRIMES",
+          "title": "Larger minimum divisor and degree-one places on one prime sequence",
+          "scope": "Level one, d=2^m−1, k=12d+10, m an odd prime. On one unbounded sequence the least prime divisor is ≫m log m and A has a residue-degree-one factor for every 5≤p≤c′ log m prime with p≢1 mod 16. The comparison at 22 uses precision 360 and slopes below 12.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_MERSENNE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_MERSENNE.md",
+              "sha256": "de511b776a5a887ae2a04febb0618f9fbdc800ee552f11e9df273a4acf51bb5b",
+              "locator": "M52, degree-28 annihilator, old slopes, least prime and congruence exclusions"
+            },
+            {
+              "path": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md",
+              "sha256": "22d0aff3b72f38401d932fdc69f5e01b07d4825e0bdfa542c4369d0d04c54995",
+              "locator": "M45, integral moment construction, cohomology and resolvent estimates"
+            }
+          ],
+          "verification_note": "Internal written argument. See VERIFY-ARITH-MAEDA-MERSENNE. Full symmetry for infinitely many weights remains open.",
+          "bounds": [
+            {
+              "quantity": "minimum-prime-divisor",
+              "domain": "Level one, d=2^m−1, k=12d+10, m an odd prime. Unbounded sequence of M52 with the indicated degree-one places.",
+              "sense": "lower",
+              "expression": "c m log m for absolute c>0"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-MAEDA-MERSENNE-PACKETS",
+          "title": "Frobenius block exclusions and the size of the exceptional set",
+          "scope": "Level one, d=2^m−1, k=12d+10, m an odd prime. Transitivity and a good prime admitting no packets for any surviving block size imply S_d. The union of compatible types for a prescribed size list R has uniform permutation mass ≍|R|/d. This is a prime density at fixed weight under S_d only.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_MERSENNE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_MERSENNE.md",
+              "sha256": "de511b776a5a887ae2a04febb0618f9fbdc800ee552f11e9df273a4acf51bb5b",
+              "locator": "M53, (99), long cycle with short complement, disjoint lower examples"
+            }
+          ],
+          "verification_note": "Internal written argument. See VERIFY-ARITH-MAEDA-MERSENNE. Full symmetry for infinitely many weights remains open."
+        },
+        {
+          "id": "ARITH-MAEDA-MERSENNE-SIGNS",
+          "title": "A two-cycle sign criterion including transitivity",
+          "scope": "Level one, d=2^m−1, k=12d+10, m an odd prime. For fixed a=3 or a proper prime divisor a≡7 mod 8 of d, S_d is equivalent to an odd list of good primes of type (a,d−a) with product matching 2 on P₁ as in (100). One prime suffices in the converse. With transitivity known the support can be reduced.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_MERSENNE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_MERSENNE.md",
+              "sha256": "de511b776a5a887ae2a04febb0618f9fbdc800ee552f11e9df273a4acf51bb5b",
+              "locator": "M54, two orbit signs, two block signs, and cyclotomic disjointness"
+            }
+          ],
+          "verification_note": "Internal written argument. See VERIFY-ARITH-MAEDA-MERSENNE. Full symmetry for infinitely many weights remains open."
+        },
+        {
+          "id": "ARITH-MAEDA-MERSENNE-CERTIFICATES",
+          "title": "Full symmetry at weights 94 and 24574",
+          "scope": "Level one, d=2^m−1, k=12d+10, m an odd prime. At m=3,11 the T₂ polynomial has groups S₇ and S₂₀₄₇ respectively, by the one-prime sign test at 94 and the two squarefree reductions at 65599 and 65629 at 24574. The same full symmetry follows for 2≤j≤d on T_j. This is a finite result.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_MERSENNE.md",
+          "checker": "arithmetic/check_maeda_mersenne.py",
+          "artifact_hash": "sha256:b2868ef6f7d02cd5d09fe2f4dc5a4c48a03e30d4345f8a70a72c52655887c452",
+          "evidence": [
+            "arithmetic/check_maeda_mersenne.py",
+            "arithmetic/check_buzzard_fields.py",
+            "arithmetic/check_maeda_intermediate.py",
+            "arithmetic/check_maeda_projectors.py"
+          ],
+          "proof_type": "written proof with exact finite computation",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_MERSENNE.md",
+              "sha256": "de511b776a5a887ae2a04febb0618f9fbdc800ee552f11e9df273a4acf51bb5b",
+              "locator": "M55, weight-94 discriminant, both degree lists, orbit sums and fixed block test"
+            },
+            {
+              "path": "arithmetic/check_maeda_mersenne.py",
+              "sha256": "b2868ef6f7d02cd5d09fe2f4dc5a4c48a03e30d4345f8a70a72c52655887c452",
+              "locator": "controls, hecke_polynomial, sign_certificate, check_shape and composite_certificate"
+            },
+            {
+              "path": "arithmetic/check_buzzard_fields.py",
+              "sha256": "6ee6134084216866a6a49b3cd1ea19d8062e77d247f0706de0a52cad72da8974",
+              "locator": "fourier_square with the full correction and require"
+            },
+            {
+              "path": "arithmetic/check_maeda_intermediate.py",
+              "sha256": "a000317185c92c502c54a364afd993bfbe9efd7d55f0ef9223e7ae1b7701409c",
+              "locator": "factors, Frobenius checks over the prime field"
+            },
+            {
+              "path": "arithmetic/check_maeda_projectors.py",
+              "sha256": "78631fd1835bc30aabfb439eabc3c8ef30e0dcd896c8cefc0943e9640825977a",
+              "locator": "require used by factors"
+            }
+          ],
+          "verification_note": "Internal replay with CPython 3.12.3, python-flint 0.9.0, FLINT 3.6.0. Both certificates, small comparisons and corrupted controls passed.",
+          "additional_checkers": [
+            {
+              "path": "arithmetic/check_buzzard_fields.py",
+              "sha256": "6ee6134084216866a6a49b3cd1ea19d8062e77d247f0706de0a52cad72da8974"
+            },
+            {
+              "path": "arithmetic/check_maeda_intermediate.py",
+              "sha256": "a000317185c92c502c54a364afd993bfbe9efd7d55f0ef9223e7ae1b7701409c"
+            },
+            {
+              "path": "arithmetic/check_maeda_projectors.py",
+              "sha256": "78631fd1835bc30aabfb439eabc3c8ef30e0dcd896c8cefc0943e9640825977a"
+            }
+          ]
+        },
+        {
           "id": "ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
           "title": "Generalized elliptic product periods for even g+s",
           "state": "proved",
@@ -194378,6 +194680,24 @@
           "source": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md"
         },
         {
+          "node": "GAP-ARITH-MAEDA-MERSENNE-SEQUENCE",
+          "kind": "mathematical",
+          "question": "For infinitely many odd primes m with d=2^m−1 and k=12d+10, does T₂ have group S_d on the level-one cusp eigenforms?",
+          "source": "arithmetic/MAEDA_MERSENNE.md"
+        },
+        {
+          "node": "GAP-ARITH-MAEDA-MERSENNE-ROWS",
+          "kind": "mathematical",
+          "question": "For unbounded odd primes m with d=2^m−1 and k=12d+10, do the good primes of type (3,d−3) admit an odd relation (100) on P₁?",
+          "source": "arithmetic/MAEDA_MERSENNE.md"
+        },
+        {
+          "node": "VERIFY-ARITH-MAEDA-MERSENNE",
+          "kind": "verification",
+          "question": "Review M48–M55, including dyadic signs, Hasse reciprocity, the high minor in (95), the corank discount, comparison at weight 22 and both uses of (100). Replay both certificates.",
+          "source": "arithmetic/MAEDA_MERSENNE.md"
+        },
+        {
           "node": "GAP-ARITH-G7-UNIVERSAL-TORELLI",
           "kind": "mathematical",
           "question": "Does the weight-14 line generated by the generalized product difference in H¹²(A₇,V(1,1)) survive on compact-type genus-seven curves? Equivalently, is the two-mark pullback nonzero in H¹⁴?",
@@ -194933,6 +195253,7 @@
         "CG-L disproves unrestricted Conti–Gräf Conjecture 2.1 at five in weight four. In level 17 and weight 14 all four admissible forms have unique modular twins of depth six. A numerical valuation restriction fails. CG-A asks for a local partner on the modular set.",
         "LF1 recovers the residue polynomial in each sign throughout the deep range of BP2. LF2 realizes each unramified degree 2^h for h≥1 through the L-invariant in both signs. LF3 gives sharp first weights for these deep residue degrees. The simple quartic first occurs at 12350. Independent review remains open.",
         "For Maeda's conjecture, M27–M31 combine the local denominator tests on a single vector of bounded Hecke traces. The weight-128 exclusions measure the saving from compatibility. The loss of exponent in (56) is still uncontrolled as the weight grows.",
+        "M48–M55 treat the other EM3 family, d=2^m−1 and k=12d+10 for odd prime m. Both block degrees grow, and the unique fixed block determines the sign at two. A two-cycle sign relation can certify transitivity as well. The exact examples give S₇ and S₂₀₄₇. Full symmetry along an unbounded sequence remains open.",
         "M42–M47 test block discriminant characters simultaneously. On one unbounded sequence every embedded quadratic field has discriminant above exp(c√log m) and every fixed nontrivial field is eventually excluded. Full symmetry still requires transitivity and control of varying fields. The sign certificates at 388 and 772 concern known weights.",
         "For k=12·2^m+4, M32–M34 reduce connectivity of the EM3 transposition graph to simultaneous traces on pairs. A disconnected graph requires log M_odd ≥ k log k−O(k) for the block tensor. M35 excludes every proper partition at weight 388 using three places. The estimate for infinitely many weights remains open.",
         "M36–M40 identify the block denominator with the last trace Smith factor of the intermediate order and force large products of its factors. Subleading odd normalization exponents would force a transitive failure to have both degrees d^(1/2+o(1)) and nearly all logarithmic discriminant at large trace coranks. M41 rules out block-field ramification at weight 388. The uniform estimates (73) remain open.",
@@ -195481,6 +195802,9 @@
         "VERIFY-ARITH-MAEDA-BLOCK-ORDERS",
         "GAP-ARITH-MAEDA-SIGN-SEQUENCE",
         "VERIFY-ARITH-MAEDA-CHARACTERS",
+        "GAP-ARITH-MAEDA-MERSENNE-SEQUENCE",
+        "GAP-ARITH-MAEDA-MERSENNE-ROWS",
+        "VERIFY-ARITH-MAEDA-MERSENNE",
         "GAP-ARITH-G7-UNIVERSAL-TORELLI",
         "VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
         "VERIFY-ARITH-GENUS-TWO-P2",
@@ -396700,7 +397024,7 @@
         "sources": [
           {
             "path": "jones-unknot/FOUR_BRAID_BURAU_IMAGE.md",
-            "sha256": "8c9f1d1163d4f2ce9239485be60290f35a0e43b9e1660853af1f172674fd1a2c",
+            "sha256": "62f4464ed21f8bae550bd4ee7c1f29813a318562e3b75aff119e98d085585042",
             "locator": "Comparing the fold at even orders"
           }
         ]
@@ -396717,7 +397041,7 @@
         "sources": [
           {
             "path": "jones-unknot/FOUR_BRAID_BURAU_IMAGE.md",
-            "sha256": "8c9f1d1163d4f2ce9239485be60290f35a0e43b9e1660853af1f172674fd1a2c",
+            "sha256": "62f4464ed21f8bae550bd4ee7c1f29813a318562e3b75aff119e98d085585042",
             "locator": "Two reflections at order nine"
           }
         ]
@@ -396734,7 +397058,7 @@
         "sources": [
           {
             "path": "jones-unknot/FOUR_BRAID_FINITE_IMAGES.md",
-            "sha256": "7422222ac16ed484cc2e7131673fe049e191d200af00563e9280fea8ee2cba28",
+            "sha256": "a68ec9840e00b5e92c25a206b6b303d986dc79262121c76d76109630fc5293a6",
             "locator": "The image at one value"
           }
         ]
@@ -396780,28 +397104,6 @@
             "path": "jones-unknot/verify_four_braid_bands.py",
             "sha256": "98198d64427544849cb3693797f2d7b59d2dbcbdd89a577faef929013b0c8692",
             "locator": "Burau matrices"
-          }
-        ]
-      },
-      {
-        "id": "JONES-CONGRUENCE-LATTICES",
-        "kind": "source",
-        "title": "Starting lattices for the four-strand congruence argument",
-        "scope": "The combined (t+1)²(t²−t+1) lattice and its bracket span have rank 16 with 2-primary indices and saturated rank-eight projections at Φ₆. The two dyadic starting tables have odd determinant. Includes the specified derivatives at ±1 and the unreduced basis identity.",
-        "status": "proved",
-        "topic": "meridional-rank",
-        "origin": "internal",
-        "dependency_coverage": "partial",
-        "sources": [
-          {
-            "path": "jones-unknot/verify_four_braid_congruence.py",
-            "sha256": "b52cefd7422ce3cb98883012dbf39c36877f336fe546809dd15c5335c64320ac",
-            "locator": "check_seeds, check_collision, check_two and check_unreduced"
-          },
-          {
-            "path": "jones-unknot/verify_four_braid_bands.py",
-            "sha256": "98198d64427544849cb3693797f2d7b59d2dbcbdd89a577faef929013b0c8692",
-            "locator": "A, B, C, I and t"
           }
         ]
       },
@@ -567839,6 +568141,140 @@
         "evidence_type": "external_theorem"
       },
       {
+        "id": "GAP-ARITH-MAEDA-MERSENNE-SEQUENCE",
+        "title": "Full symmetry in unbounded Mersenne dimensions",
+        "scope": "For infinitely many odd primes m with d=2^m−1 and k=12d+10, does T₂ have group S_d on the level-one cusp eigenforms?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAEDA_MERSENNE.md",
+            "sha256": "de511b776a5a887ae2a04febb0618f9fbdc800ee552f11e9df273a4acf51bb5b",
+            "locator": "M53–M55 and final obligation"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "next_action": "Establish transitivity and exclude every surviving size by M49, M51 or M53 on the same weights."
+      },
+      {
+        "id": "GAP-ARITH-MAEDA-MERSENNE-ROWS",
+        "title": "Dyadic sign relations for unbounded Mersenne dimensions",
+        "scope": "For unbounded odd primes m with d=2^m−1 and k=12d+10, do the good primes of type (3,d−3) admit an odd relation (100) on P₁?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAEDA_MERSENNE.md",
+            "sha256": "de511b776a5a887ae2a04febb0618f9fbdc800ee552f11e9df273a4acf51bb5b",
+            "locator": "M54, (100), and final obligation"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "next_action": "Produce the rows without assuming a symmetric Galois group."
+      },
+      {
+        "id": "VERIFY-ARITH-MAEDA-MERSENNE",
+        "title": "Audit the Mersenne dimension transfer and finite certificates",
+        "scope": "Review M48–M55, including dyadic signs, Hasse reciprocity, the high minor in (95), the corank discount, comparison at weight 22 and both uses of (100). Replay both certificates.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAEDA_MERSENNE.md",
+            "sha256": "de511b776a5a887ae2a04febb0618f9fbdc800ee552f11e9df273a4acf51bb5b",
+            "locator": "M48–M55 and replay scope"
+          },
+          {
+            "path": "arithmetic/check_maeda_mersenne.py",
+            "sha256": "b2868ef6f7d02cd5d09fe2f4dc5a4c48a03e30d4345f8a70a72c52655887c452",
+            "locator": "controls, hecke_polynomial, sign_certificate, check_shape and composite_certificate"
+          },
+          {
+            "path": "arithmetic/check_buzzard_fields.py",
+            "sha256": "6ee6134084216866a6a49b3cd1ea19d8062e77d247f0706de0a52cad72da8974",
+            "locator": "fourier_square with the full correction and require"
+          },
+          {
+            "path": "arithmetic/check_maeda_intermediate.py",
+            "sha256": "a000317185c92c502c54a364afd993bfbe9efd7d55f0ef9223e7ae1b7701409c",
+            "locator": "factors, Frobenius checks over the prime field"
+          },
+          {
+            "path": "arithmetic/check_maeda_projectors.py",
+            "sha256": "78631fd1835bc30aabfb439eabc3c8ef30e0dcd896c8cefc0943e9640825977a",
+            "locator": "require used by factors"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Check the e=1 transfer independently and reproduce both sets of prime data."
+      },
+      {
+        "id": "EXT-ARITH-NICOLAS-SERRE-FINITE",
+        "title": "Finite odd Hecke algebra modulo two",
+        "scope": "Nicolas–Serre 1204.1039v1, Proposition 3.5. On each initial span of odd powers of Δ over F₂ the algebra of odd prime Hecke operators is generated by T₃,T₅.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAEDA_MERSENNE.md",
+            "sha256": "de511b776a5a887ae2a04febb0618f9fbdc800ee552f11e9df273a4acf51bb5b",
+            "locator": "M50, Integral estimates for this weight, finite odd-power span"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-XYLOURIS-LEAST-PRIME",
+        "title": "Least prime in a reduced progression",
+        "scope": "Xylouris 0906.2749v1, Theorem 1.1. The least prime in a reduced class modulo Q is O(Q^5.2) with an absolute constant. Used at 1 modulo M_X.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAEDA_MERSENNE.md",
+            "sha256": "de511b776a5a887ae2a04febb0618f9fbdc800ee552f11e9df273a4acf51bb5b",
+            "locator": "M52, construction of the prime exponent after the slope comparison"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-EFK-IMPRIMITIVE",
+        "title": "Uniform probability of an equal-block system",
+        "scope": "Eberhard–Ford–Koukoulopoulos, Discrete Analysis 2016:12, Theorem 1.2 in the range log n≤ν≤n/log n with ν dividing n. The proportion of S_n preserving some system of ν equal blocks is of order 1/n.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAEDA_MERSENNE.md",
+            "sha256": "de511b776a5a887ae2a04febb0618f9fbdc800ee552f11e9df273a4acf51bb5b",
+            "locator": "M53, proof of (99), middle range of Theorem 1.2"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
         "id": "VERIFY-ARITH-EVEN-NL-PERIOD",
         "title": "Independent review of the even-genus period comparison",
         "scope": "Independently audit the affine primitive and arc normalization, marked sublattice count, both torus densities, signs, unfolding, Hecke power and preprint inputs for E1–E2.",
@@ -725184,7 +725620,7 @@
         "status": "proved",
         "proof": {
           "path": "jones-unknot/FOUR_BRAID_BURAU_IMAGE.md",
-          "sha256": "8c9f1d1163d4f2ce9239485be60290f35a0e43b9e1660853af1f172674fd1a2c",
+          "sha256": "62f4464ed21f8bae550bd4ee7c1f29813a318562e3b75aff119e98d085585042",
           "locator": "Comparing the fold at even orders through A finite certificate for all powers"
         },
         "dependency_coverage": "partial"
@@ -725202,25 +725638,8 @@
         "status": "proved",
         "proof": {
           "path": "jones-unknot/FOUR_BRAID_FINITE_IMAGES.md",
-          "sha256": "7422222ac16ed484cc2e7131673fe049e191d200af00563e9280fea8ee2cba28",
+          "sha256": "a68ec9840e00b5e92c25a206b6b303d986dc79262121c76d76109630fc5293a6",
           "locator": "The image at one value through The fourth roots"
-        },
-        "dependency_coverage": "partial"
-      },
-      {
-        "id": "DERIVE-JONES-FOUR-BRAID-CONGRUENCE",
-        "premises": [
-          "JONES-FOUR-BRAID-FINITE-IMAGES",
-          "JONES-FOUR-BRAID-BURAU-IMAGE",
-          "JONES-FOLDING-JET-WITNESSES",
-          "JONES-CONGRUENCE-LATTICES"
-        ],
-        "conclusion": "JONES-FOUR-BRAID-CONGRUENCE",
-        "status": "proved",
-        "proof": {
-          "path": "jones-unknot/FOUR_BRAID_CONGRUENCE.md",
-          "sha256": "6638f5f80bcbd344be018595d02740f3bdb02f236bb14f35172dec0fbe7283b1",
-          "locator": "A sufficient condition for congruence approximation through Passing to unreduced Burau, with the opening nonmembership argument"
         },
         "dependency_coverage": "partial"
       },
@@ -878707,6 +879126,158 @@
         }
       },
       {
+        "id": "RULE-ARITH-MAEDA-MERSENNE-BLOCK",
+        "premises": [
+          "ARITH-EIGENCURVE-CLASSICAL",
+          "ARITH-BUZZARD-CALEGARI-CLASSICAL"
+        ],
+        "conclusion": "ARITH-MAEDA-MERSENNE-BLOCK",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_MERSENNE.md",
+          "sha256": "de511b776a5a887ae2a04febb0618f9fbdc800ee552f11e9df273a4acf51bb5b",
+          "locator": "M48, (84)–(85), local converse and volume bound"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-MERSENNE-LOCAL",
+        "premises": [
+          "ARITH-MAEDA-MERSENNE-BLOCK",
+          "EXT-DEDEKIND-FROBENIUS-FACTOR-CYCLES"
+        ],
+        "conclusion": "ARITH-MAEDA-MERSENNE-LOCAL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_MERSENNE.md",
+          "sha256": "de511b776a5a887ae2a04febb0618f9fbdc800ee552f11e9df273a4acf51bb5b",
+          "locator": "M49, simultaneous orbit maps, quadratic signs and the Hasse product"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-MERSENNE-ORDERS",
+        "premises": [
+          "ARITH-MAEDA-MERSENNE-BLOCK",
+          "ARITH-EIGENCURVE-CLASSICAL",
+          "ARITH-BUZZARD-CALEGARI-CLASSICAL",
+          "ARITH-BUZZARD-CALEGARI-MAXIMUM",
+          "EXT-ARITH-NICOLAS-SERRE-FINITE",
+          "EXT-ARITH-NICOLAS-SERRE-HEIGHT",
+          "EXT-ARITH-NICOLAS-SERRE-DROP",
+          "EXT-ARITH-MAEDA-DELIGNE"
+        ],
+        "conclusion": "ARITH-MAEDA-MERSENNE-ORDERS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_MERSENNE.md",
+          "sha256": "de511b776a5a887ae2a04febb0618f9fbdc800ee552f11e9df273a4acf51bb5b",
+          "locator": "M50, (90)–(95), rank transfer, two-sided projector bound and the high interval minor"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-MERSENNE-CORANK",
+        "premises": [
+          "ARITH-MAEDA-MERSENNE-BLOCK",
+          "ARITH-MAEDA-MERSENNE-LOCAL",
+          "ARITH-MAEDA-MERSENNE-ORDERS"
+        ],
+        "conclusion": "ARITH-MAEDA-MERSENNE-CORANK",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_MERSENNE.md",
+          "sha256": "de511b776a5a887ae2a04febb0618f9fbdc800ee552f11e9df273a4acf51bb5b",
+          "locator": "M51, injection on p-torsion, ramification sum and sufficient limsup"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-MERSENNE-PRIMES",
+        "premises": [
+          "ARITH-MAEDA-MERSENNE-BLOCK",
+          "EXT-ARITH-XYLOURIS-LEAST-PRIME",
+          "EXT-ARITH-MAEDA-EICHLER-SHIMURA"
+        ],
+        "conclusion": "ARITH-MAEDA-MERSENNE-PRIMES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_MERSENNE.md",
+          "sha256": "de511b776a5a887ae2a04febb0618f9fbdc800ee552f11e9df273a4acf51bb5b",
+          "locator": "M52, degree-28 annihilator, old slopes, least prime and congruence exclusions"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-MERSENNE-PACKETS",
+        "premises": [
+          "ARITH-MAEDA-MERSENNE-BLOCK",
+          "ARITH-MAEDA-MERSENNE-LOCAL",
+          "ARITH-EIGENCURVE-CLASSICAL",
+          "EXT-ARITH-EFK-IMPRIMITIVE",
+          "EXT-DEDEKIND-FROBENIUS-FACTOR-CYCLES",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-MAEDA-MERSENNE-PACKETS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_MERSENNE.md",
+          "sha256": "de511b776a5a887ae2a04febb0618f9fbdc800ee552f11e9df273a4acf51bb5b",
+          "locator": "M53, (99), long cycle with short complement, disjoint lower examples"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-MERSENNE-SIGNS",
+        "premises": [
+          "ARITH-MAEDA-MERSENNE-BLOCK",
+          "ARITH-MAEDA-MERSENNE-LOCAL",
+          "ARITH-EIGENCURVE-CLASSICAL",
+          "EXT-DEDEKIND-FROBENIUS-FACTOR-CYCLES",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-MAEDA-MERSENNE-SIGNS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_MERSENNE.md",
+          "sha256": "de511b776a5a887ae2a04febb0618f9fbdc800ee552f11e9df273a4acf51bb5b",
+          "locator": "M54, two orbit signs, two block signs, and cyclotomic disjointness"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-MERSENNE-CERTIFICATES",
+        "premises": [
+          "ARITH-MAEDA-MERSENNE-PACKETS",
+          "ARITH-MAEDA-MERSENNE-SIGNS",
+          "ARITH-EIGENCURVE-CLASSICAL",
+          "EXT-DEDEKIND-FROBENIUS-FACTOR-CYCLES"
+        ],
+        "conclusion": "ARITH-MAEDA-MERSENNE-CERTIFICATES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_MERSENNE.md",
+          "sha256": "de511b776a5a887ae2a04febb0618f9fbdc800ee552f11e9df273a4acf51bb5b",
+          "locator": "M55, weight-94 discriminant, both degree lists, orbit sums and fixed block test"
+        }
+      },
+      {
+        "id": "RULE-MAEDA-EM3-TO-MERSENNE-SEQUENCE",
+        "premises": [
+          "GAP-ARITH-MAEDA-INERTIA-ORBIT",
+          "ARITH-EIGENCURVE-CLASSICAL"
+        ],
+        "conclusion": "GAP-ARITH-MAEDA-MERSENNE-SEQUENCE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_MERSENNE.md",
+          "sha256": "de511b776a5a887ae2a04febb0618f9fbdc800ee552f11e9df273a4acf51bb5b",
+          "locator": "Introduction, M51 conjugate swaps and restriction to e=1 at odd primes"
+        }
+      },
+      {
         "id": "RULE-ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
         "premises": [
           "SRC-ARITH-UNIVERSAL-PARABOLIC-CURRENT",
@@ -895221,6 +895792,46 @@
               "path": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md",
               "sha256": "22d0aff3b72f38401d932fdc69f5e01b07d4825e0bdfa542c4369d0d04c54995",
               "locator": "M44 converse, discard m<5 and use cyclotomic disjointness for each remaining weight"
+            }
+          }
+        ]
+      },
+      {
+        "id": "MAEDA-MERSENNE-SEQUENCE-EQUIVALENCE",
+        "title": "Two-cycle signs and full symmetry in Mersenne dimensions",
+        "members": [
+          "GAP-ARITH-MAEDA-MERSENNE-SEQUENCE",
+          "GAP-ARITH-MAEDA-MERSENNE-ROWS"
+        ],
+        "directions": [
+          {
+            "id": "MAEDA-MERSENNE-ROWS-TO-SEQUENCE",
+            "premises": [
+              "GAP-ARITH-MAEDA-MERSENNE-ROWS",
+              "ARITH-MAEDA-MERSENNE-SIGNS"
+            ],
+            "conclusion": "GAP-ARITH-MAEDA-MERSENNE-SEQUENCE",
+            "status": "proved",
+            "dependency_coverage": "partial",
+            "proof": {
+              "path": "arithmetic/MAEDA_MERSENNE.md",
+              "sha256": "de511b776a5a887ae2a04febb0618f9fbdc800ee552f11e9df273a4acf51bb5b",
+              "locator": "M54 at a=3, unramified orbit sign and packet obstruction"
+            }
+          },
+          {
+            "id": "MAEDA-MERSENNE-SEQUENCE-TO-ROWS",
+            "premises": [
+              "GAP-ARITH-MAEDA-MERSENNE-SEQUENCE",
+              "ARITH-MAEDA-MERSENNE-SIGNS"
+            ],
+            "conclusion": "GAP-ARITH-MAEDA-MERSENNE-ROWS",
+            "status": "proved",
+            "dependency_coverage": "partial",
+            "proof": {
+              "path": "arithmetic/MAEDA_MERSENNE.md",
+              "sha256": "de511b776a5a887ae2a04febb0618f9fbdc800ee552f11e9df273a4acf51bb5b",
+              "locator": "M54 converse at a=3, disjointness and Chebotarev at each weight"
             }
           }
         ]
@@ -922047,6 +922658,16 @@
               "nodes": [
                 "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
                 "ARITH-HECKE-TWO-AFFINE-ROW"
+              ]
+            },
+            {
+              "path": "arithmetic/MAEDA_MERSENNE.md",
+              "locator": "M53–M55, Fact 2.1 and Theorem 3.1, including reducible squarefree polynomials",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-MAEDA-MERSENNE-PACKETS",
+                "ARITH-MAEDA-MERSENNE-SIGNS",
+                "ARITH-MAEDA-MERSENNE-CERTIFICATES"
               ]
             }
           ],
@@ -955876,30 +956497,6 @@
           ],
           "verification": "source_read",
           "verification_basis": "Read the existence of generating specializations and small-field examples. The arbitrary finite lists and first derivatives are treated locally."
-        },
-        {
-          "id": "REF-JONES-SALTER-DENSITY",
-          "title": "Linear-central filtrations and the image of the Burau representation",
-          "title_status": "source_title",
-          "citation": "Nick Salter, Theorem A and Corollary B, 15 May 2020 version, pp. 1–2.",
-          "urls": [
-            "https://nsalter.science.nd.edu/research/burauapprox.pdf"
-          ],
-          "local_sources": [],
-          "identifiers": {},
-          "resource_type": "paper",
-          "uses": [
-            {
-              "path": "jones-unknot/FOUR_BRAID_CONGRUENCE.md",
-              "locator": "Opening comparison with the (t−1)-adic topology",
-              "role": "context",
-              "nodes": [
-                "JONES-FOUR-BRAID-CONGRUENCE"
-              ]
-            }
-          ],
-          "verification": "source_read",
-          "verification_basis": "Read the two density statements for n≥5 and the definition of the s-adic filtration. The comparison does not imply the four-strand finite-congruence theorem."
         },
         {
           "id": "REF-JONES-KORZUN-LANINA-SLEPTSOV",
@@ -1006746,6 +1007343,15 @@
                 "EXT-ARITH-NICOLAS-SERRE-BASIS",
                 "ARITH-MAEDA-PERIOD-ORDERS"
               ]
+            },
+            {
+              "path": "arithmetic/MAEDA_MERSENNE.md",
+              "locator": "M50, Proposition 3.5 on the finite odd-power span",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-NICOLAS-SERRE-FINITE",
+                "ARITH-MAEDA-MERSENNE-ORDERS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1036203,7 +1036809,8 @@
           "title": "Experimental evidence for Maeda’s conjecture on modular forms",
           "citation": "A. Ghitza and A. McAndrew, arXiv:1207.3480v2, Conjecture 1.1 and Lemmas 2.1, 3.4.",
           "urls": [
-            "https://arxiv.org/pdf/1207.3480"
+            "https://arxiv.org/pdf/1207.3480",
+            "https://arxiv.org/pdf/1207.3480#page=3"
           ],
           "verification": "source_read",
           "resource_type": "paper",
@@ -1036287,6 +1036894,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-MAEDA-SIGN-CERTIFICATES"
+              ]
+            },
+            {
+              "path": "arithmetic/MAEDA_MERSENNE.md",
+              "locator": "M55, comparison with the range in Theorem 1.5",
+              "role": "context",
+              "nodes": [
+                "ARITH-MAEDA-MERSENNE-CERTIFICATES"
               ]
             }
           ]
@@ -1036415,6 +1037030,58 @@
               "nodes": [
                 "ARITH-MAEDA-BLOCK-SIGNS"
               ]
+            },
+            {
+              "path": "arithmetic/MAEDA_MERSENNE.md",
+              "locator": "M49, Theorem 2.5 in the cyclic case, proved directly via (88)",
+              "role": "context",
+              "nodes": [
+                "ARITH-MAEDA-MERSENNE-LOCAL"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-MAEDA-XYLOURIS",
+          "title": "Über die Linniksche Konstante",
+          "citation": "Triantafyllos Xylouris, Bonn Diplomarbeit, arXiv:0906.2749v1, Theorem 1.1 and Chapter 4.",
+          "urls": [
+            "https://arxiv.org/pdf/0906.2749#page=9"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Checked the reduced progression, bound on P(q), and proof conclusion in Chapter 4. Only a fixed power is used.",
+          "uses": [
+            {
+              "path": "arithmetic/MAEDA_MERSENNE.md",
+              "locator": "M52, Theorem 1.1 at the class of 1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-XYLOURIS-LEAST-PRIME",
+                "ARITH-MAEDA-MERSENNE-PRIMES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-MAEDA-EFK",
+          "title": "Permutations Contained in Transitive Subgroups",
+          "citation": "Sean Eberhard, Kevin Ford and Dimitris Koukoulopoulos, Discrete Analysis 2016:12, Theorem 1.2 and §6.",
+          "urls": [
+            "https://arxiv.org/pdf/1605.01068#page=3"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Checked the uniform middle range for the number of blocks and the proof in §6. This is a uniform measure on permutations. No varying-weight Frobenius law is assumed.",
+          "uses": [
+            {
+              "path": "arithmetic/MAEDA_MERSENNE.md",
+              "locator": "M53, Theorem 1.2 at ν=q and n=d",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-EFK-IMPRIMITIVE",
+                "ARITH-MAEDA-MERSENNE-PACKETS"
+              ]
             }
           ]
         },
@@ -1036499,6 +1037166,14 @@
               "nodes": [
                 "EXT-ARITH-MAEDA-EICHLER-SHIMURA",
                 "ARITH-MAEDA-UNIFORM-SLOPES"
+              ]
+            },
+            {
+              "path": "arithmetic/MAEDA_MERSENNE.md",
+              "locator": "M52, Theorem 1.1 and Proposition 4.3 with the M45 moment convention",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-MAEDA-MERSENNE-PRIMES"
               ]
             }
           ]
@@ -1036594,6 +1037269,14 @@
               "nodes": [
                 "EXT-ARITH-NICOLAS-SERRE-HEIGHT",
                 "ARITH-BERGDALL-POLLACK-TWO"
+              ]
+            },
+            {
+              "path": "arithmetic/MAEDA_MERSENNE.md",
+              "locator": "M50, §2.3 and Theorem 5.1(ii) in the rank estimate",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-MAEDA-MERSENNE-ORDERS"
               ]
             }
           ]
@@ -1235838,7 +1236521,7 @@
         },
         {
           "path": "jones-unknot/FOUR_BRAID_BURAU_IMAGE.md",
-          "sha256": "8c9f1d1163d4f2ce9239485be60290f35a0e43b9e1660853af1f172674fd1a2c",
+          "sha256": "62f4464ed21f8bae550bd4ee7c1f29813a318562e3b75aff119e98d085585042",
           "role": "proof",
           "explanation": "Fold comparisons at two even orders and a discrete reflection obstruction at order nine.",
           "claims": [
@@ -1235858,7 +1236541,7 @@
         },
         {
           "path": "jones-unknot/FOUR_BRAID_FINITE_IMAGES.md",
-          "sha256": "7422222ac16ed484cc2e7131673fe049e191d200af00563e9280fea8ee2cba28",
+          "sha256": "a68ec9840e00b5e92c25a206b6b303d986dc79262121c76d76109630fc5293a6",
           "role": "proof",
           "explanation": "Full simultaneous images at large orders and a common folding-kernel word for all finite first-order tests of the sign family.",
           "claims": [
@@ -1235879,30 +1236562,6 @@
               "locator": "Proposition.** Let \\(D\\) be any determinant-one matrix over",
               "nodes": [
                 "JONES-FOUR-BRAID-FINITE-IMAGES"
-              ]
-            }
-          ]
-        },
-        {
-          "path": "jones-unknot/FOUR_BRAID_CONGRUENCE.md",
-          "sha256": "6638f5f80bcbd344be018595d02740f3bdb02f236bb14f35172dec0fbe7283b1",
-          "role": "proof",
-          "explanation": "Simultaneous lifting over finite rings, including the exceptional root collisions, and nonclosure for both Burau representations.",
-          "claims": [
-            "JONES-FOUR-BRAID-CONGRUENCE"
-          ],
-          "dependencies": [
-            "JONES-FOUR-BRAID-FINITE-IMAGES",
-            "JONES-FOUR-BRAID-BURAU-IMAGE",
-            "JONES-FOLDING-JET-WITNESSES",
-            "JONES-CONGRUENCE-LATTICES"
-          ],
-          "gaps": [],
-          "statements": [
-            {
-              "locator": "Theorem.** Both \\(M(K)\\) and \\(M(B_4)\\) are nonclosed. The same",
-              "nodes": [
-                "JONES-FOUR-BRAID-CONGRUENCE"
               ]
             }
           ]
@@ -1235954,19 +1236613,6 @@
           "claims": [
             "JONES-FOLDING-JET-WITNESSES",
             "JONES-FOUR-BRAID-FINITE-IMAGES"
-          ],
-          "dependencies": [],
-          "gaps": [],
-          "statements": []
-        },
-        {
-          "path": "jones-unknot/verify_four_braid_congruence.py",
-          "sha256": "b52cefd7422ce3cb98883012dbf39c36877f336fe546809dd15c5335c64320ac",
-          "role": "evidence",
-          "explanation": "Derivatives, Smith entries, two binary rank tables and the unreduced change of basis.",
-          "claims": [
-            "JONES-CONGRUENCE-LATTICES",
-            "JONES-FOUR-BRAID-CONGRUENCE"
           ],
           "dependencies": [],
           "gaps": [],
@@ -1416337,7 +1416983,8 @@
             "ARITH-MAEDA-PROJECTOR-UPPER",
             "ARITH-MAEDA-RELATION-DEPTH",
             "ARITH-MAEDA-SLOPE-DENOMINATOR",
-            "ARITH-MAEDA-LATTICE-CERTIFICATES"
+            "ARITH-MAEDA-LATTICE-CERTIFICATES",
+            "ARITH-MAEDA-MERSENNE-CERTIFICATES"
           ],
           "dependencies": [
             "ARITH-MAEDA-TWIST-FUNCTIONALS",
@@ -1416347,7 +1416994,7 @@
             "VERIFY-ARITH-MAEDA-PROJECTORS"
           ],
           "statements": [],
-          "explanation": "Integral lattice witnesses with squarefree discriminants at weights 32 and 64, a split control and the transition and slope checks in 33 weights."
+          "explanation": "Integral lattice witnesses with squarefree discriminants at weights 32 and 64, a split control and the transition and slope checks in 33 weights. M55 uses require used by factors."
         },
         {
           "path": "arithmetic/MAEDA_DYADIC_EXPONENT.md",
@@ -1417891,12 +1418538,13 @@
             "EVIDENCE-ARITH-BUZZARD-SLOPE-FACTORS",
             "ARITH-BUZZARD-SLOPE-FACTORS",
             "ARITH-BUZZARD-UNBOUNDED-DEGREES",
-            "ARITH-EIGENCURVE-CLASSICAL"
+            "ARITH-EIGENCURVE-CLASSICAL",
+            "ARITH-MAEDA-MERSENNE-CERTIFICATES"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
-          "explanation": "QF2 data and negative controls. Checks the small translated corner and pivot sums in the third QF3 merger only. EM3 uses the full Fourier square at the classical weights."
+          "explanation": "QF2 data and negative controls. Checks the small translated corner and pivot sums in the third QF3 merger only. EM3 uses the full Fourier square at the classical weights. M55 uses fourier_square with the full correction and require."
         },
         {
           "path": "arithmetic/BUZZARD_FIELD_DENSITY.md",
@@ -1418677,7 +1419325,8 @@
           "role": "evidence",
           "claims": [
             "ARITH-MAEDA-BLOCK-388",
-            "ARITH-MAEDA-SIGN-CERTIFICATES"
+            "ARITH-MAEDA-SIGN-CERTIFICATES",
+            "ARITH-MAEDA-MERSENNE-CERTIFICATES"
           ],
           "dependencies": [
             "ARITH-MAEDA-BLOCK-ORDER",
@@ -1418690,7 +1419339,7 @@
             "VERIFY-ARITH-MAEDA-CHARACTERS"
           ],
           "statements": [],
-          "explanation": "Exact cofactor and finite residue and lift calculations for M41, including the T₂ and T₅ primary decomposition at 23. M47 reuses the trace matrix, cofactor and factorization checks."
+          "explanation": "Exact cofactor and finite residue and lift calculations for M41, including the T₂ and T₅ primary decomposition at 23. M47 reuses the trace matrix, cofactor and factorization checks. M55 uses factors, Frobenius checks over the prime field."
         },
         {
           "path": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md",
@@ -1418802,6 +1419451,143 @@
           ],
           "statements": [],
           "explanation": "Finite support and Frobenius checks, packet enumeration and character equations for both M47 certificates."
+        },
+        {
+          "path": "arithmetic/MAEDA_MERSENNE.md",
+          "sha256": "de511b776a5a887ae2a04febb0618f9fbdc800ee552f11e9df273a4acf51bb5b",
+          "role": "proof",
+          "claims": [
+            "ARITH-MAEDA-MERSENNE-BLOCK",
+            "ARITH-MAEDA-MERSENNE-LOCAL",
+            "ARITH-MAEDA-MERSENNE-ORDERS",
+            "ARITH-MAEDA-MERSENNE-CORANK",
+            "ARITH-MAEDA-MERSENNE-PRIMES",
+            "ARITH-MAEDA-MERSENNE-PACKETS",
+            "ARITH-MAEDA-MERSENNE-SIGNS",
+            "ARITH-MAEDA-MERSENNE-CERTIFICATES",
+            "EXT-ARITH-NICOLAS-SERRE-FINITE",
+            "EXT-ARITH-XYLOURIS-LEAST-PRIME",
+            "EXT-ARITH-EFK-IMPRIMITIVE"
+          ],
+          "dependencies": [
+            "ARITH-EIGENCURVE-CLASSICAL",
+            "ARITH-BUZZARD-CALEGARI-CLASSICAL",
+            "EXT-DEDEKIND-FROBENIUS-FACTOR-CYCLES",
+            "ARITH-BUZZARD-CALEGARI-MAXIMUM",
+            "EXT-ARITH-NICOLAS-SERRE-HEIGHT",
+            "EXT-ARITH-NICOLAS-SERRE-DROP",
+            "EXT-ARITH-MAEDA-DELIGNE",
+            "EXT-ARITH-MAEDA-EICHLER-SHIMURA",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "GAP-ARITH-MAEDA-INERTIA-ORBIT"
+          ],
+          "gaps": [
+            "GAP-ARITH-MAEDA-MERSENNE-SEQUENCE",
+            "GAP-ARITH-MAEDA-MERSENNE-ROWS",
+            "VERIFY-ARITH-MAEDA-MERSENNE"
+          ],
+          "statements": [
+            {
+              "locator": "Proposition M48 (The dyadic block and ramification).",
+              "kind": "proposition",
+              "line": 60,
+              "title": "Proposition M48 (The dyadic block and ramification).",
+              "nodes": [
+                "ARITH-MAEDA-MERSENNE-BLOCK"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition M49 (Local packets and signs).",
+              "kind": "proposition",
+              "line": 127,
+              "title": "Proposition M49 (Local packets and signs).",
+              "nodes": [
+                "ARITH-MAEDA-MERSENNE-LOCAL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem M50 (Order and relative trace bounds).",
+              "kind": "theorem",
+              "line": 225,
+              "title": "Theorem M50 (Order and relative trace bounds).",
+              "nodes": [
+                "ARITH-MAEDA-MERSENNE-ORDERS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem M51 (A common upper test).",
+              "kind": "theorem",
+              "line": 449,
+              "title": "Theorem M51 (A common upper test).",
+              "nodes": [
+                "ARITH-MAEDA-MERSENNE-CORANK"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem M52 (Simultaneous local places and larger divisors).",
+              "kind": "theorem",
+              "line": 510,
+              "title": "Theorem M52 (Simultaneous local places and larger divisors).",
+              "nodes": [
+                "ARITH-MAEDA-MERSENNE-PRIMES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem M53 (Excluding the surviving block sizes).",
+              "kind": "theorem",
+              "line": 586,
+              "title": "Theorem M53 (Excluding the surviving block sizes).",
+              "nodes": [
+                "ARITH-MAEDA-MERSENNE-PACKETS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem M54 (Two cycles and the dyadic row).",
+              "kind": "theorem",
+              "line": 636,
+              "title": "Theorem M54 (Two cycles and the dyadic row).",
+              "nodes": [
+                "ARITH-MAEDA-MERSENNE-SIGNS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition M55 (Weights 94 and 24574).",
+              "kind": "proposition",
+              "line": 702,
+              "title": "Proposition M55 (Weights 94 and 24574).",
+              "nodes": [
+                "ARITH-MAEDA-MERSENNE-CERTIFICATES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Dyadic and odd block actions, localized relative trace, discounted index bound, prime progression, cycle and sign criteria, and two finite examples."
+        },
+        {
+          "path": "arithmetic/check_maeda_mersenne.py",
+          "sha256": "b2868ef6f7d02cd5d09fe2f4dc5a4c48a03e30d4345f8a70a72c52655887c452",
+          "role": "evidence",
+          "claims": [
+            "ARITH-MAEDA-MERSENNE-CERTIFICATES"
+          ],
+          "dependencies": [
+            "ARITH-MAEDA-MERSENNE-PACKETS",
+            "ARITH-MAEDA-MERSENNE-SIGNS",
+            "ARITH-EIGENCURVE-CLASSICAL",
+            "EXT-DEDEKIND-FROBENIUS-FACTOR-CYCLES"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-MAEDA-MERSENNE"
+          ],
+          "statements": [],
+          "explanation": "Integral sign certificate at 94 and exact modular T₂ tables at 24574, with comparison and rejection controls."
         },
         {
           "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",

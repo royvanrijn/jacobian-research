@@ -83,7 +83,6 @@ Knot-group representations, branched-cover bounds and explicit sharp families.
 | An integral orbit test at folded trace minus fourteen | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md) |
 | The exceptional sign is outside the four-strand Burau image | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_BURAU_IMAGE.md) |
 | Simultaneous finite-field values and first derivatives in the folding kernel | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_FINITE_IMAGES.md) |
-| Finite congruences do not recognize the four-strand Burau image | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_CONGRUENCE.md) |
 | Detection through plane span six at folded trace minus fourteen | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_SPAN_SIX.md) |
 | Jones degree for a conjugated unknotting crossing | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_BAND_POWERS.md) |
 | Finite root-of-unity tests on the entire band family | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_BAND_POWERS.md) |
