@@ -196304,6 +196304,68 @@
               "locator": "Theorem (One extra prime with binary prescription and a finite list of old opens)."
             }
           ]
+        },
+        {
+          "id": "ARITH-GENUS-TWO-PIXTON",
+          "title": "The 3-spin presentation on compact type in genus two for every number of markings",
+          "state": "proved",
+          "scope": "Over C with Q coefficients, for all n≥0 the compact-type strata algebra of genus two modulo 3-spin maps isomorphically to tautological Chow and tautological cohomology in every degree. Formula (11) includes the non-Gorenstein summands.",
+          "canonical_source": "arithmetic/GENUS_TWO_PIXTON.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/GENUS_TWO_PIXTON.md",
+              "sha256": "fd4cc2309374ba455d2bce41da640c18d98ebce5eb40b0faa2a2f83889d7e59a",
+              "locator": "P1–P4 and (11)"
+            },
+            {
+              "path": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md",
+              "sha256": "a1ff3d33229bcaf6c1439252be5b129a0c6130c5afdeb1653ea737d7aed211e5",
+              "locator": "G2–G5, especially (6), (10) and the exact sequence after (20)"
+            }
+          ],
+          "verification_note": "Internal written proof using the earlier separating tuple sequence. The four-mark syzygy and corrected six-mark Pfaffian are derived in the ideal without using a computed degree-three rank. No claim of independent or formal verification."
+        },
+        {
+          "id": "ARITH-GENUS-TWO-PIXTON-STABLE",
+          "title": "The exact stable range for the joint 3-spin equality in genus two",
+          "state": "proved",
+          "scope": "Over C with Q coefficients on stable genus-two spaces with n≥0 markings, the joint equality of the 3-spin quotient, tautological Chow and tautological cohomology holds exactly outside 9≤d≤n−5. Inside, the map to cohomology fails to be injective. Chow-only completeness there is undecided by this argument.",
+          "canonical_source": "arithmetic/GENUS_TWO_PIXTON.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/GENUS_TWO_PIXTON.md",
+              "sha256": "fd4cc2309374ba455d2bce41da640c18d98ebce5eb40b0faa2a2f83889d7e59a",
+              "locator": "P5, the stable spaces"
+            },
+            {
+              "path": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md",
+              "sha256": "a1ff3d33229bcaf6c1439252be5b129a0c6130c5afdeb1653ea737d7aed211e5",
+              "locator": "G2–G5, especially (6), (10) and the exact sequence after (20)"
+            }
+          ],
+          "verification_note": "Internal proof via compact type, the bridgeless weight row and CK’s cohomological counterexample. No nonvanishing assertion in Chow for Q."
         }
       ],
       "open_questions": [
@@ -198706,6 +198768,12 @@
           "kind": "verification",
           "question": "Audit the cyclic fibre sieve, scalar and nodal actions, prescribed graph signs, translated jets, the origin auxiliary curve and the passive preimages in both simultaneous theorems.",
           "source": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md"
+        },
+        {
+          "node": "VERIFY-ARITH-GENUS-TWO-PIXTON",
+          "kind": "verification",
+          "question": "Independently audit the genus-two 3-spin presentation, especially the separating tuple coefficient, Pfaffian correction, transport and stable weight range.",
+          "source": "arithmetic/GENUS_TWO_PIXTON.md"
         }
       ],
       "scope_notes": [
@@ -199075,7 +199143,8 @@
         "For a relative density-one set of zero two-Selmer bases at 431, the pairs of a fixed sample in one cell at Y=d have independent limiting two-primary groups (ℤ/2^j)² with probabilities 2^(−j−1) for j≥0. All sampled ranks are zero with probability tending to one. The explicit growing sample range applies to fixed depth. The individual fixed-base limit remains open.",
         "For 431 twisted by k→∞ interval primes with k=X^{o(1)}, the normalized prime sum is Gaussian independently of the full marked two-power Selmer tower. Under elliptic RH the shifted laws, central upper tails and a quarter-Gaussian lower bound for odd derivative intervals follow. The central joint laws are equivalent to one sign-averaged upper estimate on O(log L) translated prime bands. This estimate and the shrinking ratio limit remain open. The half-support laws alone permit sharp nonzero ratio losses. At even sign the three-quarter test reduces to two and three factors under elliptic RH. The upper bound 11/6 needed for a factor 1/12 remains open. Reflection models have an excess even strictly inside the band.",
         "At 431 the first pairings on all even subproducts have the affine law (1) on the induced kernels, including an odd sum on the Petersen graph. Given six active pair groups in the growing-base limit, the four-prime twist has independent uniform forms on successive radicals. With all pairs active and every earlier form zero, the level h entries are independent uniform degree-at-most-h functions across pairs on the even extra subsets. The five-vertex four-term sum becomes fair at the second pairing. The integral law for general histories is conjectural.",
-        "The Gaussian two-neighbour comparison cancels for a cofactor tested through exp((log X)^beta) with 1-a<beta<1. The balanced range (B1) can be removed from (D5), including P comparable to Q through U<=X^(108/107-sigma) for fixed sigma>0. Cancellation on the complement (B3) remains open. For Erdős #675 a vanishing fraction of missed positives suffices on the prescribed split progression. Chen’s covering estimate gives a conditional lower bound for partial returns that falls short of this criterion."
+        "The Gaussian two-neighbour comparison cancels for a cofactor tested through exp((log X)^beta) with 1-a<beta<1. The balanced range (B1) can be removed from (D5), including P comparable to Q through U<=X^(108/107-sigma) for fixed sigma>0. Cancellation on the complement (B3) remains open. For Erdős #675 a vanishing fraction of missed positives suffices on the prescribed split progression. Chen’s covering estimate gives a conditional lower bound for partial returns that falls short of this criterion.",
+        "In genus two, 3-spin gives the full rational compact-type presentation for all n. On stable spaces the joint Chow and cohomology equality holds exactly outside 9≤d≤n−5. The stable counterexamples concern cohomology and do not decide Chow-only completeness in that interval."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -199663,7 +199732,8 @@
         "VERIFY-ARITH-HECKE-KUMMER-431-ORDERS",
         "GAP-ARITH-HECKE-KUMMER-431-INITIALIZATION",
         "GAP-ARITH-HECKE-KUMMER-431-COFINITE-SIMULTANEOUS",
-        "VERIFY-ARITH-HECKE-KUMMER-431-SIMULTANEOUS"
+        "VERIFY-ARITH-HECKE-KUMMER-431-SIMULTANEOUS",
+        "VERIFY-ARITH-GENUS-TWO-PIXTON"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -586365,6 +586435,220 @@
             "locator": "Sharpness on the Fermat quartic, eq:fermat"
           }
         ]
+      },
+      {
+        "id": "EXT-ARITH-GENUS-TWO-PIXTON-OPERATIONS",
+        "title": "The tautological ring of the moduli space of curves",
+        "scope": "The ideal generated by vertex insertions of generalized FZ relations is preserved by products, forgetful and gluing pushforwards and pullbacks on the stable strata algebras.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GENUS_TWO_PIXTON.md",
+            "sha256": "fd4cc2309374ba455d2bce41da640c18d98ebce5eb40b0faa2a2f83889d7e59a",
+            "locator": "The operations, (1) and P5 — A. Pixton, Princeton thesis (2013), §§5.2–5.4, Proposition 5.4 and (5.3)."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-GENUS-TWO-PIXTON-TREES",
+        "title": "The Gorenstein property and Pixton’s conjecture for compact type moduli",
+        "scope": "The 3-spin system maps to zero in Chow. Compact-type completeness in genera zero and one and degree one, and the lower bound e−g+1 on rational vertices in a spanning set modulo 3-spin.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GENUS_TWO_PIXTON.md",
+            "sha256": "fd4cc2309374ba455d2bce41da640c18d98ebce5eb40b0faa2a2f83889d7e59a",
+            "locator": "The operations and P2–P5 — S. Canning, H. Larson and J. Schmitt, arXiv:2607.02249v2, §1.3, Corollaries 12–13, Theorem 14."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-GENUS-TWO-PIXTON-PPZ",
+        "title": "Relations on Mbar(g,n) via 3-spin structures",
+        "scope": "Explicit vertex, edge and leg factors and parity rule for the 3-spin relations. WDVV and Getzler modulo the elementary relations.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GENUS_TWO_PIXTON.md",
+            "sha256": "fd4cc2309374ba455d2bce41da640c18d98ebce5eb40b0faa2a2f83889d7e59a",
+            "locator": "The operations, explicit quadratic lifts (2)–(3) and P2 (7) — R. Pandharipande, A. Pixton and D. Zvonkine, arXiv:1303.1043v3, §§0.4 and 3.6, Definitions 0.1–0.2 and Example 3.6."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-GENUS-TWO-PIXTON-ELLIPTIC",
+        "title": "The structure of the tautological ring in genus one",
+        "scope": "Even rational cohomology on stable genus-one spaces is spanned by undecorated strata with all relations generated by WDVV and Getzler.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GENUS_TWO_PIXTON.md",
+            "sha256": "fd4cc2309374ba455d2bce41da640c18d98ebce5eb40b0faa2a2f83889d7e59a",
+            "locator": "The operations, separating tuples and P5 — D. Petersen, arXiv:1205.1586v2, pp. 2–6, Theorems 1.1, 1.3, 1.4 and Corollary 1.2."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-GENUS-TWO-PIXTON-DR",
+        "title": "Pixton’s double ramification cycle relations",
+        "scope": "For integral sum-zero weights the untwisted double ramification relations in degrees above g lie in the 3-spin ideal. On trees the weight is fixed by the cut, and the formula is the exponential of the weighted divisor.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GENUS_TWO_PIXTON.md",
+            "sha256": "fd4cc2309374ba455d2bce41da640c18d98ebce5eb40b0faa2a2f83889d7e59a",
+            "locator": "P3, polarization and forgetting — E. Clader and F. Janda, arXiv:1601.02871v3, Theorems 1.2, 1.5, (6)–(9), (17) and §6."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-GENUS-TWO-PIXTON-CK",
+        "title": "A new tautological relation on Mbar(2,14) in cohomology",
+        "scope": "The stable class Q vanishes in cohomology and is outside 3-spin. One below pure weight in compactly supported cohomology of compact type in genus two requires base degree three and full-support type V(a,a) with a≥7.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GENUS_TWO_PIXTON.md",
+            "sha256": "fd4cc2309374ba455d2bce41da640c18d98ebce5eb40b0faa2a2f83889d7e59a",
+            "locator": "P5, weight bound and stable obstruction — S. Canning, B. Kong, R. Pandharipande, D. Petersen, A. Pixton and J. Schmitt, arXiv:2611.17536v1, Definition 1.1, Theorems 1.2–1.3, Propositions 4.5, 4.7, 4.9–4.10 and §7.1."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-GENUS-TWO-PIXTON-WEIGHTS",
+        "title": "Deligne’s weight spectral sequence and tautological cohomology of the moduli space of curves",
+        "scope": "For the compact-type open inside stable moduli the pushforward weight spectral sequence runs over bridgeless graphs, with signed gluing differential and degeneration at E2.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GENUS_TWO_PIXTON.md",
+            "sha256": "fd4cc2309374ba455d2bce41da640c18d98ebce5eb40b0faa2a2f83889d7e59a",
+            "locator": "P5, three terms of the weight row — J. Bergström and T. Wennink, arXiv:2603.26962v2, §§2–2.1, (1)."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-GENUS-TWO-PIXTON-MAPS",
+        "title": "Operations on compact-type 3-spin quotients",
+        "scope": "On decorated trees over Q, multiplication, forgetting in both directions and separating gluings in both directions preserve the induced ideals. The maps (1) transport relations, compatibly with the two sides of each cut.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GENUS_TWO_PIXTON.md",
+            "sha256": "fd4cc2309374ba455d2bce41da640c18d98ebce5eb40b0faa2a2f83889d7e59a",
+            "locator": "The operations, (1)"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-GENUS-TWO-PIXTON-FOUR",
+        "title": "Four-mark separating relation in the 3-spin ideal",
+        "scope": "In compact genus two with four labels the paired Abel–Jacobi tuples in degree three equal the combinations (6) of explicit PPZ consequences modulo double cuts. They span the two V(2,2) fixed lines before gluing.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GENUS_TWO_PIXTON.md",
+            "sha256": "fd4cc2309374ba455d2bce41da640c18d98ebce5eb40b0faa2a2f83889d7e59a",
+            "locator": "P2, (2)–(8)"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-GENUS-TWO-PIXTON-SIX",
+        "title": "Corrected six-mark Pfaffian in the 3-spin ideal",
+        "scope": "On compact type in genus two the matching sum on six labels for b_ij + 3D/5 − O_ij/2 is a degree-three 3-spin relation. Modulo separating trees this gives the symplectic Pfaffian.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GENUS_TWO_PIXTON.md",
+            "sha256": "fd4cc2309374ba455d2bce41da640c18d98ebce5eb40b0faa2a2f83889d7e59a",
+            "locator": "P3, (9)"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-GENUS-TWO-PIXTON-BOUNDS",
+        "title": "The smooth quotient and the separating kernel modulo 3-spin",
+        "scope": "For all n in genus two, the tree quotient modulo 3-spin and separating strata gives smooth-fibre invariants. Separating tuples modulo double cuts lose exactly the V(2,2) fixed lines under gluing modulo 3-spin.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GENUS_TWO_PIXTON.md",
+            "sha256": "fd4cc2309374ba455d2bce41da640c18d98ebce5eb40b0faa2a2f83889d7e59a",
+            "locator": "P4, (5), (10) and the correspondence calculation"
+          }
+        ]
+      },
+      {
+        "id": "VERIFY-ARITH-GENUS-TWO-PIXTON",
+        "title": "Review genus-two 3-spin completeness",
+        "scope": "Independently audit the genus-two 3-spin presentation, especially the separating tuple coefficient, Pfaffian correction, transport and stable weight range.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GENUS_TWO_PIXTON.md",
+            "sha256": "fd4cc2309374ba455d2bce41da640c18d98ebce5eb40b0faa2a2f83889d7e59a",
+            "locator": "Scope of verification"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Reconstruct (2) and (7) from PPZ, check the ordered-cut normalization against G5 and the forgetful push in (9), then check the stable weight differential in P5."
       }
     ],
     "implications": [
@@ -901992,6 +902276,123 @@
           "sha256": "17ec7293508de0f96b61652f7f4dbc89323b4ca4baaf8be00ee194fd00d2d804",
           "locator": "Sharpness on the Fermat quartic, fixed kernel and (14)"
         }
+      },
+      {
+        "id": "RULE-ARITH-GENUS-TWO-PIXTON-MAPS",
+        "premises": [
+          "EXT-ARITH-GENUS-TWO-PIXTON-OPERATIONS",
+          "EXT-ARITH-GENUS-TWO-PIXTON-TREES",
+          "EXT-ARITH-GENUS-TWO-PIXTON-ELLIPTIC",
+          "EXT-ARITH-GENUS-TWO-PIXTON-PPZ"
+        ],
+        "conclusion": "ARITH-GENUS-TWO-PIXTON-MAPS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/GENUS_TWO_PIXTON.md",
+          "sha256": "fd4cc2309374ba455d2bce41da640c18d98ebce5eb40b0faa2a2f83889d7e59a",
+          "locator": "The operations, circuits, truncation and the cut formulas"
+        }
+      },
+      {
+        "id": "RULE-ARITH-GENUS-TWO-PIXTON-FOUR",
+        "premises": [
+          "ARITH-GENUS-TWO-PIXTON-MAPS",
+          "EXT-ARITH-GENUS-TWO-PIXTON-PPZ",
+          "EXT-ARITH-GENUS-TWO-PIXTON-TREES",
+          "EXT-ARITH-GENUS-TWO-PIXTON-ELLIPTIC",
+          "EXT-ARITH-GENUS-TWO-PETERSEN",
+          "ARITH-GENUS-TWO-BOUNDARY",
+          "ARITH-GENUS-TWO-CYCLE",
+          "ARITH-GENUS-TWO-TRANSPORT"
+        ],
+        "conclusion": "ARITH-GENUS-TWO-PIXTON-FOUR",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/GENUS_TWO_PIXTON.md",
+          "sha256": "fd4cc2309374ba455d2bce41da640c18d98ebce5eb40b0faa2a2f83889d7e59a",
+          "locator": "Explicit quadratic lifts, (4)–(5) and P2, two reductions and the coefficient difference 1/2"
+        }
+      },
+      {
+        "id": "RULE-ARITH-GENUS-TWO-PIXTON-SIX",
+        "premises": [
+          "ARITH-GENUS-TWO-PIXTON-MAPS",
+          "EXT-ARITH-GENUS-TWO-PIXTON-DR",
+          "EXT-ARITH-GENUS-TWO-PIXTON-TREES",
+          "EXT-ARITH-GENUS-TWO-PIXTON-PPZ"
+        ],
+        "conclusion": "ARITH-GENUS-TWO-PIXTON-SIX",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/GENUS_TWO_PIXTON.md",
+          "sha256": "fd4cc2309374ba455d2bce41da640c18d98ebce5eb40b0faa2a2f83889d7e59a",
+          "locator": "P3, polarization of the untwisted degree-three double ramification relation on twelve labels and push along the six auxiliary marks"
+        }
+      },
+      {
+        "id": "RULE-ARITH-GENUS-TWO-PIXTON-BOUNDS",
+        "premises": [
+          "ARITH-GENUS-TWO-PIXTON-FOUR",
+          "ARITH-GENUS-TWO-PIXTON-SIX",
+          "ARITH-GENUS-TWO-PIXTON-MAPS",
+          "EXT-ARITH-GENUS-TWO-PIXTON-TREES",
+          "EXT-ARITH-GENUS-TWO-FIBRES",
+          "EXT-ARITH-GENUS-TWO-FORESTS",
+          "EXT-ARITH-GENUS-TWO-CURVE-POWERS",
+          "EXT-ARITH-GENUS-TWO-PETERSEN",
+          "ARITH-GENUS-TWO-TRANSPORT",
+          "ARITH-GENUS-TWO-BOUNDARY",
+          "ARITH-GENUS-TWO-CYCLE"
+        ],
+        "conclusion": "ARITH-GENUS-TWO-PIXTON-BOUNDS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/GENUS_TWO_PIXTON.md",
+          "sha256": "fd4cc2309374ba455d2bce41da640c18d98ebce5eb40b0faa2a2f83889d7e59a",
+          "locator": "P4, forest reduction, specialization and transport on multiplicity spaces"
+        }
+      },
+      {
+        "id": "RULE-ARITH-GENUS-TWO-PIXTON",
+        "premises": [
+          "ARITH-GENUS-TWO-PIXTON-BOUNDS",
+          "ARITH-GENUS-TWO-RADICAL",
+          "EXT-ARITH-GENUS-TWO-PETERSEN",
+          "EXT-ARITH-GENUS-TWO-PIXTON-TREES"
+        ],
+        "conclusion": "ARITH-GENUS-TWO-PIXTON",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/GENUS_TWO_PIXTON.md",
+          "sha256": "fd4cc2309374ba455d2bce41da640c18d98ebce5eb40b0faa2a2f83889d7e59a",
+          "locator": "P1, dimension comparison (11) from P4 and the two cohomological supports"
+        }
+      },
+      {
+        "id": "RULE-ARITH-GENUS-TWO-PIXTON-STABLE",
+        "premises": [
+          "ARITH-GENUS-TWO-PIXTON",
+          "EXT-ARITH-GENUS-TWO-PIXTON-OPERATIONS",
+          "EXT-ARITH-GENUS-TWO-PIXTON-TREES",
+          "EXT-ARITH-GENUS-TWO-PIXTON-PPZ",
+          "EXT-ARITH-GENUS-TWO-PIXTON-ELLIPTIC",
+          "EXT-ARITH-GENUS-TWO-PIXTON-CK",
+          "EXT-ARITH-GENUS-TWO-PIXTON-WEIGHTS",
+          "EXT-ARITH-GENUS-TWO-FORESTS"
+        ],
+        "conclusion": "ARITH-GENUS-TWO-PIXTON-STABLE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/GENUS_TWO_PIXTON.md",
+          "sha256": "fd4cc2309374ba455d2bce41da640c18d98ebce5eb40b0faa2a2f83889d7e59a",
+          "locator": "P5, stable lifting and the first possible weight defect, then the dilaton retractions"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1054658,6 +1055059,14 @@
                 "EXT-ARITH-GENUS-TWO-PETERSEN",
                 "EXT-ARITH-COMPACT-TYPE-CONFIGURATIONS"
               ]
+            },
+            {
+              "path": "arithmetic/GENUS_TWO_PIXTON.md",
+              "locator": "P2–P4 and (11), Theorem 2.1, Proposition 3.1, Theorems 3.4 and 5.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-GENUS-TWO-PETERSEN"
+              ]
             }
           ]
         },
@@ -1054730,6 +1055139,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-G7-SOCLE"
+              ]
+            },
+            {
+              "path": "arithmetic/GENUS_TWO_PIXTON.md",
+              "locator": "The operations and P2–P5 — S. Canning, H. Larson and J. Schmitt, arXiv:2607.02249v2, §1.3, Corollaries 12–13, Theorem 14.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-GENUS-TWO-PIXTON-TREES"
               ]
             }
           ]
@@ -1054829,6 +1055246,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-COMPACT-DELTA-PIXTON"
+              ]
+            },
+            {
+              "path": "arithmetic/GENUS_TWO_PIXTON.md",
+              "locator": "The operations, (1) and P5 — A. Pixton, Princeton thesis (2013), §§5.2–5.4, Proposition 5.4 and (5.3).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-GENUS-TWO-PIXTON-OPERATIONS"
               ]
             }
           ]
@@ -1057671,6 +1058096,14 @@
               "nodes": [
                 "EXT-ARITH-GENUS-TWO-FIBRES"
               ]
+            },
+            {
+              "path": "arithmetic/GENUS_TWO_PIXTON.md",
+              "locator": "P4, Propositions 4.1–4.2",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-GENUS-TWO-FIBRES"
+              ]
             }
           ]
         },
@@ -1057701,6 +1058134,14 @@
               "nodes": [
                 "EXT-ARITH-GENUS-TWO-FORESTS"
               ]
+            },
+            {
+              "path": "arithmetic/GENUS_TWO_PIXTON.md",
+              "locator": "P4, Theorem 4.2",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-GENUS-TWO-FORESTS"
+              ]
             }
           ]
         },
@@ -1057727,6 +1058168,14 @@
             {
               "path": "../unpublished/compact-type-gorenstein/main.tex",
               "locator": "bibitem T — Tavakol v1, Theorem 1.3, Lemma 1.5 and §§3–4 on relations on curve powers and rational tails.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-GENUS-TWO-CURVE-POWERS"
+              ]
+            },
+            {
+              "path": "arithmetic/GENUS_TWO_PIXTON.md",
+              "locator": "P4, Theorem 1.3 and Lemma 1.5",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-GENUS-TWO-CURVE-POWERS"
@@ -1062555,6 +1063004,111 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-NL-ORTHOGONAL"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-GENUS-TWO-PIXTON-PPZ",
+          "title": "Relations on Mbar(g,n) via 3-spin structures",
+          "citation": "R. Pandharipande, A. Pixton and D. Zvonkine, arXiv:1303.1043v3, §§0.4 and 3.6, Definitions 0.1–0.2 and Example 3.6.",
+          "urls": [
+            "https://arxiv.org/pdf/1303.1043"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Explicit vertex, edge and leg factors and parity rule for the 3-spin relations. WDVV and Getzler modulo the elementary relations.",
+          "uses": [
+            {
+              "path": "arithmetic/GENUS_TWO_PIXTON.md",
+              "locator": "The operations, explicit quadratic lifts (2)–(3) and P2 (7) — R. Pandharipande, A. Pixton and D. Zvonkine, arXiv:1303.1043v3, §§0.4 and 3.6, Definitions 0.1–0.2 and Example 3.6.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-GENUS-TWO-PIXTON-PPZ"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-GENUS-TWO-PIXTON-ELLIPTIC",
+          "title": "The structure of the tautological ring in genus one",
+          "citation": "D. Petersen, arXiv:1205.1586v2, pp. 2–6, Theorems 1.1, 1.3, 1.4 and Corollary 1.2.",
+          "urls": [
+            "https://arxiv.org/pdf/1205.1586"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Even rational cohomology on stable genus-one spaces is spanned by undecorated strata with all relations generated by WDVV and Getzler.",
+          "uses": [
+            {
+              "path": "arithmetic/GENUS_TWO_PIXTON.md",
+              "locator": "The operations, separating tuples and P5 — D. Petersen, arXiv:1205.1586v2, pp. 2–6, Theorems 1.1, 1.3, 1.4 and Corollary 1.2.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-GENUS-TWO-PIXTON-ELLIPTIC"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-GENUS-TWO-PIXTON-DR",
+          "title": "Pixton’s double ramification cycle relations",
+          "citation": "E. Clader and F. Janda, arXiv:1601.02871v3, Theorems 1.2, 1.5, (6)–(9), (17) and §6.",
+          "urls": [
+            "https://arxiv.org/pdf/1601.02871"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "For integral sum-zero weights the untwisted double ramification relations in degrees above g lie in the 3-spin ideal. On trees the weight is fixed by the cut, and the formula is the exponential of the weighted divisor.",
+          "uses": [
+            {
+              "path": "arithmetic/GENUS_TWO_PIXTON.md",
+              "locator": "P3, polarization and forgetting — E. Clader and F. Janda, arXiv:1601.02871v3, Theorems 1.2, 1.5, (6)–(9), (17) and §6.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-GENUS-TWO-PIXTON-DR"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-GENUS-TWO-PIXTON-CK",
+          "title": "A new tautological relation on Mbar(2,14) in cohomology",
+          "citation": "S. Canning, B. Kong, R. Pandharipande, D. Petersen, A. Pixton and J. Schmitt, arXiv:2611.17536v1, Definition 1.1, Theorems 1.2–1.3, Propositions 4.5, 4.7, 4.9–4.10 and §7.1.",
+          "urls": [
+            "https://arxiv.org/pdf/2611.17536"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "The stable class Q vanishes in cohomology and is outside 3-spin. One below pure weight in compactly supported cohomology of compact type in genus two requires base degree three and full-support type V(a,a) with a≥7.",
+          "uses": [
+            {
+              "path": "arithmetic/GENUS_TWO_PIXTON.md",
+              "locator": "P5, weight bound and stable obstruction — S. Canning, B. Kong, R. Pandharipande, D. Petersen, A. Pixton and J. Schmitt, arXiv:2611.17536v1, Definition 1.1, Theorems 1.2–1.3, Propositions 4.5, 4.7, 4.9–4.10 and §7.1.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-GENUS-TWO-PIXTON-CK"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-GENUS-TWO-PIXTON-WEIGHTS",
+          "title": "Deligne’s weight spectral sequence and tautological cohomology of the moduli space of curves",
+          "citation": "J. Bergström and T. Wennink, arXiv:2603.26962v2, §§2–2.1, (1).",
+          "urls": [
+            "https://arxiv.org/pdf/2603.26962"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "For the compact-type open inside stable moduli the pushforward weight spectral sequence runs over bridgeless graphs, with signed gluing differential and degeneration at E2.",
+          "uses": [
+            {
+              "path": "arithmetic/GENUS_TWO_PIXTON.md",
+              "locator": "P5, three terms of the weight row — J. Bergström and T. Wennink, arXiv:2603.26962v2, §§2–2.1, (1).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-GENUS-TWO-PIXTON-WEIGHTS"
               ]
             }
           ]
@@ -1455118,6 +1455672,92 @@
           ],
           "explanation": "Gvirtz–Skorobogatov v2, Lemma 3.1, (21)–(24), §3.2 p. 24 and Proposition 3.2 with §2.5. Inputs to the Fermat quartic example.",
           "statements": []
+        },
+        {
+          "path": "arithmetic/GENUS_TWO_PIXTON.md",
+          "sha256": "fd4cc2309374ba455d2bce41da640c18d98ebce5eb40b0faa2a2f83889d7e59a",
+          "role": "proof",
+          "claims": [
+            "ARITH-GENUS-TWO-PIXTON",
+            "ARITH-GENUS-TWO-PIXTON-MAPS",
+            "ARITH-GENUS-TWO-PIXTON-FOUR",
+            "ARITH-GENUS-TWO-PIXTON-SIX",
+            "ARITH-GENUS-TWO-PIXTON-BOUNDS",
+            "ARITH-GENUS-TWO-PIXTON-STABLE"
+          ],
+          "dependencies": [
+            "EXT-ARITH-GENUS-TWO-PIXTON-OPERATIONS",
+            "EXT-ARITH-GENUS-TWO-PIXTON-TREES",
+            "EXT-ARITH-GENUS-TWO-PIXTON-PPZ",
+            "EXT-ARITH-GENUS-TWO-PIXTON-ELLIPTIC",
+            "EXT-ARITH-GENUS-TWO-PIXTON-DR",
+            "EXT-ARITH-GENUS-TWO-PIXTON-CK",
+            "EXT-ARITH-GENUS-TWO-PIXTON-WEIGHTS",
+            "EXT-ARITH-GENUS-TWO-PETERSEN",
+            "EXT-ARITH-GENUS-TWO-FIBRES",
+            "EXT-ARITH-GENUS-TWO-FORESTS",
+            "EXT-ARITH-GENUS-TWO-CURVE-POWERS",
+            "ARITH-GENUS-TWO-RADICAL",
+            "ARITH-GENUS-TWO-TRANSPORT",
+            "ARITH-GENUS-TWO-BOUNDARY",
+            "ARITH-GENUS-TWO-CYCLE"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-GENUS-TWO-PIXTON"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem P1 (Compact type).** For every \\(n\\ge0\\), the maps",
+              "kind": "theorem",
+              "line": 10,
+              "title": "Theorem P1 (Compact type).** For every \\(n\\ge0\\), the maps",
+              "nodes": [
+                "ARITH-GENUS-TWO-PIXTON"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma P2 (Separating relation).** Let \\(M=14|23,\\ N=13|24,\\ P=12|34\\).",
+              "kind": "lemma",
+              "line": 275,
+              "title": "Lemma P2 (Separating relation).** Let \\(M=14|23,\\ N=13|24,\\ P=12|34\\).",
+              "nodes": [
+                "ARITH-GENUS-TWO-PIXTON-FOUR"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma P3 (Pfaffian).** Let \\(O_{ij}\\) be the sum of the unordered",
+              "kind": "lemma",
+              "line": 409,
+              "title": "Lemma P3 (Pfaffian).** Let \\(O_{ij}\\) be the sum of the unordered",
+              "nodes": [
+                "ARITH-GENUS-TWO-PIXTON-SIX"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma P4 (The two bounds).** Smooth restriction identifies",
+              "kind": "lemma",
+              "line": 499,
+              "title": "Lemma P4 (The two bounds).** Smooth restriction identifies",
+              "nodes": [
+                "ARITH-GENUS-TWO-PIXTON-BOUNDS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary P5 (Stable range).** For \\(n\\ge0\\), on \\(\\overline{\\mathcal M}_{2,n}\\) the joint equality",
+              "kind": "corollary",
+              "line": 615,
+              "title": "Corollary P5 (Stable range).** For \\(n\\ge0\\), on \\(\\overline{\\mathcal M}_{2,n}\\) the joint equality",
+              "nodes": [
+                "ARITH-GENUS-TWO-PIXTON-STABLE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Genus-two 3-spin operations, explicit separating and Pfaffian relations, compact-type completeness and the stable joint equality range."
         }
       ]
     },

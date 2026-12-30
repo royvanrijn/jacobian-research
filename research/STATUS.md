@@ -4902,7 +4902,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 476 unresolved; 110 resolved within their exact scope.
+**Computed obligations:** 477 unresolved; 110 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -8940,6 +8940,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [Conditional variation of the five-square test at every fixed depth](arithmetic/LEHMER_FIVE_SQUARES.md) | proved | proved | Fix d=p mod 11 nonzero. After any fixed progression, finite Frobenius conditions unramified at 11 and fixed 11-adic precisions on the four lower traces h,a,C,D giving positive density, the relative natural density passing modulo 11ᵏ is 11^(1−k)/(11−(−d/11)) for fixed k≥1, with the Legendre symbol. On E1 survivors with no restriction at 11 it is 11^(2−k)/120. Uniform nonvanishing remains open. |
 | [Simultaneous 431 approximation with an order condition and subpower exceptional count](arithmetic/HECKE_KUMMER_SIMULTANEOUS.md) | proved | proved | On the 431 and 228442499 Kummer surface, both complete Brauer diagonals at 61 and 8689, infinity and any finite list from one set S admit simultaneous approximation on infinitely many positive-rank common twists if for each new prime one can choose an elliptic factor whose two unit orders at every earlier prime are prime to the new characteristic. The choice may vary with the new prime. For every eta > 0 the number of primes outside S up to x is O_eta(x^eta). One extra prime in S needs no list condition. |
 | [One arbitrary sufficiently large prime with old binary data and a criterion for full precision](arithmetic/HECKE_KUMMER_SIMULTANEOUS.md) | proved | proved | For every sufficiently large p, the whole p-adic factor and infinity admit simultaneous approximation with some product of opens in every compatible binary pattern at 61 and 8689. Full old precision is equivalent to hitting a fixed finite list of old opens with rational chart points reducing to the supported orbit at p. The witnesses may depend on p. |
+| [The 3-spin presentation on compact type in genus two for every number of markings](arithmetic/GENUS_TWO_PIXTON.md) | proved | proved | Over C with Q coefficients, for all n≥0 the compact-type strata algebra of genus two modulo 3-spin maps isomorphically to tautological Chow and tautological cohomology in every degree. Formula (11) includes the non-Gorenstein summands. |
+| [The exact stable range for the joint 3-spin equality in genus two](arithmetic/GENUS_TWO_PIXTON.md) | proved | proved | Over C with Q coefficients on stable genus-two spaces with n≥0 markings, the joint equality of the 3-spin quotient, tautological Chow and tautological cohomology holds exactly outside 9≤d≤n−5. Inside, the map to cohomology fails to be injective. Chow-only completeness there is undecided by this argument. |
 
 Tracked obligations (computed states):
 
@@ -9343,6 +9345,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [For all sufficiently large p, does every primitive old open in the finite list at 61 and 8689 admit a rational chart point reducing into the supported orbit at p?](arithmetic/HECKE_KUMMER_SIMULTANEOUS.md) — GAP-ARITH-HECKE-KUMMER-431-INITIALIZATION
 - **mathematical / open:** [Can both complete diagonals at 61 and 8689 and infinity be combined with all finite sets of sufficiently large additional primes, with a single cutoff and no order condition?](arithmetic/HECKE_KUMMER_SIMULTANEOUS.md) — GAP-ARITH-HECKE-KUMMER-431-COFINITE-SIMULTANEOUS
 - **verification / open:** [Audit the cyclic fibre sieve, scalar and nodal actions, prescribed graph signs, translated jets, the origin auxiliary curve and the passive preimages in both simultaneous theorems.](arithmetic/HECKE_KUMMER_SIMULTANEOUS.md) — VERIFY-ARITH-HECKE-KUMMER-431-SIMULTANEOUS
+- **verification / open:** [Independently audit the genus-two 3-spin presentation, especially the separating tuple coefficient, Pfaffian correction, transport and stable weight range.](arithmetic/GENUS_TWO_PIXTON.md) — VERIFY-ARITH-GENUS-TWO-PIXTON
 
 ## Combinatorics
 

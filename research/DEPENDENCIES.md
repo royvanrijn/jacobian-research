@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 25063 claim/source nodes, 19741 implication rules and 157 documented equivalence components. conditional: 311; falsified: 55; open: 1043; proved: 23654.
+The graph contains 25077 claim/source nodes, 19747 implication rules and 157 documented equivalence components. conditional: 311; falsified: 55; open: 1044; proved: 23667.
 
-The complete endpoint inventory contains 1257 records. Curated topic obligation lists omit 161 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 1258 records. Curated topic obligation lists omit 161 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -37,11 +37,11 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Factorial moments and rigidity | 207 | 84 | 2 | 121 | 34 | 34 |
 | Dixmier and Weyl algebras | 33 | 8 | 2 | 23 | 1 | 11 |
 | Meridional rank | 26 | 3 | 3 | 20 | 4 | 4 |
-| Arithmetic fibres, discriminants and restricted-prime sums | 707 | 156 | 3 | 548 | 72 | 335 |
+| Arithmetic fibres, discriminants and restricted-prime sums | 708 | 156 | 3 | 549 | 72 | 336 |
 | Combinatorics | 18 | 0 | 4 | 14 | 2 | 5 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
 | Set theory and determinacy | 6 | 0 | 0 | 6 | 0 | 3 |
-| **Distinct endpoints** | 1257 | 320 | 34 | 903 | 161 | 505 |
+| **Distinct endpoints** | 1258 | 320 | 34 | 904 | 161 | 506 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -9327,7 +9327,7 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 474 open; 108 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 475 open; 108 proved / discharged.
 
 **Authored scope assessment:** The primitive elliptic period detects the genus-nine product modulo the rank-one normal class. For every g ≥ 2 the periods give full rank modulo tautological classes. Cohomological modularity gives the elliptic Noether–Lefschetz dimension. The level-one Satake bound gives a basis of W_{2g−2}H^{2g−2}(A_g,Q) and shows restriction from intersection cohomology is an isomorphism in that degree. Independent mathematical review remains open.
 
@@ -10062,6 +10062,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 **Authored scope assessment:** At 431 the first pairings on all even subproducts have the affine law (1) on the induced kernels, including an odd sum on the Petersen graph. Given six active pair groups in the growing-base limit, the four-prime twist has independent uniform forms on successive radicals. With all pairs active and every earlier form zero, the level h entries are independent uniform degree-at-most-h functions across pairs on the even extra subsets. The five-vertex four-term sum becomes fair at the second pairing. The integral law for general histories is conjectural.
 
 **Authored scope assessment:** The Gaussian two-neighbour comparison cancels for a cofactor tested through exp((log X)^beta) with 1-a<beta<1. The balanced range (B1) can be removed from (D5), including P comparable to Q through U<=X^(108/107-sigma) for fixed sigma>0. Cancellation on the complement (B3) remains open. For Erdős #675 a vanishing fraction of missed positives suffices on the prescribed split progression. Chen’s covering estimate gives a conditional lower bound for partial returns that falls short of this criterion.
+
+**Authored scope assessment:** In genus two, 3-spin gives the full rational compact-type presentation for all n. On stable spaces the joint Chow and cohomology equality holds exactly outside 9≤d≤n−5. The stable counterexamples concern cohomology and do not decide Chow-only completeness in that interval.
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
@@ -14099,6 +14101,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-LEHMER-FIVE-INDEPENDENCE](arithmetic/LEHMER_FIVE_SQUARES.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-KUMMER-431-SIMULTANEOUS](arithmetic/HECKE_KUMMER_SIMULTANEOUS.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-KUMMER-431-BINARY-PLUS-ONE](arithmetic/HECKE_KUMMER_SIMULTANEOUS.md) | proved | partial | none in declared routes |
+| [ARITH-GENUS-TWO-PIXTON](arithmetic/GENUS_TWO_PIXTON.md) | proved | partial | none in declared routes |
+| [ARITH-GENUS-TWO-PIXTON-STABLE](arithmetic/GENUS_TWO_PIXTON.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -14362,6 +14366,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | VERIFY-ARITH-GENUS-THREE-RATIONAL-THREE-RANK-THREE-PRIORITY | verification | open | partial | Complete specialist proof and historical-priority review for the explicit HG1 hyperelliptic genus-three curve with rational Jacobian 3-torsion (Z/3)^3. The inspected Levin–Yan–Wiljanen existence question is answered, but the classical HLP gluing, full torsion and geometric simplicity are separate scopes. HG6 now separately determines the full group [3,6,12]; HG7 is a local coefficient calculation only. | VERIFY-ARITH-GENUS-THREE-RATIONAL-THREE-RANK-THREE-PRIORITY (open) |
 | VERIFY-ARITH-GENUS-THREE-SIMPLE-EXACT-SIX-SIX-TORSION | verification | open | partial | Independently replay and externally review HG16-HG17: ramified divisor support, rational torsion independence, full order bound, proved complete root-of-unity cutoff, specialization of endomorphisms, primitive denominator units, prime19 support conditions, and geometric invariant. The two current AI passes and all replays are internal; historical priority remains unestablished. | VERIFY-ARITH-GENUS-THREE-SIMPLE-EXACT-SIX-SIX-TORSION (open) |
 | VERIFY-ARITH-GENUS-TWO-P2 | verification | open | partial | Independently audit the shared splitting, fibre projection, boundary quotient and V(2,2) transport, then the passage to minimal generators on each labelled space. | VERIFY-ARITH-GENUS-TWO-P2 (open) |
+| VERIFY-ARITH-GENUS-TWO-PIXTON | verification | open | partial | Independently audit the genus-two 3-spin presentation, especially the separating tuple coefficient, Pfaffian correction, transport and stable weight range. | VERIFY-ARITH-GENUS-TWO-PIXTON (open) |
 | VERIFY-ARITH-GHOST-TWO | verification | open | partial | Check G2 separately, including the Coleman basis comparison, the chart at v₂(w)=3, BC1 (17) on previously joined blocks, the Fredholm tail and specialization at ghost zeros. Replay the quadratic checks. | VERIFY-ARITH-GHOST-TWO (open) |
 | VERIFY-ARITH-GOUVEA-MAZUR-TWO | verification | open | partial | Independently review GM1–GM3, especially the classical cutoff, the two fixed endpoints, the tail, the paired prefix bound and the distinction between QF3 pairs and global minimizers. | VERIFY-ARITH-GOUVEA-MAZUR-TWO (open) |
 | VERIFY-ARITH-GREENBERG-CUBIC-DENSITY | verification | open | partial | Independently audit positivity and narrow descent, the two exceptional rank bounds including resolvent Q(√2), the split unit input and the cubic-to-quartic local masses with rescaled dyadic cutoff and cyclic fields excluded from the mean. | VERIFY-ARITH-GREENBERG-CUBIC-DENSITY (open) |
@@ -15249,7 +15254,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (9544 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (9558 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

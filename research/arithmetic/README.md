@@ -4042,8 +4042,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Conditional variation of the five-square test at every fixed depth | Internal result | proved | [Source](LEHMER_FIVE_SQUARES.md) |
 | Simultaneous 431 approximation with an order condition and subpower exceptional count | Internal result | proved | [Source](HECKE_KUMMER_SIMULTANEOUS.md) |
 | One arbitrary sufficiently large prime with old binary data and a criterion for full precision | Internal result | proved | [Source](HECKE_KUMMER_SIMULTANEOUS.md) |
+| The 3-spin presentation on compact type in genus two for every number of markings | Internal result | proved | [Source](GENUS_TWO_PIXTON.md) |
+| The exact stable range for the joint 3-spin equality in genus two | Internal result | proved | [Source](GENUS_TWO_PIXTON.md) |
 
-**Computed obligations:** 476 unresolved; 110 resolved within their exact scope.
+**Computed obligations:** 477 unresolved; 110 resolved within their exact scope.
 
 
 Scope limits:
@@ -4415,6 +4417,7 @@ Scope limits:
 - For 431 twisted by k→∞ interval primes with k=X^{o(1)}, the normalized prime sum is Gaussian independently of the full marked two-power Selmer tower. Under elliptic RH the shifted laws, central upper tails and a quarter-Gaussian lower bound for odd derivative intervals follow. The central joint laws are equivalent to one sign-averaged upper estimate on O(log L) translated prime bands. This estimate and the shrinking ratio limit remain open. The half-support laws alone permit sharp nonzero ratio losses. At even sign the three-quarter test reduces to two and three factors under elliptic RH. The upper bound 11/6 needed for a factor 1/12 remains open. Reflection models have an excess even strictly inside the band.
 - At 431 the first pairings on all even subproducts have the affine law (1) on the induced kernels, including an odd sum on the Petersen graph. Given six active pair groups in the growing-base limit, the four-prime twist has independent uniform forms on successive radicals. With all pairs active and every earlier form zero, the level h entries are independent uniform degree-at-most-h functions across pairs on the even extra subsets. The five-vertex four-term sum becomes fair at the second pairing. The integral law for general histories is conjectural.
 - The Gaussian two-neighbour comparison cancels for a cofactor tested through exp((log X)^beta) with 1-a<beta<1. The balanced range (B1) can be removed from (D5), including P comparable to Q through U<=X^(108/107-sigma) for fixed sigma>0. Cancellation on the complement (B3) remains open. For Erdős #675 a vanishing fraction of missed positives suffices on the prescribed split progression. Chen’s covering estimate gives a conditional lower bound for partial returns that falls short of this criterion.
+- In genus two, 3-spin gives the full rational compact-type presentation for all n. On stable spaces the joint Chow and cohomology equality holds exactly outside 9≤d≤n−5. The stable counterexamples concern cohomology and do not decide Chow-only completeness in that interval.
 
 Tracked obligations (computed states):
 
@@ -4818,5 +4821,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [For all sufficiently large p, does every primitive old open in the finite list at 61 and 8689 admit a rational chart point reducing into the supported orbit at p?](HECKE_KUMMER_SIMULTANEOUS.md) — GAP-ARITH-HECKE-KUMMER-431-INITIALIZATION
 - **mathematical / open:** [Can both complete diagonals at 61 and 8689 and infinity be combined with all finite sets of sufficiently large additional primes, with a single cutoff and no order condition?](HECKE_KUMMER_SIMULTANEOUS.md) — GAP-ARITH-HECKE-KUMMER-431-COFINITE-SIMULTANEOUS
 - **verification / open:** [Audit the cyclic fibre sieve, scalar and nodal actions, prescribed graph signs, translated jets, the origin auxiliary curve and the passive preimages in both simultaneous theorems.](HECKE_KUMMER_SIMULTANEOUS.md) — VERIFY-ARITH-HECKE-KUMMER-431-SIMULTANEOUS
+- **verification / open:** [Independently audit the genus-two 3-spin presentation, especially the separating tuple coefficient, Pfaffian correction, transport and stable weight range.](GENUS_TWO_PIXTON.md) — VERIFY-ARITH-GENUS-TWO-PIXTON
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.
