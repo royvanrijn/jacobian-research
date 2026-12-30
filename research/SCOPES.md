@@ -71573,7 +71573,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 437 open; 106 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 438 open; 106 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -72252,6 +72252,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** On the first opposite 431 plane, the ordinary two-part reads all heights on inert products. A modified theta minimum detects first-zero primes among three-cycles with the sharp split rate 3/8. The square-shift parity for the second bit is balanced on prime pairs. The individual prime law and unconditional finite governability remain open.
 
 **Authored scope assessment:** For a fixed nonedge a,b in P₁ at 431, including 13,137, let p in P₁ and q in P₃ run over [X,2X] with pq the only edge on the four vertices. The proportions stopping at one, stopping at two and surviving both tend unconditionally to 1/2, 1/4 and 1/4. The quarter law for Sha[2∞] ≅ (Z/4)² also holds by row outside O_δ(X^δ) moving p for every fixed 0<δ<1.
+
+**Authored scope assessment:** At −91, subset moments and a greedy construction give every ordered m-vertex second-pairing graph in one interval with O(m²) bits per prime by averaged Chebotarev, or 4m+2 log₂ m+O(1) using the imported Dedekind ERH theorem. Absence can also be prescribed. The necessary leading coefficients are at least 2√2−2 for binary patterns and strictly above 19/20 for ternary patterns. The actual optima remain open.
 
 **Authored scope assessment:** With four transposition factors at 431 and an old nonedge a,b, the second stopping event and survival past it each have relative upper density at least 1/64 except possibly at one third vertex per first type. At least two of 73,181,193 work for 13,137. The individual spin formula gives density 1/4 at r=2 under the short character sum conjecture, including for 181. Unconditional infinitude there remains open.
 
@@ -117107,6 +117109,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof with the integral model and reduction in Section 9. The base here is −91. A surviving pair need not have finite stopping height.
 
+### ARITH-HECKE-FOUR-QUADRATIC-BITS
+
+[Ordered second-pairing graphs in quadratic prime bit length](arithmetic/HECKE_FOUR_UNIVERSALITY.md)
+
+**Exact scope:** At −91 on either type U, removing O(X^(1/3)) vertices gives the three discrepancies (4) with η=exp(−c√log X). Every labelled ternary m-pattern occurs in increasing order for X≥exp(Cm²) in (X,2X]. Relative list counts obey (7). Matched rectangular arrays have the same existence bound with m the larger dimension and constants depending on the base.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the averaged Chebotarev input with one common deletion. The assertion includes the all-present graph of Corollary 7. No individual row law is assumed.
+
+### ARITH-HECKE-FOUR-LINEAR-BITS
+
+[Every ordered second-pairing graph with at most 4m + 2 log₂ m + O(1) bits per prime](arithmetic/HECKE_FOUR_UNIVERSALITY.md)
+
+**Exact scope:** At −91 on either type U, all three discrepancies (4) hold without deletion with η=(log X)/√X. For X≥C16^m m² the same interval (X,2X] contains every labelled ternary m-pattern in prime order. This includes every binary graph with nonedges surviving both forms. Relative counts satisfy (7). The rectangular existence bound uses m=max(r,s) on any fixed matched base.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the imported Dedekind ERH theorem. Checked tent normalization, common averaging measure, diagonal terms, adaptive candidate sets and the two geometric sums. No formal replay or claim of sharpness for the arithmetic host.
+
+### ARITH-HECKE-FOUR-BIT-LOWER-BOUNDS
+
+[Arithmetic obstructions to short prime encodings of second-pairing graphs](arithmetic/HECKE_FOUR_UNIVERSALITY.md)
+
+**Exact scope:** For increasing labelled primes at −91 the all-present bit cap is at least (2√2−2)m+(4−2√2)log₂ m−O(1). For all ternary patterns the liminf of the cap divided by m exceeds 19/20. Both leading lower bounds persist without ordering, even allowing either type per graph.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The weighted extension bound uses only incidence parities and the imported ERH theorem. The two integer comparisons for H and Q/H were checked with Python 3.12.3 exact integer powers. The count does not determine the arithmetic optimum.
+
 ### ARITH-HECKE-FOUR-SPIN
 
 [The individual second sign at four factors by opposite residue tests](arithmetic/HECKE_FOUR_SPIN.md)
@@ -130539,6 +130583,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-BUZZARD-MAXIMUM-DEGREE** (mathematical; open): Determine the optimal growth of the running maximum of the full local degree over level-one forms up to weight X. QF5 gives an exact staircase only for the degree of the normalized a₂ residue.
 - **GAP-ARITH-BUZZARD-AVERAGE-DEGREE-LAW** (mathematical; open): Determine convergence of the distribution of full local degrees over level-one forms after weight averaging or along dyadically convergent weight sequences at fixed e. QF6 gives tightness and solves these problems for the normalized a₂ residue degree.
 - **GAP-ARITH-HECKE-FOUR-181** (mathematical; open): With a=13, b=137 and p=181 fixed, prove infinitely many q in the row missing a,b and meeting p with c(abpq) equal to 16 modulo 32. More generally, is the relative natural density of stopping at r equal to 2^(-r) for every positive r?
+- **GAP-ARITH-HECKE-FOUR-OPTIMAL-BITS** (mathematical; open): Determine the optimal leading coefficients limsup b₂(m)/m and limsup b₃(m)/m for increasing vertex primes at −91. Does each equal one? The coefficient 4 for continuing quarter-sized choices under (4) alone need not be optimal for arithmetic embeddings.
 
 Tracked obligations from the catalogue:
 
@@ -130905,6 +130950,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-BUZZARD-MAXIMUM-DEGREE — mathematical; open.** [Determine the optimal growth of the running maximum of the full local degree over level-one forms up to weight X. QF5 gives an exact staircase only for the degree of the normalized a₂ residue.](arithmetic/BUZZARD_FIELD_DENSITY.md)
 - **GAP-ARITH-BUZZARD-AVERAGE-DEGREE-LAW — mathematical; open.** [Determine convergence of the distribution of full local degrees over level-one forms after weight averaging or along dyadically convergent weight sequences at fixed e. QF6 gives tightness and solves these problems for the normalized a₂ residue degree.](arithmetic/BUZZARD_FIELD_DENSITY.md)
 - **GAP-ARITH-HECKE-FOUR-181 — mathematical; open.** [With a=13, b=137 and p=181 fixed, prove infinitely many q in the row missing a,b and meeting p with c(abpq) equal to 16 modulo 32. More generally, is the relative natural density of stopping at r equal to 2^(-r) for every positive r?](arithmetic/HECKE_FIXED_FOUR.md)
+- **GAP-ARITH-HECKE-FOUR-OPTIMAL-BITS — mathematical; open.** [Determine the optimal leading coefficients limsup b₂(m)/m and limsup b₃(m)/m for increasing vertex primes at −91. Does each equal one? The coefficient 4 for continuing quarter-sized choices under (4) alone need not be optimal for arithmetic embeddings.](arithmetic/HECKE_FOUR_UNIVERSALITY.md)
 
 ## Combinatorics
 

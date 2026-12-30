@@ -3206,6 +3206,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Nearly uniform second-pairing frequencies on every finite subset of one sequence | Internal result | proved | [Source](HECKE_FIXED_FOUR.md) |
 | Conditional uniform absolute bits on any successful four-prime star | Internal result | conditional | [Source](HECKE_FIXED_FOUR.md) |
 | Every countable graph from the second pairing on twists by −7·13·pᵢpⱼ | Internal result | proved | [Source](HECKE_FIXED_FOUR.md) |
+| Ordered second-pairing graphs in quadratic prime bit length | Internal result | proved | [Source](HECKE_FOUR_UNIVERSALITY.md) |
+| Every ordered second-pairing graph with at most 4m + 2 log₂ m + O(1) bits per prime | Internal result | proved | [Source](HECKE_FOUR_UNIVERSALITY.md) |
+| Arithmetic obstructions to short prime encodings of second-pairing graphs | Internal result | proved | [Source](HECKE_FOUR_UNIVERSALITY.md) |
 | The individual second sign at four factors by opposite residue tests | Internal result | proved | [Source](HECKE_FOUR_SPIN.md) |
 | Conditional density one quarter for the second stop at 13,137,181 | Internal result | conditional | [Source](HECKE_FOUR_SPIN.md) |
 | A large character sum alternative at every long length for the fixed four-prime row | Internal result | proved | [Source](HECKE_FOUR_SPIN.md) |
@@ -3890,7 +3893,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Optimal number of pair-direction counts modulo 11 and 121 | Internal result | proved | [Source](LEHMER_FIVE_SQUARES.md) |
 | Conditional variation of the five-square test at every fixed depth | Internal result | proved | [Source](LEHMER_FIVE_SQUARES.md) |
 
-**Computed obligations:** 439 unresolved; 108 resolved within their exact scope.
+**Computed obligations:** 440 unresolved; 108 resolved within their exact scope.
 
 
 Scope limits:
@@ -4234,6 +4237,7 @@ Scope limits:
 - At 431 an isolated edge keeps the Selmer classes on the fixed vertices. The next coefficient bits on all old nonedges are independent and uniform in the row. At each fixed height H, with 2H−1 extra fixed transposition primes and one varying prime, all assignments of paired two-primary groups through exponent 2^H occur with positive upper density. The approximation to the higher law uses common subsequences of cutoffs. The bare two-prime row is separate.
 - On the first opposite 431 plane, the ordinary two-part reads all heights on inert products. A modified theta minimum detects first-zero primes among three-cycles with the sharp split rate 3/8. The square-shift parity for the second bit is balanced on prime pairs. The individual prime law and unconditional finite governability remain open.
 - For a fixed nonedge a,b in P₁ at 431, including 13,137, let p in P₁ and q in P₃ run over [X,2X] with pq the only edge on the four vertices. The proportions stopping at one, stopping at two and surviving both tend unconditionally to 1/2, 1/4 and 1/4. The quarter law for Sha[2∞] ≅ (Z/4)² also holds by row outside O_δ(X^δ) moving p for every fixed 0<δ<1.
+- At −91, subset moments and a greedy construction give every ordered m-vertex second-pairing graph in one interval with O(m²) bits per prime by averaged Chebotarev, or 4m+2 log₂ m+O(1) using the imported Dedekind ERH theorem. Absence can also be prescribed. The necessary leading coefficients are at least 2√2−2 for binary patterns and strictly above 19/20 for ternary patterns. The actual optima remain open.
 - With four transposition factors at 431 and an old nonedge a,b, the second stopping event and survival past it each have relative upper density at least 1/64 except possibly at one third vertex per first type. At least two of 73,181,193 work for 13,137. The individual spin formula gives density 1/4 at r=2 under the short character sum conjecture, including for 181. Unconditional infinitude there remains open.
 - At 431, for the nonedge 13,137 and any other nonedge in P₁, one infinite sequence supports every finite second-pairing word with a shared varying prime. Two increasing sequences realize any countable binary matrix. A stop gives rank zero and two-primary group (ℤ/4)². Survival allows a zero coefficient. Near-uniform absolute frequencies hold along common subsequences on a selected sequence. The base −91 gives every countable graph on one sequence.
 - The four-prime second pairing encodes all countable binary matrices throughout the height construction. Selecting between each base and its −7 twist also gives every countable graph on one sequence for a positive lower proportion by height. Only the normalized central valuations use a general BSD input. A zero bit allows a zero central value.
@@ -4605,5 +4609,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Determine the optimal growth of the running maximum of the full local degree over level-one forms up to weight X. QF5 gives an exact staircase only for the degree of the normalized a₂ residue.](BUZZARD_FIELD_DENSITY.md) — GAP-ARITH-BUZZARD-MAXIMUM-DEGREE
 - **mathematical / open:** [Determine convergence of the distribution of full local degrees over level-one forms after weight averaging or along dyadically convergent weight sequences at fixed e. QF6 gives tightness and solves these problems for the normalized a₂ residue degree.](BUZZARD_FIELD_DENSITY.md) — GAP-ARITH-BUZZARD-AVERAGE-DEGREE-LAW
 - **mathematical / open:** [With a=13, b=137 and p=181 fixed, prove infinitely many q in the row missing a,b and meeting p with c(abpq) equal to 16 modulo 32. More generally, is the relative natural density of stopping at r equal to 2^(-r) for every positive r?](HECKE_FIXED_FOUR.md) — GAP-ARITH-HECKE-FOUR-181
+- **mathematical / open:** [Determine the optimal leading coefficients limsup b₂(m)/m and limsup b₃(m)/m for increasing vertex primes at −91. Does each equal one? The coefficient 4 for continuing quarter-sized choices under (4) alone need not be optimal for arithmetic embeddings.](HECKE_FOUR_UNIVERSALITY.md) — GAP-ARITH-HECKE-FOUR-OPTIMAL-BITS
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

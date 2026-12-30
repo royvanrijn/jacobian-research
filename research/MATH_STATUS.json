@@ -170783,6 +170783,119 @@
           ]
         },
         {
+          "id": "ARITH-HECKE-FOUR-QUADRATIC-BITS",
+          "title": "Ordered second-pairing graphs in quadratic prime bit length",
+          "state": "proved",
+          "scope": "At −91 on either type U, removing O(X^(1/3)) vertices gives the three discrepancies (4) with η=exp(−c√log X). Every labelled ternary m-pattern occurs in increasing order for X≥exp(Cm²) in (X,2X]. Relative list counts obey (7). Matched rectangular arrays have the same existence bound with m the larger dimension and constants depending on the base.",
+          "canonical_source": "arithmetic/HECKE_FOUR_UNIVERSALITY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Uses the averaged Chebotarev input with one common deletion. The assertion includes the all-present graph of Corollary 7. No individual row law is assumed.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FOUR_UNIVERSALITY.md",
+              "sha256": "7983f29b16a728193fea21fbe3beb44f7f084a14c64d59ef8839a191c62344f3",
+              "locator": "Theorem 1 first part, Sections 2–4 with the averaged estimate"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Sufficient maximum prime length",
+              "domain": "Increasing primes in either fixed type U at −91, every three-colour pattern on m labelled vertices, m tending to infinity",
+              "sense": "upper",
+              "expression": "O(m²) via averaged Chebotarev",
+              "units": "bits per prime"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-FOUR-LINEAR-BITS",
+          "title": "Every ordered second-pairing graph with at most 4m + 2 log₂ m + O(1) bits per prime",
+          "state": "proved",
+          "scope": "At −91 on either type U, all three discrepancies (4) hold without deletion with η=(log X)/√X. For X≥C16^m m² the same interval (X,2X] contains every labelled ternary m-pattern in prime order. This includes every binary graph with nonedges surviving both forms. Relative counts satisfy (7). The rectangular existence bound uses m=max(r,s) on any fixed matched base.",
+          "canonical_source": "arithmetic/HECKE_FOUR_UNIVERSALITY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Uses the imported Dedekind ERH theorem. Checked tent normalization, common averaging measure, diagonal terms, adaptive candidate sets and the two geometric sums. No formal replay or claim of sharpness for the arithmetic host.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FOUR_UNIVERSALITY.md",
+              "sha256": "7983f29b16a728193fea21fbe3beb44f7f084a14c64d59ef8839a191c62344f3",
+              "locator": "Theorem 1 second part, Sections 2–4 with the Dedekind ERH estimate"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Sufficient maximum prime length",
+              "domain": "Increasing primes in either fixed type U at −91, every three-colour pattern on m labelled vertices, m tending to infinity",
+              "sense": "upper",
+              "expression": "4m + 2 log₂ m + O(1)",
+              "units": "bits per prime"
+            },
+            {
+              "quantity": "Sufficient maximum prime length",
+              "domain": "Increasing primes in either fixed type U at −91, all labelled m-vertex graphs with every pair incident, m tending to infinity",
+              "sense": "upper",
+              "expression": "4m + 2 log₂ m + O(1)",
+              "units": "bits per prime"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-FOUR-BIT-LOWER-BOUNDS",
+          "title": "Arithmetic obstructions to short prime encodings of second-pairing graphs",
+          "state": "proved",
+          "scope": "For increasing labelled primes at −91 the all-present bit cap is at least (2√2−2)m+(4−2√2)log₂ m−O(1). For all ternary patterns the liminf of the cap divided by m exceeds 19/20. Both leading lower bounds persist without ordering, even allowing either type per graph.",
+          "canonical_source": "arithmetic/HECKE_FOUR_UNIVERSALITY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "The weighted extension bound uses only incidence parities and the imported ERH theorem. The two integer comparisons for H and Q/H were checked with Python 3.12.3 exact integer powers. The count does not determine the arithmetic optimum.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FOUR_UNIVERSALITY.md",
+              "sha256": "7983f29b16a728193fea21fbe3beb44f7f084a14c64d59ef8839a191c62344f3",
+              "locator": "Section 5, Proposition 4, equations (8)–(10)"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Necessary maximum prime length",
+              "domain": "Increasing primes in either fixed type U at −91, all labelled m-vertex graphs with every pair incident, m tending to infinity",
+              "sense": "lower",
+              "expression": "(2√2−2)m + (4−2√2)log₂ m − O(1)",
+              "units": "bits per prime"
+            },
+            {
+              "quantity": "Liminf of necessary maximum prime length divided by m",
+              "domain": "Increasing primes in either fixed type U at −91, every three-colour pattern on m labelled vertices, m tending to infinity",
+              "sense": "lower",
+              "expression": "strictly greater than 19/20",
+              "units": "bits per prime per vertex"
+            }
+          ]
+        },
+        {
           "checker": "arithmetic/hecke-slice-profiles/replay/check_four_spin.py",
           "artifact_hash": "sha256:dcdd44e5187648b969a7164024bd8b803deca2b3edbd9283f793e9536473200a",
           "independent_replay": false,
@@ -193379,6 +193492,12 @@
           "kind": "mathematical",
           "question": "With a=13, b=137 and p=181 fixed, prove infinitely many q in the row missing a,b and meeting p with c(abpq) equal to 16 modulo 32. More generally, is the relative natural density of stopping at r equal to 2^(-r) for every positive r?",
           "source": "arithmetic/HECKE_FIXED_FOUR.md"
+        },
+        {
+          "node": "GAP-ARITH-HECKE-FOUR-OPTIMAL-BITS",
+          "kind": "mathematical",
+          "question": "Determine the optimal leading coefficients limsup b₂(m)/m and limsup b₃(m)/m for increasing vertex primes at −91. Does each equal one? The coefficient 4 for continuing quarter-sized choices under (4) alone need not be optimal for arithmetic embeddings.",
+          "source": "arithmetic/HECKE_FOUR_UNIVERSALITY.md"
         }
       ],
       "scope_notes": [
@@ -193721,6 +193840,7 @@
         "At 431 an isolated edge keeps the Selmer classes on the fixed vertices. The next coefficient bits on all old nonedges are independent and uniform in the row. At each fixed height H, with 2H−1 extra fixed transposition primes and one varying prime, all assignments of paired two-primary groups through exponent 2^H occur with positive upper density. The approximation to the higher law uses common subsequences of cutoffs. The bare two-prime row is separate.",
         "On the first opposite 431 plane, the ordinary two-part reads all heights on inert products. A modified theta minimum detects first-zero primes among three-cycles with the sharp split rate 3/8. The square-shift parity for the second bit is balanced on prime pairs. The individual prime law and unconditional finite governability remain open.",
         "For a fixed nonedge a,b in P₁ at 431, including 13,137, let p in P₁ and q in P₃ run over [X,2X] with pq the only edge on the four vertices. The proportions stopping at one, stopping at two and surviving both tend unconditionally to 1/2, 1/4 and 1/4. The quarter law for Sha[2∞] ≅ (Z/4)² also holds by row outside O_δ(X^δ) moving p for every fixed 0<δ<1.",
+        "At −91, subset moments and a greedy construction give every ordered m-vertex second-pairing graph in one interval with O(m²) bits per prime by averaged Chebotarev, or 4m+2 log₂ m+O(1) using the imported Dedekind ERH theorem. Absence can also be prescribed. The necessary leading coefficients are at least 2√2−2 for binary patterns and strictly above 19/20 for ternary patterns. The actual optima remain open.",
         "With four transposition factors at 431 and an old nonedge a,b, the second stopping event and survival past it each have relative upper density at least 1/64 except possibly at one third vertex per first type. At least two of 73,181,193 work for 13,137. The individual spin formula gives density 1/4 at r=2 under the short character sum conjecture, including for 181. Unconditional infinitude there remains open.",
         "At 431, for the nonedge 13,137 and any other nonedge in P₁, one infinite sequence supports every finite second-pairing word with a shared varying prime. Two increasing sequences realize any countable binary matrix. A stop gives rank zero and two-primary group (ℤ/4)². Survival allows a zero coefficient. Near-uniform absolute frequencies hold along common subsequences on a selected sequence. The base −91 gives every countable graph on one sequence.",
         "The four-prime second pairing encodes all countable binary matrices throughout the height construction. Selecting between each base and its −7 twist also gives every countable graph on one sequence for a positive lower proportion by height. Only the normalized central valuations use a general BSD input. A zero bit allows a zero central value.",
@@ -194274,7 +194394,8 @@
         "GAP-ARITH-BUZZARD-RAMIFICATION",
         "GAP-ARITH-BUZZARD-MAXIMUM-DEGREE",
         "GAP-ARITH-BUZZARD-AVERAGE-DEGREE-LAW",
-        "GAP-ARITH-HECKE-FOUR-181"
+        "GAP-ARITH-HECKE-FOUR-181",
+        "GAP-ARITH-HECKE-FOUR-OPTIMAL-BITS"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -570815,6 +570936,109 @@
         "next_action": "Show that the forward and reverse symbol product (1) is +1 infinitely often in the ray class at 487. Alternatively, rule out the large character sum counts (10) along an unbounded sequence of lengths. The individual density 1/4 is conditional."
       },
       {
+        "id": "EXT-GRENIE-MOLTENI-INTEGRATED-CLASS",
+        "title": "Integrated Chebotarev formula and absolute zero sum",
+        "scope": "Grenié–Molteni, arXiv:1906.01994v2, §2, Lemmas 3.2 and 3.4–3.5 and p. 8. For one class in a bounded-degree Galois field over Q the scaled integrated prime-power sum is x²/2 plus an affine term, a phased Dedekind zero sum and O(x log x). Under Dedekind ERH the absolute sum of 1/|ρ(ρ+1)| is O(log(2D)).",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_FOUR_UNIVERSALITY.md",
+            "sha256": "7983f29b16a728193fea21fbe3beb44f7f084a14c64d59ef8839a191c62344f3",
+            "locator": "Section 2, formula before taking the second difference for (3)"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "SRC-HECKE-FOUR-ONE-SET-TESTS",
+        "title": "Bounded comparison fields for one prime set at −91",
+        "scope": "On either type U, all tests in (2) on at most three old vertices have the stated conditional group means in fields of bounded degree with finite ramification confined to 2, 7, 13, 431 and those vertices. The same test bounds hold in both directions for the two matched sets at an old nonedge in P₁ with the corresponding fixed support.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_FOUR_UNIVERSALITY.md",
+            "sha256": "7983f29b16a728193fea21fbe3beb44f7f084a14c64d59ef8839a191c62344f3",
+            "locator": "Sections 1–2 through (2) and the four transfer checks, and Section 3 on the two directions"
+          },
+          {
+            "path": "arithmetic/HECKE_FIXED_FOUR.md",
+            "sha256": "a6700aab60a1042daac7a3a374223eb8d749c47350a1fd9f4859478c0069f4a0",
+            "locator": "Sections 2–4 and 7–9, comparisons, reversal and Corollary 7"
+          },
+          {
+            "path": "arithmetic/HECKE_FOUR_QUARTER.md",
+            "sha256": "1585e5c5e678cf143f10a1f9f228cfa612e9bbd811f3e9c3542f3db4193af3e7",
+            "locator": "Section 3, field construction in Lemma 2"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "SRC-HECKE-FOUR-COLOUR-EMBEDDING",
+        "title": "Greedy embeddings and relative counts for three colours from subset moments",
+        "scope": "For the palette (1/2,1/4,1/4) under the first moment inequality in (4), every subset of size L satisfying (6) contains every ordered m-pattern. For lists of sizes at least L2^(i−m)/4, relative count error is O(4^m√N/L + 2^m√(Nη/L)) when this parameter is small. The bipartite greedy argument uses the two directional estimates.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_FOUR_UNIVERSALITY.md",
+            "sha256": "7983f29b16a728193fea21fbe3beb44f7f084a14c64d59ef8839a191c62344f3",
+            "locator": "Sections 3–4, from (4) to Proposition 3 including (5)–(7)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "SRC-HECKE-FOUR-PREFIX-BARRIER",
+        "title": "Limit of a guarantee for continuing an all-stop prefix",
+        "scope": "With abstract moment bound (4) at η=N^(−1/2), exact quarter splits down to √N common vertices can leave no two-vertex all-stop continuation. Without the recolouring the same family satisfies the bound at η=0 and has all-stop clique size at most (log₂ N)/2+1. The independent model has coefficient one. Neither model supplies an arithmetic necessity.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_FOUR_UNIVERSALITY.md",
+            "sha256": "7983f29b16a728193fea21fbe3beb44f7f084a14c64d59ef8839a191c62344f3",
+            "locator": "Section 6, Proposition 5, Gram matrix bound and independent model"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "GAP-ARITH-HECKE-FOUR-OPTIMAL-BITS",
+        "title": "Optimal prime bit lengths for ordered second-pairing patterns",
+        "scope": "Determine the optimal leading coefficients limsup b₂(m)/m and limsup b₃(m)/m for increasing vertex primes at −91. Does each equal one? The coefficient 4 for continuing quarter-sized choices under (4) alone need not be optimal for arithmetic embeddings.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "mathematical_obligation",
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_FOUR_UNIVERSALITY.md",
+            "sha256": "7983f29b16a728193fea21fbe3beb44f7f084a14c64d59ef8839a191c62344f3",
+            "locator": "Sections 1 and 5–6, (1), Proposition 5 and the open question"
+          }
+        ],
+        "next_action": "Control common extensions averaged over embeddings of a shorter pattern. A pointwise guarantee from (4) alone has the prefix obstruction in Section 6."
+      },
+      {
         "topic": "arithmetic",
         "dependency_coverage": "partial",
         "id": "EXT-OKAF-SIXTH-SPECTRAL-INPUTS",
@@ -879237,6 +879461,81 @@
         "assessment": "The point (65,1339) is nonzero modulo doubling by reduction at two. The base pairing vanishes, so both vertex sets can coincide. Apply the finite deletion argument and extend one vertex at a time."
       },
       {
+        "id": "RULE-SRC-HECKE-FOUR-ONE-SET-TESTS",
+        "premises": [
+          "ARITH-HECKE-FOUR-PAIR-GRAPH",
+          "ARITH-HECKE-FOUR-TRANSLATIONS",
+          "ARITH-HECKE-FOUR-COMPARISON",
+          "ARITH-HECKE-FOUR-UNIVERSAL",
+          "ARITH-UBC-PAIRING-ROW",
+          "ARITH-HECKE-RADO-SELMER",
+          "EXT-HECKE-RADO-UNCHANGED-PLACES"
+        ],
+        "conclusion": "SRC-HECKE-FOUR-ONE-SET-TESTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_FOUR_UNIVERSALITY.md",
+          "sha256": "7983f29b16a728193fea21fbe3beb44f7f084a14c64d59ef8839a191c62344f3",
+          "locator": "Section 2, (2) and the local and field checks, with the rectangular transfer in Section 3"
+        },
+        "assessment": "Use the signed base, the unchanged multiplicative Kummer line at 431 and translations on a star. Only square classes and a bounded list of cocycles and primitives enter the fields."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-FOUR-QUADRATIC-BITS",
+        "premises": [
+          "SRC-HECKE-FOUR-ONE-SET-TESTS",
+          "SRC-HECKE-FOUR-COLOUR-EMBEDDING",
+          "EXT-HECKE-FAITHFUL-ARTIN",
+          "EXT-HECKE-AVERAGED-CHEBOTAREV"
+        ],
+        "conclusion": "ARITH-HECKE-FOUR-QUADRATIC-BITS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_FOUR_UNIVERSALITY.md",
+          "sha256": "7983f29b16a728193fea21fbe3beb44f7f084a14c64d59ef8839a191c62344f3",
+          "locator": "Sections 2–4, averaged estimate, Lemma 2, Theorem 1 and Proposition 3"
+        },
+        "assessment": "Remove moving ramification of bad fields, bound subset moments using the two star products and apply the geometric block construction."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-FOUR-LINEAR-BITS",
+        "premises": [
+          "SRC-HECKE-FOUR-ONE-SET-TESTS",
+          "SRC-HECKE-FOUR-COLOUR-EMBEDDING",
+          "EXT-CM-OAI-DEDEKIND-ERH",
+          "EXT-COMB-GRENIE-MOLTENI-CHEBOTAREV",
+          "EXT-GRENIE-MOLTENI-INTEGRATED-CLASS"
+        ],
+        "conclusion": "ARITH-HECKE-FOUR-LINEAR-BITS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_FOUR_UNIVERSALITY.md",
+          "sha256": "7983f29b16a728193fea21fbe3beb44f7f084a14c64d59ef8839a191c62344f3",
+          "locator": "Sections 2–4, (2)–(7), Theorem 1 and Proposition 3"
+        },
+        "assessment": "The ERH zero sum and second difference majorize nonnegative moments on the full dyadic interval. Shrinking tolerances and geometric blocks preserve the logarithmic correction."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-FOUR-BIT-LOWER-BOUNDS",
+        "premises": [
+          "COMB-THETA-PARITY-FIELDS",
+          "EXT-CM-OAI-DEDEKIND-ERH",
+          "EXT-GRENIE-MOLTENI-INTEGRATED-CLASS"
+        ],
+        "conclusion": "ARITH-HECKE-FOUR-BIT-LOWER-BOUNDS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_FOUR_UNIVERSALITY.md",
+          "sha256": "7983f29b16a728193fea21fbe3beb44f7f084a14c64d59ef8839a191c62344f3",
+          "locator": "Section 5, Proposition 4 and Section 2, second difference (3)"
+        },
+        "assessment": "For a bounded bit cap larger than a fixed multiple of m the lower bounds are immediate. Otherwise majorize extensions by the degree-48 parity fields. Count cliques for binary assignments and use nonnegative sphere correlations for three colours."
+      },
+      {
         "id": "RULE-ARITH-HECKE-FOUR-EXCEPTIONS",
         "premises": [
           "ARITH-HECKE-FOUR-COMPARISON",
@@ -991462,6 +991761,16 @@
                 "EXT-CM-OAI-DEDEKIND-ERH",
                 "ARITH-HECKE-KUMMER-431-FOUR-FACTORS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_FOUR_UNIVERSALITY.md",
+              "locator": "Section 2, Dedekind ERH estimate, Theorem 1.1 at 0a7d702ba75d for ζ_L",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CM-OAI-DEDEKIND-ERH",
+                "ARITH-HECKE-FOUR-LINEAR-BITS",
+                "ARITH-HECKE-FOUR-BIT-LOWER-BOUNDS"
+              ]
             }
           ]
         },
@@ -1009756,6 +1010065,15 @@
               "nodes": [
                 "ARITH-K3-CHEBOTAREV-EXCLUSIONS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_FOUR_UNIVERSALITY.md",
+              "locator": "Section 2, raw class-count error by Corollary 1.2 before smoothing",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-COMB-GRENIE-MOLTENI-CHEBOTAREV",
+                "ARITH-HECKE-FOUR-LINEAR-BITS"
+              ]
             }
           ]
         },
@@ -1009764,7 +1010082,8 @@
           "title": "Conditional upper bound for the k-th prime ideal with given Artin symbol",
           "citation": "L. Grenié and G. Molteni, arXiv:1906.01994v2, theorem on p. 2.",
           "urls": [
-            "https://arxiv.org/pdf/1906.01994#page=2"
+            "https://arxiv.org/pdf/1906.01994#page=2",
+            "https://arxiv.org/pdf/1906.01994#page=8"
           ],
           "resource_type": "paper",
           "uses": [
@@ -1009786,10 +1010105,20 @@
                 "ARITH-K3-FINITE-TRACE-COMPARISON",
                 "ARITH-K3-SHORT-OBSERVATIONS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_FOUR_UNIVERSALITY.md",
+              "locator": "Section 2, (3) using §2, Lemmas 3.2 and 3.4–3.5 and §4, p. 8, and Section 5, (8)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-GRENIE-MOLTENI-INTEGRATED-CLASS",
+                "ARITH-HECKE-FOUR-LINEAR-BITS",
+                "ARITH-HECKE-FOUR-BIT-LOWER-BOUNDS"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked the unramified prime count on p. 1, the theorem on p. 2, the removal of prime powers and ramified contributions in (4.2)–(4.4) and the threshold argument on pp. 9–10. PDF SHA-256 ab0f51c854a41471f92418d09b680458b19f1871981ccb5d380260f21a7b2bb9."
+          "verification_basis": "Checked the unramified prime count on p. 1, the theorem on p. 2, the removal of prime powers and ramified contributions in (4.2)–(4.4) and the threshold argument on pp. 9–10. PDF SHA-256 ab0f51c854a41471f92418d09b680458b19f1871981ccb5d380260f21a7b2bb9. For the tent weight checked §2, Lemmas 3.2 and 3.4–3.5, and the integrated identity on p. 8 against the same v2 digest."
         },
         {
           "id": "REF-KADIRI-WONG-LEAST-PRIME",
@@ -1011058,6 +1011387,16 @@
                 "EXT-HECKE-FAITHFUL-ARTIN",
                 "EXT-HECKE-AVERAGED-CHEBOTAREV",
                 "ARITH-HECKE-FOUR-UNIFORM"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_FOUR_UNIVERSALITY.md",
+              "locator": "Section 2, averaged estimate using Theorems 1.9 and 6.7 and the fixed exceptional subfields",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-FAITHFUL-ARTIN",
+                "EXT-HECKE-AVERAGED-CHEBOTAREV",
+                "ARITH-HECKE-FOUR-QUADRATIC-BITS"
               ]
             }
           ]
@@ -1034075,6 +1034414,69 @@
               ]
             }
           ]
+        },
+        {
+          "id": "REF-ALON-INDUCED-UNIVERSAL",
+          "title": "Asymptotically optimal induced universal graphs",
+          "citation": "Noga Alon, Theorem 1.1.",
+          "urls": [
+            "https://web.math.princeton.edu/~nalon/PDFS/induniv5.pdf#page=2"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_FOUR_UNIVERSALITY.md",
+              "locator": "Section 1, unrestricted comparison",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-FOUR-BIT-LOWER-BOUNDS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked Theorem 1.1 for freely chosen hosts of all simple graphs, which has no incidence constraint."
+        },
+        {
+          "id": "REF-FOX-SUDAKOV-INDUCED-RAMSEY",
+          "title": "Induced Ramsey-type theorems",
+          "citation": "Jacob Fox and Benny Sudakov, Advances in Mathematics 219 (2008), 1771–1800, Lemma 5.1.",
+          "urls": [
+            "https://people.math.ethz.ch/~sudakovb/induced-ramsey.pdf#page=19"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_FOUR_UNIVERSALITY.md",
+              "locator": "Section 3, choice of candidate sets",
+              "role": "context",
+              "nodes": [
+                "SRC-HECKE-FOUR-COLOUR-EMBEDDING"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read Lemma 5.1 and the successive candidate set argument on pp. 1789–1790. Its target has two colours. The varying list sizes and three-colour estimates are proved here."
+        },
+        {
+          "id": "REF-KIRSHNER-SAMORODNITSKY-SPHERES",
+          "title": "A moment ratio bound for polynomials and some extremal properties of Krawchouk polynomials and Hamming spheres",
+          "citation": "Naomi Kirshner and Alex Samorodnitsky, arXiv:1909.11929v1, Corollary 1.9 and discussion.",
+          "urls": [
+            "https://arxiv.org/pdf/1909.11929#page=14"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_FOUR_UNIVERSALITY.md",
+              "locator": "Section 5, three-colour row weights",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-FOUR-BIT-LOWER-BOUNDS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the near-extremal sphere comparison for noise stability following Corollary 1.9. Only a direct count of pairs at a prescribed distance is used."
         }
       ],
       "internal_citations": [
@@ -1416385,6 +1416787,102 @@
               "title": "Lemma 2 (uniform prime averages).",
               "nodes": [
                 "ARITH-HECKE-FOUR-UNIFORM"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_FOUR_UNIVERSALITY.md",
+          "sha256": "7983f29b16a728193fea21fbe3beb44f7f084a14c64d59ef8839a191c62344f3",
+          "role": "proof",
+          "claims": [
+            "SRC-HECKE-FOUR-ONE-SET-TESTS",
+            "EXT-GRENIE-MOLTENI-INTEGRATED-CLASS",
+            "SRC-HECKE-FOUR-COLOUR-EMBEDDING",
+            "ARITH-HECKE-FOUR-QUADRATIC-BITS",
+            "ARITH-HECKE-FOUR-LINEAR-BITS",
+            "ARITH-HECKE-FOUR-BIT-LOWER-BOUNDS",
+            "SRC-HECKE-FOUR-PREFIX-BARRIER"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-FOUR-PAIR-GRAPH",
+            "ARITH-HECKE-FOUR-TRANSLATIONS",
+            "ARITH-HECKE-FOUR-COMPARISON",
+            "ARITH-HECKE-FOUR-UNIVERSAL",
+            "ARITH-UBC-PAIRING-ROW",
+            "ARITH-HECKE-RADO-SELMER",
+            "EXT-HECKE-RADO-UNCHANGED-PLACES",
+            "EXT-HECKE-FAITHFUL-ARTIN",
+            "EXT-HECKE-AVERAGED-CHEBOTAREV",
+            "EXT-CM-OAI-DEDEKIND-ERH",
+            "EXT-COMB-GRENIE-MOLTENI-CHEBOTAREV",
+            "COMB-THETA-PARITY-FIELDS"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-FOUR-OPTIMAL-BITS"
+          ],
+          "explanation": "Uniform bounded-list estimates give simultaneous discrepancies, ordered embeddings and counts. Incidence constraints give lower bounds. The abstract prefix obstruction leaves the arithmetic leading coefficients open.",
+          "statements": [
+            {
+              "locator": "Theorem 1 (Ordered universality).",
+              "kind": "theorem",
+              "line": 50,
+              "title": "Theorem 1 (Ordered universality).",
+              "nodes": [
+                "ARITH-HECKE-FOUR-QUADRATIC-BITS",
+                "ARITH-HECKE-FOUR-LINEAR-BITS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma 2 (Three simultaneous discrepancies).",
+              "kind": "lemma",
+              "line": 230,
+              "title": "Lemma 2 (Three simultaneous discrepancies).",
+              "nodes": [
+                "ARITH-HECKE-FOUR-QUADRATIC-BITS",
+                "ARITH-HECKE-FOUR-LINEAR-BITS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition 3 (Relative counts).",
+              "kind": "proposition",
+              "line": 338,
+              "title": "Proposition 3 (Relative counts).",
+              "nodes": [
+                "SRC-HECKE-FOUR-COLOUR-EMBEDDING"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition 4 (Arithmetic lower bounds).",
+              "kind": "proposition",
+              "line": 383,
+              "title": "Proposition 4 (Arithmetic lower bounds).",
+              "nodes": [
+                "ARITH-HECKE-FOUR-BIT-LOWER-BOUNDS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition 5 (An obstruction to continuing a prefix).",
+              "kind": "proposition",
+              "line": 510,
+              "title": "Proposition 5 (An obstruction to continuing a prefix).",
+              "nodes": [
+                "SRC-HECKE-FOUR-PREFIX-BARRIER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question (Optimal prime size).",
+              "kind": "open question",
+              "line": 572,
+              "title": "Open question (Optimal prime size).",
+              "nodes": [
+                "GAP-ARITH-HECKE-FOUR-OPTIMAL-BITS"
               ],
               "mapping_kind": "exact-statement"
             }
