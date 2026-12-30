@@ -1,0 +1,2439 @@
+\documentclass[11pt,reqno]{amsart}
+\ifdefined\pdftrailerid
+  \pdftrailerid{<\pdfmdfivesum file {main.tex}><\pdfmdfivesum file {main.tex}>}
+\fi
+\usepackage[hmargin=1.15in,vmargin=1.04in]{geometry}
+\usepackage{amssymb,booktabs}
+\usepackage[expansion=false]{microtype}
+\usepackage{xcolor}
+\definecolor{ink}{RGB}{19,67,103}
+\usepackage[colorlinks=true,allcolors=ink]{hyperref}
+\hypersetup{pdftitle={Prescribing Two-Primary Tate-Shafarevich Groups with One Varying Prime},pdfauthor={Roy van Rijn}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\F}{\mathbb F_2}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\PP}{\mathcal P}
+\newcommand{\Sel}{\operatorname{Sel}}
+\newcommand{\ur}{\mathrm{ur}}
+\newcommand{\Fr}{\mathrm{Fr}}
+\newcommand{\nr}{\operatorname{nrd}}
+\newcommand{\cok}{\operatorname{coker}}
+\newcommand{\ord}{\operatorname{ord}}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\Sha}{\operatorname{Sha}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\rad}{\operatorname{rad}}
+\numberwithin{equation}{section}
+\title[Two-primary groups with one varying prime]{Prescribing Two-Primary Tate--Shafarevich Groups with One Varying Prime}
+\author{Roy van Rijn}
+\subjclass[2020]{11G05, 11G40, 11R45, 11L40}
+\keywords{Quadratic twist, Selmer group, Cassels--Tate pairing, spin of prime ideals}
+\begin{document}
+\raggedbottom
+\begin{abstract}
+For an elliptic curve of conductor 431 we prescribe the full
+two-primary Tate--Shafarevich groups of several rank-zero twists
+by varying one common prime. Fix a height $H$ and the number
+of pairs of equal cyclic factors on each twist. One choice of
+auxiliary primes realizes every assignment of orders $2^r$,
+$1\le r\le H$, to those pairs. Each assignment occurs with positive upper prime
+density. The proof preserves marked Selmer groups over auxiliary
+fields and lowers the pairing index by an isogeny.
+On a specified four-prime row the first pairing is balanced.
+Given two nonadjacent primes in the
+Selmer graph, all but at most two admissible third primes give
+infinitely many twists with group $(\mathbb Z/4\mathbb Z)^2$.
+For an individual triple we express the second pairing by quadratic
+residue symbols in degree 96. A short character sum conjecture
+then gives relative density $1/4$ on the prescribed row.
+\end{abstract}
+\maketitle
+
+\section{One prime for several groups}
+
+How much of a Tate--Shafarevich group can we specify before
+choosing the last prime of a quadratic twist? Consider the curve
+\[
+ E\colon y^2+xy+y=x^3-x^2-9x-8,\qquad \Delta_E=-431.
+\]
+Write $E_D$ for its twist by $D$ and $\Sha_D$ for
+$\Sha(E_D/\Q)[2^\infty]$. Throughout, density among primes means
+natural density with denominator $\pi(X)$, and upper density uses
+the limsup of the same quotient. A relative density uses the count
+in the indicated prime set instead.
+
+\begin{theorem}\label{main}
+Fix $H\ge 1$ and nonnegative integers $m_1,\ldots,m_k$.
+There are pairwise coprime products $d_i$ of $2m_i$ distinct
+primes and a common product $P$ of $2H-1$ further distinct primes,
+all $1\bmod 4$, with the following property.
+For every assignment $1\le r_{ih}\le H$ a set of primes
+$q\equiv3\bmod4$ of positive upper density gives, for every $i$,
+\[
+ \operatorname{rank} E_{-d_iPq}(\Q)=0,\qquad
+ \Sha_{-d_iPq}\simeq
+ \bigoplus_{h=1}^{m_i}(\Z/2^{r_{ih}}\Z)^2 .
+\]
+All prime factors used have Legendre symbol $-1$ modulo $431$.
+\end{theorem}
+
+For example, take $H=2$ and $m_1=m_2=1$. We fix the seven
+primes dividing $d_1d_2P$ once. With those choices each of
+the four possible assignments of exponents two and four occurs
+infinitely often, including the two assignments with different
+groups. Theorem~\ref{history} also allows overlapping supports.
+It approximates a distribution on whole sequences of pairings
+along common cutoffs. The preparation depends on the height.
+There is no assertion of an unbounded exponent for a single
+choice of the fixed primes.
+
+\subsection{The four-factor question}
+Consider $D=-13\cdot137\cdot181\cdot q$.
+We select $q$ by three local tests on two-torsion classes.
+In graph terminology $q$ meets just $181$ among the three
+vertices. The two-Selmer group is then a fixed plane.
+Write $r$ for the first index at which its successive
+Cassels--Tate pairing is nonzero, allowing infinity. At finite
+$r$ the group is $(\Z/2^r\Z)^2$ and the rank is zero.
+If the entry on the surviving plane is a fair bit at each step given the earlier zeros, we obtain the prediction
+\[
+              \Pr(r=j)=2^{-j}\qquad(j\ge1)
+\]
+relative to this row. The first equality holds unconditionally.
+For the next one we obtain two different results.
+\begin{itemize}
+\item Keep $13,137$ and replace $181$ by an admissible third prime
+$p$. With at most one exception in each of two types, both
+$r=2$ and $r>2$ have relative upper density at least $1/64$
+(Theorem~\ref{exception}). At least two of $73,181,193$ work.
+\item Keep even the third prime. Theorem~\ref{symbol} expresses
+the individual second sign by a product of residue symbols.
+Under the short character sum hypothesis $C_{1728}$ this gives
+$\Pr(r=2)=1/4$ (Theorem~\ref{balance}).
+Theorem~\ref{alternative} quantifies how many large character sums
+would obstruct the predicted proportions even along a subsequence.
+\end{itemize}
+The unconditional infinitude of $r=2$ for the particular choice
+$181$ remains open here.
+
+\subsection{Why the last prime can suffice}
+A transposition on two-torsion has a fixed line. Consequently
+a new prime can contribute a new Selmer class. We put the new
+primes in pairs, with one edge inside each pair. The two new
+ramification coordinates then eliminate one another. The old
+classes vanish locally at the moving prime, which permits a
+first-pairing calculation using only their Frobenius values and
+a primitive of a cup product.
+
+Higher pairings involve lifts which themselves vary with the
+prime. To avoid fixing those lifts we compare two choices for
+an earlier prime. A sum and difference isogeny expresses the
+sum of two pairing entries as a single entry one level lower
+on a Weil restriction. Its Selmer group can be larger.
+Lemma~\ref{edge} makes all later choices preserve that larger
+space as well. After repeated comparisons a commutator changes
+the desired sign and fixes every selection condition. The
+weighted estimate of Lemma~\ref{cancel} is what lets us finally
+fix every choice except $q$.
+
+With four factors there is no spare pair. Comparing two third
+primes now leaves a kernel containing a class depending on $q$.
+Two tests on fixed classes suffice to remove it on a positive
+fraction of comparisons. These give products of signs. To
+recover a single sign we instead compare $q$ to a reference prime
+in a ray class. A correction at $q$ cancels by reciprocity,
+while conjugate inertia reverses one of the two residue symbols.
+
+\subsection{Relation to previous work}
+Smith's distribution theorem \cite[Assumption 1.1 and Theorem 1.5]{Smith}
+gives successive alternating-matrix laws over integer twists.
+The irreducible two-torsion here fits his first case. A family
+with just one prime varying has density zero in that average.
+Kim and Yu \cite[Theorem 2]{KY} increase two-Selmer dimension by
+$2n+2$ and first pairing rank by at least $2n$ over number fields.
+Here the task includes the successive radicals and the complete
+group, simultaneously on several twists.
+Morgan \cite[Proposition 3.3 and Theorem 5.8]{Morgan}
+compares and prescribes first pairings. His comparison uses
+fixed-point-free action at the new primes. We replace this local
+hypothesis by vanishing of the classes being compared.
+
+We use the author's prime graph and first pairing calculation
+from \cite[\S\S6,8]{Codes}. The comparison over fields and the
+averaging argument develop \cite[Vol.~IV, Theorems G and H]{Book},
+where three-cycles have zero local cohomology. The last part
+adapts the octic spin calculation and analytic estimates of
+\cite[Vol.~IV, \S8]{Book} to a different permutation action.
+We give the arguments here, including the estimates needed in the
+nonnormal field. The construction of the groups uses no comparison
+with special values of $L$-functions. Section~\ref{data} treats
+the separate numerical evidence.
+\section{The graph and the successive pairings}\label{base}
+Put $V=E[2]$. We use additive Weil pairings, and work over
+$\F$ unless otherwise specified. Put
+\[
+ \PP_i=\{p\text{ prime}:p\equiv i\bmod4,\ (p/431)=-1\},
+ \quad i=1,3,\qquad \PP=\PP_1\cup\PP_3.
+\]
+The two-division field has group $S_3$ and sign field
+$\Q(\sqrt{-431})$ by the cubic below. Thus every prime in $\PP$
+acts by a transposition.
+
+\subsection{Base vanishing}
+We give an elementary descent to fix the initial Selmer structure.
+Let $K=\Q(t)$ with $t^3-t-8=0$ and $\alpha=(3t^2+7t)/8$.
+The cubic of $t$ is irreducible modulo three. The lattice with
+basis $1,t,(t^2-t)/2$ is an order of squarefree discriminant
+$-431$, hence maximal. The Minkowski bound is less than six,
+and three and five are inert. The three primes above two are
+principal, generated respectively in some order by
+\[
+       t-2,\qquad (t^2-t-2)/2,\qquad (t^2-3t+2)/2.
+\]
+Each generator has norm two, and the roots modulo $32$ below
+distinguish their valuations. Thus the class number is one.
+
+Completing the square gives $Y^2=g(x)$ with
+$g=x^3-3x^2/4-17x/2-31/4$ and $g(\alpha)=0$.
+The permutation module on the roots splits into constants and
+$V$. In the usual cubic descent $H^1(\Q,V)$ consists of square
+classes in $K$ with square norm, and the Kummer map is $x-\alpha$
+by the functions with divisors twice a two-torsion point minus
+twice the origin. At good odd primes the condition is unramified.
+At 431 the linear and ramified quadratic factors have distinct
+residual roots and both residue degrees are one. For integral $x$
+only one factor can have positive valuation, which is then even
+by the norm. Negative valuations are even by the monic equation.
+The assertion extends by continuity at the roots.
+
+At two order the roots by $24,13,27\bmod32$. The abscissae
+$0,2,6$ give local points. Substitution gives valuations
+$(0,-2,0)$ in each case and odd parts modulo eight
+\[
+                (7,5,3),\quad (1,5,5),\quad (5,5,1).
+\]
+Their eight products exhaust the image of size $2|E[2](\Q_2)|$.
+Every class therefore has even valuations and second odd part
+$1\bmod4$. Globally we are reduced to units of norm one modulo
+squares. The unit rank is one and $-1$ has norm $-1$. The unit
+$13-6t$ has norm one and residues $(5,7,3)$, so represents the
+unique nontrivial possibility and fails the test. This proves
+$\Sel_2(E)=0$.
+
+\subsection{Ramification coordinates}
+Write $p^*=(-1/p)p$. For $U\subset\PP$ finite, the twist by
+$D=\prod_{p\in U}p^*$ has unchanged conditions off $U$ by
+\cite[Lemma 2.10]{MR}. At two it is unramified with good reduction.
+At 431 it is unramified with multiplicative reduction of
+discriminant valuation one. At infinity $H^1(\mathbb R,V)=0$.
+For $p\in\PP$ the local space $H^1(\Q_p,V)$ has dimension two.
+The unramified Kummer line $L_p$ identifies with
+$V/(\Fr_p-1)V$. A ramified twist gives a transverse line $M_p$
+by \cite[Lemma 2.11]{MR}. By \cite[Lemmas 5.2 and 5.4]{KMR}
+both are totally singular for the same nondegenerate quadratic
+plane. Their generators pair to one, so the sum of those generators
+is nonsingular. Thus $M_p$ is unique, independently of the unit
+part of the twisting parameter.
+
+Switch the sole local condition at $p$ from $L_p$ to $M_p$.
+The resulting Selmer group injects into $M_p$ by base vanishing.
+Its dimension is odd by \cite[Theorem 3.9]{KMR}, since the distance
+of the two Lagrangian conditions is one. Call its unique nonzero
+class $a_p$. It is ramified at $p$ and unramified at every other
+odd good prime. For any finite $U$ these classes for $p\in U$
+are independent, and they span the group relaxed at $U$. Indeed
+subtracting them to kill each ramification leaves a base class.
+
+Use the unique nonzero generators in $L_r\oplus M_r$ and write
+\[
+ \operatorname{loc}_r a_p=(A_{rp},\mathbf1_{r=p}).
+\]
+The diagonal of $A$ is zero. Reciprocity for the local pairings
+of $a_p,a_r$ leaves only the terms at $p,r$, since elsewhere
+both lie in the same Kummer subspace. Thus $A_{pr}=A_{rp}$.
+Thus we have a simple graph on $\PP$ with adjacency matrix $A$.
+The local equations in the ramification coordinates give
+\begin{equation}\label{kernel}
+              \Sel_2(E_D)=\ker A[U].
+\end{equation}
+We identify vectors with their linear combinations of the $a_p$.
+A row on a finite set $F$ means $(A_{vq})_{v\in F}$.
+
+\subsection{Joint evaluation}\label{joint}
+For any finite-dimensional $U'\subset H^1(\mathbb Q,V)$, evaluation
+of cocycles on the subgroup fixing $V$ fills
+$\operatorname{Hom}(U',V)$. Indeed $H^1(S_3,V)=0$ by the normal
+subgroup of order three with zero invariants. A proper joint image
+would be a proper submodule of a sum of simple copies of $V$,
+annihilated by a nonzero combination of coordinates since
+$\operatorname{End}_{S_3}V=\mathbb F_2$. Inflation-restriction
+excludes this. The same image occurs on further fixing any finite abelian
+extension of $\mathbb Q$, since the module has no trivial quotient.
+In particular at a fixed transposition the values of the
+independent $a_v$ on Frobenius can be prescribed arbitrarily,
+also after compatible congruences. Passing to the one-dimensional
+coinvariants and applying Chebotarev gives all rows with equal
+relative natural densities $2^{-|F|}$ in either $\PP_i$,
+also within each compatible reduced progression. The tests are
+conjugacy invariant because they concern vanishing of local classes.
+In particular arbitrarily large independent sets exist in $\PP_1$.
+
+\subsection{The lifting rule}
+For a principally polarized abelian variety $B$ used below write
+$D_j=\operatorname{Sel}_{2^j}(B/\mathbb Q)$, $D_0=0$ and
+$F_j=2^{j-1}D_j\subset D_1$. Each $B$ has a rational theta divisor
+and no rational two-torsion, as verified in Section~\ref{keep}. For $x,y\in F_j$
+lift to $x_j,y_j\in D_j$.
+A rational divisor representing the polarization makes the
+Cassels--Tate pairing alternating by
+\cite[Corollary 7]{PS},
+since its obstruction class is zero. Use the alternating form
+\[
+ C_j(x,y)=\langle x_j,y\rangle_{\rm CT}
+     =2^{j-1}\langle x_j,y_j\rangle_{\rm CT}
+       \ \in \tfrac12\mathbb Z/\mathbb Z\simeq\mathbb F_2
+\]
+on the images in $\Sha$. We recall the lifting rule of \cite[Vol.~IV]{Book}.
+In the exact sequence with middle term $B[2^j]$,
+kernel $B[2^i]$ and quotient $B[2^{j-i}]$, the quotient has no
+rational invariants. Thus torsion inclusions induce injections on
+$H^1$. Multiplication by $2^i$ on the middle term factors as the
+quotient map followed by such an inclusion. Local Kummer membership
+is vanishing in $H^1(\mathbb Q_v,B)$, unchanged under inclusion,
+so $D_i=D_j[2^i]$ for $i\le j$.
+By \cite[Theorem 1.3 and Example 1.4]{MS}
+the pairing of $D_{j-1}$ against $D_1$ has right kernel $F_j$.
+This proves independence of lifts. The image of $D_{j-1}$ in $D_1^\vee$ is the
+whole annihilator of $F_j$. Thus a lift pairing trivially with $F_j$
+can be corrected to pair trivially with $D_1$, precisely the condition
+for a lift to $D_{j+1}$ by the same theorem. Consequently
+\begin{equation}
+ F_{j+1}=\operatorname{rad} C_j . \label{A2}
+\end{equation}
+For $j=1$ the preliminary kernel statement just says that $D_0=0$
+annihilates $F_1=D_1$.
+Rational points modulo two lift at every step. If $F_{H+1}=0$, rank
+is zero, and Kummer identifies $D_H$ with the full two-primary
+$\operatorname{Sha}$ since a class of order $2^{H+1}$ would survive in $F_{H+1}$.
+The number of cyclic factors of order $2^j$ is then
+$\dim F_j-\dim F_{j+1}$.
+
+In dimension two each $C_j$ on the surviving plane is zero or
+nondegenerate. A first nonzero form at step $r$ gives exactly
+\begin{equation}\label{A3}
+ \operatorname{rank}=0,\qquad \Sha[2^\infty]\simeq(\Z/2^r\Z)^2.
+\end{equation}
+Conversely this group already exhausts the two dimensions modulo
+two, forcing rank zero and first nonzero form at $r$. Write
+$r=\infty$ if every form on the plane vanishes.
+
+\section{Variation of the first pairing}\label{row}
+\begin{theorem}\label{first}
+Fix a finite pool $F\subset\mathcal P_1$ and a row $z$ on $F$.
+Take odd subsets $T_i\subseteq F$ such that $z$ is nonzero as a
+functional on each $\ker A[T_i]$. Put
+\[
+ S_i=\ker A[T_i]\cap z^\perp,\qquad
+ U_0=\sum_i S_i,\qquad L=\sum_i\bigwedge^2 S_i\subseteq\bigwedge^2 U_0 .
+\]
+For $q\in\mathcal P_3$ with row $z$, the two-Selmer spaces on
+$E_{-n_i}$, where $n_i=q\prod T_i$, are exactly $S_i$, with zero
+coordinate at $q$.
+Within any compatible reduced progression fixing the residues
+modulo $8\cdot431\prod F$, their first forms are uniform in relative natural density on the
+translate, from any reference prime in this refined row, of the restrictions
+of $L^\vee$. The assertion discards primes dividing the modulus.
+If
+\begin{equation}
+ \bigoplus_i\bigwedge^2 S_i\longrightarrow
+                        \bigwedge^2 U_0\quad\text{is injective}, \label{A4}
+\end{equation}
+the forms are independent uniform alternating forms in the row,
+also without refinement. In particular for planes satisfying \eqref{A4}
+their pairing bits are independent and fair.
+\end{theorem}
+Indeed the bordered kernel equations are $A[T_i]x+tz=0$ and
+$z^\top x=0$, restricting $z$ to $T_i$. Pairing the first with
+a kernel vector detecting $z$ forces $t=0$. Thus every remaining
+class is locally zero at $q$. The row itself has relative density
+$2^{-|F|}$ in $\mathcal P_3$ even in the indicated progressions.
+
+In particular take any finite $F_0\subset\mathcal P_1$, adjoin a
+vertex $p\in\mathcal P_1$ with no edges to $F_0$, and require $q$ to
+meet just $p$. For even $I_i\subseteq F_0$ take $T_i=I_i\cup\{p\}$.
+Then $S_i=\ker A[I_i]$. For every nonedge $\{a,b\}$ the wedge is
+$a_a\wedge a_b$, a different basis wedge for each pair, even when
+vertices are shared. This proves the claimed independence once the
+variation assertion is shown. One can use any number $2s\ge4$ of factors in \eqref{A3}
+at $r=1$ by adjoining $s-2$ disjoint isolated edges to a nonedge
+before adjoining $p,q$. For a nonedge with only two primes, the
+moving vertex itself contributes a class and this argument does
+not apply.
+\subsection{The local comparison}
+
+We give the argument in a form that also applies to the auxiliary
+varieties in Section~\ref{keep}. Compare the twists for two different primes
+$q,q_0$ in a refined row. The relative character $\chi$ is that of
+$q q_0$. It is locally trivial at $2,\infty,431$ and the old vertices.
+In general let $W=B[2]$ be the common marked module and $e$ its
+pairing. Assume the varieties have good reduction outside the old
+places and $q,q_0$, that $W$ is unramified at $q,q_0$, and that
+the two common classes $x,y$ are zero locally at \emph{both} primes.
+Take representatives unramified outside the old places. Such
+representatives exist here since at unramified places the inertia
+values of a cocycle are independent of its representative.
+
+Choose a continuous primitive
+\[
+ d\gamma_{xy}(g,h)=e(x(g),g y(h)).
+\]
+Local Kummer isotropy on one twist and Brauer reciprocity give
+existence. We may make it unramified outside the old places.
+At any further odd prime the restriction to inertia is a character,
+and if nontrivial we subtract the character of the square root of
+that prime. Only finitely many adjustments are needed. Vanishing
+on inertia gives descent there by the coboundary equation.
+For $\sigma$ at either new prime define
+\begin{equation}
+ \psi_{xy}(\sigma)=\gamma_{xy}(\sigma)+e(P,y(\sigma)),\qquad
+                    (\sigma-1)P=x(\sigma). \label{A5}
+\end{equation}
+This is independent of $P$ since $y(\sigma)$ too is in
+$(\sigma-1)W$. We claim
+\begin{equation}
+ (C_1(q)+C_1(q_0))(x,y)
+       =\psi_{xy}(\operatorname{Fr}_q)+\psi_{xy}(\operatorname{Fr}_{q_0}).
+ \label{A6}
+\end{equation}
+Morgan \cite[Proposition 3.3]{Morgan} assumes no fixed vectors at new ramified primes, which fails here.
+We adapt its proof, equations (3.5)--(3.6). By
+\cite[\S8.2, (8.4)]{MSt}
+the sum on the common Selmer classes is the pairing for the
+diagonal and sum sequence
+\[
+  0\longrightarrow W\longrightarrow
+     \operatorname{Ind}_{\mathbb Q(\sqrt{q q_0})}^{\mathbb Q}W
+     \longrightarrow W\longrightarrow0
+\]
+with respectively the sum, induced Kummer and intersection local
+conditions. This comparison allows bad reduction at $q_0$.
+In the two geometric coordinates use the global cochain lift
+$f=(x,0)$. Its differential is the diagonal of $\chi\cup x$.
+Thus $\chi\cup\gamma_{xy}$ supplies the correction cochain for
+the Cassels--Tate formula. Use $f$ locally where $\chi$ splits.
+At all remaining good odd unramified places lift the Frobenius
+value of $x$ through the sum map to define an unramified cocycle
+$f_v$. This satisfies the induced Kummer condition. The entire
+local two-cocycle factors through the residue group and has zero
+invariant. The global cochain $f$ itself need not be a cocycle there. At $v=q,q_0$ choose
+$P$ with $x=dP$ locally and use $d(P,0)$. This lift has zero
+class, hence always satisfies the local condition. Its difference
+from $f$ is the diagonal of $\chi\cup P$. The local term is
+\[
+     \operatorname{inv}_v\big(\chi\cup(\gamma_{xy}+e(P,y))\big).
+\]
+The inner character is unramified, since its differential vanishes
+and all three inputs are unramified. Pairing it with the ramified
+quadratic character gives its Frobenius bit. This proves \eqref{A6}.
+In particular no choice of inverse of $\sigma-1$ is needed.
+
+The evaluations factor through a finite Galois quotient by continuity.
+On the stated locus \eqref{A5} is a class function. For a conjugate
+$g\sigma g^{-1}$ take $gP+x(g)$ in place of $P$. The cocycle
+identity gives the required equation for this vector. Writing
+$\tau=g\sigma g^{-1}$, the change in $\gamma$ is
+\[
+ e(x(g),g y(\sigma))+e(x(g),(1+\tau)y(g))
+                   +e(g x(\sigma),\tau y(g)).
+\]
+Expanding the change in the second term of \eqref{A5} gives the same
+expression since $g x(\sigma)=(1+\tau)gP$.
+
+\subsection{Relations and uniformity}
+
+For Theorem~\ref{first} choose a common linear section to cocycles on $U_0$.
+For any relation $\sum x_i\wedge y_i=0$ on pairs from the individual
+spaces, $\sum x_i\otimes y_i$ is a sum of squares $w\otimes w$.
+On $V$ the invariant quadratic form $Q$ equal to one away from
+zero polarizes to $e$. A primitive for a square is $Q(w(g))$.
+Every class in $U_0$ is locally zero at both new primes. Take
+linear choices of $P$ there. Then $e(P,w(\sigma))=Q(w(\sigma))$
+by invariance. The sums of the two sets of primitives differ
+by a quadratic character unramified outside the old places.
+Its two Frobenius values agree by the refinement. This proves all
+the asserted relations in \eqref{A6}. No cup product between unrelated
+spaces has been assumed to vanish.
+Choose $h,h'$ fixing $V$ with evaluations $x\mapsto\alpha(x)v$,
+$x\mapsto\alpha'(x)v'$ on $U_0$, where $e(v,v')=1$.
+Their commutator kills every $V$-cocycle and every abelian label.
+On the subgroup fixing the module the cocycles are additive, so
+the coboundary equation gives
+\[
+ \gamma_{xy}([h,h'])=e(x(h),y(h'))+e(x(h'),y(h)).
+\]
+Multiplying Frobenius by this commutator fixes the row and
+congruences and adds $(\alpha\wedge\alpha')(x\wedge y)$ to \eqref{A5}.
+These translations span $L^\vee$ by restriction from $\bigwedge^2 U_0$. On a common finite quotient
+the multiplication is a bijection of elements. Both the conditions
+and the outputs are conjugacy invariant, so Chebotarev gives equal
+densities for all translates. This proves Theorem~\ref{first}.
+The commutator is the one in \cite[Vol.~IV, Theorem G]{Book}.
+\par
+We record a variant for later use. If the moving prime is in
+either $\PP_i$ and we keep just a fixed subspace of old classes
+which are Selmer and locally zero there throughout a row, their
+restricted first form is uniform on all alternating forms.
+Indeed the comparison only uses those classes. A ratio of signed
+parameters is again represented by $qq_0$. The translations work
+also when other old row entries are prescribed. This conclusion
+does not require the classes to exhaust the new Selmer group.
+
+\section{Simultaneous prescription at finite height}\label{keep}
+A history of length $H$ on $S$ starts at $F_1=S$, chooses an
+alternating form on $F_1$, then one on its radical, and so on by
+\eqref{A2}. On zero the only choice is zero. Let $\mu$ be the law obtained
+by choosing the forms uniformly at each step, independently on
+the different spaces given the past. This is a finite probability
+space with positive mass on every such tuple of histories.
+\begin{theorem}\label{history}
+Let $F_0\subset\mathcal P_1$ be finite and $I_i\subseteq F_0$ a
+finite list of even subsets whose $S_i=\ker A[I_i]$ satisfy \eqref{A4}.
+Fix $H\ge1$. There are $2H-1$ further fixed vertices in
+$\mathcal P_1$, with product $P$, and a positive natural density
+set $\mathcal Q\subseteq\mathcal P_3$ specified by a finite
+Frobenius condition, with the following properties.
+
+\begin{itemize}
+\item The extra vertices together with $q\in\mathcal Q$ form $H$
+  disjoint edges with no other edges among them or to $F_0$.
+  The two-Selmer spaces of $E_{-n_i(q)}$, $n_i(q)=Pq\prod I_i$, are $S_i$.
+\item Every tuple of histories through step $H$ occurs for a set
+  of $q$ of positive upper density among primes, all with these
+  same fixed vertices. More precisely, for any $\varepsilon>0$
+  the vertices and $\mathcal Q$ can be chosen so that along a
+  single unbounded sequence of cutoffs $X$ the distribution
+  on $\mathcal Q\cap[1,X]$ has total variation distance less than
+  $\varepsilon$ from $\mu$.
+\end{itemize}
+\end{theorem}
+In particular take all nonedges in $F_0$. Independently assign
+each nonedge $\{a,b\}$ a number $r_{ab}\in[1,H]$. With \emph{one}
+choice of $q$ for the whole assignment, \eqref{A3} holds on all
+$n=abPq$, with twist $E_{-n}$. The target event has model mass
+$2^{-\sum r_{ab}}$. Old edges give trivial two-primary groups.
+
+\begin{proof}[Deduction of Theorem~\ref{main}]
+Choose disjoint independent sets $I_i$ of sizes $2m_i$
+and put $d_i=\prod I_i$. Their exterior squares have disjoint
+coordinate bases. Decompose each $S_i$ into planes, put
+zero cross terms and give each plane its first nonzero form
+at its assigned index. Equation~\eqref{A2} gives precisely the
+desired cyclic factors, and $F_{H+1}=0$ gives rank zero.
+\end{proof}
+
+\subsection{Preserving classes over comparison fields}
+The prime selection is the point at which the transposition
+hypothesis matters. We must keep the old classes without creating
+new ones, even after base change. Here are the fields we will need.
+Let $D$ be a product of some old vertices, all in $\mathcal P_1$.
+Allow a totally real multiquadratic field $K$ generated by square
+roots of products of disjoint pairs of old vertices, split at 2
+and 431. Include $K=\mathbb Q$. Consider
+\[
+  B=\operatorname{Res}_{K/\mathbb Q}(E_D)_K,\qquad
+  W=B[2]=V[\operatorname{Gal}(K/\mathbb Q)],\qquad \pi:W\to V
+\]
+where $\pi$ sums the coordinates. The residual action and translations
+of the indices act together. The pairing is the orthogonal sum over
+the coordinates. The product polarization has a rational theta
+divisor given by the sum of the origin divisors. The augmentation
+filtration of the group algebra has trivial graded action of the
+two-group, so $W$ has a filtration with factors $V$, in particular
+no rational invariants. These facts persist under quadratic twisting.
+Write $T_B=\operatorname{Sel}_2(B)$.
+\begin{lemma}\label{edge}
+For any finite collection of these $B$ one can adjoin a new
+$p\in\mathcal P_1$ and then arbitrarily many alternatives
+$u\in\mathcal P_1$, or at the last step $u=q\in\mathcal P_3$.
+For each alternative the new vertices meet each other and have
+no edges to old vertices. They split in every $K$. Every $T_B$
+localizes to zero at both, and twisting $B$ by $t=pu$ in the first
+case or $t=-pq$ in the last keeps exactly $T_B$ with its marking.
+The alternatives may be taken from a fixed positive density
+Frobenius set after $p$ is fixed.
+\end{lemma}
+\subsection{Selection}
+
+For $p$ and ordinary $u$ require residue 1 modulo 8 and every old
+vertex. For final $q$ take residue $-1$ at these moduli. Take
+residue 13 modulo 431 throughout, a nonsquare. Thus all the
+$K$ split at these primes by reciprocity. The product $t$ is
+locally square at 2 and old vertices, and unramified at 431.
+Fix a residue of $u$ modulo $p$ as well, say 1.
+
+To see compatibility, take the joint field cut out by $V$, the
+compositum $K_*$ of the old fields, all basis cocycles of the $T_B$
+and all old $a_v$. Over $\mathbb Q(V)K_*$ its group embeds in a
+sum of copies of $V$ as a module for $S_3$ acting trivially on
+$K_*$. Indeed every $W$ restricts to such a sum under this action,
+and conjugation on cocycle evaluations is the module action.
+The real field $K_*$ is disjoint from $\mathbb Q(V)$ by the
+imaginary sign field. There is no trivial quotient in this kernel,
+so the maximal abelian subfield is precisely
+$\mathbb Q(\sqrt{-431})K_*$. Complex conjugation has the required
+image there. Its image in the joint field can therefore be combined
+with the indicated cyclotomic labels. At this element every old
+cocycle value lies in $(\sigma-1)W$ since complex conjugation
+acts by a transposition on each copy and
+$H^1(\langle\sigma\rangle,W)=0$ for this involution.
+The old unramified classes then vanish locally. This supplies $p$.
+
+For $u$ impose the same vanishing and require a nonzero localization
+of $a_p$. Inertia at $p$ acts trivially on the old joint field
+but has a nonzero value on $a_p$. Its commutator with a lift of a
+residual three-cycle still has nonzero value there, since the
+three-cycle minus one is invertible. This commutator fixes the
+old field and all abelian labels. Its conjugates span $V$ on
+$a_p$, so the localization can be prescribed in the quotient by
+$\sigma-1$. Chebotarev now gives the assertion, taking the set
+defined by the congruences, splitting and localization conditions
+alone. In particular no pairing value is fixed in defining this set.
+
+\subsection{Why no new classes enter}
+By \cite[Theorem 4.5 and Example 4.6]{MSt},
+Shapiro respects the Kummer conditions. Work over $K$ on $E_D$.
+Away from $p,u$ the local conditions agree after twisting. At
+old vertices and at 2 use local squareness. At 431 use splitting
+and the unchanged Kummer line for an unramified twist with
+multiplicative reduction of discriminant valuation one, as in
+Section~\ref{base}. At real places $H^1(\mathbb R,V)=0$.
+Every remaining finite place away from $p,u$ has good unramified
+conditions. At $p,u$ all the old classes are locally zero.
+Consequently $T_B$ embeds in the new space.
+
+Project the new space to the ramification coordinates over $p,u$.
+Its kernel is $T_B$ by transversality. Its image is stable under
+$G=\operatorname{Gal}(K/\mathbb Q)$, since both curves descend.
+A nonzero image contains a nonzero invariant vector, by the
+fixed vector property of a two-group in characteristic two.
+The two primes split completely, so such a vector has constant
+entries $\lambda$ above $p$ and $\mu$ above $u$. Subtract
+the restrictions of $\lambda a_p+\mu a_u$ from a preimage.
+Away from $p,u$ these restrictions obey the old conditions.
+At every old vertex they vanish by the prescribed nonedges and
+reciprocity. This includes all possible ramification of $K$ or $D$.
+At the other places use the base Kummer conditions and restriction.
+
+The difference now has unramified localizations above $p,u$, hence
+belongs to $T_B$ and is zero locally there. But the subtracted
+combination has coordinates $(\mu,\lambda)$ over $p$ and
+$(\lambda,\mu)$ over $u$, since the new pair is an edge. Membership
+in both new ramified lines forces $\lambda=\mu=0$, a contradiction.
+This proves Lemma~\ref{edge} over every field on the list.
+\subsection{A finite array of choices}
+
+Fix an integer $L\ge2$ for the number of alternatives. Start with
+$E_{\prod I_i}$ for all $i$. At step $k<H$ apply Lemma~\ref{edge} to the
+entire current list, treating every vertex chosen so far as old.
+Take a common $p_k$ and $L$ distinct alternatives $u$ with
+$t_k(u)=p_k u$. For the next step retain the old list and include,
+for every current $B$, all its twists $B^{t_k(u)}$ and every
+\begin{equation}
+ \operatorname{Res}_{\mathbb Q(\sqrt{uv})/\mathbb Q}
+                    (B^{t_k(u)})_{\mathbb Q(\sqrt{uv})}
+                          \quad(u\ne v\text{ in this step}). \label{A8}
+\end{equation}
+The ratio of the two twist parameters has square class $uv$.
+Each path through these operations uses at most one pair per
+step. The pair fields on that path are independent by ramification.
+They are real and split at 2 and 431 by the congruences. Transitivity
+of restriction and disjointness put every entry in the form required
+by Lemma~\ref{edge}. The list is finite however large $L$ is. The adjacencies
+between alternatives of the same step are immaterial. At step $H$
+take $p_H$ and the whole final set $\mathcal Q$ of Lemma~\ref{edge} with
+$t_H(q)=-p_H q$. For each earlier choice the marked two-Selmer
+space is unchanged under every subsequent sequence of twists.
+A new restriction \eqref{A8} can have a larger space. It is included
+before making any later choices precisely for that reason.
+
+The dimensions on a single path have a bound independent of $L$.
+Its module has at most $2^{H-1}$ factors $V$ and its bad places,
+including 2 and infinity, lie in a set $\Sigma$ of size bounded
+in terms of $F_0,H$ alone. The primes of unused alternatives
+need not be in $\Sigma$. For $V$ the global $H^1$ unramified
+outside $\Sigma$ injects into the sum over $\Sigma$ of local
+$H^1$ modulo base Kummer conditions by base vanishing.
+Local dimensions are bounded by the local Euler characteristic
+formula and duality, with 2 and infinity fixed. The same bound
+times the number of factors works for $W$ by the long exact
+sequences on the Galois group unramified outside $\Sigma$.
+This bounds every $T_B$ on a path, since Selmer classes are
+unramified at the remaining places.
+\section{Descent on the pairing index}
+We now use the isogeny and commutator of
+\cite[Vol.~IV, proof of Theorem H]{Book}. The estimates must
+respect the simultaneous conditions at unused alternatives,
+and only the final prime tends to infinity.
+\subsection{A comparison identity}
+
+Take two choices $u,v$ at the same earlier step and write $B_u,B_v$
+for the twists of $B$ there. Suppress any common subsequent twist.
+Let $A'$ be \eqref{A8} with that common twist too. The map
+\[
+ \phi:B_u\times B_v\longrightarrow A',\qquad
+                   (P,Q)\longmapsto(P+Q,P-Q)
+\]
+in geometric coordinates descends because the other coset switches
+the two target factors and negates the relative identification of
+the source factors. For product polarizations $\phi^\dagger\phi=[2]$.
+On two-torsion $\phi$ kills the diagonal and
+$\phi^\dagger=(\rho,\rho)$ with $\rho$ the sum of the two blocks.
+Write $\rho$ also for the induced cohomology map.
+
+For $j\ge2$ take $x,y$ in both $j$-th spaces and put
+$T=F_{A',j-1}$, $C=C_{A',j-1}$, $K_0=\ker(\rho|_T)$.
+There are lifts $X,Y\in T$ of $x,y$ orthogonal to $K_0$, and
+for any such choices
+\begin{equation}
+ C_{u,j}(x,y)+C_{v,j}(x,y)=C(X,Y). \label{A9}
+\end{equation}
+Indeed lift $(x,x)$ to a pair $w$ in the $2^j$-Selmer groups.
+Then $2^{j-1}\phi w=0$, so $X=2^{j-2}\phi w$ is in $T$.
+Applying $\phi^\dagger$ gives $(x,x)$, and
+$C(X,k)=\langle w,\phi^\dagger k\rangle_{\rm CT}=0$ for $k\in K_0$.
+For the analogous lift $w'$ of $(y,y)$,
+$C(X,Y)=2^{j-2}\langle\phi w,\phi w'\rangle_{\rm CT}
+=2^{j-1}\langle w,w'\rangle_{\rm CT}$ by
+\cite[Theorem 1.3(ii) and Example 1.4]{MS}.
+Two allowed lifts differ in $K_0\cap K_0^\perp$, proving
+independence. Adding $\rho^*\beta$ to $C$ preserves the lift
+tests and adds exactly $\beta(x,y)$ to the right of \eqref{A9}.
+
+\subsection{The cancellation needed}
+
+At an intermediate stage take $d$ disjoint pairs of alternatives
+from distinct earlier steps, one pair from each step already
+compared. For $J\subseteq[d]$ write $K_J$ for the compositum of
+their pair fields with indices in $J$ and $\pi_J$ for the sum on
+$W_J=V[\operatorname{Gal}(K_J/\mathbb Q)]$. Take a list of entries
+from the array at this stage, each over some $K_{J_i}$, and apply
+the remaining $j-1$ ordinary choices and the final twist to each.
+We allow any fixed bound on the length of the list, independent
+of $L$. Keep the same markings throughout.
+\begin{lemma}[Weighted cancellation]\label{cancel}
+Fix earlier forms through step $j-1$ on this list. This fixes
+the $F_{i,j}$. For $t_i\in\bigwedge^2 F_{i,j}$ put
+\[
+ t_*=\sum_{J_i=[d]}(\bigwedge^2\pi_{J_i})t_i
+                   \quad\text{in }\bigwedge^2 H^1(\mathbb Q,V).
+\]
+Use the function $f=(-1)^{\sum_i C_{i,j}(t_i)}$ on that event
+and zero elsewhere. If $t_*\ne0$, then
+\begin{equation}
+ \limsup_{X\to\infty}\ \sup_{|w|\le1}
+ \left|\mathbb E_{\mathbf u}\mathbb E_{q\in\mathcal Q,\ q\le X}
+                       w(\mathbf u) f(\mathbf u,q)\right|
+                       \le \delta_j(L),\qquad \delta_j(L)\to0. \label{A10}
+\end{equation}
+Here $\mathbf u$ ranges uniformly over the $j-1$ remaining
+ordinary choices. The weight may depend on $X$ and these choices,
+but is independent of $q$. The bound depends only on $F_0,H$ and
+the length bound, in addition to $j,L$. No uniformity in the
+prime cutoff before taking the limit is required.
+\end{lemma}
+\begin{proof}
+For $j=1$ all classes of the list are locally zero at $q,q_0$
+by Lemma~\ref{edge}. Apply \eqref{A6} to every entry, including $p_H$ among
+the old places. The relative character splits there by the fixed
+congruence. Take $h,h'$ fixing $V$ and every old pair field,
+with prescribed evaluations on the span of the projected classes
+as in Section~\ref{joint}. At a member of pair $k$ choose inertia $g_k$
+acting on that pair and trivially on the other $d-1$ pairs.
+It fixes $V$. Put $b_0=h$ and $b_k=[g_k,b_{k-1}]$. Each $b_k$
+fixes all the modules, including those outside the selected list,
+since $b_0$ fixes them and their action kernels are normal. For
+each selected cocycle $x$,
+\[
+                     x(b_k)=(g_k-1)x(b_{k-1}).
+\]
+Thus $x(b_d)=0$ if an index is missing. For the full set the
+product of the differences is the group norm in characteristic
+two, giving the constant vector with entry $(\pi_J x)(h)$.
+
+The commutator $[b_d,h']$ now kills \emph{every} cocycle used to
+select $\mathcal Q$, including those on other paths and $a_{p_H}$,
+because both elements act trivially on each such module. It also
+fixes the congruences. Its effect on \eqref{A5} for a full set is
+\[
+ e((\pi_J x)(h),(\pi_J y)(h'))+
+ e((\pi_J x)(h'),(\pi_J y)(h)).
+\]
+Indeed pairing a constant vector with a vector of entries uses
+the sum of those entries. On the other sets it gives zero.
+As in Section~\ref{row} these operations yield every translation
+\begin{equation}
+     C_i\longmapsto C_i+\pi_{J_i}^*\beta
+            \quad(J_i=[d]),\qquad C_i\longmapsto C_i
+            \quad(J_i\ne[d]), \label{A11}
+\end{equation}
+where $\beta$ is alternating on the span of the projected
+classes. Choose $\beta(t_*)=1$. Chebotarev gives cancellation
+on $\mathcal Q$ by this sign change, proving \eqref{A10} with
+$\delta_1=0$. All choices of sections are harmless on the
+subgroup fixing the modules.
+
+For $j\ge2$ write $\mathbf u=(u,\mathbf v)$. Apply Cauchy--Schwarz
+to the average over $(\mathbf v,q)$, leaving $u$ inside the
+square. The square of the quantity inside \eqref{A10} is bounded by
+\begin{equation}
+ \frac1L+\frac1{L^2}\sum_{u\ne v}
+ \left|\mathbb E_{\mathbf v,q}
+ w(u,\mathbf v)\overline{w(v,\mathbf v)}
+                 f(u,\mathbf v,q)f(v,\mathbf v,q)\right|. \label{A12}
+\end{equation}
+For a distinct pair add its field as index $d+1$. For each old
+entry put its two twists and \eqref{A8} in a new list. The twists omit
+the new index and the restriction adds it, with projection
+$\pi_{J_i}\rho$.
+
+Partition the product of the two $f$'s by all histories on the
+new list through step $j-2$. In each part it is a bounded function
+of the step $j-1$ forms. Indeed the two old indicators are now
+tests on the twists, and on their common event \eqref{A9} computes the
+sign, expanding each $t_i$ into simple wedges. On formal tuples
+of forms put this function equal to zero if either indicator
+fails or a required orthogonal lift fails to exist. These rules
+agree with the original product on actual tuples.
+
+Use \eqref{A11} on the new full sets. It fixes both indicators, and it
+preserves the lift tests since the added forms factor through
+$\rho$. On successful lifts it multiplies the sign by
+$(-1)^{\beta(t_*)}$. If the tests can succeed, the projected
+span contains all projected inputs needed for $t_*$ by the lift
+equations. Choose $\beta(t_*)=1$ there. If the tests always
+fail the function is zero. Thus Fourier expansion on the finite
+space of step $j-1$ forms involves only characters nontrivial on
+the new translations, since the function changes sign under one
+of them. Each character has nonzero new projected sum and \eqref{A10}
+applies one step lower with the new earlier history and weight
+$w(u,\mathbf v)\overline{w(v,\mathbf v)}$.
+
+The number of parts and characters is bounded independently of
+$L$ by Section~\ref{keep}, with list length at most tripled in each reduction.
+Fourier coefficients have modulus at most one. For each fixed $L$
+there are finitely many pairs in \eqref{A12}, so we may first take the
+limsup in $X$. This gives
+$\delta_j(L)^2\le L^{-1}+C\delta_{j-1}(L)$ as an available bound,
+using the enlarged length bound on the right. It tends to zero.
+\end{proof}
+\subsection{Fixing every choice except the last prime}
+
+For step $j\le H$ fix the first $H-j$ choices arbitrarily, use the
+last $j$ steps and take $d=0$. The initial spaces are unchanged.
+By \eqref{A4} each nontrivial character at step $j$ has $t_*\ne0$,
+since the exterior squares of the surviving subspaces inject into
+those of the original spaces. Average \eqref{A10} over the fixed choices.
+There are finitely many for fixed $L$, and weights on the entire
+ordinary array are still allowed.
+
+For clarity let $\nu_{\mathbf u,X}$ denote the empirical history
+law for one complete ordinary choice $\mathbf u$ with $q$ uniform
+in $\mathcal Q$ up to $X$. For each earlier event $A$ specifying
+the entire past and each next tuple $c$ among $N_A$ formal
+possibilities, Fourier inversion expresses
+$\mathbf{1}_{A,c}-\mathbf{1}_A/N_A$ as an average of the nontrivial
+characters times $\mathbf{1}_A$ with coefficients of modulus at
+most one before division by $N_A$. Take the weight to be the
+sign of the conditional average of this difference for each
+$\mathbf u,X$, with sign zero at zero. Thus \eqref{A10} bounds the
+mean absolute difference. Starting with mass one and iterating
+this estimate over the finite history tree gives
+\begin{equation}
+ \lim_{L\to\infty}\limsup_{X\to\infty}
+     \mathbb E_{\mathbf u}
+     \|\nu_{\mathbf u,X}-\mu\|_{\rm TV}=0 . \label{A13}
+\end{equation}
+This use of weights is what allows one fixed set of primes to
+work for all assignments.
+
+Choose the tolerance smaller also than half the smallest model
+atom. Take $L$ large enough in \eqref{A13}. At every sufficiently
+large cutoff there is an ordinary choice within that tolerance.
+There are only $L^{H-1}$ choices, so one recurs along an unbounded
+sequence. Its fixed vertices, together with $p_H$, give $P$.
+Every atom has positive relative frequency along those same
+cutoffs, and $\mathcal Q$ has positive natural density among
+primes. This proves Theorem~\ref{history}. The argument gives neither a
+bound for the first successful prime nor convergence of all the
+higher frequencies along all cutoffs.
+\section{Four prime factors and an exceptional set}\label{four}
+We now hold the number of prime factors at four, so only one
+auxiliary edge is available. Write $B_D$ for $C_1$ on $E_D$ and
+$B_D^{(2)}$ for $C_2$ on its radical.
+Take \emph{any} two distinct nonadjacent $a,b\in\mathcal P_1$.
+Let $p\in\mathcal P_1$ be different from both and adjacent to
+neither. Keep $p$ fixed and take
+\[
+  \mathcal R_p=\{q\in\mathcal P_3:A_{aq}=A_{bq}=0,\ A_{pq}=1\}.
+\]
+The two-Selmer space at $D=-abpq$ is
+$S=\langle x,y\rangle$, $x=a_a,\ y=a_b$.
+Let $r_p(q)$ be the first nonzero index, with the convention
+of Section~\ref{base}. Thus $r_p(q)=r<\infty$ is equivalent to
+$\Sha_{-abpq}\simeq(\Z/2^r\Z)^2$. By Theorem~\ref{first},
+$r_p(q)=1$ has relative natural density $1/2$ in $\mathcal R_p$.
+Partition the third primes by
+\[
+             \tau_p=B_{abp}(x,y)\in\mathbb F_2.
+\]
+Both types have positive natural density by the variant at the
+end of Section~\ref{row}, applied to the plane $S$ with zero row
+on $a,b$ and moving prime in $\PP_1$.
+For primes in $\mathcal R_p$ write $P_p(X)$ for the proportion
+through $X$ with $r_p(q)=2$, and $T_p(X)$ for the proportion with
+$r_p(q)>2$, including infinity. All prime limits below use a common
+upper bound on $q$ and each finite list of third primes stays fixed.
+\begin{theorem}\label{exception}
+For any two distinct $p,t$ of the same type, and for either choice
+$U_p=P_p$ or $T_p$ and independently $U_t=P_t$ or $T_t$,
+\begin{equation}
+ \liminf_{X\to\infty}(U_p(X)+U_t(X))\ge 1/32. \label{B1}
+\end{equation}
+Thus in each type at most one third prime fails to have both
+events of relative upper density at least $1/64$. For any finite
+list $J$ of one type,
+\begin{equation}
+ \limsup_{X\to\infty}\ \sum_{p\in J}
+                  \big(P_p(X)-1/4\big)^2\ \le\ 1/2 . \label{B2}
+\end{equation}
+In particular along \emph{any prescribed common sequence of cutoffs
+on which the individual frequencies converge}, the limiting
+deviations within each type are square summable, with total square
+sum at most $1/2$. This gives no individual limit by itself.
+\end{theorem}
+\subsection{First forms on overlapping rows}
+Work throughout on $q$ missing $a,b$. Define
+\[
+        \theta(q)=B_{-abq}(x,y)+B_{ab}(x,y).
+\]
+For every $p$ as above,
+\begin{equation}
+ B_{-abpq}(x,y)=\tau_p+\theta(q). \label{B3}
+\end{equation}
+To see this, compare insertion of $p$ before and after twisting
+by $-q$. Use the sum and intersection comparison
+\cite[\S8.2]{MSt} and the cochains of Section~\ref{row}.
+The two comparisons use the same character of $p$ and the same
+inputs. At $p,q$ the inputs are locally zero and the same
+coboundary lifts work. At every other place where the character
+splits use the split lift. At the remaining places it is unramified
+quadratic, and $-q$ is a local unit at the finite ones. At odd
+places any such unit becomes square over the unramified quadratic
+extension. At two, $-q\equiv1\bmod4$ is already square or defines
+the unramified quadratic extension. Thus the induced Kummer
+conditions agree by Shapiro. This proves equality of changes
+without a residue restriction on $p$ or $q$ beyond the stated ones.
+
+For one fixed type $\tau$ let $\mathcal Q$ be the primes missing
+$a,b$ in $\mathcal P_3$ with $\theta(q)=\tau$. On the primes
+missing $a,b$ this last bit is fair even after fixing the row at
+all other listed vertices by the variant in Section~\ref{row}.
+Hence in $\mathcal Q$ the indicators $I_p=A_{pq}$ for $p\in J$
+are independent fair bits in natural density. For $I_p=1$ the
+plane $S$ survives to the second form by \eqref{B3}. Write
+\[
+         b_p=B_{-abpq}^{(2)}(x,y),\qquad f_p=(-1)^{b_p}.
+\]
+The signs are only used where $I_p=1$ in $\mathcal Q$. For this
+conditional law $b_p=1$ is the desired stopping event.
+\subsection{Comparing two third primes}
+For distinct $p,t$ of this type set $K=\mathbb Q(\sqrt{pt})$ and
+\[
+  R=\operatorname{Res}_{K/\mathbb Q}(E_{abp})_K,\qquad
+  W=R[2],\qquad 0\longrightarrow V\xrightarrow{\Delta}W
+                         \xrightarrow{\pi}V\longrightarrow0 .
+\]
+The maps are diagonal and sum. The two geometric coordinates have
+the orthogonal sum Weil pairing. The modules and maps persist under
+the twist by $-q$. In particular diagonal is adjoint to sum.
+Write $T=\operatorname{Sel}_2(R)$ and $T_q=\operatorname{Sel}_2(R^{(-q)})$.
+The product polarization has a rational theta divisor and $W$
+has no rational invariants, as in the
+construction of Section~\ref{keep}.
+\begin{lemma}\label{test}
+On $q\in\mathcal Q$ with $I_p=I_t=1$ there are lifts
+$X,Y\in T\cap T_q$ of $x,y$ through $\pi$, locally zero at $q$.
+They can be chosen from a fixed finite list by Frobenius conditions.
+Put $r=\Delta(a_p+a_t)$, $s=\Delta a_q$ and let $C$ be the
+first pairing on $T_q$. Then
+\begin{equation}
+ D_{pt}=(C(X,r),C(Y,r)),\qquad H_{pt}=C(X,Y) \label{B4}
+\end{equation}
+are determined by finite Frobenius tests in $q$, and
+\begin{equation}
+ D_{pt}=0\quad\Longrightarrow\quad b_p+b_t=H_{pt}. \label{B5}
+\end{equation}
+\end{lemma}
+\begin{proof}
+The old two-Selmer spaces on $E_{abp},E_{abt}$ are
+$S+\langle a_p\rangle,S+\langle a_t\rangle$. Their intersection
+is $S$ and the sum of first forms vanishes there by the type
+condition. By \cite[\S8.2, (8.2)--(8.4) and Theorem 8.4]{MSt}
+this radical is exactly $\pi T$. Choose old lifts $X_0,Y_0$ there.
+The diagonal of any class satisfying the local sum conditions
+belongs to $T$ by the same sequence, so $\Delta a_p,\Delta a_t$
+belong to $T$.
+
+At $q$ the old lifts are unramified and their projections vanish
+locally. On unramified cohomology the sequence is right exact
+by taking Frobenius coinvariants. Therefore each localization
+is zero or the image of the nonzero unramified class on $V$,
+represented by $a_p$ since $I_p=1$. Add $\Delta a_p$ when
+necessary to kill it. The test uses only the action and the old
+cocycles on Frobenius, also when $q$ is inert in $K$.
+
+Away from $q$ the old local Kummer conditions on $R$ persist.
+Work over $K$ by \cite[Example 4.6]{MSt}.
+At $p,t$ the elliptic curve over $K$ has good reduction since
+the valuations of the old twisting parameter are even there.
+At $a,b$ either $K$ splits and the unique ramified twist line
+applies, or the new unit becomes square. At two $K$ is unramified
+or split and $-q$ is an unramified twist of a good curve, so use
+\cite[Lemma 2.10(v)]{MR}. At 431 the field splits
+and $-q$ is a square. At infinity $H^1(\mathbb R,V)=0$.
+Elsewhere use good unramified conditions. This proves the lift
+assertion. Also $r$ is locally zero at $q$, as the two
+unramified localizations cancel.
+
+For the twists after $-q$, the kernel $K_0$ of $\pi$ on $T_q$ is
+\begin{equation}
+ K_0=\Delta S+\langle r,s\rangle. \label{B6}
+\end{equation}
+Indeed the local sum conditions relax $p,t$ and impose the
+ramified lines at $a,b,q$. The marked basis on these five
+vertices spans the relaxed space by base vanishing. The sole
+remaining equation is equality of the $p,t$ coordinates from
+the row at $q$. The sum and intersection sequence identifies
+the kernel with the diagonal of this space, injectively since
+$V$ has no invariants. By adjunction $\Delta S$ pairs trivially
+with $T_q$, since the first form on $E_{-abpq}$ vanishes and
+$\pi T_q\subseteq S$.
+Apply the sum and difference isogeny \eqref{A9}
+at step two to the two twists. It gives lifts $X',Y'$ orthogonal
+to $K_0$ with $C(X',Y')=b_p+b_t$. The isogeny applies to this
+pair since their ratio has square class $pt$ and both planes
+survive. If $D_{pt}=0$, the differences $X-X',Y-Y'$ belong to
+$K_0\cap r^\perp$. This space is totally isotropic. Indeed modulo
+$\Delta S$ it lies on the $r$ line if $C(r,s)=1$, and the entire
+kernel is isotropic if $C(r,s)=0$. This proves \eqref{B5} without having
+to evaluate any pairing against the moving class $s$.
+
+Finally partition by the old Frobenius tests for $X,Y$, all rows
+and residues fixing $8,431$ and the old primes. For each nonempty
+part, compare to one $q_0$ in that part. The three inputs $X,Y,r$
+are fixed old classes locally zero at both new primes. Apply
+the local comparison \eqref{A5}--\eqref{A6}
+on $W$ with character $q q_0$. This proves the Frobenius assertion
+for \eqref{B4}. The test does not determine $b_p$ by itself.
+\end{proof}
+\subsection{A graph of comparisons}
+For each $q\in\mathcal Q$ make a graph on the $p\in J$ with
+$I_p=1$. Put in the edge $pt$ when $D_{pt}=0$. This graph uses
+the tests in \eqref{B4}, separately for each pair with any fixed ordering.
+On an edge the sign product $f_p f_t$ is known by \eqref{B5}.
+\begin{lemma}[Translations]\label{translations}
+Condition on the $I_p$ in $\mathcal Q$.
+
+\begin{enumerate}
+\item For a fixed present vertex $p$, the $D_{pt}$ for the other
+   present vertices are independent uniform binary pairs.
+\item On further fixing the comparison graph, the product $f_p f_t$
+   of any two distinct vertices in the same component is a fair
+   sign in natural prime density.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+Work first on the common finite refinement fixing the ordinary
+rows, congruences, module actions and old cocycle tests for choosing
+the lifts. Include the label $\theta$ as well. We use a single
+finite normal quotient carrying these tests and the primitives
+for \eqref{B4}. Tests of localization and the choices by zero versus
+nonzero localization are conjugacy invariant. As in
+Section~\ref{row},
+choose $h,h'$ trivial on $V$ and all the pair fields with arbitrary
+prescribed evaluations on the independent classes
+$x,y,(a_p)_{p\in J}$. The pair fields are abelian, so fixing them
+does not reduce the image.
+
+Multiplication of Frobenius by $[h,h']$ fixes all the old cocycles
+used in choosing lifts, since $h,h'$ act trivially on every $W$.
+For $Z=X$ or $Y$, the change in $C(Z,r)$ is
+\[
+ e((\pi Z)(h),(a_p+a_t)(h'))+
+ e((\pi Z)(h'),(a_p+a_t)(h)).
+\]
+This follows from the coboundary equation for the primitive,
+since pairing with a diagonal vector takes the sum of the other
+coordinates. Take $h$ evaluating only on $x$ or only on $y$,
+and $h'$ only on $a_t$, with values pairing to one. This fixes
+$\theta$, whose change uses $x,y$ alone. It flips the chosen
+entry on every pair incident with $t$. In a star around $p$
+it flips exactly one chosen entry. This proves part 1 by
+Chebotarev. We do not assume independence around cycles.
+
+Next take $h,h'$ evaluating only on $x,y$ respectively with
+values pairing to one. For a vertex $p$ take inertia $g$ at $p$.
+It fixes $V$ and swaps the two coordinates exactly on those
+comparison modules whose pair contains $p$. Set $k=[g,h]$.
+For any old cocycle $Z$ on any such module,
+\[
+                 Z(k)=(g-1)Z(h).
+\]
+Thus $Z(k)$ is the constant vector with entry $(\pi Z)(h)$
+on incident pairs and zero elsewhere. The element $[k,h']$
+again fixes the old evaluations, the abelian tests and $\theta$.
+It adds zero to both entries of every $D$ because $\pi r=0$.
+It adds one to $H$ exactly on pairs incident with $p$, by the
+same commutator formula applied to $X,Y$. This is a bijection
+on the finite quotient fixing the comparison graph. On a
+fixed simple path from $p$ to another vertex, the product of
+the signs $(-1)^H$ along the path therefore changes sign.
+By \eqref{B5} that product equals the desired endpoint product.
+Chebotarev proves part 2.
+\end{proof}
+\begin{proof}[Proof of Theorem~\ref{exception}]
+For $p,t$ of the same type, condition initially only on $q$ missing
+$a,b$ in $\mathcal P_3$. The type condition on $\theta$ has
+probability $1/2$, the two adjacencies both hold with conditional
+probability $1/4$, the comparison edge occurs with conditional
+probability $1/4$, and each product sign occurs on it with
+conditional probability $1/2$. Thus each sign on this event
+accounts for $1/64$ of the initial primes. For either chosen
+outcome at each vertex, one product sign rules out failure at
+both vertices. Each individual row has relative size $1/2$ in
+the initial primes. Dividing by this proportion gives \eqref{B1}.
+If two distinct vertices each had an outcome with upper density
+less than $1/64$, choosing those outcomes would contradict \eqref{B1}.
+
+For \eqref{B2} let $N=|J|>0$, and now average over $\mathcal Q$ through
+$X$. Write $M(q)$ for the number of components on present vertices.
+Given $I_p=1$, the degree of $p$ has limiting binomial law
+with parameters $N-1,1/8$ by part 1 of Lemma~\ref{translations} and the independent adjacencies.
+Counting a component by the sum of reciprocal closed degrees gives
+\[
+ \limsup_X\mathbb E M \le
+ \lim_X\mathbb E\sum_{I_p=1}\frac{1}{1+\deg p}
+ =\frac{N}{2}\int_0^1(7/8+t/8)^{N-1}\,dt
+ =4(1-(7/8)^N).
+\]
+For real weights $u_p$, set $Z_L=\sum_{p\in L}u_p f_p$ on each
+component $L$. By part 2 of that lemma all off-diagonal terms cancel in the limit,
+so
+\[
+           \lim_X\mathbb E\sum_L Z_L^2=\tfrac12\sum_{p\in J}u_p^2 .
+\]
+This calculation uses only products of two signs within a component.
+The signs themselves need have no limiting means. Applying Cauchy
+first over components and then over primes gives
+\[
+ \limsup_X\left|\sum_p u_p\mathbb E(I_p f_p)\right|^2
+       \le 2\sum_p u_p^2 ,
+\]
+where $I_p f_p$ is taken as zero at absent vertices. Passing to
+a convergent subsequence of the finite vector of means proves
+the same bound 2 for the limsup of its squared norm. Finally
+\[
+ \mathbb E_{\mathcal Q,\ q\le X}(I_p f_p)
+                    =\tfrac12-2P_p(X)+o(1).
+\]
+Indeed $\mathcal Q$ and $\mathcal R_p$ have equal prime density,
+their intersection has half that density, and every stop at two
+is in the intersection. This gives \eqref{B2}.
+\end{proof}
+The loss of the individual sign is explicit. In a component,
+multiplying all signs by $-1$ preserves every edge observation.
+The graph estimates do not prohibit choosing the remaining sign
+so that a particular specified vertex always has $b_p=0$ when
+present. Thus the comparisons alone do not prove infinitude at
+$181$. No inference from square summability to a limit for this
+named member is valid.
+\subsection{Three concrete choices}
+For $a=13,b=137$ the third primes $73,181,193$ are all admissible
+and $q=367$ belongs to all three rows. One can check this directly
+by two-descent. For each $p$ in that order the two-Selmer dimensions
+at
+\[
+  ab,\ ap,\ bp,\ -367a,\ -367b,\ -367p,\ -367abp
+\]
+are $(2,2,2,2,2,0,2)$, and the first pairing at the last parameter has rank two.
+The supplement verifies these small inputs with the two-descent
+and Cassels pairing in \cite[entry \texttt{ellrank}]{PARI}.
+For output $[r,R,s,L]$ the upper rank bound $R$ plus the pairing rank $s$
+is the two-Selmer dimension since $V$ has no rational invariants.
+The graph follows by \eqref{kernel}, and \eqref{B3} makes all
+three types equal. Thus at least two of these three fixed families
+have infinitely many stops at two.
+
+\section{An individual sign as a product of residue symbols}\label{sign}
+Keep any admissible $a,b,p$. Put $A_q=E_{-abpq}$, and call
+$q\in\mathcal R_p$ a survivor if $r_p(q)>1$. On these primes set
+\[
+ b(q)=B_{-abpq}^{(2)}(x,y)=\mathbf{1}_{\{r_p(q)=2\}}.
+\]
+We now compare $q$ to a fixed survivor $w$. The class $a_p$
+repairs the local four-Selmer lift at $q$. Its two contributions
+cancel. The remaining product of quadratic symbols of conjugate
+values at primes over the same rational prime is a spin.
+\begin{theorem}\label{symbol}
+There are at most two fields $J$ of degree 96 in the construction
+below. In them a finite union of narrow ray classes of degree-one
+primes counts each $q$ with $r_p(q)>1$ exactly twice, and no other
+rational primes, away from the fixed bad places. Take two primes
+$\mathfrak q,\mathfrak w$ in the same one of these classes, over
+distinct $q,w$. Write $(z)=\mathfrak q/\mathfrak w$ with $z$ positive
+at every real place and congruent to one at the finite modulus.
+Then
+\begin{equation}
+ (-1)^{b(q)+b(w)}
+     =\left(\frac{P(z)}{\mathfrak q}\right)_J
+      \left(\frac{P^t(z)}{\mathfrak w}\right)_J. \label{C1}
+\end{equation}
+Here $P$ multiplies 48 specified conjugates and $P^t$ uses the
+reverse relation. Neither product includes the identity embedding.
+The first symbol reduces to three symbols in a degree-eight field,
+at two linear primes and one quadratic prime above $q$. The second
+symbol has fixed denominator once $w$ is chosen. Formula \eqref{C1} is
+unconditional and needs one initial bit per class. We denote the quadratic residue
+symbol at an odd prime $\mathfrak v$ of $J$ by $(\,\cdot\,/\mathfrak v)_J$.
+\end{theorem}
+\subsection{Fields and markings}
+We use inhomogeneous cochains and denote cup products here by $\smile$. Products of vector cochains include
+the Weil pairing in the indicated order. Fix cocycles $x=a_a$,
+$y=a_b$ and $u=a_p$. On the survivors $x,y$ lift to four-Selmer.
+Set $\Sigma=\{2,431,a,b,p,\infty\}$.
+
+Choose a primitive $d\gamma=y\smile x$ in $\mathbb F_2$ unramified
+outside $\Sigma$. This is possible by Kummer isotropy on $E_{abp}$,
+Brauer injectivity and subtraction of quadratic characters to kill
+extra odd inertia. At a marked place over a prime of our row we may
+take Frobenius to act by a fixed transposition $\sigma$ on $V$ and
+to have $x=y=0$ on it. Indeed the two local classes vanish, and
+conjugation can simultaneously change their two coboundary vectors
+arbitrarily by Section~\ref{joint}.
+The value of $\gamma$ there is independent of such a marking by
+local comparison \eqref{A5}--\eqref{A6}.
+Use two disjoint parts according to that value. On the part of
+value one add the quadratic character of $-1$ to $\gamma$, as
+$q\equiv3\bmod4$. Thus in each part the chosen primitive has value
+zero. We use its own field for each part.
+
+The following action on $\mathbb F_2\oplus V\oplus\mathbb F_2$
+has image $G$ of order $6\cdot4^2\cdot2=192$,
+\begin{equation}
+ g(d,v,c)=(d,g v+d x(g),c+e(y(g),g v)+d\gamma(g)). \label{C3}
+\end{equation}
+The primitive equation gives the action. All pairs of translations
+occur over the residual field, and their commutators give the
+independent central flip, proving the order. Let $N$ be its field.
+Use $s=(\sigma,0,0,0)$ in the coordinates
+$(g|_V,x(g),y(g),\gamma(g))$, $H=\langle s\rangle$, $J=N^H$.
+On $G/H$ take the invariant relation with row at $H$ given by
+$\gamma(h)=1$ on $hH$. This is well defined since multiplication
+on either side by $s$ preserves $\gamma$. Define
+\begin{equation}
+ P(z)=\prod_{\gamma(h)=1}h(z),\qquad
+ P^t(z)=\prod_{\gamma(h^{-1})=1}h(z) \label{C4}
+\end{equation}
+with each product over cosets $hH$. The results belong to $J$.
+
+For a prime in this part the degree-one primes of $J$ correspond
+to markings with Frobenius $s$, modulo $H$. There are eight.
+Indeed $C_G(s)$ has residual action in $\langle\sigma\rangle$,
+translations in the two fixed lines and arbitrary central bit.
+Divide its order 16 by two. Equivalently fix one marked place of
+$N$ and use the cosets fixed by $s$.
+
+For each survivor $w$, choose four-Selmer cocycles $x_4,y_4$ of
+$A_w$ with doubles the \emph{given} cocycles $x,y$. Call a marking
+normalized if both lifts vanish on its inertia. This condition
+depends only on the marked degree-one prime in $J$.
+
+\begin{itemize}
+\item Both lifts are local coboundaries at $w$. A Kummer point reducing
+  to zero modulo two is twice a local point. The group of local
+  points modulo two is generated by the nonzero rational two-torsion
+  point. Indeed its size is two by the odd residue characteristic
+  and the transposition, and that point has no rational half since
+  inertia acts by $-1$ on four-torsion. Doubling a local point
+  therefore gives zero modulo four.
+\item For a local coboundary $dD$ of the lift, $2D\in V^\sigma$,
+  since the prescribed residual cocycle vanishes locally. The lift
+  vanishes on inertia exactly when $2D=0$. Then subtracting a
+  coboundary of an element of $V$ makes it identically zero locally.
+  Choices of global lifts differ by a $V$-cocycle in the Selmer
+  plane, by Kummer compatibility with inclusion. These differences
+  are unramified at $w$.
+\item Under conjugation by $h$, the vector $2D$ goes to
+  $h(2D)+x(h)$ for the first lift, and likewise with $y$ for
+  the second. This follows by conjugating the coboundary. Elements
+  above $H$ preserve the zero test, and the centralizer supplies
+  all four pairs of fixed-line translations with equal multiplicity.
+  Thus precisely two of the eight markings are normalized.
+\end{itemize}
+\subsection{Transport within a ray class}\label{ray}
+In $J$ take the modulus consisting of all real places, $8$ at
+the dyadic places and exponent one above the odd primes of $\Sigma$.
+Keep exactly the ray classes containing a normalized degree-one
+prime $\mathfrak w$ of a survivor in this part. We show that
+\emph{every} degree-one prime $\mathfrak q$ in any kept class is
+likewise normalized and lies over a survivor in the same part.
+
+On $G_J$ the following functions are quadratic characters.
+\begin{itemize}
+\item The action on $N/J$ is a character. For the unique nonzero
+  functional $\lambda$ on $V/(\sigma-1)V$, so is $\lambda u$,
+  since the action preserves $\lambda$.
+\item Choose $\eta$ with $d\eta=y\smile u$ unramified outside $\Sigma$
+  as for $\gamma$, using the common Selmer group on $E_{abp}$.
+  Then $\eta|_{G_J}$ is a character since $y|_{G_J}=0$.
+\end{itemize}
+All are unramified outside $\Sigma$ and trivial on the local ray
+units, which are squares there. By ray reciprocity \cite[V, Theorem 3.5]{Milne}
+their values agree at $\mathfrak q,\mathfrak w$. In particular
+Frobenius is $s$, and $\lambda u=1$. The norm of the generator $z$
+in Theorem~\ref{symbol} is $q/w$, positive and locally square on $\Sigma$.
+This also fixes $q\bmod 8$ and $(q/431)$. The local comparison
+\eqref{A5}--\eqref{A6} applied to $y,x$ gives equality of the two first pairings,
+since $x=y=\gamma=0$ on both marked local groups. Thus $q$ survives.
+For two distinct primes in the class over the same rational prime,
+one may first use a third prime over another rational prime.
+Such primes exist by the ray class field and Chebotarev over $J$,
+since the prime ideals of residue degree greater than one have
+density zero. Below assume $q\ne w$.
+
+Normalize $x_4,y_4$ to be zero locally at the marked $w$.
+Let $\chi$ be the binary character of $q/w$. Take the Kummer
+cocycle of $z$ in the permutation module of its 96 embeddings
+(one square root per embedding). Send a basis vector at $hH$ to
+$h(1,0,0)$ in \eqref{C3}. The map is equivariant, and the image is
+a cocycle $(\chi,U,S)$ by the norm identity, so
+\begin{equation}
+ dU=x\smile\chi,\qquad dS=y\smile U+\gamma\smile\chi. \label{C5}
+\end{equation}
+On $\Sigma$ the permutation cocycle is a coboundary. In particular
+$U$ is locally Kummer there, being a coboundary plus a multiple
+of $x$. At the marked $q,w$ the only odd valuation is at $H$,
+so the tame inertia value is $(1,0,0)$. Here $U,S$ are unramified
+cocycles by the local vanishing of $x,y,\gamma$. Elsewhere outside
+$\Sigma$ everything is unramified.
+
+At $q$, $x_4$ is unramified with values in $V$ because $x=0$
+there. Choose $\delta\in\mathbb F_2$ so that
+\[
+ \lambda\big((x_4+U)(\operatorname{Fr}_q)\big)+\delta=0 .
+\]
+Replace $(U,S)$ by $(U',S')=(U+\delta u,S+\delta\eta)$.
+This preserves \eqref{C5}, and
+\begin{equation}
+ x_{4,q}=x_4+U'+\chi x \label{C6}
+\end{equation}
+is a four-Selmer lift on $A_q$, where $\chi x$ denotes a
+pointwise product. Indeed the action on four-torsion changes
+by $(-1)^\chi$. The resulting differential of $x_4$ is
+$\chi\smile x$. For the pointwise product
+$d(\chi x)=\chi\smile x+x\smile\chi$ over $\F$.
+The two terms therefore cancel with $dx_4$ and $dU'$
+in \eqref{C6}. At $q$ the
+unramified $V$-cocycle in \eqref{C6} is now a coboundary since
+$\lambda u(\operatorname{Fr}_q)=1$. At $w$ it is unramified
+on a good curve, and on $\Sigma$ the character splits and
+$u$ is locally Kummer for $A_w$ there. This last assertion uses
+the nonedges from $p$ to $a,b$ and the ramified line at $p$.
+At all other places use good unramified conditions.
+
+The same transport works for $y$, sending the basis at $hH$
+to $(1,y(h))$ with the affine action on these points. Only the
+first two coordinates of the construction are needed. Both
+lifts have zero inertia at $q$, proving the ray class assertion.
+The correction by $u$ could not simply be omitted. An arbitrary
+unramified class on $V$ at $q$ need not lie on the ramified twist
+line.
+\subsection{Evaluating the pairing}\label{eval}
+Write $C=A_w$ and let $R$ be its restriction of scalars back
+to $\mathbb Q$ after base change to $\mathbb Q(\sqrt{q/w})$.
+Use the sum and second coordinate on its torsion after splitting.
+The sum-and-difference isogeny from $A_w\times A_q$ sends
+$(x_4,x_{4,q})$ to the two-Selmer cocycle $X=(x,U'+\chi x)$.
+Likewise obtain $Y$ with sum $y$. For the first pairing on $R$,
+\[
+                 B^R_1(X,Y)=b(w)+b(q).
+\]
+This follows from the isogeny identity \eqref{A9}
+at step two. It is important here that we used the actual images
+of four-Selmer lifts. We did not assume that arbitrary lifts
+through the sum give the same answer.
+
+Choose $d\Gamma=y_4\smile x_4$ with values in $\mu_4$ written
+additively, reducing to $\gamma$. Following \cite[Vol.~IV, \S8]{Book}, use local Kummer isotropy, Brauer injectivity and subtraction of
+fourth-root Kummer cocycles to kill inertia away from $\Sigma,w$.
+At the marked $w$ too the restriction of the primitive is a
+cocycle since the two inputs vanish there. Kill its inertia
+by the Kummer cocycle of $w$. The discrepancy of the reduction
+from $\gamma$ is a quadratic character unramified outside $\Sigma$,
+so correct it by the fourth-root Kummer cocycle of a rational
+representative supported there. This keeps the marked inertia zero.
+The primitive need not vanish on \emph{conjugate} inertia groups at $w$.
+
+The local formula we need is
+\begin{equation}
+ b(q)+b(w)=\sum_{v=q,w}
+       \big(\Gamma(\operatorname{Fr}_v)/2+S'(\operatorname{Fr}_v)\big).
+ \label{C7}
+\end{equation}
+Here the restriction of $\Gamma$ is even at both marked places.
+We give the cochain calculation, including the signs. Use
+\cite[Definition 3.2]{MS} with the other argument on the left
+of the cup.
+In sum and second coordinates take the cochain lift
+$f=(x_4,\widetilde U'+\chi x_4)$ of $X$ on $R[4]$, with tildes
+denoting arbitrary lifts and $\chi$ lifted to zero or one.
+Its differential is diagonal, say $(0,2d_0)$. Explicitly the second coordinate satisfies
+\[
+ 2d_0=d\widetilde U'-x_4\smile\chi
+       +2(\chi x)\smile\chi+2\chi\smile U'.
+\]
+Indeed an element with $\chi(g)=1$ sends a second coordinate
+to the sum minus that coordinate before the ordinary action.
+Expand $\chi(gh)=\chi(g)+\chi(h)-2\chi(g)\chi(h)$ over the integers.
+A primitive of $y\smile d_0$ is
+\[
+ \epsilon=
+ \frac{-y_4\smile\widetilde U'-\Gamma\smile\chi+d\widetilde S'}{2}
+       +S'\smile\chi+y\smile(\chi U'+U').
+\]
+The numerator reduces to zero by \eqref{C5}. For the differential use
+$d\chi=2\chi\smile\chi$ integrally and
+\[
+ d(\chi U'+U')=\chi\smile U'+U'\smile\chi+(\chi x)\smile\chi
+\]
+in binary cochains. These identities give
+$d\epsilon=y\smile d_0$. To see the change in cup order,
+$K(g,h)=e(d_0(g,h),y(gh))$ has differential
+$d_0\smile y+y\smile d_0$. When $d_0=dl$ locally, $K$ differs
+from $l\smile y+y\smile l$ by the differential of $e(l(g),y(g))$.
+The diagonal pairs against the sum coordinate, which explains
+the appearance of $y$ alone. The local invariant is therefore
+that of $y\smile l-\epsilon$, with $l$ the diagonal discrepancy
+between $f$ and a local lift having the same sum.
+At places in $\Sigma$ use split local four-Kummer lifts of $X$
+with sum $x_4$. In the local invariant the second coordinate
+of that lift replaces $\widetilde U'$. Indeed choose $Z$ to be a local Kummer lift of $U'$ and take the other
+coordinate to be $x_4-Z$. A coboundary adjustment ensures
+$2Z=U'$ on cochains. Now $\widetilde U'-Z$ is the image of $l$ under $V\hookrightarrow C[4]$, so subtracting
+$y\smile l$ effects precisely this substitution.
+Kummer isotropy kills
+the numerator after this replacement and hence its half by
+$H^2(\mu_2)\hookrightarrow H^2(\mu_4)$. It also kills
+$y\smile U'$. At good unramified places away from $q,w$ use
+unramified lifts with prescribed sum, obtained by lifting the
+Frobenius value. There the entire invariant is unramified.
+
+At \emph{both} marked places we need a local four-Kummer lift
+with sum exactly $x_4$ so the discrepancy pairs via $y=0$.
+\begin{itemize}
+\item At $w$ we have $x_4=0$. The unramified $U'$ lifts to a
+  four-Kummer cocycle on the good curve $A_q$. Use the
+  anti-diagonal inclusion of $A_q$ into $R$.
+\item At $q$ the $V$-valued $x_4$ lifts through doubling to a
+  four-Kummer cocycle on the good curve $C$. Its diagonal
+  inclusion has sum $x_4$ and reduction with second coordinate
+  $x_4$. The latter differs from $U'$ by a $V$-coboundary by
+  \eqref{C6}. Adjust by a coboundary in the anti-diagonal, lifting
+  its degree-zero vector to four-torsion. This preserves the sum.
+\end{itemize}
+Thus only $\epsilon$ contributes at these two places. At $w$
+we have $y_4=0$. At $q$ the term with $y_4$ is unramified,
+using an unramified cochain lift of $U'$ on $C$. In both cases
+take $\widetilde S'$ unramified. Apart from unramified terms
+this leaves $(\Gamma/2+S')\smile\chi$. Pairing an unramified
+bit with a ramified quadratic character gives its Frobenius
+value, proving \eqref{C7}. No inverse of $\sigma-1$ was used.
+
+Now $\eta(\operatorname{Fr}_q)=\eta(\operatorname{Fr}_w)$ by
+the ray condition in Section~\ref{ray}. The contribution of
+the local repair in \eqref{C7} is therefore
+\[
+  \delta\big(\eta(\Fr_q)+\eta(\Fr_w)\big)=0.
+\]
+We may replace $S'$ by $S$. At either marked prime the last coordinate
+of \eqref{C3} is preserved. The Kummer signs over the embeddings with
+$\gamma(h)=1$ therefore multiply to the Frobenius sign on a
+square root of $P(z)$. This product is a local unit. Thus
+\begin{equation}
+ (-1)^{S(\operatorname{Fr}_v)}
+                          =(P(z)/\mathfrak v)_J,\qquad v=q,w. \label{C8}
+\end{equation}
+\subsection{Why the relation reverses at the fixed prime}
+The restriction $\Gamma/2$ to $G_J$ is a quadratic character.
+Indeed $\gamma=0$ there and both lifts have values in $V$, on
+which the four-Weil pairing is trivial. Evaluate this character
+on the principal idèle $z$ by the
+Hilbert product formula \cite[V, Example 5.4]{Milne}.
+The places over $\Sigma$ contribute trivially by the local square
+conditions. Only $\mathfrak q$ and the places over $w$ can
+contribute. At $\mathfrak q,\mathfrak w$ the terms are the two
+Frobenius values in \eqref{C7} since the valuations are $1,-1$.
+
+Let $\iota$ be a tame generator at the marked $w$. It acts by
+$-1$ on $C[4]$, trivially on $\mu_4$, and
+$x_4(\iota)=y_4(\iota)=\Gamma(\iota)=0$. For a place of $J$
+over $w$ corresponding to the orbit of $hH$ under $s$,
+\begin{equation}
+ \frac{\Gamma(h^{-1}\iota h)}{2}
+         =e(y(h),x(h))=\gamma(h)+\gamma(h^{-1}). \label{C9}
+\end{equation}
+Use any lift of $h$ to the absolute group. For the first equality expand $d\Gamma=y_4\smile x_4$ for $k\iota k^{-1}$ and $kk^{-1}$
+with $k=h^{-1}$. Inserting $\iota$ negates the transported
+$x_4(k^{-1})$ without changing the transported scalar. The difference
+is $-2e_4(y_4(k),x_4(k))$, which after halving gives the asserted
+bit by invariance of $e$. The second equality is the primitive
+equation on $h,h^{-1}$.
+
+At each other place over $w$, $z$ is a unit. Its local factor
+is its quadratic residue symbol raised to the bit \eqref{C9}, by
+the odd-place Hilbert formula. Multiplying over the orbits
+is exactly the symbol of $P(z)P^t(z)$ at $\mathfrak w$, by
+taking residue norms to $\mathbb F_w$. Thus the two $\Gamma/2$
+terms in \eqref{C7} together replace the forward symbol at $\mathfrak w$
+in \eqref{C8} by the reverse one. This proves \eqref{C1}.
+
+For the smaller numerator field, let $L$ be the field of
+$(1,0,0)$ in \eqref{C3}. Its eight conjugate points are $(1,v,c)$.
+Since $H$ fixes this point, $L\subset J$. Take
+$\alpha=N_{J/L}z$. In \eqref{C4} each fibre over a point with $c=1$
+multiplies to the corresponding conjugate of $\alpha$. Frobenius
+acts there by $v\mapsto\sigma v$, giving two fixed points
+and a two-cycle. Taking residue norms gives the claimed three
+symbols of $\alpha$. This finishes the proof of Theorem~\ref{symbol}.
+\section{Distribution on an individual row}\label{est}
+Use the following short character sum hypothesis $C_k$, in
+the notation of \cite[\S2.5]{KM}. For some fixed $\delta_k>0$,
+any nonprincipal real Dirichlet character of modulus at most
+$B^k$ has sum $O(B^{1-\delta_k})$ over any interval of length
+at most $B$, uniformly for $B\ge2$.
+
+\begin{theorem}[Conditional distribution]\label{balance}
+Under $C_{1728}$ the relative natural densities on $\mathcal R_p$ are
+\begin{equation}
+ \Pr(r_p=1)=\tfrac12,\qquad
+ \Pr(r_p=2)=\tfrac14,\qquad
+ \Pr(r_p>2)=\tfrac14. \label{C2}
+\end{equation}
+The first is unconditional. Under $C_k$ for every fixed $k\ge3$ the
+second bit is fair on the survivors even after any fixed
+positive-density Frobenius refinement of that set. Thus under
+that assumption no fixed Galois extension determines this bit
+even up to a set of density zero among the survivors.
+\end{theorem}
+\begin{proof}
+For the forward relation in \eqref{C4}, a pair is asymmetric exactly
+when the last bit of \eqref{C9} is one. Among elements of $G$ this
+has probability $(3/4)(1/2)=3/8$, by independent $x,y$.
+It follows that there are precisely
+\[
+                       96^2(3/8)/2=1728
+\]
+unordered pairs with just one direction present. There are no loops.
+
+Fix one kept ray class, its $\mathfrak w$, and its initial sign.
+Choose an integral inverse ideal representative $\mathfrak c$
+prime to the modulus and $w$. Write $(\pi)=\mathfrak c\mathfrak q$
+and $(d)=\mathfrak c\mathfrak w$. Then $z=v\pi/d$ with a unit
+$v$ taken from a fixed finite list by residue and sign data.
+The reverse symbol in \eqref{C1} is a finite residue test on these
+generators since the denominator prime is fixed and its own
+embedding is excluded. In the forward symbol $P(v/d)$ gives a
+fixed quadratic ray character of $\mathfrak q$ for each choice.
+Omit the finitely many primes in the fixed supports. We are left
+with precisely the sequences
+\[
+              \text{finite weight}\ \cdot (P(\pi)/\mathfrak q)_J
+\]
+of Appendix~\ref{analysis}, with finite residue and sign weights.
+Independence of the corrected value from the generator follows
+from \eqref{C1}. Neither the nonnormal field nor the reciprocal edges
+are covered directly by \cite[Theorem 1]{KM}. The relevant
+condition in the appendix is the presence of at least one pair
+with just one direction. For the linear estimate \eqref{L7},
+write $\pi=a_0+\beta$ along a line parallel to 1. After removing
+bad primes and even exponents, the squarefree modulus divides
+\[
+        \prod_{i\to j,\ j\not\to i}(\beta_j-\beta_i)
+\]
+for the distinct conjugates of $\beta$ on the retained lines.
+In fact each remaining prime has just one colliding unordered
+pair and odd multiplicity. The displayed product is a nonzero
+rational integer by invariance and integrality. Its absolute value
+is $O(B^{1728})$ for conjugates $O(B)$. Enlarge $B$ by a fixed
+factor. Thus $C_{1728}$ suffices. The bilinear estimate
+\eqref{L8} and prime isolation finish the proof of mean zero
+on each kept class. Undoing the constant multiplicity two gives
+\eqref{C2} by Theorem~\ref{first}.
+For a further fixed Frobenius condition take a common finite
+Galois field $M$ containing $N$, the ray class data and the
+extra test. On the marked primes of $J$ partition by conjugacy
+classes in $\operatorname{Gal}(M/J)$. For a representative $g$
+use $J'=M^{\langle g\rangle}$ and count degree-one primes with
+Artin symbol $g$ in $M/J'$. Each prime of that class in $J$ has
+the same multiplicity $|C_{\operatorname{Gal}(M/J)}(g)|/|\langle
+g\rangle|$ by the coset count. Pull the row back along the map
+of embeddings to those of $J$ and use the norm to $J$ in the
+generator argument. Indeed the fibres multiply to the conjugates
+of the norm, and fixed residue tests pull back to finite tests.
+The pulled-back relation still has an asymmetric edge and no loop.
+The degree can now increase, so use the conjecture for all fixed
+exponents.
+\end{proof}
+\subsection{An unconditional alternative}
+One way to prove balance on a given class would be to establish
+for each sequence $s$ of Appendix~\ref{analysis} on that class
+\[
+  \sup_{R<t\le2R}
+   \left|\sum_{\substack{R<N\mathfrak n\le t\\
+                          \mathfrak d\mid\mathfrak n}}
+                  s(\mathfrak n)\right|=o_{\mathfrak d}(R/\log R)
+\]
+for every fixed squarefree ideal $\mathfrak d$. Indeed use
+\eqref{L8a} below with fixed cutoff, partial summation, and
+then let the cutoff grow. We can bound the sums with a big
+$O$ by the same estimate, but the improvement to little-oh is open.
+A different sufficient criterion allows many exceptional character sums.
+
+\begin{theorem}\label{alternative}
+Either there are cutoffs $X\to\infty$ along which the three
+empirical proportions in \eqref{C2} converge to the displayed values,
+or the following holds for some $c>0$. For every fixed
+$0<\varepsilon<1$ and \emph{every sufficiently large integer} $L$,
+at least $L^{96-\varepsilon}$ distinct pairs $(D,t\bmod D)$,
+involving at least $L^{48-\varepsilon}$ distinct odd squarefree
+moduli, satisfy
+\begin{equation}
+ L^{64-\varepsilon}<D\le L^{1729},\qquad
+ \left|\sum_{j=1}^L\left(\frac{t+j}{D}\right)\right|
+                  >cL/\log L . \label{C10}
+\end{equation}
+In particular to get infinitely many stops at two it would suffice,
+for one such $\varepsilon$ and each $c>0$, to fall below \emph{either}
+count at arbitrarily large lengths. This allows exceptional moduli
+and requires no uniform power saving.
+\end{theorem}
+\begin{proof}
+Assume the first alternative fails. Since the first proportion
+converges to $1/2$, the second must stay a fixed distance from
+$1/4$ at every sufficiently large cutoff. Consequently the sum of
+$(-1)^{b(q)}$ over survivors through $X$ has absolute value
+$\gg X/\log X$ by the first form law and the positive row density.
+Take $X=(L(\log L)^{22})^{96}$. Discard the interval through
+$2^{-j_0}X$ for a sufficiently large fixed $j_0$, using the prime
+number theorem. On some dyadic interval $(R,2R]$ left over, one
+of the finitely many prime-ideal sequences in Section~\ref{est} has a
+sum of size $\gg R/\log R$, by the multiplicity two. Prime ideals
+of higher residue degree contribute $O(\sqrt R)$. Set $B=R^{1/96}$,
+so $B\asymp L(\log L)^{22}$.
+
+Insert the log norm weight, which differs from $\log R$ by
+$O(1)$ on the primes in question. In the
+prime isolation formula \eqref{L8a}
+take the divisor cutoff a sufficiently large constant. Some
+squarefree divisor from this fixed finite list gives an unweighted
+sum on its multiples of magnitude $\gg R/\log R$ up to some
+endpoint in the block, by partial summation. The sequence, block
+and divisor may vary with $L$. All choices affecting the constants
+are finite.
+Apply the progression bound \eqref{L8h}
+with truncation $(\log B)^{10}$ and $\Delta=c_1/\log B$ for
+sufficiently small fixed $c_1>0$. At least $\gg B^{95}/\log B$
+lines have a progression sum exceeding $\Delta B/m$ for a step
+$m\ll(\log B)^{20}$ coprime to its odd squarefree conductor $D>1$.
+Fix one step and one dyadic conductor range $Q\le D<2Q$ retaining
+$B^{95-o(1)}$ lines. We have $D\ll B^{1728}=o(L^{1729})$.
+Also $D>B^{1/2}$ by complete periods. Along each such line
+translate the progression by $mj$ for $1\le j\le L$ and average.
+The endpoint cost is at most $2L=o(\Delta B/m)$.
+The triangle inequality gives $\gg\Delta B/m$ starting
+points on the line satisfying the sum bound of \eqref{C10} after
+factoring out the character of $m$. In total there are
+$B^{96-o(1)}$ occurrences before removing repetitions.
+
+For a fixed conductor and shift the multiplicity is
+$B^{o(1)}(1+B^{96}/Q^2)$ by packing.
+Indeed specify the colliding pair over every prime of $D$
+in $B^{o(1)}$ ways. For two starting points in the integral
+box with those specifications and the same shift, the norm
+of the difference is divisible by $D^2$. Both colliding
+conjugates agree between the points modulo the chosen prime
+in the normal closure. Distinct points are therefore separated
+by $\gg Q^{2/96}$ in a box of side $O(B)$.
+On the other hand \cite[Theorem 1.3]{Moment}
+bounds the number of distinct pairs in the bin satisfying the
+sum bound by $B^{o(1)}Q^{3/2}$. Indeed the Jacobi characters are
+primitive of cubefree modulus. Use their complete $2l$-th moment
+with $l=900$, so that $L^l\ge\sqrt D$, and absorb fixed powers
+of divisor functions and logarithms in $B^{o(1)}$. Combining
+the bounds gives
+\[
+ B^{96-o(1)}\le B^{o(1)}(Q^{3/2}+B^{96}/\sqrt Q).
+\]
+Since $Q\gg B^{1/2}$ this forces $Q\ge B^{64-o(1)}$.
+The shift multiplicity is now $B^{o(1)}$, so there are
+$B^{96-o(1)}$ distinct pairs. Finally
+the conductor multiplicity bound \eqref{L8i}--\eqref{L8j}
+gives at most $B^{47+o(1)}$ lines for any one $D\ge B^{48}$.
+Thus at least $B^{48-o(1)}$ distinct conductors occur. Passing
+back to $L$ proves \eqref{C10}.
+\end{proof}
+The moment bound permits the second alternative at large
+conductors. This leaves both unconditional infinitude at $181$
+and the full individual distribution open.
+\section{A numerical check using one theta series}\label{data}
+
+For $13,137,181$ we enumerated all $4500$ primes in $\PP_3$
+up to $200000$. Using only two-descent, test the three pair
+dimensions at $-13q,-137q,-181q$ for the pattern $(2,2,0)$.
+There are $567$ matches. Computing the rank of the first Cassels
+pairing on these planes gives $279$ nonzero forms. We can check
+these labels and investigate higher indices by a second calculation.
+
+\subsection{The coefficient and the extra input}
+Here is the definition of $c(n)$ from \cite[\S5]{Codes}.
+Let $B=(-1,-431)_{\Q}$, ramified at $431,\infty$, with generators
+$i,j$ of squares $-1,-431$ and $ij=-ji$. Use the maximal order
+\[
+ O=\langle 1,i,(1+j)/2,i(1+j)/2\rangle_{\Z}
+\]
+(closed under multiplication and of reduced discriminant 431).
+For representatives $I_s$ of the right ideal classes let $O_s$
+be their left orders and $w_s=|O_s^\times|/2$.
+On functions on the classes use the Hecke operator summing over
+right subideals of relative norm $l$. Let $f=(f_s)$ be the primitive
+integral eigenfunction for $E$ with value 3 at the unique class
+of weight 3. Define, with $B^0$ the trace-zero space,
+\begin{equation}\label{eq:form}
+ \sum_{n\ge1} c(n)e^{2\pi i n z}=\frac12\sum_s\frac{f_s}{w_s}
+       \sum_{v\in(\Z+2O_s)\cap B^0}e^{2\pi i z\,\nr(v)} .
+\end{equation}
+Take the common eigenspace for $T_2=-1$ and $T_3=3$.
+The count uses the 37 classes constructed by
+enumerating right ideals of small prime norm and testing
+equivalence by norm one in the multiplier lattice. Its norm
+is scaled by the ratio of ideal norms. In that lattice the
+number of representations of $\ell$ divided by $2w_t$ gives
+the entry at $(s,t)$ for multipliers taking $I_t$ into $I_s$.
+The two eigenspace dimensions in succession are two and one.
+The supplement checks $\sum 1/w_s=430/12$ and $w_s\mid f_s$.
+In the ternary lattice, complete the square in the first
+variable and take just one of the opposite nonzero roots modulo
+431. This counts one vector per pair $\{v,-v\}$. A second
+completion of squares leaves a test for integer roots, with the
+original congruences imposed.
+
+For a set $U$ of $2s$ vertices with exactly one in $\PP_3$,
+put $n=\prod U$. The additional comparison used for interpretation
+is \cite[\S\S5--6 and Appendix A]{Codes}
+\begin{equation}\label{valuation}
+ 2v_2(c(n))=2s+\ell_{\Z_2}\Sel_{2^\infty}(E_{-n}/\Q).
+\end{equation}
+Both sides allow infinity. For two vertices in $\PP_1$ use
+$n=3\prod U$ in the same comparison. The auxiliary prime 3 acts
+by a three-cycle with zero local cohomology. The theorems above
+are independent of \eqref{valuation}. With this input the pair
+edge bit is $c(n)/2\bmod 2$, and on a plane a finite $r$ gives
+$v_2(c(n))=s+r$. Indeed the length is $2r$ by \eqref{A3}.
+Survival past every index forces infinite length since each
+$F_j$ supplies two independent lifts of order $2^j$. In particular
+the nonedge assignments of Theorem~\ref{history} correspond to
+$v_2(c(abPq))=H+1+r_{ab}$.
+
+\subsection{One fixed row}
+The pair coefficient tests recover the same row. The first
+pairing bit agrees prime by prime with $c(13\cdot137\cdot181q)/8$
+modulo two. The entries below are counts by $v_2(c)-2$, keeping
+zeros separate. For $q=367,487,47$ the coefficients are
+$8,-208,32$ respectively. The two entries at six occur at
+$10771,102811$ with coefficients $-256,768$.
+
+\begin{center}
+\begin{tabular}{rrrrrrrrr}
+\toprule
+$X$ & Size & 1 & 2 & 3 & 4 & 5 & 6 & Zero\\
+\midrule
+$10\,000$ & 47 & 27 & 10 & 6 & 2 & 1 & 0 & 1\\
+$50\,000$ & 155 & 76 & 44 & 13 & 12 & 4 & 1 & 5\\
+$100\,000$ & 289 & 142 & 84 & 25 & 20 & 8 & 1 & 9\\
+$200\,000$ & 567 & 279 & 160 & 67 & 29 & 14 & 2 & 16\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Two readings at once}
+For $c_b=c(13\cdot137\cdot bq)$ with $b=193,317$ the common
+edge is $137,q$. Both other vertices in each reading are isolated.
+Here are all nine pairs of values $v_2(c_b)-2$ from one to three,
+already with four factors. The existence theorem at height three
+uses more factors and gives positive upper density.
+\begin{center}
+\begin{tabular}{rrrrr}
+\toprule
+$q$ & $c_{193}$ & $c_{317}$ & $v_2(c_{193})-2$ & $v_2(c_{317})-2$\\
+\midrule
+787 & $-56$ & $-56$ & 1 & 1\\
+271 & $-56$ & $48$ & 1 & 2\\
+71 & $-40$ & $-32$ & 1 & 3\\
+2843 & $-80$ & $-8$ & 2 & 1\\
+2879 & $-112$ & $-16$ & 2 & 2\\
+5419 & $368$ & $-32$ & 2 & 3\\
+8563 & $160$ & $-8$ & 3 & 1\\
+19927 & $32$ & $48$ & 3 & 2\\
+1567 & $32$ & $-96$ & 3 & 3\\
+\bottomrule
+\end{tabular}
+\end{center}
+These counts test the predictions on finite sets. They do not
+establish a prime density or determine a rank from a zero coefficient.
+\appendix
+\section{Prime sums for a directed relation}\label{analysis}
+
+We supply the analytic argument for Theorems~\ref{balance} and
+\ref{alternative}. This appendix adapts the author's proof in
+\cite[Vol.~IV, \S8]{Book}, retaining the details of the linear
+and bilinear estimates and the fixed-divisor sieve. The underlying
+method of separating the two kinds of sums is due to
+Friedlander, Iwaniec, Mazur and Rubin \cite{FIMR}, with the
+spin formulation of \cite{KM}. Here the number field need
+not be normal and the relation may have reciprocal edges.
+
+Let $J$ have degree $n$ and normal closure contained in $M$,
+a fixed Galois extension of $\Q$. Fix a Galois-invariant
+loopless directed relation on its embeddings with $k$ unordered
+pairs having exactly one direction, $k\ge1$. With $i_0$ the
+distinguished embedding, set $P(\pi)=\prod_{i_0\to j}\pi_j$,
+where $\pi_j$ is conjugate $j$ of $\pi$. The row is stable
+under $\Gal(M/J)$, so $P(\pi)\in J$. On degree-one prime ideals
+in a fixed ideal class consider
+\begin{equation}\label{L6}
+ w(\pi)(P(\pi)/\mathfrak p)_J,\qquad
+                 (\pi)=\mathfrak c\mathfrak p,
+\end{equation}
+where $\mathfrak c$ is a fixed integral inverse representative.
+Here $w$ is bounded and determined by fixed residues and signs.
+Assume the value is independent of the generator, as proved in
+\eqref{C1} for our application. We prove a power saving over primes
+under $C_k$. For $k<3$ one may instead assume $C_3$.
+Use a fixed finite set \(S\) of rational primes containing 2,
+the ramified primes and all fixed supports and moduli. Count ideals
+prime to \(S\). Whenever \(\mathfrak c\mathfrak a\) is principal,
+extend \eqref{L6} to \(\mathfrak a\) by averaging over its generators
+\(\pi\) modulo squares of units, using zero off that class.
+The weights may be taken invariant under squares of units by
+averaging over their finite image in the residue and sign data.
+This leaves the required prime values unchanged by \eqref{C1}, since
+\(P\) carries squares to squares. Use the symbol zero at common
+factors. Write \(s(\mathfrak a)\) for this bounded sequence.
+
+\subsection{Linear sums}
+
+On a dyadic norm interval \([X,2X]\) write \(B=X^{1/n}\).
+We prove, uniformly over subintervals and integral ideals \(\mathfrak d\)
+of norm \(\le B^\kappa\), for sufficiently small fixed \(\kappa>0\),
+\begin{equation}
+   \sum_{\mathfrak d\mid\mathfrak a}s(\mathfrak a)
+            \ll X B^{-\epsilon_0},\qquad \epsilon_0>2\kappa .
+ \label{L7}
+\end{equation}
+Constants and positive exponents below may depend on the fixed data.
+Generators can be counted once per unit-square orbit in a box of
+side \(O(B)\) in a fixed integral basis beginning with 1. Along lines
+parallel to 1 the domain consists of boundedly many intervals.
+Here is one justification. Choose the representative of least Euclidean
+length in the Minkowski embedding, breaking ties lexicographically.
+The logarithmic unit lattice for squared units balances all absolute
+values to within constant factors of \(B\). Hence for a minimal
+representative each is \(O(B)\) and, by the norm, also \(\gg B\).
+Inside these bounds only finitely many unit multipliers can compete.
+The comparisons, sign restrictions and norm cut are polynomial
+inequalities of bounded degree on each line.
+
+Write \(\pi=a+\beta\) with the first coordinate removed from
+\(\beta\). Discard \(\beta\)'s with coincident conjugates at cost
+\(O(B^{n-2})\) such lines. Modulo \(\mathfrak a\) replace \(P(\pi)\)
+by
+\[
+ c(\beta)=\prod_{i_0\to j}(\beta_j-\beta_{i_0}),\qquad
+ D(\beta)=N_{J/\mathbb Q}c(\beta)=\prod_{i\to j}(\beta_j-\beta_i).
+\]
+The congruence follows from the polynomial expansion in \(\pi\)
+with integral coefficients in \(J\). By quadratic reciprocity the
+symbol becomes \((\pi/(c(\beta))_{S^c})_J\) up to a factor fixed
+on each line and each of finitely many residue and sign classes.
+In fact \((\pi)_{S^c}=\mathfrak a\) and the missing local Hilbert
+symbols are fixed once the local square classes of \(\pi\) at \(S\)
+are fixed. Common factors give zero on both sides.
+
+Call a prime \(\ell\notin S\) bad for this line if, at a chosen
+place of \(M\) over it, two distinct unordered pairs of conjugates
+collide modulo the place. This is independent of the chosen place.
+Increase \(S\) by fixed primes as necessary. For a good prime
+dividing \(D(\beta)\) just one unordered pair collides. Frobenius
+preserves the pair. If it exchanges the two indices, the common
+residue still lies in \(\mathbb F_\ell\). Thus the local factor
+away from the forbidden residue \(a=-\beta_i\bmod\ell\) is the
+Legendre symbol of \(a+\beta_i\) to the power \(v_\ell(D(\beta))\).
+This follows by taking residue norms, including degree two in
+the exchanged case. At the forbidden residue it is zero.
+An even exponent therefore gives only an exclusion.
+
+Here are two exceptional-set estimates. Write \(m=n-1\).
+In the estimates \(\tau>0\) is small and fixed later.
+
+\begin{enumerate}
+\item Outside \(O(B^{m-\tau/2})\) lines the product of the distinct
+   bad primes is at most \(B^\tau\). Indeed the index form
+   \(F=\prod_{i<j}(\beta_i-\beta_j)/\sqrt{\operatorname{disc}J}\)
+   is an integral polynomial up to sign by the change-of-basis
+   determinant. Its linear factors over \(M\) are pairwise
+   nonproportional on the complement of 1. Choose a primitive
+   integral direction nonzero on each and use it as last coordinate.
+   Bad primes divide both \(F\) and its last derivative. The
+   resultant in the other variables is nonzero and the leading
+   coefficient is a nonzero constant. Thus there are
+   \(O(\ell^{m-2})\) bad residues modulo \(\ell\). For
+   \(B^\tau<\ell\le B\) sum this bound by boxes. For \(\ell>B\)
+   each nonzero resultant value has \(O(1)\) such prime factors
+   and each allows \(O(1)\) last coordinates. Zero resultant
+   values cost \(O(B^{m-1})\) lines by the polynomial zero bound.
+   If all bad primes are small but their product is too large,
+   select a squarefree divisor in \((B^\tau,B^{2\tau}]\).
+   Summing \(O(B^m C^{\omega(d)}/d^2)\) for these divisors proves
+   the estimate for \(2\tau<1\).
+
+\item Outside \(O(B^{m-\epsilon_1})\) lines there is a good prime
+   of \emph{odd} exponent in \(D(\beta)\) not dividing \(N\mathfrak d\).
+   Otherwise, after the first exclusion, \(D(\beta)=d z^2\)
+   for a signed squarefree integer \(|d|\ll B^{\tau+\kappa}\).
+   For fixed \(d\) apply the square sieve using completely split
+   primes in \(M\) in \([B^{1/4},2B^{1/4}]\), omitting divisors
+   of \(d\). There are \(\gg B^{1/4}/\log B\) by Chebotarev.
+   For a nonzero square \(dD(\beta)\) all but \(O(1)\) of the
+   corresponding symbols equal one. Bound the count by summing
+   the square of their sum over the full box and dividing by a
+   constant times the squared number of primes. The diagonal
+   costs \(O(B^{m-1/4}\log B)\). At a split prime the complete
+   character average is \(O(\ell^{-1/2})\). To see this, restore
+   the translation coordinate, making the \(n\) conjugates
+   independent variables over \(\mathbb F_\ell\). Hold all but
+   the endpoints of one asymmetric edge fixed. The remaining
+   sum has kernel \((\frac{x-y}{\ell})\) between two bounded
+   weights. Its operator norm is \(\sqrt\ell\) by quadratic
+   character orthogonality. For two distinct primes the complete
+   averages multiply. Partitioning the box modulo their product
+   costs another \(O(B^{m-1/2})\) per normalised average.
+   This proves the claimed saving for \(\tau+\kappa<1/8\).
+
+\end{enumerate}
+On the remaining lines, restrict \(a\) to progressions modulo
+a fixed integer times the product of bad primes and \(N\mathfrak d\),
+using the least common multiple. This fixes the ideal divisibility
+test \(\pi\in\mathfrak c\mathfrak d\) and the bad local factors,
+which depend only on residues. Absorb the fixed support of
+\(\mathfrak c\) into the fixed integer. By the Chinese remainder
+the good odd-exponent factors away from this modulus form one
+shifted nonprincipal real character with modulus
+$\ll B^k$. Indeed every good prime of odd exponent
+must arise from a single asymmetric pair, so the modulus divides
+the product of the $k$ oriented differences at those pairs.
+That product is a nonzero rational integer by Galois invariance. Expand the good even-exponent
+exclusions by inclusion-exclusion, at cost \(B^{o(1)}\) terms.
+Each resulting progression still has step coprime to this character
+modulus. Its affine argument becomes a shift after factoring out
+the step. Apply $C_k$ with \(k\) as above and a constant multiple
+of \(B\). The bound per line is
+\(O(B^{1-\delta_k+\tau+\kappa+o(1)})\).
+Choose \(\tau<\min(1/32,\delta_k/4)\), then \(\kappa\) sufficiently
+small compared with \(\tau\). The exceptional lines have trivial
+bound \(O(B)\) each, proving \eqref{L7}.
+
+\subsection{Bilinear sums and prime isolation}
+
+Take dyadic norms \(M_1\le M_2\), \(M_1M_2\asymp X\)
+and \(M_1\ge B^{\kappa/2}\). We claim unconditionally that
+\begin{equation}
+ \sum_{\mathfrak a,\mathfrak b}
+   a_{\mathfrak a} b_{\mathfrak b}\,s(\mathfrak a\mathfrak b)
+              \ll X^{1-\epsilon_2} \label{L8}
+\end{equation}
+for weights bounded by fixed powers of divisor functions and logarithms.
+The extension field denoted by \(M\) remains fixed.
+
+Partition by ordinary ideal classes. Choose generators \(\alpha,\beta\)
+of the two ideals times fixed inverse representatives. Include the
+supports of all these representatives in \(S\) from the start, excluding
+only finitely many target primes. Choose generators of size
+\(O(M_i^{1/n})\) in all coordinates as above. The generators for
+the product in the sum defining \(s\) are
+\(\xi\alpha\beta\) modulo unit squares for finitely many fixed
+\(\xi\), all units away from \(S\). Partition by fixed local data of
+the generators at \(S\), including signs. Multiplicativity separates
+all factors except
+\[
+       (P(\beta)/\mathfrak a)_J\ (P(\alpha)/\mathfrak b)_J .
+\]
+By reciprocity the second factor can be replaced by
+\((P^t(\beta)/\mathfrak a)_J\) up to fixed local signs, where \(P^t\)
+uses the transposed relation. For each orbit of directed pairs,
+work over the fixed field of the stabiliser of a representative
+pair. The two projections give embeddings of \(J\). The norm of
+the second copy of \(\beta\) to the first copy is the product for
+that orbit. The norm identity for residue symbols upstairs,
+quadratic reciprocity there and projection to the other copy give
+the assertion, including simultaneous zeros at common divisors.
+This argument needs no automorphism of \(J\) realising that orbit.
+
+The cross term is therefore a multiplicative function
+\(K_{\mathfrak a}(\beta)\), periodic modulo \(N\mathfrak a\)
+in all coordinates, including its zeros. If a rational prime
+divides \(N\mathfrak a\) exactly once, the corresponding character
+on units is nontrivial. Indeed the unique distinguished index over
+this prime is fixed by Frobenius. The factors in its row and column
+are norms from the other Frobenius orbits, with an odd multiplicity
+on at least one orbit by asymmetry and transitivity. The residue
+algebra is a product of finite fields and the norms are surjective.
+The period assertion can also be seen from these residue algebras
+at arbitrary primes of the ideal, since only reduction modulo each
+rational prime is used.
+
+For detail on the bilinear saving, raise the inner sum over \(\beta\)
+to a fixed power \(k_0>4n\), using Hölder in \(\mathfrak a\).
+The products \(z=\beta_1\cdots\beta_{k_0}\) lie in a box of side
+\(O(H)\) where \(H=M_2^{k_0/n}\), with coefficients \(O(X^{o(1)})\).
+Indeed the factorizations of \((z)\) give this bound by the divisor
+estimate and there is one chosen generator per ideal.
+Cauchy--Schwarz in \(z\), enlarging the unweighted second moment
+to the whole integral box, gives for the original sum \(S'\)
+\[
+ |S'|^{2k_0}\ll X^{o(1)} M_1^{2k_0-2} M_2^{k_0}
+ \sum_{\mathfrak a,\mathfrak a'}
+ \left|\sum_{z\ {\rm in\ box}}
+   K_{\mathfrak a}(z)K_{\mathfrak a'}(z)\right| .
+\]
+If \(N(\mathfrak a\mathfrak a')\) has a prime dividing exactly
+once, the complete average vanishes by the preceding observation.
+Box completion costs \(O(H^n M_1^2/H)\) per pair. Otherwise
+that norm is squarefull. There are \(O(M_1^{1+o(1)})\) such pairs
+by writing squarefull integers as \(u^2v^3\) and bounding ideal
+divisors. Their trivial bound \(O(H^n)\) proves \eqref{L8}.
+A product interval cutoff costs only a logarithm. For instance
+insert the truncated Perron integral for each half-integer
+endpoint at real part \(1/\log X\) and height \(X^4\).
+The norm products are integers at distance at least \(1/2\) from
+the endpoint, so the truncation error per term is \(O(X^{-3})\)
+on this dyadic range. The imaginary powers separate.
+
+Finally on ideals let \(1\) be the constant function, \(\mu\)
+the Möbius function and \(\Lambda=\mu*\log N\).
+Split \(\mu,\Lambda\) at \(U=B^{\kappa/2}\), with subscripts
+\(s,l\) for the two pieces. The convolution identity
+\[
+ \Lambda=\Lambda_s+\mu_s*\log N-\mu_s*1*\Lambda_s
+                         +(\mu_l*1)*\Lambda_l
+\]
+follows from \(1*\Lambda=\log N\).
+Use \eqref{L7} and partial summation for the middle terms since the small
+product has norm at most \(B^\kappa\), and \eqref{L8} on dyadic blocks
+of the last term. Dyadic endpoints can shorten these intervals or
+halve the lower bound for \(M_1\), without changing the savings.
+Prime powers and prime ideals of higher residue degree contribute
+\(O(X^{1/2}\log^2 X)\). Removing the logarithm and summing dyadically
+proves cancellation with a power saving for \eqref{L6}.
+Only the linear estimate uses the short character sum hypothesis.
+\subsection{A fixed-divisor test for prime spins}
+
+The conditional proof uses a power saving in \eqref{L7}. We can isolate the part of that estimate still needed for the prime law.
+For each \emph{fixed} divisor it suffices to improve a bound
+\(O(R/\log R)\) to little-oh. The rate may depend on the divisor.
+
+Fix one field and one sequence \(s\) from
+the construction of \eqref{L6}, including the
+class and residue restrictions. Denote the field by \(F\), its degree
+by \(n\), and ideal norm by \(N\). Put \(a=s\xi\) for \emph{any}
+completely multiplicative ideal weight \(|\xi|\le1\). Write
+\[
+ S_{\mathfrak d}(R,t)=
+ \sum_{\substack{R<N\mathfrak n\le t\\\mathfrak d\mid\mathfrak n}}
+        a(\mathfrak n)\log N\mathfrak n,\qquad
+ P(R,t)=\sum_{R<N\mathfrak p\le t}a(\mathfrak p)\log N\mathfrak p ,
+\]
+where \(\mathfrak p\) runs over prime ideals.
+
+\begin{theorem}[Prime isolation with a summable divisor tail]\label{th:spin-tail}
+There are constants \(C,\eta,\epsilon>0\) depending only on the fixed
+data such that for \(R\) sufficiently large, \(R<t\le2R\) and
+\(1\le U,D\le R^\eta\),
+\begin{equation}
+ \begin{split}
+ \sum_{D\le N\mathfrak d<2D}|S_{\mathfrak d}(R,t)|
+    &\ll R\,(\log(2D))^C/\sqrt D,\\
+ P(R,t)&=\sum_{N\mathfrak d\le U}\mu(\mathfrak d) S_{\mathfrak d}(R,t)
+     +O\left(R\,\frac{(\log(2U))^C}{\sqrt U}+R^{1-\epsilon}\right).
+ \end{split} \label{L8a}
+\end{equation}
+The first bound uses a common endpoint \(t\). Both are uniform in
+\(\xi\). The theorem uses neither \eqref{L7} nor $C_k$.
+\end{theorem}
+
+The method of \cite[Proposition 5.2]{FIMR}
+takes power estimates on congruence sums and bilinear sums and gives
+a power estimate on primes. Here the aim is to leave just the small
+divisors in the main term. When the short factor has norm \(M\),
+a loss of \(\log R\) instead of \(\log(2M)\) would prevent us from
+taking \(U\) fixed. We pay for the prime weight by an upper-bound
+sieve on the \emph{long} generators after squaring.
+
+\subsection{The short factor}
+
+Take \(V_0=R^{1/(200n)}\). For dyadic norms
+\(N\mathfrak a\asymp M,\ N\mathfrak b\asymp B\), with
+\(1\le M\le 4V_0^2\), \(MB\asymp R\), consider
+\[
+ \sum_{R<N(\mathfrak a\mathfrak b)\le t}
+     u_{\mathfrak a} v_{\mathfrak b}\, a(\mathfrak a\mathfrak b).
+\]
+Here the dyadic ranges are contained in \([M,2M)\) and
+\([B,2B)\) respectively and may be shortened.
+Allow \(u_{\mathfrak a}\) bounded by a fixed power of the ideal
+divisor function times a fixed power of \(\log(2M)\), and either
+\(|v_{\mathfrak b}|\le1\) or \(|v_{\mathfrak b}|\le\Lambda(\mathfrak b)\).
+We claim a bound
+\begin{equation}
+                  \ll R\,(\log(2M))^C/\sqrt M . \label{L8b}
+\end{equation}
+In this estimate \(C\) can also depend on the fixed coefficient powers.
+
+Use the class and local partitions and reciprocity of
+the bilinear calculation.
+All factors except \(K_{\mathfrak a}(\beta)\) enter one or the other
+coefficient, including the two factors of \(\xi\).
+Here \((\beta)=\mathfrak c\mathfrak b\) with a fixed inverse class
+representative supported over the fixed set of primes. The chosen
+generators for different \(\mathfrak b\) are distinct lattice points
+in an integral coordinate box of side \(O(B^{1/n})\).
+Two properties are essential. The kernel is bounded by one and
+periodic modulo \(N\mathfrak a\) in each coordinate. The product
+\(K_{\mathfrak a}\overline{K_{\mathfrak a'}}\) has complete mean
+zero modulo \(H=N(\mathfrak a\mathfrak a')\) unless \(H\) is
+squarefull. In fact at a rational prime of exponent one the asymmetric
+edge gives a nontrivial quadratic character in one residue-field
+coordinate, and the other kernel is constant at that prime.
+
+The number of squarefull pairs, counted with
+\(|u_{\mathfrak a}u_{\mathfrak a'}|\), is
+\(O(M(\log(2M))^C)\). For fixed norm product \(j\) the weight is
+at most \((\log(2M))^C\tau_c(j)\) for some fixed \(c\), by ideal
+factorisation above each rational prime. Write \(j=u^2v^3\)
+and use \(\tau_c(u^2v^3)\le\tau_{c'}(u)\tau_{c'}(v)\)
+with a larger fixed index. Indeed one can divide an ordered
+decomposition of twice an exponent into two ordered decompositions
+of that exponent, and likewise for three. Fixed powers of divisor
+functions are also bounded by a higher divisor function, by common
+refinement. Now use \(\sum_{u\le Y}\tau_{c'}(u)\ll Y(1+\log Y)^{c'-1}\)
+and \(\sum_v\tau_{c'}(v)v^{-3/2}<\infty\).
+
+\subsection{Keeping the logarithm on prime ideals}
+
+For the unweighted case use the entire box with weight one.
+For the prime case discard powers of exponent at least two at a
+cost \(O(M(\log(2M))^C\sqrt B(\log B)^2)\), within \eqref{L8b}.
+We need a nonnegative weight \(w(\beta)\) on the box, at least
+one on the selected prime generators, with
+\begin{equation}
+ \sum_\beta w(\beta)\ll B\,\frac{(\log(2M))^C}{\log R},\qquad
+ \left|\sum_\beta w(\beta) K_{\mathfrak a}(\beta)
+                   \overline{K_{\mathfrak a'}(\beta)}\right|
+       \ll B^{1-1/n} M^2 Z^6 \label{L8c}
+\end{equation}
+for nonsquarefull \(H\), where \(Z=R^{1/(25n)}\).
+For weight one the corresponding bounds are \(O(B)\) and
+\(O(B^{1-1/n} M^2)\), by tiling with complete periods.
+
+Take the divisor-closed set \(\mathcal D\) of squarefree ideals of
+norm at most \(Z\), supported outside the fixed primes and above
+rational primes greater than the upper endpoint of the short range.
+Write \(\phi(\mathfrak l)=|(\mathcal O_F/\mathfrak l)^\times|\)
+with value one at the unit ideal. Put
+\[
+ G=\sum_{\mathfrak l\in\mathcal D}1/\phi(\mathfrak l),\qquad
+ \sum_{\substack{\mathfrak d\in\mathcal D\\\mathfrak l\mid\mathfrak d}}
+       \frac{\lambda_{\mathfrak d}}{N\mathfrak d}
+        =\frac{\mu(\mathfrak l)}{\phi(\mathfrak l)G}
+       \quad(\mathfrak l\in\mathcal D).
+\]
+Möbius inversion gives \(\lambda_1=1\) and
+\(|\lambda_{\mathfrak d}|\le N\mathfrak d\). The Selberg square
+\[
+          w(\beta)=\left(\sum_{\mathfrak d\in\mathcal D,\ \beta\in\mathfrak d}
+                                \lambda_{\mathfrak d}\right)^2
+\]
+equals one on the required generators since \(N\mathfrak b>Z\)
+and we excluded the support of \(\mathfrak c\).
+
+For completeness \(G\gg\log Z/(\log(2M))^C\).
+The reciprocal norm sum up to \(Z\) is \(\gg\log Z\).
+Already principal ideals give this by counting generators in dilates
+of a fixed archimedean box away from the coordinate hyperplanes.
+Choose geometrically separated scales so the norm ranges are disjoint.
+The unit ratios in each box belong to a fixed finite set. Removing
+all prime ideals above the excluded primes costs at most their Euler
+product, \(O((\log(2M))^C)\) by the rational Mertens bound and the
+fixed degree. Group the remaining ideals by their radical and sum
+all powers of its primes. The weight of one radical \(\mathfrak l\)
+is then at most \(1/\phi(\mathfrak l)\).
+
+On expanding the square, membership in
+\(\mathfrak j=[\mathfrak d,\mathfrak e]\) has density \(1/N\mathfrak j\)
+and period \(N\mathfrak j\le Z^2\) in each integral coordinate.
+The main coefficient for the first sum of \eqref{L8c} is
+\[
+ \sum_{\mathfrak d,\mathfrak e}
+    \frac{\lambda_{\mathfrak d}\lambda_{\mathfrak e}}
+         {N[\mathfrak d,\mathfrak e]}
+ =\sum_{\mathfrak l\in\mathcal D}\phi(\mathfrak l)
+      \left(\sum_{\mathfrak l\mid\mathfrak d}
+                \frac{\lambda_{\mathfrak d}}{N\mathfrak d}\right)^2
+ =1/G
+\]
+by expanding the norm of the gcd. In the second sum the main
+coefficient is zero term by term since \(N\mathfrak j\) is coprime
+to \(H\). Tile the box with periods of side at most \(O(M^2 Z^2)\).
+The boundary costs \(O(B^{1-1/n}M^2 Z^2)\) per pair of divisors.
+There are \(O_F(Z)\) ideals up to norm \(Z\), by the same balanced
+generator boxes in finitely many classes. Summing the absolute
+weights costs at most \(O_F(Z^4)\). This proves \eqref{L8c}.
+
+To impose the product interval without a loss in \(R\), order the
+short ideals by norm, breaking ties arbitrarily. Each long generator
+selects an interval in this list. Pad the list to a power of two and
+write any interval as at most two binary blocks at each depth. Its
+squared sum is bounded by \(O(\log(2M))\) times the sum of squared
+sums over \emph{all} blocks of this tree. At each depth every ordered
+pair of short ideals occurs together at most once. Apply \eqref{L8c}
+after expanding these block squares. With the prime weight,
+\[
+ \sum_\beta w(\beta)
+     \max_{\mathcal I}
+     \left|\sum_{\mathfrak a\in\mathcal I}
+                  u_{\mathfrak a} K_{\mathfrak a}(\beta)\right|^2
+       \ll \frac{BM(\log(2M))^C}{\log R}.
+\]
+Indeed the squarefull pairs use the first bound of \eqref{L8c}. All other
+pairs together contribute
+\[
+ O(B^{1-1/n}M^4 Z^6(\log(2M))^C),
+\]
+which is absorbed
+since \(M\le4R^{1/(100n)}\) and \(B\asymp R/M\). With weight one
+the bound is \(BM(\log(2M))^C\). Cauchy--Schwarz over the long ideals
+now gives \eqref{L8b}. In the prime case use
+\(\sum_{N\mathfrak b\asymp B}\Lambda(\mathfrak b)\ll_F B\)
+by the rational Chebyshev bound and pay at most \(\log(2R)\)
+in the second moment. This is precisely the factor saved in \eqref{L8c}.
+
+\subsection{Two uses of the short-factor estimate}
+
+\paragraph{Proof of \eqref{L8a}.} In the first sum choose phases on the divisors
+of norm in \([D,2D)\) to turn the sum of absolute values into
+one sum. Call these coefficients \(u\), zero elsewhere. The weight
+on \(\mathfrak n\) is
+\[
+           (u*1)\log N=(u\log N)*1+u*1*\Lambda .
+\]
+Here \(*\) denotes ideal convolution and plain products are pointwise.
+Apply \eqref{L8b} to the first term. In the second, for
+\(N\mathfrak l\le V_0\) in the \(\Lambda\)-variable combine
+\(\mathfrak d\mathfrak l\) as the short factor. Its coefficient
+is bounded by the logarithm of its norm since \(1*\Lambda=\log N\).
+Its norm lies between \(D\) and \(2DV_0\). For \(N\mathfrak l>V_0\),
+use \(u*1\) as the short coefficient when its argument has norm at
+most \(V_0\). It is divisor bounded and the long weight is now
+\(\Lambda\). In both uses of \eqref{L8b} sum the geometric tail
+\[
+ \sum_{j\ge0}\frac{(\log(2^{j+1}D))^C}{\sqrt{2^jD}}
+                    \ll \frac{(\log(2D))^C}{\sqrt D}.
+\]
+When both variables exceed \(V_0\), \eqref{L8} saves a fixed power after
+dyadic partition and the product cutoff. Its proof works for a
+lower endpoint \(R^{1/(200n)}\) since the exponent of the inner
+moment can be any fixed integer greater than \(4n\). This last cost
+is \(O(R^{1-\epsilon})\) for some fixed \(\epsilon>0\). Take
+\(0<\eta<\min(1/(200n),\epsilon)\) to absorb it in the first
+bound of \eqref{L8a}.
+
+For the second assertion put \(\mu_U=\mu\,\mathbf1_{N\le U}\) and
+\(\Lambda_V=\Lambda\,\mathbf1_{N\le V_0}\). On norms above \(R\)
+there is an exact identity
+\begin{equation}
+ \Lambda-(\mu_U*1)\log N
+   = ((\mu-\mu_U)*1)*(\Lambda-\Lambda_V)
+                       - (\mu_U*\Lambda_V)_{>U}*1 . \label{L8d}
+\end{equation}
+Indeed distribute \(\log N\) over convolution as before and use
+\(\mu*\Lambda=-\mu\log N\), obtained by differentiating
+\(\mu*1=\mathbf1_{\mathfrak n=1}\) in this sense. The term
+\(\Lambda_V\) alone vanishes here. Below or at \(U\) the two
+truncated factors of \(\mu_U*\Lambda_V\) give the full convolution,
+so these terms cancel.
+
+In the first convolution on the right, the first factor vanishes
+up to \(U\) and is divisor bounded. The second vanishes up to
+\(V_0\). Apply \eqref{L8b} up to \(V_0\) in the first variable, then \eqref{L8}.
+In the last convolution the first variable lies in \((U,UV_0]\)
+and its coefficient is at most its log norm in absolute value.
+Apply \eqref{L8b} again. The same geometric sum starting at \(U\)
+gives the second bound of \eqref{L8a} after removing higher prime powers.
+\subsection{Progressions for a fixed divisor}
+Return to the linear sum with $\mathfrak d$ fixed. Use $B=R^{1/n}$
+and write $q_\beta$, or simply $q$ in the remainder of this
+appendix, for the squarefree conductor of the shifted character
+after excluding the fixed support and primes dividing $N\mathfrak d$.
+This $q$ is denoted by $D$ in Theorem~\ref{alternative}.
+Put $T=(\log B)^{10}$ and discard lines on which the product of
+bad primes exceeds $T$. The first
+exceptional-set estimate with \(B^\tau=T\) costs
+\(O(B^n T^{-1/2})\) in the sum. This holds also for the logarithmic
+choice, by summing \(C^{\omega(d)}/d^2\) above \(T\) and using the
+same resultant bound for primes bigger than \(B\). The second
+exceptional-set estimate discards \(q=1\) at power cost, using any
+small fixed power cutoff majorising \(T\).
+
+For each remaining line write \(E_\beta\) for the squarefree product
+of good primes of positive even exponent outside the fixed support.
+In inclusion-exclusion keep \(e\mid E_\beta\) up to \(T\).
+For a given \(e\) only one residue modulo \(e\) is excluded at all
+its prime factors simultaneously. Its term therefore costs
+\(O(B/e+1)\) before cancellation. For squarefree \(e\le B\),
+\[
+ \#\{\beta:e\mid E_\beta\}
+   \ll B^{n-1} C^{\omega(e)}/e .
+\]
+Indeed the nonzero index form has bounded degree and at most
+\(C\ell^{n-2}\) zeros modulo \(\ell\) outside fixed primes. Use
+the Chinese remainder theorem and count full or partial boxes.
+The terms \(e>B\) and all the \(+1\)'s cost \(B^{n-1+o(1)}\)
+by the divisor bound on \(D(\beta)\). Thus truncation costs
+\(O(B^n T^{-1/2}+B^{n-1+o(1)})\), and importantly
+\begin{equation}
+             \sum_\beta\sum_{e\mid E_\beta,\ e\le T}1/e
+                         \ll B^{n-1}. \label{L8g}
+\end{equation}
+
+Let \(L_\beta\ll_{\mathfrak d} T\) be the product of the bad
+primes outside the fixed support times a fixed modulus for the
+remaining local conditions. For each retained \(e\) the sum splits
+into \(O(L_\beta)\) boundedly weighted progressions of step
+\(m=eL_\beta\), prime to \(q\), over intervals inside \([-CB,CB]\).
+This includes the bounded number of intervals from the archimedean
+conditions. If all the progression sums on a line are at most
+\(\Delta B/m\) in absolute value, the retained contribution is
+\(\ll\Delta B\sum_{e\mid E_\beta,e\le T}1/e\). On any exceptional
+line we may bound the original sum by \(O(B)\). Hence the total
+over any set of lines is bounded in absolute value, even with
+independent phases on the lines, by
+\begin{equation}
+ \ll B^n(T^{-1/2}+\Delta)+B^{n-1+o(1)}
+       +B\,\#\{\beta:\text{some progression exceeds }\Delta B/m\}.
+ \label{L8h}
+\end{equation}
+The mean in \eqref{L8g} lets us take \(\Delta\) a small constant times
+\(1/\log B\) when testing a persistent bias.
+
+\subsection{Repetitions of a conductor}
+
+Fix an odd squarefree \(q\) in the range and specify the colliding
+pair at a chosen place over each \(\ell\mid q\). There are
+\(B^{o(1)}\) specifications. In the integral basis, consider the
+lattice of \(x\in\mathcal O_J\) satisfying the prescribed equalities
+between the two conjugates at each of those places. Let the lattice
+points in a box of radius \(CB\) span a space of dimension \(r\).
+Intersect the lattice with that space and write \(V\) for its
+covolume in the space. We have
+\begin{equation}
+                V\gg q^{\max(0,2r/n-1)}. \label{L8i}
+\end{equation}
+
+Indeed form the \(n\)-by-\(r\) matrix of conjugates of a basis of
+this intersection. Every maximal minor is \(O_J(V)\) by the fixed
+linear map on exterior powers. The nonzero minors form a
+Galois-stable collection up to signs, so the square of their product
+is a nonzero rational integer. By transitivity each row occurs
+in a proportion \(r/n\) of the nonzero minors. At least a proportion
+\(2r/n-1\) of them contain \emph{both} colliding rows,
+so vanish at the chosen place. The primes are unramified. Comparing
+divisibility of the squared product at every \(\ell\mid q\) with
+its size proves \eqref{L8i}.
+
+The number of lattice points in the box is \(O(B^r/V)\). To see
+this, take \(r\) independent points in it and pack translates of
+their fundamental parallelepiped in an enlarged box, one coset at
+a time. The number of cosets is its volume divided by \(V\).
+For \(q\ge B^{n/2}\), \eqref{L8i} gives \(O(B^{n/2})\) points, including
+the case \(r\le n/2\). Each line gives \(\gg B\) such points by
+varying the first coordinate in a sufficiently large box. Thus
+\begin{equation}
+       \#\{\beta:q_\beta=q\}\le B^{n/2-1+o(1)}
+                       \qquad(q\ge B^{n/2}). \label{L8j}
+\end{equation}
+\paragraph{AI assistance and review.}
+ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
+exposition, proof review and verification code.
+
+\clearpage
+\begin{thebibliography}{99}
+\bibitem{FIMR} J. Friedlander, H. Iwaniec, B. Mazur and K. Rubin,
+The spin of prime ideals, \href{https://arxiv.org/abs/1110.6331}{arXiv:1110.6331}.
+See also the \href{https://doi.org/10.1007/s00222-015-0613-9}{erratum},
+Invent. Math. 202 (2015), 923--925.
+\bibitem{Moment} E. Hasanalizade, H. Lin, A. Luna Mart\'inez, G. Martin and E. Trevi\~no,
+\href{https://campus.lakeforest.edu/trevino/Explicit_Burgess_for_composite_moduli.pdf}{Explicit Burgess inequalities for cubefree moduli}.
+\bibitem{KY} M. Kim and M. Yu,
+Growth of Tate--Shafarevich groups under quadratic twists, \href{https://arxiv.org/abs/2612.30264}{arXiv:2612.30264}.
+\bibitem{KMR} Z. Klagsbrun, B. Mazur and K. Rubin,
+Disparity in Selmer ranks of quadratic twists of elliptic curves,
+\href{https://arxiv.org/abs/1111.2321v4}{arXiv:1111.2321v4}.
+\bibitem{KM} P. Koymans and D. Milovic, Joint distribution of spins,
+\href{https://arxiv.org/abs/1809.09597}{arXiv:1809.09597}.
+\bibitem{MR} B. Mazur and K. Rubin,
+Ranks of twists of elliptic curves and Hilbert's tenth problem,
+\href{https://arxiv.org/abs/0904.3709v3}{arXiv:0904.3709v3}.
+\bibitem{Milne} J. S. Milne, \href{https://www.jmilne.org/math/CourseNotes/CFT.pdf}{Class Field Theory}, version 4.03.
+\bibitem{Morgan} A. Morgan, Hasse principle for Kummer varieties
+in the case of generic $2$-torsion,
+\href{https://arxiv.org/abs/2309.02374}{arXiv:2309.02374}.
+\bibitem{MS} A. Morgan and A. Smith, The Cassels--Tate pairing
+for finite Galois modules,
+\href{https://arxiv.org/abs/2103.08530v3}{arXiv:2103.08530v3}.
+\bibitem{MSt} A. Morgan and A. Smith, Field change for the
+Cassels--Tate pairing and applications to class groups,
+\href{https://arxiv.org/abs/2206.13403}{arXiv:2206.13403}.
+\bibitem{PARI} The PARI Group, PARI/GP 2.15.4,
+\href{https://pari.math.u-bordeaux.fr/dochtml/html-stable/Elliptic_curves.html\#ellrank}{\texttt{ellrank}, technical explanation}.
+\bibitem{PS} B. Poonen and M. Stoll, The Cassels--Tate pairing on
+polarized abelian varieties,
+\href{https://arxiv.org/abs/math/9911267}{arXiv:math/9911267}.
+\bibitem{Book} R. van Rijn, Hecke Algebras and Arithmetic at 2,
+Vol.~IV, 2026.
+\bibitem{Codes} R. van Rijn, Universal Binary Codes in One Modular Form, 2026.
+\bibitem{Smith} A. Smith, The distribution of $\ell^\infty$-Selmer groups in
+degree $\ell$ twist families I, \href{https://arxiv.org/abs/2207.05674}{arXiv:2207.05674}.
+\end{thebibliography}
+\end{document}

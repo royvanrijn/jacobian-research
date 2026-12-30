@@ -6,6 +6,7 @@ Drafts and standalone notes with their current review status.
 
 | Paper | Status |
 |---|---|
+| [Prescribing Two-Primary Tate–Shafarevich Groups with One Varying Prime](prescribing-sha/) | ready for review |
 | [Universal Binary Codes in One Modular Form](universal-binary-codes/) | ready for review |
 | [Rigidity of the two Petersen colouring counterexamples of order 52](petersen-rigidity/) | ready for review |
 | [Transcendental Frobenius traces and the limits of algebraic reciprocity](transcendental-frobenius-traces/) | draft |

@@ -1,0 +1,43 @@
+{
+  "title": "Prescribing Two-Primary Tate–Shafarevich Groups with One Varying Prime",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "summary": "For a curve of conductor 431 one varying prime realizes prescribed two-primary Tate–Shafarevich groups simultaneously at any fixed finite height, after height-dependent preparation. On four-prime rows the first pairing is balanced. At most one third prime per type can fail the two upper-density bounds. The individual second pairing has a degree-96 residue formula and a conditional quarter law.",
+  "status": "ready-for-review",
+  "published": false,
+  "catalogued_on": "2026-12-30",
+  "source": "main.tex",
+  "pdf": "paper.pdf",
+  "source_bundle": "source.zip",
+  "build": "SOURCE_DATE_EPOCH=1798588800 FORCE_SOURCE_DATE=1 latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex",
+  "abstract": "For an elliptic curve of conductor 431 we prescribe the full\ntwo-primary Tate--Shafarevich groups of several rank-zero twists\nby varying one common prime. Fix a height $H$ and the number\nof pairs of equal cyclic factors on each twist. One choice of\nauxiliary primes realizes every assignment of orders $2^r$,\n$1\\le r\\le H$, to those pairs. Each assignment occurs with positive upper prime\ndensity. The proof preserves marked Selmer groups over auxiliary\nfields and lowers the pairing index by an isogeny.\nOn a specified four-prime row the first pairing is balanced.\nGiven two nonadjacent primes in the\nSelmer graph, all but at most two admissible third primes give\ninfinitely many twists with group $(\\mathbb Z/4\\mathbb Z)^2$.\nFor an individual triple we express the second pairing by quadratic\nresidue symbols in degree 96. A short character sum conjecture\nthen gives relative density $1/4$ on the prescribed row.",
+  "abstract_format": "latex",
+  "abstract_source": "main.tex",
+  "verification": {
+    "scope": "Internal proof and literature review, PDF-only blind reading, visual inspection of 31 pages, PARI/GP two-descent and SageMath/C++ theta enumeration with matching first-pairing digest on all 567 selected primes, finite group and cochain checks, and clean source rebuild. See README.md.",
+    "sha256": {
+      "main.tex": "9af551510104b3131cff0092bcd9bcdaf537be83c284b7c6f4dcafd702c3ce0e",
+      "REPRODUCE.md": "29f911bc93f8945c59e66703a7205a3ed2b7d478d9fcce7de1b910c1e7c82c56",
+      "LITERATURE.md": "c6493d4be53525b455ff8c5e3c4e33cc756f157421a8aa7c7d2c144b067014b6",
+      "descent.gp": "be38595ec522e373094105c843e3d9a26752dc790e0abcbac5bbf44ddc4a268d",
+      "algebraic.py": "533ef7194dd81934eaaefbafe18f288c0aa3dd98d387f49e678000c28f7a32e5",
+      "verify.py": "000c21e786f2cdbc15cc38ccc17fcfe1e374bbbbd35d847074fa56de3634692f",
+      "examples.py": "40fc89be50d92a3377efd90ace087dd1945f8efb398e0f74483e9b9bf9a8daa4",
+      "row.py": "46616f95cc202b4e89f7daca402d93834fcb47c7ef93c837f00fd16e86c4d402",
+      "spin.py": "01f9913bfc34cb1ed8e3637f05acb5cfc15fc49f6a299c659051e1bab831e7e9",
+      "prime_spin_theta.cpp": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe",
+      "paper.pdf": "d2de1dc13dd85ab4abecf254d323ea2a94c816d0b420f5c5102a65682012d298",
+      "source.zip": "9c296160437eb838a5996b3bbdc1f43096797a68c7548252967cef82e3164fb6",
+      "README.md": "3b5502cdbd025b27849a0ad4a739f643d26d8ccb66712c9dc7a814d111d8c848"
+    },
+    "limits": "Height-dependent fixed factors and positive upper density. The individual quarter law assumes C_1728. Infinitude for the named third prime 181 is unresolved here. The interpretation of higher coefficient counts requires a separate valuation comparison. No independent replay, formal verification, external review, priority claim, submission or deposit."
+  },
+  "next_steps": [
+    "Seek specialist review of marked Selmer preservation and the weighted descent on the pairing index.",
+    "Check the normalized ray classes and the cup-order and inertia corrections in §7 independently.",
+    "Obtain analytic review of the directed relation estimates and the fixed-divisor sieve.",
+    "Obtain a separate replay of the finite arithmetic and review of the comparison in §9."
+  ]
+}

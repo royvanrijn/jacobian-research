@@ -165928,6 +165928,11 @@
               "path": "../results/hecke-algebras-and-arithmetic-at-2/volume-iv/spin.tex",
               "sha256": "b8716b564e06d1c8abe240a655686d2a5e01654401f120d6f5bcc3c0f8a2cbe9",
               "locator": "th:spin-tail"
+            },
+            {
+              "path": "../unpublished/prescribing-sha/main.tex",
+              "sha256": "9af551510104b3131cff0092bcd9bcdaf537be83c284b7c6f4dcafd702c3ce0e",
+              "locator": "th:spin-tail"
             }
           ]
         },
@@ -170046,6 +170051,11 @@
               "path": "../results/hecke-algebras-and-arithmetic-at-2/volume-iv/pairings.tex",
               "sha256": "57a27e2903a9c58315fdac6117d01a5342f83ef2650ec80d81bc655cf6a3a978",
               "locator": "One lifting rule and Theorem G, evaluation and exterior-square arguments"
+            },
+            {
+              "path": "../unpublished/prescribing-sha/main.tex",
+              "sha256": "9af551510104b3131cff0092bcd9bcdaf537be83c284b7c6f4dcafd702c3ce0e",
+              "locator": "first"
             }
           ],
           "additional_checkers": [
@@ -170089,6 +170099,11 @@
               "path": "arithmetic/HECKE_SHA_PROGRAMMING.md",
               "sha256": "845196116ed6ba17b8e7322ef4e35f54fb7743ae5cf14ffadf5e252720a05629",
               "locator": "Section 4, Lemma 3 and the proof over K"
+            },
+            {
+              "path": "../unpublished/prescribing-sha/main.tex",
+              "sha256": "9af551510104b3131cff0092bcd9bcdaf537be83c284b7c6f4dcafd702c3ce0e",
+              "locator": "edge"
             }
           ],
           "additional_checkers": [
@@ -170137,6 +170152,11 @@
               "path": "../results/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex",
               "sha256": "f96b21db28b3fd4574ca07a4adc09b0201531b6a0c5d4e3b5aa7e68cc7585a63",
               "locator": "Proof of Theorem H, comparison, first forms and reducing the step"
+            },
+            {
+              "path": "../unpublished/prescribing-sha/main.tex",
+              "sha256": "9af551510104b3131cff0092bcd9bcdaf537be83c284b7c6f4dcafd702c3ce0e",
+              "locator": "cancel"
             }
           ],
           "additional_checkers": [
@@ -170180,6 +170200,11 @@
               "path": "arithmetic/HECKE_SHA_PROGRAMMING.md",
               "sha256": "845196116ed6ba17b8e7322ef4e35f54fb7743ae5cf14ffadf5e252720a05629",
               "locator": "Section 3, Theorem 2 and (7), with proof in Sections 4–5 through (13) and examples in Section 6"
+            },
+            {
+              "path": "../unpublished/prescribing-sha/main.tex",
+              "sha256": "9af551510104b3131cff0092bcd9bcdaf537be83c284b7c6f4dcafd702c3ce0e",
+              "locator": "main, history"
             }
           ],
           "additional_checkers": [
@@ -170227,6 +170252,11 @@
               "path": "arithmetic/HECKE_SHA_PROGRAMMING.md",
               "sha256": "845196116ed6ba17b8e7322ef4e35f54fb7743ae5cf14ffadf5e252720a05629",
               "locator": "Equation (9), sum and difference isogeny, and local comparison (5)–(6)"
+            },
+            {
+              "path": "../unpublished/prescribing-sha/main.tex",
+              "sha256": "9af551510104b3131cff0092bcd9bcdaf537be83c284b7c6f4dcafd702c3ce0e",
+              "locator": "test"
             }
           ],
           "additional_checkers": [
@@ -170265,6 +170295,11 @@
               "path": "arithmetic/HECKE_FIXED_FOUR.md",
               "sha256": "8916ecc3d7b761750bef9fcac0d7409fbce51ee66c79109ac09f280fba2fadf2",
               "locator": "Section 4, Lemma 3"
+            },
+            {
+              "path": "../unpublished/prescribing-sha/main.tex",
+              "sha256": "9af551510104b3131cff0092bcd9bcdaf537be83c284b7c6f4dcafd702c3ce0e",
+              "locator": "translations"
             }
           ],
           "additional_checkers": [
@@ -170312,6 +170347,11 @@
               "path": "arithmetic/HECKE_SHA_PROGRAMMING.md",
               "sha256": "845196116ed6ba17b8e7322ef4e35f54fb7743ae5cf14ffadf5e252720a05629",
               "locator": "Equations (5)–(6) and (9)"
+            },
+            {
+              "path": "../unpublished/prescribing-sha/main.tex",
+              "sha256": "9af551510104b3131cff0092bcd9bcdaf537be83c284b7c6f4dcafd702c3ce0e",
+              "locator": "symbol"
             }
           ],
           "additional_checkers": [
@@ -170347,6 +170387,11 @@
               "path": "arithmetic/HECKE_PRIME_SPIN.md",
               "sha256": "4c6abbf32b754c642aaf601e1fd349f43af1b6f08587642335f7585b85beadef",
               "locator": "The relation on embeddings, linear and bilinear sums, equations (6)–(8)"
+            },
+            {
+              "path": "../unpublished/prescribing-sha/main.tex",
+              "sha256": "9af551510104b3131cff0092bcd9bcdaf537be83c284b7c6f4dcafd702c3ce0e",
+              "locator": "balance"
             }
           ]
         },
@@ -170376,6 +170421,11 @@
               "path": "arithmetic/HECKE_PRIME_SPIN.md",
               "sha256": "4c6abbf32b754c642aaf601e1fd349f43af1b6f08587642335f7585b85beadef",
               "locator": "Fixed-divisor formula (8a), progression bound (8h), multiplicities (8i)–(8k)"
+            },
+            {
+              "path": "../unpublished/prescribing-sha/main.tex",
+              "sha256": "9af551510104b3131cff0092bcd9bcdaf537be83c284b7c6f4dcafd702c3ce0e",
+              "locator": "alternative"
             }
           ]
         },
@@ -170404,6 +170454,11 @@
               "path": "arithmetic/HECKE_FIXED_FOUR.md",
               "sha256": "8916ecc3d7b761750bef9fcac0d7409fbce51ee66c79109ac09f280fba2fadf2",
               "locator": "Theorem 1 in Section 1 with proof in Section 5 and the three types checked in Section 6"
+            },
+            {
+              "path": "../unpublished/prescribing-sha/main.tex",
+              "sha256": "9af551510104b3131cff0092bcd9bcdaf537be83c284b7c6f4dcafd702c3ce0e",
+              "locator": "exception"
             }
           ],
           "additional_checkers": [
@@ -910964,6 +911019,14 @@
               "nodes": [
                 "ARITH-HECKE-FOUR-SPIN"
               ]
+            },
+            {
+              "path": "../unpublished/prescribing-sha/main.tex",
+              "locator": "bibitem Milne Section 7, V.3.5 and V Example 5.4",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-FOUR-SPIN"
+              ]
             }
           ],
           "verification": "source_read",
@@ -972637,6 +972700,15 @@
                 "EXT-HECKE-SHA-TWIST-LINES",
                 "ARITH-HECKE-431-TRANSFER"
               ]
+            },
+            {
+              "path": "../unpublished/prescribing-sha/main.tex",
+              "locator": "bibitem MR Sections 2 and 6, Lemmas 2.10 and 2.11",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-UBC-GRAPH-KERNEL",
+                "ARITH-HECKE-FOUR-COMPARISON"
+              ]
             }
           ],
           "verification": "source_read",
@@ -973813,6 +973885,15 @@
               "nodes": [
                 "EXT-HECKE-PARI-TWO-COVERS",
                 "ARITH-HECKE-KUMMER-431-FOUR-GENERATORS"
+              ]
+            },
+            {
+              "path": "../unpublished/prescribing-sha/main.tex",
+              "locator": "bibitem PARI Sections 6 and 9, ellrank two-descent outputs R+s and s",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-FOUR-EXCEPTIONS",
+                "ARITH-HECKE-SHA-ROW"
               ]
             }
           ],
@@ -1000669,6 +1000750,15 @@
               "nodes": [
                 "COMB-UBC-MATCHINGS"
               ]
+            },
+            {
+              "path": "../unpublished/prescribing-sha/main.tex",
+              "locator": "bibitem KMR Section 2, Theorem 3.9 and Lemmas 5.2 and 5.4",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-UBC-GRAPH-KERNEL",
+                "ARITH-HECKE-SHA-ROW"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1001044,6 +1001134,15 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-FOUR-EXCEPTIONS"
+              ]
+            },
+            {
+              "path": "../unpublished/prescribing-sha/main.tex",
+              "locator": "bibitem Smith Section 1, Assumption 1.1 and Theorem 1.5, integer-twist comparison",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SHA-PROGRAMMING",
+                "ARITH-HECKE-FOUR-SPIN-LAW"
               ]
             }
           ],
@@ -1001962,6 +1002061,15 @@
               "nodes": [
                 "ARITH-HECKE-FOUR-SPIN"
               ]
+            },
+            {
+              "path": "../unpublished/prescribing-sha/main.tex",
+              "locator": "bibitem MS Sections 2, 5 and 7, Theorem 1.3, Example 1.4 and Definition 3.2",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-SHA-PROGRAMMING",
+                "ARITH-HECKE-FOUR-SPIN"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1002468,6 +1002576,15 @@
               "nodes": [
                 "COMB-UBC-SECOND-BIT"
               ]
+            },
+            {
+              "path": "../unpublished/prescribing-sha/main.tex",
+              "locator": "bibitem PS Section 2, Corollary 7",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-SHA-PROGRAMMING",
+                "ARITH-HECKE-FOUR-EXCEPTIONS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1002931,6 +1003048,14 @@
               "nodes": [
                 "ARITH-UBC-PAIRING-ROW"
               ]
+            },
+            {
+              "path": "../unpublished/prescribing-sha/main.tex",
+              "locator": "bibitem Morgan Sections 1 and 3, Proposition 3.3 and Theorem 5.8, local hypothesis changed",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SHA-ROW"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1003113,7 +1003238,8 @@
           "urls": [
             "https://arxiv.org/abs/1110.6331",
             "https://www.math.uci.edu/~krubin/preprints/spin.pdf",
-            "https://arxiv.org/pdf/1110.6331#page=24"
+            "https://arxiv.org/pdf/1110.6331#page=24",
+            "https://doi.org/10.1007/s00222-015-0613-9"
           ],
           "local_sources": [],
           "verification": "source_read",
@@ -1003175,6 +1003301,15 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-MS-CONDUCTOR-LAW"
+              ]
+            },
+            {
+              "path": "../unpublished/prescribing-sha/main.tex",
+              "locator": "bibitem FIMR Appendix A, Proposition 5.2 and correction, method only",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SPIN-DIVISOR-TAIL",
+                "ARITH-HECKE-FOUR-SPIN-LAW"
               ]
             }
           ]
@@ -1005779,6 +1005914,16 @@
               "nodes": [
                 "ARITH-HECKE-FOUR-COMPARISON"
               ]
+            },
+            {
+              "path": "../unpublished/prescribing-sha/main.tex",
+              "locator": "bibitem MSt Sections 3, 4 and 6, Theorem 4.5, Example 4.6 and §8.2",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-SHA-ROW",
+                "ARITH-HECKE-SHA-EDGE",
+                "ARITH-HECKE-FOUR-COMPARISON"
+              ]
             }
           ]
         },
@@ -1005828,7 +1005973,8 @@
           "urls": [
             "https://arxiv.org/pdf/1809.09597",
             "https://arxiv.org/pdf/1809.09597#page=2",
-            "https://arxiv.org/pdf/1809.09597#page=7"
+            "https://arxiv.org/pdf/1809.09597#page=7",
+            "https://arxiv.org/abs/1809.09597"
           ],
           "local_sources": [],
           "verification": "source_read",
@@ -1005927,6 +1006073,15 @@
             {
               "path": "arithmetic/HECKE_FOUR_SPIN.md",
               "locator": "Theorem 2 and Section 5, §2.5 short character sum assumption and scope of Theorem 1",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-FOUR-SPIN-LAW",
+                "HYP-ARITH-HECKE-SHORT-REAL-SUMS"
+              ]
+            },
+            {
+              "path": "../unpublished/prescribing-sha/main.tex",
+              "locator": "bibitem KM Section 8 and Appendix A, Theorem 1 and §2.5",
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-FOUR-SPIN-LAW",
@@ -1009244,7 +1009399,8 @@
             "arxiv": "2612.30264"
           },
           "urls": [
-            "https://arxiv.org/pdf/2612.30264#page=3"
+            "https://arxiv.org/pdf/2612.30264#page=3",
+            "https://arxiv.org/abs/2612.30264"
           ],
           "local_sources": [],
           "resource_type": "paper",
@@ -1009265,6 +1009421,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-CYCLIC-TWO-POWER-NEAR-COMPANIONS"
+              ]
+            },
+            {
+              "path": "../unpublished/prescribing-sha/main.tex",
+              "locator": "bibitem KY Section 1, Theorem 2 compared with simultaneous prescription",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SHA-PROGRAMMING"
               ]
             }
           ],
@@ -1010660,7 +1010824,8 @@
           },
           "urls": [
             "https://campus.lakeforest.edu/trevino/Explicit_Burgess_for_composite_moduli.pdf#page=3",
-            "https://arxiv.org/abs/2511.17778"
+            "https://arxiv.org/abs/2511.17778",
+            "https://campus.lakeforest.edu/trevino/Explicit_Burgess_for_composite_moduli.pdf"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -1010678,6 +1010843,14 @@
             {
               "path": "arithmetic/HECKE_FOUR_SPIN.md",
               "locator": "Section 6, Theorem 1.3 with l=900 and primitive Jacobi character of odd squarefree modulus",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-FOUR-SPIN-ALTERNATIVE"
+              ]
+            },
+            {
+              "path": "../unpublished/prescribing-sha/main.tex",
+              "locator": "bibitem Moment Section 8, Theorem 1.3 at moment parameter 900",
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-FOUR-SPIN-ALTERNATIVE"
@@ -1030190,6 +1030363,16 @@
           "path": "../unpublished/two-variable-factorial-moment-pairs/main.tex",
           "locator": "bibitem vR (introduction)",
           "citation": "R. van Rijn, The Strong Factorial Conjecture for Univariate Binomials, Hexagon 2611.01063v1, November 2026."
+        },
+        {
+          "path": "../unpublished/prescribing-sha/main.tex",
+          "locator": "bibitem Book",
+          "citation": "R. van Rijn, Hecke Algebras and Arithmetic at 2, Vol.~IV, 2026."
+        },
+        {
+          "path": "../unpublished/prescribing-sha/main.tex",
+          "locator": "bibitem Codes",
+          "citation": "R. van Rijn, Universal Binary Codes in One Modular Form, 2026."
         }
       ],
       "scanned_bibliographies": [
@@ -1030582,6 +1030765,11 @@
           "path": "arithmetic/hecke-comparison/bibliography.tex",
           "sha256": "45488f3fc752d8e1536e7aa5e3ddfe3b808580e883c30e6fd8304ebefb85b26d",
           "bibitems": 12
+        },
+        {
+          "path": "../unpublished/prescribing-sha/main.tex",
+          "sha256": "9af551510104b3131cff0092bcd9bcdaf537be83c284b7c6f4dcafd702c3ce0e",
+          "bibitems": 15
         }
       ],
       "metadata_sources": [
@@ -1048605,7 +1048793,7 @@
           "statements": [],
           "role": "documentation",
           "explanation": "Index of manuscripts in preparation with links to their current bundles.",
-          "sha256": "eebe8d97be37d3317dff99b0766aefd7415284f1bfd0954ac07c15529b5426f2",
+          "sha256": "5286f56c307cb35b075cfe631e9ed0f0be3cbdd385e325f98aa6d22672c0e640",
           "unmapped_statements": []
         },
         {
@@ -1411731,6 +1411919,389 @@
           "gaps": [],
           "explanation": "Finite permutation, conjugate inertia and normalized marking checks with the anchor coefficient at 487.",
           "statements": []
+        },
+        {
+          "path": "../unpublished/prescribing-sha/main.tex",
+          "sha256": "9af551510104b3131cff0092bcd9bcdaf537be83c284b7c6f4dcafd702c3ce0e",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-SHA-PROGRAMMING",
+            "ARITH-HECKE-SHA-ROW",
+            "ARITH-HECKE-SHA-EDGE",
+            "ARITH-HECKE-SHA-CANCELLATION",
+            "ARITH-HECKE-FOUR-EXCEPTIONS",
+            "ARITH-HECKE-FOUR-COMPARISON",
+            "ARITH-HECKE-FOUR-TRANSLATIONS",
+            "ARITH-HECKE-FOUR-SPIN",
+            "ARITH-HECKE-FOUR-SPIN-LAW",
+            "ARITH-HECKE-FOUR-SPIN-ALTERNATIVE",
+            "ARITH-HECKE-SPIN-DIVISOR-TAIL"
+          ],
+          "dependencies": [
+            "ARITH-UBC-GRAPH-KERNEL",
+            "ARITH-UBC-THETA-RATIO",
+            "ARITH-UBC-ORDINARY-RATIO",
+            "ARITH-UBC-PAIRING-ROW",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-HECKE-CT-SUM-INTERSECTION",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "SRC-HECKE-RADO-DIRECTED-SPIN",
+            "EXT-HECKE-SPIN-COMPLETE-MOMENT"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-FOUR-181",
+            "HYP-ARITH-HECKE-SHORT-REAL-SUMS"
+          ],
+          "explanation": "Standalone arithmetic paper on prescribing entire two-primary groups, the four-factor comparison, the individual sign and the conditional quarter law.",
+          "statements": [
+            {
+              "locator": "main",
+              "kind": "theorem",
+              "line": 68,
+              "title": "main",
+              "nodes": [
+                "ARITH-HECKE-SHA-PROGRAMMING"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "first",
+              "kind": "theorem",
+              "line": 334,
+              "title": "first",
+              "nodes": [
+                "ARITH-HECKE-SHA-ROW"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "history",
+              "kind": "theorem",
+              "line": 501,
+              "title": "history",
+              "nodes": [
+                "ARITH-HECKE-SHA-PROGRAMMING"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "edge",
+              "kind": "lemma",
+              "line": 557,
+              "title": "edge",
+              "nodes": [
+                "ARITH-HECKE-SHA-EDGE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "cancel",
+              "kind": "lemma",
+              "line": 726,
+              "title": "Weighted cancellation",
+              "nodes": [
+                "ARITH-HECKE-SHA-CANCELLATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "exception",
+              "kind": "theorem",
+              "line": 899,
+              "title": "exception",
+              "nodes": [
+                "ARITH-HECKE-FOUR-EXCEPTIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "test",
+              "kind": "lemma",
+              "line": 966,
+              "title": "test",
+              "nodes": [
+                "ARITH-HECKE-FOUR-COMPARISON"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "translations",
+              "kind": "lemma",
+              "line": 1047,
+              "title": "Translations",
+              "nodes": [
+                "ARITH-HECKE-FOUR-TRANSLATIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "symbol",
+              "kind": "theorem",
+              "line": 1190,
+              "title": "symbol",
+              "nodes": [
+                "ARITH-HECKE-FOUR-SPIN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "balance",
+              "kind": "theorem",
+              "line": 1528,
+              "title": "Conditional distribution",
+              "nodes": [
+                "ARITH-HECKE-FOUR-SPIN-LAW"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "alternative",
+              "kind": "theorem",
+              "line": 1615,
+              "title": "alternative",
+              "nodes": [
+                "ARITH-HECKE-FOUR-SPIN-ALTERNATIVE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "th:spin-tail",
+              "kind": "theorem",
+              "line": 2080,
+              "title": "Prime isolation with a summable divisor tail",
+              "nodes": [
+                "ARITH-HECKE-SPIN-DIVISOR-TAIL"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "../unpublished/prescribing-sha/source.zip",
+          "sha256": "9c296160437eb838a5996b3bbdc1f43096797a68c7548252967cef82e3164fb6",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-SHA-PROGRAMMING",
+            "ARITH-HECKE-SHA-ROW",
+            "ARITH-HECKE-SHA-EDGE",
+            "ARITH-HECKE-SHA-CANCELLATION",
+            "ARITH-HECKE-FOUR-EXCEPTIONS",
+            "ARITH-HECKE-FOUR-COMPARISON",
+            "ARITH-HECKE-FOUR-TRANSLATIONS",
+            "ARITH-HECKE-FOUR-SPIN",
+            "ARITH-HECKE-FOUR-SPIN-LAW",
+            "ARITH-HECKE-FOUR-SPIN-ALTERNATIVE",
+            "ARITH-HECKE-SPIN-DIVISOR-TAIL"
+          ],
+          "dependencies": [
+            "ARITH-UBC-GRAPH-KERNEL",
+            "ARITH-UBC-THETA-RATIO",
+            "ARITH-UBC-ORDINARY-RATIO",
+            "ARITH-UBC-PAIRING-ROW",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-HECKE-CT-SUM-INTERSECTION",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "SRC-HECKE-RADO-DIRECTED-SPIN",
+            "EXT-HECKE-SPIN-COMPLETE-MOMENT"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-FOUR-181",
+            "HYP-ARITH-HECKE-SHORT-REAL-SUMS"
+          ],
+          "explanation": "Standalone arithmetic paper on prescribing entire two-primary groups, the four-factor comparison, the individual sign and the conditional quarter law.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/prescribing-sha/paper.pdf",
+          "sha256": "d2de1dc13dd85ab4abecf254d323ea2a94c816d0b420f5c5102a65682012d298",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-SHA-PROGRAMMING",
+            "ARITH-HECKE-SHA-ROW",
+            "ARITH-HECKE-SHA-EDGE",
+            "ARITH-HECKE-SHA-CANCELLATION",
+            "ARITH-HECKE-FOUR-EXCEPTIONS",
+            "ARITH-HECKE-FOUR-COMPARISON",
+            "ARITH-HECKE-FOUR-TRANSLATIONS",
+            "ARITH-HECKE-FOUR-SPIN",
+            "ARITH-HECKE-FOUR-SPIN-LAW",
+            "ARITH-HECKE-FOUR-SPIN-ALTERNATIVE",
+            "ARITH-HECKE-SPIN-DIVISOR-TAIL"
+          ],
+          "dependencies": [
+            "ARITH-UBC-GRAPH-KERNEL",
+            "ARITH-UBC-THETA-RATIO",
+            "ARITH-UBC-ORDINARY-RATIO",
+            "ARITH-UBC-PAIRING-ROW",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-HECKE-CT-SUM-INTERSECTION",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "SRC-HECKE-RADO-DIRECTED-SPIN",
+            "EXT-HECKE-SPIN-COMPLETE-MOMENT"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-FOUR-181",
+            "HYP-ARITH-HECKE-SHORT-REAL-SUMS"
+          ],
+          "explanation": "Standalone arithmetic paper on prescribing entire two-primary groups, the four-factor comparison, the individual sign and the conditional quarter law.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/prescribing-sha/LITERATURE.md",
+          "sha256": "c6493d4be53525b455ff8c5e3c4e33cc756f157421a8aa7c7d2c144b067014b6",
+          "role": "documentation",
+          "claims": [],
+          "dependencies": [
+            "ARITH-HECKE-SHA-PROGRAMMING",
+            "ARITH-HECKE-FOUR-EXCEPTIONS",
+            "ARITH-HECKE-FOUR-SPIN",
+            "ARITH-HECKE-FOUR-SPIN-LAW",
+            "ARITH-HECKE-FOUR-SPIN-ALTERNATIVE"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-FOUR-181",
+            "HYP-ARITH-HECKE-SHORT-REAL-SUMS"
+          ],
+          "explanation": "Primary literature and scope of the comparison theorems.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/prescribing-sha/README.md",
+          "sha256": "3b5502cdbd025b27849a0ad4a739f643d26d8ccb66712c9dc7a814d111d8c848",
+          "role": "documentation",
+          "claims": [],
+          "dependencies": [
+            "ARITH-HECKE-SHA-PROGRAMMING",
+            "ARITH-HECKE-FOUR-EXCEPTIONS",
+            "ARITH-HECKE-FOUR-SPIN",
+            "ARITH-HECKE-FOUR-SPIN-LAW",
+            "ARITH-HECKE-FOUR-SPIN-ALTERNATIVE"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-FOUR-181",
+            "HYP-ARITH-HECKE-SHORT-REAL-SUMS"
+          ],
+          "explanation": "Review record and boundaries of the four-factor results.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/prescribing-sha/REPRODUCE.md",
+          "sha256": "29f911bc93f8945c59e66703a7205a3ed2b7d478d9fcce7de1b910c1e7c82c56",
+          "role": "documentation",
+          "claims": [],
+          "dependencies": [
+            "ARITH-HECKE-SHA-PROGRAMMING",
+            "ARITH-HECKE-FOUR-EXCEPTIONS",
+            "ARITH-HECKE-FOUR-SPIN",
+            "ARITH-HECKE-FOUR-SPIN-LAW",
+            "ARITH-HECKE-FOUR-SPIN-ALTERNATIVE"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-FOUR-181",
+            "HYP-ARITH-HECKE-SHORT-REAL-SUMS"
+          ],
+          "explanation": "Reproduction of the algebraic and ternary counts.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/prescribing-sha/metadata.json",
+          "sha256": "c8e0f55af64232fa40dd14edffb532e68a711e4601b8e264faf121b1fa6079d0",
+          "role": "documentation",
+          "claims": [],
+          "dependencies": [
+            "ARITH-HECKE-SHA-PROGRAMMING",
+            "ARITH-HECKE-FOUR-EXCEPTIONS",
+            "ARITH-HECKE-FOUR-SPIN",
+            "ARITH-HECKE-FOUR-SPIN-LAW",
+            "ARITH-HECKE-FOUR-SPIN-ALTERNATIVE"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-FOUR-181",
+            "HYP-ARITH-HECKE-SHORT-REAL-SUMS"
+          ],
+          "explanation": "Manuscript metadata and checksums.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/prescribing-sha/spin.py",
+          "sha256": "01f9913bfc34cb1ed8e3637f05acb5cfc15fc49f6a299c659051e1bab831e7e9",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "ARITH-HECKE-FOUR-SPIN"
+          ],
+          "gaps": [],
+          "explanation": "Permutation, inertia and normalized marking tests.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/prescribing-sha/algebraic.py",
+          "sha256": "533ef7194dd81934eaaefbafe18f288c0aa3dd98d387f49e678000c28f7a32e5",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "ARITH-HECKE-SHA-ROW",
+            "ARITH-HECKE-FOUR-EXCEPTIONS"
+          ],
+          "gaps": [],
+          "explanation": "PARI/GP two-descent using descent.gp and complete first-pairing digest through 200000.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/prescribing-sha/examples.py",
+          "sha256": "40fc89be50d92a3377efd90ace087dd1945f8efb398e0f74483e9b9bf9a8daa4",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "ARITH-HECKE-SHA-PROGRAMMING"
+          ],
+          "gaps": [],
+          "explanation": "Finite simultaneous coefficient tests.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/prescribing-sha/row.py",
+          "sha256": "46616f95cc202b4e89f7daca402d93834fcb47c7ef93c837f00fd16e86c4d402",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "ARITH-HECKE-SHA-ROW",
+            "ARITH-HECKE-FOUR-COMPARISON",
+            "ARITH-HECKE-FOUR-EXCEPTIONS"
+          ],
+          "gaps": [],
+          "explanation": "Four-factor comparison and ternary counts through 200000.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/prescribing-sha/verify.py",
+          "sha256": "000c21e786f2cdbc15cc38ccc17fcfe1e374bbbbd35d847074fa56de3634692f",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "ARITH-UBC-THETA-RATIO",
+            "ARITH-HECKE-SHA-PROGRAMMING",
+            "ARITH-HECKE-FOUR-EXCEPTIONS"
+          ],
+          "gaps": [],
+          "explanation": "Quaternionic eigenline and integer roots.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/prescribing-sha/prime_spin_theta.cpp",
+          "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "ARITH-HECKE-SHA-PROGRAMMING",
+            "ARITH-HECKE-FOUR-EXCEPTIONS"
+          ],
+          "gaps": [],
+          "explanation": "Exact enumeration of ternary vectors.",
+          "statements": []
         }
       ]
     },
@@ -1428709,6 +1429280,48 @@
           "proof_locator": "proof of thm:next beginning at ../unpublished/universal-binary-codes/main.tex:1432",
           "routes": [
             "RULE-COMB-UBC-SECOND-BIT"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/prescribing-sha/main.tex",
+          "source_path": "../unpublished/prescribing-sha/main.tex",
+          "locator": "proof of exception; reference translations at line 1124",
+          "conclusion": "ARITH-HECKE-FOUR-EXCEPTIONS",
+          "conclusion_path": "../unpublished/prescribing-sha/main.tex",
+          "dependency": "ARITH-HECKE-FOUR-TRANSLATIONS",
+          "dependency_path": "../unpublished/prescribing-sha/main.tex",
+          "reference": "translations",
+          "proof_locator": "proof of exception beginning at ../unpublished/prescribing-sha/main.tex:1107",
+          "routes": [
+            "RULE-ARITH-HECKE-FOUR-EXCEPTIONS"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/prescribing-sha/main.tex",
+          "source_path": "../unpublished/prescribing-sha/main.tex",
+          "locator": "proof of balance; reference first at line 1584",
+          "conclusion": "ARITH-HECKE-FOUR-SPIN-LAW",
+          "conclusion_path": "../unpublished/prescribing-sha/main.tex",
+          "dependency": "ARITH-HECKE-SHA-ROW",
+          "dependency_path": "../unpublished/prescribing-sha/main.tex",
+          "reference": "first",
+          "proof_locator": "proof of balance beginning at ../unpublished/prescribing-sha/main.tex:1541",
+          "routes": [
+            "RULE-ARITH-HECKE-FOUR-SPIN-LAW"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/prescribing-sha/main.tex",
+          "source_path": "../unpublished/prescribing-sha/main.tex",
+          "locator": "proof of cancel; reference edge at line 749",
+          "conclusion": "ARITH-HECKE-SHA-CANCELLATION",
+          "conclusion_path": "../unpublished/prescribing-sha/main.tex",
+          "dependency": "ARITH-HECKE-SHA-EDGE",
+          "dependency_path": "../unpublished/prescribing-sha/main.tex",
+          "reference": "edge",
+          "proof_locator": "proof of cancel beginning at ../unpublished/prescribing-sha/main.tex:747",
+          "routes": [
+            "RULE-ARITH-HECKE-SHA-CANCELLATION"
           ]
         }
       ],
