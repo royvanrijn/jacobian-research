@@ -72472,7 +72472,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** With Dedekind ERH the one-additive-prime range for threefolds over Q extends to q<359. At 359 the weighted test leaves simultaneous trace-zero patterns. Non-even reduction polynomials at 2, 3 and 5 give q<503 under ERH. At the additive place a Jacobian of a curve acquiring smooth reduction gives q<479 under ERH. Excluding superspecial potential reduction gives q<157 without ERH and q<647 under ERH, or q<661 under ERH with both restrictions. For the smooth curve case with nonzero local three-torsion on the Jacobian, orthogonal inertia has order at most four at q>7. Uniformity holds for q<257 without ERH and q<1303 with ERH.
 
-**Authored scope assessment:** On the certified square quartics, including S(−3), the exact odd-prime obstruction on all powers is the volume on the 21st power. Assuming Zheng’s generic determinant cycle, one fixed multiplier works throughout. A further fixed localization covers mixed products using uniform image for linked pairs.
+**Authored scope assessment:** On the certified square quartics, including S(−3), the exact odd-prime obstruction on all powers is the volume on the 21st power. Assuming Zheng’s generic determinant cycle, one fixed multiplier works throughout. A further fixed localization covers mixed products using uniform image for linked pairs. The finite coefficient failures in even tensor degrees have no integral invariant lift. Rational failure on powers of S(−3) would require exclusion of the fixed volume modulo infinitely many odd primes.
 
 **Authored scope assessment:** For cyclic cubic two-division field over a number field, two-power Selmer near-companionship and bounded absolute log-size difference at any one fixed height are equivalent to torsion isomorphism one level higher. The comparison uses Hermitian translations and allows bounded losses in the lifting ranks. Together with the full-image case this covers irreducible two-torsion.
 
@@ -72592,7 +72592,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** KR1 gives an internal proof of Kiming–Rustom–Wiese finiteness for all precisions at level one and two-adic coefficients, including even indices. KR2 places the first full QF3 digits of a₃ and a₅ at 2rₙ+7 and 2rₙ+9. KR3 gives 128 systems away from two modulo 512 and sharp weight bounds 158 and 128 up to twist. Independent mathematical review remains open.
 
-**Authored scope assessment:** KR4 preserves every first full digit along an explicit level-one sequence. Both limiting coefficients a₃ and a₅ are transcendental over Q₂. KR5 answers Buzzard 4.5 negatively at (1,2) even with cyclotomic determinant. KR6 constructs the absolutely irreducible limit, with crystallinity asserted only at finite stages. KR7 proves that almost every individual trace generates the completed tower topologically, simultaneously for all choices. A trace dichotomy holds for strongly irreducible finitely ramified representations over C_p. These are internal proofs.
+**Authored scope assessment:** KR4 preserves every first full digit along an explicit level-one sequence. Both limiting coefficients a₃ and a₅ are transcendental over Q₂. KR5 answers Buzzard 4.5 negatively at (1,2) even with cyclotomic determinant. KR6 constructs the absolutely irreducible limit, with crystallinity asserted only at finite stages. KR7 proves that almost every individual trace generates the completed tower topologically, simultaneously for all choices. A trace dichotomy holds for strongly irreducible finitely ramified representations over C_p. These are internal proofs. KR8 shows that a descending constituent of a tensor of normalized limits must pair identical chains and is a Tate twist.
 
 **Authored scope assessment:** For irreducible finitely ramified C_p representations of number fields without descent, almost every nonzero Frobenius trace is transcendental. FT1–FT3 give the exact component density, the sharp 1/d² lower bound with its equality cases and a semisimple extension. Finite ramification is essential.
 
@@ -122896,6 +122896,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written deduction from the group and lattice inputs. The existing ZQ1 checker was rerun internally on CPython 3.12.3. It tests the two Frobenius polynomials and separation, not the integral theorem. Independent review pending.
 
+### ARITH-ZHENG-FINITE-COEFFICIENTS
+
+[Finite coefficient cycle maps fail at every precision in an even primitive tensor power](arithmetic/ZHENG_INTEGRAL_POWERS.md)
+
+**Exact scope:** On each square quartic of ZI1, for odd prime ℓ and s=20(ℓ−1), the primitive tensor summand on X^s has an order-ℓ class fixed over Q modulo ℓⁿ outside the geometric cycle image for every n≥1. Each reduces to zero at the preceding level. All integral ℓ-adic Tate tensors in that summand are algebraic over Q.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof for the finite cycle map. No generic determinant assumption. The example concerns invariants taken after reduction. Independent review pending.
+
+### ARITH-ZHENG-RATIONAL-TEST
+
+[A fixed determinant test for simultaneous rational Hodge and Tate failure on powers of S(−3)](arithmetic/ZHENG_INTEGRAL_POWERS.md)
+
+**Exact scope:** Failure of rational Hodge on some power is equivalent to failure of rational Tate over some number field at some prime on some power. Both are equivalent to exclusion of the primitive volume on X²¹ from the cycle image over Q mod ℓ for infinitely many odd ℓ, or over the algebraic closure for every odd ℓ. No such exclusion is proved.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written equivalence only. The proposed cycle in Zheng Theorem B is outside the proof. Its verification remains open.
+
 ### ARITH-ZHENG-INTEGRAL-POWERS
 
 [Uniform integral Hodge and Tate classes on all powers of the square quartics](arithmetic/ZHENG_INTEGRAL_POWERS.md)
@@ -127303,6 +127331,20 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Written proof from KR4 and KR6. The explicit unramified Frobenius comparison also gives a route independent of Ax. No effective bound on the exceptional primes.
+
+### ARITH-KRW-TWO-TENSOR-DESCENT
+
+[Only Tate twists descend from tensors of the normalized dyadic limits](arithmetic/EIGENFORM_LIMIT.md)
+
+**Exact scope:** Over any number field, a tensor of cyclotomic-determinant KR6 limits can have an irreducible constituent defined over the algebraic closure of Q₂ only if each (e, chain) occurs evenly. For d factors the only such constituent is χ^(d/2), attained by pairing. With an extra character ξ and an auxiliary representation A defined over the algebraic closure, descent still requires even multiplicities and gives ξχ^(d/2) times a constituent of A.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Only strong irreducibility and conjugacy of chains are needed from KR7. Checked modular powering in the displayed table. No de Rham assertion for the limits or independent review.
 
 ### ARITH-FROBENIUS-TRACE-DICHOTOMY
 
@@ -132599,7 +132641,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-HECKE-KUMMER-431-SHARED** (verification; open): Independently check the isolated cycles and signs, preservation through the six seeds and inverse words, boundary order and 9491 insertion. Review both integral pencil models, root disks, formal valuations and return conditions in both directions. Replay the two finite certificates.
 - **VERIFY-ARITH-ABELIAN-TORSION-GROWTH** (verification; open): Independently audit the CM unit images and kernel action, maximal lift, multiplier and plane cases, residue descent, arbitrary depths, cutoff jumps, series inversion and both trace choices including the fivefold.
 - **VERIFY-ARITH-SERRE-FROBENIUS** (verification; open): Independently audit the simultaneous lifting of the six labels, the conjugate centres, the toric exceptions, the square-class density, both discriminant normalizations, the curve quotient arguments the descent to superspecial reduction, the three-torsion test and the split order-four residue degree.
-- **VERIFY-ARITH-ZHENG-INTEGRAL** (verification; open): Independently review ZI1–ZI5, especially the reduction with the algebraic SO, generic transfer and fibrewise primitivity, and the bounded field degrees for mixed correspondences. The generic determinant input retains its separate audit.
+- **VERIFY-ARITH-ZHENG-INTEGRAL** (verification; open): Independently review ZI1–ZI7, especially the reduction with the algebraic SO, generic transfer and fibrewise primitivity, and the bounded field degrees for mixed correspondences. The generic determinant input retains its separate audit.
 - **VERIFY-ARITH-ZHENG-MIXED** (verification; open): Independently replay the four polynomials and review the endpoint terms, power test and specialization. Audit Zheng’s determinant cycles and Chow lifting before removing the cycle assumption.
 - **VERIFY-ARITH-HECKE-KUMMER-431-UNIFORM** (verification; open): Independently replay the Kummer incidence and templates. Check the square lifts and ramified pole, the Ford and generator estimates, the supported words at all depths and the two graph orientations.
 - **VERIFY-ARITH-ZHENG-PERIODS** (verification; open): Independently review the orbit application, left factor cancellation, vanishing-sphere normalization, derivative projection and Fermat argument. Check the normal-crossings suspension in three realizations, joint Hodge–Tate grading, half-spin duality, rational Clifford algebras and algebraic de Rham descent. Replay the parameter and interval checks.
@@ -132680,7 +132722,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-KRW-VERY-GENERIC** (verification; open): Independently review KRG1–KRG4. Check the minor normalization, envelopes, both companion counts, punctured disc, later-block maps, joint characters, component and cusp actions, tame bad primes and the cochain bounds.
 - **VERIFY-ARITH-HECKE-NORMALIZATION-INDEX** (verification; open): Independently audit HI1–HI5. Check factorials in the diagonal count, all determinants in the period action, products on generator tuples, descent into p^mO, Smith lengths and the Vandermonde example.
 - **VERIFY-ARITH-KRW-TWO** (verification; open): Independently audit KR1–KR3, including the Newton differences on the enlarged weight disc, BC1 specialization, integral similarity, both resolvent transfers, the auxiliary eigenline, the completed algebra and realization of twists. Replay the exact checks separately.
-- **VERIFY-ARITH-KRW-TWO-LIMIT** (verification; open): Independently audit KR4–KR7. Check analytic continuation at the missing rows, the shifted unit pairings and inverse choice, the completed fields, the two-trace irreducibility argument, crystallinity at two and convergence after conjugation. Replay the two classical comparisons. Check the common field, strong irreducibility, trace comparison on each component, both density conventions and uniformity over the chains.
+- **VERIFY-ARITH-KRW-TWO-LIMIT** (verification; open): Independently audit KR4–KR8. Check analytic continuation at the missing rows, the shifted unit pairings and inverse choice, the completed fields, the two-trace irreducibility argument, crystallinity at two and convergence after conjugation. Replay the two classical comparisons. Check the common field, strong irreducibility, trace comparison on each component, both density conventions and uniformity over the chains.
 - **VERIFY-ARITH-FROBENIUS-TRACE-DENSITY** (verification; open): Independently audit FT1–FT3, especially the single coefficient conjugate for all open normal subgroups, multiplicities in (5), both density conventions, the projective equality criterion and the twist at two.
 - **VERIFY-ARITH-THREE-FAMILY-LIMIT** (verification; open): Independently audit CL2 and CL2.1. Check the stabilized spectral parameter, reciprocal label, Gauss estimates, weight correction and uniform conjugations. Check the finite-stage inertia argument and replay the signed projections including the derivative tail.
 - **VERIFY-ARITH-MAZUR-CRYSTALLINE-TWO** (verification; open): Independently audit MC2 and MC2.1. Check both character spaces, period action, weighted reordering, boundary reductions at 16 and 32, the four-value sharpness example and the modularity and conductor inputs. Replay both checks.

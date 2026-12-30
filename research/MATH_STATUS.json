@@ -182368,8 +182368,56 @@
           "sources": [
             {
               "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
-              "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+              "sha256": "201b467e2770ec5e6f41834b70b7b79b958578c284ba2dcda2b45b99ec136f20",
               "locator": "ZI1, The lattice and its orientation, Why residual Galois invariants are different and (3)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-ZHENG-FINITE-COEFFICIENTS",
+          "title": "Finite coefficient cycle maps fail at every precision in an even primitive tensor power",
+          "state": "proved",
+          "scope": "On each square quartic of ZI1, for odd prime ℓ and s=20(ℓ−1), the primitive tensor summand on X^s has an order-ℓ class fixed over Q modulo ℓⁿ outside the geometric cycle image for every n≥1. Each reduces to zero at the preceding level. All integral ℓ-adic Tate tensors in that summand are algebraic over Q.",
+          "canonical_source": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof for the finite cycle map. No generic determinant assumption. The example concerns invariants taken after reduction. Independent review pending.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+              "sha256": "201b467e2770ec5e6f41834b70b7b79b958578c284ba2dcda2b45b99ec136f20",
+              "locator": "ZI6, contraction on the nonisotropic vectors, the torus weight and division of a lift"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-ZHENG-RATIONAL-TEST",
+          "title": "A fixed determinant test for simultaneous rational Hodge and Tate failure on powers of S(−3)",
+          "state": "proved",
+          "scope": "Failure of rational Hodge on some power is equivalent to failure of rational Tate over some number field at some prime on some power. Both are equivalent to exclusion of the primitive volume on X²¹ from the cycle image over Q mod ℓ for infinitely many odd ℓ, or over the algebraic closure for every odd ℓ. No such exclusion is proved.",
+          "canonical_source": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written equivalence only. The proposed cycle in Zheng Theorem B is outside the proof. Its verification remains open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+              "sha256": "201b467e2770ec5e6f41834b70b7b79b958578c284ba2dcda2b45b99ec136f20",
+              "locator": "ZI7, specialization to a number field, transfer and reduction of the projected cycle"
             }
           ]
         },
@@ -182392,7 +182440,7 @@
           "sources": [
             {
               "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
-              "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+              "sha256": "201b467e2770ec5e6f41834b70b7b79b958578c284ba2dcda2b45b99ec136f20",
               "locator": "ZI2, (1), (3) and A single multiplier on the square cover"
             }
           ]
@@ -182416,7 +182464,7 @@
           "sources": [
             {
               "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
-              "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+              "sha256": "201b467e2770ec5e6f41834b70b7b79b958578c284ba2dcda2b45b99ec136f20",
               "locator": "ZI4, Bounded denominators on lattices and From bounded maps to bounded cycle multiples"
             }
           ]
@@ -182440,7 +182488,7 @@
           "sources": [
             {
               "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
-              "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+              "sha256": "201b467e2770ec5e6f41834b70b7b79b958578c284ba2dcda2b45b99ec136f20",
               "locator": "ZI5 and the tensor product of saturated summands"
             }
           ]
@@ -191136,7 +191184,7 @@
           "sources": [
             {
               "path": "arithmetic/EIGENFORM_LIMIT.md",
-              "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
+              "sha256": "fbe6f13b9bfce49caaa06997f95f70652763f9b82a544573f4c6b447d395931a",
               "locator": "KR4, (1)–(5) and The limit and its field"
             }
           ],
@@ -191174,7 +191222,7 @@
           "sources": [
             {
               "path": "arithmetic/EIGENFORM_LIMIT.md",
-              "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
+              "sha256": "fbe6f13b9bfce49caaa06997f95f70652763f9b82a544573f4c6b447d395931a",
               "locator": "KR5, Crystalline trace fields, (6) and the Tate twist"
             }
           ],
@@ -191198,7 +191246,7 @@
           "sources": [
             {
               "path": "arithmetic/EIGENFORM_LIMIT.md",
-              "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
+              "sha256": "fbe6f13b9bfce49caaa06997f95f70652763f9b82a544573f4c6b447d395931a",
               "locator": "KR6, A representation over the completed tower, including the use of (6)"
             }
           ],
@@ -191222,11 +191270,35 @@
           "sources": [
             {
               "path": "arithmetic/EIGENFORM_LIMIT.md",
-              "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
+              "sha256": "fbe6f13b9bfce49caaa06997f95f70652763f9b82a544573f4c6b447d395931a",
               "locator": "Theorem KR7 (7), Strong irreducibility at two and Closed fields and simultaneous choices (9)"
             }
           ],
           "verification_note": "Written proof from KR4 and KR6. The explicit unramified Frobenius comparison also gives a route independent of Ax. No effective bound on the exceptional primes."
+        },
+        {
+          "id": "ARITH-KRW-TWO-TENSOR-DESCENT",
+          "title": "Only Tate twists descend from tensors of the normalized dyadic limits",
+          "state": "proved",
+          "scope": "Over any number field, a tensor of cyclotomic-determinant KR6 limits can have an irreducible constituent defined over the algebraic closure of Q₂ only if each (e, chain) occurs evenly. For d factors the only such constituent is χ^(d/2), attained by pairing. With an extra character ξ and an auxiliary representation A defined over the algebraic closure, descent still requires even multiplicities and gives ξχ^(d/2) times a constituent of A.",
+          "canonical_source": "arithmetic/EIGENFORM_LIMIT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/EIGENFORM_LIMIT.md",
+              "sha256": "fbe6f13b9bfce49caaa06997f95f70652763f9b82a544573f4c6b447d395931a",
+              "locator": "KR8, Tensor constructions and descent, simultaneous projections and normalized residues at 3 and 5"
+            }
+          ],
+          "verification_note": "Internal written proof. Only strong irreducibility and conjugacy of chains are needed from KR7. Checked modular powering in the displayed table. No de Rham assertion for the limits or independent review."
         },
         {
           "id": "ARITH-FROBENIUS-TRACE-DICHOTOMY",
@@ -191246,7 +191318,7 @@
           "sources": [
             {
               "path": "arithmetic/EIGENFORM_LIMIT.md",
-              "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
+              "sha256": "fbe6f13b9bfce49caaa06997f95f70652763f9b82a544573f4c6b447d395931a",
               "locator": "Proposition (Trace dichotomy), One field for algebraic traces through Density, including (8)"
             }
           ],
@@ -197817,7 +197889,7 @@
         "The universal Selmer bound combines Theorem 1.1 with the rational two-torsion argument and gives v₂(m_E) ≥ rank E(Q) + dim Ш(E/Q)[2] at every conductor. At a single odd additive prime a quadratic trace or a norm comparison handles the extra dimension. With only two additive the argument uses local descent and parity. Both branches await independent mathematical review.",
         "The CM formulas (1), (2) and (14) use reciprocity directly. The general expansion (3)–(3a), logarithmic alternative (11) and bounded-error formula (13) assume rational Mumford–Tate at one prime. All constants are for a fixed variety and field.",
         "With Dedekind ERH the one-additive-prime range for threefolds over Q extends to q<359. At 359 the weighted test leaves simultaneous trace-zero patterns. Non-even reduction polynomials at 2, 3 and 5 give q<503 under ERH. At the additive place a Jacobian of a curve acquiring smooth reduction gives q<479 under ERH. Excluding superspecial potential reduction gives q<157 without ERH and q<647 under ERH, or q<661 under ERH with both restrictions. For the smooth curve case with nonzero local three-torsion on the Jacobian, orthogonal inertia has order at most four at q>7. Uniformity holds for q<257 without ERH and q<1303 with ERH.",
-        "On the certified square quartics, including S(−3), the exact odd-prime obstruction on all powers is the volume on the 21st power. Assuming Zheng’s generic determinant cycle, one fixed multiplier works throughout. A further fixed localization covers mixed products using uniform image for linked pairs.",
+        "On the certified square quartics, including S(−3), the exact odd-prime obstruction on all powers is the volume on the 21st power. Assuming Zheng’s generic determinant cycle, one fixed multiplier works throughout. A further fixed localization covers mixed products using uniform image for linked pairs. The finite coefficient failures in even tensor degrees have no integral invariant lift. Rational failure on powers of S(−3) would require exclusion of the fixed volume modulo infinitely many odd primes.",
         "For cyclic cubic two-division field over a number field, two-power Selmer near-companionship and bounded absolute log-size difference at any one fixed height are equivalent to torsion isomorphism one level higher. The comparison uses Hermitian translations and allows bounded losses in the lifting ranks. Together with the full-image case this covers irreducible two-torsion.",
         "For arbitrary elliptic curves over a number field, near-companionship at 2^h and one bounded logarithmic Selmer size difference on all common quadratic twists both detect Galois isomorphism at 2^(h+1). For [K:Q]≤d and h≥floor(log_4((ad)^a)), a=ack(6,11), both detect odd-degree K-isogeny. The written proofs await independent review.",
         "At three over Q, a split residual module gives full Selmer dimension twice the corresponding quadratic three-rank up to bounded error. For y²=x³+16 and its twist by two the Mazur–Rubin implication is equivalent to unbounded rank gaps at d and 2d, still open here. Pagano’s second moment gives a bounded mean full group size for each rational three-isogeny twist family, including nonsplit modules.",
@@ -197877,7 +197949,7 @@
         "KRG1 gives strong finiteness at p≥11 under the very generic reducible local hypothesis (1), including globally reducible systems. KRG2 supplies contractive displaced blocks. KRG3 permits O(s log s) and controlled losses. KRG4 reduces the remaining problem to separate tame Hecke operators. Unrestricted finiteness and independent review remain open.",
         "HI1 gives a lower bound of order d^(3/2) for the p-adic normalization index valuation of the full new Hecke order as its new dimension d grows at fixed N and p. The integral lifts include every Tₛ. HI5 shows sharpness only for the ambient matrix span. Independent review remains open.",
         "KR1 gives an internal proof of Kiming–Rustom–Wiese finiteness for all precisions at level one and two-adic coefficients, including even indices. KR2 places the first full QF3 digits of a₃ and a₅ at 2rₙ+7 and 2rₙ+9. KR3 gives 128 systems away from two modulo 512 and sharp weight bounds 158 and 128 up to twist. Independent mathematical review remains open.",
-        "KR4 preserves every first full digit along an explicit level-one sequence. Both limiting coefficients a₃ and a₅ are transcendental over Q₂. KR5 answers Buzzard 4.5 negatively at (1,2) even with cyclotomic determinant. KR6 constructs the absolutely irreducible limit, with crystallinity asserted only at finite stages. KR7 proves that almost every individual trace generates the completed tower topologically, simultaneously for all choices. A trace dichotomy holds for strongly irreducible finitely ramified representations over C_p. These are internal proofs.",
+        "KR4 preserves every first full digit along an explicit level-one sequence. Both limiting coefficients a₃ and a₅ are transcendental over Q₂. KR5 answers Buzzard 4.5 negatively at (1,2) even with cyclotomic determinant. KR6 constructs the absolutely irreducible limit, with crystallinity asserted only at finite stages. KR7 proves that almost every individual trace generates the completed tower topologically, simultaneously for all choices. A trace dichotomy holds for strongly irreducible finitely ramified representations over C_p. These are internal proofs. KR8 shows that a descending constituent of a tensor of normalized limits must pair identical chains and is a Tate twist.",
         "For irreducible finitely ramified C_p representations of number fields without descent, almost every nonzero Frobenius trace is transcendental. FT1–FT3 give the exact component density, the sharp 1/d² lower bound with its equality cases and a semisimple extension. Finite ramification is essential.",
         "CL2 puts the next stabilized KR4 form on the CG2.1 branch through both LF2 signs of reciprocal residue. All three sequences converge uniformly to the same transcendental system. CL2.1 gives a common Galois limit whose restriction to inertia at two stays absolutely irreducible. Independent review remains open.",
         "MC2 separates every primitive dyadic level exponent ≥3 from twisted level one by two traces and determinant modulo 128. MC2.1 gives Mazur’s tame conclusion at N=1, p=2 using the October 2026 modularity preprint for the full crystalline locus. The modulus is sharp for the four specified values. Independent review remains open.",
@@ -565058,7 +565130,7 @@
         "sources": [
           {
             "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
-            "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+            "sha256": "201b467e2770ec5e6f41834b70b7b79b958578c284ba2dcda2b45b99ec136f20",
             "locator": "The Galois action on the line, application of the signed divided discriminant"
           }
         ],
@@ -565076,7 +565148,7 @@
         "sources": [
           {
             "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
-            "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+            "sha256": "201b467e2770ec5e6f41834b70b7b79b958578c284ba2dcda2b45b99ec136f20",
             "locator": "ZI3, multidegree extraction after padding"
           }
         ],
@@ -565094,7 +565166,7 @@
         "sources": [
           {
             "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
-            "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+            "sha256": "201b467e2770ec5e6f41834b70b7b79b958578c284ba2dcda2b45b99ec136f20",
             "locator": "From bounded maps to bounded cycle multiples, the integral Hom variation"
           }
         ],
@@ -565112,7 +565184,7 @@
         "sources": [
           {
             "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
-            "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+            "sha256": "201b467e2770ec5e6f41834b70b7b79b958578c284ba2dcda2b45b99ec136f20",
             "locator": "A terminating search for the prime set, computing (5) in rational K-theory"
           }
         ],
@@ -565130,7 +565202,7 @@
         "sources": [
           {
             "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
-            "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+            "sha256": "201b467e2770ec5e6f41834b70b7b79b958578c284ba2dcda2b45b99ec136f20",
             "locator": "A terminating search for the prime set, (5) and the sheaf Tor calculation"
           }
         ]
@@ -565147,7 +565219,7 @@
         "sources": [
           {
             "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
-            "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+            "sha256": "201b467e2770ec5e6f41834b70b7b79b958578c284ba2dcda2b45b99ec136f20",
             "locator": "A single multiplier on the square cover, (D)"
           }
         ]
@@ -565164,7 +565236,7 @@
         "sources": [
           {
             "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
-            "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+            "sha256": "201b467e2770ec5e6f41834b70b7b79b958578c284ba2dcda2b45b99ec136f20",
             "locator": "The Galois action on the line, resultant recursion"
           }
         ]
@@ -565181,7 +565253,7 @@
         "sources": [
           {
             "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
-            "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+            "sha256": "201b467e2770ec5e6f41834b70b7b79b958578c284ba2dcda2b45b99ec136f20",
             "locator": "ZI3, Saturation in arbitrary tensor degree"
           }
         ]
@@ -565198,7 +565270,7 @@
         "sources": [
           {
             "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
-            "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+            "sha256": "201b467e2770ec5e6f41834b70b7b79b958578c284ba2dcda2b45b99ec136f20",
             "locator": "A single multiplier on the square cover, specialization, trace and (4)"
           }
         ]
@@ -565206,7 +565278,7 @@
       {
         "id": "VERIFY-ARITH-ZHENG-INTEGRAL",
         "title": "Review integral powers and uniform correspondences",
-        "scope": "Independently review ZI1–ZI5, especially the reduction with the algebraic SO, generic transfer and fibrewise primitivity, and the bounded field degrees for mixed correspondences. The generic determinant input retains its separate audit.",
+        "scope": "Independently review ZI1–ZI7, especially the reduction with the algebraic SO, generic transfer and fibrewise primitivity, and the bounded field degrees for mixed correspondences. The generic determinant input retains its separate audit.",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -565215,13 +565287,13 @@
         "sources": [
           {
             "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
-            "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+            "sha256": "201b467e2770ec5e6f41834b70b7b79b958578c284ba2dcda2b45b99ec136f20",
             "locator": "Scope of verification"
           }
         ],
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
-        "next_action": "Check the two uses of smooth proper comparison, the norm locus, field descent of cycle multiples and the product lattice. For (D) see VERIFY-ARITH-ZHENG-QUARTIC."
+        "next_action": "Check the two uses of smooth proper comparison, the norm locus, field descent of cycle multiples and the product lattice. For (D) see VERIFY-ARITH-ZHENG-QUARTIC. Check the contraction coefficient, finite lifts and both field transfers in ZI6–ZI7."
       },
       {
         "id": "EXT-ZHENG-GROSS-KOBLITZ",
@@ -572830,7 +572902,7 @@
         "sources": [
           {
             "path": "arithmetic/EIGENFORM_LIMIT.md",
-            "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
+            "sha256": "fbe6f13b9bfce49caaa06997f95f70652763f9b82a544573f4c6b447d395931a",
             "locator": "Translating a finite column and One left eigenvector for two weights, (3)–(5)"
           }
         ],
@@ -572848,7 +572920,7 @@
         "sources": [
           {
             "path": "arithmetic/EIGENFORM_LIMIT.md",
-            "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
+            "sha256": "fbe6f13b9bfce49caaa06997f95f70652763f9b82a544573f4c6b447d395931a",
             "locator": "KR5, Galois input with conventions, dimensions of the invariant and crystalline period spaces"
           }
         ],
@@ -572866,7 +572938,7 @@
         "sources": [
           {
             "path": "arithmetic/EIGENFORM_LIMIT.md",
-            "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
+            "sha256": "fbe6f13b9bfce49caaa06997f95f70652763f9b82a544573f4c6b447d395931a",
             "locator": "KR6, Chebotarev and uniform convergence of traces"
           }
         ],
@@ -572884,7 +572956,7 @@
         "sources": [
           {
             "path": "arithmetic/EIGENFORM_LIMIT.md",
-            "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
+            "sha256": "fbe6f13b9bfce49caaa06997f95f70652763f9b82a544573f4c6b447d395931a",
             "locator": "One field for algebraic traces and Choosing a conjugate, including the module-finite power series argument"
           }
         ],
@@ -572902,7 +572974,7 @@
         "sources": [
           {
             "path": "arithmetic/EIGENFORM_LIMIT.md",
-            "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
+            "sha256": "fbe6f13b9bfce49caaa06997f95f70652763f9b82a544573f4c6b447d395931a",
             "locator": "No component of trace equality and Density, block trace difference and finite congruence neighborhoods"
           }
         ],
@@ -572920,7 +572992,7 @@
         "sources": [
           {
             "path": "arithmetic/EIGENFORM_LIMIT.md",
-            "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
+            "sha256": "fbe6f13b9bfce49caaa06997f95f70652763f9b82a544573f4c6b447d395931a",
             "locator": "Choosing a conjugate, M=L(z) with z algebraic and v_p(t−z)>v_p(t)+1"
           }
         ],
@@ -572938,7 +573010,7 @@
         "sources": [
           {
             "path": "arithmetic/EIGENFORM_LIMIT.md",
-            "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
+            "sha256": "fbe6f13b9bfce49caaa06997f95f70652763f9b82a544573f4c6b447d395931a",
             "locator": "No component of trace equality, (8) and Density"
           }
         ],
@@ -573451,7 +573523,7 @@
       {
         "id": "VERIFY-ARITH-KRW-TWO-LIMIT",
         "title": "Review the eigenform limit, the trace dichotomy and the Galois applications",
-        "scope": "Independently audit KR4–KR7. Check analytic continuation at the missing rows, the shifted unit pairings and inverse choice, the completed fields, the two-trace irreducibility argument, crystallinity at two and convergence after conjugation. Replay the two classical comparisons. Check the common field, strong irreducibility, trace comparison on each component, both density conventions and uniformity over the chains.",
+        "scope": "Independently audit KR4–KR8. Check analytic continuation at the missing rows, the shifted unit pairings and inverse choice, the completed fields, the two-trace irreducibility argument, crystallinity at two and convergence after conjugation. Replay the two classical comparisons. Check the common field, strong irreducibility, trace comparison on each component, both density conventions and uniformity over the chains.",
         "topic": "arithmetic",
         "kind": "gap",
         "origin": "internal",
@@ -573460,7 +573532,7 @@
         "sources": [
           {
             "path": "arithmetic/EIGENFORM_LIMIT.md",
-            "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
+            "sha256": "fbe6f13b9bfce49caaa06997f95f70652763f9b82a544573f4c6b447d395931a",
             "locator": "Checks and review scope"
           },
           {
@@ -573471,7 +573543,7 @@
         ],
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
-        "next_action": "Reconstruct (3)–(5) and the cancellation with KR2, then check (6) and the two representation arguments. Replay both branch choices from the classical matrices. Audit the comparison (8) and the two choices of coefficient automorphism, then verify the digit criterion (9) and the branch quantifier."
+        "next_action": "Reconstruct (3)–(5) and the cancellation with KR2, then check (6) and the two representation arguments. Replay both branch choices from the classical matrices. Audit the comparison (8) and the two choices of coefficient automorphism, then verify the digit criterion (9) and the branch quantifier. Check the generalized eigenvalue operators, diagonal blocks and exclusion of quadratic twists in KR8."
       },
       {
         "id": "ARITH-GOUVEA-MAZUR-TWO-QF3",
@@ -880369,7 +880441,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
-          "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+          "sha256": "201b467e2770ec5e6f41834b70b7b79b958578c284ba2dcda2b45b99ec136f20",
           "locator": "The Galois action on the line, factorization of the first partial"
         }
       },
@@ -880383,7 +880455,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
-          "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+          "sha256": "201b467e2770ec5e6f41834b70b7b79b958578c284ba2dcda2b45b99ec136f20",
           "locator": "ZI3, integral coaction, multilinear component and Nakayama"
         }
       },
@@ -880400,8 +880472,38 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
-          "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+          "sha256": "201b467e2770ec5e6f41834b70b7b79b958578c284ba2dcda2b45b99ec136f20",
           "locator": "ZI1, integral splitting (2), residual example and annihilator (3)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-ZHENG-FINITE-COEFFICIENTS",
+        "premises": [
+          "ARITH-ZHENG-VOLUME-CRITERION",
+          "ARITH-ZHENG-SATURATED-TENSORS"
+        ],
+        "conclusion": "ARITH-ZHENG-FINITE-COEFFICIENTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+          "sha256": "201b467e2770ec5e6f41834b70b7b79b958578c284ba2dcda2b45b99ec136f20",
+          "locator": "ZI6, contraction on the nonisotropic vectors, the torus weight and division of a lift"
+        }
+      },
+      {
+        "id": "RULE-ARITH-ZHENG-RATIONAL-TEST",
+        "premises": [
+          "ARITH-ZHENG-VOLUME-CRITERION",
+          "ARITH-ZHENG-DETERMINANT-CHARACTER"
+        ],
+        "conclusion": "ARITH-ZHENG-RATIONAL-TEST",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+          "sha256": "201b467e2770ec5e6f41834b70b7b79b958578c284ba2dcda2b45b99ec136f20",
+          "locator": "ZI7, specialization to a number field, transfer and reduction of the projected cycle"
         }
       },
       {
@@ -880414,7 +880516,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
-          "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+          "sha256": "201b467e2770ec5e6f41834b70b7b79b958578c284ba2dcda2b45b99ec136f20",
           "locator": "A single multiplier on the square cover, transfer, closure and constant absolute coefficient"
         },
         "assumptions": [
@@ -880432,7 +880534,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
-          "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+          "sha256": "201b467e2770ec5e6f41834b70b7b79b958578c284ba2dcda2b45b99ec136f20",
           "locator": "ZI2, (1) from (3) and (4)"
         }
       },
@@ -880450,7 +880552,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
-          "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+          "sha256": "201b467e2770ec5e6f41834b70b7b79b958578c284ba2dcda2b45b99ec136f20",
           "locator": "A terminating search for the prime set, (4) and (5)"
         }
       },
@@ -880469,7 +880571,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
-          "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+          "sha256": "201b467e2770ec5e6f41834b70b7b79b958578c284ba2dcda2b45b99ec136f20",
           "locator": "ZI4, uniform depth, finite norm locus, spread and bounded-degree trace"
         }
       },
@@ -880488,7 +880590,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
-          "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+          "sha256": "201b467e2770ec5e6f41834b70b7b79b958578c284ba2dcda2b45b99ec136f20",
           "locator": "ZI5, representatives, saturated tensor products and correspondence action"
         }
       },
@@ -887793,7 +887895,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/EIGENFORM_LIMIT.md",
-          "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
+          "sha256": "fbe6f13b9bfce49caaa06997f95f70652763f9b82a544573f4c6b447d395931a",
           "locator": "Translating a finite column and One left eigenvector for two weights, (3)–(5)"
         }
       },
@@ -887811,7 +887913,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/EIGENFORM_LIMIT.md",
-          "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
+          "sha256": "fbe6f13b9bfce49caaa06997f95f70652763f9b82a544573f4c6b447d395931a",
           "locator": "KR4, (1)–(5) and The limit and its field"
         }
       },
@@ -887826,7 +887928,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/EIGENFORM_LIMIT.md",
-          "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
+          "sha256": "fbe6f13b9bfce49caaa06997f95f70652763f9b82a544573f4c6b447d395931a",
           "locator": "KR5, Crystalline trace fields, (6) and the Tate twist"
         }
       },
@@ -887842,7 +887944,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/EIGENFORM_LIMIT.md",
-          "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
+          "sha256": "fbe6f13b9bfce49caaa06997f95f70652763f9b82a544573f4c6b447d395931a",
           "locator": "KR6, A representation over the completed tower, including the use of (6)"
         }
       },
@@ -887857,7 +887959,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/EIGENFORM_LIMIT.md",
-          "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
+          "sha256": "fbe6f13b9bfce49caaa06997f95f70652763f9b82a544573f4c6b447d395931a",
           "locator": "No component of trace equality, (8) and Density"
         }
       },
@@ -887873,7 +887975,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/EIGENFORM_LIMIT.md",
-          "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
+          "sha256": "fbe6f13b9bfce49caaa06997f95f70652763f9b82a544573f4c6b447d395931a",
           "locator": "Proposition (Trace dichotomy), One field for algebraic traces through Density, including (8)"
         }
       },
@@ -888088,8 +888190,25 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/EIGENFORM_LIMIT.md",
-          "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
+          "sha256": "fbe6f13b9bfce49caaa06997f95f70652763f9b82a544573f4c6b447d395931a",
           "locator": "Theorem KR7 (7), Strong irreducibility at two and Closed fields and simultaneous choices (9)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-KRW-TWO-TENSOR-DESCENT",
+        "premises": [
+          "ARITH-KRW-TWO-QF3-DIGITS",
+          "ARITH-KRW-TWO-TRANSCENDENTAL-LIMIT",
+          "ARITH-KRW-TWO-LIMIT-REPRESENTATION",
+          "ARITH-KRW-TWO-DENSITY-ONE-GENERATORS"
+        ],
+        "conclusion": "ARITH-KRW-TWO-TENSOR-DESCENT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/EIGENFORM_LIMIT.md",
+          "sha256": "fbe6f13b9bfce49caaa06997f95f70652763f9b82a544573f4c6b447d395931a",
+          "locator": "KR8, Tensor constructions and descent, simultaneous projections and normalized residues at 3 and 5"
         }
       },
       {
@@ -888105,7 +888224,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/EIGENFORM_LIMIT.md",
-          "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
+          "sha256": "fbe6f13b9bfce49caaa06997f95f70652763f9b82a544573f4c6b447d395931a",
           "locator": "KR7, strong irreducibility, (9), explicit residue Frobenius power fixing the common field and simultaneous choices"
         }
       },
@@ -1042135,6 +1042254,14 @@
               "nodes": [
                 "ARITH-ZHENG-PERIOD-COORDINATES"
               ]
+            },
+            {
+              "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+              "locator": "ZI7, Theorem B orientation field at t=−3, outside the equivalence proof",
+              "role": "context",
+              "nodes": [
+                "ARITH-ZHENG-RATIONAL-TEST"
+              ]
             }
           ]
         },
@@ -1049048,6 +1049175,14 @@
               "nodes": [
                 "EXT-ARITH-KLR-CHEBOTAREV"
               ]
+            },
+            {
+              "path": "arithmetic/EIGENFORM_LIMIT.md",
+              "locator": "KR8, comparison with Corollary 4.4 on trace descent",
+              "role": "context",
+              "nodes": [
+                "ARITH-KRW-TWO-TENSOR-DESCENT"
+              ]
             }
           ],
           "verification_basis": "Read arXiv v1 §§2.1 and 4 and checked the corresponding published statements and proofs. The p≥5 assumption of the example is unnecessary for the field and density inputs."
@@ -1054923,6 +1055058,49 @@
                 "ARITH-HECKE-DYADIC-ZERO-TWO-GROUPS",
                 "ARITH-HECKE-DYADIC-ZERO-RESAMPLING",
                 "ARITH-HECKE-DYADIC-ZERO-TRANSLATIONS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-KR8-NEWTON",
+          "title": "Modularity of Galois representations and Langlands functoriality",
+          "citation": "James Newton, §2.4, Conjecture 2.4.1 and Remark 2.4.2, p. 5.",
+          "urls": [
+            "https://people.maths.ox.ac.uk/newton/iisc.pdf#page=5"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/EIGENFORM_LIMIT.md",
+              "locator": "Coefficient and de Rham conditions in the classical formulation over Q, preceding KR8",
+              "role": "context",
+              "nodes": [
+                "ARITH-KRW-TWO-TENSOR-DESCENT"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-ZI6-CADORET-PIRUTKA",
+          "title": "Uniform bounds for obstructions to the integral Tate conjecture",
+          "citation": "Anna Cadoret and Alena Pirutka, 16 December 2024, §1.1, pp. 1–2.",
+          "urls": [
+            "https://webusers.imj-prg.fr/~anna.cadoret/TateOb.pdf#page=2"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
+              "locator": "ZI6, comparison with definitions of rational and integral Tate classes",
+              "role": "context",
+              "nodes": [
+                "ARITH-ZHENG-FINITE-COEFFICIENTS",
+                "ARITH-ZHENG-RATIONAL-TEST"
               ]
             }
           ]
@@ -1067211,7 +1067389,7 @@
           "proof_sources": [
             {
               "path": "arithmetic/EIGENFORM_LIMIT.md",
-              "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
+              "sha256": "fbe6f13b9bfce49caaa06997f95f70652763f9b82a544573f4c6b447d395931a",
               "locator": "Trace dichotomy through (9), including the explicit alternative at two"
             }
           ],
@@ -1427061,10 +1427239,12 @@
         },
         {
           "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
-          "sha256": "200170afc3dd122e7879538ce475f03115feb45c020f9ef3a2bd238143f36063",
+          "sha256": "201b467e2770ec5e6f41834b70b7b79b958578c284ba2dcda2b45b99ec136f20",
           "role": "proof",
           "claims": [
             "ARITH-ZHENG-VOLUME-CRITERION",
+            "ARITH-ZHENG-FINITE-COEFFICIENTS",
+            "ARITH-ZHENG-RATIONAL-TEST",
             "ARITH-ZHENG-INTEGRAL-POWERS",
             "ARITH-ZHENG-SATURATED-TENSORS",
             "ARITH-ZHENG-UNIFORM-CORRESPONDENCES",
@@ -1427090,7 +1427270,7 @@
             "VERIFY-ARITH-ZHENG-INTEGRAL",
             "VERIFY-ARITH-ZHENG-QUARTIC"
           ],
-          "explanation": "Odd-prime lattices, volume criterion, conditional uniform powers and the additional correspondence bound for mixed products.",
+          "explanation": "Odd-prime lattices, volume criterion, conditional uniform powers and the additional correspondence bound for mixed products. Finite coefficient failures and the separate determinant test for rational failure.",
           "statements": [
             {
               "locator": "Theorem ZI1 (the exact obstruction on one surface).",
@@ -1427139,6 +1427319,26 @@
               "title": "Corollary ZI5 (one prime set for mixed products).",
               "nodes": [
                 "ARITH-ZHENG-INTEGRAL-PRODUCTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition ZI6 (Failure at every finite precision).",
+              "kind": "proposition",
+              "line": 541,
+              "title": "Proposition ZI6 (Failure at every finite precision).",
+              "nodes": [
+                "ARITH-ZHENG-FINITE-COEFFICIENTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary ZI7 (One fixed class for both rational conjectures).",
+              "kind": "corollary",
+              "line": 589,
+              "title": "Corollary ZI7 (One fixed class for both rational conjectures).",
+              "nodes": [
+                "ARITH-ZHENG-RATIONAL-TEST"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -1434739,7 +1434939,7 @@
         },
         {
           "path": "arithmetic/EIGENFORM_LIMIT.md",
-          "sha256": "c2e5c2295f1504caa12d2316d359e6ddbd021811d4a2643bd93d280a797235ec",
+          "sha256": "fbe6f13b9bfce49caaa06997f95f70652763f9b82a544573f4c6b447d395931a",
           "role": "proof",
           "claims": [
             "ARITH-KRW-TWO-TRANSCENDENTAL-LIMIT",
@@ -1434747,6 +1434947,7 @@
             "ARITH-KRW-TWO-LIMIT-REPRESENTATION",
             "ARITH-KRW-TWO-TRANSLATION",
             "ARITH-KRW-TWO-DENSITY-ONE-GENERATORS",
+            "ARITH-KRW-TWO-TENSOR-DESCENT",
             "ARITH-FROBENIUS-TRACE-DICHOTOMY",
             "ARITH-FROBENIUS-TRACE-COMPARISON"
           ],
@@ -1434816,9 +1435017,19 @@
                 "ARITH-FROBENIUS-TRACE-DICHOTOMY"
               ],
               "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition KR8 (Algebraic constituents of mixed tensors).",
+              "kind": "proposition",
+              "line": 692,
+              "title": "Proposition KR8 (Algebraic constituents of mixed tensors).",
+              "nodes": [
+                "ARITH-KRW-TWO-TENSOR-DESCENT"
+              ],
+              "mapping_kind": "exact-statement"
             }
           ],
-          "explanation": "Shifted eigenvector comparison, persistence, crystalline traces, the limit after diagonal conjugation, the trace dichotomy and density-one generation."
+          "explanation": "Shifted eigenvector comparison, persistence, crystalline traces, the limit after diagonal conjugation, the trace dichotomy and density-one generation. Tensor descent and exclusion of quadratic relations between distinct chains."
         },
         {
           "path": "arithmetic/FROBENIUS_TRACE_DENSITY.md",

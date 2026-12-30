@@ -529,6 +529,111 @@ no change of surface is required. This argument proves localized cycle
 surjectivity. It does not bound the exponent of the mixed cokernels at
 the excluded primes.
 
+## Finite coefficients and the rational test
+
+Here the finite cycle map means the map from
+\(\mathrm{CH}^a(Y)\otimes\mathbf Z/\ell^n\) to geometric étale
+cohomology, with \(Y\) defined over the indicated field.
+[Cadoret–Pirutka, §1.1](https://webusers.imj-prg.fr/~anna.cadoret/TateOb.pdf#page=2)
+formulate the rational and integral Tate questions using invariance
+in characteristic zero and its integral lattice. Taking invariants
+after reduction can add classes.
+
+**Proposition ZI6 (Failure at every finite precision).**
+
+For every odd prime \(\ell\), put \(s=20(\ell-1)\). For any of the
+square fibres of ZI1, including \(S(-3)\), the primitive tensor summand
+of \(H^{2s}(X_{\overline{\mathbf Q}}^s,\mathbf Z/\ell^n(s))\)
+contains a class fixed over \(\mathbf Q\) outside the image of
+geometric cycles for each \(n\ge1\). In that summand every
+integral \(\ell\)-adic Tate class is algebraic over \(\mathbf Q\),
+even when invariance is only required over a finite extension.
+
+*Proof.* The summand is \(M/\ell^n M\), for
+\(M=(T\otimes\mathbf Z_\ell)^{\otimes s}\), by the integral Künneth
+splitting away from two. Contract \(\ell-1\) pairs in the earlier
+\(u_{22(\ell-1)}\) using \(b\). This gives
+\[
+ w=\sum_{v\in W} b(v,v)^{\ell-1}v^{\otimes s}
+   =\sum_{b(v,v)\ne0}v^{\otimes s}.
+\]
+It is fixed by the finite orthogonal group. Keep the hyperbolic pair
+first and diagonalize its complement with diagonal entries \(b_i\).
+Take the tensor word of multiplicities
+\[
+ (\ell-1)(2,\underbrace{1,\ldots,1}_{18},0,0).
+\]
+For a monomial to contribute to the coefficient after summation over
+all vectors, each coordinate must occur with positive exponent
+divisible by \(\ell-1\). The two missing
+coordinates therefore use the entire degree \(2(\ell-1)\) of the
+quadratic form power. With \(a=(\ell-1)/2\) the coefficient is
+\[
+ (-1)^{21}\binom{\ell-1}{a}(b_{20}b_{21})^a\ne0 \pmod\ell .
+\]
+This word has weight \(\ell-1\) for the algebraic torus scaling the hyperbolic pair inversely.
+By ZI3 and the density over each number field, \(w\) has no invariant
+integral lift over any finite extension.
+
+For any lift \(\widetilde w\in M\), take
+\(w_n=\ell^{n-1}\widetilde w\bmod\ell^n M\). This is well defined,
+fixed and of order \(\ell\). A cycle with this projected class would
+have an integral projected class \(y\in M\) fixed over a finite
+extension, since the cycle is defined over one. A cycle with finite
+coefficients can first be lifted by lifting its integer coefficients.
+Then \(y/\ell^{n-1}\in M\) is fixed and reduces to \(w\), impossible.
+On the other hand \(s\) is even, so ZI3 expresses every integral Tate
+tensor in \(M\) by pairings alone, realized by (2). By construction
+\(w_{n+1}\) reduces to zero at level \(n\). The examples do not form
+a compatible system. \(\square\)
+
+**Corollary ZI7 (One fixed class for both rational conjectures).**
+
+Fix \(X=S(-3)\) and use the same primitive volume \(\epsilon_X\)
+on \(X^{21}\) at every prime. The following are equivalent.
+
+1. The rational Hodge conjecture fails on some power of \(X\).
+2. The rational Tate cycle map fails on some power over some number
+   field for some prime.
+3. No nonzero integral multiple of \(\epsilon_X\) is represented by
+   a cycle over \(\mathbf Q\).
+4. For infinitely many odd \(\ell\), the reduction of \(\epsilon_X\)
+   is outside the mod-\(\ell\) cycle image over \(\mathbf Q\).
+5. For every odd \(\ell\), that reduction is outside even the
+   geometric cycle image over \(\overline{\mathbf Q}\).
+
+In case of failure the line on \(X^{21}\) witnesses both failures,
+for Tate over every number field and at every prime.
+
+*Proof.* A complex cycle representing a nonzero multiple specializes
+to a cycle over a number field with the same class. Indeed spread its
+components flatly over a smooth connected variety over
+\(\overline{\mathbf Q}\) and take a closed point. The class on the
+constant smooth proper family is locally constant, as in the
+specialization argument for (4) above. Trace to \(\mathbf Q\) multiplies the
+class by the degree because the determinant character is trivial.
+Conversely a nonzero multiple over \(\mathbf Q\) suffices for all
+powers by the rational pairing and volume argument of (3), also at
+two since the rational projector (2) is then available over
+\(\mathbf Q_2\). For any number field and any prime, if the line is
+hit by a linear combination of cycle classes, at least one cycle has
+nonzero projection by \(P_X^{\boxtimes21}\). The projector is a rational
+algebraic correspondence. Each Betti projection is Hodge, hence in
+\(\mathbf Q\epsilon_X\) by full SO in degree 21, and comparison
+preserves the projection. Clear denominators
+and trace as before. This proves the equivalence of 1–3.
+
+If \(d\epsilon_X\) is algebraic for \(d\ne0\), reduction and division
+work at every odd prime outside the divisors of \(d\). Conversely
+one successful geometric reduction gives, over a finite extension,
+an integral cycle whose projection is nonzero modulo that prime and
+therefore nonzero rationally, since (2) is integral there. Trace after
+passing to rational coefficients, where the extension degree is
+invertible. This gives \(3\Rightarrow5\Rightarrow4\Rightarrow3\).
+The argument does not assert any of 1–5. For the proposed cycle
+in Zheng's Theorem B the orientation field is already \(\mathbf Q\)
+since \(1-(-3)=4\). Its construction is a separate input. \(\square\)
+
 ## Scope of verification
 
 The saturation, exact obstruction and uniform correspondence arguments
@@ -540,3 +645,7 @@ The cycle conclusions ZI2 and ZI5 require (D). Auditing the comparison
 in the Dwork determinant construction remains separate from deriving
 the uniformity here. Neither a minimal exceptional set nor surjectivity
 at 2 is claimed.
+
+ZI6 and ZI7 use no generic determinant cycle. Review the torus weight,
+division of an invariant lift and the field of definition of the
+projected cycle. None of the equivalent failures in ZI7 is established.
