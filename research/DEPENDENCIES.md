@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 24622 claim/source nodes, 19412 implication rules and 156 documented equivalence components. conditional: 269; falsified: 53; open: 1009; proved: 23291.
+The graph contains 24631 claim/source nodes, 19415 implication rules and 156 documented equivalence components. conditional: 269; falsified: 53; open: 1010; proved: 23299.
 
-The complete endpoint inventory contains 1216 records. Curated topic obligation lists omit 159 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 1217 records. Curated topic obligation lists omit 159 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -38,10 +38,10 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Dixmier and Weyl algebras | 33 | 8 | 2 | 23 | 1 | 11 |
 | Meridional rank | 25 | 3 | 3 | 19 | 4 | 3 |
 | Arithmetic fibres, discriminants and restricted-prime sums | 674 | 151 | 3 | 520 | 70 | 319 |
-| Combinatorics | 13 | 0 | 2 | 11 | 2 | 4 |
+| Combinatorics | 14 | 0 | 2 | 12 | 2 | 4 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
 | Set theory and determinacy | 6 | 0 | 0 | 6 | 0 | 3 |
-| **Distinct endpoints** | 1216 | 314 | 32 | 870 | 159 | 487 |
+| **Distinct endpoints** | 1217 | 314 | 32 | 871 | 159 | 487 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -15010,7 +15010,7 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
-**Computed obligation progress:** 1 falsified; 9 open.
+**Computed obligation progress:** 1 falsified; 10 open.
 
 Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.
 
@@ -15059,6 +15059,8 @@ One ternary column gives T_L(N) ≥ c√N (9/5)^(N/4) for large N. Additive inne
 Contraction leaves at most two odd cycles joined by a marked matching edge. One exchange works on the eight trapped classes and their indicated continuations. It fails in general, even without separating triangles. Disjoint exchanges can cost arbitrarily many cycles when two successive exchanges suffice. A degree-five version after small separator reductions remains open.
 
 The repair polynomial counts disjoint alternating cycles. Its least exponent is unbounded even at minimum degree five without separating triangles. The examples still have separating quadrilaterals. They do not bound the number of successive exchanges using intermediate matchings.
+
+An arbitrary ternary projective witness must have rank and nullity at least seven. Gluing lines and planes along single parent points with no further span intersections cannot give a gain. The ranks 7–9 point swaps give no exhaustion beyond the proved bounds.
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
@@ -15122,6 +15124,8 @@ The repair polynomial counts disjoint alternating cycles. Its least exponent is 
 | [COMB-TRIFFERENT-SIZE](combinatorics/LINEAR_TRIFFERENT.md) | proved | complete | none in declared routes |
 | [COMB-TRIFFERENT-SHORT](combinatorics/LINEAR_TRIFFERENT.md) | proved | complete | none in declared routes |
 | [COMB-TRIFFERENT-PARITY](combinatorics/LINEAR_TRIFFERENT.md) | proved | complete | none in declared routes |
+| [COMB-TRIFFERENT-PROJECTIVE](combinatorics/PROJECTIVE_TRIFFERENT.md) | proved | complete | none in declared routes |
+| [COMB-TRIFFERENT-GLUING](combinatorics/PROJECTIVE_TRIFFERENT.md) | proved | complete | none in declared routes |
 | [COMB-THETA-PRIME-CODES](combinatorics/THETA_PRIME_CODES.md) | proved | partial | none in declared routes |
 | [COMB-THETA-GREEDY-PRIMES](combinatorics/THETA_DETERMINISTIC_CODES.md) | proved | partial | none in declared routes |
 | [COMB-THETA-FIXED-COLUMNS](combinatorics/THETA_DETERMINISTIC_CODES.md) | proved | partial | none in declared routes |
@@ -15224,8 +15228,9 @@ The repair polynomial counts disjoint alternating cycles. Its least exponent is 
 | GAP-COMB-THETA-SHARP-TUPLES | mathematical | open | partial | For every fixed t>=2 and every prescribed list with the fixed theta multipliers, does the number of ordered tuples of diameter at most lambda times the mean gap satisfy the liminf lower bound (3) of THETA_CONSECUTIVE with a positive constant independent of lambda along arbitrarily small fixed lambda? | GAP-COMB-THETA-SHARP-TUPLES (open) |
 | GAP-COMB-THETA-SIGNED-TESTS | mathematical | open | partial | For each fixed t>=2 with the same code, multipliers and residue, can one choose a fixed J as in the one-span theorem so that its simultaneous inequalities (2) hold at arbitrarily large X? | GAP-COMB-THETA-SIGNED-TESTS (open) |
 | GAP-COMB-TRIFFERENT-ADDITIVE | mathematical | open | partial | Does some additive C≤(𝔽₃²)^n have F(C)<(25/81)^n for independent uniform draws with replacement? | GAP-COMB-TRIFFERENT-ADDITIVE (open) |
+| GAP-COMB-TRIFFERENT-PROJECTIVE | mathematical | open | partial | Does any ternary projective point set S have mean 3^(−rank of the zero section) below (√5/3)^\|S\| over all functionals including zero? | GAP-COMB-TRIFFERENT-PROJECTIVE (open) |
 | VERIFY-COMB-CODE-LOCAL-PAIRINGS | verification | open | partial | Independently check the reference curve and local lifts in (3)–(6), the disappearance of quadratic terms on new left coordinates and the noncircular construction (7). | VERIFY-COMB-CODE-LOCAL-PAIRINGS (open) |
-| GAP-COMB-TRIFFERENT-RATE | mathematical | open | partial | Does limsup log₃ T_L(N)/N exceed log₃(9/5)/4 for ternary linear trifferent codes? | GAP-COMB-TRIFFERENT-ADDITIVE (open) |
+| GAP-COMB-TRIFFERENT-RATE | mathematical | open | partial | Does limsup log₃ T_L(N)/N exceed log₃(9/5)/4 for ternary linear trifferent codes? | GAP-COMB-TRIFFERENT-ADDITIVE (open); GAP-COMB-TRIFFERENT-PROJECTIVE (open) |
 | GAP-COMB-KEMPE-TRIPLE | mathematical | open | partial | Without invoking the Four Colour Theorem or a catalogue of unavoidable configurations, give a direct argument at a degree-five vertex of a simple sphere triangulation with four-colourable deletion finding some Kempe class and at most three of its cuts whose sum lifts to a first bit with bipartite equal-bit graph. | GAP-COMB-PARITY-FIVE (open) |
 | GAP-COMB-THETA-CONSECUTIVE | mathematical | open | partial | With the same fixed theta multipliers for a nontrivial code and one fixed eligible residue modulo 1724, does every ordered list of arbitrary finite length occur on consecutive primes of that class? | GAP-COMB-THETA-SHARP-TUPLES (open); GAP-COMB-THETA-SIGNED-TESTS (open) |
 
@@ -15774,7 +15779,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 86 routes (227 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 86 routes (236 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

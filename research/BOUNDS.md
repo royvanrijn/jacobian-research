@@ -1616,6 +1616,8 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | COMB-TRIFFERENT-SIZE | proved | Maximum size of a linear trifferent code | Ternary linear codes of sufficiently large length N | lower: c√N (9/5)^(N/4), c>0 absolute |  |
 | COMB-TRIFFERENT-SHORT | proved | Minimum probability of failure to separate three draws | Additive codes over ternary pairs with n≥1 and either n≤115 or ternary codimension ≤106, independent uniform draws with replacement | exact: (25/81)^n |  |
 | COMB-TRIFFERENT-PARITY | proved | Affine dimension | Affine ternary subspaces on n≥1 pairs with covering prescribed-letter parity constraints | upper: n |  |
+| COMB-TRIFFERENT-PROJECTIVE | proved | Length of a strict projective witness | Nonempty ternary projective sets S with P(S)<(√5/3)^\|S\| | lower: 14 |  |
+| COMB-TRIFFERENT-GLUING | proved | Failure probability P(S) | Subsets of ternary projective lines and planes attached at single parent points with no further span intersections, m points | lower: (√5/3)^m |  |
 | COMB-THETA-PARITY-FIELDS | proved | Governing field degree | Nonempty parity support T in the transposition graph at 431, product P_T and dyadic ramification indicator eta_T | exact: 24 |  |
 | COMB-THETA-PARITY-FIELDS | proved | Absolute governing field discriminant | Nonempty parity support T in the transposition graph at 431, product P_T and dyadic ramification indicator eta_T | exact: 2^(24 eta_T)(431 P_T)^12 |  |
 | COMB-THETA-UNIFORM-COUNTS | proved | Euclidean deviation of word counts from M/2^b | Eligible primes in (z,2z] with parameters M, m, S and z as in (4), any binary linear map | upper: 4 M d_m log(2z) (R_m(S)+log(2z))/sqrt(z) |  |

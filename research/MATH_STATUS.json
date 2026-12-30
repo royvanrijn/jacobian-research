@@ -197902,7 +197902,7 @@
           "sources": [
             {
               "path": "combinatorics/LINEAR_TRIFFERENT.md",
-              "sha256": "057ca80d9d3c65fdd9cc49b55ca9fe13e2b2c386b7c6286845a7f0402dea8435",
+              "sha256": "4c388e2bca4109e48708c2193d563ac9cc19caf33dace366e81e090f0508b001",
               "locator": "Theorem (Linear size bound), Tetra expansion, repair and padding"
             }
           ],
@@ -197935,7 +197935,7 @@
           "sources": [
             {
               "path": "combinatorics/LINEAR_TRIFFERENT.md",
-              "sha256": "057ca80d9d3c65fdd9cc49b55ca9fe13e2b2c386b7c6286845a7f0402dea8435",
+              "sha256": "4c388e2bca4109e48708c2193d563ac9cc19caf33dace366e81e090f0508b001",
               "locator": "Theorem (Inner codes), projection bounds (4)–(5) and comparison (8)"
             }
           ],
@@ -197968,7 +197968,7 @@
           "sources": [
             {
               "path": "combinatorics/LINEAR_TRIFFERENT.md",
-              "sha256": "057ca80d9d3c65fdd9cc49b55ca9fe13e2b2c386b7c6286845a7f0402dea8435",
+              "sha256": "4c388e2bca4109e48708c2193d563ac9cc19caf33dace366e81e090f0508b001",
               "locator": "Proposition (Affine subcodes), direction count and projection onto inactive positions"
             }
           ],
@@ -197979,6 +197979,77 @@
               "sense": "upper",
               "expression": "n",
               "units": "ternary dimensions"
+            }
+          ]
+        },
+        {
+          "id": "COMB-TRIFFERENT-PROJECTIVE",
+          "title": "No projective trifference gain through rank six or nullity six",
+          "state": "proved",
+          "scope": "For m≥1 points of rank k in ternary projective space, P(S)<(√5/3)^m requires k≥7, m−k≥7 and k<2m/3. In a shortest witness deleting b≤13 points loses at most floor(b/2) ranks.",
+          "canonical_source": "combinatorics/PROJECTIVE_TRIFFERENT.md",
+          "checker": "combinatorics/replay/check_projective_trifferent.cpp",
+          "artifact_hash": "sha256:9c34f346b6f7789f9d68401422bbab897f74e17d00488b540eb9123e310cefbb",
+          "evidence": [
+            "combinatorics/replay/check_projective_trifferent.cpp"
+          ],
+          "proof_type": "hybrid",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "verification_note": "The exact section search covers rank at most six after the written reductions. The separate point swaps at ranks 7–9 are exploratory. No unrestricted rate upper bound follows.",
+          "sources": [
+            {
+              "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
+              "sha256": "1142ff78c652222c601124ec086ba26468c408f5efd0d76529a6c1585e6484bb",
+              "locator": "Theorem (Projective search), deletion, section search and basis estimate"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Length of a strict projective witness",
+              "domain": "Nonempty ternary projective sets S with P(S)<(√5/3)^|S|",
+              "sense": "lower",
+              "expression": "14",
+              "value": 14,
+              "units": "points"
+            }
+          ]
+        },
+        {
+          "id": "COMB-TRIFFERENT-GLUING",
+          "title": "Trifference on projective planes joined at points",
+          "state": "proved",
+          "scope": "Every subset of a tree of ternary projective lines and planes has P(S)≥(√5/3)^|S| if each new piece intersects the whole earlier span at a single point of its parent.",
+          "canonical_source": "combinatorics/PROJECTIVE_TRIFFERENT.md",
+          "checker": "combinatorics/replay/check_trifferent_gluing.py",
+          "artifact_hash": "sha256:be804ff0a0a70cd332b0c854c605d94f796141b3c93bafb737b65ec0096ef1b5",
+          "evidence": [
+            "combinatorics/replay/check_trifferent_gluing.py"
+          ],
+          "proof_type": "hybrid",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "verification_note": "The exact check certifies the finite local invariant. The span hypothesis gives the conditional independence needed to iterate at arbitrary length.",
+          "sources": [
+            {
+              "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
+              "sha256": "1142ff78c652222c601124ec086ba26468c408f5efd0d76529a6c1585e6484bb",
+              "locator": "Proposition (Point gluing), conditional products and induction on pieces"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Failure probability P(S)",
+              "domain": "Subsets of ternary projective lines and planes attached at single parent points with no further span intersections, m points",
+              "sense": "lower",
+              "expression": "(√5/3)^m",
+              "units": "probability"
             }
           ]
         },
@@ -200928,6 +200999,12 @@
           "kind": "mathematical",
           "question": "Does limsup log₃ T_L(N)/N exceed log₃(9/5)/4 for ternary linear trifferent codes?",
           "source": "combinatorics/LINEAR_TRIFFERENT.md"
+        },
+        {
+          "node": "GAP-COMB-TRIFFERENT-PROJECTIVE",
+          "kind": "mathematical",
+          "question": "Does any ternary projective point set S have mean 3^(−rank of the zero section) below (√5/3)^|S| over all functionals including zero?",
+          "source": "combinatorics/PROJECTIVE_TRIFFERENT.md"
         }
       ],
       "gap_ids": [
@@ -200940,7 +201017,8 @@
         "GAP-COMB-THETA-COMMON-WIDTH-POOL",
         "GAP-COMB-BINARY-ELEVEN",
         "GAP-COMB-TRIFFERENT-ADDITIVE",
-        "GAP-COMB-TRIFFERENT-RATE"
+        "GAP-COMB-TRIFFERENT-RATE",
+        "GAP-COMB-TRIFFERENT-PROJECTIVE"
       ],
       "scope_notes": [
         "Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.",
@@ -200966,7 +201044,8 @@
         "At a degree-five deletion a class can be chosen by the configuration proof. A prescribed trapped class can lose every first bit in its span, even at minimum degree five.",
         "One ternary column gives T_L(N) ≥ c√N (9/5)^(N/4) for large N. Additive inner codes over nine symbols cannot beat (25/81)^n through length 115 or at any length with ternary codimension at most 106. The strict linear rate question remains open here.",
         "Contraction leaves at most two odd cycles joined by a marked matching edge. One exchange works on the eight trapped classes and their indicated continuations. It fails in general, even without separating triangles. Disjoint exchanges can cost arbitrarily many cycles when two successive exchanges suffice. A degree-five version after small separator reductions remains open.",
-        "The repair polynomial counts disjoint alternating cycles. Its least exponent is unbounded even at minimum degree five without separating triangles. The examples still have separating quadrilaterals. They do not bound the number of successive exchanges using intermediate matchings."
+        "The repair polynomial counts disjoint alternating cycles. Its least exponent is unbounded even at minimum degree five without separating triangles. The examples still have separating quadrilaterals. They do not bound the number of successive exchanges using intermediate matchings.",
+        "An arbitrary ternary projective witness must have rank and nullity at least seven. Gluing lines and planes along single parent points with no further span intersections cannot give a gain. The ranks 7–9 point swaps give no exhaustion beyond the proved bounds."
       ]
     },
     {
@@ -574098,7 +574177,7 @@
         "sources": [
           {
             "path": "combinatorics/LINEAR_TRIFFERENT.md",
-            "sha256": "057ca80d9d3c65fdd9cc49b55ca9fe13e2b2c386b7c6286845a7f0402dea8435",
+            "sha256": "4c388e2bca4109e48708c2193d563ac9cc19caf33dace366e81e090f0508b001",
             "locator": "Repairing all remaining triples, relation count, (2) and the equal-plane case"
           }
         ],
@@ -574116,7 +574195,7 @@
         "sources": [
           {
             "path": "combinatorics/LINEAR_TRIFFERENT.md",
-            "sha256": "057ca80d9d3c65fdd9cc49b55ca9fe13e2b2c386b7c6286845a7f0402dea8435",
+            "sha256": "4c388e2bca4109e48708c2193d563ac9cc19caf33dace366e81e090f0508b001",
             "locator": "Counting failure with the dual, (3)"
           }
         ],
@@ -574134,7 +574213,7 @@
         "sources": [
           {
             "path": "combinatorics/LINEAR_TRIFFERENT.md",
-            "sha256": "057ca80d9d3c65fdd9cc49b55ca9fe13e2b2c386b7c6286845a7f0402dea8435",
+            "sha256": "4c388e2bca4109e48708c2193d563ac9cc19caf33dace366e81e090f0508b001",
             "locator": "A lower bound on each correction, (6)–(7)"
           }
         ],
@@ -574152,7 +574231,7 @@
         "sources": [
           {
             "path": "combinatorics/LINEAR_TRIFFERENT.md",
-            "sha256": "057ca80d9d3c65fdd9cc49b55ca9fe13e2b2c386b7c6286845a7f0402dea8435",
+            "sha256": "4c388e2bca4109e48708c2193d563ac9cc19caf33dace366e81e090f0508b001",
             "locator": "Parity constraints at arbitrary length, character sum in characteristic two"
           }
         ],
@@ -574170,7 +574249,7 @@
         "sources": [
           {
             "path": "combinatorics/LINEAR_TRIFFERENT.md",
-            "sha256": "057ca80d9d3c65fdd9cc49b55ca9fe13e2b2c386b7c6286845a7f0402dea8435",
+            "sha256": "4c388e2bca4109e48708c2193d563ac9cc19caf33dace366e81e090f0508b001",
             "locator": "From blocks to a ternary code, (1)"
           }
         ],
@@ -574190,7 +574269,7 @@
         "sources": [
           {
             "path": "combinatorics/LINEAR_TRIFFERENT.md",
-            "sha256": "057ca80d9d3c65fdd9cc49b55ca9fe13e2b2c386b7c6286845a7f0402dea8435",
+            "sha256": "4c388e2bca4109e48708c2193d563ac9cc19caf33dace366e81e090f0508b001",
             "locator": "Open rate question"
           }
         ],
@@ -574210,11 +574289,149 @@
         "sources": [
           {
             "path": "combinatorics/LINEAR_TRIFFERENT.md",
-            "sha256": "057ca80d9d3c65fdd9cc49b55ca9fe13e2b2c386b7c6286845a7f0402dea8435",
+            "sha256": "4c388e2bca4109e48708c2193d563ac9cc19caf33dace366e81e090f0508b001",
             "locator": "Open rate question"
           }
         ],
-        "next_action": "A strict additive example suffices by (1). The one-column repair supplies only a polynomial factor."
+        "next_action": "Find a strict projective example, including the special additive route. The one-column repair supplies only a polynomial factor."
+      },
+      {
+        "id": "COMB-TRIFFERENT-PROJECTIVE-LIFT",
+        "title": "Linear concatenation from arbitrary ternary columns",
+        "scope": "For m≥1 ternary projective points S of rank k the probability P(S) of failure with replacement is the mean of 3 to the negative rank of the zero section, including the zero functional. The linear trifference rate is at least −log₃ P(S)/(2m).",
+        "topic": "combinatorics",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
+            "sha256": "1142ff78c652222c601124ec086ba26468c408f5efd0d76529a6c1585e6484bb",
+            "locator": "Why this statistic, (1)–(2)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "COMB-TRIFFERENT-LOCAL-RANK",
+        "title": "Rank loss under deletion of at most thirteen points",
+        "scope": "For a ternary projective witness P(S)<(√5/3)^m minimal under deletion, every b≤13 deletions lose at most floor(b/2) ranks. If k>m/2, then m−k≥7.",
+        "topic": "combinatorics",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
+            "sha256": "1142ff78c652222c601124ec086ba26468c408f5efd0d76529a6c1585e6484bb",
+            "locator": "A deletion test, affine cosets, triangle forest and quadratic majorants"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "COMB-TRIFFERENT-RANK-SIX",
+        "title": "Search over maximal projective sections through rank six",
+        "scope": "In rank 2 through 6, for lengths left by the collision bound and minimum evaluation weight at least three, the ordered failure count is at least ceil(9^k (√5/3)^m).",
+        "topic": "combinatorics",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
+            "sha256": "1142ff78c652222c601124ec086ba26468c408f5efd0d76529a6c1585e6484bb",
+            "locator": "Searching all sections through rank six, lift costs and coverage"
+          },
+          {
+            "path": "combinatorics/replay/check_projective_trifferent.cpp",
+            "sha256": "9c34f346b6f7789f9d68401422bbab897f74e17d00488b540eb9123e310cefbb",
+            "locator": "price_six, lift, profile, finish and exhaustive section generation"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "COMB-TRIFFERENT-BASIS",
+        "title": "An entropy bound for high rank configurations",
+        "scope": "For simple ternary projective sets of m≥1 points and rank k≥2m/3, the mean of 3 to the negative zero-section rank is greater than (√5/3)^m.",
+        "topic": "combinatorics",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
+            "sha256": "1142ff78c652222c601124ec086ba26468c408f5efd0d76529a6c1585e6484bb",
+            "locator": "Rank and short dependencies, basis law and redundant rank increments"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "COMB-TRIFFERENT-CIRCUITS",
+        "title": "Many short linear dependencies in a sequence of strict witnesses",
+        "scope": "For any sequence of strict ternary projective witnesses with m tending to infinity, relations of weight at most 0.0152m span dimension Ω(m).",
+        "topic": "combinatorics",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
+            "sha256": "1142ff78c652222c601124ec086ba26468c408f5efd0d76529a6c1585e6484bb",
+            "locator": "Proposition (Short dependencies), truncated product and deletion of pivot positions"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "COMB-TRIFFERENT-GLUING-INVARIANT",
+        "title": "A convex invariant for a rooted ternary projective plane",
+        "scope": "The indicated six-vertex upward-closed polyhedron is closed under coordinatewise products and the rooted line and plane averages, and every member has weighted mean at least one.",
+        "topic": "combinatorics",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
+            "sha256": "1142ff78c652222c601124ec086ba26468c408f5efd0d76529a6c1585e6484bb",
+            "locator": "Planes joined at points, vertex reductions and averaging"
+          },
+          {
+            "path": "combinatorics/replay/check_trifferent_gluing.py",
+            "sha256": "be804ff0a0a70cd332b0c854c605d94f796141b3c93bafb737b65ec0096ef1b5",
+            "locator": "facets, inside, basic and plane"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "GAP-COMB-TRIFFERENT-PROJECTIVE",
+        "title": "A strict gain from arbitrary ternary projective points",
+        "scope": "Does any ternary projective point set S have mean 3^(−rank of the zero section) below (√5/3)^|S| over all functionals including zero?",
+        "topic": "combinatorics",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "sources": [
+          {
+            "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
+            "sha256": "1142ff78c652222c601124ec086ba26468c408f5efd0d76529a6c1585e6484bb",
+            "locator": "Open projective question"
+          }
+        ],
+        "next_action": "At m=14, k=7 test the threshold N≤78121 with coupled affine splits, or seek a larger configuration outside the point gluing class."
       },
       {
         "id": "COMB-BINARY-MINIMAL-SPANS",
@@ -884817,7 +885034,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/LINEAR_TRIFFERENT.md",
-          "sha256": "057ca80d9d3c65fdd9cc49b55ca9fe13e2b2c386b7c6286845a7f0402dea8435",
+          "sha256": "4c388e2bca4109e48708c2193d563ac9cc19caf33dace366e81e090f0508b001",
           "locator": "Theorem (Linear size bound), Tetra expansion, repair and padding"
         },
         "assessment": "Prescribe one ternary functional on the independent bases. The argument is existential and leaves the limiting rate bound unchanged."
@@ -884833,7 +885050,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/LINEAR_TRIFFERENT.md",
-          "sha256": "057ca80d9d3c65fdd9cc49b55ca9fe13e2b2c386b7c6286845a7f0402dea8435",
+          "sha256": "4c388e2bca4109e48708c2193d563ac9cc19caf33dace366e81e090f0508b001",
           "locator": "Theorem (Inner codes), projection bounds (4)–(5) and comparison (8)"
         },
         "assessment": "Minimize length subject to a codimension bound. Compression either preserves this bound or already satisfies the required estimate. Rational comparisons cover all odd weights in scope. The result gives no general rate upper bound."
@@ -884848,7 +885065,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/LINEAR_TRIFFERENT.md",
-          "sha256": "057ca80d9d3c65fdd9cc49b55ca9fe13e2b2c386b7c6286845a7f0402dea8435",
+          "sha256": "4c388e2bca4109e48708c2193d563ac9cc19caf33dace366e81e090f0508b001",
           "locator": "Proposition (Affine subcodes), direction count and projection onto inactive positions"
         },
         "assessment": "Count incidences with a basis of the span of active forms and use collisions. Applies to any local relabeling of the parity family or simple bipartite matching words."
@@ -884864,10 +885081,60 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/LINEAR_TRIFFERENT.md",
-          "sha256": "057ca80d9d3c65fdd9cc49b55ca9fe13e2b2c386b7c6286845a7f0402dea8435",
+          "sha256": "4c388e2bca4109e48708c2193d563ac9cc19caf33dace366e81e090f0508b001",
           "locator": "From blocks to a ternary code, (1) and Open rate question"
         },
         "assessment": "Combine the hypothetical strict inequality with the proved linear concatenation estimate. Other routes are possible."
+      },
+      {
+        "id": "RULE-COMB-TRIFFERENT-PROJECTIVE",
+        "premises": [
+          "COMB-TRIFFERENT-PROJECTIVE-LIFT",
+          "COMB-TRIFFERENT-LOCAL-RANK",
+          "COMB-TRIFFERENT-RANK-SIX",
+          "COMB-TRIFFERENT-BASIS"
+        ],
+        "conclusion": "COMB-TRIFFERENT-PROJECTIVE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
+          "sha256": "1142ff78c652222c601124ec086ba26468c408f5efd0d76529a6c1585e6484bb",
+          "locator": "Theorem (Projective search), deletion, section search and basis estimate"
+        },
+        "assessment": "The exact section search covers rank at most six after the written reductions. The separate point swaps at ranks 7–9 are exploratory. No unrestricted rate upper bound follows."
+      },
+      {
+        "id": "RULE-COMB-TRIFFERENT-GLUING",
+        "premises": [
+          "COMB-TRIFFERENT-GLUING-INVARIANT",
+          "COMB-TRIFFERENT-PROJECTIVE-LIFT"
+        ],
+        "conclusion": "COMB-TRIFFERENT-GLUING",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
+          "sha256": "1142ff78c652222c601124ec086ba26468c408f5efd0d76529a6c1585e6484bb",
+          "locator": "Proposition (Point gluing), conditional products and induction on pieces"
+        },
+        "assessment": "The exact check certifies the finite local invariant. The span hypothesis gives the conditional independence needed to iterate at arbitrary length."
+      },
+      {
+        "id": "RULE-GAP-COMB-TRIFFERENT-RATE-PROJECTIVE",
+        "premises": [
+          "GAP-COMB-TRIFFERENT-PROJECTIVE",
+          "COMB-TRIFFERENT-PROJECTIVE-LIFT"
+        ],
+        "conclusion": "GAP-COMB-TRIFFERENT-RATE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
+          "sha256": "1142ff78c652222c601124ec086ba26468c408f5efd0d76529a6c1585e6484bb",
+          "locator": "Why this statistic, (2)"
+        },
+        "assessment": "A strict projective example gives a strict improvement by independent uniform linear maps."
       },
       {
         "id": "RULE-COMB-THETA-LOG-POOL",
@@ -1426470,7 +1426737,7 @@
         },
         {
           "path": "combinatorics/LINEAR_TRIFFERENT.md",
-          "sha256": "057ca80d9d3c65fdd9cc49b55ca9fe13e2b2c386b7c6286845a7f0402dea8435",
+          "sha256": "4c388e2bca4109e48708c2193d563ac9cc19caf33dace366e81e090f0508b001",
           "claims": [
             "COMB-TRIFFERENT-FLAGS",
             "COMB-TRIFFERENT-DUAL",
@@ -1426520,6 +1426787,96 @@
           ],
           "role": "proof",
           "explanation": "Direct proofs of linear repair, the obstruction to short additive blocks, parity restrictions and the sufficient rate criterion."
+        },
+        {
+          "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
+          "sha256": "1142ff78c652222c601124ec086ba26468c408f5efd0d76529a6c1585e6484bb",
+          "claims": [
+            "COMB-TRIFFERENT-PROJECTIVE-LIFT",
+            "COMB-TRIFFERENT-LOCAL-RANK",
+            "COMB-TRIFFERENT-RANK-SIX",
+            "COMB-TRIFFERENT-BASIS",
+            "COMB-TRIFFERENT-CIRCUITS",
+            "COMB-TRIFFERENT-GLUING-INVARIANT",
+            "COMB-TRIFFERENT-PROJECTIVE",
+            "COMB-TRIFFERENT-GLUING"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-COMB-TRIFFERENT-PROJECTIVE"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem (Projective search).** Every witness satisfies",
+              "kind": "theorem",
+              "line": 14,
+              "title": "Theorem (Projective search).** Every witness satisfies",
+              "nodes": [
+                "COMB-TRIFFERENT-PROJECTIVE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Short dependencies).** Along any sequence of witnesses",
+              "kind": "proposition",
+              "line": 256,
+              "title": "Proposition (Short dependencies).** Along any sequence of witnesses",
+              "nodes": [
+                "COMB-TRIFFERENT-CIRCUITS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Point gluing).** Start with a ternary projective line or",
+              "kind": "proposition",
+              "line": 306,
+              "title": "Proposition (Point gluing).** Start with a ternary projective line or",
+              "nodes": [
+                "COMB-TRIFFERENT-GLUING"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "role": "proof",
+          "explanation": "The projective rate criterion, a rank and nullity obstruction, many short dependencies and an invariant for gluing lines and planes."
+        },
+        {
+          "path": "combinatorics/replay/check_projective_trifferent.cpp",
+          "sha256": "9c34f346b6f7789f9d68401422bbab897f74e17d00488b540eb9123e310cefbb",
+          "claims": [],
+          "dependencies": [
+            "COMB-TRIFFERENT-RANK-SIX",
+            "COMB-TRIFFERENT-PROJECTIVE"
+          ],
+          "gaps": [],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "Search maximal sections with integer lower bounds and explicit counting for the remaining extensions."
+        },
+        {
+          "path": "combinatorics/replay/check_trifferent_gluing.py",
+          "sha256": "be804ff0a0a70cd332b0c854c605d94f796141b3c93bafb737b65ec0096ef1b5",
+          "claims": [],
+          "dependencies": [
+            "COMB-TRIFFERENT-GLUING-INVARIANT",
+            "COMB-TRIFFERENT-GLUING"
+          ],
+          "gaps": [],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "Exact verification of the convex invariant for rooted projective pieces."
+        },
+        {
+          "path": "combinatorics/replay/search_projective_trifferent.cpp",
+          "sha256": "9961c8134de90100b26ca1a3b09803e1bfadbf18e7cb6367bf686053aa9f9d30",
+          "claims": [],
+          "dependencies": [
+            "COMB-TRIFFERENT-PROJECTIVE-LIFT"
+          ],
+          "gaps": [],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "Exploratory swaps of arbitrary projective points at ranks seven through nine, with exact scores and no completeness claim."
         },
         {
           "path": "combinatorics/BINARY_COLUMN_CHANGES.md",

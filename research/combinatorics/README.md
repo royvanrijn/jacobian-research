@@ -68,6 +68,8 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | A square-root factor for linear trifferent codes | Internal result | proved | [Source](LINEAR_TRIFFERENT.md) |
 | No additive gain through length 115 or ternary codimension 106 | Internal result | proved | [Source](LINEAR_TRIFFERENT.md) |
 | Affine subcodes of the parity and matching families | Internal result | proved | [Source](LINEAR_TRIFFERENT.md) |
+| No projective trifference gain through rank six or nullity six | Internal result | proved | [Source](PROJECTIVE_TRIFFERENT.md) |
+| Trifference on projective planes joined at points | Internal result | proved | [Source](PROJECTIVE_TRIFFERENT.md) |
 | Distance and intersection thresholds for prime columns of the 431 graph | Internal result | proved | [Source](THETA_PRIME_CODES.md) |
 | Deterministic minimal codes from greedy prime columns | Internal result | proved | [Source](THETA_DETERMINISTIC_CODES.md) |
 | Deterministic distance and intersection guarantees on the first column primes | Internal result | proved | [Source](THETA_DETERMINISTIC_CODES.md) |
@@ -159,7 +161,7 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Four binary queries remain optimal under adaptive choice | Internal result | proved | [Source](SPLIT_READINGS.md) |
 | Census of the 374 binary observation kernels | Internal result | proved | [Source](SPLIT_READINGS.md) |
 
-**Computed obligations:** 9 unresolved; 1 resolved within their exact scope.
+**Computed obligations:** 10 unresolved; 1 resolved within their exact scope.
 
 
 Scope limits:
@@ -188,6 +190,7 @@ Scope limits:
 - One ternary column gives T_L(N) ≥ c√N (9/5)^(N/4) for large N. Additive inner codes over nine symbols cannot beat (25/81)^n through length 115 or at any length with ternary codimension at most 106. The strict linear rate question remains open here.
 - Contraction leaves at most two odd cycles joined by a marked matching edge. One exchange works on the eight trapped classes and their indicated continuations. It fails in general, even without separating triangles. Disjoint exchanges can cost arbitrarily many cycles when two successive exchanges suffice. A degree-five version after small separator reductions remains open.
 - The repair polynomial counts disjoint alternating cycles. Its least exponent is unbounded even at minimum degree five without separating triangles. The examples still have separating quadrilaterals. They do not bound the number of successive exchanges using intermediate matchings.
+- An arbitrary ternary projective witness must have rank and nullity at least seven. Gluing lines and planes along single parent points with no further span intersections cannot give a gain. The ranks 7–9 point swaps give no exhaustion beyond the proved bounds.
 
 Tracked obligations (computed states):
 
@@ -200,5 +203,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Is there a minimal binary linear code of dimension 11 and length 33 or 34?](BINARY_ELEVEN.md) — GAP-COMB-BINARY-ELEVEN
 - **mathematical / open:** [Does some additive C≤(𝔽₃²)^n have F(C)<(25/81)^n for independent uniform draws with replacement?](LINEAR_TRIFFERENT.md) — GAP-COMB-TRIFFERENT-ADDITIVE
 - **mathematical / open:** [Does limsup log₃ T_L(N)/N exceed log₃(9/5)/4 for ternary linear trifferent codes?](LINEAR_TRIFFERENT.md) — GAP-COMB-TRIFFERENT-RATE
+- **mathematical / open:** [Does any ternary projective point set S have mean 3^(−rank of the zero section) below (√5/3)^|S| over all functionals including zero?](PROJECTIVE_TRIFFERENT.md) — GAP-COMB-TRIFFERENT-PROJECTIVE
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

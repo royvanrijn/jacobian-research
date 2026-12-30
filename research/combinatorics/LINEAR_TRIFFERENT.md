@@ -308,7 +308,11 @@ of the respective families.
 
 Does $\limsup_N N^{-1}\log_3 T_L(N)>\log_3(9/5)/4$?
 The factor $\sqrt N$ makes no change to this limit superior.
-One sufficient route is still to find an additive block with
+The [projective test](PROJECTIVE_TRIFFERENT.md) allows arbitrary
+ternary linear inner codes. Any strict witness needs at least seven
+dimensions and seven independent checks.
+
+In the special case of a Tetra expansion, it suffices to find an additive block with
 $F(C)<p^n$ at $n\ge116$ and $r\ge107$. A shortest witness must satisfy (4) and
 have an odd dual word for which (8) is negative. To exclude the
 route in full, it would suffice to cover the odd-weight deficit in

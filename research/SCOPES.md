@@ -131704,7 +131704,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
-**Computed obligation progress:** 1 falsified; 9 open.
+**Computed obligation progress:** 1 falsified; 10 open.
 
 Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.
 
@@ -131753,6 +131753,8 @@ One ternary column gives T_L(N) ≥ c√N (9/5)^(N/4) for large N. Additive inne
 Contraction leaves at most two odd cycles joined by a marked matching edge. One exchange works on the eight trapped classes and their indicated continuations. It fails in general, even without separating triangles. Disjoint exchanges can cost arbitrarily many cycles when two successive exchanges suffice. A degree-five version after small separator reductions remains open.
 
 The repair polynomial counts disjoint alternating cycles. Its least exponent is unbounded even at minimum degree five without separating triangles. The examples still have separating quadrilaterals. They do not bound the number of successive exchanges using intermediate matchings.
+
+An arbitrary ternary projective witness must have rank and nullity at least seven. Gluing lines and planes along single parent points with no further span intersections cannot give a gain. The ranks 7–9 point swaps give no exhaustion beyond the proved bounds.
 
 ### COMB-PETERSEN-52
 
@@ -132597,6 +132599,34 @@ The repair polynomial counts disjoint alternating cycles. Its least exponent is 
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Count incidences with a basis of the span of active forms and use collisions. Applies to any local relabeling of the parity family or simple bipartite matching words.
+
+### COMB-TRIFFERENT-PROJECTIVE
+
+[No projective trifference gain through rank six or nullity six](combinatorics/PROJECTIVE_TRIFFERENT.md)
+
+**Exact scope:** For m≥1 points of rank k in ternary projective space, P(S)<(√5/3)^m requires k≥7, m−k≥7 and k<2m/3. In a shortest witness deleting b≤13 points loses at most floor(b/2) ranks.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The exact section search covers rank at most six after the written reductions. The separate point swaps at ranks 7–9 are exploratory. No unrestricted rate upper bound follows.
+
+### COMB-TRIFFERENT-GLUING
+
+[Trifference on projective planes joined at points](combinatorics/PROJECTIVE_TRIFFERENT.md)
+
+**Exact scope:** Every subset of a tree of ternary projective lines and planes has P(S)≥(√5/3)^|S| if each new piece intersects the whole earlier span at a single point of its parent.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The exact check certifies the finite local invariant. The span hypothesis gives the conditional independence needed to iterate at arbitrary length.
 
 ### COMB-THETA-PRIME-CODES
 
@@ -133865,10 +133895,16 @@ The repair polynomial counts disjoint alternating cycles. Its least exponent is 
 | COMB-BINARY-BAD-PAIR-INDEPENDENCE | claim | proved / complete | For k≥64 and n=ceil((2k−log₂ k+1)/log₂(4/3)), a uniform binary k by n matrix has rank k and linearly independent endpoint occurrences over all unordered disjoint pairs of distinct nonzero messages with positive probability and with failure probability at most (6), exponentially small in k. The pair count divided by its mean tends to one in probability. | [combinatorics/BINARY_ONE_COLUMN.md](combinatorics/BINARY_ONE_COLUMN.md): Counting dependent families and Summing the probabilities, (2)–(6) and variance estimate |
 | COMB-BINARY-MINIMAL-SPANS | claim | proved / partial | In a rank-k generator matrix of a minimal binary code, for each nonzero word the columns on its support span the entire space and the columns off its support span a hyperplane. Each nonzero weight lies between k and n−k+1. | [../unpublished/universal-binary-codes/main.tex](../unpublished/universal-binary-codes/main.tex): Section 4, proof of Lemma 4.2, the support and zero columns; [combinatorics/THETA_DIMENSION_TEN.md](combinatorics/THETA_DIMENSION_TEN.md): Section 1, the two spanning conditions |
 | COMB-BINARY-RADIUS-28 | claim | proved / partial | Every even binary linear code of length 28, dimension ten and distance at least ten containing the all-ones vector has covering radius at most eight. | [combinatorics/THETA_DIMENSION_TEN.md](combinatorics/THETA_DIMENSION_TEN.md): Section 2, covering radius by two shortenings and coset enumeration; [combinatorics/replay/check_binary_ten.cpp](combinatorics/replay/check_binary_ten.cpp): Seed, run and check24 including the final coset test |
+| COMB-TRIFFERENT-BASIS | claim | proved / complete | For simple ternary projective sets of m≥1 points and rank k≥2m/3, the mean of 3 to the negative zero-section rank is greater than (√5/3)^m. | [combinatorics/PROJECTIVE_TRIFFERENT.md](combinatorics/PROJECTIVE_TRIFFERENT.md): Rank and short dependencies, basis law and redundant rank increments |
+| COMB-TRIFFERENT-CIRCUITS | claim | proved / complete | For any sequence of strict ternary projective witnesses with m tending to infinity, relations of weight at most 0.0152m span dimension Ω(m). | [combinatorics/PROJECTIVE_TRIFFERENT.md](combinatorics/PROJECTIVE_TRIFFERENT.md): Proposition (Short dependencies), truncated product and deletion of pivot positions |
 | COMB-TRIFFERENT-CONCATENATION | claim | proved / complete | For any additive C over n≥1 ternary pairs with failure probability F(C)<1 including repetitions, the asymptotic ternary linear trifference rate is at least −log₃ F(C)/(8n). | [combinatorics/LINEAR_TRIFFERENT.md](combinatorics/LINEAR_TRIFFERENT.md): From blocks to a ternary code, (1) |
 | COMB-TRIFFERENT-DIRECTIONS | claim | proved / complete | Every nonzero linear form in an active coordinate of an affine ternary subcode satisfying fixed parities of designated letters occurs at another active coordinate. | [combinatorics/LINEAR_TRIFFERENT.md](combinatorics/LINEAR_TRIFFERENT.md): Parity constraints at arbitrary length, character sum in characteristic two |
 | COMB-TRIFFERENT-DUAL | claim | proved / complete | For an additive code over ternary pairs the normalized probability is the sum of nonnegative corrections Y_a over the dual. Its zero term is the signed weight enumerator at −2/25. | [combinatorics/LINEAR_TRIFFERENT.md](combinatorics/LINEAR_TRIFFERENT.md): Counting failure with the dual, (3) |
 | COMB-TRIFFERENT-FLAGS | claim | proved / complete | For m=ceil((2k ln 3−ln(k/1000))/ln(81/25)) independent uniform maps from ternary k-space to ternary 2-space, with probability 1−exp(−Ω(k)) the product is injective and the fixed bases of all failed plane-line flags together form an independent list. | [combinatorics/LINEAR_TRIFFERENT.md](combinatorics/LINEAR_TRIFFERENT.md): Repairing all remaining triples, relation count, (2) and the equal-plane case |
+| COMB-TRIFFERENT-GLUING-INVARIANT | claim | proved / complete | The indicated six-vertex upward-closed polyhedron is closed under coordinatewise products and the rooted line and plane averages, and every member has weighted mean at least one. | [combinatorics/PROJECTIVE_TRIFFERENT.md](combinatorics/PROJECTIVE_TRIFFERENT.md): Planes joined at points, vertex reductions and averaging; [combinatorics/replay/check_trifferent_gluing.py](combinatorics/replay/check_trifferent_gluing.py): facets, inside, basic and plane |
+| COMB-TRIFFERENT-LOCAL-RANK | claim | proved / complete | For a ternary projective witness P(S)<(√5/3)^m minimal under deletion, every b≤13 deletions lose at most floor(b/2) ranks. If k>m/2, then m−k≥7. | [combinatorics/PROJECTIVE_TRIFFERENT.md](combinatorics/PROJECTIVE_TRIFFERENT.md): A deletion test, affine cosets, triangle forest and quadratic majorants |
+| COMB-TRIFFERENT-PROJECTIVE-LIFT | claim | proved / complete | For m≥1 ternary projective points S of rank k the probability P(S) of failure with replacement is the mean of 3 to the negative rank of the zero section, including the zero functional. The linear trifference rate is at least −log₃ P(S)/(2m). | [combinatorics/PROJECTIVE_TRIFFERENT.md](combinatorics/PROJECTIVE_TRIFFERENT.md): Why this statistic, (1)–(2) |
+| COMB-TRIFFERENT-RANK-SIX | claim | proved / complete | In rank 2 through 6, for lengths left by the collision bound and minimum evaluation weight at least three, the ordered failure count is at least ceil(9^k (√5/3)^m). | [combinatorics/PROJECTIVE_TRIFFERENT.md](combinatorics/PROJECTIVE_TRIFFERENT.md): Searching all sections through rank six, lift costs and coverage; [combinatorics/replay/check_projective_trifferent.cpp](combinatorics/replay/check_projective_trifferent.cpp): price_six, lift, profile, finish and exhaustive section generation |
 | COMB-TRIFFERENT-TILT | claim | proved / complete | For a nonzero dual word of block weight w, (7) bounds the logarithm of its correction relative to (2/25)^w using the codimension and projection ranks of its coordinatewise annihilator in the code. | [combinatorics/LINEAR_TRIFFERENT.md](combinatorics/LINEAR_TRIFFERENT.md): A lower bound on each correction, (6)–(7) |
 | GAP-COMB-KEMPE-PRESCRIBED | gap | falsified / complete | For every simple sphere triangulation and degree-five vertex, every trapped Kempe class on the deletion supplies at most three cuts whose sum extends to a first bit of a proper four-colouring. | [combinatorics/KEMPE_SPAN.md](combinatorics/KEMPE_SPAN.md): Theorem (Failure of the entire span).; [combinatorics/replay/check_kempe_span.py](combinatorics/replay/check_kempe_span.py): Python 3 checker; [combinatorics/replay/check_kempe_cuts.py](combinatorics/replay/check_kempe_cuts.py): Seed and edge data for order 142 |
 | GAP-COMB-THETA-SHARP-TUPLES | gap | open / partial | For every fixed t>=2 and every prescribed list with the fixed theta multipliers, does the number of ordered tuples of diameter at most lambda times the mean gap satisfy the liminf lower bound (3) of THETA_CONSECUTIVE with a positive constant independent of lambda along arbitrarily small fixed lambda? | [combinatorics/THETA_SHORT_TUPLES.md](combinatorics/THETA_SHORT_TUPLES.md): What the sharper estimate would cost |
@@ -133891,6 +133927,7 @@ The repair polynomial counts disjoint alternating cycles. Its least exponent is 
 - **GAP-COMB-BINARY-ELEVEN** (mathematical; open): Is there a minimal binary linear code of dimension 11 and length 33 or 34?
 - **GAP-COMB-TRIFFERENT-ADDITIVE** (mathematical; open): Does some additive C≤(𝔽₃²)^n have F(C)<(25/81)^n for independent uniform draws with replacement?
 - **GAP-COMB-TRIFFERENT-RATE** (mathematical; open): Does limsup log₃ T_L(N)/N exceed log₃(9/5)/4 for ternary linear trifferent codes?
+- **GAP-COMB-TRIFFERENT-PROJECTIVE** (mathematical; open): Does any ternary projective point set S have mean 3^(−rank of the zero section) below (√5/3)^|S| over all functionals including zero?
 
 Tracked obligations from the catalogue:
 
@@ -133903,6 +133940,7 @@ Tracked obligations from the catalogue:
 - **GAP-COMB-BINARY-ELEVEN — mathematical; open.** [Is there a minimal binary linear code of dimension 11 and length 33 or 34?](combinatorics/BINARY_ELEVEN.md)
 - **GAP-COMB-TRIFFERENT-ADDITIVE — mathematical; open.** [Does some additive C≤(𝔽₃²)^n have F(C)<(25/81)^n for independent uniform draws with replacement?](combinatorics/LINEAR_TRIFFERENT.md)
 - **GAP-COMB-TRIFFERENT-RATE — mathematical; open.** [Does limsup log₃ T_L(N)/N exceed log₃(9/5)/4 for ternary linear trifferent codes?](combinatorics/LINEAR_TRIFFERENT.md)
+- **GAP-COMB-TRIFFERENT-PROJECTIVE — mathematical; open.** [Does any ternary projective point set S have mean 3^(−rank of the zero section) below (√5/3)^\|S\| over all functionals including zero?](combinatorics/PROJECTIVE_TRIFFERENT.md)
 
 ## Formal verification
 
