@@ -171968,6 +171968,126 @@
           ]
         },
         {
+          "id": "ARITH-HECKE-DYADIC-LOG-PRIME-TOWER",
+          "title": "A Gaussian prime sum independent of the full marked Selmer tower",
+          "state": "proved",
+          "scope": "For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, L=2k log X, V=log L, the normalized sum G_D in (1) factors in all fixed moments and interval probabilities against arbitrary bounded tests of the profile, active primes, total auxiliary label, marked spaces and lifting forms at every height. Unconditional and uniform on profiles with ≥ck auxiliary primes for fixed c>0. The sign-specific dimension law starts at 2π_r on its parity.",
+          "canonical_source": "arithmetic/HECKE_DYADIC_PRIME_LOG.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Use the sieve after fixing a label character on large conductors. Charge small exceptional conductors before expanding the label. Compare weighted histories and truncate after absorption.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_PRIME_LOG.md",
+              "sha256": "d4bddc9624dc29eda0c2098c3111aac4fd5b2f2e0f5de14c72cecdb8a2303a52",
+              "locator": "Gaussian prime sum and full tower (1), weighted exceptional conductors and the last product"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-DYADIC-LOG-GAUSSIAN-TRANSFER",
+          "title": "Central Gaussian laws from one bounded ratio in the interval family",
+          "state": "proved",
+          "scope": "For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, L=2k log X, V=log L, under (E), the sign-centered log at t/L for log(1/t)=o(√V), 0<t≤1, has the standard Gaussian law independent of the full marked tower. This includes the shifted first derivative at odd sign when t→0. Central upper tails satisfy the joint upper bound. On either sign the joint central law is equivalent to the marginal, the tests E_b Q_D(exp(−ε√V))→1 for all ε>0, and a single fractional ratio at exp(−√V).",
+          "canonical_source": "arithmetic/HECKE_DYADIC_LOGARITHMS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Compare a smoothed logarithm with the prime sum in mean square. All leftover pair losses are nonnegative, including excess rank. No central convergence assumed in the reduction.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_LOGARITHMS.md",
+              "sha256": "9c870e8b6abafce89bf756761dfdb27e1bc1c367ac5f67896c038881f1835503",
+              "locator": "Ratio criterion and Gaussian transfer (1)–(5)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-DYADIC-LOG-BOUNDS",
+          "title": "Lower bounds for the ratio means and odd derivative intervals",
+          "state": "proved",
+          "scope": "For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, L=2k log X, V=log L, under (E), liminf E_b Q_D(a) is at least 13/64 at even sign and 7/16 at odd sign for any positive a→0, also weighted as in (6). The odd central derivative logarithm has at least one quarter of Gaussian mass on each interval and the joint lower bound (7), positive on the constant one path.",
+          "canonical_source": "arithmetic/HECKE_DYADIC_LOGARITHMS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Use one mixed nonnegative test, subtract the forced central copy and interpolate 4^(−n) on integers. For a marked event subtract the whole exceptional mass.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_LOGARITHMS.md",
+              "sha256": "9c870e8b6abafce89bf756761dfdb27e1bc1c367ac5f67896c038881f1835503",
+              "locator": "Bounds at half support (6)–(8)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-DYADIC-LOG-SPARSE-BANDS",
+          "title": "One signed prime estimate for both central logarithm laws",
+          "state": "proved",
+          "scope": "For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, L=2k log X, V=log L, under (E), the sign-averaged sum over O(log L) separated translates in (9)–(10) equals four times the expected truncated small-zero loss up to o(1). The upper bound (11) is equivalent to both Gaussian laws. Equation (12) bounds the two ratio deficits.",
+          "canonical_source": "arithmetic/HECKE_DYADIC_LOGARITHMS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Apply the explicit formula on moving bands, approximate the logarithmic frequency average uniformly and cancel the two forced terms before estimating the loss.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_LOGARITHMS.md",
+              "sha256": "9c870e8b6abafce89bf756761dfdb27e1bc1c367ac5f67896c038881f1835503",
+              "locator": "One prime sum for both signs (9)–(13)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-DYADIC-LOG-SHARP-MODELS",
+          "title": "Sharp ratio obstructions at total support one half",
+          "state": "proved",
+          "scope": "For each parity there are simple paired processes with the exact forced central multiplicity and all restricted laws Z(3) through total support 1/2. For every fixed ε>0 they attain limiting small-pair probabilities 1 and 3/4 and limiting mean ratios 13/64 and 7/16, respectively. These are models, with no counterexample claimed for twists.",
+          "canonical_source": "arithmetic/HECKE_DYADIC_LOG_MODELS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Mix the two reflection projections and compensate their means on an alternating lattice. At most one parity-dependent cumulant survives within the bandwidth budget before averaging.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_LOG_MODELS.md",
+              "sha256": "76652cab2231d6a3b794bffe09ea824a13f9f4d3b0e997bd24cff2b2bff1086f",
+              "locator": "Lattice construction (1), restricted cumulants (2)–(4) and separation"
+            }
+          ]
+        },
+        {
           "id": "ARITH-HECKE-FOUR-JOINT",
           "title": "Joint relative signs in every component of the four-prime comparison graph",
           "state": "proved",
@@ -196738,6 +196858,12 @@
           "kind": "mathematical",
           "question": "Does (3) hold for every coordinatewise even Schwartz test, for the two root signs of the 431 curve with k→∞ and k=X^{o(1)}?",
           "source": "arithmetic/HECKE_DYADIC_ZEROS.md"
+        },
+        {
+          "node": "GAP-ARITH-HECKE-DYADIC-LOG-RATIO",
+          "kind": "mathematical",
+          "question": "For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, L=2k log X, V=log L, prove E_b Q_D(exp(−ε√V))→1 on both signs for every fixed ε>0.",
+          "source": "arithmetic/HECKE_DYADIC_LOGARITHMS.md"
         }
       ],
       "scope_notes": [
@@ -197098,7 +197224,8 @@
         "For the retained conductor blocks H of (C10) or (C13), lift with J=max(X/Q,T/H). At cost Oη(T^η√(TH)) remove (C37), including n≪c, and the smooth union minᵢ ℓuᵢ≤J√(H/T) in (C30). On (C10) this also removes f≥T^0.64. The signed remainder (C38), the pooled sign and the lower constant 42 remain open. Internal proof by a large sieve and double Poisson summation with the original even conductor projection. Python 3.12.3 integer checks cover finite instances of (C28), (C30), (C31) and (C35) only. No independent review or formal verification.",
         "For the pooled (C13) weights, (C39) removes the lift for every J≥1 with the exact conductor projection. After pooling nonprincipal conductors, (C44) and (C46) reduce (C14) to the signed cosine sum (C48) with a power-saving error. The balanced range, the sign and the lower constant 42 remain open. Internal proof using Poisson summation, character fourth moments and Pascadi v1 (4.11). Python 3.12.3 integer checks cover 10,120 shift fibres and 6,898 centered Fourier transforms only. No independent review or formal verification.",
         "The 431 random graph law gives relative product frequencies for all patterns of any prescribed size o(log X) at prime scale X for almost all zero two-Selmer bases up to X. The ordered universality thresholds have distinct Poisson laws for three colours and rank-zero copies. For each fixed nonsquare residue and deterministic schedule, one random prime per interval almost surely gives ordered countable universality on subsequences outside at most two bases in Z. Exact fixed-base frequencies remain open. The absolute sign reduces to a scalar Rédei symbol over the fixed cubic, a fixed-module evaluation and separate vertex factors.",
-        "For a relative density-one set of zero two-Selmer bases at 431, the pairs of a fixed sample in one cell at Y=d have independent limiting two-primary groups (ℤ/2^j)² with probabilities 2^(−j−1) for j≥0. All sampled ranks are zero with probability tending to one. The explicit growing sample range applies to fixed depth. The individual fixed-base limit remains open."
+        "For a relative density-one set of zero two-Selmer bases at 431, the pairs of a fixed sample in one cell at Y=d have independent limiting two-primary groups (ℤ/2^j)² with probabilities 2^(−j−1) for j≥0. All sampled ranks are zero with probability tending to one. The explicit growing sample range applies to fixed depth. The individual fixed-base limit remains open.",
+        "For 431 twisted by k→∞ interval primes with k=X^{o(1)}, the normalized prime sum is Gaussian independently of the full marked two-power Selmer tower. Under elliptic RH the shifted laws, central upper tails and a quarter-Gaussian lower bound for odd derivative intervals follow. The central joint laws are equivalent to one sign-averaged upper estimate on O(log L) translated prime bands. This estimate and the shrinking ratio limit remain open. The half-support laws alone permit sharp nonzero ratio losses."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -197666,7 +197793,8 @@
         "GAP-ARITH-HECKE-FOUR-GEOMETRIC",
         "VERIFY-ARITH-HECKE-DYADIC-GOLDFELD",
         "VERIFY-ARITH-HECKE-DYADIC-LOW-ZEROS",
-        "GAP-ARITH-HECKE-DYADIC-LOW-ZEROS-FULL"
+        "GAP-ARITH-HECKE-DYADIC-LOW-ZEROS-FULL",
+        "GAP-ARITH-HECKE-DYADIC-LOG-RATIO"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -524245,6 +524373,102 @@
         "gap_kind": "mathematical",
         "endpoint_role": "stronger_theorem",
         "next_action": "Prove the one-sided distinct-prime estimates (1) on high-order blocks for one fixed nonnegative test in the blocks note. Already for two fixed tests the conditional covariance on one common completion after (9) of the mixed note is open. Shrinking bandwidths or translated averages do not suffice."
+      },
+      {
+        "id": "ARITH-HECKE-DYADIC-LOG-SMOOTH-PRIMES",
+        "title": "Mean square comparison of the two logarithmic prime weights",
+        "scope": "For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, L=2k log X, V=log L, the difference in (2) has second moment O(log V) uniformly over all feasible profiles. The moments of the normalized short sum converge to standard Gaussian moments.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_DYADIC_PRIME_LOG.md",
+            "sha256": "d4bddc9624dc29eda0c2098c3111aac4fd5b2f2e0f5de14c72cecdb8a2303a52",
+            "locator": "Coefficients and character averages, (2), (4)–(8)"
+          }
+        ],
+        "assessment": "Count exceptional small quadratic conductors with weight d^(−1/2), then apply both large sieves."
+      },
+      {
+        "id": "ARITH-HECKE-DYADIC-LOG-MIXED-ZERO",
+        "title": "One microscopic statistic against the Gaussian prime sum",
+        "scope": "For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, L=2k log X, V=log L, under (E), (3) factors a zero statistic of bandwidth <1/2 against each fixed power of G_D or a fixed interval indicator uniformly on feasible profiles.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_DYADIC_PRIME_LOG.md",
+            "sha256": "d4bddc9624dc29eda0c2098c3111aac4fd5b2f2e0f5de14c72cecdb8a2303a52",
+            "locator": "Longer smooth weight and one zero statistic (3), unweighted moments"
+          }
+        ],
+        "assessment": "Keep one log d/L for small kernels and pair all square tuples. This mixed estimate does not include tower weights."
+      },
+      {
+        "id": "GAP-ARITH-HECKE-DYADIC-LOG-RATIO",
+        "title": "A shrinking bounded ratio on both root signs",
+        "scope": "For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, L=2k log X, V=log L, prove E_b Q_D(exp(−ε√V))→1 on both signs for every fixed ε>0.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_DYADIC_LOGARITHMS.md",
+            "sha256": "9c870e8b6abafce89bf756761dfdb27e1bc1c367ac5f67896c038881f1835503",
+            "locator": "Ratio criterion 1 and (2)–(4)"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "next_action": "Under elliptic RH it suffices to show (11) in the logarithms note. No uniformity over Selmer events is needed."
+      },
+      {
+        "id": "GAP-ARITH-HECKE-DYADIC-LOG-CENTRE",
+        "title": "Central logarithms independent of the full marked tower",
+        "scope": "For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, L=2k log X, V=log L, prove (1) at both signs for the log central value or log first derivative centered by (b−1/2)V and scaled by √V.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_DYADIC_LOGARITHMS.md",
+            "sha256": "9c870e8b6abafce89bf756761dfdb27e1bc1c367ac5f67896c038881f1835503",
+            "locator": "Central joint law (1) and (5)"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "next_action": "Under elliptic RH prove the one marginal law with both signs mixed, or bound the ratio deficit."
+      },
+      {
+        "id": "GAP-ARITH-HECKE-DYADIC-LOG-SIGNED",
+        "title": "Upper estimate for a single average of translated prime sums",
+        "scope": "For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, L=2k log X, V=log L, show limsup S_X≤0 for the unconditioned signed prime average in (9)–(11) with one fixed admissible bump and choice of sampling sets.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_DYADIC_LOGARITHMS.md",
+            "sha256": "9c870e8b6abafce89bf756761dfdb27e1bc1c367ac5f67896c038881f1835503",
+            "locator": "One prime sum for both signs (9)–(13)"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "next_action": "Estimate the signed average before separating signs. The continuous logarithmic average in (9) suffices under elliptic RH."
       },
       {
         "id": "EXT-ARITH-HKPV-DETERMINANTAL-PROJECTION",
@@ -891449,6 +891673,128 @@
         "assessment": "Control all near-central pairs by the leading coefficient, height lattice and paired product. These growing widths do not settle fixed exterior bands."
       },
       {
+        "id": "RULE-ARITH-HECKE-DYADIC-LOG-SMOOTH-PRIMES",
+        "premises": [
+          "EXT-ARITH-TAYLOR-MULTIPLICATIVE-SYMMETRIC-POWER",
+          "EXT-HECKE-FAITHFUL-ARTIN",
+          "EXT-HECKE-AVERAGED-CHEBOTAREV",
+          "EXT-ARITH-HEATH-BROWN-REAL-LARGE-SIEVES",
+          "ARITH-HECKE-DYADIC-SUPPORTS"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-LOG-SMOOTH-PRIMES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_PRIME_LOG.md",
+          "sha256": "d4bddc9624dc29eda0c2098c3111aac4fd5b2f2e0f5de14c72cecdb8a2303a52",
+          "locator": "Coefficients and character averages, (2), (4)–(8)"
+        },
+        "assessment": "Count exceptional small quadratic conductors with weight d^(−1/2), then apply both large sieves."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-DYADIC-LOG-PRIME-TOWER",
+        "premises": [
+          "ARITH-HECKE-DYADIC-LOG-SMOOTH-PRIMES",
+          "ARITH-HECKE-DYADIC-MATRIX",
+          "ARITH-HECKE-DYADIC-HIGHER-FORMS",
+          "ARITH-HECKE-DYADIC-SELMER-TOWER",
+          "EXT-Q-ELLIPTIC-ALL-PRIME-SELMER-PARITY",
+          "EXT-HECKE-FAITHFUL-ARTIN",
+          "EXT-HECKE-AVERAGED-CHEBOTAREV",
+          "EXT-ARITH-HEATH-BROWN-REAL-LARGE-SIEVES"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-LOG-PRIME-TOWER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_PRIME_LOG.md",
+          "sha256": "d4bddc9624dc29eda0c2098c3111aac4fd5b2f2e0f5de14c72cecdb8a2303a52",
+          "locator": "Gaussian prime sum and full tower (1), weighted exceptional conductors and the last product"
+        },
+        "assessment": "Use the sieve after fixing a label character on large conductors. Charge small exceptional conductors before expanding the label. Compare weighted histories and truncate after absorption."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-DYADIC-LOG-MIXED-ZERO",
+        "premises": [
+          "ARITH-HECKE-DYADIC-LOG-SMOOTH-PRIMES",
+          "ARITH-HECKE-DYADIC-ZERO-SIEVE-431"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-LOG-MIXED-ZERO",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_PRIME_LOG.md",
+          "sha256": "d4bddc9624dc29eda0c2098c3111aac4fd5b2f2e0f5de14c72cecdb8a2303a52",
+          "locator": "Longer smooth weight and one zero statistic (3), unweighted moments"
+        },
+        "assessment": "Keep one log d/L for small kernels and pair all square tuples. This mixed estimate does not include tower weights."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-DYADIC-LOG-GAUSSIAN-TRANSFER",
+        "premises": [
+          "ARITH-HECKE-DYADIC-LOG-PRIME-TOWER",
+          "ARITH-HECKE-DYADIC-LOG-SMOOTH-PRIMES",
+          "ARITH-HECKE-DYADIC-ZERO-SIEVE-431"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-LOG-GAUSSIAN-TRANSFER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_LOGARITHMS.md",
+          "sha256": "9c870e8b6abafce89bf756761dfdb27e1bc1c367ac5f67896c038881f1835503",
+          "locator": "Ratio criterion and Gaussian transfer (1)–(5)"
+        },
+        "assessment": "Compare a smoothed logarithm with the prime sum in mean square. All leftover pair losses are nonnegative, including excess rank. No central convergence assumed in the reduction."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-DYADIC-LOG-BOUNDS",
+        "premises": [
+          "ARITH-HECKE-DYADIC-LOG-GAUSSIAN-TRANSFER",
+          "ARITH-HECKE-DYADIC-LOG-MIXED-ZERO"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-LOG-BOUNDS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_LOGARITHMS.md",
+          "sha256": "9c870e8b6abafce89bf756761dfdb27e1bc1c367ac5f67896c038881f1835503",
+          "locator": "Bounds at half support (6)–(8)"
+        },
+        "assessment": "Use one mixed nonnegative test, subtract the forced central copy and interpolate 4^(−n) on integers. For a marked event subtract the whole exceptional mass."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-DYADIC-LOG-SPARSE-BANDS",
+        "premises": [
+          "ARITH-HECKE-DYADIC-LOG-GAUSSIAN-TRANSFER",
+          "ARITH-HECKE-DYADIC-LOG-BOUNDS",
+          "EXT-ARITH-TAYLOR-SATO-TATE-431"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-LOG-SPARSE-BANDS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_LOGARITHMS.md",
+          "sha256": "9c870e8b6abafce89bf756761dfdb27e1bc1c367ac5f67896c038881f1835503",
+          "locator": "One prime sum for both signs (9)–(13)"
+        },
+        "assessment": "Apply the explicit formula on moving bands, approximate the logarithmic frequency average uniformly and cancel the two forced terms before estimating the loss."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-DYADIC-LOG-SHARP-MODELS",
+        "premises": [
+          "EXT-ARITH-HUGHES-RUDNICK-ORTHOGONAL"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-LOG-SHARP-MODELS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_LOG_MODELS.md",
+          "sha256": "76652cab2231d6a3b794bffe09ea824a13f9f4d3b0e997bd24cff2b2bff1086f",
+          "locator": "Lattice construction (1), restricted cumulants (2)–(4) and separation"
+        },
+        "assessment": "Mix the two reflection projections and compensate their means on an alternating lattice. At most one parity-dependent cumulant survives within the bandwidth budget before averaging."
+      },
+      {
         "id": "RULE-ARITH-HECKE-FOUR-JOINT",
         "premises": [
           "ARITH-HECKE-FOUR-TRANSLATIONS",
@@ -892589,6 +892935,22 @@
           "locator": "Linear scores through (C20), cyclic spectra (C21) and bounded neighbor comparison (C22)–(C23)"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "RULE-ARITH-HECKE-DYADIC-FULL-TO-LOG-RATIO",
+        "premises": [
+          "GAP-ARITH-HECKE-DYADIC-LOW-ZEROS-FULL",
+          "ARITH-HECKE-DYADIC-ZERO-SIEVE-431"
+        ],
+        "conclusion": "GAP-ARITH-HECKE-DYADIC-LOG-RATIO",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_LOGARITHMS.md",
+          "sha256": "9c870e8b6abafce89bf756761dfdb27e1bc1c367ac5f67896c038881f1835503",
+          "locator": "The loss in a ratio, after (3), one-level implication"
+        },
+        "assessment": "A fixed arbitrarily small smooth majorant at the origin and the continuous pair intensity suffice."
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -903823,6 +904185,81 @@
               "sha256": "692f6ef255c6189cced471c9179b043ea5b9c8d3dee235dae10cd0ce2911a945",
               "locator": "M61, (110)–(114), common field, span of relative traces and determinant"
             }
+          }
+        ]
+      },
+      {
+        "id": "EQUIV-ARITH-HECKE-DYADIC-CENTRAL-LOGS",
+        "title": "Shrinking ratios, joint central logarithms and the signed average under elliptic RH",
+        "members": [
+          "GAP-ARITH-HECKE-DYADIC-LOG-RATIO",
+          "GAP-ARITH-HECKE-DYADIC-LOG-CENTRE",
+          "GAP-ARITH-HECKE-DYADIC-LOG-SIGNED"
+        ],
+        "directions": [
+          {
+            "id": "RULE-GAP-ARITH-HECKE-DYADIC-LOG-RATIO-TO-CENTRE",
+            "premises": [
+              "GAP-ARITH-HECKE-DYADIC-LOG-RATIO",
+              "ARITH-HECKE-DYADIC-LOG-GAUSSIAN-TRANSFER"
+            ],
+            "conclusion": "GAP-ARITH-HECKE-DYADIC-LOG-CENTRE",
+            "status": "proved",
+            "dependency_coverage": "partial",
+            "proof": {
+              "path": "arithmetic/HECKE_DYADIC_LOGARITHMS.md",
+              "sha256": "9c870e8b6abafce89bf756761dfdb27e1bc1c367ac5f67896c038881f1835503",
+              "locator": "(2)–(5) and the transfer after (5)"
+            },
+            "assessment": "The probability of every fixed positive loss tends to zero."
+          },
+          {
+            "id": "RULE-GAP-ARITH-HECKE-DYADIC-LOG-CENTRE-TO-RATIO",
+            "premises": [
+              "GAP-ARITH-HECKE-DYADIC-LOG-CENTRE",
+              "ARITH-HECKE-DYADIC-LOG-GAUSSIAN-TRANSFER"
+            ],
+            "conclusion": "GAP-ARITH-HECKE-DYADIC-LOG-RATIO",
+            "status": "proved",
+            "dependency_coverage": "partial",
+            "proof": {
+              "path": "arithmetic/HECKE_DYADIC_LOGARITHMS.md",
+              "sha256": "9c870e8b6abafce89bf756761dfdb27e1bc1c367ac5f67896c038881f1835503",
+              "locator": "(3)–(5), ordered marginals"
+            },
+            "assessment": "Equal marginals force the loss to vanish in probability."
+          },
+          {
+            "id": "RULE-GAP-ARITH-HECKE-DYADIC-LOG-RATIO-TO-SIGNED",
+            "premises": [
+              "GAP-ARITH-HECKE-DYADIC-LOG-RATIO",
+              "ARITH-HECKE-DYADIC-LOG-SPARSE-BANDS"
+            ],
+            "conclusion": "GAP-ARITH-HECKE-DYADIC-LOG-SIGNED",
+            "status": "proved",
+            "dependency_coverage": "partial",
+            "proof": {
+              "path": "arithmetic/HECKE_DYADIC_LOGARITHMS.md",
+              "sha256": "9c870e8b6abafce89bf756761dfdb27e1bc1c367ac5f67896c038881f1835503",
+              "locator": "(3)–(4), (10)–(11)"
+            },
+            "assessment": "Use uniform integrability of the truncated loss."
+          },
+          {
+            "id": "RULE-GAP-ARITH-HECKE-DYADIC-LOG-SIGNED-TO-RATIO",
+            "premises": [
+              "GAP-ARITH-HECKE-DYADIC-LOG-SIGNED",
+              "ARITH-HECKE-DYADIC-LOG-SPARSE-BANDS"
+            ],
+            "conclusion": "GAP-ARITH-HECKE-DYADIC-LOG-RATIO",
+            "status": "proved",
+            "dependency_coverage": "partial",
+            "proof": {
+              "path": "arithmetic/HECKE_DYADIC_LOGARITHMS.md",
+              "sha256": "9c870e8b6abafce89bf756761dfdb27e1bc1c367ac5f67896c038881f1835503",
+              "locator": "(10)–(12)"
+            },
+            "assessment": "The two deficits are controlled by the same upper bound."
           }
         ]
       }
@@ -928342,6 +928779,15 @@
               "nodes": [
                 "ARITH-HECKE-WATKINS-TORSION-SELMER"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_PRIME_LOG.md",
+              "locator": "Theorem 4.19 over Q with p=2, sign interpretation after (1)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-Q-ELLIPTIC-ALL-PRIME-SELMER-PARITY",
+                "ARITH-HECKE-DYADIC-LOG-PRIME-TOWER"
+              ]
             }
           ],
           "verification": "source_read",
@@ -944628,6 +945074,16 @@
               "nodes": [
                 "EXT-ARITH-HEATH-BROWN-SQUAREFREE-SIEVE",
                 "ARITH-HECKE-DYADIC-ZERO-TWO-GROUPS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_PRIME_LOG.md",
+              "locator": "(3) and Corollary 2 in (7) for twisted cell signs",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HEATH-BROWN-REAL-LARGE-SIEVES",
+                "ARITH-HECKE-DYADIC-LOG-PRIME-TOWER",
+                "ARITH-HECKE-DYADIC-LOG-SMOOTH-PRIMES"
               ]
             }
           ],
@@ -1025223,7 +1025679,10 @@
           "urls": [
             "https://arxiv.org/abs/2405.08383",
             "https://arxiv.org/pdf/2405.08383#page=3",
-            "https://arxiv.org/pdf/2405.08383#page=39"
+            "https://arxiv.org/pdf/2405.08383#page=39",
+            "https://arxiv.org/pdf/2405.08383v1",
+            "https://arxiv.org/pdf/2405.08383v1#page=3",
+            "https://arxiv.org/pdf/2405.08383v1#page=39"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -1025372,6 +1025831,17 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-TWO-SHA-COMPARISON"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_PRIME_LOG.md",
+              "locator": "Theorems 1.9 and 6.7 for weighted exceptional conductors and (8)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-FAITHFUL-ARTIN",
+                "EXT-HECKE-AVERAGED-CHEBOTAREV",
+                "ARITH-HECKE-DYADIC-LOG-PRIME-TOWER",
+                "ARITH-HECKE-DYADIC-LOG-SMOOTH-PRIMES"
               ]
             }
           ]
@@ -1025731,6 +1026201,15 @@
               "nodes": [
                 "ARITH-HECKE-TWIST-LOG-SPACING"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_LOGARITHMS.md",
+              "locator": "Theorem 1, positive-sign central values over fundamental discriminants",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-LOG-GAUSSIAN-TRANSFER",
+                "ARITH-HECKE-DYADIC-LOG-BOUNDS"
+              ]
             }
           ]
         },
@@ -1025774,6 +1026253,15 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-TWIST-LOG-SPACING"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_LOGARITHMS.md",
+              "locator": "Theorem 1.1 and Corollary 1.2, common negative-sign derivative intervals",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-LOG-GAUSSIAN-TRANSFER",
+                "ARITH-HECKE-DYADIC-LOG-BOUNDS"
               ]
             }
           ]
@@ -1050243,7 +1050731,8 @@
           "citation": "C. P. Hughes and Z. Rudnick, arXiv:math/0206289v1.",
           "urls": [
             "https://arxiv.org/pdf/math/0206289v1#page=4",
-            "https://arxiv.org/pdf/math/0206289v1#page=6"
+            "https://arxiv.org/pdf/math/0206289v1#page=6",
+            "https://arxiv.org/pdf/math/0206289v1#page=8"
           ],
           "verification": "source_read",
           "resource_type": "paper",
@@ -1050257,6 +1050746,15 @@
                 "EXT-ARITH-HUGHES-RUDNICK-ORTHOGONAL",
                 "ARITH-HECKE-DYADIC-LOW-ZEROS",
                 "ARITH-HECKE-DYADIC-ZERO-SIEVE"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_LOG_MODELS.md",
+              "locator": "Section 3 and Theorem 7 for comparison, Theorem 3(ii) via Z(11) for the Haar target",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HUGHES-RUDNICK-ORTHOGONAL",
+                "ARITH-HECKE-DYADIC-LOG-SHARP-MODELS"
               ]
             }
           ]
@@ -1050334,6 +1050832,24 @@
                 "ARITH-HECKE-DYADIC-SIGNED-REFLECTION",
                 "ARITH-HECKE-DYADIC-SIGNED-ODD",
                 "ARITH-HECKE-DYADIC-SIGNED-BROAD"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_PRIME_LOG.md",
+              "locator": "Theorem B(2) with m=2 for (4)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-TAYLOR-MULTIPLICATIVE-SYMMETRIC-POWER",
+                "ARITH-HECKE-DYADIC-LOG-SMOOTH-PRIMES"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_LOGARITHMS.md",
+              "locator": "Theorem B(3), square contribution in (13)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-TAYLOR-SATO-TATE-431",
+                "ARITH-HECKE-DYADIC-LOG-SPARSE-BANDS"
               ]
             }
           ]
@@ -1050469,7 +1050985,8 @@
           "title": "Band-limited mimicry of point processes by point processes supported on a lattice",
           "citation": "J. C. Lagarias and B. Rodgers, arXiv:1907.03391v3.",
           "urls": [
-            "https://arxiv.org/pdf/1907.03391v3"
+            "https://arxiv.org/pdf/1907.03391v3",
+            "https://arxiv.org/pdf/1907.03391v3#page=7"
           ],
           "verification": "source_read",
           "resource_type": "paper",
@@ -1050490,6 +1051007,14 @@
               "nodes": [
                 "ARITH-HECKE-DYADIC-ZERO-RIGIDITY",
                 "ARITH-HECKE-DYADIC-ZERO-HALF-BOX"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_LOG_MODELS.md",
+              "locator": "Theorem 1.8(i), lattice mimicry on a box",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-LOG-SHARP-MODELS"
               ]
             }
           ]
@@ -1063782,6 +1064307,66 @@
               "path": "arithmetic/HECKE_TWO_SHA_GRAPH.md",
               "sha256": "426c31f4b6a7e90b531ddfd15d3ce0b88917d9e4bd9df3fbd5f98ccf99fa184e",
               "locator": "Why shared vertices can be separated and Lemma 3, (9)–(12)"
+            }
+          ]
+        },
+        {
+          "id": "REVIEW-HECKE-DYADIC-LOGARITHMS",
+          "title": "One-level bounds, central logarithms and arithmetic conditioning",
+          "nodes": [
+            "ARITH-HECKE-DYADIC-LOG-PRIME-TOWER",
+            "ARITH-HECKE-DYADIC-LOG-GAUSSIAN-TRANSFER",
+            "ARITH-HECKE-DYADIC-LOG-BOUNDS",
+            "ARITH-HECKE-DYADIC-LOG-SPARSE-BANDS",
+            "ARITH-HECKE-DYADIC-LOG-SHARP-MODELS"
+          ],
+          "relation": "classical_method",
+          "application": "Use prime approximation and a nonnegative one-level test on interval products. Average a moving Fourier test to detect the truncated central logarithmic loss.",
+          "novelty_limit": "Different discriminant families and supports. The point-process obstruction concerns the restricted laws alone. No priority claim.",
+          "remaining_obligation": "Prove the upper estimate (11) for the actual twists. Audit the weighted support count and the lattice projection.",
+          "inspection_scope": "Checked the GRH hypotheses, root signs and ranges of the two box theorems, the faithful field cutoff, Haar trace cutoff and lattice comparison.",
+          "references": [
+            {
+              "paper_id": "REF-ARITH-HECKE-LOG-RS-LOWER",
+              "locator": "Theorem 1",
+              "statement": "One-quarter lower factor for positive-sign elliptic central values under GRH for all Dirichlet twists."
+            },
+            {
+              "paper_id": "REF-ARITH-HECKE-LOG-WONG",
+              "locator": "Theorem 1.1, (1.1), Corollary 1.2",
+              "statement": "Coefficient 1−M/4 for M≤3 on common odd-sign twists under all-character GRH. See the normalization caveat in the note."
+            },
+            {
+              "paper_id": "REF-ARITH-HECKE-FAITHFUL-ARTIN",
+              "locator": "Theorems 1.9, 6.7",
+              "statement": "Bounded-degree exceptional Galois fields and the prime estimate under the bad-subfield conditions."
+            },
+            {
+              "paper_id": "REF-ARITH-HUGHES-RUDNICK-ORTHOGONAL",
+              "locator": "Theorem 3(ii) and §3",
+              "statement": "Gaussian trace moments up to total index N−1 for SO(N) and the reflection decomposition."
+            },
+            {
+              "paper_id": "REF-ARITH-LAGARIAS-RODGERS-MIMICRY",
+              "locator": "Theorem 1.8(i)",
+              "statement": "Lattice mimicry of the translation-invariant sine process for bandwidth at most 1/a−1."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_PRIME_LOG.md",
+              "sha256": "d4bddc9624dc29eda0c2098c3111aac4fd5b2f2e0f5de14c72cecdb8a2303a52",
+              "locator": "Gaussian prime sum, (1)–(8) and the marked comparison"
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_LOGARITHMS.md",
+              "sha256": "9c870e8b6abafce89bf756761dfdb27e1bc1c367ac5f67896c038881f1835503",
+              "locator": "Threshold equivalence, (1)–(13) and comparison"
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_LOG_MODELS.md",
+              "sha256": "76652cab2231d6a3b794bffe09ea824a13f9f4d3b0e997bd24cff2b2bff1086f",
+              "locator": "Lattice projection (1)–(4)"
             }
           ]
         }
@@ -1091599,6 +1092184,151 @@
               "title": "Theorem (A plane at two).",
               "nodes": [
                 "ARITH-HECKE-DYADIC-FOUR-LAWS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_DYADIC_LOGARITHMS.md",
+          "sha256": "9c870e8b6abafce89bf756761dfdb27e1bc1c367ac5f67896c038881f1835503",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-DYADIC-LOG-GAUSSIAN-TRANSFER",
+            "ARITH-HECKE-DYADIC-LOG-BOUNDS",
+            "ARITH-HECKE-DYADIC-LOG-SPARSE-BANDS"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-DYADIC-LOG-PRIME-TOWER",
+            "ARITH-HECKE-DYADIC-LOG-SMOOTH-PRIMES",
+            "ARITH-HECKE-DYADIC-LOG-MIXED-ZERO",
+            "ARITH-HECKE-DYADIC-ZERO-SIEVE-431",
+            "EXT-ARITH-TAYLOR-SATO-TATE-431",
+            "ARITH-HECKE-DYADIC-ZERO-REAL-SHIFTS",
+            "ARITH-HECKE-DYADIC-GOLDFELD",
+            "ARITH-HECKE-DYADIC-SIGNED-ODD",
+            "ARITH-HECKE-TWIST-LOG-SPACING"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-DYADIC-LOG-RATIO",
+            "GAP-ARITH-HECKE-DYADIC-LOG-CENTRE",
+            "GAP-ARITH-HECKE-DYADIC-LOG-SIGNED",
+            "GAP-ARITH-HECKE-DYADIC-LOW-ZEROS-FULL"
+          ],
+          "explanation": "A bounded ratio criterion and one sparse signed test for central logarithms. The arithmetic upper estimate is open.",
+          "statements": [
+            {
+              "locator": "Theorem (Ratio criterion and Gaussian transfer).",
+              "kind": "theorem",
+              "line": 50,
+              "title": "Theorem (Ratio criterion and Gaussian transfer).",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-LOG-GAUSSIAN-TRANSFER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Ratio means and central boxes).",
+              "kind": "proposition",
+              "line": 238,
+              "title": "Proposition (Ratio means and central boxes).",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-LOG-BOUNDS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Sparse signed estimate).",
+              "kind": "theorem",
+              "line": 350,
+              "title": "Theorem (Sparse signed estimate).",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-LOG-SPARSE-BANDS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_DYADIC_LOG_MODELS.md",
+          "sha256": "76652cab2231d6a3b794bffe09ea824a13f9f4d3b0e997bd24cff2b2bff1086f",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-DYADIC-LOG-SHARP-MODELS"
+          ],
+          "dependencies": [
+            "EXT-ARITH-HUGHES-RUDNICK-ORTHOGONAL"
+          ],
+          "gaps": [],
+          "explanation": "Finite lattice projection and sharp obstruction for both root signs.",
+          "statements": [
+            {
+              "locator": "Theorem.** For either $b$ there is a sequence of configurations",
+              "kind": "theorem",
+              "line": 16,
+              "title": "Theorem.** For either $b$ there is a sequence of configurations",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-LOG-SHARP-MODELS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_DYADIC_PRIME_LOG.md",
+          "sha256": "d4bddc9624dc29eda0c2098c3111aac4fd5b2f2e0f5de14c72cecdb8a2303a52",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-DYADIC-LOG-PRIME-TOWER",
+            "ARITH-HECKE-DYADIC-LOG-SMOOTH-PRIMES",
+            "ARITH-HECKE-DYADIC-LOG-MIXED-ZERO"
+          ],
+          "dependencies": [
+            "EXT-ARITH-TAYLOR-MULTIPLICATIVE-SYMMETRIC-POWER",
+            "EXT-ARITH-HEATH-BROWN-REAL-LARGE-SIEVES",
+            "EXT-HECKE-FAITHFUL-ARTIN",
+            "EXT-HECKE-AVERAGED-CHEBOTAREV",
+            "EXT-Q-ELLIPTIC-ALL-PRIME-SELMER-PARITY",
+            "ARITH-HECKE-DYADIC-MATRIX",
+            "ARITH-HECKE-DYADIC-SUPPORTS",
+            "ARITH-HECKE-DYADIC-HIGHER-FORMS",
+            "ARITH-HECKE-DYADIC-SELMER-TOWER",
+            "ARITH-HECKE-DYADIC-ZERO-SIEVE-431"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-DYADIC-LOG-RATIO"
+          ],
+          "explanation": "Prime sums, exceptional conductors, and uniform joint convergence with the marked tower.",
+          "statements": [
+            {
+              "locator": "Theorem (Gaussian prime sum and full tower).",
+              "kind": "theorem",
+              "line": 26,
+              "title": "Theorem (Gaussian prime sum and full tower).",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-LOG-PRIME-TOWER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Longer smooth weight and one zero statistic).",
+              "kind": "proposition",
+              "line": 63,
+              "title": "Proposition (Longer smooth weight and one zero statistic).",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-LOG-SMOOTH-PRIMES",
+                "ARITH-HECKE-DYADIC-LOG-MIXED-ZERO"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Weighted exceptional conductors).",
+              "kind": "lemma",
+              "line": 294,
+              "title": "Lemma (Weighted exceptional conductors).",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-LOG-PRIME-TOWER",
+                "ARITH-HECKE-DYADIC-LOG-SMOOTH-PRIMES"
               ],
               "mapping_kind": "exact-statement"
             }

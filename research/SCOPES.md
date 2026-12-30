@@ -71883,7 +71883,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 456 open; 106 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 457 open; 106 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -72600,6 +72600,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** The 431 random graph law gives relative product frequencies for all patterns of any prescribed size o(log X) at prime scale X for almost all zero two-Selmer bases up to X. The ordered universality thresholds have distinct Poisson laws for three colours and rank-zero copies. For each fixed nonsquare residue and deterministic schedule, one random prime per interval almost surely gives ordered countable universality on subsequences outside at most two bases in Z. Exact fixed-base frequencies remain open. The absolute sign reduces to a scalar Rédei symbol over the fixed cubic, a fixed-module evaluation and separate vertex factors.
 
 **Authored scope assessment:** For a relative density-one set of zero two-Selmer bases at 431, the pairs of a fixed sample in one cell at Y=d have independent limiting two-primary groups (ℤ/2^j)² with probabilities 2^(−j−1) for j≥0. All sampled ranks are zero with probability tending to one. The explicit growing sample range applies to fixed depth. The individual fixed-base limit remains open.
+
+**Authored scope assessment:** For 431 twisted by k→∞ interval primes with k=X^{o(1)}, the normalized prime sum is Gaussian independently of the full marked two-power Selmer tower. Under elliptic RH the shifted laws, central upper tails and a quarter-Gaussian lower bound for odd derivative intervals follow. The central joint laws are equivalent to one sign-averaged upper estimate on O(log L) translated prime bands. This estimate and the shrinking ratio limit remain open. The half-support laws alone permit sharp nonzero ratio losses.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -117949,6 +117951,82 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Control all near-central pairs by the leading coefficient, height lattice and paired product. These growing widths do not settle fixed exterior bands.
 
+### ARITH-HECKE-DYADIC-LOG-PRIME-TOWER
+
+[A Gaussian prime sum independent of the full marked Selmer tower](arithmetic/HECKE_DYADIC_PRIME_LOG.md)
+
+**Exact scope:** For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, L=2k log X, V=log L, the normalized sum G_D in (1) factors in all fixed moments and interval probabilities against arbitrary bounded tests of the profile, active primes, total auxiliary label, marked spaces and lifting forms at every height. Unconditional and uniform on profiles with ≥ck auxiliary primes for fixed c>0. The sign-specific dimension law starts at 2π_r on its parity.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use the sieve after fixing a label character on large conductors. Charge small exceptional conductors before expanding the label. Compare weighted histories and truncate after absorption.
+
+### ARITH-HECKE-DYADIC-LOG-GAUSSIAN-TRANSFER
+
+[Central Gaussian laws from one bounded ratio in the interval family](arithmetic/HECKE_DYADIC_LOGARITHMS.md)
+
+**Exact scope:** For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, L=2k log X, V=log L, under (E), the sign-centered log at t/L for log(1/t)=o(√V), 0<t≤1, has the standard Gaussian law independent of the full marked tower. This includes the shifted first derivative at odd sign when t→0. Central upper tails satisfy the joint upper bound. On either sign the joint central law is equivalent to the marginal, the tests E_b Q_D(exp(−ε√V))→1 for all ε>0, and a single fractional ratio at exp(−√V).
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Elliptic RH (OpenAI, 19 December 2026, Theorem 1.1) (open).
+
+**Conditional assumptions:** Elliptic RH (OpenAI, 19 December 2026, Theorem 1.1).
+
+**Verification limits:** Compare a smoothed logarithm with the prime sum in mean square. All leftover pair losses are nonnegative, including excess rank. No central convergence assumed in the reduction.
+
+### ARITH-HECKE-DYADIC-LOG-BOUNDS
+
+[Lower bounds for the ratio means and odd derivative intervals](arithmetic/HECKE_DYADIC_LOGARITHMS.md)
+
+**Exact scope:** For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, L=2k log X, V=log L, under (E), liminf E_b Q_D(a) is at least 13/64 at even sign and 7/16 at odd sign for any positive a→0, also weighted as in (6). The odd central derivative logarithm has at least one quarter of Gaussian mass on each interval and the joint lower bound (7), positive on the constant one path.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Elliptic RH (OpenAI, 19 December 2026, Theorem 1.1) (open).
+
+**Conditional assumptions:** Elliptic RH (OpenAI, 19 December 2026, Theorem 1.1).
+
+**Verification limits:** Use one mixed nonnegative test, subtract the forced central copy and interpolate 4^(−n) on integers. For a marked event subtract the whole exceptional mass.
+
+### ARITH-HECKE-DYADIC-LOG-SPARSE-BANDS
+
+[One signed prime estimate for both central logarithm laws](arithmetic/HECKE_DYADIC_LOGARITHMS.md)
+
+**Exact scope:** For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, L=2k log X, V=log L, under (E), the sign-averaged sum over O(log L) separated translates in (9)–(10) equals four times the expected truncated small-zero loss up to o(1). The upper bound (11) is equivalent to both Gaussian laws. Equation (12) bounds the two ratio deficits.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Elliptic RH (OpenAI, 19 December 2026, Theorem 1.1) (open).
+
+**Conditional assumptions:** Elliptic RH (OpenAI, 19 December 2026, Theorem 1.1).
+
+**Verification limits:** Apply the explicit formula on moving bands, approximate the logarithmic frequency average uniformly and cancel the two forced terms before estimating the loss.
+
+### ARITH-HECKE-DYADIC-LOG-SHARP-MODELS
+
+[Sharp ratio obstructions at total support one half](arithmetic/HECKE_DYADIC_LOG_MODELS.md)
+
+**Exact scope:** For each parity there are simple paired processes with the exact forced central multiplicity and all restricted laws Z(3) through total support 1/2. For every fixed ε>0 they attain limiting small-pair probabilities 1 and 3/4 and limiting mean ratios 13/64 and 7/16, respectively. These are models, with no counterexample claimed for twists.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Mix the two reflection projections and compensate their means on an alternating lattice. At most one parity-dependent cumulant survives within the bandwidth budget before averaging.
+
 ### ARITH-HECKE-FOUR-JOINT
 
 [Joint relative signs in every component of the four-prime comparison graph](arithmetic/HECKE_FIXED_FOUR.md)
@@ -130018,6 +130096,7 @@ Tracked obligations from the catalogue:
 | C6-FIXED-REDUCED-NONSINGULAR-CYCLE-RATIO | claim | proved / partial | There exists an absolute eta in (0,1/2] such that for all balanced coprime selected-edge graphs N comparable to T^5, and every distinct positive coprime P,Q, the number of actual simple cycles with U/V=P/Q is O_epsilon(N^epsilon min(T^(2-eta),T^6/max(P,Q))). Divisor allocations of P,Q to the twelve roots, directed degrees and finite path strategies prove the first bound. Exact kernel recovery gives the second. | [arithmetic/ERDOS_943_SIX_CYCLES.md](arithmetic/ERDOS_943_SIX_CYCLES.md): Theorem FixedReducedCycleRatio, equations (4a)--(4c), divisor allocation and directed path counts |
 | C6-PRIME-QUOTIENT-AND-GCD-FILTER | claim | proved / partial | For odd prime N, every actual nonsingular selected-edge balanced six-cycle has a unique sigma=+/-1 and nonzero m with U-sigma V=mN, \|m\|<<T, gcd(U,V)\|m; the negative sign has m comparable to T. | [arithmetic/ERDOS_943_SIX_CYCLES.md](arithmetic/ERDOS_943_SIX_CYCLES.md): Lemma PrimeQuotientFilter |
 | ARITH-HECKE-DYADIC-HIGHER-FORMS | claim | proved / partial | For fixed E/Q with S₃ image on E[2], either sign and uniform k-subsets of all primes in [X,2X], k→∞ with k=X^{o(1)}, at fixed R,t in every profile with at least tH auxiliaries, the signed height-t history test at d₁≤R with cell-dependent coefficients averages to o(1) over frozen primes and completions, with t labels of bundle products. | [arithmetic/HECKE_DYADIC_GOLDFELD.md](arithmetic/HECKE_DYADIC_GOLDFELD.md): Uniform higher forms after averaging, (9)–(16), last bundle and conditional support count |
+| ARITH-HECKE-DYADIC-LOG-SMOOTH-PRIMES | claim | proved / partial | For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, L=2k log X, V=log L, the difference in (2) has second moment O(log V) uniformly over all feasible profiles. The moments of the normalized short sum converge to standard Gaussian moments. | [arithmetic/HECKE_DYADIC_PRIME_LOG.md](arithmetic/HECKE_DYADIC_PRIME_LOG.md): Coefficients and character averages, (2), (4)–(8) |
 | ARITH-HECKE-DYADIC-MATRIX | claim | proved / partial | For fixed E/Q with S₃ image on E[2], either sign and uniform k-subsets of all primes in [X,2X], k→∞ with k=X^{o(1)}, in every feasible residue and type profile with ≥H auxiliary primes from (4a), all fixed positive powers of d₁ are uniformly integrable. With the active count tending to infinity d₁ approaches π conditioned on parity h+n. Averaging gives (8). For k=o(√log X), one auxiliary prime suffices for whole-matrix total variation error O(exp(−c√log X)) in uniform frames. | [arithmetic/HECKE_DYADIC_GOLDFELD.md](arithmetic/HECKE_DYADIC_GOLDFELD.md): First matrix at fixed profile, (4b), (5)–(8), in particular the drift in (7a) |
 | ARITH-HECKE-REMAINDER-SECOND-MOMENT | claim | proved / partial | For every fixed 0<delta<1, Z=X^delta, the dyadic sum of \|r_f,Z(n)\|^2 is at least a constant times X log X. A matching upper bound holds for Z<=sqrt(X)/log^2(2X), hence exact order for 0<delta<1/2 and for logarithmically reduced square-root cutoffs with log exponent at least 2. | [arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md](arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md): Proposition HeckeRemainderSecondMoment, the prime times small integer sector and squared lcm identity |
 | ARITH-HECKE-TRUNCATED-PAIR | claim | proved / partial | For two fixed normalized full-level holomorphic cusp eigenforms and 1<=Z<=X, a_f,Z(n)=sum_{d\|n,d<=Z}lambda_f(d^2) satisfies sum_{n<=X}a_f,Z(n)a_g,Z(n+1)=C_f,g(1)X+O_{f,g,epsilon}(XZ^(-1/2+epsilon)+Z^2 log^4(2Z)). Taking Z=X^(2/5) gives O(X^(4/5+epsilon)). The main constant and form hypotheses are identical to the earlier 8/9 bound. | [arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md](arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md): Theorem HeckeTruncatedPairs and Section4; CRT expansion, double Dirichlet correction and bounded partial sums |
@@ -130381,6 +130460,7 @@ Tracked obligations from the catalogue:
 | ARITH-SUBGROUP-UNWEIGHTING | claim | proved / partial | The four local prime classes are H intersect K, first-only H minus K, second-only K minus H, and neither. Exact local compensation retains the target enhancement only in the last class. Restoring first and second cofactors in their respective allowed sets, and common factors only in the intersection, gives logarithmic restoration exponent 1/kappa + 1/2 from rough dimension 2. A positive model cutoff and recoverable directive fibres produce the lower count; the matching upper sieve has dimension 3/2-1/kappa. This does not extend the identity-class bounded-excluded-prime bridge to general nonnested subgroups. | [arithmetic/ASYMMETRIC_SUBGROUP_SPLITTING.md](arithmetic/ASYMMETRIC_SUBGROUP_SPLITTING.md): Section 6, four local classes H19, positive cofactor restoration and matching upper bound |
 | C6-ALL-TARGET-PROPER-POWERS-AND-SHORT-CYCLE-RATIOS | claim | proved / partial | For arbitrary balanced integer targets N comparable to T^5, selected-edge nonsingular cycles with U/V a positive rational proper power, or with U/V in any one prescribed positive rational squareclass, number O_epsilon(T^(2-eta+epsilon)) uniformly in the squareclass. Those whose reduced U/V height is at most T^(5/2+eta/4) number O_epsilon(T^(2-eta/2+epsilon)). Eta is the absolute fixed-ratio saving. | [arithmetic/ERDOS_943_SIX_CYCLES.md](arithmetic/ERDOS_943_SIX_CYCLES.md): Theorem FixedReducedCycleRatio, proper powers, prescribed squareclasses and the reduced-height count |
 | C6-PRIME-PROPER-POWER-SECTOR | claim | proved / partial | For odd prime N~T^5, actual nonsingular cycles with U/V any positive rational proper power and 0<\|m\|<=M<<T number O_epsilon(MN^epsilon). In particular the whole sector is O(T^(1+epsilon)); arbitrary composite targets are excluded. | [arithmetic/ERDOS_943_SIX_CYCLES.md](arithmetic/ERDOS_943_SIX_CYCLES.md): Theorem ProperPowerCycleSector |
+| ARITH-HECKE-DYADIC-LOG-MIXED-ZERO | claim | conditional / partial | For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, L=2k log X, V=log L, under (E), (3) factors a zero statistic of bandwidth <1/2 against each fixed power of G_D or a fixed interval indicator uniformly on feasible profiles. | [arithmetic/HECKE_DYADIC_PRIME_LOG.md](arithmetic/HECKE_DYADIC_PRIME_LOG.md): Longer smooth weight and one zero statistic (3), unweighted moments |
 | ARITH-HECKE-NEAR-SQUARE-ROOT-PRODUCT-SECTOR | claim | proved / partial | For fixed 0<kappa<1/20 and sufficiently small fixed delta>0, the contribution to the signed double-large term from d,e>X^(1/2-delta), de<=X^(1+kappa) is O(X^(1-xi)) for some xi>0. The bounds also allow further shortening either divisor interval. | [arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md](arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md): Equations (H.15d)–(H.15h), zero frequency, sharp gates and Pascadi exponents |
 | ARITH-HECKE-ONE-TRUNCATED-ENDPOINT | claim | proved / partial | For two fixed normalized full-level holomorphic cusp eigenforms and Z=X^(2/15), the two one-endpoint-truncated shift-one correlations equal C_f,g(1)X+O(X^(14/15+epsilon)). The mixed truncated/large-divisor sums each have the same error bound. For fixed Z=X^delta with 0<delta<1/5 both mixed terms are o(X). | [arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md](arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md): Theorem HeckeOneTruncatedEndpoint and (H.15a) |
 | ARITH-HECKE-SQUARE-ROOT-ONE-ENDPOINT | claim | proved / partial | For fixed full-level holomorphic forms, at Z=X^(1/3) the one-truncated pair is C_f,g(1) X+O(X^(5/6+epsilon)), and both mixed tails obey the same error. At Z=sqrt(X)/(log(2X))^L they have O_A(X/(log(2X))^A) errors for sufficiently large L. | [arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md](arithmetic/SQUARED_HECKE_EIGENVALUE_PAIRS.md): Averaged progression errors reach the square-root cutoff; consequences of (AP1) and the near-root logarithmic estimate |
@@ -131249,6 +131329,8 @@ Tracked obligations from the catalogue:
 | ARITH-ASYM-COFACTOR-RESTORATION | claim | proved / partial | The small-power uniform theorem covers the exact-valuation and roughness predicates after the stated coefficient/product budget. A signed lower block sieve first bounds the remaining weights. Positive small allowed cofactor choices then restore the missing logarithmic mass, including common target divisors. Exact local compensation is uniform in target valuations; a Markov cutoff retains a fixed fraction of the positive cofactor model. Recovering the selected squarefree cofactors from an original pair makes the fibres injective at the cofactor stage, and the remaining rough normalized weights have a bounded fibre. This gives the pointwise lower count at N J_E(N)/(log N)^(5/4). | [arithmetic/ASYMMETRIC_SEMIGROUP_SCALE.md](arithmetic/ASYMMETRIC_SEMIGROUP_SCALE.md): Sections 1-5: uniform predicates, exact rough masses, target compensation, cofactor truncation, lower signs and fibres |
 | ARITH-MIXED-23-GAUSSIAN-VALUE-COUNTS | claim | proved / partial | For x^2+xy+6y^2 and x^2+y^2, every positive target is locally admissible. Thus all sufficiently large N have count comparable to NJ12/log N and relative genus/class error O(ell_N^(5/4)/L_N^(1/3)). Eventual existence itself already has a classical quaternary antecedent; no effective cutoff or priority claim. | [arithmetic/PRIMITIVE_NORM_DIFFERENT_FIELDS_CLASS_ERROR.md](arithmetic/PRIMITIVE_NORM_DIFFERENT_FIELDS_CLASS_ERROR.md): Section 7, D.21 |
 | ARITH-MIXED-FIELD-REFINED-RELATIVE-GENUS-ERROR | claim | proved / partial | On sufficiently large locally admissible targets the refined subgroup or compressed sum bounds the relative actual/shadow error and replacement within each fixed slot genus. Uses the retained classical positive value count; no leading asymptotic or effective onset. | [arithmetic/PRIMITIVE_NORM_TARGET_FACTOR_REFINEMENT.md](arithmetic/PRIMITIVE_NORM_TARGET_FACTOR_REFINEMENT.md): After T.3 and T.9 |
+| GAP-ARITH-HECKE-DYADIC-LOG-CENTRE | gap | open / partial | For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, L=2k log X, V=log L, prove (1) at both signs for the log central value or log first derivative centered by (b−1/2)V and scaled by √V. | [arithmetic/HECKE_DYADIC_LOGARITHMS.md](arithmetic/HECKE_DYADIC_LOGARITHMS.md): Central joint law (1) and (5) |
+| GAP-ARITH-HECKE-DYADIC-LOG-SIGNED | gap | open / partial | For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, L=2k log X, V=log L, show limsup S_X≤0 for the unconditioned signed prime average in (9)–(11) with one fixed admissible bump and choice of sampling sets. | [arithmetic/HECKE_DYADIC_LOGARITHMS.md](arithmetic/HECKE_DYADIC_LOGARITHMS.md): One prime sum for both signs (9)–(13) |
 | ARITH-HECKE-KUMMER-431-BRANCH-LABELS | claim | proved / partial | Away from density zero, after removing the shared finite roots the two unit laws have one orbit per compatible quadratic label, with four, two or one labels according to the splitting of the branch cubic. | [arithmetic/HECKE_KUMMER_DENSITY.md](arithmetic/HECKE_KUMMER_DENSITY.md): Proposition (Origin branch orbits). |
 | ARITH-HECKE-KUMMER-431-SIGNED-MAIN | claim | proved / partial | Outside natural prime density zero the normal closure of supported scalars under unit scalars, translation and the graph involution is transitive on the main set for every splitting type. Each rational mixed line has its own orbit of non-axis directions. | [arithmetic/HECKE_KUMMER_DENSITY.md](arithmetic/HECKE_KUMMER_DENSITY.md): Proposition (Signed main orbit). |
 | GAP-HEIMRATH-HALF-LENGTH-SINGLETON-IDENTITY | gap | open / partial | For every fixed negative discriminant and each genus or class, take every fixed bounded finite union of half-open intervals with rational endpoints and total length exactly 1/2 at the mean spacing. Prove the probability of one represented value minus half the probability of zero tends to zero. | [arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md](arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md): Testing unions of one prescribed total length, (9) at a=1/2 |
@@ -132322,6 +132404,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-HECKE-DYADIC-GOLDFELD** (verification; open): Independently audit the one-interval Selmer tower in (U) and (D). Check (4b), the restricted rectangle and drift (7a), the comparisons (11)–(15) with products and the conditional exceptional-support estimate (16).
 - **VERIFY-ARITH-HECKE-DYADIC-LOW-ZEROS** (verification; open): Independently check the two tail estimates, large sieve norm and threshold, paired zero convention, weighted squaring, final bundle character and mesoscopic cutoff.
 - **GAP-ARITH-HECKE-DYADIC-LOW-ZEROS-FULL** (mathematical; open): Does (3) hold for every coordinatewise even Schwartz test, for the two root signs of the 431 curve with k→∞ and k=X^{o(1)}?
+- **GAP-ARITH-HECKE-DYADIC-LOG-RATIO** (mathematical; open): For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, L=2k log X, V=log L, prove E_b Q_D(exp(−ε√V))→1 on both signs for every fixed ε>0.
 
 Tracked obligations from the catalogue:
 
@@ -132707,6 +132790,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-HECKE-DYADIC-GOLDFELD — verification; open.** [Independently audit the one-interval Selmer tower in (U) and (D). Check (4b), the restricted rectangle and drift (7a), the comparisons (11)–(15) with products and the conditional exceptional-support estimate (16).](arithmetic/HECKE_DYADIC_GOLDFELD.md)
 - **VERIFY-ARITH-HECKE-DYADIC-LOW-ZEROS — verification; open.** [Independently check the two tail estimates, large sieve norm and threshold, paired zero convention, weighted squaring, final bundle character and mesoscopic cutoff.](arithmetic/HECKE_DYADIC_ZEROS.md)
 - **GAP-ARITH-HECKE-DYADIC-LOW-ZEROS-FULL — mathematical; open.** [Does (3) hold for every coordinatewise even Schwartz test, for the two root signs of the 431 curve with k→∞ and k=X^{o(1)}?](arithmetic/HECKE_DYADIC_ZEROS.md)
+- **GAP-ARITH-HECKE-DYADIC-LOG-RATIO — mathematical; open.** [For E=\[1,−1,1,−9,−8\], fixed δ and uniform products of k distinct primes in \[X,2X\], k→∞ and k=X^{o(1)}, L=2k log X, V=log L, prove E_b Q_D(exp(−ε√V))→1 on both signs for every fixed ε>0.](arithmetic/HECKE_DYADIC_LOGARITHMS.md)
 
 ## Combinatorics
 

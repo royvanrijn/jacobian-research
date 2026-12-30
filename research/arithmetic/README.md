@@ -3239,6 +3239,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Mean-square cancellation on translates throughout the half-bandwidth box | Internal result | conditional | [Source](HECKE_DYADIC_MIXED.md) |
 | A signed lower bound at separated frequencies for odd twists | Internal result | conditional | [Source](HECKE_DYADIC_SIGNED.md) |
 | Signed prime asymptotics on moving frequency bands | Internal result | conditional | [Source](HECKE_DYADIC_SIGNED.md) |
+| A Gaussian prime sum independent of the full marked Selmer tower | Internal result | proved | [Source](HECKE_DYADIC_PRIME_LOG.md) |
+| Central Gaussian laws from one bounded ratio in the interval family | Internal result | conditional | [Source](HECKE_DYADIC_LOGARITHMS.md) |
+| Lower bounds for the ratio means and odd derivative intervals | Internal result | conditional | [Source](HECKE_DYADIC_LOGARITHMS.md) |
+| One signed prime estimate for both central logarithm laws | Internal result | conditional | [Source](HECKE_DYADIC_LOGARITHMS.md) |
+| Sharp ratio obstructions at total support one half | Internal result | proved | [Source](HECKE_DYADIC_LOG_MODELS.md) |
 | Joint relative signs in every component of the four-prime comparison graph | Internal result | proved | [Source](HECKE_FIXED_FOUR.md) |
 | Every finite second-pairing pattern with one prime and every countable matrix at 431 | Internal result | proved | [Source](HECKE_FIXED_FOUR.md) |
 | Nearly uniform second-pairing frequencies on every finite subset of one sequence | Internal result | proved | [Source](HECKE_FIXED_FOUR.md) |
@@ -3987,7 +3992,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Optimal number of pair-direction counts modulo 11 and 121 | Internal result | proved | [Source](LEHMER_FIVE_SQUARES.md) |
 | Conditional variation of the five-square test at every fixed depth | Internal result | proved | [Source](LEHMER_FIVE_SQUARES.md) |
 
-**Computed obligations:** 458 unresolved; 108 resolved within their exact scope.
+**Computed obligations:** 459 unresolved; 108 resolved within their exact scope.
 
 
 Scope limits:
@@ -4350,6 +4355,7 @@ Scope limits:
 - For the pooled (C13) weights, (C39) removes the lift for every J≥1 with the exact conductor projection. After pooling nonprincipal conductors, (C44) and (C46) reduce (C14) to the signed cosine sum (C48) with a power-saving error. The balanced range, the sign and the lower constant 42 remain open. Internal proof using Poisson summation, character fourth moments and Pascadi v1 (4.11). Python 3.12.3 integer checks cover 10,120 shift fibres and 6,898 centered Fourier transforms only. No independent review or formal verification.
 - The 431 random graph law gives relative product frequencies for all patterns of any prescribed size o(log X) at prime scale X for almost all zero two-Selmer bases up to X. The ordered universality thresholds have distinct Poisson laws for three colours and rank-zero copies. For each fixed nonsquare residue and deterministic schedule, one random prime per interval almost surely gives ordered countable universality on subsequences outside at most two bases in Z. Exact fixed-base frequencies remain open. The absolute sign reduces to a scalar Rédei symbol over the fixed cubic, a fixed-module evaluation and separate vertex factors.
 - For a relative density-one set of zero two-Selmer bases at 431, the pairs of a fixed sample in one cell at Y=d have independent limiting two-primary groups (ℤ/2^j)² with probabilities 2^(−j−1) for j≥0. All sampled ranks are zero with probability tending to one. The explicit growing sample range applies to fixed depth. The individual fixed-base limit remains open.
+- For 431 twisted by k→∞ interval primes with k=X^{o(1)}, the normalized prime sum is Gaussian independently of the full marked two-power Selmer tower. Under elliptic RH the shifted laws, central upper tails and a quarter-Gaussian lower bound for odd derivative intervals follow. The central joint laws are equivalent to one sign-averaged upper estimate on O(log L) translated prime bands. This estimate and the shrinking ratio limit remain open. The half-support laws alone permit sharp nonzero ratio losses.
 
 Tracked obligations (computed states):
 
@@ -4735,5 +4741,6 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit the one-interval Selmer tower in (U) and (D). Check (4b), the restricted rectangle and drift (7a), the comparisons (11)–(15) with products and the conditional exceptional-support estimate (16).](HECKE_DYADIC_GOLDFELD.md) — VERIFY-ARITH-HECKE-DYADIC-GOLDFELD
 - **verification / open:** [Independently check the two tail estimates, large sieve norm and threshold, paired zero convention, weighted squaring, final bundle character and mesoscopic cutoff.](HECKE_DYADIC_ZEROS.md) — VERIFY-ARITH-HECKE-DYADIC-LOW-ZEROS
 - **mathematical / open:** [Does (3) hold for every coordinatewise even Schwartz test, for the two root signs of the 431 curve with k→∞ and k=X^{o(1)}?](HECKE_DYADIC_ZEROS.md) — GAP-ARITH-HECKE-DYADIC-LOW-ZEROS-FULL
+- **mathematical / open:** [For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, L=2k log X, V=log L, prove E_b Q_D(exp(−ε√V))→1 on both signs for every fixed ε>0.](HECKE_DYADIC_LOGARITHMS.md) — GAP-ARITH-HECKE-DYADIC-LOG-RATIO
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.
