@@ -190794,6 +190794,158 @@
             }
           ],
           "verification_note": "Internal written argument. CPython 3.12.3 checks determinant −1, the vertical deletions and the five-square sum at 23 only. Lehmer nonvanishing remains open."
+        },
+        {
+          "id": "ARITH-LEHMER-FIVE-LIFT",
+          "title": "The full five-square harmonic lift and the coordinate boundary",
+          "state": "proved",
+          "scope": "For H=7∑zᵢ⁴−3(∑zᵢ²)² and A(m)=∑H/40 on the full integer shell of squared radius m, τ(n)=∑_{odd d∣n}d⁵A((n/d)²) for all n≥1. For odd primes A(p²)=τ(p)−p⁵. At p ≡ −1 mod 24 the normalized boundary sum is 1+E/144 after division by p⁴.",
+          "canonical_source": "arithmetic/LEHMER_FIVE_SQUARES.md",
+          "checker": "arithmetic/check_lehmer_five_squares.py",
+          "artifact_hash": "sha256:09b3cb112f85101ae5e12fe98a7c4a71701f8f650d2091fe34b65b97b87d4162",
+          "evidence": [
+            "arithmetic/check_lehmer_five_squares.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/LEHMER_FIVE_SQUARES.md",
+              "sha256": "924f0b52f80be53a367829e2d5be48092ec3dddb1993705cf28082c425c7eefc",
+              "locator": "F1, (1)–(3), the direct Hecke convolution, boundary and full shell count"
+            },
+            {
+              "path": "arithmetic/check_lehmer_five_squares.py",
+              "sha256": "09b3cb112f85101ae5e12fe98a7c4a71701f8f650d2091fe34b65b97b87d4162",
+              "locator": "rank_certificate, six_sets and local_checks for F2–F3, signed shell controls through 23 and the example at 887"
+            }
+          ],
+          "verification_note": "Internal written proof including a direct derivation of the odd-divisor formula. The finite controls compare twelve square indices with the product for Δ."
+        },
+        {
+          "id": "ARITH-LEHMER-FIVE-SLICES",
+          "title": "Unweighted slice counts for the first two digits at eleven",
+          "state": "proved",
+          "scope": "For odd primes p≠11 two counts of (z₁+z₂)/p in sign-stable residue sets determine τ(p) modulo 11 by (5), and six determine it modulo 121 by (6). The same tests work on the nonzero part for p ≡ −1 mod 24 using the exceptional correction of K1. At depth k the bit expansion uses at most ⌈k log₂ 11⌉ counts.",
+          "canonical_source": "arithmetic/LEHMER_FIVE_SQUARES.md",
+          "checker": "arithmetic/check_lehmer_five_squares.py",
+          "artifact_hash": "sha256:09b3cb112f85101ae5e12fe98a7c4a71701f8f650d2091fe34b65b97b87d4162",
+          "evidence": [
+            "arithmetic/check_lehmer_five_squares.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/LEHMER_FIVE_SQUARES.md",
+              "sha256": "924f0b52f80be53a367829e2d5be48092ec3dddb1993705cf28082c425c7eefc",
+              "locator": "F2, (4)–(7), direction moments, two residue families and six masks"
+            },
+            {
+              "path": "arithmetic/check_lehmer_five_squares.py",
+              "sha256": "09b3cb112f85101ae5e12fe98a7c4a71701f8f650d2091fe34b65b97b87d4162",
+              "locator": "rank_certificate, six_sets and local_checks for F2–F3, signed shell controls through 23 and the example at 887"
+            }
+          ],
+          "verification_note": "Internal proof with finite mask check. CPython 3.12.3 checks both tests at 19, 23 and 887 and the interior at 23."
+        },
+        {
+          "id": "ARITH-LEHMER-FIVE-COST",
+          "title": "Optimal number of pair-direction counts modulo 11 and 121",
+          "state": "proved",
+          "scope": "For pointwise affine recovery of ∑xᵢ⁴ with unit slope on ∑xᵢ²=1 by summing a linear combination of even indicators over the twenty directions xᵢ±xⱼ, the minima are two sets modulo 11 and six modulo 121. This does not bound nonlinear rules or identities only on prime shell totals.",
+          "canonical_source": "arithmetic/LEHMER_FIVE_SQUARES.md",
+          "checker": "arithmetic/check_lehmer_five_squares.py",
+          "artifact_hash": "sha256:09b3cb112f85101ae5e12fe98a7c4a71701f8f650d2091fe34b65b97b87d4162",
+          "evidence": [
+            "arithmetic/check_lehmer_five_squares.py"
+          ],
+          "proof_type": "written and finite linear algebra",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/LEHMER_FIVE_SQUARES.md",
+              "sha256": "924f0b52f80be53a367829e2d5be48092ec3dddb1993705cf28082c425c7eefc",
+              "locator": "F3, (8)–(9), the two null vectors, rank certificate and image sizes"
+            },
+            {
+              "path": "arithmetic/check_lehmer_five_squares.py",
+              "sha256": "09b3cb112f85101ae5e12fe98a7c4a71701f8f650d2091fe34b65b97b87d4162",
+              "locator": "rank_certificate, six_sets and local_checks for F2–F3, signed shell controls through 23 and the example at 887"
+            }
+          ],
+          "verification_note": "The 1954 rows modulo 11 give ranks 59 and 60. A second internal elimination agrees. Only the stated pointwise model is covered.",
+          "bounds": [
+            {
+              "quantity": "Minimum number of even indicator sets",
+              "domain": "F3 pointwise affine recovery on the five-variable unit sphere modulo 11 with the twenty pair directions",
+              "sense": "exact",
+              "value": 2,
+              "units": "sets"
+            },
+            {
+              "quantity": "Minimum number of even indicator sets",
+              "domain": "F3 pointwise affine recovery on the five-variable unit sphere modulo 121 with the twenty pair directions",
+              "sense": "exact",
+              "value": 6,
+              "units": "sets"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-LEHMER-FIVE-INDEPENDENCE",
+          "title": "Conditional variation of the five-square test at every fixed depth",
+          "state": "proved",
+          "scope": "Fix d=p mod 11 nonzero. After any fixed progression, finite Frobenius conditions unramified at 11 and fixed 11-adic precisions on the four lower traces h,a,C,D giving positive density, the relative natural density passing modulo 11ᵏ is 11^(1−k)/(11−(−d/11)) for fixed k≥1, with the Legendre symbol. On E1 survivors with no restriction at 11 it is 11^(2−k)/120. Uniform nonvanishing remains open.",
+          "canonical_source": "arithmetic/LEHMER_FIVE_SQUARES.md",
+          "checker": "arithmetic/check_lehmer_five_squares.py",
+          "artifact_hash": "sha256:09b3cb112f85101ae5e12fe98a7c4a71701f8f650d2091fe34b65b97b87d4162",
+          "evidence": [
+            "arithmetic/check_lehmer_five_squares.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/LEHMER_FIVE_SQUARES.md",
+              "sha256": "924f0b52f80be53a367829e2d5be48092ec3dddb1993705cf28082c425c7eefc",
+              "locator": "F4, (10), residual separation, inertia commutators, successive kernels and fibre counts"
+            },
+            {
+              "path": "arithmetic/check_lehmer_five_squares.py",
+              "sha256": "09b3cb112f85101ae5e12fe98a7c4a71701f8f650d2091fe34b65b97b87d4162",
+              "locator": "rank_certificate, six_sets and local_checks for F2–F3, signed shell controls through 23 and the example at 887"
+            }
+          ],
+          "verification_note": "Internal written argument. The checker tests the discriminants and examples only. No uniformity in the depth or conclusion about exact zeros.",
+          "bounds": [
+            {
+              "quantity": "Relative density passing the five-square zero test",
+              "domain": "E1 survivors in −1 mod 691·2^14 with no condition at 11",
+              "parameters": {
+                "k": "fixed integer ≥ 1"
+              },
+              "sense": "exact",
+              "expression": "11^(2−k)/120",
+              "units": "fraction of primes in that set"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -192798,7 +192950,7 @@
         {
           "node": "VERIFY-ARITH-LEHMER-GEOMETRY",
           "kind": "verification",
-          "question": "Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input. Audit S1–S5, especially the finite model, the scheme of lifts and the excess. Audit D1–D3, including the direction counts, the two Sturm projections and the trace distribution. Audit B1–B4, including the weight-four form, the common coordinates, the two calibrations and the separate variations. Audit E1–E5, especially the two residue types, the evaluation lattice, the four calibrations and the independent changes at every precision. Audit P1–P6, especially the finite twist, sampling variance, signed frames, rank of the octic evaluations and simultaneous weights. Audit J1–J5, including the dyadic chain, Gaussian sections, sign rule, adapted sampling and branch asymmetry. Audit K1–K3, especially the overlap subtraction, vertical correction, determinant fibres, five-square multiplicities and progression law.",
+          "question": "Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input. Audit S1–S5, especially the finite model, the scheme of lifts and the excess. Audit D1–D3, including the direction counts, the two Sturm projections and the trace distribution. Audit B1–B4, including the weight-four form, the common coordinates, the two calibrations and the separate variations. Audit E1–E5, especially the two residue types, the evaluation lattice, the four calibrations and the independent changes at every precision. Audit P1–P6, especially the finite twist, sampling variance, signed frames, rank of the octic evaluations and simultaneous weights. Audit J1–J5, including the dyadic chain, Gaussian sections, sign rule, adapted sampling and branch asymmetry. Audit K1–K3, especially the overlap subtraction, vertical correction, determinant fibres, five-square multiplicities and progression law. Audit F1–F4, especially the odd-divisor normalization, the two boundary terms, the pointwise rank argument, the joint residual kernel and its lifts. Replay the masks, ranks and shell examples.",
           "source": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md"
         },
         {
@@ -193267,7 +193419,7 @@
         "For g≥2 and s≥1 the generalized elliptic product is non-tautological in cohomology exactly when g+s≥6. The genus-seven one-coordinate difference spans a lowest-weight line. Survival on compact type is equivalent to a two-node intersection test on stable genus-five curves with six marks. The rank comparison remains open.",
         "In genus two the disjoint-pair classes Δ(2,2a), a≥2, generate all compact-type Gorenstein kernels by multiplication and the two forgetful operations. The internal Chow proof uses the vanishing at a=1 to eliminate the remaining boundary relations. Generation in other genera remains separate.",
         "For g≥2 both rational compact-type tautological rings are Gorenstein exactly when 2g+n<12. The seven-mark genus-two proof uses the stable cycle comparison and two fibre tests. The middle pairing has rank 52,330. All other pairs use Canning–Larson–Schmitt v2. Independent verification is open.",
-        "In genus six exact cancellation would make all 1365 tangent multiplicities equal on each supersingular family. The split branch count gives eight bits of τ(p)/2^14 and determines the E8 incidence counts in E3. Two D4 angular moments extend this to fourteen bits, excluding 16383/16384 of primes in −1 modulo 691·2^14 in relative natural density. Later bits are uniform at fixed dyadic input precisions. J5 separates the branch types on repeated balanced pairs. For large primes P4 extends to most adapted bases by J4, allowing individual vector multiplicities to change. Requiring common vector weights across four specified covers forces uniformity by J1. K1 evaluates the positive exceptional sum 72p²+O(p) including overlaps. K2 isolates cancellation in two determinant classes. K3 reduces the outstanding equality to five nonzero squares and rules out a uniform p⁻² bound for the remaining mean. Lehmer nonvanishing remains open.",
+        "In genus six exact cancellation would make all 1365 tangent multiplicities equal on each supersingular family. The split branch count gives eight bits of τ(p)/2^14 and determines the E8 incidence counts in E3. Two D4 angular moments extend this to fourteen bits, excluding 16383/16384 of primes in −1 modulo 691·2^14 in relative natural density. Later bits are uniform at fixed dyadic input precisions. J5 separates the branch types on repeated balanced pairs. For large primes P4 extends to most adapted bases by J4, allowing individual vector multiplicities to change. Requiring common vector weights across four specified covers forces uniformity by J1. K1 evaluates the positive exceptional sum 72p²+O(p) including overlaps. K2 isolates cancellation in two determinant classes. K3 reduces the outstanding equality to five nonzero squares and rules out a uniform p⁻² bound for the remaining mean. F1 restores the coordinate boundary. F2–F3 recover the first two digits at 11 with respectively two and six counts, optimal for pointwise linear identities in one pair direction. F4 leaves 11/120 and 1/120 of E1 survivors at those depths and separates the test from fixed lower-weight residues. Lehmer nonvanishing remains open.",
         "On a simple Weil variety with endomorphism algebra the acting quadratic field, the fibre operations of WT1 miss the determinant. On étale cyclic triple-cover Pryms it is the separate lifts of the canonical linear system that supply integral cycles. Open-image transport is established for the Prym lattices in dimensions four and six. For the eightfold lattice W6 uses cyclic subcovers of a reflection cover to reach the whole domain over ℤ[1/210]. W10 removes 5, also on powers of a very general eightfold, and bounds the loss at 7 on the middle lattice by 7⁸. The integral question remains at 2, 3 and 7. For the W10 kernel volume on a very general cover, W13 forces the full 7⁸ loss under integral Hodge correspondences. W17 tests reduced images separately. W20 expresses the optimal exponent by a pairing and a rank modulo 7 on one Jacobian. W22 realizes the resulting Weil lattice away from 2 and 3 by three labels on one smooth fourfold. W23–W25 exhaust the full Hurwitz components for the W9 representation. Both nineteen-point mergers dominate and retain the sharp 7⁸ loss. W26 tests a possible drop on special twenty-point covers with no extra eightfold in the indicated complement. W27–W30 reduce both tests to finitely many possible divisors cut out by section jumps. The extra eightfold needs a jump of at least two on one side. W31 reduces the two ideals to 80 columns on the marked curve. W33 gives the local pure braid classification. W32, W34 and W35 exclude smooth jumps for specified doubled, triangular and crossed limits after boundary saturation. Arbitrary attachments and other products remain unresolved.",
         "R1 bounds the split-prime loss for varying Mordell curves. R2 gives the optimal dimension of the marked subspace satisfying all valuation conditions. Unboundedness of either fixed-curve twist rank or the surviving dimension would suffice for both signatures. Neither premise is proved.",
         "T1 tests stabilization over Q(ζ₉)⁺. T2 and T3 give three-ranks four and five throughout the stated cubic towers. This excludes gaining further generic directions there. Class groups of individual specializations can have other classes.",
@@ -565304,16 +565456,21 @@
             "path": "arithmetic/LEHMER_E8_EXCEPTIONAL.md",
             "sha256": "bb427231b332c5f17e33885c7c635100952ed54879e7ff98198ce1434df9f8c5",
             "locator": "K1–K3, (2), (6)–(11) and the open five-square equality"
+          },
+          {
+            "path": "arithmetic/LEHMER_FIVE_SQUARES.md",
+            "sha256": "924f0b52f80be53a367829e2d5be48092ec3dddb1993705cf28082c425c7eefc",
+            "locator": "F1–F4, (4)–(10) and the uniform exclusion question"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "active_goal",
-        "next_action": "Restrict to primes p ≡ −1 mod (691·2^14) passing (1) of E1. Exclude exact cancellation in the even half-norm sum (2), for example by resolving incidences within the last valuation column of E3. E2 prevents recovering bit fifteen by further fixed dyadic residues of the three measurements and p. In the adapted four-parameter cover, exclude the mean −72/[p(p−1)] on the nonproducts. J1 forces common vector weights to be uniform for four covers. Separate the all-nonzero five-square sum in K3 from −72(p+1)−E/2. Uniform one-sided bounds at the p⁻² scale for the remaining mean fail on every fixed eligible progression."
+        "next_action": "Restrict to primes p ≡ −1 mod (691·2^14) passing (1) of E1. Exclude exact cancellation in the even half-norm sum (2), for example by resolving incidences within the last valuation column of E3. E2 prevents recovering bit fifteen by further fixed dyadic residues of the three measurements and p. In the adapted four-parameter cover, exclude the mean −72/[p(p−1)] on the nonproducts. J1 forces common vector weights to be uniform for four covers. Separate the all-nonzero five-square sum in K3 from −72(p+1)−E/2. Uniform one-sided bounds at the p⁻² scale for the remaining mean fail on every fixed eligible progression. On survivors of the slice tests (5) and (6) of F2, control the signed sum using the actual multiplicities of parallel slices at a precision depending on p. F4 leaves positive density at every fixed depth."
       },
       {
         "id": "VERIFY-ARITH-LEHMER-GEOMETRY",
         "title": "Review the integral and separating-boundary tests",
-        "scope": "Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input. Audit S1–S5, especially the finite model, the scheme of lifts and the excess. Audit D1–D3, including the direction counts, the two Sturm projections and the trace distribution. Audit B1–B4, including the weight-four form, the common coordinates, the two calibrations and the separate variations. Audit E1–E5, especially the two residue types, the evaluation lattice, the four calibrations and the independent changes at every precision. Audit P1–P6, especially the finite twist, sampling variance, signed frames, rank of the octic evaluations and simultaneous weights. Audit J1–J5, including the dyadic chain, Gaussian sections, sign rule, adapted sampling and branch asymmetry. Audit K1–K3, especially the overlap subtraction, vertical correction, determinant fibres, five-square multiplicities and progression law.",
+        "scope": "Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input. Audit S1–S5, especially the finite model, the scheme of lifts and the excess. Audit D1–D3, including the direction counts, the two Sturm projections and the trace distribution. Audit B1–B4, including the weight-four form, the common coordinates, the two calibrations and the separate variations. Audit E1–E5, especially the two residue types, the evaluation lattice, the four calibrations and the independent changes at every precision. Audit P1–P6, especially the finite twist, sampling variance, signed frames, rank of the octic evaluations and simultaneous weights. Audit J1–J5, including the dyadic chain, Gaussian sections, sign rule, adapted sampling and branch asymmetry. Audit K1–K3, especially the overlap subtraction, vertical correction, determinant fibres, five-square multiplicities and progression law. Audit F1–F4, especially the odd-divisor normalization, the two boundary terms, the pointwise rank argument, the joint residual kernel and its lifts. Replay the masks, ranks and shell examples.",
         "topic": "arithmetic",
         "kind": "gap",
         "origin": "internal",
@@ -565359,11 +565516,16 @@
             "path": "arithmetic/LEHMER_E8_EXCEPTIONAL.md",
             "sha256": "bb427231b332c5f17e33885c7c635100952ed54879e7ff98198ce1434df9f8c5",
             "locator": "K1–K3, (2), (6)–(11) and the open five-square equality"
+          },
+          {
+            "path": "arithmetic/LEHMER_FIVE_SQUARES.md",
+            "sha256": "924f0b52f80be53a367829e2d5be48092ec3dddb1993705cf28082c425c7eefc",
+            "locator": "F1–F4, (4)–(10) and the uniform exclusion question"
           }
         ],
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
-        "next_action": "Verify the descent and Lie sequence, both degree-eight arrow calculations and the normalized nonvanishing computation in compact type. Check (3) and (5) over infinitesimal bases and the two uses of Riemann–Roch. Check the four lifts per unit, (5), (9) and the matrix fibre in Swinnerton-Dyer coordinates. Check (3), the precisions in (5), the correction process in (7) and the passage to prime densities. Check (4), the scalar term in (6), the divided changes in (8) and the passage to conditional densities. Replay the p=3 covers and twelfth coefficient. Check (5) and the uniform lower bound used in (6). Check the four rotations, stabilizer approximation and mixed variance. Replay the seven Weyl products, compression table and the 7, 11 and 23 controls."
+        "next_action": "Verify the descent and Lie sequence, both degree-eight arrow calculations and the normalized nonvanishing computation in compact type. Check (3) and (5) over infinitesimal bases and the two uses of Riemann–Roch. Check the four lifts per unit, (5), (9) and the matrix fibre in Swinnerton-Dyer coordinates. Check (3), the precisions in (5), the correction process in (7) and the passage to prime densities. Check (4), the scalar term in (6), the divided changes in (8) and the passage to conditional densities. Replay the p=3 covers and twelfth coefficient. Check (5) and the uniform lower bound used in (6). Check the four rotations, stabilizer approximation and mixed variance. Replay the seven Weyl products, compression table and the 7, 11 and 23 controls. Check (1) of F1 at even indices and the conditioning in (10) of F4. Recompute the 1954-row certificate and both projections at 887."
       },
       {
         "id": "ARITH-WEIL-HOM-OBSTRUCTION",
@@ -569784,6 +569946,24 @@
             "path": "arithmetic/LEHMER_E8_EXCEPTIONAL.md",
             "sha256": "bb427231b332c5f17e33885c7c635100952ed54879e7ff98198ce1434df9f8c5",
             "locator": "K3 following (11), Mangerel, Lemma 2.3, pp. 547–548."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-LEHMER-ELEVEN-REPRESENTATIONS",
+        "title": "Five representations at eleven",
+        "scope": "For h,a,C,D,Δ of weights 4,6,8,10,12 and levels 8,4,2,2,1 respectively, the rational normalized newforms with trivial character have continuous 11-adic representations unramified away from 11 and the level, with trace the prime coefficient and determinant p^(w−1) at good arithmetic Frobenius in weight w.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_FIVE_SQUARES.md",
+            "sha256": "924f0b52f80be53a367829e2d5be48092ec3dddb1993705cf28082c425c7eefc",
+            "locator": "F4, Separating the five representations, Edixhoven Theorem 1 (Deligne) for ℓ=11"
           }
         ],
         "evidence_type": "external_theorem"
@@ -877374,6 +877554,74 @@
         }
       },
       {
+        "id": "RULE-ARITH-LEHMER-FIVE-LIFT",
+        "premises": [
+          "EXT-ARITH-LEHMER-LEVEL-FOUR-THETA",
+          "EXT-ARITH-LEHMER-FOUR-SQUARES",
+          "ARITH-LEHMER-E8-GLUE",
+          "ARITH-LEHMER-E8-EXCEPTIONAL",
+          "ARITH-LEHMER-E8-DETERMINANTS",
+          "ARITH-LEHMER-E8-FIVE-SQUARES"
+        ],
+        "conclusion": "ARITH-LEHMER-FIVE-LIFT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LEHMER_FIVE_SQUARES.md",
+          "sha256": "924f0b52f80be53a367829e2d5be48092ec3dddb1993705cf28082c425c7eefc",
+          "locator": "F1, (1)–(3), the direct Hecke convolution, boundary and full shell count"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LEHMER-FIVE-SLICES",
+        "premises": [
+          "ARITH-LEHMER-FIVE-LIFT"
+        ],
+        "conclusion": "ARITH-LEHMER-FIVE-SLICES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LEHMER_FIVE_SQUARES.md",
+          "sha256": "924f0b52f80be53a367829e2d5be48092ec3dddb1993705cf28082c425c7eefc",
+          "locator": "F2, (4)–(7), direction moments, two residue families and six masks"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LEHMER-FIVE-COST",
+        "premises": [
+          "ARITH-LEHMER-FIVE-SLICES"
+        ],
+        "conclusion": "ARITH-LEHMER-FIVE-COST",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LEHMER_FIVE_SQUARES.md",
+          "sha256": "924f0b52f80be53a367829e2d5be48092ec3dddb1993705cf28082c425c7eefc",
+          "locator": "F3, (8)–(9), the two null vectors, rank certificate and image sizes"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LEHMER-FIVE-INDEPENDENCE",
+        "premises": [
+          "ARITH-LEHMER-FIVE-SLICES",
+          "EXT-ARITH-LEHMER-ELEVEN-REPRESENTATIONS",
+          "EXT-ARITH-LEHMER-CHEBOTAREV",
+          "EXT-ARITH-LEHMER-DELIGNE",
+          "ARITH-LEHMER-BRANCH-FORM",
+          "ARITH-LEHMER-E8-FORMS",
+          "ARITH-LEHMER-E8-FOURTEEN-BITS",
+          "ARITH-LEHMER-E8-EXCEPTIONAL"
+        ],
+        "conclusion": "ARITH-LEHMER-FIVE-INDEPENDENCE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LEHMER_FIVE_SQUARES.md",
+          "sha256": "924f0b52f80be53a367829e2d5be48092ec3dddb1993705cf28082c425c7eefc",
+          "locator": "F4, (10), residual separation, inertia commutators, successive kernels and fibre counts"
+        }
+      },
+      {
         "id": "RULE-COMB-BINARY-COMPLEMENT-MARKER",
         "premises": [
           "COMB-BINARY-MINIMAL-SPANS"
@@ -1029516,6 +1029764,14 @@
               "nodes": [
                 "EXT-ARITH-LEHMER-CHEBOTAREV"
               ]
+            },
+            {
+              "path": "arithmetic/LEHMER_FIVE_SQUARES.md",
+              "locator": "F4, §1, (1.4) and the following proposition, counting Frobenius in the joint quotient.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEHMER-CHEBOTAREV"
+              ]
             }
           ]
         },
@@ -1030574,11 +1030830,12 @@
           "title": "Galois representations and Modular forms",
           "citation": "B. Edixhoven, Luxembourg lectures, 3 July 2018, Theorem 1 (Deligne).",
           "urls": [
-            "https://math.uni.lu/nt/summerschool2018/bas.pdf"
+            "https://math.uni.lu/nt/summerschool2018/bas.pdf",
+            "https://math.uni.lu/nt/summerschool2018/bas.pdf#page=2"
           ],
           "verification": "source_read",
           "resource_type": "lecture_notes",
-          "verification_basis": "Continuous 2-adic representations over the coefficient fields of the normalized newforms of weights 4 and 12 and levels 8 and 1, unramified outside two with the stated arithmetic Frobenius traces and determinants.",
+          "verification_basis": "Continuous 2-adic representations over the coefficient fields of the normalized newforms of weights 4 and 12 and levels 8 and 1, unramified outside two with the stated arithmetic Frobenius traces and determinants. Theorem 1 also applies at 11 to the five normalized rational newforms of F4 with levels powers of two.",
           "uses": [
             {
               "path": "arithmetic/LEHMER_BRANCH_PRECISION.md",
@@ -1030594,6 +1030851,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-LEHMER-E8-REPRESENTATIONS"
+              ]
+            },
+            {
+              "path": "arithmetic/LEHMER_FIVE_SQUARES.md",
+              "locator": "F4, the five rational newforms at 11, Theorem 1.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEHMER-ELEVEN-REPRESENTATIONS"
               ]
             }
           ]
@@ -1031528,6 +1031793,90 @@
               "role": "context",
               "nodes": [
                 "ARITH-LEHMER-E8-FIVE-SQUARES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-LEHMER-PURKAIT",
+          "title": "On Shimura’s decomposition",
+          "citation": "Soma Purkait, arXiv:1205.7086v2, Theorem 2(i)–(ii) and (2).",
+          "urls": [
+            "https://arxiv.org/pdf/1205.7086#page=4"
+          ],
+          "verification": "source_read",
+          "resource_type": "preprint",
+          "verification_basis": "Theorem 2 gives the level-two cusp lift with the divisor character zero at two. F1 also proves the full coefficient identity directly.",
+          "uses": [
+            {
+              "path": "arithmetic/LEHMER_FIVE_SQUARES.md",
+              "locator": "F1, comparison of the t=1 coefficient formula with (1).",
+              "role": "context",
+              "nodes": [
+                "ARITH-LEHMER-FIVE-LIFT"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-LEHMER-BORCHERDS",
+          "title": "Automorphic forms and Lie algebras",
+          "citation": "Richard E. Borcherds, §11, p. 21, weight 13/2 example.",
+          "urls": [
+            "https://math.berkeley.edu/~reb/papers/cdm/cdm.pdf#page=21"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "The plus-space lift uses all divisors and the example has coefficient −56 at four. The present normalization has −24.",
+          "uses": [
+            {
+              "path": "arithmetic/LEHMER_FIVE_SQUARES.md",
+              "locator": "F1, comparison with the plus-space example.",
+              "role": "context",
+              "nodes": [
+                "ARITH-LEHMER-FIVE-LIFT"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-LEHMER-SERRE-ELEVEN",
+          "title": "Une interprétation des congruences relatives à la fonction τ de Ramanujan",
+          "citation": "J.-P. Serre, Séminaire Delange–Pisot–Poitou 1967–68, exp. 13, §§3.5, 4.1–4.3.",
+          "urls": [
+            "https://www.numdam.org/item/SDPP_1967-1968__9_1_A13_0.pdf#page=9"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "The classical variation in progressions and disjointness for distinct primes do not directly treat four other traces at 11.",
+          "uses": [
+            {
+              "path": "arithmetic/LEHMER_FIVE_SQUARES.md",
+              "locator": "Before F4, residual image and progressions.",
+              "role": "context",
+              "nodes": [
+                "ARITH-LEHMER-FIVE-INDEPENDENCE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-LEHMER-DERICKX",
+          "title": "Computing Galois representations and equations for modular curves X_H(ℓ)",
+          "citation": "M. Derickx, M. van Hoeij and J. Zeng, arXiv:1312.6819v2, p. 2 and Corollary 1.2.",
+          "urls": [
+            "https://arxiv.org/pdf/1312.6819#page=2"
+          ],
+          "verification": "source_read",
+          "resource_type": "preprint",
+          "verification_basis": "The discussion preceding Corollary 1.2 explicitly includes 11. No numerical exclusion bound is imported.",
+          "uses": [
+            {
+              "path": "arithmetic/LEHMER_FIVE_SQUARES.md",
+              "locator": "Before F4, prior use of 11 in the Lehmer sieve.",
+              "role": "context",
+              "nodes": [
+                "ARITH-LEHMER-FIVE-INDEPENDENCE"
               ]
             }
           ]
@@ -1413526,6 +1413875,103 @@
           "gaps": [],
           "statements": [],
           "explanation": "Direct shell and graph counts, all vertical choices and nonzero five-square representations at 23."
+        },
+        {
+          "path": "arithmetic/LEHMER_FIVE_SQUARES.md",
+          "sha256": "924f0b52f80be53a367829e2d5be48092ec3dddb1993705cf28082c425c7eefc",
+          "role": "proof",
+          "claims": [
+            "ARITH-LEHMER-FIVE-LIFT",
+            "ARITH-LEHMER-FIVE-SLICES",
+            "ARITH-LEHMER-FIVE-COST",
+            "ARITH-LEHMER-FIVE-INDEPENDENCE"
+          ],
+          "dependencies": [
+            "EXT-ARITH-LEHMER-LEVEL-FOUR-THETA",
+            "EXT-ARITH-LEHMER-FOUR-SQUARES",
+            "ARITH-LEHMER-E8-GLUE",
+            "ARITH-LEHMER-E8-EXCEPTIONAL",
+            "ARITH-LEHMER-E8-DETERMINANTS",
+            "ARITH-LEHMER-E8-FIVE-SQUARES",
+            "EXT-ARITH-LEHMER-ELEVEN-REPRESENTATIONS",
+            "EXT-ARITH-LEHMER-CHEBOTAREV",
+            "EXT-ARITH-LEHMER-DELIGNE",
+            "ARITH-LEHMER-BRANCH-FORM",
+            "ARITH-LEHMER-E8-FORMS",
+            "ARITH-LEHMER-E8-FOURTEEN-BITS"
+          ],
+          "gaps": [
+            "GOAL-ARITH-LEHMER-NONVANISHING",
+            "VERIFY-ARITH-LEHMER-GEOMETRY"
+          ],
+          "statements": [
+            {
+              "locator": "Proposition F1 (Full lift and boundary).",
+              "kind": "proposition",
+              "line": 28,
+              "title": "Proposition F1 (Full lift and boundary).",
+              "nodes": [
+                "ARITH-LEHMER-FIVE-LIFT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem F2 (Unweighted tests).",
+              "kind": "theorem",
+              "line": 139,
+              "title": "Theorem F2 (Unweighted tests).",
+              "nodes": [
+                "ARITH-LEHMER-FIVE-SLICES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem F3 (Optimality for a single pair direction).",
+              "kind": "theorem",
+              "line": 193,
+              "title": "Theorem F3 (Optimality for a single pair direction).",
+              "nodes": [
+                "ARITH-LEHMER-FIVE-COST"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem F4 (Conditional distribution).",
+              "kind": "theorem",
+              "line": 281,
+              "title": "Theorem F4 (Conditional distribution).",
+              "nodes": [
+                "ARITH-LEHMER-FIVE-INDEPENDENCE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question (uniform exclusion).",
+              "kind": "open question",
+              "line": 450,
+              "title": "Open question (uniform exclusion).",
+              "nodes": [
+                "GOAL-ARITH-LEHMER-NONVANISHING"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Harmonic lift, coordinate hyperplanes, two finite slice identities, optimality in the pair-direction model and independent variation at 11."
+        },
+        {
+          "path": "arithmetic/check_lehmer_five_squares.py",
+          "sha256": "09b3cb112f85101ae5e12fe98a7c4a71701f8f650d2091fe34b65b97b87d4162",
+          "role": "evidence",
+          "claims": [
+            "ARITH-LEHMER-FIVE-LIFT",
+            "ARITH-LEHMER-FIVE-SLICES",
+            "ARITH-LEHMER-FIVE-COST",
+            "ARITH-LEHMER-FIVE-INDEPENDENCE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Finite ranks for F3 and mask inclusion for F2. Direct controls for the lift, exceptional correction and residual discriminants."
         },
         {
           "path": "../unpublished/universal-binary-codes/pools.py",
