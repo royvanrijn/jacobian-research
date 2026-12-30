@@ -130827,7 +130827,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
-**Computed obligation progress:** 5 open.
+**Computed obligation progress:** 6 open.
 
 Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.
 
@@ -130855,11 +130855,15 @@ Dimension ten needs 29 fixed primes. They can all be retained indefinitely in a 
 
 Several moving primes give all minors of a uniform binary matrix. A common cutoff allows prescribed edges among the moving vertices for fixed sizes and progressions. A zero moving block gives twice each square corank as a two-Selmer dimension.
 
-Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 32 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.
+Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.
 
 Direct four-vertex Pfaffian checks on one fixed subset per bit obey a dimension-distance obstruction to expansion. Two-term equalities between different readings of the same bit permit expanding check graphs. The degree-four lift after merging gives rate at least 1/4, relative distance above 1/128 and linear-time correction of a fixed fraction with high probability. No efficiency estimate for finding a prescribed message prime.
 
 When the first bit vanishes identically, the next bit reads every binary linear code directly. Every output belongs to the code, and selection by two adjacencies gives uniform words on three quarters of admissible primes. This is optimal for the parity code under selection by rows and fixed congruences.
+
+The dimension-eleven minimum lies between 33 and 35. Length 33 requires an odd word. Below 35 a projective example must have trivial coordinate automorphism group.
+
+With consecutive prime columns in the 431 graph and independently sampled row primes, the threshold for eventual minimality is log₂(4/3)/2. At equality the limiting relative minimum intersection is zero. This uses the imported Dedekind ERH theorem.
 
 ### COMB-PETERSEN-52
 
@@ -131536,6 +131540,90 @@ When the first bit vanishes identically, the next bit reads every binary linear 
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Proposition 4.3 gives a weight proof using the complement marker. The note gives the reduction to Jaffe and a separate covering radius check over 101667 intermediate triples and 454560 pairs. The upper witness is the Chubenko–Kurz matrix, checked on every hyperplane and pair of nonzero words.
+
+### COMB-BINARY-ELEVEN-LOWER
+
+[At least 33 coordinates for a minimal binary code of dimension eleven](combinatorics/BINARY_ELEVEN.md)
+
+**Exact scope:** No even binary [34,12] code containing all ones has distance at least 12. Hence m(11,2)≥33 and every minimal [33,11] has an odd word.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The second and fourth dual counts force a large sum of quadratic characters. Bounding the number of contributing coordinates via the radical excludes all ranks, including repeated columns. Mark the complement and extend by parity.
+
+### COMB-BINARY-ELEVEN-ODD
+
+[The shortest projective example with odd-order symmetry has length 35](combinatorics/BINARY_ELEVEN.md)
+
+**Exact scope:** A minimal binary code of dimension 11 with nonzero distinct columns and a nonidentity odd-order coordinate automorphism has length at least 35. A [35,11,11] code with an order-three action attains this bound.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Split the fixed and moving codes and exhaust the surviving prime orders 3, 5 and 11. The upper witness passes all 2094081 pair tests. Puncturing coordinate 33 gives nine disjoint pairs.
+
+### COMB-BINARY-ELEVEN-CYCLIC
+
+[One puncture of a cyclic \[31,10\] seed still cannot give length 34](combinatorics/BINARY_ELEVEN.md)
+
+**Exact scope:** No minimal binary code of dimension 11 and length at most 34 has a subcode restricting on 30 positions to a once-punctured cyclic binary [31,10] code up to permutation.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The three power graphs each give 209728 orbits of new rows. No four-column cover survives the weight and disjointness tests. No symmetry of the final code is assumed.
+
+### COMB-BINARY-ELEVEN-RIGID
+
+[Every shorter projective candidate must have trivial automorphism group](combinatorics/BINARY_ELEVEN.md)
+
+**Exact scope:** A binary minimal code of dimension 11 and length at most 34 with distinct nonzero columns has trivial coordinate automorphism group.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The odd-order test leaves only a 2-group. Compressing the fixed code and testing all lifts excludes a nonidentity involution. Uses the dimension-seven minimum of Chubenko and Kurz without replaying its classification.
+
+### COMB-BINARY-ELEVEN-REPAIR
+
+[A length-34 matrix with eight disjoint pairs resists every single row and column replacement](combinatorics/BINARY_ELEVEN.md)
+
+**Exact scope:** For the specified binary [34,11,11] code of maximum weight 24, no choice of basis and replacement of one row and one column gives a minimal code of dimension 11.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Enumerate all hyperplanes and replacement columns by linear conditions. The extreme weights force equations on the new row. All 97978 candidates remaining after these equations violate the weight bounds.
+
+### COMB-THETA-PRIME-CODES
+
+[Distance and intersection thresholds for prime columns of the 431 graph](combinatorics/THETA_PRIME_CODES.md)
+
+**Exact scope:** Use the first n primes in P₃ as columns and independent uniform P₁ row primes in (i⁷,(i+1)⁷] from a sufficiently large index. Almost surely along every k/n→R in (0,1), d/n and I/n tend to the lower roots of D₁/₂(δ)=R and D₁/₄(ι)=min(2R,log₂(4/3)). Below half log₂(4/3) the codes are eventually minimal, above it eventually nonminimal. First primes on both sides give limits 1/2 and 1/4 at k=o(√n/log^(3/2)n).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use the uniform parity estimate in both directions, a high moment for sparse messages and a rank-three second-moment bound. Uses the imported Dedekind ERH theorem. The finite check reads 704 edges in both directions and checks all pairs for the first eleven rows.
 
 ### COMB-THETA-POOL-TEN
 
@@ -132622,6 +132710,7 @@ When the first bit vanishes identically, the next bit reads every binary linear 
 - **VERIFY-COMB-CODE-LOCAL-PAIRINGS** (verification; open): Independently check the reference curve and local lifts in (3)–(6), the disappearance of quadratic terms on new left coordinates and the noncircular construction (7).
 - **GAP-COMB-THETA-CONSECUTIVE** (mathematical; open): With the same fixed theta multipliers for a nontrivial code and one fixed eligible residue modulo 1724, does every ordered list of arbitrary finite length occur on consecutive primes of that class?
 - **GAP-COMB-THETA-COMMON-WIDTH-POOL** (mathematical; open): Can 27 fixed primes give exactly 14 factors in every reading at h=9, or are 28 necessary? For h≥11 determine when both minima can hold together and the least pool size at a constant optimal count.
+- **GAP-COMB-BINARY-ELEVEN** (mathematical; open): Is there a minimal binary linear code of dimension 11 and length 33 or 34?
 
 Tracked obligations from the catalogue:
 
@@ -132630,6 +132719,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-COMB-CODE-LOCAL-PAIRINGS — verification; open.** [Independently check the reference curve and local lifts in (3)–(6), the disappearance of quadratic terms on new left coordinates and the noncircular construction (7).](combinatorics/CODE_L_VALUES.md)
 - **GAP-COMB-THETA-CONSECUTIVE — mathematical; open.** [With the same fixed theta multipliers for a nontrivial code and one fixed eligible residue modulo 1724, does every ordered list of arbitrary finite length occur on consecutive primes of that class?](combinatorics/THETA_CONSECUTIVE.md)
 - **GAP-COMB-THETA-COMMON-WIDTH-POOL — mathematical; open.** [Can 27 fixed primes give exactly 14 factors in every reading at h=9, or are 28 necessary? For h≥11 determine when both minima can hold together and the least pool size at a constant optimal count.](combinatorics/THETA_UNIVERSAL_POOLS.md)
+- **GAP-COMB-BINARY-ELEVEN — mathematical; open.** [Is there a minimal binary linear code of dimension 11 and length 33 or 34?](combinatorics/BINARY_ELEVEN.md)
 
 ## Formal verification
 

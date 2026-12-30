@@ -9120,7 +9120,7 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 
 [Topic guide](combinatorics/README.md)
 
-**Computed obligations:** 5 unresolved; 0 resolved within their exact scope.
+**Computed obligations:** 6 unresolved; 0 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -9172,6 +9172,12 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | [Weight proofs for binary minimal lengths in dimensions ten through twelve](../unpublished/universal-binary-codes/main.tex) | proved | proved | For unrestricted binary linear minimal codes, m(10,2)=29, m(11,2)≥32 and m(12,2)≥35. The argument excludes the marked codes needed after removing repetitions, without invoking an ordinary distance table. |
 | [Consequences of ordinary distance exclusions for minimal lengths](../unpublished/universal-binary-codes/main.tex) | proved | proved | Excluding binary linear [41,14,14] codes implies m(13,2)≥40 and m(14,2)≥42. The tabulated inequality d₂(35,17)≤8 implies m(17,2)≥52. The test retains the lower bounds 45 and 47 in dimensions 15 and 16 of Chubenko and Kurz, Table 2. |
 | [The shortest minimal binary code of dimension ten has length 29](combinatorics/THETA_DIMENSION_TEN.md) | proved | proved | m(10,2)=29, equivalently the smallest strong blocking set in PG(9,2) has 29 points. No divisibility assumption is needed. |
+| [At least 33 coordinates for a minimal binary code of dimension eleven](combinatorics/BINARY_ELEVEN.md) | proved | proved | No even binary [34,12] code containing all ones has distance at least 12. Hence m(11,2)≥33 and every minimal [33,11] has an odd word. |
+| [The shortest projective example with odd-order symmetry has length 35](combinatorics/BINARY_ELEVEN.md) | proved | proved | A minimal binary code of dimension 11 with nonzero distinct columns and a nonidentity odd-order coordinate automorphism has length at least 35. A [35,11,11] code with an order-three action attains this bound. |
+| [One puncture of a cyclic [31,10] seed still cannot give length 34](combinatorics/BINARY_ELEVEN.md) | proved | proved | No minimal binary code of dimension 11 and length at most 34 has a subcode restricting on 30 positions to a once-punctured cyclic binary [31,10] code up to permutation. |
+| [Every shorter projective candidate must have trivial automorphism group](combinatorics/BINARY_ELEVEN.md) | proved | proved | A binary minimal code of dimension 11 and length at most 34 with distinct nonzero columns has trivial coordinate automorphism group. |
+| [A length-34 matrix with eight disjoint pairs resists every single row and column replacement](combinatorics/BINARY_ELEVEN.md) | proved | proved | For the specified binary [34,11,11] code of maximum weight 24, no choice of basis and replacement of one row and one column gives a minimal code of dimension 11. |
+| [Distance and intersection thresholds for prime columns of the 431 graph](combinatorics/THETA_PRIME_CODES.md) | proved | proved | Use the first n primes in P₃ as columns and independent uniform P₁ row primes in (i⁷,(i+1)⁷] from a sufficiently large index. Almost surely along every k/n→R in (0,1), d/n and I/n tend to the lower roots of D₁/₂(δ)=R and D₁/₄(ι)=min(2R,log₂(4/3)). Below half log₂(4/3) the codes are eventually minimal, above it eventually nonminimal. First primes on both sides give limits 1/2 and 1/4 at k=o(√n/log^(3/2)n). |
 | [Twenty-nine fixed primes are optimal through dimension ten](combinatorics/THETA_DIMENSION_TEN.md) | proved | proved | N(10)=29 for the level-1724 one-bit matching model with a common moving prime. The explicit pool reads all binary linear codes through dimension ten with at most twenty factors per index. |
 | [A growing family of minimal codes and universal prime pools](combinatorics/THETA_DIMENSION_TEN.md) | proved | proved | For every h>=10 deterministic extension retains the previous prime pool and readings. The lengths start at 29 and 36 and are at most ceil((2h+2)/log2(4/3)) for h>=12, giving asymptotic lower rate log2(4/3)/2. Restricting to old rows and columns recovers the old matrix. |
 | [All bases of any binary matroid from one coefficient bit per subset](combinatorics/THETA_GRAPH.md) | proved | proved | One fixed product of b primes per positive rank b and one fresh prime per label suffice. A b-set is a basis exactly when the coefficient at the combined squarefree product is 2^b modulo 2^(b+1). |
@@ -9256,6 +9262,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently check the reference curve and local lifts in (3)–(6), the disappearance of quadratic terms on new left coordinates and the noncircular construction (7).](combinatorics/CODE_L_VALUES.md) — VERIFY-COMB-CODE-LOCAL-PAIRINGS
 - **mathematical / open:** [With the same fixed theta multipliers for a nontrivial code and one fixed eligible residue modulo 1724, does every ordered list of arbitrary finite length occur on consecutive primes of that class?](combinatorics/THETA_CONSECUTIVE.md) — GAP-COMB-THETA-CONSECUTIVE
 - **mathematical / open:** [Can 27 fixed primes give exactly 14 factors in every reading at h=9, or are 28 necessary? For h≥11 determine when both minima can hold together and the least pool size at a constant optimal count.](combinatorics/THETA_UNIVERSAL_POOLS.md) — GAP-COMB-THETA-COMMON-WIDTH-POOL
+- **mathematical / open:** [Is there a minimal binary linear code of dimension 11 and length 33 or 34?](combinatorics/BINARY_ELEVEN.md) — GAP-COMB-BINARY-ELEVEN
 
 ## Formal verification
 

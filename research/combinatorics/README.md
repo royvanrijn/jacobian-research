@@ -56,6 +56,12 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Weight proofs for binary minimal lengths in dimensions ten through twelve | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
 | Consequences of ordinary distance exclusions for minimal lengths | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
 | The shortest minimal binary code of dimension ten has length 29 | Internal result | proved | [Source](THETA_DIMENSION_TEN.md) |
+| At least 33 coordinates for a minimal binary code of dimension eleven | Internal result | proved | [Source](BINARY_ELEVEN.md) |
+| The shortest projective example with odd-order symmetry has length 35 | Internal result | proved | [Source](BINARY_ELEVEN.md) |
+| One puncture of a cyclic [31,10] seed still cannot give length 34 | Internal result | proved | [Source](BINARY_ELEVEN.md) |
+| Every shorter projective candidate must have trivial automorphism group | Internal result | proved | [Source](BINARY_ELEVEN.md) |
+| A length-34 matrix with eight disjoint pairs resists every single row and column replacement | Internal result | proved | [Source](BINARY_ELEVEN.md) |
+| Distance and intersection thresholds for prime columns of the 431 graph | Internal result | proved | [Source](THETA_PRIME_CODES.md) |
 | Twenty-nine fixed primes are optimal through dimension ten | Internal result | proved | [Source](THETA_DIMENSION_TEN.md) |
 | A growing family of minimal codes and universal prime pools | Internal result | proved | [Source](THETA_DIMENSION_TEN.md) |
 | All bases of any binary matroid from one coefficient bit per subset | Internal result | proved | [Source](THETA_GRAPH.md) |
@@ -133,7 +139,7 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Four binary queries remain optimal under adaptive choice | Internal result | proved | [Source](SPLIT_READINGS.md) |
 | Census of the 374 binary observation kernels | Internal result | proved | [Source](SPLIT_READINGS.md) |
 
-**Computed obligations:** 5 unresolved; 0 resolved within their exact scope.
+**Computed obligations:** 6 unresolved; 0 resolved within their exact scope.
 
 
 Scope limits:
@@ -151,9 +157,11 @@ Scope limits:
 - In the one-moving-prime matching model the optimal pool size is m(h,2) for h>=3 and the optimal number of prime factors per index is 2 ceil(3h/4) for h>=2. Both hold together in dimensions four through eight. At nine and ten the optimal limit costs one extra prime, or the smallest pool costs two extra factors. A constant count requires 16 primes at six and 27 or 28 at nine.
 - Dimension ten needs 29 fixed primes. They can all be retained indefinitely in a family of asymptotic lower rate log2(4/3)/2. This rate concerns length and gives no bound on prime sizes or search time.
 - Several moving primes give all minors of a uniform binary matrix. A common cutoff allows prescribed edges among the moving vertices for fixed sizes and progressions. A zero moving block gives twice each square corank as a two-Selmer dimension.
-- Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 32 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.
+- Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.
 - Direct four-vertex Pfaffian checks on one fixed subset per bit obey a dimension-distance obstruction to expansion. Two-term equalities between different readings of the same bit permit expanding check graphs. The degree-four lift after merging gives rate at least 1/4, relative distance above 1/128 and linear-time correction of a fixed fraction with high probability. No efficiency estimate for finding a prescribed message prime.
 - When the first bit vanishes identically, the next bit reads every binary linear code directly. Every output belongs to the code, and selection by two adjacencies gives uniform words on three quarters of admissible primes. This is optimal for the parity code under selection by rows and fixed congruences.
+- The dimension-eleven minimum lies between 33 and 35. Length 33 requires an odd word. Below 35 a projective example must have trivial coordinate automorphism group.
+- With consecutive prime columns in the 431 graph and independently sampled row primes, the threshold for eventual minimality is log₂(4/3)/2. At equality the limiting relative minimum intersection is zero. This uses the imported Dedekind ERH theorem.
 
 Tracked obligations (computed states):
 
@@ -162,5 +170,6 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently check the reference curve and local lifts in (3)–(6), the disappearance of quadratic terms on new left coordinates and the noncircular construction (7).](CODE_L_VALUES.md) — VERIFY-COMB-CODE-LOCAL-PAIRINGS
 - **mathematical / open:** [With the same fixed theta multipliers for a nontrivial code and one fixed eligible residue modulo 1724, does every ordered list of arbitrary finite length occur on consecutive primes of that class?](THETA_CONSECUTIVE.md) — GAP-COMB-THETA-CONSECUTIVE
 - **mathematical / open:** [Can 27 fixed primes give exactly 14 factors in every reading at h=9, or are 28 necessary? For h≥11 determine when both minima can hold together and the least pool size at a constant optimal count.](THETA_UNIVERSAL_POOLS.md) — GAP-COMB-THETA-COMMON-WIDTH-POOL
+- **mathematical / open:** [Is there a minimal binary linear code of dimension 11 and length 33 or 34?](BINARY_ELEVEN.md) — GAP-COMB-BINARY-ELEVEN
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

@@ -195849,6 +195849,192 @@
           ]
         },
         {
+          "id": "COMB-BINARY-ELEVEN-LOWER",
+          "title": "At least 33 coordinates for a minimal binary code of dimension eleven",
+          "state": "proved",
+          "scope": "No even binary [34,12] code containing all ones has distance at least 12. Hence m(11,2)≥33 and every minimal [33,11] has an odd word.",
+          "canonical_source": "combinatorics/BINARY_ELEVEN.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "The second and fourth dual counts force a large sum of quadratic characters. Bounding the number of contributing coordinates via the radical excludes all ranks, including repeated columns. Mark the complement and extend by parity.",
+          "sources": [
+            {
+              "path": "combinatorics/BINARY_ELEVEN.md",
+              "sha256": "e39bae734d7ec90268937329be1a25dea0fad87a570cce709a8e8930da2cac9d",
+              "locator": "The length obstruction and the partition test at lengths 34 and 35"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Shortest length m(11,2)",
+              "domain": "Binary linear minimal codes of dimension 11, without a divisibility assumption",
+              "sense": "lower",
+              "expression": "33",
+              "units": "coordinates"
+            }
+          ]
+        },
+        {
+          "id": "COMB-BINARY-ELEVEN-ODD",
+          "title": "The shortest projective example with odd-order symmetry has length 35",
+          "state": "proved",
+          "scope": "A minimal binary code of dimension 11 with nonzero distinct columns and a nonidentity odd-order coordinate automorphism has length at least 35. A [35,11,11] code with an order-three action attains this bound.",
+          "canonical_source": "combinatorics/BINARY_ELEVEN.md",
+          "checker": "combinatorics/replay/check_binary_eleven_odd.cpp",
+          "artifact_hash": "sha256:1c7762b09f7e9ac590000e4dc03c8c8d80909d598633425969878cf8d11ad498",
+          "evidence": [
+            "combinatorics/replay/check_binary_eleven_odd.cpp"
+          ],
+          "proof_type": "written with exhaustive computation",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Split the fixed and moving codes and exhaust the surviving prime orders 3, 5 and 11. The upper witness passes all 2094081 pair tests. Puncturing coordinate 33 gives nine disjoint pairs.",
+          "sources": [
+            {
+              "path": "combinatorics/BINARY_ELEVEN.md",
+              "sha256": "e39bae734d7ec90268937329be1a25dea0fad87a570cce709a8e8930da2cac9d",
+              "locator": "The shortest example with an odd-order symmetry has length 35"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Shortest length m(11,2)",
+              "domain": "Binary linear minimal codes of dimension 11, without a divisibility assumption",
+              "sense": "upper",
+              "expression": "35",
+              "units": "coordinates"
+            }
+          ]
+        },
+        {
+          "id": "COMB-BINARY-ELEVEN-CYCLIC",
+          "title": "One puncture of a cyclic [31,10] seed still cannot give length 34",
+          "state": "proved",
+          "scope": "No minimal binary code of dimension 11 and length at most 34 has a subcode restricting on 30 positions to a once-punctured cyclic binary [31,10] code up to permutation.",
+          "canonical_source": "combinatorics/BINARY_ELEVEN.md",
+          "checker": "combinatorics/replay/check_binary_eleven_cyclic.cpp",
+          "artifact_hash": "sha256:b8c6dd6ebaedbf22dd8763d1acf7241bd60dccdc38cbd8f7e9e1f92756027ab5",
+          "evidence": [
+            "combinatorics/replay/check_binary_eleven_cyclic.cpp"
+          ],
+          "proof_type": "written with exhaustive computation",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "The three power graphs each give 209728 orbits of new rows. No four-column cover survives the weight and disjointness tests. No symmetry of the final code is assumed.",
+          "sources": [
+            {
+              "path": "combinatorics/BINARY_ELEVEN.md",
+              "sha256": "e39bae734d7ec90268937329be1a25dea0fad87a570cce709a8e8930da2cac9d",
+              "locator": "A punctured cyclic obstruction"
+            }
+          ]
+        },
+        {
+          "id": "COMB-BINARY-ELEVEN-RIGID",
+          "title": "Every shorter projective candidate must have trivial automorphism group",
+          "state": "proved",
+          "scope": "A binary minimal code of dimension 11 and length at most 34 with distinct nonzero columns has trivial coordinate automorphism group.",
+          "canonical_source": "combinatorics/BINARY_ELEVEN.md",
+          "checker": "combinatorics/replay/check_binary_involutions.cpp",
+          "artifact_hash": "sha256:e49ad711ff7d8a5f65f81af87cd098c939e7b207d2fd2a04662228f383ca77e6",
+          "evidence": [
+            "combinatorics/replay/check_binary_involutions.cpp",
+            "combinatorics/replay/check_binary_eleven_odd.cpp"
+          ],
+          "proof_type": "written with exhaustive computation",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "The odd-order test leaves only a 2-group. Compressing the fixed code and testing all lifts excludes a nonidentity involution. Uses the dimension-seven minimum of Chubenko and Kurz without replaying its classification.",
+          "sources": [
+            {
+              "path": "combinatorics/BINARY_ELEVEN.md",
+              "sha256": "e39bae734d7ec90268937329be1a25dea0fad87a570cce709a8e8930da2cac9d",
+              "locator": "Involutions on the coordinates and the elementary odd-prime reduction"
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "combinatorics/replay/check_binary_eleven_odd.cpp",
+              "sha256": "1c7762b09f7e9ac590000e4dc03c8c8d80909d598633425969878cf8d11ad498"
+            }
+          ]
+        },
+        {
+          "id": "COMB-BINARY-ELEVEN-REPAIR",
+          "title": "A length-34 matrix with eight disjoint pairs resists every single row and column replacement",
+          "state": "proved",
+          "scope": "For the specified binary [34,11,11] code of maximum weight 24, no choice of basis and replacement of one row and one column gives a minimal code of dimension 11.",
+          "canonical_source": "combinatorics/BINARY_ELEVEN.md",
+          "checker": "combinatorics/replay/check_binary_eleven_repair.py",
+          "artifact_hash": "sha256:5e85718196a1289166141e287302f14c7e269cee1ddf30e8c4a9c22fb476657b",
+          "evidence": [
+            "combinatorics/replay/check_binary_eleven_repair.py"
+          ],
+          "proof_type": "written with exhaustive computation",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Enumerate all hyperplanes and replacement columns by linear conditions. The extreme weights force equations on the new row. All 97978 candidates remaining after these equations violate the weight bounds.",
+          "sources": [
+            {
+              "path": "combinatorics/BINARY_ELEVEN.md",
+              "sha256": "e39bae734d7ec90268937329be1a25dea0fad87a570cce709a8e8930da2cac9d",
+              "locator": "A direct length-34 search and a test for replacing rows"
+            }
+          ]
+        },
+        {
+          "id": "COMB-THETA-PRIME-CODES",
+          "title": "Distance and intersection thresholds for prime columns of the 431 graph",
+          "state": "proved",
+          "scope": "Use the first n primes in P₃ as columns and independent uniform P₁ row primes in (i⁷,(i+1)⁷] from a sufficiently large index. Almost surely along every k/n→R in (0,1), d/n and I/n tend to the lower roots of D₁/₂(δ)=R and D₁/₄(ι)=min(2R,log₂(4/3)). Below half log₂(4/3) the codes are eventually minimal, above it eventually nonminimal. First primes on both sides give limits 1/2 and 1/4 at k=o(√n/log^(3/2)n).",
+          "canonical_source": "combinatorics/THETA_PRIME_CODES.md",
+          "checker": "combinatorics/replay/check_theta_prime_codes.py",
+          "artifact_hash": "sha256:3792eef14581666c15d63de6152078777dd8536b7f8b9ee7701f93ee2a76f5a5",
+          "evidence": [
+            "combinatorics/replay/check_theta_prime_codes.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py"
+          ],
+          "proof_type": "written with finite examples",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Use the uniform parity estimate in both directions, a high moment for sparse messages and a rank-three second-moment bound. Uses the imported Dedekind ERH theorem. The finite check reads 704 edges in both directions and checks all pairs for the first eleven rows.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_PRIME_CODES.md",
+              "sha256": "a19bce925ce4555de527ba18f216e97f3696103e4ae56ce8c9773e5f401da89b",
+              "locator": "Prefix theorem, deterministic prefixes and matching upper bounds"
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+              "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15"
+            }
+          ]
+        },
+        {
           "checker": "combinatorics/replay/check_theta_ten.py",
           "artifact_hash": "sha256:b0a232544a60f164932e75bd205419fb3d01c656b4e36a7865125f70a189c971",
           "independent_replay": false,
@@ -198394,6 +198580,12 @@
           "kind": "mathematical",
           "question": "Can 27 fixed primes give exactly 14 factors in every reading at h=9, or are 28 necessary? For h≥11 determine when both minima can hold together and the least pool size at a constant optimal count.",
           "source": "combinatorics/THETA_UNIVERSAL_POOLS.md"
+        },
+        {
+          "node": "GAP-COMB-BINARY-ELEVEN",
+          "kind": "mathematical",
+          "question": "Is there a minimal binary linear code of dimension 11 and length 33 or 34?",
+          "source": "combinatorics/BINARY_ELEVEN.md"
         }
       ],
       "gap_ids": [
@@ -198401,7 +198593,8 @@
         "GAP-COMB-CODE-LINEAR-CUBE",
         "VERIFY-COMB-CODE-LOCAL-PAIRINGS",
         "GAP-COMB-THETA-CONSECUTIVE",
-        "GAP-COMB-THETA-COMMON-WIDTH-POOL"
+        "GAP-COMB-THETA-COMMON-WIDTH-POOL",
+        "GAP-COMB-BINARY-ELEVEN"
       ],
       "scope_notes": [
         "Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.",
@@ -198417,9 +198610,11 @@
         "In the one-moving-prime matching model the optimal pool size is m(h,2) for h>=3 and the optimal number of prime factors per index is 2 ceil(3h/4) for h>=2. Both hold together in dimensions four through eight. At nine and ten the optimal limit costs one extra prime, or the smallest pool costs two extra factors. A constant count requires 16 primes at six and 27 or 28 at nine.",
         "Dimension ten needs 29 fixed primes. They can all be retained indefinitely in a family of asymptotic lower rate log2(4/3)/2. This rate concerns length and gives no bound on prime sizes or search time.",
         "Several moving primes give all minors of a uniform binary matrix. A common cutoff allows prescribed edges among the moving vertices for fixed sizes and progressions. A zero moving block gives twice each square corank as a two-Selmer dimension.",
-        "Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 32 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.",
+        "Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.",
         "Direct four-vertex Pfaffian checks on one fixed subset per bit obey a dimension-distance obstruction to expansion. Two-term equalities between different readings of the same bit permit expanding check graphs. The degree-four lift after merging gives rate at least 1/4, relative distance above 1/128 and linear-time correction of a fixed fraction with high probability. No efficiency estimate for finding a prescribed message prime.",
-        "When the first bit vanishes identically, the next bit reads every binary linear code directly. Every output belongs to the code, and selection by two adjacencies gives uniform words on three quarters of admissible primes. This is optimal for the parity code under selection by rows and fixed congruences."
+        "When the first bit vanishes identically, the next bit reads every binary linear code directly. Every output belongs to the code, and selection by two adjacencies gives uniform words on three quarters of admissible primes. This is optimal for the parity code under selection by rows and fixed congruences.",
+        "The dimension-eleven minimum lies between 33 and 35. Length 33 requires an odd word. Below 35 a projective example must have trivial coordinate automorphism group.",
+        "With consecutive prime columns in the 431 graph and independently sampled row primes, the threshold for eventual minimality is log₂(4/3)/2. At equality the limiting relative minimum intersection is zero. This uses the imported Dedekind ERH theorem."
       ]
     },
     {
@@ -570508,6 +570703,44 @@
         ],
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_goal"
+      },
+      {
+        "id": "EXT-COMB-MINIMAL-SEVEN",
+        "title": "The shortest minimal binary code in dimension seven",
+        "scope": "Chubenko and Kurz, Divisible minimal codes, §4, Table 2 and page 13 of v3, give m(7,2)=20 by enumeration.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/BINARY_ELEVEN.md",
+            "sha256": "e39bae734d7ec90268937329be1a25dea0fad87a570cce709a8e8930da2cac9d",
+            "locator": "Involution reduction using Chubenko and Kurz, §4, m(7,2)=20"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "GAP-COMB-BINARY-ELEVEN",
+        "title": "A shorter minimal binary code in dimension eleven",
+        "scope": "Is there a minimal binary linear code of dimension 11 and length 33 or 34?",
+        "topic": "combinatorics",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "sources": [
+          {
+            "path": "combinatorics/BINARY_ELEVEN.md",
+            "sha256": "e39bae734d7ec90268937329be1a25dea0fad87a570cce709a8e8930da2cac9d",
+            "locator": "A direct test at the two remaining lengths"
+          }
+        ],
+        "next_action": "Seek a binary code containing all ones of dimension 12, distance at least 11 and length 34 or 35, excluding partitions of its positions by three nonzero words."
       }
     ],
     "implications": [
@@ -878744,6 +878977,101 @@
           "locator": "Section 3.3, affine, equation (3.4) and parity example"
         },
         "assessment": "Wedging with a new vertex preserves precisely the relations of the columns. For a prescribed shift, compare the insertion of an auxiliary prime on the common classes before and after the other twists. Two choices with the same row and different changes give the requested constants, even at repeated columns."
+      },
+      {
+        "id": "RULE-COMB-BINARY-ELEVEN-LOWER",
+        "premises": [
+          "COMB-BINARY-COMPLEMENT-MARKER"
+        ],
+        "conclusion": "COMB-BINARY-ELEVEN-LOWER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/BINARY_ELEVEN.md",
+          "sha256": "e39bae734d7ec90268937329be1a25dea0fad87a570cce709a8e8930da2cac9d",
+          "locator": "The length obstruction and the partition test at lengths 34 and 35"
+        },
+        "assessment": "The second and fourth dual counts force a large sum of quadratic characters. Bounding the number of contributing coordinates via the radical excludes all ranks, including repeated columns. Mark the complement and extend by parity."
+      },
+      {
+        "id": "RULE-COMB-BINARY-ELEVEN-ODD",
+        "premises": [
+          "COMB-BINARY-ELEVEN-LOWER",
+          "COMB-BINARY-MINIMAL-SPANS"
+        ],
+        "conclusion": "COMB-BINARY-ELEVEN-ODD",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/BINARY_ELEVEN.md",
+          "sha256": "e39bae734d7ec90268937329be1a25dea0fad87a570cce709a8e8930da2cac9d",
+          "locator": "The shortest example with an odd-order symmetry has length 35"
+        },
+        "assessment": "Split the fixed and moving codes and exhaust the surviving prime orders 3, 5 and 11. The upper witness passes all 2094081 pair tests. Puncturing coordinate 33 gives nine disjoint pairs."
+      },
+      {
+        "id": "RULE-COMB-BINARY-ELEVEN-CYCLIC",
+        "premises": [
+          "COMB-BINARY-MINIMAL-SPANS"
+        ],
+        "conclusion": "COMB-BINARY-ELEVEN-CYCLIC",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/BINARY_ELEVEN.md",
+          "sha256": "e39bae734d7ec90268937329be1a25dea0fad87a570cce709a8e8930da2cac9d",
+          "locator": "A punctured cyclic obstruction"
+        },
+        "assessment": "The three power graphs each give 209728 orbits of new rows. No four-column cover survives the weight and disjointness tests. No symmetry of the final code is assumed."
+      },
+      {
+        "id": "RULE-COMB-BINARY-ELEVEN-RIGID",
+        "premises": [
+          "COMB-BINARY-ELEVEN-ODD",
+          "COMB-BINARY-MINIMAL-SPANS",
+          "EXT-COMB-MINIMAL-SEVEN"
+        ],
+        "conclusion": "COMB-BINARY-ELEVEN-RIGID",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/BINARY_ELEVEN.md",
+          "sha256": "e39bae734d7ec90268937329be1a25dea0fad87a570cce709a8e8930da2cac9d",
+          "locator": "Involutions on the coordinates and the elementary odd-prime reduction"
+        },
+        "assessment": "The odd-order test leaves only a 2-group. Compressing the fixed code and testing all lifts excludes a nonidentity involution. Uses the dimension-seven minimum of Chubenko and Kurz without replaying its classification."
+      },
+      {
+        "id": "RULE-COMB-BINARY-ELEVEN-REPAIR",
+        "premises": [
+          "COMB-BINARY-MINIMAL-SPANS"
+        ],
+        "conclusion": "COMB-BINARY-ELEVEN-REPAIR",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/BINARY_ELEVEN.md",
+          "sha256": "e39bae734d7ec90268937329be1a25dea0fad87a570cce709a8e8930da2cac9d",
+          "locator": "A direct length-34 search and a test for replacing rows"
+        },
+        "assessment": "Enumerate all hyperplanes and replacement columns by linear conditions. The extreme weights force equations on the new row. All 97978 candidates remaining after these equations violate the weight bounds."
+      },
+      {
+        "id": "RULE-COMB-THETA-PRIME-CODES",
+        "premises": [
+          "COMB-THETA-UNIFORM-COUNTS",
+          "ARITH-HECKE-RADO-SELMER",
+          "COMB-THETA-RADO"
+        ],
+        "conclusion": "COMB-THETA-PRIME-CODES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_PRIME_CODES.md",
+          "sha256": "a19bce925ce4555de527ba18f216e97f3696103e4ae56ce8c9773e5f401da89b",
+          "locator": "Prefix theorem, deterministic prefixes and matching upper bounds"
+        },
+        "assessment": "Use the uniform parity estimate in both directions, a high moment for sparse messages and a rank-three second-moment bound. Uses the imported Dedekind ERH theorem. The finite check reads 704 edges in both directions and checks all pairs for the first eleven rows."
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1008779,6 +1009107,14 @@
               "nodes": [
                 "COMB-THETA-NESTED-POOLS"
               ]
+            },
+            {
+              "path": "combinatorics/THETA_PRIME_CODES.md",
+              "locator": "Theorem 2.11 on page 5, classical binary existence rate",
+              "role": "context",
+              "nodes": [
+                "COMB-THETA-PRIME-CODES"
+              ]
             }
           ]
         },
@@ -1032047,7 +1032383,8 @@
             "https://arxiv.org/abs/2312.00885",
             "https://arxiv.org/abs/2312.00885v3",
             "https://arxiv.org/html/2312.00885v3#S4",
-            "https://arxiv.org/pdf/2312.00885v3#page=17"
+            "https://arxiv.org/pdf/2312.00885v3#page=17",
+            "https://arxiv.org/pdf/2312.00885v3#page=13"
           ],
           "local_sources": [],
           "verification": "source_read",
@@ -1032072,6 +1032409,24 @@
               "role": "context",
               "nodes": [
                 "COMB-BINARY-MINIMAL-TEN"
+              ]
+            },
+            {
+              "path": "combinatorics/BINARY_ELEVEN.md",
+              "locator": "Section 4 and Table 2, the interval 31–35 and comparison with inverse projection and generalized circulant searches",
+              "role": "context",
+              "nodes": [
+                "COMB-BINARY-ELEVEN-LOWER",
+                "COMB-BINARY-ELEVEN-ODD"
+              ]
+            },
+            {
+              "path": "combinatorics/BINARY_ELEVEN.md",
+              "locator": "Section 4, Table 2 and page 13 of v3 on the dimension-seven minimum",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-COMB-MINIMAL-SEVEN",
+                "COMB-BINARY-ELEVEN-RIGID"
               ]
             }
           ]
@@ -1032856,6 +1033211,32 @@
           "resource_type": "paper",
           "verification": "source_read",
           "verification_basis": "Inspected the Bessel transform, Petersson factors and positive-sign formula. The extra small-argument saving follows from the power series."
+        },
+        {
+          "id": "REF-COMB-PUNCTURED-LOW-BIAS",
+          "title": "Punctured Low-Bias Codes Behave Like Random Linear Codes",
+          "citation": "Venkatesan Guruswami and Jonathan Mosheiff, Discrete Analysis 2024:4, arXiv:2109.11725.",
+          "identifiers": {
+            "arxiv": "2109.11725"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2109.11725#page=6"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read Definition 2.1 and Theorem 1 on independent coordinate sampling and low-bias hypotheses for monotone row-symmetric local properties. The prime construction fixes the columns and samples rows independently from different intervals.",
+          "uses": [
+            {
+              "path": "combinatorics/THETA_PRIME_CODES.md",
+              "locator": "Prefix theorem, comparison with Definition 2.1 and Theorem 1",
+              "role": "context",
+              "nodes": [
+                "COMB-THETA-PRIME-CODES"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1415673,6 +1416054,166 @@
           "gaps": [],
           "explanation": "Finite binary model for the affine law and PARI/GP two-descent on the parity example using bridge.gp.",
           "statements": []
+        },
+        {
+          "path": "combinatorics/BINARY_ELEVEN.md",
+          "sha256": "e39bae734d7ec90268937329be1a25dea0fad87a570cce709a8e8930da2cac9d",
+          "claims": [
+            "COMB-BINARY-ELEVEN-LOWER",
+            "COMB-BINARY-ELEVEN-ODD",
+            "COMB-BINARY-ELEVEN-RIGID",
+            "COMB-BINARY-ELEVEN-CYCLIC",
+            "COMB-BINARY-ELEVEN-REPAIR"
+          ],
+          "dependencies": [
+            "COMB-BINARY-MINIMAL-SPANS",
+            "COMB-BINARY-COMPLEMENT-MARKER",
+            "EXT-COMB-MINIMAL-SEVEN"
+          ],
+          "gaps": [
+            "GAP-COMB-BINARY-ELEVEN"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem (Length and parity).",
+              "kind": "theorem",
+              "line": 23,
+              "title": "Theorem (Length and parity).",
+              "nodes": [
+                "COMB-BINARY-ELEVEN-LOWER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Odd-order symmetry).",
+              "kind": "proposition",
+              "line": 121,
+              "title": "Proposition (Odd-order symmetry).",
+              "nodes": [
+                "COMB-BINARY-ELEVEN-ODD"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Trivial automorphism group below length 35).",
+              "kind": "theorem",
+              "line": 352,
+              "title": "Theorem (Trivial automorphism group below length 35).",
+              "nodes": [
+                "COMB-BINARY-ELEVEN-RIGID"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Punctured cyclic seeds).",
+              "kind": "proposition",
+              "line": 573,
+              "title": "Proposition (Punctured cyclic seeds).",
+              "nodes": [
+                "COMB-BINARY-ELEVEN-CYCLIC"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Row and column replacement).",
+              "kind": "proposition",
+              "line": 659,
+              "title": "Proposition (Row and column replacement).",
+              "nodes": [
+                "COMB-BINARY-ELEVEN-REPAIR"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "role": "proof",
+          "explanation": "Quadratic weight obstruction, explicit upper witness, prime-order automorphisms and exclusions for punctured cyclic seeds and a direct length-34 candidate."
+        },
+        {
+          "path": "combinatorics/THETA_PRIME_CODES.md",
+          "sha256": "a19bce925ce4555de527ba18f216e97f3696103e4ae56ce8c9773e5f401da89b",
+          "claims": [
+            "COMB-THETA-PRIME-CODES"
+          ],
+          "dependencies": [
+            "COMB-THETA-UNIFORM-COUNTS",
+            "ARITH-HECKE-RADO-SELMER",
+            "COMB-THETA-RADO"
+          ],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Theorem (Distance and intersection limits).",
+              "kind": "theorem",
+              "line": 39,
+              "title": "Theorem (Distance and intersection limits).",
+              "nodes": [
+                "COMB-THETA-PRIME-CODES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "role": "proof",
+          "explanation": "Consecutive column primes with sparse and dense message estimates, matching second moments and a finite rectangle."
+        },
+        {
+          "path": "combinatorics/replay/check_binary_eleven_odd.cpp",
+          "sha256": "1c7762b09f7e9ac590000e4dc03c8c8d80909d598633425969878cf8d11ad498",
+          "claims": [],
+          "dependencies": [
+            "COMB-BINARY-ELEVEN-ODD"
+          ],
+          "gaps": [],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "Exhaust the surviving odd-prime cycle types and check the positive and punctured controls."
+        },
+        {
+          "path": "combinatorics/replay/check_binary_eleven_cyclic.cpp",
+          "sha256": "b8c6dd6ebaedbf22dd8763d1acf7241bd60dccdc38cbd8f7e9e1f92756027ab5",
+          "claims": [],
+          "dependencies": [
+            "COMB-BINARY-ELEVEN-CYCLIC"
+          ],
+          "gaps": [],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "Check all three punctured power graphs by orbit and four-column coverage."
+        },
+        {
+          "path": "combinatorics/replay/check_binary_involutions.cpp",
+          "sha256": "e49ad711ff7d8a5f65f81af87cd098c939e7b207d2fd2a04662228f383ca77e6",
+          "claims": [],
+          "dependencies": [
+            "COMB-BINARY-ELEVEN-RIGID"
+          ],
+          "gaps": [],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "Generate compressed fixed codes and test lift labels modulo coordinate swaps."
+        },
+        {
+          "path": "combinatorics/replay/check_binary_eleven_repair.py",
+          "sha256": "5e85718196a1289166141e287302f14c7e269cee1ddf30e8c4a9c22fb476657b",
+          "claims": [],
+          "dependencies": [
+            "COMB-BINARY-ELEVEN-REPAIR"
+          ],
+          "gaps": [],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "Test every basis hyperplane and single replacement column, then all possible new rows modulo the retained ten."
+        },
+        {
+          "path": "combinatorics/replay/check_theta_prime_codes.py",
+          "sha256": "3792eef14581666c15d63de6152078777dd8536b7f8b9ee7701f93ee2a76f5a5",
+          "claims": [],
+          "dependencies": [
+            "COMB-THETA-PRIME-CODES"
+          ],
+          "gaps": [],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "Generate the first 11 by 64 rectangle of the 431 graph and check each message and pair."
         }
       ]
     },
