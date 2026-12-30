@@ -24,7 +24,10 @@ following cases.
 
 At \(u=2,\rho=2,n(L)=-14\) the [integral orbit test](#an-integral-orbit-test-at-trace-minus-fourteen)
 also gives detection whenever the lower left entry of the plane
-isometry vanishes or has Laurent span at most three.
+isometry vanishes or has Laurent span at most six. The
+[image obstruction](FOUR_BRAID_BURAU_IMAGE.md) rules out the
+exceptional sign, and the [coefficient bound](FOUR_BRAID_SPAN_SIX.md)
+classifies the next two spans.
 
 The geometric case includes disjoint arcs, arcs with disjoint interiors and one
 common endpoint, and arcs with four distinct endpoints and one
@@ -500,7 +503,10 @@ possible extra denominator from \(S^{-1}\) is \(1+t\) and
 **Criterion.** The two arcs intersect once in minimal position if
 and only if \(R\) belongs projectively to \(\langle Y,Z\rangle\).
 In that case both closures are unknots. This holds in particular
-if \(R_{21}=0\) or its Laurent span is at most three.
+if \(R_{21}=0\) or its Laurent span is at most six for an actual braid.
+The proof below treats spans through four, with the last exclusion
+by the [image obstruction](FOUR_BRAID_BURAU_IMAGE.md).
+[Spans five and six](FOUR_BRAID_SPAN_SIX.md) use the same obstruction.
 
 Indeed one intersection gives (6) with \(b=2\). The proof of
 (14)–(15) and the phase correction then give simultaneous braid
@@ -614,10 +620,14 @@ integral isometry of determinant \(t^{-6}\) fixing \(q\), and
 \(-1\) as the model. With \(N=N(L_0)\), all determinants, the
 weighted Jones traces and (4), (5), (7) hold by simultaneous
 conjugation. Yet no braid centralizing \(B\) conjugates the model
-to \(M_*\), by uniqueness and the failed test. This is an example
-in the integral matrix group only. We have no braid realizing
-\(M_*\), and failure of simultaneous conjugacy does not decide
-whether \(M_*\) itself is in the Burau image.
+to \(M_*\), by uniqueness and the failed test. In fact **no braid realizes \(M_*\)**.
+The [two fold comparisons](FOUR_BRAID_BURAU_IMAGE.md#comparing-the-fold-at-even-orders)
+exclude the entire sign family including all left and right powers
+of \(Y\) and admissible scalars. At \(-1\) the sign block contributes
+a folded shear of exponent 49, but at \(t=-\exp(2\pi i/10)\)
+its braid lift contributes just one. This proves detection at span
+four. In contrast the [simultaneous finite tests](FOUR_BRAID_FINITE_IMAGES.md#the-sign-family-passes-every-finite-first-order-test)
+all pass, even with first derivatives.
 
 ## Remaining obligation
 
@@ -627,9 +637,12 @@ two images. For general \(\rho\) it remains to recognize which
 such triples come from a braid, or to obtain a different obstruction
 to an essential change. In particular with \(|u|=2,\rho=2\),
 a monomial equivariant intersection with cancellation need not be
-covered by the parity proof. In the orbit test the first
-possible failure has span four and the sign \(E ZY^{\pm1}Z E\). Configurations beyond (6) at larger
-\(\rho\) also remain. None of these arguments moves an arbitrary
+covered by the parity proof. At trace \(-14\) the lower left
+entry must now have span at least seven in a counterexample.
+Higher span isometries outside the word group remain, including
+the image question for \(E ZY^{45}Z E\) with diagonal adjustments.
+Configurations beyond (6) at larger \(\rho\) also remain.
+None of these arguments moves an arbitrary
 unknotting disk into a four-braid diagram.
 
 ## Exact checks

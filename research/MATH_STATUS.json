@@ -99069,7 +99069,7 @@
           "id": "JONES-FOUR-BRAID-TRACE-MINUS-FOURTEEN-ORBIT",
           "title": "An integral orbit test at folded trace minus fourteen",
           "state": "proved",
-          "scope": "For unit-Jones knot neighbors at u=2, ρ=2 and n(L)=−14 the normalized plane isometry R belongs projectively to ⟨Y,Z⟩ exactly when the crossing arcs meet once in minimal position. Membership gives two unknots and holds for R₂₁ zero or of span at most three. At span four only the sign E ZY^±1 Z E up to diagonal powers and scalar can fail. The integral matrix example with this sign has no simultaneous braid conjugator. Its realization as a braid is unknown.",
+          "scope": "For unit-Jones knot neighbors at u=2, ρ=2 and n(L)=−14 the normalized plane isometry R belongs projectively to ⟨Y,Z⟩ exactly when the crossing arcs meet once in minimal position. Membership gives two unknots and holds for R₂₁ zero or of span at most three. At span four only the sign E ZY^±1 Z E up to diagonal powers and scalar can fail. The integral matrix example with this sign has no simultaneous braid conjugator.",
           "canonical_source": "jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md",
           "checker": "jones-unknot/verify_four_braid_arcs.py",
           "artifact_hash": "sha256:b8d0b6b9d4eb815be4243a2aa0f0b98848f5221e813193efe975a02a14b5beed",
@@ -99079,9 +99079,63 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Internal symbolic checks in Python 3.12.3 with SymPy 1.14.0. The geometric criterion uses generic faithfulness from Bharathram, Birman and Brendle v2. The matrix example makes no braid image claim.",
+          "verification_note": "Internal symbolic checks in Python 3.12.3 with SymPy 1.14.0. The geometric criterion uses generic faithfulness from Bharathram, Birman and Brendle v2. Braid realization and the resulting span bound are treated separately.",
           "dependency_coverage": "partial",
-          "graph_scope_note": "For unit-Jones knot neighbors at u=2, ρ=2 and n(L)=−14 the normalized plane isometry R belongs projectively to ⟨Y,Z⟩ exactly when the crossing arcs meet once in minimal position. Membership gives two unknots and holds for R₂₁ zero or of span at most three. At span four only the sign E ZY^±1 Z E up to diagonal powers and scalar can fail. The integral matrix example with this sign has no simultaneous braid conjugator. Its realization as a braid is unknown."
+          "graph_scope_note": "For unit-Jones knot neighbors at u=2, ρ=2 and n(L)=−14 the normalized plane isometry R belongs projectively to ⟨Y,Z⟩ exactly when the crossing arcs meet once in minimal position. Membership gives two unknots and holds for R₂₁ zero or of span at most three. At span four only the sign E ZY^±1 Z E up to diagonal powers and scalar can fail. The integral matrix example with this sign has no simultaneous braid conjugator."
+        },
+        {
+          "id": "JONES-FOUR-BRAID-BURAU-IMAGE",
+          "title": "The exceptional sign is outside the four-strand Burau image",
+          "state": "proved",
+          "scope": "For R a word in Y, −Z, F=E ZY Z E and (−t)I, realization of U(R)M(L₀)U(R)⁻¹ by a four-braid forces the F exponent sum divisible by 15. For R=(−t)ʰYᵃFᵏYʲ it forces 45 | k. In particular M_* is outside the image and M_*M(L₀)⁻¹ is outside the folding kernel image.",
+          "canonical_source": "jones-unknot/FOUR_BRAID_BURAU_IMAGE.md",
+          "checker": "jones-unknot/verify_four_braid_image.py",
+          "artifact_hash": "sha256:cbcb1db34574009bde393d34a3fad3e44aad701550a88ce86c2da4053ff94119",
+          "evidence": [],
+          "proof_type": "written proof with symbolic controls",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal exact checks in Python 3.12.3 with SymPy 1.14.0. Uses the specialized kernel and discrete image theorems. No generic faithfulness is needed.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For R a word in Y, −Z, F=E ZY Z E and (−t)I, realization of U(R)M(L₀)U(R)⁻¹ by a four-braid forces the F exponent sum divisible by 15. For R=(−t)ʰYᵃFᵏYʲ it forces 45 | k. In particular M_* is outside the image and M_*M(L₀)⁻¹ is outside the folding kernel image."
+        },
+        {
+          "id": "JONES-FOUR-BRAID-FINITE-IMAGES",
+          "title": "Simultaneous finite-field values and first derivatives in the folding kernel",
+          "state": "proved",
+          "scope": "For determinant-one integral Laurent Burau isometries, deleting all tests at ord(−t)≥5 leaves simultaneous membership in ⟨M(x),M(y)⟩ at finite-field values and first jets unchanged. For R a word in Y, F=E ZY Z E and (−t)I, every such finite list admits a common word for the difference from the model with matched fold, including M_*M(L₀)⁻¹. The word can depend on the list.",
+          "canonical_source": "jones-unknot/FOUR_BRAID_FINITE_IMAGES.md",
+          "checker": "jones-unknot/verify_four_braid_jets.py",
+          "artifact_hash": "sha256:56b84f965c45e0410d74d5dccfd1387ab2d7ad23a6e3f21267990a937586704c",
+          "evidence": [],
+          "proof_type": "written proof with symbolic controls",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal exact checks in Python 3.12.3 with SymPy 1.14.0. Uses the finite reflection group classification as stated in Brunat–Marin. The group and lifting arguments are written proofs.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For determinant-one integral Laurent Burau isometries, deleting all tests at ord(−t)≥5 leaves simultaneous membership in ⟨M(x),M(y)⟩ at finite-field values and first jets unchanged. For R a word in Y, F=E ZY Z E and (−t)I, every such finite list admits a common word for the difference from the model with matched fold, including M_*M(L₀)⁻¹. The word can depend on the list."
+        },
+        {
+          "id": "JONES-FOUR-BRAID-SPAN-SIX",
+          "title": "Detection through plane span six at folded trace minus fourteen",
+          "state": "proved",
+          "scope": "For unit-Jones four-braid knot neighbors at u=2, ρ=2 and n(L)=−14, both closures are unknots and the arcs meet once if R₂₁ is zero or its Laurent span is at most six. Includes the full classification modulo diagonal powers and scalar at spans five and six.",
+          "canonical_source": "jones-unknot/FOUR_BRAID_SPAN_SIX.md",
+          "checker": "jones-unknot/verify_four_braid_span.py",
+          "artifact_hash": "sha256:99a7335e41a059c08b3937986e3f2b98f899d5a358fba2f578860f1d4fcca9da",
+          "evidence": [],
+          "proof_type": "written proof with symbolic controls",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal exact checks in Python 3.12.3 with SymPy 1.14.0. The arc criterion uses generic faithfulness from Bharathram, Birman and Brendle v2.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For unit-Jones four-braid knot neighbors at u=2, ρ=2 and n(L)=−14, both closures are unknots and the arcs meet once if R₂₁ is zero or its Laurent span is at most six. Includes the full classification modulo diagonal powers and scalar at spans five and six."
         },
         {
           "id": "JONES-FOUR-BRAID-BAND-POWERS",
@@ -100531,7 +100585,7 @@
         {
           "node": "GAP-JONES-FOUR-BRAID-VISIBLE-CROSSING",
           "kind": "mathematical",
-          "question": "Can a visible four-braid crossing change the unknot to a nontrivial unit-Jones knot? At folded trace change two the remaining case up to mirror has smoothing writhe 2, trace −14 and cancellations in the arc intersection polynomial.",
+          "question": "Can a visible four-braid crossing change the unknot to a nontrivial unit-Jones knot? At folded trace change two the remaining case up to mirror has smoothing writhe 2, trace −14, arc cancellations and plane entry R₂₁ of Laurent span at least seven.",
           "source": "jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md"
         },
         {
@@ -395806,7 +395860,7 @@
         "sources": [
           {
             "path": "jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md",
-            "sha256": "039ce60d3598ea71c97c0e4e131f143cd5b00be13dfc4d3556d51ef2a1dfb0a4",
+            "sha256": "d349de814b04e72e1eb2baa03e80e8ae55c0329e0f6a29facc8f68eeccc898b8",
             "locator": "From small trace changes to actual arcs"
           }
         ]
@@ -395823,7 +395877,7 @@
         "sources": [
           {
             "path": "jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md",
-            "sha256": "039ce60d3598ea71c97c0e4e131f143cd5b00be13dfc4d3556d51ef2a1dfb0a4",
+            "sha256": "d349de814b04e72e1eb2baa03e80e8ae55c0329e0f6a29facc8f68eeccc898b8",
             "locator": "Intersection numbers and cancellation, (12)"
           }
         ]
@@ -395907,6 +395961,118 @@
         ]
       },
       {
+        "id": "JONES-BURAU-SPECIALIZED-KERNEL",
+        "kind": "source",
+        "title": "Specialized Burau kernel at orders ten and eighteen",
+        "scope": "Dlugie Theorem 1.3, n=4 and (d,j,ℓ)=(10,5,5),(18,3,9). At t=−exp(2πi/d) the kernel is contained in the normal closure of a generator to power d, a three-strand full twist to power j and the full twist to power ℓ.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/FOUR_BRAID_BURAU_IMAGE.md",
+            "sha256": "62f4464ed21f8bae550bd4ee7c1f29813a318562e3b75aff119e98d085585042",
+            "locator": "Comparing the fold at even orders"
+          }
+        ]
+      },
+      {
+        "id": "JONES-BURAU-DISCRETE-MONODROMY",
+        "kind": "source",
+        "title": "Discrete projective Burau image at order nine",
+        "scope": "Dlugie Corollary 1.2 with four equal cone curvatures 2π·7/18 and fifth 2π·8/18 identifies projective Burau at t=−exp(2πi/9) with pulled-back monodromy. Thurston Theorem 0.2 gives discreteness by the two collision angles.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/FOUR_BRAID_BURAU_IMAGE.md",
+            "sha256": "62f4464ed21f8bae550bd4ee7c1f29813a318562e3b75aff119e98d085585042",
+            "locator": "Two reflections at order nine"
+          }
+        ]
+      },
+      {
+        "id": "JONES-FINITE-REFLECTION-CLASSIFICATION",
+        "kind": "source",
+        "title": "Primitive groups generated by semisimple pseudoreflections",
+        "scope": "Brunat–Marin Theorem 1.1, the Serežkin–Zalesskiĭ and Wagner classification in dimension three over finite fields for primitive groups generated by semisimple pseudoreflections of order at least five. The exception of order three cannot apply.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/FOUR_BRAID_FINITE_IMAGES.md",
+            "sha256": "a68ec9840e00b5e92c25a206b6b303d986dc79262121c76d76109630fc5293a6",
+            "locator": "The image at one value"
+          }
+        ]
+      },
+      {
+        "id": "JONES-BURAU-IMAGE-CERTIFICATES",
+        "kind": "source",
+        "title": "Three cyclotomic specializations of the sign family",
+        "scope": "The shear at −1, lifts and fold controls at orders ten and eighteen, and nine reflection words with opposite trace signs covering 72 ordered residues at order nine.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/verify_four_braid_image.py",
+            "sha256": "cbcb1db34574009bde393d34a3fad3e44aad701550a88ce86c2da4053ff94119",
+            "locator": "check_lifts and check_mirrors"
+          },
+          {
+            "path": "jones-unknot/verify_four_braid_bands.py",
+            "sha256": "98198d64427544849cb3693797f2d7b59d2dbcbdd89a577faef929013b0c8692",
+            "locator": "Burau matrices and equal"
+          }
+        ]
+      },
+      {
+        "id": "JONES-FOLDING-JET-WITNESSES",
+        "kind": "source",
+        "title": "Simultaneous integral first-order witnesses",
+        "scope": "Two folding-kernel words modulo ((t²−1)(t²−t+1))², the scalar commutator modulo the unsquared modulus, and the radical, quotient and translation at t=i.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/verify_four_braid_jets.py",
+            "sha256": "56b84f965c45e0410d74d5dccfd1387ab2d7ad23a6e3f21267990a937586704c",
+            "locator": "check_jets and check_fourth_roots"
+          },
+          {
+            "path": "jones-unknot/verify_four_braid_bands.py",
+            "sha256": "98198d64427544849cb3693797f2d7b59d2dbcbdd89a577faef929013b0c8692",
+            "locator": "Burau matrices"
+          }
+        ]
+      },
+      {
+        "id": "JONES-PLANE-COEFFICIENT-SIEVE",
+        "kind": "source",
+        "title": "Plane isometries of spans five and six",
+        "scope": "Seven rational inequalities on the derived integer coefficient box leave six polynomials. Two fail the norm test. The other four yield twelve matrix representatives.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/verify_four_braid_span.py",
+            "sha256": "99a7335e41a059c08b3937986e3f2b98f899d5a358fba2f578860f1d4fcca9da",
+            "locator": "sieve and check"
+          }
+        ]
+      },
+      {
         "id": "GAP-JONES-FOUR-BRAID-VISIBLE-CROSSING",
         "kind": "gap",
         "title": "Unit Jones polynomial with a visible four-braid unknotting crossing",
@@ -395918,13 +396084,13 @@
         "sources": [
           {
             "path": "jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md",
-            "sha256": "039ce60d3598ea71c97c0e4e131f143cd5b00be13dfc4d3556d51ef2a1dfb0a4",
+            "sha256": "d349de814b04e72e1eb2baa03e80e8ae55c0329e0f6a29facc8f68eeccc898b8",
             "locator": "The first remaining trace change and Remaining obligation"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "At u=2, ρ=2 and n(L)=−14 decide which plane isometries failing the word test can occur for actual braids, starting with E ZY^±1 Z E at span four. For ρ≥3 control pairs outside (6)."
+        "next_action": "At u=2, ρ=2 and n(L)=−14 control normalized isometries of span at least seven. The tests leave E ZY^45 Z E with diagonal adjustments undecided. For ρ≥3 control pairs outside (6)."
       },
       {
         "id": "GAP-JONES-FOUR-BRAID-UNKNOTTING-ONE",
@@ -723611,7 +723777,7 @@
         "status": "proved",
         "proof": {
           "path": "jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md",
-          "sha256": "039ce60d3598ea71c97c0e4e131f143cd5b00be13dfc4d3556d51ef2a1dfb0a4",
+          "sha256": "d349de814b04e72e1eb2baa03e80e8ae55c0329e0f6a29facc8f68eeccc898b8",
           "locator": "Why the determinant cannot force triviality"
         },
         "dependency_coverage": "partial"
@@ -723655,7 +723821,7 @@
         "status": "proved",
         "proof": {
           "path": "jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md",
-          "sha256": "039ce60d3598ea71c97c0e4e131f143cd5b00be13dfc4d3556d51ef2a1dfb0a4",
+          "sha256": "d349de814b04e72e1eb2baa03e80e8ae55c0329e0f6a29facc8f68eeccc898b8",
           "locator": "The second pairing through Writhe zero and many intersections, (6)–(15)"
         },
         "dependency_coverage": "partial"
@@ -723673,8 +723839,60 @@
         "status": "proved",
         "proof": {
           "path": "jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md",
-          "sha256": "039ce60d3598ea71c97c0e4e131f143cd5b00be13dfc4d3556d51ef2a1dfb0a4",
+          "sha256": "d349de814b04e72e1eb2baa03e80e8ae55c0329e0f6a29facc8f68eeccc898b8",
           "locator": "An integral orbit test at trace minus fourteen through A matrix obstruction"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-FOUR-BRAID-BURAU-IMAGE",
+        "premises": [
+          "JONES-BURAU-SPECIALIZED-KERNEL",
+          "JONES-BURAU-DISCRETE-MONODROMY",
+          "JONES-BURAU-IMAGE-CERTIFICATES",
+          "JONES-FOLDING-KERNEL-CENTRALIZERS",
+          "JONES-FOUR-BRAID-ORBIT-IDENTITIES"
+        ],
+        "conclusion": "JONES-FOUR-BRAID-BURAU-IMAGE",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/FOUR_BRAID_BURAU_IMAGE.md",
+          "sha256": "62f4464ed21f8bae550bd4ee7c1f29813a318562e3b75aff119e98d085585042",
+          "locator": "Comparing the fold at even orders through A finite certificate for all powers"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-FOUR-BRAID-FINITE-IMAGES",
+        "premises": [
+          "JONES-FINITE-REFLECTION-CLASSIFICATION",
+          "JONES-FOLDING-JET-WITNESSES",
+          "JONES-FOLDING-KERNEL-CENTRALIZERS",
+          "JONES-FOUR-BRAID-ORBIT-IDENTITIES",
+          "JONES-BURAU-IMAGE-CERTIFICATES"
+        ],
+        "conclusion": "JONES-FOUR-BRAID-FINITE-IMAGES",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/FOUR_BRAID_FINITE_IMAGES.md",
+          "sha256": "a68ec9840e00b5e92c25a206b6b303d986dc79262121c76d76109630fc5293a6",
+          "locator": "The image at one value through The fourth roots"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-FOUR-BRAID-SPAN-SIX",
+        "premises": [
+          "JONES-FOUR-BRAID-TRACE-MINUS-FOURTEEN-ORBIT",
+          "JONES-FOUR-BRAID-BURAU-IMAGE",
+          "JONES-PLANE-COEFFICIENT-SIEVE"
+        ],
+        "conclusion": "JONES-FOUR-BRAID-SPAN-SIX",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/FOUR_BRAID_SPAN_SIX.md",
+          "sha256": "5bd921c3f6c7f798864f849422e2d4d56527904ea9904a89fb7d01990a16b82f",
+          "locator": "A finite bound for the lower entry and Factoring the upper entry, with the opening deduction"
         },
         "dependency_coverage": "partial"
       },
@@ -723701,7 +723919,7 @@
         "status": "proved",
         "proof": {
           "path": "jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md",
-          "sha256": "039ce60d3598ea71c97c0e4e131f143cd5b00be13dfc4d3556d51ef2a1dfb0a4",
+          "sha256": "d349de814b04e72e1eb2baa03e80e8ae55c0329e0f6a29facc8f68eeccc898b8",
           "locator": "Opening hypotheses and Remaining obligation. A single visible change to the unknot gives unknotting number one for the nontrivial neighbor."
         },
         "dependency_coverage": "partial"
@@ -953576,6 +953794,130 @@
           ],
           "verification": "source_read",
           "verification_basis": "Read the faithfulness hypothesis and the sign involution construction for the reduced Burau centralizer. The example at trace minus fourteen is proved directly here."
+        },
+        {
+          "id": "REF-JONES-DLUGIE-BURAU",
+          "title": "The Burau representation and shapes of polyhedra",
+          "title_status": "source_title",
+          "citation": "Ethan Dlugie, arXiv:2210.06561, Corollary 1.2, Theorem 1.3, §§3–5.1 and Remark 5.3.",
+          "urls": [
+            "https://arxiv.org/pdf/2210.06561#page=2",
+            "https://arxiv.org/pdf/2210.06561#page=9",
+            "https://arxiv.org/pdf/2210.06561#page=10"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/FOUR_BRAID_BURAU_IMAGE.md",
+              "locator": "Comparing the fold at even orders and Two reflections at order nine",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-BURAU-SPECIALIZED-KERNEL",
+                "JONES-BURAU-DISCRETE-MONODROMY"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the generator convention at Lemma 3.2 and monodromy comparison, kernel table for n=4, collision argument and distinguished fifth point at order ten."
+        },
+        {
+          "id": "REF-JONES-THURSTON-POLYHEDRA",
+          "title": "Shapes of polyhedra and triangulations of the sphere",
+          "title_status": "source_title",
+          "citation": "William P. Thurston, Geometry & Topology Monographs 1 (1998), Theorem 0.2, §§4–5 and appendix entry 84.",
+          "urls": [
+            "https://arxiv.org/pdf/math/9801088#page=3",
+            "https://arxiv.org/pdf/math/9801088#page=39"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/FOUR_BRAID_BURAU_IMAGE.md",
+              "locator": "Two reflections at order nine",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-BURAU-DISCRETE-MONODROMY"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the cone angles and the discrete quotient criterion with the equal-point interchange. The local calculation verifies the weights without relying on exhaustiveness of the table."
+        },
+        {
+          "id": "REF-JONES-BRUNAT-MARIN",
+          "title": "Image of the braid groups inside the finite Temperley-Lieb algebras",
+          "title_status": "source_title",
+          "citation": "Olivier Brunat and Ivan Marin, arXiv:1203.5210v2, Theorem 1.1.",
+          "urls": [
+            "https://arxiv.org/pdf/1203.5210#page=1"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/FOUR_BRAID_FINITE_IMAGES.md",
+              "locator": "The image at one value",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-FINITE-REFLECTION-CLASSIFICATION"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the stated classification of primitive groups generated by semisimple pseudoreflections, including the exception at order three. This is the imported classification statement. No application of Theorem 1.2 is needed."
+        },
+        {
+          "id": "REF-JONES-WAGNER-HOMOLOGIES",
+          "title": "Collineation groups generated by homologies of order greater than 2",
+          "title_status": "source_title",
+          "citation": "A. Wagner, Geometriae Dedicata 7 (1978), DOI 10.1007/BF00152059.",
+          "urls": [
+            "https://doi.org/10.1007/BF00152059"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/FOUR_BRAID_FINITE_IMAGES.md",
+              "locator": "The image at one value, attribution via Brunat and Marin",
+              "role": "context",
+              "nodes": [
+                "JONES-FINITE-REFLECTION-CLASSIFICATION"
+              ]
+            }
+          ],
+          "verification": "citation_only",
+          "verification_basis": "Original citation identified. The full original proof was unavailable. The input used is the classification as stated in Brunat and Marin Theorem 1.1."
+        },
+        {
+          "id": "REF-JONES-CHEN-LUBOTZKY-TIEP",
+          "title": "Finite simple characteristic quotients of the free group of rank 2",
+          "title_status": "source_title",
+          "citation": "William Y. Chen, Alexander Lubotzky and Pham Huu Tiep, Comment. Math. Helv. 101 (2026), Theorem 4.3 and Proposition 4.4.",
+          "urls": [
+            "https://ems.press/content/serial-article-files/52481#page=23"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/FOUR_BRAID_FINITE_IMAGES.md",
+              "locator": "Opening comparison of specialized images",
+              "role": "context",
+              "nodes": [
+                "JONES-FOUR-BRAID-FINITE-IMAGES"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the existence of generating specializations and small-field examples. The arbitrary finite lists and first derivatives are treated locally."
         },
         {
           "id": "REF-JONES-KORZUN-LANINA-SLEPTSOV",
@@ -1232475,13 +1232817,16 @@
         },
         {
           "path": "jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md",
-          "sha256": "039ce60d3598ea71c97c0e4e131f143cd5b00be13dfc4d3556d51ef2a1dfb0a4",
+          "sha256": "d349de814b04e72e1eb2baa03e80e8ae55c0329e0f6a29facc8f68eeccc898b8",
           "role": "proof",
           "explanation": "Integral Gram equations, essential determinant examples, arc geometry and detection for all middle powers. The trace minus fourteen orbit criterion separates unitary matrices from simultaneous braid conjugacy.",
           "claims": [
             "JONES-FOUR-BRAID-DETERMINANT-LIMIT",
             "JONES-FOUR-BRAID-ARC-RIGIDITY",
-            "JONES-FOUR-BRAID-TRACE-MINUS-FOURTEEN-ORBIT"
+            "JONES-FOUR-BRAID-TRACE-MINUS-FOURTEEN-ORBIT",
+            "JONES-FOUR-BRAID-BURAU-IMAGE",
+            "JONES-FOUR-BRAID-FINITE-IMAGES",
+            "JONES-FOUR-BRAID-SPAN-SIX"
           ],
           "dependencies": [
             "JONES-FOUR-BRAID-LAURENT-ADJUGATE",
@@ -1232502,6 +1232847,118 @@
             "GAP-JONES-FOUR-BRAID-VISIBLE-CROSSING",
             "GAP-JONES-FOUR-BRAID-UNKNOTTING-ONE"
           ],
+          "statements": []
+        },
+        {
+          "path": "jones-unknot/FOUR_BRAID_BURAU_IMAGE.md",
+          "sha256": "62f4464ed21f8bae550bd4ee7c1f29813a318562e3b75aff119e98d085585042",
+          "role": "proof",
+          "explanation": "Fold comparisons at two even orders and a discrete reflection obstruction at order nine.",
+          "claims": [
+            "JONES-FOUR-BRAID-BURAU-IMAGE"
+          ],
+          "dependencies": [
+            "JONES-BURAU-SPECIALIZED-KERNEL",
+            "JONES-BURAU-DISCRETE-MONODROMY",
+            "JONES-BURAU-IMAGE-CERTIFICATES",
+            "JONES-FOLDING-KERNEL-CENTRALIZERS",
+            "JONES-FOUR-BRAID-ORBIT-IDENTITIES"
+          ],
+          "gaps": [
+            "GAP-JONES-FOUR-BRAID-VISIBLE-CROSSING"
+          ],
+          "statements": []
+        },
+        {
+          "path": "jones-unknot/FOUR_BRAID_FINITE_IMAGES.md",
+          "sha256": "a68ec9840e00b5e92c25a206b6b303d986dc79262121c76d76109630fc5293a6",
+          "role": "proof",
+          "explanation": "Full simultaneous images at large orders and a common folding-kernel word for all finite first-order tests of the sign family.",
+          "claims": [
+            "JONES-FOUR-BRAID-FINITE-IMAGES"
+          ],
+          "dependencies": [
+            "JONES-FINITE-REFLECTION-CLASSIFICATION",
+            "JONES-FOLDING-JET-WITNESSES",
+            "JONES-FOLDING-KERNEL-CENTRALIZERS",
+            "JONES-FOUR-BRAID-ORBIT-IDENTITIES",
+            "JONES-BURAU-IMAGE-CERTIFICATES"
+          ],
+          "gaps": [
+            "GAP-JONES-FOUR-BRAID-VISIBLE-CROSSING"
+          ],
+          "statements": [
+            {
+              "locator": "Proposition.** Let \\(D\\) be any determinant-one matrix over",
+              "nodes": [
+                "JONES-FOUR-BRAID-FINITE-IMAGES"
+              ]
+            }
+          ]
+        },
+        {
+          "path": "jones-unknot/FOUR_BRAID_SPAN_SIX.md",
+          "sha256": "5bd921c3f6c7f798864f849422e2d4d56527904ea9904a89fb7d01990a16b82f",
+          "role": "proof",
+          "explanation": "Integral coefficient bounds and the orbit classification for spans five and six, with braid exclusions.",
+          "claims": [
+            "JONES-FOUR-BRAID-SPAN-SIX"
+          ],
+          "dependencies": [
+            "JONES-FOUR-BRAID-TRACE-MINUS-FOURTEEN-ORBIT",
+            "JONES-FOUR-BRAID-BURAU-IMAGE",
+            "JONES-PLANE-COEFFICIENT-SIEVE"
+          ],
+          "gaps": [
+            "GAP-JONES-FOUR-BRAID-VISIBLE-CROSSING"
+          ],
+          "statements": [
+            {
+              "locator": "Proposition.** If the Laurent span of \\(g\\) is five or six, the",
+              "nodes": [
+                "JONES-FOUR-BRAID-SPAN-SIX"
+              ]
+            }
+          ]
+        },
+        {
+          "path": "jones-unknot/verify_four_braid_image.py",
+          "sha256": "cbcb1db34574009bde393d34a3fad3e44aad701550a88ce86c2da4053ff94119",
+          "role": "evidence",
+          "explanation": "Cyclotomic identities, root lines and rational trace inequalities.",
+          "claims": [
+            "JONES-BURAU-IMAGE-CERTIFICATES",
+            "JONES-FOUR-BRAID-BURAU-IMAGE",
+            "JONES-FOUR-BRAID-FINITE-IMAGES"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": []
+        },
+        {
+          "path": "jones-unknot/verify_four_braid_jets.py",
+          "sha256": "56b84f965c45e0410d74d5dccfd1387ab2d7ad23a6e3f21267990a937586704c",
+          "role": "evidence",
+          "explanation": "Two integral word identities and a fourth-root commutator translation.",
+          "claims": [
+            "JONES-FOLDING-JET-WITNESSES",
+            "JONES-FOUR-BRAID-FINITE-IMAGES"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": []
+        },
+        {
+          "path": "jones-unknot/verify_four_braid_span.py",
+          "sha256": "99a7335e41a059c08b3937986e3f2b98f899d5a358fba2f578860f1d4fcca9da",
+          "role": "evidence",
+          "explanation": "Coefficient box, Laurent norms, irreducibility and first columns.",
+          "claims": [
+            "JONES-PLANE-COEFFICIENT-SIEVE",
+            "JONES-FOUR-BRAID-SPAN-SIX"
+          ],
+          "dependencies": [],
+          "gaps": [],
           "statements": []
         },
         {

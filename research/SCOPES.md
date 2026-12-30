@@ -70209,7 +70209,7 @@ Tracked obligations from the catalogue:
 
 [An integral orbit test at folded trace minus fourteen](jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md)
 
-**Exact scope:** For unit-Jones knot neighbors at u=2, ρ=2 and n(L)=−14 the normalized plane isometry R belongs projectively to ⟨Y,Z⟩ exactly when the crossing arcs meet once in minimal position. Membership gives two unknots and holds for R₂₁ zero or of span at most three. At span four only the sign E ZY^±1 Z E up to diagonal powers and scalar can fail. The integral matrix example with this sign has no simultaneous braid conjugator. Its realization as a braid is unknown.
+**Exact scope:** For unit-Jones knot neighbors at u=2, ρ=2 and n(L)=−14 the normalized plane isometry R belongs projectively to ⟨Y,Z⟩ exactly when the crossing arcs meet once in minimal position. Membership gives two unknots and holds for R₂₁ zero or of span at most three. At span four only the sign E ZY^±1 Z E up to diagonal powers and scalar can fail. The integral matrix example with this sign has no simultaneous braid conjugator.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -70217,7 +70217,49 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal symbolic checks in Python 3.12.3 with SymPy 1.14.0. The geometric criterion uses generic faithfulness from Bharathram, Birman and Brendle v2. The matrix example makes no braid image claim.
+**Verification limits:** Internal symbolic checks in Python 3.12.3 with SymPy 1.14.0. The geometric criterion uses generic faithfulness from Bharathram, Birman and Brendle v2. Braid realization and the resulting span bound are treated separately.
+
+### JONES-FOUR-BRAID-BURAU-IMAGE
+
+[The exceptional sign is outside the four-strand Burau image](jones-unknot/FOUR_BRAID_BURAU_IMAGE.md)
+
+**Exact scope:** For R a word in Y, −Z, F=E ZY Z E and (−t)I, realization of U(R)M(L₀)U(R)⁻¹ by a four-braid forces the F exponent sum divisible by 15. For R=(−t)ʰYᵃFᵏYʲ it forces 45 | k. In particular M_* is outside the image and M_*M(L₀)⁻¹ is outside the folding kernel image.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal exact checks in Python 3.12.3 with SymPy 1.14.0. Uses the specialized kernel and discrete image theorems. No generic faithfulness is needed.
+
+### JONES-FOUR-BRAID-FINITE-IMAGES
+
+[Simultaneous finite-field values and first derivatives in the folding kernel](jones-unknot/FOUR_BRAID_FINITE_IMAGES.md)
+
+**Exact scope:** For determinant-one integral Laurent Burau isometries, deleting all tests at ord(−t)≥5 leaves simultaneous membership in ⟨M(x),M(y)⟩ at finite-field values and first jets unchanged. For R a word in Y, F=E ZY Z E and (−t)I, every such finite list admits a common word for the difference from the model with matched fold, including M_*M(L₀)⁻¹. The word can depend on the list.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal exact checks in Python 3.12.3 with SymPy 1.14.0. Uses the finite reflection group classification as stated in Brunat–Marin. The group and lifting arguments are written proofs.
+
+### JONES-FOUR-BRAID-SPAN-SIX
+
+[Detection through plane span six at folded trace minus fourteen](jones-unknot/FOUR_BRAID_SPAN_SIX.md)
+
+**Exact scope:** For unit-Jones four-braid knot neighbors at u=2, ρ=2 and n(L)=−14, both closures are unknots and the arcs meet once if R₂₁ is zero or its Laurent span is at most six. Includes the full classification modulo diagonal powers and scalar at spans five and six.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal exact checks in Python 3.12.3 with SymPy 1.14.0. The arc criterion uses generic faithfulness from Bharathram, Birman and Brendle v2.
 
 ### JONES-FOUR-BRAID-BAND-POWERS
 
@@ -71675,7 +71717,7 @@ Tracked obligations from the catalogue:
 - **GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT — mathematical; open.** [Find a nontrivial knot with unit Jones polynomial or prove unknot detection. A four-braid counterexample must avoid both the retained seven-block family and writhe 5 modulo 10. A candidate needs a separate proof of knot nontriviality.](jones-unknot/FOUR_BRAID_TRACE_CANCELLATION.md)
 - **GAP-JONES-NONSPLIT-UNKNOT-BAND — mathematical; open.** [Construct a nonsplit oriented two-component link with the unlink Jones polynomial that bands to the unknot. A surviving EKT-type Hopf clasp needs a nonrational tangle of denominator determinant zero, and the named EKT families are excluded.](jones-unknot/EKT_BAND_HOMOLOGY.md)
 - **GAP-JONES-FOUR-BRAID-UNKNOTTING-ONE — mathematical; open.** [Does a knot of braid index at most four and unknotting number one have unit Jones polynomial? The surviving folds are parabolic or primitive hyperbolic. The banding braid indices tend to infinity.](jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md)
-- **GAP-JONES-FOUR-BRAID-VISIBLE-CROSSING — mathematical; open.** [Can a visible four-braid crossing change the unknot to a nontrivial unit-Jones knot? At folded trace change two the remaining case up to mirror has smoothing writhe 2, trace −14 and cancellations in the arc intersection polynomial.](jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md)
+- **GAP-JONES-FOUR-BRAID-VISIBLE-CROSSING — mathematical; open.** [Can a visible four-braid crossing change the unknot to a nontrivial unit-Jones knot? At folded trace change two the remaining case up to mirror has smoothing writhe 2, trace −14, arc cancellations and plane entry R₂₁ of Laurent span at least seven.](jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md)
 - **GAP-JONES-NONZERO-FLOER-SLOPE — mathematical; open.** [Can an actual preferred quotient with positive Watson rank and zero integer Watson Euler polynomial have nonzero Floer slope? Equivalently, can the four pointed Hopf maps from the meridian have combined rank zero or eight?](jones-unknot/RATIONAL_HOPF_MAPS.md)
 - **GAP-MRC-PROTECTED-UNIT-IDEAL — mathematical; open.** [Exhibit b>=5, k>=0 and a rational polynomial identity 1=sum h_i P_i for the E5 equations at rank b−1. This would give a prime gap of at least two by E1. Corollary E6 can eliminate progressions using positive complex witnesses. A failed bounded search is insufficient.](meridional-rank/representations/EFFECTIVE_PROTECTED_FILLINGS.md)
 - **GAP-MRC-PROTECTED-ORDINARY-FOUR — mathematical; open.** [Exhibit b>=5 and k>=0 such that the group of K_(b,k) has ordinary rank four. R2 leaves only three and four. A uniform generating triple would refute this existence target.](meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md)
