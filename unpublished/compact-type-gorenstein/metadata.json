@@ -1,31 +1,31 @@
 {
-  "title": "The Gorenstein property for tautological rings of curves of compact type",
+  "title": "The Gorenstein kernel in genus two and the classification for curves of compact type",
   "author": {
     "name": "Roy van Rijn",
     "orcid": "0009-0000-2808-0645"
   },
-  "summary": "The perfect pairing at (2,7) completes the classification of Gorenstein tautological rings of compact type for g ≥ 2. The exact middle rank is 52,330.",
+  "summary": "For all markings in genus two, tautological Chow agrees with tautological cohomology. Noncrossing matchings give minimal generators of the square-zero radical. The seven-mark case completes the compact-type Gorenstein classification for g ≥ 2 and has middle rank 52,330.",
   "status": "draft",
   "published": false,
   "catalogued_on": "2026-12-29",
   "source": "main.tex",
   "pdf": "paper.pdf",
   "build": "SOURCE_DATE_EPOCH=1798502400 FORCE_SOURCE_DATE=1 latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex",
-  "abstract": "For \\(g\\ge 2\\), the tautological ring of the moduli space of \\(n\\)-pointed\ncurves of compact type is Gorenstein exactly when \\(2g+n<12\\), in both\nChow and cohomology. We prove the case of genus two with seven markings\nleft by Canning, Larson and Schmitt. In Petersen's description of\ntautological cohomology, restriction to the separating fibre detects\nall but one summand. We pair the remaining classes by integration on a\nsmooth fibre. The cycle class comparison follows from the stable\ncompactification. The middle pairing has rank \\(52\\,330\\).",
+  "abstract": "We determine the radical of the socle pairing on the tautological\nring of the moduli space of genus-two curves of compact type with\nany number of markings. It is a square-zero ideal. A minimal set\nof generators in codimension \\(2a+1\\), for \\(a\\ge2\\), is indexed by\nnoncrossing matchings on subsets of \\(4a\\) markings. These classes are\nAbel--Jacobi pullbacks of the product differences of Canning and\ncollaborators. The cycle class map identifies tautological Chow with\ntautological cohomology. The key to injectivity is a four-mark\nrelation tracked on the separating boundary before gluing. We also\ngive a short proof of perfection at seven markings, completing the\ncompact-type Gorenstein classification in genus at least two.",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification": {
-    "scope": "Internal proof and primary-source comparison, clean reproducible build and inspection of all five pages. Isolated internal readings of the earlier and current PDFs are recorded in README.md. Two implementations of the dimension arithmetic agree at seven marks. The first includes controls at zero through six.",
+    "scope": "Internal proof and primary-source comparison, internal PDF readings recorded in README.md, reproducible source-only build and inspection of all 17 pages. Two dimension computations agree at seven marks. Finite checks through twelve marks cover the multiplicities and the noncrossing leading words at eight and twelve.",
     "sha256": {
-      "main.tex": "704c07e3ef5b56a160dd2b7ee679c0332a27194bcaf5e496799d9d23979efcd2",
-      "paper.pdf": "f1c393939655625cdafd84062584f3bf5b0a06ef6d585de770f1fb010fc0707d",
+      "main.tex": "82559db3d2de622121918440edc98cb84083caa7a82dfa47f443fd61336a880d",
+      "paper.pdf": "b5a62db56f9a12f6f04a9d86ffa12aa1116a648e45b5cb4d68e054a3894927de",
       "check_dimensions.py": "d68cfe63e15afc3ad1be93e89fa3325e52e10debd1f5aed8419b452c089ae704",
       "check_strata.py": "11397cd6d3642b65e65dcb8409d26d8ab1a6cbc6bf794ff1221102171d869aec"
     },
-    "limits": "No independent specialist review, replay of the imported relation ranks, formal verification or priority determination. The arithmetic check is separate from the proof of perfection."
+    "limits": "No independent specialist review, replay of imported relation ranks, formal verification or priority determination. Finite arithmetic checks do not establish cycle injectivity or generation for arbitrary n. The all-genera comparison assumes P1."
   },
   "next_steps": [
-    "Obtain independent review of Lemmas 2 and 3 and the gluing argument in Proposition 4.",
-    "Check the two arithmetic derivations of the elliptic interchange trace and middle dimension against Petersen’s equivariant formula during specialist review."
+    "Obtain independent review of the Leray pairing, the common-factor convention, the four-mark relation before gluing and its transport in Proposition 9.",
+    "Check the Chow dimension bound, the fixed-space minimality argument and the separate seven-mark test against the primary sources."
   ]
 }

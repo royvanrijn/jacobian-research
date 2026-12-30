@@ -5,7 +5,7 @@
 \usepackage{xcolor}
 \definecolor{ink}{RGB}{30,69,105}
 \usepackage[colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=ink]{hyperref}
-\hypersetup{pdftitle={The Gorenstein property for tautological rings of curves of compact type},pdfauthor={Roy van Rijn}}
+\hypersetup{pdftitle={The Gorenstein kernel in genus two and the classification for curves of compact type},pdfauthor={Roy van Rijn}}
 \newtheorem{theorem}{Theorem}
 \newtheorem{lemma}[theorem]{Lemma}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -18,33 +18,143 @@
 \newcommand{\Sp}{\operatorname{Sp}}
 \newcommand{\SL}{\operatorname{SL}}
 \newcommand{\CH}{\operatorname{CH}}
-\title[Gorenstein tautological rings of compact type]{The Gorenstein property for tautological rings\\ of curves of compact type}
+\title[The Gorenstein kernel in genus two]{The Gorenstein kernel in genus two and the classification for curves of compact type}
 \author{Roy van Rijn}
 \subjclass[2020]{14H10, 14C15, 14C30}
 \keywords{Tautological ring, compact type, socle pairing, moduli of curves}
 \begin{document}
 \begin{abstract}
-For \(g\ge 2\), the tautological ring of the moduli space of \(n\)-pointed
-curves of compact type is Gorenstein exactly when \(2g+n<12\), in both
-Chow and cohomology. We prove the case of genus two with seven markings
-left by Canning, Larson and Schmitt. In Petersen's description of
-tautological cohomology, restriction to the separating fibre detects
-all but one summand. We pair the remaining classes by integration on a
-smooth fibre. The cycle class comparison follows from the stable
-compactification. The middle pairing has rank \(52\,330\).
+We determine the radical of the socle pairing on the tautological
+ring of the moduli space of genus-two curves of compact type with
+any number of markings. It is a square-zero ideal. A minimal set
+of generators in codimension \(2a+1\), for \(a\ge2\), is indexed by
+noncrossing matchings on subsets of \(4a\) markings. These classes are
+Abel--Jacobi pullbacks of the product differences of Canning and
+collaborators. The cycle class map identifies tautological Chow with
+tautological cohomology. The key to injectivity is a four-mark
+relation tracked on the separating boundary before gluing. We also
+give a short proof of perfection at seven markings, completing the
+compact-type Gorenstein classification in genus at least two.
 \end{abstract}
 \maketitle
 
-\section{The classification}
+\section{The kernel and its generators}
 
 A stable pointed curve is of compact type if its dual graph is a tree.
 Work with complex moduli stacks and rational coefficients. Write
-\(R^d\) for tautological Chow in codimension \(d\), spanned by decorated strata, and
-\(\RH^{2d}=\cl(R^d)\) for its image in ordinary cohomology.
-For \(\M^{\ct}_{g,n}\) the socle has codimension \(s=2g-3+n\).
-In either ring the Gorenstein property means that multiplication into
-the one-dimensional socle gives a perfect pairing in every pair of
-complementary codimensions \(d,s-d\) \cite[(3)--(4)]{CLS}.
+\(R^d\) for tautological Chow in codimension \(d\), spanned by decorated
+strata, and \(\RH^{2d}=\cl(R^d)\) for its image in ordinary cohomology.
+On \(\M^{\ct}_{g,n}\) the socle has codimension \(2g-3+n\) and cycle
+class is an isomorphism on the socle \cite[(3)--(4)]{CLS}.
+For \(X_n=\M^{\ct}_{2,n}\) put
+\[
+ K^d(X_n)=\{z\in R^d(X_n):z\,R^{n+1-d}(X_n)=0\}.
+\]
+Write \(K_H^d\) for the corresponding cohomological radical, also
+indexed by codimension. The ring is Gorenstein if all complementary
+pairings are perfect, equivalently if the radical is zero.
+
+At seven marks the middle pairing has rank \(52\,330\) and zero
+kernel. At eight the first defect has dimension 14. We identify
+these 14 classes individually and describe what they generate as
+marks are added. The first new generators occur at twelve marks.
+In codimension seven there, \(816\,453\) dimensions of the radical
+come from products of earlier generators and only 132 are new.
+
+\subsection*{The classes}
+Put \(S=X_0\simeq\mathcal A_2\) by Torelli. Write \(D\) for the
+separating divisor, parametrizing unordered products of two elliptic
+curves. On the \(s\)-fold power of the universal abelian surface over
+\(S\), let \(P_s\) be the pushforward of \((0\times E')^s\) from
+the family of ordered products \(E\times E'\). Use the same first
+elliptic factor in every slot. On \(X_{2s}\) let \(b\) be the map to
+this power given by the \(s\) successive pair differences. The
+Abel--Jacobi construction on compact type adjusts the divisor on each
+component to multidegree zero. Put
+\begin{equation}\label{eq:delta}
+ \Delta_{2,s}=b^*(P_s-10\lambda_1 Z_s),\qquad
+ Z_s=\frac{\det(\Theta)}{\prod_{j=0}^{s-1}(2+j/2)},\qquad
+ \Theta_{ii}=\theta_i,\quad\Theta_{ij}=\eta_{ij}/2\ (i\ne j).
+\end{equation}
+Here \(\lambda_1\) is the first Hodge class, and \(\theta_i,\eta_{ij}\)
+are the symmetric theta and Poincar\'e classes rigidified at zero
+\cite[Theorem 12, (58), \S5.7 and \S\S6.2--6.4]{C}. Take \(P_0=2[D]\)
+and \(Z_0=1\). For any matching \(M\) of \(2s\) distinct labels in
+\([n]=\{1,\ldots,n\}\), let \(\Delta_M\) be the pullback retaining
+those labels in paired order. Permuting pairs or reversing a pair
+preserves the zero insertions and the determinant. A matching is
+noncrossing if it contains no \(ik,jl\) with \(i<j<k<l\).
+
+\begin{theorem}\label{thm:generation}
+For every \(n\ge0\), cycle class induces an isomorphism
+\(R^*(X_n)\simeq\RH^{2*}(X_n)\). In either ring the radical is a
+square-zero ideal minimally generated by the classes \(\Delta_M\)
+for noncrossing perfect matchings on all \(4a\)-subsets, \(a\ge2\).
+The number of generators in codimension \(2a+1\) is
+\[
+             \binom n{4a}\frac{1}{2a+1}\binom{4a}{2a}.
+\]
+There are no other generator degrees. The radical is nonzero
+exactly in codimensions \(5\le d\le n-3\).
+
+For a formula using one class per \(a\), let \(P,Q\) on
+\(X_{n+4a}\) retain the first \(4a\) and the last \(n\) marks,
+respectively. For \(0\le d\le n+1\),
+\begin{equation}\label{eq:span}
+ K^d(X_n)=
+ \sum_{\substack{a\ge2\\4a\le \min(n,2d-2,2n+2-2d)}}
+ Q_*\left(P^*\Delta_{2,2a}\cdot R^{d+2a-1}(X_{n+4a})\right).
+\end{equation}
+All integral Abel--Jacobi matrices with zero row sums give classes
+in the radical when used in place of disjoint differences
+in \eqref{eq:delta}.
+\end{theorem}
+
+\subsection*{The generation question}
+This gives the fixed genus-two generation in Question 20 and
+Speculation 53 of \cite{C}. Indeed the ordered differences belong to
+the matrices of (P1). The operations (i)--(iii) of \cite[\S1.11]{C}
+already suffice by \eqref{eq:span}. Conversely the radical is an
+ideal preserved by forgetful pullback and pushforward by the
+projection formula. For the smallest system allowing \emph{all}
+genera, equality of its genus-two part with the radical follows
+if (P1) holds in every genus. The radicals obey the gluing
+operations (iv)--(v) by factorization of the top Hodge class at a
+separating node. In (v), testing after integration against the top
+Hodge class on the second factor amounts to testing before restriction
+against the glued product. The theorem makes no assumption on (P1)
+in higher genus and proves no higher-genus generation assertion.
+
+The common choice of \(E\) in \eqref{eq:delta} is the one used in
+the projection calculation \cite[Proposition 47, p.~48]{C}.
+There is a distinction in interpreting \cite[Definition 11, (18)]{C}.
+For \(s>0\), making the choice independently in each slot would sum,
+on the ordered cover, to
+\(\prod_i(\theta_i^E+\theta_i^{E'})=\prod_i\theta_i\).
+Indeed the elliptic zero divisors are rigidified theta classes
+rationally. Dividing the push by the cover degree gives
+\([D]\prod_i\theta_i\), already tautological since \([D]=5\lambda_1\).
+Its difference from its own projection is zero.
+
+\subsection*{Method}
+Petersen's description of cohomology separates the classes seen
+on the singular fibre from classes in base degree two. Fibre duality
+tests the former and the trivial local systems in the latter.
+The remaining systems give the radical. A projection on the abelian
+power detects one vector of each required type. Correspondences on
+pointed curves supply the multiplicities. In Chow we first bound
+the quotient by separating strata. The difficult part is then a
+relation among the separating strata themselves. At four marks a
+class that vanishes after gluing still has a nonzero coefficient on
+the normalization. Transporting this coefficient gives exactly the
+relations needed for cycle injectivity. Finally we determine which
+generators survive modulo products on a fixed space.
+
+\section{The classification and the seven-mark case}
+
+Here is a short route to the classification, independent of the
+general generation argument. It will also provide the small cases of
+cycle injectivity used later.
 
 \begin{theorem}\label{thm:classification}
 For integers \(g\ge 2\) and \(n\ge 0\),
@@ -59,11 +169,8 @@ When \(2g+n<12\) the cycle class map identifies the two rings.
 
 Canning, Larson and Schmitt \cite[Theorems 1 and 2]{CLS} prove the
 failure for \(2g+n\ge12\) and the positive direction with the single
-exception \((2,7)\). For
-\[
-                 X=\M^{\ct}_{2,7}
-\]
-they report perfect pairings away from the middle and give the upper
+exception \((2,7)\).
+For \(X=\M^{\ct}_{2,7}\) they report perfect pairings away from the middle and give the upper
 bound \(\dim R^4(X)\le52\,330\) \cite[pp.~4--5]{CLS}. Petersen
 \cite[Theorem 3.6]{P} proves symmetry of the tautological Betti numbers
 in genus two through seven markings. The issue at seven is whether a
@@ -90,7 +197,7 @@ We derive these numbers in Section~\ref{sec:rank}. The proof of
 perfection uses only the description of the summands. It does not
 require a presentation by relations.
 
-\section{The cycle map and restriction to a fibre}
+\subsection*{The cycle map and restriction to a fibre}
 
 The passage to Chow uses a different boundary. The complement of
 compact type is covered by identifying two points on a stable curve
@@ -215,7 +322,7 @@ smooth locus. Thus a linear section of smooth-fibre restriction gives
 \(a_{d-1}\) independent products in the kernel, exhausting it.
 \end{proof}
 
-\section{The socle test}
+\subsection*{The socle test}
 
 \begin{proposition}\label{prop:seven}
 Multiplication on \(X\) is perfect in complementary codimensions
@@ -279,9 +386,860 @@ to zero by injectivity on the socle \cite[(4)]{CLS}.
 For \(2g+n\ge12\), \cite[Theorem 1]{CLS} gives failure in both rings.
 \end{proof}
 
-\section{The middle rank}\label{sec:rank}
 
-We compute the dimension separately from the pairing argument. This
+For later use, there is also a way to obtain genus-two cycle
+injectivity below seven marks without any relation ranks.
+Pullback along the forgetful map \(\pi:X_{j+1}\to X_j\) is
+injective in Chow since \(\pi_*(\psi_{j+1}\pi^*x)=(2+j)x\).
+Thus a homologically trivial class vanishes after pullback to seven
+marks by Lemma~\ref{lem:cycle} and hence already below. Applying
+Proposition~\ref{prop:radical} below, whose proof is entirely
+cohomological, also gives perfection in this range.
+
+\section{The two fibres for arbitrary markings}
+We now allow \(n\) to vary. We keep the notation of the seven-mark
+case with a subscript \(n\) and give the details needed in higher degrees.
+Write \(S=X_0=\mathcal A_2\), \(D=\operatorname{Sym}^2\mathcal M_{1,1}\)
+(the stack quotient), \(i:D\hookrightarrow S\), and \(f_n:X_n\to S\).
+For a smooth genus-two curve \(C_0\) the fibre with stabilization identified
+is \(F_n=C_0[n]\), the Fulton--MacPherson space. Set
+\[
+ V=H^1(C_0),\quad G=\operatorname{Sp}(V),\qquad A_n^j=H^j(F_n).
+\]
+Use the same notation for the corresponding local system on \(S\).
+We suppress Tate twists when discussing representations and record
+degrees in ordinary cohomology. For the irreducible of highest weight
+\((l,k)\) use \(V_{l,k}\). Write
+\[
+ M_{n,a}^j=\operatorname{Hom}_G(V_{2a,2a},A_n^j),\qquad
+ L_a=\operatorname{im}\big(H^0(D,i^*V_{2a,2a})(-1)
+              \xrightarrow{i_!}H^2(S,V_{2a,2a})\big).
+\]
+
+The space \(M_{n,a}^j\) measures multiplicity on the fibre. The space
+\(L_a\) measures what survives pushforward from the separating
+divisor. We will need its image even when the target has dimension
+greater than one.
+We use Petersen \cite[Theorem 2.1, Proposition 3.1, Theorems 3.4, 3.6 and 5.1]{P}.
+For the proper map \(f_n\) from a smooth stack, Leray degenerates and
+\begin{equation}\label{eq:splitting}
+ R^j f_{n*}\mathbb Q\simeq A_n^j\oplus i_*B_n^j .
+\end{equation}
+Purity here concerns the actual stalks. In the proof of \cite[Theorem 2.1(ii)]{P}, the splitting is in mixed Hodge modules. After the shifts
+the variations \(A_n^j,B_n^j\) have weight \(j\) on their smooth
+supports. At a point of \(D\) both give ordinary fibres, so proper
+base change gives pure cohomology in degree \(j\). The map to \(A_n^j\)
+is canonical by restriction off \(D\) and extension, since separating
+monodromy acts trivially. For a geometric fibre \(Y_n\) over \(D\) it gives
+the specialization map from special to nearby cohomology
+\begin{equation}\label{eq:specialization}
+ 0\longrightarrow B_n^j\longrightarrow H^j(Y_n)
+        \xrightarrow{\operatorname{sp}} A_n^j\longrightarrow0 .
+\end{equation}
+The monodromy groups used for invariants on \(S,D\) are respectively
+\(G\) and \(H=(\mathrm{SL}_2\times\mathrm{SL}_2)\rtimes S_2\), with
+the two elliptic planes symplectically orthogonal. Here and below
+invariants are unchanged by taking Zariski closure. On the ordered
+divisor the two modular groups are Zariski dense in the two factors.
+Relative duality in \eqref{eq:splitting} pairs \(A_n^j\) with \(A_n^{2n-j}\) and
+\(B_n^j\) with \(B_n^{2n+2-j}\) up to twist.
+
+We recall two useful details of the fibre descriptions.
+
+\smallskip\noindent By Petersen and Tommasi \cite[Propositions 4.1--4.2 and \S4]{PT}
+  the \(G\)-invariants of \(A_n^*\) are generated by point and diagonal
+  classes and rational-tail boundaries. All lift to tautological classes
+  on \(X_n\). The point is half the one-mark cotangent class. The
+  diagonal is pulled back from the two-mark rational tail. The action
+  on cohomology is induced by that on \(H^1(C_0)\), fixing boundary
+  divisors. Fibre Poincar\'e duality restricts perfectly to invariants
+  by semisimplicity. On an elliptic factor with one distinguished
+  attaching flag, \cite[Proposition 3.1(i) and Remark 3.2]{P} identify the
+  tautological cohomology with the monodromy invariants on its fibre.
+
+\smallskip\noindent For later dimension comparisons we use Li \cite[\S4.1, Theorem 4.2]{L}. A forest consists of nested
+  or disjoint subsets of the labels, including all singletons.
+  If \(c\) is the number of roots and \(r_I\) the number of children
+  of a nonsingleton \(I\), take one summand
+  \(H^{j-2\sum e_I}(C_0^c)\) for each choice
+  \(1\le e_I\le r_I-2\). Their sum gives \(A_n^j\) up to twists.
+  This is the dimension-one specialization of Li's motive decomposition.
+  The correspondences are monodromy equivariant since their formulas
+  use diagonal strata, the maps to the partial diagonals and Chern
+  and boundary classes, all defined in the smooth family. The empty
+  marking set gives a point. In particular a constituent of weight
+  \(l+k\) needs \(l+k\le n,j,2n-j\), by K\"unneth and duality.
+
+The \(H\)-fixed lines in irreducible \(G\)-modules occur precisely in
+\(V_{2a,2a}\), \(a\ge0\). Here is a derivation including the parity.
+Write \(u,v\) for the two elliptic polarizations in \(\wedge^2V\) and
+\(W=(u+v)^\perp\) under wedge pairing. The action on \(W\) maps
+\(G\) onto \(\mathrm{SO}_5\) by simplicity and dimension. The stabilizer
+of \(u-v\) preserves the two planes, hence is the ordered subgroup.
+Over \(\mathbb C\) the orbit is the affine quadric of the same nonzero
+norm. Its functions are filtered by polynomial degree with successive
+quotients
+\begin{equation}\label{eq:harmonic}
+ \operatorname{Sym}^s W/(\mathcal Q\,\operatorname{Sym}^{s-2} W)
+                  \simeq V_{s,s},
+\end{equation}
+where \(\mathcal Q\) is the invariant quadratic. Indeed a highest
+weight power survives, and the difference of the two symmetric-power
+dimensions is \((s+1)(s+2)(2s+3)/6\), the Weyl dimension.
+By evaluation at the base point, equivariant maps into functions on
+the orbit correspond to ordered-stabilizer invariant functionals
+(the inverse uses matrix coefficients). Swap acts by the antipodal
+map, hence by \((-1)^s\). This proves the assertion over \(\mathbb Q\)
+as well. \cite[Remark 3.5 and Theorem 5.1]{P} give nonzero Gysin for
+\(a=0\) and \(a\ge2\), and zero for \(a=1\). Passing from the ordered
+product in that theorem doubles the push from \(D\).
+
+
+\section{The radical in cohomology}
+\begin{proposition}\label{prop:radical}
+The degree-two Leray symbol induces an isomorphism
+\begin{equation}\label{eq:types}
+ K_H^d(X_n)\simeq\bigoplus_{a\ge2}L_a\otimes M_{n,a}^{2d-2}.
+\end{equation}
+Every \(L_a\) in this sum has dimension one.
+\end{proposition}
+
+\begin{proof}
+Put \(t=2d,\ q=t-2,\ r=2n+2-t\), allowing out-of-range groups to be
+zero. By \cite[Theorem 3.4 and proof of Theorem 3.6]{P}, the tautological
+contributions in total degree \(t\) are
+\begin{equation}\label{eq:contributions}
+ \begin{array}{c|l}
+ \text{base degree}&\text{contribution}\\ \hline
+ 0 &(A_n^t)^G,\ (B_n^t)^H\\
+ 2 &[D]\otimes(A_n^q)^G,\ \displaystyle\bigoplus_{a\ge2}L_a\otimes M_{n,a}^q .
+\end{array}
+\end{equation}
+Here the full-support trivial system on \(S\) contributes in base
+degrees zero and two, and the trivial system on \(D\) only in degree
+zero. For a nontrivial type the contribution is the Gysin image
+\(L_a\), one line for \(a\ge2\) by Section~3.
+We use the Leray filtration, with no assertion that a splitting
+preserves products. In particular the edge image consists of all global sections
+in the first row. The second row is the symbol of the kernel of the
+edge map on tautological classes. There is no higher filtration on that
+kernel. The possible additional cohomology mentioned in \cite[Proposition 2.3, footnote 1]{P}, contributes no tautological summand in \cite[Theorem 3.4]{P}.
+
+Here is also a local explanation of the boundary edge assertion.
+In the ordered family the components of \(Y_n\) are indexed by subsets
+\(I\subseteq [n]\) on the first side. Each is a product of the two
+genus-one rational-tail fibres with a distinguished flag on each.
+The local equation for the inverse image of the separating divisor
+is the product of the smoothing parameters along the path between
+the elliptic vertices. Indeed forgetting a bivalent rational bridge
+multiplies the two smoothing parameters, up to a unit, by plumbing
+at its two ends. Forgetting tails off the path leaves these node
+parameters unchanged up to units. Thus all components occur once.
+Ordering the elliptic ends distinguishes the cuts, since each intervening
+stable rational subtree carries a marking. Write \(\widetilde Y_n\)
+for the disjoint union of components. By purity in \eqref{eq:splitting} and
+Deligne \cite[Proposition 8.2.5]{D},
+\begin{equation}\label{eq:equalizer}
+ H^k(Y_n)\hookrightarrow H^k(\widetilde Y_n)
+   \rightrightarrows H^k(\widetilde Y_n\times_{Y_n}\widetilde Y_n)
+\end{equation}
+identifies the first group with the equalizer. The fibres are proper
+with smooth normalization. Fixing the stabilized curve removes its
+automorphisms, and the contracted marked rational trees have none.
+
+On a transverse analytic disk through the split surface, the total
+space is smooth by the local equation. In a sufficiently small
+neighborhood, or taking the limit over shrinking disks, a class of
+\((B_n^t)^H\) extends by proper base change and restricts to zero on a
+nearby fibre. Its restriction over the punctured disk is then in the
+coinvariants of \(H^{t-1}(F_n)\) by the circle exact sequence. It is
+fixed by simultaneous inversion, while those coinvariants have sign
+\(-1\) by the fibre description. Indeed the automorphism \(-1\) of
+the abelian family acts over the disk by the Torelli identification
+and acts on smooth curves by the hyperelliptic involution. Hence the
+class comes from cohomology with supports, identified by duality with
+\(H_{2n+2-t}(Y_n)\). By \eqref{eq:equalizer} this homology comes from the components.
+The resulting map to \(H^t(Y_n)\) is component Gysin followed by
+restriction. It varies equivariantly along \(D\), being given by
+restriction to intersections and self-intersection by the component
+normal bundles. Thus one may take \(H\)-invariant preimages by
+semisimplicity. By \cite[Proposition 3.1(i)]{P}, these come from tautological
+classes on the two genus-one factors, and gluing gives the desired
+global lifts. For the other edge summand use the smooth-fibre lifts
+above and subtract any boundary discrepancy.
+
+We now check the pairing. Evaluate in degree \(2n+2\) by
+\(f_{n*}\) into \(H^2(S)=\mathbb Q[D]\). This is nonzero on the
+socle by multiplying \(f_n^*[D]\) by a lift of the fibre point
+class, so is an equivalent test. If a tautological class has nonzero
+edge, its restriction to \(Y_n\) is nonzero by \eqref{eq:splitting}--\eqref{eq:specialization}.
+It is detected on some normalized component by \eqref{eq:equalizer}. Fibre duality
+on the components is perfect on monodromy invariants, again by
+semisimplicity. A complementary invariant is a sum of products of
+genus-one tautological lifts. Gluing them and using the projection
+formula gives the nonzero fibre pairing times \([D]\), up to the
+nonzero ordering factor. The component test has degree \(2n-t\)
+before gluing. In particular it has edge supported on \(D\) after
+gluing, which will detect every nonzero pure boundary edge.
+
+For a class of filtration two only the edge of its partner can
+contribute. Indeed cup and proper trace give a map on associated
+graded groups induced by
+\[
+ R^q f_{n*}\mathbb Q\otimes R^r f_{n*}\mathbb Q
+        \longrightarrow \mathbb Q(-n).
+\]
+Here \(q+r=2n\). This follows by applying ordinary truncation to cup
+product and the relative trace \(Rf_{n*}\mathbb Q\to\mathbb Q[-2n](-n)\).
+Higher filtration maps to zero on \(H^2(S)\). Any term supported on
+\(D\) maps to zero as a sheaf map to a local system. The remaining
+map is determined on the smooth locus, where it is fibre duality.
+The \(A_n^r\) edge of any global test is \(G\)-invariant. Thus it annihilates all nontrivial
+systems in the second row of \eqref{eq:contributions}, and detects the entire trivial part
+there. This proves \eqref{eq:types}. It also explains perfection of the quotient by the radical. The two full-support trivial pieces pair across the rows, and
+the boundary edges pair perfectly with complementary boundary edges
+by the component test. This last pairing is independent of changes
+of lift by filtration two. Symmetry of dimensions alone would not
+give this conclusion.
+\end{proof}
+
+\section{Detecting and transporting the product classes}
+\begin{proposition}\label{prop:transport}
+Let \(s=2a\), \(m=2s\), \(q=2d-2\). For \(a\ge2\)
+the \(V_{s,s}\) symbol of \(\Delta_{2,s}\) on \(X_m\) is nonzero.
+Using \(Q_*(P^*(-)\,\alpha)\) as in \eqref{eq:span} gives every vector of
+\(L_a\otimes M_{n,a}^q\) separately.
+
+Moreover \(\Delta_{2,2}=0\) in Chow, although the corresponding
+tensor before Gysin has a nonzero \(V_{2,2}\) component.
+\end{proposition}
+
+\begin{proof}
+Start on the \(s\)-fold fibre power of the universal abelian surface over \(S\).
+Multiplication by two acts by \(2^j\) in fibre degree \(j\), so
+distinct eigenvalues split Leray by fibre degree. The product class is the push from the ordered
+divisor of the product of the \(s\) first-elliptic point classes.
+Its symbol on the unordered divisor, before Gysin, is
+\begin{equation}\label{eq:tensor}
+ u^{\otimes s}+v^{\otimes s}\in(\wedge^2V)^{\otimes s}.
+\end{equation}
+Indeed each zero divisor is rigidified theta on the elliptic family
+(\(\lambda_1=0\) there rationally), of fibre degree two.
+The ordered trace adds the two choices. Gysin shifts base degree by
+two with the indicated coefficient, since its Thom class comes from
+the base and commutes with fibre projection.
+
+First check radical membership, allowing arbitrary \(s\ge0\) for
+this step. Write \(z_s\) for the fibre class of \(Z_s\).
+On \(S\) we have \(2[D]=10\lambda_1\) in Chow. Indeed,
+for \(s=0\) the ordered class is \(2[D]\) and its difference from
+the projection vanishes by \cite[Theorem 52(i)]{C} and \cite[Theorem 2]{CLS} at
+\((2,0)\). By the projection formula the correction \(10\lambda_1 Z_s\)
+is the push of \(2Z_s|_D\). Consequently the corrected tensor before
+Gysin is
+\[
+               u^{\otimes s}+v^{\otimes s}-2z_s .
+\]
+All three terms have fibre degree \(2s\) under multiplication by two.
+By \cite[Propositions 36 and 47]{C}, \(z_s\) pairs with every complementary
+\(G\)-invariant just as \(u^{\otimes s}\) does. In fact invariant
+cohomology on the abelian power is the cycle image of the tautological
+ring of the polarized fibre, and \cite[Proposition 47]{C} computes the projection
+for that pairing. The same holds for \(v\) by swap. Since fibre duality
+is perfect on invariants, the corrected tensor has zero trivial
+projection.
+
+It follows already that every Abel--Jacobi pullback of this difference
+with integral rows of sum zero belongs to the genus-two radical.
+We spell out tautologicality for the common elliptic factor
+in \eqref{eq:delta}, comparing \cite[(59) and Theorem 51]{C}.
+Let \(A\) be the matrix and \(b_A\) the resulting map.
+Formula (59) of \cite{C} gives tautological theta pullbacks for
+each row and each sum of two rows. Subtracting the two individual
+pullbacks from the pullback for their sum gives the Poincar\'e
+pullback. This treats the determinant correction.
+
+For \(P_s\), pull the ordered divisor back to \(X_n\). Its components
+are the ordered cuts \(I\) of Section~4, each of multiplicity one.
+Indeed \(f_n\) is flat as a composite of universal curves, so
+the Cartier divisor pulls back with the multiplicities of the
+local equation there. Refined pullback of the push defining \(P_s\)
+is thus the sum of the gluing pushes with the zero divisors
+restricted to each cut. This follows by base change for the divisor
+and the projection formula for its line bundle insertions.
+On the first elliptic side a row \((a_i)\) becomes the weights
+\((a_i)_{i\in I}\) together with \(\sum_{i\notin I}a_i\) at the
+attaching flag. Indeed the other side contracts to that flag under
+projection of the Jacobian to the first factor. The resulting row
+again sums to zero. The first-elliptic zero divisor therefore pulls
+back to the genus-one theta expression of \cite[(59)]{C}, also for
+a zero row by rigidification. Multiplying these expressions on the
+same side and gluing proves \(b_A^*P_s\) tautological for every \(s\).
+
+Pullback over \(S\) preserves the
+Leray filtration, and on the full-support degree-two symbol acts by
+the equivariant map on smooth fibres. It cannot create a trivial
+constituent. Thus Proposition~\ref{prop:radical} applies, and the socle cycle isomorphism gives
+the Chow assertion. In particular \(\Delta_{2,2}=0\) in Chow by
+perfection at \((2,4)\) \cite[Theorem 2]{CLS}. This recovers the genus-two vanishing in
+\cite[Theorem 52(ii)]{C} without using its computation. For general \(s\)
+the correction \(z_s\) itself is invariant, so only \eqref{eq:tensor} matters for
+the nontrivial projection.
+
+Project each factor to \(W\), symmetrize and use \eqref{eq:harmonic}. For even \(s>0\)
+the result is
+\begin{equation}\label{eq:power}
+ 2^{1-s}(u-v)^s\bmod\mathcal Q .
+\end{equation}
+This is nonzero because the nondegenerate quadratic in five variables
+cannot divide a power of a nonzero linear form. For \(a\ge2\)
+\cite[Theorem 5.1]{P} now gives a nonzero symbol on \(S\).
+
+On \(F_m\) the Abel--Jacobi map factors through \(C_0^m\).
+On one pair the degree-one pullback is \(h\mapsto h_1-h_2\).
+In bidegree \((1,1)\) the pullback of \(h\wedge k\) is
+\(-h\otimes k+k\otimes h\). This is injective on \(\wedge^2 V\),
+and the all-ones K\"unneth projection is injective on the tensor product
+in \eqref{eq:tensor}. Pullback from \(C_0^m\) to \(F_m\) is injective by degree one.
+This proves detection in the specified full-support summand on
+\(X_m\), by functoriality of Leray and projection to \(A_m^m\) in
+\eqref{eq:splitting}. The map of coefficient sheaves to \(A_m^m\) is determined off
+\(D\). The calculation before Gysin works also at \(a=1\).
+
+At the first possible marking count \(m=2s\), all occurrences of
+\(V_{s,s}\) come from \(V^{\otimes m}\), by the forest formula. Its multiplicity
+module under permutation of labels is \(S^{(2^s)}\), as in \cite[Proposition 4.5 and Remark 4.6]{PT}. Indeed, in a symplectic weight basis
+a weight \((s,s)\) tensor can only use the two positive basis vectors.
+The highest vectors there are the \(\mathrm{GL}_2\) highest vectors
+of type \((s,s)\), since the remaining positive root operators kill
+the positive plane. Schur--Weyl gives \(S^{(s,s)}\) and odd K\"unneth
+degrees supply the sign twist. Thus permutations span the projected
+multiplicity. For \(s=6\) the coefficient representation has dimension
+140 by \eqref{eq:harmonic}, and the marking multiplicity has dimension
+\(\binom{12}{6}/7=132\) by the hook formula. For \(s=4\) the latter
+is 14.
+
+For all marking counts we need the following stronger correspondence
+statement, including \(s=2\). Every equivariant map
+\begin{equation}\label{eq:correspondence}
+ T:A_m^m\longrightarrow A_n^q
+\end{equation}
+is induced on smooth fibres by \(Q_*(P^*(-)\,\alpha)\) with
+\(\alpha\in R^{d+s-1}(X_{m+n})\). Fibre duality writes \(T\) as
+a \(G\)-invariant K\"unneth class in \(A_m^m\otimes A_n^q\).
+Pull this class back under
+\[
+                 F_{m+n}\longrightarrow F_m\times F_n .
+\]
+This map is proper of degree one, as seen on disjoint configurations.
+The pullback is invariant and lifts to \(\alpha\) by \cite[Proposition 4.2]{PT}. Its degree
+is \(m+q=2(d+s-1)\). Projection formula and degree one give exactly
+\(T\). This explains why diagonal and rational-tail classes on the
+extra markings suffice even for multiplicities from blow-ups.
+
+On Leray symbols the action on the full-support part in base degree
+two is \(H^2(S,T)\). In detail, pullback over \(S\), cup with the
+fixed class and the trace for \(Q\) compose to a derived map of
+degree \(q-m\) between the two direct images on \(S\). Its map of
+cohomology sheaves in degrees \(m,q\) is the stated correspondence
+on the smooth locus. After projection to \(A_n^q\) there is no map
+from a sheaf supported on \(D\), so this determines it everywhere.
+Ordinary truncation gives the assertion on Leray, preserving the
+base index. All maps \eqref{eq:correspondence} may therefore be used, in particular
+ones zero on every other isotypic component. Semisimplicity and the
+nonzero projected vector give every requested multiplicity vector.
+
+Pullback, multiplication and pushforward preserve the radical by projection
+formula and the change of socle degree. Together with Proposition~\ref{prop:radical} this proves
+\eqref{eq:span} in cohomology. The range in \eqref{eq:span} follows from the weight bound on
+\(A_n^q\).
+\end{proof}
+
+\section{Restriction in Chow}
+Let \(J_n^d\subset R^d(X_n)\) be the span of pushforwards of
+tautological products from the separating gluings of two genus-one
+factors. This includes every stratum with two positive vertices by
+cutting any edge on their path. The sum \(J_n\) is an ideal by
+restriction to gluings and projection formula, and is preserved by
+forgetful pullback. For the latter, adding a mark to a glued graph
+sums the two choices of side with the pulled-back decorations, by
+flatness of the universal curve.
+
+\begin{lemma}\label{lem:restriction}
+Restriction to a smooth
+fibre followed by cycle class induces
+\begin{equation}\label{eq:smooth}
+ R^d(X_n)/J_n^d \ \simeq\ (A_n^{2d})^G .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+The fibre generators give surjectivity. For \(n\le6\) the cycle
+map is injective by \cite[Theorem 2]{CLS}, or by the forgetful
+argument at the end of Section~2.
+If smooth-fibre restriction vanishes, the remaining edge is a
+boundary edge, lifted by gluings as in Proposition~\ref{prop:radical}. Subtract these lifts.
+In filtration two only the trivial term of \eqref{eq:contributions} occurs since \(n<8\).
+It is lifted by \(f_n^*[D]\) times smooth-fibre lifts, hence again
+in \(J_n\). This proves \eqref{eq:smooth} in the small range.
+
+Now write \(D_I\) for the rational-tail divisor with labels
+\(I\subseteq[n]\), \(|I|\ge2\), and set
+\[
+ K_i=\text{pullback of }\psi_i\text{ from }X_1,\qquad
+ d_{ij}=\sum_{I\supseteq\{i,j\}}D_I .
+\]
+Thus \(d_{ij}\) is pulled back from the two-mark rational tail.
+Modulo \(J_n\) the ring is generated by \(K_i,D_I\).
+Indeed only graphs with one positive vertex need be considered.
+Genus-zero decorations expand in boundary strata by the genus-zero
+presentation (see \cite[\S1.2 and Theorem 2]{CLS}). On the genus-two vertex
+retain one representative label for each outgoing tail and all
+labels on that vertex. Forgetting the others restricts to the
+projection to the genus-two factor, with the representatives at
+the attaching points. Thus its decorations lift on the ambient space.
+The forgetful identities for \(\psi,\kappa\) express these lifts by
+\(K_i,D_I\) and classes from \(X_0\) by successive application of
+\(\psi_i=\pi^*\psi_i+D_{\{i,\mathrm{new}\}}\) and
+\(\kappa_j=\pi^*\kappa_j+\psi_{\mathrm{new}}^j\) for \(j>0\).
+Positive base classes vanish modulo \(J_n\) by the small case.
+Undecorated rational-tail trees are intersections of their edge
+divisors, by their independent node parameters.
+
+On a smooth fibre \(K_i,d_{ij}\) are pulled back from canonical
+classes and diagonals on \(C_0^n\). By Tavakol \cite[Theorem 1.3 and Lemma 1.5]{T}, all relations
+of these classes on the power are generated on at most six labels.
+More explicitly, with \(a_i=K_i/2,\ b_{ij}=d_{ij}-a_i-a_j\), they are
+\begin{equation}\label{eq:tavakol}
+ a_i^2=a_i b_{ij}=0,\qquad b_{ij}^2=-4a_i a_j,\qquad
+ b_{ij}b_{ik}=a_i b_{jk},\qquad
+ \sum_{\text{matchings of six labels}}\prod b_{ij}=0 .
+\end{equation}
+Indices in each pattern are distinct. Tavakol gives the presentation in
+Chow and perfect pairing there, which gives the same presentation in
+cohomology since the top product of points has degree one. Equivalently
+the last relation is the symplectic Pfaffian with the K\"unneth signs.
+Each relation in \eqref{eq:tavakol} holds modulo \(J_n\) by \eqref{eq:smooth} on its own labels
+and pullback. This step avoids assuming exactness of an arbitrary
+tautological localization sequence.
+
+For clarity we give the reduction for all remaining generators,
+following the forest relations in \cite[\S\S3--4]{T}. Eliminate \(D_{\{i,j\}}\)
+using \(d_{ij}\). Products with overlapping nonnested tails vanish.
+On a factor \(D_I\), indices inside \(I\) become interchangeable in
+\(K_i\) and in \(d_{ik}\) for \(k\notin I\), and \(d_{ij}=-K_i\)
+there for \(i,j\in I\). Indeed forget down to the indicated marks.
+In the last case the two-mark tail section has normal class minus
+the cotangent class at the attachment, since the rational factor is
+three-pointed. Hence a monomial in the remaining \(D_I\)'s gives
+a forest, and its coefficient polynomial needs only one representative
+per root, including singleton roots.
+
+Let \(I\) have \(b\) children, counting singletons. Take one
+representative in each child, and a tree on these \(b\) representatives
+with edges \(e=\{i,j\}\). Then
+\begin{equation}\label{eq:tree}
+ \left(\prod_{\substack{J\text{ child of }I\\|J|>1}}D_J\right)
+ \prod_{e}\left(d_{ij}-\sum_{L\supseteq I}D_L\right)=0.
+\end{equation}
+To see this, expand each parenthesis as a sum of tails containing the
+edge but missing some element of \(I\). A compatible selection must
+contain both children met by each edge, by nesting with the child
+divisors. Edges sharing a representative have intersecting tails.
+Connectedness forces a single maximal selected tail containing all
+children, a contradiction. Solving \eqref{eq:tree} for the term containing
+\(D_I^{b-1}\) and the child factors reduces an excessive exponent
+to terms using \(d_{ij}\) or strict supersets of \(I\). This terminates
+by lexicographic descent of exponent vectors ordered by increasing
+subset size, keeping \(d_{ij}\) as a coefficient. Recompute the forest
+after each replacement.
+
+The resulting span has the indexing bound in Li's
+formula, with \(1\le e_I\le r_I-2\). For each forest and exponent
+choice its coefficient dimension is at most the dimension of
+\(H^{2d-2\sum e_I}(C_0^c)^G\) by \eqref{eq:tavakol} and \cite[Proposition 4.1]{PT}.
+Adding these bounds gives \(\dim(A_n^{2d})^G\), proving \eqref{eq:smooth}.
+\end{proof}
+
+\section{Relations on the separating boundary}
+\begin{proposition}\label{prop:boundary}
+For \(1\le d\le n+1\), put \(q=2d-2\), \(r=2n+2-2d\). Then
+\begin{equation}\label{eq:bound}
+ \dim J_n^d\le
+ \dim H^r(Y_n)^H-\dim M_{n,1}^{q}.
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+First there is a surjection
+\begin{equation}\label{eq:phi}
+ \Phi:(H^r(Y_n)^H)^\vee\twoheadrightarrow J_n^d .
+\end{equation}
+Here is the precise convention. On the ordered base take the sum over
+all subsets \(I\) of the Chow groups of tautological products in
+codimension \(d-1\) on
+\[
+  \mathcal M^{\rm ct}_{1,I\cup\{*\}}\times
+  \mathcal M^{\rm ct}_{1,I^c\cup\{*'\}} .
+\]
+Take swap invariants. Such tuples map to \(J_n^d\) by \textit{half} the
+sum of the gluing pushes, still surjectively by averaging. This
+convention works for \(n=0\) as well. A tuple \(z\) gives the functional
+\begin{equation}\label{eq:functional}
+ \beta\longmapsto
+            \sum_I\int_{Y_{n,I}} z_I\,\beta|_{Y_{n,I}} ,
+\end{equation}
+where \(Y_{n,I}\) is the corresponding component with the elliptic
+curves fixed and classes are restricted to its fibre.
+
+Indeed the space of tuples identifies with
+\(H^{2d-2}(\widetilde Y_n)^H\) by \cite[Proposition 3.1(i)]{P}, and
+\cite[Theorem 2]{CLS} in genus one. Use K\"unneth and separate invariants of
+the two modular groups before swap. The same description applies
+to intersections of two different components, with a genus-zero
+factor inserted. Explicitly for \(I\subsetneq J\) the outside factors
+carry \(I,J^c\) and their cut flags, and the middle factor is
+\(\overline{\mathcal M}_{0,(J\setminus I)\cup\{*,*'\}}\).
+Incomparable cuts are disjoint. The middle factor has all cohomology
+tautological by Keel, as used in \cite[\S1.2]{CLS}. These product descriptions
+include all further degenerations of the marked components.
+
+Dualize \eqref{eq:equalizer}, using Poincar\'e duality on its smooth component and
+intersection terms and exactness of invariants. The resulting map
+\eqref{eq:functional} is onto. Its kernel is spanned by invariant sums of differences
+of the two pushes from double intersections in codimension \(d-2\)
+on those intersections. The two ordered cuts in \eqref{eq:equalizer} allow both orientations. Exactness
+of invariants gives invariant preimages in the direct sum of these
+ordered terms, including when swap reverses the order.
+To lift these relations to Chow, take the product lifts just described,
+push to each component, then glue. Restriction to the fixed elliptic
+fibres commutes with these pushes by proper base change for refined
+intersection, since the families of components and intersections are
+smooth over the ordered base. The component tuple is determined by
+its fibre classes by genus-one injectivity. Both composites glue the
+same three-vertex tree, so their difference vanishes in Chow after
+push to \(X_n\). This proves the factorization \eqref{eq:phi}. We have used
+only relations which certainly hold, with no injectivity assumption
+about \(J_n^d\).
+
+\smallskip\noindent\textit{The four-mark relation before pushforward.}
+
+Via \eqref{eq:specialization} and smooth-fibre duality there is an injection
+\begin{equation}\label{eq:injection}
+ \iota:(A_n^q)^H\hookrightarrow (H^r(Y_n)^H)^\vee,\qquad
+       w\longmapsto\left[\beta\mapsto
+                    \int_{F_n}w\,\operatorname{sp}(\beta)\right].
+\end{equation}
+We show that \(\Phi\iota\) kills the entire \(V_{2,2}\) part.
+The dimension of that fixed space is \(\dim M_{n,1}^{q}\) by \eqref{eq:harmonic}.
+
+Use the first four marks of \(X_{4+n}\) in two pairs, with \(P,Q\)
+as in \eqref{eq:span}. Let \(b\) denote their Abel--Jacobi map to the second
+power of the universal abelian surface, also writing \(b\) for the
+map on \(X_4\). On the ordered separating base let \(U\) denote
+the product of the two first-elliptic zero divisors and \(U'\) its
+swap. Put
+\[
+ Z=\frac{1}{\kappa_{2,2}}
+       \det\begin{pmatrix}\theta_1&\eta_{12}/2\\
+                           \eta_{12}/2&\theta_2\end{pmatrix},
+ \qquad \kappa_{2,2}=2(2+1/2)=5 .
+\]
+By \cite[Theorem 12 and \S5.7]{C} the subtracted term is \(10\lambda_1 Z\).
+Using \(10\lambda_1=2[D]\) from Proposition~\ref{prop:transport}, the boundary representative
+of \(P^*\Delta_{2,2}\), in the half-sum convention, is the restriction
+to each component of
+\begin{equation}\label{eq:representative}
+ b^*(U+U'-2Z).
+\end{equation}
+To verify this identity, first push \(U\) along the ordered product
+on the abelian powers. Its support map is obtained by base change
+of the ordered divisor. Pulling back by \(b\) gives the ordered
+inverse image of the divisor with the restricted insertions,
+since the base divisor is Cartier and stays Cartier by flatness of \(f_{4+n}\).
+Equivalently apply refined graph pullback, using Tor independence for
+this divisor, and the projection formula for the line bundle insertions.
+Its fundamental cycle is the sum of components with multiplicity
+one by the local equation above. Summing \(U'\) gives the same push
+as \(U\), by interchanging the sides. The half-sum of the \(-2Z\)
+terms gives exactly the correction. On each component these insertions
+are tautological products. A label across the cut is replaced by the
+attaching flag in the elliptic difference. A difference of coincident
+flags is zero as a map and has zero rigidified theta pullback.
+For the remaining divisors use \cite[(59)]{C}, or the genus-one diagonal
+with the flag as origin.
+
+Take \(\alpha\in R^{d+1}(X_{4+n})\) realizing \eqref{eq:correspondence} for \(m=4\).
+Multiply \eqref{eq:representative} by \(\alpha\) and push on each side by forgetting the
+first four marks, retaining the cut flags. This gives a tuple for
+\eqref{eq:functional}. Indeed stabilization commutes with gluing along the retained
+flags, even if a bridge contracts, and each genus-one side with its
+flag is stable. Its image under \(\Phi\) is
+\begin{equation}\label{eq:vanishing}
+ Q_*(\alpha P^*\Delta_{2,2})=0\quad\text{in Chow},
+\end{equation}
+by the four-mark vanishing proved in Proposition~\ref{prop:transport}.
+
+The key point is the value of the tuple \textit{before} \eqref{eq:vanishing}. Identify
+the cohomology of the abelian power over a transverse disk by parallel
+transport, and write \(z\) for the fibre class of \(Z\). Put
+\[
+  w_0=b_{F_4}^*(u^{\otimes 2}+v^{\otimes 2}-2z)\in(A_4^4)^H .
+\]
+Then the functional is precisely \(\iota(Tw_0)\). For
+\(\beta\in H^r(Y_n)^H\) the computation is
+\begin{equation}\label{eq:integration}
+ \begin{aligned}
+ \eqref{eq:functional}&=\int_{[Y_{4+n}]} b^*(U+U'-2Z)\,\alpha\,Q^*\beta\\
+     &=\int_{F_{4+n}} P^*w_0\,\alpha|_{F_{4+n}}\,
+                         Q^*\operatorname{sp}(\beta)\\
+     &=\int_{F_n}T(w_0)\,\operatorname{sp}(\beta).
+\end{aligned}
+\end{equation}
+For the first equality use fibrewise proper pushforward and projection
+formula on the components. Each source component contributes once,
+including when different cuts stabilize to the same target cut.
+The first integral is evaluation on the sum of the component
+fundamental classes. For the second equality, \(U+U'-2Z\) on the
+split abelian fibre extends \textit{topologically} over the disk by
+smooth proper base change. Pull this extension back by \(b\).
+The class \(\beta\) extends on a sufficiently small neighborhood by
+proper base change, and \(\alpha\) already lives on the total space.
+Integration of the product agrees on central and nearby fibres
+because the relative trace to \(H^0\) of the disk evaluates on the fibre
+fundamental cycles. Concretely, the fibres are Cartier divisors of
+a smooth total space over the disk, and the Thom class of a base
+point pulls back to their dual class with the divisor multiplicities.
+The compactly supported point classes of the disk agree. This proves
+the equality even though the elliptic splitting need not extend
+algebraically. The last equality is \eqref{eq:correspondence}.
+
+By \eqref{eq:tensor}--\eqref{eq:power} and the all-ones K\"unneth projection, \(w_0\) has nonzero
+\(V_{2,2}\) component. The subtraction is invariant under \(G\).
+Take maps \eqref{eq:correspondence} supported only on \(V_{2,2}\). Their values on
+\(w_0\) run over the entire fixed space of this type in \(A_n^q\).
+Equations \eqref{eq:vanishing}--\eqref{eq:integration} and injectivity in \eqref{eq:injection} supply the claimed
+number of independent relations in the source of \eqref{eq:phi}. This proves
+\eqref{eq:bound}. Merely knowing that the Gysin map vanishes in cohomology
+would not justify \eqref{eq:vanishing}.
+\end{proof}
+
+\begin{theorem}\label{thm:cycle}
+Cycle class identifies tautological Chow with tautological
+cohomology on \(X_n\) for every \(n\ge0\). For \(1\le d\le n+1\),
+set \(q=2d-2\), \(r=2n+2-2d\). Let \(U_n^q\) be the
+\(H\)-fixed part of the \(V_{2,2}\)-isotypic summand of \(A_n^q\).
+There is an exact sequence
+\[
+ 0\longrightarrow U_n^q\xrightarrow{\iota}
+ (H^r(Y_n)^H)^\vee\xrightarrow{\Phi}R^d(X_n)
+ \longrightarrow (A_n^{2d})^G\longrightarrow0 .
+\]
+\end{theorem}
+
+\begin{proof}
+Put \(t=2d\).
+By \eqref{eq:specialization}, semisimplicity, and the two dualities following \eqref{eq:specialization},
+\[
+ \dim H^r(Y_n)^H
+ =\dim(B_n^t)^H+\dim(A_n^q)^H
+ =\dim(B_n^t)^H+\dim(A_n^q)^G
+       +\sum_{a\ge1}\dim M_{n,a}^q .
+\]
+Lemma~\ref{lem:restriction} adds \(\dim(A_n^t)^G\) to the bound in Proposition~\ref{prop:boundary}. Subtracting the
+\(a=1\) term gives exactly \(\dim\RH^t(X_n)\) by \eqref{eq:contributions}.
+The cycle map onto this image must therefore be an isomorphism.
+For \(d=0\) use the unit. Above \(n+1\) both \eqref{eq:smooth} and the groups
+on the normalized boundary vanish by fibre dimension. This proves
+the cycle isomorphism and transports \eqref{eq:span} from cohomology.
+
+In particular \eqref{eq:bound} is an equality.
+Indeed \eqref{eq:smooth} gives the last kernel \(J_n^d\), \eqref{eq:phi} maps onto it,
+and \eqref{eq:vanishing}--\eqref{eq:integration} account for the full dimension lost in \eqref{eq:bound}. Thus
+relations among the normalized separating tuples are generated by
+the double-intersection differences and the transported four-mark
+relations. This assertion concerns the tuples of actual tautological
+classes on the products.
+\end{proof}
+
+One can also check the count in \eqref{eq:contributions} from below. The edge lifts of
+Proposition~\ref{prop:radical} give its first row. Multiplying smooth-fibre lifts by \(f_n^*[D]\)
+gives the trivial symbols of the second, and the projected classes in
+Proposition~\ref{prop:transport} attain every other listed multiplicity. Together they reach the
+Chow upper bound. In particular \eqref{eq:module} below uses the Gysin \emph{image}
+for each type, even if its ambient cohomology is larger.
+
+\section{Minimal generators on a fixed space}
+\begin{proposition}\label{prop:minimal}
+Write \(K=\bigoplus_d K^d(X_n)\) and \(R_+=R^{>0}(X_n)\). Then \(J_nK=0\) and \(K\cdot K=0\). As an
+\(S_n\)-module the quotient \(K/R_+K\) in degree \(2a+1\) is
+\begin{equation}\label{eq:module}
+ \operatorname{Ind}_{S_{4a}\times S_{n-4a}}^{S_n}
+          \bigl(S^{(2^{2a})}\boxtimes\mathbf 1\bigr)
+             \qquad(a\ge2,\ 4a\le n),
+\end{equation}
+and it vanishes in all remaining degrees. The noncrossing classes
+in Theorem~\ref{thm:generation} give a basis of this quotient. The same holds in cohomology.
+\end{proposition}
+
+\begin{proof}
+By the cycle isomorphism we may work in
+cohomology and call the \(a\)-summand of \eqref{eq:types} \(K_a\).
+Multiplication of a class in \(K_a\) by \(x\in R\) acts on its
+symbol by cup product with \(x|_{F_n}\). Indeed the source is
+in filtration two, so only the edge of \(x\) enters. A sheaf
+supported on \(D\) has zero map to the full-support local system
+in the target. The remaining map is determined on the smooth
+locus, and there is no higher tautological filtration by \eqref{eq:contributions}.
+In particular the action factors through \eqref{eq:smooth} and preserves each
+type \(a\). This proves \(J_nK=0\), and \(K\subseteq J_n\) gives
+\(K\cdot K=0\).
+
+\smallskip\noindent\textit{Generation in the first degree of each type.} Fix \(s=2a\),
+\(m=2s\) and \(U=V_{s,s}\). We show that all copies of \(U\) in
+\(A_n^q\) come from copies in \(V^{\otimes m}\) on \(m\) distinct
+labels by multiplication with smooth-fibre invariants. By the proof
+of \cite[Proposition 4.2]{PT}, \(H^*(F_n)\) is generated over \(H^*(C_0^n)\)
+by invariant rational-tail divisors. In degree \(q\) this gives a
+surjection from a sum of shifted copies of \(H^*(C_0^n)\), one per
+divisor monomial of bounded degree. Semisimplicity lifts any map from
+\(U\) through it. Remove the point and unit factors from each K\"unneth
+term. It remains to produce the maps \(U\to V^{\otimes k}\).
+Only even \(k\) occur since \(q\) and the removed degrees are even.
+
+Fix a copy \(U\hookrightarrow V^{\otimes m}\) and extend such a map
+to \(V^{\otimes m}\) by semisimplicity. Identify \(V^\vee\) with
+\(V\) by the polarization. The resulting invariant tensors are spanned
+by pairings of all \(m+k\) positions. Indeed project \cite[Proposition 4.1]{PT} on \(C_0^{m+k}\) to the all-ones K\"unneth summand. A monomial in
+\((m+k)/2\) point or diagonal classes can touch all positions only
+by using disjoint diagonals. Their projections are the pairing
+tensors, up to K\"unneth signs. Pairing two inputs kills \(U\), since
+\(V^{\otimes(m-2)}\) cannot contain weight of size \(m\).
+Each surviving diagram sends the \(m\) inputs to distinct output
+labels and inserts \(b_{ij}\) from \eqref{eq:tavakol} on the other pairs.
+The point, diagonal and tail multipliers all lift by \eqref{eq:smooth}.
+The forgetful maps on the fibres commute with projection to the
+curve powers, so these labelled insertions are precisely pullbacks
+followed by multiplication.
+
+In the first possible degree \(q=m\), all \(m\) units of cohomological
+degree must go to odd factors. The copies therefore come from
+\(m\)-subsets of labels, with no tail or point multiplier. They are
+independent by the K\"unneth decomposition and the degree-one map
+\(F_n\to C_0^n\). On each subset Proposition~\ref{prop:transport} gives \(S^{(2^s)}\).
+All later degrees use positive-degree multipliers, and earlier
+degrees contain no copy of this type. Since multiplication preserves
+type, this proves \eqref{eq:module}.
+
+\smallskip\noindent\textit{Choosing actual classes.} On one \(m\)-subset Proposition~\ref{prop:transport} gives a nonzero
+type-\(a\) vector for the reference matching. Fixing a basis of \(L_a\)
+and a highest vector in \(U\) identifies this multiplicity vector with
+a highest-weight tensor, equivariantly for permutations. In the
+highest-weight model of Proposition~\ref{prop:transport} write \(x,y\) for the two positive basis vectors.
+Swapping the ends of a pair fixes the class. In fact it negates
+one Abel--Jacobi coordinate, preserving the zero insertion and
+conjugating the determinant matrix by a diagonal sign. The odd
+K\"unneth sign therefore forces antisymmetry on the corresponding
+two tensor positions. As \(\bigwedge^2\langle x,y\rangle\) is a
+line, the vector for a matching is proportional, with nonzero
+scalar, to
+\[
+                     \prod_{\{i,j\}\in M,\ i<j}(x_i y_j-y_i x_j).
+\]
+In lexicographic order with \(x>y\), the leading word puts \(x\)
+at the left endpoints. For a noncrossing matching the word recovers
+every pair, since each right endpoint closes the last unmatched
+left endpoint. The words are the balanced words with no prefix
+having more right than left endpoints. Reflection up to the first
+bad prefix gives their count
+\(\binom{2s}s-\binom{2s}{s-1}=\binom{2s}s/(s+1)\), exactly the
+dimension from Proposition~\ref{prop:transport}. Thus these projections form a basis. Lower types
+in \(\Delta_M\) already lie in \(R_+K\) in this degree.
+Lifting the basis generates \(K\) by induction on degree, and
+removing any member loses a basis vector.
+\end{proof}
+
+\begin{proof}[Conclusion of the proof of Theorem~\ref{thm:generation}]
+It remains to determine the support.
+The range in \eqref{eq:span} is exact for each type.
+For \(2a+1\le d\le n+1-2a\), take \(4a\) odd factors and
+\(d-1-2a\) point factors on distinct labels. When \(4a\le n\)
+this realizes at least
+\[
+ \frac{\binom{4a}{2a}}{2a+1}\binom n{4a}
+                         \binom{n-4a}{d-1-2a}
+\]
+copies, already on the curve power. Taking \(a=2\) gives precisely
+the claimed total support. In particular both radicals of the pairing
+in degrees \(i,n+1-i\) vanish for \(i\le3\). For \(i=4\) the left
+radical vanishes and the right has dimension \(14\binom n8\), by
+duality \(A_n^{2n-8}\simeq (A_n^8)^\vee\) up to twist.
+This proves the genus-two case of \cite[Conjecture 3]{CLS} in both theories,
+for pairs in range.
+\end{proof}
+
+At eight marks, \(a=2\) and \(d=5\) are the only possibilities.
+There are no lower products to discard. For example, the adjacent
+pairs \(12,34,56,78\) give the leading word \(xyxyxyxy\), and
+\(18,27,36,45\) give \(xxxxyyyy\). Together with the other twelve
+noncrossing matchings these give a basis of \(K^5(X_8)\).
+The distinction between the dimension of \(V_{4,4}\), which is
+55, and its multiplicity, which is 14, matters here. Only the
+Gysin line in each copy enters the radical.
+
+\section{Twelve markings}\label{sec:twelve}
+The nonzero entries of \eqref{eq:types} for \(n=12\) have the following dimensions.
+\[
+\begin{array}{c|rr|r}
+ d &V_{4,4}&V_{6,6}&\text{Total}\\\hline
+ 5 & 6\,930 & 0 & 6\,930\\
+ 6 & 261\,558 & 0 & 261\,558\\
+ 7 & 816\,453 & 132 & 816\,585\\
+ 8 & 261\,558 & 0 & 261\,558\\
+ 9 & 6\,930 & 0 & 6\,930
+\end{array}
+\]
+Thus the \(816\,585\)-dimensional kernel in degree seven requires
+only 132 new generators. The other \(816\,453\) dimensions come
+from multiplying the \(6930=14\binom{12}8\) degree-five generators.
+
+Here is a direct count. For a forest with \(c\) roots and total
+decoration \(e\), take \(k\) odd factors and \(p=d-1-e-k/2\) point
+factors in \(H^*(C_0^c)\). Its contribution for \(a\) is
+\[
+ \binom ck\binom{c-k}p
+ [V^{\otimes k}:V_{2a,2a}]
+\]
+summed over even \(4a\le k\le c\), with impossible choices zero.
+For \(c\ge8\) the forest counts by \(c\), using \(x\) to record \(e\),
+are
+\[
+ 12:\ 1,\qquad 10:\ 220x,\qquad 9:\ 495(x+x^2),\qquad
+ 8:\ 792(x+x^2+x^3)+(9240+7920)x^2 .
+\]
+Indeed an internal vertex reduces the root count by its number of
+children minus one, at least two. Besides the single vertices there
+are only disjoint triples and a triple inside a five-set. Their counts
+are \(\binom{12}3\binom93/2\) and \(\binom{12}5\binom53\).
+
+For \(a=2\) and \(k=8,10,12\) the tensor multiplicities are respectively
+\(14,330,5445\). For example multiply the tensor character by the
+Weyl denominator and extract weight \((6,5)=(4,4)+(2,1)\).
+For each signed permutation \(w\) put
+\((i,j)=(6,5)-w(2,1)\) and sum
+\[
+ \det(w)\binom{k}{(k+i+j)/2}\binom{k}{(k+i-j)/2}.
+\]
+This follows because a weight step in \(V\) changes the sum and
+difference independently by one in absolute value. For \(k=12\)
+the sum is \(60984-9504-495-52272+792+5940=5445\).
+For \(a=3\) only the all-singleton forest and \(k=12\) contribute,
+as in Proposition~\ref{prop:transport}. Substitution gives the table. The symmetry here exchanges
+\(d\) and \(n+2-d\), one degree beyond the socle reflection.
+
+\section{The middle rank at seven markings}\label{sec:rank}
+
+We return to the notation of Section~2 and compute the dimension separately from the pairing argument. This
 also gives the exact value of the entry bounded in \cite[Table 1]{CLS}.
 
 \begin{proposition}\label{prop:rank}
@@ -356,8 +1314,8 @@ flag. For example \(P_2(z)=z(z-1)+z=z^2\).
 For three marks the collision of all three carries \(\Mb_{0,4}\),
 so \(P_3(z)=(z)_3+3(z)_2+z(1+x)=z^3+xz\).
 
-\newpage
-\noindent\textit{Taking invariants.} For a list \(\mu=(\mu_0,\ldots,\mu_3)\) let \(L_\mu\) act
+
+\smallskip\noindent\textit{Taking invariants.} For a list \(\mu=(\mu_0,\ldots,\mu_3)\) let \(L_\mu\) act
 \(\Q[x]\)-linearly on polynomials of degree at most seven in \(u\)
 by \(u^{2j}\mapsto\mu_j x^j\) and \(u^{2j+1}\mapsto0\).
 Here \(u=-t[H^1]\) and \(\mu_j\) is the invariant multiplicity in
@@ -422,6 +1380,13 @@ exposition, proof review and verification code.
 
 \raggedright
 \begin{thebibliography}{CLS}
+\bibitem[C]{C}
+S.~Canning, L.~Drakengren, J.~Feusi, D.~Holmes, A.~Iribar L\'opez,
+D.~Nesterov, D.~Oprea, R.~Pandharipande, J.~Schmitt and Z.~Sun,
+\emph{Torelli loci, product cycles, and the homomorphism conjecture for
+\(\mathcal A_g\)},
+\href{https://arxiv.org/pdf/2601.04353v3}{arXiv:2601.04353v3} (2026).
+
 \bibitem[CL]{CL}
 S.~Canning and H.~Larson,
 \emph{On the Chow and cohomology rings of moduli spaces of stable curves},
@@ -436,6 +1401,11 @@ S.~Canning, H.~Larson and J.~Schmitt,
 P.~Deligne, \emph{Th\'eorie de Hodge III},
 \href{https://www.numdam.org/item/PMIHES_1974__44__5_0.pdf}{Publ. Math. IH\'ES \textbf{44} (1974), 5--77}.
 
+\bibitem[L]{L}
+L.~Li, \emph{Chow motive of Fulton--MacPherson configuration spaces
+and wonderful compactifications},
+\href{https://arxiv.org/pdf/math/0611459v2}{arXiv:math/0611459v2} (2009).
+
 \bibitem[P]{P}
 D.~Petersen, \emph{Tautological rings of spaces of pointed genus two curves
 of compact type}, \href{https://arxiv.org/pdf/1310.7369v4}{arXiv:1310.7369v4} (2014).
@@ -444,5 +1414,10 @@ of compact type}, \href{https://arxiv.org/pdf/1310.7369v4}{arXiv:1310.7369v4} (2
 D.~Petersen and O.~Tommasi, \emph{The Gorenstein conjecture fails for
 the tautological ring of \(\Mb_{2,n}\)},
 \href{https://arxiv.org/pdf/1210.5761v1}{arXiv:1210.5761v1} (2012).
+
+\bibitem[T]{T}
+M.~Tavakol, \emph{The tautological ring of the moduli space
+\(\M^{\mathrm{rt}}_{2,n}\)},
+\href{https://arxiv.org/pdf/1101.5242v1}{arXiv:1101.5242v1} (2011).
 \end{thebibliography}
 \end{document}

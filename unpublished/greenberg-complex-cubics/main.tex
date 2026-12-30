@@ -4,7 +4,7 @@
 \usepackage[expansion=false]{microtype}
 \usepackage{xcolor}
 \usepackage[colorlinks=true,linkcolor=blue!55!black,citecolor=blue!55!black,urlcolor=blue!55!black]{hyperref}
-\hypersetup{pdftitle={Greenberg's conjectures at two in families of cubic fields},pdfauthor={Roy van Rijn}}
+\hypersetup{pdftitle={Greenberg's conjectures in cubic families and inheritance in multiple Zp-extensions},pdfauthor={Roy van Rijn}}
 \newtheorem{theorem}{Theorem}
 \newtheorem{proposition}[theorem]{Proposition}
 \newtheorem{corollary}{Corollary}[theorem]
@@ -21,23 +21,26 @@
 \DeclareMathOperator{\Aut}{Aut}
 \DeclareMathOperator{\Disc}{Disc}
 \newcommand{\tor}{\mathrm{tors}}
-\title[Greenberg's conjectures at two in cubic fields]{Greenberg's conjectures at two\\ in families of cubic fields}
+\title[Greenberg's conjectures and inheritance]{Greenberg's conjectures in cubic families\\ and inheritance in multiple \(\Z_p\)-extensions}
 \author{Roy van Rijn}
 \subjclass[2020]{11R23, 11R45, 11R16}
-\keywords{Iwasawa modules, cubic fields, quadratic characters, quartic fields}
+\keywords{Iwasawa modules, cubic fields, quadratic characters, decomposition groups}
 \begin{document}
 \begin{abstract}
-The lower density of totally real cubic fields satisfying Greenberg's
-conjecture at two is at least \(3/4\) by discriminant, even for each
-prescribed dyadic algebra and with squarefree odd discriminant part.
-We use the unit rank theorem in OpenAI's preprint on Leopoldt's
-conjecture only at complete splitting. Independently of this input,
-we obtain Greenberg's generalized conjecture in lower density at
-least \(3/4\) for totally real cubics and \(1/2\) for complex cubics
-in the same families. Quadratic characters detect generation of the
-class groups modulo squares by dyadic primes throughout the tower.
-Their first moment is a ratio of archimedean masses, since at two the
-quartic discriminant weight cancels the change of counting range.
+When we order cubic fields by absolute discriminant, the lower proportion
+that satisfy Greenberg's generalized conjecture at two is at
+least \(3/4\) for totally real fields and \(1/2\) for complex fields.
+We count quadratic obstructions by quartic fields with a rescaled
+discriminant cutoff. At every prime \(p\), OpenAI's theorem on
+\(p\)-adic logarithms gives a decomposition criterion in the
+compositum of all \(\Z_p\)-extensions of a number field. All
+decomposition groups above \(p\) have rank at least two exactly when
+the field has a complex place. Using this result we prove inheritance
+of the generalized conjecture at every finite layer and through every
+finite iteration. The logarithm input also gives the classical
+conjecture at two in lower proportion at least \(3/4\) among totally
+real cubics. The initial generalized bounds and the first inheritance
+step for complex cubics are independent of this input.
 \end{abstract}
 \maketitle
 
@@ -85,14 +88,15 @@ and Greenberg's generalized conjecture at two is at least
  \end{cases}
 \]
 Both bounds hold within \(R_L\simeq R\) for each \'etale cubic
-\(\Q_2\)-algebra \(R\), also with squarefree odd part of the discriminant. On these subfamilies \(X(K)\) is finite
+\(\Q_2\)-algebra \(R\), also with squarefree odd part of the discriminant.
+For fields satisfying \eqref{eq:strict}, \(X(K)\) is finite
 outside complete splitting at two, giving lower proportion at least
 \(19/28\) for the original conjecture among all totally real cubics.
-For complex cubics the assertions extend to \(X^+\), and at complete
+For complex cubics satisfying \eqref{eq:strict} the assertions extend to \(X^+\), and at complete
 splitting both cyclotomic modules have \(\mu=0,\ \lambda=1\).
 \end{theorem}
 
-\newpage
+
 \begin{corollary}\label{cor:real}
 Among totally real cubic fields the lower proportion satisfying
 both the original and the generalized conjectures of Greenberg at two
@@ -173,6 +177,33 @@ splitting the local traces used below are the identity maps, so
 this is exactly the required rank.
 \end{proof}
 
+\subsection{Passing to the next field}
+Changing the base to a finite layer of \(\widetilde L\) preserves pseudo-nullity
+over the old tower by restriction to an open subgroup. But over the
+new field there may be many more \(\Z_2\)-extensions. Do the conclusions
+of Theorem~\ref{thm:main} survive after adjoining all of them?
+
+For any number field and any prime \(p\),
+Theorem~\ref{thm:inheritance} gives an affirmative answer for the
+generalized conjecture, assuming it holds at the starting field.
+We can therefore form the full tower anew after each finite step.
+The \emph{same} cubic bases counted above work for all such finite
+chains at two (Corollary~\ref{cor:chains}). The density bounds refer
+to the bases, ordered by absolute discriminant.
+
+The key local question is whether every prime above \(p\) has
+decomposition rank at least two in the full tower. When it does,
+two independent group elements fix each relative inertia generator.
+Their differences from one cut out a set of codimension two in
+the Iwasawa algebra. Using the logarithm theorem
+\cite[Theorem~1.1]{LG}, we show that the rank condition holds
+exactly for fields with a complex place. The main difficulty occurs
+at a rational completion, where units supply only one direction.
+We recover the other from a uniformizer by choosing a complex
+conjugate of the corresponding embedding. For a complex cubic base,
+Proposition~\ref{prop:cubic-ascent} also proves the first step of
+inheritance at every prime without this logarithm theorem.
+
 \subsection{Related results}
 For totally real fields satisfying Leopoldt, Jaulent
 \cite[Theorem~B and \S1.3]{Jau} gives triviality of the logarithmic
@@ -198,6 +229,19 @@ the mean number of nonidentity classes is \(1/16\) in the totally
 real case and \(1/8\) in the complex case. Our tower test admits
 three more local choices, each already ramified at two downstairs.
 They account for three quarters of the first moment in this example.
+
+Marshall \cite[Theorem~6]{Mar} states inheritance for \(p\ge5\)
+when the base contains \(\mu_p\), a unique prime over \(p\) stays
+nonsplit in the layer, and the layer satisfies Leopoldt's conjecture
+and \(\dim_{\F_p}H^2(G_F,\Z/p\Z)\le1\), where \(G_F\) is the Galois
+group of the maximal pro-\(p\) extension of the layer \(F\) unramified
+outside \(p\). We use
+Minardi's ascent criterion as given in \cite[Lemma~2.2]{Kle}.
+Theorem~\ref{thm:decomposition} supplies its local hypothesis on
+the full tower for every field with a complex place, as conjectured
+by Lannuzel and Nguyen Quang Do (see \cite[Remark~4.2(1)]{Kle}).
+Corollary~\ref{cor:ranks} computes the ranks explicitly for CM
+fields and for doubly transitive actions on embeddings.
 
 \section{A test over the cubic field}
 
@@ -256,8 +300,10 @@ There is a dyadic prime of \(L\) with odd local degree. At this prime
 the decomposition group in \(D/L\) is all of \(P\), since a local
 extension of odd degree is disjoint from the cyclotomic two-tower.
 The decomposition group in \(B/L\) maps isomorphically to \(P\) by
-dyadic splitting over \(D\). This gives a direct product, hence
-\(B=D(\sqrt a)\) with \(a\in L^\times\).
+dyadic splitting over \(D\). This gives a section, which commutes with the central kernel, hence a
+direct product. The field fixed by the section is a quadratic extension
+\(L(\sqrt a)\) of \(L\). The intersection of the section with the
+kernel is trivial, giving \(B=D(\sqrt a)\).
 
 If \(L\) is totally real, each of its real embeddings extends to a
 real embedding of \(D\), since every cyclotomic layer here is totally
@@ -722,6 +768,552 @@ frequency of character groups of order at least four, so gives no
 exact density. The argument allows finite torsion in \(X(K)\) and
 does not assert vanishing of \(X(\Lt)\).
 
+\section{Decomposition at an arbitrary prime}\label{sec:rank}
+
+For the rest of the paper \(K\) denotes a number field of signature \((r_1,r_2)\). Let \(p\) be any prime,
+\(T=\widetilde K\) the compositum of all its \(\Z_p\)-extensions
+and \(G=\Gal(T/K)\). Write \(I_v\subseteq D_v\) for inertia
+and decomposition in \(G\). All ranks of groups are over \(\Z_p\).
+Fix \(\iota:\overline{\Q}\hookrightarrow\C_p\).
+Among the \(n=[K:\Q]\) embeddings
+\(\Sigma=\operatorname{Hom}(K,\overline{\Q})\), let \(S_v\) denote
+the block inducing \(v\) via \(\iota\), of size \(d_v=[K_v:\Q_p]\).
+For a choice of complex conjugation \(c\), let \(m_v(c)\) count the
+two-element \(c\)-orbits meeting the block, each counted once.
+Put \(m_v=\max_c m_v(c)\).
+
+\begin{theorem}[Decomposition]\label{thm:decomposition}
+Using the logarithm theorem of \cite[Theorem~1.1]{LG}, we have
+\(G\simeq\Z_p^{r_2+1}\) and, for every \(v\mid p\),
+\begin{equation}\label{eq:block}
+ \operatorname{rank} I_v\ \ge\ \min(d_v,1+m_v),\qquad
+ \operatorname{rank} D_v\ \ge\ 1+m_v .
+\end{equation}
+Also \(D_v\) is open if some \(c\) has all its complex
+pairs meeting \(S_v\). When \(m_v=d_v\), both bounds are equalities.
+In particular,
+\[
+  \operatorname{rank}D_v\ge2
+                   \quad\text{for all }v\mid p
+  \qquad\Longleftrightarrow\qquad r_2>0.
+\]
+If \(r_2>0\), then at local degree at least two even \(I_v\) has rank
+at least two. At local degree one the ranks of \(I_v,D_v\) are exactly
+\(1,2\), respectively.
+\end{theorem}
+
+We will compute ranks by deleting the rows of the local block
+from a logarithm matrix. When \(m_v=d_v\), each deleted row has a
+partner outside the block. The partners restore the log norm of a generator of a power
+of \(v\), detecting the extra direction even at a single rational
+completion. Compare \cite[Proposition~8.17]{Yan} for a determinant
+with restricted ramification at an odd prime splitting completely.
+
+\subsection{Specializing the unit matrix}
+Write \(\ell(a)=\log_p\iota(a)\), normalized by \(\ell(p)=0\).
+We use \cite[Theorem~1.1]{LG} in the following form. Rationally
+independent \(p\)-adic logarithms of nonzero algebraic numbers are
+algebraically independent over \(\Q\). The specialization rule of
+\cite[Corollary~2.3]{LG} follows directly. If a
+homomorphism \(\chi:\overline{\Q}^{\times}\to(\R,+)\)
+kills \(p\), every rational polynomial identity among finitely many
+\(\ell(a)\) holds after substituting \(\chi(a)\) throughout. Indeed
+\(\ell(a)=0\) implies \(a^m=p^b\) for integers \(m>0,b\). Clear its
+valuation first, then power the resulting local unit into the disc of
+injectivity of the logarithm \cite[Lemma~2.1]{LG}. Thus \(\chi\) respects every
+rational linear relation. Express the list in a rational basis chosen
+from it. By \cite[Theorem~1.1]{LG} a vanishing polynomial becomes the zero
+polynomial in the basis variables, so it still vanishes on substitution.
+In particular a minor nonzero after substitution was nonzero originally.
+This holds also for matrices with rational constant columns.
+
+\begin{proof}[Proof of Theorem~\ref{thm:decomposition}]
+Put \(r=r_1+r_2-1\), and choose fundamental units
+\(\varepsilon_1,\ldots,\varepsilon_r\). Reciprocity gives
+\begin{equation}\label{eq:local}
+ G\otimes_{\Z_p}\Q_p \simeq
+ \left(\bigoplus_{u\mid p}K_u\right)/
+ \left\langle(\log_p\varepsilon_j)_{u\mid p}:1\le j\le r\right\rangle_{\Q_p}.
+\end{equation}
+Here and below the displayed quotient uses the local embeddings at \(u\).
+Indeed local units away from \(p\) have finite pro-\(p\) quotient and
+archimedean contributions are finite, so both vanish in every
+\(\Z_p\)-extension. In the ray sequences with growing exponents
+at \(p\), the class and sign groups are finite. Passing to pro-\(p\)
+parts and inverse limits leaves the product of local units modulo the
+closure of the global units up to finite groups. The logarithm
+identifies sufficiently deep units with open additive lattices.
+The resulting finitely generated abelian pro-\(p\) group modulo torsion
+is separated by maps to \(\Z_p\), giving exactly \(G\).
+Inertia is the image of the corresponding summand rationally. See
+\cite[I, Theorem~1.1 and V, \S\S1, 3, 5]{CFT} for the local
+reciprocity map, the ray sequence and principal id\`eles.
+
+Over \(\C_p\) the coordinates in \eqref{eq:local} are indexed by \(\Sigma\).
+The unit matrix is \(A=(\ell(\sigma\varepsilon_j))_{\sigma,j}\).
+For any \(j_\infty:\overline{\Q}\hookrightarrow\C\), use
+the single substitution
+\begin{equation}\label{eq:sub}
+ \chi(a)=\log|j_\infty(a)|-(\log p)\,v_p(\iota(a)),\qquad v_p(p)=1 .
+\end{equation}
+This kills \(p\) and agrees with the uncentered archimedean logarithm
+on every argument that is a unit at the fixed \(p\)-adic embedding.
+Let \(c\) be the complex conjugation induced by \(j_\infty\).
+By Dirichlet's theorem \cite[Theorems~5.1 and 5.9]{ANT},
+the columns after substitution span precisely
+\[
+ E_c=\{x\in\R^\Sigma:x_{c\sigma}=x_\sigma,\
+                                   \sum_{\sigma}x_\sigma=0\}.
+\]
+Each complex coordinate occurs twice, with weight one each time.
+Thus \(A\) has rank \(r\), giving rank \(n-r=r_2+1\)
+in \eqref{eq:local}. For totally real \(K\) every \(D_v\) has rank one, since the
+cyclotomic \(\Z_p\)-extension has open inertia at each \(v\mid p\)
+by local cyclotomic ramification and finite base change.
+
+\emph{Inertia and the deleted rows.} Fix \(c\) attaining the maximum and abbreviate
+\(d=d_v,\ m=m_v(c)\). Of the \(c\)-orbits, exactly \(d-m\) are
+wholly in \(S_v\), including singleton orbits. A vector in \(E_c\)
+supported there has one free coordinate per such orbit, subject to
+one sum equation when there is any coordinate. Therefore
+\[
+ \dim(E_c\cap\R^{S_v})=\max(0,d-m-1).
+\]
+Adjoin the \(d\) coordinate columns of the block to \(A\). After
+\eqref{eq:sub} their rank modulo the units is \(d-\max(0,d-m-1)\).
+A minor witnessing this rank stays nonzero before substitution.
+By \eqref{eq:local} this proves the inertia bound in \eqref{eq:block}. For \(m<d\) it also
+proves the decomposition bound.
+
+\emph{The extra direction when \(m=d\).} Choose
+\((\alpha)=\mathfrak p_v^h\), \(h>0\). Modulo \(I_v\), \(h\)
+times the uniformizer class is the negative of the class of
+\(\alpha\) at the remaining places above \(p\), by reciprocity on
+the principal id\`ele. For any block the resulting rank formula is
+\begin{equation}\label{eq:deleted}
+ \begin{aligned}
+ \operatorname{rank} I_v &= d-r+\operatorname{rank} A_{\bar v},\\
+ \operatorname{rank} D_v &= d-r+
+     \operatorname{rank}[\,A_{\bar v}\mid
+                  (\ell(\sigma\alpha))_{\sigma\notin S_v}\,].
+ \end{aligned}
+\end{equation}
+Here \(\bar v\) indexes the rows \emph{outside} \(S_v\). Indeed, adjoin
+the block coordinate columns and, for \(D_v\), the uniformizer.
+Eliminating the block rows with those coordinate columns gives \eqref{eq:deleted}.
+
+All retained entries are logarithms of local units. When \(m=d\),
+every deleted row has a distinct surviving partner. After \eqref{eq:sub} restore
+each missing \emph{archimedean} row by copying its partner. This restores
+the full archimedean matrix because complex conjugates have equal
+absolute values. The unit columns span \(E_c\), whereas the last
+column sums to
+\[
+    \log|N_{K/\Q}\alpha|=h f_v\log p\ne0,
+       \qquad f_v=[\mathcal O_K/\mathfrak p_v:\F_p].
+\]
+The last column is therefore independent of the unit columns.
+Since copying rows does not change rank, the retained augmented matrix
+has rank \(r+1\) after substitution and hence also before it. Equation \eqref{eq:deleted} gives ranks \(d,d+1\), the maximum
+possible since \(D_v/I_v\) is procyclic. The deletion comes \emph{before}
+substitution. On the deleted arguments the valuation term of \eqref{eq:sub}
+would change the sum.
+
+Finally if \(r_2>0\), choose any row \(\sigma_0\in S_v\) and extend
+a nonreal embedding of \(K\) along \(\sigma_0\) to \(j_\infty\).
+Then \(c\sigma_0\ne\sigma_0\), so \(m_v\ge1\). This choice can vary
+with \(v\). For \(d=1\) the restoring functional is simply the sum
+of the retained coordinates plus the coordinate at \(c\sigma_0\).
+It works also for \(r=0\), for instance in a split imaginary quadratic
+field.
+\end{proof}
+
+\subsection{Two cases with exact ranks}
+\begin{corollary}\label{cor:ranks}
+With the logarithm input of Theorem~\ref{thm:decomposition}, the
+following formulas hold.
+\begin{enumerate}
+\item For a CM field \(K\) with maximal totally real subfield \(K^+\),
+  put \(w=v|_{K^+}\) and \(b=[K_w^+:\Q_p]\). Then
+  \[
+    \operatorname{rank}D_v=b+1,\qquad
+    \operatorname{rank}I_v=
+    \begin{cases}
+       b & w\text{ splits in }K,\\
+       b+1 & w\text{ has a unique prolongation to }K .
+    \end{cases}
+  \]
+  Thus \(D_v\) is open exactly when \(w\) is the only prime of
+  \(K^+\) above \(p\).
+\item If the Galois closure acts doubly transitively on the embeddings,
+  then for any nonempty set \(B\) of primes above \(p\), putting
+  \(d_B=\sum_{v\in B}d_v\),
+  \begin{equation}\label{eq:exact}
+   \operatorname{rank}\sum_{v\in B} I_v=\min(d_B,r_2+1),\qquad
+   \operatorname{rank}\sum_{v\in B} D_v=\min(d_B+|B|,r_2+1).
+\end{equation}
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+\emph{CM case.} Every complex pair consists of the two extensions of
+one embedding of \(K^+\). In the split case the block meets \(b\)
+pairs once each, so Theorem~\ref{thm:decomposition} gives the assertion. Otherwise it
+contains \(b\) complete pairs. The unit ranks of \(K^+\) and \(K\)
+agree, so every unit of \(K\) has a power in \(K^+\). Over
+\(\C_p\) the actual unit columns are therefore constant on each
+pair and sum to zero. By their rank they fill that space. Intersecting
+it with the block as in \eqref{eq:block} gives inertia rank \(2b-(b-1)=b+1\).
+Take \(\alpha\) in \(K^+\) generating a power of \(w\), hence a
+power of \(v\) after extension. Its retained column is constant on each pair.
+One deleted pair suffices to adjust the sum to zero, so this column
+belongs to the projected unit space. By \eqref{eq:deleted} the rank stays \(b+1\).
+Compare with \(\operatorname{rank}G=[K^+:\Q]+1\) for openness.
+
+\emph{Doubly transitive case.} If \(B\) contains all primes above \(p\),
+\eqref{eq:local} already gives the answer. Otherwise choose \(\alpha_v\) generating
+a positive power of each \(v\in B\). Take the list \(x_j\) of the
+fundamental units followed by these \(\alpha_v\). Delete the nonempty
+union of the corresponding blocks. We claim the scalar entries
+\(\ell(\sigma x_j)\) on the remaining rows are jointly independent
+over \(\Q\).
+
+At any single embedding, including a deleted one, this follows from \cite[Lemma~2.1]{LG}. A multiplicative
+relation with a power of \(p\) first has zero exponent of \(p\) by
+valuation at a prime outside \(B\), then zero exponents on the
+\(\alpha_v\) by valuation at \(v\), and finally zero unit exponents.
+For a rational relation on all retained entries, extend its coefficients
+\(a_{\sigma j}\) by zero on the deleted rows. Every Galois translate
+of the relation also vanishes. Indeed after clearing denominators and
+taking a power it is a multiplicative identity with a power of \(p\),
+to which Galois automorphisms apply before taking logarithms.
+
+Fix a row \(\tau\). Average the translated relations over its stabilizer,
+which is transitive on the other rows. Since each full column sums to
+zero by the norm and \(\ell(p)=0\), we get
+\[
+  \sum_j\left(a_{\tau j}-
+       \frac1{n-1}\sum_{\sigma\ne\tau}a_{\sigma j}\right)
+                 \ell(\tau x_j)=0 .
+\]
+Single-row independence implies that each coefficient \(a_{\tau j}\)
+equals its column average. This holds for every \(\tau\), and each
+column has a deleted row. All coefficients are zero.
+
+The logarithm theorem now gives algebraic independence on the retained
+rows. The unit matrix and the augmented matrix have ranks
+\(\min(n-d_B,r)\) and \(\min(n-d_B,r+|B|)\), since any square minor
+of a matrix of distinct indeterminates is a nonzero polynomial.
+As in \eqref{eq:deleted}, adjoining the block columns and one uniformizer per place
+adds \(d_B-r\) to each rank. This proves \eqref{eq:exact}.
+\end{proof}
+
+For example, in \(\Q(\zeta_5)\) at \(p=19\) Frobenius acts
+by inversion, so each local block is a complete pair. The ranks are
+\(2,2\), although \(d_v=2\) and the tower has rank three. Thus the
+second equality in \eqref{eq:exact} would fail for a singleton without an
+additional hypothesis on the field.
+
+
+\section{Inheritance in the full tower}\label{sec:ascent}
+
+Continue with the notation of \S\ref{sec:rank}.
+For an algebraic extension \(B\) write \(X(B)\) for the Galois group
+of its maximal abelian pro-\(p\) extension unramified at finite places,
+with a fixed convention at infinity. Real places either split (ordinary
+classes) or may ramify (narrow classes). The distinction matters at two.
+For a free finite-rank pro-\(p\) abelian group \(U\) put
+\(\Lambda(U)=\Z_p[[U]]\). Pseudo-null means finitely generated
+and zero after localization at every prime of height at most one.
+Generalized Greenberg (GGC) for \(K,p\) means pseudo-nullity of \(X(T)\)
+over \(\Lambda(G)\).
+Write \(X'(B)\) for the quotient imposing complete splitting over
+\(p\), with the same convention at infinity. A multiple extension
+means one with group \(\Z_p^s\), \(1\le s<\infty\).
+
+\begin{theorem}[Inheritance]\label{thm:inheritance}
+With the logarithm input of Theorem~\ref{thm:decomposition}, assume
+GGC for \(K,p\). For every finite layer \(K\subseteq F\subseteq T\) and every
+\(\Z_p^s\)-extension \(N/F\) containing \(T\),
+\(X(N)\) is pseudo-null over \(\Lambda(\Gal(N/F))\).
+In particular GGC holds for \(F,p\). This works separately for each
+real-place convention, including at two. For \(r_2>0\) the starting
+condition may equivalently use \(X'(T)\).
+\end{theorem}
+
+\begin{corollary}[Cubic bases]\label{cor:chains}
+With the logarithm input, in each family of Theorem~\ref{thm:main} the lower proportion of
+cubic bases \(L\) satisfying GGC at two at every field in every
+finite chain
+\[
+ L=L_0\subseteq L_1\subseteq\cdots\subseteq L_j,\qquad
+ [L_{i+1}:L_i]<\infty,\qquad L_{i+1}\subseteq\widetilde L_i
+\]
+is at least \(3/4\) for totally real cubics with ordinary classes,
+and \(1/2\) for complex cubics with both conventions simultaneously.
+At each step the conclusion about \(N\) in
+Theorem~\ref{thm:inheritance} also holds. In the totally real case
+each full tower is cyclotomic and its ordinary class module is finite.
+\end{corollary}
+
+For a complex cubic and a layer \(F/L\) of degree \(h\) in
+\(\widetilde L\), there are \(h\) complex pairs, since every real
+place stays real. The full tower of \(F\) therefore has rank \(h+1\)
+by Theorem~\ref{thm:decomposition}, while \(\widetilde L/F\) still
+has rank two. This explains why restricting the action to the open
+subgroup alone cannot prove inheritance when \(h>1\).
+
+\subsection{Which decomposition groups matter}
+Write (Dec) for the condition that every prime over \(p\) have
+decomposition rank at least two in the specified multiple extension.
+Suppose \(T/K\) has (Dec).
+For any finite extension \(F/K\), \(TF/F\) has group open in \(G\)
+by restriction. Each decomposition group maps onto an open subgroup
+of the old one. Locally this follows by adjoining the finite completion
+\(F_w/K_v\) to the local tower, whose intersection with \(F_w\) is
+finite. Also \(TF\subseteq\widetilde F\) by taking coordinate
+quotients. Decomposition groups map onto the decomposition groups of a
+subextension by transitivity on prolongations, so \emph{every} multiple
+\(\Z_p\)-extension over \(F\) containing \(TF\) inherits (Dec).
+For \(F\subseteq T\) the group at a prolongation of \(v\) is exactly
+\(D_v\cap\Gal(T/F)\) in \(T/F\).
+
+For a quotient of \(G\) by a saturated subgroup \(H\), the rank
+at \(v\) is instead
+\begin{equation}\label{eq:quotient}
+  \operatorname{rank}D_v-\operatorname{rank}(D_v\cap H).
+\end{equation}
+For example \(K=\Q(\zeta_5)\), \(p=11\) has \(G\) of rank
+three and four degree-one primes (all fifth roots lift from
+\(\F_{11}\)). Fix one of them. Its rank-two \(D_v\) maps
+with rank one to the cyclotomic direction. Saturate its kernel there
+inside \(G\), obtaining a line \(H\) still in the cyclotomic kernel.
+Then \(T^H/K\) has rank two and contains the cyclotomic extension,
+but its group at \(v\) has rank one. Thus one cannot erase a
+hypothesis about a prescribed smaller tower by applying Theorem~\ref{thm:decomposition}
+at its base. This example concerns only the decomposition hypothesis.
+
+\subsection{Adding a direction}
+We prove Minardi's criterion as stated in \cite[Lemma~2.2]{Kle},
+including both conventions at two.
+We take closed generated subgroups and continuous coinvariants.
+
+\begin{lemma}[Ascent]\label{lem:ascent}
+Let \(B/k\) be a \(\Z_p^d\)-extension,
+\(d\ge2\), and \(C/k\) a multiple \(\Z_p\)-extension containing
+\(B\). If \(X(B)\) is pseudo-null and decomposition ranks in \(B/k\)
+at primes ramifying in \(C/B\) are at least two, then \(X(C)\) is
+pseudo-null. Independently, if \(B/k\) has (Dec), the map
+\(X(B)\to X'(B)\) has pseudo-null kernel.
+\end{lemma}
+
+\begin{proof}
+Put \(U=\Gal(B/k)\), \(R=\Lambda(U)\).
+An \(R\)-module generated by finitely many elements each fixed
+by a rank-two subgroup is pseudo-null. Indeed, in a suitable basis
+two independent stabilizers can be taken to be powers
+\(\gamma_1^{p^a},\gamma_2^{p^b}\) by elementary divisors.
+Their differences from 1 cut out codimension two. The quotient ring
+is finite free over the power series ring in the other \(d-2\)
+variables by the finite cyclic factors. This also handles a subgroup
+of nontrivial index in its saturation.
+
+The kernel for \(X'\) is generated by decomposition groups over \(p\),
+each procyclic by unramifiedness. Each is fixed pointwise by the
+corresponding stabilizer in \(U\). Lifts preserving the chosen prime
+act trivially on the residue Galois group, which is abelian, and
+inertia is trivial. One generator per orbit suffices by compactness.
+This proves the last assertion. Thus the tests with and without splitting
+above \(p\) agree when the convention at infinity is held fixed.
+
+For ascent, split the free quotient of \(\Gal(C/k)\)
+onto \(U\) and add one direction at a time. At each step the required
+rank follows by projecting back to \(B/k\). Thus take
+\(H=\Gal(C/B)\simeq\Z_p\).
+Let \(M/C\) define \(Y=X(C)\). Invariance of the conditions makes
+\(M/k\) Galois. Set \(A=\Gal(M/B)^{\rm ab}\).
+There is an exact sequence of compact \(R\)-modules
+\begin{equation}\label{eq:ascent}
+       0\longrightarrow Y_H\longrightarrow A
+         \longrightarrow H\longrightarrow 0.
+\end{equation}
+Indeed a lift of a generator splits the pro-\(p\) extension over
+\(H\), so the closed commutator group is \([H,Y]\) in this splitting.
+Conjugation on \(A\) is well defined through \(U\). For a kernel of
+higher rank the commutators of lifts contribute an additional term,
+as in \eqref{eq:higher} below.
+
+In \(A\) each inertia group at a finite place injects into \(H\), because the
+associated abelian subextension contains \(C\) and is unramified over
+it. Its stabilizer in \(U\) therefore fixes it pointwise by commutativity
+of \(\Gal(C/k)\). Only \(p\)-adic places can contribute.
+There are finitely many orbits and the closed sum is pseudo-null by
+the stabilizer argument. Quotienting by this sum gives a quotient of
+\(X(B)\). Real places split in \(C/B\) since \(H\) is torsion-free,
+so this reasoning respects both conventions. It follows that \(A\)
+and \(Y_H\) are pseudo-null over \(R\).
+
+Write \(\Lambda(\Gal(C/k))=R[[t]]\) with \(t\) the
+chosen generator of \(H\) minus 1. Finite generation of \(Y/tY\)
+lifts to \(Y\) by compact Nakayama. Indeed the span of finitely many
+lifts is compact. A nonzero quotient by it would have a nonzero finite
+stable quotient (intersect the finitely many translates of an open
+subgroup, whose stabilizer is open by compactness). On this finite
+quotient \(t\) cannot be surjective since its reduction modulo \(p\)
+is nilpotent. If a prime of height at most one
+supported \(Y\), a prime minimal over its sum with \((t)\) would have
+height at most two, by principality in height one in a regular local
+ring and the height theorem. Local Nakayama places that prime in the
+support of \(Y/tY\), at height at most one modulo \(t\).
+This contradicts pseudo-nullity over \(R\).
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:inheritance}]
+Pseudo-nullity is preserved by restricting
+from \(G\) to an open subgroup \(U\). The group algebra is finite
+free over \(\Lambda(U)\), and a support prime downstairs lifts to a
+support prime upstairs by integrality modulo the annihilator. Its
+height upstairs is at most that downstairs by incomparability.
+If \(r_2>0\), Theorem~\ref{thm:decomposition} gives (Dec) for \(T/K\),
+and hence for \(T/F\). Apply Lemma~\ref{lem:ascent} with \(B=T\)
+and \(C=N\). Its kernel assertion gives the equivalence with \(X'(T)\).
+In particular \(N=\widetilde F\) is allowed, since the argument of
+\eqref{eq:local} over \(F\) gives finite free rank and \(T\subseteq\widetilde F\).
+For \(r_2=0\), Theorem~\ref{thm:decomposition} gives rank one, so
+the tower is cyclotomic. Each \(F\) remains totally real. The same
+rank calculation over \(F\) gives \(\widetilde F=T\), and restriction
+alone suffices.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:chains}]
+Theorems~\ref{thm:main} and \ref{thm:tower} give the starting
+assertions on the cubic fields satisfying \eqref{eq:strict}.
+Apply Theorem~\ref{thm:inheritance} at each step, forming the full
+tower again over the new field. A single set of bases thus works for
+all chains. In the totally real case the rank stays one, and a
+pseudo-null module over \(\Z_2[[T_1]]\) is finite since it is supported
+only at its maximal ideal.
+\end{proof}
+
+\section{Complex cubic inheritance without the logarithm theorem}
+\label{sec:cubic-ascent}
+
+\begin{proposition}\label{prop:cubic-ascent}
+For any prime \(p\) and a complex cubic \(K\), GGC for \(K,p\)
+implies the conclusion about \(X(N)\) in Theorem~\ref{thm:inheritance} without using
+algebraic independence of logarithms. This applies separately to
+both conventions at infinity.
+\end{proposition}
+
+The idea is to allow a prime of decomposition rank one. Its inertia
+could then contribute to a single height-one prime in the Iwasawa
+algebra. A rank bound over suitably chosen finite layers excludes
+this possibility. This uses restricted ramification as in
+\cite[Lemma~8.2, Theorem~8.7 and Proposition~8.10]{Yan}.
+
+\begin{proof}
+Choose a fundamental unit of the rank-one unit group of \(K\).
+Its logarithm is nonzero at every completion above \(p\), since a
+local unit with zero logarithm is a root of unity. Thus \eqref{eq:local} gives
+rank two. If there is a sole prime above \(p\), its inertia spans.
+Otherwise each individual local summand injects rationally in \eqref{eq:local},
+and the images of any two summands span. In particular only \(v\)
+with \(K_v=\Q_p\) can have decomposition rank one. There
+\(I_v\) maps onto the cyclotomic direction by total ramification
+over \(\Q_p\). Indeed the rational completion forces \(K\)
+to meet the cyclotomic tower of \(\Q\) trivially, as every
+nontrivial layer is totally ramified at \(p\). Thus the rank-one
+inertia maps isomorphically to this quotient. It is a direct summand, and a
+rank-one \(D_v\) must equal \(I_v\).
+
+For such a rational place \(v\) and any finite layer \(K\subseteq B\subseteq T\),
+the maximal abelian pro-\(p\) extension of \(B\) unramified at
+finite places away from \(v\) is finite, even allowing real ramification. By the ray sequence used in
+\eqref{eq:local} it suffices to span \(\prod_{w\mid v} B_w\) with unit logarithms
+over \(\Q_p\). Its dimension is \(|P|\) for
+\(P=\Gal(B/K)\). The base unit supplies the trivial
+character. For each subgroup \(J\) with \(P/J\) cyclic of order
+\(p^a>1\), put \(C=B^J\) and let \(C_0\) be the unique
+intermediate field with \([C:C_0]=p\). Unit ranks in degree \(h\)
+over \(K\) are \(2h-1\) since real places stay real. Hence there
+is a nontorsion unit of \(C\) of relative norm one to \(C_0\).
+Its nonzero logarithm vector is killed, for a generator \(\sigma\)
+of \(P/J\), by
+\[
+  1+\sigma^{p^{a-1}}+\cdots+\sigma^{(p-1)p^{a-1}}
+           =\Phi_{p^a}(\sigma).
+\]
+The polynomial is irreducible over \(\Q_p\) by Eisenstein
+after translation by one. The cyclic span therefore supplies exactly
+the characters of kernel \(J\), once each after scalar extension.
+Distinct kernels give disjoint character sets. They account for
+\(|P|\) dimensions, proving the finiteness assertion.
+
+Fix a finite layer \(K\subseteq F\subseteq T\) and a
+\(\Z_p^s\)-extension \(N/F\) containing \(T\). Put \(U=\Gal(T/F)\), \(W=\Gal(N/F)\),
+\(H=\Gal(N/T)\), \(Y=X(N)\), and let \(M/N\) define
+\(Y\). For \(F\subseteq B\subseteq T\), set \(W_B=\Gal(N/B)\).
+The analogue of \eqref{eq:ascent} for arbitrary rank is
+\begin{equation}\label{eq:higher}
+ \bigwedge\nolimits^2_{\Z_p} W_B\longrightarrow Y_{W_B}
+ \longrightarrow \Gal(M/B)^{\rm ab}
+ \longrightarrow W_B\longrightarrow0 .
+\end{equation}
+Indeed after killing commutators with \(Y\) the extension is central,
+and commutators of lifts give a continuous alternating bilinear map
+independent of the lifts. Its image generates the remaining closed
+commutator subgroup, which gives exactness.
+At \(B=T\), the left term is finitely generated over \(\Z_p\)
+and has trivial \(U\)-action. It is pseudo-null over \(\Lambda(U)\).
+In the abelianization, inertia contributes finitely many generators
+over \(\Lambda(U)\), one finite set per orbit as in Lemma~\ref{lem:ascent}.
+The quotient by inertia comes from \(X(T)\), pseudo-null by open restriction.
+Thus \(Y_H\) is finitely generated by exactness and Noetherianity.
+Rank-two stabilizers contribute only pseudo-null modules. Each
+rank-one stabilizer \(I_v\cap U\) fixes its inertia pointwise and
+has a primitive generator \(\delta\) in \(U\), since \(U/(I_v\cap U)\)
+embeds in the torsion-free group \(G/I_v\). Since the quotient
+by \(\delta-1\) is a power series domain in one variable, the only
+possible support primes of height at most one are the resulting
+\((\delta-1)\).
+
+Complete \(\delta\) to a basis \(\delta,\tau\) of \(U\) and put
+\(U_n=\langle\delta,\tau^{p^n}\rangle,\ B_n=T^{U_n}\).
+The number of primes in \(B_n\) over the other \(u\mid p\) is at
+most \(b=\sum_{u\ne v,\ u\mid p}[G:\langle I_u,\delta\rangle]\),
+since the count at \(u\) is \([G:D_u U_n]\). The bound is finite
+because \(I_u\) and \(I_v\) span rationally. In the abelianization over
+\(B_n\) killing their inertia leaves a finite quotient by the
+restricted ramification assertion just proved. Each inertia embeds
+in \(W_{B_n}\), open in \(W\) of rank \(s\). Thus
+\[
+  \operatorname{rank}_{\Z_p}(Y_H)_{U_n}
+  =\operatorname{rank}_{\Z_p}Y_{W_{B_n}}
+  \le sb+\binom{s}{2}.
+\]
+Support at \((\delta-1)\) would give \(Y_H/(\delta-1)Y_H\)
+positive rank \(b'\) over \(\Z_p[[\tau-1]]\) by local
+Nakayama. Specialize a finite presentation over this one-variable
+algebra at each \(p^n\)-th root of unity for \(\tau\). All minors
+larger than the generic matrix rank still vanish, so each cokernel
+has dimension at least \(b'\). Over \(\overline{\Q}_p\) the group
+algebra of the cyclic quotient of order \(p^n\) splits into these
+\(p^n\) factors. The rank on the left is thus at least \(b'p^n\),
+a contradiction.
+
+It follows that \(Y_H\) is pseudo-null over \(\Lambda(U)\).
+Split \(W\to U\) and lift one variable of a basis of \(H\) at a
+time by the compact Nakayama and height argument of
+Lemma~\ref{lem:ascent}. This proves pseudo-nullity of \(Y\).
+\end{proof}
+
+Consequently the complex cubic bound of Theorem~\ref{thm:main}
+extends to the first step of Corollary~\ref{cor:chains} without the
+logarithm theorem. Further steps can start in higher degree and use
+Theorem~\ref{thm:inheritance}. The proportions always concern cubic
+bases at two. At any other prime one needs a starting assertion
+at that prime.
+
 \paragraph{AI assistance and review.}
 ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
 exposition, proof review and verification code.
@@ -736,12 +1328,17 @@ squarefree values of invariant polynomials},
 \bibitem{Kla} Z. Klagsbrun, \emph{Two-torsion subgroups of class groups
 of cubic fields},
 \href{https://arxiv.org/abs/1701.02838v3}{arXiv:1701.02838v3} (2017).
+\bibitem{Kle} S. Kleine, \emph{Relative extensions of number fields
+and Greenberg's Generalised Conjecture},
+\href{https://doi.org/10.4064/aa8423-5-2016}{Acta Arith. \textbf{174} (2016), 367--392}.
+\bibitem{Mar} D. C. Marshall, \emph{Greenberg's conjecture and cyclotomic towers},
+\href{https://www.impan.pl/shop/en/publication/transaction/download/product/83108}{Acta Arith. \textbf{113} (2004), 1--14}.
 \bibitem{ANT} J. S. Milne, \emph{Algebraic Number Theory},
 \href{https://www.jmilne.org/math/CourseNotes/ANT.pdf}{version 3.08} (2020).
 \bibitem{CFT} J. S. Milne, \emph{Class Field Theory},
 \href{https://www.jmilne.org/math/CourseNotes/CFT.pdf}{version 4.03} (2020).
 \bibitem{LG} OpenAI, \emph{The conjectures of Leopoldt and Gross--Kuz'min},
-\href{https://github.com/openai/math/blob/0a7d702ba75d/preprints/The-conjectures-of-Leopoldt-and-Gross-Kuzmin-December-11-2026/paper.pdf}{preprint of 8 December 2026}, Theorem~1.2(i).
+\href{https://github.com/openai/math/blob/0a7d702ba75d/preprints/The-conjectures-of-Leopoldt-and-Gross-Kuzmin-December-11-2026/paper.pdf}{preprint of 8 December 2026}, \texttt{openai/math} at \texttt{0a7d702ba75d}, Theorems~1.1 and~1.2(i), Corollary~2.3.
 \bibitem{Yan} T. Yanagisawa, \emph{On finiteness properties of the
 unramified Iwasawa module of a \(\Z_p\)-extension with restricted ramification},
 \href{https://arxiv.org/abs/2606.22324v2}{arXiv:2606.22324v2} (2026).

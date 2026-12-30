@@ -1,4 +1,5 @@
-# Greenberg's conjectures at two in families of cubic fields
+# Greenberg's conjectures in cubic families and inheritance in multiple ℤₚ-extensions
+
 
 [Read the paper](paper.pdf) · [LaTeX source](main.tex) · [Edition and review record](metadata.json)
 
@@ -16,13 +17,13 @@ squares by the dyadic primes at layer one, or layer two for
 implication. In the totally real case the conclusions concern ordinary
 class modules. For complex cubics both real-place conventions work.
 
-## Where the unit rank enters
+## Where the unit rank enters the density proof
 
 Theorem 1 and Theorem 2 do not use the recent Leopoldt result. At one
 or two dyadic primes the ordinary cyclotomic module is finite on the
 tested subfamily. These cases alone give \(19/28\) among all totally
 real cubics. At complete splitting Theorem 2 gives \(\mu=0,\lambda=2-r\)
-with \(r\) the rank of the diagonal unit logarithms. Only Corollary 1.1
+with \(r\) the rank of the diagonal unit logarithms. In the density proof Corollary 1.1
 uses [OpenAI, Theorem 1.2(i), §2.3](../../research/arithmetic/sources/openai-leopoldt-gross-kuzmin-0a7d702ba75d.pdf)
 to take \(r=2\) for split totally real cubics. The PDF dated December 8
 is pinned at openai/math commit 0a7d702ba75d in the December 11 release.
@@ -38,14 +39,31 @@ checks do not cover the cubic density argument.
 
 ## Passing to finite layers
 
-The [inheritance theorem and cubic application](../../research/arithmetic/GREENBERG_DECOMPOSITION.md#what-follows-for-cubic-fields)
-apply the same lower bounds to bases for which generalized Greenberg
-holds throughout every finite chain of layers, forming the full tower
-again at each step. This argument uses the logarithm theorem.
-For complex cubics the [first passage to all finite layers](../../research/arithmetic/GREENBERG_CUBIC_PROPAGATION.md)
-also has a proof independent of it. Inheritance works at any prime
-once the starting field satisfies generalized Greenberg there.
-The density estimates in this paper are at two.
+Theorem 6 proves the [decomposition criterion](../../research/arithmetic/GREENBERG_DECOMPOSITION.md)
+at any prime \(p\) using OpenAI's Theorem 1.1 and Corollary 2.3.
+Every decomposition group above \(p\) in the compositum of all
+\(\mathbb Z_p\)-extensions has rank at least two exactly when the
+field has a complex place. In (8) the row for a rational completion
+is deleted before specialization. Its surviving complex partner
+recovers the missing archimedean value of the uniformizer column.
+Corollary 6.1 gives exact ranks for CM fields and for doubly transitive
+actions on embeddings.
+
+Theorem 7 assumes generalized Greenberg at the starting field for
+the chosen prime. At each finite layer it gives pseudo-nullity for
+every multiple extension containing the old full tower, in particular
+for the new full tower. Lemma 8 uses the stabilizers of the relative
+inertia groups. Section 6.1 explains how a quotient can lose a direction.
+Corollary 7.1 counts **cubic bases at two** for which every finite
+chain works. It gives no density for the resulting higher degree fields
+or for other primes.
+
+Proposition 9 gives a [separate proof for complex cubics](../../research/arithmetic/GREENBERG_CUBIC_PROPAGATION.md)
+at any prime, assuming the starting conjecture there. It avoids logarithmic
+independence for the first passage to all finite layers. General iteration
+uses Theorem 7. Section 1.3 compares Marshall's inheritance theorem,
+Kleine's account of Minardi's criterion and Yanagisawa's work on
+restricted ramification.
 
 ## Application to division fields
 
@@ -78,11 +96,43 @@ characters over non-Galois cubics only. Cyclic fields are negligible
 in the denominator of the density statement. No estimate for their
 character sum is used.
 
-Build from this directory with TeX Live and latexmk 4.83.
+## Reproduction and internal reading
+
+Build in this directory with TeX Live 2023 and latexmk 4.83.
 
 ~~~sh
-latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex
+SOURCE_DATE_EPOCH=1798502400 FORCE_SOURCE_DATE=1 latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex
 ~~~
 
-This is an unpublished draft. The proof uses no computational premise.
-The review record lists the remaining independent checks.
+A clean build using only the source reproduced all 16 pages byte for
+byte. The log had no unresolved references or box warnings and all
+pages were inspected. We compared the logarithm specialization with
+Theorem 1.1, Lemma 2.1 and Corollary 2.3 in the pinned preprint and
+the inheritance hypotheses with Marshall, Theorem 6, Kleine, Lemma 2.2
+and Remark 4.2(1), and Yanagisawa v2, Proposition 8.17.
+
+An internal AI reader received a PDF copy (SHA-256
+`9642050dae1ca350bba1c892d987b632d18574661b57e64a3acc6750e4043807`)
+and the five reading questions. The reader recovered the density and
+inheritance arguments, including the rank calculation after deleting
+rows. Theorem 1 now repeats the fieldwise condition (1) before the module
+conclusions. The abstract makes the reliance of general inheritance on
+the logarithm theorem explicit, Corollary 7.1 repeats that dependence
+and the bibliography prints the preprint revision alongside its link.
+
+A fresh internal AI reader used only the text of the final PDF (SHA-256
+`f8dc8af607bb1674ca02d5121d59ef1f39eafc99b72530f0693e522ab3452f2b`) for the five questions. The reader recovered
+the proportions, all-prime criterion and scope of inheritance, explaining
+the quadratic descent, quartic cutoff and stabilizer argument. The
+hardest points identified were the exceptional dyadic case on pages 6–7
+and the extra decomposition direction in (8) on pages 10–12. The reader
+distinguished lower bounds from exact densities and recognized the
+separate complex cubic result and the classical bound of 19/28 without
+the logarithm input. Neither the logarithm theorem nor Bhargava's count
+could be verified from the article alone.
+
+Both readings used fresh sessions without prior mathematical discussion
+or file inspection beyond the supplied PDF. Repository instructions
+were visible, so a fully isolated blind test remains open. This is an
+unpublished draft. External specialist review, independent replay and
+formal verification of the paper remain open.

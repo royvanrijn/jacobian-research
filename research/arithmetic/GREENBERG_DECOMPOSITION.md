@@ -1,7 +1,9 @@
 # Decomposition and inheritance in the compositum of all ℤₚ-extensions
 
 The [cubic density theorem](../../unpublished/greenberg-complex-cubics/main.tex)
-provides starting fields at two. Here we ask what happens after
+provides starting fields at two. Sections 5–7 of the [manuscript](../../unpublished/greenberg-complex-cubics/paper.pdf)
+prove the decomposition criterion, inheritance and the separate complex
+cubic result. Here we ask what happens after
 passing to a finite layer and then allowing **all** directions over
 that layer. The implication works at every prime. Its local input is
 a rank calculation using the logarithm theorem below. The class

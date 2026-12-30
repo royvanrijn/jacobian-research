@@ -112,8 +112,8 @@ eight and every term of (1) would require \(8\le4a\le7\).
 Thus the radical vanishes in every degree, including the pairing
 of codimension four with itself. G1 supplies the cycle isomorphism.
 
-The [standalone proof](../../unpublished/compact-type-gorenstein/main.tex)
-([PDF](../../unpublished/compact-type-gorenstein/paper.pdf)) also proves
+Section 2 of the [manuscript](../../unpublished/compact-type-gorenstein/main.tex)
+([PDF](../../unpublished/compact-type-gorenstein/paper.pdf)) proves
 the exceptional case without using the general Chow kernel formula.
 It obtains the cycle comparison from the stable compactification and
 uses the separating and smooth fibres for complementary tests. In the
@@ -486,7 +486,7 @@ fibre followed by cycle class induces
 Surjectivity was recalled above. First consider \(n\le6\).
 CLS, Theorem 2 gives cycle injectivity here, including \(n=0\).
 There is also a route avoiding the genus-two relation ranks. Use
-[the stable comparison in Lemma 2](../../unpublished/compact-type-gorenstein/main.tex)
+[the stable comparison in Lemma 3](../../unpublished/compact-type-gorenstein/main.tex)
 at seven marks. Pullback along each single forgetful map \(\pi\)
 from \(j+1\) marks to \(j\) is injective in Chow since
 \(\pi_*(\psi_{j+1}\pi^*x)=(2+j)x\). Thus a class with zero cycle

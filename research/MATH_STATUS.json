@@ -174526,7 +174526,7 @@
           "sources": [
             {
               "path": "../unpublished/greenberg-complex-cubics/main.tex",
-              "sha256": "eae61a2476bb8e52e0d7cd7e06b2e129f1252a039a37bbad6ed21a895dea6afa",
+              "sha256": "a8f67249476ea05b63e8b426806e72dd4441cf178cc32c2cc3649d22e229db6c",
               "locator": "thm:tower"
             }
           ]
@@ -174550,7 +174550,7 @@
           "sources": [
             {
               "path": "../unpublished/greenberg-complex-cubics/main.tex",
-              "sha256": "eae61a2476bb8e52e0d7cd7e06b2e129f1252a039a37bbad6ed21a895dea6afa",
+              "sha256": "a8f67249476ea05b63e8b426806e72dd4441cf178cc32c2cc3649d22e229db6c",
               "locator": "prop:mean"
             }
           ],
@@ -174590,7 +174590,7 @@
           "sources": [
             {
               "path": "../unpublished/greenberg-complex-cubics/main.tex",
-              "sha256": "eae61a2476bb8e52e0d7cd7e06b2e129f1252a039a37bbad6ed21a895dea6afa",
+              "sha256": "a8f67249476ea05b63e8b426806e72dd4441cf178cc32c2cc3649d22e229db6c",
               "locator": "thm:main"
             }
           ],
@@ -174715,8 +174715,13 @@
           "sources": [
             {
               "path": "arithmetic/GREENBERG_DECOMPOSITION.md",
-              "sha256": "a5cd89fe42b64fce75959ebedc12a2e73aa544ed8fe4e46903c47627dcefb081",
+              "sha256": "6ebe441586947e244ed2a8006a9eb37812207ad0ac9e7e2048118e06d882dbbd",
               "locator": "Theorem 1, (A), the logarithm input and (1)–(3)"
+            },
+            {
+              "path": "../unpublished/greenberg-complex-cubics/main.tex",
+              "sha256": "a8f67249476ea05b63e8b426806e72dd4441cf178cc32c2cc3649d22e229db6c",
+              "locator": "thm:decomposition"
             }
           ],
           "bounds": [
@@ -174755,8 +174760,13 @@
           "sources": [
             {
               "path": "arithmetic/GREENBERG_DECOMPOSITION.md",
-              "sha256": "a5cd89fe42b64fce75959ebedc12a2e73aa544ed8fe4e46903c47627dcefb081",
+              "sha256": "6ebe441586947e244ed2a8006a9eb37812207ad0ac9e7e2048118e06d882dbbd",
               "locator": "Theorem 2, passage under finite base change, Lemma 3 and application to F"
+            },
+            {
+              "path": "../unpublished/greenberg-complex-cubics/main.tex",
+              "sha256": "a8f67249476ea05b63e8b426806e72dd4441cf178cc32c2cc3649d22e229db6c",
+              "locator": "thm:inheritance"
             }
           ]
         },
@@ -174779,7 +174789,7 @@
           "sources": [
             {
               "path": "arithmetic/GREENBERG_DECOMPOSITION.md",
-              "sha256": "a5cd89fe42b64fce75959ebedc12a2e73aa544ed8fe4e46903c47627dcefb081",
+              "sha256": "6ebe441586947e244ed2a8006a9eb37812207ad0ac9e7e2048118e06d882dbbd",
               "locator": "Theorem 5, classification, (6)–(7), common direction and height-one converse"
             }
           ]
@@ -174803,7 +174813,7 @@
           "sources": [
             {
               "path": "../unpublished/greenberg-complex-cubics/main.tex",
-              "sha256": "eae61a2476bb8e52e0d7cd7e06b2e129f1252a039a37bbad6ed21a895dea6afa",
+              "sha256": "a8f67249476ea05b63e8b426806e72dd4441cf178cc32c2cc3649d22e229db6c",
               "locator": "cor:real"
             }
           ],
@@ -194511,8 +194521,13 @@
           "sources": [
             {
               "path": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md",
-              "sha256": "463a2013590e756fdcaec94290085a992d01aead17af2c6c2b6b736b8999a95c",
+              "sha256": "a1ff3d33229bcaf6c1439252be5b129a0c6130c5afdeb1653ea737d7aed211e5",
               "locator": "G1, (1)–(2), G2–G5, dimension comparison and G8 (21)"
+            },
+            {
+              "path": "../unpublished/compact-type-gorenstein/main.tex",
+              "sha256": "82559db3d2de622121918440edc98cb84083caa7a82dfa47f443fd61336a880d",
+              "locator": "thm:generation (fixed genus-two theorem and the global comparison assuming P1)"
             }
           ],
           "verification_note": "Internal written proof. The CPython 3.12.3 checks through twelve marks cover dimensions, support and leading words only. G3 uses C, Propositions 36 and 47 for four-mark vanishing. G4 gives an alternative to the small genus-two rank input. Only the global containment invokes U2."
@@ -194536,12 +194551,12 @@
           "sources": [
             {
               "path": "../unpublished/compact-type-gorenstein/main.tex",
-              "sha256": "704c07e3ef5b56a160dd2b7ee679c0332a27194bcaf5e496799d9d23979efcd2",
+              "sha256": "82559db3d2de622121918440edc98cb84083caa7a82dfa47f443fd61336a880d",
               "locator": "thm:classification"
             },
             {
               "path": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md",
-              "sha256": "463a2013590e756fdcaec94290085a992d01aead17af2c6c2b6b736b8999a95c",
+              "sha256": "a1ff3d33229bcaf6c1439252be5b129a0c6130c5afdeb1653ea737d7aed211e5",
               "locator": "Corollary G7"
             }
           ]
@@ -561165,7 +561180,7 @@
         "sources": [
           {
             "path": "../unpublished/greenberg-complex-cubics/main.tex",
-            "sha256": "eae61a2476bb8e52e0d7cd7e06b2e129f1252a039a37bbad6ed21a895dea6afa",
+            "sha256": "a8f67249476ea05b63e8b426806e72dd4441cf178cc32c2cc3649d22e229db6c",
             "locator": "prop:test"
           }
         ]
@@ -561182,7 +561197,7 @@
         "sources": [
           {
             "path": "../unpublished/greenberg-complex-cubics/main.tex",
-            "sha256": "eae61a2476bb8e52e0d7cd7e06b2e129f1252a039a37bbad6ed21a895dea6afa",
+            "sha256": "a8f67249476ea05b63e8b426806e72dd4441cf178cc32c2cc3649d22e229db6c",
             "locator": "lem:cyclo"
           }
         ]
@@ -561199,7 +561214,7 @@
         "sources": [
           {
             "path": "../unpublished/greenberg-complex-cubics/README.md",
-            "sha256": "438d69779fe51089d072d47eecb850248bcf21f40cf94c9048616b6c1468cd6c",
+            "sha256": "784611fc7f1aa696a2c7e31bf307d961e4870e8347fd141a9011934fa0ebf932",
             "locator": "Application to division fields"
           }
         ]
@@ -561219,12 +561234,12 @@
         "sources": [
           {
             "path": "../unpublished/greenberg-complex-cubics/README.md",
-            "sha256": "438d69779fe51089d072d47eecb850248bcf21f40cf94c9048616b6c1468cd6c",
+            "sha256": "784611fc7f1aa696a2c7e31bf307d961e4870e8347fd141a9011934fa0ebf932",
             "locator": "Proof inputs and review"
           },
           {
             "path": "../unpublished/greenberg-complex-cubics/main.tex",
-            "sha256": "eae61a2476bb8e52e0d7cd7e06b2e129f1252a039a37bbad6ed21a895dea6afa",
+            "sha256": "a8f67249476ea05b63e8b426806e72dd4441cf178cc32c2cc3649d22e229db6c",
             "locator": "Theorems 1 and 2, Corollary 1.1, Propositions 3 and 5 and Lemma 4"
           }
         ],
@@ -561377,7 +561392,7 @@
         "sources": [
           {
             "path": "arithmetic/GREENBERG_DECOMPOSITION.md",
-            "sha256": "a5cd89fe42b64fce75959ebedc12a2e73aa544ed8fe4e46903c47627dcefb081",
+            "sha256": "6ebe441586947e244ed2a8006a9eb37812207ad0ac9e7e2048118e06d882dbbd",
             "locator": "(4), saturation in the rank-three example and finite base change"
           }
         ]
@@ -561394,8 +561409,13 @@
         "sources": [
           {
             "path": "arithmetic/GREENBERG_DECOMPOSITION.md",
-            "sha256": "a5cd89fe42b64fce75959ebedc12a2e73aa544ed8fe4e46903c47627dcefb081",
+            "sha256": "6ebe441586947e244ed2a8006a9eb37812207ad0ac9e7e2048118e06d882dbbd",
             "locator": "Corollary 1.1, (3) and (B), pair-equal units and averaging over the stabilizer of one embedding"
+          },
+          {
+            "path": "../unpublished/greenberg-complex-cubics/main.tex",
+            "sha256": "a8f67249476ea05b63e8b426806e72dd4441cf178cc32c2cc3649d22e229db6c",
+            "locator": "cor:ranks"
           }
         ]
       },
@@ -561411,8 +561431,13 @@
         "sources": [
           {
             "path": "arithmetic/GREENBERG_DECOMPOSITION.md",
-            "sha256": "a5cd89fe42b64fce75959ebedc12a2e73aa544ed8fe4e46903c47627dcefb081",
+            "sha256": "6ebe441586947e244ed2a8006a9eb37812207ad0ac9e7e2048118e06d882dbbd",
             "locator": "Corollary 2.1, application of the cubic paper to the same set of bases and iteration of Theorem 2"
+          },
+          {
+            "path": "../unpublished/greenberg-complex-cubics/main.tex",
+            "sha256": "a8f67249476ea05b63e8b426806e72dd4441cf178cc32c2cc3649d22e229db6c",
+            "locator": "cor:chains"
           }
         ]
       },
@@ -561428,8 +561453,13 @@
         "sources": [
           {
             "path": "arithmetic/GREENBERG_DECOMPOSITION.md",
-            "sha256": "a5cd89fe42b64fce75959ebedc12a2e73aa544ed8fe4e46903c47627dcefb081",
+            "sha256": "6ebe441586947e244ed2a8006a9eb37812207ad0ac9e7e2048118e06d882dbbd",
             "locator": "Proposition 3.1, cyclic norm-one unit characters, commutators and exclusion of the remaining height-one primes"
+          },
+          {
+            "path": "../unpublished/greenberg-complex-cubics/main.tex",
+            "sha256": "a8f67249476ea05b63e8b426806e72dd4441cf178cc32c2cc3649d22e229db6c",
+            "locator": "prop:cubic-ascent"
           }
         ]
       },
@@ -561445,8 +561475,13 @@
         "sources": [
           {
             "path": "arithmetic/GREENBERG_DECOMPOSITION.md",
-            "sha256": "a5cd89fe42b64fce75959ebedc12a2e73aa544ed8fe4e46903c47627dcefb081",
+            "sha256": "6ebe441586947e244ed2a8006a9eb37812207ad0ac9e7e2048118e06d882dbbd",
             "locator": "Lemma 3 and (5)"
+          },
+          {
+            "path": "../unpublished/greenberg-complex-cubics/main.tex",
+            "sha256": "a8f67249476ea05b63e8b426806e72dd4441cf178cc32c2cc3649d22e229db6c",
+            "locator": "lem:ascent"
           }
         ]
       },
@@ -561462,7 +561497,7 @@
         "sources": [
           {
             "path": "arithmetic/GREENBERG_DECOMPOSITION.md",
-            "sha256": "a5cd89fe42b64fce75959ebedc12a2e73aa544ed8fe4e46903c47627dcefb081",
+            "sha256": "6ebe441586947e244ed2a8006a9eb37812207ad0ac9e7e2048118e06d882dbbd",
             "locator": "Proposition 4, height-two prime avoidance and countable simultaneous cuts in the rational kernel over Z"
           }
         ]
@@ -561479,7 +561514,7 @@
         "sources": [
           {
             "path": "arithmetic/GREENBERG_DECOMPOSITION.md",
-            "sha256": "a5cd89fe42b64fce75959ebedc12a2e73aa544ed8fe4e46903c47627dcefb081",
+            "sha256": "6ebe441586947e244ed2a8006a9eb37812207ad0ac9e7e2048118e06d882dbbd",
             "locator": "Theorem 5, saturated inertia, uniform Frobenius estimate, (7), the image of a long jump (6) and exact offset with finite torsion"
           }
         ],
@@ -561512,7 +561547,7 @@
         "sources": [
           {
             "path": "arithmetic/GREENBERG_DECOMPOSITION.md",
-            "sha256": "a5cd89fe42b64fce75959ebedc12a2e73aa544ed8fe4e46903c47627dcefb081",
+            "sha256": "6ebe441586947e244ed2a8006a9eb37812207ad0ac9e7e2048118e06d882dbbd",
             "locator": "Theorem 5, transfer and saturated base, then Why capitulation detects pseudo-nullity, both cases for the inertia factors"
           }
         ]
@@ -561529,7 +561564,7 @@
         "sources": [
           {
             "path": "arithmetic/GREENBERG_DECOMPOSITION.md",
-            "sha256": "a5cd89fe42b64fce75959ebedc12a2e73aa544ed8fe4e46903c47627dcefb081",
+            "sha256": "6ebe441586947e244ed2a8006a9eb37812207ad0ac9e7e2048118e06d882dbbd",
             "locator": "Proposition 6, (8) and the cyclic group filtration"
           }
         ]
@@ -561546,7 +561581,7 @@
         "sources": [
           {
             "path": "arithmetic/GREENBERG_DECOMPOSITION.md",
-            "sha256": "a5cd89fe42b64fce75959ebedc12a2e73aa544ed8fe4e46903c47627dcefb081",
+            "sha256": "6ebe441586947e244ed2a8006a9eb37812207ad0ac9e7e2048118e06d882dbbd",
             "locator": "Review scope, Theorems 1, 2 and 5 and Propositions 4 and 6"
           }
         ],
@@ -577438,7 +577473,7 @@
         "sources": [
           {
             "path": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md",
-            "sha256": "463a2013590e756fdcaec94290085a992d01aead17af2c6c2b6b736b8999a95c",
+            "sha256": "a1ff3d33229bcaf6c1439252be5b129a0c6130c5afdeb1653ea737d7aed211e5",
             "locator": "G2–G5, (3)–(9) and dimension comparison — D. Petersen, arXiv:1310.7369v4, Theorem 2.1, Propositions 2.3 and 3.1, Theorems 3.4, 3.6 and 5.1."
           }
         ],
@@ -577456,7 +577491,7 @@
         "sources": [
           {
             "path": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md",
-            "sha256": "463a2013590e756fdcaec94290085a992d01aead17af2c6c2b6b736b8999a95c",
+            "sha256": "a1ff3d33229bcaf6c1439252be5b129a0c6130c5afdeb1653ea737d7aed211e5",
             "locator": "Fibre description, G3–G4 and G8 — D. Petersen and O. Tommasi, arXiv:1210.5761v1, §4, Propositions 4.1, 4.2, 4.5 and Remark 4.6."
           }
         ],
@@ -577474,7 +577509,7 @@
         "sources": [
           {
             "path": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md",
-            "sha256": "463a2013590e756fdcaec94290085a992d01aead17af2c6c2b6b736b8999a95c",
+            "sha256": "a1ff3d33229bcaf6c1439252be5b129a0c6130c5afdeb1653ea737d7aed211e5",
             "locator": "Fibre description and G3, G4, G6 — L. Li, arXiv:math/0611459v2, §4.1, Theorem 4.2."
           }
         ],
@@ -577492,7 +577527,7 @@
         "sources": [
           {
             "path": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md",
-            "sha256": "463a2013590e756fdcaec94290085a992d01aead17af2c6c2b6b736b8999a95c",
+            "sha256": "a1ff3d33229bcaf6c1439252be5b129a0c6130c5afdeb1653ea737d7aed211e5",
             "locator": "G4, (12)–(13) — M. Tavakol, arXiv:1101.5242v1, Theorem 1.3, Lemma 1.5 and §§3–4."
           }
         ],
@@ -577510,7 +577545,7 @@
         "sources": [
           {
             "path": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md",
-            "sha256": "463a2013590e756fdcaec94290085a992d01aead17af2c6c2b6b736b8999a95c",
+            "sha256": "a1ff3d33229bcaf6c1439252be5b129a0c6130c5afdeb1653ea737d7aed211e5",
             "locator": "G2, (7) and G5, (15)–(16) — P. Deligne, Publ. Math. IHÉS 44 (1974), Proposition 8.2.5 and (8.2.5.1)."
           }
         ],
@@ -577528,7 +577563,7 @@
         "sources": [
           {
             "path": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md",
-            "sha256": "463a2013590e756fdcaec94290085a992d01aead17af2c6c2b6b736b8999a95c",
+            "sha256": "a1ff3d33229bcaf6c1439252be5b129a0c6130c5afdeb1653ea737d7aed211e5",
             "locator": "G1, G3 and G5 — Canning et al., arXiv:2601.04353v3, (18), §1.11 Question 20, Propositions 36 and 47, Theorems 12, 51 and 52(i), §§5.7, 6.2–6.4 and Speculation 53."
           }
         ],
@@ -577546,7 +577581,7 @@
         "sources": [
           {
             "path": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md",
-            "sha256": "463a2013590e756fdcaec94290085a992d01aead17af2c6c2b6b736b8999a95c",
+            "sha256": "a1ff3d33229bcaf6c1439252be5b129a0c6130c5afdeb1653ea737d7aed211e5",
             "locator": "G1–G2, G4–G5 and G8 — S. Canning, H. Larson and J. Schmitt, arXiv:2607.02249v2, §§1–2, (3)–(4), Theorem 2 and comparison with Conjecture 3."
           }
         ],
@@ -577564,8 +577599,13 @@
         "sources": [
           {
             "path": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md",
-            "sha256": "463a2013590e756fdcaec94290085a992d01aead17af2c6c2b6b736b8999a95c",
+            "sha256": "a1ff3d33229bcaf6c1439252be5b129a0c6130c5afdeb1653ea737d7aed211e5",
             "locator": "G2, (2)–(7) and socle test"
+          },
+          {
+            "path": "../unpublished/compact-type-gorenstein/main.tex",
+            "sha256": "82559db3d2de622121918440edc98cb84083caa7a82dfa47f443fd61336a880d",
+            "locator": "prop:radical"
           }
         ]
       },
@@ -577581,8 +577621,13 @@
         "sources": [
           {
             "path": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md",
-            "sha256": "463a2013590e756fdcaec94290085a992d01aead17af2c6c2b6b736b8999a95c",
+            "sha256": "a1ff3d33229bcaf6c1439252be5b129a0c6130c5afdeb1653ea737d7aed211e5",
             "locator": "G3, (8)–(10) and the cohomological conclusion"
+          },
+          {
+            "path": "../unpublished/compact-type-gorenstein/main.tex",
+            "sha256": "82559db3d2de622121918440edc98cb84083caa7a82dfa47f443fd61336a880d",
+            "locator": "prop:transport"
           }
         ]
       },
@@ -577598,8 +577643,13 @@
         "sources": [
           {
             "path": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md",
-            "sha256": "463a2013590e756fdcaec94290085a992d01aead17af2c6c2b6b736b8999a95c",
+            "sha256": "a1ff3d33229bcaf6c1439252be5b129a0c6130c5afdeb1653ea737d7aed211e5",
             "locator": "G4, (11)–(13)"
+          },
+          {
+            "path": "../unpublished/compact-type-gorenstein/main.tex",
+            "sha256": "82559db3d2de622121918440edc98cb84083caa7a82dfa47f443fd61336a880d",
+            "locator": "lem:restriction"
           }
         ]
       },
@@ -577615,8 +577665,13 @@
         "sources": [
           {
             "path": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md",
-            "sha256": "463a2013590e756fdcaec94290085a992d01aead17af2c6c2b6b736b8999a95c",
+            "sha256": "a1ff3d33229bcaf6c1439252be5b129a0c6130c5afdeb1653ea737d7aed211e5",
             "locator": "G5, (14)–(20)"
+          },
+          {
+            "path": "../unpublished/compact-type-gorenstein/main.tex",
+            "sha256": "82559db3d2de622121918440edc98cb84083caa7a82dfa47f443fd61336a880d",
+            "locator": "prop:boundary"
           }
         ]
       },
@@ -577632,8 +577687,13 @@
         "sources": [
           {
             "path": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md",
-            "sha256": "463a2013590e756fdcaec94290085a992d01aead17af2c6c2b6b736b8999a95c",
+            "sha256": "a1ff3d33229bcaf6c1439252be5b129a0c6130c5afdeb1653ea737d7aed211e5",
             "locator": "Dimension comparison and exact sequence after (20)"
+          },
+          {
+            "path": "../unpublished/compact-type-gorenstein/main.tex",
+            "sha256": "82559db3d2de622121918440edc98cb84083caa7a82dfa47f443fd61336a880d",
+            "locator": "thm:cycle"
           }
         ]
       },
@@ -577649,13 +577709,18 @@
         "sources": [
           {
             "path": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md",
-            "sha256": "463a2013590e756fdcaec94290085a992d01aead17af2c6c2b6b736b8999a95c",
+            "sha256": "a1ff3d33229bcaf6c1439252be5b129a0c6130c5afdeb1653ea737d7aed211e5",
             "locator": "G8, (21), pairing tensors, the leading words and degree support"
           },
           {
             "path": "arithmetic/check_genus_two_gorenstein_kernel.py",
             "sha256": "d12359647c4da591701edbc3b65c006174851f778c4cf8ea987de10610ca534e",
             "locator": "Finite illustrations of (21) only, check_matching_basis and check"
+          },
+          {
+            "path": "../unpublished/compact-type-gorenstein/main.tex",
+            "sha256": "82559db3d2de622121918440edc98cb84083caa7a82dfa47f443fd61336a880d",
+            "locator": "prop:minimal"
           }
         ]
       },
@@ -577671,13 +577736,18 @@
         "sources": [
           {
             "path": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md",
-            "sha256": "463a2013590e756fdcaec94290085a992d01aead17af2c6c2b6b736b8999a95c",
+            "sha256": "a1ff3d33229bcaf6c1439252be5b129a0c6130c5afdeb1653ea737d7aed211e5",
             "locator": "G6, forest count and Weyl denominator"
           },
           {
             "path": "arithmetic/check_genus_two_gorenstein_kernel.py",
             "sha256": "d12359647c4da591701edbc3b65c006174851f778c4cf8ea987de10610ca534e",
             "locator": "trees, forests, tensor_powers, kernel and check"
+          },
+          {
+            "path": "../unpublished/compact-type-gorenstein/main.tex",
+            "sha256": "82559db3d2de622121918440edc98cb84083caa7a82dfa47f443fd61336a880d",
+            "locator": "sec:twelve"
           }
         ]
       },
@@ -577693,7 +577763,7 @@
         "sources": [
           {
             "path": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md",
-            "sha256": "463a2013590e756fdcaec94290085a992d01aead17af2c6c2b6b736b8999a95c",
+            "sha256": "a1ff3d33229bcaf6c1439252be5b129a0c6130c5afdeb1653ea737d7aed211e5",
             "locator": "Scope of verification"
           }
         ],
@@ -577730,8 +577800,8 @@
         "sources": [
           {
             "path": "../unpublished/compact-type-gorenstein/main.tex",
-            "sha256": "704c07e3ef5b56a160dd2b7ee679c0332a27194bcaf5e496799d9d23979efcd2",
-            "locator": "Theorem 1 and Lemma 2 through Proposition 4 — Canning–Larson–Schmitt, arXiv:2607.02249v2, Theorems 1 and 2, (3)–(4), proof of Lemma 9 and (18)."
+            "sha256": "82559db3d2de622121918440edc98cb84083caa7a82dfa47f443fd61336a880d",
+            "locator": "thm:classification, lem:cycle and prop:seven — Canning–Larson–Schmitt, arXiv:2607.02249v2, Theorems 1 and 2, (3)–(4), proof of Lemma 9 and (18)."
           }
         ],
         "evidence_type": "external_theorem"
@@ -577748,8 +577818,8 @@
         "sources": [
           {
             "path": "../unpublished/compact-type-gorenstein/main.tex",
-            "sha256": "704c07e3ef5b56a160dd2b7ee679c0332a27194bcaf5e496799d9d23979efcd2",
-            "locator": "Lemma 2 — S. Canning and H. Larson, arXiv:2208.02357v2, Theorem 1.4, Lemmas 3.11 and 4.1 and §§5.2–6."
+            "sha256": "82559db3d2de622121918440edc98cb84083caa7a82dfa47f443fd61336a880d",
+            "locator": "lem:cycle — S. Canning and H. Larson, arXiv:2208.02357v2, Theorem 1.4, Lemmas 3.11 and 4.1 and §§5.2–6."
           }
         ],
         "evidence_type": "external_theorem"
@@ -577766,8 +577836,8 @@
         "sources": [
           {
             "path": "../unpublished/compact-type-gorenstein/main.tex",
-            "sha256": "704c07e3ef5b56a160dd2b7ee679c0332a27194bcaf5e496799d9d23979efcd2",
-            "locator": "Proposition 5 — D. Petersen, arXiv:1310.7369v4, §4, in particular Proposition 4.4."
+            "sha256": "82559db3d2de622121918440edc98cb84083caa7a82dfa47f443fd61336a880d",
+            "locator": "prop:rank — D. Petersen, arXiv:1310.7369v4, §4, in particular Proposition 4.4."
           }
         ],
         "evidence_type": "external_theorem"
@@ -577784,7 +577854,7 @@
         "sources": [
           {
             "path": "../unpublished/compact-type-gorenstein/main.tex",
-            "sha256": "704c07e3ef5b56a160dd2b7ee679c0332a27194bcaf5e496799d9d23979efcd2",
+            "sha256": "82559db3d2de622121918440edc98cb84083caa7a82dfa47f443fd61336a880d",
             "locator": "lem:cycle"
           }
         ]
@@ -577801,8 +577871,8 @@
         "sources": [
           {
             "path": "../unpublished/compact-type-gorenstein/main.tex",
-            "sha256": "704c07e3ef5b56a160dd2b7ee679c0332a27194bcaf5e496799d9d23979efcd2",
-            "locator": "lem:edge and (1)–(3)"
+            "sha256": "82559db3d2de622121918440edc98cb84083caa7a82dfa47f443fd61336a880d",
+            "locator": "lem:edge with eq:support, eq:dimension and eq:test"
           }
         ]
       },
@@ -577818,7 +577888,7 @@
         "sources": [
           {
             "path": "../unpublished/compact-type-gorenstein/main.tex",
-            "sha256": "704c07e3ef5b56a160dd2b7ee679c0332a27194bcaf5e496799d9d23979efcd2",
+            "sha256": "82559db3d2de622121918440edc98cb84083caa7a82dfa47f443fd61336a880d",
             "locator": "prop:seven"
           }
         ]
@@ -577835,8 +577905,8 @@
         "sources": [
           {
             "path": "../unpublished/compact-type-gorenstein/main.tex",
-            "sha256": "704c07e3ef5b56a160dd2b7ee679c0332a27194bcaf5e496799d9d23979efcd2",
-            "locator": "prop:rank, (4) and the flag transposition"
+            "sha256": "82559db3d2de622121918440edc98cb84083caa7a82dfa47f443fd61336a880d",
+            "locator": "prop:rank, eq:rank and the flag transposition"
           },
           {
             "path": "../unpublished/compact-type-gorenstein/check_dimensions.py",
@@ -577862,13 +577932,13 @@
         "sources": [
           {
             "path": "../unpublished/compact-type-gorenstein/README.md",
-            "sha256": "3197e448cb93b3ab31573470365a4daec33365c927865afa6afaddf0d978c8e8",
+            "sha256": "eafc29edc4c9e738f6faf5e35663cbc06adda1fc77b06955b50d27f27c891b02",
             "locator": "Review record"
           }
         ],
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
-        "next_action": "Obtain specialist scrutiny of Lemmas 2–3 and Proposition 4. Compare the two internal dimension calculations with Petersen’s equivariant formula."
+        "next_action": "Obtain specialist scrutiny of lem:cycle, lem:edge and prop:seven. Compare the two internal dimension calculations with Petersen’s equivariant formula."
       },
       {
         "id": "EXT-ARITH-LEHMER-POL",
@@ -879872,7 +879942,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/greenberg-complex-cubics/main.tex",
-          "sha256": "eae61a2476bb8e52e0d7cd7e06b2e129f1252a039a37bbad6ed21a895dea6afa",
+          "sha256": "a8f67249476ea05b63e8b426806e72dd4441cf178cc32c2cc3649d22e229db6c",
           "locator": "prop:test, (1)–(2), real signs, norm normalization and the two test layers"
         }
       },
@@ -879887,7 +879957,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/greenberg-complex-cubics/main.tex",
-          "sha256": "eae61a2476bb8e52e0d7cd7e06b2e129f1252a039a37bbad6ed21a895dea6afa",
+          "sha256": "a8f67249476ea05b63e8b426806e72dd4441cf178cc32c2cc3649d22e229db6c",
           "locator": "lem:cyclo and §3.1, including the two independent trace relations"
         }
       },
@@ -879902,7 +879972,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/greenberg-complex-cubics/main.tex",
-          "sha256": "eae61a2476bb8e52e0d7cd7e06b2e129f1252a039a37bbad6ed21a895dea6afa",
+          "sha256": "a8f67249476ea05b63e8b426806e72dd4441cf178cc32c2cc3649d22e229db6c",
           "locator": "thm:tower, §3.2 and (3), both ranks of H, relative inertia and support"
         }
       },
@@ -879917,7 +879987,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/greenberg-complex-cubics/main.tex",
-          "sha256": "eae61a2476bb8e52e0d7cd7e06b2e129f1252a039a37bbad6ed21a895dea6afa",
+          "sha256": "a8f67249476ea05b63e8b426806e72dd4441cf178cc32c2cc3649d22e229db6c",
           "locator": "prop:mean, §§4.1–4.2 and (4), norm kernel, affine correspondence and rescaled masses"
         }
       },
@@ -879935,7 +880005,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/greenberg-complex-cubics/main.tex",
-          "sha256": "eae61a2476bb8e52e0d7cd7e06b2e129f1252a039a37bbad6ed21a895dea6afa",
+          "sha256": "a8f67249476ea05b63e8b426806e72dd4441cf178cc32c2cc3649d22e229db6c",
           "locator": "thm:main, first moments, cyclic cubic estimate, non-split mass and §4.3"
         }
       },
@@ -880026,7 +880096,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GREENBERG_DECOMPOSITION.md",
-          "sha256": "a5cd89fe42b64fce75959ebedc12a2e73aa544ed8fe4e46903c47627dcefb081",
+          "sha256": "6ebe441586947e244ed2a8006a9eb37812207ad0ac9e7e2048118e06d882dbbd",
           "locator": "Theorem 1, (A), (1)–(3), orbit count and restoration of the deleted block"
         }
       },
@@ -880040,7 +880110,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GREENBERG_DECOMPOSITION.md",
-          "sha256": "a5cd89fe42b64fce75959ebedc12a2e73aa544ed8fe4e46903c47627dcefb081",
+          "sha256": "6ebe441586947e244ed2a8006a9eb37812207ad0ac9e7e2048118e06d882dbbd",
           "locator": "Where the rank condition passes, (4) and the split quartic example"
         }
       },
@@ -880056,7 +880126,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GREENBERG_DECOMPOSITION.md",
-          "sha256": "a5cd89fe42b64fce75959ebedc12a2e73aa544ed8fe4e46903c47627dcefb081",
+          "sha256": "6ebe441586947e244ed2a8006a9eb37812207ad0ac9e7e2048118e06d882dbbd",
           "locator": "Corollary 1.1, (3) and (B), pair-equal units and averaging over the stabilizer of one embedding"
         }
       },
@@ -880065,14 +880135,15 @@
         "premises": [
           "ARITH-GREENBERG-CUBIC-DENSITY",
           "ARITH-GREENBERG-INHERITANCE",
-          "ARITH-GREENBERG-DECOMPOSITION"
+          "ARITH-GREENBERG-DECOMPOSITION",
+          "ARITH-GREENBERG-CUBIC-TOWER"
         ],
         "conclusion": "ARITH-GREENBERG-CUBIC-CHAINS",
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GREENBERG_DECOMPOSITION.md",
-          "sha256": "a5cd89fe42b64fce75959ebedc12a2e73aa544ed8fe4e46903c47627dcefb081",
+          "sha256": "6ebe441586947e244ed2a8006a9eb37812207ad0ac9e7e2048118e06d882dbbd",
           "locator": "Corollary 2.1, application of the cubic paper to the same set of bases and iteration of Theorem 2"
         }
       },
@@ -880087,7 +880158,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GREENBERG_DECOMPOSITION.md",
-          "sha256": "a5cd89fe42b64fce75959ebedc12a2e73aa544ed8fe4e46903c47627dcefb081",
+          "sha256": "6ebe441586947e244ed2a8006a9eb37812207ad0ac9e7e2048118e06d882dbbd",
           "locator": "Proposition 3.1, cyclic norm-one unit characters, commutators and exclusion of the remaining height-one primes"
         }
       },
@@ -880101,7 +880172,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GREENBERG_DECOMPOSITION.md",
-          "sha256": "a5cd89fe42b64fce75959ebedc12a2e73aa544ed8fe4e46903c47627dcefb081",
+          "sha256": "6ebe441586947e244ed2a8006a9eb37812207ad0ac9e7e2048118e06d882dbbd",
           "locator": "Lemma 3, stabilizers, (5) and the height theorem"
         }
       },
@@ -880116,7 +880187,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GREENBERG_DECOMPOSITION.md",
-          "sha256": "a5cd89fe42b64fce75959ebedc12a2e73aa544ed8fe4e46903c47627dcefb081",
+          "sha256": "6ebe441586947e244ed2a8006a9eb37812207ad0ac9e7e2048118e06d882dbbd",
           "locator": "Theorem 2, open restriction and application to F including the totally real case"
         }
       },
@@ -880131,7 +880202,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GREENBERG_DECOMPOSITION.md",
-          "sha256": "a5cd89fe42b64fce75959ebedc12a2e73aa544ed8fe4e46903c47627dcefb081",
+          "sha256": "6ebe441586947e244ed2a8006a9eb37812207ad0ac9e7e2048118e06d882dbbd",
           "locator": "Proposition 4, height-two prime avoidance and countable simultaneous cuts in the rational kernel over Z"
         }
       },
@@ -880145,7 +880216,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GREENBERG_DECOMPOSITION.md",
-          "sha256": "a5cd89fe42b64fce75959ebedc12a2e73aa544ed8fe4e46903c47627dcefb081",
+          "sha256": "6ebe441586947e244ed2a8006a9eb37812207ad0ac9e7e2048118e06d882dbbd",
           "locator": "Theorem 5, saturated inertia, uniform Frobenius estimate, (7), the image of a long jump (6) and exact offset with finite torsion"
         }
       },
@@ -880159,7 +880230,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GREENBERG_DECOMPOSITION.md",
-          "sha256": "a5cd89fe42b64fce75959ebedc12a2e73aa544ed8fe4e46903c47627dcefb081",
+          "sha256": "6ebe441586947e244ed2a8006a9eb37812207ad0ac9e7e2048118e06d882dbbd",
           "locator": "Theorem 5, transfer and saturated base, then Why capitulation detects pseudo-nullity, both cases for the inertia factors"
         }
       },
@@ -880175,7 +880246,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GREENBERG_DECOMPOSITION.md",
-          "sha256": "a5cd89fe42b64fce75959ebedc12a2e73aa544ed8fe4e46903c47627dcefb081",
+          "sha256": "6ebe441586947e244ed2a8006a9eb37812207ad0ac9e7e2048118e06d882dbbd",
           "locator": "Theorem 5, classification, (6)–(7), common direction and height-one converse"
         }
       },
@@ -880190,7 +880261,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GREENBERG_DECOMPOSITION.md",
-          "sha256": "a5cd89fe42b64fce75959ebedc12a2e73aa544ed8fe4e46903c47627dcefb081",
+          "sha256": "6ebe441586947e244ed2a8006a9eb37812207ad0ac9e7e2048118e06d882dbbd",
           "locator": "Proposition 6, (8) and iteration along a cyclic series"
         }
       },
@@ -880225,7 +880296,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/greenberg-complex-cubics/main.tex",
-          "sha256": "eae61a2476bb8e52e0d7cd7e06b2e129f1252a039a37bbad6ed21a895dea6afa",
+          "sha256": "a8f67249476ea05b63e8b426806e72dd4441cf178cc32c2cc3649d22e229db6c",
           "locator": "cor:real, rank two at complete splitting, Hilbert class field disjointness and §4.3"
         }
       },
@@ -880240,7 +880311,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/greenberg-complex-cubics/README.md",
-          "sha256": "438d69779fe51089d072d47eecb850248bcf21f40cf94c9048616b6c1468cd6c",
+          "sha256": "784611fc7f1aa696a2c7e31bf307d961e4870e8347fd141a9011934fa0ebf932",
           "locator": "Application to division fields"
         }
       },
@@ -892938,7 +893009,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md",
-          "sha256": "463a2013590e756fdcaec94290085a992d01aead17af2c6c2b6b736b8999a95c",
+          "sha256": "a1ff3d33229bcaf6c1439252be5b129a0c6130c5afdeb1653ea737d7aed211e5",
           "locator": "G2, normalized component tests, Leray filtration and relative trace"
         }
       },
@@ -892957,7 +893028,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md",
-          "sha256": "463a2013590e756fdcaec94290085a992d01aead17af2c6c2b6b736b8999a95c",
+          "sha256": "a1ff3d33229bcaf6c1439252be5b129a0c6130c5afdeb1653ea737d7aed211e5",
           "locator": "G3, invariant projection on a single polarized fibre, harmonic quotient, all-ones Künneth projection and the degree-one map"
         }
       },
@@ -892976,7 +893047,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md",
-          "sha256": "463a2013590e756fdcaec94290085a992d01aead17af2c6c2b6b736b8999a95c",
+          "sha256": "a1ff3d33229bcaf6c1439252be5b129a0c6130c5afdeb1653ea737d7aed211e5",
           "locator": "G4, small-arity lift of all curve-power relations and the forest bound"
         }
       },
@@ -892994,7 +893065,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md",
-          "sha256": "463a2013590e756fdcaec94290085a992d01aead17af2c6c2b6b736b8999a95c",
+          "sha256": "a1ff3d33229bcaf6c1439252be5b129a0c6130c5afdeb1653ea737d7aed211e5",
           "locator": "G5, descent through double intersections and specialization of the four-mark relation"
         }
       },
@@ -893011,7 +893082,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md",
-          "sha256": "463a2013590e756fdcaec94290085a992d01aead17af2c6c2b6b736b8999a95c",
+          "sha256": "a1ff3d33229bcaf6c1439252be5b129a0c6130c5afdeb1653ea737d7aed211e5",
           "locator": "Dimension comparison after (20), including degrees zero and above the socle"
         }
       },
@@ -893029,7 +893100,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md",
-          "sha256": "463a2013590e756fdcaec94290085a992d01aead17af2c6c2b6b736b8999a95c",
+          "sha256": "a1ff3d33229bcaf6c1439252be5b129a0c6130c5afdeb1653ea737d7aed211e5",
           "locator": "G8, (21), pairing tensors, the leading words and degree support"
         }
       },
@@ -893046,7 +893117,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md",
-          "sha256": "463a2013590e756fdcaec94290085a992d01aead17af2c6c2b6b736b8999a95c",
+          "sha256": "a1ff3d33229bcaf6c1439252be5b129a0c6130c5afdeb1653ea737d7aed211e5",
           "locator": "G6, decorated forests and tensor multiplicities"
         }
       },
@@ -893064,7 +893135,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md",
-          "sha256": "463a2013590e756fdcaec94290085a992d01aead17af2c6c2b6b736b8999a95c",
+          "sha256": "a1ff3d33229bcaf6c1439252be5b129a0c6130c5afdeb1653ea737d7aed211e5",
           "locator": "G1 and G8, (1), (2) and (21), shared splitting, ordered correspondence and containment in the global systems"
         }
       },
@@ -893112,7 +893183,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/compact-type-gorenstein/main.tex",
-          "sha256": "704c07e3ef5b56a160dd2b7ee679c0332a27194bcaf5e496799d9d23979efcd2",
+          "sha256": "82559db3d2de622121918440edc98cb84083caa7a82dfa47f443fd61336a880d",
           "locator": "lem:cycle, lift to the stable compactification and subtract a nonseparating pushforward"
         }
       },
@@ -893128,8 +893199,8 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/compact-type-gorenstein/main.tex",
-          "sha256": "704c07e3ef5b56a160dd2b7ee679c0332a27194bcaf5e496799d9d23979efcd2",
-          "locator": "lem:edge, dimension formula (2), strictness and smooth-fibre test (3)"
+          "sha256": "82559db3d2de622121918440edc98cb84083caa7a82dfa47f443fd61336a880d",
+          "locator": "lem:edge, dimension formula eq:dimension, strictness and smooth-fibre test eq:test"
         }
       },
       {
@@ -893146,7 +893217,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/compact-type-gorenstein/main.tex",
-          "sha256": "704c07e3ef5b56a160dd2b7ee679c0332a27194bcaf5e496799d9d23979efcd2",
+          "sha256": "82559db3d2de622121918440edc98cb84083caa7a82dfa47f443fd61336a880d",
           "locator": "prop:seven, restriction to normalized components, genus-one tests and socle pushforward"
         }
       },
@@ -893163,7 +893234,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/compact-type-gorenstein/main.tex",
-          "sha256": "704c07e3ef5b56a160dd2b7ee679c0332a27194bcaf5e496799d9d23979efcd2",
+          "sha256": "82559db3d2de622121918440edc98cb84083caa7a82dfa47f443fd61336a880d",
           "locator": "prop:rank, labelled configuration calculation and the separate perfection argument"
         }
       },
@@ -893179,7 +893250,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/compact-type-gorenstein/main.tex",
-          "sha256": "704c07e3ef5b56a160dd2b7ee679c0332a27194bcaf5e496799d9d23979efcd2",
+          "sha256": "82559db3d2de622121918440edc98cb84083caa7a82dfa47f443fd61336a880d",
           "locator": "thm:classification, combine the exceptional pair with both directions of CLS v2"
         }
       },
@@ -893194,7 +893265,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md",
-          "sha256": "463a2013590e756fdcaec94290085a992d01aead17af2c6c2b6b736b8999a95c",
+          "sha256": "a1ff3d33229bcaf6c1439252be5b129a0c6130c5afdeb1653ea737d7aed211e5",
           "locator": "Corollary G7, empty sum at n=7 and CLS v2 Theorems 1 and 2"
         }
       },
@@ -934806,7 +934877,7 @@
             },
             {
               "path": "../unpublished/greenberg-complex-cubics/main.tex",
-              "locator": "bibitem CFT — I 1.1, II 1.11, III 3.4, V 1.7, 3.5–6 and §5, Shapiro, local units, reciprocity and ray class fields",
+              "locator": "bibitem CFT — Milne, I 1.1, II 1.11, III 3.4, V 1.7–8, 3.5–6 and §5, Shapiro, local units, reciprocity, principal idèles and ray class fields.",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-GREENBERG-CUBIC-RECIPROCITY",
@@ -934815,7 +934886,9 @@
                 "ARITH-GREENBERG-CUBIC-TOWER",
                 "ARITH-GREENBERG-CUBIC-MEAN",
                 "ARITH-GREENBERG-CUBIC-DENSITY",
-                "ARITH-GREENBERG-CUBIC-REAL-CLASSICAL"
+                "ARITH-GREENBERG-CUBIC-REAL-CLASSICAL",
+                "EXT-GREENBERG-RECIPROCITY",
+                "ARITH-GREENBERG-DECOMPOSITION"
               ]
             },
             {
@@ -942896,13 +942969,15 @@
             },
             {
               "path": "../unpublished/greenberg-complex-cubics/main.tex",
-              "locator": "bibitem ANT — Theorems 5.1 and 5.9, unit rank",
+              "locator": "bibitem ANT — Milne, Theorems 5.1 and 5.9, unit rank and the archimedean logarithm lattice.",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-GREENBERG-CUBIC-RECIPROCITY",
                 "ARITH-GREENBERG-CUBIC-RANK",
                 "ARITH-GREENBERG-CUBIC-TOWER",
-                "ARITH-GREENBERG-CUBIC-REAL-CLASSICAL"
+                "ARITH-GREENBERG-CUBIC-REAL-CLASSICAL",
+                "EXT-GREENBERG-RECIPROCITY",
+                "ARITH-GREENBERG-DECOMPOSITION"
               ]
             },
             {
@@ -1042326,11 +1042401,13 @@
           "uses": [
             {
               "path": "../unpublished/greenberg-complex-cubics/main.tex",
-              "locator": "bibitem Yan — §1, odd-prime criteria and coinvariant comparisons",
+              "locator": "bibitem Yan — Odd-prime criteria, coinvariants, Lemma 8.2, Theorem 8.7 and Propositions 8.10 and 8.17 on restricted ramification.",
               "role": "context",
               "nodes": [
                 "ARITH-GREENBERG-CUBIC-TOWER",
-                "ARITH-GREENBERG-CUBIC-DENSITY"
+                "ARITH-GREENBERG-CUBIC-DENSITY",
+                "ARITH-GREENBERG-DECOMPOSITION",
+                "ARITH-GREENBERG-CUBIC-ALL-PRIMES"
               ]
             },
             {
@@ -1042402,7 +1042479,7 @@
           "uses": [
             {
               "path": "../unpublished/greenberg-complex-cubics/main.tex",
-              "locator": "bibitem Kla — §1.2, comparison with Theorem 4(i)–(ii)",
+              "locator": "bibitem Kla — Comparison with Theorem 4(i)–(ii) on the mean over cubic fields.",
               "role": "context",
               "nodes": [
                 "ARITH-GREENBERG-CUBIC-MEAN"
@@ -1042425,7 +1042502,7 @@
           "uses": [
             {
               "path": "../unpublished/greenberg-complex-cubics/main.tex",
-              "locator": "bibitem Jau — §1.2 and the character interpretation after Proposition 3",
+              "locator": "bibitem Jau — Theorem B and §1.3, comparison with the character interpretation after prop:test.",
               "role": "context",
               "nodes": [
                 "ARITH-GREENBERG-CUBIC-STRICT",
@@ -1042466,11 +1042543,13 @@
           "uses": [
             {
               "path": "../unpublished/greenberg-complex-cubics/main.tex",
-              "locator": "bibitem LG — Corollary 1.1, totally real completely split case",
+              "locator": "bibitem LG — OpenAI, Theorem 1.2(i) at complete splitting for totally real cubics. Theorem 1.1, Lemma 2.1 and Corollary 2.3 for logarithm specialization at arbitrary primes.",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-GREENBERG-CUBIC-LEOPOLDT",
-                "ARITH-GREENBERG-CUBIC-REAL-CLASSICAL"
+                "ARITH-GREENBERG-CUBIC-REAL-CLASSICAL",
+                "EXT-GREENBERG-LOGARITHMS",
+                "ARITH-GREENBERG-DECOMPOSITION"
               ]
             },
             {
@@ -1042625,6 +1042704,14 @@
               "nodes": [
                 "ARITH-GREENBERG-INHERITANCE"
               ]
+            },
+            {
+              "path": "../unpublished/greenberg-complex-cubics/main.tex",
+              "locator": "bibitem Mar — Marshall, Theorem 6 on inheritance at finite layers.",
+              "role": "context",
+              "nodes": [
+                "ARITH-GREENBERG-INHERITANCE"
+              ]
             }
           ]
         },
@@ -1042633,7 +1042720,8 @@
           "title": "Relative extensions of number fields and Greenberg’s Generalised Conjecture",
           "citation": "S. Kleine, Acta Arith. 174 (2016), 367–392.",
           "urls": [
-            "https://www.impan.pl/shop/en/publication/transaction/download/product/91699"
+            "https://www.impan.pl/shop/en/publication/transaction/download/product/91699",
+            "https://doi.org/10.4064/aa8423-5-2016"
           ],
           "local_sources": [],
           "verification": "source_read",
@@ -1042651,6 +1042739,14 @@
                 "ARITH-GREENBERG-TWO-DIRECTIONS",
                 "ARITH-GREENBERG-CAPITULATION",
                 "ARITH-GREENBERG-FINITE-SHIFTS"
+              ]
+            },
+            {
+              "path": "../unpublished/greenberg-complex-cubics/main.tex",
+              "locator": "bibitem Kle — Kleine, Lemma 2.2 reporting Minardi, Proposition 4.B.",
+              "role": "context",
+              "nodes": [
+                "ARITH-GREENBERG-ASCENT"
               ]
             }
           ]
@@ -1052588,7 +1052684,8 @@
           "urls": [
             "https://arxiv.org/pdf/2601.04353",
             "https://arxiv.org/pdf/2601.04353#page=54",
-            "https://arxiv.org/pdf/2601.04353#page=57"
+            "https://arxiv.org/pdf/2601.04353#page=57",
+            "https://arxiv.org/pdf/2601.04353v3"
           ],
           "verification": "source_read",
           "resource_type": "paper",
@@ -1052693,6 +1052790,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-COMPACT-DELTA-PRODUCT"
+              ]
+            },
+            {
+              "path": "../unpublished/compact-type-gorenstein/main.tex",
+              "locator": "bibitem C — Canning et al. v3, (18), §1.11, Propositions 36 and 47, Theorems 12, 51 and 52(i), §§5.7 and 6.2–6.4.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-GENUS-TWO-PRODUCT"
               ]
             }
           ]
@@ -1052981,7 +1053086,7 @@
             },
             {
               "path": "../unpublished/compact-type-gorenstein/main.tex",
-              "locator": "bibitem P — Petersen v4, Theorem 2.1, Proposition 2.3 and footnote, Theorem 3.4, Remark 3.5, proof of Theorem 3.6, §4 and Theorem 5.1 at a=0.",
+              "locator": "bibitem P — Petersen v4, Theorem 2.1, Propositions 2.3 and 3.1, Theorem 3.4, Remark 3.5, proof of Theorem 3.6, §4 and Theorem 5.1.",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-GENUS-TWO-PETERSEN",
@@ -1053030,10 +1053135,11 @@
             },
             {
               "path": "../unpublished/compact-type-gorenstein/main.tex",
-              "locator": "bibitem CLS — Canning–Larson–Schmitt, arXiv:2607.02249v2, Theorems 1 and 2, (3)–(4), proof of Lemma 9 and (18).",
+              "locator": "bibitem CLS — Canning–Larson–Schmitt v2, Theorems 1 and 2, (3)–(4), proof of Lemma 9 and (18).",
               "role": "mathematical_input",
               "nodes": [
-                "EXT-ARITH-COMPACT-TYPE-CLS"
+                "EXT-ARITH-COMPACT-TYPE-CLS",
+                "EXT-ARITH-GENUS-TWO-SMALL"
               ]
             },
             {
@@ -1055974,7 +1056080,7 @@
             },
             {
               "path": "../unpublished/compact-type-gorenstein/main.tex",
-              "locator": "bibitem PT — Petersen–Tommasi v1, Proposition 4.2 and proof for the tensor degree bound in (2).",
+              "locator": "bibitem PT — Petersen–Tommasi v1, §4, Propositions 4.1, 4.2, 4.5 and Remark 4.6.",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-GENUS-TWO-FIBRES"
@@ -1055987,7 +1056093,8 @@
           "title": "Chow motive of Fulton–MacPherson configuration spaces and wonderful compactifications",
           "citation": "L. Li, arXiv:math/0611459v2, §4.1, Theorem 4.2.",
           "urls": [
-            "https://arxiv.org/pdf/math/0611459"
+            "https://arxiv.org/pdf/math/0611459",
+            "https://arxiv.org/pdf/math/0611459v2"
           ],
           "verification": "source_read",
           "resource_type": "paper",
@@ -1056000,6 +1056107,14 @@
               "nodes": [
                 "EXT-ARITH-GENUS-TWO-FORESTS"
               ]
+            },
+            {
+              "path": "../unpublished/compact-type-gorenstein/main.tex",
+              "locator": "bibitem L — Li v2, §4.1, Theorem 4.2 for configuration spaces of curves.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-GENUS-TWO-FORESTS"
+              ]
             }
           ]
         },
@@ -1056008,7 +1056123,8 @@
           "title": "The tautological ring of the moduli space Mrt(2,n)",
           "citation": "M. Tavakol, arXiv:1101.5242v1, Theorem 1.3, Lemma 1.5 and §§3–4.",
           "urls": [
-            "https://arxiv.org/pdf/1101.5242"
+            "https://arxiv.org/pdf/1101.5242",
+            "https://arxiv.org/pdf/1101.5242v1"
           ],
           "verification": "source_read",
           "resource_type": "paper",
@@ -1056017,6 +1056133,14 @@
             {
               "path": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md",
               "locator": "G4, (12)–(13) — M. Tavakol, arXiv:1101.5242v1, Theorem 1.3, Lemma 1.5 and §§3–4.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-GENUS-TWO-CURVE-POWERS"
+              ]
+            },
+            {
+              "path": "../unpublished/compact-type-gorenstein/main.tex",
+              "locator": "bibitem T — Tavakol v1, Theorem 1.3, Lemma 1.5 and §§3–4 on relations on curve powers and rational tails.",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-GENUS-TWO-CURVE-POWERS"
@@ -1056045,7 +1056169,7 @@
             },
             {
               "path": "../unpublished/compact-type-gorenstein/main.tex",
-              "locator": "bibitem D — Deligne, Proposition 8.2.5 for the pure proper fibre in Proposition 4.",
+              "locator": "bibitem D — Deligne, Proposition 8.2.5 and (8.2.5.1), descent on the proper separating fibre.",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-GENUS-TWO-DESCENT"
@@ -1080062,7 +1080186,7 @@
           "statements": [],
           "role": "documentation",
           "explanation": "Index of manuscripts in preparation with links to their current bundles.",
-          "sha256": "d895dae91b44515a19910baa9a12c731e08fd5e48f651d6386d6216feba19cfb",
+          "sha256": "48ca9d80892dfde134cec9be2d94e63e3abdeee25b6375353e7cdc4518f6117b",
           "unmapped_statements": []
         },
         {
@@ -1429667,7 +1429791,7 @@
         },
         {
           "path": "../unpublished/greenberg-complex-cubics/main.tex",
-          "sha256": "eae61a2476bb8e52e0d7cd7e06b2e129f1252a039a37bbad6ed21a895dea6afa",
+          "sha256": "a8f67249476ea05b63e8b426806e72dd4441cf178cc32c2cc3649d22e229db6c",
           "role": "manuscript",
           "claims": [
             "ARITH-GREENBERG-CUBIC-DENSITY",
@@ -1429675,7 +1429799,13 @@
             "ARITH-GREENBERG-CUBIC-STRICT",
             "ARITH-GREENBERG-CUBIC-RANK",
             "ARITH-GREENBERG-CUBIC-MEAN",
-            "ARITH-GREENBERG-CUBIC-REAL-CLASSICAL"
+            "ARITH-GREENBERG-CUBIC-REAL-CLASSICAL",
+            "ARITH-GREENBERG-DECOMPOSITION",
+            "ARITH-GREENBERG-EXACT-RANKS",
+            "ARITH-GREENBERG-INHERITANCE",
+            "ARITH-GREENBERG-CUBIC-CHAINS",
+            "ARITH-GREENBERG-ASCENT",
+            "ARITH-GREENBERG-CUBIC-ALL-PRIMES"
           ],
           "dependencies": [
             "EXT-GREENBERG-CUBIC-RECIPROCITY",
@@ -1429684,17 +1429814,20 @@
             "ARITH-GREENBERG-CUBIC-RANK",
             "ARITH-GREENBERG-CUBIC-TOWER",
             "ARITH-GREENBERG-CUBIC-MEAN",
-            "EXT-GREENBERG-CUBIC-LEOPOLDT"
+            "EXT-GREENBERG-CUBIC-LEOPOLDT",
+            "EXT-GREENBERG-RECIPROCITY",
+            "EXT-GREENBERG-LOGARITHMS"
           ],
           "gaps": [
-            "VERIFY-ARITH-GREENBERG-CUBIC-DENSITY"
+            "VERIFY-ARITH-GREENBERG-CUBIC-DENSITY",
+            "VERIFY-ARITH-GREENBERG-DECOMPOSITION"
           ],
-          "explanation": "Fieldwise descent and the count by absolute discriminant for each dyadic algebra.",
+          "explanation": "Cubic densities at two, decomposition ranks and inheritance at each fixed prime.",
           "statements": [
             {
               "locator": "thm:main",
               "kind": "theorem",
-              "line": 78,
+              "line": 81,
               "title": "thm:main",
               "nodes": [
                 "ARITH-GREENBERG-CUBIC-DENSITY"
@@ -1429704,7 +1429837,7 @@
             {
               "locator": "cor:real",
               "kind": "corollary",
-              "line": 96,
+              "line": 100,
               "title": "cor:real",
               "nodes": [
                 "ARITH-GREENBERG-CUBIC-REAL-CLASSICAL"
@@ -1429714,7 +1429847,7 @@
             {
               "locator": "thm:tower",
               "kind": "theorem",
-              "line": 137,
+              "line": 141,
               "title": "thm:tower",
               "nodes": [
                 "ARITH-GREENBERG-CUBIC-TOWER"
@@ -1429724,7 +1429857,7 @@
             {
               "locator": "prop:test",
               "kind": "proposition",
-              "line": 227,
+              "line": 271,
               "title": "prop:test",
               "nodes": [
                 "ARITH-GREENBERG-CUBIC-STRICT"
@@ -1429734,7 +1429867,7 @@
             {
               "locator": "lem:cyclo",
               "kind": "lemma",
-              "line": 339,
+              "line": 385,
               "title": "lem:cyclo",
               "nodes": [
                 "ARITH-GREENBERG-CUBIC-RANK"
@@ -1429744,10 +1429877,70 @@
             {
               "locator": "prop:mean",
               "kind": "proposition",
-              "line": 504,
+              "line": 550,
               "title": "prop:mean",
               "nodes": [
                 "ARITH-GREENBERG-CUBIC-MEAN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "thm:decomposition",
+              "kind": "theorem",
+              "line": 785,
+              "title": "Decomposition",
+              "nodes": [
+                "ARITH-GREENBERG-DECOMPOSITION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "cor:ranks",
+              "kind": "corollary",
+              "line": 932,
+              "title": "cor:ranks",
+              "nodes": [
+                "ARITH-GREENBERG-EXACT-RANKS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "thm:inheritance",
+              "kind": "theorem",
+              "line": 1034,
+              "title": "Inheritance",
+              "nodes": [
+                "ARITH-GREENBERG-INHERITANCE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "cor:chains",
+              "kind": "corollary",
+              "line": 1044,
+              "title": "Cubic bases",
+              "nodes": [
+                "ARITH-GREENBERG-CUBIC-CHAINS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "lem:ascent",
+              "kind": "lemma",
+              "line": 1101,
+              "title": "Ascent",
+              "nodes": [
+                "ARITH-GREENBERG-ASCENT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "prop:cubic-ascent",
+              "kind": "proposition",
+              "line": 1201,
+              "title": "prop:cubic-ascent",
+              "nodes": [
+                "ARITH-GREENBERG-CUBIC-ALL-PRIMES"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -1429755,7 +1429948,7 @@
         },
         {
           "path": "../unpublished/greenberg-complex-cubics/README.md",
-          "sha256": "438d69779fe51089d072d47eecb850248bcf21f40cf94c9048616b6c1468cd6c",
+          "sha256": "784611fc7f1aa696a2c7e31bf307d961e4870e8347fd141a9011934fa0ebf932",
           "role": "proof",
           "claims": [
             "ARITH-GREENBERG-CUBIC-DIVISION-FIELDS"
@@ -1429769,30 +1429962,37 @@
             "ARITH-GREENBERG-CUBIC-PROPAGATION"
           ],
           "gaps": [
-            "VERIFY-ARITH-GREENBERG-CUBIC-DENSITY"
+            "VERIFY-ARITH-GREENBERG-CUBIC-DENSITY",
+            "VERIFY-ARITH-GREENBERG-DECOMPOSITION"
           ],
-          "explanation": "Distinguish height and discriminant, the starting families at two and inheritance at each fixed prime.",
+          "explanation": "Starting families, comparison with counts by height, inheritance and scope of the logarithm input.",
           "statements": []
         },
         {
           "path": "../unpublished/greenberg-complex-cubics/metadata.json",
-          "sha256": "7def767882f5be2e381c98f3c4e85ecfaef80e70752a58919fa2d95a8a219cde",
+          "sha256": "94b72225c1c6c0fefce6191bc89fbc5cd29dad3abe6b6f1b8b79707d173c233d",
           "role": "documentation",
           "claims": [
             "ARITH-GREENBERG-CUBIC-DENSITY",
             "ARITH-GREENBERG-CUBIC-TOWER",
-            "ARITH-GREENBERG-CUBIC-REAL-CLASSICAL"
+            "ARITH-GREENBERG-CUBIC-REAL-CLASSICAL",
+            "ARITH-GREENBERG-DECOMPOSITION",
+            "ARITH-GREENBERG-EXACT-RANKS",
+            "ARITH-GREENBERG-INHERITANCE",
+            "ARITH-GREENBERG-CUBIC-CHAINS",
+            "ARITH-GREENBERG-CUBIC-ALL-PRIMES"
           ],
           "dependencies": [],
           "gaps": [
-            "VERIFY-ARITH-GREENBERG-CUBIC-DENSITY"
+            "VERIFY-ARITH-GREENBERG-CUBIC-DENSITY",
+            "VERIFY-ARITH-GREENBERG-DECOMPOSITION"
           ],
           "explanation": "Draft edition, source hashes and review obligations.",
           "statements": []
         },
         {
           "path": "../unpublished/greenberg-complex-cubics/paper.pdf",
-          "sha256": "70debd392d2419e14ced9acecfdb89b17f9c2ee3cba6dcfb7194d74553244143",
+          "sha256": "f8dc8af607bb1674ca02d5121d59ef1f39eafc99b72530f0693e522ab3452f2b",
           "role": "manuscript",
           "claims": [
             "ARITH-GREENBERG-CUBIC-DENSITY",
@@ -1429800,17 +1430000,26 @@
             "ARITH-GREENBERG-CUBIC-STRICT",
             "ARITH-GREENBERG-CUBIC-RANK",
             "ARITH-GREENBERG-CUBIC-MEAN",
-            "ARITH-GREENBERG-CUBIC-REAL-CLASSICAL"
+            "ARITH-GREENBERG-CUBIC-REAL-CLASSICAL",
+            "ARITH-GREENBERG-DECOMPOSITION",
+            "ARITH-GREENBERG-EXACT-RANKS",
+            "ARITH-GREENBERG-INHERITANCE",
+            "ARITH-GREENBERG-CUBIC-CHAINS",
+            "ARITH-GREENBERG-ASCENT",
+            "ARITH-GREENBERG-CUBIC-ALL-PRIMES"
           ],
           "dependencies": [
             "EXT-GREENBERG-CUBIC-LOCAL-SPECIFICATIONS",
             "EXT-GREENBERG-CUBIC-RECIPROCITY",
-            "EXT-GREENBERG-CUBIC-LEOPOLDT"
+            "EXT-GREENBERG-CUBIC-LEOPOLDT",
+            "EXT-GREENBERG-RECIPROCITY",
+            "EXT-GREENBERG-LOGARITHMS"
           ],
           "gaps": [
-            "VERIFY-ARITH-GREENBERG-CUBIC-DENSITY"
+            "VERIFY-ARITH-GREENBERG-CUBIC-DENSITY",
+            "VERIFY-ARITH-GREENBERG-DECOMPOSITION"
           ],
-          "explanation": "Nine-page review PDF built from main.tex.",
+          "explanation": "Current manuscript PDF built from main.tex.",
           "statements": []
         },
         {
@@ -1429882,7 +1430091,7 @@
         },
         {
           "path": "arithmetic/GREENBERG_DECOMPOSITION.md",
-          "sha256": "a5cd89fe42b64fce75959ebedc12a2e73aa544ed8fe4e46903c47627dcefb081",
+          "sha256": "6ebe441586947e244ed2a8006a9eb37812207ad0ac9e7e2048118e06d882dbbd",
           "role": "proof",
           "claims": [
             "ARITH-GREENBERG-DECOMPOSITION",
@@ -1442914,7 +1443123,7 @@
         },
         {
           "path": "arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md",
-          "sha256": "463a2013590e756fdcaec94290085a992d01aead17af2c6c2b6b736b8999a95c",
+          "sha256": "a1ff3d33229bcaf6c1439252be5b129a0c6130c5afdeb1653ea737d7aed211e5",
           "role": "proof",
           "claims": [
             "ARITH-GENUS-TWO-P2",
@@ -1443073,14 +1443282,22 @@
         },
         {
           "path": "../unpublished/compact-type-gorenstein/main.tex",
-          "sha256": "704c07e3ef5b56a160dd2b7ee679c0332a27194bcaf5e496799d9d23979efcd2",
+          "sha256": "82559db3d2de622121918440edc98cb84083caa7a82dfa47f443fd61336a880d",
           "role": "manuscript",
           "claims": [
             "ARITH-COMPACT-TYPE-GORENSTEIN",
             "ARITH-COMPACT-TYPE-SEVEN-CYCLES",
             "ARITH-COMPACT-TYPE-SEVEN-RESTRICTION",
             "ARITH-COMPACT-TYPE-SEVEN",
-            "ARITH-COMPACT-TYPE-SEVEN-RANK"
+            "ARITH-COMPACT-TYPE-SEVEN-RANK",
+            "ARITH-GENUS-TWO-P2",
+            "ARITH-GENUS-TWO-MINIMAL",
+            "ARITH-GENUS-TWO-CYCLE",
+            "ARITH-GENUS-TWO-RADICAL",
+            "ARITH-GENUS-TWO-TRANSPORT",
+            "ARITH-GENUS-TWO-RESTRICTION",
+            "ARITH-GENUS-TWO-BOUNDARY",
+            "ARITH-GENUS-TWO-TWELVE"
           ],
           "dependencies": [
             "EXT-ARITH-COMPACT-TYPE-STABLE",
@@ -1443088,17 +1443305,34 @@
             "EXT-ARITH-GENUS-TWO-PETERSEN",
             "EXT-ARITH-GENUS-TWO-FIBRES",
             "EXT-ARITH-GENUS-TWO-DESCENT",
-            "EXT-ARITH-COMPACT-TYPE-CONFIGURATIONS"
+            "EXT-ARITH-COMPACT-TYPE-CONFIGURATIONS",
+            "EXT-ARITH-GENUS-TWO-PRODUCT",
+            "EXT-ARITH-GENUS-TWO-SMALL",
+            "EXT-ARITH-GENUS-TWO-FORESTS",
+            "EXT-ARITH-GENUS-TWO-CURVE-POWERS"
           ],
           "gaps": [
-            "VERIFY-ARITH-COMPACT-TYPE-GORENSTEIN"
+            "VERIFY-ARITH-COMPACT-TYPE-GORENSTEIN",
+            "VERIFY-ARITH-GENUS-TWO-P2"
           ],
-          "explanation": "Standalone proof at (2,7), classification by CLS and middle rank calculation.",
+          "explanation": "Compact-type classification, seven-mark pairing and the genus-two Gorenstein kernel for all markings.",
           "statements": [
+            {
+              "locator": "thm:generation",
+              "kind": "theorem",
+              "line": 88,
+              "title": "thm:generation",
+              "nodes": [
+                "ARITH-GENUS-TWO-P2",
+                "ARITH-GENUS-TWO-MINIMAL",
+                "ARITH-GENUS-TWO-CYCLE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
             {
               "locator": "thm:classification",
               "kind": "theorem",
-              "line": 49,
+              "line": 159,
               "title": "thm:classification",
               "nodes": [
                 "ARITH-COMPACT-TYPE-GORENSTEIN"
@@ -1443108,7 +1443342,7 @@
             {
               "locator": "lem:cycle",
               "kind": "lemma",
-              "line": 101,
+              "line": 208,
               "title": "lem:cycle",
               "nodes": [
                 "ARITH-COMPACT-TYPE-SEVEN-CYCLES"
@@ -1443118,7 +1443352,7 @@
             {
               "locator": "lem:edge",
               "kind": "lemma",
-              "line": 178,
+              "line": 285,
               "title": "lem:edge",
               "nodes": [
                 "ARITH-COMPACT-TYPE-SEVEN-RESTRICTION"
@@ -1443128,7 +1443362,7 @@
             {
               "locator": "prop:seven",
               "kind": "proposition",
-              "line": 220,
+              "line": 327,
               "title": "prop:seven",
               "nodes": [
                 "ARITH-COMPACT-TYPE-SEVEN"
@@ -1443136,9 +1443370,69 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "prop:radical",
+              "kind": "proposition",
+              "line": 499,
+              "title": "prop:radical",
+              "nodes": [
+                "ARITH-GENUS-TWO-RADICAL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "prop:transport",
+              "kind": "proposition",
+              "line": 607,
+              "title": "prop:transport",
+              "nodes": [
+                "ARITH-GENUS-TWO-TRANSPORT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "lem:restriction",
+              "kind": "lemma",
+              "line": 768,
+              "title": "lem:restriction",
+              "nodes": [
+                "ARITH-GENUS-TWO-RESTRICTION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "prop:boundary",
+              "kind": "proposition",
+              "line": 865,
+              "title": "prop:boundary",
+              "nodes": [
+                "ARITH-GENUS-TWO-BOUNDARY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "thm:cycle",
+              "kind": "theorem",
+              "line": 1027,
+              "title": "thm:cycle",
+              "nodes": [
+                "ARITH-GENUS-TWO-CYCLE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "prop:minimal",
+              "kind": "proposition",
+              "line": 1073,
+              "title": "prop:minimal",
+              "nodes": [
+                "ARITH-GENUS-TWO-MINIMAL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "prop:rank",
               "kind": "proposition",
-              "line": 287,
+              "line": 1245,
               "title": "prop:rank",
               "nodes": [
                 "ARITH-COMPACT-TYPE-SEVEN-RANK"
@@ -1443149,14 +1443443,22 @@
         },
         {
           "path": "../unpublished/compact-type-gorenstein/paper.pdf",
-          "sha256": "f1c393939655625cdafd84062584f3bf5b0a06ef6d585de770f1fb010fc0707d",
+          "sha256": "b5a62db56f9a12f6f04a9d86ffa12aa1116a648e45b5cb4d68e054a3894927de",
           "role": "manuscript",
           "claims": [
             "ARITH-COMPACT-TYPE-GORENSTEIN",
             "ARITH-COMPACT-TYPE-SEVEN-CYCLES",
             "ARITH-COMPACT-TYPE-SEVEN-RESTRICTION",
             "ARITH-COMPACT-TYPE-SEVEN",
-            "ARITH-COMPACT-TYPE-SEVEN-RANK"
+            "ARITH-COMPACT-TYPE-SEVEN-RANK",
+            "ARITH-GENUS-TWO-P2",
+            "ARITH-GENUS-TWO-MINIMAL",
+            "ARITH-GENUS-TWO-CYCLE",
+            "ARITH-GENUS-TWO-RADICAL",
+            "ARITH-GENUS-TWO-TRANSPORT",
+            "ARITH-GENUS-TWO-RESTRICTION",
+            "ARITH-GENUS-TWO-BOUNDARY",
+            "ARITH-GENUS-TWO-TWELVE"
           ],
           "dependencies": [
             "EXT-ARITH-COMPACT-TYPE-STABLE",
@@ -1443164,17 +1443466,22 @@
             "EXT-ARITH-GENUS-TWO-PETERSEN",
             "EXT-ARITH-GENUS-TWO-FIBRES",
             "EXT-ARITH-GENUS-TWO-DESCENT",
-            "EXT-ARITH-COMPACT-TYPE-CONFIGURATIONS"
+            "EXT-ARITH-COMPACT-TYPE-CONFIGURATIONS",
+            "EXT-ARITH-GENUS-TWO-PRODUCT",
+            "EXT-ARITH-GENUS-TWO-SMALL",
+            "EXT-ARITH-GENUS-TWO-FORESTS",
+            "EXT-ARITH-GENUS-TWO-CURVE-POWERS"
           ],
           "gaps": [
-            "VERIFY-ARITH-COMPACT-TYPE-GORENSTEIN"
+            "VERIFY-ARITH-COMPACT-TYPE-GORENSTEIN",
+            "VERIFY-ARITH-GENUS-TWO-P2"
           ],
-          "explanation": "Five-page article built from main.tex.",
+          "explanation": "Current manuscript PDF built from main.tex.",
           "statements": []
         },
         {
           "path": "../unpublished/compact-type-gorenstein/README.md",
-          "sha256": "3197e448cb93b3ab31573470365a4daec33365c927865afa6afaddf0d978c8e8",
+          "sha256": "eafc29edc4c9e738f6faf5e35663cbc06adda1fc77b06955b50d27f27c891b02",
           "role": "documentation",
           "claims": [
             "ARITH-COMPACT-TYPE-GORENSTEIN",
@@ -1443184,22 +1443491,27 @@
             "ARITH-GENUS-TWO-MINIMAL"
           ],
           "gaps": [
-            "VERIFY-ARITH-COMPACT-TYPE-GORENSTEIN"
+            "VERIFY-ARITH-COMPACT-TYPE-GORENSTEIN",
+            "VERIFY-ARITH-GENUS-TWO-P2"
           ],
-          "explanation": "Source checks, isolated readings of the earlier and current PDFs, and the second calculation of the middle dimension.",
+          "explanation": "Proof inputs, separate seven-mark checks and review scope for the classification and all-markings argument.",
           "statements": []
         },
         {
           "path": "../unpublished/compact-type-gorenstein/metadata.json",
-          "sha256": "7dadfb274fd369ec405efb2320beca2cf02fb94b5be98376abc01d030b2a13cd",
+          "sha256": "217cfe00e43b3bef9f23178b207bd30751f54e500b6deec623119be9a76c129a",
           "role": "documentation",
           "claims": [
             "ARITH-COMPACT-TYPE-GORENSTEIN",
-            "ARITH-COMPACT-TYPE-SEVEN-RANK"
+            "ARITH-COMPACT-TYPE-SEVEN-RANK",
+            "ARITH-GENUS-TWO-P2",
+            "ARITH-GENUS-TWO-MINIMAL",
+            "ARITH-GENUS-TWO-CYCLE"
           ],
           "dependencies": [],
           "gaps": [
-            "VERIFY-ARITH-COMPACT-TYPE-GORENSTEIN"
+            "VERIFY-ARITH-COMPACT-TYPE-GORENSTEIN",
+            "VERIFY-ARITH-GENUS-TWO-P2"
           ],
           "explanation": "Unpublished draft metadata and current edition hashes.",
           "statements": []
@@ -1468607,13 +1468919,83 @@
         {
           "entrypoint": "../unpublished/greenberg-complex-cubics/main.tex",
           "source_path": "../unpublished/greenberg-complex-cubics/main.tex",
-          "locator": "proof of thm:main; reference prop:mean at line 665",
+          "locator": "proof of prop:cubic-ascent; reference lem:ascent at line 1269",
+          "conclusion": "ARITH-GREENBERG-CUBIC-ALL-PRIMES",
+          "conclusion_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "dependency": "ARITH-GREENBERG-ASCENT",
+          "dependency_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "reference": "lem:ascent",
+          "proof_locator": "proof of prop:cubic-ascent beginning at ../unpublished/greenberg-complex-cubics/main.tex:1214",
+          "routes": [
+            "RULE-ARITH-GREENBERG-CUBIC-ALL-PRIMES"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/greenberg-complex-cubics/main.tex",
+          "source_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "locator": "proof of prop:cubic-ascent; reference lem:ascent at line 1307",
+          "conclusion": "ARITH-GREENBERG-CUBIC-ALL-PRIMES",
+          "conclusion_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "dependency": "ARITH-GREENBERG-ASCENT",
+          "dependency_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "reference": "lem:ascent",
+          "proof_locator": "proof of prop:cubic-ascent beginning at ../unpublished/greenberg-complex-cubics/main.tex:1214",
+          "routes": [
+            "RULE-ARITH-GREENBERG-CUBIC-ALL-PRIMES"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/greenberg-complex-cubics/main.tex",
+          "source_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "locator": "proof of cor:chains; reference thm:main at line 1189",
+          "conclusion": "ARITH-GREENBERG-CUBIC-CHAINS",
+          "conclusion_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "dependency": "ARITH-GREENBERG-CUBIC-DENSITY",
+          "dependency_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "reference": "thm:main",
+          "proof_locator": "proof of cor:chains beginning at ../unpublished/greenberg-complex-cubics/main.tex:1188",
+          "routes": [
+            "RULE-ARITH-GREENBERG-CUBIC-CHAINS"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/greenberg-complex-cubics/main.tex",
+          "source_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "locator": "proof of cor:chains; reference thm:tower at line 1189",
+          "conclusion": "ARITH-GREENBERG-CUBIC-CHAINS",
+          "conclusion_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "dependency": "ARITH-GREENBERG-CUBIC-TOWER",
+          "dependency_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "reference": "thm:tower",
+          "proof_locator": "proof of cor:chains beginning at ../unpublished/greenberg-complex-cubics/main.tex:1188",
+          "routes": [
+            "RULE-ARITH-GREENBERG-CUBIC-CHAINS"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/greenberg-complex-cubics/main.tex",
+          "source_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "locator": "proof of cor:chains; reference thm:inheritance at line 1191",
+          "conclusion": "ARITH-GREENBERG-CUBIC-CHAINS",
+          "conclusion_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "dependency": "ARITH-GREENBERG-INHERITANCE",
+          "dependency_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "reference": "thm:inheritance",
+          "proof_locator": "proof of cor:chains beginning at ../unpublished/greenberg-complex-cubics/main.tex:1188",
+          "routes": [
+            "RULE-ARITH-GREENBERG-CUBIC-CHAINS"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/greenberg-complex-cubics/main.tex",
+          "source_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "locator": "proof of thm:main; reference prop:mean at line 711",
           "conclusion": "ARITH-GREENBERG-CUBIC-DENSITY",
           "conclusion_path": "../unpublished/greenberg-complex-cubics/main.tex",
           "dependency": "ARITH-GREENBERG-CUBIC-MEAN",
           "dependency_path": "../unpublished/greenberg-complex-cubics/main.tex",
           "reference": "prop:mean",
-          "proof_locator": "proof of thm:main beginning at ../unpublished/greenberg-complex-cubics/main.tex:664",
+          "proof_locator": "proof of thm:main beginning at ../unpublished/greenberg-complex-cubics/main.tex:710",
           "routes": [
             "RULE-ARITH-GREENBERG-CUBIC-DENSITY"
           ]
@@ -1468621,13 +1469003,13 @@
         {
           "entrypoint": "../unpublished/greenberg-complex-cubics/main.tex",
           "source_path": "../unpublished/greenberg-complex-cubics/main.tex",
-          "locator": "proof of thm:main; reference prop:test at line 668",
+          "locator": "proof of thm:main; reference prop:test at line 714",
           "conclusion": "ARITH-GREENBERG-CUBIC-DENSITY",
           "conclusion_path": "../unpublished/greenberg-complex-cubics/main.tex",
           "dependency": "ARITH-GREENBERG-CUBIC-STRICT",
           "dependency_path": "../unpublished/greenberg-complex-cubics/main.tex",
           "reference": "prop:test",
-          "proof_locator": "proof of thm:main beginning at ../unpublished/greenberg-complex-cubics/main.tex:664",
+          "proof_locator": "proof of thm:main beginning at ../unpublished/greenberg-complex-cubics/main.tex:710",
           "routes": [
             "RULE-ARITH-GREENBERG-CUBIC-DENSITY"
           ]
@@ -1468635,13 +1469017,13 @@
         {
           "entrypoint": "../unpublished/greenberg-complex-cubics/main.tex",
           "source_path": "../unpublished/greenberg-complex-cubics/main.tex",
-          "locator": "proof of thm:main; reference thm:tower at line 668",
+          "locator": "proof of thm:main; reference thm:tower at line 714",
           "conclusion": "ARITH-GREENBERG-CUBIC-DENSITY",
           "conclusion_path": "../unpublished/greenberg-complex-cubics/main.tex",
           "dependency": "ARITH-GREENBERG-CUBIC-TOWER",
           "dependency_path": "../unpublished/greenberg-complex-cubics/main.tex",
           "reference": "thm:tower",
-          "proof_locator": "proof of thm:main beginning at ../unpublished/greenberg-complex-cubics/main.tex:664",
+          "proof_locator": "proof of thm:main beginning at ../unpublished/greenberg-complex-cubics/main.tex:710",
           "routes": [
             "RULE-ARITH-GREENBERG-CUBIC-DENSITY"
           ]
@@ -1468649,13 +1469031,13 @@
         {
           "entrypoint": "../unpublished/greenberg-complex-cubics/main.tex",
           "source_path": "../unpublished/greenberg-complex-cubics/main.tex",
-          "locator": "proof of thm:main; reference thm:tower at line 706",
+          "locator": "proof of thm:main; reference thm:tower at line 752",
           "conclusion": "ARITH-GREENBERG-CUBIC-DENSITY",
           "conclusion_path": "../unpublished/greenberg-complex-cubics/main.tex",
           "dependency": "ARITH-GREENBERG-CUBIC-TOWER",
           "dependency_path": "../unpublished/greenberg-complex-cubics/main.tex",
           "reference": "thm:tower",
-          "proof_locator": "proof of thm:main beginning at ../unpublished/greenberg-complex-cubics/main.tex:664",
+          "proof_locator": "proof of thm:main beginning at ../unpublished/greenberg-complex-cubics/main.tex:710",
           "routes": [
             "RULE-ARITH-GREENBERG-CUBIC-DENSITY"
           ]
@@ -1468663,13 +1469045,13 @@
         {
           "entrypoint": "../unpublished/greenberg-complex-cubics/main.tex",
           "source_path": "../unpublished/greenberg-complex-cubics/main.tex",
-          "locator": "proof of lem:cyclo; reference prop:test at line 357",
+          "locator": "proof of lem:cyclo; reference prop:test at line 403",
           "conclusion": "ARITH-GREENBERG-CUBIC-RANK",
           "conclusion_path": "../unpublished/greenberg-complex-cubics/main.tex",
           "dependency": "ARITH-GREENBERG-CUBIC-STRICT",
           "dependency_path": "../unpublished/greenberg-complex-cubics/main.tex",
           "reference": "prop:test",
-          "proof_locator": "proof of lem:cyclo beginning at ../unpublished/greenberg-complex-cubics/main.tex:346",
+          "proof_locator": "proof of lem:cyclo beginning at ../unpublished/greenberg-complex-cubics/main.tex:392",
           "routes": [
             "RULE-ARITH-GREENBERG-CUBIC-RANK"
           ]
@@ -1468677,13 +1469059,13 @@
         {
           "entrypoint": "../unpublished/greenberg-complex-cubics/main.tex",
           "source_path": "../unpublished/greenberg-complex-cubics/main.tex",
-          "locator": "proof of cor:real; reference thm:main at line 164",
+          "locator": "proof of cor:real; reference thm:main at line 168",
           "conclusion": "ARITH-GREENBERG-CUBIC-REAL-CLASSICAL",
           "conclusion_path": "../unpublished/greenberg-complex-cubics/main.tex",
           "dependency": "ARITH-GREENBERG-CUBIC-DENSITY",
           "dependency_path": "../unpublished/greenberg-complex-cubics/main.tex",
           "reference": "thm:main",
-          "proof_locator": "proof of cor:real beginning at ../unpublished/greenberg-complex-cubics/main.tex:163",
+          "proof_locator": "proof of cor:real beginning at ../unpublished/greenberg-complex-cubics/main.tex:167",
           "routes": [
             "RULE-ARITH-GREENBERG-CUBIC-REAL-CLASSICAL"
           ]
@@ -1468691,13 +1469073,13 @@
         {
           "entrypoint": "../unpublished/greenberg-complex-cubics/main.tex",
           "source_path": "../unpublished/greenberg-complex-cubics/main.tex",
-          "locator": "proof of cor:real; reference thm:tower at line 164",
+          "locator": "proof of cor:real; reference thm:tower at line 168",
           "conclusion": "ARITH-GREENBERG-CUBIC-REAL-CLASSICAL",
           "conclusion_path": "../unpublished/greenberg-complex-cubics/main.tex",
           "dependency": "ARITH-GREENBERG-CUBIC-TOWER",
           "dependency_path": "../unpublished/greenberg-complex-cubics/main.tex",
           "reference": "thm:tower",
-          "proof_locator": "proof of cor:real beginning at ../unpublished/greenberg-complex-cubics/main.tex:163",
+          "proof_locator": "proof of cor:real beginning at ../unpublished/greenberg-complex-cubics/main.tex:167",
           "routes": [
             "RULE-ARITH-GREENBERG-CUBIC-REAL-CLASSICAL"
           ]
@@ -1468705,13 +1469087,13 @@
         {
           "entrypoint": "../unpublished/greenberg-complex-cubics/main.tex",
           "source_path": "../unpublished/greenberg-complex-cubics/main.tex",
-          "locator": "proof of thm:tower; reference lem:cyclo at line 421",
+          "locator": "proof of thm:tower; reference lem:cyclo at line 467",
           "conclusion": "ARITH-GREENBERG-CUBIC-TOWER",
           "conclusion_path": "../unpublished/greenberg-complex-cubics/main.tex",
           "dependency": "ARITH-GREENBERG-CUBIC-RANK",
           "dependency_path": "../unpublished/greenberg-complex-cubics/main.tex",
           "reference": "lem:cyclo",
-          "proof_locator": "proof of thm:tower beginning at ../unpublished/greenberg-complex-cubics/main.tex:419",
+          "proof_locator": "proof of thm:tower beginning at ../unpublished/greenberg-complex-cubics/main.tex:465",
           "routes": [
             "RULE-ARITH-GREENBERG-CUBIC-TOWER"
           ]
@@ -1468719,13 +1469101,13 @@
         {
           "entrypoint": "../unpublished/greenberg-complex-cubics/main.tex",
           "source_path": "../unpublished/greenberg-complex-cubics/main.tex",
-          "locator": "proof of thm:tower; reference lem:cyclo at line 442",
+          "locator": "proof of thm:tower; reference lem:cyclo at line 488",
           "conclusion": "ARITH-GREENBERG-CUBIC-TOWER",
           "conclusion_path": "../unpublished/greenberg-complex-cubics/main.tex",
           "dependency": "ARITH-GREENBERG-CUBIC-RANK",
           "dependency_path": "../unpublished/greenberg-complex-cubics/main.tex",
           "reference": "lem:cyclo",
-          "proof_locator": "proof of thm:tower beginning at ../unpublished/greenberg-complex-cubics/main.tex:419",
+          "proof_locator": "proof of thm:tower beginning at ../unpublished/greenberg-complex-cubics/main.tex:465",
           "routes": [
             "RULE-ARITH-GREENBERG-CUBIC-TOWER"
           ]
@@ -1468733,15 +1469115,71 @@
         {
           "entrypoint": "../unpublished/greenberg-complex-cubics/main.tex",
           "source_path": "../unpublished/greenberg-complex-cubics/main.tex",
-          "locator": "proof of thm:tower; reference lem:cyclo at line 449",
+          "locator": "proof of thm:tower; reference lem:cyclo at line 495",
           "conclusion": "ARITH-GREENBERG-CUBIC-TOWER",
           "conclusion_path": "../unpublished/greenberg-complex-cubics/main.tex",
           "dependency": "ARITH-GREENBERG-CUBIC-RANK",
           "dependency_path": "../unpublished/greenberg-complex-cubics/main.tex",
           "reference": "lem:cyclo",
-          "proof_locator": "proof of thm:tower beginning at ../unpublished/greenberg-complex-cubics/main.tex:419",
+          "proof_locator": "proof of thm:tower beginning at ../unpublished/greenberg-complex-cubics/main.tex:465",
           "routes": [
             "RULE-ARITH-GREENBERG-CUBIC-TOWER"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/greenberg-complex-cubics/main.tex",
+          "source_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "locator": "proof of cor:ranks; reference thm:decomposition at line 961",
+          "conclusion": "ARITH-GREENBERG-EXACT-RANKS",
+          "conclusion_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "dependency": "ARITH-GREENBERG-DECOMPOSITION",
+          "dependency_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "reference": "thm:decomposition",
+          "proof_locator": "proof of cor:ranks beginning at ../unpublished/greenberg-complex-cubics/main.tex:958",
+          "routes": [
+            "RULE-ARITH-GREENBERG-EXACT-RANKS"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/greenberg-complex-cubics/main.tex",
+          "source_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "locator": "proof of thm:inheritance; reference lem:ascent at line 1178",
+          "conclusion": "ARITH-GREENBERG-INHERITANCE",
+          "conclusion_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "dependency": "ARITH-GREENBERG-ASCENT",
+          "dependency_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "reference": "lem:ascent",
+          "proof_locator": "proof of thm:inheritance beginning at ../unpublished/greenberg-complex-cubics/main.tex:1171",
+          "routes": [
+            "RULE-ARITH-GREENBERG-INHERITANCE"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/greenberg-complex-cubics/main.tex",
+          "source_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "locator": "proof of thm:inheritance; reference thm:decomposition at line 1177",
+          "conclusion": "ARITH-GREENBERG-INHERITANCE",
+          "conclusion_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "dependency": "ARITH-GREENBERG-DECOMPOSITION",
+          "dependency_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "reference": "thm:decomposition",
+          "proof_locator": "proof of thm:inheritance beginning at ../unpublished/greenberg-complex-cubics/main.tex:1171",
+          "routes": [
+            "RULE-ARITH-GREENBERG-INHERITANCE"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/greenberg-complex-cubics/main.tex",
+          "source_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "locator": "proof of thm:inheritance; reference thm:decomposition at line 1182",
+          "conclusion": "ARITH-GREENBERG-INHERITANCE",
+          "conclusion_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "dependency": "ARITH-GREENBERG-DECOMPOSITION",
+          "dependency_path": "../unpublished/greenberg-complex-cubics/main.tex",
+          "reference": "thm:decomposition",
+          "proof_locator": "proof of thm:inheritance beginning at ../unpublished/greenberg-complex-cubics/main.tex:1171",
+          "routes": [
+            "RULE-ARITH-GREENBERG-INHERITANCE"
           ]
         },
         {
@@ -1468887,13 +1469325,13 @@
         {
           "entrypoint": "../unpublished/compact-type-gorenstein/main.tex",
           "source_path": "../unpublished/compact-type-gorenstein/main.tex",
-          "locator": "proof of thm:classification; reference prop:seven at line 274",
+          "locator": "proof of thm:classification; reference prop:seven at line 381",
           "conclusion": "ARITH-COMPACT-TYPE-GORENSTEIN",
           "conclusion_path": "../unpublished/compact-type-gorenstein/main.tex",
           "dependency": "ARITH-COMPACT-TYPE-SEVEN",
           "dependency_path": "../unpublished/compact-type-gorenstein/main.tex",
           "reference": "prop:seven",
-          "proof_locator": "proof of thm:classification beginning at ../unpublished/compact-type-gorenstein/main.tex:273",
+          "proof_locator": "proof of thm:classification beginning at ../unpublished/compact-type-gorenstein/main.tex:380",
           "routes": [
             "RULE-ARITH-COMPACT-TYPE-GORENSTEIN"
           ]
@@ -1468901,13 +1469339,13 @@
         {
           "entrypoint": "../unpublished/compact-type-gorenstein/main.tex",
           "source_path": "../unpublished/compact-type-gorenstein/main.tex",
-          "locator": "proof of thm:classification; reference lem:cycle at line 274",
+          "locator": "proof of thm:classification; reference lem:cycle at line 381",
           "conclusion": "ARITH-COMPACT-TYPE-GORENSTEIN",
           "conclusion_path": "../unpublished/compact-type-gorenstein/main.tex",
           "dependency": "ARITH-COMPACT-TYPE-SEVEN-CYCLES",
           "dependency_path": "../unpublished/compact-type-gorenstein/main.tex",
           "reference": "lem:cycle",
-          "proof_locator": "proof of thm:classification beginning at ../unpublished/compact-type-gorenstein/main.tex:273",
+          "proof_locator": "proof of thm:classification beginning at ../unpublished/compact-type-gorenstein/main.tex:380",
           "routes": [
             "RULE-ARITH-COMPACT-TYPE-GORENSTEIN"
           ]
@@ -1468915,13 +1469353,13 @@
         {
           "entrypoint": "../unpublished/compact-type-gorenstein/main.tex",
           "source_path": "../unpublished/compact-type-gorenstein/main.tex",
-          "locator": "proof of prop:seven; reference lem:cycle at line 226",
+          "locator": "proof of prop:seven; reference lem:cycle at line 333",
           "conclusion": "ARITH-COMPACT-TYPE-SEVEN",
           "conclusion_path": "../unpublished/compact-type-gorenstein/main.tex",
           "dependency": "ARITH-COMPACT-TYPE-SEVEN-CYCLES",
           "dependency_path": "../unpublished/compact-type-gorenstein/main.tex",
           "reference": "lem:cycle",
-          "proof_locator": "proof of prop:seven beginning at ../unpublished/compact-type-gorenstein/main.tex:225",
+          "proof_locator": "proof of prop:seven beginning at ../unpublished/compact-type-gorenstein/main.tex:332",
           "routes": [
             "RULE-ARITH-COMPACT-TYPE-SEVEN"
           ]
@@ -1468929,13 +1469367,13 @@
         {
           "entrypoint": "../unpublished/compact-type-gorenstein/main.tex",
           "source_path": "../unpublished/compact-type-gorenstein/main.tex",
-          "locator": "proof of prop:seven; reference lem:edge at line 228",
+          "locator": "proof of prop:seven; reference lem:edge at line 335",
           "conclusion": "ARITH-COMPACT-TYPE-SEVEN",
           "conclusion_path": "../unpublished/compact-type-gorenstein/main.tex",
           "dependency": "ARITH-COMPACT-TYPE-SEVEN-RESTRICTION",
           "dependency_path": "../unpublished/compact-type-gorenstein/main.tex",
           "reference": "lem:edge",
-          "proof_locator": "proof of prop:seven beginning at ../unpublished/compact-type-gorenstein/main.tex:225",
+          "proof_locator": "proof of prop:seven beginning at ../unpublished/compact-type-gorenstein/main.tex:332",
           "routes": [
             "RULE-ARITH-COMPACT-TYPE-SEVEN"
           ]
@@ -1468943,13 +1469381,13 @@
         {
           "entrypoint": "../unpublished/compact-type-gorenstein/main.tex",
           "source_path": "../unpublished/compact-type-gorenstein/main.tex",
-          "locator": "proof of prop:rank; reference prop:seven at line 415",
+          "locator": "proof of prop:rank; reference prop:seven at line 1373",
           "conclusion": "ARITH-COMPACT-TYPE-SEVEN-RANK",
           "conclusion_path": "../unpublished/compact-type-gorenstein/main.tex",
           "dependency": "ARITH-COMPACT-TYPE-SEVEN",
           "dependency_path": "../unpublished/compact-type-gorenstein/main.tex",
           "reference": "prop:seven",
-          "proof_locator": "proof of prop:rank beginning at ../unpublished/compact-type-gorenstein/main.tex:296",
+          "proof_locator": "proof of prop:rank beginning at ../unpublished/compact-type-gorenstein/main.tex:1254",
           "routes": [
             "RULE-ARITH-COMPACT-TYPE-SEVEN-RANK"
           ]
@@ -1468957,13 +1469395,13 @@
         {
           "entrypoint": "../unpublished/compact-type-gorenstein/main.tex",
           "source_path": "../unpublished/compact-type-gorenstein/main.tex",
-          "locator": "proof of prop:rank; reference lem:edge at line 413",
+          "locator": "proof of prop:rank; reference lem:edge at line 1371",
           "conclusion": "ARITH-COMPACT-TYPE-SEVEN-RANK",
           "conclusion_path": "../unpublished/compact-type-gorenstein/main.tex",
           "dependency": "ARITH-COMPACT-TYPE-SEVEN-RESTRICTION",
           "dependency_path": "../unpublished/compact-type-gorenstein/main.tex",
           "reference": "lem:edge",
-          "proof_locator": "proof of prop:rank beginning at ../unpublished/compact-type-gorenstein/main.tex:296",
+          "proof_locator": "proof of prop:rank beginning at ../unpublished/compact-type-gorenstein/main.tex:1254",
           "routes": [
             "RULE-ARITH-COMPACT-TYPE-SEVEN-RANK"
           ]
@@ -1468971,15 +1469409,169 @@
         {
           "entrypoint": "../unpublished/compact-type-gorenstein/main.tex",
           "source_path": "../unpublished/compact-type-gorenstein/main.tex",
-          "locator": "proof of lem:edge; reference lem:cycle at line 197",
+          "locator": "proof of lem:edge; reference lem:cycle at line 304",
           "conclusion": "ARITH-COMPACT-TYPE-SEVEN-RESTRICTION",
           "conclusion_path": "../unpublished/compact-type-gorenstein/main.tex",
           "dependency": "ARITH-COMPACT-TYPE-SEVEN-CYCLES",
           "dependency_path": "../unpublished/compact-type-gorenstein/main.tex",
           "reference": "lem:cycle",
-          "proof_locator": "proof of lem:edge beginning at ../unpublished/compact-type-gorenstein/main.tex:189",
+          "proof_locator": "proof of lem:edge beginning at ../unpublished/compact-type-gorenstein/main.tex:296",
           "routes": [
             "RULE-ARITH-COMPACT-TYPE-SEVEN-RESTRICTION"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/compact-type-gorenstein/main.tex",
+          "source_path": "../unpublished/compact-type-gorenstein/main.tex",
+          "locator": "proof of prop:boundary; reference prop:transport at line 949",
+          "conclusion": "ARITH-GENUS-TWO-BOUNDARY",
+          "conclusion_path": "../unpublished/compact-type-gorenstein/main.tex",
+          "dependency": "ARITH-GENUS-TWO-TRANSPORT",
+          "dependency_path": "../unpublished/compact-type-gorenstein/main.tex",
+          "reference": "prop:transport",
+          "proof_locator": "proof of prop:boundary beginning at ../unpublished/compact-type-gorenstein/main.tex:873",
+          "routes": [
+            "RULE-ARITH-GENUS-TWO-BOUNDARY"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/compact-type-gorenstein/main.tex",
+          "source_path": "../unpublished/compact-type-gorenstein/main.tex",
+          "locator": "proof of prop:boundary; reference prop:transport at line 981",
+          "conclusion": "ARITH-GENUS-TWO-BOUNDARY",
+          "conclusion_path": "../unpublished/compact-type-gorenstein/main.tex",
+          "dependency": "ARITH-GENUS-TWO-TRANSPORT",
+          "dependency_path": "../unpublished/compact-type-gorenstein/main.tex",
+          "reference": "prop:transport",
+          "proof_locator": "proof of prop:boundary beginning at ../unpublished/compact-type-gorenstein/main.tex:873",
+          "routes": [
+            "RULE-ARITH-GENUS-TWO-BOUNDARY"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/compact-type-gorenstein/main.tex",
+          "source_path": "../unpublished/compact-type-gorenstein/main.tex",
+          "locator": "proof of thm:cycle; reference prop:boundary at line 1049",
+          "conclusion": "ARITH-GENUS-TWO-CYCLE",
+          "conclusion_path": "../unpublished/compact-type-gorenstein/main.tex",
+          "dependency": "ARITH-GENUS-TWO-BOUNDARY",
+          "dependency_path": "../unpublished/compact-type-gorenstein/main.tex",
+          "reference": "prop:boundary",
+          "proof_locator": "proof of thm:cycle beginning at ../unpublished/compact-type-gorenstein/main.tex:1040",
+          "routes": [
+            "RULE-ARITH-GENUS-TWO-CYCLE"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/compact-type-gorenstein/main.tex",
+          "source_path": "../unpublished/compact-type-gorenstein/main.tex",
+          "locator": "proof of thm:cycle; reference lem:restriction at line 1049",
+          "conclusion": "ARITH-GENUS-TWO-CYCLE",
+          "conclusion_path": "../unpublished/compact-type-gorenstein/main.tex",
+          "dependency": "ARITH-GENUS-TWO-RESTRICTION",
+          "dependency_path": "../unpublished/compact-type-gorenstein/main.tex",
+          "reference": "lem:restriction",
+          "proof_locator": "proof of thm:cycle beginning at ../unpublished/compact-type-gorenstein/main.tex:1040",
+          "routes": [
+            "RULE-ARITH-GENUS-TWO-CYCLE"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/compact-type-gorenstein/main.tex",
+          "source_path": "../unpublished/compact-type-gorenstein/main.tex",
+          "locator": "proof of prop:minimal; reference prop:transport at line 1129",
+          "conclusion": "ARITH-GENUS-TWO-MINIMAL",
+          "conclusion_path": "../unpublished/compact-type-gorenstein/main.tex",
+          "dependency": "ARITH-GENUS-TWO-TRANSPORT",
+          "dependency_path": "../unpublished/compact-type-gorenstein/main.tex",
+          "reference": "prop:transport",
+          "proof_locator": "proof of prop:minimal beginning at ../unpublished/compact-type-gorenstein/main.tex:1085",
+          "routes": [
+            "RULE-ARITH-GENUS-TWO-MINIMAL"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/compact-type-gorenstein/main.tex",
+          "source_path": "../unpublished/compact-type-gorenstein/main.tex",
+          "locator": "proof of prop:minimal; reference prop:transport at line 1134",
+          "conclusion": "ARITH-GENUS-TWO-MINIMAL",
+          "conclusion_path": "../unpublished/compact-type-gorenstein/main.tex",
+          "dependency": "ARITH-GENUS-TWO-TRANSPORT",
+          "dependency_path": "../unpublished/compact-type-gorenstein/main.tex",
+          "reference": "prop:transport",
+          "proof_locator": "proof of prop:minimal beginning at ../unpublished/compact-type-gorenstein/main.tex:1085",
+          "routes": [
+            "RULE-ARITH-GENUS-TWO-MINIMAL"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/compact-type-gorenstein/main.tex",
+          "source_path": "../unpublished/compact-type-gorenstein/main.tex",
+          "locator": "proof of prop:minimal; reference prop:transport at line 1138",
+          "conclusion": "ARITH-GENUS-TWO-MINIMAL",
+          "conclusion_path": "../unpublished/compact-type-gorenstein/main.tex",
+          "dependency": "ARITH-GENUS-TWO-TRANSPORT",
+          "dependency_path": "../unpublished/compact-type-gorenstein/main.tex",
+          "reference": "prop:transport",
+          "proof_locator": "proof of prop:minimal beginning at ../unpublished/compact-type-gorenstein/main.tex:1085",
+          "routes": [
+            "RULE-ARITH-GENUS-TWO-MINIMAL"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/compact-type-gorenstein/main.tex",
+          "source_path": "../unpublished/compact-type-gorenstein/main.tex",
+          "locator": "proof of prop:minimal; reference prop:transport at line 1156",
+          "conclusion": "ARITH-GENUS-TWO-MINIMAL",
+          "conclusion_path": "../unpublished/compact-type-gorenstein/main.tex",
+          "dependency": "ARITH-GENUS-TWO-TRANSPORT",
+          "dependency_path": "../unpublished/compact-type-gorenstein/main.tex",
+          "reference": "prop:transport",
+          "proof_locator": "proof of prop:minimal beginning at ../unpublished/compact-type-gorenstein/main.tex:1085",
+          "routes": [
+            "RULE-ARITH-GENUS-TWO-MINIMAL"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/compact-type-gorenstein/main.tex",
+          "source_path": "../unpublished/compact-type-gorenstein/main.tex",
+          "locator": "proof of lem:restriction; reference prop:radical at line 781",
+          "conclusion": "ARITH-GENUS-TWO-RESTRICTION",
+          "conclusion_path": "../unpublished/compact-type-gorenstein/main.tex",
+          "dependency": "ARITH-GENUS-TWO-RADICAL",
+          "dependency_path": "../unpublished/compact-type-gorenstein/main.tex",
+          "reference": "prop:radical",
+          "proof_locator": "proof of lem:restriction beginning at ../unpublished/compact-type-gorenstein/main.tex:776",
+          "routes": [
+            "RULE-ARITH-GENUS-TWO-RESTRICTION"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/compact-type-gorenstein/main.tex",
+          "source_path": "../unpublished/compact-type-gorenstein/main.tex",
+          "locator": "proof of prop:transport; reference prop:radical at line 682",
+          "conclusion": "ARITH-GENUS-TWO-TRANSPORT",
+          "conclusion_path": "../unpublished/compact-type-gorenstein/main.tex",
+          "dependency": "ARITH-GENUS-TWO-RADICAL",
+          "dependency_path": "../unpublished/compact-type-gorenstein/main.tex",
+          "reference": "prop:radical",
+          "proof_locator": "proof of prop:transport beginning at ../unpublished/compact-type-gorenstein/main.tex:617",
+          "routes": [
+            "RULE-ARITH-GENUS-TWO-TRANSPORT"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/compact-type-gorenstein/main.tex",
+          "source_path": "../unpublished/compact-type-gorenstein/main.tex",
+          "locator": "proof of prop:transport; reference prop:radical at line 753",
+          "conclusion": "ARITH-GENUS-TWO-TRANSPORT",
+          "conclusion_path": "../unpublished/compact-type-gorenstein/main.tex",
+          "dependency": "ARITH-GENUS-TWO-RADICAL",
+          "dependency_path": "../unpublished/compact-type-gorenstein/main.tex",
+          "reference": "prop:radical",
+          "proof_locator": "proof of prop:transport beginning at ../unpublished/compact-type-gorenstein/main.tex:617",
+          "routes": [
+            "RULE-ARITH-GENUS-TWO-TRANSPORT"
           ]
         },
         {

@@ -14,8 +14,8 @@ Drafts and standalone notes with their current review status.
 | [Rigidity of the two Petersen colouring counterexamples of order 52](petersen-rigidity/) | ready for review |
 | [Transcendental Frobenius traces and the limits of algebraic reciprocity](transcendental-frobenius-traces/) | draft |
 | [A weight-four counterexample to the local congruence conjecture of Conti and Gräf](conti-graf-local/) | ready for review |
-| [The Gorenstein property for tautological rings of curves of compact type](compact-type-gorenstein/) | draft |
-| [Greenberg's conjectures at two in families of cubic fields](greenberg-complex-cubics/) | draft |
+| [The Gorenstein kernel in genus two and the classification for curves of compact type](compact-type-gorenstein/) | draft |
+| [Greenberg's conjectures in cubic families and inheritance in multiple ℤₚ-extensions](greenberg-complex-cubics/) | draft |
 | [All-index coprimality and nonvanishing for elliptic factorial moments](elliptic-factorial-moments/) | draft |
 | [Finite Tests for Mixed Moments of Regular Functions](finite-tests-for-mixed-moments/) | draft |
 | [Relative Frobenius norms and density-one ordinary reduction](cm-newton-polygon-constraints/) | ready for review |
