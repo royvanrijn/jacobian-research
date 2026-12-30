@@ -99477,7 +99477,14 @@
           "review_status": "internal_only",
           "verification_note": "Written proof from the integral lift and the plane shear at −1, with exact eigenframe and interchange checks. No centralizer condition in the profinite completion is assumed.",
           "dependency_coverage": "partial",
-          "graph_scope_note": "Every nonzero power of x=CA⁻¹ has centralizer ⟨A,C,t⁴I⟩ in the reduced Salter target and ⟨x⟩ in J₀=ker(τ,ω). The latter cyclic group is malnormal there. Relative closedness of the L-conjugates inside the J₀-conjugates suffices for braid separability."
+          "graph_scope_note": "Every nonzero power of x=CA⁻¹ has centralizer ⟨A,C,t⁴I⟩ in the reduced Salter target and ⟨x⟩ in J₀=ker(τ,ω). The latter cyclic group is malnormal there. Relative closedness of the L-conjugates inside the J₀-conjugates suffices for braid separability.",
+          "sources": [
+            {
+              "path": "../unpublished/four-strand-burau/frame.tex",
+              "sha256": "774da0c3b7836e21f12972a156293437b07a3d74c011a4c7837d454cf6c284b5",
+              "locator": "thm:frame"
+            }
+          ]
         },
         {
           "id": "JONES-FOUR-BRAID-APARTMENT-ORBIT",
@@ -99495,7 +99502,14 @@
           "review_status": "internal_only",
           "verification_note": "Internal exhaustion by 1459 sixth-root column candidates and 64 triples, using Python 3.12.3 and SymPy 1.14.0. No stopping bound for component nonmembership.",
           "dependency_coverage": "partial",
-          "graph_scope_note": "For the standard vertex o of the building at infinity, the distance-two graph on J₀o has neighbours x and x⁻¹, z and z⁻¹ with z=x⁻¹y. The component of o is Lo. Each J₀-translate of the marked apartment meets J₀o precisely on its translated x-line, giving an exact orbit criterion and a two-loop quotient."
+          "graph_scope_note": "For the standard vertex o of the building at infinity, the distance-two graph on J₀o has neighbours x and x⁻¹, z and z⁻¹ with z=x⁻¹y. The component of o is Lo. Each J₀-translate of the marked apartment meets J₀o precisely on its translated x-line, giving an exact orbit criterion and a two-loop quotient.",
+          "sources": [
+            {
+              "path": "../unpublished/four-strand-burau/frame.tex",
+              "sha256": "774da0c3b7836e21f12972a156293437b07a3d74c011a4c7837d454cf6c284b5",
+              "locator": "thm:apartment"
+            }
+          ]
         },
         {
           "id": "JONES-FOUR-BRAID-FINITE-ORBIT-SEPARATION",
@@ -99513,7 +99527,14 @@
           "review_status": "internal_only",
           "verification_note": "Written proof via the order-ten specialization and the class-five pure braid quotient. Exact internal ranks modulo five include the eleven power relations at the last layer. No unrestricted orbit closedness claim.",
           "dependency_coverage": "partial",
-          "graph_scope_note": "One finite quotient of the reduced target, also after dividing by the centre, distinguishes exactly 5⁷ orbits of the J₀-conjugates of x under the image of L. Exactly 5⁶ are attained by conjugators in J₀ passing all Laurent tests for L. This separates the D_* conjugate from the L-orbit, but is trivial on the remaining simultaneous kernel U₀."
+          "graph_scope_note": "One finite quotient of the reduced target, also after dividing by the centre, distinguishes exactly 5⁷ orbits of the J₀-conjugates of x under the image of L. Exactly 5⁶ are attained by conjugators in J₀ passing all Laurent tests for L. This separates the D_* conjugate from the L-orbit, but is trivial on the remaining simultaneous kernel U₀.",
+          "sources": [
+            {
+              "path": "../unpublished/four-strand-burau/orbit.tex",
+              "sha256": "1954517cbbf7e67d1c468cc168bd49ae4770385d7e7d26654800e9a5ba4783b9",
+              "locator": "thm:finite-orbit"
+            }
+          ]
         },
         {
           "id": "JONES-FOUR-BRAID-SPAN-SIX",
@@ -402807,7 +402828,7 @@
         "id": "JONES-FOUR-BRAID-PAPER-CALCULATIONS",
         "kind": "source",
         "title": "Exact calculations for the four-strand Burau manuscript",
-        "scope": "Integral lift, root-of-unity specializations and pure braid lifts, disk and spectral formulas, order-ten descent identities and reduction groups, triangle words and detection over 𝔽₁₆, eleven-factor integral word, derivatives, Smith forms and dyadic coordinates including the Av to CBAv transition. Also the modular fold and small specializations, five simultaneous rows of jet and edge data, divisibility at level 2304, Lee’s lift and orbit index 192, and isolation at 8, 10 and 18. Internal Python and SymPy replay of finite calculations only.",
+        "scope": "Integral lift, root-of-unity specializations and pure braid lifts, disk and spectral formulas, order-ten descent identities and reduction groups, triangle words and detection over 𝔽₁₆, eleven-factor integral word, derivatives, Smith forms and dyadic coordinates including the Av to CBAv transition. Also the modular fold and small specializations, five simultaneous rows of jet and edge data, divisibility at level 2304, Lee’s lift and orbit index 192, and isolation at 8, 10 and 18. The marked eigenframe, complete first-neighbour enumeration, four leading bracket ranks and eleven power relations. Internal Python and SymPy replay of finite calculations only.",
         "status": "proved",
         "topic": "meridional-rank",
         "origin": "internal",
@@ -402815,8 +402836,8 @@
         "sources": [
           {
             "path": "../unpublished/four-strand-burau/verify.py",
-            "sha256": "9cfb8274a570bb63310970b78851e95c1416329aec60f7151857912bd36eb890",
-            "locator": "check_targets through check_isolation, including check_modular_fold, check_jet_table, check_level and check_lee"
+            "sha256": "3726c45b76a88e802d626fd621bf9e6ddf92be12c6210b247031de253e451da3",
+            "locator": "check_targets through check_orbit_ranks, including check_frame, check_neighbours, fifth and rank"
           }
         ]
       },
@@ -402837,7 +402858,7 @@
           },
           {
             "path": "../unpublished/four-strand-burau/main.tex",
-            "sha256": "1773599a62cd87dbd8a3420a981f5374a1b1cae29b47b2a2c7171b253e126150",
+            "sha256": "78da944a32ea9556ec191179d517e53600b39b1331811d99375a129253432d6c",
             "locator": "Section 9, folding kernel, local tests and leading coefficients"
           }
         ]
@@ -402859,7 +402880,7 @@
           },
           {
             "path": "../unpublished/four-strand-burau/main.tex",
-            "sha256": "1773599a62cd87dbd8a3420a981f5374a1b1cae29b47b2a2c7171b253e126150",
+            "sha256": "78da944a32ea9556ec191179d517e53600b39b1331811d99375a129253432d6c",
             "locator": "Section 9, folding kernel and local tests"
           }
         ]
@@ -735380,7 +735401,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/four-strand-burau/main.tex",
-          "sha256": "1773599a62cd87dbd8a3420a981f5374a1b1cae29b47b2a2c7171b253e126150",
+          "sha256": "78da944a32ea9556ec191179d517e53600b39b1331811d99375a129253432d6c",
           "locator": "thm:index, Sections 2 through 4"
         },
         "dependency_coverage": "partial"
@@ -735397,7 +735418,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/four-strand-burau/main.tex",
-          "sha256": "1773599a62cd87dbd8a3420a981f5374a1b1cae29b47b2a2c7171b253e126150",
+          "sha256": "78da944a32ea9556ec191179d517e53600b39b1331811d99375a129253432d6c",
           "locator": "thm:approx, Sections 9, 12 and 13 with the two local propositions"
         },
         "dependency_coverage": "partial"
@@ -735411,7 +735432,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/four-strand-burau/main.tex",
-          "sha256": "1773599a62cd87dbd8a3420a981f5374a1b1cae29b47b2a2c7171b253e126150",
+          "sha256": "78da944a32ea9556ec191179d517e53600b39b1331811d99375a129253432d6c",
           "locator": "prop:ten, Section 5 with the integral lift in Section 2"
         },
         "dependency_coverage": "partial"
@@ -735429,7 +735450,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/four-strand-burau/main.tex",
-          "sha256": "1773599a62cd87dbd8a3420a981f5374a1b1cae29b47b2a2c7171b253e126150",
+          "sha256": "78da944a32ea9556ec191179d517e53600b39b1331811d99375a129253432d6c",
           "locator": "thm:product, Sections 3 through 7 including the cyclic shift presentations"
         },
         "dependency_coverage": "partial"
@@ -735445,7 +735466,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/four-strand-burau/main.tex",
-          "sha256": "1773599a62cd87dbd8a3420a981f5374a1b1cae29b47b2a2c7171b253e126150",
+          "sha256": "78da944a32ea9556ec191179d517e53600b39b1331811d99375a129253432d6c",
           "locator": "thm:closures, Section 8 using thm:product and thm:approx"
         },
         "dependency_coverage": "partial"
@@ -735460,7 +735481,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/four-strand-burau/main.tex",
-          "sha256": "1773599a62cd87dbd8a3420a981f5374a1b1cae29b47b2a2c7171b253e126150",
+          "sha256": "78da944a32ea9556ec191179d517e53600b39b1331811d99375a129253432d6c",
           "locator": "prop:lattice, Section 14.1, the other embeddings and the collision kernel"
         },
         "dependency_coverage": "partial"
@@ -735478,7 +735499,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/four-strand-burau/main.tex",
-          "sha256": "1773599a62cd87dbd8a3420a981f5374a1b1cae29b47b2a2c7171b253e126150",
+          "sha256": "78da944a32ea9556ec191179d517e53600b39b1331811d99375a129253432d6c",
           "locator": "thm:twelve, Sections 14.2 through 14.4 using the square and cyclic presentations in Sections 4, 6 and 7"
         },
         "dependency_coverage": "partial"
@@ -735554,7 +735575,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/four-strand-burau/comparison.tex",
-          "sha256": "460165d3707d084eaebfdd9648864c4bc93cd81356c70459ae5d1c94c0254dd9",
+          "sha256": "8875a21fb7a9b8a21f3e0bdac58e3c82dd0b9300b81d5e901c5789aeefb5f50d",
           "locator": "Section 18, eq:correctiontable, reduction to eq:test and the correction of the reflection"
         },
         "dependency_coverage": "partial"
@@ -735573,7 +735594,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/four-strand-burau/comparison.tex",
-          "sha256": "460165d3707d084eaebfdd9648864c4bc93cd81356c70459ae5d1c94c0254dd9",
+          "sha256": "8875a21fb7a9b8a21f3e0bdac58e3c82dd0b9300b81d5e901c5789aeefb5f50d",
           "locator": "Sections 19 and 20, eq:modularimage, eq:jointimage and eq:relative"
         },
         "dependency_coverage": "partial"
@@ -735594,6 +735615,56 @@
           "path": "../unpublished/four-strand-burau/separation.tex",
           "sha256": "b17788a41cc0a2ae527a4793c81c628f4d86ae3c88c08e44a0e33bbe1da9f374",
           "locator": "Section 21, the three specializations and simultaneous matching through eq:reduction"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "PAPER-JONES-FOUR-BRAID-FRAME-CENTRALIZER",
+        "premises": [
+          "JONES-FOUR-BRAID-PAPER-CALCULATIONS",
+          "JONES-FOUR-BRAID-SEPARABILITY-REDUCTION"
+        ],
+        "conclusion": "JONES-FOUR-BRAID-FRAME-CENTRALIZER",
+        "status": "proved",
+        "proof": {
+          "path": "../unpublished/four-strand-burau/frame.tex",
+          "sha256": "774da0c3b7836e21f12972a156293437b07a3d74c011a4c7837d454cf6c284b5",
+          "locator": "Section 22, thm:frame and eq:orbit-closure"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "PAPER-JONES-FOUR-BRAID-APARTMENT-ORBIT",
+        "premises": [
+          "JONES-FOUR-BRAID-FRAME-CENTRALIZER",
+          "JONES-FOUR-BRAID-PAPER-CALCULATIONS",
+          "JONES-FOUR-BRAID-SEPARABILITY-REDUCTION"
+        ],
+        "conclusion": "JONES-FOUR-BRAID-APARTMENT-ORBIT",
+        "status": "proved",
+        "proof": {
+          "path": "../unpublished/four-strand-burau/frame.tex",
+          "sha256": "774da0c3b7836e21f12972a156293437b07a3d74c011a4c7837d454cf6c284b5",
+          "locator": "Sections 22.1 and 22.2, thm:apartment and the ambient finite covers"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "PAPER-JONES-FOUR-BRAID-FINITE-ORBIT-SEPARATION",
+        "premises": [
+          "JONES-FOUR-BRAID-ORDER-TEN",
+          "JONES-BURAU-SPECIALIZED-KERNEL",
+          "JONES-FOUR-BRAID-SALTER-PRODUCT",
+          "JONES-FOUR-BRAID-FREE-APPROXIMATION",
+          "JONES-FOUR-BRAID-CLOSURE-DISCREPANCY",
+          "JONES-FOUR-BRAID-PAPER-CALCULATIONS"
+        ],
+        "conclusion": "JONES-FOUR-BRAID-FINITE-ORBIT-SEPARATION",
+        "status": "proved",
+        "proof": {
+          "path": "../unpublished/four-strand-burau/orbit.tex",
+          "sha256": "1954517cbbf7e67d1c468cc168bd49ae4770385d7e7d26654800e9a5ba4783b9",
+          "locator": "Section 23, thm:finite-orbit, eq:orbit-fold through eq:orbit-test and the two counts"
         },
         "dependency_coverage": "partial"
       },
@@ -970761,7 +970832,8 @@
               "locator": "bibitem L",
               "role": "context",
               "nodes": [
-                "JONES-FOUR-BRAID-SALTER"
+                "JONES-FOUR-BRAID-SALTER",
+                "JONES-FOUR-BRAID-APARTMENT-ORBIT"
               ]
             },
             {
@@ -970782,7 +970854,8 @@
           "title_status": "source_title",
           "citation": "Jacques Darné, arXiv:1809.07632, §6, equations (6.0.1) through (6.1.2) and Theorem 6.2.",
           "urls": [
-            "https://arxiv.org/pdf/1809.07632#page=13"
+            "https://arxiv.org/pdf/1809.07632#page=13",
+            "https://arxiv.org/abs/1809.07632v2"
           ],
           "local_sources": [],
           "identifiers": {},
@@ -970791,6 +970864,14 @@
             {
               "path": "jones-unknot/FOUR_BRAID_ORBIT.md",
               "locator": "The calculation in degrees one through five, pure braid action and splitting",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-FOUR-BRAID-FINITE-ORBIT-SEPARATION"
+              ]
+            },
+            {
+              "path": "../unpublished/four-strand-burau/main.tex",
+              "locator": "bibitem Da",
               "role": "mathematical_input",
               "nodes": [
                 "JONES-FOUR-BRAID-FINITE-ORBIT-SEPARATION"
@@ -970806,7 +970887,8 @@
           "title_status": "source_title",
           "citation": "Ashot Minasyan, Proposition 12.1.",
           "urls": [
-            "https://www.personal.soton.ac.uk/am4x07/rs/RAAG-conj_sep.pdf#page=45"
+            "https://www.personal.soton.ac.uk/am4x07/rs/RAAG-conj_sep.pdf#page=45",
+            "https://arxiv.org/abs/0905.1282v5"
           ],
           "local_sources": [],
           "identifiers": {},
@@ -970815,6 +970897,14 @@
             {
               "path": "jones-unknot/FOUR_BRAID_ORBIT.md",
               "locator": "The topology on an orbit, (2)",
+              "role": "context",
+              "nodes": [
+                "JONES-FOUR-BRAID-FRAME-CENTRALIZER"
+              ]
+            },
+            {
+              "path": "../unpublished/four-strand-burau/main.tex",
+              "locator": "bibitem Min",
               "role": "context",
               "nodes": [
                 "JONES-FOUR-BRAID-FRAME-CENTRALIZER"
@@ -970970,7 +971060,8 @@
                 "JONES-FOUR-BRAID-SALTER",
                 "JONES-SALTER-ORBIFOLDS",
                 "JONES-SALTER-LATTICES",
-                "JONES-FOUR-BRAID-TWELVE-FACTORS"
+                "JONES-FOUR-BRAID-TWELVE-FACTORS",
+                "JONES-FOUR-BRAID-FINITE-ORBIT-SEPARATION"
               ]
             },
             {
@@ -1077563,7 +1077654,7 @@
         },
         {
           "path": "../unpublished/four-strand-burau/main.tex",
-          "sha256": "1773599a62cd87dbd8a3420a981f5374a1b1cae29b47b2a2c7171b253e126150",
+          "sha256": "78da944a32ea9556ec191179d517e53600b39b1331811d99375a129253432d6c",
           "role": "manuscript",
           "claims": [
             "JONES-FOUR-BRAID-SALTER",
@@ -1077576,7 +1077667,10 @@
             "JONES-FOUR-BRAID-FREE-KERNEL-QUOTIENT",
             "JONES-FOUR-BRAID-CONGRUENCE-OPEN",
             "JONES-FOUR-BRAID-CLOSURE-DISCREPANCY",
-            "JONES-FOUR-BRAID-SEPARABILITY-REDUCTION"
+            "JONES-FOUR-BRAID-SEPARABILITY-REDUCTION",
+            "JONES-FOUR-BRAID-FRAME-CENTRALIZER",
+            "JONES-FOUR-BRAID-APARTMENT-ORBIT",
+            "JONES-FOUR-BRAID-FINITE-ORBIT-SEPARATION"
           ],
           "dependencies": [
             "JONES-BURAU-SPECIALIZED-KERNEL",
@@ -1077591,12 +1077685,12 @@
           "gaps": [
             "GAP-JONES-FOUR-BRAID-SEPARABILITY"
           ],
-          "explanation": "The two braid closures, free profinite quotients of both kernels, a single congruence test, a comparison of cosets and a separability reduction. Also the free approximants, triangle fibre product, virtual retracts and twelve-factor quotient.",
+          "explanation": "The two braid closures, free profinite quotients of both kernels, a single congruence test, a comparison of cosets and a separability reduction. Also the free approximants, triangle fibre product, virtual retracts and twelve-factor quotient. The introduction gives the orbit criterion and counts the conjugates separated at order ten.",
           "statements": [
             {
               "locator": "thm:kernel",
               "kind": "theorem",
-              "line": 93,
+              "line": 97,
               "title": "thm:kernel",
               "nodes": [
                 "JONES-FOUR-BRAID-FREE-KERNEL-QUOTIENT"
@@ -1077606,7 +1077700,7 @@
             {
               "locator": "thm:open",
               "kind": "theorem",
-              "line": 113,
+              "line": 117,
               "title": "thm:open",
               "nodes": [
                 "JONES-FOUR-BRAID-CONGRUENCE-OPEN"
@@ -1077616,7 +1077710,7 @@
             {
               "locator": "thm:comparison",
               "kind": "theorem",
-              "line": 125,
+              "line": 129,
               "title": "thm:comparison",
               "nodes": [
                 "JONES-FOUR-BRAID-CLOSURE-DISCREPANCY"
@@ -1077626,7 +1077720,7 @@
             {
               "locator": "thm:closures",
               "kind": "theorem",
-              "line": 144,
+              "line": 148,
               "title": "thm:closures",
               "nodes": [
                 "JONES-FOUR-BRAID-PROFINITE-SEPARATION"
@@ -1077636,7 +1077730,7 @@
             {
               "locator": "thm:approx",
               "kind": "theorem",
-              "line": 173,
+              "line": 177,
               "title": "thm:approx",
               "nodes": [
                 "JONES-FOUR-BRAID-FREE-APPROXIMATION"
@@ -1077646,7 +1077740,7 @@
             {
               "locator": "thm:product",
               "kind": "theorem",
-              "line": 209,
+              "line": 213,
               "title": "thm:product",
               "nodes": [
                 "JONES-FOUR-BRAID-SALTER-PRODUCT"
@@ -1077656,7 +1077750,7 @@
             {
               "locator": "thm:match",
               "kind": "theorem",
-              "line": 257,
+              "line": 261,
               "title": "thm:match",
               "nodes": [
                 "JONES-FOUR-BRAID-SEPARABILITY-REDUCTION"
@@ -1077666,7 +1077760,7 @@
             {
               "locator": "thm:index",
               "kind": "theorem",
-              "line": 534,
+              "line": 567,
               "title": "thm:index",
               "nodes": [
                 "JONES-FOUR-BRAID-SALTER"
@@ -1077676,7 +1077770,7 @@
             {
               "locator": "prop:ten",
               "kind": "proposition",
-              "line": 698,
+              "line": 731,
               "title": "prop:ten",
               "nodes": [
                 "JONES-FOUR-BRAID-ORDER-TEN"
@@ -1077686,7 +1077780,7 @@
             {
               "locator": "thm:twelve",
               "kind": "theorem",
-              "line": 1359,
+              "line": 1392,
               "title": "thm:twelve",
               "nodes": [
                 "JONES-FOUR-BRAID-TWELVE-FACTORS"
@@ -1077696,7 +1077790,7 @@
             {
               "locator": "prop:lattice",
               "kind": "proposition",
-              "line": 1365,
+              "line": 1398,
               "title": "prop:lattice",
               "nodes": [
                 "JONES-SALTER-LATTICES"
@@ -1077848,7 +1077942,7 @@
         },
         {
           "path": "../unpublished/four-strand-burau/comparison.tex",
-          "sha256": "460165d3707d084eaebfdd9648864c4bc93cd81356c70459ae5d1c94c0254dd9",
+          "sha256": "8875a21fb7a9b8a21f3e0bdac58e3c82dd0b9300b81d5e901c5789aeefb5f50d",
           "role": "manuscript",
           "explanation": "Finite congruence criterion and the exact joint images of both kernels under the modular and order-ten comparisons.",
           "claims": [
@@ -1077887,8 +1077981,79 @@
           "statements": []
         },
         {
+          "path": "../unpublished/four-strand-burau/frame.tex",
+          "sha256": "774da0c3b7836e21f12972a156293437b07a3d74c011a4c7837d454cf6c284b5",
+          "role": "manuscript",
+          "explanation": "Centralizer, apartment, distance-two graph, conjugacy criterion and the restriction on finite covers.",
+          "claims": [
+            "JONES-FOUR-BRAID-FRAME-CENTRALIZER",
+            "JONES-FOUR-BRAID-APARTMENT-ORBIT"
+          ],
+          "dependencies": [
+            "JONES-FOUR-BRAID-PAPER-CALCULATIONS",
+            "JONES-FOUR-BRAID-SEPARABILITY-REDUCTION"
+          ],
+          "gaps": [
+            "GAP-JONES-FOUR-BRAID-SEPARABILITY"
+          ],
+          "statements": [
+            {
+              "locator": "thm:frame",
+              "kind": "theorem",
+              "line": 10,
+              "title": "thm:frame",
+              "nodes": [
+                "JONES-FOUR-BRAID-FRAME-CENTRALIZER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "thm:apartment",
+              "kind": "theorem",
+              "line": 98,
+              "title": "thm:apartment",
+              "nodes": [
+                "JONES-FOUR-BRAID-APARTMENT-ORBIT"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "../unpublished/four-strand-burau/orbit.tex",
+          "sha256": "1954517cbbf7e67d1c468cc168bd49ae4770385d7e7d26654800e9a5ba4783b9",
+          "role": "manuscript",
+          "explanation": "Order-ten quotient, centralizer estimate via the Artin action and exact counts of the orbits of conjugates.",
+          "claims": [
+            "JONES-FOUR-BRAID-FINITE-ORBIT-SEPARATION"
+          ],
+          "dependencies": [
+            "JONES-FOUR-BRAID-ORDER-TEN",
+            "JONES-BURAU-SPECIALIZED-KERNEL",
+            "JONES-FOUR-BRAID-SALTER-PRODUCT",
+            "JONES-FOUR-BRAID-FREE-APPROXIMATION",
+            "JONES-FOUR-BRAID-CLOSURE-DISCREPANCY",
+            "JONES-FOUR-BRAID-PAPER-CALCULATIONS"
+          ],
+          "gaps": [
+            "GAP-JONES-FOUR-BRAID-SEPARABILITY"
+          ],
+          "statements": [
+            {
+              "locator": "thm:finite-orbit",
+              "kind": "theorem",
+              "line": 11,
+              "title": "thm:finite-orbit",
+              "nodes": [
+                "JONES-FOUR-BRAID-FINITE-ORBIT-SEPARATION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
           "path": "../unpublished/four-strand-burau/four-strand-burau.pdf",
-          "sha256": "1aa2c92d139527ef626b32afb48ad40f9d0880ad81f98d431a0462c33300aaac",
+          "sha256": "44812605ab65da963ac085b92fbe581267a0f5ba8a8206170d23da8d2b0727a4",
           "role": "manuscript",
           "claims": [
             "JONES-FOUR-BRAID-SALTER",
@@ -1077906,7 +1078071,10 @@
             "JONES-FOUR-BRAID-SEPARABILITY-REDUCTION",
             "JONES-SALTER-VIRTUAL-ALTERNATING",
             "JONES-SALTER-EXCEPTIONAL-TEST",
-            "JONES-SALTER-BRAID-KERNEL"
+            "JONES-SALTER-BRAID-KERNEL",
+            "JONES-FOUR-BRAID-FRAME-CENTRALIZER",
+            "JONES-FOUR-BRAID-APARTMENT-ORBIT",
+            "JONES-FOUR-BRAID-FINITE-ORBIT-SEPARATION"
           ],
           "dependencies": [
             "JONES-FOUR-BRAID-PAPER-CALCULATIONS",
@@ -1077918,24 +1078086,24 @@
           "gaps": [
             "GAP-JONES-FOUR-BRAID-SEPARABILITY"
           ],
-          "explanation": "Typeset article with both closure theorems, local calculations, exact modular and triangle images, and the remaining closure criterion.",
+          "explanation": "Typeset article with both closure theorems, local calculations, exact modular and triangle images, the marked apartment and finite separation of conjugates. Full separability remains open.",
           "statements": []
         },
         {
           "path": "../unpublished/four-strand-burau/verify.py",
-          "sha256": "9cfb8274a570bb63310970b78851e95c1416329aec60f7151857912bd36eb890",
+          "sha256": "3726c45b76a88e802d626fd621bf9e6ddf92be12c6210b247031de253e451da3",
           "role": "evidence",
           "claims": [
             "JONES-FOUR-BRAID-PAPER-CALCULATIONS"
           ],
           "dependencies": [],
           "gaps": [],
-          "explanation": "Standalone exact matrix, descent, permutation group, projective reduction, Smith and binary checks, jet corrections, Lee lift, orbit minors and simultaneous isolation with negative controls.",
+          "explanation": "Standalone exact matrix, descent, permutation group, projective reduction, Smith and binary checks, jet corrections, Lee lift, orbit minors and simultaneous isolation with negative controls. Includes the shell enumeration, bracket ranks modulo five and power relations.",
           "statements": []
         },
         {
           "path": "../unpublished/four-strand-burau/README.md",
-          "sha256": "0956a7e14269f7068bdfd02848a6b1e99267d1d23f7d021d1124b95d50aa581f",
+          "sha256": "efbefb7ef19fbeec5aee4cc0d16fe7f6e263a3c2ff478c95ff713998d2256436",
           "role": "documentation",
           "claims": [
             "JONES-FOUR-BRAID-SALTER",
@@ -1077948,7 +1078116,10 @@
             "JONES-FOUR-BRAID-FREE-KERNEL-QUOTIENT",
             "JONES-FOUR-BRAID-CONGRUENCE-OPEN",
             "JONES-FOUR-BRAID-CLOSURE-DISCREPANCY",
-            "JONES-FOUR-BRAID-SEPARABILITY-REDUCTION"
+            "JONES-FOUR-BRAID-SEPARABILITY-REDUCTION",
+            "JONES-FOUR-BRAID-FRAME-CENTRALIZER",
+            "JONES-FOUR-BRAID-APARTMENT-ORBIT",
+            "JONES-FOUR-BRAID-FINITE-ORBIT-SEPARATION"
           ],
           "dependencies": [],
           "gaps": [
@@ -1077959,7 +1078130,7 @@
         },
         {
           "path": "../unpublished/four-strand-burau/metadata.json",
-          "sha256": "621c760d454d11fe40a600e82d37173a26cd9ab8f7c192a47565fb7ed5232b8d",
+          "sha256": "0f322b60a019cbd8f6976d8440634e0577f9409b7398034f97e7dd53b3bdc834",
           "role": "documentation",
           "claims": [
             "JONES-FOUR-BRAID-SALTER",
@@ -1077972,7 +1078143,10 @@
             "JONES-FOUR-BRAID-FREE-KERNEL-QUOTIENT",
             "JONES-FOUR-BRAID-CONGRUENCE-OPEN",
             "JONES-FOUR-BRAID-CLOSURE-DISCREPANCY",
-            "JONES-FOUR-BRAID-SEPARABILITY-REDUCTION"
+            "JONES-FOUR-BRAID-SEPARABILITY-REDUCTION",
+            "JONES-FOUR-BRAID-FRAME-CENTRALIZER",
+            "JONES-FOUR-BRAID-APARTMENT-ORBIT",
+            "JONES-FOUR-BRAID-FINITE-ORBIT-SEPARATION"
           ],
           "dependencies": [],
           "gaps": [
@@ -1465922,6 +1466096,20 @@
           "proof_locator": "proof of thm:leveltwo beginning at ../unpublished/buzzard-calegari/slopes.tex:284",
           "routes": [
             "RULE-ARITH-BUZZARD-CALEGARI-LEVEL-TWO"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/four-strand-burau/main.tex",
+          "source_path": "../unpublished/four-strand-burau/frame.tex",
+          "locator": "proof of thm:apartment; reference thm:frame at line 171",
+          "conclusion": "JONES-FOUR-BRAID-APARTMENT-ORBIT",
+          "conclusion_path": "../unpublished/four-strand-burau/frame.tex",
+          "dependency": "JONES-FOUR-BRAID-FRAME-CENTRALIZER",
+          "dependency_path": "../unpublished/four-strand-burau/frame.tex",
+          "reference": "thm:frame",
+          "proof_locator": "proof of thm:apartment beginning at ../unpublished/four-strand-burau/frame.tex:113",
+          "routes": [
+            "PAPER-JONES-FOUR-BRAID-APARTMENT-ORBIT"
           ]
         }
       ],

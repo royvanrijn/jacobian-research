@@ -47,9 +47,13 @@ smaller one. An explicit free subgroup of rank four meets the
 profinite braid closure trivially, yet a single injective braid
 approximation works for all its words at any prescribed finite
 list of Laurent reductions and integral Taylor orders at \(1\).
-We reduce separability of the braid image to a closure problem
-inside the simultaneous kernel of a finite list of specializations
-and first derivatives.
+We reduce braid separability to a simultaneous kernel and give
+a sufficient condition involving one conjugacy orbit. We describe
+this orbit in the building at infinity. A single finite group
+quotient distinguishes \(15\,625\) conjugacy orbits under the
+image of the kernel of the fold from four to three strands.
+Their representatives lie in one such orbit in every finite
+Laurent reduction. Full braid separability remains open.
 \end{abstract}
 \maketitle
 
@@ -264,7 +268,36 @@ the radical at \(i\), and full matrices at \(t_8,t_{10},t_{18}\).
 The three full specializations here have infinite image. The
 difficulty is to realize them together with the integral conditions.
 Section~\ref{sec:separability} gives the precise remaining closure
-problem in \eqref{eq:reduction}. We leave it open.
+problem in \eqref{eq:reduction}.
+
+\subsection*{Recognizing a single conjugate}
+Put \(L=M(K)\), \(x=CA^{-1}\), \(y=BxB^{-1}\). Inside the reduced
+target let \(J_0\) consist of matrices of determinant one with
+trivial projective action on the quotient plane at \(-1\).
+We have \(L=\langle x,y\rangle\le J_0\). The centralizer of
+\(x\) in \(J_0\) is exactly \(\langle x\rangle\), so the conjugate
+\(gxg^{-1}\) determines whether \(g\in J_0\) belongs to \(L\).
+Closedness of the \(L\)-orbit of \(x\) relative to its \(J_0\)-orbit
+would therefore suffice for braid separability
+(Theorem~\ref{thm:frame}).
+
+Theorem~\ref{thm:apartment} characterizes membership in \(L\) in
+the building at infinity. Among the translates of the standard vertex by \(J_0\),
+its four nearest neighbours are given by \(x^{\pm1}\) and
+\((x^{-1}y)^{\pm1}\). Joining all such neighbours gives the
+\(L\)-orbit of the vertex as its connected component. For \(g\in J_0\), the
+apartment of the eigenlines of \(gxg^{-1}\) meets this component
+exactly when \(g\in L\).
+
+Consider \(g=D_*\) from the opening example. Both folds now
+give the same answer on \(gxg^{-1}\) and \(x\). Nevertheless,
+a finite quotient distinguishes their orbits under the image
+of \(L\). Theorem~\ref{thm:finite-orbit} counts \(5^7\) orbits
+in this quotient, of which \(5^6\) have representatives that
+every finite Laurent reduction puts in the orbit of \(x\).
+The quotient sees the conjugator through its commutator with
+\(x^2\) in a nilpotent image of the pure braid group. It is
+trivial on the simultaneous kernel in \eqref{eq:reduction}.
 
 \subsection*{Plan of the proof}
 We reserve \(P,Q\) for the two closures in the introduction
@@ -1577,6 +1610,8 @@ on the number of factors.
 \input{modular}
 \input{comparison}
 \input{separation}
+\input{frame}
+\input{orbit}
 
 \paragraph{Exact calculations.}
 The supplement \texttt{verify.py} uses SymPy to verify
@@ -1585,8 +1620,11 @@ groups of orders \(24,120\), detection over \(\F_{16}\), the word
 \eqref{eq:witness}, the Smith forms and the binary tables.
 It also checks the modular calculations, \eqref{eq:correctiontable},
 Lee's product, lift and minors, and the powers isolating the three
-specializations. The proofs for arbitrary depths, simultaneous tests
-and all reduced words are in the text.
+specializations. For Sections~\ref{sec:frame} and~\ref{sec:orbit}
+it enumerates the possible neighbours and computes the bracket
+ranks and fifth-power relations over \(\F_5\). The exhaustiveness
+of the bounds and the deductions about groups and closures are
+proved in the text.
 
 \paragraph{AI assistance and review.}
 ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
@@ -1610,6 +1648,11 @@ W.~Y.~Chen, A.~Lubotzky and P.~H.~Tiep,
 \emph{Finite simple characteristic quotients of the free group of rank 2},
 Comment. Math. Helv. \textbf{101} (2026), 305--344.
 \href{https://doi.org/10.4171/CMH/600}{doi:10.4171/CMH/600}.
+
+\bibitem{Da}
+J.~Darn\'e,
+\emph{On the Andreadakis problem for subgroups of \(IA_n\)},
+\href{https://arxiv.org/abs/1809.07632v2}{arXiv:1809.07632v2} (2018).
 
 \bibitem{D}
 E.~Dlugie,
@@ -1657,6 +1700,12 @@ O.~V.~Mel'nikov,
 \emph{Normal subgroups of free profinite groups},
 \href{https://doi.org/10.1070/IM1978v012n01ABEH002289}{Math. USSR-Izv.
 \textbf{12} (1978), 1--20}.
+
+\bibitem{Min}
+A.~Minasyan,
+\emph{Hereditary conjugacy separability of right angled Artin groups
+and its applications},
+\href{https://arxiv.org/abs/0905.1282v5}{arXiv:0905.1282v5} (2014).
 
 \bibitem{S}
 N.~Salter,

@@ -1,0 +1,220 @@
+\section{One conjugacy orbit and its apartment}\label{sec:frame}
+
+Keep \(\mathcal G=\Gamma'\) and \(J_0=\ker(\tau,\omega)\).
+For \(g\in J_0\), membership in \(L=\langle x,y\rangle\) can be
+read from the image under \(g\) of the ordered eigenlines of
+\(x=CA^{-1}\). Those lines determine \(g\) up to right multiplication
+by a power of \(x\).
+Write \({}^g x=gxg^{-1}\) and \({}^H x=\{{}^h x:h\in H\}\).
+
+\begin{theorem}\label{thm:frame}
+For every nonzero integer \(m\),
+\[
+ C_{\mathcal G}(x^m)=\langle A,C,t^4I\rangle\cong\Z^3,\qquad
+ C_{J_0}(x^m)=\langle x\rangle.
+\]
+The subgroup \(\langle x\rangle\) is malnormal in \(J_0\).
+If \({}^L x\) is closed relative to \({}^{J_0}x\) in the ambient
+profinite topology, then \(\mathcal B\) is separable in \(\mathcal G\).
+\end{theorem}
+
+\begin{proof}
+Put \(q=-t\) and \(v_x=(1,1+t,t)^T\). In the ordered frame
+\((e_1,v_x,e_3)\) the matrices \(A,C\) are diagonal with entries
+\((q,1,1)\) and \((1,1,q)\), respectively. Thus \(x^m\) has distinct
+eigenvalues \(q^{-m},1,q^m\). A commuting matrix \(D\) acts on the
+three vectors by Laurent units \(\alpha,\beta,\gamma\), since each
+has a unit coordinate and we may apply both \(D\) and \(D^{-1}\).
+The second column in the original basis is
+\[
+ De_2=\beta e_2+\frac{\beta-\alpha}{1+t}e_1
+                 +t\frac{\beta-\gamma}{1+t}e_3.
+\]
+Integrality forces a common value of the three units at \(-1\).
+The lift condition \(D\eta\equiv\eta\bmod (1+t)(1+t^2)\) of
+Section~\ref{sec:target} makes this value one, since
+\(\eta(-1)=e_1+e_3\). Write the units as \(q^r,q^s,q^u\).
+At \(i\) we have \(\eta(i)=v_x(i)\), so \(4\mid s\). Hence
+\(D=A^{r-s}C^{u-s}(t^4I)^{s/4}\). The three generators commute
+with \(x\) and are independent by their diagonal entries.
+
+At \(-1\) the displayed column gives a shear of parameter
+\(r+u-2s\) on the quotient plane in coordinates \((w_1-w_3,w_2)\).
+In \(J_0\) we have \(r+s+u=0\), so the shear parameter is \(-3s\).
+Projective triviality forces \(s=0\), giving \(D=x^u\).
+
+If \(j\in J_0\) conjugates a nonzero power of \(x\) to another,
+comparison of spectra leaves only the same power or its inverse.
+The braid \(\Delta=(ACB)^2\) interchanges \(A,C\) by conjugation
+and has \(\tau(\Delta)=1\), \(\omega(\Delta)=6\).
+Thus an inverter belongs to \(\langle A,C,t^4I\rangle\Delta\).
+Triviality under \(\tau\) forces the two exponents of \(A,C\)
+to sum to zero, leaving determinant exponent \(6\bmod 12\).
+This rules out inversion and proves malnormality.
+
+Finally \(J_0\) is closed, since both \(\PSL_2(\Z)\) and \(\Z\)
+are residually finite. If \(g\in\mathcal G\cap\overline L\), then
+\(g\in J_0\) and \({}^g x\in\overline{{}^L x}\). Relative closedness
+would give \({}^g x={}^\ell x\) for some \(\ell\in L\), hence
+\(\ell^{-1}g\in\langle x\rangle\). This would give separability of
+\(L\), and then of \(\mathcal B\) by the retraction in
+Section~\ref{sec:separability}.
+\end{proof}
+
+The distinction between two centralizers matters here. Compactness
+gives \(\overline{{}^L x}={}^{\overline L}x\) in
+\(\widehat{\mathcal G}\). Taking preimages under \(g\mapsto{}^g x\)
+and using Theorem~\ref{thm:frame} on the discrete orbit gives
+\begin{equation}\label{eq:orbit-closure}
+ {}^{J_0}x\cap\overline{{}^L x}={}^L x
+ \quad\Longleftrightarrow\quad
+ J_0\cap\overline L\,C_{\overline{J_0}}(x)=L .
+\end{equation}
+Replacing \(C_{\overline{J_0}}(x)\) by \(\overline{\langle x\rangle}\)
+would require the relative centralizer condition for \((J_0,x)\)
+in \(\mathcal G\), since finite Laurent reductions separate matrices
+and hence \cite[Proposition~12.1]{Min} applies. We make no such
+assumption.
+
+\subsection{The graph at infinity}
+Lee \cite[Theorem~4.5 and Lemma~4.7]{L} uses a simply transitive
+action on building vertices and finds eleven neighbours of type one
+in a spanning subcomplex. Simple connectivity of that complex is a
+hypothesis in \cite[Theorem~1.5]{L}. Here we work directly with the
+integral \(J_0\)-orbit in the difference basis. Its vertices have
+the same type, so we must look beyond the immediate neighbours in
+the building.
+
+Put \(\varpi=t^{-1}\) and \(O=\Q[[\varpi]]\). Vertices of the affine
+building are homothety classes of full \(O\)-lattices in
+\(\Q((\varpi))^3\), with adjacency given by
+\(\varpi V\subsetneq W\subsetneq V\) for suitable representatives.
+Let \(o=[O^3]\) and let \(\mathcal A_x\) be the apartment of the
+eigenframe, consisting of the vertices represented by direct sums of
+lattices on its three lines. Join vertices of \(J_0o\) at building
+distance two and write \(\mathcal D\) for the component of \(o\)
+in this graph. Set \(z=x^{-1}y\).
+
+\begin{theorem}\label{thm:apartment}
+The action of \(J_0\) on \(J_0o\) is free. The neighbours of \(o\)
+in the graph are exactly \(x^{\pm1}o,z^{\pm1}o\). For \(g\in J_0\),
+\[
+  g\mathcal A_x\cap J_0o=\{gx^n o:n\in\Z\}
+\]
+and
+\[
+ {}^g x\in{}^L x
+ \iff g\mathcal A_x\cap\mathcal D\ne\varnothing
+ \iff go\in\mathcal D
+ \iff g\in L .
+\]
+\end{theorem}
+
+\begin{proof}
+For a matrix \(D\) with elementary divisor exponents \(a\le b\le c\),
+the building distance \(d(o,Do)\) is \(c-a\). Indeed, a path of
+length \(n\) gives nested representatives between \(O^3\) and
+\(\varpi^n O^3\). Conversely, after shifting \(a\) to zero by
+homothety, truncate each exponent successively at \(0,1,\ldots,c-a\)
+in a diagonal basis to obtain a shortest path.
+
+For \(D\in J_0\), the determinant is constant and equals one at
+\(-1\) since the radical is fixed and the plane action is \(\pm I\).
+Thus \(a+b+c=0\), so distance at most two allows only \((0,0,0)\)
+and \((-1,0,1)\). Equivalently the entries of \(D,D^{-1}\) have
+Laurent exponents at most one, since their minimum valuations are
+\(a,-c\). As \(\varpi G\in\GL_3(O)\) and \(D^{-1}=G^{-1}D^*G\),
+this says exactly that the entries of \(D\) have support in
+\([-1,1]\).
+
+We enumerate the columns with this support. At \(1\) the permutation
+\(p\) must lie in \(V_4\). Indeed modulo two it acts trivially on
+the sum-zero space modulo the constant line, by the plane action at
+\(-1\). The three nonzero classes correspond to the three partitions
+into two pairs. For each such \(p\) and column index \(j\), let \(w\)
+be the coordinates of \(e_{p(j)}-e_{p(j+1)}\) in the difference basis.
+
+At \(\zeta=e^{\pi i/3}\) write the column as \(a+b\zeta\) with
+\(a,b\in\Z^3\). The Hermitian matrix \(G(\zeta)/(1+\zeta)\)
+has diagonal ones and adjacent entries of modulus \(1/\sqrt3\).
+Its smallest eigenvalue is \(1-\sqrt{2/3}\). Since the column has
+norm one for this form,
+\[
+ \sum_k(a_k^2+a_kb_k+b_k^2)\le(1-\sqrt{2/3})^{-1}<6 .
+\]
+Completing the square bounds each coordinate by two in absolute
+value. Of the \(5^6\) pairs in this box, \(1459\) satisfy the bound.
+Use \(\zeta^{-1}=1-\zeta\) to recover the unique candidate column
+\[
+ f_j=t^{-1}r+(w-r-u)+tu,\qquad u=w-a,\qquad r=u-b .
+\]
+For each common sign \(\epsilon=\pm1\), retain those with
+\(f_j^*Gf_j=1+t\) and \(f_j(-1)-\epsilon e_j\) on the radical
+line \(\Q(e_1+e_3)\). This gives two choices per column for every
+\(p,\epsilon\), hence \(4\cdot2\cdot2^3=64\) triples. Requiring
+\(f_j^*Gf_k=G_{jk}\) for \(j<k\) and
+\(f_1(-1)+f_3(-1)=e_1+e_3\) leaves ten. The tests
+\(\det D=1\) and \(D(i)\eta(i)=\eta(i)\) leave precisely
+\(I,x,x^{-1},z,z^{-1}\). All five belong to \(J_0\) by their
+braid expressions. Only \(I\) has constant entries, as required
+for distance zero by the same valuation argument. This proves
+freeness and the neighbour list.
+
+The frame \((e_1,\varpi v_x,e_3)\) is an \(O\)-basis of \(O^3\),
+so \(o\in\mathcal A_x\). On this apartment \(x\) translates the
+exponents by \((1,0,-1)\), moving each vertex distance two. If
+\(jo\in\mathcal A_x\) with \(j\in J_0\), then \(j^{-1}xj\) is one
+of \(x^{\pm1},z^{\pm1}\). The translation rows of \(x,z\) at
+\(-1\) are \((0,-1),(-1,0)\), respectively. Conjugation by \(j\)
+can only change the sign of a row, since \(j\) fixes the radical
+and acts by \(\pm I\) on the plane. Thus \(j^{-1}xj=x^{\pm1}\),
+so \(j\in\langle x\rangle\) by Theorem~\ref{thm:frame}.
+Translating gives the asserted intersection.
+
+Every step from \(jo\) is right multiplication of \(j\) by one of
+\(x^{\pm1},z^{\pm1}\). As \(y=xz\), the components are the copies
+\(jLo\) of the Cayley graph of \(L\). Hence \(\mathcal D=Lo\).
+The intersection formula and \(C_{J_0}(x)\subseteq L\) now give
+all three equivalences.
+\end{proof}
+
+For a given word in \(x^{\pm1},z^{\pm1}\), a canonical word for its
+ordered frame can be found by testing words up to the given length.
+Compare the conjugates of \(x\) as Laurent matrices and take the first
+match in order of length, breaking ties lexicographically. For an
+arbitrary \(g\in J_0\) the criterion gives no stopping rule for
+an unsuccessful search.
+
+Even for a positive instance the shortest path to the translated
+apartment can be long. For \(n\ge1\) put \(s=AB^{-1}\) and
+\(j_n=s^n x s^{-n}\), which belongs to \(L\) by normality in
+\(\mathcal B\). Then \(d(o,j_n o)\le 2n\,d(o,so)+2\), but the
+translation row of \(j_n\)
+at \(-1\) is
+\[
+ (0,-1)\begin{pmatrix}2&1\\1&1\end{pmatrix}^{-n}.
+\]
+Its first entry is \((\lambda^n-\lambda^{-n})/\sqrt5\), where
+\(\lambda=(3+\sqrt5)/2\). Each graph step changes this entry by at
+most one, and right multiplication by \(x^k\) leaves it unchanged.
+Hence every graph path from \(o\) to \(j_n\mathcal A_x\) has at
+least \((\lambda^n-\lambda^{-n})/\sqrt5\) steps.
+
+\subsection{Which finite covers suffice?}
+The quotient by left \(J_0\) is a bouquet of two loops labelled
+\(x,z\). For an \(S_0\)-invariant finite-index normal subgroup
+\(V\) of \(J_0\), quotienting instead by left \(V\) gives a finite,
+possibly disconnected, cover of this bouquet. The images of
+\(g\mathcal A_x\cap J_0o\) and \(\mathcal D\) meet exactly when
+\(g\in VL\), since they are the images of \(g\langle x\rangle o\)
+and \(Lo\).
+
+Consequently separability of \(\mathcal B\) is equivalent to finding
+such a cover keeping these sets apart for each \(g\in U_0\setminus L_1\).
+Indeed, separability would give an ambient finite quotient separating
+\(g\) from \(\mathcal B\), hence from \(L\). Conversely, separation
+from \(L\) in these covers gives ambient separation from \(L_1\)
+by the extension argument of Section~\ref{sec:separability}, so
+\eqref{eq:reduction} applies. An arbitrary finite cover supplies only
+two permutations for \(x,z\). The requirement that they come from
+a quotient of \(J_0\) with the indicated invariance remains essential.
