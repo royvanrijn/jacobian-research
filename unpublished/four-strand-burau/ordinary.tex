@@ -1,0 +1,444 @@
+\section{Residue orders at least five}\label{sec:large}
+
+\begin{proposition}\label{prop:large}
+Let \(R_1,\ldots,R_b\) be finite local quotients of \(\Lambda\).
+Suppose the residue \(a\) of \(t\) in each of them satisfies
+\(\ord(-a)\ge5\). In \(\prod_i\GL_3(R_i)\) the images of \(K\)
+and \(N\) coincide. This common image is perfect and contains the
+simultaneous reduction of every \(D\in\SL_3(\Lambda)\) satisfying
+\(D^*GD=G\).
+\end{proposition}
+
+Chen, Lubotzky and Tiep \cite[Theorem~4.3 and Proposition~4.4]{CLT}
+construct field specializations of the same kernel with full special
+linear and unitary images. Their two generators are the inverses of
+\(x,y\). For example, they obtain both types for each base field of
+size at least nine by choosing suitable parameters. Here the parameters
+are prescribed, and the conclusion includes arbitrary local depths and
+simultaneous tests.
+
+There are two independence issues. At a single residue point we
+must vary both the parameter and the prime. Powers of \(x\) give
+the first variation. For the second we show that a group of
+transvections cannot lift projectively through the first two
+powers of the prime. Across different residue points the same
+simple group can occur several times. To distinguish these maps
+onto a simple group, we keep track of the action of \(A\) by
+conjugation.
+
+\subsection{The residue groups}
+Fix a residue point in characteristic \(p\), and set
+\[
+  \lambda=-a,\qquad m=\ord(\lambda),\qquad
+  k=\F_p(a),\qquad \F_q=\F_p(a+a^{-1}).
+\]
+The quadratic equation for \(a\) leaves two possibilities. In the
+split case \(k=\F_q\) and \(m\mid q-1\). In the unitary case
+\(k=\F_{q^2}\), \(\bar a=a^q=a^{-1}\), and \(m\mid q+1\).
+In particular \(q\ge4\). Since \(\det G=(1+t)(1+t^2)\),
+the matrix \(H_a=G(a)/(1+a)\) is invertible. It is Hermitian
+in the unitary case. Write
+\[
+  S_a=
+  \begin{cases}
+     \SL_3(k) &\text{in the split case},\\
+     \SU(H_a) &\text{in the unitary case},
+  \end{cases}
+  \qquad
+  P_a=S_a/(\text{scalar matrices in }S_a).
+\]
+
+\begin{lemma}\label{lem:ordinary-groups}
+The group \(S_a\) is perfect, and \(P_a\) is nonabelian simple.
+With \(\delta=1\) in the split case and \(\delta=-1\) in the unitary
+case, its order is
+\[
+       |P_a|=\frac{q^3(q^2-1)(q^3-\delta)}{\gcd(3,q-\delta)}.
+\]
+\end{lemma}
+
+\begin{proof}
+In the split case count ordered bases and divide by \(q-1\) for
+the determinant. The elementary matrices generate by elimination,
+and each is a commutator using the third index. The action on
+lines has scalar kernel and is doubly transitive, since the
+determinant of a change of basis can be adjusted on a third
+vector. Thus a normal subgroup containing a nonscalar acts
+transitively, its orbits forming an invariant partition.
+The line stabilizer consequently maps onto the quotient by this
+subgroup. Its normal abelian subgroup of shears acting trivially
+on the line and on the quotient space has conjugates generating
+\(S_a\), since they include all elementary matrices. In the
+group quotient the images of all these conjugates coincide.
+The quotient is therefore abelian and hence trivial.
+
+For the unitary case take a Witt basis with Gram matrix \(J_0\)
+equal to the reverse identity. Indeed one can first diagonalize
+and scale the entries to one by surjectivity of the norm
+\(\nu(h)=h\bar h\). A vector of nonzero norm exists for any
+nonzero Hermitian form, since varying a scalar in a cross term
+detects a nonzero entry by the field trace pairing. The norm
+also gives an isotropic vector, and adding a multiple of it to
+a dual vector makes the latter isotropic by surjectivity of the
+trace. Normalize the remaining orthogonal vector to norm one.
+
+The stabilizer of \(k e_1\) preserves the flag through its
+orthogonal plane. Imposing the form and determinant on upper
+triangular matrices gives the product of the diagonal group
+\(d(h)=\diag(h,\bar h/h,1/\bar h)\), \(h\in k^\times\), and
+\[
+ U_a=\left\{n(r,v)=
+ \begin{pmatrix}1&r&v\\0&1&-\bar r\\0&0&1\end{pmatrix}
+ \ \middle|\ r,v\in k,\ v+\bar v=-\nu(r)\right\}.
+\]
+The last columns show that \(U_a\) acts regularly on the other
+isotropic lines. Since \(w_0=-J_0\in S_a\) exchanges the first
+and last lines, we have double transitivity and
+\(|S_a|=(q^3+1)(q^2-1)q^3\). Fixing those two lines preserves
+their common orthogonal line, so a matrix in the action kernel is
+diagonal. An isotropic line with all coordinates nonzero then
+forces it to be scalar. In both cases the number of scalars in
+\(S_a\) is \(\gcd(3,q-\delta)\).
+
+The conjugates of \(U_a\) generate \(S_a\). For any \(v\ne0\)
+choose \(r\) with \(\nu(r)=-v-\bar v\). The product
+\[
+    n(-r/\bar v,1/\bar v)\,w_0 n(r,v) w_0
+\]
+lies in the group they generate and sends \(e_1\) to \(v e_3\).
+Thus it lies in \(w_0 d(-v) U_a\) by the stabilizer formula.
+Taking \(v=-1\) supplies \(w_0\), and varying \(v\) supplies the
+diagonal group. This proves generation by transitivity.
+Commutators in \(U_a\) give exactly the \(n(0,v)\) with
+\(v+\bar v=0\), since \(r'\bar r-r\bar r'\) ranges over all
+such \(v\). On the abelianization with coordinate \(r\in k\),
+\(d(h)\) acts by \(h^2/\bar h\). Taking
+\(h\in\F_q^\times\setminus\{1\}\) shows that \(U_a\) dies
+in any abelian quotient of \(S_a\). This proves perfectness.
+As before, a normal subgroup containing a nonscalar is transitive.
+Its quotient is an image of the solvable line stabilizer, hence
+trivial by perfectness.
+\end{proof}
+
+\begin{lemma}\label{lem:ordinary-residue}
+The image of \(K\) at \(a\) is \(S_a\).
+\end{lemma}
+
+\begin{proof}
+Let \(J_a\) be the full braid image at \(a\). It acts absolutely
+irreducibly. A nonzero invariant subspace contains some \(e_i\)
+by the rank-one formulas \(I-M(\sigma_i)=e_iG_{i,\bullet}\)
+and invertibility of \(G(a)\). Adjacent generators then give
+all the basis vectors. Any system of imprimitivity would consist
+of three lines. A monomial three-cycle fixes at most a line
+pointwise. A monomial transposition fixing a plane pointwise
+must fix the remaining line pointwise and have product one
+on the interchanged pair of multipliers, so has order two.
+Our generators are semisimple pseudoreflections of order
+\(m\ge5\). They would have to preserve all three lines individually,
+contradicting irreducibility.
+
+We use the classification of Sere\v{z}kin--Zalesski\u{\i} and
+Wagner as stated in \cite[Theorem~1.1]{BM}. For a primitive
+subgroup of \(\GL_3(k)\) generated by semisimple pseudoreflections
+of order at least three, apart from the small unitary exception requiring order
+three, the group lies up to conjugacy between the special and full
+linear groups over a subfield, or between the special and full
+unitary groups over a subfield with its quadratic involution.
+The field of matrix entries in either alternative contains
+\(\det A=\lambda\) and so is \(k\). A unitary involution would
+invert \(\lambda\), hence fix \(\F_q\), forcing the unitary case.
+In that case \(J_a\) already preserves \(H_a\), so cannot contain
+\(\SL_3(k)\), whose order exceeds \(|\SU(H_a)|\) by the formulas
+above. The special unitary group
+supplied by the classification is contained in \(\SU(H_a)\)
+by determinant and has the same order. Thus \(S_a\le J_a\)
+in both cases.
+
+The image of \(K\) is normal in \(J_a\), lies in \(S_a\) by
+determinant, and contains \(x\) with distinct eigenvalues
+\(1,\lambda,\lambda^{-1}\). Lemma~\ref{lem:ordinary-groups} gives the claim.
+\end{proof}
+
+\subsection{The local layers}
+Let \(\mathfrak m_a\) be the kernel of evaluation at \(a\).
+We use the completed local coordinates
+\[
+  \widehat\Lambda_{\mathfrak m_a}\simeq\mathcal O[[z]],
+  \qquad t=-\xi(1+z),\qquad \mathfrak m_a=(p,z),
+\]
+where \(\mathcal O\) is unramified over \(\Z_p\) with residue
+field \(k\) and \(\xi\) is the lift of \(\lambda\) of order \(m\).
+Indeed, construct \(\mathcal O\) by a monic lift of the minimal
+polynomial of \(\lambda\). This polynomial has a unique root
+reducing to \(\lambda\) in the completion by successive correction
+with its invertible derivative. This gives the map from the
+coefficient ring. The same argument for \(X^m-1\) gives \(\xi\).
+Sending \(z\) to \(-t/\xi-1\) in the completion inverts the
+displayed substitution by uniqueness of the lifts. In the
+unitary case the involution preserves the point, acts on the
+coefficients by the lift of \(h\mapsto h^q\), and sends
+\(z\) to \((1+z)^{-1}-1\).
+
+Write \(\mathfrak l_j=\mathfrak{sl}_3(k)\) in the split case.
+In the unitary case set
+\[
+  \mathfrak l_j=\{X\in\mathfrak{sl}_3(k):
+                   X^* H_a=(-1)^{j+1}H_aX\}.
+\]
+At depth \(n\ge1\) a determinant-one Laurent isometry congruent
+to \(I\) modulo \(\mathfrak m_a^n\) has the expansion
+\begin{equation}\label{eq:ordinary-layer}
+ I+\sum_{j=0}^n p^{n-j}z^j X_j
+        \pmod{\mathfrak m_a^{n+1}},\qquad X_j\in\mathfrak l_j.
+\end{equation}
+Indeed the monomials form a residue field basis of the layer.
+The determinant gives trace zero, and in the unitary case the
+linear part of the form equation gives the displayed signs since
+\(\bar z\equiv-z\bmod z^2\). For split points inversion exchanges
+two residue points, which we will treat together below.
+
+\begin{lemma}\label{lem:ordinary-additive}
+An additive subgroup of \(\mathfrak l_j\) stable under conjugation
+by \(S_a\) and containing a nonscalar matrix is all of
+\(\mathfrak l_j\). The conjugation differences
+\(gXg^{-1}-X\), for \(g\in S_a\), \(X\in\mathfrak l_j\),
+span \(\mathfrak l_j\) additively.
+\end{lemma}
+
+\begin{proof}
+It suffices to treat \(j=0\). In the unitary case multiplication
+by any fixed nonzero \(\eta\in k\) with \(\eta+\bar\eta=0\)
+interchanges the two parities. Work in the Witt basis there.
+
+Given a nonscalar \(X\), we may conjugate it so that \(X_{31}\ne0\).
+In the split case take an ordered basis of determinant one
+whose first and third vectors are \(v,Xv\) with \(v\) independent
+of its image. In the unitary
+case we use the following observation. A matrix \(D\) over \(k\)
+satisfying \(v^*Dv=0\) on every isotropic vector is proportional
+to \(J_0\). The vectors \(e_1,e_3\) kill \(D_{11},D_{33}\),
+and \((b,0,1)^T\) for trace-zero \(b\) gives \(D_{13}=D_{31}\).
+Subtract this common entry times \(J_0\). On \((b,r,1)^T\) with
+\(b+\bar b=-\nu(r)\), varying \(b\) gives
+\(-D_{12}r+D_{21}\bar r=0\) for all \(r\), so both coefficients
+vanish. The remaining polynomial
+\[
+         D_{22}r^{q+1}+D_{23}r^q+D_{32}r
+\]
+vanishes on \(k\) and has degree less than \(q^2\). This proves
+the observation. Apply it to \(D=J_0X\) and use transitivity on
+isotropic lines to obtain the desired nonzero entry.
+
+In either case \(I+b E_{13}\) lies in \(S_a\) for all \(b\) in
+the additive group
+\[
+   B_a=\begin{cases}
+           \F_q &\text{in the split case},\\
+           \{b\in k:b+\bar b=0\}&\text{in the unitary case}.
+        \end{cases}
+\]
+The difference under conjugation of \(X\) by this matrix has only
+diagonal and strictly upper triangular entries. Its \(13\) entry
+is \(b(X_{33}-X_{11})-b^2 X_{31}\), nonzero for some \(b\)
+since \(|B_a|=q\ge4\). Average this difference over conjugation
+by \(\diag(h,h^{-2},h)\), taking \(h\) in \(\F_q^\times\) in
+the split case and in the norm-one group otherwise. The order of
+this group is prime to \(p\), so averaging uses only
+\(\F_p\)-multiples. The weights \(h^{\pm3}\) kill the \(12,23\)
+entries since the group has order greater than three. The \(13\)
+entry survives. Further conjugation scales this entry by arbitrary
+elements of \(\F_q^\times\) while fixing the diagonal, using
+\(\diag(h,h^{-1},1)\) in the split case and \(d(h)\) in the unitary
+case. Taking differences between such conjugates gives the full
+line \(B_a E_{13}\).
+
+In the split case determinant-adjusted permutations give all
+off-diagonal positions, and conjugating \(b E_{ij}\) by
+\(I+E_{ji}\) supplies the diagonal differences after subtracting
+off-diagonal entries. In the unitary case the conjugates include
+all \(\eta vv^*J_0\) for isotropic \(v\), with their
+\(\F_q\)-multiples, by transitivity on lines. Their annihilator
+under the matrix trace pairing over \(k\) consists of the
+scalars by the observation applied to \(J_0X\). Hence their
+\(k\)-span has dimension eight. Their \(\F_q\)-span must have
+dimension at least eight and so fills \(\mathfrak l_0\).
+Indeed in an orthonormal basis the skew-Hermitian matrices have
+dimension nine over \(\F_q\), and trace zero removes one dimension.
+Finally the additive span of conjugation differences is itself
+stable and contains a nonscalar by scaling a nonzero \(b E_{13}\).
+\end{proof}
+
+\subsection{The two directions at depth one}
+We show that words in \(K\) realize the entire direct sum in
+\eqref{eq:ordinary-layer} for \(n=1\). First, \(x=CA^{-1}\)
+has eigenvalues \(1,-t,(-t)^{-1}\), by the two commuting
+rank-one formulas. Their differences are units in the completion,
+so the spectral projections split the module there. At \(z=0\)
+we have \(x^m=I\) over \(\mathcal O\). In the residue eigenbasis
+the coefficient of \(z\) in \(x^m\) is
+\[
+                        m\diag(0,1,-1).
+\]
+Indeed the eigenvalues after powering are \(1,(1+z)^m,(1+z)^{-m}\)
+and the projections sum to the identity. This coefficient is
+nonscalar since \(p\nmid m\). The leading terms supplied with
+zero \(p\)-component form an additive group stable under \(S_a\)
+by Lemma~\ref{lem:ordinary-residue}. Lemma~\ref{lem:ordinary-additive}
+therefore gives every \(z\)-coefficient with zero \(p\)-component.
+
+Now evaluate at \(z=0\) modulo \(p^2\). The kernel of reduction
+to \(S_a\) in this image has the form \(I+pX\) with the \(X\)'s
+forming a stable additive subgroup of \(\mathfrak l_0\).
+Suppose they are all scalar. In any lift of our chosen basis
+take a lift in the image of \(I+b E_{13}\) for each \(b\in B_a\).
+Dividing by its middle diagonal entry gives a unique representative
+\(Y_b\), since the lifts differ only by scalars. The middle diagonal
+entry of \(Y_bY_e\) is still \(1\) modulo \(p^2\), as both
+off-diagonal contributions are products of multiples of \(p\).
+Thus \(Y_b Y_e=Y_{b+e}\), in particular \(Y_b^p=I\).
+
+Write \(Y_b=I+\tilde b E_{13}+p X_b\) for any lift \(\tilde b\)
+of \(b\), taking \(X_b\) over \(k\). If \(p\ge5\), binomial
+expansion gives \(Y_b^p=I+p\tilde b E_{13}\), a contradiction for
+\(b\ne0\). Indeed \((\tilde b E_{13}+pX_b)^2\) is divisible by
+\(p\), and in the last power every term with at most one \(pX_b\)
+contains adjacent factors \(E_{13}\).
+
+For \(p=3\) the last power contributes \(p b^2(X_b)_{31} E_{13}\).
+Thus \((X_b)_{31}=-1/b\) for \(b\ne0\). But this entry is additive
+in \(b\) by the product law. For \(b,e,b+e\ne0\) additivity of
+these reciprocals would give \((b-e)^2=0\), impossible since
+\(B_a\) contains distinct nonopposite nonzero elements.
+
+For \(p=2\) the \(13\) entry of \(Y_b^2=I\) gives
+\((X_b)_{11}+(X_b)_{33}=1\) for \(b\ne0\). Comparing the \(13\)
+entries of \(Y_bY_e\) and \(Y_eY_b\) now forces \(b=e\) for all
+nonzero \(b,e\), again impossible.
+
+Consequently the kernel contains a nonscalar direction.
+Lemma~\ref{lem:ordinary-additive} gives the whole \(p\)-coefficient
+space, and the pure \(z\)-corrections already constructed remove
+any accompanying \(z\)-term.
+
+\subsection{Higher powers of a single maximal ideal}
+The brackets of \(\mathfrak l_i\) and \(\mathfrak l_j\) span
+\(\mathfrak l_{i+j}\) additively. In the split case use
+\([E_{uv},E_{vw}]=E_{uw}\) for distinct indices and
+\([E_{uv},E_{vu}]=E_{uu}-E_{vv}\), with arbitrary coefficients.
+In the unitary case the bracket span is \(\F_q\)-linear and
+lies in the indicated space by the form equations.
+Each \(\mathfrak l_j\) spans \(\mathfrak{sl}_3(k)\) over \(k\)
+by the trace pairing argument above and multiplication by \(\eta\).
+Thus the bracket span also has \(k\)-span of dimension eight
+and fills the required space over \(\F_q\). This includes
+characteristic three, where the diagonal differences also span
+the scalar direction.
+
+The commutator calculation \eqref{eq:bracket} multiplies the
+leading monomials and brackets their coefficients. Indeed one
+subtracts the two products in opposite orders and multiplies by
+the inverse of one of them, which is \(I\) modulo \(\mathfrak m_a\).
+Induction from depth one, factoring off \(p\) or \(z\) from a
+chosen monomial, now supplies the whole direct sum in
+\eqref{eq:ordinary-layer} at every depth.
+
+It follows that the image \(J_{a,n}\) of \(K\) modulo
+\(\mathfrak m_a^n\) contains the reduction of each \(D\) in the
+proposition. Match the residue by Lemma~\ref{lem:ordinary-residue}
+and correct the successive errors by the layers just computed.
+Moreover \(J_{a,n}\) is perfect. In its abelianization each
+layer dies once the deeper layers have died, since conjugation
+differences span every summand by Lemma~\ref{lem:ordinary-additive}.
+Descending to the residue leaves a perfect group. The only simple
+quotient map up to isomorphism is reduction to \(P_a\), because
+the congruence kernel is a normal \(p\)-group and the scalars of
+\(S_a\) are central.
+
+\subsection{Distinguishing the residue points}
+We show that the epimorphism \(K\to P_a\), up to isomorphism of
+the target, determines \(a\) up to Frobenius and inversion.
+
+First \(|P_a|\) determines \(q\) and \(\delta\). Its largest
+prime power divisor is \(q^3\). To see this, write the part
+prime to \(p\) as
+\[
+  (q-\delta)^2(q+\delta)\,
+    \frac{q^2+\delta q+1}{\gcd(3,q-\delta)}.
+\]
+The last fraction is smaller than \(q^3\) and coprime to both
+preceding factors. The only possible common prime before division
+is three, occurring just once in the numerator if
+\(q\equiv\delta\bmod 3\). The first two factors can overlap only
+at two, and for odd \(q\) one of \(q\pm1\) has 2-part exactly
+two. Each prime power contributed by these factors is at most
+\(\max\{2(q+1)^2,4(q+1)\}<q^3\).
+For a given \(q\) the orders differ since
+\((q^3+1)/(q^3-1)\) lies strictly between one and three.
+
+Conjugation by \(A\) normalizes \(K\) and induces an automorphism
+of \(P_a\). Any isomorphism identifying two projective maps on
+every element of \(K\) must intertwine these automorphisms.
+Consider the action on the abelianization of an \(A\)-stable
+Sylow \(p\)-subgroup. We may work in \(S_a\), since the scalars
+have order prime to \(p\). Indeed a Sylow subgroup maps
+isomorphically to its projective image and is the unique Sylow
+\(p\)-subgroup of the preimage of that image, which is its
+product with the scalars.
+
+In the split case the upper unitriangular group is Sylow by
+order. It determines its flag by its fixed line and the fixed
+line on the quotient, and it is normal in the flag stabilizer.
+By conjugacy of Sylow subgroups, the stable ones correspond to
+\(A\)-invariant flags. Such flags exist since \(A\) is diagonalizable.
+In an eigenbasis adapted to any such flag, the first superdiagonal
+gives the abelianization \(k^2\), as commutators generate the
+remaining entry. The multipliers of \(A\) there are the adjacent
+ratios of a permutation of \(1,1,\lambda\). At least one ratio is
+nonidentity, and each nonidentity ratio is \(\lambda^{\pm1}\).
+
+In the unitary case \(U_a\) is Sylow by order, determines its
+unique fixed isotropic line and is normal in the line stabilizer.
+The stable subgroups therefore correspond to invariant isotropic
+lines. These exist in the nondegenerate plane fixed pointwise
+by \(A\), and all lie there since the \(\lambda\)-eigenline is
+anisotropic. Complete such a line to a Witt pair inside that
+plane. Then \(A=\diag(1,\lambda,1)\) and on the abelianization
+with coordinate \(r\) it acts by \(\lambda^{-1}\).
+
+Both abelianizations are elementary abelian, so the induced
+linear action over \(\F_p\) is intrinsic. The eigenvalues of
+multiplication by a field element are its Frobenius conjugates
+with possible repetition, by separability. The nonidentity
+eigenvalues thus recover the desired orbit.
+
+\begin{proof}[Proof of Proposition~\ref{prop:large}]
+Each finite local quotient factors through a power of its residue
+maximal ideal since its radical is nilpotent. Group the points
+by Frobenius and inversion within each characteristic. In one
+orbit take one representative at the greatest required precision.
+Matching there suffices throughout the orbit, both for words and
+for the isometry \(D\). Indeed Frobenius conjugates have the same
+residue ideal, and inversion carries the ideal to the inverse
+point's ideal. The form identity
+\(D^*=GD^{-1}G^{-1}\) recovers the inverted matrix to the same
+precision since \(G\) is invertible there.
+
+For the representatives of distinct orbits the image of \(K\)
+is the full product of the \(J_{a,n}\). Otherwise at the first
+failure the image would be a proper subgroup projecting onto
+both the preceding product and the last factor. Quotient each
+side by the elements paired with the identity on the other side.
+The subgroup then identifies the two quotients, which are nontrivial
+by properness. Passing to a simple quotient gives a common
+nonabelian simple group by perfectness. An epimorphism from a
+product onto this group factors through a single factor, since
+the factor images are commuting normal subgroups. We would thus
+have two projective residue maps agreeing up to isomorphism on
+every word in \(K\), contrary to the orbit recovery above.
+
+The product is perfect, so \(N=[K,[K,K]]\) also maps onto it.
+Passing from the representatives to the given tests gives a
+quotient of this perfect image, and the same simultaneous
+matching holds for \(D\).
+\end{proof}

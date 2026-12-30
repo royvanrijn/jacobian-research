@@ -1,0 +1,422 @@
+\section{Simultaneous approximation at orders one through four}\label{sec:small}
+
+\begin{proposition}\label{prop:small}
+Let \(H\) be a determinant-one Laurent isometry of \(G\) such that
+\(H\equiv I\bmod V^2\) and \(H(i)\) is a translation. On any finite
+list of local tests with \(\ord(-a)\le 4\), one element of \(N\)
+agrees with \(H\) on the entire list.
+\end{proposition}
+
+The image of \(N\) on the tests for a single residue characteristic
+\(p\) is a \(p\)-group. Hence the simultaneous image over distinct
+primes is the product, by coprimality. For a fixed prime there are
+two difficulties. Several roots can coincide in the residue field,
+and even at distinct roots a correction made at one can spoil the
+others. We group the roots that can coincide into a single integral
+calculation. To separate the groups of roots, we keep track of the
+orders of vanishing of the same words at several points.
+
+\subsection{A common lattice for orders one and three}
+Use the invariant parameter
+\[
+ P=(c+2)(c-1)=f/t^2,\qquad f=(t+1)^2\rho=t^4+t^3+t+1 .
+\]
+This choice accommodates the collision at \(p=3\). Write
+\(\mathcal E_p\) for the lattice of matrices over \(\Z_p[t]/f\)
+satisfying
+\begin{equation}\label{eq:smalllinear}
+ \tr X=0,\qquad X^*G+GX=0 .
+\end{equation}
+These equations follow by expanding the determinant and form for
+\(I+P^nX\) to first order in \(P^n\), then reducing the coefficient
+modulo \(P\), for any \(n\ge1\). Let \(\mathcal E_p^\rho\) denote
+the corresponding lattice over \(\Z_p[t]/\rho\).
+
+\begin{lemma}\label{lem:smallP}
+For odd \(p\) and every \(n\ge1\), the closure of \(N\) contains
+corrections \(I+P^n X\) with arbitrary leading coefficient in
+\(\mathcal E_p\), simultaneously congruent to \(I\) modulo
+\(s^{3n}\) at \(1\). For \(p=2\), in the completion at \(\rho\)
+alone, the \(P^n\) coefficients fill \(\mathcal E_p^\rho\).
+\end{lemma}
+
+\begin{proof}
+First bound the ranks over a field of characteristic zero, extending
+scalars to split \(\rho\). Inversion exchanges its two roots and
+\(G\) is nonsingular there. A traceless matrix at one determines the
+other, giving eight dimensions. At \(-1\) the form is alternating
+of rank two. In a basis with the radical last, the upper right
+column vanishes, the upper \(2\times2\) block is traceless, the
+lower left row is free and the last diagonal entry vanishes. This
+gives five dimensions. In the kernel of evaluation at \(-1\), the
+coefficient of \(t+1\) satisfies the form equation with opposite
+sign since inversion negates \(t+1\) to first order. Its upper right
+column still vanishes, its upper block is self-adjoint on an
+alternating plane and hence scalar, and the trace determines the
+last entry. Including the lower row gives three more dimensions.
+Thus the rank bounds are \(16\) and \(8\), respectively.
+
+For a matching lower bound use the 28 words
+\[
+ b_j=l[g^2,[h^2,u]]l^{-1},\qquad
+ g,h\in\{x,y\},\quad l\in\{1,A,B,A^2,AB,BA,B^2\}.
+\]
+They lie in \(N\) by normality. They are \(I\bmod s^3\) since
+\(x^2,y^2,u\) are \(I\) at \(1\). The following integral calculation
+gives \(b_j\equiv I\bmod P\) and the Smith entries of the columns
+\(X_j=(b_j-I)/P\bmod f\) and their brackets. Only nonzero entries
+are listed, with multiplicities in parentheses.
+\[
+\begin{array}{lcc}
+\toprule
+\text{Columns}&\bmod f&\bmod\rho\\
+\midrule
+ X_j & 1^{(8)},\,4^{(2)},\,16^{(5)},\,32 & 1^{(8)}\\
+ X_jX_k-X_kX_j\ (j<k)&1^{(8)},\,128^{(5)},\,512^{(2)},\,1024&1^{(8)}\\
+\bottomrule
+\end{array}
+\]
+To reproduce the calculation, multiply the words modulo \(f^2\)
+in the power basis through degree seven. For each entry of
+\(t^2(b_j-I)\) take its representative of degree below eight and
+divide by the monic \(f\). The remainders are zero and the quotients
+are the entries of \(X_j\). Form the brackets modulo \(f\), and stack
+the four coefficients of each of the nine entries to make a column
+of length 36. For the last column of the table replace each tuple
+\((a_0,a_1,a_2,a_3)\) by \((a_0-a_2-a_3,a_1+a_2)\) before Smith
+reduction.
+
+For odd \(p\) both families have rank 16 and span saturated
+submodules of the ambient module over \(\Z_p\). By
+\eqref{eq:smalllinear} and the rank bound each spans
+\(\mathcal E_p\). In particular brackets of elements of this lattice
+span it again. By \eqref{eq:bracket}, iterated commutators of length
+\(n\) in the \(b_j\) give the asserted span at \(P^n\) and still
+vanish to order \(3n\) at \(1\). The closed additive images allow
+\(\Z_p\)-linear combinations. The projected calculation proves the
+second assertion in exactly the same way, since the rank there is
+eight and \(P/\rho\) is a unit at \((2,\rho)\).
+\end{proof}
+
+\subsection{Completing the odd-prime argument}
+Put \(v_x=[x,u]\) and \(v_y=[y,u]\). We need their derivatives also
+for the argument at two. Direct differentiation gives
+\begin{equation}\label{eq:smallminus}
+ v_x'(-1)=6z(0,1,0),\qquad v_y'(-1)=6z(1,1,-1),\qquad
+ z=(1,0,1)^{\mathsf T}.
+\end{equation}
+Both derivatives map into the radical and vanish on it. They commute
+with the translations \(x(-1),y(-1)\). As \(v_h(-1)=I\), it follows
+that \([g,v_h]\equiv I\bmod (t+1)^2\) for \(g,h\in\{x,y\}\).
+Since \(u\) is scalar modulo \(\rho\), these words are \(I\bmod P\).
+
+At \(1\) change basis by
+\[
+ O_1=\begin{pmatrix}-1&1&1\\0&0&2\\1&1&1\end{pmatrix},
+ \qquad O_1^{\mathsf T}G(1)O_1=4I .
+\]
+For \(p\) odd this basis is integral and invertible over \(\Z_p\).
+As \(\bar s=-s/t\), a leading coefficient at \(s^j\) is traceless
+symmetric for odd \(j\) and skew-symmetric for even \(j\).
+In the order \((g,h)=(x,x),(y,x),(x,y),(y,y)\), the derivatives of
+\([g,v_h]\) at \(1\) in this basis have zero diagonal and upper
+entries \(12,13,23\) given by the columns of
+\[
+ 8\begin{pmatrix}0&0&0&1\\-1&0&0&0\\1&1&1&1\end{pmatrix}.
+\]
+They span the symmetric off-diagonal matrices. Writing
+\(S_{ab}=E_{ab}+E_{ba}\) and \(K_{ab}=E_{ab}-E_{ba}\), one has for
+distinct \(a,b,d\)
+\[
+ [S_{ab},S_{bd}]=K_{ad},\quad
+ [K_{ab},S_{bd}]=S_{ad},\quad
+ [K_{ab},S_{ab}]=2(E_{aa}-E_{bb})
+\]
+with matrix Lie brackets. Thus for every \(j\ge2\) length \(j\)
+commutators supply the entire allowed \(s^j\) layer, while remaining
+\(I\bmod P^j\).
+
+We can now match the first three orders simultaneously. At stage
+\(n\ge1\) suppose the residual is \(I\) modulo \(P^n\) and
+modulo \(s^{2n}\), as holds initially by \(V^2\)-divisibility.
+Correct the \(P^n\) layer by Lemma~\ref{lem:smallP}, preserving
+\(s^{2n}\) since \(3n\ge2n\). Then correct the \(s^{2n}\) and
+\(s^{2n+1}\) layers, preserving \(P^{n+1}\) since \(2n\ge n+1\).
+Iteration gives agreement on any prescribed finite tests at these
+orders.
+
+\begin{lemma}\label{lem:smallfour}
+For odd \(p\), while keeping any fixed finite tests of residue
+characteristic \(p\) at the first three orders trivial, the closure
+of \(N\) at \(t^2+1\) contains
+every determinant-one isometry whose value at \(i\) is a translation.
+\end{lemma}
+
+\begin{proof}
+Write \(\mathcal A=\Z_p[X]/(X^2+1)\) with \(i\) the class of \(X\),
+allowing the split case.
+The completion is \(\mathcal A[[c]]\). Indeed the root \(i\) of
+\(t^2-ct+1\) at \(c=0\) lifts uniquely by the unit derivative
+\(2i\), and the residue basis \(1,i\) gives the isomorphism by
+successive expansion in \(c\). Inversion fixes \(c\) and conjugates
+\(i\). In the varying basis \(S\) the form \(G/(1+t)\) is
+\(\diag(1,1,c)\).
+
+At \(c=0\), direct multiplication in this basis gives
+\[
+ [u,xux^{-1}]=Q((-4,4i)) .
+\]
+The word lies in \(N\). Conjugating by \(B,T\) acts on rows by
+\(\diag(i,1),\diag(1,i)\), respectively. Taking differences isolates
+each entry. Each isolated entry is a unit since \(4\) and \(1-i\)
+are units, and a further conjugation multiplies that entry by \(i\).
+Thus these rows span \(\mathcal A^{1\times2}\) over \(\Z_p\). On the fixed tests an
+exponent \(6p^a\) kills \(x\) for sufficiently large \(a\). Indeed
+the residue orders divide \(p,2,3\) respectively, with \(p\)-group
+reduction kernels. At \(i\), \(x^2\) acts by \(-I_2\) on the
+quotient by the radical, so \(x^{6p^a}\) does too. Commuting on the
+left with this power multiplies each row by \(-2\) and kills the
+fixed tests. Thus all translations are available in the closure
+with those tests trivial.
+
+At level \(c^n\), \(n\ge1\), the form and determinant force a
+leading matrix of the shape
+\[
+ \begin{pmatrix}D&0\\r&-\tr D\end{pmatrix},\qquad D^*=-D .
+\]
+Suppose every pure row at level \(n-1\) is available, interpreting
+level zero as translations. Take such a lift \(U\) of \(r\) and a
+lift \(W\) of \(Q(v)\). In \(U\) the lower row starts with
+\(c^{n-1}r\) in the first two positions, and both diagonal blocks
+are identity modulo \(c^n\). Orthogonality to the last column gives
+upper right columns
+\(-c^n r^*+O(c^{n+1})\) and \(-c v^*+O(c^2)\) in \(U,W\).
+Thus \(UW-WU\) vanishes modulo \(c^n\). Its upper blocks at
+degree \(n\) are \(v^*r-r^*v\) and zero, unchanged on right
+multiplication by \((WU)^{-1}\). This yields the upper block of
+the commutator. Taking \(v=e_j^{\mathsf T}\), \(r=i e_j^{\mathsf T}\)
+gives \(2i E_{jj}\), and taking different positions with arbitrary
+coefficients yields all off-diagonal pairs. Hence every \(D\) occurs.
+Conjugating a correction by a lift of \(Q(v)\) and subtracting the
+original coefficient changes only the lower row, by
+\(v(D+\tr(D)I_2)\). With \(D=\diag(i,-i)\) we get every pure row,
+completing the induction. All operations preserve triviality on
+the fixed tests.
+\end{proof}
+
+After matching the first three orders by a word of \(N\), the
+residual at \(i\) is still a translation. Lemma~\ref{lem:smallfour}
+therefore finishes the odd primes.
+
+\subsection{The collision at two}
+The points \(1,-1,i,-i\) reduce to \(1\) in characteristic two.
+We retain vanishing factors at all four points over \(\Z_2[[s]]\)
+and use the invariant parameter \(\lambda=s^2/t\) to treat two
+successive Taylor coefficients together. Put
+\[
+ v_0=1+t,\quad g_0=1+t+t^2,\quad d=\frac{v_0(1+t^2)}{g_0},
+ \qquad O=\begin{pmatrix}1&0&1/g_0\\0&1&v_0/g_0\\0&0&1\end{pmatrix}.
+\]
+Then \(O^*GO=\diag(J,d)\) where \(J\) is the upper left
+\(2\times2\) block of \(G\), with unit determinant \(g_0\).
+Use this basis throughout the calculation at \((2,s)\).
+
+Consider the module of matrices
+\begin{equation}\label{eq:smallmodule}
+ \mathcal L=
+ \left\{v_0\begin{pmatrix}d U J&d q\\R J&d z_0\end{pmatrix}\right\},
+\end{equation}
+where \(U,q,R,z_0\) are arbitrary series of the indicated sizes.
+It is a two-sided ideal in the algebra of integral block matrices
+with upper right column divisible by \(d\), by block multiplication.
+This algebra contains all braid matrices and their inverses. Indeed
+\(I-M(\sigma_j)=e_j G_{j,\bullet}\) in the original basis and
+\(GO=(O^*)^{-1}\diag(J,d)\). The inverse generator differs from
+\(I\) by a Laurent unit times the same rank-one operator. Moreover
+\((M(\sigma_j)^2-I)/s=e_jG_{j,\bullet}\) before the basis change,
+so the algebra contains these divided differences as well.
+
+We have \(H\in I+\lambda\mathcal L\). Its difference from \(I\)
+vanishes to order two at \(1\) and \(-1\). At the fourth roots
+only the lower left row can be nonzero since the last basis vector
+spans the radical and \(H\) is a translation. Thus the other three
+blocks are divisible by \(s^2v_0^2(1+t^2)\), and the row by
+\(s^2v_0\). To see the integrality, clear powers of \(g_0\) and
+Laurent units, which are nonzero at these points. Vanishing at
+the distinct roots in characteristic zero gives divisibility by
+the monic product over \(\Z\) by polynomial division. This uses
+no separation of the roots over \(\Z_2\).
+
+\begin{lemma}\label{lem:smalltwo}
+At \((2,s)\) the closure of \(N\) contains every determinant-one
+isometry in \(I+\lambda\mathcal L\).
+\end{lemma}
+
+\begin{proof}
+We first describe the layer at \(n\ge1\). Write an isometry at
+this level as \(I+\lambda^n X\), with \(X\) as in
+\eqref{eq:smallmodule}. Its coefficient \(X\bmod\lambda\mathcal L\)
+is additive under multiplication. Modulo \(s^2\) its entries
+satisfy
+\begin{equation}\label{eq:smallcoords}
+ U+t^{-3}U^*=0,\qquad q=-t^{-2}R^*,\qquad z_0=-\tr(UJ).
+\end{equation}
+For the first two equations divide the upper blocks of the form
+identity by \(\lambda^n v_0d\) using
+\(J^*=J/t,\ \bar d=d/t,\ \bar v_0=v_0/t\). The quadratic terms
+after division are still divisible by \(\lambda^n\), since the
+contribution of the lower row to the form carries \(d\).
+The determinant gives the last equation after the same division,
+as each minor of \(X\) of size at least two contains \(v_0d\).
+All cancellations precede reduction modulo two. In particular
+\(2U_{jj}(1)=0\) gives \(U_{jj}(1)=0\) in \(\Z_2\).
+Write \([k]\) after an entry for its coefficient of \(s^k\).
+The layer is determined by the eight coordinates
+\begin{equation}\label{eq:smalleight}
+ U_{11}[1],\ U_{22}[1],\ U_{12}[0],\ U_{12}[1],\
+ R_1[0],\ R_2[0],\ R_1[1],\ R_2[1].
+\end{equation}
+Indeed \(U_{21}\) is determined by \(U_{12}\) via
+\eqref{eq:smallcoords}. The reconstruction is integral and linear,
+so these coordinates modulo two determine \(X\) modulo
+\(2\mathcal L+\lambda\mathcal L\) as well. The coordinate map
+is continuous on this level. In fact the parametrization by the
+series in \eqref{eq:smallmodule}, including multiplication by
+\(\lambda^n\), is a continuous injection from a compact space
+into a Hausdorff space, hence a homeomorphism onto its image.
+
+For \(L\in\{A^2,B^2,C^2\}\) define
+\(\Delta_L X=LXL^{-1}-X\). The divided differences above imply
+\(\Delta_L(\mathcal L)\subseteq s\mathcal L\). The exact identity
+\[
+ [L,I+Y]-I=(\Delta_L Y)(I+Y)^{-1}
+\]
+shows that taking commutators first with \(L\), then with another
+such \(L'\), sends level \(n\) to level \(n+1\) by the linear map
+\begin{equation}\label{eq:smallstep}
+ X\longmapsto \lambda^{-1}\Delta_{L'}\Delta_L X
+                           \pmod{\lambda\mathcal L}.
+\end{equation}
+In fact the first commutator with \(Y=\lambda^nX\) incurs an error
+in \(s\lambda^{2n}\mathcal L\) beyond its linear term. After the
+second, the error is in
+\(s^2\lambda^{2n}\mathcal L\subseteq\lambda^{n+2}\mathcal L\).
+Here the inverse series converge at positive depth.
+The maps in \eqref{eq:smallstep} are independent of \(n\).
+
+We give two sets of eight words to initialize the induction. In the
+table, \(\mathtt v,\mathtt w\) stand for \(v_x,v_y\).
+Read prefixes from right to left, with \(\mathtt A,\mathtt B,\mathtt C\)
+taking a commutator on the left with \(A^2,B^2,C^2\), respectively,
+and \(\mathtt x,\mathtt y\) with \(x,y\) themselves. For example
+\(\mathtt{Ayw}\) means \([A^2,[y,v_y]]\). The strings of digits are
+the coordinates \eqref{eq:smalleight} modulo two, in order.
+\[
+\begin{array}{cccc}
+\toprule
+\text{Level 1}&\text{Coordinates}&\text{Level 2}&\text{Coordinates}\\
+\midrule
+ \mathtt{Av}  &\mathtt{10010010}&\mathtt{AABv}&\mathtt{00000010}\\
+ \mathtt{Aw}  &\mathtt{00111000}&\mathtt{ABAw}&\mathtt{00001000}\\
+ \mathtt{Bv}  &\mathtt{00110101}&\mathtt{ACBv}&\mathtt{10010000}\\
+ \mathtt{Cw}  &\mathtt{10011011}&\mathtt{BAAw}&\mathtt{00000001}\\
+ \mathtt{Ayw} &\mathtt{00000010}&\mathtt{BABv}&\mathtt{00000101}\\
+ \mathtt{Bxv} &\mathtt{00000001}&\mathtt{BCBv}&\mathtt{01010101}\\
+ \mathtt{Bxw} &\mathtt{01010000}&\mathtt{CBAv}&\mathtt{00010010}\\
+ \mathtt{Cxw} &\mathtt{10000010}&\mathtt{CBAw}&\mathtt{00101001}\\
+\bottomrule
+\end{array}
+\]
+
+First verify these depths integrally. Both \(v_x,v_y\) are identity
+at \(1,-1\). Their derivatives at \(-1\) in \eqref{eq:smallminus}
+have just a lower left row in the \(O\) basis. At the fourth roots
+both words are translations. Monic division as above therefore gives
+\(v_x,v_y\in I+s\mathcal L\). Commutators with \(x,y\) preserve
+this condition by the ideal property, and each capital prefix
+gains a power of \(s\). All words stay in \(N\) by normality.
+
+The table can now be computed in \(\F_2[s]/s^{10}\), where
+\(v_0=s\) and \(v_0d=s^4/g_0\). For a level \(n\) word \(b\)
+in the original basis form
+\[
+ t^n O^{-1}(b-I)O\diag(J^{-1},1).
+\]
+In its first two columns, multiply the top block by \(g_0\) and
+read the two coefficients starting at degree \(2n+4\) for \(U\).
+Read the lower row starting at degree \(2n+1\) for \(R\).
+The highest degree needed is nine.
+
+\paragraph{One transition in the table.}
+For \(\mathtt{Av}=[A^2,[x,u]]\), the two upper coefficients
+after multiplication by \(g_0\) are zero in degree six and
+\(\left(\begin{smallmatrix}1&1\\1&0\end{smallmatrix}\right)\)
+in degree seven. The lower coefficients in degrees three and four
+are \((0,0)\) and \((1,0)\). Hence
+\[
+ U=sU_1,\quad R=sR_1\pmod{(2,s^2)},\qquad
+ U_1=\begin{pmatrix}1&1\\1&0\end{pmatrix},\qquad R_1=(1,0).
+\]
+This gives \(\mathtt{10010010}\). To see the transition to
+\(\mathtt{CBAv}\), write \(J_0=J(1)\bmod 2\), the matrix interchanging
+the two coordinates. For a capital prefix corresponding to
+\(\sigma_j^2\), write \(O^{-1}e_j=\binom{a}{b}\) in blocks, with \(a\)
+a column and \(b\) a scalar. The divided difference of this generator square is
+\(E=(L-I)/s=\binom{a}{b}(a^*J,b^*d)\) in this basis. Since
+\(\Delta_L X/s=(EX-XE)L^{-1}\), the effect of this divided
+operation on \(U_1,R_1\) is
+\[
+ (U_1,R_1)\longmapsto
+ (aa^T J_0U_1+U_1J_0aa^T+b(aR_1+R_1^Ta^T),\ R_1J_0aa^T),
+\]
+with \(a,b\) now evaluated at \(s=0\) modulo two. Indeed one cancels
+the factors of \eqref{eq:smallmodule} before evaluation, then uses
+\(d(1)=0\bmod 2\), \(q[1]=R_1^T\bmod 2\) and vanishing constant
+coefficients. In \eqref{eq:smallstep} the two divisions by \(s\)
+leave an extra factor \(t\), immaterial here. First
+\((a,b)=(e_2,0)\) for \(\mathtt B\) gives \((J_0,(0,1))\).
+Then \((a,b)=(e_1,1)\) for \(\mathtt C\) gives \((J_0,(1,0))\),
+hence the level-two row \(\mathtt{00010010}\).
+
+Both binary matrices have determinant one in \(\F_2\). Moreover
+each level-two word is obtained from a level-one word by two capital
+prefixes. Hence the images of the maps \eqref{eq:smallstep} together
+span all eight coordinates modulo two. Whenever the coordinates
+are full modulo two at one level, those same maps give full rank
+at the next. At each level eight lifts with odd determinant span
+\(\Z_2^8\) in the closed additive image. By \eqref{eq:smallcoords}
+matching these coordinates improves the residual by one full level.
+Iterating proves the lemma.
+\end{proof}
+
+\begin{proof}[Conclusion of the proof of Proposition~\ref{prop:small}]
+At two, match all tests at \((2,s)\) by Lemma~\ref{lem:smalltwo}.
+The remaining point is \((2,\rho)\), where the residual is
+\(I\bmod P\) since \(H\) and every element of \(N\) are \(I\bmod\rho\).
+By Lemma~\ref{lem:smallP} each \(P^n\) layer fills
+\(\mathcal E_2^\rho\). We must do this while keeping the tests at
+\((2,s)\) fixed.
+
+Choose \(a\) so large that \(x^{2^a},y^{2^a}\) are trivial on the
+fixed tests, possible since their residues are involutions.
+Commuting on the left with these powers kills the fixed tests
+and acts on leading coefficients by the corresponding conjugation
+differences. Modulo two at \(\rho\), the two adjoint actions commute
+and have order dividing three since \(xy=t^2yx\) and
+\(x^3=y^3=I\) there. Their joint fixed space on traceless matrices
+over \(\F_4\) is zero. Indeed \(x\) has three distinct eigenvalues
+\(1,t,t^{-1}\) and \(y\) cycles its eigenlines. Every matrix commuting with
+both is therefore scalar, and a traceless scalar is zero. Taking the
+indicated powers preserves the fixed space.
+
+The reduction \(\mathcal E_2^\rho/2\mathcal E_2^\rho\) embeds in
+these traceless matrices, since the lattice is a kernel of integral
+linear equations with torsion-free codomain. It is stable under both
+actions. Averaging over the odd-order group they generate projects
+onto the zero fixed space. Hence the two conjugation differences
+span the layer modulo two, since the group acts trivially on the
+quotient by the sum of their images. Full rank lifts over \(\Z_2\)
+as before. Successive corrections at \(\rho\) thus preserve the
+fixed tests. Together with the odd-prime argument and coprimality
+across primes this proves the proposition.
+\end{proof}

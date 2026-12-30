@@ -1,0 +1,858 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[hmargin=1.18in,vmargin=1.02in]{geometry}
+\usepackage{amssymb,mathtools,booktabs,tikz}
+\usepackage[expansion=false]{microtype}
+\usepackage{xcolor}
+\definecolor{ink}{RGB}{19,67,103}
+\definecolor{rust}{RGB}{158,65,21}
+\usepackage[colorlinks=true,allcolors=ink]{hyperref}
+\hypersetup{pdftitle={Infinite index and congruence approximation for the four-strand Burau image},pdfauthor={Roy van Rijn}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\C}{\mathbb C}
+\newcommand{\F}{\mathbb F}
+\DeclareMathOperator{\GL}{GL}
+\DeclareMathOperator{\SL}{SL}
+\DeclareMathOperator{\SU}{SU}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\diag}{diag}
+\DeclareMathOperator{\ord}{ord}
+\DeclareMathOperator{\PGL}{PGL}
+\title[The four-strand Burau image]{Infinite index and congruence approximation\\
+for the four-strand Burau image}
+\author{Roy van Rijn}
+\subjclass[2020]{20F36, 20H25, 20E05}
+\keywords{Burau representation, braid group, unitary group, congruence closure, free subgroup}
+
+\begin{document}
+\begin{abstract}
+The four-strand Burau image has infinite index in both of Salter's
+unitary targets modulo their centres. We construct a free subgroup of
+rank four that embeds in the central quotient and meets the braid
+image there only in the identity. Nevertheless, for any finite list
+of finite quotients of the Laurent polynomial ring and any prescribed
+Taylor order at \(t=1\), an injective homomorphism into the braid
+image agrees with the inclusion on every word in all these tests.
+We detect nonmembership by comparing two projective three-strand
+representations at roots of unity. The approximation uses the kernel
+of the fold from four strands to three and works with integral Taylor
+coefficients. Neither result assumes faithfulness.
+\end{abstract}
+\maketitle
+
+\section{The question and the two results}
+
+How much of a braid can one recognize from the entries of its Burau
+matrix? The unreduced matrix fixes a specified vector, preserves a
+Hermitian form and becomes a permutation matrix at \(t=1\).
+Let \(\Gamma\) be the group defined by these three conditions over
+\(\Lambda=\Z[t,t^{-1}]\), and let \(\Gamma'\) be its restriction to
+the orthogonal complement of the fixed vector. Salter
+\cite[Question~1.1]{S} asked whether the braid maps to the
+quotients of these groups by their respective centres are surjective.
+
+We answer the question for four strands. Write \(M\) for reduced
+Burau and \(\mathcal B=M(B_4)\). We identify \(\Gamma\) with
+\(\Gamma'\) by restriction in Section~\ref{sec:target}. The integral
+condition for reversing this identification will matter twice.
+
+\begin{theorem}\label{thm:index}
+In each of Salter's four-strand targets there is an explicit free
+subgroup \(\mathcal F\) of rank four which embeds in the central
+quotient and there intersects the braid image trivially. In
+particular, the image has infinite index in both central quotients.
+
+For each of the two matrices \(D_*,M_*\) of \eqref{eq:construction},
+the integer powers represent distinct left cosets and distinct right
+cosets of the braid image. Even the nonnegative powers represent
+distinct double cosets. These statements hold before and after the
+central quotient.
+\end{theorem}
+
+Write \(A,B,C\) for the consecutive Artin generators and also for
+their matrices. The \emph{fold} \(B_4\to B_3\) identifies \(C\)
+with \(A\) and retains the first two generators. Let \(K\) be its
+kernel and \(N=[K,[K,K]]\). The same four generators that distinguish
+cosets in Theorem~\ref{thm:index} admit the following approximation.
+
+\begin{theorem}\label{thm:approx}
+For every finite list of finite-index ideals \(I_1,\ldots,I_m\) of
+\(\Lambda\) and every \(r\ge1\) there is an injective homomorphism
+\(\varphi:\mathcal F\to M(N)\) such that, for every \(g\in\mathcal F\),
+\[
+ \varphi(g)\equiv g\pmod{I_\nu}\quad(1\le\nu\le m),
+ \qquad
+ \varphi(g)\equiv g\pmod{(t-1)^r}.
+\]
+The same congruences hold for the unreduced lifts using the same braids.
+\end{theorem}
+
+Thus the closure of \(M(N)\) contains a free group whose distinct
+elements occupy distinct braid cosets. Once the tests have been
+chosen, a single choice of four braids works for every word. The
+choice can depend on the tests. Even the single test modulo
+\((t-1)^r\) retains \(r\) \emph{integer} coefficients per entry.
+
+\subsection*{Two ways to fold}
+Here is the obstruction in its simplest form. At \(t=-1\) a
+two-dimensional quotient remembers the fold projectively. On braids we
+can recover the same projective fold at another parameter by first
+specializing there and then folding a braid realizing that specialization.
+Dlugie's kernel theorem makes this second operation well defined at
+two particular roots of unity.
+
+We build an integral isometry \(W_0\) which is the identity at
+\(-1\), but at either of the other parameters is a braid whose fold
+is a nontrivial rotation \(P\). This alone answers the surjectivity
+question. A carefully chosen braid conjugates \(P\) to a rotation
+whose centre is far enough from that of \(P\) for the two rotations
+to generate a free product. At order ten the two cyclic factors have order five.
+Four conjugates of the commutator of \(W_0\) with this braid then give four free generators.
+Sections~\ref{sec:target}--\ref{sec:disk} complete this proof
+independently of the approximation theorem.
+
+\subsection*{Why congruences miss the obstruction}
+In finite rings one must match local conditions simultaneously.
+We first remove an explicit braid word which fits the commutator at
+several roots to first order \emph{over the integers}. This retains
+common divisibility conditions when roots coalesce modulo a prime.
+At 2, for instance, \(1,-1\) and the fourth roots of unity all
+reduce to the same point. Two commutator operations there propagate
+a calculation in two successive Taylor degrees to arbitrary depth.
+For large orders we show that the finite images are perfect and
+recover the parameter orbit from conjugation by one braid generator.
+This rules out unwanted identifications between simple quotients.
+
+These steps give one braid approximating \(D_*\). We recover integral
+Taylor coefficients by induction through additive lattices. Then we
+alter the approximant by words invisible to all the prescribed tests.
+At an auxiliary real parameter these words have rank-one limits,
+allowing a second ping-pong argument, this time \emph{inside} the braid image.
+
+\subsection*{Relation to earlier results}
+Lee \cite[Theorems~1.1 and~1.2]{L} gives four-strand counterexamples
+assuming faithfulness of Burau, including one commuting with a
+standard generator. The Main Theorem of the preprint of Bharathram,
+Birman and Brendle \cite{BBB} states this faithfulness. Combining the
+two results would already give nonsurjectivity. Our proof uses neither
+result and gives free subgroups and double-coset separation.
+Salter \cite[Theorem~A and Corollary~B]{S} proves density for the
+\((t-1)\)-adic topology for at least five strands.
+Theorem~\ref{thm:approx} concerns a specified subgroup at four
+strands, keeps the fold trivial and includes arbitrary finite ring
+tests. Density in the whole four-strand target remains a separate
+question.
+
+\section{The integral target and its centre}\label{sec:target}
+
+A bar sends \(t\) to \(t^{-1}\), and a star is conjugate transpose.
+In Salter's convention \cite[Definitions~2.1, 2.3 and 2.5]{S}
+the generator block is
+\(\left(\begin{smallmatrix}1-t&1\\t&0\end{smallmatrix}\right)\).
+Write \(v_0=(1,t,t^2,t^3)^T\), \(v=tv_0\), \(\mathbf1=(1,1,1,1)^T\),
+and let \(J\) have diagonal 1, lower entries \(-t\) and upper
+entries \(-t^{-1}\). The target is
+\[
+ \Gamma=\{X\in\mathrm{GL}_4(\Lambda):
+       Xv=v,\ X^*JX=J,\ X(1)\text{ is a permutation matrix}\}.
+\]
+The reduced target \(\Gamma'\) is its restriction image on
+\(v^\perp\). Since \(Jv_0=-t(1+t)\mathbf1\), this lattice is
+\(\ker\mathbf1^T\), and \(\mathbf1^T X=\mathbf1^T\) follows as well.
+
+In Lee's convention \cite[Definition~2.1 and Question~2.2]{L}
+the block is transposed. Set \(H_0=\operatorname{diag}(1,t,t^2,t^3)\).
+Then \(L=H_0^{-1}XH_0\) gives that block on the \emph{same braid word}.
+The conditions are
+\[
+ L\mathbf1=\mathbf1,\quad v^TL=v^T,\quad
+ \bar L J L^T=J,\quad L(1)\text{ a permutation matrix}.
+\]
+Indeed \(H_0^*=H_0^{-1}\) and direct multiplication gives
+\(J^T H_0^{-1}JH_0=(1+t)(1+t^{-1})I_4\). Inverting and transposing
+\(L^*(H_0^{-1}JH_0)L=H_0^{-1}JH_0\) over \(\mathbb Q(t)\) gives exactly
+the displayed form identity, reversibly. The conjugation itself
+is integral. Transposing every matrix instead would reverse products.
+
+Let \(R\) have columns \(e_j-e_{j+1}\) for \(1\le j\le3\).
+These form a basis of \(v^\perp\). In Lee's convention use
+\(tH_0^{-1}R\), a basis of \(\ker v^T\). In either basis the three restrictions are
+\[
+       I-e_jG_{j,\bullet},\qquad
+       G=\begin{pmatrix}1+t&-1&0\\-t&1+t&-1\\0&-t&1+t\end{pmatrix},
+       \qquad R^*JR=(1+t^{-1})G .
+\]
+Write \(G_j\) for row \(j\) of \(G\). A \emph{Laurent isometry}
+is a matrix \(D\in\GL_3(\Lambda)\) satisfying \(D^*GD=G\).
+
+\subsection{Which isometries lift?}
+Restriction is injective since \([R,v_0]\) has determinant
+\(h=1+t+t^2+t^3\ne0\). This only splits the space over the
+fraction field. To see the integral condition, write
+\[
+      \eta=(1,1+t,1+t+t^2)^T,\qquad
+      R\eta=v_0-he_4,\qquad G\eta=h e_3 .
+\]
+For \(D\in\mathrm{GL}_3(\Lambda)\) preserving \(G\), the unique
+rational lift fixing \(v_0\) is
+\[
+       \widehat D=[R,v_0]\operatorname{diag}(D,1)[R,v_0]^{-1}.
+\]
+It preserves \(J\) by orthogonality. In the unimodular basis
+\([R,e_4]\) the last column is determined by
+\[
+         \widehat D e_4=e_4+R(\eta-D\eta)/h.
+\]
+Thus integrality is equivalent to \(D\eta\equiv\eta\bmod h\).
+The determinant is already a unit. The permutation condition
+at 1 still has to be checked.
+
+\subsection{The centres}
+
+A central element of \(\Gamma'\) commutes with \(A,B,C\), hence
+preserves the three \((-t)\)-eigenlines \(\Lambda e_j\). The
+adjacent nonzero entries force the three diagonal entries to
+coincide. A scalar \(\lambda I_3\) has \(\lambda=\pm t^n\) and
+its lift is integral only if \(h\mid 1-\lambda\) by the first
+entry of \(\eta\). At \(i\) this forces \(n\) even, at \(-1\)
+the sign must then be positive, and at \(i\) again \(4\mid n\).
+Conversely \((ABC)^4=t^4 I_3\). Therefore
+\[
+       Z(\Gamma')=\langle t^4 I_3\rangle,\qquad
+       Z(\Gamma)=\langle\widehat{t^4 I_3}\rangle .
+\]
+Both are contained in the respective braid images. In particular
+passing to either central quotient changes none of the coset or
+double-coset comparisons. A scalar isometry such as \(tI_3\) need not
+belong to the restriction image specified by \cite[Definition~2.5]{S}.
+
+\subsection{A reflection in the target}
+The construction uses a vector whose norm for \(G\) is \(1+t\),
+the same as that of each standard basis vector. This gives another
+isometry of the same rank-one form as a braid generator.
+
+Use \([g,h]=ghg^{-1}h^{-1}\). Put
+\begin{equation}\label{eq:construction}
+ \begin{gathered}
+ c=t+t^{-1},\quad f=(1,1,1)^T,\quad g=(t,t-1,-1)^T,\\
+ p=(1-c)f+(t^{-1}-1)g,\qquad U=I-p p^*G,\\
+ x=CA^{-1},\quad T=x^{-1}Bx,\quad W_0=B^{-14}T^{-35}U,\qquad
+ L_0=AB^4 CB^{-4},\\
+ M_*=W_0L_0W_0^{-1},\qquad D_*=[W_0,L_0]=M_*L_0^{-1},
+ \\
+ D_j=B^{-48j}D_* B^{48j}\quad (0\le j\le3),\qquad
+ \mathcal F=\langle D_0,D_1,D_2,D_3\rangle .
+ \end{gathered}
+\end{equation}
+In fact \(S=[e_2,f,g]\) satisfies
+\(S^*GS=(1+t)\operatorname{diag}(1,1,c)\), and
+\((1-c)^2+c(t-1)(t^{-1}-1)=1\). Hence \(p^*Gp=1+t\),
+\(U^*GU=G\) and \(\det U=-t\). The form calculation follows
+also from \(G^*=t^{-1}G\). Since \(G\eta=h e_3\), we have
+\(U\eta-\eta=-h p\bar p_3\). Moreover \(x f=e_2\), so
+\(T=I-ff^*G\) and \(p(1)=-f\) gives \(U(1)=T(1)\).
+The lifts thus agree at \(1\) since \(h(1)=4\ne0\). This proves
+\(U\in\Gamma'\) and puts \(W_0,M_*,D_j\) in the target without
+using approximation.
+
+To identify the matrices and compute their specializations, set
+\[
+ Y=\diag(-t,1),\quad E=\operatorname{diag}(1,-1),\quad
+ Z=\begin{pmatrix}1-c&-c(t-1)\\1-t^{-1}&c-1\end{pmatrix},
+ \qquad \Delta=(ACB)^2.
+\]
+Multiplication gives
+\[
+ \begin{aligned}
+ BS&=S\operatorname{diag}(-t,I_2),&
+ TS&=S\operatorname{diag}(1,Y),\\
+ \Delta S&=t^2 S\operatorname{diag}(-1,Z),&
+ US&=S\operatorname{diag}(1,EZYZE).
+ \end{aligned}
+\]
+In particular \(W_0\) commutes with \(B\), and we will also use
+\(W=(-t)^{14}W_0\) in a calculation modulo a polynomial.
+The scalar cancels in conjugations, but it matters for
+membership in the target. At \(t=i\) it equals \(-1\), so
+\(W\) fails the integral lift condition.
+
+At \(1\) we have \(W_0(1)=I\) since \(B(1),T(1)\) are involutions.
+At \(-1\) set \(a_0=(1,0,-1)\). Then \(B,T,U\) specialize to
+\(I-e_2a_0,\ I-fa_0,\ I-7(5,7,5)^T a_0\), respectively.
+All cross products of the subtracted terms vanish. Since
+\(14e_2+35f=7(5,7,5)^T\), also \(W_0(-1)=I\). This avoids
+inverting the singular \(S(-1)\).
+
+\section{Two projective folds}\label{sec:fold}
+Throughout Sections~\ref{sec:fold} and~\ref{sec:disk}, \(d\) denotes the order of \(-t\).
+The projective comparison is made on the subgroup generated by
+the braid image and one extra matrix.
+
+Fix \(d=10\) or \(18\), \(q=\exp(2\pi i/d)\), \(t_d=-q\).
+The folded two-dimensional generators at a variable \(t\) are
+\[
+ a=\begin{pmatrix}-t&1\\0&1\end{pmatrix},\qquad
+ b=\begin{pmatrix}1&0\\t&-t\end{pmatrix}.
+\]
+On \(\mathcal E=\langle M(B_4), W_0\rangle\) we construct
+homomorphisms \(\alpha_d,\beta_d\) to \(\mathrm{PGL}_2(\mathbb C)\)
+agreeing on every braid matrix.
+
+\subsection{Recovering the projective fold at minus one}
+At \(-1\), the projection \((z_1,z_2,z_3)\mapsto(z_1-z_3,z_2)\)
+  intertwines \(A,B,C\) with \(a,b,a\). The induced projective
+  action of \(\mathcal E\) is in the image of \(B_3\) because
+  \(W_0(-1)=I\). Choose any three-braid giving that projective
+  matrix and evaluate its projective Burau matrix at \(t_d\).
+  This defines \(\alpha_d\). Indeed, modulo the central element
+  \((ab)^3\), write \(s=aba,\ z=ab\) with \(s^2=z^3=1\).
+  After cyclic reduction, any word left is a single letter or a
+  product of \(z^{-1}s=a,\ zs=b^{-1}\), up to cyclic permutation.
+  The letters are nonscalar at \(-1\), and a nonempty such product
+  of nonnegative elementary unipotents has a positive off-diagonal
+  entry. Thus only central powers give the identity projectively,
+  and \((ab)^3=t^3I\) for all parameters.
+
+\subsection{Folding after specialization at a root of unity}
+At \(t_d\), \(\det S=1+t_d\ne0\) and \(Y^{d/2}=-E\). Since
+  \(Z^2=I\), the formula for \(US\) gives an \emph{exact} lift
+  \[
+                 U(t_d)=(T^{d/2}\Delta T\Delta^{-1}T^{-d/2})(t_d).
+  \]
+  Thus every member of \(\mathcal E\) specializes to a braid
+  matrix. Fold any realizing braid, then evaluate projectively
+  at \(t_d\) to define \(\beta_d\).
+
+For well-definedness in the second step use
+Dlugie \cite[Theorem~1.3, Lemma~3.2 and \S5.1]{D}.
+His reduced generators agree with ours. For \(n=4\) the rows
+\((d,j,\ell)=(10,5,5),(18,3,9)\) put the \emph{linear} kernel
+in the normal closure of
+\[
+             A^d,\qquad ((AB)^3)^j,\qquad ((ABC)^4)^\ell ,
+\]
+where the latter two elements are powers of the three-strand and
+four-strand full twists. The first folds to the identity since
+\(a,b\) have distinct eigenvalues \(1,q\). The twists fold to
+scalars by \((ab)^3=t^3 I\) and \((aba)^4=t^6 I\).
+For order ten, Dlugie \cite[Remark~5.3]{D}
+distinguishes the fifth point among five equal curvatures.
+The mixed collision has full angle \(2\pi/5\). For order
+eighteen the curvatures are \(2\pi(4,4,4,4,2)/9\) and the
+mixed angle is \(2\pi/3\). Thus the kernel comparison applies
+in both cases. No projective kernel formula is needed.
+
+\subsection{The discrepancy}
+Both maps kill the centre computed above. With projective
+notation at \(t_d\), put \(P=b^{-48}\) and \(L=ab^4ab^{-4}\).
+The lift of \(U\) folds projectively to \(b\), since \(T\)
+folds to \(b\) and \(\Delta\) to \((a^2b)^2=t^3I\).
+Consequently
+\[
+\begin{array}{c|ccc}
+ &W_0&M_*&D_*\\ \hline
+ \alpha_d &1& L&1\\
+ \beta_d  &P& PLP^{-1}&P Q^{-1}
+\end{array}
+\qquad Q=LPL^{-1}.
+\]
+As \(P\ne1\), \(W_0\) already gives a counterexample commuting
+with a standard generator. Conjugation by a braid can change
+that generator to \(C\).
+
+\section{Separating the braid cosets}\label{sec:disk}
+
+Funar and Kohno \cite[Definition~3.1 and Proposition~3.4]{FK}
+describe the projective group of the squared three-braid
+generators for \(q=\exp(2\pi i/d)\), even \(d\ge8\), by rotations
+in a triangle of angles \(2\pi/d\). Here the relevant rotations
+are \(P\) and its \emph{conjugate} \(Q\). We check their separation
+directly. We do not use a presentation of the full linear image
+(see \cite[\S5.2]{D}
+for the correction at multiples of three).
+
+Set \(X=q+q^{-1}\), so
+\(3/2<(1+\sqrt5)/2\le X<2\). The upper \(2\times2\) block of
+\(G/(1+t)\) is a Hermitian form preserved by \(a,b\).
+The \(b\)-eigenvectors \(e_2\) and \((1,t/(1+t))^T\) are
+orthogonal with norms squared \(1\) and \(-(X-1)/(2-X)\).
+Normalize the latter to norm squared \(-1\). In this basis
+positive lines \([1:z]\) give the unit disk, \(b\) acts by
+\(z\mapsto q^{-1}z\), and \(P\) has order
+\[
+             k=d/\gcd(d,48)=5\ \text{or}\ 3
+\]
+respectively. The centre of \(Q\) is \(L(0)\). In the original
+basis \(L_{12}=(t-1)/t^2\), so the squared modulus of the
+negative coordinate of \(Le_2\) in the normalized basis is
+\[
+        m^2=|L_{12}|^2\frac{X-1}{2-X}
+            =\frac{(2+X)(X-1)}{2-X}>\frac72 .
+\]
+The positive coordinate has squared modulus \(1+m^2\).
+Rotating the disk we may take \(L(0)=\rho>0\), where
+\[
+     \rho^2=\frac{m^2}{1+m^2}>\frac79>\frac34,\qquad
+     \rho>\cos(\pi/k).
+\]
+
+\subsection{Ping-pong in the disk} The disk involution
+\(I_\rho(z)=(\rho-z)/(1-\rho z)\) exchanges \(0,\rho\).
+The closed half of the open disk with \(|z|\ge|I_\rho(z)|\)
+satisfies
+\[
+       2\operatorname{Re}z\ge\rho(1+|z|^2).
+\]
+For a point in this half,
+\(\cos(\arg z)\ge\rho(1+|z|^2)/(2|z|)>\cos(\pi/k)\).
+Thus it lies in \(|\arg z|<\pi/k\), as illustrated in
+Figure~\ref{fig:disk}. Every nontrivial power of
+\(P\) sends this half into the strict opposite half. Conjugating
+by \(I_\rho\) shows the reverse property for \(Q\), since a disk
+automorphism fixing zero is a rotation. Start on the bisector
+\(|z|=|I_\rho(z)|\), which meets the real interval \((0,\rho)\).
+Every nonempty alternating product of nontrivial powers takes
+this point off the bisector. Hence \(\langle P,Q\rangle=C_k*C_k\).
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=1.72]
+ \pgfmathsetmacro{\xx}{2*cos(36)}
+ \pgfmathsetmacro{\mm}{(2+\xx)*(\xx-1)/(2-\xx)}
+ \pgfmathsetmacro{\rr}{sqrt(\mm/(1+\mm))}
+ \pgfmathsetmacro{\rad}{sqrt(1/\mm)}
+ \begin{scope}
+  \clip (0,0) circle (1);
+  \filldraw[fill=ink!19,draw=ink,thick] (1/\rr,0) circle (\rad);
+  \foreach \a in {72,144,216,288}{
+   \begin{scope}[rotate=\a]
+    \filldraw[fill=rust!10,draw=rust,thick] (1/\rr,0) circle (\rad);
+   \end{scope}
+  }
+ \end{scope}
+ \draw[thin] (0,0) circle (1);
+ \draw[ink,dashed] (36:1)--(0,0)--(-36:1);
+ \fill (0,0) circle (.026) node[left] {\small \(0\)};
+ \fill[ink] (\rr,0) circle (.026) node[right=5pt] {\small \(\rho\)};
+ \draw[->,rust,thick] (0.50,0) arc(0:-72:0.50);
+ \node at (-0.21,-.47) [rust] {\small \(P\)};
+ \node at (1.45,.57) [ink,right] {\small \(\lvert z\rvert\ge\lvert I_\rho(z)\rvert\)};
+ \draw[ink] (.85,.21)--(1.31,.57)--(1.46,.57);
+ \node at (1.45,-.57) [rust,right] {\small image under \(P\)};
+ \draw[rust] (.39,-.78)--(1.30,-.57)--(1.46,-.57);
+\end{tikzpicture}
+\caption{At \(d=10\) the half containing \(\rho\) lies strictly
+inside a sector of angle \(2\pi/5\). Its images under the four nontrivial powers of \(P\) are disjoint from it. The dashed rays bound the sector.}
+\label{fig:disk}
+\end{figure}
+
+\subsection{The four generators}
+For \(0\le j\le k-2\), the images
+\[
+       \beta_d(D_j)=P^{j+1}Q^{-1}P^{-j}
+\]
+freely generate. Indeed in a freely reduced word on these letters
+and their inverses, two consecutive \(Q\)-powers can merge only
+when the intervening \(P\)-exponent vanishes modulo \(k\).
+For opposite signs this would require equal indices, an immediate
+cancellation. For two positive letters the index must decrease by
+one, and for two inverse letters it must increase by one. The index
+range disallows wraparound. Each merged run therefore has length
+at most \(k-1\) and survives in the free product.
+
+Order ten detects all four generators freely, and order eighteen
+independently detects the first two. Since \(\alpha_d(D_j)=1\),
+no nonempty reduced word can be a braid matrix even up to the
+centre. Distinct elements of \(\mathcal F\) represent different
+left and right cosets since \(g^{-1}h\) and \(gh^{-1}\) are nonidentity elements of \(\mathcal F\) whenever \(g\ne h\) in \(\mathcal F\).
+
+\subsection{Powers and double cosets}
+
+For \(g\in\mathcal E\) the conjugacy class of
+\(\beta_d(g)\alpha_d(g)^{-1}\) is constant on braid double cosets,
+since right multiplication cancels and left multiplication
+conjugates. The centre has already been absorbed into the braid
+image. For \(D_*^n\) the comparison is \([P,L]^n\).
+For \(M_*^n\) it is \([P,L^n]\). We show that both distinguish
+all \(|n|\), at either order.
+
+Use determinant-one lifts for \(L\) by setting \(L'=q^{-1}L\)
+in matrix notation. Multiplication in the original basis gives
+\[
+     \operatorname{tr}L'=-X(X^3+X^2-2X-1)<-2 .
+\]
+Indeed the bracket increases from \(13/8\) at \(X=3/2\).
+Write the two eigenvalues as \(-e^{\pm\tau}\), \(\tau>0\).
+In the normalized basis \(L'\in\mathrm{SU}(1,1)\), so its two
+off-diagonal entries have modulus \(m\). Diagonalization, or
+Cayley--Hamilton, gives the common modulus for \((L')^n\) as
+\(m|\sinh(n\tau)|/\sinh\tau\). For \(P=\operatorname{diag}(q^{-48},1)\)
+direct multiplication now gives
+\[
+  \operatorname{tr}[P,(L')^n]
+    =2+|1-q^{-48}|^2 m^2\,\frac{\sinh^2(n\tau)}{\sinh^2\tau}.
+\]
+In particular \([P,L']\) has determinant one and trace greater
+than two, so the trace of its \(n\)-th power also increases
+strictly with \(|n|\). Squared trace of a determinant-one lift
+is invariant under projective conjugacy. Thus the nonnegative
+powers give distinct double cosets. No nonzero power of either
+matrix belongs to the braid image, giving distinct one-sided
+cosets for all integer powers. This finishes the proof of Theorem~\ref{thm:index}.
+
+\section{Reducing finite approximation to local calculations}\label{sec:local}
+
+We turn to Theorem~\ref{thm:approx}. First we seek a single
+element of \(N\) matching \(D_*\) on any prescribed finite list of
+finite ring tests. Section~\ref{sec:small} treats the small orders
+of the residue of \(-t\) and Section~\ref{sec:large} handles all
+the remaining orders. We assemble the results in
+Section~\ref{sec:combine}.
+
+\subsection{The folding kernel}
+With \(x=CA^{-1}\) as before, put \(y=BxB^{-1}\) and \(u=[x,y]\).
+Then \(K=\langle x,y\rangle\). Indeed the quotient by the normal
+closure of \(x\) has the presentation of \(B_3\). Conjugation
+acts on the pair by
+\[
+ A:(x,y)\mapsto (x,x^{-1}y),\qquad
+ B:(x,y)\mapsto (y,yx^{-1}y).
+\]
+To see this, substitute \(C=xA\) in \(AC=CA\) and \(CBC=BCB\),
+then apply \(ABA=BAB\) by conjugation to \(x\).
+Each output pair generates the same subgroup, so this subgroup is
+normal, as \(C=xA\). In particular \([K,K]\) is generated by
+\(K\)-conjugates of \(u\). All words in \(K\) have determinant one
+under \(M\).
+
+\subsection{The initial congruence}
+Set
+\[
+ s=t-1,\qquad \rho=t^2-t+1,\qquad V=(t^2-1)\rho .
+\]
+At \(t=i\) a \emph{translation} is a matrix that fixes the radical
+of \(G(i)\) pointwise and acts trivially on the quotient. In the
+basis \(S(i)\) these are exactly
+\[
+ Q(r)=\begin{pmatrix} I_2&0\\r&1\end{pmatrix}
+ \quad\text{for two-entry rows }r .
+\]
+These definitions of \(\rho\) and \(Q\) are local to the
+approximation argument.
+
+We will use
+\[
+ x=\begin{pmatrix}-1/t&1/t&0\\0&1&0\\0&t&-t\end{pmatrix},
+ \qquad
+ y=\begin{pmatrix}0&-1/t^2&1/t^2\\0&-1/t&-t+1/t\\t&-1&1-t\end{pmatrix}.
+\]
+In particular \(x(-1),y(-1)\) are translations for the radical
+spanned by \(z=(1,0,1)^T\), with differences from the identity
+\(-z(0,1,0),-z(1,1,-1)\), respectively. Multiplication gives
+\(u\equiv t^2I\bmod V\), so \(N\) has trivial image modulo \(V\).
+At \(i\), all braid generators fix the radical pointwise by their
+rank-one formulas. On the quotient, \(x^2=y^2=-I_2\) and \(xy=-yx\).
+Thus the commutator subgroup acts by scalars on this quotient
+and \(N\) acts by translations. The quotient blocks of \(B,T,U\)
+are respectively \(\diag(-i,1),\diag(1,-i),\diag(1,-i)\), and
+that of \(L_0\) is \(-i I_2\). The formula for \(U\) fixes the
+radical pointwise as well, so \(D_*(i)\) is a translation.
+
+We now give the required integral word \(w\). Take
+\[
+ w=\prod_{i,j}[x^i y^j,u]^{r_{ij}}\in N
+\]
+in the order of the following columns, with all omitted exponents zero.
+\[
+ \begin{array}{c|rrrrrrrrrrr}
+ i&0&0&0&0&2&4&4&4&3&3&6\\
+ j&2&4&3&6&0&0&2&4&0&3&0\\ \hline
+ r_{ij}&2&-4&2&-10&1&-3&4&-2&3&-2&18
+ \end{array}
+\]
+The two identities to check are
+\begin{equation}\label{eq:witness}
+ W=(-t)^{14}W_0\equiv I\bmod V,\qquad
+ [W,L_0]\equiv M(w)\bmod V^2 .
+\end{equation}
+For an explicit calculation, work in the power basis through degree
+seven modulo \(V^2\). Replace \(t^{-1}\) by
+\((1-V^2)/t\), and reduce each product by monic division.
+For inverses of isometries one may use the adjugate divided by
+the determinant, a signed power of \(t\). Compute \(W,L_0\)
+from \eqref{eq:construction}. Reduction of \(W-I\) modulo \(V\)
+gives zero. For the second identity subtract from \([W,L_0]-I\)
+the sum of \(r_{ij}([x^i y^j,u]-I)\). All eight coefficients
+of each of the nine entries vanish. This additive check suffices
+since each summand is divisible by \(V\). It is also reproduced in
+the supplement. As the scalar cancels in the commutator, the residual
+\begin{equation}\label{eq:residual}
+ H=D_*M(w)^{-1}
+ \quad\text{satisfies}\quad
+ H\equiv I\bmod V^2,\qquad H(i)\text{ is a translation}.
+\end{equation}
+It is a determinant-one Laurent isometry.
+
+\subsection{Local tests and leading coefficients}
+Every finite quotient of \(\Lambda\) is a product of finite local
+quotients. Indeed its Jacobson radical is nilpotent by stabilization
+of powers and Nakayama's lemma. Apply the Chinese remainder theorem
+to sufficiently high powers of the maximal ideals. In a local test
+write \(p\) for the residue characteristic and \(a\) for the residue
+of \(t\). The order of \(-a\) is \(1,2,3\) or \(4\) only at the
+roots of \(t+1,t-1,\rho,t^2+1\), respectively.
+For these orders the residue image of \(N\) is trivial or a
+translation group by the preceding identities. At order four
+\(p\ne2\) and \(\det S=1+t\) is a unit. The kernels between
+successive powers of a maximal ideal have additive matrix layers.
+Consequently the image of \(N\) on any finite collection of these
+small-order tests in a fixed residue characteristic \(p\) is a
+\(p\)-group.
+
+At \(p\) and a monic polynomial \(f\) with unit constant term, we
+work in the compact inverse limit modulo \((p^b,f^n)\).
+A local test where \(f(a)=0\) factors through one of these quotients
+by nilpotence. Division by \(f\) gives unique successive coefficients
+of degree below \(\deg f\) over \(\Z_p\), so multiplication by \(f\)
+is injective. The same applies to a Laurent unit times \(f\).
+
+Take the closure of the word image in the indicated products of
+completions and finite tests. At a positive depth the image of
+the leading coefficient map is additive and compact, hence closed
+under \(\Z_p\)-multiples by taking limits of integer multiples.
+The basic calculation for \(j,k\ge1\) is
+\begin{equation}\label{eq:bracket}
+ [I+f^j X,I+f^k Y]\equiv I+f^{j+k}(XY-YX)
+                         \pmod{f^{j+k+1}} .
+\end{equation}
+Successive corrections converging to a target in the closure supply
+actual words on every finite projection, since the finite image is
+already closed. We suppress \(M\) on words when working with matrices.
+
+\input{exceptional}
+\input{ordinary}
+
+\section{Combining the tests and lifting to integral jets}\label{sec:combine}
+
+\subsection{One word for all finite tests}
+By \eqref{eq:residual} and Propositions~\ref{prop:small}
+and~\ref{prop:large}, we can match \(H\) on either part of a finite
+list. The simultaneous image of \(N\) projects onto a solvable group
+on the small orders and a perfect group on the remaining orders.
+It is the full product. Indeed, as in the preceding product argument,
+a proper subgroup with both projections surjective would give a
+nontrivial common quotient, which would be both solvable and perfect.
+Multiplying the resulting word by \(w\) matches \(D_*\) in all
+the finite quotients.
+
+To match also the unreduced lift in a nonzero finite quotient of
+characteristic \(b\), let \(\ell\) be the order of its unit \(t\).
+Add the reduced test
+\[
+                 \big(b,\,h(t^\ell-1)\big),\qquad h=1+t+t^2+t^3,
+\]
+where the second generator is a product. This quotient is finite
+since the polynomial is monic with unit constant term. The formula
+for \(\widehat D e_4\) in Section~\ref{sec:target} now gives agreement
+of the lifts modulo \((b,t^\ell-1)\) by cancellation of \(h\) in
+\((\Z/b)[t,t^{-1}]\), where a monic polynomial is a non-zero-divisor.
+This suffices in the given quotient. Add such a test for each member
+of the list. Restriction in the basis \(R\) preserves all integral
+congruences since \(R\) has an integral left inverse, and the change
+of convention by \(H_0\) preserves them as well.
+
+\subsection{Taylor coefficients over the integers}
+There is an extra point for Salter's topology. Put \(s=t-1\).
+The ring \(\Z[s]/(s^r)\) is infinite, so it cannot
+simply be added to the finite list. We show that one may impose
+this test too, with its integer coefficients unchanged.
+
+Work in the unreduced convention. Retain the finite tests and
+add \((n!,s^r)\) for \(n=2,3,\ldots\) in turn. This gives
+matrices from \(N\) matching the finite components and converging
+coefficientwise modulo every positive integer to the required
+integral jet. The constant matrices are permutations and hence
+eventually exact. Divide out by one word with those constant
+and finite components. It suffices to realize the residual jet
+by an element of the following subgroup \(H_1\). For \(1\le j\le r\)
+let \(H_j\) consist of jets of words of \(N\) trivial on all the
+finite tests and congruent to \(I\) modulo \(s^j\).
+
+We prove by descending induction that any integral invertible jet
+which is a coefficientwise profinite limit of elements of \(H_j\)
+belongs to \(H_j\). The case \(H_r=\{I\}\) is immediate. For
+\(j<r\) the degree \(j\) coefficient maps \(H_j\) additively
+onto a lattice in \(\mathbb Z^{16}\) with kernel \(H_{j+1}\).
+In Smith coordinates the lattice is given by zero coordinates
+and divisibility by fixed positive integers. These conditions
+pass to the limit. The corresponding basis coefficients also
+converge profinitely to the integral basis coefficients of the
+limit, since division by \(a\) on multiples of \(a\) only needs
+precision \(ab\) to recover precision \(b\).
+
+Choose lifts in \(H_j\) of the lattice basis. Remove their powers
+in a fixed order using the basis coefficients of each term and
+of the limit. This preserves convergence because every lift has
+finite order after reduction modulo each positive integer.
+The corrected sequence lies in \(H_{j+1}\), so induction realizes
+the corrected limit. Restoring the removed factors proves the
+claim. In particular there is a braid matrix \(D'\) from \(N\)
+matching \(D_*\) in all the prescribed tests including \(s^r\).
+We use the same symbol for its restriction.
+
+\section{Making the approximating matrices free}\label{sec:free}
+
+It remains to arrange injectivity. We will replace \(D'\) by
+\(Z_nD'Z_n\), where \(Z_n\) is invisible in all prescribed tests
+but has a very simple limiting projective action at one auxiliary
+real parameter. This step uses only the matrices.
+
+In the abstract free group on \(X,Y\)
+choose a nonempty reduced word \(w\) in the \(\ell\)-th lower central
+subgroup, \(\ell=\max(3,r)\), beginning and ending with positive \(X\).
+For instance start with \(Y\) and take \(\ell-1\) successive
+commutators with \(X\) on the left. At each step the result still
+involves \(Y\). Indeed, writing the preceding word as \(X^a u X^b\)
+with \(u\) starting and ending in \(Y^{\pm1}\), its commutator
+with \(X\) on the left reduces to \(X^{a+1}uX^{-1}u^{-1}X^{-a}\).
+Conjugate by a sufficiently large positive power of \(X\) and
+reduce to a word \(v_0\) beginning with \(X\).
+Concatenate \(v_0\) with its letter reversal. There is no
+cancellation at the join and reversal preserves each lower
+central subgroup, being inversion composed with the automorphism
+inverting both generators.
+
+Set \(Z_n=w(x^{2n},y^{2n})\). These words lie in \(N\).
+Let \(n\) tend to infinity through common multiples of the orders
+of the unreduced matrices of \(x,y\) in all the finite tests.
+Then \(Z_n\) is trivial in those tests. Both squares are the
+identity at \(t=1\) since \(x(1)\) is a product of disjoint
+transpositions in unreduced Burau. Commutators add congruence depths, so
+\(Z_n\equiv I\bmod s^\ell\) as well. This works also after restriction.
+
+For a real value \(t<-1\), put \(a=-t>1\) and write \(G_i\)
+for row \(i\) of \(G\). The eigenvalues of \(x\) on \(e_3,e_1\)
+are \(a,a^{-1}\) and its third eigenvalue is 1. The corresponding
+left eigenrows are \(G_3,G_1\), respectively. Hence
+\[
+ a^{-2n}x^{2n}\longrightarrow e_3G_3/(1+t),\qquad
+ a^{-2n}x^{-2n}\longrightarrow e_1G_1/(1+t).
+\]
+The two limits for \(y\) are the conjugates by \(B\).
+Use the following nonvanishing facts to choose the real parameter.
+
+\begin{itemize}
+\item For \(i,k\in\{1,3\}\) and \(j=\pm1,\pm48,\pm96,\pm144\),
+  \(G_i B^j e_k\) is nonzero as a Laurent polynomial. At
+  \(-1\) the corresponding two-by-two array is
+  \(\left(\begin{smallmatrix}j&-j\\-j&j\end{smallmatrix}\right)\).
+\item For \(i=1,3\) the polynomials \(G_i(D')^{\pm1}e_i\) take the
+  value 2 at 1 since \(D'(1)=D_*(1)=I\).
+
+\end{itemize}
+Avoid the finitely many real zeros. After scaling by \(a^{-2n|w|}\),
+\(Z_n\) tends to a \emph{nonzero} multiple of \(e_3G_3\) and its
+inverse with the same scaling tends to a nonzero multiple of
+\(e_1G_1\). Indeed the rank-one products are nonzero at every
+join. Repeated letters of the same generator have the same sign
+by reduction, and changes of generator use \(j=\pm1\) above.
+The end letters select the indicated column and row. The second
+nonvanishing fact now gives the same limiting directions for
+\(Z_nD'Z_n\) and its inverse with scaling \(a^{-4n|w|}\).
+
+Consider the four matrices
+\[
+                 B^{-48j} Z_nD'Z_n B^{48j},\qquad 0\le j\le3.
+\]
+Their eight signed limits have attracting lines \(B^{-48j}e_i\)
+and kernel planes with equations \(G_iB^{48j}=0\), \(i=3,1\)
+for the positive and negative signs respectively. The lines
+are distinct. Powers of \(B\) preserve the first and third
+coordinates, and a nonzero power cannot fix \(e_1\) or \(e_3\)
+here since \(B\) has eigenvalues \(1,a\) and fixes neither.
+Each plane misses every listed line except the one for the
+inverse letter, by the first nonvanishing fact and
+\(G_i e_i=1+t\).
+
+Choose disjoint small closed neighbourhoods of the eight lines
+in the real projective plane avoiding every plane required by
+these incidences. On each allowed neighbourhood the projective
+actions converge uniformly to the corresponding attracting point,
+since the limiting rank-one matrix has no kernel point there.
+For all sufficiently large allowed \(n\), each letter therefore
+takes every neighbourhood except that of its inverse into its
+own. A nonempty reduced word moves a point chosen in a
+neighbourhood different from those of its first letter and the
+inverse of its last. This proves projective freeness and hence
+freeness of the Laurent matrices, also after the central quotient.
+
+Normality of \(N\) puts all four braid words in \(N\). They
+match the four \(D_j\), which gives the required injective map
+on the entire free group. This proves Theorem~\ref{thm:approx}. It gives no
+density assertion for the whole unitary target.
+
+\paragraph{Exact calculations.}
+The accompanying Python supplement uses SymPy for the Laurent
+identities, the specialization and trace calculations, the integral
+word \eqref{eq:witness}, the Smith forms and the two binary tables
+in Section~\ref{sec:small}. All input matrices and words are specified
+above. The calculations supply finite identities and initial lattices.
+The arguments extending them to arbitrary depths, simultaneous tests
+and all reduced words are given in the text.
+
+\paragraph{AI assistance and review.}
+ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
+exposition, proof review and verification code.
+
+\begin{thebibliography}{9}
+
+\bibitem{BBB}
+V.~Bharathram, J.~S.~Birman and T.~E.~Brendle,
+\emph{The Burau representation of the braid group is faithful for \(n=4\)},
+preprint, \href{https://arxiv.org/abs/2607.05283v2}{arXiv:2607.05283v2} (2026).
+
+\bibitem{BM}
+O.~Brunat and I.~Marin,
+\emph{Image of the braid groups inside the finite Temperley--Lieb algebras},
+Math. Z. \textbf{277} (2014), 651--664. We use the numbering of
+\href{https://arxiv.org/abs/1203.5210v2}{arXiv:1203.5210v2}.
+
+\bibitem{CLT}
+W.~Y.~Chen, A.~Lubotzky and P.~H.~Tiep,
+\emph{Finite simple characteristic quotients of the free group of rank 2},
+Comment. Math. Helv. \textbf{101} (2026), 305--344.
+\href{https://doi.org/10.4171/CMH/600}{doi:10.4171/CMH/600}.
+
+\bibitem{D}
+E.~Dlugie,
+\emph{The Burau representation and shapes of polyhedra},
+Algebr. Geom. Topol. \textbf{24} (2024), 2787--2805.
+We use the numbering of
+\href{https://arxiv.org/abs/2210.06561v2}{arXiv:2210.06561v2}.
+
+\bibitem{FK}
+L.~Funar and T.~Kohno,
+\emph{On Burau's representations at roots of unity},
+Geom. Dedicata \textbf{169} (2014), 145--163.
+We use the numbering of
+\href{https://arxiv.org/abs/0907.0568v4}{arXiv:0907.0568v4}.
+
+\bibitem{L}
+D.~Lee,
+\emph{Salter's question on the image of the Burau representation of \(B_4\)},
+\href{https://arxiv.org/abs/2412.11853v2}{arXiv:2412.11853v2} (2024).
+
+\bibitem{S}
+N.~Salter,
+\emph{Linear-central filtrations and the image of the Burau representation},
+Geom. Dedicata \textbf{211} (2021), 145--163. We use the
+\href{https://nsalter.science.nd.edu/research/burauapprox.pdf}{author's version of 15 May 2020}.
+
+\end{thebibliography}
+\end{document}

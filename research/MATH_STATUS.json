@@ -398898,6 +398898,67 @@
         ]
       },
       {
+        "id": "JONES-FOUR-BRAID-PAPER-CALCULATIONS",
+        "kind": "source",
+        "title": "Exact calculations for the four-strand Burau manuscript",
+        "scope": "The integral lift, root-of-unity specializations, disk and spectral formulas, eleven-factor integral word, derivatives, Smith forms and dyadic coordinates including the Av to CBAv transition. Internal Python and SymPy replay of finite calculations only.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "../unpublished/four-strand-burau/verify.py",
+            "sha256": "c4188d13d2a446e8e62b5a54cf9586d87c3878ed4b17d0c89743ea1f72e4818e",
+            "locator": "check_targets through check_dyadic_layers"
+          }
+        ]
+      },
+      {
+        "id": "JONES-FOUR-BRAID-SMALL-ORDERS",
+        "kind": "claim",
+        "title": "Simultaneous approximation at residue orders one through four",
+        "scope": "For a determinant-one Laurent isometry H congruent to I modulo ((t²−1)(t²−t+1))² and acting by a translation at i, one word in [K,[K,K]] matches H in every member of any prescribed finite list of finite local quotients at orders ord(−a)≤4.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "../unpublished/four-strand-burau/exceptional.tex",
+            "sha256": "792ebdc1a30803388b0fdb6740dd6ee6abea9cadcef6e1387c068851fdaa68d4",
+            "locator": "prop:small with lem:smallP, lem:smallfour and lem:smalltwo"
+          },
+          {
+            "path": "../unpublished/four-strand-burau/main.tex",
+            "sha256": "24ae93b21b84c4a290d5f339091ca35fbde4596499ddffdc649a341310bf76a7",
+            "locator": "Section 5, folding kernel, local tests and leading coefficients"
+          }
+        ]
+      },
+      {
+        "id": "JONES-FOUR-BRAID-LARGE-ORDERS",
+        "kind": "claim",
+        "title": "Perfect simultaneous images at residue orders at least five",
+        "scope": "On every finite list of finite local Laurent quotients with ord(−a)≥5, K and [K,[K,K]] have the same perfect image containing the joint reduction of every determinant-one Laurent isometry.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "../unpublished/four-strand-burau/ordinary.tex",
+            "sha256": "036378a9a5cdece6600ab7c65e7eb694ac4794ff88398b0b9f7a761ee07840c5",
+            "locator": "prop:large with lem:ordinary-groups, lem:ordinary-residue and lem:ordinary-additive"
+          },
+          {
+            "path": "../unpublished/four-strand-burau/main.tex",
+            "sha256": "24ae93b21b84c4a290d5f339091ca35fbde4596499ddffdc649a341310bf76a7",
+            "locator": "Section 5, folding kernel and local tests"
+          }
+        ]
+      },
+      {
         "id": "JONES-PLANE-COEFFICIENT-SIEVE",
         "kind": "source",
         "title": "Plane isometries of spans five and six",
@@ -728696,6 +728757,66 @@
         "dependency_coverage": "partial"
       },
       {
+        "id": "PAPER-JONES-FOUR-BRAID-SMALL-ORDERS",
+        "premises": [
+          "JONES-FOUR-BRAID-PAPER-CALCULATIONS"
+        ],
+        "conclusion": "JONES-FOUR-BRAID-SMALL-ORDERS",
+        "status": "proved",
+        "proof": {
+          "path": "../unpublished/four-strand-burau/exceptional.tex",
+          "sha256": "792ebdc1a30803388b0fdb6740dd6ee6abea9cadcef6e1387c068851fdaa68d4",
+          "locator": "prop:small, all subsections"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "PAPER-JONES-FOUR-BRAID-LARGE-ORDERS",
+        "premises": [
+          "JONES-FINITE-REFLECTION-CLASSIFICATION"
+        ],
+        "conclusion": "JONES-FOUR-BRAID-LARGE-ORDERS",
+        "status": "proved",
+        "proof": {
+          "path": "../unpublished/four-strand-burau/ordinary.tex",
+          "sha256": "036378a9a5cdece6600ab7c65e7eb694ac4794ff88398b0b9f7a761ee07840c5",
+          "locator": "prop:large, all subsections"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "PAPER-JONES-FOUR-BRAID-SALTER",
+        "premises": [
+          "JONES-BURAU-SPECIALIZED-KERNEL",
+          "JONES-FOUR-BRAID-PAPER-CALCULATIONS"
+        ],
+        "conclusion": "JONES-FOUR-BRAID-SALTER",
+        "status": "proved",
+        "proof": {
+          "path": "../unpublished/four-strand-burau/main.tex",
+          "sha256": "24ae93b21b84c4a290d5f339091ca35fbde4596499ddffdc649a341310bf76a7",
+          "locator": "thm:index, Sections 2 through 4"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "PAPER-JONES-FOUR-BRAID-FREE-APPROXIMATION",
+        "premises": [
+          "JONES-FOUR-BRAID-SALTER",
+          "JONES-FOUR-BRAID-PAPER-CALCULATIONS",
+          "JONES-FOUR-BRAID-SMALL-ORDERS",
+          "JONES-FOUR-BRAID-LARGE-ORDERS"
+        ],
+        "conclusion": "JONES-FOUR-BRAID-FREE-APPROXIMATION",
+        "status": "proved",
+        "proof": {
+          "path": "../unpublished/four-strand-burau/main.tex",
+          "sha256": "24ae93b21b84c4a290d5f339091ca35fbde4596499ddffdc649a341310bf76a7",
+          "locator": "thm:approx, Sections 5, 8 and 9 with the two local propositions"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
         "id": "DERIVE-JONES-FOUR-BRAID-SPAN-SIX",
         "premises": [
           "JONES-FOUR-BRAID-TRACE-MINUS-FOURTEEN-ORBIT",
@@ -960663,7 +960784,8 @@
             "https://arxiv.org/html/2607.05283v2",
             "https://arxiv.org/html/2607.05283v2#S1",
             "https://arxiv.org/pdf/2607.05283v2",
-            "https://arxiv.org/pdf/2607.05283v2#page=7"
+            "https://arxiv.org/pdf/2607.05283v2#page=7",
+            "https://arxiv.org/abs/2607.05283v2"
           ],
           "local_sources": [],
           "identifiers": {},
@@ -960709,6 +960831,14 @@
               "nodes": [
                 "JONES-FOUR-BRAID-SALTER"
               ]
+            },
+            {
+              "path": "../unpublished/four-strand-burau/main.tex",
+              "locator": "bibitem BBB",
+              "role": "context",
+              "nodes": [
+                "JONES-FOUR-BRAID-SALTER"
+              ]
             }
           ],
           "verification": "source_read",
@@ -960746,7 +960876,8 @@
           "urls": [
             "https://arxiv.org/pdf/2412.11853v2#page=16",
             "https://arxiv.org/pdf/2412.11853v2#page=3",
-            "https://arxiv.org/pdf/2412.11853v2#page=4"
+            "https://arxiv.org/pdf/2412.11853v2#page=4",
+            "https://arxiv.org/abs/2412.11853v2"
           ],
           "local_sources": [],
           "identifiers": {},
@@ -960767,6 +960898,14 @@
               "nodes": [
                 "JONES-FOUR-BRAID-SALTER"
               ]
+            },
+            {
+              "path": "../unpublished/four-strand-burau/main.tex",
+              "locator": "bibitem L",
+              "role": "context",
+              "nodes": [
+                "JONES-FOUR-BRAID-SALTER"
+              ]
             }
           ],
           "verification": "source_read",
@@ -960782,7 +960921,8 @@
             "https://arxiv.org/pdf/2210.06561#page=9",
             "https://arxiv.org/pdf/2210.06561#page=10",
             "https://arxiv.org/pdf/2210.06561#page=13",
-            "https://arxiv.org/pdf/2210.06561#page=14"
+            "https://arxiv.org/pdf/2210.06561#page=14",
+            "https://arxiv.org/abs/2210.06561v2"
           ],
           "local_sources": [],
           "identifiers": {},
@@ -960805,6 +960945,15 @@
                 "JONES-BURAU-SPECIALIZED-KERNEL",
                 "JONES-FOUR-BRAID-SALTER"
               ]
+            },
+            {
+              "path": "../unpublished/four-strand-burau/main.tex",
+              "locator": "bibitem D",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-BURAU-SPECIALIZED-KERNEL",
+                "JONES-FOUR-BRAID-SALTER"
+              ]
             }
           ],
           "verification": "source_read",
@@ -960816,7 +960965,8 @@
           "title_status": "source_title",
           "citation": "Louis Funar and Toshitake Kohno, arXiv:0907.0568v4, Definition 3.1, Lemma 3.1 and Proposition 3.4, pp. 11–14.",
           "urls": [
-            "https://arxiv.org/pdf/0907.0568#page=11"
+            "https://arxiv.org/pdf/0907.0568#page=11",
+            "https://arxiv.org/abs/0907.0568v4"
           ],
           "local_sources": [],
           "identifiers": {},
@@ -960825,6 +960975,14 @@
             {
               "path": "jones-unknot/FOUR_BRAID_SALTER.md",
               "locator": "The rotations generate a free product",
+              "role": "context",
+              "nodes": [
+                "JONES-FOUR-BRAID-SALTER"
+              ]
+            },
+            {
+              "path": "../unpublished/four-strand-burau/main.tex",
+              "locator": "bibitem FK",
               "role": "context",
               "nodes": [
                 "JONES-FOUR-BRAID-SALTER"
@@ -960865,7 +961023,8 @@
           "title_status": "source_title",
           "citation": "Olivier Brunat and Ivan Marin, arXiv:1203.5210v2, Theorem 1.1.",
           "urls": [
-            "https://arxiv.org/pdf/1203.5210#page=1"
+            "https://arxiv.org/pdf/1203.5210#page=1",
+            "https://arxiv.org/abs/1203.5210v2"
           ],
           "local_sources": [],
           "identifiers": {},
@@ -960877,6 +961036,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "JONES-FINITE-REFLECTION-CLASSIFICATION"
+              ]
+            },
+            {
+              "path": "../unpublished/four-strand-burau/main.tex",
+              "locator": "bibitem BM",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-FINITE-REFLECTION-CLASSIFICATION",
+                "JONES-FOUR-BRAID-LARGE-ORDERS"
               ]
             }
           ],
@@ -960913,7 +961081,8 @@
           "title_status": "source_title",
           "citation": "William Y. Chen, Alexander Lubotzky and Pham Huu Tiep, Comment. Math. Helv. 101 (2026), Theorem 4.3 and Proposition 4.4.",
           "urls": [
-            "https://ems.press/content/serial-article-files/52481#page=23"
+            "https://ems.press/content/serial-article-files/52481#page=23",
+            "https://doi.org/10.4171/CMH/600"
           ],
           "local_sources": [],
           "identifiers": {},
@@ -960925,6 +961094,14 @@
               "role": "context",
               "nodes": [
                 "JONES-FOUR-BRAID-FINITE-IMAGES"
+              ]
+            },
+            {
+              "path": "../unpublished/four-strand-burau/main.tex",
+              "locator": "bibitem CLT",
+              "role": "context",
+              "nodes": [
+                "JONES-FOUR-BRAID-LARGE-ORDERS"
               ]
             }
           ],
@@ -960954,6 +961131,15 @@
             {
               "path": "jones-unknot/FOUR_BRAID_SALTER.md",
               "locator": "The two conventions and the integral lift, The centres and Simultaneous approximation with integral Taylor coefficients",
+              "role": "context",
+              "nodes": [
+                "JONES-FOUR-BRAID-SALTER",
+                "JONES-FOUR-BRAID-FREE-APPROXIMATION"
+              ]
+            },
+            {
+              "path": "../unpublished/four-strand-burau/main.tex",
+              "locator": "bibitem S",
               "role": "context",
               "nodes": [
                 "JONES-FOUR-BRAID-SALTER",
@@ -1065151,15 +1065337,223 @@
             "COMB-PETERSEN-52",
             "COMB-PETERSEN-FOLDS",
             "COMB-UBC-UNIVERSAL",
-            "ARITH-BUZZARD-CALEGARI-CLASSICAL"
+            "ARITH-BUZZARD-CALEGARI-CLASSICAL",
+            "JONES-FOUR-BRAID-SALTER",
+            "JONES-FOUR-BRAID-FREE-APPROXIMATION"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
           "role": "documentation",
           "explanation": "Index of manuscripts in preparation with links to their current bundles.",
-          "sha256": "9a57276169cc7d2820b727db02ca96b7aeaada95661b4a6df488a3e607a56c32",
+          "sha256": "73e785df2e5317697039ff61080f42f33aaccb339c034451ffff7ebac77d2f88",
           "unmapped_statements": []
+        },
+        {
+          "path": "../unpublished/four-strand-burau/main.tex",
+          "sha256": "24ae93b21b84c4a290d5f339091ca35fbde4596499ddffdc649a341310bf76a7",
+          "role": "manuscript",
+          "claims": [
+            "JONES-FOUR-BRAID-SALTER",
+            "JONES-FOUR-BRAID-FREE-APPROXIMATION"
+          ],
+          "dependencies": [
+            "JONES-BURAU-SPECIALIZED-KERNEL",
+            "JONES-FOUR-BRAID-PAPER-CALCULATIONS",
+            "JONES-FOUR-BRAID-SMALL-ORDERS",
+            "JONES-FOUR-BRAID-LARGE-ORDERS"
+          ],
+          "gaps": [],
+          "explanation": "The two main theorems, integral lift and centre, double cosets, finite congruences, integral jets and free approximants.",
+          "statements": [
+            {
+              "locator": "thm:index",
+              "kind": "theorem",
+              "line": 65,
+              "title": "thm:index",
+              "nodes": [
+                "JONES-FOUR-BRAID-SALTER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "thm:approx",
+              "kind": "theorem",
+              "line": 84,
+              "title": "thm:approx",
+              "nodes": [
+                "JONES-FOUR-BRAID-FREE-APPROXIMATION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "../unpublished/four-strand-burau/exceptional.tex",
+          "sha256": "792ebdc1a30803388b0fdb6740dd6ee6abea9cadcef6e1387c068851fdaa68d4",
+          "role": "manuscript",
+          "claims": [
+            "JONES-FOUR-BRAID-SMALL-ORDERS"
+          ],
+          "dependencies": [
+            "JONES-FOUR-BRAID-PAPER-CALCULATIONS"
+          ],
+          "gaps": [],
+          "explanation": "Small residue orders, the collisions at two and three, Smith data and an explicit pair of commutator operations.",
+          "statements": [
+            {
+              "locator": "prop:small",
+              "kind": "proposition",
+              "line": 3,
+              "title": "prop:small",
+              "nodes": [
+                "JONES-FOUR-BRAID-SMALL-ORDERS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "lem:smallP",
+              "kind": "lemma",
+              "line": 35,
+              "title": "lem:smallP",
+              "nodes": [
+                "JONES-FOUR-BRAID-SMALL-ORDERS"
+              ],
+              "mapping_kind": "proof-step"
+            },
+            {
+              "locator": "lem:smallfour",
+              "kind": "lemma",
+              "line": 148,
+              "title": "lem:smallfour",
+              "nodes": [
+                "JONES-FOUR-BRAID-SMALL-ORDERS"
+              ],
+              "mapping_kind": "proof-step"
+            },
+            {
+              "locator": "lem:smalltwo",
+              "kind": "lemma",
+              "line": 250,
+              "title": "lem:smalltwo",
+              "nodes": [
+                "JONES-FOUR-BRAID-SMALL-ORDERS"
+              ],
+              "mapping_kind": "proof-step"
+            }
+          ]
+        },
+        {
+          "path": "../unpublished/four-strand-burau/ordinary.tex",
+          "sha256": "036378a9a5cdece6600ab7c65e7eb694ac4794ff88398b0b9f7a761ee07840c5",
+          "role": "manuscript",
+          "claims": [
+            "JONES-FOUR-BRAID-LARGE-ORDERS"
+          ],
+          "dependencies": [
+            "JONES-FINITE-REFLECTION-CLASSIFICATION"
+          ],
+          "gaps": [],
+          "explanation": "Residue groups, mixed-characteristic lifting, perfectness and independence across residue orbits.",
+          "statements": [
+            {
+              "locator": "prop:large",
+              "kind": "proposition",
+              "line": 3,
+              "title": "prop:large",
+              "nodes": [
+                "JONES-FOUR-BRAID-LARGE-ORDERS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "lem:ordinary-groups",
+              "kind": "lemma",
+              "line": 51,
+              "title": "lem:ordinary-groups",
+              "nodes": [
+                "JONES-FOUR-BRAID-LARGE-ORDERS"
+              ],
+              "mapping_kind": "proof-step"
+            },
+            {
+              "locator": "lem:ordinary-residue",
+              "kind": "lemma",
+              "line": 123,
+              "title": "lem:ordinary-residue",
+              "nodes": [
+                "JONES-FOUR-BRAID-LARGE-ORDERS"
+              ],
+              "mapping_kind": "proof-step"
+            },
+            {
+              "locator": "lem:ordinary-additive",
+              "kind": "lemma",
+              "line": 201,
+              "title": "lem:ordinary-additive",
+              "nodes": [
+                "JONES-FOUR-BRAID-LARGE-ORDERS"
+              ],
+              "mapping_kind": "proof-step"
+            }
+          ]
+        },
+        {
+          "path": "../unpublished/four-strand-burau/four-strand-burau.pdf",
+          "sha256": "fa717f9de7061dafdcdfd8ea52e2e692214b472263a00d79f38828c224614a3e",
+          "role": "manuscript",
+          "claims": [
+            "JONES-FOUR-BRAID-SALTER",
+            "JONES-FOUR-BRAID-FREE-APPROXIMATION",
+            "JONES-FOUR-BRAID-SMALL-ORDERS",
+            "JONES-FOUR-BRAID-LARGE-ORDERS"
+          ],
+          "dependencies": [
+            "JONES-FOUR-BRAID-PAPER-CALCULATIONS",
+            "JONES-BURAU-SPECIALIZED-KERNEL",
+            "JONES-FINITE-REFLECTION-CLASSIFICATION"
+          ],
+          "gaps": [],
+          "explanation": "Typeset article with both local propositions, disk diagram and exact calculation tables.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/four-strand-burau/verify.py",
+          "sha256": "c4188d13d2a446e8e62b5a54cf9586d87c3878ed4b17d0c89743ea1f72e4818e",
+          "role": "evidence",
+          "claims": [
+            "JONES-FOUR-BRAID-PAPER-CALCULATIONS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Standalone exact matrix, quotient-ring, Smith and binary checks for the paper with negative controls.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/four-strand-burau/README.md",
+          "sha256": "4f8c8293ce824e51f0a3b98329d844d554a1fd773597835ae79fed1421bd74f5",
+          "role": "documentation",
+          "claims": [
+            "JONES-FOUR-BRAID-SALTER",
+            "JONES-FOUR-BRAID-FREE-APPROXIMATION"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Build, verification scope, source comparison and isolated reader report.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/four-strand-burau/metadata.json",
+          "sha256": "fa149079877e05fc453e9154ebd060ca3ac5eebdc6e6cd0e1e04ddd11e09589c",
+          "role": "documentation",
+          "claims": [
+            "JONES-FOUR-BRAID-SALTER",
+            "JONES-FOUR-BRAID-FREE-APPROXIMATION"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Current paper edition, abstract, toolchain, digests and review scope.",
+          "statements": []
         },
         {
           "path": "../unpublished/buzzard-calegari/README.md",
