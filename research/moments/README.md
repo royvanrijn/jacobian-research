@@ -2213,7 +2213,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Simplex optimality for all regular hierarchies of equal blocks | Internal result | proved | [Source](../plurality-stability/HIERARCHICAL_SIMPLEX.md) |
 | Simplex optimality for every action transitive on labels | Internal result | proved | [Source](../plurality-stability/TRANSITIVE_SIMPLEX.md) |
 
-**Computed obligations:** 64 unresolved; 42 resolved within their exact scope.
+**Computed obligations:** 65 unresolved; 42 resolved within their exact scope.
 
 
 Scope limits:

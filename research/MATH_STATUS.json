@@ -51726,6 +51726,7 @@
         "GAP-PIS-MANY-SAMPLE-EVEN-SLAB-IMPROVEMENT",
         "GAP-PIS-MANY-SAMPLE-POSITIVE-RADIUS-EROSION-OPTIMIZER",
         "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED",
+        "GAP-PIS-THREE-CELL-AFFINE-PAIR-EXISTENCE",
         "GAP-PIS-MAX-4-CUT-GLOBAL-TETRAHEDRON",
         "VERIFY-GAUSSIAN-INVARIANT-CORE-CONTOURS",
         "VERIFY-GMC3-JOINT-VOLUME-AND-FOUR-TERM-SAFETY",
@@ -477328,9 +477329,14 @@
             "path": "plurality-stability/THREE_CELL_MAXIMIZER_TAGGED_SURFACE_COMPACTNESS.md",
             "sha256": "a5d83c76272e1efc36e5fc83733df9c5eb5fcc099ae143833951646316ad3d01",
             "locator": "Calibrated surface limits, quantitative tag tests and sharpness on a dormant wall, TS1–TS7, TQ1–TQ3 and TW1–TW4"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_AFFINE_WITNESS_COST.md",
+            "sha256": "2a608d0534da77860ba73bf2a0772971713d9ae8494bda624fa3b108dbad3a51",
+            "locator": "AW1–AW2, AW7 and the open separation implication"
           }
         ],
-        "next_action": "Use source recurrence and the stress deficit to control short or noncentral tagged paths and obtain a geometric contradiction for unrestricted actual right contacts."
+        "next_action": "AW2 permits a shortfall of 5*10^(-11)(1-r)h^3 in a sufficient comparison. Use AW7 for three finite tagged arcs with separate starts. Use source recurrence and the stress deficit to control short or noncentral tagged paths and obtain a geometric contradiction for unrestricted actual right contacts."
       },
       {
         "id": "FACT-ERDOS404-MATCHED-RESIDUAL-COLLISION-COSET",
@@ -500883,6 +500889,11 @@
             "path": "plurality-stability/THREE_CELL_MOVING_ANGULAR_CENTRES.md",
             "sha256": "0e875837976377cf2dc5cf1ba1e91620793f77ad3759322391741ae323f70ddf",
             "locator": "MC1–MC6 charge one moment and gradient comparison, give individual-axis rigidity and a common second-order curve. Finite-distance domination remains open."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_AFFINE_WITNESS_COST.md",
+            "sha256": "2a608d0534da77860ba73bf2a0772971713d9ae8494bda624fa3b108dbad3a51",
+            "locator": "AW1–AW2, AW7 and the open separation implication"
           }
         ],
         "gap_kind": "mathematical",
@@ -583059,6 +583070,219 @@
           }
         ],
         "next_action": "Check TS (5), (8)–(12), (14)–(15) and transfer (T2) against their proofs and the precise Lu inputs. Audit HT and GW separately. Internal checks of the repository do not review these arguments."
+      },
+      {
+        "id": "PIS-THREE-CELL-TWO-HALFSPACE-EXCLUSION",
+        "title": "Two mass-third halfspaces cannot approximate two competitive cells at the noise scale",
+        "kind": "claim",
+        "scope": "For .9335 <= r < 1 and finite d >= 2, any ordinary balanced Gaussian three-cell partition at least as stable as the tripod has summed symmetric difference from any two mass-third halfspaces, on any two labels, strictly above .055 arccos(r)/pi and hence above .010 sqrt(1-r^2).",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_TWO_HALFSPACE_EXCLUSION.md",
+            "sha256": "e2b2f3576e217d0ed2b78831bdbee21cc2153765c599bda53d26d52e28d68f76",
+            "locator": "TH1, joint tail estimate and binary disagreement count"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-AFFINE-MATCHED-MASS",
+        "title": "A signed witness with maximal matched mass for each pair",
+        "kind": "claim",
+        "scope": "At a balanced planar Gaussian three-cell global maximizer for .9335 <= r < 1, each largest equal mass of two submeasures of the respective cells with matching first moments is half the affine hinge infimum. It vanishes exactly for affine separation. Inseparability gives a witness on at most four strict winners and an explicit disk lower bound. Pair classification error can be taken at most the matched mass.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_AFFINE_WITNESS_COST.md",
+            "sha256": "2a608d0534da77860ba73bf2a0772971713d9ae8494bda624fa3b108dbad3a51",
+            "locator": "From four points to maximal matched mass, AW3"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_GLOBAL_OBSTRUCTIONS.md",
+            "sha256": "275e05e2ba083cd9302a6920bbae4d6aa3143ecbd193d8b7d4550c8c569eb462",
+            "locator": "Full centroid rank, G1–G3, complete adjacency, G17 and the regular arc analysis following G20"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-AFFINE-WITNESS-DERIVATIVE-COST",
+        "title": "The derivative cost of the three affine intersection witnesses",
+        "kind": "claim",
+        "scope": "For every balanced planar three-cell Gaussian global maximizer at .9335 <= r < 1, the correlation derivative at fixed cells exceeds or equals the unoriented JT4 energy plus (1-r)/(20h) times the unweighted squared normal fit error D, where h=sqrt(1-r^2). The sum of squared matched masses is at most 180D. This gives AW1 even if the maximizing submeasures for different pairs overlap.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_AFFINE_WITNESS_COST.md",
+            "sha256": "2a608d0534da77860ba73bf2a0772971713d9ae8494bda624fa3b108dbad3a51",
+            "locator": "AW1 and AW4–AW6, conditional row bound and unweighted normal fit"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_GLOBAL_OBSTRUCTIONS.md",
+            "sha256": "275e05e2ba083cd9302a6920bbae4d6aa3143ecbd193d8b7d4550c8c569eb462",
+            "locator": "Full centroid rank, G1–G3, complete adjacency, G17 and the regular arc analysis following G20"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_COUPLED_TRANSLATION_TEST.md",
+            "sha256": "e9fd118913c7d2e30b19d68baa63374d32325aaa868f45d3938bd36c79597627",
+            "locator": "JT4, flux correction and derivative identity"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_PRICED_JUNCTION_RANK.md",
+            "sha256": "019dd2b1aa93b0814b8eafce4818da904550bd6b3bcc3a8d3f005f6647bbf192",
+            "locator": "PRJ2 only, unconditional price bound from VV8 and ILC2–ILC3"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-EXPLICIT-UNORIENTED-INTERACTION-GAP",
+        "title": "Explicit lower bound for the derivative minus the unoriented interaction",
+        "kind": "claim",
+        "scope": "At every balanced nonsimplex planar Gaussian three-cell global maximizer on [.9335,1), D > 10^(-9) h^4 and the fixed-partition derivative minus the JT4 surface energy is strictly above 5*10^(-11)(1-r)h^3, where h=sqrt(1-r^2). The derivative comparison at a right contact therefore forces a surface shortfall against the tripod.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_AFFINE_WITNESS_COST.md",
+            "sha256": "2a608d0534da77860ba73bf2a0772971713d9ae8494bda624fa3b108dbad3a51",
+            "locator": "AW2, uniform scale for the residual and right-contact consequence"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_GAUSSIAN_DISTANCE.md",
+            "sha256": "9bbd0f41e748cb2a1ac4e7cc8acb0b547d6a7ea5605292cefd7f1b4fced5d0ef",
+            "locator": "Isolation by label distance, (1) and GD1–GD5"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-EXPLICIT-FINITE-ARM-EXCLUSION",
+        "title": "An explicit finite length and starting radius for three tagged arcs",
+        "kind": "claim",
+        "scope": "For a balanced planar Gaussian three-cell global maximizer at .9335 <= r < 1 with derivative at most that of the tripod, three embedded arcs, one per interface tag, of ordinary length at least sqrt(2 log(10^12/h^6)) starting at distances at most 10^(-12) h^8 force the centered regular tripod. The starts may differ and h=sqrt(1-r^2).",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_AFFINE_WITNESS_COST.md",
+            "sha256": "2a608d0534da77860ba73bf2a0772971713d9ae8494bda624fa3b108dbad3a51",
+            "locator": "AW7, finite arclength restriction and tail estimate"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_ORIGIN_ARM_SURFACE_COMPARISON.md",
+            "sha256": "e4bda9a6fa005d6f297addd1ae676641f93565224596a3cd748bd686bc84cfb0",
+            "locator": "OA2–OA5, pointwise kernel comparison"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-APPROXIMATE-PAIR-CUTS",
+        "title": "Three simultaneous approximate affine cuts force the tripod",
+        "kind": "claim",
+        "scope": "At .9335 <= r < 1 a balanced planar Gaussian three-cell global maximizer is the regular centered tripod if three pair cuts have union error at most (10^(-5) sqrt(1-r^2))^70. Consequently a nonsimplex maximizer has total matched mass above that bound. The estimate does not give a lower bound of this size on each pair.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_APPROXIMATE_PAIR_CUTS.md",
+            "sha256": "1e9134f2d902d7f23c40c68aeee9f731affa33a7ef4b400319d6e0a004a436c4",
+            "locator": "AP1, disk chords, closing the sectors, ray contrast (3) and recentering"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_GAUSSIAN_DISTANCE.md",
+            "sha256": "9bbd0f41e748cb2a1ac4e7cc8acb0b547d6a7ea5605292cefd7f1b4fced5d0ef",
+            "locator": "Isolation by label distance, (1) and GD1–GD5"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_AFFINE_WITNESS_COST.md",
+            "sha256": "2a608d0534da77860ba73bf2a0772971713d9ae8494bda624fa3b108dbad3a51",
+            "locator": "AW3, thresholding and adjusted winner rule"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-FINITE-SITE-EDIT-EXCLUSION",
+        "title": "Strict loss for simultaneous edits over disks of small total radius",
+        "kind": "claim",
+        "scope": "For a fixed balanced planar Gaussian three-cell global maximizer at 0 < r < 1 and any bounded disk, edits supported there over planar disks of sufficiently small summed radii lose at least a positive constant times adjusted score regret plus squared changed mass for the priced objective. Constants may depend on the maximizer, correlation and containing disk and work in all finite auxiliary Gaussian dimensions. Balanced edits lose the same amount of stability.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_FINITE_SITE_EDITS.md",
+            "sha256": "aa18773ba5324f7bca855f05835340f926f3080b02b205e620e32b651011d67b",
+            "locator": "FS1–FS4, strict point inequality via dilation, compact localization and cylinder bound"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_GLOBAL_OBSTRUCTIONS.md",
+            "sha256": "275e05e2ba083cd9302a6920bbae4d6aa3143ecbd193d8b7d4550c8c569eb462",
+            "locator": "Full centroid rank, G1–G3, complete adjacency, G17 and the regular arc analysis following G20"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_FIRST_CONTACT_VARIATIONS.md",
+            "sha256": "cdebec71889789b6e7838c713ea8f33f121a082bb4553251e05ccc73ccc7b25c",
+            "locator": "FC4, positive Hessian at an interior dormant tie"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_CENTRAL_INTERFACE_COMPACTNESS.md",
+            "sha256": "7b6f1e54d877e2cbcb0774582e7c68c44bfa449a78516e04bc01ad72ca873f58",
+            "locator": "CC1, positive Hessian at the wall at any radius"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_GLOBAL_INTERFACE_BOUNDS.md",
+            "sha256": "0861e4f053e692170911f6f7369e42e4df14da3a2b01daedb0b07edf69484981",
+            "locator": "IB1 and polynomial length growth"
+          }
+        ]
+      },
+      {
+        "id": "GAP-PIS-THREE-CELL-AFFINE-PAIR-EXISTENCE",
+        "title": "Existence of one affinely separated pair at a planar maximizer",
+        "scope": "For every .9335 < r < 1-8.82*10^(-16), prove that every balanced planar Gaussian three-cell global maximizer has two distinct cells separated by an affine line up to null sets. Equivalently, at least one of the three maximal matched masses in AW3 vanishes.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_AFFINE_WITNESS_COST.md",
+            "sha256": "2a608d0534da77860ba73bf2a0772971713d9ae8494bda624fa3b108dbad3a51",
+            "locator": "AW3 and the open separation implication"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_APPROXIMATE_PAIR_CUTS.md",
+            "sha256": "1e9134f2d902d7f23c40c68aeee9f731affa33a7ef4b400319d6e0a004a436c4",
+            "locator": "AP1, simultaneous approximate cuts"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_FINITE_SITE_EDITS.md",
+            "sha256": "aa18773ba5324f7bca855f05835340f926f3080b02b205e620e32b651011d67b",
+            "locator": "FS1, obstruction to localized edits"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SEPARATED_COMMON_LEVEL.md",
+            "sha256": "ef7586d5e438db43c7ae33d7d638433b08c26c67515bd8f35830e31b2e8b489d",
+            "locator": "CL1–CL3, rigidity conditional on one separated pair"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "next_action": "Control the joint geometry of three positive matched masses. At a last contact, bound the JT4 surface shortfall below the required AW1 or AW2 cost, or obtain the three arcs in AW7. FS1 precludes a gain solely from shrinking disks around fixed witnesses."
       }
     ],
     "implications": [
@@ -897188,6 +897412,137 @@
           "sha256": "e873b2698d6a2b7a879440eaa1606ce24f4a1416f0efaa17e846d8f5f34c92b4",
           "locator": "TS, statement and conclusion for Lu v1, Question 40.4"
         }
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-TWO-HALFSPACE-EXCLUSION",
+        "premises": [
+          "EXT-PIS-BORELL-TWO-SET-GAUSSIAN-COMPARISON"
+        ],
+        "conclusion": "PIS-THREE-CELL-TWO-HALFSPACE-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_TWO_HALFSPACE_EXCLUSION.md",
+          "sha256": "e2b2f3576e217d0ed2b78831bdbee21cc2153765c599bda53d26d52e28d68f76",
+          "locator": "TH1, joint tail estimate and binary disagreement count"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-AFFINE-MATCHED-MASS",
+        "premises": [
+          "PIS-THREE-CELL-MAXIMIZER-FULL-ACTIVE-RANK"
+        ],
+        "conclusion": "PIS-THREE-CELL-AFFINE-MATCHED-MASS",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_AFFINE_WITNESS_COST.md",
+          "sha256": "2a608d0534da77860ba73bf2a0772971713d9ae8494bda624fa3b108dbad3a51",
+          "locator": "From four points to maximal matched mass, AW3"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-AFFINE-WITNESS-DERIVATIVE-COST",
+        "premises": [
+          "PIS-THREE-CELL-AFFINE-MATCHED-MASS",
+          "EXT-PIS-MILMAN-NEEMAN-PERIMETER-MINIMUM-AND-UNIQUENESS",
+          "PIS-THREE-CELL-MEHLER-INTERFACE-ENERGY-DERIVATIVE-BOUND",
+          "PIS-THREE-CELL-MAXIMIZER-COMPLETE-ADJACENCY",
+          "PIS-THREE-CELL-MAXIMIZER-EXTRINSIC-GAP-AND-FLUX",
+          "PIS-THREE-CELL-VOLUME-VALUE-STRONG-CONVEXITY",
+          "PIS-THREE-CELL-INTERNAL-CUT"
+        ],
+        "conclusion": "PIS-THREE-CELL-AFFINE-WITNESS-DERIVATIVE-COST",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_AFFINE_WITNESS_COST.md",
+          "sha256": "2a608d0534da77860ba73bf2a0772971713d9ae8494bda624fa3b108dbad3a51",
+          "locator": "AW1 and AW4–AW6, conditional row bound and unweighted normal fit"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-EXPLICIT-UNORIENTED-INTERACTION-GAP",
+        "premises": [
+          "PIS-THREE-CELL-TWO-HALFSPACE-EXCLUSION",
+          "PIS-THREE-CELL-AFFINE-WITNESS-DERIVATIVE-COST",
+          "PIS-THREE-CELL-GAUSSIAN-DISTANCE"
+        ],
+        "conclusion": "PIS-THREE-CELL-EXPLICIT-UNORIENTED-INTERACTION-GAP",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_AFFINE_WITNESS_COST.md",
+          "sha256": "2a608d0534da77860ba73bf2a0772971713d9ae8494bda624fa3b108dbad3a51",
+          "locator": "AW2, uniform scale for the residual and right-contact consequence"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-EXPLICIT-FINITE-ARM-EXCLUSION",
+        "premises": [
+          "PIS-THREE-CELL-EXPLICIT-UNORIENTED-INTERACTION-GAP",
+          "PIS-THREE-CELL-ORIGIN-ARM-DERIVATIVE-LOWER-BOUND"
+        ],
+        "conclusion": "PIS-THREE-CELL-EXPLICIT-FINITE-ARM-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_AFFINE_WITNESS_COST.md",
+          "sha256": "2a608d0534da77860ba73bf2a0772971713d9ae8494bda624fa3b108dbad3a51",
+          "locator": "AW7, finite arclength restriction and tail estimate"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-APPROXIMATE-PAIR-CUTS",
+        "premises": [
+          "PIS-THREE-CELL-AFFINE-MATCHED-MASS",
+          "PIS-THREE-CELL-TWO-HALFSPACE-EXCLUSION",
+          "PIS-THREE-CELL-GAUSSIAN-DISTANCE"
+        ],
+        "conclusion": "PIS-THREE-CELL-APPROXIMATE-PAIR-CUTS",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_APPROXIMATE_PAIR_CUTS.md",
+          "sha256": "1e9134f2d902d7f23c40c68aeee9f731affa33a7ef4b400319d6e0a004a436c4",
+          "locator": "AP1, disk chords, closing the sectors, ray contrast (3) and recentering"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-FINITE-SITE-EDIT-EXCLUSION",
+        "premises": [
+          "PIS-THREE-CELL-MAXIMIZER-REGULAR-TRIPLE-STRUCTURE",
+          "PIS-THREE-CELL-DORMANT-INTERIOR-SCORE-TIE-EXCLUSION",
+          "PIS-THREE-CELL-MAXIMIZER-COMPLETE-ADJACENCY",
+          "PIS-THREE-CELL-MAXIMIZER-FULL-ACTIVE-RANK",
+          "PIS-THREE-CELL-GLOBAL-FLUX-MATRIX",
+          "PIS-THREE-CELL-GLOBAL-INTERFACE-LENGTH",
+          "PIS-THREE-CELL-MAXIMIZER-TRANSLATION-CUTS"
+        ],
+        "conclusion": "PIS-THREE-CELL-FINITE-SITE-EDIT-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_FINITE_SITE_EDITS.md",
+          "sha256": "aa18773ba5324f7bca855f05835340f926f3080b02b205e620e32b651011d67b",
+          "locator": "FS1–FS4, strict point inequality via dilation, compact localization and cylinder bound"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "JOIN-PIS-THREE-CELL-AFFINE-PAIR-EXISTENCE",
+        "premises": [
+          "EXT-PIS-HEILMAN-TARTER-MAXIMIZER-DIMENSION-REDUCTION",
+          "GAP-PIS-THREE-CELL-AFFINE-PAIR-EXISTENCE",
+          "PIS-THREE-CELL-AFFINE-PAIR-RIGIDITY"
+        ],
+        "conclusion": "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_AFFINE_WITNESS_COST.md",
+          "sha256": "2a608d0534da77860ba73bf2a0772971713d9ae8494bda624fa3b108dbad3a51",
+          "locator": "The open separation implication, planar reduction and cylindrification"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -998674,6 +999029,14 @@
                 "EXT-PIS-MILMAN-NEEMAN-PERIMETER-MINIMUM-AND-UNIQUENESS",
                 "PIS-THREE-CELL-PRINCIPAL-FACES"
               ]
+            },
+            {
+              "path": "plurality-stability/THREE_CELL_AFFINE_WITNESS_COST.md",
+              "locator": "Theorem 1.1, two-cell conditional isoperimetry in AW4 and balanced three-cell perimeter in AW5",
+              "nodes": [
+                "EXT-PIS-MILMAN-NEEMAN-PERIMETER-MINIMUM-AND-UNIQUENESS"
+              ],
+              "role": "mathematical_input"
             }
           ]
         },
@@ -998974,6 +999337,14 @@
                 "PIS-REAL-POWER-DIMENSION",
                 "PIS-REAL-POWER-BOUNDED-EXPONENTS"
               ]
+            },
+            {
+              "path": "plurality-stability/THREE_CELL_AFFINE_WITNESS_COST.md",
+              "locator": "Lemma 2.3 and Theorem 1.9, existence and reduction to a planar maximizer in the open separation implication",
+              "nodes": [
+                "EXT-PIS-HEILMAN-TARTER-MAXIMIZER-DIMENSION-REDUCTION"
+              ],
+              "role": "mathematical_input"
             }
           ]
         },
@@ -1001348,6 +1001719,14 @@
                 "PIS-FOUR-CUT-CAP-COMPARISON",
                 "EXT-PIS-BORELL-FUNCTIONAL-COMPARISON"
               ]
+            },
+            {
+              "path": "plurality-stability/THREE_CELL_TWO_HALFSPACE_EXCLUSION.md",
+              "locator": "Theorem 1.1 on identical mass-third sets, lower bound on binary disagreement in TH1",
+              "nodes": [
+                "EXT-PIS-BORELL-TWO-SET-GAUSSIAN-COMPARISON"
+              ],
+              "role": "mathematical_input"
             }
           ],
           "verification": "source_read",
@@ -1446670,6 +1447049,97 @@
           ],
           "statements": [],
           "explanation": "Proposed internal written proof for Lu v1, Question 40.4. The moving cutoff comparison, rare deletion estimate and nonlinear transfer require independent mathematical review. No effective threshold, computation, formal verification or external review."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_AFFINE_WITNESS_COST.md",
+          "sha256": "2a608d0534da77860ba73bf2a0772971713d9ae8494bda624fa3b108dbad3a51",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-AFFINE-MATCHED-MASS",
+            "PIS-THREE-CELL-AFFINE-WITNESS-DERIVATIVE-COST",
+            "PIS-THREE-CELL-EXPLICIT-UNORIENTED-INTERACTION-GAP",
+            "PIS-THREE-CELL-EXPLICIT-FINITE-ARM-EXCLUSION"
+          ],
+          "dependencies": [
+            "EXT-PIS-HEILMAN-TARTER-MAXIMIZER-DIMENSION-REDUCTION",
+            "EXT-PIS-MILMAN-NEEMAN-PERIMETER-MINIMUM-AND-UNIQUENESS",
+            "PIS-THREE-CELL-AFFINE-PAIR-RIGIDITY",
+            "PIS-THREE-CELL-GAUSSIAN-DISTANCE",
+            "PIS-THREE-CELL-INTERNAL-CUT",
+            "PIS-THREE-CELL-MAXIMIZER-COMPLETE-ADJACENCY",
+            "PIS-THREE-CELL-MAXIMIZER-EXTRINSIC-GAP-AND-FLUX",
+            "PIS-THREE-CELL-MAXIMIZER-FULL-ACTIVE-RANK",
+            "PIS-THREE-CELL-MEHLER-INTERFACE-ENERGY-DERIVATIVE-BOUND",
+            "PIS-THREE-CELL-ORIGIN-ARM-DERIVATIVE-LOWER-BOUND",
+            "PIS-THREE-CELL-TWO-HALFSPACE-EXCLUSION",
+            "PIS-THREE-CELL-VOLUME-VALUE-STRONG-CONVEXITY"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-AFFINE-PAIR-EXISTENCE",
+            "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED",
+            "GAP-PIS-THREE-CELL-SHARP-LABEL-PLANE-SURFACE-STRESS"
+          ],
+          "statements": [],
+          "explanation": "AW1–AW7 quantify affine witness mass, the derivative residual and a sufficient three-arm configuration. Existence of a separated pair remains open."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_TWO_HALFSPACE_EXCLUSION.md",
+          "sha256": "e2b2f3576e217d0ed2b78831bdbee21cc2153765c599bda53d26d52e28d68f76",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-TWO-HALFSPACE-EXCLUSION"
+          ],
+          "dependencies": [
+            "EXT-PIS-BORELL-TWO-SET-GAUSSIAN-COMPARISON"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-AFFINE-PAIR-EXISTENCE",
+            "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED"
+          ],
+          "statements": [],
+          "explanation": "TH1 excludes two simultaneous halfspace approximations by comparing binary disagreements to transitions."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_FINITE_SITE_EDITS.md",
+          "sha256": "aa18773ba5324f7bca855f05835340f926f3080b02b205e620e32b651011d67b",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-FINITE-SITE-EDIT-EXCLUSION"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-DORMANT-INTERIOR-SCORE-TIE-EXCLUSION",
+            "PIS-THREE-CELL-GLOBAL-FLUX-MATRIX",
+            "PIS-THREE-CELL-GLOBAL-INTERFACE-LENGTH",
+            "PIS-THREE-CELL-MAXIMIZER-COMPLETE-ADJACENCY",
+            "PIS-THREE-CELL-MAXIMIZER-FULL-ACTIVE-RANK",
+            "PIS-THREE-CELL-MAXIMIZER-REGULAR-TRIPLE-STRUCTURE",
+            "PIS-THREE-CELL-MAXIMIZER-TRANSLATION-CUTS"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-AFFINE-PAIR-EXISTENCE",
+            "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED"
+          ],
+          "statements": [],
+          "explanation": "FS1–FS4 use a balanced dilation to give strict simultaneous point-transfer loss on compact sets."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_APPROXIMATE_PAIR_CUTS.md",
+          "sha256": "1e9134f2d902d7f23c40c68aeee9f731affa33a7ef4b400319d6e0a004a436c4",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-APPROXIMATE-PAIR-CUTS"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-AFFINE-MATCHED-MASS",
+            "PIS-THREE-CELL-GAUSSIAN-DISTANCE",
+            "PIS-THREE-CELL-TWO-HALFSPACE-EXCLUSION"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-AFFINE-PAIR-EXISTENCE",
+            "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED"
+          ],
+          "statements": [],
+          "explanation": "AP1 turns three approximate cuts into sectors and compares the two endpoint winner contrasts along a shared ray."
         }
       ]
     },

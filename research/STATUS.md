@@ -16,7 +16,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 
 [Topic guide](moments/README.md)
 
-**Computed obligations:** 64 unresolved; 42 resolved within their exact scope.
+**Computed obligations:** 65 unresolved; 42 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
