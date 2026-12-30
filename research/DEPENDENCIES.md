@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 24743 claim/source nodes, 19499 implication rules and 156 documented equivalence components. conditional: 290; falsified: 53; open: 1018; proved: 23382.
+The graph contains 24751 claim/source nodes, 19506 implication rules and 156 documented equivalence components. conditional: 290; falsified: 53; open: 1018; proved: 23390.
 
 The complete endpoint inventory contains 1225 records. Curated topic obligation lists omit 159 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -15142,6 +15142,13 @@ A strict projective witness requires rank at least seven and nullity at least ni
 | [COMB-LOOP-SPHERE](combinatorics/PAIRING_LOOPS.md) | proved | complete | none in declared routes |
 | [COMB-LOOP-PLANE](combinatorics/PAIRING_LOOPS.md) | proved | complete | none in declared routes |
 | [COMB-LOOP-EXAMPLES](combinatorics/PAIRING_LOOPS.md) | proved | complete | none in declared routes |
+| [COMB-PLANAR-INCIDENCES](combinatorics/PAIRING_PLANAR.md) | proved | complete | none in declared routes |
+| [COMB-PLANAR-SIX](combinatorics/PAIRING_PLANAR.md) | proved | complete | none in declared routes |
+| [COMB-PLANAR-RECONSTRUCTION](combinatorics/PAIRING_PLANAR.md) | proved | complete | none in declared routes |
+| [COMB-PLANAR-CONGRUENCES](combinatorics/PAIRING_PLANAR.md) | proved | complete | none in declared routes |
+| [COMB-PLANAR-RESIDUE](combinatorics/PAIRING_PLANAR.md) | proved | complete | none in declared routes |
+| [COMB-PLANAR-DIVISIBILITY](combinatorics/PAIRING_PLANAR.md) | proved | complete | none in declared routes |
+| [COMB-PLANAR-EXAMPLES](combinatorics/PAIRING_PLANAR.md) | proved | complete | none in declared routes |
 | [COMB-CDC-PENROSE](combinatorics/CYCLE_COVERS.md) | proved | complete | none in declared routes |
 | [COMB-CDC-AFFINE](combinatorics/CYCLE_COVERS.md) | proved | complete | none in declared routes |
 | [COMB-CDC-LIFT](combinatorics/CYCLE_COVERS.md) | proved | complete | none in declared routes |
@@ -15868,7 +15875,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 86 routes (275 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 86 routes (283 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

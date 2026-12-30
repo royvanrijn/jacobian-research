@@ -325,6 +325,12 @@ exists then **all** the \(z_D\) vanish together. Uniformity on
 the space of all pairings does not show that this event occurs
 inside the star slice. This is the remaining proof obligation.
 
+For a [planar test](PAIRING_PLANAR.md#noncrossing-boundary-equations),
+one can count single vertex cuts and pairs of adjacent cuts in
+rank-four row spaces. At a degree-six vertex a weighted difference
+of these counts detects the same strictness. Simultaneous vanishing
+also constrains the full boundary table there.
+
 ## Finite checks
 
 **Proposition (Six sphere counts).**

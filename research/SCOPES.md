@@ -132609,6 +132609,104 @@ A strict projective witness requires rank at least seven and nullity at least ni
 
 **Verification limits:** Internal exact replay with CPython 3.12.3, using separate rank-four and loop enumerations. No formal verification or external review.
 
+### COMB-PLANAR-INCIDENCES
+
+[Rank-four row counts from deleting a vertex and contracting an edge](combinatorics/PAIRING_PLANAR.md)
+
+**Exact scope:** On a simple sphere triangulation of order n≥9 let t=χ_G(4)/24. The rank-four star solutions containing the vertex cut s_v number R_v=2^(n−1−deg v)χ_(G−v)(4)/24−t. Those containing both s_v and s_w number t for a nonedge and χ_(G/vw)(4)/24 for an edge, provided a face misses both vertices.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written projection and Pfaffian argument, with the homogeneous-plane criterion for simultaneous vanishing.
+
+### COMB-PLANAR-SIX
+
+[Testing strictness by the six adjacent pairs of cuts](combinatorics/PAIRING_PLANAR.md)
+
+**Exact scope:** At degree six on a simple sphere triangulation of order n≥9, put m=n−7 and X_v=Σ_(w adjacent to v)R_vw. Then (8·2^m−21)t ≤ 21R_v−10·2^m X_v ≤ (28·2^m−21)t. Strict positivity of the middle term detects some homogeneous-plane incidence.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written noncrossing partition expansion and displayed table of all 15 columns, also checked with exact integers. Universal positivity remains open.
+
+### COMB-PLANAR-RECONSTRUCTION
+
+[Reconstructing the boundary counts under simultaneous vanishing](combinatorics/PAIRING_PLANAR.md)
+
+**Exact scope:** If all homogeneous-plane incidences vanish, four consecutive adjacent pair counts at a degree-six vertex determine the entire hexagonal extension table. In cyclic order p₀−p₃=p₄−p₁=p₂−p₅. At a degree-five vertex all incident counts coincide. These local equations admit positive numerical data.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written reduction via boundary partitions and exact rational elimination at lengths five and six. No assertion of disk realization.
+
+### COMB-PLANAR-CONGRUENCES
+
+[Planar congruences for independent deletions and edge incidences](combinatorics/PAIRING_PLANAR.md)
+
+**Exact scope:** On a simple sphere triangulation of order n≥9, independent deletion multiplies the labelled four-colouring count modulo five by 2^Σ(deg v−3) over deleted vertices. R_v≡(2^(n−4)−1)t mod 5. At simultaneous vanishing each adjacent pair count with a face missing both endpoints is divisible by three.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument on noncrossing quotients of the rim, including digons and chords.
+
+### COMB-PLANAR-RESIDUE
+
+[Recovering the full colour count from a single rank-four incidence count](combinatorics/PAIRING_PLANAR.md)
+
+**Exact scope:** On a simple sphere triangulation with minimum degree five, facial triangles and no induced quadrilateral, t=χ_G(4)/24 is at most 30·2^(n−12). At every vertex of degree five or six, t is the least nonnegative residue of −R_v modulo 2^(n−7). Divisibility of one such R_v is equivalent to simultaneous vanishing.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Two disjoint pentagonal wheels from Euler’s formula, disk traversal, exact five-list check and the single-cut identity. Excluding the zero residue is open.
+
+### COMB-PLANAR-DIVISIBILITY
+
+[Simultaneous divisibility on internally six-connected spheres](combinatorics/PAIRING_PLANAR.md)
+
+**Exact scope:** For fixed h≥1 and b≥0 there is a four-colourable internally six-connected sphere triangulation whose labelled four-colouring count is divisible by 15^h even after vertex deletions and edge contractions involving at most b original vertices. In particular all single and paired vertex-cut counts and all nonspanning plane counts can vanish modulo 15^h with t positive.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written gluing and iteration using exact integer transfers and two finite short-cycle checks. No claim for spanning plane counts or vanishing over the integers.
+
+### COMB-PLANAR-EXAMPLES
+
+[Direct rank-four incidences on two triangulations](combinatorics/PAIRING_PLANAR.md)
+
+**Exact scope:** There are 89550 rank-four star solutions on the icosahedron and 1725052 on the 14-vertex sphere in the checker. The latter has (R_v,X_v,Δ_v)=(6380,84,26460) at both degree-six vertices.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal CPython 3.12.3 replay with symplectic labellings, separate enumeration of disk colourings and exact incidence comparisons.
+
 ### COMB-CDC-PENROSE
 
 [Five ordered covers from the binary matroid Penrose polynomial](combinatorics/CYCLE_COVERS.md)

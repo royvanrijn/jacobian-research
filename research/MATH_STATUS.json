@@ -197343,7 +197343,7 @@
           "sources": [
             {
               "path": "combinatorics/PAIRING_LOOPS.md",
-              "sha256": "ade572d6df335048e60ccd262f338ab6cebe5714933d18fdfe85a11f3cb8a95a",
+              "sha256": "978cda9177146b4f319b3d47ae3224cbb06638dedcacf9396d6b7d180314d386",
               "locator": "Theorem (Exact loop expansion)."
             }
           ]
@@ -197367,7 +197367,7 @@
           "sources": [
             {
               "path": "combinatorics/PAIRING_LOOPS.md",
-              "sha256": "ade572d6df335048e60ccd262f338ab6cebe5714933d18fdfe85a11f3cb8a95a",
+              "sha256": "978cda9177146b4f319b3d47ae3224cbb06638dedcacf9396d6b7d180314d386",
               "locator": "Theorem (Matching sum)."
             }
           ]
@@ -197391,7 +197391,7 @@
           "sources": [
             {
               "path": "combinatorics/PAIRING_LOOPS.md",
-              "sha256": "ade572d6df335048e60ccd262f338ab6cebe5714933d18fdfe85a11f3cb8a95a",
+              "sha256": "978cda9177146b4f319b3d47ae3224cbb06638dedcacf9396d6b7d180314d386",
               "locator": "Theorem (Loop lower bound)."
             }
           ]
@@ -197415,7 +197415,7 @@
           "sources": [
             {
               "path": "combinatorics/PAIRING_LOOPS.md",
-              "sha256": "ade572d6df335048e60ccd262f338ab6cebe5714933d18fdfe85a11f3cb8a95a",
+              "sha256": "978cda9177146b4f319b3d47ae3224cbb06638dedcacf9396d6b7d180314d386",
               "locator": "Corollary (Exponential coefficient on the sphere)."
             }
           ]
@@ -197439,7 +197439,7 @@
           "sources": [
             {
               "path": "combinatorics/PAIRING_LOOPS.md",
-              "sha256": "ade572d6df335048e60ccd262f338ab6cebe5714933d18fdfe85a11f3cb8a95a",
+              "sha256": "978cda9177146b4f319b3d47ae3224cbb06638dedcacf9396d6b7d180314d386",
               "locator": "Proposition (Containing a prescribed plane)."
             }
           ]
@@ -197466,8 +197466,188 @@
           "sources": [
             {
               "path": "combinatorics/PAIRING_LOOPS.md",
-              "sha256": "ade572d6df335048e60ccd262f338ab6cebe5714933d18fdfe85a11f3cb8a95a",
+              "sha256": "978cda9177146b4f319b3d47ae3224cbb06638dedcacf9396d6b7d180314d386",
               "locator": "Proposition (Six sphere counts)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/PAIRING_PLANAR.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-PLANAR-INCIDENCES",
+          "title": "Rank-four row counts from deleting a vertex and contracting an edge",
+          "scope": "On a simple sphere triangulation of order n≥9 let t=χ_G(4)/24. The rank-four star solutions containing the vertex cut s_v number R_v=2^(n−1−deg v)χ_(G−v)(4)/24−t. Those containing both s_v and s_w number t for a nonedge and χ_(G/vw)(4)/24 for an edge, provided a face misses both vertices.",
+          "proof_type": "written",
+          "verification_note": "Written projection and Pfaffian argument, with the homogeneous-plane criterion for simultaneous vanishing.",
+          "sources": [
+            {
+              "path": "combinatorics/PAIRING_PLANAR.md",
+              "sha256": "202973dfe98b88fecf26c53621f68dfe74b6b43e0eda929adc2f82a0b07c699d",
+              "locator": "Proposition (Vertex and edge incidences)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_pairing_planar.py",
+          "artifact_hash": "sha256:b5fc8817ed3907f06795e3a8e40787db259978fb3e7568e1642c7a707607240e",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/PAIRING_PLANAR.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_pairing_planar.py"
+          ],
+          "id": "COMB-PLANAR-SIX",
+          "title": "Testing strictness by the six adjacent pairs of cuts",
+          "scope": "At degree six on a simple sphere triangulation of order n≥9, put m=n−7 and X_v=Σ_(w adjacent to v)R_vw. Then (8·2^m−21)t ≤ 21R_v−10·2^m X_v ≤ (28·2^m−21)t. Strict positivity of the middle term detects some homogeneous-plane incidence.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Written noncrossing partition expansion and displayed table of all 15 columns, also checked with exact integers. Universal positivity remains open.",
+          "sources": [
+            {
+              "path": "combinatorics/PAIRING_PLANAR.md",
+              "sha256": "202973dfe98b88fecf26c53621f68dfe74b6b43e0eda929adc2f82a0b07c699d",
+              "locator": "Theorem (Degree-six comparison)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_pairing_planar.py",
+          "artifact_hash": "sha256:b5fc8817ed3907f06795e3a8e40787db259978fb3e7568e1642c7a707607240e",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/PAIRING_PLANAR.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_pairing_planar.py"
+          ],
+          "id": "COMB-PLANAR-RECONSTRUCTION",
+          "title": "Reconstructing the boundary counts under simultaneous vanishing",
+          "scope": "If all homogeneous-plane incidences vanish, four consecutive adjacent pair counts at a degree-six vertex determine the entire hexagonal extension table. In cyclic order p₀−p₃=p₄−p₁=p₂−p₅. At a degree-five vertex all incident counts coincide. These local equations admit positive numerical data.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Written reduction via boundary partitions and exact rational elimination at lengths five and six. No assertion of disk realization.",
+          "sources": [
+            {
+              "path": "combinatorics/PAIRING_PLANAR.md",
+              "sha256": "202973dfe98b88fecf26c53621f68dfe74b6b43e0eda929adc2f82a0b07c699d",
+              "locator": "Proposition (Reconstruction at zero)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/PAIRING_PLANAR.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-PLANAR-CONGRUENCES",
+          "title": "Planar congruences for independent deletions and edge incidences",
+          "scope": "On a simple sphere triangulation of order n≥9, independent deletion multiplies the labelled four-colouring count modulo five by 2^Σ(deg v−3) over deleted vertices. R_v≡(2^(n−4)−1)t mod 5. At simultaneous vanishing each adjacent pair count with a face missing both endpoints is divisible by three.",
+          "proof_type": "written",
+          "verification_note": "Written argument on noncrossing quotients of the rim, including digons and chords.",
+          "sources": [
+            {
+              "path": "combinatorics/PAIRING_PLANAR.md",
+              "sha256": "202973dfe98b88fecf26c53621f68dfe74b6b43e0eda929adc2f82a0b07c699d",
+              "locator": "Theorem (Deletion and contraction tests)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_pairing_planar.py",
+          "artifact_hash": "sha256:b5fc8817ed3907f06795e3a8e40787db259978fb3e7568e1642c7a707607240e",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/PAIRING_PLANAR.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_pairing_planar.py"
+          ],
+          "id": "COMB-PLANAR-RESIDUE",
+          "title": "Recovering the full colour count from a single rank-four incidence count",
+          "scope": "On a simple sphere triangulation with minimum degree five, facial triangles and no induced quadrilateral, t=χ_G(4)/24 is at most 30·2^(n−12). At every vertex of degree five or six, t is the least nonnegative residue of −R_v modulo 2^(n−7). Divisibility of one such R_v is equivalent to simultaneous vanishing.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Two disjoint pentagonal wheels from Euler’s formula, disk traversal, exact five-list check and the single-cut identity. Excluding the zero residue is open.",
+          "sources": [
+            {
+              "path": "combinatorics/PAIRING_PLANAR.md",
+              "sha256": "202973dfe98b88fecf26c53621f68dfe74b6b43e0eda929adc2f82a0b07c699d",
+              "locator": "Theorem (Single incidence residue)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_pairing_planar.py",
+          "artifact_hash": "sha256:b5fc8817ed3907f06795e3a8e40787db259978fb3e7568e1642c7a707607240e",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/PAIRING_PLANAR.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_pairing_planar.py"
+          ],
+          "id": "COMB-PLANAR-DIVISIBILITY",
+          "title": "Simultaneous divisibility on internally six-connected spheres",
+          "scope": "For fixed h≥1 and b≥0 there is a four-colourable internally six-connected sphere triangulation whose labelled four-colouring count is divisible by 15^h even after vertex deletions and edge contractions involving at most b original vertices. In particular all single and paired vertex-cut counts and all nonspanning plane counts can vanish modulo 15^h with t positive.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Written gluing and iteration using exact integer transfers and two finite short-cycle checks. No claim for spanning plane counts or vanishing over the integers.",
+          "sources": [
+            {
+              "path": "combinatorics/PAIRING_PLANAR.md",
+              "sha256": "202973dfe98b88fecf26c53621f68dfe74b6b43e0eda929adc2f82a0b07c699d",
+              "locator": "Theorem (Simultaneous divisibility)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_pairing_planar.py",
+          "artifact_hash": "sha256:b5fc8817ed3907f06795e3a8e40787db259978fb3e7568e1642c7a707607240e",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/PAIRING_PLANAR.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_pairing_planar.py",
+            "combinatorics/replay/check_pairing_colours.py",
+            "combinatorics/replay/check_pairing_loops.py"
+          ],
+          "id": "COMB-PLANAR-EXAMPLES",
+          "title": "Direct rank-four incidences on two triangulations",
+          "scope": "There are 89550 rank-four star solutions on the icosahedron and 1725052 on the 14-vertex sphere in the checker. The latter has (R_v,X_v,Δ_v)=(6380,84,26460) at both degree-six vertices.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal CPython 3.12.3 replay with symplectic labellings, separate enumeration of disk colourings and exact incidence comparisons.",
+          "sources": [
+            {
+              "path": "combinatorics/PAIRING_PLANAR.md",
+              "sha256": "202973dfe98b88fecf26c53621f68dfe74b6b43e0eda929adc2f82a0b07c699d",
+              "locator": "Proposition (Two direct incidence counts)."
             }
           ]
         },
@@ -528988,12 +529168,27 @@
           },
           {
             "path": "combinatorics/PAIRING_LOOPS.md",
-            "sha256": "ade572d6df335048e60ccd262f338ab6cebe5714933d18fdfe85a11f3cb8a95a",
+            "sha256": "978cda9177146b4f319b3d47ae3224cbb06638dedcacf9396d6b7d180314d386",
             "locator": "Proposition (Containing a prescribed plane)."
+          },
+          {
+            "path": "combinatorics/PAIRING_PLANAR.md",
+            "sha256": "202973dfe98b88fecf26c53621f68dfe74b6b43e0eda929adc2f82a0b07c699d",
+            "locator": "Proposition (Reconstruction at zero)."
+          },
+          {
+            "path": "combinatorics/PAIRING_PLANAR.md",
+            "sha256": "202973dfe98b88fecf26c53621f68dfe74b6b43e0eda929adc2f82a0b07c699d",
+            "locator": "Theorem (Single incidence residue)."
+          },
+          {
+            "path": "combinatorics/PAIRING_PLANAR.md",
+            "sha256": "202973dfe98b88fecf26c53621f68dfe74b6b43e0eda929adc2f82a0b07c699d",
+            "locator": "Theorem (Simultaneous divisibility)."
           }
         ],
-        "next_action": "Find a rank-four solution whose row space contains two independent rows that restrict dependently at every star. Even one such incidence suffices by COMB-LOOP-PLANE.",
-        "assessment": "The loop expansion gives an exponential lower bound on the gap conditional on a Tait colouring. All the homogeneous-plane incidences vanish together in its absence. The icosahedron rules out demanding two rank-four solutions on the same quotient with rank-two difference."
+        "next_action": "Find a rank-four solution containing a homogeneous plane. On internally six-connected spheres show that 2^(n−7) fails to divide R_v at a vertex of degree five or six. At degree six one can also try to exclude equality in 21R_v≥10·2^(n−7)Σ R_vw using overlapping rims.",
+        "assessment": "All homogeneous-plane incidences vanish together in the absence of a Tait colouring. At zero the adjacent cut counts determine the entire six-rim table, but the local equations allow positive data. The vertex, adjacent pair and nonspanning plane counts can simultaneously vanish modulo any fixed power of 15 even on four-colourable internally six-connected spheres. The icosahedron rules out demanding rank-two differences on a common quotient."
       },
       {
         "id": "GAP-COMB-PARITY-CYCLE",
@@ -529325,6 +529520,24 @@
         "evidence_type": "exact_certificate"
       },
       {
+        "id": "SRC-COMB-PLANAR-COUNTS",
+        "title": "Exact planar rim, annulus and incidence calculations",
+        "scope": "The CPython checker reduces the two rim matrices, checks the pentagon lists, the degree-six totals and the five integral transfer matrices, verifies the short cycles on two capped cylinders and directly enumerates rank-four vertex incidences and deletion counts on two spheres.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_pairing_planar.py",
+            "sha256": "b5fc8817ed3907f06795e3a8e40787db259978fb3e7568e1642c7a707607240e",
+            "locator": "six_table, rim_kernel, matrices, short_cycles and vertex_counts"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
         "id": "SRC-COMB-LOOP-VARIATIONS",
         "title": "Homogeneous planes and variations of a binary Tait form",
         "scope": "For a connected simple cubic graph of binary cycle dimension b, N=(Σ_F 3^k(F)−1−3(2^b−1))/6 counts homogeneous rank-two forms. At a Tait form A the homogeneous part of U_A∧C has dimension h_A=Σ(k−1) and contains M_A=Σ(2^(k−1)−1) rank-two forms, using the three bichromatic cycle counts.",
@@ -529336,7 +529549,7 @@
         "sources": [
           {
             "path": "combinatorics/PAIRING_LOOPS.md",
-            "sha256": "ade572d6df335048e60ccd262f338ab6cebe5714933d18fdfe85a11f3cb8a95a",
+            "sha256": "978cda9177146b4f319b3d47ae3224cbb06638dedcacf9396d6b7d180314d386",
             "locator": "Lemma (Homogeneous planes and linear variations)."
           }
         ],
@@ -845798,7 +846011,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/PAIRING_LOOPS.md",
-          "sha256": "ade572d6df335048e60ccd262f338ab6cebe5714933d18fdfe85a11f3cb8a95a",
+          "sha256": "978cda9177146b4f319b3d47ae3224cbb06638dedcacf9396d6b7d180314d386",
           "locator": "Lemma (Homogeneous planes and linear variations)."
         }
       },
@@ -845813,7 +846026,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/PAIRING_LOOPS.md",
-          "sha256": "ade572d6df335048e60ccd262f338ab6cebe5714933d18fdfe85a11f3cb8a95a",
+          "sha256": "978cda9177146b4f319b3d47ae3224cbb06638dedcacf9396d6b7d180314d386",
           "locator": "Theorem (Exact loop expansion)."
         }
       },
@@ -845828,7 +846041,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/PAIRING_LOOPS.md",
-          "sha256": "ade572d6df335048e60ccd262f338ab6cebe5714933d18fdfe85a11f3cb8a95a",
+          "sha256": "978cda9177146b4f319b3d47ae3224cbb06638dedcacf9396d6b7d180314d386",
           "locator": "Theorem (Matching sum)."
         }
       },
@@ -845843,7 +846056,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/PAIRING_LOOPS.md",
-          "sha256": "ade572d6df335048e60ccd262f338ab6cebe5714933d18fdfe85a11f3cb8a95a",
+          "sha256": "978cda9177146b4f319b3d47ae3224cbb06638dedcacf9396d6b7d180314d386",
           "locator": "Theorem (Loop lower bound)."
         }
       },
@@ -845858,7 +846071,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/PAIRING_LOOPS.md",
-          "sha256": "ade572d6df335048e60ccd262f338ab6cebe5714933d18fdfe85a11f3cb8a95a",
+          "sha256": "978cda9177146b4f319b3d47ae3224cbb06638dedcacf9396d6b7d180314d386",
           "locator": "Corollary (Exponential coefficient on the sphere)."
         }
       },
@@ -845874,7 +846087,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/PAIRING_LOOPS.md",
-          "sha256": "ade572d6df335048e60ccd262f338ab6cebe5714933d18fdfe85a11f3cb8a95a",
+          "sha256": "978cda9177146b4f319b3d47ae3224cbb06638dedcacf9396d6b7d180314d386",
           "locator": "Proposition (Containing a prescribed plane)."
         }
       },
@@ -845892,8 +846105,118 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/PAIRING_LOOPS.md",
-          "sha256": "ade572d6df335048e60ccd262f338ab6cebe5714933d18fdfe85a11f3cb8a95a",
+          "sha256": "978cda9177146b4f319b3d47ae3224cbb06638dedcacf9396d6b7d180314d386",
           "locator": "Proposition (Six sphere counts)."
+        }
+      },
+      {
+        "id": "RULE-COMB-PLANAR-INCIDENCES",
+        "premises": [
+          "SRC-COMB-PAIRING-STARS",
+          "COMB-LOOP-PLANE"
+        ],
+        "conclusion": "COMB-PLANAR-INCIDENCES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/PAIRING_PLANAR.md",
+          "sha256": "202973dfe98b88fecf26c53621f68dfe74b6b43e0eda929adc2f82a0b07c699d",
+          "locator": "Proposition (Vertex and edge incidences)."
+        }
+      },
+      {
+        "id": "RULE-COMB-PLANAR-SIX",
+        "premises": [
+          "COMB-PLANAR-INCIDENCES",
+          "SRC-COMB-PLANAR-COUNTS"
+        ],
+        "conclusion": "COMB-PLANAR-SIX",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/PAIRING_PLANAR.md",
+          "sha256": "202973dfe98b88fecf26c53621f68dfe74b6b43e0eda929adc2f82a0b07c699d",
+          "locator": "Theorem (Degree-six comparison)."
+        }
+      },
+      {
+        "id": "RULE-COMB-PLANAR-RECONSTRUCTION",
+        "premises": [
+          "COMB-PLANAR-SIX",
+          "SRC-COMB-PLANAR-COUNTS"
+        ],
+        "conclusion": "COMB-PLANAR-RECONSTRUCTION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/PAIRING_PLANAR.md",
+          "sha256": "202973dfe98b88fecf26c53621f68dfe74b6b43e0eda929adc2f82a0b07c699d",
+          "locator": "Proposition (Reconstruction at zero)."
+        }
+      },
+      {
+        "id": "RULE-COMB-PLANAR-CONGRUENCES",
+        "premises": [
+          "COMB-PLANAR-INCIDENCES",
+          "COMB-PLANAR-SIX"
+        ],
+        "conclusion": "COMB-PLANAR-CONGRUENCES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/PAIRING_PLANAR.md",
+          "sha256": "202973dfe98b88fecf26c53621f68dfe74b6b43e0eda929adc2f82a0b07c699d",
+          "locator": "Theorem (Deletion and contraction tests)."
+        }
+      },
+      {
+        "id": "RULE-COMB-PLANAR-RESIDUE",
+        "premises": [
+          "COMB-PLANAR-INCIDENCES",
+          "SRC-COMB-PLANAR-COUNTS"
+        ],
+        "conclusion": "COMB-PLANAR-RESIDUE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/PAIRING_PLANAR.md",
+          "sha256": "202973dfe98b88fecf26c53621f68dfe74b6b43e0eda929adc2f82a0b07c699d",
+          "locator": "Theorem (Single incidence residue)."
+        }
+      },
+      {
+        "id": "RULE-COMB-PLANAR-DIVISIBILITY",
+        "premises": [
+          "COMB-PLANAR-INCIDENCES",
+          "COMB-LOOP-PLANE",
+          "SRC-COMB-PLANAR-COUNTS"
+        ],
+        "conclusion": "COMB-PLANAR-DIVISIBILITY",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/PAIRING_PLANAR.md",
+          "sha256": "202973dfe98b88fecf26c53621f68dfe74b6b43e0eda929adc2f82a0b07c699d",
+          "locator": "Theorem (Simultaneous divisibility)."
+        }
+      },
+      {
+        "id": "RULE-COMB-PLANAR-EXAMPLES",
+        "premises": [
+          "SRC-COMB-PLANAR-COUNTS",
+          "SRC-COMB-LOOP-COUNTS",
+          "SRC-COMB-PAIRING-COUNTS",
+          "COMB-PLANAR-SIX",
+          "COMB-PLANAR-CONGRUENCES",
+          "COMB-PLANAR-RESIDUE"
+        ],
+        "conclusion": "COMB-PLANAR-EXAMPLES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/PAIRING_PLANAR.md",
+          "sha256": "202973dfe98b88fecf26c53621f68dfe74b6b43e0eda929adc2f82a0b07c699d",
+          "locator": "Proposition (Two direct incidence counts)."
         }
       },
       {
@@ -1024289,7 +1024612,7 @@
           "id": "REF-COMB-KEMPE-CONES",
           "title": "Coloring count cones of planar graphs",
           "title_status": "source_title",
-          "citation": "Zdeněk Dvořák and Bernard Lidický, arXiv:1907.04066v2, §1.2, Observation 4 and Theorem 5.",
+          "citation": "Zdeněk Dvořák and Bernard Lidický, arXiv:1907.04066v2, §1.2, Observation 4, Theorem 5 and §3, Lemma 7.",
           "identifiers": {},
           "urls": [
             "https://arxiv.org/pdf/1907.04066#page=4"
@@ -1024305,10 +1024628,43 @@
                 "COMB-KEMPE-PAIRINGS",
                 "COMB-KEMPE-RESPONSE"
               ]
+            },
+            {
+              "path": "combinatorics/PAIRING_PLANAR.md",
+              "locator": "Noncrossing boundary equations",
+              "role": "context",
+              "nodes": [
+                "COMB-PLANAR-SIX",
+                "COMB-PLANAR-RECONSTRUCTION"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read the signed signature definition and compatibility, the switching bijection and the cone statement. The joint realization with a prescribed switch is proved locally."
+          "verification_basis": "Read the signed signature definition and compatibility, the switching bijection and the cone statement. The joint realization with a prescribed switch is proved locally. Lemma 7 identifies exclusion of the nonzero exceptional degree-five ray with the planar Tait assertion. The primal boundary identities use direct inclusion-exclusion."
+        },
+        {
+          "id": "REF-COMB-PLANAR-MAXIMUM",
+          "title": "Maximum number of different 4-colorings of planar graphs of a given size",
+          "title_status": "source_title",
+          "citation": "Ian Agol, answer to Matt Brin, MathOverflow question 85054, 6 January 2012.",
+          "identifiers": {},
+          "urls": [
+            "https://mathoverflow.net/questions/85054/maximum-number-of-different-4-colorings-of-planar-graphs-of-a-given-size"
+          ],
+          "local_sources": [],
+          "resource_type": "webpage",
+          "uses": [
+            {
+              "path": "combinatorics/PAIRING_PLANAR.md",
+              "locator": "Recovering the colour count from one vertex",
+              "role": "context",
+              "nodes": [
+                "COMB-PLANAR-RESIDUE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the triangle growth count and sharp example allowing multiple edges. The two-wheel estimate uses stronger connectivity and is proved here."
         },
         {
           "id": "REF-COMB-KEMPE-DIAMOND",
@@ -1433912,7 +1434268,7 @@
         },
         {
           "path": "combinatorics/PAIRING_LOOPS.md",
-          "sha256": "ade572d6df335048e60ccd262f338ab6cebe5714933d18fdfe85a11f3cb8a95a",
+          "sha256": "978cda9177146b4f319b3d47ae3224cbb06638dedcacf9396d6b7d180314d386",
           "role": "evidence",
           "claims": [
             "SRC-COMB-LOOP-VARIATIONS",
@@ -1433928,7 +1434284,9 @@
             "SRC-COMB-PAIRING-COUNTS",
             "SRC-COMB-PAIRING-STARS",
             "COMB-PAIRING-PETERSEN",
-            "COMB-PAIRING-SLICE"
+            "COMB-PAIRING-SLICE",
+            "COMB-PLANAR-SIX",
+            "COMB-PLANAR-RECONSTRUCTION"
           ],
           "gaps": [
             "GAP-COMB-PAIRING-STRICT"
@@ -1433998,7 +1434356,7 @@
             {
               "locator": "Proposition (Six sphere counts).",
               "kind": "proposition",
-              "line": 329,
+              "line": 335,
               "title": "Proposition (Six sphere counts).",
               "nodes": [
                 "COMB-LOOP-EXAMPLES"
@@ -1434163,6 +1434521,117 @@
               "title": "Proposition (Shared exterior bit).",
               "nodes": [
                 "COMB-FIVE-SHARED"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_pairing_planar.py",
+          "sha256": "b5fc8817ed3907f06795e3a8e40787db259978fb3e7568e1642c7a707607240e",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-COMB-PLANAR-COUNTS",
+            "SRC-COMB-LOOP-COUNTS",
+            "SRC-COMB-PAIRING-COUNTS"
+          ],
+          "gaps": [],
+          "explanation": "The CPython checker reduces the two rim matrices, checks the pentagon lists, the degree-six totals and the five integral transfer matrices, verifies the short cycles on two capped cylinders and directly enumerates rank-four vertex incidences and deletion counts on two spheres.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/PAIRING_PLANAR.md",
+          "sha256": "202973dfe98b88fecf26c53621f68dfe74b6b43e0eda929adc2f82a0b07c699d",
+          "role": "evidence",
+          "claims": [
+            "COMB-PLANAR-INCIDENCES",
+            "COMB-PLANAR-SIX",
+            "COMB-PLANAR-RECONSTRUCTION",
+            "COMB-PLANAR-CONGRUENCES",
+            "COMB-PLANAR-RESIDUE",
+            "COMB-PLANAR-DIVISIBILITY",
+            "COMB-PLANAR-EXAMPLES"
+          ],
+          "dependencies": [
+            "SRC-COMB-PLANAR-COUNTS",
+            "SRC-COMB-LOOP-COUNTS",
+            "SRC-COMB-PAIRING-COUNTS",
+            "SRC-COMB-PAIRING-STARS",
+            "COMB-LOOP-PLANE"
+          ],
+          "gaps": [
+            "GAP-COMB-PAIRING-STRICT"
+          ],
+          "explanation": "Planar restrictions on the simultaneous vanishing of homogeneous-plane incidences, deletion congruences, exact recovery from a vertex count, a construction obstructing fixed residue tests and finite checks.",
+          "statements": [
+            {
+              "locator": "Proposition (Vertex and edge incidences).",
+              "kind": "proposition",
+              "line": 40,
+              "title": "Proposition (Vertex and edge incidences).",
+              "nodes": [
+                "COMB-PLANAR-INCIDENCES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Degree-six comparison).",
+              "kind": "theorem",
+              "line": 129,
+              "title": "Theorem (Degree-six comparison).",
+              "nodes": [
+                "COMB-PLANAR-SIX"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Reconstruction at zero).",
+              "kind": "proposition",
+              "line": 178,
+              "title": "Proposition (Reconstruction at zero).",
+              "nodes": [
+                "COMB-PLANAR-RECONSTRUCTION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Deletion and contraction tests).",
+              "kind": "theorem",
+              "line": 241,
+              "title": "Theorem (Deletion and contraction tests).",
+              "nodes": [
+                "COMB-PLANAR-CONGRUENCES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Single incidence residue).",
+              "kind": "theorem",
+              "line": 294,
+              "title": "Theorem (Single incidence residue).",
+              "nodes": [
+                "COMB-PLANAR-RESIDUE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Simultaneous divisibility).",
+              "kind": "theorem",
+              "line": 381,
+              "title": "Theorem (Simultaneous divisibility).",
+              "nodes": [
+                "COMB-PLANAR-DIVISIBILITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Two direct incidence counts).",
+              "kind": "proposition",
+              "line": 532,
+              "title": "Proposition (Two direct incidence counts).",
+              "nodes": [
+                "COMB-PLANAR-EXAMPLES"
               ],
               "mapping_kind": "exact-statement"
             }

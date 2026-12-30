@@ -26,6 +26,13 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | An exponential coefficient for the sphere | Internal result | proved | [Source](PAIRING_LOOPS.md) |
 | A prescribed row plane in the marked rank-four event | Internal result | proved | [Source](PAIRING_LOOPS.md) |
 | Sharp loop estimate on the icosahedron and six exact comparisons | Internal result | proved | [Source](PAIRING_LOOPS.md) |
+| Rank-four row counts from deleting a vertex and contracting an edge | Internal result | proved | [Source](PAIRING_PLANAR.md) |
+| Testing strictness by the six adjacent pairs of cuts | Internal result | proved | [Source](PAIRING_PLANAR.md) |
+| Reconstructing the boundary counts under simultaneous vanishing | Internal result | proved | [Source](PAIRING_PLANAR.md) |
+| Planar congruences for independent deletions and edge incidences | Internal result | proved | [Source](PAIRING_PLANAR.md) |
+| Recovering the full colour count from a single rank-four incidence count | Internal result | proved | [Source](PAIRING_PLANAR.md) |
+| Simultaneous divisibility on internally six-connected spheres | Internal result | proved | [Source](PAIRING_PLANAR.md) |
+| Direct rank-four incidences on two triangulations | Internal result | proved | [Source](PAIRING_PLANAR.md) |
 | Five ordered covers from the binary matroid Penrose polynomial | Internal result | proved | [Source](CYCLE_COVERS.md) |
 | An affine count and odd-cut test for five covers | Internal result | proved | [Source](CYCLE_COVERS.md) |
 | Prescribed three-bit flows that no five-cover span contains | Internal result | proved | [Source](CYCLE_COVERS.md) |
