@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 24758 claim/source nodes, 19511 implication rules and 156 documented equivalence components. conditional: 295; falsified: 53; open: 1018; proved: 23392.
+The graph contains 24767 claim/source nodes, 19517 implication rules and 156 documented equivalence components. conditional: 295; falsified: 53; open: 1018; proved: 23401.
 
 The complete endpoint inventory contains 1225 records. Curated topic obligation lists omit 159 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -9979,7 +9979,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** For the pooled (C13) weights, (C39) removes the lift for every J≥1 with the exact conductor projection. After pooling nonprincipal conductors, (C44) and (C46) reduce (C14) to the signed cosine sum (C48) with a power-saving error. The balanced range, the sign and the lower constant 42 remain open. Internal proof using Poisson summation, character fourth moments and Pascadi v1 (4.11). Python 3.12.3 integer checks cover 10,120 shift fibres and 6,898 centered Fourier transforms only. No independent review or formal verification.
 
-**Authored scope assessment:** The 431 random graph law gives independent colours on one interval as zero two-Selmer bases grow. At fixed bases, pairing differences have the product law on common vertices. For each fixed nonsquare residue and deterministic schedule, one random prime per interval almost surely gives ordered countable universality on subsequences outside at most two bases in all of Z. Exact fixed-base frequencies remain open, equivalently a four-cycle upper bound.
+**Authored scope assessment:** The 431 random graph law gives relative product frequencies for all patterns of any prescribed size o(log X) at prime scale X for almost all zero two-Selmer bases up to X. The ordered universality thresholds have distinct Poisson laws for three colours and rank-zero copies. For each fixed nonsquare residue and deterministic schedule, one random prime per interval almost surely gives ordered countable universality on subsequences outside at most two bases in Z. Exact fixed-base frequencies remain open. The absolute sign reduces to a scalar Rédei symbol over the fixed cubic, a fixed-module evaluation and separate vertex factors.
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
@@ -13249,6 +13249,12 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-TWO-FIXED-COUNTABLE](arithmetic/HECKE_TWO_FIXED.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-TWO-FIXED-REFINEMENTS](arithmetic/HECKE_TWO_FIXED.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-TWO-FIXED-TEST](arithmetic/HECKE_TWO_FIXED.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-TWO-POISSON](arithmetic/HECKE_TWO_FRONTIER.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-TWO-TEMPERED](arithmetic/HECKE_TWO_FRONTIER.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-TWO-WIDE-WINDOW](arithmetic/HECKE_TWO_FRONTIER.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-TWO-KERNEL-LAW](arithmetic/HECKE_TWO_FRONTIER.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-TWO-CUBIC-TRACE](arithmetic/HECKE_TWO_FRONTIER.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-TWO-CUBIC-REDEI](arithmetic/HECKE_TWO_FRONTIER.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-GREENBERG-TWO](arithmetic/HECKE_RADO_FAMILY.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-GREENBERG-TWO-DESCENT](arithmetic/HECKE_RADO_FAMILY.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-GREENBERG-FIRST-LAYER](arithmetic/HECKE_GREENBERG_HEIGHT.md) | proved | partial | none in declared routes |
@@ -15066,7 +15072,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (9362 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (9371 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

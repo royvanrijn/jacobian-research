@@ -72540,7 +72540,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** For the pooled (C13) weights, (C39) removes the lift for every J≥1 with the exact conductor projection. After pooling nonprincipal conductors, (C44) and (C46) reduce (C14) to the signed cosine sum (C48) with a power-saving error. The balanced range, the sign and the lower constant 42 remain open. Internal proof using Poisson summation, character fourth moments and Pascadi v1 (4.11). Python 3.12.3 integer checks cover 10,120 shift fibres and 6,898 centered Fourier transforms only. No independent review or formal verification.
 
-**Authored scope assessment:** The 431 random graph law gives independent colours on one interval as zero two-Selmer bases grow. At fixed bases, pairing differences have the product law on common vertices. For each fixed nonsquare residue and deterministic schedule, one random prime per interval almost surely gives ordered countable universality on subsequences outside at most two bases in all of Z. Exact fixed-base frequencies remain open, equivalently a four-cycle upper bound.
+**Authored scope assessment:** The 431 random graph law gives relative product frequencies for all patterns of any prescribed size o(log X) at prime scale X for almost all zero two-Selmer bases up to X. The ordered universality thresholds have distinct Poisson laws for three colours and rank-zero copies. For each fixed nonsquare residue and deterministic schedule, one random prime per interval almost surely gives ordered countable universality on subsequences outside at most two bases in Z. Exact fixed-base frequencies remain open. The absolute sign reduces to a scalar Rédei symbol over the fixed cubic, a fixed-module evaluation and separate vertex factors.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -118377,6 +118377,90 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** The equivalence and arithmetic formula are unconditional. They supply no decay for the varying-field spin average.
+
+### ARITH-HECKE-TWO-POISSON
+
+[Poisson thresholds for ordered three-colour and rank-zero universality at 431](arithmetic/HECKE_TWO_FRONTIER.md)
+
+**Exact scope:** With 1/N≤δ→0 bounding the three colour cut errors, every h-vertex word has relative error O(δ^(1/10)) in draw or sorted order for h≤H=floor(log(1/δ)/100). For h→∞, 2h≤H and k sampled vertices set b=binom(h,2), μ=binom(k,h)4^(−b). Missing word counts tend to Poisson with mean exp(−x) when μ−b log 2→x. For words using only 0,K the mean is exp(−2x)+exp(−4x)/2 when μ−(log b)/2→x.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Counts increase along subsequences in the chosen order. Copies using 0,K impose no constraints outside the copy. Rare events use relative estimates.
+
+### ARITH-HECKE-TWO-TEMPERED
+
+[Power savings for small ratios of 431 twists with common local conditions](arithmetic/HECKE_TWO_FRONTIER.md)
+
+**Exact scope:** In one zero fibre the normalized adjacency cut on all primes of (R,4R] is O(exp(Cω(d)) R^(−1/20) log²(2R)). For distinct d,e the product of signed nonedge matrices has cut bound O(exp(C(ω(d)+ω(e))) t^C R^(−1/38) log²(2R)) where t is the squarefree part of de. Both estimates allow a common cell restriction.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The auxiliary discriminant cost depends on the ratio. This bound does not apply to an individual absolute sign.
+
+### ARITH-HECKE-TWO-WIDE-WINDOW
+
+[Independent colours below powers of the base and up to sublogarithmic sample sizes](arithmetic/HECKE_TWO_FRONTIER.md)
+
+**Exact scope:** Let 1000 log log X≤g, g=o(v), v≤log X. Outside o(X) bases d≤X in Z, uniformly over cells and exp(v)≤Y≤exp(X exp(−5g)), cell sizes are asymptotic to the local density times the prime main term and colour cut errors are at most exp(−g). Theorem 1 then gives relative product laws in draw and prime order through floor(g/100), including any prescribed h=o(log X) at Y=X by choice of g. Also for one arbitrary Y≥exp(v) with exceptions allowed to depend on Y.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The exceptional set depends on the chosen growth rates. Uniformity here does not give the fixed-base limit.
+
+### ARITH-HECKE-TWO-KERNEL-LAW
+
+[Random kernels and the Gaussian transition for simultaneous refinements](arithmetic/HECKE_TWO_FRONTIER.md)
+
+**Exact scope:** For any fixed d in Z take the first m auxiliary primes of the 431 construction, m≤c log Y/log log Y. Conditional on any shape with s=binom(k,2)≤3m the smaller-side kernel of the r by m response matrix has the uniform binary matrix kernel law up to o(1) total variation. When m→∞ and (s−2m)/√(2m)→x, all assignments occur with probability tending to Φ(−x). For k(m+2)≤c log Y the full shape and matrix have the relative iid law, also with the absolute intercept after translation by almost any one additional prime as specified in Theorem 4.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Without translation the intercept is unrestricted. In the smaller range relative estimates apply even to single specified matrices.
+
+### ARITH-HECKE-TWO-CUBIC-TRACE
+
+[Two conic squareclasses and a bounded trace over the fixed residual cubic](arithmetic/HECKE_TWO_FRONTIER.md)
+
+**Exact scope:** For fixed d and cell and distinct p,p′, the common-nonedge terms in the four-cycle test are given for q≠r by a bounded Frobenius prefactor times the quadratic symbol of 2A at the linear prime over q. The conic A²−θB²=qrH² over K=ℚ(T), 0≠T∈E[2], with the stated local tests allows exactly two squareclasses of A+B√θ. Integral 2A,H can be taken with archimedean bounds O_d(Y²),O_d(Y).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The quadratic extension of the fixed cubic and the conic vary. The trace bound supplies no cancellation by itself.
+
+### ARITH-HECKE-TWO-CUBIC-REDEI
+
+[A single scalar Rédei symbol for the absolute bit with two fixed anchors](arithmetic/HECKE_TWO_FRONTIER.md)
+
+**Exact scope:** For a fixed base and cell at 431 and anchors satisfying (R1), the bit on p,q equals (R2), a scalar binary Rédei symbol over the fixed cubic with disjoint ramification, a fixed-module cocycle evaluation and two separate vertex terms. A finite list covers all but O_d((63/64)^M)+o(1) of pairs for fixed M. Cut cancellation of the indicated matrices for all fixed anchors suffices for the absolute product limit.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The input prime ideals have disjoint support over the cubic but share underlying rational primes. The remaining cut estimate is open.
 
 ### ARITH-HECKE-GREENBERG-TWO
 
