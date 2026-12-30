@@ -196514,6 +196514,126 @@
             }
           ],
           "verification_note": "Internal proof via compact type, the bridgeless weight row and CK’s cohomological counterexample. No nonvanishing assertion in Chow for Q."
+        },
+        {
+          "id": "ARITH-HECKE-EIGENFORM-SQUARES",
+          "title": "Odd coefficients separate level-one eigenform squares",
+          "state": "proved",
+          "scope": "In even weight w ≥ 2 with s = dim S_w, the additive Hecke sums G_d for d = 3,5,…,2s+1 form a basis of the rational Hecke algebra. The corresponding odd coefficient matrix of the normalized eigenform squares is invertible.",
+          "canonical_source": "arithmetic/HECKE_EIGENFORM_SQUARES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_EIGENFORM_SQUARES.md",
+              "sha256": "5ae5ed3468f3740cfd0aea93027f8d23528102dea0e409ef382e7f93dba515a1",
+              "locator": "HS1, (1)–(11)"
+            }
+          ],
+          "verification_note": "Written argument using HS2 and the integral factorization in the proof of BC1. Independent audit of the induction and the scaled inverse remains open."
+        },
+        {
+          "id": "ARITH-HURWITZ-TWO-THREE",
+          "title": "Independence of two elliptic Hurwitz classes on smooth curves",
+          "state": "proved",
+          "scope": "In even genus g with dim S_g ≥ 2 the degree-two and degree-three elliptic-cover pushforwards are independent on unmarked smooth curves in ordinary rational cohomology, in particular on M₂₄. Every nonzero combination is non-tautological. The independence also holds in rational Chow.",
+          "canonical_source": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md",
+              "sha256": "f7ebf12effe17d2a5eab47a2115b3a31814cdf9f1234be77478eb41174d22490",
+              "locator": "Corollary H2a, (2)–(12) for elliptic vertices and the cusp basis after (15)"
+            }
+          ],
+          "verification_note": "The smooth link and compact elliptic tests yield I and 2T₂. This argument needs neither the genus-two period calculation nor the odd coefficient theorem. Internal proof only."
+        },
+        {
+          "id": "ARITH-HURWITZ-SURFACE-PERIODS",
+          "title": "Elliptic periods of genus-two symmetric powers",
+          "state": "proved",
+          "scope": "For even r>0 and each signed weight r+2 level-one elliptic eigenline, the compact degree-three tests on A₂ producing series on that line give all of S_{r+4}. On M₂ they give exactly the subspace with first coefficient zero.",
+          "canonical_source": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md",
+              "sha256": "f7ebf12effe17d2a5eab47a2115b3a31814cdf9f1234be77478eb41174d22490",
+              "locator": "H4, (13)–(15) and Removing the product divisor"
+            }
+          ],
+          "verification_note": "Internal proof using orthogonal cycles with harmonic coefficients, the endoscopic product period, finite translates and top weights. The orbit comparison requires separate review."
+        },
+        {
+          "id": "ARITH-HURWITZ-SMOOTH-RANK",
+          "title": "Rank of elliptic Hurwitz cycles on smooth curves",
+          "state": "proved",
+          "scope": "With U = dim Δ² M_{2g−24}, the ordinary rational rank of all elliptic-cover pushforwards lies between max(0,U−2) and U for g ≥ 2. It grows as g/6 + O(1) and equals U for g ≡ 0,4 mod 12. Degrees 2,3,4 form a basis in genus 24. Nonzero classes in the span are non-tautological.",
+          "canonical_source": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md",
+              "sha256": "f7ebf12effe17d2a5eab47a2115b3a31814cdf9f1234be77478eb41174d22490",
+              "locator": "H1, (1), (4), (12)–(15) and Ranks and remaining relations"
+            }
+          ],
+          "verification_note": "Written proof on the smooth stack with all isogeny factors allowed. Upper bounds concern cohomology. The two- and three-degree test is separate from the genus-two argument. No claim of independent verification."
+        },
+        {
+          "id": "ARITH-HURWITZ-ODD-DEGREES",
+          "title": "Independent odd degrees in even genus",
+          "state": "proved",
+          "scope": "For even genus g and s = dim S_g the elliptic-vertex test has rank s. In ordinary rational cohomology the smooth elliptic-cover classes of degrees 3,5,…,2s+1 are independent.",
+          "canonical_source": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md",
+              "sha256": "f7ebf12effe17d2a5eab47a2115b3a31814cdf9f1234be77478eb41174d22490",
+              "locator": "H3, (12) and HS1"
+            }
+          ],
+          "verification_note": "Separate arithmetic strengthening using the integral factorization in BC1. Independent review remains open."
         }
       ],
       "open_questions": [
@@ -198922,6 +199042,24 @@
           "kind": "verification",
           "question": "Independently audit the genus-two 3-spin presentation, especially the separating tuple coefficient, Pfaffian correction, transport and stable weight range.",
           "source": "arithmetic/GENUS_TWO_PIXTON.md"
+        },
+        {
+          "node": "VERIFY-ARITH-HURWITZ",
+          "kind": "verification",
+          "question": "Audit the smoothing link and the compact-support projection for the first two degrees. Separately audit the genus-two period calculation and the rank bounds.",
+          "source": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md"
+        },
+        {
+          "node": "GAP-ARITH-HURWITZ-RANK",
+          "kind": "mathematical",
+          "question": "Determine the exact ordinary rank of smooth elliptic-cover pushforwards in genera where the upper and lower bounds of H1 differ.",
+          "source": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md"
+        },
+        {
+          "node": "VERIFY-ARITH-HECKE-SQUARES",
+          "kind": "verification",
+          "question": "Independently verify the total degree induction, the power of two in the inverse bound and the odd Hecke basis.",
+          "source": "arithmetic/HECKE_EIGENFORM_SQUARES.md"
         }
       ],
       "scope_notes": [
@@ -199293,7 +199431,8 @@
         "For 431 twisted by k→∞ interval primes with k=X^{o(1)}, the normalized prime sum is Gaussian independently of the full marked two-power Selmer tower. Under elliptic RH the shifted laws, central upper tails and a quarter-Gaussian lower bound for odd derivative intervals follow. The central joint laws are equivalent to one sign-averaged upper estimate on O(log L) translated prime bands. This estimate and the shrinking ratio limit remain open. The half-support laws alone permit sharp nonzero ratio losses. At even sign the three-quarter test reduces to two and three factors under elliptic RH. The upper bound 11/6 needed for a factor 1/12 remains open. Reflection models have an excess even strictly inside the band.",
         "At 431 the first pairings on all even subproducts have the affine law (1) on the induced kernels, including an odd sum on the Petersen graph. Given six active pair groups in the growing-base limit, the four-prime twist has independent uniform forms on successive radicals. With all pairs active and every earlier form zero, the level h entries are independent uniform degree-at-most-h functions across pairs on the even extra subsets. The five-vertex four-term sum becomes fair at the second pairing. The integral law for general histories is conjectural.",
         "The Gaussian two-neighbour comparison cancels for a cofactor tested through exp((log X)^beta) with 1-a<beta<1. The balanced range (B1) can be removed from (D5), including P comparable to Q through U<=X^(108/107-sigma) for fixed sigma>0. Cancellation on the complement (B3) remains open. For Erdős #675 a vanishing fraction of missed positives suffices on the prescribed split progression. Chen’s covering estimate gives a conditional lower bound for partial returns that falls short of this criterion.",
-        "In genus two, 3-spin gives the full rational compact-type presentation for all n. On stable spaces the joint Chow and cohomology equality holds exactly outside 9≤d≤n−5. The stable counterexamples concern cohomology and do not decide Chow-only completeness in that interval."
+        "In genus two, 3-spin gives the full rational compact-type presentation for all n. On stable spaces the joint Chow and cohomology equality holds exactly outside 9≤d≤n−5. The stable counterexamples concern cohomology and do not decide Chow-only completeness in that interval.",
+        "On smooth unmarked curves the all-map elliptic Hurwitz span in ordinary cohomology has rank g/6 + O(1), within two of dim Δ² M_{2g−24}. In genus 24 degrees two, three and four form a basis. Independence of the first two uses only elliptic vertices. The exact ranks beyond the matching bounds remain open here."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -199882,7 +200021,10 @@
         "GAP-ARITH-HECKE-KUMMER-431-INITIALIZATION",
         "GAP-ARITH-HECKE-KUMMER-431-COFINITE-SIMULTANEOUS",
         "VERIFY-ARITH-HECKE-KUMMER-431-SIMULTANEOUS",
-        "VERIFY-ARITH-GENUS-TWO-PIXTON"
+        "VERIFY-ARITH-GENUS-TWO-PIXTON",
+        "VERIFY-ARITH-HURWITZ",
+        "GAP-ARITH-HURWITZ-RANK",
+        "VERIFY-ARITH-HECKE-SQUARES"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -587030,6 +587172,300 @@
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
         "next_action": "Reconstruct (2) and (7) from PPZ, check the ordered-cut normalization against G5 and the forgetful push in (9), then check the stable weight differential in P5."
+      },
+      {
+        "id": "EXT-ARITH-HURWITZ-TORELLI",
+        "title": "Smooth elliptic covers and the Torelli pullback",
+        "scope": "For g ≥ 2 the pushforward counting all degree-d elliptic covers is the ordinary pullback of Z_{g,d}. The constant and first coefficients vanish on smooth curves. The series has weight 2g at level one. The parametrization of homomorphisms is proper over the abelian target.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md",
+            "sha256": "f7ebf12effe17d2a5eab47a2115b3a31814cdf9f1234be77478eb41174d22490",
+            "locator": "Inputs and comparison, (2) and the definition before (3). García–Greer–Iribar López, Theorem D and its proof. Greer–Lian, Lemma 3.4 and Proposition 3.12."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-HURWITZ-TAUTOLOGICAL",
+        "title": "Tautological vanishing for smooth curves",
+        "scope": "In genus g ≥ 2 tautological classes of codimension g−1 on the open moduli space of smooth curves vanish rationally.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md",
+            "sha256": "f7ebf12effe17d2a5eab47a2115b3a31814cdf9f1234be77478eb41174d22490",
+            "locator": "H1, Looijenga, Theorem (1.2) and proof, restricted to unmarked smooth curves"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-HURWITZ-PERIODS",
+        "title": "Monodromy of the smoothing of a stable curve",
+        "scope": "The logarithmic period coefficients at the nodes are the outer products of their graph coedges, with holomorphic remainder after subtraction in a local marking.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md",
+            "sha256": "f7ebf12effe17d2a5eab47a2115b3a31814cdf9f1234be77478eb41174d22490",
+            "locator": "The limit of the periods, (5). Amini–Bloch–Burgos Gil–Fresán, Propositions 3.4–3.5 and Theorem 5.6."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-HURWITZ-WEIGHTS",
+        "title": "Lowest weights on smooth open varieties",
+        "scope": "Lowest weights in ordinary cohomology of smooth varieties lift from smooth proper compactifications. Restriction, Gysin and compact-support sequences are strict for weights with the indicated twists.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md",
+            "sha256": "f7ebf12effe17d2a5eab47a2115b3a31814cdf9f1234be77478eb41174d22490",
+            "locator": "Recovering a class from the link, (8) and Removing the product divisor. Deligne mixed Hodge theory as used in Arena et al., §2, Fact 2.1."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-HURWITZ-ELLIPTIC",
+        "title": "Interior cohomology of elliptic symmetric powers",
+        "scope": "For positive even r the interior H¹ of Sym^r on the modular stack is the sum of weight r+2 cusp forms and their conjugates. The kernel from compact supports has weight zero.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md",
+            "sha256": "f7ebf12effe17d2a5eab47a2115b3a31814cdf9f1234be77478eb41174d22490",
+            "locator": "The elliptic vertices, (11). Petersen, Cusp form motives, §5 and Theorem 6.2. Sweeting, §3.7."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-HURWITZ-FUNKE-MILLSON",
+        "title": "Orthogonal cycles with harmonic coefficients",
+        "scope": "For signature (4,4), Siegel degree one and one nonzero row of length r, special cycles with harmonic tensor coefficients give a holomorphic cusp series of weight r+4 with the lattice transformation law.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md",
+            "sha256": "f7ebf12effe17d2a5eab47a2115b3a31814cdf9f1234be77478eb41174d22490",
+            "locator": "Modularity with coefficients. Funke–Millson, Theorem 1.1, Definition 3.12, §4, Proposition 7.1, Remark 7.4 and Theorems 7.5–7.6."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-HURWITZ-ENDOSCOPY",
+        "title": "Product period on generic endoscopic representations",
+        "scope": "For level-one elliptic pairs of weights r+4,r+2 with even r>0 the generic packet has a finite spherical line and two middle-degree multiplicity lines. The product period at varying levels on the interior part factors into a nonzero finite map and a surjection on multiplicity spaces for the lower weight member, and vanishes on the other elliptic constituents.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md",
+            "sha256": "f7ebf12effe17d2a5eab47a2115b3a31814cdf9f1234be77478eb41174d22490",
+            "locator": "The periods at level one, items 1–2. Sweeting v3, (5.8), Theorem 5.2.2, Propositions 5.3.2 and 5.3.4, Definition 7.2.2 and Theorem 7.2.7. Petersen, Cohomology of local systems, §4.3.4 and Proposition 4.2."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-NICOLAS-HECKE-RECURRENCES",
+        "title": "Discriminant and odd Hecke recurrences modulo two",
+        "scope": "Modulo two the discriminant is supported on positive odd squares. The recurrences for T₃ and T₅ on its powers give the two rational generating functions in HS2.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_EIGENFORM_SQUARES.md",
+            "sha256": "5ae5ed3468f3740cfd0aea93027f8d23528102dea0e409ef382e7f93dba515a1",
+            "locator": "HS2, individual bits 2 and 4. Nicolas, expanded version, (1.1)–(1.2), (2.4)–(2.6), Proposition 2.1, (4.40) and (4.71)."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "SRC-ARITH-HECKE-INVERSE",
+        "title": "Integral factorization at the classical cut",
+        "scope": "In the scaled classical basis the matrix of T₂ is a product of two integral units around invertible blocks with the pivot mean valuations in BC1. This includes the Fourier correction.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_EIGENFORM_SQUARES.md",
+            "sha256": "5ae5ed3468f3740cfd0aea93027f8d23528102dea0e409ef382e7f93dba515a1",
+            "locator": "The integral inverse at two, (10). Use the factorization in BUZZARD_CALEGARI.md, Returning to the classical space, before taking principal minors."
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "SRC-ARITH-HECKE-TOTAL-DEGREE",
+        "title": "Total degree of the two-variable Hecke polynomial",
+        "scope": "For odd k the reduction modulo two of the odd Hecke kernel F_k has total degree k+1. The series in (3) on the jth basis element reduces to a monic polynomial of degree 2j+1.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_EIGENFORM_SQUARES.md",
+            "sha256": "5ae5ed3468f3740cfd0aea93027f8d23528102dea0e409ef382e7f93dba515a1",
+            "locator": "HS2, (4)–(9)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "SRC-ARITH-HURWITZ-LINK",
+        "title": "Restriction to a link of two components",
+        "scope": "For ordered components of genus one or two and k ≥ 3 odd parallel nodes, unequal smoothing rates give the pullback of the degree-d elliptic incidence (6) at fixed d on each compact test.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md",
+            "sha256": "f7ebf12effe17d2a5eab47a2115b3a31814cdf9f1234be77478eb41174d22490",
+            "locator": "The limit of the periods and Which elliptic maps can occur, (5)–(7)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "SRC-ARITH-HURWITZ-SMOOTH-TEST",
+        "title": "Compactly supported tests of the smooth Hurwitz classes",
+        "scope": "For two vertices of genera h,h′ in {1,2} and even r ≥ 2, the series pairing their degree-a and degree-b transforms in interior elliptic cohomology at q^(a+b) belongs to V_{h+h′+r}.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md",
+            "sha256": "f7ebf12effe17d2a5eab47a2115b3a31814cdf9f1234be77478eb41174d22490",
+            "locator": "H2, (3)–(10)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "SRC-ARITH-HURWITZ-24-KERNEL",
+        "title": "Genus-24 kernel on the elliptic span",
+        "scope": "The Torelli restriction in ordinary cohomology from the five-dimensional ambient elliptic span to smooth genus-24 curves has kernel spanned by Z₀ and Z₁.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md",
+            "sha256": "f7ebf12effe17d2a5eab47a2115b3a31814cdf9f1234be77478eb41174d22490",
+            "locator": "H1, (2) and the final D₄₈ computation using N3"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "VERIFY-ARITH-HURWITZ",
+        "title": "Independent review of the smooth Hurwitz tests",
+        "scope": "Audit the smoothing link and the compact-support projection for the first two degrees. Separately audit the genus-two period calculation and the rank bounds.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md",
+            "sha256": "f7ebf12effe17d2a5eab47a2115b3a31814cdf9f1234be77478eb41174d22490",
+            "locator": "Evidence and review"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Reconstruct the overlap and lattice arguments of (5)–(7), the alternation and weights of (8)–(11), the harmonic projection and every spherical orbit and multiplier in (13)–(15)."
+      },
+      {
+        "id": "GAP-ARITH-HURWITZ-RANK",
+        "title": "Remaining ranks on the smooth locus",
+        "scope": "Determine the exact ordinary rank of smooth elliptic-cover pushforwards in genera where the upper and lower bounds of H1 differ.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md",
+            "sha256": "f7ebf12effe17d2a5eab47a2115b3a31814cdf9f1234be77478eb41174d22490",
+            "locator": "Open question (Residual rank)"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "next_action": "In odd genus with positive upper bound, test the degree-two class. In both parities seek tests of the missing coefficient directions beyond the two-vertex products or prove the corresponding relations."
+      },
+      {
+        "id": "VERIFY-ARITH-HECKE-SQUARES",
+        "title": "Review of the odd coefficient theorem",
+        "scope": "Independently verify the total degree induction, the power of two in the inverse bound and the odd Hecke basis.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_EIGENFORM_SQUARES.md",
+            "sha256": "5ae5ed3468f3740cfd0aea93027f8d23528102dea0e409ef382e7f93dba515a1",
+            "locator": "Scope and review"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Reconstruct (5)–(9) from the two individual recurrences and check the integral block specialization and change of basis in (10)–(11)."
       }
     ],
     "implications": [
@@ -902918,6 +903354,164 @@
           "sha256": "fd4cc2309374ba455d2bce41da640c18d98ebce5eb40b0faa2a2f83889d7e59a",
           "locator": "P5, stable lifting and the first possible weight defect, then the dilaton retractions"
         }
+      },
+      {
+        "id": "RULE-SRC-ARITH-HECKE-INVERSE",
+        "premises": [
+          "ARITH-BUZZARD-CALEGARI-REFLECTION",
+          "ARITH-BUZZARD-CALEGARI-BLOCKS"
+        ],
+        "conclusion": "SRC-ARITH-HECKE-INVERSE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/BUZZARD_CALEGARI.md",
+          "sha256": "dfbe84144575787004f676fa08a3d97f1af84836553878ba652fb19938fd8d04",
+          "locator": "Returning to the classical space, protected cut and classical block factorization including the Fourier correction"
+        }
+      },
+      {
+        "id": "RULE-SRC-ARITH-HECKE-TOTAL-DEGREE",
+        "premises": [
+          "EXT-ARITH-NICOLAS-HECKE-RECURRENCES"
+        ],
+        "conclusion": "SRC-ARITH-HECKE-TOTAL-DEGREE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_EIGENFORM_SQUARES.md",
+          "sha256": "5ae5ed3468f3740cfd0aea93027f8d23528102dea0e409ef382e7f93dba515a1",
+          "locator": "HS2, simultaneous induction on the code and total degree in (5)–(9)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-EIGENFORM-SQUARES",
+        "premises": [
+          "SRC-ARITH-HECKE-TOTAL-DEGREE",
+          "SRC-ARITH-HECKE-INVERSE"
+        ],
+        "conclusion": "ARITH-HECKE-EIGENFORM-SQUARES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_EIGENFORM_SQUARES.md",
+          "sha256": "5ae5ed3468f3740cfd0aea93027f8d23528102dea0e409ef382e7f93dba515a1",
+          "locator": "HS1, reduction of (3) and integral inverse and odd coefficients (10)–(11)"
+        }
+      },
+      {
+        "id": "RULE-SRC-ARITH-HURWITZ-LINK",
+        "premises": [
+          "EXT-ARITH-HURWITZ-PERIODS",
+          "EXT-ARITH-HURWITZ-TORELLI"
+        ],
+        "conclusion": "SRC-ARITH-HURWITZ-LINK",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md",
+          "sha256": "f7ebf12effe17d2a5eab47a2115b3a31814cdf9f1234be77478eb41174d22490",
+          "locator": "H2, compact period homotopy, reduced bases and the lift from (6) to (7)"
+        }
+      },
+      {
+        "id": "RULE-SRC-ARITH-HURWITZ-SMOOTH-TEST",
+        "premises": [
+          "SRC-ARITH-HURWITZ-LINK",
+          "EXT-ARITH-HURWITZ-WEIGHTS",
+          "EXT-ARITH-HURWITZ-TORELLI"
+        ],
+        "conclusion": "SRC-ARITH-HURWITZ-SMOOTH-TEST",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md",
+          "sha256": "f7ebf12effe17d2a5eab47a2115b3a31814cdf9f1234be77478eb41174d22490",
+          "locator": "H2, (7)–(10), strictness, collision strata, sign projection and compact tests"
+        }
+      },
+      {
+        "id": "RULE-ARITH-HURWITZ-TWO-THREE",
+        "premises": [
+          "SRC-ARITH-HURWITZ-SMOOTH-TEST",
+          "EXT-ARITH-HURWITZ-ELLIPTIC",
+          "EXT-ARITH-HURWITZ-TAUTOLOGICAL"
+        ],
+        "conclusion": "ARITH-HURWITZ-TWO-THREE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md",
+          "sha256": "f7ebf12effe17d2a5eab47a2115b3a31814cdf9f1234be77478eb41174d22490",
+          "locator": "H2a, (11)–(12), matrix coefficients of I and 2T₂ and tautological vanishing in H1"
+        }
+      },
+      {
+        "id": "RULE-ARITH-HURWITZ-SURFACE-PERIODS",
+        "premises": [
+          "EXT-ARITH-HURWITZ-ELLIPTIC",
+          "EXT-ARITH-HURWITZ-FUNKE-MILLSON",
+          "EXT-ARITH-HURWITZ-ENDOSCOPY",
+          "EXT-ARITH-HURWITZ-WEIGHTS",
+          "EXT-ARITH-HURWITZ-TORELLI"
+        ],
+        "conclusion": "ARITH-HURWITZ-SURFACE-PERIODS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md",
+          "sha256": "f7ebf12effe17d2a5eab47a2115b3a31814cdf9f1234be77478eb41174d22490",
+          "locator": "H4, (13)–(15), harmonic coefficients, comparison of spherical translates and restriction to the product divisor"
+        }
+      },
+      {
+        "id": "RULE-ARITH-HURWITZ-SMOOTH-RANK",
+        "premises": [
+          "EXT-ARITH-HURWITZ-TORELLI",
+          "EXT-ARITH-HURWITZ-TAUTOLOGICAL",
+          "SRC-ARITH-HURWITZ-SMOOTH-TEST",
+          "EXT-ARITH-HURWITZ-ELLIPTIC",
+          "ARITH-HURWITZ-SURFACE-PERIODS"
+        ],
+        "conclusion": "ARITH-HURWITZ-SMOOTH-RANK",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md",
+          "sha256": "f7ebf12effe17d2a5eab47a2115b3a31814cdf9f1234be77478eb41174d22490",
+          "locator": "H1, (1)–(4) and (11)–(15), products of intervals in the modular basis and residue table"
+        }
+      },
+      {
+        "id": "RULE-SRC-ARITH-HURWITZ-24-KERNEL",
+        "premises": [
+          "ARITH-HURWITZ-SMOOTH-RANK",
+          "ARITH-NL-DIMENSION"
+        ],
+        "conclusion": "SRC-ARITH-HURWITZ-24-KERNEL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md",
+          "sha256": "f7ebf12effe17d2a5eab47a2115b3a31814cdf9f1234be77478eb41174d22490",
+          "locator": "H1, (2) and the final D₄₈ computation applying the five-dimensional ambient basis of N3"
+        }
+      },
+      {
+        "id": "RULE-ARITH-HURWITZ-ODD-DEGREES",
+        "premises": [
+          "SRC-ARITH-HURWITZ-SMOOTH-TEST",
+          "EXT-ARITH-HURWITZ-ELLIPTIC",
+          "ARITH-HECKE-EIGENFORM-SQUARES"
+        ],
+        "conclusion": "ARITH-HURWITZ-ODD-DEGREES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md",
+          "sha256": "f7ebf12effe17d2a5eab47a2115b3a31814cdf9f1234be77478eb41174d22490",
+          "locator": "H3, (11)–(12) and the odd coefficient basis of HS1"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1055467,7 +1056061,8 @@
             "https://arxiv.org/pdf/2611.37860",
             "https://arxiv.org/pdf/2611.37860#page=3",
             "https://arxiv.org/pdf/2611.37860#page=16",
-            "https://arxiv.org/pdf/2611.37860v1"
+            "https://arxiv.org/pdf/2611.37860v1",
+            "https://arxiv.org/pdf/2611.37860#page=26"
           ],
           "verification": "source_read",
           "resource_type": "paper",
@@ -1055564,6 +1056159,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-G8-MODULARITY"
+              ]
+            },
+            {
+              "path": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md",
+              "locator": "(2), Theorem D and its proof and Corollaries D.1–D.2",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HURWITZ-TORELLI",
+                "ARITH-HURWITZ-SMOOTH-RANK"
               ]
             }
           ]
@@ -1056017,7 +1056621,8 @@
           "title": "d-elliptic loci and the Torelli map",
           "citation": "F. Greer and C. Lian, arXiv:2404.10826v3, Proposition 3.12.",
           "urls": [
-            "https://arxiv.org/pdf/2404.10826#page=12"
+            "https://arxiv.org/pdf/2404.10826#page=12",
+            "https://arxiv.org/pdf/2404.10826#page=7"
           ],
           "verification": "source_read",
           "resource_type": "paper",
@@ -1056029,6 +1056634,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-OBERDIECK-RANKS"
+              ]
+            },
+            {
+              "path": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md",
+              "locator": "(2)–(3), Lemma 3.4 and Proposition 3.12",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HURWITZ-TORELLI"
               ]
             }
           ]
@@ -1058429,7 +1059042,8 @@
           "citation": "J.-L. Nicolas and J.-P. Serre, arXiv:1204.1036v2, §§2.4, 4.1 and Theorem 5.1.",
           "urls": [
             "https://arxiv.org/pdf/1204.1036",
-            "https://arxiv.org/pdf/1204.1036v2"
+            "https://arxiv.org/pdf/1204.1036v2",
+            "https://arxiv.org/pdf/1204.1036#page=4"
           ],
           "verification": "source_read",
           "resource_type": "paper",
@@ -1058479,6 +1059093,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-MAEDA-MERSENNE-ORDERS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_EIGENFORM_SQUARES.md",
+              "locator": "HS2, §4.1",
+              "role": "context",
+              "nodes": [
+                "SRC-ARITH-HECKE-TOTAL-DEGREE"
               ]
             }
           ]
@@ -1059136,6 +1059758,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-LEHMER-LOO"
+              ]
+            },
+            {
+              "path": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md",
+              "locator": "H1, Theorem (1.2) and proof",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HURWITZ-TAUTOLOGICAL"
               ]
             }
           ]
@@ -1063841,6 +1064471,216 @@
               "role": "context",
               "nodes": [
                 "ARITH-MAEDA-TWIST-CUBIC-LINES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HURWITZ-LIAN",
+          "title": "Non-tautological Hurwitz cycles",
+          "citation": "C. Lian, arXiv:2101.11050v3, §5.1.",
+          "urls": [
+            "https://arxiv.org/pdf/2101.11050",
+            "https://arxiv.org/pdf/2101.11050#page=15",
+            "https://arxiv.org/pdf/2101.11050#page=17"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "For the stable-curve calculation the surviving isogeny correspondences produce an additive convolution on weight-twelve cusp forms. H2 computes the smooth restriction separately.",
+          "uses": [
+            {
+              "path": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md",
+              "locator": "Inputs and comparison and (12), §5.1, Proposition 5.1 and Lemmas 5.2–5.4",
+              "role": "context",
+              "nodes": [
+                "SRC-ARITH-HURWITZ-SMOOTH-TEST",
+                "ARITH-HURWITZ-TWO-THREE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HURWITZ-ARENA",
+          "title": "Holomorphic forms and non-tautological cycles on moduli spaces of curves",
+          "citation": "V. Arena, S. Canning, E. Clader, R. Haburcak, A. Q. Li, S. C. Mok and C. Tamborini, arXiv:2402.03874v2, §§2–3.",
+          "urls": [
+            "https://arxiv.org/pdf/2402.03874",
+            "https://arxiv.org/pdf/2402.03874#page=10",
+            "https://arxiv.org/pdf/2402.03874#page=12"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Lowest weights lift from the compactification. Holomorphic forms detect diagonal contributions in the double-cover test. H2 treats ordinary relations of different degrees on the open space.",
+          "uses": [
+            {
+              "path": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md",
+              "locator": "Inputs and comparison and (8), Fact 2.1, Theorem B and §§2–3",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HURWITZ-WEIGHTS",
+                "SRC-ARITH-HURWITZ-SMOOTH-TEST"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HURWITZ-PLUMBING",
+          "title": "Feynman amplitudes and limits of heights",
+          "citation": "O. Amini, S. Bloch, J. I. Burgos Gil and J. Fresán, arXiv:1512.04862v2, §§3 and 5.",
+          "urls": [
+            "https://arxiv.org/pdf/1512.04862",
+            "https://arxiv.org/pdf/1512.04862#page=35"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "At the nodes the logarithmic terms in the period matrix are given by the graph coedges, and subtracting them gives a regular extension.",
+          "uses": [
+            {
+              "path": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md",
+              "locator": "(5), Propositions 3.4–3.5, (5.14)–(5.17) and Theorem 5.6",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HURWITZ-PERIODS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HURWITZ-ELLIPTIC",
+          "title": "Cusp form motives and admissible G-covers",
+          "citation": "D. Petersen, Algebra & Number Theory 6 (2012), no. 6, §5 and Theorem 6.2.",
+          "urls": [
+            "https://msp.org/ant/2012/6-6/ant-v6-n6-p05-s.pdf",
+            "https://msp.org/ant/2012/6-6/ant-v6-n6-p05-s.pdf#page=18"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "For the positive even elliptic symmetric powers the compactly supported boundary term in degree one has weight zero. The top part gives the cusp forms and their conjugates.",
+          "uses": [
+            {
+              "path": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md",
+              "locator": "(11), §5, p. 1215 and Theorem 6.2",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HURWITZ-ELLIPTIC"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HURWITZ-ORTHOGONAL",
+          "title": "Modularity of d-elliptic loci with level structure",
+          "citation": "F. Greer and C. Lian, appendix by N. Sweeting, arXiv:2411.00957v4, §5.",
+          "urls": [
+            "https://arxiv.org/pdf/2411.00957",
+            "https://arxiv.org/pdf/2411.00957#page=11"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "The orthogonal model realizes the marked elliptic homomorphisms via a negative plane. The coefficient projection and multiplicity comparison for (13) are proved here.",
+          "uses": [
+            {
+              "path": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md",
+              "locator": "H4, §5, Propositions 5.1 and 5.3",
+              "role": "context",
+              "nodes": [
+                "ARITH-HURWITZ-SURFACE-PERIODS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HURWITZ-FUNKE-MILLSON",
+          "title": "Cycles with local coefficients for orthogonal groups and vector-valued Siegel modular forms",
+          "citation": "J. Funke and J. Millson, arXiv:math/0408050v1, §§3–4 and 7.",
+          "urls": [
+            "https://arxiv.org/pdf/math/0408050",
+            "https://arxiv.org/pdf/math/0408050#page=36"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "In degree one with a positive one-row partition, the harmonic-coefficient series is holomorphic cuspidal with the rank-one cycle coefficients and the stated lattice transformation.",
+          "uses": [
+            {
+              "path": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md",
+              "locator": "H4, Theorem 1.1, Definition 3.12, §4, Proposition 7.1, Remark 7.4 and Theorems 7.5–7.6",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HURWITZ-FUNKE-MILLSON"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HURWITZ-SWEETING",
+          "title": "Tate classes and endoscopy for GSp₄ over totally real fields",
+          "citation": "N. Sweeting, arXiv:2211.10838v3, §§3, 5 and 7.",
+          "urls": [
+            "https://arxiv.org/pdf/2211.10838",
+            "https://arxiv.org/pdf/2211.10838#page=13",
+            "https://arxiv.org/pdf/2211.10838#page=18",
+            "https://arxiv.org/pdf/2211.10838#page=33",
+            "https://arxiv.org/pdf/2211.10838#page=36"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "For the empty finite set the product correspondence isolates the lower weight member of the pair. Its map on the tower is a pure tensor with nonzero finite factor and surjective multiplicity factor. The full-level comparison still requires (14)–(15).",
+          "uses": [
+            {
+              "path": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md",
+              "locator": "(11) and H4, §§2.1.4, 3.6–3.7, (5.8), Theorem 5.2.2, Propositions 5.3.2 and 5.3.4, (7.9)–(7.10), Definition 7.2.2 and Theorem 7.2.7",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HURWITZ-ELLIPTIC",
+                "EXT-ARITH-HURWITZ-ENDOSCOPY",
+                "ARITH-HURWITZ-SURFACE-PERIODS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HURWITZ-PETERSEN",
+          "title": "Cohomology of local systems on the moduli of principally polarized abelian surfaces",
+          "citation": "D. Petersen, arXiv:1310.2508v5, §4.",
+          "urls": [
+            "https://arxiv.org/pdf/1310.2508",
+            "https://arxiv.org/pdf/1310.2508#page=14"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "At level one the completely unramified endoscopic contribution includes the generic pair at weights r+4 and r+2 for the coefficient (r,0), including the spherical condition at two.",
+          "uses": [
+            {
+              "path": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md",
+              "locator": "H4, The periods at level one, §4.3.4 and Proposition 4.2",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HURWITZ-ENDOSCOPY"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-NICOLAS-EXPANDED",
+          "title": "Formes modulaires modulo 2. L’ordre de nilpotence des opérateurs de Hecke (version développée)",
+          "citation": "J.-L. Nicolas, arXiv:2411.12754v1, §§1, 2 and 4.",
+          "urls": [
+            "https://arxiv.org/pdf/2411.12754",
+            "https://arxiv.org/pdf/2411.12754#page=16",
+            "https://arxiv.org/pdf/2411.12754#page=2",
+            "https://arxiv.org/pdf/2411.12754#page=24"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "The mod-two odd-square expansion and the Hecke recurrences at three and five give the two individual digit steps of HS2.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_EIGENFORM_SQUARES.md",
+              "locator": "HS2, (1.1)–(1.2), (2.4)–(2.6), Proposition 2.1 and the recurrences at (4.40) and (4.71)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-NICOLAS-HECKE-RECURRENCES",
+                "SRC-ARITH-HECKE-TOTAL-DEGREE"
               ]
             }
           ]
@@ -1077173,6 +1078013,119 @@
           "application": "Use the exponent bound off the exceptional set and retain the actual invariant lifts there. On the Fermat quartic the kernel is fixed over Q(μ₈).",
           "novelty_limit": "The obstruction and lattice descriptions are imported. The degree optimization requires the support normalization and simultaneous approximation. No priority claim.",
           "remaining_obligation": "Independent review of the lift maximum and the Gaussian approximation over Q(μ₈)."
+        },
+        {
+          "id": "REVIEW-ARITH-HURWITZ-SMOOTH",
+          "title": "Ordinary rank of smooth elliptic-cover pushforwards",
+          "nodes": [
+            "SRC-ARITH-HURWITZ-LINK",
+            "SRC-ARITH-HURWITZ-SMOOTH-TEST",
+            "ARITH-HURWITZ-TWO-THREE",
+            "ARITH-HURWITZ-SURFACE-PERIODS",
+            "ARITH-HURWITZ-SMOOTH-RANK",
+            "SRC-ARITH-HURWITZ-24-KERNEL"
+          ],
+          "relation": "classical_method",
+          "application": "Compute the incidence on a smoothing link, recover compact tests and combine elliptic and genus-two transforms with the weight-2g upper bound.",
+          "novelty_limit": "Theorem D gives the series and Lian and Arena et al. supply related boundary and holomorphic tests. Sweeting treats the product period at varying levels. The smooth restriction and separation of the full-level translates are additional arguments. No priority claim.",
+          "remaining_obligation": "Independently audit the node limits, alternation and spherical comparison. Exact ranks remain open where the bounds differ.",
+          "inspection_scope": "Checked the smooth Torelli convention, weights, boundary Hecke calculation, special-cycle coefficients, spherical local systems and the precise product-period factorization.",
+          "references": [
+            {
+              "paper_id": "REF-ARITH-G8-MODULARITY",
+              "locator": "(2), Theorem D and its proof and Corollaries D.1–D.2",
+              "statement": "The ordinary smooth pullback counts elliptic covers, has weight 2g and starts in degree two. In genus twelve it is proportional to Δ²."
+            },
+            {
+              "paper_id": "REF-ARITH-GW-GL",
+              "locator": "(2)–(3), Lemma 3.4 and Proposition 3.12",
+              "statement": "Properness over the abelian target and the pointed compact-type comparison specialize to the smooth test after forgetting translations."
+            },
+            {
+              "paper_id": "REF-ARITH-LEHMER-LOO",
+              "locator": "H1, Theorem (1.2) and proof",
+              "statement": "On unpointed smooth curves R^{g−1} vanishes for g ≥ 2."
+            },
+            {
+              "paper_id": "REF-ARITH-HURWITZ-LIAN",
+              "locator": "Inputs and comparison and (12), §5.1, Proposition 5.1 and Lemmas 5.2–5.4",
+              "statement": "For the stable-curve calculation the surviving isogeny correspondences produce an additive convolution on weight-twelve cusp forms. H2 computes the smooth restriction separately."
+            },
+            {
+              "paper_id": "REF-ARITH-HURWITZ-ARENA",
+              "locator": "Inputs and comparison and (8), Fact 2.1, Theorem B and §§2–3",
+              "statement": "Lowest weights lift from the compactification. Holomorphic forms detect diagonal contributions in the double-cover test. H2 treats ordinary relations of different degrees on the open space."
+            },
+            {
+              "paper_id": "REF-ARITH-HURWITZ-PLUMBING",
+              "locator": "(5), Propositions 3.4–3.5, (5.14)–(5.17) and Theorem 5.6",
+              "statement": "At the nodes the logarithmic terms in the period matrix are given by the graph coedges, and subtracting them gives a regular extension."
+            },
+            {
+              "paper_id": "REF-ARITH-HURWITZ-ELLIPTIC",
+              "locator": "(11), §5, p. 1215 and Theorem 6.2",
+              "statement": "For the positive even elliptic symmetric powers the compactly supported boundary term in degree one has weight zero. The top part gives the cusp forms and their conjugates."
+            },
+            {
+              "paper_id": "REF-ARITH-HURWITZ-ORTHOGONAL",
+              "locator": "H4, §5, Propositions 5.1 and 5.3",
+              "statement": "The orthogonal model realizes the marked elliptic homomorphisms via a negative plane. The coefficient projection and multiplicity comparison for (13) are proved here."
+            },
+            {
+              "paper_id": "REF-ARITH-HURWITZ-FUNKE-MILLSON",
+              "locator": "H4, Theorem 1.1, Definition 3.12, §4, Proposition 7.1, Remark 7.4 and Theorems 7.5–7.6",
+              "statement": "In degree one with a positive one-row partition, the harmonic-coefficient series is holomorphic cuspidal with the rank-one cycle coefficients and the stated lattice transformation."
+            },
+            {
+              "paper_id": "REF-ARITH-HURWITZ-SWEETING",
+              "locator": "(11) and H4, §§2.1.4, 3.6–3.7, (5.8), Theorem 5.2.2, Propositions 5.3.2 and 5.3.4, (7.9)–(7.10), Definition 7.2.2 and Theorem 7.2.7",
+              "statement": "For the empty finite set the product correspondence isolates the lower weight member of the pair. Its map on the tower is a pure tensor with nonzero finite factor and surjective multiplicity factor. The full-level comparison still requires (14)–(15)."
+            },
+            {
+              "paper_id": "REF-ARITH-HURWITZ-PETERSEN",
+              "locator": "H4, The periods at level one, §4.3.4 and Proposition 4.2",
+              "statement": "At level one the completely unramified endoscopic contribution includes the generic pair at weights r+4 and r+2 for the coefficient (r,0), including the spherical condition at two."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md",
+              "sha256": "f7ebf12effe17d2a5eab47a2115b3a31814cdf9f1234be77478eb41174d22490",
+              "locator": "H1–H4, (1)–(15)"
+            }
+          ]
+        },
+        {
+          "id": "REVIEW-ARITH-HECKE-SQUARES",
+          "title": "Odd Fourier rows of eigenform squares",
+          "nodes": [
+            "SRC-ARITH-HECKE-TOTAL-DEGREE",
+            "ARITH-HECKE-EIGENFORM-SQUARES"
+          ],
+          "relation": "classical_method",
+          "application": "Use the mod-two recurrences in a simultaneous induction on the numerical code and the total degree of the two-variable polynomial.",
+          "novelty_limit": "The individual recurrences and code are established inputs. The integral lifting also requires the internal BC1 factorization. No priority claim.",
+          "remaining_obligation": "Review the square identity, the induction and the classical change of basis independently.",
+          "inspection_scope": "Compared the odd-square support, weight-independent Hecke action modulo two, coding convention and individual T₃ and T₅ recurrences.",
+          "references": [
+            {
+              "paper_id": "REF-MAEDA-NICOLAS-SERRE-HEIGHT",
+              "locator": "HS2, §4.1",
+              "statement": "Interlacing the binary digits of two exponents gives the Nicolas–Serre code. The numerical total degree estimate uses a separate induction."
+            },
+            {
+              "paper_id": "REF-ARITH-NICOLAS-EXPANDED",
+              "locator": "HS2, (1.1)–(1.2), (2.4)–(2.6), Proposition 2.1 and the recurrences at (4.40) and (4.71)",
+              "statement": "The mod-two odd-square expansion and the Hecke recurrences at three and five give the two individual digit steps of HS2."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/HECKE_EIGENFORM_SQUARES.md",
+              "sha256": "5ae5ed3468f3740cfd0aea93027f8d23528102dea0e409ef382e7f93dba515a1",
+              "locator": "HS1–HS2, (1)–(11)"
+            }
+          ]
         }
       ]
     },
@@ -1456691,6 +1457644,140 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md",
+          "sha256": "f7ebf12effe17d2a5eab47a2115b3a31814cdf9f1234be77478eb41174d22490",
+          "role": "proof",
+          "claims": [
+            "SRC-ARITH-HURWITZ-LINK",
+            "SRC-ARITH-HURWITZ-SMOOTH-TEST",
+            "ARITH-HURWITZ-TWO-THREE",
+            "ARITH-HURWITZ-SURFACE-PERIODS",
+            "ARITH-HURWITZ-SMOOTH-RANK",
+            "SRC-ARITH-HURWITZ-24-KERNEL",
+            "ARITH-HURWITZ-ODD-DEGREES"
+          ],
+          "dependencies": [
+            "EXT-ARITH-HURWITZ-TORELLI",
+            "EXT-ARITH-HURWITZ-TAUTOLOGICAL",
+            "EXT-ARITH-HURWITZ-PERIODS",
+            "EXT-ARITH-HURWITZ-WEIGHTS",
+            "EXT-ARITH-HURWITZ-ELLIPTIC",
+            "EXT-ARITH-HURWITZ-FUNKE-MILLSON",
+            "EXT-ARITH-HURWITZ-ENDOSCOPY",
+            "ARITH-HECKE-EIGENFORM-SQUARES",
+            "ARITH-NL-DIMENSION"
+          ],
+          "gaps": [
+            "GAP-ARITH-HURWITZ-RANK",
+            "VERIFY-ARITH-HURWITZ"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem H1 (Rank on the smooth locus).",
+              "kind": "theorem",
+              "line": 19,
+              "title": "Theorem H1 (Rank on the smooth locus).",
+              "nodes": [
+                "ARITH-HURWITZ-SMOOTH-RANK",
+                "SRC-ARITH-HURWITZ-24-KERNEL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition H2 (Smooth test).",
+              "kind": "proposition",
+              "line": 121,
+              "title": "Proposition H2 (Smooth test).",
+              "nodes": [
+                "SRC-ARITH-HURWITZ-SMOOTH-TEST"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary H2a (The first two degrees).",
+              "kind": "corollary",
+              "line": 455,
+              "title": "Corollary H2a (The first two degrees).",
+              "nodes": [
+                "ARITH-HURWITZ-TWO-THREE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary H3 (Odd degrees in even genus).",
+              "kind": "corollary",
+              "line": 473,
+              "title": "Corollary H3 (Odd degrees in even genus).",
+              "nodes": [
+                "ARITH-HURWITZ-ODD-DEGREES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition H4 (Genus-two periods).",
+              "kind": "proposition",
+              "line": 489,
+              "title": "Proposition H4 (Genus-two periods).",
+              "nodes": [
+                "ARITH-HURWITZ-SURFACE-PERIODS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question (Residual rank).",
+              "kind": "open question",
+              "line": 808,
+              "title": "Open question (Residual rank).",
+              "nodes": [
+                "GAP-ARITH-HURWITZ-RANK"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Ordinary smooth restriction via a link with two vertices, level-one elliptic and genus-two transforms, rank bounds, the genus-24 basis and the ambient kernel."
+        },
+        {
+          "path": "arithmetic/HECKE_EIGENFORM_SQUARES.md",
+          "sha256": "5ae5ed3468f3740cfd0aea93027f8d23528102dea0e409ef382e7f93dba515a1",
+          "role": "proof",
+          "claims": [
+            "SRC-ARITH-HECKE-INVERSE",
+            "SRC-ARITH-HECKE-TOTAL-DEGREE",
+            "ARITH-HECKE-EIGENFORM-SQUARES"
+          ],
+          "dependencies": [
+            "EXT-ARITH-NICOLAS-HECKE-RECURRENCES",
+            "ARITH-BUZZARD-CALEGARI-REFLECTION",
+            "ARITH-BUZZARD-CALEGARI-BLOCKS"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-SQUARES"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem HS1 (Odd coefficient basis).",
+              "kind": "theorem",
+              "line": 9,
+              "title": "Theorem HS1 (Odd coefficient basis).",
+              "nodes": [
+                "ARITH-HECKE-EIGENFORM-SQUARES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma HS2 (Total degree).",
+              "kind": "lemma",
+              "line": 90,
+              "title": "Lemma HS2 (Total degree).",
+              "nodes": [
+                "SRC-ARITH-HECKE-TOTAL-DEGREE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Odd Fourier minor of eigenform squares using an induction modulo two and the specialized integral matrix factorization of BC1."
         }
       ]
     },

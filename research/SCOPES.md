@@ -72064,7 +72064,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 475 open; 108 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 478 open; 108 proved / discharged.
 
 **Authored scope assessment:** The primitive elliptic period detects the genus-nine product modulo the rank-one normal class. For every g ≥ 2 the periods give full rank modulo tautological classes. Cohomological modularity gives the elliptic Noether–Lefschetz dimension. The level-one Satake bound gives a basis of W_{2g−2}H^{2g−2}(A_g,Q) and shows restriction from intersection cohomology is an isomorphism in that degree. Independent mathematical review remains open.
 
@@ -72803,6 +72803,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** The Gaussian two-neighbour comparison cancels for a cofactor tested through exp((log X)^beta) with 1-a<beta<1. The balanced range (B1) can be removed from (D5), including P comparable to Q through U<=X^(108/107-sigma) for fixed sigma>0. Cancellation on the complement (B3) remains open. For Erdős #675 a vanishing fraction of missed positives suffices on the prescribed split progression. Chen’s covering estimate gives a conditional lower bound for partial returns that falls short of this criterion.
 
 **Authored scope assessment:** In genus two, 3-spin gives the full rational compact-type presentation for all n. On stable spaces the joint Chow and cohomology equality holds exactly outside 9≤d≤n−5. The stable counterexamples concern cohomology and do not decide Chow-only completeness in that interval.
+
+**Authored scope assessment:** On smooth unmarked curves the all-map elliptic Hurwitz span in ordinary cohomology has rank g/6 + O(1), within two of dim Δ² M_{2g−24}. In genus 24 degrees two, three and four form a basis. Independence of the first two uses only elliptic vertices. The exact ranks beyond the matching bounds remain open here.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -129594,6 +129596,76 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal proof via compact type, the bridgeless weight row and CK’s cohomological counterexample. No nonvanishing assertion in Chow for Q.
 
+### ARITH-HECKE-EIGENFORM-SQUARES
+
+[Odd coefficients separate level-one eigenform squares](arithmetic/HECKE_EIGENFORM_SQUARES.md)
+
+**Exact scope:** In even weight w ≥ 2 with s = dim S_w, the additive Hecke sums G_d for d = 3,5,…,2s+1 form a basis of the rational Hecke algebra. The corresponding odd coefficient matrix of the normalized eigenform squares is invertible.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument using HS2 and the integral factorization in the proof of BC1. Independent audit of the induction and the scaled inverse remains open.
+
+### ARITH-HURWITZ-TWO-THREE
+
+[Independence of two elliptic Hurwitz classes on smooth curves](arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md)
+
+**Exact scope:** In even genus g with dim S_g ≥ 2 the degree-two and degree-three elliptic-cover pushforwards are independent on unmarked smooth curves in ordinary rational cohomology, in particular on M₂₄. Every nonzero combination is non-tautological. The independence also holds in rational Chow.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The smooth link and compact elliptic tests yield I and 2T₂. This argument needs neither the genus-two period calculation nor the odd coefficient theorem. Internal proof only.
+
+### ARITH-HURWITZ-SURFACE-PERIODS
+
+[Elliptic periods of genus-two symmetric powers](arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md)
+
+**Exact scope:** For even r>0 and each signed weight r+2 level-one elliptic eigenline, the compact degree-three tests on A₂ producing series on that line give all of S_{r+4}. On M₂ they give exactly the subspace with first coefficient zero.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof using orthogonal cycles with harmonic coefficients, the endoscopic product period, finite translates and top weights. The orbit comparison requires separate review.
+
+### ARITH-HURWITZ-SMOOTH-RANK
+
+[Rank of elliptic Hurwitz cycles on smooth curves](arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md)
+
+**Exact scope:** With U = dim Δ² M_{2g−24}, the ordinary rational rank of all elliptic-cover pushforwards lies between max(0,U−2) and U for g ≥ 2. It grows as g/6 + O(1) and equals U for g ≡ 0,4 mod 12. Degrees 2,3,4 form a basis in genus 24. Nonzero classes in the span are non-tautological.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof on the smooth stack with all isogeny factors allowed. Upper bounds concern cohomology. The two- and three-degree test is separate from the genus-two argument. No claim of independent verification.
+
+### ARITH-HURWITZ-ODD-DEGREES
+
+[Independent odd degrees in even genus](arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md)
+
+**Exact scope:** For even genus g and s = dim S_g the elliptic-vertex test has rank s. In ordinary rational cohomology the smooth elliptic-cover classes of degrees 3,5,…,2s+1 are independent.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Separate arithmetic strengthening using the integral factorization in BC1. Independent review remains open.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -133494,6 +133566,9 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-KUMMER-431-COFINITE-SIMULTANEOUS** (mathematical; open): Can both complete diagonals at 61 and 8689 and infinity be combined with all finite sets of sufficiently large additional primes, with a single cutoff and no order condition?
 - **VERIFY-ARITH-HECKE-KUMMER-431-SIMULTANEOUS** (verification; open): Audit the cyclic fibre sieve, scalar and nodal actions, prescribed graph signs, translated jets, the origin auxiliary curve and the passive preimages in both simultaneous theorems.
 - **VERIFY-ARITH-GENUS-TWO-PIXTON** (verification; open): Independently audit the genus-two 3-spin presentation, especially the separating tuple coefficient, Pfaffian correction, transport and stable weight range.
+- **VERIFY-ARITH-HURWITZ** (verification; open): Audit the smoothing link and the compact-support projection for the first two degrees. Separately audit the genus-two period calculation and the rank bounds.
+- **GAP-ARITH-HURWITZ-RANK** (mathematical; open): Determine the exact ordinary rank of smooth elliptic-cover pushforwards in genera where the upper and lower bounds of H1 differ.
+- **VERIFY-ARITH-HECKE-SQUARES** (verification; open): Independently verify the total degree induction, the power of two in the inverse bound and the odd Hecke basis.
 
 Tracked obligations from the catalogue:
 
@@ -133898,6 +133973,9 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-KUMMER-431-COFINITE-SIMULTANEOUS — mathematical; open.** [Can both complete diagonals at 61 and 8689 and infinity be combined with all finite sets of sufficiently large additional primes, with a single cutoff and no order condition?](arithmetic/HECKE_KUMMER_SIMULTANEOUS.md)
 - **VERIFY-ARITH-HECKE-KUMMER-431-SIMULTANEOUS — verification; open.** [Audit the cyclic fibre sieve, scalar and nodal actions, prescribed graph signs, translated jets, the origin auxiliary curve and the passive preimages in both simultaneous theorems.](arithmetic/HECKE_KUMMER_SIMULTANEOUS.md)
 - **VERIFY-ARITH-GENUS-TWO-PIXTON — verification; open.** [Independently audit the genus-two 3-spin presentation, especially the separating tuple coefficient, Pfaffian correction, transport and stable weight range.](arithmetic/GENUS_TWO_PIXTON.md)
+- **VERIFY-ARITH-HURWITZ — verification; open.** [Audit the smoothing link and the compact-support projection for the first two degrees. Separately audit the genus-two period calculation and the rank bounds.](arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md)
+- **GAP-ARITH-HURWITZ-RANK — mathematical; open.** [Determine the exact ordinary rank of smooth elliptic-cover pushforwards in genera where the upper and lower bounds of H1 differ.](arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md)
+- **VERIFY-ARITH-HECKE-SQUARES — verification; open.** [Independently verify the total degree induction, the power of two in the inverse bound and the odd Hecke basis.](arithmetic/HECKE_EIGENFORM_SQUARES.md)
 
 ## Combinatorics
 

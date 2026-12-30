@@ -4049,8 +4049,13 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | One arbitrary sufficiently large prime with old binary data and a criterion for full precision | Internal result | proved | [Source](HECKE_KUMMER_SIMULTANEOUS.md) |
 | The 3-spin presentation on compact type in genus two for every number of markings | Internal result | proved | [Source](GENUS_TWO_PIXTON.md) |
 | The exact stable range for the joint 3-spin equality in genus two | Internal result | proved | [Source](GENUS_TWO_PIXTON.md) |
+| Odd coefficients separate level-one eigenform squares | Internal result | proved | [Source](HECKE_EIGENFORM_SQUARES.md) |
+| Independence of two elliptic Hurwitz classes on smooth curves | Internal result | proved | [Source](SMOOTH_ELLIPTIC_HURWITZ.md) |
+| Elliptic periods of genus-two symmetric powers | Internal result | proved | [Source](SMOOTH_ELLIPTIC_HURWITZ.md) |
+| Rank of elliptic Hurwitz cycles on smooth curves | Internal result | proved | [Source](SMOOTH_ELLIPTIC_HURWITZ.md) |
+| Independent odd degrees in even genus | Internal result | proved | [Source](SMOOTH_ELLIPTIC_HURWITZ.md) |
 
-**Computed obligations:** 477 unresolved; 110 resolved within their exact scope.
+**Computed obligations:** 480 unresolved; 110 resolved within their exact scope.
 
 
 Scope limits:
@@ -4424,6 +4429,7 @@ Scope limits:
 - At 431 the first pairings on all even subproducts have the affine law (1) on the induced kernels, including an odd sum on the Petersen graph. Given six active pair groups in the growing-base limit, the four-prime twist has independent uniform forms on successive radicals. With all pairs active and every earlier form zero, the level h entries are independent uniform degree-at-most-h functions across pairs on the even extra subsets. The five-vertex four-term sum becomes fair at the second pairing. The integral law for general histories is conjectural.
 - The Gaussian two-neighbour comparison cancels for a cofactor tested through exp((log X)^beta) with 1-a<beta<1. The balanced range (B1) can be removed from (D5), including P comparable to Q through U<=X^(108/107-sigma) for fixed sigma>0. Cancellation on the complement (B3) remains open. For Erdős #675 a vanishing fraction of missed positives suffices on the prescribed split progression. Chen’s covering estimate gives a conditional lower bound for partial returns that falls short of this criterion.
 - In genus two, 3-spin gives the full rational compact-type presentation for all n. On stable spaces the joint Chow and cohomology equality holds exactly outside 9≤d≤n−5. The stable counterexamples concern cohomology and do not decide Chow-only completeness in that interval.
+- On smooth unmarked curves the all-map elliptic Hurwitz span in ordinary cohomology has rank g/6 + O(1), within two of dim Δ² M_{2g−24}. In genus 24 degrees two, three and four form a basis. Independence of the first two uses only elliptic vertices. The exact ranks beyond the matching bounds remain open here.
 
 Tracked obligations (computed states):
 
@@ -4828,5 +4834,8 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Can both complete diagonals at 61 and 8689 and infinity be combined with all finite sets of sufficiently large additional primes, with a single cutoff and no order condition?](HECKE_KUMMER_SIMULTANEOUS.md) — GAP-ARITH-HECKE-KUMMER-431-COFINITE-SIMULTANEOUS
 - **verification / open:** [Audit the cyclic fibre sieve, scalar and nodal actions, prescribed graph signs, translated jets, the origin auxiliary curve and the passive preimages in both simultaneous theorems.](HECKE_KUMMER_SIMULTANEOUS.md) — VERIFY-ARITH-HECKE-KUMMER-431-SIMULTANEOUS
 - **verification / open:** [Independently audit the genus-two 3-spin presentation, especially the separating tuple coefficient, Pfaffian correction, transport and stable weight range.](GENUS_TWO_PIXTON.md) — VERIFY-ARITH-GENUS-TWO-PIXTON
+- **verification / open:** [Audit the smoothing link and the compact-support projection for the first two degrees. Separately audit the genus-two period calculation and the rank bounds.](SMOOTH_ELLIPTIC_HURWITZ.md) — VERIFY-ARITH-HURWITZ
+- **mathematical / open:** [Determine the exact ordinary rank of smooth elliptic-cover pushforwards in genera where the upper and lower bounds of H1 differ.](SMOOTH_ELLIPTIC_HURWITZ.md) — GAP-ARITH-HURWITZ-RANK
+- **verification / open:** [Independently verify the total degree induction, the power of two in the inverse bound and the odd Hecke basis.](HECKE_EIGENFORM_SQUARES.md) — VERIFY-ARITH-HECKE-SQUARES
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

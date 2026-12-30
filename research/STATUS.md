@@ -4902,7 +4902,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 477 unresolved; 110 resolved within their exact scope.
+**Computed obligations:** 480 unresolved; 110 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -8947,6 +8947,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [One arbitrary sufficiently large prime with old binary data and a criterion for full precision](arithmetic/HECKE_KUMMER_SIMULTANEOUS.md) | proved | proved | For every sufficiently large p, the whole p-adic factor and infinity admit simultaneous approximation with some product of opens in every compatible binary pattern at 61 and 8689. Full old precision is equivalent to hitting a fixed finite list of old opens with rational chart points reducing to the supported orbit at p. The witnesses may depend on p. |
 | [The 3-spin presentation on compact type in genus two for every number of markings](arithmetic/GENUS_TWO_PIXTON.md) | proved | proved | Over C with Q coefficients, for all n≥0 the compact-type strata algebra of genus two modulo 3-spin maps isomorphically to tautological Chow and tautological cohomology in every degree. Formula (11) includes the non-Gorenstein summands. |
 | [The exact stable range for the joint 3-spin equality in genus two](arithmetic/GENUS_TWO_PIXTON.md) | proved | proved | Over C with Q coefficients on stable genus-two spaces with n≥0 markings, the joint equality of the 3-spin quotient, tautological Chow and tautological cohomology holds exactly outside 9≤d≤n−5. Inside, the map to cohomology fails to be injective. Chow-only completeness there is undecided by this argument. |
+| [Odd coefficients separate level-one eigenform squares](arithmetic/HECKE_EIGENFORM_SQUARES.md) | proved | proved | In even weight w ≥ 2 with s = dim S_w, the additive Hecke sums G_d for d = 3,5,…,2s+1 form a basis of the rational Hecke algebra. The corresponding odd coefficient matrix of the normalized eigenform squares is invertible. |
+| [Independence of two elliptic Hurwitz classes on smooth curves](arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md) | proved | proved | In even genus g with dim S_g ≥ 2 the degree-two and degree-three elliptic-cover pushforwards are independent on unmarked smooth curves in ordinary rational cohomology, in particular on M₂₄. Every nonzero combination is non-tautological. The independence also holds in rational Chow. |
+| [Elliptic periods of genus-two symmetric powers](arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md) | proved | proved | For even r>0 and each signed weight r+2 level-one elliptic eigenline, the compact degree-three tests on A₂ producing series on that line give all of S_{r+4}. On M₂ they give exactly the subspace with first coefficient zero. |
+| [Rank of elliptic Hurwitz cycles on smooth curves](arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md) | proved | proved | With U = dim Δ² M_{2g−24}, the ordinary rational rank of all elliptic-cover pushforwards lies between max(0,U−2) and U for g ≥ 2. It grows as g/6 + O(1) and equals U for g ≡ 0,4 mod 12. Degrees 2,3,4 form a basis in genus 24. Nonzero classes in the span are non-tautological. |
+| [Independent odd degrees in even genus](arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md) | proved | proved | For even genus g and s = dim S_g the elliptic-vertex test has rank s. In ordinary rational cohomology the smooth elliptic-cover classes of degrees 3,5,…,2s+1 are independent. |
 
 Tracked obligations (computed states):
 
@@ -9351,6 +9356,9 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Can both complete diagonals at 61 and 8689 and infinity be combined with all finite sets of sufficiently large additional primes, with a single cutoff and no order condition?](arithmetic/HECKE_KUMMER_SIMULTANEOUS.md) — GAP-ARITH-HECKE-KUMMER-431-COFINITE-SIMULTANEOUS
 - **verification / open:** [Audit the cyclic fibre sieve, scalar and nodal actions, prescribed graph signs, translated jets, the origin auxiliary curve and the passive preimages in both simultaneous theorems.](arithmetic/HECKE_KUMMER_SIMULTANEOUS.md) — VERIFY-ARITH-HECKE-KUMMER-431-SIMULTANEOUS
 - **verification / open:** [Independently audit the genus-two 3-spin presentation, especially the separating tuple coefficient, Pfaffian correction, transport and stable weight range.](arithmetic/GENUS_TWO_PIXTON.md) — VERIFY-ARITH-GENUS-TWO-PIXTON
+- **verification / open:** [Audit the smoothing link and the compact-support projection for the first two degrees. Separately audit the genus-two period calculation and the rank bounds.](arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md) — VERIFY-ARITH-HURWITZ
+- **mathematical / open:** [Determine the exact ordinary rank of smooth elliptic-cover pushforwards in genera where the upper and lower bounds of H1 differ.](arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md) — GAP-ARITH-HURWITZ-RANK
+- **verification / open:** [Independently verify the total degree induction, the power of two in the inverse bound and the odd Hecke basis.](arithmetic/HECKE_EIGENFORM_SQUARES.md) — VERIFY-ARITH-HECKE-SQUARES
 
 ## Combinatorics
 
