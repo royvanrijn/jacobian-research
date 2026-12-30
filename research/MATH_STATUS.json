@@ -106029,6 +106029,29 @@
           "graph_scope_note": "For every fixed (C13) cutoff and window, the pooled real remainder equals a signed Dirichlet moment (C20) or a second cusp sum (C22) up to a power saving. Conductors below T^(1/2−α) save a power for fixed 0<α<1/10. The exchanged cuspidal terms obey (C25). The one-sided sign (C14) remains open."
         },
         {
+          "id": "ARITH-ZETA-SIXTH-EXCHANGED-CUT",
+          "title": "Divisor and modulus ranges for the exchanged sixth-moment sum",
+          "state": "proved",
+          "scope": "For the retained conductor blocks H of (C10) or (C13), lift with J=max(X/Q,T/H). At cost Oη(T^η√(TH)) remove (C37), including n≪c, and the smooth union minᵢ ℓuᵢ≤J√(H/T) in (C30). On (C10) this also removes f≥T^0.64. The signed remainder (C38), the pooled sign and the lower constant 42 remain open.",
+          "canonical_source": "arithmetic/SIXTH_ZETA_MOMENT_CENTRAL_REGION.md",
+          "checker": "arithmetic/check_sixth_exchanged.py",
+          "artifact_hash": "sha256:998ca8bf271bd9393a83560ef24e70ef62ffcaf466ce4ce553a37e9fdeca2fea",
+          "evidence": [
+            "arithmetic/SIXTH_ZETA_MOMENT_CENTRAL_REGION.md",
+            "arithmetic/check_sixth_exchanged.py",
+            "arithmetic/sources/oneill-kirkby-sixth-moment.pdf",
+            "arithmetic/sources/blomer-pascadi-2607.24311v1.pdf"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof by a large sieve and double Poisson summation with the original even conductor projection. Python 3.12.3 integer checks cover finite instances of (C28), (C30), (C31) and (C35) only. No independent review or formal verification.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For the retained conductor blocks H of (C10) or (C13), lift with J=max(X/Q,T/H). At cost Oη(T^η√(TH)) remove (C37), including n≪c, and the smooth union minᵢ ℓuᵢ≤J√(H/T) in (C30). On (C10) this also removes f≥T^0.64. The signed remainder (C38), the pooled sign and the lower constant 42 remain open."
+        },
+        {
           "id": "ARITH-ZETA-SIXTH-GENUINE-MOMENTS",
           "title": "Genuine sixth moments after a central deletion",
           "state": "proved",
@@ -195290,7 +195313,8 @@
         "Every concentric chamber deletion of width u in [0,1] leaves a genuine joint sixth moment on all real shifts. With Wang v2 symmetry, trace, support and projection tests (P2)–(P3), a filtered positive representation allows the larger deficit 557223601558/27572864474169. Even all nonnegative sextics together with these tests cannot force 42. Whether they can improve on the polynomial ceiling 42−6π/715 remains open. Internal written proof with exact polynomial integration and a rational quadrature check. No zeta upper bound, independent replay, formal verification or external review.",
         "For the 431 twists with four transpositions and sole edge pq, the eighth law is conditional on short character sums and takes the q limit before the p limit. The common box and the full geometric law remain open. The unconditional common-box eighth laws use either one split place supplying both marks or a plane at two with a transposition edge and two three-cycles. With the plane at two and only eligible three-cycles, uniform subsets of a single interval give the full geometric law and rank-zero proportion tending to one when both the selected and omitted counts grow.",
         "For all primes in one interval, the 431 twists of either sign have the full alternating Selmer law for k→∞ with k=o(√log X), including k=⌊log log X⌋. This gives balanced coranks without the converse. The pointwise low-corank converse gives both rank densities, finite Sha on a density-one set and mean Mordell–Weil rank 1/2.",
-        "For every fixed (C13) cutoff and window, the pooled real remainder equals a signed Dirichlet moment (C20) or a second cusp sum (C22) up to a power saving. Conductors below T^(1/2−α) save a power for fixed 0<α<1/10. The exchanged cuspidal terms obey (C25). The one-sided sign (C14) remains open. Internal written reduction using the two cusp expansions, the full ternary polar term and even characters including induced ones. No lower bound on the retained sum or independent verification."
+        "For every fixed (C13) cutoff and window, the pooled real remainder equals a signed Dirichlet moment (C20) or a second cusp sum (C22) up to a power saving. Conductors below T^(1/2−α) save a power for fixed 0<α<1/10. The exchanged cuspidal terms obey (C25). The one-sided sign (C14) remains open. Internal written reduction using the two cusp expansions, the full ternary polar term and even characters including induced ones. No lower bound on the retained sum or independent verification.",
+        "For the retained conductor blocks H of (C10) or (C13), lift with J=max(X/Q,T/H). At cost Oη(T^η√(TH)) remove (C37), including n≪c, and the smooth union minᵢ ℓuᵢ≤J√(H/T) in (C30). On (C10) this also removes f≥T^0.64. The signed remainder (C38), the pooled sign and the lower constant 42 remain open. Internal proof by a large sieve and double Poisson summation with the original even conductor projection. Python 3.12.3 integer checks cover finite instances of (C28), (C30), (C31) and (C35) only. No independent review or formal verification."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -574260,7 +574284,7 @@
         "sources": [
           {
             "path": "arithmetic/SIXTH_ZETA_MOMENT_CENTRAL_REGION.md",
-            "sha256": "3bcd3994e3d936f361569dcd62f858262ef71c2b71a068eda9d515f305451be8",
+            "sha256": "d0cdbfd4137067bc7acb28c3a6d94c9deb3b4019f0000d3a32e26b7ad3aa8fab",
             "locator": "Section 3, Theorem FaceGain"
           }
         ]
@@ -574277,7 +574301,7 @@
         "sources": [
           {
             "path": "arithmetic/SIXTH_ZETA_MOMENT_CENTRAL_REGION.md",
-            "sha256": "3bcd3994e3d936f361569dcd62f858262ef71c2b71a068eda9d515f305451be8",
+            "sha256": "d0cdbfd4137067bc7acb28c3a6d94c9deb3b4019f0000d3a32e26b7ad3aa8fab",
             "locator": "Section 4, Proposition LongMarkedPairing"
           }
         ]
@@ -574294,7 +574318,7 @@
         "sources": [
           {
             "path": "arithmetic/SIXTH_ZETA_MOMENT_CENTRAL_REGION.md",
-            "sha256": "3bcd3994e3d936f361569dcd62f858262ef71c2b71a068eda9d515f305451be8",
+            "sha256": "d0cdbfd4137067bc7acb28c3a6d94c9deb3b4019f0000d3a32e26b7ad3aa8fab",
             "locator": "Section 5, Proposition CentralSpectrum"
           }
         ]
@@ -574311,7 +574335,7 @@
         "sources": [
           {
             "path": "arithmetic/SIXTH_ZETA_MOMENT_CENTRAL_REGION.md",
-            "sha256": "3bcd3994e3d936f361569dcd62f858262ef71c2b71a068eda9d515f305451be8",
+            "sha256": "d0cdbfd4137067bc7acb28c3a6d94c9deb3b4019f0000d3a32e26b7ad3aa8fab",
             "locator": "Section 6, Proposition FullLowerCriterion"
           }
         ]
@@ -574328,7 +574352,7 @@
         "sources": [
           {
             "path": "arithmetic/SIXTH_ZETA_MOMENT_CENTRAL_REGION.md",
-            "sha256": "3bcd3994e3d936f361569dcd62f858262ef71c2b71a068eda9d515f305451be8",
+            "sha256": "d0cdbfd4137067bc7acb28c3a6d94c9deb3b4019f0000d3a32e26b7ad3aa8fab",
             "locator": "Section 5, (C10)–(C12)"
           }
         ],
@@ -574348,7 +574372,7 @@
         "sources": [
           {
             "path": "arithmetic/SIXTH_ZETA_MOMENT_CENTRAL_REGION.md",
-            "sha256": "3bcd3994e3d936f361569dcd62f858262ef71c2b71a068eda9d515f305451be8",
+            "sha256": "d0cdbfd4137067bc7acb28c3a6d94c9deb3b4019f0000d3a32e26b7ad3aa8fab",
             "locator": "Section 5, consequence of (C12)"
           }
         ],
@@ -574367,13 +574391,13 @@
         "sources": [
           {
             "path": "arithmetic/SIXTH_ZETA_MOMENT_CENTRAL_REGION.md",
-            "sha256": "3bcd3994e3d936f361569dcd62f858262ef71c2b71a068eda9d515f305451be8",
-            "locator": "Section 6, (C13)–(C14) and Sections 7–8, (C15)–(C26)"
+            "sha256": "d0cdbfd4137067bc7acb28c3a6d94c9deb3b4019f0000d3a32e26b7ad3aa8fab",
+            "locator": "Section 6, (C13)–(C14), Sections 7–8, (C15)–(C26), and Sections 9–10, (C27)–(C38)"
           }
         ],
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
-        "next_action": "Control the negative part of the pooled (C20) for h≥T^(1/2−α), retaining the Mellin phase and the divisor mark, or exploit the cusp at index nq² in (C22). The one-sided bound (C26) would suffice. The local saving in (C25) disappears when q=h."
+        "next_action": "Bound the negative part of (C38) with all three ℓuᵢ large. On (C10) test f=1, n≈X² and uᵢ≈X^(2/3), keeping the signed nonzero shifts of length Q/X^(1/3) in the p=c, d=q term of (C36) together with the other divisors. The full (C13) family is needed for 42."
       },
       {
         "topic": "arithmetic",
@@ -574461,7 +574485,7 @@
         "sources": [
           {
             "path": "arithmetic/SIXTH_ZETA_MOMENT_CENTRAL_REGION.md",
-            "sha256": "3bcd3994e3d936f361569dcd62f858262ef71c2b71a068eda9d515f305451be8",
+            "sha256": "d0cdbfd4137067bc7acb28c3a6d94c9deb3b4019f0000d3a32e26b7ad3aa8fab",
             "locator": "Section 6, conclusion of FullLowerCriterion"
           }
         ],
@@ -574697,7 +574721,7 @@
         "sources": [
           {
             "path": "arithmetic/SIXTH_ZETA_MOMENT_CENTRAL_REGION.md",
-            "sha256": "3bcd3994e3d936f361569dcd62f858262ef71c2b71a068eda9d515f305451be8",
+            "sha256": "d0cdbfd4137067bc7acb28c3a6d94c9deb3b4019f0000d3a32e26b7ad3aa8fab",
             "locator": "Section 7, Proposition PooledSpectrum, (C15)–(C17)"
           }
         ]
@@ -574781,6 +574805,43 @@
           }
         ],
         "assessment": "Internal check of statement and normalizations in the cited source. The underlying result is imported."
+      },
+      {
+        "id": "EXT-BLOMER-PASCADI-SIXTH-BILINEAR",
+        "title": "Bilinear Kloosterman estimate at the square-root length",
+        "scope": "Blomer–Pascadi v1, Theorem 1.1 at integer modulus c≥1, intervals of length ≤ceil(√c), arbitrary complex coefficients, unit multiplier and joint gcd one. The bound is c^(1−1/32+o(1)) times the two Euclidean norms.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/blomer-pascadi-2607.24311v1.pdf",
+            "sha256": "d2e5b377f427390e55b8b24917bc9712c220f037bfec295ccae882d1a6c76f5a",
+            "locator": "Theorem 1.1 (1.3), pp. 1–2 and deduction from Theorem 5.5 in §5"
+          }
+        ],
+        "citation": "Valentin Blomer and Alexandru Pascadi, Bilinear forms with Kloosterman sums via quadratic characters, arXiv:2607.24311v1, 27 July 2026.",
+        "evidence_type": "external_proof_module"
+      },
+      {
+        "id": "ARITH-ZETA-SIXTH-BALANCED-TRANSFER",
+        "title": "Balanced Kloosterman transfer including nonunit divisors",
+        "scope": "For a grouping in (C30) with both factors of size O(√c) and B≈C, (C31) gives the unitary reduction or vanishing, and (C32) bounds the projected piece by A ρ₀ C^(3/2−1/32) up to subpowers. This bound alone need not save over T.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SIXTH_ZETA_MOMENT_CENTRAL_REGION.md",
+            "sha256": "d0cdbfd4137067bc7acb28c3a6d94c9deb3b4019f0000d3a32e26b7ad3aa8fab",
+            "locator": "Section 9, Lemma BalancedTransfer and (C28)–(C32)"
+          }
+        ],
+        "evidence_type": "written_proof"
       }
     ],
     "implications": [
@@ -884237,7 +884298,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/SIXTH_ZETA_MOMENT_CENTRAL_REGION.md",
-          "sha256": "3bcd3994e3d936f361569dcd62f858262ef71c2b71a068eda9d515f305451be8",
+          "sha256": "d0cdbfd4137067bc7acb28c3a6d94c9deb3b4019f0000d3a32e26b7ad3aa8fab",
           "locator": "Sections 1–2, (C1)–(C4), CentralMass and SphericalCeiling"
         },
         "dependency_coverage": "partial"
@@ -884282,7 +884343,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/SIXTH_ZETA_MOMENT_CENTRAL_REGION.md",
-          "sha256": "3bcd3994e3d936f361569dcd62f858262ef71c2b71a068eda9d515f305451be8",
+          "sha256": "d0cdbfd4137067bc7acb28c3a6d94c9deb3b4019f0000d3a32e26b7ad3aa8fab",
           "locator": "Section 3, (C5)–(C6) and Theorem FaceGain"
         },
         "dependency_coverage": "partial"
@@ -884297,7 +884358,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/SIXTH_ZETA_MOMENT_CENTRAL_REGION.md",
-          "sha256": "3bcd3994e3d936f361569dcd62f858262ef71c2b71a068eda9d515f305451be8",
+          "sha256": "d0cdbfd4137067bc7acb28c3a6d94c9deb3b4019f0000d3a32e26b7ad3aa8fab",
           "locator": "Section 4, (C7)–(C9), coefficient comparison, arcs and coalesced polar calculation"
         },
         "dependency_coverage": "partial"
@@ -884313,7 +884374,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/SIXTH_ZETA_MOMENT_CENTRAL_REGION.md",
-          "sha256": "3bcd3994e3d936f361569dcd62f858262ef71c2b71a068eda9d515f305451be8",
+          "sha256": "d0cdbfd4137067bc7acb28c3a6d94c9deb3b4019f0000d3a32e26b7ad3aa8fab",
           "locator": "Section 5, (C10)–(C11) and conductor summation"
         },
         "dependency_coverage": "partial"
@@ -884329,7 +884390,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/SIXTH_ZETA_MOMENT_CENTRAL_REGION.md",
-          "sha256": "3bcd3994e3d936f361569dcd62f858262ef71c2b71a068eda9d515f305451be8",
+          "sha256": "d0cdbfd4137067bc7acb28c3a6d94c9deb3b4019f0000d3a32e26b7ad3aa8fab",
           "locator": "Section 5, (C12) and pairing via (C8)"
         },
         "dependency_coverage": "partial"
@@ -884344,7 +884405,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/SIXTH_ZETA_MOMENT_CENTRAL_REGION.md",
-          "sha256": "3bcd3994e3d936f361569dcd62f858262ef71c2b71a068eda9d515f305451be8",
+          "sha256": "d0cdbfd4137067bc7acb28c3a6d94c9deb3b4019f0000d3a32e26b7ad3aa8fab",
           "locator": "Section 6, (C13)–(C14) and residual trace strips"
         },
         "dependency_coverage": "partial"
@@ -884359,7 +884420,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/SIXTH_ZETA_MOMENT_CENTRAL_REGION.md",
-          "sha256": "3bcd3994e3d936f361569dcd62f858262ef71c2b71a068eda9d515f305451be8",
+          "sha256": "d0cdbfd4137067bc7acb28c3a6d94c9deb3b4019f0000d3a32e26b7ad3aa8fab",
           "locator": "Section 6, Proposition FullLowerCriterion"
         },
         "dependency_coverage": "partial"
@@ -884815,7 +884876,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/SIXTH_ZETA_MOMENT_CENTRAL_REGION.md",
-          "sha256": "3bcd3994e3d936f361569dcd62f858262ef71c2b71a068eda9d515f305451be8",
+          "sha256": "d0cdbfd4137067bc7acb28c3a6d94c9deb3b4019f0000d3a32e26b7ad3aa8fab",
           "locator": "Sections 5 and 7, full cut (C15), continuous reflection and second weight-two transform"
         },
         "dependency_coverage": "partial"
@@ -884833,8 +884894,38 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/SIXTH_ZETA_MOMENT_CENTRAL_REGION.md",
-          "sha256": "3bcd3994e3d936f361569dcd62f858262ef71c2b71a068eda9d515f305451be8",
+          "sha256": "d0cdbfd4137067bc7acb28c3a6d94c9deb3b4019f0000d3a32e26b7ad3aa8fab",
           "locator": "Section 8, (C18)–(C25), character projections, reciprocity, second spectrum and cuspidal restriction"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ZETA-SIXTH-BALANCED-TRANSFER",
+        "premises": [
+          "ARITH-ZETA-SIXTH-POOLED-RECIPROCITY",
+          "EXT-BLOMER-PASCADI-SIXTH-BILINEAR"
+        ],
+        "conclusion": "ARITH-ZETA-SIXTH-BALANCED-TRANSFER",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/SIXTH_ZETA_MOMENT_CENTRAL_REGION.md",
+          "sha256": "d0cdbfd4137067bc7acb28c3a6d94c9deb3b4019f0000d3a32e26b7ad3aa8fab",
+          "locator": "Section 9, Lemma BalancedTransfer and (C28)–(C32)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ZETA-SIXTH-EXCHANGED-CUT",
+        "premises": [
+          "ARITH-ZETA-SIXTH-POOLED-RECIPROCITY",
+          "EXT-OKAF-SIXTH-SPECTRAL-INPUTS"
+        ],
+        "conclusion": "ARITH-ZETA-SIXTH-EXCHANGED-CUT",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/SIXTH_ZETA_MOMENT_CENTRAL_REGION.md",
+          "sha256": "d0cdbfd4137067bc7acb28c3a6d94c9deb3b4019f0000d3a32e26b7ad3aa8fab",
+          "locator": "Sections 9–10, (C27)–(C30), ExchangedSieve (C33), ShortDivisor (C34)–(C36) and reduction (C37)–(C38)"
         },
         "dependency_coverage": "partial"
       }
@@ -943142,9 +943233,16 @@
           },
           "urls": [
             "https://arxiv.org/abs/2607.24311v1",
-            "https://arxiv.org/html/2607.24311v1#S1.SS1"
+            "https://arxiv.org/html/2607.24311v1#S1.SS1",
+            "https://arxiv.org/pdf/2607.24311v1"
           ],
-          "local_sources": [],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/blomer-pascadi-2607.24311v1.pdf",
+              "sha256": "d2e5b377f427390e55b8b24917bc9712c220f037bfec295ccae882d1a6c76f5a",
+              "locator": "Theorem 1.1 (1.3), pp. 1–2 and deduction from Theorem 5.5 in §5"
+            }
+          ],
           "uses": [
             {
               "path": "arithmetic/PLYMESSER_2026_POWERFUL_COUNTS_SOURCE_SCOPE.md",
@@ -943153,10 +943251,19 @@
               "nodes": [
                 "ARITH-ERDOS943-2026-LITERATURE-TRANSFER-BOUNDARIES"
               ]
+            },
+            {
+              "path": "arithmetic/SIXTH_ZETA_MOMENT_CENTRAL_REGION.md",
+              "locator": "Section 9, Lemma BalancedTransfer and (C28)–(C32)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-BLOMER-PASCADI-SIXTH-BILINEAR",
+                "ARITH-ZETA-SIXTH-BALANCED-TRANSFER"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Section5: actual Theorems1.1/5.5 statements and surrounding1.1 scope, not whole proof. Phase/length/gcd gates remain. This scope imports no new unconditional exponent, full imported proof, formal build or replay assurance."
+          "verification_basis": "The powerful-pair comparison remains contextual. For (C32) checked Theorem 1.1, the reduction in §5 from Theorem 5.5, the unit multiplier, intervals and gcd after (C31). The preprint is an imported theorem. The averaged estimates (C33)–(C38) have separate proofs."
         },
         {
           "id": "EXT-ARXIV-2611-00602-IDENTITY-DISAMBIGUATION",
@@ -999089,6 +999196,15 @@
                 "ARITH-ZETA-SIXTH-POOLED-SPECTRUM",
                 "ARITH-ZETA-SIXTH-POOLED-RECIPROCITY"
               ]
+            },
+            {
+              "path": "arithmetic/SIXTH_ZETA_MOMENT_CENTRAL_REGION.md",
+              "locator": "Sections 9–10, (C27) and weight bounds after (C29) from (33)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-OKAF-SIXTH-SPECTRAL-INPUTS",
+                "ARITH-ZETA-SIXTH-EXCHANGED-CUT"
+              ]
             }
           ],
           "local_sources": [
@@ -1041288,6 +1041404,31 @@
           "resource_type": "paper",
           "verification": "source_read",
           "verification_basis": "Read the cited statements and checked the hypotheses in this application. Use r=q and s=1 with even characters modulo q, indices 1 and ±nq², and a smooth compact test away from zero. The cusp phase is one."
+        },
+        {
+          "id": "REF-BFKMM-SIXTH-SMOOTH",
+          "title": "Some applications of smooth bilinear forms with Kloosterman sums",
+          "citation": "Valentin Blomer, Étienne Fouvry, Emmanuel Kowalski, Philippe Michel and Djordje Milićević, Some applications of smooth bilinear forms with Kloosterman sums, arXiv:1604.07664v4, 17 June 2016.",
+          "identifiers": {
+            "arxiv": "1604.07664v4"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1604.07664v4#page=4"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/SIXTH_ZETA_MOMENT_CENTRAL_REGION.md",
+              "locator": "Section 10, comparison at (C35), Proposition 2.1 and Lemma 2.2, pp. 4–5",
+              "role": "context",
+              "nodes": [
+                "ARITH-ZETA-SIXTH-EXCHANGED-CUT"
+              ]
+            }
+          ],
+          "resource_type": "preprint",
+          "verification": "source_read",
+          "verification_basis": "Read the prime-modulus smooth transform and the unit Kloosterman specialization. Equation (C35) supplies the direct proof with arbitrary modulus and gcd."
         }
       ],
       "internal_citations": [
@@ -1425538,7 +1425679,7 @@
         },
         {
           "path": "arithmetic/SIXTH_ZETA_MOMENT_CENTRAL_REGION.md",
-          "sha256": "3bcd3994e3d936f361569dcd62f858262ef71c2b71a068eda9d515f305451be8",
+          "sha256": "d0cdbfd4137067bc7acb28c3a6d94c9deb3b4019f0000d3a32e26b7ad3aa8fab",
           "claims": [
             "ARITH-ZETA-SIXTH-POLYNOMIAL-CEILING",
             "ARITH-ZETA-SIXTH-FACE-GAIN",
@@ -1425548,7 +1425689,9 @@
             "GOAL-ZETA-SIXTH-CENTRAL-PAIRING",
             "GOAL-ZETA-SIXTH-LOWER-42",
             "ARITH-ZETA-SIXTH-POOLED-SPECTRUM",
-            "ARITH-ZETA-SIXTH-POOLED-RECIPROCITY"
+            "ARITH-ZETA-SIXTH-POOLED-RECIPROCITY",
+            "ARITH-ZETA-SIXTH-BALANCED-TRANSFER",
+            "ARITH-ZETA-SIXTH-EXCHANGED-CUT"
           ],
           "dependencies": [
             "EXT-WANG-SIXTH-POLYNOMIAL-CRITERION",
@@ -1425559,7 +1425702,8 @@
             "EXT-BLOMER-KHAN-SIXTH-MOMENTS",
             "EXT-YOUNG-SIXTH-EISENSTEIN",
             "EXT-LE-FOURN-SIXTH-PETERSSON",
-            "EXT-DRAPPEAU-SIXTH-CUSPS"
+            "EXT-DRAPPEAU-SIXTH-CUSPS",
+            "EXT-BLOMER-PASCADI-SIXTH-BILINEAR"
           ],
           "gaps": [
             "GAP-ZETA-SIXTH-CENTRAL-MAASS",
@@ -1425569,7 +1425713,7 @@
             {
               "locator": "Theorem CentralMass.** For \\(D_t p=\\tfrac12\\mathbf1+t(p-\\tfrac12\\mathbf1)\\)",
               "kind": "theorem",
-              "line": 43,
+              "line": 47,
               "title": "Theorem CentralMass.",
               "nodes": [
                 "ARITH-ZETA-SIXTH-POLYNOMIAL-CEILING"
@@ -1425579,7 +1425723,7 @@
             {
               "locator": "Theorem SphericalCeiling.** On Wang v2's \\(E_*\\) the loss is at",
               "kind": "theorem",
-              "line": 84,
+              "line": 88,
               "title": "Theorem SphericalCeiling.",
               "nodes": [
                 "ARITH-ZETA-SIXTH-POLYNOMIAL-CEILING"
@@ -1425589,7 +1425733,7 @@
             {
               "locator": "Theorem FaceGain.** With the exact matrices of the lower-bound proof,",
               "kind": "theorem",
-              "line": 231,
+              "line": 235,
               "title": "Theorem FaceGain.",
               "nodes": [
                 "ARITH-ZETA-SIXTH-FACE-GAIN"
@@ -1425599,7 +1425743,7 @@
             {
               "locator": "Proposition LongMarkedPairing.** In the selected-scale norm,",
               "kind": "proposition",
-              "line": 309,
+              "line": 313,
               "title": "Proposition LongMarkedPairing.",
               "nodes": [
                 "ARITH-ZETA-SIXTH-LONG-MARK"
@@ -1425609,7 +1425753,7 @@
             {
               "locator": "Proposition CentralSpectrum.** In (C8) at zero shifts on (C10)",
               "kind": "proposition",
-              "line": 418,
+              "line": 422,
               "title": "Proposition CentralSpectrum.",
               "nodes": [
                 "ARITH-ZETA-SIXTH-CENTRAL-SPECTRUM"
@@ -1425619,7 +1425763,7 @@
             {
               "locator": "Proposition FullLowerCriterion.** Fix a symmetric smooth cutoff",
               "kind": "proposition",
-              "line": 567,
+              "line": 571,
               "title": "Proposition FullLowerCriterion.",
               "nodes": [
                 "ARITH-ZETA-SIXTH-FULL-LOWER-CRITERION"
@@ -1425629,7 +1425773,7 @@
             {
               "locator": "Proposition PooledSpectrum.** For each fixed cutoff in (C13) define",
               "kind": "proposition",
-              "line": 639,
+              "line": 643,
               "title": "Proposition PooledSpectrum.",
               "nodes": [
                 "ARITH-ZETA-SIXTH-POOLED-SPECTRUM"
@@ -1425639,16 +1425783,46 @@
             {
               "locator": "Proposition PooledReciprocity.** In each block put",
               "kind": "proposition",
-              "line": 976,
+              "line": 980,
               "title": "Proposition PooledReciprocity.",
               "nodes": [
                 "ARITH-ZETA-SIXTH-POOLED-RECIPROCITY"
               ],
               "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma BalancedTransfer.** When both grouped variables have length",
+              "kind": "lemma",
+              "line": 1322,
+              "title": "Lemma BalancedTransfer.",
+              "nodes": [
+                "ARITH-ZETA-SIXTH-BALANCED-TRANSFER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition ExchangedSieve.** The part with \\(F,B\\) as above costs",
+              "kind": "proposition",
+              "line": 1350,
+              "title": "Proposition ExchangedSieve.",
+              "nodes": [
+                "ARITH-ZETA-SIXTH-EXCHANGED-CUT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition ShortDivisor.** In (C30), the contribution where one",
+              "kind": "proposition",
+              "line": 1389,
+              "title": "Proposition ShortDivisor.",
+              "nodes": [
+                "ARITH-ZETA-SIXTH-EXCHANGED-CUT"
+              ],
+              "mapping_kind": "exact-statement"
             }
           ],
           "role": "proof",
-          "explanation": "Polynomial ceiling, face gain, long marked pairing, central and pooled spectral reductions and reciprocity. The signs in (C12) and (C14) remain open."
+          "explanation": "Polynomial ceiling, face gain, long marked pairing, spectral reductions, reciprocity, divisor transfer and averaged cuts. The signs in (C12), (C14) and (C38) remain open."
         },
         {
           "path": "arithmetic/SIXTH_ZETA_MOMENT_POSITIVITY.md",
@@ -1426550,6 +1426724,31 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "arithmetic/check_sixth_exchanged.py",
+          "sha256": "998ca8bf271bd9393a83560ef24e70ef62ffcaf466ce4ce553a37e9fdeca2fea",
+          "claims": [
+            "ARITH-ZETA-SIXTH-BALANCED-TRANSFER",
+            "ARITH-ZETA-SIXTH-EXCHANGED-CUT"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "Finite exact integer tests of the conductor projector, minimal Eisenstein identity, transfer and two-variable complete Fourier transform. No analytic estimate is tested."
+        },
+        {
+          "path": "arithmetic/sources/blomer-pascadi-2607.24311v1.pdf",
+          "sha256": "d2e5b377f427390e55b8b24917bc9712c220f037bfec295ccae882d1a6c76f5a",
+          "claims": [
+            "EXT-BLOMER-PASCADI-SIXTH-BILINEAR"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "reference",
+          "explanation": "Bilinear Kloosterman estimate at the square-root length."
         }
       ]
     },

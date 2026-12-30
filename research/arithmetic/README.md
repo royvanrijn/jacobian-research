@@ -221,6 +221,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Sixth zeta moment lower bound from a degree-19 certificate | Internal result | proved | [Source](SIXTH_ZETA_MOMENT_LOWER_BOUND.md) |
 | A ceiling for sixth-moment polynomial certificates | Internal result | proved | [Source](SIXTH_ZETA_MOMENT_CENTRAL_REGION.md) |
 | Spectral reciprocity for the pooled sixth-moment sign | Internal result | proved | [Source](SIXTH_ZETA_MOMENT_CENTRAL_REGION.md) |
+| Divisor and modulus ranges for the exchanged sixth-moment sum | Internal result | proved | [Source](SIXTH_ZETA_MOMENT_CENTRAL_REGION.md) |
 | Genuine sixth moments after a central deletion | Internal result | proved | [Source](SIXTH_ZETA_MOMENT_POSITIVITY.md) |
 | Pointwise binary sums with prime factors three modulo four | Internal result | proved | [Source](PRIME_THREE_MOD_FOUR_SUMS.md) |
 | Pointwise binary sums supported on primes three modulo ten | Internal result | proved | [Source](PRIME_THREE_MOD_TEN_SUMS.md) |
@@ -4287,6 +4288,7 @@ Scope limits:
 - For the 431 twists with four transpositions and sole edge pq, the eighth law is conditional on short character sums and takes the q limit before the p limit. The common box and the full geometric law remain open. The unconditional common-box eighth laws use either one split place supplying both marks or a plane at two with a transposition edge and two three-cycles. With the plane at two and only eligible three-cycles, uniform subsets of a single interval give the full geometric law and rank-zero proportion tending to one when both the selected and omitted counts grow.
 - For all primes in one interval, the 431 twists of either sign have the full alternating Selmer law for k→∞ with k=o(√log X), including k=⌊log log X⌋. This gives balanced coranks without the converse. The pointwise low-corank converse gives both rank densities, finite Sha on a density-one set and mean Mordell–Weil rank 1/2.
 - For every fixed (C13) cutoff and window, the pooled real remainder equals a signed Dirichlet moment (C20) or a second cusp sum (C22) up to a power saving. Conductors below T^(1/2−α) save a power for fixed 0<α<1/10. The exchanged cuspidal terms obey (C25). The one-sided sign (C14) remains open. Internal written reduction using the two cusp expansions, the full ternary polar term and even characters including induced ones. No lower bound on the retained sum or independent verification.
+- For the retained conductor blocks H of (C10) or (C13), lift with J=max(X/Q,T/H). At cost Oη(T^η√(TH)) remove (C37), including n≪c, and the smooth union minᵢ ℓuᵢ≤J√(H/T) in (C30). On (C10) this also removes f≥T^0.64. The signed remainder (C38), the pooled sign and the lower constant 42 remain open. Internal proof by a large sieve and double Poisson summation with the original even conductor projection. Python 3.12.3 integer checks cover finite instances of (C28), (C30), (C31) and (C35) only. No independent review or formal verification.
 
 Tracked obligations (computed states):
 

@@ -2,7 +2,7 @@
 
 Use the normalization \(R(T)\), exact degree-19 value \(C_{19}\), selected
 scales and chamber notation of the [lower-bound proof](SIXTH_ZETA_MOMENT_LOWER_BOUND.md).
-There are four distinct conclusions.
+There are five distinct conclusions.
 
 * Every finite real polynomial certificate in [Wang v2, Proposition 7.1](sources/wang-sixth-moment-2612.15262v2.pdf)
   on the stated region gives at most \(42-6\pi/715=41.97363698\ldots\).
@@ -20,6 +20,10 @@ There are four distinct conclusions.
   has both a Dirichlet moment expression (C20) and a second spectral
   expression (C22). Small Dirichlet conductors save a power. The
   remaining signed estimate is open.
+* Sections 9–10 open the exchanged coefficients and average over the
+  moduli with the induced characters retained. For the lift in (C38)
+  every block \(n\ll c\), and every triple with a sufficiently short
+  divisor as in (C34), can be removed at the scale of (C26).
 
 These are internal arguments. Neither the conjectured lower bound nor
 the asymptotic follows without further arithmetic.
@@ -1213,3 +1217,406 @@ Indeed \(H_0\ll Q\ll T^{1-5\epsilon/12}\), so
 many blocks. This would save a square root of the conductor over
 (C21) in the negative direction. It is stronger than (C14), which
 permits cancellation between these blocks as well.
+
+## 9. Divisor variables and averaging the exchanged moduli
+
+We work directly with the conductor block \(\mathcal S\) of (C26).
+On (C10) the estimates below reach its scale for every block
+\(n\ll c\) with the lift \(J=X/Q\), and also for some longer sums.
+A separate estimate uses two smooth divisors to remove triples with
+one short factor. The three long factors left over are important.
+
+Use either (C10) or (C13) with the fixed smooth partitions above.
+Write \(H=H_0\) for the primitive **character conductor scale** in
+this section, \(Z=X/Q,\ A=T/Z\), and put
+\[
+  Y=JQ,\qquad B_0=Y^3/X,\qquad
+  f\asymp F,\quad c\asymp C=Y/F,\quad n\asymp B,\qquad
+  \rho_0=BF^2/B_0 .
+\]
+Here \(J\ge\max(1,X/Q^2)\) may be any polynomially bounded lift
+length. Use \(\ll_*\) for a loss \(O_\eta(T^\eta)\) for every
+\(\eta>0\), with fixed tests, cutoffs and polynomial ranges.
+Rapid decay allows \(\rho_0\le T^\nu\) for arbitrarily small
+fixed \(\nu>0\), chosen in terms of the allowed loss. We always
+retain the cutoff \(h\ge T^{1/2-\alpha}\) inside \(h\asymp H\).
+
+For this one block, let \(\mathcal R_H(J)\) denote (C22) over just
+these characters, before cutting \(f,n\). Repeating the lift in §8 gives
+\[
+  \mathcal S=\Re\mathcal R_H(J)+O_*(T/J).                       \tag{C27}
+\]
+Indeed \(X/(qb)\ll1\) on \(b=fc\asymp Y\), and (C24) applies
+unchanged to this conductor band. Only the new pole costs the
+displayed error. All characters are nonprincipal, and neither the
+Maass cut nor the small-conductor error is used here. On (C10)
+the original \(J=T^\alpha\) makes that bound sufficient for (C14)
+but too large for (C26). We will use the freedom in (C27) explicitly.
+
+For fixed \(v\), put \(P_q^*(v,b)=\sum_\chi'\bar\chi(b)F_{q,\chi}(v)\)
+as in (C24) with this band restriction. For \((q,b)=1\) it equals
+\[
+ \sum_{\substack{h\mid q\\h\ {\rm retained}}}
+ \sum_{d\mid h}\frac{\mu(h/d)\varphi(d)}{2\varphi(q)}
+ \sum_{\varepsilon=\pm1}
+ \sum_{\substack{u\ge1,\ (u,q)=1\\bu\equiv\varepsilon\bmod d}}
+                       F_q(v,u).                              \tag{C28}
+\]
+It vanishes off the units. This is orthogonality at conductor
+dividing \(d\), followed by inversion and even projection. In
+particular both signs count even when they coincide modulo \(d\).
+
+Let \(E_q(b)\) use the absolute arithmetic weights of (C28),
+with \(F_q\) replaced by \(1_{u\asymp A}\) on a fixed enlarged
+support, and zero off the units. It bounds every fixed scaled
+\(v\)-derivative up to subpowers. We have
+\[
+ \sum_{q\asymp Q} E_q(b)\ll_* A,\qquad
+ \sum_{b\bmod q} E_q(b)\ll_* A,\qquad
+ E_q(b)\ll_* (H+A)/Q.                                         \tag{C29}
+\]
+For the first sum fix \(u\). Each \(d\mid bu-\varepsilon\) leaves
+\(O(Q/d)\) multiples \(q\), with weight \(\ll_*d/Q\) and subpower
+multiplicity. Here \(bu>1\) on the lift support. The second follows
+by counting unit lifts, and the third by counting \(u\) in one
+progression per sign. The **signed** function \(P_q^*\) has zero
+mean over \(b\bmod q\), also after \(v\)-differentiation.
+
+After extracting \(F/B_0\) from (C22), including \(1/q\), all
+remaining analytic weights are bounded by \(O_*(E_q(fc))\).
+Indeed \(\Lambda_J\ll 1/J\), and (33) of OKAF gives the same
+bounds for fixed scaled derivatives in \(n\), or in individual
+divisor variables. When differentiating in \(b\) keep the residue
+argument of \(P_q^*\) frozen. The other dependence on \(b\) has
+bounded scaled derivatives by the same argument. These estimates
+also allow a Mellin separation on any of the dyadic intervals,
+with arbitrary decay in the separating frequencies.
+
+### Transfer at a composite modulus
+
+At zero shifts the exact opening is
+\[
+ \mathcal A(n,f)=\sum_{\ell\mid(n,f)}
+          \mu(\ell)d_3(f/\ell)d_3(n/\ell),\qquad
+                   n=\ell u_1u_2u_3.                          \tag{C30}
+\]
+At valuations \(i,j\) the difference of the two products of
+binomial coefficients is \((i+1)(j+1)(i+j+2)/2\).
+Use smooth dyadic partitions on the three \(u_i\), and group the
+four factors into \(m n'=n\). At fixed \(\ell\) the separated
+coefficients are divisor bounded, with support on multiples of
+\(\ell\) on its side. A balanced grouping need not exist.
+
+Write \(\epsilon'=-\sigma_*\), \(s=(m,c),\ c_1=c/s,\ m=sm_1\).
+If \((s,c_1)>1\), then \(S(q,\epsilon'mn';c)=0\). At a common
+prime \(p\), translation of the unit variable by \(c/p\) leaves
+the second phase unchanged and rotates the first by \(e(q/p)\).
+Otherwise the Chinese remainder theorem and a change of unit give
+\[
+ S(q,\epsilon'mn';c)
+     =\mu(s) S(q\bar s m_1,\epsilon'n';c_1).                   \tag{C31}
+\]
+The factor at \(s\) is a unit Ramanujan sum. The multiplier
+\(q\bar s\) and the variable \(m_1\) are units modulo \(c_1\).
+This also handles \(c_1=1\) with the singleton convention.
+
+**Lemma BalancedTransfer.** When both grouped variables have length
+and size \(O(\sqrt c)\), the bound for this bilinear sum at fixed
+\(q,c,f,\ell\), after removing the weight majorant, is
+\(\ll_* c^{3/2-1/32}\). Consequently a piece with \(B\asymp C\)
+and this grouping costs
+\[
+                     \ll_* A\,\rho_0 C^{3/2-1/32}.             \tag{C32}
+\]
+
+Use [Blomer–Pascadi v1, Theorem 1.1, (1.3)](sources/blomer-pascadi-2607.24311v1.pdf)
+at modulus \(c_1\). On intervals of length at most
+\(\lceil\sqrt{c_1}\rceil\) it gives \(c_1^{1-1/32+o(1)}\) times
+the two Euclidean norms. Its joint gcd condition holds by (C31).
+The signed second variable is allowed. Split that interval into
+\(O(\sqrt s)\) pieces and the first into \(O(1)\). By Cauchy the
+product of the summed norms costs
+\(\ll_* (\sqrt c/s)^{1/2}s^{1/4}c^{1/4}\) for nonempty \(s\).
+Summing over \(s\mid c\) proves the fixed-modulus estimate. Now
+use (C29) for each \(fc\), \(O(FC)\) pairs and \(F/B_0\).
+This proves (C32). For instance, at \(J=T^\alpha\) on (C10) the
+top transition \(B\asymp C,\ \rho_0\asymp1\) has
+\(F\asymp Y^2/X,\ C\asymp Z/J\). The exponent of the bound is
+\(1-z+(47/32)(z-\alpha)>1\). The saving cannot simply be
+multiplied into a different estimate obtained by Cauchy on the
+same variables.
+
+### A large sieve across the exchanged moduli
+
+**Proposition ExchangedSieve.** The part with \(F,B\) as above costs
+\[
+ \ll_* \left[T Q (H+FA)(1+J/F)\frac B{B_0}
+                          (1+B/C^2)\right]^{1/2}.              \tag{C33}
+\]
+The estimate applies also after smooth restrictions on the divisor
+variables of (C30) independent of \(q,c,f\) at fixed \(\ell\).
+
+Fix \(\ell\). After Mellin separation, write \(w_{qfc}\) for
+the coefficients on the modulus side, including \(d_3(f/\ell)\)
+and the condition \(\ell\mid f\). Write \(\beta_n\) for the
+remaining \(n\)-coefficients supported on \(\ell\mid n\).
+At fixed \(c\), (C29) gives \(\sum_{q,f}|w_{qfc}|\ll_* AF/\ell\).
+At fixed \(q,c\) use the product \(fu\asymp FA\) in (C28).
+It has divisor-bounded multiplicity and lies in one residue per
+sign modulo \(d\). Thus the mass over \(f\) is \(\ll_*(H+FA)/Q\).
+In a single residue of \(q\bmod c\) the latter bound acquires a
+factor \(O(1+Q/C)\).
+
+Open \(S\) using \(x\bmod c\) a unit. Parseval after folding \(q\)
+modulo \(c\) gives
+\[
+ \sum_{c\asymp C}\sum_{x\bmod c}^*
+ \left|\sum_{q,f}w_{qfc}e(qx/c)\right|^2
+       \ll_* C^2\frac{AF}{\ell}(1+Q/C)\frac{H+FA}{Q}.
+\]
+On the other side the points \(\epsilon'\bar x/c\bmod1\) are
+distinct and separated by \(\gg C^{-2}\). The corresponding sum
+of squares for \(\sum_n\beta_n e(n\epsilon'\bar x/c)\) is
+\(\ll_*(C^2+B) B/\ell\). Indeed, average the square of this
+trigonometric polynomial on disjoint intervals of radius
+\(\asymp C^{-2}\) and add the integral of the absolute derivative
+of the square modulus. Parseval and Cauchy bound the latter by
+\(O(B\sum|\beta_n|^2)\). Multiplying square roots, inserting
+\(F/B_0\) and summing \(1/\ell\) gives (C33). No independence of
+the lifts or of characters at different conductors was assumed.
+
+## 10. Two smooth divisors and the remaining sign
+
+**Proposition ShortDivisor.** In (C30), the contribution where one
+specified \(t=\ell u_i\) is at most \(U\), \(1\le U\le J\), is
+\[
+                         \ll_* A+TU/J .                        \tag{C34}
+\]
+Use dilates of fixed smooth cuts equal to one up to \(U\)
+and zero above \(2U\).
+The estimate holds on individual \(F,B\) blocks or summed, also
+for the union over the three positions by smooth inclusion-exclusion.
+On (C10) the same proof covers dyadic \(t\asymp U\) up to
+\(U\le JA T^{-\delta}\) for fixed \(\delta>0\).
+
+**Proof.** Write \(n=t m l,\ m\asymp M,\ l\asymp L_1\) and
+\(g=(t,c),\ c'=c/g,\ t=gr\). For a smooth compact test \(W\) in
+the scaled variables, two Poisson summations give
+\[
+ \begin{split}
+ &\sum_{m,l} S(q,\epsilon'tml;c) W(m/M,l/L_1)\\
+ &\quad=\frac{ML_1}{c'}\sum_{a,b'\in\mathbb Z}
+      c_c(q-\epsilon'g\bar r a b')
+      \widehat W(aM/c',b'L_1/c').                              \tag{C35}
+ \end{split}
+\]
+Here \(\bar r\) is taken modulo \(c'\) and the Fourier transform
+uses the negative phase. The prime, unit case is the mechanism of
+[Blomer–Fouvry–Kowalski–Michel–Milićević v4, Proposition 2.1 and Lemma 2.2](https://arxiv.org/pdf/1604.07664v4#page=4).
+For arbitrary \(c\), open the Kloosterman sum at \(x\bmod c\).
+Modulo \(c'\) the two-variable complete transform of
+\(e(\epsilon'rml\bar x/c')\) with added phase
+\(e((am+b'l)/c')\) is \(c'e(-\epsilon'\bar r ab'x/c')\),
+by summing over \(m\) first. Summing \(x\) proves (C35) even for
+\(c'=1\). This avoids any unit assumption on the divisor variables.
+
+Take \(W\) from §9 including the projection, with \(F/B_0\)
+extracted. For each fixed \(f,t\) there are only divisor-many
+choices of \(\ell\mid(f,t)\). All dyadic factors, including
+possible cuts on the other two positions, have uniform scaled
+derivatives. The transform and its scaled derivatives have rapid
+decay in both arguments with the weight bounds of §9.
+
+**Axes.** When \(ab'=0\) the Ramanujan sum is \(\mu(c)\).
+Sum an entire axis before estimating it. For example
+\[
+ \sum_{b'}\widehat W(0,b'L_1/c')=
+      \frac{c'}{L_1}\sum_{j\in\mathbb Z}\int W(x,jc'/L_1)\,dx
+       \ll_* E_q(fc)
+\]
+by support away from zero. Treat the other axis likewise and
+subtract the origin once. For fixed \(f,t,g\), sum \(q\) by (C29)
+and use \(O(C/g)\) multiples of \(g\) for \(c\). Including the
+prefactors this costs \(\ll_* f A ML_1/B_0\ll_* A/(ft)\).
+Summing over \(g\mid t\) and \(f,t\) costs subpowers.
+
+**Exact equality.** Set \(N=\epsilon'g ab'\ne0\). If \(N=qr\)
+then \(g\mid r\), since \((q,g)=1\). In particular \((g,c')=1\)
+and the Ramanujan factor is \(\mu(g)\varphi(c')\) by CRT.
+At fixed \(q,t,g\) there are divisor-many frequency pairs. By
+rapid decay we need only \(B\ll_* C^2/Q\), since
+\[
+                Qr\ll_* g(c')^2/(ML_1).
+\]
+Here and in counts with rapidly decaying transforms one can first
+truncate each scaled frequency at \(T^\nu\), with an arbitrarily
+large power saving by choosing the decay order after \(\nu\).
+
+Sum \(c'\) at fixed \(q,f,t,g,a,b'\). Expand
+\(\varphi(c')/c'=\sum_{j\mid c'}\mu(j)/j\) and
+\(1_{(c',r)=1}\) by Möbius inversion. On each progression
+\(c'=[j,e]k,\ e\mid r\), the projected input
+\(P_q^*(v,fg[j,e]k)\) has period \(q\) and mean zero. It vanishes
+if the multiplier is a nonunit. Its partial sums, including any
+fixed scaled \(v\)-derivatives, are \(\ll_* A\) by (C29).
+Partial summation against the remaining smooth weight thus costs
+\(\ll_* A\), irrespective of the length. More explicitly, on
+the dyadic \(k\)-interval freeze the periodic residue in the
+weight, apply the linear transform to the partial sums of the
+inputs, and use the same bound on the scaled derivative with
+respect to the continuous \(k\)-argument. The kernel bounds after
+(C29) apply to both by linearity. The sums over \(e\mid r\) and
+\(j\ll C\) with weight \(1/j\) cost subpowers.
+Including the \(q\)-sum, the cost per \(f,t,g\) is at most
+\[
+ \ll_* \frac{f}{B_0}ML_1 QA
+ \ll_* \frac{T}{J f t}.
+\]
+Indeed \(ML_1\asymp B/t\) and \(A Y^2/B_0=T/J\).
+This gives \(O_*(T/J)\) for the entire exact equality, even
+without a short \(t\) cut. Estimating the projector absolutely
+at the start would lose this cancellation.
+
+**Nonzero difference.** Take \(r\asymp V\) with \(g\) fixed, so
+\(B\asymp gVML_1\). Put
+\[
+        D_*=\frac{C^2}{QB},\qquad
+        K=\frac{C^2}{g^2 ML_1}\asymp\frac{QV D_*}{g}.
+\]
+There are \(\ll_* K\) nonzero products \(ab'\) in the truncated
+range, each with subpower multiplicity. Open the Ramanujan sum
+by \(c_c(x)=\sum_{p\mid(c,x)}p\mu(c/p)\), where \(p\)
+ranges over **all** positive divisors. Each contributing \(p\)
+is prime to \(g\) since \(q\) is a unit. Thus \(p\mid c'\) and
+\((p,rq)=1\). Using (C28), write
+\[
+  q=dR,\quad fc=pj,\quad pju=dv_1+\varepsilon,\quad
+  qr-N=ps,\quad s\ne0,\qquad
+  p\asymp E,\ R\asymp R_0,\ j\asymp Y/E,\ v_1\asymp JA R_0.
+                                                               \tag{C36}
+\]
+The remaining arithmetic weight is bounded by \(O_*(E/R_0)\),
+including the Ramanujan divisor and the projector. The conductor
+choices for fixed \(q\) cost subpowers. Once \(pj\) is given
+the choices \(fc=pj\) also cost subpowers. It is essential to
+count the \(f\)'s here together.
+
+We claim a total weighted count \(\ll_* JAQ V K g\) in (C36).
+
+* If \(ER_0\le Q\), fix \(r,N,R,v_1\). Then
+  \(p\mid Nv_1+\varepsilon Rr\), a nonzero integer since
+  \(v_1\gg Rr\) by a power. For each such \(p\), the variable \(s\)
+  lies in one residue modulo \(Rr\) in an interval of length
+  \(O(QV/E)\), since \(ps+N=dRr\). There are
+  \(O(Q/(ER_0))\) possibilities. This determines \(d\), and
+  \(pju=dv_1+\varepsilon\) gives only divisor-many choices.
+  The weighted count is
+  \(\ll_* (E/R_0) VK R_0(JA R_0)Q/(ER_0)=JAQ VK\).
+* If \(ER_0>Q,\ D_*\le1\), fix \(j,u,s,N\), where
+  \(0<|s|\ll_* QV/E\). Then \(d\mid Nju+\varepsilon s\),
+  nonzero since \(ju\asymp JAQ/E\) and \(V\ll JA\) by a
+  power. The small truncation loss is taken inside that margin.
+  For each \(d\), the **product** \(Rr\) lies in one class
+  modulo \(|s|/(s,d)\) if soluble. There are
+  \(\ll_*1+R_0V(s,N)/|s|\) choices including factorizations,
+  since \((s,d)\mid N\). These fix \(p\). Summing over \(s\)
+  costs \(\ll_* QV/E+R_0V\) by the divisor bound for \(N\ne0\).
+  The result is
+  \(\ll_* (E/R_0)(Y/E)AK(QV/E+R_0V)\ll_* JAQ VK\).
+* If \(ER_0>Q,\ D_*>1\), fix \(q,R\mid q,u,j,r,s\), with
+  \(0<|s|\ll_* gK/E\). Since \(pju\equiv\varepsilon\bmod d\),
+  \(p\) lies in one class modulo \(d\), with \(O(ER_0/Q)\)
+  possibilities. This determines \(N\) and hence \(a,b'\) up
+  to divisor multiplicity. The bound is
+  \[
+      \ll_* (E/R_0)QA(Y/E)V(gK/E)(ER_0/Q)=JAQ VKg .
+  \]
+
+Multiplication by \((F/B_0) ML_1 g/C\) now gives
+\(\ll_* TV/J\), since \(FC=Y\). Summing \(V\ll U/g\) on dyadic
+intervals and then \(g\ll U\) proves (C34). The same proof works
+for any of the three positions. \(\square\)
+
+### What can now be discarded at the scale of (C26)
+
+Choose
+\[
+   J=\max(Z,T/H),\qquad U=J\sqrt{H/T}.
+\]
+This choice is made for **each** block of (C20) before exchanging.
+It satisfies (C27) and \(U\ge1\). For (C13) we have
+\(z\ge r/3-\epsilon/6+O(1/\log T)>1/3\), so \(A\ll T^{2/3}\),
+while \(\sqrt{TH}\gg T^{.7}\). These comparisons hold on (C10)
+as well. The new pole, the axes and the exact equality are
+therefore all within (C26).
+
+Remove every dyadic \(F,B\) block satisfying
+\[
+    Q(1+FA/H)(1+J/F)\frac B{B_0}(1+B/C^2)\le 1                \tag{C37}
+\]
+or the same condition up to a fixed multiplicative constant.
+This costs \(O_*(\sqrt{TH})\) by (C33). In particular it includes
+**all** \(B\ll C\), since for \(B=C\) the left side is
+\[
+       (1+1/C)\frac{Z}{J^2 F}(1+FA/H)(1+J/F)
+           \ll \frac ZJ(1+A/H)\ll 1.
+\]
+Use any fixed cutoff constant large enough for \(B\le C\).
+In the other blocks apply (C34) to remove smoothly the union
+\(\min_i\ell u_i\le U\). With \(\mathcal R_{\rm rem}\) the signed
+sum retaining the complementary weights, this proves
+\[
+     \mathcal S=\Re\mathcal R_{\rm rem}+O_*(\sqrt{TH}).          \tag{C38}
+\]
+All logarithmic partitions are absorbed by the arbitrary loss.
+Thus (C26) is equivalent to its one-sided version on this remainder.
+It does not require estimating the positive part.
+
+On (C10) specifically \(H\gg T^{.4}\) and \(J=Z\), so \(Y=X\),
+\(B_0=X^2,\ U\gg T^{.364}\). Every \(F\ge T^{.64}\) also meets
+(C37) up to constants throughout the effective length. Indeed
+\(B/C^2=\rho_0\), and the four terms to bound after removing
+\(\rho_0(1+\rho_0)\) are
+\[
+        Q/F^2,\quad QA/(HF),\quad JQ/F^3,\quad JQA/(HF^2).
+\]
+Their exponents are at most \(-.608,-.032,-.583,-.008\),
+respectively, using \(JA=T\). Take \(\nu\) sufficiently small.
+
+For the original \(J=T^\alpha\) on (C10), one can instead work
+at the weaker power-saving scale needed in (C14). For any
+\(0<\delta<\alpha\), (C34) removes \(\min_i\ell u_i\le JT^{-\delta}\)
+and (C33) removes \(F\ge T^{.173}\). Indeed \(B/C^2=\rho_0 J/Z\)
+and \(Q(H+FA)/F^2\ll T^{.998}\) there. These are cuts on a
+different lift and must not be intersected with those of (C38).
+
+The outstanding range includes \(F=1,\ B\asymp X^2\) for the
+lift \(J=Z\) on (C10), with three factors of size \(X^{2/3}\).
+No grouping of the whole product there gives two variables of
+order \(\sqrt c\). For example take \(f=\ell=g=1\) and inspect
+the terms \(p=c,\ d=q\) in (C36) when \(h=q\). Then
+\[
+  N=\epsilon'ab',\quad |a|,|b'|\ll_* X^{1/3},\qquad
+  qt-N=cs,\quad s\asymp Q/X^{1/3},\qquad
+  Nu\equiv-\varepsilon s\bmod q.
+\]
+Indeed \(cu\equiv\varepsilon\bmod q\) and \(|N|\ll_* X^{2/3}\)
+is small compared with \(qt\). The shift length has exponent
+\((2k-z)/3\), between \(.225\) and \(.227\) up to endpoint
+rounding. In (C34) the loss over \(T\) on this triple is exactly
+that length up to subpowers, since \(X^{2/3}/J=Q/X^{1/3}\).
+A lower bound for the signed sum over the nonzero differences,
+including the other Ramanujan and conductor divisors, is still
+needed. The estimates do not prove (C26), (C14), or the lower
+constant 42.
+
+**Finite checks.** From the repository root run
+`python3 research/arithmetic/check_sixth_exchanged.py`
+with Python 3.12.3, standard library only. The
+[checker](check_sixth_exchanged.py) uses integer Ramanujan sums
+to test vanishing at all primitive roots through sums of squared
+moduli. The internal run passed 4,096 cases of (C30) for
+\(n,f\le64\), 98 conductor projections for \(q=5,8,9,12,15\),
+17,069 transfers for \(c\le18\), and 41,030 complete Fourier
+identities underlying (C35) for \(c=1,\ldots,10,12\), including
+both signs. These tests check finite algebra only.
