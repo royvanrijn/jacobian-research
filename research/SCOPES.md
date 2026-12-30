@@ -72532,7 +72532,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** For the 431 twists with four transpositions and sole edge pq, the eighth law is conditional on short character sums and takes the q limit before the p limit. The common box and the full geometric law remain open. The unconditional common-box eighth laws use either one split place supplying both marks or a plane at two with a transposition edge and two three-cycles. With the plane at two and only eligible three-cycles, uniform subsets of a single interval give the full geometric law and rank-zero proportion tending to one when both the selected and omitted counts grow.
 
-**Authored scope assessment:** For uniform products of k primes in one interval, k→∞, the 431 twists of either sign have the full alternating Selmer law for k=X^{o(1)} without RH, and for k=o(√X/(log X)²) under Dedekind ERH. The low-corank converse gives both rank densities. In the subpower range elliptic RH then gives every fixed positive analytic rank moment 1/2. With fixed symmetric-square nonvanishing, all fixed orthogonal densities hold up to total Fourier support 1/2. Joint Selmer and zero laws have separate support and input requirements. For 431, Taylor supplies the symmetric-square input unconditionally. Under elliptic RH unrestricted densities are equivalent to a real shift estimate. Termwise absolute values fail exponentially for density one of the subset sizes beyond half support, unconditionally. The signed problem reduces under Dedekind ERH to balanced products on open bands above 1/2. Elliptic RH gives odd-sign lower bounds at separated frequencies and, with strong elliptic BSD, the signed asymptotic on moving bands of exponential width. Fixed exterior tests remain open. The model is determined by raw statistics at half bandwidth, sharply. Under elliptic RH it suffices to prove all mixed moments with each coordinate below 1/2. Under both RH inputs, balanced coefficient reflection shortens the one-level reduction below one.
+**Authored scope assessment:** For uniform products of k primes in one interval, k→∞, the 431 twists of either sign have the full alternating Selmer law for k=X^{o(1)} without RH, and for k=o(√X/(log X)²) under Dedekind ERH. The low-corank converse gives both rank densities. In the subpower range elliptic RH then gives every fixed positive analytic rank moment 1/2. With fixed symmetric-square nonvanishing, all fixed orthogonal densities hold up to total Fourier support 1/2. Joint Selmer and zero laws have separate support and input requirements. For 431, Taylor supplies the symmetric-square input unconditionally. Under elliptic RH unrestricted densities are equivalent to a real shift estimate. Termwise absolute values fail exponentially for density one of the subset sizes beyond half support, unconditionally. The signed problem reduces under Dedekind ERH to balanced products on open bands above 1/2. Elliptic RH gives odd-sign lower bounds at separated frequencies and, with strong elliptic BSD, the signed asymptotic on moving bands of exponential width. Fixed exterior tests remain open. The model is determined by raw statistics at half bandwidth, sharply. Under elliptic RH it suffices to prove all mixed moments with each coordinate below 1/2. Under both RH inputs, balanced coefficient reflection shortens the one-level reduction below one. Growing mixed moments approach total support one with shrinking individual bands under (D), (E) and fixed symmetric-square RH. Under (E), resampling and translated averages give partial box estimates. One-sided upper bounds on sparse blocks of orders suffice for the fixed box and remain open.
 
 **Authored scope assessment:** For every fixed (C13) cutoff and window, the pooled real remainder equals a signed Dirichlet moment (C20) or a second cusp sum (C22) up to a power saving. Conductors below T^(1/2−α) save a power for fixed 0<α<1/10. The exchanged cuspidal terms obey (C25). The one-sided sign (C14) remains open. Internal written reduction using the two cusp expansions, the full ternary polar term and even characters including induced ones. No lower bound on the retained sum or independent verification.
 
@@ -117779,6 +117779,84 @@ Tracked obligations from the catalogue:
 **Conditional assumptions:** Dedekind ERH (OpenAI, 11 December 2026, Theorem 1.1); Elliptic RH (OpenAI, 19 December 2026, Theorem 1.1).
 
 **Verification limits:** Smooth the inverse cutoff, then reflect any ordinary coordinate above 1/2+ε with both diagonals exponentially small.
+
+### ARITH-HECKE-DYADIC-ZERO-SPARSE-BLOCKS
+
+[One-sided high-order criterion for the entire half-bandwidth box](arithmetic/HECKE_DYADIC_BLOCKS.md)
+
+**Exact scope:** For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, separately by root sign, under elliptic RH the full law is equivalent to (1) on arbitrarily sparse blocks. All but a fixed even number of factors use a single fixed nonnegative test of arbitrarily small bandwidth. The signed upper bounds are open.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Elliptic RH (OpenAI, 19 December 2026, Theorem 1.1) (open).
+
+**Conditional assumptions:** Elliptic RH (OpenAI, 19 December 2026, Theorem 1.1).
+
+**Verification limits:** The top moment bounds truncation errors. Real positivity controls negative Hermite errors, and logarithmic integrability on a half-line turns the surviving intervals into uniqueness. Symmetrize only the orthogonal remainder.
+
+### ARITH-HECKE-DYADIC-ZERO-GROWING-ORDERS
+
+[Mixed zero moments approaching total support one at growing orders](arithmetic/HECKE_DYADIC_MIXED.md)
+
+**Exact scope:** For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, separately by root sign, under (D), (E) and fixed symmetric-square RH, (2) evaluates M∼cL/log L factors at H=log L with positive pair covariances and any fixed microscopic list of total bandwidth s away from zero, for 2<a<A and s+c(A−1)<1/2. Total support can approach one with s=0. Individual growing-list bandwidths shrink.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Dedekind ERH (OpenAI, 11 December 2026, Theorem 1.1) (open); Elliptic RH (OpenAI, 19 December 2026, Theorem 1.1) (open); Fixed symmetric-square RH (OpenAI, 19 December 2026, Theorem 1.3) (open).
+
+**Conditional assumptions:** Dedekind ERH (OpenAI, 11 December 2026, Theorem 1.1); Elliptic RH (OpenAI, 19 December 2026, Theorem 1.1); Fixed symmetric-square RH (OpenAI, 19 December 2026, Theorem 1.3).
+
+**Verification limits:** Use Gaussian pairing growth against the nonsquare cost. Keep all odd powers, estimate the square and covariance with rates, and control higher blocks by the cumulant expansion.
+
+### ARITH-HECKE-DYADIC-ZERO-TWO-GROUPS
+
+[A two-group bound for characters of products of interval primes](arithmetic/HECKE_DYADIC_MIXED.md)
+
+**Exact scope:** For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, separately by root sign, (8) bounds the bilinear norm on disjoint groups for odd squarefree n in positive log bands strictly below 1/2 with prime factors above 2X. The explicit loss permits shrinking group proportions.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Inclusion-exclusion on the intersection and two quadratic large sieves retain a power saving. The sign constraint is a sum of two separable terms.
+
+### ARITH-HECKE-DYADIC-ZERO-RESAMPLING
+
+[Half-bandwidth decorrelation after partial resampling](arithmetic/HECKE_DYADIC_MIXED.md)
+
+**Exact scope:** For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, separately by root sign, under elliptic RH a centered zero sum of bandwidth <1/2 has vanishing conditional mean in L² given a retained group as in (9). With one test per independently completed twist there is no total bandwidth restriction. One fresh prime suffices if k=o(log₄ X).
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Elliptic RH (OpenAI, 19 December 2026, Theorem 1.1) (open).
+
+**Conditional assumptions:** Elliptic RH (OpenAI, 19 December 2026, Theorem 1.1).
+
+**Verification limits:** Apply the two-group bound by duality and use the small total-support theorem near frequency zero. The same-completion covariance remains open.
+
+### ARITH-HECKE-DYADIC-ZERO-TRANSLATIONS
+
+[Mean-square cancellation on translates throughout the half-bandwidth box](arithmetic/HECKE_DYADIC_MIXED.md)
+
+**Exact scope:** For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, separately by root sign, under elliptic RH the distinct-prime discrepancy with one translated test tends to zero in mean square on all intervals of lengths T as in (10). For a translated coordinate of bandwidth below 1/4 any T→∞ suffices. No pointwise conclusion at the origin.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Elliptic RH (OpenAI, 19 December 2026, Theorem 1.1) (open).
+
+**Conditional assumptions:** Elliptic RH (OpenAI, 19 December 2026, Theorem 1.1).
+
+**Verification limits:** Use the quantitative sieve and local coefficient mass. Below 1/4 bound the covariance operator using the previous two-test estimate. Remove collisions and handle the model separately.
 
 ### ARITH-HECKE-DYADIC-SIGNED-ODD
 

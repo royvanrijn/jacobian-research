@@ -171728,6 +171728,126 @@
           ]
         },
         {
+          "id": "ARITH-HECKE-DYADIC-ZERO-SPARSE-BLOCKS",
+          "title": "One-sided high-order criterion for the entire half-bandwidth box",
+          "state": "proved",
+          "scope": "For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, separately by root sign, under elliptic RH the full law is equivalent to (1) on arbitrarily sparse blocks. All but a fixed even number of factors use a single fixed nonnegative test of arbitrarily small bandwidth. The signed upper bounds are open.",
+          "canonical_source": "arithmetic/HECKE_DYADIC_BLOCKS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The top moment bounds truncation errors. Real positivity controls negative Hermite errors, and logarithmic integrability on a half-line turns the surviving intervals into uniqueness. Symmetrize only the orthogonal remainder.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_BLOCKS.md",
+              "sha256": "b502896336c7cbce2b819fc2dc5b1696e9fc45a3a34c5c9ea1300f789d89bd6c",
+              "locator": "Sparse blocks of upper bounds, (1)–(7) and recovery of signs"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-DYADIC-ZERO-GROWING-ORDERS",
+          "title": "Mixed zero moments approaching total support one at growing orders",
+          "state": "proved",
+          "scope": "For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, separately by root sign, under (D), (E) and fixed symmetric-square RH, (2) evaluates M∼cL/log L factors at H=log L with positive pair covariances and any fixed microscopic list of total bandwidth s away from zero, for 2<a<A and s+c(A−1)<1/2. Total support can approach one with s=0. Individual growing-list bandwidths shrink.",
+          "canonical_source": "arithmetic/HECKE_DYADIC_MIXED.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Use Gaussian pairing growth against the nonsquare cost. Keep all odd powers, estimate the square and covariance with rates, and control higher blocks by the cumulant expansion.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_MIXED.md",
+              "sha256": "049d167a8e59874e3152552119817262b8464adf4671082f5badf77b367f5128",
+              "locator": "Growing orders, (1)–(7)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-DYADIC-ZERO-TWO-GROUPS",
+          "title": "A two-group bound for characters of products of interval primes",
+          "state": "proved",
+          "scope": "For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, separately by root sign, (8) bounds the bilinear norm on disjoint groups for odd squarefree n in positive log bands strictly below 1/2 with prime factors above 2X. The explicit loss permits shrinking group proportions.",
+          "canonical_source": "arithmetic/HECKE_DYADIC_MIXED.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Inclusion-exclusion on the intersection and two quadratic large sieves retain a power saving. The sign constraint is a sum of two separable terms.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_MIXED.md",
+              "sha256": "049d167a8e59874e3152552119817262b8464adf4671082f5badf77b367f5128",
+              "locator": "Two groups, (8) and Resampling a vanishing fraction"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-DYADIC-ZERO-RESAMPLING",
+          "title": "Half-bandwidth decorrelation after partial resampling",
+          "state": "proved",
+          "scope": "For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, separately by root sign, under elliptic RH a centered zero sum of bandwidth <1/2 has vanishing conditional mean in L² given a retained group as in (9). With one test per independently completed twist there is no total bandwidth restriction. One fresh prime suffices if k=o(log₄ X).",
+          "canonical_source": "arithmetic/HECKE_DYADIC_MIXED.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Apply the two-group bound by duality and use the small total-support theorem near frequency zero. The same-completion covariance remains open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_MIXED.md",
+              "sha256": "049d167a8e59874e3152552119817262b8464adf4671082f5badf77b367f5128",
+              "locator": "Partial resampling, (9) and the explicit rate after (9)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-DYADIC-ZERO-TRANSLATIONS",
+          "title": "Mean-square cancellation on translates throughout the half-bandwidth box",
+          "state": "proved",
+          "scope": "For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, separately by root sign, under elliptic RH the distinct-prime discrepancy with one translated test tends to zero in mean square on all intervals of lengths T as in (10). For a translated coordinate of bandwidth below 1/4 any T→∞ suffices. No pointwise conclusion at the origin.",
+          "canonical_source": "arithmetic/HECKE_DYADIC_MIXED.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Use the quantitative sieve and local coefficient mass. Below 1/4 bound the covariance operator using the previous two-test estimate. Remove collisions and handle the model separately.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_MIXED.md",
+              "sha256": "049d167a8e59874e3152552119817262b8464adf4671082f5badf77b367f5128",
+              "locator": "Translations in the half-bandwidth box, (10)–(12)"
+            }
+          ]
+        },
+        {
           "id": "ARITH-HECKE-DYADIC-SIGNED-ODD",
           "title": "A signed lower bound at separated frequencies for odd twists",
           "state": "proved",
@@ -196798,7 +196918,7 @@
         "For every finite real polynomial certificate in Wang v2 Proposition 7.1, the integrated cost on a concentric copy of scale t is 42t^9. The loss on E star is at least 6π/715, and at least (6π/715)(12/17)^(9/2) survives removing all dominant shapes and their reflections. These are method bounds. Internal written argument using six-slot symmetry and an explicit spherical integral. No optimality claim, independent review or formal verification.",
         "Every concentric chamber deletion of width u in [0,1] leaves a genuine joint sixth moment on all real shifts. With Wang v2 symmetry, trace, support and projection tests (P2)–(P3), a filtered positive representation allows the larger deficit 557223601558/27572864474169. Even all nonnegative sextics together with these tests cannot force 42. Whether they can improve on the polynomial ceiling 42−6π/715 remains open. Internal written proof with exact polynomial integration and a rational quadrature check. No zeta upper bound, independent replay, formal verification or external review.",
         "For the 431 twists with four transpositions and sole edge pq, the eighth law is conditional on short character sums and takes the q limit before the p limit. The common box and the full geometric law remain open. The unconditional common-box eighth laws use either one split place supplying both marks or a plane at two with a transposition edge and two three-cycles. With the plane at two and only eligible three-cycles, uniform subsets of a single interval give the full geometric law and rank-zero proportion tending to one when both the selected and omitted counts grow.",
-        "For uniform products of k primes in one interval, k→∞, the 431 twists of either sign have the full alternating Selmer law for k=X^{o(1)} without RH, and for k=o(√X/(log X)²) under Dedekind ERH. The low-corank converse gives both rank densities. In the subpower range elliptic RH then gives every fixed positive analytic rank moment 1/2. With fixed symmetric-square nonvanishing, all fixed orthogonal densities hold up to total Fourier support 1/2. Joint Selmer and zero laws have separate support and input requirements. For 431, Taylor supplies the symmetric-square input unconditionally. Under elliptic RH unrestricted densities are equivalent to a real shift estimate. Termwise absolute values fail exponentially for density one of the subset sizes beyond half support, unconditionally. The signed problem reduces under Dedekind ERH to balanced products on open bands above 1/2. Elliptic RH gives odd-sign lower bounds at separated frequencies and, with strong elliptic BSD, the signed asymptotic on moving bands of exponential width. Fixed exterior tests remain open. The model is determined by raw statistics at half bandwidth, sharply. Under elliptic RH it suffices to prove all mixed moments with each coordinate below 1/2. Under both RH inputs, balanced coefficient reflection shortens the one-level reduction below one.",
+        "For uniform products of k primes in one interval, k→∞, the 431 twists of either sign have the full alternating Selmer law for k=X^{o(1)} without RH, and for k=o(√X/(log X)²) under Dedekind ERH. The low-corank converse gives both rank densities. In the subpower range elliptic RH then gives every fixed positive analytic rank moment 1/2. With fixed symmetric-square nonvanishing, all fixed orthogonal densities hold up to total Fourier support 1/2. Joint Selmer and zero laws have separate support and input requirements. For 431, Taylor supplies the symmetric-square input unconditionally. Under elliptic RH unrestricted densities are equivalent to a real shift estimate. Termwise absolute values fail exponentially for density one of the subset sizes beyond half support, unconditionally. The signed problem reduces under Dedekind ERH to balanced products on open bands above 1/2. Elliptic RH gives odd-sign lower bounds at separated frequencies and, with strong elliptic BSD, the signed asymptotic on moving bands of exponential width. Fixed exterior tests remain open. The model is determined by raw statistics at half bandwidth, sharply. Under elliptic RH it suffices to prove all mixed moments with each coordinate below 1/2. Under both RH inputs, balanced coefficient reflection shortens the one-level reduction below one. Growing mixed moments approach total support one with shrinking individual bands under (D), (E) and fixed symmetric-square RH. Under (E), resampling and translated averages give partial box estimates. One-sided upper bounds on sparse blocks of orders suffice for the fixed box and remain open.",
         "For every fixed (C13) cutoff and window, the pooled real remainder equals a signed Dirichlet moment (C20) or a second cusp sum (C22) up to a power saving. Conductors below T^(1/2−α) save a power for fixed 0<α<1/10. The exchanged cuspidal terms obey (C25). The one-sided sign (C14) remains open. Internal written reduction using the two cusp expansions, the full ternary polar term and even characters including induced ones. No lower bound on the retained sum or independent verification.",
         "For the retained conductor blocks H of (C10) or (C13), lift with J=max(X/Q,T/H). At cost Oη(T^η√(TH)) remove (C37), including n≪c, and the smooth union minᵢ ℓuᵢ≤J√(H/T) in (C30). On (C10) this also removes f≥T^0.64. The signed remainder (C38), the pooled sign and the lower constant 42 remain open. Internal proof by a large sieve and double Poisson summation with the original even conductor projection. Python 3.12.3 integer checks cover finite instances of (C28), (C30), (C31) and (C35) only. No independent review or formal verification.",
         "For the pooled (C13) weights, (C39) removes the lift for every J≥1 with the exact conductor projection. After pooling nonprincipal conductors, (C44) and (C46) reduce (C14) to the signed cosine sum (C48) with a power-saving error. The balanced range, the sign and the lower constant 42 remain open. Internal proof using Poisson summation, character fourth moments and Pascadi v1 (4.11). Python 3.12.3 integer checks cover 10,120 shift fibres and 6,898 centered Fourier transforms only. No independent review or formal verification.",
@@ -523829,11 +523949,21 @@
             "path": "arithmetic/HECKE_DYADIC_BALANCE.md",
             "sha256": "a2347a4368900d8715d8e30db31a1398ea344f5ca0ec5ad5f83ee0d07996a077",
             "locator": "Smooth reflection, signed evaluation and remaining sum (11)"
+          },
+          {
+            "path": "arithmetic/HECKE_DYADIC_BLOCKS.md",
+            "sha256": "b502896336c7cbce2b819fc2dc5b1696e9fc45a3a34c5c9ea1300f789d89bd6c",
+            "locator": "Sparse blocks of upper bounds, (1)–(7)"
+          },
+          {
+            "path": "arithmetic/HECKE_DYADIC_MIXED.md",
+            "sha256": "049d167a8e59874e3152552119817262b8464adf4671082f5badf77b367f5128",
+            "locator": "Growing orders (2), resampling (9) and translations (10)"
           }
         ],
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
-        "next_action": "Audit (6), (7), (10)–(16) and their precise support and normalization, including the separate external inputs. Check the shift inversion (1), ratio recovery (4), sign in (8) and transfer determinant for (7). Audit the conductor weight (6), the two diagonals, balanced reduction, and the separate (E) and BSD inputs in the signed note. Check the Palm estimates, small extrema and endpoint uniqueness, the smaller-band perturbations, and the moment estimates on moving contours."
+        "next_action": "Audit (6), (7), (10)–(16) and their precise support and normalization, including the separate external inputs. Check the shift inversion (1), ratio recovery (4), sign in (8) and transfer determinant for (7). Audit the conductor weight (6), the two diagonals, balanced reduction, and the separate (E) and BSD inputs in the signed note. Check the Palm estimates, small extrema and endpoint uniqueness, the smaller-band perturbations, and the moment estimates on moving contours. Audit the growing-order collision bounds, disjoint-subset sieve, translated kernels and finite Hermite truncations in the one-sided criterion."
       },
       {
         "id": "GAP-ARITH-HECKE-DYADIC-LOW-ZEROS-FULL",
@@ -523869,11 +523999,21 @@
             "path": "arithmetic/HECKE_DYADIC_BALANCE.md",
             "sha256": "a2347a4368900d8715d8e30db31a1398ea344f5ca0ec5ad5f83ee0d07996a077",
             "locator": "Smooth reflection, signed evaluation and remaining sum (11)"
+          },
+          {
+            "path": "arithmetic/HECKE_DYADIC_BLOCKS.md",
+            "sha256": "b502896336c7cbce2b819fc2dc5b1696e9fc45a3a34c5c9ea1300f789d89bd6c",
+            "locator": "Sparse blocks of upper bounds, (1)–(7)"
+          },
+          {
+            "path": "arithmetic/HECKE_DYADIC_MIXED.md",
+            "sha256": "049d167a8e59874e3152552119817262b8464adf4671082f5badf77b367f5128",
+            "locator": "Growing orders (2), resampling (9) and translations (10)"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "stronger_theorem",
-        "next_action": "Prove the signed distinct-prime identities at every order for individual frequencies in (−1/2,1/2), equivalently the raw moments (2) of the rigidity note. For one level between 1/2 and one, bound 2Q′₂−Q′₄ in (11) of the balanced coefficient note. The signed reflection invariant part remains open."
+        "next_action": "Prove the one-sided distinct-prime estimates (1) on high-order blocks for one fixed nonnegative test in the blocks note. Already for two fixed tests the conditional covariance on one common completion after (9) of the mixed note is open. Shrinking bandwidths or translated averages do not suffice."
       },
       {
         "id": "EXT-ARITH-HKPV-DETERMINANTAL-PROJECTION",
@@ -524016,6 +524156,63 @@
             "path": "arithmetic/HECKE_DYADIC_RIGIDITY.md",
             "sha256": "da97076de64ee33bb550d370b51952a760bed977b471ee6e28a31207ba67d8eb",
             "locator": "Comparison and determinantal facts, (4)"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-OPENAI-FIXED-SYMMETRIC-SQUARE-RH",
+        "title": "Critical line for the fixed symmetric square of the 431 curve",
+        "scope": "OpenAI, Theorem 1.3, p. 2 with m=2, in the unitary variable of Definition 1.2. The completed symmetric square is entire with zeros on the critical line. Used in (3) for rates at growing orders.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_DYADIC_MIXED.md",
+            "sha256": "049d167a8e59874e3152552119817262b8464adf4671082f5badf77b367f5128",
+            "locator": "Growing mixed moments and prime and prime-power precision"
+          }
+        ],
+        "assumptions": [
+          "Fixed symmetric-square RH (OpenAI, 19 December 2026, Theorem 1.3)"
+        ]
+      },
+      {
+        "id": "EXT-ARITH-LIU-QUADRATIC-LARGE-SIEVE",
+        "title": "Explicit dependence in the quadratic large sieve",
+        "scope": "Z. Liu, Theorem 1, p. 3. Dyadic odd squarefree quadratic large sieve with loss exp₄(C/ε)(MN)^ε. Used at ε=C′/log₄ B for the rate in (8) and (11).",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_DYADIC_MIXED.md",
+            "sha256": "049d167a8e59874e3152552119817262b8464adf4671082f5badf77b367f5128",
+            "locator": "Resampling a vanishing fraction, (11)"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-HEATH-BROWN-SQUAREFREE-SIEVE",
+        "title": "Quadratic large sieve on two squarefree variables",
+        "scope": "Heath-Brown, Theorem 1, p. 237. On positive odd squarefree variables of lengths M and N the squared operator norm is at most C_ε(MN)^ε(M+N).",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_DYADIC_MIXED.md",
+            "sha256": "049d167a8e59874e3152552119817262b8464adf4671082f5badf77b367f5128",
+            "locator": "Two groups, (8)"
           }
         ]
       },
@@ -890715,6 +890912,96 @@
         "assessment": "Smooth the inverse cutoff, then reflect any ordinary coordinate above 1/2+ε with both diagonals exponentially small."
       },
       {
+        "id": "RULE-ARITH-HECKE-DYADIC-ZERO-SPARSE-BLOCKS",
+        "premises": [
+          "ARITH-HECKE-DYADIC-ZERO-HALF-BOX",
+          "ARITH-HECKE-DYADIC-ZERO-DISTINCT-PRIMES",
+          "EXT-ARITH-HKPV-BERNOULLI-COUNTS",
+          "ARITH-HECKE-DYADIC-ZERO-SIEVE-431"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-ZERO-SPARSE-BLOCKS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_BLOCKS.md",
+          "sha256": "b502896336c7cbce2b819fc2dc5b1696e9fc45a3a34c5c9ea1300f789d89bd6c",
+          "locator": "Sparse blocks of upper bounds, (1)–(7) and recovery of signs"
+        },
+        "assessment": "The top moment bounds truncation errors. Real positivity controls negative Hermite errors, and logarithmic integrability on a half-line turns the surviving intervals into uniqueness. Symmetrize only the orthogonal remainder."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-DYADIC-ZERO-GROWING-ORDERS",
+        "premises": [
+          "ARITH-HECKE-DYADIC-SUBSET-CHARACTERS",
+          "EXT-ARITH-OPENAI-ELLIPTIC-RH",
+          "EXT-ARITH-OPENAI-FIXED-SYMMETRIC-SQUARE-RH",
+          "EXT-ARITH-THORNER-SYMMETRIC-SQUARE-431",
+          "EXT-ARITH-HUGHES-RUDNICK-ORTHOGONAL"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-ZERO-GROWING-ORDERS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_MIXED.md",
+          "sha256": "049d167a8e59874e3152552119817262b8464adf4671082f5badf77b367f5128",
+          "locator": "Growing orders, (1)–(7)"
+        },
+        "assessment": "Use Gaussian pairing growth against the nonsquare cost. Keep all odd powers, estimate the square and covariance with rates, and control higher blocks by the cumulant expansion.",
+        "assumptions": [
+          "Dedekind ERH (OpenAI, 11 December 2026, Theorem 1.1)"
+        ]
+      },
+      {
+        "id": "RULE-ARITH-HECKE-DYADIC-ZERO-TWO-GROUPS",
+        "premises": [
+          "EXT-ARITH-MASON-SNAITH-TWIST-SIGN",
+          "EXT-ARITH-HEATH-BROWN-SQUAREFREE-SIEVE",
+          "EXT-ARITH-LIU-QUADRATIC-LARGE-SIEVE"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-ZERO-TWO-GROUPS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_MIXED.md",
+          "sha256": "049d167a8e59874e3152552119817262b8464adf4671082f5badf77b367f5128",
+          "locator": "Two groups, (8) and Resampling a vanishing fraction"
+        },
+        "assessment": "Inclusion-exclusion on the intersection and two quadratic large sieves retain a power saving. The sign constraint is a sum of two separable terms."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-DYADIC-ZERO-RESAMPLING",
+        "premises": [
+          "ARITH-HECKE-DYADIC-ZERO-TWO-GROUPS",
+          "ARITH-HECKE-DYADIC-ZERO-SIEVE-431"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-ZERO-RESAMPLING",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_MIXED.md",
+          "sha256": "049d167a8e59874e3152552119817262b8464adf4671082f5badf77b367f5128",
+          "locator": "Partial resampling, (9) and the explicit rate after (9)"
+        },
+        "assessment": "Apply the two-group bound by duality and use the small total-support theorem near frequency zero. The same-completion covariance remains open."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-DYADIC-ZERO-TRANSLATIONS",
+        "premises": [
+          "EXT-ARITH-LIU-QUADRATIC-LARGE-SIEVE",
+          "ARITH-HECKE-DYADIC-ZERO-SIEVE-431",
+          "ARITH-HECKE-DYADIC-ZERO-DISTINCT-PRIMES"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-ZERO-TRANSLATIONS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_MIXED.md",
+          "sha256": "049d167a8e59874e3152552119817262b8464adf4671082f5badf77b367f5128",
+          "locator": "Translations in the half-bandwidth box, (10)–(12)"
+        },
+        "assessment": "Use the quantitative sieve and local coefficient mass. Below 1/4 bound the covariance operator using the previous two-test estimate. Remove collisions and handle the model separately."
+      },
+      {
         "id": "RULE-ARITH-HECKE-DYADIC-SIGNED-EDGE",
         "premises": [
           "ARITH-HECKE-DYADIC-SIGNED-BALANCED",
@@ -943909,7 +944196,8 @@
           "urls": [
             "https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/72/3/108575/a-mean-value-estimate-for-real-character-sums",
             "https://matwbn.icm.edu.pl/ksiazki/aa/aa72/aa7234.pdf#page=1",
-            "https://matwbn.icm.edu.pl/ksiazki/aa/aa72/aa7234.pdf#page=4"
+            "https://matwbn.icm.edu.pl/ksiazki/aa/aa72/aa7234.pdf#page=4",
+            "https://matwbn.icm.edu.pl/ksiazki/aa/aa72/aa7234.pdf#page=3"
           ],
           "local_sources": [],
           "uses": [
@@ -943936,6 +944224,15 @@
               "nodes": [
                 "EXT-ARITH-HEATH-BROWN-REAL-LARGE-SIEVES",
                 "ARITH-HECKE-DYADIC-ZERO-ABSOLUTE-SUMS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_MIXED.md",
+              "locator": "Theorem 1, p. 237 on odd squarefree variables in (8)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HEATH-BROWN-SQUAREFREE-SIEVE",
+                "ARITH-HECKE-DYADIC-ZERO-TWO-GROUPS"
               ]
             }
           ],
@@ -1049430,6 +1049727,15 @@
                 "EXT-ARITH-OPENAI-ELLIPTIC-RH",
                 "EXT-ARITH-FIXED-SYMMETRIC-SQUARE-ONE"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_MIXED.md",
+              "locator": "Theorem 1.3 and Definition 1.2, p. 2 for the fixed symmetric square in (3)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-OPENAI-FIXED-SYMMETRIC-SQUARE-RH",
+                "ARITH-HECKE-DYADIC-ZERO-GROWING-ORDERS"
+              ]
             }
           ]
         },
@@ -1049877,6 +1050183,93 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-DYADIC-SIGNED-SMOOTH-REFLECTION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-BHOWMIK-RAY-SEN-INGHAM",
+          "title": "Around uncertainty principles of Ingham-type on Euclidean space, the torus and two step nilpotent Lie groups",
+          "citation": "M. Bhowmik, S. K. Ray and S. Sen, arXiv:1605.09616v1.",
+          "urls": [
+            "https://arxiv.org/pdf/1605.09616v1"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Inspected theorem statements, hypotheses and scope. No proof replay.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_BLOCKS.md",
+              "locator": "Theorems 1.2 and 2.2 on the half-line criterion and open-set uniqueness",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-ZERO-SPARSE-BLOCKS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HUGHES-MILLER-ORTHOGONAL",
+          "title": "Low lying zeros of L-functions with orthogonal symmetry",
+          "citation": "C. P. Hughes and S. J. Miller, arXiv:math/0507450v3.",
+          "urls": [
+            "https://arxiv.org/pdf/math/0507450v3"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Inspected theorem statements, hypotheses and scope. No proof replay.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_MIXED.md",
+              "locator": "Theorem 1.3 for prime-level newforms at fixed order and sign",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-ZERO-GROWING-ORDERS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-J-LI-PRIME-CONDUCTOR",
+          "title": "The second moment of quadratic Dirichlet L-functions of prime conductor",
+          "citation": "J. Li, arXiv:2612.25932v1.",
+          "urls": [
+            "https://arxiv.org/pdf/2612.25932v1"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Inspected theorem statements, hypotheses and scope. No proof replay.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_MIXED.md",
+              "locator": "Theorem 1.1 and §1.2, prime-conductor central second moment and truncation",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-ZERO-GROWING-ORDERS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-LIU-EXPLICIT-QUADRATIC-SIEVE",
+          "title": "Explicit quadratic large sieve inequality",
+          "citation": "Z. Liu, arXiv:2505.09637v2.",
+          "urls": [
+            "https://arxiv.org/pdf/2505.09637v2#page=3"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Inspected theorem statements, hypotheses and scope. No proof replay.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_MIXED.md",
+              "locator": "Theorem 1, p. 3, explicit fourth iterated exponential loss in the odd squarefree sieve",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LIU-QUADRATIC-LARGE-SIEVE",
+                "ARITH-HECKE-DYADIC-ZERO-TWO-GROUPS",
+                "ARITH-HECKE-DYADIC-ZERO-RESAMPLING",
+                "ARITH-HECKE-DYADIC-ZERO-TRANSLATIONS"
               ]
             }
           ]
@@ -1062740,6 +1063133,76 @@
               "path": "arithmetic/HECKE_DYADIC_BALANCE.md",
               "sha256": "a2347a4368900d8715d8e30db31a1398ea344f5ca0ec5ad5f83ee0d07996a077",
               "locator": "Smooth reflection, (1)–(6)"
+            }
+          ]
+        },
+        {
+          "id": "REVIEW-HECKE-DYADIC-BLOCKS",
+          "title": "One-sided moment blocks and half-line uniqueness",
+          "nodes": [
+            "ARITH-HECKE-DYADIC-ZERO-SPARSE-BLOCKS"
+          ],
+          "relation": "classical_method",
+          "application": "Obtain small Fourier transforms on sparse intervals from upper Hermite estimates by positivity. Apply the half-line logarithmic integral argument to finite measures.",
+          "novelty_limit": "The half-line uniqueness principle is classical. No priority claim.",
+          "remaining_obligation": "Prove the arithmetic upper estimates for a fixed repeated test. Check truncation and the sign recovery.",
+          "inspection_scope": "Inspected the half-line hypothesis and distinguished the monotone open-set version.",
+          "references": [
+            {
+              "paper_id": "REF-ARITH-BHOWMIK-RAY-SEN-INGHAM",
+              "locator": "Theorems 1.2, 2.2",
+              "statement": "Half-line Fourier decay has a logarithmic integral constraint. The open-set uniqueness theorem assumes a decreasing decay parameter."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_BLOCKS.md",
+              "sha256": "b502896336c7cbce2b819fc2dc5b1696e9fc45a3a34c5c9ea1300f789d89bd6c",
+              "locator": "Why blocks work, (2)–(6)"
+            }
+          ]
+        },
+        {
+          "id": "REVIEW-HECKE-DYADIC-MIXED",
+          "title": "Growing moments and squarefree bilinear estimates",
+          "nodes": [
+            "ARITH-HECKE-DYADIC-ZERO-GROWING-ORDERS",
+            "ARITH-HECKE-DYADIC-ZERO-TWO-GROUPS",
+            "ARITH-HECKE-DYADIC-ZERO-RESAMPLING",
+            "ARITH-HECKE-DYADIC-ZERO-TRANSLATIONS"
+          ],
+          "relation": "classical_method",
+          "application": "Compare the nonsquare cost with pairing entropy and use the squarefree sieve on each side of an exact disjoint-subset expansion.",
+          "novelty_limit": "The comparison families use different averages. No priority claim.",
+          "remaining_obligation": "Control fixed-test covariance without resampling or translation. Check the growing-order errors and the explicit loss.",
+          "inspection_scope": "Checked support and order in the newform theorem, averaging and truncation in the prime-conductor moment, and the variable restrictions and explicit constant in both sieves.",
+          "references": [
+            {
+              "paper_id": "REF-ARITH-HUGHES-MILLER-ORTHOGONAL",
+              "locator": "Theorem 1.3",
+              "statement": "At fixed order n in sign-split prime-level newforms the centered Gaussian formula holds for support below 1/n under GRH."
+            },
+            {
+              "paper_id": "REF-ARITH-J-LI-PRIME-CONDUCTOR",
+              "locator": "Theorem 1.1 and §1.2",
+              "statement": "An unconditional central second moment over prime conductors congruent to one modulo eight."
+            },
+            {
+              "paper_id": "EXT-ARITH-CONTEXT-HEATH-BROWN-REAL-CHARACTER-MEAN-VALUE",
+              "locator": "Theorem 1",
+              "statement": "Quadratic large sieve on positive odd squarefree variables."
+            },
+            {
+              "paper_id": "REF-ARITH-LIU-EXPLICIT-QUADRATIC-SIEVE",
+              "locator": "Theorem 1",
+              "statement": "An explicit loss exp₄(C/ε) in the dyadic quadratic large sieve."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_MIXED.md",
+              "sha256": "049d167a8e59874e3152552119817262b8464adf4671082f5badf77b367f5128",
+              "locator": "Growing orders (1)–(7), two groups and translations (8)–(12)"
             }
           ]
         }
@@ -1091081,6 +1091544,107 @@
               "title": "Corollary (Shortening the factors).",
               "nodes": [
                 "ARITH-HECKE-DYADIC-SIGNED-SHORTENING"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_DYADIC_BLOCKS.md",
+          "sha256": "b502896336c7cbce2b819fc2dc5b1696e9fc45a3a34c5c9ea1300f789d89bd6c",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-DYADIC-ZERO-SPARSE-BLOCKS"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-DYADIC-ZERO-HALF-BOX",
+            "ARITH-HECKE-DYADIC-ZERO-DISTINCT-PRIMES",
+            "EXT-ARITH-HKPV-BERNOULLI-COUNTS",
+            "ARITH-HECKE-DYADIC-ZERO-SIEVE-431"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-DYADIC-LOW-ZEROS",
+            "GAP-ARITH-HECKE-DYADIC-LOW-ZEROS-FULL"
+          ],
+          "explanation": "Finite Hermite truncation, logarithmic integrability, weighted measures and recovery of the common sign.",
+          "statements": [
+            {
+              "locator": "Theorem (Sparse blocks of upper bounds).",
+              "kind": "theorem",
+              "line": 36,
+              "title": "Theorem (Sparse blocks of upper bounds).",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-ZERO-SPARSE-BLOCKS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_DYADIC_MIXED.md",
+          "sha256": "049d167a8e59874e3152552119817262b8464adf4671082f5badf77b367f5128",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-DYADIC-ZERO-GROWING-ORDERS",
+            "ARITH-HECKE-DYADIC-ZERO-TWO-GROUPS",
+            "ARITH-HECKE-DYADIC-ZERO-RESAMPLING",
+            "ARITH-HECKE-DYADIC-ZERO-TRANSLATIONS",
+            "EXT-ARITH-OPENAI-FIXED-SYMMETRIC-SQUARE-RH",
+            "EXT-ARITH-LIU-QUADRATIC-LARGE-SIEVE",
+            "EXT-ARITH-HEATH-BROWN-SQUAREFREE-SIEVE"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-DYADIC-SUBSET-CHARACTERS",
+            "EXT-ARITH-OPENAI-ELLIPTIC-RH",
+            "EXT-ARITH-THORNER-SYMMETRIC-SQUARE-431",
+            "EXT-ARITH-HUGHES-RUDNICK-ORTHOGONAL",
+            "EXT-ARITH-MASON-SNAITH-TWIST-SIGN",
+            "ARITH-HECKE-DYADIC-ZERO-SIEVE-431",
+            "ARITH-HECKE-DYADIC-ZERO-DISTINCT-PRIMES"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-DYADIC-LOW-ZEROS",
+            "GAP-ARITH-HECKE-DYADIC-LOW-ZEROS-FULL"
+          ],
+          "explanation": "High moment comparison, exact disjoint subset estimates and averages on translates. The fixed common-twist box remains open.",
+          "statements": [
+            {
+              "locator": "Theorem (Growing orders).",
+              "kind": "theorem",
+              "line": 50,
+              "title": "Theorem (Growing orders).",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-ZERO-GROWING-ORDERS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Two groups).",
+              "kind": "theorem",
+              "line": 266,
+              "title": "Theorem (Two groups).",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-ZERO-TWO-GROUPS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Partial resampling).",
+              "kind": "corollary",
+              "line": 320,
+              "title": "Corollary (Partial resampling).",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-ZERO-RESAMPLING"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Translations in the half-bandwidth box).",
+              "kind": "theorem",
+              "line": 393,
+              "title": "Theorem (Translations in the half-bandwidth box).",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-ZERO-TRANSLATIONS"
               ],
               "mapping_kind": "exact-statement"
             }
