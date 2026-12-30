@@ -2,7 +2,7 @@
 
 Use the normalization \(R(T)\), exact degree-19 value \(C_{19}\), selected
 scales and chamber notation of the [lower-bound proof](SIXTH_ZETA_MOMENT_LOWER_BOUND.md).
-There are five distinct conclusions.
+There are six distinct conclusions.
 
 * Every finite real polynomial certificate in [Wang v2, Proposition 7.1](sources/wang-sixth-moment-2612.15262v2.pdf)
   on the stated region gives at most \(42-6\pi/715=41.97363698\ldots\).
@@ -24,6 +24,10 @@ There are five distinct conclusions.
   moduli with the induced characters retained. For the lift in (C38)
   every block \(n\ll c\), and every triple with a sufficiently short
   divisor as in (C34), can be removed at the scale of (C26).
+* Sections 11–13 sum the lifts exactly and give a second reduction
+  of (C14). Two reciprocal modulus bounds and Pascadi’s estimate
+  remove short products and a range above the square root. The
+  balanced short-shift sum survives in (C48).
 
 These are internal arguments. Neither the conjectured lower bound nor
 the asymptotic follows without further arithmetic.
@@ -1619,4 +1623,394 @@ moduli. The internal run passed 4,096 cases of (C30) for
 \(n,f\le64\), 98 conductor projections for \(q=5,8,9,12,15\),
 17,069 transfers for \(c\le18\), and 41,030 complete Fourier
 identities underlying (C35) for \(c=1,\ldots,10,12\), including
-both signs. These tests check finite algebra only.
+both signs. For (C40) there were 10,120 fibre checks on the same
+five unit groups, over all residues of the product and shift, unit
+numerators and divisors \(h>1\) of \(q\). There were 6,898 centered
+transform checks of (C42)–(C43) for \(1\le r_0\le12\),
+\(1\le m_0\le 2r_0\) prime to \(r_0\) and \(1\le i,-j\le r_0\).
+These tests check finite algebra only.
+
+## 11. The lift average and the short shift
+
+We can eliminate the lift for the **whole** of (C27). Work before
+the ternary transform (33) in §8, so the Ramanujan divisors in
+(C36) are still together. After Poisson in an original divisor the
+reciprocity phase cancels exactly. Only the zero Fourier mode in
+the lifted modulus survives. Its value is a signed discrepancy.
+
+Fix an \(X,Q\) block. Let \(\mathcal H\) be any set of conductors
+excluding 1, for example the retained part of one \(H\)-band in (C27).
+Start with this part of (C19). Its full polar term vanishes by
+orthogonality. Open \(v=n_1n_2n_3\) and use smooth dyadic partitions
+with \(n_i\asymp L_i\), selecting a longest scale \(L_3\) by relabelling.
+Put \(N=n_1n_2\) and let \(W(t,u)\) denote \(F_q(Nt,u)\) with the
+three cuts included. Write \(\widehat W(\xi,u)\) for its Fourier
+transform in \(t\), extended by zero, with negative phase.
+This \(N\) plays the role of the frequency product in (C36).
+
+**Proposition LiftAverage.** For one divisor dyad the contribution is
+\[
+ \sum_q\frac1q\sum_{n_1,n_2}\sum_{\substack{u\ge1\\(u,q)=1}}
+ \sum_{s\ne0}\widehat W(s/q,u)\,\Pi_{\mathcal H}(q;N,u,s),       \tag{C39}
+\]
+where the factor is zero unless \(g=(N,q)=(s,q)\), and otherwise,
+with \(r=q/g\), is
+\[
+ \Pi_{\mathcal H}=
+ \frac1{2\varphi(r)}
+ \sum_{\substack{h\mid r\\h\in\mathcal H}}
+ \sum_{d\mid h}\mu(h/d)\varphi(d)
+ \sum_{\varepsilon=\pm1}
+  1_{(N/g)u\equiv\varepsilon(s/g)\bmod d}.                       \tag{C40}
+\]
+The effective shift length is \(Q/L_3\ll Q/X^{1/3}\) up to
+subpowers, for every lift length \(J\ge1\).
+
+**Proof.** Denote the full lift \(fc\) by \(c_0\). As in (C22) use
+all \(c_0\) prime to \(q\) with weight \(\Lambda_J(c_0/q)\) and
+projector \(\bar\chi(c_0u)/\varphi(q)\). The phase at \(t\) is
+\[
+              e_{c_0}(\bar q Nt)e(-Nt/(qc_0)),
+              \qquad e_c(x)=e(x/c).
+\]
+Poisson in \(t\) gives the frequencies \(i\equiv-\bar q N\bmod c_0\)
+at the arguments
+\[
+       i/c_0+N/(qc_0)=s/q,\qquad qi+N=c_0s .
+\]
+This is the elimination \(qt-N=c_0s\) with the corresponding signed
+product. For each \(s\) the only condition is \(c_0s\equiv N\bmod q\).
+Dropping the small phase earlier would leave a dependence on \(c_0\)
+in the transform.
+
+Apply Poisson in \(c_0\) on each allowed unit class \(b\bmod q\).
+For every \(J\ge1\),
+\[
+ \sum_{j\in\mathbb Z}\Lambda_J(b/q+j)
+     =\sum_{k\in\mathbb Z}\widehat\Lambda_J(k)e(kb/q)=1.
+\]
+Indeed the defining periodization is identically one, so the Fourier
+coefficients are \(1_{k=0}\). This identity for the full lift does
+not assert such vanishing on a single \(f\) or Ramanujan divisor.
+
+The allowed units exist precisely under the stated gcd condition.
+They are the lifts of \((N/g)\overline{(s/g)}\bmod r\). Summing
+\(\bar\chi(bu)\) along this fibre kills every conductor not dividing
+\(r\). Otherwise the fibre size is \(\varphi(q)/\varphi(r)\).
+Primitive even orthogonality gives (C40), including moduli 1 and 2
+in the inner sum. At \(s=0\) the fibre is empty or the whole group,
+so contributes zero. The effective length follows by integration by
+parts with the scaled derivative bounds of §8. All Fourier series
+here converge absolutely. \(\square\)
+
+For \(g=1\) and all even nonprincipal characters the factor is
+\(\tfrac12\sum_\pm 1_{Nu\equiv\pm s\bmod q}-1/\varphi(q)\)
+when \(s\) is a unit. Thus a mean-zero input in the lifted variable
+does not kill its zero mode on the constrained progression.
+In particular, changing \(J\) leaves exactly the same short shifts.
+The following estimate exploits the subtraction, including at
+composite moduli.
+
+## 12. Cancellation from either modulus
+
+For (C14) we can pool **all** nonprincipal conductors in (C39).
+Reinstating the small ones costs a power saving by (C21) in the
+original blocks. The principal remainder costs \(O_*(A)\) by §8.
+These comparisons are made before cutting the divisor variables.
+They preserve the original coalesced pole. We do not apply a cut
+from one expansion to individual summands of another.
+
+In (C19) replace the complete variable by \(yu\) with \(y\) a unit.
+The character on \(u\) cancels. Impose \((u,q)=1\) by
+\(\sum_{b\mid(u,q)}\mu(b)\), and put \(u=bw\). Use smooth dyads
+on the four positive integers \(w,n_1,n_2,n_3\), of product
+\(\asymp QT/b\). Take the two shortest lengths \(B_1,B_2\).
+For their integer product \(p\) put \(g=(p,q/b)\), \(p=gm_0\),
+\(q=bgr_0\), so \((m_0,r_0)=1\). The other two lengths are \(U,V\).
+On any fixed \(b,g\) and dyads put
+\[
+ R_0=Q/(bg),\qquad M_0=B_1B_2/g,\qquad
+ I=R_0/U,\quad K=R_0/V,\quad P_0=IK\asymp R_0 M_0/T .           \tag{C41}
+\]
+Here \(R_0,M_0\) refer only to integer sizes. Both are below \(T\)
+by fixed powers, since \(Q\) is by §7 and \(M_0\ll\sqrt{TR_0/g}\).
+
+Write \(W_2\) for the original cut weight in the two remaining
+integers regarded as real variables, with \(u=bw\). Keep the mark
+and all partition factors. For a conductor set as in §11 put
+\[
+ {\cal K}_{r,\mathcal H}(a)=
+ \frac1{\varphi(r)}\sum_{\substack{\chi\bmod r,\ \chi(-1)=1\\
+                             {\rm cond}(\chi)\in\mathcal H}}
+      \sum_{z\bmod r}^*\bar\chi(z)e_r(az).
+\]
+The exact sum on these pieces is
+\[
+ \sum_{q=bgr_0}\ \sum_{\substack{\text{chosen pair of product }gm_0\\
+                                 (m_0,r_0)=1}}
+ \frac{\mu(b)}{qr_0}
+ \sum_{ij\ne0}\widehat W_2(i/r_0,j/r_0)
+             {\cal K}_{r_0,\mathcal H}(ij\bar m_0).             \tag{C42}
+\]
+Only characters descending to \(r_0\) survive the average over \(y\).
+In the remaining two variables \(x,z\) the complete transform of
+\(e_{r_0}(-ym_0xz)\) with added terms \(ix+jz\) is
+\(r_0 e_{r_0}(ij\overline{ym_0})\) by summing \(x\) first. Invert
+the unit \(y\) to obtain the displayed kernel. Both axes vanish.
+For the choice \(w,n_1\) the first of the two Poisson steps,
+in \(n_3\), is exactly the short-shift calculation of (C39)
+with the unit restriction expanded earlier. In general (C39) and
+(C42) agree after summing the associated pieces.
+
+From here take all nonprincipal conductors. Split
+\[
+ k=(ij,r_0),\quad l=(ij,m_0),\quad
+ r_0=kr,\quad m_0=lm,\quad ij=kl a .
+\]
+We have \((k,l)=(r,l)=(m,k)=(r,m)=(a,rm)=1\). Conversely these
+conditions suffice. Reduction of units from \(r_0\) to \(r\) gives
+\[
+ {\cal K}_{r_0,\mathcal H}(ij\bar m_0)=
+        \cos(2\pi a\bar m/r)-\mu(r)/\varphi(r).                 \tag{C43}
+\]
+Use the singleton convention at modulus 1. Set
+\[
+          R=R_0/k,\quad M=M_0/l,\quad P=P_0/(kl)\asymp RM/T .
+\]
+The effective bounds \(|i|\ll_* I,\ |j|\ll_* K\) follow by
+integration by parts, so \(P\gg T^{-\nu}\) on nonempty pieces
+after a truncation with arbitrarily small \(\nu>0\). As usual
+one can shrink the truncation exponent to absorb constant multiples
+of it in the allowed loss.
+
+**Proposition TwoModuli.** At fixed \(b,g,k,l\) the part of (C42)
+with (C43) costs
+\[
+       \ll_* \frac{\sqrt T\min(M,R)+M+R}{bgkl}.               \tag{C44}
+\]
+Consequently one may remove all pieces with
+\(\min(M,R)\le T^{1/2-\delta}\), for any fixed \(\delta>0\),
+at a power saving over \(T\) on (C10) or (C13). On a smooth
+frequency dyad \(|ij|\asymp \rho P_0\) the numerator in (C44)
+can be sharpened to \(\sqrt{\rho T}\min(M,R)+\rho(M+R)\).
+
+**Proof.** After extraction of \(1/(bgklP)\), the weights have
+bounded scaled derivatives up to subpowers and arbitrary decay in
+\(|i|/I,|j|/K\), since \(UV/(qr_0)\asymp1/(bgP_0)\). We detail
+the separation because the estimate uses smoothness on **both**
+sides of the reciprocal fraction.
+
+* Write \(q=d e\) in (C7). The three products \(de,\ p,\ |ij|\)
+  have fixed divisors \(bgk,\ gl,\ kl\), respectively. For any
+  such \(D\mid xy\) split \(D=D_1D_2\) by \(D_1=(D,x)\).
+  Write \(x=D_1x',y=D_2y'\) and require \((x',D_2)=1\).
+  Thus \(r,m,|a|\) are each a product of two variables with
+  individual fixed coprimality exclusions. The remaining cross
+  conditions are exactly \((m,r)=1,\ (a,mr)=1\).
+* For \(d=D_1d'\) in the first split expand
+  \(\varphi(d)/d=(\varphi(D_1)/D_1)
+      \sum_{j_0\mid d',\ (j_0,D_1)=1}\mu(j_0)/j_0\).
+  This extra multiple restriction shortens the corresponding
+  smooth length on dividing by \(j_0\), at harmonic total cost.
+  If that factor is inverted, \(j_0\) must be a unit and is a
+  fixed multiplier.
+* Cut the remaining variables into smooth dyads, keeping each
+  frequency sign separate. The products of the paired lengths
+  are \(O(R),O(M),O_*(P)\), before the extra multiple restriction.
+  There are only logarithmically many scales. Fourier inversion
+  in their logarithms separates the smooth weight with rapid
+  decay in all parameters. Indeed on the scaled compact boxes
+  the derivative bounds above hold also in the marked factors
+  and in the two chosen integers. Use smooth outer cutoffs equal
+  to one there. Differentiating a separated factor costs only
+  polynomial growth in the Fourier parameters. Divisor choices
+  for fixed labels cost subpowers.
+
+Consider one orientation, fixing \(r\). Expand the exponential in
+(C43) in multiplicative characters on units modulo \(r\).
+The principal coefficient is \(\mu(r)/\varphi(r)\), exactly the
+subtracted term. For a character induced from conductor \(h\mid r\)
+the coefficient has modulus at most \(\sqrt h/\varphi(r)\).
+In fact the complete Gauss sum is the primitive one times
+\(\mu(r/h)\chi_0(r/h)\), up to conjugation, by excluding nonunits
+as in (C20). The cosine just averages two signs.
+
+For a smooth dyad of length \(D'\) and \(h>1\) use
+\[
+ \sum_{\chi\bmod h}^{\rm prim}
+       \left|\sum_n W_0(n/D')\chi(n)\right|^4\ll_* h(D')^2 .     \tag{C45}
+\]
+For \(D'\le\sqrt h\), include all characters and count equal products
+modulo \(h\) by orthogonality. Products have divisor multiplicity
+and boundedly many representatives in each class. For \(D'>\sqrt h\)
+use primitive character Poisson, with factor \(D'/\sqrt h\) in
+modulus and dual length \(h/D'\). The zero term is absent. The
+short estimate still holds with subpower loss up to
+\(T^\nu\sqrt h\) by counting the extra representatives, and rapid
+decay handles the tails. Choose \(\nu\) sufficiently small for
+the allowed loss. Fixed coprimality exclusions follow by Möbius
+inversion and the triangle inequality in fourth norm, since only
+divisor-many shorter sums occur. This includes the exclusions at
+primes of \(r\) outside \(h\).
+
+To impose \((a,m)=1\) expand over \(j_1\mid(a,m)\) with weight
+\(\mu(j_1)\). Allocate \(j_1\) within each pair as above. The
+product of the four remaining lengths is at most \(O_*(MP/j_1^2)\).
+Any newly introduced fixed exclusions remain individual after the
+division, or give an empty sum. Hölder and (C45) now bound the
+character contribution at fixed \(r,h,j_1\), before normalization, by
+\[
+        \ll_* \frac{h^{3/2}}{r}\frac{\sqrt{MP}}{j_1}
+        \ll_* \frac{\sqrt{RMP}}{j_1}.
+\]
+Sum over \(j_1\) harmonically and over \(h\mid r\). At most
+\(O_*(R)\) marked pairs occur. On inserting \(1/(bgklP)\) this
+gives \(O_*(\sqrt T R/(bgkl))\).
+
+For the other orientation use
+\(e_r(a\bar m)=e_m(-a\bar r)e(a/(mr))\).
+The last factor has bounded scaled derivatives on our boxes
+since \(|a|/(mr)\ll_*1/T\). Repeat the argument fixing \(m\),
+now imposing \((a,r)=1\) by inversion. Allocate \(j_1\mid r\)
+before applying \(j_0\mid d'\), using the least common multiple
+for overlapping restrictions. The length product is at most
+\(O_*(RP/j_1^2)\), without charging any further saving for \(j_0\).
+This gives
+\(O_*(\sqrt T M/(bgkl))\) for the nonprincipal part.
+The old and new means cost at most \(O_*((M+R)/(bgkl))\):
+their sizes are \(O_*(1/R+1/M)\) on the units and there are
+\(O_*(RMP)\) terms before normalization. This proves (C44).
+All labels are polynomially bounded, so the four harmonic sums
+and the smooth partitions preserve the power saving. On a
+frequency dyad use \(\rho P\) for the product of frequency
+lengths in the norms and counts, while the prefactor stays
+\(1/(bgklP)\). This gives the stated refinement. \(\square\)
+
+For example, on (C10) if the shortest **original** divisor has
+length \(\le T^{.16}\), the two shortest among the four variables
+have product of lengths at most \(O(T^{.16} A/b)\). Hence
+\(M\ll T^{.496}/(bgl)\). Also \(R\ll T^{.672}\), and (C44)
+costs \(O_*(T^{.996})\) even after summing these labels. This
+is cancellation in the pooled arithmetic sum. It need not hold
+for a single Ramanujan divisor of the transformed sum or for
+a single shift.
+
+## 13. Testing the Kloosterman-fraction bounds
+
+There is a further cut even when **both** sizes in (C44) are above
+the square root. In this section let \(D=\max(M,R), E=\min(M,R)\).
+We use [Pascadi v1, Theorem 4.7, (4.11), pp. 41–42](sources/pascadi-kloosterman-fractions-2611.34917v1.pdf)
+with multiplier \(1\) or \(-1\), \(\theta=7/64\), dyadic lengths
+\(D,E,P\) and free amplifier \(L'\ge1\). The theorem allows arbitrary
+complex sequences. Here \(P\) names the length of the numerator
+of the fraction. Work with \(E\ge T^{.48}\), as smaller sizes
+are already covered by (C44).
+
+The Ramanujan part is negligible as above. Group the three pairs
+of variables into coefficients on \(m,r,|a|\), with the smooth
+separations in §12. Impose \((a,mr)=1\) by Möbius divisors
+\(j_1\mid(a,m),\ j_2\mid(a,r)\). Only coprime \(j_1,j_2\) occur
+because \((m,r)=1\) is part of the fraction sum. The three
+coefficient norms have product
+\(O_*(\sqrt{MRP}/(j_1j_2))\) by divisor multiplicity and support
+on multiples of \(j_1,j_2,j_1j_2\), respectively. The harmonic
+sums are harmless. Smaller dyads of \(|a|\) use the bound at the
+upper length since (4.11) is increasing in that length before
+normalization. A bounded dyad including 1 uses the interval
+\((1/2,1]\). The two orientations are allowed, or one may
+reciprocate as above. We have \(|a|/(mr)\ll_*1/T\).
+
+Including the factor \(1/(bgklP)\), the exponential contribution
+is at most \(O_*(T\sqrt{\mathcal D}/(bgkl))\), where
+\[
+ \begin{split}
+ \mathcal D={}&\frac{P^3}{DE}+\frac{DP}{EL'}
+       +\frac{\sqrt D\,P^2}{E\sqrt{L'}}
+       +\frac{P^{3/2}}{(L')^{3/2}}\\
+     &+\frac{P^2\sqrt E}{D}(L')^2
+       \left(1+\frac{P D^3}{E^3(L')^8}\right)^{1/8}
+       \left(1+\frac{D^3}{E^2(L')^7}\right)^\theta .             \tag{C46}
+ \end{split}
+\]
+The bound follows by multiplying the bracket of (4.11) by
+\(P/(DE)\). Use \(P\asymp DE/T\) throughout, allowing subpowers
+for the truncation.
+
+**Corollary NearSquareRoot.** For any fixed \(\beta<207/389\) the
+pieces with \(D\le T^\beta\) save a power over \(T\) in the pool.
+
+Indeed take \(L'=T^\gamma\max(1,D^2/T)\) with \(\gamma>0\) small.
+Since \(P\gg T^{-\nu}\), also \(D^2/T\gg T^{-\nu}\), so using
+\(T^\gamma D^2/T\) in the calculation loses at most \(T^{O(\nu)}\).
+The first four terms are bounded up to such losses by
+\[
+    P^2/T,\quad T^{-\gamma},\quad
+    D^{3/2}E/T^{3/2},\quad T^{-3\gamma/2}.
+\]
+The first parenthesis on the second line of (C46) is bounded
+up to \(T^{O(\nu)}\), since \(PD^3/E^3\asymp (D^2/T)(D/E)^2\)
+and \(D/E\ll T^\nu D^2/T\). The last line is therefore
+\[
+ \ll T^{2\gamma+O(\nu)}
+       \frac{D^5E^{5/2}}{T^4}
+              \left(1+\frac{T^7}{D^{11}E^2}\right)^\theta .
+\]
+This majorant increases in each length. At \(D=E=T^\beta\)
+the exponent apart from losses is
+\(15\beta/2-4+\theta\max(0,7-13\beta)\), negative in the stated
+range. Choose \(\gamma\), then \(\nu\) and the other losses
+sufficiently small. This proves the corollary.
+
+### What the test cannot remove
+
+In the dense norm calculation, even just the second term and the
+last line of (C46) require \(L'>DP/E\) and
+\((L')^2<D/(\sqrt E P^2)\) with power margins. Thus
+\[
+           DP^4<E^{3/2},\qquad D^5E^{5/2}<T^4                 \tag{C47}
+\]
+are necessary up to subpowers. Since \(DE\gg T^{1-\nu}\),
+one needs \(D<T^{3/5}\) with a power margin. In particular this
+direct use cannot cover \(b=g=k=l=1\) throughout the surviving
+fifth cell, where \(R=Q>T^{121/192}\). These are limitations of
+the bound with the indicated norms, not lower bounds on the sum.
+
+On the balanced original divisor triple of (C10) the two shortest
+factors have lengths \(A,X^{1/3}\). With all four labels 1,
+\[
+ R=Q,\quad M=A X^{1/3},\quad I=K=Q/X^{1/3},\quad P=(Q/X^{1/3})^2 .
+\]
+Thus \(D=M\) has exponent between .779 and .782 and \(P\)
+between .450 and .454, up to rounding. The short trilinear
+Theorem 1.2 requires \(P\ll D^{1/14}\), which fails. The bilinear
+Theorem 1.1 at fixed numerator allows \(|a|\ll D^{4/3}\), which
+holds, but even its balanced saving \(D^{1/12}\) is much smaller
+than \(P\). Zero padding to the longer of two unequal lengths
+can only worsen this comparison. The unrestricted test (C47)
+also fails. The original single shift had length \(Q/X^{1/3}\);
+the second Poisson step introduces a second frequency of that
+same length here.
+
+For a precise residual version choose, for instance,
+\(\delta=1/100,\ \beta=53/100\). Partition the two nonzero
+frequencies smoothly into dyads and take \(\rho\) as in §12.
+Denote by \({\cal B}_{\rm rem}\) the real sum (C42) with the
+cosine in (C43) and all the original signs and weights, retaining only
+\[
+       \sqrt\rho\,\min(M,R)>T^{1/2-\delta},\qquad
+       \max(M,R)>T^\beta .                                      \tag{C48}
+\]
+The mean in (C43) costs \(O_*((M+R)/(bgkl))\) as above, even
+without the two cuts. The frequency truncation has \(\rho\ll T^\nu\)
+with \(\nu\) arbitrarily small. Apply (C44) first, then (C46)
+on the remaining dyads. Its bound at the upper lengths holds also
+on each smaller dyad.
+Hence \(\Re\Sigma_{\psi_\epsilon}(0)={\cal B}_{\rm rem}
++O_\epsilon(T^{1-c_\epsilon})\) for some \(c_\epsilon>0\)
+on each fixed window. This uses §8 for the principal
+remainder and §§11–13 for the rest. It is an alternative reduction
+of the same pooled sign as (C38). Cuts from the two formulae
+cannot be intersected termwise. The remaining obligation is (C14)
+with this signed sum in its numerator. In particular the balanced
+range above is still present. Neither the sign nor the lower
+constant 42 follows from these estimates.

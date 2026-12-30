@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 24662 claim/source nodes, 19438 implication rules and 156 documented equivalence components. conditional: 269; falsified: 53; open: 1012; proved: 23328.
+The graph contains 24665 claim/source nodes, 19441 implication rules and 156 documented equivalence components. conditional: 269; falsified: 53; open: 1012; proved: 23331.
 
 The complete endpoint inventory contains 1219 records. Curated topic obligation lists omit 159 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -9962,6 +9962,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** For the retained conductor blocks H of (C10) or (C13), lift with J=max(X/Q,T/H). At cost Oη(T^η√(TH)) remove (C37), including n≪c, and the smooth union minᵢ ℓuᵢ≤J√(H/T) in (C30). On (C10) this also removes f≥T^0.64. The signed remainder (C38), the pooled sign and the lower constant 42 remain open. Internal proof by a large sieve and double Poisson summation with the original even conductor projection. Python 3.12.3 integer checks cover finite instances of (C28), (C30), (C31) and (C35) only. No independent review or formal verification.
 
+**Authored scope assessment:** For the pooled (C13) weights, (C39) removes the lift for every J≥1 with the exact conductor projection. After pooling nonprincipal conductors, (C44) and (C46) reduce (C14) to the signed cosine sum (C48) with a power-saving error. The balanced range, the sign and the lower constant 42 remain open. Internal proof using Poisson summation, character fourth moments and Pascadi v1 (4.11). Python 3.12.3 integer checks cover 10,120 shift fibres and 6,898 centered Fourier transforms only. No independent review or formal verification.
+
 **Authored scope assessment:** The 431 random graph law concerns random distinct primes in one interval and one local cell. It holds on a density-one subset of zero two-Selmer bases as d grows, uniformly for d^a≤Y≤exp(d^(1−η)) with fixed a>0 and 0<η<1. Convergence as Y grows with d fixed remains open.
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
@@ -10180,6 +10182,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-ZETA-SIXTH-POLYNOMIAL-CEILING](arithmetic/SIXTH_ZETA_MOMENT_CENTRAL_REGION.md) | proved | partial | none in declared routes |
 | [ARITH-ZETA-SIXTH-POOLED-RECIPROCITY](arithmetic/SIXTH_ZETA_MOMENT_CENTRAL_REGION.md) | proved | partial | none in declared routes |
 | [ARITH-ZETA-SIXTH-EXCHANGED-CUT](arithmetic/SIXTH_ZETA_MOMENT_CENTRAL_REGION.md) | proved | partial | none in declared routes |
+| [ARITH-ZETA-SIXTH-SHORT-SHIFTS](arithmetic/SIXTH_ZETA_MOMENT_CENTRAL_REGION.md) | proved | partial | none in declared routes |
 | [ARITH-ZETA-SIXTH-GENUINE-MOMENTS](arithmetic/SIXTH_ZETA_MOMENT_POSITIVITY.md) | proved | partial | none in declared routes |
 | [ARITH-PRIME-THREE-MOD-FOUR-SUMS](arithmetic/PRIME_THREE_MOD_FOUR_SUMS.md) | proved | partial | none in declared routes |
 | [ARITH-PRIME-THREE-MOD-TEN-SUMS](arithmetic/PRIME_THREE_MOD_TEN_SUMS.md) | proved | partial | none in declared routes |
@@ -15010,7 +15013,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (9300 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (9303 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

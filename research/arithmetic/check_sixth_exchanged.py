@@ -55,7 +55,66 @@ def check_divisors():
     return count
 
 
+def check_shift_fibres(q, even):
+    # Compare (C40) with the actual character sums on c*s = N (mod q).
+    size = len(units(q))
+    count = 0
+    for h in divisors(q):
+        if h == 1:
+            continue
+        for n, s, u in product(range(q), range(q), units(q)):
+            coeff = [0] * size
+            reduced = q // gcd(n, q)
+            for c in units(q):
+                if (c*s - n) % q == 0:
+                    for conductor, chi in even:
+                        if conductor == h:
+                            coeff[-chi[c*u % q]] += 2 * len(units(reduced))
+            g = gcd(s, q)
+            if gcd(n, q) == g and reduced % h == 0:
+                coeff[0] -= size * sum(
+                    mu(h // d) * len(units(d)) for d in divisors(h)
+                    for sign in (-1, 1) if (n*u - sign*s) % (g*d) == 0)
+            check_zero(coeff, ("shift fibre", q, h, n, s, u))
+            count += 1
+    return count
+
+
+def check_centered_transform():
+    # Direct transform of the two signs minus the unit average.
+    # Work in Z[X]/(X^c-1) with denominator 2*phi(c) cleared.
+    count = 0
+    for c in range(1, 13):
+        size = len(units(c))
+        for m0 in range(1, 2*c + 1):
+            if gcd(m0, c) != 1:
+                continue
+            rows = []
+            for x, y in product(range(c), repeat=2):
+                v = m0*x*y
+                rows.append((x, y, v, ramanujan(c)[v % c]))
+            for i, j in product(range(1, c + 1), range(-c, 0)):
+                coeff = [0] * c
+                for x, y, v, mean in rows:
+                    phase = i*x + j*y
+                    coeff[(phase - v) % c] += size
+                    coeff[(phase + v) % c] += size
+                    coeff[phase % c] -= 2 * mean
+                k, ell = gcd(i*j, c), gcd(i*j, m0)
+                r, m, a = c // k, m0 // ell, i*j // (k*ell)
+                if gcd(a, r*m) != 1 or gcd(k, ell) != 1:
+                    raise AssertionError(("gcd split", c, m0, i, j))
+                angle = k * a * pow(m, -1, r)
+                for sign in (-1, 1):
+                    coeff[sign*angle % c] -= size * c
+                coeff[0] += 2*c*mu(r)*(size // len(units(r)))
+                check_zero(coeff, ("centered transform", c, m0, i, j))
+                count += 1
+    return count
+
+
 def check_projection():
+    fibre_count = 0
     # Direct-product generators and their orders for the indicated unit groups.
     bases = {5: [(2, 4)], 8: [(3, 2), (5, 2)], 9: [(2, 6)],
              12: [(5, 2), (7, 2)], 15: [(2, 4), (11, 2)]}
@@ -75,6 +134,7 @@ def check_projection():
                 h = min(d for d in divisors(q)
                         if all(chi[a] == 0 for a in chi if (a - 1) % d == 0))
                 even.append((h, chi))
+        fibre_count += check_shift_fibres(q, even)
         for h, b in product(divisors(q), units(q)):
             coeff = [0] * size
             for conductor, chi in even:
@@ -84,7 +144,7 @@ def check_projection():
                             for sign in (-1, 1) if (b - sign) % d == 0)
             check_zero(coeff, ("even", q, h, b))
             count += 1
-    return count
+    return count, fibre_count
 
 
 def check_transfer():
@@ -127,6 +187,9 @@ def check_fourier():
 
 if __name__ == "__main__":
     print("Eisenstein identities", check_divisors())
-    print("Even exact-conductor projector", check_projection())
+    projections, fibres = check_projection()
+    print("Even exact-conductor projector", projections)
+    print("Projected shift fibres", fibres)
+    print("Centered double transform", check_centered_transform())
     print("Transfer", check_transfer())
     print("Finite Fourier transform", check_fourier())
