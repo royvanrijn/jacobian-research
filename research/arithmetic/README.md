@@ -3201,6 +3201,12 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Uniform comparison tests in a star and fair endpoint products | Internal result | proved | [Source](HECKE_FIXED_FOUR.md) |
 | Uniform prime averages for comparisons on three vertices at 431 | Internal result | proved | [Source](HECKE_FOUR_QUARTER.md) |
 | An unconditional quarter law for two moving primes at 431 | Internal result | proved | [Source](HECKE_FOUR_QUARTER.md) |
+| Third differences on four transpositions as directed residue tests | Internal result | proved | [Source](HECKE_FOUR_THIRD.md) |
+| A sufficient signed average for the common four-transposition box | Internal result | proved | [Source](HECKE_FOUR_THIRD.md) |
+| A conditional eighth law on the original four-transposition row | Internal result | conditional | [Source](HECKE_FOUR_THIRD.md) |
+| A simultaneous isogeny obstruction when the two marks vary | Internal result | proved | [Source](HECKE_FOUR_THIRD.md) |
+| An eighth law with a varying split prime and three three-cycles | Internal result | proved | [Source](HECKE_SPLIT_FOUR.md) |
+| Four steps from a plane at two and three steps with a transposition edge | Internal result | proved | [Source](HECKE_DYADIC_FOUR.md) |
 | Joint relative signs in every component of the four-prime comparison graph | Internal result | proved | [Source](HECKE_FIXED_FOUR.md) |
 | Every finite second-pairing pattern with one prime and every countable matrix at 431 | Internal result | proved | [Source](HECKE_FIXED_FOUR.md) |
 | Nearly uniform second-pairing frequencies on every finite subset of one sequence | Internal result | proved | [Source](HECKE_FIXED_FOUR.md) |
@@ -3899,7 +3905,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Optimal number of pair-direction counts modulo 11 and 121 | Internal result | proved | [Source](LEHMER_FIVE_SQUARES.md) |
 | Conditional variation of the five-square test at every fixed depth | Internal result | proved | [Source](LEHMER_FIVE_SQUARES.md) |
 
-**Computed obligations:** 442 unresolved; 108 resolved within their exact scope.
+**Computed obligations:** 444 unresolved; 108 resolved within their exact scope.
 
 
 Scope limits:
@@ -4250,6 +4256,7 @@ Scope limits:
 - The four-prime second pairing encodes all countable binary matrices throughout the height construction. Selecting between each base and its −7 twist also gives every countable graph on one sequence for a positive lower proportion by height. Only the normalized central valuations use a general BSD input. A zero bit allows a zero central value.
 - For every finite real polynomial certificate in Wang v2 Proposition 7.1, the integrated cost on a concentric copy of scale t is 42t^9. The loss on E star is at least 6π/715, and at least (6π/715)(12/17)^(9/2) survives removing all dominant shapes and their reflections. These are method bounds. Internal written argument using six-slot symmetry and an explicit spherical integral. No optimality claim, independent review or formal verification.
 - Every concentric chamber deletion of width u in [0,1] leaves a genuine joint sixth moment on all real shifts. With Wang v2 symmetry, trace, support and projection tests (P2)–(P3), a filtered positive representation allows the larger deficit 557223601558/27572864474169. Even all nonnegative sextics together with these tests cannot force 42. Whether they can improve on the polynomial ceiling 42−6π/715 remains open. Internal written proof with exact polynomial integration and a rational quadrature check. No zeta upper bound, independent replay, formal verification or external review.
+- For the 431 twists with four transpositions and sole edge pq, the eighth law is conditional on short character sums and takes the q limit before the p limit. The common box and the full geometric law remain open. The unconditional common-box eighth laws use either one split place supplying both marks or a plane at two with a transposition edge and two three-cycles. With that dyadic plane and four three-cycles the law reaches 1/16.
 
 Tracked obligations (computed states):
 
@@ -4619,5 +4626,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Determine convergence of the distribution of full local degrees over level-one forms after weight averaging or along dyadically convergent weight sequences at fixed e. QF6 gives tightness and solves these problems for the normalized a₂ residue degree.](BUZZARD_FIELD_DENSITY.md) — GAP-ARITH-BUZZARD-AVERAGE-DEGREE-LAW
 - **mathematical / open:** [With a=13, b=137 and p=181 fixed, prove infinitely many q in the row missing a,b and meeting p with c(abpq) equal to 16 modulo 32. More generally, is the relative natural density of stopping at r equal to 2^(-r) for every positive r?](HECKE_FIXED_FOUR.md) — GAP-ARITH-HECKE-FOUR-181
 - **mathematical / open:** [Determine the optimal leading coefficients limsup b₂(m)/m and limsup b₃(m)/m for increasing vertex primes at −91. Does each equal one? The coefficient 4 for continuing quarter-sized choices under (4) alone need not be optimal for arithmetic embeddings.](HECKE_FOUR_UNIVERSALITY.md) — GAP-ARITH-HECKE-FOUR-OPTIMAL-BITS
+- **mathematical / open:** [Prove unconditionally that the relative frequency of Sha[2∞]=(Z/8)² tends to 1/8 for D=−abpq in the quarter-law family with p,q in one dyadic box. Treat the fixed nonedge 13,137 and determine the law also when both original marks vary.](HECKE_FOUR_THIRD.md) — GAP-ARITH-HECKE-FOUR-EIGHTH
+- **mathematical / open:** [For the same one-edge twists with a=13,b=137 and p,q in one dyadic box, establish frequency 2^(−j) of the first nonzero lifting form at j for every fixed positive j, hence density-one rank zero.](HECKE_FOUR_THIRD.md) — GAP-ARITH-HECKE-FOUR-GEOMETRIC
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

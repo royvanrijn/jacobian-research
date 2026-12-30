@@ -170649,6 +170649,150 @@
           ]
         },
         {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_FOUR_THIRD.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-FOUR-THIRD-COMPARISON",
+          "title": "Third differences on four transpositions as directed residue tests",
+          "scope": "Fix a marked nonedge a,b in P₁ and a star of one or two edges on distinct isolated third primes of one type. On the common q label the comparison kernel has C(r₀,s)=1 given both incidences. On D=H=0 and second survival the sum of third bits is a second pairing on the restriction. The masked products h_pt and h_pt h_pu reduce, up to finitely many q per fixed list, to sums of directed residue tests with asymmetric relations and fixed weights.",
+          "proof_type": "written",
+          "verification_note": "Internal proof. The diagonal pairing is computed by local decompositions. Counting normalized shifts and testing the projected unramified discrepancy keeps the lift conditions in the residue calculation. Only the leaf restriction changes the inverse difference. No spin estimate is included.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FOUR_THIRD.md",
+              "sha256": "08573d0f8fcff737e43f587e022c5d47dcf9b87f82d7ebbfdd23c24b7cfd7855",
+              "locator": "Sections 2–4, Lemma 2, (3)–(9) and the algebraic part of Lemma 3"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_FOUR_THIRD.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-FOUR-THIRD-AVERAGE",
+          "title": "A sufficient signed average for the common four-transposition box",
+          "scope": "For fixed a,b, either one varying or both varying in the p,q box, with the marked nonedge and sole edge pq, the third stop has relative frequency 1/8+o(1) if the averaged signed two-edge sum (12) is o(M_X³). The unsigned degree has variance O(n+exp(−c√log X)n²) after simultaneous deletion.",
+          "proof_type": "written",
+          "verification_note": "The implication is unconditional. The unsigned graph uses D=H=0, independent of absolute second survival. A bounded list suffices for its variance. Cancellation in (12) is open.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FOUR_THIRD.md",
+              "sha256": "08573d0f8fcff737e43f587e022c5d47dcf9b87f82d7ebbfdd23c24b7cfd7855",
+              "locator": "Section 5, equations (10)–(12), including moving marks"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_FOUR_THIRD.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-FOUR-THIRD-SUCCESSIVE",
+          "title": "A conditional eighth law on the original four-transposition row",
+          "scope": "Assume the short real character sum conjecture for all fixed exponents. For any fixed nonedge a,b in P₁ including 13,137 and sole edge pq, the r=1,2,3,>3 probabilities approach (1/2,1/4,1/8,1/8) in successive dyadic limits, q first and p second. The mean absolute row errors tend to zero in this order. In each type at most one fixed p fails to give infinitely many examples of both r=3 and r>3.",
+          "proof_type": "written",
+          "verification_note": "Internal conditional argument. Apply the fixed-field estimate to unit-averaged summands, then the two-edge second moment on each subset. There is no uniform bound for the varying fields in a common box and no specified fixed-p third law.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FOUR_THIRD.md",
+              "sha256": "08573d0f8fcff737e43f587e022c5d47dcf9b87f82d7ebbfdd23c24b7cfd7855",
+              "locator": "Theorem 1, (1), the conditional part of Lemma 3 and the first part of Section 5"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_FOUR_THIRD.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-FOUR-MARK-OBSTRUCTION",
+          "title": "A simultaneous isogeny obstruction when the two marks vary",
+          "scope": "Fix q and any list of twists of the indicated one-edge type surviving both first forms. If a pair of isogenies with dual composite [4] kills the two tuples of four-lifts of ordered bases on four-torsion cohomology, each distinct twist occurs an even number of times.",
+          "proof_type": "written",
+          "verification_note": "The proof uses orthogonality of dual kernels, inertia at a third vertex and independent evaluations on marked singletons. It obstructs the specified simultaneous reduction only.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FOUR_THIRD.md",
+              "sha256": "08573d0f8fcff737e43f587e022c5d47dcf9b87f82d7ebbfdd23c24b7cfd7855",
+              "locator": "Section 6, Proposition 4"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_SPLIT_FOUR.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SPLIT-FOUR-EIGHTH",
+          "title": "An eighth law with a varying split prime and three three-cycles",
+          "scope": "At 431 take either sign D=±apqr ≡1 mod 4 with a split on E[2], p<q<r three-cycles and two-Selmer dimension two. Counts are asymptotic to M⁴/3888 in a common dyadic prime box and X(log log X)³/(972 log X) for |D|≤X, per sign. The exact Sha[2∞] groups (Z/2ʲ)² for j=1,2,3 have frequencies 2^(−j) with errors O(exp(−c√log X)) and O(log L/L), respectively, L=log log X. Rank zero has lower relative density at least 7/8.",
+          "proof_type": "written",
+          "verification_note": "Internal argument. One split place supplies both marked coordinates. Full survival makes both comparisons independent of lift choices. Exceptional subfields are handled at their own largest moving ramified prime. This is a separate splitting configuration.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SPLIT_FOUR.md",
+              "sha256": "de45815a6c4567991ed33c5aec4a38d45e51ca8464be9ce6230f8867718b7725",
+              "locator": "Theorem (One marked split prime), (1)–(8), exceptional subfields and product count"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_DYADIC_FOUR.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-DYADIC-FOUR-LAWS",
+          "title": "Four steps from a plane at two and three steps with a transposition edge",
+          "scope": "At 431 take D=−pqrs with four distinct primes 1 mod 8 in a common dyadic box. Four three-cycles give the frequencies 2^(−j)+O(exp(−c√log X)) of Sha[2∞]=(Z/2ʲ)² through j=4. Two three-cycles and an edge of two transpositions where Sel₂(E_{−1}) localizes to zero give the same law through j=3. Rank-zero lower proportions are 15/16 and 7/8. These twists are 7 mod 8.",
+          "proof_type": "written",
+          "verification_note": "Internal written proof. Two rational points and a common local class give the dyadic plane. Compare the transposition first in the edge family and retain all enlarged spaces on the subsequent label cells. This changes the original local condition at two.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_FOUR.md",
+              "sha256": "e9206c958f00d95cfd42dd06f1b63a5a593fc92b51aa3ca9f02c8e1512262b57",
+              "locator": "Theorem (A plane at two), local calculation (2), and uniform history comparison (3)–(5)"
+            }
+          ]
+        },
+        {
           "id": "ARITH-HECKE-FOUR-JOINT",
           "title": "Joint relative signs in every component of the four-prime comparison graph",
           "state": "proved",
@@ -193689,6 +193833,18 @@
           "kind": "mathematical",
           "question": "Determine the optimal leading coefficients limsup b₂(m)/m and limsup b₃(m)/m for increasing vertex primes at −91. Does each equal one? The coefficient 4 for continuing quarter-sized choices under (4) alone need not be optimal for arithmetic embeddings.",
           "source": "arithmetic/HECKE_FOUR_UNIVERSALITY.md"
+        },
+        {
+          "node": "GAP-ARITH-HECKE-FOUR-EIGHTH",
+          "kind": "mathematical",
+          "question": "Prove unconditionally that the relative frequency of Sha[2∞]=(Z/8)² tends to 1/8 for D=−abpq in the quarter-law family with p,q in one dyadic box. Treat the fixed nonedge 13,137 and determine the law also when both original marks vary.",
+          "source": "arithmetic/HECKE_FOUR_THIRD.md"
+        },
+        {
+          "node": "GAP-ARITH-HECKE-FOUR-GEOMETRIC",
+          "kind": "mathematical",
+          "question": "For the same one-edge twists with a=13,b=137 and p,q in one dyadic box, establish frequency 2^(−j) of the first nonzero lifting form at j for every fixed positive j, hence density-one rank zero.",
+          "source": "arithmetic/HECKE_FOUR_THIRD.md"
         }
       ],
       "scope_notes": [
@@ -194037,7 +194193,8 @@
         "At 431, for the nonedge 13,137 and any other nonedge in P₁, one infinite sequence supports every finite second-pairing word with a shared varying prime. Two increasing sequences realize any countable binary matrix. A stop gives rank zero and two-primary group (ℤ/4)². Survival allows a zero coefficient. Near-uniform absolute frequencies hold along common subsequences on a selected sequence. The base −91 gives every countable graph on one sequence.",
         "The four-prime second pairing encodes all countable binary matrices throughout the height construction. Selecting between each base and its −7 twist also gives every countable graph on one sequence for a positive lower proportion by height. Only the normalized central valuations use a general BSD input. A zero bit allows a zero central value.",
         "For every finite real polynomial certificate in Wang v2 Proposition 7.1, the integrated cost on a concentric copy of scale t is 42t^9. The loss on E star is at least 6π/715, and at least (6π/715)(12/17)^(9/2) survives removing all dominant shapes and their reflections. These are method bounds. Internal written argument using six-slot symmetry and an explicit spherical integral. No optimality claim, independent review or formal verification.",
-        "Every concentric chamber deletion of width u in [0,1] leaves a genuine joint sixth moment on all real shifts. With Wang v2 symmetry, trace, support and projection tests (P2)–(P3), a filtered positive representation allows the larger deficit 557223601558/27572864474169. Even all nonnegative sextics together with these tests cannot force 42. Whether they can improve on the polynomial ceiling 42−6π/715 remains open. Internal written proof with exact polynomial integration and a rational quadrature check. No zeta upper bound, independent replay, formal verification or external review."
+        "Every concentric chamber deletion of width u in [0,1] leaves a genuine joint sixth moment on all real shifts. With Wang v2 symmetry, trace, support and projection tests (P2)–(P3), a filtered positive representation allows the larger deficit 557223601558/27572864474169. Even all nonnegative sextics together with these tests cannot force 42. Whether they can improve on the polynomial ceiling 42−6π/715 remains open. Internal written proof with exact polynomial integration and a rational quadrature check. No zeta upper bound, independent replay, formal verification or external review.",
+        "For the 431 twists with four transpositions and sole edge pq, the eighth law is conditional on short character sums and takes the q limit before the p limit. The common box and the full geometric law remain open. The unconditional common-box eighth laws use either one split place supplying both marks or a plane at two with a transposition edge and two three-cycles. With that dyadic plane and four three-cycles the law reaches 1/16."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -194589,7 +194746,9 @@
         "GAP-ARITH-BUZZARD-MAXIMUM-DEGREE",
         "GAP-ARITH-BUZZARD-AVERAGE-DEGREE-LAW",
         "GAP-ARITH-HECKE-FOUR-181",
-        "GAP-ARITH-HECKE-FOUR-OPTIMAL-BITS"
+        "GAP-ARITH-HECKE-FOUR-OPTIMAL-BITS",
+        "GAP-ARITH-HECKE-FOUR-EIGHTH",
+        "GAP-ARITH-HECKE-FOUR-GEOMETRIC"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -571175,6 +571334,48 @@
         "next_action": "Show that the forward and reverse symbol product (1) is +1 infinitely often in the ray class at 487. Alternatively, rule out the large character sum counts (10) along an unbounded sequence of lengths. The individual density 1/4 is conditional."
       },
       {
+        "id": "GAP-ARITH-HECKE-FOUR-EIGHTH",
+        "title": "Third stopping law for the one-edge four-transposition box",
+        "scope": "Prove unconditionally that the relative frequency of Sha[2∞]=(Z/8)² tends to 1/8 for D=−abpq in the quarter-law family with p,q in one dyadic box. Treat the fixed nonedge 13,137 and determine the law also when both original marks vary.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "mathematical_obligation",
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_FOUR_THIRD.md",
+            "sha256": "08573d0f8fcff737e43f587e022c5d47dcf9b87f82d7ebbfdd23c24b7cfd7855",
+            "locator": "Section 5, A sufficient average for a common box, equation (12)"
+          }
+        ],
+        "next_action": "Prove cancellation in (12), including the lift tests and moving references, or find a different comparison. The fixed-field spin estimate and successive limits do not control this average."
+      },
+      {
+        "id": "GAP-ARITH-HECKE-FOUR-GEOMETRIC",
+        "title": "The full geometric stopping law with four transpositions",
+        "scope": "For the same one-edge twists with a=13,b=137 and p,q in one dyadic box, establish frequency 2^(−j) of the first nonzero lifting form at j for every fixed positive j, hence density-one rank zero.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "mathematical_obligation",
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_FOUR_THIRD.md",
+            "sha256": "08573d0f8fcff737e43f587e022c5d47dcf9b87f82d7ebbfdd23c24b7cfd7855",
+            "locator": "Section 6, final paragraph"
+          }
+        ],
+        "next_action": "Control the third sign first, then obtain cancellation at arbitrary fixed height without increasing the number of twisting primes."
+      },
+      {
         "id": "EXT-GRENIE-MOLTENI-INTEGRATED-CLASS",
         "title": "Integrated Chebotarev formula and absolute zero sum",
         "scope": "Grenié–Molteni, arXiv:1906.01994v2, §2, Lemmas 3.2 and 3.4–3.5 and p. 8. For one class in a bounded-degree Galois field over Q the scaled integrated prime-power sum is x²/2 plus an affine term, a phased Dedekind zero sum and O(x log x). Under Dedekind ERH the absolute sum of 1/|ρ(ρ+1)| is O(log(2D)).",
@@ -879724,6 +879925,153 @@
         "assessment": "Compare each sign with the signs of its neighbors. The two star moments bound the mean square of every subset sum. Apply this bound separately to rows biased in either direction, then count the two first-form labels."
       },
       {
+        "id": "RULE-ARITH-HECKE-FOUR-THIRD-COMPARISON",
+        "premises": [
+          "ARITH-HECKE-FOUR-COMPARISON",
+          "ARITH-HECKE-SHA-CANCELLATION",
+          "ARITH-HECKE-FOUR-SPIN",
+          "ARITH-HECKE-PRIME-CENTRAL-LIFT",
+          "ARITH-HECKE-SURVIVOR-SPIN",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "EXT-HECKE-SQUAREFREE-COCHAINS",
+          "EXT-HECKE-SQUAREFREE-BRAUER",
+          "EXT-HECKE-VISIBILITY-LOCAL-DUALITY",
+          "EXT-ARITH-RAY-CLASS-ARTIN-AND-CONDUCTOR-KERNEL"
+        ],
+        "conclusion": "ARITH-HECKE-FOUR-THIRD-COMPARISON",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_FOUR_THIRD.md",
+          "sha256": "08573d0f8fcff737e43f587e022c5d47dcf9b87f82d7ebbfdd23c24b7cfd7855",
+          "locator": "Sections 2–4, Lemma 2, (3)–(9) and the algebraic part of Lemma 3"
+        },
+        "assessment": "Internal proof. The diagonal pairing is computed by local decompositions. Counting normalized shifts and testing the projected unramified discrepancy keeps the lift conditions in the residue calculation. Only the leaf restriction changes the inverse difference. No spin estimate is included."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-FOUR-THIRD-AVERAGE",
+        "premises": [
+          "ARITH-HECKE-FOUR-THIRD-COMPARISON",
+          "ARITH-HECKE-FOUR-TRANSLATIONS",
+          "ARITH-HECKE-FOUR-UNIFORM",
+          "ARITH-HECKE-FOUR-QUARTER",
+          "ARITH-HECKE-RADO-SELMER",
+          "EXT-HECKE-FAITHFUL-ARTIN",
+          "EXT-HECKE-AVERAGED-CHEBOTAREV"
+        ],
+        "conclusion": "ARITH-HECKE-FOUR-THIRD-AVERAGE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_FOUR_THIRD.md",
+          "sha256": "08573d0f8fcff737e43f587e022c5d47dcf9b87f82d7ebbfdd23c24b7cfd7855",
+          "locator": "Section 5, equations (10)–(12), including moving marks"
+        },
+        "assessment": "The implication is unconditional. The unsigned graph uses D=H=0, independent of absolute second survival. A bounded list suffices for its variance. Cancellation in (12) is open."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-FOUR-THIRD-SUCCESSIVE",
+        "premises": [
+          "ARITH-HECKE-FOUR-THIRD-COMPARISON",
+          "ARITH-HECKE-FOUR-THIRD-AVERAGE",
+          "ARITH-HECKE-FOUR-SPIN-LAW",
+          "ARITH-HECKE-FOUR-TRANSLATIONS",
+          "ARITH-HECKE-SHA-ROW",
+          "SRC-HECKE-RADO-DIRECTED-SPIN",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-FOUR-THIRD-SUCCESSIVE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_FOUR_THIRD.md",
+          "sha256": "08573d0f8fcff737e43f587e022c5d47dcf9b87f82d7ebbfdd23c24b7cfd7855",
+          "locator": "Theorem 1, (1), the conditional part of Lemma 3 and the first part of Section 5"
+        },
+        "assessment": "Internal conditional argument. Apply the fixed-field estimate to unit-averaged summands, then the two-edge second moment on each subset. There is no uniform bound for the varying fields in a common box and no specified fixed-p third law.",
+        "assumptions": [
+          "HYP-ARITH-HECKE-SHORT-REAL-SUMS"
+        ]
+      },
+      {
+        "id": "RULE-ARITH-HECKE-FOUR-MARK-OBSTRUCTION",
+        "premises": [
+          "ARITH-HECKE-RADO-SELMER",
+          "ARITH-HECKE-SHA-ROW",
+          "EXT-HECKE-TRANSPOSE-EVALUATIONS",
+          "EXT-ARITH-LV-WEIL-PAIRING"
+        ],
+        "conclusion": "ARITH-HECKE-FOUR-MARK-OBSTRUCTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_FOUR_THIRD.md",
+          "sha256": "08573d0f8fcff737e43f587e022c5d47dcf9b87f82d7ebbfdd23c24b7cfd7855",
+          "locator": "Section 6, Proposition 4"
+        },
+        "assessment": "The proof uses orthogonality of dual kernels, inertia at a third vertex and independent evaluations on marked singletons. It obstructs the specified simultaneous reduction only."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-SPLIT-FOUR-EIGHTH",
+        "premises": [
+          "ARITH-HECKE-431-POINT-PLANE",
+          "ARITH-HECKE-SHA-ROW",
+          "ARITH-HECKE-SHA-CANCELLATION",
+          "ARITH-HECKE-FOUR-UNIFORM",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-CT-SUM-INTERSECTION",
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "EXT-HECKE-VISIBILITY-LOCAL-DUALITY",
+          "EXT-HECKE-RADO-UNCHANGED-PLACES",
+          "EXT-HECKE-SHA-TWIST-LINES",
+          "EXT-HECKE-FAITHFUL-ARTIN",
+          "EXT-HECKE-AVERAGED-CHEBOTAREV",
+          "ARITH-HECKE-CUBE-RECIPROCITY",
+          "EXT-HECKE-ISOTROPIC-SWITCH",
+          "EXT-HECKE-SPLIT-KUMMER",
+          "EXT-ARITH-MAZUR-RUBIN-STRICT-RELAXED-TWO-SELMER-DIMENSION"
+        ],
+        "conclusion": "ARITH-HECKE-SPLIT-FOUR-EIGHTH",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_SPLIT_FOUR.md",
+          "sha256": "de45815a6c4567991ed33c5aec4a38d45e51ca8464be9ce6230f8867718b7725",
+          "locator": "Theorem (One marked split prime), (1)–(8), exceptional subfields and product count"
+        },
+        "assessment": "Internal argument. One split place supplies both marked coordinates. Full survival makes both comparisons independent of lift choices. Exceptional subfields are handled at their own largest moving ramified prime. This is a separate splitting configuration."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-DYADIC-FOUR-LAWS",
+        "premises": [
+          "ARITH-HECKE-431-POINT-PLANE",
+          "ARITH-HECKE-SHA-ROW",
+          "ARITH-HECKE-SHA-CANCELLATION",
+          "ARITH-HECKE-FOUR-UNIFORM",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-CT-SUM-INTERSECTION",
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "EXT-HECKE-VISIBILITY-LOCAL-DUALITY",
+          "EXT-HECKE-RADO-UNCHANGED-PLACES",
+          "EXT-HECKE-SHA-TWIST-LINES",
+          "EXT-HECKE-FAITHFUL-ARTIN",
+          "EXT-HECKE-AVERAGED-CHEBOTAREV",
+          "ARITH-HECKE-RADO-SELMER",
+          "EXT-HECKE-TRANSPOSE-EVALUATIONS",
+          "EXT-HECKE-ISOTROPIC-SWITCH"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-FOUR-LAWS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_FOUR.md",
+          "sha256": "e9206c958f00d95cfd42dd06f1b63a5a593fc92b51aa3ca9f02c8e1512262b57",
+          "locator": "Theorem (A plane at two), local calculation (2), and uniform history comparison (3)–(5)"
+        },
+        "assessment": "Internal written proof. Two rational points and a common local class give the dyadic plane. Compare the transposition first in the edge family and retain all enlarged spaces on the subsequent label cells. This changes the original local condition at two."
+      },
+      {
         "id": "RULE-ARITH-HECKE-FOUR-JOINT",
         "premises": [
           "ARITH-HECKE-FOUR-TRANSLATIONS",
@@ -976722,6 +977070,22 @@
                 "ARITH-HECKE-FOUR-HEIGHT-MATRICES",
                 "ARITH-HECKE-FOUR-OPPOSITE-BASES"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_FOUR.md",
+              "locator": "Lemma 2.10 at unchanged places",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-FOUR-LAWS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_SPLIT_FOUR.md",
+              "locator": "Lemma 2.10 at unchanged places and Lemma 3.2 at the split place",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-SPLIT-FOUR-EIGHTH"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1004803,6 +1005167,14 @@
                 "ARITH-HECKE-FOUR-HEIGHT-MATRICES",
                 "ARITH-HECKE-FOUR-OPPOSITE-BASES"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_SPLIT_FOUR.md",
+              "locator": "Lemmas 5.2, 5.4 and Proposition 5.8, the two transverse complements in (3)",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-SPLIT-FOUR-EIGHTH"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1005195,6 +1005567,30 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-FOUR-QUARTER"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_FOUR_THIRD.md",
+              "locator": "Theorem 1.5, comparison with the full twist family, and Definition 4.19 on active indices",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-FOUR-THIRD-SUCCESSIVE"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_FOUR.md",
+              "locator": "Theorem 1.5, comparison with the full twist family",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-FOUR-LAWS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_SPLIT_FOUR.md",
+              "locator": "Theorem 1.5, comparison with the full twist family, and Definition 4.19 on active indices",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SPLIT-FOUR-EIGHTH"
               ]
             }
           ],
@@ -1006129,6 +1006525,30 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-FOUR-HEIGHT-MATRICES"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_FOUR.md",
+              "locator": "Theorem 1.3 and Example 1.4, lifting rule and adjunction",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-FOUR-LAWS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_SPLIT_FOUR.md",
+              "locator": "Theorem 1.3 and Example 1.4, lifting rule and adjunction",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-SPLIT-FOUR-EIGHTH"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_FOUR_THIRD.md",
+              "locator": "Section 2, Definition 3.2 in (4), naturality in (3) and the calculation of (7)",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-FOUR-THIRD-COMPARISON"
               ]
             }
           ],
@@ -1010019,6 +1010439,14 @@
                 "ARITH-HECKE-FOUR-HEIGHT-MATRICES",
                 "ARITH-HECKE-FOUR-OPPOSITE-BASES"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_FOUR.md",
+              "locator": "The final prime, §8.2 for two twists in the first pairing",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-FOUR-LAWS"
+              ]
             }
           ]
         },
@@ -1010189,6 +1010617,15 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-FOUR-QUARTER"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_FOUR_THIRD.md",
+              "locator": "Section 1, §2.5 for the assumed character sum bound",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-FOUR-THIRD-SUCCESSIVE",
+                "HYP-ARITH-HECKE-SHORT-REAL-SUMS"
               ]
             }
           ]
@@ -1011767,6 +1012204,26 @@
                 "EXT-HECKE-FAITHFUL-ARTIN",
                 "EXT-HECKE-AVERAGED-CHEBOTAREV",
                 "ARITH-HECKE-FOUR-QUADRATIC-BITS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_FOUR.md",
+              "locator": "Definition 1.8 and Theorems 1.9 and 6.7, bounded fields and shared bad subfields",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-FOUR-LAWS",
+                "EXT-HECKE-FAITHFUL-ARTIN",
+                "EXT-HECKE-AVERAGED-CHEBOTAREV"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_SPLIT_FOUR.md",
+              "locator": "Definition 1.8 and Theorems 1.9 and 6.7, bounded fields and shared bad subfields",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-SPLIT-FOUR-EIGHTH",
+                "EXT-HECKE-FAITHFUL-ARTIN",
+                "EXT-HECKE-AVERAGED-CHEBOTAREV"
               ]
             }
           ]
@@ -1074829,6 +1075286,130 @@
           "sha256": "d846c5cee66940f186519bab0bb1c1bb1c132579dd5ab243ca74d922e9e6259a"
         },
         {
+          "path": "arithmetic/HECKE_DYADIC_FOUR.md",
+          "sha256": "e9206c958f00d95cfd42dd06f1b63a5a593fc92b51aa3ca9f02c8e1512262b57",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-DYADIC-FOUR-LAWS"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-431-POINT-PLANE",
+            "ARITH-HECKE-SHA-ROW",
+            "ARITH-HECKE-SHA-CANCELLATION",
+            "ARITH-HECKE-FOUR-UNIFORM",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-HECKE-CT-SUM-INTERSECTION",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "EXT-HECKE-VISIBILITY-LOCAL-DUALITY",
+            "EXT-HECKE-RADO-UNCHANGED-PLACES",
+            "EXT-HECKE-SHA-TWIST-LINES",
+            "EXT-HECKE-FAITHFUL-ARTIN",
+            "EXT-HECKE-AVERAGED-CHEBOTAREV",
+            "ARITH-HECKE-RADO-SELMER",
+            "EXT-HECKE-TRANSPOSE-EVALUATIONS",
+            "EXT-HECKE-ISOTROPIC-SWITCH"
+          ],
+          "gaps": [],
+          "explanation": "An explicit dyadic plane retains four varying positions, or three with a transposition edge.",
+          "statements": [
+            {
+              "locator": "Theorem (A plane at two).",
+              "kind": "theorem",
+              "line": 37,
+              "title": "Theorem (A plane at two).",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-FOUR-LAWS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_FOUR_THIRD.md",
+          "sha256": "08573d0f8fcff737e43f587e022c5d47dcf9b87f82d7ebbfdd23c24b7cfd7855",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-FOUR-THIRD-COMPARISON",
+            "ARITH-HECKE-FOUR-THIRD-AVERAGE",
+            "ARITH-HECKE-FOUR-THIRD-SUCCESSIVE",
+            "ARITH-HECKE-FOUR-MARK-OBSTRUCTION"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-FOUR-COMPARISON",
+            "ARITH-HECKE-SHA-CANCELLATION",
+            "ARITH-HECKE-FOUR-SPIN",
+            "ARITH-HECKE-PRIME-CENTRAL-LIFT",
+            "ARITH-HECKE-SURVIVOR-SPIN",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "EXT-HECKE-SQUAREFREE-COCHAINS",
+            "EXT-HECKE-SQUAREFREE-BRAUER",
+            "EXT-HECKE-VISIBILITY-LOCAL-DUALITY",
+            "EXT-ARITH-RAY-CLASS-ARTIN-AND-CONDUCTOR-KERNEL",
+            "ARITH-HECKE-FOUR-TRANSLATIONS",
+            "ARITH-HECKE-FOUR-UNIFORM",
+            "ARITH-HECKE-FOUR-QUARTER",
+            "ARITH-HECKE-RADO-SELMER",
+            "EXT-HECKE-FAITHFUL-ARTIN",
+            "EXT-HECKE-AVERAGED-CHEBOTAREV",
+            "ARITH-HECKE-FOUR-SPIN-LAW",
+            "ARITH-HECKE-SHA-ROW",
+            "SRC-HECKE-RADO-DIRECTED-SPIN",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "HYP-ARITH-HECKE-SHORT-REAL-SUMS",
+            "EXT-HECKE-TRANSPOSE-EVALUATIONS",
+            "EXT-ARITH-LV-WEIL-PAIRING"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-FOUR-EIGHTH",
+            "GAP-ARITH-HECKE-FOUR-GEOMETRIC"
+          ],
+          "explanation": "A hyperbolic plane in the comparison kernel, a residual lift test and a directed spin give the conditional successive law. Equation (12) isolates the common-box obligation.",
+          "statements": [
+            {
+              "locator": "Theorem 1 (successive eighth law under (C)).",
+              "kind": "theorem",
+              "line": 46,
+              "title": "Theorem 1 (successive eighth law under (C)).",
+              "nodes": [
+                "ARITH-HECKE-FOUR-THIRD-SUCCESSIVE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma 2 (the kernel and the third difference).",
+              "kind": "lemma",
+              "line": 100,
+              "title": "Lemma 2 (the kernel and the third difference).",
+              "nodes": [
+                "ARITH-HECKE-FOUR-THIRD-COMPARISON"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma 3 (one or two edges).",
+              "kind": "lemma",
+              "line": 374,
+              "title": "Lemma 3 (one or two edges).",
+              "nodes": [
+                "ARITH-HECKE-FOUR-THIRD-COMPARISON",
+                "ARITH-HECKE-FOUR-THIRD-SUCCESSIVE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition 4 (an obstruction with the last prime fixed).",
+              "kind": "proposition",
+              "line": 589,
+              "title": "Proposition 4 (an obstruction with the last prime fixed).",
+              "nodes": [
+                "ARITH-HECKE-FOUR-MARK-OBSTRUCTION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
           "path": "arithmetic/HECKE_GREENBERG_HEIGHT.md",
           "sha256": "4b697257d63f1e22e71e97f2520199284942c8509361f4b89f7c20cc9308a17b",
           "role": "proof",
@@ -1075752,6 +1076333,46 @@
             }
           ],
           "explanation": "HI2–HI4 imply HI1 for the entire order by lifting words and using integrality. HI5 tests the limit of the ambient estimate separately."
+        },
+        {
+          "path": "arithmetic/HECKE_SPLIT_FOUR.md",
+          "sha256": "de45815a6c4567991ed33c5aec4a38d45e51ca8464be9ce6230f8867718b7725",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-SPLIT-FOUR-EIGHTH"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-431-POINT-PLANE",
+            "ARITH-HECKE-SHA-ROW",
+            "ARITH-HECKE-SHA-CANCELLATION",
+            "ARITH-HECKE-FOUR-UNIFORM",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-HECKE-CT-SUM-INTERSECTION",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "EXT-HECKE-VISIBILITY-LOCAL-DUALITY",
+            "EXT-HECKE-RADO-UNCHANGED-PLACES",
+            "EXT-HECKE-SHA-TWIST-LINES",
+            "EXT-HECKE-FAITHFUL-ARTIN",
+            "EXT-HECKE-AVERAGED-CHEBOTAREV",
+            "ARITH-HECKE-CUBE-RECIPROCITY",
+            "EXT-HECKE-ISOTROPIC-SWITCH",
+            "EXT-HECKE-SPLIT-KUMMER",
+            "EXT-ARITH-MAZUR-RUBIN-STRICT-RELAXED-TWO-SELMER-DIMENSION"
+          ],
+          "gaps": [],
+          "explanation": "Three moving three-cycles and one moving split prime, in dyadic and product order.",
+          "statements": [
+            {
+              "locator": "Theorem (One marked split prime).",
+              "kind": "theorem",
+              "line": 29,
+              "title": "Theorem (One marked split prime).",
+              "nodes": [
+                "ARITH-HECKE-SPLIT-FOUR-EIGHTH"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
         },
         {
           "path": "arithmetic/HECKE_VALUATION_TRANSITION.md",

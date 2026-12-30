@@ -71573,7 +71573,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 440 open; 106 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 442 open; 106 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -72266,6 +72266,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** For every finite real polynomial certificate in Wang v2 Proposition 7.1, the integrated cost on a concentric copy of scale t is 42t^9. The loss on E star is at least 6π/715, and at least (6π/715)(12/17)^(9/2) survives removing all dominant shapes and their reflections. These are method bounds. Internal written argument using six-slot symmetry and an explicit spherical integral. No optimality claim, independent review or formal verification.
 
 **Authored scope assessment:** Every concentric chamber deletion of width u in [0,1] leaves a genuine joint sixth moment on all real shifts. With Wang v2 symmetry, trace, support and projection tests (P2)–(P3), a filtered positive representation allows the larger deficit 557223601558/27572864474169. Even all nonnegative sextics together with these tests cannot force 42. Whether they can improve on the polynomial ceiling 42−6π/715 remains open. Internal written proof with exact polynomial integration and a rational quadrature check. No zeta upper bound, independent replay, formal verification or external review.
+
+**Authored scope assessment:** For the 431 twists with four transpositions and sole edge pq, the eighth law is conditional on short character sums and takes the q limit before the p limit. The common box and the full geometric law remain open. The unconditional common-box eighth laws use either one split place supplying both marks or a plane at two with a transposition edge and two three-cycles. With that dyadic plane and four three-cycles the law reaches 1/16.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -117039,6 +117041,92 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof. The nonedge 13,137 is checked by cubic descent. A two-edge path controls both the degree variance and the signed sum, uniformly on subsets of the retained primes. No individual fixed-p law or higher stopping law follows.
 
+### ARITH-HECKE-FOUR-THIRD-COMPARISON
+
+[Third differences on four transpositions as directed residue tests](arithmetic/HECKE_FOUR_THIRD.md)
+
+**Exact scope:** Fix a marked nonedge a,b in P₁ and a star of one or two edges on distinct isolated third primes of one type. On the common q label the comparison kernel has C(r₀,s)=1 given both incidences. On D=H=0 and second survival the sum of third bits is a second pairing on the restriction. The masked products h_pt and h_pt h_pu reduce, up to finitely many q per fixed list, to sums of directed residue tests with asymmetric relations and fixed weights.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof. The diagonal pairing is computed by local decompositions. Counting normalized shifts and testing the projected unramified discrepancy keeps the lift conditions in the residue calculation. Only the leaf restriction changes the inverse difference. No spin estimate is included.
+
+### ARITH-HECKE-FOUR-THIRD-AVERAGE
+
+[A sufficient signed average for the common four-transposition box](arithmetic/HECKE_FOUR_THIRD.md)
+
+**Exact scope:** For fixed a,b, either one varying or both varying in the p,q box, with the marked nonedge and sole edge pq, the third stop has relative frequency 1/8+o(1) if the averaged signed two-edge sum (12) is o(M_X³). The unsigned degree has variance O(n+exp(−c√log X)n²) after simultaneous deletion.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The implication is unconditional. The unsigned graph uses D=H=0, independent of absolute second survival. A bounded list suffices for its variance. Cancellation in (12) is open.
+
+### ARITH-HECKE-FOUR-THIRD-SUCCESSIVE
+
+[A conditional eighth law on the original four-transposition row](arithmetic/HECKE_FOUR_THIRD.md)
+
+**Exact scope:** Assume the short real character sum conjecture for all fixed exponents. For any fixed nonedge a,b in P₁ including 13,137 and sole edge pq, the r=1,2,3,>3 probabilities approach (1/2,1/4,1/8,1/8) in successive dyadic limits, q first and p second. The mean absolute row errors tend to zero in this order. In each type at most one fixed p fails to give infinitely many examples of both r=3 and r>3.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** HYP-ARITH-HECKE-SHORT-REAL-SUMS (open).
+
+**Conditional assumptions:** HYP-ARITH-HECKE-SHORT-REAL-SUMS.
+
+**Verification limits:** Internal conditional argument. Apply the fixed-field estimate to unit-averaged summands, then the two-edge second moment on each subset. There is no uniform bound for the varying fields in a common box and no specified fixed-p third law.
+
+### ARITH-HECKE-FOUR-MARK-OBSTRUCTION
+
+[A simultaneous isogeny obstruction when the two marks vary](arithmetic/HECKE_FOUR_THIRD.md)
+
+**Exact scope:** Fix q and any list of twists of the indicated one-edge type surviving both first forms. If a pair of isogenies with dual composite [4] kills the two tuples of four-lifts of ordered bases on four-torsion cohomology, each distinct twist occurs an even number of times.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The proof uses orthogonality of dual kernels, inertia at a third vertex and independent evaluations on marked singletons. It obstructs the specified simultaneous reduction only.
+
+### ARITH-HECKE-SPLIT-FOUR-EIGHTH
+
+[An eighth law with a varying split prime and three three-cycles](arithmetic/HECKE_SPLIT_FOUR.md)
+
+**Exact scope:** At 431 take either sign D=±apqr ≡1 mod 4 with a split on E[2], p<q<r three-cycles and two-Selmer dimension two. Counts are asymptotic to M⁴/3888 in a common dyadic prime box and X(log log X)³/(972 log X) for |D|≤X, per sign. The exact Sha[2∞] groups (Z/2ʲ)² for j=1,2,3 have frequencies 2^(−j) with errors O(exp(−c√log X)) and O(log L/L), respectively, L=log log X. Rank zero has lower relative density at least 7/8.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal argument. One split place supplies both marked coordinates. Full survival makes both comparisons independent of lift choices. Exceptional subfields are handled at their own largest moving ramified prime. This is a separate splitting configuration.
+
+### ARITH-HECKE-DYADIC-FOUR-LAWS
+
+[Four steps from a plane at two and three steps with a transposition edge](arithmetic/HECKE_DYADIC_FOUR.md)
+
+**Exact scope:** At 431 take D=−pqrs with four distinct primes 1 mod 8 in a common dyadic box. Four three-cycles give the frequencies 2^(−j)+O(exp(−c√log X)) of Sha[2∞]=(Z/2ʲ)² through j=4. Two three-cycles and an edge of two transpositions where Sel₂(E_{−1}) localizes to zero give the same law through j=3. Rank-zero lower proportions are 15/16 and 7/8. These twists are 7 mod 8.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Two rational points and a common local class give the dyadic plane. Compare the transposition first in the edge family and retain all enlarged spaces on the subsequent label cells. This changes the original local condition at two.
+
 ### ARITH-HECKE-FOUR-JOINT
 
 [Joint relative signs in every component of the four-prime comparison graph](arithmetic/HECKE_FIXED_FOUR.md)
@@ -130672,6 +130760,8 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-BUZZARD-AVERAGE-DEGREE-LAW** (mathematical; open): Determine convergence of the distribution of full local degrees over level-one forms after weight averaging or along dyadically convergent weight sequences at fixed e. QF6 gives tightness and solves these problems for the normalized a₂ residue degree.
 - **GAP-ARITH-HECKE-FOUR-181** (mathematical; open): With a=13, b=137 and p=181 fixed, prove infinitely many q in the row missing a,b and meeting p with c(abpq) equal to 16 modulo 32. More generally, is the relative natural density of stopping at r equal to 2^(-r) for every positive r?
 - **GAP-ARITH-HECKE-FOUR-OPTIMAL-BITS** (mathematical; open): Determine the optimal leading coefficients limsup b₂(m)/m and limsup b₃(m)/m for increasing vertex primes at −91. Does each equal one? The coefficient 4 for continuing quarter-sized choices under (4) alone need not be optimal for arithmetic embeddings.
+- **GAP-ARITH-HECKE-FOUR-EIGHTH** (mathematical; open): Prove unconditionally that the relative frequency of Sha[2∞]=(Z/8)² tends to 1/8 for D=−abpq in the quarter-law family with p,q in one dyadic box. Treat the fixed nonedge 13,137 and determine the law also when both original marks vary.
+- **GAP-ARITH-HECKE-FOUR-GEOMETRIC** (mathematical; open): For the same one-edge twists with a=13,b=137 and p,q in one dyadic box, establish frequency 2^(−j) of the first nonzero lifting form at j for every fixed positive j, hence density-one rank zero.
 
 Tracked obligations from the catalogue:
 
@@ -131041,6 +131131,8 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-BUZZARD-AVERAGE-DEGREE-LAW — mathematical; open.** [Determine convergence of the distribution of full local degrees over level-one forms after weight averaging or along dyadically convergent weight sequences at fixed e. QF6 gives tightness and solves these problems for the normalized a₂ residue degree.](arithmetic/BUZZARD_FIELD_DENSITY.md)
 - **GAP-ARITH-HECKE-FOUR-181 — mathematical; open.** [With a=13, b=137 and p=181 fixed, prove infinitely many q in the row missing a,b and meeting p with c(abpq) equal to 16 modulo 32. More generally, is the relative natural density of stopping at r equal to 2^(-r) for every positive r?](arithmetic/HECKE_FIXED_FOUR.md)
 - **GAP-ARITH-HECKE-FOUR-OPTIMAL-BITS — mathematical; open.** [Determine the optimal leading coefficients limsup b₂(m)/m and limsup b₃(m)/m for increasing vertex primes at −91. Does each equal one? The coefficient 4 for continuing quarter-sized choices under (4) alone need not be optimal for arithmetic embeddings.](arithmetic/HECKE_FOUR_UNIVERSALITY.md)
+- **GAP-ARITH-HECKE-FOUR-EIGHTH — mathematical; open.** [Prove unconditionally that the relative frequency of Sha\[2∞\]=(Z/8)² tends to 1/8 for D=−abpq in the quarter-law family with p,q in one dyadic box. Treat the fixed nonedge 13,137 and determine the law also when both original marks vary.](arithmetic/HECKE_FOUR_THIRD.md)
+- **GAP-ARITH-HECKE-FOUR-GEOMETRIC — mathematical; open.** [For the same one-edge twists with a=13,b=137 and p,q in one dyadic box, establish frequency 2^(−j) of the first nonzero lifting form at j for every fixed positive j, hence density-one rank zero.](arithmetic/HECKE_FOUR_THIRD.md)
 
 ## Combinatorics
 
