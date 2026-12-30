@@ -171159,7 +171159,7 @@
           "id": "ARITH-HECKE-DYADIC-SELMER-TOWER",
           "title": "The full two-power Selmer law for products of primes in one interval",
           "state": "proved",
-          "scope": "For fixed E/Q with S₃ image on E[2], either sign and uniform k-subsets of all primes in [X,2X], k→∞ with k=o(√log X), the entire sequence dim 2^(j−1)Sel_{2^j}(E_{±P}) converges in total variation to the alternating nullity chain with parity weights (8). At 431 and whenever an odd multiplicative prime has odd minimal discriminant valuation, (3) holds and full Selmer coranks zero and one each have density 1/2. Higher Mordell–Weil ranks have density zero without a converse.",
+          "scope": "For fixed E/Q with S₃ image on E[2], either sign and uniform k-subsets of all primes in [X,2X], k→∞ with k=X^{o(1)}, the full dimension sequence converges in total variation to the alternating nullity chain with parity weights (8). For the 431 curve and whenever an odd multiplicative prime has odd minimal discriminant valuation, (3) holds and full Selmer coranks zero and one each have density 1/2. Higher Mordell–Weil ranks have density zero without a converse.",
           "canonical_source": "arithmetic/HECKE_DYADIC_GOLDFELD.md",
           "checker": null,
           "artifact_hash": null,
@@ -171169,12 +171169,12 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Internal written proof. Truncate the first dimension, average at fixed height, then use absorption for the full path. No uniform error in growing height and no bounded-k claim.",
+          "verification_note": "Internal written argument by first-state truncation and absorption after fixed depth. No rate for the whole path and no bounded-k claim.",
           "dependency_coverage": "partial",
           "sources": [
             {
               "path": "arithmetic/HECKE_DYADIC_GOLDFELD.md",
-              "sha256": "498917156918847f62360db1267149f70e82ea65543eabbf48c02b6b8868c43b",
+              "sha256": "c81aea77e7d41aba988a0c7063e9093767c90faaaea2a442adb93941be49e5de",
               "locator": "Theorem (Selmer tower in one interval), (1)–(3), (8) and From finite histories to all levels"
             }
           ]
@@ -171183,7 +171183,7 @@
           "id": "ARITH-HECKE-DYADIC-GOLDFELD",
           "title": "Goldfeld densities and the two-primary Sha law in a single prime interval",
           "state": "proved",
-          "scope": "For the conductor-431 curve [1,−1,1,−9,−8] and every fixed rational S₃ curve with an odd multiplicative prime of odd minimal discriminant valuation, take either sign and a uniform product of k distinct primes in [X,2X] with k→∞ and k=o(√log X). Using the accepted pointwise converse, analytic and Mordell–Weil ranks simultaneously equal zero or one with respective densities 1/2 and 1/2, Sha is finite on a density-one set, and (3) gives the joint rank and doubled two-primary group law. Every fixed positive integral Mordell–Weil rank moment tends to 1/2. General S₃ curves use (8).",
+          "scope": "For fixed E/Q with S₃ image on E[2], either sign and uniform k-subsets of all primes in [X,2X], k→∞ with k=X^{o(1)}, using the pointwise low-corank converse, the two ranks simultaneously equal zero or one with respective densities w₀,w₁, Sha is finite on a density-one set, and (3) with (8) gives the joint rank and doubled two-primary group law. Every fixed positive real Mordell–Weil rank moment tends to w₁. Both weights are 1/2 at 431 and whenever an odd multiplicative prime has odd minimal discriminant valuation.",
           "canonical_source": "arithmetic/HECKE_DYADIC_GOLDFELD.md",
           "checker": null,
           "artifact_hash": null,
@@ -171193,13 +171193,229 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Internal written deduction using Theorem 1.1 at p=2 of the accepted external low-corank converse. Its retrospective proof review remains separate. No mean analytic rank estimate.",
+          "verification_note": "Uses the October pointwise converse, Theorem 1.1 at p=2, with its existing review status. The analytic tail needs an additional input.",
           "dependency_coverage": "partial",
           "sources": [
             {
               "path": "arithmetic/HECKE_DYADIC_GOLDFELD.md",
-              "sha256": "498917156918847f62360db1267149f70e82ea65543eabbf48c02b6b8868c43b",
-              "locator": "Corollary (Ranks and finite groups), The rank interpretation and Evidence and limits"
+              "sha256": "c81aea77e7d41aba988a0c7063e9093767c90faaaea2a442adb93941be49e5de",
+              "locator": "Corollary (Ranks and finite groups) and The rank interpretation"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-DYADIC-SELMER-TOWER-ERH",
+          "title": "Selmer towers up to k=o(√X/(log X)²) under Dedekind ERH",
+          "state": "proved",
+          "scope": "For fixed E/Q with S₃ image on E[2], either sign and uniform k-subsets of all primes in [X,2X], k→∞ with k=o(√X/(log X)²), assuming Dedekind ERH, the full dimension sequence converges in total variation to the alternating nullity chain with parity weights (8). For the 431 curve and whenever an odd multiplicative prime has odd minimal discriminant valuation, (3) holds and full Selmer coranks zero and one each have density 1/2. Higher Mordell–Weil ranks have density zero without a converse.",
+          "canonical_source": "arithmetic/HECKE_DYADIC_GOLDFELD.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument by first-state truncation and absorption after fixed depth. No rate for the whole path and no bounded-k claim.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_GOLDFELD.md",
+              "sha256": "c81aea77e7d41aba988a0c7063e9093767c90faaaea2a442adb93941be49e5de",
+              "locator": "Theorem (Selmer tower in one interval), (1)–(3), (8) and From finite histories to all levels"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-DYADIC-GOLDFELD-ERH",
+          "title": "Goldfeld densities in the wider ERH range",
+          "state": "proved",
+          "scope": "For fixed E/Q with S₃ image on E[2], either sign and uniform k-subsets of all primes in [X,2X], k→∞ with k=o(√X/(log X)²), assuming Dedekind ERH, using the pointwise low-corank converse, the two ranks simultaneously equal zero or one with respective densities w₀,w₁, Sha is finite on a density-one set, and (3) with (8) gives the joint rank and doubled two-primary group law. Every fixed positive real Mordell–Weil rank moment tends to w₁. Both weights are 1/2 at 431 and whenever an odd multiplicative prime has odd minimal discriminant valuation.",
+          "canonical_source": "arithmetic/HECKE_DYADIC_GOLDFELD.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Uses the October pointwise converse, Theorem 1.1 at p=2, with its existing review status. The analytic tail needs an additional input.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_GOLDFELD.md",
+              "sha256": "c81aea77e7d41aba988a0c7063e9093767c90faaaea2a442adb93941be49e5de",
+              "locator": "Corollary (Ranks and finite groups) and The rank interpretation"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-DYADIC-ANALYTIC-TAIL",
+          "title": "A uniform analytic rank tail in one prime interval",
+          "state": "proved",
+          "scope": "For a fixed rational elliptic curve, either sign and uniform k-subsets of [X,2X] primes, θ=limsup log k/log X<1/2, ρ=1/2−θ, the analytic rank tail is O(exp(−c y log y)) uniformly for y≥2 and feasible profiles, for each fixed c<ρ/2.",
+          "canonical_source": "arithmetic/HECKE_DYADIC_ZEROS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Use the exact nonsquare bound before summing a moment of order proportional to the tail threshold. No symmetric square or rank converse required.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
+              "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+              "locator": "Analytic rank tail (1), explicit formula (7) and A bound for growing orders"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-DYADIC-ANALYTIC-MOMENTS",
+          "title": "All positive real and exponential analytic rank moments",
+          "state": "proved",
+          "scope": "For fixed E/Q with S₃ image on E[2], either sign and uniform k-subsets of all primes in [X,2X], k→∞ and θ=limsup log k/log X<1/2, using (D), (E) and the low-corank converse, (2) holds. Every fixed positive real moment tends to w₁, equal to 1/2 in the balanced case including 431.",
+          "canonical_source": "arithmetic/HECKE_DYADIC_ZEROS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Truncate with (1) before taking the rank limit. The exponential transform converges locally uniformly.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
+              "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+              "locator": "Analytic Goldfeld moments (2) and the truncation following (7)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-DYADIC-LOW-ZEROS",
+          "title": "Katz–Sarnak densities of every fixed order for interval prime twists",
+          "state": "proved",
+          "scope": "For a fixed rational elliptic curve, either sign and uniform k-subsets of [X,2X] primes, θ=limsup log k/log X<1/2, ρ=1/2−θ, the ordered distinct pair-index densities after removing one forced central zero for odd sign agree at every fixed level with the orthogonal determinant (3) for coordinatewise even Schwartz tests of total Fourier support ≤ρ under (D), (E) and (S), uniformly over profiles and separately by sign. Fixed k is allowed.",
+          "canonical_source": "arithmetic/HECKE_DYADIC_ZEROS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Both signs and conductor scales. Transfer paired mixed moments to orthogonal trace moments, then invert on set partitions. No unrestricted microscopic limit.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
+              "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+              "locator": "Orthogonal densities (3), (4)–(11) and the closed support argument"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-DYADIC-ZERO-SIEVE",
+          "title": "Orthogonal densities by the large sieve for growing subsets",
+          "state": "proved",
+          "scope": "For a fixed rational elliptic curve, either sign and uniform k-subsets of [X,2X] primes, θ=limsup log k/log X<1/2, ρ=1/2−θ, k→∞, the ordered distinct pair-index densities after removing one forced central zero for odd sign agree at every fixed level with the orthogonal determinant (3) for coordinatewise even Schwartz tests of total Fourier support ≤(1−θ)/2 under (E) and (S), uniformly over profiles and separately by sign.",
+          "canonical_source": "arithmetic/HECKE_DYADIC_ZEROS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Average over squarefree kernels with two large sieves. This proof has no direct Dedekind ERH premise.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
+              "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+              "locator": "Removing the Dedekind input from the zero estimates, (12)–(13) replacing (10), (7)–(11)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-DYADIC-SUBPOWER-MOMENTS",
+          "title": "Analytic Goldfeld moments for subpower k with elliptic RH",
+          "state": "proved",
+          "scope": "For fixed E/Q with S₃ image on E[2], either sign and uniform k-subsets of all primes in [X,2X], k→∞ with k=X^{o(1)}, (2) holds using elliptic RH and the October converse. All positive real analytic rank moments tend to w₁, equal to 1/2 in the balanced case.",
+          "canonical_source": "arithmetic/HECKE_DYADIC_ZEROS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The separate subpower Selmer proof and the weaker tail suffice without a direct Dedekind ERH input.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
+              "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+              "locator": "A large sieve alternative for growing subsets, (2) and truncation"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-DYADIC-JOINT-ZEROS",
+          "title": "Low zeros with a specified initial Selmer sequence",
+          "state": "proved",
+          "scope": "For fixed E/Q with S₃ image on E[2], either sign and uniform k-subsets of all primes in [X,2X], k→∞ and θ<1/2, under (D), (E), (S), (3) holds weighted by any function bounded by one of the Selmer profile and d₁,…,d_{t+1}, at total support ≤(1/2−θ)/(3·2^{t−1}) for each fixed t≥1.",
+          "canonical_source": "arithmetic/HECKE_DYADIC_ZEROS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Square with the analytic weights in place, then use coefficient extraction only on the last bundle. Rank and Sha interpretations additionally require the pointwise converse.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
+              "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+              "locator": "Conditioning on Selmer dimensions, (14)–(15) and G(11)–G(15)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-DYADIC-MESOSCOPIC",
+          "title": "Mesoscopic Gaussian fluctuations independent of the full Selmer tower",
+          "state": "proved",
+          "scope": "For fixed E/Q with S₃ image on E[2], either sign and uniform k-subsets of all primes in [X,2X], k→∞ and θ<1/2, under (D), (E), (S), for H→∞ with H=o(2k log X) and fixed real even Schwartz tests, (16) tends jointly to a centered Gaussian of covariance (11) independent of the limiting dimension path.",
+          "canonical_source": "arithmetic/HECKE_DYADIC_ZEROS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Center by the individual log conductor. Every fixed product has total microscopic bandwidth tending to zero.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
+              "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+              "locator": "Mesoscopic fluctuations, (16) and the cutoff argument"
             }
           ]
         },
@@ -195127,8 +195343,20 @@
         {
           "node": "VERIFY-ARITH-HECKE-DYADIC-GOLDFELD",
           "kind": "verification",
-          "question": "Independently audit the one-interval S₃ twist law. Check the exceptional support count, the fixed local quotient, the row and split-block distributions, the comparison spaces in (11), cochain normalization in (15) and averaging before label restrictions in (16).",
+          "question": "Independently audit the one-interval Selmer tower in (U) and (D). Check (4b), the restricted rectangle and drift (7a), the comparisons (11)–(15) with products and the conditional exceptional-support estimate (16).",
           "source": "arithmetic/HECKE_DYADIC_GOLDFELD.md"
+        },
+        {
+          "node": "VERIFY-ARITH-HECKE-DYADIC-LOW-ZEROS",
+          "kind": "verification",
+          "question": "Independently check the two tail estimates, large sieve norm and threshold, paired zero convention, weighted squaring, final bundle character and mesoscopic cutoff.",
+          "source": "arithmetic/HECKE_DYADIC_ZEROS.md"
+        },
+        {
+          "node": "GAP-ARITH-HECKE-DYADIC-LOW-ZEROS-FULL",
+          "kind": "mathematical",
+          "question": "Does (3) hold for every coordinatewise even Schwartz test, for the two root signs of the 431 curve with k→∞ and k=X^{o(1)}?",
+          "source": "arithmetic/HECKE_DYADIC_ZEROS.md"
         }
       ],
       "scope_notes": [
@@ -195482,7 +195710,7 @@
         "For every finite real polynomial certificate in Wang v2 Proposition 7.1, the integrated cost on a concentric copy of scale t is 42t^9. The loss on E star is at least 6π/715, and at least (6π/715)(12/17)^(9/2) survives removing all dominant shapes and their reflections. These are method bounds. Internal written argument using six-slot symmetry and an explicit spherical integral. No optimality claim, independent review or formal verification.",
         "Every concentric chamber deletion of width u in [0,1] leaves a genuine joint sixth moment on all real shifts. With Wang v2 symmetry, trace, support and projection tests (P2)–(P3), a filtered positive representation allows the larger deficit 557223601558/27572864474169. Even all nonnegative sextics together with these tests cannot force 42. Whether they can improve on the polynomial ceiling 42−6π/715 remains open. Internal written proof with exact polynomial integration and a rational quadrature check. No zeta upper bound, independent replay, formal verification or external review.",
         "For the 431 twists with four transpositions and sole edge pq, the eighth law is conditional on short character sums and takes the q limit before the p limit. The common box and the full geometric law remain open. The unconditional common-box eighth laws use either one split place supplying both marks or a plane at two with a transposition edge and two three-cycles. With the plane at two and only eligible three-cycles, uniform subsets of a single interval give the full geometric law and rank-zero proportion tending to one when both the selected and omitted counts grow.",
-        "For all primes in one interval, the 431 twists of either sign have the full alternating Selmer law for k→∞ with k=o(√log X), including k=⌊log log X⌋. This gives balanced coranks without the converse. The pointwise low-corank converse gives both rank densities, finite Sha on a density-one set and mean Mordell–Weil rank 1/2.",
+        "For uniform products of k primes in one interval, k→∞, the 431 twists of either sign have the full alternating Selmer law for k=X^{o(1)} without RH, and for k=o(√X/(log X)²) under Dedekind ERH. The low-corank converse gives both rank densities. In the subpower range elliptic RH then gives every fixed positive analytic rank moment 1/2. With fixed symmetric-square nonvanishing, all fixed orthogonal densities hold up to total Fourier support 1/2. Joint Selmer and zero laws have separate support and input requirements.",
         "For every fixed (C13) cutoff and window, the pooled real remainder equals a signed Dirichlet moment (C20) or a second cusp sum (C22) up to a power saving. Conductors below T^(1/2−α) save a power for fixed 0<α<1/10. The exchanged cuspidal terms obey (C25). The one-sided sign (C14) remains open. Internal written reduction using the two cusp expansions, the full ternary polar term and even characters including induced ones. No lower bound on the retained sum or independent verification.",
         "For the retained conductor blocks H of (C10) or (C13), lift with J=max(X/Q,T/H). At cost Oη(T^η√(TH)) remove (C37), including n≪c, and the smooth union minᵢ ℓuᵢ≤J√(H/T) in (C30). On (C10) this also removes f≥T^0.64. The signed remainder (C38), the pooled sign and the lower constant 42 remain open. Internal proof by a large sieve and double Poisson summation with the original even conductor projection. Python 3.12.3 integer checks cover finite instances of (C28), (C30), (C31) and (C35) only. No independent review or formal verification.",
         "For the pooled (C13) weights, (C39) removes the lift for every J≥1 with the exact conductor projection. After pooling nonprincipal conductors, (C44) and (C46) reduce (C14) to the signed cosine sum (C48) with a power-saving error. The balanced range, the sign and the lower constant 42 remain open. Internal proof using Poisson summation, character fourth moments and Pascadi v1 (4.11). Python 3.12.3 integer checks cover 10,120 shift fibres and 6,898 centered Fourier transforms only. No independent review or formal verification.",
@@ -196047,7 +196275,9 @@
         "GAP-ARITH-HECKE-FOUR-OPTIMAL-BITS",
         "GAP-ARITH-HECKE-FOUR-EIGHTH",
         "GAP-ARITH-HECKE-FOUR-GEOMETRIC",
-        "VERIFY-ARITH-HECKE-DYADIC-GOLDFELD"
+        "VERIFY-ARITH-HECKE-DYADIC-GOLDFELD",
+        "VERIFY-ARITH-HECKE-DYADIC-LOW-ZEROS",
+        "GAP-ARITH-HECKE-DYADIC-LOW-ZEROS-FULL"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -521149,7 +521379,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DYADIC_GOLDFELD.md",
-            "sha256": "498917156918847f62360db1267149f70e82ea65543eabbf48c02b6b8868c43b",
+            "sha256": "c81aea77e7d41aba988a0c7063e9093767c90faaaea2a442adb93941be49e5de",
             "locator": "The first Selmer matrix, Mazur–Rubin Theorem 1.5, choice of A"
           }
         ]
@@ -521157,7 +521387,7 @@
       {
         "id": "ARITH-HECKE-DYADIC-SUPPORTS",
         "title": "Chebotarev estimates on a growing set of randomly drawn ramified primes",
-        "scope": "Fix a finite set of places Σ, a degree bound and k=o(√log X). Outside supports of probability O(X^(−1/2)) for ≤k+O(1) draws from interval primes with conditional point masses O(1/M), all Galois fields of bounded degree supported on Σ and those primes satisfy (4) simultaneously, with error O(exp(−c√log X)) in the interval mean for class functions bounded by one.",
+        "scope": "For k=X^{o(1)}, fixed Σ and bounded degree, all Galois fields supported on Σ and a good subset of ≤2k interval primes satisfy (4) simultaneously. Failure has probability O(X^(−1/2)) for conditional point masses O(1/M). On good frozen supports the product labels have the relative estimate (4b).",
         "kind": "claim",
         "status": "proved",
         "topic": "arithmetic",
@@ -521166,16 +521396,16 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DYADIC_GOLDFELD.md",
-            "sha256": "498917156918847f62360db1267149f70e82ea65543eabbf48c02b6b8868c43b",
-            "locator": "Lemma (Exceptional supports), (4) and the union bound by the exact number of moving ramified primes"
+            "sha256": "c81aea77e7d41aba988a0c7063e9093767c90faaaea2a442adb93941be49e5de",
+            "locator": "Exceptional supports in (U), (4)–(4b)"
           }
         ],
-        "assessment": "Count forbidden sets by their entire moving ramification. The exceptional probability is for the original sampling law."
+        "assessment": "Count bad fields by the entire moving support. Each label character uses only one quadratic extension."
       },
       {
         "id": "ARITH-HECKE-DYADIC-MATRIX",
         "title": "Alternating first matrix with a fixed local block for comparable primes",
-        "scope": "For a fixed rational S₃ curve and either sign, use uniform k-subsets of all primes in [X,2X], k tending to infinity with k=o(√log X). Conditional on each feasible residue and type profile with a three-cycle, (6) in uniform frames is within O(exp(−c√log X)) in total variation of uniform alternating with its fixed corner. The initial nullity has limiting law (8), and every fixed power is uniformly integrable. Odd minimal discriminant valuation at an odd multiplicative prime balances parity.",
+        "scope": "For fixed E/Q with S₃ image on E[2], either sign and uniform k-subsets of all primes in [X,2X], k→∞ with k=X^{o(1)}, in every feasible residue and type profile with ≥H auxiliary primes from (4a), all fixed positive powers of d₁ are uniformly integrable. With the active count tending to infinity d₁ approaches π conditioned on parity h+n. Averaging gives (8). For k=o(√log X), one auxiliary prime suffices for whole-matrix total variation error O(exp(−c√log X)) in uniform frames.",
         "kind": "claim",
         "status": "proved",
         "topic": "arithmetic",
@@ -521184,16 +521414,16 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DYADIC_GOLDFELD.md",
-            "sha256": "498917156918847f62360db1267149f70e82ea65543eabbf48c02b6b8868c43b",
-            "locator": "The first Selmer matrix, (5)–(8), including the Lemma (First matrix at fixed profile) and the kernel coupling"
+            "sha256": "c81aea77e7d41aba988a0c7063e9093767c90faaaea2a442adb93941be49e5de",
+            "locator": "First matrix at fixed profile, (4b), (5)–(8), in particular the drift in (7a)"
           }
         ],
-        "assessment": "Use the reduced local quadratic spaces at the fixed places. A rectangle character tests at most two sums, and a single auxiliary prime randomizes all split blocks."
+        "assessment": "Replace internal split bits with relative control. Bound the radical by (7a) and couple only the final fixed number of blocks."
       },
       {
         "id": "ARITH-HECKE-DYADIC-HIGHER-FORMS",
         "title": "Higher Cassels–Tate forms averaged over moving Selmer spaces",
-        "scope": "For a fixed rational S₃ curve, k→∞ and k=o(√log X), fix t≥1 and R. In any feasible profile containing t three-cycles, (10) allows cell-dependent histories and nonzero wedges at height t, restricted to first dimension ≤R. The signed history indicator averaged over both frozen primes and completions is O_{E,R,t}(exp(−c√log X)).",
+        "scope": "For fixed E/Q with S₃ image on E[2], either sign and uniform k-subsets of all primes in [X,2X], k→∞ with k=X^{o(1)}, at fixed R,t in every profile with at least tH auxiliaries, the signed height-t history test at d₁≤R with cell-dependent coefficients averages to o(1) over frozen primes and completions, with t labels of bundle products.",
         "kind": "claim",
         "status": "proved",
         "topic": "arithmetic",
@@ -521202,16 +521432,16 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DYADIC_GOLDFELD.md",
-            "sha256": "498917156918847f62360db1267149f70e82ea65543eabbf48c02b6b8868c43b",
-            "locator": "Lemma (Uniform higher forms after averaging), (9)–(16), comparison isogeny, reference prime and restoring the sampling law"
+            "sha256": "c81aea77e7d41aba988a0c7063e9093767c90faaaea2a442adb93941be49e5de",
+            "locator": "Uniform higher forms after averaging, (9)–(16), last bundle and conditional support count"
           }
         ],
-        "assessment": "Match the alternatives separately at every frozen prime. Bound all comparison spaces by 2^d R. Extend the last test to formal alternating forms and expand the label before applying (4). Absolute error only."
+        "assessment": "Use one Weil restriction per product. The commutator flips each odd Fourier character at every prime of the last product. Control repeats after label conditioning. In (16) split forbidden supports at H/2."
       },
       {
         "id": "VERIFY-ARITH-HECKE-DYADIC-GOLDFELD",
         "title": "Review the one-interval Selmer tower and rank densities",
-        "scope": "Independently audit the one-interval S₃ twist law. Check the exceptional support count, the fixed local quotient, the row and split-block distributions, the comparison spaces in (11), cochain normalization in (15) and averaging before label restrictions in (16).",
+        "scope": "Independently audit the one-interval Selmer tower in (U) and (D). Check (4b), the restricted rectangle and drift (7a), the comparisons (11)–(15) with products and the conditional exceptional-support estimate (16).",
         "topic": "arithmetic",
         "kind": "gap",
         "origin": "internal",
@@ -521220,13 +521450,257 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DYADIC_GOLDFELD.md",
-            "sha256": "498917156918847f62360db1267149f70e82ea65543eabbf48c02b6b8868c43b",
+            "sha256": "c81aea77e7d41aba988a0c7063e9093767c90faaaea2a442adb93941be49e5de",
             "locator": "Evidence and limits"
           }
         ],
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
-        "next_action": "Check the finite-history argument for each fixed depth and cutoff before the two limits, then verify the separate application of the pointwise converse."
+        "next_action": "Check the two sizes of forbidden support after conditioning, local coboundaries at common primes, and the final finite-history limits in each range."
+      },
+      {
+        "id": "ARITH-HECKE-DYADIC-SUPPORTS-ERH",
+        "title": "Counting all supported bounded-degree fields under Dedekind ERH",
+        "scope": "In range (D) for ≤2k interval primes, (4) has error O((k+1)log² X/√X) for every support, with product label control (4b).",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_DYADIC_GOLDFELD.md",
+            "sha256": "c81aea77e7d41aba988a0c7063e9093767c90faaaea2a442adb93941be49e5de",
+            "locator": "Uniform estimate in (D) and Products with prescribed signs, (4a)–(4b)"
+          }
+        ],
+        "assessment": "Apply the unramified class estimate, with the discriminant bounded by the local different."
+      },
+      {
+        "id": "ARITH-HECKE-DYADIC-MATRIX-ERH",
+        "title": "First nullity for the wider ERH range",
+        "scope": "For fixed E/Q with S₃ image on E[2], either sign and uniform k-subsets of all primes in [X,2X], k→∞ with k=o(√X/(log X)²), assuming Dedekind ERH, in every feasible residue and type profile with ≥H auxiliary primes from (4a), all fixed positive powers of d₁ are uniformly integrable. With the active count tending to infinity d₁ approaches π conditioned on parity h+n. Averaging gives (8).",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_DYADIC_GOLDFELD.md",
+            "sha256": "c81aea77e7d41aba988a0c7063e9093767c90faaaea2a442adb93941be49e5de",
+            "locator": "First matrix at fixed profile, (4b), (5)–(8), in particular the drift in (7a)"
+          }
+        ],
+        "assessment": "Replace internal split bits with relative control. Bound the radical by (7a) and couple only the final fixed number of blocks."
+      },
+      {
+        "id": "ARITH-HECKE-DYADIC-HIGHER-FORMS-ERH",
+        "title": "Higher forms for the wider ERH range",
+        "scope": "For fixed E/Q with S₃ image on E[2], either sign and uniform k-subsets of all primes in [X,2X], k→∞ with k=o(√X/(log X)²), assuming Dedekind ERH, at fixed R,t in every profile with at least tH auxiliaries, the signed height-t history test at d₁≤R with cell-dependent coefficients averages to o(1) over frozen primes and completions, with t labels of bundle products.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_DYADIC_GOLDFELD.md",
+            "sha256": "c81aea77e7d41aba988a0c7063e9093767c90faaaea2a442adb93941be49e5de",
+            "locator": "Uniform higher forms after averaging, (9)–(16), last bundle and conditional support count"
+          }
+        ],
+        "assessment": "Use one Weil restriction per product. The commutator flips each odd Fourier character at every prime of the last product. Control repeats after label conditioning."
+      },
+      {
+        "id": "EXT-ARITH-OPENAI-ELLIPTIC-RH",
+        "title": "Completed zeros of rational elliptic twists",
+        "scope": "OpenAI, 19 December 2026, 0364b3e06d1c, Theorem 1.1. Every zero of the completion of every elliptic curve over Q has real part one. Apply afresh to each rational twist.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
+            "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+            "locator": "Inputs (E) and (7), including Lemma 11.13 for the order bound"
+          }
+        ],
+        "assumptions": [
+          "Elliptic RH (OpenAI, 19 December 2026, Theorem 1.1)"
+        ]
+      },
+      {
+        "id": "EXT-ARITH-FIXED-SYMMETRIC-SQUARE-ONE",
+        "title": "Fixed symmetric square at the unitary point one",
+        "scope": "The fixed rational elliptic curve has L(Sym² E,u+1) holomorphic and nonzero at u=1, including CM. OpenAI, 0364b3e06d1c, Definition 1.2 and Theorem 1.3, p. 2 with m=2.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
+            "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+            "locator": "Inputs (S) and The diagonal and the orthogonal kernels"
+          }
+        ],
+        "assumptions": [
+          "Fixed Sym² nonvanishing at unitary one (OpenAI, 19 December 2026, Theorem 1.3)"
+        ]
+      },
+      {
+        "id": "EXT-ARITH-HEATH-BROWN-REAL-LARGE-SIEVES",
+        "title": "Two large sieves for primitive characters",
+        "scope": "Heath-Brown (1995), (3) and Corollary 2. Over primitive characters of conductor ≤Q use the ordinary Q²+N bound with squared norm. Over real primitive characters use (QN)^ε(Q+N) times the absolute square-pair norm, including nonsquarefree indices.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
+            "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+            "locator": "A large sieve alternative for growing subsets, (12)–(13)"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-HUGHES-RUDNICK-ORTHOGONAL",
+        "title": "Orthogonal trace moments and angle kernels",
+        "scope": "Hughes–Rudnick, math/0206289v1, Theorem 3(ii) for joint SO(N) trace moments of total index ≤N−1, (1) and Table 1 for the even and odd Haar angle kernels.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
+            "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+            "locator": "The diagonal and the orthogonal kernels, comparison following (11)"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-DESJARDINS-GOOD-TWIST-SIGN",
+        "title": "Root sign at a newly ramified good prime",
+        "scope": "Desjardins, arXiv:1801.05262v2, Propositions 3.1 and 3.3, proof 2(a). At a good prime q≥5 appearing once in a squarefree twist the new local sign is (−1/q).",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
+            "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+            "locator": "A character average without replacement, local signs at (4)"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HECKE-DYADIC-SUBSET-CHARACTERS",
+        "title": "Character cancellation for sampling without replacement",
+        "scope": "For a fixed rational elliptic curve, either sign and uniform k-subsets of [X,2X] primes, θ=limsup log k/log X<1/2, ρ=1/2−θ, the elementary symmetric bound (5) gives (6) for nonsquares m≤exp(O(k log X)) supported off Σ, uniformly over feasible fixed-field profiles.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
+            "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+            "locator": "Subset cancellation and (5)–(6)"
+          }
+        ],
+        "assessment": "The coefficient bound is elementary. The cell bias uses bounded-degree Chebotarev with log discriminant O(k log X)."
+      },
+      {
+        "id": "ARITH-HECKE-DYADIC-SIEVE-TAIL",
+        "title": "Analytic rank tails by the quadratic large sieve",
+        "scope": "For a fixed rational elliptic curve, either sign and uniform k-subsets of [X,2X] primes, θ=limsup log k/log X<1/2, ρ=1/2−θ, k→∞, the analytic rank tail is O(exp(−c y log y)) uniformly for y≥2 and feasible profiles, for each fixed c<ρ/4 under (E) alone.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
+            "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+            "locator": "A large sieve alternative for growing subsets, (12)–(13) and growing-order estimate"
+          }
+        ],
+        "assessment": "Repeated prime products require the square-pair norm. Keep the sieve exponent fixed."
+      },
+      {
+        "id": "ARITH-HECKE-DYADIC-POWER-MOMENTS-BSD",
+        "title": "Alternative transfer of power moments from rank equality",
+        "scope": "For fixed E/Q with S₃ image on E[2], either sign and uniform k-subsets of all primes in [X,2X], k→∞ with k=o(√X/(log X)²), assuming Dedekind ERH, and assuming the separate December rank equality, every fixed positive analytic rank power has mean tending to w₁.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
+            "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+            "locator": "A bound for growing orders, separate power-moment argument"
+          }
+        ],
+        "assessment": "Only this alternative route imports rank equality in high corank."
+      },
+      {
+        "id": "VERIFY-ARITH-HECKE-DYADIC-LOW-ZEROS",
+        "title": "Review the interval analytic moments and joint densities",
+        "scope": "Independently check the two tail estimates, large sieve norm and threshold, paired zero convention, weighted squaring, final bundle character and mesoscopic cutoff.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
+            "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+            "locator": "Evidence and limits"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Audit (6), (7), (10)–(16) and their precise support and normalization, including the separate external inputs."
+      },
+      {
+        "id": "GAP-ARITH-HECKE-DYADIC-LOW-ZEROS-FULL",
+        "title": "Unrestricted microscopic densities in one interval",
+        "scope": "Does (3) hold for every coordinatewise even Schwartz test, for the two root signs of the 431 curve with k→∞ and k=X^{o(1)}?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
+            "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+            "locator": "Orthogonal densities (3) and Evidence and limits"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "stronger_theorem",
+        "next_action": "Control nonsquares past total support 1/2 without taking absolute values term by term. Beyond support one the Haar moment calculation also changes."
       },
       {
         "id": "SRC-HECKE-SEL-RELATIVE-ORTHOGONALITY",
@@ -885599,10 +886073,10 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_DYADIC_GOLDFELD.md",
-          "sha256": "498917156918847f62360db1267149f70e82ea65543eabbf48c02b6b8868c43b",
-          "locator": "Lemma (Exceptional supports), (4) and the union bound by the exact number of moving ramified primes"
+          "sha256": "c81aea77e7d41aba988a0c7063e9093767c90faaaea2a442adb93941be49e5de",
+          "locator": "Exceptional supports in (U), (4)–(4b)"
         },
-        "assessment": "Count forbidden sets by their entire moving ramification. The exceptional probability is for the original sampling law."
+        "assessment": "Count bad fields by the entire moving support. Each label character uses only one quadratic extension."
       },
       {
         "id": "RULE-ARITH-HECKE-DYADIC-MATRIX",
@@ -885621,10 +886095,10 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_DYADIC_GOLDFELD.md",
-          "sha256": "498917156918847f62360db1267149f70e82ea65543eabbf48c02b6b8868c43b",
-          "locator": "The first Selmer matrix, (5)–(8), including the Lemma (First matrix at fixed profile) and the kernel coupling"
+          "sha256": "c81aea77e7d41aba988a0c7063e9093767c90faaaea2a442adb93941be49e5de",
+          "locator": "First matrix at fixed profile, (4b), (5)–(8), in particular the drift in (7a)"
         },
-        "assessment": "Use the reduced local quadratic spaces at the fixed places. A rectangle character tests at most two sums, and a single auxiliary prime randomizes all split blocks."
+        "assessment": "Replace internal split bits with relative control. Bound the radical by (7a) and couple only the final fixed number of blocks."
       },
       {
         "id": "RULE-ARITH-HECKE-DYADIC-HIGHER-FORMS",
@@ -885646,10 +886120,10 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_DYADIC_GOLDFELD.md",
-          "sha256": "498917156918847f62360db1267149f70e82ea65543eabbf48c02b6b8868c43b",
-          "locator": "Lemma (Uniform higher forms after averaging), (9)–(16), comparison isogeny, reference prime and restoring the sampling law"
+          "sha256": "c81aea77e7d41aba988a0c7063e9093767c90faaaea2a442adb93941be49e5de",
+          "locator": "Uniform higher forms after averaging, (9)–(16), last bundle and conditional support count"
         },
-        "assessment": "Match the alternatives separately at every frozen prime. Bound all comparison spaces by 2^d R. Extend the last test to formal alternating forms and expand the label before applying (4). Absolute error only."
+        "assessment": "Use one Weil restriction per product. The commutator flips each odd Fourier character at every prime of the last product. Control repeats after label conditioning. In (16) split forbidden supports at H/2."
       },
       {
         "id": "RULE-ARITH-HECKE-DYADIC-SELMER-TOWER",
@@ -885663,10 +886137,10 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_DYADIC_GOLDFELD.md",
-          "sha256": "498917156918847f62360db1267149f70e82ea65543eabbf48c02b6b8868c43b",
+          "sha256": "c81aea77e7d41aba988a0c7063e9093767c90faaaea2a442adb93941be49e5de",
           "locator": "Theorem (Selmer tower in one interval), (1)–(3), (8) and From finite histories to all levels"
         },
-        "assessment": "Internal written proof. Truncate the first dimension, average at fixed height, then use absorption for the full path. No uniform error in growing height and no bounded-k claim."
+        "assessment": "Internal written argument by first-state truncation and absorption after fixed depth. No rate for the whole path and no bounded-k claim."
       },
       {
         "id": "RULE-ARITH-HECKE-DYADIC-GOLDFELD",
@@ -885680,10 +886154,284 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_DYADIC_GOLDFELD.md",
-          "sha256": "498917156918847f62360db1267149f70e82ea65543eabbf48c02b6b8868c43b",
-          "locator": "Corollary (Ranks and finite groups), The rank interpretation and Evidence and limits"
+          "sha256": "c81aea77e7d41aba988a0c7063e9093767c90faaaea2a442adb93941be49e5de",
+          "locator": "Corollary (Ranks and finite groups) and The rank interpretation"
         },
-        "assessment": "Internal written deduction using Theorem 1.1 at p=2 of the accepted external low-corank converse. Its retrospective proof review remains separate. No mean analytic rank estimate."
+        "assessment": "Uses the October pointwise converse, Theorem 1.1 at p=2, with its existing review status. The analytic tail needs an additional input."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-DYADIC-SUPPORTS-ERH",
+        "premises": [
+          "EXT-CM-OAI-DEDEKIND-ERH",
+          "EXT-COMB-GRENIE-MOLTENI-CHEBOTAREV"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-SUPPORTS-ERH",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_GOLDFELD.md",
+          "sha256": "c81aea77e7d41aba988a0c7063e9093767c90faaaea2a442adb93941be49e5de",
+          "locator": "Uniform estimate in (D) and Products with prescribed signs, (4a)–(4b)"
+        },
+        "assessment": "Apply the unramified class estimate, with the discriminant bounded by the local different.",
+        "assumptions": [
+          "Dedekind ERH (OpenAI, 11 December 2026, Theorem 1.1)"
+        ]
+      },
+      {
+        "id": "RULE-ARITH-HECKE-DYADIC-MATRIX-ERH",
+        "premises": [
+          "ARITH-HECKE-DYADIC-SUPPORTS-ERH",
+          "EXT-ARITH-MAZUR-RUBIN-ZERO-TWIST",
+          "EXT-ARITH-MAZUR-RUBIN-STRICT-RELAXED-TWO-SELMER-DIMENSION",
+          "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+          "EXT-HECKE-SHA-TWIST-LINES",
+          "EXT-HECKE-RADO-UNCHANGED-PLACES",
+          "EXT-HECKE-SPLIT-KUMMER",
+          "EXT-HECKE-TRANSPOSE-EVALUATIONS"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-MATRIX-ERH",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_GOLDFELD.md",
+          "sha256": "c81aea77e7d41aba988a0c7063e9093767c90faaaea2a442adb93941be49e5de",
+          "locator": "First matrix at fixed profile, (4b), (5)–(8), in particular the drift in (7a)"
+        },
+        "assessment": "Replace internal split bits with relative control. Bound the radical by (7a) and couple only the final fixed number of blocks."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-DYADIC-HIGHER-FORMS-ERH",
+        "premises": [
+          "ARITH-HECKE-DYADIC-SUPPORTS-ERH",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-CT-SUM-INTERSECTION",
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "EXT-HECKE-VISIBILITY-LOCAL-DUALITY",
+          "EXT-HECKE-GOOD-REDUCTION-KUMMER",
+          "EXT-HECKE-HALVING-BRAUER",
+          "EXT-HECKE-MORGAN-PRIME-TWIST",
+          "SRC-HECKE-SEL-WEIL-PAIR",
+          "SRC-HECKE-SEL-WEDGE-COMMUTATORS",
+          "SRC-HECKE-SEL-TRIPLE-COMMUTATOR"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-HIGHER-FORMS-ERH",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_GOLDFELD.md",
+          "sha256": "c81aea77e7d41aba988a0c7063e9093767c90faaaea2a442adb93941be49e5de",
+          "locator": "Uniform higher forms after averaging, (9)–(16), last bundle and conditional support count"
+        },
+        "assessment": "Use one Weil restriction per product. The commutator flips each odd Fourier character at every prime of the last product. Control repeats after label conditioning."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-DYADIC-SELMER-TOWER-ERH",
+        "premises": [
+          "ARITH-HECKE-DYADIC-MATRIX-ERH",
+          "ARITH-HECKE-DYADIC-HIGHER-FORMS-ERH",
+          "EXT-HECKE-FOUR-SELMER-RADICAL"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-SELMER-TOWER-ERH",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_GOLDFELD.md",
+          "sha256": "c81aea77e7d41aba988a0c7063e9093767c90faaaea2a442adb93941be49e5de",
+          "locator": "Theorem (Selmer tower in one interval), (1)–(3), (8) and From finite histories to all levels"
+        },
+        "assessment": "Internal written argument by first-state truncation and absorption after fixed depth. No rate for the whole path and no bounded-k claim."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-DYADIC-GOLDFELD-ERH",
+        "premises": [
+          "ARITH-HECKE-DYADIC-SELMER-TOWER-ERH",
+          "ARITH-HECKE-DYADIC-MATRIX-ERH",
+          "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-GOLDFELD-ERH",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_GOLDFELD.md",
+          "sha256": "c81aea77e7d41aba988a0c7063e9093767c90faaaea2a442adb93941be49e5de",
+          "locator": "Corollary (Ranks and finite groups) and The rank interpretation"
+        },
+        "assessment": "Uses the October pointwise converse, Theorem 1.1 at p=2, with its existing review status. The analytic tail needs an additional input."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-DYADIC-SUBSET-CHARACTERS",
+        "premises": [
+          "EXT-COMB-GRENIE-MOLTENI-CHEBOTAREV",
+          "EXT-CM-OAI-DEDEKIND-ERH"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-SUBSET-CHARACTERS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
+          "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+          "locator": "Subset cancellation and (5)–(6)"
+        },
+        "assessment": "The coefficient bound is elementary. The cell bias uses bounded-degree Chebotarev with log discriminant O(k log X).",
+        "assumptions": [
+          "Dedekind ERH (OpenAI, 11 December 2026, Theorem 1.1)"
+        ]
+      },
+      {
+        "id": "RULE-ARITH-HECKE-DYADIC-ANALYTIC-TAIL",
+        "premises": [
+          "ARITH-HECKE-DYADIC-SUBSET-CHARACTERS",
+          "EXT-ARITH-OPENAI-ELLIPTIC-RH"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-ANALYTIC-TAIL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
+          "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+          "locator": "Analytic rank tail (1), explicit formula (7) and A bound for growing orders"
+        },
+        "assessment": "Use the exact nonsquare bound before summing a moment of order proportional to the tail threshold. No symmetric square or rank converse required."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-DYADIC-ANALYTIC-MOMENTS",
+        "premises": [
+          "ARITH-HECKE-DYADIC-ANALYTIC-TAIL",
+          "ARITH-HECKE-DYADIC-GOLDFELD-ERH"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-ANALYTIC-MOMENTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
+          "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+          "locator": "Analytic Goldfeld moments (2) and the truncation following (7)"
+        },
+        "assessment": "Truncate with (1) before taking the rank limit. The exponential transform converges locally uniformly."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-DYADIC-LOW-ZEROS",
+        "premises": [
+          "ARITH-HECKE-DYADIC-SUBSET-CHARACTERS",
+          "EXT-ARITH-OPENAI-ELLIPTIC-RH",
+          "EXT-ARITH-FIXED-SYMMETRIC-SQUARE-ONE",
+          "EXT-ARITH-HUGHES-RUDNICK-ORTHOGONAL",
+          "EXT-ARITH-DESJARDINS-GOOD-TWIST-SIGN"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-LOW-ZEROS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
+          "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+          "locator": "Orthogonal densities (3), (4)–(11) and the closed support argument"
+        },
+        "assessment": "Both signs and conductor scales. Transfer paired mixed moments to orthogonal trace moments, then invert on set partitions. No unrestricted microscopic limit."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-DYADIC-SIEVE-TAIL",
+        "premises": [
+          "EXT-ARITH-HEATH-BROWN-REAL-LARGE-SIEVES",
+          "EXT-ARITH-OPENAI-ELLIPTIC-RH"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-SIEVE-TAIL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
+          "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+          "locator": "A large sieve alternative for growing subsets, (12)–(13) and growing-order estimate"
+        },
+        "assessment": "Repeated prime products require the square-pair norm. Keep the sieve exponent fixed."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-DYADIC-ZERO-SIEVE",
+        "premises": [
+          "EXT-ARITH-HEATH-BROWN-REAL-LARGE-SIEVES",
+          "EXT-ARITH-OPENAI-ELLIPTIC-RH",
+          "EXT-ARITH-FIXED-SYMMETRIC-SQUARE-ONE",
+          "EXT-ARITH-HUGHES-RUDNICK-ORTHOGONAL",
+          "EXT-ARITH-DESJARDINS-GOOD-TWIST-SIGN"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-ZERO-SIEVE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
+          "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+          "locator": "Removing the Dedekind input from the zero estimates, (12)–(13) replacing (10), (7)–(11)"
+        },
+        "assessment": "Average over squarefree kernels with two large sieves. This proof has no direct Dedekind ERH premise."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-DYADIC-SUBPOWER-MOMENTS",
+        "premises": [
+          "ARITH-HECKE-DYADIC-SIEVE-TAIL",
+          "ARITH-HECKE-DYADIC-GOLDFELD"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-SUBPOWER-MOMENTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
+          "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+          "locator": "A large sieve alternative for growing subsets, (2) and truncation"
+        },
+        "assessment": "The separate subpower Selmer proof and the weaker tail suffice without a direct Dedekind ERH input."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-DYADIC-POWER-MOMENTS-BSD",
+        "premises": [
+          "ARITH-HECKE-DYADIC-GOLDFELD-ERH",
+          "EXT-ARITH-OPENAI-ELLIPTIC-RANK"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-POWER-MOMENTS-BSD",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
+          "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+          "locator": "A bound for growing orders, separate power-moment argument"
+        },
+        "assessment": "Only this alternative route imports rank equality in high corank.",
+        "assumptions": [
+          "All-rank equality (OpenAI, 19 December 2026, Theorem 1.1)"
+        ]
+      },
+      {
+        "id": "RULE-ARITH-HECKE-DYADIC-JOINT-ZEROS",
+        "premises": [
+          "ARITH-HECKE-DYADIC-LOW-ZEROS",
+          "ARITH-HECKE-DYADIC-MATRIX-ERH",
+          "ARITH-HECKE-DYADIC-HIGHER-FORMS-ERH",
+          "ARITH-HECKE-DYADIC-SELMER-TOWER-ERH"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-JOINT-ZEROS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
+          "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+          "locator": "Conditioning on Selmer dimensions, (14)–(15) and G(11)–G(15)"
+        },
+        "assessment": "Square with the analytic weights in place, then use coefficient extraction only on the last bundle. Rank and Sha interpretations additionally require the pointwise converse."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-DYADIC-MESOSCOPIC",
+        "premises": [
+          "ARITH-HECKE-DYADIC-JOINT-ZEROS",
+          "ARITH-HECKE-DYADIC-SELMER-TOWER-ERH"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-MESOSCOPIC",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
+          "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+          "locator": "Mesoscopic fluctuations, (16) and the cutoff argument"
+        },
+        "assessment": "Center by the individual log conductor. Every fixed product has total microscopic bandwidth tending to zero."
       },
       {
         "id": "RULE-ARITH-HECKE-FOUR-JOINT",
@@ -938621,7 +939369,9 @@
             "doi": "10.4064/aa-72-3-235-275"
           },
           "urls": [
-            "https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/72/3/108575/a-mean-value-estimate-for-real-character-sums"
+            "https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/72/3/108575/a-mean-value-estimate-for-real-character-sums",
+            "https://matwbn.icm.edu.pl/ksiazki/aa/aa72/aa7234.pdf#page=1",
+            "https://matwbn.icm.edu.pl/ksiazki/aa/aa72/aa7234.pdf#page=4"
           ],
           "local_sources": [],
           "uses": [
@@ -938630,11 +939380,21 @@
               "locator": "Cited URL at line497; Citation identity mapping only; this use adds no theorem-application review or mathematical premise.",
               "role": "context",
               "nodes": []
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
+              "locator": "(3) and Corollary 2, pp. 235, 238, proof §9 for (13)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HEATH-BROWN-REAL-LARGE-SIEVES",
+                "ARITH-HECKE-DYADIC-ZERO-SIEVE",
+                "ARITH-HECKE-DYADIC-SIEVE-TAIL"
+              ]
             }
           ],
-          "verification": "citation_only",
+          "verification": "source_read",
           "title_status": "source_title",
-          "verification_basis": "Actual primary IMPAN publisher title/author/journal/pages/DOI metadata inspected. Citation identity only; no theorem1 proof or application review."
+          "verification_basis": "Read (3), Corollary 2 and its reduction in §9 for the interval-twist application. The earlier Goldbach use remains context only."
         },
         {
           "id": "EXT-ARITH-CONTEXT-HEATH-BROWN-CUBIC-PRIMES-2001",
@@ -986636,6 +987396,16 @@
               "nodes": [
                 "ARITH-HECKE-DYADIC-GOLDFELD"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
+              "locator": "Theorem 1.1, p. 3 for (2) and the group interpretation of (14)",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-ANALYTIC-MOMENTS",
+                "ARITH-HECKE-DYADIC-SUBPOWER-MOMENTS",
+                "ARITH-HECKE-DYADIC-JOINT-ZEROS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -999054,7 +999824,8 @@
           "citation": "OpenAI, revision 0a7d702ba75db81ba09de7600adeefcd637588c1, Theorem 1.1 and Corollary 1.2.",
           "urls": [
             "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf",
-            "https://github.com/openai/math/blob/main/history.md"
+            "https://github.com/openai/math/blob/main/history.md",
+            "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/build/main.tex#L104-L107"
           ],
           "verification": "source_read",
           "resource_type": "paper",
@@ -999121,6 +999892,24 @@
                 "EXT-CM-OAI-DEDEKIND-ERH",
                 "ARITH-HECKE-FOUR-LINEAR-BITS",
                 "ARITH-HECKE-FOUR-BIT-LOWER-BOUNDS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_GOLDFELD.md",
+              "locator": "Theorem 1.1 at 0a7d702ba75d for varying bounded-degree fields",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CM-OAI-DEDEKIND-ERH",
+                "ARITH-HECKE-DYADIC-SUPPORTS-ERH"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
+              "locator": "Theorem 1.1 at 0a7d702ba75d for varying bounded-degree fields",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CM-OAI-DEDEKIND-ERH",
+                "ARITH-HECKE-DYADIC-SUBSET-CHARACTERS"
               ]
             }
           ]
@@ -1017649,7 +1018438,8 @@
           "citation": "Loïc Grenié and Giuseppe Molteni, Journal of Number Theory 200 (2019), 441–485, DOI 10.1016/j.jnt.2018.12.005.",
           "urls": [
             "https://sites.unimi.it/molteni/research/papers-pdf/44-molteni-An_explicit_Chebotarev_density_theorem_under_GRH.pdf#page=3",
-            "https://arxiv.org/pdf/1709.07609"
+            "https://arxiv.org/pdf/1709.07609",
+            "https://arxiv.org/pdf/1709.07609v3#page=3"
           ],
           "local_sources": [],
           "verification": "source_read",
@@ -1017681,6 +1018471,24 @@
               "nodes": [
                 "EXT-COMB-GRENIE-MOLTENI-CHEBOTAREV",
                 "ARITH-HECKE-FOUR-LINEAR-BITS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_GOLDFELD.md",
+              "locator": "Corollary 1.2, second inequality at both interval endpoints",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-COMB-GRENIE-MOLTENI-CHEBOTAREV",
+                "ARITH-HECKE-DYADIC-SUPPORTS-ERH"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
+              "locator": "Corollary 1.2, second inequality at both interval endpoints",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-COMB-GRENIE-MOLTENI-CHEBOTAREV",
+                "ARITH-HECKE-DYADIC-SUBSET-CHARACTERS"
               ]
             }
           ]
@@ -1018480,6 +1019288,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-PRIME-ZERO-COEFFICIENT"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
+              "locator": "Theorem 1.1 in the separate power-moment route",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-POWER-MOMENTS-BSD"
               ]
             }
           ]
@@ -1043485,6 +1044301,94 @@
           "resource_type": "preprint",
           "verification": "source_read",
           "verification_basis": "Read the prime-modulus smooth transform and the unit Kloosterman specialization. Equation (C35) supplies the direct proof with arbitrary modulus and gcd."
+        },
+        {
+          "id": "REF-ARITH-OPENAI-ELLIPTIC-RH",
+          "title": "The Riemann hypothesis for elliptic curves over Q and their symmetric powers",
+          "citation": "OpenAI, 19 December 2026, openai/math 0364b3e06d1c3b91010358658966a9ae79491f15.",
+          "urls": [
+            "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/The-Riemann-hypothesis-for-elliptic-curves-over-Q-and-their-symmetric-powers-December-19-2026/paper.pdf"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Statement and application scope inspected. No independent proof replay.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
+              "locator": "Printed Theorem 1.1, Definition 1.2 and Theorem 1.3, pp. 1–2. Proof of Lemma 11.13, p. 973 for the completion growth bound.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-OPENAI-ELLIPTIC-RH",
+                "EXT-ARITH-FIXED-SYMMETRIC-SQUARE-ONE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HUGHES-RUDNICK-ORTHOGONAL",
+          "title": "Mock-Gaussian behaviour for linear statistics of classical compact groups",
+          "citation": "C. P. Hughes and Z. Rudnick, arXiv:math/0206289v1.",
+          "urls": [
+            "https://arxiv.org/pdf/math/0206289v1#page=4",
+            "https://arxiv.org/pdf/math/0206289v1#page=6"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Statement and application scope inspected. No independent proof replay.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
+              "locator": "Theorem 3(ii), equation (1) and Table 1 for both SO parities",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-HUGHES-RUDNICK-ORTHOGONAL",
+                "ARITH-HECKE-DYADIC-LOW-ZEROS",
+                "ARITH-HECKE-DYADIC-ZERO-SIEVE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-DESJARDINS-ROOT-TWISTS",
+          "title": "Root number of twists of an elliptic curve",
+          "citation": "J. Desjardins, arXiv:1801.05262v2.",
+          "urls": [
+            "https://arxiv.org/pdf/1801.05262v2#page=7"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Statement and application scope inspected. No independent proof replay.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
+              "locator": "Propositions 3.1 and 3.3, proof 2(a), twist at good q≥5",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-DESJARDINS-GOOD-TWIST-SIGN"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-WONG-RANK-MOMENTS",
+          "title": "Moments of the rank of elliptic curves",
+          "citation": "S. Wong, arXiv:math/0303369v1.",
+          "urls": [
+            "https://arxiv.org/pdf/math/0303369v1#page=2"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Statement and application scope inspected. No independent proof replay.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
+              "locator": "Main Theorem, pp. 2–3 and §2 for smooth height weighting and positivity",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-ANALYTIC-TAIL"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1056093,7 +1056997,7 @@
           "relation": "comparison_only",
           "application": "Use the first equilibrium and the higher alternating transitions as comparison laws. In a single interval the varying-degree problem is handled by characters of individual blocks and labels.",
           "novelty_limit": "The equilibrium and transition probabilities are classical in these other orderings. The comparisons supply no relative error for uniform products of k primes from one interval. No priority claim.",
-          "remaining_obligation": "Independent audit of the interval uniformity estimates and averaged comparison, especially (4) and (16).",
+          "remaining_obligation": "Independent audit of product conditioning and the two prime-counting ranges, especially (4b) and (16).",
           "inspection_scope": "Checked the two orderings and hypotheses, the transition definitions and the interval proof. No audit of the full height theorem.",
           "references": [
             {
@@ -1056110,8 +1057014,8 @@
           "proof_sources": [
             {
               "path": "arithmetic/HECKE_DYADIC_GOLDFELD.md",
-              "sha256": "498917156918847f62360db1267149f70e82ea65543eabbf48c02b6b8868c43b",
-              "locator": "What changes in a single interval, (4), (7) and (16)"
+              "sha256": "c81aea77e7d41aba988a0c7063e9093767c90faaaea2a442adb93941be49e5de",
+              "locator": "What changes in a single interval, (4), (7)–(7a) and (16)"
             }
           ]
         },
@@ -1056161,6 +1057065,44 @@
           "novelty_limit": "Nonsurjectivity alone follows by combining Lee with the generic faithfulness statement. No worldwide priority claim.",
           "remaining_obligation": "Independent review and replay remain separate. No description of the entire congruence closure is asserted.",
           "inspection_scope": "Compared the target definitions, hypothesis and independent faithfulness statement. Checked the required even-order kernels and triangle conventions. The proof uses the kernel input without generic faithfulness."
+        },
+        {
+          "id": "REVIEW-HECKE-DYADIC-ZEROS",
+          "title": "Rank tails and orthogonal statistics for interval products",
+          "nodes": [
+            "ARITH-HECKE-DYADIC-ANALYTIC-TAIL",
+            "ARITH-HECKE-DYADIC-LOW-ZEROS",
+            "ARITH-HECKE-DYADIC-ZERO-SIEVE"
+          ],
+          "relation": "classical_method",
+          "application": "Use positivity for high rank and trace moments for Haar identification. Subset coefficients or a sieve over the squarefree kernels supply the arithmetic estimates here.",
+          "novelty_limit": "The integer height average does not control this thin family. No priority claim or unrestricted microscopic limit.",
+          "remaining_obligation": "Review (5)–(16), especially growing orders and the final weighted bundle.",
+          "inspection_scope": "Checked the height weight, trace moment cutoff and both real character inequalities, including repeated prime products.",
+          "references": [
+            {
+              "paper_id": "REF-ARITH-WONG-RANK-MOMENTS",
+              "locator": "Main Theorem, §2",
+              "statement": "Explicit formula moment bounds in a smooth integer twist average under RH for the twists."
+            },
+            {
+              "paper_id": "REF-ARITH-HUGHES-RUDNICK-ORTHOGONAL",
+              "locator": "Theorem 3(ii) and Table 1",
+              "statement": "Exact Haar trace moments up to total index N−1 and kernels in both SO parities."
+            },
+            {
+              "paper_id": "EXT-ARITH-CONTEXT-HEATH-BROWN-REAL-CHARACTER-MEAN-VALUE",
+              "locator": "(3) and Corollary 2",
+              "statement": "Ordinary large sieve and real primitive character inequality with square-pair norm."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
+              "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+              "locator": "Inputs and comparison, (7) and (10)–(13)"
+            }
+          ]
         }
       ]
     },
@@ -1083823,14 +1084765,19 @@
         },
         {
           "path": "arithmetic/HECKE_DYADIC_GOLDFELD.md",
-          "sha256": "498917156918847f62360db1267149f70e82ea65543eabbf48c02b6b8868c43b",
+          "sha256": "c81aea77e7d41aba988a0c7063e9093767c90faaaea2a442adb93941be49e5de",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-DYADIC-SUPPORTS",
             "ARITH-HECKE-DYADIC-MATRIX",
             "ARITH-HECKE-DYADIC-HIGHER-FORMS",
             "ARITH-HECKE-DYADIC-SELMER-TOWER",
-            "ARITH-HECKE-DYADIC-GOLDFELD"
+            "ARITH-HECKE-DYADIC-GOLDFELD",
+            "ARITH-HECKE-DYADIC-SUPPORTS-ERH",
+            "ARITH-HECKE-DYADIC-MATRIX-ERH",
+            "ARITH-HECKE-DYADIC-HIGHER-FORMS-ERH",
+            "ARITH-HECKE-DYADIC-SELMER-TOWER-ERH",
+            "ARITH-HECKE-DYADIC-GOLDFELD-ERH"
           ],
           "dependencies": [
             "EXT-ARITH-MAZUR-RUBIN-ZERO-TWIST",
@@ -1083852,38 +1084799,42 @@
             "SRC-HECKE-SEL-WEIL-PAIR",
             "SRC-HECKE-SEL-WEDGE-COMMUTATORS",
             "SRC-HECKE-SEL-TRIPLE-COMMUTATOR",
-            "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE"
+            "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
+            "EXT-CM-OAI-DEDEKIND-ERH",
+            "EXT-COMB-GRENIE-MOLTENI-CHEBOTAREV"
           ],
           "gaps": [
             "VERIFY-ARITH-HECKE-DYADIC-GOLDFELD"
           ],
-          "explanation": "Count bad fields by their full moving support, expose one alternating block at a time and average higher pairings with matched local labels. Only the rank and Sha interpretation invokes the converse.",
+          "explanation": "Product labels and drift on the radical give a subpower range without RH and a wider range under Dedekind ERH. The rank interpretation uses the October converse.",
           "statements": [
             {
               "locator": "Theorem (Selmer tower in one interval).",
               "kind": "theorem",
-              "line": 40,
+              "line": 49,
               "title": "Theorem (Selmer tower in one interval).",
               "nodes": [
-                "ARITH-HECKE-DYADIC-SELMER-TOWER"
+                "ARITH-HECKE-DYADIC-SELMER-TOWER",
+                "ARITH-HECKE-DYADIC-SELMER-TOWER-ERH"
               ],
               "mapping_kind": "exact-statement"
             },
             {
               "locator": "Corollary (Ranks and finite groups).",
               "kind": "corollary",
-              "line": 58,
+              "line": 67,
               "title": "Corollary (Ranks and finite groups).",
               "nodes": [
-                "ARITH-HECKE-DYADIC-GOLDFELD"
+                "ARITH-HECKE-DYADIC-GOLDFELD",
+                "ARITH-HECKE-DYADIC-GOLDFELD-ERH"
               ],
               "mapping_kind": "exact-statement"
             },
             {
-              "locator": "Lemma (Exceptional supports).",
+              "locator": "Lemma (Exceptional supports in (U)).",
               "kind": "lemma",
-              "line": 114,
-              "title": "Lemma (Exceptional supports).",
+              "line": 138,
+              "title": "Lemma (Exceptional supports in (U)).",
               "nodes": [
                 "ARITH-HECKE-DYADIC-SUPPORTS"
               ],
@@ -1083892,20 +1084843,135 @@
             {
               "locator": "Lemma (First matrix at fixed profile).",
               "kind": "lemma",
-              "line": 282,
+              "line": 364,
               "title": "Lemma (First matrix at fixed profile).",
               "nodes": [
-                "ARITH-HECKE-DYADIC-MATRIX"
+                "ARITH-HECKE-DYADIC-MATRIX",
+                "ARITH-HECKE-DYADIC-MATRIX-ERH"
               ],
               "mapping_kind": "exact-statement"
             },
             {
               "locator": "Lemma (Uniform higher forms after averaging).",
               "kind": "lemma",
-              "line": 446,
+              "line": 583,
               "title": "Lemma (Uniform higher forms after averaging).",
               "nodes": [
-                "ARITH-HECKE-DYADIC-HIGHER-FORMS"
+                "ARITH-HECKE-DYADIC-HIGHER-FORMS",
+                "ARITH-HECKE-DYADIC-HIGHER-FORMS-ERH"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_DYADIC_ZEROS.md",
+          "sha256": "c60cb0a8d14879bd8aa95be494f90b8587a6c004e53adaa8cc643514543e96c9",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-DYADIC-SUBSET-CHARACTERS",
+            "ARITH-HECKE-DYADIC-ANALYTIC-TAIL",
+            "ARITH-HECKE-DYADIC-ANALYTIC-MOMENTS",
+            "ARITH-HECKE-DYADIC-LOW-ZEROS",
+            "ARITH-HECKE-DYADIC-ZERO-SIEVE",
+            "ARITH-HECKE-DYADIC-SIEVE-TAIL",
+            "ARITH-HECKE-DYADIC-SUBPOWER-MOMENTS",
+            "ARITH-HECKE-DYADIC-POWER-MOMENTS-BSD",
+            "ARITH-HECKE-DYADIC-JOINT-ZEROS",
+            "ARITH-HECKE-DYADIC-MESOSCOPIC"
+          ],
+          "dependencies": [
+            "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
+            "EXT-COMB-GRENIE-MOLTENI-CHEBOTAREV",
+            "EXT-CM-OAI-DEDEKIND-ERH",
+            "EXT-ARITH-OPENAI-ELLIPTIC-RH",
+            "ARITH-HECKE-DYADIC-GOLDFELD-ERH",
+            "EXT-ARITH-FIXED-SYMMETRIC-SQUARE-ONE",
+            "EXT-ARITH-HUGHES-RUDNICK-ORTHOGONAL",
+            "EXT-ARITH-DESJARDINS-GOOD-TWIST-SIGN",
+            "EXT-ARITH-HEATH-BROWN-REAL-LARGE-SIEVES",
+            "ARITH-HECKE-DYADIC-GOLDFELD",
+            "EXT-ARITH-OPENAI-ELLIPTIC-RANK",
+            "ARITH-HECKE-DYADIC-MATRIX-ERH",
+            "ARITH-HECKE-DYADIC-HIGHER-FORMS-ERH",
+            "ARITH-HECKE-DYADIC-SELMER-TOWER-ERH"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-DYADIC-LOW-ZEROS",
+            "GAP-ARITH-HECKE-DYADIC-LOW-ZEROS-FULL"
+          ],
+          "explanation": "Elementary symmetric averages, a large sieve alternative, positive explicit formula and Haar trace comparison. Fourier support is restricted at microscopic scale.",
+          "statements": [
+            {
+              "locator": "Theorem (Analytic rank tail).",
+              "kind": "theorem",
+              "line": 44,
+              "title": "Theorem (Analytic rank tail).",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-ANALYTIC-TAIL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Analytic Goldfeld moments).",
+              "kind": "corollary",
+              "line": 52,
+              "title": "Corollary (Analytic Goldfeld moments).",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-ANALYTIC-MOMENTS",
+                "ARITH-HECKE-DYADIC-SUBPOWER-MOMENTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Orthogonal densities at every fixed level).",
+              "kind": "theorem",
+              "line": 77,
+              "title": "Theorem (Orthogonal densities at every fixed level).",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-LOW-ZEROS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Subset cancellation).",
+              "kind": "lemma",
+              "line": 154,
+              "title": "Lemma (Subset cancellation).",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-SUBSET-CHARACTERS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Removing the Dedekind input from the zero estimates).",
+              "kind": "theorem",
+              "line": 421,
+              "title": "Theorem (Removing the Dedekind input from the zero estimates).",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-ZERO-SIEVE",
+                "ARITH-HECKE-DYADIC-SIEVE-TAIL",
+                "ARITH-HECKE-DYADIC-SUBPOWER-MOMENTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Joint densities).",
+              "kind": "theorem",
+              "line": 535,
+              "title": "Theorem (Joint densities).",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-JOINT-ZEROS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Mesoscopic fluctuations).",
+              "kind": "corollary",
+              "line": 683,
+              "title": "Corollary (Mesoscopic fluctuations).",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-MESOSCOPIC"
               ],
               "mapping_kind": "exact-statement"
             }

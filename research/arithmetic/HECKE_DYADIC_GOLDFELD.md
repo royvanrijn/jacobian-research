@@ -2,12 +2,21 @@
 
 Choose a uniform $k$-element subset of **all** primes in $[X,2X]$.
 Write $P$ for their product and fix either sign $\delta=\pm1$.
-Throughout,
+Assume $k\to\infty$ and either of the following bounds.
 \[
-                 k\longrightarrow\infty,\qquad
-                 k=o(\sqrt{\log X}).                              \tag{1}
+ \begin{array}{ll}
+ \text{(U)}&\log k=o(\log X),\\
+ \text{(D)}&k=o(\sqrt X/(\log X)^2)
+                 \quad\text{assuming Dedekind ERH}.
+ \end{array}                                                       \tag{1}
 \]
-This includes $k=\lfloor\log\log X\rfloor$. Use the squareclass
+Range (U) includes $k=o(\log X)$ and every fixed positive power of $\log X$.
+It requires no Riemann hypothesis. For (D) the external input is
+[OpenAI, 11 December 2026, Theorem 1.1](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/build/main.tex#L104-L107),
+that all zeros of every Dedekind zeta function in the open critical
+strip lie on its middle line. We state this implication separately.
+
+Use the squareclass
 $D=\delta P$ even when $D\equiv3\bmod4$. There is no condition on
 the factors at two, on their residual types or on an initial Selmer space.
 
@@ -62,7 +71,7 @@ of OpenAI, Theorem 1.1, p. 3, at $p=2$, the Mordell–Weil and analytic
 ranks both equal zero on a proportion tending to $1/2$ and both equal
 one on a proportion tending to $1/2$ in the balanced case above.
 Higher ranks have density zero, and the whole Tate–Shafarevich group
-is finite on a set of density one. Every fixed positive integral moment
+is finite on a set of density one. Every fixed positive real moment
 of the Mordell–Weil rank tends to $1/2$, including the mean.
 
 For $b=0,1$ and $H=\bigoplus_{j=1}^h(\mathbb Z/2^j)^{a_j}$ put
@@ -70,7 +79,18 @@ $r_i=b+2\sum_{j\ge i}a_j$. The limiting probability of rank $b$ and
 $\operatorname{Sha}[2^\infty]\simeq H\oplus H$ is (3), with the
 product ending at $h$. This includes $h=0$. In the general case replace
 $\pi$ in (3) by the stated parity mixture and $1/2$ for the moment
-limit by the odd weight. No mean analytic rank estimate is asserted.
+limit by the odd weight.
+
+For $k=X^{o(1)}$, the [analytic moment theorem](HECKE_DYADIC_ZEROS.md#conclusions)
+gives the same limits for all positive real powers of the analytic
+rank, and convergence of every fixed exponential moment, assuming
+also the December elliptic RH statement. Its large sieve proof
+avoids a separate Dedekind ERH input in this range. The
+[low-zero laws](HECKE_DYADIC_ZEROS.md#the-diagonal-and-the-orthogonal-kernels)
+include all fixed levels with total Fourier support at most $1/2$
+and use symmetric-square nonvanishing. The
+[joint law](HECKE_DYADIC_ZEROS.md#conditioning-on-selmer-dimensions)
+uses Dedekind ERH and a smaller support depending on Selmer depth.
 
 ## What changes in a single interval
 
@@ -94,25 +114,29 @@ that kernel and pass to its radical. Three steps connect them.
   reads a binary sum of transposition entries in degree 24. A character
   of a whole new block needs at most two sums, even at a split prime.
   We count exceptional fields by the number of interval primes they
-  actually ramify at. This avoids any Riemann hypothesis input.
+  actually ramify at. This gives range (U) without any Riemann
+  hypothesis.
 * In the [fixed-$\lambda$ construction](HECKE_FIXED_LAMBDA_SHA.md#the-first-random-matrix)
   the number of active primes is bounded and their sizes are separated.
-  Here one three-cycle prime supplies all the split blocks after the
-  other primes have been drawn. The kernel then has a uniform tail.
+  Here a product of three-cycle primes supplies all the split blocks.
+  We control the rank of the new rows on the **current radical**.
+  Only the last few blocks need to approach the uniform transition.
 * The [interval comparison](HECKE_DYADIC_SUBSETS.md#from-higher-pairings-to-the-last-prime)
-  uses a fixed plane. Here the space varies. We truncate its dimension,
-  reserve a fixed number of three-cycles, and match their local square
-  classes **one position at a time**. This bounds all the enlarged
-  spaces used in the comparisons. The number of local labels grows,
-  but each character of those labels costs only one quadratic field.
+  uses a fixed plane. Here the space varies. We truncate its dimension
+  and vary a **product** of auxiliary primes at each comparison.
+  Matching its local signs costs up to $2^k$ in inverse density.
+  On the last product the pairing is a sum of single-prime terms,
+  so the saving for each odd Fourier character is raised to the
+  number of factors. Only one quadratic extension per comparison
+  enters the geometric argument, regardless of that number.
 
 ## A uniform prime estimate on random supports
 
 Fix a degree bound $B$ and a finite set of places $\Sigma$ containing
-$2,\infty$. An interval support $L$ is a set of at most $k+O(1)$ interval
+$2,\infty$. An interval support $L$ is a set of at most $2k$ interval
 primes. For all sufficiently large $X$ these are outside $\Sigma$.
 
-**Lemma (Exceptional supports).**
+**Lemma (Exceptional supports in (U)).**
 There is a hereditary class of good supports (closed under taking
 subsets) with the following properties.
 
@@ -124,7 +148,7 @@ subsets) with the following properties.
          f(\operatorname{Fr}_q)
        =\frac1{|G|}\sum_{g\in G} f(g)+O(e^{-c\sqrt{\log X}}).       \tag{4}
    \]
-2. A support drawn in $k+O(1)$ or fewer positions fails goodness
+2. A support drawn in $2k$ or fewer positions fails goodness
    with probability $O(X^{-1/2})$ if each draw, given the past, has
    point masses at most $C/M$, for a fixed $C$. Repetitions may be
    collapsed to a single prime.
@@ -161,22 +185,80 @@ errors.
 
 Every bad Galois subfield of a field in (4) now has bounded discriminant.
 Apply [Lemke Oliver–Smith, Theorem 6.7](https://arxiv.org/pdf/2405.08383#page=39)
-at both endpoints. With $\log\Delta=O((k+1)\log X)$ the endpoints
-exceed $(\log\Delta)^{2+B/(2\epsilon)}$. For each bad subfield $L'$
+at both endpoints. In (U), $\log\Delta\ll(k+1)\log X=X^{o(1)}$,
+so both exceed $(\log\Delta)^{2+B/(2\epsilon)}$. For each bad subfield $L'$
 the condition $\log X\gg_B(\log(3\Delta_{L'}))^2$ holds, and the
 finitely many possible exceptional zeros have fixed positive gaps
 from one, eventually exceeding $1/(40\sqrt{\log X})$.
 Subtract the class counts, sum over at most $B$ classes, and absorb
 endpoints and the omission of $O(k+1)$ primes. This proves (4).
 
-We will also use (4) with the new prime restricted to a fixed
-Frobenius class or union of classes of positive density. Include
-the fixed field among the tests, increasing $B$ before selecting
-good supports, and divide by the class proportion. A bounded number
-or $O(k)$ of additional forbidden draws costs $O((k+1)/M)$.
-Throughout, $2^{O(k)} e^{-c\sqrt{\log X}}$ is still
-$O(e^{-c'\sqrt{\log X}})$ by (1). The degree bound stays fixed
-while $X$ tends to infinity.
+**Uniform estimate in (D).** Take every support to be good.
+In (4) replace the error by
+\[
+                  O_{B,\Sigma}\big((k+1)(\log X)^2/\sqrt X\big).
+\]
+Indeed [Grenié–Molteni, Corollary 1.2 for $\pi_C$](https://arxiv.org/pdf/1709.07609v3#page=3)
+under Dedekind ERH gives an error
+$O(\sqrt X(\log\Delta_K+[K:\mathbb Q]\log X))$ per class at
+each endpoint for the unramified prime counts over $\mathbb Q$.
+Use the same estimate for $\mathbb Q$ itself to replace the integral
+by the actual prime count. The preceding discriminant bound and
+$M\asymp X/\log X$ give the claimed error, including the omission
+of $O(k+1)$ primes.
+This does not require Artin holomorphy.
+
+In either range we may restrict the new prime to a fixed Frobenius
+cell of positive density. Include its field before fixing $B$ and
+divide by the cell proportion. Deleting any further $O(k)$ primes
+costs $O((k+1)/M)$. For every fixed degree bound, eventually all
+these errors for individual tests are bounded by
+\[
+ \eta=\begin{cases}
+     \exp(-(\log X)^{1/4})&\text{in (U)},\\
+     ((k+1)(\log X)^2/\sqrt X)^{1/2}&\text{in (D)}.
+ \end{cases}
+\]
+Here and below we use the appropriate bound for the route chosen.
+In particular $\eta\to0$, $k^2/M=o(1)$, and
+\[
+ H=4+\left\lceil\frac{4k}{\log(1/\eta)}\right\rceil=o(k),
+ \qquad 2^k\eta^{H/2}\le\eta^2 e^{-(2-\log 2)k}=o(1).             \tag{4a}
+\]
+
+### Products with prescribed signs
+
+Let $L$ be a good support of size at most $k$. Each of $H$ primes
+will be drawn from its own prescribed positive density cell in
+a fixed Galois field unramified outside $\Sigma$, omitting $L$.
+A **bundle** is the ordered list, also denoted by its product $w$
+when used as an integer. Prescribe
+$\lambda_L(w)=((w/p))_{p\in L}$ arbitrarily.
+
+First draw independently with replacement. A nontrivial character
+of $\lambda_L$ for a single prime is a quadratic character ramified
+at a nonempty subset of $L$, hence independent of the fixed field.
+Include this quadratic extension in the degree bound. By (4) and
+its version in (D), the single-prime mean has modulus at most $\eta$.
+Consequently any $j\ge H/2$ independent factors have each product
+label with probability
+\[
+             2^{-|L|}(1+O(2^k\eta^{H/2})).                       \tag{4b}
+\]
+Indeed inversion sums at most $2^{|L|}-1$ errors of size $\eta^j$.
+This holds also with additional fixed exclusions of size $O(k)$.
+
+Conditionally on a label of the whole bundle, any specified values
+of $a\le H/2$ positions have probability at most $2(C/M)^a$
+for some fixed $C$. Apply (4b) to the remaining factors and divide
+by the full label probability. The same comparison for the event
+of equality of two positions bounds its probability by $O(1/M)$.
+Hence internal collisions cost $O(H^2/M)$ conditionally as well.
+After requiring distinct primes each label still has probability
+$2^{-|L|}(1+o(1))$, uniformly, and the bound on prescribed
+positions holds with an enlarged constant. The same statements
+hold for a subset of the signs by using that subset in the proof.
+All degree bounds here and below are fixed before $X$ varies.
 
 ## The first Selmer matrix
 
@@ -200,7 +282,7 @@ single-prime cell has fixed positive density by (4) for
 $\mathbb Q(V,\zeta_m)$. Conditional on a feasible profile, sample
 uniformly without replacement in each cell. The type probabilities
 before conditioning are $1/2,1/6,1/3$ for transposition, identity
-and three-cycle, up to $O(e^{-c\sqrt{\log X}})$.
+and three-cycle, up to $O(\eta)$.
 
 Call the first two types active and the third auxiliary. Write
 $b_p=\dim V^{\operatorname{Fr}_p}$, respectively $1,2,0$, and put
@@ -281,10 +363,14 @@ ring $\mathbb F_2$. Further restriction as stated can lose only a
 quotient with trivial action, which $V^s$ does not have.
 
 **Lemma (First matrix at fixed profile).**
-For any feasible profile containing at least one auxiliary prime,
-in independent uniform frames at the split places, (6) differs
-in total variation by $O(e^{-c\sqrt{\log X}})$ from a uniform
-alternating matrix with the prescribed corner $C_0$.
+For any feasible profile containing at least $H$ auxiliary primes,
+every fixed positive power of $d_1$ is uniformly integrable.
+As the number of active primes tends to infinity the law of $d_1$
+approaches $\pi$ conditioned on parity $h+n$, uniformly in those
+profiles.
+In the smaller range $k=o(\sqrt{\log X})$, one auxiliary prime
+suffices even for convergence of the whole matrix (in independent
+uniform split frames) to the uniform alternating law with corner $C_0$.
 
 **Proof.** Expose the active places one at a time. Choose the frame
 of $U_q$ uniformly and the dual frame on $R_q$ at a split $q$.
@@ -309,31 +395,33 @@ Averaging over the frame gives a class function because conjugation
 transports the quotient and changes cocycle values only by this
 transport and coboundaries. The same holds for the unique line frame.
 
-At every good prefix, (4) thus bounds each nontrivial coefficient
-by $O(e^{-c\sqrt{\log X}})$, uniformly in the earlier primes and
-frames. Fourier inversion costs at most $2^{2(h+2k)}$ in total
-variation. Sum the conditional errors over the actual prefixes,
-charging bad prefixes by the exceptional support lemma. To see the
-coupling explicitly, replace the rectangles from last to first by
-independent uniform ones. At each replacement all earlier draws
-still have their original law. This gives independent uniform
-off-block entries up to $O(e^{-c'\sqrt{\log X}})$.
+At every good prefix the bias of each nontrivial character is
+therefore at most $\eta$. This uses the original sampling law of
+the active primes given the profile, without conditioning on goodness.
 
-Now hold all primes except one auxiliary $w$ fixed. The off-block
-entries and $C$ do not depend on $w$. The vector changing the
-split blocks has variable signs $(w/p)$ at the split places.
-Every nonempty product of these signs is a quadratic character
-ramifying at each selected $p$, hence independent of the fixed
-profile field $\mathbb Q(V,\zeta_m)$, unramified there. Include
-just that one quadratic extension in (4) for each character.
-The support of all the frozen primes is good except with probability
-$O(X^{-1/2})$. Inversion costs at most $2^k$, so conditionally on
-the frozen data outside this exception the vector is uniform up to
-$O(e^{-c''\sqrt{\log X}})$. Adding the original internal blocks and
-the frozen signs preserves the uniform law. Thus we can first replace
-these bits by independent fair bits and then use the rectangle
-estimate. No joint Chebotarev assertion in exponentially growing
-degree is needed.
+To randomize the internal split blocks, hold all primes except
+one bundle of $H$ auxiliaries fixed. The off-block entries and $C$
+do not depend on the bundle. Its product $w$ changes the split
+blocks by the signs $(w/p)$ at the split places. If the frozen
+support is good, (4b) with distinct draws gives each sign vector
+its uniform mass times $1+o(1)$, **in relative error**. This
+remains true after adding the original internal blocks and frozen
+signs. Thus on good frozen supports we may compute expectations
+of any nonnegative function of the matrix and frozen data
+using independent fair internal bits
+with a multiplicative $1+o(1)$ error. Frozen supports are all good
+in (D). In (U) the probability of failure is $O(X^{-1/2})$, negligible
+even weighted by any fixed power of $2k+\max h$.
+
+For the smaller range in the lemma use just one auxiliary prime.
+Fourier inversion there costs at most $2^k$ for the split signs
+and $2^{2(h+2k)}$ for each rectangle. The original error
+$O(e^{-c\sqrt{\log X}})$ in (4) absorbs these factors and the sum
+over $k$ steps. Replace first the internal bits and then the
+rectangles from last to first, so that each prefix still has its
+original law. Bad supports cost $O((k+1)X^{-1/2})$. This proves
+the whole-matrix statement with total variation error
+$O(e^{-c'\sqrt{\log X}})$.
 
 ### The evolving kernel
 
@@ -343,8 +431,8 @@ $r+1$ with probability $2^{-r}$ and to $r-1$ otherwise. Indeed the
 new functional vanishes on the radical exactly in the first case,
 when it is removable by a change of basis. Otherwise one radical
 vector pairs with the new coordinate and a hyperbolic plane splits
-off. Starting from $C_0$, take $n$ such steps in the ideal law of
-the lemma. For example, from a zero corner of size zero the first
+off. Starting from $C_0$, take $n$ such steps in the ideal law.
+For example, from a zero corner of size zero the first
 two steps give $1$ and then either $0$ or $2$ with equal probability.
 Thus a split coordinate pair really needs its internal random bit.
 
@@ -365,27 +453,77 @@ on parity $h+n$ at the end, uniformly in $C_0$. Here its initial
 nullity has parity $h$. Starting with the empty matrix also identifies
 $\pi$ with Smith's parity-averaged $T(\infty,\cdot)$.
 
+For the larger ranges use the actual rectangles and independent
+fair internal bits. At a block of width $b\in\{1,2\}$ let $r$ be
+the previous nullity and $Z$ the $b$ by $r$ matrix of the new
+functionals restricted to its radical. Eliminate their components
+on a nonsingular complement by adding old vectors to the new
+ones. This adds an alternating correction to the internal block,
+which therefore remains uniform given the preceding matrix and
+the rectangle. The new nullity $r'$ is that of
+\[
+             \begin{pmatrix}0_r & Z^t\\ Z & U_b\end{pmatrix}
+\]
+with $U_b$ uniform alternating. In particular $r'=r-b$ at full
+row rank of $Z$ and $r'\le r+b$ always.
+
+At any good active prefix every nontrivial character of $Z$ is a
+nontrivial rectangle character, since restriction to the radical
+is onto on the space of functionals. For each nonzero row
+combination of $Z$, Fourier inversion at zero gives probability
+at most $2^{-r}+\eta$ of vanishing. Hence
+\[
+ \begin{aligned}
+ \Pr(\operatorname{rank}Z<b\mid\text{prefix})
+      &\le(2^b-1)(2^{-r}+\eta),\\
+ \mathbb E(2^{r'}\mid\text{prefix})
+      &\le(1/2+12\eta)2^r+12.
+ \end{aligned}                                                     \tag{7a}
+\]
+The prefix includes the earlier frames and fair bits. Multiply by
+the indicator of a good prefix and use heredity, so the next good
+indicator can only decrease the left expectation. Iterating from
+the bounded corner bounds $\mathbb E(2^r\,1_{\rm good})$ uniformly
+at every block. The active support is a subset of the frozen one,
+so this bound controls the final nullity on good frozen supports
+as well. Together with the relative comparison of internal bits
+and the polynomial moment bound on bad frozen supports this proves
+the claimed uniform integrability.
+
+For convergence use only the last $j$ active blocks, $j$ fixed.
+The probability that the starting nullity exceeds $A$ or that
+any active prefix is bad is $O(2^{-A})+o(1)$ by (7a) and heredity.
+While the nullity is at most $A+2j$ and the prefix good,
+inverting all the characters of $Z$ costs at most
+$2^{2(A+2j)}\eta$ in total variation. Uniform $Z$ and independent
+$U_b$ give exactly $b$ ideal steps, by the same elimination applied
+to a uniform rectangle. Thus we can couple this final segment
+to the ideal chain at cost $O_{A,j}(\eta)$ plus the exceptional
+probability, stopping at a bad prefix. For starts at most $A$,
+(7) gives an additional error $O((2^A+1)2^{-j})$ to equilibrium
+on the final parity. Let $X$ tend to infinity, then $j$ and then
+$A$. Returning to the original bits costs $o(1)$ in total variation.
+This proves the lemma.
+
 ### The parity weights
 
-The profile with no auxiliary prime has probability exponentially
-small in $k$, and $n$ tends to infinity in probability. For instance
-the draw can be compared with independent sampling with replacement
-at cost $O(k^2/M)$ in total variation, and the active proportion
-tends to $2/3$. The profile-free law of $u$ tends to uniform on
-$G_m$ by (4) and the same comparison, since a product of independent
-uniform units is uniform and the error for $k$ factors is
-$O(k e^{-c\sqrt{\log X}})$. As only the transpositions contribute
-odd dimensions, $(-1)^n=\chi(u)$. Consequently the first state
-has limiting probabilities
+For every fixed $s$ the probability of fewer than $sH$ auxiliaries
+or fewer than $k/4$ active primes is exponentially small in $k$.
+Indeed the corresponding independent draws with replacement have
+this bound by the binomial tail and $H=o(k)$. Conditioning on
+distinctness divides by a probability $1-O(k^2/M)=1-o(1)$.
+Also $u$ tends to uniform on $G_m$. In the independent model just
+the first factor is uniform up to $O(\eta)$ by (4), and convolution
+with the remaining factors cannot enlarge the error. As only the
+transpositions contribute odd dimensions, $(-1)^n=\chi(u)$.
+Consequently the first state has limiting probabilities
 \[
   2 w_{r\bmod2}\pi_r,\qquad
   w_b=\frac{\#\{u\in G_m:(-1)^{h_\delta(u)}\chi(u)=(-1)^b\}}
                  {|G_m|}.                                         \tag{8}
 \]
-Both the auxiliary-prime exception and the matrix error contribute
-$o(1)$ even after multiplication by any fixed power of $2k+\max h$.
-Since $d_1\le 2k+\max h$ always, (7) on the ideal law therefore
-gives uniform integrability of every fixed power of $d_1$.
+Since $d_1\le 2k+\max h$ always, the exponential profile exception
+preserves uniform integrability of every fixed positive power of $d_1$.
 
 Suppose $\ell$ is odd with multiplicative reduction of $E$ and
 odd minimal discriminant valuation. The target condition there
@@ -423,12 +561,11 @@ product polarisation by
 [Morgan–Smith, Theorem 4.5 and Example 4.6](https://arxiv.org/pdf/2206.13403#page=13).
 
 Fix $t\ge1$ and a dimension cutoff $R$. Work at any feasible
-profile having at least $t$ auxiliary positions. Reserve $t$ such
-positions by a rule depending only on the profile. Freeze the other
-$k-t$ primes as a tuple $L$. In each reserved position $i$ let
-$\mathcal U_i$ be its full interval cell, of size $N_i\asymp M$.
-The positions can have different residues. For each variable $w_i$
-partition by the label
+profile having at least $tH$ auxiliary positions. Reserve $t$ bundles
+of $H$ such positions by a rule depending only on the profile.
+Freeze the other $k-tH$ primes as a tuple $L$. In each bundle $i$
+the individual positions keep their own prescribed cells. Partition
+by the label of the product $w_i$,
 \[
                     \lambda_L(w_i)=((w_i/p))_{p\in L}.            \tag{10}
 \]
@@ -450,20 +587,24 @@ $t-1$ and a nonzero $z\in\bigwedge^2 F_t$ on that history. Use the
 test $(-1)^{C_t(z)}$ times the history indicator. One may multiply
 by an arbitrary cell-dependent coefficient of modulus at most one,
 and use zero where no test is chosen or $\dim S>R$. Averaged over
-the reserved positions **and** $L$ conditional on the profile, the
-test has mean $O_{R,t}(e^{-c_{R,t}\sqrt{\log X}})$.
-The constant is uniform in the profile and all choices. In particular
-this is an absolute error before dividing by the probability of a
+the reserved bundles **and** $L$ conditional on the profile, the
+test has mean $o_{R,t}(1)$, uniformly in the profile and all choices.
+This is an absolute error before dividing by the probability of a
 particular label or history.
 
 ### Pair comparisons and the dimension bound
 
-Fix $L$ and the label vector. Empty cells contribute zero. Choose
+Fix good $L$ and one label per bundle. We will restore the sampling
+law below. Within each bundle draw uniformly subject to its label,
+avoiding $L$ and with distinct factors. Draw bundles independently,
+giving colliding tuples test value zero. Let $\mathcal U_i$ denote
+this set of ordered choices in bundle $i$. It is nonempty by (4b).
+Choose
 $\beta=\alpha\wedge\alpha'$ on $S$ with $\beta(z)=1$, possible by
 extending a basis of $F_t$ and reading a nonzero coefficient.
 After $d$ comparisons let $(u_i,v_i)$ for $1\le i\le d$ be pairs
-of distinct alternatives in their respective positions, with all
-$2d$ primes distinct and outside $L$. In particular $u_i v_i$
+of alternative bundle products with all $2dH$ factors distinct
+and outside $L$. In particular $u_i v_i$
 is locally square at $\Sigma$ and throughout $L$. Put
 \[
  K_J=\mathbb Q(\sqrt{u_i v_i}:i\in J),\quad
@@ -473,7 +614,9 @@ is locally square at $\Sigma$ and throughout $L$. Put
 In each entry of the comparison list, $D$ includes the frozen
 factors, one alternative in each compared position, the remaining
 variables and the original sign. The square roots are independent
-by ramification. The markings on $B_J[2]=W_J$ use the orthogonal
+by ramification at any one prime of each product. The number of
+quadratic generators is $|J|$, independent of $H$.
+The markings on $B_J[2]=W_J$ use the orthogonal
 sum $e_J$ of the Weil pairings. Write $\pi_J$ for coordinate
 sum to $V$ and also for its cohomology map.
 
@@ -525,8 +668,10 @@ product of last-form spaces by Fourier inversion. By (11) there
 are $O_{R,t}(1)$ parts and characters. Each surviving character is
 odd under (12), by translating its Fourier coefficient. Apply
 Cauchy–Schwarz in the other variables, squaring the sum in the
-next position. The diagonal costs $O(1/M)$ with normalization by
-$N_j$ per position $j$. For an off-diagonal pair $u,v$ keep both
+next bundle. Two independent draws from $\mathcal U_{d+1}$
+share a prime with probability $O(H^2/M)$ by the one-position
+bound following (4b). This includes the diagonal. For disjoint
+alternatives $u,v$ keep both
 history indicators. Replace each entry by its two instances
 $B_u,B_v$ and the new restriction of scalars $B'$ of $B_u$ from
 $\mathbb Q(\sqrt{uv})$. The last entry adds index $d+1$ to $J$.
@@ -563,34 +708,36 @@ Thus the new test on histories through $i-1$ is odd under (12).
 For clarity, let $A_d$ be the supremum of the absolute normalized
 remaining sum for a fixed prefix of pairs. Take the supremum over
 odd functions of the formal histories alone, of modulus at most one,
-chosen before evaluating the remaining primes.
+chosen before evaluating the remaining primes. The degree bound
+in (4) can be taken separately for each fixed $R,t$, large enough
+for the fields in the next step, including the label character.
 Give invalid prefixes or those admitting no completion value zero.
-All sums use the original full $N_j$, with indicators for labels
-and exclusions. The preceding expansion proves
+All averages use the independent uniform laws on the
+$\mathcal U_j$ with indicators for avoiding earlier factors and
+other bundles. The preceding expansion proves
 \[
-       A_d^2\ll_{R,t} M^{-1}+
+       A_d^2\ll_{R,t} H^2/M+
          \mathbb E_{u,v\in\mathcal U_{d+1}} A_{d+1},
                        \qquad 0\le d<t-1.                        \tag{14}
 \]
-The two new draws in this bound are independent and unrestricted
-in the full cell. Unequal labels or collisions are accounted for
-by zero terms. We next bound $A_{t-1}$, with no squaring needed
-when $t=1$.
+The two new draws are independent, with invalid prefixes counted
+as zero. We next bound $A_{t-1}$, with no squaring needed when $t=1$.
 
-### The last prime and its label
+### The last bundle and its label
 
-Write $d=t-1$ and let $L^+$ consist of $L$ and all $2d$ comparison
-primes. Choose any allowed last prime $r$ in the required label
-outside $L^+$, unless the sum is empty. In each entry choose
-cocycles for a basis of $S_J$ using $r$ as reference. For each
+Write $d=t-1$ and let $L^+$ consist of $L$ and all $2dH$ comparison
+primes, of total size $k+(t-2)H\le 2k$ eventually. Choose any
+allowed last bundle $r$ in the required label outside $L^+$,
+unless the sum is empty. In each entry choose cocycles for a
+basis of $S_J$ using $r$ as reference. For each
 pair $x,y$ of basis cocycles choose a continuous binary cochain $\gamma$ with
 \[
              d\gamma(g,h)=e_J(x(g),g y(h)).
 \]
 Local Kummer isotropy and injectivity of Brauer localization give
 existence. The actions and cocycles are unramified outside
-$\Sigma\cup L^+$, **including at $r$**. Indeed the module is
-unramified at $r$ and the local class is zero. At an extra odd
+$\Sigma\cup L^+$, **including at each factor of $r$**. Indeed
+the module is unramified there and the local class is zero. At an extra odd
 prime the restriction of $\gamma$ to inertia is a character.
 Kill each such nonzero restriction by adding the character of
 $\sqrt p$ at that prime $p$. There is just one nonzero quadratic
@@ -602,20 +749,20 @@ $\gamma+e_J(P_p,y)$ to be unramified in the same way. This is a
 character since its differential vanishes. The module may still
 ramify at that prime.
 
-For any allowed last prime $w$ the first entry of the history
-on $x,y$ equals
+For any allowed last bundle $w$ the first form on $x,y$ equals
 \[
- C_1(B_J(r))(x,y)+\psi(\operatorname{Fr}_r)+\psi(\operatorname{Fr}_w),
+  C_1(B_J(r))(x,y)+\sum_{p\mid r}\psi(\operatorname{Fr}_p)
+                      +\sum_{p\mid w}\psi(\operatorname{Fr}_p),
  \qquad
  \psi(g)=\gamma(g)+e_J((g-1)^{-1}x(g),y(g)),                      \tag{15}
 \]
-where $B_J(w)$ denotes the entry with this last factor.
+where $B_J(w)$ denotes the entry with this last product.
 The inverse exists over a three-cycle by the filtration and
 $\psi$ is a class function by
 [Morgan, Remark 3.2](https://arxiv.org/pdf/2309.02374#page=10).
-For $w=r$ the formula is tautological.
+When $w=r$ as products the formula is tautological.
 
-For $w\ne r$ the relative character $\xi$ of $\sqrt{rw}$ splits
+Otherwise the relative character $\xi$ of $\sqrt{rw}$ splits
 at $\Sigma$ by the profile and at $L$ by (10). It need not split at every bad place
 of the reference. We use
 [Morgan's proof, (3.5)–(3.6)](https://arxiv.org/pdf/2309.02374#page=11)
@@ -623,19 +770,23 @@ as in [the common twist calculation](HECKE_DYADIC_SUBSETS.md#first-forms-with-an
 In the diagonal and sum sequence lift $x$ by $(x,0)$ and use
 $\xi\cup\gamma$ as correction cochain. The split places above
 contribute zero using this same local lift. At good unramified
-places outside $\Sigma\cup L^+\cup\{r,w\}$ take an unramified
-lift of the Frobenius value, giving zero invariant. At each pair
-prime and at $r,w$ take the local coboundary $d(P_p,0)$ with
-$x=dP_p$. Its difference from $(x,0)$ is the diagonal of
+places outside $\Sigma\cup L^+$ and the prime factors of $rw$,
+take an unramified lift of the Frobenius value, giving zero
+invariant. At each pair prime and each factor of $rw$ take the
+local coboundary $d(P_p,0)$ with $x=dP_p$. Its difference from
+$(x,0)$ is the diagonal of
 $\xi\cup P_p$, giving the term
 \[
              \operatorname{inv}_p\big(\xi\cup
                       (\gamma+e_J(P_p,y))\big).
 \]
 The inner character is unramified. The term vanishes at the
-comparison primes and reads its Frobenius bit at $r,w$, proving
-(15). In particular $r$ imposes no extra ramification in the
-field of the varying test.
+comparison primes and at every common prime factor of $r,w$ since
+$\xi$ is unramified there. At a prime dividing exactly one of
+$r,w$, $\xi$ is ramified and the term reads the Frobenius bit of
+the inner character. This proves (15), since a common factor
+occurs twice on the right. No factor of $r$ adds ramification
+to the varying test field.
 
 The actions, cocycles, primitives, pair fields and profile field
 factor through a common Galois quotient of order $O_{R,t,E,a}(1)$
@@ -644,16 +795,20 @@ and sizes of the modules and inputs. On the kernel of the actions
 the cocycles are homomorphisms. On their joint kernel the primitives
 are additive and invariant under conjugation by the differential
 identity. Their common kernel there is normal and the same identity
-gives descent. For each element over the last prime's profile cell,
-fill in the entries above the diagonal by (15) and complete them
-as alternating forms. This extends the odd test to a bounded class
-function even off the prescribed label.
+gives descent. Record the vector $\Psi(g)$
+of $\psi$ on all pairs above the diagonal, for each entry of the
+list, whenever $g$ acts by a three-cycle on $V$. Its length is
+bounded in terms of $R,t$. By (15) the array of first forms is a
+constant array plus $\sum_{p\mid w}\Psi(\operatorname{Fr}_p)$.
+Here we identify alternating forms with their entries above the
+diagonal. The sum defines an array even off the prescribed label,
+without requiring any Selmer interpretation there.
 
 To see the mean cancellation, take $\sigma,\tau$ fixing $V$ and
 the pair fields, with evaluations on $S$ given by
 $\alpha\otimes v,\alpha'\otimes v'$ where $e(v,v')=1$. The
-evaluation fact supplies them. Choose inertia $s_i$ at $u_i$
-changing just the $i$-th pair root and fixing $V$. Starting with
+evaluation fact supplies them. Choose inertia $s_i$ at one prime
+dividing $u_i$, changing just the $i$-th pair root and fixing $V$. Starting with
 $\sigma_0=\sigma$, put $\sigma_i=[s_i,\sigma_{i-1}]$. Each fixes
 all modules. For every input cocycle $x$,
 \[
@@ -671,49 +826,93 @@ differential identity it changes a primitive by
       e_J(x(\sigma_d),y(\tau))+e_J(x(\tau),y(\sigma_d)).
 \]
 Pairing a constant vector uses the sum of the other coordinates,
-so this realizes exactly (12). The odd test therefore has zero
-group mean even after multiplication by any one character of
-(10). Indeed that character requires adjoining at most one quadratic
-field, unramified outside $\Sigma\cup L$, and the commutator
-fixes it.
+so this realizes exactly (12). Write $v_*$ for this
+translation vector. Thus multiplying $g$ by the commutator
+changes $\Psi(g)$ by $v_*$ on every single-prime cell of the
+last bundle.
 
-Expand the last label indicator as the average of these characters
-times signs. The absolute coefficient sum is one. On good $L^+$
-apply (4) to each term, using a fixed degree bound including the
-extra quadratic factor. We obtain $A_{t-1}\ll_{R,t} e^{-c\sqrt{\log X}}$.
-This argument uses the full denominator $N_t$ and needs no lower
-bound for a label population.
+Expand the odd test on the array of first forms in Fourier
+characters $\theta$. Only $\theta(v_*)=-1$ contributes, and there
+are $O_{R,t}(1)$ characters of modulus one with coefficients of
+modulus at most one. For each such character and each character
+$\nu$ of (10), the single-prime test
+\[
+           \theta(\Psi(\operatorname{Fr}_p))\,\nu(\lambda_L(p))
+\]
+has zero group mean in each of the prescribed cells, by that
+commutator. This uses at most one additional quadratic extension
+ramifying only in $\Sigma\cup L$, which the commutator fixes.
+If $L^+$ is good, (4) and its version in (D) bound the average
+over that cell outside $L^+$ by $\eta$.
+
+Draw the $H$ primes independently from their respective cells
+outside $L^+$. By multiplicativity of the character and additivity
+in (15), the preceding bound becomes $\eta^H$ on the product for
+each $\theta,\nu$. The indicator of the prescribed product label
+has Fourier coefficients of absolute sum one. Dividing by the label
+probability in (4b) costs at most $2^{|L|+1}$. Removing repeated
+factors costs $O(H^2/M)$ in this conditional law, by (4b) with
+the additional exclusions. The resulting measure is precisely
+uniform on the members of $\mathcal U_t$ disjoint from the prefix.
+Multiplying by the probability of this disjointness can only
+decrease the bound. Hence
+\[
+              A_{t-1}\ll_{R,t} 2^k\eta^H+H^2/M
+                      \qquad(L^+\text{ good}).
+\]
 
 ### Restoring the sampling law
 
-For each fixed vector of target signs in (10), iterate (14) with
-Jensen's inequality over the pairs and the frozen tuple. This gives
+We need the exceptional support estimate for the draws in (14),
+which are already conditioned on labels. Draw $L$ in the original
+profile law and discard bad $L$, of probability $O(X^{-1/2})$
+in (U) and zero in (D). For **any** choice of target labels
+depending on good $L$, draw two independent bundles for each of
+the first $t-1$ positions as in (14). Then in (U)
+\[
+      \Pr(L\text{ good},\ L^+\text{ bad})\ll_t X^{-1/2}.          \tag{16}
+\]
+To prove this fix the $s\ge1$ moving ramified primes of a forbidden
+field and assign them injectively to positions of $L^+$. For
+$s\le H/2$ the probability of these assignments with $L$ good
+is at most $O_t(1)(C/M)^s$. Indeed first bound the probability
+for the prescribed positions of $L$ by sampling without replacement,
+then for every good realization apply the prescribed-position
+bound after (4b) separately in each of the $2(t-1)$ bundles.
+For $s>H/2$ compare the conditional bundles to independent draws
+avoiding $L$, paying $O_t(1)2^{2(t-1)k}$ for distinctness within
+each bundle and all labels by (4b). This costs at most $X^{s/8}$
+eventually, since in (U) we have $H\log X/k\to\infty$.
+There are at most $(2k)^s$ injections and $X^{s/4}$ fields to
+cover. Thus the sum is
+$O_t(1)\sum_{s\ge1}(2CkX^{3/8}/M)^s\ll_t X^{-1/2}$.
+This argument permits collisions between bundles in the enlarged
+sampling space. In (D) there are no bad supports.
+
+Iterate (14) with Jensen's inequality, setting the quantities to
+zero for bad $L$. For the chosen labels,
 \[
   (\mathbb E_L A_0)^{2^{t-1}}\ll_{R,t}
-     M^{-1}+\mathbb E_{L,\ {\rm pairs}} A_{t-1}
-       \ll_{R,t} M^{-1}+X^{-1/2}+e^{-c\sqrt{\log X}}.              \tag{16}
+     H^2/M+\mathbb E_{L,\ {\rm pairs}} A_{t-1}
+       \ll_{R,t} H^2/M+X^{-1/2}+2^k\eta^H=o(1).
 \]
-Here the frozen primes have their original law given the profile.
-The pairs are drawn from full cells as in (14), **before** imposing
-the label indicators. Hence the exceptional support estimate applies
-directly to $L^+$ of size at most $k+t-2$. We use $A_{t-1}\le1$
-on bad supports. At $t=1$ the same conclusion follows from (15)
-on $L$ with no pairs.
-
-There are at most $2^{t(k-t)}$ label vectors. Summing the resulting
-absolute errors still gives the asserted saving by (1). For fixed
-$L$ the actual number of possible completions without replacement
-is $\prod_i N_i$ times $1+O_t((k+1)/M)$, by the collision bound
-before imposing labels. The ratio is constant across the label
-sum. This proves the higher forms lemma.
+Here $A_{t-1}\le1$ on bad $L^+$, and $t=1$ just uses the last
+bundle on $L$. In particular we may choose labels maximizing
+$A_0$ separately for each $L$, so no sum over labels is lost.
+For fixed $L$ the true sampling law draws independent bundles with
+distinct factors within each and outside $L$, then conditions on
+no collisions between them. The probability of that event is
+$1-O_t(H^2/M)$ by the one-position bound, even given the labels
+at good $L$. Thus the conditional test mean is bounded in absolute
+value by $(1+o(1))A_0$. Averaging proves the higher forms lemma.
 
 ## From finite histories to all levels
 
 Fix a depth $s$ and truncate at $d_1\le R$. Profiles with fewer
-than $s$ auxiliary positions have probability tending to zero.
-For each remaining profile reserve $s$ positions, partition as
+than $sH$ auxiliary positions have probability tending to zero.
+For each remaining profile reserve $s$ bundles, partition as
 above and use one basis for each resulting $S$. At any step
-$t\le s$ we may freeze the other $s-t$ positions as well, refining
+$t\le s$ we may freeze the other $s-t$ bundles as well, refining
 the labels at the $t$ remaining ones. The old basis and history
 tests are fixed on each refined cell, so the lemma applies with
 that same basis. In particular there is no incompatible choice
@@ -767,21 +966,23 @@ corank and finiteness of Sha on this event. Kummer now identifies
 the divisible part with the point contribution and the finite
 quotient with $\operatorname{Sha}[2^\infty]$. The multiplicities
 $d_i-d_{i+1}$ are even by alternation, giving the group formula.
-Uniform integrability from (7) and the upper bound by $d_1$ give
+Uniform integrability from (7a) and the upper bound by $d_1$ give
 the Mordell–Weil moment assertions. This last domination makes
 no assertion about the analytic ranks on the exceptional set.
 
 ## Evidence and limits
 
 This is an internal written proof. The first-matrix estimate uses
-the whole growing rectangle law only one block at a time. The
-higher-form estimate is uniform for fixed $R,t$ before dividing
-by any small event. Neither estimate supplies a rate for the
-entire path law. The argument does not address bounded $k$ or
-profiles forced to have no auxiliary primes.
+(7a) uniformly, then couples only a fixed final segment. The
+higher-form estimate is uniform for fixed $R,t$. Neither estimate
+supplies a rate for the entire path law. The argument does not
+address bounded $k$ or profiles forced to have no auxiliary primes.
 
 Independent review remains due, especially of the simultaneous
-support exclusion in (4), the conditional sampling in (6) and
-(16), and the passage from (11) to the local formula (15).
+support exclusions in (4) and (16), the relative label estimate
+(4b), the restricted rectangle law in (7a), the comparison spaces
+in (11), cochain normalization and the product formula (15).
+The extra range (D) uses the cited December statement as an
+external assumption. No replay of its proof is claimed here.
 The rank corollary imports the pointwise theorem with its existing
 review status. The Selmer tower proof does not depend on that input.
