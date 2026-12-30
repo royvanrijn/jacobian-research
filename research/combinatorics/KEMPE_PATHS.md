@@ -172,7 +172,7 @@ above five, since \(y\in D\). We check them separately.
   requires \(k+r=6\) since the two assignments total at most four.
   For \(k=4\) some private five must be beside a six. For \(k\ge5\)
   no further condition is needed. All these words are among the
-  [eight tests by degree](KEMPE_FLOW.md#receiving-above-degree-seven)
+  [tests at degree eight](KEMPE_FLOW.md#receiving-above-degree-seven)
   with two specified senders. Indeed the number of marks requested
   in that generator is \(\max(0,5-k)\), so a single match when
   \(k=4\) suffices. The resulting rankings exclude the entire
@@ -283,7 +283,7 @@ degree-eight and degree-nine words in the preceding receiver tests.
 No disk exceeded the limits of sixteen rim positions or 29 vertices.
 An inconclusive calculation never eliminates a case. These are
 internal finite checks. Formula (5) leaves the charge at vertices
-in \(D\) and on their incident edges to \(A\). For example, at a
-seven with three high neighbours the upper bound in (1) is still
-five. Controlling contributions between such vertices and at
-vertices of higher degree remains open.
+in \(D\) and on their incident edges to \(A\). The
+[branching calculation](KEMPE_FORK.md) reduces the allowance
+when a seven has three pairwise nonadjacent high neighbours.
+The general sum remains open.

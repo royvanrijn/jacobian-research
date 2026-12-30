@@ -206513,12 +206513,43 @@
           "title": "Accounting for arbitrary paths and cycles of sevens",
           "scope": "In a least triangulated counterexample remove the sevens with at most two high neighbours from the charge sum. On the remaining high vertices the sum of min(5,12−d+q,12−2q) is at least 24, where d is full degree and q counts high neighbours. At least five remaining vertices contribute positively. The high subgraph cannot consist entirely of paths and cycles of sevens.",
           "proof_type": "written+exact_certificate",
-          "verification_note": "Internal replay of the finite link inequalities on 256 sides and 1562 marked joint cases. The written accounting includes fives with all neighbours high. Branching sevens and higher degrees remain open.",
+          "verification_note": "Internal replay of the finite link inequalities on 256 sides and 1562 marked joint cases. The written accounting includes fives with all neighbours high. The branching calculation improves the bound at sevens with three independent high neighbours.",
           "sources": [
             {
               "path": "combinatorics/KEMPE_PATHS.md",
-              "sha256": "2e9b63c9cad60f55294b16d0ab68f09c639df63769fa665d82152c8fc3c4f123",
+              "sha256": "450a8025456bc34929ed0d416760d35c0bf7bb5f3b251084c1e4fe7a251153f3",
               "locator": "Theorem (Accounting along high paths)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_kempe_fork.py",
+          "artifact_hash": "sha256:c3a325b885a1cba776ed6a737d57620381f6dfd89a4b6f96e7e44b84b3dac550",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/KEMPE_FORK.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_kempe_fork.py",
+            "combinatorics/replay/check_kempe_paths.py",
+            "combinatorics/replay/check_kempe_chain.py",
+            "combinatorics/replay/check_kempe_flow.py",
+            "combinatorics/replay/check_kempe_fringe.py",
+            "combinatorics/replay/check_kempe_rings.cpp"
+          ],
+          "id": "COMB-KEMPE-FORK",
+          "title": "Three nonadjacent high neighbours at a seven",
+          "scope": "In a least triangulated counterexample reduce the allowance of five in the path sum at a seven with three independent high neighbours to one plus half the number of its two side neighbours outside the path and independent branching classes. If the high vertices are all sevens and induce a triangle-free graph, at least 24 have three high neighbours. If also no five has five high neighbours, at least 16 branches have positive middle assignments and there are at least 32 sevens.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal replay using 212 ordinary and 105 heavy marked cases, two tests on a private flank and the written charge accounting. Positive middle assignments and fives with five high neighbours remain possible.",
+          "sources": [
+            {
+              "path": "combinatorics/KEMPE_FORK.md",
+              "sha256": "62ea1887687f26cc10d2ddc5543d176c11c86d6fd1013f765e3c66932376b6b2",
+              "locator": "Theorem (Branching sevens with independent high neighbours)."
             }
           ]
         },
@@ -207043,7 +207074,7 @@
         "The repair polynomial counts disjoint alternating cycles. Its least exponent is unbounded even at minimum degree five without separating triangles. The examples still have separating quadrilaterals. They do not bound the number of successive exchanges using intermediate matchings.",
         "A strict projective witness requires at least 40 points, rank at least twelve and nullity at least fourteen. Pairwise independence detects the fractional family even in projection. Disjoint supports of weights at most seven covering 20/21 of the positions exclude a gain in every dimension. At rank seven and length sixteen N≥43543. The two-basis minima at ranks seven and eight are 85291 and 390625.",
         "At degrees five and five or five and six a prescribed transfer can lie in a bad exterior class even when a transfer with identical contacts succeeds. A single deletion class can fail at both low neighbours. Bad classes containing transfers have at least 72 and 104 members respectively. Choosing a successful class without a catalogue remains open.",
-        "The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers require at least twelve positive high vertices. A different division of charge excludes arbitrary unions of paths and cycles of sevens. At least five high vertices must be branching sevens or have degree eight through sixteen. Bounding the remaining sum is open."
+        "The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers require at least twelve positive high vertices. A different division of charge excludes arbitrary unions of paths and cycles of sevens. If all high vertices are sevens and induce no triangle, at least 24 have three high neighbours. The general charge sum remains open."
       ]
     },
     {
@@ -534107,6 +534138,49 @@
         "evidence_type": "exact_certificate"
       },
       {
+        "id": "SRC-COMB-FORK-TEST",
+        "title": "Joint constraints on three edges at a branching seven",
+        "scope": "Check the costs on a five with all neighbours high, the side bounds with a possible collision of transfers and the stronger bounds with a heavy middle edge. Use the two-star interval and single-error tests on walks of length at most sixteen.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_kempe_fork.py",
+            "sha256": "c3a325b885a1cba776ed6a737d57620381f6dfd89a4b6f96e7e44b84b3dac550",
+            "locator": "accounting, side_words, ordinary, heavy and private_flank"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_paths.py",
+            "sha256": "e17cd0594c05460392a7d40adfa6d0d712e09866c954c1d070a5cc48f112f47e",
+            "locator": "arms, degrees, share and tester"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_chain.py",
+            "sha256": "645e9e8fc7841a7eb2d0ff0bb431821501fab648873769a719747fdf2010b408",
+            "locator": "least, masks, extend and SPOKES"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_flow.py",
+            "sha256": "d1f8f699ce9381c081e77caac656ebd71f4e00b6de440b958836c1b23f976b95",
+            "locator": "star and expose"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_fringe.py",
+            "sha256": "2a81f8486146f1cb1915903707ef111dd5336d8af28dadda4c9ad60c49998a47",
+            "locator": "orbit, DRIVER and game"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_rings.cpp",
+            "sha256": "59d4b7374c2d2bd1d770a88adf78514755adc7daa83b846a3218aa2823b40e81",
+            "locator": "Disk, Table, Ring, Fill and solve before main"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
         "id": "SRC-COMB-KEMPE-CUTS",
         "title": "Six planar triangulations and the two local contact tables",
         "scope": "Generate each trapped Kempe class from one seed, enumerate all sums by minimum length, solve both first-bit lifts and all second bits, verify every edge and count distinct planes. Check both local replacements and the initial disk and class.",
@@ -534383,11 +534457,16 @@
           },
           {
             "path": "combinatorics/KEMPE_PATHS.md",
-            "sha256": "2e9b63c9cad60f55294b16d0ab68f09c639df63769fa665d82152c8fc3c4f123",
+            "sha256": "450a8025456bc34929ed0d416760d35c0bf7bb5f3b251084c1e4fe7a251153f3",
+            "locator": "Replay and remaining charge"
+          },
+          {
+            "path": "combinatorics/KEMPE_FORK.md",
+            "sha256": "62ea1887687f26cc10d2ddc5543d176c11c86d6fd1013f765e3c66932376b6b2",
             "locator": "Replay and remaining charge"
           }
         ],
-        "next_action": "Extend the edge division to sevens with at least three high neighbours and control the remaining charge at vertices of degree eight and above. First target the five-unit bound at a seven with three high neighbours.",
+        "next_action": "In the triangle-free case of sevens, bound the positive middle assignments and the cost of fives with five high neighbours. Extend the sum to high triangles and vertices of degree eight and above.",
         "assessment": "Prescribing the transfer fails at both edge types even with identical contacts. Prescribing one starting class and allowing both low neighbours can also fail. All three spheres have successful classes on the same edges."
       },
       {
@@ -857818,8 +857897,29 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_PATHS.md",
-          "sha256": "2e9b63c9cad60f55294b16d0ab68f09c639df63769fa665d82152c8fc3c4f123",
+          "sha256": "450a8025456bc34929ed0d416760d35c0bf7bb5f3b251084c1e4fe7a251153f3",
           "locator": "Theorem (Accounting along high paths)."
+        }
+      },
+      {
+        "id": "RULE-COMB-KEMPE-FORK",
+        "premises": [
+          "SRC-COMB-FORK-TEST",
+          "COMB-KEMPE-PATHS",
+          "COMB-KEMPE-CHAIN",
+          "COMB-KEMPE-FLOW",
+          "COMB-KEMPE-CHARGE",
+          "SRC-COMB-KEMPE-SEPARATORS",
+          "COMB-KEMPE-INTERVALS",
+          "COMB-PLANAR-INCIDENCES"
+        ],
+        "conclusion": "COMB-KEMPE-FORK",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/KEMPE_FORK.md",
+          "sha256": "62ea1887687f26cc10d2ddc5543d176c11c86d6fd1013f765e3c66932376b6b2",
+          "locator": "Theorem (Branching sevens with independent high neighbours)."
         }
       },
       {
@@ -1456408,7 +1456508,7 @@
         },
         {
           "path": "combinatorics/KEMPE_PATHS.md",
-          "sha256": "2e9b63c9cad60f55294b16d0ab68f09c639df63769fa665d82152c8fc3c4f123",
+          "sha256": "450a8025456bc34929ed0d416760d35c0bf7bb5f3b251084c1e4fe7a251153f3",
           "role": "evidence",
           "claims": [
             "COMB-KEMPE-PATHS"
@@ -1456541,6 +1456641,56 @@
             }
           ],
           "explanation": "Genus-two 3-spin operations, explicit separating and Pfaffian relations, compact-type completeness and the stable joint equality range."
+        },
+        {
+          "path": "combinatorics/replay/check_kempe_fork.py",
+          "sha256": "c3a325b885a1cba776ed6a737d57620381f6dfd89a4b6f96e7e44b84b3dac550",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-COMB-FORK-TEST",
+            "SRC-COMB-PATHS-TEST",
+            "SRC-COMB-CHAIN-TEST",
+            "SRC-COMB-FLOW-TEST",
+            "SRC-COMB-FRINGE-TEST"
+          ],
+          "gaps": [],
+          "explanation": "Check the costs on a five with all neighbours high, the side bounds with a possible collision of transfers and the stronger bounds with a heavy middle edge. Use the two-star interval and single-error tests on walks of length at most sixteen.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/KEMPE_FORK.md",
+          "sha256": "62ea1887687f26cc10d2ddc5543d176c11c86d6fd1013f765e3c66932376b6b2",
+          "role": "evidence",
+          "claims": [
+            "COMB-KEMPE-FORK"
+          ],
+          "dependencies": [
+            "SRC-COMB-FORK-TEST",
+            "COMB-KEMPE-PATHS",
+            "COMB-KEMPE-CHAIN",
+            "COMB-KEMPE-FLOW",
+            "COMB-KEMPE-CHARGE",
+            "SRC-COMB-KEMPE-SEPARATORS",
+            "COMB-KEMPE-INTERVALS",
+            "COMB-PLANAR-INCIDENCES"
+          ],
+          "gaps": [
+            "GAP-COMB-KEMPE-ADJACENT"
+          ],
+          "explanation": "Combine the side assignments at a seven with three independent high neighbours and bound the simultaneous use of neighbouring vertices and five-tips.",
+          "statements": [
+            {
+              "locator": "Theorem (Branching sevens with independent high neighbours).",
+              "kind": "theorem",
+              "line": 29,
+              "title": "Theorem (Branching sevens with independent high neighbours).",
+              "nodes": [
+                "COMB-KEMPE-FORK"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
         }
       ]
     },

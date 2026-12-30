@@ -133957,7 +133957,7 @@ A strict projective witness requires at least 40 points, rank at least twelve an
 
 At degrees five and five or five and six a prescribed transfer can lie in a bad exterior class even when a transfer with identical contacts succeeds. A single deletion class can fail at both low neighbours. Bad classes containing transfers have at least 72 and 104 members respectively. Choosing a successful class without a catalogue remains open.
 
-The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers require at least twelve positive high vertices. A different division of charge excludes arbitrary unions of paths and cycles of sevens. At least five high vertices must be branching sevens or have degree eight through sixteen. Bounding the remaining sum is open.
+The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers require at least twelve positive high vertices. A different division of charge excludes arbitrary unions of paths and cycles of sevens. If all high vertices are sevens and induce no triangle, at least 24 have three high neighbours. The general charge sum remains open.
 
 ### COMB-PETERSEN-52
 
@@ -136873,7 +136873,21 @@ The rank-four weights give a strict comparison at every positively charged verte
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal replay of the finite link inequalities on 256 sides and 1562 marked joint cases. The written accounting includes fives with all neighbours high. Branching sevens and higher degrees remain open.
+**Verification limits:** Internal replay of the finite link inequalities on 256 sides and 1562 marked joint cases. The written accounting includes fives with all neighbours high. The branching calculation improves the bound at sevens with three independent high neighbours.
+
+### COMB-KEMPE-FORK
+
+[Three nonadjacent high neighbours at a seven](combinatorics/KEMPE_FORK.md)
+
+**Exact scope:** In a least triangulated counterexample reduce the allowance of five in the path sum at a seven with three independent high neighbours to one plus half the number of its two side neighbours outside the path and independent branching classes. If the high vertices are all sevens and induce a triangle-free graph, at least 24 have three high neighbours. If also no five has five high neighbours, at least 16 branches have positive middle assignments and there are at least 32 sevens.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal replay using 212 ordinary and 105 heavy marked cases, two tests on a private flank and the written charge accounting. Positive middle assignments and fives with five high neighbours remain possible.
 
 ### COMB-PARITY-JOINS
 
