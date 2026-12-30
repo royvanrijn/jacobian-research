@@ -3198,6 +3198,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Uniform comparison tests in a star and fair endpoint products | Internal result | proved | [Source](HECKE_FIXED_FOUR.md) |
 | Uniform prime averages for comparisons on three vertices at 431 | Internal result | proved | [Source](HECKE_FOUR_QUARTER.md) |
 | An unconditional quarter law for two moving primes at 431 | Internal result | proved | [Source](HECKE_FOUR_QUARTER.md) |
+| Joint relative signs in every component of the four-prime comparison graph | Internal result | proved | [Source](HECKE_FIXED_FOUR.md) |
+| Every finite second-pairing pattern with one prime and every countable matrix at 431 | Internal result | proved | [Source](HECKE_FIXED_FOUR.md) |
+| Nearly uniform second-pairing frequencies on every finite subset of one sequence | Internal result | proved | [Source](HECKE_FIXED_FOUR.md) |
+| Conditional uniform absolute bits on any successful four-prime star | Internal result | conditional | [Source](HECKE_FIXED_FOUR.md) |
+| Every countable graph from the second pairing on twists by −7·13·pᵢpⱼ | Internal result | proved | [Source](HECKE_FIXED_FOUR.md) |
 | The individual second sign at four factors by opposite residue tests | Internal result | proved | [Source](HECKE_FOUR_SPIN.md) |
 | Conditional density one quarter for the second stop at 13,137,181 | Internal result | conditional | [Source](HECKE_FOUR_SPIN.md) |
 | A large character sum alternative at every long length for the fixed four-prime row | Internal result | proved | [Source](HECKE_FOUR_SPIN.md) |
@@ -4214,6 +4219,7 @@ Scope limits:
 - On the first opposite 431 plane, the ordinary two-part reads all heights on inert products. A modified theta minimum detects first-zero primes among three-cycles with the sharp split rate 3/8. The square-shift parity for the second bit is balanced on prime pairs. The individual prime law and unconditional finite governability remain open.
 - For a fixed nonedge a,b in P₁ at 431, including 13,137, let p in P₁ and q in P₃ run over [X,2X] with pq the only edge on the four vertices. The proportions stopping at one, stopping at two and surviving both tend unconditionally to 1/2, 1/4 and 1/4. The quarter law for Sha[2∞] ≅ (Z/4)² also holds by row outside O_δ(X^δ) moving p for every fixed 0<δ<1.
 - With four transposition factors at 431 and an old nonedge a,b, the second stopping event and survival past it each have relative upper density at least 1/64 except possibly at one third vertex per first type. At least two of 73,181,193 work for 13,137. The individual spin formula gives density 1/4 at r=2 under the short character sum conjecture, including for 181. Unconditional infinitude there remains open.
+- At 431, for the nonedge 13,137 and any other nonedge in P₁, one infinite sequence supports every finite second-pairing word with a shared varying prime. Two increasing sequences realize any countable binary matrix. A stop gives rank zero and two-primary group (ℤ/4)². Survival allows a zero coefficient. Near-uniform absolute frequencies hold along common subsequences on a selected sequence. The base −91 gives every countable graph on one sequence.
 
 Tracked obligations (computed states):
 

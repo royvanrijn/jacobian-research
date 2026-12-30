@@ -170224,7 +170224,7 @@
         },
         {
           "checker": "arithmetic/hecke-slice-profiles/replay/check_fixed_sha_row.py",
-          "artifact_hash": "sha256:940952b82190e191756386cfea74d7a15d009f36db9d666ece3b5945710ac168",
+          "artifact_hash": "sha256:64ff40106a30397b45231d7b5cab16571f5945e7fd3b705bcb921ee4f3dd54c9",
           "independent_replay": false,
           "formal_verification": false,
           "external_review": false,
@@ -170245,7 +170245,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_FIXED_FOUR.md",
-              "sha256": "cd2982ff5ce9a8cc1b7df73bc3d4bf12b52843a5da5918e88147e68228bec84c",
+              "sha256": "a6700aab60a1042daac7a3a374223eb8d749c47350a1fd9f4859478c0069f4a0",
               "locator": "Sections 2 and 3, Lemma 2 and (3)–(6)"
             },
             {
@@ -170272,7 +170272,7 @@
         },
         {
           "checker": "arithmetic/hecke-slice-profiles/replay/check_fixed_sha_row.py",
-          "artifact_hash": "sha256:940952b82190e191756386cfea74d7a15d009f36db9d666ece3b5945710ac168",
+          "artifact_hash": "sha256:64ff40106a30397b45231d7b5cab16571f5945e7fd3b705bcb921ee4f3dd54c9",
           "independent_replay": false,
           "formal_verification": false,
           "external_review": false,
@@ -170293,7 +170293,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_FIXED_FOUR.md",
-              "sha256": "cd2982ff5ce9a8cc1b7df73bc3d4bf12b52843a5da5918e88147e68228bec84c",
+              "sha256": "a6700aab60a1042daac7a3a374223eb8d749c47350a1fd9f4859478c0069f4a0",
               "locator": "Section 4, Lemma 3"
             },
             {
@@ -170358,6 +170358,140 @@
               "path": "arithmetic/HECKE_FOUR_QUARTER.md",
               "sha256": "1585e5c5e678cf143f10a1f9f228cfa612e9bbd811f3e9c3542f3db4193af3e7",
               "locator": "Theorem 1 in Section 1, the stopping criterion (2), and the signed and unsigned second moments in Section 4, equation (5)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-FOUR-JOINT",
+          "title": "Joint relative signs in every component of the four-prime comparison graph",
+          "state": "proved",
+          "scope": "For a fixed finite same-type list, conditional on the incidences and a positive-density comparison graph, choose one root per component. All products of a nonroot sign with its root sign are jointly independent fair signs in natural prime density.",
+          "canonical_source": "arithmetic/HECKE_FIXED_FOUR.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof using the explicit translations, beyond pairwise fairness. The root signs are undetermined and edge bits sum to zero around cycles.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FIXED_FOUR.md",
+              "sha256": "a6700aab60a1042daac7a3a374223eb8d749c47350a1fd9f4859478c0069f4a0",
+              "locator": "Section 4, Lemma 3A and the vertex translations in the proof of Lemma 3"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-FOUR-UNIVERSAL",
+          "title": "Every finite second-pairing pattern with one prime and every countable matrix at 431",
+          "state": "proved",
+          "scope": "For any nonedge a,b in P₁ and either first type, remove finitely many primes from each matched side P,Q of Section 7. Every finite word of absence, stop at two or survival past two has positive limiting frequency along common cutoffs in either direction. On a successful spanning star with n present vertices the n−1 relative bits are jointly fair. Increasing prime sequences realize every countable matrix for E_{−abpq}. At 13,137 the fixed list 73,181,193 has witnesses for all eight binary words.",
+          "canonical_source": "arithmetic/HECKE_FIXED_FOUR.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_fixed_sha_row.py",
+          "artifact_hash": "sha256:64ff40106a30397b45231d7b5cab16571f5945e7fd3b705bcb921ee4f3dd54c9",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_fixed_sha_row.py",
+            "../unpublished/universal-binary-codes/verify.py",
+            "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp"
+          ],
+          "proof_type": "written with finite examples",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof. The checker verifies the eight displayed common primes, their incidences and all 24 nonzero coefficients. Infinitude for the three named vertices together is not inferred. Survival allows a zero coefficient in general.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FIXED_FOUR.md",
+              "sha256": "a6700aab60a1042daac7a3a374223eb8d749c47350a1fd9f4859478c0069f4a0",
+              "locator": "Section 7, Theorem 4, (7)–(8), and the signed coefficients in Section 6"
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "../unpublished/universal-binary-codes/verify.py",
+              "sha256": "bc745f26244482ea37587871507af32a494ad511d63daa83bc2c88aa5e2850b6"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
+              "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-FOUR-WORDS",
+          "title": "Nearly uniform second-pairing frequencies on every finite subset of one sequence",
+          "state": "proved",
+          "scope": "For either direction of Theorem 4 any common subsequential limit on finite lists is bounded by 16 times the product law (1/2,1/4,1/4) for absence, stop and survival. For each 0<ε<1 an increasing sequence attains relative error at most ε simultaneously for all its finite word masses in this limit. On each common surviving row the comparison law is uniform on binary words to this relative error.",
+          "canonical_source": "arithmetic/HECKE_FIXED_FOUR.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof. The sequence can depend on the tolerance and cutoff subsequence. No convergence along all prime cutoffs is claimed.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FIXED_FOUR.md",
+              "sha256": "a6700aab60a1042daac7a3a374223eb8d749c47350a1fd9f4859478c0069f4a0",
+              "locator": "Section 8, Theorem 5, (9)–(10)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-FOUR-STAR-LAW",
+          "title": "Conditional uniform absolute bits on any successful four-prime star",
+          "state": "proved",
+          "scope": "Under the short real character sum conjecture for all fixed exponents, for any n fixed vertices in P the absolute second bits have relative natural density 2^(−n) per word on the all-present successful spanning star in Q.",
+          "canonical_source": "arithmetic/HECKE_FIXED_FOUR.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Conditional internal deduction using all fixed exponents for the extra Frobenius conditions. The individual unrefined row estimate alone does not give the result.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FIXED_FOUR.md",
+              "sha256": "a6700aab60a1042daac7a3a374223eb8d749c47350a1fd9f4859478c0069f4a0",
+              "locator": "Section 8, Corollary 6, using the Frobenius event (7)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-FOUR-PAIR-GRAPH",
+          "title": "Every countable graph from the second pairing on twists by −7·13·pᵢpⱼ",
+          "state": "proved",
+          "scope": "For any countable simple graph an increasing sequence of primes in P₁ gives a Selmer plane and vanishing first form on each distinct pair twist E_{−7·13·pᵢpⱼ}. Exactly the edges stop at the second form. The other pairs survive it.",
+          "canonical_source": "arithmetic/HECKE_FIXED_FOUR.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof with the integral model and reduction in Section 9. The base here is −91. A surviving pair need not have finite stopping height.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FIXED_FOUR.md",
+              "sha256": "a6700aab60a1042daac7a3a374223eb8d749c47350a1fd9f4859478c0069f4a0",
+              "locator": "Section 9, Corollary 7, and the insertion identity of Section 2"
             }
           ]
         },
@@ -170479,7 +170613,7 @@
         },
         {
           "checker": "arithmetic/hecke-slice-profiles/replay/check_fixed_sha_row.py",
-          "artifact_hash": "sha256:940952b82190e191756386cfea74d7a15d009f36db9d666ece3b5945710ac168",
+          "artifact_hash": "sha256:64ff40106a30397b45231d7b5cab16571f5945e7fd3b705bcb921ee4f3dd54c9",
           "independent_replay": false,
           "formal_verification": false,
           "external_review": false,
@@ -170500,7 +170634,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_FIXED_FOUR.md",
-              "sha256": "cd2982ff5ce9a8cc1b7df73bc3d4bf12b52843a5da5918e88147e68228bec84c",
+              "sha256": "a6700aab60a1042daac7a3a374223eb8d749c47350a1fd9f4859478c0069f4a0",
               "locator": "Theorem 1 in Section 1 with proof in Section 5 and the three types checked in Section 6"
             },
             {
@@ -192865,7 +192999,8 @@
         "At 431 an isolated edge keeps the Selmer classes on the fixed vertices. The next coefficient bits on all old nonedges are independent and uniform in the row. At each fixed height H, with 2H−1 extra fixed transposition primes and one varying prime, all assignments of paired two-primary groups through exponent 2^H occur with positive upper density. The approximation to the higher law uses common subsequences of cutoffs. The bare two-prime row is separate.",
         "On the first opposite 431 plane, the ordinary two-part reads all heights on inert products. A modified theta minimum detects first-zero primes among three-cycles with the sharp split rate 3/8. The square-shift parity for the second bit is balanced on prime pairs. The individual prime law and unconditional finite governability remain open.",
         "For a fixed nonedge a,b in P₁ at 431, including 13,137, let p in P₁ and q in P₃ run over [X,2X] with pq the only edge on the four vertices. The proportions stopping at one, stopping at two and surviving both tend unconditionally to 1/2, 1/4 and 1/4. The quarter law for Sha[2∞] ≅ (Z/4)² also holds by row outside O_δ(X^δ) moving p for every fixed 0<δ<1.",
-        "With four transposition factors at 431 and an old nonedge a,b, the second stopping event and survival past it each have relative upper density at least 1/64 except possibly at one third vertex per first type. At least two of 73,181,193 work for 13,137. The individual spin formula gives density 1/4 at r=2 under the short character sum conjecture, including for 181. Unconditional infinitude there remains open."
+        "With four transposition factors at 431 and an old nonedge a,b, the second stopping event and survival past it each have relative upper density at least 1/64 except possibly at one third vertex per first type. At least two of 73,181,193 work for 13,137. The individual spin formula gives density 1/4 at r=2 under the short character sum conjecture, including for 181. Unconditional infinitude there remains open.",
+        "At 431, for the nonedge 13,137 and any other nonedge in P₁, one infinite sequence supports every finite second-pairing word with a shared varying prime. Two increasing sequences realize any countable binary matrix. A stop gives rank zero and two-primary group (ℤ/4)². Survival allows a zero coefficient. Near-uniform absolute frequencies hold along common subsequences on a selected sequence. The base −91 gives every countable graph on one sequence."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -569136,7 +569271,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_FIXED_FOUR.md",
-            "sha256": "cd2982ff5ce9a8cc1b7df73bc3d4bf12b52843a5da5918e88147e68228bec84c",
+            "sha256": "a6700aab60a1042daac7a3a374223eb8d749c47350a1fd9f4859478c0069f4a0",
             "locator": "Section 6, Open problem"
           },
           {
@@ -876634,7 +876769,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_FIXED_FOUR.md",
-          "sha256": "cd2982ff5ce9a8cc1b7df73bc3d4bf12b52843a5da5918e88147e68228bec84c",
+          "sha256": "a6700aab60a1042daac7a3a374223eb8d749c47350a1fd9f4859478c0069f4a0",
           "locator": "Sections 2 and 3, Lemma 2 and (3)–(6)"
         },
         "assessment": "Correct the old lifts by a diagonal class to kill their unramified localization. With the two entries zero their differences from orthogonal lifts lie in an isotropic space."
@@ -876652,7 +876787,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_FIXED_FOUR.md",
-          "sha256": "cd2982ff5ce9a8cc1b7df73bc3d4bf12b52843a5da5918e88147e68228bec84c",
+          "sha256": "a6700aab60a1042daac7a3a374223eb8d749c47350a1fd9f4859478c0069f4a0",
           "locator": "Section 4, Lemma 3"
         },
         "assessment": "Ordinary commutators translate one star entry. A nested inertia commutator flips all comparison signs incident with one vertex while preserving every test."
@@ -876698,6 +876833,103 @@
         "assessment": "Compare each sign with the signs of its neighbors. The two star moments bound the mean square of every subset sum. Apply this bound separately to rows biased in either direction, then count the two first-form labels."
       },
       {
+        "id": "RULE-ARITH-HECKE-FOUR-JOINT",
+        "premises": [
+          "ARITH-HECKE-FOUR-TRANSLATIONS",
+          "ARITH-HECKE-FOUR-COMPARISON",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-FOUR-JOINT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_FIXED_FOUR.md",
+          "sha256": "a6700aab60a1042daac7a3a374223eb8d749c47350a1fd9f4859478c0069f4a0",
+          "locator": "Section 4, Lemma 3A and the vertex translations in the proof of Lemma 3"
+        },
+        "assessment": "At a nonroot vertex the nested commutator flips that vertex’s path sum alone. These bijections translate the entire vector of relative signs."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-FOUR-UNIVERSAL",
+        "premises": [
+          "ARITH-HECKE-FOUR-JOINT",
+          "ARITH-HECKE-FOUR-TRANSLATIONS",
+          "ARITH-HECKE-FOUR-COMPARISON",
+          "ARITH-UBC-PAIRING-ROW",
+          "ARITH-HECKE-SHA-ROW",
+          "ARITH-HECKE-RADO-SELMER",
+          "ARITH-UBC-GRAPH-KERNEL",
+          "EXT-HECKE-RADO-UNCHANGED-PLACES",
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "ARITH-HECKE-SHA-CANCELLATION",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-FOUR-UNIVERSAL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_FIXED_FOUR.md",
+          "sha256": "a6700aab60a1042daac7a3a374223eb8d749c47350a1fd9f4859478c0069f4a0",
+          "locator": "Section 7, Theorem 4, (7)–(8), and the signed coefficients in Section 6"
+        },
+        "assessment": "The two possible orientations on a spanning star preclude disjoint index sets of missing words. Reverse the comparison using the unramified multiplicative condition at 431. Alternate finite extensions to fill a countable array."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-FOUR-WORDS",
+        "premises": [
+          "ARITH-HECKE-FOUR-JOINT",
+          "ARITH-HECKE-FOUR-TRANSLATIONS",
+          "ARITH-HECKE-FOUR-UNIVERSAL"
+        ],
+        "conclusion": "ARITH-HECKE-FOUR-WORDS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_FIXED_FOUR.md",
+          "sha256": "a6700aab60a1042daac7a3a374223eb8d749c47350a1fd9f4859478c0069f4a0",
+          "locator": "Section 8, Theorem 5, (9)–(10)"
+        },
+        "assessment": "Four components suffice with probability tending to one on enlarged lists. Count relative assignments, then use the bounded density to approximate successive conditional masses."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-FOUR-STAR-LAW",
+        "premises": [
+          "ARITH-HECKE-FOUR-UNIVERSAL",
+          "ARITH-HECKE-FOUR-SPIN-LAW"
+        ],
+        "conclusion": "ARITH-HECKE-FOUR-STAR-LAW",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_FIXED_FOUR.md",
+          "sha256": "a6700aab60a1042daac7a3a374223eb8d749c47350a1fd9f4859478c0069f4a0",
+          "locator": "Section 8, Corollary 6, using the Frobenius event (7)"
+        },
+        "assessment": "Fix the relative word. The refined individual spin law gives a fair bit at the centre, selecting between the two complementary assignments."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-FOUR-PAIR-GRAPH",
+        "premises": [
+          "ARITH-HECKE-FOUR-UNIVERSAL",
+          "ARITH-HECKE-FOUR-JOINT",
+          "ARITH-HECKE-FOUR-COMPARISON",
+          "ARITH-UBC-PAIRING-ROW",
+          "ARITH-HECKE-SHA-ROW",
+          "ARITH-HECKE-RADO-SELMER",
+          "ARITH-UBC-GRAPH-KERNEL",
+          "EXT-HECKE-RADO-UNCHANGED-PLACES"
+        ],
+        "conclusion": "ARITH-HECKE-FOUR-PAIR-GRAPH",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_FIXED_FOUR.md",
+          "sha256": "a6700aab60a1042daac7a3a374223eb8d749c47350a1fd9f4859478c0069f4a0",
+          "locator": "Section 9, Corollary 7, and the insertion identity of Section 2"
+        },
+        "assessment": "The point (65,1339) is nonzero modulo doubling by reduction at two. The base pairing vanishes, so both vertex sets can coincide. Apply the finite deletion argument and extend one vertex at a time."
+      },
+      {
         "id": "RULE-ARITH-HECKE-FOUR-EXCEPTIONS",
         "premises": [
           "ARITH-HECKE-FOUR-COMPARISON",
@@ -876710,7 +876942,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_FIXED_FOUR.md",
-          "sha256": "cd2982ff5ce9a8cc1b7df73bc3d4bf12b52843a5da5918e88147e68228bec84c",
+          "sha256": "a6700aab60a1042daac7a3a374223eb8d749c47350a1fd9f4859478c0069f4a0",
           "locator": "Theorem 1 in Section 1 with proof in Section 5 and the three types checked in Section 6"
         },
         "assessment": "Each sign product occurs on a positive proportion of shared rows. Count components by reciprocal closed degrees and use Cauchy with cancellation of within-component products."
@@ -972816,6 +973048,15 @@
                 "ARITH-UBC-GRAPH-KERNEL",
                 "ARITH-HECKE-FOUR-COMPARISON"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_FIXED_FOUR.md",
+              "locator": "Sections 7 and 9, Lemma 2.10(iii), (v) for unramified twists at 431 and two",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-FOUR-UNIVERSAL",
+                "ARITH-HECKE-FOUR-PAIR-GRAPH"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1030242,6 +1030483,28 @@
               "role": "context",
               "nodes": [
                 "COMB-PFAFFIAN-EXPANDERS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HECKE-DUCHI-VC",
+          "title": "VC-Dimension, Covering, and Packing",
+          "citation": "John Duchi, Notes for Statistics 300b, March 2, 2017, Lemma 2.1.",
+          "identifiers": {},
+          "urls": [
+            "https://web.stanford.edu/class/stats300b/Notes/vc-dimension.pdf"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "verification_basis": "Read the shattering definition and Lemma 2.1. The finite comparison uses the binomial sum through m−1 on 2m positions. The proof of Theorem 4 uses the disjoint-block argument directly.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_FIXED_FOUR.md",
+              "locator": "Section 7, Sauer–Shelah comparison after (8)",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-FOUR-UNIVERSAL"
               ]
             }
           ]
@@ -1411903,12 +1412166,17 @@
         },
         {
           "path": "arithmetic/HECKE_FIXED_FOUR.md",
-          "sha256": "cd2982ff5ce9a8cc1b7df73bc3d4bf12b52843a5da5918e88147e68228bec84c",
+          "sha256": "a6700aab60a1042daac7a3a374223eb8d749c47350a1fd9f4859478c0069f4a0",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-FOUR-EXCEPTIONS",
             "ARITH-HECKE-FOUR-COMPARISON",
-            "ARITH-HECKE-FOUR-TRANSLATIONS"
+            "ARITH-HECKE-FOUR-TRANSLATIONS",
+            "ARITH-HECKE-FOUR-JOINT",
+            "ARITH-HECKE-FOUR-UNIVERSAL",
+            "ARITH-HECKE-FOUR-WORDS",
+            "ARITH-HECKE-FOUR-STAR-LAW",
+            "ARITH-HECKE-FOUR-PAIR-GRAPH"
           ],
           "dependencies": [
             "ARITH-UBC-GRAPH-KERNEL",
@@ -1411921,17 +1412189,18 @@
             "EXT-HECKE-SHAPIRO-PAIRING",
             "EXT-HECKE-RADO-UNCHANGED-PLACES",
             "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
-            "SRC-HECKE-SEL-TRIPLE-COMMUTATOR"
+            "SRC-HECKE-SEL-TRIPLE-COMMUTATOR",
+            "ARITH-HECKE-FOUR-SPIN-LAW"
           ],
           "gaps": [
             "GAP-ARITH-HECKE-FOUR-181"
           ],
-          "explanation": "Four-factor comparison of second pairings, uniformity of differences on a graph, bounded exceptions and the exact fixed-prime question.",
+          "explanation": "Second-pairing comparison, joint relative signs, bounded exceptions, the individual open problem, finite patterns, countable arrays, subsequential laws and the graph for base −91.",
           "statements": [
             {
               "locator": "Theorem 1 (an exceptional set for the third prime).",
               "kind": "theorem",
-              "line": 67,
+              "line": 74,
               "title": "Theorem 1 (an exceptional set for the third prime).",
               "nodes": [
                 "ARITH-HECKE-FOUR-EXCEPTIONS"
@@ -1411941,7 +1412210,7 @@
             {
               "locator": "Lemma 2 (a comparison on fixed classes).",
               "kind": "lemma",
-              "line": 138,
+              "line": 145,
               "title": "Lemma 2 (a comparison on fixed classes).",
               "nodes": [
                 "ARITH-HECKE-FOUR-COMPARISON"
@@ -1411951,10 +1412220,60 @@
             {
               "locator": "Lemma 3 (translations).",
               "kind": "lemma",
-              "line": 222,
+              "line": 229,
               "title": "Lemma 3 (translations).",
               "nodes": [
                 "ARITH-HECKE-FOUR-TRANSLATIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma 3A (joint relative signs).",
+              "kind": "lemma",
+              "line": 289,
+              "title": "Lemma 3A (joint relative signs).",
+              "nodes": [
+                "ARITH-HECKE-FOUR-JOINT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 4 (universality in both directions).",
+              "kind": "theorem",
+              "line": 474,
+              "title": "Theorem 4 (universality in both directions).",
+              "nodes": [
+                "ARITH-HECKE-FOUR-UNIVERSAL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 5 (simultaneous approximation).",
+              "kind": "theorem",
+              "line": 635,
+              "title": "Theorem 5 (simultaneous approximation).",
+              "nodes": [
+                "ARITH-HECKE-FOUR-WORDS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary 6 (conditional absolute law on a star).",
+              "kind": "corollary",
+              "line": 718,
+              "title": "Corollary 6 (conditional absolute law on a star).",
+              "nodes": [
+                "ARITH-HECKE-FOUR-STAR-LAW"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary 7 (one sequence for pair readings).",
+              "kind": "corollary",
+              "line": 736,
+              "title": "Corollary 7 (one sequence for pair readings).",
+              "nodes": [
+                "ARITH-HECKE-FOUR-PAIR-GRAPH"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -1412005,16 +1412324,17 @@
         },
         {
           "path": "arithmetic/hecke-slice-profiles/replay/check_fixed_sha_row.py",
-          "sha256": "940952b82190e191756386cfea74d7a15d009f36db9d666ece3b5945710ac168",
+          "sha256": "64ff40106a30397b45231d7b5cab16571f5945e7fd3b705bcb921ee4f3dd54c9",
           "role": "evidence",
           "claims": [],
           "dependencies": [
             "ARITH-HECKE-FOUR-EXCEPTIONS",
             "ARITH-HECKE-FOUR-COMPARISON",
-            "ARITH-UBC-GRAPH-KERNEL"
+            "ARITH-UBC-GRAPH-KERNEL",
+            "ARITH-HECKE-FOUR-UNIVERSAL"
           ],
           "gaps": [],
-          "explanation": "Direct lattice counts through the full row to 200000, the common witness at 367 and 64 binary lift checks.",
+          "explanation": "Lattice counts through the full row to 200000, the common witness at 367, the 24 coefficients for eight simultaneous words and 64 binary lift checks.",
           "statements": []
         },
         {

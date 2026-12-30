@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 24383 claim/source nodes, 19262 implication rules and 154 documented equivalence components. conditional: 265; falsified: 51; open: 981; proved: 23086.
+The graph contains 24388 claim/source nodes, 19267 implication rules and 154 documented equivalence components. conditional: 266; falsified: 51; open: 981; proved: 23090.
 
 The complete endpoint inventory contains 1187 records. Curated topic obligation lists omit 157 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -9895,6 +9895,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** With four transposition factors at 431 and an old nonedge a,b, the second stopping event and survival past it each have relative upper density at least 1/64 except possibly at one third vertex per first type. At least two of 73,181,193 work for 13,137. The individual spin formula gives density 1/4 at r=2 under the short character sum conjecture, including for 181. Unconditional infinitude there remains open.
 
+**Authored scope assessment:** At 431, for the nonedge 13,137 and any other nonedge in P₁, one infinite sequence supports every finite second-pairing word with a shared varying prime. Two increasing sequences realize any countable binary matrix. A stop gives rank zero and two-primary group (ℤ/4)². Survival allows a zero coefficient. Near-uniform absolute frequencies hold along common subsequences on a selected sequence. The base −91 gives every countable graph on one sequence.
+
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
 | [ARITHMETIC-COMMON-ARITHMETIC-FIBERS](../unpublished/common-arithmetic-fibers/main.tex) | proved | partial | none in declared routes |
@@ -13087,6 +13089,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-FOUR-TRANSLATIONS](arithmetic/HECKE_FIXED_FOUR.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-FOUR-UNIFORM](arithmetic/HECKE_FOUR_QUARTER.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-FOUR-QUARTER](arithmetic/HECKE_FOUR_QUARTER.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-FOUR-JOINT](arithmetic/HECKE_FIXED_FOUR.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-FOUR-UNIVERSAL](arithmetic/HECKE_FIXED_FOUR.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-FOUR-WORDS](arithmetic/HECKE_FIXED_FOUR.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-FOUR-STAR-LAW](arithmetic/HECKE_FIXED_FOUR.md) | conditional | partial | HYP-ARITH-HECKE-SHORT-REAL-SUMS (open) |
+| [ARITH-HECKE-FOUR-PAIR-GRAPH](arithmetic/HECKE_FIXED_FOUR.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-FOUR-SPIN](arithmetic/HECKE_FOUR_SPIN.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-FOUR-SPIN-LAW](arithmetic/HECKE_FOUR_SPIN.md) | conditional | partial | HYP-ARITH-HECKE-SHORT-REAL-SUMS (open) |
 | [ARITH-HECKE-FOUR-SPIN-ALTERNATIVE](arithmetic/HECKE_FOUR_SPIN.md) | proved | partial | none in declared routes |
@@ -14855,7 +14862,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (9179 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (9184 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

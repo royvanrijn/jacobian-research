@@ -72109,6 +72109,8 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** With four transposition factors at 431 and an old nonedge a,b, the second stopping event and survival past it each have relative upper density at least 1/64 except possibly at one third vertex per first type. At least two of 73,181,193 work for 13,137. The individual spin formula gives density 1/4 at r=2 under the short character sum conjecture, including for 181. Unconditional infinitude there remains open.
 
+**Authored scope assessment:** At 431, for the nonedge 13,137 and any other nonedge in P₁, one infinite sequence supports every finite second-pairing word with a shared varying prime. Two increasing sequences realize any countable binary matrix. A stop gives rank zero and two-primary group (ℤ/4)². Survival allows a zero coefficient. Near-uniform absolute frequencies hold along common subsequences on a selected sequence. The base −91 gives every countable graph on one sequence.
+
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
 [Over Characteristic Zero, Every Finite Etale Algebra of Rank at Least Three Is a Full Keller Fiber](../unpublished/common-arithmetic-fibers/main.tex)
@@ -116838,6 +116840,78 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal written proof. The nonedge 13,137 is checked by cubic descent. A two-edge path controls both the degree variance and the signed sum, uniformly on subsets of the retained primes. No individual fixed-p law or higher stopping law follows.
+
+### ARITH-HECKE-FOUR-JOINT
+
+[Joint relative signs in every component of the four-prime comparison graph](arithmetic/HECKE_FIXED_FOUR.md)
+
+**Exact scope:** For a fixed finite same-type list, conditional on the incidences and a positive-density comparison graph, choose one root per component. All products of a nonroot sign with its root sign are jointly independent fair signs in natural prime density.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof using the explicit translations, beyond pairwise fairness. The root signs are undetermined and edge bits sum to zero around cycles.
+
+### ARITH-HECKE-FOUR-UNIVERSAL
+
+[Every finite second-pairing pattern with one prime and every countable matrix at 431](arithmetic/HECKE_FIXED_FOUR.md)
+
+**Exact scope:** For any nonedge a,b in P₁ and either first type, remove finitely many primes from each matched side P,Q of Section 7. Every finite word of absence, stop at two or survival past two has positive limiting frequency along common cutoffs in either direction. On a successful spanning star with n present vertices the n−1 relative bits are jointly fair. Increasing prime sequences realize every countable matrix for E_{−abpq}. At 13,137 the fixed list 73,181,193 has witnesses for all eight binary words.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof. The checker verifies the eight displayed common primes, their incidences and all 24 nonzero coefficients. Infinitude for the three named vertices together is not inferred. Survival allows a zero coefficient in general.
+
+### ARITH-HECKE-FOUR-WORDS
+
+[Nearly uniform second-pairing frequencies on every finite subset of one sequence](arithmetic/HECKE_FIXED_FOUR.md)
+
+**Exact scope:** For either direction of Theorem 4 any common subsequential limit on finite lists is bounded by 16 times the product law (1/2,1/4,1/4) for absence, stop and survival. For each 0<ε<1 an increasing sequence attains relative error at most ε simultaneously for all its finite word masses in this limit. On each common surviving row the comparison law is uniform on binary words to this relative error.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof. The sequence can depend on the tolerance and cutoff subsequence. No convergence along all prime cutoffs is claimed.
+
+### ARITH-HECKE-FOUR-STAR-LAW
+
+[Conditional uniform absolute bits on any successful four-prime star](arithmetic/HECKE_FIXED_FOUR.md)
+
+**Exact scope:** Under the short real character sum conjecture for all fixed exponents, for any n fixed vertices in P the absolute second bits have relative natural density 2^(−n) per word on the all-present successful spanning star in Q.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** HYP-ARITH-HECKE-SHORT-REAL-SUMS (open).
+
+**Conditional assumptions:** HYP-ARITH-HECKE-SHORT-REAL-SUMS.
+
+**Verification limits:** Conditional internal deduction using all fixed exponents for the extra Frobenius conditions. The individual unrefined row estimate alone does not give the result.
+
+### ARITH-HECKE-FOUR-PAIR-GRAPH
+
+[Every countable graph from the second pairing on twists by −7·13·pᵢpⱼ](arithmetic/HECKE_FIXED_FOUR.md)
+
+**Exact scope:** For any countable simple graph an increasing sequence of primes in P₁ gives a Selmer plane and vanishing first form on each distinct pair twist E_{−7·13·pᵢpⱼ}. Exactly the edges stop at the second form. The other pairs survive it.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof with the integral model and reduction in Section 9. The base here is −91. A surviving pair need not have finite stopping height.
 
 ### ARITH-HECKE-FOUR-SPIN
 

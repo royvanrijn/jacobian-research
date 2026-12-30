@@ -1,7 +1,14 @@
 # The second pairing with four prime factors at 431
 
 Fix the nonedge $13,137$ in the [prime graph](HECKE_RADO_VALUES.md).
-There is an unconditional result with **at most two exceptions** in
+One increasing sequence of third primes $p_i$ supports **every
+finite binary word**. For infinitely many common $q$ the twists
+$E_{-13\cdot137\cdot p_iq}$ at the selected positions stop at
+the second pairing or survive it as prescribed. Section 7 proves
+more. Two increasing prime sequences realize any countable binary
+matrix, with one prime for each row and one for each column.
+
+There is also an individual result with **at most two exceptions** in
 the third prime. For all other choices of an isolated third vertex $p$,
 infinitely many primes meeting just $p$ give rank zero and two-primary
 Tate–Shafarevich group $(\mathbb Z/4)^2$. No additional prime occurs
@@ -259,8 +266,9 @@ it flips exactly one chosen entry. This proves part 1 by
 Chebotarev. We do not assume independence around cycles.
 
 Next take $h,h'$ evaluating only on $x,y$ respectively with
-values pairing to one. For a vertex $p$ take inertia $g$ at $p$.
-It fixes $V$ and swaps the two coordinates exactly on those
+values pairing to one. For a vertex $p$ take an
+inertia element $g$ at $p$ with nontrivial tame quadratic
+character. It fixes $V$ and swaps the two coordinates exactly on those
 comparison modules whose pair contains $p$. Set $k=[g,h]$.
 For any old cocycle $Z$ on any such module,
 \[
@@ -271,12 +279,31 @@ on incident pairs and zero elsewhere. The element $[k,h']$
 again fixes the old evaluations, the abelian tests and $\theta$.
 It adds zero to both entries of every $D$ because $\pi r=0$.
 It adds one to $H$ exactly on pairs incident with $p$, by the
-same commutator formula applied to $X,Y$. This is a bijection
-on the finite quotient fixing the comparison graph. On a
-fixed simple path from $p$ to another vertex, the product of
-the signs $(-1)^H$ along the path therefore changes sign.
-By (5) that product equals the desired endpoint product.
-Chebotarev proves part 2. $\square$
+same commutator formula applied to $X,Y$. Indeed on an incident
+pair $X(k)=\Delta x(h)$ and $Y(k)=0$, so the change is
+$e(x(h),y(h'))=1$ for every choice of the diagonal adjustments.
+
+On any fixed path from $p$ to a different vertex in its component
+the sum of the $H$ changes by one. This sum is the sum of the endpoint
+bits by (5), proving part 2 by Chebotarev. $\square$
+
+**Lemma 3A (joint relative signs).**
+Condition on the incidences and a comparison graph of positive
+conditional density. Choose a root in each component. The products
+of each nonroot sign with its root sign are jointly independent fair
+signs in natural prime density, across all components.
+
+**Proof.**
+Choose simple paths from the roots to the other vertices.
+The sum of the $H$ along each path equals the sum of its endpoint
+bits by (5). For a nonroot $p$ the operation just constructed flips
+only its own path sum. Any internal visit to $p$ contributes twice.
+These are the coordinate translations of the entire vector of
+path sums. Multiplication permutes elements of the common finite
+quotient. The fibres of the tests and path sums are conjugacy
+invariant, so their equal sizes give equal natural densities by
+Chebotarev. This leaves the root signs undetermined. On cycles the edge
+bits must sum to zero. $\square$
 
 ## 5. What follows for individual primes
 
@@ -347,6 +374,27 @@ same type. Inequality (1) therefore proves that **at least two
 of these three explicit fixed families** have infinitely many
 stops at two. In particular at least one of $73,181$ works.
 
+Here are **all eight words** on these three fixed primes. Each row
+uses one $q$ missing $13,137$ and meeting all three. The entries
+are $c(13\cdot137\cdot p q)$, with $1$ for $16\bmod32$ and
+$0$ for $0\bmod32$.
+
+| Word | $q$ | $p=73$ | $p=181$ | $p=193$ |
+|:---:|---:|---:|---:|---:|
+| 000 | 74131 | 64 | 384 | 192 |
+| 001 | 23599 | −64 | −128 | 1264 |
+| 010 | 68683 | 288 | −560 | 320 |
+| 011 | 12791 | −96 | 16 | −16 |
+| 100 | 10771 | −48 | −256 | −96 |
+| 101 | 7823 | −48 | 64 | 48 |
+| 110 | 1867 | −48 | 16 | −64 |
+| 111 | 51827 | 48 | 176 | −48 |
+
+For example the exponents $r_p(68683)$ are $3,2,4$ respectively.
+All 24 coefficients are nonzero, so every example has rank zero.
+This table gives one witness per word. The infinite result below
+does not identify these three primes as a universal set.
+
 The complete count for $p=181$ follows. The last column counts
 zero coefficients, with no assigned finite stopping height.
 
@@ -368,7 +416,9 @@ compiled with g++ 13.3. Run from the repository root with
 
 It checks the three fixed edges, all three new edges for all
 4,500 eligible primes, every four-prime coefficient in the row
-and the common witness for the two other choices. The script pins
+and the common witness at 367. It also checks the five adjacencies
+at each of the eight displayed primes, the 24 signed coefficients
+and the complete set of residues by word. The script pins
 the ordered list of triples $(q,c,r)$ by its digest. It also checks
 (5) after quotienting by $\Delta S$ on all 64 choices of the two
 alternating blocks and shifts of the orthogonal lifts. Of these
@@ -391,3 +441,344 @@ unbounded two-primary exponent and density-one rank zero in this
 row by summing the first finitely many disjoint events and taking
 the limit. The finite counts establish none of these asymptotic
 claims.
+
+## 7. Every finite pattern with one varying prime
+
+Retain any nonedge $a,b$ of Section 1. Fix $\tau\in\mathbb F_2$.
+Use the two sets
+\[
+ \begin{aligned}
+ P&=\{p\in\mathcal P_1\setminus\{a,b\}:A_{ap}=A_{bp}=0,\
+                                                  \tau_p=\tau\},\\
+ Q&=\{q\in\mathcal P_3:A_{aq}=A_{bq}=0,\ \theta(q)=\tau\}.
+ \end{aligned}
+\]
+Each set has natural density $1/32$ among primes by the row law and
+Lemma 8.2 of the [coding paper](../../unpublished/universal-binary-codes/main.tex).
+Indeed the two residue tests modulo 4 and 431 together cost
+a factor $1/4$, missing $a,b$ costs $1/4$, and the type costs $1/2$.
+On $P\times Q$ write
+\[
+ Y(p,q)=
+ \begin{cases}
+ * & A_{pq}=0,\\
+ 1 & A_{pq}=1,\quad r_p(q)=2,\\
+ 0 & A_{pq}=1,\quad r_p(q)>2.
+ \end{cases}
+\]
+Equation (3) makes the cases exhaustive. At $1$ the rank is zero
+and the two-primary group is $(\mathbb Z/4)^2$. At $0$ both
+marked classes lift to eight-Selmer. This includes $c(abpq)=0$
+and does not prescribe a higher finite group. Opposite types
+would force the first pairing to be nonzero on every incident pair.
+
+**Theorem 4 (universality in both directions).**
+After deleting finitely many primes from each of $P,Q$, every
+word on any finite subset of either side occurs at infinitely many
+single primes on the other side. This holds for the alphabet
+$\{*,0,1\}$. In fact all these word frequencies, relative to the
+varying side, have positive limits along one common sequence of
+cutoffs tending to infinity.
+
+In particular, enumerate the remaining $P$ in increasing order.
+This **one sequence** works for every finite binary prescription
+with one varying $q$. Moreover, given any matrix
+$(w_{ij})_{i,j\ge1}$ over the three letters, there exist increasing
+sequences $(p_i)$ in $P$ and $(q_j)$ in $Q$ with
+$Y(p_i,q_j)=w_{ij}$ for every $i,j$.
+
+### The star law
+
+For a nonempty finite $J\subset P$ of size $n$, specify the
+incidences with $q$ by a word $w$. Suppose $k\ge1$ positions
+have binary letters. Fix a centre among them. Require every
+comparison from that centre to the other $k-1$ present vertices
+to succeed, allowing arbitrary comparisons between leaves.
+Conditional on the incidences this costs $4^{-(k-1)}$ by Lemma 3(1).
+Conditional on success the $k-1$ sums $b_p+b_{\rm centre}$ on
+the star are jointly uniform. Indeed this holds on every possible
+graph containing the star by Lemma 3A, with the same law on
+each graph. No assertion of independence of the whole graph is
+needed.
+
+Write $\bar w$ for the word reversing every binary digit and
+leaving $*$ unchanged. The event that the specified star
+succeeds **and** the actual word is in $\{w,\bar w\}$ thus has
+relative natural density in $Q$
+\[
+        2^{-n}\,4^{-(k-1)}\,2^{-(k-1)}
+             =2^{-n-3(k-1)}.                                    \tag{7}
+\]
+This is a finite Frobenius test, since it reads only the row, the
+two-entry tests and the sums in (5). For $k=1$ the relative word
+is empty. For $k=0$ the all-absent word alone has density $2^{-n}$.
+In particular for $n$ binary letters the density in (7) is
+$2^{3-4n}$. The formula concerns the event **with** the successful
+star. Outside it the same word may occur again.
+
+### Why the roles can be reversed
+
+Fix a list in $Q$ and vary $p$ in $P$. The row now consists of
+the $A_{qp}$, independent fair bits even given $\tau_p=\tau$ by
+the single-space law in Lemma 8.2 applied to $x,y$. The old
+curves $E_{-abq}$ have spaces $S+\langle a_q\rangle$ and their
+first forms on $S$ all have entry $\tau+B_{ab}(x,y)$. Equation
+(3) still gives survival on the incident pairs.
+
+For distinct old $q,t\in Q$ the comparison field is
+$\mathbb Q(\sqrt{qt})$. It is real, unramified or split at two
+and split at 431. Twist the old restriction of scalars by $p$.
+Here are the local and Frobenius checks for Lemmas 2–3 in this
+direction.
+
+* At $q,t$ the old curve over the comparison field has good
+  reduction by even twisting valuations. At $a,b$ use the same
+  ramified line in the split case and local squareness of the
+  new unit in the inert case. At two the good curve receives an
+  unramified twist. At 431 the new unit $p$ is a nonsquare.
+  At each split place the curve has multiplicative reduction
+  of discriminant valuation one, so the Kummer conditions still
+  agree by [Mazur–Rubin, Lemma 2.10(iii), (v)](https://arxiv.org/pdf/0904.3709#page=7).
+  The real cohomology vanishes and the other unchanged places
+  have good unramified conditions.
+* At $p$ both old singleton classes represent the nonzero
+  unramified class when both incidences hold. Thus $\Delta a_q$
+  corrects the old lifts as before. In the relaxed space the
+  sole remaining equation equates the $q,t$ coordinates.
+  The kernel (6) is now $\Delta S+\langle\Delta(a_q+a_t),
+  \Delta a_p\rangle$. The isogeny argument uses only the ratio
+  $qt$ and first survival, giving (5) with these substitutions.
+* For the Frobenius test compare $p$ to $p_0$ in the same refined
+  row. The character of $pp_0$ splits at two, 431, infinity and
+  all the old primes. The commutators use the same independent
+  singleton classes and inertia at an old vertex still swaps
+  precisely its incident pairs. They fix the type test on $x,y$.
+
+This gives (7) in the reverse direction as well.
+
+### From complementary words to absolute words
+
+Choose a single sequence of cutoffs on which all finite word
+frequencies in both directions converge. Include also each word
+intersected with each specified successful spanning star on the
+same list. There are only countably many events, so successive
+subsequences and diagonal selection suffice. Write $\mu_J(w)$ for the resulting relative frequency
+on one side with fixed coordinates $J$ on the other.
+
+For disjoint nonempty finite sets $A,B$ of fixed vertices
+on the same side and arbitrary words $u,v$, apply (7) to
+$(u,\bar v)$ on their union. In one orientation we see $u$ on
+$A$, in the other $v$ on $B$. Even allowing absent letters,
+\[
+           \mu_A(u)+\mu_B(v)\ \ge\ 2^{3-4(|A|+|B|)} .             \tag{8}
+\]
+The all-absent case follows directly from the row law. In particular
+if **any** word has zero limiting frequency, delete all its
+coordinates, including those prescribed absent. By (8) every word
+on every finite subset of the remainder has positive limiting
+frequency. If no word has zero limiting
+frequency, delete nothing. Do this once on each side. Removing
+finitely many varying primes does not affect the limits.
+
+Finally choose $p_1,q_1,p_2,q_2,\ldots$ in order. Each new prime
+need only match the specified entries against the finitely many
+opposite primes already chosen. There are arbitrarily large
+choices in the remaining set. This constructs the whole matrix
+and proves Theorem 4. $\square$
+
+For the finite problem one may split **any** $2m$ same-type
+vertices in advance into two blocks of size $m\ge1$. Minimizing
+the two blocks’ word frequencies separately in (8) shows that in
+one block every word has limiting frequency at least $2^{2-8m}$
+along the chosen cutoffs. For binary words one may even count
+only witnesses with all $2m$ vertices present and the same
+spanning star successful, using that star throughout (8).
+
+For $13,137$ there is a terminating search for a block and one
+witness per binary word. Enumerate $p\in\mathcal P_1\setminus\{13,137\}$ missing
+$13,137$, meeting $367$ and giving $c(13\cdot137\cdot p\cdot367)
+\equiv8\bmod16$. All have the type of $73$ by (3). There are
+infinitely many by the row law and the first pairing law with
+$p$ moving. Split the first $2m$ into two blocks. Scan $q$ in
+increasing order in $\mathcal P_3$, requiring misses at $13,137$,
+hits at all $2m$ primes and divisibility by 16 of all the
+four-prime coefficients. Record their residues modulo 32 until one
+block has seen all words. Use the [pair coefficients and exact
+ternary forms](../../unpublished/universal-binary-codes/main.tex)
+as in Section 6, with arbitrary-precision integers for unbounded
+inputs. This finds actual witnesses without identifying
+the finite deletion in Theorem 4.
+
+This also explains the [Sauer–Shelah argument, Duchi, Lemma 2.1](https://web.stanford.edu/class/stats300b/Notes/vc-dimension.pdf).
+On the successful spanning star on all $2m$ vertices, the binary
+words of positive limiting frequency
+include at least one of each complementary pair. Their number
+is at least $2^{2m-1}$, whereas a family shattering no $m$-set
+has size at most
+\[
+ \sum_{j=0}^{m-1}\binom{2m}{j}
+       =2^{2m-1}-\tfrac12\binom{2m}{m}.
+\]
+The disjoint-block proof gives the chosen partition and handles
+all finite sizes on one infinite set. Unbounded VC dimension alone
+would not give the latter. With only complement information the
+finite threshold is sharp. On $2m-1$ coordinates the words of
+weight at most $m-1$ meet every complementary pair and no
+$m$-set sees all ones.
+
+## 8. Nearly uniform frequencies on one sequence
+
+Use either direction of Theorem 4. Let $\nu$ denote the product
+law with probabilities $1/2,1/4,1/4$ for $*,0,1$. Use any
+common subsequential limits $\mu$ as in Section 7, before
+deletions. These are consistent on finite lists by marginalization.
+
+**Theorem 5 (simultaneous approximation).**
+For any finite set of coordinates $J$ and any word event $E$ on it,
+\[
+                         \mu_J(E)\le16\nu_J(E).                   \tag{9}
+\]
+For every $0<\varepsilon<1$ there is an increasing sequence of
+fixed primes such that **simultaneously on every finite subset**
+$J$ of this sequence and for every word $w$,
+\[
+    (1-\varepsilon)\nu_J(w)\le\mu_J(w)\le(1+\varepsilon)\nu_J(w).
+                                                                    \tag{10}
+\]
+Thus on the full common surviving row for any $m$ of these
+primes, each binary word has limiting frequency within relative
+error $\varepsilon$ of $2^{-m}$ along the same cutoffs. No
+successful comparison tests are imposed in this conclusion.
+
+**Proof.**
+Enlarge the list to $N$ coordinates and first take the prime
+limit for this fixed list. Conditional on the incidences, let
+$K$ be the number present. Each present vertex has degree
+distributed as $\mathrm{Bin}(K-1,1/4)$ by Lemma 3(1). For $K$
+large the probability that its closed degree is at most $K/5$
+is $O(K^{-2})$. Indeed the fourth moment of the centred degree
+is $O(K^2)$, since in the expansion only indices appearing at
+least twice contribute. Unless one of these small degrees occurs,
+every component has more than $K/5$ vertices. By a union bound,
+the probability of more than four components is $O(1/K)$ for
+large $K$. It tends to zero as $N\to\infty$ since the incidence
+count has law $\mathrm{Bin}(N,1/2)$.
+
+Given a graph with $M$ components on the $K$ present vertices,
+a particular absolute assignment forces one of the $2^{K-M}$
+equally likely relative assignments of Lemma 3A. Its conditional
+frequency has limsup at most $2^{M-K}$. Equivalently one can
+count the union of the
+corresponding relative assignments as a Frobenius upper bound.
+For $M\le4$ this costs at most 16 times the fair-bit probability.
+Sum over all assignments projecting into $E$ and average over
+graphs and incidences. The incidence law is exactly that of $\nu$
+in the limit, so
+\[
+       \mu_J(E)\le16\nu_J(E)+\Pr_N(M>4).
+\]
+Here $\Pr_N$ is the limiting graph law. Let $N$ grow, keeping
+$J$ fixed, to obtain (9).
+
+To choose the sequence, fix a word event $U$ on finitely many
+old coordinates. For a letter $s$ and unused coordinate $p$ set
+$Z_p=\mathbf1_{\{Y_p=s\}}-\nu(s)$, where $Y_p$ reads that
+coordinate. For any finitely supported real weights on unused
+coordinates, Cauchy and (9) give
+\[
+ \left|\sum_p u_p\,\mathbb E_\mu(\mathbf1_U Z_p)\right|^2
+ \le 16\mu(U)\,\mathbb E_\nu\left(\sum_p u_p Z_p\right)^2
+ \le 16\mu(U)\sum_p u_p^2 .
+\]
+Taking the expectations on the left as weights on any finite
+list proves square summability. Thus as $p$ grows, each child
+mass $\mu(U,Y_p=s)$ tends to $\mu(U)\nu(s)$.
+
+Choose $\delta_j>0$ with $\sum_j\delta_j<\log(1+\varepsilon)$.
+At step $j$ choose a larger prime so all three child masses of
+each previous full word are within relative error $\delta_j$ of
+these targets. There are finitely many tests and all parent
+masses are positive by induction. Multiplying the bounds gives
+(10) on prefixes, since $\prod(1-\delta_j)\ge1-\sum\delta_j$
+and $\prod(1+\delta_j)\le\exp(\sum\delta_j)$. Summing over
+unmentioned positions gives (10) on arbitrary finite subsets.
+The all-present row has relative density $2^{-m}$, giving the
+binary assertion. $\square$
+
+The order of limits matters. Relative signs in one direction alone
+cannot guarantee positive lower density for even one selected
+vertex. In an abstract assignment use successive intervals of
+varying primes, each so long that the preceding intervals have
+negligible proportion at its endpoint. Designate each fixed vertex
+infinitely often and complement all present bits as necessary to
+make the designated bit zero whenever present. Every relative test
+in this direction is unchanged, while each vertex has lower
+frequency zero for a stop. This illustrates the information lost in the comparison,
+without asserting such behaviour of the arithmetic bits.
+
+**Corollary 6 (conditional absolute law on a star).**
+For any prescribed $n\ge1$ primes in $P$, restrict $q\in Q$ to
+the all-present row and a successful spanning star. Under the
+short real character sum conjecture for all fixed exponents,
+every absolute binary word has relative natural density $2^{-n}$
+there. Indeed fixing the relative word gives a positive-density
+Frobenius refinement of the centre's surviving row by (7).
+[The individual spin law, Theorem 2 and Section 5](HECKE_FOUR_SPIN.md)
+makes the centre bit fair on each such refinement. This uses the
+full hypothesis for the extra tests. The single-row estimate
+under $C_{1728}$ alone does not supply this argument.
+
+## 9. A graph on one set of primes
+
+Changing the base nonedge allows the two sets of varying vertices
+to coincide. This gives another interpretation of universality,
+separate from the rectangular array for $13,137$.
+
+**Corollary 7 (one sequence for pair readings).**
+For every countable simple graph on the positive integers there
+is an increasing sequence $p_i\in\mathcal P_1$ such that all
+$E_{-7\cdot13\cdot p_i p_j}$, $i<j$, have the marked Selmer plane
+and zero first form. The second pairing stops precisely on the
+edges of the prescribed graph.
+
+**Proof.**
+Both 7 and 13 are transpositions. For $d=-91$ a model of $E_d$ is
+\[
+ y^2-xy+91y=x^3+68x^2-70343x+5838105.
+\]
+Indeed with $Y=2y-x+91$ the equation becomes
+$Y^2=4x^3-3dx^2-34d^2x-31d^3$, the twist of the completed
+square. The point $(65,1339)$ reduces to the sole affine point
+$(1,1)$ at two, where the model has odd discriminant $-431d^6$.
+It cannot be twice a rational point since the reduction group
+has order two. Its nonzero Kummer class forces $A_{7,13}=0$
+by the [signed graph kernel](HECKE_RADO_VALUES.md#why-half-of-all-primes-work).
+The first alternating form on the resulting plane has a nonzero
+radical, so $B_d(x,y)=0$ for $x=a_7,y=a_{13}$.
+
+Take the primes $u\in\mathcal P_1$ missing both 7 and 13 with
+one fixed value of $B_{du}(x,y)$. Either value gives a positive
+density set by the first pairing row law. For distinct $u,v$
+in this set the insertion argument of Section 2 gives
+\[
+ B_{duv}(x,y)=B_{du}(x,y)+B_{dv}(x,y)+B_d(x,y)=0 .
+\]
+Here $u,v$ are both $1\bmod4$, the inputs vanish locally at
+both, and the extra twist $v$ is a unit elsewhere, unramified
+at two. These are exactly the local conditions used to compare
+insertion of $u$ on $E_d$ and $E_{dv}$.
+
+Use this same set on both sides, omitting the fixed primes from
+the moving list. For two fixed vertices $u,t$ the field is again
+$\mathbb Q(\sqrt{ut})$, real, split at 431 and unramified at two.
+The local checks in Section 7 apply unchanged. At the two base
+primes only the ramified lines are used, so 7 replacing a prime
+$1\bmod4$ makes no change. At the moving prime $v$ the two
+nonzero incidences give the same diagonal correction and kernel.
+The translations and (7)–(8) therefore hold on this single set.
+Delete a finite index set as before. Choose successive primes by
+prescribing the binary letter against every earlier prime. This
+requires $A_{p_i p_j}=1$ throughout, with the **second pairing**
+carrying the graph. Every four-prime product has just one
+$\mathcal P_3$ factor, so the coefficient and group readings of
+Section 1 still apply. $\square$

@@ -1,4 +1,4 @@
-"""Enumerate the complete 13,137,181 row with q <= 200000. Run with sage -python."""
+"""Check all eight words and the 13,137,181 row to 200000 with sage -python."""
 from collections import Counter
 import hashlib
 from concurrent.futures import ThreadPoolExecutor
@@ -17,6 +17,35 @@ from verify import forms
 
 TRIPLE = (13, 137, 181)
 BOUND = 200000
+
+# Bits in the order 73,181,193. The entries are the common prime and
+# the three signed coefficients, independent of the full-row digest.
+VERTICES = (73, 181, 193)
+WITNESSES = {
+    '000': (74131, (64, 384, 192)),
+    '001': (23599, (-64, -128, 1264)),
+    '010': (68683, (288, -560, 320)),
+    '011': (12791, (-96, 16, -16)),
+    '100': (10771, (-48, -256, -96)),
+    '101': (7823, (-48, 64, 48)),
+    '110': (1867, (-48, 16, -64)),
+    '111': (51827, (48, 176, -48)),
+}
+
+
+def check_patterns(primes, run):
+    assert set(WITNESSES) == {format(i, '03b') for i in range(8)}
+    fixed = (13, 137, *VERTICES)
+    multipliers = fixed + tuple(13*137*p for p in VERTICES)
+    targets = [q*s for q, _ in WITNESSES.values() for s in multipliers]
+    values = run(targets)
+    for word, (q, expected) in WITNESSES.items():
+        assert q in primes
+        assert [values[q*s] % 4 for s in fixed] == [0, 0, 2, 2, 2]
+        coeffs = tuple(values[13*137*p*q] for p in VERTICES)
+        assert coeffs == expected and all(coeffs)
+        assert tuple(c % 32 for c in coeffs) == tuple(16*int(b) for b in word)
+        print(word, q, coeffs, flush=True)
 
 
 def check_comparisons():
@@ -65,8 +94,8 @@ def count_all():
         assert all(c % 2 == 0 for c in values.values())
         row = [q for q in primes if [values[p*q] % 4 for p in TRIPLE] == [0,0,2]]
         print('eligible',len(primes),'row',len(row),'pair tests',len(values),flush=True)
-        # Independently pin the two other fixed primes in the same class at q=367.
-        for p, expected in [(73, 88), (181, 8), (193, 152)]:
+        # Check all fixed triples and their common first type at q=367.
+        for p, expected in zip(VERTICES, (88, 8, 152), strict=True):
             triple = (13, 137, p)
             tests = [3*x*y for x,y in combinations(triple,2)]
             other = batch(tests+[367*x for x in triple]+[367*prod(triple)])
@@ -75,6 +104,7 @@ def count_all():
             assert all(other[n] % 4 == 0 for n in tests)
             assert [other[367*x] % 4 for x in triple] == [0,0,2]
             assert other[367*prod(triple)] == expected
+        check_patterns(primes, run)
         data = []
         for low in range(0, BOUND, 25000):
             sample = [q for q in row if low < q <= low+25000]
