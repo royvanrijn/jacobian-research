@@ -24,8 +24,9 @@ have proper rational unknotting number at least two.
 
 We prove the statement using the full square of the
 [reverse-saddle deformation](GEOMETRIC_SPLITTING.md#from-an-actual-diagram-to-a-curved-differential).
-Positive controls for the equations are formal solutions. All three
-partitions still require geometric realization.
+Positive controls for the equations are formal solutions. The separate
+[nearly fibered obstruction](NEARLY_FIBERED.md) excludes geometric
+realization of all three partitions.
 
 ## The forms
 

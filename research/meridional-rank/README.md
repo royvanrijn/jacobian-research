@@ -112,6 +112,9 @@ Knot-group representations, branched-cover bounds and explicit sharp families.
 | A reduced Khovanov rank bound for wrapping-two satellites | Internal result | proved | [Source](../jones-unknot/GENUS_ONE_BAND.md) |
 | Unknotting and tunnel number of the genus-one neighbor | Internal result | proved | [Source](../jones-unknot/GENUS_ONE_BAND.md) |
 | Maximal tau and graded odd twists at nonzero Floer slope | Internal result | proved | [Source](../jones-unknot/FLOER_SLOPE.md) |
+| A Hopf plumbing obstruction for the four longitudinal sutures | Internal result | proved | [Source](../jones-unknot/HOPF_PLUMBING.md) |
+| An unknotting crossing forces top knot Floer rank at least four | Internal result | proved | [Source](../jones-unknot/NEARLY_FIBERED.md) |
+| Positive Watson rank with vanishing Euler polynomial is at least 24 | Internal result | proved | [Source](../jones-unknot/NEARLY_FIBERED.md) |
 | Homology obstruction to unknot bands in the EKT families | Internal result | proved | [Source](../jones-unknot/EKT_BAND_HOMOLOGY.md) |
 | Independent four-bridge benchmark for the interleaved plat | Internal result | proved | [Source](INTERLEAVED_PLAT_GENERATION_TARGET.md) |
 | The EKT clasp with two unknot numerators reduces to an input banding | Internal result | proved | [Source](../jones-unknot/EKT_BAND_HOMOLOGY.md) |

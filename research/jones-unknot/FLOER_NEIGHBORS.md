@@ -4,8 +4,10 @@ Let \(T\) satisfy the [preferred quotient hypotheses](WATSON_ENDPOINTS.md)
 with positive Watson rank and zero integer Watson Euler polynomial.
 Suppose \(N=16\) in the [Floer filling formula](FILLING_TRIANGLES.md)
 and both components of the straight link \(L\) are unknots. These
-conditions hold at Watson ranks 16 and 20 by the filling formula and
-the [component test](BRANCH_FLOER.md).
+conditions hold under the assumption of Watson rank 16 or 20 by the filling
+formula and the [component test](BRANCH_FLOER.md). The resulting
+full-twist dimensions give the contradiction in the
+[nearly fibered obstruction](NEARLY_FIBERED.md).
 
 Orient \(L\) for the band to the unknot. Write \(x,y\) for the
 Alexander gradings, \(M\) for Maslov grading and \(d=M-x-y\).

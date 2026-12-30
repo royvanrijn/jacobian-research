@@ -1,4 +1,9 @@
-# Rank sixteen requires short special components
+# Special components under the rank-sixteen algebraic tests
+
+**Scope.** The [nearly fibered obstruction](NEARLY_FIBERED.md)
+excludes geometric realization of every case below, independently
+of these matrix tests. The table records the limits of the
+algebraic restrictions.
 
 Suppose \(T\) is the preferred quotient of a strong inversion,
 \(S_T=0\) and \(R_T=16\). Write \(2n_i\) for the special lengths.
@@ -10,7 +15,7 @@ If all special lengths are divisible by four,
 forces \(8\mid R_T\), so the first rank still open under that extra
 assumption is **24**. The argument here imposes no such conjecture.
 
-Here are the remaining pairs of partitions by homological parity,
+Here are the pairs left by these tests, by homological parity,
 up to exchanging the sides. The parts are **half-lengths**.
 Let \(b\) be the positive distance between the two diagonals of
 elementary starts. On each diagonal the multiset of starting Jones
@@ -491,6 +496,6 @@ and passed the indicated positive controls. The controls satisfy only the stated
 These computations rely on Z3's
 satisfiability decisions for Boolean combinations of linear integer
 constraints. There is no search cutoff on any grading. No independent
-solver certificate or external review is claimed. These results
-leave the configurations in the table open and do not resolve
+solver certificate or external review is claimed. These tests alone
+leave the configurations in the table and do not resolve
 geometric realization at higher ranks.

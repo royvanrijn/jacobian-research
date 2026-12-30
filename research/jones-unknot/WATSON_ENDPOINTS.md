@@ -12,13 +12,11 @@ of the reduced special components, so \(R_T=2\sum_i n_i\).
 
 **Consequences for realization.**
 
-* **\(R_T\ge16\)** at arbitrary grading span. The endpoint test
-  alone leaves three multisets at rank twelve. The [one-crossing
+* **\(R_T\ge24\)** at arbitrary grading span. The [one-crossing
   filling bound](BAND_FLOER.md#the-two-neighboring-knots) excludes
-  all three without a divisibility conjecture on special lengths.
-  At rank sixteen the [three remaining pairs of partitions](RANK_SIXTEEN.md)
-  use only length two and length four, with four length-two specials
-  on one side. If every length is divisible by four, \(R_T\ge24\).
+  ranks through twelve. The [nearly fibered obstruction](NEARLY_FIBERED.md)
+  excludes sixteen and twenty using either full twist. This does
+  not assume any divisibility of special lengths beyond evenness.
 * If one special contributes half the stable rank, all others have
   forced relative shifts up to reversal. At most one can have length
   two, and then only at a particular interior position. In particular
@@ -37,7 +35,7 @@ of the reduced special components, so \(R_T=2\sum_i n_i\).
   every rank. The [graded obstruction](GRADED_WATSON.md) excludes
   the full formal complexes \(Y_n\) for all \(n\ge2\).
 
-These are necessary conditions. Realization at rank sixteen remains open.
+These are necessary conditions. Rank twenty-four remains open.
 
 ## Two tests on the same endpoint space
 
@@ -545,15 +543,15 @@ nine straight generators have span \(2n+1\).
 The [graded splitting test](GRADED_WATSON.md) rules out the full
 complexes \(Y_n\) for \(n\ge2\), including the rank-nine component
 option. The [span obstruction](GEOMETRIC_SPLITTING.md#excluding-all-stable-spans-at-most-four)
-already excludes \(Y_1\). These tests leave open other Bar–Natan
-complexes, including ones whose stable dimensions agree with a
-formal model. Rank twelve has been excluded by
-[the band argument](BAND_FLOER.md). At rank sixteen there are exactly
-[two diagonals with four starts each](FLOER_NEIGHBORS.md).
-At ranks sixteen and twenty both components are unknots,
-the [disk obstruction](WRAPPING_TWO.md) requires at least four
-punctures in either direction, and [every closure](CONWAY_FILLINGS.md)
-preserves the Conway polynomial of the corresponding straight filling.
+already excludes \(Y_1\). The [geometric bound](NEARLY_FIBERED.md)
+also rules out every alternative realization of the dimensions of
+\(Y_2\). At ranks twenty-four and twenty-eight the Floer parameter
+in the [filling formula](FILLING_TRIANGLES.md) must be 16 or 24.
+In the first case exactly one branch component is nontrivial,
+and by the [sparse cases](BRANCH_FLOER.md#the-sparse-cases) its
+reduced mod-two Khovanov rank is at least eleven. Here we use
+oddness of knot rank and the component bounds above. For two
+unknots only the case with Floer parameter 24 remains.
 The [seven-strand construction](Y2_TANGLES.md) gives actual bands
 passing both Alexander tests but fails at a single Jones evaluation.
 

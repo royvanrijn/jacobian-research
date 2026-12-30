@@ -30,18 +30,16 @@ Here \(\doteq\) permits multiplication by a signed monomial.
 4. Such cancellations occur with arbitrarily large stable rank on
    reflection doubles, with lifts of the form \(J\#\overline J\).
 
-**Geometric bound.** The [one-crossing fillings](BAND_FLOER.md)
-give \(R_T\ge16\) without any special length conjecture. More precisely
-the lower bound increases with the gaps between diagonals having odd
-numbers of elementary blocks. At ranks sixteen and twenty
-[both branch components are unknots](BRANCH_FLOER.md) and
-[every closure preserves the Conway polynomial](CONWAY_FILLINGS.md)
-of the corresponding closure of two straight strands. At sixteen
-[three pairs of partitions remain](RANK_SIXTEEN.md).
-For the dimensions of \(Y_2\) their [ordinary lifts](MIXED_SPECIALS.md)
-are restricted to five forms per pair, including a
-[formal all-short model](ALL_SHORT.md#formal-models-for-every-allowed-gap)
-with a contracting deformation.
+**Geometric bound.** [The nearly fibered obstruction](NEARLY_FIBERED.md)
+gives **\(R_T\ge24\)** in (3) without any special length conjecture.
+At ranks sixteen and twenty the [component calculation](BRANCH_FLOER.md)
+forces two unknots. Each of the [two full twists](FLOER_NEIGHBORS.md)
+would then have genus two and top knot Floer rank two, with
+[trivial Alexander polynomial](CONWAY_FILLINGS.md). Either one's
+unknotting crossing contradicts the sutured manifold calculation.
+This eliminates even the [other ordinary complexes](MIXED_SPECIALS.md)
+with the stable dimensions of \(Y_2\), including the
+[formal contracting model](ALL_SHORT.md#formal-models-for-every-allowed-gap).
 
 **Pairing obstructions.** In (3), \(4\mid R_T\), \(R_T\ge 8\), and at least
 three special components are necessary. Under reflection doubling a positive
@@ -52,8 +50,8 @@ of the four-dimensional blocks of Kotelskiy, Watson and Zibrowius
 two-block cancellation in the earlier note fails a knot filling test.
 No conjecture on special lengths is used for the first bound.
 
-**Formal construction.** Both rank bounds are sharp for the algebraic
-tests below. There are finite complexes over the Bar–Natan tangle
+**Formal construction.** Both pairing bounds are sharp for the
+algebraic tests below. There are finite complexes over the Bar–Natan tangle
 algebra with the meridional pairing of the trivial tangle and nonzero
 special part, for which the reduced graded Euler contributions agree
 with the trivial tangle against *every* finite test complex. The [geometric span test](GEOMETRIC_SPLITTING.md) and
