@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 3405 cited resources; 1256 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 3406 cited resources; 1256 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-333 scoped comparisons name 900 DAG nodes, including 403 of 8998 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+333 scoped comparisons name 900 DAG nodes, including 403 of 8999 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -1931,6 +1931,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Linear forms in the logarithms of algebraic numbers (II)](https://doi.org/10.1112/S0025579300008068) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-DIFFUSE-PHYSICAL-EXCEPTION-POINTS |
 | [Linear forms in the logarithms of algebraic numbers (III)](https://doi.org/10.1112/S0025579300003843) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-DIFFUSE-PHYSICAL-EXCEPTION-POINTS |
 | [Linear forms in two elliptic logarithms in the p-adic case](https://www.jstage.jst.go.jp/article/kyushujm/64/2/64_2_239/_pdf) | paper | source_read | [arithmetic/sources/hirata-kohno-takada-2010-padic-elliptic-logarithms.pdf](arithmetic/sources/hirata-kohno-takada-2010-padic-elliptic-logarithms.pdf) :: Published primary PDF, pp239-260; application pp242-243 | 1 uses; EXT-PADIC-TWO-ELLIPTIC-LOGARITHM-BOUND |
+| [Linear-central filtrations and the image of the Burau representation](https://nsalter.science.nd.edu/research/burauapprox.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; JONES-FOUR-BRAID-CONGRUENCE |
 | [Linear-Time Decoding of Regular Expander Codes](https://www.researchgate.net/publication/220137843_Linear-Time_decoding_of_regular_expander_codes) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; COMB-PFAFFIAN-EXPANDERS |
 | [Linearly dependent powers of binary quadratic forms](https://arxiv.org/pdf/1903.11569) | paper | source_read | [arithmetic/sources/reznick-quadratics-1903.11569v1.pdf](arithmetic/sources/reznick-quadratics-1903.11569v1.pdf) :: Theorem 1.7 and (1.8) | 1 uses; ARITH-ERDOS939-FIVE-CURVE-REDUCTION, EXT-ERDOS939-REZNICK-QUADRATICS |
 | [Lines of polynomials with alternating Galois group](https://arxiv.org/pdf/2205.01502) | paper | source_read | [arithmetic/sources/arala-lines-2205.01502v1.pdf](arithmetic/sources/arala-lines-2205.01502v1.pdf) :: Section4, Theorems1.2--1.3, pp14--16; explicit P/Q p15; equation4.4 p16 | 1 uses; EXT-ARALA-UNIFORM-ALTERNATING-LINES |
