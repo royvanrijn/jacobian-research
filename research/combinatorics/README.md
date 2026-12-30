@@ -65,6 +65,9 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | One column gives a logarithmic saving for binary minimal codes | Internal result | proved | [Source](BINARY_ONE_COLUMN.md) |
 | A logarithmic saving in the size of universal prime pools | Internal result | proved | [Source](BINARY_ONE_COLUMN.md) |
 | A logarithmic term for the binary two-wise Davenport constant | Internal result | proved | [Source](BINARY_ONE_COLUMN.md) |
+| A square-root factor for linear trifferent codes | Internal result | proved | [Source](LINEAR_TRIFFERENT.md) |
+| No additive improvement through 115 nine-letter positions | Internal result | proved | [Source](LINEAR_TRIFFERENT.md) |
+| Affine subcodes of the parity and matching families | Internal result | proved | [Source](LINEAR_TRIFFERENT.md) |
 | Distance and intersection thresholds for prime columns of the 431 graph | Internal result | proved | [Source](THETA_PRIME_CODES.md) |
 | Deterministic minimal codes from greedy prime columns | Internal result | proved | [Source](THETA_DETERMINISTIC_CODES.md) |
 | Deterministic distance and intersection guarantees on the first column primes | Internal result | proved | [Source](THETA_DETERMINISTIC_CODES.md) |
@@ -147,7 +150,7 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Four binary queries remain optimal under adaptive choice | Internal result | proved | [Source](SPLIT_READINGS.md) |
 | Census of the 374 binary observation kernels | Internal result | proved | [Source](SPLIT_READINGS.md) |
 
-**Computed obligations:** 6 unresolved; 0 resolved within their exact scope.
+**Computed obligations:** 8 unresolved; 0 resolved within their exact scope.
 
 
 Scope limits:
@@ -173,6 +176,7 @@ Scope limits:
 - With consecutive prime columns in the 431 graph and independently sampled row primes, the threshold for eventual minimality is log₂(4/3)/2. At equality the limiting relative minimum intersection is zero. This uses the imported Dedekind ERH theorem.
 - The two deterministic prime constructions at 431 attain limiting rate log₂(4/3)/2. Classical density suffices for termination. Polynomial prime sizes use the 31/32 zero-free region and quantitative Chebotarev. Both selection algorithms take exponential time.
 - At a degree-five deletion a class can be chosen by the configuration proof. A prescribed trapped class can lose every first bit in its span, even at minimum degree five.
+- One ternary column gives T_L(N) ≥ c√N (9/5)^(N/4) for large N. Additive inner codes over nine symbols cannot beat (25/81)^n through length 115. The strict linear rate question remains open here.
 
 Tracked obligations (computed states):
 
@@ -182,5 +186,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [With the same fixed theta multipliers for a nontrivial code and one fixed eligible residue modulo 1724, does every ordered list of arbitrary finite length occur on consecutive primes of that class?](THETA_CONSECUTIVE.md) — GAP-COMB-THETA-CONSECUTIVE
 - **mathematical / open:** [Can 27 fixed primes give exactly 14 factors in every reading at h=9, or are 28 necessary? For h≥11 determine when both minima can hold together and the least pool size at a constant optimal count.](THETA_UNIVERSAL_POOLS.md) — GAP-COMB-THETA-COMMON-WIDTH-POOL
 - **mathematical / open:** [Is there a minimal binary linear code of dimension 11 and length 33 or 34?](BINARY_ELEVEN.md) — GAP-COMB-BINARY-ELEVEN
+- **mathematical / open:** [Does some additive C≤(𝔽₃²)^n have F(C)<(25/81)^n for independent uniform draws with replacement?](LINEAR_TRIFFERENT.md) — GAP-COMB-TRIFFERENT-ADDITIVE
+- **mathematical / open:** [Does limsup log₃ T_L(N)/N exceed log₃(9/5)/4 for ternary linear trifferent codes?](LINEAR_TRIFFERENT.md) — GAP-COMB-TRIFFERENT-RATE
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

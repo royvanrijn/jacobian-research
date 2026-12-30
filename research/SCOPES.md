@@ -131364,7 +131364,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
-**Computed obligation progress:** 6 open.
+**Computed obligation progress:** 8 open.
 
 Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.
 
@@ -131407,6 +131407,8 @@ With consecutive prime columns in the 431 graph and independently sampled row pr
 The two deterministic prime constructions at 431 attain limiting rate log₂(4/3)/2. Classical density suffices for termination. Polynomial prime sizes use the 31/32 zero-free region and quantitative Chebotarev. Both selection algorithms take exponential time.
 
 At a degree-five deletion a class can be chosen by the configuration proof. A prescribed trapped class can lose every first bit in its span, even at minimum degree five.
+
+One ternary column gives T_L(N) ≥ c√N (9/5)^(N/4) for large N. Additive inner codes over nine symbols cannot beat (25/81)^n through length 115. The strict linear rate question remains open here.
 
 ### COMB-PETERSEN-52
 
@@ -132209,6 +132211,48 @@ At a degree-five deletion a class can be chosen by the configuration proof. A pr
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Invert (1) with integer rounding, pad the code to length r+k and take the columns of a parity check matrix. Internal review checked the rounding and the strict lower bound.
+
+### COMB-TRIFFERENT-SIZE
+
+[A square-root factor for linear trifferent codes](combinatorics/LINEAR_TRIFFERENT.md)
+
+**Exact scope:** For every sufficiently large N there is a ternary linear trifferent code, equivalently a ternary minimal code, of size at least c√N (9/5)^(N/4) for an absolute c>0.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Prescribe one ternary functional on the independent bases. The argument is existential and leaves the limiting rate bound unchanged.
+
+### COMB-TRIFFERENT-SHORT
+
+[No additive improvement through 115 nine-letter positions](combinatorics/LINEAR_TRIFFERENT.md)
+
+**Exact scope:** For every 1≤n≤115 and every additive C≤(𝔽₃²)^n, three independent uniform words fail to separate with probability at least (25/81)^n. The full space attains equality.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use a shortest counterexample and compress deficient projections. Rational bounds cover every odd dual weight through this length. The result gives no general rate upper bound.
+
+### COMB-TRIFFERENT-PARITY
+
+[Affine subcodes of the parity and matching families](combinatorics/LINEAR_TRIFFERENT.md)
+
+**Exact scope:** For n≥1, an affine ternary subspace of (𝔽₃²)^n with fixed match parities for specified letters on a family of subsets covering all positions has dimension at most n, hence failure probability at least 3^(−n).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Count incidences with a basis of the span of active forms and use collisions. Applies to any local relabeling of the parity family or simple bipartite matching words.
 
 ### COMB-THETA-PRIME-CODES
 
@@ -133351,6 +133395,11 @@ At a degree-five deletion a class can be chosen by the configuration proof. A pr
 | COMB-BINARY-BAD-PAIR-INDEPENDENCE | claim | proved / complete | For k≥64 and n=ceil((2k−log₂ k+1)/log₂(4/3)), a uniform binary k by n matrix has rank k and linearly independent endpoint occurrences over all unordered disjoint pairs of distinct nonzero messages with positive probability and with failure probability at most (6), exponentially small in k. The pair count divided by its mean tends to one in probability. | [combinatorics/BINARY_ONE_COLUMN.md](combinatorics/BINARY_ONE_COLUMN.md): Counting dependent families and Summing the probabilities, (2)–(6) and variance estimate |
 | COMB-BINARY-MINIMAL-SPANS | claim | proved / partial | In a rank-k generator matrix of a minimal binary code, for each nonzero word the columns on its support span the entire space and the columns off its support span a hyperplane. Each nonzero weight lies between k and n−k+1. | [../unpublished/universal-binary-codes/main.tex](../unpublished/universal-binary-codes/main.tex): Section 4, proof of Lemma 4.2, the support and zero columns; [combinatorics/THETA_DIMENSION_TEN.md](combinatorics/THETA_DIMENSION_TEN.md): Section 1, the two spanning conditions |
 | COMB-BINARY-RADIUS-28 | claim | proved / partial | Every even binary linear code of length 28, dimension ten and distance at least ten containing the all-ones vector has covering radius at most eight. | [combinatorics/THETA_DIMENSION_TEN.md](combinatorics/THETA_DIMENSION_TEN.md): Section 2, covering radius by two shortenings and coset enumeration; [combinatorics/replay/check_binary_ten.cpp](combinatorics/replay/check_binary_ten.cpp): Seed, run and check24 including the final coset test |
+| COMB-TRIFFERENT-CONCATENATION | claim | proved / complete | For any additive C over n≥1 ternary pairs with failure probability F(C)<1 including repetitions, the asymptotic ternary linear trifference rate is at least −log₃ F(C)/(8n). | [combinatorics/LINEAR_TRIFFERENT.md](combinatorics/LINEAR_TRIFFERENT.md): From blocks to a ternary code, (1) |
+| COMB-TRIFFERENT-DIRECTIONS | claim | proved / complete | Every nonzero linear form in an active coordinate of an affine ternary subcode satisfying fixed parities of designated letters occurs at another active coordinate. | [combinatorics/LINEAR_TRIFFERENT.md](combinatorics/LINEAR_TRIFFERENT.md): Parity constraints at arbitrary length, character sum in characteristic two |
+| COMB-TRIFFERENT-DUAL | claim | proved / complete | For an additive code over ternary pairs the normalized probability is the sum of nonnegative corrections Y_a over the dual. Its zero term is the signed weight enumerator at −2/25. | [combinatorics/LINEAR_TRIFFERENT.md](combinatorics/LINEAR_TRIFFERENT.md): Counting failure with the dual, (3) |
+| COMB-TRIFFERENT-FLAGS | claim | proved / complete | For m=ceil((2k ln 3−ln(k/1000))/ln(81/25)) independent uniform maps from ternary k-space to ternary 2-space, with probability 1−exp(−Ω(k)) the product is injective and the fixed bases of all failed plane-line flags together form an independent list. | [combinatorics/LINEAR_TRIFFERENT.md](combinatorics/LINEAR_TRIFFERENT.md): Repairing all remaining triples, relation count, (2) and the equal-plane case |
+| COMB-TRIFFERENT-TILT | claim | proved / complete | For a nonzero dual word of block weight w, (7) bounds the logarithm of its correction relative to (2/25)^w using the codimension and projection ranks of its coordinatewise annihilator in the code. | [combinatorics/LINEAR_TRIFFERENT.md](combinatorics/LINEAR_TRIFFERENT.md): A lower bound on each correction, (6)–(7) |
 | GAP-COMB-KEMPE-PRESCRIBED | gap | falsified / complete | For every simple sphere triangulation and degree-five vertex, every trapped Kempe class on the deletion supplies at most three cuts whose sum extends to a first bit of a proper four-colouring. | [combinatorics/KEMPE_SPAN.md](combinatorics/KEMPE_SPAN.md): Theorem (Failure of the entire span).; [combinatorics/replay/check_kempe_span.py](combinatorics/replay/check_kempe_span.py): Python 3 checker; [combinatorics/replay/check_kempe_cuts.py](combinatorics/replay/check_kempe_cuts.py): Seed and edge data for order 142 |
 | GAP-COMB-THETA-SHARP-TUPLES | gap | open / partial | For every fixed t>=2 and every prescribed list with the fixed theta multipliers, does the number of ordered tuples of diameter at most lambda times the mean gap satisfy the liminf lower bound (3) of THETA_CONSECUTIVE with a positive constant independent of lambda along arbitrarily small fixed lambda? | [combinatorics/THETA_SHORT_TUPLES.md](combinatorics/THETA_SHORT_TUPLES.md): What the sharper estimate would cost |
 | GAP-COMB-THETA-SIGNED-TESTS | gap | open / partial | For each fixed t>=2 with the same code, multipliers and residue, can one choose a fixed J as in the one-span theorem so that its simultaneous inequalities (2) hold at arbitrarily large X? | [combinatorics/THETA_SHORT_TUPLES.md](combinatorics/THETA_SHORT_TUPLES.md): Theorem (Finite signed tests at one span). |
@@ -133368,6 +133417,8 @@ At a degree-five deletion a class can be chosen by the configuration proof. A pr
 - **GAP-COMB-THETA-CONSECUTIVE** (mathematical; open): With the same fixed theta multipliers for a nontrivial code and one fixed eligible residue modulo 1724, does every ordered list of arbitrary finite length occur on consecutive primes of that class?
 - **GAP-COMB-THETA-COMMON-WIDTH-POOL** (mathematical; open): Can 27 fixed primes give exactly 14 factors in every reading at h=9, or are 28 necessary? For h≥11 determine when both minima can hold together and the least pool size at a constant optimal count.
 - **GAP-COMB-BINARY-ELEVEN** (mathematical; open): Is there a minimal binary linear code of dimension 11 and length 33 or 34?
+- **GAP-COMB-TRIFFERENT-ADDITIVE** (mathematical; open): Does some additive C≤(𝔽₃²)^n have F(C)<(25/81)^n for independent uniform draws with replacement?
+- **GAP-COMB-TRIFFERENT-RATE** (mathematical; open): Does limsup log₃ T_L(N)/N exceed log₃(9/5)/4 for ternary linear trifferent codes?
 
 Tracked obligations from the catalogue:
 
@@ -133377,6 +133428,8 @@ Tracked obligations from the catalogue:
 - **GAP-COMB-THETA-CONSECUTIVE — mathematical; open.** [With the same fixed theta multipliers for a nontrivial code and one fixed eligible residue modulo 1724, does every ordered list of arbitrary finite length occur on consecutive primes of that class?](combinatorics/THETA_CONSECUTIVE.md)
 - **GAP-COMB-THETA-COMMON-WIDTH-POOL — mathematical; open.** [Can 27 fixed primes give exactly 14 factors in every reading at h=9, or are 28 necessary? For h≥11 determine when both minima can hold together and the least pool size at a constant optimal count.](combinatorics/THETA_UNIVERSAL_POOLS.md)
 - **GAP-COMB-BINARY-ELEVEN — mathematical; open.** [Is there a minimal binary linear code of dimension 11 and length 33 or 34?](combinatorics/BINARY_ELEVEN.md)
+- **GAP-COMB-TRIFFERENT-ADDITIVE — mathematical; open.** [Does some additive C≤(𝔽₃²)^n have F(C)<(25/81)^n for independent uniform draws with replacement?](combinatorics/LINEAR_TRIFFERENT.md)
+- **GAP-COMB-TRIFFERENT-RATE — mathematical; open.** [Does limsup log₃ T_L(N)/N exceed log₃(9/5)/4 for ternary linear trifferent codes?](combinatorics/LINEAR_TRIFFERENT.md)
 
 ## Formal verification
 

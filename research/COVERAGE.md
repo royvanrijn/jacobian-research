@@ -6,7 +6,7 @@ This index maps the retained current research and paper sources to graph stateme
 
 Generated navigation, tooling guides and immutable deposited archives are excluded from this current-source inventory. Archived publication integrity is checked separately.
 
-**Inventory:** 11597/11597 documents; 13110 explicit source declarations indexed. Current mappings pass.
+**Inventory:** 11598/11598 documents; 13113 explicit source declarations indexed. Current mappings pass.
 
 [Dependency graph](DEPENDENCIES.md) · [Exact scopes](SCOPES.md) · [Maintenance guide](DEPENDENCY_GUIDE.md)
 
@@ -3669,6 +3669,7 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [combinatorics/KEMPE_RINGS.md](combinatorics/KEMPE_RINGS.md) | evidence | 3 | COMB-KEMPE-INTERVALS, COMB-KEMPE-RINGS, COMB-KEMPE-CHOICE, GAP-COMB-KEMPE-TRIPLE | Sharp two-interval budget for this family in the matching game. Induction using imported unavoidability proves existence with a free choice of class. The prescribed-class strengthening fails elsewhere. |
 | [combinatorics/KEMPE_SPAN.md](combinatorics/KEMPE_SPAN.md) | evidence | 4 | COMB-KEMPE-SPAN, COMB-KEMPE-PROTECTION, SRC-COMB-KEMPE-SPLIT, SRC-COMB-KEMPE-PARITY, GAP-COMB-KEMPE-TRIPLE, GAP-COMB-KEMPE-PRESCRIBED | A split preserves the entire class and the span but may exclude successful lifts. Ten local tests eliminate all of them for one seed. Triangle witnesses protect them for another. |
 | [combinatorics/KEMPE_WINDING.md](combinatorics/KEMPE_WINDING.md) | evidence | 1 | COMB-KEMPE-WINDING, GAP-COMB-KEMPE-TRIPLE | Two explicit triple sums per consecutive short pair. The short-pair hypothesis is sufficient. No guarantee for arbitrary trapped classes follows. |
+| [combinatorics/LINEAR_TRIFFERENT.md](combinatorics/LINEAR_TRIFFERENT.md) | proof | 3 | COMB-TRIFFERENT-FLAGS, COMB-TRIFFERENT-DUAL, COMB-TRIFFERENT-TILT, COMB-TRIFFERENT-DIRECTIONS, COMB-TRIFFERENT-CONCATENATION, COMB-TRIFFERENT-SIZE, COMB-TRIFFERENT-SHORT, COMB-TRIFFERENT-PARITY, GAP-COMB-TRIFFERENT-ADDITIVE, GAP-COMB-TRIFFERENT-RATE | Direct proofs of linear repair, the obstruction to short additive blocks, parity restrictions and the sufficient rate criterion. |
 | [combinatorics/PAIR_SNARKS.md](combinatorics/PAIR_SNARKS.md) | evidence | 2 | COMB-PAIR-SNARKS, COMB-PAIR-SNARKS-431 | At cyclic connectivity four and linear oddness, all 31 lines can survive with no common plane. This holds for explicit and typical covers, and on marked Selmer hyperplanes. |
 | [combinatorics/PAIR_TRANSFER.md](combinatorics/PAIR_TRANSFER.md) | evidence | 3 | COMB-PAIR-TRANSFER-INCOMPATIBLE, COMB-PAIR-TRANSFER-LINES, COMB-PAIR-TRANSFER-431 | A first pair in an actual Berge–Fulkerson cover can fail to survive in a common five-cover span. In a three-connected family all 31 lines survive separately but typically no plane does. |
 | [combinatorics/PETERSEN_52.md](combinatorics/PETERSEN_52.md) | evidence | 2 | COMB-PETERSEN-52, COMB-PETERSEN-FOLDS | Rigidity by a connected region search and a matching conflict. Includes input certificates, census replay and two folds in the infinite construction. |

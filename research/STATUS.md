@@ -9164,7 +9164,7 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 
 [Topic guide](combinatorics/README.md)
 
-**Computed obligations:** 6 unresolved; 0 resolved within their exact scope.
+**Computed obligations:** 8 unresolved; 0 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -9225,6 +9225,9 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | [One column gives a logarithmic saving for binary minimal codes](combinatorics/BINARY_ONE_COLUMN.md) | proved | proved | For each integer k≥64 there exists a binary minimal linear code of dimension k and length at most 1 + ceil((2k−log₂ k+1)/log₂(4/3)). A single column simultaneously repairs all disjoint pairs with probability tending exponentially to one for the indicated random initial matrix. |
 | [A logarithmic saving in the size of universal prime pools](combinatorics/BINARY_ONE_COLUMN.md) | proved | proved | For each integer h≥64 in the one-moving-prime matching model at 431, a universal pool of at most 1 + ceil((2h−log₂ h+1)/log₂(4/3)) fixed primes suffices with at most 2h factors per index. |
 | [A logarithmic term for the binary two-wise Davenport constant](combinatorics/BINARY_ONE_COLUMN.md) | proved | proved | For every integer r≥256, D₂(C₂^r) > (2r+log₂ r−4)/log₂ 3 for disjoint nonempty zero-sum subsequences of sequences in the elementary abelian group of order 2^r. |
+| [A square-root factor for linear trifferent codes](combinatorics/LINEAR_TRIFFERENT.md) | proved | proved | For every sufficiently large N there is a ternary linear trifferent code, equivalently a ternary minimal code, of size at least c√N (9/5)^(N/4) for an absolute c>0. |
+| [No additive improvement through 115 nine-letter positions](combinatorics/LINEAR_TRIFFERENT.md) | proved | proved | For every 1≤n≤115 and every additive C≤(𝔽₃²)^n, three independent uniform words fail to separate with probability at least (25/81)^n. The full space attains equality. |
+| [Affine subcodes of the parity and matching families](combinatorics/LINEAR_TRIFFERENT.md) | proved | proved | For n≥1, an affine ternary subspace of (𝔽₃²)^n with fixed match parities for specified letters on a family of subsets covering all positions has dimension at most n, hence failure probability at least 3^(−n). |
 | [Distance and intersection thresholds for prime columns of the 431 graph](combinatorics/THETA_PRIME_CODES.md) | proved | proved | Use the first n primes in P₃ as columns and independent uniform P₁ row primes in (i⁷,(i+1)⁷] from a sufficiently large index. Almost surely along every k/n→R in (0,1), d/n and I/n tend to the lower roots of D₁/₂(δ)=R and D₁/₄(ι)=min(2R,log₂(4/3)). Below half log₂(4/3) the codes are eventually minimal, above it eventually nonminimal. First primes on both sides give limits 1/2 and 1/4 at k=o(√n/log^(3/2)n). |
 | [Deterministic minimal codes from greedy prime columns](combinatorics/THETA_DETERMINISTIC_CODES.md) | proved | proved | For k≥8, first k eligible row primes at 431 and deterministic column primes give minimal binary codes of dimension k and length ≤ceil((2k−1)/log₂(4/3))−2. For sufficiently large k the column primes are at most 2k⁶⁵ and selection takes 2^k poly(k) bit operations. A small pool gives a [37,11,11] example. |
 | [Deterministic distance and intersection guarantees on the first column primes](combinatorics/THETA_DETERMINISTIC_CODES.md) | proved | proved | For n₀(k)≤n=O(k) as in (3) and k sufficiently large, keep the first n eligible column primes at 431 and select row primes ≤2n³³ in 4^n poly(n) bit operations. The distance and pair-intersection guarantees achieve the lower binomial thresholds. Minimality holds up to limiting rate log₂(4/3)/2. |
@@ -9315,6 +9318,8 @@ Tracked obligations (computed states):
 - **mathematical / open:** [With the same fixed theta multipliers for a nontrivial code and one fixed eligible residue modulo 1724, does every ordered list of arbitrary finite length occur on consecutive primes of that class?](combinatorics/THETA_CONSECUTIVE.md) — GAP-COMB-THETA-CONSECUTIVE
 - **mathematical / open:** [Can 27 fixed primes give exactly 14 factors in every reading at h=9, or are 28 necessary? For h≥11 determine when both minima can hold together and the least pool size at a constant optimal count.](combinatorics/THETA_UNIVERSAL_POOLS.md) — GAP-COMB-THETA-COMMON-WIDTH-POOL
 - **mathematical / open:** [Is there a minimal binary linear code of dimension 11 and length 33 or 34?](combinatorics/BINARY_ELEVEN.md) — GAP-COMB-BINARY-ELEVEN
+- **mathematical / open:** [Does some additive C≤(𝔽₃²)^n have F(C)<(25/81)^n for independent uniform draws with replacement?](combinatorics/LINEAR_TRIFFERENT.md) — GAP-COMB-TRIFFERENT-ADDITIVE
+- **mathematical / open:** [Does limsup log₃ T_L(N)/N exceed log₃(9/5)/4 for ternary linear trifferent codes?](combinatorics/LINEAR_TRIFFERENT.md) — GAP-COMB-TRIFFERENT-RATE
 
 ## Formal verification
 

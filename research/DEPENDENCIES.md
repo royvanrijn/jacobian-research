@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 24544 claim/source nodes, 19361 implication rules and 154 documented equivalence components. conditional: 269; falsified: 52; open: 1000; proved: 23223.
+The graph contains 24554 claim/source nodes, 19365 implication rules and 154 documented equivalence components. conditional: 269; falsified: 52; open: 1002; proved: 23231.
 
-The complete endpoint inventory contains 1206 records. Curated topic obligation lists omit 159 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 1208 records. Curated topic obligation lists omit 159 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -38,10 +38,10 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Dixmier and Weyl algebras | 33 | 8 | 2 | 23 | 1 | 11 |
 | Meridional rank | 25 | 3 | 3 | 19 | 4 | 3 |
 | Arithmetic fibres, discriminants and restricted-prime sums | 668 | 151 | 3 | 514 | 70 | 316 |
-| Combinatorics | 9 | 0 | 1 | 8 | 2 | 5 |
+| Combinatorics | 11 | 0 | 1 | 10 | 2 | 5 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
 | Set theory and determinacy | 6 | 0 | 0 | 6 | 0 | 3 |
-| **Distinct endpoints** | 1206 | 314 | 31 | 861 | 159 | 485 |
+| **Distinct endpoints** | 1208 | 314 | 31 | 863 | 159 | 485 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -14968,7 +14968,7 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
-**Computed obligation progress:** 6 open.
+**Computed obligation progress:** 8 open.
 
 Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.
 
@@ -15011,6 +15011,8 @@ With consecutive prime columns in the 431 graph and independently sampled row pr
 The two deterministic prime constructions at 431 attain limiting rate log₂(4/3)/2. Classical density suffices for termination. Polynomial prime sizes use the 31/32 zero-free region and quantitative Chebotarev. Both selection algorithms take exponential time.
 
 At a degree-five deletion a class can be chosen by the configuration proof. A prescribed trapped class can lose every first bit in its span, even at minimum degree five.
+
+One ternary column gives T_L(N) ≥ c√N (9/5)^(N/4) for large N. Additive inner codes over nine symbols cannot beat (25/81)^n through length 115. The strict linear rate question remains open here.
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
@@ -15071,6 +15073,9 @@ At a degree-five deletion a class can be chosen by the configuration proof. A pr
 | [COMB-BINARY-ONE-COLUMN](combinatorics/BINARY_ONE_COLUMN.md) | proved | complete | none in declared routes |
 | [COMB-THETA-LOG-POOL](combinatorics/BINARY_ONE_COLUMN.md) | proved | partial | none in declared routes |
 | [COMB-BINARY-TWO-WISE-DAVENPORT](combinatorics/BINARY_ONE_COLUMN.md) | proved | complete | none in declared routes |
+| [COMB-TRIFFERENT-SIZE](combinatorics/LINEAR_TRIFFERENT.md) | proved | complete | none in declared routes |
+| [COMB-TRIFFERENT-SHORT](combinatorics/LINEAR_TRIFFERENT.md) | proved | complete | none in declared routes |
+| [COMB-TRIFFERENT-PARITY](combinatorics/LINEAR_TRIFFERENT.md) | proved | complete | none in declared routes |
 | [COMB-THETA-PRIME-CODES](combinatorics/THETA_PRIME_CODES.md) | proved | partial | none in declared routes |
 | [COMB-THETA-GREEDY-PRIMES](combinatorics/THETA_DETERMINISTIC_CODES.md) | proved | partial | none in declared routes |
 | [COMB-THETA-FIXED-COLUMNS](combinatorics/THETA_DETERMINISTIC_CODES.md) | proved | partial | none in declared routes |
@@ -15162,7 +15167,9 @@ At a degree-five deletion a class can be chosen by the configuration proof. A pr
 | GAP-COMB-THETA-COMMON-WIDTH-POOL | mathematical | open | partial | Can 27 fixed primes give exactly 14 factors in every reading at h=9, or are 28 necessary? For h≥11 determine when both minima can hold together and the least pool size at a constant optimal count. | GAP-COMB-THETA-COMMON-WIDTH-POOL (open) |
 | GAP-COMB-THETA-SHARP-TUPLES | mathematical | open | partial | For every fixed t>=2 and every prescribed list with the fixed theta multipliers, does the number of ordered tuples of diameter at most lambda times the mean gap satisfy the liminf lower bound (3) of THETA_CONSECUTIVE with a positive constant independent of lambda along arbitrarily small fixed lambda? | GAP-COMB-THETA-SHARP-TUPLES (open) |
 | GAP-COMB-THETA-SIGNED-TESTS | mathematical | open | partial | For each fixed t>=2 with the same code, multipliers and residue, can one choose a fixed J as in the one-span theorem so that its simultaneous inequalities (2) hold at arbitrarily large X? | GAP-COMB-THETA-SIGNED-TESTS (open) |
+| GAP-COMB-TRIFFERENT-ADDITIVE | mathematical | open | partial | Does some additive C≤(𝔽₃²)^n have F(C)<(25/81)^n for independent uniform draws with replacement? | GAP-COMB-TRIFFERENT-ADDITIVE (open) |
 | VERIFY-COMB-CODE-LOCAL-PAIRINGS | verification | open | partial | Independently check the reference curve and local lifts in (3)–(6), the disappearance of quadratic terms on new left coordinates and the noncircular construction (7). | VERIFY-COMB-CODE-LOCAL-PAIRINGS (open) |
+| GAP-COMB-TRIFFERENT-RATE | mathematical | open | partial | Does limsup log₃ T_L(N)/N exceed log₃(9/5)/4 for ternary linear trifferent codes? | GAP-COMB-TRIFFERENT-ADDITIVE (open) |
 | GAP-COMB-THETA-CONSECUTIVE | mathematical | open | partial | With the same fixed theta multipliers for a nontrivial code and one fixed eligible residue modulo 1724, does every ordered list of arbitrary finite length occur on consecutive primes of that class? | GAP-COMB-THETA-SHARP-TUPLES (open); GAP-COMB-THETA-SIGNED-TESTS (open) |
 
 ```mermaid
@@ -15710,7 +15717,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 86 routes (196 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 86 routes (206 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

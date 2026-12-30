@@ -197128,6 +197128,105 @@
           ]
         },
         {
+          "id": "COMB-TRIFFERENT-SIZE",
+          "title": "A square-root factor for linear trifferent codes",
+          "state": "proved",
+          "scope": "For every sufficiently large N there is a ternary linear trifferent code, equivalently a ternary minimal code, of size at least c√N (9/5)^(N/4) for an absolute c>0.",
+          "canonical_source": "combinatorics/LINEAR_TRIFFERENT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "verification_note": "Prescribe one ternary functional on the independent bases. The argument is existential and leaves the limiting rate bound unchanged.",
+          "sources": [
+            {
+              "path": "combinatorics/LINEAR_TRIFFERENT.md",
+              "sha256": "4afb63e2f34e2d47d0565ee67cb5e50f2125653977cf147cb8f28e1eeb58eda6",
+              "locator": "Theorem (Linear size bound), Tetra expansion, repair and padding"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Maximum size of a linear trifferent code",
+              "domain": "Ternary linear codes of sufficiently large length N",
+              "sense": "lower",
+              "expression": "c√N (9/5)^(N/4), c>0 absolute",
+              "units": "codewords"
+            }
+          ]
+        },
+        {
+          "id": "COMB-TRIFFERENT-SHORT",
+          "title": "No additive improvement through 115 nine-letter positions",
+          "state": "proved",
+          "scope": "For every 1≤n≤115 and every additive C≤(𝔽₃²)^n, three independent uniform words fail to separate with probability at least (25/81)^n. The full space attains equality.",
+          "canonical_source": "combinatorics/LINEAR_TRIFFERENT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "verification_note": "Use a shortest counterexample and compress deficient projections. Rational bounds cover every odd dual weight through this length. The result gives no general rate upper bound.",
+          "sources": [
+            {
+              "path": "combinatorics/LINEAR_TRIFFERENT.md",
+              "sha256": "4afb63e2f34e2d47d0565ee67cb5e50f2125653977cf147cb8f28e1eeb58eda6",
+              "locator": "Theorem (Short inner codes), projection bounds (4)–(5) and comparison (8)"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Minimum probability of failure to separate three draws",
+              "domain": "Additive codes over ternary pairs of length 1≤n≤115, independent uniform draws with replacement",
+              "sense": "exact",
+              "expression": "(25/81)^n",
+              "units": "probability"
+            }
+          ]
+        },
+        {
+          "id": "COMB-TRIFFERENT-PARITY",
+          "title": "Affine subcodes of the parity and matching families",
+          "state": "proved",
+          "scope": "For n≥1, an affine ternary subspace of (𝔽₃²)^n with fixed match parities for specified letters on a family of subsets covering all positions has dimension at most n, hence failure probability at least 3^(−n).",
+          "canonical_source": "combinatorics/LINEAR_TRIFFERENT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "verification_note": "Count incidences with a basis of the span of active forms and use collisions. Applies to any local relabeling of the parity family or simple bipartite matching words.",
+          "sources": [
+            {
+              "path": "combinatorics/LINEAR_TRIFFERENT.md",
+              "sha256": "4afb63e2f34e2d47d0565ee67cb5e50f2125653977cf147cb8f28e1eeb58eda6",
+              "locator": "Proposition (Affine subcodes), direction count and projection onto inactive positions"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Affine dimension",
+              "domain": "Affine ternary subspaces on n≥1 pairs with covering prescribed-letter parity constraints",
+              "sense": "upper",
+              "expression": "n",
+              "units": "ternary dimensions"
+            }
+          ]
+        },
+        {
           "id": "COMB-THETA-PRIME-CODES",
           "title": "Distance and intersection thresholds for prime columns of the 431 graph",
           "state": "proved",
@@ -199823,6 +199922,18 @@
           "kind": "mathematical",
           "question": "Is there a minimal binary linear code of dimension 11 and length 33 or 34?",
           "source": "combinatorics/BINARY_ELEVEN.md"
+        },
+        {
+          "node": "GAP-COMB-TRIFFERENT-ADDITIVE",
+          "kind": "mathematical",
+          "question": "Does some additive C≤(𝔽₃²)^n have F(C)<(25/81)^n for independent uniform draws with replacement?",
+          "source": "combinatorics/LINEAR_TRIFFERENT.md"
+        },
+        {
+          "node": "GAP-COMB-TRIFFERENT-RATE",
+          "kind": "mathematical",
+          "question": "Does limsup log₃ T_L(N)/N exceed log₃(9/5)/4 for ternary linear trifferent codes?",
+          "source": "combinatorics/LINEAR_TRIFFERENT.md"
         }
       ],
       "gap_ids": [
@@ -199831,7 +199942,9 @@
         "VERIFY-COMB-CODE-LOCAL-PAIRINGS",
         "GAP-COMB-THETA-CONSECUTIVE",
         "GAP-COMB-THETA-COMMON-WIDTH-POOL",
-        "GAP-COMB-BINARY-ELEVEN"
+        "GAP-COMB-BINARY-ELEVEN",
+        "GAP-COMB-TRIFFERENT-ADDITIVE",
+        "GAP-COMB-TRIFFERENT-RATE"
       ],
       "scope_notes": [
         "Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.",
@@ -199854,7 +199967,8 @@
         "The dimension-eleven minimum lies between 33 and 35. Length 33 requires an odd word. Below 35 a projective example must have trivial coordinate automorphism group.",
         "With consecutive prime columns in the 431 graph and independently sampled row primes, the threshold for eventual minimality is log₂(4/3)/2. At equality the limiting relative minimum intersection is zero. This uses the imported Dedekind ERH theorem.",
         "The two deterministic prime constructions at 431 attain limiting rate log₂(4/3)/2. Classical density suffices for termination. Polynomial prime sizes use the 31/32 zero-free region and quantitative Chebotarev. Both selection algorithms take exponential time.",
-        "At a degree-five deletion a class can be chosen by the configuration proof. A prescribed trapped class can lose every first bit in its span, even at minimum degree five."
+        "At a degree-five deletion a class can be chosen by the configuration proof. A prescribed trapped class can lose every first bit in its span, even at minimum degree five.",
+        "One ternary column gives T_L(N) ≥ c√N (9/5)^(N/4) for large N. Additive inner codes over nine symbols cannot beat (25/81)^n through length 115. The strict linear rate question remains open here."
       ]
     },
     {
@@ -572339,6 +572453,136 @@
         "evidence_type": "written_proof"
       },
       {
+        "id": "COMB-TRIFFERENT-FLAGS",
+        "title": "Independence of the remaining bad flags",
+        "scope": "For m=ceil((2k ln 3−ln(k/1000))/ln(81/25)) independent uniform maps from ternary k-space to ternary 2-space, with probability 1−exp(−Ω(k)) the product is injective and the fixed bases of all failed plane-line flags together form an independent list.",
+        "topic": "combinatorics",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/LINEAR_TRIFFERENT.md",
+            "sha256": "4afb63e2f34e2d47d0565ee67cb5e50f2125653977cf147cb8f28e1eeb58eda6",
+            "locator": "Repairing all remaining triples, relation count, (2) and the equal-plane case"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "COMB-TRIFFERENT-DUAL",
+        "title": "Dual expansion of the failure probability",
+        "scope": "For an additive code over ternary pairs the normalized probability is the sum of nonnegative corrections Y_a over the dual. Its zero term is the signed weight enumerator at −2/25.",
+        "topic": "combinatorics",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/LINEAR_TRIFFERENT.md",
+            "sha256": "4afb63e2f34e2d47d0565ee67cb5e50f2125653977cf147cb8f28e1eeb58eda6",
+            "locator": "Counting failure with the dual, (3)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "COMB-TRIFFERENT-TILT",
+        "title": "An entropy estimate on the subspace cut out by a dual word",
+        "scope": "For a nonzero dual word of block weight w, (7) bounds the logarithm of its correction relative to (2/25)^w using the codimension and projection ranks of its coordinatewise annihilator in the code.",
+        "topic": "combinatorics",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/LINEAR_TRIFFERENT.md",
+            "sha256": "4afb63e2f34e2d47d0565ee67cb5e50f2125653977cf147cb8f28e1eeb58eda6",
+            "locator": "A lower bound on each correction, (6)–(7)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "COMB-TRIFFERENT-DIRECTIONS",
+        "title": "Repeated directions in a family of parity constraints",
+        "scope": "Every nonzero linear form in an active coordinate of an affine ternary subcode satisfying fixed parities of designated letters occurs at another active coordinate.",
+        "topic": "combinatorics",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/LINEAR_TRIFFERENT.md",
+            "sha256": "4afb63e2f34e2d47d0565ee67cb5e50f2125653977cf147cb8f28e1eeb58eda6",
+            "locator": "Parity constraints at arbitrary length, character sum in characteristic two"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "COMB-TRIFFERENT-CONCATENATION",
+        "title": "Linear concatenation from three independent draws",
+        "scope": "For any additive C over n≥1 ternary pairs with failure probability F(C)<1 including repetitions, the asymptotic ternary linear trifference rate is at least −log₃ F(C)/(8n).",
+        "topic": "combinatorics",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/LINEAR_TRIFFERENT.md",
+            "sha256": "4afb63e2f34e2d47d0565ee67cb5e50f2125653977cf147cb8f28e1eeb58eda6",
+            "locator": "From blocks to a ternary code, (1)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "GAP-COMB-TRIFFERENT-ADDITIVE",
+        "title": "An additive inner code beating the uniform probability",
+        "scope": "Does some additive C≤(𝔽₃²)^n have F(C)<(25/81)^n for independent uniform draws with replacement?",
+        "topic": "combinatorics",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "sources": [
+          {
+            "path": "combinatorics/LINEAR_TRIFFERENT.md",
+            "sha256": "4afb63e2f34e2d47d0565ee67cb5e50f2125653977cf147cb8f28e1eeb58eda6",
+            "locator": "Open rate question"
+          }
+        ],
+        "next_action": "A shortest witness needs n≥116 and an odd dual weight violating the nonnegativity test (8). Try summing (3) by common annihilator subspace."
+      },
+      {
+        "id": "GAP-COMB-TRIFFERENT-RATE",
+        "title": "A strict rate gain for linear trifferent codes",
+        "scope": "Does limsup log₃ T_L(N)/N exceed log₃(9/5)/4 for ternary linear trifferent codes?",
+        "topic": "combinatorics",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "sources": [
+          {
+            "path": "combinatorics/LINEAR_TRIFFERENT.md",
+            "sha256": "4afb63e2f34e2d47d0565ee67cb5e50f2125653977cf147cb8f28e1eeb58eda6",
+            "locator": "Open rate question"
+          }
+        ],
+        "next_action": "A strict additive example suffices by (1). The one-column repair supplies only a polynomial factor."
+      },
+      {
         "id": "COMB-BINARY-MINIMAL-SPANS",
         "title": "The two spans of a nonzero word in a minimal binary code",
         "scope": "In a rank-k generator matrix of a minimal binary code, for each nonzero word the columns on its support span the entire space and the columns off its support span a hyperplane. Each nonzero weight lies between k and n−k+1.",
@@ -882140,6 +882384,68 @@
         "assessment": "Prescribe one on every endpoint and extend linearly. Internal review checked the block relation count, character sum, tail and finite constants. The bound is existential. Priority is unverified."
       },
       {
+        "id": "RULE-COMB-TRIFFERENT-SIZE",
+        "premises": [
+          "COMB-TRIFFERENT-FLAGS"
+        ],
+        "conclusion": "COMB-TRIFFERENT-SIZE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/LINEAR_TRIFFERENT.md",
+          "sha256": "4afb63e2f34e2d47d0565ee67cb5e50f2125653977cf147cb8f28e1eeb58eda6",
+          "locator": "Theorem (Linear size bound), Tetra expansion, repair and padding"
+        },
+        "assessment": "Prescribe one ternary functional on the independent bases. The argument is existential and leaves the limiting rate bound unchanged."
+      },
+      {
+        "id": "RULE-COMB-TRIFFERENT-SHORT",
+        "premises": [
+          "COMB-TRIFFERENT-DUAL",
+          "COMB-TRIFFERENT-TILT"
+        ],
+        "conclusion": "COMB-TRIFFERENT-SHORT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/LINEAR_TRIFFERENT.md",
+          "sha256": "4afb63e2f34e2d47d0565ee67cb5e50f2125653977cf147cb8f28e1eeb58eda6",
+          "locator": "Theorem (Short inner codes), projection bounds (4)–(5) and comparison (8)"
+        },
+        "assessment": "Use a shortest counterexample and compress deficient projections. Rational bounds cover every odd dual weight through this length. The result gives no general rate upper bound."
+      },
+      {
+        "id": "RULE-COMB-TRIFFERENT-PARITY",
+        "premises": [
+          "COMB-TRIFFERENT-DIRECTIONS"
+        ],
+        "conclusion": "COMB-TRIFFERENT-PARITY",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/LINEAR_TRIFFERENT.md",
+          "sha256": "4afb63e2f34e2d47d0565ee67cb5e50f2125653977cf147cb8f28e1eeb58eda6",
+          "locator": "Proposition (Affine subcodes), direction count and projection onto inactive positions"
+        },
+        "assessment": "Count incidences with a basis of the span of active forms and use collisions. Applies to any local relabeling of the parity family or simple bipartite matching words."
+      },
+      {
+        "id": "RULE-GAP-COMB-TRIFFERENT-RATE",
+        "premises": [
+          "GAP-COMB-TRIFFERENT-ADDITIVE",
+          "COMB-TRIFFERENT-CONCATENATION"
+        ],
+        "conclusion": "GAP-COMB-TRIFFERENT-RATE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/LINEAR_TRIFFERENT.md",
+          "sha256": "4afb63e2f34e2d47d0565ee67cb5e50f2125653977cf147cb8f28e1eeb58eda6",
+          "locator": "From blocks to a ternary code, (1) and Open rate question"
+        },
+        "assessment": "Combine the hypothetical strict inequality with the proved linear concatenation estimate. Other routes are possible."
+      },
+      {
         "id": "RULE-COMB-THETA-LOG-POOL",
         "premises": [
           "COMB-BINARY-ONE-COLUMN",
@@ -1037485,6 +1037791,114 @@
               "nodes": [
                 "COMB-BINARY-BAD-PAIR-INDEPENDENCE",
                 "COMB-BINARY-ONE-COLUMN"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-TRIFFERENT-LINEAR",
+          "title": "Blocking sets, minimal codes and trifferent codes",
+          "citation": "Anurag Bishnoi, Jozefien D’haeseleer, Dion Gijswijt and Aditya Potukuchi, arXiv:2301.09457v3, Theorems 1.5 and 6.2.",
+          "identifiers": {
+            "arxiv": "2301.09457"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2301.09457#page=4"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Linear lower bound with constant prefactor and direct equivalence with ternary minimal codes. The equivalence is reproved here.",
+          "uses": [
+            {
+              "path": "combinatorics/LINEAR_TRIFFERENT.md",
+              "locator": "Theorems 1.5 and 6.2",
+              "role": "context",
+              "nodes": [
+                "COMB-TRIFFERENT-SIZE",
+                "GAP-COMB-TRIFFERENT-RATE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-TRIFFERENT-SPARSE",
+          "title": "Polynomially Improved Lower Bounds for Trifferent Codes via Locally Sparse 3-Uniform Hypergraphs",
+          "citation": "Xuejiao Han, Yubo Sun and Gennian Ge, arXiv:2607.26376v2, Theorems 1.1 and 1.2.",
+          "identifiers": {
+            "arxiv": "2607.26376"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2607.26376#page=3"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "The square-root factor for unrestricted codes and the corresponding nine-symbol construction.",
+          "uses": [
+            {
+              "path": "combinatorics/LINEAR_TRIFFERENT.md",
+              "locator": "Theorems 1.1 and 1.2",
+              "role": "context",
+              "nodes": [
+                "COMB-TRIFFERENT-SIZE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-TRIFFERENT-PARITY",
+          "title": "Improving the Trifference Lower Bound via Non-Perfect Hashing",
+          "citation": "Chen Yuan and Ruiqi Zhu, arXiv:2611.11262v2, Lemmas 2.1, 2.5, 3.1 and Theorem 3.2.",
+          "identifiers": {
+            "arxiv": "2611.11262"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2611.11262#page=10"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Failure with repetitions, Tetra expansion and the length-14 odd-parity construction for unrestricted codes.",
+          "uses": [
+            {
+              "path": "combinatorics/LINEAR_TRIFFERENT.md",
+              "locator": "Lemmas 2.1, 2.5, 3.1 and Theorem 3.2",
+              "role": "context",
+              "nodes": [
+                "COMB-TRIFFERENT-CONCATENATION",
+                "COMB-TRIFFERENT-PARITY",
+                "COMB-TRIFFERENT-SHORT",
+                "GAP-COMB-TRIFFERENT-ADDITIVE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-TRIFFERENT-MATCHINGS",
+          "title": "Perfect Matchings and Trifferent Codes",
+          "citation": "Yubo Sun and Gennian Ge, arXiv:2612.20852v1, Theorem 1.1 and Section 2.",
+          "identifiers": {
+            "arxiv": "2612.20852"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2612.20852#page=2"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Perfect matchings in a regular bipartite graph encode words with one incoming match per right vertex.",
+          "uses": [
+            {
+              "path": "combinatorics/LINEAR_TRIFFERENT.md",
+              "locator": "Theorem 1.1 and Section 2",
+              "role": "context",
+              "nodes": [
+                "COMB-TRIFFERENT-PARITY"
               ]
             }
           ]
@@ -1421971,6 +1422385,59 @@
           ],
           "role": "proof",
           "explanation": "Direct probabilistic proof via minimal dependent families of pairs, one column, and consequences for fixed prime pools and ordinary binary zero sums. The dimension-eleven matrix illustrates the obstruction only."
+        },
+        {
+          "path": "combinatorics/LINEAR_TRIFFERENT.md",
+          "sha256": "4afb63e2f34e2d47d0565ee67cb5e50f2125653977cf147cb8f28e1eeb58eda6",
+          "claims": [
+            "COMB-TRIFFERENT-FLAGS",
+            "COMB-TRIFFERENT-DUAL",
+            "COMB-TRIFFERENT-TILT",
+            "COMB-TRIFFERENT-DIRECTIONS",
+            "COMB-TRIFFERENT-CONCATENATION",
+            "COMB-TRIFFERENT-SIZE",
+            "COMB-TRIFFERENT-SHORT",
+            "COMB-TRIFFERENT-PARITY"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-COMB-TRIFFERENT-ADDITIVE",
+            "GAP-COMB-TRIFFERENT-RATE"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem (Linear size bound).** For all sufficiently large $N$,",
+              "kind": "theorem",
+              "line": 8,
+              "title": "Theorem (Linear size bound).** For all sufficiently large $N$,",
+              "nodes": [
+                "COMB-TRIFFERENT-SIZE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Short inner codes).** For every $1\\le n\\le115$ and every",
+              "kind": "theorem",
+              "line": 14,
+              "title": "Theorem (Short inner codes).** For every $1\\le n\\le115$ and every",
+              "nodes": [
+                "COMB-TRIFFERENT-SHORT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Affine subcodes).** Let $A$ be an affine ternary",
+              "kind": "proposition",
+              "line": 262,
+              "title": "Proposition (Affine subcodes).** Let $A$ be an affine ternary",
+              "nodes": [
+                "COMB-TRIFFERENT-PARITY"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "role": "proof",
+          "explanation": "Direct proofs of linear repair, the obstruction to short additive blocks, parity restrictions and the sufficient rate criterion."
         },
         {
           "path": "combinatorics/BINARY_COLUMN_CHANGES.md",
