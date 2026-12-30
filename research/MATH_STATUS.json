@@ -191300,6 +191300,220 @@
           ]
         },
         {
+          "id": "ARITH-MAEDA-MERSENNE-TRIPLES",
+          "title": "One triple of Hecke traces across all odd ranks",
+          "scope": "Level one, d=2^m−1, k=12d+10, m an odd prime. At precision 4d+2 on T₂ at two and p^h_j>2B_j(d) at an odd p for j=2,3,5, at most 2^(R_p(k)−1)−1 pairs of local selections with common bounded triples pass over all odd proper ranks. R counts residual T₂ factors with multiplicity. Intransitivity forces log V≥(k/2)log k−O(k).",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_MERSENNE_TRACES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_MERSENNE_TRACES.md",
+              "sha256": "989574fdd13b871d683fe589290cdb683775026702652c2af416bdefd9044008",
+              "locator": "M56, (101)–(103), global odd orbit and denominator maximum"
+            }
+          ],
+          "verification_note": "Internal written proof. See VERIFY-ARITH-MAEDA-MERSENNE-TRACES. The unbounded sequence remains open."
+        },
+        {
+          "id": "ARITH-MAEDA-MERSENNE-RESIDUAL",
+          "title": "A uniform bound on local selections from residual Hecke degrees",
+          "scope": "For every even level-one weight u≥2 and p≥5 prime, (104) determines all nonlinear residual T₂ factor counts from weights through p+1. At p=2039 the total count increases by 10777 per 173230 new dimensions away from weight two. For d=2^m−1, k=12d+10 at every prime m≥19, R_2039(k)<d/16, so M56 leaves fewer than 2^(d/16) choices. Eventually more than 3d/8 eigenforms belong to orbits of size at least 64.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_MERSENNE_TRACES.md",
+          "checker": "arithmetic/check_maeda_mersenne_traces.py",
+          "artifact_hash": "sha256:d2f7cde9acbcc9d50413d011f1a098329b3e5a9c95df30a8bb376e768804ccb3",
+          "evidence": [
+            "arithmetic/check_maeda_mersenne_traces.py",
+            "arithmetic/check_buzzard_fields.py",
+            "arithmetic/check_maeda_intermediate.py",
+            "arithmetic/check_maeda_projectors.py"
+          ],
+          "proof_type": "written proof with exact finite computation",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_MERSENNE_TRACES.md",
+              "sha256": "989574fdd13b871d683fe589290cdb683775026702652c2af416bdefd9044008",
+              "locator": "M57, (104)–(105), reduction of cocycles, three subquotients and period computation"
+            },
+            {
+              "path": "arithmetic/check_maeda_mersenne_traces.py",
+              "sha256": "d2f7cde9acbcc9d50413d011f1a098329b3e5a9c95df30a8bb376e768804ccb3",
+              "locator": "residual, controls, loss and period"
+            },
+            {
+              "path": "arithmetic/check_buzzard_fields.py",
+              "sha256": "6ee6134084216866a6a49b3cd1ea19d8062e77d247f0706de0a52cad72da8974",
+              "locator": "fourier_square, valuation, isolate, reduce_poly and require"
+            },
+            {
+              "path": "arithmetic/check_maeda_intermediate.py",
+              "sha256": "a000317185c92c502c54a364afd993bfbe9efd7d55f0ef9223e7ae1b7701409c",
+              "locator": "factors with multiplicities, product and irreducibility checks"
+            },
+            {
+              "path": "arithmetic/check_maeda_projectors.py",
+              "sha256": "78631fd1835bc30aabfb439eabc3c8ef30e0dcd896c8cefc0943e9640825977a",
+              "locator": "require used in factors"
+            }
+          ],
+          "verification_note": "Internal replay with CPython 3.12.3, python-flint 0.9.0, FLINT 3.6.0. See VERIFY-ARITH-MAEDA-MERSENNE-TRACES. The unbounded sequence remains open.",
+          "additional_checkers": [
+            {
+              "path": "arithmetic/check_buzzard_fields.py",
+              "sha256": "6ee6134084216866a6a49b3cd1ea19d8062e77d247f0706de0a52cad72da8974"
+            },
+            {
+              "path": "arithmetic/check_maeda_intermediate.py",
+              "sha256": "a000317185c92c502c54a364afd993bfbe9efd7d55f0ef9223e7ae1b7701409c"
+            },
+            {
+              "path": "arithmetic/check_maeda_projectors.py",
+              "sha256": "78631fd1835bc30aabfb439eabc3c8ef30e0dcd896c8cefc0943e9640825977a"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "matching-odd-selections",
+              "domain": "Level one, d=2^m−1, k=12d+10, m an odd prime. m≥19, M56 precisions at 2 and 2039, counted across all odd proper ranks.",
+              "sense": "upper",
+              "expression": "2^(d/16) (strict)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-MAEDA-MERSENNE-PACKING",
+          "title": "Subexponentially many compatible partitions under transitivity",
+          "scope": "Level one, d=2^m−1, k=12d+10, m an odd prime. For bq=d, b,q>1 the three-trace polynomial test of M58 leaves at most q^R_p(k) matching pairs. Under transitivity, (106) leaves exp(o(d)) dyadic partitions over all sizes if h/(k log d)→∞. Under (108) each survivor is invariant.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_MERSENNE_TRACES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_MERSENNE_TRACES.md",
+              "sha256": "989574fdd13b871d683fe589290cdb683775026702652c2af416bdefd9044008",
+              "locator": "M58, block polynomial, trace column, norm and discriminant bounds (106)–(108)"
+            }
+          ],
+          "verification_note": "Internal written proof. See VERIFY-ARITH-MAEDA-MERSENNE-TRACES. The unbounded sequence remains open.",
+          "bounds": [
+            {
+              "quantity": "compatible-dyadic-partitions",
+              "domain": "Level one, d=2^m−1, k=12d+10, m an odd prime. Under transitivity, (106) over all proper equal block sizes with h/(k log d)→∞.",
+              "sense": "upper",
+              "expression": "exp(o(d))"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-MAEDA-MERSENNE-MULTIPLIER",
+          "title": "One dyadic multiplier tests every obstruction to full symmetry",
+          "scope": "Level one, d=2^m−1, k=12d+10, m an odd prime. The strict residue inequalities (109) on dyadic orbits of unordered pairs excluding the swapped edge imply G=S_d. Conversely at a fixed weight full symmetry gives such a multiplier using T₂ alone, with no bound on precision.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_MERSENNE_TRACES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_MERSENNE_TRACES.md",
+              "sha256": "989574fdd13b871d683fe589290cdb683775026702652c2af416bdefd9044008",
+              "locator": "M59, (109), complement of the orbit of the transposed pair and the fixed-weight converse"
+            }
+          ],
+          "verification_note": "Internal written proof. See VERIFY-ARITH-MAEDA-MERSENNE-TRACES. The unbounded sequence remains open."
+        },
+        {
+          "id": "ARITH-MAEDA-MERSENNE-TRACE-TESTS",
+          "title": "Three necessary traces at weight 382 and a dyadic edge test at 94",
+          "scope": "At k=382 the T₂,T₃,T₅ tests at two with 200,310,455 bits leave no joint proper odd subset. Each pair works at five common ranks and removing one bit from one coordinate leaves 3,6,6 survivors respectively. At k=94 multiplier 2283405 at 130 bits meets (109). Groups S₃₁ and S₇, finite only.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_MERSENNE_TRACES.md",
+          "checker": "arithmetic/check_maeda_mersenne_traces.py",
+          "artifact_hash": "sha256:d2f7cde9acbcc9d50413d011f1a098329b3e5a9c95df30a8bb376e768804ccb3",
+          "evidence": [
+            "arithmetic/check_maeda_mersenne_traces.py",
+            "arithmetic/check_buzzard_fields.py",
+            "arithmetic/check_maeda_intermediate.py",
+            "arithmetic/check_maeda_projectors.py"
+          ],
+          "proof_type": "written proof with exact finite computation",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_MERSENNE_TRACES.md",
+              "sha256": "989574fdd13b871d683fe589290cdb683775026702652c2af416bdefd9044008",
+              "locator": "M60, joint interval counts, slope residues and the nine edge sums"
+            },
+            {
+              "path": "arithmetic/check_maeda_mersenne_traces.py",
+              "sha256": "d2f7cde9acbcc9d50413d011f1a098329b3e5a9c95df30a8bb376e768804ccb3",
+              "locator": "operators, numerators, slopes, certificate, edge_sums and edge_certificate"
+            },
+            {
+              "path": "arithmetic/check_buzzard_fields.py",
+              "sha256": "6ee6134084216866a6a49b3cd1ea19d8062e77d247f0706de0a52cad72da8974",
+              "locator": "fourier_square, valuation, isolate, reduce_poly and require"
+            },
+            {
+              "path": "arithmetic/check_maeda_intermediate.py",
+              "sha256": "a000317185c92c502c54a364afd993bfbe9efd7d55f0ef9223e7ae1b7701409c",
+              "locator": "factors with multiplicities, product and irreducibility checks"
+            },
+            {
+              "path": "arithmetic/check_maeda_projectors.py",
+              "sha256": "78631fd1835bc30aabfb439eabc3c8ef30e0dcd896c8cefc0943e9640825977a",
+              "locator": "require used in factors"
+            }
+          ],
+          "verification_note": "Internal replay with CPython 3.12.3, python-flint 0.9.0, FLINT 3.6.0. See VERIFY-ARITH-MAEDA-MERSENNE-TRACES. The unbounded sequence remains open.",
+          "additional_checkers": [
+            {
+              "path": "arithmetic/check_buzzard_fields.py",
+              "sha256": "6ee6134084216866a6a49b3cd1ea19d8062e77d247f0706de0a52cad72da8974"
+            },
+            {
+              "path": "arithmetic/check_maeda_intermediate.py",
+              "sha256": "a000317185c92c502c54a364afd993bfbe9efd7d55f0ef9223e7ae1b7701409c"
+            },
+            {
+              "path": "arithmetic/check_maeda_projectors.py",
+              "sha256": "78631fd1835bc30aabfb439eabc3c8ef30e0dcd896c8cefc0943e9640825977a"
+            }
+          ]
+        },
+        {
           "id": "ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
           "title": "Generalized elliptic product periods for even g+s",
           "state": "proved",
@@ -195125,6 +195339,18 @@
           "source": "arithmetic/MAEDA_MERSENNE.md"
         },
         {
+          "node": "GAP-ARITH-MAEDA-MERSENNE-SHORT-MULTIPLIER",
+          "kind": "mathematical",
+          "question": "For unbounded odd primes m, d=2^m−1 and k=12d+10, do there exist c∈ℤ³ and 1≤h≤d³ satisfying (109) on the dyadic edge orbits?",
+          "source": "arithmetic/MAEDA_MERSENNE_TRACES.md"
+        },
+        {
+          "node": "VERIFY-ARITH-MAEDA-MERSENNE-TRACES",
+          "kind": "verification",
+          "question": "Independently review M56–M60, including the cochain reduction, periodic counts, norm and discriminant estimates, geometric sums and slope residue lifts. Replay the seed weights and both finite tests.",
+          "source": "arithmetic/MAEDA_MERSENNE_TRACES.md"
+        },
+        {
           "node": "GAP-ARITH-G7-UNIVERSAL-TORELLI",
           "kind": "mathematical",
           "question": "Does the weight-14 line generated by the generalized product difference in H¹²(A₇,V(1,1)) survive on compact-type genus-seven curves? Equivalently, is the two-mark pullback nonzero in H¹⁴?",
@@ -195693,6 +195919,7 @@
         "LF1 recovers the residue polynomial in each sign throughout the deep range of BP2. LF2 realizes each unramified degree 2^h for h≥1 through the L-invariant in both signs. LF3 gives sharp first weights for these deep residue degrees. The simple quartic first occurs at 12350. Independent review remains open.",
         "For Maeda's conjecture, M27–M31 combine the local denominator tests on a single vector of bounded Hecke traces. The weight-128 exclusions measure the saving from compatibility. The loss of exponent in (56) is still uncontrolled as the weight grows.",
         "M48–M55 treat the other EM3 family, d=2^m−1 and k=12d+10 for odd prime m. Both block degrees grow, and the unique fixed block determines the sign at two. A two-cycle sign relation can certify transitivity as well. The exact examples give S₇ and S₂₀₄₇. Full symmetry along an unbounded sequence remains open.",
+        "M56–M60 combine T₂, T₃ and T₅ on the same local selection. At 2 and 2039 fewer than 2^(d/16) odd choices survive for every prime m≥19 at the stated precisions. Under transitivity an integral trace column gives exp(o(d)) candidate partitions. A dyadic multiplier excludes all obstructions at weight 94. Producing such multipliers in unbounded weights remains open.",
         "M42–M47 test block discriminant characters simultaneously. On one unbounded sequence every embedded quadratic field has discriminant above exp(c√log m) and every fixed nontrivial field is eventually excluded. Full symmetry still requires transitivity and control of varying fields. The sign certificates at 388 and 772 concern known weights.",
         "For k=12·2^m+4, M32–M34 reduce connectivity of the EM3 transposition graph to simultaneous traces on pairs. A disconnected graph requires log M_odd ≥ k log k−O(k) for the block tensor. M35 excludes every proper partition at weight 388 using three places. The estimate for infinitely many weights remains open.",
         "M36–M40 identify the block denominator with the last trace Smith factor of the intermediate order and force large products of its factors. Subleading odd normalization exponents would force a transitive failure to have both degrees d^(1/2+o(1)) and nearly all logarithmic discriminant at large trace coranks. M41 rules out block-field ramification at weight 388. The uniform estimates (73) remain open.",
@@ -196248,6 +196475,8 @@
         "GAP-ARITH-MAEDA-MERSENNE-SEQUENCE",
         "GAP-ARITH-MAEDA-MERSENNE-ROWS",
         "VERIFY-ARITH-MAEDA-MERSENNE",
+        "GAP-ARITH-MAEDA-MERSENNE-SHORT-MULTIPLIER",
+        "VERIFY-ARITH-MAEDA-MERSENNE-TRACES",
         "GAP-ARITH-G7-UNIVERSAL-TORELLI",
         "VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
         "VERIFY-ARITH-GENUS-TWO-P2",
@@ -569791,7 +570020,7 @@
       {
         "id": "EXT-ARITH-MAEDA-EICHLER-SHIMURA",
         "title": "Eichler–Shimura comparison on full cohomology",
-        "scope": "Sahu v1 Theorem 1.1 and Proposition 4.3 for even w≥16 and Γ₀(p). Ordinary degree-one cohomology with the right polynomial action corresponds to M_w plus antiholomorphic cusp forms, compatibly with the Fourier U_p double coset.",
+        "scope": "Sahu v1 Theorem 1.1 and Proposition 4.3 for even w≥16 and Γ₀(p). Ordinary degree-one cohomology with the right polynomial action corresponds to M_w plus antiholomorphic cusp forms, compatibly with the Fourier U_p double coset. At full level use the same comparison in every even weight u≥2 for the three determinant-two representatives giving T₂.",
         "topic": "arithmetic",
         "kind": "source",
         "origin": "external",
@@ -569802,6 +570031,11 @@
             "path": "arithmetic/MAEDA_DISCRIMINANT_CHARACTERS.md",
             "sha256": "22d0aff3b72f38401d932fdc69f5e01b07d4825e0bdfa542c4369d0d04c54995",
             "locator": "M45, integral matrices, right action, coset sum and Sahu v1 proof locators"
+          },
+          {
+            "path": "arithmetic/MAEDA_MERSENNE_TRACES.md",
+            "sha256": "989574fdd13b871d683fe589290cdb683775026702652c2af416bdefd9044008",
+            "locator": "M57, full level T₂ on integral polynomial cocycles and comparison in characteristic zero"
           }
         ],
         "evidence_type": "external_theorem"
@@ -569838,11 +570072,16 @@
             "path": "arithmetic/MAEDA_MERSENNE.md",
             "sha256": "de511b776a5a887ae2a04febb0618f9fbdc800ee552f11e9df273a4acf51bb5b",
             "locator": "M53–M55 and final obligation"
+          },
+          {
+            "path": "arithmetic/MAEDA_MERSENNE_TRACES.md",
+            "sha256": "989574fdd13b871d683fe589290cdb683775026702652c2af416bdefd9044008",
+            "locator": "M56, M58, M59 and remaining estimate"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "active_goal",
-        "next_action": "Establish transitivity and exclude every surviving size by M49, M51 or M53 on the same weights."
+        "next_action": "Exclude all odd selections and proper block systems at the same weights, or establish (109) independently for unbounded prime m."
       },
       {
         "id": "GAP-ARITH-MAEDA-MERSENNE-ROWS",
@@ -569903,6 +570142,66 @@
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
         "next_action": "Check the e=1 transfer independently and reproduce both sets of prime data."
+      },
+      {
+        "id": "GAP-ARITH-MAEDA-MERSENNE-SHORT-MULTIPLIER",
+        "title": "Dyadic multipliers of bounded precision in Mersenne dimensions",
+        "scope": "For unbounded odd primes m, d=2^m−1 and k=12d+10, do there exist c∈ℤ³ and 1≤h≤d³ satisfying (109) on the dyadic edge orbits?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAEDA_MERSENNE_TRACES.md",
+            "sha256": "989574fdd13b871d683fe589290cdb683775026702652c2af416bdefd9044008",
+            "locator": "M59, (109), complement of the orbit of the transposed pair and the fixed-weight converse"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "next_action": "Control the residues on all orbits except the exchanged pair without assuming full symmetry. The converse in M59 does not bound h."
+      },
+      {
+        "id": "VERIFY-ARITH-MAEDA-MERSENNE-TRACES",
+        "title": "Audit the Mersenne trace counts and dyadic multiplier",
+        "scope": "Independently review M56–M60, including the cochain reduction, periodic counts, norm and discriminant estimates, geometric sums and slope residue lifts. Replay the seed weights and both finite tests.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAEDA_MERSENNE_TRACES.md",
+            "sha256": "989574fdd13b871d683fe589290cdb683775026702652c2af416bdefd9044008",
+            "locator": "M56–M60 and replay scope"
+          },
+          {
+            "path": "arithmetic/check_maeda_mersenne_traces.py",
+            "sha256": "d2f7cde9acbcc9d50413d011f1a098329b3e5a9c95df30a8bb376e768804ccb3",
+            "locator": "controls, period, certificate and edge_certificate"
+          },
+          {
+            "path": "arithmetic/check_buzzard_fields.py",
+            "sha256": "6ee6134084216866a6a49b3cd1ea19d8062e77d247f0706de0a52cad72da8974",
+            "locator": "fourier_square, valuation, isolate, reduce_poly and require"
+          },
+          {
+            "path": "arithmetic/check_maeda_intermediate.py",
+            "sha256": "a000317185c92c502c54a364afd993bfbe9efd7d55f0ef9223e7ae1b7701409c",
+            "locator": "factors with multiplicities, product and irreducibility checks"
+          },
+          {
+            "path": "arithmetic/check_maeda_projectors.py",
+            "sha256": "78631fd1835bc30aabfb439eabc3c8ef30e0dcd896c8cefc0943e9640825977a",
+            "locator": "require used in factors"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Check (104) before reduction of coboundaries, and both uses of subset separation. Replay (105) and M60 separately."
       },
       {
         "id": "EXT-ARITH-NICOLAS-SERRE-FINITE",
@@ -881660,6 +881959,104 @@
         }
       },
       {
+        "id": "RULE-ARITH-MAEDA-MERSENNE-TRIPLES",
+        "premises": [
+          "ARITH-MAEDA-MERSENNE-BLOCK",
+          "ARITH-MAEDA-MERSENNE-ORDERS",
+          "ARITH-MAEDA-MERSENNE-CORANK",
+          "ARITH-MAEDA-TRACE-SIEVE",
+          "EXT-ARITH-MAEDA-DELIGNE"
+        ],
+        "conclusion": "ARITH-MAEDA-MERSENNE-TRIPLES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_MERSENNE_TRACES.md",
+          "sha256": "989574fdd13b871d683fe589290cdb683775026702652c2af416bdefd9044008",
+          "locator": "M56, (101)–(103), global odd orbit and denominator maximum"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-MERSENNE-RESIDUAL",
+        "premises": [
+          "ARITH-MAEDA-MERSENNE-TRIPLES",
+          "EXT-ARITH-MAEDA-EICHLER-SHIMURA"
+        ],
+        "conclusion": "ARITH-MAEDA-MERSENNE-RESIDUAL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_MERSENNE_TRACES.md",
+          "sha256": "989574fdd13b871d683fe589290cdb683775026702652c2af416bdefd9044008",
+          "locator": "M57, (104)–(105), reduction of cocycles, three subquotients and period computation"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-MERSENNE-PACKING",
+        "premises": [
+          "ARITH-MAEDA-MERSENNE-TRIPLES",
+          "ARITH-MAEDA-MERSENNE-BLOCK",
+          "ARITH-MAEDA-MERSENNE-ORDERS",
+          "ARITH-MAEDA-PAIR-TRACES",
+          "EXT-ARITH-MAEDA-DELIGNE"
+        ],
+        "conclusion": "ARITH-MAEDA-MERSENNE-PACKING",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_MERSENNE_TRACES.md",
+          "sha256": "989574fdd13b871d683fe589290cdb683775026702652c2af416bdefd9044008",
+          "locator": "M58, block polynomial, trace column, norm and discriminant bounds (106)–(108)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-MERSENNE-MULTIPLIER",
+        "premises": [
+          "ARITH-EIGENCURVE-CLASSICAL",
+          "ARITH-MAEDA-MERSENNE-BLOCK",
+          "EXT-ARITH-MAEDA-DELIGNE"
+        ],
+        "conclusion": "ARITH-MAEDA-MERSENNE-MULTIPLIER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_MERSENNE_TRACES.md",
+          "sha256": "989574fdd13b871d683fe589290cdb683775026702652c2af416bdefd9044008",
+          "locator": "M59, (109), complement of the orbit of the transposed pair and the fixed-weight converse"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-MERSENNE-TRACE-TESTS",
+        "premises": [
+          "ARITH-MAEDA-MERSENNE-TRIPLES",
+          "ARITH-MAEDA-MERSENNE-MULTIPLIER",
+          "ARITH-EIGENCURVE-CLASSICAL"
+        ],
+        "conclusion": "ARITH-MAEDA-MERSENNE-TRACE-TESTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_MERSENNE_TRACES.md",
+          "sha256": "989574fdd13b871d683fe589290cdb683775026702652c2af416bdefd9044008",
+          "locator": "M60, joint interval counts, slope residues and the nine edge sums"
+        }
+      },
+      {
+        "id": "RULE-MAEDA-SHORT-MULTIPLIER-TO-MERSENNE-SEQUENCE",
+        "premises": [
+          "GAP-ARITH-MAEDA-MERSENNE-SHORT-MULTIPLIER",
+          "ARITH-MAEDA-MERSENNE-MULTIPLIER"
+        ],
+        "conclusion": "GAP-ARITH-MAEDA-MERSENNE-SEQUENCE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_MERSENNE_TRACES.md",
+          "sha256": "989574fdd13b871d683fe589290cdb683775026702652c2af416bdefd9044008",
+          "locator": "M59, (109), complement of the orbit of the transposed pair and the fixed-weight converse"
+        }
+      },
+      {
         "id": "RULE-MAEDA-EM3-TO-MERSENNE-SEQUENCE",
         "premises": [
           "GAP-ARITH-MAEDA-INERTIA-ORBIT",
@@ -1040146,6 +1040543,14 @@
               "nodes": [
                 "ARITH-MAEDA-MERSENNE-CERTIFICATES"
               ]
+            },
+            {
+              "path": "arithmetic/MAEDA_MERSENNE_TRACES.md",
+              "locator": "M60, Theorem 1.5 includes both weights",
+              "role": "context",
+              "nodes": [
+                "ARITH-MAEDA-MERSENNE-TRACE-TESTS"
+              ]
             }
           ]
         },
@@ -1040417,6 +1040822,36 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-MAEDA-MERSENNE-PRIMES"
+              ]
+            },
+            {
+              "path": "arithmetic/MAEDA_MERSENNE_TRACES.md",
+              "locator": "M57, Theorem 1.1 and Proposition 4.3 at full level, formulas (1.2), (2.2), (2.3) and (4.3)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-MAEDA-EICHLER-SHIMURA",
+                "ARITH-MAEDA-MERSENNE-RESIDUAL"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-MAEDA-CONREY-FARMER-WALLACE",
+          "title": "Factoring Hecke polynomials modulo a prime",
+          "citation": "J. B. Conrey, D. W. Farmer and P. J. Wallace, arXiv:math/9811179v1, Theorem 1 and §2, Lemma 1 and Proposition 1.",
+          "urls": [
+            "https://arxiv.org/pdf/math/9811179#page=2"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Compared the fixed-operator residual factorization steps and their periodicity with the nonlinear multiplicity recursion. Theorem 1 requires the group hypothesis in the given weight.",
+          "uses": [
+            {
+              "path": "arithmetic/MAEDA_MERSENNE_TRACES.md",
+              "locator": "Before M57, variation with weight and scope of Theorem 1",
+              "role": "context",
+              "nodes": [
+                "ARITH-MAEDA-MERSENNE-RESIDUAL"
               ]
             }
           ]
@@ -1420712,7 +1421147,9 @@
             "ARITH-MAEDA-RELATION-DEPTH",
             "ARITH-MAEDA-SLOPE-DENOMINATOR",
             "ARITH-MAEDA-LATTICE-CERTIFICATES",
-            "ARITH-MAEDA-MERSENNE-CERTIFICATES"
+            "ARITH-MAEDA-MERSENNE-CERTIFICATES",
+            "ARITH-MAEDA-MERSENNE-RESIDUAL",
+            "ARITH-MAEDA-MERSENNE-TRACE-TESTS"
           ],
           "dependencies": [
             "ARITH-MAEDA-TWIST-FUNCTIONALS",
@@ -1422267,7 +1422704,9 @@
             "ARITH-BUZZARD-SLOPE-FACTORS",
             "ARITH-BUZZARD-UNBOUNDED-DEGREES",
             "ARITH-EIGENCURVE-CLASSICAL",
-            "ARITH-MAEDA-MERSENNE-CERTIFICATES"
+            "ARITH-MAEDA-MERSENNE-CERTIFICATES",
+            "ARITH-MAEDA-MERSENNE-RESIDUAL",
+            "ARITH-MAEDA-MERSENNE-TRACE-TESTS"
           ],
           "dependencies": [],
           "gaps": [],
@@ -1423054,7 +1423493,9 @@
           "claims": [
             "ARITH-MAEDA-BLOCK-388",
             "ARITH-MAEDA-SIGN-CERTIFICATES",
-            "ARITH-MAEDA-MERSENNE-CERTIFICATES"
+            "ARITH-MAEDA-MERSENNE-CERTIFICATES",
+            "ARITH-MAEDA-MERSENNE-RESIDUAL",
+            "ARITH-MAEDA-MERSENNE-TRACE-TESTS"
           ],
           "dependencies": [
             "ARITH-MAEDA-BLOCK-ORDER",
@@ -1423316,6 +1423757,106 @@
           ],
           "statements": [],
           "explanation": "Integral sign certificate at 94 and exact modular T₂ tables at 24574, with comparison and rejection controls."
+        },
+        {
+          "path": "arithmetic/MAEDA_MERSENNE_TRACES.md",
+          "sha256": "989574fdd13b871d683fe589290cdb683775026702652c2af416bdefd9044008",
+          "role": "proof",
+          "claims": [
+            "ARITH-MAEDA-MERSENNE-TRIPLES",
+            "ARITH-MAEDA-MERSENNE-RESIDUAL",
+            "ARITH-MAEDA-MERSENNE-PACKING",
+            "ARITH-MAEDA-MERSENNE-MULTIPLIER",
+            "ARITH-MAEDA-MERSENNE-TRACE-TESTS"
+          ],
+          "dependencies": [
+            "ARITH-EIGENCURVE-CLASSICAL",
+            "ARITH-MAEDA-MERSENNE-BLOCK",
+            "ARITH-MAEDA-MERSENNE-CORANK",
+            "ARITH-MAEDA-MERSENNE-ORDERS",
+            "ARITH-MAEDA-PAIR-TRACES",
+            "ARITH-MAEDA-TRACE-SIEVE",
+            "EXT-ARITH-MAEDA-DELIGNE",
+            "EXT-ARITH-MAEDA-EICHLER-SHIMURA"
+          ],
+          "gaps": [
+            "GAP-ARITH-MAEDA-MERSENNE-SEQUENCE",
+            "GAP-ARITH-MAEDA-MERSENNE-SHORT-MULTIPLIER",
+            "VERIFY-ARITH-MAEDA-MERSENNE-TRACES"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem M56 (Odd ranks and simultaneous records).",
+              "kind": "theorem",
+              "line": 49,
+              "title": "Theorem M56 (Odd ranks and simultaneous records).",
+              "nodes": [
+                "ARITH-MAEDA-MERSENNE-TRIPLES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem M57 (Residual degrees and the prime 2039).",
+              "kind": "theorem",
+              "line": 126,
+              "title": "Theorem M57 (Residual degrees and the prime 2039).",
+              "nodes": [
+                "ARITH-MAEDA-MERSENNE-RESIDUAL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem M58 (Counting compatible partitions).",
+              "kind": "theorem",
+              "line": 262,
+              "title": "Theorem M58 (Counting compatible partitions).",
+              "nodes": [
+                "ARITH-MAEDA-MERSENNE-PACKING"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem M59 (A simultaneous exclusion with one multiplier).",
+              "kind": "theorem",
+              "line": 369,
+              "title": "Theorem M59 (A simultaneous exclusion with one multiplier).",
+              "nodes": [
+                "ARITH-MAEDA-MERSENNE-MULTIPLIER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition M60 (Weight 382 and a dyadic certificate at 94).",
+              "kind": "proposition",
+              "line": 429,
+              "title": "Proposition M60 (Weight 382 and a dyadic certificate at 94).",
+              "nodes": [
+                "ARITH-MAEDA-MERSENNE-TRACE-TESTS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Common odd-rank records, nonlinear residual degree counts, integral block traces, dyadic edge exclusion and finite examples."
+        },
+        {
+          "path": "arithmetic/check_maeda_mersenne_traces.py",
+          "sha256": "d2f7cde9acbcc9d50413d011f1a098329b3e5a9c95df30a8bb376e768804ccb3",
+          "role": "evidence",
+          "claims": [
+            "ARITH-MAEDA-MERSENNE-RESIDUAL",
+            "ARITH-MAEDA-MERSENNE-TRACE-TESTS"
+          ],
+          "dependencies": [
+            "EXT-ARITH-MAEDA-EICHLER-SHIMURA",
+            "ARITH-MAEDA-MERSENNE-TRIPLES",
+            "ARITH-MAEDA-MERSENNE-MULTIPLIER",
+            "ARITH-EIGENCURVE-CLASSICAL"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-MAEDA-MERSENNE-TRACES"
+          ],
+          "statements": [],
+          "explanation": "Finite inputs at 2039 for the uniform recurrence, joint traces at 382 and multiplier at 94."
         },
         {
           "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",

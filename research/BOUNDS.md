@@ -1602,6 +1602,8 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | ARITH-MAEDA-MERSENNE-ORDERS | proved | odd-relative-trace-log-denominator | Level one, d=2^m−1, k=12d+10, m an odd prime. Proper field witness, bq=d. | lower: (k/2)log k−k log min(b,q)−O(k) |  |
 | ARITH-MAEDA-MERSENNE-CORANK | proved | weighted-odd-index-and-ramification | Level one, d=2^m−1, k=12d+10, m an odd prime. Field witness, W_q+S_b/(2d) in (96). | lower: (k/2)log k−O(k) |  |
 | ARITH-MAEDA-MERSENNE-PRIMES | proved | minimum-prime-divisor | Level one, d=2^m−1, k=12d+10, m an odd prime. Unbounded sequence of M52 with the indicated degree-one places. | lower: c m log m for absolute c>0 |  |
+| ARITH-MAEDA-MERSENNE-RESIDUAL | proved | matching-odd-selections | Level one, d=2^m−1, k=12d+10, m an odd prime. m≥19, M56 precisions at 2 and 2039, counted across all odd proper ranks. | upper: 2^(d/16) (strict) |  |
+| ARITH-MAEDA-MERSENNE-PACKING | proved | compatible-dyadic-partitions | Level one, d=2^m−1, k=12d+10, m an odd prime. Under transitivity, (106) over all proper equal block sizes with h/(k log d)→∞. | upper: exp(o(d)) |  |
 | ARITH-LEHMER-FIVE-COST | proved | Minimum number of even indicator sets | F3 pointwise affine recovery on the five-variable unit sphere modulo 11 with the twenty pair directions | exact: 2 |  |
 | ARITH-LEHMER-FIVE-COST | proved | Minimum number of even indicator sets | F3 pointwise affine recovery on the five-variable unit sphere modulo 121 with the twenty pair directions | exact: 6 |  |
 | ARITH-LEHMER-FIVE-INDEPENDENCE | proved | Relative density passing the five-square zero test | E1 survivors in −1 mod 691·2^14 with no condition at 11; {"k": "fixed integer ≥ 1"} | exact: 11^(2−k)/120 |  |

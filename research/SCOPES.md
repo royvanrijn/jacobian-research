@@ -71768,7 +71768,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 451 open; 106 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 453 open; 106 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -72435,6 +72435,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** For Maeda's conjecture, M27–M31 combine the local denominator tests on a single vector of bounded Hecke traces. The weight-128 exclusions measure the saving from compatibility. The loss of exponent in (56) is still uncontrolled as the weight grows.
 
 **Authored scope assessment:** M48–M55 treat the other EM3 family, d=2^m−1 and k=12d+10 for odd prime m. Both block degrees grow, and the unique fixed block determines the sign at two. A two-cycle sign relation can certify transitivity as well. The exact examples give S₇ and S₂₀₄₇. Full symmetry along an unbounded sequence remains open.
+
+**Authored scope assessment:** M56–M60 combine T₂, T₃ and T₅ on the same local selection. At 2 and 2039 fewer than 2^(d/16) odd choices survive for every prime m≥19 at the stated precisions. Under transitivity an integral trace column gives exp(o(d)) candidate partitions. A dyadic multiplier excludes all obstructions at weight 94. Producing such multipliers in unbounded weights remains open.
 
 **Authored scope assessment:** M42–M47 test block discriminant characters simultaneously. On one unbounded sequence every embedded quadratic field has discriminant above exp(c√log m) and every fixed nontrivial field is eventually excluded. Full symmetry still requires transitivity and control of varying fields. The sign certificates at 388 and 772 concern known weights.
 
@@ -127050,6 +127052,76 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal replay with CPython 3.12.3, python-flint 0.9.0, FLINT 3.6.0. Both certificates, small comparisons and corrupted controls passed.
 
+### ARITH-MAEDA-MERSENNE-TRIPLES
+
+[One triple of Hecke traces across all odd ranks](arithmetic/MAEDA_MERSENNE_TRACES.md)
+
+**Exact scope:** Level one, d=2^m−1, k=12d+10, m an odd prime. At precision 4d+2 on T₂ at two and p^h_j>2B_j(d) at an odd p for j=2,3,5, at most 2^(R_p(k)−1)−1 pairs of local selections with common bounded triples pass over all odd proper ranks. R counts residual T₂ factors with multiplicity. Intransitivity forces log V≥(k/2)log k−O(k).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. See VERIFY-ARITH-MAEDA-MERSENNE-TRACES. The unbounded sequence remains open.
+
+### ARITH-MAEDA-MERSENNE-RESIDUAL
+
+[A uniform bound on local selections from residual Hecke degrees](arithmetic/MAEDA_MERSENNE_TRACES.md)
+
+**Exact scope:** For every even level-one weight u≥2 and p≥5 prime, (104) determines all nonlinear residual T₂ factor counts from weights through p+1. At p=2039 the total count increases by 10777 per 173230 new dimensions away from weight two. For d=2^m−1, k=12d+10 at every prime m≥19, R_2039(k)<d/16, so M56 leaves fewer than 2^(d/16) choices. Eventually more than 3d/8 eigenforms belong to orbits of size at least 64.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal replay with CPython 3.12.3, python-flint 0.9.0, FLINT 3.6.0. See VERIFY-ARITH-MAEDA-MERSENNE-TRACES. The unbounded sequence remains open.
+
+### ARITH-MAEDA-MERSENNE-PACKING
+
+[Subexponentially many compatible partitions under transitivity](arithmetic/MAEDA_MERSENNE_TRACES.md)
+
+**Exact scope:** Level one, d=2^m−1, k=12d+10, m an odd prime. For bq=d, b,q>1 the three-trace polynomial test of M58 leaves at most q^R_p(k) matching pairs. Under transitivity, (106) leaves exp(o(d)) dyadic partitions over all sizes if h/(k log d)→∞. Under (108) each survivor is invariant.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. See VERIFY-ARITH-MAEDA-MERSENNE-TRACES. The unbounded sequence remains open.
+
+### ARITH-MAEDA-MERSENNE-MULTIPLIER
+
+[One dyadic multiplier tests every obstruction to full symmetry](arithmetic/MAEDA_MERSENNE_TRACES.md)
+
+**Exact scope:** Level one, d=2^m−1, k=12d+10, m an odd prime. The strict residue inequalities (109) on dyadic orbits of unordered pairs excluding the swapped edge imply G=S_d. Conversely at a fixed weight full symmetry gives such a multiplier using T₂ alone, with no bound on precision.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. See VERIFY-ARITH-MAEDA-MERSENNE-TRACES. The unbounded sequence remains open.
+
+### ARITH-MAEDA-MERSENNE-TRACE-TESTS
+
+[Three necessary traces at weight 382 and a dyadic edge test at 94](arithmetic/MAEDA_MERSENNE_TRACES.md)
+
+**Exact scope:** At k=382 the T₂,T₃,T₅ tests at two with 200,310,455 bits leave no joint proper odd subset. Each pair works at five common ranks and removing one bit from one coordinate leaves 3,6,6 survivors respectively. At k=94 multiplier 2283405 at 130 bits meets (109). Groups S₃₁ and S₇, finite only.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal replay with CPython 3.12.3, python-flint 0.9.0, FLINT 3.6.0. See VERIFY-ARITH-MAEDA-MERSENNE-TRACES. The unbounded sequence remains open.
+
 ### ARITH-UNIVERSAL-ELLIPTIC-PERIOD
 
 [Generalized elliptic product periods for even g+s](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md)
@@ -131549,6 +131621,8 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-MAEDA-MERSENNE-SEQUENCE** (mathematical; open): For infinitely many odd primes m with d=2^m−1 and k=12d+10, does T₂ have group S_d on the level-one cusp eigenforms?
 - **GAP-ARITH-MAEDA-MERSENNE-ROWS** (mathematical; open): For unbounded odd primes m with d=2^m−1 and k=12d+10, do the good primes of type (3,d−3) admit an odd relation (100) on P₁?
 - **VERIFY-ARITH-MAEDA-MERSENNE** (verification; open): Review M48–M55, including dyadic signs, Hasse reciprocity, the high minor in (95), the corank discount, comparison at weight 22 and both uses of (100). Replay both certificates.
+- **GAP-ARITH-MAEDA-MERSENNE-SHORT-MULTIPLIER** (mathematical; open): For unbounded odd primes m, d=2^m−1 and k=12d+10, do there exist c∈ℤ³ and 1≤h≤d³ satisfying (109) on the dyadic edge orbits?
+- **VERIFY-ARITH-MAEDA-MERSENNE-TRACES** (verification; open): Independently review M56–M60, including the cochain reduction, periodic counts, norm and discriminant estimates, geometric sums and slope residue lifts. Replay the seed weights and both finite tests.
 - **GAP-ARITH-G7-UNIVERSAL-TORELLI** (mathematical; open): Does the weight-14 line generated by the generalized product difference in H¹²(A₇,V(1,1)) survive on compact-type genus-seven curves? Equivalently, is the two-mark pullback nonzero in H¹⁴?
 - **VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD** (verification; open): Independently audit UP1–UP5, including the Betti action, elliptic branches and multiplicities, weight tables, auxiliary-mark left inverse and the two-node restriction argument.
 - **VERIFY-ARITH-GENUS-TWO-P2** (verification; open): Independently audit the genus-two P2 proof in Chow and cohomology, especially the separating-boundary quotient and the transported V(2,2) relations.
@@ -131920,6 +131994,8 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-MAEDA-MERSENNE-SEQUENCE — mathematical; open.** [For infinitely many odd primes m with d=2^m−1 and k=12d+10, does T₂ have group S_d on the level-one cusp eigenforms?](arithmetic/MAEDA_MERSENNE.md)
 - **GAP-ARITH-MAEDA-MERSENNE-ROWS — mathematical; open.** [For unbounded odd primes m with d=2^m−1 and k=12d+10, do the good primes of type (3,d−3) admit an odd relation (100) on P₁?](arithmetic/MAEDA_MERSENNE.md)
 - **VERIFY-ARITH-MAEDA-MERSENNE — verification; open.** [Review M48–M55, including dyadic signs, Hasse reciprocity, the high minor in (95), the corank discount, comparison at weight 22 and both uses of (100). Replay both certificates.](arithmetic/MAEDA_MERSENNE.md)
+- **GAP-ARITH-MAEDA-MERSENNE-SHORT-MULTIPLIER — mathematical; open.** [For unbounded odd primes m, d=2^m−1 and k=12d+10, do there exist c∈ℤ³ and 1≤h≤d³ satisfying (109) on the dyadic edge orbits?](arithmetic/MAEDA_MERSENNE_TRACES.md)
+- **VERIFY-ARITH-MAEDA-MERSENNE-TRACES — verification; open.** [Independently review M56–M60, including the cochain reduction, periodic counts, norm and discriminant estimates, geometric sums and slope residue lifts. Replay the seed weights and both finite tests.](arithmetic/MAEDA_MERSENNE_TRACES.md)
 - **GAP-ARITH-G7-UNIVERSAL-TORELLI — mathematical; open.** [Does the weight-14 line generated by the generalized product difference in H¹²(A₇,V(1,1)) survive on compact-type genus-seven curves? Equivalently, is the two-mark pullback nonzero in H¹⁴?](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md)
 - **VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD — verification; open.** [Independently audit UP1–UP5, including the Betti action, elliptic branches and multiplicities, weight tables, auxiliary-mark left inverse and the two-node restriction argument.](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md)
 - **VERIFY-ARITH-GENUS-TWO-P2 — verification; open.** [Independently audit the genus-two P2 proof in Chow and cohomology, especially the separating-boundary quotient and the transported V(2,2) relations.](arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md)

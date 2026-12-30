@@ -3893,6 +3893,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Frobenius block exclusions and the size of the exceptional set | Internal result | proved | [Source](MAEDA_MERSENNE.md) |
 | A two-cycle sign criterion including transitivity | Internal result | proved | [Source](MAEDA_MERSENNE.md) |
 | Full symmetry at weights 94 and 24574 | Internal result | proved | [Source](MAEDA_MERSENNE.md) |
+| One triple of Hecke traces across all odd ranks | Internal result | proved | [Source](MAEDA_MERSENNE_TRACES.md) |
+| A uniform bound on local selections from residual Hecke degrees | Internal result | proved | [Source](MAEDA_MERSENNE_TRACES.md) |
+| Subexponentially many compatible partitions under transitivity | Internal result | proved | [Source](MAEDA_MERSENNE_TRACES.md) |
+| One dyadic multiplier tests every obstruction to full symmetry | Internal result | proved | [Source](MAEDA_MERSENNE_TRACES.md) |
+| Three necessary traces at weight 382 and a dyadic edge test at 94 | Internal result | proved | [Source](MAEDA_MERSENNE_TRACES.md) |
 | Generalized elliptic product periods for even g+s | Internal result | proved | [Source](UNIVERSAL_ELLIPTIC_PERIODS.md) |
 | Non-tautological generalized products on universal abelian powers | Internal result | proved | [Source](UNIVERSAL_ELLIPTIC_PERIODS.md) |
 | The cohomological threshold and the genus-seven coefficient line | Internal result | proved | [Source](UNIVERSAL_ELLIPTIC_PERIODS.md) |
@@ -3945,7 +3950,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Optimal number of pair-direction counts modulo 11 and 121 | Internal result | proved | [Source](LEHMER_FIVE_SQUARES.md) |
 | Conditional variation of the five-square test at every fixed depth | Internal result | proved | [Source](LEHMER_FIVE_SQUARES.md) |
 
-**Computed obligations:** 453 unresolved; 108 resolved within their exact scope.
+**Computed obligations:** 455 unresolved; 108 resolved within their exact scope.
 
 
 Scope limits:
@@ -4283,6 +4288,7 @@ Scope limits:
 - LF1 recovers the residue polynomial in each sign throughout the deep range of BP2. LF2 realizes each unramified degree 2^h for h≥1 through the L-invariant in both signs. LF3 gives sharp first weights for these deep residue degrees. The simple quartic first occurs at 12350. Independent review remains open.
 - For Maeda's conjecture, M27–M31 combine the local denominator tests on a single vector of bounded Hecke traces. The weight-128 exclusions measure the saving from compatibility. The loss of exponent in (56) is still uncontrolled as the weight grows.
 - M48–M55 treat the other EM3 family, d=2^m−1 and k=12d+10 for odd prime m. Both block degrees grow, and the unique fixed block determines the sign at two. A two-cycle sign relation can certify transitivity as well. The exact examples give S₇ and S₂₀₄₇. Full symmetry along an unbounded sequence remains open.
+- M56–M60 combine T₂, T₃ and T₅ on the same local selection. At 2 and 2039 fewer than 2^(d/16) odd choices survive for every prime m≥19 at the stated precisions. Under transitivity an integral trace column gives exp(o(d)) candidate partitions. A dyadic multiplier excludes all obstructions at weight 94. Producing such multipliers in unbounded weights remains open.
 - M42–M47 test block discriminant characters simultaneously. On one unbounded sequence every embedded quadratic field has discriminant above exp(c√log m) and every fixed nontrivial field is eventually excluded. Full symmetry still requires transitivity and control of varying fields. The sign certificates at 388 and 772 concern known weights.
 - For k=12·2^m+4, M32–M34 reduce connectivity of the EM3 transposition graph to simultaneous traces on pairs. A disconnected graph requires log M_odd ≥ k log k−O(k) for the block tensor. M35 excludes every proper partition at weight 388 using three places. The estimate for infinitely many weights remains open.
 - M36–M40 identify the block denominator with the last trace Smith factor of the intermediate order and force large products of its factors. Subleading odd normalization exponents would force a transitive failure to have both degrees d^(1/2+o(1)) and nearly all logarithmic discriminant at large trace coranks. M41 rules out block-field ramification at weight 388. The uniform estimates (73) remain open.
@@ -4646,6 +4652,8 @@ Tracked obligations (computed states):
 - **mathematical / open:** [For infinitely many odd primes m with d=2^m−1 and k=12d+10, does T₂ have group S_d on the level-one cusp eigenforms?](MAEDA_MERSENNE.md) — GAP-ARITH-MAEDA-MERSENNE-SEQUENCE
 - **mathematical / open:** [For unbounded odd primes m with d=2^m−1 and k=12d+10, do the good primes of type (3,d−3) admit an odd relation (100) on P₁?](MAEDA_MERSENNE.md) — GAP-ARITH-MAEDA-MERSENNE-ROWS
 - **verification / open:** [Review M48–M55, including dyadic signs, Hasse reciprocity, the high minor in (95), the corank discount, comparison at weight 22 and both uses of (100). Replay both certificates.](MAEDA_MERSENNE.md) — VERIFY-ARITH-MAEDA-MERSENNE
+- **mathematical / open:** [For unbounded odd primes m, d=2^m−1 and k=12d+10, do there exist c∈ℤ³ and 1≤h≤d³ satisfying (109) on the dyadic edge orbits?](MAEDA_MERSENNE_TRACES.md) — GAP-ARITH-MAEDA-MERSENNE-SHORT-MULTIPLIER
+- **verification / open:** [Independently review M56–M60, including the cochain reduction, periodic counts, norm and discriminant estimates, geometric sums and slope residue lifts. Replay the seed weights and both finite tests.](MAEDA_MERSENNE_TRACES.md) — VERIFY-ARITH-MAEDA-MERSENNE-TRACES
 - **mathematical / open:** [Does the weight-14 line generated by the generalized product difference in H¹²(A₇,V(1,1)) survive on compact-type genus-seven curves? Equivalently, is the two-mark pullback nonzero in H¹⁴?](UNIVERSAL_ELLIPTIC_PERIODS.md) — GAP-ARITH-G7-UNIVERSAL-TORELLI
 - **verification / open:** [Independently audit UP1–UP5, including the Betti action, elliptic branches and multiplicities, weight tables, auxiliary-mark left inverse and the two-node restriction argument.](UNIVERSAL_ELLIPTIC_PERIODS.md) — VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD
 - **verification / open:** [Independently audit the genus-two P2 proof in Chow and cohomology, especially the separating-boundary quotient and the transported V(2,2) relations.](GENUS_TWO_GORENSTEIN_KERNEL.md) — VERIFY-ARITH-GENUS-TWO-P2
