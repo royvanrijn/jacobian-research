@@ -3,7 +3,7 @@
 There are two different ways a second projection can fail. The auxiliary
 vector can have positive norm and almost no correlation with the source.
 Or its norm can go to zero with precisely the part of the source one
-wants to detect. The following experiments vary the **numerator**
+wants to detect. The following tests vary the **numerator**
 of a reduced fraction.
 
 * The moving Fourier square (F1) keeps the variation across the whole
@@ -18,10 +18,17 @@ of a reduced fraction.
   of the physical energy of the corresponding central cubic. This
   relative bound allows zero. Section 5 separates the denominator
   contribution from the genuinely centered numerator modes.
-* A centered divisibility test gives a nonnegative sum of squares with a
-  precise lower threshold sufficient for 42. The threshold is **open**.
-  Neither strict positivity of a central cubic for zeta nor an improvement
-  of the [current lower bound](SIXTH_ZETA_MOMENT_LOWER_BOUND.md) follows here.
+* For the full family (C13) the centered lower comparison (F16)
+  sufficient for 42 remains **open**. Section 7 follows the determinant
+  through a prime average with the phase rotation retained.
+* On the [open box (F22)](#8-positive-energy-inside-the-omitted-fifth-cell)
+  inside Wang's omitted fifth cell, the different-numerator sum tends
+  to zero. The physical central cubic recovers its entire predicted
+  mass **after** the known projection. This also gives a strictly
+  positive average gain for shifted zeta products arbitrarily close
+  to zero shift. The box is outside the middle third. Neither the
+  unshifted pairing nor an improvement of the
+  [numerical lower bound](SIXTH_ZETA_MOMENT_LOWER_BOUND.md) follows.
 
 ## 1. The moving Fourier square
 
@@ -686,7 +693,400 @@ bound on the coherent square relative to its computed diagonal.
 it. This is a lower-bound criterion, with no upper bound for zeta
 and no proof of SM.15.
 
-## 7. Exact checks
+## 7. The determinant after averaging primes
+
+Use either a fixed mark in (C13) or a real smooth mark compact in
+\(\Omega\) with \(1<r<3/2\) and \(k<1\). For a prime \(p\) write
+\(Z_p=p^{-it}\), and let \(U_{p,a}\) be (F15) with the chosen mark.
+Denote by \(U^0_a\) the same sum with coefficient 1.
+Choose any nonempty finite prime sets \(\mathcal P_T\) with
+\(\min\mathcal P_T\to\infty\) and \(\max\mathcal P_T=T^{o(1)}\),
+and any probability weights \(\alpha_p\) on them. In particular one
+can average on \([L,2L]\). For positive rational \(h\) put
+\[
+ R_h=\sum_{p:\,ph\in\mathbb Z}\alpha_p Z_p U_{p,ph},
+ \qquad Y=\sum_h R_h .
+\]
+As in (F7), nonpositive numerators cost arbitrary power savings.
+All norms below use the selected scale and window.
+
+**Proposition RotatedNumerators.**
+With \(U^0_h=0\) for nonintegral \(h\),
+\[
+ \|Y-P_{V\psi}\|_T=o(1),\qquad
+ \sum_h\|R_h-U^0_h\|_T^2=o(1).                                  \tag{F19}
+\]
+Consequently the off-diagonal for this average is
+\[
+ \sum_{h\ne h'}\langle R_h,R_{h'}\rangle_T
+ =\|P_{V\psi}\|_T^2-\sum_a\|U^0_a\|_T^2+o(1).                   \tag{F20}
+\]
+It agrees to \(o(1)\) with the single-prime difference of (F15)
+for the same mark. For an ordered mark the second term on the right
+has limit \(\int_\Omega\psi^2\). For (C13) it has the limit in (F17).
+
+**Proof.** The first estimate follows from (F12) and
+\(Z_pK_{p,1}=1+O(p^{-1/2})\). This is uniform in the indicated primes,
+since a sequence realizing the largest error still satisfies (F12).
+For the second, treat each prime separately in the Hilbert direct
+sum over \(h\). The subtraction in (F11) has norm \(O(p^{-1/2})\)
+there by (F8) applied to \(p\nmid q\). It has the same bound up to
+\(o(1)\) in the coherent sum by the first line of (F12) with \(j=0\).
+For the remaining terms, substitution \(v'=pv\) in (F5) gives exactly
+\[
+ Z_p\sqrt p\, B_{pa,q}(t)
+ =\frac{L^2}q\int_0^\infty (v')^{-s}
+ B(q;\lambda_{v'}-\lambda_p) J(b_t(v'/p))e(av'/q)\,dv',
+ \qquad p\nmid q .
+\]
+The compact trace margin permits replacing both gamma cutoffs by 1
+with rapid errors. On the enlarged support the change in the mark
+is \(O(\lambda_p\tau(q))\), also for each fixed trace derivative.
+The unequal denominators at a fixed numerator still separate by a
+power. Thus (F8) and \(\sum_{q\le T}\tau(q)^2/q\ll L^4\) bound the
+squared direct-sum error by \(O(\lambda_p^2)+o(1)\). Restoring
+\(p\mid q\) costs \(O(1/p)+o(1)\) in squared norm as in (F17).
+Here all numerator scales grow by fixed powers, which suffices for
+the sum-integral error in (F8). Take the convex combination. Expanding
+the square proves (F20), including the singleton case. \(\square\)
+
+For the cross term from \(p,\ell\) the frequency ratio in (F7) is
+\(\ell a q'/(p b q)\). With unrotated numerators \(a,b\), the determinant
+and the numerator diagonal are therefore
+\[
+       \ell a q'-p b q,\qquad \ell a=p b .
+\]
+If \(p\ne\ell\) and both denominators are prime to \(p\ell\),
+divisibility of the determinant by \(p\) is equivalent to \(p\mid a\),
+and similarly for \(\ell\mid b\). For a single prime the unrotated
+determinant \(a q'-b q\) is divisible by \(p\) exactly when
+\(a\bar q=b\bar q'\bmod p\), which need not be the zero class.
+In either case (F19) allows us to keep just the leading terms
+\(a=pu,\ b=\ell v\) in the aggregate comparison. Their rotated
+determinant is \(p\ell(uq'-vq)\), with no congruence gain on the
+remaining integer. In particular counting \(a\ne b\) across distinct
+primes would count the entire leading diagonal \(u=v\).
+
+### Size of the cancellation
+
+**Proposition DeterminantVariation.**
+Let \(\psi\ne0\) be compact in
+(C10) or (F22) below and set
+\(\sigma=\sup_{m(r,k,x)\ne0}(k-z)>0\), with \(z=r-k\). Group the
+positive-numerator packets of \(Y\) by their **reduced frequencies**
+\(a/(pq)=u/v\), writing the resulting vectors as \(B^*_{u/v}\).
+For distinct reduced frequencies write \(d=uv'-u'v\). For any
+fixed \(0<\xi<\sigma\), each sign satisfies
+\[
+ \sum_{T^{\sigma-\xi}<|d|\le T^{\sigma+\xi}}
+   \big(\pm\Re\langle B^*_{u/v},B^*_{u'/v'}\rangle_T\big)_+
+              =T^{\sigma+o(1)},                               \tag{F21}
+\]
+where the sum runs over ordered pairs and \(x_+=\max(x,0)\).
+This is also the order over all \(d\ne0\).
+
+**Proof.** By (F7) and integration by parts all regroupings are
+absolutely convergent at fixed height. Expand to individual packets
+for an upper bound. On dyads \(a\asymp A,q\asymp Q\) and
+\(b\asymp A',q'\asymp Q'\), the normalized inner product including
+the weights is \(O(T^{o(1)}/\sqrt{AQA'Q'})\). Up to arbitrary power
+savings, for any small fixed \(\nu>0\),
+\[
+ \left|\log\frac{\ell a q'}{p b q}\right|\le T^{-1+\nu},
+ \qquad AQ,A'Q'\ll T^{1+\sigma}.
+\]
+Indeed \(\lambda_{v_0}=\lambda_q+1-\lambda_a+O(1/L)\) in (F7).
+The stationary expansion can be taken to any order by the same
+Fourier argument there, expanding the Gaussian multiplier further.
+Every coefficient vanishes off the closed mark support. This
+justifies the support cut even for the remainder estimates.
+In particular \(A'Q/(AQ')=T^{o(1)}\) and the raw determinant is
+\(O(T^{\sigma+\nu+o(1)})\) by taking the geometric mean of the
+two products.
+
+The absolute contribution for \(0<|d|\le B\), \(B\ge1\), is
+\(\ll B T^{o(1)}\). Indeed the raw determinant is \(d\) times
+two reduction factors dividing \(p,\ell\). At fixed \(a,b\), put
+\(g=(\ell a,p b)\). There are \(O(B T^{o(1)}/g)\) possible nonzero
+multiples of \(g\). Each fixes \(q\) modulo \(\ell a/g\) and then
+\(q'\), so costs \(O(Qg/A)\) choices since \(Q>A\) on both boxes.
+Summing over \(a,b\) gives \(O(B T^{o(1)} A'Q)\) pairs. The
+packet bound cancels the last factor. The dyads and prime choices
+cost subpowers. This also proves the full upper bound by letting
+\(\nu\downarrow0\).
+
+For a lower bound take any point with \(m(r,k,x)\ne0\). Put
+\(D=T^x,E=T^y,Q=DE,A=T^{1-z}\), where \(y=k-x\).
+Take \(q=de\) with primes \(d\in[D,2D],e\in[E,2E]\), and
+\(u\in[A,2A]\) prime to \(q\). There are \(N\gg AQ/L^2\)
+distinct fractions \(u/q\) by the prime number theorem. Each
+has exactly the packets with \(a=pu\) and this \(q\), one for
+every auxiliary prime, because a nonmultiple would leave that
+prime in the reduced denominator. Only the divisor \(d\) contributes
+to the mark by ordering. After extracting the common phase in (F7)
+and \((u/q)^{it}\), the averaged coefficient is
+\[
+       \frac{L^2}{\sqrt{uq}}\big(m(r,k,x)+o(1)\big)
+\]
+uniformly on the window, since \(\lambda_p=o(1)\). Partition the
+bounded range of \(\log(uQ/(qA))\) into intervals of length
+\(1/(10T)\). Cauchy–Schwarz gives \(\gg N^2/T\) ordered distinct
+pairs in common intervals, since \(N/T\to\infty\). Their real
+normalized inner products are \(\gg_\psi 1/(L^5AQ)\) for this fixed
+point since their phases differ by at most \(1/5\). They have
+different numerators because \(Q=o(T)\).
+
+The positive part is thus \(\gg T^{k-z}/L^9\). Take fixed points
+arbitrarily close to the supremum. The complete square is bounded
+by (F19) and the selected-scale bound, and grouped diagonal terms
+are nonnegative. Hence the negative part has the same exponent.
+The upper estimates just proved discard the two ends of the
+determinant range in (F21) for either sign. \(\square\)
+
+Grouping by frequency here differs from grouping by \(h\) in
+(F19). This variation estimate concerns the arithmetic before taking
+the signed sum. It does not decide the sign on (C10).
+
+## 8. Positive energy inside the omitted fifth cell
+
+Consider the open box
+\[
+ \mathcal B=(.260,.265)\times(.485,.494)\times(.735,.740).
+                                                                  \tag{F22}
+\]
+Here \(1.480<r<1.499\), \(k>.745\), \(.470<z-x<.480\),
+\(3x+r>1.5\) and \(3z+r<4.5\). Thus the entire box survives
+[Wang v2, Proposition 6.1 and A.7](sources/wang-sixth-moment-2612.15262v2.pdf)
+in \(E_*\). Each coordinate lies between \(1/4\) and \(3/4\).
+Even after reflecting any subset of the three coordinates, the
+trace lies strictly between 1 and 2, since \(x+y+1-z>1.005\)
+is the smallest such trace. In particular \(k-z>.005\) gives
+genuine overlaps in (F7). This is a different patch from the
+[dominant box (3)](SIXTH_ZETA_MOMENT_LOWER_BOUND.md#2-which-boundary-is-active)
+where \(z>k\), and from the narrower middle third in (C10).
+
+**Theorem FifthCellEnergy.**
+For every real nonzero
+\(\psi\in C_c^\infty(\mathcal B)\), put \(f=V\psi,\ C_T=P_f\)
+and use the centered rows of §7. On each selected scale and window,
+with any fixed old projection from §2,
+\[
+ \begin{split}
+ \sum_{h\ne h'}\langle R_h,R_{h'}\rangle_T&=o(1),\
+ \|C_T\|_T^2,\quad \|(1-\Pi_T)Y\|_T^2,\quad
+ g_T(C_T,Y)&\ \longrightarrow\ J=\int_{\mathcal B}\psi^2>0 .
+ \end{split}                                                     \tag{F23}
+\]
+This includes the single prime of (F15) with the mark replaced by
+\(\psi\). In that case the first line is exactly the signed
+different-numerator sum up to the negligible nonpositive tail.
+The old energy \(\|\Pi_T C_T\|_T^2\) tends to zero. The same
+limits persist on exhaustion in the order of §2.
+
+The arithmetic step is to pair the small coordinate on one side
+with the reflected large coordinate on the other. The products
+with exponents \(x+1-z'\) and \(x'+1-z\) are simultaneously short
+enough for a trilinear Kloosterman estimate. Pairing \(x\) with
+\(y\) would give a product beyond its range.
+
+### Two disjoint pairs of slots
+
+Write \(D_T(b)\) for Wang's real six-variable defect as in (C55),
+distinct from the normalization \(D_T\) in §2. For a fixed smooth
+real test compact inside the six-dimensional unit cube, we claim
+\[
+ D_T(b)=o(1)
+ \quad\text{if}\quad
+ s_1+s_2<207/389,\qquad 2-s_4-s_5<207/389
+ \quad\text{on its support}.                                   \tag{F24}
+\]
+Here \(s_i\) are the six frequency coordinates. Any disjoint pairs
+in the indicated roles work by Wang's permutation symmetry.
+
+**Proof of (F24).** Use
+[(C54)–(C55)](SIXTH_ZETA_MOMENT_CENTRAL_REGION.md#15-a-nonnegative-smooth-weight-for-the-entire-sign-test)
+with \(F^\natural=b\). Its last triple has the required support
+because \(x+y=2-s_4-s_5<1\). This imports the full mean subtraction.
+We bound \(S_T[F]\) by \(O_b(T^{1-c})\) for some \(c>0\).
+The estimate is for this centered sum. The transfer in (C55) only
+claims \(o(1)\) after normalization.
+
+Use smooth dyads. Write \(P=n_1 n_2,\ Q=de,\ X=n_3,\ Z=u\)
+in (C54) and let \(X,Z\) have sizes \(U,W\), respectively.
+Then \(PUW/Q\asymp T\) on any contributing dyad. Choose
+\(1/2<\beta<207/389\) so \(P,Q\ll T^\beta\) with room.
+At fixed \(G=(P,Q)\) put \(M=P/G,\ R=Q/G\), of sizes \(M_0,R_0\).
+Since \(C_Q(Gv)=C_R(v)\) for the centered cosine in (C49),
+double Poisson in \(X,Z\) gives the first equality of (C51).
+For clarity, writing \(W_0(X,Z)\) for the smooth dyadic weight,
+the expression at fixed \(n_1,n_2,d,e\) is
+\[
+ \frac1{G R^2}\sum_{ij\ne0}\widehat W_0(i/R,j/R)
+ \left(\cos(2\pi ij\bar M/R)-\frac{c_R(ij)}{\varphi(R)}\right).
+                                                                  \tag{F25}
+\]
+Indeed the transform of \(e(-M XZ/R)\) on the two residue classes
+with linear terms of positive sign at frequencies \(i,j\) equals \(R e(ij\bar M/R)\).
+Averaging over unit multipliers transforms the Ramanujan mean,
+and kills both axes in the difference. The identity includes \(R=1\).
+
+Write \(A=R_0 M_0/T\asymp R_0^2/(UW)\).
+Extract \(UW/(G R_0^2)\asymp 1/(G A)\). Up to tails with arbitrary
+power savings, \(|i|\ll T^\nu R_0/U,\ |j|\ll T^\nu R_0/W\)
+for any small fixed \(\nu>0\), hence \(|ij|\ll T^{2\nu} A\).
+Empty ranges give zero. Below, \(T^{O(\nu)+o(1)}\) factors are
+suppressed. For the mean, on a nonzero rectangle of lengths \(I,K\)
+the sum of \((ij,R)\) is at most \(4IK\tau(R)^2\) by distributing
+divisors between \(i,j\). Using \(|c_R(ij)|\le(ij,R)\), this costs
+\(O(M_0/G)\) after summing over \(M,R\), including the prefactor.
+There are only divisor-many representations of \(GM,GR\).
+
+For the cosine, separate the smooth weight in the six scaled variables
+\(n_1,n_2,d,e,i,j\), keeping signs separate. After extracting the
+prefactor, its scaled derivatives are bounded to any fixed order.
+Indeed in the transform use \(X/U,Z/W\) as integration variables.
+Derivatives of the frequencies introduce only powers of
+\(iU/R,jW/R\), absorbed by rapid decay in those same arguments.
+The time window has bounded scaled derivatives by \(PUW/Q\asymp T\).
+Fourier inversion in the logarithms on smooth dyads thus has bounded
+integrated cost, using slightly larger cutoffs. Group the separated
+coefficients by \(M,R,|ij|\). Their three Euclidean norms have
+product \(\ll\sqrt{M_0 R_0 A}\) up to the suppressed factors by
+divisor multiplicity. There is only the condition \((M,R)=1\).
+In particular no coprimality with \(ij\) has been added.
+
+Apply [Pascadi v1, Theorem 4.7, (4.11), pp. 41–42](sources/pascadi-kloosterman-fractions-2611.34917v1.pdf)
+with arbitrary complex sequences, multiplier \(\pm1\),
+\(\theta=7/64\), and free parameter \(H\ge1\). The symmetric
+size majorant below uses the larger dyadic length first as in that
+theorem and the proof of its Corollary 4.8. The prefactor times the three norms is
+\(\ll\sqrt T/G\). With \(D\ge E\) the two dyadic lengths,
+and \(B\) the dyadic length of \(|ij|\), the remaining factor is
+the square root of
+\[
+ B^2+\frac{D^2}H+\frac{D^{3/2} B}{\sqrt H}
+ +\frac{DE\sqrt B}{H^{3/2}}
+ + B E^{3/2}H^2
+  \left(1+\frac{B D^3}{E^3 H^8}\right)^{1/8}
+  \left(1+\frac{D^3}{E^2 H^7}\right)^\theta .                   \tag{F26}
+\]
+This use of the fraction estimate parallels Pascadi's Theorem 5.1
+for two shifted zetas and a short twist. Here (C55) allows all
+six smooth slots to be localized.
+
+Every term increases with all three lengths, since
+\(3/2-3/8-2\theta>0\). Thus use \(D=E=T^\beta,\ B=T^{2\beta-1}\)
+up to the suppressed factors. Take \(H=T^{2\beta-1+\gamma}\)
+with \(\gamma>0\) small. The five exponents in (F26) are at most
+\[
+ 4\beta-2,\quad 1-\gamma,\quad
+ 5\beta/2-1/2-\gamma/2,\quad 1-3\gamma/2,\quad
+ 15\beta/2-3+2\gamma+\theta\max(0,7-13\beta).
+\]
+At \(\gamma=0\) the last exponent reaches 1 at \(\beta=207/389\).
+Choose \(\gamma\) within the strict margin, then \(\nu\) sufficiently
+small. The contribution at fixed \(G\) is \(O(T^{1-c}/G)\),
+also for the mean. Sum harmonically over \(G\) and over logarithmically
+many dyads, decreasing \(c\). This proves (F24). \(\square\)
+
+### Recovering the central norm and a shifted projection gain
+
+**Proof of (F23).** In Wang (3) the slots of \(K_T(f,f)\) are
+\((x,y,z,1-x',1-y',1-z')\). Permute them into the order
+\[
+           (x,1-z',y,\ 1-x',z,1-y').
+\]
+Both pair lengths in (F24) are now below \(.530<207/389\).
+Consequently \(K_T(f,f)=o(1)\). Since \(h_f=\psi\) by (C3),
+\(\|C_T\|_T^2=J+o(1)\). The same proof gives
+\(\Re\langle P_{V\psi},P_{V\eta}\rangle_T\to\int\psi\eta\)
+for any two such real marks. By Wang Lemma 2.1 and §5.3, the
+mixed products with the old tests tend to zero since the profiles
+have disjoint support. Thus \(\|\Pi_T C_T\|_T=o(1)\). Applying
+(F19)–(F20) proves all three energy limits and the signed estimate.
+\(\square\)
+
+This recovers a localized part of the predicted mass with the
+original shape weight as well. Choose \(0\le b\le1\) smooth and
+compact in \(\mathcal B\), and take \(\psi=b h_1\).
+Then \(J=\int b^2 h_1^2\), tending to \(\int_{\mathcal B}h_1^2\)
+on exhaustion after the height limit. In sixth-moment units,
+\[
+  9!\int_{\mathcal B}h_1^2\,dp
+   =\frac{5838330770416041219}{400000000000000000000000}
+   =0.0000145958269260401030475 .
+\]
+This is the energy of the localized cubic in that order of limits.
+Equivalently multiply (C13)
+by the symmetric extension of \(b\) to all orderings. For small
+fixed cutoff the only nonzero terms have the largest coordinate
+last. Antisymmetry in the first two coordinates merges the two
+orderings, each with factor \(1/2\), giving the same cubic. This
+computes its self-pairing only. The complementary mark in (C13)
+can still have an unknown cross term with this one.
+
+**Corollary ShiftedGain.**
+For the products
+\(S_\alpha=e^{-3i\theta(t)}\prod_{j=1}^3 Z(t-\alpha_j/L)\)
+of Wang §2.3 and the vector \(Y\) in (F23), on every fixed selected
+scale and window, every nonempty bounded open set \(O\subset\mathbb R^3\)
+satisfies
+\[
+ \liminf_{n\to\infty}\int_O g_T(S_\alpha,Y)\,d\alpha>0 .         \tag{F27}
+\]
+In particular \(O\) can be arbitrarily close to zero. The gain
+is additional to the old projection in (F4). The assertion also
+holds with \(C_T\) as test, and the lower limit is unchanged under
+exhaustion of the old space in the prescribed order.
+
+**Proof.** Write \(G_3\) for the common compact plateau in Wang
+§5.3 and put
+\[
+ B_T(\alpha)=\left\langle
+ P_{G_3(u)\exp(i\alpha\cdot(u-\mathbf1/2))},C_T
+ \right\rangle_T .
+\]
+This is entire in the three shifts since the first entry is linear
+and the polynomial finite. It is locally uniformly bounded on
+\(\mathbb C^3\) by the smooth symbol bound of Wang §5.3 and
+Appendix A.1, applied on the fixed plateau support. The same bound
+gives polynomial growth on the real axes, uniformly in \(T\) on
+the selected sequence. For each fixed real \(\alpha\), Wang §2.3,
+(F19) and (F23) give
+\[
+   \langle S_\alpha,(1-\Pi_T)Y\rangle_T=B_T(\alpha)+o(1).
+\]
+On bounded real shift sets the norms of \(S_\alpha\) are uniformly
+bounded by Hölder and the padded estimate. The projection gain
+therefore differs in integral from \(|B_T|^2/J\) by \(o(1)\) on
+\(O\), by dominated convergence. This comparison is independent of
+the particular fixed old list in the limit.
+
+If (F27) failed, take a subsequence with the integral tending to
+zero. By local boundedness and Montel's theorem, pass to a further
+subsequence converging locally uniformly to an entire function.
+It vanishes on \(O\), hence everywhere by successive one-variable
+uniqueness on a real box. But Fourier inversion in Wang's centered
+convention gives
+\[
+        \int_{\mathbb R^3}\widehat f(\alpha) B_T(\alpha)\,d\alpha
+            =\langle P_{G_3 f},C_T\rangle_T=\|C_T\|_T^2\to J .
+\]
+The rapid transform decay and uniform polynomial bound would give
+zero. This contradiction proves the assertion. \(\square\)
+
+**Remaining gap.** At the single point \(\alpha=0\) the pairing is
+with \(\zeta^3\). The identity theorem gives no pointwise lower
+bound there. For example, take \(p\) in (F22) and the other triple
+near \((r/3,r/3,r/3)\) at the same trace. Every pair of the resulting
+six slots has sum above \(207/389\), and the same holds after
+reflection. Thus (F24) misses part of this mixed pairing. It also
+misses every pair of triples in the strict middle third, including
+the self-pairing on (C10). The deletion of that third remains
+compatible with (F24). The full comparison (F16), the lower
+constant 42 and the matching upper bound remain open.
+
+## 9. Exact checks
 
 From the repository root run
 `python3 -I -B -S research/arithmetic/check_sixth_numerators.py`
@@ -697,5 +1097,19 @@ endpoint mixture and the coefficients of the normalizing mass.
 For \(p=2,3,5,7,\ 1\le q\le24,\ 0\le m<pq\) it also checks the
 residue multisets for dilation and the complete sum, including
 the failure of the coprime dilation at \(p\mid q\). All 5,100 cases
-pass. These finite checks address algebra only. The analytic proofs
-are internal, with no claim of independent review or formal verification.
+pass.
+
+For (F22) the same command checks all eight corners, all reflected
+traces, the 64 pairs of corners and the exponent margins in (F26)
+at \(\beta=.530,\gamma=.001\). It checks equality in the last
+exponent at \(207/389,\gamma=0\) and failure at \(2/3,\gamma=0\).
+The inequalities for the box are affine. For its mass, expand
+\(\Delta^2/4\) by two three-by-three determinants and integrate each
+monomial by the power rule. The checker also obtains the displayed
+fraction by applying the weights \((7,32,12,32,7)/90\) at five
+equally spaced points on each interval and multiplying by volume.
+These weights integrate degrees zero through four exactly, which
+suffices in each coordinate. Both computations agree.
+
+These are finite algebra checks. The analytic proofs are internal,
+with no claim of independent review or formal verification.

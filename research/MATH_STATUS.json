@@ -106376,12 +106376,12 @@
         },
         {
           "id": "ARITH-ZETA-SIXTH-FOURIER-ENERGY",
-          "title": "Moving Fourier energy and numerator projections for the sixth zeta moment",
+          "title": "Fourier energy and a positive projection inside the omitted fifth cell",
           "state": "proved",
-          "scope": "For fixed smooth squared windows the full zero-shift sixth moment has a moving Fourier square with error O(T^(−1/2+ν)). After the known projection, almost every quadratic numerator phase gives positive test norm but vanishing gain. On (C10) exceptional linear phases have Hausdorff dimension at most 1/21. Parity detects at least one ninth of any physical central cubic energy. The centered square comparison (F16) suffices for the lower constant 42. Neither positive central energy nor (F16) is proved.",
+          "scope": "The moving Fourier square and the phase and parity tests hold as in (F1)–(F14). On the open box (F22) in the fifth cell omitted by Wang, every smooth compact real mark has the full predicted limiting energy after the known projection. The mixed sum over different numerators is o(1), including after averaging growing subpower primes with the phase rotation. Every bounded open neighborhood of zero shifts gives a positive average additional projection gain for shifted zeta products. This box is outside the middle third. The unshifted pairing, the middle-third energy and the full comparison (F16) sufficient for 42 remain open.",
           "canonical_source": "arithmetic/SIXTH_ZETA_MOMENT_FOURIER_ENERGY.md",
           "checker": "arithmetic/check_sixth_numerators.py",
-          "artifact_hash": "sha256:b7eceabcc4388121e923881f7601cd1dee3705c5f8e1784af2583552c37a9f2e",
+          "artifact_hash": "sha256:c84ce14d031dfcea2b7e01251e9d51b7321674a1ec5801368c2e09a0db586571",
           "evidence": [
             "arithmetic/SIXTH_ZETA_MOMENT_FOURIER_ENERGY.md",
             "arithmetic/check_sixth_numerators.py",
@@ -106390,16 +106390,17 @@
             "arithmetic/sources/wang-sixth-moment-2612.15262v2.pdf",
             "arithmetic/sources/oneill-kirkby-sixth-moment.pdf",
             "arithmetic/SIXTH_ZETA_MOMENT_CENTRAL_REGION.md",
-            "arithmetic/SIXTH_ZETA_MOMENT_POSITIVITY.md"
+            "arithmetic/SIXTH_ZETA_MOMENT_POSITIVITY.md",
+            "arithmetic/sources/pascadi-kloosterman-fractions-2611.34917v1.pdf"
           ],
           "proof_type": "written",
           "independent_replay": false,
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Internal written argument. Exact rational and finite residue checks cover the parity and prime identities only. The comparison model still permits deletion. No independent review, formal verification or improvement of the numerical lower bound.",
+          "verification_note": "Internal written argument using Wang v2 and Pascadi v1. Exact checks cover finite algebra, the box, exponent margins and its localized mass only. No independent review, formal verification or increase of the numerical moment bound.",
           "dependency_coverage": "partial",
-          "graph_scope_note": "For fixed smooth squared windows the full zero-shift sixth moment has a moving Fourier square with error O(T^(−1/2+ν)). After the known projection, almost every quadratic numerator phase gives positive test norm but vanishing gain. On (C10) exceptional linear phases have Hausdorff dimension at most 1/21. Parity detects at least one ninth of any physical central cubic energy. The centered square comparison (F16) suffices for the lower constant 42. Neither positive central energy nor (F16) is proved."
+          "graph_scope_note": "The moving Fourier square and the phase and parity tests hold as in (F1)–(F14). On the open box (F22) in the fifth cell omitted by Wang, every smooth compact real mark has the full predicted limiting energy after the known projection. The mixed sum over different numerators is o(1), including after averaging growing subpower primes with the phase rotation. Every bounded open neighborhood of zero shifts gives a positive average additional projection gain for shifted zeta products. This box is outside the middle third. The unshifted pairing, the middle-third energy and the full comparison (F16) sufficient for 42 remain open."
         },
         {
           "id": "ARITH-ZETA-SIXTH-GENUINE-MOMENTS",
@@ -195552,7 +195553,7 @@
         {
           "node": "GAP-ZETA-SIXTH-NUMERATOR-ENERGY",
           "kind": "mathematical",
-          "question": "For the centered rows (F15), can the coherent square be bounded below by the sum of the individual numerator energies in the iterated sense (F16)? This would give the lower constant 42.",
+          "question": "Prove (F16) with the full family (C13). The comparison on (F22) leaves its cross term and the complementary square uncontrolled. The full estimate would give the lower constant 42.",
           "source": "arithmetic/SIXTH_ZETA_MOMENT_FOURIER_ENERGY.md"
         },
         {
@@ -197975,7 +197976,7 @@
         "M36–M40 identify the block denominator with the last trace Smith factor of the intermediate order and force large products of its factors. Subleading odd normalization exponents would force a transitive failure to have both degrees d^(1/2+o(1)) and nearly all logarithmic discriminant at large trace coranks. M41 rules out block-field ramification at weight 388. The uniform estimates (73) remain open.",
         "SP1–SP3 concern a Prym isogenous to E⁶ in the minimal genus seven. SP4 covers one genus-nine construction with all six branch values on the line rational. The variable-target construction remains open, separately from rank jumps for the fixed curve of Long.",
         "For the Riemann zeta function, liminf as T tends to infinity of 9! integral_0^T |zeta(1/2+it)|^6 dt / (a3 T (log T)^9) exceeds 41.8019420743949853186. This uses Wang v2 Proposition 7.1 on its original region and a degree-19 positive definite rational witness. The full asymptotic and further marked pairings remain open. Internal source and hypothesis review with exact integer and rational replay in both triangulation orders. Solver status unknown has no proof role. The analytic input is an imported preprint theorem. No independent review, formal verification or priority claim.",
-        "For fixed smooth squared windows the full zero-shift sixth moment has a moving Fourier square with error O(T^(−1/2+ν)). After the known projection, almost every quadratic numerator phase gives positive test norm but vanishing gain. On (C10) exceptional linear phases have Hausdorff dimension at most 1/21. Parity detects at least one ninth of any physical central cubic energy. The centered square comparison (F16) suffices for the lower constant 42. Neither positive central energy nor (F16) is proved. Internal written argument. Exact rational and finite residue checks cover the parity and prime identities only. The comparison model still permits deletion. No independent review, formal verification or improvement of the numerical lower bound.",
+        "The moving Fourier square and the phase and parity tests hold as in (F1)–(F14). On the open box (F22) in the fifth cell omitted by Wang, every smooth compact real mark has the full predicted limiting energy after the known projection. The mixed sum over different numerators is o(1), including after averaging growing subpower primes with the phase rotation. Every bounded open neighborhood of zero shifts gives a positive average additional projection gain for shifted zeta products. This box is outside the middle third. The unshifted pairing, the middle-third energy and the full comparison (F16) sufficient for 42 remain open. Internal written argument using Wang v2 and Pascadi v1. Exact checks cover finite algebra, the box, exponent margins and its localized mass only. No independent review, formal verification or increase of the numerical moment bound.",
         "For each finite étale algebra A of rank N>=3 over a characteristic-zero field K, exactly card(K) stable polynomial left–right classes over K have a full-degree fibre Spec A. A single family of determinant-one maps of affine three-space has generic degree N, fixed maximum coordinate degree and a common restriction over P=1. Distinct parameters remain inequivalent over the algebraic closure after arbitrary identity stabilization. The multiplicity proof is internal and has no end-to-end formal certificate.",
         "At 431 an isolated edge keeps the Selmer classes on the fixed vertices. The next coefficient bits on all old nonedges are independent and uniform in the row. At each fixed height H, with 2H−1 extra fixed transposition primes and one varying prime, all assignments of paired two-primary groups through exponent 2^H occur with positive upper density. The approximation to the higher law uses common subsequences of cutoffs. The bare two-prime row is separate.",
         "On the first opposite 431 plane, the ordinary two-part reads all heights on inert products. A modified theta minimum detects first-zero primes among three-cycles with the sharp split rate 3/8. The square-shift parity for the second bit is balanced on prime pairs. The individual prime law and unconditional finite governability remain open.",
@@ -582477,7 +582478,7 @@
         "sources": [
           {
             "path": "arithmetic/SIXTH_ZETA_MOMENT_FOURIER_ENERGY.md",
-            "sha256": "0d8258f611bb491e987ab069a7ae1615de69a37e4bf3de4922521f3fef997dbe",
+            "sha256": "1bf70ad93d2c54528612f4f2cbcc0d9b79f58490757de2735e83c413579b54f7",
             "locator": "Section 1, MovingFourierSquare, (F1)–(F3)"
           }
         ],
@@ -582495,7 +582496,7 @@
         "sources": [
           {
             "path": "arithmetic/SIXTH_ZETA_MOMENT_FOURIER_ENERGY.md",
-            "sha256": "0d8258f611bb491e987ab069a7ae1615de69a37e4bf3de4922521f3fef997dbe",
+            "sha256": "1bf70ad93d2c54528612f4f2cbcc0d9b79f58490757de2735e83c413579b54f7",
             "locator": "Sections 2–3, QuadraticNumerators and LinearNumerators, (F4)–(F10)"
           }
         ],
@@ -582513,7 +582514,7 @@
         "sources": [
           {
             "path": "arithmetic/SIXTH_ZETA_MOMENT_FOURIER_ENERGY.md",
-            "sha256": "0d8258f611bb491e987ab069a7ae1615de69a37e4bf3de4922521f3fef997dbe",
+            "sha256": "1bf70ad93d2c54528612f4f2cbcc0d9b79f58490757de2735e83c413579b54f7",
             "locator": "Section 4, PrimeNumerators, (F11)–(F12)"
           }
         ],
@@ -582531,7 +582532,7 @@
         "sources": [
           {
             "path": "arithmetic/SIXTH_ZETA_MOMENT_FOURIER_ENERGY.md",
-            "sha256": "0d8258f611bb491e987ab069a7ae1615de69a37e4bf3de4922521f3fef997dbe",
+            "sha256": "1bf70ad93d2c54528612f4f2cbcc0d9b79f58490757de2735e83c413579b54f7",
             "locator": "Section 4, ParityProjection, (F13)"
           }
         ],
@@ -582549,8 +582550,80 @@
         "sources": [
           {
             "path": "arithmetic/SIXTH_ZETA_MOMENT_FOURIER_ENERGY.md",
-            "sha256": "0d8258f611bb491e987ab069a7ae1615de69a37e4bf3de4922521f3fef997dbe",
+            "sha256": "1bf70ad93d2c54528612f4f2cbcc0d9b79f58490757de2735e83c413579b54f7",
             "locator": "Section 5, ValuationTest and the joint extension, (F14)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-ZETA-SIXTH-ROTATED-NUMERATORS",
+        "title": "Coherent prime averages with the time phase restored",
+        "scope": "For fixed (C13) or smooth ordered compact marks as in §7 and arbitrary probability averages on primes tending to infinity with maximum T^o(1), (F19)–(F20) hold on every selected scale and squared window. The coherent and direct-sum comparisons use numerators a/p after rotation.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SIXTH_ZETA_MOMENT_FOURIER_ENERGY.md",
+            "sha256": "1bf70ad93d2c54528612f4f2cbcc0d9b79f58490757de2735e83c413579b54f7",
+            "locator": "Section 7, RotatedNumerators, (F19)–(F20)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-ZETA-SIXTH-DETERMINANT-VARIATION",
+        "title": "Both signs have the full determinant exponent",
+        "scope": "On (C10) or (F22), with nonzero real smooth compact mark and the prime averages of §7, each sign in the reduced-frequency variation (F21) has size T^(σ+o(1)) on every fixed indicated shell. This does not evaluate the signed difference.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SIXTH_ZETA_MOMENT_FOURIER_ENERGY.md",
+            "sha256": "1bf70ad93d2c54528612f4f2cbcc0d9b79f58490757de2735e83c413579b54f7",
+            "locator": "Section 7, DeterminantVariation, (F21)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-ZETA-SIXTH-FIFTH-CELL-ENERGY",
+        "title": "Full localized energy after the known fifth-cell projection",
+        "scope": "For real smooth compact nonzero marks in (F22) and the rotated prime averages of §7 on every selected scale and squared window, the off-diagonal in (F23) is o(1) and the residual cubic energy tends to the positive integral of the squared profile. Uses (F24) for disjoint pairs below 207/389. The scaled integral of h₁² over the box is 5838330770416041219/400000000000000000000000. No unshifted zeta pairing is asserted.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SIXTH_ZETA_MOMENT_FOURIER_ENERGY.md",
+            "sha256": "1bf70ad93d2c54528612f4f2cbcc0d9b79f58490757de2735e83c413579b54f7",
+            "locator": "Section 8, FifthCellEnergy, (F22)–(F26) and the localized mass"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-ZETA-SIXTH-SHIFTED-GAIN",
+        "title": "Additional projection energy averaged over nearby zeta shifts",
+        "scope": "For each fixed nonzero mark in (F22) and every nonempty bounded open set of three real shifts, (F27) gives strictly positive lower limiting integrated additional projection energy on each selected scale and window. The height limit precedes exhaustion. No pointwise conclusion at zero shift.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SIXTH_ZETA_MOMENT_FOURIER_ENERGY.md",
+            "sha256": "1bf70ad93d2c54528612f4f2cbcc0d9b79f58490757de2735e83c413579b54f7",
+            "locator": "Section 8, ShiftedGain, (F27)"
           }
         ],
         "evidence_type": "written_proof"
@@ -582567,13 +582640,13 @@
         "sources": [
           {
             "path": "arithmetic/SIXTH_ZETA_MOMENT_FOURIER_ENERGY.md",
-            "sha256": "0d8258f611bb491e987ab069a7ae1615de69a37e4bf3de4922521f3fef997dbe",
+            "sha256": "1bf70ad93d2c54528612f4f2cbcc0d9b79f58490757de2735e83c413579b54f7",
             "locator": "Section 6, (F15)–(F18)"
           }
         ],
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
-        "next_action": "Bound the aggregate negative contribution between distinct positive numerators with the actual weights. The diagonal is evaluated in (F17). The phase average does not give a lower bound at zero phase."
+        "next_action": "After (F20) the remaining determinant is uq′−vq. Control the interactions of (F22) with its complement in (C13) and the remaining square, especially the middle third. The two short pairs in (F24) evaluate the localized self-pairing only."
       }
     ],
     "implications": [
@@ -896185,7 +896258,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/SIXTH_ZETA_MOMENT_FOURIER_ENERGY.md",
-          "sha256": "0d8258f611bb491e987ab069a7ae1615de69a37e4bf3de4922521f3fef997dbe",
+          "sha256": "1bf70ad93d2c54528612f4f2cbcc0d9b79f58490757de2735e83c413579b54f7",
           "locator": "Section 1, MovingFourierSquare, (F1)–(F3)"
         },
         "dependency_coverage": "partial"
@@ -896201,7 +896274,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/SIXTH_ZETA_MOMENT_FOURIER_ENERGY.md",
-          "sha256": "0d8258f611bb491e987ab069a7ae1615de69a37e4bf3de4922521f3fef997dbe",
+          "sha256": "1bf70ad93d2c54528612f4f2cbcc0d9b79f58490757de2735e83c413579b54f7",
           "locator": "Sections 2–3, QuadraticNumerators and LinearNumerators, (F4)–(F10)"
         },
         "dependency_coverage": "partial"
@@ -896217,7 +896290,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/SIXTH_ZETA_MOMENT_FOURIER_ENERGY.md",
-          "sha256": "0d8258f611bb491e987ab069a7ae1615de69a37e4bf3de4922521f3fef997dbe",
+          "sha256": "1bf70ad93d2c54528612f4f2cbcc0d9b79f58490757de2735e83c413579b54f7",
           "locator": "Section 4, PrimeNumerators, (F11)–(F12)"
         },
         "dependency_coverage": "partial"
@@ -896232,7 +896305,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/SIXTH_ZETA_MOMENT_FOURIER_ENERGY.md",
-          "sha256": "0d8258f611bb491e987ab069a7ae1615de69a37e4bf3de4922521f3fef997dbe",
+          "sha256": "1bf70ad93d2c54528612f4f2cbcc0d9b79f58490757de2735e83c413579b54f7",
           "locator": "Section 4, ParityProjection, (F13)"
         },
         "dependency_coverage": "partial"
@@ -896248,8 +896321,73 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/SIXTH_ZETA_MOMENT_FOURIER_ENERGY.md",
-          "sha256": "0d8258f611bb491e987ab069a7ae1615de69a37e4bf3de4922521f3fef997dbe",
+          "sha256": "1bf70ad93d2c54528612f4f2cbcc0d9b79f58490757de2735e83c413579b54f7",
           "locator": "Section 5, ValuationTest and the joint extension, (F14)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ZETA-SIXTH-ROTATED-NUMERATORS",
+        "premises": [
+          "ARITH-ZETA-SIXTH-PRIME-NUMERATORS",
+          "ARITH-ZETA-SIXTH-NUMERATOR-PHASES",
+          "EXT-OKAF-SIXTH-MARKED-INPUTS"
+        ],
+        "conclusion": "ARITH-ZETA-SIXTH-ROTATED-NUMERATORS",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/SIXTH_ZETA_MOMENT_FOURIER_ENERGY.md",
+          "sha256": "1bf70ad93d2c54528612f4f2cbcc0d9b79f58490757de2735e83c413579b54f7",
+          "locator": "Section 7, RotatedNumerators, (F19)–(F20)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ZETA-SIXTH-DETERMINANT-VARIATION",
+        "premises": [
+          "ARITH-ZETA-SIXTH-ROTATED-NUMERATORS",
+          "ARITH-ZETA-SIXTH-NUMERATOR-PHASES",
+          "EXT-WANG-SIXTH-POLYNOMIAL-CRITERION"
+        ],
+        "conclusion": "ARITH-ZETA-SIXTH-DETERMINANT-VARIATION",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/SIXTH_ZETA_MOMENT_FOURIER_ENERGY.md",
+          "sha256": "1bf70ad93d2c54528612f4f2cbcc0d9b79f58490757de2735e83c413579b54f7",
+          "locator": "Section 7, DeterminantVariation, (F21)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ZETA-SIXTH-FIFTH-CELL-ENERGY",
+        "premises": [
+          "ARITH-ZETA-SIXTH-ROTATED-NUMERATORS",
+          "ARITH-ZETA-SIXTH-UNRESTRICTED",
+          "ARITH-ZETA-SIXTH-SIX-SLOTS",
+          "EXT-HECKE-PASCADI-TRILINEAR-KLOOSTERMAN-FRACTIONS",
+          "EXT-WANG-SIXTH-POLYNOMIAL-CRITERION"
+        ],
+        "conclusion": "ARITH-ZETA-SIXTH-FIFTH-CELL-ENERGY",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/SIXTH_ZETA_MOMENT_FOURIER_ENERGY.md",
+          "sha256": "1bf70ad93d2c54528612f4f2cbcc0d9b79f58490757de2735e83c413579b54f7",
+          "locator": "Section 8, FifthCellEnergy, (F22)–(F26) and the localized mass"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ZETA-SIXTH-SHIFTED-GAIN",
+        "premises": [
+          "ARITH-ZETA-SIXTH-FIFTH-CELL-ENERGY",
+          "EXT-WANG-SIXTH-POLYNOMIAL-CRITERION"
+        ],
+        "conclusion": "ARITH-ZETA-SIXTH-SHIFTED-GAIN",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/SIXTH_ZETA_MOMENT_FOURIER_ENERGY.md",
+          "sha256": "1bf70ad93d2c54528612f4f2cbcc0d9b79f58490757de2735e83c413579b54f7",
+          "locator": "Section 8, ShiftedGain, (F27)"
         },
         "dependency_coverage": "partial"
       },
@@ -896263,14 +896401,17 @@
           "ARITH-ZETA-SIXTH-VALUATION-TEST",
           "ARITH-ZETA-SIXTH-FULL-LOWER-CRITERION",
           "EXT-OKAF-SIXTH-MARKED-INPUTS",
-          "EXT-WANG-SIXTH-POLYNOMIAL-CRITERION"
+          "EXT-WANG-SIXTH-POLYNOMIAL-CRITERION",
+          "ARITH-ZETA-SIXTH-DETERMINANT-VARIATION",
+          "ARITH-ZETA-SIXTH-FIFTH-CELL-ENERGY",
+          "ARITH-ZETA-SIXTH-SHIFTED-GAIN"
         ],
         "conclusion": "ARITH-ZETA-SIXTH-FOURIER-ENERGY",
         "status": "proved",
         "proof": {
           "path": "arithmetic/SIXTH_ZETA_MOMENT_FOURIER_ENERGY.md",
-          "sha256": "0d8258f611bb491e987ab069a7ae1615de69a37e4bf3de4922521f3fef997dbe",
-          "locator": "Sections 1–6, (F1)–(F18), including NumeratorEnergyCriterion"
+          "sha256": "1bf70ad93d2c54528612f4f2cbcc0d9b79f58490757de2735e83c413579b54f7",
+          "locator": "Sections 1–8, (F1)–(F27), including NumeratorEnergyCriterion, FifthCellEnergy and ShiftedGain"
         },
         "dependency_coverage": "partial"
       },
@@ -896284,7 +896425,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/SIXTH_ZETA_MOMENT_FOURIER_ENERGY.md",
-          "sha256": "0d8258f611bb491e987ab069a7ae1615de69a37e4bf3de4922521f3fef997dbe",
+          "sha256": "1bf70ad93d2c54528612f4f2cbcc0d9b79f58490757de2735e83c413579b54f7",
           "locator": "Section 6, NumeratorEnergyCriterion, (F16)–(F18)"
         },
         "dependency_coverage": "partial"
@@ -1004652,6 +1004793,15 @@
                 "EXT-HECKE-PASCADI-TRILINEAR-KLOOSTERMAN-FRACTIONS",
                 "ARITH-ZETA-SIXTH-SHORT-SHIFTS"
               ]
+            },
+            {
+              "path": "arithmetic/SIXTH_ZETA_MOMENT_FOURIER_ENERGY.md",
+              "locator": "Section 8, (F24)–(F26), Theorem 4.7 (4.11), both orientations as in Corollary 4.8, with Theorem 5.1 for comparison",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-PASCADI-TRILINEAR-KLOOSTERMAN-FRACTIONS",
+                "ARITH-ZETA-SIXTH-FIFTH-CELL-ENERGY"
+              ]
             }
           ],
           "resource_type": "paper",
@@ -1011224,6 +1011374,15 @@
               "nodes": [
                 "ARITH-ZETA-SIXTH-NUMERATOR-PHASES",
                 "ARITH-ZETA-SIXTH-FOURIER-ENERGY"
+              ]
+            },
+            {
+              "path": "arithmetic/SIXTH_ZETA_MOMENT_FOURIER_ENERGY.md",
+              "locator": "Section 7, Lemma 28 (24) for the diagonal via (F8)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-OKAF-SIXTH-MARKED-INPUTS",
+                "ARITH-ZETA-SIXTH-ROTATED-NUMERATORS"
               ]
             }
           ],
@@ -1052646,6 +1052805,17 @@
                 "ARITH-ZETA-SIXTH-PARITY-PROJECTION",
                 "ARITH-ZETA-SIXTH-VALUATION-TEST",
                 "ARITH-ZETA-SIXTH-FOURIER-ENERGY"
+              ]
+            },
+            {
+              "path": "arithmetic/SIXTH_ZETA_MOMENT_FOURIER_ENERGY.md",
+              "locator": "Sections 7–8, §2.3, Lemma 2.1, §§5–6, (3), Appendix A.1 and A.7 on the selected scales",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-WANG-SIXTH-POLYNOMIAL-CRITERION",
+                "ARITH-ZETA-SIXTH-DETERMINANT-VARIATION",
+                "ARITH-ZETA-SIXTH-FIFTH-CELL-ENERGY",
+                "ARITH-ZETA-SIXTH-SHIFTED-GAIN"
               ]
             }
           ],
@@ -1444667,7 +1444837,7 @@
         },
         {
           "path": "arithmetic/SIXTH_ZETA_MOMENT_FOURIER_ENERGY.md",
-          "sha256": "0d8258f611bb491e987ab069a7ae1615de69a37e4bf3de4922521f3fef997dbe",
+          "sha256": "1bf70ad93d2c54528612f4f2cbcc0d9b79f58490757de2735e83c413579b54f7",
           "role": "proof",
           "claims": [
             "ARITH-ZETA-SIXTH-MOVING-SQUARE",
@@ -1444676,7 +1444846,11 @@
             "ARITH-ZETA-SIXTH-PARITY-PROJECTION",
             "ARITH-ZETA-SIXTH-VALUATION-TEST",
             "ARITH-ZETA-SIXTH-FOURIER-ENERGY",
-            "GOAL-ZETA-SIXTH-LOWER-42"
+            "GOAL-ZETA-SIXTH-LOWER-42",
+            "ARITH-ZETA-SIXTH-ROTATED-NUMERATORS",
+            "ARITH-ZETA-SIXTH-DETERMINANT-VARIATION",
+            "ARITH-ZETA-SIXTH-FIFTH-CELL-ENERGY",
+            "ARITH-ZETA-SIXTH-SHIFTED-GAIN"
           ],
           "dependencies": [
             "EXT-NG-SIXTH-AFE-EXPLICIT-MAIN",
@@ -1444684,7 +1444858,10 @@
             "EXT-OKAF-SIXTH-MARKED-INPUTS",
             "ARITH-ZETA-SIXTH-LONG-MARK",
             "ARITH-ZETA-SIXTH-SHELL-MOMENTS",
-            "ARITH-ZETA-SIXTH-FULL-LOWER-CRITERION"
+            "ARITH-ZETA-SIXTH-FULL-LOWER-CRITERION",
+            "EXT-HECKE-PASCADI-TRILINEAR-KLOOSTERMAN-FRACTIONS",
+            "ARITH-ZETA-SIXTH-UNRESTRICTED",
+            "ARITH-ZETA-SIXTH-SIX-SLOTS"
           ],
           "gaps": [
             "GAP-ZETA-SIXTH-NUMERATOR-ENERGY"
@@ -1444693,7 +1444870,7 @@
             {
               "locator": "Theorem MovingFourierSquare.",
               "kind": "theorem",
-              "line": 37,
+              "line": 44,
               "title": "Theorem MovingFourierSquare.",
               "nodes": [
                 "ARITH-ZETA-SIXTH-MOVING-SQUARE"
@@ -1444703,7 +1444880,7 @@
             {
               "locator": "Theorem QuadraticNumerators.",
               "kind": "theorem",
-              "line": 223,
+              "line": 230,
               "title": "Theorem QuadraticNumerators.",
               "nodes": [
                 "ARITH-ZETA-SIXTH-NUMERATOR-PHASES"
@@ -1444713,7 +1444890,7 @@
             {
               "locator": "Corollary LinearNumerators.",
               "kind": "corollary",
-              "line": 366,
+              "line": 373,
               "title": "Corollary LinearNumerators.",
               "nodes": [
                 "ARITH-ZETA-SIXTH-NUMERATOR-PHASES"
@@ -1444723,7 +1444900,7 @@
             {
               "locator": "Lemma PrimeNumerators.",
               "kind": "lemma",
-              "line": 433,
+              "line": 440,
               "title": "Lemma PrimeNumerators.",
               "nodes": [
                 "ARITH-ZETA-SIXTH-PRIME-NUMERATORS"
@@ -1444733,7 +1444910,7 @@
             {
               "locator": "Theorem ParityProjection.",
               "kind": "theorem",
-              "line": 477,
+              "line": 484,
               "title": "Theorem ParityProjection.",
               "nodes": [
                 "ARITH-ZETA-SIXTH-PARITY-PROJECTION"
@@ -1444743,7 +1444920,7 @@
             {
               "locator": "Proposition ValuationTest.",
               "kind": "proposition",
-              "line": 519,
+              "line": 526,
               "title": "Proposition ValuationTest.",
               "nodes": [
                 "ARITH-ZETA-SIXTH-VALUATION-TEST"
@@ -1444753,29 +1444930,70 @@
             {
               "locator": "Proposition NumeratorEnergyCriterion.",
               "kind": "proposition",
-              "line": 597,
+              "line": 604,
               "title": "Proposition NumeratorEnergyCriterion.",
               "nodes": [
                 "ARITH-ZETA-SIXTH-FOURIER-ENERGY"
               ],
               "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition RotatedNumerators.",
+              "kind": "proposition",
+              "line": 712,
+              "title": "Proposition RotatedNumerators.",
+              "nodes": [
+                "ARITH-ZETA-SIXTH-ROTATED-NUMERATORS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition DeterminantVariation.",
+              "kind": "proposition",
+              "line": 771,
+              "title": "Proposition DeterminantVariation.",
+              "nodes": [
+                "ARITH-ZETA-SIXTH-DETERMINANT-VARIATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem FifthCellEnergy.",
+              "kind": "theorem",
+              "line": 867,
+              "title": "Theorem FifthCellEnergy.",
+              "nodes": [
+                "ARITH-ZETA-SIXTH-FIFTH-CELL-ENERGY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary ShiftedGain.",
+              "kind": "corollary",
+              "line": 1027,
+              "title": "Corollary ShiftedGain.",
+              "nodes": [
+                "ARITH-ZETA-SIXTH-SHIFTED-GAIN"
+              ],
+              "mapping_kind": "exact-statement"
             }
           ],
-          "explanation": "Moving gamma square, numerator modes and their limits after projection. The comparison between the coherent square and diagonal remains open."
+          "explanation": "Rotated prime averages, determinant variation, an exact fifth-cell norm outside the middle third and a gain averaged over shifts. The full coherent comparison and the unshifted mixed pairing remain open."
         },
         {
           "path": "arithmetic/check_sixth_numerators.py",
-          "sha256": "b7eceabcc4388121e923881f7601cd1dee3705c5f8e1784af2583552c37a9f2e",
+          "sha256": "c84ce14d031dfcea2b7e01251e9d51b7321674a1ec5801368c2e09a0db586571",
           "role": "evidence",
           "claims": [
             "ARITH-ZETA-SIXTH-PRIME-NUMERATORS",
             "ARITH-ZETA-SIXTH-PARITY-PROJECTION",
-            "ARITH-ZETA-SIXTH-VALUATION-TEST"
+            "ARITH-ZETA-SIXTH-VALUATION-TEST",
+            "ARITH-ZETA-SIXTH-FIFTH-CELL-ENERGY"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
-          "explanation": "Finite residue counts and exact parity and prime-law identities, with no analytic sign test."
+          "explanation": "Finite numerator identities, geometry, exponent margins and exact localized mass by two calculations. No limiting pairing is checked."
         },
         {
           "path": "arithmetic/sources/harper-soundararajan-1602.01984v1.pdf",

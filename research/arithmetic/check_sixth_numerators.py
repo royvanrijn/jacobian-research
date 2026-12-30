@@ -5,7 +5,8 @@ Run from the repository root. No limiting zeta pairing is tested.
 """
 from collections import Counter
 from fractions import Fraction as Q
-from math import comb, gcd
+from itertools import permutations, product
+from math import comb, factorial, gcd, prod
 
 
 def require(condition, case):
@@ -87,8 +88,60 @@ def poisson():
     return cases
 
 
+def fifth_cell():
+    # Closed box containing (F22). Test independent choices of the two marks.
+    box = [(Q(a, 1000), Q(b, 1000)) for a, b in
+           ((260, 265), (485, 494), (735, 740))]
+    beta = Q(53, 100)
+    for x, y, z in product(*box):
+        r = x+y+z
+        require(Q(1, 4) < x < y < z < Q(3, 4) and 1 < r < Q(3, 2)
+                and x+y > Q(121, 192) and z-x < Q(1, 2)
+                and 3*x+r > Q(3, 2) and 3*z+r < Q(9, 2),
+                ("fifth cell", x, y, z))
+        for t in product(*[(v, 1-v) for v in (x, y, z)]):
+            require(1 < sum(t) < 2, ("reflected trace", t))
+        for a, b, c in product(*box):
+            s = (x, 1-c, y, 1-a, z, 1-b)
+            require(s[0]+s[1] <= beta and 2-s[3]-s[4] <= beta,
+                    ("swapped lengths", s))
+    theta, gamma = Q(7, 64), Q(1, 1000)
+
+    def exponents(t, g):
+        return (4*t-2, 1-g, 5*t/2-Q(1, 2)-g/2, 1-3*g/2,
+                15*t/2-3+2*g+theta*max(0, 7-13*t))
+
+    require(max(exponents(beta, gamma)) < 1, "power saving")
+    require(exponents(Q(207, 389), 0)[-1] == 1, "endpoint")
+    require(exponents(Q(2, 3), 0)[-1] > 1, "middle third negative control")
+
+    # Squared Vandermonde by double determinant expansion, then check
+    # independently by the five-point closed Newton-Cotes rule per axis.
+    def moment(interval, k):
+        a, b = interval
+        return (b**(k+1)-a**(k+1))/(k+1)
+
+    def delta(t):
+        x, y, z = t
+        return (y-x)*(z-x)*(z-y)
+
+    # delta(p)/2 is the permutation sign for permutations of 0,1,2.
+    perms = list(permutations(range(3)))
+    integral = sum(delta(p)*delta(q)*prod(moment(t, i+j)
+                   for t, i, j in zip(box, p, q))
+                   for p, q in product(perms, repeat=2)) / 16
+    weights = (7, 32, 12, 32, 7)
+    quad = sum(prod(weights[j] for j in indices) *
+               delta([a+(b-a)*j/4 for (a, b), j in zip(box, indices)])**2
+               for indices in product(range(5), repeat=3))
+    quad *= prod((b-a)/90 for a, b in box) / 4
+    require(integral == quad > 0, ("mass", integral, quad))
+    return factorial(9)*integral
+
+
 if __name__ == "__main__":
     parity()
     prime_law()
     print("Parity, sharp 1/9 and prime-law identities passed")
     print("Finite Poisson cases", poisson())
+    print("Fifth cell, swapped lengths and scaled mass", fifth_cell())
