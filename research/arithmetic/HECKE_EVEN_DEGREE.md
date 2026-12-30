@@ -72,6 +72,9 @@ forms vanish. More precisely, given **any** full first history of
 positive limiting probability on five active vertices for which
 \(x_1,x_2\) survive on all four twists, the four second entries on
 these inputs are jointly uniform. We prove this extension separately.
+The [mixed-radical theorem](HECKE_EVEN_SECOND.md#conditional-law)
+gives the joint second law for every active first history, including
+all the surviving forms at once on five vertices.
 
 ### Ingredients
 
@@ -627,7 +630,9 @@ first forms prescribed to be zero.
 ## A proposed law for arbitrary histories
 
 The following is a **conjecture** outside the cases established here
-and in the even-subproduct theorems. It specifies a joint distribution
+and in the even-subproduct theorems, including
+[height two on every active graph](HECKE_EVEN_SECOND.md#conditional-law).
+It specifies a joint distribution
 even after different subproducts have lost different subspaces.
 
 Sample the graph as before. Independently for each \(i<j\) and
@@ -689,8 +694,9 @@ lifts in (12), or find a history where the law fails. Even when
 each individual matrix can be reduced to blocks, the choices of
 basis on different subproducts need not be compatible. Formula
 (13) deliberately retains the lower digits and the kernel lifts.
-Drawing fresh restrictions of degree \(h\) polynomials on arbitrary
-radicals would require a separate argument about these carries.
+The [finite induction](HECKE_EVEN_SECOND.md#induction-for-arbitrary-graphs-and-heights)
+specifies the mixture over lower matrices that remains to be justified
+on general graphs and at higher steps.
 
 ## Evidence and limits
 

@@ -6,7 +6,7 @@ This index maps the retained current research and paper sources to graph stateme
 
 Generated navigation, tooling guides and immutable deposited archives are excluded from this current-source inventory. Archived publication integrity is checked separately.
 
-**Inventory:** 11742/11742 documents; 13403 explicit source declarations indexed. Current mappings pass.
+**Inventory:** 11743/11743 documents; 13404 explicit source declarations indexed. Current mappings pass.
 
 [Dependency graph](DEPENDENCIES.md) · [Exact scopes](SCOPES.md) · [Maintenance guide](DEPENDENCY_GUIDE.md)
 
@@ -1539,6 +1539,7 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [arithmetic/HECKE_EQUAL_FOUR.md](arithmetic/HECKE_EQUAL_FOUR.md) | evidence | 3 | ARITH-HECKE-CUBE-EQUAL-FOUR, ARITH-HECKE-CUBE-INTEGRAL-ACTION, ARITH-HECKE-CUBE-AUXILIARY-FACES | Integral alternating relation and inverse denominators. Three auxiliary faces detect the pair and triple bits without assuming independence on a shared plane. |
 | [arithmetic/HECKE_EQUAL_FOUR_LAW.md](arithmetic/HECKE_EQUAL_FOUR_LAW.md) | evidence | 5 | ARITH-HECKE-CUBE-CONDITIONAL-LAW, ARITH-HECKE-CUBE-OCTIC-LAW, ARITH-HECKE-CUBE-RELAXED-MATRIX, ARITH-HECKE-CUBE-FLUCTUATIONS, ARITH-HECKE-CUBE-RANDOM-TRIPLES | Distribution of integral relation bits over the full equal-four rational history in disjoint blocks, the extra octic test, and the closing denominator in the iterated limit. |
 | [arithmetic/HECKE_EVEN_DEGREE.md](arithmetic/HECKE_EVEN_DEGREE.md) | proof | 1 | ARITH-HECKE-EVEN-DEGREE, GAP-ARITH-HECKE-EVEN-TOWERS, VERIFY-ARITH-HECKE-EVEN-SUBPRODUCTS | The dimension induction makes the lifts common. Marked translations detect the lower degrees. Transposing an input to a local obstruction separates the top coefficients by Frobenius. |
+| [arithmetic/HECKE_EVEN_SECOND.md](arithmetic/HECKE_EVEN_SECOND.md) | proof | 1 | ARITH-HECKE-EVEN-SECOND, GAP-ARITH-HECKE-EVEN-TOWERS, VERIFY-ARITH-HECKE-EVEN-SUBPRODUCTS | A skew lift modulo eight controls the carry on all active radicals. The affine code on eight corners reduces the quadratic character test to a moving prime. |
 | [arithmetic/HECKE_EVEN_SUBPRODUCTS.md](arithmetic/HECKE_EVEN_SUBPRODUCTS.md) | proof | 2 | ARITH-HECKE-EVEN-RELATIONS, ARITH-HECKE-EVEN-DIFFERENCES, ARITH-HECKE-EVEN-SUBPRODUCTS, ARITH-HECKE-EVEN-TOWERS, GAP-ARITH-HECKE-EVEN-TOWERS, VERIFY-ARITH-HECKE-EVEN-SUBPRODUCTS | The carry determines the affine offset. Three independent differences give a generalized Rédei symbol. The marked base comparison detects higher tests on the glued space. |
 | [arithmetic/HECKE_EXACT_SIXTEEN.md](arithmetic/HECKE_EXACT_SIXTEEN.md) | evidence | 3 | ARITH-HECKE-SIXTEEN-THRESHOLD, ARITH-HECKE-SIXTEEN-FIBRE, ARITH-HECKE-SIXTEEN-JOINT | The integer threshold and critical Poisson law for the 431 linear 16-Selmer problem with all small primes retained. |
 | [arithmetic/HECKE_FILTERED_SQUARES.md](arithmetic/HECKE_FILTERED_SQUARES.md) | evidence | 4 | ARITH-HECKE-FILTERED-SQUARES, ARITH-HECKE-FILTERED-POWERS, ARITH-HECKE-HIGHER-SQUARES, ARITH-HECKE-OCTAHEDRAL-FOURTH | The arithmetic of square corrections in length twelve, the precision needed for higher powers and the first octahedral sign test. |

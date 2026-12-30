@@ -173954,8 +173954,32 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_EVEN_DEGREE.md",
-              "sha256": "a172975b6636e2f5b33631dd9822b99f246b09f5b25143fd5ccbaeea42f9f02d",
+              "sha256": "a8d57c74607b6ab61d3faca518f0915f8fc5e3d175396c60506146d9d818c890",
               "locator": "Theorem 1, (1)–(11) and Four entries with only the required survival"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-EVEN-SECOND",
+          "title": "Second pairings on arbitrary surviving subspaces of active even subproducts at 431",
+          "state": "proved",
+          "scope": "For every fixed k≥2 on Γ=0 and every admissible first history, the joint second forms on all radicals have the law of (12)–(13) in the growing-base and single-scale ranges of the degree theorem. Pointwise the support is the half of an integral affine lift restricted to the radicals, translated by degree-at-most-two polynomial arrays. The limit is uniform on this coset. At k=5 all surviving upper entries are independent fair bits. General graphs and higher steps retain the finite mixture target.",
+          "canonical_source": "arithmetic/HECKE_EVEN_SECOND.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. Embedded binary checks cover the affine code, corner selection, evaluation ranks and one mixed history. Local error normalization, the theta diagonal, projected lift and two stages of differencing await independent review.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_EVEN_SECOND.md",
+              "sha256": "d9709d59f080a5a238f9e3ea4d7f22086dc21ecb97b0e91f815f664d637f8f33",
+              "locator": "Theorem 1 (Mixed radicals), (1)–(11) and the model recursion (R)"
             }
           ]
         },
@@ -197006,14 +197030,14 @@
         {
           "node": "GAP-ARITH-HECKE-EVEN-TOWERS",
           "kind": "mathematical",
-          "question": "Determine the joint higher pairing and entire two-primary group law for arbitrary graphs and partial survival on all even subproducts. Does the integral model (12)–(13) hold?",
-          "source": "arithmetic/HECKE_EVEN_DEGREE.md"
+          "question": "Determine the joint higher pairing and entire two-primary group law for arbitrary graphs and partial survival on all even subproducts. Height two on active graphs is settled. Does the conditional mixture agree at every remaining step?",
+          "source": "arithmetic/HECKE_EVEN_SECOND.md"
         },
         {
           "node": "VERIFY-ARITH-HECKE-EVEN-SUBPRODUCTS",
           "kind": "verification",
-          "question": "Independently audit the local carries, eight-corner formula, Koymans–Smith admissibility and higher comparison on the glued variety. Check the restriction dimensions, mixed-height conditioning, moving input and top-degree cancellation.",
-          "source": "arithmetic/HECKE_EVEN_DEGREE.md"
+          "question": "Independently audit the local carries, first and higher comparisons, restriction dimensions and both averages. Check the mixed second law, especially the theta diagonal, the common lifts on eight twists and the projected obstruction.",
+          "source": "arithmetic/HECKE_EVEN_SECOND.md"
         },
         {
           "node": "GAP-ARITH-HECKE-TWO-FIXED-BASE",
@@ -531427,6 +531451,24 @@
         "evidence_type": "external_theorem"
       },
       {
+        "id": "EXT-HECKE-EVEN-LOCAL-LIFTS",
+        "title": "Local lifting obstructions and the reverse cochain pairing",
+        "scope": "Morgan–Smith v3, (3.5)–(3.7), Definition 3.8 and Lemma 3.9 for finite Galois modules over a number field. The global degree-three scalar obstruction vanishes, everywhere locally trivial degree-two classes pair perfectly with locally trivial dual degree-one classes, and the reverse cochain rule computes the same pairing.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/morgan-smith-cassels-tate-2103.08530v3.pdf",
+            "sha256": "af05dc6b94929ef2ec3a39922937ca899194e6e0c38642defc194a199d597c68",
+            "locator": "Section 3, pp. 11–16, especially (3.5)–(3.7) and Definition 3.8 with Lemma 3.9"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
         "id": "EXT-HECKE-SHA-HALF-PAIRING",
         "title": "Cassels–Tate pairing from a global lift and its local discrepancies",
         "scope": "Morgan–Smith, Definition 3.2, proof of Proposition 3.5 and Example 1.4. For the consecutive Kummer sequence with kernel E[2] over a number field, a global cocycle lift makes the pairing with a binary Selmer class the sum of local cups of its differences from local Kummer lifts.",
@@ -557052,7 +557094,7 @@
       {
         "id": "GAP-ARITH-HECKE-EVEN-TOWERS",
         "title": "Higher joint law on all even subproducts at 431",
-        "scope": "Determine the joint higher pairing and entire two-primary group law for arbitrary graphs and partial survival on all even subproducts. Does the integral model (12)–(13) hold?",
+        "scope": "Determine the joint higher pairing and entire two-primary group law for arbitrary graphs and partial survival on all even subproducts. Height two on active graphs is settled. Does the conditional mixture agree at every remaining step?",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -557066,18 +557108,23 @@
           },
           {
             "path": "arithmetic/HECKE_EVEN_DEGREE.md",
-            "sha256": "a172975b6636e2f5b33631dd9822b99f246b09f5b25143fd5ccbaeea42f9f02d",
+            "sha256": "a8d57c74607b6ab61d3faca518f0915f8fc5e3d175396c60506146d9d818c890",
             "locator": "A proposed law for arbitrary histories, (12)–(13)"
+          },
+          {
+            "path": "arithmetic/HECKE_EVEN_SECOND.md",
+            "sha256": "d9709d59f080a5a238f9e3ea4d7f22086dc21ecb97b0e91f815f664d637f8f33",
+            "locator": "Induction for arbitrary graphs and heights, (R)"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "active_goal",
-        "next_action": "Test simultaneous lifts on five active vertices when the first forms have nonzero rank and the surviving wedges still have a relation. Identify any carry beyond (13)."
+        "next_action": "At height two on nonzero graphs, compare the kernel-lift carries with the mixture over lower matrices. At height three on five active vertices establish cancellation for every surviving test with vanishing total and singleton incidences."
       },
       {
         "id": "VERIFY-ARITH-HECKE-EVEN-SUBPRODUCTS",
         "title": "Review the even-subproduct law at 431",
-        "scope": "Independently audit the local carries, eight-corner formula, Koymans–Smith admissibility and higher comparison on the glued variety. Check the restriction dimensions, mixed-height conditioning, moving input and top-degree cancellation.",
+        "scope": "Independently audit the local carries, first and higher comparisons, restriction dimensions and both averages. Check the mixed second law, especially the theta diagonal, the common lifts on eight twists and the projected obstruction.",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -557091,13 +557138,18 @@
           },
           {
             "path": "arithmetic/HECKE_EVEN_DEGREE.md",
-            "sha256": "a172975b6636e2f5b33631dd9822b99f246b09f5b25143fd5ccbaeea42f9f02d",
+            "sha256": "a8d57c74607b6ab61d3faca518f0915f8fc5e3d175396c60506146d9d818c890",
             "locator": "Evidence and limits, (2)–(3) and (6)–(11)"
+          },
+          {
+            "path": "arithmetic/HECKE_EVEN_SECOND.md",
+            "sha256": "d9709d59f080a5a238f9e3ea4d7f22086dc21ecb97b0e91f815f664d637f8f33",
+            "locator": "Evidence and limits and (2)–(11)"
           }
         ],
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
-        "next_action": "Check the ramified diagonal and (6) of the first-form proof, then the nested spaces, zero extension, transpose at q and the two averaging steps in the degree theorem."
+        "next_action": "Review the local discrepancies and theta identity in (2)–(4), the normalization and transfer in (6)–(11) and both Cauchy–Schwarz steps. Retain the earlier checks on first forms and the degree theorem."
       },
       {
         "id": "GAP-ARITH-HECKE-TWO-FIXED-BASE",
@@ -875263,8 +875315,33 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_EVEN_DEGREE.md",
-          "sha256": "a172975b6636e2f5b33631dd9822b99f246b09f5b25143fd5ccbaeea42f9f02d",
+          "sha256": "a8d57c74607b6ab61d3faca518f0915f8fc5e3d175396c60506146d9d818c890",
           "locator": "Theorem 1. Restricting along the extra directions, the exact degree, both coefficient averages and the four-entry extension"
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-EVEN-SECOND",
+        "premises": [
+          "ARITH-HECKE-EVEN-SUBPRODUCTS",
+          "ARITH-HECKE-EVEN-TOWERS",
+          "ARITH-HECKE-EVEN-DEGREE",
+          "ARITH-HECKE-SEL-VERTEX-TEST",
+          "ARITH-HECKE-SHA-PROGRAMMING",
+          "EXT-HECKE-SHA-LOCAL-GLOBAL",
+          "EXT-HECKE-EVEN-LOCAL-LIFTS",
+          "EXT-HECKE-RADO-RELAXED-LIFT",
+          "EXT-HECKE-SHA-TWIST-LINES",
+          "EXT-HECKE-KUMMER-DUALITY",
+          "EXT-ARITH-SERRE-ABHN",
+          "EXT-HECKE-FAITHFUL-ARTIN"
+        ],
+        "conclusion": "ARITH-HECKE-EVEN-SECOND",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_EVEN_SECOND.md",
+          "sha256": "d9709d59f080a5a238f9e3ea4d7f22086dc21ecb97b0e91f815f664d637f8f33",
+          "locator": "Theorem 1, skew lift with local errors (2)–(4) and cancellation for the remaining characters (5)–(11)"
         }
       },
       {
@@ -996911,7 +996988,7 @@
             },
             {
               "path": "arithmetic/HECKE_EVEN_DEGREE.md",
-              "sha256": "a172975b6636e2f5b33631dd9822b99f246b09f5b25143fd5ccbaeea42f9f02d",
+              "sha256": "a8d57c74607b6ab61d3faca518f0915f8fc5e3d175396c60506146d9d818c890",
               "locator": "Lemmas 2.9–2.11",
               "role": "mathematical_input",
               "nodes": [
@@ -998193,11 +998270,20 @@
             },
             {
               "path": "arithmetic/HECKE_EVEN_DEGREE.md",
-              "sha256": "a172975b6636e2f5b33631dd9822b99f246b09f5b25143fd5ccbaeea42f9f02d",
+              "sha256": "a8d57c74607b6ab61d3faca518f0915f8fc5e3d175396c60506146d9d818c890",
               "locator": "Lemma 3.9, formula (3.9) and proof, pp. 19–20",
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-EVEN-DEGREE"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_EVEN_SECOND.md",
+              "sha256": "d9709d59f080a5a238f9e3ea4d7f22086dc21ecb97b0e91f815f664d637f8f33",
+              "locator": "Lemma 3.9 and (3.9), pp. 19–20",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-EVEN-SECOND"
               ]
             }
           ],
@@ -1026857,11 +1026943,21 @@
             },
             {
               "path": "arithmetic/HECKE_EVEN_DEGREE.md",
-              "sha256": "a172975b6636e2f5b33631dd9822b99f246b09f5b25143fd5ccbaeea42f9f02d",
+              "sha256": "a8d57c74607b6ab61d3faca518f0915f8fc5e3d175396c60506146d9d818c890",
               "locator": "Theorem 1.3, Example 1.4 and Definition 3.2",
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-EVEN-DEGREE"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_EVEN_SECOND.md",
+              "sha256": "d9709d59f080a5a238f9e3ea4d7f22086dc21ecb97b0e91f815f664d637f8f33",
+              "locator": "Definitions 3.2 and 3.8, (3.5)–(3.7), Lemmas 3.9, 5.12 and 5.14, Definition 5.19 and Example 5.20",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-EVEN-SECOND",
+                "EXT-HECKE-EVEN-LOCAL-LIFTS"
               ]
             }
           ],
@@ -1030856,7 +1030952,7 @@
             },
             {
               "path": "arithmetic/HECKE_EVEN_DEGREE.md",
-              "sha256": "a172975b6636e2f5b33631dd9822b99f246b09f5b25143fd5ccbaeea42f9f02d",
+              "sha256": "a8d57c74607b6ab61d3faca518f0915f8fc5e3d175396c60506146d9d818c890",
               "locator": "Example 4.6, (8.2)–(8.4) and Theorem 8.4",
               "role": "mathematical_input",
               "nodes": [
@@ -1032769,11 +1032865,20 @@
             },
             {
               "path": "arithmetic/HECKE_EVEN_DEGREE.md",
-              "sha256": "a172975b6636e2f5b33631dd9822b99f246b09f5b25143fd5ccbaeea42f9f02d",
+              "sha256": "a8d57c74607b6ab61d3faca518f0915f8fc5e3d175396c60506146d9d818c890",
               "locator": "Definition 1.8 and Theorem 1.9",
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-EVEN-DEGREE"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_EVEN_SECOND.md",
+              "sha256": "d9709d59f080a5a238f9e3ea4d7f22086dc21ecb97b0e91f815f664d637f8f33",
+              "locator": "Definition 1.8 and Theorem 1.9",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-EVEN-SECOND"
               ]
             }
           ]
@@ -1072062,7 +1072167,7 @@
           "relation": "classical_method",
           "application": "Iterate the diagonal and sum sequence at transposition primes. The common trace is a line after removing the input prime, so the first pairing obstruction can be read at that prime alone.",
           "novelty_limit": "The comparison formula and the faithful character estimate are inputs. The earlier cube result imposes local vanishing at its twisting primes. No priority claim.",
-          "remaining_obligation": "Review the dimension induction and (6)–(11). General histories and nonzero graph matrices remain open for the proposed law.",
+          "remaining_obligation": "Review the dimension induction and (6)–(11). Beyond the mixed second law on active graphs the general integral model remains open.",
           "inspection_scope": "Checked the local transversality hypotheses, the intersection and sum sequence, the kernel and cochain rules, the unramified cup computation and the thresholds in the faithful character bound.",
           "references": [
             {
@@ -1072094,8 +1072199,44 @@
           "proof_sources": [
             {
               "path": "arithmetic/HECKE_EVEN_DEGREE.md",
-              "sha256": "a172975b6636e2f5b33631dd9822b99f246b09f5b25143fd5ccbaeea42f9f02d",
+              "sha256": "a8d57c74607b6ab61d3faca518f0915f8fc5e3d175396c60506146d9d818c890",
               "locator": "Theorem 1 and (2)–(11)"
+            }
+          ]
+        },
+        {
+          "id": "REVIEW-HECKE-EVEN-SECOND",
+          "title": "The integral second pairing and the eight twists",
+          "nodes": [
+            "ARITH-HECKE-EVEN-SECOND"
+          ],
+          "relation": "classical_method",
+          "application": "Normalize four-torsion cocycles by the base Selmer conditions. Apply theta groups on the twist and on the base to the same defect. Glue an affine cube and push its moving input to one local obstruction.",
+          "novelty_limit": "The cochain rules, theta groups and faithful character bound are imported. They do not by themselves determine this joint conditional law. No priority claim.",
+          "remaining_obligation": "Audit both comparisons and the two differencing steps. The mixture for nonzero graphs and higher steps is open in general.",
+          "inspection_scope": "Checked the finite-module duality and reverse cochain calculation, the theta multiplication and defect formulas, the local unramified cup and the degree and discriminant thresholds in the character estimate.",
+          "references": [
+            {
+              "paper_id": "REF-ARITH-HECKE-PARITY-MS",
+              "locator": "Definitions 3.2 and 3.8, (3.5)–(3.7), Lemmas 3.9, 5.12 and 5.14, Definition 5.19 and Example 5.20",
+              "statement": "Duality controls the local errors. The cochain and theta group identities permit calculation before restricting to the radical."
+            },
+            {
+              "paper_id": "REF-ARITH-KOYMANS-SMITH-CUBIC-TWIST-PAIRING-2405.09311V1",
+              "locator": "Lemma 3.9 and (3.9), pp. 19–20",
+              "statement": "An unramified local class pairs by evaluating Frobenius against inertia."
+            },
+            {
+              "paper_id": "REF-ARITH-HECKE-FAITHFUL-ARTIN",
+              "locator": "Definition 1.8 and Theorem 1.9",
+              "statement": "Bad fields for faithful prime sums have a power saving at bounded degree."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/HECKE_EVEN_SECOND.md",
+              "sha256": "d9709d59f080a5a238f9e3ea4d7f22086dc21ecb97b0e91f815f664d637f8f33",
+              "locator": "Theorem 1, (2)–(11)"
             }
           ]
         },
@@ -1403488,7 +1403629,7 @@
         },
         {
           "path": "arithmetic/HECKE_EVEN_DEGREE.md",
-          "sha256": "a172975b6636e2f5b33631dd9822b99f246b09f5b25143fd5ccbaeea42f9f02d",
+          "sha256": "a8d57c74607b6ab61d3faca518f0915f8fc5e3d175396c60506146d9d818c890",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-EVEN-DEGREE"
@@ -1403521,6 +1403662,45 @@
               "title": "Theorem 1 (Uniform polynomials).** For every fixed \\(h\\ge1\\),",
               "nodes": [
                 "ARITH-HECKE-EVEN-DEGREE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_EVEN_SECOND.md",
+          "sha256": "d9709d59f080a5a238f9e3ea4d7f22086dc21ecb97b0e91f815f664d637f8f33",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-EVEN-SECOND"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-EVEN-SUBPRODUCTS",
+            "ARITH-HECKE-EVEN-TOWERS",
+            "ARITH-HECKE-EVEN-DEGREE",
+            "ARITH-HECKE-SEL-VERTEX-TEST",
+            "ARITH-HECKE-SHA-PROGRAMMING",
+            "EXT-HECKE-SHA-LOCAL-GLOBAL",
+            "EXT-HECKE-EVEN-LOCAL-LIFTS",
+            "EXT-HECKE-RADO-RELAXED-LIFT",
+            "EXT-HECKE-SHA-TWIST-LINES",
+            "EXT-HECKE-KUMMER-DUALITY",
+            "EXT-ARITH-SERRE-ABHN",
+            "EXT-HECKE-FAITHFUL-ARTIN"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-EVEN-TOWERS",
+            "VERIFY-ARITH-HECKE-EVEN-SUBPRODUCTS"
+          ],
+          "explanation": "A skew lift modulo eight controls the carry on all active radicals. The affine code on eight corners reduces the quadratic character test to a moving prime.",
+          "statements": [
+            {
+              "locator": "Theorem 1 (Mixed radicals).** For fixed \\(k\\), given this history",
+              "kind": "theorem",
+              "line": 39,
+              "title": "Theorem 1 (Mixed radicals).** For fixed \\(k\\), given this history",
+              "nodes": [
+                "ARITH-HECKE-EVEN-SECOND"
               ],
               "mapping_kind": "exact-statement"
             }
