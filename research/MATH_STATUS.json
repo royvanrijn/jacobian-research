@@ -206083,8 +206083,39 @@
           "sources": [
             {
               "path": "combinatorics/KEMPE_FRINGE.md",
-              "sha256": "caa955ea4d2ed3445273836553523848b7ac66b23d3c76f503e815be4df3d9c1",
+              "sha256": "e9fac3ec62f29c5817e86e785a1b1a3e879c5afd18a0dfc09f948c9a84ca190b",
               "locator": "Theorem (Isolated vertices and leaves)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_kempe_flow.py",
+          "artifact_hash": "sha256:d1f8f699ce9381c081e77caac656ebd71f4e00b6de440b958836c1b23f976b95",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/KEMPE_FLOW.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_kempe_flow.py",
+            "combinatorics/replay/check_kempe_fringe.py",
+            "combinatorics/replay/check_kempe_charge.py",
+            "combinatorics/replay/check_kempe_adjacent.py",
+            "combinatorics/replay/check_kempe_ring_controls.py",
+            "combinatorics/replay/check_kempe_rings.cpp"
+          ],
+          "id": "COMB-KEMPE-FLOW",
+          "title": "Transferring charge along high edges",
+          "scope": "In a least triangulated counterexample there is an integer charge of sum at least 24 on the high subgraph H. Each vertex contributes at most the minimum of two, its degree in H and twelve minus its full degree. A positive leaf requires an edge between a seven and a vertex of higher degree. At least twelve high vertices contribute positively and H has at least twelve edges.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal CPython and C++20 replay of interval rankings and the failed-spoke test with a written accounting argument for simultaneous transfers. The total on large components is open.",
+          "sources": [
+            {
+              "path": "combinatorics/KEMPE_FLOW.md",
+              "sha256": "a8478ff0a0432b21a87ac47f7654a219a30a08fe1d5321cae374406c8b8e4e48",
+              "locator": "Theorem (Transfers along high edges)."
             }
           ]
         },
@@ -206609,7 +206640,7 @@
         "The repair polynomial counts disjoint alternating cycles. Its least exponent is unbounded even at minimum degree five without separating triangles. The examples still have separating quadrilaterals. They do not bound the number of successive exchanges using intermediate matchings.",
         "A strict projective witness requires at least 40 points, rank at least twelve and nullity at least fourteen. Pairwise independence detects the fractional family even in projection. Disjoint supports of weights at most seven covering 20/21 of the positions exclude a gain in every dimension. At rank seven and length sixteen N≥43543. The two-basis minima at ranks seven and eight are 85291 and 390625.",
         "At degrees five and five or five and six a prescribed transfer can lie in a bad exterior class even when a transfer with identical contacts succeeds. A single deletion class can fail at both low neighbours. Bad classes containing transfers have at least 72 and 104 members respectively. Choosing a successful class without a catalogue remains open.",
-        "The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour. Matching extra units along alternating strings and testing isolated vertices and leaves confine positive refined charge to degrees seven through nine with at least one high neighbour. At least eight such terms are needed. Bounding their total is open."
+        "The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. Matching private fives and transferring charge along high edges gives a two-unit bound. At least twelve high vertices must contribute positively, and a positive leaf requires an edge between a seven and a vertex of higher degree. Bounding the total is open."
       ]
     },
     {
@@ -533504,6 +533535,49 @@
         "evidence_type": "exact_certificate"
       },
       {
+        "id": "SRC-COMB-FLOW-TEST",
+        "title": "High-edge transfers and the missing contraction on the eleven-rim",
+        "scope": "Generate sender and receiver links from adjacent matches, check 64 interval rankings on walks of length at most fourteen and exclude one spoke among 729 residual words by direct extension with a single error.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_kempe_flow.py",
+            "sha256": "d1f8f699ce9381c081e77caac656ebd71f4e00b6de440b958836c1b23f976b95",
+            "locator": "selections, senders, leaves, star, expose, spoke, sevens, receivers and higher"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_fringe.py",
+            "sha256": "2a81f8486146f1cb1915903707ef111dd5336d8af28dadda4c9ad60c49998a47",
+            "locator": "orbit, disks, grow, DRIVER and game"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_charge.py",
+            "sha256": "a4fa844b48a3e0cdf0ec3ad31432ab7a3b35259988284b54b3252a4cf522c4ef",
+            "locator": "disk and failures"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_adjacent.py",
+            "sha256": "5cdce7b738ee0a6cf5bab48c9ecc6cc04b59e738c09efca5e9f9714f022c88d7",
+            "locator": "index and signatures"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_ring_controls.py",
+            "sha256": "d6aed286434a13c0f174fd2eb2f0b078a649aba126242ccc172ba9d4d65e7575",
+            "locator": "ring_words, normalized, matchings and can_fill"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_rings.cpp",
+            "sha256": "59d4b7374c2d2bd1d770a88adf78514755adc7daa83b846a3218aa2823b40e81",
+            "locator": "Disk, Table, Ring, Fill and solve before main"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
         "id": "SRC-COMB-KEMPE-CUTS",
         "title": "Six planar triangulations and the two local contact tables",
         "scope": "Generate each trapped Kempe class from one seed, enumerate all sums by minimum length, solve both first-bit lifts and all second bits, verify every edge and count distinct planes. Check both local replacements and the initial disk and class.",
@@ -533765,11 +533839,16 @@
           },
           {
             "path": "combinatorics/KEMPE_FRINGE.md",
-            "sha256": "caa955ea4d2ed3445273836553523848b7ac66b23d3c76f503e815be4df3d9c1",
+            "sha256": "e9fac3ec62f29c5817e86e785a1b1a3e879c5afd18a0dfc09f948c9a84ca190b",
+            "locator": "Replay and remaining charge"
+          },
+          {
+            "path": "combinatorics/KEMPE_FLOW.md",
+            "sha256": "a8478ff0a0432b21a87ac47f7654a219a30a08fe1d5321cae374406c8b8e4e48",
             "locator": "Replay and remaining charge"
           }
         ],
-        "next_action": "Offset the unit contributions of degree-seven leaves and the remaining positive terms at degrees seven to nine using contraction weights on both sides of high edges. Target components containing sevens with two high neighbours.",
+        "next_action": "Use shared contraction weights along consecutive high edges to account for the remaining two units at sevens with two high neighbours. Test cycles of sevens and the interactions of several sources at a common receiver.",
         "assessment": "Prescribing the transfer fails at both edge types even with identical contacts. Prescribing one starting class and allowing both low neighbours can also fail. All three spheres have successful classes on the same edges."
       },
       {
@@ -855713,8 +855792,28 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_FRINGE.md",
-          "sha256": "caa955ea4d2ed3445273836553523848b7ac66b23d3c76f503e815be4df3d9c1",
+          "sha256": "e9fac3ec62f29c5817e86e785a1b1a3e879c5afd18a0dfc09f948c9a84ca190b",
           "locator": "Theorem (Isolated vertices and leaves)."
+        }
+      },
+      {
+        "id": "RULE-COMB-KEMPE-FLOW",
+        "premises": [
+          "SRC-COMB-FLOW-TEST",
+          "COMB-KEMPE-FRINGE",
+          "COMB-KEMPE-CHARGE",
+          "COMB-KEMPE-SINGLE",
+          "SRC-COMB-KEMPE-SEPARATORS",
+          "COMB-KEMPE-INTERVALS",
+          "COMB-PLANAR-INCIDENCES"
+        ],
+        "conclusion": "COMB-KEMPE-FLOW",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/KEMPE_FLOW.md",
+          "sha256": "a8478ff0a0432b21a87ac47f7654a219a30a08fe1d5321cae374406c8b8e4e48",
+          "locator": "Theorem (Transfers along high edges)."
         }
       },
       {
@@ -1451569,7 +1451668,7 @@
         },
         {
           "path": "combinatorics/KEMPE_FRINGE.md",
-          "sha256": "caa955ea4d2ed3445273836553523848b7ac66b23d3c76f503e815be4df3d9c1",
+          "sha256": "e9fac3ec62f29c5817e86e785a1b1a3e879c5afd18a0dfc09f948c9a84ca190b",
           "role": "evidence",
           "claims": [
             "COMB-KEMPE-FRINGE"
@@ -1451594,6 +1451693,55 @@
               "title": "Theorem (Isolated vertices and leaves).",
               "nodes": [
                 "COMB-KEMPE-FRINGE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_kempe_flow.py",
+          "sha256": "d1f8f699ce9381c081e77caac656ebd71f4e00b6de440b958836c1b23f976b95",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-COMB-FLOW-TEST",
+            "SRC-COMB-FRINGE-TEST",
+            "SRC-COMB-CHARGE-TEST",
+            "SRC-COMB-ADJACENT-TEST",
+            "SRC-COMB-KEMPE-RINGS"
+          ],
+          "gaps": [],
+          "explanation": "Generate sender and receiver links from adjacent matches, check 64 interval rankings on walks of length at most fourteen and exclude one spoke among 729 residual words by direct extension with a single error.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/KEMPE_FLOW.md",
+          "sha256": "a8478ff0a0432b21a87ac47f7654a219a30a08fe1d5321cae374406c8b8e4e48",
+          "role": "evidence",
+          "claims": [
+            "COMB-KEMPE-FLOW"
+          ],
+          "dependencies": [
+            "SRC-COMB-FLOW-TEST",
+            "COMB-KEMPE-FRINGE",
+            "COMB-KEMPE-CHARGE",
+            "COMB-KEMPE-SINGLE",
+            "SRC-COMB-KEMPE-SEPARATORS",
+            "COMB-KEMPE-INTERVALS",
+            "COMB-PLANAR-INCIDENCES"
+          ],
+          "gaps": [
+            "GAP-COMB-KEMPE-ADJACENT"
+          ],
+          "explanation": "Prove the two-unit bound by moving charge along high edges, with a contraction witness required on one eleven-rim.",
+          "statements": [
+            {
+              "locator": "Theorem (Transfers along high edges).",
+              "kind": "theorem",
+              "line": 19,
+              "title": "Theorem (Transfers along high edges).",
+              "nodes": [
+                "COMB-KEMPE-FLOW"
               ],
               "mapping_kind": "exact-statement"
             }

@@ -248,3 +248,7 @@ would suffice to offset the positive terms in (1) against deficits
 at other high vertices, possibly using the same contraction weight
 on both sides of each high edge. In particular, (1) still permits
 components having many sevens of degree two in \(H\).
+
+The [transfers along high edges](KEMPE_FLOW.md) lower the maximum
+contribution to two and remove positive leaves on edges between
+sevens from the resulting bound.

@@ -133770,7 +133770,7 @@ A strict projective witness requires at least 40 points, rank at least twelve an
 
 At degrees five and five or five and six a prescribed transfer can lie in a bad exterior class even when a transfer with identical contacts succeeds. A single deletion class can fail at both low neighbours. Bad classes containing transfers have at least 72 and 104 members respectively. Choosing a successful class without a catalogue remains open.
 
-The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour. Matching extra units along alternating strings and testing isolated vertices and leaves confine positive refined charge to degrees seven through nine with at least one high neighbour. At least eight such terms are needed. Bounding their total is open.
+The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. Matching private fives and transferring charge along high edges gives a two-unit bound. At least twelve high vertices must contribute positively, and a positive leaf requires an edge between a seven and a vertex of higher degree. Bounding the total is open.
 
 ### COMB-PETERSEN-52
 
@@ -136645,6 +136645,20 @@ The rank-four weights give a strict comparison at every positively charged verte
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal CPython and C++20 replay of the generated interval rankings with a written path lengthening and matching argument. Contributions within larger high components and at mixed degree edges remain open.
+
+### COMB-KEMPE-FLOW
+
+[Transferring charge along high edges](combinatorics/KEMPE_FLOW.md)
+
+**Exact scope:** In a least triangulated counterexample there is an integer charge of sum at least 24 on the high subgraph H. Each vertex contributes at most the minimum of two, its degree in H and twelve minus its full degree. A positive leaf requires an edge between a seven and a vertex of higher degree. At least twelve high vertices contribute positively and H has at least twelve edges.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal CPython and C++20 replay of interval rankings and the failed-spoke test with a written accounting argument for simultaneous transfers. The total on large components is open.
 
 ### COMB-PARITY-JOINS
 
