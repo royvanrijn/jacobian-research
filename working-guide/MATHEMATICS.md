@@ -90,6 +90,71 @@ Use a simpler certificate verifier when possible. It should check the claimed ma
 
 Describe verification precisely. An author's rerun is an internal replay. A separately performed replay checks reproducibility. An independent mathematical review examines whether the computation and proof establish the stated theorem. Record who performed each check and what was examined; none of these labels implies the others.
 
+## Choose the next lemma
+
+When an argument loses information, ask which bad cases still look like
+good ones after the reduction. Choose an intermediate statement that
+would distinguish them.
+
+Abhishek Saha's AI-assisted survey
+[Reciprocity, functoriality and the zeros of L-functions](https://drive.google.com/file/d/1nDNHbssd7UH2sUpFBiCtylaklH9fvTDu/view)
+(v3, 30 December 2026) illustrates three ways to do this. The code links
+point to the Lean arguments at `9924a353b78b`. See §1.1 for the scope of
+the survey and [our transfer note](../research/arithmetic/GLN_TRANSFER.md)
+for the hypotheses that remain conditional.
+
+**Keep all the witnesses in one construction.** In §5.1 (p. 14), a
+first descent gives a finite list of candidate forms. If each fails the
+required comparison, choose one prime witnessing each failure. Run the
+descent again over an auxiliary field with residue degree one at all those
+primes at once, so taking powers cannot erase any discrepancy. The traces
+in the second list would be orthogonal to every trace in the first,
+contradicting a positive mean pairing.
+When adapting this [descent argument](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Reciprocity/FontaineMazur/Automorphy/Descent/Main.lean#L101-L124),
+identify what makes the first list finite, what lets the second construction
+preserve the entire list of witnesses, and what forces the two outputs to
+overlap. Separate constructions could each leave a different candidate alive.
+
+**Vary the object to expose a local defect.** In §3.4 (p. 10), removing
+the Euler factor at \(p\) multiplies an entire function by a polynomial
+containing \(1-\alpha_p p^{-s}\). If \(1<|\alpha_p|<\sqrt p\), this
+forces a zero with \(0<\Re s<1/2\). Yet the [comparison argument](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/RankTwo/Automorphic/Primes/RiemannRamanujan.lean#L83-L122)
+places every zero in the right half-plane on \(\Re s=1/2\) after **any**
+finite deletion. A theorem about the original function alone would leave
+that extra zero unexplained. Which modification exposes the defect, and
+why does the comparison survive it?
+
+**Use the equality case.** In §2.3 (pp. 5–6), a recurrence subtracts
+multiplicities. Suppose a negative entry first occurs. Replacing the
+negative entries by zero strictly decreases a conserved quadratic form.
+Since the form takes nonnegative integer values and started at one, it
+must now vanish. Its [sum of squares decomposition](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Functoriality/SmallRank/LFunctions/DirichletSeriesPositivity/Gamma.lean#L561-L645)
+then forces equal weighted ranks, contradicting strict rank growth.
+For another recurrence, check both the discrete gap and what equality
+forces before using positivity this way.
+
+### Test the proposed lemma against the application
+
+- **Which test varies?** The [prime sum in §6.1](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L33187-L33197)
+  allows the error constant to depend on the representation. The
+  [conditional K3 argument](../research/arithmetic/K3_SHORT_INTERVALS.md#locating-the-atom-and-controlling-near-misses)
+  uses a separate estimate for each fixed moment, then counts exact hits
+  to control shrinking intervals on the circle. In the [threefold test](../research/foundations/extended-geometry/CM_NEWTON_SPLIT_TRACE_FOURIER_CRITERION.md#a-sufficient-cancellation-estimate-for-a-fixed-variety),
+  even for fixed \(m\), the additive character changes with each prime and
+  has frequency of order \(p^{1/6}\) in normalized coordinates. The missing
+  step is cancellation in the real part of the sum for each fixed \(m\ge1\).
+- **How many independent solutions?** For the [scalar criterion in §9.1](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L35784-L35790),
+  an order-\(r\) equation over \(\mathbf Z[X]\) needs \(r\) polynomial
+  solutions for every sufficiently large prime. Check independence over
+  \(\mathbf F_p[X^p]\) or exhibit a nonzero Wronskian. Multiplying one
+  solution by powers of \(X^p\) cannot increase that rank. For a
+  [Gaussian period](../research/arithmetic/GLN_TRANSFER.md#other-possible-transfers)
+  over a number field, identify the minimal system. The [regularity argument](../research/moments/vanishing/GAUSSIAN_G_FUNCTIONS_AND_GLOBAL_REGULAR_CORE.md#2-classical-imports-and-the-density-convention)
+  gives nilpotent \(p\)-curvature on a density-one set. The [system criterion](https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean#L35722-L35747)
+  asks for vanishing at every sufficiently large rational prime. Can we
+  construct a polynomial solution matrix with nonzero determinant modulo
+  each prime ideal outside a finite set?
+
 ## When to extend a search
 
 Before raising a degree cap, expansion order, precision, or search range,
