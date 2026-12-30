@@ -38,6 +38,10 @@ numbers of elementary blocks. At ranks sixteen and twenty
 [every closure preserves the Conway polynomial](CONWAY_FILLINGS.md)
 of the corresponding closure of two straight strands. At sixteen
 [three pairs of partitions remain](RANK_SIXTEEN.md).
+For the dimensions of \(Y_2\) their [ordinary lifts](MIXED_SPECIALS.md)
+are restricted to five forms per pair, including a
+[formal all-short model](ALL_SHORT.md#formal-models-for-every-allowed-gap)
+with a contracting deformation.
 
 **Pairing obstructions.** In (3), \(4\mid R_T\), \(R_T\ge 8\), and at least
 three special components are necessary. Under reflection doubling a positive

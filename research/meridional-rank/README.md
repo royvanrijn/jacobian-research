@@ -105,6 +105,13 @@ Knot-group representations, branched-cover bounds and explicit sharp families.
 | Link Floer dimensions, neighboring knot genera and Thurston norm | Internal result | proved | [Source](../jones-unknot/FLOER_NEIGHBORS.md) |
 | All oriented closures preserve the Conway polynomial through rank twenty | Internal result | proved | [Source](../jones-unknot/CONWAY_FILLINGS.md) |
 | Projected torsion and a matching of all elementary starts | Internal result | proved | [Source](../jones-unknot/SHORT_SPECIALS.md) |
+| Splitting number and first maps in the all-short case | Internal result | proved | [Source](../jones-unknot/ALL_SHORT.md) |
+| Contracting formal models for every all-short placement | Internal result | proved | [Source](../jones-unknot/ALL_SHORT.md) |
+| Ordinary forms for all three partitions with the dimensions of Y₂ | Internal result | proved | [Source](../jones-unknot/MIXED_SPECIALS.md) |
+| Both one-crossing knots need at least two proper rational replacements | Internal result | proved | [Source](../jones-unknot/MIXED_SPECIALS.md) |
+| A reduced Khovanov rank bound for wrapping-two satellites | Internal result | proved | [Source](../jones-unknot/GENUS_ONE_BAND.md) |
+| Unknotting and tunnel number of the genus-one neighbor | Internal result | proved | [Source](../jones-unknot/GENUS_ONE_BAND.md) |
+| Maximal tau and graded odd twists at nonzero Floer slope | Internal result | proved | [Source](../jones-unknot/FLOER_SLOPE.md) |
 | Homology obstruction to unknot bands in the EKT families | Internal result | proved | [Source](../jones-unknot/EKT_BAND_HOMOLOGY.md) |
 | Independent four-bridge benchmark for the interleaved plat | Internal result | proved | [Source](INTERLEAVED_PLAT_GENERATION_TARGET.md) |
 | The EKT clasp with two unknot numerators reduces to an input banding | Internal result | proved | [Source](../jones-unknot/EKT_BAND_HOMOLOGY.md) |

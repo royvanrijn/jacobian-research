@@ -28,6 +28,11 @@ of the reduced special components, so \(R_T=2\sum_i n_i\).
   branch link is an unknot. The other has determinant one and zero
   quadratic Conway coefficient. Through rank twenty the [link Floer
   argument](BRANCH_FLOER.md) forces both components to be unknots.
+  At ranks sixteen and twenty neither one-crossing neighbor can be a
+  [wrapping-two satellite](GENUS_ONE_BAND.md). For nonzero Floer
+  slope the smaller-rank side has [maximal knot Floer concordance
+  invariant in every positive odd twist](FLOER_SLOPE.md) after mirroring
+  to place that side at positive twists.
 * The [Floer bound](#a-floer-bound-at-every-watson-rank) applies at
   every rank. The [graded obstruction](GRADED_WATSON.md) excludes
   the full formal complexes \(Y_n\) for all \(n\ge2\).

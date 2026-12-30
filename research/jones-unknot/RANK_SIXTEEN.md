@@ -23,6 +23,14 @@ No existence assertion is made for any entry.
 | \(2+1+1\) | \(1+1+1+1\) | 1 | 2 |
 | \(1+1+1+1\) | \(1+1+1+1\) | positive odd | \(1\) or \(b+1\) |
 
+For \(b=1,k=2\), the dimensions of \(Y_2\), the
+[ordinary complex](MIXED_SPECIALS.md) must have one of five forms
+for each row of this table, with a free grading parameter in the
+standard form. Both neighboring knots require at least two proper
+rational replacements to unknot. In the all-short case there is
+also a [spectral sequence test and formal model](ALL_SHORT.md)
+for every \(b,k\) shown.
+
 By [balance](ZERO_WATSON_EULER.md#a-knot-filling-restricts-cancellations)
 the \(n_i\) on each homological parity sum to four. A side consisting
 of \(4\) leaves only \(2+2\) on the other side. Indeed two components

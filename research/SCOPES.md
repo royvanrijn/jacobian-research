@@ -70516,6 +70516,104 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof by recovering the cap subspace from the reduced cone and filtering by reverse order. No special length divisibility hypothesis.
 
+### JONES-ALL-SHORT-SPLITTING
+
+[Splitting number and first maps in the all-short case](jones-unknot/ALL_SHORT.md)
+
+**Exact scope:** At Watson rank sixteen with vanishing integer Euler polynomial and all special lengths two, the first-page maps on the left ends are forced. For k=1 Batson–Seed collapses at page two. For k=b+1 the splitting number of the straight link is at least b+1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof by normalizing the s paths, matching the scalar and ordinary maps and counting cancellations with two exceptional positions.
+
+### JONES-ALL-SHORT-MODELS
+
+[Contracting formal models for every all-short placement](jones-unknot/ALL_SHORT.md)
+
+**Exact scope:** For every positive odd b and k in {1,b+1} a formal rank-sixteen complex with eight length-two specials, zero Euler polynomial and meridional tower admits a deformation with the required curvature contracting all extra summands. This includes the graded dimensions of Y₂ and does not give a tangle.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal direct construction over the two-vertex quiver. No geometric realization or completeness of the formal tests is asserted.
+
+### JONES-Y2-ORDINARY-LIFTS
+
+[Ordinary forms for all three partitions with the dimensions of Y₂](jones-unknot/MIXED_SPECIALS.md)
+
+**Exact scope:** At positive Watson rank with zero integer Euler polynomial and the stable dimensions of Y₂, long specials can start only at (1,0) or (1,1) in the translated coordinates. For each of zero, one or two longs the ordinary minimal complex has a standard form with unspecified degree of U or one of four single-arrow replacements up to shifts, reflection and graded isomorphism.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Python 3.12.3 and z3-solver 5.5.0.0 replay. The full curved square tests reject two placements and all supports outside the stated lists, with fifteen positive controls. No independent solver certificate. The forms are necessary only.
+
+### JONES-Y2-NEIGHBOR-TORSION
+
+[Both one-crossing knots need at least two proper rational replacements](jones-unknot/MIXED_SPECIALS.md)
+
+**Exact scope:** With the stable dimensions of Y₂ both one-crossing neighbors have eight reduced Bar–Natan torsion summands over F₂[G]. The two counts of exponent-two summands are four and four or three and four, with all others of exponent one. Both proper rational unknotting numbers are at least two.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal calculation from the ordinary forms, using the two directions of the crossing cone. The ordinary forms rely on the finite support test.
+
+### JONES-WRAPPING-TWO-SATELLITES
+
+[A reduced Khovanov rank bound for wrapping-two satellites](jones-unknot/GENUS_ONE_BAND.md)
+
+**Exact scope:** For wrapping-two satellite patterns on a nontrivial companion of reduced mod-two Khovanov rank d, the satellite rank is at least 4d²−3 for winding zero or 2d²−1 for winding of absolute value two. With trivial Alexander polynomial these bounds give at least 33 and 241 respectively.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof by the double tangle and the cap deformation equation. Includes the case with only vertical curves on the pattern side.
+
+### JONES-NEIGHBOR-TUNNEL-NUMBER
+
+[Unknotting and tunnel number of the genus-one neighbor](jones-unknot/GENUS_ONE_BAND.md)
+
+**Exact scope:** Any genus-one knot of determinant one and reduced mod-two Khovanov rank below 33 has unknotting number and tunnel number at least two. At positive Watson ranks through twenty with zero Euler polynomial this applies to the genus-one neighbor, and neither one-crossing knot can be a wrapping-two satellite.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument using the genus-one classifications and a meridional disk in the two-bridge pattern. Other wrapping numbers remain possible.
+
+### JONES-NONZERO-FLOER-TWISTS
+
+[Maximal tau and graded odd twists at nonzero Floer slope](jones-unknot/FLOER_SLOPE.md)
+
+**Exact scope:** For N=16 with zero Watson Euler polynomial, two unknotted components and nonzero Floer slope, mirror to put the smaller rank at K₁. Then E=−1 and τ=g₄=g=p+1 at every K_{2p+1} for p≥0. For p≥2 the knot Floer dimensions are (2) and Υ(1)=−p. This applies at Watson ranks 16 and 20 with nonzero Floer slope.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof using the tangle twist triangle, the Wang inequality at large twists and concordance bounds back to the first twist. The even level D and existence of this slope are unresolved.
+
 ### JONES-EKT-BAND-EXCLUSION
 
 [Homology obstruction to unknot bands in the EKT families](jones-unknot/EKT_BAND_HOMOLOGY.md)
@@ -71010,7 +71108,7 @@ Tracked obligations from the catalogue:
 | MRC-UNIFORM-THREADED-CURL-DIAGRAM-TRANSFER | claim | proved / partial | For everyb>=5, exactsourceRII contracts produce the indexedladder, twofinitecells performq²RIIIandqRI forq=b-5, andaninductivefourportendpointbinding gives orientedlinkisotopy closure(Qprime_b P_b)=closure(R sigma4^(2q)). All56Uports andK/Cidentitiesarefixed. Thisisawrittenallb induction, notinferencefromboundedcontrols. | [meridional-rank/representations/UNBOUNDED_PRIME_AUGMENTATION_GAP_FAMILIES.md](meridional-rank/representations/UNBOUNDED_PRIME_AUGMENTATION_GAP_FAMILIES.md): Uniform diagram lemma and Sections2-4; [../results/prime-knot-augmentation-gaps/geometry.tex](../results/prime-knot-augmentation-gaps/geometry.tex): lem:isotopy; [../results/prime-knot-augmentation-gaps/diagram-isotopy.tex](../results/prime-knot-augmentation-gaps/diagram-isotopy.tex): The ladder slides, cap and marked insertion-band induction |
 | GAP-JONES-STRONG-INVERSION-REALIZATION | gap | open / partial | Does a nontrivial strongly invertible J with Δ″_J(1)=0 have a relative Watson Euler polynomial S equal up to a signed monomial to (1+t+t²)(1−(−t)^d)/(1+t), with d the absolute value of S(−1)? This includes S=0. | [jones-unknot/STRONG_INVERSION_JONES.md](jones-unknot/STRONG_INVERSION_JONES.md): Remaining question |
 | GAP-JONES-UNKNOTTING-NUMBER-ONE | gap | open / partial | There exists a knot with unknotting number exactly one and Jones polynomial 1. | [jones-unknot/EKT_BAND_HOMOLOGY.md](jones-unknot/EKT_BAND_HOMOLOGY.md): From an oriented band to a Jones counterexample |
-| GAP-JONES-ZERO-WATSON-EULER | gap | open / partial | Can a strong inversion have positive Watson rank over F₂ and zero integer graded Euler polynomial? This is equivalent to the unknotting-number-one Jones counterexample problem. At ranks sixteen and twenty both straight components are unknots and every closure has the Conway polynomial obtained by substituting straight strands. At sixteen only three partition pairs remain, all with at least four length-two specials. If all lengths are divisible by four the rank is at least 24. | [jones-unknot/ZERO_WATSON_EULER.md](jones-unknot/ZERO_WATSON_EULER.md): What remains open; [jones-unknot/GEOMETRIC_SPLITTING.md](jones-unknot/GEOMETRIC_SPLITTING.md): Remaining geometric question; [jones-unknot/WATSON_ENDPOINTS.md](jones-unknot/WATSON_ENDPOINTS.md): Remaining realization problem; [jones-unknot/GRADED_WATSON.md](jones-unknot/GRADED_WATSON.md): Scope of the exclusion; [jones-unknot/Y2_TANGLES.md](jones-unknot/Y2_TANGLES.md): Replay and scope; [jones-unknot/BAND_FLOER.md](jones-unknot/BAND_FLOER.md): Cancellations by diagonal; [jones-unknot/FILLING_TRIANGLES.md](jones-unknot/FILLING_TRIANGLES.md): Bounds and divisibility; [jones-unknot/WRAPPING_TWO.md](jones-unknot/WRAPPING_TWO.md): Descent; [jones-unknot/RANK_SIXTEEN.md](jones-unknot/RANK_SIXTEEN.md): Two diagonals and the matching of all starts, opening table; [jones-unknot/HFL_SQUARES.md](jones-unknot/HFL_SQUARES.md): Eight squares; [jones-unknot/BRANCH_FLOER.md](jones-unknot/BRANCH_FLOER.md): The sparse cases; [jones-unknot/FLOER_NEIGHBORS.md](jones-unknot/FLOER_NEIGHBORS.md): Orientation and knot gradings; [jones-unknot/CONWAY_FILLINGS.md](jones-unknot/CONWAY_FILLINGS.md): Arbitrary complements; [jones-unknot/SHORT_SPECIALS.md](jones-unknot/SHORT_SPECIALS.md): A perfect matching for two unknotted components |
+| GAP-JONES-ZERO-WATSON-EULER | gap | open / partial | Can a strong inversion have positive Watson rank over F₂ and zero integer graded Euler polynomial? This is equivalent to the unknotting-number-one Jones counterexample problem. At ranks sixteen and twenty both straight components are unknots and neither one-crossing knot is a wrapping-two satellite. At sixteen the dimensions of Y₂ allow only five ordinary forms per partition pair, up to reflection and the stated grading choices. An all-short contracting model is formal. Geometric realization remains open. | [jones-unknot/ZERO_WATSON_EULER.md](jones-unknot/ZERO_WATSON_EULER.md): What remains open; [jones-unknot/GEOMETRIC_SPLITTING.md](jones-unknot/GEOMETRIC_SPLITTING.md): Remaining geometric question; [jones-unknot/WATSON_ENDPOINTS.md](jones-unknot/WATSON_ENDPOINTS.md): Remaining realization problem; [jones-unknot/GRADED_WATSON.md](jones-unknot/GRADED_WATSON.md): Scope of the exclusion; [jones-unknot/Y2_TANGLES.md](jones-unknot/Y2_TANGLES.md): Replay and scope; [jones-unknot/BAND_FLOER.md](jones-unknot/BAND_FLOER.md): Cancellations by diagonal; [jones-unknot/FILLING_TRIANGLES.md](jones-unknot/FILLING_TRIANGLES.md): Bounds and divisibility; [jones-unknot/WRAPPING_TWO.md](jones-unknot/WRAPPING_TWO.md): Descent; [jones-unknot/RANK_SIXTEEN.md](jones-unknot/RANK_SIXTEEN.md): Two diagonals and the matching of all starts, opening table; [jones-unknot/HFL_SQUARES.md](jones-unknot/HFL_SQUARES.md): Eight squares; [jones-unknot/BRANCH_FLOER.md](jones-unknot/BRANCH_FLOER.md): The sparse cases; [jones-unknot/FLOER_NEIGHBORS.md](jones-unknot/FLOER_NEIGHBORS.md): Orientation and knot gradings; [jones-unknot/CONWAY_FILLINGS.md](jones-unknot/CONWAY_FILLINGS.md): Arbitrary complements; [jones-unknot/SHORT_SPECIALS.md](jones-unknot/SHORT_SPECIALS.md): A perfect matching for two unknotted components; [jones-unknot/GENUS_ONE_BAND.md](jones-unknot/GENUS_ONE_BAND.md): Consequences for trivial Alexander polynomial; [jones-unknot/FLOER_SLOPE.md](jones-unknot/FLOER_SLOPE.md): Returning to the first twist; [jones-unknot/ALL_SHORT.md](jones-unknot/ALL_SHORT.md): Formal models for every allowed gap; [jones-unknot/MIXED_SPECIALS.md](jones-unknot/MIXED_SPECIALS.md): The forms and Torsion in both neighboring knots |
 | MRC-T4522-EVEN-CONE-MERIDIONAL-GENERATING-NUMBER-FOUR | claim | proved / partial | For K=T(4,5;2,2) and every even n≥2, the least number of meridians generating Gamma_n is exactly four. | [meridional-rank/representations/THREE_MERIDIAN_FRONTIER_AUDIT.md](meridional-rank/representations/THREE_MERIDIAN_FRONTIER_AUDIT.md): A direct certificate on the literal braid, consequences of (T7) for Gamma_2 and all even n |
 | MRC-T4522-TRIVIAL-TANGLE-DECK-SPLITTING-GENUS-THREE | claim | proved / partial | For K=T(4,5;2,2), among Heegaard splittings of the double branched cover preserved on both sides by the actual deck involution and descending to trivial tangles, the minimum genus is three. | [meridional-rank/representations/THREE_MERIDIAN_FRONTIER_AUDIT.md](meridional-rank/representations/THREE_MERIDIAN_FRONTIER_AUDIT.md): A direct certificate on the literal braid, genus-three lift of the four-bridge sphere and exclusion of smaller genus |
 | MRC-RANK-TWO-AFFINE-EQUIVALENCE-THM-EQUIVALENCE | claim | proved / partial | In the exact notation/hypotheses of meridional-rank/representations/RANK_TWO_AFFINE_EQUIVALENCE.tex: For the fixed onto $S_3$ colouring and $k\ge2$, the original rank-two-form transitive affine certificate in dimension $k$ exists if and only if $h\ge k-1$. Every such transitive image is the full affine group with linear parts fixing $R$ pointwise and inducing $S_3$ on $V/R$; its order is \[ 24\,8^{k-2}. \] For maximal dimension $k=h+1$, the original bound is $h+2=\ell$. | [meridional-rank/representations/RANK_TWO_AFFINE_EQUIVALENCE.tex](meridional-rank/representations/RANK_TWO_AFFINE_EQUIVALENCE.tex): thm:equivalence;line228 |
