@@ -70261,6 +70261,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal replay with Python 3.12.3 and SymPy 1.14.0 of the image, jet and congruence checkers. Internal argument review of the exceptional layers, the mixed-characteristic lift and the product step. The all-depth inductions are written proofs. Uses the earlier specialized kernel and finite reflection group inputs.
 
+### JONES-FOUR-BRAID-SALTER
+
+[Infinite index in Salter’s four-strand central quotients](jones-unknot/FOUR_BRAID_SALTER.md)
+
+**Exact scope:** In both of Salter’s four-strand targets the centre lies in the braid image. The matrices B^(−48j) D_* B^(48j) for 0≤j≤3 generate a free group of rank four embedding modulo the centre with trivial intersection with the braid image. Order ten detects all four and order eighteen detects the first two. For D_* and M_* separately all integral powers have distinct left and right cosets, and even nonnegative powers have distinct double cosets. No generic faithfulness is assumed.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal replay with Python 3.12.3 and SymPy 1.14.0. The checker verifies the target conventions, lift identities, exceptional reflection, specializations and trace formulas. The argument uses Dlugie’s Theorem 1.3 and a direct disk action. The index statement is independent of the congruence theorem.
+
+### JONES-FOUR-BRAID-FREE-APPROXIMATION
+
+[Free braid subgroups matching all words in finite congruences and integral Taylor coefficients](jones-unknot/FOUR_BRAID_SALTER.md)
+
+**Exact scope:** For every finite list of finite-index Laurent ideals and every r≥1, the rank-four subgroup from the Salter theorem admits an injective homomorphism to M([K,[K,K]]) agreeing on every word modulo those ideals and (t−1)^r. The same braids work for reduced and unreduced Burau. The approximating subgroup may depend on the tests.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal replay with Python 3.12.3 and SymPy 1.14.0. The image, jet and congruence checkers and the new eigenrow and cross term controls passed. The integral jet induction and freeness of the approximants are written arguments.
+
 ### JONES-FOUR-BRAID-SPAN-SIX
 
 [Detection through plane span six at folded trace minus fourteen](jones-unknot/FOUR_BRAID_SPAN_SIX.md)

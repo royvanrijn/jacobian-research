@@ -99138,6 +99138,42 @@
           "graph_scope_note": "For every finite list of finite commutative quotients of ℤ[t,t⁻¹], a single word in [K,[K,K]] matches D_* = M_* L₀⁻¹, although D_* is outside the reduced Burau image of B₄. Both the four-strand image and its folding-kernel subgroup are nonclosed for reduced and unreduced Burau. In the reduced representation the entire matched-fold sign family D_R passes all finite congruences, and for determinant-one Laurent isometries tests at residue orders ord(−t)≥5 can be discarded."
         },
         {
+          "id": "JONES-FOUR-BRAID-SALTER",
+          "title": "Infinite index in Salter’s four-strand central quotients",
+          "state": "proved",
+          "scope": "In both of Salter’s four-strand targets the centre lies in the braid image. The matrices B^(−48j) D_* B^(48j) for 0≤j≤3 generate a free group of rank four embedding modulo the centre with trivial intersection with the braid image. Order ten detects all four and order eighteen detects the first two. For D_* and M_* separately all integral powers have distinct left and right cosets, and even nonnegative powers have distinct double cosets. No generic faithfulness is assumed.",
+          "canonical_source": "jones-unknot/FOUR_BRAID_SALTER.md",
+          "checker": "jones-unknot/verify_four_braid_salter.py",
+          "artifact_hash": "sha256:ca794ba6178c332d1bc044ca16dfa2e782fb93ac04a9a238b8eb27c14e1f2098",
+          "evidence": [],
+          "proof_type": "written proof with symbolic controls",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal replay with Python 3.12.3 and SymPy 1.14.0. The checker verifies the target conventions, lift identities, exceptional reflection, specializations and trace formulas. The argument uses Dlugie’s Theorem 1.3 and a direct disk action. The index statement is independent of the congruence theorem.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "In both of Salter’s four-strand targets the centre lies in the braid image. The matrices B^(−48j) D_* B^(48j) for 0≤j≤3 generate a free group of rank four embedding modulo the centre with trivial intersection with the braid image. Order ten detects all four and order eighteen detects the first two. For D_* and M_* separately all integral powers have distinct left and right cosets, and even nonnegative powers have distinct double cosets. No generic faithfulness is assumed."
+        },
+        {
+          "id": "JONES-FOUR-BRAID-FREE-APPROXIMATION",
+          "title": "Free braid subgroups matching all words in finite congruences and integral Taylor coefficients",
+          "state": "proved",
+          "scope": "For every finite list of finite-index Laurent ideals and every r≥1, the rank-four subgroup from the Salter theorem admits an injective homomorphism to M([K,[K,K]]) agreeing on every word modulo those ideals and (t−1)^r. The same braids work for reduced and unreduced Burau. The approximating subgroup may depend on the tests.",
+          "canonical_source": "jones-unknot/FOUR_BRAID_SALTER.md",
+          "checker": "jones-unknot/verify_four_braid_salter.py",
+          "artifact_hash": "sha256:ca794ba6178c332d1bc044ca16dfa2e782fb93ac04a9a238b8eb27c14e1f2098",
+          "evidence": [],
+          "proof_type": "written proof with symbolic controls",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal replay with Python 3.12.3 and SymPy 1.14.0. The image, jet and congruence checkers and the new eigenrow and cross term controls passed. The integral jet induction and freeness of the approximants are written arguments.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For every finite list of finite-index Laurent ideals and every r≥1, the rank-four subgroup from the Salter theorem admits an injective homomorphism to M([K,[K,K]]) agreeing on every word modulo those ideals and (t−1)^r. The same braids work for reduced and unreduced Burau. The approximating subgroup may depend on the tests."
+        },
+        {
           "id": "JONES-FOUR-BRAID-SPAN-SIX",
           "title": "Detection through plane span six at folded trace minus fourteen",
           "state": "proved",
@@ -397783,6 +397819,33 @@
             "path": "jones-unknot/verify_four_braid_bands.py",
             "sha256": "98198d64427544849cb3693797f2d7b59d2dbcbdd89a577faef929013b0c8692",
             "locator": "A, B, C, I and t"
+          }
+        ]
+      },
+      {
+        "id": "JONES-SALTER-IDENTITIES",
+        "kind": "source",
+        "title": "Integral Burau lifts, folded disk coordinates and limiting projections",
+        "scope": "The two four-dimensional form conventions, lift denominator, central scalar residues, sign reflection, folded lifts at orders ten and eighteen, determinant-one trace and coordinate identities, extremal eigenrows of x and nonzero cross terms.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/verify_four_braid_salter.py",
+            "sha256": "ca794ba6178c332d1bc044ca16dfa2e782fb93ac04a9a238b8eb27c14e1f2098",
+            "locator": "check_targets, check_reflection, check_disk and check_limits"
+          },
+          {
+            "path": "jones-unknot/verify_four_braid_image.py",
+            "sha256": "cbcb1db34574009bde393d34a3fad3e44aad701550a88ce86c2da4053ff94119",
+            "locator": "Definitions of F, G, S, V, Y, Z, delta, x and remainder"
+          },
+          {
+            "path": "jones-unknot/verify_four_braid_bands.py",
+            "sha256": "98198d64427544849cb3693797f2d7b59d2dbcbdd89a577faef929013b0c8692",
+            "locator": "A, B, C, I, t and equal"
           }
         ]
       },
@@ -726819,8 +726882,39 @@
         "status": "proved",
         "proof": {
           "path": "jones-unknot/FOUR_BRAID_CONGRUENCE.md",
-          "sha256": "6638f5f80bcbd344be018595d02740f3bdb02f236bb14f35172dec0fbe7283b1",
+          "sha256": "eef33b06f5619ffe4ff5aff38290788709e1fbff0262dcbfb7742b758b168f9a",
           "locator": "A sufficient condition for congruence approximation through Passing to unreduced Burau, with the opening nonmembership argument"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-FOUR-BRAID-SALTER",
+        "premises": [
+          "JONES-BURAU-SPECIALIZED-KERNEL",
+          "JONES-SALTER-IDENTITIES"
+        ],
+        "conclusion": "JONES-FOUR-BRAID-SALTER",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/FOUR_BRAID_SALTER.md",
+          "sha256": "4c257a9cb32c6b6c8f7fd533ad99b58a0ded16ca23f4039f3b1aeddd011c47fd",
+          "locator": "Theorem 1, The two conventions and the integral lift through Powers and double cosets"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-FOUR-BRAID-FREE-APPROXIMATION",
+        "premises": [
+          "JONES-FOUR-BRAID-SALTER",
+          "JONES-FOUR-BRAID-CONGRUENCE",
+          "JONES-SALTER-IDENTITIES"
+        ],
+        "conclusion": "JONES-FOUR-BRAID-FREE-APPROXIMATION",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/FOUR_BRAID_SALTER.md",
+          "sha256": "4c257a9cb32c6b6c8f7fd533ad99b58a0ded16ca23f4039f3b1aeddd011c47fd",
+          "locator": "Theorem 2, Simultaneous approximation with integral Taylor coefficients and Making the approximating matrices free"
         },
         "dependency_coverage": "partial"
       },
@@ -957982,10 +958076,18 @@
               "nodes": [
                 "JONES-FOUR-BRAID-ARC-RIGIDITY"
               ]
+            },
+            {
+              "path": "jones-unknot/FOUR_BRAID_SALTER.md",
+              "locator": "Opening comparison with the faithfulness hypothesis of Lee",
+              "role": "context",
+              "nodes": [
+                "JONES-FOUR-BRAID-SALTER"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read the generic Main Theorem and the signed disk argument in §§2–4. The joining-arc parity implication is supplied locally. Generic faithfulness is an imported preprint theorem."
+          "verification_basis": "Read the generic Main Theorem and the signed disk argument in §§2–4. The joining-arc parity implication is supplied locally. Generic faithfulness is an imported preprint theorem. For the Salter result this is only a comparison with an alternative implication."
         },
         {
           "id": "REF-JONES-BELL-MARGALIT",
@@ -958015,9 +958117,11 @@
           "id": "REF-JONES-LEE-BURAU-IMAGE",
           "title": "Salter's question on the image of the Burau representation of B₄",
           "title_status": "source_title",
-          "citation": "Donsung Lee, arXiv:2412.11853v2, Theorem 1.2 and proof, pp. 16–17.",
+          "citation": "Donsung Lee, arXiv:2412.11853v2, Theorems 1.1 and 1.2, Definition 2.1, Question 2.2 and proof of Theorem 1.2, pp. 1–5, 16–17.",
           "urls": [
-            "https://arxiv.org/pdf/2412.11853v2#page=16"
+            "https://arxiv.org/pdf/2412.11853v2#page=16",
+            "https://arxiv.org/pdf/2412.11853v2#page=3",
+            "https://arxiv.org/pdf/2412.11853v2#page=4"
           ],
           "local_sources": [],
           "identifiers": {},
@@ -958030,20 +958134,30 @@
               "nodes": [
                 "JONES-FOUR-BRAID-TRACE-MINUS-FOURTEEN-ORBIT"
               ]
+            },
+            {
+              "path": "jones-unknot/FOUR_BRAID_SALTER.md",
+              "locator": "Opening comparison and The two conventions and the integral lift",
+              "role": "context",
+              "nodes": [
+                "JONES-FOUR-BRAID-SALTER"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read the faithfulness hypothesis and the sign involution construction for the reduced Burau centralizer. The example at trace minus fourteen is proved directly here."
+          "verification_basis": "Read the faithfulness hypothesis and the sign involution construction for the reduced Burau centralizer. The example at trace minus fourteen is proved directly here. Checked the hypothesis of Theorem 1.1 and the transposed block and bar convention of Definition 2.1 against Salter."
         },
         {
           "id": "REF-JONES-DLUGIE-BURAU",
           "title": "The Burau representation and shapes of polyhedra",
           "title_status": "source_title",
-          "citation": "Ethan Dlugie, arXiv:2210.06561, Corollary 1.2, Theorem 1.3, §§3–5.1 and Remark 5.3.",
+          "citation": "Ethan Dlugie, arXiv:2210.06561v2, Corollary 1.2, Theorem 1.3, §§3–5.2 and Remark 5.3.",
           "urls": [
             "https://arxiv.org/pdf/2210.06561#page=2",
             "https://arxiv.org/pdf/2210.06561#page=9",
-            "https://arxiv.org/pdf/2210.06561#page=10"
+            "https://arxiv.org/pdf/2210.06561#page=10",
+            "https://arxiv.org/pdf/2210.06561#page=13",
+            "https://arxiv.org/pdf/2210.06561#page=14"
           ],
           "local_sources": [],
           "identifiers": {},
@@ -958057,10 +958171,43 @@
                 "JONES-BURAU-SPECIALIZED-KERNEL",
                 "JONES-BURAU-DISCRETE-MONODROMY"
               ]
+            },
+            {
+              "path": "jones-unknot/FOUR_BRAID_SALTER.md",
+              "locator": "Two projective comparisons, The rotations generate a free product",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-BURAU-SPECIALIZED-KERNEL",
+                "JONES-FOUR-BRAID-SALTER"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read the generator convention at Lemma 3.2 and monodromy comparison, kernel table for n=4, collision argument and distinguished fifth point at order ten."
+          "verification_basis": "Read the generator convention at Lemma 3.2 and monodromy comparison, kernel table for n=4, collision argument and distinguished fifth point at order ten. Checked the two rows at 10 and 18, the collision angles in §5.1 and the scope of the correction in §5.2."
+        },
+        {
+          "id": "REF-JONES-FUNAR-KOHNO",
+          "title": "On Burau representations at roots of unity",
+          "title_status": "source_title",
+          "citation": "Louis Funar and Toshitake Kohno, arXiv:0907.0568v4, Definition 3.1, Lemma 3.1 and Proposition 3.4, pp. 11–14.",
+          "urls": [
+            "https://arxiv.org/pdf/0907.0568#page=11"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/FOUR_BRAID_SALTER.md",
+              "locator": "The rotations generate a free product",
+              "role": "context",
+              "nodes": [
+                "JONES-FOUR-BRAID-SALTER"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the projective squared generators and the even-order triangle. The free product for the two conjugate rotations is proved directly."
         },
         {
           "id": "REF-JONES-THURSTON-POLYHEDRA",
@@ -958163,7 +958310,7 @@
           "id": "REF-JONES-SALTER-DENSITY",
           "title": "Linear-central filtrations and the image of the Burau representation",
           "title_status": "source_title",
-          "citation": "Nick Salter, Theorem A and Corollary B, 15 May 2020 version, pp. 1–2.",
+          "citation": "Nick Salter, author version of 15 May 2020, Question 1.1, Theorem A, Corollary B and Definitions 2.1, 2.3, 2.5, pp. 1–6.",
           "urls": [
             "https://nsalter.science.nd.edu/research/burauapprox.pdf"
           ],
@@ -958178,10 +958325,19 @@
               "nodes": [
                 "JONES-FOUR-BRAID-CONGRUENCE"
               ]
+            },
+            {
+              "path": "jones-unknot/FOUR_BRAID_SALTER.md",
+              "locator": "The two conventions and the integral lift, The centres and Simultaneous approximation with integral Taylor coefficients",
+              "role": "context",
+              "nodes": [
+                "JONES-FOUR-BRAID-SALTER",
+                "JONES-FOUR-BRAID-FREE-APPROXIMATION"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read the two density statements for n≥5 and the definition of the s-adic filtration. The comparison does not imply the four-strand finite-congruence theorem."
+          "verification_basis": "Read the two density statements for n≥5 and the definition of the s-adic filtration. The comparison does not imply the four-strand finite-congruence theorem. Checked Question 1.1 and the precise permutation, fixed vector, form and restriction conditions in Definitions 2.1, 2.3 and 2.5."
         },
         {
           "id": "REF-JONES-KORZUN-LANINA-SLEPTSOV",
@@ -1055591,6 +1055747,53 @@
               "locator": "What changes in a single interval, (4), (7) and (16)"
             }
           ]
+        },
+        {
+          "id": "ANT-JONES-SALTER-FOUR",
+          "title": "Four-strand nonsurjectivity and the stronger index and approximation claims",
+          "nodes": [
+            "JONES-FOUR-BRAID-SALTER",
+            "JONES-FOUR-BRAID-FREE-APPROXIMATION"
+          ],
+          "relation": "comparison_only",
+          "references": [
+            {
+              "paper_id": "REF-JONES-SALTER-DENSITY",
+              "locator": "Question 1.1 and Definition 2.5",
+              "statement": "The two quotient maps use the centre of each target and the reduced restriction image."
+            },
+            {
+              "paper_id": "REF-JONES-LEE-BURAU-IMAGE",
+              "locator": "Theorems 1.1 and 1.2",
+              "statement": "Faithfulness implies counterexamples in the four-strand targets."
+            },
+            {
+              "paper_id": "REF-JONES-BHARATHRAM-BIRMAN-BRENDLE",
+              "locator": "Main Theorem, v2",
+              "statement": "The preprint states four-strand faithfulness."
+            },
+            {
+              "paper_id": "REF-JONES-DLUGIE-BURAU",
+              "locator": "Theorem 1.3, §5.1 and Remark 5.3",
+              "statement": "The two linear kernels permit a projective fold at orders ten and eighteen."
+            },
+            {
+              "paper_id": "REF-JONES-FUNAR-KOHNO",
+              "locator": "Definition 3.1 and Proposition 3.4",
+              "statement": "At the even orders the squared three-braid generators act as triangle rotations."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "jones-unknot/FOUR_BRAID_SALTER.md",
+              "sha256": "4c257a9cb32c6b6c8f7fd533ad99b58a0ded16ca23f4039f3b1aeddd011c47fd",
+              "locator": "Theorems 1 and 2 and their proofs"
+            }
+          ],
+          "application": "The two fold maps agree on braid matrices. The separated rotation centres give a free product detecting four generators, and separate projective limits give free approximants.",
+          "novelty_limit": "Nonsurjectivity alone follows by combining Lee with the generic faithfulness statement. No worldwide priority claim.",
+          "remaining_obligation": "Independent review and replay remain separate. No description of the entire congruence closure is asserted.",
+          "inspection_scope": "Compared the target definitions, hypothesis and independent faithfulness statement. Checked the required even-order kernels and triangle conventions. The proof uses the kernel input without generic faithfulness."
         }
       ]
     },
@@ -1238497,7 +1238700,7 @@
         },
         {
           "path": "jones-unknot/FOUR_BRAID_CONGRUENCE.md",
-          "sha256": "6638f5f80bcbd344be018595d02740f3bdb02f236bb14f35172dec0fbe7283b1",
+          "sha256": "eef33b06f5619ffe4ff5aff38290788709e1fbff0262dcbfb7742b758b168f9a",
           "role": "proof",
           "explanation": "Simultaneous lifting over finite rings, including the exceptional root collisions, and nonclosure for both Burau representations.",
           "claims": [
@@ -1238515,6 +1238718,36 @@
               "locator": "Theorem.** Both \\(M(K)\\) and \\(M(B_4)\\) are nonclosed. The same",
               "nodes": [
                 "JONES-FOUR-BRAID-CONGRUENCE"
+              ]
+            }
+          ]
+        },
+        {
+          "path": "jones-unknot/FOUR_BRAID_SALTER.md",
+          "sha256": "4c257a9cb32c6b6c8f7fd533ad99b58a0ded16ca23f4039f3b1aeddd011c47fd",
+          "role": "proof",
+          "explanation": "Integral lifts and centres, projective comparisons and free subgroups outside the image, with simultaneous free approximants inside it.",
+          "claims": [
+            "JONES-FOUR-BRAID-SALTER",
+            "JONES-FOUR-BRAID-FREE-APPROXIMATION"
+          ],
+          "dependencies": [
+            "JONES-BURAU-SPECIALIZED-KERNEL",
+            "JONES-SALTER-IDENTITIES",
+            "JONES-FOUR-BRAID-CONGRUENCE"
+          ],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Theorem 1.** In Salter’s reduced target \\(\\Gamma'\\) and via the",
+              "nodes": [
+                "JONES-FOUR-BRAID-SALTER"
+              ]
+            },
+            {
+              "locator": "Theorem 2.** For any finite list of finite-index ideals of",
+              "nodes": [
+                "JONES-FOUR-BRAID-FREE-APPROXIMATION"
               ]
             }
           ]
@@ -1238579,6 +1238812,20 @@
           "claims": [
             "JONES-CONGRUENCE-LATTICES",
             "JONES-FOUR-BRAID-CONGRUENCE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": []
+        },
+        {
+          "path": "jones-unknot/verify_four_braid_salter.py",
+          "sha256": "ca794ba6178c332d1bc044ca16dfa2e782fb93ac04a9a238b8eb27c14e1f2098",
+          "role": "evidence",
+          "explanation": "Salter and Lee forms, lift denominator and centre, root vector, even-order disk and trace formulas, and projective limiting data.",
+          "claims": [
+            "JONES-SALTER-IDENTITIES",
+            "JONES-FOUR-BRAID-SALTER",
+            "JONES-FOUR-BRAID-FREE-APPROXIMATION"
           ],
           "dependencies": [],
           "gaps": [],

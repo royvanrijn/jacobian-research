@@ -55,6 +55,13 @@ coefficients. Here we work at four strands, keep the fold fixed
 and allow every finite commutative quotient ring. We do not deduce density
 in a whole unitary group.
 
+For [Salter’s four-strand question](FOUR_BRAID_SALTER.md), the
+four conjugates \(B^{-48j}D_* B^{48j}\), \(0\le j\le3\), freely
+generate and represent distinct braid cosets word by word even
+modulo the centre. The approximation here also yields free braid
+subgroups matching them on all words for any fixed finite list
+and to any prescribed integral Taylor order at \(t=1\).
+
 ## A sufficient condition for congruence approximation
 
 Put \(\rho=t^2-t+1,\ V=(t^2-1)\rho\). At \(i^2=-1\) call a
