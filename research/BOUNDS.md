@@ -1607,6 +1607,7 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | ARITH-MAEDA-MERSENNE-RANK | proved | three-line-rank-precision | Level one, d=2^m−1, k=12d+10, m an odd prime. Least integer h in (110) with the normalization. | upper: (3/4+o(1))d³ |  |
 | ARITH-MAEDA-MERSENNE-DESCENT | proved | compatible-dyadic-partitions | Level one, d=2^m−1, k=12d+10, m an odd prime. Under transitivity, (106) and rank at least q in M62 at (115) over all proper sizes. | upper: ∑_{i=0}^{⌊log_L d⌋} d^i |  |
 | ARITH-MAEDA-MERSENNE-PRECISION | proved | singleton-rank-precision | Level one, d=2^m−1, k=12d+10, m an odd prime. If the dyadically integral Hecke trace dual in M65 gives V_𝕋=0. | lower: (6−o(1))d² log₂ d |  |
+| ARITH-MAEDA-MERSENNE-COLLISIONS | proved | rational-hecke-orbits | Level-one cusp forms with d=2^m−1, k=12d+10, along odd primes m tending to infinity. | upper: (7475/173230)d+O(1) |  |
 | ARITH-LEHMER-FIVE-COST | proved | Minimum number of even indicator sets | F3 pointwise affine recovery on the five-variable unit sphere modulo 11 with the twenty pair directions | exact: 2 |  |
 | ARITH-LEHMER-FIVE-COST | proved | Minimum number of even indicator sets | F3 pointwise affine recovery on the five-variable unit sphere modulo 121 with the twenty pair directions | exact: 6 |  |
 | ARITH-LEHMER-FIVE-INDEPENDENCE | proved | Relative density passing the five-square zero test | E1 survivors in −1 mod 691·2^14 with no condition at 11; {"k": "fixed integer ≥ 1"} | exact: 11^(2−k)/120 |  |

@@ -192794,6 +192794,159 @@
           ]
         },
         {
+          "id": "ARITH-MAEDA-MERSENNE-SYSTEMS",
+          "title": "Simultaneous residual Hecke systems with twists and multiplicities",
+          "scope": "At level one in every even weight u≥2 and every prime p≥5, (125) gives the complete away-from-p cuspidal tuple multiset from weights through p+1, including linear corrections. The ordinary part in the low representative recovers T_p. Adjoining T_p to the entire away system preserves the Frobenius lengths with multiplicity.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_MERSENNE_SYSTEMS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_MERSENNE_SYSTEMS.md",
+              "sha256": "604df7f8a7f6a5e0dfc15344d965058c40ee5589ff1c2a35cf07acbd8ff23d83",
+              "locator": "M67, (125), weight-two exceptions and adding T_p"
+            }
+          ],
+          "verification_note": "Internal written proof. See VERIFY-ARITH-MAEDA-MERSENNE-SYSTEMS. Unconditional sublinearity and transitivity along an unbounded sequence remain open here."
+        },
+        {
+          "id": "ARITH-MAEDA-MERSENNE-COLLISIONS",
+          "title": "What projecting the residual systems to T₂ loses at 2039",
+          "scope": "For every even level-one weight u≥2039²+3 exactly 173375 away systems project to 86246 distinct T₂ values, with fibres from 2 to 11. The joint count with multiplicity increases by 10775 per 173230 dimensions versus 10777 for T₂. For the Mersenne weights the parity bound on rational orbits is unchanged at (7475/173230)d+O(1). In weight 94 the joint degrees at 809 and T₂ at 103 prove transitivity where the two T₂ degree lists leave rank one.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_MERSENNE_SYSTEMS.md",
+          "checker": "arithmetic/check_maeda_mersenne_systems.py",
+          "artifact_hash": "sha256:8f9abfa52b66640178318d5240c35f8b1198d2cc3fc2aeae43bdbc1b860f9513",
+          "evidence": [
+            "arithmetic/check_maeda_mersenne_systems.py",
+            "arithmetic/check_maeda_mersenne_traces.py",
+            "arithmetic/check_buzzard_fields.py",
+            "arithmetic/check_maeda_intermediate.py",
+            "arithmetic/check_maeda_projectors.py"
+          ],
+          "proof_type": "written proof with exact finite computation",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_MERSENNE_SYSTEMS.md",
+              "sha256": "604df7f8a7f6a5e0dfc15344d965058c40ee5589ff1c2a35cf07acbd8ff23d83",
+              "locator": "M68, (126)–(128), full support check and the weight-94 application of the cut test"
+            },
+            {
+              "path": "arithmetic/check_maeda_mersenne_systems.py",
+              "sha256": "8f9abfa52b66640178318d5240c35f8b1198d2cc3fc2aeae43bdbc1b860f9513",
+              "locator": "controls, seed, canonical, self_twists, coincidences, audit and transitivity"
+            },
+            {
+              "path": "arithmetic/check_maeda_mersenne_traces.py",
+              "sha256": "d2f7cde9acbcc9d50413d011f1a098329b3e5a9c95df30a8bb376e768804ccb3",
+              "locator": "eisenstein and dimension"
+            },
+            {
+              "path": "arithmetic/check_buzzard_fields.py",
+              "sha256": "6ee6134084216866a6a49b3cd1ea19d8062e77d247f0706de0a52cad72da8974",
+              "locator": "require"
+            },
+            {
+              "path": "arithmetic/check_maeda_intermediate.py",
+              "sha256": "a000317185c92c502c54a364afd993bfbe9efd7d55f0ef9223e7ae1b7701409c",
+              "locator": "factors, product and irreducibility"
+            },
+            {
+              "path": "arithmetic/check_maeda_projectors.py",
+              "sha256": "78631fd1835bc30aabfb439eabc3c8ef30e0dcd896c8cefc0943e9640825977a",
+              "locator": "require used in factors"
+            }
+          ],
+          "verification_note": "Internal replay with CPython 3.12.3, python-flint 0.9.0, FLINT 3.6.0. See VERIFY-ARITH-MAEDA-MERSENNE-SYSTEMS. Unconditional sublinearity and transitivity along an unbounded sequence remain open here.",
+          "additional_checkers": [
+            {
+              "path": "arithmetic/check_maeda_mersenne_traces.py",
+              "sha256": "d2f7cde9acbcc9d50413d011f1a098329b3e5a9c95df30a8bb376e768804ccb3"
+            },
+            {
+              "path": "arithmetic/check_buzzard_fields.py",
+              "sha256": "6ee6134084216866a6a49b3cd1ea19d8062e77d247f0706de0a52cad72da8974"
+            },
+            {
+              "path": "arithmetic/check_maeda_intermediate.py",
+              "sha256": "a000317185c92c502c54a364afd993bfbe9efd7d55f0ef9223e7ae1b7701409c"
+            },
+            {
+              "path": "arithmetic/check_maeda_projectors.py",
+              "sha256": "78631fd1835bc30aabfb439eabc3c8ef30e0dcd896c8cefc0943e9640825977a"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "rational-hecke-orbits",
+              "domain": "Level-one cusp forms with d=2^m−1, k=12d+10, along odd primes m tending to infinity.",
+              "sense": "upper",
+              "expression": "(7475/173230)d+O(1)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-MAEDA-MERSENNE-RESIDUE-FIELDS",
+          "title": "Frobenius assignments for the common field from three eigenlines",
+          "scope": "In the M61 transitive imprimitive case the largest proper field W satisfies the joint multiplicity, relative trace, norm and ramification constraints (129)–(131) at every tested prime p≥5. The d relative trace coordinates determine the assignment when p exceeds the block size.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_MERSENNE_SYSTEMS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_MERSENNE_SYSTEMS.md",
+              "sha256": "604df7f8a7f6a5e0dfc15344d965058c40ee5589ff1c2a35cf07acbd8ff23d83",
+              "locator": "M69, (129)–(131), inertia repetitions, residue embeddings and trace interpolation"
+            }
+          ],
+          "verification_note": "Internal written proof. See VERIFY-ARITH-MAEDA-MERSENNE-SYSTEMS. Unconditional sublinearity and transitivity along an unbounded sequence remain open here."
+        },
+        {
+          "id": "ARITH-MAEDA-MERSENNE-ORBIT-CRITERION",
+          "title": "When simultaneous residual degrees can force sublinear orbit counts",
+          "scope": "For d=2^m−1, k=12d+10, m an odd prime, the maximum component count allowed by dyadic orbit sizes and joint residual multisets at arbitrary finite sets of primes p≥5 is o(d) exactly when their minimum multiplicity count is o(d). For all primes through y→∞ with y=o(√d) this is equivalent to (135). Even through 4d+1 the sizes 2 and d−2 are compatible. All proper block sizes pass (129) for primes uniformly o(√L). The abstract field realizations impose no global Hecke or height conditions.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_MERSENNE_SYSTEMS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_MERSENNE_SYSTEMS.md",
+              "sha256": "604df7f8a7f6a5e0dfc15344d965058c40ee5589ff1c2a35cf07acbd8ff23d83",
+              "locator": "M70, (132)–(135), bounded degree packing, kernel dimensions and abstract fields"
+            }
+          ],
+          "verification_note": "Internal written proof. See VERIFY-ARITH-MAEDA-MERSENNE-SYSTEMS. Unconditional sublinearity and transitivity along an unbounded sequence remain open here."
+        },
+        {
           "id": "ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
           "title": "Generalized elliptic product periods for even g+s",
           "state": "proved",
@@ -196649,6 +196802,24 @@
           "source": "arithmetic/MAEDA_MERSENNE_RANK.md"
         },
         {
+          "node": "GAP-ARITH-MAEDA-MERSENNE-SUBLINEAR",
+          "kind": "mathematical",
+          "question": "As m tends to infinity through odd primes, with d=2^m−1 and k=12d+10, is the number of rational Hecke orbits on level-one cusp eigenforms o(d)?",
+          "source": "arithmetic/MAEDA_MERSENNE_SYSTEMS.md"
+        },
+        {
+          "node": "GAP-ARITH-MAEDA-MERSENNE-SEED-KERNELS",
+          "kind": "mathematical",
+          "question": "Is there a single sequence of primes p→∞ on which for each fixed positive integer B the sum of dim K_{p,t}(B) over even t from 4 to p+1 is o(p²), as in (135)?",
+          "source": "arithmetic/MAEDA_MERSENNE_SYSTEMS.md"
+        },
+        {
+          "node": "VERIFY-ARITH-MAEDA-MERSENNE-SYSTEMS",
+          "kind": "verification",
+          "question": "Independently review M67–M70, including the linear corrections, T_p, self-twists, common residue embeddings, sublinear criterion and abstract field models. Replay the 2039 and weight-94 certificates.",
+          "source": "arithmetic/MAEDA_MERSENNE_SYSTEMS.md"
+        },
+        {
           "node": "GAP-ARITH-G7-UNIVERSAL-TORELLI",
           "kind": "mathematical",
           "question": "Does the weight-14 line generated by the generalized product difference in H¹²(A₇,V(1,1)) survive on compact-type genus-seven curves? Equivalently, is the two-mark pullback nonzero in H¹⁴?",
@@ -197225,6 +197396,7 @@
         "M48–M55 treat the other EM3 family, d=2^m−1 and k=12d+10 for odd prime m. Both block degrees grow, and the unique fixed block determines the sign at two. A two-cycle sign relation can certify transitivity as well. The exact examples give S₇ and S₂₀₄₇. Full symmetry along an unbounded sequence remains open.",
         "M56–M60 combine T₂, T₃ and T₅ on the same local selection. At 2 and 2039 fewer than 2^(d/16) odd choices survive for every prime m≥19 at the stated precisions. Under transitivity an integral trace column gives exp(o(d)) candidate partitions. A dyadic multiplier excludes all obstructions at weight 94. Producing such multipliers in unbounded weights remains open.",
         "M61–M66 reduce full symmetry to two ranks at the dyadic singleton and the ramified pair. Under transitivity the second span recovers the largest proper subfield if one is nontrivial. Mixed trace multipliers have a proved precision bound in the converse. Establishing these ranks independently in unbounded weight remains open, as does the three-coordinate precision problem of M59.",
+        "M67–M70 count simultaneous residual systems. At 2039 every stabilized T₂ value hides multiple systems, but the multiplicity count saves only two per 173230 dimensions. The common-field test keeps residue embeddings. A fixed finite set of primes alone allows linearly many components. Estimate (135) would imply sublinearity, which still leaves transitivity open.",
         "M42–M47 test block discriminant characters simultaneously. On one unbounded sequence every embedded quadratic field has discriminant above exp(c√log m) and every fixed nontrivial field is eventually excluded. Full symmetry still requires transitivity and control of varying fields. The sign certificates at 388 and 772 concern known weights.",
         "For k=12·2^m+4, M32–M34 reduce connectivity of the EM3 transposition graph to simultaneous traces on pairs. A disconnected graph requires log M_odd ≥ k log k−O(k) for the block tensor. M35 excludes every proper partition at weight 388 using three places. The estimate for infinitely many weights remains open.",
         "M36–M40 identify the block denominator with the last trace Smith factor of the intermediate order and force large products of its factors. Subleading odd normalization exponents would force a transitive failure to have both degrees d^(1/2+o(1)) and nearly all logarithmic discriminant at large trace coranks. M41 rules out block-field ramification at weight 388. The uniform estimates (73) remain open.",
@@ -197787,6 +197959,9 @@
         "VERIFY-ARITH-MAEDA-MERSENNE-TRACES",
         "GAP-ARITH-MAEDA-MERSENNE-RANKS",
         "VERIFY-ARITH-MAEDA-MERSENNE-RANK",
+        "GAP-ARITH-MAEDA-MERSENNE-SUBLINEAR",
+        "GAP-ARITH-MAEDA-MERSENNE-SEED-KERNELS",
+        "VERIFY-ARITH-MAEDA-MERSENNE-SYSTEMS",
         "GAP-ARITH-G7-UNIVERSAL-TORELLI",
         "VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
         "VERIFY-ARITH-GENUS-TWO-P2",
@@ -573531,7 +573706,7 @@
       {
         "id": "EXT-ARITH-MAEDA-EICHLER-SHIMURA",
         "title": "Eichler–Shimura comparison on full cohomology",
-        "scope": "Sahu v1 Theorem 1.1 and Proposition 4.3 for even w≥16 and Γ₀(p). Ordinary degree-one cohomology with the right polynomial action corresponds to M_w plus antiholomorphic cusp forms, compatibly with the Fourier U_p double coset. At full level use the same comparison in every even weight u≥2 for the three determinant-two representatives giving T₂.",
+        "scope": "Sahu v1 Theorem 1.1 and Proposition 4.3 for even w≥16 and Γ₀(p). Ordinary degree-one cohomology with the right polynomial action corresponds to M_w plus antiholomorphic cusp forms, compatibly with the Fourier U_p double coset. At full level use the same comparison in every even weight u≥2 for the three determinant-two representatives giving T₂. The same full-level comparison applies to each of the ℓ+1 determinant-ℓ representatives together in the T_ℓ coset sum for every prime ℓ.",
         "topic": "arithmetic",
         "kind": "source",
         "origin": "external",
@@ -573547,6 +573722,11 @@
             "path": "arithmetic/MAEDA_MERSENNE_TRACES.md",
             "sha256": "989574fdd13b871d683fe589290cdb683775026702652c2af416bdefd9044008",
             "locator": "M57, full level T₂ on integral polynomial cocycles and comparison in characteristic zero"
+          },
+          {
+            "path": "arithmetic/MAEDA_MERSENNE_SYSTEMS.md",
+            "sha256": "604df7f8a7f6a5e0dfc15344d965058c40ee5589ff1c2a35cf07acbd8ff23d83",
+            "locator": "M67, simultaneous characteristic-zero comparison in the prime Fourier normalization"
           }
         ],
         "evidence_type": "external_theorem"
@@ -573763,6 +573943,66 @@
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
         "next_action": "Check the two uses of (92) in M65 separately, and the joint rank over all frequencies in (121)."
+      },
+      {
+        "id": "GAP-ARITH-MAEDA-MERSENNE-SUBLINEAR",
+        "title": "Sublinearly many rational Hecke orbits in Mersenne dimensions",
+        "scope": "As m tends to infinity through odd primes, with d=2^m−1 and k=12d+10, is the number of rational Hecke orbits on level-one cusp eigenforms o(d)?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAEDA_MERSENNE_SYSTEMS.md",
+            "sha256": "604df7f8a7f6a5e0dfc15344d965058c40ee5589ff1c2a35cf07acbd8ff23d83",
+            "locator": "M68, (128), M70 and remaining obligations"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "next_action": "Seek the low-weight estimate (135) or bound the number of disjoint rational pieces using common lifted trace values."
+      },
+      {
+        "id": "GAP-ARITH-MAEDA-MERSENNE-SEED-KERNELS",
+        "title": "Small-degree mass in low residual weights",
+        "scope": "Is there a single sequence of primes p→∞ on which for each fixed positive integer B the sum of dim K_{p,t}(B) over even t from 4 to p+1 is o(p²), as in (135)?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAEDA_MERSENNE_SYSTEMS.md",
+            "sha256": "604df7f8a7f6a5e0dfc15344d965058c40ee5589ff1c2a35cf07acbd8ff23d83",
+            "locator": "M70, (133) and (135)"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "next_action": "Bound the generalized dimensions supported over the fixed extension of degree B! in the low weights, retaining repetitions."
+      },
+      {
+        "id": "VERIFY-ARITH-MAEDA-MERSENNE-SYSTEMS",
+        "title": "Review simultaneous residual systems and the common-field obstruction",
+        "scope": "Independently review M67–M70, including the linear corrections, T_p, self-twists, common residue embeddings, sublinear criterion and abstract field models. Replay the 2039 and weight-94 certificates.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAEDA_MERSENNE_SYSTEMS.md",
+            "sha256": "604df7f8a7f6a5e0dfc15344d965058c40ee5589ff1c2a35cf07acbd8ff23d83",
+            "locator": "M67–M70 and replay"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Audit the generalized multiplicities and all shared normalized tuples, then check the distinction between compatible groupings and actual global traces."
       },
       {
         "id": "EXT-ARITH-NICOLAS-SERRE-FINITE",
@@ -886858,6 +887098,85 @@
         }
       },
       {
+        "id": "RULE-ARITH-MAEDA-MERSENNE-SYSTEMS",
+        "premises": [
+          "ARITH-MAEDA-MERSENNE-RESIDUAL",
+          "EXT-ARITH-MAEDA-EICHLER-SHIMURA"
+        ],
+        "conclusion": "ARITH-MAEDA-MERSENNE-SYSTEMS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_MERSENNE_SYSTEMS.md",
+          "sha256": "604df7f8a7f6a5e0dfc15344d965058c40ee5589ff1c2a35cf07acbd8ff23d83",
+          "locator": "M67, (125), weight-two exceptions and adding T_p"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-MERSENNE-COLLISIONS",
+        "premises": [
+          "ARITH-MAEDA-MERSENNE-SYSTEMS",
+          "ARITH-MAEDA-MERSENNE-TRIPLES",
+          "ARITH-MAEDA-MERSENNE-BLOCK"
+        ],
+        "conclusion": "ARITH-MAEDA-MERSENNE-COLLISIONS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_MERSENNE_SYSTEMS.md",
+          "sha256": "604df7f8a7f6a5e0dfc15344d965058c40ee5589ff1c2a35cf07acbd8ff23d83",
+          "locator": "M68, (126)–(128), full support check and the weight-94 application of the cut test"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-MERSENNE-RESIDUE-FIELDS",
+        "premises": [
+          "ARITH-MAEDA-MERSENNE-SYSTEMS",
+          "ARITH-MAEDA-MERSENNE-RANK",
+          "ARITH-MAEDA-MERSENNE-BLOCK"
+        ],
+        "conclusion": "ARITH-MAEDA-MERSENNE-RESIDUE-FIELDS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_MERSENNE_SYSTEMS.md",
+          "sha256": "604df7f8a7f6a5e0dfc15344d965058c40ee5589ff1c2a35cf07acbd8ff23d83",
+          "locator": "M69, (129)–(131), inertia repetitions, residue embeddings and trace interpolation"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-MERSENNE-ORBIT-CRITERION",
+        "premises": [
+          "ARITH-MAEDA-MERSENNE-SYSTEMS",
+          "ARITH-MAEDA-MERSENNE-RESIDUE-FIELDS",
+          "ARITH-MAEDA-MERSENNE-TRIPLES",
+          "ARITH-MAEDA-MERSENNE-BLOCK"
+        ],
+        "conclusion": "ARITH-MAEDA-MERSENNE-ORBIT-CRITERION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_MERSENNE_SYSTEMS.md",
+          "sha256": "604df7f8a7f6a5e0dfc15344d965058c40ee5589ff1c2a35cf07acbd8ff23d83",
+          "locator": "M70, (132)–(135), bounded degree packing, kernel dimensions and abstract fields"
+        }
+      },
+      {
+        "id": "RULE-GAP-ARITH-MAEDA-MERSENNE-SUBLINEAR",
+        "premises": [
+          "ARITH-MAEDA-MERSENNE-ORBIT-CRITERION",
+          "GAP-ARITH-MAEDA-MERSENNE-SEED-KERNELS"
+        ],
+        "conclusion": "GAP-ARITH-MAEDA-MERSENNE-SUBLINEAR",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_MERSENNE_SYSTEMS.md",
+          "sha256": "604df7f8a7f6a5e0dfc15344d965058c40ee5589ff1c2a35cf07acbd8ff23d83",
+          "locator": "M70, (132)–(133) and the equivalence with (135)"
+        }
+      },
+      {
         "id": "RULE-MAEDA-SHORT-MULTIPLIER-TO-MERSENNE-SEQUENCE",
         "premises": [
           "GAP-ARITH-MAEDA-MERSENNE-SHORT-MULTIPLIER",
@@ -1046154,11 +1046473,12 @@
           "citation": "John Bergdall and Robert Pollack, arXiv:1710.01572v2, §§2–3, Theorem 3.1 and Corollaries 3.2–3.3.",
           "urls": [
             "https://arxiv.org/pdf/1710.01572",
-            "https://arxiv.org/abs/1710.01572v2"
+            "https://arxiv.org/abs/1710.01572v2",
+            "https://arxiv.org/pdf/1710.01572#page=23"
           ],
           "resource_type": "paper",
           "verification": "source_read",
-          "verification_basis": "Compared the abstract ghost hypotheses, pN restriction and distribution statements with the classical slopes.",
+          "verification_basis": "Compared the abstract ghost hypotheses, pN restriction and distribution statements with the classical slopes. Compared §6 (No E2), Theorem 6.4 and Corollary 6.5 with the level-one cocycle calculation.",
           "local_sources": [],
           "uses": [
             {
@@ -1046178,6 +1046498,14 @@
               "nodes": [
                 "ARITH-BUZZARD-CALEGARI-DISTRIBUTION",
                 "ARITH-BUZZARD-CALEGARI-LEVEL-TWO"
+              ]
+            },
+            {
+              "path": "arithmetic/MAEDA_MERSENNE_SYSTEMS.md",
+              "locator": "M67, §6, Theorem 6.4 and Corollary 6.5 on localized dimensions excluding E2 twists",
+              "role": "context",
+              "nodes": [
+                "ARITH-MAEDA-MERSENNE-SYSTEMS"
               ]
             }
           ]
@@ -1047110,6 +1047438,36 @@
               "nodes": [
                 "EXT-ARITH-MAEDA-EICHLER-SHIMURA",
                 "ARITH-MAEDA-MERSENNE-RESIDUAL"
+              ]
+            },
+            {
+              "path": "arithmetic/MAEDA_MERSENNE_SYSTEMS.md",
+              "locator": "M67, Theorem 1.1 and Proposition 4.3 for each determinant-ℓ coset sum",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-MAEDA-EICHLER-SHIMURA",
+                "ARITH-MAEDA-MERSENNE-SYSTEMS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-MAEDA-CITRO-GHITZA",
+          "title": "Computing level one Hecke eigensystems (mod p)",
+          "citation": "Craig Citro and Alexandru Ghitza, arXiv:1102.3321v2, §2.5, Theorem 3.",
+          "urls": [
+            "https://arxiv.org/pdf/1102.3321#page=5"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Checked the definition away from p, twist and occurrence in low weight. The simultaneous multiplicities and ordinary comparison are proved in M67.",
+          "uses": [
+            {
+              "path": "arithmetic/MAEDA_MERSENNE_SYSTEMS.md",
+              "locator": "M67, §2.5 and Theorem 3, occurrence up to twisting",
+              "role": "context",
+              "nodes": [
+                "ARITH-MAEDA-MERSENNE-SYSTEMS"
               ]
             }
           ]
@@ -1432230,6 +1432588,89 @@
             }
           ],
           "explanation": "Rank and exact descent of block traces, bounded multiplier tests, trace dual denominators and the necessary precision of the rank inequalities."
+        },
+        {
+          "path": "arithmetic/MAEDA_MERSENNE_SYSTEMS.md",
+          "sha256": "604df7f8a7f6a5e0dfc15344d965058c40ee5589ff1c2a35cf07acbd8ff23d83",
+          "role": "proof",
+          "claims": [
+            "ARITH-MAEDA-MERSENNE-SYSTEMS",
+            "ARITH-MAEDA-MERSENNE-COLLISIONS",
+            "ARITH-MAEDA-MERSENNE-RESIDUE-FIELDS",
+            "ARITH-MAEDA-MERSENNE-ORBIT-CRITERION"
+          ],
+          "dependencies": [
+            "EXT-ARITH-MAEDA-EICHLER-SHIMURA",
+            "ARITH-MAEDA-MERSENNE-RESIDUAL",
+            "ARITH-MAEDA-MERSENNE-TRIPLES",
+            "ARITH-MAEDA-MERSENNE-BLOCK",
+            "ARITH-MAEDA-MERSENNE-RANK"
+          ],
+          "gaps": [
+            "GAP-ARITH-MAEDA-MERSENNE-SUBLINEAR",
+            "GAP-ARITH-MAEDA-MERSENNE-SEED-KERNELS",
+            "VERIFY-ARITH-MAEDA-MERSENNE-SYSTEMS"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem M67 (Simultaneous recurrence).",
+              "kind": "theorem",
+              "line": 59,
+              "title": "Theorem M67 (Simultaneous recurrence).",
+              "nodes": [
+                "ARITH-MAEDA-MERSENNE-SYSTEMS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem M68 (Collisions at 2039).",
+              "kind": "theorem",
+              "line": 198,
+              "title": "Theorem M68 (Collisions at 2039).",
+              "nodes": [
+                "ARITH-MAEDA-MERSENNE-COLLISIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem M69 (Common residue assignments).",
+              "kind": "theorem",
+              "line": 319,
+              "title": "Theorem M69 (Common residue assignments).",
+              "nodes": [
+                "ARITH-MAEDA-MERSENNE-RESIDUE-FIELDS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem M70 (Sublinear criterion and transitivity obstruction).",
+              "kind": "theorem",
+              "line": 396,
+              "title": "Theorem M70 (Sublinear criterion and transitivity obstruction).",
+              "nodes": [
+                "ARITH-MAEDA-MERSENNE-ORBIT-CRITERION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Joint multiplicities, projection loss, common-field tests and the small-degree criterion."
+        },
+        {
+          "path": "arithmetic/check_maeda_mersenne_systems.py",
+          "sha256": "8f9abfa52b66640178318d5240c35f8b1198d2cc3fc2aeae43bdbc1b860f9513",
+          "role": "evidence",
+          "claims": [
+            "ARITH-MAEDA-MERSENNE-COLLISIONS"
+          ],
+          "dependencies": [
+            "ARITH-MAEDA-MERSENNE-SYSTEMS",
+            "ARITH-MAEDA-MERSENNE-TRIPLES"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-MAEDA-MERSENNE-SYSTEMS"
+          ],
+          "statements": [],
+          "explanation": "Cyclic generators, projection counts, quadratic self-twists, boundary controls and the weight-94 cuts."
         },
         {
           "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
