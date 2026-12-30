@@ -72540,7 +72540,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** For the pooled (C13) weights, (C39) removes the lift for every J≥1 with the exact conductor projection. After pooling nonprincipal conductors, (C44) and (C46) reduce (C14) to the signed cosine sum (C48) with a power-saving error. The balanced range, the sign and the lower constant 42 remain open. Internal proof using Poisson summation, character fourth moments and Pascadi v1 (4.11). Python 3.12.3 integer checks cover 10,120 shift fibres and 6,898 centered Fourier transforms only. No independent review or formal verification.
 
-**Authored scope assessment:** The 431 random graph law concerns random distinct primes in one interval and one local cell. It holds on a density-one subset of zero two-Selmer bases as d grows, uniformly for d^a≤Y≤exp(d^(1−η)) with fixed a>0 and 0<η<1. Convergence as Y grows with d fixed remains open.
+**Authored scope assessment:** The 431 random graph law gives independent colours on one interval as zero two-Selmer bases grow. At fixed bases, pairing differences have the product law on common vertices. For each fixed nonsquare residue and deterministic schedule, one random prime per interval almost surely gives ordered countable universality on subsequences outside at most two bases in all of Z. Exact fixed-base frequencies remain open, equivalently a four-cycle upper bound.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -118243,6 +118243,76 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** The countable conclusion concerns the random limit. The earlier theorem for actual growing prime sequences has a different construction.
+
+### ARITH-HECKE-TWO-FIXED-DIFFERENCES
+
+[Independent differences across fixed 431 bases in arbitrary fibres](arithmetic/HECKE_TWO_FIXED.md)
+
+**Exact scope:** Fix d₀,…,dₘ in Z with independent squareclasses d₀dⱼ. In compatible cells require all classes unramified outside the base places to evaluate to zero at each vertex, a positive-density restriction unnecessary in a common fibre. For a fresh prime against fixed vertices, or all pairs among uniform distinct vertices in (Y,2Y], the common adjacency and m differences of first pairing bits have product law with probabilities 1/2 for adjacency and 2^(−m−1) per nonedge vector. The interval law has total variation error o(1) through c√log Y vertices.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The enlarged old set and the shared right input give (3). The commutator preserves the old tests, including for different fibres. The orientation of the bits is not determined.
+
+### ARITH-HECKE-TWO-FIXED-FREQUENCIES
+
+[Positive frequencies of all finite colours for one of two fixed bases](arithmetic/HECKE_TWO_FIXED.md)
+
+**Exact scope:** For any two distinct fixed bases in Z with compatible cells and fixed h, at each sufficiently large Y one base has every labelled h-vertex pattern with frequency bounded below in its full cell in (Y,2Y]. On any common subsequence of convergent finite laws, at most one base has a zero pattern limit in the standard cells and O_ε(X^ε) bases up to X in any cell. On all good cells samples of any feasible size tending to infinity contain all patterns through each fixed size with probability tending to one along that subsequence.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Positive limiting frequencies along convergent subsequences. The exceptional set can change with the subsequence.
+
+### ARITH-HECKE-TWO-FIXED-COUNTABLE
+
+[Random prime subsequences realize all countable graphs outside at most two bases at 431](arithmetic/HECKE_TWO_FIXED.md)
+
+**Exact scope:** Fix a nonsquare c modulo 431 and any deterministic Yₙ→∞. Independently sample one uniform prime per nonempty (Yₙ,2Yₙ]. Except for at most two fixed d in all of Z, almost surely a single increasing subsequence contains every ordered countable three-colour graph on further subsequences, with p≡c mod 431, p≡1 mod lcm(840,d) and q≡1 mod p for p<q. In particular #(Z∖U_c)≤2.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The exceptions may depend on the progression and sampling schedule. The ordered universal sequence for colours 0,K is extracted inside the three-colour copy. Comparison-preserving examples are abstract.
+
+### ARITH-HECKE-TWO-FIXED-REFINEMENTS
+
+[An exact threshold for realizing all first-pairing assignments on sampled primes](arithmetic/HECKE_TWO_FIXED.md)
+
+**Exact scope:** Fix d in Z and one cell. Use the 2^m bases obtained by adjoining subsets of the first m three-cycle primes congruent to 1 modulo 8d, with m→∞ and m≤c√log Y. On uniform distinct primes in (Y,2Y] with at most (2−ε)m pairs, with probability tending to one each assignment of K,L to the r nonedges occurs exactly 2^(m−r) times. A uniform choice of base gives the product law up to o(1) total variation. With at least (2+ε)m pairs the probability of realizing every assignment tends to zero.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The common adjacency is fixed by the sampled primes. Exact balance is over the auxiliary bases on a successful tuple. The critical window is not specified.
+
+### ARITH-HECKE-TWO-FIXED-TEST
+
+[A four-cycle criterion and bounded quartic data for the fixed-base law](arithmetic/HECKE_TWO_FIXED.md)
+
+**Exact scope:** For fixed d in Z and one full cell the independent three-colour limits for all finite patterns are equivalent to an upper bound 1/128+o(1) on the probability of a cyclic four-tuple all K or all L, and to (8) tending to zero. Each row correlation on distinct p,p′ has a single quartic formula with discriminant comparable to (pp′)², boundedly many Frobenius pieces and bounded auxiliary degree depending on d.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The equivalence and arithmetic formula are unconditional. They supply no decay for the varying-field spin average.
 
 ### ARITH-HECKE-GREENBERG-TWO
 

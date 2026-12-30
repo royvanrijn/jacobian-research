@@ -3265,6 +3265,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Weighted cancellation of two-prime pairing differences in a single interval | Internal result | proved | [Source](HECKE_TWO_RANDOM.md) |
 | Independent colours for random two-prime twists at almost all 431 bases | Internal result | proved | [Source](HECKE_TWO_RANDOM.md) |
 | Probabilistic universality of the three-colour graph on prime twists | Internal result | proved | [Source](HECKE_TWO_RANDOM.md) |
+| Independent differences across fixed 431 bases in arbitrary fibres | Internal result | proved | [Source](HECKE_TWO_FIXED.md) |
+| Positive frequencies of all finite colours for one of two fixed bases | Internal result | proved | [Source](HECKE_TWO_FIXED.md) |
+| Random prime subsequences realize all countable graphs outside at most two bases at 431 | Internal result | proved | [Source](HECKE_TWO_FIXED.md) |
+| An exact threshold for realizing all first-pairing assignments on sampled primes | Internal result | proved | [Source](HECKE_TWO_FIXED.md) |
+| A four-cycle criterion and bounded quartic data for the fixed-base law | Internal result | proved | [Source](HECKE_TWO_FIXED.md) |
 | One finite layer detects zero μ and bounded λ for the classical two-primary Selmer group | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
 | A residual criterion for μ-vanishing for each sign of odd quadratic twist | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
 | Odd Selmer parity and a cubic criterion for the first cyclotomic layer | Internal result | proved | [Source](HECKE_GREENBERG_HEIGHT.md) |
@@ -4320,7 +4325,7 @@ Scope limits:
 - For every fixed (C13) cutoff and window, the pooled real remainder equals a signed Dirichlet moment (C20) or a second cusp sum (C22) up to a power saving. Conductors below T^(1/2−α) save a power for fixed 0<α<1/10. The exchanged cuspidal terms obey (C25). The one-sided sign (C14) remains open. Internal written reduction using the two cusp expansions, the full ternary polar term and even characters including induced ones. No lower bound on the retained sum or independent verification.
 - For the retained conductor blocks H of (C10) or (C13), lift with J=max(X/Q,T/H). At cost Oη(T^η√(TH)) remove (C37), including n≪c, and the smooth union minᵢ ℓuᵢ≤J√(H/T) in (C30). On (C10) this also removes f≥T^0.64. The signed remainder (C38), the pooled sign and the lower constant 42 remain open. Internal proof by a large sieve and double Poisson summation with the original even conductor projection. Python 3.12.3 integer checks cover finite instances of (C28), (C30), (C31) and (C35) only. No independent review or formal verification.
 - For the pooled (C13) weights, (C39) removes the lift for every J≥1 with the exact conductor projection. After pooling nonprincipal conductors, (C44) and (C46) reduce (C14) to the signed cosine sum (C48) with a power-saving error. The balanced range, the sign and the lower constant 42 remain open. Internal proof using Poisson summation, character fourth moments and Pascadi v1 (4.11). Python 3.12.3 integer checks cover 10,120 shift fibres and 6,898 centered Fourier transforms only. No independent review or formal verification.
-- The 431 random graph law concerns random distinct primes in one interval and one local cell. It holds on a density-one subset of zero two-Selmer bases as d grows, uniformly for d^a≤Y≤exp(d^(1−η)) with fixed a>0 and 0<η<1. Convergence as Y grows with d fixed remains open.
+- The 431 random graph law gives independent colours on one interval as zero two-Selmer bases grow. At fixed bases, pairing differences have the product law on common vertices. For each fixed nonsquare residue and deterministic schedule, one random prime per interval almost surely gives ordered countable universality on subsequences outside at most two bases in all of Z. Exact fixed-base frequencies remain open, equivalently a four-cycle upper bound.
 
 Tracked obligations (computed states):
 
