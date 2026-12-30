@@ -99,7 +99,9 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | A square-root factor for linear trifferent codes | Internal result | proved | [Source](LINEAR_TRIFFERENT.md) |
 | No additive gain through length 115 or ternary codimension 106 | Internal result | proved | [Source](LINEAR_TRIFFERENT.md) |
 | Affine subcodes of the parity and matching families | Internal result | proved | [Source](LINEAR_TRIFFERENT.md) |
-| No projective trifference gain through rank six or nullity eight | Internal result | proved | [Source](PROJECTIVE_TRIFFERENT.md) |
+| Rank and nullity needed for a strict projective trifference gain | Internal result | proved | [Source](PROJECTIVE_TRIFFERENT.md) |
+| A second-order bound for projective trifference through length 27 | Internal result | proved | [Source](PROJECTIVE_TRIFFERENT.md) |
+| An exponential gap in the projected pair program | Internal result | proved | [Source](PROJECTIVE_TRIFFERENT.md) |
 | Exact intersection minima for two ternary bases in ranks seven and eight | Internal result | proved | [Source](PROJECTIVE_TRIFFERENT.md) |
 | Sparse rows or columns in the projective trifference test | Internal result | proved | [Source](PROJECTIVE_TRIFFERENT.md) |
 | Independent full lines with up to four arbitrary extra points | Internal result | proved | [Source](PROJECTIVE_TRIFFERENT.md) |
@@ -246,7 +248,7 @@ Scope limits:
 - One ternary column gives T_L(N) ≥ c√N (9/5)^(N/4) for large N. Additive inner codes over nine symbols cannot beat (25/81)^n through length 115 or at any length with ternary codimension at most 106. The strict linear rate question remains open here.
 - Contraction leaves at most two odd cycles joined by a marked matching edge. One exchange works on the eight trapped classes and their indicated continuations. It fails in general, even without separating triangles. Disjoint exchanges can cost arbitrarily many cycles when two successive exchanges suffice. At degree five, a local degree condition and a construction with boundary length at most seven give repairs. All three exterior pairings can be prescribed independently even with internal six-connectivity. A local contact condition gives a direct repair. A common second bit can fail at order 42. Allowing all three initial projections still fails at order 45. The one-of-four question remains open.
 - The repair polynomial counts disjoint alternating cycles. Its least exponent is unbounded even at minimum degree five without separating triangles. The examples still have separating quadrilaterals. They do not bound the number of successive exchanges using intermediate matchings.
-- A strict projective witness requires rank at least seven and nullity at least nine. At length sixteen only rank seven remains. The two-basis minima at ranks seven and eight are 85291 and 390625. Sparse rows or columns, point gluing and the specified complete Tetra couplings give no strict gain at any length.
+- A strict projective witness requires at least 28 points, rank nine or higher and nullity at least twelve. At rank seven and length sixteen N≥43543. A fractional family beats the target in the projected program but violates the full four-weight symmetry. The two-basis minima at ranks seven and eight are 85291 and 390625.
 - Moving the uncoloured vertex escapes each of eight stored trapped classes. At two adjacent degree-five vertices an unfillable exterior class would have at least 72 members. For degrees five and six the transfer counts satisfy a six-dimensional system after projection. The choice of an exterior class with a filling remains open.
 
 Tracked obligations (computed states):

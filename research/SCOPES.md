@@ -132940,7 +132940,7 @@ Contraction leaves at most two odd cycles joined by a marked matching edge. One 
 
 The repair polynomial counts disjoint alternating cycles. Its least exponent is unbounded even at minimum degree five without separating triangles. The examples still have separating quadrilaterals. They do not bound the number of successive exchanges using intermediate matchings.
 
-A strict projective witness requires rank at least seven and nullity at least nine. At length sixteen only rank seven remains. The two-basis minima at ranks seven and eight are 85291 and 390625. Sparse rows or columns, point gluing and the specified complete Tetra couplings give no strict gain at any length.
+A strict projective witness requires at least 28 points, rank nine or higher and nullity at least twelve. At rank seven and length sixteen N≥43543. A fractional family beats the target in the projected program but violates the full four-weight symmetry. The two-basis minima at ranks seven and eight are 85291 and 390625.
 
 Moving the uncoloured vertex escapes each of eight stored trapped classes. At two adjacent degree-five vertices an unfillable exterior class would have at least 72 members. For degrees five and six the transfer counts satisfy a six-dimensional system after projection. The choice of an exterior class with a filling remains open.
 
@@ -134224,9 +134224,9 @@ Moving the uncoloured vertex escapes each of eight stored trapped classes. At tw
 
 ### COMB-TRIFFERENT-PROJECTIVE
 
-[No projective trifference gain through rank six or nullity eight](combinatorics/PROJECTIVE_TRIFFERENT.md)
+[Rank and nullity needed for a strict projective trifference gain](combinatorics/PROJECTIVE_TRIFFERENT.md)
 
-**Exact scope:** For m≥1 points of rank k in ternary projective space, P(S)<(√5/3)^m requires k≥7, m−k≥9 and k<2m/3. In a deletion-minimal witness deleting b≤23 points loses at most floor(b/2) ranks, and k>m/2 requires m−k≥12.
+**Exact scope:** Every ternary projective witness P(S)<(√5/3)^m requires m≥28, k≥9, m−k≥12 and k<2m/3. In a deletion-minimal witness deleting b≤23 points loses at most floor(b/2) ranks.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 
@@ -134234,7 +134234,35 @@ Moving the uncoloured vertex escapes each of eight stored trapped classes. At tw
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** The section search covers rank through six. Coset weight certificates cover deletions through 23. The two-basis search with a single extension excludes lengths 14–15 and rank eight at 16. Point swaps are exploratory. No unrestricted rate upper bound follows.
+**Verification limits:** The pair bound through length 27 and collisions exclude rank through eight. The deletion theorem gives the nullity bound. Arbitrary length remains open.
+
+### COMB-TRIFFERENT-PAIRS
+
+[A second-order bound for projective trifference through length 27](combinatorics/PROJECTIVE_TRIFFERENT.md)
+
+**Exact scope:** Every ternary projective set with 1≤n≤27 has P(S)≥(√5/3)^n. At rank seven and length sixteen the ordered failure count is at least 43543.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Rational inequalities on disjoint primal and dual supports, with a separate argument for a covering by lines. Restore low-weight deletions before bounding all rank-seven sets. No claim of an exact minimum.
+
+### COMB-TRIFFERENT-PROJECTION-GAP
+
+[An exponential gap in the projected pair program](combinatorics/PROJECTIVE_TRIFFERENT.md)
+
+**Exact scope:** For every t≥1 the disjoint-support relaxation at length 28t and rank 10t admits a rational array with P/β^(28t)<(983/1000)^t. None lifts to a symmetric joint four-weight distribution.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Exact check of one fractional array, followed by a product proof. The full second-order constraints exclude the family. It supplies no violating code.
 
 ### COMB-TRIFFERENT-TWO-BASES
 
@@ -135874,10 +135902,13 @@ Moving the uncoloured vertex escapes each of eight stored trapped classes. At tw
 | COMB-TRIFFERENT-DIRECTIONS | claim | proved / complete | Every nonzero linear form in an active coordinate of an affine ternary subcode satisfying fixed parities of designated letters occurs at another active coordinate. | [combinatorics/LINEAR_TRIFFERENT.md](combinatorics/LINEAR_TRIFFERENT.md): Parity constraints at arbitrary length, character sum in characteristic two |
 | COMB-TRIFFERENT-DUAL | claim | proved / complete | For an additive code over ternary pairs the normalized probability is the sum of nonnegative corrections Y_a over the dual. Its zero term is the signed weight enumerator at −2/25. | [combinatorics/LINEAR_TRIFFERENT.md](combinatorics/LINEAR_TRIFFERENT.md): Counting failure with the dual, (3) |
 | COMB-TRIFFERENT-FLAGS | claim | proved / complete | For m=ceil((2k ln 3−ln(k/1000))/ln(81/25)) independent uniform maps from ternary k-space to ternary 2-space, with probability 1−exp(−Ω(k)) the product is injective and the fixed bases of all failed plane-line flags together form an independent list. | [combinatorics/LINEAR_TRIFFERENT.md](combinatorics/LINEAR_TRIFFERENT.md): Repairing all remaining triples, relation count, (2) and the equal-plane case |
+| COMB-TRIFFERENT-FOUR-WEIGHTS | claim | proved / complete | The full ternary pair enumerator and the disjoint C × C⊥ distribution give the same objective 3^n P. The projections obey (10)–(15) with the stated deletion and line hypotheses. | [combinatorics/PROJECTIVE_TRIFFERENT.md](combinatorics/PROJECTIVE_TRIFFERENT.md): Four weights and the transform through Counting full lines, (7)–(15) |
+| COMB-TRIFFERENT-FRACTIONAL-ARRAY | claim | proved / complete | At n=28, k=10 the 176-cell array satisfies the projected equations and inequalities with formal count strictly between 913867 and 913868. The first weights at full union are exactly 13,14,21,22. | [combinatorics/PROJECTIVE_TRIFFERENT.md](combinatorics/PROJECTIVE_TRIFFERENT.md): A limit of the projected program, base array; [combinatorics/replay/check_trifferent_pairs.py](combinatorics/replay/check_trifferent_pairs.py): verify_gap; [combinatorics/replay/trifferent_projection.txt](combinatorics/replay/trifferent_projection.txt): Common denominator and scaled disjoint counts |
 | COMB-TRIFFERENT-GLUING-INVARIANT | claim | proved / complete | The indicated six-vertex upward-closed polyhedron is closed under coordinatewise products and the rooted line and plane averages, and every member has weighted mean at least one. | [combinatorics/PROJECTIVE_TRIFFERENT.md](combinatorics/PROJECTIVE_TRIFFERENT.md): Planes joined at points, vertex reductions and averaging; [combinatorics/replay/check_trifferent_gluing.py](combinatorics/replay/check_trifferent_gluing.py): facets, inside, basic and plane |
 | COMB-TRIFFERENT-LOCAL-RANK | claim | proved / complete | For a ternary projective witness P(S)<(√5/3)^m minimal under deletion, every b≤23 deletions lose at most floor(b/2) ranks. If k>m/2, then m−k≥12. | [combinatorics/PROJECTIVE_TRIFFERENT.md](combinatorics/PROJECTIVE_TRIFFERENT.md): A deletion test and Weight certificates for deletion, (3)–(5); [combinatorics/replay/check_trifferent_weights.py](combinatorics/replay/check_trifferent_weights.py): PRICES and deletion for 3≤t≤11 |
 | COMB-TRIFFERENT-MATCH-DIRECTIONS | claim | proved / complete | For affine matching words each direction in an attained left letter cuts out a subgraph of minimum degree at least three. At girth g≥6 it touches at least 2·4^floor((g−1)/4)−1 left vertices and at least 6·4^floor((g−1)/4)−5 if one has rank two. | [combinatorics/LINEAR_TRIFFERENT.md](combinatorics/LINEAR_TRIFFERENT.md): Matching words at large girth, conditional probabilities and breadth-first tree |
 | COMB-TRIFFERENT-MATRICES | claim | proved / complete | With at least nine triangles in rank seven and thirteen in rank eight, unions of two disjoint ternary bases have minima 85291 and 390625. Appending a point in rank seven to reach at least thirteen triangles gives minimum 64375 on this restricted domain. | [combinatorics/PROJECTIVE_TRIFFERENT.md](combinatorics/PROJECTIVE_TRIFFERENT.md): Covering the matrices, graph normalization and exchanges; [combinatorics/replay/check_trifferent_bases.cpp](combinatorics/replay/check_trifferent_bases.cpp): realize, label, improves, visit, search, score and direct |
+| COMB-TRIFFERENT-PAIR-PRICES | claim | proved / complete | For the supports, branch restrictions and linear forms in the pair proof, every combined coefficient is at most 3^w and the certified lower bound exceeds 5^(n/2) for 6≤n≤27. | [combinatorics/PROJECTIVE_TRIFFERENT.md](combinatorics/PROJECTIVE_TRIFFERENT.md): Divisibility and the rational certificates; [combinatorics/replay/check_trifferent_pairs.py](combinatorics/replay/check_trifferent_pairs.py): forms, combine and verify_duals; [combinatorics/replay/trifferent_dual.txt](combinatorics/replay/trifferent_dual.txt): 25 blocks by length and case |
 | COMB-TRIFFERENT-PROJECTIVE-LIFT | claim | proved / complete | For m≥1 ternary projective points S of rank k the probability P(S) of failure with replacement is the mean of 3 to the negative rank of the zero section, including the zero functional. The linear trifference rate is at least −log₃ P(S)/(2m). | [combinatorics/PROJECTIVE_TRIFFERENT.md](combinatorics/PROJECTIVE_TRIFFERENT.md): Why this statistic, (1)–(2) |
 | COMB-TRIFFERENT-RANK-SIX | claim | proved / complete | In rank 2 through 6, for lengths left by the collision bound and minimum evaluation weight at least three, the ordered failure count is at least ceil(9^k (√5/3)^m). | [combinatorics/PROJECTIVE_TRIFFERENT.md](combinatorics/PROJECTIVE_TRIFFERENT.md): Searching all sections through rank six, lift costs and coverage; [combinatorics/replay/check_projective_trifferent.cpp](combinatorics/replay/check_projective_trifferent.cpp): price_six, lift, profile, finish and exhaustive section generation |
 | COMB-TRIFFERENT-TILT | claim | proved / complete | For a nonzero dual word of block weight w, (7) bounds the logarithm of its correction relative to (2/25)^w using the codimension and projection ranks of its coordinatewise annihilator in the code. | [combinatorics/LINEAR_TRIFFERENT.md](combinatorics/LINEAR_TRIFFERENT.md): A lower bound on each correction, (6)–(7) |

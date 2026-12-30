@@ -14,17 +14,21 @@ $2,1,\ldots,1$. Independent direct sums multiply the probabilities.
 
 **Theorem (Projective search).** Every witness satisfies
 $$
- 7\le k,\qquad 9\le m-k,\qquad
+ 28\le m,\qquad 9\le k,\qquad 12\le m-k,\qquad
  \frac{3^{k+1}-2}{9^k}<\beta^m,\qquad k<2m/3 .
 $$
-In particular $m\ge16$, with only rank seven left at that length.
 In a deletion-minimal witness, deleting any $b\le23$ points lowers
-rank by at most $\lfloor b/2\rfloor$. If such a witness has $k>m/2$,
-then $m-k\ge12$.
+rank by at most $\lfloor b/2\rfloor$.
 
-The critical case of fourteen points reduces to two bases. The
+The [second-order proof](#a-second-order-linear-program) gives the
+length bound using 25 rational certificates. At length 28 a
+[projection of the program](#a-limit-of-the-projected-program)
+admits a fractional solution that persists under products. Its
+support violates the full four-weight constraints.
+
+For two disjoint rank-seven bases the
 [intersection count](#two-bases-and-a-sharp-intersection-count)
-has exact minimum $85291$ there, strictly above $78125$. The key is
+has exact minimum $85291$, strictly above $78125$. The key is
 to count dependent triples before enumerating matrices. A low count
 already forces many failures. A high count forces the second basis
 to have many columns of weight two after a suitable basis choice.
@@ -657,7 +661,7 @@ $$
 Check $w=2,4$ directly, drop the two negative terms for odd $w$, and
 use $a^w\le a^6$ for larger even $w$. For $k\ge2m/3$ the cost per
 point is at most $(2\cdot0.257357+0.366926)/3<\tfrac12\ln(9/5)$.
-This completes the projective search theorem. Logarithms here and
+This proves the upper rank restriction. Logarithms here and
 below can be bounded by the [rational series](LINEAR_TRIFFERENT.md#a-lower-bound-on-each-correction)
 using reciprocals for arguments below one.
 
@@ -770,6 +774,353 @@ membership test by upward closure. The internal check passed 36 products,
 216 line assignments and 833515 plane orientations after the first
 entry was tested. This proves closure at every depth.
 
+## A second-order linear program
+
+**Theorem (Pair bound).** Every ternary projective set of length
+$n=m\le27$ has $P(S)\ge\beta^n$. At rank seven and length sixteen
+the failure count satisfies $N\ge43543$.
+
+The proof uses no enumeration of projective configurations. Keep the
+weight of $s$ and count dual words supported on its zeros. Those
+counts give the objective exactly. Reading the same array by columns
+exposes the full lines, including a distinction invisible to a count
+of dependent triples alone. A further identity comes from averaging
+the four weights at each fixed union size.
+
+### Four weights and the transform
+
+Write $C$ for the evaluation code, $D=C^\perp$, $M=3^k$. For an
+ordered pair $(s,x)$ in $C^2$ put
+$$
+ (w_1,w_2,w_3,w_4)=(|s|,|x|,|s+x|,|s-x|),\qquad
+ u=\tfrac13\sum_i w_i .
+$$
+Here $|s|$ is Hamming weight. At each nonzero coordinate pair exactly
+one of the four forms vanishes, so $u$ is the union size. The five
+coordinate counts are $n-u$ and $a_i=u-w_i$ for $1\le i\le4$.
+In particular, for joint counts $J_C$,
+$$
+ N=\sum_{w_2+w_3+w_4=2w_1} J_C(w_1,w_2,w_3,w_4)
+   =W_C(1,0,1,1,1),\qquad
+ W_C(t)=\sum_{s,x\in C}t_0^{n-u}\prod_{i=1}^4t_i^{a_i}.
+ \tag{7}
+$$
+This takes the coefficient sum with $a_1=0$. It includes all
+dependent failures and the origin once.
+
+These are [Yang's second-order types, Definitions 2.2, 2.5–2.6
+and Theorem 2.12](https://arxiv.org/pdf/1007.3108#page=4).
+They also give the complete level-two linear configuration over
+$\mathbb F_3$ in [Coregliano, Jeronimo and Jones, Theorem 5.27 and
+Corollary 5.46](https://arxiv.org/pdf/2112.09221#page=40), since
+every nonzero linear combination is a scalar multiple of one of
+the four forms. Their Theorem 6.1 concerns optimization of code
+size at prescribed minimum distance at higher levels. It gives no
+completeness assertion for (7) at level two.
+
+In the full program impose nonnegative coefficients for $W_C,W_D$,
+mass $M^2,|D|^2$, respectively, and the coefficient identities
+$$
+ M^2 W_D(t)=W_C(T),\qquad T_0=t_0+2\sum_{j=1}^4t_j,\qquad
+ T_i=t_0-\sum_{j=1}^4t_j+3t_{\pi(i)},\quad \pi=(12)(34).
+ \tag{8}
+$$
+Also impose symmetry in the four counts, the ordinary marginals
+(e.g. $M A_w$ pairs with $w_1=w$ for $A_w$ words of weight $w$),
+and the weights allowed in each code. The action of $\mathrm{GL}_2(3)$
+on the four lines has kernel the two scalars, hence induces $S_4$.
+For (8), sum the character of a fixed coordinate pair against the
+two nonzero points on each output line. The sum is two on the
+orthogonal line and minus one elsewhere. Multiplying over coordinates
+and summing over $C^2$ selects $D^2$ with factor $M^2$. The reverse
+identity follows by the same calculation.
+
+### A smaller array with the exact objective
+
+Apply character orthogonality also in just the second word.
+Let $F_{wj}$ count $(s,v)\in C\times D$ with disjoint supports
+and respective weights $w,j$. Use the homogeneous polynomial
+$$
+ H(Z,X,Y)=\sum_{w+j\le n} y_{wj} Z^{n-w-j}X^wY^j,\qquad
+ y_{wj}=F_{wj}/M.
+$$
+Write $p_w=y_{w0}=A_w/M$ and $B_j=\sum_w K^{(n)}_j(w)p_w=M y_{0j}$,
+where the superscript on (4)'s polynomial indicates its length.
+For every $s$, the dual of $C$ projected on its $n-w$ zeros is
+$D$ shortened to those zeros. Indeed a relation on the projection
+extends by zero to a word of $D$. Each projected word occurs equally
+often. Applying (4) there, or expanding the characters directly, gives
+$$
+ W_C(z,y,x,x,x)=\frac{M^2}{3^n}H(z+2y,3x,z-y),
+ \qquad 3^nP(S)=H(1,3,1)=\sum_{w,j}3^w y_{wj}.
+ \tag{9}
+$$
+The second equality uses $(z,x,y)=(1,1,0)$. For the analogous
+identity for $D$, transpose $F$ and replace $M$ by $|D|$ throughout.
+Impose both identities coefficientwise. The remaining proof uses
+only their consequences below, so all unused constraints of the
+full program can have price zero.
+
+In the **projected program** take $F\ge0$, $F_{00}=1$, with the
+stated axes and $w+j\le n$. For a deletion-minimal witness both
+codes have minimum weight at least three, by the
+[deletion test](#a-deletion-test) and projectivity. Omit indices
+one and two on either axis and throughout the array. Require
+$$
+ R_{w,i}=\sum_j K^{(n-w)}_i(j)y_{wj}\ge0,\qquad
+ C_{j,i}=\sum_w K^{(n-j)}_i(w)y_{wj}\ge0.                  \tag{10}
+$$
+For example $M^2 3^{w-n}R_{w,i}$ counts pairs in $C^2$ with
+$|s|=w$ and union size $w+i$. Both signs in (10) follow from
+the two projection identities.
+
+For nonzero $s$, let $b=n-w$ and let $d$ be the dimension of $C$
+shortened to its support. Then the $D$ shortening on the complement
+has size $3^{b-k+d}$. Since $d\ge1$, and $d\le\lfloor w/2\rfloor$
+for $w\le23$ by [deletion](#weight-certificates-for-deletion),
+$$
+ 3^{\max(0,b-k+1)}p_w\le \sum_j y_{wj}
+ \le 3^{b-k+\lfloor w/2\rfloor}p_w                       \tag{11}
+$$
+with only the lower bound imposed for larger $w$. For a column
+$j>0$ the lower factor on $y_{0j}$ is $3^{\max(0,k-j+1)}$ by
+interchanging codes. Its upper factor is $3^{\lfloor(n-j)/2\rfloor}$
+if $n-j\le23$, applying deletion to the $C$ shortening itself.
+For $j=3,4$ the lower factor is exact. A weight-three relation
+spans rank two. A weight-four relation spans rank at most three,
+and rank two would be a full line, whose relation code has eight
+words of weight three and no word of weight four. Thus
+$$
+ S_j=\sum_w y_{wj}-3^{1-j}B_j
+ \quad\text{is zero for }j=3,4\text{ and nonnegative for }j=5.
+ \tag{12}
+$$
+
+The symmetry in (7) gives a useful constraint even after projection.
+At each $u$ the mean first weight is $3u/4$, in the sense that the
+sum of $4w_1-3u$ vanishes. On the left of (9) this means applying
+$\partial_x-3\partial_y$ and setting $x=y$. The substitution gives
+$$
+ (\partial_X+\partial_Y-2\partial_Z)H(X+Y,X,Y)=0,              \tag{13}
+$$
+where differentiation precedes restriction. Denote the coefficient
+of $X^iY^{n-1-i}$ by $D_i$. This identity retains the mean of the
+four weights. Lifting each mean to a distribution on quadruples
+will matter at larger lengths.
+
+### Counting full lines from the column of weight three
+
+Let $L$ count full lines. If $v$ is a weight-three word of $D$,
+the $s$ disjoint from $v$ form a code of size $M/9$ on $n-3$
+positions. After the three positions are removed, the only possible
+identically zero position is the fourth point of that line. It
+contributes two weight-one words to the dual of this shortening.
+Each full line contributes eight choices of $v$. Consequently
+$$
+ G=C_{3,1}=\tfrac{16}9 L,\qquad
+ \tfrac29 B_3-G\ge0.                                       \tag{14}
+$$
+
+Take a maximal family of pairwise disjoint full lines. Unless they
+cover the set, their number is at most $c=\lfloor(n-1)/4\rfloor$.
+Assign each remaining line to a chosen line it meets. Two points
+on either line away from the intersection give a four-circuit
+when taken together with two on the other line. Its rank is three
+and every triple is independent. There are nine choices. The circuit
+determines the plane, which contains only one chosen line since two
+lines in a plane meet. The two points off that chosen line recover
+the assigned line. Thus these circuits are distinct and
+$$
+ B_4/2\ge9(L-c),\qquad \tfrac8{81}B_4-G\ge-\tfrac{16}9 c.       \tag{15}
+$$
+This argument works in every dimension.
+
+For the covering case through length 27, the $r=n/4\le6$ disjoint
+lines give a linear image $E\le(\mathbb F_3^2)^r$ by restriction to
+their spans. Each line separates any three distinct letters, so the
+[inner code theorem](LINEAR_TRIFFERENT.md) applies. Here is also a
+short verification for this range. Put $p=25/81$, $f(a)=(9/25)3^{{\bf1}_{a\ne0}}$.
+As in [the dual expansion](LINEAR_TRIFFERENT.md#counting-failure-with-the-dual),
+$$
+ P(S)/p^r=\sum_{v\in E^\perp}\mathbb E_{s\in E}
+ {\bf1}_{s_i\cdot v_i=0\ \forall i}\prod_i f(s_i).
+$$
+Indeed the allowed second letters form $\prod_i\langle s_i\rangle$.
+Their intersection with $E$ has size $|E|3^{|s|-2r}$ times the
+number of annihilating dual words, by the dimension formula.
+Here weights count nonzero blocks. The zero term is
+$\sum_{v\in E^\perp}(-2/25)^{|v|}$ by Fourier expansion of $f$.
+Disjointness makes every pair of block projections jointly onto,
+so any nonzero $v$ has weight $j\ge3$ (one block alone is also onto).
+Its equations sum to zero and thus hold with probability at least
+$3^{1-j}$. Its contribution is at least $3^{1-j}(9/25)^6$.
+At $j=3$ the constrained space has positive dimension since the
+rank is at least four. Some projection is then nonzero with
+probability at least $2/3$, giving an extra factor at least $7/3$.
+These bounds exceed $(2/25)^j$ for $j=3$ and for every $j\ge4$
+by direct comparison at four and then the ratio of successive terms.
+They pay for every negative summand.
+
+### Divisibility and the rational certificates
+
+The weights modulo three are values of the quadratic form
+$s\mapsto s\cdot s$ on $C$. Let $p^{(a)}=\sum_{w\equiv a\bmod3}p_w$.
+Diagonalize the form, splitting off a vector of nonzero norm and
+its orthogonal complement until the remainder vanishes. There
+are three possibilities.
+
+* All weights are divisible by three. Then $C\subseteq D$ by
+  polarization. For $|s|=3$, orthogonality rules out just one common
+  nonzero coordinate with $x$. The weight of $x$ off that triple
+  is therefore zero or one modulo three. In (10), $R_{3,i}=0$
+  for $i\equiv2\bmod3$.
+* One nonzero diagonal entry gives $p^{(1)}+p^{(2)}=2/3$.
+* At least two give $p^{(1)},p^{(2)}\ge2/9$. Two opposite signs
+  give masses $(5,2,2)/9$. Two equal signs give $(1,4,4)/9$
+  and three equal signs give $(9,6,12)/27$ up to exchanging
+  nonzero residues. Once each mass is at least $2/9$, convolution
+  with the remaining independent terms preserves this.
+
+For the finite proof choose a deletion-minimal witness of length
+at most 27. A nonzero code of minimum weight three or more
+needs at least three positions. At length three each of $C,D$ would
+have dimension at most one by injectivity on one position.
+Each generator matrix has projectively distinct columns, so at
+$n=4$ the two ranks are two and the set is a line. At five both
+ranks would be at least three. In the remaining range the covering
+case above is settled, and (15) applies. For $16\le n\le27$ set
+$h=2+\lfloor n/4\rfloor$. A witness needs $k\ge h$ by (1), since
+$(3^{k+1}-2)/9^k$ decreases and already suffices at $k=h-1$.
+Thus $U_j=3^{-h}B_j-y_{0j}\ge0$.
+
+The [integer multipliers](replay/trifferent_dual.txt) give a
+rational lower bound for (9). Each block starts with length, case
+and positive denominator. The cases are `any` without a residue
+restriction, `zero` for divisible weights, `four` or `six` for
+$p^{(1)}+p^{(2)}\ge4/9$ or $6/9$ respectively, and `both` for the
+two bounds $p^{(a)}\ge2/9$. At 20 use `zero` and `four`, at 24
+use `zero`, `both` and `six`. These exhaust the possibilities above.
+
+| Label | Form and lower bound |
+|---|---|
+| `unit`, `B1`, `B2` | $\sum p_w=1$, $B_1=B_2=0$ |
+| `Sj`, `Uj` | (12) and the rank bound $U_j\ge0$ |
+| `Rw.i`, `Cj.i` | (10), with the indicated equalities for `zero` |
+| `Di` | $D_i=0$ from (13) |
+| `tri`, `lines` | (14) and (15), using the displayed inequalities |
+| `mass`, `res1`, `res2` | The total nonzero residue mass or the two individual masses with the case bounds |
+
+Divide each signed multiplier by the block denominator. Inequalities
+have nonnegative multipliers. Write $b$ for the resulting sum of
+lower bounds and $v_{wj}$ for the combined coefficient of $y_{wj}$.
+The [checker](replay/check_trifferent_pairs.py) tests every allowed
+cell, including the axes, using exact arithmetic.
+$$
+ v_{wj}\le 3^w,\qquad b>0,\qquad b^2>5^n.
+$$
+Hence $3^nP(S)\ge b>5^{n/2}$, a contradiction. This proves the
+probability bound. The closest of the 25 comparisons occurs
+at length 24 for divisible weights, where $b>1.00004\cdot5^{12}$.
+
+This proof used the minimum-weight consequence of deletion. The other
+bounds in (11) are available even though their prices were unnecessary.
+Now $m\ge28$ gives $k\ge9$ by (1) at $k=8$. In a deletion-minimal
+witness either $k\le m/2$, giving nullity at least fourteen, or
+the [deletion argument](#weight-certificates-for-deletion) gives
+nullity at least twelve. Nullity cannot increase under deletion.
+Together with the [rank estimate](#rank-and-short-dependencies)
+this proves the projective search theorem.
+
+### An integer bound for all rank-seven sets of length sixteen
+
+The real threshold is $390625/9$. To get the stated integer
+bound even outside the deletion-minimal case, start at $(k,n)=(7,16)$
+and remove the support of a weight-two word whenever the minimum
+weight is two. The rank drops by exactly one, since two independent
+words on two positions would give a word of weight one. Thus
+$n=2k+2$ throughout and each step gives $N\ge5N'$ by (3), with $N'$
+the smaller count. Stop no later than $n=8$. A minimum weight of
+one at any stage gives a factor $7/(9\beta)$ over the probability
+target by the bound just proved on the complement, already giving
+$N>45290$ at the start. At $(3,8)$ the collision bound gives
+$5^4\cdot79>43543$ after restoration.
+
+At minimum weight at least three, with no disjoint line covering,
+the certificates for $n=10,12,14,16$ give respectively
+$3^nP\ge3328,15673,81534,391884$. Since the count at each stage
+is $3^nP/9$, rounding up before restoring the deleted pairs gives
+at least $43543$ in every case.
+
+A disjoint covering at $n=4r$ with $r=3,4$ has one scalar relation
+on the $r$ blocks, of weight $j$ between three and $r$. Its count is
+$$
+ \frac{25^r+25^{r-j}(6\cdot7^j+2(-2)^j)}{9}.
+$$
+Indeed, enforce the relation on both words by two character sums.
+The allowed pairs in a block are the union of the three slope
+subspaces $(s,\lambda s)$, with the origin counted once. On an
+active block six of the eight nontrivial frequency pairs annihilate
+one slope subspace, giving sum $9-2=7$. The other two annihilate
+none and give $-2$. Inactive blocks contribute 25.
+The counts are $1963$ at $r=3$ and $49075,45007$ at $r=4$.
+After restoration these also suffice. This proves the integer bound.
+
+## A limit of the projected program
+
+**Proposition (Projection gap).** For every $t\ge1$ the projected
+constraints admit a rational array at $(n,k)=(28t,10t)$ with
+$P/\beta^n<(983/1000)^t$. None of these arrays lifts to a
+nonnegative joint distribution satisfying the four-weight symmetry.
+
+Here the projected constraints are the support and axes of $F$,
+(10)–(13) including both deletion bounds, (14)–(15) with
+$c=\lfloor(n-1)/4\rfloor$, and the nonzero residue bounds of the
+`both` case. The objective is (9). The full pair identities are
+stronger. In particular this proposition gives no violating point set.
+
+The [rational array](replay/trifferent_projection.txt) starts with
+a denominator $d$ followed by triples $w,j,dF_{wj}$, with omitted
+entries zero. For $n=28,k=10$ the checker verifies those constraints,
+$B_3=B_4=40$, $L=5$, masses $(5,2,2)/9$, and
+$913867<N<913868$ for the formal objective $N=9^kP$. Even the
+weight-three word count on the first axis is fractional.
+
+Use $H^t$ for the larger parameters, multiplying by $M^t$ to recover
+the raw counts. The axes multiply and the ordinary MacWilliams
+substitution commutes with products. So do the row and column
+substitutions in (10), for example replacing $(Z,Y)$ by
+$(Z+2Y,Z-Y)$ for rows. Their coefficients stay nonnegative.
+Equation (13) is preserved by the product rule.
+
+For (11), take a term with total first weight $w=\sum w_i>0$.
+A zero-weight factor has row mass $3^{n-k}$ times its axis value,
+using the base parameters. The other lower exponents are
+$\max(0,n-w_i-k+1)$. Their sum, including the zero-weight factors,
+is at least $\max(0,tn-w-tk+1)$. For $w\le23$ each factor satisfies
+the upper bound and $\sum\lfloor w_i/2\rfloor\le\lfloor w/2\rfloor$.
+The lower column bound works identically with the ranks reversed.
+For a column whose total complement size is at most 23, every
+factor's complement size is at most 23, and the same floor inequality
+gives the column upper bound.
+
+Weights three through five come from a single nonzero block.
+Thus $B_3,B_4,B_5$ and the corresponding normalized column sums
+scale by $t$. So does $G$, since column zero has mass one in $H$
+and first moment $B_1=0$ under (10). This proves (12), (14) and
+(15) with $L=5t\le7t-1$. The residue law is a mixture of a point
+mass at zero with weight $1/3$ and the uniform law with weight $2/3$.
+Its convolution power replaces $1/3$ by $3^{-t}$. The objective
+ratio multiplies, as claimed.
+
+Finally consider the coefficient at *full* union size in (9).
+The checker finds $R_{w,28}>0$ exactly at $w=13,14,21,22$.
+In the power the union can be full only when it is full in each
+factor. First weight $13t$ therefore occurs, and no first weight
+exceeds $22t$. Symmetry would bound each of the other three by
+$22t$ as well. A tuple with first weight $13t$ could sum to at
+most $79t$, contradicting the required $84t$. Thus even exact
+balance of the mean can miss an impossible support.
+
 ## Replay and larger point searches
 
 From the repository root with GCC 13.3.0 and Python 3.12.3, assertions
@@ -781,6 +1132,7 @@ R=research/combinatorics/replay
 g++ -std=c++20 -O3 "$R/check_projective_trifferent.cpp" -o .scratch/check-projective
 .scratch/check-projective
 python3 "$R/check_trifferent_weights.py"
+python3 "$R/check_trifferent_pairs.py"
 g++ -std=c++20 -O3 -march=native "$R/check_trifferent_bases.cpp" -o .scratch/check-bases
 .scratch/check-bases
 python3 "$R/check_trifferent_gluing.py"
@@ -788,6 +1140,15 @@ g++ -std=c++20 -O3 -march=native "$R/search_projective_trifferent.cpp" -o .scrat
 .scratch/search-projective
 .scratch/search-projective --no-lines
 ~~~
+
+The pair checker needs only Python's standard library. The two
+retained text files are the complete inputs. The prices came from
+floating-point linear programming followed by rational rounding
+and slack adjustments. The length-28 point came from solving a
+set of active constraints over the rationals. Verification uses
+neither solver nor tolerances. It also compares (7)–(9) to direct
+pair counts and the full coefficient transform on a line and a
+six-coordinate code. These are internal checks.
 
 The [point search](replay/search_projective_trifferent.cpp) starts at a
 basis plus random points. A swap can propose any unused point or the
@@ -820,17 +1181,9 @@ from 85291 to 114883. The point swaps themselves supply no lower bound.
 ## Open projective question
 
 Does any ternary projective set satisfy $P(S)<\beta^{|S|}$?
-The first remaining length is sixteen, necessarily at rank seven.
-Here $N<390625/9$, so $N\le43399$ by (1). Every subset $U$ satisfies
-$|U|\le2r(U)+2$. One possible next step is to remove two points
-leaving two bases and bound the simultaneous triangle losses. In
-fact two bases exist inside the set. Start the partition argument
-with *all* uncovered elements. If at least three were uncovered,
-the reachable set would have size at least $2r(R)+3$. Thus an extremal pair of independent
-sets covers at least fourteen points, as required. The weight
-certificate forces at least thirteen triangles in the full set.
-By the four-extra-point bound no three full lines can have joint
-rank six. A union of four full lines is already excluded by the
-inner code theorem.
-An extension search must permit fewer than nine in the two bases
-unless a stronger selection lemma is proved.
+The first remaining length is 28. A deletion-minimal witness there
+would have $9\le k\le16$. For each union size $u$, require the
+marginals in (10) to come from a common nonnegative symmetric
+distribution on four weights at most $u$ summing to $3u$.
+This excludes the entire fractional family above. Whether the
+full second-order identities suffice at all lengths remains open.

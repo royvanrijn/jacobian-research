@@ -1622,7 +1622,8 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | COMB-TRIFFERENT-SIZE | proved | Maximum size of a linear trifferent code | Ternary linear codes of sufficiently large length N | lower: c√N (9/5)^(N/4), c>0 absolute |  |
 | COMB-TRIFFERENT-SHORT | proved | Minimum probability of failure to separate three draws | Additive codes over ternary pairs with n≥1 and either n≤115 or ternary codimension ≤106, independent uniform draws with replacement | exact: (25/81)^n |  |
 | COMB-TRIFFERENT-PARITY | proved | Affine dimension | Affine ternary subspaces on n≥1 pairs with covering prescribed-letter parity constraints | upper: n |  |
-| COMB-TRIFFERENT-PROJECTIVE | proved | Length of a strict projective witness | Nonempty ternary projective sets S with P(S)<(√5/3)^\|S\| | lower: 16 |  |
+| COMB-TRIFFERENT-PROJECTIVE | proved | Length of a strict projective witness | Nonempty ternary projective sets S with P(S)<(√5/3)^\|S\| | lower: 28 |  |
+| COMB-TRIFFERENT-PAIRS | proved | Ordered failure count N | Sixteen distinct ternary projective points spanning rank seven, independent draws with replacement | lower: 43543 |  |
 | COMB-TRIFFERENT-TWO-BASES | proved | Minimum ordered failure count for two bases | A∈GL_7(3), two ternary rows with coordinate pairs in F | exact: 85291 |  |
 | COMB-TRIFFERENT-TWO-BASES | proved | Minimum ordered failure count for two bases | A∈GL_8(3), two ternary rows with coordinate pairs in F | exact: 390625 |  |
 | COMB-TRIFFERENT-SPARSE | proved | Failure probability P(S) | Projective [I A] of size m with all row weights of A at most two or all column weights at most two | lower: (√5/3)^m |  |

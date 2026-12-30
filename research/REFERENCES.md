@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 3455 cited resources; 1263 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 3457 cited resources; 1263 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-344 scoped comparisons name 934 DAG nodes, including 435 of 9148 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+344 scoped comparisons name 934 DAG nodes, including 435 of 9150 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -401,6 +401,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [A combinatorial approach to matrix algebra](https://sites.math.rutgers.edu/~zeilberg/mamarimY/DM85.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; PBN-MACMAHON-CONTRACTION-GENERATING-FUNCTION |
 | [A combinatorial large sieve for Sidon sets, distances, and norm forms](https://arxiv.org/html/2606.17487v1) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-ABC-DIFFUSE-SMALL-RADICAL-ROOT-PROJECTIONS-DETERMINISTIC-COMPLEMENT, ARITH-ABC-ORIGINAL-ROOT-BLOCK-ABSOLUTE-RESIDUE-DEPTH-BOUND, ARITH-ABC-POSITIVE-COMPLETE-PRODUCT-IMAGE-ALL-PRIME-POWER-DEPTHS |
 | [A comparison of categories of Nori motivic sheaves](https://arxiv.org/abs/2509.21476v2) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
+| [A Complete Linear Programming Hierarchy for Linear Codes](https://arxiv.org/pdf/2112.09221#page=40) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; COMB-TRIFFERENT-FOUR-WEIGHTS, COMB-TRIFFERENT-PAIRS, COMB-TRIFFERENT-PROJECTION-GAP |
 | [A condition for a polynomial map to be invertible](https://doi.org/10.1007/BF01349234) | paper | citation_only | not retained; citation/application boundary recorded | 3 uses;  |
 | [A conjecture of Erdős on 3-powerful numbers](https://pub.math.leidenuniv.nl/~smitbde/edu/bachsem/3-powerful_abc-triple.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ERDOS939-COHN-VALUATIONS |
 | [A conjecture of Watkins for quadratic twists](https://arxiv.org/abs/2102.04185) | paper | source_read | not retained; citation/application boundary recorded | 3 uses; ARITH-HECKE-WATKINS-CONDITIONAL, ARITH-HECKE-WATKINS-RANK, EXT-HECKE-WATKINS-TWIST-NORMS |
@@ -2978,6 +2979,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Scrollar invariants, syzygies and representations of the symmetric group II](https://arxiv.org/pdf/2306.05269#page=31) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-WEIL-MOVING-MINORS |
 | [Second descent and rational points on Kummer varieties](https://www.math.univ-paris13.fr/~harpaz/Kummer_second_descent.pdf#page=13) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-HECKE-KUMMER-BR-GROUP, ARITH-HECKE-KUMMER-CROSS, EXT-HECKE-KUMMER-AFFINE |
 | [Second isogeny descents and the Birch and Swinnerton-Dyer conjectural formula](https://arxiv.org/pdf/1105.4018v2) | paper | source_read | [arithmetic/sources/creutz-miller-second-descent-1105.4018v2.pdf](arithmetic/sources/creutz-miller-second-descent-1105.4018v2.pdf) :: Theorem 1.1, p. 2 and §7.1, p. 27. | 3 uses; ARITH-HECKE-431-ABSOLUTE-THETA, ARITH-HECKE-RADO-EXAMPLES, ARITH-MORDELL-NORMALIZED-DERIVATIVE-SQUARE, EXT-ARITH-CREUTZ-MILLER-BSD-BELOW-5000 |
+| [Second-Order Weight Distributions](https://arxiv.org/pdf/1007.3108#page=4) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; COMB-TRIFFERENT-FOUR-WEIGHTS, COMB-TRIFFERENT-PAIRS, COMB-TRIFFERENT-PROJECTION-GAP |
 | [Secondary terms in counting functions for cubic fields](https://arxiv.org/pdf/1102.2914) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-ABC-MIXED-EUCLIDEAN-FIXED-SIXTH-ROOT, ARITH-ABC-SQUARE-CUBE-RESIDUAL-RADICAL, ARITH-ABC-SQUARE-CUBE-SIXTH-RATIONAL-ISOGENY-AVERAGE, EXT-ABC-QUADRATIC-THREE-TORSION-FIRST-MOMENT |
 | [Self-Correlations of Hurwitz Class Numbers](https://arxiv.org/abs/2402.01455) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; HYP-HECKE-LARGE-DIVISOR-PAIR-REMAINDER |
 | [Self-inversive polynomials whose zeros are on the unit circle](https://publi.math.unideb.hu/paper/985/download/10_5486_PMD_2004_3250.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-PHYSICAL-PAIRED-RADIAL-ELLIPSES |

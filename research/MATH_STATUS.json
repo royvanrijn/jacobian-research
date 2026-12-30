@@ -200810,7 +200810,7 @@
           "sources": [
             {
               "path": "combinatorics/LINEAR_TRIFFERENT.md",
-              "sha256": "9d934ec291756973cb44b5753e4d003a8dd9fac75cd0be1486279006d9866239",
+              "sha256": "72b08b3306e9588a66f898eb1637f66e3b0e77a86dc083d35597aa74b40bb32c",
               "locator": "Theorem (Linear size bound), Tetra expansion, repair and padding"
             }
           ],
@@ -200843,7 +200843,7 @@
           "sources": [
             {
               "path": "combinatorics/LINEAR_TRIFFERENT.md",
-              "sha256": "9d934ec291756973cb44b5753e4d003a8dd9fac75cd0be1486279006d9866239",
+              "sha256": "72b08b3306e9588a66f898eb1637f66e3b0e77a86dc083d35597aa74b40bb32c",
               "locator": "Theorem (Inner codes), projection bounds (4)–(5) and comparison (8)"
             }
           ],
@@ -200876,7 +200876,7 @@
           "sources": [
             {
               "path": "combinatorics/LINEAR_TRIFFERENT.md",
-              "sha256": "9d934ec291756973cb44b5753e4d003a8dd9fac75cd0be1486279006d9866239",
+              "sha256": "72b08b3306e9588a66f898eb1637f66e3b0e77a86dc083d35597aa74b40bb32c",
               "locator": "Proposition (Affine subcodes), direction count and projection onto inactive positions"
             }
           ],
@@ -200892,16 +200892,16 @@
         },
         {
           "id": "COMB-TRIFFERENT-PROJECTIVE",
-          "title": "No projective trifference gain through rank six or nullity eight",
+          "title": "Rank and nullity needed for a strict projective trifference gain",
           "state": "proved",
-          "scope": "For m≥1 points of rank k in ternary projective space, P(S)<(√5/3)^m requires k≥7, m−k≥9 and k<2m/3. In a deletion-minimal witness deleting b≤23 points loses at most floor(b/2) ranks, and k>m/2 requires m−k≥12.",
+          "scope": "Every ternary projective witness P(S)<(√5/3)^m requires m≥28, k≥9, m−k≥12 and k<2m/3. In a deletion-minimal witness deleting b≤23 points loses at most floor(b/2) ranks.",
           "canonical_source": "combinatorics/PROJECTIVE_TRIFFERENT.md",
-          "checker": "combinatorics/replay/check_projective_trifferent.cpp",
-          "artifact_hash": "sha256:9c34f346b6f7789f9d68401422bbab897f74e17d00488b540eb9123e310cefbb",
+          "checker": "combinatorics/replay/check_trifferent_pairs.py",
+          "artifact_hash": "sha256:c6aca79910a922c04972f314fcbb4a0ca73267f04b21fad28e761a4c3814444e",
           "evidence": [
-            "combinatorics/replay/check_projective_trifferent.cpp",
-            "combinatorics/replay/check_trifferent_weights.py",
-            "combinatorics/replay/check_trifferent_bases.cpp"
+            "combinatorics/replay/check_trifferent_pairs.py",
+            "combinatorics/replay/trifferent_dual.txt",
+            "combinatorics/replay/check_trifferent_weights.py"
           ],
           "proof_type": "hybrid",
           "independent_replay": false,
@@ -200909,12 +200909,12 @@
           "external_review": false,
           "review_status": "internal_only",
           "dependency_coverage": "complete",
-          "verification_note": "The section search covers rank through six. Coset weight certificates cover deletions through 23. The two-basis search with a single extension excludes lengths 14–15 and rank eight at 16. Point swaps are exploratory. No unrestricted rate upper bound follows.",
+          "verification_note": "The pair bound through length 27 and collisions exclude rank through eight. The deletion theorem gives the nullity bound. Arbitrary length remains open.",
           "sources": [
             {
               "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
-              "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
-              "locator": "Theorem (Projective search), deletion, sections, two bases and entropy"
+              "sha256": "674d50ba9e35d088952330e0bf98dc5e299c3cb4804d051fb59ce84d92a827ba",
+              "locator": "Theorem (Projective search), deletion, pair bound and entropy"
             }
           ],
           "bounds": [
@@ -200922,11 +200922,76 @@
               "quantity": "Length of a strict projective witness",
               "domain": "Nonempty ternary projective sets S with P(S)<(√5/3)^|S|",
               "sense": "lower",
-              "expression": "16",
-              "value": 16,
+              "expression": "28",
+              "value": 28,
               "units": "points"
             }
           ]
+        },
+        {
+          "id": "COMB-TRIFFERENT-PAIRS",
+          "title": "A second-order bound for projective trifference through length 27",
+          "state": "proved",
+          "scope": "Every ternary projective set with 1≤n≤27 has P(S)≥(√5/3)^n. At rank seven and length sixteen the ordered failure count is at least 43543.",
+          "canonical_source": "combinatorics/PROJECTIVE_TRIFFERENT.md",
+          "checker": "combinatorics/replay/check_trifferent_pairs.py",
+          "artifact_hash": "sha256:c6aca79910a922c04972f314fcbb4a0ca73267f04b21fad28e761a4c3814444e",
+          "evidence": [
+            "combinatorics/replay/check_trifferent_pairs.py",
+            "combinatorics/replay/trifferent_dual.txt"
+          ],
+          "proof_type": "hybrid",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "verification_note": "Rational inequalities on disjoint primal and dual supports, with a separate argument for a covering by lines. Restore low-weight deletions before bounding all rank-seven sets. No claim of an exact minimum.",
+          "sources": [
+            {
+              "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
+              "sha256": "674d50ba9e35d088952330e0bf98dc5e299c3cb4804d051fb59ce84d92a827ba",
+              "locator": "Theorem (Pair bound), (7)–(15) and the integer bound"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Ordered failure count N",
+              "domain": "Sixteen distinct ternary projective points spanning rank seven, independent draws with replacement",
+              "sense": "lower",
+              "expression": "43543",
+              "value": 43543,
+              "units": "ordered pairs"
+            }
+          ]
+        },
+        {
+          "id": "COMB-TRIFFERENT-PROJECTION-GAP",
+          "title": "An exponential gap in the projected pair program",
+          "state": "proved",
+          "scope": "For every t≥1 the disjoint-support relaxation at length 28t and rank 10t admits a rational array with P/β^(28t)<(983/1000)^t. None lifts to a symmetric joint four-weight distribution.",
+          "canonical_source": "combinatorics/PROJECTIVE_TRIFFERENT.md",
+          "checker": "combinatorics/replay/check_trifferent_pairs.py",
+          "artifact_hash": "sha256:c6aca79910a922c04972f314fcbb4a0ca73267f04b21fad28e761a4c3814444e",
+          "evidence": [
+            "combinatorics/replay/check_trifferent_pairs.py",
+            "combinatorics/replay/trifferent_projection.txt"
+          ],
+          "proof_type": "hybrid",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "verification_note": "Exact check of one fractional array, followed by a product proof. The full second-order constraints exclude the family. It supplies no violating code.",
+          "sources": [
+            {
+              "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
+              "sha256": "674d50ba9e35d088952330e0bf98dc5e299c3cb4804d051fb59ce84d92a827ba",
+              "locator": "Proposition (Projection gap) and the full-union obstruction"
+            }
+          ],
+          "bounds": []
         },
         {
           "id": "COMB-TRIFFERENT-TWO-BASES",
@@ -200950,7 +201015,7 @@
           "sources": [
             {
               "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
-              "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
+              "sha256": "674d50ba9e35d088952330e0bf98dc5e299c3cb4804d051fb59ce84d92a827ba",
               "locator": "Theorem (Two bases) and Returning from matrices to arbitrary sets"
             }
           ],
@@ -200992,7 +201057,7 @@
           "sources": [
             {
               "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
-              "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
+              "sha256": "674d50ba9e35d088952330e0bf98dc5e299c3cb4804d051fb59ce84d92a827ba",
               "locator": "Proposition (Sparse bases), matching and path entropy bounds"
             }
           ],
@@ -201025,7 +201090,7 @@
           "sources": [
             {
               "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
-              "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
+              "sha256": "674d50ba9e35d088952330e0bf98dc5e299c3cb4804d051fb59ce84d92a827ba",
               "locator": "Proposition (Four extra points), conditional character means and the missing line direction"
             }
           ],
@@ -201058,7 +201123,7 @@
           "sources": [
             {
               "path": "combinatorics/LINEAR_TRIFFERENT.md",
-              "sha256": "9d934ec291756973cb44b5753e4d003a8dd9fac75cd0be1486279006d9866239",
+              "sha256": "72b08b3306e9588a66f898eb1637f66e3b0e77a86dc083d35597aa74b40bb32c",
               "locator": "Proposition (Matching words at large girth)"
             }
           ],
@@ -201091,7 +201156,7 @@
           "sources": [
             {
               "path": "combinatorics/LINEAR_TRIFFERENT.md",
-              "sha256": "9d934ec291756973cb44b5753e4d003a8dd9fac75cd0be1486279006d9866239",
+              "sha256": "72b08b3306e9588a66f898eb1637f66e3b0e77a86dc083d35597aa74b40bb32c",
               "locator": "Theorem (Coupled blocks), common slope bound and cycle calculation"
             }
           ],
@@ -201126,7 +201191,7 @@
           "sources": [
             {
               "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
-              "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
+              "sha256": "674d50ba9e35d088952330e0bf98dc5e299c3cb4804d051fb59ce84d92a827ba",
               "locator": "Proposition (Point gluing), conditional products and induction on pieces"
             }
           ],
@@ -204684,7 +204749,7 @@
         "One ternary column gives T_L(N) ≥ c√N (9/5)^(N/4) for large N. Additive inner codes over nine symbols cannot beat (25/81)^n through length 115 or at any length with ternary codimension at most 106. The strict linear rate question remains open here.",
         "Contraction leaves at most two odd cycles joined by a marked matching edge. One exchange works on the eight trapped classes and their indicated continuations. It fails in general, even without separating triangles. Disjoint exchanges can cost arbitrarily many cycles when two successive exchanges suffice. At degree five, a local degree condition and a construction with boundary length at most seven give repairs. All three exterior pairings can be prescribed independently even with internal six-connectivity. A local contact condition gives a direct repair. A common second bit can fail at order 42. Allowing all three initial projections still fails at order 45. The one-of-four question remains open.",
         "The repair polynomial counts disjoint alternating cycles. Its least exponent is unbounded even at minimum degree five without separating triangles. The examples still have separating quadrilaterals. They do not bound the number of successive exchanges using intermediate matchings.",
-        "A strict projective witness requires rank at least seven and nullity at least nine. At length sixteen only rank seven remains. The two-basis minima at ranks seven and eight are 85291 and 390625. Sparse rows or columns, point gluing and the specified complete Tetra couplings give no strict gain at any length.",
+        "A strict projective witness requires at least 28 points, rank nine or higher and nullity at least twelve. At rank seven and length sixteen N≥43543. A fractional family beats the target in the projected program but violates the full four-weight symmetry. The two-basis minima at ranks seven and eight are 85291 and 390625.",
         "Moving the uncoloured vertex escapes each of eight stored trapped classes. At two adjacent degree-five vertices an unfillable exterior class would have at least 72 members. For degrees five and six the transfer counts satisfy a six-dimensional system after projection. The choice of an exterior class with a filling remains open."
       ]
     },
@@ -579544,7 +579609,7 @@
         "sources": [
           {
             "path": "combinatorics/LINEAR_TRIFFERENT.md",
-            "sha256": "9d934ec291756973cb44b5753e4d003a8dd9fac75cd0be1486279006d9866239",
+            "sha256": "72b08b3306e9588a66f898eb1637f66e3b0e77a86dc083d35597aa74b40bb32c",
             "locator": "Repairing all remaining triples, relation count, (2) and the equal-plane case"
           }
         ],
@@ -579562,7 +579627,7 @@
         "sources": [
           {
             "path": "combinatorics/LINEAR_TRIFFERENT.md",
-            "sha256": "9d934ec291756973cb44b5753e4d003a8dd9fac75cd0be1486279006d9866239",
+            "sha256": "72b08b3306e9588a66f898eb1637f66e3b0e77a86dc083d35597aa74b40bb32c",
             "locator": "Counting failure with the dual, (3)"
           }
         ],
@@ -579580,7 +579645,7 @@
         "sources": [
           {
             "path": "combinatorics/LINEAR_TRIFFERENT.md",
-            "sha256": "9d934ec291756973cb44b5753e4d003a8dd9fac75cd0be1486279006d9866239",
+            "sha256": "72b08b3306e9588a66f898eb1637f66e3b0e77a86dc083d35597aa74b40bb32c",
             "locator": "A lower bound on each correction, (6)–(7)"
           }
         ],
@@ -579598,7 +579663,7 @@
         "sources": [
           {
             "path": "combinatorics/LINEAR_TRIFFERENT.md",
-            "sha256": "9d934ec291756973cb44b5753e4d003a8dd9fac75cd0be1486279006d9866239",
+            "sha256": "72b08b3306e9588a66f898eb1637f66e3b0e77a86dc083d35597aa74b40bb32c",
             "locator": "Parity constraints at arbitrary length, character sum in characteristic two"
           }
         ],
@@ -579616,7 +579681,7 @@
         "sources": [
           {
             "path": "combinatorics/LINEAR_TRIFFERENT.md",
-            "sha256": "9d934ec291756973cb44b5753e4d003a8dd9fac75cd0be1486279006d9866239",
+            "sha256": "72b08b3306e9588a66f898eb1637f66e3b0e77a86dc083d35597aa74b40bb32c",
             "locator": "From blocks to a ternary code, (1)"
           }
         ],
@@ -579636,7 +579701,7 @@
         "sources": [
           {
             "path": "combinatorics/LINEAR_TRIFFERENT.md",
-            "sha256": "9d934ec291756973cb44b5753e4d003a8dd9fac75cd0be1486279006d9866239",
+            "sha256": "72b08b3306e9588a66f898eb1637f66e3b0e77a86dc083d35597aa74b40bb32c",
             "locator": "Open rate question"
           }
         ],
@@ -579656,7 +579721,7 @@
         "sources": [
           {
             "path": "combinatorics/LINEAR_TRIFFERENT.md",
-            "sha256": "9d934ec291756973cb44b5753e4d003a8dd9fac75cd0be1486279006d9866239",
+            "sha256": "72b08b3306e9588a66f898eb1637f66e3b0e77a86dc083d35597aa74b40bb32c",
             "locator": "Open rate question"
           }
         ],
@@ -579674,11 +579739,85 @@
         "sources": [
           {
             "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
-            "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
+            "sha256": "674d50ba9e35d088952330e0bf98dc5e299c3cb4804d051fb59ce84d92a827ba",
             "locator": "Why this statistic, (1)–(2)"
           }
         ],
         "evidence_type": "written_proof"
+      },
+      {
+        "id": "COMB-TRIFFERENT-FOUR-WEIGHTS",
+        "title": "Disjoint supports and the joint four weights",
+        "scope": "The full ternary pair enumerator and the disjoint C × C⊥ distribution give the same objective 3^n P. The projections obey (10)–(15) with the stated deletion and line hypotheses.",
+        "topic": "combinatorics",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
+            "sha256": "674d50ba9e35d088952330e0bf98dc5e299c3cb4804d051fb59ce84d92a827ba",
+            "locator": "Four weights and the transform through Counting full lines, (7)–(15)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "COMB-TRIFFERENT-PAIR-PRICES",
+        "title": "Rational dual bounds in 25 cases",
+        "scope": "For the supports, branch restrictions and linear forms in the pair proof, every combined coefficient is at most 3^w and the certified lower bound exceeds 5^(n/2) for 6≤n≤27.",
+        "topic": "combinatorics",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
+            "sha256": "674d50ba9e35d088952330e0bf98dc5e299c3cb4804d051fb59ce84d92a827ba",
+            "locator": "Divisibility and the rational certificates"
+          },
+          {
+            "path": "combinatorics/replay/check_trifferent_pairs.py",
+            "sha256": "c6aca79910a922c04972f314fcbb4a0ca73267f04b21fad28e761a4c3814444e",
+            "locator": "forms, combine and verify_duals"
+          },
+          {
+            "path": "combinatorics/replay/trifferent_dual.txt",
+            "sha256": "b1ac8db9153f078c0f5b6bf241cbc060f219810e4c48df757bf39293601406d1",
+            "locator": "25 blocks by length and case"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "COMB-TRIFFERENT-FRACTIONAL-ARRAY",
+        "title": "Rational solution of the projected constraints at length 28",
+        "scope": "At n=28, k=10 the 176-cell array satisfies the projected equations and inequalities with formal count strictly between 913867 and 913868. The first weights at full union are exactly 13,14,21,22.",
+        "topic": "combinatorics",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
+            "sha256": "674d50ba9e35d088952330e0bf98dc5e299c3cb4804d051fb59ce84d92a827ba",
+            "locator": "A limit of the projected program, base array"
+          },
+          {
+            "path": "combinatorics/replay/check_trifferent_pairs.py",
+            "sha256": "c6aca79910a922c04972f314fcbb4a0ca73267f04b21fad28e761a4c3814444e",
+            "locator": "verify_gap"
+          },
+          {
+            "path": "combinatorics/replay/trifferent_projection.txt",
+            "sha256": "70824cba9a8b482e6441e0c768d68f07abb1c06f61599389e89643424698791c",
+            "locator": "Common denominator and scaled disjoint counts"
+          }
+        ],
+        "evidence_type": "exact_certificate"
       },
       {
         "id": "COMB-TRIFFERENT-LOCAL-RANK",
@@ -579692,7 +579831,7 @@
         "sources": [
           {
             "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
-            "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
+            "sha256": "674d50ba9e35d088952330e0bf98dc5e299c3cb4804d051fb59ce84d92a827ba",
             "locator": "A deletion test and Weight certificates for deletion, (3)–(5)"
           },
           {
@@ -579715,7 +579854,7 @@
         "sources": [
           {
             "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
-            "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
+            "sha256": "674d50ba9e35d088952330e0bf98dc5e299c3cb4804d051fb59ce84d92a827ba",
             "locator": "A lower bound from the number of triangles, (4) and (6)"
           },
           {
@@ -579738,7 +579877,7 @@
         "sources": [
           {
             "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
-            "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
+            "sha256": "674d50ba9e35d088952330e0bf98dc5e299c3cb4804d051fb59ce84d92a827ba",
             "locator": "Covering the matrices, graph normalization and exchanges"
           },
           {
@@ -579761,7 +579900,7 @@
         "sources": [
           {
             "path": "combinatorics/LINEAR_TRIFFERENT.md",
-            "sha256": "9d934ec291756973cb44b5753e4d003a8dd9fac75cd0be1486279006d9866239",
+            "sha256": "72b08b3306e9588a66f898eb1637f66e3b0e77a86dc083d35597aa74b40bb32c",
             "locator": "Matching words at large girth, conditional probabilities and breadth-first tree"
           }
         ],
@@ -579779,7 +579918,7 @@
         "sources": [
           {
             "path": "combinatorics/LINEAR_TRIFFERENT.md",
-            "sha256": "9d934ec291756973cb44b5753e4d003a8dd9fac75cd0be1486279006d9866239",
+            "sha256": "72b08b3306e9588a66f898eb1637f66e3b0e77a86dc083d35597aa74b40bb32c",
             "locator": "Tetra blocks with shared linear inputs, (9) and the root induction"
           }
         ],
@@ -579797,7 +579936,7 @@
         "sources": [
           {
             "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
-            "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
+            "sha256": "674d50ba9e35d088952330e0bf98dc5e299c3cb4804d051fb59ce84d92a827ba",
             "locator": "Searching all sections through rank six, lift costs and coverage"
           },
           {
@@ -579820,7 +579959,7 @@
         "sources": [
           {
             "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
-            "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
+            "sha256": "674d50ba9e35d088952330e0bf98dc5e299c3cb4804d051fb59ce84d92a827ba",
             "locator": "Rank and short dependencies, basis law and redundant rank increments"
           }
         ],
@@ -579838,7 +579977,7 @@
         "sources": [
           {
             "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
-            "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
+            "sha256": "674d50ba9e35d088952330e0bf98dc5e299c3cb4804d051fb59ce84d92a827ba",
             "locator": "Proposition (Short dependencies), truncated product and deletion of pivot positions"
           }
         ],
@@ -579856,7 +579995,7 @@
         "sources": [
           {
             "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
-            "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
+            "sha256": "674d50ba9e35d088952330e0bf98dc5e299c3cb4804d051fb59ce84d92a827ba",
             "locator": "Planes joined at points, vertex reductions and averaging"
           },
           {
@@ -579881,11 +580020,11 @@
         "sources": [
           {
             "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
-            "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
+            "sha256": "674d50ba9e35d088952330e0bf98dc5e299c3cb4804d051fb59ce84d92a827ba",
             "locator": "Open projective question"
           }
         ],
-        "next_action": "At m=16, k=7, N≤43399, search two bases plus two columns with at least thirteen triangles overall and no three full lines of joint rank six. Bound triangle losses on choosing the bases."
+        "next_action": "At n=28 a deletion-minimal witness needs 9≤k≤16. For each union size lift the transformed weight marginal to a symmetric four-weight distribution with sum three times that size, and couple both lifts by (8)."
       },
       {
         "id": "COMB-BINARY-MINIMAL-SPANS",
@@ -893011,7 +893150,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/LINEAR_TRIFFERENT.md",
-          "sha256": "9d934ec291756973cb44b5753e4d003a8dd9fac75cd0be1486279006d9866239",
+          "sha256": "72b08b3306e9588a66f898eb1637f66e3b0e77a86dc083d35597aa74b40bb32c",
           "locator": "Theorem (Linear size bound), Tetra expansion, repair and padding"
         },
         "assessment": "Prescribe one ternary functional on the independent bases. The argument is existential and leaves the limiting rate bound unchanged."
@@ -893027,7 +893166,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/LINEAR_TRIFFERENT.md",
-          "sha256": "9d934ec291756973cb44b5753e4d003a8dd9fac75cd0be1486279006d9866239",
+          "sha256": "72b08b3306e9588a66f898eb1637f66e3b0e77a86dc083d35597aa74b40bb32c",
           "locator": "Theorem (Inner codes), projection bounds (4)–(5) and comparison (8)"
         },
         "assessment": "Minimize length subject to a codimension bound. Compression either preserves this bound or already satisfies the required estimate. Rational comparisons cover all odd weights in scope. The result gives no general rate upper bound."
@@ -893042,7 +893181,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/LINEAR_TRIFFERENT.md",
-          "sha256": "9d934ec291756973cb44b5753e4d003a8dd9fac75cd0be1486279006d9866239",
+          "sha256": "72b08b3306e9588a66f898eb1637f66e3b0e77a86dc083d35597aa74b40bb32c",
           "locator": "Proposition (Affine subcodes), direction count and projection onto inactive positions"
         },
         "assessment": "Count incidences with a basis of the span of active forms and use collisions. Applies to any local relabeling of the parity family or simple bipartite matching words."
@@ -893058,7 +893197,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/LINEAR_TRIFFERENT.md",
-          "sha256": "9d934ec291756973cb44b5753e4d003a8dd9fac75cd0be1486279006d9866239",
+          "sha256": "72b08b3306e9588a66f898eb1637f66e3b0e77a86dc083d35597aa74b40bb32c",
           "locator": "From blocks to a ternary code, (1) and Open rate question"
         },
         "assessment": "Combine the hypothetical strict inequality with the proved linear concatenation estimate. Other routes are possible."
@@ -893068,21 +893207,52 @@
         "premises": [
           "COMB-TRIFFERENT-PROJECTIVE-LIFT",
           "COMB-TRIFFERENT-LOCAL-RANK",
-          "COMB-TRIFFERENT-RANK-SIX",
           "COMB-TRIFFERENT-BASIS",
-          "COMB-TRIFFERENT-TWO-BASES",
-          "COMB-TRIFFERENT-TRIANGLES",
-          "COMB-TRIFFERENT-MATRICES"
+          "COMB-TRIFFERENT-PAIRS"
         ],
         "conclusion": "COMB-TRIFFERENT-PROJECTIVE",
         "status": "proved",
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
-          "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
-          "locator": "Theorem (Projective search) and Returning from matrices to arbitrary sets"
+          "sha256": "674d50ba9e35d088952330e0bf98dc5e299c3cb4804d051fb59ce84d92a827ba",
+          "locator": "Theorem (Projective search), conclusion of Divisibility and the rational certificates"
         },
-        "assessment": "The section search covers rank through six. Coset weight certificates cover deletions through 23. The two-basis search with a single extension excludes lengths 14–15 and rank eight at 16. Point swaps are exploratory. No unrestricted rate upper bound follows."
+        "assessment": "The pair bound through length 27 and collisions exclude rank through eight. The deletion theorem gives the nullity bound. Arbitrary length remains open."
+      },
+      {
+        "id": "RULE-COMB-TRIFFERENT-PAIRS",
+        "premises": [
+          "COMB-TRIFFERENT-PROJECTIVE-LIFT",
+          "COMB-TRIFFERENT-LOCAL-RANK",
+          "COMB-TRIFFERENT-FOUR-WEIGHTS",
+          "COMB-TRIFFERENT-PAIR-PRICES"
+        ],
+        "conclusion": "COMB-TRIFFERENT-PAIRS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
+          "sha256": "674d50ba9e35d088952330e0bf98dc5e299c3cb4804d051fb59ce84d92a827ba",
+          "locator": "Theorem (Pair bound), (7)–(15) and the integer bound"
+        },
+        "assessment": "Rational inequalities on disjoint primal and dual supports, with a separate argument for a covering by lines. Restore low-weight deletions before bounding all rank-seven sets. No claim of an exact minimum."
+      },
+      {
+        "id": "RULE-COMB-TRIFFERENT-PROJECTION-GAP",
+        "premises": [
+          "COMB-TRIFFERENT-FOUR-WEIGHTS",
+          "COMB-TRIFFERENT-FRACTIONAL-ARRAY"
+        ],
+        "conclusion": "COMB-TRIFFERENT-PROJECTION-GAP",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
+          "sha256": "674d50ba9e35d088952330e0bf98dc5e299c3cb4804d051fb59ce84d92a827ba",
+          "locator": "Proposition (Projection gap) and the full-union obstruction"
+        },
+        "assessment": "Exact check of one fractional array, followed by a product proof. The full second-order constraints exclude the family. It supplies no violating code."
       },
       {
         "id": "RULE-COMB-TRIFFERENT-TWO-BASES",
@@ -893098,7 +893268,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
-          "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
+          "sha256": "674d50ba9e35d088952330e0bf98dc5e299c3cb4804d051fb59ce84d92a827ba",
           "locator": "Theorem (Two bases) and Returning from matrices to arbitrary sets"
         },
         "assessment": "Integer counts after an exact weight bound and enumeration up to signs, permutations, inversion and improving exchanges. The rank-seven one-point extension count is a restricted minimum."
@@ -893113,7 +893283,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
-          "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
+          "sha256": "674d50ba9e35d088952330e0bf98dc5e299c3cb4804d051fb59ce84d92a827ba",
           "locator": "Proposition (Sparse bases), matching and path entropy bounds"
         },
         "assessment": "Different sign laws apply to the two support conditions. The matrix need not be square."
@@ -893129,7 +893299,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
-          "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
+          "sha256": "674d50ba9e35d088952330e0bf98dc5e299c3cb4804d051fb59ce84d92a827ba",
           "locator": "Proposition (Four extra points), conditional character means and the missing line direction"
         },
         "assessment": "Condition on failure on the independent lines. Double occurrences at weight two form a matching. A triangle requires its rank factor and a complete extra line uses the additive bound at codimension at most two."
@@ -893144,7 +893314,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/LINEAR_TRIFFERENT.md",
-          "sha256": "9d934ec291756973cb44b5753e4d003a8dd9fac75cd0be1486279006d9866239",
+          "sha256": "72b08b3306e9588a66f898eb1637f66e3b0e77a86dc083d35597aa74b40bb32c",
           "locator": "Proposition (Matching words at large girth)"
         },
         "assessment": "The bound concerns direct affine extraction from the matching family. It does not cover nonlinear codes."
@@ -893160,7 +893330,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/LINEAR_TRIFFERENT.md",
-          "sha256": "9d934ec291756973cb44b5753e4d003a8dd9fac75cd0be1486279006d9866239",
+          "sha256": "72b08b3306e9588a66f898eb1637f66e3b0e77a86dc083d35597aa74b40bb32c",
           "locator": "Theorem (Coupled blocks), common slope bound and cycle calculation"
         },
         "assessment": "Recursive averaging reduces to a short additive block or a common-slope estimate. The statement requires complete Tetra blocks and the stated independent inputs."
@@ -893176,7 +893346,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
-          "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
+          "sha256": "674d50ba9e35d088952330e0bf98dc5e299c3cb4804d051fb59ce84d92a827ba",
           "locator": "Proposition (Point gluing), conditional products and induction on pieces"
         },
         "assessment": "The exact check certifies the finite local invariant. The span hypothesis gives the conditional independence needed to iterate at arbitrary length."
@@ -893192,7 +893362,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
-          "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
+          "sha256": "674d50ba9e35d088952330e0bf98dc5e299c3cb4804d051fb59ce84d92a827ba",
           "locator": "Why this statistic, (2)"
         },
         "assessment": "A strict projective example gives a strict improvement by independent uniform linear maps."
@@ -1050879,6 +1051049,62 @@
               "nodes": [
                 "COMB-TRIFFERENT-SIZE",
                 "GAP-COMB-TRIFFERENT-RATE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-TRIFFERENT-YANG",
+          "title": "Second-Order Weight Distributions",
+          "citation": "Shengtian Yang, arXiv:1007.3108v3, Definitions 2.2, 2.5–2.6 and Theorem 2.12.",
+          "identifiers": {
+            "arxiv": "1007.3108"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1007.3108#page=4"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "The simultaneous scalar orbits and the transform for two linear subspaces. Equation (8) gives the ternary character proof.",
+          "uses": [
+            {
+              "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
+              "locator": "Definitions 2.2, 2.5–2.6 and Theorem 2.12",
+              "role": "context",
+              "nodes": [
+                "COMB-TRIFFERENT-FOUR-WEIGHTS",
+                "COMB-TRIFFERENT-PAIRS",
+                "COMB-TRIFFERENT-PROJECTION-GAP"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-TRIFFERENT-HIERARCHY",
+          "title": "A Complete Linear Programming Hierarchy for Linear Codes",
+          "citation": "Leonardo Nagami Coregliano, Fernando Granha Jeronimo and Chris Jones, arXiv:2112.09221v1, Theorem 5.27, Corollary 5.46 and Theorem 6.1.",
+          "identifiers": {
+            "arxiv": "2112.09221"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2112.09221#page=40"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "The finite-field scheme records all linear combinations. The completeness theorem concerns code size at specified distance. The failure objective and its projected constraints are proved here.",
+          "uses": [
+            {
+              "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
+              "locator": "Theorem 5.27, Corollary 5.46 and Theorem 6.1",
+              "role": "context",
+              "nodes": [
+                "COMB-TRIFFERENT-FOUR-WEIGHTS",
+                "COMB-TRIFFERENT-PAIRS",
+                "COMB-TRIFFERENT-PROJECTION-GAP"
               ]
             }
           ]
@@ -1438938,7 +1439164,7 @@
         },
         {
           "path": "combinatorics/LINEAR_TRIFFERENT.md",
-          "sha256": "9d934ec291756973cb44b5753e4d003a8dd9fac75cd0be1486279006d9866239",
+          "sha256": "72b08b3306e9588a66f898eb1637f66e3b0e77a86dc083d35597aa74b40bb32c",
           "claims": [
             "COMB-TRIFFERENT-FLAGS",
             "COMB-TRIFFERENT-DUAL",
@@ -1439015,7 +1439241,7 @@
         },
         {
           "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
-          "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
+          "sha256": "674d50ba9e35d088952330e0bf98dc5e299c3cb4804d051fb59ce84d92a827ba",
           "claims": [
             "COMB-TRIFFERENT-PROJECTIVE-LIFT",
             "COMB-TRIFFERENT-LOCAL-RANK",
@@ -1439029,7 +1439255,12 @@
             "COMB-TRIFFERENT-MATRICES",
             "COMB-TRIFFERENT-TWO-BASES",
             "COMB-TRIFFERENT-SPARSE",
-            "COMB-TRIFFERENT-FOUR-EXTRAS"
+            "COMB-TRIFFERENT-FOUR-EXTRAS",
+            "COMB-TRIFFERENT-FOUR-WEIGHTS",
+            "COMB-TRIFFERENT-PAIR-PRICES",
+            "COMB-TRIFFERENT-FRACTIONAL-ARRAY",
+            "COMB-TRIFFERENT-PAIRS",
+            "COMB-TRIFFERENT-PROJECTION-GAP"
           ],
           "dependencies": [],
           "gaps": [
@@ -1439049,7 +1439280,7 @@
             {
               "locator": "Theorem (Two bases).** For $A\\in\\mathrm{GL}_k(3)$,",
               "kind": "theorem",
-              "line": 254,
+              "line": 258,
               "title": "Theorem (Two bases).** For $A\\in\\mathrm{GL}_k(3)$,",
               "nodes": [
                 "COMB-TRIFFERENT-TWO-BASES"
@@ -1439059,7 +1439290,7 @@
             {
               "locator": "Proposition (Sparse bases).** Suppose $S$ admits a presentation",
               "kind": "proposition",
-              "line": 419,
+              "line": 423,
               "title": "Proposition (Sparse bases).** Suppose $S$ admits a presentation",
               "nodes": [
                 "COMB-TRIFFERENT-SPARSE"
@@ -1439069,7 +1439300,7 @@
             {
               "locator": "Proposition (Four extra points).** Suppose $S$ consists of $r$",
               "kind": "proposition",
-              "line": 535,
+              "line": 539,
               "title": "Proposition (Four extra points).** Suppose $S$ consists of $r$",
               "nodes": [
                 "COMB-TRIFFERENT-FOUR-EXTRAS"
@@ -1439079,7 +1439310,7 @@
             {
               "locator": "Proposition (Short dependencies).** Along any sequence of witnesses",
               "kind": "proposition",
-              "line": 663,
+              "line": 667,
               "title": "Proposition (Short dependencies).** Along any sequence of witnesses",
               "nodes": [
                 "COMB-TRIFFERENT-CIRCUITS"
@@ -1439089,16 +1439320,36 @@
             {
               "locator": "Proposition (Point gluing).** Start with a ternary projective line or",
               "kind": "proposition",
-              "line": 713,
+              "line": 717,
               "title": "Proposition (Point gluing).** Start with a ternary projective line or",
               "nodes": [
                 "COMB-TRIFFERENT-GLUING"
               ],
               "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Pair bound).** Every ternary projective set of length",
+              "kind": "theorem",
+              "line": 778,
+              "title": "Theorem (Pair bound).** Every ternary projective set of length",
+              "nodes": [
+                "COMB-TRIFFERENT-PAIRS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Projection gap).** For every $t\\ge1$ the projected",
+              "kind": "proposition",
+              "line": 1069,
+              "title": "Proposition (Projection gap).** For every $t\\ge1$ the projected",
+              "nodes": [
+                "COMB-TRIFFERENT-PROJECTION-GAP"
+              ],
+              "mapping_kind": "exact-statement"
             }
           ],
           "role": "proof",
-          "explanation": "The projective rate criterion, a rank and nullity obstruction, exact two-basis minima, sparse presentations, independent lines with four extra points, short dependencies and point gluing."
+          "explanation": "The projective rate criterion, a rank and nullity obstruction, exact two-basis minima, sparse presentations, independent lines with four extra points, short dependencies and point gluing. The pair proof gives the lower bound through 27 and locates a gap in its projection."
         },
         {
           "path": "combinatorics/replay/check_projective_trifferent.cpp",
@@ -1439127,6 +1439378,50 @@
           "statements": [],
           "role": "evidence",
           "explanation": "Rational coset and triangle weight certificates with embedded exact multipliers."
+        },
+        {
+          "path": "combinatorics/replay/check_trifferent_pairs.py",
+          "sha256": "c6aca79910a922c04972f314fcbb4a0ca73267f04b21fad28e761a4c3814444e",
+          "claims": [],
+          "dependencies": [
+            "COMB-TRIFFERENT-FOUR-WEIGHTS",
+            "COMB-TRIFFERENT-PAIR-PRICES",
+            "COMB-TRIFFERENT-FRACTIONAL-ARRAY",
+            "COMB-TRIFFERENT-PAIRS",
+            "COMB-TRIFFERENT-PROJECTION-GAP",
+            "COMB-TRIFFERENT-PROJECTIVE"
+          ],
+          "gaps": [],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "Second-order identities on controls, exact dual certificates and verification of the fractional array."
+        },
+        {
+          "path": "combinatorics/replay/trifferent_dual.txt",
+          "sha256": "b1ac8db9153f078c0f5b6bf241cbc060f219810e4c48df757bf39293601406d1",
+          "claims": [],
+          "dependencies": [
+            "COMB-TRIFFERENT-PAIR-PRICES",
+            "COMB-TRIFFERENT-PAIRS",
+            "COMB-TRIFFERENT-PROJECTIVE"
+          ],
+          "gaps": [],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "Scaled integer multipliers for the pair bound, with independent cases at lengths 20 and 24."
+        },
+        {
+          "path": "combinatorics/replay/trifferent_projection.txt",
+          "sha256": "70824cba9a8b482e6441e0c768d68f07abb1c06f61599389e89643424698791c",
+          "claims": [],
+          "dependencies": [
+            "COMB-TRIFFERENT-FRACTIONAL-ARRAY",
+            "COMB-TRIFFERENT-PROJECTION-GAP"
+          ],
+          "gaps": [],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "Rational disjoint-support array at length 28 and rank ten. The full joint weight distribution excludes this array."
         },
         {
           "path": "combinatorics/replay/check_trifferent_bases.cpp",

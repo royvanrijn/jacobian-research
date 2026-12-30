@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 24851 claim/source nodes, 19581 implication rules and 157 documented equivalence components. conditional: 308; falsified: 55; open: 1026; proved: 23462.
+The graph contains 24856 claim/source nodes, 19583 implication rules and 157 documented equivalence components. conditional: 308; falsified: 55; open: 1026; proved: 23467.
 
 The complete endpoint inventory contains 1235 records. Curated topic obligation lists omit 161 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -15177,7 +15177,7 @@ Contraction leaves at most two odd cycles joined by a marked matching edge. One 
 
 The repair polynomial counts disjoint alternating cycles. Its least exponent is unbounded even at minimum degree five without separating triangles. The examples still have separating quadrilaterals. They do not bound the number of successive exchanges using intermediate matchings.
 
-A strict projective witness requires rank at least seven and nullity at least nine. At length sixteen only rank seven remains. The two-basis minima at ranks seven and eight are 85291 and 390625. Sparse rows or columns, point gluing and the specified complete Tetra couplings give no strict gain at any length.
+A strict projective witness requires at least 28 points, rank nine or higher and nullity at least twelve. At rank seven and length sixteen N≥43543. A fractional family beats the target in the projected program but violates the full four-weight symmetry. The two-basis minima at ranks seven and eight are 85291 and 390625.
 
 Moving the uncoloured vertex escapes each of eight stored trapped classes. At two adjacent degree-five vertices an unfillable exterior class would have at least 72 members. For degrees five and six the transfer counts satisfy a six-dimensional system after projection. The choice of an exterior class with a filling remains open.
 
@@ -15275,6 +15275,8 @@ Moving the uncoloured vertex escapes each of eight stored trapped classes. At tw
 | [COMB-TRIFFERENT-SHORT](combinatorics/LINEAR_TRIFFERENT.md) | proved | complete | none in declared routes |
 | [COMB-TRIFFERENT-PARITY](combinatorics/LINEAR_TRIFFERENT.md) | proved | complete | none in declared routes |
 | [COMB-TRIFFERENT-PROJECTIVE](combinatorics/PROJECTIVE_TRIFFERENT.md) | proved | complete | none in declared routes |
+| [COMB-TRIFFERENT-PAIRS](combinatorics/PROJECTIVE_TRIFFERENT.md) | proved | complete | none in declared routes |
+| [COMB-TRIFFERENT-PROJECTION-GAP](combinatorics/PROJECTIVE_TRIFFERENT.md) | proved | complete | none in declared routes |
 | [COMB-TRIFFERENT-TWO-BASES](combinatorics/PROJECTIVE_TRIFFERENT.md) | proved | complete | none in declared routes |
 | [COMB-TRIFFERENT-SPARSE](combinatorics/PROJECTIVE_TRIFFERENT.md) | proved | complete | none in declared routes |
 | [COMB-TRIFFERENT-FOUR-EXTRAS](combinatorics/PROJECTIVE_TRIFFERENT.md) | proved | complete | none in declared routes |
@@ -15948,7 +15950,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 86 routes (320 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 86 routes (325 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
