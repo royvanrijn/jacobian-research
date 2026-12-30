@@ -72009,7 +72009,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 468 open; 106 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 470 open; 107 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -72583,7 +72583,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** At mixed nullity one the nine-image is a plane at any initial three-rank. Descent gives its signed pairing at 27. For a nonzero theta coefficient the CM rank-zero formula gives all elementary divisors. Two affine cubic characters give the correction. Sixteen products recover the modular digit by interpolation. At even mixed nullity the first possible theta digit is nonzero exactly when both kernel restrictions are nondegenerate. For odd nullity k=2m+1 the derived coefficient [z^(m+1)]P_σ detects valuation r+m+1 independently of the extension. The earlier signed congruence (18) holds at nullity at least three and agrees at 472 tested twists. The general nonzero signs remain open.
 
-**Authored scope assessment:** Ordering a trigonal fibre gives an elliptic parameter for simultaneous rank at least two on the 431 pair and individual local density at 12373 using the low-corank converse. The quadratic first parameter is excluded for paired gluing maps. A criterion for other primes leaves the cofinite local and full adelic questions open.
+**Authored scope assessment:** For the 431 Kummer surface the two unit twists and a count on the genus-two gluing curve give individual local density at every sufficiently large prime. This internal proof leaves full adelic Brauer–Manin density open. A separate construction by four maps would suffice with binary independence within each pair. A surjective hyperelliptic source requires genus at least seven. The elliptic parameter still supplies simultaneous rank-two twists and the explicit split prime 12373.
 
 **Authored scope assessment:** An internal proof of the homomorphism conjecture pairs two harmonic lifts against the top Hodge form. The exact ordered genus-six λ₆ integral is |Sp₆(Z/n)|/60480². The transverse limit in fixed windows does not measure this refined intersection, and tightness of the counting measures remains open.
 
@@ -126675,6 +126675,104 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal PARI/GP 2.15.4 verification of the traces, projective stabilizer, double points, biquadratics and polynomial discriminants. The incidence and genus arguments are written proofs. No independent review or replay.
 
+### ARITH-HECKE-KUMMER-431-SEPARATE-INDEPENDENCE
+
+[Separate independence suffices for the four maps](arithmetic/HECKE_KUMMER_DIRECT.md)
+
+**Exact scope:** On a fixed hyperelliptic curve over Q with quotient P¹, two odd maps to each of E,A with independent columns on Weierstrass points within each pair give individual density at every sufficiently large prime. Relations between the pairs are allowed. If one orbit has size not divisible by four, rank at least two in each rational Hom group suffices.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof by saturating each pair, counting in an affine coset at two and applying the odd sieve. No qualifying source is constructed.
+
+### ARITH-HECKE-KUMMER-431-GENUS-BOUND
+
+[A hyperelliptic source for the two squares has genus at least seven](arithmetic/HECKE_KUMMER_DIRECT.md)
+
+**Exact scope:** For any hyperelliptic C over Q, a surjection JC → E² × A² over Q requires genus at least seven. This includes disconnected kernels and nonsplit genus-zero quotients. Every nonconstant odd map to either factor then has degree at least four.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof and exact Python tables. The checker verifies traces, candidate determinants and small forms. It does not check the polarizations, Galois actions or reduction arguments.
+
+### ARITH-HECKE-KUMMER-431-QUARTIC-COLUMNS
+
+[Quartic columns at sixteen marks](arithmetic/HECKE_KUMMER_DIRECT.md)
+
+**Exact scope:** For a surjection induced by four odd maps, three degree-four maps force the fourth to have degree at least six. With geometrically connected kernel each pair contains a map of degree at least five.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof by branch incidences, symplectic dimension and root matching. The small incidence tables have exact checks.
+
+### ARITH-HECKE-KUMMER-431-OPPOSITE-ROWS
+
+[A subgroup count for the graph on opposite unit twists](arithmetic/HECKE_KUMMER_LARGE_ORDERS.md)
+
+**Exact scope:** For the two unit rows and subgroup tests of prime-to-p index invariant by independent negations, the mixed graph count divided by p² is half the probability on a subdirect product containing both doubles, up to O(1/p).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal descent via a degree-four cover of the square of the gluing curve and the Lang count over F_{p²}. PARI/GP verifies the signed graph and addition identities only.
+
+### ARITH-HECKE-KUMMER-431-LARGE-ORDERS
+
+[Every large coordinate order gives a full disk](arithmetic/HECKE_KUMMER_LARGE_ORDERS.md)
+
+**Exact scope:** For each fixed η>0 and all sufficiently large p, every ordinary disk with at least one reduction order above p^(1/2+η) lies in the closure of rational points on the 431 surface.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal argument using three subgroup tests, the Frobenius discriminant, the opposite-row count and a variance estimate on translation iterates.
+
+### ARITH-HECKE-KUMMER-431-SMALL-ORDERS
+
+[A lower bound for unbounded maximal orders on the surface](arithmetic/HECKE_KUMMER_SMALL_ORDERS.md)
+
+**Exact scope:** On the two unit rows consider nonempty sets of ordinary abscissa pairs invariant under T and independent unit scalings, closed under ordinary preimages by scalars prime to p. If each occurring exponent has radical at most the largest coordinate order H, no sequence has p,H → ∞ and H ≤ p^0.26.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof on a multiquadratic cover with 48 projections. The degeneration, inseparability bounds, degree estimates and concentration argument need independent review.
+
+### ARITH-HECKE-KUMMER-431-INDIVIDUAL-PRIMES
+
+[Individual local density at every sufficiently large prime for the 431 surface](arithmetic/HECKE_KUMMER_ORDERS.md)
+
+**Exact scope:** For E = [1,−1,1,−9,−8], A = [1,1,1,−7139512,−280704426840] and the smooth Kummer surface X of their product, X(Q) is dense in X(Q_p) separately at every sufficiently large prime p. No effective cutoff, four-map construction or full adelic approximation is asserted.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Large and small orders are treated separately, then the active row is excluded by a sign count and a coset estimate on the gluing curve. The inherited finite checks do not certify these arguments. No independent review.
+
 ### ARITH-G8-ELLIPTIC-PERIOD
 
 [A compact period detecting the elliptic product in genus eight](arithmetic/GENUS_EIGHT_ELLIPTIC_PERIOD.md)
@@ -132901,7 +132999,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-THETA-HIGHER-PFAFFIAN** (mathematical; open): For every squarefree n>0 congruent to 7 modulo 12 of imaginary three-rank r≥2, is c(−n)−Sₙ≡3^(r+1)u⁻¹[z]P(z) mod 3^(r+2)? The unresolved cases are the unit comparison (21) for invertible M, nullity one off cancellation, and the sign of a nonzero product at nullity two.
 - **GAP-ARITH-HECKE-THETA-HIGHER-DERIVED-SIGN** (mathematical; open): For squarefree n>0 with n≡7 mod 12, mixed nullity k=2m+1≥3 and v₃(c(−n))=r+m+1, does c(−n)/3^(r+m+1)≡u⁻¹[z^(m+1)]P_σ(z) mod 3? The valuation criterion gives equality of the squares.
 - **VERIFY-ARITH-HECKE-THETA-HIGHER-PAIRINGS** (verification; open): Independently audit the two radical pairings, cyclotomic variable, ray inertia signs and CM model. Check the affine normalization at three, relative determinant, low-degree projections and interpolation. Check the even-nullity pairing on the left kernel and the trace identity. Replay the two censuses, the five extra kernel products and the ten rank-four tests. Audit (25) on the hyperplane in D₉ and the cofactor signs in (26). Replay the symbolic check.
-- **GAP-ARITH-HECKE-KUMMER-431-COFINITE-LOCAL** (mathematical; open): Is X(Q) dense in X(Q_p) separately for every sufficiently large p for the pair of conductors 431 and 228442499?
+- **GAP-ARITH-HECKE-KUMMER-431-COFINITE-LOCAL** (mathematical; proved / discharged): For E = [1,−1,1,−9,−8], A = [1,1,1,−7139512,−280704426840] and the smooth Kummer surface X of their product, X(Q) is dense in X(Q_p) separately at every sufficiently large prime p. No effective cutoff, four-map construction or full adelic approximation is asserted.
 - **GAP-ARITH-HECKE-KUMMER-431-HYPERELLIPTIC-PAIR** (mathematical; open): Construct a hyperelliptic curve over Q with four odd maps onto the two copies of each factor inducing a surjection with connected kernel, or two maps primitive jointly onto the square of the genus-two Jacobian.
 - **VERIFY-ARITH-HECKE-KUMMER-431-PAIR-RANK-TWO** (verification; open): Independently verify the degree-two exclusion, descent and connected kernel, both uses of the matched graph, the isogeny Selmer bounds, the torsion lifts and the uniform sieve and disk arguments.
 - **VERIFY-ARITH-HECKE-KUMMER-431-CUBIC** (verification; open): Independently check the two-torsion blocks, coincidence counts, ramification bounds and survival of the eighteen marks at 11. Replay the three interpolation tests.
@@ -132996,6 +133094,9 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-DYADIC-LOW-ZEROS-FULL** (mathematical; open): Does (3) hold for every coordinatewise even Schwartz test, for the two root signs of the 431 curve with k→∞ and k=X^{o(1)}?
 - **GAP-ARITH-HECKE-DYADIC-LOG-RATIO** (mathematical; open): For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, L=2k log X, V=log L, prove E_b Q_D(exp(−ε√V))→1 on both signs for every fixed ε>0.
 - **GAP-ARITH-HECKE-DYADIC-LOG-TRIANGLE** (mathematical; open): For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, L=2k log X, prove under elliptic RH that limsup E[Z(f_{3/4}) given even sign and G_D in I] ≤ 11/6 for each fixed interval I of positive Gaussian mass.
+- **GAP-ARITH-HECKE-KUMMER-431-SEPARATE-COLUMNS** (mathematical; open): Find a hyperelliptic curve over Q with quotient P¹ and two odd maps to each of E,A whose two columns on the marks are nonzero and distinct within each pair.
+- **VERIFY-ARITH-HECKE-KUMMER-431-DIRECT** (verification; open): Audit the saturated pairs, affine two-torsion count, commutators at 61, the complementary factors, mod-four pairings and quartic tests. Replay the determinant tables.
+- **VERIFY-ARITH-HECKE-KUMMER-431-ORDERS** (verification; open): Audit the character counts and mixed-row descent, the graph nonvanishing estimate, subgroup intersections and the passage to full disks.
 
 Tracked obligations from the catalogue:
 
@@ -133291,7 +133392,6 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-THETA-HIGHER-PFAFFIAN — mathematical; open.** [For every squarefree n>0 congruent to 7 modulo 12 of imaginary three-rank r≥2, is c(−n)−Sₙ≡3^(r+1)u⁻¹\[z\]P(z) mod 3^(r+2)? The unresolved cases are the unit comparison (21) for invertible M, nullity one off cancellation, and the sign of a nonzero product at nullity two.](arithmetic/HECKE_THETA_HIGHER_RANK.md)
 - **GAP-ARITH-HECKE-THETA-HIGHER-DERIVED-SIGN — mathematical; open.** [For squarefree n>0 with n≡7 mod 12, mixed nullity k=2m+1≥3 and v₃(c(−n))=r+m+1, does c(−n)/3^(r+m+1)≡u⁻¹\[z^(m+1)\]P_σ(z) mod 3? The valuation criterion gives equality of the squares.](arithmetic/HECKE_THETA_HIGHER_RANK.md)
 - **VERIFY-ARITH-HECKE-THETA-HIGHER-PAIRINGS — verification; open.** [Independently audit the two radical pairings, cyclotomic variable, ray inertia signs and CM model. Check the affine normalization at three, relative determinant, low-degree projections and interpolation. Check the even-nullity pairing on the left kernel and the trace identity. Replay the two censuses, the five extra kernel products and the ten rank-four tests. Audit (25) on the hyperplane in D₉ and the cofactor signs in (26). Replay the symbolic check.](arithmetic/HECKE_THETA_HIGHER_RANK.md)
-- **GAP-ARITH-HECKE-KUMMER-431-COFINITE-LOCAL — mathematical; open.** [Is X(Q) dense in X(Q_p) separately for every sufficiently large p for the pair of conductors 431 and 228442499?](arithmetic/HECKE_KUMMER_TWISTS.md)
 - **GAP-ARITH-HECKE-KUMMER-431-HYPERELLIPTIC-PAIR — mathematical; open.** [Construct a hyperelliptic curve over Q with four odd maps onto the two copies of each factor inducing a surjection with connected kernel, or two maps primitive jointly onto the square of the genus-two Jacobian.](arithmetic/HECKE_KUMMER_TWISTS.md)
 - **VERIFY-ARITH-HECKE-KUMMER-431-PAIR-RANK-TWO — verification; open.** [Independently verify the degree-two exclusion, descent and connected kernel, both uses of the matched graph, the isogeny Selmer bounds, the torsion lifts and the uniform sieve and disk arguments.](arithmetic/HECKE_KUMMER_TWISTS.md)
 - **VERIFY-ARITH-HECKE-KUMMER-431-CUBIC — verification; open.** [Independently check the two-torsion blocks, coincidence counts, ramification bounds and survival of the eighteen marks at 11. Replay the three interpolation tests.](arithmetic/HECKE_KUMMER_CUBIC.md)
@@ -133393,6 +133493,9 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-DYADIC-LOW-ZEROS-FULL — mathematical; open.** [Does (3) hold for every coordinatewise even Schwartz test, for the two root signs of the 431 curve with k→∞ and k=X^{o(1)}?](arithmetic/HECKE_DYADIC_ZEROS.md)
 - **GAP-ARITH-HECKE-DYADIC-LOG-RATIO — mathematical; open.** [For E=\[1,−1,1,−9,−8\], fixed δ and uniform products of k distinct primes in \[X,2X\], k→∞ and k=X^{o(1)}, L=2k log X, V=log L, prove E_b Q_D(exp(−ε√V))→1 on both signs for every fixed ε>0.](arithmetic/HECKE_DYADIC_LOGARITHMS.md)
 - **GAP-ARITH-HECKE-DYADIC-LOG-TRIANGLE — mathematical; open.** [For E=\[1,−1,1,−9,−8\], fixed δ and uniform products of k distinct primes in \[X,2X\], k→∞ and k=X^{o(1)}, L=2k log X, prove under elliptic RH that limsup E\[Z(f_{3/4}) given even sign and G_D in I\] ≤ 11/6 for each fixed interval I of positive Gaussian mass.](arithmetic/HECKE_DYADIC_TRIANGLE.md)
+- **GAP-ARITH-HECKE-KUMMER-431-SEPARATE-COLUMNS — mathematical; open.** [Find a hyperelliptic curve over Q with quotient P¹ and two odd maps to each of E,A whose two columns on the marks are nonzero and distinct within each pair.](arithmetic/HECKE_KUMMER_DIRECT.md)
+- **VERIFY-ARITH-HECKE-KUMMER-431-DIRECT — verification; open.** [Audit the saturated pairs, affine two-torsion count, commutators at 61, the complementary factors, mod-four pairings and quartic tests. Replay the determinant tables.](arithmetic/HECKE_KUMMER_DIRECT.md)
+- **VERIFY-ARITH-HECKE-KUMMER-431-ORDERS — verification; open.** [Audit the character counts and mixed-row descent, the graph nonvanishing estimate, subgroup intersections and the passage to full disks.](arithmetic/HECKE_KUMMER_ORDERS.md)
 
 ## Combinatorics
 

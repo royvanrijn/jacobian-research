@@ -700,3 +700,12 @@ satisfying the stated primitivity condition, or to handle further
 finite gluing relations explicitly. Neither individual local
 density nor the rank statement provides the independent returns
 needed at arbitrary finite sets of places.
+
+For the rational base, [separate independence on the branch
+points](HECKE_KUMMER_DIRECT.md) now suffices. The two pairs can
+even have identical images modulo doubling. Genus at least seven
+is necessary for any surjection, including one with disconnected
+kernel. The [individual local density proof](HECKE_KUMMER_ORDERS.md)
+uses the two unit twists and a count on the gluing curve to treat
+every sufficiently large prime. It leaves the construction problem
+and simultaneous approximation at arbitrary finite sets open.

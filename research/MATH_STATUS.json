@@ -189505,7 +189505,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_TWISTS.md",
-              "sha256": "259f0788aa6a2c1ea226e1c6217a7e02bc420206a77db709069a4b154a21762f",
+              "sha256": "859c6eb0d73b81a4a785826a636927f98a3d520fb4f68ff9370585aed7022852",
               "locator": "Theorem (Simultaneous rank and a split local factor)."
             }
           ]
@@ -189531,7 +189531,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KUMMER_TWISTS.md",
-              "sha256": "259f0788aa6a2c1ea226e1c6217a7e02bc420206a77db709069a4b154a21762f",
+              "sha256": "859c6eb0d73b81a4a785826a636927f98a3d520fb4f68ff9370585aed7022852",
               "locator": "Theorem (A sufficient parameter image)."
             }
           ]
@@ -189585,6 +189585,193 @@
               "path": "arithmetic/HECKE_KUMMER_QUARTIC.md",
               "sha256": "bddef3a1fa282947d9d62f768b893c904d3b8e2b3b0bd5cc4419811729951c20",
               "locator": "Theorem (Equal quartic degrees on the 431 gluing)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-431-SEPARATE-INDEPENDENCE",
+          "title": "Separate independence suffices for the four maps",
+          "state": "proved",
+          "scope": "On a fixed hyperelliptic curve over Q with quotient P¹, two odd maps to each of E,A with independent columns on Weierstrass points within each pair give individual density at every sufficiently large prime. Relations between the pairs are allowed. If one orbit has size not divisible by four, rank at least two in each rational Hom group suffices.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_DIRECT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/HECKE_KUMMER_DIRECT.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof by saturating each pair, counting in an affine coset at two and applying the odd sieve. No qualifying source is constructed.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_DIRECT.md",
+              "sha256": "c66f685de8300ca9fa60fbca442e89b99f58ecb20dc401cdae27af3b010b06b8",
+              "locator": "Theorem (Separate independence)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-431-GENUS-BOUND",
+          "title": "A hyperelliptic source for the two squares has genus at least seven",
+          "state": "proved",
+          "scope": "For any hyperelliptic C over Q, a surjection JC → E² × A² over Q requires genus at least seven. This includes disconnected kernels and nonsplit genus-zero quotients. Every nonconstant odd map to either factor then has degree at least four.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_DIRECT.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_kummer_direct_431.py",
+          "artifact_hash": "sha256:2816ab86556e0c9e900621dc0acbe44335537764bef521c30a604fa20add94f4",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_kummer_direct_431.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof and exact Python tables. The checker verifies traces, candidate determinants and small forms. It does not check the polarizations, Galois actions or reduction arguments.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_DIRECT.md",
+              "sha256": "c66f685de8300ca9fa60fbca442e89b99f58ecb20dc401cdae27af3b010b06b8",
+              "locator": "Theorem (Exclusion through genus six)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-431-QUARTIC-COLUMNS",
+          "title": "Quartic columns at sixteen marks",
+          "state": "proved",
+          "scope": "For a surjection induced by four odd maps, three degree-four maps force the fourth to have degree at least six. With geometrically connected kernel each pair contains a map of degree at least five.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_DIRECT.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_kummer_direct_431.py",
+          "artifact_hash": "sha256:2816ab86556e0c9e900621dc0acbe44335537764bef521c30a604fa20add94f4",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_kummer_direct_431.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof by branch incidences, symplectic dimension and root matching. The small incidence tables have exact checks.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_DIRECT.md",
+              "sha256": "c66f685de8300ca9fa60fbca442e89b99f58ecb20dc401cdae27af3b010b06b8",
+              "locator": "Proposition (Quartics)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-431-OPPOSITE-ROWS",
+          "title": "A subgroup count for the graph on opposite unit twists",
+          "state": "proved",
+          "scope": "For the two unit rows and subgroup tests of prime-to-p index invariant by independent negations, the mixed graph count divided by p² is half the probability on a subdirect product containing both doubles, up to O(1/p).",
+          "canonical_source": "arithmetic/HECKE_KUMMER_LARGE_ORDERS.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/kummer_orders_431.gp",
+          "artifact_hash": "sha256:9f1ec9016000d77c81c2cc4c21ab05adce5cdc3debf55d359af38e893472c482",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/kummer_orders_431.gp"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal descent via a degree-four cover of the square of the gluing curve and the Lang count over F_{p²}. PARI/GP verifies the signed graph and addition identities only.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_LARGE_ORDERS.md",
+              "sha256": "8bbb8d2b022af8070dbe75e4ea8d95e1b0395df9290d01fe705040e3b801f58d",
+              "locator": "Lemma (Opposite rows)."
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/kummer_orders_431.gp",
+              "sha256": "9f1ec9016000d77c81c2cc4c21ab05adce5cdc3debf55d359af38e893472c482",
+              "locator": "sumprod and the cleared difference and sum numerators"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-431-LARGE-ORDERS",
+          "title": "Every large coordinate order gives a full disk",
+          "state": "proved",
+          "scope": "For each fixed η>0 and all sufficiently large p, every ordinary disk with at least one reduction order above p^(1/2+η) lies in the closure of rational points on the 431 surface.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_LARGE_ORDERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/HECKE_KUMMER_LARGE_ORDERS.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal argument using three subgroup tests, the Frobenius discriminant, the opposite-row count and a variance estimate on translation iterates.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_LARGE_ORDERS.md",
+              "sha256": "8bbb8d2b022af8070dbe75e4ea8d95e1b0395df9290d01fe705040e3b801f58d",
+              "locator": "Theorem (Large coordinate orders)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-431-SMALL-ORDERS",
+          "title": "A lower bound for unbounded maximal orders on the surface",
+          "state": "proved",
+          "scope": "On the two unit rows consider nonempty sets of ordinary abscissa pairs invariant under T and independent unit scalings, closed under ordinary preimages by scalars prime to p. If each occurring exponent has radical at most the largest coordinate order H, no sequence has p,H → ∞ and H ≤ p^0.26.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_SMALL_ORDERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/HECKE_KUMMER_SMALL_ORDERS.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof on a multiquadratic cover with 48 projections. The degeneration, inseparability bounds, degree estimates and concentration argument need independent review.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_SMALL_ORDERS.md",
+              "sha256": "c9906c132d9817a01d7168ea71c1b0f09194dcfb959d2b19f3cd4c511bc35392",
+              "locator": "Proposition (Small maximal orders)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-431-INDIVIDUAL-PRIMES",
+          "title": "Individual local density at every sufficiently large prime for the 431 surface",
+          "state": "proved",
+          "scope": "For E = [1,−1,1,−9,−8], A = [1,1,1,−7139512,−280704426840] and the smooth Kummer surface X of their product, X(Q) is dense in X(Q_p) separately at every sufficiently large prime p. No effective cutoff, four-map construction or full adelic approximation is asserted.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_ORDERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/HECKE_KUMMER_ORDERS.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. Large and small orders are treated separately, then the active row is excluded by a sign count and a coset estimate on the gluing curve. The inherited finite checks do not certify these arguments. No independent review.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_ORDERS.md",
+              "sha256": "6a147865808a8072c4d05f1d8145cbcc83b61dd17212c7c3e57e5f6186e35f95",
+              "locator": "Theorem (Individual local density)."
             }
           ]
         },
@@ -197347,12 +197534,6 @@
           "source": "arithmetic/HECKE_THETA_HIGHER_RANK.md"
         },
         {
-          "node": "GAP-ARITH-HECKE-KUMMER-431-COFINITE-LOCAL",
-          "kind": "mathematical",
-          "question": "Is X(Q) dense in X(Q_p) separately for every sufficiently large p for the pair of conductors 431 and 228442499?",
-          "source": "arithmetic/HECKE_KUMMER_TWISTS.md"
-        },
-        {
           "node": "GAP-ARITH-HECKE-KUMMER-431-HYPERELLIPTIC-PAIR",
           "kind": "mathematical",
           "question": "Construct a hyperelliptic curve over Q with four odd maps onto the two copies of each factor inducing a surjection with connected kernel, or two maps primitive jointly onto the square of the genus-two Jacobian.",
@@ -197957,6 +198138,24 @@
           "kind": "mathematical",
           "question": "For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, L=2k log X, prove under elliptic RH that limsup E[Z(f_{3/4}) given even sign and G_D in I] ≤ 11/6 for each fixed interval I of positive Gaussian mass.",
           "source": "arithmetic/HECKE_DYADIC_TRIANGLE.md"
+        },
+        {
+          "node": "GAP-ARITH-HECKE-KUMMER-431-SEPARATE-COLUMNS",
+          "kind": "mathematical",
+          "question": "Find a hyperelliptic curve over Q with quotient P¹ and two odd maps to each of E,A whose two columns on the marks are nonzero and distinct within each pair.",
+          "source": "arithmetic/HECKE_KUMMER_DIRECT.md"
+        },
+        {
+          "node": "VERIFY-ARITH-HECKE-KUMMER-431-DIRECT",
+          "kind": "verification",
+          "question": "Audit the saturated pairs, affine two-torsion count, commutators at 61, the complementary factors, mod-four pairings and quartic tests. Replay the determinant tables.",
+          "source": "arithmetic/HECKE_KUMMER_DIRECT.md"
+        },
+        {
+          "node": "VERIFY-ARITH-HECKE-KUMMER-431-ORDERS",
+          "kind": "verification",
+          "question": "Audit the character counts and mixed-row descent, the graph nonvanishing estimate, subgroup intersections and the passage to full disks.",
+          "source": "arithmetic/HECKE_KUMMER_ORDERS.md"
         }
       ],
       "scope_notes": [
@@ -198246,7 +198445,7 @@
         "The signed conductor-27 comparison includes imprimitive coefficients. The weight-one divided congruence determines the correction in the degree-18 space with the seventh normalization and Hecke equations. On the Selmer plane lifting through 27, a scalar pairing and the cubic permutation pairing test exponent 27. The direct comparison of their sum with the corrected theta digit remains open.",
         "At even squarefree level the conditional Watkins bound extends to finite étale dyadic eigenvalue orders with absolutely irreducible planes. For real quadratic coefficients inert at 2 one nonbinary good trace suffices. Global duality lifts the entire squared Selmer group. The joint period rank controls the restricted tangent loss. The length comparison uses FM, or Allen after base change for ramified dyadic residue. The two level-334 controls have full SL₂(F₄) image and v₂(m_f)=4.",
         "At mixed nullity one the nine-image is a plane at any initial three-rank. Descent gives its signed pairing at 27. For a nonzero theta coefficient the CM rank-zero formula gives all elementary divisors. Two affine cubic characters give the correction. Sixteen products recover the modular digit by interpolation. At even mixed nullity the first possible theta digit is nonzero exactly when both kernel restrictions are nondegenerate. For odd nullity k=2m+1 the derived coefficient [z^(m+1)]P_σ detects valuation r+m+1 independently of the extension. The earlier signed congruence (18) holds at nullity at least three and agrees at 472 tested twists. The general nonzero signs remain open.",
-        "Ordering a trigonal fibre gives an elliptic parameter for simultaneous rank at least two on the 431 pair and individual local density at 12373 using the low-corank converse. The quadratic first parameter is excluded for paired gluing maps. A criterion for other primes leaves the cofinite local and full adelic questions open.",
+        "For the 431 Kummer surface the two unit twists and a count on the genus-two gluing curve give individual local density at every sufficiently large prime. This internal proof leaves full adelic Brauer–Manin density open. A separate construction by four maps would suffice with binary independence within each pair. A surjective hyperelliptic source requires genus at least seven. The elliptic parameter still supplies simultaneous rank-two twists and the explicit split prime 12373.",
         "An internal proof of the homomorphism conjecture pairs two harmonic lifts against the top Hodge form. The exact ordered genus-six λ₆ integral is |Sp₆(Z/n)|/60480². The transverse limit in fixed windows does not measure this refined intersection, and tightness of the counting measures remains open.",
         "For the 431 gluing, a cubic first parameter forces t = ±s for every second degree. Equal quartic degrees also force t = ±s. Together with the quadratic obstruction this leaves (4,5) and (5,5) as the first pairs by maximum degree for a surjection to JD². Existence of a primitive pair and individual local density at every sufficiently large prime remain open.",
         "A compact period of the elliptic product gives dimension two for NL₈ and isolates its E₄Δ coefficient in ordinary cohomology. Nonvanishing after compact-type Torelli pullback remains open here.",
@@ -198904,7 +199103,10 @@
         "VERIFY-ARITH-HECKE-DYADIC-LOW-ZEROS",
         "GAP-ARITH-HECKE-DYADIC-LOW-ZEROS-FULL",
         "GAP-ARITH-HECKE-DYADIC-LOG-RATIO",
-        "GAP-ARITH-HECKE-DYADIC-LOG-TRIANGLE"
+        "GAP-ARITH-HECKE-DYADIC-LOG-TRIANGLE",
+        "GAP-ARITH-HECKE-KUMMER-431-SEPARATE-COLUMNS",
+        "VERIFY-ARITH-HECKE-KUMMER-431-DIRECT",
+        "VERIFY-ARITH-HECKE-KUMMER-431-ORDERS"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -570878,7 +571080,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_TWISTS.md",
-            "sha256": "259f0788aa6a2c1ea226e1c6217a7e02bc420206a77db709069a4b154a21762f",
+            "sha256": "859c6eb0d73b81a4a785826a636927f98a3d520fb4f68ff9370585aed7022852",
             "locator": "Checks and remaining question"
           },
           {
@@ -570901,7 +571103,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_TWISTS.md",
-            "sha256": "259f0788aa6a2c1ea226e1c6217a7e02bc420206a77db709069a4b154a21762f",
+            "sha256": "859c6eb0d73b81a4a785826a636927f98a3d520fb4f68ff9370585aed7022852",
             "locator": "The simultaneous count, final dimension-two primes"
           }
         ],
@@ -570919,7 +571121,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_TWISTS.md",
-            "sha256": "259f0788aa6a2c1ea226e1c6217a7e02bc420206a77db709069a4b154a21762f",
+            "sha256": "859c6eb0d73b81a4a785826a636927f98a3d520fb4f68ff9370585aed7022852",
             "locator": "Proposition (A primitive pair above the elliptic base)."
           }
         ]
@@ -570936,7 +571138,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_TWISTS.md",
-            "sha256": "259f0788aa6a2c1ea226e1c6217a7e02bc420206a77db709069a4b154a21762f",
+            "sha256": "859c6eb0d73b81a4a785826a636927f98a3d520fb4f68ff9370585aed7022852",
             "locator": "Proposition (Exclusion in degree two)."
           }
         ]
@@ -570953,7 +571155,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_TWISTS.md",
-            "sha256": "259f0788aa6a2c1ea226e1c6217a7e02bc420206a77db709069a4b154a21762f",
+            "sha256": "859c6eb0d73b81a4a785826a636927f98a3d520fb4f68ff9370585aed7022852",
             "locator": "Lemma (Rank and a descent class on the base)."
           }
         ]
@@ -570961,22 +571163,21 @@
       {
         "id": "GAP-ARITH-HECKE-KUMMER-431-COFINITE-LOCAL",
         "title": "Individual local density outside a finite set for the 431 surface",
-        "scope": "Is X(Q) dense in X(Q_p) separately for every sufficiently large p for the pair of conductors 431 and 228442499?",
+        "scope": "For E = [1,−1,1,−9,−8], A = [1,1,1,−7139512,−280704426840] and the smooth Kummer surface X of their product, X(Q) is dense in X(Q_p) separately at every sufficiently large prime p. No effective cutoff, four-map construction or full adelic approximation is asserted.",
         "topic": "arithmetic",
         "kind": "gap",
-        "status": "open",
+        "status": "proved",
         "origin": "internal",
         "dependency_coverage": "partial",
         "sources": [
           {
-            "path": "arithmetic/HECKE_KUMMER_TWISTS.md",
-            "sha256": "259f0788aa6a2c1ea226e1c6217a7e02bc420206a77db709069a4b154a21762f",
-            "locator": "Checks and remaining question"
+            "path": "arithmetic/HECKE_KUMMER_ORDERS.md",
+            "sha256": "6a147865808a8072c4d05f1d8145cbcc83b61dd17212c7c3e57e5f6186e35f95",
+            "locator": "Theorem (Individual local density)."
           }
         ],
         "gap_kind": "mathematical",
-        "endpoint_role": "active_goal",
-        "next_action": "Control the reduction index and first formal digit of the auxiliary curve, use torsion lifts as at 12373, or replace the elliptic parameter."
+        "endpoint_role": "active_goal"
       },
       {
         "id": "GAP-ARITH-HECKE-KUMMER-431-HYPERELLIPTIC-PAIR",
@@ -570990,13 +571191,13 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_TWISTS.md",
-            "sha256": "259f0788aa6a2c1ea226e1c6217a7e02bc420206a77db709069a4b154a21762f",
+            "sha256": "859c6eb0d73b81a4a785826a636927f98a3d520fb4f68ff9370585aed7022852",
             "locator": "Checks and remaining question"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "For the paired gluing route classify (4,5) and (5,5) using the branch orbits and the diagonal trace, then test the full dual kernel. The alternative route with four direct elliptic maps remains open."
+        "next_action": "For direct maps, genus at least seven is necessary even without connectedness. For connected kernel each pair must contain a map of degree at least five. Test separate independence first. For the gluing route the unequal degrees (4,5) and equal (5,5) remain."
       },
       {
         "id": "VERIFY-ARITH-HECKE-KUMMER-431-PAIR-RANK-TWO",
@@ -571010,7 +571211,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KUMMER_TWISTS.md",
-            "sha256": "259f0788aa6a2c1ea226e1c6217a7e02bc420206a77db709069a4b154a21762f",
+            "sha256": "859c6eb0d73b81a4a785826a636927f98a3d520fb4f68ff9370585aed7022852",
             "locator": "Checks and remaining question"
           }
         ],
@@ -583483,6 +583684,125 @@
         ],
         "gap_kind": "mathematical",
         "next_action": "Find an individual exceptional shift. Estimates (5) and (6) bound only total mass, and the partial construction guarantees a vanishing fraction."
+      },
+      {
+        "id": "GAP-ARITH-HECKE-KUMMER-431-SEPARATE-COLUMNS",
+        "title": "A rational line with two independent columns on each side",
+        "scope": "Find a hyperelliptic curve over Q with quotient P¹ and two odd maps to each of E,A whose two columns on the marks are nonzero and distinct within each pair.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_DIRECT.md",
+            "sha256": "c66f685de8300ca9fa60fbca442e89b99f58ecb20dc401cdae27af3b010b06b8",
+            "locator": "Checks and remaining question"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "next_action": "Start at sixteen marks. Allow all cross-pair relations, check the common rational squareclass and test each pair on the branch orbits."
+      },
+      {
+        "id": "VERIFY-ARITH-HECKE-KUMMER-431-DIRECT",
+        "title": "Review four direct maps and the genus bound",
+        "scope": "Audit the saturated pairs, affine two-torsion count, commutators at 61, the complementary factors, mod-four pairings and quartic tests. Replay the determinant tables.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_DIRECT.md",
+            "sha256": "c66f685de8300ca9fa60fbca442e89b99f58ecb20dc401cdae27af3b010b06b8",
+            "locator": "Checks and remaining question"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Check the Frobenius lifts at possible bad reduction, the descent of the pencil and the matched Tate bases, then compare the exact table with a second implementation."
+      },
+      {
+        "id": "VERIFY-ARITH-HECKE-KUMMER-431-ORDERS",
+        "title": "Review opposite twists and the maximal-order arguments",
+        "scope": "Audit the character counts and mixed-row descent, the graph nonvanishing estimate, subgroup intersections and the passage to full disks.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_ORDERS.md",
+            "sha256": "6a147865808a8072c4d05f1d8145cbcc83b61dd17212c7c3e57e5f6186e35f95",
+            "locator": "What remains"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Check (II) and (IV) on the opposite rows, the Gauss graph specialization and the distribution of low orders on the gluing curve. Verify each estimate for individual primes without density-zero deletions."
+      },
+      {
+        "id": "SRC-HECKE-KUMMER-431-DIRECT",
+        "title": "Trace and determinant tables for four direct elliptic maps",
+        "scope": "Trace pairs at 2,3,5,7,11,19,23,29. For the genus-six complementary surface the bounds at 3 and 5 leave 43 odd determinant pairs and the four further tests leave 13,8,7,6. Reduced forms and the quartic incidence tables are enumerated exactly.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_DIRECT.md",
+            "sha256": "c66f685de8300ca9fa60fbca442e89b99f58ecb20dc401cdae27af3b010b06b8",
+            "locator": "Checks and remaining question"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_kummer_direct_431.py",
+            "sha256": "2816ab86556e0c9e900621dc0acbe44335537764bef521c30a604fa20add94f4",
+            "locator": "ordinate_counts, polynomials, choices, reduced_forms and the incidence assertions"
+          }
+        ],
+        "evidence_type": "finite_exact_computation"
+      },
+      {
+        "id": "EXT-HECKE-KUMMER-431-GRAPH-FROBENIUS",
+        "title": "Frobenius lifts on semistable Jacobians after base change",
+        "scope": "Dokchitser–Dokchitser–Morgan, Theorem 1.5, (1.2) and Corollary 4.8. For a finite Galois extension of semistable reduction the prime-to-residue-characteristic rational Tate module has graded pieces from graph homology, its cyclotomic dual and the Picard variety of the normalization, with the semilinear action of a Frobenius lift.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_DIRECT.md",
+            "sha256": "c66f685de8300ca9fa60fbca442e89b99f58ecb20dc401cdae27af3b010b06b8",
+            "locator": "Frobenius bounds on the odd parts"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HECKE-KUMMER-431-TATE-TWO",
+        "title": "Two-adic inertia at 61 in the four-map problem",
+        "scope": "Tate uniformization over an unramified extension for multiplicative reduction. At 61 the valuation of the parameter of A is four, giving an inertia action 1+4N with N of rank one modulo two. E has good reduction.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_DIRECT.md",
+            "sha256": "c66f685de8300ca9fa60fbca442e89b99f58ecb20dc401cdae27af3b010b06b8",
+            "locator": "Why level four cannot occur"
+          }
+        ],
+        "evidence_type": "external_theorem"
       }
     ],
     "implications": [
@@ -886736,7 +887056,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_TWISTS.md",
-          "sha256": "259f0788aa6a2c1ea226e1c6217a7e02bc420206a77db709069a4b154a21762f",
+          "sha256": "859c6eb0d73b81a4a785826a636927f98a3d520fb4f68ff9370585aed7022852",
           "locator": "Proposition (A primitive pair above the elliptic base)."
         }
       },
@@ -886751,7 +887071,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_TWISTS.md",
-          "sha256": "259f0788aa6a2c1ea226e1c6217a7e02bc420206a77db709069a4b154a21762f",
+          "sha256": "859c6eb0d73b81a4a785826a636927f98a3d520fb4f68ff9370585aed7022852",
           "locator": "Proposition (Exclusion in degree two)."
         }
       },
@@ -886766,7 +887086,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_TWISTS.md",
-          "sha256": "259f0788aa6a2c1ea226e1c6217a7e02bc420206a77db709069a4b154a21762f",
+          "sha256": "859c6eb0d73b81a4a785826a636927f98a3d520fb4f68ff9370585aed7022852",
           "locator": "Lemma (Rank and a descent class on the base)."
         }
       },
@@ -886783,7 +887103,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_TWISTS.md",
-          "sha256": "259f0788aa6a2c1ea226e1c6217a7e02bc420206a77db709069a4b154a21762f",
+          "sha256": "859c6eb0d73b81a4a785826a636927f98a3d520fb4f68ff9370585aed7022852",
           "locator": "Theorem (Simultaneous rank and a split local factor)."
         }
       },
@@ -886804,7 +887124,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_KUMMER_TWISTS.md",
-          "sha256": "259f0788aa6a2c1ea226e1c6217a7e02bc420206a77db709069a4b154a21762f",
+          "sha256": "859c6eb0d73b81a4a785826a636927f98a3d520fb4f68ff9370585aed7022852",
           "locator": "Theorem (A sufficient parameter image)."
         }
       },
@@ -897832,6 +898152,163 @@
         "assumptions": [
           "HYP-ERDOS675-CHEN-COVERING-ESTIMATE"
         ]
+      },
+      {
+        "id": "RULE-ARITH-HECKE-KUMMER-431-SEPARATE-INDEPENDENCE",
+        "premises": [
+          "ARITH-HECKE-KUMMER-431-PRODUCT",
+          "ARITH-HECKE-KUMMER-431-PARAMETER-IMAGE",
+          "SRC-HECKE-KUMMER-431-DIRECT",
+          "EXT-HECKE-KUMMER-431-ISOGENY-REDUCTION",
+          "EXT-HECKE-KUMMER-431-SCHOOF"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-SEPARATE-INDEPENDENCE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_DIRECT.md",
+          "sha256": "c66f685de8300ca9fa60fbca442e89b99f58ecb20dc401cdae27af3b010b06b8",
+          "locator": "Theorem (Separate independence)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-KUMMER-431-GENUS-BOUND",
+        "premises": [
+          "ARITH-HECKE-KUMMER-431-PRODUCT",
+          "ARITH-HECKE-KUMMER-431-GLUING",
+          "SRC-HECKE-KUMMER-431-DIRECT",
+          "EXT-HECKE-KUMMER-431-ISOGENY-REDUCTION",
+          "EXT-HECKE-KUMMER-431-TATE-TWO",
+          "EXT-HECKE-KUMMER-431-GRAPH-FROBENIUS"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-GENUS-BOUND",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_DIRECT.md",
+          "sha256": "c66f685de8300ca9fa60fbca442e89b99f58ecb20dc401cdae27af3b010b06b8",
+          "locator": "Theorem (Exclusion through genus six)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-KUMMER-431-QUARTIC-COLUMNS",
+        "premises": [
+          "ARITH-HECKE-KUMMER-431-PRODUCT",
+          "SRC-HECKE-KUMMER-431-DIRECT",
+          "ARITH-HECKE-KUMMER-431-GENUS-BOUND"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-QUARTIC-COLUMNS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_DIRECT.md",
+          "sha256": "c66f685de8300ca9fa60fbca442e89b99f58ecb20dc401cdae27af3b010b06b8",
+          "locator": "Proposition (Quartics)."
+        }
+      },
+      {
+        "id": "RULE-GAP-ARITH-HECKE-KUMMER-431-COFINITE-LOCAL",
+        "premises": [
+          "GAP-ARITH-HECKE-KUMMER-431-SEPARATE-COLUMNS",
+          "ARITH-HECKE-KUMMER-431-SEPARATE-INDEPENDENCE"
+        ],
+        "conclusion": "GAP-ARITH-HECKE-KUMMER-431-COFINITE-LOCAL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_DIRECT.md",
+          "sha256": "c66f685de8300ca9fa60fbca442e89b99f58ecb20dc401cdae27af3b010b06b8",
+          "locator": "Theorem (Separate independence)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-KUMMER-431-OPPOSITE-ROWS",
+        "premises": [
+          "ARITH-HECKE-KUMMER-431-GENUS-TWO-MAPS",
+          "ARITH-HECKE-KUMMER-431-DIRECTION-CURVES",
+          "SRC-HECKE-KUMMER-431-ESCAPE"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-OPPOSITE-ROWS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_LARGE_ORDERS.md",
+          "sha256": "8bbb8d2b022af8070dbe75e4ea8d95e1b0395df9290d01fe705040e3b801f58d",
+          "locator": "Lemma (Opposite rows)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-KUMMER-431-LARGE-ORDERS",
+        "premises": [
+          "ARITH-HECKE-KUMMER-431-OPPOSITE-ROWS",
+          "ARITH-HECKE-KUMMER-431-DIRECTION-CURVES",
+          "ARITH-HECKE-KUMMER-431-PRODUCT",
+          "SRC-HECKE-KUMMER-431-INFINITE",
+          "SRC-HECKE-KUMMER-431-UNIFORM",
+          "EXT-HECKE-KUMMER-431-SCHOOF"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-LARGE-ORDERS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_LARGE_ORDERS.md",
+          "sha256": "8bbb8d2b022af8070dbe75e4ea8d95e1b0395df9290d01fe705040e3b801f58d",
+          "locator": "Theorem (Large coordinate orders)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-KUMMER-431-SMALL-ORDERS",
+        "premises": [
+          "ARITH-HECKE-KUMMER-431-BOUNDARY-INTERSECTION",
+          "SRC-HECKE-KUMMER-431-UNIFORM",
+          "ARITH-HECKE-KUMMER-431-DIRECTION-CURVES"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-SMALL-ORDERS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_SMALL_ORDERS.md",
+          "sha256": "c9906c132d9817a01d7168ea71c1b0f09194dcfb959d2b19f3cd4c511bc35392",
+          "locator": "Proposition (Small maximal orders)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-KUMMER-431-INDIVIDUAL-PRIMES",
+        "premises": [
+          "ARITH-HECKE-KUMMER-431-LARGE-ORDERS",
+          "ARITH-HECKE-KUMMER-431-SMALL-ORDERS",
+          "ARITH-HECKE-KUMMER-431-OPPOSITE-ROWS",
+          "ARITH-HECKE-KUMMER-431-BOUNDARY-INTERSECTION",
+          "ARITH-HECKE-KUMMER-431-GENUS-TWO-MAPS",
+          "ARITH-HECKE-KUMMER-431-DIRECTION-CURVES",
+          "SRC-HECKE-KUMMER-431-DENSITY",
+          "SRC-HECKE-KUMMER-431-UNIFORM",
+          "SRC-HECKE-KUMMER-431-ESCAPE",
+          "EXT-HECKE-KUMMER-431-SCHOOF",
+          "ARITH-HECKE-KUMMER-431-PARAMETER-IMAGE"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-INDIVIDUAL-PRIMES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_ORDERS.md",
+          "sha256": "6a147865808a8072c4d05f1d8145cbcc83b61dd17212c7c3e57e5f6186e35f95",
+          "locator": "Theorem (Individual local density)."
+        }
+      },
+      {
+        "id": "RULE-GAP-ARITH-HECKE-KUMMER-431-COFINITE-LOCAL-BY-ORDERS",
+        "premises": [
+          "ARITH-HECKE-KUMMER-431-INDIVIDUAL-PRIMES"
+        ],
+        "conclusion": "GAP-ARITH-HECKE-KUMMER-431-COFINITE-LOCAL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_ORDERS.md",
+          "sha256": "6a147865808a8072c4d05f1d8145cbcc83b61dd17212c7c3e57e5f6186e35f95",
+          "locator": "Theorem (Individual local density)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1035228,6 +1035705,15 @@
                 "ARITH-HECKE-KUMMER-431-SIGNED-MAIN",
                 "ARITH-HECKE-KUMMER-431-BRANCH-LABELS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_DIRECT.md",
+              "locator": "Theorems 1–2 and the torsion description for the Tate parameter at 61",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-KUMMER-431-TATE-TWO",
+                "ARITH-HECKE-KUMMER-431-GENUS-BOUND"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1039868,6 +1040354,22 @@
               "nodes": [
                 "ARITH-HECKE-KUMMER-431-PARAMETER-IMAGE"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_DIRECT.md",
+              "locator": "Theorem 1.7 and §§5–7. Compare the square case and the simultaneous generator count.",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-SEPARATE-INDEPENDENCE"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_ORDERS.md",
+              "locator": "Theorem 1.7. Comparison with the non-CM square case.",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-INDIVIDUAL-PRIMES"
+              ]
             }
           ]
         },
@@ -1043410,6 +1043912,15 @@
                 "EXT-ARITH-SPLIT-NODAL-TATE",
                 "ARITH-LONG-GEOMETRIC-NEIGHBOURS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_DIRECT.md",
+              "locator": "Theorem 1.5, (1.2) and Corollary 4.8 for the graded pieces and action on the normalization",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-KUMMER-431-GRAPH-FROBENIUS",
+                "ARITH-HECKE-KUMMER-431-GENUS-BOUND"
+              ]
             }
           ]
         },
@@ -1045941,6 +1046452,16 @@
                 "EXT-HECKE-KUMMER-431-ISOGENY-REDUCTION",
                 "ARITH-HECKE-KUMMER-431-SIGNED-MAIN",
                 "ARITH-HECKE-KUMMER-431-BRANCH-LABELS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_DIRECT.md",
+              "locator": "Corollary 4.4 for multiplicative reduction at 431",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-KUMMER-431-ISOGENY-REDUCTION",
+                "ARITH-HECKE-KUMMER-431-SEPARATE-INDEPENDENCE",
+                "ARITH-HECKE-KUMMER-431-GENUS-BOUND"
               ]
             }
           ],
@@ -1049136,6 +1049657,15 @@
               "nodes": [
                 "EXT-HECKE-KUMMER-431-SCHOOF",
                 "ARITH-HECKE-KUMMER-431-PARAMETER-IMAGE"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_ORDERS.md",
+              "locator": "Corollary 2.4 and proof of Theorem 1.1 at the square-root endpoint",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-KUMMER-431-SCHOOF",
+                "ARITH-HECKE-KUMMER-431-INDIVIDUAL-PRIMES"
               ]
             }
           ]
@@ -1434539,7 +1435069,7 @@
         },
         {
           "path": "arithmetic/HECKE_KUMMER_TWISTS.md",
-          "sha256": "259f0788aa6a2c1ea226e1c6217a7e02bc420206a77db709069a4b154a21762f",
+          "sha256": "859c6eb0d73b81a4a785826a636927f98a3d520fb4f68ff9370585aed7022852",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-KUMMER-431-PAIR-RANK-TWO",
@@ -1434560,14 +1435090,17 @@
             "SRC-HECKE-KUMMER-431-ESCAPE",
             "SRC-HECKE-KUMMER-431-UNIFORM",
             "ARITH-HECKE-KUMMER-431-CUBIC-RIGIDITY",
-            "ARITH-HECKE-KUMMER-431-QUARTIC-RIGIDITY"
+            "ARITH-HECKE-KUMMER-431-QUARTIC-RIGIDITY",
+            "ARITH-HECKE-KUMMER-431-SEPARATE-INDEPENDENCE",
+            "ARITH-HECKE-KUMMER-431-GENUS-BOUND",
+            "ARITH-HECKE-KUMMER-431-INDIVIDUAL-PRIMES"
           ],
           "gaps": [
             "GAP-ARITH-HECKE-KUMMER-431-COFINITE-LOCAL",
             "GAP-ARITH-HECKE-KUMMER-431-HYPERELLIPTIC-PAIR",
             "VERIFY-ARITH-HECKE-KUMMER-431-PAIR-RANK-TWO"
           ],
-          "explanation": "Ordering a trigonal fibre gives an elliptic parameter for simultaneous rank at least two on the 431 pair and individual local density at 12373 using the low-corank converse. The quadratic first parameter is excluded for paired gluing maps. A criterion for other primes leaves the cofinite local and full adelic questions open.",
+          "explanation": "Ordering a trigonal fibre gives an elliptic parameter for simultaneous rank at least two on the 431 pair and individual local density at 12373 using the low-corank converse. The quadratic first parameter is excluded for paired gluing maps. A separate proof using the group orders now gives the cofinite local conclusion. The four-map construction and the full adelic question remain open.",
           "statements": [
             {
               "locator": "Theorem (Simultaneous rank and a split local factor).",
@@ -1447626,6 +1448159,189 @@
           "role": "proof",
           "explanation": "Two represented neighbours, truncated cancellation and a signed large modulus criterion.",
           "sha256": "4edc8307d76121bfbb2bd647136110d491031ef84ff8368a74438f26def62d46"
+        },
+        {
+          "path": "arithmetic/HECKE_KUMMER_DIRECT.md",
+          "sha256": "c66f685de8300ca9fa60fbca442e89b99f58ecb20dc401cdae27af3b010b06b8",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-KUMMER-431-SEPARATE-INDEPENDENCE",
+            "ARITH-HECKE-KUMMER-431-GENUS-BOUND",
+            "ARITH-HECKE-KUMMER-431-QUARTIC-COLUMNS",
+            "SRC-HECKE-KUMMER-431-DIRECT",
+            "EXT-HECKE-KUMMER-431-TATE-TWO",
+            "EXT-HECKE-KUMMER-431-GRAPH-FROBENIUS"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-KUMMER-431-PRODUCT",
+            "ARITH-HECKE-KUMMER-431-PARAMETER-IMAGE",
+            "EXT-HECKE-KUMMER-431-ISOGENY-REDUCTION",
+            "EXT-HECKE-KUMMER-431-SCHOOF",
+            "ARITH-HECKE-KUMMER-431-GLUING"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-KUMMER-431-SEPARATE-COLUMNS",
+            "GAP-ARITH-HECKE-KUMMER-431-HYPERELLIPTIC-PAIR",
+            "VERIFY-ARITH-HECKE-KUMMER-431-DIRECT"
+          ],
+          "explanation": "Saturation and an affine coset count permit relations at two between the two pairs. The permutation representation, inertia and complementary polarizations give the genus and degree restrictions.",
+          "statements": [
+            {
+              "locator": "Theorem (Separate independence).",
+              "kind": "theorem",
+              "line": 13,
+              "title": "Theorem (Separate independence).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-SEPARATE-INDEPENDENCE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Exclusion through genus six).",
+              "kind": "theorem",
+              "line": 195,
+              "title": "Theorem (Exclusion through genus six).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-GENUS-BOUND"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Quartics).",
+              "kind": "proposition",
+              "line": 613,
+              "title": "Proposition (Quartics).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-QUARTIC-COLUMNS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_KUMMER_LARGE_ORDERS.md",
+          "sha256": "8bbb8d2b022af8070dbe75e4ea8d95e1b0395df9290d01fe705040e3b801f58d",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-KUMMER-431-LARGE-ORDERS",
+            "ARITH-HECKE-KUMMER-431-OPPOSITE-ROWS"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-KUMMER-431-DIRECTION-CURVES",
+            "ARITH-HECKE-KUMMER-431-PRODUCT",
+            "SRC-HECKE-KUMMER-431-INFINITE",
+            "SRC-HECKE-KUMMER-431-UNIFORM",
+            "EXT-HECKE-KUMMER-431-SCHOOF",
+            "ARITH-HECKE-KUMMER-431-GENUS-TWO-MAPS",
+            "SRC-HECKE-KUMMER-431-ESCAPE"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-KUMMER-431-ORDERS"
+          ],
+          "explanation": "The graph on opposite signs descends through a gluing Jacobian. Cyclic components and a variance estimate on translates give the individual large-order bound.",
+          "statements": [
+            {
+              "locator": "Theorem (Large coordinate orders).",
+              "kind": "theorem",
+              "line": 7,
+              "title": "Theorem (Large coordinate orders).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-LARGE-ORDERS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Opposite rows).",
+              "kind": "lemma",
+              "line": 38,
+              "title": "Lemma (Opposite rows).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-OPPOSITE-ROWS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_KUMMER_SMALL_ORDERS.md",
+          "sha256": "c9906c132d9817a01d7168ea71c1b0f09194dcfb959d2b19f3cd4c511bc35392",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-KUMMER-431-SMALL-ORDERS"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-KUMMER-431-BOUNDARY-INTERSECTION",
+            "SRC-HECKE-KUMMER-431-UNIFORM",
+            "ARITH-HECKE-KUMMER-431-DIRECTION-CURVES"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-KUMMER-431-ORDERS"
+          ],
+          "explanation": "Graph nonvanishing on a surface with 48 projections, auxiliary multiplicities and a permutation of curve components exclude small unbounded orders.",
+          "statements": [
+            {
+              "locator": "Proposition (Small maximal orders).",
+              "kind": "proposition",
+              "line": 11,
+              "title": "Proposition (Small maximal orders).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-SMALL-ORDERS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_KUMMER_ORDERS.md",
+          "sha256": "6a147865808a8072c4d05f1d8145cbcc83b61dd17212c7c3e57e5f6186e35f95",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-KUMMER-431-INDIVIDUAL-PRIMES"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-KUMMER-431-LARGE-ORDERS",
+            "ARITH-HECKE-KUMMER-431-SMALL-ORDERS",
+            "ARITH-HECKE-KUMMER-431-OPPOSITE-ROWS",
+            "ARITH-HECKE-KUMMER-431-BOUNDARY-INTERSECTION",
+            "ARITH-HECKE-KUMMER-431-GENUS-TWO-MAPS",
+            "ARITH-HECKE-KUMMER-431-DIRECTION-CURVES",
+            "SRC-HECKE-KUMMER-431-DENSITY",
+            "SRC-HECKE-KUMMER-431-UNIFORM",
+            "SRC-HECKE-KUMMER-431-ESCAPE",
+            "EXT-HECKE-KUMMER-431-SCHOOF",
+            "ARITH-HECKE-KUMMER-431-PARAMETER-IMAGE"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-KUMMER-431-COFINITE-LOCAL",
+            "VERIFY-ARITH-HECKE-KUMMER-431-ORDERS"
+          ],
+          "explanation": "Combine the two order estimates with the exceptional lines, a growing list of signs and a many-coset count on the gluing curve to obtain individual density outside a finite set.",
+          "statements": [
+            {
+              "locator": "Theorem (Individual local density).",
+              "kind": "theorem",
+              "line": 2,
+              "title": "Theorem (Individual local density).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-INDIVIDUAL-PRIMES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_kummer_direct_431.py",
+          "sha256": "2816ab86556e0c9e900621dc0acbe44335537764bef521c30a604fa20add94f4",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-KUMMER-431-DIRECT",
+            "ARITH-HECKE-KUMMER-431-GENUS-BOUND",
+            "ARITH-HECKE-KUMMER-431-QUARTIC-COLUMNS"
+          ],
+          "gaps": [],
+          "explanation": "Exact elliptic traces, genus-six polynomial and determinant tables, small positive binary forms and quartic branch incidences.",
+          "statements": []
         }
       ]
     },
