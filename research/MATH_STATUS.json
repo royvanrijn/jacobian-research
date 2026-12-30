@@ -188879,6 +188879,135 @@
           ]
         },
         {
+          "id": "ARITH-MAEDA-PAIR-TRACES",
+          "title": "One pair trace detects disconnection of the transposition graph",
+          "scope": "For level one k=12d+4, d=2^m, m≥2, the graph of conjugates of EM3 inertia is connected exactly when every nonempty proper edge set has irrational sum of a₂ products. All geometric T₂ subset sums separate modulo 2^(4d+1). The mixed column (60) detects invariance and recovers the partition. For r minimal with 3r(r−1)≥4d, the 2r stated mixed powers distinguish all directed zero-one relations at the specified binary precisions.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_PAIR_TRACES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_PAIR_TRACES.md",
+              "sha256": "d3400356832ba0ae6a4ebd63eb74d9584f9e93ccada1b048d172bfdc52aa18a0",
+              "locator": "M32, (60), subtraction of an edge swap, fibres of Y and A shorter list using only powers of the one operator"
+            }
+          ],
+          "verification_note": "Geometric subset separation uses the exceptional scaled sum and difference in EM3. Rationality of the scalar alone forces invariance under the swaps."
+        },
+        {
+          "id": "ARITH-MAEDA-PAIR-DENOMINATOR",
+          "title": "An odd denominator obstruction to disconnected arithmetic monodromy",
+          "scope": "For k=12d+4, d=2^m, m≥2, disconnection forces a partition as in M32 with last support t>d/1024. Its rational block tensor has log M_odd ≥ k log k−O(k) and M_odd divides the square of the odd square-root divisor of the last two trace Smith factors in (61). The product of q last coordinates also satisfies (63). The column (60) determines the partition to 10d−4 binary digits.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_PAIR_TRACES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_PAIR_TRACES.md",
+              "sha256": "d3400356832ba0ae6a4ebd63eb74d9584f9e93ccada1b048d172bfdc52aa18a0",
+              "locator": "M33, (61)–(63), scaled adjugates, extension of M24–M25, signed norm and odd trace-dual multiplication"
+            }
+          ],
+          "verification_note": "The support proof replaces the weight-specific line bound of M25. The geometric block projectors need not descend individually. The upper estimate needed on an infinite sequence remains open.",
+          "bounds": [
+            {
+              "quantity": "odd-block-tensor-denominator",
+              "domain": "M32 witness, level one k=12d+4, d=2^m, m≥2, support ending at t.",
+              "sense": "lower",
+              "expression": "exp(−0.7k) t^(k−1) / 2^(12(t−1)+3)"
+            },
+            {
+              "quantity": "odd-block-tensor-denominator",
+              "domain": "M32 witness, level one k=12d+4, d=2^m, m≥2, support ending at t.",
+              "sense": "upper",
+              "expression": "s_odd(t_{d−1}t_d)^2 as in (61)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-MAEDA-PAIR-RECOVERY",
+          "title": "Reconstructing an invariant partition from simultaneous odd traces",
+          "scope": "For the M32 family, all sufficiently large weights admit at most one global witness per tuple of full mixed trace columns at odd tensor denominator precisions. With extra digits if needed, a bounded vector passing the rational rank test for some tuple is equivalent to disconnection. The maximum U_k after (66) bounds the odd tensor denominator for a disconnected graph.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_PAIR_TRACES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_PAIR_TRACES.md",
+              "sha256": "d3400356832ba0ae6a4ebd63eb74d9584f9e93ccada1b048d172bfdc52aa18a0",
+              "locator": "M34, (64)–(66), uniqueness, rank converse and the maximum U_k"
+            }
+          ],
+          "verification_note": "The rank test detects some invariant partition. A tuple that passes interval tests alone need not descend."
+        },
+        {
+          "id": "ARITH-MAEDA-PAIR-388",
+          "title": "A three-place pair trace exclusion at weight 388",
+          "scope": "For level one k=388 and d=32, the scalar trace test at 2, 751 and 1543 with precisions (21,19,19) leaves two of 1169 tuples, of block sizes 2 and 8. At (22,19,19) none survive although every two-place tuple of matching shape meets (64). Thus the EM3 conjugate graph is connected and T₂ has group S₃₂.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_PAIR_TRACES.md",
+          "checker": "arithmetic/check_maeda_pair_traces.py",
+          "artifact_hash": "sha256:716323b33d655fe6403a621225a2865cb53cc84d33119fbe5ac785c34952c973",
+          "evidence": [
+            "arithmetic/check_maeda_pair_traces.py",
+            "arithmetic/check_maeda_projectors.py"
+          ],
+          "proof_type": "written proof with exact finite computation",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_PAIR_TRACES.md",
+              "sha256": "d3400356832ba0ae6a4ebd63eb74d9584f9e93ccada1b048d172bfdc52aa18a0",
+              "locator": "M35, the two 16-cycles, binary flags and all 1169 tuples at both precisions"
+            },
+            {
+              "path": "arithmetic/check_maeda_pair_traces.py",
+              "sha256": "716323b33d655fe6403a621225a2865cb53cc84d33119fbe5ac785c34952c973",
+              "locator": "partitions, unramified, odd_lists, binary_lists, sieve and controls"
+            },
+            {
+              "path": "arithmetic/check_maeda_projectors.py",
+              "sha256": "78631fd1835bc30aabfb439eabc3c8ef30e0dcd896c8cefc0943e9640825977a",
+              "locator": "forms and hecke, integral Fourier matrix of T₂"
+            }
+          ],
+          "verification_note": "Internal run with CPython 3.12.3, python-flint 0.9.0 and FLINT 3.6.0. Checked complete residual orbits and lifts, a bad lift, small partitions, two trace identities and interval endpoints. The weight is covered by Ghitza–McAndrew Theorem 1.5.",
+          "additional_checkers": [
+            {
+              "path": "arithmetic/check_maeda_projectors.py",
+              "sha256": "78631fd1835bc30aabfb439eabc3c8ef30e0dcd896c8cefc0943e9640825977a"
+            }
+          ]
+        },
+        {
           "id": "ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
           "title": "Generalized elliptic product periods for even g+s",
           "state": "proved",
@@ -192462,6 +192591,24 @@
           "source": "arithmetic/MAEDA_TRACE_SIEVE.md"
         },
         {
+          "node": "GAP-ARITH-MAEDA-PAIR-SEQUENCE",
+          "kind": "mathematical",
+          "question": "For infinitely many m≥2 with d=2^m and k=12d+4, is the graph of arithmetic conjugates of the EM3 swap connected on all d roots of T₂?",
+          "source": "arithmetic/MAEDA_PAIR_TRACES.md"
+        },
+        {
+          "node": "GAP-ARITH-MAEDA-PAIR-UPPER",
+          "kind": "mathematical",
+          "question": "Along some unbounded sequence of m≥2 with k=12·2^m+4, can one choose places, coordinates and precisions as in M34 with limsup log U_k/(k log k)<1?",
+          "source": "arithmetic/MAEDA_PAIR_TRACES.md"
+        },
+        {
+          "node": "VERIFY-ARITH-MAEDA-PAIR-TRACES",
+          "kind": "verification",
+          "question": "Review M32–M35, especially geometric subset separation, the mixed power precisions, the extension of M25, ramified tensor denominators and the rank converse. Replay the weight-388 local lists and exclusions.",
+          "source": "arithmetic/MAEDA_PAIR_TRACES.md"
+        },
+        {
           "node": "GAP-ARITH-G7-UNIVERSAL-TORELLI",
           "kind": "mathematical",
           "question": "Does the weight-14 line generated by the generalized product difference in H¹²(A₇,V(1,1)) survive on compact-type genus-seven curves? Equivalently, is the two-mark pullback nonzero in H¹⁴?",
@@ -192993,6 +193140,7 @@
         "CG-L disproves unrestricted Conti–Gräf Conjecture 2.1 at five in weight four. In level 17 and weight 14 all four admissible forms have unique modular twins of depth six. A numerical valuation restriction fails. CG-A asks for a local partner on the modular set.",
         "LF1 recovers the residue polynomial in each sign throughout the deep range of BP2. LF2 realizes each unramified degree 2^h for h≥1 through the L-invariant in both signs. LF3 gives sharp first weights for these deep residue degrees. The simple quartic first occurs at 12350. Independent review remains open.",
         "For Maeda's conjecture, M27–M31 combine the local denominator tests on a single vector of bounded Hecke traces. The weight-128 exclusions measure the saving from compatibility. The loss of exponent in (56) is still uncontrolled as the weight grows.",
+        "For k=12·2^m+4, M32–M34 reduce connectivity of the EM3 transposition graph to simultaneous traces on pairs. A disconnected graph requires log M_odd ≥ k log k−O(k) for the block tensor. M35 excludes every proper partition at weight 388 using three places. The estimate for infinitely many weights remains open.",
         "SP1–SP3 concern a Prym isogenous to E⁶ in the minimal genus seven. SP4 covers one genus-nine construction with all six branch values on the line rational. The variable-target construction remains open, separately from rank jumps for the fixed curve of Long.",
         "For the Riemann zeta function, liminf as T tends to infinity of 9! integral_0^T |zeta(1/2+it)|^6 dt / (a3 T (log T)^9) exceeds 41.8019420743949853186. This uses Wang v2 Proposition 7.1 on its original region and a degree-19 positive definite rational witness. The full asymptotic and further marked pairings remain open. Internal source and hypothesis review with exact integer and rational replay in both triangulation orders. Solver status unknown has no proof role. The analytic input is an imported preprint theorem. No independent review, formal verification or priority claim.",
         "For each finite étale algebra A of rank N>=3 over a characteristic-zero field K, exactly card(K) stable polynomial left–right classes over K have a full-degree fibre Spec A. A single family of determinant-one maps of affine three-space has generic degree N, fixed maximum coordinate degree and a common restriction over P=1. Distinct parameters remain inequivalent over the algebraic closure after arbitrary identity stabilization. The multiplicity proof is internal and has no end-to-end formal certificate.",
@@ -193519,6 +193667,9 @@
         "VERIFY-ARITH-CONTI-GRAF-LOCAL",
         "VERIFY-ARITH-MAEDA-SQUARE-ZERO",
         "VERIFY-ARITH-MAEDA-TRACE-SIEVE",
+        "GAP-ARITH-MAEDA-PAIR-SEQUENCE",
+        "GAP-ARITH-MAEDA-PAIR-UPPER",
+        "VERIFY-ARITH-MAEDA-PAIR-TRACES",
         "GAP-ARITH-G7-UNIVERSAL-TORELLI",
         "VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
         "VERIFY-ARITH-GENUS-TWO-P2",
@@ -563829,6 +563980,71 @@
         "next_action": "Independently review M27–M31, especially the singleton slopes, precision in (59), orientation recovery and exhaustive CRT search with the same subsets for both traces. Replay the weight-128 exclusions."
       },
       {
+        "id": "GAP-ARITH-MAEDA-PAIR-SEQUENCE",
+        "title": "Connectivity in infinitely many weights of degree a power of two",
+        "scope": "For infinitely many m≥2 with d=2^m and k=12d+4, is the graph of arithmetic conjugates of the EM3 swap connected on all d roots of T₂?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAEDA_PAIR_TRACES.md",
+            "sha256": "d3400356832ba0ae6a4ebd63eb74d9584f9e93ccada1b048d172bfdc52aa18a0",
+            "locator": "M32 and the remaining estimate after M34, (61) and (66)"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "next_action": "Exclude the proper within-block relations of M32 on an unbounded sequence, for instance via the common-trace bound after M34."
+      },
+      {
+        "id": "GAP-ARITH-MAEDA-PAIR-UPPER",
+        "title": "A uniform upper estimate for compatible pair traces",
+        "scope": "Along some unbounded sequence of m≥2 with k=12·2^m+4, can one choose places, coordinates and precisions as in M34 with limsup log U_k/(k log k)<1?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAEDA_PAIR_TRACES.md",
+            "sha256": "d3400356832ba0ae6a4ebd63eb74d9584f9e93ccada1b048d172bfdc52aa18a0",
+            "locator": "M32 and the remaining estimate after M34, (61) and (66)"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "next_action": "Bound the maximum over common integer vectors after (66), retaining a single local partition for all coordinates at each place. The number of discarded tuples does not control this maximum."
+      },
+      {
+        "id": "VERIFY-ARITH-MAEDA-PAIR-TRACES",
+        "title": "Review the pair traces and block tensor denominators",
+        "scope": "Review M32–M35, especially geometric subset separation, the mixed power precisions, the extension of M25, ramified tensor denominators and the rank converse. Replay the weight-388 local lists and exclusions.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAEDA_PAIR_TRACES.md",
+            "sha256": "d3400356832ba0ae6a4ebd63eb74d9584f9e93ccada1b048d172bfdc52aa18a0",
+            "locator": "M32–M35, Replay and scope"
+          },
+          {
+            "path": "arithmetic/check_maeda_pair_traces.py",
+            "sha256": "716323b33d655fe6403a621225a2865cb53cc84d33119fbe5ac785c34952c973",
+            "locator": "unramified, binary_lists, sieve and controls"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Review M32–M35, especially geometric subset separation, the mixed power precisions, the extension of M25, ramified tensor denominators and the rank converse. Replay the weight-388 local lists and exclusions."
+      },
+      {
         "id": "VERIFY-ARITH-EVEN-NL-PERIOD",
         "title": "Independent review of the even-genus period comparison",
         "scope": "Independently audit the affine primitive and arc normalization, marked sublattice count, both torus densities, signs, unfolding, Hecke power and preprint inputs for E1–E2.",
@@ -872703,6 +872919,110 @@
         }
       },
       {
+        "id": "RULE-ARITH-MAEDA-PAIR-TRACES",
+        "premises": [
+          "ARITH-EIGENCURVE-CLASSICAL",
+          "ARITH-MAEDA-TWIST-FUNCTIONALS",
+          "ARITH-MAEDA-TRACE-TEST",
+          "EXT-ARITH-MAEDA-DELIGNE"
+        ],
+        "conclusion": "ARITH-MAEDA-PAIR-TRACES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_PAIR_TRACES.md",
+          "sha256": "d3400356832ba0ae6a4ebd63eb74d9584f9e93ccada1b048d172bfdc52aa18a0",
+          "locator": "M32, (60), subtraction of an edge swap, fibres of Y and A shorter list using only powers of the one operator"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-PAIR-DENOMINATOR",
+        "premises": [
+          "ARITH-MAEDA-PAIR-TRACES",
+          "ARITH-EIGENCURVE-CLASSICAL",
+          "ARITH-BUZZARD-CALEGARI-CLASSICAL",
+          "ARITH-MAEDA-PERIOD-ORDERS",
+          "ARITH-MAEDA-PROJECTOR-HEIGHT",
+          "ARITH-MAEDA-RELATION-DEPTH",
+          "ARITH-MAEDA-ODD-OPERATOR-RANK",
+          "ARITH-MAEDA-LINEAR-SUPPORT",
+          "ARITH-MAEDA-ODD-TRACE-BOUND",
+          "ARITH-MAEDA-QUADRATIC-FACTOR"
+        ],
+        "conclusion": "ARITH-MAEDA-PAIR-DENOMINATOR",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_PAIR_TRACES.md",
+          "sha256": "d3400356832ba0ae6a4ebd63eb74d9584f9e93ccada1b048d172bfdc52aa18a0",
+          "locator": "M33, (61)–(63), scaled adjugates, extension of M24–M25, signed norm and odd trace-dual multiplication"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-PAIR-RECOVERY",
+        "premises": [
+          "ARITH-MAEDA-PAIR-TRACES",
+          "ARITH-MAEDA-PAIR-DENOMINATOR",
+          "EXT-ARITH-MAEDA-DELIGNE",
+          "ARITH-MAEDA-TRACE-SIEVE"
+        ],
+        "conclusion": "ARITH-MAEDA-PAIR-RECOVERY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_PAIR_TRACES.md",
+          "sha256": "d3400356832ba0ae6a4ebd63eb74d9584f9e93ccada1b048d172bfdc52aa18a0",
+          "locator": "M34, (64)–(66), uniqueness, rank converse and the maximum U_k"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-PAIR-388",
+        "premises": [
+          "ARITH-MAEDA-PAIR-TRACES",
+          "ARITH-EIGENCURVE-CLASSICAL",
+          "EXT-DEDEKIND-FROBENIUS-FACTOR-CYCLES",
+          "SRC-ARITH-MAEDA-INTEGRAL-LATTICES"
+        ],
+        "conclusion": "ARITH-MAEDA-PAIR-388",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_PAIR_TRACES.md",
+          "sha256": "d3400356832ba0ae6a4ebd63eb74d9584f9e93ccada1b048d172bfdc52aa18a0",
+          "locator": "M35, the two 16-cycles, binary flags and all 1169 tuples at both precisions"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-PAIR-UPPER-TO-SEQUENCE",
+        "premises": [
+          "GAP-ARITH-MAEDA-PAIR-UPPER",
+          "ARITH-MAEDA-PAIR-DENOMINATOR",
+          "ARITH-MAEDA-PAIR-RECOVERY"
+        ],
+        "conclusion": "GAP-ARITH-MAEDA-PAIR-SEQUENCE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_PAIR_TRACES.md",
+          "sha256": "d3400356832ba0ae6a4ebd63eb74d9584f9e93ccada1b048d172bfdc52aa18a0",
+          "locator": "Upper maximum after M34 and the lower bound (61)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-FULL-FAMILY-TO-SEQUENCE",
+        "premises": [
+          "GAP-ARITH-MAEDA-INERTIA-ORBIT"
+        ],
+        "conclusion": "GAP-ARITH-MAEDA-PAIR-SEQUENCE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_PAIR_TRACES.md",
+          "sha256": "d3400356832ba0ae6a4ebd63eb74d9584f9e93ccada1b048d172bfdc52aa18a0",
+          "locator": "First paragraph, specializing EM3 to e=0 and retaining infinitely many m"
+        }
+      },
+      {
         "id": "RULE-ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
         "premises": [
           "SRC-ARITH-UNIVERSAL-PARABOLIC-CURRENT",
@@ -908050,6 +908370,16 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-LEHMER-PRIME-BOUNDS"
+              ]
+            },
+            {
+              "path": "arithmetic/MAEDA_PAIR_TRACES.md",
+              "locator": "M32 mixed powers and M34 (65), Théorème 8.2 via (52) at level one",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-MAEDA-DELIGNE",
+                "ARITH-MAEDA-PAIR-TRACES",
+                "ARITH-MAEDA-PAIR-RECOVERY"
               ]
             }
           ],
@@ -1027676,6 +1028006,46 @@
                 "ARITH-EIGENCURVE-MONODROMY",
                 "ARITH-EIGENCURVE-CLASSICAL",
                 "GAP-ARITH-MAEDA-INERTIA-ORBIT"
+              ]
+            },
+            {
+              "path": "arithmetic/MAEDA_PAIR_TRACES.md",
+              "locator": "Comparison with Theorem 1.5 (k≤12000) and Lemma 3.4 in the introduction",
+              "role": "context",
+              "nodes": [
+                "ARITH-MAEDA-PAIR-TRACES",
+                "ARITH-MAEDA-PAIR-388"
+              ]
+            },
+            {
+              "path": "arithmetic/MAEDA_PAIR_TRACES.md",
+              "locator": "M35, Lemma 2.1 for the two squarefree reductions with two degree-16 factors",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-DEDEKIND-FROBENIUS-FACTOR-CYCLES",
+                "ARITH-MAEDA-PAIR-388"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-MAEDA-KLUENERS-BLOCKS",
+          "title": "On computing subfields. A detailed description of the algorithm",
+          "citation": "J. Klüners, Journal de Théorie des Nombres de Bordeaux 10 (1998), 243–271, Algorithms 3.13–3.15 and §4.",
+          "urls": [
+            "https://jtnb.centre-mersenne.org/article/JTNB_1998__10_2_243_0.pdf"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Compared potential blocks for a number field at a prime away from the discriminant and the construction of generating polynomials with the two-cycle classification and simultaneous scalar traces.",
+          "uses": [
+            {
+              "path": "arithmetic/MAEDA_PAIR_TRACES.md",
+              "locator": "Introduction and M35, potential block clusters for a single cyclic permutation",
+              "role": "context",
+              "nodes": [
+                "ARITH-MAEDA-PAIR-TRACES",
+                "ARITH-MAEDA-PAIR-388"
               ]
             }
           ]
@@ -1407433,6 +1407803,102 @@
           ],
           "statements": [],
           "explanation": "Exact local projector construction, denominator tests, joint circular search and controls for M31."
+        },
+        {
+          "path": "arithmetic/MAEDA_PAIR_TRACES.md",
+          "sha256": "d3400356832ba0ae6a4ebd63eb74d9584f9e93ccada1b048d172bfdc52aa18a0",
+          "role": "proof",
+          "claims": [
+            "ARITH-MAEDA-PAIR-TRACES",
+            "ARITH-MAEDA-PAIR-DENOMINATOR",
+            "ARITH-MAEDA-PAIR-RECOVERY",
+            "ARITH-MAEDA-PAIR-388"
+          ],
+          "dependencies": [
+            "ARITH-EIGENCURVE-CLASSICAL",
+            "ARITH-MAEDA-TWIST-FUNCTIONALS",
+            "ARITH-MAEDA-TRACE-TEST",
+            "EXT-ARITH-MAEDA-DELIGNE",
+            "ARITH-BUZZARD-CALEGARI-CLASSICAL",
+            "ARITH-MAEDA-PERIOD-ORDERS",
+            "ARITH-MAEDA-PROJECTOR-HEIGHT",
+            "ARITH-MAEDA-RELATION-DEPTH",
+            "ARITH-MAEDA-ODD-OPERATOR-RANK",
+            "ARITH-MAEDA-LINEAR-SUPPORT",
+            "ARITH-MAEDA-ODD-TRACE-BOUND",
+            "ARITH-MAEDA-QUADRATIC-FACTOR",
+            "ARITH-MAEDA-TRACE-SIEVE",
+            "EXT-DEDEKIND-FROBENIUS-FACTOR-CYCLES",
+            "SRC-ARITH-MAEDA-INTEGRAL-LATTICES"
+          ],
+          "gaps": [
+            "GAP-ARITH-MAEDA-INERTIA-ORBIT",
+            "GAP-ARITH-MAEDA-PAIR-SEQUENCE",
+            "GAP-ARITH-MAEDA-PAIR-UPPER",
+            "VERIFY-ARITH-MAEDA-PAIR-TRACES"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem M32 (One pair trace and recovery of the relation).",
+              "kind": "theorem",
+              "line": 57,
+              "title": "Theorem M32 (One pair trace and recovery of the relation).",
+              "nodes": [
+                "ARITH-MAEDA-PAIR-TRACES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem M33 (Odd denominator of a block relation).",
+              "kind": "theorem",
+              "line": 179,
+              "title": "Theorem M33 (Odd denominator of a block relation).",
+              "nodes": [
+                "ARITH-MAEDA-PAIR-DENOMINATOR"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary M34 (Reconstruction at the odd denominator).",
+              "kind": "corollary",
+              "line": 387,
+              "title": "Corollary M34 (Reconstruction at the odd denominator).",
+              "nodes": [
+                "ARITH-MAEDA-PAIR-RECOVERY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition M35 (Pair trace at weight 388).",
+              "kind": "proposition",
+              "line": 441,
+              "title": "Proposition M35 (Pair trace at weight 388).",
+              "nodes": [
+                "ARITH-MAEDA-PAIR-388"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Pair-trace separation, block tensor denominators, simultaneous reconstruction and the weight-388 exclusion."
+        },
+        {
+          "path": "arithmetic/check_maeda_pair_traces.py",
+          "sha256": "716323b33d655fe6403a621225a2865cb53cc84d33119fbe5ac785c34952c973",
+          "role": "evidence",
+          "claims": [
+            "ARITH-MAEDA-PAIR-388"
+          ],
+          "dependencies": [
+            "ARITH-MAEDA-PAIR-TRACES",
+            "ARITH-EIGENCURVE-CLASSICAL",
+            "EXT-DEDEKIND-FROBENIUS-FACTOR-CYCLES",
+            "SRC-ARITH-MAEDA-INTEGRAL-LATTICES"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-MAEDA-PAIR-TRACES"
+          ],
+          "statements": [],
+          "explanation": "Exact local traces in the two unramified rings, dyadic residues from the polynomial, and both exhaustive interval tests."
         },
         {
           "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
