@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 24362 claim/source nodes, 19245 implication rules and 154 documented equivalence components. conditional: 266; falsified: 51; open: 981; proved: 23064.
+The graph contains 24372 claim/source nodes, 19253 implication rules and 154 documented equivalence components. conditional: 264; falsified: 51; open: 981; proved: 23076.
 
 The complete endpoint inventory contains 1187 records. Curated topic obligation lists omit 157 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -9875,6 +9875,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** With four transposition factors at 431 and an old nonedge a,b, the second stopping event and survival past it each have relative upper density at least 1/64 for every isolated third vertex except possibly one in each of two types. For a,b equal to 13,137 at least two of 73,181,193 work. Infinitude for the named third prime 181 is still open.
 
+**Authored scope assessment:** On the first opposite 431 plane, the ordinary two-part reads all heights on inert products. A modified theta minimum detects first-zero primes among three-cycles with the sharp split rate 3/8. The square-shift parity for the second bit is balanced on prime pairs. The individual prime law and unconditional finite governability remain open.
+
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
 | [ARITHMETIC-COMMON-ARITHMETIC-FIBERS](../unpublished/common-arithmetic-fibers/main.tex) | proved | partial | none in declared routes |
@@ -12770,7 +12772,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-431-ABSOLUTE-THETA](arithmetic/HECKE_PRIME_SPIN.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-PRIME-ZERO-COEFFICIENT](arithmetic/HECKE_PRIME_SPIN.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-431-FULL-SHA-ORDER](arithmetic/HECKE_PRIME_SPIN.md) | conditional | partial | OpenAI elliptic quotient, 25 December 2026, Theorem 1.8 (open) |
-| [ARITH-HECKE-PRIME-THETA-FILTRATION](arithmetic/HECKE_PRIME_SPIN.md) | conditional | partial | HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD (open) |
+| [ARITH-HECKE-PRIME-THETA-FILTRATION](arithmetic/HECKE_PRIME_SPIN.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-SURVIVOR-SPIN](arithmetic/HECKE_PRIME_SHORTER.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-SHORTER-LIFTS](arithmetic/HECKE_PRIME_SHORTER.md) | conditional | partial | HYP-ARITH-HECKE-SHORT-REAL-SUMS (open) |
 | [ARITH-HECKE-SHORTER-PRIMARY](arithmetic/HECKE_PRIME_SHORTER.md) | conditional | partial | HYP-ARITH-HECKE-SHORT-REAL-SUMS (open) |
@@ -12987,7 +12989,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-SPIN-LARGE-VALUES](arithmetic/HECKE_PRIME_SPIN.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-SPIN-DIRECTIONS](arithmetic/HECKE_PRIME_SPIN.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-SECOND-FACTOR-TAIL](arithmetic/HECKE_PRIME_SPIN.md) | proved | partial | none in declared routes |
-| [ARITH-HECKE-SQUAREFREE-THETA-TEST](arithmetic/HECKE_PRIME_SPIN.md) | conditional | partial | OpenAI elliptic quotient, 25 December 2026, Theorem 1.8 (open) |
+| [ARITH-HECKE-SQUAREFREE-THETA-TEST](arithmetic/HECKE_PRIME_SPIN.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-431-TRANSFER](arithmetic/HECKE_PRIME_TRANSFER.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-431-WALDSPURGER-MINIMUM](arithmetic/HECKE_PRIME_TRANSFER.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-431-GROSS-MINIMUM](arithmetic/HECKE_PRIME_TRANSFER.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-431-SQUARE-SHIFTS](arithmetic/HECKE_PRIME_TRANSFER.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-BIANCHI-FULL](arithmetic/HECKE_BIANCHI_MARKS.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-BIANCHI-LOCAL-TESTS](arithmetic/HECKE_BIANCHI_MARKS.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-BIANCHI-BINARY-COMPARISON](arithmetic/HECKE_BIANCHI_MARKS.md) | proved | complete | none in declared routes |
@@ -14826,7 +14832,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (9163 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (9173 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

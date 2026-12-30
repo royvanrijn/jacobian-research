@@ -72049,6 +72049,8 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** With four transposition factors at 431 and an old nonedge a,b, the second stopping event and survival past it each have relative upper density at least 1/64 for every isolated third vertex except possibly one in each of two types. For a,b equal to 13,137 at least two of 73,181,193 work. Infinitude for the named third prime 181 is still open.
 
+**Authored scope assessment:** On the first opposite 431 plane, the ordinary two-part reads all heights on inert products. A modified theta minimum detects first-zero primes among three-cycles with the sharp split rate 3/8. The square-shift parity for the second bit is balanced on prime pairs. The individual prime law and unconditional finite governability remain open.
+
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
 [Over Characteristic Zero, Every Finite Etale Algebra of Rank at Least Three Is a Full Keller Fiber](../unpublished/common-arithmetic-fibers/main.tex)
@@ -112601,19 +112603,17 @@ Tracked obligations from the catalogue:
 
 ### ARITH-HECKE-PRIME-THETA-FILTRATION
 
-[Conditional higher filtration from one fixed theta coefficient](arithmetic/HECKE_PRIME_SPIN.md)
+[Higher filtration from one fixed theta coefficient](arithmetic/HECKE_PRIME_SPIN.md)
 
-**Exact scope:** Assuming either (BSD0) or the December elliptic quotient theorem, the first failure is at v2(C_r)-1 for nonzero coefficient, and absent for zero coefficient. This gives 62 nonzero second bits among 123 survivors through 500000 and a conditional exact pair of order 64 at 11497.
+**Exact scope:** On admissible 431 primes the first failure is at v₂(C_r)−1 for a nonzero coefficient and absent for a zero coefficient. There are 62 nonzero second bits among 123 survivors through 500000 and a pair of order 64 at 11497.
 
-**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD (open).
+**Current blockers:** none in declared routes.
 
-**Conditional assumptions:** HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD.
-
-**Verification limits:** Two alternative leading-term inputs. The December route uses the absolute calibration. Internal 223-row replay only, without any higher limiting law.
+**Verification limits:** The ordinary two-part at 431 and (11) give (T6) without a general leading-term hypothesis. Internal replay of all 223 coefficient rows. The other routes retain their own assumptions.
 
 ### ARITH-HECKE-SURVIVOR-SPIN
 
@@ -115663,17 +115663,71 @@ Tracked obligations from the catalogue:
 
 [Prime balance from squarefree ternary coefficient sums](arithmetic/HECKE_PRIME_SPIN.md)
 
-**Exact scope:** Under the elliptic quotient input and the rank and finiteness inputs for vanishing coefficients, the power tail (13) applies to cos(pi C(17447m)/8). For each fixed positive-density Frobenius refinement of the first-zero primes, (16) is equivalent to prime half-density and (17) on a set with a finite accumulation point suffices. The joint law is equivalent to (17) at z=1 over all fixed refinements with finite prime deletions. Neither cancellation condition is established.
+**Exact scope:** By (T6) the power tail (13) applies to cos(pi C(17447m)/8). For each fixed positive-density Frobenius refinement of the first-zero primes, (16) is equivalent to prime half-density and (17) on a set with a finite accumulation point suffices. The joint law is equivalent to (17) at z=1 over all fixed refinements with finite prime deletions. Neither cancellation condition is established.
 
-**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** OpenAI elliptic quotient, 25 December 2026, Theorem 1.8 (open).
+**Current blockers:** none in declared routes.
 
-**Conditional assumptions:** OpenAI elliptic quotient, 25 December 2026, Theorem 1.8.
+**Verification limits:** The 431 ordinary comparison gives (T6) on products, including indefinite survival at zero. The tail and normal family argument still leave the individual-prime cancellation open.
 
-**Verification limits:** Written reduction using (12), the residual plane on all products and local uniform bounds for the generating polynomials. Conditional theta interpretation only.
+### ARITH-HECKE-431-TRANSFER
+
+[A sharp split-prime bound and a theta series selecting first-pairing survivors](arithmetic/HECKE_PRIME_TRANSFER.md)
+
+**Exact scope:** In each local square-class refinement of the 431 row, for a global coefficient minimum with the single-character weight-two product in (T1), let αᵢ be its rate among inert primes with first bit i and β its split rate. Then β ≥ (3/8)|α₀−α₁|. At most 8/11 of the prime minima are first-zero inert primes. The modified ternary series (T7) has minimum valuation two and rates (1,0,3/8), attaining both bounds.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof from the common determinant trace identity and paired evaluations. Reproved the transfer step with the square-index constant retained. No general prime-twist claim is imported.
+
+### ARITH-HECKE-431-WALDSPURGER-MINIMUM
+
+[No minimum on first-zero primes in the matched Waldspurger space](arithmetic/HECKE_PRIME_TRANSFER.md)
+
+**Exact scope:** For every number-field valued vector in the weight-3/2 trivial-character component of the level-431 newform at any fixed N divisible by 1724, every nonzero coefficient at 17447p for a first-zero admissible prime p away from N has first-bit-one prime competitors of positive density with valuation at least one lower. They may share any fixed congruence prime to p.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the local square ratio at every level prime, the commutator fixing cyclotomic data and (T6). Other components fall outside this result.
+
+### ARITH-HECKE-431-GROSS-MINIMUM
+
+[Two seeds excluded for all 37 Gross series together](arithmetic/HECKE_PRIME_TRANSFER.md)
+
+**Exact scope:** Both vectors of 37 half representation counts at 17447p for p=15193 and 19417 lie in the same 2-local span of 29 first-bit-one admissible prime rows. No linear combination puts either seed strictly below all those competitors. This is a finite test.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Sage 10.9, PARI/GP 2.15.4 and g++ 13.3.0 internal replay. The 29 rows are independent and both exact identities have odd common denominators. No conclusion for arbitrary exceptional sets.
+
+### ARITH-HECKE-431-SQUARE-SHIFTS
+
+[The second bit from square shifts and a ring of sixteen elements](arithmetic/HECKE_PRIME_TRANSFER.md)
+
+**Exact scope:** For squarefree products of first-zero admissible primes, (T8) expresses the second pairing as a fixed weight-two coefficient divided by eight plus a parity over positive square shifts. The shifted terms use the first field and the ring F₂[X,Y]/(X²,Y²), including at imprimitive indices. On prime pairs this parity is fair on fixed Frobenius cells, excluding finite lists of minimum tests even with fixed filters. The corresponding individual-prime distribution is open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal trace calculation and application of (G). Prime-only exclusion with arbitrary fixed filters uses (C) and is separate from the unconditional formula and pair law.
 
 ### ARITH-HECKE-BIANCHI-FULL
 
@@ -127109,6 +127163,7 @@ Tracked obligations from the catalogue:
 | ARITH-HECKE-MS-SQUAREFREE-NEWFORM-QUOTIENTS | claim | proved / complete | A simple quotient attached to a weight-two newform of trivial character and squarefree level is semistable and absolutely simple. Two such quotients of different levels are geometrically nonisogenous. | [../results/hecke-algebras-and-arithmetic-at-2/volume-ii/connected.tex](../results/hecke-algebras-and-arithmetic-at-2/volume-ii/connected.tex): lem:squarefreevarieties |
 | ARITH-HECKE-MS-MANIN-FOUR | claim | proved / complete | For a weight-two newform with trivial character and level M not divisible by four, D(Y) is the double of the geometric four-torsion transforming by the cyclotomic character on dyadic inertia. The valuation at two of the Manin index is the dimension of D(A) modulo the image of D(J), or of the two-torsion of the optimal kernel in D(J) modulo its own D. Equivalently it counts the signed Bockstein classes for the dual quotient killed in the cohomology of the dual Jacobian two-torsion. At squarefree level this determines the entire index. The test uses the marked map, with no ordinarity or multiplicity hypothesis. | [../results/hecke-algebras-and-arithmetic-at-2/volume-ii/quotients.tex](../results/hecke-algebras-and-arithmetic-at-2/volume-ii/quotients.tex): th:maninfour |
 | ARITH-HECKE-MS-COHOMOLOGY-EISENSTEIN | claim | proved / complete | At odd squarefree level with t at least two prime factors sort the valuations a_i of p_i-1 at two. Put d_i=a_i-1_{a_1>1}-1_{i=1}. The compact lattice at the full binary Eisenstein ideal has a scalar Shimura quotient with cyclic exponents d_i and needs at least s generators for s the number of positive d_i. The type is at least s-1. The first t-2 exponents sum to a lower bound on the colength of any free pair. Open cohomology needs at least 2^t-1 generators over its own full image. | [../results/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/icosahedral.tex](../results/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/icosahedral.tex): th:coheis |
+| HECKE-PRIME-MINIMUM-TRANSFER | claim | proved / partial | Under (T1) a global coefficient minimum on a prescribed quadratic unit fibre is a fixed finite Frobenius test at primes and a function of separate classes at squarefree indices. A nonsquare minimizer or a strictly deeper base coefficient in a square-containing prescription guarantees positive prime density. | [arithmetic/HECKE_PRIME_TRANSFER.md](arithmetic/HECKE_PRIME_TRANSFER.md): Proposition (Transfer including squares). |
 | ARITH-HECKE-SUPERSINGULAR-IMAGE | claim | proved / partial | For semistable E/Q and any good supersingular p including 2 the image on E[p] is GL₂(F_p). Every quadratic twist unramified at p has no residual local invariants at p. | [arithmetic/HECKE_SUPERSINGULAR_VISIBILITY.md](arithmetic/HECKE_SUPERSINGULAR_VISIBILITY.md): Residual image and the signed lattice |
 | ARITH-HECKE-MS-MANIN-LOCAL-MODEL | claim | proved / complete | For each power of two h at least two there are separate local representations at 2, 3 and 5 over a binary residue order in a totally real field of degree 2h. The ordinary dyadic model has finite flat reductions and its multiplier quotient has binary dimension h. The three local coefficients satisfy the weight-two size bounds and generate the order over the 2-adic integers. | [../results/hecke-algebras-and-arithmetic-at-2/volume-ii/P4.tex](../results/hecke-algebras-and-arithmetic-at-2/volume-ii/P4.tex): lem:maninmodel |
 | ARITH-HECKE-MS-ORDINARY-LATTICE | claim | proved / complete | For a full trivial-character local Hecke order at two of odd level with ordinary divisible group, its multiplicative connected Tate lattice is free of rank one and the quotient is its twisted dual by the Fricke-modified Weil pairing. | [../results/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/fricke.tex](../results/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/fricke.tex): lem:ordinary-lattice |
@@ -128378,6 +128433,7 @@ Tracked obligations from the catalogue:
 | ARITH-ABC-FREY-DUAL-ADJOINT-SUBFIELD-DISCRIMINANT | claim | proved / partial | For every ell,m and determinant depth h in the binary-form isometry descent, an odd bad q distinct from ell has normalized tame discriminant exponent 1-ell^(-r)*(1+(ell-1)min(h,r)/(ell+1)), with r=max(m-v_ell(v_q(Delta)),0). It follows from the isometry orbit length and the primitive first-column distribution. | [arithmetic/ABC_FREY_DUAL_ADJOINT_SUBFIELDS.md](arithmetic/ABC_FREY_DUAL_ADJOINT_SUBFIELDS.md): (BD6), the inertia orbit calculation; [arithmetic/sources/jones-roberts-tame-wild-discriminant-2014.pdf](arithmetic/sources/jones-roberts-tame-wild-discriminant-2014.pdf): §§3C–4, permutation conductors and inertia orbit counts; [arithmetic/ABC_PROJECTIVE_DIVISION_FIELD_DISCRIMINANTS.md](arithmetic/ABC_PROJECTIVE_DIVISION_FIELD_DISCRIMINANTS.md): The tame discriminant of cyclic isogeny fibres, permutation interpretation |
 | ARITH-ABC-FREY-DUAL-ADJOINT-SUBFIELD-RAY-BOUND | claim | proved / partial | For every ell>=5 with e_ell>0, use m=e_ell+beta_ell and any binary form depth h. Then ell^(e_ell+sum_q(d_q-kappa_q(h))) <= \|X_S\| ell^(4 sum_q s_q), where X_S is the multiplier character group of a ray class group of the isometry field with modulus only over ell. The tame loss is explicit, with no loss for the shallowest determinant types. At multiplicative coefficient ell the rank-one family can also require splitting over the Tate line prime of degree one and its similitude conjugates. | [arithmetic/ABC_FREY_DUAL_ADJOINT_SUBFIELDS.md](arithmetic/ABC_FREY_DUAL_ADJOINT_SUBFIELDS.md): (BD1), (BD5), and (BD7), including the rank-one local splitting rule; [arithmetic/ABC_FREY_DUAL_ADJOINT_SELMER.md](arithmetic/ABC_FREY_DUAL_ADJOINT_SELMER.md): (DA1) and the multiplicative orthogonality condition after (DA9) |
 | ARITH-M12-UNIFORM-INTERVAL-POWER-CORRELATIONS | claim | proved / partial | Put e=10^-6,kappa=10^-8 and U_X={h6,hC} union{v_p: forbidden5<=p<=X^kappa}, where hC(n)=h6(n)1_C12(n) and v_p(n)=h6(n)1_(p\|n). For every ordered pair in this family and arbitrary intervalsJ1,J2 in[0,2X], the correlation with those restrictions has mean-square error <<X^(3-10e) from K_(J1,J2)(N)S_(u,v)(N), uniformly in intervals, marked primes and all target valuations. Here K is the real overlap length. The proof establishes the shifted four-character means, full Fourier bounds, common major assignment and completed denominator-grouped tail for these actual weights, not a selected cofactor population. | [arithmetic/SIMULTANEOUS_NORM_POWER_CORRELATIONS.md](arithmetic/SIMULTANEOUS_NORM_POWER_CORRELATIONS.md): Four-character factorizations, shifted/AP means, Fourier proof and interval-uniform extension underlying1 and37 |
+| HECKE-431-INERT-FILTRATION | claim | proved / partial | For any squarefree product m of inert primes with total product in the original local square prescription, the first failure of the marked plane is at v₂(C(17447m))−1 for a nonzero coefficient, and absent exactly at zero. No rank conclusion at infinite Selmer length. | [arithmetic/HECKE_PRIME_TRANSFER.md](arithmetic/HECKE_PRIME_TRANSFER.md): An optimal modification, (T5)–(T6), including zero coefficients |
 | ARITH-COMMON-ARITHMETIC-FIBERS-COR-POLYNOMIAL-EFFECTIVE | claim | proved / partial | In the containing manuscript setting and definitions, the exact declared statement is:   Under the hypotheses of Proposition~\ref{prop:supplied-polynomial-realization}, \[  \max_i\deg(\widetilde F_G)_i\leq6N+2. \] For every commutative \(K\)-algebra \(R\), the scheme isomorphism induces a bijection \[  \operatorname{Hom}_{K\text{-alg}}(K[T]/(P),R)  \simeq  \{u\in R^3:\widetilde F_G(u)=y_{P,a}\}, \] natural in \(R\). | [../unpublished/common-arithmetic-fibers/sections/01-keller-fibers.tex](../unpublished/common-arithmetic-fibers/sections/01-keller-fibers.tex): cor:polynomial-effective |
 | ARITH-COMMON-ARITHMETIC-FIBERS-PROP-BASE-CHANGE | claim | proved / partial | In the containing manuscript setting and definitions, the exact declared statement is:   Let \(K\hookrightarrow K'\) be a field extension with \(\operatorname{char}K\neq2\).  For a separable \(P\in K[T]\) and a translation \(a\in K\) satisfying \(P^{[1]}(a)P^{[3]}(a)\neq0\), the map \(\widetilde F_G\) of Proposition~\ref{prop:supplied-polynomial-realization}, after coefficientwise extension to \(K'\), is exactly the map obtained from the same \(P\) and \(a\) over \(K'\).  Its distinguished fiber satisfies \[  \widetilde F_{G,K'}^{-1}(y_{P,a})  \simeq  \Spec\bigl((K[T]/(P))\otimes_KK'\bigr)  \simeq  \Spec K'[T]/(P). \] | [../unpublished/common-arithmetic-fibers/sections/03-realization.tex](../unpublished/common-arithmetic-fibers/sections/03-realization.tex): prop:base-change |
 | ARITH-QUADRATIC-GAUGE-NONPROPERNESS-COR-INTRINSIC-FULLNESS | claim | proved / partial | In the containing manuscript setting and definitions, the exact declared statement is:   For the seed \(G(S)=P(a+S)-P(a)\) associated with a squarefree polynomial presentation, the distinguished target \eqref{eq:prescribed-target} lies in the maximal open subset on which \(F_G\) is finite \'etale of degree \(N\). | [../unpublished/quadratic-gauge-nonproperness/sections/nonproperness.tex](../unpublished/quadratic-gauge-nonproperness/sections/nonproperness.tex): cor:intrinsic-fullness |

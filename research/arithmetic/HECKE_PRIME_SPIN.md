@@ -17,10 +17,16 @@ There are two ways to get rid of a field varying with \(r\).
   the bit is fair even after any fixed Frobenius test. This would
   rule out every finite governing field.
 * **Analytic.** A fixed ternary theta combination gives the exact
-  central value after division by the real period. With
-  the elliptic quotient theorem, the coefficient determines the entire
-  Sha order at rank zero via (12), and its valuation reads every
-  lifting stage. This leaves the distribution over primes open.
+  central value after division by the real period. Its valuation reads
+  every lifting stage by the [ordinary comparison and (T6)](HECKE_PRIME_TRANSFER.md#an-optimal-modification).
+  The full Sha order in (12) uses the separate elliptic quotient input.
+
+The [prime-transfer argument](HECKE_PRIME_TRANSFER.md) gives a modified
+ternary series selecting the first-zero primes among three-cycles.
+Any such single-character minimum must also select at least three
+eighths of split primes in the same prescription. The [second bit](HECKE_PRIME_TRANSFER.md#the-second-bit-as-a-parity-of-square-shifts)
+requires an additional parity of square shifts in (T8). Its
+distribution on individual primes remains open.
 
 The [fixed-divisor test](#a-fixed-divisor-test-for-prime-spins)
 isolates a weaker sufficient condition for the first of these laws.
@@ -43,7 +49,7 @@ in the smaller prime cutoff. This leaves a signed squarefree sum
 at prime scale. Both routes still lack the final cancellation.
 
 The spin identity, the bilinear estimate, and the central-value ratio
-do not assume either conjectural input. In particular the conditional
+require neither (C) nor a general leading-term formula. In particular the conditional
 density argument does not use BSD. The [distribution of differences](HECKE_PRIME_PAIRING.md#the-remaining-moving-evaluation)
 by itself leaves an arbitrary function on individual primes.
 
@@ -1686,6 +1692,9 @@ calculation. No numerical evaluation of a central value is used.
 sage -python research/arithmetic/hecke-slice-profiles/replay/check_prime_spin.py --jobs 4 --table
 ~~~
 
+The last line of the replay reports the valuation count and refers to
+the BSD interpretation. The two-part needed for that interpretation
+at 431 follows from [(T5)](HECKE_PRIME_TRANSFER.md#an-optimal-modification).
 The checker also counts primitive reduced forms, using
 \(0\le b\le\sqrt{|D|/3}\), \(ac=(b^2-D)/4\) and \(b\le a\le c\),
 counting both signs of \(b\) except at \(b=0,b=a,a=c\).
@@ -1696,8 +1705,8 @@ This gives the two class numbers above and
 \]
 Here \(h\) is the class number for the displayed discriminant.
 Thus the full twist discriminant class number does not even
-decide central vanishing on the first-zero set. Under the next
-hypothesis it too misses the second bit.
+decide central vanishing on the first-zero set. By (T6) it also
+misses the second bit.
 
 ## Absolute central values and full group orders
 
@@ -1845,16 +1854,19 @@ in that preprint has not been independently audited. Kato's
 finiteness implication alone supplies neither direction of this
 valuation identity.
 
-**Corollary (Conditional higher filtration from one coefficient).**
-Assume (BSD0), independently of (C). If \(C_r\ne0\), the first
+**Corollary (Higher filtration from one coefficient).**
+If \(C_r\ne0\), the first
 nonzero bit is at \(h=v_2(C_r)-1\), and the full two-primary
 group is \((\mathbb Z/2^h)^2\). If \(C_r=0\) all bits vanish.
 In particular on \(\mathcal P\) the second bit is one exactly for
-\(C_r\equiv8\bmod16\). The conditional count up to 500000 is
+\(C_r\equiv8\bmod16\). The count up to 500000 is
 \(62/123\). At \(11497\) the coefficient is \(-128\), giving
-a conditional pair of order 64.
+a pair of order 64.
 
-**Proof.** At 431 the reduction is multiplicative of discriminant
+**Proof.** Apply [(T5)–(T6)](HECKE_PRIME_TRANSFER.md#an-optimal-modification)
+to the single factor \(r\). This only uses the two-part at 431.
+Here is the alternative argument under (BSD0), using just the ratios.
+At 431 the reduction is multiplicative of discriminant
 valuation one and the Tamagawa number is one. At \(73,239,r\)
 twisting good reduction by a uniformiser gives type \(I_0^*\).
 The three outer components other than the identity component
@@ -2042,8 +2054,7 @@ over primes. The dyadic tail \(P>Y/2\) proves (13), say with
 ### What remains for the theta series
 
 **Corollary (A squarefree theta test).**
-Assume the elliptic quotient input of (12), with the rank and
-finiteness inputs above for the zero case. Put
+Put
 \[
            F(m)=\cos\!\left(\pi C(17447m)/8\right).
 \]
@@ -2071,10 +2082,9 @@ at \(z=1\) on every such refinement, allowing deletion of any
 fixed finite set of primes.
 
 **Proof.** All these products have the same residual plane and zero
-first bit. For nonzero \(C\), (12) and the lifting radicals give
-\(v_2(C)\ge3\), with equality exactly for \(B_2(m)=1\). For zero
-\(C\), (11), rank equality, finiteness and the plane give rank two
-and indefinite survival just as for one prime. Hence \(F(m)=s_2(m)\)
+first bit. By [(T6)](HECKE_PRIME_TRANSFER.md#an-optimal-modification)
+we have \(v_2(C)\ge3\), with equality exactly for \(B_2(m)=1\).
+Zero coefficients give indefinite survival by the same comparison. Hence \(F(m)=s_2(m)\)
 including the zero case. Apply (14) with the stratum indicator and
 take the limits in order. The finitely many omitted primes for
 each fixed \(Y\) do not affect the normalised limsup. For (17),

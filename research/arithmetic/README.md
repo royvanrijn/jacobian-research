@@ -2901,7 +2901,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Absolute central values of odd negative twists at inert level 431 | Internal result | proved | [Source](HECKE_PRIME_SPIN.md) |
 | Seven rank-two prime twists of the 431 curve | Internal result | proved | [Source](HECKE_PRIME_SPIN.md) |
 | Full Sha orders for nonvanishing twists at 431 | Internal result | conditional | [Source](HECKE_PRIME_SPIN.md) |
-| Conditional higher filtration from one fixed theta coefficient | Internal result | conditional | [Source](HECKE_PRIME_SPIN.md) |
+| Higher filtration from one fixed theta coefficient | Internal result | proved | [Source](HECKE_PRIME_SPIN.md) |
 | Directed spin on the surviving Selmer subspaces | Internal result | proved | [Source](HECKE_PRIME_SHORTER.md) |
 | One fewer moving prime for marked lifts in successive limits | Internal result | conditional | [Source](HECKE_PRIME_SHORTER.md) |
 | Exact primary groups with h minus one twisting primes | Internal result | conditional | [Source](HECKE_PRIME_SHORTER.md) |
@@ -3118,7 +3118,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Large shifted quadratic sums required by an individual prime bias | Internal result | proved | [Source](HECKE_PRIME_SPIN.md) |
 | Averaging generator directions for individual spins | Internal result | proved | [Source](HECKE_PRIME_SPIN.md) |
 | A power saving from the second largest twisting prime | Internal result | proved | [Source](HECKE_PRIME_SPIN.md) |
-| Prime balance from squarefree ternary coefficient sums | Internal result | conditional | [Source](HECKE_PRIME_SPIN.md) |
+| Prime balance from squarefree ternary coefficient sums | Internal result | proved | [Source](HECKE_PRIME_SPIN.md) |
+| A sharp split-prime bound and a theta series selecting first-pairing survivors | Internal result | proved | [Source](HECKE_PRIME_TRANSFER.md) |
+| No minimum on first-zero primes in the matched Waldspurger space | Internal result | proved | [Source](HECKE_PRIME_TRANSFER.md) |
+| Two seeds excluded for all 37 Gross series together | Internal result | proved | [Source](HECKE_PRIME_TRANSFER.md) |
+| The second bit from square shifts and a ring of sixteen elements | Internal result | proved | [Source](HECKE_PRIME_TRANSFER.md) |
 | A representation with the good traces on the full effective Bianchi image | Internal result | proved | [Source](HECKE_BIANCHI_MARKS.md) |
 | Three exceptional local tests and the largest marked quotient | Internal result | proved | [Source](HECKE_BIANCHI_MARKS.md) |
 | All spherical traces and both ordinary units on two binary Bianchi quotients | Internal result | proved | [Source](HECKE_BIANCHI_MARKS.md) |
@@ -4203,6 +4207,7 @@ Scope limits:
 - For each finite étale algebra A of rank N>=3 over a characteristic-zero field K, exactly card(K) stable polynomial left–right classes over K have a full-degree fibre Spec A. A single family of determinant-one maps of affine three-space has generic degree N, fixed maximum coordinate degree and a common restriction over P=1. Distinct parameters remain inequivalent over the algebraic closure after arbitrary identity stabilization. The multiplicity proof is internal and has no end-to-end formal certificate.
 - At 431 an isolated edge keeps the Selmer classes on the fixed vertices. The next coefficient bits on all old nonedges are independent and uniform in the row. At each fixed height H, with 2H−1 extra fixed transposition primes and one varying prime, all assignments of paired two-primary groups through exponent 2^H occur with positive upper density. The approximation to the higher law uses common subsequences of cutoffs. The bare two-prime row is separate.
 - With four transposition factors at 431 and an old nonedge a,b, the second stopping event and survival past it each have relative upper density at least 1/64 for every isolated third vertex except possibly one in each of two types. For a,b equal to 13,137 at least two of 73,181,193 work. Infinitude for the named third prime 181 is still open.
+- On the first opposite 431 plane, the ordinary two-part reads all heights on inert products. A modified theta minimum detects first-zero primes among three-cycles with the sharp split rate 3/8. The square-shift parity for the second bit is balanced on prime pairs. The individual prime law and unconditional finite governability remain open.
 
 Tracked obligations (computed states):
 

@@ -161632,7 +161632,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_PRIME_SPIN.md",
-              "sha256": "099d2919250cc740460238d02b70892d34543c331eb3f4068e1df444c124b307",
+              "sha256": "4c6abbf32b754c642aaf601e1fd349f43af1b6f08587642335f7585b85beadef",
               "locator": "Theorem (Absolute calibration at 431)."
             }
           ]
@@ -161680,7 +161680,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_PRIME_SPIN.md",
-              "sha256": "099d2919250cc740460238d02b70892d34543c331eb3f4068e1df444c124b307",
+              "sha256": "4c6abbf32b754c642aaf601e1fd349f43af1b6f08587642335f7585b85beadef",
               "locator": "Corollary (Full order from the elliptic quotient)."
             }
           ]
@@ -161697,15 +161697,20 @@
           "state": "proved",
           "evidence": [],
           "id": "ARITH-HECKE-PRIME-THETA-FILTRATION",
-          "title": "Conditional higher filtration from one fixed theta coefficient",
-          "scope": "Assuming either (BSD0) or the December elliptic quotient theorem, the first failure is at v2(C_r)-1 for nonzero coefficient, and absent for zero coefficient. This gives 62 nonzero second bits among 123 survivors through 500000 and a conditional exact pair of order 64 at 11497.",
+          "title": "Higher filtration from one fixed theta coefficient",
+          "scope": "On admissible 431 primes the first failure is at v₂(C_r)−1 for a nonzero coefficient and absent for a zero coefficient. There are 62 nonzero second bits among 123 survivors through 500000 and a pair of order 64 at 11497.",
           "proof_type": "written",
-          "verification_note": "Two alternative leading-term inputs. The December route uses the absolute calibration. Internal 223-row replay only, without any higher limiting law.",
+          "verification_note": "The ordinary two-part at 431 and (11) give (T6) without a general leading-term hypothesis. Internal replay of all 223 coefficient rows. The other routes retain their own assumptions.",
           "sources": [
             {
               "path": "../results/hecke-algebras-and-arithmetic-at-2/volume-iv/spin.tex",
               "sha256": "b8716b564e06d1c8abe240a655686d2a5e01654401f120d6f5bcc3c0f8a2cbe9",
               "locator": "th:spinfilter"
+            },
+            {
+              "path": "arithmetic/HECKE_PRIME_TRANSFER.md",
+              "sha256": "d11ac9fac319767fbbe01f4a2a391471798fbdaed0441275e5622883b48a63b6",
+              "locator": "An optimal modification, (T5)–(T6), including zero coefficients"
             }
           ]
         },
@@ -165757,7 +165762,7 @@
             },
             {
               "path": "arithmetic/HECKE_PRIME_SPIN.md",
-              "sha256": "099d2919250cc740460238d02b70892d34543c331eb3f4068e1df444c124b307",
+              "sha256": "4c6abbf32b754c642aaf601e1fd349f43af1b6f08587642335f7585b85beadef",
               "locator": "A fixed-divisor test for prime spins, especially (8a)"
             },
             {
@@ -165839,12 +165844,12 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_PRIME_SPIN.md",
-              "sha256": "099d2919250cc740460238d02b70892d34543c331eb3f4068e1df444c124b307",
+              "sha256": "4c6abbf32b754c642aaf601e1fd349f43af1b6f08587642335f7585b85beadef",
               "locator": "Theorem (Prime isolation with a summable divisor tail)."
             },
             {
               "path": "arithmetic/HECKE_PRIME_SPIN.md",
-              "sha256": "099d2919250cc740460238d02b70892d34543c331eb3f4068e1df444c124b307",
+              "sha256": "4c6abbf32b754c642aaf601e1fd349f43af1b6f08587642335f7585b85beadef",
               "locator": "The relation on embeddings, (6), and the unconditional bilinear estimate (8)"
             },
             {
@@ -167682,12 +167687,12 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_PRIME_SPIN.md",
-              "sha256": "099d2919250cc740460238d02b70892d34543c331eb3f4068e1df444c124b307",
+              "sha256": "4c6abbf32b754c642aaf601e1fd349f43af1b6f08587642335f7585b85beadef",
               "locator": "Theorem (Conductor range without short sums)."
             },
             {
               "path": "arithmetic/HECKE_PRIME_SPIN.md",
-              "sha256": "099d2919250cc740460238d02b70892d34543c331eb3f4068e1df444c124b307",
+              "sha256": "4c6abbf32b754c642aaf601e1fd349f43af1b6f08587642335f7585b85beadef",
               "locator": "Passing to progressions without losing a logarithm through What a persistent bias forces"
             },
             {
@@ -167716,12 +167721,12 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_PRIME_SPIN.md",
-              "sha256": "099d2919250cc740460238d02b70892d34543c331eb3f4068e1df444c124b307",
+              "sha256": "4c6abbf32b754c642aaf601e1fd349f43af1b6f08587642335f7585b85beadef",
               "locator": "Theorem (Necessary large values for a prime bias)."
             },
             {
               "path": "arithmetic/HECKE_PRIME_SPIN.md",
-              "sha256": "099d2919250cc740460238d02b70892d34543c331eb3f4068e1df444c124b307",
+              "sha256": "4c6abbf32b754c642aaf601e1fd349f43af1b6f08587642335f7585b85beadef",
               "locator": "Passing to progressions without losing a logarithm through What a persistent bias forces"
             },
             {
@@ -167750,7 +167755,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_PRIME_SPIN.md",
-              "sha256": "099d2919250cc740460238d02b70892d34543c331eb3f4068e1df444c124b307",
+              "sha256": "4c6abbf32b754c642aaf601e1fd349f43af1b6f08587642335f7585b85beadef",
               "locator": "Theorem (Averaging directions in the fixed-divisor sum)."
             }
           ]
@@ -167774,7 +167779,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_PRIME_SPIN.md",
-              "sha256": "099d2919250cc740460238d02b70892d34543c331eb3f4068e1df444c124b307",
+              "sha256": "4c6abbf32b754c642aaf601e1fd349f43af1b6f08587642335f7585b85beadef",
               "locator": "Theorem (Cancellation with two large prime factors)."
             },
             {
@@ -167802,14 +167807,122 @@
           "evidence": [],
           "id": "ARITH-HECKE-SQUAREFREE-THETA-TEST",
           "title": "Prime balance from squarefree ternary coefficient sums",
-          "scope": "Under the elliptic quotient input and the rank and finiteness inputs for vanishing coefficients, the power tail (13) applies to cos(pi C(17447m)/8). For each fixed positive-density Frobenius refinement of the first-zero primes, (16) is equivalent to prime half-density and (17) on a set with a finite accumulation point suffices. The joint law is equivalent to (17) at z=1 over all fixed refinements with finite prime deletions. Neither cancellation condition is established.",
+          "scope": "By (T6) the power tail (13) applies to cos(pi C(17447m)/8). For each fixed positive-density Frobenius refinement of the first-zero primes, (16) is equivalent to prime half-density and (17) on a set with a finite accumulation point suffices. The joint law is equivalent to (17) at z=1 over all fixed refinements with finite prime deletions. Neither cancellation condition is established.",
           "proof_type": "written",
-          "verification_note": "Written reduction using (12), the residual plane on all products and local uniform bounds for the generating polynomials. Conditional theta interpretation only.",
+          "verification_note": "The 431 ordinary comparison gives (T6) on products, including indefinite survival at zero. The tail and normal family argument still leave the individual-prime cancellation open.",
           "sources": [
             {
               "path": "arithmetic/HECKE_PRIME_SPIN.md",
-              "sha256": "099d2919250cc740460238d02b70892d34543c331eb3f4068e1df444c124b307",
+              "sha256": "4c6abbf32b754c642aaf601e1fd349f43af1b6f08587642335f7585b85beadef",
               "locator": "Corollary (A squarefree theta test)."
+            },
+            {
+              "path": "arithmetic/HECKE_PRIME_TRANSFER.md",
+              "sha256": "d11ac9fac319767fbbe01f4a2a391471798fbdaed0441275e5622883b48a63b6",
+              "locator": "An optimal modification, (T5)–(T6), including zero coefficients"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-431-TRANSFER",
+          "title": "A sharp split-prime bound and a theta series selecting first-pairing survivors",
+          "state": "proved",
+          "scope": "In each local square-class refinement of the 431 row, for a global coefficient minimum with the single-character weight-two product in (T1), let αᵢ be its rate among inert primes with first bit i and β its split rate. Then β ≥ (3/8)|α₀−α₁|. At most 8/11 of the prime minima are first-zero inert primes. The modified ternary series (T7) has minimum valuation two and rates (1,0,3/8), attaining both bounds.",
+          "canonical_source": "arithmetic/HECKE_PRIME_TRANSFER.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof from the common determinant trace identity and paired evaluations. Reproved the transfer step with the square-index constant retained. No general prime-twist claim is imported.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_PRIME_TRANSFER.md",
+              "sha256": "d11ac9fac319767fbbe01f4a2a391471798fbdaed0441275e5622883b48a63b6",
+              "locator": "Theorem (Sharp split-prime bound). (T3), (T7)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-431-WALDSPURGER-MINIMUM",
+          "title": "No minimum on first-zero primes in the matched Waldspurger space",
+          "state": "proved",
+          "scope": "For every number-field valued vector in the weight-3/2 trivial-character component of the level-431 newform at any fixed N divisible by 1724, every nonzero coefficient at 17447p for a first-zero admissible prime p away from N has first-bit-one prime competitors of positive density with valuation at least one lower. They may share any fixed congruence prime to p.",
+          "canonical_source": "arithmetic/HECKE_PRIME_TRANSFER.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Uses the local square ratio at every level prime, the commutator fixing cyclotomic data and (T6). Other components fall outside this result.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_PRIME_TRANSFER.md",
+              "sha256": "d11ac9fac319767fbbe01f4a2a391471798fbdaed0441275e5622883b48a63b6",
+              "locator": "Proposition (Raised levels on the same component)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-431-GROSS-MINIMUM",
+          "title": "Two seeds excluded for all 37 Gross series together",
+          "state": "proved",
+          "scope": "Both vectors of 37 half representation counts at 17447p for p=15193 and 19417 lie in the same 2-local span of 29 first-bit-one admissible prime rows. No linear combination puts either seed strictly below all those competitors. This is a finite test.",
+          "canonical_source": "arithmetic/HECKE_PRIME_TRANSFER.md",
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_prime_minimum.py",
+          "artifact_hash": "sha256:b8479804ae625c3f13b6849b07991c955888de2f2628b9f9030f06dcbaa2f0f7",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_prime_minimum.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Sage 10.9, PARI/GP 2.15.4 and g++ 13.3.0 internal replay. The 29 rows are independent and both exact identities have odd common denominators. No conclusion for arbitrary exceptional sets.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_PRIME_TRANSFER.md",
+              "sha256": "d11ac9fac319767fbbe01f4a2a391471798fbdaed0441275e5622883b48a63b6",
+              "locator": "Proposition (Two rows over the local integers)."
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_prime_minimum.py",
+              "sha256": "b8479804ae625c3f13b6849b07991c955888de2f2628b9f9030f06dcbaa2f0f7",
+              "locator": "Two cleared row identities"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-431-SQUARE-SHIFTS",
+          "title": "The second bit from square shifts and a ring of sixteen elements",
+          "state": "proved",
+          "scope": "For squarefree products of first-zero admissible primes, (T8) expresses the second pairing as a fixed weight-two coefficient divided by eight plus a parity over positive square shifts. The shifted terms use the first field and the ring F₂[X,Y]/(X²,Y²), including at imprimitive indices. On prime pairs this parity is fair on fixed Frobenius cells, excluding finite lists of minimum tests even with fixed filters. The corresponding individual-prime distribution is open.",
+          "canonical_source": "arithmetic/HECKE_PRIME_TRANSFER.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal trace calculation and application of (G). Prime-only exclusion with arbitrary fixed filters uses (C) and is separate from the unconditional formula and pair law.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_PRIME_TRANSFER.md",
+              "sha256": "d11ac9fac319767fbbe01f4a2a391471798fbdaed0441275e5622883b48a63b6",
+              "locator": "Theorem (A fixed ring for the shifted terms). (T8) and Products and individual primes"
             }
           ]
         },
@@ -192474,7 +192587,8 @@
         "For the Riemann zeta function, liminf as T tends to infinity of 9! integral_0^T |zeta(1/2+it)|^6 dt / (a3 T (log T)^9) exceeds 41.8019420743949853186. This uses Wang v2 Proposition 7.1 on its original region and a degree-19 positive definite rational witness. The full asymptotic and further marked pairings remain open. Internal source and hypothesis review with exact integer and rational replay in both triangulation orders. Solver status unknown has no proof role. The analytic input is an imported preprint theorem. No independent review, formal verification or priority claim.",
         "For each finite étale algebra A of rank N>=3 over a characteristic-zero field K, exactly card(K) stable polynomial left–right classes over K have a full-degree fibre Spec A. A single family of determinant-one maps of affine three-space has generic degree N, fixed maximum coordinate degree and a common restriction over P=1. Distinct parameters remain inequivalent over the algebraic closure after arbitrary identity stabilization. The multiplicity proof is internal and has no end-to-end formal certificate.",
         "At 431 an isolated edge keeps the Selmer classes on the fixed vertices. The next coefficient bits on all old nonedges are independent and uniform in the row. At each fixed height H, with 2H−1 extra fixed transposition primes and one varying prime, all assignments of paired two-primary groups through exponent 2^H occur with positive upper density. The approximation to the higher law uses common subsequences of cutoffs. The bare two-prime row is separate.",
-        "With four transposition factors at 431 and an old nonedge a,b, the second stopping event and survival past it each have relative upper density at least 1/64 for every isolated third vertex except possibly one in each of two types. For a,b equal to 13,137 at least two of 73,181,193 work. Infinitude for the named third prime 181 is still open."
+        "With four transposition factors at 431 and an old nonedge a,b, the second stopping event and survival past it each have relative upper density at least 1/64 for every isolated third vertex except possibly one in each of two types. For a,b equal to 13,137 at least two of 73,181,193 work. Infinitude for the named third prime 181 is still open.",
+        "On the first opposite 431 plane, the ordinary two-part reads all heights on inert products. A modified theta minimum detects first-zero primes among three-cycles with the sharp split rate 3/8. The square-shift parity for the second bit is balanced on prime pairs. The individual prime law and unconditional finite governability remain open."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -519680,7 +519794,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_PRIME_SPIN.md",
-            "sha256": "099d2919250cc740460238d02b70892d34543c331eb3f4068e1df444c124b307",
+            "sha256": "4c6abbf32b754c642aaf601e1fd349f43af1b6f08587642335f7585b85beadef",
             "locator": "A conditional distribution theorem, assumption (C)"
           }
         ],
@@ -519700,16 +519814,148 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_PRIME_SPIN.md",
-            "sha256": "099d2919250cc740460238d02b70892d34543c331eb3f4068e1df444c124b307",
+            "sha256": "4c6abbf32b754c642aaf601e1fd349f43af1b6f08587642335f7585b85beadef",
             "locator": "Octic residue formula, fixed-divisor test, moving directions (8l)–(8r) and squarefree theta tests (16)–(17)"
           },
           {
             "path": "arithmetic/HECKE_PRIME_SHORTER.md",
             "sha256": "30ad755bcf035597a54bffa3a981a0cade4006d3cd159a81a2f54948b330a5c9",
             "locator": "Two fixed multipliers, conditional law modulo simultaneous reversal"
+          },
+          {
+            "path": "arithmetic/HECKE_PRIME_TRANSFER.md",
+            "sha256": "d11ac9fac319767fbbe01f4a2a391471798fbdaed0441275e5622883b48a63b6",
+            "locator": "Sharp split-prime bound, matched space, (T8) and Products and individual primes"
           }
         ],
-        "next_action": "Estimate the discrepancy (8r) of eligible determinant directions or save beyond the complete moment on the large shifts (8n). With the elliptic quotient input one can instead seek little-oh in the squarefree coefficient sum (16) or (17). The tail (13) alone leaves the prime signs free."
+        "next_action": "Seek cancellation of the sign of the square-shift parity (T8) over primes on the fixed classes of its first term. The 16-element ring computes every summand. Alternatively use (8r) or (16)–(17). A global single-character minimum alone cannot enforce the first-zero inert row."
+      },
+      {
+        "id": "EXT-HECKE-TRANSFER-TRACES",
+        "title": "Weight-two Hecke eigenvalues and two-dimensional traces",
+        "scope": "Deligne–Serre §§1.6–1.9, 2.7 and Theorem 6.1 at weight two, and Stein Theorems 5.8–5.10. For fixed nebentypus ξ the away-from-level eigenvalues on primitive translates and Eisenstein series satisfy the same determinant recurrence. At a place above two they are Frobenius traces of continuous two-dimensional representations unramified outside 2N with determinant cyclotomic times ξ.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_PRIME_TRANSFER.md",
+            "sha256": "d11ac9fac319767fbbe01f4a2a391471798fbdaed0441275e5622883b48a63b6",
+            "locator": "Classical inputs to (T2), including the weight-two trivial pair"
+          }
+        ]
+      },
+      {
+        "id": "EXT-HECKE-TRANSFER-WALDSPURGER",
+        "title": "Waldspurger comparison for two locally equivalent indices",
+        "scope": "Waldspurger, Corollaire 2, pp. 483–484, with (H1) on p. 377. At weight 3/2 in the trivial-character component for E, the squared coefficient at a squarefree index times the other square root weighted central value is symmetric when the ratio is a local square at every level prime.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_PRIME_TRANSFER.md",
+            "sha256": "d11ac9fac319767fbbe01f4a2a391471798fbdaed0441275e5622883b48a63b6",
+            "locator": "Proposition (Raised levels on the same component). Corollaire 2 and its hypotheses"
+          }
+        ]
+      },
+      {
+        "id": "EXT-HECKE-TRANSFER-EVEN-THETA",
+        "title": "Even rank positive theta transformation",
+        "scope": "Zagier, Utrecht lectures §3.1. For a positive integral quadratic form with even Gram matrix of even rank r and level N, the theta series has weight r/2, level N and character given by (−1)^(r/2) times the determinant. Applied in ranks two and four.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_PRIME_TRANSFER.md",
+            "sha256": "d11ac9fac319767fbbe01f4a2a391471798fbdaed0441275e5622883b48a63b6",
+            "locator": "Transfer including square indices, example, and (T7) binary factor"
+          }
+        ]
+      },
+      {
+        "id": "HECKE-PRIME-MINIMUM-TRANSFER",
+        "title": "Prime transfer with the scalar term retained",
+        "scope": "Under (T1) a global coefficient minimum on a prescribed quadratic unit fibre is a fixed finite Frobenius test at primes and a function of separate classes at squarefree indices. A nonsquare minimizer or a strictly deeper base coefficient in a square-containing prescription guarantees positive prime density.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_PRIME_TRANSFER.md",
+            "sha256": "d11ac9fac319767fbbe01f4a2a391471798fbdaed0441275e5622883b48a63b6",
+            "locator": "Proposition (Transfer including squares)."
+          }
+        ]
+      },
+      {
+        "id": "HECKE-431-INERT-FILTRATION",
+        "title": "The ordinary two-part on the full inert family",
+        "scope": "For any squarefree product m of inert primes with total product in the original local square prescription, the first failure of the marked plane is at v₂(C(17447m))−1 for a nonzero coefficient, and absent exactly at zero. No rank conclusion at infinite Selmer length.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_PRIME_TRANSFER.md",
+            "sha256": "d11ac9fac319767fbbe01f4a2a391471798fbdaed0441275e5622883b48a63b6",
+            "locator": "An optimal modification, (T5)–(T6), including zero coefficients"
+          }
+        ]
+      },
+      {
+        "id": "SRC-HECKE-431-GROSS-SPAN",
+        "title": "Two exact 2-local Gross row relations",
+        "scope": "Reconstruct 37 diagonal lattices and the 31 specified admissible rows, check the two seed controls and the 29 first-bit-one readings, and verify the rank and two cleared integer identities with odd denominators.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_prime_minimum.py",
+            "sha256": "b8479804ae625c3f13b6849b07991c955888de2f2628b9f9030f06dcbaa2f0f7",
+            "locator": "Complete checker, FIRST and SEEDS"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_prime_spin.py",
+            "sha256": "1821b4b399de8b2dbbff70c130b5feb24e6b7e86f184c19ab12ce93ad06f56b5",
+            "locator": "Complete checker"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
+            "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe",
+            "locator": "Exact enumeration"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_prime_pairing.py",
+            "sha256": "4b5452088c7ca963bd016c4e7ed90903cc6336666c40740dbc11356a919b8266",
+            "locator": "BASE"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+            "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15",
+            "locator": "gp"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_raised_brandt.py",
+            "sha256": "e5450c5e09d41c786320d563f37735bf26a6450389357effd485ea6265221603",
+            "locator": "lattices, hom and ideals"
+          }
+        ]
       },
       {
         "id": "SRC-HECKE-SHORTER-TESTS",
@@ -522975,7 +523221,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_PRIME_SPIN.md",
-            "sha256": "099d2919250cc740460238d02b70892d34543c331eb3f4068e1df444c124b307",
+            "sha256": "4c6abbf32b754c642aaf601e1fd349f43af1b6f08587642335f7585b85beadef",
             "locator": "The unconditional range, complete moment inequality"
           }
         ],
@@ -522993,7 +523239,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_PRIME_SPIN.md",
-            "sha256": "099d2919250cc740460238d02b70892d34543c331eb3f4068e1df444c124b307",
+            "sha256": "4c6abbf32b754c642aaf601e1fd349f43af1b6f08587642335f7585b85beadef",
             "locator": "The unconditional range, application of Corollary 2"
           }
         ],
@@ -544401,7 +544647,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_PRIME_SPIN.md",
-            "sha256": "099d2919250cc740460238d02b70892d34543c331eb3f4068e1df444c124b307",
+            "sha256": "4c6abbf32b754c642aaf601e1fd349f43af1b6f08587642335f7585b85beadef",
             "locator": "The relation on embeddings through Bilinear sums and prime isolation, equations (6)–(8), including the use of (C) in (7)"
           }
         ],
@@ -832641,7 +832887,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
-          "sha256": "099d2919250cc740460238d02b70892d34543c331eb3f4068e1df444c124b307",
+          "sha256": "4c6abbf32b754c642aaf601e1fd349f43af1b6f08587642335f7585b85beadef",
           "locator": "Lemma (One central evaluation)."
         }
       },
@@ -832657,7 +832903,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
-          "sha256": "099d2919250cc740460238d02b70892d34543c331eb3f4068e1df444c124b307",
+          "sha256": "4c6abbf32b754c642aaf601e1fd349f43af1b6f08587642335f7585b85beadef",
           "locator": "Theorem (Octic residue formula)."
         }
       },
@@ -832676,7 +832922,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
-          "sha256": "099d2919250cc740460238d02b70892d34543c331eb3f4068e1df444c124b307",
+          "sha256": "4c6abbf32b754c642aaf601e1fd349f43af1b6f08587642335f7585b85beadef",
           "locator": "Theorem (Individual second bits under short character sums)."
         },
         "assumptions": [
@@ -832699,7 +832945,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
-          "sha256": "099d2919250cc740460238d02b70892d34543c331eb3f4068e1df444c124b307",
+          "sha256": "4c6abbf32b754c642aaf601e1fd349f43af1b6f08587642335f7585b85beadef",
           "locator": "Theorem (Central ratios and the finite prime calculation)."
         }
       },
@@ -832716,7 +832962,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
-          "sha256": "099d2919250cc740460238d02b70892d34543c331eb3f4068e1df444c124b307",
+          "sha256": "4c6abbf32b754c642aaf601e1fd349f43af1b6f08587642335f7585b85beadef",
           "locator": "Corollary (Vanishing and indefinite survival)."
         }
       },
@@ -832734,7 +832980,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
-          "sha256": "099d2919250cc740460238d02b70892d34543c331eb3f4068e1df444c124b307",
+          "sha256": "4c6abbf32b754c642aaf601e1fd349f43af1b6f08587642335f7585b85beadef",
           "locator": "Theorem (Absolute calibration at 431)."
         }
       },
@@ -832752,7 +832998,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
-          "sha256": "099d2919250cc740460238d02b70892d34543c331eb3f4068e1df444c124b307",
+          "sha256": "4c6abbf32b754c642aaf601e1fd349f43af1b6f08587642335f7585b85beadef",
           "locator": "Corollary (Full order from the elliptic quotient)."
         }
       },
@@ -832768,7 +833014,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
-          "sha256": "099d2919250cc740460238d02b70892d34543c331eb3f4068e1df444c124b307",
+          "sha256": "4c6abbf32b754c642aaf601e1fd349f43af1b6f08587642335f7585b85beadef",
           "locator": "Corollary (Full order from the elliptic quotient). Lifting radicals and zero case."
         }
       },
@@ -832924,8 +833170,8 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
-          "sha256": "099d2919250cc740460238d02b70892d34543c331eb3f4068e1df444c124b307",
-          "locator": "Corollary (Conditional higher filtration from one coefficient)."
+          "sha256": "4c6abbf32b754c642aaf601e1fd349f43af1b6f08587642335f7585b85beadef",
+          "locator": "Corollary (Higher filtration from one coefficient)."
         },
         "assumptions": [
           "HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD"
@@ -837703,7 +837949,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
-          "sha256": "099d2919250cc740460238d02b70892d34543c331eb3f4068e1df444c124b307",
+          "sha256": "4c6abbf32b754c642aaf601e1fd349f43af1b6f08587642335f7585b85beadef",
           "locator": "Theorem (Prime isolation with a summable divisor tail)."
         }
       },
@@ -839024,7 +839270,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
-          "sha256": "099d2919250cc740460238d02b70892d34543c331eb3f4068e1df444c124b307",
+          "sha256": "4c6abbf32b754c642aaf601e1fd349f43af1b6f08587642335f7585b85beadef",
           "locator": "Theorem (Conductor range without short sums)."
         }
       },
@@ -839039,7 +839285,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
-          "sha256": "099d2919250cc740460238d02b70892d34543c331eb3f4068e1df444c124b307",
+          "sha256": "4c6abbf32b754c642aaf601e1fd349f43af1b6f08587642335f7585b85beadef",
           "locator": "Theorem (Necessary large values for a prime bias)."
         }
       },
@@ -839060,7 +839306,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
-          "sha256": "099d2919250cc740460238d02b70892d34543c331eb3f4068e1df444c124b307",
+          "sha256": "4c6abbf32b754c642aaf601e1fd349f43af1b6f08587642335f7585b85beadef",
           "locator": "Theorem (Averaging directions in the fixed-divisor sum)."
         }
       },
@@ -839080,7 +839326,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
-          "sha256": "099d2919250cc740460238d02b70892d34543c331eb3f4068e1df444c124b307",
+          "sha256": "4c6abbf32b754c642aaf601e1fd349f43af1b6f08587642335f7585b85beadef",
           "locator": "Theorem (Cancellation with two large prime factors)."
         }
       },
@@ -839101,8 +839347,154 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
-          "sha256": "099d2919250cc740460238d02b70892d34543c331eb3f4068e1df444c124b307",
+          "sha256": "4c6abbf32b754c642aaf601e1fd349f43af1b6f08587642335f7585b85beadef",
           "locator": "Corollary (A squarefree theta test)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-TRANSFER-INCLUDING-SQUARES",
+        "premises": [
+          "EXT-HECKE-TRANSFER-TRACES",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-HECKE-TRANSFER-EVEN-THETA"
+        ],
+        "conclusion": "HECKE-PRIME-MINIMUM-TRANSFER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_PRIME_TRANSFER.md",
+          "sha256": "d11ac9fac319767fbbe01f4a2a391471798fbdaed0441275e5622883b48a63b6",
+          "locator": "Proposition (Transfer including squares)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-431-INERT-FILTRATION",
+        "premises": [
+          "ARITH-HECKE-431-ABSOLUTE-THETA",
+          "ARITH-HECKE-431-ORDINARY-TWO-PART",
+          "ARITH-HECKE-431-POINT-PLANE",
+          "ARITH-HECKE-JOINT-PAIRINGS",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-ELLIPTIC-ALTERNATION",
+          "EXT-HECKE-KUMMER-DUALITY"
+        ],
+        "conclusion": "HECKE-431-INERT-FILTRATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_PRIME_TRANSFER.md",
+          "sha256": "d11ac9fac319767fbbe01f4a2a391471798fbdaed0441275e5622883b48a63b6",
+          "locator": "An optimal modification, (T5)–(T6), including zero coefficients"
+        }
+      },
+      {
+        "id": "RULE-HECKE-431-ORDINARY-PRIME-FILTRATION",
+        "premises": [
+          "HECKE-431-INERT-FILTRATION",
+          "SRC-HECKE-PRIME-THETA"
+        ],
+        "conclusion": "ARITH-HECKE-PRIME-THETA-FILTRATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_PRIME_SPIN.md",
+          "sha256": "4c6abbf32b754c642aaf601e1fd349f43af1b6f08587642335f7585b85beadef",
+          "locator": "Corollary (Higher filtration from one coefficient)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-431-ORDINARY-SQUAREFREE-TEST",
+        "premises": [
+          "HECKE-431-INERT-FILTRATION",
+          "ARITH-HECKE-SECOND-FACTOR-TAIL",
+          "ARITH-HECKE-PRIME-BIAS",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-SQUAREFREE-THETA-TEST",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_PRIME_SPIN.md",
+          "sha256": "4c6abbf32b754c642aaf601e1fd349f43af1b6f08587642335f7585b85beadef",
+          "locator": "Corollary (A squarefree theta test)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-431-TRANSFER",
+        "premises": [
+          "HECKE-PRIME-MINIMUM-TRANSFER",
+          "ARITH-HECKE-JOINT-PAIRINGS",
+          "ARITH-HECKE-431-POINT-PLANE",
+          "HECKE-431-INERT-FILTRATION",
+          "COMB-CODE-THETA-FORM",
+          "ARITH-HECKE-WATKINS-RAISES-TWO-FORMS",
+          "EXT-HECKE-SHA-TWIST-LINES",
+          "EXT-HECKE-TRANSFER-EVEN-THETA",
+          "ARITH-HECKE-431-ORDINARY-TWO-PART",
+          "ARITH-HECKE-431-ABSOLUTE-THETA",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-431-TRANSFER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_PRIME_TRANSFER.md",
+          "sha256": "d11ac9fac319767fbbe01f4a2a391471798fbdaed0441275e5622883b48a63b6",
+          "locator": "Theorem (Sharp split-prime bound). Uniform split fibres and the sharp example (T7)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-431-WALDSPURGER-MINIMUM",
+        "premises": [
+          "EXT-HECKE-TRANSFER-WALDSPURGER",
+          "ARITH-HECKE-JOINT-PAIRINGS",
+          "HECKE-431-INERT-FILTRATION",
+          "ARITH-HECKE-431-ABSOLUTE-THETA",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-431-WALDSPURGER-MINIMUM",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_PRIME_TRANSFER.md",
+          "sha256": "d11ac9fac319767fbbe01f4a2a391471798fbdaed0441275e5622883b48a63b6",
+          "locator": "Proposition (Raised levels on the same component)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-431-GROSS-MINIMUM",
+        "premises": [
+          "SRC-HECKE-431-GROSS-SPAN",
+          "ARITH-HECKE-PRIME-PAIRING",
+          "SRC-HECKE-PRIME-THETA",
+          "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS"
+        ],
+        "conclusion": "ARITH-HECKE-431-GROSS-MINIMUM",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_PRIME_TRANSFER.md",
+          "sha256": "d11ac9fac319767fbbe01f4a2a391471798fbdaed0441275e5622883b48a63b6",
+          "locator": "Proposition (Two rows over the local integers)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-431-SQUARE-SHIFTS",
+        "premises": [
+          "ARITH-HECKE-431-TRANSFER",
+          "HECKE-431-INERT-FILTRATION",
+          "HECKE-PRIME-MINIMUM-TRANSFER",
+          "ARITH-HECKE-JOINT-PAIRINGS",
+          "ARITH-HECKE-PAIRING-GRAPH",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-431-SQUARE-SHIFTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_PRIME_TRANSFER.md",
+          "sha256": "d11ac9fac319767fbbe01f4a2a391471798fbdaed0441275e5622883b48a63b6",
+          "locator": "Theorem (A fixed ring for the shifted terms). Products and individual primes."
         }
       },
       {
@@ -971697,6 +972089,15 @@
               "nodes": [
                 "ARITH-HECKE-FOUR-COMPARISON"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_PRIME_TRANSFER.md",
+              "locator": "Split localization calculation after (T6)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-SHA-TWIST-LINES",
+                "ARITH-HECKE-431-TRANSFER"
+              ]
             }
           ],
           "verification": "source_read",
@@ -993809,7 +994210,8 @@
           "identifiers": {},
           "urls": [
             "https://wstein.org/books/modform/modform/newforms.html",
-            "https://wstein.org/books/modform/modform/modular_symbols.html"
+            "https://wstein.org/books/modform/modform/modular_symbols.html",
+            "https://wstein.org/books/modform/modform/eisenstein.html"
           ],
           "resource_type": "book",
           "title_status": "source_title",
@@ -993962,10 +994364,18 @@
               "nodes": [
                 "EXT-HECKE-THETA-TRANSFORMATION-STURM"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_PRIME_TRANSFER.md",
+              "locator": "Weight-two Eisenstein pairs in (T2)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-TRANSFER-TRACES"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "The statement of Theorem 9.23 and the theorem on the integration pairing in the chapter on general modular symbols were read in the online edition. Their proofs were not audited. Checked Theorem 9.18 for integral weight-two forms and the prime 2. Theorem 1.39, Corollary 1.40 and Hecke compatibility in the modular symbols chapter give the two copies on full cuspidal symbols.",
+          "verification_basis": "The statement of Theorem 9.23 and the theorem on the integration pairing in the chapter on general modular symbols were read in the online edition. Their proofs were not audited. Checked Theorem 9.18 for integral weight-two forms and the prime 2. Theorem 1.39, Corollary 1.40 and Hecke compatibility in the modular symbols chapter give the two copies on full cuspidal symbols. Checked the Eisenstein basis of Theorems 5.8–5.10 including the weight-two correction.",
           "local_sources": []
         },
         {
@@ -1009150,7 +1009560,8 @@
             "numdam": "ASENS_1974_4_7_4_507_0"
           },
           "urls": [
-            "https://www.numdam.org/article/ASENS_1974_4_7_4_507_0.pdf#page=9"
+            "https://www.numdam.org/article/ASENS_1974_4_7_4_507_0.pdf#page=9",
+            "https://www.numdam.org/article/ASENS_1974_4_7_4_507_0.pdf#page=14"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -1009178,10 +1009589,18 @@
               "nodes": [
                 "EXT-HECKE-DELIGNE-SERRE-WEIGHT-ONE"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_PRIME_TRANSFER.md",
+              "locator": "(T2), decomposition and traces",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-TRANSFER-TRACES"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read §§1.7–1.9, Theorems 4.1 and 4.6 and Remarks 4.3–4.4. The primitive cusp hypothesis is used for exact conductor. The parity and fixed-form count are separate arguments in the note."
+          "verification_basis": "Read §§1.7–1.9, Theorems 4.1 and 4.6 and Remarks 4.3–4.4. The primitive cusp hypothesis is used for exact conductor. The parity and fixed-form count are separate arguments in the note. Read §§1.6–1.9, 2.7 and Theorem 6.1 (6.1.1) for the weight-two trace and determinant. The representation theorem is a classical input."
         },
         {
           "id": "REF-ARITH-DAO-KOBAYASHI-TAKAHASHI-TRACE",
@@ -1012324,13 +1012743,14 @@
             "https://arxiv.org/pdf/2611.11566v2#page=5",
             "https://arxiv.org/pdf/2611.11566v2#page=12",
             "https://arxiv.org/pdf/2611.11566v2#page=4",
-            "https://arxiv.org/pdf/2611.11566v2#page=16"
+            "https://arxiv.org/pdf/2611.11566v2#page=16",
+            "https://arxiv.org/pdf/2611.11566v2#page=74"
           ],
           "local_sources": [],
           "verification": "source_read",
           "resource_type": "paper",
           "title_status": "source_title",
-          "verification_basis": "Inspected the v2 statement for elliptic curves over Q. Its conclusion is nonvanishing, with no exact valuation asserted by Theorem A. Inspected Definitions 1.2, 3.3, 3.5, 3.7 and 3.10, §1.6, Lemmas 3.9 and 3.11–12, Remark 3.15, Proposition 3.25, Theorems 4.7–8 and the criteria in Appendix A. Theorem 4.8 is imported as stated.",
+          "verification_basis": "Inspected the v2 statement for elliptic curves over Q. Its conclusion is nonvanishing, with no exact valuation asserted by Theorem A. Inspected Definitions 1.2, 3.3, 3.5, 3.7 and 3.10, §1.6, Lemmas 3.9 and 3.11–12, Remark 3.15, Proposition 3.25, Theorems 4.7–8 and the criteria in Appendix A. Theorem 4.8 is imported as stated. For the separate prime-transfer comparison read §§7.3–7.4 and 10.1–10.6, especially Propositions 10.6 and 10.9. The replacement is split. No import from these propositions.",
           "uses": [
             {
               "path": "arithmetic/HECKE_RADO_VALUES.md",
@@ -1012374,6 +1012794,88 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-CENTRAL-VALUATIONS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_PRIME_TRANSFER.md",
+              "locator": "Comparison of the weighted symbol with (T1)–(T2)",
+              "role": "context",
+              "nodes": [
+                "HECKE-PRIME-MINIMUM-TRANSFER",
+                "ARITH-HECKE-431-TRANSFER"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HECKE-SUBLETTE-PRIME-TRANSFER",
+          "title": "Prime quadratic twists of minimal rank in prescribed local square classes",
+          "citation": "Justin Sublette, v3, 14 December 2026, Proposition 6.1, pp. 11–13. Proposed proof under review.",
+          "identifiers": {},
+          "urls": [
+            "https://vmosaic.com/research/files/prime-twists-v3/prime-twists.pdf#page=11"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "preprint",
+          "title_status": "source_title",
+          "verification_basis": "Inspected pp. 10–14, including (6.1)–(6.4), the constant term issue and precision for denominators. PDF SHA-256 eae3e5b58aa565dc2859f76b8ce48b3817d085c620bc6ed64c1365d00903ad31. The mechanism is proved separately here. No assessment of the general prime-twist claim or Lean formalization.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_PRIME_TRANSFER.md",
+              "locator": "Transfer including square indices",
+              "role": "context",
+              "nodes": [
+                "HECKE-PRIME-MINIMUM-TRANSFER",
+                "ARITH-HECKE-431-TRANSFER"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HECKE-WALDSPURGER-1981",
+          "title": "Sur les coefficients de Fourier des formes modulaires de poids demi-entier",
+          "citation": "J.-L. Waldspurger, Journal de Mathématiques Pures et Appliquées 60 (1981), 375–484.",
+          "identifiers": {},
+          "urls": [
+            "https://mate.dm.uba.ar/~nsirolli/files/waldspurger.pdf#page=109"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Checked the space, (H1) and correcting character on pp. 376–378 and Corollaire 2 with proof on pp. 483–484. The comparison extends by linearity before squaring. The underlying correspondence is imported.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_PRIME_TRANSFER.md",
+              "locator": "Proposition (Raised levels on the same component).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-TRANSFER-WALDSPURGER"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HECKE-ZAGIER-UTRECHT",
+          "title": "Modular Forms of One Variable",
+          "citation": "Don Zagier, Utrecht lectures, §3.1, theta series in even rank.",
+          "identifiers": {},
+          "urls": [
+            "https://people.mpim-bonn.mpg.de/zagier/files/tex/UtrechtLectures/UtBook.pdf#page=32"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "book",
+          "title_status": "source_title",
+          "verification_basis": "Inspected level convention and the theorem for positive definite integral quadratic forms in even rank. The general transformation theorem is imported.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_PRIME_TRANSFER.md",
+              "locator": "Rank-four square example and the binary theta factor of (T7)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-TRANSFER-EVEN-THETA"
               ]
             }
           ]
@@ -1038792,7 +1039294,7 @@
             },
             {
               "path": "arithmetic/HECKE_PRIME_SPIN.md",
-              "sha256": "099d2919250cc740460238d02b70892d34543c331eb3f4068e1df444c124b307",
+              "sha256": "4c6abbf32b754c642aaf601e1fd349f43af1b6f08587642335f7585b85beadef",
               "locator": "Directed relation, linear sums, bilinear sums and prime isolation"
             }
           ]
@@ -1041312,6 +1041814,39 @@
           "application": "The weight bounds force an excluded code by marking the complement coset. Proposition 4.3 also gives a direct weight proof. The separate exhaustive proof uses two shortenings and coset enumeration.",
           "novelty_limit": "The ordinary code nonexistence and the length-29 example are prior results. No priority claim for combining them.",
           "remaining_obligation": "An external review of the application and exhaustive proof would be separate from the internal replay."
+        },
+        {
+          "id": "ANT-HECKE-431-TRANSFER",
+          "title": "Minimum transfer and the 431 split-prime obstruction",
+          "relation": "classical_method",
+          "nodes": [
+            "HECKE-PRIME-MINIMUM-TRANSFER",
+            "ARITH-HECKE-431-TRANSFER",
+            "ARITH-HECKE-431-SQUARE-SHIFTS"
+          ],
+          "application": "Apply the two-dimensional trace identity to a coefficient at a level-supported index. Compare two conjugate factors to quantify the split minimum rate. At the next bit the paired unary contribution must be retained.",
+          "novelty_limit": "The trace reduction and the minimum-to-prime argument are prior methods. The comparison here concerns the split bound, its realization and the square shifts for the marked plane. No priority claim.",
+          "remaining_obligation": "Prove cancellation of the shifted parity on individual primes, or find a detector beyond the restrictions proved here.",
+          "inspection_scope": "Sublette v3 Proposition 6.1 and Burungale–Tian v2 Definition 7.7 and Propositions 10.6, 10.9, including the divisibility step. The general rank claims are not inputs.",
+          "references": [
+            {
+              "paper_id": "REF-HECKE-SUBLETTE-PRIME-TRANSFER",
+              "locator": "Proposition 6.1, pp. 11–13",
+              "statement": "Transfer a minimum on a nonsquare quadratic unit prescription by a weight-two product with common determinant."
+            },
+            {
+              "paper_id": "REF-HECKE-RADO-BURUNGALE-TIAN",
+              "locator": "Proposition 10.9, pp. 74–75",
+              "statement": "At least weight, replace two partially split primes by a split prime while retaining symbol one."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/HECKE_PRIME_TRANSFER.md",
+              "sha256": "d11ac9fac319767fbbe01f4a2a391471798fbdaed0441275e5622883b48a63b6",
+              "locator": "Transfer including square indices, (T1)–(T4) and (T8)"
+            }
+          ]
         }
       ]
     },
@@ -1360358,6 +1360893,22 @@
           "statements": []
         },
         {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_prime_minimum.py",
+          "sha256": "b8479804ae625c3f13b6849b07991c955888de2f2628b9f9030f06dcbaa2f0f7",
+          "role": "evidence",
+          "claims": [
+            "SRC-HECKE-431-GROSS-SPAN",
+            "ARITH-HECKE-431-GROSS-MINIMUM"
+          ],
+          "dependencies": [
+            "SRC-HECKE-PRIME-THETA",
+            "ARITH-HECKE-PRIME-PAIRING"
+          ],
+          "gaps": [],
+          "explanation": "Exact 2-local membership for two seed rows among 37 Gross lattices using the original enumeration and geometric checks.",
+          "statements": []
+        },
+        {
           "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
           "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe",
           "role": "evidence",
@@ -1360371,7 +1360922,7 @@
         },
         {
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
-          "sha256": "099d2919250cc740460238d02b70892d34543c331eb3f4068e1df444c124b307",
+          "sha256": "4c6abbf32b754c642aaf601e1fd349f43af1b6f08587642335f7585b85beadef",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-PRIME-CENTRAL-LIFT",
@@ -1360416,7 +1360967,10 @@
             "EXT-ARITH-OPENAI-ELLIPTIC-QUOTIENT",
             "EXT-ARITH-CREUTZ-MILLER-BSD-BELOW-5000",
             "EXT-HECKE-RAY-NORM-RECIPROCITY",
-            "ARITH-HECKE-PRIME-BIAS"
+            "ARITH-HECKE-PRIME-BIAS",
+            "HECKE-431-INERT-FILTRATION",
+            "ARITH-HECKE-431-TRANSFER",
+            "ARITH-HECKE-431-SQUARE-SHIFTS"
           ],
           "gaps": [
             "GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS",
@@ -1360428,7 +1360982,7 @@
             {
               "locator": "Lemma (One central evaluation).",
               "kind": "lemma",
-              "line": 106,
+              "line": 112,
               "title": "Lemma (One central evaluation).",
               "nodes": [
                 "ARITH-HECKE-PRIME-CENTRAL-LIFT"
@@ -1360438,7 +1360992,7 @@
             {
               "locator": "Theorem (Octic residue formula).",
               "kind": "theorem",
-              "line": 208,
+              "line": 214,
               "title": "Theorem (Octic residue formula).",
               "nodes": [
                 "ARITH-HECKE-PRIME-OCTIC-SPIN"
@@ -1360448,7 +1361002,7 @@
             {
               "locator": "Theorem (Individual second bits under short character sums).",
               "kind": "theorem",
-              "line": 265,
+              "line": 271,
               "title": "Theorem (Individual second bits under short character sums).",
               "nodes": [
                 "ARITH-HECKE-PRIME-SPIN-LAW"
@@ -1360458,7 +1361012,7 @@
             {
               "locator": "Theorem (Prime isolation with a summable divisor tail).",
               "kind": "theorem",
-              "line": 594,
+              "line": 600,
               "title": "Theorem (Prime isolation with a summable divisor tail).",
               "nodes": [
                 "ARITH-HECKE-SPIN-DIVISOR-TAIL"
@@ -1360468,7 +1361022,7 @@
             {
               "locator": "Theorem (Conductor range without short sums).",
               "kind": "theorem",
-              "line": 894,
+              "line": 900,
               "title": "Theorem (Conductor range without short sums).",
               "nodes": [
                 "ARITH-HECKE-SPIN-CONDUCTOR-RANGE"
@@ -1360478,7 +1361032,7 @@
             {
               "locator": "Theorem (Necessary large values for a prime bias).",
               "kind": "theorem",
-              "line": 906,
+              "line": 912,
               "title": "Theorem (Necessary large values for a prime bias).",
               "nodes": [
                 "ARITH-HECKE-SPIN-LARGE-VALUES"
@@ -1360488,7 +1361042,7 @@
             {
               "locator": "Theorem (Averaging directions in the fixed-divisor sum).",
               "kind": "theorem",
-              "line": 1264,
+              "line": 1270,
               "title": "Theorem (Averaging directions in the fixed-divisor sum).",
               "nodes": [
                 "ARITH-HECKE-SPIN-DIRECTIONS"
@@ -1360498,7 +1361052,7 @@
             {
               "locator": "Theorem (Central ratios and the finite prime calculation).",
               "kind": "theorem",
-              "line": 1572,
+              "line": 1578,
               "title": "Theorem (Central ratios and the finite prime calculation).",
               "nodes": [
                 "ARITH-HECKE-PRIME-THETA-RATIO"
@@ -1360508,7 +1361062,7 @@
             {
               "locator": "Theorem (Absolute calibration at 431).",
               "kind": "theorem",
-              "line": 1703,
+              "line": 1712,
               "title": "Theorem (Absolute calibration at 431).",
               "nodes": [
                 "ARITH-HECKE-431-ABSOLUTE-THETA"
@@ -1360518,7 +1361072,7 @@
             {
               "locator": "Corollary (Full order from the elliptic quotient).",
               "kind": "corollary",
-              "line": 1771,
+              "line": 1780,
               "title": "Corollary (Full order from the elliptic quotient).",
               "nodes": [
                 "ARITH-HECKE-431-FULL-SHA-ORDER",
@@ -1360529,7 +1361083,7 @@
             {
               "locator": "Corollary (Vanishing and indefinite survival).",
               "kind": "corollary",
-              "line": 1813,
+              "line": 1822,
               "title": "Corollary (Vanishing and indefinite survival).",
               "nodes": [
                 "ARITH-HECKE-PRIME-ZERO-COEFFICIENT"
@@ -1360537,10 +1361091,10 @@
               "mapping_kind": "exact-statement"
             },
             {
-              "locator": "Corollary (Conditional higher filtration from one coefficient).",
+              "locator": "Corollary (Higher filtration from one coefficient).",
               "kind": "corollary",
-              "line": 1847,
-              "title": "Corollary (Conditional higher filtration from one coefficient).",
+              "line": 1856,
+              "title": "Corollary (Higher filtration from one coefficient).",
               "nodes": [
                 "ARITH-HECKE-PRIME-THETA-FILTRATION"
               ],
@@ -1360549,7 +1361103,7 @@
             {
               "locator": "Theorem (Cancellation with two large prime factors).",
               "kind": "theorem",
-              "line": 1908,
+              "line": 1920,
               "title": "Theorem (Cancellation with two large prime factors).",
               "nodes": [
                 "ARITH-HECKE-SECOND-FACTOR-TAIL"
@@ -1360559,10 +1361113,115 @@
             {
               "locator": "Corollary (A squarefree theta test).",
               "kind": "corollary",
-              "line": 2043,
+              "line": 2055,
               "title": "Corollary (A squarefree theta test).",
               "nodes": [
                 "ARITH-HECKE-SQUAREFREE-THETA-TEST"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_PRIME_TRANSFER.md",
+          "sha256": "d11ac9fac319767fbbe01f4a2a391471798fbdaed0441275e5622883b48a63b6",
+          "role": "proof",
+          "claims": [
+            "HECKE-PRIME-MINIMUM-TRANSFER",
+            "ARITH-HECKE-431-TRANSFER",
+            "HECKE-431-INERT-FILTRATION",
+            "ARITH-HECKE-431-WALDSPURGER-MINIMUM",
+            "ARITH-HECKE-431-GROSS-MINIMUM",
+            "ARITH-HECKE-431-SQUARE-SHIFTS"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-431-ABSOLUTE-THETA",
+            "ARITH-HECKE-431-ORDINARY-TWO-PART",
+            "ARITH-HECKE-431-POINT-PLANE",
+            "ARITH-HECKE-431-TRANSFER",
+            "ARITH-HECKE-JOINT-PAIRINGS",
+            "ARITH-HECKE-PAIRING-GRAPH",
+            "ARITH-HECKE-PRIME-BIAS",
+            "ARITH-HECKE-PRIME-PAIRING",
+            "ARITH-HECKE-SECOND-FACTOR-TAIL",
+            "ARITH-HECKE-WATKINS-RAISES-TWO-FORMS",
+            "COMB-CODE-THETA-FORM",
+            "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "EXT-HECKE-ELLIPTIC-ALTERNATION",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-HECKE-KUMMER-DUALITY",
+            "EXT-HECKE-SHA-TWIST-LINES",
+            "EXT-HECKE-TRANSFER-EVEN-THETA",
+            "EXT-HECKE-TRANSFER-TRACES",
+            "EXT-HECKE-TRANSFER-WALDSPURGER",
+            "HECKE-431-INERT-FILTRATION",
+            "HECKE-PRIME-MINIMUM-TRANSFER",
+            "SRC-HECKE-431-GROSS-SPAN",
+            "SRC-HECKE-PRIME-THETA"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS"
+          ],
+          "explanation": "Prime transfer with square indices, the split-prime lower bound and its ternary realization, ordinary filtration, Waldspurger and Gross row obstructions, and the shifted parity formula.",
+          "statements": [
+            {
+              "locator": "Proposition (Transfer including squares).",
+              "kind": "proposition",
+              "line": 57,
+              "title": "Proposition (Transfer including squares).",
+              "nodes": [
+                "HECKE-PRIME-MINIMUM-TRANSFER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Sharp split-prime bound).",
+              "kind": "theorem",
+              "line": 156,
+              "title": "Theorem (Sharp split-prime bound).",
+              "nodes": [
+                "ARITH-HECKE-431-TRANSFER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Complementing the first bit).",
+              "kind": "theorem",
+              "line": 297,
+              "title": "Theorem (Complementing the first bit).",
+              "nodes": [
+                "ARITH-HECKE-431-TRANSFER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Raised levels on the same component).",
+              "kind": "proposition",
+              "line": 334,
+              "title": "Proposition (Raised levels on the same component).",
+              "nodes": [
+                "ARITH-HECKE-431-WALDSPURGER-MINIMUM"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Two rows over the local integers).",
+              "kind": "proposition",
+              "line": 372,
+              "title": "Proposition (Two rows over the local integers).",
+              "nodes": [
+                "ARITH-HECKE-431-GROSS-MINIMUM"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (A fixed ring for the shifted terms).",
+              "kind": "theorem",
+              "line": 413,
+              "title": "Theorem (A fixed ring for the shifted terms).",
+              "nodes": [
+                "ARITH-HECKE-431-SQUARE-SHIFTS"
               ],
               "mapping_kind": "exact-statement"
             }
