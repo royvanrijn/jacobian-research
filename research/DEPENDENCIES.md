@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 24781 claim/source nodes, 19527 implication rules and 156 documented equivalence components. conditional: 295; falsified: 54; open: 1018; proved: 23414.
+The graph contains 24788 claim/source nodes, 19533 implication rules and 156 documented equivalence components. conditional: 299; falsified: 54; open: 1018; proved: 23417.
 
 The complete endpoint inventory contains 1226 records. Curated topic obligation lists omit 159 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -9971,7 +9971,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** For the 431 twists with four transpositions and sole edge pq, the eighth law is conditional on short character sums and takes the q limit before the p limit. The common box and the full geometric law remain open. The unconditional common-box eighth laws use either one split place supplying both marks or a plane at two with a transposition edge and two three-cycles. With the plane at two and only eligible three-cycles, uniform subsets of a single interval give the full geometric law and rank-zero proportion tending to one when both the selected and omitted counts grow.
 
-**Authored scope assessment:** For uniform products of k primes in one interval, k→∞, the 431 twists of either sign have the full alternating Selmer law for k=X^{o(1)} without RH, and for k=o(√X/(log X)²) under Dedekind ERH. The low-corank converse gives both rank densities. In the subpower range elliptic RH then gives every fixed positive analytic rank moment 1/2. With fixed symmetric-square nonvanishing, all fixed orthogonal densities hold up to total Fourier support 1/2. Joint Selmer and zero laws have separate support and input requirements. For 431, Taylor supplies the symmetric-square input unconditionally. Under elliptic RH unrestricted densities are equivalent to a real shift estimate. Termwise absolute values fail exponentially for density one of the subset sizes beyond half support, unconditionally. The signed problem reduces under Dedekind ERH to balanced products on open bands above 1/2. Elliptic RH gives odd-sign lower bounds at separated frequencies and, with strong elliptic BSD, the signed asymptotic on moving bands of exponential width. Fixed exterior tests remain open.
+**Authored scope assessment:** For uniform products of k primes in one interval, k→∞, the 431 twists of either sign have the full alternating Selmer law for k=X^{o(1)} without RH, and for k=o(√X/(log X)²) under Dedekind ERH. The low-corank converse gives both rank densities. In the subpower range elliptic RH then gives every fixed positive analytic rank moment 1/2. With fixed symmetric-square nonvanishing, all fixed orthogonal densities hold up to total Fourier support 1/2. Joint Selmer and zero laws have separate support and input requirements. For 431, Taylor supplies the symmetric-square input unconditionally. Under elliptic RH unrestricted densities are equivalent to a real shift estimate. Termwise absolute values fail exponentially for density one of the subset sizes beyond half support, unconditionally. The signed problem reduces under Dedekind ERH to balanced products on open bands above 1/2. Elliptic RH gives odd-sign lower bounds at separated frequencies and, with strong elliptic BSD, the signed asymptotic on moving bands of exponential width. Fixed exterior tests remain open. The model is determined by raw statistics at half bandwidth, sharply. Under elliptic RH it suffices to prove all mixed moments with each coordinate below 1/2. Under both RH inputs, balanced coefficient reflection shortens the one-level reduction below one.
 
 **Authored scope assessment:** For every fixed (C13) cutoff and window, the pooled real remainder equals a signed Dirichlet moment (C20) or a second cusp sum (C22) up to a power saving. Conductors below T^(1/2−α) save a power for fixed 0<α<1/10. The exchanged cuspidal terms obey (C25). The one-sided sign (C14) remains open. Internal written reduction using the two cusp expansions, the full ternary polar term and even characters including induced ones. No lower bound on the retained sum or independent verification.
 
@@ -13202,6 +13202,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-DYADIC-ZERO-SMOOTH-MODELS](arithmetic/HECKE_DYADIC_FOURIER.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-DYADIC-SIGNED-REFLECTION](arithmetic/HECKE_DYADIC_SIGNED.md) | conditional | partial | Dedekind ERH (OpenAI, 11 December 2026, Theorem 1.1) (open) |
 | [ARITH-HECKE-DYADIC-SIGNED-BALANCED](arithmetic/HECKE_DYADIC_SIGNED.md) | conditional | partial | Dedekind ERH (OpenAI, 11 December 2026, Theorem 1.1) (open) |
+| [ARITH-HECKE-DYADIC-ZERO-RIGIDITY](arithmetic/HECKE_DYADIC_RIGIDITY.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-DYADIC-ZERO-HALF-BOX](arithmetic/HECKE_DYADIC_RIGIDITY.md) | conditional | partial | Elliptic RH (OpenAI, 19 December 2026, Theorem 1.1) (open) |
+| [ARITH-HECKE-DYADIC-ZERO-PERTURBATIONS](arithmetic/HECKE_DYADIC_RIGIDITY.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-DYADIC-SIGNED-SMOOTH-REFLECTION](arithmetic/HECKE_DYADIC_BALANCE.md) | conditional | partial | Dedekind ERH (OpenAI, 11 December 2026, Theorem 1.1) (open); Elliptic RH (OpenAI, 19 December 2026, Theorem 1.1) (open) |
+| [ARITH-HECKE-DYADIC-SIGNED-SHORTENING](arithmetic/HECKE_DYADIC_BALANCE.md) | conditional | partial | Dedekind ERH (OpenAI, 11 December 2026, Theorem 1.1) (open); Elliptic RH (OpenAI, 19 December 2026, Theorem 1.1) (open) |
 | [ARITH-HECKE-DYADIC-SIGNED-ODD](arithmetic/HECKE_DYADIC_SIGNED.md) | conditional | partial | Elliptic RH (OpenAI, 19 December 2026, Theorem 1.1) (open) |
 | [ARITH-HECKE-DYADIC-SIGNED-BROAD](arithmetic/HECKE_DYADIC_SIGNED.md) | conditional | partial | Elliptic RH (OpenAI, 19 December 2026, Theorem 1.1) (open); OpenAI strong elliptic BSD, 25 December 2026, Theorem 1.1 (open) |
 | [ARITH-HECKE-FOUR-JOINT](arithmetic/HECKE_FIXED_FOUR.md) | proved | partial | none in declared routes |
@@ -15072,7 +15077,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (9371 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (9378 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
