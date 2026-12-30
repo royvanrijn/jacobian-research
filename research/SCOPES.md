@@ -71573,7 +71573,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 438 open; 106 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 440 open; 106 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -72240,6 +72240,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** For Maeda's conjecture, M27–M31 combine the local denominator tests on a single vector of bounded Hecke traces. The weight-128 exclusions measure the saving from compatibility. The loss of exponent in (56) is still uncontrolled as the weight grows.
 
 **Authored scope assessment:** For k=12·2^m+4, M32–M34 reduce connectivity of the EM3 transposition graph to simultaneous traces on pairs. A disconnected graph requires log M_odd ≥ k log k−O(k) for the block tensor. M35 excludes every proper partition at weight 388 using three places. The estimate for infinitely many weights remains open.
+
+**Authored scope assessment:** M36–M40 identify the block denominator with the last trace Smith factor of the intermediate order and force large products of its factors. Subleading odd normalization exponents would force a transitive failure to have both degrees d^(1/2+o(1)) and nearly all logarithmic discriminant at large trace coranks. M41 rules out block-field ramification at weight 388. The uniform estimates (73) remain open.
 
 **Authored scope assessment:** SP1–SP3 concern a Prym isogenous to E⁶ in the minimal genus seven. SP4 covers one genus-nine construction with all six branch values on the line rational. The variable-target construction remains open, separately from rank jumps for the fixed curve of Long.
 
@@ -126087,6 +126089,90 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal run with CPython 3.12.3, python-flint 0.9.0 and FLINT 3.6.0. Checked complete residual orbits and lifts, a bad lift, small partitions, two trace identities and interval endpoints. The weight is covered by Ghitza–McAndrew Theorem 1.5.
 
+### ARITH-MAEDA-BLOCK-ORDER
+
+[The block tensor denominator is the reduced discriminant of the block order](arithmetic/MAEDA_INTERMEDIATE_ORDERS.md)
+
+**Exact scope:** Level one, k=12d+4 with d=2^m and m≥2. For either M32 witness the rational tensor denominator is exactly the last regular trace Smith factor of O=T∩B. Its odd part divides E_B² times the odd reduced discriminant of the maximal order of B, with E_B the odd normalization exponent of O. For two fixed blocks it equals E_B². Ramification of a block field with blocks of size b requires ambient trace corank ≥b and inertia not generated by individual swaps.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument, internal only. The uniform upper bounds in M40 remain open. See VERIFY-ARITH-MAEDA-BLOCK-ORDERS.
+
+### ARITH-MAEDA-SHORT-MINOR
+
+[A large dyadic minor for an operator of short Hecke support](arithmetic/MAEDA_INTERMEDIATE_ORDERS.md)
+
+**Exact scope:** Level one, k=12d+4 with d=2^m and m≥2. For 1≤l≤d, a combination through T_l over a finite dyadic splitting field with integral eigenvalues and a unit value at the slope 4d has a minor of size ≥d−100√(dl) and valuation ≤0. The dimension u_l of the short part of an equal-block algebra satisfies (u_l−1)b≤100√(dl).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument, internal only. The uniform upper bounds in M40 remain open. See VERIFY-ARITH-MAEDA-BLOCK-ORDERS.
+
+### ARITH-MAEDA-BLOCK-DISCRIMINANT
+
+[Lower bounds for products of trace Smith factors of block orders](arithmetic/MAEDA_INTERMEDIATE_ORDERS.md)
+
+**Exact scope:** Level one, k=12d+4 with d=2^m and m≥2. For each M32 witness and every 1≤r<q=dim B the log of the odd part of the product of the r largest trace Smith factors of O is ≥r k log k−O(rk) with an absolute constant. In particular this applies to the odd discriminant at r=q−1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument, internal only. The uniform upper bounds in M40 remain open. See VERIFY-ARITH-MAEDA-BLOCK-ORDERS.
+
+### ARITH-MAEDA-RELATIVE-TRACE
+
+[Both intermediate degrees restrict the denominator of the relative trace](arithmetic/MAEDA_INTERMEDIATE_ORDERS.md)
+
+**Exact scope:** Level one, k=12d+4 with d=2^m and m≥2. For the field case of M32 with bq=d, the last index of Y=Tr_{A/B}(T₂) is ≫max(d/q²,d/b²). Its odd Hecke denominator divides E_B and has log ≥(k/2)log k−k log min(b,q)−O(k).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument, internal only. The uniform upper bounds in M40 remain open. See VERIFY-ARITH-MAEDA-BLOCK-ORDERS.
+
+### ARITH-MAEDA-BLOCK-RAMIFICATION
+
+[An exponent and ramification criterion for full symmetry](arithmetic/MAEDA_INTERMEDIATE_ORDERS.md)
+
+**Exact scope:** Level one, k=12d+4 with d=2^m and m≥2. For a split M32 witness log E≥(k/2)log k−O(k). In the field case log E_B+S_b/(2d)≥(k/2)log k−O(k), with S_b the sum of r_p log p over p>d of trace corank r_p≥b, also valid with inertia deficits. The two strict bounds (73), or the Smith version (74), suffice for eventual full symmetry. If log E=o(k log k) on failures, b,q=d^(1/2+o(1)) and nearly all logarithmic discriminant lies at high coranks as specified after M40.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument, internal only. The uniform upper bounds in M40 remain open. See VERIFY-ARITH-MAEDA-BLOCK-ORDERS.
+
+### ARITH-MAEDA-BLOCK-388
+
+[Excluding all ramification of a putative intermediate field at weight 388](arithmetic/MAEDA_INTERMEDIATE_ORDERS.md)
+
+**Exact scope:** Level one, k=12d+4 with d=2^m and m≥2. For k=388, d=32, irreducibility modulo 409 and the cofactor gcd with 13 prime divisors exclude all proper intermediate fields by the local actions and the volume argument, giving S₃₂. At 23 all locally invariant proper equal-block partitions have split block algebra and those with block size two have last trace Smith valuation two.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal run with CPython 3.12.3, python-flint 0.9.0 and FLINT 3.6.0. Positive and negative lift controls and the local cyclicity check at 23. Ghitza–McAndrew Theorem 1.5 covers the weight.
+
 ### ARITH-UNIVERSAL-ELLIPTIC-PERIOD
 
 [Generalized elliptic product periods for even g+s](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md)
@@ -130559,6 +130645,8 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-MAEDA-PAIR-SEQUENCE** (mathematical; open): For infinitely many m≥2 with d=2^m and k=12d+4, is the graph of arithmetic conjugates of the EM3 swap connected on all d roots of T₂?
 - **GAP-ARITH-MAEDA-PAIR-UPPER** (mathematical; open): Along some unbounded sequence of m≥2 with k=12·2^m+4, can one choose places, coordinates and precisions as in M34 with limsup log U_k/(k log k)<1?
 - **VERIFY-ARITH-MAEDA-PAIR-TRACES** (verification; open): Review M32–M35, especially geometric subset separation, the mixed power precisions, the extension of M25, ramified tensor denominators and the rank converse. Replay the weight-388 local lists and exclusions.
+- **GAP-ARITH-MAEDA-BLOCK-UPPER** (mathematical; open): For some fixed 0<η<1/2 and unbounded m with d=2^m, k=12d+4, do both strict limsup bounds (73) hold on the same sequence, with E the odd normalization exponent and S the high-corank sum?
+- **VERIFY-ARITH-MAEDA-BLOCK-ORDERS** (verification; open): Independently audit M36–M41, especially the dyadic interval minors, trace-dual determinant bounds, both degrees in (71), the ramification sum and the local order at 23. Replay the cofactor and all local lifts at weight 388.
 - **GAP-ARITH-G7-UNIVERSAL-TORELLI** (mathematical; open): Does the weight-14 line generated by the generalized product difference in H¹²(A₇,V(1,1)) survive on compact-type genus-seven curves? Equivalently, is the two-mark pullback nonzero in H¹⁴?
 - **VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD** (verification; open): Independently audit UP1–UP5, including the Betti action, elliptic branches and multiplicities, weight tables, auxiliary-mark left inverse and the two-node restriction argument.
 - **VERIFY-ARITH-GENUS-TWO-P2** (verification; open): Independently audit the genus-two P2 proof in Chow and cohomology, especially the separating-boundary quotient and the transported V(2,2) relations.
@@ -130917,6 +131005,8 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-MAEDA-PAIR-SEQUENCE — mathematical; open.** [For infinitely many m≥2 with d=2^m and k=12d+4, is the graph of arithmetic conjugates of the EM3 swap connected on all d roots of T₂?](arithmetic/MAEDA_PAIR_TRACES.md)
 - **GAP-ARITH-MAEDA-PAIR-UPPER — mathematical; open.** [Along some unbounded sequence of m≥2 with k=12·2^m+4, can one choose places, coordinates and precisions as in M34 with limsup log U_k/(k log k)<1?](arithmetic/MAEDA_PAIR_TRACES.md)
 - **VERIFY-ARITH-MAEDA-PAIR-TRACES — verification; open.** [Review M32–M35, especially geometric subset separation, the mixed power precisions, the extension of M25, ramified tensor denominators and the rank converse. Replay the weight-388 local lists and exclusions.](arithmetic/MAEDA_PAIR_TRACES.md)
+- **GAP-ARITH-MAEDA-BLOCK-UPPER — mathematical; open.** [For some fixed 0<η<1/2 and unbounded m with d=2^m, k=12d+4, do both strict limsup bounds (73) hold on the same sequence, with E the odd normalization exponent and S the high-corank sum?](arithmetic/MAEDA_INTERMEDIATE_ORDERS.md)
+- **VERIFY-ARITH-MAEDA-BLOCK-ORDERS — verification; open.** [Independently audit M36–M41, especially the dyadic interval minors, trace-dual determinant bounds, both degrees in (71), the ramification sum and the local order at 23. Replay the cofactor and all local lifts at weight 388.](arithmetic/MAEDA_INTERMEDIATE_ORDERS.md)
 - **GAP-ARITH-G7-UNIVERSAL-TORELLI — mathematical; open.** [Does the weight-14 line generated by the generalized product difference in H¹²(A₇,V(1,1)) survive on compact-type genus-seven curves? Equivalently, is the two-mark pullback nonzero in H¹⁴?](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md)
 - **VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD — verification; open.** [Independently audit UP1–UP5, including the Betti action, elliptic branches and multiplicities, weight tables, auxiliary-mark left inverse and the two-node restriction argument.](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md)
 - **VERIFY-ARITH-GENUS-TWO-P2 — verification; open.** [Independently audit the genus-two P2 proof in Chow and cohomology, especially the separating-boundary quotient and the transported V(2,2) relations.](arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md)

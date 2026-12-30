@@ -1591,6 +1591,8 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | ARITH-MAEDA-TRACE-SIEVE | proved | odd-rational-Hecke-projector-denominator | Level one k=2^a with a≥4, d≥2, rational projector of rank 1≤r≤d/2 and last index m, all M26 candidate primes and the trace lists of M28. | upper: V_{m,r} ≤ U_{m,r} from (54) |  |
 | ARITH-MAEDA-PAIR-DENOMINATOR | proved | odd-block-tensor-denominator | M32 witness, level one k=12d+4, d=2^m, m≥2, support ending at t. | lower: exp(−0.7k) t^(k−1) / 2^(12(t−1)+3) |  |
 | ARITH-MAEDA-PAIR-DENOMINATOR | proved | odd-block-tensor-denominator | M32 witness, level one k=12d+4, d=2^m, m≥2, support ending at t. | upper: s_odd(t_{d−1}t_d)^2 as in (61) |  |
+| ARITH-MAEDA-BLOCK-DISCRIMINANT | proved | odd-block-trace-smith-products | M32 witness, level one k=12d+4, d=2^m, m≥2, 1≤r<q. Natural logarithm of odd part. | lower: r k log k−O(rk) |  |
+| ARITH-MAEDA-RELATIVE-TRACE | proved | odd-relative-trace-denominator | M32 field witness, k=12d+4, d=2^m=bq, m≥2, b,q≥2. Natural logarithm. | lower: (k/2)log k−k log min(b,q)−O(k) |  |
 | ARITH-LEHMER-FIVE-COST | proved | Minimum number of even indicator sets | F3 pointwise affine recovery on the five-variable unit sphere modulo 11 with the twenty pair directions | exact: 2 |  |
 | ARITH-LEHMER-FIVE-COST | proved | Minimum number of even indicator sets | F3 pointwise affine recovery on the five-variable unit sphere modulo 121 with the twenty pair directions | exact: 6 |  |
 | ARITH-LEHMER-FIVE-INDEPENDENCE | proved | Relative density passing the five-square zero test | E1 survivors in −1 mod 691·2^14 with no condition at 11; {"k": "fixed integer ≥ 1"} | exact: 11^(2−k)/120 |  |

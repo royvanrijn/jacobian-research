@@ -3841,6 +3841,12 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | An odd denominator obstruction to disconnected arithmetic monodromy | Internal result | proved | [Source](MAEDA_PAIR_TRACES.md) |
 | Reconstructing an invariant partition from simultaneous odd traces | Internal result | proved | [Source](MAEDA_PAIR_TRACES.md) |
 | A three-place pair trace exclusion at weight 388 | Internal result | proved | [Source](MAEDA_PAIR_TRACES.md) |
+| The block tensor denominator is the reduced discriminant of the block order | Internal result | proved | [Source](MAEDA_INTERMEDIATE_ORDERS.md) |
+| A large dyadic minor for an operator of short Hecke support | Internal result | proved | [Source](MAEDA_INTERMEDIATE_ORDERS.md) |
+| Lower bounds for products of trace Smith factors of block orders | Internal result | proved | [Source](MAEDA_INTERMEDIATE_ORDERS.md) |
+| Both intermediate degrees restrict the denominator of the relative trace | Internal result | proved | [Source](MAEDA_INTERMEDIATE_ORDERS.md) |
+| An exponent and ramification criterion for full symmetry | Internal result | proved | [Source](MAEDA_INTERMEDIATE_ORDERS.md) |
+| Excluding all ramification of a putative intermediate field at weight 388 | Internal result | proved | [Source](MAEDA_INTERMEDIATE_ORDERS.md) |
 | Generalized elliptic product periods for even g+s | Internal result | proved | [Source](UNIVERSAL_ELLIPTIC_PERIODS.md) |
 | Non-tautological generalized products on universal abelian powers | Internal result | proved | [Source](UNIVERSAL_ELLIPTIC_PERIODS.md) |
 | The cohomological threshold and the genus-seven coefficient line | Internal result | proved | [Source](UNIVERSAL_ELLIPTIC_PERIODS.md) |
@@ -3893,7 +3899,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Optimal number of pair-direction counts modulo 11 and 121 | Internal result | proved | [Source](LEHMER_FIVE_SQUARES.md) |
 | Conditional variation of the five-square test at every fixed depth | Internal result | proved | [Source](LEHMER_FIVE_SQUARES.md) |
 
-**Computed obligations:** 440 unresolved; 108 resolved within their exact scope.
+**Computed obligations:** 442 unresolved; 108 resolved within their exact scope.
 
 
 Scope limits:
@@ -4231,6 +4237,7 @@ Scope limits:
 - LF1 recovers the residue polynomial in each sign throughout the deep range of BP2. LF2 realizes each unramified degree 2^h for h≥1 through the L-invariant in both signs. LF3 gives sharp first weights for these deep residue degrees. The simple quartic first occurs at 12350. Independent review remains open.
 - For Maeda's conjecture, M27–M31 combine the local denominator tests on a single vector of bounded Hecke traces. The weight-128 exclusions measure the saving from compatibility. The loss of exponent in (56) is still uncontrolled as the weight grows.
 - For k=12·2^m+4, M32–M34 reduce connectivity of the EM3 transposition graph to simultaneous traces on pairs. A disconnected graph requires log M_odd ≥ k log k−O(k) for the block tensor. M35 excludes every proper partition at weight 388 using three places. The estimate for infinitely many weights remains open.
+- M36–M40 identify the block denominator with the last trace Smith factor of the intermediate order and force large products of its factors. Subleading odd normalization exponents would force a transitive failure to have both degrees d^(1/2+o(1)) and nearly all logarithmic discriminant at large trace coranks. M41 rules out block-field ramification at weight 388. The uniform estimates (73) remain open.
 - SP1–SP3 concern a Prym isogenous to E⁶ in the minimal genus seven. SP4 covers one genus-nine construction with all six branch values on the line rational. The variable-target construction remains open, separately from rank jumps for the fixed curve of Long.
 - For the Riemann zeta function, liminf as T tends to infinity of 9! integral_0^T |zeta(1/2+it)|^6 dt / (a3 T (log T)^9) exceeds 41.8019420743949853186. This uses Wang v2 Proposition 7.1 on its original region and a degree-19 positive definite rational witness. The full asymptotic and further marked pairings remain open. Internal source and hypothesis review with exact integer and rational replay in both triangulation orders. Solver status unknown has no proof role. The analytic input is an imported preprint theorem. No independent review, formal verification or priority claim.
 - For each finite étale algebra A of rank N>=3 over a characteristic-zero field K, exactly card(K) stable polynomial left–right classes over K have a full-degree fibre Spec A. A single family of determinant-one maps of affine three-space has generic degree N, fixed maximum coordinate degree and a common restriction over P=1. Distinct parameters remain inequivalent over the algebraic closure after arbitrary identity stabilization. The multiplicity proof is internal and has no end-to-end formal certificate.
@@ -4576,6 +4583,8 @@ Tracked obligations (computed states):
 - **mathematical / open:** [For infinitely many m≥2 with d=2^m and k=12d+4, is the graph of arithmetic conjugates of the EM3 swap connected on all d roots of T₂?](MAEDA_PAIR_TRACES.md) — GAP-ARITH-MAEDA-PAIR-SEQUENCE
 - **mathematical / open:** [Along some unbounded sequence of m≥2 with k=12·2^m+4, can one choose places, coordinates and precisions as in M34 with limsup log U_k/(k log k)<1?](MAEDA_PAIR_TRACES.md) — GAP-ARITH-MAEDA-PAIR-UPPER
 - **verification / open:** [Review M32–M35, especially geometric subset separation, the mixed power precisions, the extension of M25, ramified tensor denominators and the rank converse. Replay the weight-388 local lists and exclusions.](MAEDA_PAIR_TRACES.md) — VERIFY-ARITH-MAEDA-PAIR-TRACES
+- **mathematical / open:** [For some fixed 0<η<1/2 and unbounded m with d=2^m, k=12d+4, do both strict limsup bounds (73) hold on the same sequence, with E the odd normalization exponent and S the high-corank sum?](MAEDA_INTERMEDIATE_ORDERS.md) — GAP-ARITH-MAEDA-BLOCK-UPPER
+- **verification / open:** [Independently audit M36–M41, especially the dyadic interval minors, trace-dual determinant bounds, both degrees in (71), the ramification sum and the local order at 23. Replay the cofactor and all local lifts at weight 388.](MAEDA_INTERMEDIATE_ORDERS.md) — VERIFY-ARITH-MAEDA-BLOCK-ORDERS
 - **mathematical / open:** [Does the weight-14 line generated by the generalized product difference in H¹²(A₇,V(1,1)) survive on compact-type genus-seven curves? Equivalently, is the two-mark pullback nonzero in H¹⁴?](UNIVERSAL_ELLIPTIC_PERIODS.md) — GAP-ARITH-G7-UNIVERSAL-TORELLI
 - **verification / open:** [Independently audit UP1–UP5, including the Betti action, elliptic branches and multiplicities, weight tables, auxiliary-mark left inverse and the two-node restriction argument.](UNIVERSAL_ELLIPTIC_PERIODS.md) — VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD
 - **verification / open:** [Independently audit the genus-two P2 proof in Chow and cohomology, especially the separating-boundary quotient and the transported V(2,2) relations.](GENUS_TWO_GORENSTEIN_KERNEL.md) — VERIFY-ARITH-GENUS-TWO-P2
