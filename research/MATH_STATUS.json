@@ -193039,6 +193039,130 @@
           "verification_note": "Internal written proof. See VERIFY-ARITH-MAEDA-MERSENNE-SYSTEMS. Unconditional sublinearity and transitivity along an unbounded sequence remain open here."
         },
         {
+          "id": "ARITH-MAEDA-TWIST-MINUS-31",
+          "title": "Complete twisted central nonvanishing for discriminant −31",
+          "scope": "For every normalized level-one cusp eigenform of weight k=2w≥12 with w odd, c(31)/c(7) is 42 modulo 128 at every dyadic place, of valuation one. Thus L(f⊗χ₋₃₁,w) is nonzero.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_TWIST_NONVANISHING.md",
+          "checker": "arithmetic/check_maeda_twist_nonvanishing.py",
+          "artifact_hash": "sha256:365ef782a420d863b29234de54ab5c17fa0b29d01f97bf873df06e420b250176",
+          "evidence": [
+            "arithmetic/check_maeda_twist_nonvanishing.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_TWIST_NONVANISHING.md",
+              "sha256": "7b84e290637f88612bc32346530ca77f91cadc697131e2049ea67cddc55dcad0",
+              "locator": "M71, (136), (141)–(142) and the moment test"
+            },
+            {
+              "path": "arithmetic/check_maeda_twist_nonvanishing.py",
+              "sha256": "365ef782a420d863b29234de54ab5c17fa0b29d01f97bf873df06e420b250176",
+              "locator": "moments, eisenstein, tangent and calibration"
+            }
+          ],
+          "verification_note": "Internal written proof and exact arithmetic controls with CPython 3.12.3. See VERIFY-ARITH-MAEDA-TWISTS. The residual family at 17 and the general fixed-discriminant target remain open."
+        },
+        {
+          "id": "ARITH-MAEDA-TWIST-COMPARISON",
+          "title": "Cohen Eisenstein comparison in the odd Hecke order",
+          "scope": "For every admissible fundamental discriminant D and level-one weight k=2w≥12 the signed progression ratio belongs to the dyadic odd Hecke order, with Eisenstein coordinate E_D in (137). The difference from E_D has valuation at least seven. The first corrections at −31 and 17 are X+Y modulo (X,Y)(2,X,Y).",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_TWIST_NONVANISHING.md",
+          "checker": "arithmetic/check_maeda_twist_nonvanishing.py",
+          "artifact_hash": "sha256:365ef782a420d863b29234de54ab5c17fa0b29d01f97bf873df06e420b250176",
+          "evidence": [
+            "arithmetic/check_maeda_twist_nonvanishing.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_TWIST_NONVANISHING.md",
+              "sha256": "7b84e290637f88612bc32346530ca77f91cadc697131e2049ea67cddc55dcad0",
+              "locator": "M72, (137)–(140), saturation and tangent calculation"
+            },
+            {
+              "path": "arithmetic/check_maeda_twist_nonvanishing.py",
+              "sha256": "365ef782a420d863b29234de54ab5c17fa0b29d01f97bf873df06e420b250176",
+              "locator": "moments, eisenstein, tangent and calibration"
+            }
+          ],
+          "verification_note": "Internal written proof and exact arithmetic controls with CPython 3.12.3. See VERIFY-ARITH-MAEDA-TWISTS. The residual family at 17 and the general fixed-discriminant target remain open."
+        },
+        {
+          "id": "ARITH-MAEDA-TWIST-MERSENNE",
+          "title": "Twist residues by Mersenne slope pair",
+          "scope": "For d=2^m−1, m≥2 and k=12d+10, c(31)/c(7) modulo 512 is 298+256i on the pair of ranks 2i−1,2i ordered by T₂ slope, and 298 on the last line. No conclusion on transitivity.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_TWIST_NONVANISHING.md",
+          "checker": "arithmetic/check_maeda_twist_nonvanishing.py",
+          "artifact_hash": "sha256:365ef782a420d863b29234de54ab5c17fa0b29d01f97bf873df06e420b250176",
+          "evidence": [
+            "arithmetic/check_maeda_twist_nonvanishing.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_TWIST_NONVANISHING.md",
+              "sha256": "7b84e290637f88612bc32346530ca77f91cadc697131e2049ea67cddc55dcad0",
+              "locator": "M73, (143) and reduction of scaled eigenvectors"
+            },
+            {
+              "path": "arithmetic/check_maeda_twist_nonvanishing.py",
+              "sha256": "365ef782a420d863b29234de54ab5c17fa0b29d01f97bf873df06e420b250176",
+              "locator": "moments, eisenstein, tangent and calibration"
+            }
+          ],
+          "verification_note": "Internal written proof and exact arithmetic controls with CPython 3.12.3. See VERIFY-ARITH-MAEDA-TWISTS. The residual family at 17 and the general fixed-discriminant target remain open."
+        },
+        {
+          "id": "ARITH-MAEDA-TWIST-17",
+          "title": "A necessary weight class for vanishing at discriminant 17",
+          "scope": "For 4 dividing k≥12, a zero of a level-one cuspidal eigenform twist at 17 requires k=2^(2h+5)η with h≥0 and η≡5 mod 8, and a unit coordinate j with v₂(j)=h in the indicated left eigenvector at every dyadic place. For 32 not dividing k the signed ratio has valuation v₂(k)+2.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_TWIST_NONVANISHING.md",
+          "checker": "arithmetic/check_maeda_twist_nonvanishing.py",
+          "artifact_hash": "sha256:365ef782a420d863b29234de54ab5c17fa0b29d01f97bf873df06e420b250176",
+          "evidence": [
+            "arithmetic/check_maeda_twist_nonvanishing.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_TWIST_NONVANISHING.md",
+              "sha256": "7b84e290637f88612bc32346530ca77f91cadc697131e2049ea67cddc55dcad0",
+              "locator": "M74, the weight-zero double zero, (144)–(146) and the weight-16 comparison"
+            },
+            {
+              "path": "arithmetic/check_maeda_twist_nonvanishing.py",
+              "sha256": "365ef782a420d863b29234de54ab5c17fa0b29d01f97bf873df06e420b250176",
+              "locator": "moments, eisenstein, tangent and calibration"
+            }
+          ],
+          "verification_note": "Internal written proof and exact arithmetic controls with CPython 3.12.3. See VERIFY-ARITH-MAEDA-TWISTS. The residual family at 17 and the general fixed-discriminant target remain open."
+        },
+        {
           "id": "ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
           "title": "Generalized elliptic product periods for even g+s",
           "state": "proved",
@@ -196930,6 +197054,24 @@
           "source": "arithmetic/MAEDA_MERSENNE_SYSTEMS.md"
         },
         {
+          "node": "GAP-ARITH-MAEDA-TWIST-17",
+          "kind": "mathematical",
+          "question": "Can the simultaneous conditions of M74 hold on a vanishing orbit when k=2^(2h+5)η with η≡5 mod 8?",
+          "source": "arithmetic/MAEDA_TWIST_NONVANISHING.md"
+        },
+        {
+          "node": "GAP-ARITH-MAEDA-TWIST-FIXED",
+          "kind": "mathematical",
+          "question": "For each fixed fundamental D, do all normalized level-one cusp eigenforms have nonzero twisted central value in all sufficiently large admissible weights?",
+          "source": "arithmetic/MAEDA_TWIST_NONVANISHING.md"
+        },
+        {
+          "node": "VERIFY-ARITH-MAEDA-TWISTS",
+          "kind": "verification",
+          "question": "Independently review M71–M74, including the enlarged lattice, the characters at 2, the pair labels, the Laurent interpolation and the cancellation test at 17.",
+          "source": "arithmetic/MAEDA_TWIST_NONVANISHING.md"
+        },
+        {
           "node": "GAP-ARITH-G7-UNIVERSAL-TORELLI",
           "kind": "mathematical",
           "question": "Does the weight-14 line generated by the generalized product difference in H¹²(A₇,V(1,1)) survive on compact-type genus-seven curves? Equivalently, is the two-mark pullback nonzero in H¹⁴?",
@@ -197507,6 +197649,7 @@
         "M56–M60 combine T₂, T₃ and T₅ on the same local selection. At 2 and 2039 fewer than 2^(d/16) odd choices survive for every prime m≥19 at the stated precisions. Under transitivity an integral trace column gives exp(o(d)) candidate partitions. A dyadic multiplier excludes all obstructions at weight 94. Producing such multipliers in unbounded weights remains open.",
         "M61–M66 reduce full symmetry to two ranks at the dyadic singleton and the ramified pair. Under transitivity the second span recovers the largest proper subfield if one is nontrivial. Mixed trace multipliers have a proved precision bound in the converse. Establishing these ranks independently in unbounded weight remains open, as does the three-coordinate precision problem of M59.",
         "M67–M70 count simultaneous residual systems. At 2039 every stabilized T₂ value hides multiple systems, but the multiplicity count saves only two per 173230 dimensions. The common-field test keeps residue embeddings. A fixed finite set of primes alone allows linearly many components. Estimate (135) would imply sublinearity, which still leaves transitivity open.",
+        "M71–M74 give nonvanishing for −31 in every admissible weight and a necessary weight class for a zero at 17. The Eisenstein comparison applies to arbitrary fundamental discriminants. The remaining cases at 17 and eventual nonvanishing for every fixed discriminant stay open.",
         "M42–M47 test block discriminant characters simultaneously. On one unbounded sequence every embedded quadratic field has discriminant above exp(c√log m) and every fixed nontrivial field is eventually excluded. Full symmetry still requires transitivity and control of varying fields. The sign certificates at 388 and 772 concern known weights.",
         "For k=12·2^m+4, M32–M34 reduce connectivity of the EM3 transposition graph to simultaneous traces on pairs. A disconnected graph requires log M_odd ≥ k log k−O(k) for the block tensor. M35 excludes every proper partition at weight 388 using three places. The estimate for infinitely many weights remains open.",
         "M36–M40 identify the block denominator with the last trace Smith factor of the intermediate order and force large products of its factors. Subleading odd normalization exponents would force a transitive failure to have both degrees d^(1/2+o(1)) and nearly all logarithmic discriminant at large trace coranks. M41 rules out block-field ramification at weight 388. The uniform estimates (73) remain open.",
@@ -198077,6 +198220,9 @@
         "GAP-ARITH-MAEDA-MERSENNE-SUBLINEAR",
         "GAP-ARITH-MAEDA-MERSENNE-SEED-KERNELS",
         "VERIFY-ARITH-MAEDA-MERSENNE-SYSTEMS",
+        "GAP-ARITH-MAEDA-TWIST-17",
+        "GAP-ARITH-MAEDA-TWIST-FIXED",
+        "VERIFY-ARITH-MAEDA-TWISTS",
         "GAP-ARITH-G7-UNIVERSAL-TORELLI",
         "VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
         "VERIFY-ARITH-GENUS-TWO-P2",
@@ -574506,6 +574652,138 @@
         "next_action": "Audit the generalized multiplicities and all shared normalized tuples, then check the distinction between compatible groupings and actual global traces."
       },
       {
+        "id": "EXT-ARITH-MAEDA-TWIST-XUE",
+        "title": "Projected plus series at dyadic level and normalized twisted coefficients",
+        "scope": "Hui Xue v1 (1.4)–(1.6), Lemmas 3.3–3.4, 4.1, 4.4 and Proposition 6.1 for k=2w≥12 and admissible fundamental D. The normalized denominator is nonzero, vanishing is equivalent to zero of the fundamental coefficient, and saturated progression reductions at level 64 are polynomials in Δ.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAEDA_TWIST_NONVANISHING.md",
+            "sha256": "7b84e290637f88612bc32346530ca77f91cadc697131e2049ea67cddc55dcad0",
+            "locator": "M72, projection, level, saturated reduction, (140) and the bridge to the central value"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-MAEDA-TWIST-JIN",
+        "title": "Triangular theta span of odd progressions",
+        "scope": "Jin v1 Lemma 4, proof of (5) and §6. The monic theta span and its reduction for r≡(−1)^w mod 4 at level four include holomorphic forms by the same valence argument.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAEDA_TWIST_NONVANISHING.md",
+            "sha256": "7b84e290637f88612bc32346530ca77f91cadc697131e2049ea67cddc55dcad0",
+            "locator": "M72 and M74, common-kernel uniqueness and weight comparison on 1 modulo 8"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-MAEDA-TWIST-COHEN",
+        "title": "Cohen Eisenstein coefficients in both parities",
+        "scope": "Su v2 Theorem 9.1 for the rational field, trivial class character and κ=w≥2. The holomorphic plus series has the quadratic L-value times the Möbius divisor sum, including conductor one.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/su-kohnen-plus-1403.7662v2.pdf",
+            "sha256": "7040f731489f7ab31e20255d33b85594b7c779009dc2206faaa3c10bdcc51c8e",
+            "locator": "Introduction p. 4, §§8–9, Theorem 9.1 pp. 26–27, F=Q, trivial class character, all κ≥2"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EVIDENCE-ARITH-MAEDA-TWIST-DIGITS",
+        "title": "Finite arithmetic for the normalized twists",
+        "scope": "Exact moments for −7, −31 and 17, odd-square counts for the two tangent vectors, third-operator diagonal at weight zero and the weight-16 calibration.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/check_maeda_twist_nonvanishing.py",
+            "sha256": "365ef782a420d863b29234de54ab5c17fa0b29d01f97bf873df06e420b250176",
+            "locator": "moments, eisenstein, tangent and calibration"
+          }
+        ],
+        "evidence_type": "exact_computation"
+      },
+      {
+        "id": "GAP-ARITH-MAEDA-TWIST-17",
+        "title": "Remaining weights for discriminant 17",
+        "scope": "Can the simultaneous conditions of M74 hold on a vanishing orbit when k=2^(2h+5)η with η≡5 mod 8?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAEDA_TWIST_NONVANISHING.md",
+            "sha256": "7b84e290637f88612bc32346530ca77f91cadc697131e2049ea67cddc55dcad0",
+            "locator": "M71–M74 and Scope and checks"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "next_action": "Test the remaining equal valuations in (146) or prove a common-kernel criterion on the progression 2 modulo 3."
+      },
+      {
+        "id": "GAP-ARITH-MAEDA-TWIST-FIXED",
+        "title": "Eventual nonvanishing for fixed fundamental discriminants",
+        "scope": "For each fixed fundamental D, do all normalized level-one cusp eigenforms have nonzero twisted central value in all sufficiently large admissible weights?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAEDA_TWIST_NONVANISHING.md",
+            "sha256": "7b84e290637f88612bc32346530ca77f91cadc697131e2049ea67cddc55dcad0",
+            "locator": "M71–M74 and Scope and checks"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "next_action": "Treat the cases where the Eisenstein term reaches or exceeds both Hecke precisions in (138)."
+      },
+      {
+        "id": "VERIFY-ARITH-MAEDA-TWISTS",
+        "title": "Audit the signed Eisenstein comparison and both specializations",
+        "scope": "Independently review M71–M74, including the enlarged lattice, the characters at 2, the pair labels, the Laurent interpolation and the cancellation test at 17.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAEDA_TWIST_NONVANISHING.md",
+            "sha256": "7b84e290637f88612bc32346530ca77f91cadc697131e2049ea67cddc55dcad0",
+            "locator": "M71–M74 and Scope and checks"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Replay the twist arithmetic and KRW differences separately and check the common-kernel comparison modulo eight."
+      },
+      {
         "id": "EXT-ARITH-NICOLAS-SERRE-FINITE",
         "title": "Finite odd Hecke algebra modulo two",
         "scope": "Nicolas–Serre 1204.1039v1, Proposition 3.5. On each initial span of odd powers of Δ over F₂ the algebra of odd prime Hecke operators is generated by T₃,T₅.",
@@ -888076,6 +888354,79 @@
         }
       },
       {
+        "id": "RULE-ARITH-MAEDA-TWIST-MINUS-31",
+        "premises": [
+          "ARITH-MAEDA-TWIST-COMPARISON",
+          "EVIDENCE-ARITH-MAEDA-TWIST-DIGITS"
+        ],
+        "conclusion": "ARITH-MAEDA-TWIST-MINUS-31",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_TWIST_NONVANISHING.md",
+          "sha256": "7b84e290637f88612bc32346530ca77f91cadc697131e2049ea67cddc55dcad0",
+          "locator": "M71, (136), (141)–(142) and the moment test"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-TWIST-COMPARISON",
+        "premises": [
+          "EXT-ARITH-MAEDA-TWIST-XUE",
+          "EXT-ARITH-MAEDA-TWIST-JIN",
+          "EXT-ARITH-MAEDA-TWIST-COHEN",
+          "EXT-ARITH-NICOLAS-SERRE-BASIS",
+          "ARITH-KRW-TWO-INTERPOLATION",
+          "EVIDENCE-ARITH-KRW-TWO-DIFFERENCES",
+          "EVIDENCE-ARITH-MAEDA-TWIST-DIGITS"
+        ],
+        "conclusion": "ARITH-MAEDA-TWIST-COMPARISON",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_TWIST_NONVANISHING.md",
+          "sha256": "7b84e290637f88612bc32346530ca77f91cadc697131e2049ea67cddc55dcad0",
+          "locator": "M72, (137)–(140), saturation and tangent calculation"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-TWIST-MERSENNE",
+        "premises": [
+          "ARITH-MAEDA-TWIST-MINUS-31",
+          "ARITH-MAEDA-TWIST-COMPARISON",
+          "ARITH-EIGENCURVE-CLASSICAL",
+          "ARITH-BUZZARD-CALEGARI-CLASSICAL",
+          "ARITH-KRW-TWO-INTERPOLATION",
+          "EVIDENCE-ARITH-KRW-TWO-DIFFERENCES"
+        ],
+        "conclusion": "ARITH-MAEDA-TWIST-MERSENNE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_TWIST_NONVANISHING.md",
+          "sha256": "7b84e290637f88612bc32346530ca77f91cadc697131e2049ea67cddc55dcad0",
+          "locator": "M73, (143) and reduction of scaled eigenvectors"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-TWIST-17",
+        "premises": [
+          "ARITH-MAEDA-TWIST-COMPARISON",
+          "EXT-ARITH-MAEDA-TWIST-JIN",
+          "ARITH-KRW-TWO-INTERPOLATION",
+          "EVIDENCE-ARITH-KRW-TWO-DIFFERENCES",
+          "ARITH-BUZZARD-CALEGARI-CLASSICAL",
+          "EVIDENCE-ARITH-MAEDA-TWIST-DIGITS"
+        ],
+        "conclusion": "ARITH-MAEDA-TWIST-17",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_TWIST_NONVANISHING.md",
+          "sha256": "7b84e290637f88612bc32346530ca77f91cadc697131e2049ea67cddc55dcad0",
+          "locator": "M74, the weight-zero double zero, (144)–(146) and the weight-16 comparison"
+        }
+      },
+      {
         "id": "RULE-GAP-ARITH-MAEDA-MERSENNE-SUBLINEAR",
         "premises": [
           "ARITH-MAEDA-MERSENNE-ORBIT-CRITERION",
@@ -1018101,6 +1018452,15 @@
                 "EXT-ARITH-NICOLAS-SERRE-FINITE",
                 "ARITH-MAEDA-MERSENNE-ORDERS"
               ]
+            },
+            {
+              "path": "arithmetic/MAEDA_TWIST_NONVANISHING.md",
+              "locator": "M72, Theorem 6.1 and examples for the common kernel and tangent at 1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-NICOLAS-SERRE-BASIS",
+                "ARITH-MAEDA-TWIST-COMPARISON"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1045303,7 +1045663,7 @@
             {
               "path": "arithmetic/sources/su-kohnen-plus-1403.7662v2.pdf",
               "sha256": "7040f731489f7ab31e20255d33b85594b7c779009dc2206faaa3c10bdcc51c8e",
-              "locator": "Introduction p. 4, §§8–9 through Theorem 9.1 on pp. 26–27, F=Q, κ=6,10,14, trivial class character"
+              "locator": "Introduction p. 4, §§8–9 through Theorem 9.1 on pp. 26–27, F=Q, κ=6,10,14, trivial class character, and all κ≥2 for M72"
             }
           ],
           "uses": [
@@ -1045322,6 +1045682,15 @@
               "nodes": [
                 "EXT-ARITH-HECKE-THETA-TATE-COHEN",
                 "ARITH-IWASAWA-TWO-THETA"
+              ]
+            },
+            {
+              "path": "arithmetic/MAEDA_TWIST_NONVANISHING.md",
+              "locator": "M72, Theorem 9.1 for all w≥2 over Q with trivial class character",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-MAEDA-TWIST-COHEN",
+                "ARITH-MAEDA-TWIST-COMPARISON"
               ]
             }
           ]
@@ -1046796,6 +1047165,39 @@
                 "EXT-ARITH-JIN-TWISTS",
                 "ARITH-MAEDA-PERIOD-FIBRES",
                 "ARITH-MAEDA-SINGLE-RATIO"
+              ]
+            },
+            {
+              "path": "arithmetic/MAEDA_TWIST_NONVANISHING.md",
+              "locator": "M72 and M74, Lemma 4 and §§3 and 6 for the triangular span and uniqueness",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-MAEDA-TWIST-JIN",
+                "ARITH-MAEDA-TWIST-COMPARISON",
+                "ARITH-MAEDA-TWIST-17"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-XUE-TWISTS-II",
+          "title": "Proportion of Hecke eigenforms with nonzero central L-values II",
+          "citation": "Hui Xue, arXiv:2612.44072v1, (1.4)–(1.6), Theorems 1.1–1.2, Lemmas 3.3–3.4, 4.1, 4.4 and Proposition 6.1.",
+          "urls": [
+            "https://arxiv.org/pdf/2612.44072"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "The projection and level descent lemmas cover holomorphic forms. Proposition 6.1 normalizes every admissible progression for cusp eigenforms. The bound is used for comparison only.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/MAEDA_TWIST_NONVANISHING.md",
+              "locator": "M72, all fundamental discriminants and the progression lattice at level 64",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-MAEDA-TWIST-XUE",
+                "ARITH-MAEDA-TWIST-COMPARISON"
               ]
             }
           ]
@@ -1429451,12 +1429853,13 @@
           "sha256": "7040f731489f7ab31e20255d33b85594b7c779009dc2206faaa3c10bdcc51c8e",
           "role": "imported-source",
           "claims": [
-            "EXT-ARITH-HECKE-THETA-TATE-COHEN"
+            "EXT-ARITH-HECKE-THETA-TATE-COHEN",
+            "EXT-ARITH-MAEDA-TWIST-COHEN"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
-          "explanation": "Introduction p. 4, §§8–9 through Theorem 9.1 on pp. 26–27, F=Q, κ=6,10,14, trivial class character"
+          "explanation": "Introduction p. 4, §§8–9 through Theorem 9.1 on pp. 26–27, F=Q, κ=6,10,14, trivial class character, and all κ≥2 for M72"
         },
         {
           "path": "arithmetic/sources/purkait-hecke-1208.4326v1.pdf",
@@ -1434169,6 +1434572,100 @@
           ],
           "statements": [],
           "explanation": "Cyclic generators, projection counts, quadratic self-twists, boundary controls and the weight-94 cuts."
+        },
+        {
+          "path": "arithmetic/MAEDA_TWIST_NONVANISHING.md",
+          "sha256": "7b84e290637f88612bc32346530ca77f91cadc697131e2049ea67cddc55dcad0",
+          "role": "proof",
+          "claims": [
+            "ARITH-MAEDA-TWIST-MINUS-31",
+            "ARITH-MAEDA-TWIST-COMPARISON",
+            "ARITH-MAEDA-TWIST-MERSENNE",
+            "ARITH-MAEDA-TWIST-17",
+            "EXT-ARITH-MAEDA-TWIST-XUE",
+            "EXT-ARITH-MAEDA-TWIST-JIN"
+          ],
+          "dependencies": [
+            "EXT-ARITH-MAEDA-TWIST-COHEN",
+            "EXT-ARITH-NICOLAS-SERRE-BASIS",
+            "ARITH-KRW-TWO-INTERPOLATION",
+            "EVIDENCE-ARITH-KRW-TWO-DIFFERENCES",
+            "ARITH-EIGENCURVE-CLASSICAL",
+            "ARITH-BUZZARD-CALEGARI-CLASSICAL",
+            "EVIDENCE-ARITH-MAEDA-TWIST-DIGITS"
+          ],
+          "gaps": [
+            "GAP-ARITH-MAEDA-TWIST-17",
+            "GAP-ARITH-MAEDA-TWIST-FIXED",
+            "VERIFY-ARITH-MAEDA-TWISTS"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem M71 (Discriminant −31).",
+              "kind": "theorem",
+              "line": 8,
+              "title": "Theorem M71 (Discriminant −31).",
+              "nodes": [
+                "ARITH-MAEDA-TWIST-MINUS-31"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition M72 (Comparison for every fundamental discriminant).",
+              "kind": "proposition",
+              "line": 45,
+              "title": "Proposition M72 (Comparison for every fundamental discriminant).",
+              "nodes": [
+                "ARITH-MAEDA-TWIST-COMPARISON"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary M73 (Mersenne residues).",
+              "kind": "corollary",
+              "line": 242,
+              "title": "Corollary M73 (Mersenne residues).",
+              "nodes": [
+                "ARITH-MAEDA-TWIST-MERSENNE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem M74 (A necessary weight class for vanishing).",
+              "kind": "theorem",
+              "line": 293,
+              "title": "Theorem M74 (A necessary weight class for vanishing).",
+              "nodes": [
+                "ARITH-MAEDA-TWIST-17"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma M74.1 (The common coordinate).",
+              "kind": "lemma",
+              "line": 313,
+              "title": "Lemma M74.1 (The common coordinate).",
+              "nodes": [
+                "ARITH-MAEDA-TWIST-17"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Cohen comparison, all-weight result at −31, Mersenne pair residues and a necessary cancellation at 17."
+        },
+        {
+          "path": "arithmetic/check_maeda_twist_nonvanishing.py",
+          "sha256": "365ef782a420d863b29234de54ab5c17fa0b29d01f97bf873df06e420b250176",
+          "role": "evidence",
+          "claims": [
+            "EVIDENCE-ARITH-MAEDA-TWIST-DIGITS"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-MAEDA-TWISTS"
+          ],
+          "statements": [],
+          "explanation": "Taylor coefficients, odd squares, diagonal and calibration for M71–M74."
         },
         {
           "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",

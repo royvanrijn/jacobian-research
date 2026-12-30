@@ -71897,7 +71897,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 463 open; 106 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 466 open; 106 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -72570,6 +72570,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** M61–M66 reduce full symmetry to two ranks at the dyadic singleton and the ramified pair. Under transitivity the second span recovers the largest proper subfield if one is nontrivial. Mixed trace multipliers have a proved precision bound in the converse. Establishing these ranks independently in unbounded weight remains open, as does the three-coordinate precision problem of M59.
 
 **Authored scope assessment:** M67–M70 count simultaneous residual systems. At 2039 every stabilized T₂ value hides multiple systems, but the multiplicity count saves only two per 173230 dimensions. The common-field test keeps residue embeddings. A fixed finite set of primes alone allows linearly many components. Estimate (135) would imply sublinearity, which still leaves transitivity open.
+
+**Authored scope assessment:** M71–M74 give nonvanishing for −31 in every admissible weight and a necessary weight class for a zero at 17. The Eisenstein comparison applies to arbitrary fundamental discriminants. The remaining cases at 17 and eventual nonvanishing for every fixed discriminant stay open.
 
 **Authored scope assessment:** M42–M47 test block discriminant characters simultaneously. On one unbounded sequence every embedded quadratic field has discriminant above exp(c√log m) and every fixed nontrivial field is eventually excluded. Full symmetry still requires transitivity and control of varying fields. The sign certificates at 388 and 772 concern known weights.
 
@@ -127993,6 +127995,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof. See VERIFY-ARITH-MAEDA-MERSENNE-SYSTEMS. Unconditional sublinearity and transitivity along an unbounded sequence remain open here.
 
+### ARITH-MAEDA-TWIST-MINUS-31
+
+[Complete twisted central nonvanishing for discriminant −31](arithmetic/MAEDA_TWIST_NONVANISHING.md)
+
+**Exact scope:** For every normalized level-one cusp eigenform of weight k=2w≥12 with w odd, c(31)/c(7) is 42 modulo 128 at every dyadic place, of valuation one. Thus L(f⊗χ₋₃₁,w) is nonzero.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof and exact arithmetic controls with CPython 3.12.3. See VERIFY-ARITH-MAEDA-TWISTS. The residual family at 17 and the general fixed-discriminant target remain open.
+
+### ARITH-MAEDA-TWIST-COMPARISON
+
+[Cohen Eisenstein comparison in the odd Hecke order](arithmetic/MAEDA_TWIST_NONVANISHING.md)
+
+**Exact scope:** For every admissible fundamental discriminant D and level-one weight k=2w≥12 the signed progression ratio belongs to the dyadic odd Hecke order, with Eisenstein coordinate E_D in (137). The difference from E_D has valuation at least seven. The first corrections at −31 and 17 are X+Y modulo (X,Y)(2,X,Y).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof and exact arithmetic controls with CPython 3.12.3. See VERIFY-ARITH-MAEDA-TWISTS. The residual family at 17 and the general fixed-discriminant target remain open.
+
+### ARITH-MAEDA-TWIST-MERSENNE
+
+[Twist residues by Mersenne slope pair](arithmetic/MAEDA_TWIST_NONVANISHING.md)
+
+**Exact scope:** For d=2^m−1, m≥2 and k=12d+10, c(31)/c(7) modulo 512 is 298+256i on the pair of ranks 2i−1,2i ordered by T₂ slope, and 298 on the last line. No conclusion on transitivity.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof and exact arithmetic controls with CPython 3.12.3. See VERIFY-ARITH-MAEDA-TWISTS. The residual family at 17 and the general fixed-discriminant target remain open.
+
+### ARITH-MAEDA-TWIST-17
+
+[A necessary weight class for vanishing at discriminant 17](arithmetic/MAEDA_TWIST_NONVANISHING.md)
+
+**Exact scope:** For 4 dividing k≥12, a zero of a level-one cuspidal eigenform twist at 17 requires k=2^(2h+5)η with h≥0 and η≡5 mod 8, and a unit coordinate j with v₂(j)=h in the indicated left eigenvector at every dyadic place. For 32 not dividing k the signed ratio has valuation v₂(k)+2.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof and exact arithmetic controls with CPython 3.12.3. See VERIFY-ARITH-MAEDA-TWISTS. The residual family at 17 and the general fixed-discriminant target remain open.
+
 ### ARITH-UNIVERSAL-ELLIPTIC-PERIOD
 
 [Generalized elliptic product periods for even g+s](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md)
@@ -132521,6 +132579,9 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-MAEDA-MERSENNE-SUBLINEAR** (mathematical; open): As m tends to infinity through odd primes, with d=2^m−1 and k=12d+10, is the number of rational Hecke orbits on level-one cusp eigenforms o(d)?
 - **GAP-ARITH-MAEDA-MERSENNE-SEED-KERNELS** (mathematical; open): Is there a single sequence of primes p→∞ on which for each fixed positive integer B the sum of dim K_{p,t}(B) over even t from 4 to p+1 is o(p²), as in (135)?
 - **VERIFY-ARITH-MAEDA-MERSENNE-SYSTEMS** (verification; open): Independently review M67–M70, including the linear corrections, T_p, self-twists, common residue embeddings, sublinear criterion and abstract field models. Replay the 2039 and weight-94 certificates.
+- **GAP-ARITH-MAEDA-TWIST-17** (mathematical; open): Can the simultaneous conditions of M74 hold on a vanishing orbit when k=2^(2h+5)η with η≡5 mod 8?
+- **GAP-ARITH-MAEDA-TWIST-FIXED** (mathematical; open): For each fixed fundamental D, do all normalized level-one cusp eigenforms have nonzero twisted central value in all sufficiently large admissible weights?
+- **VERIFY-ARITH-MAEDA-TWISTS** (verification; open): Independently review M71–M74, including the enlarged lattice, the characters at 2, the pair labels, the Laurent interpolation and the cancellation test at 17.
 - **GAP-ARITH-G7-UNIVERSAL-TORELLI** (mathematical; open): Does the weight-14 line generated by the generalized product difference in H¹²(A₇,V(1,1)) survive on compact-type genus-seven curves? Equivalently, is the two-mark pullback nonzero in H¹⁴?
 - **VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD** (verification; open): Independently audit UP1–UP5, including the Betti action, elliptic branches and multiplicities, weight tables, auxiliary-mark left inverse and the two-node restriction argument.
 - **VERIFY-ARITH-GENUS-TWO-P2** (verification; open): Independently audit the genus-two P2 proof in Chow and cohomology, especially the separating-boundary quotient and the transported V(2,2) relations.
@@ -132904,6 +132965,9 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-MAEDA-MERSENNE-SUBLINEAR — mathematical; open.** [As m tends to infinity through odd primes, with d=2^m−1 and k=12d+10, is the number of rational Hecke orbits on level-one cusp eigenforms o(d)?](arithmetic/MAEDA_MERSENNE_SYSTEMS.md)
 - **GAP-ARITH-MAEDA-MERSENNE-SEED-KERNELS — mathematical; open.** [Is there a single sequence of primes p→∞ on which for each fixed positive integer B the sum of dim K_{p,t}(B) over even t from 4 to p+1 is o(p²), as in (135)?](arithmetic/MAEDA_MERSENNE_SYSTEMS.md)
 - **VERIFY-ARITH-MAEDA-MERSENNE-SYSTEMS — verification; open.** [Independently review M67–M70, including the linear corrections, T_p, self-twists, common residue embeddings, sublinear criterion and abstract field models. Replay the 2039 and weight-94 certificates.](arithmetic/MAEDA_MERSENNE_SYSTEMS.md)
+- **GAP-ARITH-MAEDA-TWIST-17 — mathematical; open.** [Can the simultaneous conditions of M74 hold on a vanishing orbit when k=2^(2h+5)η with η≡5 mod 8?](arithmetic/MAEDA_TWIST_NONVANISHING.md)
+- **GAP-ARITH-MAEDA-TWIST-FIXED — mathematical; open.** [For each fixed fundamental D, do all normalized level-one cusp eigenforms have nonzero twisted central value in all sufficiently large admissible weights?](arithmetic/MAEDA_TWIST_NONVANISHING.md)
+- **VERIFY-ARITH-MAEDA-TWISTS — verification; open.** [Independently review M71–M74, including the enlarged lattice, the characters at 2, the pair labels, the Laurent interpolation and the cancellation test at 17.](arithmetic/MAEDA_TWIST_NONVANISHING.md)
 - **GAP-ARITH-G7-UNIVERSAL-TORELLI — mathematical; open.** [Does the weight-14 line generated by the generalized product difference in H¹²(A₇,V(1,1)) survive on compact-type genus-seven curves? Equivalently, is the two-mark pullback nonzero in H¹⁴?](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md)
 - **VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD — verification; open.** [Independently audit UP1–UP5, including the Betti action, elliptic branches and multiplicities, weight tables, auxiliary-mark left inverse and the two-node restriction argument.](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md)
 - **VERIFY-ARITH-GENUS-TWO-P2 — verification; open.** [Independently audit the genus-two P2 proof in Chow and cohomology, especially the separating-boundary quotient and the transported V(2,2) relations.](arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md)
