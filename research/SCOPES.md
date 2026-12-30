@@ -133820,7 +133820,7 @@ A strict projective witness requires at least 40 points, rank at least twelve an
 
 At degrees five and five or five and six a prescribed transfer can lie in a bad exterior class even when a transfer with identical contacts succeeds. A single deletion class can fail at both low neighbours. Bad classes containing transfers have at least 72 and 104 members respectively. Choosing a successful class without a catalogue remains open.
 
-The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. Matching private fives and transferring charge along high edges gives a two-unit bound. At least twelve high vertices must contribute positively, and a positive leaf requires an edge between a seven and a vertex of higher degree. Bounding the total is open.
+The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers give a two-unit bound requiring at least twelve positive high vertices. A separate refinement before transfers separates positive sevens with at most two high neighbours. If the high subgraph consists only of paths and cycles of sevens, it needs a matching of size eight. Bounding the total is open.
 
 ### COMB-PETERSEN-52
 
@@ -136709,6 +136709,20 @@ The rank-four weights give a strict comparison at every positively charged verte
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal CPython and C++20 replay of interval rankings and the failed-spoke test with a written accounting argument for simultaneous transfers. The total on large components is open.
+
+### COMB-KEMPE-CHAIN
+
+[Spacing of positive sevens on paths and cycles](combinatorics/KEMPE_CHAIN.md)
+
+**Exact scope:** Keeping two half units at certain shared fives gives charge V of sum at least 24 in a least triangulated counterexample. Adjacent sevens with at most two high neighbours each cannot both have positive V. If the high vertices are all sevens and induce maximum degree two, their subgraph must have a matching of size at least eight.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal replay of generated two-star disks with interval rankings, single-edge errors and additional deletions. The spacing applies before transfers. The total on long paths and cycles remains open.
 
 ### COMB-PARITY-JOINS
 

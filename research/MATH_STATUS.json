@@ -206210,8 +206210,37 @@
           "sources": [
             {
               "path": "combinatorics/KEMPE_FLOW.md",
-              "sha256": "a8478ff0a0432b21a87ac47f7654a219a30a08fe1d5321cae374406c8b8e4e48",
+              "sha256": "0c22fce0b0fbe6ce44880833a8f39d1efbe12b0de50db8339256989aaa7699c8",
               "locator": "Theorem (Transfers along high edges)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_kempe_chain.py",
+          "artifact_hash": "sha256:645e9e8fc7841a7eb2d0ff0bb431821501fab648873769a719747fdf2010b408",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/KEMPE_CHAIN.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_kempe_chain.py",
+            "combinatorics/replay/check_kempe_flow.py",
+            "combinatorics/replay/check_kempe_fringe.py",
+            "combinatorics/replay/check_kempe_rings.cpp"
+          ],
+          "id": "COMB-KEMPE-CHAIN",
+          "title": "Spacing of positive sevens on paths and cycles",
+          "scope": "Keeping two half units at certain shared fives gives charge V of sum at least 24 in a least triangulated counterexample. Adjacent sevens with at most two high neighbours each cannot both have positive V. If the high vertices are all sevens and induce maximum degree two, their subgraph must have a matching of size at least eight.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal replay of generated two-star disks with interval rankings, single-edge errors and additional deletions. The spacing applies before transfers. The total on long paths and cycles remains open.",
+          "sources": [
+            {
+              "path": "combinatorics/KEMPE_CHAIN.md",
+              "sha256": "5ba9eb02bc5f2a6ec9998eeab49ace831d4b1ba184c5624f97cb798357e419c5",
+              "locator": "Theorem (Spacing on chains of sevens)."
             }
           ]
         },
@@ -206736,7 +206765,7 @@
         "The repair polynomial counts disjoint alternating cycles. Its least exponent is unbounded even at minimum degree five without separating triangles. The examples still have separating quadrilaterals. They do not bound the number of successive exchanges using intermediate matchings.",
         "A strict projective witness requires at least 40 points, rank at least twelve and nullity at least fourteen. Pairwise independence detects the fractional family even in projection. Disjoint supports of weights at most seven covering 20/21 of the positions exclude a gain in every dimension. At rank seven and length sixteen N≥43543. The two-basis minima at ranks seven and eight are 85291 and 390625.",
         "At degrees five and five or five and six a prescribed transfer can lie in a bad exterior class even when a transfer with identical contacts succeeds. A single deletion class can fail at both low neighbours. Bad classes containing transfers have at least 72 and 104 members respectively. Choosing a successful class without a catalogue remains open.",
-        "The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. Matching private fives and transferring charge along high edges gives a two-unit bound. At least twelve high vertices must contribute positively, and a positive leaf requires an edge between a seven and a vertex of higher degree. Bounding the total is open."
+        "The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers give a two-unit bound requiring at least twelve positive high vertices. A separate refinement before transfers separates positive sevens with at most two high neighbours. If the high subgraph consists only of paths and cycles of sevens, it needs a matching of size eight. Bounding the total is open."
       ]
     },
     {
@@ -533719,6 +533748,39 @@
         "evidence_type": "exact_certificate"
       },
       {
+        "id": "SRC-COMB-CHAIN-TEST",
+        "title": "Joint rankings and required contractions at two sevens",
+        "scope": "Generate both sides of a seven-seven edge with two high neighbours at each end. Use shorter masks, full links and private tips to reduce 713 marked cases to one degree order. Exclude a low third contact at each of its two common fives.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_kempe_chain.py",
+            "sha256": "645e9e8fc7841a7eb2d0ff0bb431821501fab648873769a719747fdf2010b408",
+            "locator": "least, marks, cases, masks, extend, SPOKES, check and main"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_flow.py",
+            "sha256": "d1f8f699ce9381c081e77caac656ebd71f4e00b6de440b958836c1b23f976b95",
+            "locator": "selections, star and expose"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_fringe.py",
+            "sha256": "2a81f8486146f1cb1915903707ef111dd5336d8af28dadda4c9ad60c49998a47",
+            "locator": "DRIVER and game"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_rings.cpp",
+            "sha256": "59d4b7374c2d2bd1d770a88adf78514755adc7daa83b846a3218aa2823b40e81",
+            "locator": "Disk, Table, Ring, Fill and solve before main"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
         "id": "SRC-COMB-KEMPE-CUTS",
         "title": "Six planar triangulations and the two local contact tables",
         "scope": "Generate each trapped Kempe class from one seed, enumerate all sums by minimum length, solve both first-bit lifts and all second bits, verify every edge and count distinct planes. Check both local replacements and the initial disk and class.",
@@ -533985,11 +534047,16 @@
           },
           {
             "path": "combinatorics/KEMPE_FLOW.md",
-            "sha256": "a8478ff0a0432b21a87ac47f7654a219a30a08fe1d5321cae374406c8b8e4e48",
+            "sha256": "0c22fce0b0fbe6ce44880833a8f39d1efbe12b0de50db8339256989aaa7699c8",
+            "locator": "Replay and remaining charge"
+          },
+          {
+            "path": "combinatorics/KEMPE_CHAIN.md",
+            "sha256": "5ba9eb02bc5f2a6ec9998eeab49ace831d4b1ba184c5624f97cb798357e419c5",
             "locator": "Replay and remaining charge"
           }
         ],
-        "next_action": "Use shared contraction weights along consecutive high edges to account for the remaining two units at sevens with two high neighbours. Test cycles of sevens and the interactions of several sources at a common receiver.",
+        "next_action": "Use shared contraction weights along consecutive high edges to force deficits between separated positive sevens. Address alternating positive and zero charges on paths and cycles, then interactions at branching vertices.",
         "assessment": "Prescribing the transfer fails at both edge types even with identical contacts. Prescribing one starting class and allowing both low neighbours can also fail. All three spheres have successful classes on the same edges."
       },
       {
@@ -856598,8 +856665,29 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_FLOW.md",
-          "sha256": "a8478ff0a0432b21a87ac47f7654a219a30a08fe1d5321cae374406c8b8e4e48",
+          "sha256": "0c22fce0b0fbe6ce44880833a8f39d1efbe12b0de50db8339256989aaa7699c8",
           "locator": "Theorem (Transfers along high edges)."
+        }
+      },
+      {
+        "id": "RULE-COMB-KEMPE-CHAIN",
+        "premises": [
+          "SRC-COMB-CHAIN-TEST",
+          "COMB-KEMPE-FLOW",
+          "COMB-KEMPE-FRINGE",
+          "COMB-KEMPE-CHARGE",
+          "COMB-KEMPE-SINGLE",
+          "SRC-COMB-KEMPE-SEPARATORS",
+          "COMB-KEMPE-INTERVALS",
+          "COMB-PLANAR-INCIDENCES"
+        ],
+        "conclusion": "COMB-KEMPE-CHAIN",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/KEMPE_CHAIN.md",
+          "sha256": "5ba9eb02bc5f2a6ec9998eeab49ace831d4b1ba184c5624f97cb798357e419c5",
+          "locator": "Theorem (Spacing on chains of sevens)."
         }
       },
       {
@@ -1453160,7 +1453248,7 @@
         },
         {
           "path": "combinatorics/KEMPE_FLOW.md",
-          "sha256": "a8478ff0a0432b21a87ac47f7654a219a30a08fe1d5321cae374406c8b8e4e48",
+          "sha256": "0c22fce0b0fbe6ce44880833a8f39d1efbe12b0de50db8339256989aaa7699c8",
           "role": "evidence",
           "claims": [
             "COMB-KEMPE-FLOW"
@@ -1453539,6 +1453627,54 @@
               "title": "Theorem (One extra prime with binary prescription and a finite list of old opens).",
               "nodes": [
                 "ARITH-HECKE-KUMMER-431-BINARY-PLUS-ONE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_kempe_chain.py",
+          "sha256": "645e9e8fc7841a7eb2d0ff0bb431821501fab648873769a719747fdf2010b408",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-COMB-CHAIN-TEST",
+            "SRC-COMB-FLOW-TEST",
+            "SRC-COMB-FRINGE-TEST"
+          ],
+          "gaps": [],
+          "explanation": "Generate both sides of a seven-seven edge with two high neighbours at each end. Use shorter masks, full links and private tips to reduce 713 marked cases to one degree order. Exclude a low third contact at each of its two common fives.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/KEMPE_CHAIN.md",
+          "sha256": "5ba9eb02bc5f2a6ec9998eeab49ace831d4b1ba184c5624f97cb798357e419c5",
+          "role": "evidence",
+          "claims": [
+            "COMB-KEMPE-CHAIN"
+          ],
+          "dependencies": [
+            "SRC-COMB-CHAIN-TEST",
+            "COMB-KEMPE-FLOW",
+            "COMB-KEMPE-FRINGE",
+            "COMB-KEMPE-CHARGE",
+            "COMB-KEMPE-SINGLE",
+            "SRC-COMB-KEMPE-SEPARATORS",
+            "COMB-KEMPE-INTERVALS",
+            "COMB-PLANAR-INCIDENCES"
+          ],
+          "gaps": [
+            "GAP-COMB-KEMPE-ADJACENT"
+          ],
+          "explanation": "Keep the remaining deficit at a shared five to separate positive charges on high paths and cycles of sevens.",
+          "statements": [
+            {
+              "locator": "Theorem (Spacing on chains of sevens).",
+              "kind": "theorem",
+              "line": 31,
+              "title": "Theorem (Spacing on chains of sevens).",
+              "nodes": [
+                "COMB-KEMPE-CHAIN"
               ],
               "mapping_kind": "exact-statement"
             }

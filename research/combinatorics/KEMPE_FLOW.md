@@ -282,3 +282,7 @@ has only moved one of the three units from an extremal seven.
 A remaining question is whether the contraction weights shared
 by both ends of successive high edges force enough negative
 charge to offset the rest.
+
+A [spacing argument](KEMPE_CHAIN.md) keeps additional negative
+half units before the transfers. It separates positive sevens of
+degree at most two in the high subgraph.
