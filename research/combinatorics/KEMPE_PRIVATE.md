@@ -374,10 +374,10 @@ All calculations are finite. The second uses local reductions
 and does not require the strict comparison proved in the first.
 It would be useful to replace these arc tests with a single
 inequality for arbitrary high links. In (2) it would suffice to
-bound \(\sum_B r(h)\) by \(\sum_B(d(h)+m(h)-12)\). A positive
-summand can only occur at a seven adjacent to a high vertex or
-at a vertex of degree eight through thirteen. Formula (3) gives
-an increase across a single six after a longer run. The same
-argument does not apply when the contributing five is alone
-between two non-fives. These singletons are necessary for positive
-charge at degrees twelve and thirteen.
+bound \(\sum_B r(h)\) by \(\sum_B(d(h)+m(h)-12)\). The
+[alternating string argument](KEMPE_SINGLE.md) treats the
+singleton runs by carrying a count on eight positions. It gives
+\(r(h)\le j(h)\), where \(j(h)\) counts neighbouring sixes.
+Thus a positive summand requires the degree plus the number
+of high neighbours to be at most eleven. Bounding the total
+on the remaining links is open.

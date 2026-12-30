@@ -133555,7 +133555,7 @@ A strict projective witness requires at least 40 points, rank at least twelve an
 
 At degrees five and five or five and six a prescribed transfer can lie in a bad exterior class even when a transfer with identical contacts succeeds. A single deletion class can fail at both low neighbours. Bad classes containing transfers have at least 72 and 104 members respectively. Choosing a successful class without a catalogue remains open.
 
-The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour. A separate charge bound rules out independent high vertices all of degree seven. The remaining positive contributions are at sevens adjacent to high vertices and at degrees eight through thirteen.
+The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour. A separate charge bound rules out independent high vertices all of degree seven. Matching second units to adjacent sixes along alternating strings bounds the degree plus the number of high neighbours by eleven at any remaining positive contribution.
 
 ### COMB-PETERSEN-52
 
@@ -136402,6 +136402,20 @@ The rank-four weights give a strict comparison at every positively charged verte
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal CPython check on rational bases for three links of rim lengths eight to ten and a written cyclic count. The comparison does not address every singleton run.
+
+### COMB-KEMPE-SINGLE
+
+[Matching extra units to sixes on a high link](combinatorics/KEMPE_SINGLE.md)
+
+**Exact scope:** After discharging isolated sevens in a least triangulated counterexample, the fives contributing a second unit at each remaining high vertex can be matched to distinct adjacent sixes on its link. The sum of twelve minus the degree minus the number of high neighbours over those vertices is at least twenty-four. A positive contribution requires degree plus high-neighbour count at most eleven.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written induction on strings of arbitrary length using ten internal exact rational projections on rims of lengths eight to thirteen. Keeping negative charge at shared fives further restricts isolated elevens. The total on the remaining links is open.
 
 ### COMB-PARITY-JOINS
 
