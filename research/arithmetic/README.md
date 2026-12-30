@@ -3209,6 +3209,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | An eighth law with a varying split prime and three three-cycles | Internal result | proved | [Source](HECKE_SPLIT_FOUR.md) |
 | Four steps from a plane at two and three steps with a transposition edge | Internal result | proved | [Source](HECKE_DYADIC_FOUR.md) |
 | Rank zero and a geometric two-primary Sha law for subsets of one prime interval | Internal result | proved | [Source](HECKE_DYADIC_SUBSETS.md) |
+| The full two-power Selmer law for products of primes in one interval | Internal result | proved | [Source](HECKE_DYADIC_GOLDFELD.md) |
+| Goldfeld densities and the two-primary Sha law in a single prime interval | Internal result | proved | [Source](HECKE_DYADIC_GOLDFELD.md) |
 | Joint relative signs in every component of the four-prime comparison graph | Internal result | proved | [Source](HECKE_FIXED_FOUR.md) |
 | Every finite second-pairing pattern with one prime and every countable matrix at 431 | Internal result | proved | [Source](HECKE_FIXED_FOUR.md) |
 | Nearly uniform second-pairing frequencies on every finite subset of one sequence | Internal result | proved | [Source](HECKE_FIXED_FOUR.md) |
@@ -3920,7 +3922,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Optimal number of pair-direction counts modulo 11 and 121 | Internal result | proved | [Source](LEHMER_FIVE_SQUARES.md) |
 | Conditional variation of the five-square test at every fixed depth | Internal result | proved | [Source](LEHMER_FIVE_SQUARES.md) |
 
-**Computed obligations:** 446 unresolved; 108 resolved within their exact scope.
+**Computed obligations:** 447 unresolved; 108 resolved within their exact scope.
 
 
 Scope limits:
@@ -4274,6 +4276,7 @@ Scope limits:
 - For every finite real polynomial certificate in Wang v2 Proposition 7.1, the integrated cost on a concentric copy of scale t is 42t^9. The loss on E star is at least 6π/715, and at least (6π/715)(12/17)^(9/2) survives removing all dominant shapes and their reflections. These are method bounds. Internal written argument using six-slot symmetry and an explicit spherical integral. No optimality claim, independent review or formal verification.
 - Every concentric chamber deletion of width u in [0,1] leaves a genuine joint sixth moment on all real shifts. With Wang v2 symmetry, trace, support and projection tests (P2)–(P3), a filtered positive representation allows the larger deficit 557223601558/27572864474169. Even all nonnegative sextics together with these tests cannot force 42. Whether they can improve on the polynomial ceiling 42−6π/715 remains open. Internal written proof with exact polynomial integration and a rational quadrature check. No zeta upper bound, independent replay, formal verification or external review.
 - For the 431 twists with four transpositions and sole edge pq, the eighth law is conditional on short character sums and takes the q limit before the p limit. The common box and the full geometric law remain open. The unconditional common-box eighth laws use either one split place supplying both marks or a plane at two with a transposition edge and two three-cycles. With the plane at two and only eligible three-cycles, uniform subsets of a single interval give the full geometric law and rank-zero proportion tending to one when both the selected and omitted counts grow.
+- For all primes in one interval, the 431 twists of either sign have the full alternating Selmer law for k→∞ with k=o(√log X), including k=⌊log log X⌋. This gives balanced coranks without the converse. The pointwise low-corank converse gives both rank densities, finite Sha on a density-one set and mean Mordell–Weil rank 1/2.
 - For every fixed (C13) cutoff and window, the pooled real remainder equals a signed Dirichlet moment (C20) or a second cusp sum (C22) up to a power saving. Conductors below T^(1/2−α) save a power for fixed 0<α<1/10. The exchanged cuspidal terms obey (C25). The one-sided sign (C14) remains open. Internal written reduction using the two cusp expansions, the full ternary polar term and even characters including induced ones. No lower bound on the retained sum or independent verification.
 
 Tracked obligations (computed states):
@@ -4648,5 +4651,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Determine the optimal leading coefficients limsup b₂(m)/m and limsup b₃(m)/m for increasing vertex primes at −91. Does each equal one? The coefficient 4 for continuing quarter-sized choices under (4) alone need not be optimal for arithmetic embeddings.](HECKE_FOUR_UNIVERSALITY.md) — GAP-ARITH-HECKE-FOUR-OPTIMAL-BITS
 - **mathematical / open:** [Prove unconditionally that the relative frequency of Sha[2∞]=(Z/8)² tends to 1/8 for D=−abpq in the quarter-law family with p,q in one dyadic box. Treat the fixed nonedge 13,137 and determine the law also when both original marks vary.](HECKE_FOUR_THIRD.md) — GAP-ARITH-HECKE-FOUR-EIGHTH
 - **mathematical / open:** [For the same one-edge twists with a=13,b=137 and p,q in one dyadic box, establish frequency 2^(−j) of the first nonzero lifting form at j for every fixed positive j, hence density-one rank zero.](HECKE_FOUR_THIRD.md) — GAP-ARITH-HECKE-FOUR-GEOMETRIC
+- **verification / open:** [Independently audit the one-interval S₃ twist law. Check the exceptional support count, the fixed local quotient, the row and split-block distributions, the comparison spaces in (11), cochain normalization in (15) and averaging before label restrictions in (16).](HECKE_DYADIC_GOLDFELD.md) — VERIFY-ARITH-HECKE-DYADIC-GOLDFELD
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.
