@@ -473115,7 +473115,7 @@
         "id": "GAP-PIS-THREE-CELL-CONSTRAINED-ADAPTIVE-SLOPE",
         "kind": "gap",
         "title": "Strict constrained adaptive comparison at a right contact",
-        "scope": "At a balanced three-cell simplex tie approached by higher simplex-optimal correlations, prove that a nonsimplex actual maximizer has squared adaptive energy strictly larger than the simplex correlation derivative. This would exclude the tie because normal saturation and the one-sided contact slope give the opposite bound. Local calibration is proved. Fixed-shape saturation isolation and the joint cut conditions leave comparison of different maximizing shapes open. MW1–MW4 recover the full adaptive tests from one matched pair. For r >= .999 the strict slope holds with at most one trivalent vertex in the finite disk of MCL3, including arbitrary binary cycles and four-valent cusps.",
+        "scope": "At a balanced three-cell simplex tie approached by higher simplex-optimal correlations, prove that a nonsimplex actual maximizer has squared adaptive energy strictly larger than the simplex correlation derivative. This would exclude the tie because normal saturation and the one-sided contact slope give the opposite bound. Local calibration is proved. Fixed-shape saturation isolation and the joint cut conditions leave comparison of different maximizing shapes open. MW1–MW4 recover the full adaptive tests from one matched pair. For r >= .999 the strict slope holds with at most one trivalent vertex in the finite disk of MCL3, including arbitrary binary cycles and four-valent cusps. For 8.82*10^(-16) <= 1-r <= 5*10^(-6) TVS2 forces two trivalent vertices in the disk of radius 19 more than .001 sqrt((1-r^2)/r) apart.",
         "status": "open",
         "topic": "moments",
         "origin": "internal",
@@ -473172,6 +473172,11 @@
             "path": "plurality-stability/THREE_CELL_MIDPOINT_CYCLES.md",
             "sha256": "2379b9aeb41d696a351a79f8d14d553dc6abaf168b9d8e635d1c7ee65a935b0b",
             "locator": "MCL1–MCL3, continuation through cusps, erasure of cycles and truncation in a finite disk"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_TRIVALENT_SEPARATION.md",
+            "sha256": "848706ca2268d72d7d344e2b3cfca2337ca6939c3604c2ae5e089dd5289bb51c",
+            "locator": "TVS1–TVS2, continuation of the two-arm comparison, short returns and parity"
           }
         ],
         "next_action": "Obtain a lower bound for the adaptive energy on distant actual maximizing partitions with the exact simplex stability. The compensated value secant and radial probes control responses, while the slope comparison at the base tie is unresolved. For the finite-arm route, certify score winding and genuine-junction confinement at radii paying the explicit truncation loss. The small noncyclic-energy case gives a core tagged chart through radius .12. The full-angular-kernel propagation bypasses the finite-arm test when b<=1.08e-5. Geometric entry for larger noncyclic norm still needs proof. Use the explicit quadratic finite-arm comparison FP4 after verifying nonzero outer score winding and a triple-free annulus at affordable radii. Unselected arcs pay their signed flux using short prefixes. VM3–VM7 retain the complete common latent profile and negative curvature in the calibration upper comparison. Actual maximizing constraints still need to bound the resulting common profile. For multiple trivalent vertices control the competing endpoint terms on finite strands. For lower correlations bound the quota loss in MJ2 or violate MW4 by using the posterior area and conditional cost of CWA2."
@@ -585333,6 +585338,70 @@
             "path": "plurality-stability/TWO_EXCEPTIONAL_LABELS.md",
             "sha256": "50e8554ba9f37d3a92a21683ba38f3a097aa23b9e4bb1cf5ed07dab82d0a04f4",
             "locator": "TE1, the reference update, two margins, equivariant frame and ordinary transfers"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-COMPACT-STRAND-SELECTION",
+        "title": "Diameter of compact selections of whole jump strands",
+        "kind": "claim",
+        "scope": "At a balanced planar Gaussian three-cell maximizer, 0 < r < 1, continue each tag through four-valent vertices. For a finite nonempty compact selection of whole strands including all incidences at every selected trivalent vertex in a disk of radius R about zero, diameter at most D sqrt((1-r^2)/r) implies 3 exp(-D^2/2-beta R^2) <= 4r/exp(1) with beta=(1-r)/(2(1+r)). Other strands may touch the selection.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_TRIVALENT_SEPARATION.md",
+            "sha256": "848706ca2268d72d7d344e2b3cfca2337ca6939c3604c2ae5e089dd5289bb51c",
+            "locator": "TVS3, signed integer potentials and stability on compact strand selections"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_GLOBAL_OBSTRUCTIONS.md",
+            "sha256": "275e05e2ba083cd9302a6920bbae4d6aa3143ecbd193d8b7d4550c8c569eb462",
+            "locator": "G20 and the continuation of each pair curve through two-sided cusps"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_JUNCTION_ARCLENGTH.md",
+            "sha256": "fc6cbb8820e2de9c7b23f4eba1b893d7c9b5b24b3869a1881d79ec9620e8bce7",
+            "locator": "JA2–JA10, paired arms, return costs and projected gradients"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-TRIVALENT-CLUSTER-SEPARATION",
+        "title": "Separated trivalent vertices at a high-correlation right contact",
+        "kind": "claim",
+        "scope": "For a balanced planar Gaussian three-cell maximizer with 0 < 1-r <= 5*10^(-6), a trivalent cluster in the closed disk of radius 19 with diameter <= .001b and all departing strands of length >= 25b is a singleton with the directional bound TVS1, b=sqrt((1-r^2)/r). For 8.82*10^(-16) <= 1-r <= 5*10^(-6), any nonsimplex maximizer satisfying the contact slope bound must have two trivalent vertices in the open disk of radius 19 separated by more than .001b, regardless of four-valent contacts.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_TRIVALENT_SEPARATION.md",
+            "sha256": "848706ca2268d72d7d344e2b3cfca2337ca6939c3604c2ae5e089dd5289bb51c",
+            "locator": "TVS1–TVS2, continuation of the two-arm comparison, short returns and parity"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_JUNCTION_ARCLENGTH.md",
+            "sha256": "fc6cbb8820e2de9c7b23f4eba1b893d7c9b5b24b3869a1881d79ec9620e8bce7",
+            "locator": "JA2–JA10, paired arms, return costs and projected gradients"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_CURVATURE_SHORT_INTERFACE_EXCLUSION.md",
+            "sha256": "81758947885706db87c9d229dc77456dda54dc2efc0a1c7d9ce6cbd93aad4ed6",
+            "locator": "KC1 and KC6–KC7, the one-tag curvature bound and mean chord estimate"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_MIDPOINT_CYCLES.md",
+            "sha256": "2379b9aeb41d696a351a79f8d14d553dc6abaf168b9d8e635d1c7ee65a935b0b",
+            "locator": "MCL1 and MCL3, continuation through cusps and the finite disk"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_junction_arclength.py",
+            "sha256": "a62310bbf2a24eb297e7c96d29d44c21f4936bee57c85762b7d1b57d0494839c",
+            "locator": "Inherited JA5 and JA8 scalar bounds only. Internal replay with .venv/bin/python -B research/plurality-stability/check_three_cell_junction_arclength.py. No independent review."
           }
         ]
       }
@@ -900478,6 +900547,40 @@
           "path": "plurality-stability/TWO_EXCEPTIONAL_LABELS.md",
           "sha256": "50e8554ba9f37d3a92a21683ba38f3a097aa23b9e4bb1cf5ed07dab82d0a04f4",
           "locator": "TE1, the reference update, two margins, equivariant frame and ordinary transfers"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-COMPACT-STRAND-SELECTION",
+        "premises": [
+          "PIS-THREE-CELL-MAXIMIZER-REGULAR-TRIPLE-STRUCTURE",
+          "PIS-THREE-CELL-MAXIMIZER-EXTRINSIC-GAP-AND-FLUX",
+          "PIS-THREE-CELL-CONNECTED-WINNER-INTERFACE-TOPOLOGY"
+        ],
+        "conclusion": "PIS-THREE-CELL-COMPACT-STRAND-SELECTION",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_TRIVALENT_SEPARATION.md",
+          "sha256": "848706ca2268d72d7d344e2b3cfca2337ca6939c3604c2ae5e089dd5289bb51c",
+          "locator": "TVS3, signed integer potentials and stability on compact strand selections"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-TRIVALENT-CLUSTER-SEPARATION",
+        "premises": [
+          "PIS-THREE-CELL-COMPACT-STRAND-SELECTION",
+          "PIS-THREE-CELL-FINITE-DISK-TRIVALENT-OBSTRUCTION",
+          "PIS-THREE-CELL-JUNCTION-ARM-STABILITY",
+          "PIS-THREE-CELL-JUNCTION-CLUSTER-ALTERNATIVE",
+          "PIS-THREE-CELL-CURVATURE-BINARY-LOOP-EXCLUSION"
+        ],
+        "conclusion": "PIS-THREE-CELL-TRIVALENT-CLUSTER-SEPARATION",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_TRIVALENT_SEPARATION.md",
+          "sha256": "848706ca2268d72d7d344e2b3cfca2337ca6939c3604c2ae5e089dd5289bb51c",
+          "locator": "TVS1–TVS2, continuation of the two-arm comparison, short returns and parity"
         },
         "dependency_coverage": "partial"
       }
@@ -1452622,6 +1452725,30 @@
           ],
           "statements": [],
           "explanation": "TE1 compares simultaneous ties throughout the moving transition window under ordinary pair symmetry. The fixed-correlation all-label theorem is context only."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_TRIVALENT_SEPARATION.md",
+          "sha256": "848706ca2268d72d7d344e2b3cfca2337ca6939c3604c2ae5e089dd5289bb51c",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-COMPACT-STRAND-SELECTION",
+            "PIS-THREE-CELL-TRIVALENT-CLUSTER-SEPARATION"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-CONNECTED-WINNER-INTERFACE-TOPOLOGY",
+            "PIS-THREE-CELL-CURVATURE-BINARY-LOOP-EXCLUSION",
+            "PIS-THREE-CELL-FINITE-DISK-TRIVALENT-OBSTRUCTION",
+            "PIS-THREE-CELL-JUNCTION-ARM-STABILITY",
+            "PIS-THREE-CELL-JUNCTION-CLUSTER-ALTERNATIVE",
+            "PIS-THREE-CELL-MAXIMIZER-EXTRINSIC-GAP-AND-FLUX",
+            "PIS-THREE-CELL-MAXIMIZER-REGULAR-TRIPLE-STRUCTURE"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-CONSTRAINED-ADAPTIVE-SLOPE",
+            "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED"
+          ],
+          "statements": [],
+          "explanation": "TVS1–TVS3 separate trivalent vertices using signed jumps, even with arbitrary four-valent contacts. Multiple separated stars and chains of short connections remain open."
         }
       ]
     },
