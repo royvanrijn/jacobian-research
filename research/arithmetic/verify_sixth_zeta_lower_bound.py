@@ -177,8 +177,11 @@ def determinant(a, b, c):
             + a[2]*(b[0]*c[1]-b[1]*c[0]))
 
 
-def triangulate(region, reverse):
-    columns = [inequalities(p, region) for p in (ORIGIN, *UNIT)]
+def triangulate(region, reverse, clip=False):
+    def tests_at(p):
+        return inequalities(p, region) + ([1-6*p[0]] if clip else [])
+
+    columns = [tests_at(p) for p in (ORIGIN, *UNIT)]
     planes = [(a-d, b-d, c-d, -d) for d, a, b, c in zip(*columns)]
     vertices = {}
     for rows in combinations(planes, 3):
@@ -187,10 +190,14 @@ def triangulate(region, reverse):
         if div:
             v = tuple(Q(d, div) for d in (determinant(t,y,z), determinant(x,t,z),
                                           determinant(x,y,t)))
-            tests = inequalities(v, region)
+            tests = tests_at(v)
             if min(tests) >= 0:
                 vertices[v] = tests
     order = sorted(vertices, reverse=reverse)
+    if clip and not any(determinant(*(tuple(x-y for x, y in zip(v, order[0]))
+                                     for v in triple))
+                        for triple in combinations(order[1:], 3)):
+        return  # Empty or lower-dimensional intersection.
     if region == 'patch':
         assert len(order) == 8
         for x, y, z in order:
@@ -213,7 +220,7 @@ def triangulate(region, reverse):
                     yield denom, jac, pts
 
 
-def integrator(poly):
+def integrator(poly, clip=False):
     # h[t] = [u^t] prod_vertices (1-v.u)^(-1). Store predecessor
     # indices once. Index -1 addresses a permanently zero sentinel.
     indices = [p for n in range(max(map(sum, poly))+1) for a in partitions(n)
@@ -225,14 +232,14 @@ def integrator(poly):
 
     def integral(region, reverse):
         sums = defaultdict(int)
-        for d, jac, points in triangulate(region, reverse):
+        for d, jac, points in triangulate(region, reverse, clip):
             h = [1] + [0]*len(indices)
             for x, y, z in points:
                 for i, a, b, c in prev:
                     h[i] += x*h[a] + y*h[b] + z*h[c]
             for i, n, val in coeff:
                 sums[d, n] += jac*h[i]*val
-        assert sums
+        assert sums or clip
         return sum(Q(v, d**(n+3)*factorial(n+3)) for (d, n), v in sums.items())
     return integral
 
@@ -290,6 +297,68 @@ def loss_slope():
     return slope
 
 
+def trace_floor(den, block):
+    # Extract the four powers S^(2i) of the scaled trace S=4r-6.
+    c, basis, matrix = block
+    assert c == 0 and all(sum(a) % 2 == 0 for a in basis)
+    m = [[107992, -193764, 84008, -10821],
+         [-193764, 419194, -203084, 29953],
+         [84008, -203084, 104611, -16195],
+         [-10821, 29953, -16195, 2661]]
+    assert list(map(list, zip(*m))) == m
+    positive([row[:i+1] for i, row in enumerate(m)])
+    # Under triple symmetrization the multinomial weights combine by orbit.
+    def weight(a):
+        return len(set(permutations(a))) * factorial(sum(a)) // multifac(a)
+
+    def removed(a, b):
+        i, j = sum(a)//2, sum(b)//2
+        return weight(a)*weight(b)*m[i][j] if max(i, j) < 4 else 0
+
+    scale = 10**11
+    positive([[scale*z-den*removed(basis[i], basis[j]) for j, z in enumerate(row)]
+              for i, row in enumerate(matrix)])
+    # Bernstein coefficients of v(t)' m v(t), v=(1,t,t²,t³), t=S².
+    coeff = Counter()
+    for i, j in product(range(4), repeat=2):
+        coeff[i+j] += m[i][j]
+    floor = Q(11, 10**8)
+    for a in range(8):
+        # t=(a+u)/2 with 0<=u<=1. First expand in powers of u.
+        powers = [sum(Q(coeff[k]*comb(k,r)*a**(k-r), 2**k) for k in range(r,7))
+                  for r in range(7)]
+        for j in range(7):
+            assert sum(powers[r]*Q(comb(j,r), comb(6,r)) for r in range(j+1)) > scale*floor
+    return floor
+
+
+def corner_pairing(reverse):
+    # In P=4p-2 the products below equal 13824 H and 128 h_1.
+    zy = (0, 0, -1, 1)
+    gap = (4, 3, 0, 0)
+    mark = [zy, gap, gap, (-8, -12, -15, -15)]
+    target = [zy, (0, -1, 1, 0), (0, -1, 0, 1)]
+
+    def moment(forms, denominator):
+        poly = Counter({ORIGIN: 1})
+        for row in forms:
+            out = Counter()
+            for a, value in poly.items():
+                for b, k in zip((ORIGIN, *UNIT), row):
+                    if k:
+                        out[add(a,b)] += value*k
+            poly = out
+        integrate = integrator({a: z*multifac(a) for a, z in poly.items()}, clip=True)
+        pieces = [integrate(i, reverse) for i in range(5)]
+        assert all(pieces)  # All five cells have positive volume after clipping.
+        return Q(factorial(9), 64*denominator)*sum(pieces)
+
+    j = moment(mark+target, 13824*128)
+    n = moment(mark+mark, 13824**2)
+    assert j > 0 and n > 0
+    return j, n
+
+
 def main():
     if not __debug__:
         raise RuntimeError("Run without -O")
@@ -315,6 +384,14 @@ def main():
     digest = sha256(str(value).encode()).hexdigest()
     print("Value digest", digest)
     assert digest == EXPECTED and FLOOR < value*10**19 < FLOOR+1
+
+    floor = trace_floor(den, blocks[0])
+    j, n = corner_pairing(reverse)
+    extra = 2*floor*j*j/n
+    assert 22401347855 < extra*10**19 < 22401347856
+    for name, val in [('J', j), ('N', n), ('corner gain', extra), ('improved bound', value+extra)]:
+        whole, frac = divmod(int(val*10**19), 10**19)
+        print(name, f'{whole}.{frac:019d}', *([val] if '--exact' in sys.argv else []))
 
 
 if __name__ == '__main__':

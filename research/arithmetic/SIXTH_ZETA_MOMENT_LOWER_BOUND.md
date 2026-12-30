@@ -15,7 +15,9 @@ This improves the degree-17 value in [Wang v2, Lemma 7.2](sources/wang-sixth-mom
 by about \(0.00046256\). It uses the same arithmetic region.
 The certificate is an internal computational proof with an imported
 analytic theorem. Neither independent review nor priority is claimed.
-The limit \(42\) remains open.
+The [five-slot calculation in §6](#6-a-numerical-gain-from-permuting-five-slots)
+raises the bound to \(41.8019420766351201041\) with the same
+matrices. The limit \(42\) remains open.
 
 The [central-region analysis](SIXTH_ZETA_MOMENT_CENTRAL_REGION.md)
 bounds every value of Wang v2 (9) by \(42-6\pi/715\). It also gives
@@ -26,7 +28,9 @@ There is a separate arithmetic opportunity. On a small part of the
 fifth cell the remaining barrier in the marked test is \(AD=\sqrt T\).
 Section 3 specifies the shifted sums for the full pairing and §4
 reduces **strict further improvement** to a one-sided estimate for
-one real weight and zero spectral shifts. Those estimates remain open.
+one real weight and zero spectral shifts. The
+[spread-face estimate](SIXTH_ZETA_MOMENT_FOURIER_ENERGY.md#9-a-nonzero-pairing-at-zero-shift)
+proves that one-sided inequality. The full shifted row remains open.
 
 ## 1. Exact lower bound
 
@@ -544,8 +548,11 @@ The stronger (7) would remove the full patch and its reflection by
 Wang §8 and give the computable integral in §1. This comparison
 holds with the matrices fixed, independently of further algebraic
 optimization. The weaker (10) uses \(b_0=d_3\) and allows a signed
-error of the same order as the main term. Both are **open**. No
-necessity or global minimality is asserted.
+error of the same order as the main term. By
+[SpreadPairing](SIXTH_ZETA_MOMENT_FOURIER_ENERGY.md#9-a-nonzero-pairing-at-zero-shift),
+(10) holds for a fixed thin nonnegative mark in (3) with \(c=1/2\).
+This uses the imported RH theorem and a weighted shifted moment
+estimate. The stronger (7) remains open.
 
 ## 5. Relation to the November remainder
 
@@ -577,8 +584,139 @@ Thus the signed summation and shift localization carry over. Even
 at zero shift parameters SM.15 does not furnish a localized estimate
 with this new second coefficient or its polar functional. A single
 signed sum does not control its reweightings by termwise comparison.
-The next arithmetic task can be restricted to (10), in particular
-to controlling the **negative real part** after pooling the marked
-moduli, numerators and scales just past \(AD=\sqrt T\). Neither
-that estimate nor the finite certificate supplies the upper bound
-needed for the full asymptotic.
+The estimate (10) for one direction does not control (7) for all
+marks or the upper bound needed for the full asymptotic.
+
+## 6. A numerical gain from permuting five slots
+
+**Theorem FiveSlotGain.**
+With the exact certificate \(C=C_{19}\)
+of §1, the permutation and projection estimates of Wang v2 give
+\[
+  \liminf R(T)\ \ge\ C+2\lambda J^2/N
+       \ >\ 41.8019420766351201041,\qquad
+                  \lambda=11/10^8 .                            \tag{12}
+\]
+Here \(J,N\) are the integrals in (14) below. This argument uses
+no shifted upper bound. It fixes one of the six slots and averages
+the other five. The resulting signed test has zero mixed defect
+with the constant and a nonzero model pairing **on the residual
+region**. It uses parts of all five cells. The separate
+[spread-face result](SIXTH_ZETA_MOMENT_FOURIER_ENERGY.md#9-a-nonzero-pairing-at-zero-shift)
+provides nonnegative compact tests entirely in cell five.
+
+### An exact cancellation at zero shift
+
+Use \(B_T\) as in §4 and write the six slots as \((u,1-v)\).
+Take a real smooth \(\ell\) compact in \((1/12,1/6)\) and put
+\[
+ f(u)=G_3(u)\ell(u_1)(6+3u_1-5r),\qquad r=\sum u_i,\qquad
+ f^*(u)=f(1-u).
+\]
+In \(K_T(f,G_3)\) fix \(u_1=t\) and average the five other slots.
+With the common plateau, \(u_2+u_3\) is replaced by two fifths
+of the remaining sum. Thus the factor \(6+3t-5r\) becomes
+\(-2(\sum_{i=1}^6 s_i-3)\) for slots \(s\). By Wang (2),
+\[
+ K_T(f,G_3)=o(1),\qquad
+ K_T(f,f)=K_T(f,f^*)+o(1)=o(1).                                \tag{13}
+\]
+For the self-pairing there are slots below \(1/6\) and above
+\(5/6\), violating Wang (6). In the cross term two slots are
+below \(1/6\), forcing every other slot below \(2/3\), impossible
+at total 3. Reflection gives the remaining equalities.
+
+Compute the residual profile as \(\ell\) increases smoothly to the
+indicator of the interval. For \(p=(x,y,z)\in E_*\) a contribution
+requires \(x<1/6\). Then \(r\le3x+1<3/2\) by the spread bound,
+\(x\ge1/12\) by \(3x+r\ge3/2\), and \(y>1/2-x>1/6\)
+since \(k>1/2\). For \(x<t<y\), \(u_1=t\), the integral of
+\(\kappa(p;u)\) in \(u_2\) is \((t-x)(z-y)\). Indeed the kernel
+is the length in \(v\in[y,z]\) with
+\(x\le t+u_2-v\le t\). The lower endpoint in Wang §2.1 reduces
+to \(\max(y,u_2)\). Equivalently \(v+x-t\le u_2\le v\),
+which also keeps \(u_3\) in the cube. Integrate first in \(u_2\).
+Consequently \(h_f\) on \(E_*\) tends in \(L^2\) by dominated
+convergence to
+\[
+ \begin{split}
+ H(p)&=(z-y)(1/6-x)_+^2\left((6+3x-5r)/2+1/6-x\right),\\
+ J&=9!\int_{E_*} h_1 H,\qquad N=9!\int_{E_*} H^2.
+ \end{split}                                                    \tag{14}
+\]
+The two residual profiles \(h_f,h_{f^*}\) are disjoint by trace
+and related by chamber reflection. Apply positivity to
+\(G_3-(J/N)(f+f^*)\) with each smooth cutoff fixed.
+By (13), taking the height lower limit **before** the cutoff limit
+gives
+\[
+                    \liminf B_T(G_3,G_3)\ge 2J^2/N .           \tag{15}
+\]
+There is no assertion about substituting a discontinuous symbol
+in a finite-height estimate.
+
+### Giving the constant row a verified weight
+
+Let \(S=4r-6\), \(v=(1,S^2,S^4,S^6)^\top\). In the basis of
+\(A_{00}\) let \(F_{\alpha i}\) be zero unless \(|\alpha|=2i\),
+\(0\le i\le3\), and otherwise equal to
+\(\#\operatorname{Orb}(\alpha)(2i)!/\prod\alpha_j!\).
+Thus \(F^\top v_{00}\) equals \(v\) after symmetrization in the
+three slots, which changes neither cubic, profile nor defect.
+Use the integer matrix
+\[
+ M=\begin{pmatrix}
+ 107992&-193764&84008&-10821\\
+ -193764&419194&-203084&29953\\
+ 84008&-203084&104611&-16195\\
+ -10821&29953&-16195&2661
+ \end{pmatrix}.
+\]
+The checker verifies
+\[
+ M>0,\quad A_{00}-10^{-11}FMF^\top>0,\qquad
+               P(S)=10^{-11}v^\top Mv>\lambda\quad(|S|\le2).
+\]
+In the sum of residual diagonals in Wang's proof, the extracted
+block contributes \(B_T(G_3,P(S)G_3)+o(1)\). This follows by the
+trace relation on the physical defect and preservation of trace
+by the profile. Its lower limit is at least \(\lambda\) times
+(15). Use a smooth square root of \(P-\lambda\) near \([-2,2]\),
+extend smoothly with a cutoff and use positivity. The extension
+is irrelevant by Wang (6) and \(1\le r\le2\) on \(E_*\).
+Every remaining row keeps its original inequality. The full
+permutation identity and cost \(42-C\) are unchanged, so (15)
+gives (12) locally and Wang §3 gives it globally.
+
+The remainder is positive definite. One may therefore apply the
+two reflected spread tests to its rows as in
+[(F33)–(F34)](SIXTH_ZETA_MOMENT_FOURIER_ENERGY.md#what-the-permutations-recover).
+This yields a further strict gain with the additional inputs of
+that proof. No part of this further gain is included in the decimal
+in (12).
+
+### Exact calculation
+
+Both commands in §1 also verify the new inequalities. The search
+rounded \(0.9\cdot10^{11}(F^\top A_{00}^{-1}F)^{-1}\) entrywise
+after numerical solution. Only the displayed integers enter the
+proof. The same integer positivity test as in §1 applies to \(M\)
+and to the cleared remainder. In \(t=S^2\) the polynomial has degree
+six. On each \(t=(a+u)/2,\ a=0,\ldots,7,\ 0\le u\le1\), convert
+its power coefficients \(p_r\) in \(u\) to Bernstein coefficients
+\(\sum_{r\le j}p_r\binom jr/\binom6r\). All exceed \(\lambda\),
+so their convex combination does too.
+
+For (14) clip each of the five lower cells by \(6x\le1\) and use
+the two vertex orders of §1. In \(P_i=4p_i-2\),
+\[
+ 13824 H=(P_3-P_2)(4+3P_1)^2(-8-12P_1-15P_2-15P_3)
+\]
+on the clipped cells. Integrate this product against \(128h_1\)
+and against itself, restoring the denominators, \(9!\) and the
+Jacobian \(1/64\). Both orders give
+\(J=0.0000580534917237590\ldots,\ N=0.0000003309826458147\ldots\)
+and \(22401347855<10^{19}(2\lambda J^2/N)<22401347856\).
+Together with §1 this proves the displayed strict decimal bound.
+These are internal rational checks of the finite part only.
+\(\square\)

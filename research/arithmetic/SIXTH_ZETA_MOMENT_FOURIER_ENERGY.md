@@ -26,9 +26,15 @@ of a reduced fraction.
   to zero. The physical central cubic recovers its entire predicted
   mass **after** the known projection. This also gives a strictly
   positive average gain for shifted zeta products arbitrarily close
-  to zero shift. The box is outside the middle third. Neither the
-  unshifted pairing nor an improvement of the
-  [numerical lower bound](SIXTH_ZETA_MOMENT_LOWER_BOUND.md) follows.
+  to zero shift. The pointwise pairing on (F22) remains open.
+* [Section 9](#9-a-nonzero-pairing-at-zero-shift) gives a positive
+  **zero-shift** pairing on two other fifth-cell boxes, including
+  one with overlapping fractions. It uses a weighted shifted upper
+  bound under the imported RH theorem. The integrated gain has order
+  \(\delta^3\) and the two reflected directions add. Section 10 gives
+  a separate regrouping on bounded-moment subsequences without RH.
+  The [numerical lower bound](SIXTH_ZETA_MOMENT_LOWER_BOUND.md#6-a-numerical-gain-from-permuting-five-slots)
+  uses a different permutation identity.
 
 ## 1. The moving Fourier square
 
@@ -872,7 +878,7 @@ and use the centered rows of §7. On each selected scale and window,
 with any fixed old projection from §2,
 \[
  \begin{split}
- \sum_{h\ne h'}\langle R_h,R_{h'}\rangle_T&=o(1),\
+ \sum_{h\ne h'}\langle R_h,R_{h'}\rangle_T&=o(1),\\
  \|C_T\|_T^2,\quad \|(1-\Pi_T)Y\|_T^2,\quad
  g_T(C_T,Y)&\ \longrightarrow\ J=\int_{\mathcal B}\psi^2>0 .
  \end{split}                                                     \tag{F23}
@@ -1075,7 +1081,7 @@ convention gives
 The rapid transform decay and uniform polynomial bound would give
 zero. This contradiction proves the assertion. \(\square\)
 
-**Remaining gap.** At the single point \(\alpha=0\) the pairing is
+**Remaining gap on (F22).** At the single point \(\alpha=0\) the pairing is
 with \(\zeta^3\). The identity theorem gives no pointwise lower
 bound there. For example, take \(p\) in (F22) and the other triple
 near \((r/3,r/3,r/3)\) at the same trace. Every pair of the resulting
@@ -1086,7 +1092,379 @@ the self-pairing on (C10). The deletion of that third remains
 compatible with (F24). The full comparison (F16), the lower
 constant 42 and the matching upper bound remain open.
 
-## 9. Exact checks
+## 9. A nonzero pairing at zero shift
+
+Write \(q=1/2+x-z\). On the side \(q<0\), Wang's support theorem
+gives the entire mixed row. Compare a thin test just inside with
+its mirror just outside. The Fourier variable dual to \(q\) moves
+two shifts in opposite directions. **Nine** pairs of shifts separate.
+Decay of order \(9/2\) pays for all three derivatives in \(V\)
+and leaves an integrable power. This supplies the additional
+arithmetic input beyond (F27).
+
+Write \(J_\psi=\int_\Omega h_1\psi,\ N_\psi=\int_\Omega\psi^2\).
+Use nonzero nonnegative smooth bumps compact in the indicated open
+intervals or rectangles. Take \(\rho\) on \((1,2)\) and fix
+\(0<\epsilon<.0005\) before the height limit.
+
+* In [box (3)](SIXTH_ZETA_MOMENT_LOWER_BOUND.md#2-which-boundary-is-active)
+  take \(b=b(k,x)\) on \((121/192,.631)\times(.145,.146)\).
+  Put \(\psi_+=b(k,x)\rho(q/\epsilon)\) and \(d=1\).
+* For a box with overlapping fractions take \(b=b(x)\) on
+  \((.244,.246)\) and \(\nu\) on \((-1/4,1/4)\). Put
+  \[
+    \psi_+=b(x)\nu((y-1/2)/\epsilon)\rho(q/\epsilon),\qquad d=2 .
+                                                               \tag{F28}
+  \]
+  Here \(1<r<3/2,\ k>121/192,\ 3x+r>3/2,\ 3z+r<9/2,\ z-x<1/2\)
+  and \(k-z>3\epsilon/4\). Even the smallest coordinatewise
+  reflected trace is \(x+\min(y,1-y)+1-z>1+3\epsilon/4\).
+
+Both boxes survive Wang's Proposition 6.1 and A.7. They are distinct
+from (F22). In both, \(J_{\psi_+},N_{\psi_+}\asymp\epsilon^d\)
+by a unit-Jacobian change of variables and strict ordering at the
+face. For every pair of points in the same box the two crossed
+lengths of (F24) are below \(.504\).
+
+**Theorem SpreadPairing.**
+For either family, on every selected scale and window, and for
+any fixed real smooth compact symbol \(g\),
+\[
+ \limsup_n\left|
+ \Re\langle P_{V\psi_+},P_g\rangle_T-\int_\Omega\psi_+ h_g
+ \right|\ll_{b,\rho,\nu,g}\epsilon^{d+1/2}.                    \tag{F29}
+\]
+The constant is independent of the scale and window. In particular
+one can fix a single width and test throughout so that
+\[
+  \liminf_n\Re B_T(0)\ge J_{\psi_+}/2>0,\qquad
+  \liminf_n \int_{[-\delta,\delta]^3}|B_T(\alpha)|^2\,d\alpha
+            \ \ge\ (2\delta)^3 J_{\psi_+}^2/16                 \tag{F30}
+\]
+for all sufficiently small fixed \(\delta>0\). Here \(B_T\) is the
+analytic family of §8 with \(C_T=P_{V\psi_+}\). The second integral
+has order \(\delta^3\), or order one after division by volume.
+On (3) this proves [(10)](SIXTH_ZETA_MOMENT_LOWER_BOUND.md#4-a-single-real-inequality-suffices-for-a-strict-gain)
+with \(c=1/2\).
+
+### The arithmetic estimate and its window dependence
+
+We use RH for the Riemann zeta function via the repository's imported
+[Dedekind ERH, Theorem 1.1, p. 1, specialized to the rational field](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf).
+This is an external theorem input with no local formal replay.
+The [numerical improvement in the lower-bound proof](SIXTH_ZETA_MOMENT_LOWER_BOUND.md#6-a-numerical-gain-from-permuting-five-slots)
+does not use this input.
+
+**Lemma WindowCorrelation.**
+For each fixed \(a\in\mathbb R^6\),
+with \([t]=1+|t|\),
+\[
+ \limsup_{T\to\infty}
+ \frac{\int\Phi(t/T)\prod_{j=1}^6|\zeta(1/2+i(t-a_j/L))|\,dt}
+      {T I_\Phi L^9}
+ \ll \prod_{i<j}[a_i-a_j]^{-1/2}.                             \tag{F31}
+\]
+The constant is absolute. The onset may depend on \(a,\Phi\).
+
+**Proof.** [Curran v2, Theorem 1.1 and §§2–4](sources/curran-correlations-2303.10123v2.pdf)
+give the unweighted comparison under RH with six exponents
+\(\beta_j=1/2\), shifts \(-a_j/L\) of size at most \(T/2\), and
+factors \(|\zeta(1+1/L+i(a_i-a_j)/L)|^{1/2}\).
+Bounding the window by its supremum would lose uniformity in (F31).
+Here is the weighted argument, combining the shifts before truncation.
+
+Put \(l=\log L,\ c_j=2^{j-1}/l^2,\ X_j=T^{c_j},\ X_0=1\),
+and stop at the largest \(J\) with \(c_J\le c_*\) for a sufficiently
+small absolute \(c_*>0\). Write \(A_m=\sum_i m^{ia_i/L}\).
+For \(j\le s\le J\) put
+\[
+ D_{j,s}=\sum_{X_{j-1}<p\le X_j}
+ \frac{A_p}{2p^{1/2+it+1/\log X_s}}\frac{\log(X_s/p)}{\log X_s}
+   +1_{j=1}\sum_{p\le L}\frac{A_{p^2}}{4p^{1+2it}} .
+\]
+[Harper v1, Proposition 1, p. 5 and Theorem 1, p. 1](sources/harper-sharp-1305.4618v1.pdf)
+are used under the same RH input. All translated heights on the
+window are in \([T,2T]\) eventually, and \(L^2<X_s<T^2\).
+Summing Proposition 1 gives
+\[
+ \prod_i|\zeta(1/2+i(t-a_i/L))|
+ \ll e^{6/c_s}\left|\exp\Big(\sum_{j\le s}D_{j,s}\Big)\right|^2 .
+\]
+Call \(j\) bad if some \(|D_{j,s}|>K_j=c_j^{-3/4}\).
+When there is no bad index use \(s=J\). When the first bad index
+is \(j>1\) use \(s=j-1\) and multiply the bound by
+\(\sum_{m=j}^J |D_{j,m}/K_j|^{2r_j}\), \(r_j=\lfloor1/(10c_j)\rfloor\).
+On blocks \(i\le s\) replace \(\exp(D_{i,s})\) by its Taylor
+polynomial through \(\lceil10K_i\rceil\). For \(|D|\le K\) the
+tail is at most \(2(e/10)^{10K}\), whereas \(|e^D|\ge e^{-K}\).
+The resulting relative factors have bounded product since the
+\(K_i\) grow geometrically backwards.
+
+Extend these squares over the whole window. Each polynomial has
+length at most \(T^{22\sum c_i^{1/4}+1/10}<T^{3/4}\) on taking
+\(c_*\) small. Its integral in mean square divided by \(T I_\Phi\)
+is \((1+o_\Phi(1))\sum|a_n|^2\) for coefficients of \(n^{-it}\),
+uniformly in the coefficients. Indeed the off-diagonal matrix has
+row sums \(o_\Phi(1)\) by rapid Fourier decay and
+\(T|\log(n/m)|\ge T^{1/4}|n-m|\). The diagonal factors across
+disjoint prime blocks. For the Taylor factors, take absolute values
+before extracting coefficients and drop the degree cut. At \(p\)
+the bound is \(|A_p|/(2\sqrt p)\), and at \(p^h,\ h\ge2\) it is
+\(p^{-h/2}[z^h]\exp(3z+3z^2/2)\). The latter squares sum to
+\(O(p^{-2})\). Thus the product of these diagonals is
+\[
+ \ll\exp\left(\sum_{p\le T}\frac{|A_p|^2}{4p}\right)
+ \ll L^{6/4}\prod_{i<j}|\zeta(1+1/L+i(a_i-a_j)/L)|^{1/2}.
+\]
+The last comparison follows by the Euler product. Replacing \(1/p\)
+up to \(T\) by \(p^{-1-1/L}\) on all primes costs \(O(1)\) by
+partial summation with the prime number theorem, and higher powers
+cost \(O(1)\). For fixed \(a\), the Laurent expansion gives the
+factor in (F31) after division by \(L^9\), since \(6/4+15/2=9\).
+
+For the extra bad block the diagonal costs at most
+\(r_j!(C/K_j^2)^{r_j}\) by the multinomial formula and the bounded
+sum of \(1/p\) in that block (\(c_j/c_{j-1}=2\)).
+Even multiplied by \((J-j+1)e^{12/c_j}\) this sums to \(O(1)\).
+Indeed \(r_j/K_j^2\le\sqrt{c_j}/10\), so the exponential is
+absorbed with a factor \(\exp(-1/c_j)\) to spare for small \(c_*\).
+On the good set \(c_J>c_*/2\).
+
+Finally the square-prime part is \(O(l)\) and \(K_1=l^{3/2}\).
+For each first-block prime sum take the \(2r\)-th moment with
+\(r=\lfloor c l^2\rfloor\) and small fixed \(c>0\). Its \(r\)-th
+power has length \(\le T^c\). On \([T,2T]\) its mean square is
+\(\ll r!(Cl)^r\) by the same diagonal estimate with a fixed smooth
+majorant. The measure where the first block is bad is therefore
+\(\ll JT(4Cr l/K_1^2)^r\ll T\exp(-c' l^2)\).
+By Hölder and Harper's Theorem 1 with \(k=6\), the integral of the
+square of the original product on the window support is
+\(O(TL^{36})\). Cauchy–Schwarz discards this bad set even after
+the fixed factor \(\|\Phi\|_\infty/I_\Phi\). This proves (F31).
+\(\square\)
+
+### Crossing the spread face
+
+**Proof of (F29).** Replace \(\rho(q/\epsilon)\) by
+\(\rho(-q/\epsilon)\) to form \(\psi_-\). Both supports stay in
+\(\Omega\). For the minus sign \(z-x>1/2\), so Wang (3) and (6)
+give
+\[
+  \Re\langle P_{V\psi_-},P_g\rangle_T=\int\psi_-h_g+o(1).
+\]
+The two model integrals differ by \(O_g(\epsilon^{d+1})\).
+Change \(q\) to \(-q\) with the other two coordinates fixed and
+use smoothness of \(h_g\) on this compact patch. This follows, for
+example, from the alternant formula and Fourier inversion, with
+divided differences at coincident shifts.
+
+For the physical difference set \(f=V(\psi_+-\psi_-)\).
+Wang §5.3 in normalized norm and (F31) bound
+\(\limsup_n|\langle P_f,P_g\rangle_T|\) by a constant times
+\[
+  \int_{\mathbb R^6}|\widehat f(a')\widehat g(a'')|
+                  \prod_{i<j}[a_i-a_j]^{-1/2}\,da,\qquad
+                  a=(a',a'').                                 \tag{F32}
+\]
+Indeed the phase in the two products cancels and Hardy's functions
+are real. Pass the limsup through the integral at **fixed** width
+using the polynomial majorant of Wang §5.1 and Schwartz decay.
+Only the majorant for this passage may depend on the window.
+The three derivatives in \(V\) supply exactly
+\(\prod_{1\le i<j\le3}|a_i-a_j|\) in absolute value.
+
+Use a fixed compact plateau in \(x,y,z\) around both supports.
+Before applying \(V\), Fourier invert the thin factors, leaving
+the plateau times \(b\) as a fixed smooth function. Thus the
+frequencies in (F32) are a rapidly decreasing perturbation of
+\[
+             (\tau,\sigma,-\tau,0,0,0),
+\]
+where \(\tau\) is dual to \(q\), and \(\sigma\) dual to \(y-1/2\)
+is absent (zero) for \(d=1\). More precisely the convolution with
+the absolute transforms of the fixed functions costs a bounded
+factor after replacing each difference or derivative factor by
+its bracket at this vector. Indeed
+\([u]/[v]\le [u+v]\le [u][v]\), so the loss is polynomial in the
+perturbation. The thin factors cost at most
+\[
+  C_A\epsilon^d\min(1,\epsilon|\tau|)
+        [\epsilon\tau]^{-A}[\epsilon\sigma]^{-A}
+\]
+for each \(A\), by the zero integral of \(\rho(t)-\rho(-t)\).
+Combining the derivatives and (F31) costs at most
+\[
+ \frac{[2\tau]^{1/2}[\tau-\sigma]^{1/2}[\tau+\sigma]^{1/2}}
+      {[\tau]^3[\sigma]^{3/2}}
+ \ll [\tau]^{-3/2}[\sigma]^{-3/2}
+          +[\tau]^{-5/2}[\sigma]^{-1/2}.
+\]
+This bound includes collisions. In the first term the \(\tau\)
+integral with the minimum costs \(O(\sqrt\epsilon)\), by splitting
+at \(1/\epsilon\), and the \(\sigma\) integral costs \(O(1)\).
+In the second the respective costs are \(O(\epsilon)\) and
+\(O(\epsilon^{-1/2})\) using \(A=2\). For \(d=1\) omit the
+\(\sigma\) integral. This proves (F29). \(\square\)
+
+### Order at zero and the second projection
+
+With \(g=G_3\) the model in (F29) is \(J_{\psi_+}\). Fix
+\(\epsilon\) so the error is at most \(J_{\psi_+}/2\) in limsup.
+For (3) the cubic representative in the
+[marked-pairing proof](SIXTH_ZETA_MOMENT_LOWER_BOUND.md#3-exact-arithmetic-target-for-lemma-21)
+differs by \(o(1)\) in norm, so its zero-shift identity (8) with
+the entire coalesced polar part gives (10). For (F28) the same
+conclusion about the normalized remainder follows from (C8).
+Neither conclusion requires a limit at a fixed positive width.
+
+For a fixed mark the first derivatives of \(B_T\) on the real unit
+box are bounded in limsup independently of the selected scale and
+window. In fact (F32) applies to complex symbols by the same norm
+inversion, and differentiation inserts \(i(u_j-1/2)\) in the
+modulated plateau. The transforms have a common Schwartz majorant
+there. Alternatively use (F32) at each fixed shift and pass from
+finite nets by the locally uniform bounds of §8 on each sequence.
+Consequently on any subsequence with \(B_T(0)\to0\) the integrated
+square would have limsup \(O(\delta^5)\). Conversely a lower bound
+exceeding that order as \(\delta\downarrow0\) forces
+\(\liminf|B_T(0)|>0\). Here the real lower bound above gives
+\(\liminf_n\inf_{|\alpha|_\infty\le\delta}|B_T(\alpha)|
+\ge J_{\psi_+}/4\) for all sufficiently small \(\delta\).
+This proves (F30), with the matching order upper bound by boundedness.
+
+Put \(C_T=P_{V\psi_+}\). By the proof of (F23), its norm squared
+tends to \(N_{\psi_+}\) and its old projection tends to zero.
+Indeed the crossed lengths satisfy (F24), and one could also use
+Wang (6) directly since \(x<1/4\). Thus (F30) holds for the
+integrated gain (F4) with the right side divided by \(N_{\psi_+}\)
+by the comparison in §8. At zero itself
+\[
+ \liminf_n g_T(\zeta^3,C_T)\ge J_{\psi_+}^2/(4N_{\psi_+}).
+\]
+All statements persist with the rotated \(Y\) of (F19) and in
+the stated order of exhaustion.
+
+### What the permutations recover
+
+Write \(\mathcal Q_T(f,g)=K_T(f,g)+9!\int_{E_*} h_fh_g\) for
+Wang's real residual form. For \(\psi=\psi_+\) and
+\(\psi^J=\psi\circ J\), the two cubics with symbols \(V\psi,V\psi^J\)
+have limiting diagonal \(9!N_\psi\) each and zero mixed limit in
+this form. Their traces are separated. Simultaneous reflection and
+permutation in Wang §5 give identical real pairings with \(G_3\)
+up to \(o(1)\). Here the reversal of the three coordinates and
+the three signs from reflection cancel in \(V\). Positivity on
+\(G_3-J_\psi(V\psi+V\psi^J)/(2N_\psi)\) now gives
+\[
+   \liminf_n\mathcal Q_T(G_3,G_3)
+       \ge 2\cdot9!\,J_\psi^2/(4N_\psi).                       \tag{F33}
+\]
+In the constant-row split of (11) this doubles the certified gain
+for that row. The ten groupings describe the same sixfold defect.
+The factor two comes from the two orthogonal tests alone.
+
+In fact the whole certificate contributes to first order. Write
+\(g_i\) for its fixed real polynomial rows with plateau, \(w_i(r)\)
+for the corresponding weight \(1\) or \(4-(4r-6)^2\), and
+\(W=9!\sum_i w_i h_{g_i}^2\). For either family let \(a_\epsilon\)
+be its bump product with \(0\le a_\epsilon\le1\). Then
+\[
+ \liminf R(T)\ \ge\ C_{19}+
+ \int_{\Omega} (2a_\epsilon-a_\epsilon^2)(p)\big(W(p)+W(Jp)\big)\,dp
+ - O(\epsilon^{d+1/2}).                                        \tag{F34}
+\]
+To see this apply the weighted form of Wang (7) to each row minus
+the two cubics with marks \(a_\epsilon h_{g_i}\) and
+\((a_\epsilon\circ J)h_{g_i}\). The mixed terms use (F29) with
+the fixed smooth profile factor absorbed into the plateau and
+\(w_i g_i\) in the other slot. Use reflection for the second
+mark. Multiplication by a trace function commutes with \(V\)
+and moves between slots by Wang (2). The weighted self-pairings
+are the model ones by (6), and the cross term vanishes by trace
+separation. Expand and sum as in Wang Proposition 7.1, then use
+his §3. Both contributions to the integral have order \(\epsilon^d\)
+because the even unweighted block is positive definite and contains
+the constant coordinate. One can thus recover arbitrarily close
+to the full fraction of the cost on these thin boxes and their
+reflections, choosing bump products close to one in rescaled
+volume **before** choosing the width. This does not give the
+fixed full-box integral of (3).
+
+In particular the gain can be combined with the
+[trace extraction in the lower-bound proof](SIXTH_ZETA_MOMENT_LOWER_BOUND.md#6-a-numerical-gain-from-permuting-five-slots)
+by applying (F34)'s row calculation only to the positive definite
+remainder, using its cost in place of \(W\) in the integral.
+The extracted rows receive only their separate numerical gain.
+
+The pairing on the original (F22) remains open. Its spread gap is
+bounded away from zero, so the small error relative to the main
+term in (F29) is unavailable. The middle-third deletion in
+[ShellMoments](SIXTH_ZETA_MOMENT_POSITIVITY.md#2-a-positive-measure-on-each-shell)
+would give the exact mixed model for either new box since the
+marks and their reflections miss that third. These recovered rows
+alone therefore do not determine the middle contribution or prove
+(F16). The lower constant 42 and the asymptotic remain open.
+
+## 10. A regrouping without a shifted upper bound
+
+There is a separate way to pass to zero on the lower face using
+only Wang's estimates. It gives one fixed nonnegative mark for all
+subsequences with a prescribed bound on the local moment, including
+all local lower limits at most 42. The width here may depend on that
+bound. This distinction matters for arbitrary windows.
+
+**Proposition LowerFacePairing.**
+Fix nonzero nonnegative smooth bumps \(\lambda,\mu,\eta\) compact in \((1,2),(-1,1),(.538,.542)\),
+respectively. For small fixed \(\epsilon>0\) put
+\[
+ \psi=\lambda((x-.10)/\epsilon)\mu((y+z-1.10)/\epsilon)\eta(y).
+\]
+On every selected subsequence with
+\(\limsup 9!\|\zeta^3\|_T^2\le M<\infty\),
+\[
+ \limsup|\Re B_T(0)-J_\psi|\ll (1+\sqrt M)\epsilon^{5/2},
+ \qquad J_\psi,N_\psi\asymp\epsilon^2.                          \tag{F35}
+\]
+Indeed \(3x+r-1.5\) lies between \(3\epsilon\) and \(9\epsilon\)
+and all other fifth-cell inequalities hold with room, including
+\(k>.638\). The self-defect vanishes by \(x<1/4\). Thus (F30) and
+(F33) follow here too for sufficiently small width depending on
+\(M\). For the derivative bounds use Wang §5.3 and Hölder with
+the local bound \(M\) after taking the height limit, as in (C6).
+
+**Proof.** Denote the other three slots by \(w=1-v\).
+On (C5), \(x+.5-w_i\ge0\) and their sum is \(3x+r-1.5\).
+Hence all \(w_i=.6+O(\epsilon)\). Insert identical smooth cutoffs
+of \((w_i-.6)/\epsilon\), one on \([-10,10]\), by support.
+In \(V\psi\) the factor \(\partial_3-\partial_2\) differentiates
+only \(\eta\). Expanding the other two factors costs at most
+\(\epsilon^{-2}\) in a bounded number of product terms. Permute
+into triples
+\[
+                   (x,w_1,w_2)\quad\text{and}\quad(y,z,w_3).
+\]
+Write each term after extracting the scalar as \(K_T(a,b)\)
+with the second triple reflected as in Wang (3). Both symbols
+have bounded Fourier \(L^1\) norm by affine scaling, using \(y,y+z\)
+as independent variables. Thus \(\limsup\|P_b\|_T\ll\sqrt M\)
+by Wang §5.3, translation of the window and Hölder as in (C6).
+Also \(\|h_b\|_2=O(1)\).
+
+Now \(K_T(a,a)=o(1)\) since \(x\) and its reflected copy differ
+by more than \(1/2\). On \(E_*\) a shape \(p\) contributing to
+\(h_a\) has \(p_1\le .1+O(\epsilon)\), \(p_3\ge .6-O(\epsilon)\)
+and \(p_3-p_1\le1/2\). Its trace is \(1.3+O(\epsilon)\).
+Thus all three coordinates are within \(O(\epsilon)\) of
+\((.1,.6,.6)\). The kernel satisfies
+\(\kappa(p;u)\le(u_1-p_1)_+\) by Wang §2.1, and its integration
+area on the symbol support is \(O(\epsilon^2)\).
+Consequently \(\|h_a\|_{L^2(E_*)}\ll\epsilon^{9/2}\).
+Apply Cauchy–Schwarz to a subsequential limit of the two-by-two
+positive form \(\mathcal Q_T\), and also to its model term on \(E_*\).
+This gives \(\limsup |K_T(a,b)|\ll(1+\sqrt M)\epsilon^{9/2}\).
+Restoring \(\epsilon^{-2}\) proves (F35). \(\square\)
+
+## 11. Exact checks
 
 From the repository root run
 `python3 -I -B -S research/arithmetic/check_sixth_numerators.py`
