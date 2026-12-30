@@ -4,7 +4,10 @@ Assume the [preferred quotient hypotheses](WATSON_ENDPOINTS.md) with
 positive Watson rank and zero integer Watson Euler polynomial. Suppose
 \(N=16\) in the [Floer filling formula](FILLING_TRIANGLES.md) and both
 components of the straight link are unknots. These conditions hold
-at Watson ranks 16 and 20. Use \(\mathbb F_2\) throughout.
+at Watson ranks 16 and 20 and are now excluded by the
+[full-twist obstruction](NEARLY_FIBERED.md#application-to-the-two-full-twists).
+The calculations below give a separate contradiction via
+[the infinite twist family](INFINITE_TWISTS.md). Use \(\mathbb F_2\) throughout.
 
 Here we consider **nonzero** Heegaard Floer slope, necessarily
 \(|\lambda|=4\) by the [square calculation](HFL_SQUARES.md).
@@ -258,19 +261,8 @@ was needed in the vertical survivor calculation, as that calculation
 produced a **positive** survivor. Hence \(\eta=1\) in (3).
 
 For these integer knots \(v\) is the absolute degree \(c_n\) of
-the odd-dimensional diagonal. Indeed the \(t=1\) modified
-complex in the cited paper (§3 and Proposition 4.9, polynomial coefficients) uses grading \(M-A\) and disk weight
-\(U^{n_w+n_z}\). After reduction as in the
-[proof for the two first differentials](BAND_FLOER.md#the-two-first-differentials)
-its differential is \(U(v_1+w_1)+O(U^2)\).
-A homogeneous nontorsion cycle \(z\) of maximal degree represents
-a nonzero class modulo \(U\) in the homology of \(v_1+w_1\).
-Otherwise we could subtract \(U^{-1}\partial y\) for a homogeneous
-lift \(y\) of a preimage, leaving a cycle divisible by \(U\).
-The subtracted cycle is torsion in homology, so dividing the
-remaining cycle by \(U\) gives a nontorsion class of larger
-degree. The linear homology has dimension one, and is necessarily
-on the odd-dimensional level, proving the assertion.
+the odd-dimensional diagonal by the
+[nontorsion reduction argument](V_SLOPE.md#the-parity-of-the-surviving-diagonal).
 
 In genus one \(v=-\tau\), since every slope of \(\Upsilon\)
 has absolute value at most one and at a slope jump of size
@@ -285,6 +277,14 @@ twist and from large twists give
 Since \(c_n\equiv p\bmod2\), we have \(c_n=-p\),
 \(a_n=-p-1\) and \(b_n=D-p\). This proves (2).
 
-The proof gives necessary conditions at nonzero slope. It neither
-determines the even level \(D\) nor excludes this slope, and
-makes no realization or independent verification claim.
+## Comparison with the geometric obstruction
+
+In (2) precisely the two copies of \(T_p\) contribute at \(p+1\).
+Thus the mod-two top rank would be two. But (1) starts with
+\(g(K_1)=1\), so the [linking-one argument and rank propagation](INFINITE_TWISTS.md#the-linking-one-obstruction-and-propagation)
+give top rank at least four for every \(p\ge1\). This excludes
+the hypotheses here without determining \(D\). In fact the new
+argument only needs the genus-one start and nonzero slope to
+exclude top rank two. Its proof is independent of the vertical
+survivor calculation above and of a grading choice on the specials.
+It does not exclude other nonzero-slope families.

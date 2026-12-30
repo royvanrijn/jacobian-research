@@ -115,6 +115,10 @@ Knot-group representations, branched-cover bounds and explicit sharp families.
 | A Hopf plumbing obstruction for the four longitudinal sutures | Internal result | proved | [Source](../jones-unknot/HOPF_PLUMBING.md) |
 | An unknotting crossing forces top knot Floer rank at least four | Internal result | proved | [Source](../jones-unknot/NEARLY_FIBERED.md) |
 | Positive Watson rank with vanishing Euler polynomial is at least 24 | Internal result | proved | [Source](../jones-unknot/NEARLY_FIBERED.md) |
+| The Floer slope from the concordance invariants of all rational knot fillings | Internal result | proved | [Source](../jones-unknot/V_SLOPE.md) |
+| Linking-one resolutions obstruct near fibering | Internal result | proved | [Source](../jones-unknot/LINKING_ONE.md) |
+| The positive twists cannot be nearly fibered from a genus-one start | Internal result | proved | [Source](../jones-unknot/INFINITE_TWISTS.md) |
+| A genus-one smaller neighbor costs at least 32 with an unknotted component | Internal result | proved | [Source](../jones-unknot/INFINITE_TWISTS.md) |
 | Homology obstruction to unknot bands in the EKT families | Internal result | proved | [Source](../jones-unknot/EKT_BAND_HOMOLOGY.md) |
 | Independent four-bridge benchmark for the interleaved plat | Internal result | proved | [Source](INTERLEAVED_PLAT_GENERATION_TARGET.md) |
 | The EKT clasp with two unknot numerators reduces to an input banding | Internal result | proved | [Source](../jones-unknot/EKT_BAND_HOMOLOGY.md) |

@@ -99572,7 +99572,7 @@
           "id": "JONES-NONZERO-FLOER-TWISTS",
           "title": "Maximal tau and graded odd twists at nonzero Floer slope",
           "state": "proved",
-          "scope": "For N=16 with zero Watson Euler polynomial, two unknotted components and nonzero Floer slope, mirror to put the smaller rank at K₁. Then E=−1 and τ=g₄=g=p+1 at every K_{2p+1} for p≥0. For p≥2 the knot Floer dimensions are (2) and Υ(1)=−p. This applies at Watson ranks 16 and 20 with nonzero Floer slope.",
+          "scope": "Under zero Watson Euler polynomial, N=16, two unknotted components and nonzero Floer slope, mirror to put the smaller rank at K₁. The conditional calculation gives E=−1 and τ=g₄=g=p+1 at every K_{2p+1} for p≥0. For p≥2 the graded dimensions (2) would have top rank two, incompatible with the genus-one start obstruction. The hypotheses are also excluded by the full twists.",
           "canonical_source": "jones-unknot/FLOER_SLOPE.md",
           "checker": null,
           "artifact_hash": null,
@@ -99582,9 +99582,9 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Internal written proof using the tangle twist triangle, the Wang inequality at large twists and concordance bounds back to the first twist. The even level D and existence of this slope are unresolved.",
+          "verification_note": "Internal conditional calculation with the twist triangle and Wang’s inequality. The obstruction at K₃ does not use the vertical survivor calculation or the value of the even diagonal.",
           "dependency_coverage": "partial",
-          "graph_scope_note": "For N=16 with zero Watson Euler polynomial, two unknotted components and nonzero Floer slope, mirror to put the smaller rank at K₁. Then E=−1 and τ=g₄=g=p+1 at every K_{2p+1} for p≥0. For p≥2 the knot Floer dimensions are (2) and Υ(1)=−p. This applies at Watson ranks 16 and 20 with nonzero Floer slope."
+          "graph_scope_note": "Under zero Watson Euler polynomial, N=16, two unknotted components and nonzero Floer slope, mirror to put the smaller rank at K₁. The conditional calculation gives E=−1 and τ=g₄=g=p+1 at every K_{2p+1} for p≥0. For p≥2 the graded dimensions (2) would have top rank two, incompatible with the genus-one start obstruction. The hypotheses are also excluded by the full twists."
         },
         {
           "id": "JONES-FOUR-LONGITUDE-OBSTRUCTION",
@@ -99639,6 +99639,78 @@
           "verification_note": "Internal written proof applying the top rank obstruction to either full twist separately. Depends on the filling and component arguments, independent of the rank-sixteen matrix solver. Existence at rank 24 or higher remains open.",
           "dependency_coverage": "partial",
           "graph_scope_note": "For a preferred strong inversion quotient with positive mod-two Watson rank R and vanishing integer graded Euler polynomial, R≥24 without a special length conjecture. At any rank the Floer parameter N=16 requires a nontrivial branch component. All realizations of the stable dimensions of Y₂ are excluded."
+        },
+        {
+          "id": "JONES-RATIONAL-UPSILON",
+          "title": "The Floer slope from the concordance invariants of all rational knot fillings",
+          "state": "proved",
+          "scope": "With positive Watson rank and zero integer Euler polynomial, the difference in Υ(1) from the straight-tangle closure at odd numerator is −sgn(λ) strictly between 0 and λ and zero elsewhere. For even denominators the τ difference is its negative. At odd integers 2p+1 the value of Υ(1) is −p−1 below λ and −p above it.",
+          "canonical_source": "jones-unknot/V_SLOPE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof by torsion, determinant parity, the single-band Euler inequality and descent in the denominator. The integer calculation only requires the unoriented band bound.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "With positive Watson rank and zero integer Euler polynomial, the difference in Υ(1) from the straight-tangle closure at odd numerator is −sgn(λ) strictly between 0 and λ and zero elsewhere. For even denominators the τ difference is its negative. At odd integers 2p+1 the value of Υ(1) is −p−1 below λ and −p above it."
+        },
+        {
+          "id": "JONES-LINKING-ONE-TOP-RANK",
+          "title": "Linking-one resolutions obstruct near fibering",
+          "state": "proved",
+          "scope": "Suppose g=g₄=2, the genus coefficient of the Alexander polynomial vanishes, and a crossing change lowers genus. If the resolution has absolute linking number one and its component quadratic Conway coefficients sum to zero, the top knot Floer ranks over Q and F₂ are at least four.",
+          "canonical_source": "jones-unknot/LINKING_ONE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof using Li–Ye v3 including Corollary 1.5, the prescribed Hopf plumbing and two product configurations. The isolated pair of pants gives a smooth annulus. In the other case Property P and the Fox cofactor formula give incompatible component coefficients.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "Suppose g=g₄=2, the genus coefficient of the Alexander polynomial vanishes, and a crossing change lowers genus. If the resolution has absolute linking number one and its component quadratic Conway coefficients sum to zero, the top knot Floer ranks over Q and F₂ are at least four."
+        },
+        {
+          "id": "JONES-TWIST-TOP-RANK",
+          "title": "The positive twists cannot be nearly fibered from a genus-one start",
+          "state": "proved",
+          "scope": "Assume positive Watson rank, zero integer Euler polynomial and positive Floer slope in parallel crossing coordinates. If g(K₁)=1 then λ=4, g(K₋₁)=g₄(K₃)=2 and g(K_{2p+1})=p+1 for p≥1. The top ranks are constant from K₃ onward and at least four over Q and F₂, as are the next-to-top lower bounds. The integer closures have the Jones and Conway polynomials of the straight-tangle closures.",
+          "canonical_source": "jones-unknot/INFINITE_TWISTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof using the saturated two-twist triangle, Υ(1), the linking-one obstruction and the knotification skein triangles. Requires neither unknotted components nor a bound on Watson rank.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "Assume positive Watson rank, zero integer Euler polynomial and positive Floer slope in parallel crossing coordinates. If g(K₁)=1 then λ=4, g(K₋₁)=g₄(K₃)=2 and g(K_{2p+1})=p+1 for p≥1. The top ranks are constant from K₃ onward and at least four over Q and F₂, as are the next-to-top lower bounds. The integer closures have the Jones and Conway polynomials of the straight-tangle closures."
+        },
+        {
+          "id": "JONES-TWIST-GENUS-COST",
+          "title": "A genus-one smaller neighbor costs at least 32 with an unknotted component",
+          "state": "proved",
+          "scope": "In the same positive-rank zero Euler setting with nonzero Floer slope, mirror to place the smaller neighbor at K₁. Genus one there forces N≥24 and N≥32 if either straight component is unknotted. In particular that neighbor has genus at least two through Watson rank 28.",
+          "canonical_source": "jones-unknot/INFINITE_TWISTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof of the sum of the two top ranks, followed by the signed square argument and both forgetting filtrations for a single retained unknot. No claim of exclusion at higher genus.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "In the same positive-rank zero Euler setting with nonzero Floer slope, mirror to place the smaller neighbor at K₁. Genus one there forces N≥24 and N≥32 if either straight component is unknotted. In particular that neighbor has genus at least two through Watson rank 28."
         },
         {
           "id": "JONES-EKT-BAND-EXCLUSION",
@@ -393665,6 +393737,23 @@
         ]
       },
       {
+        "id": "JONES-FOUR-LONGITUDE-PRODUCTS",
+        "kind": "source",
+        "title": "Two product configurations after removing a Hopf band",
+        "scope": "For a genus-one surface with two boundary components representing primitive nonzero suture classes, suppose a Hopf plumbing joining them has the four-longitude model for every maximal system of product annuli. Its deplumbed exterior consists of the four-longitude solid torus with products based on either two pairs of pants or an annulus and a four-holed sphere.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/HOPF_PLUMBING.md",
+            "sha256": "d39243db7d701384f03e341baf1b3deb6f3ba0f429aca83b3e670d7c0a44f821",
+            "locator": "A product disk and two annuli and The possibilities for the products, using primitivity as input"
+          }
+        ]
+      },
+      {
         "id": "JONES-CLASP-COLLAPSE-OBSTRUCTION",
         "kind": "claim",
         "title": "Counterexample to exceptional clasp collapse",
@@ -498772,7 +498861,7 @@
         "id": "GAP-JONES-ZERO-WATSON-EULER",
         "kind": "gap",
         "title": "Realization of zero Watson Euler polynomial with nonzero stable space",
-        "scope": "Can a strong inversion have positive Watson rank over F₂ and zero integer graded Euler polynomial? This is equivalent to the unknotting-number-one Jones counterexample problem. The rank must be at least 24 by the nearly fibered obstruction, regardless of special lengths. If the Floer parameter is 16 then at least one branch component must be nontrivial. Geometric realization at rank 24 and above remains open.",
+        "scope": "Can a strong inversion have positive Watson rank over F₂ and zero integer graded Euler polynomial? This is equivalent to the unknotting-number-one Jones counterexample problem. The rank must be at least 24 by the nearly fibered obstruction, regardless of special lengths. If the Floer parameter is 16 then at least one branch component must be nontrivial. For nonzero Floer slope a genus-one smaller neighbor forces top rank at least four from the third positive twist onward, after mirroring to positive slope. Through rank 28 that neighbor must have genus at least two. Geometric realization at rank 24 and above remains open.",
         "status": "open",
         "topic": "meridional-rank",
         "origin": "internal",
@@ -498855,7 +498944,7 @@
           },
           {
             "path": "jones-unknot/FLOER_SLOPE.md",
-            "sha256": "339941c4fe3f86cafc03ab378daf76c04beca9989f1786cd4149b6e802ca0044",
+            "sha256": "d01a456102fc8c15b4150e8f5e6cdbc760303fac4344108d3d28d7b169fa6c39",
             "locator": "Returning to the first twist"
           },
           {
@@ -498882,6 +498971,21 @@
             "path": "jones-unknot/HOPF_PLUMBING.md",
             "sha256": "d39243db7d701384f03e341baf1b3deb6f3ba0f429aca83b3e670d7c0a44f821",
             "locator": "The possibilities for the products and Surgery in a solid torus"
+          },
+          {
+            "path": "jones-unknot/V_SLOPE.md",
+            "sha256": "4167bd6594a6046947a7d33912fe35be450c879bae7638810c5ccca24ab3472d",
+            "locator": "Integer twists and Farey propagation"
+          },
+          {
+            "path": "jones-unknot/LINKING_ONE.md",
+            "sha256": "fa4a407f42b1afe140e8c282e7802c448cf3e295ba9e76f99f65f72796f17de8",
+            "locator": "The complementary manifold through The extreme Alexander terms"
+          },
+          {
+            "path": "jones-unknot/INFINITE_TWISTS.md",
+            "sha256": "f37f64bc8d49a3292c6db8da88fa51af26dc25fdf62498b8d1a9d2b84aad2cc6",
+            "locator": "The first three knots through The rank cost at the negative neighbor"
           }
         ],
         "gap_kind": "mathematical",
@@ -720392,13 +720496,14 @@
           "JONES-BAND-LINEAR-DIFFERENTIAL",
           "JONES-BAND-FLOER-RANK",
           "JONES-FLOER-FIRST-DIFFERENTIALS",
-          "JONES-FLOER-EIGHT-SQUARES"
+          "JONES-FLOER-EIGHT-SQUARES",
+          "JONES-RATIONAL-UPSILON"
         ],
         "conclusion": "JONES-NONZERO-FLOER-TWISTS",
         "status": "proved",
         "proof": {
           "path": "jones-unknot/FLOER_SLOPE.md",
-          "sha256": "339941c4fe3f86cafc03ab378daf76c04beca9989f1786cd4149b6e802ca0044",
+          "sha256": "d01a456102fc8c15b4150e8f5e6cdbc760303fac4344108d3d28d7b169fa6c39",
           "locator": "Tracking two of the special squares through Returning to the first twist, (1)–(5)"
         },
         "dependency_coverage": "partial"
@@ -720449,6 +720554,73 @@
           "path": "jones-unknot/NEARLY_FIBERED.md",
           "sha256": "b669ea9ad30294430e20fcb8631f1849c458ffed851337c03b3a54ab686404ec",
           "locator": "Application to the two full twists"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-RATIONAL-UPSILON",
+        "premises": [
+          "JONES-FLOER-FILLING-RANKS",
+          "JONES-BAND-LINEAR-DIFFERENTIAL",
+          "JONES-STRONG-INVERSION-CRITERION"
+        ],
+        "conclusion": "JONES-RATIONAL-UPSILON",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/V_SLOPE.md",
+          "sha256": "4167bd6594a6046947a7d33912fe35be450c879bae7638810c5ccca24ab3472d",
+          "locator": "The parity of the surviving diagonal through Farey propagation, (1)–(3)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-LINKING-ONE-TOP-RANK",
+        "premises": [
+          "JONES-FOUR-LONGITUDE-PRODUCTS"
+        ],
+        "conclusion": "JONES-LINKING-ONE-TOP-RANK",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/LINKING_ONE.md",
+          "sha256": "fa4a407f42b1afe140e8c282e7802c448cf3e295ba9e76f99f65f72796f17de8",
+          "locator": "The complementary manifold through The extreme Alexander terms"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-TWIST-TOP-RANK",
+        "premises": [
+          "JONES-RATIONAL-UPSILON",
+          "JONES-LINKING-ONE-TOP-RANK",
+          "JONES-FLOER-FILLING-RANKS",
+          "JONES-WATSON-SMALL-COMPONENTS",
+          "JONES-FLOER-FIRST-DIFFERENTIALS",
+          "JONES-STRONG-INVERSION-CRITERION"
+        ],
+        "conclusion": "JONES-TWIST-TOP-RANK",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/INFINITE_TWISTS.md",
+          "sha256": "f37f64bc8d49a3292c6db8da88fa51af26dc25fdf62498b8d1a9d2b84aad2cc6",
+          "locator": "The first three knots and The linking-one obstruction and propagation, (1)–(2)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-TWIST-GENUS-COST",
+        "premises": [
+          "JONES-TWIST-TOP-RANK",
+          "JONES-FLOER-FILLING-RANKS",
+          "JONES-FLOER-LINK-SQUARES",
+          "JONES-BAND-FLOER-RANK",
+          "JONES-WATSON-SMALL-COMPONENTS"
+        ],
+        "conclusion": "JONES-TWIST-GENUS-COST",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/INFINITE_TWISTS.md",
+          "sha256": "f37f64bc8d49a3292c6db8da88fa51af26dc25fdf62498b8d1a9d2b84aad2cc6",
+          "locator": "The rank cost at the negative neighbor, (3) and the two extreme centers"
         },
         "dependency_coverage": "partial"
       },
@@ -948425,10 +948597,18 @@
               "nodes": [
                 "JONES-WATSON-MODEL-EXCLUSION"
               ]
+            },
+            {
+              "path": "jones-unknot/INFINITE_TWISTS.md",
+              "locator": "The linking-one obstruction and propagation, skein triangles (7) and (8)",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-TWIST-TOP-RANK"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked the Euler convention, filtration exchange, reflected degrees and rational connected sum formula."
+          "verification_basis": "Checked the Euler convention, filtration exchange, reflected degrees and rational connected sum formula. Read Theorem 10.2, its Borromean factor and the Alexander decomposition in (8)."
         },
         {
           "id": "REF-JONES-OS-GENUS",
@@ -948494,10 +948674,18 @@
               "nodes": [
                 "JONES-WATSON-MODEL-EXCLUSION"
               ]
+            },
+            {
+              "path": "jones-unknot/INFINITE_TWISTS.md",
+              "locator": "The linking-one obstruction and propagation, next-to-top inequality",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-TWIST-TOP-RANK"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read the Maslov-wise statement over arbitrary fields, the two first differentials, the rank comparison in the proof and the connected sum argument. Used as a preprint."
+          "verification_basis": "Read the Maslov-wise statement over arbitrary fields, the two first differentials, the rank comparison in the proof and the connected sum argument. Used as a preprint. Checked Theorem 1.1 over both fields."
         },
         {
           "id": "REF-JONES-DOWLIN",
@@ -948691,10 +948879,18 @@
                 "JONES-BAND-FLOER-RANK",
                 "JONES-WATSON-RANK-SIXTEEN"
               ]
+            },
+            {
+              "path": "jones-unknot/V_SLOPE.md",
+              "locator": "The parity of the surviving diagonal, band case",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-RATIONAL-UPSILON"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked the single-band case, the two basepoint weights, rank of the free summand and the unknot value."
+          "verification_basis": "Checked the single-band case, the two basepoint weights, rank of the free summand and the unknot value. The band case uses the same primed torsion calculation."
         },
         {
           "id": "REF-JONES-EFTEKHARY-REPLACEMENTS",
@@ -948725,10 +948921,18 @@
               "nodes": [
                 "JONES-FLOER-TWO-DIAGONALS"
               ]
+            },
+            {
+              "path": "jones-unknot/V_SLOPE.md",
+              "locator": "The parity of the surviving diagonal, arbitrary and proper replacements",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-RATIONAL-UPSILON"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read the distinction between RR and PRR, the primed specialization, the homology maps and the marking multiplicity in the torsion formula. Checked unprimed maps for an orientation-preserving replacement away from both markings, and the two-marked unknot value."
+          "verification_basis": "Read the distinction between RR and PRR, the primed specialization, the homology maps and the marking multiplicity in the torsion formula. Checked unprimed maps for an orientation-preserving replacement away from both markings, and the two-marked unknot value. Checked the primed and unprimed choices separately in Theorem 1.2 and Proposition 4.1."
         },
         {
           "id": "REF-JONES-KWZ-THIN",
@@ -948887,10 +949091,18 @@
               "nodes": [
                 "JONES-NONZERO-FLOER-TWISTS"
               ]
+            },
+            {
+              "path": "jones-unknot/INFINITE_TWISTS.md",
+              "locator": "The first three knots, two-twist cone",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-TWIST-TOP-RANK"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked the gluing statements with two output components and the Alexander gradings of the pairing. Checked Theorem 6.4 and its cone on the test modules, including the shifts of the tensor factor."
+          "verification_basis": "Checked the gluing statements with two output components and the Alexander gradings of the pairing. Checked Theorem 6.4 and its cone on the test modules, including the shifts of the tensor factor. Distinguished the ordinary gluing factor in Theorem 3.7 from the two grading shifts in the proof of Theorem 6.4."
         },
         {
           "id": "REF-JONES-LMZ",
@@ -948935,10 +949147,18 @@
               "nodes": [
                 "JONES-FLOER-LINK-SQUARES"
               ]
+            },
+            {
+              "path": "jones-unknot/LINKING_ONE.md",
+              "locator": "The extreme Alexander terms, specialization at linking number one",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-LINKING-ONE-TOP-RANK"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked the stated two-component specialization at either variable equal to one."
+          "verification_basis": "Checked the stated two-component specialization at either variable equal to one. At linking one the Torres factor in (10.5) equals one."
         },
         {
           "id": "REF-JONES-CIMASONI-CONWAY",
@@ -949241,10 +949461,18 @@
               "nodes": [
                 "JONES-NONZERO-FLOER-TWISTS"
               ]
+            },
+            {
+              "path": "jones-unknot/V_SLOPE.md",
+              "locator": "The parity of the surviving diagonal, vertical filtration",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-RATIONAL-UPSILON"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked the filtration definition of tau, used with the mod-two convention in the Upsilon paper."
+          "verification_basis": "Checked the filtration definition of tau, used with the mod-two convention in the Upsilon paper. Used the filtration characterization with a single surviving class."
         },
         {
           "id": "REF-JONES-OSS-UPSILON",
@@ -949266,10 +949494,26 @@
               "nodes": [
                 "JONES-NONZERO-FLOER-TWISTS"
               ]
+            },
+            {
+              "path": "jones-unknot/V_SLOPE.md",
+              "locator": "The parity of the surviving diagonal, polynomial coefficient model",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-RATIONAL-UPSILON"
+              ]
+            },
+            {
+              "path": "jones-unknot/INFINITE_TWISTS.md",
+              "locator": "The first three knots, four-ball genus and initial slope",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-TWIST-TOP-RANK"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read the initial slope, crossing-change inequalities, slope jumps, genus bounds and polynomial coefficient convention at t=1."
+          "verification_basis": "Read the initial slope, crossing-change inequalities, slope jumps, genus bounds and polynomial coefficient convention at t=1. Used the maximal homogeneous nontorsion grading at parameter one. Used Theorem 1.11 at parameter one and Propositions 1.4–1.6."
         },
         {
           "id": "REF-JONES-JUHASZ-SURFACE",
@@ -949324,10 +949568,18 @@
               "nodes": [
                 "JONES-FOUR-LONGITUDE-OBSTRUCTION"
               ]
+            },
+            {
+              "path": "jones-unknot/LINKING_ONE.md",
+              "locator": "The complementary manifold, genus coefficient zero",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-LINKING-ONE-TOP-RANK"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked Q in Definition 1.1, the instanton formulation, the stated equivalence, the maximal surface and annulus choices, and the leading coefficients in Remark 2.1."
+          "verification_basis": "Checked Q in Definition 1.1, the instanton formulation, the stated equivalence, the maximal surface and annulus choices, and the leading coefficients in Remark 2.1. Only the genus coefficient is needed for the model exclusion."
         },
         {
           "id": "REF-JONES-ST-LINK-GENUS",
@@ -949348,10 +949600,18 @@
               "nodes": [
                 "JONES-UNKNOTTING-TOP-RANK"
               ]
+            },
+            {
+              "path": "jones-unknot/LINKING_ONE.md",
+              "locator": "The complementary manifold, strict Euler inequality",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-LINKING-ONE-TOP-RANK"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read the Euler characteristic relation, both signs in Proposition 3.1 and the local plumbing on the surface for the actual resolution."
+          "verification_basis": "Read the Euler characteristic relation, both signs in Proposition 3.1 and the local plumbing on the surface for the actual resolution. The comparison also applies when the lower genus is one."
         },
         {
           "id": "REF-JONES-BANKS-MURASUGI",
@@ -949424,6 +949684,102 @@
           ],
           "verification": "source_read",
           "verification_basis": "Read the positive geometric wrapping and nonmeridional hypotheses and the three alternatives, including the finite nonzero homology summand and irreducibility with incompressible boundary."
+        },
+        {
+          "id": "REF-JONES-OSS-UNORIENTED",
+          "title": "Unoriented knot Floer homology and the unoriented four-ball genus",
+          "title_status": "source_title",
+          "citation": "Peter Ozsváth, András Stipsicz and Zoltán Szabó, arXiv:1508.03243v1, Lemma 4.3 and proof of Theorem 1.1, p. 21.",
+          "urls": [
+            "https://arxiv.org/pdf/1508.03243#page=15"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/V_SLOPE.md",
+              "locator": "Integer twists and Farey propagation, saddle Euler number and inequality",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-RATIONAL-UPSILON"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked incoming minus outgoing writhe plus the crossing sign and the explicit one-band bound of one half in the proof."
+        },
+        {
+          "id": "REF-JONES-NI-PROPERTY-R",
+          "title": "Null-homotopic knots have Property R",
+          "title_status": "source_title",
+          "citation": "Yi Ni, arXiv:2201.10613v1, §1, statement of Gabai’s theorem.",
+          "urls": [
+            "https://arxiv.org/pdf/2201.10613"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/LINKING_ONE.md",
+              "locator": "Two pairs of pants, irreducibility of zero surgery",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-LINKING-ONE-TOP-RANK"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the stated irreducibility for zero surgery on a nontrivial knot in the three-sphere."
+        },
+        {
+          "id": "REF-JONES-KM-PROPERTY-P",
+          "title": "Witten’s conjecture and Property P",
+          "title_status": "source_title",
+          "citation": "Peter Kronheimer and Tomasz Mrowka, Geometry & Topology 8 (2004), 295–310, Theorem 2.",
+          "urls": [
+            "https://arxiv.org/pdf/math/0311489#page=2"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/LINKING_ONE.md",
+              "locator": "The surgery group, mirror to positive unit surgery",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-LINKING-ONE-TOP-RANK"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the nontrivial representation statement for positive unit surgery on any nontrivial knot in the three-sphere."
+        },
+        {
+          "id": "REF-JONES-OSS-GRID-BOOK",
+          "title": "Grid Homology for Knots and Links",
+          "title_status": "source_title",
+          "citation": "Peter Ozsváth, András Stipsicz and Zoltán Szabó, Grid Homology for Knots and Links, Theorem 11.5.3 and Lemma 11.5.7.",
+          "urls": [
+            "https://web.math.princeton.edu/~petero/GridHomologyBook.pdf#page=206"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/LINKING_ONE.md",
+              "locator": "The extreme Alexander terms, inversion and Fox minor",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-LINKING-ONE-TOP-RANK"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked symmetry up to units and the deleted-column factor in the deficiency-one presentation for links of more than one component."
         },
         {
           "id": "REF-JONES-KAUFFMAN-STATE-MODELS",
@@ -1224452,7 +1224808,7 @@
         },
         {
           "path": "jones-unknot/FLOER_SLOPE.md",
-          "sha256": "339941c4fe3f86cafc03ab378daf76c04beca9989f1786cd4149b6e802ca0044",
+          "sha256": "d01a456102fc8c15b4150e8f5e6cdbc760303fac4344108d3d28d7b169fa6c39",
           "role": "proof",
           "explanation": "Odd twist triangle and vertical survivor for the rank-fifteen side at nonzero Floer slope.",
           "claims": [
@@ -1224509,7 +1224865,48 @@
           "role": "proof",
           "explanation": "Reconstruction of the complementary sutured manifold and the two solid-torus surgery contradictions.",
           "claims": [
-            "JONES-FOUR-LONGITUDE-OBSTRUCTION"
+            "JONES-FOUR-LONGITUDE-OBSTRUCTION",
+            "JONES-FOUR-LONGITUDE-PRODUCTS"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-JONES-ZERO-WATSON-EULER"
+          ]
+        },
+        {
+          "path": "jones-unknot/V_SLOPE.md",
+          "sha256": "4167bd6594a6046947a7d33912fe35be450c879bae7638810c5ccca24ab3472d",
+          "role": "proof",
+          "explanation": "The unique equal step of Υ(1) and the extension to rational fillings by saddle cobordisms.",
+          "claims": [
+            "JONES-RATIONAL-UPSILON"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-JONES-ZERO-WATSON-EULER"
+          ]
+        },
+        {
+          "path": "jones-unknot/LINKING_ONE.md",
+          "sha256": "fa4a407f42b1afe140e8c282e7802c448cf3e295ba9e76f99f65f72796f17de8",
+          "role": "proof",
+          "explanation": "Linking-one Hopf plumbing, the annulus in the ball, surgery group and Alexander cofactors.",
+          "claims": [
+            "JONES-LINKING-ONE-TOP-RANK"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-JONES-ZERO-WATSON-EULER"
+          ]
+        },
+        {
+          "path": "jones-unknot/INFINITE_TWISTS.md",
+          "sha256": "f37f64bc8d49a3292c6db8da88fa51af26dc25fdf62498b8d1a9d2b84aad2cc6",
+          "role": "proof",
+          "explanation": "Twist triangle at the genus-one neighbor, top rank propagation and the negative neighbor cost.",
+          "claims": [
+            "JONES-TWIST-TOP-RANK",
+            "JONES-TWIST-GENUS-COST"
           ],
           "dependencies": [],
           "gaps": [
