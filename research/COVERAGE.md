@@ -6,7 +6,7 @@ This index maps the retained current research and paper sources to graph stateme
 
 Generated navigation, tooling guides and immutable deposited archives are excluded from this current-source inventory. Archived publication integrity is checked separately.
 
-**Inventory:** 11550/11550 documents; 13038 explicit source declarations indexed. Current mappings pass.
+**Inventory:** 11553/11553 documents; 13039 explicit source declarations indexed. Current mappings pass.
 
 [Dependency graph](DEPENDENCIES.md) · [Exact scopes](SCOPES.md) · [Maintenance guide](DEPENDENCY_GUIDE.md)
 
@@ -8283,6 +8283,7 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [jones-unknot/CLASP_COLLAPSE_OBSTRUCTION.md](jones-unknot/CLASP_COLLAPSE_OBSTRUCTION.md) | proof | 0 | JONES-CLASP-COLLAPSE-OBSTRUCTION, GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT | Skein disproof of exceptional clasp collapse and the simultaneous residual bounds for an admissible pair. |
 | [jones-unknot/CONWAY_FILLINGS.md](jones-unknot/CONWAY_FILLINGS.md) | proof | 0 | JONES-CONWAY-CLOSURES, GAP-JONES-ZERO-WATSON-EULER | Conway skein substitution in arbitrary oriented exteriors. |
 | [jones-unknot/EKT_BAND_HOMOLOGY.md](jones-unknot/EKT_BAND_HOMOLOGY.md) | proof | 0 | JONES-UNKNOT-BAND-SKEIN-TRANSFER, JONES-EKT-HOPF-CLASP-HOMOLOGY, JONES-EKT-BAND-EXCLUSION, JONES-EKT-TWO-UNKNOT-NUMERATOR-REDUCTION, GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT, GAP-JONES-NONSPLIT-UNKNOT-BAND, GAP-JONES-UNKNOTTING-NUMBER-ONE | Band-to-skein reduction, homology formulas, and exact family exclusion. |
+| [jones-unknot/FILLING_MAP_COMPATIBILITY.md](jones-unknot/FILLING_MAP_COMPATIBILITY.md) | proof | 0 | JONES-DOUBLE-FILLING-LAW, JONES-FORMAL-FILLING-MAPS, GAP-JONES-NONZERO-FLOER-SLOPE | Double tangles, arbitrary finite Taylor agreement, formal Euler correction and its compatibility limits. |
 | [jones-unknot/FILLING_TRIANGLES.md](jones-unknot/FILLING_TRIANGLES.md) | proof | 0 | JONES-FLOER-FILLING-RANKS, GAP-JONES-ZERO-WATSON-EULER | Heegaard Floer curve counts and oriented skein triangles for the fillings. |
 | [jones-unknot/FLOER_NEIGHBORS.md](jones-unknot/FLOER_NEIGHBORS.md) | proof | 0 | JONES-FLOER-TWO-DIAGONALS, GAP-JONES-ZERO-WATSON-EULER | Two filtrations and actual link Floer dimensions, knot genera and the norm of the straight exterior. |
 | [jones-unknot/FLOER_SLOPE.md](jones-unknot/FLOER_SLOPE.md) | proof | 0 | JONES-NONZERO-FLOER-TWISTS, GAP-JONES-ZERO-WATSON-EULER | Odd twist triangle and vertical survivor for the rank-fifteen side at nonzero Floer slope. |
@@ -8301,6 +8302,7 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [jones-unknot/MIXED_SPECIALS.md](jones-unknot/MIXED_SPECIALS.md) | proof | 0 | JONES-Y2-ORDINARY-LIFTS, JONES-Y2-NEIGHBOR-TORSION, GAP-JONES-ZERO-WATSON-EULER | Ordinary forms at the dimensions of Y₂ and exponent-two torsion in both crossing cones. |
 | [jones-unknot/NEARLY_FIBERED.md](jones-unknot/NEARLY_FIBERED.md) | proof | 1 | JONES-NEARLY-FIBERED-REDUCTION, JONES-UNKNOTTING-TOP-RANK, JONES-WATSON-RANK-TWENTY-FOUR, GAP-JONES-ZERO-WATSON-EULER | Rational top rank, three guts models, prescribed smoothing and the exclusion of Watson ranks sixteen and twenty. |
 | [jones-unknot/RANK_SIXTEEN.md](jones-unknot/RANK_SIXTEEN.md) | proof | 0 | JONES-SPLIT-SECOND-COMPARISON, JONES-RANK-SIXTEEN-SPECIALS, GAP-JONES-ZERO-WATSON-EULER | Second-order comparison of specializations, rank-seven moments and three remaining partition pairs with their possible stable dimensions at rank sixteen. |
+| [jones-unknot/RATIONAL_HOPF_MAPS.md](jones-unknot/RATIONAL_HOPF_MAPS.md) | proof | 1 | JONES-HOPF-MAP-SLOPE, JONES-ABSOLUTE-FILLING-GRADINGS, GAP-JONES-NONZERO-FLOER-SLOPE, GAP-JONES-ZERO-WATSON-EULER | Joint rank of the pointed Hopf maps and absolute grading propagation. |
 | [jones-unknot/SHORT_SPECIALS.md](jones-unknot/SHORT_SPECIALS.md) | proof | 0 | JONES-PROJECTED-TORSION, GAP-JONES-ZERO-WATSON-EULER | Recovering torsion of the ordinary projection and matching elementary starts. |
 | [jones-unknot/STRONG_INVERSION_JONES.md](jones-unknot/STRONG_INVERSION_JONES.md) | proof | 0 | JONES-STRONG-INVERSION-CRITERION, JONES-NEIGHBOR-CASSON-JET, JONES-STABLE-EULER-FORMULA, JONES-STABLE-RANK-OBSTRUCTION, JONES-PRIME-LIFTS-THROUGH-NINE, JONES-PRIME-LIFT-GRIDS, GAP-JONES-STRONG-INVERSION-REALIZATION | Surgery and stable Euler criterion, rank and product obstructions and a search of prime lifts through nine crossings. |
 | [jones-unknot/T4_PLUMBING.md](jones-unknot/T4_PLUMBING.md) | proof | 0 | JONES-HOPF-PRIMITIVE-SUTURE, GAP-JONES-ZERO-WATSON-EULER | Integral Hopf pivot, Alexander determinant and primitive boundary class. |
@@ -8314,6 +8316,7 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [jones-unknot/verify_clasp_collapse.py](jones-unknot/verify_clasp_collapse.py) | evidence | 0 | JONES-CLASP-COLLAPSE-OBSTRUCTION | Writhe-normalized bracket and coefficient checks for the trefoil exterior at three odd lengths. |
 | [jones-unknot/verify_ekt_band_homology.py](jones-unknot/verify_ekt_band_homology.py) | evidence | 0 | JONES-EKT-BAND-EXCLUSION | Exact integral coloring and Smith-form regression checks. |
 | [jones-unknot/verify_fifth_geometry.py](jones-unknot/verify_fifth_geometry.py) | evidence | 0 | JONES-FIFTH-HEIGHT-REDUCTION | Planar closure trace verification and finite Hermitian frame and direction counts. |
+| [jones-unknot/verify_filling_maps.py](jones-unknot/verify_filling_maps.py) | evidence | 0 | JONES-FILLING-MAP-BLOCK, JONES-FORMAL-FILLING-MAPS | Exact path algebra and stable degree checks for the formal correction. |
 | [jones-unknot/verify_four_braid_bands.py](jones-unknot/verify_four_braid_bands.py) | evidence | 0 | JONES-BAND-MATRIX-IDENTITIES, JONES-FOUR-BRAID-FOLD-RESTRICTIONS, JONES-FOUR-BRAID-TRACE-ZERO, JONES-FOUR-BRAID-VISIBLE-CROSSING, JONES-FOUR-BRAID-BAND-POWERS | Exact symbolic controls for the two braid arguments. |
 | [jones-unknot/verify_mixed_specials.py](jones-unknot/verify_mixed_specials.py) | evidence | 0 | JONES-Y2-ORDINARY-LIFTS, GAP-JONES-ZERO-WATSON-EULER | Curved square, homotopy and support tests on unbounded integer degrees for all three partition pairs. |
 | [jones-unknot/verify_rank_sixteen.py](jones-unknot/verify_rank_sixteen.py) | evidence | 0 | JONES-RANK-SIXTEEN-SPECIALS | Moment enumeration, mixed length matrices, perfect matching and diagonal tests on unbounded integer gradings. |

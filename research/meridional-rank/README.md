@@ -122,6 +122,10 @@ Knot-group representations, branched-cover bounds and explicit sharp families.
 | An unknotting crossing forces top knot Floer rank at least four | Internal result | proved | [Source](../jones-unknot/NEARLY_FIBERED.md) |
 | Positive Watson rank with vanishing Euler polynomial is at least 24 | Internal result | proved | [Source](../jones-unknot/NEARLY_FIBERED.md) |
 | The Floer slope from the concordance invariants of all rational knot fillings | Internal result | proved | [Source](../jones-unknot/V_SLOPE.md) |
+| One row of four pointed Hopf maps detects the Floer slope | Internal result | proved | [Source](../jones-unknot/RATIONAL_HOPF_MAPS.md) |
+| Absolute Floer diagonals of all rational knot fillings | Internal result | proved | [Source](../jones-unknot/RATIONAL_HOPF_MAPS.md) |
+| Geometric nonzero slopes with all concordance jumps | Internal result | proved | [Source](../jones-unknot/FILLING_MAP_COMPATIBILITY.md) |
+| Zero Watson Euler polynomial with a compatible algebraic system of filling maps | Internal result | proved | [Source](../jones-unknot/FILLING_MAP_COMPATIBILITY.md) |
 | Linking-one resolutions obstruct near fibering | Internal result | proved | [Source](../jones-unknot/LINKING_ONE.md) |
 | The positive twists cannot be nearly fibered from a genus-one start | Internal result | proved | [Source](../jones-unknot/INFINITE_TWISTS.md) |
 | A genus-one smaller neighbor costs at least 32 with an unknotted component | Internal result | proved | [Source](../jones-unknot/INFINITE_TWISTS.md) |
@@ -138,7 +142,7 @@ Knot-group representations, branched-cover bounds and explicit sharp families.
 | Uniform rank bounds for cyclic branched covers of the protected knots | Internal result | proved | [Source](representations/PROTECTED_RANK_AND_COVERS.md) |
 | Smooth concordance separation for fixed bridge number | Internal result | proved | [Source](representations/PROTECTED_RANK_AND_COVERS.md) |
 
-**Computed obligations:** 13 unresolved; 4 resolved within their exact scope.
+**Computed obligations:** 14 unresolved; 4 resolved within their exact scope.
 
 
 Scope limits:
@@ -202,6 +206,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Find a nontrivial knot with unit Jones polynomial or prove unknot detection. A four-braid counterexample must avoid both the retained seven-block family and writhe 5 modulo 10. A candidate needs a separate proof of knot nontriviality.](../jones-unknot/FOUR_BRAID_TRACE_CANCELLATION.md) — GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT
 - **mathematical / open:** [Construct a nonsplit oriented two-component link with the unlink Jones polynomial that bands to the unknot. A surviving EKT-type Hopf clasp needs a nonrational tangle of denominator determinant zero, and the named EKT families are excluded.](../jones-unknot/EKT_BAND_HOMOLOGY.md) — GAP-JONES-NONSPLIT-UNKNOT-BAND
 - **mathematical / open:** [Does a knot of braid index at most four and unknotting number one have unit Jones polynomial? The surviving folds are parabolic or primitive hyperbolic. The banding braid indices tend to infinity.](../jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md) — GAP-JONES-FOUR-BRAID-UNKNOTTING-ONE
+- **mathematical / open:** [Can an actual preferred quotient with positive Watson rank and zero integer Watson Euler polynomial have nonzero Floer slope? Equivalently, can the four pointed Hopf maps from the meridian have combined rank zero or eight?](../jones-unknot/RATIONAL_HOPF_MAPS.md) — GAP-JONES-NONZERO-FLOER-SLOPE
 - **mathematical / open:** [Exhibit b>=5, k>=0 and a rational polynomial identity 1=sum h_i P_i for the E5 equations at rank b−1. This would give a prime gap of at least two by E1. Corollary E6 can eliminate progressions using positive complex witnesses. A failed bounded search is insufficient.](representations/EFFECTIVE_PROTECTED_FILLINGS.md) — GAP-MRC-PROTECTED-UNIT-IDEAL
 - **mathematical / open:** [Exhibit b>=5 and k>=0 such that the group of K_(b,k) has ordinary rank four. R2 leaves only three and four. A uniform generating triple would refute this existence target.](representations/PROTECTED_RANK_AND_COVERS.md) — GAP-MRC-PROTECTED-ORDINARY-FOUR
 

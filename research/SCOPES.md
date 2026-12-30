@@ -69066,7 +69066,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Knot-group representations, branched-cover bounds and explicit sharp families.
 
-**Computed obligation progress:** 3 falsified; 13 open; 1 proved / discharged.
+**Computed obligation progress:** 3 falsified; 14 open; 1 proved / discharged.
 
 **Authored scope assessment:** The disjoint named collections of 20, 24, 24, 3 and 50 knots give 121 retained sharp-four values. Of these, 66 belong to the known BJW graph-cover family, 52 have mixed non-graph double covers, and three binary cases have unresolved family comparisons.
 
@@ -70754,6 +70754,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal proof by torsion, determinant parity, the single-band Euler inequality and descent in the denominator. The integer calculation only requires the unoriented band bound.
 
+### JONES-HOPF-MAP-SLOPE
+
+[One row of four pointed Hopf maps detects the Floer slope](jones-unknot/RATIONAL_HOPF_MAPS.md)
+
+**Exact scope:** For a preferred two-arc quotient the joint row from the four-marked meridian to 1/2 has rank 0, 2 or 8 according as the Floer slope in that chart is positive, zero or negative. Translated rows follow (1).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof using the equality endpoint of Eftekhary v1. The rank is on common pointed groups.
+
+### JONES-ABSOLUTE-FILLING-GRADINGS
+
+[Absolute Floer diagonals of all rational knot fillings](jones-unknot/RATIONAL_HOPF_MAPS.md)
+
+**Exact scope:** For a preferred quotient with straight linking zero and 4 dividing λ, the absolute v law and even-denominator τ law hold without Watson cancellation. One finite knot test and λ determine all M−A multiplicities by (3). For λ>0 one positive full twist determines both full-twist bigraded families by (4).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof using meridional pairing, the signed determinant and calibration at the figure-eight double.
+
+### JONES-DOUBLE-FILLING-LAW
+
+[Geometric nonzero slopes with all concordance jumps](jones-unknot/FILLING_MAP_COMPATIBILITY.md)
+
+**Exact scope:** For every nonzero m and every finite Taylor order at 1 there are actual double tangles of unbounded Watson rank with k=0, λ=4m, Δ″ of the lift zero, all absolute filling laws and simultaneous Jones agreement to that order in every rational closure. Their Watson Euler polynomial is nonzero.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal construction using Ng with the addendum. The companion may depend on the prescribed order.
+
+### JONES-FORMAL-FILLING-MAPS
+
+[Zero Watson Euler polynomial with a compatible algebraic system of filling maps](jones-unknot/FILLING_MAP_COMPATIBILITY.md)
+
+**Exact scope:** For every nonzero multiple of four as Floer slope, a formal Bar–Natan complex at unbounded ranks has zero stable Euler polynomial and preserves the split limit. Test-independent added pairs die on page three, preserving the genuine double’s Floer targets, Hopf maps and equivariant cover systems at all truncations. No geometric realization or general cobordism naturality is claimed.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof with Python 3.12.3 checks only for the added block. The abstract algebraic construction does not exclude or supply a geometric example.
+
 ### JONES-LINKING-ONE-TOP-RANK
 
 [Linking-one resolutions obstruct near fibering](jones-unknot/LINKING_ONE.md)
@@ -71493,6 +71549,7 @@ Tracked obligations from the catalogue:
 - **GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT** (mathematical; open): Find a nontrivial knot with unit Jones polynomial or prove unknot detection. More general four-braid scalar trace cancellation remains open here.
 - **GAP-JONES-NONSPLIT-UNKNOT-BAND** (mathematical; open): Construct a nonsplit oriented two-component link with the unlink Jones polynomial that bands to the unknot. A surviving EKT-type Hopf clasp needs a nonrational tangle of denominator determinant zero, and the named EKT families are excluded. With unknotted numerator closures such a nonsplit Hopf clasp requires reduced mod-two Khovanov rank at least 66.
 - **GAP-JONES-FOUR-BRAID-UNKNOTTING-ONE** (mathematical; open): There exists a knot of braid index at most four with unknotting number exactly one and Jones polynomial 1.
+- **GAP-JONES-NONZERO-FLOER-SLOPE** (mathematical; open): There exists a genuine preferred strong inversion quotient with positive mod-two Watson rank, zero integer Watson Euler polynomial and nonzero Floer slope.
 - **GAP-MRC-INTERLEAVED-PLAT-THREE-MERIDIAN-TUPLE** (mathematical; falsified): The proposed generating triple of one unknot and two trefoil meridians cannot exist. Theorem P1 forces four meridians even when conjugation and orientation are unrestricted.
 - **GAP-MRC-PROTECTED-UNIT-IDEAL** (mathematical; open): Exhibit b>=5, k>=0 and a rational polynomial identity 1=sum h_i P_i for the E5 equations at rank b−1. This would give a prime gap of at least two by E1. Corollary E6 can eliminate progressions using positive complex witnesses. A failed bounded search is insufficient.
 - **GAP-MRC-PROTECTED-ORDINARY-FOUR** (mathematical; open): Exhibit b>=5 and k>=0 such that the group of K_(b,k) has ordinary rank four. R2 leaves only three and four. A uniform generating triple would refute this existence target.
@@ -71508,6 +71565,7 @@ Tracked obligations from the catalogue:
 - **GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT — mathematical; open.** [Find a nontrivial knot with unit Jones polynomial or prove unknot detection. A four-braid counterexample must avoid both the retained seven-block family and writhe 5 modulo 10. A candidate needs a separate proof of knot nontriviality.](jones-unknot/FOUR_BRAID_TRACE_CANCELLATION.md)
 - **GAP-JONES-NONSPLIT-UNKNOT-BAND — mathematical; open.** [Construct a nonsplit oriented two-component link with the unlink Jones polynomial that bands to the unknot. A surviving EKT-type Hopf clasp needs a nonrational tangle of denominator determinant zero, and the named EKT families are excluded.](jones-unknot/EKT_BAND_HOMOLOGY.md)
 - **GAP-JONES-FOUR-BRAID-UNKNOTTING-ONE — mathematical; open.** [Does a knot of braid index at most four and unknotting number one have unit Jones polynomial? The surviving folds are parabolic or primitive hyperbolic. The banding braid indices tend to infinity.](jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md)
+- **GAP-JONES-NONZERO-FLOER-SLOPE — mathematical; open.** [Can an actual preferred quotient with positive Watson rank and zero integer Watson Euler polynomial have nonzero Floer slope? Equivalently, can the four pointed Hopf maps from the meridian have combined rank zero or eight?](jones-unknot/RATIONAL_HOPF_MAPS.md)
 - **GAP-MRC-PROTECTED-UNIT-IDEAL — mathematical; open.** [Exhibit b>=5, k>=0 and a rational polynomial identity 1=sum h_i P_i for the E5 equations at rank b−1. This would give a prime gap of at least two by E1. Corollary E6 can eliminate progressions using positive complex witnesses. A failed bounded search is insufficient.](meridional-rank/representations/EFFECTIVE_PROTECTED_FILLINGS.md)
 - **GAP-MRC-PROTECTED-ORDINARY-FOUR — mathematical; open.** [Exhibit b>=5 and k>=0 such that the group of K_(b,k) has ordinary rank four. R2 leaves only three and four. A uniform generating triple would refute this existence target.](meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md)
 
