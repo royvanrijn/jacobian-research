@@ -200330,11 +200330,11 @@
           "title": "A marked pair of odd cycles and a one-unit cut deficit",
           "scope": "From a colouring of one edge contraction of a simple sphere triangulation, obtain a colouring or a dual perfect matching with exactly two odd complementary cycles joined by the marked edge. Alternating signs off its endpoints give cut deficit at most one. Every violation separates the endpoints and has cut size 1 modulo 4.",
           "proof_type": "written",
-          "verification_note": "Written proof using face differences and a signed flow. The final exchange remains open.",
+          "verification_note": "Written proof using face differences and a signed flow. COMB-PARITY-EXCHANGE rules out a universal one-cycle conclusion.",
           "sources": [
             {
               "path": "combinatorics/KEMPE_PARITY.md",
-              "sha256": "8cf9008b074a27519f394637106e434b8e83a44918a2d6860fd0cb6fb22ccc99",
+              "sha256": "36a6e33dc7ca64caf03d9815d1f5b52b54035900199848144986e9778b590c5e",
               "locator": "Theorem (Reduction to one marked edge)."
             }
           ]
@@ -200362,7 +200362,7 @@
           "sources": [
             {
               "path": "combinatorics/KEMPE_PARITY.md",
-              "sha256": "8cf9008b074a27519f394637106e434b8e83a44918a2d6860fd0cb6fb22ccc99",
+              "sha256": "36a6e33dc7ca64caf03d9815d1f5b52b54035900199848144986e9778b590c5e",
               "locator": "Proposition (Exact deficit)."
             }
           ]
@@ -200390,8 +200390,60 @@
           "sources": [
             {
               "path": "combinatorics/KEMPE_PARITY.md",
-              "sha256": "8cf9008b074a27519f394637106e434b8e83a44918a2d6860fd0cb6fb22ccc99",
+              "sha256": "36a6e33dc7ca64caf03d9815d1f5b52b54035900199848144986e9778b590c5e",
               "locator": "Theorem (One cycle on the trapped examples)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_kempe_exchange.py",
+          "artifact_hash": "sha256:d3f4b3f2513500b37a32db88e0df3649ad9a6306a6a1cff4b6af2001ff7d8b45",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/KEMPE_EXCHANGE.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_kempe_exchange.py"
+          ],
+          "id": "COMB-PARITY-EXCHANGE",
+          "title": "One alternating exchange can fail even without separating triangles",
+          "scope": "A 25-vertex counterexample and, for every positive k, a simple sphere triangulation on 49k+2 vertices without separating triangles. From a dual matching with two odd 5-cycles joined by a marked edge, successful matchings require at least k+1 symmetric-difference cycles, sharply. Two successive exchanges through that edge suffice. Any first exchange through it leaves at least twice the ceiling of k/2 odd cycles, sharply.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Written proof using the eight normalized disk extensions. Internal CPython 3.12.3 checks local certificates, the smaller double and assemblies through k=5.",
+          "sources": [
+            {
+              "path": "combinatorics/KEMPE_EXCHANGE.md",
+              "sha256": "f5588e5f362e9e2d6494b843abecf0ff0acd5c04cfab6951281c43a2dd67d12d",
+              "locator": "Theorem (Cost of a marked repair)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_kempe_exchange.py",
+          "artifact_hash": "sha256:d3f4b3f2513500b37a32db88e0df3649ad9a6306a6a1cff4b6af2001ff7d8b45",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/KEMPE_EXCHANGE.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_kempe_exchange.py"
+          ],
+          "id": "COMB-PARITY-BOTH",
+          "title": "Both binary coordinates from one contraction can fail",
+          "scope": "For every positive m a prescribed colouring of a single edge contraction on the 2m+1 group sphere admits two binary coordinates. For each, the starting matching has just two odd complementary cycles joined by that edge. Every successful matching differs from that start by at least m+1 cycles.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Written gluing argument using the disk constraint. Internal CPython 3.12.3 checks both projections at m=1,2.",
+          "sources": [
+            {
+              "path": "combinatorics/KEMPE_EXCHANGE.md",
+              "sha256": "f5588e5f362e9e2d6494b843abecf0ff0acd5c04cfab6951281c43a2dd67d12d",
+              "locator": "Corollary (Two choices from one contraction)."
             }
           ]
         },
@@ -200730,9 +200782,9 @@
           "source": "combinatorics/KEMPE_SPAN.md"
         },
         {
-          "node": "GAP-COMB-PARITY-CYCLE",
+          "node": "GAP-COMB-PARITY-FIVE",
           "kind": "mathematical",
-          "question": "Can a single alternating cycle through a matching edge joining the only two odd complementary cycles always repair the parity defect in the dual of a sphere triangulation, without using the Four Colour Theorem or an unavoidable set?",
+          "question": "After the small separator reductions, does every four-colouring of a degree-five deletion using four rim colours have a successful first bit at the centre, either directly or after one alternating exchange through an equal-bit spoke?",
           "source": "combinatorics/KEMPE_PARITY.md"
         },
         {
@@ -200780,6 +200832,7 @@
       ],
       "gap_ids": [
         "GAP-COMB-KEMPE-TRIPLE",
+        "GAP-COMB-PARITY-FIVE",
         "GAP-COMB-PARITY-CYCLE",
         "GAP-COMB-CODE-LINEAR-CUBE",
         "VERIFY-COMB-CODE-LOCAL-PAIRINGS",
@@ -200812,7 +200865,7 @@
         "The two deterministic prime constructions at 431 attain limiting rate log₂(4/3)/2. Classical density suffices for termination. Polynomial prime sizes use the 31/32 zero-free region and quantitative Chebotarev. Both selection algorithms take exponential time.",
         "At a degree-five deletion a class can be chosen by the configuration proof. A prescribed trapped class can lose every first bit in its span, even at minimum degree five.",
         "One ternary column gives T_L(N) ≥ c√N (9/5)^(N/4) for large N. Additive inner codes over nine symbols cannot beat (25/81)^n through length 115 or at any length with ternary codimension at most 106. The strict linear rate question remains open here.",
-        "Contraction leaves at most two odd cycles joined by a marked matching edge. A single alternating cycle repairs every tested input from the eight trapped classes and the three indicated families. The general repair remains open. Minimum-weight joins can miss the extendible optimum by a linear amount."
+        "Contraction leaves at most two odd cycles joined by a marked matching edge. One exchange works on the eight trapped classes and their indicated continuations. It fails in general, even without separating triangles. Disjoint exchanges can cost arbitrarily many cycles when two successive exchanges suffice. A degree-five version after small separator reductions remains open."
       ]
     },
     {
@@ -526407,17 +526460,17 @@
           },
           {
             "path": "combinatorics/KEMPE_PARITY.md",
-            "sha256": "8cf9008b074a27519f394637106e434b8e83a44918a2d6860fd0cb6fb22ccc99",
+            "sha256": "36a6e33dc7ca64caf03d9815d1f5b52b54035900199848144986e9778b590c5e",
             "locator": "What would finish a direct proof"
           }
         ],
-        "next_action": "Choose or change the class directly, or settle GAP-COMB-PARITY-CYCLE to obtain a colouring by edge contraction and restrict to the given deletion.",
-        "assessment": "COMB-KEMPE-CHOICE proves existence using unavoidability. COMB-KEMPE-SPAN refutes fixing an arbitrary trapped class even with unlimited sums. A direct argument with a choice of class remains open."
+        "next_action": "Choose or change the class directly, or settle GAP-COMB-PARITY-FIVE and apply degree-five induction after the elementary reductions.",
+        "assessment": "COMB-KEMPE-CHOICE uses unavoidability. COMB-KEMPE-SPAN refutes fixing an arbitrary trapped class even with unlimited sums. COMB-PARITY-EXCHANGE refutes universal one-cycle repair. A direct argument with a choice of class remains open."
       },
       {
-        "id": "GAP-COMB-PARITY-CYCLE",
-        "title": "A single alternating cycle through the marked edge",
-        "scope": "Give a catalogue-free proof or counterexample. In the cubic dual of a simple sphere triangulation, let a perfect matching have exactly two odd complementary cycles joined by a specified matching edge. Some alternating cycle through that edge exchanges the matching to one with only even complementary cycles.",
+        "id": "GAP-COMB-PARITY-FIVE",
+        "title": "Choice of a first bit and spoke at degree five after small separations",
+        "scope": "Give a catalogue-free proof or counterexample. In a simple sphere triangulation of minimum degree five without separating 3- or 4-cycles or a 5-cycle with at least two vertices on each open side, take any degree-five deletion colouring with four rim colours. Choose one of the two partitions in which the singleton pair is nonadjacent and give the centre its bit. The resulting dual matching succeeds or can be made successful by one alternating cycle through one of its two equal-bit spokes.",
         "topic": "combinatorics",
         "kind": "gap",
         "status": "open",
@@ -526428,17 +526481,47 @@
         "sources": [
           {
             "path": "combinatorics/KEMPE_PARITY.md",
-            "sha256": "8cf9008b074a27519f394637106e434b8e83a44918a2d6860fd0cb6fb22ccc99",
+            "sha256": "36a6e33dc7ca64caf03d9815d1f5b52b54035900199848144986e9778b590c5e",
             "locator": "What would finish a direct proof"
           },
           {
-            "path": "combinatorics/PARITY_JOINS.md",
-            "sha256": "d6c6485a946145d1dfdc52d715037e2d8d2b10ab2e280f0755a71355c48a6840",
-            "locator": "Theorem (Linear gap for extendible joins)."
+            "path": "combinatorics/KEMPE_EXCHANGE.md",
+            "sha256": "f5588e5f362e9e2d6494b843abecf0ff0acd5c04cfab6951281c43a2dd67d12d",
+            "locator": "What the induction still needs"
           }
         ],
-        "next_action": "Find a successful first bit whose difference from the starting bit has two connected sides and separates the marked ends in the primal. Equivalently search for a repair by one minimal cut word. A single prescribed turn is equivalent for the universal assertion.",
-        "assessment": "COMB-PARITY-REPAIR proves this for specific marked starts. General alternating-cycle existence omits the parity conclusion. COMB-PARITY-DEFICIT shows that fixed phases can fail. COMB-PARITY-JOINS rules out bounded additive slack in the minimum join search."
+        "next_action": "Exploit the two admissible initial bits and both possible marked edges for each. Check the interaction of alternative choices with separating cycles of length at least six.",
+        "assessment": "The unrestricted matching assertion is false. The repeated disk obstruction uses separating quadrilaterals and degree four. It does not settle the restricted case."
+      },
+      {
+        "id": "GAP-COMB-PARITY-CYCLE",
+        "title": "A single alternating cycle through the marked edge",
+        "scope": "In the cubic dual of every simple sphere triangulation, if a perfect matching has exactly two odd complementary cycles joined by a specified matching edge, some alternating cycle through that edge exchanges the matching to one with only even complementary cycles.",
+        "topic": "combinatorics",
+        "kind": "gap",
+        "status": "falsified",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "sources": [
+          {
+            "path": "combinatorics/KEMPE_EXCHANGE.md",
+            "sha256": "f5588e5f362e9e2d6494b843abecf0ff0acd5c04cfab6951281c43a2dd67d12d",
+            "locator": "Theorem (Cost of a marked repair)."
+          },
+          {
+            "path": "combinatorics/KEMPE_EXCHANGE.md",
+            "sha256": "f5588e5f362e9e2d6494b843abecf0ff0acd5c04cfab6951281c43a2dd67d12d",
+            "locator": "Corollary (Two choices from one contraction)."
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_exchange.py",
+            "sha256": "d3f4b3f2513500b37a32db88e0df3649ad9a6306a6a1cff4b6af2001ff7d8b45",
+            "locator": "Python 3 checker"
+          }
+        ],
+        "assessment": "Refuted by COMB-PARITY-EXCHANGE. Even the number of cycles in a direct symmetric difference is unbounded on triangulations without separating triangles. COMB-PARITY-BOTH handles both available projections of a fixed contraction colouring."
       },
       {
         "id": "GAP-COMB-KEMPE-PRESCRIBED",
@@ -526623,7 +526706,7 @@
         "sources": [
           {
             "path": "combinatorics/KEMPE_PARITY.md",
-            "sha256": "8cf9008b074a27519f394637106e434b8e83a44918a2d6860fd0cb6fb22ccc99",
+            "sha256": "36a6e33dc7ca64caf03d9815d1f5b52b54035900199848144986e9778b590c5e",
             "locator": "The binary codes on the two sides"
           }
         ],
@@ -526641,7 +526724,7 @@
         "sources": [
           {
             "path": "combinatorics/KEMPE_PARITY.md",
-            "sha256": "8cf9008b074a27519f394637106e434b8e83a44918a2d6860fd0cb6fb22ccc99",
+            "sha256": "36a6e33dc7ca64caf03d9815d1f5b52b54035900199848144986e9778b590c5e",
             "locator": "Lemma (Prescribing a turn)."
           }
         ],
@@ -526674,6 +526757,42 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-COMB-PARITY-EXCHANGE",
+        "title": "Two finite obstructions to a single alternating exchange",
+        "scope": "Enumerate the 1084 perfect matchings of the smaller double, check the eight normalized colourings needed for the disk constraint, and verify local bit, path and colouring witnesses for the repeated disk construction.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_kempe_exchange.py",
+            "sha256": "d3f4b3f2513500b37a32db88e0df3649ad9a6306a6a1cff4b6af2001ff7d8b45",
+            "locator": "Python 3 checker"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-COMB-KEMPE-SEPARATORS",
+        "title": "Small degrees and short separators before unavoidability",
+        "scope": "In a least-order planar counterexample completed to a triangulation, minimum degree is five, no triangle or quadrilateral separates, and no five-cycle has at least two vertices on each open side. Use only the induction and gluing argument before the structural theorem.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/KEMPE_RINGS.md",
+            "sha256": "eb455d31a2b1c8e00391c968e2cd69044b167c89ed75a27450bd0b8d3948110d",
+            "locator": "Choosing the class at a degree-five vertex"
+          }
+        ],
+        "evidence_type": "written_proof"
       },
       {
         "id": "EXT-COMB-GRENIE-MOLTENI-CHEBOTAREV",
@@ -843809,7 +843928,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_PARITY.md",
-          "sha256": "8cf9008b074a27519f394637106e434b8e83a44918a2d6860fd0cb6fb22ccc99",
+          "sha256": "36a6e33dc7ca64caf03d9815d1f5b52b54035900199848144986e9778b590c5e",
           "locator": "The binary codes on the two sides"
         }
       },
@@ -843823,7 +843942,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_PARITY.md",
-          "sha256": "8cf9008b074a27519f394637106e434b8e83a44918a2d6860fd0cb6fb22ccc99",
+          "sha256": "36a6e33dc7ca64caf03d9815d1f5b52b54035900199848144986e9778b590c5e",
           "locator": "Lemma (Prescribing a turn)."
         }
       },
@@ -843837,7 +843956,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_PARITY.md",
-          "sha256": "8cf9008b074a27519f394637106e434b8e83a44918a2d6860fd0cb6fb22ccc99",
+          "sha256": "36a6e33dc7ca64caf03d9815d1f5b52b54035900199848144986e9778b590c5e",
           "locator": "Theorem (Reduction to one marked edge)."
         }
       },
@@ -843852,7 +843971,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_PARITY.md",
-          "sha256": "8cf9008b074a27519f394637106e434b8e83a44918a2d6860fd0cb6fb22ccc99",
+          "sha256": "36a6e33dc7ca64caf03d9815d1f5b52b54035900199848144986e9778b590c5e",
           "locator": "Proposition (Exact deficit)."
         }
       },
@@ -843871,8 +843990,38 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_PARITY.md",
-          "sha256": "8cf9008b074a27519f394637106e434b8e83a44918a2d6860fd0cb6fb22ccc99",
+          "sha256": "36a6e33dc7ca64caf03d9815d1f5b52b54035900199848144986e9778b590c5e",
           "locator": "Theorem (One cycle on the trapped examples)."
+        }
+      },
+      {
+        "id": "RULE-COMB-PARITY-EXCHANGE",
+        "premises": [
+          "SRC-COMB-PARITY-DUAL",
+          "SRC-COMB-PARITY-EXCHANGE"
+        ],
+        "conclusion": "COMB-PARITY-EXCHANGE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/KEMPE_EXCHANGE.md",
+          "sha256": "f5588e5f362e9e2d6494b843abecf0ff0acd5c04cfab6951281c43a2dd67d12d",
+          "locator": "Theorem (Cost of a marked repair)."
+        }
+      },
+      {
+        "id": "RULE-COMB-PARITY-BOTH",
+        "premises": [
+          "COMB-PARITY-EXCHANGE",
+          "COMB-PARITY-MARKED"
+        ],
+        "conclusion": "COMB-PARITY-BOTH",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/KEMPE_EXCHANGE.md",
+          "sha256": "f5588e5f362e9e2d6494b843abecf0ff0acd5c04cfab6951281c43a2dd67d12d",
+          "locator": "Corollary (Two choices from one contraction)."
         }
       },
       {
@@ -843893,14 +844042,15 @@
         "id": "RULE-GAP-COMB-KEMPE-TRIPLE",
         "premises": [
           "COMB-PARITY-MARKED",
-          "GAP-COMB-PARITY-CYCLE"
+          "GAP-COMB-PARITY-FIVE",
+          "SRC-COMB-KEMPE-SEPARATORS"
         ],
         "conclusion": "GAP-COMB-KEMPE-TRIPLE",
         "status": "proved",
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_PARITY.md",
-          "sha256": "8cf9008b074a27519f394637106e434b8e83a44918a2d6860fd0cb6fb22ccc99",
+          "sha256": "36a6e33dc7ca64caf03d9815d1f5b52b54035900199848144986e9778b590c5e",
           "locator": "What would finish a direct proof"
         }
       },
@@ -1018981,6 +1019131,30 @@
           ],
           "verification": "source_read",
           "verification_basis": "Read the specified-edge alternating-cycle statement. It does not impose even complementary cycles."
+        },
+        {
+          "id": "REF-COMB-PARITY-RECONFIGURATION",
+          "title": "Shortest Reconfiguration of Perfect Matchings via Alternating Cycles",
+          "title_status": "source_title",
+          "citation": "Takehiro Ito, Naonori Kakimura, Naoyuki Kamiyama, Yusuke Kobayashi and Yoshio Okamoto, arXiv:1907.01700v1, §1 and Figure 1.",
+          "identifiers": {},
+          "urls": [
+            "https://arxiv.org/pdf/1907.01700#page=2"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "combinatorics/KEMPE_EXCHANGE.md",
+              "locator": "Why one alternating cycle can fail",
+              "role": "context",
+              "nodes": [
+                "COMB-PARITY-EXCHANGE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the definition for perfect matchings and the edge reuse example for a prescribed target. The minimum over all successful targets is proved here."
         },
         {
           "id": "REF-COMB-PARITY-TILLEY",
@@ -1387858,7 +1388032,8 @@
           "claims": [
             "COMB-KEMPE-INTERVALS",
             "COMB-KEMPE-RINGS",
-            "COMB-KEMPE-CHOICE"
+            "COMB-KEMPE-CHOICE",
+            "SRC-COMB-KEMPE-SEPARATORS"
           ],
           "dependencies": [
             "SRC-COMB-KEMPE-INTERVALS",
@@ -1426225,7 +1426400,7 @@
         },
         {
           "path": "combinatorics/KEMPE_PARITY.md",
-          "sha256": "8cf9008b074a27519f394637106e434b8e83a44918a2d6860fd0cb6fb22ccc99",
+          "sha256": "36a6e33dc7ca64caf03d9815d1f5b52b54035900199848144986e9778b590c5e",
           "role": "evidence",
           "claims": [
             "COMB-PARITY-MARKED",
@@ -1426241,13 +1426416,17 @@
             "COMB-KEMPE-FAMILY",
             "COMB-KEMPE-SPAN",
             "SRC-COMB-KEMPE-SPLIT",
-            "COMB-PARITY-JOINS"
+            "COMB-PARITY-JOINS",
+            "COMB-PARITY-EXCHANGE",
+            "COMB-PARITY-BOTH",
+            "SRC-COMB-KEMPE-SEPARATORS"
           ],
           "gaps": [
             "GAP-COMB-KEMPE-TRIPLE",
-            "GAP-COMB-PARITY-CYCLE"
+            "GAP-COMB-PARITY-CYCLE",
+            "GAP-COMB-PARITY-FIVE"
           ],
-          "explanation": "One marked edge, a sharp cut deficit and a one-cycle repair on specified trapped classes. The universal implication is conditional on the marked repair goal.",
+          "explanation": "One marked edge, a sharp cut deficit and a one-cycle repair on specified trapped classes. The degree-five implication uses the elementary separator reductions only.",
           "statements": [
             {
               "locator": "Theorem (Reduction to one marked edge).",
@@ -1426314,6 +1426493,59 @@
               "title": "Theorem (Linear gap for extendible joins).",
               "nodes": [
                 "COMB-PARITY-JOINS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_kempe_exchange.py",
+          "sha256": "d3f4b3f2513500b37a32db88e0df3649ad9a6306a6a1cff4b6af2001ff7d8b45",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-COMB-PARITY-EXCHANGE"
+          ],
+          "gaps": [],
+          "explanation": "Enumerate the 1084 perfect matchings of the smaller double, check the eight normalized colourings needed for the disk constraint, and verify local bit, path and colouring witnesses for the repeated disk construction.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/KEMPE_EXCHANGE.md",
+          "sha256": "f5588e5f362e9e2d6494b843abecf0ff0acd5c04cfab6951281c43a2dd67d12d",
+          "role": "evidence",
+          "claims": [
+            "COMB-PARITY-EXCHANGE",
+            "COMB-PARITY-BOTH"
+          ],
+          "dependencies": [
+            "SRC-COMB-PARITY-DUAL",
+            "SRC-COMB-PARITY-EXCHANGE",
+            "COMB-PARITY-MARKED"
+          ],
+          "gaps": [
+            "GAP-COMB-PARITY-CYCLE",
+            "GAP-COMB-PARITY-FIVE"
+          ],
+          "explanation": "A finite counterexample, a sharp family for direct and successive exchanges and an obstruction for two projections of one contraction colouring.",
+          "statements": [
+            {
+              "locator": "Theorem (Cost of a marked repair).",
+              "kind": "theorem",
+              "line": 17,
+              "title": "Theorem (Cost of a marked repair).",
+              "nodes": [
+                "COMB-PARITY-EXCHANGE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Two choices from one contraction).",
+              "kind": "corollary",
+              "line": 260,
+              "title": "Corollary (Two choices from one contraction).",
+              "nodes": [
+                "COMB-PARITY-BOTH"
               ],
               "mapping_kind": "exact-statement"
             }

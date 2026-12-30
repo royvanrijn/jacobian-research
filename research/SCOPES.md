@@ -131686,7 +131686,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
-**Computed obligation progress:** 9 open.
+**Computed obligation progress:** 1 falsified; 9 open.
 
 Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.
 
@@ -131732,7 +131732,7 @@ At a degree-five deletion a class can be chosen by the configuration proof. A pr
 
 One ternary column gives T_L(N) ≥ c√N (9/5)^(N/4) for large N. Additive inner codes over nine symbols cannot beat (25/81)^n through length 115 or at any length with ternary codimension at most 106. The strict linear rate question remains open here.
 
-Contraction leaves at most two odd cycles joined by a marked matching edge. A single alternating cycle repairs every tested input from the eight trapped classes and the three indicated families. The general repair remains open. Minimum-weight joins can miss the extendible optimum by a linear amount.
+Contraction leaves at most two odd cycles joined by a marked matching edge. One exchange works on the eight trapped classes and their indicated continuations. It fails in general, even without separating triangles. Disjoint exchanges can cost arbitrarily many cycles when two successive exchanges suffice. A degree-five version after small separator reductions remains open.
 
 ### COMB-PETERSEN-52
 
@@ -133556,7 +133556,7 @@ Contraction leaves at most two odd cycles joined by a marked matching edge. A si
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Written proof using face differences and a signed flow. The final exchange remains open.
+**Verification limits:** Written proof using face differences and a signed flow. COMB-PARITY-EXCHANGE rules out a universal one-cycle conclusion.
 
 ### COMB-PARITY-DEFICIT
 
@@ -133585,6 +133585,34 @@ Contraction leaves at most two odd cycles joined by a marked matching edge. A si
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal CPython 3.12.3 checks all 1736 turn cases by explicit colourings. Infinite continuations use the written connectivity transfer.
+
+### COMB-PARITY-EXCHANGE
+
+[One alternating exchange can fail even without separating triangles](combinatorics/KEMPE_EXCHANGE.md)
+
+**Exact scope:** A 25-vertex counterexample and, for every positive k, a simple sphere triangulation on 49k+2 vertices without separating triangles. From a dual matching with two odd 5-cycles joined by a marked edge, successful matchings require at least k+1 symmetric-difference cycles, sharply. Two successive exchanges through that edge suffice. Any first exchange through it leaves at least twice the ceiling of k/2 odd cycles, sharply.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof using the eight normalized disk extensions. Internal CPython 3.12.3 checks local certificates, the smaller double and assemblies through k=5.
+
+### COMB-PARITY-BOTH
+
+[Both binary coordinates from one contraction can fail](combinatorics/KEMPE_EXCHANGE.md)
+
+**Exact scope:** For every positive m a prescribed colouring of a single edge contraction on the 2m+1 group sphere admits two binary coordinates. For each, the starting matching has just two odd complementary cycles joined by that edge. Every successful matching differs from that start by at least m+1 cycles.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written gluing argument using the disk constraint. Internal CPython 3.12.3 checks both projections at m=1,2.
 
 ### COMB-PARITY-JOINS
 
@@ -133792,7 +133820,8 @@ Contraction leaves at most two odd cycles joined by a marked matching edge. A si
 ### Topic obligations
 
 - **GAP-COMB-KEMPE-TRIPLE** (mathematical; open): Without invoking the Four Colour Theorem or a catalogue of unavoidable configurations, give a direct argument at a degree-five vertex of a simple sphere triangulation with four-colourable deletion finding some Kempe class and at most three of its cuts whose sum lifts to a first bit with bipartite equal-bit graph.
-- **GAP-COMB-PARITY-CYCLE** (mathematical; open): Give a catalogue-free proof or counterexample. In the cubic dual of a simple sphere triangulation, let a perfect matching have exactly two odd complementary cycles joined by a specified matching edge. Some alternating cycle through that edge exchanges the matching to one with only even complementary cycles.
+- **GAP-COMB-PARITY-FIVE** (mathematical; open): Give a catalogue-free proof or counterexample. In a simple sphere triangulation of minimum degree five without separating 3- or 4-cycles or a 5-cycle with at least two vertices on each open side, take any degree-five deletion colouring with four rim colours. Choose one of the two partitions in which the singleton pair is nonadjacent and give the centre its bit. The resulting dual matching succeeds or can be made successful by one alternating cycle through one of its two equal-bit spokes.
+- **GAP-COMB-PARITY-CYCLE** (mathematical; falsified): In the cubic dual of every simple sphere triangulation, if a perfect matching has exactly two odd complementary cycles joined by a specified matching edge, some alternating cycle through that edge exchanges the matching to one with only even complementary cycles.
 - **GAP-COMB-CODE-LINEAR-CUBE** (mathematical; open): Can O(m+1) distinct primes in disjoint blocks realise all the prescribed elementary groups simultaneously at rank zero on the full cube for every length-m code?
 - **VERIFY-COMB-CODE-LOCAL-PAIRINGS** (verification; open): Independently check the reference curve and local lifts in (3)–(6), the disappearance of quadratic terms on new left coordinates and the noncircular construction (7).
 - **GAP-COMB-THETA-CONSECUTIVE** (mathematical; open): With the same fixed theta multipliers for a nontrivial code and one fixed eligible residue modulo 1724, does every ordered list of arbitrary finite length occur on consecutive primes of that class?
@@ -133804,7 +133833,7 @@ Contraction leaves at most two odd cycles joined by a marked matching edge. A si
 Tracked obligations from the catalogue:
 
 - **GAP-COMB-KEMPE-TRIPLE — mathematical; open.** [Can one choose a class directly at a degree-five deletion and find a successful sum of at most three cuts without an unavoidable set? A prescribed class can fail even with arbitrary sums.](combinatorics/KEMPE_SPAN.md)
-- **GAP-COMB-PARITY-CYCLE — mathematical; open.** [Can a single alternating cycle through a matching edge joining the only two odd complementary cycles always repair the parity defect in the dual of a sphere triangulation, without using the Four Colour Theorem or an unavoidable set?](combinatorics/KEMPE_PARITY.md)
+- **GAP-COMB-PARITY-FIVE — mathematical; open.** [After the small separator reductions, does every four-colouring of a degree-five deletion using four rim colours have a successful first bit at the centre, either directly or after one alternating exchange through an equal-bit spoke?](combinatorics/KEMPE_PARITY.md)
 - **GAP-COMB-CODE-LINEAR-CUBE — mathematical; open.** [Can O(m+1) distinct primes in disjoint blocks realise all the prescribed elementary groups simultaneously at rank zero on the full cube for every length-m code?](combinatorics/CODE_L_VALUES.md)
 - **VERIFY-COMB-CODE-LOCAL-PAIRINGS — verification; open.** [Independently check the reference curve and local lifts in (3)–(6), the disappearance of quadratic terms on new left coordinates and the noncircular construction (7).](combinatorics/CODE_L_VALUES.md)
 - **GAP-COMB-THETA-CONSECUTIVE — mathematical; open.** [With the same fixed theta multipliers for a nontrivial code and one fixed eligible residue modulo 1724, does every ordered list of arbitrary finite length occur on consecutive primes of that class?](combinatorics/THETA_CONSECUTIVE.md)

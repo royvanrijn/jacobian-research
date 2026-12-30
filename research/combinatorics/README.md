@@ -140,6 +140,8 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | A marked pair of odd cycles and a one-unit cut deficit | Internal result | proved | [Source](KEMPE_PARITY.md) |
 | Exact matching deficit for an external bisection | Internal result | proved | [Source](KEMPE_PARITY.md) |
 | A single alternating cycle repairs the eight trapped examples | Internal result | proved | [Source](KEMPE_PARITY.md) |
+| One alternating exchange can fail even without separating triangles | Internal result | proved | [Source](KEMPE_EXCHANGE.md) |
+| Both binary coordinates from one contraction can fail | Internal result | proved | [Source](KEMPE_EXCHANGE.md) |
 | A linear cost gap for joins inside dual perfect matchings | Internal result | proved | [Source](PARITY_JOINS.md) |
 | Two bounds for gluing split witnesses | Internal result | proved | [Source](SPLIT_SPECTRUM.md) |
 | Every dimension from three to ten on one snark | Internal result | proved | [Source](SPLIT_SPECTRUM.md) |
@@ -154,7 +156,7 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Four binary queries remain optimal under adaptive choice | Internal result | proved | [Source](SPLIT_READINGS.md) |
 | Census of the 374 binary observation kernels | Internal result | proved | [Source](SPLIT_READINGS.md) |
 
-**Computed obligations:** 9 unresolved; 0 resolved within their exact scope.
+**Computed obligations:** 9 unresolved; 1 resolved within their exact scope.
 
 
 Scope limits:
@@ -181,12 +183,12 @@ Scope limits:
 - The two deterministic prime constructions at 431 attain limiting rate log₂(4/3)/2. Classical density suffices for termination. Polynomial prime sizes use the 31/32 zero-free region and quantitative Chebotarev. Both selection algorithms take exponential time.
 - At a degree-five deletion a class can be chosen by the configuration proof. A prescribed trapped class can lose every first bit in its span, even at minimum degree five.
 - One ternary column gives T_L(N) ≥ c√N (9/5)^(N/4) for large N. Additive inner codes over nine symbols cannot beat (25/81)^n through length 115 or at any length with ternary codimension at most 106. The strict linear rate question remains open here.
-- Contraction leaves at most two odd cycles joined by a marked matching edge. A single alternating cycle repairs every tested input from the eight trapped classes and the three indicated families. The general repair remains open. Minimum-weight joins can miss the extendible optimum by a linear amount.
+- Contraction leaves at most two odd cycles joined by a marked matching edge. One exchange works on the eight trapped classes and their indicated continuations. It fails in general, even without separating triangles. Disjoint exchanges can cost arbitrarily many cycles when two successive exchanges suffice. A degree-five version after small separator reductions remains open.
 
 Tracked obligations (computed states):
 
 - **mathematical / open:** [Can one choose a class directly at a degree-five deletion and find a successful sum of at most three cuts without an unavoidable set? A prescribed class can fail even with arbitrary sums.](KEMPE_SPAN.md) — GAP-COMB-KEMPE-TRIPLE
-- **mathematical / open:** [Can a single alternating cycle through a matching edge joining the only two odd complementary cycles always repair the parity defect in the dual of a sphere triangulation, without using the Four Colour Theorem or an unavoidable set?](KEMPE_PARITY.md) — GAP-COMB-PARITY-CYCLE
+- **mathematical / open:** [After the small separator reductions, does every four-colouring of a degree-five deletion using four rim colours have a successful first bit at the centre, either directly or after one alternating exchange through an equal-bit spoke?](KEMPE_PARITY.md) — GAP-COMB-PARITY-FIVE
 - **mathematical / open:** [Can O(m+1) distinct primes in disjoint blocks realise all the prescribed elementary groups simultaneously at rank zero on the full cube for every length-m code?](CODE_L_VALUES.md) — GAP-COMB-CODE-LINEAR-CUBE
 - **verification / open:** [Independently check the reference curve and local lifts in (3)–(6), the disappearance of quadratic terms on new left coordinates and the noncircular construction (7).](CODE_L_VALUES.md) — VERIFY-COMB-CODE-LOCAL-PAIRINGS
 - **mathematical / open:** [With the same fixed theta multipliers for a nontrivial code and one fixed eligible residue modulo 1724, does every ordered list of arbitrary finite length occur on consecutive primes of that class?](THETA_CONSECUTIVE.md) — GAP-COMB-THETA-CONSECUTIVE

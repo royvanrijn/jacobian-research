@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 3408 cited resources; 1256 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 3409 cited resources; 1256 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-333 scoped comparisons name 900 DAG nodes, including 403 of 9007 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+333 scoped comparisons name 900 DAG nodes, including 403 of 9009 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -2987,6 +2987,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Shimura varieties at level Γ₁(p^∞) and Galois representations](https://arxiv.org/pdf/1804.00136#page=49) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-HECKE-BIANCHI-FULL, EXT-HECKE-BIANCHI-CGHJ |
 | [Shnidman and Weiss](https://arxiv.org/abs/2112.12864) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [Short consecutive products cover every residue](https://itsdavis.com/solved-conjectures/results/erdos-404-factorial-sums/hankel/) | webpage | source_read | not retained; citation/application boundary recorded | 1 uses; FACT-ERDOS404-PRESCRIBED-PRODUCT-MINORS |
+| [Shortest Reconfiguration of Perfect Matchings via Alternating Cycles](https://arxiv.org/pdf/1907.01700#page=2) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; COMB-PARITY-EXCHANGE |
 | [Siegel modular forms (mod p) and algebraic modular forms](https://arxiv.org/abs/math/0306224) | paper | source_read | not retained; citation/application boundary recorded | 2 uses;  |
 | [Siegel's theorem via the Lawrence-Venkatesh method](https://arxiv.org/abs/2101.07111v2) | preprint | source_read | [arithmetic/sources/noordman-siegel-2101.07111v2.pdf](arithmetic/sources/noordman-siegel-2101.07111v2.pdf) :: Corollary4.3p9: finiteness of S-integral points on elliptic curves. Supports a scoped genus-one squareclass obstruction, not existence for675 | 1 uses; ARITH-ERDOS675-FINITE-SQUARECLASS-OBSTRUCTION, EXT-ERDOS675-SIEGEL-ELLIPTIC-INTEGRAL-POINTS |
 | [Sieve Methods](https://books.google.com/books?id=keKvAAAAQBAJ&pg=PA310) | book | citation_only | not retained; citation/application boundary recorded | 2 uses; GAP-ERDOS675-HR-NUMERICAL-CHOICE |

@@ -4,7 +4,9 @@ A single operation works on the trapped classes that defeated the entire
 linear span in [the earlier construction](KEMPE_SPAN.md). It consists of
 flipping a bit on one connected region whose complement is connected.
 In the dual it exchanges the two halves of one alternating cycle.
-The general existence of such a repair is **open here**.
+The [universal assertion is false](KEMPE_EXCHANGE.md). It can fail
+even without separating triangles and with both choices of binary
+coordinate from one given contraction colouring.
 
 ## The binary codes on the two sides
 
@@ -297,16 +299,47 @@ marked edge, with no turn prescribed, for every such matching.
 [Gawrychowski and Wasylkiewicz, Lemma 2](https://drops.dagstuhl.de/storage/00lipics/lipics-vol308-esa2024/LIPIcs.ESA.2024.59/LIPIcs.ESA.2024.59.pdf#page=6)
 give an alternating cycle through any specified edge for a perfect
 matching of a bridgeless cubic multigraph. Their conclusion does not
-control the parity after the exchange. This is the missing assertion
-in this approach.
+control the parity after the exchange. The [disk construction](KEMPE_EXCHANGE.md)
+rules out this stronger target. It also rules out replacing one cycle
+by a bounded number of disjoint exchanges from the same start.
 
-Indeed a least-order planar counterexample could be completed to a
+A least-order planar counterexample could be completed to a
 simple triangulation. Contracting any edge and simplifying yields a
-smaller planar graph, hence a starting colouring. Repair gives an
-even complementary factor and therefore a colouring, a contradiction.
+smaller planar graph, hence a starting colouring. A repair for even
+one such start would give an even complementary factor and therefore
+a colouring, a contradiction.
 This reduction uses no configuration list. Restricting the resulting
 colouring to any degree-five deletion would also supply a class with
 a successful first cut of length one.
+
+A more focused sufficient assertion remains open here. Use only the
+[small-degree and separator arguments](KEMPE_RINGS.md#choosing-the-class-at-a-degree-five-vertex)
+in the induction, stopping before the structural theorem. They leave
+a simple sphere triangulation of minimum degree five with no separating
+triangle or quadrilateral and no five-cycle with at least two vertices
+on each open side. Euler's formula gives a degree-five vertex \(v\).
+
+Take a proper colouring of the smaller graph \(G-v\). If its rim
+uses at most three colours, extend immediately. Otherwise one colour
+occurs twice and three occur once. Write the cyclic rim as \(A,B,A,C,D\).
+For any partition into two pairs, one bit occurs three times, so two consecutive
+rim vertices have that bit. The centre must take the other bit.
+The pair \(C,D\) is adjacent and therefore impossible as the centre's
+pair. The two remaining options \(B,C\) and \(B,D\) both give
+nonconstant faces. For either equal-bit spoke give
+\(v\) the full colour of its other end. This leaves just that spoke
+improper. By the marked-edge proof, if the first bit fails then
+**both** spokes join the same two odd cycles in the dual.
+
+Thus it would suffice to prove, for every such rim colouring on this
+restricted class, that one of the two bits succeeds already
+or admits a single alternating repair through one of its two
+equal-bit spokes. This allows a choice of bit and edge. It requires
+no prescribed turn. A proof would complete the induction and give the
+class on a degree-five deletion by restriction as above. The
+counterexamples have separating quadrilaterals. They do not decide
+this question. Even a method that first changes the deletion colouring
+could suffice for the original induction.
 
 One possible shortcut would invoke normality of the cut polytope or
 the general planar edge-colouring theorem. In
