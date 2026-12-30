@@ -5,8 +5,8 @@ is open here. We can settle which exterior connections can occur
 simultaneously. For one boundary colouring the three noncrossing
 pairings are completely independent. Even after specifying one
 nonempty switch, the other two pairings before and after it are free.
-One switch and all possible switches **in the same exterior** give
-different questions.
+For all switches **in the same exterior**, the stronger condition of a
+[common second bit can fail](KEMPE_COMMON.md) even at order 42.
 
 The third pairing also gives positive results. It certifies repairs
 for eight of the thirteen possible triples remaining in the
@@ -468,8 +468,9 @@ of components of \(F_x(E)\) to obtain the possible \(y\)'s. For
 each \(y\), try as differences all sums of indicators of components
 of \(F_y(E)\). Complete each difference on the omitted vertices
 and test the marks, the two connected sides and bipartiteness of
-\(F_z(G)\). This exhausts precisely the repairs satisfying (1). A
-failure of this stronger test would not disprove the conjecture.
+\(F_z(G)\). This exhausts precisely the repairs satisfying (1). The
+[order 42 example](KEMPE_COMMON.md) fails this stronger test for
+both starts while admitting ordinary repairs.
 
 **Proposition (Shared exterior bit).**
 On the [plantri sample through order 24](KEMPE_FIVE.md#finite-census),
@@ -542,8 +543,7 @@ The two realization theorems prevent excluding a triple, or a single
 prescribed response to a nonempty switch, using only the word, the
 individual noncrossing conditions and internal six-connectivity. They do not say that an
 adversarial choice of responses to **all** switches can be realized
-by one colouring. A sufficient next step would be to prove that for
-at least one admissible \(x\) some choice of the common second bit
-on the full exterior permits a repair, whenever both immediate tests
-fail. The remaining unrestricted claim still includes degree sums
-above 27 and arbitrarily long rings.
+by one colouring. The [strand parity test and two examples](KEMPE_COMMON.md)
+settle the common-second-coordinate question negatively. The
+one-of-four conjecture still includes degree sums above 27 and
+arbitrarily long rings.

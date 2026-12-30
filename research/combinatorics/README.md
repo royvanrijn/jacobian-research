@@ -177,6 +177,10 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Restrictions from the third pairing and the next ring | Internal result | proved | [Source](KEMPE_COMPATIBILITY.md) |
 | One sphere carries all thirteen candidate triples | Internal result | proved | [Source](KEMPE_COMPATIBILITY.md) |
 | A second bit shared on the exterior in every sampled repair problem | Internal result | proved | [Source](KEMPE_COMPATIBILITY.md) |
+| A common coordinate by alternating parities on each strand | Internal result | proved | [Source](KEMPE_COMMON.md) |
+| The number of rounds holding one coordinate at a time | Internal result | proved | [Source](KEMPE_COMMON.md) |
+| Neither admissible start shares a companion with any target | Internal result | proved | [Source](KEMPE_COMMON.md) |
+| A disconnected difference for every target with a common companion | Internal result | proved | [Source](KEMPE_COMMON.md) |
 | A linear cost gap for joins inside dual perfect matchings | Internal result | proved | [Source](PARITY_JOINS.md) |
 | A joint determinant coefficient for complementary parity and alternating cycles | Internal result | proved | [Source](REPAIR_POLYNOMIAL.md) |
 | A two-by-two recurrence and the cost of incompatible turns | Internal result | proved | [Source](REPAIR_POLYNOMIAL.md) |
@@ -194,7 +198,7 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Four binary queries remain optimal under adaptive choice | Internal result | proved | [Source](SPLIT_READINGS.md) |
 | Census of the 374 binary observation kernels | Internal result | proved | [Source](SPLIT_READINGS.md) |
 
-**Computed obligations:** 11 unresolved; 1 resolved within their exact scope.
+**Computed obligations:** 11 unresolved; 2 resolved within their exact scope.
 
 
 Scope limits:
@@ -221,7 +225,7 @@ Scope limits:
 - The two deterministic prime constructions at 431 attain limiting rate log₂(4/3)/2. Classical density suffices for termination. Polynomial prime sizes use the 31/32 zero-free region and quantitative Chebotarev. Both selection algorithms take exponential time.
 - At a degree-five deletion a class can be chosen by the configuration proof. A prescribed trapped class can lose every first bit in its span, even at minimum degree five.
 - One ternary column gives T_L(N) ≥ c√N (9/5)^(N/4) for large N. Additive inner codes over nine symbols cannot beat (25/81)^n through length 115 or at any length with ternary codimension at most 106. The strict linear rate question remains open here.
-- Contraction leaves at most two odd cycles joined by a marked matching edge. One exchange works on the eight trapped classes and their indicated continuations. It fails in general, even without separating triangles. Disjoint exchanges can cost arbitrarily many cycles when two successive exchanges suffice. At degree five, a local degree condition and a construction with boundary length at most seven give repairs. All three exterior pairings can be prescribed independently even with internal six-connectivity. The one-of-four question remains open.
+- Contraction leaves at most two odd cycles joined by a marked matching edge. One exchange works on the eight trapped classes and their indicated continuations. It fails in general, even without separating triangles. Disjoint exchanges can cost arbitrarily many cycles when two successive exchanges suffice. At degree five, a local degree condition and a construction with boundary length at most seven give repairs. All three exterior pairings can be prescribed independently even with internal six-connectivity. A common exterior second bit can fail for both starts at order 42. The one-of-four question remains open.
 - The repair polynomial counts disjoint alternating cycles. Its least exponent is unbounded even at minimum degree five without separating triangles. The examples still have separating quadrilaterals. They do not bound the number of successive exchanges using intermediate matchings.
 - A strict projective witness requires rank at least seven and nullity at least nine. At length sixteen only rank seven remains. The two-basis minima at ranks seven and eight are 85291 and 390625. Sparse rows or columns, point gluing and the specified complete Tetra couplings give no strict gain at any length.
 

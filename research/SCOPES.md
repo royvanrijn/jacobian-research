@@ -132454,7 +132454,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
-**Computed obligation progress:** 1 falsified; 11 open.
+**Computed obligation progress:** 2 falsified; 11 open.
 
 Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.
 
@@ -132500,7 +132500,7 @@ At a degree-five deletion a class can be chosen by the configuration proof. A pr
 
 One ternary column gives T_L(N) ≥ c√N (9/5)^(N/4) for large N. Additive inner codes over nine symbols cannot beat (25/81)^n through length 115 or at any length with ternary codimension at most 106. The strict linear rate question remains open here.
 
-Contraction leaves at most two odd cycles joined by a marked matching edge. One exchange works on the eight trapped classes and their indicated continuations. It fails in general, even without separating triangles. Disjoint exchanges can cost arbitrarily many cycles when two successive exchanges suffice. At degree five, a local degree condition and a construction with boundary length at most seven give repairs. All three exterior pairings can be prescribed independently even with internal six-connectivity. The one-of-four question remains open.
+Contraction leaves at most two odd cycles joined by a marked matching edge. One exchange works on the eight trapped classes and their indicated continuations. It fails in general, even without separating triangles. Disjoint exchanges can cost arbitrarily many cycles when two successive exchanges suffice. At degree five, a local degree condition and a construction with boundary length at most seven give repairs. All three exterior pairings can be prescribed independently even with internal six-connectivity. A common exterior second bit can fail for both starts at order 42. The one-of-four question remains open.
 
 The repair polynomial counts disjoint alternating cycles. Its least exponent is unbounded even at minimum degree five without separating triangles. The examples still have separating quadrilaterals. They do not bound the number of successive exchanges using intermediate matchings.
 
@@ -134876,6 +134876,62 @@ A strict projective witness requires rank at least seven and nullity at least ni
 
 **Verification limits:** Internal CPython 3.12.3 replay of the small obstruction and trapped classes plus GCC and G++ 13.3.0 replay of plantri 5.8 sample. No universal repair inference.
 
+### COMB-FIVE-PHASES
+
+[A common coordinate by alternating parities on each strand](combinatorics/KEMPE_COMMON.md)
+
+**Exact scope:** On a triangulated disk, a coordinate of a proper colouring and an arbitrary bit admit a common companion precisely when on each strand of the coordinate the edges constant in the other bit occupy one parity of positions. Each untouched strand contributes one free bit modulo overall complement.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof by integrating edge differences on the disk, including closed strands.
+
+### COMB-FIVE-ROUNDS
+
+[The number of rounds holding one coordinate at a time](combinatorics/KEMPE_COMMON.md)
+
+**Exact scope:** For distinct proper disk colourings up to palette, the minimum number of rounds of arbitrary simultaneous flips keeping one coordinate per round equals one plus the distance between their two triples of cuts in the graph of proper pairs, allowing infinite distance.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof comparing common cuts and walks in the graph of proper pairs.
+
+### COMB-FIVE-NOCOMMON
+
+[Neither admissible start shares a companion with any target](combinatorics/KEMPE_COMMON.md)
+
+**Exact scope:** On an internally six-connected sphere of order 42 both starts at a degree-five deletion fail immediately. Neither shares an exterior companion with any of 27190 full target cuts. Exactly three exterior rounds are needed to reach a full colouring restriction, necessarily first holding the sum bit at that length. One target cut repairs both starts through both marks.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof and internal CPython 3.12.3 replay. Component flips and target enumeration agree. No order minimality claim.
+
+### COMB-FIVE-ISLAND
+
+[A disconnected difference for every target with a common companion](combinatorics/KEMPE_COMMON.md)
+
+**Exact scope:** On an internally six-connected sphere of order 43 both starts fail immediately. Each has six full target cuts with a common exterior companion, four crossing a mark. Each difference isolates the same pair of adjacent degree-five vertices for that start. Ordinary repairs through both marks exist for each.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal CPython 3.12.3 replay verifies the separate pair on all shared targets and compares all 42265 target cuts.
+
 ### COMB-PARITY-JOINS
 
 [A linear cost gap for joins inside dual perfect matchings](combinatorics/PARITY_JOINS.md)
@@ -135135,6 +135191,7 @@ A strict projective witness requires rank at least seven and nullity at least ni
 
 - **GAP-COMB-KEMPE-TRIPLE** (mathematical; open): Without invoking the Four Colour Theorem or a catalogue of unavoidable configurations, give a direct argument at a degree-five vertex of a simple sphere triangulation with four-colourable deletion finding some Kempe class and at most three of its cuts whose sum lifts to a first bit with bipartite equal-bit graph.
 - **GAP-COMB-PARITY-FIVE** (mathematical; open): Give a catalogue-free proof or counterexample. In a simple sphere triangulation of minimum degree five without separating 3- or 4-cycles or a 5-cycle with at least two vertices on each open side, take any degree-five deletion colouring with four rim colours. Choose one of the two partitions in which the singleton pair is nonadjacent and give the centre its bit. The resulting dual matching succeeds or can be made successful by one alternating cycle through one of its two equal-bit spokes.
+- **GAP-COMB-PARITY-SHARED** (mathematical; falsified): Under the hypotheses of GAP-COMB-PARITY-FIVE, whenever both immediate tests fail, one admissible starting bit admits a single-cycle repair through a mark whose target cut shares a companion with that starting bit on the induced exterior after deleting the centre and its five neighbours.
 - **GAP-COMB-PAIRING-STRICT** (mathematical; open): For simple sphere triangulations of order at least nine prove 60L>P without invoking the Four Colour Theorem or an unavoidable catalogue. L is the rank-four star sum and P counts labelled Petersen maps on the dual.
 - **GAP-COMB-PARITY-CYCLE** (mathematical; falsified): In the cubic dual of every simple sphere triangulation, if a perfect matching has exactly two odd complementary cycles joined by a specified matching edge, some alternating cycle through that edge exchanges the matching to one with only even complementary cycles.
 - **GAP-COMB-CODE-LINEAR-CUBE** (mathematical; open): Can O(m+1) distinct primes in disjoint blocks realise all the prescribed elementary groups simultaneously at rank zero on the full cube for every length-m code?
