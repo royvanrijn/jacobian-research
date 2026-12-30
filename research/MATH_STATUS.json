@@ -172231,6 +172231,112 @@
           ]
         },
         {
+          "id": "ARITH-HECKE-TWO-FOUR-PAIRINGS",
+          "title": "A Frobenius formula for four first pairings across distinct bases at 431",
+          "state": "proved",
+          "scope": "For distinct d,e in Z with arbitrary common-cell restrictions, take p,p′ with matching old localizations as in (4). The sign of the sum of four first pairing bits on common nonedges, extended by zero off them, is represented by 2^O(|S|) bounded class functions of bounded degree unramified outside S,p,p′, each averaging to zero on every coset of the normal closure of p-inertia.",
+          "canonical_source": "arithmetic/HECKE_TWO_RANDOM.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal cochain argument. The primitive for the sum uses w cup v. The sign reversal kills the old classes and preserves this scalar correction. No field for one absolute bit is assumed.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_TWO_RANDOM.md",
+              "sha256": "858a3b60db118e38e3d1ffa3d9dc244bf64dbc53d8eb403f9ba3543d47a51cd2",
+              "locator": "Lemma 3 and (3)–(8), from the local switches to the sign reversal"
+            },
+            {
+              "path": "arithmetic/HECKE_RADO_PRIME_ROWS.md",
+              "sha256": "4ff9ee8b595e4d07eb60526551381ef394f471db914477f2c7bc9222b3cae413",
+              "locator": "The local test, relaxed lift proof adapted in Lemma 3"
+            },
+            {
+              "path": "arithmetic/HECKE_RADO_FAMILY.md",
+              "sha256": "5bfe3b4b6e50b62d67b328fb4dd389e0b81e190ead26847a43c77ffa0c3851eb",
+              "locator": "The exact graph criterion, individual switches with old conditions fixed"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-TWO-WEIGHTED-COMPARISON",
+          "title": "Weighted cancellation of two-prime pairing differences in a single interval",
+          "state": "proved",
+          "scope": "On all primes in (R,4R] for R≥X^a/2 with a>0 fixed, for d,e≤X in Z with at most (log log X)^2 prime factors, the adjacency sign for one base and the entrywise product of the signed nonedge matrices for distinct bases have normalized cut norm O_a(exp(−b√log R)). Each matrix can be restricted to any one local cell and extended by zero.",
+          "canonical_source": "arithmetic/HECKE_TWO_RANDOM.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Every contributing quotient remains ramified at p. The exceptional fields exclude only O_a(R^(1/4)) possible first vertices. The second bound is for distinct bases.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_TWO_RANDOM.md",
+              "sha256": "858a3b60db118e38e3d1ffa3d9dc244bf64dbc53d8eb403f9ba3543d47a51cd2",
+              "locator": "Proposition 4, (9)–(11) and the faithful character quotients"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-TWO-RANDOM",
+          "title": "Independent colours for random two-prime twists at almost all 431 bases",
+          "state": "proved",
+          "scope": "For fixed a,A>0 and 0<η<1, outside O(X/(log X)^A) bases d≤X in Z, uniformly in X^a≤Y≤exp(X^(1−η)), sample distinct good transpositions in (Y,2Y] from any one cell of p mod 8 and signs at split divisors of d. For G_d^(pq), zero two-Selmer, rank zero with Sha[2∞]≅(ℤ/2)², and a plane lifting to four-Selmer have limiting probabilities 1/2,1/4,1/4. Each labelled pattern has product frequency up to O(k² exp(−c√log X)), with total variation o(1) for k≤c₁√log X. Also uniform for one arbitrary Y≥X^a with exceptions depending on Y.",
+          "canonical_source": "arithmetic/HECKE_TWO_RANDOM.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof for a growing base and prime interval, including Y=d. Optimizing separated weights precedes Bessel. Neither convergence for each fixed base nor sampling across unmatched local cells is asserted.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_TWO_RANDOM.md",
+              "sha256": "858a3b60db118e38e3d1ffa3d9dc244bf64dbc53d8eb403f9ba3543d47a51cd2",
+              "locator": "Theorem 1, cell sizes, (12), graph counts and dyadic density-one argument"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-TWO-RANDOM-UNIVERSALITY",
+          "title": "Probabilistic universality of the three-colour graph on prime twists",
+          "state": "proved",
+          "scope": "Under Theorem 1 with k→∞ in its total variation range, a random k-vertex induced graph contains every three-colour pattern through 1+floor((1−ε)log₄ k) vertices with probability 1−o(1), for each fixed 0<ε<1. The countable independent limit almost surely contains every countable pattern on a subsequence. For k≤c₂(log X)^(1/4), conditioning all pairs to have colours 0 or K gives G(k,2/3) up to o(1) in total variation.",
+          "canonical_source": "arithmetic/HECKE_TWO_RANDOM.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The countable conclusion concerns the random limit. The earlier theorem for actual growing prime sequences has a different construction.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_TWO_RANDOM.md",
+              "sha256": "858a3b60db118e38e3d1ffa3d9dc244bf64dbc53d8eb403f9ba3543d47a51cd2",
+              "locator": "Corollary 2 and its extension argument in From cuts to random graphs"
+            }
+          ]
+        },
+        {
           "id": "ARITH-HECKE-GREENBERG-TWO",
           "title": "One finite layer detects zero μ and bounded λ for the classical two-primary Selmer group",
           "state": "proved",
@@ -193773,6 +193879,12 @@
           "source": "arithmetic/HECKE_RADO_COLOURS.md"
         },
         {
+          "node": "GAP-ARITH-HECKE-TWO-FIXED-BASE",
+          "kind": "mathematical",
+          "question": "Is there a density-one subset of Z such that for each fixed d in it the three-colour product law of Theorem 1 holds for every fixed sample size in each cell as Y tends to infinity?",
+          "source": "arithmetic/HECKE_TWO_RANDOM.md"
+        },
+        {
           "node": "GAP-ARITH-HECKE-RADO-COMMON-BUDGET",
           "kind": "mathematical",
           "question": "For each fixed finite graph on primes 13 modulo 3448, is there a bound depending only on those primes for the number of admissible three-cycle factors of one common m realizing every assignment of positive heights on the nonedges in (4), with d_ij=1?",
@@ -195350,7 +195462,8 @@
         "For the 431 twists with four transpositions and sole edge pq, the eighth law is conditional on short character sums and takes the q limit before the p limit. The common box and the full geometric law remain open. The unconditional common-box eighth laws use either one split place supplying both marks or a plane at two with a transposition edge and two three-cycles. With the plane at two and only eligible three-cycles, uniform subsets of a single interval give the full geometric law and rank-zero proportion tending to one when both the selected and omitted counts grow.",
         "For all primes in one interval, the 431 twists of either sign have the full alternating Selmer law for k→∞ with k=o(√log X), including k=⌊log log X⌋. This gives balanced coranks without the converse. The pointwise low-corank converse gives both rank densities, finite Sha on a density-one set and mean Mordell–Weil rank 1/2.",
         "For every fixed (C13) cutoff and window, the pooled real remainder equals a signed Dirichlet moment (C20) or a second cusp sum (C22) up to a power saving. Conductors below T^(1/2−α) save a power for fixed 0<α<1/10. The exchanged cuspidal terms obey (C25). The one-sided sign (C14) remains open. Internal written reduction using the two cusp expansions, the full ternary polar term and even characters including induced ones. No lower bound on the retained sum or independent verification.",
-        "For the retained conductor blocks H of (C10) or (C13), lift with J=max(X/Q,T/H). At cost Oη(T^η√(TH)) remove (C37), including n≪c, and the smooth union minᵢ ℓuᵢ≤J√(H/T) in (C30). On (C10) this also removes f≥T^0.64. The signed remainder (C38), the pooled sign and the lower constant 42 remain open. Internal proof by a large sieve and double Poisson summation with the original even conductor projection. Python 3.12.3 integer checks cover finite instances of (C28), (C30), (C31) and (C35) only. No independent review or formal verification."
+        "For the retained conductor blocks H of (C10) or (C13), lift with J=max(X/Q,T/H). At cost Oη(T^η√(TH)) remove (C37), including n≪c, and the smooth union minᵢ ℓuᵢ≤J√(H/T) in (C30). On (C10) this also removes f≥T^0.64. The signed remainder (C38), the pooled sign and the lower constant 42 remain open. Internal proof by a large sieve and double Poisson summation with the original even conductor projection. Python 3.12.3 integer checks cover finite instances of (C28), (C30), (C31) and (C35) only. No independent review or formal verification.",
+        "The 431 random graph law concerns random distinct primes in one interval and one local cell. It holds on a density-one subset of zero two-Selmer bases as d grows, uniformly for d^a≤Y≤exp(d^(1−η)) with fixed a>0 and 0<η<1. Convergence as Y grows with d fixed remains open."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -195696,6 +195809,7 @@
         "GAP-ARITH-HECKE-RADO-PRIME-COLOURS",
         "GAP-ARITH-HECKE-RADO-TWO-NONEDGES",
         "GAP-ARITH-HECKE-RADO-PRIME-ROWS",
+        "GAP-ARITH-HECKE-TWO-FIXED-BASE",
         "GAP-ARITH-HECKE-RADO-COMMON-BUDGET",
         "GAP-ARITH-HECKE-RADO-HEIGHT-VALUES",
         "GAP-ARITH-HECKE-FOUR-HEIGHT-VALUES",
@@ -550249,6 +550363,27 @@
         "next_action": "At H=1 remove the short-sum assumption. At H=2 control the second bit on a moving four-Selmer lift after the first bit vanishes. Nine rows are certified for a single prefix."
       },
       {
+        "id": "GAP-ARITH-HECKE-TWO-FIXED-BASE",
+        "title": "Individual limits of the three-colour prime graph at 431",
+        "scope": "Is there a density-one subset of Z such that for each fixed d in it the three-colour product law of Theorem 1 holds for every fixed sample size in each cell as Y tends to infinity?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "mathematical_obligation",
+        "gap_kind": "mathematical",
+        "endpoint_role": "stronger_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_TWO_RANDOM.md",
+            "sha256": "858a3b60db118e38e3d1ffa3d9dc244bf64dbc53d8eb403f9ba3543d47a51cd2",
+            "locator": "The order of limits, fixed-base question"
+          }
+        ],
+        "next_action": "Prove decay of the absolute signed nonedge cut norm along all dyadic scales for a fixed base outside a density-zero set. The diagonal term of (12) allows recurring exceptional scales."
+      },
+      {
         "id": "GAP-ARITH-HECKE-RADO-COMMON-BUDGET",
         "title": "A common auxiliary budget independent of height",
         "scope": "For each fixed finite graph on primes 13 modulo 3448, is there a bound depending only on those primes for the number of admissible three-cycle factors of one common m realizing every assignment of positive heights on the nonedges in (4), with d_ij=1?",
@@ -865206,6 +865341,76 @@
         "assessment": "An infinite clique forces base vanishing by parity and repeated localizations. The weights on primes outside the three-cycle support contribute 1/2+2/6 to the logarithmic exponent. Smith II gives error O(exp(−c₀√(log log log X))) in the proportions. No assertion for each prescribed base, arbitrary split vertices or absolute pairing rows."
       },
       {
+        "id": "RULE-ARITH-HECKE-TWO-FOUR-PAIRINGS",
+        "premises": [
+          "ARITH-HECKE-RADO-FAMILY-TYPES",
+          "ARITH-HECKE-431-POINT-PLANE",
+          "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+          "EXT-HECKE-RADO-UNCHANGED-PLACES",
+          "EXT-HECKE-SHA-TWIST-LINES",
+          "EXT-HECKE-RADO-RELAXED-LIFT",
+          "EXT-HECKE-ELLIPTIC-ALTERNATION",
+          "EXT-ARITH-SERRE-ABHN"
+        ],
+        "conclusion": "ARITH-HECKE-TWO-FOUR-PAIRINGS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_TWO_RANDOM.md",
+          "sha256": "858a3b60db118e38e3d1ffa3d9dc244bf64dbc53d8eb403f9ba3543d47a51cd2",
+          "locator": "Lemma 3 and (3)–(8), from the local switches to the sign reversal"
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-TWO-WEIGHTED-COMPARISON",
+        "premises": [
+          "ARITH-HECKE-TWO-FOUR-PAIRINGS",
+          "EXT-HECKE-FAITHFUL-ARTIN",
+          "EXT-HL-SIEGEL-WALFISZ"
+        ],
+        "conclusion": "ARITH-HECKE-TWO-WEIGHTED-COMPARISON",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_TWO_RANDOM.md",
+          "sha256": "858a3b60db118e38e3d1ffa3d9dc244bf64dbc53d8eb403f9ba3543d47a51cd2",
+          "locator": "Proposition 4, (9)–(11) and the faithful character quotients"
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-TWO-RANDOM",
+        "premises": [
+          "ARITH-HECKE-TWO-WEIGHTED-COMPARISON",
+          "ARITH-HECKE-TWO-TWIST-DENSITY",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-ELLIPTIC-ALTERNATION",
+          "EXT-HECKE-FAITHFUL-ARTIN",
+          "EXT-HL-SIEGEL-WALFISZ"
+        ],
+        "conclusion": "ARITH-HECKE-TWO-RANDOM",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_TWO_RANDOM.md",
+          "sha256": "858a3b60db118e38e3d1ffa3d9dc244bf64dbc53d8eb403f9ba3543d47a51cd2",
+          "locator": "Theorem 1, cell sizes, (12), graph counts and dyadic density-one argument"
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-TWO-RANDOM-UNIVERSALITY",
+        "premises": [
+          "ARITH-HECKE-TWO-RANDOM"
+        ],
+        "conclusion": "ARITH-HECKE-TWO-RANDOM-UNIVERSALITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_TWO_RANDOM.md",
+          "sha256": "858a3b60db118e38e3d1ffa3d9dc244bf64dbc53d8eb403f9ba3543d47a51cd2",
+          "locator": "Corollary 2 and its extension argument in From cuts to random graphs"
+        }
+      },
+      {
         "id": "RULE-HECKE-RADO-FAMILY-HEIGHT-VIA-STRONG-BSD",
         "premises": [
           "ARITH-HECKE-RADO-FAMILY-HEIGHT",
@@ -932342,6 +932547,15 @@
                 "ARITH-ERDOS675-APPROXIMATE-POSITIVE-RETURNS",
                 "ARITH-ERDOS675-PRIME-SQUARE-DILATIONS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_RANDOM.md",
+              "locator": "Proposition 4.2 (4.4), prime counts and small moduli in How many primes are in a cell?",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-TWO-WEIGHTED-COMPARISON",
+                "ARITH-HECKE-TWO-RANDOM"
+              ]
             }
           ],
           "resource_type": "paper",
@@ -983343,6 +983557,14 @@
                 "EXT-ARITH-MAZUR-RUBIN-ZERO-TWIST",
                 "ARITH-HECKE-DYADIC-MATRIX"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_RANDOM.md",
+              "locator": "Lemmas 2.10 and 2.11, unchanged conditions and transverse lines in Local switches",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-TWO-FOUR-PAIRINGS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1011517,6 +1011739,14 @@
               "nodes": [
                 "ARITH-HECKE-DYADIC-MATRIX"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_RANDOM.md",
+              "locator": "Theorem 3.9 and proof, Lemmas 5.2 and 5.4, local switches and old Lagrangians in (3)",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-TWO-FOUR-PAIRINGS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1012924,6 +1013154,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-DYADIC-HIGHER-FORMS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_RANDOM.md",
+              "locator": "Theorem 1.3, Example 1.4 and Definition 3.2, relaxed lifts and the summed primitive in (8)",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-TWO-FOUR-PAIRINGS"
               ]
             }
           ],
@@ -1018700,6 +1018938,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-DYADIC-SUPPORTS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_RANDOM.md",
+              "locator": "Definition 1.8 and Theorem 1.9, the ramified character quotients in (11) and exceptional quadratic conductors in the cell sizes",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-TWO-WEIGHTED-COMPARISON",
+                "ARITH-HECKE-TWO-RANDOM"
               ]
             }
           ]
@@ -1032109,6 +1032356,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-SERRE-MARKED-CUBIC-FIELD"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_RANDOM.md",
+              "locator": "Theorem 4, local triviality in (6) and reciprocity of the difference of primitives in (8)",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-TWO-FOUR-PAIRINGS"
               ]
             }
           ],
@@ -1385334,6 +1385589,87 @@
               "title": "Proposition 3 (At most two exceptions per fibre).",
               "nodes": [
                 "ARITH-HECKE-TWO-THREE-BASES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_TWO_RANDOM.md",
+          "sha256": "858a3b60db118e38e3d1ffa3d9dc244bf64dbc53d8eb403f9ba3543d47a51cd2",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-TWO-FOUR-PAIRINGS",
+            "ARITH-HECKE-TWO-WEIGHTED-COMPARISON",
+            "ARITH-HECKE-TWO-RANDOM",
+            "ARITH-HECKE-TWO-RANDOM-UNIVERSALITY"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-RADO-FAMILY-TYPES",
+            "ARITH-HECKE-431-POINT-PLANE",
+            "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+            "EXT-HECKE-RADO-UNCHANGED-PLACES",
+            "EXT-HECKE-SHA-TWIST-LINES",
+            "EXT-HECKE-RADO-RELAXED-LIFT",
+            "EXT-HECKE-ELLIPTIC-ALTERNATION",
+            "EXT-ARITH-SERRE-ABHN",
+            "EXT-HECKE-FAITHFUL-ARTIN",
+            "EXT-HL-SIEGEL-WALFISZ",
+            "ARITH-HECKE-TWO-TWIST-DENSITY",
+            "EXT-HECKE-FOUR-SELMER-RADICAL"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-TWO-FIXED-BASE"
+          ],
+          "explanation": "Four first pairings for two bases and two old vertices, faithful character bounds, Bessel across bases and three-colour sampling on one interval. The fixed-base limit is separate.",
+          "statements": [
+            {
+              "locator": "Theorem 1 (One interval).",
+              "kind": "theorem",
+              "line": 40,
+              "title": "Theorem 1 (One interval).",
+              "nodes": [
+                "ARITH-HECKE-TWO-RANDOM"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary 2 (Probabilistic universality).",
+              "kind": "corollary",
+              "line": 71,
+              "title": "Corollary 2 (Probabilistic universality).",
+              "nodes": [
+                "ARITH-HECKE-TWO-RANDOM-UNIVERSALITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma 3 (Four pairings).",
+              "kind": "lemma",
+              "line": 202,
+              "title": "Lemma 3 (Four pairings).",
+              "nodes": [
+                "ARITH-HECKE-TWO-FOUR-PAIRINGS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition 4 (Weighted comparison).",
+              "kind": "proposition",
+              "line": 391,
+              "title": "Proposition 4 (Weighted comparison).",
+              "nodes": [
+                "ARITH-HECKE-TWO-WEIGHTED-COMPARISON"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question (A fixed base).",
+              "kind": "open question",
+              "line": 604,
+              "title": "Open question (A fixed base).",
+              "nodes": [
+                "GAP-ARITH-HECKE-TWO-FIXED-BASE"
               ],
               "mapping_kind": "exact-statement"
             }

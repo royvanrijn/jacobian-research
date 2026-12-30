@@ -3248,6 +3248,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Differences of first pairings for affinely independent twist products at 431 | Internal result | proved | [Source](HECKE_TWO_DENSITY.md) |
 | At most two nonuniversal bases per fibre with vanishing two-Selmer at 431 | Internal result | proved | [Source](HECKE_TWO_DENSITY.md) |
 | Exact density of universal countable rank-zero two-prime graphs at 431 | Internal result | proved | [Source](HECKE_TWO_DENSITY.md) |
+| A Frobenius formula for four first pairings across distinct bases at 431 | Internal result | proved | [Source](HECKE_TWO_RANDOM.md) |
+| Weighted cancellation of two-prime pairing differences in a single interval | Internal result | proved | [Source](HECKE_TWO_RANDOM.md) |
+| Independent colours for random two-prime twists at almost all 431 bases | Internal result | proved | [Source](HECKE_TWO_RANDOM.md) |
+| Probabilistic universality of the three-colour graph on prime twists | Internal result | proved | [Source](HECKE_TWO_RANDOM.md) |
 | One finite layer detects zero μ and bounded λ for the classical two-primary Selmer group | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
 | A residual criterion for μ-vanishing for each sign of odd quadratic twist | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
 | Odd Selmer parity and a cubic criterion for the first cyclotomic layer | Internal result | proved | [Source](HECKE_GREENBERG_HEIGHT.md) |
@@ -3931,7 +3935,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Optimal number of pair-direction counts modulo 11 and 121 | Internal result | proved | [Source](LEHMER_FIVE_SQUARES.md) |
 | Conditional variation of the five-square test at every fixed depth | Internal result | proved | [Source](LEHMER_FIVE_SQUARES.md) |
 
-**Computed obligations:** 450 unresolved; 108 resolved within their exact scope.
+**Computed obligations:** 451 unresolved; 108 resolved within their exact scope.
 
 
 Scope limits:
@@ -4289,6 +4293,7 @@ Scope limits:
 - For all primes in one interval, the 431 twists of either sign have the full alternating Selmer law for k→∞ with k=o(√log X), including k=⌊log log X⌋. This gives balanced coranks without the converse. The pointwise low-corank converse gives both rank densities, finite Sha on a density-one set and mean Mordell–Weil rank 1/2.
 - For every fixed (C13) cutoff and window, the pooled real remainder equals a signed Dirichlet moment (C20) or a second cusp sum (C22) up to a power saving. Conductors below T^(1/2−α) save a power for fixed 0<α<1/10. The exchanged cuspidal terms obey (C25). The one-sided sign (C14) remains open. Internal written reduction using the two cusp expansions, the full ternary polar term and even characters including induced ones. No lower bound on the retained sum or independent verification.
 - For the retained conductor blocks H of (C10) or (C13), lift with J=max(X/Q,T/H). At cost Oη(T^η√(TH)) remove (C37), including n≪c, and the smooth union minᵢ ℓuᵢ≤J√(H/T) in (C30). On (C10) this also removes f≥T^0.64. The signed remainder (C38), the pooled sign and the lower constant 42 remain open. Internal proof by a large sieve and double Poisson summation with the original even conductor projection. Python 3.12.3 integer checks cover finite instances of (C28), (C30), (C31) and (C35) only. No independent review or formal verification.
+- The 431 random graph law concerns random distinct primes in one interval and one local cell. It holds on a density-one subset of zero two-Selmer bases as d grows, uniformly for d^a≤Y≤exp(d^(1−η)) with fixed a>0 and 0<η<1. Convergence as Y grows with d fixed remains open.
 
 Tracked obligations (computed states):
 
@@ -4462,6 +4467,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Does log(H_k)/k converge for the least possible final entry of a positive increasing powerful progression? Determine its liminf and limsup, equivalently the sharp constants for the longest length relative to log X. Both ratios have limit points only in [1/2,2].](ERDOS_937_POWERFUL_PROGRESSIONS.md) — GAP-ARITH-ERDOS937-SHARPEST-LENGTH-CONSTANTS
 - **mathematical / conditional:** [Can every finite graph be realized on distinct primes 13 modulo 3448 with V=0 on edges and V=2 on every nonedge?](HECKE_RADO_COLOURS.md) — GAP-ARITH-HECKE-RADO-TWO-NONEDGES
 - **mathematical / open:** [For each fixed H≥1, any finite list of distinct old primes p_i congruent to 13 modulo 3448 and every choice 0≤k_i≤H, are there arbitrarily large primes q in that progression with V(p_i q)=2k_i for all i?](HECKE_RADO_COLOURS.md) — GAP-ARITH-HECKE-RADO-PRIME-ROWS
+- **mathematical / open:** [Is there a density-one subset of Z such that for each fixed d in it the three-colour product law of Theorem 1 holds for every fixed sample size in each cell as Y tends to infinity?](HECKE_TWO_RANDOM.md) — GAP-ARITH-HECKE-TWO-FIXED-BASE
 - **mathematical / open:** [For each fixed finite graph on primes 13 modulo 3448, is there a bound depending only on those primes for the number of admissible three-cycle factors of one common m realizing every assignment of positive heights on the nonedges in (4), with d_ij=1?](HECKE_RADO_COLOURS.md) — GAP-ARITH-HECKE-RADO-COMMON-BUDGET
 - **mathematical / open:** [Can every finite symmetric array of nonnegative off-diagonal integers k_ij occur with normalized valuation 2k_ij at all bare pair twists D=p_i p_j, using distinct primes 13 modulo 3448 and no auxiliary factors?](HECKE_RADO_COLOURS.md) — GAP-ARITH-HECKE-RADO-PRIME-COLOURS
 - **mathematical / open:** [Can the full central-value Rado graph on all transposition primes be proved for a positive lower proportion of rational elliptic curves by naive height without assuming a general rank-zero two-part formula?](HECKE_RADO_FAMILY.md) — GAP-ARITH-HECKE-RADO-HEIGHT-VALUES
