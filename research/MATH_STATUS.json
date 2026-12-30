@@ -198974,7 +198974,7 @@
           "sources": [
             {
               "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
-              "sha256": "3608961e26a5821ea1dcb301428ac8960e3902851242e895f0e7f14d49bbacd6",
+              "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
               "locator": "Theorem (Projective search), deletion, sections, two bases and entropy"
             }
           ],
@@ -199011,7 +199011,7 @@
           "sources": [
             {
               "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
-              "sha256": "3608961e26a5821ea1dcb301428ac8960e3902851242e895f0e7f14d49bbacd6",
+              "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
               "locator": "Theorem (Two bases) and Returning from matrices to arbitrary sets"
             }
           ],
@@ -199053,7 +199053,7 @@
           "sources": [
             {
               "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
-              "sha256": "3608961e26a5821ea1dcb301428ac8960e3902851242e895f0e7f14d49bbacd6",
+              "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
               "locator": "Proposition (Sparse bases), matching and path entropy bounds"
             }
           ],
@@ -199061,6 +199061,39 @@
             {
               "quantity": "Failure probability P(S)",
               "domain": "Projective [I A] of size m with all row weights of A at most two or all column weights at most two",
+              "sense": "lower",
+              "expression": "(√5/3)^m",
+              "units": "probability"
+            }
+          ]
+        },
+        {
+          "id": "COMB-TRIFFERENT-FOUR-EXTRAS",
+          "title": "Independent full lines with up to four arbitrary extra points",
+          "state": "proved",
+          "scope": "For r full ternary projective lines with joint rank 2r and l≤4 extra distinct points, P(S)≥(√5/3)^(4r+l), strictly when l>0 unless the extras form a full line.",
+          "canonical_source": "combinatorics/PROJECTIVE_TRIFFERENT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "verification_note": "Condition on failure on the independent lines. Double occurrences at weight two form a matching. A triangle requires its rank factor and a complete extra line uses the additive bound at codimension at most two.",
+          "sources": [
+            {
+              "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
+              "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
+              "locator": "Proposition (Four extra points), conditional character means and the missing line direction"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Failure probability P(S)",
+              "domain": "Independent full ternary lines and at most four further projective points, total size m",
               "sense": "lower",
               "expression": "(√5/3)^m",
               "units": "probability"
@@ -199154,7 +199187,7 @@
           "sources": [
             {
               "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
-              "sha256": "3608961e26a5821ea1dcb301428ac8960e3902851242e895f0e7f14d49bbacd6",
+              "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
               "locator": "Proposition (Point gluing), conditional products and induction on pieces"
             }
           ],
@@ -576279,7 +576312,7 @@
         "sources": [
           {
             "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
-            "sha256": "3608961e26a5821ea1dcb301428ac8960e3902851242e895f0e7f14d49bbacd6",
+            "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
             "locator": "Why this statistic, (1)–(2)"
           }
         ],
@@ -576297,7 +576330,7 @@
         "sources": [
           {
             "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
-            "sha256": "3608961e26a5821ea1dcb301428ac8960e3902851242e895f0e7f14d49bbacd6",
+            "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
             "locator": "A deletion test and Weight certificates for deletion, (3)–(5)"
           },
           {
@@ -576320,7 +576353,7 @@
         "sources": [
           {
             "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
-            "sha256": "3608961e26a5821ea1dcb301428ac8960e3902851242e895f0e7f14d49bbacd6",
+            "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
             "locator": "A lower bound from the number of triangles, (4) and (6)"
           },
           {
@@ -576343,7 +576376,7 @@
         "sources": [
           {
             "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
-            "sha256": "3608961e26a5821ea1dcb301428ac8960e3902851242e895f0e7f14d49bbacd6",
+            "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
             "locator": "Covering the matrices, graph normalization and exchanges"
           },
           {
@@ -576402,7 +576435,7 @@
         "sources": [
           {
             "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
-            "sha256": "3608961e26a5821ea1dcb301428ac8960e3902851242e895f0e7f14d49bbacd6",
+            "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
             "locator": "Searching all sections through rank six, lift costs and coverage"
           },
           {
@@ -576425,7 +576458,7 @@
         "sources": [
           {
             "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
-            "sha256": "3608961e26a5821ea1dcb301428ac8960e3902851242e895f0e7f14d49bbacd6",
+            "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
             "locator": "Rank and short dependencies, basis law and redundant rank increments"
           }
         ],
@@ -576443,7 +576476,7 @@
         "sources": [
           {
             "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
-            "sha256": "3608961e26a5821ea1dcb301428ac8960e3902851242e895f0e7f14d49bbacd6",
+            "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
             "locator": "Proposition (Short dependencies), truncated product and deletion of pivot positions"
           }
         ],
@@ -576461,7 +576494,7 @@
         "sources": [
           {
             "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
-            "sha256": "3608961e26a5821ea1dcb301428ac8960e3902851242e895f0e7f14d49bbacd6",
+            "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
             "locator": "Planes joined at points, vertex reductions and averaging"
           },
           {
@@ -576486,11 +576519,11 @@
         "sources": [
           {
             "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
-            "sha256": "3608961e26a5821ea1dcb301428ac8960e3902851242e895f0e7f14d49bbacd6",
+            "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
             "locator": "Open projective question"
           }
         ],
-        "next_action": "At m=16, k=7, N≤43399, search two bases plus two columns with at least thirteen triangles overall. Quantify how many triangles can always be retained in the two bases."
+        "next_action": "At m=16, k=7, N≤43399, search two bases plus two columns with at least thirteen triangles overall and no three full lines of joint rank six. Bound triangle losses on choosing the bases."
       },
       {
         "id": "COMB-BINARY-MINIMAL-SPANS",
@@ -888068,7 +888101,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
-          "sha256": "3608961e26a5821ea1dcb301428ac8960e3902851242e895f0e7f14d49bbacd6",
+          "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
           "locator": "Theorem (Projective search) and Returning from matrices to arbitrary sets"
         },
         "assessment": "The section search covers rank through six. Coset weight certificates cover deletions through 23. The two-basis search with a single extension excludes lengths 14–15 and rank eight at 16. Point swaps are exploratory. No unrestricted rate upper bound follows."
@@ -888087,7 +888120,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
-          "sha256": "3608961e26a5821ea1dcb301428ac8960e3902851242e895f0e7f14d49bbacd6",
+          "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
           "locator": "Theorem (Two bases) and Returning from matrices to arbitrary sets"
         },
         "assessment": "Integer counts after an exact weight bound and enumeration up to signs, permutations, inversion and improving exchanges. The rank-seven one-point extension count is a restricted minimum."
@@ -888102,10 +888135,26 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
-          "sha256": "3608961e26a5821ea1dcb301428ac8960e3902851242e895f0e7f14d49bbacd6",
+          "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
           "locator": "Proposition (Sparse bases), matching and path entropy bounds"
         },
         "assessment": "Different sign laws apply to the two support conditions. The matrix need not be square."
+      },
+      {
+        "id": "RULE-COMB-TRIFFERENT-FOUR-EXTRAS",
+        "premises": [
+          "COMB-TRIFFERENT-PROJECTIVE-LIFT",
+          "COMB-TRIFFERENT-SHORT"
+        ],
+        "conclusion": "COMB-TRIFFERENT-FOUR-EXTRAS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
+          "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
+          "locator": "Proposition (Four extra points), conditional character means and the missing line direction"
+        },
+        "assessment": "Condition on failure on the independent lines. Double occurrences at weight two form a matching. A triangle requires its rank factor and a complete extra line uses the additive bound at codimension at most two."
       },
       {
         "id": "RULE-COMB-TRIFFERENT-GIRTH",
@@ -888149,7 +888198,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
-          "sha256": "3608961e26a5821ea1dcb301428ac8960e3902851242e895f0e7f14d49bbacd6",
+          "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
           "locator": "Proposition (Point gluing), conditional products and induction on pieces"
         },
         "assessment": "The exact check certifies the finite local invariant. The span hypothesis gives the conditional independence needed to iterate at arbitrary length."
@@ -888165,7 +888214,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
-          "sha256": "3608961e26a5821ea1dcb301428ac8960e3902851242e895f0e7f14d49bbacd6",
+          "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
           "locator": "Why this statistic, (2)"
         },
         "assessment": "A strict projective example gives a strict improvement by independent uniform linear maps."
@@ -1430953,7 +1431002,7 @@
         },
         {
           "path": "combinatorics/PROJECTIVE_TRIFFERENT.md",
-          "sha256": "3608961e26a5821ea1dcb301428ac8960e3902851242e895f0e7f14d49bbacd6",
+          "sha256": "288a9b0dd0ba92230a0b9c34eff6a7b574c49954a89152183307a8c5ee3a7fca",
           "claims": [
             "COMB-TRIFFERENT-PROJECTIVE-LIFT",
             "COMB-TRIFFERENT-LOCAL-RANK",
@@ -1430966,7 +1431015,8 @@
             "COMB-TRIFFERENT-TRIANGLES",
             "COMB-TRIFFERENT-MATRICES",
             "COMB-TRIFFERENT-TWO-BASES",
-            "COMB-TRIFFERENT-SPARSE"
+            "COMB-TRIFFERENT-SPARSE",
+            "COMB-TRIFFERENT-FOUR-EXTRAS"
           ],
           "dependencies": [],
           "gaps": [
@@ -1431004,9 +1431054,19 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "Proposition (Four extra points).** Suppose $S$ consists of $r$",
+              "kind": "proposition",
+              "line": 535,
+              "title": "Proposition (Four extra points).** Suppose $S$ consists of $r$",
+              "nodes": [
+                "COMB-TRIFFERENT-FOUR-EXTRAS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "Proposition (Short dependencies).** Along any sequence of witnesses",
               "kind": "proposition",
-              "line": 557,
+              "line": 663,
               "title": "Proposition (Short dependencies).** Along any sequence of witnesses",
               "nodes": [
                 "COMB-TRIFFERENT-CIRCUITS"
@@ -1431016,7 +1431076,7 @@
             {
               "locator": "Proposition (Point gluing).** Start with a ternary projective line or",
               "kind": "proposition",
-              "line": 607,
+              "line": 713,
               "title": "Proposition (Point gluing).** Start with a ternary projective line or",
               "nodes": [
                 "COMB-TRIFFERENT-GLUING"
@@ -1431025,7 +1431085,7 @@
             }
           ],
           "role": "proof",
-          "explanation": "The projective rate criterion, a rank and nullity obstruction, exact two-basis minima, sparse presentations, short dependencies and point gluing."
+          "explanation": "The projective rate criterion, a rank and nullity obstruction, exact two-basis minima, sparse presentations, independent lines with four extra points, short dependencies and point gluing."
         },
         {
           "path": "combinatorics/replay/check_projective_trifferent.cpp",

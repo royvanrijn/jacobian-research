@@ -133188,6 +133188,20 @@ A strict projective witness requires rank at least seven and nullity at least ni
 
 **Verification limits:** Different sign laws apply to the two support conditions. The matrix need not be square.
 
+### COMB-TRIFFERENT-FOUR-EXTRAS
+
+[Independent full lines with up to four arbitrary extra points](combinatorics/PROJECTIVE_TRIFFERENT.md)
+
+**Exact scope:** For r full ternary projective lines with joint rank 2r and l≤4 extra distinct points, P(S)≥(√5/3)^(4r+l), strictly when l>0 unless the extras form a full line.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Condition on failure on the independent lines. Double occurrences at weight two form a matching. A triangle requires its rank factor and a complete extra line uses the additive bound at codimension at most two.
+
 ### COMB-TRIFFERENT-GIRTH
 
 [Affine matching families lose dimension as girth grows](combinatorics/LINEAR_TRIFFERENT.md)

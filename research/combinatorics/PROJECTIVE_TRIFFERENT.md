@@ -531,6 +531,112 @@ product. For $d\ge7$ use $Q\le(1+2\cdot0.57^d)/3$ and check at
 seven, since this upper bound decreases thereafter. No returning path is spent twice.
 This completes the proof.
 
+## Independent lines with four arbitrary extra points
+
+**Proposition (Four extra points).** Suppose $S$ consists of $r$
+full lines whose two-dimensional vector spaces form a direct sum,
+and $l\le4$ further points, with no restriction on the extra points
+other than projectivity. Then $P(S)\ge\beta^{4r+l}$. The bound is
+strict for $1\le l\le4$ unless the extra points form a full line.
+
+Choose a complement to the line spaces in $V$. Condition the pair
+$(s,x)$ on failure on all the lines, an event of probability
+$(25/81)^r=\beta^{4r}$. On each line the restrictions have the
+form $(s_i,\lambda s_i)$, uniformly among $25$ pairs, independently
+between lines. Thus $s_i$ has mass $1/25$ at zero and $3/25$ at
+every other value. The restrictions to the complement remain uniform.
+For $u\in V$ define $c(u)$ as the conditional mean of
+$\exp(2\pi i s(u)/3)$. With $b=2/25$,
+$$
+ c(u)=
+ \begin{cases}
+ 0 & \text{if the complement component is nonzero},\\
+ (-b)^t & \text{if the complement component vanishes and }t\text{ line components are nonzero}.
+ \end{cases}
+$$
+In particular on any extra point $u$ one has $-b^3\le c(u)\le b^2$
+since it belongs to none of the lines.
+
+Given $s$, the word $x$ is uniform on a subspace, even after this
+conditioning. If the extra points killed by $s$ have rank $D$, the
+remaining conditional failure probability is at least $3^{-D}$.
+
+### No triangle among the extra points
+
+Take representatives $u_1,\ldots,u_l$ and let $Z$ count their zeros.
+The mean of $3^{-D}$ is at least that of $3^{-Z}$, which by the
+scalar expansion used in (5) equals
+$$
+ (7/9)^l\sum_{a\in\mathbb F_3^l}
+ (-h)^{w(a)}c\left(\sum_i a_i u_i\right),\qquad h=2/7 .
+$$
+We need only bound the negative terms. At weights one and three
+the argument of $c$ is nonzero, so $c\le b^2$. At weight four use
+$c\ge-b$, allowing the argument to be zero.
+
+At weight two at most $q=\binom l2+\lfloor l/2\rfloor$ projective
+directions can have $c=-b$. Indeed for any pair $i,j$ the two
+directions correspond to $u_i\pm u_j$. If both lie in single line
+spaces those spaces must be different, since $u_i$ itself lies in
+neither. The two components of $u_i$ then determine $u_j$ up to
+sign by reversing one of the components. Such double occurrences
+therefore form a matching. All remaining directions have $c\ge-b^3$.
+
+The sum in the display is at least $1-L$, with
+$$
+ L=2lhb^2+2h^2\left(qb+(2\binom l2-q)b^3\right)
+     +8\binom l3 h^3 b^2+16\binom l4 h^4 b .
+$$
+For $l=1,2,3,4$ respectively $L$ is less than
+$0.004,0.034,0.065,0.133$, each giving
+$(1-L)^2>(45/49)^l$. For $l=0$ we have equality.
+
+### A triangle among the extra points
+
+On its two-dimensional span the function $3^{-D}$ for the triangle
+alone takes the value $1/9$ at the zero functional, $1/3$ at the
+six nonzero functionals killing a selected point, and $1$ at the
+other two. Its Fourier coefficients, multiplied by $81$, are
+$37$ at zero, $-8$ at the six vectors of the three selected
+directions, and $10$ at the two vectors of the missing direction.
+These follow by summing first over each opposite pair of functionals.
+The conditional mean multiplied by $81$ is thus at least
+$37-48b^2-20b>81\beta^3$.
+
+For a fourth point outside the triangle span the rank factor is
+the product of the triangle and single-point factors. The latter
+has scaled coefficients $7,-2,-2$ with denominator $9$. The mean
+multiplied by $729$ is at least
+$$
+ 259 - 7(48b^2+20b) - 148b^2 - 192b - 80b^2 >225=729\beta^4 .
+$$
+Here the twelve mixed frequencies from selected directions have
+positive coefficient $16$ and the four from the missing direction
+have coefficient $-20$. None is zero. Finally if the four points
+form a full line, the $r+1$ Tetra letters have joint dimension at
+least $2r$, hence ternary codimension at most two. Apply the
+[inner code theorem](LINEAR_TRIFFERENT.md) to finish.
+
+### An odd-rank family attaining the rank-seven minimum
+
+For $k=2r+1$, take $r\ge1$ independent lines and two points
+$e,e+u$, where $e$ supplies the last dimension and $u$ has a
+nonzero component on each line and no other component. This is a
+union of two bases by splitting each line into two pairs. Its count is
+$$
+ N=\frac{49\cdot25^r+8(-2)^r+6\cdot7^r}{9}.
+$$
+Indeed, given the line evaluations, put $z=(s(u),x(u))$. The allowed
+values at $e$ form $F\cap(F-z)$, of size
+$5+{\bf1}_{s(u)=0}+{\bf1}_{z=0}$ by counting at the three first
+coordinates. On one line the projected pair has mass $7/25$ at
+zero and $3/25$ at each of the other six members of $F$. Its
+nonconstant character means are $-2/25$ at the two frequencies
+using only $s$, and $7/25$ at the six others. Taking $r$th powers
+and averaging the indicators gives the formula. This recovers
+$85291$ and $2128351$ in ranks seven and nine. Only the former
+has been proved optimal over all two-basis matrices here.
+
 ## Rank and short dependencies
 
 For any positive probability law $Q$ on functionals and uniform $U$,
@@ -707,7 +813,8 @@ lines in every displayed case. To check this on the printed vectors,
 for each pair $a,b$ test whether $a+b$ and $a-b$ also occur up to
 scale and collect the resulting four-point sets. At $k=8,m=16$ the
 four lines gave equality. The closest miss at $k=9,m=20$ was about
-1.03% above target and again consisted entirely of lines. At $k=7,m=14$, forbidding full lines raised the observed count
+1.03% above target and again consisted entirely of lines. At
+$k=7,m=14$, forbidding full lines raised the observed count
 from 85291 to 114883. The point swaps themselves supply no lower bound.
 
 ## Open projective question
@@ -718,9 +825,12 @@ Here $N<390625/9$, so $N\le43399$ by (1). Every subset $U$ satisfies
 $|U|\le2r(U)+2$. One possible next step is to remove two points
 leaving two bases and bound the simultaneous triangle losses. In
 fact two bases exist inside the set. Start the partition argument
-with *all* uncovered elements. If at least three were uncovered, the reachable set would
-have size at least $2r(R)+3$. Thus an extremal pair of independent
+with *all* uncovered elements. If at least three were uncovered,
+the reachable set would have size at least $2r(R)+3$. Thus an extremal pair of independent
 sets covers at least fourteen points, as required. The weight
 certificate forces at least thirteen triangles in the full set.
+By the four-extra-point bound no three full lines can have joint
+rank six. A union of four full lines is already excluded by the
+inner code theorem.
 An extension search must permit fewer than nine in the two bases
 unless a stronger selection lemma is proved.

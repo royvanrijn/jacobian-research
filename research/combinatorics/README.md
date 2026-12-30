@@ -82,6 +82,7 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | No projective trifference gain through rank six or nullity eight | Internal result | proved | [Source](PROJECTIVE_TRIFFERENT.md) |
 | Exact intersection minima for two ternary bases in ranks seven and eight | Internal result | proved | [Source](PROJECTIVE_TRIFFERENT.md) |
 | Sparse rows or columns in the projective trifference test | Internal result | proved | [Source](PROJECTIVE_TRIFFERENT.md) |
+| Independent full lines with up to four arbitrary extra points | Internal result | proved | [Source](PROJECTIVE_TRIFFERENT.md) |
 | Affine matching families lose dimension as girth grows | Internal result | proved | [Source](LINEAR_TRIFFERENT.md) |
 | Complete Tetra blocks coupled through up to 48 shared dimensions | Internal result | proved | [Source](LINEAR_TRIFFERENT.md) |
 | Trifference on projective planes joined at points | Internal result | proved | [Source](PROJECTIVE_TRIFFERENT.md) |

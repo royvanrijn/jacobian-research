@@ -1622,6 +1622,7 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | COMB-TRIFFERENT-TWO-BASES | proved | Minimum ordered failure count for two bases | A∈GL_7(3), two ternary rows with coordinate pairs in F | exact: 85291 |  |
 | COMB-TRIFFERENT-TWO-BASES | proved | Minimum ordered failure count for two bases | A∈GL_8(3), two ternary rows with coordinate pairs in F | exact: 390625 |  |
 | COMB-TRIFFERENT-SPARSE | proved | Failure probability P(S) | Projective [I A] of size m with all row weights of A at most two or all column weights at most two | lower: (√5/3)^m |  |
+| COMB-TRIFFERENT-FOUR-EXTRAS | proved | Failure probability P(S) | Independent full ternary lines and at most four further projective points, total size m | lower: (√5/3)^m |  |
 | COMB-TRIFFERENT-GIRTH | proved | Affine ternary dimension | Perfect matching words of simple 9-regular bipartite graphs on 2m vertices of girth g≥6 | upper: m/(2·4^floor((g−1)/4)−1) |  |
 | COMB-TRIFFERENT-COUPLED | proved | Probability of failure to separate three draws | The specified shared-input families with d≤48 and twisted cycles, n letters over ternary pairs | lower: (25/81)^n |  |
 | COMB-TRIFFERENT-GLUING | proved | Failure probability P(S) | Subsets of ternary projective lines and planes attached at single parent points with no further span intersections, m points | lower: (√5/3)^m |  |
