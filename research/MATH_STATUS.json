@@ -201772,6 +201772,78 @@
           "verification_note": "Internal written argument on local isogeny classes only. No GLn hypothesis or global realization is used."
         },
         {
+          "id": "CM-RM-SPLIT-MATCHED-JOINT-FREQUENCIES",
+          "title": "A short prime interval for each joint Hecke and symmetric-power frequency",
+          "scope": "For a fixed polarized real-cubic RM threefold with the action defined over the base, on dyadic blocks of N good degree-one split places, the balanced lift average at each fixed harmonic is controlled by (3). Matching modes of size X^(1/6) to relative intervals of width O(1/log² X) costs o(N²) on the same-prime terms. After frequency smoothing, an o(N²) upper bound on the signed sum over distinct primes within O(X^(5/6) log³ X) and with unit and trace angles within O(X^(-1/6) log³ X) implies relative natural density one. This estimate remains open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_SPLIT_JOINT_FREQUENCIES.md",
+              "sha256": "2afafc5d857d6257c1f85c6f87f09341877d624aeffbafebe19a7cf1293124ba",
+              "locator": "Theorem (matched intervals), equations (1)–(3) and Only close pairs are needed"
+            }
+          ],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_SPLIT_JOINT_FREQUENCIES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. The fixed-variety cancellation and density question remain open."
+        },
+        {
+          "id": "CM-RM-SPLIT-TRACE-QUOTIENT-FREQUENCIES",
+          "title": "A three-frequency mean square for the real-cubic trace quotient",
+          "scope": "Assume negligible split mass near trace zeros and endpoints, as holds for exact real-cubic RM over totally real bases with all endomorphisms defined. The o(N²) mean square (5) over O(√X) frequencies implies density-one split ordinarity. Each sum uses a signed combination of three symmetric powers of degrees comparable to X^(1/6). The estimate for a fixed variety remains open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_SPLIT_JOINT_FREQUENCIES.md",
+              "sha256": "2afafc5d857d6257c1f85c6f87f09341877d624aeffbafebe19a7cf1293124ba",
+              "locator": "Proposition (trace quotient), equations (4)–(5) and the symmetric-power expansion"
+            }
+          ],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_SPLIT_JOINT_FREQUENCIES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. The fixed-variety cancellation and density question remain open."
+        },
+        {
+          "id": "CM-RM-SPLIT-ONE-FAILURE-JOINT-MEAN-SQUARE",
+          "title": "The full joint mean square can have its diagonal main term with one failure at every prime",
+          "scope": "For any prescribed failed label at each large completely split rational prime of a totally real cubic field, one sequence of simple local RM threefold traces has the diagonal asymptotic (6) in every fixed rescaled six-dimensional box at X^(1/6), for both product characters and cosine differences. The low-degree weighted square-root bounds with D=1 persist. The matched and trace quotient tests detect concentration along subsequences. No global realization is asserted.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_SPLIT_JOINT_FREQUENCIES.md",
+              "sha256": "2afafc5d857d6257c1f85c6f87f09341877d624aeffbafebe19a7cf1293124ba",
+              "locator": "Theorem (full boxes), controlled sampling, paired ideal counts and equations (6)–(10)"
+            }
+          ],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_SPLIT_JOINT_FREQUENCIES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written proof",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. The fixed-variety cancellation and density question remain open."
+        },
+        {
           "id": "CM-SPHERE-FULL-WIDTH-COHERENT-INPUT-STRIP",
           "title": "Full-width even-conductor coherent input moment tests",
           "scope": "The full even-conductor strip has only accumulated literal monomial gaps 0, 1 and 2. With full coherent source rank R and source index at most half the conductor, R unmarked moments detect the coherent inputs for arbitrary compatible subleading terms. For upper-half indices the same holds if the odd deficit-one coefficients at angles 0 through R−2 vanish.",
@@ -207953,7 +208025,7 @@
           "node": "GAP-HOPF-ODD-START-UNIT-CENTER-CLASSIFICATION"
         },
         {
-          "question": "Determine whether one failed pair occurs with density zero for a fixed variety with three independent balanced projective factors, in particular on the real-cubic split identity class. Cofactor bounds and short returns restrict low-growth subloci. The varying quadratic norm and genus-character laws constrain Frobenius cofactors. The exact Hodge tensor denominator identity reformulates the density question. The trace-dual criterion reduces split ordinarity to specific moving Fourier sums of frequency p^(1/6); the matching one-failure lattice spacing is sharp, and the requisite cancellation for fixed systems remains open. The thin-set sieve excludes fixed algebraic restrictions on those traces and cofactors, but the set of local candidates is itself nonthin. Passing to abelian tensor realizations after adjoining potentially toric auxiliary systems adds only copies of the original non-CM variety and CM factors. Sub-Weil cofactor ranges have relative density zero over totally real bases by pairwise Sato–Tate. The remaining split diagonal includes the interior where both cofactors have full Weil order. Residue-prime division-field ramification detects the failed type exactly, and split one-failure places of local residue degree at most p^θ for θ<1/6 are density zero. The growing residue-degree range remains open. The higher torsion levels have identical projective line discriminants for a nonordinary factor and an ordinary factor with wild mod-p image. Growingly small cofactor order, and small torsion residue degree jointly with small ordinary residue ratio order, give further density-zero subloci. The split primes with large orders remain open. Finite-field realizability persists uniformly with simultaneously large residue orders, in shrinking trace boxes and with growing auxiliary congruences. A positive-proportion one-failure locus would supply growing disjoint augmented Frobenius-field families. The adjoint projective trace bound proves potential ordinarity with at most two active labels per rational A1 factor. Its split cubic specialization still permits one failure. Narrow moving cofactor profiles have density zero, including fixed-width strips at the full Weil scale. The density of the unrestricted one-failure locus is still unknown. The full-jet comparison has a fixed projection obstruction. Conjugate line ranks lower the sufficient disk threshold to A>2−(3D−1)/(2s). Cusp omission excludes this threshold in genus zero, even with a finite-place gap. Together with the positive-genus primitive bound this rules out the disk criterion in all genera. Moving lists of up to X^δ discriminant classes for δ<1/13 are sparse. A positive failure proportion forces polynomially many independent degree-32 augmented fields. Local traces with a prescribed single failure can match growing sets of product semicircle moments and give square-root cancellation up to logarithms for the indicated character sums. Realization by one fixed global variety remains essential.",
+          "question": "Determine whether one failed pair occurs with density zero for a fixed variety with three independent balanced projective factors, in particular on the real-cubic split identity class. Cofactor bounds and short returns restrict low-growth subloci. The varying quadratic norm and genus-character laws constrain Frobenius cofactors. The exact Hodge tensor denominator identity reformulates the density question. The trace-dual criterion reduces split ordinarity to specific moving Fourier sums of frequency p^(1/6); the matching one-failure lattice spacing is sharp, and the requisite cancellation for fixed systems remains open. The thin-set sieve excludes fixed algebraic restrictions on those traces and cofactors, but the set of local candidates is itself nonthin. Passing to abelian tensor realizations after adjoining potentially toric auxiliary systems adds only copies of the original non-CM variety and CM factors. Sub-Weil cofactor ranges have relative density zero over totally real bases by pairwise Sato–Tate. The remaining split diagonal includes the interior where both cofactors have full Weil order. Residue-prime division-field ramification detects the failed type exactly, and split one-failure places of local residue degree at most p^θ for θ<1/6 are density zero. The growing residue-degree range remains open. The higher torsion levels have identical projective line discriminants for a nonordinary factor and an ordinary factor with wild mod-p image. Growingly small cofactor order, and small torsion residue degree jointly with small ordinary residue ratio order, give further density-zero subloci. The split primes with large orders remain open. Finite-field realizability persists uniformly with simultaneously large residue orders, in shrinking trace boxes and with growing auxiliary congruences. A positive-proportion one-failure locus would supply growing disjoint augmented Frobenius-field families. The adjoint projective trace bound proves potential ordinarity with at most two active labels per rational A1 factor. Its split cubic specialization still permits one failure. Narrow moving cofactor profiles have density zero, including fixed-width strips at the full Weil scale. The density of the unrestricted one-failure locus is still unknown. The full-jet comparison has a fixed projection obstruction. Conjugate line ranks lower the sufficient disk threshold to A>2−(3D−1)/(2s). Cusp omission excludes this threshold in genus zero, even with a finite-place gap. Together with the positive-genus primitive bound this rules out the disk criterion in all genera. Moving lists of up to X^δ discriminant classes for δ<1/13 are sparse. A positive failure proportion forces polynomially many independent degree-32 augmented fields. Local traces with one prescribed failure per prime can match growing product semicircle moments, give square-root sums up to logarithms at low degrees and attain the diagonal main term in full joint Hecke and symmetric-power boxes at p^(1/6). The distinct-prime sum with intervals matched to the frequencies and the three-frequency trace quotient estimate remain open for a fixed variety.",
           "source": "../unpublished/cm-newton-polygon-constraints/global.tex",
           "kind": "mathematical",
           "node": "GAP-CM-THREE-BALANCED-PAIR-DENSITY"
@@ -397184,7 +397256,7 @@
       {
         "id": "GAP-CM-THREE-BALANCED-PAIR-DENSITY",
         "title": "Ordinarity with three balanced pairs and no additional symmetry",
-        "scope": "Determine whether one failed pair occurs with density zero for a fixed variety with three independent balanced projective factors, in particular on the real-cubic split identity class. Cofactor bounds and short returns restrict low-growth subloci. The varying quadratic norm and genus-character laws constrain Frobenius cofactors. The exact Hodge tensor denominator identity reformulates the density question. The trace-dual criterion reduces split ordinarity to specific moving Fourier sums of frequency p^(1/6); the matching one-failure lattice spacing is sharp, and the requisite cancellation for fixed systems remains open. The thin-set sieve excludes fixed algebraic restrictions on those traces and cofactors, but the set of local candidates is itself nonthin. Passing to abelian tensor realizations after adjoining potentially toric auxiliary systems adds only copies of the original non-CM variety and CM factors. Sub-Weil cofactor ranges have relative density zero over totally real bases by pairwise Sato–Tate. The remaining split diagonal includes the interior where both cofactors have full Weil order. Residue-prime division-field ramification detects the failed type exactly, and split one-failure places of local residue degree at most p^θ for θ<1/6 are density zero. The growing residue-degree range remains open. The higher torsion levels have identical projective line discriminants for a nonordinary factor and an ordinary factor with wild mod-p image. Growingly small cofactor order, and small torsion residue degree jointly with small ordinary residue ratio order, give further density-zero subloci. The split primes with large orders remain open. Finite-field realizability persists uniformly with simultaneously large residue orders, in shrinking trace boxes and with growing auxiliary congruences. A positive-proportion one-failure locus would supply growing disjoint augmented Frobenius-field families. The adjoint projective trace bound proves potential ordinarity with at most two active labels per rational A1 factor. Its split cubic specialization still permits one failure. Narrow moving cofactor profiles have density zero, including fixed-width strips at the full Weil scale. The density of the unrestricted one-failure locus is still unknown. The full-jet comparison has a fixed projection obstruction. Conjugate line ranks lower the sufficient disk threshold to A>2−(3D−1)/(2s). Cusp omission excludes this threshold in genus zero, even with a finite-place gap. Together with the positive-genus primitive bound this rules out the disk criterion in all genera. Moving lists of up to X^δ discriminant classes for δ<1/13 are sparse. A positive failure proportion forces polynomially many independent degree-32 augmented fields. Separate orders escape fixed projection. On a rational base the full dyadic box loses the same leading geometric term for either reduction type at bounded placements. A growing two-site test is paid for by row heights. A linked Legendre control shows that the sign can change with the frame. With simple parameter poles on the neat family, the bounded-placement obstruction holds in every fixed rational frame in any genus. Moving infinity removes the linked Legendre divisibility. For the independent Jacobian Y²=D₇(X)−6 a ramified parameter gives relative lower density above 0.01525 for ordinarity of one specified differential among split rational primes. Simultaneous ordinarity remains open. Local traces with a prescribed single failure can match growing sets of product semicircle moments and give square-root cancellation up to logarithms for the indicated character sums. Realization by one fixed global variety remains essential.",
+        "scope": "Determine whether one failed pair occurs with density zero for a fixed variety with three independent balanced projective factors, in particular on the real-cubic split identity class. Cofactor bounds and short returns restrict low-growth subloci. The varying quadratic norm and genus-character laws constrain Frobenius cofactors. The exact Hodge tensor denominator identity reformulates the density question. The trace-dual criterion reduces split ordinarity to specific moving Fourier sums of frequency p^(1/6); the matching one-failure lattice spacing is sharp, and the requisite cancellation for fixed systems remains open. The thin-set sieve excludes fixed algebraic restrictions on those traces and cofactors, but the set of local candidates is itself nonthin. Passing to abelian tensor realizations after adjoining potentially toric auxiliary systems adds only copies of the original non-CM variety and CM factors. Sub-Weil cofactor ranges have relative density zero over totally real bases by pairwise Sato–Tate. The remaining split diagonal includes the interior where both cofactors have full Weil order. Residue-prime division-field ramification detects the failed type exactly, and split one-failure places of local residue degree at most p^θ for θ<1/6 are density zero. The growing residue-degree range remains open. The higher torsion levels have identical projective line discriminants for a nonordinary factor and an ordinary factor with wild mod-p image. Growingly small cofactor order, and small torsion residue degree jointly with small ordinary residue ratio order, give further density-zero subloci. The split primes with large orders remain open. Finite-field realizability persists uniformly with simultaneously large residue orders, in shrinking trace boxes and with growing auxiliary congruences. A positive-proportion one-failure locus would supply growing disjoint augmented Frobenius-field families. The adjoint projective trace bound proves potential ordinarity with at most two active labels per rational A1 factor. Its split cubic specialization still permits one failure. Narrow moving cofactor profiles have density zero, including fixed-width strips at the full Weil scale. The density of the unrestricted one-failure locus is still unknown. The full-jet comparison has a fixed projection obstruction. Conjugate line ranks lower the sufficient disk threshold to A>2−(3D−1)/(2s). Cusp omission excludes this threshold in genus zero, even with a finite-place gap. Together with the positive-genus primitive bound this rules out the disk criterion in all genera. Moving lists of up to X^δ discriminant classes for δ<1/13 are sparse. A positive failure proportion forces polynomially many independent degree-32 augmented fields. Separate orders escape fixed projection. On a rational base the full dyadic box loses the same leading geometric term for either reduction type at bounded placements. A growing two-site test is paid for by row heights. A linked Legendre control shows that the sign can change with the frame. With simple parameter poles on the neat family, the bounded-placement obstruction holds in every fixed rational frame in any genus. Moving infinity removes the linked Legendre divisibility. For the independent Jacobian Y²=D₇(X)−6 a ramified parameter gives relative lower density above 0.01525 for ordinarity of one specified differential among split rational primes. Simultaneous ordinarity remains open. Local traces with one prescribed failure per prime can match growing product semicircle moments, give square-root sums up to logarithms at low degrees and attain the diagonal main term in full joint Hecke and symmetric-power boxes at p^(1/6). The distinct-prime sum with intervals matched to the frequencies and the three-frequency trace quotient estimate remain open for a fixed variety.",
         "kind": "gap",
         "status": "open",
         "topic": "foundations",
@@ -397385,10 +397457,15 @@
             "path": "foundations/extended-geometry/CM_NEWTON_SPLIT_MOMENT_MATCHING.md",
             "sha256": "fdd6fbefbcc0edd766dc25a60adf1cb88dc5fbb74e2c70261a186cb5bd7a19b1",
             "locator": "Scope of the obstruction and deterministic selection"
+          },
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_SPLIT_JOINT_FREQUENCIES.md",
+            "sha256": "2afafc5d857d6257c1f85c6f87f09341877d624aeffbafebe19a7cf1293124ba",
+            "locator": "Matched off-diagonal estimate (3), trace quotient average (5) and obstruction (6)"
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "For a fixed exact real-cubic system on the split identity class, prove cancellation for each fixed harmonic of the balanced trace-dual character at actual frequency of order p^(1/6), or an equivalent fixed-variety estimate. Keep the one-failure bulk where both cofactors have full Weil order. Any further analytic transfer needs an estimate outside the obstructed disk score, for example an arithmetic bound directly on projected coefficient minors. For separated orders test constraints on projective directions with distant single coefficients beyond the row and full-rank window bounds. For the Dickson fiber bound the split primes where exactly one of D_{⌊rp/14⌋}, r=1,3,5, vanishes modulo p. The digit laws at a fixed p do not control that frequency. Test any proposed argument using only fixed product characters against the one-failure moment construction. Identify the global relation across primes or the moving trace test that it uses."
+        "next_action": "For a fixed exact real-cubic system on the split identity class, prove cancellation for each fixed harmonic of the balanced trace-dual character at actual frequency of order p^(1/6), or an equivalent fixed-variety estimate. Keep the one-failure bulk where both cofactors have full Weil order. Any further analytic transfer needs an estimate outside the obstructed disk score, for example an arithmetic bound directly on projected coefficient minors. For separated orders test constraints on projective directions with distant single coefficients beyond the row and full-rank window bounds. For the Dickson fiber bound the split primes where exactly one of D_{⌊rp/14⌋}, r=1,3,5, vanishes modulo p. The digit laws at a fixed p do not control that frequency. In (3) of the joint frequency criterion, bound the signed distinct-prime contribution by o(N²) from above using the convolution kernel on close pairs. Alternatively control the signed symmetric-power combinations in (5) on the bulk. The full-box diagonal asymptotic (6) alone permits failure everywhere."
       },
       {
         "id": "EXT-CM-NEWTON-OORT-INTEGRAL-VERTICES",
@@ -881827,6 +881904,55 @@
           "sha256": "fdd6fbefbcc0edd766dc25a60adf1cb88dc5fbb74e2c70261a186cb5bd7a19b1",
           "locator": "One deterministic sequence of local traces, orthogonality and dyadic selection"
         }
+      },
+      {
+        "id": "DERIVE-CM-RM-SPLIT-MATCHED-JOINT-FREQUENCIES",
+        "premises": [
+          "CM-RM-SPLIT-TRACE-SHORT-DUAL-CHARACTERS",
+          "CM-RM-SPLIT-TRACE-FOURIER-ORDINARITY-CRITERION"
+        ],
+        "conclusion": "CM-RM-SPLIT-MATCHED-JOINT-FREQUENCIES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_SPLIT_JOINT_FREQUENCIES.md",
+          "sha256": "2afafc5d857d6257c1f85c6f87f09341877d624aeffbafebe19a7cf1293124ba",
+          "locator": "Theorem (matched intervals), equations (1)–(3) and Only close pairs are needed"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RM-SPLIT-TRACE-QUOTIENT-FREQUENCIES",
+        "premises": [
+          "CM-RM-SPLIT-TRACE-SHORT-DUAL-CHARACTERS",
+          "CM-RM-SPLIT-TRACE-FOURIER-ORDINARITY-CRITERION",
+          "CM-RM-PAIRWISE-SATO-TATE-FROBENIUS-CLASSES"
+        ],
+        "conclusion": "CM-RM-SPLIT-TRACE-QUOTIENT-FREQUENCIES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_SPLIT_JOINT_FREQUENCIES.md",
+          "sha256": "2afafc5d857d6257c1f85c6f87f09341877d624aeffbafebe19a7cf1293124ba",
+          "locator": "Proposition (trace quotient), equations (4)–(5) and the symmetric-power expansion"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RM-SPLIT-ONE-FAILURE-JOINT-MEAN-SQUARE",
+        "premises": [
+          "CM-RM-SPLIT-MATCHED-JOINT-FREQUENCIES",
+          "CM-RM-SPLIT-TRACE-QUOTIENT-FREQUENCIES",
+          "CM-RM-SPLIT-ONE-FAILURE-TRACE-LATTICE-SCALE",
+          "CM-RM-SPLIT-ONE-FAILURE-MOMENT-MATCHING",
+          "CM-RM-SPLIT-ONE-FAILURE-CHARACTER-SUMS"
+        ],
+        "conclusion": "CM-RM-SPLIT-ONE-FAILURE-JOINT-MEAN-SQUARE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_SPLIT_JOINT_FREQUENCIES.md",
+          "sha256": "2afafc5d857d6257c1f85c6f87f09341877d624aeffbafebe19a7cf1293124ba",
+          "locator": "Theorem (full boxes), controlled sampling, paired ideal counts and equations (6)–(10)"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -956317,7 +956443,8 @@
             "https://arxiv.org/html/2503.21111v2",
             "https://arxiv.org/abs/2503.21111v2",
             "https://arxiv.org/html/2503.21111v2#S1",
-            "https://doi.org/10.1112/mtk.70081"
+            "https://doi.org/10.1112/mtk.70081",
+            "https://arxiv.org/pdf/2503.21111v2"
           ],
           "verification": "source_read",
           "uses": [
@@ -956367,6 +956494,15 @@
               "role": "context",
               "nodes": [
                 "CM-RM-CYCLIC-ENDOMORPHISM-GENERATOR-ORDINARITY"
+              ]
+            },
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_SPLIT_JOINT_FREQUENCIES.md",
+              "locator": "Theorems 1.1–1.3, 1.8 and §4, inert case versus split labels",
+              "role": "context",
+              "nodes": [
+                "CM-RM-SPLIT-MATCHED-JOINT-FREQUENCIES",
+                "CM-RM-SPLIT-TRACE-QUOTIENT-FREQUENCIES"
               ]
             }
           ]
@@ -960763,6 +960899,15 @@
               "nodes": [
                 "EXT-CM-THORNER-TWISTED-PAIR-SATO-TATE",
                 "CM-RM-PAIRWISE-SATO-TATE-FROBENIUS-CLASSES"
+              ]
+            },
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_SPLIT_JOINT_FREQUENCIES.md",
+              "locator": "Theorem 2.1 and §6, two-factor comparison",
+              "role": "context",
+              "nodes": [
+                "CM-RM-SPLIT-MATCHED-JOINT-FREQUENCIES",
+                "CM-RM-SPLIT-TRACE-QUOTIENT-FREQUENCIES"
               ]
             }
           ]
@@ -1036988,6 +1037133,52 @@
           "verification": "source_read",
           "resource_type": "paper",
           "verification_basis": "Theorem 5.5 supplies a comparison for diffusion polynomials under the paper’s hypotheses. The product semicircle estimate has its own proof."
+        },
+        {
+          "id": "REF-CM-KHALE-HECKE-SECTORS",
+          "title": "A Bombieri-Vinogradov Theorem for primes in short intervals and small sectors",
+          "citation": "T. Khale, C. O’Kuhn, A. Panidapu, A. Sun and S. Zhang, arXiv:2008.09677v3, §1.1 and Theorem 1.1.",
+          "urls": [
+            "https://arxiv.org/pdf/2008.09677v3"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_SPLIT_JOINT_FREQUENCIES.md",
+              "locator": "§1.1 and Theorem 1.1",
+              "role": "context",
+              "nodes": [
+                "CM-RM-SPLIT-MATCHED-JOINT-FREQUENCIES",
+                "CM-RM-SPLIT-TRACE-QUOTIENT-FREQUENCIES"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "The narrow class convention and the Galois and exponent restrictions were inspected. The prime count does not include the three trace factors."
+        },
+        {
+          "id": "REF-CM-BUCUR-FITE-KEDLAYA-EFFECTIVE",
+          "title": "Effective Sato-Tate conjecture for abelian varieties and applications",
+          "citation": "A. Bucur, F. Fité and K. S. Kedlaya, arXiv:2002.08807v2, Conjecture 2.4 and Proposition 2.5.",
+          "urls": [
+            "https://arxiv.org/pdf/2002.08807v2"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_SPLIT_JOINT_FREQUENCIES.md",
+              "locator": "Conjecture 2.4 and Proposition 2.5",
+              "role": "context",
+              "nodes": [
+                "CM-RM-SPLIT-MATCHED-JOINT-FREQUENCIES",
+                "CM-RM-SPLIT-TRACE-QUOTIENT-FREQUENCIES"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Inspected the conditional irreducible-character estimate and its dimension dependence. No uniform hybrid estimate is inferred."
         }
       ],
       "internal_citations": [
@@ -1421132,6 +1421323,57 @@
             }
           ],
           "explanation": "Positive quadrature and one assignment per rational prime. No assertion about a fixed global compatible family."
+        },
+        {
+          "path": "foundations/extended-geometry/CM_NEWTON_SPLIT_JOINT_FREQUENCIES.md",
+          "sha256": "2afafc5d857d6257c1f85c6f87f09341877d624aeffbafebe19a7cf1293124ba",
+          "role": "proof",
+          "claims": [
+            "CM-RM-SPLIT-MATCHED-JOINT-FREQUENCIES",
+            "CM-RM-SPLIT-TRACE-QUOTIENT-FREQUENCIES",
+            "CM-RM-SPLIT-ONE-FAILURE-JOINT-MEAN-SQUARE"
+          ],
+          "dependencies": [
+            "CM-RM-SPLIT-TRACE-SHORT-DUAL-CHARACTERS",
+            "CM-RM-SPLIT-TRACE-FOURIER-ORDINARITY-CRITERION",
+            "CM-RM-SPLIT-ONE-FAILURE-TRACE-LATTICE-SCALE",
+            "CM-RM-SPLIT-ONE-FAILURE-MOMENT-MATCHING",
+            "CM-RM-SPLIT-ONE-FAILURE-CHARACTER-SUMS",
+            "CM-RM-PAIRWISE-SATO-TATE-FROBENIUS-CLASSES"
+          ],
+          "gaps": [
+            "GAP-CM-THREE-BALANCED-PAIR-DENSITY"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem (matched intervals).** For each fixed \\(m\\) one has",
+              "kind": "theorem",
+              "title": "Theorem (matched intervals).** For each fixed \\(m\\) one has",
+              "nodes": [
+                "CM-RM-SPLIT-MATCHED-JOINT-FREQUENCIES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (trace quotient).** Assume that the upper proportion",
+              "kind": "proposition",
+              "title": "Proposition (trace quotient).** Assume that the upper proportion",
+              "nodes": [
+                "CM-RM-SPLIT-TRACE-QUOTIENT-FREQUENCIES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (full boxes).** Prescribe one failed label per prime",
+              "kind": "theorem",
+              "title": "Theorem (full boxes).** Prescribe one failed label per prime",
+              "nodes": [
+                "CM-RM-SPLIT-ONE-FAILURE-JOINT-MEAN-SQUARE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Two sufficient estimates for a fixed threefold and a full-box obstruction using one local trace per split rational prime."
         },
         {
           "path": "combinatorics/replay/check_kempe_span.py",

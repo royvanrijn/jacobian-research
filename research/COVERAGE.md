@@ -6,7 +6,7 @@ This index maps the retained current research and paper sources to graph stateme
 
 Generated navigation, tooling guides and immutable deposited archives are excluded from this current-source inventory. Archived publication integrity is checked separately.
 
-**Inventory:** 11589/11589 documents; 13101 explicit source declarations indexed. Current mappings pass.
+**Inventory:** 11590/11590 documents; 13104 explicit source declarations indexed. Current mappings pass.
 
 [Dependency graph](DEPENDENCIES.md) · [Exact scopes](SCOPES.md) · [Maintenance guide](DEPENDENCY_GUIDE.md)
 
@@ -6616,6 +6616,7 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [foundations/extended-geometry/CM_NEWTON_SPLIT_FAILURE_WITH_FULL_RESIDUAL_IMAGE.md](foundations/extended-geometry/CM_NEWTON_SPLIT_FAILURE_WITH_FULL_RESIDUAL_IMAGE.md) | proof | 2 | CM-RM-LEVEL-97-SPLIT-FAILURE-WITH-FULL-JOINT-IMAGE, CM-RM-FINITE-ONE-FAILURE-PRESCRIPTIONS-WITH-FULL-JOINT-IMAGE | Proof and exact finite replay coverage for this part of the CM Newton campaign. |
 | [foundations/extended-geometry/CM_NEWTON_SPLIT_GENUS_CHARACTERS.md](foundations/extended-geometry/CM_NEWTON_SPLIT_GENUS_CHARACTERS.md) | proof | 1 | EXT-CM-LO-EFFECTIVE-GENUS-CHARACTER-CHEBOTAREV, CM-RM-SPLIT-FAILED-PAIR-GENUS-CHARACTERS, CM-RM-SPLIT-FAILED-PAIR-GENUS-CHARACTER-RATE | Proof and exact finite replay coverage for this part of the CM Newton campaign. |
 | [foundations/extended-geometry/CM_NEWTON_SPLIT_ISOGENY_RETURNS.md](foundations/extended-geometry/CM_NEWTON_SPLIT_ISOGENY_RETURNS.md) | proof | 3 | CM-RM-SPLIT-ISOGENY-TRACE-ZERO-RETURN, CM-RM-SPLIT-ISOGENY-RETURN-MINIMUM, CM-RM-SPLIT-SHORT-RETURN-SPARSITY, CM-RM-SPLIT-SHORT-RETURN-SPARSITY-GRH | Proof and exact finite replay coverage for this part of the CM Newton campaign. |
+| [foundations/extended-geometry/CM_NEWTON_SPLIT_JOINT_FREQUENCIES.md](foundations/extended-geometry/CM_NEWTON_SPLIT_JOINT_FREQUENCIES.md) | proof | 3 | CM-RM-SPLIT-MATCHED-JOINT-FREQUENCIES, CM-RM-SPLIT-TRACE-QUOTIENT-FREQUENCIES, CM-RM-SPLIT-ONE-FAILURE-JOINT-MEAN-SQUARE, GAP-CM-THREE-BALANCED-PAIR-DENSITY | Two sufficient estimates for a fixed threefold and a full-box obstruction using one local trace per split rational prime. |
 | [foundations/extended-geometry/CM_NEWTON_SPLIT_LARGE_ORDER_REALIZABILITY.md](foundations/extended-geometry/CM_NEWTON_SPLIT_LARGE_ORDER_REALIZABILITY.md) | proof | 1 | CM-RM-SPLIT-LARGE-ORDER-FINITE-FIELD-REALIZABILITY, CM-RM-SPLIT-RESIDUE-RATIO-FIBER-BOUND | Proof and exact finite replay coverage for this part of the CM Newton campaign. |
 | [foundations/extended-geometry/CM_NEWTON_SPLIT_MOMENT_MATCHING.md](foundations/extended-geometry/CM_NEWTON_SPLIT_MOMENT_MATCHING.md) | proof | 2 | CM-RM-SPLIT-ONE-FAILURE-MOMENT-MATCHING, CM-RM-SPLIT-ONE-FAILURE-CHARACTER-SUMS, GAP-CM-THREE-BALANCED-PAIR-DENSITY | Positive quadrature and one assignment per rational prime. No assertion about a fixed global compatible family. |
 | [foundations/extended-geometry/CM_NEWTON_SPLIT_NONCM_REFINEMENT.md](foundations/extended-geometry/CM_NEWTON_SPLIT_NONCM_REFINEMENT.md) | proof | 1 | CM-SPHERE-NONCM-CYCLIC-REFINEMENT-TORIC-QUOTIENT, CM-SPHERE-NONCM-CYCLIC-REFINEMENT-SELECTIVE-RANK, CM-SPHERE-NONCM-CYCLIC-REFINEMENT-SPLIT-MOMENTS | Proof and exact finite replay coverage for this part of the CM Newton campaign. |
