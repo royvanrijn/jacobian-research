@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 24380 claim/source nodes, 19260 implication rules and 154 documented equivalence components. conditional: 265; falsified: 51; open: 981; proved: 23083.
+The graph contains 24383 claim/source nodes, 19262 implication rules and 154 documented equivalence components. conditional: 265; falsified: 51; open: 981; proved: 23086.
 
 The complete endpoint inventory contains 1187 records. Curated topic obligation lists omit 157 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -9891,6 +9891,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** On the first opposite 431 plane, the ordinary two-part reads all heights on inert products. A modified theta minimum detects first-zero primes among three-cycles with the sharp split rate 3/8. The square-shift parity for the second bit is balanced on prime pairs. The individual prime law and unconditional finite governability remain open.
 
+**Authored scope assessment:** For a fixed nonedge a,b in P₁ at 431, including 13,137, let p in P₁ and q in P₃ run over [X,2X] with pq the only edge on the four vertices. The proportions stopping at one, stopping at two and surviving both tend unconditionally to 1/2, 1/4 and 1/4. The quarter law for Sha[2∞] ≅ (Z/4)² also holds by row outside O_δ(X^δ) moving p for every fixed 0<δ<1.
+
 **Authored scope assessment:** With four transposition factors at 431 and an old nonedge a,b, the second stopping event and survival past it each have relative upper density at least 1/64 except possibly at one third vertex per first type. At least two of 73,181,193 work for 13,137. The individual spin formula gives density 1/4 at r=2 under the short character sum conjecture, including for 181. Unconditional infinitude there remains open.
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
@@ -13083,6 +13085,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-SHA-PROGRAMMING](arithmetic/HECKE_SHA_PROGRAMMING.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-FOUR-COMPARISON](arithmetic/HECKE_FIXED_FOUR.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-FOUR-TRANSLATIONS](arithmetic/HECKE_FIXED_FOUR.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-FOUR-UNIFORM](arithmetic/HECKE_FOUR_QUARTER.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-FOUR-QUARTER](arithmetic/HECKE_FOUR_QUARTER.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-FOUR-SPIN](arithmetic/HECKE_FOUR_SPIN.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-FOUR-SPIN-LAW](arithmetic/HECKE_FOUR_SPIN.md) | conditional | partial | HYP-ARITH-HECKE-SHORT-REAL-SUMS (open) |
 | [ARITH-HECKE-FOUR-SPIN-ALTERNATIVE](arithmetic/HECKE_FOUR_SPIN.md) | proved | partial | none in declared routes |
@@ -14851,7 +14855,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (9176 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (9179 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

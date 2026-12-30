@@ -6,7 +6,8 @@ the third prime. For all other choices of an isolated third vertex $p$,
 infinitely many primes meeting just $p$ give rank zero and two-primary
 Tate–Shafarevich group $(\mathbb Z/4)^2$. No additional prime occurs
 in any of these twists. Among $73,181,193$ at least two work. The
-argument does not decide the individual case $181$.
+individual case $181$ remains open. For $p,q$ varying together see
+[the unconditional quarter law](HECKE_FOUR_QUARTER.md).
 
 ## 1. The question and the result
 

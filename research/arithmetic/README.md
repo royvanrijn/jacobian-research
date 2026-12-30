@@ -3196,6 +3196,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Prescribing two-primary Sha with one moving vertex | Internal result | proved | [Source](HECKE_SHA_PROGRAMMING.md) |
 | A two-entry test for comparing second pairings at four factors | Internal result | proved | [Source](HECKE_FIXED_FOUR.md) |
 | Uniform comparison tests in a star and fair endpoint products | Internal result | proved | [Source](HECKE_FIXED_FOUR.md) |
+| Uniform prime averages for comparisons on three vertices at 431 | Internal result | proved | [Source](HECKE_FOUR_QUARTER.md) |
+| An unconditional quarter law for two moving primes at 431 | Internal result | proved | [Source](HECKE_FOUR_QUARTER.md) |
 | The individual second sign at four factors by opposite residue tests | Internal result | proved | [Source](HECKE_FOUR_SPIN.md) |
 | Conditional density one quarter for the second stop at 13,137,181 | Internal result | conditional | [Source](HECKE_FOUR_SPIN.md) |
 | A large character sum alternative at every long length for the fixed four-prime row | Internal result | proved | [Source](HECKE_FOUR_SPIN.md) |
@@ -4210,6 +4212,7 @@ Scope limits:
 - For each finite étale algebra A of rank N>=3 over a characteristic-zero field K, exactly card(K) stable polynomial left–right classes over K have a full-degree fibre Spec A. A single family of determinant-one maps of affine three-space has generic degree N, fixed maximum coordinate degree and a common restriction over P=1. Distinct parameters remain inequivalent over the algebraic closure after arbitrary identity stabilization. The multiplicity proof is internal and has no end-to-end formal certificate.
 - At 431 an isolated edge keeps the Selmer classes on the fixed vertices. The next coefficient bits on all old nonedges are independent and uniform in the row. At each fixed height H, with 2H−1 extra fixed transposition primes and one varying prime, all assignments of paired two-primary groups through exponent 2^H occur with positive upper density. The approximation to the higher law uses common subsequences of cutoffs. The bare two-prime row is separate.
 - On the first opposite 431 plane, the ordinary two-part reads all heights on inert products. A modified theta minimum detects first-zero primes among three-cycles with the sharp split rate 3/8. The square-shift parity for the second bit is balanced on prime pairs. The individual prime law and unconditional finite governability remain open.
+- For a fixed nonedge a,b in P₁ at 431, including 13,137, let p in P₁ and q in P₃ run over [X,2X] with pq the only edge on the four vertices. The proportions stopping at one, stopping at two and surviving both tend unconditionally to 1/2, 1/4 and 1/4. The quarter law for Sha[2∞] ≅ (Z/4)² also holds by row outside O_δ(X^δ) moving p for every fixed 0<δ<1.
 - With four transposition factors at 431 and an old nonedge a,b, the second stopping event and survival past it each have relative upper density at least 1/64 except possibly at one third vertex per first type. At least two of 73,181,193 work for 13,137. The individual spin formula gives density 1/4 at r=2 under the short character sum conjecture, including for 181. Unconditional infinitude there remains open.
 
 Tracked obligations (computed states):

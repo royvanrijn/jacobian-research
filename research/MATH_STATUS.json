@@ -170245,7 +170245,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_FIXED_FOUR.md",
-              "sha256": "8916ecc3d7b761750bef9fcac0d7409fbce51ee66c79109ac09f280fba2fadf2",
+              "sha256": "cd2982ff5ce9a8cc1b7df73bc3d4bf12b52843a5da5918e88147e68228bec84c",
               "locator": "Sections 2 and 3, Lemma 2 and (3)–(6)"
             },
             {
@@ -170293,7 +170293,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_FIXED_FOUR.md",
-              "sha256": "8916ecc3d7b761750bef9fcac0d7409fbce51ee66c79109ac09f280fba2fadf2",
+              "sha256": "cd2982ff5ce9a8cc1b7df73bc3d4bf12b52843a5da5918e88147e68228bec84c",
               "locator": "Section 4, Lemma 3"
             },
             {
@@ -170310,6 +170310,54 @@
             {
               "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
               "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_FOUR_QUARTER.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-FOUR-UNIFORM",
+          "title": "Uniform prime averages for comparisons on three vertices at 431",
+          "scope": "Fix a nonedge a,b in P₁ and 0<δ<1. Removing O_δ(X^δ) third primes from [X,2X] simultaneously gives (4) with error O_δ(exp(−c_δ√log X)) in the matching q label for every list of up to three remaining isolated third vertices of one type. The incidence estimate holds for either q label. Each of the four label sets has proportion 1/32 among primes in the interval up to the same error.",
+          "proof_type": "written",
+          "verification_note": "Written argument using local square classes, old Selmer cocycles and cup primitives. Checked the reference-prime constants and the hypotheses on shared bad subfields. Only bounded lists enter the prime estimate.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FOUR_QUARTER.md",
+              "sha256": "1585e5c5e678cf143f10a1f9f228cfa612e9bbd811f3e9c3542f3db4193af3e7",
+              "locator": "Sections 2–3, equation (4) and Lemma 2, including the comparison fields and the common deletion"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_FOUR_QUARTER.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-FOUR-QUARTER",
+          "title": "An unconditional quarter law for two moving primes at 431",
+          "scope": "Fix a nonedge a,b in P₁, in particular 13,137. For p in P₁ and q in P₃ both in [X,2X] inducing just the edge pq with a,b, the proportion giving Sha(E_{−abpq}/Q)[2∞] ≅ (Z/4)² is 1/4 + O(exp(−c√log X)). Admissible pairs have proportion 1/512 among ordered prime pairs up to this error. For any fixed 0<δ<1 the row proportion is 1/4 + O_δ(exp(−c_δ√log X)) outside O_δ(X^δ) eligible p in the box.",
+          "proof_type": "written",
+          "verification_note": "Internal written proof. The nonedge 13,137 is checked by cubic descent. A two-edge path controls both the degree variance and the signed sum, uniformly on subsets of the retained primes. No individual fixed-p law or higher stopping law follows.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FOUR_QUARTER.md",
+              "sha256": "1585e5c5e678cf143f10a1f9f228cfa612e9bbd811f3e9c3542f3db4193af3e7",
+              "locator": "Theorem 1 in Section 1, the stopping criterion (2), and the signed and unsigned second moments in Section 4, equation (5)"
             }
           ]
         },
@@ -170452,7 +170500,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_FIXED_FOUR.md",
-              "sha256": "8916ecc3d7b761750bef9fcac0d7409fbce51ee66c79109ac09f280fba2fadf2",
+              "sha256": "cd2982ff5ce9a8cc1b7df73bc3d4bf12b52843a5da5918e88147e68228bec84c",
               "locator": "Theorem 1 in Section 1 with proof in Section 5 and the three types checked in Section 6"
             },
             {
@@ -192816,6 +192864,7 @@
         "For each finite étale algebra A of rank N>=3 over a characteristic-zero field K, exactly card(K) stable polynomial left–right classes over K have a full-degree fibre Spec A. A single family of determinant-one maps of affine three-space has generic degree N, fixed maximum coordinate degree and a common restriction over P=1. Distinct parameters remain inequivalent over the algebraic closure after arbitrary identity stabilization. The multiplicity proof is internal and has no end-to-end formal certificate.",
         "At 431 an isolated edge keeps the Selmer classes on the fixed vertices. The next coefficient bits on all old nonedges are independent and uniform in the row. At each fixed height H, with 2H−1 extra fixed transposition primes and one varying prime, all assignments of paired two-primary groups through exponent 2^H occur with positive upper density. The approximation to the higher law uses common subsequences of cutoffs. The bare two-prime row is separate.",
         "On the first opposite 431 plane, the ordinary two-part reads all heights on inert products. A modified theta minimum detects first-zero primes among three-cycles with the sharp split rate 3/8. The square-shift parity for the second bit is balanced on prime pairs. The individual prime law and unconditional finite governability remain open.",
+        "For a fixed nonedge a,b in P₁ at 431, including 13,137, let p in P₁ and q in P₃ run over [X,2X] with pq the only edge on the four vertices. The proportions stopping at one, stopping at two and surviving both tend unconditionally to 1/2, 1/4 and 1/4. The quarter law for Sha[2∞] ≅ (Z/4)² also holds by row outside O_δ(X^δ) moving p for every fixed 0<δ<1.",
         "With four transposition factors at 431 and an old nonedge a,b, the second stopping event and survival past it each have relative upper density at least 1/64 except possibly at one third vertex per first type. At least two of 73,181,193 work for 13,137. The individual spin formula gives density 1/4 at r=2 under the short character sum conjecture, including for 181. Unconditional infinitude there remains open."
       ],
       "gap_ids": [
@@ -520808,6 +520857,24 @@
         "evidence_type": "external_theorem"
       },
       {
+        "id": "EXT-HECKE-AVERAGED-CHEBOTAREV",
+        "title": "Chebotarev with bounded exceptional subfield discriminants",
+        "scope": "Lemke Oliver–Smith, arXiv:2405.08383v1, Definition 6.3 and Theorem 6.7 over Q. For a Galois field K of fixed degree d and discriminant at most D, take H>(log D)^(2+d/(2ε)). For each ε-bad subfield L require log H ≥ C(1,d)(log(3|disc L|))² and, if exceptional quadratic, 1−β(L) ≥ 1/(40√log H). Each class count differs from its proportion of π(H) by O((H/log H) exp(−c√log H)), with fixed ε>0 and c depending on degree and ε.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_FOUR_QUARTER.md",
+            "sha256": "1585e5c5e678cf143f10a1f9f228cfa612e9bbd811f3e9c3542f3db4193af3e7",
+            "locator": "Section 3, application of Theorem 6.7 to the bounded-degree fields after removing moving primes in bad discriminants"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
         "id": "SRC-HECKE-BIANCHI-MARKS",
         "title": "Integral Bianchi trace and mark calculations",
         "scope": "Two Smith multiplication tables and the additive equations for their trace kernels and annihilators, balanced lengths, single-mark colons, six marked coordinates at minus thirty-one, the top square there and torsion decomposition at minus seven.",
@@ -569069,7 +569136,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_FIXED_FOUR.md",
-            "sha256": "8916ecc3d7b761750bef9fcac0d7409fbce51ee66c79109ac09f280fba2fadf2",
+            "sha256": "cd2982ff5ce9a8cc1b7df73bc3d4bf12b52843a5da5918e88147e68228bec84c",
             "locator": "Section 6, Open problem"
           },
           {
@@ -876567,7 +876634,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_FIXED_FOUR.md",
-          "sha256": "8916ecc3d7b761750bef9fcac0d7409fbce51ee66c79109ac09f280fba2fadf2",
+          "sha256": "cd2982ff5ce9a8cc1b7df73bc3d4bf12b52843a5da5918e88147e68228bec84c",
           "locator": "Sections 2 and 3, Lemma 2 and (3)–(6)"
         },
         "assessment": "Correct the old lifts by a diagonal class to kill their unramified localization. With the two entries zero their differences from orthogonal lifts lie in an isotropic space."
@@ -876585,10 +876652,50 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_FIXED_FOUR.md",
-          "sha256": "8916ecc3d7b761750bef9fcac0d7409fbce51ee66c79109ac09f280fba2fadf2",
+          "sha256": "cd2982ff5ce9a8cc1b7df73bc3d4bf12b52843a5da5918e88147e68228bec84c",
           "locator": "Section 4, Lemma 3"
         },
         "assessment": "Ordinary commutators translate one star entry. A nested inertia commutator flips all comparison signs incident with one vertex while preserving every test."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-FOUR-UNIFORM",
+        "premises": [
+          "ARITH-HECKE-RADO-SELMER",
+          "ARITH-UBC-PAIRING-ROW",
+          "ARITH-HECKE-SHA-ROW",
+          "ARITH-HECKE-FOUR-COMPARISON",
+          "ARITH-HECKE-FOUR-TRANSLATIONS",
+          "EXT-HECKE-FAITHFUL-ARTIN",
+          "EXT-HECKE-AVERAGED-CHEBOTAREV"
+        ],
+        "conclusion": "ARITH-HECKE-FOUR-UNIFORM",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_FOUR_QUARTER.md",
+          "sha256": "1585e5c5e678cf143f10a1f9f228cfa612e9bbd811f3e9c3542f3db4193af3e7",
+          "locator": "Sections 2–3, equation (4) and Lemma 2, including the comparison fields and the common deletion"
+        },
+        "assessment": "Retain local square classes at moving primes and absorb each reference prime into a constant. Removing the large prime divisors of all bad discriminants leaves only bad subfields of bounded discriminant. Apply the class estimate at both endpoints."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-FOUR-QUARTER",
+        "premises": [
+          "ARITH-HECKE-FOUR-UNIFORM",
+          "ARITH-HECKE-431-POINT-PLANE",
+          "ARITH-HECKE-RADO-SELMER",
+          "ARITH-HECKE-SHA-ROW",
+          "ARITH-HECKE-FOUR-COMPARISON"
+        ],
+        "conclusion": "ARITH-HECKE-FOUR-QUARTER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_FOUR_QUARTER.md",
+          "sha256": "1585e5c5e678cf143f10a1f9f228cfa612e9bbd811f3e9c3542f3db4193af3e7",
+          "locator": "Theorem 1 in Section 1, the stopping criterion (2), and the signed and unsigned second moments in Section 4, equation (5)"
+        },
+        "assessment": "Compare each sign with the signs of its neighbors. The two star moments bound the mean square of every subset sum. Apply this bound separately to rows biased in either direction, then count the two first-form labels."
       },
       {
         "id": "RULE-ARITH-HECKE-FOUR-EXCEPTIONS",
@@ -876603,7 +876710,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_FIXED_FOUR.md",
-          "sha256": "8916ecc3d7b761750bef9fcac0d7409fbce51ee66c79109ac09f280fba2fadf2",
+          "sha256": "cd2982ff5ce9a8cc1b7df73bc3d4bf12b52843a5da5918e88147e68228bec84c",
           "locator": "Theorem 1 in Section 1 with proof in Section 5 and the three types checked in Section 6"
         },
         "assessment": "Each sign product occurs on a positive proportion of shared rows. Count components by reciprocal closed degrees and use Cauchy with cancellation of within-component products."
@@ -1001144,6 +1001251,14 @@
                 "ARITH-HECKE-SHA-PROGRAMMING",
                 "ARITH-HECKE-FOUR-SPIN-LAW"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_FOUR_QUARTER.md",
+              "locator": "Section 1, Theorem 1.5 for the comparison with the full twist family",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-FOUR-QUARTER"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1006087,6 +1006202,14 @@
                 "ARITH-HECKE-FOUR-SPIN-LAW",
                 "HYP-ARITH-HECKE-SHORT-REAL-SUMS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_FOUR_QUARTER.md",
+              "locator": "Section 1, §2.5 for the separate fixed-prime conjecture",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-FOUR-QUARTER"
+              ]
             }
           ]
         },
@@ -1007503,12 +1007626,13 @@
           },
           "urls": [
             "https://arxiv.org/abs/2405.08383",
-            "https://arxiv.org/pdf/2405.08383#page=3"
+            "https://arxiv.org/pdf/2405.08383#page=3",
+            "https://arxiv.org/pdf/2405.08383#page=39"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
           "verification": "source_read",
-          "verification_basis": "Checked Definition 1.8 and Theorem 1.9, the dependence of the lower cutoff on degree and epsilon, and the restriction to faithful characters.",
+          "verification_basis": "Checked Definition 1.8 and Theorem 1.9, the dependence of the lower cutoff on degree and epsilon, and the restriction to faithful characters. Also checked v1, Remark 1.11, Definition 6.3 and Theorem 6.7 with its proof on pp. 39–40 for shared bad subfields and the exceptional quadratic zero condition.",
           "local_sources": [],
           "uses": [
             {
@@ -1007571,6 +1007695,16 @@
               "nodes": [
                 "EXT-HECKE-FAITHFUL-ARTIN",
                 "ARITH-HECKE-TRANSLATED-CUBE"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_FOUR_QUARTER.md",
+              "locator": "Section 3, Definition 1.8, Theorem 1.9, Definition 6.3 and Theorem 6.7",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-FAITHFUL-ARTIN",
+                "EXT-HECKE-AVERAGED-CHEBOTAREV",
+                "ARITH-HECKE-FOUR-UNIFORM"
               ]
             }
           ]
@@ -1411769,7 +1411903,7 @@
         },
         {
           "path": "arithmetic/HECKE_FIXED_FOUR.md",
-          "sha256": "8916ecc3d7b761750bef9fcac0d7409fbce51ee66c79109ac09f280fba2fadf2",
+          "sha256": "cd2982ff5ce9a8cc1b7df73bc3d4bf12b52843a5da5918e88147e68228bec84c",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-FOUR-EXCEPTIONS",
@@ -1411797,7 +1411931,7 @@
             {
               "locator": "Theorem 1 (an exceptional set for the third prime).",
               "kind": "theorem",
-              "line": 66,
+              "line": 67,
               "title": "Theorem 1 (an exceptional set for the third prime).",
               "nodes": [
                 "ARITH-HECKE-FOUR-EXCEPTIONS"
@@ -1411807,7 +1411941,7 @@
             {
               "locator": "Lemma 2 (a comparison on fixed classes).",
               "kind": "lemma",
-              "line": 137,
+              "line": 138,
               "title": "Lemma 2 (a comparison on fixed classes).",
               "nodes": [
                 "ARITH-HECKE-FOUR-COMPARISON"
@@ -1411817,10 +1411951,53 @@
             {
               "locator": "Lemma 3 (translations).",
               "kind": "lemma",
-              "line": 221,
+              "line": 222,
               "title": "Lemma 3 (translations).",
               "nodes": [
                 "ARITH-HECKE-FOUR-TRANSLATIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_FOUR_QUARTER.md",
+          "sha256": "1585e5c5e678cf143f10a1f9f228cfa612e9bbd811f3e9c3542f3db4193af3e7",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-FOUR-QUARTER",
+            "ARITH-HECKE-FOUR-UNIFORM"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-RADO-SELMER",
+            "ARITH-UBC-PAIRING-ROW",
+            "ARITH-HECKE-SHA-ROW",
+            "ARITH-HECKE-FOUR-COMPARISON",
+            "ARITH-HECKE-FOUR-TRANSLATIONS",
+            "EXT-HECKE-FAITHFUL-ARTIN",
+            "EXT-HECKE-AVERAGED-CHEBOTAREV",
+            "ARITH-HECKE-431-POINT-PLANE"
+          ],
+          "gaps": [],
+          "explanation": "Uniform Frobenius tests on triples and a second moment on two edges give the dyadic pair and row laws.",
+          "statements": [
+            {
+              "locator": "Theorem 1 (two moving primes).",
+              "kind": "theorem",
+              "line": 34,
+              "title": "Theorem 1 (two moving primes).",
+              "nodes": [
+                "ARITH-HECKE-FOUR-QUARTER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma 2 (uniform prime averages).",
+              "kind": "lemma",
+              "line": 167,
+              "title": "Lemma 2 (uniform prime averages).",
+              "nodes": [
+                "ARITH-HECKE-FOUR-UNIFORM"
               ],
               "mapping_kind": "exact-statement"
             }

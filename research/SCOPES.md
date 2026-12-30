@@ -72105,6 +72105,8 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** On the first opposite 431 plane, the ordinary two-part reads all heights on inert products. A modified theta minimum detects first-zero primes among three-cycles with the sharp split rate 3/8. The square-shift parity for the second bit is balanced on prime pairs. The individual prime law and unconditional finite governability remain open.
 
+**Authored scope assessment:** For a fixed nonedge a,b in P₁ at 431, including 13,137, let p in P₁ and q in P₃ run over [X,2X] with pq the only edge on the four vertices. The proportions stopping at one, stopping at two and surviving both tend unconditionally to 1/2, 1/4 and 1/4. The quarter law for Sha[2∞] ≅ (Z/4)² also holds by row outside O_δ(X^δ) moving p for every fixed 0<δ<1.
+
 **Authored scope assessment:** With four transposition factors at 431 and an old nonedge a,b, the second stopping event and survival past it each have relative upper density at least 1/64 except possibly at one third vertex per first type. At least two of 73,181,193 work for 13,137. The individual spin formula gives density 1/4 at r=2 under the short character sum conjecture, including for 181. Unconditional infinitude there remains open.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
@@ -116808,6 +116810,34 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal argument by translations on a finite quotient. The arithmetic sample does not replay the limiting prime law. No independence around cycles is assumed.
+
+### ARITH-HECKE-FOUR-UNIFORM
+
+[Uniform prime averages for comparisons on three vertices at 431](arithmetic/HECKE_FOUR_QUARTER.md)
+
+**Exact scope:** Fix a nonedge a,b in P₁ and 0<δ<1. Removing O_δ(X^δ) third primes from [X,2X] simultaneously gives (4) with error O_δ(exp(−c_δ√log X)) in the matching q label for every list of up to three remaining isolated third vertices of one type. The incidence estimate holds for either q label. Each of the four label sets has proportion 1/32 among primes in the interval up to the same error.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument using local square classes, old Selmer cocycles and cup primitives. Checked the reference-prime constants and the hypotheses on shared bad subfields. Only bounded lists enter the prime estimate.
+
+### ARITH-HECKE-FOUR-QUARTER
+
+[An unconditional quarter law for two moving primes at 431](arithmetic/HECKE_FOUR_QUARTER.md)
+
+**Exact scope:** Fix a nonedge a,b in P₁, in particular 13,137. For p in P₁ and q in P₃ both in [X,2X] inducing just the edge pq with a,b, the proportion giving Sha(E_{−abpq}/Q)[2∞] ≅ (Z/4)² is 1/4 + O(exp(−c√log X)). Admissible pairs have proportion 1/512 among ordered prime pairs up to this error. For any fixed 0<δ<1 the row proportion is 1/4 + O_δ(exp(−c_δ√log X)) outside O_δ(X^δ) eligible p in the box.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. The nonedge 13,137 is checked by cubic descent. A two-edge path controls both the degree variance and the signed sum, uniformly on subsets of the retained primes. No individual fixed-p law or higher stopping law follows.
 
 ### ARITH-HECKE-FOUR-SPIN
 
