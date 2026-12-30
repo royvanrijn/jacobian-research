@@ -17,6 +17,9 @@ comparison into one signed divisor sum. Expanding those neighbours
 too leaves only the large joint moduli in (D2)–(D3). Combining
 the two arguments, [(D5)](#removing-all-smooth-anchor-divisors-in-the-large-modulus-error)
 also removes every smooth anchor divisor from that error.
+The [balanced modulus estimate (B1)–(B3)](HEIMRATH_GAUSSIAN_BALANCED_MODULI.md#range-removed-from-the-signed-error)
+removes a further range using Pouly’s free numerator estimate and
+a large sieve. The signed sum over the complement remains open.
 
 [Heimrath, v1, (4.5) and Theorem 8.1](https://arxiv.org/pdf/2611.32160v1)
 assumes uniform correlation at the relevant order. In

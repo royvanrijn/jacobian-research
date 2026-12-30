@@ -72781,7 +72781,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** At 431 the first pairings on all even subproducts have the affine law (1) on the induced kernels, including an odd sum on the Petersen graph. Given six active pair groups in the growing-base limit, the four-prime twist has independent uniform forms on successive radicals. With all pairs active and every earlier form zero, the level h entries are independent uniform degree-at-most-h functions across pairs on the even extra subsets. The five-vertex four-term sum becomes fair at the second pairing. The integral law for general histories is conjectural.
 
-**Authored scope assessment:** The Gaussian two-neighbour comparison cancels for a cofactor tested through exp((log X)^beta) with 1-a<beta<1. The signed large joint modulus error (D5) remains open. For Erdős #675 a vanishing fraction of missed positives suffices on the prescribed split progression. Chen’s covering estimate gives a conditional lower bound for partial returns that falls short of this criterion.
+**Authored scope assessment:** The Gaussian two-neighbour comparison cancels for a cofactor tested through exp((log X)^beta) with 1-a<beta<1. The balanced range (B1) can be removed from (D5), including P comparable to Q through U<=X^(108/107-sigma) for fixed sigma>0. Cancellation on the complement (B3) remains open. For Erdős #675 a vanishing fraction of missed positives suffices on the prescribed split progression. Chen’s covering estimate gives a conditional lower bound for partial returns that falls short of this criterion.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -105007,6 +105007,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written reduction using only the unconditional split estimate of the original multiplier note, the corrected identity and the truncated comparison.
 
+### ARITH-HEIMRATH-BALANCED-MODULI
+
+[Power savings for balanced joint moduli in the Gaussian third moment](arithmetic/HEIMRATH_GAUSSIAN_BALANCED_MODULI.md)
+
+**Exact scope:** In (D5), A=max a_i and V=U/A. For fixed 0<eps<1/1000 the part of each signed error on V<=X^(1/2-eps) or U^69<=X^(54-eps) A^31 is O(exp(-c sqrt(log X))). With A<=X^(1-kappa) for fixed kappa>0 it saves a power of X. This includes the balanced prime range P comparable to Q=[a0/P,a1,...] through U<=X^(108/107-sigma) for fixed sigma>0, using A=a0. The remaining signed sum (B3) is open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof using Pouly v2, Theorem 2.1 and Proposition 2.2, with a separate elementary large sieve. Short prime boxes prevent a uniform power saving at the extreme cutoff. No lower bound is inferred for the full signed sum.
+
 ### ARITH-HEIMRATH-SMALL-UNION-SINGLETON-CRITERION
 
 [A singleton and void criterion on small unions for Poisson processes and joint gaps](arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md)
@@ -129920,6 +129934,7 @@ Tracked obligations from the catalogue:
 | EXT-PASCADI-SIXTH-HOLOMORPHIC | claim | proved / partial | For a smooth compact test away from zero and positive indices, the even weight l holomorphic contribution has J_(l−1) transform against dξ/ξ with the Petersson factors of (3.25). | [arithmetic/sources/pascadi-large-sieve-2404.04239v3.pdf](arithmetic/sources/pascadi-large-sieve-2404.04239v3.pdf): Equations (3.18), (3.24)–(3.25), holomorphic part of Proposition E |
 | EXT-PASTEN-2026-SZPIRO-HEIGHT-ADMISSIBLE-FACTORIZATION | claim | proved / partial | For admissible N=DM with D squarefree of even prime count and coprime to M, a prime ell not dividing N yields h(E)<<M phi(D) log ell. General h(E)<<N log log N, and h(E)<<_S N for semistability outside fixed S. This is height information, separate from counts of varying support unions. | [arithmetic/sources/pasten-szpiro-2609.17390v1.pdf](arithmetic/sources/pasten-szpiro-2609.17390v1.pdf): Theorem 1.1 and Corollaries 1.2–1.3 |
 | EXT-POHL-S-SQUAREFUL-BINARY-ASYMPTOTIC | claim | proved / partial | For the fixed positive coprime squarefree coefficients a,b congruent to 1 mod 4 in the paper, and the prescribed exceptional primes dividing ab, the primitive square-box count for ax^2+by^2 squareful outside those primes is CB+O(B^(43/44+epsilon)). Used as scope comparison for fixed-coefficient fullness two. | [arithmetic/sources/abc-pohl-squareful-2610.20316v1.pdf](arithmetic/sources/abc-pohl-squareful-2610.20316v1.pdf): Theorem 1.2 and Definition 1.1 |
+| EXT-POULY-FREE-NUMERATOR | claim | proved / partial | Hexagon 2612.06619v2, Theorem 2.1 and Proposition 2.2. For one common sequence of norm at most sqrt(N), the maximal inverse sums over q in (D,2D] with reduced denominator >=D0 satisfy (B4). For one unit per q, zero translation and 1<=F<=min(T,4DT/N,sqrt(D)), log(2DN)^4<=T<=(2DN)^4, the frequency sum satisfies (B5) for DN sufficiently large. | [arithmetic/sources/pouly-2612.06619v2.pdf](arithmetic/sources/pouly-2612.06619v2.pdf): Theorem 2.1 and Proposition 2.2 on p. 4, definitions p. 3, proofs in §§4–8 |
 | EXT-POULY-STOPPED-EXPANSION | claim | open / partial | Pouly Proposition 4.2 bounds the L1 retained-expansion error by the weighted joint-event mass of ordered first-excluded prefixes for a hereditary family. | [arithmetic/sources/pouly-2611.00447v1.pdf](arithmetic/sources/pouly-2611.00447v1.pdf): Named theorem or section; [arithmetic/DETERMINANT_RATIO_AND_STOPPED_BOUNDARY_TESTS.md](arithmetic/DETERMINANT_RATIO_AND_STOPPED_BOUNDARY_TESTS.md): Exact transfer scope and limitations |
 | EXT-POWERFUL-QUADRATICS-PLYMESSER-FIXED-CHARTS | gap | open / partial | For a fixed integral quadratic of positive leading coefficient and nonsquare discriminant: finite (3,2) arithmetic charts, dyadic elementary branches and short fibers, fixed rectangular contact determinant, reduced lattice moments, and exceptional and low-bidegree component counts. | [arithmetic/sources/plymesser-powerful-quadratics-hexagon2611.00699-v1.0.1.pdf](arithmetic/sources/plymesser-powerful-quadratics-hexagon2611.00699-v1.0.1.pdf): Sections 3-7, especially Propositions 4.5, 5.1 and 5.11, Lemma 5.10 and Lemma 6.3 |
 | EXT-PRIME-BRUN-TITCHMARSH-INTERVAL | claim | proved / partial | Montgomery-Vaughan 1973, Theorem 2, p. 121, gives the interval bound pi(x+y;k,l) <= 2y/[phi(k) log(y/k)] for y>k. Its q=1 case, equation (1.12), bounds prime partners in an interval of length 2Y by O(Y/log Y), improving the weighted contribution per candidate from Y log^2 T to Y log T. | [arithmetic/sources/montgomery-vaughan-large-sieve-1973.pdf](arithmetic/sources/montgomery-vaughan-large-sieve-1973.pdf): Theorem 2, printed p. 121, equations (1.10) and (1.12) |

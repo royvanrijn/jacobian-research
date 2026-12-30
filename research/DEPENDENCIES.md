@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 24982 claim/source nodes, 19691 implication rules and 157 documented equivalence components. conditional: 311; falsified: 55; open: 1040; proved: 23576.
+The graph contains 24984 claim/source nodes, 19692 implication rules and 157 documented equivalence components. conditional: 311; falsified: 55; open: 1040; proved: 23578.
 
 The complete endpoint inventory contains 1251 records. Curated topic obligation lists omit 162 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -10057,7 +10057,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** At 431 the first pairings on all even subproducts have the affine law (1) on the induced kernels, including an odd sum on the Petersen graph. Given six active pair groups in the growing-base limit, the four-prime twist has independent uniform forms on successive radicals. With all pairs active and every earlier form zero, the level h entries are independent uniform degree-at-most-h functions across pairs on the even extra subsets. The five-vertex four-term sum becomes fair at the second pairing. The integral law for general histories is conjectural.
 
-**Authored scope assessment:** The Gaussian two-neighbour comparison cancels for a cofactor tested through exp((log X)^beta) with 1-a<beta<1. The signed large joint modulus error (D5) remains open. For Erdős #675 a vanishing fraction of missed positives suffices on the prescribed split progression. Chen’s covering estimate gives a conditional lower bound for partial returns that falls short of this criterion.
+**Authored scope assessment:** The Gaussian two-neighbour comparison cancels for a cofactor tested through exp((log X)^beta) with 1-a<beta<1. The balanced range (B1) can be removed from (D5), including P comparable to Q through U<=X^(108/107-sigma) for fixed sigma>0. Cancellation on the complement (B3) remains open. For Erdős #675 a vanishing fraction of missed positives suffices on the prescribed split progression. Chen’s covering estimate gives a conditional lower bound for partial returns that falls short of this criterion.
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
@@ -12362,6 +12362,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HEIMRATH-GAUSSIAN-PRIME-MULTIPLIERS](arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md) | proved | partial | none in declared routes |
 | [ARITH-HEIMRATH-TRUNCATED-COFACTOR-CANCELLATION](arithmetic/HEIMRATH_GAUSSIAN_MULTIPLIER_CANCELLATION.md) | proved | partial | none in declared routes |
 | [ARITH-HEIMRATH-SIGNED-LARGE-MODULI](arithmetic/HEIMRATH_GAUSSIAN_MULTIPLIER_CANCELLATION.md) | proved | partial | none in declared routes |
+| [ARITH-HEIMRATH-BALANCED-MODULI](arithmetic/HEIMRATH_GAUSSIAN_BALANCED_MODULI.md) | proved | partial | none in declared routes |
 | [ARITH-HEIMRATH-SMALL-UNION-SINGLETON-CRITERION](arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md) | proved | partial | none in declared routes |
 | [ARITH-HEIMRATH-INERT-SHORT-INTERVALS](arithmetic/HEIMRATH_INERT_SHORT_INTERVALS.md) | proved | partial | none in declared routes |
 | [ARITH-HEIMRATH-CORRECTED-PRIME-COMPARISON](arithmetic/HEIMRATH_INERT_SHORT_INTERVALS.md) | proved | partial | none in declared routes |
@@ -15225,7 +15226,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (9483 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (9485 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
