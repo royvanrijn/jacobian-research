@@ -117788,6 +117788,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** The additional congruences precede the strict Selmer average. Choose one of the base twists by 1, −7, 17, −23 and recover the choice by reduction. The construction uses neither BSD nor the short character sum conjecture and leaves the fixed-431 questions open.
 
+### ARITH-HECKE-TWO-AFFINE-ROW
+
+[Differences of first pairings for affinely independent twist products at 431](arithmetic/HECKE_TWO_DENSITY.md)
+
+**Exact scope:** For positive squarefree d≡1 mod 8 with (d/431)=1, write d=nt with t the three-cycle part. Fix n and the unit squareclass of t at every completely split prime dividing n. Assume the common two-Selmer group is zero. For k+1 affinely independent members, the progression (5) with congruence to one modulo m old vertices gives relative natural density 2^(−m−kr) for any adjacency row with r nonedges and any k differences from the reference on each nonedge.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The common factors are included in the progression. The binary support matrix has full row rank, so products of inertia elements give the required commutators even for overlapping supports. Absolute first bits are left unspecified.
+
+### ARITH-HECKE-TWO-THREE-BASES
+
+[At most two nonuniversal bases per fibre with vanishing two-Selmer at 431](arithmetic/HECKE_TWO_DENSITY.md)
+
+**Exact scope:** Fix n and the symbols (4) in the locally square 431 twist family. If the common two-Selmer group is zero, then for any fixed nonsquare c modulo 431 all but at most two d have one increasing sequence of good transpositions ≡c mod 431 and ≡1 mod 840 and mod d, each 1 modulo earlier primes. Every countable graph occurs on a subsequence and every pair has rank zero with Sha[2∞] trivial on edges and (ℤ/2)² on nonedges. The bound holds without a size cutoff.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Any three distinct parameters are affinely independent. Marking one more level gives two nonedge codes. After homogenizing the four bits, each of two directions excludes at most one candidate. A delimiter fixes the direction before each code is chosen.
+
+### ARITH-HECKE-TWO-TWIST-DENSITY
+
+[Exact density of universal countable rank-zero two-prime graphs at 431](arithmetic/HECKE_TWO_DENSITY.md)
+
+**Exact scope:** For E=[1,−1,1,−9,−8], among positive squarefree d≤X with d≡1 mod 8 and (d/431)=1, the proportion of E^(d) supporting every countable graph on one sequence of good transpositions as in (1) tends to ∏_{j≥1}(1−2^(1−2j)). This holds with the extra congruences defining U_c or with separate sequences and no congruences. All successes have zero two-Selmer. For each fixed nonsquare c the number with zero two-Selmer outside U_c is O(X/(log X)^(1/6)).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** An infinite clique forces base vanishing by parity and repeated localizations. The weights on primes outside the three-cycle support contribute 1/2+2/6 to the logarithmic exponent. Smith II gives error O(exp(−c₀√(log log log X))) in the proportions. No assertion for each prescribed base, arbitrary split vertices or absolute pairing rows.
+
 ### ARITH-HECKE-GREENBERG-TWO
 
 [One finite layer detects zero μ and bounded λ for the classical two-primary Selmer group](arithmetic/HECKE_RADO_FAMILY.md)

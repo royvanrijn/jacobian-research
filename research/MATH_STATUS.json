@@ -172019,6 +172019,93 @@
           ]
         },
         {
+          "id": "ARITH-HECKE-TWO-AFFINE-ROW",
+          "title": "Differences of first pairings for affinely independent twist products at 431",
+          "state": "proved",
+          "scope": "For positive squarefree d≡1 mod 8 with (d/431)=1, write d=nt with t the three-cycle part. Fix n and the unit squareclass of t at every completely split prime dividing n. Assume the common two-Selmer group is zero. For k+1 affinely independent members, the progression (5) with congruence to one modulo m old vertices gives relative natural density 2^(−m−kr) for any adjacency row with r nonedges and any k differences from the reference on each nonedge.",
+          "canonical_source": "arithmetic/HECKE_TWO_DENSITY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The common factors are included in the progression. The binary support matrix has full row rank, so products of inertia elements give the required commutators even for overlapping supports. Absolute first bits are left unspecified.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_TWO_DENSITY.md",
+              "sha256": "4ba878db120cd61ac2abfdfd5830ebf93dc8879c94f292514790f6677c39e048",
+              "locator": "Sections 2–3, (4)–(5) and Lemma 2, local lift test and translation of columns"
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_HEIGHT.md",
+              "sha256": "7202d77d234f2ab1f83c280c6d38377ad65e5b8a7364bc461ac66f7ca3c9c70c",
+              "locator": "Section 2, comparison of first pairings via the diagonal localization and commutator"
+            },
+            {
+              "path": "arithmetic/HECKE_RADO_FAMILY.md",
+              "sha256": "5bfe3b4b6e50b62d67b328fb4dd389e0b81e190ead26847a43c77ffa0c3851eb",
+              "locator": "The exact graph criterion, joint evaluation on progressions"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-TWO-THREE-BASES",
+          "title": "At most two nonuniversal bases per fibre with vanishing two-Selmer at 431",
+          "state": "proved",
+          "scope": "Fix n and the symbols (4) in the locally square 431 twist family. If the common two-Selmer group is zero, then for any fixed nonsquare c modulo 431 all but at most two d have one increasing sequence of good transpositions ≡c mod 431 and ≡1 mod 840 and mod d, each 1 modulo earlier primes. Every countable graph occurs on a subsequence and every pair has rank zero with Sha[2∞] trivial on edges and (ℤ/2)² on nonedges. The bound holds without a size cutoff.",
+          "canonical_source": "arithmetic/HECKE_TWO_DENSITY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Any three distinct parameters are affinely independent. Marking one more level gives two nonedge codes. After homogenizing the four bits, each of two directions excludes at most one candidate. A delimiter fixes the direction before each code is chosen.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_TWO_DENSITY.md",
+              "sha256": "4ba878db120cd61ac2abfdfd5830ebf93dc8879c94f292514790f6677c39e048",
+              "locator": "Section 4, Proposition 3, the five levels in (6), the two words and the ordered embedding, with (1) from Section 2"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-TWO-TWIST-DENSITY",
+          "title": "Exact density of universal countable rank-zero two-prime graphs at 431",
+          "state": "proved",
+          "scope": "For E=[1,−1,1,−9,−8], among positive squarefree d≤X with d≡1 mod 8 and (d/431)=1, the proportion of E^(d) supporting every countable graph on one sequence of good transpositions as in (1) tends to ∏_{j≥1}(1−2^(1−2j)). This holds with the extra congruences defining U_c or with separate sequences and no congruences. All successes have zero two-Selmer. For each fixed nonsquare c the number with zero two-Selmer outside U_c is O(X/(log X)^(1/6)).",
+          "canonical_source": "arithmetic/HECKE_TWO_DENSITY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "An infinite clique forces base vanishing by parity and repeated localizations. The weights on primes outside the three-cycle support contribute 1/2+2/6 to the logarithmic exponent. Smith II gives error O(exp(−c₀√(log log log X))) in the proportions. No assertion for each prescribed base, arbitrary split vertices or absolute pairing rows.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_TWO_DENSITY.md",
+              "sha256": "4ba878db120cd61ac2abfdfd5830ebf93dc8879c94f292514790f6677c39e048",
+              "locator": "Theorem 1 and Sections 1 and 5, the infinite clique obstruction, weighted squarefree sum and Smith’s zero initial dimension"
+            },
+            {
+              "path": "arithmetic/HECKE_RADO_FAMILY.md",
+              "sha256": "5bfe3b4b6e50b62d67b328fb4dd389e0b81e190ead26847a43c77ffa0c3851eb",
+              "locator": "Positive density inside twist families, trivial local tuple and even parity"
+            }
+          ]
+        },
+        {
           "id": "ARITH-HECKE-GREENBERG-TWO",
           "title": "One finite layer detects zero μ and bounded λ for the classical two-primary Selmer group",
           "state": "proved",
@@ -548713,6 +548800,42 @@
         "evidence_type": "external_theorem"
       },
       {
+        "id": "EXT-HECKE-MILLIKEN-FIVE",
+        "title": "Milliken’s tree theorem on five binary levels",
+        "scope": "Anglès d’Auriac et al., arXiv:2007.09739v2, Definition 2.20 and Theorem 2.26, proof in §4.1. Every sixteen-colouring of the strong subtrees of height five in the full binary tree, with unrestricted roots, has an infinite strong subtree on which all such copies have the same colour.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_TWO_DENSITY.md",
+            "sha256": "4ba878db120cd61ac2abfdfd5830ebf93dc8879c94f292514790f6677c39e048",
+            "locator": "Section 4, equation (6) and the application of Milliken’s theorem"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HECKE-CHEBOTAREV-MERTENS",
+        "title": "Mertens products for the two-division field at 431",
+        "scope": "Arango-Piñeros, Keliher and Keyes, arXiv:2103.14747v2, Theorem A (1.6). For each conjugacy class C of the fixed S₃ extension ℚ(E[2])/ℚ, the product of (1−1/p)⁻¹ over unramified p≤X in C is asymptotic to a positive constant times (log X)^(|C|/6).",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_TWO_DENSITY.md",
+            "sha256": "4ba878db120cd61ac2abfdfd5830ebf93dc8879c94f292514790f6677c39e048",
+            "locator": "Section 5, product bound using the transposition and identity classes"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
         "id": "EXT-HECKE-RADO-SEMISTABLE-MODULARITY",
         "title": "Modularity for semistable elliptic curves over Q",
         "scope": "Wiles, Theorem 0.4. Every semistable elliptic curve over Q is modular.",
@@ -862737,6 +862860,69 @@
         "assessment": "The additional congruences precede the strict Selmer average. Choose one of the base twists by 1, −7, 17, −23 and recover the choice by reduction. The construction uses neither BSD nor the short character sum conjecture and leaves the fixed-431 questions open."
       },
       {
+        "id": "RULE-ARITH-HECKE-TWO-AFFINE-ROW",
+        "premises": [
+          "ARITH-HECKE-RADO-SELMER",
+          "ARITH-HECKE-RADO-FAMILY-TYPES",
+          "EXT-HECKE-RADO-UNCHANGED-PLACES",
+          "EXT-HECKE-SHA-TWIST-LINES",
+          "EXT-HECKE-ISOTROPIC-SWITCH",
+          "EXT-HECKE-CT-SUM-INTERSECTION",
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "EXT-HECKE-ELLIPTIC-ALTERNATION",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-TWO-AFFINE-ROW",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_TWO_DENSITY.md",
+          "sha256": "4ba878db120cd61ac2abfdfd5830ebf93dc8879c94f292514790f6677c39e048",
+          "locator": "Sections 2–3, (4)–(5) and Lemma 2, local lift test and translation of columns"
+        },
+        "assessment": "The common factors are included in the progression. The binary support matrix has full row rank, so products of inertia elements give the required commutators even for overlapping supports. Absolute first bits are left unspecified."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-TWO-THREE-BASES",
+        "premises": [
+          "ARITH-HECKE-TWO-AFFINE-ROW",
+          "EXT-HECKE-MILLIKEN-FIVE",
+          "EXT-HECKE-ELLIPTIC-ALTERNATION",
+          "EXT-HECKE-FOUR-SELMER-RADICAL"
+        ],
+        "conclusion": "ARITH-HECKE-TWO-THREE-BASES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_TWO_DENSITY.md",
+          "sha256": "4ba878db120cd61ac2abfdfd5830ebf93dc8879c94f292514790f6677c39e048",
+          "locator": "Section 4, Proposition 3, the five levels in (6), the two words and the ordered embedding, with (1) from Section 2"
+        },
+        "assessment": "Any three distinct parameters are affinely independent. Marking one more level gives two nonedge codes. After homogenizing the four bits, each of two directions excludes at most one candidate. A delimiter fixes the direction before each code is chosen."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-TWO-TWIST-DENSITY",
+        "premises": [
+          "ARITH-HECKE-TWO-THREE-BASES",
+          "ARITH-HECKE-431-POINT-PLANE",
+          "ARITH-HECKE-RADO-SELMER",
+          "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+          "EXT-HECKE-RADO-UNCHANGED-PLACES",
+          "EXT-HECKE-SHA-TWIST-LINES",
+          "EXT-HECKE-CHEBOTAREV-MERTENS",
+          "EXT-ARITH-SMITH-DYADIC-TWIST-ESTIMATES"
+        ],
+        "conclusion": "ARITH-HECKE-TWO-TWIST-DENSITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_TWO_DENSITY.md",
+          "sha256": "4ba878db120cd61ac2abfdfd5830ebf93dc8879c94f292514790f6677c39e048",
+          "locator": "Theorem 1 and Sections 1 and 5, the infinite clique obstruction, weighted squarefree sum and Smith’s zero initial dimension"
+        },
+        "assessment": "An infinite clique forces base vanishing by parity and repeated localizations. The weights on primes outside the three-cycle support contribute 1/2+2/6 to the logarithmic exponent. Smith II gives error O(exp(−c₀√(log log log X))) in the proportions. No assertion for each prescribed base, arbitrary split vertices or absolute pairing rows."
+      },
+      {
         "id": "RULE-HECKE-RADO-FAMILY-HEIGHT-VIA-STRONG-BSD",
         "premises": [
           "ARITH-HECKE-RADO-FAMILY-HEIGHT",
@@ -921551,6 +921737,15 @@
                 "ARITH-MAEDA-SIGN-CRITERION",
                 "ARITH-MAEDA-MOVING-DISCRIMINANTS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_DENSITY.md",
+              "locator": "Section 3, Theorem 3.1 for the common finite Galois quotient",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+                "ARITH-HECKE-TWO-AFFINE-ROW"
+              ]
             }
           ],
           "resource_type": "paper",
@@ -980363,6 +980558,17 @@
               "nodes": [
                 "ARITH-HECKE-TWO-DIFFERENCE-ROW"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_DENSITY.md",
+              "locator": "Sections 1–3, Lemmas 2.10–11 on old conditions, ramified distances and restriction to the comparison fields",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-RADO-UNCHANGED-PLACES",
+                "EXT-HECKE-SHA-TWIST-LINES",
+                "ARITH-HECKE-TWO-AFFINE-ROW",
+                "ARITH-HECKE-TWO-TWIST-DENSITY"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1008481,6 +1008687,18 @@
               "nodes": [
                 "ARITH-HECKE-SPLIT-FOUR-EIGHTH"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_DENSITY.md",
+              "locator": "Sections 1–2, Theorem 3.9, Lemmas 5.2 and 5.4 for parity and the unique transverse line",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+                "EXT-HECKE-ISOTROPIC-SWITCH",
+                "EXT-HECKE-SHA-TWIST-LINES",
+                "ARITH-HECKE-TWO-AFFINE-ROW",
+                "ARITH-HECKE-TWO-TWIST-DENSITY"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1012116,6 +1012334,15 @@
                 "ARITH-HECKE-THREE-SELMER-MIXED-MOMENTS",
                 "ARITH-HECKE-THREE-SELMER-GROWING-CUTOFF"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_DENSITY.md",
+              "locator": "Section 5, Definitions 2.2, 2.4, 2.7 and 2.10, Case 2.13, Theorem 2.14 and Example 3.3 for the all-zero sequence",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-SMITH-DYADIC-TWIST-ESTIMATES",
+                "ARITH-HECKE-TWO-TWIST-DENSITY"
+              ]
             }
           ]
         },
@@ -1013793,6 +1014020,16 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-TWO-DIFFERENCE-ROW"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_DENSITY.md",
+              "locator": "Section 3, Example 4.6 and (8.2)–(8.4), Theorem 8.4 and Remark 8.5 for the comparison of singleton and pair lifts",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-SHAPIRO-PAIRING",
+                "EXT-HECKE-CT-SUM-INTERSECTION",
+                "ARITH-HECKE-TWO-AFFINE-ROW"
               ]
             }
           ]
@@ -1039317,10 +1039554,44 @@
                 "EXT-HECKE-MILLIKEN-THREE",
                 "ARITH-HECKE-TWO-FOUR-BASES"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_DENSITY.md",
+              "locator": "Section 4, Definition 2.20, Theorem 2.26 and §4.1 for five levels and sixteen colours",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-MILLIKEN-FIVE",
+                "ARITH-HECKE-TWO-THREE-BASES"
+              ]
             }
           ],
           "verification": "source_read",
           "verification_basis": "Checked the strong subtree definition, the leafless tree theorem and the prehomogeneity induction for the product form in §4.1. The colouring may be included in the oracle."
+        },
+        {
+          "id": "REF-HECKE-CHEBOTAREV-MERTENS",
+          "title": "Mertens’ theorem for Chebotarev sets",
+          "citation": "Santiago Arango-Piñeros, Daniel Keliher and Christopher Keyes, arXiv:2103.14747v2, Theorem A (1.6), §3.1.",
+          "identifiers": {
+            "arxiv": "2103.14747"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2103.14747v2#page=3"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_TWO_DENSITY.md",
+              "locator": "Section 5, reciprocal Mertens products for the two contributing classes of S₃",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-CHEBOTAREV-MERTENS",
+                "ARITH-HECKE-TWO-TWIST-DENSITY"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked Theorem A (1.6) and the class decomposition in §3.1. Only the order of the products for two fixed classes over ℚ is used."
         },
         {
           "id": "REF-HECKE-DOBRINEN-RADO",
@@ -1381586,6 +1381857,67 @@
           "gaps": [],
           "explanation": "Enumerates the 32,768 binary quadratic tables in five variables and all pairs of translated tables. Checks the inertia and indicator identities, 106 private-coordinate tests, the four-way dependence and quadratic sign means through symplectic dimension six. Optional --theta checks the two marks and their product, including exact coefficients 120, 0 and 168. No prime sampling or proof of limits.",
           "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_TWO_DENSITY.md",
+          "sha256": "4ba878db120cd61ac2abfdfd5830ebf93dc8879c94f292514790f6677c39e048",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-TWO-AFFINE-ROW",
+            "ARITH-HECKE-TWO-THREE-BASES",
+            "ARITH-HECKE-TWO-TWIST-DENSITY"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-RADO-SELMER",
+            "ARITH-HECKE-RADO-FAMILY-TYPES",
+            "EXT-HECKE-RADO-UNCHANGED-PLACES",
+            "EXT-HECKE-SHA-TWIST-LINES",
+            "EXT-HECKE-ISOTROPIC-SWITCH",
+            "EXT-HECKE-CT-SUM-INTERSECTION",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "EXT-HECKE-ELLIPTIC-ALTERNATION",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "EXT-HECKE-MILLIKEN-FIVE",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "ARITH-HECKE-431-POINT-PLANE",
+            "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+            "EXT-HECKE-CHEBOTAREV-MERTENS",
+            "EXT-ARITH-SMITH-DYADIC-TWIST-ESTIMATES"
+          ],
+          "gaps": [],
+          "explanation": "The 431 twist family, simultaneous first-pairing differences, three candidate bases on a marked binary tree, the clique obstruction and the exceptional count.",
+          "statements": [
+            {
+              "locator": "Theorem 1 (Exact twist density).",
+              "kind": "theorem",
+              "line": 30,
+              "title": "Theorem 1 (Exact twist density).",
+              "nodes": [
+                "ARITH-HECKE-TWO-TWIST-DENSITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma 2 (Simultaneous differences in a fibre).",
+              "kind": "lemma",
+              "line": 151,
+              "title": "Lemma 2 (Simultaneous differences in a fibre).",
+              "nodes": [
+                "ARITH-HECKE-TWO-AFFINE-ROW"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition 3 (At most two exceptions per fibre).",
+              "kind": "proposition",
+              "line": 248,
+              "title": "Proposition 3 (At most two exceptions per fibre).",
+              "nodes": [
+                "ARITH-HECKE-TWO-THREE-BASES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
         },
         {
           "path": "arithmetic/HECKE_TWO_HEIGHT.md",

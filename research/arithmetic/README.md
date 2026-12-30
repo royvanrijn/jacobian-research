@@ -3242,6 +3242,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Every finite graph on rank-zero two-prime twists with two candidate bases | Internal result | proved | [Source](HECKE_TWO_HEIGHT.md) |
 | Four candidate bases suffice for every countable graph on prime pairs | Internal result | proved | [Source](HECKE_TWO_HEIGHT.md) |
 | Every countable graph on rank-zero two-prime twists by height | Internal result | proved | [Source](HECKE_TWO_HEIGHT.md) |
+| Differences of first pairings for affinely independent twist products at 431 | Internal result | proved | [Source](HECKE_TWO_DENSITY.md) |
+| At most two nonuniversal bases per fibre with vanishing two-Selmer at 431 | Internal result | proved | [Source](HECKE_TWO_DENSITY.md) |
+| Exact density of universal countable rank-zero two-prime graphs at 431 | Internal result | proved | [Source](HECKE_TWO_DENSITY.md) |
 | One finite layer detects zero μ and bounded λ for the classical two-primary Selmer group | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
 | A residual criterion for μ-vanishing for each sign of odd quadratic twist | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
 | Odd Selmer parity and a cubic criterion for the first cyclotomic layer | Internal result | proved | [Source](HECKE_GREENBERG_HEIGHT.md) |
