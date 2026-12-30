@@ -72729,7 +72729,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** For 431 twisted by k→∞ interval primes with k=X^{o(1)}, the normalized prime sum is Gaussian independently of the full marked two-power Selmer tower. Under elliptic RH the shifted laws, central upper tails and a quarter-Gaussian lower bound for odd derivative intervals follow. The central joint laws are equivalent to one sign-averaged upper estimate on O(log L) translated prime bands. This estimate and the shrinking ratio limit remain open. The half-support laws alone permit sharp nonzero ratio losses. At even sign the three-quarter test reduces to two and three factors under elliptic RH. The upper bound 11/6 needed for a factor 1/12 remains open. Reflection models have an excess even strictly inside the band.
 
-**Authored scope assessment:** At 431 the first pairings on all even subproducts have the affine law (1) on the induced kernels, with exact relations including an odd sum on the Petersen graph. Given six active pair groups in the growing-base limit, the four-prime twist has independent uniform forms on successive radicals. Higher tests in the kernel of (4) for larger samples remain open.
+**Authored scope assessment:** At 431 the first pairings on all even subproducts have the affine law (1) on the induced kernels, including an odd sum on the Petersen graph. Given six active pair groups in the growing-base limit, the four-prime twist has independent uniform forms on successive radicals. With all pairs active and every earlier form zero, the level h entries are independent uniform degree-at-most-h functions across pairs on the even extra subsets. The five-vertex four-term sum becomes fair at the second pairing. The integral law for general histories is conjectural.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -118885,6 +118885,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal proof using bounded auxiliary vertices, gluing and two disjoint copies before marking. No full higher law for arbitrary lists with noninjective (4).
 
+### ARITH-HECKE-EVEN-DEGREE
+
+[Uniform higher pairing polynomials on active even subproducts at 431](arithmetic/HECKE_EVEN_DEGREE.md)
+
+**Exact scope:** Fixed k≥2, h≥1, distinct labelled primes in one cell, a>0, 0<λ<1/2, 0<A<(1−2λ)/3, outside O(X/(log X)^A) bases d≤X in Z uniformly for X^a≤Y≤exp(exp((log X)^λ)), or through 2λ for one scale with its own exceptions. On Γ=0 and zero forms through h−1 on every even subproduct, each pair entry at h has degree at most h on the even subsets of the extra vertices, pointwise. Jointly the functions tend to independent uniform such polynomials. On five active vertices all forty second entries are then independent fair bits in the limit. The four entries at x₁,x₂ on 12, 1234, 1235 and 1245 are jointly uniform even given any positive-mass first history on which both inputs survive there.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. Embedded finite checks cover the two small function spaces and the local coinvariant sequence through six roots. The integral model (12)–(13) on general histories is conjectural.
+
 ### ARITH-HECKE-TWO-FIXED-DIFFERENCES
 
 [Independent differences across fixed 431 bases in arbitrary fibres](arithmetic/HECKE_TWO_FIXED.md)
@@ -132666,8 +132680,8 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-RADO-TWO-NONEDGES** (mathematical; conditional): Can every finite graph be realized on distinct primes 13 modulo 3448 with V=0 on edges and V=2 on every nonedge?
 - **GAP-ARITH-HECKE-RADO-PRIME-ROWS** (mathematical; open): For each fixed H≥1, any finite list of distinct old primes p_i congruent to 13 modulo 3448 and every choice 0≤k_i≤H, are there arbitrarily large primes q in that progression with V(p_i q)=2k_i for all i?
 - **VERIFY-ARITH-HECKE-TWO-SHA-GRAPH** (verification; open): Independently audit the simultaneous edge comparison and full two-primary graph law. Check the orthogonal lifts, the two inertia groups, ramification after label expansion, the nonnegative average and the two limits.
-- **GAP-ARITH-HECKE-EVEN-TOWERS** (mathematical; open): Determine the joint higher pairing and entire two-primary group law for every even subproduct of a fixed sample when the vertex test (4) has kernel.
-- **VERIFY-ARITH-HECKE-EVEN-SUBPRODUCTS** (verification; open): Independently audit the local carries, the eight-corner formula, Koymans–Smith admissibility and the higher comparison on the glued variety.
+- **GAP-ARITH-HECKE-EVEN-TOWERS** (mathematical; open): Determine the joint higher pairing and entire two-primary group law for arbitrary graphs and partial survival on all even subproducts. Does the integral model (12)–(13) hold?
+- **VERIFY-ARITH-HECKE-EVEN-SUBPRODUCTS** (verification; open): Independently audit the local carries, eight-corner formula, Koymans–Smith admissibility and higher comparison on the glued variety. Check the restriction dimensions, mixed-height conditioning, moving input and top-degree cancellation.
 - **GAP-ARITH-HECKE-TWO-FIXED-BASE** (mathematical; open): Is there a density-one subset of Z such that for each fixed d in it the three-colour product law of Theorem 1 holds for every fixed sample size in each cell as Y tends to infinity?
 - **GAP-ARITH-HECKE-RADO-COMMON-BUDGET** (mathematical; open): For each fixed finite graph on primes 13 modulo 3448, is there a bound depending only on those primes for the number of admissible three-cycle factors of one common m realizing every assignment of positive heights on the nonedges in (4), with d_ij=1?
 - **GAP-ARITH-HECKE-RADO-HEIGHT-VALUES** (mathematical; open): Can the full central-value Rado graph on all transposition primes be proved for a positive lower proportion of rational elliptic curves by naive height without assuming a general rank-zero two-part formula?
@@ -133072,8 +133086,8 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-RADO-TWO-NONEDGES — mathematical; conditional.** [Can every finite graph be realized on distinct primes 13 modulo 3448 with V=0 on edges and V=2 on every nonedge?](arithmetic/HECKE_RADO_COLOURS.md)
 - **GAP-ARITH-HECKE-RADO-PRIME-ROWS — mathematical; open.** [For each fixed H≥1, any finite list of distinct old primes p_i congruent to 13 modulo 3448 and every choice 0≤k_i≤H, are there arbitrarily large primes q in that progression with V(p_i q)=2k_i for all i?](arithmetic/HECKE_RADO_COLOURS.md)
 - **VERIFY-ARITH-HECKE-TWO-SHA-GRAPH — verification; open.** [Independently audit the simultaneous edge comparison and full two-primary graph law. Check the orthogonal lifts, the two inertia groups, ramification after label expansion, the nonnegative average and the two limits.](arithmetic/HECKE_TWO_SHA_GRAPH.md)
-- **GAP-ARITH-HECKE-EVEN-TOWERS — mathematical; open.** [Determine the joint higher pairing and entire two-primary group law for every even subproduct of a fixed sample when the vertex test (4) has kernel.](arithmetic/HECKE_EVEN_SUBPRODUCTS.md)
-- **VERIFY-ARITH-HECKE-EVEN-SUBPRODUCTS — verification; open.** [Independently audit the local carries, the eight-corner formula, Koymans–Smith admissibility and the higher comparison on the glued variety.](arithmetic/HECKE_EVEN_SUBPRODUCTS.md)
+- **GAP-ARITH-HECKE-EVEN-TOWERS — mathematical; open.** [Determine the joint higher pairing and entire two-primary group law for arbitrary graphs and partial survival on all even subproducts. Does the integral model (12)–(13) hold?](arithmetic/HECKE_EVEN_DEGREE.md)
+- **VERIFY-ARITH-HECKE-EVEN-SUBPRODUCTS — verification; open.** [Independently audit the local carries, eight-corner formula, Koymans–Smith admissibility and higher comparison on the glued variety. Check the restriction dimensions, mixed-height conditioning, moving input and top-degree cancellation.](arithmetic/HECKE_EVEN_DEGREE.md)
 - **GAP-ARITH-HECKE-TWO-FIXED-BASE — mathematical; open.** [Is there a density-one subset of Z such that for each fixed d in it the three-colour product law of Theorem 1 holds for every fixed sample size in each cell as Y tends to infinity?](arithmetic/HECKE_TWO_RANDOM.md)
 - **GAP-ARITH-HECKE-RADO-COMMON-BUDGET — mathematical; open.** [For each fixed finite graph on primes 13 modulo 3448, is there a bound depending only on those primes for the number of admissible three-cycle factors of one common m realizing every assignment of positive heights on the nonedges in (4), with d_ij=1?](arithmetic/HECKE_RADO_COLOURS.md)
 - **GAP-ARITH-HECKE-RADO-PRIME-COLOURS — mathematical; open.** [Can every finite symmetric array of nonnegative off-diagonal integers k_ij occur with normalized valuation 2k_ij at all bare pair twists D=p_i p_j, using distinct primes 13 modulo 3448 and no auxiliary factors?](arithmetic/HECKE_RADO_COLOURS.md)

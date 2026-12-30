@@ -9,7 +9,8 @@ curve follow the uniform alternating model all the way to extinction.
 With five such primes there is already an exact constraint. On a
 fixed pair of basis vectors $x_1,x_2$, the first entries on $12$,
 $1234$, $1235$ and $1245$ sum to zero. The first three are jointly
-uniform in the limit. The fourth is determined.
+uniform in the limit. The fourth is determined. At the [second pairing](HECKE_EVEN_DEGREE.md)
+the four entries become independent when both inputs survive.
 
 The distinction comes from a bit attached to a pair **and a third
 vertex**. A triple has three such bits, according to which position
@@ -912,12 +913,13 @@ error for first-form tests. They do not give relative control for
 arbitrarily sparse events. The [fixed-base absolute edge question](HECKE_TWO_RANDOM.md#the-order-of-limits)
 remains open.
 
-The joint law at higher levels for **all** even subsets of an
-arbitrary fixed sample remains open. Already on five active vertices
-the four-term test from the introduction can survive on a history
-of zero first forms. It has $M=0$. Determining its second bit
-sum requires more than the translation proved here. The exact
-first-form relations do not imply that they repeat at this level.
+On an all-active graph with every earlier form zero, the
+[uniform polynomial theorem](HECKE_EVEN_DEGREE.md#law-on-the-vanishing-history)
+gives the joint law of **all** level $h$ forms. The entries for
+each pair have degree at most $h$ in the extra directions. On five
+vertices the four-term sum in the introduction is fair at level two.
+The [integral model](HECKE_EVEN_DEGREE.md#a-proposed-law-for-arbitrary-histories)
+for arbitrary graphs and histories remains conjectural.
 Independent review is due for the vertex carry, the local corrections
 in (6), the auxiliary lines, the bound for the glued Selmer space
 and the passage from two copies to uniform intervals.

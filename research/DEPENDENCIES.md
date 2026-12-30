@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 24939 claim/source nodes, 19652 implication rules and 157 documented equivalence components. conditional: 310; falsified: 55; open: 1034; proved: 23540.
+The graph contains 24940 claim/source nodes, 19653 implication rules and 157 documented equivalence components. conditional: 310; falsified: 55; open: 1034; proved: 23541.
 
 The complete endpoint inventory contains 1245 records. Curated topic obligation lists omit 162 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -10045,7 +10045,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** For 431 twisted by k→∞ interval primes with k=X^{o(1)}, the normalized prime sum is Gaussian independently of the full marked two-power Selmer tower. Under elliptic RH the shifted laws, central upper tails and a quarter-Gaussian lower bound for odd derivative intervals follow. The central joint laws are equivalent to one sign-averaged upper estimate on O(log L) translated prime bands. This estimate and the shrinking ratio limit remain open. The half-support laws alone permit sharp nonzero ratio losses. At even sign the three-quarter test reduces to two and three factors under elliptic RH. The upper bound 11/6 needed for a factor 1/12 remains open. Reflection models have an excess even strictly inside the band.
 
-**Authored scope assessment:** At 431 the first pairings on all even subproducts have the affine law (1) on the induced kernels, with exact relations including an odd sum on the Petersen graph. Given six active pair groups in the growing-base limit, the four-prime twist has independent uniform forms on successive radicals. Higher tests in the kernel of (4) for larger samples remain open.
+**Authored scope assessment:** At 431 the first pairings on all even subproducts have the affine law (1) on the induced kernels, including an odd sum on the Petersen graph. Given six active pair groups in the growing-base limit, the four-prime twist has independent uniform forms on successive radicals. With all pairs active and every earlier form zero, the level h entries are independent uniform degree-at-most-h functions across pairs on the even extra subsets. The five-vertex four-term sum becomes fair at the second pairing. The integral law for general histories is conjectural.
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
@@ -13336,6 +13336,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-TWO-SHA-GRAPH](arithmetic/HECKE_TWO_SHA_GRAPH.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-EVEN-SUBPRODUCTS](arithmetic/HECKE_EVEN_SUBPRODUCTS.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-EVEN-TOWERS](arithmetic/HECKE_EVEN_SUBPRODUCTS.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-EVEN-DEGREE](arithmetic/HECKE_EVEN_DEGREE.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-TWO-FIXED-DIFFERENCES](arithmetic/HECKE_TWO_FIXED.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-TWO-FIXED-FREQUENCIES](arithmetic/HECKE_TWO_FIXED.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-TWO-FIXED-COUNTABLE](arithmetic/HECKE_TWO_FIXED.md) | proved | partial | none in declared routes |
@@ -14152,7 +14153,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | GAP-ARITH-HECKE-DERIVATIVE-TAIL | mathematical | open | partial | For E=[1,−1,1,−9,−8], positive odd fundamental D≤X prime to 431, L=log log X and no cyclotomic degree condition. Y=T+2H on Selmer corank one and ∞ elsewhere. Take odd v with (v−x_* L)/σ_*→z finite, x_*=√2+8/3, σ_*²=(√2+16/3)L. On odd T, d is the depth (7), R means n_(d+1)=1 and U means n_(d+1)>1. Does (4) hold for the actual twists, equivalently does the half-normal law at z=0 and the truncated Gaussian law for general z hold without a cut in (3)? | GAP-ARITH-HECKE-DERIVATIVE-TAIL (open) |
 | GAP-ARITH-HECKE-DYADIC-LOG-TRIANGLE | mathematical | open | partial | For E=[1,−1,1,−9,−8], fixed δ and uniform products of k distinct primes in [X,2X], k→∞ and k=X^{o(1)}, L=2k log X, prove under elliptic RH that limsup E[Z(f_{3/4}) given even sign and G_D in I] ≤ 11/6 for each fixed interval I of positive Gaussian mass. | GAP-ARITH-HECKE-DYADIC-LOG-TRIANGLE (open) |
 | GAP-ARITH-HECKE-DYADIC-LOW-ZEROS-FULL | mathematical | open | partial | Does (3) hold for every coordinatewise even Schwartz test, for the two root signs of the 431 curve with k→∞ and k=X^{o(1)}? | GAP-ARITH-HECKE-DYADIC-LOW-ZEROS-FULL (open) |
-| GAP-ARITH-HECKE-EVEN-TOWERS | mathematical | open | partial | Determine the joint higher pairing and entire two-primary group law for every even subproduct of a fixed sample when the vertex test (4) has kernel. | GAP-ARITH-HECKE-EVEN-TOWERS (open) |
+| GAP-ARITH-HECKE-EVEN-TOWERS | mathematical | open | partial | Determine the joint higher pairing and entire two-primary group law for arbitrary graphs and partial survival on all even subproducts. Does the integral model (12)–(13) hold? | GAP-ARITH-HECKE-EVEN-TOWERS (open) |
 | GAP-ARITH-HECKE-FOUR-181 | mathematical | open | partial | With a=13, b=137 and p=181 fixed, prove infinitely many q in the row missing a,b and meeting p with c(abpq) equal to 16 modulo 32. More generally, is the relative natural density of stopping at r equal to 2^(-r) for every positive r? | GAP-ARITH-HECKE-FOUR-181 (open) |
 | GAP-ARITH-HECKE-FOUR-EIGHTH | mathematical | open | partial | Prove unconditionally that the relative frequency of Sha[2∞]=(Z/8)² tends to 1/8 for D=−abpq in the quarter-law family with p,q in one dyadic box. Treat the fixed nonedge 13,137 and determine the law also when both original marks vary. | GAP-ARITH-HECKE-FOUR-EIGHTH (open) |
 | GAP-ARITH-HECKE-FOUR-GEOMETRIC | mathematical | open | partial | For the same one-edge twists with a=13,b=137 and p,q in one dyadic box, establish frequency 2^(−j) of the first nonzero lifting form at j for every fixed positive j, hence density-one rank zero. | GAP-ARITH-HECKE-FOUR-GEOMETRIC (open) |
@@ -14328,7 +14329,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | VERIFY-ARITH-HECKE-CYCLIC-TWO-POWER-NEAR-COMPANIONS | verification | open | partial | Independently audit the cyclic cubic proof, especially the ray quotient, conditional translation on successive radicals, change of marking, strict self-comparison and bounded losses at the three-prime block. | VERIFY-ARITH-HECKE-CYCLIC-TWO-POWER-NEAR-COMPANIONS (open) |
 | VERIFY-ARITH-HECKE-DYADIC-GOLDFELD | verification | open | partial | Independently audit the one-interval Selmer tower in (U) and (D). Check (4b), the restricted rectangle and drift (7a), the comparisons (11)–(15) with products and the conditional exceptional-support estimate (16). | VERIFY-ARITH-HECKE-DYADIC-GOLDFELD (open) |
 | VERIFY-ARITH-HECKE-DYADIC-LOW-ZEROS | verification | open | partial | Independently check the two tail estimates, large sieve norm and threshold, paired zero convention, weighted squaring, final bundle character and mesoscopic cutoff. | VERIFY-ARITH-HECKE-DYADIC-LOW-ZEROS (open) |
-| VERIFY-ARITH-HECKE-EVEN-SUBPRODUCTS | verification | open | partial | Independently audit the local carries, the eight-corner formula, Koymans–Smith admissibility and the higher comparison on the glued variety. | VERIFY-ARITH-HECKE-EVEN-SUBPRODUCTS (open) |
+| VERIFY-ARITH-HECKE-EVEN-SUBPRODUCTS | verification | open | partial | Independently audit the local carries, eight-corner formula, Koymans–Smith admissibility and higher comparison on the glued variety. Check the restriction dimensions, mixed-height conditioning, moving input and top-degree cancellation. | VERIFY-ARITH-HECKE-EVEN-SUBPRODUCTS (open) |
 | VERIFY-ARITH-HECKE-FREY-MAZUR-TWISTS | verification | open | partial | Independently audit the single-height growth proof, Cartan maps, CM comparison at eight, swapped-column reciprocity and exact five-row checker. | VERIFY-ARITH-HECKE-FREY-MAZUR-TWISTS (open) |
 | VERIFY-ARITH-HECKE-KUMMER-431-19 | verification | open | partial | Independently check the two tangent intersections, the disk bijections and inverses at every depth, separation of the two old primes and entry and exit at the exceptional line. Replay the exact calculation at 19. | VERIFY-ARITH-HECKE-KUMMER-431-19 (open) |
 | VERIFY-ARITH-HECKE-KUMMER-431-BOUNDARY | verification | open | partial | Independently review the asymmetric auxiliary function, large-order and multiplicity counts, fixed twists and zero-free inputs, two-input nonvanishing, the summed rectangle moment and simultaneous lifting from the enlarged direction orbit. | VERIFY-ARITH-HECKE-KUMMER-431-BOUNDARY (open) |
@@ -15195,7 +15196,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (9457 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (9458 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

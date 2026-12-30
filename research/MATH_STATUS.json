@@ -173689,7 +173689,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_EVEN_SUBPRODUCTS.md",
-              "sha256": "5d1eeb5dd94d8ec3a9fcbada93f922845857dc57e3c01888b7239e5f44bd04b5",
+              "sha256": "06154bdd0cc365f384616122886d67f6977eb8d72c8e90278bbe2a4fd3c9dc1f",
               "locator": "Theorem 1, (1)–(2), Recovering the conditional law and Passing to the full groups"
             }
           ]
@@ -173713,8 +173713,32 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_EVEN_SUBPRODUCTS.md",
-              "sha256": "5d1eeb5dd94d8ec3a9fcbada93f922845857dc57e3c01888b7239e5f44bd04b5",
+              "sha256": "06154bdd0cc365f384616122886d67f6977eb8d72c8e90278bbe2a4fd3c9dc1f",
               "locator": "Theorem 2, (3)–(4), Higher pairings over growing bases and Passing to the full groups"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-EVEN-DEGREE",
+          "title": "Uniform higher pairing polynomials on active even subproducts at 431",
+          "state": "proved",
+          "scope": "Fixed k≥2, h≥1, distinct labelled primes in one cell, a>0, 0<λ<1/2, 0<A<(1−2λ)/3, outside O(X/(log X)^A) bases d≤X in Z uniformly for X^a≤Y≤exp(exp((log X)^λ)), or through 2λ for one scale with its own exceptions. On Γ=0 and zero forms through h−1 on every even subproduct, each pair entry at h has degree at most h on the even subsets of the extra vertices, pointwise. Jointly the functions tend to independent uniform such polynomials. On five active vertices all forty second entries are then independent fair bits in the limit. The four entries at x₁,x₂ on 12, 1234, 1235 and 1245 are jointly uniform even given any positive-mass first history on which both inputs survive there.",
+          "canonical_source": "arithmetic/HECKE_EVEN_DEGREE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. Embedded finite checks cover the two small function spaces and the local coinvariant sequence through six roots. The integral model (12)–(13) on general histories is conjectural.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_EVEN_DEGREE.md",
+              "sha256": "a172975b6636e2f5b33631dd9822b99f246b09f5b25143fd5ccbaeea42f9f02d",
+              "locator": "Theorem 1, (1)–(11) and Four entries with only the required survival"
             }
           ]
         },
@@ -196485,14 +196509,14 @@
         {
           "node": "GAP-ARITH-HECKE-EVEN-TOWERS",
           "kind": "mathematical",
-          "question": "Determine the joint higher pairing and entire two-primary group law for every even subproduct of a fixed sample when the vertex test (4) has kernel.",
-          "source": "arithmetic/HECKE_EVEN_SUBPRODUCTS.md"
+          "question": "Determine the joint higher pairing and entire two-primary group law for arbitrary graphs and partial survival on all even subproducts. Does the integral model (12)–(13) hold?",
+          "source": "arithmetic/HECKE_EVEN_DEGREE.md"
         },
         {
           "node": "VERIFY-ARITH-HECKE-EVEN-SUBPRODUCTS",
           "kind": "verification",
-          "question": "Independently audit the local carries, the eight-corner formula, Koymans–Smith admissibility and the higher comparison on the glued variety.",
-          "source": "arithmetic/HECKE_EVEN_SUBPRODUCTS.md"
+          "question": "Independently audit the local carries, eight-corner formula, Koymans–Smith admissibility and higher comparison on the glued variety. Check the restriction dimensions, mixed-height conditioning, moving input and top-degree cancellation.",
+          "source": "arithmetic/HECKE_EVEN_DEGREE.md"
         },
         {
           "node": "GAP-ARITH-HECKE-TWO-FIXED-BASE",
@@ -198167,7 +198191,7 @@
         "The 431 random graph law gives relative product frequencies for all patterns of any prescribed size o(log X) at prime scale X for almost all zero two-Selmer bases up to X. The ordered universality thresholds have distinct Poisson laws for three colours and rank-zero copies. For each fixed nonsquare residue and deterministic schedule, one random prime per interval almost surely gives ordered countable universality on subsequences outside at most two bases in Z. Exact fixed-base frequencies remain open. The absolute sign reduces to a scalar Rédei symbol over the fixed cubic, a fixed-module evaluation and separate vertex factors.",
         "For a relative density-one set of zero two-Selmer bases at 431, the pairs of a fixed sample in one cell at Y=d have independent limiting two-primary groups (ℤ/2^j)² with probabilities 2^(−j−1) for j≥0. All sampled ranks are zero with probability tending to one. The explicit growing sample range applies to fixed depth. The individual fixed-base limit remains open.",
         "For 431 twisted by k→∞ interval primes with k=X^{o(1)}, the normalized prime sum is Gaussian independently of the full marked two-power Selmer tower. Under elliptic RH the shifted laws, central upper tails and a quarter-Gaussian lower bound for odd derivative intervals follow. The central joint laws are equivalent to one sign-averaged upper estimate on O(log L) translated prime bands. This estimate and the shrinking ratio limit remain open. The half-support laws alone permit sharp nonzero ratio losses. At even sign the three-quarter test reduces to two and three factors under elliptic RH. The upper bound 11/6 needed for a factor 1/12 remains open. Reflection models have an excess even strictly inside the band.",
-        "At 431 the first pairings on all even subproducts have the affine law (1) on the induced kernels, with exact relations including an odd sum on the Petersen graph. Given six active pair groups in the growing-base limit, the four-prime twist has independent uniform forms on successive radicals. Higher tests in the kernel of (4) for larger samples remain open."
+        "At 431 the first pairings on all even subproducts have the affine law (1) on the induced kernels, including an odd sum on the Petersen graph. Given six active pair groups in the growing-base limit, the four-prime twist has independent uniform forms on successive radicals. With all pairs active and every earlier form zero, the level h entries are independent uniform degree-at-most-h functions across pairs on the even extra subsets. The five-vertex four-term sum becomes fair at the second pairing. The integral law for general histories is conjectural."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -529084,7 +529108,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_EVEN_SUBPRODUCTS.md",
-            "sha256": "5d1eeb5dd94d8ec3a9fcbada93f922845857dc57e3c01888b7239e5f44bd04b5",
+            "sha256": "06154bdd0cc365f384616122886d67f6977eb8d72c8e90278bbe2a4fd3c9dc1f",
             "locator": "Applying the trilinear estimate, the set of allowable inertia vectors and the height 4Y²"
           },
           {
@@ -529107,7 +529131,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_EVEN_SUBPRODUCTS.md",
-            "sha256": "5d1eeb5dd94d8ec3a9fcbada93f922845857dc57e3c01888b7239e5f44bd04b5",
+            "sha256": "06154bdd0cc365f384616122886d67f6977eb8d72c8e90278bbe2a4fd3c9dc1f",
             "locator": "Exact relations and the carry at a vertex, including An odd sum on the Petersen graph"
           }
         ]
@@ -529124,7 +529148,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_EVEN_SUBPRODUCTS.md",
-            "sha256": "5d1eeb5dd94d8ec3a9fcbada93f922845857dc57e3c01888b7239e5f44bd04b5",
+            "sha256": "06154bdd0cc365f384616122886d67f6977eb8d72c8e90278bbe2a4fd3c9dc1f",
             "locator": "Three differences on a prescribed graph, (5)–(7) and Applying the trilinear estimate"
           }
         ]
@@ -556293,7 +556317,7 @@
       {
         "id": "GAP-ARITH-HECKE-EVEN-TOWERS",
         "title": "Higher joint law on all even subproducts at 431",
-        "scope": "Determine the joint higher pairing and entire two-primary group law for every even subproduct of a fixed sample when the vertex test (4) has kernel.",
+        "scope": "Determine the joint higher pairing and entire two-primary group law for arbitrary graphs and partial survival on all even subproducts. Does the integral model (12)–(13) hold?",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -556302,18 +556326,23 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_EVEN_SUBPRODUCTS.md",
-            "sha256": "5d1eeb5dd94d8ec3a9fcbada93f922845857dc57e3c01888b7239e5f44bd04b5",
+            "sha256": "06154bdd0cc365f384616122886d67f6977eb8d72c8e90278bbe2a4fd3c9dc1f",
             "locator": "Evidence and limits"
+          },
+          {
+            "path": "arithmetic/HECKE_EVEN_DEGREE.md",
+            "sha256": "a172975b6636e2f5b33631dd9822b99f246b09f5b25143fd5ccbaeea42f9f02d",
+            "locator": "A proposed law for arbitrary histories, (12)–(13)"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "active_goal",
-        "next_action": "On five active primes with all first forms zero, determine the sum of the second entries at x₁,x₂ on 12, 1234, 1235 and 1245."
+        "next_action": "Test simultaneous lifts on five active vertices when the first forms have nonzero rank and the surviving wedges still have a relation. Identify any carry beyond (13)."
       },
       {
         "id": "VERIFY-ARITH-HECKE-EVEN-SUBPRODUCTS",
         "title": "Review the even-subproduct law at 431",
-        "scope": "Independently audit the local carries, the eight-corner formula, Koymans–Smith admissibility and the higher comparison on the glued variety.",
+        "scope": "Independently audit the local carries, eight-corner formula, Koymans–Smith admissibility and higher comparison on the glued variety. Check the restriction dimensions, mixed-height conditioning, moving input and top-degree cancellation.",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -556322,13 +556351,18 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_EVEN_SUBPRODUCTS.md",
-            "sha256": "5d1eeb5dd94d8ec3a9fcbada93f922845857dc57e3c01888b7239e5f44bd04b5",
+            "sha256": "06154bdd0cc365f384616122886d67f6977eb8d72c8e90278bbe2a4fd3c9dc1f",
             "locator": "Evidence and limits"
+          },
+          {
+            "path": "arithmetic/HECKE_EVEN_DEGREE.md",
+            "sha256": "a172975b6636e2f5b33631dd9822b99f246b09f5b25143fd5ccbaeea42f9f02d",
+            "locator": "Evidence and limits, (2)–(3) and (6)–(11)"
           }
         ],
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
-        "next_action": "Check the ramified diagonal and (6) on a nonzero adjacency, then the bound on the glued two-Selmer kernel, oddness on formal histories and the uniform two-copy average."
+        "next_action": "Check the ramified diagonal and (6) of the first-form proof, then the nested spaces, zero extension, transpose at q and the two averaging steps in the degree theorem."
       },
       {
         "id": "GAP-ARITH-HECKE-TWO-FIXED-BASE",
@@ -873678,7 +873712,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_EVEN_SUBPRODUCTS.md",
-          "sha256": "5d1eeb5dd94d8ec3a9fcbada93f922845857dc57e3c01888b7239e5f44bd04b5",
+          "sha256": "06154bdd0cc365f384616122886d67f6977eb8d72c8e90278bbe2a4fd3c9dc1f",
           "locator": "Exact relations and the carry at a vertex"
         }
       },
@@ -873697,7 +873731,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_EVEN_SUBPRODUCTS.md",
-          "sha256": "5d1eeb5dd94d8ec3a9fcbada93f922845857dc57e3c01888b7239e5f44bd04b5",
+          "sha256": "06154bdd0cc365f384616122886d67f6977eb8d72c8e90278bbe2a4fd3c9dc1f",
           "locator": "Computing the cube and Applying the trilinear estimate"
         }
       },
@@ -873715,7 +873749,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_EVEN_SUBPRODUCTS.md",
-          "sha256": "5d1eeb5dd94d8ec3a9fcbada93f922845857dc57e3c01888b7239e5f44bd04b5",
+          "sha256": "06154bdd0cc365f384616122886d67f6977eb8d72c8e90278bbe2a4fd3c9dc1f",
           "locator": "Theorem 1, Recovering the conditional law, Four primes and the pair truncation in Passing to the full groups"
         }
       },
@@ -873739,8 +873773,34 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_EVEN_SUBPRODUCTS.md",
-          "sha256": "5d1eeb5dd94d8ec3a9fcbada93f922845857dc57e3c01888b7239e5f44bd04b5",
+          "sha256": "06154bdd0cc365f384616122886d67f6977eb8d72c8e90278bbe2a4fd3c9dc1f",
           "locator": "Theorem 2, Higher pairings over growing bases and Passing to the full groups"
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-EVEN-DEGREE",
+        "premises": [
+          "ARITH-HECKE-EVEN-SUBPRODUCTS",
+          "ARITH-HECKE-EVEN-TOWERS",
+          "ARITH-HECKE-SEL-VERTEX-TEST",
+          "ARITH-HECKE-TWO-SHA-COMPARISON",
+          "ARITH-HECKE-SHA-PROGRAMMING",
+          "EXT-HECKE-CT-SUM-INTERSECTION",
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-RADO-RELAXED-LIFT",
+          "EXT-HECKE-SHA-TWIST-LINES",
+          "EXT-HECKE-KUMMER-DUALITY",
+          "EXT-ARITH-SERRE-ABHN",
+          "EXT-HECKE-FAITHFUL-ARTIN"
+        ],
+        "conclusion": "ARITH-HECKE-EVEN-DEGREE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_EVEN_DEGREE.md",
+          "sha256": "a172975b6636e2f5b33631dd9822b99f246b09f5b25143fd5ccbaeea42f9f02d",
+          "locator": "Theorem 1. Restricting along the extra directions, the exact degree, both coefficient averages and the four-entry extension"
         }
       },
       {
@@ -994631,6 +994691,15 @@
               "nodes": [
                 "ARITH-HECKE-TWO-FOUR-PAIRINGS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_EVEN_DEGREE.md",
+              "sha256": "a172975b6636e2f5b33631dd9822b99f246b09f5b25143fd5ccbaeea42f9f02d",
+              "locator": "Lemmas 2.9–2.11",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-EVEN-DEGREE"
+              ]
             }
           ],
           "verification": "source_read",
@@ -995897,12 +995966,21 @@
             },
             {
               "path": "arithmetic/HECKE_EVEN_SUBPRODUCTS.md",
-              "sha256": "5d1eeb5dd94d8ec3a9fcbada93f922845857dc57e3c01888b7239e5f44bd04b5",
+              "sha256": "06154bdd0cc365f384616122886d67f6977eb8d72c8e90278bbe2a4fd3c9dc1f",
               "locator": "Three differences on a prescribed graph, Definition 2.2, Proposition 2.4, Notation 3.1 and Theorem 3.2",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-KOYMANS-SMITH-TRILINEAR",
                 "ARITH-HECKE-EVEN-DIFFERENCES"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_EVEN_DEGREE.md",
+              "sha256": "a172975b6636e2f5b33631dd9822b99f246b09f5b25143fd5ccbaeea42f9f02d",
+              "locator": "Lemma 3.9, formula (3.9) and proof, pp. 19–20",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-EVEN-DEGREE"
               ]
             }
           ],
@@ -1024519,12 +1024597,21 @@
             },
             {
               "path": "arithmetic/HECKE_EVEN_SUBPRODUCTS.md",
-              "sha256": "5d1eeb5dd94d8ec3a9fcbada93f922845857dc57e3c01888b7239e5f44bd04b5",
+              "sha256": "06154bdd0cc365f384616122886d67f6977eb8d72c8e90278bbe2a4fd3c9dc1f",
               "locator": "Cochains and the diagonal calculation and Computing the cube, Definition 3.2 and Proposition 3.3",
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-EVEN-RELATIONS",
                 "ARITH-HECKE-EVEN-DIFFERENCES"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_EVEN_DEGREE.md",
+              "sha256": "a172975b6636e2f5b33631dd9822b99f246b09f5b25143fd5ccbaeea42f9f02d",
+              "locator": "Theorem 1.3, Example 1.4 and Definition 3.2",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-EVEN-DEGREE"
               ]
             }
           ],
@@ -1028516,6 +1028603,15 @@
               "nodes": [
                 "ARITH-HECKE-TWO-SHA-COMPARISON"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_EVEN_DEGREE.md",
+              "sha256": "a172975b6636e2f5b33631dd9822b99f246b09f5b25143fd5ccbaeea42f9f02d",
+              "locator": "Example 4.6, (8.2)–(8.4) and Theorem 8.4",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-EVEN-DEGREE"
+              ]
             }
           ]
         },
@@ -1030414,11 +1030510,20 @@
             },
             {
               "path": "arithmetic/HECKE_EVEN_SUBPRODUCTS.md",
-              "sha256": "5d1eeb5dd94d8ec3a9fcbada93f922845857dc57e3c01888b7239e5f44bd04b5",
+              "sha256": "06154bdd0cc365f384616122886d67f6977eb8d72c8e90278bbe2a4fd3c9dc1f",
               "locator": "Marked primes and exceptions and Realizing auxiliary lines, Definition 1.8 and Theorem 1.9",
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-EVEN-TOWERS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_EVEN_DEGREE.md",
+              "sha256": "a172975b6636e2f5b33631dd9822b99f246b09f5b25143fd5ccbaeea42f9f02d",
+              "locator": "Definition 1.8 and Theorem 1.9",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-EVEN-DEGREE"
               ]
             }
           ]
@@ -1032309,7 +1032414,7 @@
             },
             {
               "path": "arithmetic/HECKE_EVEN_SUBPRODUCTS.md",
-              "sha256": "5d1eeb5dd94d8ec3a9fcbada93f922845857dc57e3c01888b7239e5f44bd04b5",
+              "sha256": "06154bdd0cc365f384616122886d67f6977eb8d72c8e90278bbe2a4fd3c9dc1f",
               "locator": "Four primes, comparison to Theorem 2 and Corollary 4",
               "role": "context",
               "nodes": [
@@ -1069428,8 +1069533,54 @@
           "proof_sources": [
             {
               "path": "arithmetic/HECKE_EVEN_SUBPRODUCTS.md",
-              "sha256": "5d1eeb5dd94d8ec3a9fcbada93f922845857dc57e3c01888b7239e5f44bd04b5",
+              "sha256": "06154bdd0cc365f384616122886d67f6977eb8d72c8e90278bbe2a4fd3c9dc1f",
               "locator": "Exact relations, (6)–(7) and Higher pairings over growing bases"
+            }
+          ]
+        },
+        {
+          "id": "REVIEW-HECKE-EVEN-DEGREE",
+          "title": "Restrictions and top coefficients at 431",
+          "nodes": [
+            "ARITH-HECKE-EVEN-DEGREE"
+          ],
+          "relation": "classical_method",
+          "application": "Iterate the diagonal and sum sequence at transposition primes. The common trace is a line after removing the input prime, so the first pairing obstruction can be read at that prime alone.",
+          "novelty_limit": "The comparison formula and the faithful character estimate are inputs. The earlier cube result imposes local vanishing at its twisting primes. No priority claim.",
+          "remaining_obligation": "Review the dimension induction and (6)–(11). General histories and nonzero graph matrices remain open for the proposed law.",
+          "inspection_scope": "Checked the local transversality hypotheses, the intersection and sum sequence, the kernel and cochain rules, the unramified cup computation and the thresholds in the faithful character bound.",
+          "references": [
+            {
+              "paper_id": "REF-ARITH-HECKE-SHAPIRO-FIELD",
+              "locator": "Example 4.6, (8.2)–(8.4) and Theorem 8.4",
+              "statement": "Shapiro respects Kummer conditions. The common radical lifts through the block sum and the pairing is the sum of the two first pairings."
+            },
+            {
+              "paper_id": "REF-ARITH-HECKE-PARITY-MS",
+              "locator": "Theorem 1.3, Example 1.4 and Definition 3.2",
+              "statement": "Naturality, lifting kernels and the cochain rule with an actual global lift."
+            },
+            {
+              "paper_id": "REF-ARITH-MAZUR-RUBIN-STRICT-RELAXED-TWO-SELMER",
+              "locator": "Lemmas 2.9–2.11",
+              "statement": "At odd good places a ramified twist gives a transverse Kummer space and an unramified twist preserves it."
+            },
+            {
+              "paper_id": "REF-ARITH-KOYMANS-SMITH-CUBIC-TWIST-PAIRING-2405.09311V1",
+              "locator": "Lemma 3.9, formula (3.9) and proof, pp. 19–20",
+              "statement": "Pairing with an unramified local class reads its Frobenius against inertia."
+            },
+            {
+              "paper_id": "REF-ARITH-HECKE-FAITHFUL-ARTIN",
+              "locator": "Definition 1.8 and Theorem 1.9",
+              "statement": "Sparse bad fields for prime sums of faithful irreducible characters at bounded degree."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "arithmetic/HECKE_EVEN_DEGREE.md",
+              "sha256": "a172975b6636e2f5b33631dd9822b99f246b09f5b25143fd5ccbaeea42f9f02d",
+              "locator": "Theorem 1 and (2)–(11)"
             }
           ]
         },
@@ -1400352,7 +1400503,7 @@
         },
         {
           "path": "arithmetic/HECKE_EVEN_SUBPRODUCTS.md",
-          "sha256": "5d1eeb5dd94d8ec3a9fcbada93f922845857dc57e3c01888b7239e5f44bd04b5",
+          "sha256": "06154bdd0cc365f384616122886d67f6977eb8d72c8e90278bbe2a4fd3c9dc1f",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-EVEN-RELATIONS",
@@ -1400393,7 +1400544,7 @@
             {
               "locator": "Theorem 1 (First forms on every even subproduct).",
               "kind": "theorem",
-              "line": 56,
+              "line": 57,
               "title": "Theorem 1 (First forms on every even subproduct).",
               "nodes": [
                 "ARITH-HECKE-EVEN-SUBPRODUCTS"
@@ -1400403,10 +1400554,50 @@
             {
               "locator": "Theorem 2 (Higher forms and groups).",
               "kind": "theorem",
-              "line": 98,
+              "line": 99,
               "title": "Theorem 2 (Higher forms and groups).",
               "nodes": [
                 "ARITH-HECKE-EVEN-TOWERS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_EVEN_DEGREE.md",
+          "sha256": "a172975b6636e2f5b33631dd9822b99f246b09f5b25143fd5ccbaeea42f9f02d",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-EVEN-DEGREE"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-EVEN-SUBPRODUCTS",
+            "ARITH-HECKE-EVEN-TOWERS",
+            "ARITH-HECKE-SEL-VERTEX-TEST",
+            "ARITH-HECKE-TWO-SHA-COMPARISON",
+            "ARITH-HECKE-SHA-PROGRAMMING",
+            "EXT-HECKE-CT-SUM-INTERSECTION",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-HECKE-RADO-RELAXED-LIFT",
+            "EXT-HECKE-SHA-TWIST-LINES",
+            "EXT-HECKE-KUMMER-DUALITY",
+            "EXT-ARITH-SERRE-ABHN",
+            "EXT-HECKE-FAITHFUL-ARTIN"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-EVEN-TOWERS",
+            "VERIFY-ARITH-HECKE-EVEN-SUBPRODUCTS"
+          ],
+          "explanation": "The dimension induction makes the lifts common. Marked translations detect the lower degrees. Transposing an input to a local obstruction separates the top coefficients by Frobenius.",
+          "statements": [
+            {
+              "locator": "Theorem 1 (Uniform polynomials).** For every fixed \\(h\\ge1\\),",
+              "kind": "theorem",
+              "line": 45,
+              "title": "Theorem 1 (Uniform polynomials).** For every fixed \\(h\\ge1\\),",
+              "nodes": [
+                "ARITH-HECKE-EVEN-DEGREE"
               ],
               "mapping_kind": "exact-statement"
             }
