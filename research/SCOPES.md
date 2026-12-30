@@ -117073,7 +117073,7 @@ Tracked obligations from the catalogue:
 
 [A conditional eighth law on the original four-transposition row](arithmetic/HECKE_FOUR_THIRD.md)
 
-**Exact scope:** Assume the short real character sum conjecture for all fixed exponents. For any fixed nonedge a,b in P₁ including 13,137 and sole edge pq, the r=1,2,3,>3 probabilities approach (1/2,1/4,1/8,1/8) in successive dyadic limits, q first and p second. The mean absolute row errors tend to zero in this order. In each type at most one fixed p fails to give infinitely many examples of both r=3 and r>3.
+**Exact scope:** Assume the short real character sum conjecture for all fixed exponents. For any fixed nonedge a,b in P₁ including 13,137 and sole edge pq, the r=1,2,3,>3 probabilities approach (1/2,1/4,1/8,1/8) in successive dyadic limits, q first and p second. Either or both marks may move in the p box. For any N distinct admissible triples (a,b,p) with K ordered marked pairs, the limsup as the q range grows of the mean absolute row error is O(√(K/N)). In each type at most one fixed p fails to give infinitely many examples of both r=3 and r>3.
 
 **Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
 

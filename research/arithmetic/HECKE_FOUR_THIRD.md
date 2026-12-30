@@ -51,11 +51,25 @@ For their distribution $\nu_{X,Y}$ on $r=1,2,3,>3$,
  \lim_{X\to\infty}\limsup_{Y\to\infty}
  \left\|\nu_{X,Y}-(1/2,1/4,1/8,1/8)\right\|_1=0.               \tag{1}
 \]
-The same conclusion holds for the **average of the row errors**
-over isolated $p$ in this interval. In particular the lower
-rank-zero proportion in these limits is at least $7/8$.
-The inner estimate uses fixed fields depending on the outer
-primes. It gives no rate in $X$ for the required size of $Y$.
+The same conclusion holds when either or both marks also vary in
+$[X,2X]$ subject to the same graph conditions. Use ordered marks
+if both vary. All these assertions hold for the **average of the
+absolute row errors** as well. In particular the lower rank-zero
+proportion in these limits is at least $7/8$.
+
+More precisely, take any finite nonempty set $\mathcal R$ of
+ordered triples $(a,b,p)$ of distinct pairwise nonadjacent
+$\mathcal P_1$ primes. Let $N$ be its size and $K$ the number
+of different ordered pairs $(a,b)$ in it. For each triple use
+the law $\nu_{a,b,p;Y}$ on admissible $q$ in $[Y,2Y]$. Then
+\[
+  \limsup_{Y\to\infty}\frac1N\sum_{(a,b,p)\in\mathcal R}
+    \left\|\nu_{a,b,p;Y}-(1/2,1/4,1/8,1/8)\right\|_1
+                 \ll \sqrt{K/N}.                                \tag{1a}
+\]
+The implied constant is absolute. The inner estimate uses fixed
+fields depending on the triples. It gives no rate in $X$ for the
+required size of $Y$.
 
 We also give an unconditional reduction for $X=Y$, even with
 $a,b$ moving, in Section 5. The difficulty with using a marked
@@ -519,9 +533,27 @@ stop indicator there is $(I_p\mathbf1_{b_p=0}-f_p)/2$.
 Writing $M_Y$ for the number of primes in the second interval,
 the row size is $(1/32+o_Y(1))M_Y$ and the third stop count is
 $(1/4-\mathbb E f_p+o_Y(1))M_Y/64$. The row proportion is
-$1/8-\mathbb E f_p/2+o_Y(1)$. Both types have $n\to\infty$
-by the first label law. Averaging proves (1), including the
-claim on row errors and the remaining mass. $\square$
+$1/8-\mathbb E f_p/2+o_Y(1)$. The first two proportions
+are $1/2,1/4$ up to $o_Y(1)$, so the row error in (1a) is
+$|\mathbb E f_p|+o_Y(1)$.
+
+For (1a) partition the triples by $(a,b,\tau_p)$. The proof of
+(10)–(11) used only a finite set of vertices in each part. After
+taking the inner limit the diagonal bound in (10) is absolute
+because all summands have modulus at most one and the unsigned
+probabilities are fixed. Thus each nonempty part of size $n$
+costs $O(\sqrt n)$ in total row error, including $n=1$. Sum by
+Cauchy–Schwarz over at most $2K$ parts to obtain (1a). All rows
+have asymptotically equal sizes for the fixed list, so this also
+bounds the error for uniform admissible quadruples.
+
+In (1) with fixed marks $N\sim M_X/16$, where $M_X$ counts the
+primes in the first interval. With one or both marks moving we
+again have $N\sim K M_X/16$. Indeed the uniform deletion argument
+below gives $M_X/32+o(M_X)$ third vertices of each type per
+retained nonedge. The deleted fraction of nonedges is $o(1)$
+and each contributes at most $M_X$ vertices. Thus (1a) is
+$O(M_X^{-1/2})$ in all three cases. This proves (1). $\square$
 
 A consequence for fixed rows under (C) is that in each type at
 most one $p$ fails to have infinitely many examples of **both**
