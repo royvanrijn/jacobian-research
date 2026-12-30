@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 24917 claim/source nodes, 19628 implication rules and 157 documented equivalence components. conditional: 310; falsified: 55; open: 1035; proved: 23517.
+The graph contains 24919 claim/source nodes, 19629 implication rules and 157 documented equivalence components. conditional: 310; falsified: 55; open: 1035; proved: 23519.
 
 The complete endpoint inventory contains 1244 records. Curated topic obligation lists omit 162 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -15231,7 +15231,7 @@ A strict projective witness requires at least 40 points, rank at least twelve an
 
 At degrees five and five or five and six a prescribed transfer can lie in a bad exterior class even when a transfer with identical contacts succeeds. A single deletion class can fail at both low neighbours. Bad classes containing transfers have at least 72 and 104 members respectively. Choosing a successful class without a catalogue remains open.
 
-The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour. A separate charge bound rules out independent high vertices all of degree seven. The remaining positive contributions are at sevens adjacent to high vertices and at degrees eight through fifteen.
+The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour. A separate charge bound rules out independent high vertices all of degree seven. The remaining positive contributions are at sevens adjacent to high vertices and at degrees eight through thirteen.
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
@@ -15437,6 +15437,7 @@ The rank-four weights give a strict comparison at every positively charged verte
 | [COMB-KEMPE-CHARGE](combinatorics/KEMPE_CHARGE.md) | proved | complete | none in declared routes |
 | [COMB-KEMPE-PRIVATE](combinatorics/KEMPE_PRIVATE.md) | proved | complete | none in declared routes |
 | [COMB-KEMPE-SEVEN](combinatorics/KEMPE_PRIVATE.md) | proved | complete | none in declared routes |
+| [COMB-KEMPE-ENDS](combinatorics/KEMPE_PRIVATE.md) | proved | complete | none in declared routes |
 | [COMB-PARITY-JOINS](combinatorics/PARITY_JOINS.md) | proved | complete | none in declared routes |
 | [COMB-REPAIR-POLYNOMIAL](combinatorics/REPAIR_POLYNOMIAL.md) | proved | complete | none in declared routes |
 | [COMB-REPAIR-DOUBLE](combinatorics/REPAIR_POLYNOMIAL.md) | proved | complete | none in declared routes |
@@ -16008,7 +16009,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 86 routes (341 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 86 routes (343 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

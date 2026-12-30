@@ -205005,7 +205005,7 @@
           "sources": [
             {
               "path": "combinatorics/KEMPE_PRIVATE.md",
-              "sha256": "3a0411f151f230aae422b1c1f1e592b6230f9214cfc6227c9605486d1bf9be0b",
+              "sha256": "313363bfcc1146a9231801c37275243509e6dfc561c47fb1aa02cc38ae09d4b1",
               "locator": "Theorem (Strict comparison at a unique high neighbour)."
             }
           ]
@@ -205032,8 +205032,38 @@
           "sources": [
             {
               "path": "combinatorics/KEMPE_PRIVATE.md",
-              "sha256": "3a0411f151f230aae422b1c1f1e592b6230f9214cfc6227c9605486d1bf9be0b",
+              "sha256": "313363bfcc1146a9231801c37275243509e6dfc561c47fb1aa02cc38ae09d4b1",
               "locator": "Theorem (Charge outside the isolated sevens)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_kempe_ends.py",
+          "artifact_hash": "sha256:fff97034fae540219e286cafd1283d87a13da505c6bc5546ebf462dacc9dac11",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/KEMPE_PRIVATE.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_kempe_ends.py",
+            "combinatorics/replay/check_kempe_seven.py",
+            "combinatorics/replay/check_kempe_charge.py",
+            "combinatorics/replay/check_kempe_adjacent.py",
+            "combinatorics/replay/check_kempe_ring_controls.py"
+          ],
+          "id": "COMB-KEMPE-ENDS",
+          "title": "Facing endpoints bound the remaining positive degrees by thirteen",
+          "scope": "After discharging the isolated sevens, a five contributing a second unit at the end of a run of at least two fives forces an increase by a factor of at least 5/4 across the adjacent six. The facing endpoint cannot do the same. Positive contributions require degree at most thirteen. At thirteen only the cyclic run lengths (1,2,1,5) and (1,2,1,2,2) remain.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal CPython check on rational bases for three links of rim lengths eight to ten and a written cyclic count. The comparison does not address every singleton run.",
+          "sources": [
+            {
+              "path": "combinatorics/KEMPE_PRIVATE.md",
+              "sha256": "313363bfcc1146a9231801c37275243509e6dfc561c47fb1aa02cc38ae09d4b1",
+              "locator": "Theorem (Facing endpoints and the degree bound)."
             }
           ]
         },
@@ -205558,7 +205588,7 @@
         "The repair polynomial counts disjoint alternating cycles. Its least exponent is unbounded even at minimum degree five without separating triangles. The examples still have separating quadrilaterals. They do not bound the number of successive exchanges using intermediate matchings.",
         "A strict projective witness requires at least 40 points, rank at least twelve and nullity at least fourteen. Pairwise independence detects the fractional family even in projection. Disjoint supports of weights at most seven covering 20/21 of the positions exclude a gain in every dimension. At rank seven and length sixteen N≥43543. The two-basis minima at ranks seven and eight are 85291 and 390625.",
         "At degrees five and five or five and six a prescribed transfer can lie in a bad exterior class even when a transfer with identical contacts succeeds. A single deletion class can fail at both low neighbours. Bad classes containing transfers have at least 72 and 104 members respectively. Choosing a successful class without a catalogue remains open.",
-        "The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour. A separate charge bound rules out independent high vertices all of degree seven. The remaining positive contributions are at sevens adjacent to high vertices and at degrees eight through fifteen."
+        "The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour. A separate charge bound rules out independent high vertices all of degree seven. The remaining positive contributions are at sevens adjacent to high vertices and at degrees eight through thirteen."
       ]
     },
     {
@@ -532248,6 +532278,44 @@
         "evidence_type": "exact_certificate"
       },
       {
+        "id": "SRC-COMB-ENDS-TEST",
+        "title": "Endpoint comparison across a six",
+        "scope": "Generate the two private endpoints and the shared endpoint after a run of fives. Evaluate all three edge weights on the projected support bases.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_kempe_ends.py",
+            "sha256": "fff97034fae540219e286cafd1283d87a13da505c6bc5546ebf462dacc9dac11",
+            "locator": "check"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_seven.py",
+            "sha256": "f5d5570185e8462ade21a4edc7261e2d93a3ad80f7b5c82f7e8202ce89dede47",
+            "locator": "wheel and grow"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_charge.py",
+            "sha256": "a4fa844b48a3e0cdf0ec3ad31432ab7a3b35259988284b54b3252a4cf522c4ef",
+            "locator": "disk and failures"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_adjacent.py",
+            "sha256": "5cdce7b738ee0a6cf5bab48c9ecc6cc04b59e738c09efca5e9f9714f022c88d7",
+            "locator": "index, signatures and projected_basis"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_ring_controls.py",
+            "sha256": "d6aed286434a13c0f174fd2eb2f0b078a649aba126242ccc172ba9d4d65e7575",
+            "locator": "normalized, ring_words, can_fill and matchings"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
         "id": "SRC-COMB-KEMPE-CUTS",
         "title": "Six planar triangulations and the two local contact tables",
         "scope": "Generate each trapped Kempe class from one seed, enumerate all sums by minimum length, solve both first-bit lifts and all second bits, verify every edge and count distinct planes. Check both local replacements and the initial disk and class.",
@@ -532499,11 +532567,11 @@
           },
           {
             "path": "combinatorics/KEMPE_PRIVATE.md",
-            "sha256": "3a0411f151f230aae422b1c1f1e592b6230f9214cfc6227c9605486d1bf9be0b",
+            "sha256": "313363bfcc1146a9231801c37275243509e6dfc561c47fb1aa02cc38ae09d4b1",
             "locator": "Replay and remaining problem"
           }
         ],
-        "next_action": "Use the strict comparison at private fives to control the remaining charge on links of degree at least eight or at adjacent high vertices. Compare the same weights across all links before summing.",
+        "next_action": "Use the strict comparison at private fives to control the remaining charge on links of degree at least eight or at adjacent high vertices. Control singleton runs between two sixes using the same edge weights as at the ends of the adjacent runs.",
         "assessment": "Prescribing the transfer fails at both edge types even with identical contacts. Prescribing one starting class and allowing both low neighbours can also fail. All three spheres have successful classes on the same edges."
       },
       {
@@ -853019,7 +853087,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_PRIVATE.md",
-          "sha256": "3a0411f151f230aae422b1c1f1e592b6230f9214cfc6227c9605486d1bf9be0b",
+          "sha256": "313363bfcc1146a9231801c37275243509e6dfc561c47fb1aa02cc38ae09d4b1",
           "locator": "Theorem (Strict comparison at a unique high neighbour)."
         }
       },
@@ -853036,8 +853104,27 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_PRIVATE.md",
-          "sha256": "3a0411f151f230aae422b1c1f1e592b6230f9214cfc6227c9605486d1bf9be0b",
+          "sha256": "313363bfcc1146a9231801c37275243509e6dfc561c47fb1aa02cc38ae09d4b1",
           "locator": "Theorem (Charge outside the isolated sevens)."
+        }
+      },
+      {
+        "id": "RULE-COMB-KEMPE-ENDS",
+        "premises": [
+          "SRC-COMB-ENDS-TEST",
+          "COMB-KEMPE-SEVEN",
+          "SRC-COMB-ADJACENT-EQUATIONS",
+          "COMB-KEMPE-CHARGE",
+          "COMB-PLANAR-INCIDENCES",
+          "SRC-COMB-KEMPE-SEPARATORS"
+        ],
+        "conclusion": "COMB-KEMPE-ENDS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/KEMPE_PRIVATE.md",
+          "sha256": "313363bfcc1146a9231801c37275243509e6dfc561c47fb1aa02cc38ae09d4b1",
+          "locator": "Theorem (Facing endpoints and the degree bound)."
         }
       },
       {
@@ -1444728,11 +1444815,12 @@
         },
         {
           "path": "combinatorics/KEMPE_PRIVATE.md",
-          "sha256": "3a0411f151f230aae422b1c1f1e592b6230f9214cfc6227c9605486d1bf9be0b",
+          "sha256": "313363bfcc1146a9231801c37275243509e6dfc561c47fb1aa02cc38ae09d4b1",
           "role": "evidence",
           "claims": [
             "COMB-KEMPE-PRIVATE",
-            "COMB-KEMPE-SEVEN"
+            "COMB-KEMPE-SEVEN",
+            "COMB-KEMPE-ENDS"
           ],
           "dependencies": [
             "SRC-COMB-PRIVATE-TEST",
@@ -1444741,17 +1444829,19 @@
             "SRC-COMB-KEMPE-SEPARATORS",
             "COMB-PLANAR-INCIDENCES",
             "COMB-KEMPE-INTERVALS",
-            "SRC-COMB-SEVEN-TEST"
+            "SRC-COMB-SEVEN-TEST",
+            "SRC-COMB-ENDS-TEST",
+            "COMB-KEMPE-SEVEN"
           ],
           "gaps": [
             "GAP-COMB-KEMPE-ADJACENT"
           ],
-          "explanation": "An exact comparison at degree-five vertices with a unique high neighbour and a separate global charge inequality through isolated sevens.",
+          "explanation": "Contraction comparisons at private fives and facing endpoints, and the remaining positive contributions after discharging isolated sevens.",
           "statements": [
             {
               "locator": "Theorem (Strict comparison at a unique high neighbour).",
               "kind": "theorem",
-              "line": 17,
+              "line": 19,
               "title": "Theorem (Strict comparison at a unique high neighbour).",
               "nodes": [
                 "COMB-KEMPE-PRIVATE"
@@ -1444761,14 +1444851,39 @@
             {
               "locator": "Theorem (Charge outside the isolated sevens).",
               "kind": "theorem",
-              "line": 106,
+              "line": 108,
               "title": "Theorem (Charge outside the isolated sevens).",
               "nodes": [
                 "COMB-KEMPE-SEVEN"
               ],
               "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Facing endpoints and the degree bound).",
+              "kind": "theorem",
+              "line": 277,
+              "title": "Theorem (Facing endpoints and the degree bound).",
+              "nodes": [
+                "COMB-KEMPE-ENDS"
+              ],
+              "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "combinatorics/replay/check_kempe_ends.py",
+          "sha256": "fff97034fae540219e286cafd1283d87a13da505c6bc5546ebf462dacc9dac11",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-COMB-ENDS-TEST",
+            "SRC-COMB-ADJACENT-TEST",
+            "SRC-COMB-SEVEN-TEST",
+            "SRC-COMB-CHARGE-TEST"
+          ],
+          "gaps": [],
+          "explanation": "Generate the two private endpoints and the shared endpoint after a run of fives. Evaluate all three edge weights on the projected support bases.",
+          "statements": []
         }
       ]
     },

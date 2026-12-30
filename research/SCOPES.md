@@ -133247,7 +133247,7 @@ A strict projective witness requires at least 40 points, rank at least twelve an
 
 At degrees five and five or five and six a prescribed transfer can lie in a bad exterior class even when a transfer with identical contacts succeeds. A single deletion class can fail at both low neighbours. Bad classes containing transfers have at least 72 and 104 members respectively. Choosing a successful class without a catalogue remains open.
 
-The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour. A separate charge bound rules out independent high vertices all of degree seven. The remaining positive contributions are at sevens adjacent to high vertices and at degrees eight through fifteen.
+The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour. A separate charge bound rules out independent high vertices all of degree seven. The remaining positive contributions are at sevens adjacent to high vertices and at degrees eight through thirteen.
 
 ### COMB-PETERSEN-52
 
@@ -136080,6 +136080,20 @@ The rank-four weights give a strict comparison at every positively charged verte
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal CPython and C++20 calculation on sixteen generated arcs of rim lengths nine to fourteen, with a written charge argument. Higher degrees and adjacent high vertices remain.
+
+### COMB-KEMPE-ENDS
+
+[Facing endpoints bound the remaining positive degrees by thirteen](combinatorics/KEMPE_PRIVATE.md)
+
+**Exact scope:** After discharging the isolated sevens, a five contributing a second unit at the end of a run of at least two fives forces an increase by a factor of at least 5/4 across the adjacent six. The facing endpoint cannot do the same. Positive contributions require degree at most thirteen. At thirteen only the cyclic run lengths (1,2,1,5) and (1,2,1,2,2) remain.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal CPython check on rational bases for three links of rim lengths eight to ten and a written cyclic count. The comparison does not address every singleton run.
 
 ### COMB-PARITY-JOINS
 

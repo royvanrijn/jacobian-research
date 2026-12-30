@@ -7,11 +7,13 @@ induce. Call a five **private** if it has exactly one high neighbour,
 and **shared** if it has at least two. Every five has one of these
 types by the positive-charge theorem.
 
-Two consequences of that theorem are developed separately below.
+We use the charge theorem in two ways.
 The first compares rank-four counts using a smaller planar graph.
 The second removes the isolated vertices of degree seven from a
-global bound by examining short arcs on two links. Neither proof
-uses unavoidability of a published list.
+global bound by examining short arcs on two links. Combining the charge
+bound with a further comparison restricts the positive contributions
+to degrees at most thirteen. No step uses unavoidability of a
+published list.
 
 ## A comparison at every private five
 
@@ -271,6 +273,93 @@ An exterior colouring exists by minimality. With no survivor,
 some sequence of switches and a filling would colour the whole
 graph. This finishes the local implication and (1). \(\square\)
 
+## Matching the two counts at a separating six
+
+**Theorem (Facing endpoints and the degree bound).**
+In (2) any positive summand has \(d\le13\). If \(d=13\), every
+non-five on that link is a six. Up to rotation and reflection, the
+numbers of fives between consecutive sixes are
+\[
+                        (1,2,1,5)\quad\text{or}\quad(1,2,1,2,2).
+\]
+
+**Proof.**
+Let \(h\in B\). Take an endpoint \(x\) of a run of at least two
+fives on its link. Suppose \(x\) contributes a second unit at \(h\)
+and write \(u\) for the adjacent non-five on the link. Then \(u\)
+has degree six. Indeed a private \(x\) has no other high neighbour,
+and for a shared \(x\) its only other high neighbour is an isolated
+seven, which cannot be adjacent to \(h\).
+
+Let \(w\) be the next vertex after \(u\) in the order \(x,u,w\)
+around \(h\). Put \(s=S_{hx}=S_{ux}\) and \(e=S_{hu}\). We claim
+\[
+                      e\ge2s,\qquad 4 S_{uw}=2e+s.                \tag{3}
+\]
+In particular \(S_{uw}\ge5s/4\). If \(w\) is a five then
+\(S_{hw}=S_{uw}\). Hence \(w\) cannot also be a contributing
+endpoint of a run of length at least two. Applying the same rule
+back would force \(S_{hx}\ge5S_{hw}/4\), contradicting positivity.
+
+To prove (3) for a private \(x\), its link in the earlier order
+has the form \(5b66Y\) with \(b=5,6\), \(Y=h\) and last six \(u\).
+The tip at the penultimate position on the rim, index
+\(n-2\) in a word of length \(n\), is \(w\). The first two relevant
+projections in the [endpoint checker](replay/check_kempe_ends.py)
+give the equality in (3) and respectively
+\(e=2s\) and \(e=2s+12F(010102013)\).
+
+For a shared \(x\), use the isolated seven sending its extra unit.
+In the notation of the local implication, that seven is the old
+\(h\), the current \(x\) is the old \(a\), and the current \(h\)
+is the old \(h'=t_4\). On the current link the other five next to
+\(x\) must be the old \(b\), since \(u=t_3\) is a six. Hence the
+private five \(v\) at the sending seven has link degrees \(75566\).
+Delete its wheel and \(u\). In place of \(t_3\) insert the two
+internal vertices of the outside path from \(t_2\) to \(t_4\)
+around \(u\). They occupy indices 3 and 4, with \(w\) at 4 and
+the receiving vertex at 5.
+
+This rim is simple. To see it, temporarily use the old names.
+Any additional contact of \(u\) with an old rim vertex \(t\)
+cannot be at a neighbour of \(h\) or \(a\), by their induced links.
+If \(t\) is adjacent to \(b\) or \(d\), use respectively the
+induced quadrilateral \(u,a,b,t\) or \(u,h,d,t\). If \(t\)
+is adjacent to \(c\), the induced pentagon \(u,a,v,c,t\)
+would require a common apex off it. The only possible apex is
+\(h\), since \(u,v\) already share \(h,a\). But \(h,c\) are
+nonadjacent. These exhaust the old rim. The inserted vertices
+are distinct in the simple link of \(u\).
+
+The ten-rim now gives 1046 survivors. Its support system has
+3138 equations, 2284 variables, rank 2081 and dimension one on
+\(F\). The checker verifies the equality in (3) and \(e=5s\)
+on this projection. This proves the claim in both cases.
+
+For the count suppose \(m>0\). Write \(l\) for the number of
+singleton runs. Each contributing endpoint of a longer run uses
+a different non-five by (3). There are at most \(m-l\) longer
+runs, so
+\[
+          r\le l+\min(m,2(m-l))\le m+\lfloor m/2\rfloor.
+\]
+The bound holds also for \(m=0\) since then \(r=0\). A positive
+summand requires \(m\le5\) and \(d<12+\lfloor m/2\rfloor\), proving
+the degree bound.
+
+At thirteen we need \(r\ge m+2\), so \(m=4\) or 5. For \(m=4\)
+we need two singleton runs and two longer runs, each supplying
+both ends. The longer lengths sum to seven, and three cannot
+supply both ends. They are two and five and must alternate with
+the singletons. For \(m=5\), three singletons would leave five
+vertices for two longer runs both supplying two ends, again
+impossible. Two singletons require five contributing endpoints
+in the remaining six vertices, forcing three runs of length two.
+The singletons cannot be consecutive in the list of runs, as
+then the intervening non-five could not be used by a longer run.
+In both cases every non-five is used and hence is a six.
+\(\square\)
+
 ## Replay and remaining problem
 
 Run from the root with CPython 3.12.3 and g++ 13.3.0.
@@ -278,14 +367,17 @@ Run from the root with CPython 3.12.3 and g++ 13.3.0.
 ~~~sh
 python3 -B research/combinatorics/replay/check_kempe_private.py
 python3 -B research/combinatorics/replay/check_kempe_seven.py
+python3 -B research/combinatorics/replay/check_kempe_ends.py
 ~~~
 
-Both calculations are finite. The second uses local reductions
+All calculations are finite. The second uses local reductions
 and does not require the strict comparison proved in the first.
 It would be useful to replace these arc tests with a single
 inequality for arbitrary high links. In (2) it would suffice to
 bound \(\sum_B r(h)\) by \(\sum_B(d(h)+m(h)-12)\). A positive
 summand can only occur at a seven adjacent to a high vertex or
-at a vertex of degree eight through fifteen. The strict comparison
-at a private five controls two edges of one such link and gives
-no bound on its total contribution.
+at a vertex of degree eight through thirteen. Formula (3) gives
+an increase across a single six after a longer run. The same
+argument does not apply when the contributing five is alone
+between two non-fives. These singletons are necessary for positive
+charge at degrees twelve and thirteen.
