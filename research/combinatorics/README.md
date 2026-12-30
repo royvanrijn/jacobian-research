@@ -149,6 +149,11 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | A single alternating cycle repairs the eight trapped examples | Internal result | proved | [Source](KEMPE_PARITY.md) |
 | One alternating exchange can fail even without separating triangles | Internal result | proved | [Source](KEMPE_EXCHANGE.md) |
 | Both binary coordinates from one contraction can fail | Internal result | proved | [Source](KEMPE_EXCHANGE.md) |
+| Local degree conditions for a single alternating repair | Internal result | proved | [Source](KEMPE_FIVE.md) |
+| A repair through both marks for boundary length at most seven | Internal result | proved | [Source](KEMPE_FIVE.md) |
+| A common repair beyond the sufficient boundary tests | Internal result | proved | [Source](KEMPE_FIVE.md) |
+| Together the two repairs may require equal or distinct projections | Internal result | proved | [Source](KEMPE_FIVE.md) |
+| Degree-five repairs in the internally six-connected sample through order 24 | Internal result | proved | [Source](KEMPE_FIVE.md) |
 | A linear cost gap for joins inside dual perfect matchings | Internal result | proved | [Source](PARITY_JOINS.md) |
 | A joint determinant coefficient for complementary parity and alternating cycles | Internal result | proved | [Source](REPAIR_POLYNOMIAL.md) |
 | A two-by-two recurrence and the cost of incompatible turns | Internal result | proved | [Source](REPAIR_POLYNOMIAL.md) |
@@ -193,7 +198,7 @@ Scope limits:
 - The two deterministic prime constructions at 431 attain limiting rate log₂(4/3)/2. Classical density suffices for termination. Polynomial prime sizes use the 31/32 zero-free region and quantitative Chebotarev. Both selection algorithms take exponential time.
 - At a degree-five deletion a class can be chosen by the configuration proof. A prescribed trapped class can lose every first bit in its span, even at minimum degree five.
 - One ternary column gives T_L(N) ≥ c√N (9/5)^(N/4) for large N. Additive inner codes over nine symbols cannot beat (25/81)^n through length 115 or at any length with ternary codimension at most 106. The strict linear rate question remains open here.
-- Contraction leaves at most two odd cycles joined by a marked matching edge. One exchange works on the eight trapped classes and their indicated continuations. It fails in general, even without separating triangles. Disjoint exchanges can cost arbitrarily many cycles when two successive exchanges suffice. A degree-five version after small separator reductions remains open.
+- Contraction leaves at most two odd cycles joined by a marked matching edge. One exchange works on the eight trapped classes and their indicated continuations. It fails in general, even without separating triangles. Disjoint exchanges can cost arbitrarily many cycles when two successive exchanges suffice. At degree five, a local degree condition and a construction with boundary length at most seven give repairs. The general question after small separator reductions remains open.
 - The repair polynomial counts disjoint alternating cycles. Its least exponent is unbounded even at minimum degree five without separating triangles. The examples still have separating quadrilaterals. They do not bound the number of successive exchanges using intermediate matchings.
 - An arbitrary ternary projective witness must have rank and nullity at least seven. Gluing lines and planes along single parent points with no further span intersections cannot give a gain. The ranks 7–9 point swaps give no exhaustion beyond the proved bounds.
 

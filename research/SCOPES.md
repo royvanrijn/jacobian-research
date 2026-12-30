@@ -131750,7 +131750,7 @@ At a degree-five deletion a class can be chosen by the configuration proof. A pr
 
 One ternary column gives T_L(N) ≥ c√N (9/5)^(N/4) for large N. Additive inner codes over nine symbols cannot beat (25/81)^n through length 115 or at any length with ternary codimension at most 106. The strict linear rate question remains open here.
 
-Contraction leaves at most two odd cycles joined by a marked matching edge. One exchange works on the eight trapped classes and their indicated continuations. It fails in general, even without separating triangles. Disjoint exchanges can cost arbitrarily many cycles when two successive exchanges suffice. A degree-five version after small separator reductions remains open.
+Contraction leaves at most two odd cycles joined by a marked matching edge. One exchange works on the eight trapped classes and their indicated continuations. It fails in general, even without separating triangles. Disjoint exchanges can cost arbitrarily many cycles when two successive exchanges suffice. At degree five, a local degree condition and a construction with boundary length at most seven give repairs. The general question after small separator reductions remains open.
 
 The repair polynomial counts disjoint alternating cycles. Its least exponent is unbounded even at minimum degree five without separating triangles. The examples still have separating quadrilaterals. They do not bound the number of successive exchanges using intermediate matchings.
 
@@ -133733,6 +133733,76 @@ An arbitrary ternary projective witness must have rank and nullity at least seve
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Written gluing argument using the disk constraint. Internal CPython 3.12.3 checks both projections at m=1,2.
+
+### COMB-FIVE-LOCAL
+
+[Local degree conditions for a single alternating repair](combinatorics/KEMPE_FIVE.md)
+
+**Exact scope:** For an internally six-connected sphere triangulation and a degree-five deletion colouring with four rim colours, each admissible bit has a repair through at least one mark at neighbour degree sum at most 26 or cyclic degrees 55656. At sum 27 five necessary patterns remain for failure. Three consecutive degree-five neighbours permit a repair for a specified placement of the repeated pair. Choosing the pair in the induction excludes every sum through 27.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written exterior switch argument and internal CPython 3.12.3 check of 338 second-ring words and the four diamond boundaries.
+
+### COMB-FIVE-SEVEN
+
+[A repair through both marks for boundary length at most seven](combinatorics/KEMPE_FIVE.md)
+
+**Exact scope:** For an internally six-connected sphere triangulation and a degree-five deletion colouring with four rim colours, suppose the deletion builds from a triangle by attaching triangles on one or two consecutive edges with simple boundary of length at most seven throughout. Each admissible bit has a single alternating repair through both marks. The order is unbounded.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Induction over hexagon replacements with internal CPython 3.12.3 checks through nine moves, all earlier closures on unresolved branches and finite windows for an unbounded family.
+
+### COMB-FIVE-MISSED
+
+[A common repair beyond the sufficient boundary tests](combinatorics/KEMPE_FIVE.md)
+
+**Exact scope:** The 42-vertex subdivision of the icosahedron satisfies internal six-connectivity and neither sufficient structural condition. For an explicit deletion colouring the first pairings leave the three-step second-ring test unresolved on both starts. One projected cut repairs both through both marks.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal CPython 3.12.3 verification of the graph, exterior partitions, three-step test and successful cut.
+
+### COMB-FIVE-TARGETS
+
+[Together the two repairs may require equal or distinct projections](combinatorics/KEMPE_FIVE.md)
+
+**Exact scope:** For repairs through both marks of both failing starts with one common full colouring, internally six-connected examples of orders 14 and 17 respectively force distinct and equal projections up to complement. Both admit such common colourings.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal CPython 3.12.3 check of both rotation systems, short cycles, failing bits and all ordered pairs of target projections.
+
+### COMB-FIVE-CENSUS
+
+[Degree-five repairs in the internally six-connected sample through order 24](combinatorics/KEMPE_FIVE.md)
+
+**Exact scope:** Among the 7690 retained triangulations generated at orders 12 through 24 every one of the 8061532 distinct failing inputs from four-colour rims has at least three successful cuts one alternating cycle away through both marks. In all 5746714 double failures a common colouring supplies repairs for both starts, allowing reuse of a projection. Coverage up to isomorphism relies on plantri 5.8.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal GCC and G++ 13.3.0 replay with plantri 5.8 -c5a, source hash and invocation in the note. No assertion outside the generated sample.
 
 ### COMB-PARITY-JOINS
 

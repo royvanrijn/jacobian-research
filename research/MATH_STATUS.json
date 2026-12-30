@@ -200551,7 +200551,7 @@
           "sources": [
             {
               "path": "combinatorics/KEMPE_PARITY.md",
-              "sha256": "af019dd7956a3b8dfc8857c6d8a0754d8aacefbf10daa90d9f66365b5cdeacd0",
+              "sha256": "c4528a80ae00ed6864a71f74b6da2701ff3166740f352d231d1930846148b39d",
               "locator": "Theorem (Reduction to one marked edge)."
             }
           ]
@@ -200579,7 +200579,7 @@
           "sources": [
             {
               "path": "combinatorics/KEMPE_PARITY.md",
-              "sha256": "af019dd7956a3b8dfc8857c6d8a0754d8aacefbf10daa90d9f66365b5cdeacd0",
+              "sha256": "c4528a80ae00ed6864a71f74b6da2701ff3166740f352d231d1930846148b39d",
               "locator": "Proposition (Exact deficit)."
             }
           ]
@@ -200607,7 +200607,7 @@
           "sources": [
             {
               "path": "combinatorics/KEMPE_PARITY.md",
-              "sha256": "af019dd7956a3b8dfc8857c6d8a0754d8aacefbf10daa90d9f66365b5cdeacd0",
+              "sha256": "c4528a80ae00ed6864a71f74b6da2701ff3166740f352d231d1930846148b39d",
               "locator": "Theorem (One cycle on the trapped examples)."
             }
           ]
@@ -200661,6 +200661,136 @@
               "path": "combinatorics/KEMPE_EXCHANGE.md",
               "sha256": "f5588e5f362e9e2d6494b843abecf0ff0acd5c04cfab6951281c43a2dd67d12d",
               "locator": "Corollary (Two choices from one contraction)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_kempe_five.py",
+          "artifact_hash": "sha256:e0aefe65528240fd53da4c436f54281c643eb0070f45d643eb9b0163a0d61d58",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/KEMPE_FIVE.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_kempe_five.py"
+          ],
+          "id": "COMB-FIVE-LOCAL",
+          "title": "Local degree conditions for a single alternating repair",
+          "scope": "For an internally six-connected sphere triangulation and a degree-five deletion colouring with four rim colours, each admissible bit has a repair through at least one mark at neighbour degree sum at most 26 or cyclic degrees 55656. At sum 27 five necessary patterns remain for failure. Three consecutive degree-five neighbours permit a repair for a specified placement of the repeated pair. Choosing the pair in the induction excludes every sum through 27.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Written exterior switch argument and internal CPython 3.12.3 check of 338 second-ring words and the four diamond boundaries.",
+          "sources": [
+            {
+              "path": "combinatorics/KEMPE_FIVE.md",
+              "sha256": "8f331482b657d20092ac57986c8977bbab2900fa69a4bc4f9a907a6b5ae33126",
+              "locator": "Theorem (A local degree condition)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_kempe_five.py",
+          "artifact_hash": "sha256:e0aefe65528240fd53da4c436f54281c643eb0070f45d643eb9b0163a0d61d58",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/KEMPE_FIVE.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_kempe_five.py"
+          ],
+          "id": "COMB-FIVE-SEVEN",
+          "title": "A repair through both marks for boundary length at most seven",
+          "scope": "For an internally six-connected sphere triangulation and a degree-five deletion colouring with four rim colours, suppose the deletion builds from a triangle by attaching triangles on one or two consecutive edges with simple boundary of length at most seven throughout. Each admissible bit has a single alternating repair through both marks. The order is unbounded.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Induction over hexagon replacements with internal CPython 3.12.3 checks through nine moves, all earlier closures on unresolved branches and finite windows for an unbounded family.",
+          "sources": [
+            {
+              "path": "combinatorics/KEMPE_FIVE.md",
+              "sha256": "8f331482b657d20092ac57986c8977bbab2900fa69a4bc4f9a907a6b5ae33126",
+              "locator": "Theorem (Seven boundary edges)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_kempe_five.py",
+          "artifact_hash": "sha256:e0aefe65528240fd53da4c436f54281c643eb0070f45d643eb9b0163a0d61d58",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/KEMPE_FIVE.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_kempe_five.py"
+          ],
+          "id": "COMB-FIVE-MISSED",
+          "title": "A common repair beyond the sufficient boundary tests",
+          "scope": "The 42-vertex subdivision of the icosahedron satisfies internal six-connectivity and neither sufficient structural condition. For an explicit deletion colouring the first pairings leave the three-step second-ring test unresolved on both starts. One projected cut repairs both through both marks.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal CPython 3.12.3 verification of the graph, exterior partitions, three-step test and successful cut.",
+          "sources": [
+            {
+              "path": "combinatorics/KEMPE_FIVE.md",
+              "sha256": "8f331482b657d20092ac57986c8977bbab2900fa69a4bc4f9a907a6b5ae33126",
+              "locator": "Proposition (A missed repair)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_kempe_five.py",
+          "artifact_hash": "sha256:e0aefe65528240fd53da4c436f54281c643eb0070f45d643eb9b0163a0d61d58",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/KEMPE_FIVE.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_kempe_five.py"
+          ],
+          "id": "COMB-FIVE-TARGETS",
+          "title": "Together the two repairs may require equal or distinct projections",
+          "scope": "For repairs through both marks of both failing starts with one common full colouring, internally six-connected examples of orders 14 and 17 respectively force distinct and equal projections up to complement. Both admit such common colourings.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal CPython 3.12.3 check of both rotation systems, short cycles, failing bits and all ordered pairs of target projections.",
+          "sources": [
+            {
+              "path": "combinatorics/KEMPE_FIVE.md",
+              "sha256": "8f331482b657d20092ac57986c8977bbab2900fa69a4bc4f9a907a6b5ae33126",
+              "locator": "Proposition (Different targets)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_kempe_five.cpp",
+          "artifact_hash": "sha256:bd2638100825514ef236b292516b1eb6de899826f473dfbdab07051714ea5ba1",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/KEMPE_FIVE.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_kempe_five.cpp"
+          ],
+          "id": "COMB-FIVE-CENSUS",
+          "title": "Degree-five repairs in the internally six-connected sample through order 24",
+          "scope": "Among the 7690 retained triangulations generated at orders 12 through 24 every one of the 8061532 distinct failing inputs from four-colour rims has at least three successful cuts one alternating cycle away through both marks. In all 5746714 double failures a common colouring supplies repairs for both starts, allowing reuse of a projection. Coverage up to isomorphism relies on plantri 5.8.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal GCC and G++ 13.3.0 replay with plantri 5.8 -c5a, source hash and invocation in the note. No assertion outside the generated sample.",
+          "sources": [
+            {
+              "path": "combinatorics/KEMPE_FIVE.md",
+              "sha256": "8f331482b657d20092ac57986c8977bbab2900fa69a4bc4f9a907a6b5ae33126",
+              "locator": "Proposition (Census through order 24)."
             }
           ]
         },
@@ -201172,7 +201302,7 @@
         "The two deterministic prime constructions at 431 attain limiting rate log₂(4/3)/2. Classical density suffices for termination. Polynomial prime sizes use the 31/32 zero-free region and quantitative Chebotarev. Both selection algorithms take exponential time.",
         "At a degree-five deletion a class can be chosen by the configuration proof. A prescribed trapped class can lose every first bit in its span, even at minimum degree five.",
         "One ternary column gives T_L(N) ≥ c√N (9/5)^(N/4) for large N. Additive inner codes over nine symbols cannot beat (25/81)^n through length 115 or at any length with ternary codimension at most 106. The strict linear rate question remains open here.",
-        "Contraction leaves at most two odd cycles joined by a marked matching edge. One exchange works on the eight trapped classes and their indicated continuations. It fails in general, even without separating triangles. Disjoint exchanges can cost arbitrarily many cycles when two successive exchanges suffice. A degree-five version after small separator reductions remains open.",
+        "Contraction leaves at most two odd cycles joined by a marked matching edge. One exchange works on the eight trapped classes and their indicated continuations. It fails in general, even without separating triangles. Disjoint exchanges can cost arbitrarily many cycles when two successive exchanges suffice. At degree five, a local degree condition and a construction with boundary length at most seven give repairs. The general question after small separator reductions remains open.",
         "The repair polynomial counts disjoint alternating cycles. Its least exponent is unbounded even at minimum degree five without separating triangles. The examples still have separating quadrilaterals. They do not bound the number of successive exchanges using intermediate matchings.",
         "An arbitrary ternary projective witness must have rank and nullity at least seven. Gluing lines and planes along single parent points with no further span intersections cannot give a gain. The ranks 7–9 point swaps give no exhaustion beyond the proved bounds."
       ]
@@ -526769,7 +526899,7 @@
           },
           {
             "path": "combinatorics/KEMPE_PARITY.md",
-            "sha256": "af019dd7956a3b8dfc8857c6d8a0754d8aacefbf10daa90d9f66365b5cdeacd0",
+            "sha256": "c4528a80ae00ed6864a71f74b6da2701ff3166740f352d231d1930846148b39d",
             "locator": "What would finish a direct proof"
           }
         ],
@@ -526790,17 +526920,22 @@
         "sources": [
           {
             "path": "combinatorics/KEMPE_PARITY.md",
-            "sha256": "af019dd7956a3b8dfc8857c6d8a0754d8aacefbf10daa90d9f66365b5cdeacd0",
+            "sha256": "c4528a80ae00ed6864a71f74b6da2701ff3166740f352d231d1930846148b39d",
             "locator": "What would finish a direct proof"
           },
           {
             "path": "combinatorics/KEMPE_EXCHANGE.md",
             "sha256": "f5588e5f362e9e2d6494b843abecf0ff0acd5c04cfab6951281c43a2dd67d12d",
             "locator": "What the induction still needs"
+          },
+          {
+            "path": "combinatorics/KEMPE_FIVE.md",
+            "sha256": "8f331482b657d20092ac57986c8977bbab2900fa69a4bc4f9a907a6b5ae33126",
+            "locator": "Replay and remaining question"
           }
         ],
-        "next_action": "Exploit the two admissible initial bits and both possible marked edges for each. Check the interaction of alternative choices with separating cycles of length at least six.",
-        "assessment": "The unrestricted matching assertion is false. The repeated disk obstruction uses separating quadrilaterals and degree four. It does not settle the restricted case."
+        "next_action": "For prescribed starts, exploit compatibility of the exterior pairings on the five residual words at degree sum 27 and handle longer rings. For induction one may choose the repeated pair, but must still handle unbounded boundaries and degree sums at least 28.",
+        "assessment": "COMB-FIVE-LOCAL and COMB-FIVE-SEVEN give sufficient conditions of unbounded order. COMB-FIVE-CENSUS finds no failure through order 24. COMB-FIVE-MISSED shows the sufficient conditions do not cover every internally six-connected triangulation. COMB-FIVE-TARGETS shows that a common target may require using either the same or different projections. The general one-of-four question remains open."
       },
       {
         "id": "GAP-COMB-PAIRING-STRICT",
@@ -527046,7 +527181,7 @@
         "sources": [
           {
             "path": "combinatorics/KEMPE_PARITY.md",
-            "sha256": "af019dd7956a3b8dfc8857c6d8a0754d8aacefbf10daa90d9f66365b5cdeacd0",
+            "sha256": "c4528a80ae00ed6864a71f74b6da2701ff3166740f352d231d1930846148b39d",
             "locator": "The binary codes on the two sides"
           }
         ],
@@ -527064,7 +527199,7 @@
         "sources": [
           {
             "path": "combinatorics/KEMPE_PARITY.md",
-            "sha256": "af019dd7956a3b8dfc8857c6d8a0754d8aacefbf10daa90d9f66365b5cdeacd0",
+            "sha256": "c4528a80ae00ed6864a71f74b6da2701ff3166740f352d231d1930846148b39d",
             "locator": "Lemma (Prescribing a turn)."
           }
         ],
@@ -527259,6 +527394,47 @@
           }
         ],
         "evidence_type": "written_proof"
+      },
+      {
+        "id": "SRC-COMB-KEMPE-FIVE",
+        "title": "Boundary switches and connected differences at degree five",
+        "scope": "Check the second ring through length seven, the marked diamond, the hexagon moves and closures, the five finite connectivity windows, the missed repair on the subdivided icosahedron and the two simultaneous-target constraints.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_kempe_five.py",
+            "sha256": "e0aefe65528240fd53da4c436f54281c643eb0070f45d643eb9b0163a0d61d58",
+            "locator": "Python 3 checker"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-COMB-KEMPE-CENSUS",
+        "title": "Testing all four-rim-colour starts in the plantri sample",
+        "scope": "Filter 5-connected triangulations in ASCII format, enumerate proper deletion and full colourings up to palette symmetry and require three different cut witnesses per failing bit and one common target for each double failure.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_kempe_five.cpp",
+            "sha256": "bd2638100825514ef236b292516b1eb6de899826f473dfbdab07051714ea5ba1",
+            "locator": "C++20 checker"
+          },
+          {
+            "path": "combinatorics/KEMPE_FIVE.md",
+            "sha256": "8f331482b657d20092ac57986c8977bbab2900fa69a4bc4f9a907a6b5ae33126",
+            "locator": "Replay and remaining question"
+          }
+        ],
+        "evidence_type": "exact_certificate"
       },
       {
         "id": "EXT-COMB-GRENIE-MOLTENI-CHEBOTAREV",
@@ -844644,7 +844820,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_PARITY.md",
-          "sha256": "af019dd7956a3b8dfc8857c6d8a0754d8aacefbf10daa90d9f66365b5cdeacd0",
+          "sha256": "c4528a80ae00ed6864a71f74b6da2701ff3166740f352d231d1930846148b39d",
           "locator": "The binary codes on the two sides"
         }
       },
@@ -844658,7 +844834,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_PARITY.md",
-          "sha256": "af019dd7956a3b8dfc8857c6d8a0754d8aacefbf10daa90d9f66365b5cdeacd0",
+          "sha256": "c4528a80ae00ed6864a71f74b6da2701ff3166740f352d231d1930846148b39d",
           "locator": "Lemma (Prescribing a turn)."
         }
       },
@@ -844672,7 +844848,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_PARITY.md",
-          "sha256": "af019dd7956a3b8dfc8857c6d8a0754d8aacefbf10daa90d9f66365b5cdeacd0",
+          "sha256": "c4528a80ae00ed6864a71f74b6da2701ff3166740f352d231d1930846148b39d",
           "locator": "Theorem (Reduction to one marked edge)."
         }
       },
@@ -844687,7 +844863,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_PARITY.md",
-          "sha256": "af019dd7956a3b8dfc8857c6d8a0754d8aacefbf10daa90d9f66365b5cdeacd0",
+          "sha256": "c4528a80ae00ed6864a71f74b6da2701ff3166740f352d231d1930846148b39d",
           "locator": "Proposition (Exact deficit)."
         }
       },
@@ -844706,7 +844882,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_PARITY.md",
-          "sha256": "af019dd7956a3b8dfc8857c6d8a0754d8aacefbf10daa90d9f66365b5cdeacd0",
+          "sha256": "c4528a80ae00ed6864a71f74b6da2701ff3166740f352d231d1930846148b39d",
           "locator": "Theorem (One cycle on the trapped examples)."
         }
       },
@@ -844738,6 +844914,85 @@
           "path": "combinatorics/KEMPE_EXCHANGE.md",
           "sha256": "f5588e5f362e9e2d6494b843abecf0ff0acd5c04cfab6951281c43a2dd67d12d",
           "locator": "Corollary (Two choices from one contraction)."
+        }
+      },
+      {
+        "id": "RULE-COMB-FIVE-LOCAL",
+        "premises": [
+          "SRC-COMB-PARITY-DUAL",
+          "COMB-KEMPE-INTERVALS",
+          "SRC-COMB-KEMPE-FIVE",
+          "SRC-COMB-KEMPE-SEPARATORS"
+        ],
+        "conclusion": "COMB-FIVE-LOCAL",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/KEMPE_FIVE.md",
+          "sha256": "8f331482b657d20092ac57986c8977bbab2900fa69a4bc4f9a907a6b5ae33126",
+          "locator": "Theorem (A local degree condition)."
+        }
+      },
+      {
+        "id": "RULE-COMB-FIVE-SEVEN",
+        "premises": [
+          "SRC-COMB-PARITY-DUAL",
+          "COMB-KEMPE-INTERVALS",
+          "SRC-COMB-KEMPE-FIVE"
+        ],
+        "conclusion": "COMB-FIVE-SEVEN",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/KEMPE_FIVE.md",
+          "sha256": "8f331482b657d20092ac57986c8977bbab2900fa69a4bc4f9a907a6b5ae33126",
+          "locator": "Theorem (Seven boundary edges)."
+        }
+      },
+      {
+        "id": "RULE-COMB-FIVE-MISSED",
+        "premises": [
+          "COMB-FIVE-LOCAL",
+          "COMB-FIVE-SEVEN",
+          "SRC-COMB-KEMPE-FIVE"
+        ],
+        "conclusion": "COMB-FIVE-MISSED",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/KEMPE_FIVE.md",
+          "sha256": "8f331482b657d20092ac57986c8977bbab2900fa69a4bc4f9a907a6b5ae33126",
+          "locator": "Proposition (A missed repair)."
+        }
+      },
+      {
+        "id": "RULE-COMB-FIVE-TARGETS",
+        "premises": [
+          "SRC-COMB-PARITY-DUAL",
+          "SRC-COMB-KEMPE-FIVE"
+        ],
+        "conclusion": "COMB-FIVE-TARGETS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/KEMPE_FIVE.md",
+          "sha256": "8f331482b657d20092ac57986c8977bbab2900fa69a4bc4f9a907a6b5ae33126",
+          "locator": "Proposition (Different targets)."
+        }
+      },
+      {
+        "id": "RULE-COMB-FIVE-CENSUS",
+        "premises": [
+          "SRC-COMB-PARITY-DUAL",
+          "SRC-COMB-KEMPE-CENSUS"
+        ],
+        "conclusion": "COMB-FIVE-CENSUS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/KEMPE_FIVE.md",
+          "sha256": "8f331482b657d20092ac57986c8977bbab2900fa69a4bc4f9a907a6b5ae33126",
+          "locator": "Proposition (Census through order 24)."
         }
       },
       {
@@ -844857,7 +845112,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_PARITY.md",
-          "sha256": "af019dd7956a3b8dfc8857c6d8a0754d8aacefbf10daa90d9f66365b5cdeacd0",
+          "sha256": "c4528a80ae00ed6864a71f74b6da2701ff3166740f352d231d1930846148b39d",
           "locator": "What would finish a direct proof"
         }
       },
@@ -1019950,10 +1020205,68 @@
                 "COMB-KEMPE-SPAN",
                 "COMB-KEMPE-PROTECTION"
               ]
+            },
+            {
+              "path": "combinatorics/KEMPE_FIVE.md",
+              "locator": "Single-cycle repairs at degree five",
+              "role": "context",
+              "nodes": [
+                "COMB-FIVE-LOCAL",
+                "COMB-FIVE-SEVEN"
+              ]
             }
           ],
           "verification": "source_read",
           "verification_basis": "Read the trapped-class statements, vertex lists, family, disk lift and contact proof. The data checks and the proof for arbitrary sums of cuts are given locally. The stronger connectivity conclusions are not used."
+        },
+        {
+          "id": "REF-COMB-KEMPE-PLANTRI",
+          "title": "Guide to using plantri (version 5.8)",
+          "title_status": "source_title",
+          "citation": "Gunnar Brinkmann, Brendan McKay and Heidi Van den Camp, plantri 5.8, options -c5 and -a.",
+          "identifiers": {},
+          "urls": [
+            "https://users.cecs.anu.edu.au/~bdm/plantri/",
+            "https://users.cecs.anu.edu.au/~bdm/plantri/plantri-guide.txt"
+          ],
+          "local_sources": [],
+          "resource_type": "software",
+          "uses": [
+            {
+              "path": "combinatorics/KEMPE_FIVE.md",
+              "locator": "Finite census",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-FIVE-CENSUS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the generator description, 5-connected triangulation option and ASCII format. The numerical claim is restricted to the generated inputs. The checker filters pentagons and tests the cuts."
+        },
+        {
+          "id": "REF-COMB-KEMPE-DIAMOND",
+          "title": "On the Four Color Problem",
+          "title_status": "source_title",
+          "citation": "Daniel I. A. Cohen and Victor S. Miller, Actes du 16e Séminaire Lotharingien, 1987, pp. 33–34, Birkhoff diamond.",
+          "identifiers": {},
+          "urls": [
+            "https://www.mat.univie.ac.at/~slc/opapers/sc16cohmill1.pdf#page=29"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "combinatorics/KEMPE_FIVE.md",
+              "locator": "The degrees of the five neighbours",
+              "role": "context",
+              "nodes": [
+                "COMB-FIVE-LOCAL"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the six-ring elimination for the diamond. The single connected difference is proved here."
         },
         {
           "id": "REF-COMB-KEMPE-INPUTS",
@@ -1427564,7 +1427877,7 @@
         },
         {
           "path": "combinatorics/KEMPE_PARITY.md",
-          "sha256": "af019dd7956a3b8dfc8857c6d8a0754d8aacefbf10daa90d9f66365b5cdeacd0",
+          "sha256": "c4528a80ae00ed6864a71f74b6da2701ff3166740f352d231d1930846148b39d",
           "role": "evidence",
           "claims": [
             "COMB-PARITY-MARKED",
@@ -1427584,7 +1427897,10 @@
             "COMB-PARITY-EXCHANGE",
             "COMB-PARITY-BOTH",
             "SRC-COMB-KEMPE-SEPARATORS",
-            "COMB-REPAIR-CHAINS"
+            "COMB-REPAIR-CHAINS",
+            "COMB-FIVE-LOCAL",
+            "COMB-FIVE-SEVEN",
+            "COMB-FIVE-CENSUS"
           ],
           "gaps": [
             "GAP-COMB-KEMPE-TRIPLE",
@@ -1427929,6 +1428245,106 @@
               "title": "Proposition (Five spheres).",
               "nodes": [
                 "COMB-PAIRING-ICOSAHEDRON"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_kempe_five.py",
+          "sha256": "e0aefe65528240fd53da4c436f54281c643eb0070f45d643eb9b0163a0d61d58",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-COMB-KEMPE-FIVE"
+          ],
+          "gaps": [],
+          "explanation": "Check the second ring through length seven, the marked diamond, the hexagon moves and closures, the five finite connectivity windows, the missed repair on the subdivided icosahedron and the two simultaneous-target constraints.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/replay/check_kempe_five.cpp",
+          "sha256": "bd2638100825514ef236b292516b1eb6de899826f473dfbdab07051714ea5ba1",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-COMB-KEMPE-CENSUS"
+          ],
+          "gaps": [],
+          "explanation": "Filter 5-connected triangulations in ASCII format, enumerate proper deletion and full colourings up to palette symmetry and require three different cut witnesses per failing bit and one common target for each double failure.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/KEMPE_FIVE.md",
+          "sha256": "8f331482b657d20092ac57986c8977bbab2900fa69a4bc4f9a907a6b5ae33126",
+          "role": "evidence",
+          "claims": [
+            "COMB-FIVE-LOCAL",
+            "COMB-FIVE-SEVEN",
+            "COMB-FIVE-MISSED",
+            "COMB-FIVE-TARGETS",
+            "COMB-FIVE-CENSUS"
+          ],
+          "dependencies": [
+            "SRC-COMB-PARITY-DUAL",
+            "COMB-KEMPE-INTERVALS",
+            "SRC-COMB-KEMPE-SEPARATORS",
+            "SRC-COMB-KEMPE-FIVE",
+            "SRC-COMB-KEMPE-CENSUS",
+            "COMB-PARITY-REPAIR"
+          ],
+          "gaps": [
+            "GAP-COMB-PARITY-FIVE"
+          ],
+          "explanation": "Sufficient conditions of unbounded order for marked alternating repairs, an explicit missed repair, constraints on common targets and a finite census. The universal claim remains open.",
+          "statements": [
+            {
+              "locator": "Theorem (A local degree condition).",
+              "kind": "theorem",
+              "line": 106,
+              "title": "Theorem (A local degree condition).",
+              "nodes": [
+                "COMB-FIVE-LOCAL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Seven boundary edges).",
+              "kind": "theorem",
+              "line": 205,
+              "title": "Theorem (Seven boundary edges).",
+              "nodes": [
+                "COMB-FIVE-SEVEN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (A missed repair).",
+              "kind": "proposition",
+              "line": 334,
+              "title": "Proposition (A missed repair).",
+              "nodes": [
+                "COMB-FIVE-MISSED"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Different targets).",
+              "kind": "proposition",
+              "line": 379,
+              "title": "Proposition (Different targets).",
+              "nodes": [
+                "COMB-FIVE-TARGETS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Census through order 24).",
+              "kind": "proposition",
+              "line": 410,
+              "title": "Proposition (Census through order 24).",
+              "nodes": [
+                "COMB-FIVE-CENSUS"
               ],
               "mapping_kind": "exact-statement"
             }

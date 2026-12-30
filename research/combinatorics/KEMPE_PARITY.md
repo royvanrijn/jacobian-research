@@ -342,7 +342,10 @@ equal-bit spokes. This allows a choice of bit and edge. It requires
 no prescribed turn. A proof would complete the induction and give the
 class on a degree-five deletion by restriction as above. The
 counterexamples have separating quadrilaterals. They do not decide
-this question. Even a method that first changes the deletion colouring
+this question. The [degree-five argument](KEMPE_FIVE.md) proves it
+for particular neighbourhoods and for deletions built with boundary
+length at most seven. Its separate census reaches order 24.
+Even a method that first changes the deletion colouring
 could suffice for the original induction.
 
 One possible shortcut would invoke normality of the cut polytope or
