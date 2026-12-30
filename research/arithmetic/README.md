@@ -3222,6 +3222,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | An exact finite test for the Rado graph on all transposition primes | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
 | The necessary and sufficient conditions at odd semistable conductor | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
 | Positive lower density by height for the full Selmer graph | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
+| Every countable binary matrix on four-prime twists by height | Internal result | proved | [Source](HECKE_FOUR_HEIGHT.md) |
+| Opposite first pairings on a curve and its −7 twist | Internal result | proved | [Source](HECKE_FOUR_HEIGHT.md) |
+| Every countable graph in four-prime twists of a positive proportion of elliptic curves | Internal result | proved | [Source](HECKE_FOUR_HEIGHT.md) |
+| Central valuations for the four-prime matrices and graphs under strong BSD | Internal result | conditional | [Source](HECKE_FOUR_HEIGHT.md) |
 | One finite layer detects zero μ and bounded λ for the classical two-primary Selmer group | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
 | A residual criterion for μ-vanishing for each sign of odd quadratic twist | Internal result | proved | [Source](HECKE_RADO_FAMILY.md) |
 | Odd Selmer parity and a cubic criterion for the first cyclotomic layer | Internal result | proved | [Source](HECKE_GREENBERG_HEIGHT.md) |
@@ -3885,7 +3889,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Optimal number of pair-direction counts modulo 11 and 121 | Internal result | proved | [Source](LEHMER_FIVE_SQUARES.md) |
 | Conditional variation of the five-square test at every fixed depth | Internal result | proved | [Source](LEHMER_FIVE_SQUARES.md) |
 
-**Computed obligations:** 437 unresolved; 108 resolved within their exact scope.
+**Computed obligations:** 438 unresolved; 108 resolved within their exact scope.
 
 
 Scope limits:
@@ -4231,6 +4235,7 @@ Scope limits:
 - For a fixed nonedge a,b in P₁ at 431, including 13,137, let p in P₁ and q in P₃ run over [X,2X] with pq the only edge on the four vertices. The proportions stopping at one, stopping at two and surviving both tend unconditionally to 1/2, 1/4 and 1/4. The quarter law for Sha[2∞] ≅ (Z/4)² also holds by row outside O_δ(X^δ) moving p for every fixed 0<δ<1.
 - With four transposition factors at 431 and an old nonedge a,b, the second stopping event and survival past it each have relative upper density at least 1/64 except possibly at one third vertex per first type. At least two of 73,181,193 work for 13,137. The individual spin formula gives density 1/4 at r=2 under the short character sum conjecture, including for 181. Unconditional infinitude there remains open.
 - At 431, for the nonedge 13,137 and any other nonedge in P₁, one infinite sequence supports every finite second-pairing word with a shared varying prime. Two increasing sequences realize any countable binary matrix. A stop gives rank zero and two-primary group (ℤ/4)². Survival allows a zero coefficient. Near-uniform absolute frequencies hold along common subsequences on a selected sequence. The base −91 gives every countable graph on one sequence.
+- The four-prime second pairing encodes all countable binary matrices throughout the height construction. Selecting between each base and its −7 twist also gives every countable graph on one sequence for a positive lower proportion by height. Only the normalized central valuations use a general BSD input. A zero bit allows a zero central value.
 - For every finite real polynomial certificate in Wang v2 Proposition 7.1, the integrated cost on a concentric copy of scale t is 42t^9. The loss on E star is at least 6π/715, and at least (6π/715)(12/17)^(9/2) survives removing all dominant shapes and their reflections. These are method bounds. Internal written argument using six-slot symmetry and an explicit spherical integral. No optimality claim, independent review or formal verification.
 
 Tracked obligations (computed states):
@@ -4407,6 +4412,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [For each fixed finite graph on primes 13 modulo 3448, is there a bound depending only on those primes for the number of admissible three-cycle factors of one common m realizing every assignment of positive heights on the nonedges in (4), with d_ij=1?](HECKE_RADO_COLOURS.md) — GAP-ARITH-HECKE-RADO-COMMON-BUDGET
 - **mathematical / open:** [Can every finite symmetric array of nonnegative off-diagonal integers k_ij occur with normalized valuation 2k_ij at all bare pair twists D=p_i p_j, using distinct primes 13 modulo 3448 and no auxiliary factors?](HECKE_RADO_COLOURS.md) — GAP-ARITH-HECKE-RADO-PRIME-COLOURS
 - **mathematical / open:** [Can the full central-value Rado graph on all transposition primes be proved for a positive lower proportion of rational elliptic curves by naive height without assuming a general rank-zero two-part formula?](HECKE_RADO_FAMILY.md) — GAP-ARITH-HECKE-RADO-HEIGHT-VALUES
+- **mathematical / open:** [Can the four-prime matrix and graph constructions give normalized central valuations 4 versus at least 6 for a positive lower proportion of rational elliptic curves by height without general BSD?](HECKE_FOUR_HEIGHT.md) — GAP-ARITH-HECKE-FOUR-HEIGHT-VALUES
 - **verification / open:** [Independently review the strict lower lifts in (1), Morgan’s support at height one, and the finite averaging argument, including orthogonal lifts in (3) and the projection of each Fourier character for a list of curves with prescribed nonzero histories. No independent or external review is recorded.](HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md) — VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS
 - **verification / open:** [Independently audit the cyclic cubic proof, especially the ray quotient, conditional translation on successive radicals, change of marking, strict self-comparison and bounded losses at the three-prime block.](HECKE_CYCLIC_CUBIC_SELMER.md) — VERIFY-ARITH-HECKE-CYCLIC-TWO-POWER-NEAR-COMPANIONS
 - **verification / open:** [Independently audit the reciprocal arrays, bounded losses through the auxiliary prime pool, adjoint identity, constrained completions, extra radical spaces and final matrix rank argument.](HECKE_REDUCIBLE_HIGHER_SELMER.md) — VERIFY-ARITH-HECKE-REDUCIBLE-SELMER

@@ -171192,7 +171192,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_RADO_FAMILY.md",
-              "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
+              "sha256": "5bfe3b4b6e50b62d67b328fb4dd389e0b81e190ead26847a43c77ffa0c3851eb",
               "locator": "Theorem (A finite criterion, including additive reduction)."
             },
             {
@@ -171221,7 +171221,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_RADO_FAMILY.md",
-              "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
+              "sha256": "5bfe3b4b6e50b62d67b328fb4dd389e0b81e190ead26847a43c77ffa0c3851eb",
               "locator": "Corollary (Odd semistable conductor)."
             }
           ]
@@ -171245,8 +171245,114 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_RADO_FAMILY.md",
-              "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
+              "sha256": "5bfe3b4b6e50b62d67b328fb4dd389e0b81e190ead26847a43c77ffa0c3851eb",
               "locator": "Theorem (A family of base curves)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-FOUR-HEIGHT-MATRICES",
+          "title": "Every countable binary matrix on four-prime twists by height",
+          "state": "proved",
+          "scope": "For every output E of the height construction and also its −7 twist, any good transposition nonedge a,b outside 3,5,7 with a,b ≡ 1 mod 8 supports every countable binary matrix. Disjoint increasing prime sequences give twists abpᵢqⱼ with the fixed marked two-Selmer plane, zero first form and prescribed second bits. All four factors are good transpositions congruent to 1 mod 8. This holds for a positive lower proportion of all rational elliptic curves.",
+          "canonical_source": "arithmetic/HECKE_FOUR_HEIGHT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The two types differ by the base bit. The switched lines at 3 and 5 are preserved and the comparison fields split there. Relative words and finite deletion suffice. No assumption on individual prime densities or central values.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FOUR_HEIGHT.md",
+              "sha256": "91ffe1bc8505ad10fc4064b2bad379bc2d53bb86c10768f2d650e40d452aad06",
+              "locator": "Theorem 1, rectangular assertion, Sections 1–3 including (1)–(5) and finite deletion"
+            },
+            {
+              "path": "arithmetic/HECKE_SHA_PROGRAMMING.md",
+              "sha256": "845196116ed6ba17b8e7322ef4e35f54fb7743ae5cf14ffadf5e252720a05629",
+              "locator": "Sections 1–2 and 5, lifting rule, local comparison (5)–(6), commutators and isogeny (9)"
+            },
+            {
+              "path": "arithmetic/HECKE_FIXED_FOUR.md",
+              "sha256": "a6700aab60a1042daac7a3a374223eb8d749c47350a1fd9f4859478c0069f4a0",
+              "locator": "Sections 2–4 and 7, comparison and star proof adapted to the height family"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-FOUR-OPPOSITE-BASES",
+          "title": "Opposite first pairings on a curve and its −7 twist",
+          "state": "proved",
+          "scope": "For each output E of the height construction and fixed good transposition a ≡ 1 mod 8 outside 3,5,7, the common nonedges b ≡ 1 mod 840a with transposition Frobenius have positive prime density. Exactly half have opposite first pairings on E^(ab) and E^(−7ab) in relative natural density.",
+          "canonical_source": "arithmetic/HECKE_FOUR_HEIGHT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The sum is nonzero exactly when a lift on the restriction of scalars has nonzero diagonal localization at the split prime b. Inertia at 7 toggles that value by a commutator. No individual first-bit law is inferred.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FOUR_HEIGHT.md",
+              "sha256": "91ffe1bc8505ad10fc4064b2bad379bc2d53bb86c10768f2d650e40d452aad06",
+              "locator": "Section 4, Lemma 2, both directions of the lift test and (6)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-FOUR-HEIGHT-GRAPHS",
+          "title": "Every countable graph in four-prime twists of a positive proportion of elliptic curves",
+          "state": "proved",
+          "scope": "For a positive lower proportion by naive height of all elliptic curves over Q, two fixed primes and a fixed marked Selmer plane work for every countable simple graph. One increasing sequence gives twists abpᵢpⱼ, i<j, with zero first form and second bit equal to adjacency. All four factors are distinct good transpositions congruent to 1 mod 8. A one gives rank zero and Sha[2∞] ≅ (ℤ/4)². A zero gives two independent lifts to eight-Selmer.",
+          "canonical_source": "arithmetic/HECKE_FOUR_HEIGHT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Selecting E or its −7 twist is injective by reduction at 7 and multiplies height by at most 7⁶. The liminf count over X^(5/6) is at least C_F/(2·105⁵). No BSD input. The zero base bit is obtained after selection.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FOUR_HEIGHT.md",
+              "sha256": "91ffe1bc8505ad10fc4064b2bad379bc2d53bb86c10768f2d650e40d452aad06",
+              "locator": "Theorem 1, single sequence in Section 3 and completion in Section 4"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-FOUR-HEIGHT-VALUES",
+          "title": "Central valuations for the four-prime matrices and graphs under strong BSD",
+          "state": "proved",
+          "scope": "Under December strong elliptic BSD, each prescribed second bit on the height families is one exactly at normalized central valuation 4 and zero exactly at valuation at least 6, including infinity. Use all finite factors, the entire minimal real period, torsion squared and every Tamagawa number.",
+          "canonical_source": "arithmetic/HECKE_FOUR_HEIGHT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Uses Theorem 1.1 at rank zero and rank equality for vanishing. Sutherland reports eight successful StrongBSD checks with two author patches. No local formal replay or formal verification of this application.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FOUR_HEIGHT.md",
+              "sha256": "91ffe1bc8505ad10fc4064b2bad379bc2d53bb86c10768f2d650e40d452aad06",
+              "locator": "Section 5, Corollary 3 and the length identity"
             }
           ]
         },
@@ -171269,7 +171375,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_RADO_FAMILY.md",
-              "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
+              "sha256": "5bfe3b4b6e50b62d67b328fb4dd389e0b81e190ead26847a43c77ffa0c3851eb",
               "locator": "Theorem (One layer for the classical Iwasawa invariants)."
             },
             {
@@ -171298,7 +171404,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_RADO_FAMILY.md",
-              "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
+              "sha256": "5bfe3b4b6e50b62d67b328fb4dd389e0b81e190ead26847a43c77ffa0c3851eb",
               "locator": "Theorem (Residual criterion for each sign)."
             }
           ]
@@ -171854,7 +171960,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_RADO_FAMILY.md",
-              "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
+              "sha256": "5bfe3b4b6e50b62d67b328fb4dd389e0b81e190ead26847a43c77ffa0c3851eb",
               "locator": "Corollary (Six classical Selmer families)."
             }
           ]
@@ -171878,7 +171984,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_RADO_FAMILY.md",
-              "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
+              "sha256": "5bfe3b4b6e50b62d67b328fb4dd389e0b81e190ead26847a43c77ffa0c3851eb",
               "locator": "Theorem (Finite ordinary criterion)."
             },
             {
@@ -171909,7 +172015,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_RADO_FAMILY.md",
-              "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
+              "sha256": "5bfe3b4b6e50b62d67b328fb4dd389e0b81e190ead26847a43c77ffa0c3851eb",
               "locator": "Proposition (Quartic layer certificates)."
             }
           ]
@@ -172031,7 +172137,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_RADO_FAMILY.md",
-              "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
+              "sha256": "5bfe3b4b6e50b62d67b328fb4dd389e0b81e190ead26847a43c77ffa0c3851eb",
               "locator": "Corollary (A central-value family)."
             },
             {
@@ -172060,7 +172166,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_RADO_FAMILY.md",
-              "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
+              "sha256": "5bfe3b4b6e50b62d67b328fb4dd389e0b81e190ead26847a43c77ffa0c3851eb",
               "locator": "Corollary (Prescribed weights)."
             }
           ]
@@ -172069,7 +172175,7 @@
           "id": "ARITH-HECKE-RADO-FAMILY-HEIGHT-BSD",
           "title": "Conditional positive lower density by height for the central-value graph",
           "state": "proved",
-          "scope": "Under the corank-zero exact BSD input the height family gives the full transposition graph by normalized unit central values, the matching law and countable squarefree weights.",
+          "scope": "Under either the corank-zero exact BSD input or December strong elliptic BSD, the height family gives the full transposition graph by normalized unit central values, the matching law and countable squarefree weights.",
           "canonical_source": "arithmetic/HECKE_RADO_FAMILY.md",
           "checker": null,
           "artifact_hash": null,
@@ -172079,13 +172185,18 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Only the zero-corank case at two is needed for finite Selmer. Nonvanishing implies finiteness by Kato. The leading-term input retains its conditional status.",
+          "verification_note": "The low-corank route uses Kato for nonvanishing implying finiteness. The December route gives the length identity directly. Both leading-term inputs retain conditional status.",
           "dependency_coverage": "partial",
           "sources": [
             {
               "path": "arithmetic/HECKE_RADO_FAMILY.md",
-              "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
+              "sha256": "5bfe3b4b6e50b62d67b328fb4dd389e0b81e190ead26847a43c77ffa0c3851eb",
               "locator": "Corollary (Conditional transfer by height)."
+            },
+            {
+              "path": "arithmetic/HECKE_FOUR_HEIGHT.md",
+              "sha256": "91ffe1bc8505ad10fc4064b2bad379bc2d53bb86c10768f2d650e40d452aad06",
+              "locator": "Section 5, rank-zero normalization and the unit and length tests"
             }
           ]
         },
@@ -192094,6 +192205,12 @@
           "source": "arithmetic/HECKE_RADO_FAMILY.md"
         },
         {
+          "node": "GAP-ARITH-HECKE-FOUR-HEIGHT-VALUES",
+          "kind": "mathematical",
+          "question": "Can the four-prime matrix and graph constructions give normalized central valuations 4 versus at least 6 for a positive lower proportion of rational elliptic curves by height without general BSD?",
+          "source": "arithmetic/HECKE_FOUR_HEIGHT.md"
+        },
+        {
           "node": "VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS",
           "kind": "verification",
           "question": "Independently review the strict lower lifts in (1), Morgan’s support at height one, and the finite averaging argument, including orthogonal lifts in (3) and the projection of each Fourier character for a list of curves with prescribed nonzero histories. No independent or external review is recorded.",
@@ -193570,6 +193687,7 @@
         "For a fixed nonedge a,b in P₁ at 431, including 13,137, let p in P₁ and q in P₃ run over [X,2X] with pq the only edge on the four vertices. The proportions stopping at one, stopping at two and surviving both tend unconditionally to 1/2, 1/4 and 1/4. The quarter law for Sha[2∞] ≅ (Z/4)² also holds by row outside O_δ(X^δ) moving p for every fixed 0<δ<1.",
         "With four transposition factors at 431 and an old nonedge a,b, the second stopping event and survival past it each have relative upper density at least 1/64 except possibly at one third vertex per first type. At least two of 73,181,193 work for 13,137. The individual spin formula gives density 1/4 at r=2 under the short character sum conjecture, including for 181. Unconditional infinitude there remains open.",
         "At 431, for the nonedge 13,137 and any other nonedge in P₁, one infinite sequence supports every finite second-pairing word with a shared varying prime. Two increasing sequences realize any countable binary matrix. A stop gives rank zero and two-primary group (ℤ/4)². Survival allows a zero coefficient. Near-uniform absolute frequencies hold along common subsequences on a selected sequence. The base −91 gives every countable graph on one sequence.",
+        "The four-prime second pairing encodes all countable binary matrices throughout the height construction. Selecting between each base and its −7 twist also gives every countable graph on one sequence for a positive lower proportion by height. Only the normalized central valuations use a general BSD input. A zero bit allows a zero central value.",
         "For every finite real polynomial certificate in Wang v2 Proposition 7.1, the integrated cost on a concentric copy of scale t is 42t^9. The loss on E star is at least 6π/715, and at least (6π/715)(12/17)^(9/2) survives removing all dominant shapes and their reflections. These are method bounds. Internal written argument using six-slot symmetry and an explicit spherical integral. No optimality claim, independent review or formal verification."
       ],
       "gap_ids": [
@@ -193917,6 +194035,7 @@
         "GAP-ARITH-HECKE-RADO-PRIME-ROWS",
         "GAP-ARITH-HECKE-RADO-COMMON-BUDGET",
         "GAP-ARITH-HECKE-RADO-HEIGHT-VALUES",
+        "GAP-ARITH-HECKE-FOUR-HEIGHT-VALUES",
         "GAP-ARITH-HECKE-CENTRAL-VALUATION-SUM",
         "GAP-ARITH-HECKE-HIGHER-SELMER-DETECTS-TORSION",
         "VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS",
@@ -546460,7 +546579,7 @@
       {
         "id": "EXT-HECKE-RADO-PATERSON-CORESTRICTION",
         "title": "Corestriction Selmer average in a large family",
-        "scope": "Paterson v1, Proposition 2.9 and Corollary 5.14. For a fixed multiquadratic field, the Selmer group with local intersections of twist Kummer images has mean size minus one equal to twice the product of the local masses in the stated large family height limit.",
+        "scope": "Paterson v1, Propositions 2.9 and 2.13 and Corollary 5.14. For a fixed multiquadratic field, the Selmer group with local intersections of twist Kummer images has mean size minus one equal to twice the product of the local masses in the stated large family height limit.",
         "topic": "arithmetic",
         "kind": "source",
         "status": "proved",
@@ -546469,7 +546588,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_RADO_FAMILY.md",
-            "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
+            "sha256": "5bfe3b4b6e50b62d67b328fb4dd389e0b81e190ead26847a43c77ffa0c3851eb",
             "locator": "Positive lower density by height, K = Q(√−3,√5)"
           }
         ],
@@ -546487,7 +546606,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_RADO_FAMILY.md",
-            "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
+            "sha256": "5bfe3b4b6e50b62d67b328fb4dd389e0b81e190ead26847a43c77ffa0c3851eb",
             "locator": "Positive lower density by height, C_F and the squarefree tail"
           }
         ],
@@ -546533,7 +546652,7 @@
           },
           {
             "path": "arithmetic/HECKE_RADO_FAMILY.md",
-            "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
+            "sha256": "5bfe3b4b6e50b62d67b328fb4dd389e0b81e190ead26847a43c77ffa0c3851eb",
             "locator": "The finite test and the tower, division points over the maximal unramified extension"
           }
         ],
@@ -546716,7 +546835,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_RADO_FAMILY.md",
-            "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
+            "sha256": "5bfe3b4b6e50b62d67b328fb4dd389e0b81e190ead26847a43c77ffa0c3851eb",
             "locator": "Open question (Frequency of the algebraic test)."
           },
           {
@@ -546742,11 +546861,32 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_RADO_FAMILY.md",
-            "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
+            "sha256": "5bfe3b4b6e50b62d67b328fb4dd389e0b81e190ead26847a43c77ffa0c3851eb",
             "locator": "Open question (Unconditional central values by height)."
           }
         ],
         "next_action": "Control the joint frequency of strict vanishing and the finite ordinary comparison in the auxiliary semistable family, or supply an independent valuation theorem. The fixed-twist density does not give a height estimate."
+      },
+      {
+        "id": "GAP-ARITH-HECKE-FOUR-HEIGHT-VALUES",
+        "title": "Four-prime valuations by height without general BSD",
+        "scope": "Can the four-prime matrix and graph constructions give normalized central valuations 4 versus at least 6 for a positive lower proportion of rational elliptic curves by height without general BSD?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "mathematical_obligation",
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_FOUR_HEIGHT.md",
+            "sha256": "91ffe1bc8505ad10fc4064b2bad379bc2d53bb86c10768f2d650e40d452aad06",
+            "locator": "Open question (Four-prime central values without general BSD)."
+          }
+        ],
+        "next_action": "Obtain a two-part comparison on a positive proportion of the selected bases and their required twists, or prove the two thresholds directly. A unit test alone does not distinguish them."
       },
       {
         "id": "EXT-HECKE-NEAR-COMPANION-SUFFICIENCY",
@@ -858849,7 +858989,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_RADO_FAMILY.md",
-          "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
+          "sha256": "5bfe3b4b6e50b62d67b328fb4dd389e0b81e190ead26847a43c77ffa0c3851eb",
           "locator": "Theorem (A finite criterion, including additive reduction)."
         }
       },
@@ -858865,7 +859005,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_RADO_FAMILY.md",
-          "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
+          "sha256": "5bfe3b4b6e50b62d67b328fb4dd389e0b81e190ead26847a43c77ffa0c3851eb",
           "locator": "Corollary (Odd semistable conductor)."
         }
       },
@@ -858883,7 +859023,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_RADO_FAMILY.md",
-          "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
+          "sha256": "5bfe3b4b6e50b62d67b328fb4dd389e0b81e190ead26847a43c77ffa0c3851eb",
           "locator": "Theorem (A family of base curves)."
         }
       },
@@ -858898,7 +859038,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_RADO_FAMILY.md",
-          "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
+          "sha256": "5bfe3b4b6e50b62d67b328fb4dd389e0b81e190ead26847a43c77ffa0c3851eb",
           "locator": "Theorem (One layer for the classical Iwasawa invariants)."
         }
       },
@@ -858913,7 +859053,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_RADO_FAMILY.md",
-          "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
+          "sha256": "5bfe3b4b6e50b62d67b328fb4dd389e0b81e190ead26847a43c77ffa0c3851eb",
           "locator": "Theorem (Residual criterion for each sign)."
         }
       },
@@ -859088,7 +859228,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_RADO_FAMILY.md",
-          "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
+          "sha256": "5bfe3b4b6e50b62d67b328fb4dd389e0b81e190ead26847a43c77ffa0c3851eb",
           "locator": "Corollary (Six classical Selmer families)."
         }
       },
@@ -859108,7 +859248,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_RADO_FAMILY.md",
-          "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
+          "sha256": "5bfe3b4b6e50b62d67b328fb4dd389e0b81e190ead26847a43c77ffa0c3851eb",
           "locator": "Theorem (Finite ordinary criterion)."
         }
       },
@@ -859124,7 +859264,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_RADO_FAMILY.md",
-          "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
+          "sha256": "5bfe3b4b6e50b62d67b328fb4dd389e0b81e190ead26847a43c77ffa0c3851eb",
           "locator": "Proposition (Quartic layer certificates)."
         }
       },
@@ -859208,7 +859348,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_RADO_FAMILY.md",
-          "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
+          "sha256": "5bfe3b4b6e50b62d67b328fb4dd389e0b81e190ead26847a43c77ffa0c3851eb",
           "locator": "Corollary (A central-value family)."
         }
       },
@@ -859224,7 +859364,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_RADO_FAMILY.md",
-          "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
+          "sha256": "5bfe3b4b6e50b62d67b328fb4dd389e0b81e190ead26847a43c77ffa0c3851eb",
           "locator": "Corollary (Prescribed weights)."
         }
       },
@@ -859243,9 +859383,111 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_RADO_FAMILY.md",
-          "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
+          "sha256": "5bfe3b4b6e50b62d67b328fb4dd389e0b81e190ead26847a43c77ffa0c3851eb",
           "locator": "Corollary (Conditional transfer by height)."
         }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-FOUR-HEIGHT-MATRICES",
+        "premises": [
+          "ARITH-HECKE-RADO-FAMILY-HEIGHT",
+          "ARITH-HECKE-RADO-FAMILY-TYPES",
+          "EXT-HECKE-RADO-UNCHANGED-PLACES",
+          "EXT-HECKE-SHA-TWIST-LINES",
+          "EXT-HECKE-ISOTROPIC-SWITCH",
+          "EXT-HECKE-CT-SUM-INTERSECTION",
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "EXT-HECKE-ELLIPTIC-ALTERNATION",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "SRC-HECKE-SEL-TRIPLE-COMMUTATOR"
+        ],
+        "conclusion": "ARITH-HECKE-FOUR-HEIGHT-MATRICES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_FOUR_HEIGHT.md",
+          "sha256": "91ffe1bc8505ad10fc4064b2bad379bc2d53bb86c10768f2d650e40d452aad06",
+          "locator": "Theorem 1, rectangular assertion, Sections 1–3 including (1)–(5) and finite deletion"
+        },
+        "assessment": "The pinned cochain and isogeny arguments apply on the fixed plane and on each restriction. The proof checks the local hypotheses afresh. No coefficient or level-431 arithmetic enters."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-FOUR-OPPOSITE-BASES",
+        "premises": [
+          "ARITH-HECKE-RADO-FAMILY-HEIGHT",
+          "ARITH-HECKE-RADO-FAMILY-TYPES",
+          "EXT-HECKE-RADO-UNCHANGED-PLACES",
+          "EXT-HECKE-SHA-TWIST-LINES",
+          "EXT-HECKE-ISOTROPIC-SWITCH",
+          "EXT-HECKE-CT-SUM-INTERSECTION",
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "EXT-HECKE-ELLIPTIC-ALTERNATION",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-FOUR-OPPOSITE-BASES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_FOUR_HEIGHT.md",
+          "sha256": "91ffe1bc8505ad10fc4064b2bad379bc2d53bb86c10768f2d650e40d452aad06",
+          "locator": "Section 4, Lemma 2, both directions of the lift test and (6)"
+        },
+        "assessment": "The sum and intersection sequence gives a lift of the common singleton class. A nonzero diagonal at b prevents lifting on the new plane, and the zero diagonal permits it."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-FOUR-HEIGHT-GRAPHS",
+        "premises": [
+          "ARITH-HECKE-FOUR-HEIGHT-MATRICES",
+          "ARITH-HECKE-FOUR-OPPOSITE-BASES",
+          "ARITH-HECKE-RADO-FAMILY-HEIGHT",
+          "EXT-HECKE-FOUR-SELMER-RADICAL"
+        ],
+        "conclusion": "ARITH-HECKE-FOUR-HEIGHT-GRAPHS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_FOUR_HEIGHT.md",
+          "sha256": "91ffe1bc8505ad10fc4064b2bad379bc2d53bb86c10768f2d650e40d452aad06",
+          "locator": "Theorem 1, single sequence in Section 3 and completion in Section 4"
+        },
+        "assessment": "When the base bit is zero the two sets of primes coincide. Apply the finite extension property proved for the rectangular construction and count the chosen bases."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-FOUR-HEIGHT-VALUES",
+        "premises": [
+          "ARITH-HECKE-FOUR-HEIGHT-GRAPHS",
+          "ARITH-HECKE-FOUR-HEIGHT-MATRICES",
+          "EXT-ARITH-OPENAI-STRONG-ELLIPTIC-BSD",
+          "EXT-HECKE-FOUR-SELMER-RADICAL"
+        ],
+        "conclusion": "ARITH-HECKE-FOUR-HEIGHT-VALUES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_FOUR_HEIGHT.md",
+          "sha256": "91ffe1bc8505ad10fc4064b2bad379bc2d53bb86c10768f2d650e40d452aad06",
+          "locator": "Section 5, Corollary 3 and the length identity"
+        },
+        "assessment": "Use rank equality and finiteness, then apply (1.1) with empty regulator at rank zero."
+      },
+      {
+        "id": "RULE-HECKE-RADO-FAMILY-HEIGHT-VIA-STRONG-BSD",
+        "premises": [
+          "ARITH-HECKE-RADO-FAMILY-HEIGHT",
+          "EXT-ARITH-OPENAI-STRONG-ELLIPTIC-BSD",
+          "ARITH-HECKE-JOINT-PAIRINGS",
+          "ARITH-HECKE-SECOND-PAIRINGS"
+        ],
+        "conclusion": "ARITH-HECKE-RADO-FAMILY-HEIGHT-BSD",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_FOUR_HEIGHT.md",
+          "sha256": "91ffe1bc8505ad10fc4064b2bad379bc2d53bb86c10768f2d650e40d452aad06",
+          "locator": "Section 5, rank-zero normalization and the unit and length tests"
+        },
+        "assessment": "The December theorem supplies (4) for all relevant twists. Apply the matching and weight arguments in the height transfer."
       },
       {
         "id": "RULE-HECKE-COMMON-LIFT-DIFFERENCE",
@@ -917099,6 +917341,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "COMB-UBC-MATCHINGS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_FOUR_HEIGHT.md",
+              "locator": "Sections 2–4, Theorem 3.1 on conjugacy-invariant Frobenius tests",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-FOUR-HEIGHT-MATRICES",
+                "ARITH-HECKE-FOUR-OPPOSITE-BASES"
               ]
             }
           ],
@@ -975651,6 +975902,15 @@
                 "ARITH-HECKE-FOUR-UNIVERSAL",
                 "ARITH-HECKE-FOUR-PAIR-GRAPH"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_FOUR_HEIGHT.md",
+              "locator": "Sections 1, 3 and 4, Lemmas 2.10 and 2.11 on old places and transverse conditions",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-FOUR-HEIGHT-MATRICES",
+                "ARITH-HECKE-FOUR-OPPOSITE-BASES"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1003713,6 +1003973,15 @@
                 "ARITH-UBC-GRAPH-KERNEL",
                 "ARITH-HECKE-SHA-ROW"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_FOUR_HEIGHT.md",
+              "locator": "Section 1, Lemmas 3.7, 5.2, 5.4 and proof of Proposition 5.9 at transpositions",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-FOUR-HEIGHT-MATRICES",
+                "ARITH-HECKE-FOUR-OPPOSITE-BASES"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1005032,6 +1005301,14 @@
                 "ARITH-HECKE-SHA-PROGRAMMING",
                 "ARITH-HECKE-FOUR-SPIN"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_FOUR_HEIGHT.md",
+              "locator": "Section 3, Theorem 1.3 and Example 1.4 on naturality in the sum and difference isogeny",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-FOUR-HEIGHT-MATRICES"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1006025,6 +1006302,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-PAIRING-CODES"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_FOUR_HEIGHT.md",
+              "locator": "Section 2, Proposition 3.3 and (3.5)–(3.6), adapting the proof to zero local inputs at transpositions",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-FOUR-HEIGHT-MATRICES"
               ]
             }
           ],
@@ -1008904,6 +1009189,15 @@
                 "ARITH-HECKE-FOUR-COMPARISON",
                 "ARITH-HECKE-PAIRING-CODES"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_FOUR_HEIGHT.md",
+              "locator": "Sections 2–4, Theorem 4.5, Example 4.6, (8.2)–(8.4) and Theorem 8.4",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-FOUR-HEIGHT-MATRICES",
+                "ARITH-HECKE-FOUR-OPPOSITE-BASES"
+              ]
             }
           ]
         },
@@ -1009565,7 +1009859,8 @@
           },
           "urls": [
             "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026/paper.pdf",
-            "https://raw.githubusercontent.com/openai/math/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026/paper.pdf"
+            "https://raw.githubusercontent.com/openai/math/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026/paper.pdf",
+            "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/ComparatorChallenges/StrongBSD.lean"
           ],
           "local_sources": [
             {
@@ -1009637,6 +1009932,16 @@
               "nodes": [
                 "EXT-ARITH-OPENAI-STRONG-ELLIPTIC-BSD",
                 "ARITH-HECKE-DERIVATIVE-BSD"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_FOUR_HEIGHT.md",
+              "locator": "Section 5, Theorem 1.1 and (1.1) with the full minimal real period",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-OPENAI-STRONG-ELLIPTIC-BSD",
+                "ARITH-HECKE-FOUR-HEIGHT-VALUES",
+                "ARITH-HECKE-RADO-FAMILY-HEIGHT-BSD"
               ]
             }
           ]
@@ -1010176,6 +1010481,31 @@
               "nodes": [
                 "EXT-ARITH-OPENAI-SHA-FINITENESS",
                 "EXT-ARITH-OPENAI-ELLIPTIC-RANK"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-SUTHERLAND-STRONG-BSD-CHECKS",
+          "title": "Verification files for Lean proofs of the Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields and related results",
+          "citation": "Andrew V. Sutherland, MIT, 29 December 2026, StrongBSD challenge and solution exports.",
+          "identifiers": {},
+          "urls": [
+            "https://math.mit.edu/~drew/full-bsd/"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "webpage",
+          "title_status": "source_title",
+          "verification_basis": "The record reports 8 of 8 checks for StrongBSD on commit 0364b3e06d1c with two author patches. The checks concern the formal statement. No local replay or assurance for the new deduction.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_FOUR_HEIGHT.md",
+              "locator": "Section 5, scope of reported checks of StrongBSD",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-FOUR-HEIGHT-VALUES",
+                "EXT-ARITH-OPENAI-STRONG-ELLIPTIC-BSD"
               ]
             }
           ]
@@ -1016791,7 +1017121,7 @@
           "verification": "source_read",
           "resource_type": "paper",
           "title_status": "source_title",
-          "verification_basis": "Inspected Definitions 4.3–6, Theorem 5.11, Proposition 2.9, Lemma 5.13 and Corollary 5.14. Apply the corestriction result for a fixed biquadratic extension and a large family. The constant 1/2 is computed locally in the application.",
+          "verification_basis": "Inspected Definitions 4.3–6, Theorem 5.11, Propositions 2.9 and 2.13, Lemma 5.13 and Corollary 5.14. Apply the corestriction result for a fixed biquadratic extension and a large family. The constant 1/2 is computed locally in the application.",
           "uses": [
             {
               "path": "arithmetic/HECKE_RADO_FAMILY.md",
@@ -1043488,7 +1043818,7 @@
           "proof_sources": [
             {
               "path": "arithmetic/HECKE_RADO_FAMILY.md",
-              "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
+              "sha256": "5bfe3b4b6e50b62d67b328fb4dd389e0b81e190ead26847a43c77ffa0c3851eb",
               "locator": "One layer for the classical Iwasawa invariants and residual descent"
             },
             {
@@ -1395913,7 +1396243,7 @@
         },
         {
           "path": "arithmetic/HECKE_RADO_FAMILY.md",
-          "sha256": "4df68481e879b3dc850f456c170923384b842dd72941abf6488463656d280cb3",
+          "sha256": "5bfe3b4b6e50b62d67b328fb4dd389e0b81e190ead26847a43c77ffa0c3851eb",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-RADO-FAMILY-TYPES",
@@ -1395948,7 +1396278,8 @@
             "EXT-HECKE-SHA-KATO",
             "HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD",
             "EXT-HECKE-ORDINARY-REDUCTION",
-            "CERT-HECKE-GREENBERG-TWO-QUARTIC"
+            "CERT-HECKE-GREENBERG-TWO-QUARTIC",
+            "EXT-ARITH-OPENAI-STRONG-ELLIPTIC-BSD"
           ],
           "gaps": [
             "GAP-ARITH-HECKE-RADO-HEIGHT-VALUES",
@@ -1395959,7 +1396290,7 @@
             {
               "locator": "Theorem (A finite criterion, including additive reduction).",
               "kind": "theorem",
-              "line": 58,
+              "line": 60,
               "title": "Theorem (A finite criterion, including additive reduction).",
               "nodes": [
                 "ARITH-HECKE-RADO-FAMILY-TYPES"
@@ -1395969,7 +1396300,7 @@
             {
               "locator": "Corollary (Odd semistable conductor).",
               "kind": "corollary",
-              "line": 136,
+              "line": 138,
               "title": "Corollary (Odd semistable conductor).",
               "nodes": [
                 "ARITH-HECKE-RADO-FAMILY-SEMISTABLE"
@@ -1395979,7 +1396310,7 @@
             {
               "locator": "Theorem (A family of base curves).",
               "kind": "theorem",
-              "line": 180,
+              "line": 182,
               "title": "Theorem (A family of base curves).",
               "nodes": [
                 "ARITH-HECKE-RADO-FAMILY-HEIGHT"
@@ -1395989,7 +1396320,7 @@
             {
               "locator": "Theorem (One layer for the classical Iwasawa invariants).",
               "kind": "theorem",
-              "line": 322,
+              "line": 324,
               "title": "Theorem (One layer for the classical Iwasawa invariants).",
               "nodes": [
                 "ARITH-HECKE-GREENBERG-TWO"
@@ -1395999,7 +1396330,7 @@
             {
               "locator": "Theorem (Residual criterion for each sign).",
               "kind": "theorem",
-              "line": 472,
+              "line": 474,
               "title": "Theorem (Residual criterion for each sign).",
               "nodes": [
                 "ARITH-HECKE-GREENBERG-TWO-DESCENT"
@@ -1396009,7 +1396340,7 @@
             {
               "locator": "Theorem (Finite ordinary criterion).",
               "kind": "theorem",
-              "line": 556,
+              "line": 558,
               "title": "Theorem (Finite ordinary criterion).",
               "nodes": [
                 "ARITH-HECKE-RADO-FAMILY-ORDINARY"
@@ -1396019,7 +1396350,7 @@
             {
               "locator": "Proposition (Quartic layer certificates).",
               "kind": "proposition",
-              "line": 689,
+              "line": 691,
               "title": "Proposition (Quartic layer certificates).",
               "nodes": [
                 "ARITH-HECKE-RADO-FAMILY-LAYERS"
@@ -1396029,7 +1396360,7 @@
             {
               "locator": "Corollary (Six classical Selmer families).",
               "kind": "corollary",
-              "line": 704,
+              "line": 706,
               "title": "Corollary (Six classical Selmer families).",
               "nodes": [
                 "ARITH-HECKE-GREENBERG-TWO-SIX"
@@ -1396039,7 +1396370,7 @@
             {
               "locator": "Open question (Frequency of the algebraic test).",
               "kind": "open question",
-              "line": 784,
+              "line": 786,
               "title": "Open question (Frequency of the algebraic test).",
               "nodes": [
                 "GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT"
@@ -1396049,7 +1396380,7 @@
             {
               "locator": "Corollary (A central-value family).",
               "kind": "corollary",
-              "line": 795,
+              "line": 797,
               "title": "Corollary (A central-value family).",
               "nodes": [
                 "ARITH-HECKE-RADO-FAMILY-TWIST-DENSITY"
@@ -1396059,7 +1396390,7 @@
             {
               "locator": "Corollary (Prescribed weights).",
               "kind": "corollary",
-              "line": 852,
+              "line": 854,
               "title": "Corollary (Prescribed weights).",
               "nodes": [
                 "ARITH-HECKE-RADO-FAMILY-WEIGHTS"
@@ -1396069,7 +1396400,7 @@
             {
               "locator": "Corollary (Conditional transfer by height).",
               "kind": "corollary",
-              "line": 906,
+              "line": 908,
               "title": "Corollary (Conditional transfer by height).",
               "nodes": [
                 "ARITH-HECKE-RADO-FAMILY-HEIGHT-BSD"
@@ -1396079,7 +1396410,7 @@
             {
               "locator": "Open question (Unconditional central values by height).",
               "kind": "open question",
-              "line": 921,
+              "line": 926,
               "title": "Open question (Unconditional central values by height).",
               "nodes": [
                 "GAP-ARITH-HECKE-RADO-HEIGHT-VALUES"
@@ -1415705,6 +1416036,82 @@
               "title": "Corollary 7 (one sequence for pair readings).",
               "nodes": [
                 "ARITH-HECKE-FOUR-PAIR-GRAPH"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_FOUR_HEIGHT.md",
+          "sha256": "91ffe1bc8505ad10fc4064b2bad379bc2d53bb86c10768f2d650e40d452aad06",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-FOUR-HEIGHT-MATRICES",
+            "ARITH-HECKE-FOUR-OPPOSITE-BASES",
+            "ARITH-HECKE-FOUR-HEIGHT-GRAPHS",
+            "ARITH-HECKE-FOUR-HEIGHT-VALUES",
+            "ARITH-HECKE-RADO-FAMILY-HEIGHT-BSD"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-RADO-FAMILY-HEIGHT",
+            "ARITH-HECKE-RADO-FAMILY-TYPES",
+            "EXT-HECKE-RADO-UNCHANGED-PLACES",
+            "EXT-HECKE-SHA-TWIST-LINES",
+            "EXT-HECKE-ISOTROPIC-SWITCH",
+            "EXT-HECKE-CT-SUM-INTERSECTION",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "EXT-HECKE-ELLIPTIC-ALTERNATION",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "SRC-HECKE-SEL-TRIPLE-COMMUTATOR",
+            "EXT-ARITH-OPENAI-STRONG-ELLIPTIC-BSD",
+            "ARITH-HECKE-JOINT-PAIRINGS",
+            "ARITH-HECKE-SECOND-PAIRINGS"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-FOUR-HEIGHT-VALUES"
+          ],
+          "explanation": "Four-prime second pairings by height, comparison of the two bases at 7, and central valuations with an explicit strong BSD input.",
+          "statements": [
+            {
+              "locator": "Theorem 1 (Matrices and graphs by height).",
+              "kind": "theorem",
+              "line": 15,
+              "title": "Theorem 1 (Matrices and graphs by height).",
+              "nodes": [
+                "ARITH-HECKE-FOUR-HEIGHT-MATRICES",
+                "ARITH-HECKE-FOUR-HEIGHT-GRAPHS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma 2 (Opposite first pairings).",
+              "kind": "lemma",
+              "line": 325,
+              "title": "Lemma 2 (Opposite first pairings).",
+              "nodes": [
+                "ARITH-HECKE-FOUR-OPPOSITE-BASES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary 3 (Using strong elliptic BSD).",
+              "kind": "corollary",
+              "line": 417,
+              "title": "Corollary 3 (Using strong elliptic BSD).",
+              "nodes": [
+                "ARITH-HECKE-FOUR-HEIGHT-VALUES",
+                "ARITH-HECKE-RADO-FAMILY-HEIGHT-BSD"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question (Four-prime central values without general BSD).",
+              "kind": "open question",
+              "line": 461,
+              "title": "Open question (Four-prime central values without general BSD).",
+              "nodes": [
+                "GAP-ARITH-HECKE-FOUR-HEIGHT-VALUES"
               ],
               "mapping_kind": "exact-statement"
             }

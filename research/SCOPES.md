@@ -71573,7 +71573,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 435 open; 106 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 436 open; 106 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -72256,6 +72256,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** With four transposition factors at 431 and an old nonedge a,b, the second stopping event and survival past it each have relative upper density at least 1/64 except possibly at one third vertex per first type. At least two of 73,181,193 work for 13,137. The individual spin formula gives density 1/4 at r=2 under the short character sum conjecture, including for 181. Unconditional infinitude there remains open.
 
 **Authored scope assessment:** At 431, for the nonedge 13,137 and any other nonedge in P₁, one infinite sequence supports every finite second-pairing word with a shared varying prime. Two increasing sequences realize any countable binary matrix. A stop gives rank zero and two-primary group (ℤ/4)². Survival allows a zero coefficient. Near-uniform absolute frequencies hold along common subsequences on a selected sequence. The base −91 gives every countable graph on one sequence.
+
+**Authored scope assessment:** The four-prime second pairing encodes all countable binary matrices throughout the height construction. Selecting between each base and its −7 twist also gives every countable graph on one sequence for a positive lower proportion by height. Only the normalized central valuations use a general BSD input. A zero bit allows a zero central value.
 
 **Authored scope assessment:** For every finite real polynomial certificate in Wang v2 Proposition 7.1, the integrated cost on a concentric copy of scale t is 42t^9. The loss on E star is at least 6π/715, and at least (6π/715)(12/17)^(9/2) survives removing all dominant shapes and their reflections. These are method bounds. Internal written argument using six-slot symmetry and an explicit spherical integral. No optimality claim, independent review or formal verification.
 
@@ -117335,6 +117337,64 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** The mean strict size minus one is 1/2. Switching an injective set of auxiliary coordinates gives an injection of successful inputs into outputs of height at most 15^6 times the input height. No central valuation is inferred.
 
+### ARITH-HECKE-FOUR-HEIGHT-MATRICES
+
+[Every countable binary matrix on four-prime twists by height](arithmetic/HECKE_FOUR_HEIGHT.md)
+
+**Exact scope:** For every output E of the height construction and also its −7 twist, any good transposition nonedge a,b outside 3,5,7 with a,b ≡ 1 mod 8 supports every countable binary matrix. Disjoint increasing prime sequences give twists abpᵢqⱼ with the fixed marked two-Selmer plane, zero first form and prescribed second bits. All four factors are good transpositions congruent to 1 mod 8. This holds for a positive lower proportion of all rational elliptic curves.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The two types differ by the base bit. The switched lines at 3 and 5 are preserved and the comparison fields split there. Relative words and finite deletion suffice. No assumption on individual prime densities or central values.
+
+### ARITH-HECKE-FOUR-OPPOSITE-BASES
+
+[Opposite first pairings on a curve and its −7 twist](arithmetic/HECKE_FOUR_HEIGHT.md)
+
+**Exact scope:** For each output E of the height construction and fixed good transposition a ≡ 1 mod 8 outside 3,5,7, the common nonedges b ≡ 1 mod 840a with transposition Frobenius have positive prime density. Exactly half have opposite first pairings on E^(ab) and E^(−7ab) in relative natural density.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The sum is nonzero exactly when a lift on the restriction of scalars has nonzero diagonal localization at the split prime b. Inertia at 7 toggles that value by a commutator. No individual first-bit law is inferred.
+
+### ARITH-HECKE-FOUR-HEIGHT-GRAPHS
+
+[Every countable graph in four-prime twists of a positive proportion of elliptic curves](arithmetic/HECKE_FOUR_HEIGHT.md)
+
+**Exact scope:** For a positive lower proportion by naive height of all elliptic curves over Q, two fixed primes and a fixed marked Selmer plane work for every countable simple graph. One increasing sequence gives twists abpᵢpⱼ, i<j, with zero first form and second bit equal to adjacency. All four factors are distinct good transpositions congruent to 1 mod 8. A one gives rank zero and Sha[2∞] ≅ (ℤ/4)². A zero gives two independent lifts to eight-Selmer.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Selecting E or its −7 twist is injective by reduction at 7 and multiplies height by at most 7⁶. The liminf count over X^(5/6) is at least C_F/(2·105⁵). No BSD input. The zero base bit is obtained after selection.
+
+### ARITH-HECKE-FOUR-HEIGHT-VALUES
+
+[Central valuations for the four-prime matrices and graphs under strong BSD](arithmetic/HECKE_FOUR_HEIGHT.md)
+
+**Exact scope:** Under December strong elliptic BSD, each prescribed second bit on the height families is one exactly at normalized central valuation 4 and zero exactly at valuation at least 6, including infinity. Use all finite factors, the entire minimal real period, torsion squared and every Tamagawa number.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** OpenAI strong elliptic BSD, 25 December 2026, Theorem 1.1 (open).
+
+**Conditional assumptions:** OpenAI strong elliptic BSD, 25 December 2026, Theorem 1.1.
+
+**Verification limits:** Uses Theorem 1.1 at rank zero and rank equality for vanishing. Sutherland reports eight successful StrongBSD checks with two author patches. No local formal replay or formal verification of this application.
+
 ### ARITH-HECKE-GREENBERG-TWO
 
 [One finite layer detects zero μ and bounded λ for the classical two-primary Selmer group](arithmetic/HECKE_RADO_FAMILY.md)
@@ -117745,7 +117805,7 @@ Tracked obligations from the catalogue:
 
 [Conditional positive lower density by height for the central-value graph](arithmetic/HECKE_RADO_FAMILY.md)
 
-**Exact scope:** Under the corank-zero exact BSD input the height family gives the full transposition graph by normalized unit central values, the matching law and countable squarefree weights.
+**Exact scope:** Under either the corank-zero exact BSD input or December strong elliptic BSD, the height family gives the full transposition graph by normalized unit central values, the matching law and countable squarefree weights.
 
 **Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
 
@@ -117755,7 +117815,7 @@ Tracked obligations from the catalogue:
 
 **Conditional assumptions:** OpenAI strong elliptic BSD, 25 December 2026, Theorem 1.1.
 
-**Verification limits:** Only the zero-corank case at two is needed for finite Selmer. Nonvanishing implies finiteness by Kato. The leading-term input retains its conditional status.
+**Verification limits:** The low-corank route uses Kato for nonvanishing implying finiteness. The December route gives the length identity directly. Both leading-term inputs retain conditional status.
 
 ### ARITH-HECKE-COMMON-LIFT-DIFFERENCE
 
@@ -130257,6 +130317,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-RADO-PRIME-ROWS** (mathematical; open): For each fixed H≥1, any finite list of distinct old primes p_i congruent to 13 modulo 3448 and every choice 0≤k_i≤H, are there arbitrarily large primes q in that progression with V(p_i q)=2k_i for all i?
 - **GAP-ARITH-HECKE-RADO-COMMON-BUDGET** (mathematical; open): For each fixed finite graph on primes 13 modulo 3448, is there a bound depending only on those primes for the number of admissible three-cycle factors of one common m realizing every assignment of positive heights on the nonedges in (4), with d_ij=1?
 - **GAP-ARITH-HECKE-RADO-HEIGHT-VALUES** (mathematical; open): Can the full central-value Rado graph on all transposition primes be proved for a positive lower proportion of rational elliptic curves by naive height without assuming a general rank-zero two-part formula?
+- **GAP-ARITH-HECKE-FOUR-HEIGHT-VALUES** (mathematical; open): Can the four-prime matrix and graph constructions give normalized central valuations 4 versus at least 6 for a positive lower proportion of rational elliptic curves by height without general BSD?
 - **GAP-ARITH-HECKE-CENTRAL-VALUATION-SUM** (mathematical; proved / discharged): At 431, uniformly on the central λ fibres and for bounded normalized finite valuation on the even lattice, the absolute local errors summed over all groups at the same valuation tend to zero in the normalization of (9). This is (15), proved in the wider ranges of (17).
 - **GAP-ARITH-HECKE-HIGHER-SELMER-DETECTS-TORSION** (mathematical; proved / discharged): For a number field, full residual S3 and Galois isomorphism at 2^k but not 2^(k+1), k>=2, prove failure of 2^k-Selmer near-companionship. Includes k=2 outside the rationals.
 - **VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS** (verification; open): Independently review the strict lower lifts in (1), Morgan’s support at height one, and the finite averaging argument, including orthogonal lifts in (3) and the projection of each Fourier character for a list of curves with prescribed nonzero histories. No independent or external review is recorded.
@@ -130633,6 +130694,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-RADO-COMMON-BUDGET — mathematical; open.** [For each fixed finite graph on primes 13 modulo 3448, is there a bound depending only on those primes for the number of admissible three-cycle factors of one common m realizing every assignment of positive heights on the nonedges in (4), with d_ij=1?](arithmetic/HECKE_RADO_COLOURS.md)
 - **GAP-ARITH-HECKE-RADO-PRIME-COLOURS — mathematical; open.** [Can every finite symmetric array of nonnegative off-diagonal integers k_ij occur with normalized valuation 2k_ij at all bare pair twists D=p_i p_j, using distinct primes 13 modulo 3448 and no auxiliary factors?](arithmetic/HECKE_RADO_COLOURS.md)
 - **GAP-ARITH-HECKE-RADO-HEIGHT-VALUES — mathematical; open.** [Can the full central-value Rado graph on all transposition primes be proved for a positive lower proportion of rational elliptic curves by naive height without assuming a general rank-zero two-part formula?](arithmetic/HECKE_RADO_FAMILY.md)
+- **GAP-ARITH-HECKE-FOUR-HEIGHT-VALUES — mathematical; open.** [Can the four-prime matrix and graph constructions give normalized central valuations 4 versus at least 6 for a positive lower proportion of rational elliptic curves by height without general BSD?](arithmetic/HECKE_FOUR_HEIGHT.md)
 - **VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS — verification; open.** [Independently review the strict lower lifts in (1), Morgan’s support at height one, and the finite averaging argument, including orthogonal lifts in (3) and the projection of each Fourier character for a list of curves with prescribed nonzero histories. No independent or external review is recorded.](arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md)
 - **VERIFY-ARITH-HECKE-CYCLIC-TWO-POWER-NEAR-COMPANIONS — verification; open.** [Independently audit the cyclic cubic proof, especially the ray quotient, conditional translation on successive radicals, change of marking, strict self-comparison and bounded losses at the three-prime block.](arithmetic/HECKE_CYCLIC_CUBIC_SELMER.md)
 - **VERIFY-ARITH-HECKE-REDUCIBLE-SELMER — verification; open.** [Independently audit the reciprocal arrays, bounded losses through the auxiliary prime pool, adjoint identity, constrained completions, extra radical spaces and final matrix rank argument.](arithmetic/HECKE_REDUCIBLE_HIGHER_SELMER.md)

@@ -21,8 +21,10 @@ There are two density statements below. A positive lower proportion of
 **all curves by height** have the full Selmer construction, even requiring
 good ordinary reduction at two. For **each of the five twist families** a
 positive proportion of base twists give the central-value construction on
-a progression that may depend on the base twist. The central-value
-conclusion by height remains conditional here.
+a progression that may depend on the base twist. The [four-prime construction](HECKE_FOUR_HEIGHT.md)
+gives every countable binary matrix on the height outputs and every
+countable graph after a bounded choice of base twist. Only the
+central-value interpretation of these pairings uses a BSD input.
 
 The [431 construction](HECKE_RADO_VALUES.md) starts from unchanged
 local conditions. Mazur–Rubin supply local comparisons, and
@@ -227,7 +229,7 @@ a constant. All models counted here already have no common scaling.
 
 Take \(K=\mathbb Q(\sqrt{-3},\sqrt5)\). Its corestriction Selmer
 group is the intersection of the four two-Selmer groups of
-\(E,E^{(-3)},E^{(5)},E^{(-15)}\), by [Paterson, Proposition 2.9
+\(E,E^{(-3)},E^{(5)},E^{(-15)}\), by [Paterson, Propositions 2.9 and 2.13
 and Corollary 5.14](https://arxiv.org/pdf/2401.08836v1#page=27).
 Away from 3 and 5 the conditions agree by Mazur–Rubin. At each
 auxiliary prime they are the two transverse lines, so the intersection
@@ -918,6 +920,9 @@ would suffice. The full graph, matching and weighted conclusions
 then extend to a positive lower proportion by height, using the
 same proof with a progression of positive transposition primes and
 no old multiplier. The rank converse alone gives no such valuation.
+Alternatively [the December strong BSD formula](HECKE_FOUR_HEIGHT.md#5-reading-the-graph-in-central-values)
+supplies (4) directly in both rank cases and gives the second-pairing
+readings at valuation four and at least six.
 
 **Open question (Unconditional central values by height).**
 Can one prove the same positive lower density for the central-value
