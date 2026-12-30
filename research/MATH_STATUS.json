@@ -189792,7 +189792,7 @@
           "sources": [
             {
               "path": "arithmetic/LEHMER_E8_SHARING.md",
-              "sha256": "1042c967ffec2a308a0c85e37366440ab526e00372f93594a2c2cf9d774f0ac7",
+              "sha256": "48d886998389242dac49e518d8918adf96f905924141f44391f0fc162c6f952d",
               "locator": "J1, the four moves and the dyadic lattice chain"
             },
             {
@@ -189826,7 +189826,7 @@
           "sources": [
             {
               "path": "arithmetic/LEHMER_E8_SHARING.md",
-              "sha256": "1042c967ffec2a308a0c85e37366440ab526e00372f93594a2c2cf9d774f0ac7",
+              "sha256": "48d886998389242dac49e518d8918adf96f905924141f44391f0fc162c6f952d",
               "locator": "J4, projective marginals and the mixed average"
             }
           ],
@@ -189853,7 +189853,7 @@
           "sources": [
             {
               "path": "arithmetic/LEHMER_E8_SHARING.md",
-              "sha256": "1042c967ffec2a308a0c85e37366440ab526e00372f93594a2c2cf9d774f0ac7",
+              "sha256": "48d886998389242dac49e518d8918adf96f905924141f44391f0fc162c6f952d",
               "locator": "J5, the compression table, scalar graphs and E3 identification"
             },
             {
@@ -189867,7 +189867,136 @@
               "locator": "vectors, shell and dot"
             }
           ],
-          "verification_note": "Internal integer and fraction enumeration on 60 root orbits and written argument. Shell controls at 7, 11 and 23 check examples only. Repeated pairs do not determine the octic sum."
+          "verification_note": "Internal integer and fraction enumeration on 60 root orbits and written argument. Shell controls at 7, 11 and 23 check examples only. K1 evaluates the nonproduct contribution of the type-one lines."
+        },
+        {
+          "id": "ARITH-LEHMER-E8-EXCEPTIONAL",
+          "title": "The exceptional Gaussian lines contribute a positive octic sum",
+          "state": "proved",
+          "scope": "For primes p ≡ −1 mod 24, (8p−12)(p+1) distinct nonproducts of the full Gaussian family meet the type-one lines of J5, with multiplicities two or four. Formula (2) evaluates their octic sum and (6) gives the correction for any adapted unshifted vertical with C=J. Both sums are positive and 72p²+O(p).",
+          "canonical_source": "arithmetic/LEHMER_E8_EXCEPTIONAL.md",
+          "checker": "arithmetic/check_lehmer_e8_exceptional.py",
+          "artifact_hash": "sha256:6d291a4567a7c61d8a31979e7e85d42cd81490c64e02ad4daedcc399680f4b61",
+          "evidence": [
+            "arithmetic/check_lehmer_e8_exceptional.py",
+            "arithmetic/check_lehmer_e8_sharing.py",
+            "arithmetic/check_lehmer_e8_pairs.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/LEHMER_E8_EXCEPTIONAL.md",
+              "sha256": "bb427231b332c5f17e33885c7c635100952ed54879e7ff98198ce1434df9f8c5",
+              "locator": "K1, opposite pairs, (2)–(6) and positivity"
+            },
+            {
+              "path": "arithmetic/check_lehmer_e8_exceptional.py",
+              "sha256": "6d291a4567a7c61d8a31979e7e85d42cd81490c64e02ad4daedcc399680f4b61",
+              "locator": "lift_graphs and main, exact example at p=23"
+            },
+            {
+              "path": "arithmetic/check_lehmer_e8_sharing.py",
+              "sha256": "3875a719d2970c06fd7400e409526b792d5b6f5d8c7991049bb010a3285c6433",
+              "locator": "line and octic"
+            },
+            {
+              "path": "arithmetic/check_lehmer_e8_pairs.py",
+              "sha256": "061a58c1e26c20a95b9ece7ac2054c08d6094342f156e6e31083043d38f88bc3",
+              "locator": "vectors and dot"
+            }
+          ],
+          "verification_note": "Internal written argument. CPython 3.12.3 checks determinant −1, the vertical deletions and the five-square sum at 23 only. Lehmer nonvanishing remains open."
+        },
+        {
+          "id": "ARITH-LEHMER-E8-DETERMINANTS",
+          "title": "Separate octic cancellation in the two exceptional determinant classes",
+          "state": "proved",
+          "scope": "For primes p ≡ −1 mod 24 the remaining nonproducts in each determinant ±1 of the full Gaussian family contribute −36p²+O(p^(3/2)). The other determinants each give 72(τ(p)/p⁴−p−1). At either sign the adapted remaining sum is negative for every vertical when p ≥ 1024. The centered remaining sum across all determinants has root mean square at most 1152p/√(p+1) over adapted verticals.",
+          "canonical_source": "arithmetic/LEHMER_E8_EXCEPTIONAL.md",
+          "checker": "arithmetic/check_lehmer_e8_exceptional.py",
+          "artifact_hash": "sha256:6d291a4567a7c61d8a31979e7e85d42cd81490c64e02ad4daedcc399680f4b61",
+          "evidence": [
+            "arithmetic/check_lehmer_e8_exceptional.py",
+            "arithmetic/check_lehmer_e8_sharing.py",
+            "arithmetic/check_lehmer_e8_pairs.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/LEHMER_E8_EXCEPTIONAL.md",
+              "sha256": "bb427231b332c5f17e33885c7c635100952ed54879e7ff98198ce1434df9f8c5",
+              "locator": "K2, (7)–(9), determinant extensions and incidence variances in projective dimensions two and three"
+            },
+            {
+              "path": "arithmetic/check_lehmer_e8_exceptional.py",
+              "sha256": "6d291a4567a7c61d8a31979e7e85d42cd81490c64e02ad4daedcc399680f4b61",
+              "locator": "lift_graphs and main, exact example at p=23"
+            },
+            {
+              "path": "arithmetic/check_lehmer_e8_sharing.py",
+              "sha256": "3875a719d2970c06fd7400e409526b792d5b6f5d8c7991049bb010a3285c6433",
+              "locator": "line and octic"
+            },
+            {
+              "path": "arithmetic/check_lehmer_e8_pairs.py",
+              "sha256": "061a58c1e26c20a95b9ece7ac2054c08d6094342f156e6e31083043d38f88bc3",
+              "locator": "vectors and dot"
+            }
+          ],
+          "verification_note": "Internal written argument. CPython 3.12.3 checks determinant −1, the vertical deletions and the five-square sum at 23 only. Lehmer nonvanishing remains open."
+        },
+        {
+          "id": "ARITH-LEHMER-E8-FIVE-SQUARES",
+          "title": "Five nonzero squares and the scale of the remaining octic mean",
+          "state": "proved",
+          "scope": "For primes p ≡ −1 mod 24 the remaining sum at determinant −1 is 24 times a quartic sum over five nonzero coordinates of squared norm p². For either cover the remaining mean is 72τ(p)/p⁷−144/p²+O(p⁻³). Scaled by p^(3/2)/144 it has the semicircle law in each fixed reduced subprogression, uniformly in the choice of vertical. The exact equality at a zero is open.",
+          "canonical_source": "arithmetic/LEHMER_E8_EXCEPTIONAL.md",
+          "checker": "arithmetic/check_lehmer_e8_exceptional.py",
+          "artifact_hash": "sha256:6d291a4567a7c61d8a31979e7e85d42cd81490c64e02ad4daedcc399680f4b61",
+          "evidence": [
+            "arithmetic/check_lehmer_e8_exceptional.py",
+            "arithmetic/check_lehmer_e8_sharing.py",
+            "arithmetic/check_lehmer_e8_pairs.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/LEHMER_E8_EXCEPTIONAL.md",
+              "sha256": "bb427231b332c5f17e33885c7c635100952ed54879e7ff98198ce1434df9f8c5",
+              "locator": "K3, (10)–(11), multiplicities, limiting law and the five-square equality"
+            },
+            {
+              "path": "arithmetic/check_lehmer_e8_exceptional.py",
+              "sha256": "6d291a4567a7c61d8a31979e7e85d42cd81490c64e02ad4daedcc399680f4b61",
+              "locator": "lift_graphs and main, exact example at p=23"
+            },
+            {
+              "path": "arithmetic/check_lehmer_e8_sharing.py",
+              "sha256": "3875a719d2970c06fd7400e409526b792d5b6f5d8c7991049bb010a3285c6433",
+              "locator": "line and octic"
+            },
+            {
+              "path": "arithmetic/check_lehmer_e8_pairs.py",
+              "sha256": "061a58c1e26c20a95b9ece7ac2054c08d6094342f156e6e31083043d38f88bc3",
+              "locator": "vectors and dot"
+            }
+          ],
+          "verification_note": "Internal written argument. CPython 3.12.3 checks determinant −1, the vertical deletions and the five-square sum at 23 only. Lehmer nonvanishing remains open."
         }
       ],
       "open_questions": [
@@ -191842,7 +191971,7 @@
         {
           "node": "VERIFY-ARITH-LEHMER-GEOMETRY",
           "kind": "verification",
-          "question": "Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input. Audit S1–S5, especially the finite model, the scheme of lifts and the excess. Audit D1–D3, including the direction counts, the two Sturm projections and the trace distribution. Audit B1–B4, including the weight-four form, the common coordinates, the two calibrations and the separate variations. Audit E1–E5, especially the two residue types, the evaluation lattice, the four calibrations and the independent changes at every precision. Audit P1–P6, especially the finite twist, sampling variance, signed frames, rank of the octic evaluations and simultaneous weights. Audit J1–J5, including the dyadic chain, Gaussian sections, sign rule, adapted sampling and branch asymmetry.",
+          "question": "Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input. Audit S1–S5, especially the finite model, the scheme of lifts and the excess. Audit D1–D3, including the direction counts, the two Sturm projections and the trace distribution. Audit B1–B4, including the weight-four form, the common coordinates, the two calibrations and the separate variations. Audit E1–E5, especially the two residue types, the evaluation lattice, the four calibrations and the independent changes at every precision. Audit P1–P6, especially the finite twist, sampling variance, signed frames, rank of the octic evaluations and simultaneous weights. Audit J1–J5, including the dyadic chain, Gaussian sections, sign rule, adapted sampling and branch asymmetry. Audit K1–K3, especially the overlap subtraction, vertical correction, determinant fibres, five-square multiplicities and progression law.",
           "source": "arithmetic/LEHMER_ELLIPTIC_CYCLES.md"
         },
         {
@@ -192311,7 +192440,7 @@
         "For g≥2 and s≥1 the generalized elliptic product is non-tautological in cohomology exactly when g+s≥6. The genus-seven one-coordinate difference spans a lowest-weight line. Survival on compact type is equivalent to a two-node intersection test on stable genus-five curves with six marks. The rank comparison remains open.",
         "In genus two the disjoint-pair classes Δ(2,2a), a≥2, generate all compact-type Gorenstein kernels by multiplication and the two forgetful operations. The internal Chow proof uses the vanishing at a=1 to eliminate the remaining boundary relations. Generation in other genera remains separate.",
         "For g≥2 both rational compact-type tautological rings are Gorenstein exactly when 2g+n<12. The seven-mark genus-two proof uses the stable cycle comparison and two fibre tests. The middle pairing has rank 52,330. All other pairs use Canning–Larson–Schmitt v2. Independent verification is open.",
-        "In genus six exact cancellation would make all 1365 tangent multiplicities equal on each supersingular family. The split branch count gives eight bits of τ(p)/2^14 and determines the E8 incidence counts in E3. Two D4 angular moments extend this to fourteen bits, excluding 16383/16384 of primes in −1 modulo 691·2^14 in relative natural density. Later bits are uniform at fixed dyadic input precisions. J5 separates the branch types on repeated balanced pairs. For large primes P4 extends to most adapted bases by J4, allowing individual vector multiplicities to change. Requiring common vector weights across four specified covers forces uniformity by J1. Lehmer nonvanishing remains open.",
+        "In genus six exact cancellation would make all 1365 tangent multiplicities equal on each supersingular family. The split branch count gives eight bits of τ(p)/2^14 and determines the E8 incidence counts in E3. Two D4 angular moments extend this to fourteen bits, excluding 16383/16384 of primes in −1 modulo 691·2^14 in relative natural density. Later bits are uniform at fixed dyadic input precisions. J5 separates the branch types on repeated balanced pairs. For large primes P4 extends to most adapted bases by J4, allowing individual vector multiplicities to change. Requiring common vector weights across four specified covers forces uniformity by J1. K1 evaluates the positive exceptional sum 72p²+O(p) including overlaps. K2 isolates cancellation in two determinant classes. K3 reduces the outstanding equality to five nonzero squares and rules out a uniform p⁻² bound for the remaining mean. Lehmer nonvanishing remains open.",
         "On a simple Weil variety with endomorphism algebra the acting quadratic field, the fibre operations of WT1 miss the determinant. On étale cyclic triple-cover Pryms it is the separate lifts of the canonical linear system that supply integral cycles. Open-image transport is established for the Prym lattices in dimensions four and six. For the eightfold lattice W6 uses cyclic subcovers of a reflection cover to reach the whole domain over ℤ[1/210]. W10 removes 5, also on powers of a very general eightfold, and bounds the loss at 7 on the middle lattice by 7⁸. The integral question remains at 2, 3 and 7. For the W10 kernel volume on a very general cover, W13 forces the full 7⁸ loss under integral Hodge correspondences. W17 tests reduced images separately. W20 expresses the optimal exponent by a pairing and a rank modulo 7 on one Jacobian. W22 realizes the resulting Weil lattice away from 2 and 3 by three labels on one smooth fourfold. W23–W25 exhaust the full Hurwitz components for the W9 representation. Both nineteen-point mergers dominate and retain the sharp 7⁸ loss. W26 tests a possible drop on special twenty-point covers with no extra eightfold in the indicated complement. W27–W30 reduce both tests to finitely many possible divisors cut out by section jumps. The extra eightfold needs a jump of at least two on one side. W31 reduces the two ideals to 80 columns on the marked curve. W33 gives the local pure braid classification. W32, W34 and W35 exclude smooth jumps for specified doubled, triangular and crossed limits after boundary saturation. Arbitrary attachments and other products remain unresolved.",
         "R1 bounds the split-prime loss for varying Mordell curves. R2 gives the optimal dimension of the marked subspace satisfying all valuation conditions. Unboundedness of either fixed-curve twist rank or the surviving dimension would suffice for both signatures. Neither premise is proved.",
         "T1 tests stabilization over Q(ζ₉)⁺. T2 and T3 give three-ranks four and five throughout the stated cubic towers. This excludes gaining further generic directions there. Class groups of individual specializations can have other classes.",
@@ -563906,18 +564035,23 @@
           },
           {
             "path": "arithmetic/LEHMER_E8_SHARING.md",
-            "sha256": "1042c967ffec2a308a0c85e37366440ab526e00372f93594a2c2cf9d774f0ac7",
+            "sha256": "48d886998389242dac49e518d8918adf96f905924141f44391f0fc162c6f952d",
             "locator": "J1, J4–J5 and the uniform octic sum"
+          },
+          {
+            "path": "arithmetic/LEHMER_E8_EXCEPTIONAL.md",
+            "sha256": "bb427231b332c5f17e33885c7c635100952ed54879e7ff98198ce1434df9f8c5",
+            "locator": "K1–K3, (2), (6)–(11) and the open five-square equality"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "active_goal",
-        "next_action": "Restrict to primes p ≡ −1 mod (691·2^14) passing (1) of E1. Exclude exact cancellation in the even half-norm sum (2), for example by resolving incidences within the last valuation column of E3. E2 prevents recovering bit fifteen by further fixed dyadic residues of the three measurements and p. In the adapted four-parameter cover, exclude the mean −72/[p(p−1)] on the nonproducts. J1 forces common vector weights to be uniform for four covers. J5 handles repeated balanced lines. Control pairs on distinct lines in nonproducts."
+        "next_action": "Restrict to primes p ≡ −1 mod (691·2^14) passing (1) of E1. Exclude exact cancellation in the even half-norm sum (2), for example by resolving incidences within the last valuation column of E3. E2 prevents recovering bit fifteen by further fixed dyadic residues of the three measurements and p. In the adapted four-parameter cover, exclude the mean −72/[p(p−1)] on the nonproducts. J1 forces common vector weights to be uniform for four covers. Separate the all-nonzero five-square sum in K3 from −72(p+1)−E/2. Uniform one-sided bounds at the p⁻² scale for the remaining mean fail on every fixed eligible progression."
       },
       {
         "id": "VERIFY-ARITH-LEHMER-GEOMETRY",
         "title": "Review the integral and separating-boundary tests",
-        "scope": "Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input. Audit S1–S5, especially the finite model, the scheme of lifts and the excess. Audit D1–D3, including the direction counts, the two Sturm projections and the trace distribution. Audit B1–B4, including the weight-four form, the common coordinates, the two calibrations and the separate variations. Audit E1–E5, especially the two residue types, the evaluation lattice, the four calibrations and the independent changes at every precision. Audit P1–P6, especially the finite twist, sampling variance, signed frames, rank of the octic evaluations and simultaneous weights. Audit J1–J5, including the dyadic chain, Gaussian sections, sign rule, adapted sampling and branch asymmetry.",
+        "scope": "Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input. Audit S1–S5, especially the finite model, the scheme of lifts and the excess. Audit D1–D3, including the direction counts, the two Sturm projections and the trace distribution. Audit B1–B4, including the weight-four form, the common coordinates, the two calibrations and the separate variations. Audit E1–E5, especially the two residue types, the evaluation lattice, the four calibrations and the independent changes at every precision. Audit P1–P6, especially the finite twist, sampling variance, signed frames, rank of the octic evaluations and simultaneous weights. Audit J1–J5, including the dyadic chain, Gaussian sections, sign rule, adapted sampling and branch asymmetry. Audit K1–K3, especially the overlap subtraction, vertical correction, determinant fibres, five-square multiplicities and progression law.",
         "topic": "arithmetic",
         "kind": "gap",
         "origin": "internal",
@@ -563956,8 +564090,13 @@
           },
           {
             "path": "arithmetic/LEHMER_E8_SHARING.md",
-            "sha256": "1042c967ffec2a308a0c85e37366440ab526e00372f93594a2c2cf9d774f0ac7",
+            "sha256": "48d886998389242dac49e518d8918adf96f905924141f44391f0fc162c6f952d",
             "locator": "J1–J5 and the finite checks"
+          },
+          {
+            "path": "arithmetic/LEHMER_E8_EXCEPTIONAL.md",
+            "sha256": "bb427231b332c5f17e33885c7c635100952ed54879e7ff98198ce1434df9f8c5",
+            "locator": "K1–K3, (2), (6)–(11) and the open five-square equality"
           }
         ],
         "gap_kind": "verification",
@@ -568260,7 +568399,7 @@
         "sources": [
           {
             "path": "arithmetic/LEHMER_E8_SHARING.md",
-            "sha256": "1042c967ffec2a308a0c85e37366440ab526e00372f93594a2c2cf9d774f0ac7",
+            "sha256": "48d886998389242dac49e518d8918adf96f905924141f44391f0fc162c6f952d",
             "locator": "J1, Reaching a pure vector — M. Kneser, J. reine angew. Math. 218 (1965), Satz 2 and (1.2)–(1.4), p. 191."
           }
         ],
@@ -568278,7 +568417,7 @@
         "sources": [
           {
             "path": "arithmetic/LEHMER_E8_SHARING.md",
-            "sha256": "1042c967ffec2a308a0c85e37366440ab526e00372f93594a2c2cf9d774f0ac7",
+            "sha256": "48d886998389242dac49e518d8918adf96f905924141f44391f0fc162c6f952d",
             "locator": "J1, spinor corrections and the restricted product — R. Schulze-Pillot, §§9.1–9.2, Definition 9.9, Lemma 9.10, Theorem 9.15 and Remark 9.16."
           }
         ],
@@ -568296,7 +568435,7 @@
         "sources": [
           {
             "path": "arithmetic/LEHMER_E8_SHARING.md",
-            "sha256": "1042c967ffec2a308a0c85e37366440ab526e00372f93594a2c2cf9d774f0ac7",
+            "sha256": "48d886998389242dac49e518d8918adf96f905924141f44391f0fc162c6f952d",
             "locator": "J2, the table and Gaussian plane reduction"
           },
           {
@@ -568323,10 +568462,69 @@
         "sources": [
           {
             "path": "arithmetic/LEHMER_E8_SHARING.md",
-            "sha256": "1042c967ffec2a308a0c85e37366440ab526e00372f93594a2c2cf9d774f0ac7",
+            "sha256": "48d886998389242dac49e518d8918adf96f905924141f44391f0fc162c6f952d",
             "locator": "J3, the angular matrix and sign formula"
           }
         ]
+      },
+      {
+        "id": "EXT-ARITH-LEHMER-LEVEL-FOUR-THETA",
+        "title": "Weighted theta series on the scaled integral four-space",
+        "scope": "A harmonic quartic on the rank-four even lattice of Gram matrix 2I gives a cusp form of weight six on Γ₁(4). The level-one valence formula bounds its cusp orders after taking a product over cosets.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_E8_EXCEPTIONAL.md",
+            "sha256": "bb427231b332c5f17e33885c7c635100952ed54879e7ff98198ce1434df9f8c5",
+            "locator": "K1 after (5), Hirao–Nozaki–Tasaka §7, p. 13, and Stein Theorem 2.10."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-LEHMER-PRIME-BOUNDS",
+        "title": "Prime bounds for the three normalized eigencusp forms",
+        "scope": "At p away from the level, the absolute value of the prime coefficient of a normalized primitive holomorphic cuspidal eigenform of weight k ≥ 2 is at most 2p^((k−1)/2). Applied at weights 6, 10 and 12 and levels 4, 2 and 1.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_E8_EXCEPTIONAL.md",
+            "sha256": "bb427231b332c5f17e33885c7c635100952ed54879e7ff98198ce1434df9f8c5",
+            "locator": "K1 after (5) and K2, Deligne, La conjecture de Weil I, Theorem 8.2."
+          },
+          {
+            "path": "arithmetic/sources/deligne-weil-I.pdf",
+            "sha256": "8392b345d4854e6dc55fb42cfc0b616d941935983723627237239a87348f42e5",
+            "locator": "Théorème (8.2), p. 302, normalized primitive forms at good primes."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-LEHMER-PROGRESSION-ST",
+        "title": "Sato–Tate in a fixed cyclotomic class",
+        "scope": "For a non-CM level-one Hecke eigencusp form of weight at least two, the prime angles within a fixed reduced progression have the Sato–Tate distribution. Used over Q for Δ with the cyclotomic extension of that modulus.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEHMER_E8_EXCEPTIONAL.md",
+            "sha256": "bb427231b332c5f17e33885c7c635100952ed54879e7ff98198ce1434df9f8c5",
+            "locator": "K3 following (11), Mangerel, Lemma 2.3, pp. 547–548."
+          }
+        ],
+        "evidence_type": "external_theorem"
       },
       {
         "id": "COMB-BINARY-MINIMAL-SPANS",
@@ -875160,7 +875358,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/LEHMER_E8_SHARING.md",
-          "sha256": "1042c967ffec2a308a0c85e37366440ab526e00372f93594a2c2cf9d774f0ac7",
+          "sha256": "48d886998389242dac49e518d8918adf96f905924141f44391f0fc162c6f952d",
           "locator": "J1, the skew operators, root permutations, strong approximation on the stabilizer, index-two neighbors and the two glue cycles"
         }
       },
@@ -875176,7 +875374,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/LEHMER_E8_SHARING.md",
-          "sha256": "1042c967ffec2a308a0c85e37366440ab526e00372f93594a2c2cf9d774f0ac7",
+          "sha256": "48d886998389242dac49e518d8918adf96f905924141f44391f0fc162c6f952d",
           "locator": "J2, the index bound, two-dimensional Hermitian reduction and root plane enumeration"
         }
       },
@@ -875192,7 +875390,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/LEHMER_E8_SHARING.md",
-          "sha256": "1042c967ffec2a308a0c85e37366440ab526e00372f93594a2c2cf9d774f0ac7",
+          "sha256": "48d886998389242dac49e518d8918adf96f905924141f44391f0fc162c6f952d",
           "locator": "J3, diagonal glue, the three eight-vector frames, the quaternion orbit and the alternating polynomial"
         }
       },
@@ -875210,7 +875408,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/LEHMER_E8_SHARING.md",
-          "sha256": "1042c967ffec2a308a0c85e37366440ab526e00372f93594a2c2cf9d774f0ac7",
+          "sha256": "48d886998389242dac49e518d8918adf96f905924141f44391f0fc162c6f952d",
           "locator": "J4, determinant coordinates, incidence on projective flats, two-sided translations, and the Gram construction of P4"
         }
       },
@@ -875226,8 +875424,69 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/LEHMER_E8_SHARING.md",
-          "sha256": "1042c967ffec2a308a0c85e37366440ab526e00372f93594a2c2cf9d774f0ac7",
+          "sha256": "48d886998389242dac49e518d8918adf96f905924141f44391f0fc162c6f952d",
           "locator": "J5, determinant and trace table, splitting of the characteristic polynomial, 64 graph planes and branch signs"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LEHMER-E8-EXCEPTIONAL",
+        "premises": [
+          "ARITH-LEHMER-E8-REPEATED-PAIRS",
+          "ARITH-LEHMER-E8-GAUSSIAN-LINES",
+          "ARITH-LEHMER-E8-BALANCED-SIGNS",
+          "ARITH-LEHMER-E8-MIXED-PAIRS",
+          "ARITH-LEHMER-E8-GLUE",
+          "ARITH-LEHMER-E8-FORMS",
+          "EXT-ARITH-LEHMER-WEIGHTED-THETA",
+          "EXT-ARITH-LEHMER-LEVEL-FOUR-THETA",
+          "EXT-ARITH-LEHMER-PRIME-BOUNDS"
+        ],
+        "conclusion": "ARITH-LEHMER-E8-EXCEPTIONAL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LEHMER_E8_EXCEPTIONAL.md",
+          "sha256": "bb427231b332c5f17e33885c7c635100952ed54879e7ff98198ce1434df9f8c5",
+          "locator": "K1, opposite pairs, (2)–(6) and positivity"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LEHMER-E8-DETERMINANTS",
+        "premises": [
+          "ARITH-LEHMER-E8-EXCEPTIONAL",
+          "ARITH-LEHMER-E8-MIXED-PAIRS",
+          "ARITH-LEHMER-E8-GLUE",
+          "EXT-ARITH-LEHMER-DAVIDSON",
+          "EXT-ARITH-LEHMER-PRIME-BOUNDS"
+        ],
+        "conclusion": "ARITH-LEHMER-E8-DETERMINANTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LEHMER_E8_EXCEPTIONAL.md",
+          "sha256": "bb427231b332c5f17e33885c7c635100952ed54879e7ff98198ce1434df9f8c5",
+          "locator": "K2, (7)–(9), determinant extensions and incidence variances in projective dimensions two and three"
+        }
+      },
+      {
+        "id": "RULE-ARITH-LEHMER-E8-FIVE-SQUARES",
+        "premises": [
+          "ARITH-LEHMER-E8-EXCEPTIONAL",
+          "ARITH-LEHMER-E8-DETERMINANTS",
+          "ARITH-LEHMER-E8-GLUE",
+          "ARITH-LEHMER-E8-INCIDENCE",
+          "EXT-ARITH-LEHMER-FOUR-SQUARES",
+          "ARITH-LEHMER-INTEGRAL",
+          "ARITH-LEHMER-DEGREE",
+          "EXT-ARITH-LEHMER-PROGRESSION-ST"
+        ],
+        "conclusion": "ARITH-LEHMER-E8-FIVE-SQUARES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/LEHMER_E8_EXCEPTIONAL.md",
+          "sha256": "bb427231b332c5f17e33885c7c635100952ed54879e7ff98198ce1434df9f8c5",
+          "locator": "K3, (10)–(11), multiplicities, limiting law and the five-square equality"
         }
       },
       {
@@ -906650,6 +906909,14 @@
               "nodes": [
                 "EXT-ARITH-MAEDA-DELIGNE",
                 "ARITH-MAEDA-TRACE-SIEVE"
+              ]
+            },
+            {
+              "path": "arithmetic/LEHMER_E8_EXCEPTIONAL.md",
+              "locator": "K1 and K2, Théorème (8.2) for the normalized forms at levels 4, 2, 1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEHMER-PRIME-BOUNDS"
               ]
             }
           ],
@@ -1027218,11 +1027485,12 @@
           "title": "Modular Forms, a Computational Approach",
           "citation": "W. Stein, Definition 2.8, (5.3.1), Theorems 5.8 and 9.18.",
           "urls": [
-            "https://www.wstein.org/msri06/refs/stein-book-on-modular-forms.pdf"
+            "https://www.wstein.org/msri06/refs/stein-book-on-modular-forms.pdf",
+            "https://www.wstein.org/msri06/refs/stein-book-on-modular-forms.pdf#page=31"
           ],
           "verification": "source_read",
           "resource_type": "book",
-          "verification_basis": "Eisenstein series and their dilates with trivial character in even weights 4, 8, 12 and the exceptional difference at weight two. Sturm prime-ideal criterion at the prime 2 on projected integral forms at levels 4 and 64, iterated after exact division.",
+          "verification_basis": "Eisenstein series and their dilates with trivial character in even weights 4, 8, 12 and the exceptional difference at weight two. Sturm prime-ideal criterion at the prime 2 on projected integral forms at levels 4 and 64, iterated after exact division. Theorem 2.10 gives the level-one valence formula applied to the coset product in K1.",
           "uses": [
             {
               "path": "arithmetic/LEHMER_TANGENT_DIRECTIONS.md",
@@ -1027246,6 +1027514,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-LEHMER-E8-MODULAR"
+              ]
+            },
+            {
+              "path": "arithmetic/LEHMER_E8_EXCEPTIONAL.md",
+              "locator": "K1, cusp orders by Theorem 2.10 applied to a coset product",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEHMER-LEVEL-FOUR-THETA"
               ]
             }
           ]
@@ -1027522,17 +1027798,27 @@
           "title": "Spherical designs and modular forms of the D4 lattice",
           "citation": "M. Hirao, H. Nozaki and K. Tasaka, arXiv:2303.09000v3, §7 before and including Proposition 7.1.",
           "urls": [
-            "https://arxiv.org/pdf/2303.09000"
+            "https://arxiv.org/pdf/2303.09000",
+            "https://arxiv.org/pdf/2303.09000#page=13"
           ],
           "verification": "source_read",
           "resource_type": "paper",
-          "verification_basis": "Hecke–Schoenberg weighted theta theorem for even lattices in ranks four and eight of level one or two, weight half the rank plus harmonic degree, cuspidal for positive degree.",
+          "verification_basis": "Hecke–Schoenberg weighted theta theorem for even lattices in ranks four and eight of level one or two, weight half the rank plus harmonic degree, cuspidal for positive degree. Section 7 also applies to the even rank-four Gram matrix 2I of level four in K1.",
           "uses": [
             {
               "path": "arithmetic/LEHMER_E8_INCIDENCES.md",
               "locator": "What the design would require and Four traces at two — M. Hirao, H. Nozaki and K. Tasaka, arXiv:2303.09000v3, §7 before and including Proposition 7.1.",
               "role": "mathematical_input",
               "nodes": [
+                "EXT-ARITH-LEHMER-WEIGHTED-THETA"
+              ]
+            },
+            {
+              "path": "arithmetic/LEHMER_E8_EXCEPTIONAL.md",
+              "locator": "K1, §7 before Proposition 7.1 and Proposition 7.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEHMER-LEVEL-FOUR-THETA",
                 "EXT-ARITH-LEHMER-WEIGHTED-THETA"
               ]
             }
@@ -1028007,7 +1028293,8 @@
           "title": "An elementary proof of the multiplicativity of Ramanujan’s tau function using E8",
           "citation": "M. Davidson, hexagon:2612.10147v1, §§4–7, Lemmas 6–7, Propositions 8–10 and Appendix A.",
           "urls": [
-            "https://hexagonmath.org/pdf/2612.10147v1"
+            "https://hexagonmath.org/pdf/2612.10147v1",
+            "https://hexagonmath.org/pdf/2612.10147v1#page=9"
           ],
           "verification": "source_read",
           "resource_type": "preprint",
@@ -1028030,6 +1028317,14 @@
                 "ARITH-LEHMER-E8-GAUSSIAN-LINES",
                 "ARITH-LEHMER-E8-BALANCED-SIGNS",
                 "ARITH-LEHMER-E8-ADAPTED"
+              ]
+            },
+            {
+              "path": "arithmetic/LEHMER_E8_EXCEPTIONAL.md",
+              "locator": "Introduction and K2, Propositions 8–9, equation (7.3)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEHMER-DAVIDSON"
               ]
             }
           ]
@@ -1028282,6 +1028577,51 @@
               "role": "context",
               "nodes": [
                 "ARITH-LEHMER-E8-GAUSSIAN-LINES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-LEHMER-MANGEREL",
+          "title": "Sign changes of Fourier coefficients of holomorphic cusp forms at norm form arguments",
+          "citation": "A. P. Mangerel, Lemma 2.3, pp. 547–548.",
+          "identifiers": {
+            "doi": "10.1017/S0305004123000294"
+          },
+          "urls": [
+            "https://doi.org/10.1017/S0305004123000294"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "For a non-CM level-one Hecke eigencusp form of weight at least two, the prime angles within a fixed reduced progression have the Sato–Tate distribution. Used over Q for Δ with the cyclotomic extension of that modulus.",
+          "uses": [
+            {
+              "path": "arithmetic/LEHMER_E8_EXCEPTIONAL.md",
+              "locator": "K3 following (11), Mangerel, Lemma 2.3, pp. 547–548.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEHMER-PROGRESSION-ST"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-LEHMER-FRISCH-VASERSTEIN",
+          "title": "Polynomial parametrization of Pythagorean quadruples, quintuples and sextuples",
+          "citation": "S. Frisch and L. Vaserstein, arXiv:1106.3493v2, §2, Proposition 2 and Theorem 2.",
+          "urls": [
+            "https://arxiv.org/pdf/1106.3493#page=6"
+          ],
+          "verification": "source_read",
+          "resource_type": "preprint",
+          "verification_basis": "The rank-one quaternion matrix in the proof of Proposition 2 yields a parametrization. K3 counts the fibres and imposes diagonal glue directly.",
+          "uses": [
+            {
+              "path": "arithmetic/LEHMER_E8_EXCEPTIONAL.md",
+              "locator": "K3, Counting the fibres, comparison with the quaternion product preceding (12)",
+              "role": "context",
+              "nodes": [
+                "ARITH-LEHMER-E8-FIVE-SQUARES"
               ]
             }
           ]
@@ -1409570,7 +1409910,7 @@
         },
         {
           "path": "arithmetic/LEHMER_E8_SHARING.md",
-          "sha256": "1042c967ffec2a308a0c85e37366440ab526e00372f93594a2c2cf9d774f0ac7",
+          "sha256": "48d886998389242dac49e518d8918adf96f905924141f44391f0fc162c6f952d",
           "role": "proof",
           "claims": [
             "ARITH-LEHMER-E8-SHARING",
@@ -1409677,6 +1410017,97 @@
           "gaps": [],
           "statements": [],
           "explanation": "Root permutations, complex planes and compression spectra, pure and balanced angle counts, and Gaussian lines on actual shells."
+        },
+        {
+          "path": "arithmetic/LEHMER_E8_EXCEPTIONAL.md",
+          "sha256": "bb427231b332c5f17e33885c7c635100952ed54879e7ff98198ce1434df9f8c5",
+          "role": "proof",
+          "claims": [
+            "ARITH-LEHMER-E8-EXCEPTIONAL",
+            "ARITH-LEHMER-E8-DETERMINANTS",
+            "ARITH-LEHMER-E8-FIVE-SQUARES"
+          ],
+          "dependencies": [
+            "ARITH-LEHMER-E8-REPEATED-PAIRS",
+            "ARITH-LEHMER-E8-GAUSSIAN-LINES",
+            "ARITH-LEHMER-E8-BALANCED-SIGNS",
+            "ARITH-LEHMER-E8-MIXED-PAIRS",
+            "ARITH-LEHMER-E8-GLUE",
+            "ARITH-LEHMER-E8-FORMS",
+            "EXT-ARITH-LEHMER-WEIGHTED-THETA",
+            "EXT-ARITH-LEHMER-LEVEL-FOUR-THETA",
+            "EXT-ARITH-LEHMER-PRIME-BOUNDS",
+            "EXT-ARITH-LEHMER-DAVIDSON",
+            "ARITH-LEHMER-E8-INCIDENCE",
+            "EXT-ARITH-LEHMER-FOUR-SQUARES",
+            "ARITH-LEHMER-INTEGRAL",
+            "ARITH-LEHMER-DEGREE",
+            "EXT-ARITH-LEHMER-PROGRESSION-ST"
+          ],
+          "gaps": [
+            "GOAL-ARITH-LEHMER-NONVANISHING",
+            "VERIFY-ARITH-LEHMER-GEOMETRY"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem K1 (Exceptional blocks).",
+              "kind": "theorem",
+              "line": 44,
+              "title": "Theorem K1 (Exceptional blocks).",
+              "nodes": [
+                "ARITH-LEHMER-E8-EXCEPTIONAL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem K2 (Determinants and variation with the vertical).",
+              "kind": "theorem",
+              "line": 257,
+              "title": "Theorem K2 (Determinants and variation with the vertical).",
+              "nodes": [
+                "ARITH-LEHMER-E8-DETERMINANTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition K3 (Residual test and its scale).",
+              "kind": "proposition",
+              "line": 377,
+              "title": "Proposition K3 (Residual test and its scale).",
+              "nodes": [
+                "ARITH-LEHMER-E8-FIVE-SQUARES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question (the five-square equality).",
+              "kind": "open question",
+              "line": 468,
+              "title": "Open question (the five-square equality).",
+              "nodes": [
+                "GOAL-ARITH-LEHMER-NONVANISHING"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Exceptional line overlaps, positive octic contribution in both Gaussian covers, determinant cancellation and a five-square test for the common sum."
+        },
+        {
+          "path": "arithmetic/check_lehmer_e8_exceptional.py",
+          "sha256": "6d291a4567a7c61d8a31979e7e85d42cd81490c64e02ad4daedcc399680f4b61",
+          "role": "evidence",
+          "claims": [
+            "ARITH-LEHMER-E8-EXCEPTIONAL",
+            "ARITH-LEHMER-E8-DETERMINANTS",
+            "ARITH-LEHMER-E8-FIVE-SQUARES"
+          ],
+          "dependencies": [
+            "ARITH-LEHMER-E8-BALANCED-SIGNS",
+            "ARITH-LEHMER-E8-MIXED-PAIRS"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Direct shell and graph counts, all vertical choices and nonzero five-square representations at 23."
         },
         {
           "path": "../unpublished/universal-binary-codes/pools.py",

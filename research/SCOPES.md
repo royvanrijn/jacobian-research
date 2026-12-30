@@ -71979,7 +71979,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** For g≥2 both rational compact-type tautological rings are Gorenstein exactly when 2g+n<12. The seven-mark genus-two proof uses the stable cycle comparison and two fibre tests. The middle pairing has rank 52,330. All other pairs use Canning–Larson–Schmitt v2. Independent verification is open.
 
-**Authored scope assessment:** In genus six exact cancellation would make all 1365 tangent multiplicities equal on each supersingular family. The split branch count gives eight bits of τ(p)/2^14 and determines the E8 incidence counts in E3. Two D4 angular moments extend this to fourteen bits, excluding 16383/16384 of primes in −1 modulo 691·2^14 in relative natural density. Later bits are uniform at fixed dyadic input precisions. J5 separates the branch types on repeated balanced pairs. For large primes P4 extends to most adapted bases by J4, allowing individual vector multiplicities to change. Requiring common vector weights across four specified covers forces uniformity by J1. Lehmer nonvanishing remains open.
+**Authored scope assessment:** In genus six exact cancellation would make all 1365 tangent multiplicities equal on each supersingular family. The split branch count gives eight bits of τ(p)/2^14 and determines the E8 incidence counts in E3. Two D4 angular moments extend this to fourteen bits, excluding 16383/16384 of primes in −1 modulo 691·2^14 in relative natural density. Later bits are uniform at fixed dyadic input precisions. J5 separates the branch types on repeated balanced pairs. For large primes P4 extends to most adapted bases by J4, allowing individual vector multiplicities to change. Requiring common vector weights across four specified covers forces uniformity by J1. K1 evaluates the positive exceptional sum 72p²+O(p) including overlaps. K2 isolates cancellation in two determinant classes. K3 reduces the outstanding equality to five nonzero squares and rules out a uniform p⁻² bound for the remaining mean. Lehmer nonvanishing remains open.
 
 **Authored scope assessment:** On a simple Weil variety with endomorphism algebra the acting quadratic field, the fibre operations of WT1 miss the determinant. On étale cyclic triple-cover Pryms it is the separate lifts of the canonical linear system that supply integral cycles. Open-image transport is established for the Prym lattices in dimensions four and six. For the eightfold lattice W6 uses cyclic subcovers of a reflection cover to reach the whole domain over ℤ[1/210]. W10 removes 5, also on powers of a very general eightfold, and bounds the loss at 7 on the middle lattice by 7⁸. The integral question remains at 2, 3 and 7. For the W10 kernel volume on a very general cover, W13 forces the full 7⁸ loss under integral Hodge correspondences. W17 tests reduced images separately. W20 expresses the optimal exponent by a pairing and a rank modulo 7 on one Jacobian. W22 realizes the resulting Weil lattice away from 2 and 3 by three labels on one smooth fourfold. W23–W25 exhaust the full Hurwitz components for the W9 representation. Both nineteen-point mergers dominate and retain the sharp 7⁸ loss. W26 tests a possible drop on special twenty-point covers with no extra eightfold in the indicated complement. W27–W30 reduce both tests to finitely many possible divisors cut out by section jumps. The extra eightfold needs a jump of at least two on one side. W31 reduces the two ideals to 80 columns on the marked curve. W33 gives the local pure braid classification. W32, W34 and W35 exclude smooth jumps for specified doubled, triangular and crossed limits after boundary saturation. Arbitrary attachments and other products remain unresolved.
 
@@ -126091,7 +126091,49 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal integer and fraction enumeration on 60 root orbits and written argument. Shell controls at 7, 11 and 23 check examples only. Repeated pairs do not determine the octic sum.
+**Verification limits:** Internal integer and fraction enumeration on 60 root orbits and written argument. Shell controls at 7, 11 and 23 check examples only. K1 evaluates the nonproduct contribution of the type-one lines.
+
+### ARITH-LEHMER-E8-EXCEPTIONAL
+
+[The exceptional Gaussian lines contribute a positive octic sum](arithmetic/LEHMER_E8_EXCEPTIONAL.md)
+
+**Exact scope:** For primes p ≡ −1 mod 24, (8p−12)(p+1) distinct nonproducts of the full Gaussian family meet the type-one lines of J5, with multiplicities two or four. Formula (2) evaluates their octic sum and (6) gives the correction for any adapted unshifted vertical with C=J. Both sums are positive and 72p²+O(p).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. CPython 3.12.3 checks determinant −1, the vertical deletions and the five-square sum at 23 only. Lehmer nonvanishing remains open.
+
+### ARITH-LEHMER-E8-DETERMINANTS
+
+[Separate octic cancellation in the two exceptional determinant classes](arithmetic/LEHMER_E8_EXCEPTIONAL.md)
+
+**Exact scope:** For primes p ≡ −1 mod 24 the remaining nonproducts in each determinant ±1 of the full Gaussian family contribute −36p²+O(p^(3/2)). The other determinants each give 72(τ(p)/p⁴−p−1). At either sign the adapted remaining sum is negative for every vertical when p ≥ 1024. The centered remaining sum across all determinants has root mean square at most 1152p/√(p+1) over adapted verticals.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. CPython 3.12.3 checks determinant −1, the vertical deletions and the five-square sum at 23 only. Lehmer nonvanishing remains open.
+
+### ARITH-LEHMER-E8-FIVE-SQUARES
+
+[Five nonzero squares and the scale of the remaining octic mean](arithmetic/LEHMER_E8_EXCEPTIONAL.md)
+
+**Exact scope:** For primes p ≡ −1 mod 24 the remaining sum at determinant −1 is 24 times a quartic sum over five nonzero coordinates of squared norm p². For either cover the remaining mean is 72τ(p)/p⁷−144/p²+O(p⁻³). Scaled by p^(3/2)/144 it has the semicircle law in each fixed reduced subprogression, uniformly in the choice of vertical. The exact equality at a zero is open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. CPython 3.12.3 checks determinant −1, the vertical deletions and the five-square sum at 23 only. Lehmer nonvanishing remains open.
 
 ### Supporting statements and targets
 
@@ -129836,7 +129878,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-GENUS-TWO-P2** (verification; open): Independently audit the genus-two P2 proof in Chow and cohomology, especially the separating-boundary quotient and the transported V(2,2) relations.
 - **VERIFY-ARITH-COMPACT-TYPE-GORENSTEIN** (verification; open): Independently verify the compact-type classification, especially the seven-mark cycle map, the restriction kernel and the two socle tests. Recompute the flag trace and the middle rank separately.
 - **GOAL-ARITH-LEHMER-NONVANISHING** (mathematical; open): For every prime p ≡ −1 mod 691, is the degree-p elliptic homomorphism class non-tautological in H¹⁰(A₆,Q)? Equivalently, exclude the primitive intersection −(p+1) in (9).
-- **VERIFY-ARITH-LEHMER-GEOMETRY** (verification; open): Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input. Audit S1–S5, especially the finite model, the scheme of lifts and the excess. Audit D1–D3, including the direction counts, the two Sturm projections and the trace distribution. Audit B1–B4, including the weight-four form, the common coordinates, the two calibrations and the separate variations. Audit E1–E5, especially the two residue types, the evaluation lattice, the four calibrations and the independent changes at every precision. Audit P1–P6, especially the finite twist, sampling variance, signed frames, rank of the octic evaluations and simultaneous weights. Audit J1–J5, including the dyadic chain, Gaussian sections, sign rule, adapted sampling and branch asymmetry.
+- **VERIFY-ARITH-LEHMER-GEOMETRY** (verification; open): Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input. Audit S1–S5, especially the finite model, the scheme of lifts and the excess. Audit D1–D3, including the direction counts, the two Sturm projections and the trace distribution. Audit B1–B4, including the weight-four form, the common coordinates, the two calibrations and the separate variations. Audit E1–E5, especially the two residue types, the evaluation lattice, the four calibrations and the independent changes at every precision. Audit P1–P6, especially the finite twist, sampling variance, signed frames, rank of the octic evaluations and simultaneous weights. Audit J1–J5, including the dyadic chain, Gaussian sections, sign rule, adapted sampling and branch asymmetry. Audit K1–K3, especially the overlap subtraction, vertical correction, determinant fibres, five-square multiplicities and progression law.
 - **GAP-ARITH-WEIL-EIGHT-INTEGRAL** (mathematical; open): For the rank-eight Eisenstein module with alternating form and deck action in WT5 at n=4, is the full saturation of the polarization line plus the Weil plane algebraic at every compatible period?
 - **VERIFY-ARITH-WEIL-PRYM** (verification; open): Independently review WT1–WT5, in particular the two ordered-product factors, translation into the connected Prym, saturation, lifted twists and specialization on the fixed lattice. Replay the integer checks.
 - **VERIFY-ARITH-WEIL-EIGHT-TRANSFER** (verification; open): Independently review W6–W9. Check the cyclic degree and evaluation product, integral contractions, twist action and period rank, prime-local marking, spreading and invariant tensor argument on powers.
@@ -130186,7 +130228,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-GENUS-TWO-P2 — verification; open.** [Independently audit the genus-two P2 proof in Chow and cohomology, especially the separating-boundary quotient and the transported V(2,2) relations.](arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md)
 - **VERIFY-ARITH-COMPACT-TYPE-GORENSTEIN — verification; open.** [Independently verify the compact-type classification, especially the seven-mark cycle map, the restriction kernel and the two socle tests. Recompute the flag trace and the middle rank separately.](../unpublished/compact-type-gorenstein/README.md)
 - **GOAL-ARITH-LEHMER-NONVANISHING — mathematical; open.** [For every prime p ≡ −1 mod 691, is the degree-p elliptic homomorphism class non-tautological in H¹⁰(A₆,Q)? Equivalently, exclude the primitive intersection −(p+1) in (9).](arithmetic/LEHMER_ELLIPTIC_CYCLES.md)
-- **VERIFY-ARITH-LEHMER-GEOMETRY — verification; open.** [Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input. Audit S1–S5, especially the finite model, the scheme of lifts and the excess. Audit D1–D3, including the direction counts, the two Sturm projections and the trace distribution. Audit B1–B4, including the weight-four form, the common coordinates, the two calibrations and the separate variations. Audit E1–E5, especially the two residue types, the evaluation lattice, the four calibrations and the independent changes at every precision. Audit P1–P6, especially the finite twist, sampling variance, signed frames, rank of the octic evaluations and simultaneous weights. Audit J1–J5, including the dyadic chain, Gaussian sections, sign rule, adapted sampling and branch asymmetry.](arithmetic/LEHMER_ELLIPTIC_CYCLES.md)
+- **VERIFY-ARITH-LEHMER-GEOMETRY — verification; open.** [Independently audit L1–L5, including the alternating form at two, the specialization, the simultaneous congruences, the chain resolution and the genus-six kernel input. Audit S1–S5, especially the finite model, the scheme of lifts and the excess. Audit D1–D3, including the direction counts, the two Sturm projections and the trace distribution. Audit B1–B4, including the weight-four form, the common coordinates, the two calibrations and the separate variations. Audit E1–E5, especially the two residue types, the evaluation lattice, the four calibrations and the independent changes at every precision. Audit P1–P6, especially the finite twist, sampling variance, signed frames, rank of the octic evaluations and simultaneous weights. Audit J1–J5, including the dyadic chain, Gaussian sections, sign rule, adapted sampling and branch asymmetry. Audit K1–K3, especially the overlap subtraction, vertical correction, determinant fibres, five-square multiplicities and progression law.](arithmetic/LEHMER_ELLIPTIC_CYCLES.md)
 - **GAP-ARITH-WEIL-EIGHT-INTEGRAL — mathematical; open.** [For the rank-eight Eisenstein module with alternating form and deck action in WT5 at n=4, is the full saturation of the polarization line plus the Weil plane algebraic at every compatible period?](arithmetic/WEIL_ROOT_IMAGES.md)
 - **VERIFY-ARITH-WEIL-PRYM — verification; open.** [Independently review WT1–WT5, in particular the two ordered-product factors, translation into the connected Prym, saturation, lifted twists and specialization on the fixed lattice. Replay the integer checks.](arithmetic/WEIL_PRYM_THETA.md)
 - **GOAL-ARITH-UNBOUNDED-QUADRATIC-THREE-RANKS — mathematical; open.** [Are the ordinary class-group three-ranks unbounded in both real and imaginary quadratic fields? Reflection relates the signatures. The twist-rank and hyperelliptic growth premises remain open.](arithmetic/QUADRATIC_THREE_RANK_GROWTH.md)

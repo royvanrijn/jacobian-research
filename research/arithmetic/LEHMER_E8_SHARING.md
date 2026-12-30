@@ -953,12 +953,10 @@ What remains is to exclude
                     =-\frac{72}{p(p-1)}
 \]
 with unit weights in the adapted unshifted cover, where
-\(S_W=p^{-4}\sum_{x\in R_W}H(x)\) as in P3. A possible further
-test is to determine the contribution of the nonproduct blocks
-through the balanced lines of each sign. Every balanced vector lies
-on exactly one product in \(\mathcal U\), hence on \(p\) nonproducts
-there. J5 counts the distinct partners at inner product \(+p\) across
-these nonproducts. To control the octic sum one would still need
-information about how their projected lengths vary with the block.
-No inconsistency of the unweighted joint counts with a spherical
-8-design has been derived. Lehmer nonvanishing remains open.
+\(S_W=p^{-4}\sum_{x\in R_W}H(x)\) as in P3.
+[The exceptional block calculation](LEHMER_E8_EXCEPTIONAL.md)
+shows that the nonproducts through the type-one lines of J5
+contribute \(72p^2+O(p)\) after overlaps. The remaining blocks
+would have to average \(-144/p^2+O(p^{-3})\). The exact equality
+reduces to a sum over five nonzero squares in K3. Lehmer
+nonvanishing remains open.
