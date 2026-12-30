@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 24993 claim/source nodes, 19696 implication rules and 157 documented equivalence components. conditional: 311; falsified: 55; open: 1041; proved: 23586.
+The graph contains 25005 claim/source nodes, 19703 implication rules and 157 documented equivalence components. conditional: 311; falsified: 55; open: 1041; proved: 23598.
 
 The complete endpoint inventory contains 1253 records. Curated topic obligation lists omit 162 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -10007,6 +10007,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** M78–M79 settle discriminant 17 in every admissible weight and give lower proportion at least 3/16 outside Xue among all positive fundamental discriminants. Eventual nonvanishing for every fixed fundamental discriminant stays open. The same bound holds under fixed local conditions away from three. At split three, boundary functions obstruct the direct period argument.
 
+**Authored scope assessment:** M80–M81 give a two-variable split comparison and lower density 3/8 outside Xue among positive fundamental discriminants simultaneously for weights divisible by four outside 0 and 2 modulo nine. The 3/8 bound in all admissible weights remains open. M84–M85 add 1/16 at ramified three for a total of 1/4 in all weights and 7/16 in the seven classes. M86 treats negative split discriminants by a divided L-value. M82–M83 give lower density 3/16 outside Xue among negative discriminants in every admissible weight, also after fixed local conditions away from three.
+
 **Authored scope assessment:** M42–M47 test block discriminant characters simultaneously. On one unbounded sequence every embedded quadratic field has discriminant above exp(c√log m) and every fixed nontrivial field is eventually excluded. Full symmetry still requires transitivity and control of varying fields. The sign certificates at 388 and 772 concern known weights.
 
 **Authored scope assessment:** For k=12·2^m+4, M32–M34 reduce connectivity of the EM3 transposition graph to simultaneous traces on pairs. A disconnected graph requires log M_odd ≥ k log k−O(k) for the block tensor. M35 excludes every proper partition at weight 388 using three places. The estimate for infinitely many weights remains open.
@@ -14036,6 +14038,13 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-MAEDA-TWIST-COMPOSITE-FAMILY](arithmetic/MAEDA_TWIST_NONVANISHING.md) | proved | partial | none in declared routes |
 | [ARITH-MAEDA-TWIST-THREE](arithmetic/MAEDA_TWIST_THREE.md) | proved | partial | none in declared routes |
 | [ARITH-MAEDA-TWIST-POSITIVE-DENSITY](arithmetic/MAEDA_TWIST_THREE.md) | proved | partial | none in declared routes |
+| [ARITH-MAEDA-TWIST-SPLIT](arithmetic/MAEDA_TWIST_SPLIT.md) | proved | partial | none in declared routes |
+| [ARITH-MAEDA-TWIST-SEVEN-WEIGHT-CLASSES](arithmetic/MAEDA_TWIST_SPLIT.md) | proved | partial | none in declared routes |
+| [ARITH-MAEDA-TWIST-NEGATIVE](arithmetic/MAEDA_TWIST_NEGATIVE.md) | proved | partial | none in declared routes |
+| [ARITH-MAEDA-TWIST-NEGATIVE-DENSITY](arithmetic/MAEDA_TWIST_NEGATIVE.md) | proved | partial | none in declared routes |
+| [ARITH-MAEDA-TWIST-RAMIFIED](arithmetic/MAEDA_TWIST_RAMIFIED.md) | proved | partial | none in declared routes |
+| [ARITH-MAEDA-TWIST-RAMIFIED-DENSITY](arithmetic/MAEDA_TWIST_RAMIFIED.md) | proved | partial | none in declared routes |
+| [ARITH-MAEDA-TWIST-NEGATIVE-SPLIT](arithmetic/MAEDA_TWIST_NEGATIVE.md) | proved | partial | none in declared routes |
 | [ARITH-UNIVERSAL-ELLIPTIC-PERIOD](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md) | proved | partial | none in declared routes |
 | [ARITH-UNIVERSAL-PRODUCT-RANGE](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md) | proved | partial | none in declared routes |
 | [ARITH-UNIVERSAL-PRODUCT-WEIGHTS](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md) | proved | partial | none in declared routes |
@@ -14441,7 +14450,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | VERIFY-ARITH-MAEDA-PROJECTORS | verification | open | partial | Independently check M11–M15, including the Petersson bound, propagation of mixed Hecke relations, the slope-three projector and both enlarged lattices. | VERIFY-ARITH-MAEDA-PROJECTORS (open) |
 | VERIFY-ARITH-MAEDA-SQUARE-ZERO | verification | open | partial | Audit M21–M26, especially the Smith pairing, lifting precision, quadratic block at 13, rank loss on four layers and the competing slope estimates for all local projectors. | VERIFY-ARITH-MAEDA-SQUARE-ZERO (open) |
 | VERIFY-ARITH-MAEDA-TRACE-SIEVE | verification | open | partial | Independently review M27–M31, especially the singleton slopes, precision in (59), orientation recovery and exhaustive CRT search with the same subsets for both traces. Replay the weight-128 exclusions. | VERIFY-ARITH-MAEDA-TRACE-SIEVE (open) |
-| VERIFY-ARITH-MAEDA-TWISTS | verification | open | partial | Independently review M71–M79. Check the enlarged order, cancellation and weight period, the four progressions and class group argument, the degree descent at three, cycle orientation, bracket and both density calculations. | VERIFY-ARITH-MAEDA-TWISTS (open) |
+| VERIFY-ARITH-MAEDA-TWISTS | verification | open | partial | Independently review M71–M86. Check the enlarged order, cancellation and weight period, the four progressions and class group argument, the degree descent at three, cycle orientation, bracket and both density calculations. Audit the genus twists, first-order comparison, weight restrictions, negative parity bracket and density bounds. | VERIFY-ARITH-MAEDA-TWISTS (open) |
 | VERIFY-ARITH-MARKED-OCTIC-IMAGINARY-THREE-RANK-THREE-COUNT | verification | open | partial | Specialist proof review of MO1–MO2 and Corollary MO2a: three specialized virtual classes locally cubic at 3, unramified mirror descent, Stewart–Top fixed-congruence degree-eight squarefree-part count, and injective -3D discriminants. Compare the resulting imaginary-quadratic rank-three bound with Kulkarni–Levin Theorem 1.5 and later literature before any current-record or priority claim. | VERIFY-ARITH-MARKED-OCTIC-IMAGINARY-THREE-RANK-THREE-COUNT (open) |
 | VERIFY-ARITH-MAZUR-CRYSTALLINE-TWO | verification | open | partial | Independently audit MC2 and MC2.1. Check both character spaces, period action, weighted reordering, boundary reductions at 16 and 32, the four-value sharpness example and the modularity and conductor inputs. Replay both checks. | VERIFY-ARITH-MAZUR-CRYSTALLINE-TWO (open) |
 | VERIFY-ARITH-MIXED-HODGE-FLAGS | verification | open | partial | Independently audit the mixed flag stabilizer after auxiliary enlargement, the unipotent coset coordinates, regularity in both directions, the effective weight argument and the joint elliptic and CM tests. Check the separate rational presentation criterion for abstract flags. | VERIFY-ARITH-MIXED-HODGE-FLAGS (open) |
@@ -15233,7 +15242,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (9494 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (9506 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

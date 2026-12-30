@@ -194144,7 +194144,7 @@
           "sources": [
             {
               "path": "arithmetic/MAEDA_TWIST_THREE.md",
-              "sha256": "0a461a7ee6a833ca6d412fe2bf1e924544e2e8616053b570e95622685ef8a2a6",
+              "sha256": "1a7b3c0a0b164df385192deb0d024ce8be6570b76308fcafa034a61b4691476f",
               "locator": "M78, (152), M78.1, the cycles at 5 and 17 and the weight-12 calculation"
             },
             {
@@ -194175,7 +194175,7 @@
           "sources": [
             {
               "path": "arithmetic/MAEDA_TWIST_THREE.md",
-              "sha256": "0a461a7ee6a833ca6d412fe2bf1e924544e2e8616053b570e95622685ef8a2a6",
+              "sha256": "1a7b3c0a0b164df385192deb0d024ce8be6570b76308fcafa034a61b4691476f",
               "locator": "M79, arbitrary compatible local specifications away from three, mean three-torsion and squarefree counts"
             },
             {
@@ -194185,6 +194185,223 @@
             }
           ],
           "verification_note": "Internal written proof and exact arithmetic controls with CPython 3.12.3. See VERIFY-ARITH-MAEDA-TWISTS. The general fixed-discriminant target remains open."
+        },
+        {
+          "id": "ARITH-MAEDA-TWIST-SPLIT",
+          "title": "A two-variable period comparison for positive discriminants split at three",
+          "scope": "For fundamental D>1 congruent to 1 modulo 3 and every normalized level-one cusp eigenform of weight k=2w≥12 divisible by four, at every prime above three put x=2^(1−w)a₂−3 and y=7^(1−w)a₇−8. The ratio c_f(D)/c_f(1) is h(−3D)x+b_D y modulo 3(x,y), with b_D given by a fixed forced period and a genus sum at 5D. Modulo π^j the normalized period factors modulo 3^(2j+1). For each f at least three twists among 73, 85, 97 and 193 are nonzero. The ratios to 5 and 13 have obstructions at weights 20 and 200.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_TWIST_SPLIT.md",
+          "checker": "arithmetic/check_maeda_twist_split.py",
+          "artifact_hash": "sha256:115157d50d184b7783f5e59c07e595b4b8a4ccd116f3c5b2485408ec6c86b393",
+          "evidence": [
+            "arithmetic/check_maeda_twist_split.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_TWIST_SPLIT.md",
+              "sha256": "f4e7db869aca6713e4176ae832874f98b4210bebd25c4099f495a92f1d92eab6",
+              "locator": "M80, the comparison on the nonsplit surface and the four projective directions"
+            },
+            {
+              "path": "arithmetic/check_maeda_twist_split.py",
+              "sha256": "115157d50d184b7783f5e59c07e595b4b8a4ccd116f3c5b2485408ec6c86b393",
+              "locator": "tangents, cycles, reference and witness for M80"
+            }
+          ],
+          "verification_note": "Internal written proof with exact arithmetic controls. See VERIFY-ARITH-MAEDA-TWISTS."
+        },
+        {
+          "id": "ARITH-MAEDA-TWIST-SEVEN-WEIGHT-CLASSES",
+          "title": "Lower density 7/16 for positive discriminants in seven weight classes modulo nine",
+          "scope": "Among positive fundamental discriminants the lower proportion outside Xue (1.10) with nonvanishing for all level-one cusp eigenforms simultaneously in every weight k≥12 divisible by four with k mod 9 outside {0,2} is at least 3/8 from split and inert families, rising to 7/16 with M85. The 3/8 assertion over all admissible weights remains open.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_TWIST_SPLIT.md",
+          "checker": "arithmetic/check_maeda_twist_eigenvalues.py",
+          "artifact_hash": "sha256:57e62c671b8f3de5b2f81ef14aab70ece4b6b9b527e1df6ae6f271786c7fde3e",
+          "evidence": [
+            "arithmetic/check_maeda_twist_eigenvalues.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_TWIST_SPLIT.md",
+              "sha256": "f4e7db869aca6713e4176ae832874f98b4210bebd25c4099f495a92f1d92eab6",
+              "locator": "M81, the two Hecke congruences, weight restriction and density calculation"
+            },
+            {
+              "path": "arithmetic/check_maeda_twist_eigenvalues.py",
+              "sha256": "57e62c671b8f3de5b2f81ef14aab70ece4b6b9b527e1df6ae6f271786c7fde3e",
+              "locator": "matrix_classes, binom, prove, row combinations and negative controls modulo 81"
+            }
+          ],
+          "verification_note": "Internal written proof with exact arithmetic controls. See VERIFY-ARITH-MAEDA-TWISTS."
+        },
+        {
+          "id": "ARITH-MAEDA-TWIST-NEGATIVE",
+          "title": "A class number comparison for negative discriminants inert at three",
+          "scope": "For fundamental D<0 congruent to 2 modulo 3 and every normalized level-one cusp eigenform of weight k=2w≥12 with w odd, c_f(|D|)/c_f(7) is integral at each prime above three with residue L(0,χ_D)=2h(D)/#O_D^×. If 3 does not divide h(D), every such twisted central value is nonzero.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_TWIST_NEGATIVE.md",
+          "checker": "arithmetic/check_maeda_twist_negative.py",
+          "artifact_hash": "sha256:8e6fe07ea41282565cc23c6afc9ac551313948f5ecc6f40504cf61851222f43c",
+          "evidence": [
+            "arithmetic/check_maeda_twist_negative.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_TWIST_NEGATIVE.md",
+              "sha256": "c7dfb8a4acc85f2b9892e3c1bc55dfd724b9cc17bff132e021d6dd933a90a812",
+              "locator": "M82, determinant character, genus sum at 77 and the bracket in weight eighteen"
+            },
+            {
+              "path": "arithmetic/check_maeda_twist_negative.py",
+              "sha256": "8e6fe07ea41282565cc23c6afc9ac551313948f5ecc6f40504cf61851222f43c",
+              "locator": "degree_four from the M78 checker, negative_forms and reference"
+            }
+          ],
+          "verification_note": "Internal written proof with exact arithmetic controls. See VERIFY-ARITH-MAEDA-TWISTS."
+        },
+        {
+          "id": "ARITH-MAEDA-TWIST-NEGATIVE-DENSITY",
+          "title": "Complete nonvanishing outside Xue for at least 3/16 of negative discriminants",
+          "scope": "Among negative fundamental discriminants ordered by absolute value, the lower proportion outside Xue (1.10) with complete nonvanishing in every admissible level-one weight is at least 3/16. Among those inert at three it is at least half. Both bounds persist with compatible fixed local conditions away from three.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_TWIST_NEGATIVE.md",
+          "checker": "arithmetic/check_maeda_twist_negative.py",
+          "artifact_hash": "sha256:8e6fe07ea41282565cc23c6afc9ac551313948f5ecc6f40504cf61851222f43c",
+          "evidence": [
+            "arithmetic/check_maeda_twist_negative.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_TWIST_NEGATIVE.md",
+              "sha256": "c7dfb8a4acc85f2b9892e3c1bc55dfd724b9cc17bff132e021d6dd933a90a812",
+              "locator": "M83, mean three-torsion with prescribed local conditions and squarefree counts"
+            },
+            {
+              "path": "arithmetic/check_maeda_twist_negative.py",
+              "sha256": "8e6fe07ea41282565cc23c6afc9ac551313948f5ecc6f40504cf61851222f43c",
+              "locator": "degree_four from the M78 checker, negative_forms and reference"
+            }
+          ],
+          "verification_note": "Written deduction from the negative comparison and the mean 3-torsion theorem. The checker only addresses M82."
+        },
+        {
+          "id": "ARITH-MAEDA-TWIST-RAMIFIED",
+          "title": "Two period comparisons for positive discriminants ramified at three",
+          "scope": "For fundamental D=3d>0, level-one normalized cusp eigenforms of weight k=2w≥12 divisible by four and every place above three, c_f(D)/c_f(12) has residue −h(−d) for d≡1 mod 3, d>4. For d≡2 mod 3 the residue of c_f(D)/c_f(24) is L(−1,χ_D)/3. A nonzero residue gives complete nonvanishing.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_TWIST_RAMIFIED.md",
+          "checker": "arithmetic/check_maeda_twist_ramified.py",
+          "artifact_hash": "sha256:b4bddd6c9eba8d205158b0f15a2d456038e28fa206d6dd7fbd6a00968e2a5d69",
+          "evidence": [
+            "arithmetic/check_maeda_twist_ramified.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_TWIST_RAMIFIED.md",
+              "sha256": "e423427e1f195c08223a451aa0aa70177b28d7da56fb66e8bbb10cb7cca9b7d1",
+              "locator": "M84, index-three sublattice, weighted degree, ramified ranks and bracket arithmetic"
+            },
+            {
+              "path": "arithmetic/check_maeda_twist_ramified.py",
+              "sha256": "b4bddd6c9eba8d205158b0f15a2d456038e28fa206d6dd7fbd6a00968e2a5d69",
+              "locator": "weighted_degree, forms, arithmetic and rank from the M78 checker"
+            }
+          ],
+          "verification_note": "Internal written proof with exact arithmetic controls. See VERIFY-ARITH-MAEDA-TWISTS."
+        },
+        {
+          "id": "ARITH-MAEDA-TWIST-RAMIFIED-DENSITY",
+          "title": "Complete nonvanishing outside Xue for at least 1/4 of positive discriminants",
+          "scope": "Among positive fundamental discriminants the lower proportion outside Xue (1.10) giving complete nonvanishing in all admissible level-one weights is at least 1/4. Among those congruent to 3 modulo nine the lower proportion is at least half. Both bounds allow compatible fixed local conditions away from three.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_TWIST_RAMIFIED.md",
+          "checker": "arithmetic/check_maeda_twist_ramified.py",
+          "artifact_hash": "sha256:b4bddd6c9eba8d205158b0f15a2d456038e28fa206d6dd7fbd6a00968e2a5d69",
+          "evidence": [
+            "arithmetic/check_maeda_twist_ramified.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_TWIST_RAMIFIED.md",
+              "sha256": "e423427e1f195c08223a451aa0aa70177b28d7da56fb66e8bbb10cb7cca9b7d1",
+              "locator": "M85, ramified family at three and the contribution from M79"
+            },
+            {
+              "path": "arithmetic/check_maeda_twist_ramified.py",
+              "sha256": "b4bddd6c9eba8d205158b0f15a2d456038e28fa206d6dd7fbd6a00968e2a5d69",
+              "locator": "weighted_degree, forms, arithmetic and rank from the M78 checker"
+            }
+          ],
+          "verification_note": "Written density deduction. The checker addresses M84."
+        },
+        {
+          "id": "ARITH-MAEDA-TWIST-NEGATIVE-SPLIT",
+          "title": "A special value criterion for negative split discriminants",
+          "scope": "For fundamental D=−n<0 with D≡1 mod 3 and every normalized level-one cusp eigenform of weight k=2w≥12 with w odd, c_f(n)/c_f(8) is integral at each place above three with residue L(−1,χ_{3n})/3. This includes complete nonvanishing at −23.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_TWIST_NEGATIVE.md",
+          "checker": "arithmetic/check_maeda_twist_negative.py",
+          "artifact_hash": "sha256:8e6fe07ea41282565cc23c6afc9ac551313948f5ecc6f40504cf61851222f43c",
+          "evidence": [
+            "arithmetic/check_maeda_twist_negative.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_TWIST_NEGATIVE.md",
+              "sha256": "c7dfb8a4acc85f2b9892e3c1bc55dfd724b9cc17bff132e021d6dd933a90a812",
+              "locator": "M86, genus sign, transfer to the determinant-three surface and comparison at 24"
+            },
+            {
+              "path": "arithmetic/check_maeda_twist_negative.py",
+              "sha256": "8e6fe07ea41282565cc23c6afc9ac551313948f5ecc6f40504cf61851222f43c",
+              "locator": "degree_four from the M78 checker, negative_forms and reference"
+            }
+          ],
+          "verification_note": "Written application of M82 and M84 with their rank tests. Internal only."
         },
         {
           "id": "ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
@@ -198098,7 +198315,7 @@
         {
           "node": "VERIFY-ARITH-MAEDA-TWISTS",
           "kind": "verification",
-          "question": "Independently review M71–M79. Check the enlarged order, cancellation and weight period, the four progressions and class group argument, the degree descent at three, cycle orientation, bracket and both density calculations.",
+          "question": "Independently review M71–M86. Check the enlarged order, cancellation and weight period, the four progressions and class group argument, the degree descent at three, cycle orientation, bracket and both density calculations. Audit the genus twists, first-order comparison, weight restrictions, negative parity bracket and density bounds.",
           "source": "arithmetic/MAEDA_TWIST_NONVANISHING.md"
         },
         {
@@ -198706,6 +198923,7 @@
         "M67–M70 count simultaneous residual systems. At 2039 every stabilized T₂ value hides multiple systems, but the multiplicity count saves only two per 173230 dimensions. The common-field test keeps residue embeddings. A fixed finite set of primes alone allows linearly many components. Estimate (135) would imply sublinearity, which still leaves transitivity open.",
         "M71–M77 give the dyadic comparison, a sixteen-value test and complete nonvanishing for all four twists with odd part p for half the primes p≡15 modulo 16. The composite family includes odd part 33p for every prime p≡287 modulo 528.",
         "M78–M79 settle discriminant 17 in every admissible weight and give lower proportion at least 3/16 outside Xue among all positive fundamental discriminants. Eventual nonvanishing for every fixed fundamental discriminant stays open. The same bound holds under fixed local conditions away from three. At split three, boundary functions obstruct the direct period argument.",
+        "M80–M81 give a two-variable split comparison and lower density 3/8 outside Xue among positive fundamental discriminants simultaneously for weights divisible by four outside 0 and 2 modulo nine. The 3/8 bound in all admissible weights remains open. M84–M85 add 1/16 at ramified three for a total of 1/4 in all weights and 7/16 in the seven classes. M86 treats negative split discriminants by a divided L-value. M82–M83 give lower density 3/16 outside Xue among negative discriminants in every admissible weight, also after fixed local conditions away from three.",
         "M42–M47 test block discriminant characters simultaneously. On one unbounded sequence every embedded quadratic field has discriminant above exp(c√log m) and every fixed nontrivial field is eventually excluded. Full symmetry still requires transitivity and control of varying fields. The sign certificates at 388 and 772 concern known weights.",
         "For k=12·2^m+4, M32–M34 reduce connectivity of the EM3 transposition graph to simultaneous traces on pairs. A disconnected graph requires log M_odd ≥ k log k−O(k) for the block tensor. M35 excludes every proper partition at weight 388 using three places. The estimate for infinitely many weights remains open.",
         "M36–M40 identify the block denominator with the last trace Smith factor of the intermediate order and force large products of its factors. Subleading odd normalization exponents would force a transitive failure to have both degrees d^(1/2+o(1)) and nearly all logarithmic discriminant at large trace coranks. M41 rules out block-field ramification at weight 388. The uniform estimates (73) remain open.",
@@ -576573,7 +576791,7 @@
         "sources": [
           {
             "path": "arithmetic/MAEDA_TWIST_THREE.md",
-            "sha256": "0a461a7ee6a833ca6d412fe2bf1e924544e2e8616053b570e95622685ef8a2a6",
+            "sha256": "1a7b3c0a0b164df385192deb0d024ce8be6570b76308fcafa034a61b4691476f",
             "locator": "M78, Passing from edges to Shintani cycles, Shintani pp. 83–84, 109 and Kohnen–Zagier pp. 182–183"
           }
         ],
@@ -576591,7 +576809,7 @@
         "sources": [
           {
             "path": "arithmetic/MAEDA_TWIST_THREE.md",
-            "sha256": "0a461a7ee6a833ca6d412fe2bf1e924544e2e8616053b570e95622685ef8a2a6",
+            "sha256": "1a7b3c0a0b164df385192deb0d024ce8be6570b76308fcafa034a61b4691476f",
             "locator": "M78, evaluation of the weight-12 residue by the Siegel formula"
           }
         ],
@@ -576616,6 +576834,101 @@
         "evidence_type": "exact_computation"
       },
       {
+        "id": "EXT-ARITH-MAEDA-TWIST-GENUS-SHINTANI",
+        "title": "Level-one Shintani cycles weighted by a genus character",
+        "scope": "For level one in weight 2w, a fundamental auxiliary discriminant d and a fundamental D of sign (−1)^w with dD positive nonsquare, the cycle sum of discriminant dD weighted by ω_d is proportional to c_f(|D|) with factor independent of D, possibly zero. Kohnen (7), Theorem 3 and (12) allow a common prime divisor. A common reversal of orientation does not affect the ratio.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/MAEDA_TWIST_SPLIT.md",
+            "sha256": "f4e7db869aca6713e4176ae832874f98b4210bebd25c4099f495a92f1d92eab6",
+            "locator": "M80, Kohnen Theorem 3 and the genus-weighted formula for d=5"
+          },
+          {
+            "path": "arithmetic/MAEDA_TWIST_NEGATIVE.md",
+            "sha256": "c7dfb8a4acc85f2b9892e3c1bc55dfd724b9cc17bff132e021d6dd933a90a812",
+            "locator": "M82, The cycle at discriminant 77, d=−11 and the orientation of the Pell translation"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EVIDENCE-ARITH-MAEDA-TWIST-SPLIT",
+        "title": "Split period comparison and four genus tests",
+        "scope": "The two normalized tangent systems on 243 forms give six genus traces for D=13,37,73,85,97,193. The weight 12 and 20 brackets are checked. In weight 200 the leading and next coefficients of the determinant have valuations 401 and 399.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/check_maeda_twist_split.py",
+            "sha256": "115157d50d184b7783f5e59c07e595b4b8a4ccd116f3c5b2485408ec6c86b393",
+            "locator": "tangents, cycles, reference and witness for M80"
+          }
+        ],
+        "evidence_type": "exact_computation"
+      },
+      {
+        "id": "EVIDENCE-ARITH-MAEDA-TWIST-EIGENVALUES",
+        "title": "Manin relation certificates at two and seven modulo 81",
+        "scope": "For each of three degree classes the two displayed operator differences reduce to zero modulo 81 against the supplied Manin rows. Adding 27 times the identity fails the tests.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/check_maeda_twist_eigenvalues.py",
+            "sha256": "57e62c671b8f3de5b2f81ef14aab70ece4b6b9b527e1df6ae6f271786c7fde3e",
+            "locator": "matrix_classes, binom, prove, row combinations and negative controls modulo 81"
+          }
+        ],
+        "evidence_type": "exact_computation"
+      },
+      {
+        "id": "EVIDENCE-ARITH-MAEDA-TWIST-NEGATIVE",
+        "title": "Negative parity period ranks and the genus sum at 77",
+        "scope": "In characteristic three the 243 form variables with negative parity give rank 242, increasing to 243 with the evaluation at discriminant 77. The degree-four calculation, two direct bracket values and six divisor-sum comparisons are checked internally.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/check_maeda_twist_negative.py",
+            "sha256": "8e6fe07ea41282565cc23c6afc9ac551313948f5ecc6f40504cf61851222f43c",
+            "locator": "degree_four from the M78 checker, negative_forms and reference"
+          }
+        ],
+        "evidence_type": "exact_computation"
+      },
+      {
+        "id": "EVIDENCE-ARITH-MAEDA-TWIST-RAMIFIED",
+        "title": "Weighted degree and ramified cycle ranks at three",
+        "scope": "Over F₃ the 246 variables give rank 219 before and after the top weight-eight rows for each unit. For each ramified surface the 324-variable test has rank 323, rising to 324 after the reference cycle. Ten finite arithmetic controls are included.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/check_maeda_twist_ramified.py",
+            "sha256": "b4bddd6c9eba8d205158b0f15a2d456038e28fa206d6dd7fbd6a00968e2a5d69",
+            "locator": "weighted_degree, forms, arithmetic and rank from the M78 checker"
+          }
+        ],
+        "evidence_type": "exact_computation"
+      },
+      {
         "id": "GAP-ARITH-MAEDA-TWIST-17",
         "title": "Nonvanishing in the remaining weight classes for discriminant 17",
         "scope": "No vanishing orbit at D=17 in the classes k=2^(2h+5)η for h≥0 and η≡5 mod 8. M78 excludes a zero in every admissible weight.",
@@ -576627,7 +576940,7 @@
         "sources": [
           {
             "path": "arithmetic/MAEDA_TWIST_THREE.md",
-            "sha256": "0a461a7ee6a833ca6d412fe2bf1e924544e2e8616053b570e95622685ef8a2a6",
+            "sha256": "1a7b3c0a0b164df385192deb0d024ce8be6570b76308fcafa034a61b4691476f",
             "locator": "M78 and the cycle at 17"
           }
         ],
@@ -576648,16 +576961,31 @@
             "path": "arithmetic/MAEDA_TWIST_NONVANISHING.md",
             "sha256": "5516206640f05c3986ed101c7cb8665c6e43a0b8a27524c2d2c9ea8323b3fad3",
             "locator": "M72, M75–M77 and Scope and checks"
+          },
+          {
+            "path": "arithmetic/MAEDA_TWIST_SPLIT.md",
+            "sha256": "f4e7db869aca6713e4176ae832874f98b4210bebd25c4099f495a92f1d92eab6",
+            "locator": "M80–M81, split comparison and weight restrictions"
+          },
+          {
+            "path": "arithmetic/MAEDA_TWIST_NEGATIVE.md",
+            "sha256": "c7dfb8a4acc85f2b9892e3c1bc55dfd724b9cc17bff132e021d6dd933a90a812",
+            "locator": "M82–M83 and M86, negative comparisons and density limits"
+          },
+          {
+            "path": "arithmetic/MAEDA_TWIST_RAMIFIED.md",
+            "sha256": "e423427e1f195c08223a451aa0aa70177b28d7da56fb66e8bbb10cb7cca9b7d1",
+            "locator": "M84–M85, ramified comparisons and density"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "active_goal",
-        "next_action": "Treat the cases where the Eisenstein term reaches or exceeds both Hecke precisions in (138)."
+        "next_action": "Treat the cases where the Eisenstein term reaches or exceeds both Hecke precisions in (138). For split positive D control the remaining weight classes 0 and 2 modulo nine. Resolve zero residues in both class number comparisons and handle the other local types."
       },
       {
         "id": "VERIFY-ARITH-MAEDA-TWISTS",
         "title": "Review the dyadic and ternary twist comparisons",
-        "scope": "Independently review M71–M79. Check the enlarged order, cancellation and weight period, the four progressions and class group argument, the degree descent at three, cycle orientation, bracket and both density calculations.",
+        "scope": "Independently review M71–M86. Check the enlarged order, cancellation and weight period, the four progressions and class group argument, the degree descent at three, cycle orientation, bracket and both density calculations. Audit the genus twists, first-order comparison, weight restrictions, negative parity bracket and density bounds.",
         "topic": "arithmetic",
         "kind": "gap",
         "origin": "internal",
@@ -576671,13 +576999,28 @@
           },
           {
             "path": "arithmetic/MAEDA_TWIST_THREE.md",
-            "sha256": "0a461a7ee6a833ca6d412fe2bf1e924544e2e8616053b570e95622685ef8a2a6",
+            "sha256": "1a7b3c0a0b164df385192deb0d024ce8be6570b76308fcafa034a61b4691476f",
             "locator": "M78, M78.1, M79 and Exact checks"
+          },
+          {
+            "path": "arithmetic/MAEDA_TWIST_SPLIT.md",
+            "sha256": "f4e7db869aca6713e4176ae832874f98b4210bebd25c4099f495a92f1d92eab6",
+            "locator": "M80–M81, split comparison and weight restrictions"
+          },
+          {
+            "path": "arithmetic/MAEDA_TWIST_NEGATIVE.md",
+            "sha256": "c7dfb8a4acc85f2b9892e3c1bc55dfd724b9cc17bff132e021d6dd933a90a812",
+            "locator": "M82–M83 and M86, negative comparisons and density limits"
+          },
+          {
+            "path": "arithmetic/MAEDA_TWIST_RAMIFIED.md",
+            "sha256": "e423427e1f195c08223a451aa0aa70177b28d7da56fb66e8bbb10cb7cca9b7d1",
+            "locator": "M84–M85, ramified comparisons and density"
           }
         ],
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
-        "next_action": "Replay both twist checkers and the KRW differences separately. Check the top stabilizer relation, both changes of modulus, the Shintani projection and the local specifications at two and three."
+        "next_action": "Replay both twist checkers and the KRW differences separately. Check the top stabilizer relation, both changes of modulus, the Shintani projection and the local specifications at two and three. Check both genus orientations, the uniform precision, the four projective directions, the operator identities modulo 81, the cycle at 77 and the Cohen denominators. Audit the ramified transfer, weighted filtration, residual ranks and the negative split sign. Replay the four additional checkers."
       },
       {
         "id": "EXT-ARITH-NICOLAS-SERRE-FINITE",
@@ -891785,7 +892128,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/MAEDA_TWIST_THREE.md",
-          "sha256": "0a461a7ee6a833ca6d412fe2bf1e924544e2e8616053b570e95622685ef8a2a6",
+          "sha256": "1a7b3c0a0b164df385192deb0d024ce8be6570b76308fcafa034a61b4691476f",
           "locator": "M78, (152), M78.1, the cycles at 5 and 17 and the weight-12 calculation"
         }
       },
@@ -891802,8 +892145,138 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/MAEDA_TWIST_THREE.md",
-          "sha256": "0a461a7ee6a833ca6d412fe2bf1e924544e2e8616053b570e95622685ef8a2a6",
+          "sha256": "1a7b3c0a0b164df385192deb0d024ce8be6570b76308fcafa034a61b4691476f",
           "locator": "M79, arbitrary compatible local specifications away from three, mean three-torsion and squarefree counts"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-TWIST-SPLIT",
+        "premises": [
+          "ARITH-MAEDA-TWIST-THREE",
+          "EXT-ARITH-MAEDA-TWIST-GENUS-SHINTANI",
+          "EXT-ARITH-MAEDA-TWIST-XUE",
+          "EVIDENCE-ARITH-MAEDA-TWIST-SPLIT",
+          "EVIDENCE-ARITH-MAEDA-TWIST-EIGENVALUES",
+          "EXT-CLASSICAL-FIXED-MODULUS-PNT-AP"
+        ],
+        "conclusion": "ARITH-MAEDA-TWIST-SPLIT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_TWIST_SPLIT.md",
+          "sha256": "f4e7db869aca6713e4176ae832874f98b4210bebd25c4099f495a92f1d92eab6",
+          "locator": "M80, the comparison on the nonsplit surface and the four projective directions"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-TWIST-SEVEN-WEIGHT-CLASSES",
+        "premises": [
+          "ARITH-MAEDA-TWIST-SPLIT",
+          "ARITH-MAEDA-TWIST-POSITIVE-DENSITY",
+          "EVIDENCE-ARITH-MAEDA-TWIST-EIGENVALUES",
+          "EXT-ARITH-QUADRATIC-THREE-LOCAL-MOMENTS",
+          "EXT-CLASSICAL-FIXED-MODULUS-PNT-AP",
+          "EXT-ARITH-MAEDA-TWIST-XUE",
+          "ARITH-MAEDA-TWIST-RAMIFIED-DENSITY"
+        ],
+        "conclusion": "ARITH-MAEDA-TWIST-SEVEN-WEIGHT-CLASSES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_TWIST_SPLIT.md",
+          "sha256": "f4e7db869aca6713e4176ae832874f98b4210bebd25c4099f495a92f1d92eab6",
+          "locator": "M81, the two Hecke congruences, weight restriction and density calculation"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-TWIST-NEGATIVE",
+        "premises": [
+          "ARITH-MAEDA-TWIST-THREE",
+          "EXT-ARITH-MAEDA-TWIST-GENUS-SHINTANI",
+          "EXT-ARITH-MAEDA-TWIST-XUE",
+          "EXT-ARITH-MAEDA-TWIST-COHEN",
+          "EXT-ARITH-MAEDA-TWIST-SIEGEL",
+          "EXT-HECKE-CLASS-NUMBER-FORMULA",
+          "EVIDENCE-ARITH-MAEDA-TWIST-NEGATIVE"
+        ],
+        "conclusion": "ARITH-MAEDA-TWIST-NEGATIVE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_TWIST_NEGATIVE.md",
+          "sha256": "c7dfb8a4acc85f2b9892e3c1bc55dfd724b9cc17bff132e021d6dd933a90a812",
+          "locator": "M82, determinant character, genus sum at 77 and the bracket in weight eighteen"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-TWIST-NEGATIVE-DENSITY",
+        "premises": [
+          "ARITH-MAEDA-TWIST-NEGATIVE",
+          "ARITH-MAEDA-TWIST-POSITIVE-DENSITY",
+          "EXT-ARITH-QUADRATIC-THREE-LOCAL-MOMENTS",
+          "EXT-CLASSICAL-FIXED-MODULUS-PNT-AP",
+          "EXT-ARITH-MAEDA-TWIST-XUE"
+        ],
+        "conclusion": "ARITH-MAEDA-TWIST-NEGATIVE-DENSITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_TWIST_NEGATIVE.md",
+          "sha256": "c7dfb8a4acc85f2b9892e3c1bc55dfd724b9cc17bff132e021d6dd933a90a812",
+          "locator": "M83, mean three-torsion with prescribed local conditions and squarefree counts"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-TWIST-RAMIFIED",
+        "premises": [
+          "ARITH-MAEDA-TWIST-THREE",
+          "EXT-ARITH-MAEDA-TWIST-XUE",
+          "EXT-ARITH-MAEDA-TWIST-SIEGEL",
+          "EXT-HECKE-CLASS-NUMBER-FORMULA",
+          "EVIDENCE-ARITH-MAEDA-TWIST-RAMIFIED"
+        ],
+        "conclusion": "ARITH-MAEDA-TWIST-RAMIFIED",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_TWIST_RAMIFIED.md",
+          "sha256": "e423427e1f195c08223a451aa0aa70177b28d7da56fb66e8bbb10cb7cca9b7d1",
+          "locator": "M84, index-three sublattice, weighted degree, ramified ranks and bracket arithmetic"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-TWIST-RAMIFIED-DENSITY",
+        "premises": [
+          "ARITH-MAEDA-TWIST-RAMIFIED",
+          "ARITH-MAEDA-TWIST-POSITIVE-DENSITY",
+          "EXT-ARITH-QUADRATIC-THREE-LOCAL-MOMENTS",
+          "EXT-CLASSICAL-FIXED-MODULUS-PNT-AP",
+          "EXT-ARITH-MAEDA-TWIST-XUE"
+        ],
+        "conclusion": "ARITH-MAEDA-TWIST-RAMIFIED-DENSITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_TWIST_RAMIFIED.md",
+          "sha256": "e423427e1f195c08223a451aa0aa70177b28d7da56fb66e8bbb10cb7cca9b7d1",
+          "locator": "M85, ramified family at three and the contribution from M79"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-TWIST-NEGATIVE-SPLIT",
+        "premises": [
+          "ARITH-MAEDA-TWIST-NEGATIVE",
+          "ARITH-MAEDA-TWIST-RAMIFIED",
+          "EXT-ARITH-MAEDA-TWIST-GENUS-SHINTANI",
+          "EXT-ARITH-MAEDA-TWIST-XUE"
+        ],
+        "conclusion": "ARITH-MAEDA-TWIST-NEGATIVE-SPLIT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_TWIST_NEGATIVE.md",
+          "sha256": "c7dfb8a4acc85f2b9892e3c1bc55dfd724b9cc17bff132e021d6dd933a90a812",
+          "locator": "M86, genus sign, transfer to the determinant-three surface and comparison at 24"
         }
       },
       {
@@ -891816,7 +892289,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/MAEDA_TWIST_THREE.md",
-          "sha256": "0a461a7ee6a833ca6d412fe2bf1e924544e2e8616053b570e95622685ef8a2a6",
+          "sha256": "1a7b3c0a0b164df385192deb0d024ce8be6570b76308fcafa034a61b4691476f",
           "locator": "M78, specialization to 17 including all weights in (144)"
         }
       },
@@ -947513,6 +947986,24 @@
                 "EXT-CLASSICAL-FIXED-MODULUS-PNT-AP",
                 "ARITH-MAEDA-TWIST-POSITIVE-DENSITY"
               ]
+            },
+            {
+              "path": "arithmetic/MAEDA_TWIST_SPLIT.md",
+              "locator": "M81, the zero-density count for odd parts in Xue (1.10) via M79",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CLASSICAL-FIXED-MODULUS-PNT-AP",
+                "ARITH-MAEDA-TWIST-SEVEN-WEIGHT-CLASSES"
+              ]
+            },
+            {
+              "path": "arithmetic/MAEDA_TWIST_NEGATIVE.md",
+              "locator": "M83, the zero-density count for odd parts in Xue (1.10) via M79",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CLASSICAL-FIXED-MODULUS-PNT-AP",
+                "ARITH-MAEDA-TWIST-NEGATIVE-DENSITY"
+              ]
             }
           ],
           "verification": "source_read",
@@ -989149,6 +989640,33 @@
                 "EXT-ARITH-QUADRATIC-THREE-LOCAL-MOMENTS",
                 "ARITH-MAEDA-TWIST-POSITIVE-DENSITY"
               ]
+            },
+            {
+              "path": "arithmetic/MAEDA_TWIST_SPLIT.md",
+              "locator": "M81, Corollary 4(a) with local conditions for imaginary quadratic fields",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-QUADRATIC-THREE-LOCAL-MOMENTS",
+                "ARITH-MAEDA-TWIST-SEVEN-WEIGHT-CLASSES"
+              ]
+            },
+            {
+              "path": "arithmetic/MAEDA_TWIST_NEGATIVE.md",
+              "locator": "M83, Corollary 4(a) with local conditions for imaginary quadratic fields",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-QUADRATIC-THREE-LOCAL-MOMENTS",
+                "ARITH-MAEDA-TWIST-NEGATIVE-DENSITY"
+              ]
+            },
+            {
+              "path": "arithmetic/MAEDA_TWIST_RAMIFIED.md",
+              "locator": "M85, Corollary 4(a) with inertness at three",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-QUADRATIC-THREE-LOCAL-MOMENTS",
+                "ARITH-MAEDA-TWIST-RAMIFIED-DENSITY"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1022548,6 +1023066,33 @@
                 "EXT-HECKE-CLASS-NUMBER-FORMULA",
                 "ARITH-MAEDA-TWIST-THREE"
               ]
+            },
+            {
+              "path": "arithmetic/MAEDA_TWIST_SPLIT.md",
+              "locator": "M80, imaginary quadratic specialization of Theorem 19.12",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-CLASS-NUMBER-FORMULA",
+                "ARITH-MAEDA-TWIST-SPLIT"
+              ]
+            },
+            {
+              "path": "arithmetic/MAEDA_TWIST_NEGATIVE.md",
+              "locator": "M82, imaginary quadratic specialization of Theorem 19.12",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-CLASS-NUMBER-FORMULA",
+                "ARITH-MAEDA-TWIST-NEGATIVE"
+              ]
+            },
+            {
+              "path": "arithmetic/MAEDA_TWIST_RAMIFIED.md",
+              "locator": "M84, class number formula as in M76",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-CLASS-NUMBER-FORMULA",
+                "ARITH-MAEDA-TWIST-RAMIFIED"
+              ]
             }
           ],
           "local_sources": [
@@ -1050582,6 +1051127,15 @@
                 "ARITH-MAEDA-TWIST-COMPARISON",
                 "ARITH-MAEDA-TWIST-WEIGHT-PERIOD"
               ]
+            },
+            {
+              "path": "arithmetic/MAEDA_TWIST_NEGATIVE.md",
+              "locator": "M82, Theorem 9.1 for κ=3 over Q with trivial class character",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-MAEDA-TWIST-COHEN",
+                "ARITH-MAEDA-TWIST-NEGATIVE"
+              ]
             }
           ]
         },
@@ -1052125,7 +1052679,8 @@
           "title": "Proportion of Hecke eigenforms with nonzero central L-values II",
           "citation": "Hui Xue, arXiv:2612.44072v1, (1.4)–(1.6), Theorems 1.1–1.2, Lemmas 3.3–3.4, 4.1, 4.4 and Proposition 6.1.",
           "urls": [
-            "https://arxiv.org/pdf/2612.44072"
+            "https://arxiv.org/pdf/2612.44072",
+            "https://arxiv.org/pdf/2612.44072#page=2"
           ],
           "verification": "source_read",
           "resource_type": "paper",
@@ -1052152,6 +1052707,26 @@
                 "EXT-ARITH-MAEDA-TWIST-XUE",
                 "ARITH-MAEDA-TWIST-THREE",
                 "ARITH-MAEDA-TWIST-POSITIVE-DENSITY"
+              ]
+            },
+            {
+              "path": "arithmetic/MAEDA_TWIST_SPLIT.md",
+              "locator": "M80–M81, field of definition, (1.5) and exclusion of (1.10)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-MAEDA-TWIST-XUE",
+                "ARITH-MAEDA-TWIST-SPLIT",
+                "ARITH-MAEDA-TWIST-SEVEN-WEIGHT-CLASSES"
+              ]
+            },
+            {
+              "path": "arithmetic/MAEDA_TWIST_NEGATIVE.md",
+              "locator": "M82–M83, field of definition, (1.5) and exclusion of (1.10)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-MAEDA-TWIST-XUE",
+                "ARITH-MAEDA-TWIST-NEGATIVE",
+                "ARITH-MAEDA-TWIST-NEGATIVE-DENSITY"
               ]
             }
           ]
@@ -1052230,7 +1052805,8 @@
           "title": "From quadratic functions to modular functions",
           "citation": "Don Zagier, §2, equation (3) and Supplement to Theorem 1, (7).",
           "urls": [
-            "https://people.mpim-bonn.mpg.de/zagier/files/scanned/QuadraticToModularFunctions/fulltext.pdf#page=5"
+            "https://people.mpim-bonn.mpg.de/zagier/files/scanned/QuadraticToModularFunctions/fulltext.pdf#page=5",
+            "https://people.mpim-bonn.mpg.de/zagier/files/scanned/QuadraticToModularFunctions/fulltext.pdf#page=4"
           ],
           "verification": "source_read",
           "resource_type": "paper",
@@ -1052244,6 +1052820,121 @@
               "nodes": [
                 "EXT-ARITH-MAEDA-TWIST-SIEGEL",
                 "ARITH-MAEDA-TWIST-THREE"
+              ]
+            },
+            {
+              "path": "arithmetic/MAEDA_TWIST_SPLIT.md",
+              "locator": "M80, divisor sum for real quadratic discriminants, (3) and (7)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-MAEDA-TWIST-SIEGEL",
+                "ARITH-MAEDA-TWIST-SPLIT"
+              ]
+            },
+            {
+              "path": "arithmetic/MAEDA_TWIST_NEGATIVE.md",
+              "locator": "M82, divisor sum for real quadratic discriminants, (3) and (7)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-MAEDA-TWIST-SIEGEL",
+                "ARITH-MAEDA-TWIST-NEGATIVE"
+              ]
+            },
+            {
+              "path": "arithmetic/MAEDA_TWIST_RAMIFIED.md",
+              "locator": "M84, the Siegel divisor sum in M78",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-MAEDA-TWIST-SIEGEL",
+                "ARITH-MAEDA-TWIST-RAMIFIED"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-MAEDA-TWIST-KOHNEN",
+          "title": "Fourier Coefficients of Modular Forms of Half-Integral Weight",
+          "citation": "Winfried Kohnen, Math. Ann. 271 (1985), 237–268, (7), Theorem 3 and (12), pp. 240–241.",
+          "urls": [
+            "https://gdz.sub.uni-goettingen.de/iiif/image/gdz:PPN235181684_0271:00000246/full/1200,/0/default.jpg",
+            "https://gdz.sub.uni-goettingen.de/iiif/image/gdz:PPN235181684_0271:00000247/full/1200,/0/default.jpg"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Theorem 3 at level one with signed fundamental auxiliary index. Formula (7) specifies the cycle orientation and (12) the coefficient product.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/MAEDA_TWIST_SPLIT.md",
+              "locator": "M80, Theorem 3 at level one with signed fundamental auxiliary index. Formula (7) specifies the cycle orientation and (12) the coefficient product.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-MAEDA-TWIST-GENUS-SHINTANI",
+                "ARITH-MAEDA-TWIST-SPLIT"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-MAEDA-TWIST-BGK",
+          "title": "Shintani lifts and fractional derivatives for harmonic weak Maass forms",
+          "citation": "Kathrin Bringmann, Pavel Guerzhoy and Ben Kane, corrected author PDF, (1.1), (3.1) and (3.5).",
+          "urls": [
+            "https://www.mi.uni-koeln.de/Bringmann/Shintani.pdf#page=2"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "The discriminant powers cancel in (1.1). Equations (3.1) and (3.5) give the genus character and Pell cycle convention.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/MAEDA_TWIST_SPLIT.md",
+              "locator": "M80, The discriminant powers cancel in (1.1). Equations (3.1) and (3.5) give the genus character and Pell cycle convention.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-MAEDA-TWIST-GENUS-SHINTANI",
+                "ARITH-MAEDA-TWIST-SPLIT"
+              ]
+            },
+            {
+              "path": "arithmetic/MAEDA_TWIST_NEGATIVE.md",
+              "locator": "M82, The discriminant powers cancel in (1.1). Equations (3.1) and (3.5) give the genus character and Pell cycle convention.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-MAEDA-TWIST-GENUS-SHINTANI",
+                "ARITH-MAEDA-TWIST-NEGATIVE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-MAEDA-TWIST-CASAZZA-DE-VERA",
+          "title": "p-adic families of d-th Shintani liftings",
+          "citation": "Daniele Casazza and Carlos de Vera-Piquero, arXiv:1912.05655, §2.2, (9)–(13).",
+          "urls": [
+            "https://arxiv.org/pdf/1912.05655#page=7"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "At level one with trivial character the adjoint lift has a single divisor term and a common nonzero normalization in (11)–(13).",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/MAEDA_TWIST_SPLIT.md",
+              "locator": "M80, At level one with trivial character the adjoint lift has a single divisor term and a common nonzero normalization in (11)–(13).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-MAEDA-TWIST-GENUS-SHINTANI",
+                "ARITH-MAEDA-TWIST-SPLIT"
+              ]
+            },
+            {
+              "path": "arithmetic/MAEDA_TWIST_NEGATIVE.md",
+              "locator": "M82, At level one with trivial character the adjoint lift has a single divisor term and a common nonzero normalization in (11)–(13).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-MAEDA-TWIST-GENUS-SHINTANI",
+                "ARITH-MAEDA-TWIST-NEGATIVE"
               ]
             }
           ]
@@ -1052623,7 +1053314,8 @@
           "title": "Hecke eigenvalues in level 1 modulo powers of 2 and 3: Hatada’s question (1981) and the Coleman–Stein conjecture",
           "citation": "D. Niedbala Giraudin, Hexagon 2611.00035v1, Lemma 13.",
           "urls": [
-            "https://hexagonmath.org/pdf/2611.00035v1"
+            "https://hexagonmath.org/pdf/2611.00035v1",
+            "https://hexagonmath.org/pdf/2611.00035v1#page=10"
           ],
           "resource_type": "paper",
           "verification": "source_read",
@@ -1052636,6 +1053328,15 @@
               "nodes": [
                 "ARITH-KRW-TWO-512",
                 "ARITH-KRW-TWO-QF3-DIGITS"
+              ]
+            },
+            {
+              "path": "arithmetic/MAEDA_TWIST_SPLIT.md",
+              "locator": "M81, Lemmas 7 and 8 and the Manin relation calculation modulo 81",
+              "role": "context",
+              "nodes": [
+                "ARITH-MAEDA-TWIST-SEVEN-WEIGHT-CLASSES",
+                "EVIDENCE-ARITH-MAEDA-TWIST-EIGENVALUES"
               ]
             }
           ]
@@ -1440989,7 +1441690,7 @@
         },
         {
           "path": "arithmetic/MAEDA_TWIST_THREE.md",
-          "sha256": "0a461a7ee6a833ca6d412fe2bf1e924544e2e8616053b570e95622685ef8a2a6",
+          "sha256": "1a7b3c0a0b164df385192deb0d024ce8be6570b76308fcafa034a61b4691476f",
           "role": "proof",
           "claims": [
             "ARITH-MAEDA-TWIST-THREE",
@@ -1441057,6 +1441758,226 @@
           ],
           "statements": [],
           "explanation": "Finite period relations, two oriented cycle evaluations, bracket and character controls for M78."
+        },
+        {
+          "path": "arithmetic/MAEDA_TWIST_SPLIT.md",
+          "sha256": "f4e7db869aca6713e4176ae832874f98b4210bebd25c4099f495a92f1d92eab6",
+          "role": "proof",
+          "claims": [
+            "ARITH-MAEDA-TWIST-SPLIT",
+            "ARITH-MAEDA-TWIST-SEVEN-WEIGHT-CLASSES",
+            "EXT-ARITH-MAEDA-TWIST-GENUS-SHINTANI"
+          ],
+          "dependencies": [
+            "ARITH-MAEDA-TWIST-THREE",
+            "EXT-ARITH-MAEDA-TWIST-XUE",
+            "EVIDENCE-ARITH-MAEDA-TWIST-SPLIT",
+            "EVIDENCE-ARITH-MAEDA-TWIST-EIGENVALUES",
+            "EXT-CLASSICAL-FIXED-MODULUS-PNT-AP",
+            "ARITH-MAEDA-TWIST-POSITIVE-DENSITY",
+            "EXT-ARITH-QUADRATIC-THREE-LOCAL-MOMENTS",
+            "ARITH-MAEDA-TWIST-RAMIFIED-DENSITY"
+          ],
+          "gaps": [
+            "GAP-ARITH-MAEDA-TWIST-FIXED",
+            "VERIFY-ARITH-MAEDA-TWISTS"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem M80 (Twisted comparison at all precisions).",
+              "kind": "theorem",
+              "line": 11,
+              "title": "Theorem M80 (Twisted comparison at all precisions).",
+              "nodes": [
+                "ARITH-MAEDA-TWIST-SPLIT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary M81 (Seven classes of weights).",
+              "kind": "corollary",
+              "line": 390,
+              "title": "Corollary M81 (Seven classes of weights).",
+              "nodes": [
+                "ARITH-MAEDA-TWIST-SEVEN-WEIGHT-CLASSES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Uniform split comparison, four projective directions and the seven weight classes giving the positive 7/16 bound with M85."
+        },
+        {
+          "path": "arithmetic/check_maeda_twist_split.py",
+          "sha256": "115157d50d184b7783f5e59c07e595b4b8a4ccd116f3c5b2485408ec6c86b393",
+          "role": "evidence",
+          "claims": [
+            "EVIDENCE-ARITH-MAEDA-TWIST-SPLIT"
+          ],
+          "dependencies": [
+            "EVIDENCE-ARITH-MAEDA-TWIST-THREE",
+            "EVIDENCE-ARITH-MAEDA-TWIST-DIGITS"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-MAEDA-TWISTS"
+          ],
+          "statements": [],
+          "explanation": "The two normalized tangent systems on 243 forms give six genus traces for D=13,37,73,85,97,193. The weight 12 and 20 brackets are checked. In weight 200 the leading and next coefficients of the determinant have valuations 401 and 399."
+        },
+        {
+          "path": "arithmetic/check_maeda_twist_eigenvalues.py",
+          "sha256": "57e62c671b8f3de5b2f81ef14aab70ece4b6b9b527e1df6ae6f271786c7fde3e",
+          "role": "evidence",
+          "claims": [
+            "EVIDENCE-ARITH-MAEDA-TWIST-EIGENVALUES"
+          ],
+          "dependencies": [
+            "EVIDENCE-ARITH-MAEDA-TWIST-THREE"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-MAEDA-TWISTS"
+          ],
+          "statements": [],
+          "explanation": "For each of three degree classes the two displayed operator differences reduce to zero modulo 81 against the supplied Manin rows. Adding 27 times the identity fails the tests."
+        },
+        {
+          "path": "arithmetic/MAEDA_TWIST_RAMIFIED.md",
+          "sha256": "e423427e1f195c08223a451aa0aa70177b28d7da56fb66e8bbb10cb7cca9b7d1",
+          "role": "proof",
+          "claims": [
+            "ARITH-MAEDA-TWIST-RAMIFIED",
+            "ARITH-MAEDA-TWIST-RAMIFIED-DENSITY"
+          ],
+          "dependencies": [
+            "ARITH-MAEDA-TWIST-THREE",
+            "EXT-ARITH-MAEDA-TWIST-XUE",
+            "EXT-ARITH-MAEDA-TWIST-SIEGEL",
+            "EXT-HECKE-CLASS-NUMBER-FORMULA",
+            "EVIDENCE-ARITH-MAEDA-TWIST-RAMIFIED",
+            "ARITH-MAEDA-TWIST-POSITIVE-DENSITY",
+            "EXT-ARITH-QUADRATIC-THREE-LOCAL-MOMENTS",
+            "EXT-CLASSICAL-FIXED-MODULUS-PNT-AP"
+          ],
+          "gaps": [
+            "GAP-ARITH-MAEDA-TWIST-FIXED",
+            "VERIFY-ARITH-MAEDA-TWISTS"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem M84 (Two ramified comparisons).",
+              "kind": "theorem",
+              "line": 2,
+              "title": "Theorem M84 (Two ramified comparisons).",
+              "nodes": [
+                "ARITH-MAEDA-TWIST-RAMIFIED"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary M85.** Among positive fundamental discriminants",
+              "kind": "corollary",
+              "line": 313,
+              "title": "Corollary M85.** Among positive fundamental discriminants",
+              "nodes": [
+                "ARITH-MAEDA-TWIST-RAMIFIED-DENSITY"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Index-three transfer, weighted ranks and density in the ramified family."
+        },
+        {
+          "path": "arithmetic/check_maeda_twist_ramified.py",
+          "sha256": "b4bddd6c9eba8d205158b0f15a2d456038e28fa206d6dd7fbd6a00968e2a5d69",
+          "role": "evidence",
+          "claims": [
+            "EVIDENCE-ARITH-MAEDA-TWIST-RAMIFIED"
+          ],
+          "dependencies": [
+            "EVIDENCE-ARITH-MAEDA-TWIST-THREE",
+            "EVIDENCE-ARITH-MAEDA-TWIST-DIGITS"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-MAEDA-TWISTS"
+          ],
+          "statements": [],
+          "explanation": "Over F₃ the 246 variables give rank 219 before and after the top weight-eight rows for each unit. For each ramified surface the 324-variable test has rank 323, rising to 324 after the reference cycle. Ten finite arithmetic controls are included."
+        },
+        {
+          "path": "arithmetic/MAEDA_TWIST_NEGATIVE.md",
+          "sha256": "c7dfb8a4acc85f2b9892e3c1bc55dfd724b9cc17bff132e021d6dd933a90a812",
+          "role": "proof",
+          "claims": [
+            "ARITH-MAEDA-TWIST-NEGATIVE",
+            "ARITH-MAEDA-TWIST-NEGATIVE-DENSITY",
+            "ARITH-MAEDA-TWIST-NEGATIVE-SPLIT"
+          ],
+          "dependencies": [
+            "ARITH-MAEDA-TWIST-THREE",
+            "EXT-ARITH-MAEDA-TWIST-GENUS-SHINTANI",
+            "EXT-ARITH-MAEDA-TWIST-XUE",
+            "EXT-ARITH-MAEDA-TWIST-COHEN",
+            "EXT-ARITH-MAEDA-TWIST-SIEGEL",
+            "EXT-HECKE-CLASS-NUMBER-FORMULA",
+            "EVIDENCE-ARITH-MAEDA-TWIST-NEGATIVE",
+            "ARITH-MAEDA-TWIST-POSITIVE-DENSITY",
+            "EXT-ARITH-QUADRATIC-THREE-LOCAL-MOMENTS",
+            "EXT-CLASSICAL-FIXED-MODULUS-PNT-AP",
+            "ARITH-MAEDA-TWIST-RAMIFIED"
+          ],
+          "gaps": [
+            "GAP-ARITH-MAEDA-TWIST-FIXED",
+            "VERIFY-ARITH-MAEDA-TWISTS"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem M82 (Negative discriminant comparison).",
+              "kind": "theorem",
+              "line": 2,
+              "title": "Theorem M82 (Negative discriminant comparison).",
+              "nodes": [
+                "ARITH-MAEDA-TWIST-NEGATIVE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary M83 (Negative discriminant density).",
+              "kind": "corollary",
+              "line": 255,
+              "title": "Corollary M83 (Negative discriminant density).",
+              "nodes": [
+                "ARITH-MAEDA-TWIST-NEGATIVE-DENSITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary M86 (Negative split discriminants).",
+              "kind": "corollary",
+              "line": 282,
+              "title": "Corollary M86 (Negative split discriminants).",
+              "nodes": [
+                "ARITH-MAEDA-TWIST-NEGATIVE-SPLIT"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Negative parity, one-edge comparison at 77, Cohen bracket and density for negative discriminants."
+        },
+        {
+          "path": "arithmetic/check_maeda_twist_negative.py",
+          "sha256": "8e6fe07ea41282565cc23c6afc9ac551313948f5ecc6f40504cf61851222f43c",
+          "role": "evidence",
+          "claims": [
+            "EVIDENCE-ARITH-MAEDA-TWIST-NEGATIVE"
+          ],
+          "dependencies": [
+            "EVIDENCE-ARITH-MAEDA-TWIST-THREE",
+            "EVIDENCE-ARITH-MAEDA-TWIST-DIGITS"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-MAEDA-TWISTS"
+          ],
+          "statements": [],
+          "explanation": "In characteristic three the 243 form variables with negative parity give rank 242, increasing to 243 with the evaluation at discriminant 77. The degree-four calculation, two direct bracket values and six divisor-sum comparisons are checked internally."
         },
         {
           "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",

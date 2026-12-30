@@ -499,10 +499,13 @@ division by three. In the Bernoulli calculation above one now has
 Hence \(h(-3D)=-A_2\) and
 \(L(-1,\chi_D)\equiv-(A_1+A_2)/(2D)\equiv -A_2\bmod3\).
 The same bracket calculation gives \(c(D)/3\equiv h(-3D)\bmod3\).
-Extending this step to arbitrary weights would require control of
-the first contribution surviving cycle summation. The boundary
-functions above neither prove nor refute such a comparison.
-The proposed lower density \(3/8\) remains open by this route.
+The [twisted comparison M80](MAEDA_TWIST_SPLIT.md) computes the
+first two Hecke derivatives on the nonsplit surface. The weight-20
+example there excludes a literal extension of (152). The positive
+lower bound in all weights increases to \(1/4\) by
+[M85](MAEDA_TWIST_RAMIFIED.md#density). The bound \(3/8\) in
+all weights remains open. See also [M82–M83 and M86](MAEDA_TWIST_NEGATIVE.md)
+for negative discriminants.
 
 ## Exact checks
 
