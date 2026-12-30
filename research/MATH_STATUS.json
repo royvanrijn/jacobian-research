@@ -196215,6 +196215,66 @@
               "units": "fraction of primes in that set"
             }
           ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-431-SIMULTANEOUS",
+          "title": "Simultaneous 431 approximation with an order condition and subpower exceptional count",
+          "state": "proved",
+          "scope": "On the 431 and 228442499 Kummer surface, both complete Brauer diagonals at 61 and 8689, infinity and any finite list from one set S admit simultaneous approximation on infinitely many positive-rank common twists if no later prime divides any of the four unit group orders at an earlier prime. For every eta > 0 the number of primes outside S up to x is O_eta(x^eta). One extra prime in S needs no list condition.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
+            "arithmetic/HECKE_KUMMER_PENCIL.md",
+            "arithmetic/HECKE_KUMMER_JETS.md",
+            "arithmetic/HECKE_KUMMER_SIGNS_UNIT.md",
+            "arithmetic/HECKE_KUMMER_ORIGIN.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument using the enlarged ratio-pencil group, a graph sign bound, jet descent and unit paths on the origin branches. The inherited finite certificates cover only their stated tests. No independent review or effective prime cutoff.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
+              "sha256": "eeddbaf74a4775a97a82259e7a993b603c21b3cdb84a584dd62d2a4e2cba7db6",
+              "locator": "Theorem (Simultaneous approximation with an order condition)."
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-KUMMER-431-BINARY-PLUS-ONE",
+          "title": "One arbitrary sufficiently large prime with old binary data and a criterion for full precision",
+          "state": "proved",
+          "scope": "For every sufficiently large p, the whole p-adic factor and infinity admit simultaneous approximation with some product of opens in every compatible binary pattern at 61 and 8689. Full old precision is equivalent to hitting a fixed finite list of old opens with rational chart points reducing to the supported orbit at p. The witnesses may depend on p.",
+          "canonical_source": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
+            "arithmetic/HECKE_KUMMER_PENCIL.md",
+            "arithmetic/HECKE_KUMMER_JETS.md",
+            "arithmetic/HECKE_KUMMER_SIGNS_UNIT.md",
+            "arithmetic/HECKE_KUMMER_ORIGIN.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument using the enlarged ratio-pencil group, a graph sign bound, jet descent and unit paths on the origin branches. The inherited finite certificates cover only their stated tests. No independent review or effective prime cutoff.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
+              "sha256": "eeddbaf74a4775a97a82259e7a993b603c21b3cdb84a584dd62d2a4e2cba7db6",
+              "locator": "Theorem (One extra prime with binary prescription and a finite list of old opens)."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -198599,6 +198659,24 @@
           "kind": "verification",
           "question": "Audit the character counts and mixed-row descent, the graph nonvanishing estimate, subgroup intersections and the passage to full disks.",
           "source": "arithmetic/HECKE_KUMMER_ORDERS.md"
+        },
+        {
+          "node": "GAP-ARITH-HECKE-KUMMER-431-INITIALIZATION",
+          "kind": "mathematical",
+          "question": "For all sufficiently large p, does every primitive old open in the finite list at 61 and 8689 admit a rational chart point reducing into the supported orbit at p?",
+          "source": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md"
+        },
+        {
+          "node": "GAP-ARITH-HECKE-KUMMER-431-COFINITE-SIMULTANEOUS",
+          "kind": "mathematical",
+          "question": "Can both complete diagonals at 61 and 8689 and infinity be combined with all finite sets of sufficiently large additional primes, with a single cutoff and no order condition?",
+          "source": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md"
+        },
+        {
+          "node": "VERIFY-ARITH-HECKE-KUMMER-431-SIMULTANEOUS",
+          "kind": "verification",
+          "question": "Audit the cyclic fibre sieve, scalar and nodal actions, prescribed graph signs, translated jets, the origin auxiliary curve and the passive preimages in both simultaneous theorems.",
+          "source": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md"
         }
       ],
       "scope_notes": [
@@ -199553,7 +199631,10 @@
         "GAP-ARITH-HECKE-DYADIC-LOG-TRIANGLE",
         "GAP-ARITH-HECKE-KUMMER-431-SEPARATE-COLUMNS",
         "VERIFY-ARITH-HECKE-KUMMER-431-DIRECT",
-        "VERIFY-ARITH-HECKE-KUMMER-431-ORDERS"
+        "VERIFY-ARITH-HECKE-KUMMER-431-ORDERS",
+        "GAP-ARITH-HECKE-KUMMER-431-INITIALIZATION",
+        "GAP-ARITH-HECKE-KUMMER-431-COFINITE-SIMULTANEOUS",
+        "VERIFY-ARITH-HECKE-KUMMER-431-SIMULTANEOUS"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -561763,9 +561844,14 @@
             "path": "arithmetic/HECKE_KUMMER_DENSITY.md",
             "sha256": "b0d46b824ea82475f18c3c63e112efeeab47e56bd9f8d4c0c54578d38b8762f7",
             "locator": "Full factors in increasing order and Finite certificate and scope"
+          },
+          {
+            "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
+            "sha256": "eeddbaf74a4775a97a82259e7a993b603c21b3cdb84a584dd62d2a4e2cba7db6",
+            "locator": "Remaining obligations"
           }
         ],
-        "next_action": "Treat the omitted places, including 2 and 431, while preserving arbitrary simultaneous opens at the exceptional pair and the good factors. The density-one argument uses a large lower cutoff and arithmetic deletions."
+        "next_action": "Resolve the old initialization and arbitrary finite lists of large primes, including collisions of new characteristics with earlier orders. The small omitted places, including 2 and 431, also require simultaneous control."
       },
       {
         "id": "GAP-ARITH-HECKE-KUMMER-431-ERH-FREE-DENSITY",
@@ -585404,6 +585490,290 @@
             "locator": "Inherited JA5 and JA8 scalar bounds only. Internal replay with .venv/bin/python -B research/plurality-stability/check_three_cell_junction_arclength.py. No independent review."
           }
         ]
+      },
+      {
+        "id": "EXT-HECKE-KUMMER-431-LENSTRA-ORDERS",
+        "title": "An upper bound of Lenstra for a prescribed set of orders",
+        "scope": "Proposition 1.9(a) bounds the weighted number of elliptic curves over a prime field with an order in a prescribed subset of the Hasse interval. Only the upper bound is used.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_PENCIL.md",
+            "sha256": "bf0fb9536ab3604e9b6c9c50417acefe318068580666e4047bc147d237801167",
+            "locator": "A supply of cyclic fibres, Lenstra, Proposition 1.9(a), p. 657"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HECKE-KUMMER-431-WEIL-II",
+        "title": "Deligne on compact supports and weights",
+        "scope": "Weil II §1.4 and Corollary 3.3.4 for first compactly supported cohomology on a smooth open curve with a pure lisse sheaf of weight one.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_SIGNS_UNIT.md",
+            "sha256": "81b357ca62ce699f062155b15a96c23be5d6175664dd5f48b6b03aecc960b789",
+            "locator": "The complete sums, trace formula and weights"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "SRC-HECKE-KUMMER-431-ORDER-ESTIMATES",
+        "title": "Fixed-line estimates for the 431 surface",
+        "scope": "Use the fixed-line involutions, formula (IV), the elementary divisibility in (V), and the extended subgroup range with its degree dependence.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_LARGE_ORDERS.md",
+            "sha256": "8bbb8d2b022af8070dbe75e4ea8d95e1b0395df9290d01fe705040e3b801f58d",
+            "locator": "The reduction for large orders, (IV) and (V), and Eliminating a high-order missed pair"
+          },
+          {
+            "path": "arithmetic/HECKE_KUMMER_ORDERS.md",
+            "sha256": "6a147865808a8072c4d05f1d8145cbcc83b61dd17212c7c3e57e5f6186e35f95",
+            "locator": "A single active row and The endpoint near the square root, including (B)"
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
+        "id": "SRC-HECKE-KUMMER-431-LIMITING-PLANES",
+        "title": "Limiting tangent planes on the translated graph",
+        "scope": "Use sign independence, tangent-plane specialization, addition against axes and coordinate planes, and the plane curve estimate. These steps precede any preimage closure argument.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_SMALL_ORDERS.md",
+            "sha256": "c9906c132d9817a01d7168ea71c1b0f09194dcfb959d2b19f3cd4c511bc35392",
+            "locator": "Independent maps on a fixed surface through From the graph to a plane curve"
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
+        "id": "SRC-HECKE-KUMMER-431-RETURN-STEPS",
+        "title": "Torsion exclusions, old cosets, mixed lines and axes",
+        "scope": "Use the signed main set, the characteristic-zero torsion tests, the fixed old exponents and primitive logarithms, gluing sections, axis entry and the final real approximation argument.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_DENSITY.md",
+            "sha256": "b0d46b824ea82475f18c3c63e112efeeab47e56bd9f8d4c0c54578d38b8762f7",
+            "locator": "The regions on a split or nonsplit reduction, Excluding small components, From exceptional-place approximation to whole main disks and Opening the mixed lines"
+          },
+          {
+            "path": "arithmetic/HECKE_KUMMER_BOUNDARY.md",
+            "sha256": "7e4ec65b6c26623faa13edb9b57b18bbff4cc015cf96b1cb6978866025fb14aa",
+            "locator": "Entering one axis at a time"
+          },
+          {
+            "path": "arithmetic/HECKE_KUMMER_LOCALIZATION.md",
+            "sha256": "5721fa42b5f31d45bf4b054f51c277936a103f356e6bbffd64648847ada762f6",
+            "locator": "Precision, real points and infinitude"
+          }
+        ],
+        "evidence_type": "written"
+      },
+      {
+        "id": "ARITH-HECKE-KUMMER-431-PENCIL-UNITS",
+        "title": "Large orders in the supported orbit of the ratio pencil",
+        "scope": "At all sufficiently large primes the normal closure of characteristic units in the enlarged group has a stable orbit containing the main directions and every ordinary point with a coordinate order above p^(1/2+epsilon), for any fixed epsilon > 0. The orbit has relative size tending to one.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_PENCIL.md",
+            "sha256": "bf0fb9536ab3604e9b6c9c50417acefe318068580666e4047bc147d237801167",
+            "locator": "Theorem (Large orders in the supported orbit)."
+          }
+        ],
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal"
+      },
+      {
+        "id": "ARITH-HECKE-KUMMER-431-GRAPH-JETS",
+        "title": "A jet estimate for prescribed translation orders below the square root",
+        "scope": "For fixed beta > 0, H tending to infinity below p^(1/2−beta) and sufficiently many fixed translates with orders in [H^0.999,H], a curve of degree O(H^(91/80)) contains the indicated pairs except for O(H^(182/80)) points.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_JETS.md",
+            "sha256": "12985edccb87e431ff647b418de390b8614308b386094a4bfe2306a6f0c63cf1",
+            "locator": "Lemma (Auxiliary curve below the square root)."
+          }
+        ],
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal"
+      },
+      {
+        "id": "ARITH-HECKE-KUMMER-431-GRAPH-SIGNS",
+        "title": "Simultaneous graph signs after unit scalings",
+        "scope": "On either unit twist there are ceil(log_2 p) odd prime unit scalings of polylogarithmic size for which any one prescribed graph sign pattern occurs at O(p (log p)^C) input pairs.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_SIGNS_UNIT.md",
+            "sha256": "81b357ca62ce699f062155b15a96c23be5d6175664dd5f48b6b03aecc960b789",
+            "locator": "Lemma (Prescribed graph signs)."
+          }
+        ],
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal"
+      },
+      {
+        "id": "ARITH-HECKE-KUMMER-431-ORIGIN-UNITS",
+        "title": "One large orbit on the punctured origin branches",
+        "scope": "For each fixed epsilon > 0 at all sufficiently large p, every value with at least one of the two elliptic orders or the toric order at least p^epsilon lies in a single orbit under the two unit laws and the gluing powers.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_ORIGIN.md",
+            "sha256": "b9091d5e0e06fb12624682131d10e836a333964cbc331bf95c3bf6b6a0b7b7c9",
+            "locator": "Proposition (Unit operations on an origin branch)."
+          }
+        ],
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal"
+      },
+      {
+        "id": "ARITH-HECKE-KUMMER-431-ORIGIN-RETURNS",
+        "title": "Origin-branch preimages avoiding a fixed modulus",
+        "scope": "For fixed M and sufficiently large p depending on M, ordinary disks and the origin axes supply both punctured origin branches by unit steps and elliptic scalars prime to pM.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_ORIGIN.md",
+            "sha256": "b9091d5e0e06fb12624682131d10e836a333964cbc331bf95c3bf6b6a0b7b7c9",
+            "locator": "Proposition (Origin branches with a fixed set of earlier places)."
+          }
+        ],
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal"
+      },
+      {
+        "id": "ARITH-HECKE-KUMMER-431-UNIT-ORBIT",
+        "title": "A supported orbit missing only subpower many main points",
+        "scope": "For all sufficiently large p, the enlarged group has a stable orbit of the normal closure of characteristic units containing every main direction and all ordinary points of order at least p^delta in either coordinate, for each fixed delta > 0 with cutoff depending on delta. At most p^o(1) main points remain.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
+            "sha256": "eeddbaf74a4775a97a82259e7a993b603c21b3cdb84a584dd62d2a4e2cba7db6",
+            "locator": "Proposition (Unit orbits down to any fixed positive power)."
+          }
+        ],
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal"
+      },
+      {
+        "id": "ARITH-HECKE-KUMMER-431-FIXED-MODULI",
+        "title": "Reaching ordinary disks with fixed return moduli",
+        "scope": "For any fixed even M at all sufficiently large primes p, every ordinary disk can be reached from the supported orbit by units, translation, graph involution and ordinary-to-ordinary elliptic scalars prime to pM.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
+            "sha256": "eeddbaf74a4775a97a82259e7a993b603c21b3cdb84a584dd62d2a4e2cba7db6",
+            "locator": "Lemma (Fixed passive moduli)."
+          }
+        ],
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal"
+      },
+      {
+        "id": "GAP-ARITH-HECKE-KUMMER-431-INITIALIZATION",
+        "title": "Full old precision with one arbitrary sufficiently large extra prime",
+        "scope": "For all sufficiently large p, does every primitive old open in the finite list at 61 and 8689 admit a rational chart point reducing into the supported orbit at p?",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
+            "sha256": "eeddbaf74a4775a97a82259e7a993b603c21b3cdb84a584dd62d2a4e2cba7db6",
+            "locator": "Remaining obligations"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "next_action": "Test the old higher labels and the 269-component in the initialization. Forward reachability from the large orbit does not imply entry into it."
+      },
+      {
+        "id": "GAP-ARITH-HECKE-KUMMER-431-COFINITE-SIMULTANEOUS",
+        "title": "Simultaneous approximation at arbitrary finite sets of large primes",
+        "scope": "Can both complete diagonals at 61 and 8689 and infinity be combined with all finite sets of sufficiently large additional primes, with a single cutoff and no order condition?",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
+            "sha256": "eeddbaf74a4775a97a82259e7a993b603c21b3cdb84a584dd62d2a4e2cba7db6",
+            "locator": "Remaining obligations"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "next_action": "Remove the possible tiny unit orbits or bypass them uniformly, and handle cycles of divisibility among active characteristics and passive orders including the valuation step for axes."
+      },
+      {
+        "id": "VERIFY-ARITH-HECKE-KUMMER-431-SIMULTANEOUS",
+        "title": "Review the supported 431 orbit and simultaneous returns",
+        "scope": "Audit the cyclic fibre sieve, scalar and nodal actions, prescribed graph signs, translated jets, the origin auxiliary curve and the passive preimages in both simultaneous theorems.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
+            "sha256": "eeddbaf74a4775a97a82259e7a993b603c21b3cdb84a584dd62d2a4e2cba7db6",
+            "locator": "Remaining obligations"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Check geometric invariants and uniformity in all degree bounds, then verify the old binary starts, the fixed-modulus restriction and both orders of the prime induction."
       }
     ],
     "implications": [
@@ -900583,6 +900953,177 @@
           "locator": "TVS1–TVS2, continuation of the two-arm comparison, short returns and parity"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "RULE-ARITH-HECKE-KUMMER-431-PENCIL-UNITS",
+        "premises": [
+          "EXT-HECKE-KUMMER-431-LENSTRA-ORDERS",
+          "SRC-HECKE-KUMMER-431-ORDER-ESTIMATES",
+          "ARITH-HECKE-KUMMER-431-OPPOSITE-ROWS",
+          "ARITH-HECKE-KUMMER-431-DIRECTION-CURVES",
+          "ARITH-HECKE-KUMMER-431-PRODUCT",
+          "SRC-HECKE-KUMMER-431-INFINITE",
+          "SRC-HECKE-KUMMER-431-UNIFORM",
+          "SRC-HECKE-KUMMER-431-ESCAPE"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-PENCIL-UNITS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_PENCIL.md",
+          "sha256": "bf0fb9536ab3604e9b6c9c50417acefe318068580666e4047bc147d237801167",
+          "locator": "Theorem (Large orders in the supported orbit)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-KUMMER-431-GRAPH-JETS",
+        "premises": [
+          "SRC-HECKE-KUMMER-431-LIMITING-PLANES",
+          "ARITH-HECKE-KUMMER-431-DIRECTION-CURVES",
+          "SRC-HECKE-KUMMER-431-UNIFORM"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-GRAPH-JETS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_JETS.md",
+          "sha256": "12985edccb87e431ff647b418de390b8614308b386094a4bfe2306a6f0c63cf1",
+          "locator": "Lemma (Auxiliary curve below the square root)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-KUMMER-431-GRAPH-SIGNS",
+        "premises": [
+          "EXT-HECKE-KUMMER-431-WEIL-II",
+          "SRC-HECKE-KUMMER-431-ESCAPE"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-GRAPH-SIGNS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_SIGNS_UNIT.md",
+          "sha256": "81b357ca62ce699f062155b15a96c23be5d6175664dd5f48b6b03aecc960b789",
+          "locator": "Lemma (Prescribed graph signs)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-KUMMER-431-ORIGIN-UNITS",
+        "premises": [
+          "ARITH-HECKE-KUMMER-431-BRANCH-POWER",
+          "ARITH-HECKE-KUMMER-431-BOUNDARY-INTERSECTION",
+          "SRC-HECKE-KUMMER-431-ORDER-ESTIMATES",
+          "SRC-HECKE-KUMMER-431-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-ORIGIN-UNITS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_ORIGIN.md",
+          "sha256": "b9091d5e0e06fb12624682131d10e836a333964cbc331bf95c3bf6b6a0b7b7c9",
+          "locator": "Proposition (Unit operations on an origin branch)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-KUMMER-431-ORIGIN-RETURNS",
+        "premises": [
+          "ARITH-HECKE-KUMMER-431-ORIGIN-UNITS",
+          "SRC-HECKE-KUMMER-431-LIMITING-PLANES",
+          "SRC-HECKE-KUMMER-431-ORDER-ESTIMATES",
+          "SRC-HECKE-KUMMER-431-RETURN-STEPS",
+          "SRC-HECKE-KUMMER-431-DENSITY",
+          "ARITH-HECKE-KUMMER-431-BOUNDARY-INTERSECTION"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-ORIGIN-RETURNS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_ORIGIN.md",
+          "sha256": "b9091d5e0e06fb12624682131d10e836a333964cbc331bf95c3bf6b6a0b7b7c9",
+          "locator": "Proposition (Origin branches with a fixed set of earlier places)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-KUMMER-431-SIMULTANEOUS",
+        "premises": [
+          "ARITH-HECKE-KUMMER-431-UNIT-ORBIT",
+          "ARITH-HECKE-KUMMER-431-ORIGIN-UNITS",
+          "SRC-HECKE-KUMMER-431-RETURN-STEPS",
+          "SRC-HECKE-KUMMER-431-PERMUTATIONS",
+          "SRC-HECKE-KUMMER-431-TRACE",
+          "SRC-HECKE-KUMMER-431-DENSITY",
+          "SRC-HECKE-KUMMER-431-UNIFORM",
+          "SRC-HECKE-KUMMER-431-FOUR",
+          "ARITH-HECKE-KUMMER-431-EXCEPTIONAL-APPROXIMATION",
+          "EXT-FALTINGS-SATZ7"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-SIMULTANEOUS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
+          "sha256": "eeddbaf74a4775a97a82259e7a993b603c21b3cdb84a584dd62d2a4e2cba7db6",
+          "locator": "Theorem (Simultaneous approximation with an order condition)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-KUMMER-431-UNIT-ORBIT",
+        "premises": [
+          "ARITH-HECKE-KUMMER-431-PENCIL-UNITS",
+          "ARITH-HECKE-KUMMER-431-GRAPH-JETS",
+          "ARITH-HECKE-KUMMER-431-GRAPH-SIGNS",
+          "ARITH-HECKE-KUMMER-431-BOUNDARY-INTERSECTION",
+          "SRC-HECKE-KUMMER-431-ORDER-ESTIMATES"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-UNIT-ORBIT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
+          "sha256": "eeddbaf74a4775a97a82259e7a993b603c21b3cdb84a584dd62d2a4e2cba7db6",
+          "locator": "Proposition (Unit orbits down to any fixed positive power)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-KUMMER-431-FIXED-MODULI",
+        "premises": [
+          "ARITH-HECKE-KUMMER-431-UNIT-ORBIT",
+          "SRC-HECKE-KUMMER-431-RETURN-STEPS",
+          "SRC-HECKE-KUMMER-431-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-FIXED-MODULI",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
+          "sha256": "eeddbaf74a4775a97a82259e7a993b603c21b3cdb84a584dd62d2a4e2cba7db6",
+          "locator": "Lemma (Fixed passive moduli)."
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-KUMMER-431-BINARY-PLUS-ONE",
+        "premises": [
+          "ARITH-HECKE-KUMMER-431-FIXED-MODULI",
+          "ARITH-HECKE-KUMMER-431-ORIGIN-RETURNS",
+          "ARITH-HECKE-KUMMER-431-MARKED-RANK-ONE",
+          "ARITH-HECKE-KUMMER-431-CUBIC-SWITCH",
+          "SRC-HECKE-KUMMER-431-SWITCH",
+          "SRC-HECKE-KUMMER-431-RETURN-STEPS",
+          "SRC-HECKE-KUMMER-431-PERMUTATIONS",
+          "SRC-HECKE-KUMMER-431-TRACE",
+          "SRC-HECKE-KUMMER-431-DENSITY",
+          "SRC-HECKE-KUMMER-431-UNIFORM",
+          "SRC-HECKE-KUMMER-431-FOUR",
+          "ARITH-HECKE-KUMMER-431-EXCEPTIONAL-APPROXIMATION",
+          "EXT-FALTINGS-SATZ7"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-431-BINARY-PLUS-ONE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
+          "sha256": "eeddbaf74a4775a97a82259e7a993b603c21b3cdb84a584dd62d2a4e2cba7db6",
+          "locator": "Theorem (One extra prime with binary prescription and a finite list of old opens)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1018357,7 +1018898,8 @@
           "title": "Factoring Integers with Elliptic Curves",
           "citation": "H. W. Lenstra, Jr., Annals of Mathematics 126 (1987), 649–673.",
           "urls": [
-            "https://pages.cs.wisc.edu/~cs812-1/Lenstra1987.pdf"
+            "https://pages.cs.wisc.edu/~cs812-1/Lenstra1987.pdf",
+            "https://pages.cs.wisc.edu/~cs812-1/Lenstra1987.pdf#page=10"
           ],
           "verification": "source_read",
           "resource_type": "paper",
@@ -1018370,6 +1018912,15 @@
                 "EXT-CM-FIXED-CLASS-ESTIMATES",
                 "CM-FIXED-SMALL-ENDOMORPHISMS",
                 "CM-FIXED-LEGENDRE-OBSTRUCTION"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_PENCIL.md",
+              "locator": "Proposition 1.9(a), p. 657, upper bound for orders in the cyclic fibre sieve",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-KUMMER-431-LENSTRA-ORDERS",
+                "ARITH-HECKE-KUMMER-431-PENCIL-UNITS"
               ]
             }
           ]
@@ -1043107,6 +1043658,14 @@
                 "ARITH-HECKE-KUMMER-431-DENSITY-ONE",
                 "ARITH-HECKE-KUMMER-431-SIGNED-MAIN"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
+              "locator": "Main theorem and §§8–9, simultaneous independence for the CM square",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-SIMULTANEOUS"
+              ]
             }
           ]
         },
@@ -1060838,6 +1061397,28 @@
           "verification": "citation_only",
           "verification_basis": "Historical attribution. The classification is used as stated in the proof of Cadoret–Moonen Proposition 6.2. The original scan was not consulted.",
           "local_sources": []
+        },
+        {
+          "id": "REF-HECKE-KUMMER-WEIL-II",
+          "title": "La conjecture de Weil II",
+          "citation": "P. Deligne, Publications Mathématiques de l'IHÉS 52 (1980), 137–252.",
+          "urls": [
+            "https://publications.ias.edu/sites/default/files/Number40.pdf#page=26",
+            "https://publications.ias.edu/sites/default/files/Number40.pdf#page=70"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_SIGNS_UNIT.md",
+              "locator": "§1.4 and Corollary 3.3.4, compact support trace formula and weights",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-KUMMER-431-WEIL-II",
+                "ARITH-HECKE-KUMMER-431-GRAPH-SIGNS"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1452749,6 +1453330,219 @@
           ],
           "statements": [],
           "explanation": "TVS1–TVS3 separate trivalent vertices using signed jumps, even with arbitrary four-valent contacts. Multiple separated stars and chains of short connections remain open."
+        },
+        {
+          "path": "arithmetic/HECKE_KUMMER_PENCIL.md",
+          "sha256": "bf0fb9536ab3604e9b6c9c50417acefe318068580666e4047bc147d237801167",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-KUMMER-431-PENCIL-UNITS"
+          ],
+          "dependencies": [
+            "EXT-HECKE-KUMMER-431-LENSTRA-ORDERS",
+            "SRC-HECKE-KUMMER-431-ORDER-ESTIMATES",
+            "ARITH-HECKE-KUMMER-431-OPPOSITE-ROWS",
+            "ARITH-HECKE-KUMMER-431-DIRECTION-CURVES",
+            "ARITH-HECKE-KUMMER-431-PRODUCT",
+            "SRC-HECKE-KUMMER-431-INFINITE",
+            "SRC-HECKE-KUMMER-431-UNIFORM",
+            "SRC-HECKE-KUMMER-431-ESCAPE"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-KUMMER-431-SIMULTANEOUS"
+          ],
+          "explanation": "At all sufficiently large primes the normal closure of characteristic units in the enlarged group has a stable orbit containing the main directions and every ordinary point with a coordinate order above p^(1/2+epsilon), for any fixed epsilon > 0. The orbit has relative size tending to one.",
+          "statements": [
+            {
+              "locator": "Theorem (Large orders in the supported orbit).",
+              "kind": "theorem",
+              "line": 32,
+              "title": "Theorem (Large orders in the supported orbit).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-PENCIL-UNITS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_KUMMER_JETS.md",
+          "sha256": "12985edccb87e431ff647b418de390b8614308b386094a4bfe2306a6f0c63cf1",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-KUMMER-431-GRAPH-JETS"
+          ],
+          "dependencies": [
+            "SRC-HECKE-KUMMER-431-LIMITING-PLANES",
+            "ARITH-HECKE-KUMMER-431-DIRECTION-CURVES",
+            "SRC-HECKE-KUMMER-431-UNIFORM"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-KUMMER-431-SIMULTANEOUS"
+          ],
+          "explanation": "For fixed beta > 0, H tending to infinity below p^(1/2−beta) and sufficiently many fixed translates with orders in [H^0.999,H], a curve of degree O(H^(91/80)) contains the indicated pairs except for O(H^(182/80)) points.",
+          "statements": [
+            {
+              "locator": "Lemma (Auxiliary curve below the square root).",
+              "kind": "lemma",
+              "line": 2,
+              "title": "Lemma (Auxiliary curve below the square root).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-GRAPH-JETS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_KUMMER_SIGNS_UNIT.md",
+          "sha256": "81b357ca62ce699f062155b15a96c23be5d6175664dd5f48b6b03aecc960b789",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-KUMMER-431-GRAPH-SIGNS"
+          ],
+          "dependencies": [
+            "EXT-HECKE-KUMMER-431-WEIL-II",
+            "SRC-HECKE-KUMMER-431-ESCAPE"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-KUMMER-431-SIMULTANEOUS"
+          ],
+          "explanation": "On either unit twist there are ceil(log_2 p) odd prime unit scalings of polylogarithmic size for which any one prescribed graph sign pattern occurs at O(p (log p)^C) input pairs.",
+          "statements": [
+            {
+              "locator": "Lemma (Prescribed graph signs).",
+              "kind": "lemma",
+              "line": 7,
+              "title": "Lemma (Prescribed graph signs).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-GRAPH-SIGNS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_KUMMER_ORIGIN.md",
+          "sha256": "b9091d5e0e06fb12624682131d10e836a333964cbc331bf95c3bf6b6a0b7b7c9",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-KUMMER-431-ORIGIN-UNITS",
+            "ARITH-HECKE-KUMMER-431-ORIGIN-RETURNS"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-KUMMER-431-BRANCH-POWER",
+            "ARITH-HECKE-KUMMER-431-BOUNDARY-INTERSECTION",
+            "SRC-HECKE-KUMMER-431-ORDER-ESTIMATES",
+            "SRC-HECKE-KUMMER-431-DENSITY",
+            "SRC-HECKE-KUMMER-431-LIMITING-PLANES",
+            "SRC-HECKE-KUMMER-431-RETURN-STEPS"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-KUMMER-431-SIMULTANEOUS"
+          ],
+          "explanation": "For each fixed epsilon > 0 at all sufficiently large p, every value with at least one of the two elliptic orders or the toric order at least p^epsilon lies in a single orbit under the two unit laws and the gluing powers.",
+          "statements": [
+            {
+              "locator": "Proposition (Unit operations on an origin branch).",
+              "kind": "proposition",
+              "line": 41,
+              "title": "Proposition (Unit operations on an origin branch).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-ORIGIN-UNITS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Origin branches with a fixed set of earlier places).",
+              "kind": "proposition",
+              "line": 278,
+              "title": "Proposition (Origin branches with a fixed set of earlier places).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-ORIGIN-RETURNS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_KUMMER_SIMULTANEOUS.md",
+          "sha256": "eeddbaf74a4775a97a82259e7a993b603c21b3cdb84a584dd62d2a4e2cba7db6",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-KUMMER-431-SIMULTANEOUS",
+            "ARITH-HECKE-KUMMER-431-UNIT-ORBIT",
+            "ARITH-HECKE-KUMMER-431-FIXED-MODULI",
+            "ARITH-HECKE-KUMMER-431-BINARY-PLUS-ONE"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-KUMMER-431-ORIGIN-UNITS",
+            "SRC-HECKE-KUMMER-431-RETURN-STEPS",
+            "SRC-HECKE-KUMMER-431-PERMUTATIONS",
+            "SRC-HECKE-KUMMER-431-TRACE",
+            "SRC-HECKE-KUMMER-431-DENSITY",
+            "SRC-HECKE-KUMMER-431-UNIFORM",
+            "SRC-HECKE-KUMMER-431-FOUR",
+            "ARITH-HECKE-KUMMER-431-EXCEPTIONAL-APPROXIMATION",
+            "EXT-FALTINGS-SATZ7",
+            "ARITH-HECKE-KUMMER-431-PENCIL-UNITS",
+            "ARITH-HECKE-KUMMER-431-GRAPH-JETS",
+            "ARITH-HECKE-KUMMER-431-GRAPH-SIGNS",
+            "ARITH-HECKE-KUMMER-431-BOUNDARY-INTERSECTION",
+            "SRC-HECKE-KUMMER-431-ORDER-ESTIMATES",
+            "ARITH-HECKE-KUMMER-431-ORIGIN-RETURNS",
+            "ARITH-HECKE-KUMMER-431-MARKED-RANK-ONE",
+            "ARITH-HECKE-KUMMER-431-CUBIC-SWITCH",
+            "SRC-HECKE-KUMMER-431-SWITCH"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-KUMMER-431-COFINITE-SIMULTANEOUS",
+            "GAP-ARITH-HECKE-KUMMER-431-INITIALIZATION",
+            "VERIFY-ARITH-HECKE-KUMMER-431-SIMULTANEOUS"
+          ],
+          "explanation": "On the 431 and 228442499 Kummer surface, both complete Brauer diagonals at 61 and 8689, infinity and any finite list from one set S admit simultaneous approximation on infinitely many positive-rank common twists if no later prime divides any of the four unit group orders at an earlier prime. For every eta > 0 the number of primes outside S up to x is O_eta(x^eta). One extra prime in S needs no list condition.",
+          "statements": [
+            {
+              "locator": "Theorem (Simultaneous approximation with an order condition).",
+              "kind": "theorem",
+              "line": 10,
+              "title": "Theorem (Simultaneous approximation with an order condition).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-SIMULTANEOUS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Unit orbits down to any fixed positive power).",
+              "kind": "proposition",
+              "line": 83,
+              "title": "Proposition (Unit orbits down to any fixed positive power).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-UNIT-ORBIT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Fixed passive moduli).",
+              "kind": "lemma",
+              "line": 275,
+              "title": "Lemma (Fixed passive moduli).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-FIXED-MODULI"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (One extra prime with binary prescription and a finite list of old opens).",
+              "kind": "theorem",
+              "line": 496,
+              "title": "Theorem (One extra prime with binary prescription and a finite list of old opens).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-431-BINARY-PLUS-ONE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
         }
       ]
     },

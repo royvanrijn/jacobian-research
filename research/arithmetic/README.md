@@ -4039,8 +4039,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Unweighted slice counts for the first two digits at eleven | Internal result | proved | [Source](LEHMER_FIVE_SQUARES.md) |
 | Optimal number of pair-direction counts modulo 11 and 121 | Internal result | proved | [Source](LEHMER_FIVE_SQUARES.md) |
 | Conditional variation of the five-square test at every fixed depth | Internal result | proved | [Source](LEHMER_FIVE_SQUARES.md) |
+| Simultaneous 431 approximation with an order condition and subpower exceptional count | Internal result | proved | [Source](HECKE_KUMMER_SIMULTANEOUS.md) |
+| One arbitrary sufficiently large prime with old binary data and a criterion for full precision | Internal result | proved | [Source](HECKE_KUMMER_SIMULTANEOUS.md) |
 
-**Computed obligations:** 473 unresolved; 110 resolved within their exact scope.
+**Computed obligations:** 476 unresolved; 110 resolved within their exact scope.
 
 
 Scope limits:
@@ -4812,5 +4814,8 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Find a hyperelliptic curve over Q with quotient P¹ and two odd maps to each of E,A whose two columns on the marks are nonzero and distinct within each pair.](HECKE_KUMMER_DIRECT.md) — GAP-ARITH-HECKE-KUMMER-431-SEPARATE-COLUMNS
 - **verification / open:** [Audit the saturated pairs, affine two-torsion count, commutators at 61, the complementary factors, mod-four pairings and quartic tests. Replay the determinant tables.](HECKE_KUMMER_DIRECT.md) — VERIFY-ARITH-HECKE-KUMMER-431-DIRECT
 - **verification / open:** [Audit the character counts and mixed-row descent, the graph nonvanishing estimate, subgroup intersections and the passage to full disks.](HECKE_KUMMER_ORDERS.md) — VERIFY-ARITH-HECKE-KUMMER-431-ORDERS
+- **mathematical / open:** [For all sufficiently large p, does every primitive old open in the finite list at 61 and 8689 admit a rational chart point reducing into the supported orbit at p?](HECKE_KUMMER_SIMULTANEOUS.md) — GAP-ARITH-HECKE-KUMMER-431-INITIALIZATION
+- **mathematical / open:** [Can both complete diagonals at 61 and 8689 and infinity be combined with all finite sets of sufficiently large additional primes, with a single cutoff and no order condition?](HECKE_KUMMER_SIMULTANEOUS.md) — GAP-ARITH-HECKE-KUMMER-431-COFINITE-SIMULTANEOUS
+- **verification / open:** [Audit the cyclic fibre sieve, scalar and nodal actions, prescribed graph signs, translated jets, the origin auxiliary curve and the passive preimages in both simultaneous theorems.](HECKE_KUMMER_SIMULTANEOUS.md) — VERIFY-ARITH-HECKE-KUMMER-431-SIMULTANEOUS
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

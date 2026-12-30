@@ -4902,7 +4902,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 473 unresolved; 110 resolved within their exact scope.
+**Computed obligations:** 476 unresolved; 110 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -8937,6 +8937,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [Unweighted slice counts for the first two digits at eleven](arithmetic/LEHMER_FIVE_SQUARES.md) | proved | proved | For odd primes p≠11 two counts of (z₁+z₂)/p in sign-stable residue sets determine τ(p) modulo 11 by (5), and six determine it modulo 121 by (6). The same tests work on the nonzero part for p ≡ −1 mod 24 using the exceptional correction of K1. At depth k the bit expansion uses at most ⌈k log₂ 11⌉ counts. |
 | [Optimal number of pair-direction counts modulo 11 and 121](arithmetic/LEHMER_FIVE_SQUARES.md) | proved | proved | For pointwise affine recovery of ∑xᵢ⁴ with unit slope on ∑xᵢ²=1 by summing a linear combination of even indicators over the twenty directions xᵢ±xⱼ, the minima are two sets modulo 11 and six modulo 121. This does not bound nonlinear rules or identities only on prime shell totals. |
 | [Conditional variation of the five-square test at every fixed depth](arithmetic/LEHMER_FIVE_SQUARES.md) | proved | proved | Fix d=p mod 11 nonzero. After any fixed progression, finite Frobenius conditions unramified at 11 and fixed 11-adic precisions on the four lower traces h,a,C,D giving positive density, the relative natural density passing modulo 11ᵏ is 11^(1−k)/(11−(−d/11)) for fixed k≥1, with the Legendre symbol. On E1 survivors with no restriction at 11 it is 11^(2−k)/120. Uniform nonvanishing remains open. |
+| [Simultaneous 431 approximation with an order condition and subpower exceptional count](arithmetic/HECKE_KUMMER_SIMULTANEOUS.md) | proved | proved | On the 431 and 228442499 Kummer surface, both complete Brauer diagonals at 61 and 8689, infinity and any finite list from one set S admit simultaneous approximation on infinitely many positive-rank common twists if no later prime divides any of the four unit group orders at an earlier prime. For every eta > 0 the number of primes outside S up to x is O_eta(x^eta). One extra prime in S needs no list condition. |
+| [One arbitrary sufficiently large prime with old binary data and a criterion for full precision](arithmetic/HECKE_KUMMER_SIMULTANEOUS.md) | proved | proved | For every sufficiently large p, the whole p-adic factor and infinity admit simultaneous approximation with some product of opens in every compatible binary pattern at 61 and 8689. Full old precision is equivalent to hitting a fixed finite list of old opens with rational chart points reducing to the supported orbit at p. The witnesses may depend on p. |
 
 Tracked obligations (computed states):
 
@@ -9337,6 +9339,9 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Find a hyperelliptic curve over Q with quotient P¹ and two odd maps to each of E,A whose two columns on the marks are nonzero and distinct within each pair.](arithmetic/HECKE_KUMMER_DIRECT.md) — GAP-ARITH-HECKE-KUMMER-431-SEPARATE-COLUMNS
 - **verification / open:** [Audit the saturated pairs, affine two-torsion count, commutators at 61, the complementary factors, mod-four pairings and quartic tests. Replay the determinant tables.](arithmetic/HECKE_KUMMER_DIRECT.md) — VERIFY-ARITH-HECKE-KUMMER-431-DIRECT
 - **verification / open:** [Audit the character counts and mixed-row descent, the graph nonvanishing estimate, subgroup intersections and the passage to full disks.](arithmetic/HECKE_KUMMER_ORDERS.md) — VERIFY-ARITH-HECKE-KUMMER-431-ORDERS
+- **mathematical / open:** [For all sufficiently large p, does every primitive old open in the finite list at 61 and 8689 admit a rational chart point reducing into the supported orbit at p?](arithmetic/HECKE_KUMMER_SIMULTANEOUS.md) — GAP-ARITH-HECKE-KUMMER-431-INITIALIZATION
+- **mathematical / open:** [Can both complete diagonals at 61 and 8689 and infinity be combined with all finite sets of sufficiently large additional primes, with a single cutoff and no order condition?](arithmetic/HECKE_KUMMER_SIMULTANEOUS.md) — GAP-ARITH-HECKE-KUMMER-431-COFINITE-SIMULTANEOUS
+- **verification / open:** [Audit the cyclic fibre sieve, scalar and nodal actions, prescribed graph signs, translated jets, the origin auxiliary curve and the passive preimages in both simultaneous theorems.](arithmetic/HECKE_KUMMER_SIMULTANEOUS.md) — VERIFY-ARITH-HECKE-KUMMER-431-SIMULTANEOUS
 
 ## Combinatorics
 
