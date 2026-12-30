@@ -166076,7 +166076,7 @@
             },
             {
               "path": "../unpublished/prescribing-sha/main.tex",
-              "sha256": "9af551510104b3131cff0092bcd9bcdaf537be83c284b7c6f4dcafd702c3ce0e",
+              "sha256": "a49a06a21021ffde5114cac77cbd22b265d77a3259e0b370471f0abee9ff1a95",
               "locator": "th:spin-tail"
             }
           ]
@@ -170199,7 +170199,7 @@
             },
             {
               "path": "../unpublished/prescribing-sha/main.tex",
-              "sha256": "9af551510104b3131cff0092bcd9bcdaf537be83c284b7c6f4dcafd702c3ce0e",
+              "sha256": "a49a06a21021ffde5114cac77cbd22b265d77a3259e0b370471f0abee9ff1a95",
               "locator": "first"
             }
           ],
@@ -170215,6 +170215,39 @@
             {
               "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
               "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe"
+            }
+          ]
+        },
+        {
+          "checker": "../unpublished/prescribing-sha/bridge.py",
+          "artifact_hash": "sha256:36d6de77fad46c043201c7dc46f5cbaa49adc98770be8c905a3c7cad85ff26c9",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "../unpublished/prescribing-sha/main.tex",
+          "state": "proved",
+          "evidence": [
+            "../unpublished/prescribing-sha/bridge.py",
+            "../unpublished/prescribing-sha/bridge.gp"
+          ],
+          "id": "ARITH-HECKE-PAIRING-CODES",
+          "title": "Affine binary codes in the first Cassels–Tate pairings",
+          "scope": "For the conductor 431 curve, adjoining two isolated vertices to a pool representing nonzero generator columns by kernel lines gives a uniform linear word after subtraction of a reference word on the same refined row. With preparation before choosing the code or shift, every affine binary code without constant coordinates of dimension at most h, h at least two, occurs uniformly in raw plane bits on half of P₃, using 2h+2 factors per twist. For linear codes three quarters suffice. A one gives rank zero and Sha[2∞] equal to (Z/2)². A zero gives a lift to four-Selmer with later pairings unspecified.",
+          "proof_type": "written with finite examples",
+          "verification_note": "Internal proof and PDF-only reading. Checked the local insertion comparison, 50,784 selected row and alternating form pairs in dimensions two through four, 38 pair descents and 16 full twists in the parity example. Frequencies use the variation theorem.",
+          "sources": [
+            {
+              "path": "../unpublished/prescribing-sha/main.tex",
+              "sha256": "a49a06a21021ffde5114cac77cbd22b265d77a3259e0b370471f0abee9ff1a95",
+              "locator": "Section 3.3, affine, equation (3.4) and parity example"
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "../unpublished/prescribing-sha/bridge.gp",
+              "sha256": "adf33b253b521d1bf1ff938cbcae6a29455383eae6da9acef92939c940ba1d10"
             }
           ]
         },
@@ -170247,7 +170280,7 @@
             },
             {
               "path": "../unpublished/prescribing-sha/main.tex",
-              "sha256": "9af551510104b3131cff0092bcd9bcdaf537be83c284b7c6f4dcafd702c3ce0e",
+              "sha256": "a49a06a21021ffde5114cac77cbd22b265d77a3259e0b370471f0abee9ff1a95",
               "locator": "edge"
             }
           ],
@@ -170300,7 +170333,7 @@
             },
             {
               "path": "../unpublished/prescribing-sha/main.tex",
-              "sha256": "9af551510104b3131cff0092bcd9bcdaf537be83c284b7c6f4dcafd702c3ce0e",
+              "sha256": "a49a06a21021ffde5114cac77cbd22b265d77a3259e0b370471f0abee9ff1a95",
               "locator": "cancel"
             }
           ],
@@ -170348,7 +170381,7 @@
             },
             {
               "path": "../unpublished/prescribing-sha/main.tex",
-              "sha256": "9af551510104b3131cff0092bcd9bcdaf537be83c284b7c6f4dcafd702c3ce0e",
+              "sha256": "a49a06a21021ffde5114cac77cbd22b265d77a3259e0b370471f0abee9ff1a95",
               "locator": "main, history"
             }
           ],
@@ -170400,7 +170433,7 @@
             },
             {
               "path": "../unpublished/prescribing-sha/main.tex",
-              "sha256": "9af551510104b3131cff0092bcd9bcdaf537be83c284b7c6f4dcafd702c3ce0e",
+              "sha256": "a49a06a21021ffde5114cac77cbd22b265d77a3259e0b370471f0abee9ff1a95",
               "locator": "test"
             }
           ],
@@ -170443,7 +170476,7 @@
             },
             {
               "path": "../unpublished/prescribing-sha/main.tex",
-              "sha256": "9af551510104b3131cff0092bcd9bcdaf537be83c284b7c6f4dcafd702c3ce0e",
+              "sha256": "a49a06a21021ffde5114cac77cbd22b265d77a3259e0b370471f0abee9ff1a95",
               "locator": "translations"
             }
           ],
@@ -170677,7 +170710,7 @@
             },
             {
               "path": "../unpublished/prescribing-sha/main.tex",
-              "sha256": "9af551510104b3131cff0092bcd9bcdaf537be83c284b7c6f4dcafd702c3ce0e",
+              "sha256": "a49a06a21021ffde5114cac77cbd22b265d77a3259e0b370471f0abee9ff1a95",
               "locator": "symbol"
             }
           ],
@@ -170717,7 +170750,7 @@
             },
             {
               "path": "../unpublished/prescribing-sha/main.tex",
-              "sha256": "9af551510104b3131cff0092bcd9bcdaf537be83c284b7c6f4dcafd702c3ce0e",
+              "sha256": "a49a06a21021ffde5114cac77cbd22b265d77a3259e0b370471f0abee9ff1a95",
               "locator": "balance"
             }
           ]
@@ -170751,7 +170784,7 @@
             },
             {
               "path": "../unpublished/prescribing-sha/main.tex",
-              "sha256": "9af551510104b3131cff0092bcd9bcdaf537be83c284b7c6f4dcafd702c3ce0e",
+              "sha256": "a49a06a21021ffde5114cac77cbd22b265d77a3259e0b370471f0abee9ff1a95",
               "locator": "alternative"
             }
           ]
@@ -170784,7 +170817,7 @@
             },
             {
               "path": "../unpublished/prescribing-sha/main.tex",
-              "sha256": "9af551510104b3131cff0092bcd9bcdaf537be83c284b7c6f4dcafd702c3ce0e",
+              "sha256": "a49a06a21021ffde5114cac77cbd22b265d77a3259e0b370471f0abee9ff1a95",
               "locator": "exception"
             }
           ],
@@ -878326,6 +878359,27 @@
           "locator": "Section 6, Proposition FullLowerCriterion"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "RULE-ARITH-HECKE-PAIRING-CODES",
+        "premises": [
+          "ARITH-HECKE-SHA-ROW",
+          "ARITH-UBC-GRAPH-KERNEL",
+          "ARITH-HECKE-RADO-SELMER",
+          "EXT-HECKE-CT-SUM-INTERSECTION",
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-PAIRING-CODES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "../unpublished/prescribing-sha/main.tex",
+          "sha256": "a49a06a21021ffde5114cac77cbd22b265d77a3259e0b370471f0abee9ff1a95",
+          "locator": "Section 3.3, affine, equation (3.4) and parity example"
+        },
+        "assessment": "Wedging with a new vertex preserves precisely the relations of the columns. For a prescribed shift, compare the insertion of an auxiliary prime on the common classes before and after the other twists. Two choices with the same row and different changes give the requested constants, even at repeated columns."
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -975714,11 +975768,12 @@
             },
             {
               "path": "../unpublished/prescribing-sha/main.tex",
-              "locator": "bibitem PARI Sections 6 and 9, ellrank two-descent outputs R+s and s",
+              "locator": "bibitem PARI Sections 3, 6 and 9, ellrank two-descent outputs R+s and s",
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-FOUR-EXCEPTIONS",
-                "ARITH-HECKE-SHA-ROW"
+                "ARITH-HECKE-SHA-ROW",
+                "ARITH-HECKE-PAIRING-CODES"
               ]
             }
           ],
@@ -1004900,6 +1004955,14 @@
               "nodes": [
                 "ARITH-HECKE-SHA-ROW"
               ]
+            },
+            {
+              "path": "../unpublished/prescribing-sha/LITERATURE.md",
+              "locator": "Binary words in first pairings, Theorem 5.8",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-PAIRING-CODES"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1004912,7 +1004975,8 @@
           "citation": "Meng Tong, Hexagon 2612.04853v1 (2026).",
           "identifiers": {},
           "urls": [
-            "https://hexagonmath.org/pdf/2612.04853v1"
+            "https://hexagonmath.org/pdf/2612.04853v1",
+            "https://hexagonmath.org/pdf/2612.04853v1#page=2"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -1004979,6 +1005043,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-DERIVATIVE-CONSECUTIVE-LIFTS"
+              ]
+            },
+            {
+              "path": "../unpublished/prescribing-sha/LITERATURE.md",
+              "locator": "Binary words in first pairings, Theorem 1.1 and setup (1.2)",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-PAIRING-CODES"
               ]
             }
           ],
@@ -1007766,7 +1007838,8 @@
               "nodes": [
                 "ARITH-HECKE-SHA-ROW",
                 "ARITH-HECKE-SHA-EDGE",
-                "ARITH-HECKE-FOUR-COMPARISON"
+                "ARITH-HECKE-FOUR-COMPARISON",
+                "ARITH-HECKE-PAIRING-CODES"
               ]
             }
           ]
@@ -1032468,12 +1032541,12 @@
         {
           "path": "../unpublished/prescribing-sha/main.tex",
           "locator": "bibitem Book",
-          "citation": "R. van Rijn, Hecke Algebras and Arithmetic at 2, Vol.~IV, 2026."
+          "citation": "R. van Rijn, Hecke Algebras and Arithmetic at 2, Vol.~IV, 2026, \\href{https://doi.org/10.5281/zenodo.25601687}{doi:10.5281/zenodo.25601687}."
         },
         {
           "path": "../unpublished/prescribing-sha/main.tex",
           "locator": "bibitem Codes",
-          "citation": "R. van Rijn, Universal Binary Codes in One Modular Form, 2026."
+          "citation": "R. van Rijn, Universal Binary Codes in One Modular Form, 2026, \\S\\S2, 5--6, 8 and Appendix A."
         }
       ],
       "scanned_bibliographies": [
@@ -1032869,7 +1032942,7 @@
         },
         {
           "path": "../unpublished/prescribing-sha/main.tex",
-          "sha256": "9af551510104b3131cff0092bcd9bcdaf537be83c284b7c6f4dcafd702c3ce0e",
+          "sha256": "a49a06a21021ffde5114cac77cbd22b265d77a3259e0b370471f0abee9ff1a95",
           "bibitems": 15
         }
       ],
@@ -1413223,7 +1413296,7 @@
         },
         {
           "path": "../unpublished/universal-binary-codes/metadata.json",
-          "sha256": "13c37459ace66b0b6cf2d52bb6b84542090b0db7ba08d4bd8e144590676dfabc",
+          "sha256": "a0d6a573033188d21c7ba12a827156077c2ae79ef45980e5cb81794d248ed104",
           "claims": [],
           "dependencies": [
             "COMB-UBC-UNIVERSAL",
@@ -1413237,12 +1413310,13 @@
         },
         {
           "path": "../unpublished/universal-binary-codes/README.md",
-          "sha256": "d26833a35c8d70d1b56d5a2ce92476e0abe5938bb396e854f9fbd4e1d57d67ae",
+          "sha256": "2c933785c42ff34295112c130451a861f42ccb257605f08cbbfffacfe24f2f0e",
           "claims": [],
           "dependencies": [
             "COMB-UBC-UNIVERSAL",
             "COMB-UBC-JOINT-COSTS",
-            "COMB-UBC-SECOND-BIT"
+            "COMB-UBC-SECOND-BIT",
+            "ARITH-HECKE-PAIRING-CODES"
           ],
           "gaps": [],
           "statements": [],
@@ -1414434,7 +1414508,7 @@
         },
         {
           "path": "../unpublished/prescribing-sha/main.tex",
-          "sha256": "9af551510104b3131cff0092bcd9bcdaf537be83c284b7c6f4dcafd702c3ce0e",
+          "sha256": "a49a06a21021ffde5114cac77cbd22b265d77a3259e0b370471f0abee9ff1a95",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-SHA-PROGRAMMING",
@@ -1414447,7 +1414521,8 @@
             "ARITH-HECKE-FOUR-SPIN",
             "ARITH-HECKE-FOUR-SPIN-LAW",
             "ARITH-HECKE-FOUR-SPIN-ALTERNATIVE",
-            "ARITH-HECKE-SPIN-DIVISOR-TAIL"
+            "ARITH-HECKE-SPIN-DIVISOR-TAIL",
+            "ARITH-HECKE-PAIRING-CODES"
           ],
           "dependencies": [
             "ARITH-UBC-GRAPH-KERNEL",
@@ -1414465,12 +1414540,12 @@
             "GAP-ARITH-HECKE-FOUR-181",
             "HYP-ARITH-HECKE-SHORT-REAL-SUMS"
           ],
-          "explanation": "Standalone arithmetic paper on prescribing entire two-primary groups, the four-factor comparison, the individual sign and the conditional quarter law.",
+          "explanation": "Standalone arithmetic paper on prescribing entire two-primary groups, affine words in the first pairings, the four-factor comparison, the individual sign and the conditional quarter law.",
           "statements": [
             {
               "locator": "main",
               "kind": "theorem",
-              "line": 68,
+              "line": 70,
               "title": "main",
               "nodes": [
                 "ARITH-HECKE-SHA-PROGRAMMING"
@@ -1414480,7 +1414555,7 @@
             {
               "locator": "first",
               "kind": "theorem",
-              "line": 334,
+              "line": 343,
               "title": "first",
               "nodes": [
                 "ARITH-HECKE-SHA-ROW"
@@ -1414488,9 +1414563,19 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "affine",
+              "kind": "theorem",
+              "line": 547,
+              "title": "Prescribed affine words",
+              "nodes": [
+                "ARITH-HECKE-PAIRING-CODES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "history",
               "kind": "theorem",
-              "line": 501,
+              "line": 674,
               "title": "history",
               "nodes": [
                 "ARITH-HECKE-SHA-PROGRAMMING"
@@ -1414500,7 +1414585,7 @@
             {
               "locator": "edge",
               "kind": "lemma",
-              "line": 557,
+              "line": 735,
               "title": "edge",
               "nodes": [
                 "ARITH-HECKE-SHA-EDGE"
@@ -1414510,7 +1414595,7 @@
             {
               "locator": "cancel",
               "kind": "lemma",
-              "line": 726,
+              "line": 904,
               "title": "Weighted cancellation",
               "nodes": [
                 "ARITH-HECKE-SHA-CANCELLATION"
@@ -1414520,7 +1414605,7 @@
             {
               "locator": "exception",
               "kind": "theorem",
-              "line": 899,
+              "line": 1077,
               "title": "exception",
               "nodes": [
                 "ARITH-HECKE-FOUR-EXCEPTIONS"
@@ -1414530,7 +1414615,7 @@
             {
               "locator": "test",
               "kind": "lemma",
-              "line": 966,
+              "line": 1144,
               "title": "test",
               "nodes": [
                 "ARITH-HECKE-FOUR-COMPARISON"
@@ -1414540,7 +1414625,7 @@
             {
               "locator": "translations",
               "kind": "lemma",
-              "line": 1047,
+              "line": 1225,
               "title": "Translations",
               "nodes": [
                 "ARITH-HECKE-FOUR-TRANSLATIONS"
@@ -1414550,7 +1414635,7 @@
             {
               "locator": "symbol",
               "kind": "theorem",
-              "line": 1190,
+              "line": 1368,
               "title": "symbol",
               "nodes": [
                 "ARITH-HECKE-FOUR-SPIN"
@@ -1414560,7 +1414645,7 @@
             {
               "locator": "balance",
               "kind": "theorem",
-              "line": 1528,
+              "line": 1706,
               "title": "Conditional distribution",
               "nodes": [
                 "ARITH-HECKE-FOUR-SPIN-LAW"
@@ -1414570,7 +1414655,7 @@
             {
               "locator": "alternative",
               "kind": "theorem",
-              "line": 1615,
+              "line": 1793,
               "title": "alternative",
               "nodes": [
                 "ARITH-HECKE-FOUR-SPIN-ALTERNATIVE"
@@ -1414580,7 +1414665,7 @@
             {
               "locator": "th:spin-tail",
               "kind": "theorem",
-              "line": 2080,
+              "line": 2258,
               "title": "Prime isolation with a summable divisor tail",
               "nodes": [
                 "ARITH-HECKE-SPIN-DIVISOR-TAIL"
@@ -1414591,7 +1414676,7 @@
         },
         {
           "path": "../unpublished/prescribing-sha/source.zip",
-          "sha256": "9c296160437eb838a5996b3bbdc1f43096797a68c7548252967cef82e3164fb6",
+          "sha256": "64bbc4f87716784ae640ea289987c5afc2c3286d711a5a2928c6eb02e190d4d8",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-SHA-PROGRAMMING",
@@ -1414604,7 +1414689,8 @@
             "ARITH-HECKE-FOUR-SPIN",
             "ARITH-HECKE-FOUR-SPIN-LAW",
             "ARITH-HECKE-FOUR-SPIN-ALTERNATIVE",
-            "ARITH-HECKE-SPIN-DIVISOR-TAIL"
+            "ARITH-HECKE-SPIN-DIVISOR-TAIL",
+            "ARITH-HECKE-PAIRING-CODES"
           ],
           "dependencies": [
             "ARITH-UBC-GRAPH-KERNEL",
@@ -1414622,12 +1414708,12 @@
             "GAP-ARITH-HECKE-FOUR-181",
             "HYP-ARITH-HECKE-SHORT-REAL-SUMS"
           ],
-          "explanation": "Standalone arithmetic paper on prescribing entire two-primary groups, the four-factor comparison, the individual sign and the conditional quarter law.",
+          "explanation": "Standalone arithmetic paper on prescribing entire two-primary groups, affine words in the first pairings, the four-factor comparison, the individual sign and the conditional quarter law.",
           "statements": []
         },
         {
           "path": "../unpublished/prescribing-sha/paper.pdf",
-          "sha256": "d2de1dc13dd85ab4abecf254d323ea2a94c816d0b420f5c5102a65682012d298",
+          "sha256": "4f343f42fad33f9af4d1a1b43c9e5c646e77c4b20ebebf6a77999b60f89e4081",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-SHA-PROGRAMMING",
@@ -1414640,7 +1414726,8 @@
             "ARITH-HECKE-FOUR-SPIN",
             "ARITH-HECKE-FOUR-SPIN-LAW",
             "ARITH-HECKE-FOUR-SPIN-ALTERNATIVE",
-            "ARITH-HECKE-SPIN-DIVISOR-TAIL"
+            "ARITH-HECKE-SPIN-DIVISOR-TAIL",
+            "ARITH-HECKE-PAIRING-CODES"
           ],
           "dependencies": [
             "ARITH-UBC-GRAPH-KERNEL",
@@ -1414658,12 +1414745,12 @@
             "GAP-ARITH-HECKE-FOUR-181",
             "HYP-ARITH-HECKE-SHORT-REAL-SUMS"
           ],
-          "explanation": "Standalone arithmetic paper on prescribing entire two-primary groups, the four-factor comparison, the individual sign and the conditional quarter law.",
+          "explanation": "Standalone arithmetic paper on prescribing entire two-primary groups, affine words in the first pairings, the four-factor comparison, the individual sign and the conditional quarter law.",
           "statements": []
         },
         {
           "path": "../unpublished/prescribing-sha/LITERATURE.md",
-          "sha256": "c6493d4be53525b455ff8c5e3c4e33cc756f157421a8aa7c7d2c144b067014b6",
+          "sha256": "d5547ea37bb216c9f0dd5c63b2f06d59cbf44702bd12af31bb506b460afce589",
           "role": "documentation",
           "claims": [],
           "dependencies": [
@@ -1414671,7 +1414758,8 @@
             "ARITH-HECKE-FOUR-EXCEPTIONS",
             "ARITH-HECKE-FOUR-SPIN",
             "ARITH-HECKE-FOUR-SPIN-LAW",
-            "ARITH-HECKE-FOUR-SPIN-ALTERNATIVE"
+            "ARITH-HECKE-FOUR-SPIN-ALTERNATIVE",
+            "ARITH-HECKE-PAIRING-CODES"
           ],
           "gaps": [
             "GAP-ARITH-HECKE-FOUR-181",
@@ -1414682,7 +1414770,7 @@
         },
         {
           "path": "../unpublished/prescribing-sha/README.md",
-          "sha256": "3b5502cdbd025b27849a0ad4a739f643d26d8ccb66712c9dc7a814d111d8c848",
+          "sha256": "e7a76b704edd26caaab89549edc9996577c9228bd9524a03bacb2c98819eb117",
           "role": "documentation",
           "claims": [],
           "dependencies": [
@@ -1414690,7 +1414778,8 @@
             "ARITH-HECKE-FOUR-EXCEPTIONS",
             "ARITH-HECKE-FOUR-SPIN",
             "ARITH-HECKE-FOUR-SPIN-LAW",
-            "ARITH-HECKE-FOUR-SPIN-ALTERNATIVE"
+            "ARITH-HECKE-FOUR-SPIN-ALTERNATIVE",
+            "ARITH-HECKE-PAIRING-CODES"
           ],
           "gaps": [
             "GAP-ARITH-HECKE-FOUR-181",
@@ -1414701,7 +1414790,7 @@
         },
         {
           "path": "../unpublished/prescribing-sha/REPRODUCE.md",
-          "sha256": "29f911bc93f8945c59e66703a7205a3ed2b7d478d9fcce7de1b910c1e7c82c56",
+          "sha256": "6b7eccc2237b69871d3356ec61e5a32219122291e8102445004c6c99641a498f",
           "role": "documentation",
           "claims": [],
           "dependencies": [
@@ -1414709,7 +1414798,8 @@
             "ARITH-HECKE-FOUR-EXCEPTIONS",
             "ARITH-HECKE-FOUR-SPIN",
             "ARITH-HECKE-FOUR-SPIN-LAW",
-            "ARITH-HECKE-FOUR-SPIN-ALTERNATIVE"
+            "ARITH-HECKE-FOUR-SPIN-ALTERNATIVE",
+            "ARITH-HECKE-PAIRING-CODES"
           ],
           "gaps": [
             "GAP-ARITH-HECKE-FOUR-181",
@@ -1414720,7 +1414810,7 @@
         },
         {
           "path": "../unpublished/prescribing-sha/metadata.json",
-          "sha256": "c8e0f55af64232fa40dd14edffb532e68a711e4601b8e264faf121b1fa6079d0",
+          "sha256": "c73a0e669a5f85c4dfab57d720ab838db8730036791c7ea4c1cc9b210318308f",
           "role": "documentation",
           "claims": [],
           "dependencies": [
@@ -1414728,7 +1414818,8 @@
             "ARITH-HECKE-FOUR-EXCEPTIONS",
             "ARITH-HECKE-FOUR-SPIN",
             "ARITH-HECKE-FOUR-SPIN-LAW",
-            "ARITH-HECKE-FOUR-SPIN-ALTERNATIVE"
+            "ARITH-HECKE-FOUR-SPIN-ALTERNATIVE",
+            "ARITH-HECKE-PAIRING-CODES"
           ],
           "gaps": [
             "GAP-ARITH-HECKE-FOUR-181",
@@ -1414924,6 +1415015,18 @@
           "statements": [],
           "role": "reference",
           "explanation": "Petersson normalization and holomorphic transform in the level Kuznetsov formula."
+        },
+        {
+          "path": "../unpublished/prescribing-sha/bridge.py",
+          "sha256": "36d6de77fad46c043201c7dc46f5cbaa49adc98770be8c905a3c7cad85ff26c9",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "ARITH-HECKE-PAIRING-CODES"
+          ],
+          "gaps": [],
+          "explanation": "Finite binary model for the affine law and PARI/GP two-descent on the parity example using bridge.gp.",
+          "statements": []
         }
       ]
     },
@@ -1431907,13 +1432010,13 @@
         {
           "entrypoint": "../unpublished/prescribing-sha/main.tex",
           "source_path": "../unpublished/prescribing-sha/main.tex",
-          "locator": "proof of exception; reference translations at line 1124",
+          "locator": "proof of exception; reference translations at line 1302",
           "conclusion": "ARITH-HECKE-FOUR-EXCEPTIONS",
           "conclusion_path": "../unpublished/prescribing-sha/main.tex",
           "dependency": "ARITH-HECKE-FOUR-TRANSLATIONS",
           "dependency_path": "../unpublished/prescribing-sha/main.tex",
           "reference": "translations",
-          "proof_locator": "proof of exception beginning at ../unpublished/prescribing-sha/main.tex:1107",
+          "proof_locator": "proof of exception beginning at ../unpublished/prescribing-sha/main.tex:1285",
           "routes": [
             "RULE-ARITH-HECKE-FOUR-EXCEPTIONS"
           ]
@@ -1431921,13 +1432024,13 @@
         {
           "entrypoint": "../unpublished/prescribing-sha/main.tex",
           "source_path": "../unpublished/prescribing-sha/main.tex",
-          "locator": "proof of balance; reference first at line 1584",
+          "locator": "proof of balance; reference first at line 1762",
           "conclusion": "ARITH-HECKE-FOUR-SPIN-LAW",
           "conclusion_path": "../unpublished/prescribing-sha/main.tex",
           "dependency": "ARITH-HECKE-SHA-ROW",
           "dependency_path": "../unpublished/prescribing-sha/main.tex",
           "reference": "first",
-          "proof_locator": "proof of balance beginning at ../unpublished/prescribing-sha/main.tex:1541",
+          "proof_locator": "proof of balance beginning at ../unpublished/prescribing-sha/main.tex:1719",
           "routes": [
             "RULE-ARITH-HECKE-FOUR-SPIN-LAW"
           ]
@@ -1431935,13 +1432038,13 @@
         {
           "entrypoint": "../unpublished/prescribing-sha/main.tex",
           "source_path": "../unpublished/prescribing-sha/main.tex",
-          "locator": "proof of cancel; reference edge at line 749",
+          "locator": "proof of cancel; reference edge at line 927",
           "conclusion": "ARITH-HECKE-SHA-CANCELLATION",
           "conclusion_path": "../unpublished/prescribing-sha/main.tex",
           "dependency": "ARITH-HECKE-SHA-EDGE",
           "dependency_path": "../unpublished/prescribing-sha/main.tex",
           "reference": "edge",
-          "proof_locator": "proof of cancel beginning at ../unpublished/prescribing-sha/main.tex:747",
+          "proof_locator": "proof of cancel beginning at ../unpublished/prescribing-sha/main.tex:925",
           "routes": [
             "RULE-ARITH-HECKE-SHA-CANCELLATION"
           ]

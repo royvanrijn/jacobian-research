@@ -45,6 +45,13 @@ Without selection the law is seven eighths uniform and one eighth a
 point mass at zero. The new construction uses h + 2 + m(h,2) fixed
 primes and exactly 2h + 2 factors per reading for h at least two.
 
+[Theorem 3.2 of the companion paper](../prescribing-sha/paper.pdf#page=7)
+uses the same kernel lines to realize uniform words directly in
+Cassels–Tate pairing bits. With extra fixed primes one can prescribe
+any affine translate without constant coordinates, including opposite
+bits at two copies of a column. The proof and [checked parity
+example](../prescribing-sha/REPRODUCE.md) are in that paper.
+
 ## Verification and review
 
 The current PDF has 31 pages. The [metadata](metadata.json) pins the

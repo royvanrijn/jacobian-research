@@ -116847,6 +116847,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal proof using local vanishing at both moving primes, including one prime of bad reduction on the reference twist. The finite counts in Section 6 give all eight next-bit patterns for a star and five different valuations on one fixed triple.
 
+### ARITH-HECKE-PAIRING-CODES
+
+[Affine binary codes in the first Cassels–Tate pairings](../unpublished/prescribing-sha/main.tex)
+
+**Exact scope:** For the conductor 431 curve, adjoining two isolated vertices to a pool representing nonzero generator columns by kernel lines gives a uniform linear word after subtraction of a reference word on the same refined row. With preparation before choosing the code or shift, every affine binary code without constant coordinates of dimension at most h, h at least two, occurs uniformly in raw plane bits on half of P₃, using 2h+2 factors per twist. For linear codes three quarters suffice. A one gives rank zero and Sha[2∞] equal to (Z/2)². A zero gives a lift to four-Selmer with later pairings unspecified.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof and PDF-only reading. Checked the local insertion comparison, 50,784 selected row and alternating form pairs in dimensions two through four, 38 pair descents and 16 full twists in the parity example. Frequencies use the variation theorem.
+
 ### ARITH-HECKE-SHA-EDGE
 
 [An edge preserving Selmer spaces under Weil restriction](arithmetic/HECKE_SHA_PROGRAMMING.md)

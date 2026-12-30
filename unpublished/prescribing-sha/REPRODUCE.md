@@ -10,11 +10,11 @@ The recorded build used TeX Live 2023/Debian, pdfTeX 1.40.25 and latexmk 4.83.
 SOURCE_DATE_EPOCH=1798588800 FORCE_SOURCE_DATE=1 latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex
 ~~~
 
-The source includes the bibliography. Byte agreement depends on the toolchain and fonts. The intended output has 31 pages.
+The source includes the bibliography. Byte agreement depends on the toolchain and fonts. The intended output has 33 pages.
 
 ## Algebraic checks
 
-The reference run used Ubuntu 24.04, Python 3, PARI/GP 2.15.4, SageMath 10.9 and g++ 13.3.0 with C++17. The first three commands need only GP and ordinary Python. The full row calculations use up to eight workers. In a Sage environment the Python executable importing sage.all can replace sage -python.
+The reference run used Ubuntu 24.04, Python 3, PARI/GP 2.15.4, SageMath 10.9 and g++ 13.3.0 with C++17. The commands in this section need only GP and ordinary Python. The full row calculations use up to eight workers. In a Sage environment the Python executable importing sage.all can replace sage -python.
 
 ~~~sh
 gp -q -f -s 256M descent.gp
@@ -31,6 +31,25 @@ The Python driver uses the GP file on disjoint consecutive intervals of 5,000. I
 ~~~
 
 The finite permutation calculation checks 192 elements, 96 embeddings, eight markings over a prime, two normalized markings, 1,728 directed pairs with forward label one and reverse label zero, and 1,024 transported four-torsion inertia tests. This is a finite model check. It does not construct ray class fields or numerically evaluate the second pairing by the residue formula.
+
+## The affine parity example in §3.3
+
+~~~sh
+python3 bridge.py
+~~~
+
+This command requires Python 3.10 or later and PARI/GP. For each h in 2, 3, 4 the script takes every nonzero column, chooses an annihilator basis and checks that one row can change its bit by z(p). For every row on the independent vertices meeting x or p it finds the planes by enumeration. It tries every alternating form on the common kernel, with a repeated column and a prescribed shift, and checks the support and multiplicities of the words. The numbers of row and form pairs are 96, 1,536 and 49,152. This is a finite linear algebra test of the construction.
+
+The script then runs bridge.gp. Of the 38 pair tests, six check independence of X, sixteen check the auxiliary rows on X and sixteen check the rows of the four moving primes on X. There is no condition on the adjacency of the moving and auxiliary primes. For every full twist the script requires R+s = 2 and reads s/2 in the order 421, 557, 509, 577.
+
+| Moving prime | First pairing word |
+|---:|:---:|
+| 79 | 0001 |
+| 487 | 0110 |
+| 3659 | 1011 |
+| 7 | 1100 |
+
+The first sample fixes the two parity constants by (3.4). Uniformity follows from the variation argument, independently of the sample counts.
 
 ## Independent calculation of the same labels by theta counts
 

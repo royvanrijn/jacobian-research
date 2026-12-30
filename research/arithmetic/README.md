@@ -3192,6 +3192,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | The ordinary two-part for all odd twists away from 431 | Internal result | proved | [Source](HECKE_431_ORDINARY.md) |
 | Exact geometric valuations from one common auxiliary twist | Internal result | proved | [Source](HECKE_RADO_COLOURS.md) |
 | Simultaneous next bits at a fixed transposition row | Internal result | proved | [Source](HECKE_SHA_PROGRAMMING.md) |
+| Affine binary codes in the first Cassels–Tate pairings | Unpublished; independent review pending | proved | [Source](../../unpublished/prescribing-sha/README.md) |
 | An edge preserving Selmer spaces under Weil restriction | Internal result | proved | [Source](HECKE_SHA_PROGRAMMING.md) |
 | Higher pairing cancellation with finite choices before a final prime | Internal result | proved | [Source](HECKE_SHA_PROGRAMMING.md) |
 | Prescribing two-primary Sha with one moving vertex | Internal result | proved | [Source](HECKE_SHA_PROGRAMMING.md) |

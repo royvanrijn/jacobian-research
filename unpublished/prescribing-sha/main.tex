@@ -42,6 +42,8 @@ auxiliary primes realizes every assignment of orders $2^r$,
 $1\le r\le H$, to those pairs. Each assignment occurs with positive upper prime
 density. The proof preserves marked Selmer groups over auxiliary
 fields and lowers the pairing index by an isogeny.
+The first pairings also realize the uniform law on any binary
+affine code without constant coordinates.
 On a specified four-prime row the first pairing is balanced.
 Given two nonadjacent primes in the
 Selmer graph, all but at most two admissible third primes give
@@ -89,6 +91,13 @@ It approximates a distribution on whole sequences of pairings
 along common cutoffs. The preparation depends on the height.
 There is no assertion of an unbounded exponent for a single
 choice of the fixed primes.
+
+There is a different way to couple the twists. In
+Section~\ref{bridge} the first pairings can satisfy any prescribed
+binary linear checks, including a prescribed right hand side,
+provided no coordinate is constant. For example, on a single
+row of primes we obtain three bits $A,B,A+B$. Replacing one
+fixed prime changes the parity check from even to odd.
 
 \subsection{The four-factor question}
 Consider $D=-13\cdot137\cdot181\cdot q$.
@@ -491,6 +500,170 @@ parameters is again represented by $qq_0$. The translations work
 also when other old row entries are prescribed. This conclusion
 does not require the classes to exhaust the new Selmer group.
 
+\subsection{Binary codes in the first pairing}\label{bridge}
+We apply the dependent case of Theorem~\ref{first}. On a
+two-Selmer plane let its bit be the first pairing on any basis.
+Changing basis has determinant one. By \eqref{A2}--\eqref{A3}
+a one gives rank zero and $\Sha_D\simeq(\Z/2\Z)^2$.
+A zero means that the entire plane lifts to four-Selmer.
+It does not specify the next pairing.
+
+Write a binary linear code by its generator columns as
+\[
+ C=\{(\ell(u_j))_{j=1}^n:\ell\in W^\vee\},\qquad W=\F^h.
+\]
+We allow repeated columns and rank less than $h$. First omit
+zero columns. They may be restored as literal zeros, or as
+diagonal evaluations of an alternating form. For a plane satisfying
+Theorem~\ref{first}, its bit is fair on each refined row and
+cannot supply a constant coordinate.
+
+\paragraph{Starting with any universal graph.}
+Suppose an old pool has a linear injection $u\mapsto w(u)$ of
+$W$ into its vertex space. For each nonzero column choose an odd
+subset $R_j$ whose kernel, extended by zeros, is $\langle w(u_j)\rangle$,
+as in \cite[\S2]{Codes}. Adjoin two isolated vertices $x,p$
+and require $q$ to meet just $p$ in the enlarged pool. Here
+and below we also write a vertex for its marked class.
+On the twist by the negative product of $q,x,p$ and the primes
+in $R_j$, the edge $p,q$ leaves the plane
+$\langle x,w(u_j)\rangle$. In any compatible progression
+as in Theorem~\ref{first}, and for any reference prime $q_0$
+in the same refined row, the plane word $b(q)$ satisfies
+\[
+                  b(q)+b(q_0)\ \sim\ \mathrm{Unif}(C).
+\]
+Indeed $u\mapsto x\wedge w(u)$ is linear and injective since $x$
+is new. Its values have precisely the relations of the columns.
+Every functional on their span extends to the exterior square,
+so Theorem~\ref{first} gives the stated law by duality.
+Throughout this subsection a law means relative natural density.
+Only the uncorrected bits have the direct group interpretation.
+
+We can also prescribe the translate. This extends the construction
+of \cite[\S8]{Codes}, where the auxiliary primes preserve a common
+pairing. Here we may require a specified change in that pairing.
+
+\begin{theorem}[Prescribed affine words]\label{affine}
+For $h\ge2$ let $\mathcal L\subset W^\vee\setminus\{0\}$ meet
+every hyperplane in a spanning set. One may take all nonzero forms.
+There is a pool of $h+2+2|\mathcal L|$ fixed primes in $\PP_1$,
+including $x,p$, chosen before the code, its length or the shift.
+For any columns $u_j\ne0$ and $t\in\F^n$ one can select twists
+using $2h+2$ factors each, including the same $q\in\PP_3$.
+Repeated pairs $(u_j,t_j)$ may reuse a twist.
+For every row $z$ with $(z(x),z(p))\ne(0,0)$ the two-Selmer
+spaces are planes and their bits are uniform on
+\[
+                         C+z(p)t .
+\]
+Each word has relative density $2^{-\dim C}$, also in each
+compatible fixed reduced progression.
+In particular $C+t$ occurs uniformly on the half of primes in
+$\PP_3$ meeting $p$. For $t=0$ only $h+2+|\mathcal L|$ fixed
+primes are needed, and the selection has relative density $3/4$.
+\end{theorem}
+
+\begin{proof}
+Start with independent vertices $X=U\oplus W$,
+$U=\langle x,p\rangle$, using the same letter for a set of
+vertices and its span. For a finite set $Y$ write $B_Y$ for the
+first form on the twist by the product of its signed primes.
+Extend $\lambda\in\mathcal L$ by zero on $U$.
+For a new prime $r\in\PP_1$ with row $\lambda$ on $X$ put
+\[
+   \Delta_r=(B_{X\cup\{r\}}+B_X)|_{\ker\lambda}.
+\]
+The single-space variant just proved lets us choose $\Delta_r$
+arbitrarily alternating on $\ker\lambda$.
+
+We justify adding these changes even in the presence of the
+other primes. Let $I$ be any set of other auxiliary vertices,
+possibly including $q$. On classes of $X$ annihilated by
+$\lambda$ and the rows of all vertices in $I$ we have
+\begin{equation}\label{insert}
+        B_{X\cup I\cup\{r\}}+B_{X\cup I}=\Delta_r .
+\end{equation}
+Indeed the marked classes satisfy the local conditions on all
+four twists by \eqref{kernel}. Use the comparison of
+Section~\ref{row} with the character of $r$ in both insertions,
+keeping the same cochains.
+At $r$ and the primes of $I$ both inputs vanish locally and the
+same coboundary lift works. At split places take the split lift.
+At every remaining finite place the comparison extension is
+unramified quadratic. The extra twist $\prod_{i\in I} i^*$ is
+a unit there, hence a square over that extension at odd places.
+At two it is $1\bmod4$, so is also a square over the unramified
+quadratic extension. The induced Kummer conditions therefore agree by Shapiro
+\cite[Example 4.6 and \S8.2]{MSt}. The same local lifts give
+identical contributions. This proves
+\eqref{insert} without conditions on edges between auxiliaries.
+
+Choose a linear map $T$ of $W$ with no eigenvector over $\F$,
+for instance multiplication by an element of $\mathbb F_{2^h}$
+outside $\F$. For each $\lambda$ choose two distinct primes
+with that row. Give the first zero change, and the second
+the restriction of
+\[
+             x^\vee\wedge(\lambda\circ T),
+\]
+where $x^\vee$ is the $x$ coordinate and $\lambda\circ T$
+is extended by zero on $U$. Take all primes distinct.
+For column $w=u_j$ choose $h-1$ members of $\mathcal L$
+forming a basis of its annihilator. At least one satisfies
+$\lambda(Tw)=1$, since $Tw\notin\langle w\rangle$.
+Take the zero-change copies throughout, except that for
+$t_j=1$ use the second copy at one such member.
+
+Use all of $X$, these $h-1$ primes and $q$. The auxiliary
+columns on $X$ are independent, so the kernel before adjoining
+$q$ is exactly $U\oplus\langle w\rangle$ with zero auxiliary
+coordinates. Let $u=z(p)x+z(x)p$ and choose $v\in U$ with
+$z(v)=1$. The surviving plane has basis $u,w+z(w)v$.
+By \eqref{insert} its bit is
+\[
+       B_{X\cup\{q\}}\big(u,w+z(w)v\big)+z(p)t_j .
+\]
+Indeed $x^\vee(u)=z(p)$ and the second covector vanishes
+on $U$, so the selected change contributes precisely the last
+term. The first term is a common uniform linear functional
+of $w$. To see this, $u$ and the corrected copies of a basis of $W$ form
+a basis of $X\cap\ker z$, where the first form is uniform by
+the single-space variant. This proves the word law. The row
+law gives the stated densities.
+\end{proof}
+
+\paragraph{An explicit parity check.}
+Take $(x,p,a,b)=(13,89,317,401)$ as $X$, with $W=\langle a,b\rangle$.
+Require $q$ to meet just $p$ on $X$. For each auxiliary $r$ in
+the table take the twist by $-13\cdot89\cdot317\cdot401\cdot r q$.
+The entries are plane bits.
+\begin{center}
+\begin{tabular}{rcccc}
+\toprule
+$r$ & 421 & 557 & 509 & 577\\
+Neighbours on $X$ & $b$ & $a$ & $a,b$ & $a$\\
+\midrule
+$q=79$   &0&0&0&1\\
+$q=487$  &0&1&1&0\\
+$q=3659$ &1&0&1&1\\
+$q=7$    &1&1&0&0\\
+\bottomrule
+\end{tabular}
+\end{center}
+The two-descent test of Section~\ref{four} verifies independence
+of $X$, the indicated rows and the entries. In fact only the
+first data row is needed to determine the coset. By
+\eqref{insert} the four bits are evaluations of a common
+functional at $a,b,a+b,b$ plus fixed constants. Thus on this
+whole row the word is
+\[
+                      (A,B,A+B,B+1)
+\]
+for independent fair bits $A,B$. Indeed at $79$ the first three bits sum to zero and the second and fourth sum to one. Both sums kill the common functional. The first three twists always
+have an even number of first stops. Replacing $557$ by $577$
+makes that number odd. Each pattern has relative density $1/4$.
+
 \section{Simultaneous prescription at finite height}\label{keep}
 A history of length $H$ on $S$ starts at $F_1=S$, chooses an
 alternating form on $F_1$, then one on its radical, and so on by
@@ -519,6 +692,11 @@ Frobenius condition, with the following properties.
   $\varepsilon$ from $\mu$.
 \end{itemize}
 \end{theorem}
+Here the independence hypothesis \eqref{A4} matters.
+The code construction in Section~\ref{bridge} prescribes which
+planes lift through the first step. It gives no joint law for
+the subsequent pairings on those planes.
+
 In particular take all nonedges in $F_0$. Independently assign
 each nonedge $\{a,b\}$ a number $r_{ab}\in[1,H]$. With \emph{one}
 choice of $q$ for the whole assignment, \eqref{A3} holds on all
@@ -739,7 +917,7 @@ and zero elsewhere. If $t_*\ne0$, then
                        \le \delta_j(L),\qquad \delta_j(L)\to0. \label{A10}
 \end{equation}
 Here $\mathbf u$ ranges uniformly over the $j-1$ remaining
-ordinary choices. The weight may depend on $X$ and these choices,
+ordinary choices. The complex weight $w$ may depend on $X$ and these choices,
 but is independent of $q$. The bound depends only on $F_0,H$ and
 the length bound, in addition to $j,L$. No uniformity in the
 prime cutoff before taking the limit is required.
@@ -2404,7 +2582,8 @@ The spin of prime ideals, \href{https://arxiv.org/abs/1110.6331}{arXiv:1110.6331
 See also the \href{https://doi.org/10.1007/s00222-015-0613-9}{erratum},
 Invent. Math. 202 (2015), 923--925.
 \bibitem{Moment} E. Hasanalizade, H. Lin, A. Luna Mart\'inez, G. Martin and E. Trevi\~no,
-\href{https://campus.lakeforest.edu/trevino/Explicit_Burgess_for_composite_moduli.pdf}{Explicit Burgess inequalities for cubefree moduli}.
+\href{https://campus.lakeforest.edu/trevino/Explicit_Burgess_for_composite_moduli.pdf}{Explicit Burgess inequalities for cubefree moduli},
+\href{https://arxiv.org/abs/2511.17778}{arXiv:2511.17778}.
 \bibitem{KY} M. Kim and M. Yu,
 Growth of Tate--Shafarevich groups under quadratic twists, \href{https://arxiv.org/abs/2612.30264}{arXiv:2612.30264}.
 \bibitem{KMR} Z. Klagsbrun, B. Mazur and K. Rubin,
@@ -2431,8 +2610,8 @@ Cassels--Tate pairing and applications to class groups,
 polarized abelian varieties,
 \href{https://arxiv.org/abs/math/9911267}{arXiv:math/9911267}.
 \bibitem{Book} R. van Rijn, Hecke Algebras and Arithmetic at 2,
-Vol.~IV, 2026.
-\bibitem{Codes} R. van Rijn, Universal Binary Codes in One Modular Form, 2026.
+Vol.~IV, 2026, \href{https://doi.org/10.5281/zenodo.25601687}{doi:10.5281/zenodo.25601687}.
+\bibitem{Codes} R. van Rijn, Universal Binary Codes in One Modular Form, 2026, \S\S2, 5--6, 8 and Appendix A.
 \bibitem{Smith} A. Smith, The distribution of $\ell^\infty$-Selmer groups in
 degree $\ell$ twist families I, \href{https://arxiv.org/abs/2207.05674}{arXiv:2207.05674}.
 \end{thebibliography}
