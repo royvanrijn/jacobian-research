@@ -131924,6 +131924,90 @@ An arbitrary ternary projective witness must have rank and nullity at least seve
 
 **Verification limits:** Internal CPython 3.12.3 enumeration with separate star counts. No external review or formal verification.
 
+### COMB-LOOP-EXPANSION
+
+[An exact loop expansion of the rank-four comparison](combinatorics/PAIRING_LOOPS.md)
+
+**Exact scope:** On any connected simple cubic graph the number of rank-four solutions whose row space contains a fixed rank-two solution A is N+2^h_A−1−2M_A. Hence L−P/60=(N−1)t+Σ_A(2^h_A−1−3M_A)+J₂ for t unlabelled Tait colourings.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Binary linear variations and the four-dimensional Pfaffian calculation, with the Petersen determinant count.
+
+### COMB-LOOP-MATCHINGS
+
+[Ordered differences of rank two from partitions of cycles](combinatorics/PAIRING_LOOPS.md)
+
+**Exact scope:** On any connected simple cubic graph J₂ equals a sum over even 2-factors with k cycles and accepted two- or three-part partitions. Each gives 2^(2k−3+β) less 2^(k−1) in the two-part case. β is the nullity of the internal matching edges after contracting the cycles. Acceptance requires each monochromatic component to send evenly many edges to each other part.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written propagation and rank subtraction with loops and multiple edges retained after contraction.
+
+### COMB-LOOP-BOUND
+
+[Lower bounds for the gap between the pairing and Petersen counts](combinatorics/PAIRING_LOOPS.md)
+
+**Exact scope:** For connected simple cubic graphs L−P/60≥(N−4)t. For plane graphs of girth at least five the coefficient improves to N−1, with equality precisely when every two-colour union in every Tait colouring is Hamiltonian, including the vacuous case.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written bound using two-part splits in the matching sum. It does not show strictness without a Tait colouring.
+
+### COMB-LOOP-SPHERE
+
+[An exponential coefficient for the sphere](combinatorics/PAIRING_LOOPS.md)
+
+**Exact scope:** For the dual H of a simple sphere triangulation of order n≥5 the number N of homogeneous planes is at least n(2^(n−7+12/n)−1)−(n−3)(n−4)/2. Strict inequality 60L>P detects four-colourability from order seven.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written count of planes containing a vertex cut, including corrections for pairs of cuts.
+
+### COMB-LOOP-PLANE
+
+[A prescribed row plane in the marked rank-four event](combinatorics/PAIRING_LOOPS.md)
+
+**Exact scope:** For any connected simple cubic graph, a homogeneous plane D occurs in z_D=t−m_D+j_D rank-four star solutions. It occurs in exactly t if its support misses a vertex. One occurrence forces a Tait colouring. For plane graphs of girth at least five every z_D is at least t. On the marked 431 family its relative prime density is z_D/2^binom(b,2).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written count using the two possible difference ranks. The density interpretation inherits the existing prime law. No proof that some incidence always occurs on the sphere.
+
+### COMB-LOOP-EXAMPLES
+
+[Sharp loop estimate on the icosahedron and six exact comparisons](combinatorics/PAIRING_LOOPS.md)
+
+**Exact scope:** For the icosahedron N=1047 and L−P/60=10460=(N−1)t. Exact loop and pairing comparisons on spheres of orders 6, 7, 8, 9, 12 and 14 and prescribed plane checks for two prism graphs and the Petersen graph.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal exact replay with CPython 3.12.3, using separate rank-four and loop enumerations. No formal verification or external review.
+
 ### COMB-CDC-PENROSE
 
 [Five ordered covers from the binary matroid Penrose polynomial](combinatorics/CYCLE_COVERS.md)

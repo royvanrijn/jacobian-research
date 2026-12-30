@@ -196121,7 +196121,7 @@
           "sources": [
             {
               "path": "combinatorics/PAIRING_COLOURS.md",
-              "sha256": "02ea60f071467d123a49037ea13ef8c37250fd550ddf29255e03ba2885263ef5",
+              "sha256": "04116e76b98971181be5cc23a4bc058e3afd8c6507efe1292f284e024a6a02a7",
               "locator": "Proposition (Pairings and Tait colourings)."
             }
           ]
@@ -196145,7 +196145,7 @@
           "sources": [
             {
               "path": "combinatorics/PAIRING_COLOURS.md",
-              "sha256": "02ea60f071467d123a49037ea13ef8c37250fd550ddf29255e03ba2885263ef5",
+              "sha256": "04116e76b98971181be5cc23a4bc058e3afd8c6507efe1292f284e024a6a02a7",
               "locator": "Theorem (Rank-two differences)."
             }
           ]
@@ -196169,7 +196169,7 @@
           "sources": [
             {
               "path": "combinatorics/PAIRING_COLOURS.md",
-              "sha256": "02ea60f071467d123a49037ea13ef8c37250fd550ddf29255e03ba2885263ef5",
+              "sha256": "04116e76b98971181be5cc23a4bc058e3afd8c6507efe1292f284e024a6a02a7",
               "locator": "Theorem (Petersen maps and rank-four differences)."
             }
           ]
@@ -196193,7 +196193,7 @@
           "sources": [
             {
               "path": "combinatorics/PAIRING_COLOURS.md",
-              "sha256": "02ea60f071467d123a49037ea13ef8c37250fd550ddf29255e03ba2885263ef5",
+              "sha256": "04116e76b98971181be5cc23a4bc058e3afd8c6507efe1292f284e024a6a02a7",
               "locator": "Theorem (Strictness detects four colours)."
             }
           ]
@@ -196219,8 +196219,155 @@
           "sources": [
             {
               "path": "combinatorics/PAIRING_COLOURS.md",
-              "sha256": "02ea60f071467d123a49037ea13ef8c37250fd550ddf29255e03ba2885263ef5",
+              "sha256": "04116e76b98971181be5cc23a4bc058e3afd8c6507efe1292f284e024a6a02a7",
               "locator": "Proposition (Five spheres)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/PAIRING_LOOPS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-LOOP-EXPANSION",
+          "title": "An exact loop expansion of the rank-four comparison",
+          "scope": "On any connected simple cubic graph the number of rank-four solutions whose row space contains a fixed rank-two solution A is N+2^h_A−1−2M_A. Hence L−P/60=(N−1)t+Σ_A(2^h_A−1−3M_A)+J₂ for t unlabelled Tait colourings.",
+          "proof_type": "written",
+          "verification_note": "Binary linear variations and the four-dimensional Pfaffian calculation, with the Petersen determinant count.",
+          "sources": [
+            {
+              "path": "combinatorics/PAIRING_LOOPS.md",
+              "sha256": "ade572d6df335048e60ccd262f338ab6cebe5714933d18fdfe85a11f3cb8a95a",
+              "locator": "Theorem (Exact loop expansion)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/PAIRING_LOOPS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-LOOP-MATCHINGS",
+          "title": "Ordered differences of rank two from partitions of cycles",
+          "scope": "On any connected simple cubic graph J₂ equals a sum over even 2-factors with k cycles and accepted two- or three-part partitions. Each gives 2^(2k−3+β) less 2^(k−1) in the two-part case. β is the nullity of the internal matching edges after contracting the cycles. Acceptance requires each monochromatic component to send evenly many edges to each other part.",
+          "proof_type": "written",
+          "verification_note": "Written propagation and rank subtraction with loops and multiple edges retained after contraction.",
+          "sources": [
+            {
+              "path": "combinatorics/PAIRING_LOOPS.md",
+              "sha256": "ade572d6df335048e60ccd262f338ab6cebe5714933d18fdfe85a11f3cb8a95a",
+              "locator": "Theorem (Matching sum)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/PAIRING_LOOPS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-LOOP-BOUND",
+          "title": "Lower bounds for the gap between the pairing and Petersen counts",
+          "scope": "For connected simple cubic graphs L−P/60≥(N−4)t. For plane graphs of girth at least five the coefficient improves to N−1, with equality precisely when every two-colour union in every Tait colouring is Hamiltonian, including the vacuous case.",
+          "proof_type": "written",
+          "verification_note": "Written bound using two-part splits in the matching sum. It does not show strictness without a Tait colouring.",
+          "sources": [
+            {
+              "path": "combinatorics/PAIRING_LOOPS.md",
+              "sha256": "ade572d6df335048e60ccd262f338ab6cebe5714933d18fdfe85a11f3cb8a95a",
+              "locator": "Theorem (Loop lower bound)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/PAIRING_LOOPS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-LOOP-SPHERE",
+          "title": "An exponential coefficient for the sphere",
+          "scope": "For the dual H of a simple sphere triangulation of order n≥5 the number N of homogeneous planes is at least n(2^(n−7+12/n)−1)−(n−3)(n−4)/2. Strict inequality 60L>P detects four-colourability from order seven.",
+          "proof_type": "written",
+          "verification_note": "Written count of planes containing a vertex cut, including corrections for pairs of cuts.",
+          "sources": [
+            {
+              "path": "combinatorics/PAIRING_LOOPS.md",
+              "sha256": "ade572d6df335048e60ccd262f338ab6cebe5714933d18fdfe85a11f3cb8a95a",
+              "locator": "Corollary (Exponential coefficient on the sphere)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/PAIRING_LOOPS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-LOOP-PLANE",
+          "title": "A prescribed row plane in the marked rank-four event",
+          "scope": "For any connected simple cubic graph, a homogeneous plane D occurs in z_D=t−m_D+j_D rank-four star solutions. It occurs in exactly t if its support misses a vertex. One occurrence forces a Tait colouring. For plane graphs of girth at least five every z_D is at least t. On the marked 431 family its relative prime density is z_D/2^binom(b,2).",
+          "proof_type": "written",
+          "verification_note": "Written count using the two possible difference ranks. The density interpretation inherits the existing prime law. No proof that some incidence always occurs on the sphere.",
+          "sources": [
+            {
+              "path": "combinatorics/PAIRING_LOOPS.md",
+              "sha256": "ade572d6df335048e60ccd262f338ab6cebe5714933d18fdfe85a11f3cb8a95a",
+              "locator": "Proposition (Containing a prescribed plane)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_pairing_loops.py",
+          "artifact_hash": "sha256:314b831b51ff2911c5fe1a7d8c91d5169023d807764b59d8d7b1e8244ebe27f4",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/PAIRING_LOOPS.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_pairing_loops.py",
+            "combinatorics/replay/check_pairing_colours.py"
+          ],
+          "id": "COMB-LOOP-EXAMPLES",
+          "title": "Sharp loop estimate on the icosahedron and six exact comparisons",
+          "scope": "For the icosahedron N=1047 and L−P/60=10460=(N−1)t. Exact loop and pairing comparisons on spheres of orders 6, 7, 8, 9, 12 and 14 and prescribed plane checks for two prism graphs and the Petersen graph.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal exact replay with CPython 3.12.3, using separate rank-four and loop enumerations. No formal verification or external review.",
+          "sources": [
+            {
+              "path": "combinatorics/PAIRING_LOOPS.md",
+              "sha256": "ade572d6df335048e60ccd262f338ab6cebe5714933d18fdfe85a11f3cb8a95a",
+              "locator": "Proposition (Six sphere counts)."
             }
           ]
         },
@@ -526951,12 +527098,17 @@
         "sources": [
           {
             "path": "combinatorics/PAIRING_COLOURS.md",
-            "sha256": "02ea60f071467d123a49037ea13ef8c37250fd550ddf29255e03ba2885263ef5",
+            "sha256": "04116e76b98971181be5cc23a4bc058e3afd8c6507efe1292f284e024a6a02a7",
             "locator": "What is missing"
+          },
+          {
+            "path": "combinatorics/PAIRING_LOOPS.md",
+            "sha256": "ade572d6df335048e60ccd262f338ab6cebe5714933d18fdfe85a11f3cb8a95a",
+            "locator": "Proposition (Containing a prescribed plane)."
           }
         ],
-        "next_action": "Exclude the pattern in which every rank-four quotient supporting a solution has a unique such solution or just two solutions whose difference has rank four, with no rank-two solution on that quotient.",
-        "assessment": "The weak inequality and equality criterion are proved. The icosahedron rules out demanding two rank-four solutions on the same quotient with rank-two difference in every case."
+        "next_action": "Find a rank-four solution whose row space contains two independent rows that restrict dependently at every star. Even one such incidence suffices by COMB-LOOP-PLANE.",
+        "assessment": "The loop expansion gives an exponential lower bound on the gap conditional on a Tait colouring. All the homogeneous-plane incidences vanish together in its absence. The icosahedron rules out demanding two rank-four solutions on the same quotient with rank-two difference."
       },
       {
         "id": "GAP-COMB-PARITY-CYCLE",
@@ -527245,7 +527397,7 @@
         "sources": [
           {
             "path": "combinatorics/PAIRING_COLOURS.md",
-            "sha256": "02ea60f071467d123a49037ea13ef8c37250fd550ddf29255e03ba2885263ef5",
+            "sha256": "04116e76b98971181be5cc23a4bc058e3afd8c6507efe1292f284e024a6a02a7",
             "locator": "The star equations"
           }
         ],
@@ -527268,6 +527420,42 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-COMB-LOOP-COUNTS",
+        "title": "Exact loop, matching and incidence computations",
+        "scope": "The CPython checker lists binary dual cycles via cuts, even factors, accepted partitions and unlabelled Tait maps on six spheres. It checks the comparison formulas against direct quotient and star counts. All binary alternating matrices are enumerated for three tests of plane containment.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_pairing_loops.py",
+            "sha256": "314b831b51ff2911c5fe1a7d8c91d5169023d807764b59d8d7b1e8244ebe27f4",
+            "locator": "loops, difference_count, incidences and check"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-COMB-LOOP-VARIATIONS",
+        "title": "Homogeneous planes and variations of a binary Tait form",
+        "scope": "For a connected simple cubic graph of binary cycle dimension b, N=(Σ_F 3^k(F)−1−3(2^b−1))/6 counts homogeneous rank-two forms. At a Tait form A the homogeneous part of U_A∧C has dimension h_A=Σ(k−1) and contains M_A=Σ(2^(k−1)−1) rank-two forms, using the three bichromatic cycle counts.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/PAIRING_LOOPS.md",
+            "sha256": "ade572d6df335048e60ccd262f338ab6cebe5714933d18fdfe85a11f3cb8a95a",
+            "locator": "Lemma (Homogeneous planes and linear variations)."
+          }
+        ],
+        "evidence_type": "written_proof"
       },
       {
         "id": "SRC-COMB-REPAIR-PARITY",
@@ -843162,7 +843350,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/PAIRING_COLOURS.md",
-          "sha256": "02ea60f071467d123a49037ea13ef8c37250fd550ddf29255e03ba2885263ef5",
+          "sha256": "04116e76b98971181be5cc23a4bc058e3afd8c6507efe1292f284e024a6a02a7",
           "locator": "Proposition (Pairings and Tait colourings)."
         }
       },
@@ -843176,7 +843364,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/PAIRING_COLOURS.md",
-          "sha256": "02ea60f071467d123a49037ea13ef8c37250fd550ddf29255e03ba2885263ef5",
+          "sha256": "04116e76b98971181be5cc23a4bc058e3afd8c6507efe1292f284e024a6a02a7",
           "locator": "Theorem (Rank-two differences)."
         }
       },
@@ -843191,7 +843379,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/PAIRING_COLOURS.md",
-          "sha256": "02ea60f071467d123a49037ea13ef8c37250fd550ddf29255e03ba2885263ef5",
+          "sha256": "04116e76b98971181be5cc23a4bc058e3afd8c6507efe1292f284e024a6a02a7",
           "locator": "Theorem (Petersen maps and rank-four differences)."
         }
       },
@@ -843206,7 +843394,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/PAIRING_COLOURS.md",
-          "sha256": "02ea60f071467d123a49037ea13ef8c37250fd550ddf29255e03ba2885263ef5",
+          "sha256": "04116e76b98971181be5cc23a4bc058e3afd8c6507efe1292f284e024a6a02a7",
           "locator": "Theorem (Strictness detects four colours)."
         }
       },
@@ -843221,8 +843409,116 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/PAIRING_COLOURS.md",
-          "sha256": "02ea60f071467d123a49037ea13ef8c37250fd550ddf29255e03ba2885263ef5",
+          "sha256": "04116e76b98971181be5cc23a4bc058e3afd8c6507efe1292f284e024a6a02a7",
           "locator": "Proposition (Five spheres)."
+        }
+      },
+      {
+        "id": "RULE-SRC-COMB-LOOP-VARIATIONS",
+        "premises": [
+          "SRC-COMB-PAIRING-STARS"
+        ],
+        "conclusion": "SRC-COMB-LOOP-VARIATIONS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/PAIRING_LOOPS.md",
+          "sha256": "ade572d6df335048e60ccd262f338ab6cebe5714933d18fdfe85a11f3cb8a95a",
+          "locator": "Lemma (Homogeneous planes and linear variations)."
+        }
+      },
+      {
+        "id": "RULE-COMB-LOOP-EXPANSION",
+        "premises": [
+          "SRC-COMB-LOOP-VARIATIONS",
+          "COMB-PAIRING-PETERSEN"
+        ],
+        "conclusion": "COMB-LOOP-EXPANSION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/PAIRING_LOOPS.md",
+          "sha256": "ade572d6df335048e60ccd262f338ab6cebe5714933d18fdfe85a11f3cb8a95a",
+          "locator": "Theorem (Exact loop expansion)."
+        }
+      },
+      {
+        "id": "RULE-COMB-LOOP-MATCHINGS",
+        "premises": [
+          "SRC-COMB-LOOP-VARIATIONS",
+          "SRC-COMB-PAIRING-STARS"
+        ],
+        "conclusion": "COMB-LOOP-MATCHINGS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/PAIRING_LOOPS.md",
+          "sha256": "ade572d6df335048e60ccd262f338ab6cebe5714933d18fdfe85a11f3cb8a95a",
+          "locator": "Theorem (Matching sum)."
+        }
+      },
+      {
+        "id": "RULE-COMB-LOOP-BOUND",
+        "premises": [
+          "COMB-LOOP-MATCHINGS",
+          "COMB-LOOP-EXPANSION"
+        ],
+        "conclusion": "COMB-LOOP-BOUND",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/PAIRING_LOOPS.md",
+          "sha256": "ade572d6df335048e60ccd262f338ab6cebe5714933d18fdfe85a11f3cb8a95a",
+          "locator": "Theorem (Loop lower bound)."
+        }
+      },
+      {
+        "id": "RULE-COMB-LOOP-SPHERE",
+        "premises": [
+          "COMB-LOOP-BOUND",
+          "SRC-COMB-PAIRING-STARS"
+        ],
+        "conclusion": "COMB-LOOP-SPHERE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/PAIRING_LOOPS.md",
+          "sha256": "ade572d6df335048e60ccd262f338ab6cebe5714933d18fdfe85a11f3cb8a95a",
+          "locator": "Corollary (Exponential coefficient on the sphere)."
+        }
+      },
+      {
+        "id": "RULE-COMB-LOOP-PLANE",
+        "premises": [
+          "COMB-LOOP-MATCHINGS",
+          "COMB-PAIRING-SLICE",
+          "COMB-LOOP-BOUND"
+        ],
+        "conclusion": "COMB-LOOP-PLANE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/PAIRING_LOOPS.md",
+          "sha256": "ade572d6df335048e60ccd262f338ab6cebe5714933d18fdfe85a11f3cb8a95a",
+          "locator": "Proposition (Containing a prescribed plane)."
+        }
+      },
+      {
+        "id": "RULE-COMB-LOOP-EXAMPLES",
+        "premises": [
+          "SRC-COMB-LOOP-COUNTS",
+          "SRC-COMB-PAIRING-COUNTS",
+          "COMB-LOOP-EXPANSION",
+          "COMB-LOOP-MATCHINGS",
+          "COMB-LOOP-PLANE"
+        ],
+        "conclusion": "COMB-LOOP-EXAMPLES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/PAIRING_LOOPS.md",
+          "sha256": "ade572d6df335048e60ccd262f338ab6cebe5714933d18fdfe85a11f3cb8a95a",
+          "locator": "Proposition (Six sphere counts)."
         }
       },
       {
@@ -1020388,6 +1020684,30 @@
           ],
           "verification": "source_read",
           "verification_basis": "Read the two cover characterisations in Theorems 7.1 and 7.2 and the following description by 15 points and ten blocks. The determinant model is proved directly."
+        },
+        {
+          "id": "REF-COMB-LOOP-WEIGHT",
+          "title": "Macroscopic loops in the loop O(n) model at Nienhuis' critical point",
+          "title_status": "source_title",
+          "citation": "Hugo Duminil-Copin, Alexander Glazman, Ron Peled and Yinon Spinka, arXiv:1707.09335, §1, p. 2.",
+          "identifiers": {},
+          "urls": [
+            "https://arxiv.org/pdf/1707.09335#page=2"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "combinatorics/PAIRING_LOOPS.md",
+              "locator": "The loop contribution to the rank-four pairing count",
+              "role": "context",
+              "nodes": [
+                "SRC-COMB-LOOP-VARIATIONS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the definition of loop configurations and the weight per edge and per loop. No critical-point theorem on the hexagonal lattice is applied at loop weight three."
         },
         {
           "id": "REF-COMB-REPAIR-TWOFACTOR",
@@ -1428178,7 +1428498,7 @@
         },
         {
           "path": "combinatorics/PAIRING_COLOURS.md",
-          "sha256": "02ea60f071467d123a49037ea13ef8c37250fd550ddf29255e03ba2885263ef5",
+          "sha256": "04116e76b98971181be5cc23a4bc058e3afd8c6507efe1292f284e024a6a02a7",
           "role": "evidence",
           "claims": [
             "SRC-COMB-PAIRING-STARS",
@@ -1428191,7 +1428511,8 @@
           "dependencies": [
             "SRC-COMB-PAIRING-COUNTS",
             "ARITH-HECKE-JOINT-PAIRINGS",
-            "COMB-CUTS-CODES"
+            "COMB-CUTS-CODES",
+            "COMB-LOOP-PLANE"
           ],
           "gaps": [
             "GAP-COMB-PAIRING-STRICT"
@@ -1428201,7 +1428522,7 @@
             {
               "locator": "Proposition (Pairings and Tait colourings).",
               "kind": "proposition",
-              "line": 31,
+              "line": 37,
               "title": "Proposition (Pairings and Tait colourings).",
               "nodes": [
                 "COMB-PAIRING-SLICE"
@@ -1428211,7 +1428532,7 @@
             {
               "locator": "Theorem (Rank-two differences).",
               "kind": "theorem",
-              "line": 121,
+              "line": 127,
               "title": "Theorem (Rank-two differences).",
               "nodes": [
                 "COMB-PAIRING-DIFFERENCE"
@@ -1428221,7 +1428542,7 @@
             {
               "locator": "Theorem (Petersen maps and rank-four differences).",
               "kind": "theorem",
-              "line": 183,
+              "line": 189,
               "title": "Theorem (Petersen maps and rank-four differences).",
               "nodes": [
                 "COMB-PAIRING-PETERSEN"
@@ -1428231,7 +1428552,7 @@
             {
               "locator": "Theorem (Strictness detects four colours).",
               "kind": "theorem",
-              "line": 264,
+              "line": 270,
               "title": "Theorem (Strictness detects four colours).",
               "nodes": [
                 "COMB-PAIRING-SPHERE"
@@ -1428241,7 +1428562,7 @@
             {
               "locator": "Proposition (Five spheres).",
               "kind": "proposition",
-              "line": 341,
+              "line": 347,
               "title": "Proposition (Five spheres).",
               "nodes": [
                 "COMB-PAIRING-ICOSAHEDRON"
@@ -1428345,6 +1428666,116 @@
               "title": "Proposition (Census through order 24).",
               "nodes": [
                 "COMB-FIVE-CENSUS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_pairing_loops.py",
+          "sha256": "314b831b51ff2911c5fe1a7d8c91d5169023d807764b59d8d7b1e8244ebe27f4",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-COMB-LOOP-COUNTS",
+            "SRC-COMB-PAIRING-COUNTS"
+          ],
+          "gaps": [],
+          "explanation": "The CPython checker lists binary dual cycles via cuts, even factors, accepted partitions and unlabelled Tait maps on six spheres. It checks the comparison formulas against direct quotient and star counts. All binary alternating matrices are enumerated for three tests of plane containment.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/PAIRING_LOOPS.md",
+          "sha256": "ade572d6df335048e60ccd262f338ab6cebe5714933d18fdfe85a11f3cb8a95a",
+          "role": "evidence",
+          "claims": [
+            "SRC-COMB-LOOP-VARIATIONS",
+            "COMB-LOOP-EXPANSION",
+            "COMB-LOOP-MATCHINGS",
+            "COMB-LOOP-BOUND",
+            "COMB-LOOP-SPHERE",
+            "COMB-LOOP-PLANE",
+            "COMB-LOOP-EXAMPLES"
+          ],
+          "dependencies": [
+            "SRC-COMB-LOOP-COUNTS",
+            "SRC-COMB-PAIRING-COUNTS",
+            "SRC-COMB-PAIRING-STARS",
+            "COMB-PAIRING-PETERSEN",
+            "COMB-PAIRING-SLICE"
+          ],
+          "gaps": [
+            "GAP-COMB-PAIRING-STRICT"
+          ],
+          "explanation": "Exact loop and matching expansion, its lower bounds, prescribed homogeneous planes and finite checks.",
+          "statements": [
+            {
+              "locator": "Lemma (Homogeneous planes and linear variations).",
+              "kind": "lemma",
+              "line": 55,
+              "title": "Lemma (Homogeneous planes and linear variations).",
+              "nodes": [
+                "SRC-COMB-LOOP-VARIATIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Exact loop expansion).",
+              "kind": "theorem",
+              "line": 114,
+              "title": "Theorem (Exact loop expansion).",
+              "nodes": [
+                "COMB-LOOP-EXPANSION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Matching sum).",
+              "kind": "theorem",
+              "line": 158,
+              "title": "Theorem (Matching sum).",
+              "nodes": [
+                "COMB-LOOP-MATCHINGS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Loop lower bound).",
+              "kind": "theorem",
+              "line": 212,
+              "title": "Theorem (Loop lower bound).",
+              "nodes": [
+                "COMB-LOOP-BOUND"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Exponential coefficient on the sphere).",
+              "kind": "corollary",
+              "line": 258,
+              "title": "Corollary (Exponential coefficient on the sphere).",
+              "nodes": [
+                "COMB-LOOP-SPHERE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Containing a prescribed plane).",
+              "kind": "proposition",
+              "line": 285,
+              "title": "Proposition (Containing a prescribed plane).",
+              "nodes": [
+                "COMB-LOOP-PLANE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Six sphere counts).",
+              "kind": "proposition",
+              "line": 329,
+              "title": "Proposition (Six sphere counts).",
+              "nodes": [
+                "COMB-LOOP-EXAMPLES"
               ],
               "mapping_kind": "exact-statement"
             }

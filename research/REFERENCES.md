@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 3416 cited resources; 1256 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 3417 cited resources; 1256 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-333 scoped comparisons name 900 DAG nodes, including 403 of 9025 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+333 scoped comparisons name 900 DAG nodes, including 403 of 9031 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -1973,6 +1973,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Lüroth’s theorem](https://leanprover-community.github.io/mathlib4_docs/Mathlib/FieldTheory/RatFunc/Luroth.html) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-POINTED-CAUSTIC-COMPOSITION-DETECTOR |
 | [L’invariant de Witt de la forme Tr(x²)](https://www.college-de-france.fr/media/jean-pierre-serre/UPL4088637057849025347_Serre_CMH_Trx2.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-NEWTON-RESIDUAL-DETERMINANT-SPIN |
 | [Macdonald–Mehta integral, Etingof, Theorem 3.1](https://arxiv.org/pdf/0903.5084) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
+| [Macroscopic loops in the loop O(n) model at Nienhuis' critical point](https://arxiv.org/pdf/1707.09335#page=2) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; SRC-COMB-LOOP-VARIATIONS |
 | [Maisonobe, Filtration relative, l'ideal de Bernstein et ses pentes](https://doi.org/10.4171/RSMUP/101) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [Malle's conjecture for S_n times A for n=3,4,5](https://doi.org/10.1112/S0010437X20007587) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ABC-BALANCED-JOINT-CLASS-MOMENTS-REDUCE-TO-DEGREE-36-AND-54-MALLE-COUNTS |
 | [Malle’s conjecture for S_n times A for n=3,4,5](https://wangjiuya.github.io/research/malle.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-TWISTED-DIHEDRAL-COMPOSITA-THREE-FIVE-COUNTS |

@@ -13,6 +13,12 @@ then \(60L=P\) exactly. Thus proving **strict** inequality directly
 would give a catalogue-free route. The weak bound proved here does
 not do that. For the icosahedron, \(60L=628320\) and \(P=720\).
 
+The [loop expansion](PAIRING_LOOPS.md) strengthens the coefficient
+to an exponential function of the order for large spheres. It
+also gives a test using only rank-four solutions. It suffices to
+find one whose row space contains two independent rows that are
+dependent on each star.
+
 ## The star equations
 
 Let \(H\) be a finite connected simple cubic graph. Put \(C\) equal

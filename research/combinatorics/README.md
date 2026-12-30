@@ -20,6 +20,12 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Petersen colourings from determinants over the four-element field | Internal result | proved | [Source](PAIRING_COLOURS.md) |
 | A rank-four comparison detecting four colours on the sphere | Internal result | proved | [Source](PAIRING_COLOURS.md) |
 | Rank-four differences on the icosahedron | Internal result | proved | [Source](PAIRING_COLOURS.md) |
+| An exact loop expansion of the rank-four comparison | Internal result | proved | [Source](PAIRING_LOOPS.md) |
+| Ordered differences of rank two from partitions of cycles | Internal result | proved | [Source](PAIRING_LOOPS.md) |
+| Lower bounds for the gap between the pairing and Petersen counts | Internal result | proved | [Source](PAIRING_LOOPS.md) |
+| An exponential coefficient for the sphere | Internal result | proved | [Source](PAIRING_LOOPS.md) |
+| A prescribed row plane in the marked rank-four event | Internal result | proved | [Source](PAIRING_LOOPS.md) |
+| Sharp loop estimate on the icosahedron and six exact comparisons | Internal result | proved | [Source](PAIRING_LOOPS.md) |
 | Five ordered covers from the binary matroid Penrose polynomial | Internal result | proved | [Source](CYCLE_COVERS.md) |
 | An affine count and odd-cut test for five covers | Internal result | proved | [Source](CYCLE_COVERS.md) |
 | Prescribed three-bit flows that no five-cover span contains | Internal result | proved | [Source](CYCLE_COVERS.md) |
