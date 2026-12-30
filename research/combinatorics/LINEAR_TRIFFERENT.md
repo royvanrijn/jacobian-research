@@ -431,9 +431,9 @@ ternary columns inside a Tetra block need not preserve this calculation.
 Does $\limsup_N N^{-1}\log_3 T_L(N)>\log_3(9/5)/4$?
 The factor $\sqrt N$ makes no change to this limit superior.
 The [projective test](PROJECTIVE_TRIFFERENT.md) allows arbitrary
-ternary linear inner codes. The [pair bound](PROJECTIVE_TRIFFERENT.md#a-second-order-linear-program)
-and deletion require at least 28 points, nine dimensions and twelve
-independent checks for a strict projective witness.
+ternary linear inner codes. The [joint bound](PROJECTIVE_TRIFFERENT.md#the-four-weight-bound-through-length-39)
+and rank estimate require at least 40 points, twelve dimensions and
+fourteen independent checks for a strict projective witness.
 
 In the special case of a Tetra expansion, it suffices to find an additive block with
 $F(C)<p^n$ at $n\ge116$ and $r\ge107$. A shortest witness must satisfy (4) and

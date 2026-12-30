@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 3459 cited resources; 1265 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 3460 cited resources; 1265 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-345 scoped comparisons name 938 DAG nodes, including 437 of 9165 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+345 scoped comparisons name 938 DAG nodes, including 437 of 9167 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -402,7 +402,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [A combinatorial approach to matrix algebra](https://sites.math.rutgers.edu/~zeilberg/mamarimY/DM85.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; PBN-MACMAHON-CONTRACTION-GENERATING-FUNCTION |
 | [A combinatorial large sieve for Sidon sets, distances, and norm forms](https://arxiv.org/html/2606.17487v1) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-ABC-DIFFUSE-SMALL-RADICAL-ROOT-PROJECTIONS-DETERMINISTIC-COMPLEMENT, ARITH-ABC-ORIGINAL-ROOT-BLOCK-ABSOLUTE-RESIDUE-DEPTH-BOUND, ARITH-ABC-POSITIVE-COMPLETE-PRODUCT-IMAGE-ALL-PRIME-POWER-DEPTHS |
 | [A comparison of categories of Nori motivic sheaves](https://arxiv.org/abs/2509.21476v2) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
-| [A Complete Linear Programming Hierarchy for Linear Codes](https://arxiv.org/pdf/2112.09221#page=40) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; COMB-TRIFFERENT-FOUR-WEIGHTS, COMB-TRIFFERENT-PAIRS, COMB-TRIFFERENT-PROJECTION-GAP |
+| [A Complete Linear Programming Hierarchy for Linear Codes](https://arxiv.org/pdf/2112.09221#page=40) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; COMB-TRIFFERENT-FOUR-WEIGHTS, COMB-TRIFFERENT-KERNELS, COMB-TRIFFERENT-PAIRS, COMB-TRIFFERENT-PROJECTION-GAP |
 | [A condition for a polynomial map to be invertible](https://doi.org/10.1007/BF01349234) | paper | citation_only | not retained; citation/application boundary recorded | 3 uses;  |
 | [A conjecture of Erdős on 3-powerful numbers](https://pub.math.leidenuniv.nl/~smitbde/edu/bachsem/3-powerful_abc-triple.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ERDOS939-COHN-VALUATIONS |
 | [A conjecture of Watkins for quadratic twists](https://arxiv.org/abs/2102.04185) | paper | source_read | not retained; citation/application boundary recorded | 3 uses; ARITH-HECKE-WATKINS-CONDITIONAL, ARITH-HECKE-WATKINS-RANK, EXT-HECKE-WATKINS-TWIST-NORMS |
@@ -2999,6 +2999,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Semi-Autonomous Mathematics Discovery with Gemini: A Case Study on the Erdős Problems](https://arxiv.org/pdf/2601.22401v3#page=21) | preprint | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-ERDOS367-935-SHARP-EXPONENT, GAP-ARITH-ERDOS935-POWERFUL-PART-EXPONENT, GAP-ARITH-ERDOS935-POWERFUL-PART-LIMIT |
 | [Semianalytic and subanalytic sets](https://www.numdam.org/item/PMIHES_1988__67__5_0.pdf) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; EXT-PIS-BIERSTONE-MILMAN-SEMIANALYTIC-STRATIFICATION, PIS-THREE-CELL-CENTRAL-JUMP-SLOPE-AND-CIRCULAR-CAP |
 | [Semianalytic and subanalytic sets](https://www.numdam.org/item/10.1007/BF02699126.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; PIS-THREE-CELL-ALL-TIES-REGULAR-COMPACT-VALUE-GERM |
+| [Semidefinite bounds for nonbinary codes based on quadruples](https://arxiv.org/pdf/1602.02531#page=1) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; COMB-TRIFFERENT-KERNELS |
 | [Semidefinite programming and eigenvalue bounds for the graph partition problem](https://arxiv.org/pdf/1312.0332) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; PIS-THREE-CELL-ANGULAR-AGREEMENT-TRIANGLE-DUAL, PIS-THREE-CELL-TRIANGLE-WITNESS-FAILS-PSD-AND-FOUR-POINT |
 | [Semigroups corresponding to branches at infinity of coordinate lines in the affine plane](https://ergarcia.webs.ull.es/Semigroup-Forum.pdf) | paper | source_read | [jacobian/monodromy-theory/sources/garcia-gwozdziewicz-ploski-coordinate-lines-2015.pdf](jacobian/monodromy-theory/sources/garcia-gwozdziewicz-ploski-coordinate-lines-2015.pdf) :: Proposition 3.4 and Lemma 3.5 | 2 uses; EXT-GGP-PLANE-COORDINATE-DEGREE-REDUCTION, JAC-QUINTIC-KELLER-PURE-CYCLIC-SOURCE-COMPLETION, JAC-QUINTIC-KELLER-QUADRATIC-SOURCE-COMPLETION |
 | [Semigroups, Presburger formulas, and languages](https://msp.org/pjm/1966/16-2/pjm-v16-n2-p09-p.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-PADIC-BOUNDED-ROW-PACKING |

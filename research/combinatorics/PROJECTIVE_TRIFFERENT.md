@@ -14,17 +14,20 @@ $2,1,\ldots,1$. Independent direct sums multiply the probabilities.
 
 **Theorem (Projective search).** Every witness satisfies
 $$
- 28\le m,\qquad 9\le k,\qquad 12\le m-k,\qquad
+ 40\le m,\qquad 12\le k,\qquad 14\le m-k,\qquad
  \frac{3^{k+1}-2}{9^k}<\beta^m,\qquad k<2m/3 .
 $$
 In a deletion-minimal witness, deleting any $b\le23$ points lowers
 rank by at most $\lfloor b/2\rfloor$.
 
-The [second-order proof](#a-second-order-linear-program) gives the
-length bound using 25 rational certificates. At length 28 a
-[projection of the program](#a-limit-of-the-projected-program)
-admits a fractional solution that persists under products. Its
-support violates the full four-weight constraints.
+The [pair bound](#a-second-order-linear-program) excludes lengths through
+27. At 28 the projected program admits [false witnesses](#a-limit-of-the-projected-program)
+that persist under products. [Pairwise independence](#independence-and-semidefinite-constraints)
+detects them even in projection. Retaining the joint support, a conditional
+second moment and three Krawtchouk matrix tests gives the
+[bound through 39](#the-four-weight-bound-through-length-39).
+In any dimension, a witness cannot have [disjoint supports](#disjoint-short-supports-in-arbitrary-dimension)
+of words of weight at most seven covering $20/21$ of the positions.
 
 For two disjoint rank-seven bases the
 [intersection count](#two-bases-and-a-sharp-intersection-count)
@@ -1024,12 +1027,6 @@ at length 24 for divisible weights, where $b>1.00004\cdot5^{12}$.
 
 This proof used the minimum-weight consequence of deletion. The other
 bounds in (11) are available even though their prices were unnecessary.
-Now $m\ge28$ gives $k\ge9$ by (1) at $k=8$. In a deletion-minimal
-witness either $k\le m/2$, giving nullity at least fourteen, or
-the [deletion argument](#weight-certificates-for-deletion) gives
-nullity at least twelve. Nullity cannot increase under deletion.
-Together with the [rank estimate](#rank-and-short-dependencies)
-this proves the projective search theorem.
 
 ### An integer bound for all rank-seven sets of length sixteen
 
@@ -1113,13 +1110,291 @@ Its convolution power replaces $1/3$ by $3^{-t}$. The objective
 ratio multiplies, as claimed.
 
 Finally consider the coefficient at *full* union size in (9).
-The checker finds $R_{w,28}>0$ exactly at $w=13,14,21,22$.
+The checker finds $R_{w,28-w}>0$ exactly at $w=13,14,21,22$.
 In the power the union can be full only when it is full in each
 factor. First weight $13t$ therefore occurs, and no first weight
 exceeds $22t$. Symmetry would bound each of the other three by
 $22t$ as well. A tuple with first weight $13t$ could sum to at
 most $79t$, contradicting the required $84t$. Thus even exact
 balance of the mean can miss an impossible support.
+
+## Independence and semidefinite constraints
+
+**Proposition (Pair kernels).** For every ternary linear code, including
+codes with repeated or zero columns, the normalized law $Q=J_C/M^2$
+satisfies (16)–(20) below. The same holds for the dual. The constraints
+admit direct products and the indicated shortening relations.
+
+### Exact products and the objective
+
+Write $W_i$ for the four random weights and $p$ for the law of a
+single weight. Two distinct forms in (7) are a basis of the space of
+linear forms on two letters. The corresponding change of variables
+permutes $C^2$. Thus for every $i\ne l$,
+$$
+ \sum_{W:\ W_i=a,\ W_l=c} Q(W)=p_a p_c.                         \tag{16}
+$$
+This independence is **before** conditioning on $u$. At each $u$
+keep one nonnegative symmetric table on $0\le W_i\le u$ with
+$\sum W_i=3u$. Minimize $\Pr(W_1=u)$ over these tables and their
+dual counterparts subject to (8)–(10), (16) and the matrix constraints
+below. In (8) restore the two raw masses before transforming.
+Retain weights one and two unless separately excluded. This matters
+for shortenings.
+In particular the mixed variables are determined linearly by
+$$
+ y_{wj}=\mathbb E_Q {\bf1}_{W_1=w}K_j^{(n-w)}(u-w),
+ \qquad 0\le y_{wj}\le p_w B_j.                                  \tag{17}
+$$
+The equality follows by summing the weight-$j$ characters on the zeros
+of $s$ over $x$. Only dual words supported there survive. The upper
+bound counts all pairs of those weights in $C\times D$ without the
+disjointness test. Add (11)–(15) only under their original hypotheses.
+
+For fixed $n,k$ and nonnegative integer single-word counts $A_w$ this is a
+semidefinite program. Require $A_0=1$, $\sum A_w=M$ and obtain the
+dual spectrum by (4), discarding invalid counts. One can enumerate
+the finite choices of spectrum. With variable $p$, (16) is quadratic.
+In particular replacing $pp^\top$ by a matrix merely dominating it
+can mix different spectra. There are useful linear consequences even
+without fixing $p$. For example, projectivity gives $B_2=0$, so that
+$\mathbb E[{\bf1}_{W_1=w}K_2^{(n)}(W_2)]=0$ for every $w$.
+
+### Bordered Krawtchouk matrices
+
+For $b,j\ge0$, $b+j\le n$, form the symmetric matrix on weights
+$a,c=0,\ldots,n$ and a vector on the same indices
+$$
+ \begin{aligned}
+ G_{b,j}(a,c)&=\mathbb E_Q {\bf1}_{W_1=a,W_2=c}
+                    \binom{n-u}{b} K_j^{(n-b)}(W_4),\\
+ q_{b,j}(a)&=p_a\binom{n-a}{b} K_j^{(n-b)}(a),\qquad
+ v_{b,j}=\binom nb 2^j\binom{n-b}j .
+ \end{aligned}
+$$
+Terms killed by a zero binomial coefficient are zero without evaluating
+the polynomial. Impose
+$$
+ \begin{pmatrix}G_{b,j}&q_{b,j}\\q_{b,j}^{\top}&v_{b,j}\end{pmatrix}
+ \succeq 0 .                                                      \tag{18}
+$$
+Indeed, index vectors by $(I,t)$, where $I$ is a $b$-set of positions
+and $t$ a weight-$j$ frequency off $I$. At index $(I,t)$ use the entry
+$\mathbb E_s{\bf1}_{|s|=a,s_I=0}\exp(2\pi i\,t\cdot s/3)$ for row
+$a$, and one for the border. In a row inner product the two uniform
+draws are independent. There are $\binom{n-u}{b}$ eligible masks.
+The frequency sum gives the polynomial at $|s-x|$ off the mask,
+which is $W_4$. This proves (18) including the border. In particular
+$G_{0,0}=pp^\top$. At degree one the inequality gives, for every
+real function $f$ and $n>0$,
+$$
+ \mathbb E f(W_1)f(W_2)(2n-3W_4)
+ \ \ge\ \frac{(\mathbb E f(W_1)(2n-3W_1))^2}{2n}.
+$$
+
+The weights of all linear combinations are the level-two data
+in the [finite-field hierarchy](https://arxiv.org/pdf/2112.09221#page=40).
+[Litjens, Polak and Schrijver, (1)–(2) and Proposition 1](https://arxiv.org/pdf/1602.02531#page=1)
+use a moment matrix indexed by sets of at most two words for a
+minimum-distance bound. Here the four words have prescribed linear
+relations. The displayed character Gram matrices can be evaluated
+from just their weights. Neither cited code-size result establishes
+exactness for this failure objective.
+
+### Products and shortening
+
+For products use convolution on the four weights, so union sizes also
+add. The event $u=W_1$ requires equality in each factor, hence the
+objective multiplies. The product marginals convolve separately.
+The enumerators and $H$ multiply, preserving their substitutions and
+the coefficient bound in (17). For (18), take the sum over
+$b_1+b_2=b,\ j_1+j_2=j$ of tensor products of the two bordered
+matrices, compressing each product by summing weight rows with fixed
+total weight and keeping the border paired with the border. This
+gives (18) for the convolution by Vandermonde's identity and the
+generating function for $K$. Thus even formal feasible tables obey
+this product rule for the general constraints. Minimality under
+deletion is a separate hypothesis.
+
+Let $C_I$ mean shortening on $I$, setting those coordinates to zero
+and then removing them. Put $r(I)=\dim C|_I$. Each of the two words
+independently satisfies this restriction with probability $3^{-r(I)}$.
+Weights are unchanged, so for every ordered profile
+$$
+ \binom{n-u}{b}Q_C(W)
+   =\sum_{|I|=b}9^{-r(I)}Q_{C_I}(W).                              \tag{19}
+$$
+Consequently $G_{b,0}$ is a weighted sum of outer products of the
+**individual** shortened spectra, and the same identity summed over
+$u=W_1$ gives the weighted shortened objectives. At any chosen depth
+one can keep a table for each shortening, with its own dimension,
+spectrum, dual and constraints. Use (19) at each node on its remaining
+coordinates, identifying successive shortenings on the same union.
+The ranks in that equation are differences of parent and child
+dimensions. The single-word analogue has $\binom{n-a}{b}$ and
+$3^{-r(I)}$ in place of $\binom{n-u}{b}$ and $9^{-r(I)}$. Fix the
+discrete choices throughout to retain an SDP. The dual of a shortening
+is a puncturing of the dual, since a relation there extends by suitable
+coefficients on $I$ to a relation on $C$. Do not assume projectivity
+survives. Product shortenings split by factor, with additive ranks, so
+these extra equations also respect products.
+
+### Two tests on the projected array alone
+
+Put $A(t)=\sum p_w t^w$, $B(t)=\sum B_j t^j$. Given $W_1=w$,
+each other weight has law $p$. Their average is $u-w/3$. For any
+convex function $\phi$, Jensen therefore gives
+$\mathbb E[\phi(u-w/3)\mid W_1=w]\le\mathbb E\phi(W_1)$
+when $p_w>0$. Use $\phi(x)=z^{3x}$, multiply by $h^w$ and average.
+By (9) and separately by (17), for $h,z,t>0$,
+$$
+ \begin{aligned}
+ 3^{-n}H(1+2z^3,3hz^2,1-z^3)&\le A(h)A(z^3),\\
+ H(1,h,t)&\le A(h)B(t).
+ \end{aligned}                                                    \tag{20}
+$$
+Both sides of each test multiply. On the [fractional array](replay/trifferent_projection.txt)
+take $h=1/2,z=4/5,t=1/4$. The ratios of left to right are in
+$(2.23,2.24)$ and $(2.87,2.88)$ respectively by exact substitution.
+Thus the $l$-th power violates the two tests by factors greater than
+$2.23^l$ and $2.87^l$. This detects the gap without a support search.
+
+## The four-weight bound through length 39
+
+**Theorem (Joint bound).** Every ternary projective set of length
+$n\le39$ satisfies $P(S)\ge\beta^n$.
+
+Suppose otherwise and take a deletion-minimal witness. By the
+[pair bound](#a-second-order-linear-program), $28\le n\le39$.
+Both minimum weights are at least three. A disjoint covering by
+$r=n/4\le9$ full lines is impossible by the
+[inner code theorem](LINEAR_TRIFFERENT.md). The restrictions of a
+functional to the line spaces give a uniform word of an additive
+code on $r$ ternary pairs. Three letters separate on a full line
+exactly when distinct, so the failure probability is at least
+$(25/81)^r$. This leaves (15) with $c=\lfloor(n-1)/4\rfloor$.
+
+Use the [integer multipliers](replay/trifferent_joint.txt) on the
+following functions of a single unordered profile $W$. Every sum over
+entries counts positions, including repeated values. Write
+$K_j(w)=K_j^{(n)}(w)$ and put
+$$
+ \begin{aligned}
+ Y_{wj}&=\sum_{i:W_i=w} K_j^{(n-w)}(u-w),&
+ V_w&=\sum_{i:W_i=w}\sum_{l\ne i}K_2(W_l),\\
+ T_j&=\sum_i K_j(W_i),&
+ g&=\sum_{w\le n-3}K_1^{(n-3)}(w)Y_{w3}.
+ \end{aligned}
+$$
+Use $Y_{wj}=0$ for $w+j>n$. Expectations divided by four give
+$y_{wj},0,B_j,G$ respectively, by (16)–(17) and (14). The table
+lists the lower bounds in this same normalization.
+
+| Label | Function | Lower bound on expectation divided by four |
+|---|---|---|
+| `Yw.j` | $Y_{wj}$ | $0$, equality for $j=1,2$ |
+| `Vw` | $V_w$ | $0$, equality |
+| `Sj` | $3^{j-1}\sum_w Y_{wj}-T_j$ | $0$ for $j=3,4,5$, equality for $3,4$ |
+| `tri` | $2T_3-9g$ | $0$ |
+| `lines` | $8T_4-81g$ | $-144c$ |
+| `mass` | $9\sum_i{\bf1}_{W_i\not\equiv0\bmod3}$ | $4$ or $6$ in the respective branch |
+| `res2` | $9\sum_i{\bf1}_{W_i\equiv2\bmod3}$ | $2$ in the both branch |
+| `Gr` | $\sum_{i<l}\sum_{h\notin\{i,l\}} f_r(W_i) f_r(W_l) K_1(W_h)$ | $0$ |
+
+In the last row there are twelve terms. Symmetry gives them the
+same mean, nonnegative by (18) with $b=0,j=1$. The three vectors
+$f_0,f_1,f_2$ in the [checker](replay/check_trifferent_joint.py)
+are indexed by $0,3,\ldots,36$. Only the divisible branch at 36 uses
+them. The other length-36 branch uses the lower bound four. At 37
+use divisible, six and both. These splits follow from the
+[quadratic form argument](#divisibility-and-the-rational-certificates).
+All other lengths use no residue restriction.
+
+In each block let $d$ be the denominator and $\lambda_F$ the signed
+integer price on function $F$ with lower bound $b_F$. Only equality
+prices may be negative. Enumerate all sorted quadruples in
+$\{0,3,4,\ldots,n\}^4$ with integral $u$ and $\max W_i\le u\le n$,
+restricting all entries to multiples of three in the divisible branch.
+Set
+$$
+ L=\min_W\left(d\sum_i{\bf1}_{W_i=u}-\sum_F\lambda_F F(W)\right)
+       +4\sum_F \lambda_F b_F .
+$$
+Averaging proves $4dP\ge L$. The 15 blocks cover 54,990 profiles
+counted with branch multiplicity. Each has $L>0$ and
+$$
+ (10^6 L)^2 9^n > (1000083\cdot4d)^2 5^n .
+$$
+The closest is the divisible case at 36, with $d=10^{25}$ and
+$L=1016695601474790011796$. This contradicts strict failure.
+The extra margin pertains only to the tested cases after reductions.
+Direct sums of lines still give equality.
+
+Now $m\ge40$. Equation (1) at $k=11$ already suffices at length 40
+and the collision probability decreases with $k$, so $k\ge12$.
+Since $k<2m/3$ by the [rank estimate](#rank-and-short-dependencies),
+$m-k>m/3\ge40/3$. This completes the projective search theorem.
+
+## Disjoint short supports in arbitrary dimension
+
+**Theorem (Disjoint supports).** Let $C$ be projective of length
+$n>0$. Suppose $C$ contains a collection of nonzero words of
+weights at most seven with pairwise disjoint supports covering $B$
+positions. Put $\delta=3^{1/3}\beta>1$.
+Then for $B>0$
+$$
+ P(S)>\beta^n\delta^{B/20-(n-B)} .
+ \tag{21}
+$$
+In particular no witness has such a collection covering at least
+$20n/21$ positions. The evaluations in different supports can be
+arbitrarily correlated.
+
+Fix a word $c$ of weight $b$ in the collection and a uniform $s$.
+In the four-weight profile of $(c,s)$, the last three counts
+$u-W_i$ count zeros **inside** this support for the three shifts
+$s,s+c,s-c$. Indeed all three weights have the same contribution
+$u-b$ outside. Rescale the corresponding projective columns to have
+$c(g)=1$. They form a set of $b$ distinct points in this affine chart.
+Write them as $(1,a)$ in their span, with the $a$ spanning affinely
+a space of dimension $r$. Then $s$ evaluates as $y+t\cdot a$ for a
+uniform scalar $y$ and independent uniform $t\in\mathbb F_3^r$.
+
+Put $n_j(t)=\#\{a:t\cdot a=j\}$ and
+$$
+ m_c(t)=\tfrac13\sum_{j=0}^2 3^{-\min(n_j(t),r+{\bf1}_{t=0})}.
+$$
+The rank of a fibre in the chart is at most its size. When $t\ne0$
+it is also at most $r$ by the homogeneous equation in the span,
+and always at most $r+1$. Thus this expression lower bounds the
+mean rank factor on the support over the three shifts.
+
+Add independent uniform multiples of all the chosen words to $s$.
+The resulting word is still uniform. Given $s$, each shift affects
+only its own support. By subadditivity of rank the conditional mean
+of the full rank factor is at least $3^{-Z}\prod_c m_c(t_c)$, with
+$Z$ the number of zeros on the uncovered positions. Jensen gives
+$$
+ \ln P(S)\ge -(n-B)(\ln3)/3+\sum_c\mathbb E\ln m_c(t_c).
+$$
+Only the separate uniform marginals of the $t_c$ enter here.
+
+For $1\le b\le7$ the geometric mean of $m_c$ exceeds
+$\beta^b\delta^{b/20}$. To check this choose an affine basis
+$0,e_1,\ldots,e_r$ by an affine change of coordinates, which permutes
+linear parts and merely translates fibre labels. For each
+$0\le r<b$ take every choice of $b-r-1$ further points among the
+remaining $3^r-r-1$. There are respectively $1,1,2,7,39,350,4874$
+lists by $b$. With $U=\prod_t(3^{b+1}m_c(t))$ and
+$V=(9\cdot5^b)^{3^r}$ the [integer test](replay/check_trifferent_joint.py)
+is
+$$
+ (U^2)^{60}81^{b3^r}>V^{60}125^{b3^r}.
+$$
+Indeed $U^2/V$ is the squared product of the ratios to $\beta^b$
+and $\delta^6=125/81$. The rank cap matters. On the affine plane
+minus $(0,0),(0,1)$, using just the fibre sizes gives $U^2<V$.
+Substitution in the logarithmic bound proves (21).
 
 ## Replay and larger point searches
 
@@ -1133,6 +1408,7 @@ g++ -std=c++20 -O3 "$R/check_projective_trifferent.cpp" -o .scratch/check-projec
 .scratch/check-projective
 python3 "$R/check_trifferent_weights.py"
 python3 "$R/check_trifferent_pairs.py"
+python3 "$R/check_trifferent_joint.py"
 g++ -std=c++20 -O3 -march=native "$R/check_trifferent_bases.cpp" -o .scratch/check-bases
 .scratch/check-bases
 python3 "$R/check_trifferent_gluing.py"
@@ -1141,14 +1417,37 @@ g++ -std=c++20 -O3 -march=native "$R/search_projective_trifferent.cpp" -o .scrat
 .scratch/search-projective --no-lines
 ~~~
 
-The pair checker needs only Python's standard library. The two
-retained text files are the complete inputs. The prices came from
+The pair checker needs only Python's standard library. Its inputs are the dual
+multipliers and the fractional array linked above. The prices came from
 floating-point linear programming followed by rational rounding
 and slack adjustments. The length-28 point came from solving a
 set of active constraints over the rationals. Verification uses
 neither solver nor tolerances. It also compares (7)–(9) to direct
 pair counts and the full coefficient transform on a line and a
 six-coordinate code. These are internal checks.
+
+The [joint checker](replay/check_trifferent_joint.py) uses only
+the standard library. For small instances its `sdp(A, variable)`
+assembles the general system from single-word counts. Supply one
+scalar per side and sorted profile, the probability of **each**
+ordering. It returns the objective, zero residuals, nonnegative
+residuals, PSD blocks and the ordered law for `shortening`. Both
+row transforms in (10) follow by inverting (17) on the two sides,
+with their mixed counts equated after transposition. The full
+coefficient expansion of (8) is expensive. The finite proof instead
+prices only the displayed functions on unordered profiles.
+
+For that proof the checker reads
+[the fifteen blocks](replay/trifferent_joint.txt) and the existing
+fractional array. The block headers give length, branch and common
+denominator. The prices came from linear programming on sorted
+profiles. At length 36 in the divisible branch, evaluating $G_{0,1}$
+at trial solutions and rounding negative-eigenvalue directions to
+integer vectors supplied further inequalities. Only the stored
+vectors, multipliers and exact comparisons matter for the proof.
+Additional controls check all six product laws and the bordered
+matrices on a full line, its one-coordinate shortening and their
+product. They also check (19) by direct enumeration of all masks. These are internal checks.
 
 The [point search](replay/search_projective_trifferent.cpp) starts at a
 basis plus random points. A swap can propose any unused point or the
@@ -1181,9 +1480,11 @@ from 85291 to 114883. The point swaps themselves supply no lower bound.
 ## Open projective question
 
 Does any ternary projective set satisfy $P(S)<\beta^{|S|}$?
-The first remaining length is 28. A deletion-minimal witness there
-would have $9\le k\le16$. For each union size $u$, require the
-marginals in (10) to come from a common nonnegative symmetric
-distribution on four weights at most $u$ summing to $3u$.
-This excludes the entire fractional family above. Whether the
-full second-order identities suffice at all lengths remains open.
+The first remaining length is 40. At that length a witness would
+have $12\le k\le26$ and could have no disjoint collection as in (21)
+covering at least 39 positions. An unrestricted proof would follow even from
+$P(S)\ge\beta^n\exp(-o(n))$ uniformly in the dimension, by applying
+it to independent powers. One concrete test is to bound the minimum
+with both spectra fixed, (16) at each shortening and the bordered
+matrices (18). The finite certificates use only part of this system.
+No unrestricted estimate or violating projective set is established.
