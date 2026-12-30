@@ -148047,6 +148047,54 @@
           "graph_scope_note": "Under G, (3) bounds the reciprocal mean squares for two primes in disjoint bands below the first dilation banks. For g(z)=(z)_2 the split centre is the actual third factorial moment up to o(1) and the inert centre tends to tau^3. At starts pqm with m represented and both primes inert, the forward second factorial moment differs from tau^2 by any fixed tolerance on products of bounded total reciprocal mass. The desired third factorial limit is equivalent to (4), also to (14) with congruent, close products. Both estimates remain open."
         },
         {
+          "id": "ARITH-HEIMRATH-TRUNCATED-COFACTOR-CANCELLATION",
+          "title": "Cancellation with two represented neighbours and a truncated cofactor",
+          "state": "proved",
+          "scope": "For fixed prime bands and z=exp((log X)^beta), e<=beta<1, (R1) saves a power of log X at distinct polylogarithmic shifts. With 1-a<beta<1, (R7) gives o(1) at the original normalization for the linear and second falling factorial tests, imposing the odd-part condition modulo four and all inert valuation tests through z on the cofactor. Both neighbours keep their actual indicators.",
+          "canonical_source": "arithmetic/HEIMRATH_GAUSSIAN_MULTIPLIER_CANCELLATION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md",
+            "arithmetic/HEIMRATH_POISSON_MOMENTS.md",
+            "arithmetic/AVERAGED_GAUSSIAN_NORM_TRIPLES.md",
+            "arithmetic/sources/richert-sieve-methods-1976.pdf"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. The dilation trace and the fourth moment of the signed weight are proved here. The argument does not reach a fixed positive power of X.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For fixed prime bands and z=exp((log X)^beta), e<=beta<1, (R1) saves a power of log X at distinct polylogarithmic shifts. With 1-a<beta<1, (R7) gives o(1) at the original normalization for the linear and second falling factorial tests, imposing the odd-part condition modulo four and all inert valuation tests through z on the cofactor. Both neighbours keep their actual indicators."
+        },
+        {
+          "id": "ARITH-HEIMRATH-SIGNED-LARGE-MODULI",
+          "title": "The third factorial error on large joint moduli with a large prime at the anchor",
+          "state": "proved",
+          "scope": "For 1-a<beta<1 the corrected comparison equals the difference on truncated failures in (R9). In (D5), M3-tau^3 equals E3*+tau E2*+o(1), with joint modulus above X/(log X)^20, each divisor at most X exp(-sqrt(log X)) and a prime above exp((log X)^beta) at the anchor. Cancellation of this signed error is open.",
+          "canonical_source": "arithmetic/HEIMRATH_GAUSSIAN_MULTIPLIER_CANCELLATION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md",
+            "arithmetic/HEIMRATH_POISSON_MOMENTS.md",
+            "arithmetic/AVERAGED_GAUSSIAN_NORM_TRIPLES.md",
+            "arithmetic/sources/richert-sieve-methods-1976.pdf",
+            "arithmetic/HEIMRATH_INERT_SHORT_INTERVALS.md",
+            "arithmetic/HEIMRATH_POISSON_QUADRATIC_FORMS.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written reduction using only the unconditional split estimate of the original multiplier note, the corrected identity and the truncated comparison.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For 1-a<beta<1 the corrected comparison equals the difference on truncated failures in (R9). In (D5), M3-tau^3 equals E3*+tau E2*+o(1), with joint modulus above X/(log X)^20, each divisor at most X exp(-sqrt(log X)) and a prime above exp((log X)^beta) at the anchor. Cancellation of this signed error is open."
+        },
+        {
           "id": "ARITH-HEIMRATH-SMALL-UNION-SINGLETON-CRITERION",
           "title": "A singleton and void criterion on small unions for Poisson processes and joint gaps",
           "state": "proved",
@@ -152264,6 +152312,77 @@
           "verification_note": "Internal written proof using the valuation-one classes at earlier successful primes, a fixed-dimensional upper sieve and dyadic summation. The bound is uniform in the common translation. The required excess is open.",
           "dependency_coverage": "partial",
           "graph_scope_note": "For fixed M>=2 and any t>=1 the primes p=3 mod 8 up to Y not dividing t with t+p^2 A_M contained in E have reciprocal sum at most log log log Y divided by twice floor(sqrt(M/2)), plus O_M(1). The excess test (1) for every M is equivalent to exact recurrence."
+        },
+        {
+          "id": "ARITH-ERDOS675-SPLIT-PROGRESSION-CRITERION",
+          "title": "A vanishing fraction of missed positives on a split-prime progression",
+          "state": "proved",
+          "scope": "For any fixed 0<eta<1, full recurrence is equivalent to shifts along N tending to infinity divisible by every split prime through N^eta and missing o(|A_N|) of the positive positions. The required shifts remain open.",
+          "canonical_source": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/ERDOS_675_TRANSLATION_PATTERNS.md",
+            "arithmetic/HEIMRATH_POISSON_QUADRATIC_FORMS.md",
+            "arithmetic/sources/williams-mertens-ap-1974.pdf",
+            "arithmetic/sources/green-roth-primes-2005.pdf"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof by counting squarefree split divisors of the shift and recovering the negative positions.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For any fixed 0<eta<1, full recurrence is equivalent to shifts along N tending to infinity divisible by every split prime through N^eta and missing o(|A_N|) of the positive positions. The required shifts remain open."
+        },
+        {
+          "id": "ARITH-ERDOS675-FIXED-FRACTION-RARITY",
+          "title": "Exponential rarity of retaining a fixed fraction under progression estimates",
+          "state": "proved",
+          "scope": "For N tending to infinity through log X (log log X)^2 or less, any nonnegative weight satisfying (4) gives the bound (5) for any fixed positive fraction of hits. The same absolute bound holds in (6) with both represented neighbours. The constant weight qualifies unconditionally. These bounds allow individual successful shifts.",
+          "canonical_source": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/ERDOS_675_TRANSLATION_PATTERNS.md",
+            "arithmetic/HEIMRATH_POISSON_QUADRATIC_FORMS.md",
+            "arithmetic/sources/williams-mertens-ap-1974.pdf",
+            "arithmetic/sources/green-roth-primes-2005.pdf",
+            "arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written implication for arbitrary weights satisfying the stated distribution law. No covering theorem is needed for the constant weight.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For N tending to infinity through log X (log log X)^2 or less, any nonnegative weight satisfying (4) gives the bound (5) for any fixed positive fraction of hits. The same absolute bound holds in (6) with both represented neighbours. The constant weight qualifies unconditionally. These bounds allow individual successful shifts."
+        },
+        {
+          "id": "ARITH-ERDOS675-COVERED-PARTIAL-RETURNS",
+          "title": "Partial returns preserving every negative position under Chen’s covering estimate",
+          "state": "proved",
+          "scope": "Assuming Chen v1 Theorem 3 for (17) with the stated deletion uniformity, take L=log X, J=log L, R=floor((log J)/1000) and N=floor(c LR/sqrt(log R)) for small fixed c>0. At least X^(1-o(1)) shifts in (X/2,X) on the split progression preserve all negatives and at least a constant times N/sqrt(L) positives. This lower bound is o(|A_N|).",
+          "canonical_source": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/ERDOS_675_TRANSLATION_PATTERNS.md",
+            "arithmetic/HEIMRATH_POISSON_QUADRATIC_FORMS.md",
+            "arithmetic/sources/williams-mertens-ap-1974.pdf",
+            "arithmetic/sources/green-roth-primes-2005.pdf",
+            "arithmetic/sources/iwaniec-half-dimensional-sieve-1976.pdf"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal conditional argument with the half-dimensional lower and upper sieve at s=3/2. The covering input is a separate assumption.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "Assuming Chen v1 Theorem 3 for (17) with the stated deletion uniformity, take L=log X, J=log L, R=floor((log J)/1000) and N=floor(c LR/sqrt(log R)) for small fixed c>0. At least X^(1-o(1)) shifts in (X/2,X) on the split progression preserve all negatives and at least a constant times N/sqrt(L) positives. This lower bound is o(|A_N|)."
         },
         {
           "id": "ARITH-COLLATZ-WEIGHTED-OCTAVES",
@@ -196322,6 +196441,12 @@
           "source": "arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md"
         },
         {
+          "node": "GAP-HEIMRATH-SIGNED-LARGE-MODULI",
+          "kind": "mathematical",
+          "question": "For each fixed tau>0 prove E3*+tau E2*=o(1) in (D5) for the stated fixed prime bands and 1-a<beta<1.",
+          "source": "arithmetic/HEIMRATH_GAUSSIAN_MULTIPLIER_CANCELLATION.md"
+        },
+        {
           "node": "GAP-HEIMRATH-GAUSSIAN-SINGLE-PRIME-COMPARISON",
           "kind": "mathematical",
           "question": "For each fixed tau>0 prove that the matched difference J_X(q,p) in (16) tends to zero in probability, with g(z)=(z)_2+tau z, q split and p inert.",
@@ -196343,6 +196468,12 @@
           "node": "GAP-ERDOS675-SPARSE-POSITIVE-MISSES",
           "kind": "mathematical",
           "question": "Find N tending to infinity and t_N>=1 for which the number of positive a<=N in E with t_N+a outside E is o(sqrt(N/log N)).",
+          "source": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md"
+        },
+        {
+          "node": "GAP-ERDOS675-SPLIT-PROGRESSION-RETURNS",
+          "kind": "mathematical",
+          "question": "For a fixed 0<eta<1 find shifts divisible by every split prime up to N^eta missing o(|A_N|) positives as N tends to infinity along a sequence.",
           "source": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md"
         },
         {
@@ -198192,7 +198323,8 @@
         "The 431 random graph law gives relative product frequencies for all patterns of any prescribed size o(log X) at prime scale X for almost all zero two-Selmer bases up to X. The ordered universality thresholds have distinct Poisson laws for three colours and rank-zero copies. For each fixed nonsquare residue and deterministic schedule, one random prime per interval almost surely gives ordered countable universality on subsequences outside at most two bases in Z. Exact fixed-base frequencies remain open. The absolute sign reduces to a scalar Rédei symbol over the fixed cubic, a fixed-module evaluation and separate vertex factors.",
         "For a relative density-one set of zero two-Selmer bases at 431, the pairs of a fixed sample in one cell at Y=d have independent limiting two-primary groups (ℤ/2^j)² with probabilities 2^(−j−1) for j≥0. All sampled ranks are zero with probability tending to one. The explicit growing sample range applies to fixed depth. The individual fixed-base limit remains open.",
         "For 431 twisted by k→∞ interval primes with k=X^{o(1)}, the normalized prime sum is Gaussian independently of the full marked two-power Selmer tower. Under elliptic RH the shifted laws, central upper tails and a quarter-Gaussian lower bound for odd derivative intervals follow. The central joint laws are equivalent to one sign-averaged upper estimate on O(log L) translated prime bands. This estimate and the shrinking ratio limit remain open. The half-support laws alone permit sharp nonzero ratio losses. At even sign the three-quarter test reduces to two and three factors under elliptic RH. The upper bound 11/6 needed for a factor 1/12 remains open. Reflection models have an excess even strictly inside the band.",
-        "At 431 the first pairings on all even subproducts have the affine law (1) on the induced kernels, including an odd sum on the Petersen graph. Given six active pair groups in the growing-base limit, the four-prime twist has independent uniform forms on successive radicals. With all pairs active and every earlier form zero, the level h entries are independent uniform degree-at-most-h functions across pairs on the even extra subsets. The five-vertex four-term sum becomes fair at the second pairing. The integral law for general histories is conjectural."
+        "At 431 the first pairings on all even subproducts have the affine law (1) on the induced kernels, including an odd sum on the Petersen graph. Given six active pair groups in the growing-base limit, the four-prime twist has independent uniform forms on successive radicals. With all pairs active and every earlier form zero, the level h entries are independent uniform degree-at-most-h functions across pairs on the even extra subsets. The five-vertex four-term sum becomes fair at the second pairing. The integral law for general histories is conjectural.",
+        "The Gaussian two-neighbour comparison cancels for a cofactor tested through exp((log X)^beta) with 1-a<beta<1. The signed large joint modulus error (D5) remains open. For Erdős #675 a vanishing fraction of missed positives suffices on the prescribed split progression. Chen’s covering estimate gives a conditional lower bound for partial returns that falls short of this criterion."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -198285,6 +198417,7 @@
         "HYP-HECKE-LARGE-DIVISOR-PAIR-REMAINDER",
         "ARITH-ERDOS675-SUMS-TWO-SQUARES-TRANSLATION",
         "GAP-ERDOS675-SPARSE-POSITIVE-MISSES",
+        "GAP-ERDOS675-SPLIT-PROGRESSION-RETURNS",
         "GAP-ERDOS675-PRIME-SQUARE-EXCESS",
         "HYP-ERDOS675-PRESCRIBED-NORM-TUPLES",
         "GAP-ERDOS675-HR-NUMERICAL-CHOICE",
@@ -198461,6 +198594,7 @@
         "GAP-HEIMRATH-GAUSSIAN-SINGLE-PRIME-COMPARISON",
         "GAP-HEIMRATH-GAUSSIAN-FIXED-PRIME-CANCELLATION",
         "GAP-HEIMRATH-GAUSSIAN-PRIME-PRODUCT-COMPARISON",
+        "GAP-HEIMRATH-SIGNED-LARGE-MODULI",
         "GAP-HEIMRATH-GAUSSIAN-AVERAGED-ALL-ORDERS",
         "GOAL-HEIMRATH-GAUSSIAN-POISSON",
         "GOAL-HEIMRATH-GENUS-AND-CLASS-POISSON",
@@ -470626,10 +470760,15 @@
             "path": "arithmetic/HEIMRATH_POISSON_MOMENTS.md",
             "sha256": "d2539149f2bcac184d7adc3826bdcd1ea0cbe1146ea9dacefe844ea401781b10",
             "locator": "The signed condition at a prescribed order and Gaussian centered reduction"
+          },
+          {
+            "path": "arithmetic/HEIMRATH_GAUSSIAN_MULTIPLIER_CANCELLATION.md",
+            "sha256": "4edc8307d76121bfbb2bd647136110d491031ef84ff8368a74438f26def62d46",
+            "locator": "(R7)–(R9) and the large joint modulus criterion (D5)"
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "Estimate (7) of HEIMRATH_FIXED_PRIME_COMPARISONS.md for the corrected quadratic test, or (16) of HEIMRATH_INERT_SHORT_INTERVALS.md for varying primes. Neither comparison needs a pair asymptotic."
+        "next_action": "Prove E3*+tau E2*=o(1) in (D5), equivalently cancellation on the failed cofactors in (R9) for the corrected test. These routes need no pair asymptotic."
       },
       {
         "id": "ARITH-HEIMRATH-WEIGHTED-INERT-PAIRS",
@@ -470643,7 +470782,7 @@
         "sources": [
           {
             "path": "arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md",
-            "sha256": "f7f09d3392610996af9c22992ec0cc2b2a27d3f41576101affd9850c734708b7",
+            "sha256": "26442cf60965d3b27be0c61008e497e91c45f4f85e962e03f9ef1ec66b6846d5",
             "locator": "Odd valuations at two specified inert primes and The variance and duality, (7)–(10)"
           }
         ]
@@ -470660,12 +470799,17 @@
         "sources": [
           {
             "path": "arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md",
-            "sha256": "f7f09d3392610996af9c22992ec0cc2b2a27d3f41576101affd9850c734708b7",
+            "sha256": "26442cf60965d3b27be0c61008e497e91c45f4f85e962e03f9ef1ec66b6846d5",
             "locator": "Two families of multipliers, (1) and (4). Comparing congruent multipliers on the same cofactor, (13)–(14)."
+          },
+          {
+            "path": "arithmetic/HEIMRATH_GAUSSIAN_MULTIPLIER_CANCELLATION.md",
+            "sha256": "4edc8307d76121bfbb2bd647136110d491031ef84ff8368a74438f26def62d46",
+            "locator": "(R7)–(R9) and the large joint modulus criterion (D5)"
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "Bound the same-cofactor difference (14) for the coupling matching opposite prime classes in short logarithmic intervals. Only convergence in probability is needed under G."
+        "next_action": "Cancel the failure difference in (R9) for the quadratic factorial test, or show E3*=o(1) in (D5)."
       },
       {
         "id": "GAP-HEIMRATH-SMALL-UNION-SINGLETON-IDENTITY",
@@ -470679,7 +470823,7 @@
         "sources": [
           {
             "path": "arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md",
-            "sha256": "f7f09d3392610996af9c22992ec0cc2b2a27d3f41576101affd9850c734708b7",
+            "sha256": "26442cf60965d3b27be0c61008e497e91c45f4f85e962e03f9ef1ec66b6846d5",
             "locator": "A bounded test for Poisson statistics and gaps, (15) with cap one"
           }
         ],
@@ -503616,12 +503760,12 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md",
-            "sha256": "de25fed5f99825116f9dafd20f5fc0074c609d9f177e97b3651fe056773228a0",
+            "sha256": "73686435b505b1f5d2aaffaa556d2fe419bcd02abdbc1f6e95cce65e2caf5527",
             "locator": "Theorem (two criteria for exact returns), condition 2"
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "It suffices to control the missed positive positions. No constraints on the original negative positions or height bound on t_N are needed."
+        "next_action": "Alternatively require divisibility by all split primes through N^eta and miss o(|A_N|) positives. The partial return lower bound under Chen does not reach either target."
       },
       {
         "id": "GAP-ERDOS675-PRIME-SQUARE-EXCESS",
@@ -503635,7 +503779,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md",
-            "sha256": "de25fed5f99825116f9dafd20f5fc0074c609d9f177e97b3651fe056773228a0",
+            "sha256": "73686435b505b1f5d2aaffaa556d2fe419bcd02abdbc1f6e95cce65e2caf5527",
             "locator": "Theorem (two criteria for exact returns), condition 3 and (1)"
           }
         ],
@@ -509061,7 +509205,7 @@
           },
           {
             "path": "arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md",
-            "sha256": "f7f09d3392610996af9c22992ec0cc2b2a27d3f41576101affd9850c734708b7",
+            "sha256": "26442cf60965d3b27be0c61008e497e91c45f4f85e962e03f9ef1ec66b6846d5",
             "locator": "A bounded test for Poisson statistics and gaps, (15)"
           }
         ],
@@ -583283,6 +583427,62 @@
         ],
         "gap_kind": "mathematical",
         "next_action": "Control the joint geometry of three positive matched masses. At a last contact, bound the JT4 surface shortfall below the required AW1 or AW2 cost, or obtain the three arcs in AW7. FS1 precludes a gain solely from shrinking disks around fixed witnesses."
+      },
+      {
+        "id": "HYP-ERDOS675-CHEN-COVERING-ESTIMATE",
+        "title": "Chen’s covering estimate with prime deletion",
+        "scope": "Chen v1, Theorem 3 and (17) for delta=1/20, the stated slot sets and nonnegative weights of size X^o(1), with (4) on intervals of length comparable to X uniformly after deleting at most one prime per slot.",
+        "kind": "claim",
+        "status": "unverified",
+        "topic": "arithmetic",
+        "origin": "literature",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md",
+            "sha256": "73686435b505b1f5d2aaffaa556d2fe419bcd02abdbc1f6e95cce65e2caf5527",
+            "locator": "(4) and Preserving every negative and many prescribed positives, Chen v1 Theorem 3 and (17)"
+          }
+        ],
+        "assessment": "Primary statement, construction and application inspected. Kept as an explicit input without a full independent proof audit."
+      },
+      {
+        "id": "GAP-HEIMRATH-SIGNED-LARGE-MODULI",
+        "title": "Cancel the joint modulus errors after removing smooth anchors",
+        "scope": "For each fixed tau>0 prove E3*+tau E2*=o(1) in (D5) for the stated fixed prime bands and 1-a<beta<1.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HEIMRATH_GAUSSIAN_MULTIPLIER_CANCELLATION.md",
+            "sha256": "4edc8307d76121bfbb2bd647136110d491031ef84ff8368a74438f26def62d46",
+            "locator": "(D5), removing all smooth anchor divisors in the large modulus error"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "next_action": "Control the signed CRT discrepancies with joint modulus above X/(log X)^20 and a prime greater than exp((log X)^beta) at the anchor."
+      },
+      {
+        "id": "GAP-ERDOS675-SPLIT-PROGRESSION-RETURNS",
+        "title": "Preserve almost all positives on the split progression",
+        "scope": "For a fixed 0<eta<1 find shifts divisible by every split prime up to N^eta missing o(|A_N|) positives as N tends to infinity along a sequence.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md",
+            "sha256": "73686435b505b1f5d2aaffaa556d2fe419bcd02abdbc1f6e95cce65e2caf5527",
+            "locator": "Proposition (split progression criterion) and its proof"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "next_action": "Find an individual exceptional shift. Estimates (5) and (6) bound only total mass, and the partial construction guarantees a vanishing fraction."
       }
     ],
     "implications": [
@@ -827800,7 +828000,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md",
-          "sha256": "f7f09d3392610996af9c22992ec0cc2b2a27d3f41576101affd9850c734708b7",
+          "sha256": "26442cf60965d3b27be0c61008e497e91c45f4f85e962e03f9ef1ec66b6846d5",
           "locator": "(7)–(10), weighted record envelope, second-pool energy, local factor (9) and variance"
         },
         "dependency_coverage": "partial"
@@ -827818,7 +828018,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md",
-          "sha256": "f7f09d3392610996af9c22992ec0cc2b2a27d3f41576101affd9850c734708b7",
+          "sha256": "26442cf60965d3b27be0c61008e497e91c45f4f85e962e03f9ef1ec66b6846d5",
           "locator": "(1)–(6), (10)–(14) and (16), duality, anchored sandwich, prime coupling and thinning"
         },
         "dependency_coverage": "partial"
@@ -827834,7 +828034,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md",
-          "sha256": "f7f09d3392610996af9c22992ec0cc2b2a27d3f41576101affd9850c734708b7",
+          "sha256": "26442cf60965d3b27be0c61008e497e91c45f4f85e962e03f9ef1ec66b6846d5",
           "locator": "(15), independent thinning of partitions below an arbitrary positive cap"
         },
         "dependency_coverage": "partial"
@@ -828791,7 +828991,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md",
-          "sha256": "de25fed5f99825116f9dafd20f5fc0074c609d9f177e97b3651fe056773228a0",
+          "sha256": "73686435b505b1f5d2aaffaa556d2fe419bcd02abdbc1f6e95cce65e2caf5527",
           "locator": "Recovering the missing positions and Allowing errors among the positives, (2)–(3)"
         },
         "dependency_coverage": "partial"
@@ -828808,7 +829008,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md",
-          "sha256": "de25fed5f99825116f9dafd20f5fc0074c609d9f177e97b3651fe056773228a0",
+          "sha256": "73686435b505b1f5d2aaffaa556d2fe419bcd02abdbc1f6e95cce65e2caf5527",
           "locator": "Counting successful prime-square dilations, second bound of (2) and equivalence in (1)"
         },
         "dependency_coverage": "partial"
@@ -897543,6 +897743,95 @@
           "locator": "The open separation implication, planar reduction and cylindrification"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-HEIMRATH-TRUNCATED-COFACTOR-CANCELLATION",
+        "premises": [
+          "ARITH-HEIMRATH-WINDOW-MOMENT-UPPER-BOUNDS",
+          "EXT-SPLITTING-RICHERT-FUNDAMENTAL-LEMMA",
+          "EXT-HL-SIEGEL-WALFISZ",
+          "EXT-WILLIAMS-MERTENS-FIXED-REDUCED-CLASSES"
+        ],
+        "conclusion": "ARITH-HEIMRATH-TRUNCATED-COFACTOR-CANCELLATION",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/HEIMRATH_GAUSSIAN_MULTIPLIER_CANCELLATION.md",
+          "sha256": "4edc8307d76121bfbb2bd647136110d491031ef84ff8368a74438f26def62d46",
+          "locator": "(R1)–(R8), external frequencies, trace transfer, fourth moment and exceptional counts"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-HEIMRATH-SIGNED-LARGE-MODULI",
+        "premises": [
+          "ARITH-HEIMRATH-TRUNCATED-COFACTOR-CANCELLATION",
+          "ARITH-HEIMRATH-CORRECTED-PRIME-COMPARISON",
+          "ARITH-HEIMRATH-WINDOW-MOMENT-UPPER-BOUNDS",
+          "EXT-BERNAYS-CLASS-GENUS-COUNTS",
+          "EXT-SPLITTING-RICHERT-FUNDAMENTAL-LEMMA",
+          "EXT-WILLIAMS-MERTENS-FIXED-REDUCED-CLASSES"
+        ],
+        "conclusion": "ARITH-HEIMRATH-SIGNED-LARGE-MODULI",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/HEIMRATH_GAUSSIAN_MULTIPLIER_CANCELLATION.md",
+          "sha256": "4edc8307d76121bfbb2bd647136110d491031ef84ff8368a74438f26def62d46",
+          "locator": "(R9), (D1)–(D5), signed divisor replacement and removal of smooth anchor divisors"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ERDOS675-SPLIT-PROGRESSION-CRITERION",
+        "premises": [
+          "ARITH-ERDOS675-MODULAR-RETURN",
+          "ARITH-ERDOS675-APPROXIMATE-POSITIVE-RETURNS",
+          "EXT-BERNAYS-CLASS-GENUS-COUNTS",
+          "EXT-WILLIAMS-MERTENS-FIXED-REDUCED-CLASSES",
+          "EXT-HL-SIEGEL-WALFISZ"
+        ],
+        "conclusion": "ARITH-ERDOS675-SPLIT-PROGRESSION-CRITERION",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md",
+          "sha256": "73686435b505b1f5d2aaffaa556d2fe419bcd02abdbc1f6e95cce65e2caf5527",
+          "locator": "Allowing a vanishing fraction of misses on a split-prime progression"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ERDOS675-FIXED-FRACTION-RARITY",
+        "premises": [
+          "EXT-HL-SIEGEL-WALFISZ",
+          "EXT-WILLIAMS-MERTENS-FIXED-REDUCED-CLASSES"
+        ],
+        "conclusion": "ARITH-ERDOS675-FIXED-FRACTION-RARITY",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md",
+          "sha256": "73686435b505b1f5d2aaffaa556d2fe419bcd02abdbc1f6e95cce65e2caf5527",
+          "locator": "(4)–(6), Bonferroni over test primes and the nonnegative sieve square"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ERDOS675-COVERED-PARTIAL-RETURNS",
+        "premises": [
+          "EXT-BERNAYS-CLASS-GENUS-COUNTS",
+          "EXT-WILLIAMS-MERTENS-FIXED-REDUCED-CLASSES",
+          "EXT-HL-SIEGEL-WALFISZ",
+          "EXT-FBS-IWANIEC-HALF-DIMENSIONAL-SIEVE"
+        ],
+        "conclusion": "ARITH-ERDOS675-COVERED-PARTIAL-RETURNS",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md",
+          "sha256": "73686435b505b1f5d2aaffaa556d2fe419bcd02abdbc1f6e95cce65e2caf5527",
+          "locator": "Preserving every negative and many prescribed positives, cover, positive-site sieve and deletion"
+        },
+        "dependency_coverage": "partial",
+        "assumptions": [
+          "HYP-ERDOS675-CHEN-COVERING-ESTIMATE"
+        ]
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -907188,7 +907477,8 @@
           "GAP-HEIMRATH-GAUSSIAN-ANCHORED-VARIANCE",
           "GAP-HEIMRATH-GAUSSIAN-PRIME-PRODUCT-COMPARISON",
           "GAP-HEIMRATH-GAUSSIAN-SINGLE-PRIME-COMPARISON",
-          "GAP-HEIMRATH-GAUSSIAN-FIXED-PRIME-CANCELLATION"
+          "GAP-HEIMRATH-GAUSSIAN-FIXED-PRIME-CANCELLATION",
+          "GAP-HEIMRATH-SIGNED-LARGE-MODULI"
         ],
         "directions": [
           {
@@ -907261,7 +907551,7 @@
             "status": "proved",
             "proof": {
               "path": "arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md",
-              "sha256": "f7f09d3392610996af9c22992ec0cc2b2a27d3f41576101affd9850c734708b7",
+              "sha256": "26442cf60965d3b27be0c61008e497e91c45f4f85e962e03f9ef1ec66b6846d5",
               "locator": "(11) with the second falling factorial and (CK.18), giving (4)"
             },
             "dependency_coverage": "partial"
@@ -907276,7 +907566,7 @@
             "status": "proved",
             "proof": {
               "path": "arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md",
-              "sha256": "f7f09d3392610996af9c22992ec0cc2b2a27d3f41576101affd9850c734708b7",
+              "sha256": "26442cf60965d3b27be0c61008e497e91c45f4f85e962e03f9ef1ec66b6846d5",
               "locator": "(11) with the second falling factorial and (CK.18), giving (4)"
             },
             "dependency_coverage": "partial"
@@ -907338,6 +907628,36 @@
               "path": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
               "sha256": "05a9777570dcbc161c758406b2b87aa2c4a21487b4871372457d6014df635473",
               "locator": "Remaining cancellation tests, first test of (7), forward implication by (3)"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "DERIVE-HEIMRATH-THIRD-LARGE-MODULI-FORWARD",
+            "premises": [
+              "GAP-HEIMRATH-GAUSSIAN-THIRD-FACTORIAL",
+              "ARITH-HEIMRATH-SIGNED-LARGE-MODULI"
+            ],
+            "conclusion": "GAP-HEIMRATH-SIGNED-LARGE-MODULI",
+            "status": "proved",
+            "proof": {
+              "path": "arithmetic/HEIMRATH_GAUSSIAN_MULTIPLIER_CANCELLATION.md",
+              "sha256": "4edc8307d76121bfbb2bd647136110d491031ef84ff8368a74438f26def62d46",
+              "locator": "(D5), removing all smooth anchor divisors in the large modulus error"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "DERIVE-HEIMRATH-THIRD-LARGE-MODULI-REVERSE",
+            "premises": [
+              "GAP-HEIMRATH-SIGNED-LARGE-MODULI",
+              "ARITH-HEIMRATH-SIGNED-LARGE-MODULI"
+            ],
+            "conclusion": "GAP-HEIMRATH-GAUSSIAN-THIRD-FACTORIAL",
+            "status": "proved",
+            "proof": {
+              "path": "arithmetic/HEIMRATH_GAUSSIAN_MULTIPLIER_CANCELLATION.md",
+              "sha256": "4edc8307d76121bfbb2bd647136110d491031ef84ff8368a74438f26def62d46",
+              "locator": "(D5), removing all smooth anchor divisors in the large modulus error"
             },
             "dependency_coverage": "partial"
           }
@@ -907563,7 +907883,7 @@
             "status": "proved",
             "proof": {
               "path": "arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md",
-              "sha256": "f7f09d3392610996af9c22992ec0cc2b2a27d3f41576101affd9850c734708b7",
+              "sha256": "26442cf60965d3b27be0c61008e497e91c45f4f85e962e03f9ef1ec66b6846d5",
               "locator": "(15) with cap one, thinning and the Poisson count laws"
             },
             "dependency_coverage": "partial"
@@ -907578,7 +907898,7 @@
             "status": "proved",
             "proof": {
               "path": "arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md",
-              "sha256": "f7f09d3392610996af9c22992ec0cc2b2a27d3f41576101affd9850c734708b7",
+              "sha256": "26442cf60965d3b27be0c61008e497e91c45f4f85e962e03f9ef1ec66b6846d5",
               "locator": "(15) with cap one, thinning and the Poisson count laws"
             },
             "dependency_coverage": "partial"
@@ -907980,7 +908300,8 @@
         "members": [
           "ARITH-ERDOS675-SUMS-TWO-SQUARES-TRANSLATION",
           "GAP-ERDOS675-SPARSE-POSITIVE-MISSES",
-          "GAP-ERDOS675-PRIME-SQUARE-EXCESS"
+          "GAP-ERDOS675-PRIME-SQUARE-EXCESS",
+          "GAP-ERDOS675-SPLIT-PROGRESSION-RETURNS"
         ],
         "directions": [
           {
@@ -907993,7 +908314,7 @@
             "status": "proved",
             "proof": {
               "path": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md",
-              "sha256": "de25fed5f99825116f9dafd20f5fc0074c609d9f177e97b3651fe056773228a0",
+              "sha256": "73686435b505b1f5d2aaffaa556d2fe419bcd02abdbc1f6e95cce65e2caf5527",
               "locator": "First inequality of (2) and Recovering the missing positions"
             },
             "dependency_coverage": "partial"
@@ -908007,7 +908328,7 @@
             "status": "proved",
             "proof": {
               "path": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md",
-              "sha256": "de25fed5f99825116f9dafd20f5fc0074c609d9f177e97b3651fe056773228a0",
+              "sha256": "73686435b505b1f5d2aaffaa556d2fe419bcd02abdbc1f6e95cce65e2caf5527",
               "locator": "Theorem, condition 1 immediately gives zero errors in condition 2"
             },
             "dependency_coverage": "partial"
@@ -908022,7 +908343,7 @@
             "status": "proved",
             "proof": {
               "path": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md",
-              "sha256": "de25fed5f99825116f9dafd20f5fc0074c609d9f177e97b3651fe056773228a0",
+              "sha256": "73686435b505b1f5d2aaffaa556d2fe419bcd02abdbc1f6e95cce65e2caf5527",
               "locator": "Second inequality of (2) and Recovering the missing positions"
             },
             "dependency_coverage": "partial"
@@ -908037,8 +908358,38 @@
             "status": "proved",
             "proof": {
               "path": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md",
-              "sha256": "de25fed5f99825116f9dafd20f5fc0074c609d9f177e97b3651fe056773228a0",
+              "sha256": "73686435b505b1f5d2aaffaa556d2fe419bcd02abdbc1f6e95cce65e2caf5527",
               "locator": "After (2), a return through MY squared gives all the primes in (1)"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "DERIVE-ERDOS675-SPLIT-PROGRESSION-FORWARD",
+            "premises": [
+              "ARITH-ERDOS675-SUMS-TWO-SQUARES-TRANSLATION",
+              "ARITH-ERDOS675-SPLIT-PROGRESSION-CRITERION"
+            ],
+            "conclusion": "GAP-ERDOS675-SPLIT-PROGRESSION-RETURNS",
+            "status": "proved",
+            "proof": {
+              "path": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md",
+              "sha256": "73686435b505b1f5d2aaffaa556d2fe419bcd02abdbc1f6e95cce65e2caf5527",
+              "locator": "Proposition (split progression criterion) and its proof"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "DERIVE-ERDOS675-SPLIT-PROGRESSION-REVERSE",
+            "premises": [
+              "GAP-ERDOS675-SPLIT-PROGRESSION-RETURNS",
+              "ARITH-ERDOS675-SPLIT-PROGRESSION-CRITERION"
+            ],
+            "conclusion": "ARITH-ERDOS675-SUMS-TWO-SQUARES-TRANSLATION",
+            "status": "proved",
+            "proof": {
+              "path": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md",
+              "sha256": "73686435b505b1f5d2aaffaa556d2fe419bcd02abdbc1f6e95cce65e2caf5527",
+              "locator": "Proposition (split progression criterion) and its proof"
             },
             "dependency_coverage": "partial"
           }
@@ -936433,6 +936784,15 @@
                 "EXT-HL-IWANIEC-ASYMPTOTIC-HALF-SIEVE",
                 "ARITH-HL-GAUSSIAN-TRIPLE-CONDITIONAL-ASYMPTOTIC"
               ]
+            },
+            {
+              "path": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md",
+              "locator": "One positive site, Theorem 1 at s=3/2 and pointwise weights (3.5)–(3.6)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-FBS-IWANIEC-HALF-DIMENSIONAL-SIEVE",
+                "ARITH-ERDOS675-COVERED-PARTIAL-RETURNS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -943054,6 +943414,14 @@
                 "ARITH-ERDOS940-SMOOTH-ROOT-PRIME-MARKING",
                 "GAP-ARITH-ERDOS940-FIXED-CUBIC-POSITIVE-DENSITY"
               ]
+            },
+            {
+              "path": "arithmetic/HEIMRATH_GAUSSIAN_MULTIPLIER_CANCELLATION.md",
+              "locator": "A centered local test, adapting the dilation trace method in section 3",
+              "role": "context",
+              "nodes": [
+                "ARITH-HEIMRATH-TRUNCATED-COFACTOR-CANCELLATION"
+              ]
             }
           ],
           "resource_type": "paper",
@@ -944244,6 +944612,16 @@
               "nodes": [
                 "EXT-ARITH-RICHERT-UPPER-SIEVE-FIXED-DIMENSION",
                 "ARITH-ERDOS675-PRIME-SQUARE-DILATIONS"
+              ]
+            },
+            {
+              "path": "arithmetic/HEIMRATH_GAUSSIAN_MULTIPLIER_CANCELLATION.md",
+              "locator": "Theorem 11.7 in the upper sieves for (R1), (D4) and (D5)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-SPLITTING-RICHERT-FUNDAMENTAL-LEMMA",
+                "ARITH-HEIMRATH-TRUNCATED-COFACTOR-CANCELLATION",
+                "ARITH-HEIMRATH-SIGNED-LARGE-MODULI"
               ]
             }
           ],
@@ -1005177,6 +1005555,15 @@
                 "EXT-HEIMRATH-LOCAL-DENSITIES",
                 "ARITH-HEIMRATH-SMALL-INERT-LABELS"
               ]
+            },
+            {
+              "path": "arithmetic/HEIMRATH_GAUSSIAN_MULTIPLIER_CANCELLATION.md",
+              "locator": "Introduction, (4.5) and Theorem 8.1 at order three",
+              "role": "context",
+              "nodes": [
+                "ARITH-HEIMRATH-TRUNCATED-COFACTOR-CANCELLATION",
+                "ARITH-HEIMRATH-SIGNED-LARGE-MODULI"
+              ]
             }
           ],
           "resource_type": "paper",
@@ -1056859,6 +1057246,42 @@
           "verification": "source_read",
           "title_status": "source_title",
           "verification_basis": "Inspected Theorems 1.1–1.3 and the grouping rule (1.15). They identify the one-column intensity transition and point processes for fixed parameters. The moving two-column probabilities use a separate direct proof."
+        },
+        {
+          "id": "REF-ARITH-CHEN-PRESCRIBED-GAPS",
+          "title": "Prescribing gaps between sums of two squares",
+          "citation": "Wenxuan Chen, hexagon:2612.01536v1, 13 December 2026.",
+          "identifiers": {},
+          "urls": [
+            "https://hexagonmath.org/pdf/2612.01536v1",
+            "https://hexagonmath.org/pdf/2612.01536v1#page=2",
+            "https://hexagonmath.org/pdf/2612.01536v1#page=4",
+            "https://hexagonmath.org/pdf/2612.01536v1#page=8"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/HEIMRATH_GAUSSIAN_MULTIPLIER_CANCELLATION.md",
+              "locator": "Opening comparison and (R4), Lemmas 5–7 and §§6–7",
+              "role": "context",
+              "nodes": [
+                "ARITH-HEIMRATH-TRUNCATED-COFACTOR-CANCELLATION"
+              ]
+            },
+            {
+              "path": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md",
+              "locator": "Theorem 3, (4), (17), (21)–(22), covering and deletion at a positive site",
+              "role": "application_unverified",
+              "nodes": [
+                "HYP-ERDOS675-CHEN-COVERING-ESTIMATE",
+                "ARITH-ERDOS675-FIXED-FRACTION-RARITY",
+                "ARITH-ERDOS675-COVERED-PARTIAL-RETURNS"
+              ]
+            }
+          ],
+          "resource_type": "preprint",
+          "verification": "source_read",
+          "verification_basis": "Versioned PDF inspected, SHA256 9a024e79344faff1c12ba557fb73e10b951f4988722e16f4d5b69157a0016c95. The application to partial returns retains the covering estimate as an assumption."
         }
       ],
       "internal_citations": [
@@ -1374740,7 +1375163,7 @@
           ],
           "role": "proof",
           "explanation": "Reciprocal mean squares for prime multipliers, the third factorial comparison and a bounded test on small disconnected windows.",
-          "sha256": "f7f09d3392610996af9c22992ec0cc2b2a27d3f41576101affd9850c734708b7"
+          "sha256": "26442cf60965d3b27be0c61008e497e91c45f4f85e962e03f9ef1ec66b6846d5"
         },
         {
           "path": "jacobian/monodromy-theory/sources/jaswal-hexagon-2612.01596v1.pdf",
@@ -1375322,18 +1375745,26 @@
           "path": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md",
           "claims": [
             "ARITH-ERDOS675-APPROXIMATE-POSITIVE-RETURNS",
-            "ARITH-ERDOS675-PRIME-SQUARE-DILATIONS"
+            "ARITH-ERDOS675-PRIME-SQUARE-DILATIONS",
+            "ARITH-ERDOS675-SPLIT-PROGRESSION-CRITERION",
+            "ARITH-ERDOS675-FIXED-FRACTION-RARITY",
+            "ARITH-ERDOS675-COVERED-PARTIAL-RETURNS"
           ],
           "dependencies": [
             "ARITH-ERDOS675-RETURN-VALUATIONS",
             "EXT-HL-SIEGEL-WALFISZ",
             "EXT-WILLIAMS-MERTENS-FIXED-REDUCED-CLASSES",
-            "EXT-ARITH-RICHERT-UPPER-SIEVE-FIXED-DIMENSION"
+            "EXT-ARITH-RICHERT-UPPER-SIEVE-FIXED-DIMENSION",
+            "ARITH-ERDOS675-MODULAR-RETURN",
+            "EXT-BERNAYS-CLASS-GENUS-COUNTS",
+            "EXT-FBS-IWANIEC-HALF-DIMENSIONAL-SIEVE",
+            "HYP-ERDOS675-CHEN-COVERING-ESTIMATE"
           ],
           "gaps": [
             "ARITH-ERDOS675-SUMS-TWO-SQUARES-TRANSLATION",
             "GAP-ERDOS675-SPARSE-POSITIVE-MISSES",
-            "GAP-ERDOS675-PRIME-SQUARE-EXCESS"
+            "GAP-ERDOS675-PRIME-SQUARE-EXCESS",
+            "GAP-ERDOS675-SPLIT-PROGRESSION-RETURNS"
           ],
           "statements": [
             {
@@ -1375342,11 +1375773,29 @@
                 "ARITH-ERDOS675-APPROXIMATE-POSITIVE-RETURNS",
                 "ARITH-ERDOS675-PRIME-SQUARE-DILATIONS"
               ]
+            },
+            {
+              "locator": "Proposition (split progression criterion).** Fix any \\(0<\\eta<1\\). Put \\(k=|A_N|\\) and",
+              "nodes": [
+                "ARITH-ERDOS675-SPLIT-PROGRESSION-CRITERION"
+              ]
+            },
+            {
+              "locator": "Proposition (rarity of a fixed fraction of hits).** Suppose \\(N\\le LJ^2,\\ N\\to\\infty\\). Let \\(Q=1\\)",
+              "nodes": [
+                "ARITH-ERDOS675-FIXED-FRACTION-RARITY"
+              ]
+            },
+            {
+              "locator": "Proposition (partial returns under Chen's covering estimate).",
+              "nodes": [
+                "ARITH-ERDOS675-COVERED-PARTIAL-RETURNS"
+              ]
             }
           ],
           "role": "proof",
-          "explanation": "Two equivalent reductions of the Gaussian translation problem using square dilations and their uniform bounds under failure of recurrence.",
-          "sha256": "de25fed5f99825116f9dafd20f5fc0074c609d9f177e97b3651fe056773228a0"
+          "explanation": "Approximate and dilated returns, the split progression criterion, rarity under uniform progression estimates and partial returns under Chen’s covering estimate.",
+          "sha256": "73686435b505b1f5d2aaffaa556d2fe419bcd02abdbc1f6e95cce65e2caf5527"
         },
         {
           "path": "plurality-stability/three_cell_bernstein_obstruction.json",
@@ -1447140,6 +1447589,43 @@
           ],
           "statements": [],
           "explanation": "AP1 turns three approximate cuts into sectors and compares the two endpoint winner contrasts along a shared ray."
+        },
+        {
+          "path": "arithmetic/HEIMRATH_GAUSSIAN_MULTIPLIER_CANCELLATION.md",
+          "claims": [
+            "ARITH-HEIMRATH-TRUNCATED-COFACTOR-CANCELLATION",
+            "ARITH-HEIMRATH-SIGNED-LARGE-MODULI"
+          ],
+          "dependencies": [
+            "ARITH-HEIMRATH-WINDOW-MOMENT-UPPER-BOUNDS",
+            "EXT-SPLITTING-RICHERT-FUNDAMENTAL-LEMMA",
+            "EXT-HL-SIEGEL-WALFISZ",
+            "EXT-WILLIAMS-MERTENS-FIXED-REDUCED-CLASSES",
+            "EXT-BERNAYS-CLASS-GENUS-COUNTS",
+            "ARITH-HEIMRATH-CORRECTED-PRIME-COMPARISON"
+          ],
+          "gaps": [
+            "GAP-HEIMRATH-GAUSSIAN-PRIME-PRODUCT-COMPARISON",
+            "GAP-HEIMRATH-GAUSSIAN-THIRD-FACTORIAL",
+            "GAP-HEIMRATH-SIGNED-LARGE-MODULI"
+          ],
+          "statements": [
+            {
+              "locator": "Proposition (two represented neighbours).** Fix \\(A>0\\). For \\(0,h,v\\) distinct integers of",
+              "nodes": [
+                "ARITH-HEIMRATH-TRUNCATED-COFACTOR-CANCELLATION"
+              ]
+            },
+            {
+              "locator": "Proposition (signed divisor comparison).** Unconditionally,",
+              "nodes": [
+                "ARITH-HEIMRATH-SIGNED-LARGE-MODULI"
+              ]
+            }
+          ],
+          "role": "proof",
+          "explanation": "Two represented neighbours, truncated cancellation and a signed large modulus criterion.",
+          "sha256": "4edc8307d76121bfbb2bd647136110d491031ef84ff8368a74438f26def62d46"
         }
       ]
     },

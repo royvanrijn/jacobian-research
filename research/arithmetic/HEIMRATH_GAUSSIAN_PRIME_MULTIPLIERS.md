@@ -95,6 +95,12 @@ The coefficient on \(b(m)F_g(pqm)/X\) is
 No asymptotic at an individual pair of primes is required. Below we
 also give a version comparing nearly equal, congruent products.
 
+With both represented neighbours retained, the
+[truncated comparison (R7)](HEIMRATH_GAUSSIAN_MULTIPLIER_CANCELLATION.md#cancellation-at-the-original-normalization)
+holds unconditionally at the original normalization. For the actual
+cofactor the open term can be written either as (R9) there or as
+[the large joint modulus error (D2)](HEIMRATH_GAUSSIAN_MULTIPLIER_CANCELLATION.md#a-signed-divisor-test-with-the-two-represented-neighbours).
+
 ## Uniform size and the split estimate
 
 Write \(\rho=1/s\). We use

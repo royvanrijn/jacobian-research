@@ -2307,6 +2307,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Unconditional quadratic pairs with prescribed missing positions | Internal result | proved | [Source](HEIMRATH_FIXED_QUADRATIC_PAIRS.md) |
 | Pair, occupancy and growing-window data leave the third moment undetermined | Internal result | proved | [Source](HEIMRATH_TRIPLE_COUNTERMODEL_PROPAGATION.md) |
 | A reduction of the Gaussian third factorial moment to split and inert prime products | Internal result | proved | [Source](HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md) |
+| Cancellation with two represented neighbours and a truncated cofactor | Internal result | proved | [Source](HEIMRATH_GAUSSIAN_MULTIPLIER_CANCELLATION.md) |
+| The third factorial error on large joint moduli with a large prime at the anchor | Internal result | proved | [Source](HEIMRATH_GAUSSIAN_MULTIPLIER_CANCELLATION.md) |
 | A singleton and void criterion on small unions for Poisson processes and joint gaps | Internal result | proved | [Source](HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md) |
 | Short intervals at inert multiples of sums of two squares | Internal result | proved | [Source](HEIMRATH_INERT_SHORT_INTERVALS.md) |
 | An unconditional third-moment comparison using one varying prime on each side | Internal result | proved | [Source](HEIMRATH_INERT_SHORT_INTERVALS.md) |
@@ -2459,6 +2461,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Asymptotically independent rounding on successive hypothetical cycle laps | Internal result | proved | [Source](COLLATZ_BUDGET_RETURNS.md) |
 | Recovering exact Gaussian returns from sparse positive misses | Internal result | proved | [Source](ERDOS_675_SCALED_POSITIVE_RETURNS.md) |
 | Successful prime-square dilations with no divisor of the shift | Internal result | proved | [Source](ERDOS_675_SCALED_POSITIVE_RETURNS.md) |
+| A vanishing fraction of missed positives on a split-prime progression | Internal result | proved | [Source](ERDOS_675_SCALED_POSITIVE_RETURNS.md) |
+| Exponential rarity of retaining a fixed fraction under progression estimates | Internal result | proved | [Source](ERDOS_675_SCALED_POSITIVE_RETURNS.md) |
+| Partial returns preserving every negative position under Chen’s covering estimate | Internal result | conditional | [Source](ERDOS_675_SCALED_POSITIVE_RETURNS.md) |
 | Weighted reciprocal loss on distinct odd Collatz inputs | Internal result | proved | [Source](COLLATZ_BUDGET_MINIMUM.md) |
 | A bound for the minimum relative to the balanced rational cycle | Internal result | proved | [Source](COLLATZ_BUDGET_MINIMUM.md) |
 | Deterministic bias for the budget chosen at a lower bound | Internal result | proved | [Source](COLLATZ_BUDGET_MINIMUM.md) |
@@ -4017,7 +4022,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Optimal number of pair-direction counts modulo 11 and 121 | Internal result | proved | [Source](LEHMER_FIVE_SQUARES.md) |
 | Conditional variation of the five-square test at every fixed depth | Internal result | proved | [Source](LEHMER_FIVE_SQUARES.md) |
 
-**Computed obligations:** 468 unresolved; 108 resolved within their exact scope.
+**Computed obligations:** 470 unresolved; 108 resolved within their exact scope.
 
 
 Scope limits:
@@ -4386,6 +4391,7 @@ Scope limits:
 - For a relative density-one set of zero two-Selmer bases at 431, the pairs of a fixed sample in one cell at Y=d have independent limiting two-primary groups (ℤ/2^j)² with probabilities 2^(−j−1) for j≥0. All sampled ranks are zero with probability tending to one. The explicit growing sample range applies to fixed depth. The individual fixed-base limit remains open.
 - For 431 twisted by k→∞ interval primes with k=X^{o(1)}, the normalized prime sum is Gaussian independently of the full marked two-power Selmer tower. Under elliptic RH the shifted laws, central upper tails and a quarter-Gaussian lower bound for odd derivative intervals follow. The central joint laws are equivalent to one sign-averaged upper estimate on O(log L) translated prime bands. This estimate and the shrinking ratio limit remain open. The half-support laws alone permit sharp nonzero ratio losses. At even sign the three-quarter test reduces to two and three factors under elliptic RH. The upper bound 11/6 needed for a factor 1/12 remains open. Reflection models have an excess even strictly inside the band.
 - At 431 the first pairings on all even subproducts have the affine law (1) on the induced kernels, including an odd sum on the Petersen graph. Given six active pair groups in the growing-base limit, the four-prime twist has independent uniform forms on successive radicals. With all pairs active and every earlier form zero, the level h entries are independent uniform degree-at-most-h functions across pairs on the even extra subsets. The five-vertex four-term sum becomes fair at the second pairing. The integral law for general histories is conjectural.
+- The Gaussian two-neighbour comparison cancels for a cofactor tested through exp((log X)^beta) with 1-a<beta<1. The signed large joint modulus error (D5) remains open. For Erdős #675 a vanishing fraction of missed positives suffices on the prescribed split progression. Chen’s covering estimate gives a conditional lower bound for partial returns that falls short of this criterion.
 
 Tracked obligations (computed states):
 
@@ -4530,10 +4536,12 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Establish (T) for every fixed triple of distinct nonnegative shifts and epsilon>0, uniformly for the indicated dyadic sizes and 2X^(7/12)<=R<=X^(3/5+epsilon).](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) — GAP-ARITH-ERDOS935-THREE-PRIME-CANCELLATION
 - **mathematical / open:** [For each fixed r>=5 and epsilon>0 bound the number of X<=m<=2X with Q_2(P_r(m))>=m^(5/3) by O_{r,epsilon}(X^(7/12+epsilon)).](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) — GAP-ARITH-ERDOS935-SEVEN-TWELFTHS-ALL-WIDTHS
 - **mathematical / open:** [For each fixed positive window length, prove cancellation in (4) between the two reciprocal prime averages of the actual neighbour-pair count. Equation (14) permits matching congruent multipliers on the same cofactor.](HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md) — GAP-HEIMRATH-GAUSSIAN-PRIME-PRODUCT-COMPARISON
+- **mathematical / open:** [For each fixed tau>0 prove E3*+tau E2*=o(1) in (D5) for the stated fixed prime bands and 1-a<beta<1.](HEIMRATH_GAUSSIAN_MULTIPLIER_CANCELLATION.md) — GAP-HEIMRATH-SIGNED-LARGE-MODULI
 - **mathematical / open:** [For each fixed tau>0 prove that the matched difference J_X(q,p) in (16) tends to zero in probability, with g(z)=(z)_2+tau z, q split and p inert.](HEIMRATH_INERT_SHORT_INTERVALS.md) — GAP-HEIMRATH-GAUSSIAN-SINGLE-PRIME-COMPARISON
 - **mathematical / open:** [For each tau>0 prove (7) with U=(0,tau], g(z)=(z)_2+tau z and the Gaussian list W=8, r=3, taking the X limit superior before the prime cutoff tends to infinity.](HEIMRATH_FIXED_PRIME_COMPARISONS.md) — GAP-HEIMRATH-GAUSSIAN-FIXED-PRIME-CANCELLATION
 - **mathematical / open:** [For every genus and class of every fixed negative discriminant prove (7) with g the indicator of zero on every bounded finite rational interval union of length strictly between zero and one. Use the fixed list (1) with any one admissible r per discriminant. By the one-length criterion it suffices to treat total length exactly 1/2.](HEIMRATH_FIXED_PRIME_COMPARISONS.md) — GAP-HEIMRATH-FIXED-PRIME-VOID-CANCELLATION
 - **mathematical / open:** [Find N tending to infinity and t_N>=1 for which the number of positive a<=N in E with t_N+a outside E is o(sqrt(N/log N)).](ERDOS_675_SCALED_POSITIVE_RETURNS.md) — GAP-ERDOS675-SPARSE-POSITIVE-MISSES
+- **mathematical / open:** [For a fixed 0<eta<1 find shifts divisible by every split prime up to N^eta missing o(|A_N|) positives as N tends to infinity along a sequence.](ERDOS_675_SCALED_POSITIVE_RETURNS.md) — GAP-ERDOS675-SPLIT-PROGRESSION-RETURNS
 - **mathematical / open:** [For every fixed M>=2 prove the unbounded excess in (1) for the reciprocal sum of primes p=3 mod 8 up to Y with t+p^2 A_M contained in E for a common positive t.](ERDOS_675_SCALED_POSITIVE_RETURNS.md) — GAP-ERDOS675-PRIME-SQUARE-EXCESS
 - **mathematical / open:** [For every sufficiently large N congruent to 2 modulo 6 there exist primes p,q congruent to 1 modulo 6 with N=p+q. Equality of the primes is allowed.](PRIME_SPLITTING_DECOMPOSITIONS.md) — GAP-ARITH-SPLIT-PRIMES-MOD-SIX-EVERY-TARGET
 - **mathematical / open:** [For every fixed negative discriminant and each genus or class, take every fixed bounded finite union of half-open intervals with rational endpoints and total length exactly 1/2 at the mean spacing. Prove (7) for the indicator of zero on the fixed list (1), with one admissible r per discriminant. Take X to infinity before the prime cutoff Y.](HEIMRATH_FIXED_PRIME_COMPARISONS.md) — GAP-HEIMRATH-HALF-LENGTH-FIXED-PRIMES

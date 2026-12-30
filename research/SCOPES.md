@@ -72009,7 +72009,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 466 open; 106 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 468 open; 106 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -72738,6 +72738,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** For 431 twisted by k→∞ interval primes with k=X^{o(1)}, the normalized prime sum is Gaussian independently of the full marked two-power Selmer tower. Under elliptic RH the shifted laws, central upper tails and a quarter-Gaussian lower bound for odd derivative intervals follow. The central joint laws are equivalent to one sign-averaged upper estimate on O(log L) translated prime bands. This estimate and the shrinking ratio limit remain open. The half-support laws alone permit sharp nonzero ratio losses. At even sign the three-quarter test reduces to two and three factors under elliptic RH. The upper bound 11/6 needed for a factor 1/12 remains open. Reflection models have an excess even strictly inside the band.
 
 **Authored scope assessment:** At 431 the first pairings on all even subproducts have the affine law (1) on the induced kernels, including an odd sum on the Petersen graph. Given six active pair groups in the growing-base limit, the four-prime twist has independent uniform forms on successive radicals. With all pairs active and every earlier form zero, the level h entries are independent uniform degree-at-most-h functions across pairs on the even extra subsets. The five-vertex four-term sum becomes fair at the second pairing. The integral law for general histories is conjectural.
+
+**Authored scope assessment:** The Gaussian two-neighbour comparison cancels for a cofactor tested through exp((log X)^beta) with 1-a<beta<1. The signed large joint modulus error (D5) remains open. For Erdős #675 a vanishing fraction of missed positives suffices on the prescribed split progression. Chen’s covering estimate gives a conditional lower bound for partial returns that falls short of this criterion.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -104935,6 +104937,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof. The inert estimate uses the second-pool comparison with G, including uniformity for bounded functions of the small-prime record. The split bound uses the sieve and the one-point remainder.
 
+### ARITH-HEIMRATH-TRUNCATED-COFACTOR-CANCELLATION
+
+[Cancellation with two represented neighbours and a truncated cofactor](arithmetic/HEIMRATH_GAUSSIAN_MULTIPLIER_CANCELLATION.md)
+
+**Exact scope:** For fixed prime bands and z=exp((log X)^beta), e<=beta<1, (R1) saves a power of log X at distinct polylogarithmic shifts. With 1-a<beta<1, (R7) gives o(1) at the original normalization for the linear and second falling factorial tests, imposing the odd-part condition modulo four and all inert valuation tests through z on the cofactor. Both neighbours keep their actual indicators.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. The dilation trace and the fourth moment of the signed weight are proved here. The argument does not reach a fixed positive power of X.
+
+### ARITH-HEIMRATH-SIGNED-LARGE-MODULI
+
+[The third factorial error on large joint moduli with a large prime at the anchor](arithmetic/HEIMRATH_GAUSSIAN_MULTIPLIER_CANCELLATION.md)
+
+**Exact scope:** For 1-a<beta<1 the corrected comparison equals the difference on truncated failures in (R9). In (D5), M3-tau^3 equals E3*+tau E2*+o(1), with joint modulus above X/(log X)^20, each divisor at most X exp(-sqrt(log X)) and a prime above exp((log X)^beta) at the anchor. Cancellation of this signed error is open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written reduction using only the unconditional split estimate of the original multiplier note, the corrected identity and the truncated comparison.
+
 ### ARITH-HEIMRATH-SMALL-UNION-SINGLETON-CRITERION
 
 [A singleton and void criterion on small unions for Poisson processes and joint gaps](arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md)
@@ -107062,6 +107092,50 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal written proof using the valuation-one classes at earlier successful primes, a fixed-dimensional upper sieve and dyadic summation. The bound is uniform in the common translation. The required excess is open.
+
+### ARITH-ERDOS675-SPLIT-PROGRESSION-CRITERION
+
+[A vanishing fraction of missed positives on a split-prime progression](arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md)
+
+**Exact scope:** For any fixed 0<eta<1, full recurrence is equivalent to shifts along N tending to infinity divisible by every split prime through N^eta and missing o(|A_N|) of the positive positions. The required shifts remain open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof by counting squarefree split divisors of the shift and recovering the negative positions.
+
+### ARITH-ERDOS675-FIXED-FRACTION-RARITY
+
+[Exponential rarity of retaining a fixed fraction under progression estimates](arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md)
+
+**Exact scope:** For N tending to infinity through log X (log log X)^2 or less, any nonnegative weight satisfying (4) gives the bound (5) for any fixed positive fraction of hits. The same absolute bound holds in (6) with both represented neighbours. The constant weight qualifies unconditionally. These bounds allow individual successful shifts.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written implication for arbitrary weights satisfying the stated distribution law. No covering theorem is needed for the constant weight.
+
+### ARITH-ERDOS675-COVERED-PARTIAL-RETURNS
+
+[Partial returns preserving every negative position under Chen’s covering estimate](arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md)
+
+**Exact scope:** Assuming Chen v1 Theorem 3 for (17) with the stated deletion uniformity, take L=log X, J=log L, R=floor((log J)/1000) and N=floor(c LR/sqrt(log R)) for small fixed c>0. At least X^(1-o(1)) shifts in (X/2,X) on the split progression preserve all negatives and at least a constant times N/sqrt(L) positives. This lower bound is o(|A_N|).
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** HYP-ERDOS675-CHEN-COVERING-ESTIMATE (open).
+
+**Conditional assumptions:** HYP-ERDOS675-CHEN-COVERING-ESTIMATE.
+
+**Verification limits:** Internal conditional argument with the half-dimensional lower and upper sieve at s=3/2. The covering input is a separate assumption.
 
 ### ARITH-COLLATZ-WEIGHTED-OCTAVES
 
@@ -129802,6 +129876,7 @@ Tracked obligations from the catalogue:
 | HYP-ABELIAN-TORSION-MUMFORD-TATE | claim | open / partial | For the given nonzero A/K over a number field, the connected rational monodromy group equals MT(H₁(A)) after scalar extension at one prime. Assumed only on the general route. | [arithmetic/ABELIAN_TORSION_GROWTH.md](arithmetic/ABELIAN_TORSION_GROWTH.md): Hypothesis of (3) and Scope and review. |
 | HYP-BINARY-DIRICHLET-FIXED-ZEROFREE | claim | proved / partial | Theorem3.1, printedp10, of pinned30September2026QRHpreprint: everyDirichletL-function is nonzero onRe(s)>11/12, principalpoleallowed, allconductors/heights. Applicable PartI proof reconstructed, including reflection, scalar nonzero correction, sextic sieve and uniform-epsilon continuation. PartII7/8 is not used. | [arithmetic/sources/qrh-sep30-2026.pdf](arithmetic/sources/qrh-sep30-2026.pdf): Theorem3.1p10 and applicable PartI proof Sections2-11 |
 | HYP-BINARY-WEIGHTED-DILATION-ROOT-MOMENT | claim | proved / partial | ExactTheorem3.5k1rootmoment, Lemmas3.4/3.6 and endpointCorollary3.11 of pinned24September2026weighted-dilationpreprint, under its stated idealnorm/bank/complexityhypotheses. Complete applicableSection3 signedmemory/rootmomentproof inspected and reconstructed; own AP/large-target modifications proved separately. | [arithmetic/sources/weighted-dilation-graphs-sep24-2026.pdf](arithmetic/sources/weighted-dilation-graphs-sep24-2026.pdf): Definitions3.1-3.3, Lemmas3.4/3.6, Theorem3.5 and Corollary3.11; entireSection3 proof |
+| HYP-ERDOS675-CHEN-COVERING-ESTIMATE | claim | open / partial | Chen v1, Theorem 3 and (17) for delta=1/20, the stated slot sets and nonnegative weights of size X^o(1), with (4) on intervals of length comparable to X uniformly after deleting at most one prime per slot. | [arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md](arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md): (4) and Preserving every negative and many prescribed positives, Chen v1 Theorem 3 and (17) |
 | HYP-GLN-EVEN-WEIGHT-PRIME-SUM | claim | open / partial | Assume (4) for each fixed nonzero finite-dimensional continuous ℓ-adic representation of G_Q unramified outside finitely many places with integral traces and pure weight 2d Weil-integer roots away from a finite set. The log-weighted prime sum has main term m z^(d+1)/(d+1), m the cyclotomic multiplicity at d, and error O_R(z^(d+1/2) log² z). | [arithmetic/K3_SHORT_INTERVALS.md](arithmetic/K3_SHORT_INTERVALS.md): Which GLn input is needed, equation (4), Purity and ObeysRiemann.primeSum at 9924a353 |
 | HYP-GLN-INTEGRAL-PIECES | claim | open / partial | Assume the series and unramified Frobenius polynomial identifications of Basics and the partial-product clause of RiemannForPieces in constantterm/gln (9924a353). For pure weight-w pieces of a density-one integer-trace ambient representation as specified in the note, the unitary partial product, with the cyclotomic pole removed, is holomorphic on Re s>0 with zeros only at Re s=1/2. No uniformity in the representation is assumed. | [arithmetic/GLN_TRANSFER.md](arithmetic/GLN_TRANSFER.md): The precise outside input, IntegralRep.Basics and RiemannForPieces at 9924a353 |
 | PROOF-ARITH-ABC-ASYMMETRIC-WEIGHTED-TANGENT-NONCUBE-COEFFICIENT | claim | proved / partial | For any rational k other than 0, −1 and the three symmetric profiles, 4k(k+1) is not a rational cube. A cube would give a point of y²=x³+1 with nonzero x; the exact rank-zero descent and torsion classify it. This sublemma does not assume the rank-one hypothesis of the later count. | [arithmetic/ABC_WEIGHTED_CUBIC_TANGENT_ELLIPTIC_MARKS.md](arithmetic/ABC_WEIGHTED_CUBIC_TANGENT_ELLIPTIC_MARKS.md): Theorem WM7, first torsion calculation independent of rank-one hypothesis |
@@ -132433,6 +132508,7 @@ Tracked obligations from the catalogue:
 - **HYP-HECKE-LARGE-DIVISOR-PAIR-REMAINDER** (mathematical; open): For f=g=Delta, fixed 0<kappa<1/20 and Z=sqrt(X)/(log(2X))^L for fixed sufficiently large L, prove o(X) for the signed divisor pairs d,e>Z with de>X^(1+kappa). Equivalently use k*d=n, ell*e=n+1 with k*ell<=2X^(1-kappa) and the two divisor cutoffs. The absolute Cauchy–Schwarz bound from individual tail second moments cannot prove this saving.
 - **ARITH-ERDOS675-SUMS-TWO-SQUARES-TRANSLATION** (mathematical; open): For every N, there exists t>=1 preserving membership and nonmembership in E for 1<=a<=N. Existential prime partitions, positive local densities and Pell examples leave this fixed-set target open. Every return satisfies the stretched-exponential lower bound. A two-squareclass Pell curve with a square at one of offsets 1,4,9 cannot uniformly certify the initial block through 9 when it has an integer seed preserving those positives.
 - **GAP-ERDOS675-SPARSE-POSITIVE-MISSES** (mathematical; open): Find N tending to infinity and t_N>=1 for which the number of positive a<=N in E with t_N+a outside E is o(sqrt(N/log N)).
+- **GAP-ERDOS675-SPLIT-PROGRESSION-RETURNS** (mathematical; open): For a fixed 0<eta<1 find shifts divisible by every split prime up to N^eta missing o(|A_N|) positives as N tends to infinity along a sequence.
 - **GAP-ERDOS675-PRIME-SQUARE-EXCESS** (mathematical; open): For every fixed M>=2 prove the unbounded excess in (1) for the reciprocal sum of primes p=3 mod 8 up to Y with t+p^2 A_M contained in E for a common positive t.
 - **HYP-ERDOS675-PRESCRIBED-NORM-TUPLES** (mathematical; open): OPEN: for A_N=E intersect[1,N], M_N=4*lcm(1,...,N)^2 and Q_N(U)=product_(a in A_N)(1+(M_N/a)U), prove for every N that some positive integer u has Q_N(u) in E. Pairwise coprimality makes this equivalent to all prescribed positive positions in that progression being represented. It is not implied by local admissibility.
 - **GAP-ERDOS675-HR-NUMERICAL-CHOICE** (verification; open): The exact numerical R_r formula quoted in the retained Price proof is attributed there to Halberstam-Richert1974 Theorem10.11, printedpp310-311. The original book pages were not inspected in this audit. This is a source-verification limitation, not a required premise of the independently reconstructed qualitative theorem.
@@ -132609,6 +132685,7 @@ Tracked obligations from the catalogue:
 - **GAP-HEIMRATH-GAUSSIAN-SINGLE-PRIME-COMPARISON** (mathematical; open): For each fixed tau>0 prove that the matched difference J_X(q,p) in (16) tends to zero in probability, with g(z)=(z)_2+tau z, q split and p inert. Use the reciprocal laws and any coupling satisfying (15), for fixed bands and D>3. It suffices to take R=1.
 - **GAP-HEIMRATH-GAUSSIAN-FIXED-PRIME-CANCELLATION** (mathematical; open): For each tau>0 prove (7) with U=(0,tau], g(z)=(z)_2+tau z and the Gaussian list W=8, r=3, taking the X limit superior before the prime cutoff tends to infinity.
 - **GAP-HEIMRATH-GAUSSIAN-PRIME-PRODUCT-COMPARISON** (mathematical; open): For fixed bands 0<a<b0<c<e<1/8 and each fixed tau>0 prove (4) for g(z)=(z)_2 and U=(0,tau]. The distinguished site is omitted from both counts. The averages use weights proportional to 1/(pq) within each sign.
+- **GAP-HEIMRATH-SIGNED-LARGE-MODULI** (mathematical; open): For each fixed tau>0 prove E3*+tau E2*=o(1) in (D5) for the stated fixed prime bands and 1-a<beta<1.
 - **GAP-HEIMRATH-GAUSSIAN-AVERAGED-ALL-ORDERS** (mathematical; open): For d=-4 and every fixed tau>0 and order k>=3 the signed mean-spacing window average of actual minus local k-point terms in (7) is o(1). Orders one and two are handled by the existing CK route.
 - **GOAL-HEIMRATH-GAUSSIAN-POISSON** (mathematical; open): For every fixed tau>0 the number of positive sums of two squares in a uniformly based mean-spacing window tends in law to Poisson(tau).
 - **GOAL-HEIMRATH-GENUS-AND-CLASS-POISSON** (mathematical; open): For every fixed negative discriminant and genus or class, each fixed mean-spacing window has limiting count law Poisson(tau). The project seeks an unconditional arithmetic proof.
@@ -133063,10 +133140,12 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-ERDOS935-THREE-PRIME-CANCELLATION — mathematical; open.** [Establish (T) for every fixed triple of distinct nonnegative shifts and epsilon>0, uniformly for the indicated dyadic sizes and 2X^(7/12)<=R<=X^(3/5+epsilon).](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md)
 - **GAP-ARITH-ERDOS935-SEVEN-TWELFTHS-ALL-WIDTHS — mathematical; open.** [For each fixed r>=5 and epsilon>0 bound the number of X<=m<=2X with Q_2(P_r(m))>=m^(5/3) by O_{r,epsilon}(X^(7/12+epsilon)).](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md)
 - **GAP-HEIMRATH-GAUSSIAN-PRIME-PRODUCT-COMPARISON — mathematical; open.** [For each fixed positive window length, prove cancellation in (4) between the two reciprocal prime averages of the actual neighbour-pair count. Equation (14) permits matching congruent multipliers on the same cofactor.](arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md)
+- **GAP-HEIMRATH-SIGNED-LARGE-MODULI — mathematical; open.** [For each fixed tau>0 prove E3*+tau E2*=o(1) in (D5) for the stated fixed prime bands and 1-a<beta<1.](arithmetic/HEIMRATH_GAUSSIAN_MULTIPLIER_CANCELLATION.md)
 - **GAP-HEIMRATH-GAUSSIAN-SINGLE-PRIME-COMPARISON — mathematical; open.** [For each fixed tau>0 prove that the matched difference J_X(q,p) in (16) tends to zero in probability, with g(z)=(z)_2+tau z, q split and p inert.](arithmetic/HEIMRATH_INERT_SHORT_INTERVALS.md)
 - **GAP-HEIMRATH-GAUSSIAN-FIXED-PRIME-CANCELLATION — mathematical; open.** [For each tau>0 prove (7) with U=(0,tau\], g(z)=(z)_2+tau z and the Gaussian list W=8, r=3, taking the X limit superior before the prime cutoff tends to infinity.](arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md)
 - **GAP-HEIMRATH-FIXED-PRIME-VOID-CANCELLATION — mathematical; open.** [For every genus and class of every fixed negative discriminant prove (7) with g the indicator of zero on every bounded finite rational interval union of length strictly between zero and one. Use the fixed list (1) with any one admissible r per discriminant. By the one-length criterion it suffices to treat total length exactly 1/2.](arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md)
 - **GAP-ERDOS675-SPARSE-POSITIVE-MISSES — mathematical; open.** [Find N tending to infinity and t_N>=1 for which the number of positive a<=N in E with t_N+a outside E is o(sqrt(N/log N)).](arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md)
+- **GAP-ERDOS675-SPLIT-PROGRESSION-RETURNS — mathematical; open.** [For a fixed 0<eta<1 find shifts divisible by every split prime up to N^eta missing o(\|A_N\|) positives as N tends to infinity along a sequence.](arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md)
 - **GAP-ERDOS675-PRIME-SQUARE-EXCESS — mathematical; open.** [For every fixed M>=2 prove the unbounded excess in (1) for the reciprocal sum of primes p=3 mod 8 up to Y with t+p^2 A_M contained in E for a common positive t.](arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md)
 - **GAP-ARITH-SPLIT-PRIMES-MOD-SIX-EVERY-TARGET — mathematical; open.** [For every sufficiently large N congruent to 2 modulo 6 there exist primes p,q congruent to 1 modulo 6 with N=p+q. Equality of the primes is allowed.](arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md)
 - **GAP-HEIMRATH-HALF-LENGTH-FIXED-PRIMES — mathematical; open.** [For every fixed negative discriminant and each genus or class, take every fixed bounded finite union of half-open intervals with rational endpoints and total length exactly 1/2 at the mean spacing. Prove (7) for the indicator of zero on the fixed list (1), with one admissible r per discriminant. Take X to infinity before the prime cutoff Y.](arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md)
