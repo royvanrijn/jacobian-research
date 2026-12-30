@@ -196110,6 +196110,128 @@
           "external_review": false,
           "review_status": "internal_only",
           "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/PAIRING_COLOURS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-PAIRING-SLICE",
+          "title": "The star equations on first Cassels–Tate pairings",
+          "scope": "For the 431 twist realising a connected simple cubic graph's cycle space, use a fixed identification with its dual and auxiliary three-cycle primes locally square at two and all bad primes. Every alternating form occurs uniformly. For the dual of a simple sphere triangulation on n vertices the star equations hold with relative density 2^(-(2n−5)) and the rank-two solutions number χ_G(4)/24.",
+          "proof_type": "written",
+          "verification_note": "Uses the marked Selmer realisation and simultaneous pairing law with their existing review scope. No assertion of positivity at rank two.",
+          "sources": [
+            {
+              "path": "combinatorics/PAIRING_COLOURS.md",
+              "sha256": "02ea60f071467d123a49037ea13ef8c37250fd550ddf29255e03ba2885263ef5",
+              "locator": "Proposition (Pairings and Tait colourings)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/PAIRING_COLOURS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-PAIRING-DIFFERENCE",
+          "title": "Equal radicals and differences of rank two",
+          "scope": "On a connected simple cubic graph, two rank-four solutions of the binary star equations with the same radical and rank-two difference exist exactly when some Tait colouring has a two-colour union whose contraction leaves a cycle missing a contracted vertex. Loops and doubled edges count.",
+          "proof_type": "written",
+          "verification_note": "Written proof by labelling the cycles and the remaining matching in two dual binary planes.",
+          "sources": [
+            {
+              "path": "combinatorics/PAIRING_COLOURS.md",
+              "sha256": "02ea60f071467d123a49037ea13ef8c37250fd550ddf29255e03ba2885263ef5",
+              "locator": "Theorem (Rank-two differences)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/PAIRING_COLOURS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-PAIRING-PETERSEN",
+          "title": "Petersen colourings from determinants over the four-element field",
+          "scope": "For a connected simple cubic graph the number of labelled Petersen maps divided by 60 equals the ordered equal-radical rank-four solution pairs of difference rank four plus a sum over rank-two solutions depending only on the cycle counts of their three two-colour unions.",
+          "proof_type": "written",
+          "verification_note": "Written determinant and image-dimension count. Without Tait maps the entire rank-four comparison sum is P/60.",
+          "sources": [
+            {
+              "path": "combinatorics/PAIRING_COLOURS.md",
+              "sha256": "02ea60f071467d123a49037ea13ef8c37250fd550ddf29255e03ba2885263ef5",
+              "locator": "Theorem (Petersen maps and rank-four differences)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/PAIRING_COLOURS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-PAIRING-SPHERE",
+          "title": "A rank-four comparison detecting four colours on the sphere",
+          "scope": "For a simple sphere triangulation G of order at least nine and dual H, let L sum 2^(6−r)−1 over rank-four star solutions, where r is the projected star span dimension modulo the radical. For P labelled Petersen colourings of H, 60L−P≥10χ_G(4), and 60L=P if χ_G(4)=0.",
+          "proof_type": "written",
+          "verification_note": "Written proof via ranks on four-dimensional quotients and nonedges. Strict positivity independent of the Four Colour Theorem remains open here.",
+          "sources": [
+            {
+              "path": "combinatorics/PAIRING_COLOURS.md",
+              "sha256": "02ea60f071467d123a49037ea13ef8c37250fd550ddf29255e03ba2885263ef5",
+              "locator": "Theorem (Strictness detects four colours)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_pairing_colours.py",
+          "artifact_hash": "sha256:93e00df7290874d7de5a8f722d940cfd02ecccfa7d31576e8cbf1d4c25f63087",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/PAIRING_COLOURS.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_pairing_colours.py"
+          ],
+          "id": "COMB-PAIRING-ICOSAHEDRON",
+          "title": "Rank-four differences on the icosahedron",
+          "scope": "Exact counts on the bipyramids over cycles of lengths four through seven and on the icosahedron. For the latter, 89,550 rank-four solutions give two ordered equal-radical pairs, both of difference rank four. L=10,472 and P=720. On the octahedron 60L=P despite four-colourability.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal CPython 3.12.3 enumeration with separate star counts. No external review or formal verification.",
+          "sources": [
+            {
+              "path": "combinatorics/PAIRING_COLOURS.md",
+              "sha256": "02ea60f071467d123a49037ea13ef8c37250fd550ddf29255e03ba2885263ef5",
+              "locator": "Proposition (Five spheres)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
           "canonical_source": "combinatorics/CYCLE_COVERS.md",
           "state": "proved",
           "evidence": [],
@@ -200959,6 +201081,12 @@
           "source": "combinatorics/KEMPE_PARITY.md"
         },
         {
+          "node": "GAP-COMB-PAIRING-STRICT",
+          "kind": "mathematical",
+          "question": "Can one show directly that 60 times the rank-four star sum exceeds the number of Petersen maps for every sphere triangulation of order at least nine, without a catalogue?",
+          "source": "combinatorics/PAIRING_COLOURS.md"
+        },
+        {
           "node": "GAP-COMB-CODE-LINEAR-CUBE",
           "kind": "mathematical",
           "question": "Can O(m+1) distinct primes in disjoint blocks realise all the prescribed elementary groups simultaneously at rank zero on the full cube for every length-m code?",
@@ -201010,6 +201138,7 @@
       "gap_ids": [
         "GAP-COMB-KEMPE-TRIPLE",
         "GAP-COMB-PARITY-FIVE",
+        "GAP-COMB-PAIRING-STRICT",
         "GAP-COMB-PARITY-CYCLE",
         "GAP-COMB-CODE-LINEAR-CUBE",
         "VERIFY-COMB-CODE-LOCAL-PAIRINGS",
@@ -526674,6 +526803,27 @@
         "assessment": "The unrestricted matching assertion is false. The repeated disk obstruction uses separating quadrilaterals and degree four. It does not settle the restricted case."
       },
       {
+        "id": "GAP-COMB-PAIRING-STRICT",
+        "title": "Strict rank-four comparison without a catalogue",
+        "scope": "For simple sphere triangulations of order at least nine prove 60L>P without invoking the Four Colour Theorem or an unavoidable catalogue. L is the rank-four star sum and P counts labelled Petersen maps on the dual.",
+        "topic": "combinatorics",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "sources": [
+          {
+            "path": "combinatorics/PAIRING_COLOURS.md",
+            "sha256": "02ea60f071467d123a49037ea13ef8c37250fd550ddf29255e03ba2885263ef5",
+            "locator": "What is missing"
+          }
+        ],
+        "next_action": "Exclude the pattern in which every rank-four quotient supporting a solution has a unique such solution or just two solutions whose difference has rank four, with no rank-two solution on that quotient.",
+        "assessment": "The weak inequality and equality criterion are proved. The icosahedron rules out demanding two rank-four solutions on the same quotient with rank-two difference in every case."
+      },
+      {
         "id": "GAP-COMB-PARITY-CYCLE",
         "title": "A single alternating cycle through the marked edge",
         "scope": "In the cubic dual of every simple sphere triangulation, if a perfect matching has exactly two odd complementary cycles joined by a specified matching edge, some alternating cycle through that edge exchanges the matching to one with only even complementary cycles.",
@@ -526944,6 +527094,42 @@
             "path": "combinatorics/replay/check_kempe_span.py",
             "sha256": "21dcf3d614f7200fd2ebc13fada8d4277db5a8b581be6acb47f7cf9d67f12f66",
             "locator": "Construction of the two larger examples"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-COMB-PAIRING-STARS",
+        "title": "The binary star equations for Tait colourings",
+        "scope": "On the dual of the cycle space of a connected simple cubic graph, alternating forms taking value one on all star wedges represent six labelled Tait colourings each at rank two. For a sphere triangulation dual the star equations have exactly one linear dependency and each Tait map lifts to four vertex colourings.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/PAIRING_COLOURS.md",
+            "sha256": "02ea60f071467d123a49037ea13ef8c37250fd550ddf29255e03ba2885263ef5",
+            "locator": "The star equations"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "SRC-COMB-PAIRING-COUNTS",
+        "title": "Exact rank and star counts for five duals",
+        "scope": "CPython counts rank-four forms and all solutions on each quotient for four bipyramids and the icosahedron, and directly enumerates maps into the Tait and Petersen stars. Direct matrix checks at orders six to eight and the Petersen negative control also pass.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_pairing_colours.py",
+            "sha256": "93e00df7290874d7de5a8f722d940cfd02ecccfa7d31576e8cbf1d4c25f63087",
+            "locator": "stats, colourings, direct and report"
           }
         ],
         "evidence_type": "exact_certificate"
@@ -842789,6 +842975,81 @@
         }
       },
       {
+        "id": "RULE-COMB-PAIRING-SLICE",
+        "premises": [
+          "SRC-COMB-PAIRING-STARS",
+          "COMB-CUTS-CODES",
+          "ARITH-HECKE-JOINT-PAIRINGS"
+        ],
+        "conclusion": "COMB-PAIRING-SLICE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/PAIRING_COLOURS.md",
+          "sha256": "02ea60f071467d123a49037ea13ef8c37250fd550ddf29255e03ba2885263ef5",
+          "locator": "Proposition (Pairings and Tait colourings)."
+        }
+      },
+      {
+        "id": "RULE-COMB-PAIRING-DIFFERENCE",
+        "premises": [
+          "SRC-COMB-PAIRING-STARS"
+        ],
+        "conclusion": "COMB-PAIRING-DIFFERENCE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/PAIRING_COLOURS.md",
+          "sha256": "02ea60f071467d123a49037ea13ef8c37250fd550ddf29255e03ba2885263ef5",
+          "locator": "Theorem (Rank-two differences)."
+        }
+      },
+      {
+        "id": "RULE-COMB-PAIRING-PETERSEN",
+        "premises": [
+          "SRC-COMB-PAIRING-STARS",
+          "COMB-PAIRING-DIFFERENCE"
+        ],
+        "conclusion": "COMB-PAIRING-PETERSEN",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/PAIRING_COLOURS.md",
+          "sha256": "02ea60f071467d123a49037ea13ef8c37250fd550ddf29255e03ba2885263ef5",
+          "locator": "Theorem (Petersen maps and rank-four differences)."
+        }
+      },
+      {
+        "id": "RULE-COMB-PAIRING-SPHERE",
+        "premises": [
+          "SRC-COMB-PAIRING-STARS",
+          "COMB-PAIRING-PETERSEN"
+        ],
+        "conclusion": "COMB-PAIRING-SPHERE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/PAIRING_COLOURS.md",
+          "sha256": "02ea60f071467d123a49037ea13ef8c37250fd550ddf29255e03ba2885263ef5",
+          "locator": "Theorem (Strictness detects four colours)."
+        }
+      },
+      {
+        "id": "RULE-COMB-PAIRING-ICOSAHEDRON",
+        "premises": [
+          "SRC-COMB-PAIRING-COUNTS",
+          "SRC-COMB-PAIRING-STARS"
+        ],
+        "conclusion": "COMB-PAIRING-ICOSAHEDRON",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/PAIRING_COLOURS.md",
+          "sha256": "02ea60f071467d123a49037ea13ef8c37250fd550ddf29255e03ba2885263ef5",
+          "locator": "Proposition (Five spheres)."
+        }
+      },
+      {
         "id": "RULE-COMB-CDC-PENROSE",
         "premises": [
           "SRC-COMB-CYCLE-CHARACTERS"
@@ -1012975,6 +1013236,14 @@
               "nodes": [
                 "ARITH-HECKE-DYADIC-HIGHER-FORMS"
               ]
+            },
+            {
+              "path": "combinatorics/PAIRING_COLOURS.md",
+              "locator": "Proposition (Pairings and Tait colourings).",
+              "role": "context",
+              "nodes": [
+                "COMB-PAIRING-SLICE"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1019782,6 +1020051,30 @@
           ],
           "verification": "source_read",
           "verification_basis": "Read the specified-edge alternating-cycle statement. It does not impose even complementary cycles."
+        },
+        {
+          "id": "REF-COMB-PAIRING-PETERSEN",
+          "title": "Projective, affine, and abelian colorings of cubic graphs",
+          "title_status": "source_title",
+          "citation": "Daniel Král', Edita Máčajová, Ondřej Pangrác, André Raspaud, Jean-Sébastien Sereni and Martin Škoviera, §7 after Theorem 7.2.",
+          "identifiers": {},
+          "urls": [
+            "https://irma.math.unistra.fr/~sereni/Articles/KMP%2B08.pdf#page=23"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "combinatorics/PAIRING_COLOURS.md",
+              "locator": "The Petersen correction",
+              "role": "context",
+              "nodes": [
+                "COMB-PAIRING-PETERSEN"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the two cover characterisations in Theorems 7.1 and 7.2 and the following description by 15 points and ten blocks. The determinant model is proved directly."
         },
         {
           "id": "REF-COMB-REPAIR-TWOFACTOR",
@@ -1427550,6 +1427843,92 @@
               "title": "Corollary (Exact costs for both projections).",
               "nodes": [
                 "COMB-REPAIR-CHAINS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_pairing_colours.py",
+          "sha256": "93e00df7290874d7de5a8f722d940cfd02ecccfa7d31576e8cbf1d4c25f63087",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-COMB-PAIRING-COUNTS"
+          ],
+          "gaps": [],
+          "explanation": "CPython counts rank-four forms and all solutions on each quotient for four bipyramids and the icosahedron, and directly enumerates maps into the Tait and Petersen stars. Direct matrix checks at orders six to eight and the Petersen negative control also pass.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/PAIRING_COLOURS.md",
+          "sha256": "02ea60f071467d123a49037ea13ef8c37250fd550ddf29255e03ba2885263ef5",
+          "role": "evidence",
+          "claims": [
+            "SRC-COMB-PAIRING-STARS",
+            "COMB-PAIRING-SLICE",
+            "COMB-PAIRING-DIFFERENCE",
+            "COMB-PAIRING-PETERSEN",
+            "COMB-PAIRING-SPHERE",
+            "COMB-PAIRING-ICOSAHEDRON"
+          ],
+          "dependencies": [
+            "SRC-COMB-PAIRING-COUNTS",
+            "ARITH-HECKE-JOINT-PAIRINGS",
+            "COMB-CUTS-CODES"
+          ],
+          "gaps": [
+            "GAP-COMB-PAIRING-STRICT"
+          ],
+          "explanation": "Binary star equations, equal radicals, the Petersen determinant count and the strictness criterion on the sphere.",
+          "statements": [
+            {
+              "locator": "Proposition (Pairings and Tait colourings).",
+              "kind": "proposition",
+              "line": 31,
+              "title": "Proposition (Pairings and Tait colourings).",
+              "nodes": [
+                "COMB-PAIRING-SLICE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Rank-two differences).",
+              "kind": "theorem",
+              "line": 121,
+              "title": "Theorem (Rank-two differences).",
+              "nodes": [
+                "COMB-PAIRING-DIFFERENCE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Petersen maps and rank-four differences).",
+              "kind": "theorem",
+              "line": 183,
+              "title": "Theorem (Petersen maps and rank-four differences).",
+              "nodes": [
+                "COMB-PAIRING-PETERSEN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Strictness detects four colours).",
+              "kind": "theorem",
+              "line": 264,
+              "title": "Theorem (Strictness detects four colours).",
+              "nodes": [
+                "COMB-PAIRING-SPHERE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Five spheres).",
+              "kind": "proposition",
+              "line": 341,
+              "title": "Proposition (Five spheres).",
+              "nodes": [
+                "COMB-PAIRING-ICOSAHEDRON"
               ],
               "mapping_kind": "exact-statement"
             }

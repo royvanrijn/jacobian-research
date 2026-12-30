@@ -131704,7 +131704,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
-**Computed obligation progress:** 1 falsified; 10 open.
+**Computed obligation progress:** 1 falsified; 11 open.
 
 Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.
 
@@ -131853,6 +131853,76 @@ An arbitrary ternary projective witness must have rank and nullity at least seve
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Local masks, derivative tests, PARI rank bounds, the two basis conditions after one omission and all subgraph counts are checked. The proof is independent of the four-colour implication. No independent review or formal verification.
+
+### COMB-PAIRING-SLICE
+
+[The star equations on first Cassels–Tate pairings](combinatorics/PAIRING_COLOURS.md)
+
+**Exact scope:** For the 431 twist realising a connected simple cubic graph's cycle space, use a fixed identification with its dual and auxiliary three-cycle primes locally square at two and all bad primes. Every alternating form occurs uniformly. For the dual of a simple sphere triangulation on n vertices the star equations hold with relative density 2^(-(2n−5)) and the rank-two solutions number χ_G(4)/24.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the marked Selmer realisation and simultaneous pairing law with their existing review scope. No assertion of positivity at rank two.
+
+### COMB-PAIRING-DIFFERENCE
+
+[Equal radicals and differences of rank two](combinatorics/PAIRING_COLOURS.md)
+
+**Exact scope:** On a connected simple cubic graph, two rank-four solutions of the binary star equations with the same radical and rank-two difference exist exactly when some Tait colouring has a two-colour union whose contraction leaves a cycle missing a contracted vertex. Loops and doubled edges count.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof by labelling the cycles and the remaining matching in two dual binary planes.
+
+### COMB-PAIRING-PETERSEN
+
+[Petersen colourings from determinants over the four-element field](combinatorics/PAIRING_COLOURS.md)
+
+**Exact scope:** For a connected simple cubic graph the number of labelled Petersen maps divided by 60 equals the ordered equal-radical rank-four solution pairs of difference rank four plus a sum over rank-two solutions depending only on the cycle counts of their three two-colour unions.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written determinant and image-dimension count. Without Tait maps the entire rank-four comparison sum is P/60.
+
+### COMB-PAIRING-SPHERE
+
+[A rank-four comparison detecting four colours on the sphere](combinatorics/PAIRING_COLOURS.md)
+
+**Exact scope:** For a simple sphere triangulation G of order at least nine and dual H, let L sum 2^(6−r)−1 over rank-four star solutions, where r is the projected star span dimension modulo the radical. For P labelled Petersen colourings of H, 60L−P≥10χ_G(4), and 60L=P if χ_G(4)=0.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof via ranks on four-dimensional quotients and nonedges. Strict positivity independent of the Four Colour Theorem remains open here.
+
+### COMB-PAIRING-ICOSAHEDRON
+
+[Rank-four differences on the icosahedron](combinatorics/PAIRING_COLOURS.md)
+
+**Exact scope:** Exact counts on the bipyramids over cycles of lengths four through seven and on the icosahedron. For the latter, 89,550 rank-four solutions give two ordered equal-radical pairs, both of difference rank four. L=10,472 and P=720. On the octahedron 60L=P despite four-colourability.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal CPython 3.12.3 enumeration with separate star counts. No external review or formal verification.
 
 ### COMB-CDC-PENROSE
 
@@ -133919,6 +133989,7 @@ An arbitrary ternary projective witness must have rank and nullity at least seve
 
 - **GAP-COMB-KEMPE-TRIPLE** (mathematical; open): Without invoking the Four Colour Theorem or a catalogue of unavoidable configurations, give a direct argument at a degree-five vertex of a simple sphere triangulation with four-colourable deletion finding some Kempe class and at most three of its cuts whose sum lifts to a first bit with bipartite equal-bit graph.
 - **GAP-COMB-PARITY-FIVE** (mathematical; open): Give a catalogue-free proof or counterexample. In a simple sphere triangulation of minimum degree five without separating 3- or 4-cycles or a 5-cycle with at least two vertices on each open side, take any degree-five deletion colouring with four rim colours. Choose one of the two partitions in which the singleton pair is nonadjacent and give the centre its bit. The resulting dual matching succeeds or can be made successful by one alternating cycle through one of its two equal-bit spokes.
+- **GAP-COMB-PAIRING-STRICT** (mathematical; open): For simple sphere triangulations of order at least nine prove 60L>P without invoking the Four Colour Theorem or an unavoidable catalogue. L is the rank-four star sum and P counts labelled Petersen maps on the dual.
 - **GAP-COMB-PARITY-CYCLE** (mathematical; falsified): In the cubic dual of every simple sphere triangulation, if a perfect matching has exactly two odd complementary cycles joined by a specified matching edge, some alternating cycle through that edge exchanges the matching to one with only even complementary cycles.
 - **GAP-COMB-CODE-LINEAR-CUBE** (mathematical; open): Can O(m+1) distinct primes in disjoint blocks realise all the prescribed elementary groups simultaneously at rank zero on the full cube for every length-m code?
 - **VERIFY-COMB-CODE-LOCAL-PAIRINGS** (verification; open): Independently check the reference curve and local lifts in (3)–(6), the disappearance of quadratic terms on new left coordinates and the noncircular construction (7).
@@ -133933,6 +134004,7 @@ Tracked obligations from the catalogue:
 
 - **GAP-COMB-KEMPE-TRIPLE — mathematical; open.** [Can one choose a class directly at a degree-five deletion and find a successful sum of at most three cuts without an unavoidable set? A prescribed class can fail even with arbitrary sums.](combinatorics/KEMPE_SPAN.md)
 - **GAP-COMB-PARITY-FIVE — mathematical; open.** [After the small separator reductions, does every four-colouring of a degree-five deletion using four rim colours have a successful first bit at the centre, either directly or after one alternating exchange through an equal-bit spoke?](combinatorics/KEMPE_PARITY.md)
+- **GAP-COMB-PAIRING-STRICT — mathematical; open.** [Can one show directly that 60 times the rank-four star sum exceeds the number of Petersen maps for every sphere triangulation of order at least nine, without a catalogue?](combinatorics/PAIRING_COLOURS.md)
 - **GAP-COMB-CODE-LINEAR-CUBE — mathematical; open.** [Can O(m+1) distinct primes in disjoint blocks realise all the prescribed elementary groups simultaneously at rank zero on the full cube for every length-m code?](combinatorics/CODE_L_VALUES.md)
 - **VERIFY-COMB-CODE-LOCAL-PAIRINGS — verification; open.** [Independently check the reference curve and local lifts in (3)–(6), the disappearance of quadratic terms on new left coordinates and the noncircular construction (7).](combinatorics/CODE_L_VALUES.md)
 - **GAP-COMB-THETA-CONSECUTIVE — mathematical; open.** [With the same fixed theta multipliers for a nontrivial code and one fixed eligible residue modulo 1724, does every ordered list of arbitrary finite length occur on consecutive primes of that class?](combinatorics/THETA_CONSECUTIVE.md)

@@ -15,6 +15,11 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | One rank-zero twist for all edge subsets | Internal result | proved | [Source](SELMER_CUTS.md) |
 | An elliptic-curve equivalent of the Four Colour Theorem | Internal result | proved | [Source](SELMER_CUTS.md) |
 | A sharp ten-prime covering obstruction in elementary Sha | Internal result | proved | [Source](SELMER_CUTS.md) |
+| The star equations on first Cassels–Tate pairings | Internal result | proved | [Source](PAIRING_COLOURS.md) |
+| Equal radicals and differences of rank two | Internal result | proved | [Source](PAIRING_COLOURS.md) |
+| Petersen colourings from determinants over the four-element field | Internal result | proved | [Source](PAIRING_COLOURS.md) |
+| A rank-four comparison detecting four colours on the sphere | Internal result | proved | [Source](PAIRING_COLOURS.md) |
+| Rank-four differences on the icosahedron | Internal result | proved | [Source](PAIRING_COLOURS.md) |
 | Five ordered covers from the binary matroid Penrose polynomial | Internal result | proved | [Source](CYCLE_COVERS.md) |
 | An affine count and odd-cut test for five covers | Internal result | proved | [Source](CYCLE_COVERS.md) |
 | Prescribed three-bit flows that no five-cover span contains | Internal result | proved | [Source](CYCLE_COVERS.md) |
@@ -161,7 +166,7 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Four binary queries remain optimal under adaptive choice | Internal result | proved | [Source](SPLIT_READINGS.md) |
 | Census of the 374 binary observation kernels | Internal result | proved | [Source](SPLIT_READINGS.md) |
 
-**Computed obligations:** 10 unresolved; 1 resolved within their exact scope.
+**Computed obligations:** 11 unresolved; 1 resolved within their exact scope.
 
 
 Scope limits:
@@ -196,6 +201,7 @@ Tracked obligations (computed states):
 
 - **mathematical / open:** [Can one choose a class directly at a degree-five deletion and find a successful sum of at most three cuts without an unavoidable set? A prescribed class can fail even with arbitrary sums.](KEMPE_SPAN.md) — GAP-COMB-KEMPE-TRIPLE
 - **mathematical / open:** [After the small separator reductions, does every four-colouring of a degree-five deletion using four rim colours have a successful first bit at the centre, either directly or after one alternating exchange through an equal-bit spoke?](KEMPE_PARITY.md) — GAP-COMB-PARITY-FIVE
+- **mathematical / open:** [Can one show directly that 60 times the rank-four star sum exceeds the number of Petersen maps for every sphere triangulation of order at least nine, without a catalogue?](PAIRING_COLOURS.md) — GAP-COMB-PAIRING-STRICT
 - **mathematical / open:** [Can O(m+1) distinct primes in disjoint blocks realise all the prescribed elementary groups simultaneously at rank zero on the full cube for every length-m code?](CODE_L_VALUES.md) — GAP-COMB-CODE-LINEAR-CUBE
 - **verification / open:** [Independently check the reference curve and local lifts in (3)–(6), the disappearance of quadratic terms on new left coordinates and the noncircular construction (7).](CODE_L_VALUES.md) — VERIFY-COMB-CODE-LOCAL-PAIRINGS
 - **mathematical / open:** [With the same fixed theta multipliers for a nontrivial code and one fixed eligible residue modulo 1724, does every ordered list of arbitrary finite length occur on consecutive primes of that class?](THETA_CONSECUTIVE.md) — GAP-COMB-THETA-CONSECUTIVE
