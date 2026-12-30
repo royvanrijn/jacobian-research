@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 25077 claim/source nodes, 19747 implication rules and 157 documented equivalence components. conditional: 311; falsified: 55; open: 1044; proved: 23667.
+The graph contains 25080 claim/source nodes, 19750 implication rules and 157 documented equivalence components. conditional: 311; falsified: 55; open: 1044; proved: 23670.
 
 The complete endpoint inventory contains 1258 records. Curated topic obligation lists omit 161 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -10019,6 +10019,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** For the Riemann zeta function, liminf as T tends to infinity of 9! integral_0^T |zeta(1/2+it)|^6 dt / (a3 T (log T)^9) exceeds 41.8019420766351201041. A signed residual test and its reflection give 2λJ²/N beyond the exact degree-19 certificate, using Wang v2 and no shifted upper bound. The lower constant 42 and the asymptotic remain open. Internal written proof with exact rational replay of the Gram certificate, trace extraction, Bernstein bounds and clipped cell integrals in both vertex orders. Imported Wang v2. No independent review, formal verification or priority claim.
 
+**Authored scope assessment:** Every nonempty open subset of 1/3<x<y<z<2/3 with x+y+z<3/2 admits a fixed nonnegative smooth compact mark ψ with strictly positive liminf of the normalized squared norm of P_{Vψ}, uniformly in fixed windows. On the selected scales (C67) rules out complete middle-third deletion and the filtered shell model. The zero-shift mixed pairing with zeta cubed and the sign (C14) remain open. Internal written proof using a translated determinant and pairwise short mollified diagonals. Python 3.12.3 checks only finite algebra. No independent replay, formal verification or external review.
+
 **Authored scope assessment:** The moving square, phase and parity tests and localized energy on (F22) hold as in (F1)–(F27). On two other thin fifth-cell boxes, (3) and (F28), one fixed nonnegative mark in each has a positive zero-shift pairing and integrated squared pairing of order δ³ on every selected scale and window. The reflected directions add. This uses the imported RH theorem via a weighted six-shift estimate. A separate lower-face regrouping needs only a prescribed local moment bound. The pointwise pairing on (F22), the middle-third comparison and (F16) sufficient for 42 remain open. Internal written arguments. The numerator checker covers finite identities, geometry and the mass on (F22) only. No local formal replay of RH, independent review or formal verification.
 
 **Authored scope assessment:** For each finite étale algebra A of rank N>=3 over a characteristic-zero field K, exactly card(K) stable polynomial left–right classes over K have a full-degree fibre Spec A. A single family of determinant-one maps of affine three-space has generic degree N, fixed maximum coordinate degree and a common restriction over P=1. Distinct parameters remain inequivalent over the algebraic closure after arbitrary identity stabilization. The multiplicity proof is internal and has no end-to-end formal certificate.
@@ -10283,6 +10285,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-ZETA-SIXTH-EXCHANGED-CUT](arithmetic/SIXTH_ZETA_MOMENT_CENTRAL_REGION.md) | proved | partial | none in declared routes |
 | [ARITH-ZETA-SIXTH-SHORT-SHIFTS](arithmetic/SIXTH_ZETA_MOMENT_CENTRAL_REGION.md) | proved | partial | none in declared routes |
 | [ARITH-ZETA-SIXTH-UNRESTRICTED](arithmetic/SIXTH_ZETA_MOMENT_CENTRAL_REGION.md) | proved | partial | none in declared routes |
+| [ARITH-ZETA-SIXTH-MIDDLE-ENERGY](arithmetic/SIXTH_ZETA_MOMENT_CENTRAL_REGION.md) | proved | partial | none in declared routes |
 | [ARITH-ZETA-SIXTH-FOURIER-ENERGY](arithmetic/SIXTH_ZETA_MOMENT_FOURIER_ENERGY.md) | proved | partial | none in declared routes |
 | [ARITH-ZETA-SIXTH-GENUINE-MOMENTS](arithmetic/SIXTH_ZETA_MOMENT_POSITIVITY.md) | proved | partial | none in declared routes |
 | [ARITH-PRIME-THREE-MOD-FOUR-SUMS](arithmetic/PRIME_THREE_MOD_FOUR_SUMS.md) | proved | partial | none in declared routes |
@@ -15254,7 +15257,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (9558 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (9561 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

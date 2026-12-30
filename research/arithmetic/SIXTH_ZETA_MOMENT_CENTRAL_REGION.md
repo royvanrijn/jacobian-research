@@ -2,7 +2,7 @@
 
 Use the normalization \(R(T)\), exact degree-19 value \(C_{19}\), selected
 scales and chamber notation of the [lower-bound proof](SIXTH_ZETA_MOMENT_LOWER_BOUND.md).
-The last three sections concern the balanced sum itself.
+Sections 14–19 concern the balanced sum itself.
 
 * Every finite real polynomial certificate in [Wang v2, Proposition 7.1](sources/wang-sixth-moment-2612.15262v2.pdf)
   on the stated region gives at most \(42-6\pi/715=41.97363698\ldots\).
@@ -33,6 +33,12 @@ The last three sections concern the balanced sum itself.
   weight on six unrestricted integers. The centered arithmetic
   kernel has both signs after reciprocity and frequency summation.
   The pooled sign on the prescribed input remains open.
+* Section 17 removes a family of near-rational pair ratios including
+  the negative examples of §16. Section 18 gives a fixed nonnegative
+  profile of **positive physical energy in every open lower middle-third
+  box**, including (C10). This excludes complete middle-third deletion
+  for the actual sums. Section 19 regroups (C14) over integer products
+  with the full divisor weights. The required signed bias is open.
 
 These are internal arguments. Neither the conjectured lower bound nor
 the asymptotic follows without further arithmetic.
@@ -2635,5 +2641,527 @@ the phase and mean reductions for \(1\le P,Q\le24,\ |i|,|j|\le4\),
 the closure of the 1,440 slot substitutions, 32,768 divisor
 multiplicities in (C56) for \(1\le D,E,q\le32\), and the gcd and
 phase congruence in (C62) for both choices at the first 100
-positive multiples of 6. These checks do not test the analytic
-limits, stationary phase errors or the pooled sign.
+positive multiples of 6. For §§17–19 the same command checks
+(C65) in all 24,556 cases with \(1\le p,q\le24\), coprime
+\(1\le a,b\le8\) and \(bp\ne aq\), the determinant in (C69)
+at all 729 integer triples in \([-4,4]^3\), and the normalized
+mass 1 below trace one by expanding the two determinants.
+These checks do not test the analytic limits, stationary phase
+errors or the pooled sign.
+
+## 17. Averaging over different pairs near a rational slope
+
+The entries in (C62) have \(p/q\) close to 1. We can discard a
+whole family of such entries, even after taking absolute values
+**between** entries. The saving comes from varying the pair along an
+integer line. The modulus for orthogonality on that line is the
+reduced distance numerator, which can be much smaller than either
+product.
+
+On a smooth dyad of (C54) use any two numerator factors for
+\(p\asymp P\), and write \(q=de\asymp Q\). Write \(X,Z\) for the
+two remaining integers of sizes \(U,W\), with \(PUW/Q\asymp T\).
+For a fixed choice of the four factors of \(p,q\) let
+\[
+ E_{p,q}=\frac1q\sum_{X,Z} W_0(X,Z) C_q(pXZ)
+\]
+include the original smooth weight, window and dyads. The notation
+suppresses the individual factors, which are still summed separately.
+All scaled derivatives of \(W_0\) are bounded at fixed test. As before
+\(\ll_*\) allows \(T^\nu\) for every fixed \(\nu>0\).
+
+**Proposition RationalSlopes.** Suppose \(PQ\ge T\), \(Q\le T\).
+Fix \(\eta>0\), \(B,R\ge1\) with \(BP\le T^{1-\eta}\),
+\(BR\le Q\), \(R\le BP\). For \(b\asymp B\), positive \(a\)
+with \((a,b)=1\), sum over all four factors with
+\(0<|bp-aq|\asymp R\). Then
+\[
+                 \sum_{a,b}\sum |E_{p,q}|
+                         \ll_* BR\sqrt{PT/Q}.                  \tag{C64}
+\]
+The exact lines \(bp=aq\) cost \(O_A(T^{-A})\) for every \(A\)
+under the same bound on \(BP\). In particular one may remove the
+union of these dyads with \(BR\le T^{-\eta}\sqrt{TQ/P}\) from
+(C60) with a power saving, assigning multiple hits arbitrarily.
+The choice of numerator pair is fixed on each physical dyad.
+
+**Proof.** Write \(t=bp-aq\ne0\), choose \(a'\) with
+\(aa'=1+bk\) and set \(h=(q+a't)/b\). Then
+\[
+        p=ah-kt,\qquad q=bh-a't,\qquad g=(p,q)=(h,t).
+\]
+Fix \(b,t,a\) and \(g\mid t\). Write \(m=p/g,\ n=q/g,\ l=h/g,\ s=t/g\).
+The variable \(l\) lies in an interval of length \(O(Q/(bg))\),
+with \((l,s)=1\). This length bound dominates \(|s|\) up to constants.
+There are \(O_*(1)\) representations per \(l\). Put
+\[
+      H=\frac{PQ}{Tg^2}\asymp\frac{n^2}{UW},\qquad
+      D=\frac{R^2 T}{PQ}\asymp\frac{s^2}{H}.
+\]
+
+We use the following elementary estimate in both ranges. If a
+frequency rectangle \(0<|i|\le I,\ 0<|j|\le J\) has \(IJ\ll |s|\),
+then the root mean square over residues of
+\(\sum_{ij\ne0} c_{ij}e(vij/s)\) is \(\ll_*\sqrt{IJ}\) for
+bounded coefficients on that rectangle. Indeed the products have
+divisor multiplicity and \(O(1)\) representatives per residue.
+The same upper bound with a subpower loss holds for a rectangle
+enlarged by small powers, with the enlargement exponents taken
+arbitrarily small. For \(v=l\) or \(\bar l\), Cauchy–Schwarz and
+completion to periods thus bound the sum of absolute values over
+our interval by \(\ll_* Q\sqrt{IJ}/(bg)\). This remains true for
+coefficients depending on the four factors through a bounded smooth
+amplitude in the two scaled frequencies, uniformly in those factors.
+Insert slightly larger smooth cutoffs and expand in Fourier series
+in those two variables. Each mode has a summable uniform bound and
+the remaining dependence on the four factors is outside the frequency
+sum. Dyadic subdivisions, signs and divisor multiplicities cost
+subpowers.
+
+If \(H\le |s|\), use the first transform of (C51) with \(P,Q\)
+there replaced by the integers \(p,q\). The prefactor after scaling
+is \(\asymp1/(gH)\), and the lengths are \(\asymp n/U,n/W\)
+up to rapidly decreasing tails. The exact reciprocal identity is
+\[
+            \frac{\bar m}{n}\equiv
+               -\frac{\bar l}{s}+\frac b{ns}\pmod1 .            \tag{C65}
+\]
+Indeed \(s\bar m-b=jn\) for an integer \(j\), and
+\(\bar m l-a'\) is divisible by \(n\) since \(a'm=l+kn\).
+Thus \(jl+1=s(\bar m l-a')/n\). This proof needs no inverse
+of \(b\) modulo \(s\). The correction has scaled size
+\(O(bP/(T|t|))\), so it preserves the derivative bounds.
+The frequency mean costs \(\ll_*1/Q\) per entry by the rectangle
+gcd estimate in §14. The root mean square bound for the exponential
+has scale \(1/(g\sqrt H)=\sqrt{T/(PQ)}\), which covers this cost.
+
+If \(H>|s|\), use Poisson summation modulo \(b\) on the original
+exponential, writing \(p/q=a/b+t/(bq)\). This gives
+\[
+ \frac1{bq}\sum_{i,j}e(-a'ij/b)
+    \iint W_0(X,Z)e\left(\frac{tXZ}{bq}-\frac{iX+jZ}{b}\right)dX\,dZ .
+\]
+The absolute oscillation parameter \(\Lambda=|t|UW/(bq)\)
+is \(\gg T^\eta\). The saddle is \(X=qj/t,\ Z=qi/t\), of phase
+\(-qij/(bt)\). Together the two phases give \(e(-lij/s)\).
+Up to arbitrary savings the lengths are \(I\asymp RW/Q,\ J\asymp RU/Q\)
+with both frequencies nonzero and \(IJ\asymp D\ll |s|\).
+Indeed outside fixed enlarged ranges the scaled gradient dominates
+\(\Lambda+|i|U/b+|j|W/b\), allowing repeated integration by parts.
+Inside, after removing the saddle phase and translating to the saddle
+in scaled coordinates, the integral is \(UW\) times an integral
+against \(e(\pm\Lambda xy)\). It is \(O(UW/\Lambda)\), also after
+scaled frequency derivatives, since these differentiate only the
+translated smooth amplitude. Fourier inversion in one variable gives
+the bound as in (C63). The prefactor is now \(O(1/R)\), so the
+root mean square scale is again \(\sqrt{D}/R=\sqrt{T/(PQ)}\).
+The original mean costs \(\ll_*gUW/Q^2\ll_*gT/(PQ)\) per entry
+by the same gcd estimate, within this scale since \(H>1\).
+
+In either case multiply the scale by \(Q/(bg)\), sum over \(g\mid t\)
+and use \(a\ll BP/Q\). Summing over \(b,t\) proves (C64).
+For \(t=0\) the reduced modulus is \(b\) and \(UW/b^2\gg T^\eta\)
+since \(b\le q\). Both axes vanish in (C51) and one transform
+length is power-small. This proves the assertion. \(\square\)
+
+For \(P,Q\asymp T^{.70}\), the family with \(b=1\) extends to
+\(|p-q|\le T^{.50-\eta}\) for small \(\eta>0\), including the
+\(T^{.20}\) examples of §16. At \(BR\asymp Q\) the bound would
+cost \(\sqrt{PQT}\), too large when \(PQ>T\) by a power.
+Thus excision alone leaves a signed sum on other pairs. Restrictions
+on the four factors of one entry cannot simply be intersected with
+those of another choice of pair inside its \(X,Z\) sum.
+
+## 18. Positive energy inside the middle third
+
+There is a way to distinguish the actual arithmetic weights from the
+deletion in §16. A determinant of three one-variable sums can be tested
+using **pairwise** correlations. For this we use all common height
+translations of the determinant. If it disappeared, three analytic
+functions would be linearly dependent. A short Möbius polynomial lets
+us test their independence by a Gram matrix using at most two long
+factors on each side.
+
+**Theorem MiddleEnergy.** In every nonempty open subset of
+\[
+          1/3<x<y<z<2/3,\qquad x+y+z<3/2
+\]
+there is a fixed nonzero nonnegative smooth compact mark \(\psi\)
+such that, with \(f=V\psi\),
+\[
+                       \liminf_{T\to\infty}\|P_f\|_T^2>0.      \tag{C66}
+\]
+The lower bound can be taken independent of the fixed window of §6.
+This includes (C10). On every selected scale each fixed old projection
+as in [Fourier energy §2](SIXTH_ZETA_MOMENT_FOURIER_ENERGY.md#2-the-projection-and-the-denominator-range)
+tends to zero on this cubic. For (C54) we have
+\[
+       \liminf_n\frac{2\pi S_T[f\otimes f]}{a_3 TL^9 I_\Phi}
+                          >-\int_\Omega\psi^2 .               \tag{C67}
+\]
+Here the two arguments of \(f\otimes f\) are \(\alpha,p\).
+The right side is exactly what complete middle-third deletion would
+give. The strict improvement uses no shifted sixth-moment upper bound.
+
+### The mark and its determinant
+
+Choose a point \(c=(c_1,c_2,c_3)\) in the open set, no \(c_i=1/2\).
+Use a small interval \(I\) about zero so that the closed translated
+box is inside the set and the three intervals \(c_i+I\) are disjoint
+and avoid \(1/2\). Choose \(0\le a\in C_c^\infty(I)\) nonzero. Put
+\[
+                    f(c+v)=-\Delta(v)\prod_{i=1}^3 a(v_i).
+                                                               \tag{C68}
+\]
+It matters that the Vandermonde uses the **local** coordinates.
+
+For the nonnegative primitive use the profile kernel of Wang v2
+§2.1, translating all coordinates of \(I\) together into the unit
+interval. The kernel and \(V\) are unchanged by this translation.
+Define \(\Psi\) by duality on smooth tests \(b\),
+\[
+ \int \Psi(v)b(v)\,dv
+    =\int_{p_1<p_2<p_3,\ p_i\in I}\Delta(p)\prod_i a(p_i)\, h_b(p)\,dp .
+\]
+This is a nonnegative measure supported in the cube of the closed
+convex hull of \(\operatorname{supp}a\), since all profile inputs
+lie between the extreme entries. Test with \(Vb\) and use (C3).
+Unfolding the alternant gives
+\(\int\Psi Vb=\int\Delta(v)\prod a(v_i)b(v)\,dv\), hence
+\(V\Psi=-\Delta\prod a\). The measure has a smooth density. Indeed if a compactly
+supported distribution has smooth derivative in a fixed nonzero
+direction, integrate that derivative along the direction from
+minus infinity to recover the distribution. Apply this successively
+to the three factors of \(V\). Thus \(\psi(c+v)=\Psi(v)\) is the
+required kind of mark and \(h_f=\psi\) on \(\Omega\).
+
+Write \(s=1/2+it\), \(A_g=\sum g(\lambda_n)n^{-s}\) and
+\[
+       F_i(z)=\sum_n n^{-s} a(\lambda_n-c_i)e^{iz(\lambda_n-c_i)}.
+\]
+These are entire functions of \(z\). Expanding the determinant gives
+\[
+ \left|\det[F_i^{(r)}(z)]_{1\le i\le3,\ 0\le r\le2}\right|
+                       = |P_f(t-z/L)|\qquad (z\in\mathbb R).    \tag{C69}
+\]
+Indeed each derivative supplies a power of \(i\) times a local
+coordinate, and the common shift contributes only an additional
+constant phase. It will suffice to bound the Gram matrix of
+the three rows at finitely many real arguments from below on a set
+of positive weighted measure.
+
+### A short diagonal with Möbius weights
+
+Here are details of the diagonal estimate used below. In each of two
+products take factors of the form
+\[
+       \sum_{n\ge1} w_i(\lambda_n)\gamma_i(n)n^{-s+i j_i/L},
+ \qquad
+       (\gamma_i,\sigma_i)=(1,1)\ \text{or}\ (\mu,-1).
+\]
+The \(w_i\) are fixed smooth compact functions, possibly nonzero
+at 0. Each product has sum of signs 3 and sum of upper support
+endpoints strictly below 1. Use primed indices for the second
+product. Multiply the first by the conjugate of the second, integrate
+with \(\Phi(t/T)\), and divide by \(T I_\Phi L^9\). At fixed real
+modulations the limit is
+\[
+ a_3\int \prod_i \widehat w_i(y_i)\prod_l\overline{\widehat w'_l(y'_l)}
+   \prod_{i,l}
+  \big(2+i(y_i-y'_l-j_i+j'_l)\big)^{-\sigma_i\sigma'_l}\,dy\,dy' .
+                                                               \tag{C70}
+\]
+Use the convention \(w(x)=\int\widehat w(y)e^{-(1+iy)x}dy\).
+Both products have length \(\le T^{1-\delta}\) for some \(\delta>0\).
+The off-diagonal saves arbitrary powers by smoothness of the window
+and the spacing of the logarithms. On the diagonal invert all the
+weights. The Euler product converges absolutely for fixed \(T\).
+The terms of first degree in \(1/p\) give the factors
+\(\zeta(1+(2+i(y_i-y'_l-j_i+j'_l))/L)^{\sigma_i\sigma'_l}\).
+After removing them the local factors are \(1+O(p^{-2})\) uniformly,
+by the divisor bound for a fixed number of factors at each prime
+power. In the limit each side has local generating series
+\((1-X)^{-3}\), giving precisely \(a_3\) for the residual product.
+
+The total exponent of the zeta factors is 9. Divide each zeta
+by \(L\) before taking its signed power. For real \(u\),
+\[
+ |\zeta(1+(2+iu)/L)|/L\ll1,\qquad
+ L/|\zeta(1+(2+iu)/L)|\ll (1+|u|)^2 .
+\]
+Use the Laurent expansion for \(|u|\le cL\) with small fixed \(c\),
+and the absolute series for zeta and its reciprocal elsewhere.
+This proves (C70) by Schwartz decay.
+
+We will separate the factors in (C70) into groups by their modulation.
+Write \(d_j,d'_j\) for the sums of signs in group \(j\) on the
+two sides. The factors between distinct groups are bounded together
+by a polynomial in the integration variables times
+\[
+                 \prod_{j\ne k}(1+|j-k|)^{-d_j d'_k}.          \tag{C71}
+\]
+Indeed one can first replace each base by \(2+i(k-j)\). The ratio
+in either direction is bounded by \(1+|y_i-y'_l|\) and tends to
+one at fixed integration variables as \(|j-k|\to\infty\).
+In particular groups having charge zero on both sides decouple
+as all distinct modulations separate. This argument concerns the
+limiting integral, with the height limit taken first.
+
+### Averaging the three rows
+
+Let \(a_i(u)=a(u-c_i)\). Call a row lower or upper according as
+\(c_i<1/2\) or \(c_i>1/2\). Put \(g_i(u)=a_i(u)\) for lower rows
+and \(g_i(u)=a_i(1-u)\) for upper rows. All \(g_i\) have support
+in \((0,\beta)\) for some \(\beta<1/2\). Take nonnegative real
+smooth compact \(b,m\) equal to one near zero and vanishing above
+\(\delta>0\), with \(2\beta+5\delta<1\). Put
+\[
+  B=A_b,\quad M_j=\sum_n\mu(n)m(\lambda_n)n^{-s+ij/L},\qquad
+  A_{g,j}=A_{g(u)e^{iju}} .
+\]
+Use the probability measure \(\nu_T\) proportional to
+\(\Phi(t/T)|B|^6dt\). Its normalizing mass divided by \(T I_\Phi L^9\)
+tends to \(C_b>0\) by (C70). Indeed each of the nine reciprocal
+linear factors there is a Laplace integral on the positive half-line.
+Inversion gives \(a_3\) times the integral over nonnegative three
+by three matrices of the product of \(b\) on the row and column
+sums. The integrand is one near the origin. Ratios involving \(B\)
+can be set to zero on its zero set.
+
+For a real short symbol \(g\) supported in \((0,\beta)\), put
+\(Y_g(j)=A_{g,j} M_j\). The expectation under \(\nu_T\) of
+\(Y_g(j)\overline{Y_h(j)}\) tends, as \(T\to\infty\) followed
+by \(j\to\infty\), to
+\[
+ {\cal I}(g,h)=\int_{x,y\ge0}
+       (g'(x)m(y)-g(x)m'(y))(h'(x)m(y)-h(x)m'(y))\,dx\,dy .     \tag{C72}
+\]
+In fact the pair with signs \(+,-\) at \(j\) separates from the
+three \(B\)'s by (C71), cancelling \(C_b\). For the remaining
+integral, with Laplace variables \(u,v\) on the first side
+and \(u',v'\) on the conjugated side, use
+\[
+ \frac{(u+v')(v+u')}{(u+u')(v+v')}
+   =1+\frac{(u-v)(u'-v')}{(u+u')(v+v')}.
+\]
+The constant term vanishes since \(g(0)=h(0)=0\), and two Laplace
+integrals give (C72). In particular \({\cal I}(g,g)>0\) for
+\(g\ne0\) by taking \(y\) near zero.
+
+The empirical averages over \(1\le j\le N\) of
+\(Y_g(j)\overline{Y_h(j)}\) converge to (C72) in mean square in
+the order \(T\to\infty\), then \(N\to\infty\). To see this,
+expand the square. For \(j,k,|j-k|\) all tending to infinity,
+the limiting joint moment factors by (C71) into the product of the
+two limits. All limiting moments are bounded, also for \(j=k\)
+where the merged group is still neutral. The pairs with any of
+these three distances bounded have vanishing proportion. All the
+diagonals used here satisfy \(3\delta+2(\beta+\delta)<1\).
+The same variance argument works with any scalar coefficients of
+modulus at most one multiplying the centered terms.
+
+We describe the reflection needed for an upper row. For any fixed
+smooth \(w\) compact in \((1/2,1)\), put \(w^*(u)=\overline{w(1-u)}\).
+With \(\xi(t)=\exp(i(t-t\log(t/(2\pi))+\pi/4))\) we have
+\[
+    \mathbb E_{\nu_T}\left|
+       \frac{A_w-\xi(t)\overline{A_{w^*}}}{B}\right|^2=o(1).
+                                                               \tag{C73}
+\]
+Here and below the small \(\delta\) is chosen for the indicated
+supports. For completeness, on a smooth dyad of length \(D\),
+Poisson in \(n\) gives phases \(2\pi kn-t\log n\). Only positive
+\(k\asymp T/D\) need be kept by integration by parts. The saddle
+\(n=t/(2\pi k)\) gives the summand
+\[
+ \xi(t) k^{-1/2+it}
+      w\left(1-\lambda_k+\log(t/(2\pi T))/L\right)
+\]
+with its dyad cutoff, and error \(O(\sqrt D\,T^{-3/2})\) per
+frequency. Indeed after scaling, the positive second derivative
+is comparable to \(T\) on the enlarged compact interval. Near the
+saddle the signed square root of twice the phase difference divided
+by \(T\) gives a smooth quadratic coordinate with bounded derivatives
+and inverse derivatives. The quadratic integral has relative scale
+\(T^{-1/2}\) and absolute error \(O(T^{-3/2})\) for a bounded smooth
+amplitude, by Fourier inversion and \(|e^{iu}-1|\le |u|\).
+Away from this neighborhood use integration by parts, also when
+the saddle is outside the support. The summed error saves a power.
+To remove the small shift of \(w\), write its difference as
+\(L^{-1}\int_0^{\log(t/(2\pi T))}w'(1-\lambda_k+r/L)\,dr\).
+Apply Cauchy–Schwarz on a fixed bounded \(r\)-interval. The short
+diagonal of \(B^2 A_{\overline{w'(1-\cdot+r/L)}}\) is \(O(T I_\Phi L^9)\)
+uniformly there by the proof of (C70), with support margins.
+This proves (C73).
+
+Consider the \(N\) rows indexed by \(j\) with three entries
+\(M_j F_i(j)\). For fixed \(N\) we may replace these in probability
+by
+\[
+   e^{-ijc_i}Y_{g_i}(j) \quad\text{or}\quad
+   \xi(t)e^{ij(1-c_i)}\overline{A_{g_i,j}}\,M_j               \tag{C74}
+\]
+for a lower or upper column, respectively. Indeed (C73) applies
+at each fixed \(j\) and \(B M_j\) is bounded in probability since
+\(B^4 M_j\) has a short diagonal of order \(O_j(T I_\Phi L^9)\).
+
+The Gram matrix of (C74) divided by \(N\) tends in mean square
+to the positive diagonal \(\operatorname{diag}{\cal I}(g_i,g_i)\).
+For two columns of the same type this follows from (C72) and
+disjointness of their supports. For opposite types the cross entry,
+up to conjugation and a common phase of modulus one, is an average
+with unit scalar coefficients of
+\[
+                       A_{g_i,j} A_{g_l,j}|M_j|^2 .
+\]
+In its absolute square, for \(j\ne k\), the charges at \(0,j,k\)
+are \((3,1,-1)\) on the first side and \((3,-1,1)\) on the second.
+Thus (C71) bounds the limiting integral by \(O((1+|j-k|)^{-2})\).
+The coincident terms are bounded by merging the groups. On either
+side the length exponent is at most \(2\beta+5\delta\). This
+proves the assertion including reflected rows such as in (C10).
+
+### From pairwise information to a cubic
+
+Fix \(N\) large so that with probability at least \(3/4\) for
+all large heights the Gram matrix for \(M_j F_i(j)\), divided
+by \(N\), dominates \(\lambda\,\mathrm{Id}\) for a fixed
+\(\lambda>0\). By the fixed-\(j\) bounds choose \(K\) so that
+\(\max_{1\le j\le N}|BM_j|\le K\) outside probability \(1/8\).
+Thus the three functions \(H_i(z)=F_i(z)/B\) have evaluation Gram
+matrix divided by \(N\) at least \(\lambda K^{-2}\mathrm{Id}\)
+on their common good set.
+
+These functions are bounded on \(|z|\le N+1\) by a fixed constant
+outside probability \(1/8\). Indeed their second moments are bounded
+on the disk of radius \(N+2\) by the diagonal for \(B^2 A_w\)
+on lower rows and (C73) on upper rows. The estimates are uniform
+on this disk since only fixed smooth seminorms enter. Integrate
+over the disk and apply the submean inequality and Markov's
+inequality. All choices of constants above can be made independently
+of the fixed window, since the limiting short diagonals are, and
+the onset of every estimate may depend on the window.
+
+On this family of bounded triples with the Gram lower bound,
+\[
+                \int_{-1}^1 |\det[H_i^{(r)}(z)]|^2\,dz
+\]
+has a positive infimum. Otherwise take a locally uniformly converging
+subsequence on the open disk of radius \(N+1\). Derivatives converge
+on compact subsets and the limiting functions are linearly independent
+by their evaluation Gram matrix. Their Wronskian cannot vanish
+identically. Indeed by row operations take distinct increasing
+orders of vanishing at zero. The first coefficient in the determinant
+is the product of the three leading coefficients times the nonzero
+Vandermonde of these orders. This contradicts zero integral.
+
+The good set has probability at least \(1/2\). Averaging the last
+display there, the factor \(|B|^6\) cancels. By (C69) we have
+\[
+  \int_{-1}^1\int\Phi(t/T)|P_f(t-z/L)|^2\,dt\,dz\gg T I_\Phi L^9 .
+\]
+Translating the window changes the integral by \(o(T I_\Phi L^9)\).
+Indeed its change is \(O_\Phi(1/(TL))\), and the unweighted
+integral of \(|P_f|^2\) on the padded interval is
+\(O_\nu(T^{3/2+\nu})\). For the latter, majorize the interval by
+a smooth window and sum its rapidly decreasing Fourier kernel in
+each row, using polynomial length at most \(T^{3/2}\) and squared
+coefficient sum \(O_\nu(T^\nu)\) by the divisor bound. This proves
+(C66) for arbitrary large \(T\).
+
+Finally the profile is supported in the deleted region of §1, so
+Wang v2 Lemma 2.1 and §5.3 give zero limiting pairing with each
+fixed old test. Since \(x+y<1\) with room, (C55) and Wang (3)
+give (C67), with its entire mean subtraction. \(\square\)
+
+### What remains of the sign question
+
+This excludes the middle-third deletion as the physical limiting
+tensor. It also excludes the [filtered shell example](SIXTH_ZETA_MOMENT_POSITIVITY.md#4-a-larger-deficit-with-genuine-remaining-moments).
+Every retained face in that representation has width at least \(1/3\), so
+both face restrictions of \(\psi\) vanish even before filtering.
+For the marks above, the [parity projection (F13)](SIXTH_ZETA_MOMENT_FOURIER_ENERGY.md#4-a-coherent-phase-and-a-relative-lower-bound)
+now has strictly positive lower energy against the central cubic
+on the squared windows used there.
+
+The sign in (C14) still concerns the specific weight \(F_+\).
+Even on \(f\otimes f\), (C67) does not give a nonnegative defect.
+For example \(F_1-(1-\alpha)F_{1/3}\), \(0<\alpha<1\), is a convex
+combination of the full and deleted tensors. It has strictly positive
+energy \(\alpha\int\psi^2\) in the normalization of (C66) for
+every such test, yet gives \(-(1-\alpha)7/6561\) in the comparison
+of §16. This illustrates the limit of qualitative positivity alone.
+The estimate of §17 leaves the other slopes in the actual pool,
+and the argument here does not bound the mixed product of this
+central cubic with \(\zeta^3\) at zero shift.
+
+## 19. Pooling every factorization of one integer
+
+One can also put the different choices of pairs on a single integer
+lattice. In this formula the symmetric component is an ordinary
+divisor sum. A comparison with (C60) is essential because the
+stationary phase calculation is for the **physical** term.
+
+**Proposition ProductPool.** For \(H=N^{1/3}\) put
+\[
+  W_\epsilon(N)=\sum_{AB=N}d_3(A)d_3(B)\chi_\epsilon(\lambda_A),
+ \qquad
+  U_{\epsilon,T}=
+   -\frac{2\pi}{\sqrt3\,a_3 T L^9 I_\Phi}
+   \sum_N\frac{W_\epsilon(N)}{H}\Phi(2\pi H/T)\sin(6\pi H).
+                                                               \tag{C75}
+\]
+For every admissible original marking, on the selected scales
+at fixed cutoff,
+\[
+ \frac{2\pi\Re\Sigma_{\psi_\epsilon}(0)}{a_3TL^7 I_\Phi}
+        = U_{\epsilon,T}-\int_\Omega\chi_\epsilon h_1^2+o(1).
+                                                               \tag{C76}
+\]
+Thus (C14) is equivalent to
+\(\liminf_{\epsilon\downarrow0}\liminf_n 9!\,U_{\epsilon,T}\ge20\)
+on each scale and window.
+
+**Proof.** By (C60), Wang (2)–(3) and trace preservation of the
+profile, the physical term is
+\(\Re\langle P_{\chi_\epsilon G_3},\zeta^3\rangle_T+o(1)\).
+Here \(G_3\) is the common product plateau and \(\chi_\epsilon\)
+is evaluated on the trace. Write
+\(\overline{\zeta^3}=e^{6i\theta(t)}\zeta^3\)
+and use Wang (1) on the last cube. For each product \(N\) the
+remaining integral before the factor \(N^{-1/2}\) is
+\[
+  \int\Phi(t/T)e^{i(6\theta(t)-t\log N)}\,dt
+   =2\pi\sqrt{H/3}\,\Phi(2\pi H/T)e^{-6\pi iH-i\pi/2}
+      +O_\Phi(T^{-1/2})
+\]
+when \(2\pi H/T\) belongs to a fixed compact subinterval of
+\((1,2)\) enclosing the window support in its interior. Indeed
+Stirling gives \(6\theta(t)=3t\log(t/(2\pi))-3t-3\pi/4+O(1/t)\)
+with the same error under scaled derivatives. The leading phase has
+saddle \(2\pi H\), second derivative \(3/(2\pi H)\) there and
+Gaussian phase \(+\pi/4\). Use the quadratic coordinate as in (C73).
+Outside the enlarged interval integration by parts saves arbitrary
+powers, enough for the finite plateau sums. On it all six plateau
+factors equal one since each integer is at most \(N\ll T^3\).
+The integrated error after summation is \(O(TL^5)\) since
+\(\sum_{N\ll T^3}d_6(N)\ll T^3 L^5\) by five harmonic sums.
+Taking real parts yields the negative sine in (C75).
+
+Reflection gives \(9!\int_{r<3/2}h_1^2=21\). The portion \(r<1\)
+contributes 1. In fact integration of \(\Delta^2\) on the positive
+octant against \(e^{-r}\) gives
+\(3!\det[(i+j)!]_{0\le i,j\le2}=24\) by determinant expansion.
+Pass to the ordered simplex by dividing by \(3!\,9!\) using
+homogeneity, and divide by four for \(h_1^2\).
+Dominated convergence now gives the threshold. \(\square\)
+
+Every permutation of the six integer factors preserves the sine
+exactly. Equivalently, on each tuple one may replace the cutoff
+by the average over the twenty choices of the first triple. The
+resulting weights are nonnegative, so different factorizations
+at fixed \(N\) cannot cancel a negative sine contribution. What is
+needed here is a **signed bias across products** at order \(TL^9\)
+with exactly the weight in (C75). Neither (C64) nor (C66) supplies
+that bias. The lower constant 42 and the matching upper bound
+remain open.

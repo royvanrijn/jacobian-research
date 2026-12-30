@@ -4,8 +4,8 @@
 Run with Python 3.12 from the repository root. No asymptotic estimate is tested.
 """
 from functools import cache
-from itertools import product
-from math import gcd, prod
+from itertools import permutations, product
+from math import factorial, gcd, prod
 
 
 @cache
@@ -247,6 +247,48 @@ def check_balanced_pairs():
     return count
 
 
+def check_slope_coordinates():
+    # Test (C65) also when the denominator of the slope shares primes with s.
+    count = 0
+    for p, q in product(range(1, 25), repeat=2):
+        g = gcd(p, q)
+        m, n = p // g, q // g
+        for a, b in product(range(1, 9), repeat=2):
+            t = b*p - a*q
+            if gcd(a, b) != 1 or t == 0:
+                continue
+            inv = pow(a, -1, b)
+            h, error = divmod(q + inv*t, b)
+            if error or gcd(h, t) != g or a*h - ((a*inv-1)//b)*t != p:
+                raise AssertionError(("slope coordinates", p, q, a, b))
+            ell, s = h // g, t // g
+            phase = s*pow(m, -1, n) + n*pow(ell, -1, abs(s)) - b
+            if phase % (n*s):
+                raise AssertionError(("slope phase", p, q, a, b))
+            count += 1
+    return count
+
+
+def check_middle_rows():
+    # (C69) after removing powers of i and the common exponential phase.
+    orders = list(permutations(range(3)))
+    signs = [prod(1 if i < j else -1 for i, j in
+                  ((p[0], p[1]), (p[0], p[2]), (p[1], p[2]))) for p in orders]
+    count = 0
+    for x, y, z in product(range(-4, 5), repeat=3):
+        det = sum(sign*prod(v**r for v, r in zip((x, y, z), p))
+                  for sign, p in zip(signs, orders))
+        if det != (y-x)*(z-x)*(z-y):
+            raise AssertionError(("translated determinant", x, y, z))
+        count += 1
+    # Integrate the expanded square on the ordered trace simplex, scaled by 9!.
+    mass = sum(a*b*prod(factorial(i+j) for i, j in zip(p, q))
+               for a, p in zip(signs, orders) for b, q in zip(signs, orders))
+    if mass != 4*factorial(3):
+        raise AssertionError(("trace below one", mass))
+    return count, mass // (4*factorial(3))
+
+
 if __name__ == "__main__":
     print("Eisenstein identities", check_divisors())
     projections, fibres = check_projection()
@@ -259,3 +301,7 @@ if __name__ == "__main__":
     print("Formal slot substitutions", check_slots())
     print("Unrestricted divisor multiplicities", check_unfolding())
     print("Balanced pairs", check_balanced_pairs())
+    print("Rational slope coordinates", check_slope_coordinates())
+    rows, mass = check_middle_rows()
+    print("Local determinants", rows)
+    print("Normalized mass below trace one", mass)
