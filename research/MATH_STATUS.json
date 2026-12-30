@@ -401170,7 +401170,7 @@
         "id": "JONES-FOUR-BRAID-PAPER-CALCULATIONS",
         "kind": "source",
         "title": "Exact calculations for the four-strand Burau manuscript",
-        "scope": "The integral lift, root-of-unity specializations, disk and spectral formulas, eleven-factor integral word, derivatives, Smith forms and dyadic coordinates including the Av to CBAv transition. Internal Python and SymPy replay of finite calculations only.",
+        "scope": "Integral lift, root-of-unity specializations and pure braid lifts, disk and spectral formulas, order-ten descent identities and reduction groups, triangle words and detection over 𝔽₁₆, eleven-factor integral word, derivatives, Smith forms and dyadic coordinates including the Av to CBAv transition. Internal Python and SymPy replay of finite calculations only.",
         "status": "proved",
         "topic": "meridional-rank",
         "origin": "internal",
@@ -401178,8 +401178,8 @@
         "sources": [
           {
             "path": "../unpublished/four-strand-burau/verify.py",
-            "sha256": "c4188d13d2a446e8e62b5a54cf9586d87c3878ed4b17d0c89743ea1f72e4818e",
-            "locator": "check_targets through check_dyadic_layers"
+            "sha256": "09b19836cdfc02a2261a3ebe4273247e9f99ff00374dab2f28c5e4107098b88b",
+            "locator": "check_targets through check_dyadic_layers, including check_order_ten, check_triangles and check_separation"
           }
         ]
       },
@@ -401200,8 +401200,8 @@
           },
           {
             "path": "../unpublished/four-strand-burau/main.tex",
-            "sha256": "24ae93b21b84c4a290d5f339091ca35fbde4596499ddffdc649a341310bf76a7",
-            "locator": "Section 5, folding kernel, local tests and leading coefficients"
+            "sha256": "4a4c34546f9ed8cd0bc808ac2bde558ecf8396af6b615e6ffcedc4c4e1cd5e42",
+            "locator": "Section 9, folding kernel, local tests and leading coefficients"
           }
         ]
       },
@@ -401222,8 +401222,8 @@
           },
           {
             "path": "../unpublished/four-strand-burau/main.tex",
-            "sha256": "24ae93b21b84c4a290d5f339091ca35fbde4596499ddffdc649a341310bf76a7",
-            "locator": "Section 5, folding kernel and local tests"
+            "sha256": "4a4c34546f9ed8cd0bc808ac2bde558ecf8396af6b615e6ffcedc4c4e1cd5e42",
+            "locator": "Section 9, folding kernel and local tests"
           }
         ]
       },
@@ -732143,7 +732143,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/four-strand-burau/main.tex",
-          "sha256": "24ae93b21b84c4a290d5f339091ca35fbde4596499ddffdc649a341310bf76a7",
+          "sha256": "4a4c34546f9ed8cd0bc808ac2bde558ecf8396af6b615e6ffcedc4c4e1cd5e42",
           "locator": "thm:index, Sections 2 through 4"
         },
         "dependency_coverage": "partial"
@@ -732160,8 +732160,89 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/four-strand-burau/main.tex",
-          "sha256": "24ae93b21b84c4a290d5f339091ca35fbde4596499ddffdc649a341310bf76a7",
-          "locator": "thm:approx, Sections 5, 8 and 9 with the two local propositions"
+          "sha256": "4a4c34546f9ed8cd0bc808ac2bde558ecf8396af6b615e6ffcedc4c4e1cd5e42",
+          "locator": "thm:approx, Sections 9, 12 and 13 with the two local propositions"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "PAPER-JONES-FOUR-BRAID-ORDER-TEN",
+        "premises": [
+          "JONES-FOUR-BRAID-PAPER-CALCULATIONS"
+        ],
+        "conclusion": "JONES-FOUR-BRAID-ORDER-TEN",
+        "status": "proved",
+        "proof": {
+          "path": "../unpublished/four-strand-burau/main.tex",
+          "sha256": "4a4c34546f9ed8cd0bc808ac2bde558ecf8396af6b615e6ffcedc4c4e1cd5e42",
+          "locator": "prop:ten, Section 5 with the integral lift in Section 2"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "PAPER-JONES-FOUR-BRAID-SALTER-PRODUCT",
+        "premises": [
+          "JONES-FOUR-BRAID-ORDER-TEN",
+          "JONES-FOUR-BRAID-SALTER",
+          "JONES-BURAU-SPECIALIZED-KERNEL",
+          "JONES-SALTER-TRIANGLES",
+          "JONES-FOUR-BRAID-PAPER-CALCULATIONS"
+        ],
+        "conclusion": "JONES-FOUR-BRAID-SALTER-PRODUCT",
+        "status": "proved",
+        "proof": {
+          "path": "../unpublished/four-strand-burau/main.tex",
+          "sha256": "4a4c34546f9ed8cd0bc808ac2bde558ecf8396af6b615e6ffcedc4c4e1cd5e42",
+          "locator": "thm:product, Sections 3 through 7 including the cyclic shift presentations"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "PAPER-JONES-FOUR-BRAID-PROFINITE-SEPARATION",
+        "premises": [
+          "JONES-FOUR-BRAID-SALTER-PRODUCT",
+          "JONES-FOUR-BRAID-FREE-APPROXIMATION",
+          "JONES-FOUR-BRAID-PAPER-CALCULATIONS"
+        ],
+        "conclusion": "JONES-FOUR-BRAID-PROFINITE-SEPARATION",
+        "status": "proved",
+        "proof": {
+          "path": "../unpublished/four-strand-burau/main.tex",
+          "sha256": "4a4c34546f9ed8cd0bc808ac2bde558ecf8396af6b615e6ffcedc4c4e1cd5e42",
+          "locator": "thm:closures, Section 8 using thm:product and thm:approx"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "PAPER-JONES-SALTER-LATTICES",
+        "premises": [
+          "JONES-SALTER-ORBIFOLDS",
+          "JONES-FOUR-BRAID-PAPER-CALCULATIONS"
+        ],
+        "conclusion": "JONES-SALTER-LATTICES",
+        "status": "proved",
+        "proof": {
+          "path": "../unpublished/four-strand-burau/main.tex",
+          "sha256": "4a4c34546f9ed8cd0bc808ac2bde558ecf8396af6b615e6ffcedc4c4e1cd5e42",
+          "locator": "prop:lattice, Section 14.1, the other embeddings and the collision kernel"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "PAPER-JONES-FOUR-BRAID-TWELVE-FACTORS",
+        "premises": [
+          "JONES-SALTER-LATTICES",
+          "JONES-SALTER-ORBIFOLDS",
+          "JONES-FOUR-BRAID-SALTER-PRODUCT",
+          "JONES-SALTER-TRIANGLES",
+          "JONES-FOUR-BRAID-PAPER-CALCULATIONS"
+        ],
+        "conclusion": "JONES-FOUR-BRAID-TWELVE-FACTORS",
+        "status": "proved",
+        "proof": {
+          "path": "../unpublished/four-strand-burau/main.tex",
+          "sha256": "4a4c34546f9ed8cd0bc808ac2bde558ecf8396af6b615e6ffcedc4c4e1cd5e42",
+          "locator": "thm:twelve, Sections 14.2 through 14.4 using the square and cyclic presentations in Sections 4, 6 and 7"
         },
         "dependency_coverage": "partial"
       },
@@ -965914,7 +965995,10 @@
               "role": "mathematical_input",
               "nodes": [
                 "JONES-BURAU-SPECIALIZED-KERNEL",
-                "JONES-FOUR-BRAID-SALTER"
+                "JONES-FOUR-BRAID-SALTER",
+                "JONES-SALTER-ORBIFOLDS",
+                "JONES-SALTER-LATTICES",
+                "JONES-FOUR-BRAID-TWELVE-FACTORS"
               ]
             },
             {
@@ -965956,9 +966040,11 @@
             {
               "path": "../unpublished/four-strand-burau/main.tex",
               "locator": "bibitem FK",
-              "role": "context",
+              "role": "mathematical_input",
               "nodes": [
-                "JONES-FOUR-BRAID-SALTER"
+                "JONES-SALTER-TRIANGLES",
+                "JONES-FOUR-BRAID-SALTER-PRODUCT",
+                "JONES-FOUR-BRAID-TWELVE-FACTORS"
               ]
             },
             {
@@ -965982,7 +966068,8 @@
           "citation": "William P. Thurston, Geometry & Topology Monographs 1 (1998), Theorem 0.2, §§4–5 and appendix entry 84.",
           "urls": [
             "https://arxiv.org/pdf/math/9801088#page=3",
-            "https://arxiv.org/pdf/math/9801088#page=39"
+            "https://arxiv.org/pdf/math/9801088#page=39",
+            "https://arxiv.org/abs/math/9801088"
           ],
           "local_sources": [],
           "identifiers": {},
@@ -966004,6 +966091,15 @@
                 "JONES-SALTER-ORBIFOLDS",
                 "JONES-SALTER-LATTICES"
               ]
+            },
+            {
+              "path": "../unpublished/four-strand-burau/main.tex",
+              "locator": "bibitem Th",
+              "role": "mathematical_input",
+              "nodes": [
+                "JONES-SALTER-ORBIFOLDS",
+                "JONES-SALTER-LATTICES"
+              ]
             }
           ],
           "verification": "source_read",
@@ -966015,7 +966111,8 @@
           "title_status": "source_title",
           "citation": "Kenji Koike, arXiv:math/0009200v1, Theorem 3.1 and §3, pp. 7–9.",
           "urls": [
-            "https://arxiv.org/pdf/math/0009200#page=7"
+            "https://arxiv.org/pdf/math/0009200#page=7",
+            "https://arxiv.org/abs/math/0009200"
           ],
           "local_sources": [],
           "identifiers": {},
@@ -966024,6 +966121,14 @@
             {
               "path": "jones-unknot/FOUR_BRAID_SALTER.md",
               "locator": "The exact integral image at ten, ordered monodromy and permutation quotient",
+              "role": "context",
+              "nodes": [
+                "JONES-FOUR-BRAID-ORDER-TEN"
+              ]
+            },
+            {
+              "path": "../unpublished/four-strand-burau/main.tex",
+              "locator": "bibitem Koi",
               "role": "context",
               "nodes": [
                 "JONES-FOUR-BRAID-ORDER-TEN"
@@ -1071672,37 +1071777,79 @@
             "COMB-UBC-UNIVERSAL",
             "ARITH-BUZZARD-CALEGARI-CLASSICAL",
             "JONES-FOUR-BRAID-SALTER",
-            "JONES-FOUR-BRAID-FREE-APPROXIMATION"
+            "JONES-FOUR-BRAID-FREE-APPROXIMATION",
+            "JONES-FOUR-BRAID-ORDER-TEN",
+            "JONES-FOUR-BRAID-SALTER-PRODUCT",
+            "JONES-FOUR-BRAID-PROFINITE-SEPARATION",
+            "JONES-SALTER-LATTICES",
+            "JONES-FOUR-BRAID-TWELVE-FACTORS"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
           "role": "documentation",
           "explanation": "Index of manuscripts in preparation with links to their current bundles.",
-          "sha256": "73e785df2e5317697039ff61080f42f33aaccb339c034451ffff7ebac77d2f88",
+          "sha256": "ddc25fca503112a3c339fc2cee2d645c3e4689e1dbaefedd1594a044038a926a",
           "unmapped_statements": []
         },
         {
           "path": "../unpublished/four-strand-burau/main.tex",
-          "sha256": "24ae93b21b84c4a290d5f339091ca35fbde4596499ddffdc649a341310bf76a7",
+          "sha256": "4a4c34546f9ed8cd0bc808ac2bde558ecf8396af6b615e6ffcedc4c4e1cd5e42",
           "role": "manuscript",
           "claims": [
             "JONES-FOUR-BRAID-SALTER",
-            "JONES-FOUR-BRAID-FREE-APPROXIMATION"
+            "JONES-FOUR-BRAID-FREE-APPROXIMATION",
+            "JONES-FOUR-BRAID-ORDER-TEN",
+            "JONES-FOUR-BRAID-SALTER-PRODUCT",
+            "JONES-FOUR-BRAID-PROFINITE-SEPARATION",
+            "JONES-SALTER-LATTICES",
+            "JONES-FOUR-BRAID-TWELVE-FACTORS"
           ],
           "dependencies": [
             "JONES-BURAU-SPECIALIZED-KERNEL",
             "JONES-FOUR-BRAID-PAPER-CALCULATIONS",
             "JONES-FOUR-BRAID-SMALL-ORDERS",
-            "JONES-FOUR-BRAID-LARGE-ORDERS"
+            "JONES-FOUR-BRAID-LARGE-ORDERS",
+            "JONES-SALTER-TRIANGLES",
+            "JONES-SALTER-ORBIFOLDS"
           ],
           "gaps": [],
-          "explanation": "The two main theorems, integral lift and centre, double cosets, finite congruences, integral jets and free approximants.",
+          "explanation": "Profinite and congruence closures, free approximants, infinite index, exact specialization at ten, the joint triangle image, virtual retractions and the twelve-factor quotient.",
           "statements": [
+            {
+              "locator": "thm:closures",
+              "kind": "theorem",
+              "line": 83,
+              "title": "thm:closures",
+              "nodes": [
+                "JONES-FOUR-BRAID-PROFINITE-SEPARATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "thm:approx",
+              "kind": "theorem",
+              "line": 112,
+              "title": "thm:approx",
+              "nodes": [
+                "JONES-FOUR-BRAID-FREE-APPROXIMATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "thm:product",
+              "kind": "theorem",
+              "line": 148,
+              "title": "thm:product",
+              "nodes": [
+                "JONES-FOUR-BRAID-SALTER-PRODUCT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
             {
               "locator": "thm:index",
               "kind": "theorem",
-              "line": 65,
+              "line": 435,
               "title": "thm:index",
               "nodes": [
                 "JONES-FOUR-BRAID-SALTER"
@@ -1071710,12 +1071857,32 @@
               "mapping_kind": "exact-statement"
             },
             {
-              "locator": "thm:approx",
-              "kind": "theorem",
-              "line": 84,
-              "title": "thm:approx",
+              "locator": "prop:ten",
+              "kind": "proposition",
+              "line": 599,
+              "title": "prop:ten",
               "nodes": [
-                "JONES-FOUR-BRAID-FREE-APPROXIMATION"
+                "JONES-FOUR-BRAID-ORDER-TEN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "thm:twelve",
+              "kind": "theorem",
+              "line": 1260,
+              "title": "thm:twelve",
+              "nodes": [
+                "JONES-FOUR-BRAID-TWELVE-FACTORS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "prop:lattice",
+              "kind": "proposition",
+              "line": 1266,
+              "title": "prop:lattice",
+              "nodes": [
+                "JONES-SALTER-LATTICES"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -1071833,42 +1072000,54 @@
         },
         {
           "path": "../unpublished/four-strand-burau/four-strand-burau.pdf",
-          "sha256": "fa717f9de7061dafdcdfd8ea52e2e692214b472263a00d79f38828c224614a3e",
+          "sha256": "9025a0e988c5f3936d04398028c4aa3bf2835172c6af1fa361f86c293a6783a5",
           "role": "manuscript",
           "claims": [
             "JONES-FOUR-BRAID-SALTER",
             "JONES-FOUR-BRAID-FREE-APPROXIMATION",
             "JONES-FOUR-BRAID-SMALL-ORDERS",
-            "JONES-FOUR-BRAID-LARGE-ORDERS"
+            "JONES-FOUR-BRAID-LARGE-ORDERS",
+            "JONES-FOUR-BRAID-ORDER-TEN",
+            "JONES-FOUR-BRAID-SALTER-PRODUCT",
+            "JONES-FOUR-BRAID-PROFINITE-SEPARATION",
+            "JONES-SALTER-LATTICES",
+            "JONES-FOUR-BRAID-TWELVE-FACTORS"
           ],
           "dependencies": [
             "JONES-FOUR-BRAID-PAPER-CALCULATIONS",
             "JONES-BURAU-SPECIALIZED-KERNEL",
-            "JONES-FINITE-REFLECTION-CLASSIFICATION"
+            "JONES-FINITE-REFLECTION-CLASSIFICATION",
+            "JONES-SALTER-TRIANGLES",
+            "JONES-SALTER-ORBIFOLDS"
           ],
           "gaps": [],
-          "explanation": "Typeset article with both local propositions, disk diagram and exact calculation tables.",
+          "explanation": "Typeset article with the closure comparison, local propositions, disk diagram, calculation tables and twelve-factor proof.",
           "statements": []
         },
         {
           "path": "../unpublished/four-strand-burau/verify.py",
-          "sha256": "c4188d13d2a446e8e62b5a54cf9586d87c3878ed4b17d0c89743ea1f72e4818e",
+          "sha256": "09b19836cdfc02a2261a3ebe4273247e9f99ff00374dab2f28c5e4107098b88b",
           "role": "evidence",
           "claims": [
             "JONES-FOUR-BRAID-PAPER-CALCULATIONS"
           ],
           "dependencies": [],
           "gaps": [],
-          "explanation": "Standalone exact matrix, quotient-ring, Smith and binary checks for the paper with negative controls.",
+          "explanation": "Standalone exact matrix, order-ten descent, permutation group, projective reduction, quotient-ring, Smith and binary checks for the paper with negative controls.",
           "statements": []
         },
         {
           "path": "../unpublished/four-strand-burau/README.md",
-          "sha256": "4f8c8293ce824e51f0a3b98329d844d554a1fd773597835ae79fed1421bd74f5",
+          "sha256": "bf247902fa35b1aa78d922b92bc2c40f4792bbb4a5c178b602e20565caef2812",
           "role": "documentation",
           "claims": [
             "JONES-FOUR-BRAID-SALTER",
-            "JONES-FOUR-BRAID-FREE-APPROXIMATION"
+            "JONES-FOUR-BRAID-FREE-APPROXIMATION",
+            "JONES-FOUR-BRAID-ORDER-TEN",
+            "JONES-FOUR-BRAID-SALTER-PRODUCT",
+            "JONES-FOUR-BRAID-PROFINITE-SEPARATION",
+            "JONES-SALTER-LATTICES",
+            "JONES-FOUR-BRAID-TWELVE-FACTORS"
           ],
           "dependencies": [],
           "gaps": [],
@@ -1071877,11 +1072056,16 @@
         },
         {
           "path": "../unpublished/four-strand-burau/metadata.json",
-          "sha256": "fa149079877e05fc453e9154ebd060ca3ac5eebdc6e6cd0e1e04ddd11e09589c",
+          "sha256": "dbef49d5b0752957aff523447ef008ea3d8e4cc6f971d43c9026094fec0a314a",
           "role": "documentation",
           "claims": [
             "JONES-FOUR-BRAID-SALTER",
-            "JONES-FOUR-BRAID-FREE-APPROXIMATION"
+            "JONES-FOUR-BRAID-FREE-APPROXIMATION",
+            "JONES-FOUR-BRAID-ORDER-TEN",
+            "JONES-FOUR-BRAID-SALTER-PRODUCT",
+            "JONES-FOUR-BRAID-PROFINITE-SEPARATION",
+            "JONES-SALTER-LATTICES",
+            "JONES-FOUR-BRAID-TWELVE-FACTORS"
           ],
           "dependencies": [],
           "gaps": [],

@@ -1,32 +1,32 @@
 {
-  "title": "Infinite index and congruence approximation for the four-strand Burau image",
+  "title": "The profinite and congruence closures of the four-strand Burau image",
   "author": {
     "name": "Roy van Rijn",
     "orcid": "0009-0000-2808-0645"
   },
-  "summary": "Both four-strand Burau images have infinite index modulo the centre. A free subgroup of rank four disjoint from the braid image there admits injective braid approximations on all words for each finite list of finite congruences and integral Taylor order.",
+  "summary": "An explicit free subgroup of rank four meets the profinite braid closure trivially and lies in the Laurent congruence closure. Two projective folds give a virtual retraction and finite separating quotients. The congruence kernel contains a free profinite group of rank four.",
   "status": "ready-for-review",
   "published": false,
   "catalogued_on": "2026-12-30",
   "source": "main.tex",
   "pdf": "four-strand-burau.pdf",
   "build": "SOURCE_DATE_EPOCH=1798588800 FORCE_SOURCE_DATE=1 latexmk -pdf -jobname=four-strand-burau -interaction=nonstopmode -halt-on-error main.tex",
-  "abstract": "The four-strand Burau image has infinite index in both of Salter's\nunitary targets modulo their centres. We construct a free subgroup of\nrank four that embeds in the central quotient and meets the braid\nimage there only in the identity. Nevertheless, for any finite list\nof finite quotients of the Laurent polynomial ring and any prescribed\nTaylor order at \\(t=1\\), an injective homomorphism into the braid\nimage agrees with the inclusion on every word in all these tests.\nWe detect nonmembership by comparing two projective three-strand\nrepresentations at roots of unity. The approximation uses the kernel\nof the fold from four strands to three and works with integral Taylor\ncoefficients. Neither result assumes faithfulness.",
+  "abstract": "In Salter's four-strand unitary targets we construct a free subgroup\nof rank four whose nonidentity elements can each be separated from\nall braid matrices by a finite group quotient. Every finite reduction\nof the Laurent entries, however, puts the whole subgroup inside the\nbraid image. One injective homomorphism into the braid image matches\nall words for any prescribed finite list of such reductions and any\nintegral Taylor order at \\(t=1\\). The free subgroup is a virtual\nretract. Its profinite closure meets the braid closure trivially,\nand the congruence kernel contains a closed free profinite group of\nrank four. We prove these assertions also modulo the centre.\nThe key is a pair of projective folds whose joint image is a fibre\nproduct of triangle groups. Further specializations and strand\ndeletions give a virtual surjection onto twelve copies of the free\ngroup of rank two.",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification": {
-    "scope": "Internal proof and source checks, isolated AI reading of the preceding PDF and technical review. Exact symbolic and integer calculations including the worked dyadic transition. Clean reproducible build and inspection of all 20 pages.",
+    "scope": "Internal proof and primary-source checks, two isolated PDF-only AI readings including the current edition, and source-aware technical review. Exact symbolic and integer calculations including order-ten descent, triangle words and detection over the field of sixteen elements. Reproducible clean build and inspection of all 28 pages.",
     "sha256": {
-      "main.tex": "24ae93b21b84c4a290d5f339091ca35fbde4596499ddffdc649a341310bf76a7",
+      "main.tex": "4a4c34546f9ed8cd0bc808ac2bde558ecf8396af6b615e6ffcedc4c4e1cd5e42",
       "exceptional.tex": "792ebdc1a30803388b0fdb6740dd6ee6abea9cadcef6e1387c068851fdaa68d4",
       "ordinary.tex": "036378a9a5cdece6600ab7c65e7eb694ac4794ff88398b0b9f7a761ee07840c5",
-      "verify.py": "c4188d13d2a446e8e62b5a54cf9586d87c3878ed4b17d0c89743ea1f72e4818e",
-      "four-strand-burau.pdf": "fa717f9de7061dafdcdfd8ea52e2e692214b472263a00d79f38828c224614a3e"
+      "verify.py": "09b19836cdfc02a2261a3ebe4273247e9f99ff00374dab2f28c5e4107098b88b",
+      "four-strand-burau.pdf": "9025a0e988c5f3936d04398028c4aa3bf2835172c6af1fa361f86c293a6783a5"
     },
-    "limits": "Dlugie’s kernel theorem and the classification stated by Brunat and Marin are external inputs. No independent replay, formal verification, external review, submission or deposit."
+    "limits": "External inputs include Dlugie, Funar and Kohno, Thurston and the classification stated by Brunat and Marin. No independent replay, formal verification, external review, submission or deposit."
   },
   "next_steps": [
-    "Obtain specialist review of the two folded specializations and the local lifting and independence proofs.",
+    "Obtain specialist review of the order-ten descent, projective folds and deletions, profinite section, and simultaneous approximation at small and large residue orders.",
     "Independently replay the finite inputs, then review the author disclosure and venue requirements before release."
   ]
 }

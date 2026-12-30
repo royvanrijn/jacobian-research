@@ -6,7 +6,7 @@ Drafts and standalone notes with their current review status.
 
 | Paper | Status |
 |---|---|
-| [Infinite index and congruence approximation for the four-strand Burau image](four-strand-burau/) | ready for review |
+| [The profinite and congruence closures of the four-strand Burau image](four-strand-burau/) | ready for review |
 | [The Buzzard–Calegari polygon and classical slopes at two](buzzard-calegari/) | ready for review |
 | [Prescribing Two-Primary Tate–Shafarevich Groups with One Varying Prime](prescribing-sha/) | ready for review |
 | [Universal Binary Codes in One Modular Form](universal-binary-codes/) | ready for review |

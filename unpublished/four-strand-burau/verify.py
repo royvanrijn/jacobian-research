@@ -29,6 +29,13 @@ def zero(expr):
     assert difference == 0, difference
 
 
+def vanishes(expr, modulus):
+    """Test zero at a cyclotomic specialization after checking the denominator."""
+    num, den = sp.fraction(sp.cancel(expr))
+    assert sp.gcd(den, modulus, t) == 1
+    return sp.rem(num, modulus, t) == 0
+
+
 def comm(g, h):
     return g * h * g.inv() * h.inv()
 
@@ -121,20 +128,15 @@ def check_reflection():
     equal(delta * S, t**2 * S * sp.diag(-1, Z))
     equal(U * S, S * sp.diag(1, E * Z * Y * Z * E))
 
-    for d in (10, 18):
-        # Check equality at t = -exp(2*pi*i/d) by cyclotomic division.
+    for d in (8, 10, 18):
         modulus = sp.cyclotomic_poly(d, -t)
-
-        def vanishes(expr):
-            num, den = sp.fraction(sp.cancel(expr))
-            assert sp.gcd(den, modulus, t) == 1
-            return sp.rem(num, modulus, t) == 0
-
-        assert vanishes((-t)**(d//2) + 1)
+        assert vanishes((-t)**(d//2) + 1, modulus)
         conjugator = T**(d//2) * delta
-        assert all(vanishes(z) for z in conjugator * f + t**2 * p)
-        assert all(vanishes(z) for z in conjugator * T * conjugator.inv() - U)
-    print("Integral reflection, W_0 at 1 and -1, and lifts at orders 10 and 18 passed")
+        assert all(vanishes(z, modulus) for z in conjugator * f + t**2 * p)
+        assert all(vanishes(z, modulus) for z in conjugator * T * conjugator.inv() - U)
+        lift = B**-14 * T**-35 * conjugator * T * conjugator.inv()
+        equal(lift.subs(t, 1), I)
+    print("Integral reflection, W_0 at 1 and -1, and pure lifts at orders 8, 10 and 18 passed")
 
 
 def check_disk():
@@ -142,6 +144,7 @@ def check_disk():
     pi = sp.Matrix([[1, 0, -1], [0, 1, 0]])
     for original, folded in ((A, a), (B, b), (C, a)):
         equal(pi * original.subs(t, -1), folded.subs(t, -1) * pi)
+    equal(pi.T * sp.Matrix([[0, -1], [1, 0]]) * pi, G.subs(t, -1))
     equal((a*b)**3, t**3 * sp.eye(2))
     equal((a*a*b)**2, t**3 * sp.eye(2))
 
@@ -165,6 +168,116 @@ def check_disk():
         assert d // gcd(48, d) == k and -48 % d == j
         zero(comm(b**j, L).trace() - 2 - (2-q**j-q**-j) * m2)
         print(f"Order {d}, rotation order {k}, disk and trace identities passed")
+
+
+def check_order_ten():
+    """Fourth reflection and descent in the integral lattice at t of order five."""
+    modulus = sp.cyclotomic_poly(5, t)
+
+    def same(left, right):
+        assert all(vanishes(z, modulus) for z in left - right)
+
+    # Replace both inverses by integral representatives before reducing mod 5.
+    h = 1+t+t**2+t**3
+    assert vanishes(h+t**4, modulus) and vanishes(-t*h-1, modulus)
+    assert vanishes((1+t)*(-t-t**3)-1, modulus)
+    d4 = t * sp.Matrix([1, 1+t, 1+t+t**2])
+    w = d4 - (t+t**3) * I[:, 2]
+    basis = sp.Matrix.hstack(I[:, 0], I[:, 2], w)
+    assert vanishes(h*basis.det() - (1+t), modulus)
+    phi = -c
+    form = G / (1+t)
+    same(form * d4, -I[:, 2] / (1+t))
+    same(star(d4) * form * d4, sp.eye(1))
+    same(star(basis) * form * basis, sp.diag(1, 1, -phi))
+
+    D = (I - d4 * star(d4) * G).applyfunc(sp.cancel)
+    same(star(D) * form * D, form)
+    same(A * D, D * A)
+    same(B * D, D * B)
+    same(C * D * C, D * C * D)
+    same(D**2, t**2 * (A * B)**3)
+    same(delta * A, C * delta)
+    same(delta * C, A * delta)
+    last = 1 + phi*(1+t)
+    same((basis.inv() * D * basis)[2, :], sp.Matrix([[0, t, last]]))
+    assert vanishes(last * last.subs(t, 1/t) - phi**2, modulus)
+    cosine_sq = (2+phi)/4
+    assert vanishes(phi*cosine_sq - 1 - 3*(phi-1)/4, modulus)
+    assert vanishes(2*phi**2*cosine_sq - (phi+sp.Rational(1, 2))**2 - sp.Rational(1, 4), modulus)
+
+    # Enumerate both images at the prime (1-t) and exclude the scalar -I.
+    def image(generators):
+        reduced = [m.subs(t, 1) % 5 for m in generators]
+        seen = {tuple(I)}
+        todo = [I]
+        while todo:
+            u = todo.pop()
+            for generator in reduced:
+                v = u * generator % 5
+                if tuple(v) not in seen:
+                    seen.add(tuple(v))
+                    todo.append(v)
+        return seen
+
+    small = image((A, B, C))
+    large = image((A, B, C, D))
+    assert len(small) == 24 and len(large) == 120
+    assert tuple(D.subs(t, 1) % 5) in large - small
+    assert tuple(-I % 5) not in large
+    print("Order-ten reflection, descent and mod-five images of sizes 24 and 120 passed")
+
+
+def check_triangles():
+    a, b = A[:2, :2], B[:2, :2]
+    X, Y = a**2, b**2
+    L = a * b**4 * a * b**-4
+    equal(a * Y * a.inv(), t**3 * Y.inv() * X.inv())
+    equal(b * X * b.inv(), t**3 * X.inv() * Y.inv())
+    equal(L, t**6 * Y.inv() * X.inv() * Y**-3)
+    equal(X * (a.inv() * Y * a) * Y, t**3 * sp.eye(2))
+    for d, j in ((8, 8), (10, 5), (18, 3)):
+        modulus = sp.cyclotomic_poly(d, -t)
+
+        def scalar(m):
+            return all(vanishes(z, modulus) for z in (m[0, 1], m[1, 0], m[0, 0]-m[1, 1]))
+
+        assert all(vanishes(z, modulus) for z in A**d - I)
+        assert all(vanishes(z, modulus) for z in (A * B)**(3*j) - I)
+        assert vanishes(t**4+1, modulus) == (d == 8)
+        assert all(scalar(m**(d//2)) for m in (X, Y, X * Y))
+        # Deleting a strand inside the three-strand twist fails at order 18.
+        assert scalar(a**(2*j)) == (d in (8, 10))
+    print("Triangle relations, folded word for L and deleted twist tests passed")
+
+
+def check_separation():
+    modulus = sp.cyclotomic_poly(5, t)
+    assert sp.Poly(modulus, t, modulus=2).is_irreducible
+    parameter = multiplication_by_t(modulus)
+    a, b = (evaluate(m[:2, :2], parameter) for m in (A, B))
+    X, Y = a**2, b**2
+    P = b**-48
+    L = a * b**4 * a * b**-4
+    Q = L * P * L.inv()
+    assert P == Y and Q == Y.inv() * X**4 * Y * X**-4 * Y
+
+    # Modulo two the 4-by-4 blocks represent elements of F_16.
+    def scalar_mod_two(m):
+        reduced = m % 2
+        return (reduced[:4, 4:].is_zero_matrix and reduced[4:, :4].is_zero_matrix
+                and reduced[:4, :4] == reduced[4:, 4:])
+
+    # The central twist survives linearly, but must be invisible projectively.
+    twist = (a * b)**3
+    assert twist % 2 != sp.eye(8) and scalar_mod_two(twist)
+    h = [P**i * Q * P**(-i-1) for i in range(5)]
+    assert sp.prod(h) == sp.eye(8)
+    for i in range(4):
+        beta = b**(-48*i) * comm(P, L) * b**(48*i)
+        assert beta == h[i].inv()
+        assert not scalar_mod_two(beta)
+    print("Cyclic generators and projective detection of all four D_j over F_16 passed")
 
 
 def check_spectra():
@@ -503,6 +616,9 @@ if __name__ == "__main__":
     check_targets()
     check_reflection()
     check_disk()
+    check_order_ten()
+    check_triangles()
+    check_separation()
     check_spectra()
     check_order_three()
     check_witness()
