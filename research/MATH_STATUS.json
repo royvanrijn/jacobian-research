@@ -201678,7 +201678,7 @@
           "sources": [
             {
               "path": "combinatorics/KEMPE_FIVE.md",
-              "sha256": "8f331482b657d20092ac57986c8977bbab2900fa69a4bc4f9a907a6b5ae33126",
+              "sha256": "e522ce01e096c7049361bc1eb56c5a6cc623adf1b38d27e55d479f25a08845f5",
               "locator": "Theorem (A local degree condition)."
             }
           ]
@@ -201704,7 +201704,7 @@
           "sources": [
             {
               "path": "combinatorics/KEMPE_FIVE.md",
-              "sha256": "8f331482b657d20092ac57986c8977bbab2900fa69a4bc4f9a907a6b5ae33126",
+              "sha256": "e522ce01e096c7049361bc1eb56c5a6cc623adf1b38d27e55d479f25a08845f5",
               "locator": "Theorem (Seven boundary edges)."
             }
           ]
@@ -201730,7 +201730,7 @@
           "sources": [
             {
               "path": "combinatorics/KEMPE_FIVE.md",
-              "sha256": "8f331482b657d20092ac57986c8977bbab2900fa69a4bc4f9a907a6b5ae33126",
+              "sha256": "e522ce01e096c7049361bc1eb56c5a6cc623adf1b38d27e55d479f25a08845f5",
               "locator": "Proposition (A missed repair)."
             }
           ]
@@ -201756,14 +201756,14 @@
           "sources": [
             {
               "path": "combinatorics/KEMPE_FIVE.md",
-              "sha256": "8f331482b657d20092ac57986c8977bbab2900fa69a4bc4f9a907a6b5ae33126",
+              "sha256": "e522ce01e096c7049361bc1eb56c5a6cc623adf1b38d27e55d479f25a08845f5",
               "locator": "Proposition (Different targets)."
             }
           ]
         },
         {
           "checker": "combinatorics/replay/check_kempe_five.cpp",
-          "artifact_hash": "sha256:bd2638100825514ef236b292516b1eb6de899826f473dfbdab07051714ea5ba1",
+          "artifact_hash": "sha256:4567bc0480c24373be6b35e9739e2cccfb24325f8312cd4210bb646638c8349b",
           "independent_replay": false,
           "formal_verification": false,
           "external_review": false,
@@ -201782,8 +201782,141 @@
           "sources": [
             {
               "path": "combinatorics/KEMPE_FIVE.md",
-              "sha256": "8f331482b657d20092ac57986c8977bbab2900fa69a4bc4f9a907a6b5ae33126",
+              "sha256": "e522ce01e096c7049361bc1eb56c5a6cc623adf1b38d27e55d479f25a08845f5",
               "locator": "Proposition (Census through order 24)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/KEMPE_COMPATIBILITY.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-KEMPE-PAIRINGS",
+          "title": "The three noncrossing pairings can be prescribed independently",
+          "scope": "For n at least five one triangulated disk with induced n-cycle boundary and O(n^4) vertices realizes every proper boundary word and every triple of individually noncrossing pairings of its binary transitions. Gluing to any disk satisfying the stated interior degree and short-cycle conditions gives an internally six-connected sphere.",
+          "proof_type": "written",
+          "verification_note": "Written proof using primal paths, two path parities and a uniform two-ring filling. No assertion about extension counts.",
+          "sources": [
+            {
+              "path": "combinatorics/KEMPE_COMPATIBILITY.md",
+              "sha256": "cd099bfd0dbb04ab9378c6981ddca0031b209ca28831df1ec4bd7c0917cdfc04",
+              "locator": "Theorem (Independent pairings)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/KEMPE_COMPATIBILITY.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-KEMPE-RESPONSE",
+          "title": "The response to one chosen nonempty switch is arbitrary",
+          "scope": "In addition to three prescribed initial pairings, prescribe any nonempty subset of paths for one fixed projection and arbitrary noncrossing pairings for the other two on the switched word. A disk realizes both states with the internal six-connectivity gluing guarantee. It may depend on the chosen switch and response.",
+          "proof_type": "written",
+          "verification_note": "Written proof synchronizing two trivalent networks along the selected paths. Simultaneous responses for several switches are outside the claim.",
+          "sources": [
+            {
+              "path": "combinatorics/KEMPE_COMPATIBILITY.md",
+              "sha256": "cd099bfd0dbb04ab9378c6981ddca0031b209ca28831df1ec4bd7c0917cdfc04",
+              "locator": "Theorem (One prescribed switch)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_kempe_compatibility.py",
+          "artifact_hash": "sha256:6df3b09ab59367ff38d0d55ed9f59493ec48f8182fc68341d8ffab22fc23d543",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/KEMPE_COMPATIBILITY.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_kempe_compatibility.py",
+            "combinatorics/replay/check_kempe_five.py"
+          ],
+          "id": "COMB-FIVE-THIRD",
+          "title": "Restrictions from the third pairing and the next ring",
+          "scope": "At neighbour degree sum 27 a failure of the restricted degree-five conjecture requires one of five specified triples. Every second-ring vertex then has at least two neighbours outside that ring, and the seven second-ring degrees sum to at least 44.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Written short-cycle reduction with internal CPython 3.12.3 checks through third-ring length ten.",
+          "sources": [
+            {
+              "path": "combinatorics/KEMPE_COMPATIBILITY.md",
+              "sha256": "cd099bfd0dbb04ab9378c6981ddca0031b209ca28831df1ec4bd7c0917cdfc04",
+              "locator": "Theorem (Further necessary conditions)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_kempe_compatibility.py",
+          "artifact_hash": "sha256:6df3b09ab59367ff38d0d55ed9f59493ec48f8182fc68341d8ffab22fc23d543",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/KEMPE_COMPATIBILITY.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_kempe_compatibility.py",
+            "combinatorics/replay/check_kempe_five.py"
+          ],
+          "id": "COMB-FIVE-THIRTEEN",
+          "title": "One sphere carries all thirteen candidate triples",
+          "scope": "One internally six-connected 24-vertex sphere realizes the thirteen possible sum-pairing choices on the five earlier degree-sum 27 rows, with both starts initially failing. One full colouring supplies repairs through both marks for all 26 indexed cases.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal CPython 3.12.3 replay checks the sphere and the thirteen colourings, triples and projected cuts.",
+          "sources": [
+            {
+              "path": "combinatorics/KEMPE_COMPATIBILITY.md",
+              "sha256": "cd099bfd0dbb04ab9378c6981ddca0031b209ca28831df1ec4bd7c0917cdfc04",
+              "locator": "Proposition (Thirteen triples on one sphere)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_kempe_shared.py",
+          "artifact_hash": "sha256:b7af8a0dde1ef6a9cdd1589d1c352f2212165913d0634f5f7e53d509ff47586d",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/KEMPE_COMPATIBILITY.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_kempe_shared.py",
+            "combinatorics/replay/check_kempe_five.cpp",
+            "combinatorics/replay/check_kempe_parity.py",
+            "combinatorics/replay/check_kempe_cuts.py",
+            "combinatorics/replay/check_kempe_span.py",
+            "combinatorics/replay/check_kempe_five.py"
+          ],
+          "id": "COMB-FIVE-SHARED",
+          "title": "A second bit shared on the exterior in every sampled repair problem",
+          "scope": "Each of 8061532 failing inputs in the earlier sample through order 24 admits a repair through at least one mark sharing a second bit off the centre and first ring. On 217 starts from eight trapped classes a repair through both marks shares a bit off just the centre and one marked neighbour. A 17-vertex example excludes this smaller deletion for both starts even allowing any one neighbour and either mark.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal CPython 3.12.3 replay of the small obstruction and trapped classes plus GCC and G++ 13.3.0 replay of plantri 5.8 sample. No universal repair inference.",
+          "sources": [
+            {
+              "path": "combinatorics/KEMPE_COMPATIBILITY.md",
+              "sha256": "cd099bfd0dbb04ab9378c6981ddca0031b209ca28831df1ec4bd7c0917cdfc04",
+              "locator": "Proposition (Shared exterior bit)."
             }
           ]
         },
@@ -202295,7 +202428,7 @@
         "The two deterministic prime constructions at 431 attain limiting rate log₂(4/3)/2. Classical density suffices for termination. Polynomial prime sizes use the 31/32 zero-free region and quantitative Chebotarev. Both selection algorithms take exponential time.",
         "At a degree-five deletion a class can be chosen by the configuration proof. A prescribed trapped class can lose every first bit in its span, even at minimum degree five.",
         "One ternary column gives T_L(N) ≥ c√N (9/5)^(N/4) for large N. Additive inner codes over nine symbols cannot beat (25/81)^n through length 115 or at any length with ternary codimension at most 106. The strict linear rate question remains open here.",
-        "Contraction leaves at most two odd cycles joined by a marked matching edge. One exchange works on the eight trapped classes and their indicated continuations. It fails in general, even without separating triangles. Disjoint exchanges can cost arbitrarily many cycles when two successive exchanges suffice. At degree five, a local degree condition and a construction with boundary length at most seven give repairs. The general question after small separator reductions remains open.",
+        "Contraction leaves at most two odd cycles joined by a marked matching edge. One exchange works on the eight trapped classes and their indicated continuations. It fails in general, even without separating triangles. Disjoint exchanges can cost arbitrarily many cycles when two successive exchanges suffice. At degree five, a local degree condition and a construction with boundary length at most seven give repairs. All three exterior pairings can be prescribed independently even with internal six-connectivity. The one-of-four question remains open.",
         "The repair polynomial counts disjoint alternating cycles. Its least exponent is unbounded even at minimum degree five without separating triangles. The examples still have separating quadrilaterals. They do not bound the number of successive exchanges using intermediate matchings.",
         "A strict projective witness requires rank at least seven and nullity at least nine. At length sixteen only rank seven remains. The two-basis minima at ranks seven and eight are 85291 and 390625. Sparse rows or columns, point gluing and the specified complete Tetra couplings give no strict gain at any length."
       ]
@@ -528194,12 +528327,17 @@
           },
           {
             "path": "combinatorics/KEMPE_FIVE.md",
-            "sha256": "8f331482b657d20092ac57986c8977bbab2900fa69a4bc4f9a907a6b5ae33126",
+            "sha256": "e522ce01e096c7049361bc1eb56c5a6cc623adf1b38d27e55d479f25a08845f5",
+            "locator": "Replay and remaining question"
+          },
+          {
+            "path": "combinatorics/KEMPE_COMPATIBILITY.md",
+            "sha256": "cd099bfd0dbb04ab9378c6981ddca0031b209ca28831df1ec4bd7c0917cdfc04",
             "locator": "Replay and remaining question"
           }
         ],
-        "next_action": "For prescribed starts, exploit compatibility of the exterior pairings on the five residual words at degree sum 27 and handle longer rings. For induction one may choose the repeated pair, but must still handle unbounded boundaries and degree sums at least 28.",
-        "assessment": "COMB-FIVE-LOCAL and COMB-FIVE-SEVEN give sufficient conditions of unbounded order. COMB-FIVE-CENSUS finds no failure through order 24. COMB-FIVE-MISSED shows the sufficient conditions do not cover every internally six-connected triangulation. COMB-FIVE-TARGETS shows that a common target may require using either the same or different projections. The general one-of-four question remains open."
+        "next_action": "Study responses to multiple switches of the same starting colouring on one exterior. A sufficient condition is a repair sharing a second bit off the centre and first ring. For degree sum 27 the five surviving triples require second-ring degree sum at least 44. Choosing the repeated pair in the induction still leaves degree sums at least 28.",
+        "assessment": "COMB-FIVE-LOCAL, COMB-FIVE-SEVEN and COMB-FIVE-THIRD give sufficient conditions of unbounded order. COMB-KEMPE-PAIRINGS and COMB-KEMPE-RESPONSE preclude eliminating a triple or one response just by compatibility with internal six-connectivity. COMB-FIVE-SHARED gives a stronger finite test through order 24. No general proof or counterexample here."
       },
       {
         "id": "GAP-COMB-PAIRING-STRICT",
@@ -528721,7 +528859,7 @@
       {
         "id": "SRC-COMB-KEMPE-CENSUS",
         "title": "Testing all four-rim-colour starts in the plantri sample",
-        "scope": "Filter 5-connected triangulations in ASCII format, enumerate proper deletion and full colourings up to palette symmetry and require three different cut witnesses per failing bit and one common target for each double failure.",
+        "scope": "Filter 5-connected triangulations in ASCII format, enumerate proper deletion and full colourings up to palette symmetry and require three different cut witnesses and a shared exterior bit witness per failing bit, and one common target for each double failure.",
         "topic": "combinatorics",
         "kind": "source",
         "status": "proved",
@@ -528730,13 +528868,74 @@
         "sources": [
           {
             "path": "combinatorics/replay/check_kempe_five.cpp",
-            "sha256": "bd2638100825514ef236b292516b1eb6de899826f473dfbdab07051714ea5ba1",
+            "sha256": "4567bc0480c24373be6b35e9739e2cccfb24325f8312cd4210bb646638c8349b",
             "locator": "C++20 checker"
           },
           {
             "path": "combinatorics/KEMPE_FIVE.md",
-            "sha256": "8f331482b657d20092ac57986c8977bbab2900fa69a4bc4f9a907a6b5ae33126",
+            "sha256": "e522ce01e096c7049361bc1eb56c5a6cc623adf1b38d27e55d479f25a08845f5",
             "locator": "Replay and remaining question"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-COMB-KEMPE-COMPATIBILITY",
+        "title": "Three exterior pairings and the third ring at degree five",
+        "scope": "Check the third-pairing test, 33 single-neighbour choices, 25340 third-ring inputs and thirteen explicit triples with repairs on a common sphere.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_kempe_compatibility.py",
+            "sha256": "6df3b09ab59367ff38d0d55ed9f59493ec48f8182fc68341d8ffab22fc23d543",
+            "locator": "Python 3 checker"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_five.py",
+            "sha256": "e0aefe65528240fd53da4c436f54281c643eb0070f45d643eb9b0163a0d61d58",
+            "locator": "Python 3 checker"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-COMB-KEMPE-SHARED",
+        "title": "Common second bits on enlarged exteriors",
+        "scope": "Check repairs for all admissible failing first bits from the eight trapped classes on deleting one extra marked neighbour, and enumerate all targets for the 17-vertex obstruction.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_kempe_shared.py",
+            "sha256": "b7af8a0dde1ef6a9cdd1589d1c352f2212165913d0634f5f7e53d509ff47586d",
+            "locator": "Python 3 checker"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_parity.py",
+            "sha256": "cc5d51c6e2fa375606129c259b1dcb9931e8c08b64a7c36d79b213fd13952ea4",
+            "locator": "Python 3 checker"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_cuts.py",
+            "sha256": "ad7dd5cf45cc2d34e2159ea5f4c453290ddd0bb9ec401c5e7fa0a691ef83c8b6",
+            "locator": "Python 3 checker"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_span.py",
+            "sha256": "21dcf3d614f7200fd2ebc13fada8d4277db5a8b581be6acb47f7cf9d67f12f66",
+            "locator": "Python 3 checker"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_five.py",
+            "sha256": "e0aefe65528240fd53da4c436f54281c643eb0070f45d643eb9b0163a0d61d58",
+            "locator": "Python 3 checker"
           }
         ],
         "evidence_type": "exact_certificate"
@@ -846656,7 +846855,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_FIVE.md",
-          "sha256": "8f331482b657d20092ac57986c8977bbab2900fa69a4bc4f9a907a6b5ae33126",
+          "sha256": "e522ce01e096c7049361bc1eb56c5a6cc623adf1b38d27e55d479f25a08845f5",
           "locator": "Theorem (A local degree condition)."
         }
       },
@@ -846672,7 +846871,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_FIVE.md",
-          "sha256": "8f331482b657d20092ac57986c8977bbab2900fa69a4bc4f9a907a6b5ae33126",
+          "sha256": "e522ce01e096c7049361bc1eb56c5a6cc623adf1b38d27e55d479f25a08845f5",
           "locator": "Theorem (Seven boundary edges)."
         }
       },
@@ -846688,7 +846887,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_FIVE.md",
-          "sha256": "8f331482b657d20092ac57986c8977bbab2900fa69a4bc4f9a907a6b5ae33126",
+          "sha256": "e522ce01e096c7049361bc1eb56c5a6cc623adf1b38d27e55d479f25a08845f5",
           "locator": "Proposition (A missed repair)."
         }
       },
@@ -846703,7 +846902,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_FIVE.md",
-          "sha256": "8f331482b657d20092ac57986c8977bbab2900fa69a4bc4f9a907a6b5ae33126",
+          "sha256": "e522ce01e096c7049361bc1eb56c5a6cc623adf1b38d27e55d479f25a08845f5",
           "locator": "Proposition (Different targets)."
         }
       },
@@ -846718,8 +846917,90 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_FIVE.md",
-          "sha256": "8f331482b657d20092ac57986c8977bbab2900fa69a4bc4f9a907a6b5ae33126",
+          "sha256": "e522ce01e096c7049361bc1eb56c5a6cc623adf1b38d27e55d479f25a08845f5",
           "locator": "Proposition (Census through order 24)."
+        }
+      },
+      {
+        "id": "RULE-COMB-KEMPE-PAIRINGS",
+        "premises": [
+          "COMB-KEMPE-INTERVALS"
+        ],
+        "conclusion": "COMB-KEMPE-PAIRINGS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/KEMPE_COMPATIBILITY.md",
+          "sha256": "cd099bfd0dbb04ab9378c6981ddca0031b209ca28831df1ec4bd7c0917cdfc04",
+          "locator": "Theorem (Independent pairings)."
+        }
+      },
+      {
+        "id": "RULE-COMB-KEMPE-RESPONSE",
+        "premises": [
+          "COMB-KEMPE-PAIRINGS",
+          "COMB-KEMPE-INTERVALS"
+        ],
+        "conclusion": "COMB-KEMPE-RESPONSE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/KEMPE_COMPATIBILITY.md",
+          "sha256": "cd099bfd0dbb04ab9378c6981ddca0031b209ca28831df1ec4bd7c0917cdfc04",
+          "locator": "Theorem (One prescribed switch)."
+        }
+      },
+      {
+        "id": "RULE-COMB-FIVE-THIRD",
+        "premises": [
+          "COMB-FIVE-LOCAL",
+          "SRC-COMB-PARITY-DUAL",
+          "SRC-COMB-KEMPE-COMPATIBILITY",
+          "SRC-COMB-KEMPE-FIVE"
+        ],
+        "conclusion": "COMB-FIVE-THIRD",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/KEMPE_COMPATIBILITY.md",
+          "sha256": "cd099bfd0dbb04ab9378c6981ddca0031b209ca28831df1ec4bd7c0917cdfc04",
+          "locator": "Theorem (Further necessary conditions)."
+        }
+      },
+      {
+        "id": "RULE-COMB-FIVE-THIRTEEN",
+        "premises": [
+          "COMB-FIVE-THIRD",
+          "COMB-KEMPE-PAIRINGS",
+          "SRC-COMB-KEMPE-COMPATIBILITY",
+          "SRC-COMB-PARITY-DUAL"
+        ],
+        "conclusion": "COMB-FIVE-THIRTEEN",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/KEMPE_COMPATIBILITY.md",
+          "sha256": "cd099bfd0dbb04ab9378c6981ddca0031b209ca28831df1ec4bd7c0917cdfc04",
+          "locator": "Proposition (Thirteen triples on one sphere)."
+        }
+      },
+      {
+        "id": "RULE-COMB-FIVE-SHARED",
+        "premises": [
+          "SRC-COMB-PARITY-DUAL",
+          "SRC-COMB-KEMPE-COMMON-CUT",
+          "COMB-FIVE-CENSUS",
+          "COMB-PARITY-REPAIR",
+          "SRC-COMB-KEMPE-CENSUS",
+          "SRC-COMB-KEMPE-SHARED"
+        ],
+        "conclusion": "COMB-FIVE-SHARED",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/KEMPE_COMPATIBILITY.md",
+          "sha256": "cd099bfd0dbb04ab9378c6981ddca0031b209ca28831df1ec4bd7c0917cdfc04",
+          "locator": "Proposition (Shared exterior bit)."
         }
       },
       {
@@ -1022789,6 +1023070,31 @@
           ],
           "verification": "source_read",
           "verification_basis": "Read the generator description, 5-connected triangulation option and ASCII format. The numerical claim is restricted to the generated inputs. The checker filters pentagons and tests the cuts."
+        },
+        {
+          "id": "REF-COMB-KEMPE-CONES",
+          "title": "Coloring count cones of planar graphs",
+          "title_status": "source_title",
+          "citation": "Zdeněk Dvořák and Bernard Lidický, arXiv:1907.04066v2, §1.2, Observation 4 and Theorem 5.",
+          "identifiers": {},
+          "urls": [
+            "https://arxiv.org/pdf/1907.04066#page=4"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "combinatorics/KEMPE_COMPATIBILITY.md",
+              "locator": "Pairings and their boundary partitions",
+              "role": "context",
+              "nodes": [
+                "COMB-KEMPE-PAIRINGS",
+                "COMB-KEMPE-RESPONSE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the signed signature definition and compatibility, the switching bijection and the cone statement. The joint realization with a prescribed switch is proved locally."
         },
         {
           "id": "REF-COMB-KEMPE-DIAMOND",
@@ -1431572,19 +1431878,19 @@
         },
         {
           "path": "combinatorics/replay/check_kempe_five.cpp",
-          "sha256": "bd2638100825514ef236b292516b1eb6de899826f473dfbdab07051714ea5ba1",
+          "sha256": "4567bc0480c24373be6b35e9739e2cccfb24325f8312cd4210bb646638c8349b",
           "role": "evidence",
           "claims": [],
           "dependencies": [
             "SRC-COMB-KEMPE-CENSUS"
           ],
           "gaps": [],
-          "explanation": "Filter 5-connected triangulations in ASCII format, enumerate proper deletion and full colourings up to palette symmetry and require three different cut witnesses per failing bit and one common target for each double failure.",
+          "explanation": "Filter 5-connected triangulations in ASCII format, enumerate proper deletion and full colourings up to palette symmetry and require three different cut witnesses and a shared exterior bit witness per failing bit, and one common target for each double failure.",
           "statements": []
         },
         {
           "path": "combinatorics/KEMPE_FIVE.md",
-          "sha256": "8f331482b657d20092ac57986c8977bbab2900fa69a4bc4f9a907a6b5ae33126",
+          "sha256": "e522ce01e096c7049361bc1eb56c5a6cc623adf1b38d27e55d479f25a08845f5",
           "role": "evidence",
           "claims": [
             "COMB-FIVE-LOCAL",
@@ -1431599,7 +1431905,10 @@
             "SRC-COMB-KEMPE-SEPARATORS",
             "SRC-COMB-KEMPE-FIVE",
             "SRC-COMB-KEMPE-CENSUS",
-            "COMB-PARITY-REPAIR"
+            "COMB-PARITY-REPAIR",
+            "COMB-FIVE-THIRD",
+            "COMB-FIVE-THIRTEEN",
+            "COMB-FIVE-SHARED"
           ],
           "gaps": [
             "GAP-COMB-PARITY-FIVE"
@@ -1431821,6 +1432130,113 @@
           ],
           "statements": [],
           "explanation": "The bounded covariance comparison and nonlinear fit imply TC. The linear tests and Fourier formulas leave general cyclic symmetry open."
+        },
+        {
+          "path": "combinatorics/replay/check_kempe_compatibility.py",
+          "sha256": "6df3b09ab59367ff38d0d55ed9f59493ec48f8182fc68341d8ffab22fc23d543",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-COMB-KEMPE-COMPATIBILITY",
+            "SRC-COMB-KEMPE-FIVE"
+          ],
+          "gaps": [],
+          "explanation": "Check the third-pairing test, 33 single-neighbour choices, 25340 third-ring inputs and thirteen explicit triples with repairs on a common sphere.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/replay/check_kempe_shared.py",
+          "sha256": "b7af8a0dde1ef6a9cdd1589d1c352f2212165913d0634f5f7e53d509ff47586d",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-COMB-KEMPE-SHARED",
+            "COMB-PARITY-REPAIR",
+            "SRC-COMB-KEMPE-FIVE"
+          ],
+          "gaps": [],
+          "explanation": "Check repairs for all admissible failing first bits from the eight trapped classes on deleting one extra marked neighbour, and enumerate all targets for the 17-vertex obstruction.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/KEMPE_COMPATIBILITY.md",
+          "sha256": "cd099bfd0dbb04ab9378c6981ddca0031b209ca28831df1ec4bd7c0917cdfc04",
+          "role": "evidence",
+          "claims": [
+            "COMB-KEMPE-PAIRINGS",
+            "COMB-KEMPE-RESPONSE",
+            "COMB-FIVE-THIRD",
+            "COMB-FIVE-THIRTEEN",
+            "COMB-FIVE-SHARED"
+          ],
+          "dependencies": [
+            "SRC-COMB-PARITY-DUAL",
+            "COMB-KEMPE-INTERVALS",
+            "COMB-FIVE-LOCAL",
+            "SRC-COMB-KEMPE-COMPATIBILITY",
+            "SRC-COMB-KEMPE-FIVE",
+            "SRC-COMB-KEMPE-COMMON-CUT",
+            "COMB-PARITY-REPAIR",
+            "COMB-FIVE-CENSUS",
+            "SRC-COMB-KEMPE-CENSUS",
+            "SRC-COMB-KEMPE-SHARED"
+          ],
+          "gaps": [
+            "GAP-COMB-PARITY-FIVE"
+          ],
+          "explanation": "Independent realization of the three pairings, one simultaneous response, stronger degree conditions, thirteen triples on one sphere and a common-coordinate test with a finite obstruction to shrinking the deletion.",
+          "statements": [
+            {
+              "locator": "Theorem (Independent pairings).",
+              "kind": "theorem",
+              "line": 67,
+              "title": "Theorem (Independent pairings).",
+              "nodes": [
+                "COMB-KEMPE-PAIRINGS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (One prescribed switch).",
+              "kind": "theorem",
+              "line": 178,
+              "title": "Theorem (One prescribed switch).",
+              "nodes": [
+                "COMB-KEMPE-RESPONSE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Further necessary conditions).",
+              "kind": "theorem",
+              "line": 318,
+              "title": "Theorem (Further necessary conditions).",
+              "nodes": [
+                "COMB-FIVE-THIRD"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Thirteen triples on one sphere).",
+              "kind": "proposition",
+              "line": 407,
+              "title": "Proposition (Thirteen triples on one sphere).",
+              "nodes": [
+                "COMB-FIVE-THIRTEEN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Shared exterior bit).",
+              "kind": "proposition",
+              "line": 473,
+              "title": "Proposition (Shared exterior bit).",
+              "nodes": [
+                "COMB-FIVE-SHARED"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
         }
       ]
     },

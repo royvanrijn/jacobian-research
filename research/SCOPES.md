@@ -132142,7 +132142,7 @@ At a degree-five deletion a class can be chosen by the configuration proof. A pr
 
 One ternary column gives T_L(N) ≥ c√N (9/5)^(N/4) for large N. Additive inner codes over nine symbols cannot beat (25/81)^n through length 115 or at any length with ternary codimension at most 106. The strict linear rate question remains open here.
 
-Contraction leaves at most two odd cycles joined by a marked matching edge. One exchange works on the eight trapped classes and their indicated continuations. It fails in general, even without separating triangles. Disjoint exchanges can cost arbitrarily many cycles when two successive exchanges suffice. At degree five, a local degree condition and a construction with boundary length at most seven give repairs. The general question after small separator reductions remains open.
+Contraction leaves at most two odd cycles joined by a marked matching edge. One exchange works on the eight trapped classes and their indicated continuations. It fails in general, even without separating triangles. Disjoint exchanges can cost arbitrarily many cycles when two successive exchanges suffice. At degree five, a local degree condition and a construction with boundary length at most seven give repairs. All three exterior pairings can be prescribed independently even with internal six-connectivity. The one-of-four question remains open.
 
 The repair polynomial counts disjoint alternating cycles. Its least exponent is unbounded even at minimum degree five without separating triangles. The examples still have separating quadrilaterals. They do not bound the number of successive exchanges using intermediate matchings.
 
@@ -134335,6 +134335,76 @@ A strict projective witness requires rank at least seven and nullity at least ni
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal GCC and G++ 13.3.0 replay with plantri 5.8 -c5a, source hash and invocation in the note. No assertion outside the generated sample.
+
+### COMB-KEMPE-PAIRINGS
+
+[The three noncrossing pairings can be prescribed independently](combinatorics/KEMPE_COMPATIBILITY.md)
+
+**Exact scope:** For n at least five one triangulated disk with induced n-cycle boundary and O(n^4) vertices realizes every proper boundary word and every triple of individually noncrossing pairings of its binary transitions. Gluing to any disk satisfying the stated interior degree and short-cycle conditions gives an internally six-connected sphere.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof using primal paths, two path parities and a uniform two-ring filling. No assertion about extension counts.
+
+### COMB-KEMPE-RESPONSE
+
+[The response to one chosen nonempty switch is arbitrary](combinatorics/KEMPE_COMPATIBILITY.md)
+
+**Exact scope:** In addition to three prescribed initial pairings, prescribe any nonempty subset of paths for one fixed projection and arbitrary noncrossing pairings for the other two on the switched word. A disk realizes both states with the internal six-connectivity gluing guarantee. It may depend on the chosen switch and response.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof synchronizing two trivalent networks along the selected paths. Simultaneous responses for several switches are outside the claim.
+
+### COMB-FIVE-THIRD
+
+[Restrictions from the third pairing and the next ring](combinatorics/KEMPE_COMPATIBILITY.md)
+
+**Exact scope:** At neighbour degree sum 27 a failure of the restricted degree-five conjecture requires one of five specified triples. Every second-ring vertex then has at least two neighbours outside that ring, and the seven second-ring degrees sum to at least 44.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written short-cycle reduction with internal CPython 3.12.3 checks through third-ring length ten.
+
+### COMB-FIVE-THIRTEEN
+
+[One sphere carries all thirteen candidate triples](combinatorics/KEMPE_COMPATIBILITY.md)
+
+**Exact scope:** One internally six-connected 24-vertex sphere realizes the thirteen possible sum-pairing choices on the five earlier degree-sum 27 rows, with both starts initially failing. One full colouring supplies repairs through both marks for all 26 indexed cases.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal CPython 3.12.3 replay checks the sphere and the thirteen colourings, triples and projected cuts.
+
+### COMB-FIVE-SHARED
+
+[A second bit shared on the exterior in every sampled repair problem](combinatorics/KEMPE_COMPATIBILITY.md)
+
+**Exact scope:** Each of 8061532 failing inputs in the earlier sample through order 24 admits a repair through at least one mark sharing a second bit off the centre and first ring. On 217 starts from eight trapped classes a repair through both marks shares a bit off just the centre and one marked neighbour. A 17-vertex example excludes this smaller deletion for both starts even allowing any one neighbour and either mark.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal CPython 3.12.3 replay of the small obstruction and trapped classes plus GCC and G++ 13.3.0 replay of plantri 5.8 sample. No universal repair inference.
 
 ### COMB-PARITY-JOINS
 

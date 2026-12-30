@@ -140,6 +140,31 @@ struct Graph {
         return false;
     }
 
+    // KEMPE_COMPATIBILITY.md. On the specified exterior, both x and z
+    // must admit one common second bit. Test the union of equal-bit edges.
+    bool shared(Mask domain, Mask x, Mask z) const {
+        Mask side[2] = {}, todo = domain;
+        while (todo) {
+            Mask layer = todo & -todo;
+            int b = 0;
+            while (layer) {
+                side[b] |= layer;
+                todo &= ~layer;
+                Mask next = 0;
+                for (Mask p = layer; p; p &= p - 1) {
+                    int i = countr_zero(p);
+                    Mask equal_x = bit(i) & x ? x : ~x;
+                    Mask equal_z = bit(i) & z ? z : ~z;
+                    next |= adj[i] & (equal_x | equal_z);
+                }
+                if (next & side[b]) return false;
+                b ^= 1;
+                layer = next & todo;
+            }
+        }
+        return true;
+    }
+
     bool needs_repair(Mask x, int v) const {
         Mask spokes = adj[v] & x;
         assert(popcount(spokes) == 2);
@@ -147,10 +172,16 @@ struct Graph {
         // extension precisely when joined inside x away from v.
         if ((reach(spokes & -spokes, x ^ bit(v)) & spokes) != spokes) return false;
         int found = 0;
+        bool exterior = false;
         for (Mask z : good) {
-            if (repairs(x, z, v) && ++found == 3) return true;
+            Mask d = x ^ z;
+            if (d & bit(v)) d ^= all;
+            if (!(d & spokes) || !connected(d) || !connected(all ^ d)) continue;
+            if ((d & spokes) == spokes) ++found;
+            exterior = exterior || shared(all & ~(adj[v] | bit(v)), x, z);
+            if (found >= 3 && exterior) return true;
         }
-        cerr << "Too few repairs at vertex " << v << " on input bit " << x << endl;
+        cerr << "Missing repair at vertex " << v << " on input bit " << x << endl;
         exit(1);
     }
 };

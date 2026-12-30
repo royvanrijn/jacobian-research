@@ -193,7 +193,8 @@ applies. This argument also disposes of every neighbour degree sum
 through 27. The only shape there without three consecutive degree-five
 neighbours is \(11212\), already covered for arbitrary starts. This
 freedom to choose a repetition does not eliminate the five rows for
-a prescribed colouring.
+a prescribed colouring. The [three-pairing analysis](KEMPE_COMPATIBILITY.md)
+gives further necessary conditions and realizes all the triples.
 
 ## A proof with a bounded boundary
 
@@ -440,7 +441,7 @@ fix a facial triangle of the whole graph, enumerate every proper
 colouring by the same recursion and take its three binary projections.
 Normalize complements at vertex 0 and deduplicate. Check both marks
 and both connected sides for each failing input, stopping after the
-third distinct witness. Also keep the three projections grouped by
+third distinct witness for that test. The additional [shared-bit test](KEMPE_COMPATIBILITY.md#a-condition-involving-the-whole-exterior) may require continuing the search. Also keep the three projections grouped by
 full colouring. For each deletion colouring failing on both bits,
 find one triple containing a witness for each bit.
 

@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 3424 cited resources; 1256 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 3425 cited resources; 1256 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-335 scoped comparisons name 905 DAG nodes, including 408 of 9060 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+335 scoped comparisons name 905 DAG nodes, including 408 of 9065 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -935,6 +935,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Colliot-Thélène and Sansuc on torsors and geometric units](https://www.imo.universite-paris-saclay.fr/~jean-louis.colliot-thelene/ic04-v4-jlct-jjs.pdf) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [Collision inequalities and the radical budget for the exceptional set in the abc conjecture](https://rstation.ai/problems/math/papers/17/v2) | preprint | citation_only | not retained; citation/application boundary recorded | 6 uses; ARITH-ABC-BALANCED-SAME-TARGET-COLLISION-DIAGONAL-FLOOR, ARITH-ABC-HYBRID-PRIMITIVE-CROSS-SPLICES-ESCAPE-FIXED-RADICAL-CAPS, ARITH-ABC-MOVING-EXTERNAL-VALUATION-ROWS-NARROW-PRIME-PROFILE-OBSTRUCTION, ARITH-ABC-ORDERED-TALL-EXCEPTIONAL-COUNTS, ARITH-ABC-ZHANG-ALL-DEPTH-ARITHMETIC-TRANSFER-AUDIT, GAP-ARITH-ABC-RSTATION-V4-ADOPTION-AUDIT |
 | [Collision-constrained occupancy extrema](https://github.com/long-mathematics/collision-occupancy-extrema/tree/90fc23f63fdec6f762082166f39b4cc22b053cb1) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses; GAP-ARITH-RANDOM-PRIME-CRITICAL-SUPPORT-OVERLAP |
+| [Coloring count cones of planar graphs](https://arxiv.org/pdf/1907.04066#page=4) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; COMB-KEMPE-PAIRINGS, COMB-KEMPE-RESPONSE |
 | [Combinatorial identities and Titchmarsh's divisor problem for multiplicative functions](https://msp.org/ant/2019/13-10/ant-v13-n10-p05-s.pdf) | paper | source_read | [arithmetic/sources/drappeau-topacogullari-titchmarsh-2019.pdf](arithmetic/sources/drappeau-topacogullari-titchmarsh-2019.pdf) :: Theorem 1.2 and the same-page distinction of the dual additive problem; context only | 2 uses; ARITHMETIC-FIXED-MODULUS-ASYMMETRIC-THEORY, ARITHMETIC-SUBGROUP-ASYMMETRIC-SPLITTING |
 | [Combinatorial Proofs of Congruences](https://people.brandeis.edu/~gessel/homepage/papers/combinatorial-congruences.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-TERNARY-CUBIC-TRIADIC-BOUND |
 | [Combinatorial sieves of dimension exceeding one](https://www.sciencedirect.com/science/article/pii/0022314X88900467) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
