@@ -204910,6 +204910,62 @@
           ]
         },
         {
+          "checker": "combinatorics/replay/check_kempe_private.py",
+          "artifact_hash": "sha256:edd88d0901b3bc5578edc84eeef90811f5b2a32c725c8174e07e39326f9ef009",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/KEMPE_PRIVATE.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_kempe_private.py",
+            "combinatorics/replay/check_kempe_charge.py",
+            "combinatorics/replay/check_kempe_adjacent.py",
+            "combinatorics/replay/check_kempe_ring_controls.py"
+          ],
+          "id": "COMB-KEMPE-PRIVATE",
+          "title": "Strict contraction comparison at any positive vertex with one high neighbour",
+          "scope": "In a least triangulated counterexample, if a positively charged vertex has exactly one neighbour of degree at least seven, the sum of the two weights to the common face tips increases strictly towards the high neighbour. At a private five with four sixes, the increase is at least 24 times the exterior count up to naming after identification of the five outer tips.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal exact replay of five support projections and two inclusions. Positivity in the four-sixes case also uses colourability of a smaller planar identification.",
+          "sources": [
+            {
+              "path": "combinatorics/KEMPE_PRIVATE.md",
+              "sha256": "3a0411f151f230aae422b1c1f1e592b6230f9214cfc6227c9605486d1bf9be0b",
+              "locator": "Theorem (Strict comparison at a unique high neighbour)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_kempe_seven.py",
+          "artifact_hash": "sha256:f5d5570185e8462ade21a4edc7261e2d93a3ad80f7b5c82f7e8202ce89dede47",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/KEMPE_PRIVATE.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_kempe_seven.py",
+            "combinatorics/replay/check_kempe_rings.cpp"
+          ],
+          "id": "COMB-KEMPE-SEVEN",
+          "title": "Charge outside the isolated sevens",
+          "scope": "Let B consist of vertices of degree at least eight and sevens adjacent to vertices of degree at least seven. In a least triangulated counterexample the sum over B of six minus the number of neighbours of degree at least six is at least twelve. Some vertex in B has degree at most fifteen and at most five neighbours of degree at least six. In particular independent high vertices cannot all be sevens.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal CPython and C++20 calculation on sixteen generated arcs of rim lengths nine to fourteen, with a written charge argument. Higher degrees and adjacent high vertices remain.",
+          "sources": [
+            {
+              "path": "combinatorics/KEMPE_PRIVATE.md",
+              "sha256": "3a0411f151f230aae422b1c1f1e592b6230f9214cfc6227c9605486d1bf9be0b",
+              "locator": "Theorem (Charge outside the isolated sevens)."
+            }
+          ]
+        },
+        {
           "checker": null,
           "artifact_hash": null,
           "independent_replay": false,
@@ -205430,7 +205486,7 @@
         "The repair polynomial counts disjoint alternating cycles. Its least exponent is unbounded even at minimum degree five without separating triangles. The examples still have separating quadrilaterals. They do not bound the number of successive exchanges using intermediate matchings.",
         "A strict projective witness requires at least 40 points, rank at least twelve and nullity at least fourteen. Pairwise independence detects the fractional family even in projection. Disjoint supports of weights at most seven covering 20/21 of the positions exclude a gain in every dimension. At rank seven and length sixteen N≥43543. The two-basis minima at ranks seven and eight are 85291 and 390625.",
         "At degrees five and five or five and six a prescribed transfer can lie in a bad exterior class even when a transfer with identical contacts succeeds. A single deletion class can fail at both low neighbours. Bad classes containing transfers have at least 72 and 104 members respectively. Choosing a successful class without a catalogue remains open.",
-        "The rank-four weights give a strict comparison on an edge from a positively charged high vertex to its unique high neighbour. The global charge bound still permits positive contributions from degree-five vertices and larger high components."
+        "The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour. A separate charge bound rules out independent high vertices all of degree seven. The remaining positive contributions are at sevens adjacent to high vertices and at degrees eight through fifteen."
       ]
     },
     {
@@ -532064,6 +532120,62 @@
         "evidence_type": "exact_certificate"
       },
       {
+        "id": "SRC-COMB-PRIVATE-TEST",
+        "title": "Orbit comparisons at a private five",
+        "scope": "Generate all five private links, verify edge identities on each rational projection and both inclusions of supports for the ten-rim with a contraction of its five outer tips.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_kempe_private.py",
+            "sha256": "edd88d0901b3bc5578edc84eeef90811f5b2a32c725c8174e07e39326f9ef009",
+            "locator": "check_tips and check"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_charge.py",
+            "sha256": "a4fa844b48a3e0cdf0ec3ad31432ab7a3b35259988284b54b3252a4cf522c4ef",
+            "locator": "disk, screen and failures"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_adjacent.py",
+            "sha256": "5cdce7b738ee0a6cf5bab48c9ecc6cc04b59e738c09efca5e9f9714f022c88d7",
+            "locator": "index, signatures and projected_basis"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_ring_controls.py",
+            "sha256": "d6aed286434a13c0f174fd2eb2f0b078a649aba126242ccc172ba9d4d65e7575",
+            "locator": "normalized, ring_words, can_fill and matchings"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-COMB-SEVEN-TEST",
+        "title": "Arc tests at isolated sevens",
+        "scope": "Generate the sixteen arc choices at one and two isolated sevens. Rank all their boundary states by two-interval switches through length fourteen, using only the solver kernel and no input catalogue.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_kempe_seven.py",
+            "sha256": "f5d5570185e8462ade21a4edc7261e2d93a3ad80f7b5c82f7e8202ce89dede47",
+            "locator": "wheel, grow, cases, DRIVER and check"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_rings.cpp",
+            "sha256": "59d4b7374c2d2bd1d770a88adf78514755adc7daa83b846a3218aa2823b40e81",
+            "locator": "Disk, Table, Ring, Fill and solve before main"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
         "id": "SRC-COMB-KEMPE-CUTS",
         "title": "Six planar triangulations and the two local contact tables",
         "scope": "Generate each trapped Kempe class from one seed, enumerate all sums by minimum length, solve both first-bit lifts and all second bits, verify every edge and count distinct planes. Check both local replacements and the initial disk and class.",
@@ -532312,9 +532424,14 @@
             "path": "combinatorics/KEMPE_CHARGE.md",
             "sha256": "f32e0519f1c627e54b4b30c561e05f755cba11d8de7fe28a4a0b14b7489b3ec8",
             "locator": "Scope and next obstruction"
+          },
+          {
+            "path": "combinatorics/KEMPE_PRIVATE.md",
+            "sha256": "3a0411f151f230aae422b1c1f1e592b6230f9214cfc6227c9605486d1bf9be0b",
+            "locator": "Replay and remaining problem"
           }
         ],
-        "next_action": "Use failure at all contraction witnesses. Compare shared weights along the subgraph induced by vertices of degree at least seven, and control degree-five vertices with a unique high neighbour in the charge inequality.",
+        "next_action": "Use the strict comparison at private fives to control the remaining charge on links of degree at least eight or at adjacent high vertices. Compare the same weights across all links before summing.",
         "assessment": "Prescribing the transfer fails at both edge types even with identical contacts. Prescribing one starting class and allowing both low neighbours can also fail. All three spheres have successful classes on the same edges."
       },
       {
@@ -852813,6 +852930,42 @@
           "path": "combinatorics/KEMPE_CHARGE.md",
           "sha256": "f32e0519f1c627e54b4b30c561e05f755cba11d8de7fe28a4a0b14b7489b3ec8",
           "locator": "Theorem (Positive charge and the two ends of an edge)."
+        }
+      },
+      {
+        "id": "RULE-COMB-KEMPE-PRIVATE",
+        "premises": [
+          "SRC-COMB-PRIVATE-TEST",
+          "SRC-COMB-ADJACENT-EQUATIONS",
+          "COMB-KEMPE-CHARGE",
+          "SRC-COMB-KEMPE-SEPARATORS",
+          "COMB-PLANAR-INCIDENCES",
+          "COMB-KEMPE-INTERVALS"
+        ],
+        "conclusion": "COMB-KEMPE-PRIVATE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/KEMPE_PRIVATE.md",
+          "sha256": "3a0411f151f230aae422b1c1f1e592b6230f9214cfc6227c9605486d1bf9be0b",
+          "locator": "Theorem (Strict comparison at a unique high neighbour)."
+        }
+      },
+      {
+        "id": "RULE-COMB-KEMPE-SEVEN",
+        "premises": [
+          "SRC-COMB-SEVEN-TEST",
+          "COMB-KEMPE-CHARGE",
+          "SRC-COMB-KEMPE-SEPARATORS",
+          "COMB-KEMPE-INTERVALS"
+        ],
+        "conclusion": "COMB-KEMPE-SEVEN",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/KEMPE_PRIVATE.md",
+          "sha256": "3a0411f151f230aae422b1c1f1e592b6230f9214cfc6227c9605486d1bf9be0b",
+          "locator": "Theorem (Charge outside the isolated sevens)."
         }
       },
       {
@@ -1444335,6 +1444488,76 @@
           "gaps": [],
           "statements": [],
           "explanation": "Primary comparison for the short divisor auxiliary sum and disjoint fractions. No arithmetic estimate imported."
+        },
+        {
+          "path": "combinatorics/replay/check_kempe_private.py",
+          "sha256": "edd88d0901b3bc5578edc84eeef90811f5b2a32c725c8174e07e39326f9ef009",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-COMB-PRIVATE-TEST",
+            "SRC-COMB-ADJACENT-TEST",
+            "SRC-COMB-CHARGE-TEST"
+          ],
+          "gaps": [],
+          "explanation": "Generate all five private links, verify edge identities on each rational projection and both inclusions of supports for the ten-rim with a contraction of its five outer tips.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/replay/check_kempe_seven.py",
+          "sha256": "f5d5570185e8462ade21a4edc7261e2d93a3ad80f7b5c82f7e8202ce89dede47",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-COMB-SEVEN-TEST"
+          ],
+          "gaps": [],
+          "explanation": "Generate the sixteen arc choices at one and two isolated sevens. Rank all their boundary states by two-interval switches through length fourteen, using only the solver kernel and no input catalogue.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/KEMPE_PRIVATE.md",
+          "sha256": "3a0411f151f230aae422b1c1f1e592b6230f9214cfc6227c9605486d1bf9be0b",
+          "role": "evidence",
+          "claims": [
+            "COMB-KEMPE-PRIVATE",
+            "COMB-KEMPE-SEVEN"
+          ],
+          "dependencies": [
+            "SRC-COMB-PRIVATE-TEST",
+            "SRC-COMB-ADJACENT-EQUATIONS",
+            "COMB-KEMPE-CHARGE",
+            "SRC-COMB-KEMPE-SEPARATORS",
+            "COMB-PLANAR-INCIDENCES",
+            "COMB-KEMPE-INTERVALS",
+            "SRC-COMB-SEVEN-TEST"
+          ],
+          "gaps": [
+            "GAP-COMB-KEMPE-ADJACENT"
+          ],
+          "explanation": "An exact comparison at degree-five vertices with a unique high neighbour and a separate global charge inequality through isolated sevens.",
+          "statements": [
+            {
+              "locator": "Theorem (Strict comparison at a unique high neighbour).",
+              "kind": "theorem",
+              "line": 17,
+              "title": "Theorem (Strict comparison at a unique high neighbour).",
+              "nodes": [
+                "COMB-KEMPE-PRIVATE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Charge outside the isolated sevens).",
+              "kind": "theorem",
+              "line": 106,
+              "title": "Theorem (Charge outside the isolated sevens).",
+              "nodes": [
+                "COMB-KEMPE-SEVEN"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
         }
       ]
     },

@@ -208,6 +208,8 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | One trapped class fails simultaneously at both low neighbours | Internal result | proved | [Source](KEMPE_CHOICE.md) |
 | Degree parity and a lower bound of 104 on a bad heptagon class with a transfer | Internal result | proved | [Source](KEMPE_SIGNED.md) |
 | Comparing contractions at the two ends of a high-degree edge | Internal result | proved | [Source](KEMPE_CHARGE.md) |
+| Strict contraction comparison at any positive vertex with one high neighbour | Internal result | proved | [Source](KEMPE_PRIVATE.md) |
+| Charge outside the isolated sevens | Internal result | proved | [Source](KEMPE_PRIVATE.md) |
 | A linear cost gap for joins inside dual perfect matchings | Internal result | proved | [Source](PARITY_JOINS.md) |
 | A joint determinant coefficient for complementary parity and alternating cycles | Internal result | proved | [Source](REPAIR_POLYNOMIAL.md) |
 | A two-by-two recurrence and the cost of incompatible turns | Internal result | proved | [Source](REPAIR_POLYNOMIAL.md) |
@@ -256,7 +258,7 @@ Scope limits:
 - The repair polynomial counts disjoint alternating cycles. Its least exponent is unbounded even at minimum degree five without separating triangles. The examples still have separating quadrilaterals. They do not bound the number of successive exchanges using intermediate matchings.
 - A strict projective witness requires at least 40 points, rank at least twelve and nullity at least fourteen. Pairwise independence detects the fractional family even in projection. Disjoint supports of weights at most seven covering 20/21 of the positions exclude a gain in every dimension. At rank seven and length sixteen N≥43543. The two-basis minima at ranks seven and eight are 85291 and 390625.
 - At degrees five and five or five and six a prescribed transfer can lie in a bad exterior class even when a transfer with identical contacts succeeds. A single deletion class can fail at both low neighbours. Bad classes containing transfers have at least 72 and 104 members respectively. Choosing a successful class without a catalogue remains open.
-- The rank-four weights give a strict comparison on an edge from a positively charged high vertex to its unique high neighbour. The global charge bound still permits positive contributions from degree-five vertices and larger high components.
+- The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour. A separate charge bound rules out independent high vertices all of degree seven. The remaining positive contributions are at sevens adjacent to high vertices and at degrees eight through fifteen.
 
 Tracked obligations (computed states):
 

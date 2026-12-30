@@ -133205,7 +133205,7 @@ A strict projective witness requires at least 40 points, rank at least twelve an
 
 At degrees five and five or five and six a prescribed transfer can lie in a bad exterior class even when a transfer with identical contacts succeeds. A single deletion class can fail at both low neighbours. Bad classes containing transfers have at least 72 and 104 members respectively. Choosing a successful class without a catalogue remains open.
 
-The rank-four weights give a strict comparison on an edge from a positively charged high vertex to its unique high neighbour. The global charge bound still permits positive contributions from degree-five vertices and larger high components.
+The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour. A separate charge bound rules out independent high vertices all of degree seven. The remaining positive contributions are at sevens adjacent to high vertices and at degrees eight through fifteen.
 
 ### COMB-PETERSEN-52
 
@@ -136010,6 +136010,34 @@ The rank-four weights give a strict comparison on an edge from a positively char
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal CPython check of 170 cyclic degree words from the charge inequality and two exact rational projections. The three boundary tests leave 54 degree words. The resulting global inequality does not settle colourability.
+
+### COMB-KEMPE-PRIVATE
+
+[Strict contraction comparison at any positive vertex with one high neighbour](combinatorics/KEMPE_PRIVATE.md)
+
+**Exact scope:** In a least triangulated counterexample, if a positively charged vertex has exactly one neighbour of degree at least seven, the sum of the two weights to the common face tips increases strictly towards the high neighbour. At a private five with four sixes, the increase is at least 24 times the exterior count up to naming after identification of the five outer tips.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal exact replay of five support projections and two inclusions. Positivity in the four-sixes case also uses colourability of a smaller planar identification.
+
+### COMB-KEMPE-SEVEN
+
+[Charge outside the isolated sevens](combinatorics/KEMPE_PRIVATE.md)
+
+**Exact scope:** Let B consist of vertices of degree at least eight and sevens adjacent to vertices of degree at least seven. In a least triangulated counterexample the sum over B of six minus the number of neighbours of degree at least six is at least twelve. Some vertex in B has degree at most fifteen and at most five neighbours of degree at least six. In particular independent high vertices cannot all be sevens.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal CPython and C++20 calculation on sixteen generated arcs of rim lengths nine to fourteen, with a written charge argument. Higher degrees and adjacent high vertices remain.
 
 ### COMB-PARITY-JOINS
 
