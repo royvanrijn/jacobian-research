@@ -192,7 +192,7 @@ issues. The graph tracks the two parts of Question 40.2 separately.
 | 40.1 | Determine the least failing count. A loss for one constant score does not exclude a curved winner. Test the latter before drawing any lower-bound inference. |
 | 40.2, return | For sufficiently large fixed \(m\), decide whether the simplex returns near one. Control moving competitors relative to their distance from the simplex. |
 | 40.2, connectedness | Decide whether \(\mathcal R_m\) is connected. Apply contact tests to both ends of a putative intervening optimality interval. Two crossings of one competitor do not classify the full envelope. |
-| 40.3 | Classify all maximizing rules and decide uniqueness for fixed \(j\ge2\) exceptional labels between successive transitions. Resolve the simultaneous ties left by the approximation in Theorem 32.6. |
+| 40.3 | Classify all maximizing rules and decide uniqueness for fixed \(j\ge2\) exceptional labels between successive transitions. For two exceptional labels [TE1](TWO_EXCEPTIONAL_LABELS.md) gives at most one class under transitivity on unordered ordinary pairs. Unrestricted control of the ordinary frame and exceptional sign axis remains open. |
 | 40.4 | At fixed \(r\), test transitivity on individual labels for sufficiently large \(m\). Theorem 22.1 assumes transitivity on **unordered pairs**, a stronger condition. |
 
 The finite checker addresses the first row only. The transition

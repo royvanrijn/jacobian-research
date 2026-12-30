@@ -110,6 +110,24 @@ through .9335. Beyond .9335, a
 right-contact exclusion still requires optimality at the upper
 endpoint. [AC6 and the compact-band consequence](THREE_CELL_CONTACT_CORRELATION_ANCHORS.md)
 
+## Necessary conditions at a right contact
+
+For a nonsimplex maximizer at such a contact the unoriented
+interaction has to fall strictly below the tripod derivative.
+[MW1–MW4](THREE_CELL_ADAPTIVE_WITNESS_TESTS.md) charge the
+three affine witnesses and the gain in the adaptive metric test
+simultaneously. The matched masses alone give twice the coefficient
+in [AW1](THREE_CELL_AFFINE_WITNESS_COST.md). [CWA1–CWA5](THREE_CELL_CONDITIONAL_WITNESS_AREA.md)
+charge an additional conditional perimeter deficit when comparing
+the same-tag interaction and the area of the posterior map.
+
+For \(.999\le r<1\) such a contact requires **at least two trivalent
+junctions**. [MJ1–MJ2](THREE_CELL_MIDPOINT_JUNCTION_COMPARISON.md)
+allow a displaced junction, and [MCL1–MCL3](THREE_CELL_MIDPOINT_CYCLES.md)
+include closed curves, four-valent cusps and an explicit finite disk
+in the remaining interval. Neither the general multiple-junction
+comparison nor the unrestricted slope bound below .999 follows.
+
 ## A test over the whole open interval
 
 [Moving angular centres MC1–MC6](THREE_CELL_MOVING_ANGULAR_CENTRES.md)

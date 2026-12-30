@@ -446291,7 +446291,7 @@
         "sources": [
           {
             "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
-            "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+            "sha256": "39a3ce685fa9ca4554758df10881eb19cf1945a55b3bd35da44e0c51756eff0b",
             "locator": "ML1 finite counterexamples (1)–(2)"
           },
           {
@@ -448269,7 +448269,7 @@
         "sources": [
           {
             "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
-            "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+            "sha256": "39a3ce685fa9ca4554758df10881eb19cf1945a55b3bd35da44e0c51756eff0b",
             "locator": "ML2 attainment and second variation"
           },
           {
@@ -449013,7 +449013,7 @@
         "sources": [
           {
             "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
-            "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+            "sha256": "39a3ce685fa9ca4554758df10881eb19cf1945a55b3bd35da44e0c51756eff0b",
             "locator": "ML3 imported coexistence theorem"
           },
           {
@@ -451262,7 +451262,7 @@
           },
           {
             "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
-            "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+            "sha256": "39a3ce685fa9ca4554758df10881eb19cf1945a55b3bd35da44e0c51756eff0b",
             "locator": "ML3 quantifiers and Lu Question 40.2"
           }
         ],
@@ -454659,7 +454659,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "c20a70dc9b687d1652fee057a7c5df62303e06f298c1a4a3f2b03ea7b074b0ec",
+            "sha256": "ca7cf8d19780ec2b30de24331faa15c4bca9913e9ba516bf631100ece4fea238",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -461364,7 +461364,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "c20a70dc9b687d1652fee057a7c5df62303e06f298c1a4a3f2b03ea7b074b0ec",
+            "sha256": "ca7cf8d19780ec2b30de24331faa15c4bca9913e9ba516bf631100ece4fea238",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -473100,7 +473100,7 @@
         "id": "GAP-PIS-THREE-CELL-CONSTRAINED-ADAPTIVE-SLOPE",
         "kind": "gap",
         "title": "Strict constrained adaptive comparison at a right contact",
-        "scope": "At a balanced three-cell simplex tie approached by higher simplex-optimal correlations, prove that a nonsimplex actual maximizer has squared adaptive energy strictly larger than the simplex correlation derivative. This would exclude the tie because normal saturation and the one-sided contact slope give the opposite bound. Local calibration is proved. Fixed-shape saturation isolation and the joint cut conditions leave comparison of different maximizing shapes open.",
+        "scope": "At a balanced three-cell simplex tie approached by higher simplex-optimal correlations, prove that a nonsimplex actual maximizer has squared adaptive energy strictly larger than the simplex correlation derivative. This would exclude the tie because normal saturation and the one-sided contact slope give the opposite bound. Local calibration is proved. Fixed-shape saturation isolation and the joint cut conditions leave comparison of different maximizing shapes open. MW1–MW4 recover the full adaptive tests from one matched pair. For r >= .999 the strict slope holds with at most one trivalent vertex in the finite disk of MCL3, including arbitrary binary cycles and four-valent cusps.",
         "status": "open",
         "topic": "moments",
         "origin": "internal",
@@ -473137,9 +473137,29 @@
             "path": "plurality-stability/THREE_CELL_CONDITIONAL_VECTOR_CALIBRATION.md",
             "sha256": "48a90e8248527d7cb0c617c245d3c2894c7e4c40f328dfc233013200c0515888",
             "locator": "VM1–VM7, affine covariance support with correct conditional quotas and exact whole-latent cancellation"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_ADAPTIVE_WITNESS_TESTS.md",
+            "sha256": "dd183e8c57eb3e13ada466df8a232fffac1e4316332fb3f072886cbb3a6fd343",
+            "locator": "MW3–MW4, density of matched traces on a single pair and the finite matrix criterion"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_CONDITIONAL_WITNESS_AREA.md",
+            "sha256": "47dbf23763b79e6849a1eb3e3426bd40ab48a89c0c31cf80a113176571d9dfec",
+            "locator": "CWA1–CWA5, conditional assignment, Jacobian identity and winding estimates"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_MIDPOINT_JUNCTION_COMPARISON.md",
+            "sha256": "bf23cbcf01c819f9d890b97a920871ce5eca66f01fe64f8cf2f17acc701df89b",
+            "locator": "MJ1 and (5)–(8), swept areas, two Gaussian scales and quota absorption"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_MIDPOINT_CYCLES.md",
+            "sha256": "2379b9aeb41d696a351a79f8d14d553dc6abaf168b9d8e635d1c7ee65a935b0b",
+            "locator": "MCL1–MCL3, continuation through cusps, erasure of cycles and truncation in a finite disk"
           }
         ],
-        "next_action": "Obtain a lower bound for the adaptive energy on distant actual maximizing partitions with the exact simplex stability. The compensated value secant and radial probes control responses, while the slope comparison at the base tie is unresolved. For the finite-arm route, certify score winding and genuine-junction confinement at radii paying the explicit truncation loss. The small noncyclic-energy case gives a core tagged chart through radius .12. The full-angular-kernel propagation bypasses the finite-arm test when b<=1.08e-5. Geometric entry for larger noncyclic norm still needs proof. Use the explicit quadratic finite-arm comparison FP4 after verifying nonzero outer score winding and a triple-free annulus at affordable radii. Unselected arcs pay their signed flux using short prefixes. VM3–VM7 retain the complete common latent profile and negative curvature in the calibration upper comparison. Actual maximizing constraints still need to bound the resulting common profile."
+        "next_action": "Obtain a lower bound for the adaptive energy on distant actual maximizing partitions with the exact simplex stability. The compensated value secant and radial probes control responses, while the slope comparison at the base tie is unresolved. For the finite-arm route, certify score winding and genuine-junction confinement at radii paying the explicit truncation loss. The small noncyclic-energy case gives a core tagged chart through radius .12. The full-angular-kernel propagation bypasses the finite-arm test when b<=1.08e-5. Geometric entry for larger noncyclic norm still needs proof. Use the explicit quadratic finite-arm comparison FP4 after verifying nonzero outer score winding and a triple-free annulus at affordable radii. Unselected arcs pay their signed flux using short prefixes. VM3–VM7 retain the complete common latent profile and negative curvature in the calibration upper comparison. Actual maximizing constraints still need to bound the resulting common profile. For multiple trivalent vertices control the competing endpoint terms on finite strands. For lower correlations bound the quota loss in MJ2 or violate MW4 by using the posterior area and conditional cost of CWA2."
       },
       {
         "id": "FACT-FURTER-TWO-FACTOR-RIGIDITY",
@@ -478231,7 +478251,7 @@
         "id": "GAP-PIS-THREE-CELL-SHARP-LABEL-PLANE-SURFACE-STRESS",
         "kind": "gap",
         "title": "Sharp label-plane surface interaction at an unrestricted right contact",
-        "scope": "Show that every nonsimplex actual right-contact maximizer has label-plane surface interaction strictly larger than the simplex. The centered three-arm theorem establishes strictness with no slope, angle, or connectivity hypothesis once those three tagged arms exist. A displaced apex or a missing long arm still requires separate control. Separately minimizing fixed-posterior-mass windows cannot give sharpness. Moving source windows and phase recurrence exclude long terminating centered arms and give a displaced-start annulus with a quadratic common-apex budget. Short arms and a general displaced apex remain. Weak limits of actual tagged surfaces can split a tag only on a compatible dormant wall.",
+        "scope": "Show that every nonsimplex actual right-contact maximizer has label-plane surface interaction strictly larger than the simplex. The centered three-arm theorem establishes strictness with no slope, angle, or connectivity hypothesis once those three tagged arms exist. A displaced apex or a missing long arm still requires separate control. Separately minimizing fixed-posterior-mass windows cannot give sharpness. Moving source windows and phase recurrence exclude long terminating centered arms and give a displaced-start annulus with a quadratic common-apex budget. Short arms and a general displaced apex remain. Weak limits of actual tagged surfaces can split a tag only on a compatible dormant wall. MW1a doubles the affine witness coefficient. CWA2 also charges conditional deficits against the same-tag interaction and posterior area. The midpoint comparison controls the derivative for a restricted topology without requiring strict unoriented comparison.",
         "status": "open",
         "topic": "moments",
         "origin": "internal",
@@ -478263,9 +478283,24 @@
             "path": "plurality-stability/THREE_CELL_AFFINE_WITNESS_COST.md",
             "sha256": "2a608d0534da77860ba73bf2a0772971713d9ae8494bda624fa3b108dbad3a51",
             "locator": "AW1–AW2, AW7 and the open separation implication"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_ADAPTIVE_WITNESS_TESTS.md",
+            "sha256": "dd183e8c57eb3e13ada466df8a232fffac1e4316332fb3f072886cbb3a6fd343",
+            "locator": "MW1, MW1a and MW2, metric gain, projection and simultaneous unweighted fit"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_CONDITIONAL_WITNESS_AREA.md",
+            "sha256": "47dbf23763b79e6849a1eb3e3426bd40ab48a89c0c31cf80a113176571d9dfec",
+            "locator": "CWA1–CWA5, conditional assignment, Jacobian identity and winding estimates"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_MIDPOINT_JUNCTION_COMPARISON.md",
+            "sha256": "bf23cbcf01c819f9d890b97a920871ce5eca66f01fe64f8cf2f17acc701df89b",
+            "locator": "MJ1 and (5)–(8), swept areas, two Gaussian scales and quota absorption"
           }
         ],
-        "next_action": "AW2 permits a shortfall of 5*10^(-11)(1-r)h^3 in a sufficient comparison. Use AW7 for three finite tagged arcs with separate starts. Use source recurrence and the stress deficit to control short or noncentral tagged paths and obtain a geometric contradiction for unrestricted actual right contacts."
+        "next_action": "AW2 permits a shortfall of 5*10^(-11)(1-r)h^3 in a sufficient comparison. Use AW7 for three finite tagged arcs with separate starts. Use source recurrence and the stress deficit to control short or noncentral tagged paths and obtain a geometric contradiction for unrestricted actual right contacts. Compare the joint area and same-tag shortfall with CWA2 or extend the midpoint estimate past the single-vertex case."
       },
       {
         "id": "FACT-ERDOS404-MATCHED-RESIDUAL-COLLISION-COSET",
@@ -501507,7 +501542,7 @@
       {
         "id": "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED",
         "title": "Unrestricted balanced three-cell comparison between the two certified intervals",
-        "scope": "For all d>=2 and 1867/2000<rho<1-8.82*10^(-16), show that the regular simplex maximizes Gaussian noise stability over ordinary measurable balanced three-cell partitions, with equality only on its orbit up to null sets.",
+        "scope": "For all d>=2 and 1867/2000<rho<1-8.82*10^(-16), show that the regular simplex maximizes Gaussian noise stability over ordinary measurable balanced three-cell partitions, with equality only on its orbit up to null sets. For r >= .999 a nonsimplex right contact must have at least two trivalent vertices in the disk of MCL3.",
         "kind": "gap",
         "status": "open",
         "topic": "moments",
@@ -501516,7 +501551,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "c20a70dc9b687d1652fee057a7c5df62303e06f298c1a4a3f2b03ea7b074b0ec",
+            "sha256": "ca7cf8d19780ec2b30de24331faa15c4bca9913e9ba516bf631100ece4fea238",
             "locator": "Unrestricted intervals, displayed open interval"
           },
           {
@@ -501823,10 +501858,15 @@
             "path": "plurality-stability/THREE_CELL_AFFINE_WITNESS_COST.md",
             "sha256": "2a608d0534da77860ba73bf2a0772971713d9ae8494bda624fa3b108dbad3a51",
             "locator": "AW1–AW2, AW7 and the open separation implication"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_MIDPOINT_CYCLES.md",
+            "sha256": "2379b9aeb41d696a351a79f8d14d553dc6abaf168b9d8e635d1c7ee65a935b0b",
+            "locator": "MCL1–MCL3, continuation through cusps, erasure of cycles and truncation in a finite disk"
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "Quantify MC4 at finite distance, using (4) and (10)–(11) with the same input moments at all radii and times. Use AHL1–AHL3 to bound the remainder in (9) while retaining the same angular ranks across time and radius. Use WAP1 (2) to charge the same angular deficit across rates and WAP3 (10) to test general width changes. Force a violation for profiles with nonnegative, slowly growing aligned gain outside the WAP5 regions. Optimize shared flows (10) and the radial triple weights in EAB8 against the entire AK3 excess. Pair tests such as (9) alone cannot suffice. Make the one-circle comparison UQ3–UQ6 effective or exclude competitors separated by a fixed Gaussian distance from the tripod orbit. Control the raw origin score and radial band shortfalls of AT1–AT6, or bound the cost of the first band that fails. Use the global angular estimate PN3 and the signed balance term PN5 (14) to control the translated error in (11) beyond the local neighborhood. Find a nonpositive combination in OWC5 (6) at centers balanced in translated mass, retaining the actual angular loss and the last square in (4). Price the actual angular placements on the noise-scale annulus in AWC2, keeping signed mixed terms (4) and controlling the missing-label charge in (2). Control defects spread along the arms beyond RDC2, using oriented label cancellation in the centered quadratic form and the signed comparison in RDC3. Compare actual central gain to the shared exterior flux in DAC1 (4) on general cores, retaining near-missing labels or controlling (1). Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
+        "next_action": "Quantify MC4 at finite distance, using (4) and (10)–(11) with the same input moments at all radii and times. Use AHL1–AHL3 to bound the remainder in (9) while retaining the same angular ranks across time and radius. Use WAP1 (2) to charge the same angular deficit across rates and WAP3 (10) to test general width changes. Force a violation for profiles with nonnegative, slowly growing aligned gain outside the WAP5 regions. Optimize shared flows (10) and the radial triple weights in EAB8 against the entire AK3 excess. Pair tests such as (9) alone cannot suffice. Make the one-circle comparison UQ3–UQ6 effective or exclude competitors separated by a fixed Gaussian distance from the tripod orbit. Control the raw origin score and radial band shortfalls of AT1–AT6, or bound the cost of the first band that fails. Use the global angular estimate PN3 and the signed balance term PN5 (14) to control the translated error in (11) beyond the local neighborhood. Find a nonpositive combination in OWC5 (6) at centers balanced in translated mass, retaining the actual angular loss and the last square in (4). Price the actual angular placements on the noise-scale annulus in AWC2, keeping signed mixed terms (4) and controlling the missing-label charge in (2). Control defects spread along the arms beyond RDC2, using oriented label cancellation in the centered quadratic form and the signed comparison in RDC3. Compare actual central gain to the shared exterior flux in DAC1 (4) on general cores, retaining near-missing labels or controlling (1). Across the middle control the error of PPF1 or PPF5 relative to the tripod as widths approach equality, retaining the shared radial prices and charging missing labels. Beyond e=sqrt(2(1-r)) of 4.2 times 10^(-8), use the global balance constraint to price the total signed transfer left in SCT3 (8), and seek a circle comparison using signed radial flux at all search scales. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8). Control nearby trivalent stars with shared edges and the quota losses below .999."
       },
       {
         "id": "EXT-FACT-COMPLEX-SCHANUEL-0A7D702B",
@@ -556177,7 +556217,7 @@
         "sources": [
           {
             "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
-            "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+            "sha256": "39a3ce685fa9ca4554758df10881eb19cf1945a55b3bd35da44e0c51756eff0b",
             "locator": "ML2 block central limit and atom correction"
           }
         ]
@@ -556194,7 +556234,7 @@
         "sources": [
           {
             "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
-            "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+            "sha256": "39a3ce685fa9ca4554758df10881eb19cf1945a55b3bd35da44e0c51756eff0b",
             "locator": "ML2 stationary question"
           }
         ]
@@ -556211,7 +556251,7 @@
         "sources": [
           {
             "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
-            "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+            "sha256": "39a3ce685fa9ca4554758df10881eb19cf1945a55b3bd35da44e0c51756eff0b",
             "locator": "ML3 Lu Theorems 1.3 and 31.3"
           }
         ],
@@ -556229,7 +556269,7 @@
         "sources": [
           {
             "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
-            "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+            "sha256": "39a3ce685fa9ca4554758df10881eb19cf1945a55b3bd35da44e0c51756eff0b",
             "locator": "ML3 Zhang and Yang Theorem 1"
           }
         ],
@@ -556247,7 +556287,7 @@
         "sources": [
           {
             "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
-            "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+            "sha256": "39a3ce685fa9ca4554758df10881eb19cf1945a55b3bd35da44e0c51756eff0b",
             "locator": "Research targets, Question 40.4 and Theorem 22.1"
           }
         ],
@@ -556265,7 +556305,7 @@
         "sources": [
           {
             "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
-            "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+            "sha256": "39a3ce685fa9ca4554758df10881eb19cf1945a55b3bd35da44e0c51756eff0b",
             "locator": "ML3 coexistence and continuation"
           }
         ]
@@ -556282,7 +556322,7 @@
         "sources": [
           {
             "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
-            "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+            "sha256": "39a3ce685fa9ca4554758df10881eb19cf1945a55b3bd35da44e0c51756eff0b",
             "locator": "ML3 continuation consequences"
           }
         ],
@@ -556303,7 +556343,7 @@
         "sources": [
           {
             "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
-            "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+            "sha256": "39a3ce685fa9ca4554758df10881eb19cf1945a55b3bd35da44e0c51756eff0b",
             "locator": "ML2 stationary question"
           }
         ],
@@ -556324,7 +556364,7 @@
         "sources": [
           {
             "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
-            "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+            "sha256": "39a3ce685fa9ca4554758df10881eb19cf1945a55b3bd35da44e0c51756eff0b",
             "locator": "Research targets after the counterexample"
           },
           {
@@ -556372,7 +556412,7 @@
         "id": "GAP-PIS-SEVERAL-EXCEPTIONAL-CELLS",
         "title": "Maximizers with several exceptional labels",
         "kind": "gap",
-        "scope": "For fixed j>=2 and sufficiently large m, classify maximizers and decide uniqueness between the successive transitions with j exceptional cells.",
+        "scope": "For fixed j>=2 and sufficiently large m, classify maximizers and decide uniqueness between the successive transitions with j exceptional cells. TE1 gives at most one maximizing class between the first two transitions under transitivity on unordered ordinary pairs, allowing exchange of the exceptions. Unrestricted uniqueness remains open.",
         "topic": "moments",
         "status": "open",
         "origin": "internal",
@@ -556380,14 +556420,19 @@
         "sources": [
           {
             "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
-            "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+            "sha256": "39a3ce685fa9ca4554758df10881eb19cf1945a55b3bd35da44e0c51756eff0b",
             "locator": "Research targets after the counterexample"
+          },
+          {
+            "path": "plurality-stability/TWO_EXCEPTIONAL_LABELS.md",
+            "sha256": "50e8554ba9f37d3a92a21683ba38f3a097aa23b9e4bb1cf5ed07dab82d0a04f4",
+            "locator": "TE1, the reference update, two margins, equivariant frame and ordinary transfers"
           }
         ],
         "endpoint_role": "active_goal",
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
-        "next_action": "Resolve the simultaneous ties in the approximation in Lu Theorem 32.6."
+        "next_action": "For two exceptions control deformation of the ordinary Gram matrix and the projection of the exceptional sign axis onto the ordinary span. For larger fixed counts resolve the simultaneous ties in Lu Theorem 32.6."
       },
       {
         "id": "GAP-PIS-FAILURE-SET-CONNECTEDNESS",
@@ -556401,7 +556446,7 @@
         "sources": [
           {
             "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
-            "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+            "sha256": "39a3ce685fa9ca4554758df10881eb19cf1945a55b3bd35da44e0c51756eff0b",
             "locator": "Research targets after the counterexample"
           }
         ],
@@ -556422,7 +556467,7 @@
         "sources": [
           {
             "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
-            "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+            "sha256": "39a3ce685fa9ca4554758df10881eb19cf1945a55b3bd35da44e0c51756eff0b",
             "locator": "Research targets after the counterexample"
           }
         ],
@@ -556890,7 +556935,7 @@
         "sources": [
           {
             "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
-            "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+            "sha256": "39a3ce685fa9ca4554758df10881eb19cf1945a55b3bd35da44e0c51756eff0b",
             "locator": "ML1 proof (1)–(2)"
           }
         ]
@@ -556912,7 +556957,7 @@
           },
           {
             "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
-            "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+            "sha256": "39a3ce685fa9ca4554758df10881eb19cf1945a55b3bd35da44e0c51756eff0b",
             "locator": "ML1 final paragraph and replay command"
           }
         ]
@@ -584988,6 +585033,238 @@
           }
         ],
         "evidence_type": "external_theorem"
+      },
+      {
+        "id": "PIS-THREE-CELL-ADAPTIVE-WITNESS-RESIDUAL",
+        "title": "Metric gain and simultaneous affine witness costs",
+        "kind": "claim",
+        "scope": "At .9335 <= r < 1 every balanced planar three-cell Gaussian maximizer satisfies sum tau_e^2 <= 90D and the derivative residual is at least (1-r) sum tau_e^2/(1800h). Under the contact slope bound, (2-r) times the residual pays 2R + 3M/5 plus (1-r) min(90D,1/3)/(3000h).",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_ADAPTIVE_WITNESS_TESTS.md",
+            "sha256": "dd183e8c57eb3e13ada466df8a232fffac1e4316332fb3f072886cbb3a6fd343",
+            "locator": "MW1, MW1a and MW2, metric gain, projection and simultaneous unweighted fit"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_AFFINE_WITNESS_COST.md",
+            "sha256": "2a608d0534da77860ba73bf2a0772971713d9ae8494bda624fa3b108dbad3a51",
+            "locator": "AW1–AW6, matched mass, uniform row bound, unweighted residual and the nonsimplex margin"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_GLOBAL_OBSTRUCTIONS.md",
+            "sha256": "275e05e2ba083cd9302a6920bbae4d6aa3143ecbd193d8b7d4550c8c569eb462",
+            "locator": "G1–G3 and G17, translation identities and spectral gap, and the junction analysis following G20"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_COUPLED_TRANSLATION_TEST.md",
+            "sha256": "e9fd118913c7d2e30b19d68baa63374d32325aaa868f45d3938bd36c79597627",
+            "locator": "JT4, unoriented energy and normal residual"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-MATCHED-WITNESS-DUAL-DENSITY",
+        "title": "A single matched pair generates the adaptive tests",
+        "kind": "claim",
+        "scope": "In the same maximizing setting, varying equal-mass matched witnesses on the supports of any one positive witness gives a family of smoothed tests whose finite linear span recovers the full adaptive supremum and the positive residual in MW3. The finite Gram inequalities in MW4 are equivalent to the slope bound under this hypothesis. No uniform coefficient control or violation is inferred.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_ADAPTIVE_WITNESS_TESTS.md",
+            "sha256": "dd183e8c57eb3e13ada466df8a232fffac1e4316332fb3f072886cbb3a6fd343",
+            "locator": "MW3–MW4, density of matched traces on a single pair and the finite matrix criterion"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_ADAPTIVE_WITNESS_TESTS.md",
+            "sha256": "dd183e8c57eb3e13ada466df8a232fffac1e4316332fb3f072886cbb3a6fd343",
+            "locator": "MW1, MW1a and MW2, metric gain, projection and simultaneous unweighted fit"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_GLOBAL_INTERFACE_BOUNDS.md",
+            "sha256": "0861e4f053e692170911f6f7369e42e4df14da3a2b01daedb0b07edf69484981",
+            "locator": "IB1, inverse-gradient integrability"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-CONDITIONAL-WITNESS-AREA",
+        "title": "Posterior area and conditional matched mass",
+        "kind": "claim",
+        "scope": "For planar three-cell partitions with positive masses, finite Gaussian perimeter and square integrable pair arclengths after smoothing at sqrt(r), 0 < r < 1, CWA1 bounds the derivative using the same-tag interaction, absolute posterior Jacobian, conditional deficit and actual derivative residual. It is exact for the regular tripod. The deficit is positive off its balanced orbit. CWA2 is necessary at nonsimplex right contacts for r >= .9335.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_CONDITIONAL_WITNESS_AREA.md",
+            "sha256": "47dbf23763b79e6849a1eb3e3426bd40ab48a89c0c31cf80a113176571d9dfec",
+            "locator": "CWA1–CWA5, conditional assignment, Jacobian identity and winding estimates"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_ADAPTIVE_WITNESS_TESTS.md",
+            "sha256": "dd183e8c57eb3e13ada466df8a232fffac1e4316332fb3f072886cbb3a6fd343",
+            "locator": "MW1, MW1a and MW2, metric gain, projection and simultaneous unweighted fit"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_AFFINE_WITNESS_COST.md",
+            "sha256": "2a608d0534da77860ba73bf2a0772971713d9ae8494bda624fa3b108dbad3a51",
+            "locator": "AW1–AW6, matched mass, uniform row bound, unweighted residual and the nonsimplex margin"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_COUPLED_TRANSLATION_TEST.md",
+            "sha256": "e9fd118913c7d2e30b19d68baa63374d32325aaa868f45d3938bd36c79597627",
+            "locator": "JT4, unoriented energy and normal residual"
+          },
+          {
+            "path": "plurality-stability/GAUSSIAN_SCORE_SUPPORT_FLOW.md",
+            "sha256": "7df4753a2687ef142c4f8d67d61320a8c5902ddfdfda61337c56bd6aec963797",
+            "locator": "PF1, the model price map"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-MIDPOINT-JUNCTION-INTERACTION",
+        "title": "Junction terms of the midpoint comparison",
+        "kind": "claim",
+        "scope": "For .9335 <= r < 1 and three proper arms of distinct pair types at an arbitrary common point, allowing extra proper two-ended curves, MJ2 bounds the normalized unoriented interaction difference below by the expected completed midpoint perimeter and speed defect minus the tripod perimeter, plus the explicit nonnegative junction term J. This alone imposes no quota bound.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_MIDPOINT_JUNCTION_COMPARISON.md",
+            "sha256": "bf23cbcf01c819f9d890b97a920871ce5eca66f01fe64f8cf2f17acc701df89b",
+            "locator": "MJ2 and (1)–(4), midpoint interaction and displaced junction terms"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_COUPLED_TRANSLATION_TEST.md",
+            "sha256": "e9fd118913c7d2e30b19d68baa63374d32325aaa868f45d3938bd36c79597627",
+            "locator": "JT4, unoriented energy and normal residual"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_ORIGIN_ARM_SURFACE_COMPARISON.md",
+            "sha256": "e4bda9a6fa005d6f297addd1ae676641f93565224596a3cd748bd686bc84cfb0",
+            "locator": "OA4, pointwise arclength comparison"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-MIDPOINT-TRIPOD-SLOPE",
+        "title": "Strict derivative comparison on a displaced tripod",
+        "kind": "claim",
+        "scope": "For .999 <= r < 1 a nonsimplex balanced planar Gaussian maximizer with exactly three simple proper arms from one vertex and any locally finite family of disjoint proper two-ended binary curves has strictly larger fixed-partition correlation derivative than the regular tripod. This excludes connected strict winners at a nonsimplex right contact on this band.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_MIDPOINT_JUNCTION_COMPARISON.md",
+            "sha256": "bf23cbcf01c819f9d890b97a920871ce5eca66f01fe64f8cf2f17acc701df89b",
+            "locator": "MJ1 and (5)–(8), swept areas, two Gaussian scales and quota absorption"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_AFFINE_WITNESS_COST.md",
+            "sha256": "2a608d0534da77860ba73bf2a0772971713d9ae8494bda624fa3b108dbad3a51",
+            "locator": "AW1–AW6, matched mass, uniform row bound, unweighted residual and the nonsimplex margin"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_CONDITIONAL_NORMALS.md",
+            "sha256": "07f492661d0fa6ec78cff3f9b585805fcea798e0c7718423887f4d3320b75cd5",
+            "locator": "CN1, unequal mass estimate"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_RANK_ROUNDING.md",
+            "sha256": "1978a811d919f2186593598580cb92395f64339614af1b23725e62f1da1de339",
+            "locator": "RR7, polar support bound"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_CENTROID_PENALTY.md",
+            "sha256": "2e7198008c9b40b554daa6dc1b4b57df2176352642968bf81f91b517bccf6c6f",
+            "locator": "CPV (3), model perimeter debit"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-FINITE-DISK-TRIVALENT-OBSTRUCTION",
+        "title": "Two trivalent junctions in a finite disk are necessary at a high-correlation right contact",
+        "kind": "claim",
+        "scope": "At .999 <= r < 1 every nonsimplex balanced planar Gaussian global maximizer with at most one trivalent vertex in the open disk of radius (1+5 sqrt(delta)) sqrt(2 log(10^12/delta^4)), delta=1-r, satisfies S_r prime(A) > S_r prime(T) at fixed cells. This permits closed curves, four-valent cusps and arbitrary exterior topology. A nonsimplex right contact therefore requires at least two such vertices in this disk.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_MIDPOINT_CYCLES.md",
+            "sha256": "2379b9aeb41d696a351a79f8d14d553dc6abaf168b9d8e635d1c7ee65a935b0b",
+            "locator": "MCL1–MCL3, continuation through cusps, erasure of cycles and truncation in a finite disk"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_MIDPOINT_JUNCTION_COMPARISON.md",
+            "sha256": "bf23cbcf01c819f9d890b97a920871ce5eca66f01fe64f8cf2f17acc701df89b",
+            "locator": "MJ1 and (5)–(8), swept areas, two Gaussian scales and quota absorption"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_GLOBAL_OBSTRUCTIONS.md",
+            "sha256": "275e05e2ba083cd9302a6920bbae4d6aa3143ecbd193d8b7d4550c8c569eb462",
+            "locator": "G1–G3 and G17, translation identities and spectral gap, and the junction analysis following G20"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_AFFINE_WITNESS_COST.md",
+            "sha256": "2a608d0534da77860ba73bf2a0772971713d9ae8494bda624fa3b108dbad3a51",
+            "locator": "AW1–AW6, matched mass, uniform row bound, unweighted residual and the nonsimplex margin"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_CONNECTED_NETWORK_TOPOLOGY.md",
+            "sha256": "9952294d3b9ce2f54c1b7a6b5f31bf764e321951b741de7528527087a3cc12d5",
+            "locator": "Local graph before the connected face count"
+          }
+        ]
+      },
+      {
+        "id": "EXT-PIS-LU-TWO-EXCEPTION-INPUTS",
+        "title": "Transition and approximation inputs for two exceptional labels",
+        "kind": "source",
+        "scope": "Lu v1 puts the interval between the first and second transitions at r log log(m-2) tending to log 2 with exactly two exceptional labels for large m. The ordinary residual, inner sign and decision estimates used in TE1 are imported with the hypotheses of Sections 23–27 and 31–32. This source gives approximations and quantitative comparison tools, leaving exact uniqueness open.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/TWO_EXCEPTIONAL_LABELS.md",
+            "sha256": "50e8554ba9f37d3a92a21683ba38f3a097aa23b9e4bb1cf5ed07dab82d0a04f4",
+            "locator": "Lu v1, Lemmas 23.3, 25.1, 25.4, 26.3, Theorems 31.4, 32.2, 32.3 and 32.6, with the estimates specified in (3)–(13)"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "PIS-TWO-EXCEPTIONAL-LABELS-UNDER-ORDINARY-PAIR-TRANSITIVITY",
+        "title": "Two exceptional labels under transitivity on ordinary pairs",
+        "kind": "claim",
+        "scope": "For sufficiently large m and r_1(m) < r < r_2(m), all unrestricted balanced Gaussian maximizers equivariant under an orthogonal action transitive on unordered ordinary pairs, allowing interchange of the exceptions, belong to at most one class. It is the fixed point of the priced gap and sign rule of TE1. This asserts neither existence of a maximizer with that symmetry nor unconditional uniqueness.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/TWO_EXCEPTIONAL_LABELS.md",
+            "sha256": "50e8554ba9f37d3a92a21683ba38f3a097aa23b9e4bb1cf5ed07dab82d0a04f4",
+            "locator": "TE1, the reference update, two margins, equivariant frame and ordinary transfers"
+          }
+        ]
       }
     ],
     "implications": [
@@ -828681,7 +828958,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "c20a70dc9b687d1652fee057a7c5df62303e06f298c1a4a3f2b03ea7b074b0ec",
+          "sha256": "ca7cf8d19780ec2b30de24331faa15c4bca9913e9ba516bf631100ece4fea238",
           "locator": "Unrestricted intervals. Union of the two closed inner endpoints and the intervening open interval, followed by fixed-rate balanced voting transfer."
         },
         "dependency_coverage": "partial"
@@ -828696,7 +828973,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "c20a70dc9b687d1652fee057a7c5df62303e06f298c1a4a3f2b03ea7b074b0ec",
+          "sha256": "ca7cf8d19780ec2b30de24331faa15c4bca9913e9ba516bf631100ece4fea238",
           "locator": "Opening target. Specialize k=3 and d>=2, then apply the balanced voting implication."
         },
         "dependency_coverage": "partial"
@@ -873647,7 +873924,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
-          "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+          "sha256": "39a3ce685fa9ca4554758df10881eb19cf1945a55b3bd35da44e0c51756eff0b",
           "locator": "ML2 deterministic voting"
         },
         "dependency_coverage": "partial"
@@ -873662,7 +873939,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
-          "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+          "sha256": "39a3ce685fa9ca4554758df10881eb19cf1945a55b3bd35da44e0c51756eff0b",
           "locator": "ML2 fixed-dimensional attainment"
         },
         "dependency_coverage": "partial"
@@ -873677,7 +873954,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
-          "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+          "sha256": "39a3ce685fa9ca4554758df10881eb19cf1945a55b3bd35da44e0c51756eff0b",
           "locator": "ML3 first-contact alternative"
         },
         "dependency_coverage": "partial"
@@ -874239,7 +874516,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
-          "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+          "sha256": "39a3ce685fa9ca4554758df10881eb19cf1945a55b3bd35da44e0c51756eff0b",
           "locator": "ML1 (2), cutoff and directed estimates for the two rows"
         },
         "dependency_coverage": "partial"
@@ -900005,6 +900282,133 @@
           "sha256": "6a147865808a8072c4d05f1d8145cbcc83b61dd17212c7c3e57e5f6186e35f95",
           "locator": "Theorem (Individual local density)."
         }
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-ADAPTIVE-WITNESS-RESIDUAL",
+        "premises": [
+          "EXT-PIS-MILMAN-NEEMAN-PERIMETER-MINIMUM-AND-UNIQUENESS",
+          "PIS-THREE-CELL-AFFINE-MATCHED-MASS",
+          "PIS-THREE-CELL-AFFINE-WITNESS-DERIVATIVE-COST",
+          "PIS-THREE-CELL-MAXIMIZER-EXTRINSIC-GAP-AND-FLUX",
+          "PIS-THREE-CELL-MAXIMIZER-FULL-ACTIVE-RANK",
+          "PIS-THREE-CELL-MEHLER-INTERFACE-ENERGY-DERIVATIVE-BOUND",
+          "PIS-THREE-CELL-ADAPTIVE-NORMAL-SATURATION",
+          "PIS-THREE-CELL-ADAPTIVE-SURFACE-LOWER-SEMICONTINUITY",
+          "PIS-THREE-CELL-SIMPLEX-WEIGHTED-PERIMETER-RIGHT-CONTACT"
+        ],
+        "conclusion": "PIS-THREE-CELL-ADAPTIVE-WITNESS-RESIDUAL",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_ADAPTIVE_WITNESS_TESTS.md",
+          "sha256": "dd183e8c57eb3e13ada466df8a232fffac1e4316332fb3f072886cbb3a6fd343",
+          "locator": "MW1, MW1a and MW2, metric gain, projection and simultaneous unweighted fit"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-MATCHED-WITNESS-DUAL-DENSITY",
+        "premises": [
+          "PIS-THREE-CELL-ADAPTIVE-WITNESS-RESIDUAL",
+          "PIS-THREE-CELL-GLOBAL-FLUX-MATRIX",
+          "PIS-THREE-CELL-AFFINE-PAIR-RIGIDITY"
+        ],
+        "conclusion": "PIS-THREE-CELL-MATCHED-WITNESS-DUAL-DENSITY",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_ADAPTIVE_WITNESS_TESTS.md",
+          "sha256": "dd183e8c57eb3e13ada466df8a232fffac1e4316332fb3f072886cbb3a6fd343",
+          "locator": "MW3–MW4, density of matched traces on a single pair and the finite matrix criterion"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-CONDITIONAL-WITNESS-AREA",
+        "premises": [
+          "PIS-THREE-CELL-ADAPTIVE-WITNESS-RESIDUAL",
+          "EXT-PIS-MILMAN-NEEMAN-PERIMETER-MINIMUM-AND-UNIQUENESS",
+          "PIS-ALL-CELL-MULTIBUBBLE-FUNCTIONAL-GRAPH-PERIMETER",
+          "PIS-THREE-CELL-ADAPTIVE-NORMAL-SATURATION",
+          "PIS-THREE-CELL-MEHLER-INTERFACE-ENERGY-DERIVATIVE-BOUND",
+          "PIS-THREE-CELL-AFFINE-MATCHED-MASS"
+        ],
+        "conclusion": "PIS-THREE-CELL-CONDITIONAL-WITNESS-AREA",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_CONDITIONAL_WITNESS_AREA.md",
+          "sha256": "47dbf23763b79e6849a1eb3e3426bd40ab48a89c0c31cf80a113176571d9dfec",
+          "locator": "CWA1–CWA5, conditional assignment, Jacobian identity and winding estimates"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-MIDPOINT-JUNCTION-INTERACTION",
+        "premises": [
+          "PIS-THREE-CELL-ORIGIN-ARM-DERIVATIVE-LOWER-BOUND",
+          "PIS-THREE-CELL-MEHLER-INTERFACE-ENERGY-DERIVATIVE-BOUND"
+        ],
+        "conclusion": "PIS-THREE-CELL-MIDPOINT-JUNCTION-INTERACTION",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_MIDPOINT_JUNCTION_COMPARISON.md",
+          "sha256": "bf23cbcf01c819f9d890b97a920871ce5eca66f01fe64f8cf2f17acc701df89b",
+          "locator": "MJ2 and (1)–(4), midpoint interaction and displaced junction terms"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-MIDPOINT-TRIPOD-SLOPE",
+        "premises": [
+          "PIS-THREE-CELL-MIDPOINT-JUNCTION-INTERACTION",
+          "EXT-PIS-MILMAN-NEEMAN-PERIMETER-MINIMUM-AND-UNIQUENESS",
+          "PIS-THREE-CELL-CONDITIONAL-NORMAL-MEANS",
+          "PIS-THREE-CELL-RANK-ROUNDING",
+          "PIS-THREE-CELL-GLOBAL-INTERFACE-LENGTH",
+          "PIS-THREE-CELL-CENTROID-PENALTY",
+          "PIS-THREE-CELL-EXPLICIT-UNORIENTED-INTERACTION-GAP",
+          "PIS-THREE-CELL-CONNECTED-GLOBAL-MAXIMIZER-SINGLE-TRIPOD-TOPOLOGY",
+          "PIS-THREE-CELL-SIMPLEX-WEIGHTED-PERIMETER-RIGHT-CONTACT"
+        ],
+        "conclusion": "PIS-THREE-CELL-MIDPOINT-TRIPOD-SLOPE",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_MIDPOINT_JUNCTION_COMPARISON.md",
+          "sha256": "bf23cbcf01c819f9d890b97a920871ce5eca66f01fe64f8cf2f17acc701df89b",
+          "locator": "MJ1 and (5)–(8), swept areas, two Gaussian scales and quota absorption"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-FINITE-DISK-TRIVALENT-OBSTRUCTION",
+        "premises": [
+          "PIS-THREE-CELL-MIDPOINT-JUNCTION-INTERACTION",
+          "PIS-THREE-CELL-MIDPOINT-TRIPOD-SLOPE",
+          "PIS-THREE-CELL-MAXIMIZER-REGULAR-TRIPLE-STRUCTURE",
+          "PIS-THREE-CELL-CONNECTED-WINNER-INTERFACE-TOPOLOGY",
+          "PIS-THREE-CELL-AFFINE-WITNESS-DERIVATIVE-COST",
+          "PIS-THREE-CELL-EXPLICIT-UNORIENTED-INTERACTION-GAP"
+        ],
+        "conclusion": "PIS-THREE-CELL-FINITE-DISK-TRIVALENT-OBSTRUCTION",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_MIDPOINT_CYCLES.md",
+          "sha256": "2379b9aeb41d696a351a79f8d14d553dc6abaf168b9d8e635d1c7ee65a935b0b",
+          "locator": "MCL1–MCL3, continuation through cusps, erasure of cycles and truncation in a finite disk"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-TWO-EXCEPTIONAL-LABELS-UNDER-ORDINARY-PAIR-TRANSITIVITY",
+        "premises": [
+          "EXT-PIS-LU-TWO-EXCEPTION-INPUTS"
+        ],
+        "conclusion": "PIS-TWO-EXCEPTIONAL-LABELS-UNDER-ORDINARY-PAIR-TRANSITIVITY",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/TWO_EXCEPTIONAL_LABELS.md",
+          "sha256": "50e8554ba9f37d3a92a21683ba38f3a097aa23b9e4bb1cf5ed07dab82d0a04f4",
+          "locator": "TE1, the reference update, two margins, equivariant frame and ordinary transfers"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1001625,7 +1002029,8 @@
             "https://arxiv.org/html/1805.10961v3",
             "https://doi.org/10.4007/annals.2022.195.1.2",
             "https://annals.math.princeton.edu/2022/195-1/p02",
-            "https://arxiv.org/abs/1805.10961"
+            "https://arxiv.org/abs/1805.10961",
+            "https://arxiv.org/pdf/1805.10961v3"
           ],
           "local_sources": [],
           "identifiers": {
@@ -1001797,6 +1002202,30 @@
             {
               "path": "plurality-stability/THREE_CELL_AFFINE_WITNESS_COST.md",
               "locator": "Theorem 1.1, two-cell conditional isoperimetry in AW4 and balanced three-cell perimeter in AW5",
+              "nodes": [
+                "EXT-PIS-MILMAN-NEEMAN-PERIMETER-MINIMUM-AND-UNIQUENESS"
+              ],
+              "role": "mathematical_input"
+            },
+            {
+              "path": "plurality-stability/THREE_CELL_ADAPTIVE_WITNESS_TESTS.md",
+              "locator": "Theorem 1.1, binary perimeter and balanced three-cell perimeter in MW1 and MW1a",
+              "nodes": [
+                "EXT-PIS-MILMAN-NEEMAN-PERIMETER-MINIMUM-AND-UNIQUENESS"
+              ],
+              "role": "mathematical_input"
+            },
+            {
+              "path": "plurality-stability/THREE_CELL_CONDITIONAL_WITNESS_AREA.md",
+              "locator": "Theorems 1.1–1.2, perimeter and uniqueness for the conditional three-cell masses in CWA3",
+              "nodes": [
+                "EXT-PIS-MILMAN-NEEMAN-PERIMETER-MINIMUM-AND-UNIQUENESS"
+              ],
+              "role": "mathematical_input"
+            },
+            {
+              "path": "plurality-stability/THREE_CELL_MIDPOINT_JUNCTION_COMPARISON.md",
+              "locator": "Theorem 1.1, unequal-mass perimeter and binary bounds for (7)",
               "nodes": [
                 "EXT-PIS-MILMAN-NEEMAN-PERIMETER-MINIMUM-AND-UNIQUENESS"
               ],
@@ -1036847,7 +1037276,9 @@
             "arxiv": "2612.31389"
           },
           "urls": [
-            "https://arxiv.org/pdf/2612.31389"
+            "https://arxiv.org/pdf/2612.31389",
+            "https://arxiv.org/pdf/2612.31389v1",
+            "https://arxiv.org/pdf/2612.31389v1#page=206"
           ],
           "local_sources": [],
           "resource_type": "paper",
@@ -1036972,6 +1037403,15 @@
               "nodes": [
                 "PIS-TRANSITIVE-SIMPLEX"
               ]
+            },
+            {
+              "path": "plurality-stability/TWO_EXCEPTIONAL_LABELS.md",
+              "locator": "v1, Lemmas 23.3, 25.1, 25.4, 26.3, 26.5, Proposition 26.6, Theorems 31.4, 32.2, 32.3, 32.6 and Question 40.3",
+              "nodes": [
+                "EXT-PIS-LU-TWO-EXCEPTION-INPUTS",
+                "PIS-TWO-EXCEPTIONAL-LABELS-UNDER-ORDINARY-PAIR-TRANSITIVITY"
+              ],
+              "role": "mathematical_input"
             }
           ],
           "verification": "source_read",
@@ -1360096,7 +1360536,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "c20a70dc9b687d1652fee057a7c5df62303e06f298c1a4a3f2b03ea7b074b0ec",
+          "sha256": "ca7cf8d19780ec2b30de24331faa15c4bca9913e9ba516bf631100ece4fea238",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -1360664,12 +1361104,19 @@
             "PIS-THREE-CELL-ANGULAR-HEAT-NESTED-NOISE-TEST",
             "PIS-THREE-CELL-MOVING-CENTRES-JOINT-TEST",
             "PIS-THREE-CELL-INDIVIDUAL-AXES-RIGIDITY",
-            "PIS-THREE-CELL-MOVING-CENTRES-COMMON-CURVE"
+            "PIS-THREE-CELL-MOVING-CENTRES-COMMON-CURVE",
+            "PIS-THREE-CELL-ADAPTIVE-WITNESS-RESIDUAL",
+            "PIS-THREE-CELL-MATCHED-WITNESS-DUAL-DENSITY",
+            "PIS-THREE-CELL-CONDITIONAL-WITNESS-AREA",
+            "PIS-THREE-CELL-MIDPOINT-JUNCTION-INTERACTION",
+            "PIS-THREE-CELL-MIDPOINT-TRIPOD-SLOPE",
+            "PIS-THREE-CELL-FINITE-DISK-TRIVALENT-OBSTRUCTION"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
             "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
-            "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED"
+            "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED",
+            "GAP-PIS-THREE-CELL-CONSTRAINED-ADAPTIVE-SLOPE"
           ],
           "statements": [],
           "explanation": "Current unrestricted intervals and disjoint .920 checkpoint case split with the remaining implications"
@@ -1425348,7 +1425795,7 @@
         },
         {
           "path": "plurality-stability/MANY_LABEL_TRANSITIONS.md",
-          "sha256": "7a18caeb614e275868002588c066dd10518ffde1ae5421f10cb163d169c4fc7f",
+          "sha256": "39a3ce685fa9ca4554758df10881eb19cf1945a55b3bd35da44e0c51756eff0b",
           "role": "proof",
           "claims": [
             "PIS-MANY-LABEL-FINITE-COUNTEREXAMPLES",
@@ -1425363,7 +1425810,8 @@
           ],
           "dependencies": [
             "PIS-POSITIVE-CORRELATION-MAXIMIZER-COMPACTNESS",
-            "PIS-FIRST-TRANSITION-TIE-OR-INTERFACE-ZERO-MODE"
+            "PIS-FIRST-TRANSITION-TIE-OR-INTERFACE-ZERO-MODE",
+            "PIS-TWO-EXCEPTIONAL-LABELS-UNDER-ORDINARY-PAIR-TRANSITIVITY"
           ],
           "gaps": [
             "GAP-PIS-ALL-CELL-POSITIVE-CORRELATION",
@@ -1451746,6 +1452194,122 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_ADAPTIVE_WITNESS_TESTS.md",
+          "sha256": "dd183e8c57eb3e13ada466df8a232fffac1e4316332fb3f072886cbb3a6fd343",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-ADAPTIVE-WITNESS-RESIDUAL",
+            "PIS-THREE-CELL-MATCHED-WITNESS-DUAL-DENSITY"
+          ],
+          "dependencies": [
+            "EXT-PIS-MILMAN-NEEMAN-PERIMETER-MINIMUM-AND-UNIQUENESS",
+            "PIS-THREE-CELL-ADAPTIVE-NORMAL-SATURATION",
+            "PIS-THREE-CELL-ADAPTIVE-SURFACE-LOWER-SEMICONTINUITY",
+            "PIS-THREE-CELL-AFFINE-MATCHED-MASS",
+            "PIS-THREE-CELL-AFFINE-PAIR-RIGIDITY",
+            "PIS-THREE-CELL-AFFINE-WITNESS-DERIVATIVE-COST",
+            "PIS-THREE-CELL-GLOBAL-FLUX-MATRIX",
+            "PIS-THREE-CELL-MAXIMIZER-EXTRINSIC-GAP-AND-FLUX",
+            "PIS-THREE-CELL-MAXIMIZER-FULL-ACTIVE-RANK",
+            "PIS-THREE-CELL-MEHLER-INTERFACE-ENERGY-DERIVATIVE-BOUND",
+            "PIS-THREE-CELL-SIMPLEX-WEIGHTED-PERIMETER-RIGHT-CONTACT"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-CONSTRAINED-ADAPTIVE-SLOPE",
+            "GAP-PIS-THREE-CELL-SHARP-LABEL-PLANE-SURFACE-STRESS"
+          ],
+          "statements": [],
+          "explanation": "MW1–MW4 combine the metric gain with affine witnesses and give a finite test criterion. The sign across different maximizing shapes remains open."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_CONDITIONAL_WITNESS_AREA.md",
+          "sha256": "47dbf23763b79e6849a1eb3e3426bd40ab48a89c0c31cf80a113176571d9dfec",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-CONDITIONAL-WITNESS-AREA"
+          ],
+          "dependencies": [
+            "EXT-PIS-MILMAN-NEEMAN-PERIMETER-MINIMUM-AND-UNIQUENESS",
+            "PIS-ALL-CELL-MULTIBUBBLE-FUNCTIONAL-GRAPH-PERIMETER",
+            "PIS-THREE-CELL-ADAPTIVE-NORMAL-SATURATION",
+            "PIS-THREE-CELL-ADAPTIVE-WITNESS-RESIDUAL",
+            "PIS-THREE-CELL-AFFINE-MATCHED-MASS",
+            "PIS-THREE-CELL-MEHLER-INTERFACE-ENERGY-DERIVATIVE-BOUND"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-CONSTRAINED-ADAPTIVE-SLOPE",
+            "GAP-PIS-THREE-CELL-SHARP-LABEL-PLANE-SURFACE-STRESS"
+          ],
+          "statements": [],
+          "explanation": "CWA1–CWA5 isolate a joint shortfall in same-tag energy and posterior area, with conditional and original witness terms."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_MIDPOINT_JUNCTION_COMPARISON.md",
+          "sha256": "bf23cbcf01c819f9d890b97a920871ce5eca66f01fe64f8cf2f17acc701df89b",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-MIDPOINT-JUNCTION-INTERACTION",
+            "PIS-THREE-CELL-MIDPOINT-TRIPOD-SLOPE"
+          ],
+          "dependencies": [
+            "EXT-PIS-MILMAN-NEEMAN-PERIMETER-MINIMUM-AND-UNIQUENESS",
+            "PIS-THREE-CELL-CENTROID-PENALTY",
+            "PIS-THREE-CELL-CONDITIONAL-NORMAL-MEANS",
+            "PIS-THREE-CELL-CONNECTED-GLOBAL-MAXIMIZER-SINGLE-TRIPOD-TOPOLOGY",
+            "PIS-THREE-CELL-EXPLICIT-UNORIENTED-INTERACTION-GAP",
+            "PIS-THREE-CELL-GLOBAL-INTERFACE-LENGTH",
+            "PIS-THREE-CELL-MEHLER-INTERFACE-ENERGY-DERIVATIVE-BOUND",
+            "PIS-THREE-CELL-ORIGIN-ARM-DERIVATIVE-LOWER-BOUND",
+            "PIS-THREE-CELL-RANK-ROUNDING",
+            "PIS-THREE-CELL-SIMPLEX-WEIGHTED-PERIMETER-RIGHT-CONTACT"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-CONSTRAINED-ADAPTIVE-SLOPE",
+            "GAP-PIS-THREE-CELL-SHARP-LABEL-PLANE-SURFACE-STRESS"
+          ],
+          "statements": [],
+          "explanation": "MJ2 compares the junction terms through the intermediate range. The quota absorption in MJ1 requires .999 <= r < 1 and the stated topology."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_MIDPOINT_CYCLES.md",
+          "sha256": "2379b9aeb41d696a351a79f8d14d553dc6abaf168b9d8e635d1c7ee65a935b0b",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-FINITE-DISK-TRIVALENT-OBSTRUCTION"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-AFFINE-WITNESS-DERIVATIVE-COST",
+            "PIS-THREE-CELL-CONNECTED-WINNER-INTERFACE-TOPOLOGY",
+            "PIS-THREE-CELL-EXPLICIT-UNORIENTED-INTERACTION-GAP",
+            "PIS-THREE-CELL-MAXIMIZER-REGULAR-TRIPLE-STRUCTURE",
+            "PIS-THREE-CELL-MIDPOINT-JUNCTION-INTERACTION",
+            "PIS-THREE-CELL-MIDPOINT-TRIPOD-SLOPE"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-CONSTRAINED-ADAPTIVE-SLOPE",
+            "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED"
+          ],
+          "statements": [],
+          "explanation": "MCL1–MCL3 handle closed strands and cut ends. The estimate leaves two or more trivalent vertices inside the explicit disk open."
+        },
+        {
+          "path": "plurality-stability/TWO_EXCEPTIONAL_LABELS.md",
+          "sha256": "50e8554ba9f37d3a92a21683ba38f3a097aa23b9e4bb1cf5ed07dab82d0a04f4",
+          "role": "proof",
+          "claims": [
+            "EXT-PIS-LU-TWO-EXCEPTION-INPUTS",
+            "PIS-TWO-EXCEPTIONAL-LABELS-UNDER-ORDINARY-PAIR-TRANSITIVITY"
+          ],
+          "dependencies": [
+            "PIS-TRANSITIVE-SIMPLEX"
+          ],
+          "gaps": [
+            "GAP-PIS-SEVERAL-EXCEPTIONAL-CELLS"
+          ],
+          "statements": [],
+          "explanation": "TE1 compares simultaneous ties throughout the moving transition window under ordinary pair symmetry. The fixed-correlation all-label theorem is context only."
         }
       ]
     },
