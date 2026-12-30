@@ -206626,7 +206626,7 @@
           "sources": [
             {
               "path": "combinatorics/KEMPE_FLOW.md",
-              "sha256": "0c22fce0b0fbe6ce44880833a8f39d1efbe12b0de50db8339256989aaa7699c8",
+              "sha256": "eb980992efaaa435bedd2687a7ab77eff061a62e2fc2ead68c0c340522cfce8a",
               "locator": "Theorem (Transfers along high edges)."
             }
           ]
@@ -206718,6 +206718,38 @@
               "path": "combinatorics/KEMPE_FORK.md",
               "sha256": "62ea1887687f26cc10d2ddc5543d176c11c86d6fd1013f765e3c66932376b6b2",
               "locator": "Theorem (Branching sevens with independent high neighbours)."
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_kempe_mixed.py",
+          "artifact_hash": "sha256:285d411ccb671a2d6da3b7e059a7350173274065cabb81a668a1671101f7cab2",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/KEMPE_MIXED.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_kempe_mixed.py",
+            "combinatorics/replay/check_kempe_subsets.cpp",
+            "combinatorics/replay/check_kempe_paths.py",
+            "combinatorics/replay/check_kempe_flow.py",
+            "combinatorics/replay/check_kempe_charge.py",
+            "combinatorics/replay/check_kempe_adjacent.py",
+            "combinatorics/replay/check_kempe_ring_controls.py"
+          ],
+          "id": "COMB-KEMPE-MIXED",
+          "title": "Transfers with no exceptional leaves",
+          "scope": "In a least triangulated counterexample the high subgraph has at least twelve vertices of full degree at most eleven and high degree at least two. The sum of min(2,12−d) over high vertices with at least two high neighbours is at least 24. Separately, a positive path share p from a seven leaving W+p positive at a higher leaf requires receiver degree nine through eleven, two high neighbours at the sender and p equal to one half or one.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal replay using 139 complete rankings and seven missing single errors, with five direct small controls and odd-wheel checks up to length nineteen. The leaf conclusion for the transfer charge does not apply directly to the distinct path sum.",
+          "sources": [
+            {
+              "path": "combinatorics/KEMPE_MIXED.md",
+              "sha256": "aac9a0dc825166a61eb69475f5ca7555fb82bf52c964586353fef96a20c28093",
+              "locator": "Theorem (Transfers with no exceptional leaves)."
             }
           ]
         },
@@ -207242,7 +207274,7 @@
         "The repair polynomial counts disjoint alternating cycles. Its least exponent is unbounded even at minimum degree five without separating triangles. The examples still have separating quadrilaterals. They do not bound the number of successive exchanges using intermediate matchings.",
         "A strict projective witness requires at least 40 points, rank at least twelve and nullity at least fourteen. Pairwise independence detects the fractional family even in projection. Disjoint supports of weights at most seven covering 20/21 of the positions exclude a gain in every dimension. At rank seven and length sixteen N≥43543. The two-basis minima at ranks seven and eight are 85291 and 390625.",
         "At degrees five and five or five and six a prescribed transfer can lie in a bad exterior class even when a transfer with identical contacts succeeds. A single deletion class can fail at both low neighbours. Bad classes containing transfers have at least 72 and 104 members respectively. Choosing a successful class without a catalogue remains open.",
-        "The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers require at least twelve positive high vertices. A different division of charge excludes arbitrary unions of paths and cycles of sevens. If all high vertices are sevens and induce no triangle, at least 24 have three high neighbours. The general charge sum remains open."
+        "The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers require at least twelve vertices of degree seven through eleven with at least two high neighbours. A different division of charge excludes arbitrary unions of paths and cycles of sevens. If all high vertices are sevens and induce no triangle, at least 24 have three high neighbours. The general charge sum remains open."
       ]
     },
     {
@@ -534349,6 +534381,54 @@
         "evidence_type": "exact_certificate"
       },
       {
+        "id": "SRC-COMB-MIXED-TEST",
+        "title": "Full interval orbits and mixed-degree transfer tests",
+        "scope": "Generate the two-star tests at a positive seven-leaf and at an edge flanked on both sides by two fives, including multiple senders and positive path assignments to an eight-leaf. Verify all-subset interval closure and missing contractions on walks through length nineteen. Compare with direct controls and odd wheels.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_kempe_mixed.py",
+            "sha256": "285d411ccb671a2d6da3b7e059a7350173274065cabb81a668a1671101f7cab2",
+            "locator": "controls, direct, compare, joint, matchable, masks, cover, twelve, eight, candidates, cases and check"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_subsets.cpp",
+            "sha256": "2e43cc09afbba2aff5474c8795fa9a1fe9ef9ee439d1e1953ceeccfa145d72ed",
+            "locator": "Disk, Table, Ring, Fill, permute, Work, obstruction and solve"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_paths.py",
+            "sha256": "e17cd0594c05460392a7d40adfa6d0d712e09866c954c1d070a5cc48f112f47e",
+            "locator": "links, after, degrees and share"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_flow.py",
+            "sha256": "d1f8f699ce9381c081e77caac656ebd71f4e00b6de440b958836c1b23f976b95",
+            "locator": "star for controls"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_charge.py",
+            "sha256": "a4fa844b48a3e0cdf0ec3ad31432ab7a3b35259988284b54b3252a4cf522c4ef",
+            "locator": "failures for controls"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_adjacent.py",
+            "sha256": "5cdce7b738ee0a6cf5bab48c9ecc6cc04b59e738c09efca5e9f9714f022c88d7",
+            "locator": "signatures for controls"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_ring_controls.py",
+            "sha256": "d6aed286434a13c0f174fd2eb2f0b078a649aba126242ccc172ba9d4d65e7575",
+            "locator": "ring_words and can_fill for controls"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
         "id": "SRC-COMB-KEMPE-CUTS",
         "title": "Six planar triangulations and the two local contact tables",
         "scope": "Generate each trapped Kempe class from one seed, enumerate all sums by minimum length, solve both first-bit lifts and all second bits, verify every edge and count distinct planes. Check both local replacements and the initial disk and class.",
@@ -534614,11 +534694,6 @@
             "locator": "Replay and remaining charge"
           },
           {
-            "path": "combinatorics/KEMPE_FLOW.md",
-            "sha256": "0c22fce0b0fbe6ce44880833a8f39d1efbe12b0de50db8339256989aaa7699c8",
-            "locator": "Replay and remaining charge"
-          },
-          {
             "path": "combinatorics/KEMPE_CHAIN.md",
             "sha256": "2d6bfc63968ddd4f0cff80b24002a059535b74828de15c7f850a7d8c0ae6c0a7",
             "locator": "Replay and remaining charge"
@@ -534632,9 +534707,19 @@
             "path": "combinatorics/KEMPE_FORK.md",
             "sha256": "62ea1887687f26cc10d2ddc5543d176c11c86d6fd1013f765e3c66932376b6b2",
             "locator": "Replay and remaining charge"
+          },
+          {
+            "path": "combinatorics/KEMPE_FLOW.md",
+            "sha256": "eb980992efaaa435bedd2687a7ab77eff061a62e2fc2ead68c0c340522cfce8a",
+            "locator": "Replay and remaining charge"
+          },
+          {
+            "path": "combinatorics/KEMPE_MIXED.md",
+            "sha256": "aac9a0dc825166a61eb69475f5ca7555fb82bf52c964586353fef96a20c28093",
+            "locator": "Replay and remaining charge"
           }
         ],
-        "next_action": "In the triangle-free case of sevens, bound the positive middle assignments and the cost of fives with five high neighbours. Extend the sum to high triangles and vertices of degree eight and above.",
+        "next_action": "Control positive middle assignments and fives surrounded by high vertices in the triangle-free case of sevens. For the path sum at higher leaves, settle small positive shares at degrees nine through eleven and the charge remaining without positive assignments. Bound the other higher degrees and high triangles.",
         "assessment": "Prescribing the transfer fails at both edge types even with identical contacts. Prescribing one starting class and allowing both low neighbours can also fail. All three spheres have successful classes on the same edges."
       },
       {
@@ -858349,7 +858434,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_FLOW.md",
-          "sha256": "0c22fce0b0fbe6ce44880833a8f39d1efbe12b0de50db8339256989aaa7699c8",
+          "sha256": "eb980992efaaa435bedd2687a7ab77eff061a62e2fc2ead68c0c340522cfce8a",
           "locator": "Theorem (Transfers along high edges)."
         }
       },
@@ -858415,6 +858500,28 @@
           "path": "combinatorics/KEMPE_FORK.md",
           "sha256": "62ea1887687f26cc10d2ddc5543d176c11c86d6fd1013f765e3c66932376b6b2",
           "locator": "Theorem (Branching sevens with independent high neighbours)."
+        }
+      },
+      {
+        "id": "RULE-COMB-KEMPE-MIXED",
+        "premises": [
+          "SRC-COMB-MIXED-TEST",
+          "COMB-KEMPE-FLOW",
+          "COMB-KEMPE-PATHS",
+          "COMB-KEMPE-FRINGE",
+          "COMB-KEMPE-SINGLE",
+          "COMB-KEMPE-CHARGE",
+          "SRC-COMB-KEMPE-SEPARATORS",
+          "COMB-KEMPE-INTERVALS",
+          "COMB-PLANAR-INCIDENCES"
+        ],
+        "conclusion": "COMB-KEMPE-MIXED",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/KEMPE_MIXED.md",
+          "sha256": "aac9a0dc825166a61eb69475f5ca7555fb82bf52c964586353fef96a20c28093",
+          "locator": "Theorem (Transfers with no exceptional leaves)."
         }
       },
       {
@@ -1457053,7 +1457160,7 @@
         },
         {
           "path": "combinatorics/KEMPE_FLOW.md",
-          "sha256": "0c22fce0b0fbe6ce44880833a8f39d1efbe12b0de50db8339256989aaa7699c8",
+          "sha256": "eb980992efaaa435bedd2687a7ab77eff061a62e2fc2ead68c0c340522cfce8a",
           "role": "evidence",
           "claims": [
             "COMB-KEMPE-FLOW"
@@ -1457938,6 +1458045,69 @@
             }
           ],
           "explanation": "Odd Fourier minor of eigenform squares using an induction modulo two and the specialized integral matrix factorization of BC1."
+        },
+        {
+          "path": "combinatorics/replay/check_kempe_mixed.py",
+          "sha256": "285d411ccb671a2d6da3b7e059a7350173274065cabb81a668a1671101f7cab2",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-COMB-MIXED-TEST",
+            "SRC-COMB-PATHS-TEST",
+            "SRC-COMB-FLOW-TEST",
+            "SRC-COMB-CHARGE-TEST",
+            "SRC-COMB-ADJACENT-TEST"
+          ],
+          "gaps": [],
+          "explanation": "Generate the two-star tests at a positive seven-leaf and at an edge flanked on both sides by two fives, including multiple senders and positive path assignments to an eight-leaf. Verify all-subset interval closure and missing contractions on walks through length nineteen. Compare with direct controls and odd wheels.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/replay/check_kempe_subsets.cpp",
+          "sha256": "2e43cc09afbba2aff5474c8795fa9a1fe9ef9ee439d1e1953ceeccfa145d72ed",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-COMB-MIXED-TEST"
+          ],
+          "gaps": [],
+          "explanation": "Check all subsets of paired intervals by bit intersections, then test for missing single-edge errors on the remaining states.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/KEMPE_MIXED.md",
+          "sha256": "aac9a0dc825166a61eb69475f5ca7555fb82bf52c964586353fef96a20c28093",
+          "role": "evidence",
+          "claims": [
+            "COMB-KEMPE-MIXED"
+          ],
+          "dependencies": [
+            "SRC-COMB-MIXED-TEST",
+            "COMB-KEMPE-FLOW",
+            "COMB-KEMPE-PATHS",
+            "COMB-KEMPE-FRINGE",
+            "COMB-KEMPE-SINGLE",
+            "COMB-KEMPE-CHARGE",
+            "SRC-COMB-KEMPE-SEPARATORS",
+            "COMB-KEMPE-INTERVALS",
+            "COMB-PLANAR-INCIDENCES"
+          ],
+          "gaps": [
+            "GAP-COMB-KEMPE-ADJACENT"
+          ],
+          "explanation": "Move the charge off every high leaf and constrain positive path assignments on mixed edges.",
+          "statements": [
+            {
+              "locator": "Theorem (Transfers with no exceptional leaves).",
+              "kind": "theorem",
+              "line": 15,
+              "title": "Theorem (Transfers with no exceptional leaves).",
+              "nodes": [
+                "COMB-KEMPE-MIXED"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
         }
       ]
     },

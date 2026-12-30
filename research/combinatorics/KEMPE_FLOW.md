@@ -286,3 +286,7 @@ charge to offset the rest.
 A [spacing argument](KEMPE_CHAIN.md) keeps additional negative
 half units before the transfers. It separates positive sevens of
 degree at most two in the high subgraph.
+
+The [mixed-degree calculation](KEMPE_MIXED.md) extends rule 2
+to every positive leaf. It removes the term for mixed edges
+from the upper bound on the total charge.

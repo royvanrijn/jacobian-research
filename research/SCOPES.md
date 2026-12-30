@@ -134049,7 +134049,7 @@ A strict projective witness requires at least 40 points, rank at least twelve an
 
 At degrees five and five or five and six a prescribed transfer can lie in a bad exterior class even when a transfer with identical contacts succeeds. A single deletion class can fail at both low neighbours. Bad classes containing transfers have at least 72 and 104 members respectively. Choosing a successful class without a catalogue remains open.
 
-The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers require at least twelve positive high vertices. A different division of charge excludes arbitrary unions of paths and cycles of sevens. If all high vertices are sevens and induce no triangle, at least 24 have three high neighbours. The general charge sum remains open.
+The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers require at least twelve vertices of degree seven through eleven with at least two high neighbours. A different division of charge excludes arbitrary unions of paths and cycles of sevens. If all high vertices are sevens and induce no triangle, at least 24 have three high neighbours. The general charge sum remains open.
 
 ### COMB-PETERSEN-52
 
@@ -136980,6 +136980,20 @@ The rank-four weights give a strict comparison at every positively charged verte
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal replay using 212 ordinary and 105 heavy marked cases, two tests on a private flank and the written charge accounting. Positive middle assignments and fives with five high neighbours remain possible.
+
+### COMB-KEMPE-MIXED
+
+[Transfers with no exceptional leaves](combinatorics/KEMPE_MIXED.md)
+
+**Exact scope:** In a least triangulated counterexample the high subgraph has at least twelve vertices of full degree at most eleven and high degree at least two. The sum of min(2,12−d) over high vertices with at least two high neighbours is at least 24. Separately, a positive path share p from a seven leaving W+p positive at a higher leaf requires receiver degree nine through eleven, two high neighbours at the sender and p equal to one half or one.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal replay using 139 complete rankings and seven missing single errors, with five direct small controls and odd-wheel checks up to length nineteen. The leaf conclusion for the transfer charge does not apply directly to the distinct path sum.
 
 ### COMB-PARITY-JOINS
 
