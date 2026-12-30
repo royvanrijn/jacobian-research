@@ -541,6 +541,9 @@ inert contribution of M79 gives \(3/16+3/16=3/8\).
 The \(1/16\) from M85 has \(3\mid D\) and works in every weight.
 This gives \(7/16\) with the same seven weight classes. \(\square\)
 
+[The paired twist result M89](MAEDA_TWIST_IWASAWA.md#paired-twists-and-the-three-lower-bounds)
+adds the other ramified family, raising this bound to \(1/2\).
+
 ### Remaining weights and checks
 
 If \(3\nmid h(-3D)\) and vanishing occurs, every prime over

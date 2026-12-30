@@ -72744,7 +72744,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** M78–M79 settle discriminant 17 in every admissible weight and give lower proportion at least 3/16 outside Xue among all positive fundamental discriminants. Eventual nonvanishing for every fixed fundamental discriminant stays open. The same bound holds under fixed local conditions away from three. At split three, boundary functions obstruct the direct period argument.
 
-**Authored scope assessment:** M80–M81 give a two-variable split comparison and lower density 3/8 outside Xue among positive fundamental discriminants simultaneously for weights divisible by four outside 0 and 2 modulo nine. The 3/8 bound in all admissible weights remains open. M84–M85 add 1/16 at ramified three for a total of 1/4 in all weights and 7/16 in the seven classes. M86 treats negative split discriminants by a divided L-value. M82–M83 give lower density 3/16 outside Xue among negative discriminants in every admissible weight, also after fixed local conditions away from three.
+**Authored scope assessment:** M80–M86 give split, inert and ramified comparisons. M87–M89 identify the divided value with cyclotomic λ₃=1 and count its failures by cubic fields. Outside Xue the lower densities for all admissible weights are 5/16 positive and 3/8 negative. The positive bound is 1/2 for weights divisible by four outside 0 and 2 modulo nine. The all-weight positive 3/8 target remains open. M90 uses a separate preprint input for the second moment and an upper density 9/16 for the split arithmetic test only.
 
 **Authored scope assessment:** M42–M47 test block discriminant characters simultaneously. On one unbounded sequence every embedded quadratic field has discriminant above exp(c√log m) and every fixed nontrivial field is eventually excluded. Full symmetry still requires transitivity and control of varying fields. The sign certificates at 388 and 772 concern known weights.
 
@@ -128768,6 +128768,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written application of M82 and M84 with their rank tests. Internal only.
 
+### ARITH-MAEDA-TWIST-IWASAWA
+
+[The divided twist residue detects cyclotomic lambda one](arithmetic/MAEDA_TWIST_IWASAWA.md)
+
+**Exact scope:** For negative fundamental D=−n split at three, L(−1,χ_{3n})/3 is integral at three. Its residue is nonzero iff the cyclotomic λ₃ of Q(√D) is one, equivalently iff no nonzero anti-invariant ray character to F₃ modulo nine kills both local uniformizer idèles.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. The checker only tests small examples and local congruences. See VERIFY-ARITH-MAEDA-TWISTS.
+
+### ARITH-MAEDA-TWIST-CUBIC-LINES
+
+[Cyclotomic lambda one for at least half the split imaginary quadratic fields](arithmetic/MAEDA_TWIST_IWASAWA.md)
+
+**Exact scope:** For negative fundamental D split at three the obstruction lines correspond to complex cubics without total ramification away from three, split at three with discriminant D or cyclotomic cubic at three with discriminant 81D. The means are 1/6 and 1/3. At |D|<X the count with λ₃=1 exceeds half the family size by at least bX^(5/6) for some b>0 and all sufficiently large X, also with fixed compatible quadratic local conditions away from three.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. The checker only tests small examples and local congruences. See VERIFY-ARITH-MAEDA-TWISTS.
+
+### ARITH-MAEDA-TWIST-PAIRED-DENSITIES
+
+[Complete twist nonvanishing outside Xue for 5/16 positive and 3/8 negative in lower density](arithmetic/MAEDA_TWIST_IWASAWA.md)
+
+**Exact scope:** At least half in lower density of negative fundamental D prime to three, separately split and inert, give complete nonvanishing outside Xue for both D and −3D in all respective admissible level-one weights k=2w≥12. The lower bounds among all fundamental discriminants are 5/16 positive, 3/8 negative and 1/2 positive for 4|k with k mod 9 outside {0,2}. All are simultaneous in the indicated weights with fixed compatible local conditions away from three.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. The checker only tests small examples and local congruences. See VERIFY-ARITH-MAEDA-TWISTS.
+
+### ARITH-MAEDA-TWIST-LOGARITHMIC-MOMENTS
+
+[Second moment of locally cyclotomic cubic characters and comparison with class numbers](arithmetic/MAEDA_TWIST_IWASAWA_MOMENT.md)
+
+**Exact scope:** For split negative fundamental D as in M88, let v count locally cyclotomic anti-invariant cubic characters including zero and H be the ordinary 3-torsion size. Using Bhargava 2612.02815v1, the means of v² and Hv are 6 and 14/3. The upper density of λ₃=1 is at most 9/16. Both (H,v)=(3,1) and (1,3) have lower density at least 1/6. These are bounds on the test alone.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. The checker only tests small examples and local congruences. See VERIFY-ARITH-MAEDA-TWISTS. The marked count and moments use the cited Hexagon preprint. The lower density in M88 does not require this input.
+
 ### ARITH-UNIVERSAL-ELLIPTIC-PERIOD
 
 [Generalized elliptic product periods for even g+s](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md)
@@ -133398,7 +133454,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-MAEDA-MERSENNE-SEED-KERNELS** (mathematical; open): Is there a single sequence of primes p→∞ on which for each fixed positive integer B the sum of dim K_{p,t}(B) over even t from 4 to p+1 is o(p²), as in (135)?
 - **VERIFY-ARITH-MAEDA-MERSENNE-SYSTEMS** (verification; open): Independently review M67–M70, including the linear corrections, T_p, self-twists, common residue embeddings, sublinear criterion and abstract field models. Replay the 2039 and weight-94 certificates.
 - **GAP-ARITH-MAEDA-TWIST-FIXED** (mathematical; open): For each fixed fundamental D, do all normalized level-one cusp eigenforms have nonzero twisted central value in all sufficiently large admissible weights?
-- **VERIFY-ARITH-MAEDA-TWISTS** (verification; open): Independently review M71–M86. Check the enlarged order, cancellation and weight period, the four progressions and class group argument, the degree descent at three, cycle orientation, bracket and both density calculations. Audit the genus twists, first-order comparison, weight restrictions, negative parity bracket and density bounds.
+- **VERIFY-ARITH-MAEDA-TWISTS** (verification; open): Independently review M71–M90. Check the enlarged order, cancellation and weight period, the four progressions and class group argument, the degree descent at three, cycle orientation, bracket and both density calculations. Audit the genus twists, first-order comparison, weight restrictions, negative parity bracket and density bounds. Check the split derivative, anti-invariant ray quotient, two cubic masses, paired densities and the second moment with its separate preprint input.
 - **GAP-ARITH-G7-UNIVERSAL-TORELLI** (mathematical; open): Does the weight-14 line generated by the generalized product difference in H¹²(A₇,V(1,1)) survive on compact-type genus-seven curves? Equivalently, is the two-mark pullback nonzero in H¹⁴?
 - **VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD** (verification; open): Independently audit UP1–UP5, including the Betti action, elliptic branches and multiplicities, weight tables, auxiliary-mark left inverse and the two-node restriction argument.
 - **VERIFY-ARITH-GENUS-TWO-P2** (verification; open): Independently audit the shared splitting, fibre projection, boundary quotient and V(2,2) transport, then the passage to minimal generators on each labelled space.
@@ -133793,7 +133849,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-MAEDA-MERSENNE-SEED-KERNELS — mathematical; open.** [Is there a single sequence of primes p→∞ on which for each fixed positive integer B the sum of dim K_{p,t}(B) over even t from 4 to p+1 is o(p²), as in (135)?](arithmetic/MAEDA_MERSENNE_SYSTEMS.md)
 - **VERIFY-ARITH-MAEDA-MERSENNE-SYSTEMS — verification; open.** [Independently review M67–M70, including the linear corrections, T_p, self-twists, common residue embeddings, sublinear criterion and abstract field models. Replay the 2039 and weight-94 certificates.](arithmetic/MAEDA_MERSENNE_SYSTEMS.md)
 - **GAP-ARITH-MAEDA-TWIST-FIXED — mathematical; open.** [For each fixed fundamental D, do all normalized level-one cusp eigenforms have nonzero twisted central value in all sufficiently large admissible weights?](arithmetic/MAEDA_TWIST_NONVANISHING.md)
-- **VERIFY-ARITH-MAEDA-TWISTS — verification; open.** [Independently review M71–M86. Check the enlarged order, cancellation and weight period, the four progressions and class group argument, the degree descent at three, cycle orientation, bracket and both density calculations. Audit the genus twists, first-order comparison, weight restrictions, negative parity bracket and density bounds.](arithmetic/MAEDA_TWIST_NONVANISHING.md)
+- **VERIFY-ARITH-MAEDA-TWISTS — verification; open.** [Independently review M71–M90. Check the enlarged order, cancellation and weight period, the four progressions and class group argument, the degree descent at three, cycle orientation, bracket and both density calculations. Audit the genus twists, first-order comparison, weight restrictions, negative parity bracket and density bounds. Check the split derivative, anti-invariant ray quotient, two cubic masses, paired densities and the second moment with its separate preprint input.](arithmetic/MAEDA_TWIST_NONVANISHING.md)
 - **GAP-ARITH-G7-UNIVERSAL-TORELLI — mathematical; open.** [Does the weight-14 line generated by the generalized product difference in H¹²(A₇,V(1,1)) survive on compact-type genus-seven curves? Equivalently, is the two-mark pullback nonzero in H¹⁴?](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md)
 - **VERIFY-ARITH-UNIVERSAL-ELLIPTIC-PERIOD — verification; open.** [Independently audit UP1–UP5, including the Betti action, elliptic branches and multiplicities, weight tables, auxiliary-mark left inverse and the two-node restriction argument.](arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md)
 - **VERIFY-ARITH-GENUS-TWO-P2 — verification; open.** [Independently audit the shared splitting, fibre projection, boundary quotient and V(2,2) transport, then the passage to minimal generators on each labelled space.](arithmetic/GENUS_TWO_GORENSTEIN_KERNEL.md)

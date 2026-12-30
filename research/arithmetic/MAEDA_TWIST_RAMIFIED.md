@@ -334,9 +334,10 @@ also when the squarefree parameter is \(D/4\). This family is
 disjoint from \(D\equiv2\bmod3\), so its contribution \(1/16\)
 adds to the \(3/16\) of M79. \(\square\)
 
-No proportion is asserted here for the second family of M84.
-The same class-number argument does not evaluate the extra
-division by three. Neither family covers the split surface.
+For the second family the extra division by three detects cyclotomic
+lambda one in the imaginary quadratic field. [M87–M89](MAEDA_TWIST_IWASAWA.md)
+give the same relative lower bound of one half there and raise
+the all-weight positive bound to \(5/16\).
 
 ## Exact checks
 

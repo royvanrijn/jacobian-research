@@ -332,8 +332,10 @@ with the positive case at discriminant \(3n\). The reference
 \(n=8\) gives the unit trace at 24. Taking the quotient and
 applying M84 proves the formula. \(\square\)
 
-No density is deduced from this test. Negative discriminants
-divisible by three remain outside these two comparisons.
+[M87–M89](MAEDA_TWIST_IWASAWA.md) identify this test with cyclotomic
+lambda one and prove a lower proportion of one half for split
+discriminants. Together with M83 this gives \(3/8\) for all negative
+discriminants. Those divisible by three remain outside these comparisons.
 
 ## Exact checks
 

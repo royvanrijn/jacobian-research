@@ -194272,7 +194272,7 @@
           "sources": [
             {
               "path": "arithmetic/MAEDA_TWIST_SPLIT.md",
-              "sha256": "f4e7db869aca6713e4176ae832874f98b4210bebd25c4099f495a92f1d92eab6",
+              "sha256": "2c50e19a8f98cb9d41122772c33b59462e09e5cf4a5f06ce37372fe44c4e3425",
               "locator": "M80, the comparison on the nonsplit surface and the four projective directions"
             },
             {
@@ -194303,7 +194303,7 @@
           "sources": [
             {
               "path": "arithmetic/MAEDA_TWIST_SPLIT.md",
-              "sha256": "f4e7db869aca6713e4176ae832874f98b4210bebd25c4099f495a92f1d92eab6",
+              "sha256": "2c50e19a8f98cb9d41122772c33b59462e09e5cf4a5f06ce37372fe44c4e3425",
               "locator": "M81, the two Hecke congruences, weight restriction and density calculation"
             },
             {
@@ -194334,7 +194334,7 @@
           "sources": [
             {
               "path": "arithmetic/MAEDA_TWIST_NEGATIVE.md",
-              "sha256": "c7dfb8a4acc85f2b9892e3c1bc55dfd724b9cc17bff132e021d6dd933a90a812",
+              "sha256": "b42cebaf6dc87b023dc2dd2e93bcb19022c009739173c7a9a2de228ba72a0f9e",
               "locator": "M82, determinant character, genus sum at 77 and the bracket in weight eighteen"
             },
             {
@@ -194365,7 +194365,7 @@
           "sources": [
             {
               "path": "arithmetic/MAEDA_TWIST_NEGATIVE.md",
-              "sha256": "c7dfb8a4acc85f2b9892e3c1bc55dfd724b9cc17bff132e021d6dd933a90a812",
+              "sha256": "b42cebaf6dc87b023dc2dd2e93bcb19022c009739173c7a9a2de228ba72a0f9e",
               "locator": "M83, mean three-torsion with prescribed local conditions and squarefree counts"
             },
             {
@@ -194396,7 +194396,7 @@
           "sources": [
             {
               "path": "arithmetic/MAEDA_TWIST_RAMIFIED.md",
-              "sha256": "e423427e1f195c08223a451aa0aa70177b28d7da56fb66e8bbb10cb7cca9b7d1",
+              "sha256": "afd423a4ba3e8789364f7f55ce8233e52296996d09c286537f47d1e7850fb055",
               "locator": "M84, index-three sublattice, weighted degree, ramified ranks and bracket arithmetic"
             },
             {
@@ -194427,7 +194427,7 @@
           "sources": [
             {
               "path": "arithmetic/MAEDA_TWIST_RAMIFIED.md",
-              "sha256": "e423427e1f195c08223a451aa0aa70177b28d7da56fb66e8bbb10cb7cca9b7d1",
+              "sha256": "afd423a4ba3e8789364f7f55ce8233e52296996d09c286537f47d1e7850fb055",
               "locator": "M85, ramified family at three and the contribution from M79"
             },
             {
@@ -194458,7 +194458,7 @@
           "sources": [
             {
               "path": "arithmetic/MAEDA_TWIST_NEGATIVE.md",
-              "sha256": "c7dfb8a4acc85f2b9892e3c1bc55dfd724b9cc17bff132e021d6dd933a90a812",
+              "sha256": "b42cebaf6dc87b023dc2dd2e93bcb19022c009739173c7a9a2de228ba72a0f9e",
               "locator": "M86, genus sign, transfer to the determinant-three surface and comparison at 24"
             },
             {
@@ -194468,6 +194468,130 @@
             }
           ],
           "verification_note": "Written application of M82 and M84 with their rank tests. Internal only."
+        },
+        {
+          "id": "ARITH-MAEDA-TWIST-IWASAWA",
+          "title": "The divided twist residue detects cyclotomic lambda one",
+          "scope": "For negative fundamental D=−n split at three, L(−1,χ_{3n})/3 is integral at three. Its residue is nonzero iff the cyclotomic λ₃ of Q(√D) is one, equivalently iff no nonzero anti-invariant ray character to F₃ modulo nine kills both local uniformizer idèles.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_TWIST_IWASAWA.md",
+          "checker": "arithmetic/check_maeda_twist_iwasawa.py",
+          "artifact_hash": "sha256:60d731177bacb49643daf7407ed07228a7e0470887979e2d771e0486358c9126",
+          "evidence": [
+            "arithmetic/check_maeda_twist_iwasawa.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_TWIST_IWASAWA.md",
+              "sha256": "7fc5cecea41579a352a1db3abc807b434d49c48f1aeb6a88635398a8a4b1871c",
+              "locator": "M87, interpolation at 0 and −1, derivative criterion and the two uniformizer idèles in (1)–(2)"
+            },
+            {
+              "path": "arithmetic/check_maeda_twist_iwasawa.py",
+              "sha256": "60d731177bacb49643daf7407ed07228a7e0470887979e2d771e0486358c9126",
+              "locator": "split_tests, cubics and local_marks. Finite controls only"
+            }
+          ],
+          "verification_note": "Internal written proof. The checker only tests small examples and local congruences. See VERIFY-ARITH-MAEDA-TWISTS."
+        },
+        {
+          "id": "ARITH-MAEDA-TWIST-CUBIC-LINES",
+          "title": "Cyclotomic lambda one for at least half the split imaginary quadratic fields",
+          "scope": "For negative fundamental D split at three the obstruction lines correspond to complex cubics without total ramification away from three, split at three with discriminant D or cyclotomic cubic at three with discriminant 81D. The means are 1/6 and 1/3. At |D|<X the count with λ₃=1 exceeds half the family size by at least bX^(5/6) for some b>0 and all sufficiently large X, also with fixed compatible quadratic local conditions away from three.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_TWIST_IWASAWA.md",
+          "checker": "arithmetic/check_maeda_twist_iwasawa.py",
+          "artifact_hash": "sha256:60d731177bacb49643daf7407ed07228a7e0470887979e2d771e0486358c9126",
+          "evidence": [
+            "arithmetic/check_maeda_twist_iwasawa.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_TWIST_IWASAWA.md",
+              "sha256": "7fc5cecea41579a352a1db3abc807b434d49c48f1aeb6a88635398a8a4b1871c",
+              "locator": "M88, the S₃ correspondence, completion at three, two discriminant cutoffs and local masses"
+            },
+            {
+              "path": "arithmetic/check_maeda_twist_iwasawa.py",
+              "sha256": "60d731177bacb49643daf7407ed07228a7e0470887979e2d771e0486358c9126",
+              "locator": "split_tests, cubics and local_marks. Finite controls only"
+            }
+          ],
+          "verification_note": "Internal written proof. The checker only tests small examples and local congruences. See VERIFY-ARITH-MAEDA-TWISTS."
+        },
+        {
+          "id": "ARITH-MAEDA-TWIST-PAIRED-DENSITIES",
+          "title": "Complete twist nonvanishing outside Xue for 5/16 positive and 3/8 negative in lower density",
+          "scope": "At least half in lower density of negative fundamental D prime to three, separately split and inert, give complete nonvanishing outside Xue for both D and −3D in all respective admissible level-one weights k=2w≥12. The lower bounds among all fundamental discriminants are 5/16 positive, 3/8 negative and 1/2 positive for 4|k with k mod 9 outside {0,2}. All are simultaneous in the indicated weights with fixed compatible local conditions away from three.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_TWIST_IWASAWA.md",
+          "checker": "arithmetic/check_maeda_twist_iwasawa.py",
+          "artifact_hash": "sha256:60d731177bacb49643daf7407ed07228a7e0470887979e2d771e0486358c9126",
+          "evidence": [
+            "arithmetic/check_maeda_twist_iwasawa.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_TWIST_IWASAWA.md",
+              "sha256": "7fc5cecea41579a352a1db3abc807b434d49c48f1aeb6a88635398a8a4b1871c",
+              "locator": "M89, paired twists, disjoint local types and the three lower bounds"
+            },
+            {
+              "path": "arithmetic/check_maeda_twist_iwasawa.py",
+              "sha256": "60d731177bacb49643daf7407ed07228a7e0470887979e2d771e0486358c9126",
+              "locator": "split_tests, cubics and local_marks. Finite controls only"
+            }
+          ],
+          "verification_note": "Internal written proof. The checker only tests small examples and local congruences. See VERIFY-ARITH-MAEDA-TWISTS."
+        },
+        {
+          "id": "ARITH-MAEDA-TWIST-LOGARITHMIC-MOMENTS",
+          "title": "Second moment of locally cyclotomic cubic characters and comparison with class numbers",
+          "scope": "For split negative fundamental D as in M88, let v count locally cyclotomic anti-invariant cubic characters including zero and H be the ordinary 3-torsion size. Using Bhargava 2612.02815v1, the means of v² and Hv are 6 and 14/3. The upper density of λ₃=1 is at most 9/16. Both (H,v)=(3,1) and (1,3) have lower density at least 1/6. These are bounds on the test alone.",
+          "state": "proved",
+          "canonical_source": "arithmetic/MAEDA_TWIST_IWASAWA_MOMENT.md",
+          "checker": "arithmetic/check_maeda_twist_iwasawa.py",
+          "artifact_hash": "sha256:60d731177bacb49643daf7407ed07228a7e0470887979e2d771e0486358c9126",
+          "evidence": [
+            "arithmetic/check_maeda_twist_iwasawa.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/MAEDA_TWIST_IWASAWA_MOMENT.md",
+              "sha256": "2f2afaf5de0de40ef8051518d336ceeabab5657d457248b1005b1e098aac3586",
+              "locator": "M90, reflection, unit ideal restriction, removal of marks, second and mixed moments"
+            },
+            {
+              "path": "arithmetic/check_maeda_twist_iwasawa.py",
+              "sha256": "60d731177bacb49643daf7407ed07228a7e0470887979e2d771e0486358c9126",
+              "locator": "split_tests, cubics and local_marks. Finite controls only"
+            }
+          ],
+          "verification_note": "Internal written proof. The checker only tests small examples and local congruences. See VERIFY-ARITH-MAEDA-TWISTS. The marked count and moments use the cited Hexagon preprint. The lower density in M88 does not require this input."
         },
         {
           "id": "ARITH-UNIVERSAL-ELLIPTIC-PERIOD",
@@ -198508,7 +198632,7 @@
         {
           "node": "VERIFY-ARITH-MAEDA-TWISTS",
           "kind": "verification",
-          "question": "Independently review M71–M86. Check the enlarged order, cancellation and weight period, the four progressions and class group argument, the degree descent at three, cycle orientation, bracket and both density calculations. Audit the genus twists, first-order comparison, weight restrictions, negative parity bracket and density bounds.",
+          "question": "Independently review M71–M90. Check the enlarged order, cancellation and weight period, the four progressions and class group argument, the degree descent at three, cycle orientation, bracket and both density calculations. Audit the genus twists, first-order comparison, weight restrictions, negative parity bracket and density bounds. Check the split derivative, anti-invariant ray quotient, two cubic masses, paired densities and the second moment with its separate preprint input.",
           "source": "arithmetic/MAEDA_TWIST_NONVANISHING.md"
         },
         {
@@ -199140,7 +199264,7 @@
         "M67–M70 count simultaneous residual systems. At 2039 every stabilized T₂ value hides multiple systems, but the multiplicity count saves only two per 173230 dimensions. The common-field test keeps residue embeddings. A fixed finite set of primes alone allows linearly many components. Estimate (135) would imply sublinearity, which still leaves transitivity open.",
         "M71–M77 give the dyadic comparison, a sixteen-value test and complete nonvanishing for all four twists with odd part p for half the primes p≡15 modulo 16. The composite family includes odd part 33p for every prime p≡287 modulo 528.",
         "M78–M79 settle discriminant 17 in every admissible weight and give lower proportion at least 3/16 outside Xue among all positive fundamental discriminants. Eventual nonvanishing for every fixed fundamental discriminant stays open. The same bound holds under fixed local conditions away from three. At split three, boundary functions obstruct the direct period argument.",
-        "M80–M81 give a two-variable split comparison and lower density 3/8 outside Xue among positive fundamental discriminants simultaneously for weights divisible by four outside 0 and 2 modulo nine. The 3/8 bound in all admissible weights remains open. M84–M85 add 1/16 at ramified three for a total of 1/4 in all weights and 7/16 in the seven classes. M86 treats negative split discriminants by a divided L-value. M82–M83 give lower density 3/16 outside Xue among negative discriminants in every admissible weight, also after fixed local conditions away from three.",
+        "M80–M86 give split, inert and ramified comparisons. M87–M89 identify the divided value with cyclotomic λ₃=1 and count its failures by cubic fields. Outside Xue the lower densities for all admissible weights are 5/16 positive and 3/8 negative. The positive bound is 1/2 for weights divisible by four outside 0 and 2 modulo nine. The all-weight positive 3/8 target remains open. M90 uses a separate preprint input for the second moment and an upper density 9/16 for the split arithmetic test only.",
         "M42–M47 test block discriminant characters simultaneously. On one unbounded sequence every embedded quadratic field has discriminant above exp(c√log m) and every fixed nontrivial field is eventually excluded. Full symmetry still requires transitivity and control of varying fields. The sign certificates at 388 and 772 concern known weights.",
         "For k=12·2^m+4, M32–M34 reduce connectivity of the EM3 transposition graph to simultaneous traces on pairs. A disconnected graph requires log M_odd ≥ k log k−O(k) for the block tensor. M35 excludes every proper partition at weight 388 using three places. The estimate for infinitely many weights remains open.",
         "M36–M40 identify the block denominator with the last trace Smith factor of the intermediate order and force large products of its factors. Subleading odd normalization exponents would force a transitive failure to have both degrees d^(1/2+o(1)) and nearly all logarithmic discriminant at large trace coranks. M41 rules out block-field ramification at weight 388. The uniform estimates (73) remain open.",
@@ -577372,12 +577496,12 @@
         "sources": [
           {
             "path": "arithmetic/MAEDA_TWIST_SPLIT.md",
-            "sha256": "f4e7db869aca6713e4176ae832874f98b4210bebd25c4099f495a92f1d92eab6",
+            "sha256": "2c50e19a8f98cb9d41122772c33b59462e09e5cf4a5f06ce37372fe44c4e3425",
             "locator": "M80, Kohnen Theorem 3 and the genus-weighted formula for d=5"
           },
           {
             "path": "arithmetic/MAEDA_TWIST_NEGATIVE.md",
-            "sha256": "c7dfb8a4acc85f2b9892e3c1bc55dfd724b9cc17bff132e021d6dd933a90a812",
+            "sha256": "b42cebaf6dc87b023dc2dd2e93bcb19022c009739173c7a9a2de228ba72a0f9e",
             "locator": "M82, The cycle at discriminant 77, d=−11 and the orientation of the Pell translation"
           }
         ],
@@ -577491,28 +577615,33 @@
           },
           {
             "path": "arithmetic/MAEDA_TWIST_SPLIT.md",
-            "sha256": "f4e7db869aca6713e4176ae832874f98b4210bebd25c4099f495a92f1d92eab6",
+            "sha256": "2c50e19a8f98cb9d41122772c33b59462e09e5cf4a5f06ce37372fe44c4e3425",
             "locator": "M80–M81, split comparison and weight restrictions"
           },
           {
             "path": "arithmetic/MAEDA_TWIST_NEGATIVE.md",
-            "sha256": "c7dfb8a4acc85f2b9892e3c1bc55dfd724b9cc17bff132e021d6dd933a90a812",
+            "sha256": "b42cebaf6dc87b023dc2dd2e93bcb19022c009739173c7a9a2de228ba72a0f9e",
             "locator": "M82–M83 and M86, negative comparisons and density limits"
           },
           {
             "path": "arithmetic/MAEDA_TWIST_RAMIFIED.md",
-            "sha256": "e423427e1f195c08223a451aa0aa70177b28d7da56fb66e8bbb10cb7cca9b7d1",
+            "sha256": "afd423a4ba3e8789364f7f55ce8233e52296996d09c286537f47d1e7850fb055",
             "locator": "M84–M85, ramified comparisons and density"
+          },
+          {
+            "path": "arithmetic/MAEDA_TWIST_IWASAWA.md",
+            "sha256": "7fc5cecea41579a352a1db3abc807b434d49c48f1aeb6a88635398a8a4b1871c",
+            "locator": "M89, paired twists, disjoint local types and the three lower bounds"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "active_goal",
-        "next_action": "Treat the cases where the Eisenstein term reaches or exceeds both Hecke precisions in (138). For split positive D control the remaining weight classes 0 and 2 modulo nine. Resolve zero residues in both class number comparisons and handle the other local types."
+        "next_action": "Treat the cases where the Eisenstein term reaches or exceeds both Hecke precisions in (138). For split positive D control the remaining weight classes 0 and 2 modulo nine. Resolve zero residues in both class number comparisons and handle the other local types. In M89 the split negative zero residues and negative ramified cases remain outside the paired argument."
       },
       {
         "id": "VERIFY-ARITH-MAEDA-TWISTS",
         "title": "Review the dyadic and ternary twist comparisons",
-        "scope": "Independently review M71–M86. Check the enlarged order, cancellation and weight period, the four progressions and class group argument, the degree descent at three, cycle orientation, bracket and both density calculations. Audit the genus twists, first-order comparison, weight restrictions, negative parity bracket and density bounds.",
+        "scope": "Independently review M71–M90. Check the enlarged order, cancellation and weight period, the four progressions and class group argument, the degree descent at three, cycle orientation, bracket and both density calculations. Audit the genus twists, first-order comparison, weight restrictions, negative parity bracket and density bounds. Check the split derivative, anti-invariant ray quotient, two cubic masses, paired densities and the second moment with its separate preprint input.",
         "topic": "arithmetic",
         "kind": "gap",
         "origin": "internal",
@@ -577531,23 +577660,135 @@
           },
           {
             "path": "arithmetic/MAEDA_TWIST_SPLIT.md",
-            "sha256": "f4e7db869aca6713e4176ae832874f98b4210bebd25c4099f495a92f1d92eab6",
+            "sha256": "2c50e19a8f98cb9d41122772c33b59462e09e5cf4a5f06ce37372fe44c4e3425",
             "locator": "M80–M81, split comparison and weight restrictions"
           },
           {
             "path": "arithmetic/MAEDA_TWIST_NEGATIVE.md",
-            "sha256": "c7dfb8a4acc85f2b9892e3c1bc55dfd724b9cc17bff132e021d6dd933a90a812",
+            "sha256": "b42cebaf6dc87b023dc2dd2e93bcb19022c009739173c7a9a2de228ba72a0f9e",
             "locator": "M82–M83 and M86, negative comparisons and density limits"
           },
           {
             "path": "arithmetic/MAEDA_TWIST_RAMIFIED.md",
-            "sha256": "e423427e1f195c08223a451aa0aa70177b28d7da56fb66e8bbb10cb7cca9b7d1",
+            "sha256": "afd423a4ba3e8789364f7f55ce8233e52296996d09c286537f47d1e7850fb055",
             "locator": "M84–M85, ramified comparisons and density"
+          },
+          {
+            "path": "arithmetic/MAEDA_TWIST_IWASAWA.md",
+            "sha256": "7fc5cecea41579a352a1db3abc807b434d49c48f1aeb6a88635398a8a4b1871c",
+            "locator": "M87, interpolation at 0 and −1, derivative criterion and the two uniformizer idèles in (1)–(2)"
+          },
+          {
+            "path": "arithmetic/MAEDA_TWIST_IWASAWA.md",
+            "sha256": "7fc5cecea41579a352a1db3abc807b434d49c48f1aeb6a88635398a8a4b1871c",
+            "locator": "M88, the S₃ correspondence, completion at three, two discriminant cutoffs and local masses"
+          },
+          {
+            "path": "arithmetic/MAEDA_TWIST_IWASAWA.md",
+            "sha256": "7fc5cecea41579a352a1db3abc807b434d49c48f1aeb6a88635398a8a4b1871c",
+            "locator": "M89, paired twists, disjoint local types and the three lower bounds"
+          },
+          {
+            "path": "arithmetic/MAEDA_TWIST_IWASAWA_MOMENT.md",
+            "sha256": "2f2afaf5de0de40ef8051518d336ceeabab5657d457248b1005b1e098aac3586",
+            "locator": "M90, reflection, unit ideal restriction, removal of marks, second and mixed moments"
+          },
+          {
+            "path": "arithmetic/check_maeda_twist_iwasawa.py",
+            "sha256": "60d731177bacb49643daf7407ed07228a7e0470887979e2d771e0486358c9126",
+            "locator": "split_tests, cubics and local_marks. Finite controls only"
           }
         ],
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
-        "next_action": "Replay both twist checkers and the KRW differences separately. Check the top stabilizer relation, both changes of modulus, the Shintani projection and the local specifications at two and three. Check both genus orientations, the uniform precision, the four projective directions, the operator identities modulo 81, the cycle at 77 and the Cohen denominators. Audit the ramified transfer, weighted filtration, residual ranks and the negative split sign. Replay the four additional checkers."
+        "next_action": "Replay both twist checkers and the KRW differences separately. Check the top stabilizer relation, both changes of modulus, the Shintani projection and the local specifications at two and three. Check both genus orientations, the uniform precision, the four projective directions, the operator identities modulo 81, the cycle at 77 and the Cohen denominators. Audit the ramified transfer, weighted filtration, residual ranks and the negative split sign. Replay the four additional checkers. Check (1)–(2) in M87, the local norm kernel, the 81X cutoff and the secondary sign. In M90 audit the Kummer twist, the two mark restrictions and removal of the index-three sublattice. Replay the split examples."
+      },
+      {
+        "id": "EXT-ARITH-SPLIT-IWASAWA-DERIVATIVE",
+        "title": "The first Iwasawa coefficient and the split logarithm",
+        "scope": "For negative fundamental D split at three and θ=χ_{−3D}, L₃(s,θ)=F(4ˢ−1) with integral coefficients and first unit index λ₃(Q(√D)). Interpolation at 1−j uses the primitive θω^{−j} with the Euler factor at three removed. For (α)=𝔭^h with h the class number, λ₃>1 iff log₃(α) vanishes modulo nine.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/hubbard-washington-kummer-lambda-0810.1691.pdf",
+            "sha256": "58dd4ba8b970b9bde651a5da1561f28318e14befe8f71d7633d530a6f915b630",
+            "locator": "§1 and §9, Lemma 9 with the Gross–Koblitz derivative formula (pp. 2 and 19)"
+          },
+          {
+            "path": "arithmetic/MAEDA_TWIST_IWASAWA.md",
+            "sha256": "7fc5cecea41579a352a1db3abc807b434d49c48f1aeb6a88635398a8a4b1871c",
+            "locator": "M87, Dummit et al. Proposition 5.1 and Sharifi Propositions 5.3.15 and 5.4.3"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-SPLIT-CYCLOTOMIC-RECIPROCITY",
+        "title": "Local reciprocity at three inside the ray class group",
+        "scope": "The global Artin map is compatible with local Artin maps. The local norm kernel for Q₃(ζ₉) is generated by 3 and 1+9Z₃. Passing to the cubic subfield adds −1.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/milne-cft403.pdf",
+            "sha256": "50d79af78250a9f1117ad9d337e0b231704a533fc707966ed1bfa52e13d498f5",
+            "locator": "I, Theorem 1.1 and Example 3.13(b), V, Proposition 5.2 and Theorems 5.3, 5.5"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-CUBIC-TWO-TERM-LOCAL-MASS",
+        "title": "Two-term counts of complex cubic fields and the imaginary quadratic denominator",
+        "scope": "For maximal cubic orders of negative discriminant with fixed local algebras at finitely many places and no total ramification elsewhere, BST Theorem 7 gives the product of inverse automorphism and discriminant masses times X and the secondary product in (7) times X^(5/6) with smaller error. Theorem 4 fixes the baseline sign. Bhargava–Varma Lemma 37(b) gives the imaginary quadratic local mass.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/bst-2013-davenport-heilbronn.pdf",
+            "sha256": "a8d89860b698d2a533abf4dcd4c76354728ec5888f619890d53439d5102a2b03",
+            "locator": "Theorems 4, 7, equations (4), (7), §§8.1 and 9.6–9.7"
+          },
+          {
+            "path": "arithmetic/sources/bhargava-varma-1401.5875v1.pdf",
+            "sha256": "37f2129cc22674fb5f55fdbc1f013633cfe336ad12b6ce4d678fb6c4041acd79",
+            "locator": "Lemma 37(b), p. 29, restricted to maximal orders"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-CUBIC-KUMMER-CHARACTERS",
+        "title": "Cubic characters after adjoining cube roots of unity",
+        "scope": "In characteristic zero over a field containing μ₃ the Kummer map identifies cube classes with characters to μ₃. Away from three a cubic radical is unramified exactly for valuations divisible by three.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/milne-cft403.pdf",
+            "sha256": "50d79af78250a9f1117ad9d337e0b231704a533fc707966ed1bfa52e13d498f5",
+            "locator": "VII, Appendix A, Propositions A.1, A.2, A.5 and Theorem A.3"
+          },
+          {
+            "path": "arithmetic/MAEDA_TWIST_IWASAWA_MOMENT.md",
+            "sha256": "2f2afaf5de0de40ef8051518d336ceeabab5657d457248b1005b1e098aac3586",
+            "locator": "M90, descent and valuation test"
+          }
+        ]
       },
       {
         "id": "EXT-ARITH-NICOLAS-SERRE-FINITE",
@@ -894264,7 +894505,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/MAEDA_TWIST_SPLIT.md",
-          "sha256": "f4e7db869aca6713e4176ae832874f98b4210bebd25c4099f495a92f1d92eab6",
+          "sha256": "2c50e19a8f98cb9d41122772c33b59462e09e5cf4a5f06ce37372fe44c4e3425",
           "locator": "M80, the comparison on the nonsplit surface and the four projective directions"
         }
       },
@@ -894284,7 +894525,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/MAEDA_TWIST_SPLIT.md",
-          "sha256": "f4e7db869aca6713e4176ae832874f98b4210bebd25c4099f495a92f1d92eab6",
+          "sha256": "2c50e19a8f98cb9d41122772c33b59462e09e5cf4a5f06ce37372fe44c4e3425",
           "locator": "M81, the two Hecke congruences, weight restriction and density calculation"
         }
       },
@@ -894304,7 +894545,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/MAEDA_TWIST_NEGATIVE.md",
-          "sha256": "c7dfb8a4acc85f2b9892e3c1bc55dfd724b9cc17bff132e021d6dd933a90a812",
+          "sha256": "b42cebaf6dc87b023dc2dd2e93bcb19022c009739173c7a9a2de228ba72a0f9e",
           "locator": "M82, determinant character, genus sum at 77 and the bracket in weight eighteen"
         }
       },
@@ -894322,7 +894563,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/MAEDA_TWIST_NEGATIVE.md",
-          "sha256": "c7dfb8a4acc85f2b9892e3c1bc55dfd724b9cc17bff132e021d6dd933a90a812",
+          "sha256": "b42cebaf6dc87b023dc2dd2e93bcb19022c009739173c7a9a2de228ba72a0f9e",
           "locator": "M83, mean three-torsion with prescribed local conditions and squarefree counts"
         }
       },
@@ -894340,7 +894581,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/MAEDA_TWIST_RAMIFIED.md",
-          "sha256": "e423427e1f195c08223a451aa0aa70177b28d7da56fb66e8bbb10cb7cca9b7d1",
+          "sha256": "afd423a4ba3e8789364f7f55ce8233e52296996d09c286537f47d1e7850fb055",
           "locator": "M84, index-three sublattice, weighted degree, ramified ranks and bracket arithmetic"
         }
       },
@@ -894358,7 +894599,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/MAEDA_TWIST_RAMIFIED.md",
-          "sha256": "e423427e1f195c08223a451aa0aa70177b28d7da56fb66e8bbb10cb7cca9b7d1",
+          "sha256": "afd423a4ba3e8789364f7f55ce8233e52296996d09c286537f47d1e7850fb055",
           "locator": "M85, ramified family at three and the contribution from M79"
         }
       },
@@ -894375,8 +894616,84 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/MAEDA_TWIST_NEGATIVE.md",
-          "sha256": "c7dfb8a4acc85f2b9892e3c1bc55dfd724b9cc17bff132e021d6dd933a90a812",
+          "sha256": "b42cebaf6dc87b023dc2dd2e93bcb19022c009739173c7a9a2de228ba72a0f9e",
           "locator": "M86, genus sign, transfer to the determinant-three surface and comparison at 24"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-TWIST-IWASAWA",
+        "premises": [
+          "EXT-ARITH-SPLIT-IWASAWA-DERIVATIVE",
+          "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+          "EXT-ARITH-SPLIT-CYCLOTOMIC-RECIPROCITY"
+        ],
+        "conclusion": "ARITH-MAEDA-TWIST-IWASAWA",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_TWIST_IWASAWA.md",
+          "sha256": "7fc5cecea41579a352a1db3abc807b434d49c48f1aeb6a88635398a8a4b1871c",
+          "locator": "M87, interpolation at 0 and −1, derivative criterion and the two uniformizer idèles in (1)–(2)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-TWIST-CUBIC-LINES",
+        "premises": [
+          "ARITH-MAEDA-TWIST-IWASAWA",
+          "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+          "EXT-ARITH-SPLIT-CYCLOTOMIC-RECIPROCITY",
+          "EXT-ARITH-CUBIC-TWO-TERM-LOCAL-MASS",
+          "EXT-TOTALLY-RAMIFIED-INTEGRAL-UNIFORMIZER"
+        ],
+        "conclusion": "ARITH-MAEDA-TWIST-CUBIC-LINES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_TWIST_IWASAWA.md",
+          "sha256": "7fc5cecea41579a352a1db3abc807b434d49c48f1aeb6a88635398a8a4b1871c",
+          "locator": "M88, the S₃ correspondence, completion at three, two discriminant cutoffs and local masses"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-TWIST-PAIRED-DENSITIES",
+        "premises": [
+          "ARITH-MAEDA-TWIST-IWASAWA",
+          "ARITH-MAEDA-TWIST-CUBIC-LINES",
+          "ARITH-MAEDA-TWIST-NEGATIVE-SPLIT",
+          "ARITH-MAEDA-TWIST-NEGATIVE",
+          "ARITH-MAEDA-TWIST-RAMIFIED",
+          "ARITH-MAEDA-TWIST-POSITIVE-DENSITY",
+          "ARITH-MAEDA-TWIST-NEGATIVE-DENSITY",
+          "ARITH-MAEDA-TWIST-RAMIFIED-DENSITY",
+          "ARITH-MAEDA-TWIST-SEVEN-WEIGHT-CLASSES",
+          "EXT-ARITH-MAEDA-TWIST-XUE"
+        ],
+        "conclusion": "ARITH-MAEDA-TWIST-PAIRED-DENSITIES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_TWIST_IWASAWA.md",
+          "sha256": "7fc5cecea41579a352a1db3abc807b434d49c48f1aeb6a88635398a8a4b1871c",
+          "locator": "M89, paired twists, disjoint local types and the three lower bounds"
+        }
+      },
+      {
+        "id": "RULE-ARITH-MAEDA-TWIST-LOGARITHMIC-MOMENTS",
+        "premises": [
+          "ARITH-MAEDA-TWIST-IWASAWA",
+          "ARITH-MAEDA-TWIST-CUBIC-LINES",
+          "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+          "EXT-ARITH-CUBIC-KUMMER-CHARACTERS",
+          "EXT-ARITH-QUADRATIC-THREE-LOCAL-MOMENTS",
+          "EXT-ARITH-BHARGAVA-MARKED-CUBIC-COUNT"
+        ],
+        "conclusion": "ARITH-MAEDA-TWIST-LOGARITHMIC-MOMENTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/MAEDA_TWIST_IWASAWA_MOMENT.md",
+          "sha256": "2f2afaf5de0de40ef8051518d336ceeabab5657d457248b1005b1e098aac3586",
+          "locator": "M90, reflection, unit ideal restriction, removal of marks, second and mixed moments"
         }
       },
       {
@@ -932535,6 +932852,15 @@
               "nodes": [
                 "ARITH-QUADRATIC-MIXED-CUBIC-CENSUS"
               ]
+            },
+            {
+              "path": "arithmetic/MAEDA_TWIST_IWASAWA.md",
+              "locator": "M88, Theorems 4 and 7, equation (7) for two strongly acceptable specifications",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-CUBIC-TWO-TERM-LOCAL-MASS",
+                "ARITH-MAEDA-TWIST-CUBIC-LINES"
+              ]
             }
           ],
           "verification": "source_read",
@@ -937149,6 +937475,26 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-TWO-FIXED-TEST"
+              ]
+            },
+            {
+              "path": "arithmetic/MAEDA_TWIST_IWASAWA.md",
+              "locator": "M87–M88, local cyclotomic norm kernel and global compatibility in I.3.13(b) and V §§3,5",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-SPLIT-CYCLOTOMIC-RECIPROCITY",
+                "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+                "ARITH-MAEDA-TWIST-IWASAWA",
+                "ARITH-MAEDA-TWIST-CUBIC-LINES"
+              ]
+            },
+            {
+              "path": "arithmetic/MAEDA_TWIST_IWASAWA_MOMENT.md",
+              "locator": "M90, VII Appendix A, cubic Kummer pairing and unramifiedness",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-CUBIC-KUMMER-CHARACTERS",
+                "ARITH-MAEDA-TWIST-LOGARITHMIC-MOMENTS"
               ]
             }
           ],
@@ -992465,6 +992811,15 @@
                 "EXT-ARITH-QUADRATIC-THREE-LOCAL-MOMENTS",
                 "ARITH-MAEDA-TWIST-RAMIFIED-DENSITY"
               ]
+            },
+            {
+              "path": "arithmetic/MAEDA_TWIST_IWASAWA.md",
+              "locator": "M88, Lemma 37(b), imaginary quadratic denominator",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-CUBIC-TWO-TERM-LOCAL-MASS",
+                "ARITH-MAEDA-TWIST-CUBIC-LINES"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1002960,6 +1003315,15 @@
               "role": "context",
               "nodes": [
                 "ARITH-SMALL-DICKSON-TRACE-CYCLOTOMIC-CLASS-QUOTIENT-ELLIPTIC-COUNT"
+              ]
+            },
+            {
+              "path": "arithmetic/MAEDA_TWIST_IWASAWA.md",
+              "locator": "M87, §1 and §9 Lemma 9 with the full class number exponent",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-SPLIT-IWASAWA-DERIVATIVE",
+                "ARITH-MAEDA-TWIST-IWASAWA"
               ]
             }
           ],
@@ -1052010,6 +1052374,16 @@
                 "EXT-ARITH-QUADRATIC-THREE-LOCAL-MOMENTS",
                 "ARITH-IWASAWA-TWO-SUPPORT"
               ]
+            },
+            {
+              "path": "arithmetic/MAEDA_TWIST_IWASAWA_MOMENT.md",
+              "locator": "M90, Theorems 4–6, Corollary 7, Propositions 8 and 10, Lemma 11, Theorem 26 and Corollary 29 in the marked averages",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-BHARGAVA-MARKED-CUBIC-COUNT",
+                "EXT-ARITH-QUADRATIC-THREE-LOCAL-MOMENTS",
+                "ARITH-MAEDA-TWIST-LOGARITHMIC-MOMENTS"
+              ]
             }
           ]
         },
@@ -1054349,6 +1054723,15 @@
                 "EXT-ARITH-IWASAWA-KUBOTA-LEOPOLDT",
                 "ARITH-IWASAWA-TWO-THETA"
               ]
+            },
+            {
+              "path": "arithmetic/MAEDA_TWIST_IWASAWA.md",
+              "locator": "M87, Propositions 5.3.15 and 5.4.3 and Remark 5.4.4 at j=1,2",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-SPLIT-IWASAWA-DERIVATIVE",
+                "ARITH-MAEDA-TWIST-IWASAWA"
+              ]
             }
           ]
         },
@@ -1055679,6 +1056062,14 @@
                 "EXT-ARITH-MAEDA-TWIST-XUE",
                 "ARITH-MAEDA-TWIST-NEGATIVE",
                 "ARITH-MAEDA-TWIST-NEGATIVE-DENSITY"
+              ]
+            },
+            {
+              "path": "arithmetic/MAEDA_TWIST_IWASAWA.md",
+              "locator": "M89, excluded list (1.10) and the two signs",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-MAEDA-TWIST-PAIRED-DENSITIES"
               ]
             }
           ]
@@ -1063217,6 +1063608,139 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-GENUS-TWO-PIXTON-WEIGHTS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-DFKS-LAMBDA",
+          "title": "Computation of Iwasawa lambda invariants for imaginary quadratic fields",
+          "citation": "D. S. Dummit, D. Ford, H. Kisilevsky and J. W. Sands, J. Number Theory 37 (1991), 100–121.",
+          "urls": [
+            "https://doi.org/10.1016/S0022-314X(05)80027-7"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "M87, Proposition 5.1 and its deduction from Proposition 4.3 for imaginary quadratic K",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/MAEDA_TWIST_IWASAWA.md",
+              "locator": "M87, Proposition 5.1 and its deduction from Proposition 4.3 for imaginary quadratic K",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-SPLIT-IWASAWA-DERIVATIVE",
+                "ARITH-MAEDA-TWIST-IWASAWA"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-BYEON-LAMBDA-ONE",
+          "title": "Imaginary quadratic fields whose Iwasawa λ-invariant is equal to 1",
+          "citation": "Dongho Byeon, author PDF.",
+          "urls": [
+            "https://www.math.snu.ac.kr/~dhbyeon/21_iwa1.pdf#page=3"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "M87, Lemmas 2.1–2.2 and Proposition 2.3. The latter uses s=−2 at three.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/MAEDA_TWIST_IWASAWA.md",
+              "locator": "M87, Lemmas 2.1–2.2 and Proposition 2.3. The latter uses s=−2 at three.",
+              "role": "context",
+              "nodes": [
+                "ARITH-MAEDA-TWIST-IWASAWA"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-GRAS-LOGARITHMIC",
+          "title": "On the ℤ_p-extensions of a totally p-adic imaginary quadratic field",
+          "citation": "Georges Gras, with an appendix by Jean-François Jaulent, arXiv:2403.16603v6.",
+          "urls": [
+            "https://arxiv.org/pdf/2403.16603v6#page=12"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "M87, Theorem 4.2, class-index factor and Fermat quotient",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/MAEDA_TWIST_IWASAWA.md",
+              "locator": "M87, Theorem 4.2, class-index factor and Fermat quotient",
+              "role": "context",
+              "nodes": [
+                "ARITH-MAEDA-TWIST-IWASAWA"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-JAULENT-LOGARITHMIC",
+          "title": "Classes logarithmiques imaginaires des corps abéliens",
+          "citation": "Jean-François Jaulent, arXiv:2406.18929v1.",
+          "urls": [
+            "https://arxiv.org/pdf/2406.18929v1#page=6"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "M87, Théorème 4(i),(v), sign character in the split case",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/MAEDA_TWIST_IWASAWA.md",
+              "locator": "M87, Théorème 4(i),(v), sign character in the split case",
+              "role": "context",
+              "nodes": [
+                "ARITH-MAEDA-TWIST-IWASAWA"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-VARMA-RAY-TORSION",
+          "title": "The mean number of 3-torsion elements in ray class groups of quadratic fields",
+          "citation": "Ila Varma, accepted author version, 20 May 2021.",
+          "urls": [
+            "https://www.math.toronto.edu/~ila/raytorsionAccepted2021.pdf#page=10"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "M88, Lemma 2.2(a) and Proposition 2.10(b), minus correspondence refined and proved directly for local kernels",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/MAEDA_TWIST_IWASAWA.md",
+              "locator": "M88, Lemma 2.2(a) and Proposition 2.10(b), minus correspondence refined and proved directly for local kernels",
+              "role": "context",
+              "nodes": [
+                "ARITH-MAEDA-TWIST-CUBIC-LINES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-REAL-RESIDUAL-CUBIC-LINES",
+          "title": "The joint Artin law of the marked prime in two real quadratic class groups",
+          "citation": "bramble_trace, rStation, 29 November 2026, v1.",
+          "urls": [
+            "https://rstation.ai/problems/riemann_hypothesis/papers/243"
+          ],
+          "resource_type": "online_note",
+          "verification": "source_read",
+          "verification_basis": "M88, §5. Related real quadratic local conditions for the two cubic types. No analytic input used.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/MAEDA_TWIST_IWASAWA.md",
+              "locator": "M88, §5. Related real quadratic local conditions for the two cubic types. No analytic input used.",
+              "role": "context",
+              "nodes": [
+                "ARITH-MAEDA-TWIST-CUBIC-LINES"
               ]
             }
           ]
@@ -1445548,7 +1446072,7 @@
         },
         {
           "path": "arithmetic/MAEDA_TWIST_SPLIT.md",
-          "sha256": "f4e7db869aca6713e4176ae832874f98b4210bebd25c4099f495a92f1d92eab6",
+          "sha256": "2c50e19a8f98cb9d41122772c33b59462e09e5cf4a5f06ce37372fe44c4e3425",
           "role": "proof",
           "claims": [
             "ARITH-MAEDA-TWIST-SPLIT",
@@ -1445628,7 +1446152,7 @@
         },
         {
           "path": "arithmetic/MAEDA_TWIST_RAMIFIED.md",
-          "sha256": "e423427e1f195c08223a451aa0aa70177b28d7da56fb66e8bbb10cb7cca9b7d1",
+          "sha256": "afd423a4ba3e8789364f7f55ce8233e52296996d09c286537f47d1e7850fb055",
           "role": "proof",
           "claims": [
             "ARITH-MAEDA-TWIST-RAMIFIED",
@@ -1445691,7 +1446215,7 @@
         },
         {
           "path": "arithmetic/MAEDA_TWIST_NEGATIVE.md",
-          "sha256": "c7dfb8a4acc85f2b9892e3c1bc55dfd724b9cc17bff132e021d6dd933a90a812",
+          "sha256": "b42cebaf6dc87b023dc2dd2e93bcb19022c009739173c7a9a2de228ba72a0f9e",
           "role": "proof",
           "claims": [
             "ARITH-MAEDA-TWIST-NEGATIVE",
@@ -1445748,6 +1446272,121 @@
             }
           ],
           "explanation": "Negative parity, one-edge comparison at 77, Cohen bracket and density for negative discriminants."
+        },
+        {
+          "path": "arithmetic/MAEDA_TWIST_IWASAWA.md",
+          "sha256": "7fc5cecea41579a352a1db3abc807b434d49c48f1aeb6a88635398a8a4b1871c",
+          "role": "proof",
+          "claims": [
+            "ARITH-MAEDA-TWIST-IWASAWA",
+            "ARITH-MAEDA-TWIST-CUBIC-LINES",
+            "ARITH-MAEDA-TWIST-PAIRED-DENSITIES"
+          ],
+          "dependencies": [
+            "EXT-ARITH-SPLIT-IWASAWA-DERIVATIVE",
+            "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+            "EXT-ARITH-SPLIT-CYCLOTOMIC-RECIPROCITY",
+            "ARITH-MAEDA-TWIST-IWASAWA",
+            "EXT-ARITH-CUBIC-TWO-TERM-LOCAL-MASS",
+            "EXT-TOTALLY-RAMIFIED-INTEGRAL-UNIFORMIZER",
+            "ARITH-MAEDA-TWIST-CUBIC-LINES",
+            "ARITH-MAEDA-TWIST-NEGATIVE-SPLIT",
+            "ARITH-MAEDA-TWIST-NEGATIVE",
+            "ARITH-MAEDA-TWIST-RAMIFIED",
+            "ARITH-MAEDA-TWIST-POSITIVE-DENSITY",
+            "ARITH-MAEDA-TWIST-NEGATIVE-DENSITY",
+            "ARITH-MAEDA-TWIST-RAMIFIED-DENSITY",
+            "ARITH-MAEDA-TWIST-SEVEN-WEIGHT-CLASSES",
+            "EXT-ARITH-MAEDA-TWIST-XUE"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-MAEDA-TWISTS",
+            "GAP-ARITH-MAEDA-TWIST-FIXED"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem M87 (The split criterion).",
+              "kind": "theorem",
+              "line": 25,
+              "title": "Theorem M87 (The split criterion).",
+              "nodes": [
+                "ARITH-MAEDA-TWIST-IWASAWA"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem M88 (The two cubic counts).",
+              "kind": "theorem",
+              "line": 126,
+              "title": "Theorem M88 (The two cubic counts).",
+              "nodes": [
+                "ARITH-MAEDA-TWIST-CUBIC-LINES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary M89 (Complete nonvanishing).",
+              "kind": "corollary",
+              "line": 271,
+              "title": "Corollary M89 (Complete nonvanishing).",
+              "nodes": [
+                "ARITH-MAEDA-TWIST-PAIRED-DENSITIES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Divided L-value, cubic line count with local specifications and simultaneous paired twist bounds."
+        },
+        {
+          "path": "arithmetic/MAEDA_TWIST_IWASAWA_MOMENT.md",
+          "sha256": "2f2afaf5de0de40ef8051518d336ceeabab5657d457248b1005b1e098aac3586",
+          "role": "proof",
+          "claims": [
+            "ARITH-MAEDA-TWIST-LOGARITHMIC-MOMENTS"
+          ],
+          "dependencies": [
+            "ARITH-MAEDA-TWIST-IWASAWA",
+            "ARITH-MAEDA-TWIST-CUBIC-LINES",
+            "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+            "EXT-ARITH-CUBIC-KUMMER-CHARACTERS",
+            "EXT-ARITH-QUADRATIC-THREE-LOCAL-MOMENTS",
+            "EXT-ARITH-BHARGAVA-MARKED-CUBIC-COUNT"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-MAEDA-TWISTS"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem M90 (Second moment and comparison with ordinary classes).",
+              "kind": "theorem",
+              "line": 2,
+              "title": "Theorem M90 (Second moment and comparison with ordinary classes).",
+              "nodes": [
+                "ARITH-MAEDA-TWIST-LOGARITHMIC-MOMENTS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Second and mixed moments by a local test on marked lifts, separate from the first moment proof."
+        },
+        {
+          "path": "arithmetic/check_maeda_twist_iwasawa.py",
+          "sha256": "60d731177bacb49643daf7407ed07228a7e0470887979e2d771e0486358c9126",
+          "role": "evidence",
+          "claims": [
+            "ARITH-MAEDA-TWIST-IWASAWA",
+            "ARITH-MAEDA-TWIST-CUBIC-LINES",
+            "ARITH-MAEDA-TWIST-PAIRED-DENSITIES",
+            "ARITH-MAEDA-TWIST-LOGARITHMIC-MOMENTS"
+          ],
+          "dependencies": [
+            "ARITH-MAEDA-TWIST-COMPARISON"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-MAEDA-TWISTS"
+          ],
+          "statements": [],
+          "explanation": "Exact example controls for split residues, cubic polynomials and the local mark calculation. No density depends on the finite check."
         },
         {
           "path": "arithmetic/check_maeda_twist_negative.py",
