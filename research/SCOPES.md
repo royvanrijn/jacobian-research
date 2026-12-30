@@ -133822,7 +133822,7 @@ A strict projective witness requires at least 40 points, rank at least twelve an
 
 At degrees five and five or five and six a prescribed transfer can lie in a bad exterior class even when a transfer with identical contacts succeeds. A single deletion class can fail at both low neighbours. Bad classes containing transfers have at least 72 and 104 members respectively. Choosing a successful class without a catalogue remains open.
 
-The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers give a two-unit bound requiring at least twelve positive high vertices. A separate refinement before transfers separates positive sevens with at most two high neighbours. If the high subgraph consists only of paths and cycles of sevens, it needs a matching of size eight. Bounding the total is open.
+The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers require at least twelve positive high vertices. A different division of charge excludes arbitrary unions of paths and cycles of sevens. At least five high vertices must be branching sevens or have degree eight through sixteen. Bounding the remaining sum is open.
 
 ### COMB-PETERSEN-52
 
@@ -136724,7 +136724,21 @@ The rank-four weights give a strict comparison at every positively charged verte
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal replay of generated two-star disks with interval rankings, single-edge errors and additional deletions. The spacing applies before transfers. The total on long paths and cycles remains open.
+**Verification limits:** Internal replay of generated two-star disks with interval rankings, single-edge errors and additional deletions. The spacing applies before transfers. A separate division over high edges accounts for long paths and cycles of sevens.
+
+### COMB-KEMPE-PATHS
+
+[Accounting for arbitrary paths and cycles of sevens](combinatorics/KEMPE_PATHS.md)
+
+**Exact scope:** In a least triangulated counterexample remove the sevens with at most two high neighbours from the charge sum. On the remaining high vertices the sum of min(5,12−d+q,12−2q) is at least 24, where d is full degree and q counts high neighbours. At least five remaining vertices contribute positively. The high subgraph cannot consist entirely of paths and cycles of sevens.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal replay of the finite link inequalities on 256 sides and 1562 marked joint cases. The written accounting includes fives with all neighbours high. Branching sevens and higher degrees remain open.
 
 ### COMB-PARITY-JOINS
 

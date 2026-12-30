@@ -204,3 +204,7 @@ cycle. To offset the positive terms one needs control of the
 size of the intervening deficits. The spacing result concerns
 \(V\), and cannot simply be applied to the charge \(Q\) after
 transfers.
+
+[Dividing the charge over high edges](KEMPE_PATHS.md) gives a
+different assignment that accounts for arbitrarily long paths
+and cycles of sevens, including alternating sequences.
