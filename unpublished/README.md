@@ -6,6 +6,7 @@ Drafts and standalone notes with their current review status.
 
 | Paper | Status |
 |---|---|
+| [Exact growth of Brauer invariants of a fixed K3 surface](k3-brauer-growth/) | draft |
 | [The profinite and congruence closures of the four-strand Burau image](four-strand-burau/) | ready for review |
 | [The Buzzard–Calegari polygon and classical slopes at two](buzzard-calegari/) | ready for review |
 | [Prescribing Two-Primary Tate–Shafarevich Groups with One Varying Prime](prescribing-sha/) | ready for review |

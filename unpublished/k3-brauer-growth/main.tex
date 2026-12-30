@@ -1,0 +1,975 @@
+\documentclass[11pt,a4paper,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[hmargin=29mm,vmargin=27mm]{geometry}
+\usepackage{amssymb,mathtools,microtype,xcolor}
+\definecolor{ink}{RGB}{19,67,103}
+\usepackage[colorlinks=true,allcolors=ink]{hyperref}
+\hypersetup{pdftitle={Exact growth of Brauer invariants of a fixed K3 surface},
+ pdfauthor={Roy van Rijn}}
+\setlength{\emergencystretch}{1em}
+\clubpenalty=10000
+\widowpenalty=10000
+\raggedbottom
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\F}{\mathbb F}
+\newcommand{\C}{\mathbb C}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\gLie}{\mathfrak g}
+\newcommand{\LL}{\mathcal L}
+\newcommand{\U}{\mathrm U}
+\newcommand{\Hdg}{\mathrm{Hdg}}
+\DeclareMathOperator{\Br}{Br}
+\DeclareMathOperator{\NS}{NS}
+\DeclareMathOperator{\MT}{MT}
+\DeclareMathOperator{\End}{End}
+\DeclareMathOperator{\Hom}{Hom}
+\DeclareMathOperator{\Gal}{Gal}
+\DeclareMathOperator{\Res}{Res}
+\DeclareMathOperator{\SO}{SO}
+\DeclareMathOperator{\GL}{GL}
+\DeclareMathOperator{\Lie}{Lie}
+\DeclareMathOperator{\Tr}{Tr}
+\DeclareMathOperator{\disc}{disc}
+\title[Exact growth of Brauer invariants of a K3 surface]{Exact growth of Brauer invariants\\ of a fixed K3 surface}
+\author{Roy van Rijn}
+\date{}
+
+\begin{document}
+\begin{abstract}
+Fix a projective K3 surface over a number field. We determine the maximum
+order of the Galois invariants in its geometric Brauer group over extensions
+of degree at most \(D\). Let \(m\) be the dimension of the transcendental
+Hodge structure over its full endomorphism field. The maximum is asymptotic
+to \(C D^{2/(m-1)}\) if this field is totally real and to
+\(C D^{2/m}(\log\log D)^{1/m}\) if it is CM. We express \(C>0\) in terms
+of the adelic image. Equality in a stabilizer dimension bound singles out
+the local factors whose orders contribute to the leading term. For large \(D\), every
+maximizing extension contains the smallest field over which the adelic
+image lies in the Mumford--Tate group. The arithmetic transcendental
+Brauer quotient has the same two-sided order of growth.
+\end{abstract}
+\maketitle
+
+\section{How many classes can one extension fix?}
+
+Let \(X/K\) be a smooth projective K3 surface over a number field.
+Fix \(\bar K\subset\C\), write \(B=\Br(X_{\bar K})\) for the geometric
+Brauer group and set \(G_L=\Gal(\bar K/L)\) for any finite extension
+\(L/K\) in \(\bar K\). Each class of \(B\) is fixed over some such \(L\).
+How large a subgroup can we fix if we bound the degree of a single
+extension? For real \(D\ge1\) put
+\[
+             M_K(D)=\max_{[L:K]\le D}|B^{G_L}|.
+\]
+We allow non-Galois extensions. Finiteness for each \(D\) follows from
+Orr and Skorobogatov \cite[Theorem~C]{OS}, even if one allows forms of
+\(X\) over the extensions. We keep \(X\) fixed and ask for an asymptotic
+equivalent as \(D\) tends to infinity.
+
+Use the intersection form on \(H^2(X(\C),\Z(1))\) to define
+\[
+  N=\NS(X_{\bar K}),\qquad T=N^\perp,\qquad V=T\otimes\Q.
+\]
+Write \(t=\dim_{\Q}V=22-\operatorname{rk}N\),
+\(E=\End_{\Hdg}(V)\) and \(m=\dim_E V\). The field \(E\) is totally
+real or CM. Write \(\MT(V)\) for the Mumford--Tate group of the twisted
+Hodge structure \(V\). We use Betti--\'etale comparison for the Galois
+action on \(V\otimes\Q_\ell\). All logarithms are natural.
+
+\begin{theorem}\label{th:main}
+There is a constant \(0<C_{X/K}<\infty\) such that, as \(D\to\infty\),
+\begin{equation}\label{eq:main}
+ M_K(D)\sim C_{X/K}D^\beta(\log\log D)^\eta,\qquad
+ \beta=\frac{t}{\dim\MT(V)}.
+\end{equation}
+The two possibilities for the exponents are
+\[
+ (\beta,\eta)=
+ \begin{cases}
+ (2/(m-1),0) &\text{if \(E\) is totally real, \(m\ge3\)},\\
+ (2/m,1/m) &\text{if \(E\) is CM, \(m\ge1\)}.
+ \end{cases}
+\]
+Let \(K^0\) be the smallest extension of \(K\) over which the Galois
+image on \(V\otimes\Q_\ell\) lies in \(\MT(V)(\Q_\ell)\) for every
+\(\ell\). Then \(h=[K^0:K]\) is finite. For all sufficiently large \(D\)
+every maximizing extension contains \(K^0\), and
+\(M_K(D)=M_{K^0}(D/h)\). Formula \eqref{eq:constant} gives \(C_{X/K}\)
+in terms of the adelic image.
+\end{theorem}
+
+For geometric Picard rank one and \(E=\Q\) we get \(m=21\) and
+growth \(C_{X/K}D^{1/10}\). It matters that \(E\) is the \emph{full}
+endomorphism field. At the same transcendental rank, a cubic field would
+give \(m=7\) and exponent \(1/3\). CM type means \(m=1\),
+giving \(C_{X/K}D^2\log\log D\). For a CM field with \(m>1\), the unitary group
+is noncommutative.
+
+Write \(\Br_1(X_L)\) for the kernel of restriction to \(B\) and put
+\[
+       A_K(D)=\max_{[L:K]\le D}|\Br(X_L)/\Br_1(X_L)|.
+\]
+\begin{corollary}\label{cor:descent}
+With \(\delta_0=\exp(N^\vee/N)\), for every \(D\ge1\) we have
+\[
+       \delta_0^{-t}M_K(D)\le A_K(D)\le M_K(D).
+\]
+In particular \(A_K(D)\asymp_{X/K}D^\beta(\log\log D)^\eta\)
+as \(D\to\infty\).
+\end{corollary}
+\begin{proof}
+Over every number field \(L\), the cokernel of
+\(\Br(X_L)\to B^{G_L}\) has order dividing \(\delta_0^t\) by
+Colliot-Th\'el\`ene and Skorobogatov \cite[Proposition~5.1]{CTS}.
+Their cohomological injectivity hypothesis holds over number fields.
+The geometric lattice stays the same, so the inequalities survive
+taking maxima.
+\end{proof}
+The bounded index leaves the leading constant for \(A_K(D)\) undetermined
+in general. For both maxima, \(\beta\) is the least \(b\) for which a
+bound \(O_{X/K,\varepsilon}(D^{b+\varepsilon})\) holds for every
+\(\varepsilon>0\). The bound with \(\varepsilon=0\) holds at \(b=\beta\)
+precisely in the totally real case.
+
+\subsection*{Where the logarithm comes from}
+The smallest extension fixing a finite subgroup has degree equal to
+the index of its pointwise stabilizer. Consider first a surface of CM
+type with imaginary quadratic endomorphism field. After a fixed base
+change, at almost every split prime \(\ell\) the action on the two
+coordinates of \(B[\ell]\) is
+\[
+                  (x,y)\longmapsto (ux,u^{-1}y),
+                  \qquad u\in\F_\ell^\times.
+\]
+Fixing the first axis already fixes the second. Taking both gives
+\(\ell^2\) classes at degree \(\ell-1\). Relative to the square of the
+degree this gains \((1-1/\ell)^{-2}\). At a good inert prime the degree is
+\(\ell+1\), so the analogous ratio is less than one. At either kind of
+prime, each further full level multiplies the number of classes by
+\(\ell^2\) and the degree by \(\ell\), leaving the ratio unchanged.
+
+Two features persist at all sufficiently large primes. First, whole
+local summands maximize the ratio of the number of classes to the
+degree raised to \(\beta\). To see this for \emph{arbitrary} subgroups,
+we measure the cost of each layer of their elementary divisors. Taking
+only part of a summand in the first layer costs an extra power of the
+prime, enough to absorb the error in estimating the stabilizer.
+Second, the gains from whole summands can accumulate across primes.
+In the unitary case a Mertens sum over
+the split places gives the factor \((\log\log D)^{1/m}\). In the
+orthogonal case the gains have a convergent product.
+
+To get an equivalent for every large \(D\), we must also control the
+degree left over after choosing the first layers. Increasing the depths
+at two primes lets us approach \(D\) from below with arbitrarily small
+relative error. Finally, the cost of the base change to
+\(K^0\) matters. An extension missing \(K^0\) has a smaller exponent
+because a Galois element outside the connected group cannot fix a
+whole summand at any good prime.
+
+\subsection*{Comparison with earlier bounds}
+Le Fourn, Lombardo and Zywina \cite[Theorem~1.1]{LLZ} determine the
+optimal degree exponent up to \(D^\varepsilon\) for torsion on a fixed
+abelian variety satisfying the Mumford--Tate conjecture. We use their
+pointwise stabilizer method. Their Proposition~3.5 already reduces
+the characteristic-zero minimum to sums of isotypic components, and
+Proposition~5.7 gives the fixed-prime index bound for a linear group
+scheme of finite generic slope. Here we need all equality cases, the
+exact finite group orders there, and a stronger estimate in the
+presence of a fixing element outside the connected group. A bounded
+loss at each prime would obscure even the logarithmic exponent.
+
+For principal CM, where \(m=1\) and the integral Hodge endomorphism
+ring is \(\OO_E\), Valloni \cite[Theorem~1.3]{Va} gives a finite list
+containing the possible invariant groups for given \(K,E\).
+
+Monnet \cite[Theorem~1.3]{Mo} gives an explicit upper bound for
+the arithmetic quotient of these surfaces. His proof on p.~18 yields
+the upper order in Corollary~\ref{cor:descent}.
+
+Write \(b=[L:\Q]\)
+and let \(q_{\mathfrak p}\) denote the norm of a prime \(\mathfrak p\)
+of \(E\). For some finite set \(\mathcal P\) of these primes he obtains
+\[
+ |\Br(X_L)/\Br_1(X_L)|\ll_E b^2\prod_{\mathfrak p\in\mathcal P}
+ (1-q_{\mathfrak p}^{-1})^{-1},\qquad
+ \prod_{\mathfrak p\in\mathcal P}(q_{\mathfrak p}-1)\ll_E b^2.
+\]
+For large \(b\), Mertens' theorem
+\cite[Theorem~1]{GL} bounds the product of inverse factors through
+norm \(\log b\) by \(O_E(\log\log b)\). There are
+\(O_E(\log b/\log\log b)\) larger norms in the set, giving a bounded
+remaining product. Our fixed-surface result gives a matching lower
+bound, treats arbitrary integral orders, and identifies the geometric
+leading term in every endomorphism type.
+
+\section{The lattice and the Galois image}\label{sec:image}
+
+\subsection{The degree as an index}
+For a compact group \(J\) acting continuously on the discrete group \(B\)
+and a finite subgroup \(H\subset B\), write \(J_{(H)}\) for the pointwise
+stabilizer and \(I_J(H)=[J:J_{(H)}]\). We use the same notation on
+primary parts and finite vector spaces. Let \(\Gamma\) be the image
+of \(G_K\) on \(B\). The fixed field of the preimage of \(\Gamma_{(H)}\)
+is the smallest field over which \(H\) is fixed. It has degree
+\(I_\Gamma(H)\). Hence
+\begin{equation}\label{eq:index}
+     M_K(D)=\max\{|H|:H\subset B\text{ finite},\ I_\Gamma(H)\le D\}.
+\end{equation}
+The estimates below also prove finiteness directly. A uniform bound on
+the orders of finite subgroups of a torsion abelian group bounds the
+order of the group, since each finite subset generates a finite subgroup.
+
+Write \(\Lambda=T^\vee=\Hom(T,\Z)\) and
+\(\Lambda_\ell=\Lambda\otimes\Z_\ell\). The Kummer sequence gives
+\(G_K\)-equivariant identifications
+\begin{equation}\label{eq:dual}
+ B[\ell^j]\simeq\Lambda_\ell/\ell^j\Lambda_\ell,\qquad
+ B[\ell^\infty]\simeq(\Lambda_\ell\otimes\Q_\ell)/\Lambda_\ell.
+\end{equation}
+Indeed, pairing with \(T\) maps the unimodular cohomology lattice onto
+\(T^\vee\) since \(T\) is primitive. Its kernel is \(N\) by primitivity
+of divisor classes. Apply comparison and reduce modulo \(\ell^j\)
+as in Orr, Skorobogatov and Zarhin \cite[(21)--(22)]{OSZ}. Sending
+\(x\bmod\ell^j\) to \(x/\ell^j\) gives the compatible inclusions.
+We identify \(V^\vee\) with \(V\) by the pairing but retain the dual
+lattice, including at the primes of the discriminant.
+
+\subsection{The connected action}
+The twist in \(V\) gives weight zero. This Hodge structure is polarized
+by the intersection pairing up to sign and is simple. Indeed a
+decomposition into nonzero rational summands would leave one of them
+without either of the conjugate extreme lines. Such a summand would be
+algebraic by the Lefschetz \((1,1)\) theorem.
+
+Let \(F=E\) in the totally real case and let \(F\) be the maximal real
+subfield of \(E\) otherwise. By Zarhin's description \cite{Za}, in the
+form given by Cadoret and Moonen \cite[proof of Proposition~6.2]{CM},
+\[
+ G=\MT(V)=\Res_{F/\Q} G_0,\qquad
+ G_0=\begin{cases}
+       \SO_E(V,\Psi)&\text{if \(E\) is totally real},\\
+       \U_{E/F}(V,\Psi)&\text{if \(E\) is CM}.
+     \end{cases}
+\]
+Here \(\Psi\) is symmetric or Hermitian, linear in the first variable,
+with \(\Tr_{E/\Q}\Psi\) equal to the polarization. In the totally real
+case \(m\ge3\). The extreme lines belong to the same real embedding,
+so \(m\ge2\). If \(m=2\), each split \(\SO_2\) would preserve two
+lines. Independent scalars on all those lines would give a commutant of
+dimension at least \(2[E:\Q]\), whereas \(\End_G(V)=E\).
+Put \(n=\dim_F V\), \(d=\dim G_0\) and
+\[
+  (n,d)=
+  \begin{cases}
+     (m,m(m-1)/2)&\text{in the orthogonal case},\\
+     (2m,m^2)&\text{in the unitary case},
+  \end{cases}
+  \qquad
+  \alpha=\frac dn=\frac{\dim G}{t}=\frac1\beta.
+\]
+
+Via \eqref{eq:dual} view \(\Gamma\) as a subgroup of
+\(\prod_\ell\GL(\Lambda_\ell)\). Define
+\[
+ P_\ell=G(\Q_\ell)\cap\GL(\Lambda_\ell),\qquad
+ P=\prod_\ell P_\ell,\qquad
+ \Gamma^0=\Gamma\cap P,\qquad h=[\Gamma:\Gamma^0].
+\]
+Cadoret and Moonen \cite[Theorem~6.6]{CM} show that on the full
+\emph{twisted} second cohomology of a K3 surface over a finitely
+generated subfield of \(\C\) over \(\Q\), a finite-index subgroup of
+the image is open in the integral adelic Mumford--Tate group.
+The latter acts trivially on \(N_\Q\). Replacing the cohomology lattice
+by \(N\oplus T\), then \(T\) by \(\Lambda\), preserves commensurability
+of the stabilizers. Indeed the orbit of a commensurable lattice lies
+between two fixed scalar multiples of the original lattice, so is
+finite. It follows that \(h<\infty\) and \(\Gamma^0\) is open in \(P\).
+
+The field \(K^0\) of Theorem~\ref{th:main} is exactly the fixed
+field of the preimage of \(\Gamma^0\), so \([K^0:K]=h\).
+For some finite set \(S\) of rational primes,
+\begin{equation}\label{eq:product}
+ \Gamma^0=\Gamma_S\times\prod_{\ell\notin S}P_\ell,\qquad
+ \left[\prod_{\ell\in S}P_\ell:\Gamma_S\right]<\infty .
+\end{equation}
+Indeed an open subgroup contains a neighborhood of the identity
+unrestricted outside a finite set. We will enlarge \(S\) finitely
+often, taking \(\Gamma_S\) to be the new projection each time.
+
+Include in \(S\) the prime 2 and the primes ramified in \(E\).
+Choose an \(E\)-basis of \(V\) and exclude also the primes where
+\(\Lambda\) differs locally from the free \(\OO_E\)-lattice in this
+basis or where the matrix of \(\Psi\) or its inverse is nonintegral.
+Then for \(\ell\notin S\),
+\[
+          P_\ell=\prod_{v\mid\ell}P_v,\qquad
+          P_v=G_0(\OO_{F_v}).
+\]
+Here \(v\) runs through the places of \(F\) over \(\ell\) and we use
+the integral isometry groups of the indicated forms, with determinant
+one in the orthogonal case. Put \(k_v=\OO_{F_v}/\ell\OO_{F_v}\) and
+\(q_v=|k_v|\). A \emph{\(v\)-block} is the full summand of the lattice
+or its reduction belonging to \(v\). In the unitary case it has rank
+\(2m\) over \(\OO_{F_v}\) before reduction, including when \(v\)
+splits in \(E\). In that case the two summands over \(E\) are paired
+by the form, and \(P_v\) acts by a matrix and its inverse transpose.
+
+\section{Which subspaces have the smallest cost?}\label{sec:rank}
+
+Work first over an algebraically closed field of characteristic zero
+or over \(\overline{\F}_\ell\) for \(\ell\notin S\). The summands
+are indexed by embeddings of \(F\) in characteristic zero and by maps
+\(\OO_F/\ell\to\overline{\F}_\ell\) in residue characteristic,
+with one group factor per summand. We call such a summand an
+\emph{absolute block}. It is
+the standard module of \(\SO_m\) or the pair \(U\oplus U^*\) for
+\(\GL(U)\), where \(\dim U=m\). For a subspace \(W\) of the ambient
+space \(V'\) set
+\[
+ c(W)=\operatorname{rank}\bigl(\gLie\longrightarrow\Hom(W,V'),
+                  \ A\longmapsto A|_W\bigr),
+\]
+where \(\gLie\) is the Lie algebra of the product. The same definition
+works before scalar extension since the rank is unchanged.
+
+\begin{lemma}\label{lem:rank}
+We have \(c(W)\ge\alpha\dim W\), with equality exactly for direct
+sums of absolute blocks, including the zero space. In every other case
+\(c(W)\ge\alpha\dim W+1/2\).
+\end{lemma}
+\begin{proof}
+In one orthogonal block let \(r=\dim W\). Pairing a skew endomorphism
+with the form identifies the kernel of restriction with the alternating
+forms on \(V'/W\). This works also for degenerate \(W\). Thus
+\begin{equation}\label{eq:orth}
+ c(W)=\binom m2-\binom{m-r}2=\frac{r(2m-r-1)}2,\qquad
+ c(W)-\alpha r=\frac{r(m-r)}2.
+\end{equation}
+In a unitary block let \(A\subset U\) and \(A'\subset U^*\) be the
+two projections of \(W\), of dimensions \(a,b\). A Lie algebra element
+acts by \(Y\) and \(-Y^{\mathsf t}\). Killing \(W\) is equivalent to
+\(Y\) factoring through \(U/A\) with image in the annihilator of \(A'\).
+Consequently
+\begin{equation}\label{eq:unitary}
+ c(W)=m(a+b)-ab,\qquad
+ c(W)-\frac m2(a+b)=\frac{a(m-b)+b(m-a)}2 .
+\end{equation}
+The excess on the right vanishes only for \((a,b)=(0,0)\) or \((m,m)\).
+One also needs \(\dim W=a+b\) for equality, so even a graph projecting
+onto both summands cannot give equality.
+
+In a product, the kernel consists of the independent kernels on the
+projections of \(W\). Thus ranks add, and the sum of the projection
+dimensions is at least \(\dim W\), with equality just for a direct sum.
+All excesses are half-integral.
+\end{proof}
+
+Over \(\F_\ell\) the equality spaces are precisely sums of \(v\)-blocks.
+Indeed Frobenius permutes the absolute blocks in orbits indexed by
+\(v\mid\ell\). A unitary pair stays a single block in this assertion
+even when the two halves are individually defined over the residue field.
+
+\section{The cost of unequal torsion levels}\label{sec:good}
+
+For each \(\ell\), write \(H_\ell\) for the primary part of a finite
+\(H\subset B\). By elementary divisors we can choose a basis
+\(x_1,\ldots,x_t\) of \(\Lambda_\ell\) and integers
+\(e_1\ge\cdots\ge e_t\ge0\) such that \(H_\ell\) is generated by
+the classes of \(x_i/\ell^{e_i}\) in \eqref{eq:dual}. Put
+\[
+ W_j=\langle\bar x_i:e_i\ge j\rangle_{\F_\ell},\qquad
+ r_j=\dim W_j,\qquad
+ |H_\ell|=\ell^{\sum_i e_i}=\ell^{\sum_{j\ge1}r_j}.
+\]
+We impose no stability under the endomorphism ring. In particular
+the \(W_j\) may mix different \(v\)-blocks.
+
+\begin{lemma}\label{lem:flag}
+Let \(\ell\notin S\) and let \(R_\ell=\prod_{v\mid\ell}G_0(k_v)\)
+act on \(\Lambda_\ell/\ell\Lambda_\ell\). Then
+\begin{align}
+ I_{P_\ell}(H_\ell)&\ge
+ I_{R_\ell}(W_1)\,\ell^{\sum_{j\ge2}c(W_j)},\label{eq:flag}\\
+ I_{R_\ell}(W)&\ge (1-O_t(1/\ell))\,\ell^{c(W)}
+       \quad\text{for every subspace \(W\)}.\label{eq:res}
+\end{align}
+\end{lemma}
+\begin{proof}
+Reduction onto \(R_\ell\) is surjective. Indeed if a lift \(g\) has
+\(g^*Jg=J+\ell^i B_0\) with \(i\ge1\) for a Gram matrix \(J\),
+multiply on the right by \(1-\ell^i J^{-1}B_0/2\) and iterate.
+Here \(*\) includes conjugation for Hermitian forms. The determinant
+of an orthogonal lift is one if it is one modulo the odd prime \(\ell\).
+This also shows that the quotient of successive congruence kernels at
+depths \(i,i+1\) is the entire residue Lie algebra under
+\(1+\ell^i A\mapsto\bar A\). Indeed any skew adjoint residue matrix
+gives an isometry modulo \(\ell^{i+1}\) in this way.
+
+The image of the stabilizer modulo \(\ell\) fixes \(W_1\) pointwise.
+Its intersection with the depth \(i\) kernel maps to matrices killing
+\(W_{i+1}\). Multiplying these lower bounds for the indices in the
+filtration gives \eqref{eq:flag}. Surjectivity for the stabilizer is
+unnecessary.
+
+For \eqref{eq:res} choose an \(\F_\ell\)-linear complement \(C\)
+to the kernel of restriction to \(W\) in the Lie algebra. We will
+construct nearly \(\ell^{\dim C}\) distinct restrictions to \(W\).
+For \(A\in C\) with \(1-A\) invertible use the Cayley transform
+\[
+                         g_A=(1+A)(1-A)^{-1}.
+\]
+It is an isometry, of determinant one in each orthogonal factor since
+\(\det(1+A)=\det(1-A)\) there by skew adjointness. Now
+\(A(1+g_A)=g_A-1\). Given \(g_A|_W\), this equation determines
+\(A\in C\) uniquely whenever the map
+\[
+    C\longrightarrow\Hom(W,\Lambda_\ell/\ell\Lambda_\ell),\qquad
+    Y\longmapsto Y(1+g_A)|_W
+\]
+is injective. At \(A=0\) this map is twice the restriction map, hence
+has a nonzero maximal minor. Clear its denominators and multiply by
+\(\det(1-A)\). The resulting polynomial on \(C\) is nonzero at zero
+and has degree bounded in terms of \(t\), by the adjugate formula.
+A nonzero polynomial of degree \(b\) in \(c>0\) variables has
+at most \(b\ell^{c-1}\) zeros over \(\F_\ell\), by induction on \(c\).
+Thus all but \(O_t(\ell^{\dim C-1})\) points give distinct restrictions.
+They are counted by the index, and the case \(C=0\) is immediate.
+\end{proof}
+
+For example, when \(E=\Q\), formula \eqref{eq:orth} gives
+\[
+ \sum_{j\ge1}c(W_j)=\sum_{i=1}^m(m-i)e_i
+ =\frac{m-1}{2}\sum_i e_i+\frac12\sum_{i<k}(e_i-e_k).
+\]
+Indeed the \(i\)-th dimension of a layer adds \(m-i\) to its cost.
+For \(m=21\) the first term is \(10\log_\ell|H_\ell|\). The second
+measures exactly the excess in the rank sum from unequal depths,
+including the zero exponents.
+
+\subsection{The finite group orders}
+Set \(a_v=|G_0(k_v)|/q_v^d\). Taking the entire level \(k\ge1\) in a
+\(v\)-block means taking all elements there killed by \(\ell^k\).
+By the successive quotients in Lemma~\ref{lem:flag}, this gives
+\begin{equation}\label{eq:whole}
+       \text{order }q_v^{kn},\qquad
+       \text{index }a_v q_v^{kd},\qquad
+       \frac{\text{order}}{\text{index}^{\beta}}=a_v^{-\beta}.
+\end{equation}
+In particular the normalized order matters just once at a given place.
+For \(q=q_v\) the factors are
+\begin{equation}\label{eq:orders}
+\begin{array}{ll}
+ \SO_{2s+1} & \displaystyle\prod_{i=1}^s(1-q^{-2i}),\\[4pt]
+ \SO_{2s}^{\pm} & \displaystyle(1\mp q^{-s})\prod_{i=1}^{s-1}(1-q^{-2i}),\\[4pt]
+ \GL_m\ \text{(split)} & \displaystyle\prod_{i=1}^m(1-q^{-i}),\\[4pt]
+ \U_m\ \text{(inert)} & \displaystyle\prod_{i=1}^m(1-(-1)^i q^{-i}).
+\end{array}
+\end{equation}
+The plus sign labels split even orthogonal spaces.
+
+Here are counts verifying the normalizations. In the split unitary
+case count successive independent columns. In the inert case an
+orthonormal basis exists by surjectivity of the finite field norm.
+If \(u_j\) counts norm-one vectors in dimension \(j\), the last
+coordinate has \(q+1\) choices for each nonzero prescribed norm and
+one for zero. Hence \(u_0=0\) and
+\[
+       u_j=(q+1)q^{2j-2}-q u_{j-1}=q^{j-1}(q^j-(-1)^j).
+\]
+The product of these counts gives the unitary order.
+
+In an orthogonal space of dimension \(j\ge3\), diagonalize three
+coordinates and set the third to one. The two sets of possible
+values obtained by moving the second square to the other side each
+have size \((q+1)/2\), so an isotropic vector exists. Split off a
+hyperbolic plane and count all zeros of \(xy+Q'(z)\), including zero.
+Their number satisfies \(z_j=qz_{j-2}+(q-1)q^{j-2}\), starting with
+\(z_1=1\) and \(z_2=2q-1\) or \(1\) in the split or nonsplit case.
+For a nonzero isotropic first vector, an isotropic partner with pairing
+one has \(q^{j-2}\) choices. The complementary coordinates are free
+and the last coefficient is forced. The special group is transitive
+on these pairs. To see this, match their sums and differences, which
+are orthogonal vectors of prescribed nonzero norms. Vectors of equal nonzero norm
+can be matched by reflection in their difference, or, if that has
+zero norm, by reflections in their sum and in the target. For the
+second vector work in the perpendicular space of the first. Adjust
+the determinant by a reflection in the remaining space if necessary.
+Thus the order is \((z_j-1)q^{j-2}\) times the special group order
+in the complement. The initial orders are \(1\) in dimension one
+and \(q-1,q+1\) in dimension two. In the split plane one scales the
+isotropic axes inversely, and in the anisotropic plane, a scaled norm
+form, the image of \(1\) determines a norm-one multiplier. Substituting
+in the recursion gives the first two lines of \eqref{eq:orders}.
+
+\begin{proposition}\label{prop:gain}
+After enlarging \(S\), at every \(\ell\notin S\) we have
+\begin{equation}\label{eq:gain}
+ \frac{|H_\ell|}{I_{P_\ell}(H_\ell)^\beta}
+       \le \prod_{v\mid\ell}\max(1,a_v^{-\beta}).
+\end{equation}
+The right side is attained. If \(W_1\) is a sum of \(v\)-blocks,
+only the blocks in that sum need be included on the right.
+Otherwise the ratio is at most one.
+\end{proposition}
+\begin{proof}
+In the latter case the excess \(1/2\) from Lemma~\ref{lem:rank}
+absorbs the factor \(1-O_t(1/\ell)\) in \eqref{eq:res} for all
+sufficiently large \(\ell\). Every deeper layer has nonnegative excess.
+For a sum of blocks, faithfulness on each block gives
+\(I_{R_\ell}(W_1)=\prod_{v\ \mathrm{in\ the\ sum}}a_vq_v^d\).
+Apply \eqref{eq:flag} to the deeper layers. Finally \eqref{eq:whole}
+gives equality on taking level one precisely where \(a_v<1\).
+\end{proof}
+
+In the orthogonal case every \(a_v<1\) and \(a_v=1+O_m(q_v^{-2})\).
+Indeed even dimension starts at four, and in the nonsplit case
+\((1+q^{-s})(1-q^{-2})\le1-q^{-4}\). In the unitary case the split
+and inert orders are respectively
+\(1-q_v^{-1}+O_m(q_v^{-2})\) and \(1+q_v^{-1}+O_m(q_v^{-2})\).
+Thus outside a finite set the places with \(a_v<1\) in this case
+are exactly the split ones.
+
+\section{Components and exceptional primes}\label{sec:comp}
+
+Suppose a single element \(\sigma\in\Gamma\setminus\Gamma^0\) fixes \(H\)
+pointwise. To increase the lower bound for the index we need a strict
+inequality in Lemma~\ref{lem:rank} wherever \(H\) is large. The
+definition of \(\Gamma^0\) tells us only that \(\sigma_\ell\) falls
+outside \(G(\Q_\ell)\) at \emph{some} prime. We need an obstruction
+on \emph{each} absolute block at \emph{every} prime.
+
+\begin{lemma}\label{lem:sign}
+For \(\sigma\in\Gamma\setminus\Gamma^0\), no absolute block is fixed
+pointwise by \(\sigma_\ell\) over \(\overline{\Q}_\ell\), for any
+\(\ell\). The same holds for its reduction over
+\(\overline{\F}_\ell\) for \(\ell\notin S\).
+\end{lemma}
+\begin{proof}
+Let \(w\) be a rational Hodge tensor in \(V\) and its dual. Use
+the pairing to identify duals and the K\"unneth decomposition to view
+\(w\) as a Hodge class in \(H^{2j}(X(\C)^j,\Q(j))\), where \(j\)
+is its tensor degree. Work over the algebraically closed field
+\(\bar K\) with our chosen embedding into \(\C\). The motive of
+\(X_{\bar K}\) belongs to the category generated by abelian varieties
+and Artin motives for absolute Hodge cycles, by Deligne and Milne
+\cite[Proposition~6.26(d)]{DM}. The same holds for its powers.
+Full faithfulness of Betti realization over \(\bar K\)
+\cite[Theorem~6.25 and Corollary~6.27]{DM} therefore gives an
+absolute Hodge class over \(\bar K\) realizing \(w\).
+
+Since \(X^j\) is defined over \(K\), a lift of \(\sigma\) to \(G_K\)
+acts on this rational space of absolute classes
+\cite[Proposition~2.9(b)]{De}. Its translate has one rational Betti
+realization \(w'\) whose comparisons at \emph{all} primes are the
+translates \(\sigma_\ell w_\ell\) of the original realizations
+\cite[Theorem~6.7(g)]{DM}. The projection onto \(V\) along \(N_\Q\)
+is given by the intersection pairing on divisor classes and is
+Galois invariant. Hence \(w'\) belongs to the same tensor space on
+\(V\).
+
+Apply this first to \(E\subset\End(V)\). Conjugation by \(\sigma_\ell\)
+on \(E\otimes\Q_\ell\) is induced by one automorphism \(\tau\) of
+the field \(E\), since conjugation preserves sums and products.
+If \(\tau\ne1\), it permutes the embeddings of \(E\) without a fixed
+point. Thus no summand indexed by an embedding can be fixed pointwise,
+even if \(\tau\) interchanges the two halves of one unitary block.
+The same reasoning works modulo \(\ell\notin S\). The lattice is
+then free over \(\OO_E\otimes\Z_\ell\), and unramifiedness identifies
+the embeddings into \(\overline{\Q}_\ell\) with the residue maps
+\(\OO_E/\ell\to\overline{\F}_\ell\) by reduction.
+
+Now suppose \(\tau=1\). Applying invariance of the polarization to
+\(ax,y\) for every \(a\in E\) shows that \(\sigma_\ell\) preserves
+\(\Psi\), by nondegeneracy of the field trace. In the unitary case
+this places \(\sigma\) in \(\Gamma^0\). In the orthogonal case one
+must still exclude different determinant signs at different places.
+
+Choose an \(E\)-basis \(u=(u_1,\ldots,u_m)\) and let
+\(\Delta:V^m\to E\) be its determinant form, with \(\Delta(u)=1\).
+For each \(\lambda\) in a rational basis of \(\Hom_\Q(E,\Q)\),
+the multilinear form \(\lambda\circ\Delta\) is \(G\)-invariant,
+hence a rational Hodge tensor. Its translate by \(\sigma^{-1}\)
+evaluated on \(u\) is a rational number whose value at every prime is
+\[
+  (\lambda\otimes1)\bigl(\Delta_\ell(\sigma_\ell u_1,\ldots,
+              \sigma_\ell u_m)\bigr)
+   =(\lambda\otimes1)\bigl(\det_{E\otimes\Q_\ell}\sigma_\ell\bigr).
+\]
+These coordinates define a single element of \(E\) inducing all the
+determinants. Its square is one, so it is \(1\) or \(-1\) in the
+field \(E\). The first choice gives \(\sigma\in\Gamma^0\). The second
+gives determinant \(-1\) on every absolute block, also after reduction
+outside \(S\) since \(2\in S\).
+\end{proof}
+
+\subsection{An estimate on an arbitrary integral lattice}
+At primes in \(S\), use ranks over \(\Q_\ell\) to retain the
+determinant sign even at \(2\).
+
+\begin{lemma}\label{lem:fixed}
+At each fixed prime \(\ell\), including \(2\), every finite
+\(H_\ell\subset B[\ell^\infty]\) satisfies
+\(I_{P_\ell}(H_\ell)\gg_{X,\ell}|H_\ell|^\alpha\).
+Let \(C\subset\GL(\Lambda_\ell)\) be compact and suppose no element
+of \(C\) fixes an absolute block pointwise over \(\overline{\Q}_\ell\).
+If some element of \(C\) fixes \(H_\ell\) pointwise, then
+\(I_{P_\ell}(H_\ell)\gg_{X,\ell,C}|H_\ell|^{\alpha+1/(2t)}\).
+\end{lemma}
+\begin{proof}
+Let \(\LL=\Lie(G)(\Q_\ell)\cap\End_{\Z_\ell}(\Lambda_\ell)\),
+\(u=v_\ell(2)\), and fix \(s=2\). The Cayley map
+\(A\mapsto g_A=(1+A)(1-A)^{-1}\) bijects \(\ell^s\LL\) with the kernel of
+reduction in \(P_\ell\) modulo \(\ell^{s+u}\). Indeed the inverse
+\((g-1)(g+1)^{-1}\) is skew adjoint and \(E\)-linear, and
+\((g+1)/2\) is an integral unit at this depth. Conversely the
+transform preserves \(\Psi\) and has the required determinant.
+For \(A,B'\in\ell^s\LL\) one has
+\[
+   g_A-g_{B'}=2(1-A)^{-1}(A-B')(1-B')^{-1}.
+\]
+Thus congruence modulo \(\ell^j\) on the lattice corresponds exactly
+to congruence modulo \(\ell^{j+u}\) on the group for \(j\ge s\).
+We may compute proportions additively by reducing sufficiently deep.
+In the notation of Section~\ref{sec:good} the fixing conditions become
+\begin{equation}\label{eq:cayley}
+       2Ax_i\in\ell^{e_i}\Lambda_\ell\quad(1\le i\le t),
+\end{equation}
+since \(g_A-1=(1-A)^{-1}2A\).
+
+Fix a reference basis \(z=(z_1,\ldots,z_t)\) of \(\Lambda_\ell\)
+and a prefix length \(0\le k\le t\). Put \(R_0=0\) and let \(R_i\)
+be the characteristic-zero restriction rank on the span of
+\(z_1,\ldots,z_i\). For all bases \(x\) sufficiently close to \(z\),
+\begin{equation}\label{eq:rows}
+ \log_\ell I_{P_\ell}(H_\ell)
+ \ \ge\ \sum_{i=1}^k(R_i-R_{i-1})e_i-O_{z,k,\ell}(1).
+\end{equation}
+To see this, take the coordinate rows of \(A\mapsto Az_i\) on
+\(\LL\) in order, retaining \(R_i-R_{i-1}\) new independent rows at
+step \(i\le k\). Complete them to a square matrix of full rank using
+integral coordinate functionals on \(\LL\). Replacing \(z_i\) by
+\(x_i\) nearby leaves the determinant valuation unchanged. Thus the
+image of \(\ell^s\LL\) has bounded index in the target coordinate
+lattice. Each retained coordinate at step \(i\) must be divisible by
+\(\ell^{\max(0,e_i-u)}\) by \eqref{eq:cayley}. The product of these
+moduli divided by the bounded index is a lower bound for the index of
+the conditions. Restricting to the congruence kernel only decreases
+the index, proving \eqref{eq:rows}.
+
+If \(R_i\ge\gamma i\) for \(1\le i\le k\), summation by parts gives
+\[
+ \sum_{i=1}^k(R_i-R_{i-1})e_i
+   =\sum_{i=1}^{k-1} R_i(e_i-e_{i+1})+R_k e_k
+   \ \ge\ \gamma\sum_{i=1}^k e_i
+\]
+for \(k>0\), with the empty case immediate. Taking \(k=t\) and
+\(\gamma=\alpha\) works at every reference basis by Lemma~\ref{lem:rank}.
+Compactness of the basis space \(\GL_t(\Z_\ell)\) gives a finite
+subcover of the neighborhoods in \eqref{eq:rows}.
+
+For the stronger assertion use the compact space
+\(\GL_t(\Z_\ell)\times C\).
+At a reference pair \((z,g)\), take \(k\) maximal such that
+\(gz_i=z_i\) for \(1\le i\le k\). By the hypothesis on \(C\)
+no nonzero prefix up to \(k\) can span a sum of absolute blocks. Thus \(R_i\ge\alpha i+1/2\ge(\alpha+1/(2t))i\)
+for those prefixes. If \(k<t\), a nonzero coordinate of
+\((g-1)z_{k+1}\) has finite valuation, constant on a
+neighborhood of the pair. For any nearby pair fixing the corresponding
+\(H_\ell\), this bounds \(e_{k+1}\) and hence all subsequent exponents.
+Apply \eqref{eq:rows} to the prefix and again take a finite subcover.
+\end{proof}
+
+\begin{proposition}\label{prop:strict}
+If \(\Gamma_{(H)}\) meets \(\Gamma\setminus\Gamma^0\), then
+\[
+                 I_{\Gamma^0}(H)\gg_{X/K}|H|^{\alpha+1/(4t)}.
+\]
+\end{proposition}
+\begin{proof}
+Take such a fixing element. At \(\ell\notin S\) its reduction fixes
+each \(W_j\) pointwise. By Lemmas~\ref{lem:sign} and~\ref{lem:rank}
+every nonzero layer satisfies \(c(W_j)\ge\alpha r_j+1/2\).
+Enlarge \(S\) so the factor in \eqref{eq:res} is at least
+\(\ell^{-1/4}\). As \(r_j\le t\), \eqref{eq:flag} gives
+\(I_{P_\ell}(H_\ell)\ge|H_\ell|^{\alpha+1/(4t)}\) with constant one.
+At the remaining primes apply Lemma~\ref{lem:fixed} with \(C\) the
+projection of \(\Gamma\setminus\Gamma^0\). This set is compact since
+\(\Gamma^0\) is closed of finite index in \(\Gamma\), hence open,
+and Lemma~\ref{lem:sign} gives the required obstruction.
+Multiply the bounds using \eqref{eq:product}. Passing to a subgroup of index \(J\) reduces
+an orbit size by at most \(J\), so the finite index at \(S\) is absorbed
+in the implied constant.
+\end{proof}
+
+\section{The leading constant}\label{sec:constant}
+
+Enlarge \(S\) once more so that for all \(v\) away from \(S\),
+\(a_vq_v^d\ge q_v^{d/2}\) and the sign of \(a_v-1\) is as in
+Section~\ref{sec:good}. Write \(v\nmid S\) for such places of \(F\).
+Define
+\begin{equation}\label{eq:Cs}
+ C_S=\sup_{H_S}\frac{|H_S|}{I_{\Gamma_S}(H_S)^\beta},\qquad
+ A(y)=\prod_{\substack{v\nmid S\\q_v\le y}}\max(1,a_v^{-\beta}).
+\end{equation}
+The supremum runs over finite subgroups of \(B\) supported on \(S\).
+It includes all possible dependencies in the image at these primes.
+By Lemma~\ref{lem:fixed} and the finite index in \eqref{eq:product},
+\(1\le C_S<\infty\).
+
+\begin{lemma}\label{lem:mertens}
+The limit
+\[
+           A_*=\lim_{y\to\infty}\frac{A(y)}{(\log y)^\eta}
+\]
+exists in \((0,\infty)\). In both cases there are places with
+\(a_v<1\) over infinitely many rational primes.
+\end{lemma}
+\begin{proof}
+For the orthogonal groups this follows from \(0<a_v<1\) and absolute
+convergence of \(\sum_v q_v^{-2}\). For the unitary groups only split
+places of \(E/F\) contribute. Apply the prime ideal Mertens theorem
+of Garcia and Lee \cite[Theorem~1, (B1)--(B2)]{GL} to the \emph{CM
+field \(E\)}, of degree at least two. The sum of reciprocal prime ideal
+norms through \(y\) is \(\log\log y+c_E+o(1)\). A split place \(v\)
+contributes \(2/q_v\) when \(q_v\le y\), and an inert place contributes
+\(1/q_v^2\) when \(q_v^2\le y\). The latter sum converges and only
+finitely many places were excluded. By \eqref{eq:orders},
+\[
+ \log A(y)
+  =\beta\sum_{\substack{v\nmid S,\ q_v\le y\\v\ \mathrm{split}}}
+       \frac1{q_v}+c'+o(1)
+  =\frac{\beta}{2}\log\log y+c''+o(1).
+\]
+Here the quadratic and higher terms of the logarithms contribute a
+convergent sum. This proves both assertions since \(\beta/2=1/m\).
+\end{proof}
+
+\begin{proposition}\label{prop:conn}
+Over \(K^0\) the maximum satisfies
+\[
+             M_{K^0}(D)\sim C_S A_* D^\beta(\log\log D)^\eta .
+\]
+\end{proposition}
+\begin{proof}
+We first bound the possible contribution of places of large norm.
+For \(I_{\Gamma^0}(H)\le D\) write \(H_S=\bigoplus_{\ell\in S}H_\ell\).
+There is an exact factorization
+\[
+ I_{\Gamma^0}(H)=I_{\Gamma_S}(H_S)
+                   \prod_{\ell\notin S} I_{P_\ell}(H_\ell)
+\]
+by primary decomposition and \eqref{eq:product}. At a prime where
+\(W_1\) is a sum of blocks, select those blocks in the sum with
+\(a_v<1\). Select none at all other primes. Proposition~\ref{prop:gain}
+bounds the ratio \(|H|/I_{\Gamma^0}(H)^\beta\) by \(C_S\) times the
+product of \(a_v^{-\beta}\) over the selected places. At the same
+time \eqref{eq:flag} charges at least \(q_v^{d/2}\) per selected place,
+so
+\[
+       \sum_{v\ \mathrm{selected}}\log q_v\le \frac{2}{d}\log D.
+\]
+There are \(O(\log D/\log\log D)\) selected places with \(q_v>\log D\).
+Their total contribution to the logarithm of the ratio is at most
+\(O(1/\log\log D)\), since \(-\log a_v=O_m(1/q_v)\) there. Hence
+\[
+             |H|\le (1+o(1))C_S A(\log D)D^\beta
+\]
+uniformly in \(H\), proving the upper bound. This argument bounds all
+finite subgroups for any fixed degree limit by increasing that limit
+if necessary. It applies also to \(I_\Gamma(H)\le D\), since
+\(I_{\Gamma^0}(H)\le I_\Gamma(H)\).
+
+For the lower bound fix \(\varepsilon>0\). Choose \(H_S\) with ratio
+at least \(e^{-\varepsilon}C_S\). Outside \(S\) take level one on
+every block with \(a_v<1\) and
+\[
+                       q_v\le y=\frac{\log D}{(\log\log D)^2}.
+\]
+Let \(I_0\) be the index of the resulting subgroup's pointwise
+stabilizer in \(\Gamma^0\). Its ratio in \eqref{eq:Cs}, now using
+the full group \(\Gamma^0\), is at least
+\(e^{-\varepsilon}C_S A(y)\) by \eqref{eq:whole}. Since there are
+at most \([F:\Q]\) places over each rational prime,
+\[
+            \log I_0=O_{X,H_S}(1+y\log y)=o(\log D),
+            \qquad \log y\sim\log\log D.
+\]
+The first layers already give \(A(y)\sim A(\log D)\), yet their
+combined degree is only \(D^{o(1)}\).
+
+Choose two fixed places \(v_1,v_2\) as in Lemma~\ref{lem:mertens}
+above distinct rational primes. Both occur in our subgroup for large
+\(D\). Each increase in depth there adds
+\(a=d\log q_{v_1}\) or \(b=d\log q_{v_2}\) to the logarithm of the
+index without changing the ratio. Unique factorization makes \(a/b\)
+irrational. For all sufficiently large \(R\) there exist nonnegative
+integers \(i,j\) such that
+\[
+                        R-\varepsilon\le ia+jb\le R .
+\]
+Indeed, finitely many nonnegative multiples of \(a\) modulo \(b\)
+have cyclic gaps less than \(\varepsilon\). To see this, pigeonhole
+the residues to find a positive multiple within \(\varepsilon\) of
+zero on the circle. Repeating that multiple traverses the circle in
+steps of this size in one direction. Choose the residue immediately
+preceding \(R\bmod b\), allowing equality. Once \(R\) exceeds all
+the finitely many representatives \(ia\), one can add a nonnegative
+multiple of \(b\) as required.
+
+Apply this to \(R=\log(D/I_0)\), which tends to infinity. The final
+index lies between \(e^{-\varepsilon}D\) and \(D\). Therefore
+\[
+        M_{K^0}(D)\ge e^{-(1+\beta)\varepsilon}C_S A(y)D^\beta.
+\]
+Take the lower limit using Lemma~\ref{lem:mertens}, then let
+\(\varepsilon\) tend to zero.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{th:main}]
+If \(L\) does not contain \(K^0\), the image of \(G_L\) meets
+\(\Gamma\setminus\Gamma^0\). Apply Proposition~\ref{prop:strict} to
+\(H=B^{G_L}\), which has \(I_{\Gamma^0}(H)\le [L:K]\). It gives
+\[
+        |B^{G_L}|\ll_{X/K}[L:K]^{1/(\alpha+1/(4t))}.
+\]
+The exponent is strictly less than \(\beta\). Extensions containing
+\(K^0\) already give \(M_{K^0}(D/h)\), which dominates this bound
+by Proposition~\ref{prop:conn}. Hence every maximizing extension
+contains \(K^0\) once \(D\) is sufficiently large, and
+\begin{equation}\label{eq:constant}
+ M_K(D)=M_{K^0}(D/h)\quad(D\gg_{X/K}1),\qquad
+ C_{X/K}=h^{-\beta}C_S A_* .
+\end{equation}
+This proves \eqref{eq:main}. Enlarging \(S\) leaves the formula unchanged.
+Moving a prime into \(S\) multiplies \(C_S\) by the maximum in
+\eqref{eq:gain} and divides \(A_*\) by the same factor.
+\end{proof}
+
+The formula separates the index \(h\) of the connected action,
+the contribution \(C_S\) of the exceptional primes in \eqref{eq:Cs}
+and the product \(A_*\) in Lemma~\ref{lem:mertens}. It gives no
+algorithm for finding the adelic image or evaluating the supremum
+in \(C_S\).
+
+\section{A uniform criterion in Picard rank one}
+
+For a family of surfaces the exceptional primes can vary. In Picard
+rank one the following two bounds suffice to make the order estimate
+uniform. The index here is taken in the full adelic product.
+
+\begin{corollary}\label{cor:uniform}
+Suppose \(\operatorname{rk}N=1\), \(E=\Q\),
+\(|\disc N|\le B_0\) and \([P:\Gamma^0]\le J_0\). Then for all
+\(D\ge1\),
+\[
+          A_K(D)\asymp_{B_0,J_0} M_K(D)
+                   \asymp_{B_0,J_0}D^{1/10}.
+\]
+\end{corollary}
+\begin{proof}
+The special orthogonal stabilizers of \(T_\ell\) and its dual agree
+by duality. Also \(|\disc T|=|\disc N|\), since the discriminant
+groups of both primitive perpendicular lattices identify with
+\(H^2(X(\C),\Z(1))/(N\oplus T)\) by restriction. Thus outside a fixed
+finite set depending only on \(B_0\), the estimates for \(P_\ell\)
+in Section~\ref{sec:good} are uniform, and the product of gains is
+bounded by \eqref{eq:orders}.
+
+At each remaining prime there are only finitely many integral isometry
+types of \(T_\ell\). Indeed the symmetric integral Gram matrices with
+bounded determinant valuation form a compact set. For \(J'\) sufficiently
+close to \(J\), the matrix \(J^{-1}J'\) has a \(J\)-self-adjoint integral
+square root \(U\) congruent to the identity. Use the binomial series
+for \((1+Z)^{1/2}\) with \(Z=J^{-1}J'-1\) in
+\(\ell^3\operatorname{Mat}_{21}(\Z_\ell)\). The denominators of the
+coefficient of \(Z^i\) divide \(2^i i!\), so this works even at 2.
+Then \(U^{\mathsf t}JU=J'\), showing that the isometry classes are open.
+Apply Lemma~\ref{lem:fixed} to the resulting finite list. Together with
+\(I_P(H)\le J_0 I_{\Gamma^0}(H)\le J_0 I_\Gamma(H)\) this proves the
+upper bound.
+
+Choose one fixed prime outside the exceptional set. The image of
+\(G_K\) there lies in the full orthogonal group, so fixing all of
+\(B[\ell^k]\) costs at most \(2a_\ell\ell^{210k}\) for \(k\ge1\),
+and gives \(\ell^{21k}\) classes. The successive upper bounds on
+degree have constant ratio \(\ell^{210}\). Taking the largest admissible
+level, or the trivial subgroup below the first bound, gives the lower
+estimate. Finally \cite[Proposition~5.1]{CTS} bounds the index of the
+arithmetic image by \(\delta_0^{21}\le B_0^{21}\).
+\end{proof}
+
+\paragraph{AI assistance and review.}
+ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
+exposition, proof review and verification code.
+
+\begin{thebibliography}{OSZ}
+\raggedright
+
+\bibitem[CM]{CM}
+A.~Cadoret and B.~Moonen,
+\emph{Integral and adelic aspects of the Mumford--Tate conjecture},
+\href{https://doi.org/10.1017/S1474748018000233}{J.~Inst. Math. Jussieu
+\textbf{19} (2020), 869--890}.
+
+\bibitem[CTS]{CTS}
+J.-L.~Colliot-Th\'el\`ene and A.~N.~Skorobogatov,
+\emph{Sur le groupe de Brauer transcendant},
+\href{https://arxiv.org/abs/1106.6312v2}{arXiv:1106.6312v2} (2011).
+
+\bibitem[De]{De}
+P.~Deligne, notes by J.~S.~Milne,
+\emph{Hodge cycles on abelian varieties},
+in \emph{Hodge Cycles, Motives, and Shimura Varieties},
+Lecture Notes in Math. \textbf{900}, Springer, 1982, 9--100.
+\href{https://jmilne.org/math/Documents/Deligne82_2003.pdf}{Revised text, 2003}.
+
+\bibitem[DM]{DM}
+P.~Deligne and J.~S.~Milne,
+\emph{Tannakian categories},
+in \emph{Hodge Cycles, Motives, and Shimura Varieties},
+Lecture Notes in Math. \textbf{900}, Springer, 1982, 101--228.
+\href{https://www.jmilne.org/math/xnotes/tc2018.pdf}{Corrected text, 2018}.
+
+\bibitem[GL]{GL}
+S.~R.~Garcia and E.~S.~Lee,
+\emph{Unconditional explicit Mertens' theorems for number fields and
+Dedekind zeta residue bounds}, \href{https://arxiv.org/abs/2007.10313v4}{arXiv:2007.10313v4} (2021).
+
+\bibitem[LLZ]{LLZ}
+S.~Le Fourn, D.~Lombardo and D.~Zywina,
+\emph{Torsion bounds for a fixed abelian variety and varying number field},
+\href{https://arxiv.org/abs/2208.02345v2}{arXiv:2208.02345v2} (2023).
+
+\bibitem[Mo]{Mo}
+S.~Monnet,
+\emph{Explicit bounds on the transcendental Brauer group of K3 surfaces
+with principal complex multiplication}, \href{https://arxiv.org/abs/2502.08723v1}{arXiv:2502.08723v1} (2025).
+
+\bibitem[OS]{OS}
+M.~Orr and A.~N.~Skorobogatov,
+\emph{Finiteness theorems for K3 surfaces and abelian varieties of CM type},
+Compos. Math. \textbf{154} (2018), 1571--1592, \href{https://arxiv.org/abs/1704.01647v2}{arXiv:1704.01647v2}.
+
+\bibitem[OSZ]{OSZ}
+M.~Orr, A.~N.~Skorobogatov and Yu.~G.~Zarhin,
+\emph{On uniformity conjectures for abelian varieties and K3 surfaces},
+\href{https://arxiv.org/abs/1809.01440v3}{arXiv:1809.01440v3} (2019).
+
+\bibitem[Va]{Va}
+D.~Valloni,
+\emph{Complex multiplication and Brauer groups of K3 surfaces},
+\href{https://arxiv.org/abs/1804.08763v3}{arXiv:1804.08763v3} (2021).
+
+\bibitem[Za]{Za}
+Yu.~G.~Zarhin, \emph{Hodge groups of K3 surfaces},
+\href{https://doi.org/10.1515/crll.1983.341.193}{J.~Reine Angew. Math.
+\textbf{341} (1983), 193--220}.
+
+\end{thebibliography}
+\end{document}
