@@ -22,6 +22,9 @@ both parities and for every homomorphism degree.
 
 ## Statements
 
+Theorem N4 below identifies the entire lowest weight space and the
+restriction map from Satake intersection cohomology.
+
 Use ordinary rational cohomology on complex stacks, extending scalars
 for the tests. In genus \(g\ge2\) take the conventions of
 [García–Greer–Iribar López (GGL), v1, Theorem A and (2)](https://arxiv.org/pdf/2611.37860#page=3).
@@ -627,6 +630,117 @@ functionals are a basis, with the positive ones a basis on cusp forms.
 This proves N3 and identifies the normalized genus-nine series
 as \(\Delta E_6\).
 
+## Pure cohomology in degree 2g−2
+
+**Theorem N4 (Pure cohomology).**
+Put \(k=2g-2\), \(g\ge2\), and
+\(s=\dim S_{2g}\). Restriction induces an isomorphism
+\[
+ IH^k(\mathcal A_g^{\rm Sat},\mathbb Q)
+ \xrightarrow{\sim} W_k H^k(\mathcal A_g,\mathbb Q)
+ = RH^k(\mathcal A_g)\oplus\bigoplus_{d=1}^s\mathbb Q Z_{g,d}.
+ \tag{18}
+\]
+Here \(RH\) denotes the Hodge Chern subring. The dimension is the number
+of partitions of \(g-1\) into distinct parts plus \(s\), and the Hodge
+type is \((g-1,g-1)\). Also \(IH^{2g-1}=0\) for \(g\ge6\).
+This gives the pure-generation conclusion of
+[GGL, p. 3 and Remark 4.2](https://arxiv.org/pdf/2611.37860#page=3).
+GGL already state the bound on the quotient. We detail the uniform
+argument because a parity assertion in the older literature differs.
+
+By [Giansiracusa–Kupers–Tshishiku, Theorem 13](https://arxiv.org/pdf/1907.07782v2#page=8)
+the square-free monomials in \(\lambda_1,\ldots,\lambda_{g-1}\) form
+a rational cohomology basis of \(RH\). Equation (17) and the Fourier
+basis in N3 give independence modulo \(RH\) for the indicated positive
+indices, without using modularity of the cycle series. For \(g<5\)
+there are no such indices. Algebraic classes have weight \(k\) here.
+Restriction from projective Satake surjects onto this lowest weight
+by [Durfee, Lemma 2(2)](https://arxiv.org/pdf/alg-geom/9302004v1#page=3).
+Indeed the next term of the boundary costalk sequence has weights
+at least \(k+1\), and the open coarse space is a rational homology
+manifold by its finite complex quotient charts. Rational cohomology
+agrees with that of the stack.
+
+For the other inequality use the level-one Betti formula of
+[Canning–Petersen–Taïbi (CPT), §7, Theorem 7.1](https://arxiv.org/pdf/2601.05888v1#page=29)
+with trivial coefficients, including the graded Zucker isomorphism.
+This imports the endoscopic classification for the split symplectic
+group. For the weighted fundamental lemma caveat on CPT p. 5 we use
+[Halleck-Dubé, Theorems 1.1 and 1.4 and §1.14](https://arxiv.org/pdf/2611.26750v1#page=15).
+That preprint supplies the standard and nonstandard results in good
+characteristic and explains why excluding finitely many places suffices.
+
+Write \(D=g(g+1)/2\). By [Taïbi in Hulek–Tommasi (HT), Appendix,
+Definitions 4–5 and Remark 4](https://arxiv.org/pdf/1712.03771v3#page=38),
+a parameter has blocks \(\pi_i[d_i]\) of sizes \(n_i d_i\) for
+self-dual level-one cuspidal \(\pi_i\) on \(\mathrm{GL}_{n_i}\).
+The shifted weights \(w+(d_i-1)/2-j\) over all infinitesimal weights
+\(w\) of each factor and \(0\le j<d_i\) give exactly \(-g,\ldots,g\).
+The unique odd block has \(d_0=2c+1\), \(n_0\) odd. For \(i>0\),
+\(n_i\) is even and is divisible by four if \(d_i\) is odd
+([Taïbi, Remark 3.1.4](https://arxiv.org/pdf/2510.00656v2#page=28)).
+Put \(r_i=\lfloor n_i/2\rfloor\), so \(\sum_i r_i d_i=g-c\).
+
+In the notation of CPT §7 the standard torus coordinates have exponent
+pairs for \(z,\bar z\)
+\[
+ (j,j)\ (1\le j\le c),\qquad (w+b/2,-w+b/2)
+ \quad(w>0,\ b=d_i-1,d_i-3,\ldots,1-d_i).
+\]
+These choose one from each reciprocal pair. Before restricting to the
+prescribed half-spins, Hodge pairs equal \((D/2,D/2)\) plus half the
+signed sum of these coordinates, each sign pattern once. This is the
+spin weight formula with central twist \(\sum_i|\tau_i|=D\). The dual
+in CPT uses Deligne's convention. Thus the degree is at least
+\[
+ D-\frac{c(c+1)}2-\sum_i r_i\lfloor d_i^2/4\rfloor
+ \ \ge\ B(c)=D-\frac{c(c+1)}2-\frac{(g-c)^2}{4}.               \tag{19}
+\]
+Here \(\sum_b |b|/2=\lfloor d_i^2/4\rfloor\) for one string and
+\(\sum_i r_i d_i^2\le(\sum_i r_i d_i)^2\).
+This is the degree estimate of [HT, proof of Theorem 33](https://arxiv.org/pdf/1712.03771v3#page=45)
+in spin coordinates.
+
+For \(g\le5\) use HT Theorem 32. For \(g\ge6\), \(c=g\) gives only
+the trivial parameter \([2g+1]\), with polynomial
+\(\prod_{j=1}^g(1+t^{2j})\). The value \(g-c=1\) is impossible by
+the block sizes. On \(0\le c\le g-3\) the concave function \(B\) has
+minimum at an endpoint, with both \(g(g+2)/4\) and \(3g-21/4\)
+strictly above \(2g-1\). For \(c=g-2\) the odd block is \([2g-3]\).
+The remaining size four has weights \(g,g-1\) and their negatives.
+For a \(\mathrm{GL}_4\) block with \(d_i=1\) the first bound of
+(19) is already \(D-(g-2)(g-1)/2=2g-1\).
+Only \(\pi[2]\) remains, one possibility per normalized weight-\(2g\)
+level-one cusp eigenform. Its full spin already has at most one
+lowest line, since none of the degree shifts is zero. This proves the
+upper bound in (18), hence equality and injectivity of restriction.
+
+For the parity issue compute the sign from [CPT, p. 11, Type C](https://arxiv.org/pdf/2601.05888v1#page=11)
+and [Taïbi, (4.7.3)](https://arxiv.org/pdf/2510.00656v2#page=86).
+The positions of the two weights are \(J_1=\{1,2\}\) with one even
+position. Thus \(u_1=-\epsilon(1/2,\pi)^{\min(2,2g-3)}=-1\).
+The two exponent pairs are \((g,1-g),(g-1,-g)\).
+Equal signs give \((2g-1,0),(0,2g-1)\) after the block twist,
+the positive half-spin in CPT. Opposite signs give the selected
+\((g-1,g-1),(g,g)\). The parameter contributes
+\[
+ (t^{2g-2}+t^{2g})\prod_{j=1}^{g-2}(1+t^{2j}).
+\]
+For the adjacent odd degree it remains to exclude the
+\(\mathrm{GL}_4\) possibility. That block would require a weight-two
+elliptic cusp form by [Taïbi, Propositions 3.5.2 and 6.2.1](https://arxiv.org/pdf/2510.00656v2#page=120),
+since the difference of the two weights is one. Hence there is
+no contribution in degree \(2g-1\). In particular
+[HT, Appendix, Remark 6(ii)](https://arxiv.org/pdf/1712.03771v3#page=46)
+is incompatible with the later formula for odd \(g\ge9\). The strict
+range of Theorem 33 is unaffected. In genus nine the \(\Delta_{17}[2]\)
+term with \([15]\) starts at \(\mathbb L^8\), as in
+[CPT, Table 3](https://arxiv.org/pdf/2601.05888#page=13).
+All seven dimensions survive, six tautological and one detected
+modulo them by the product period. The table illustrates the formula
+within its weight cutoff of 23.
+
 ## Evidence and review
 
 Run `python3 research/arithmetic/check_primitive_elliptic_periods.py`
@@ -658,6 +772,10 @@ reads its upper imaginary entries in the determinant. Independent
 review should reconstruct (6) on a marked cusp, the primitive projection,
 the bracket and covariant derivative calculation in (10)–(12), the two
 lattice densities and the labelled unfolding, then check the imported
-modularity and top Hodge pairing. There is no claim of external review,
+modularity and top Hodge pairing.
+Review of (18) should check the level-one packet restrictions, spin weights,
+the exceptional size-four case and the sign against the primary sources.
+See the [manuscript review record](../../unpublished/primitive-elliptic-periods/README.md).
+There is no claim of external review,
 independent replay, formal verification, priority, Chow modularity or
 Torelli nonvanishing.

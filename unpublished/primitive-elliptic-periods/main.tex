@@ -1,0 +1,1024 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[a4paper,hmargin=29mm,top=27mm,bottom=28mm]{geometry}
+\usepackage{amssymb,mathtools}
+\usepackage[expansion=false]{microtype}
+\usepackage{xcolor}
+\definecolor{ink}{RGB}{26,72,105}
+\usepackage[colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=ink]{hyperref}
+\hypersetup{pdftitle={Elliptic periods and the pure cohomology of A\string_g in degree 2g-2},pdfauthor={Roy van Rijn}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\A}{\mathcal A}
+\newcommand{\X}{\mathcal X}
+\newcommand{\IH}{\mathrm{IH}}
+\newcommand{\Sat}{\mathrm{Sat}}
+\newcommand{\RH}{\mathrm{RH}}
+\newcommand{\NL}{\mathrm{NL}}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\C}{\mathbb C}
+\newcommand{\R}{\mathbb R}
+\newcommand{\HH}{\mathfrak H}
+\newcommand{\V}{\mathbb V}
+\newcommand{\SL}{\mathrm{SL}}
+\newcommand{\GL}{\mathrm{GL}}
+\newcommand{\T}{\mathcal T}
+\allowdisplaybreaks[1]
+\title[Elliptic periods and pure cohomology]{Elliptic periods and the pure cohomology of
+\(\mathcal A_g\) in degree \(2g-2\)}
+\author{Roy van Rijn}
+\subjclass[2020]{14K10, 11F46, 14C30}
+\keywords{Siegel modular variety, Noether--Lefschetz cycles, modular symbols, intersection cohomology}
+\begin{document}
+\begin{abstract}
+We determine the lowest weight part of the rational cohomology of the
+moduli space of principally polarized abelian varieties in degree
+\(2g-2\) for every \(g\ge2\). A basis consists of the square-free
+Hodge monomials of codimension \(g-1\) and the first \(s\) elliptic
+Noether--Lefschetz classes, where \(s\) is the dimension of the space
+of level-one cusp forms of weight \(2g\). Restriction from Satake
+intersection cohomology is an isomorphism onto this space. We construct
+compact tests on a rank-one link whose periods give Hecke translates
+evaluated at \(2g-3\), in the region of absolute convergence. The resulting
+independence and cohomological modularity prove the dimension formula
+of Garc\'ia, Greer and Iribar L\'opez. We also give the uniform
+intersection-cohomology bound and explain the sign in odd genus.
+\end{abstract}
+\maketitle
+
+\section{The first degree beyond the tautological range}
+
+Let \(\A_g\) be the complex moduli stack of principally polarized abelian
+varieties of dimension \(g\). Use ordinary rational cohomology, with
+complex coefficients for integration. Write
+\[
+ H^k_{\rm pure}(\A_g)=W_kH^k(\A_g,\Q),\qquad
+ \RH^*(\A_g)=\Q[\lambda_1,\ldots,\lambda_g]\subset H^*(\A_g,\Q),
+\]
+where \(\lambda_i\) is the \(i\)-th Chern class of the Hodge bundle.
+Below degree \(2g-2\), the pure cohomology is tautological
+\cite[Appendix, Theorem 33]{HT}. What accounts for the first new classes?
+
+For \(d>0\) let \(Z_{g,d}\) be the pushforward to \(\A_g\) of the
+fundamental class of the stack of homomorphisms \(u:E\to A\) from
+an elliptic curve such that \(u^\dagger u=[d]\), with \(u^\dagger\)
+the adjoint for the principal polarizations. All maps count, including
+those with nontrivial kernel. The map forgetting \(E,u\) is proper
+and the codimension is \(g-1\) \cite[\S1.2]{GGL}. For \(d=1\)
+this is the ordered product map \(\A_1\times\A_{g-1}\to\A_g\).
+Following \cite{GGL}, put
+\[
+ Z_{g,0}=\frac{(-1)^g}{24}\lambda_{g-1},\qquad
+ \NL_g=\langle Z_{g,d}:d\ge0\rangle_{\Q}.
+\]
+Write \(M_k,S_k\) for level-one modular and cusp forms of weight \(k\)
+over \(\C\), with rational structures given by Fourier expansions.
+Denote the coefficient functionals by \(a_d\), including \(a_0\).
+
+\begin{theorem}\label{thm:main}
+For \(g\ge2\), put \(k=2g-2\) and \(s=\dim S_{2g}\).
+Restriction induces an isomorphism
+\begin{equation}\label{eq:pure}
+ \IH^k(\A_g^{\Sat},\Q)\ \xrightarrow{\ \sim\ }\ H^k_{\rm pure}(\A_g)
+ =\RH^k(\A_g)\oplus\bigoplus_{d=1}^s\Q Z_{g,d}.
+\end{equation}
+This space has Hodge type \((g-1,g-1)\) and dimension
+\(p_{\rm dist}(g-1)+s\), where \(p_{\rm dist}(n)\) counts partitions
+into distinct positive parts. Moreover,
+\[
+ M_{2g}(\Q)^\vee\xrightarrow{\ \sim\ }\NL_g,\qquad
+ a_d\longmapsto Z_{g,d}\quad(d\ge0).
+\]
+Thus \(Z_{g,0},\ldots,Z_{g,s}\) form a basis of \(\NL_g\), of dimension
+\(1+\lfloor g/6\rfloor-\mathbf 1_{g\equiv1\bmod6}\), and
+\(\NL_g\cap\RH^k(\A_g)=\Q\lambda_{g-1}\).
+\end{theorem}
+
+This proves Conjecture 2 of Garc\'ia--Greer--Iribar L\'opez
+\cite[p.~3]{GGL}. Their Theorem A proves cohomological modularity
+and hence the surjectivity of the displayed coefficient map. Their
+Theorem B uses Maeda's conjecture to reduce injectivity to finding
+one non-tautological class when \(s>0\). Corollary B.1 treats
+\(g=2,3,4,5,6,7,12\) and even \(16\le g\le6000\).
+They also state the bound \(s\) for the pure quotient and explain
+its role \cite[p.~3 and Remark 4.2]{GGL}. We give the all-genus
+calculation in Section~\ref{sec:upper}. The lower bound proved here
+uses neither Hecke simplicity nor a nonvanishing hypothesis at the centre.
+The assertion concerns cohomology and leaves Chow modularity open.
+
+\subsection*{Why an off-centre period occurs}
+A rank-one degeneration leaves an abelian variety of dimension
+\(h=g-1\) with a marked point. On the branch where the
+elliptic curve projects to this abelian variety, the point lies in
+the kernel of the adjoint of the elliptic map. The link kills the polarization
+class, but retains the primitive part of this kernel divisor.
+To pair with it we let a binary block grow above a fixed abelian
+variety of dimension \(g-3\). The elliptic condition then cuts out a
+geodesic in the upper half-plane for each integral matrix of determinant
+\(d\). Two directions for each fixed coordinate contribute the same
+linear factor in the normal determinant. The marked point contributes
+one of each of the two factors, while annihilating the polarization.
+
+The resulting powers are \(2\) and \(2g-4\). Equal powers \(g-1,g-1\)
+would give a central period, forced to vanish for odd \(g\) by inversion.
+Instead the compact test associated to \(f\in S_{2g}\) gives
+\[
+ -2\int_0^{i\infty}(T_df)(z)z^{2g-4}\,dz .
+\]
+This is a Mellin integral at \(2g-3\), where the operator-valued
+Euler product is invertible for \(g\ge5\). Varying \(f\) separates
+all cusp coefficients simultaneously. This gives the lower bound in
+\eqref{eq:pure} even before invoking modularity of the cycle series.
+
+In genus nine the six distinct-part partitions of eight give six
+tautological classes. A test from a rational polynomial takes value \(1\)
+on the product and \(-528\) in degree \(d=2\), the first two positive
+coefficients of \(\Delta E_6\). The extra line in degree sixteen
+agrees with \cite[Table 3]{CPT}. It conflicts with the odd-genus
+assertion in \cite[Appendix, Remark 6(ii)]{HT}. We give the sign
+calculation explicitly in Section~\ref{sec:sign}.
+
+\section{The rank-one link}\label{sec:link}
+
+Let \(h=g-1\ge2\) and \(\pi:\X_h\to\A_h\) be the universal abelian
+variety, with symmetric rigidified polarization class \(\Theta\).
+Write \(V=R^1\pi_*\Q\) and \(\V_{1,1}\) for the primitive summand
+of \(\bigwedge^2V\), the kernel of symplectic contraction. On
+\(\X_h\) let \(P_{h,d}\) be the pushforward from the space of
+degree-\(d\) maps to the base abelian variety with a marked point in
+\(\ker u^\dagger\), including all components. For \(d=1\) this puts
+the point on the factor complementary to the chosen elliptic curve.
+Put
+\begin{equation}\label{eq:primitive}
+ C_{h,d}=P_{h,d}-\frac d h\Theta\,\pi^* Z_{h,d}.
+\end{equation}
+
+\begin{proposition}\label{prop:link}
+For \(h=g-1\ge2\) the pullback of \(Z_{g,d}\), \(d>0\), to the
+rank-one circle bundle over \(\mathcal X_h\) is the pullback of
+\(C_{h,d}\). On the summand
+\begin{equation}\label{eq:component}
+ H^{2h-2}(\mathcal A_h,\mathbb V_{1,1})\subset H^{2h}(\mathcal X_h)
+\end{equation}
+containing \eqref{eq:primitive}, circle pullback is injective. Hodge polynomials
+restrict from the base \(\mathcal A_h\).
+\end{proposition}
+
+\begin{proof}
+\emph{The link.}
+Write \(\HH_j\) for Siegel space, with marked torus
+\(\C^j/(\Z^j+T\Z^j)\) at \(T\in\HH_j\). Write \(\HH=\HH_1\).
+In marked coordinates let \(T\in\mathfrak H_h\), \(z=x+Ty\) and
+\[
+ \Omega=\begin{pmatrix}T&z\\ z^t&w\end{pmatrix},\qquad
+ w=t+y^tTy+iR,\qquad R>0 .
+\]
+Keep a generator of the last real isotropic line. The integral
+translations of \((x,y,t)\) act on the left by the law
+\[
+ (x,y,t)(x',y',t')=(x+x',y+y',t+t'+2y^tx').
+\]
+They come from lower triangular congruence with last row \((y^t,1)\)
+and real symmetric translation with off-block \(x\) and last entry
+\(t\). The block \(\mathrm{Sp}_{2h}(\mathbb Z)\) acts by the usual
+Betti change. For block entries \(A,B,C,D\) we have
+\[
+ T'=(AT+B)(CT+D)^{-1},\quad z'=(CT+D)^{-t}z,\quad
+ w'=w-z^t(CT+D)^{-1}Cz.
+\]
+Substitution yields \(x'=Ax-By,\ y'=-Cx+Dy\) and
+\(w'-(z')^ty'=w-z^ty=t-x^ty+iR\).
+Thus the integral lattice of translations is preserved and the
+quotient at fixed \(R\) gives
+a circle bundle \(b:L\to\mathcal X_h\) and a map \(j_R:L\to\mathcal A_g\).
+Changing \(R\) is a homotopy. The generator convention works on the
+double cover of the Kummer boundary and requires no division by two
+in a pullback.
+
+The connection \(dt-2y^tdx=d(t-x^ty)+x^tdy-y^tdx\) has curvature
+\(2\sum dx_i\wedge dy_i\). To see that the sum represents \(\Theta\),
+use the flat Betti trivializations. Fibrewise translation-invariant
+forms with arbitrary base coefficients give the subcomplex
+\(\bigoplus_j\Omega^{\bullet-j}(\A_h,\bigwedge^jV_\R)\)
+with flat differential. Its inclusion into forms on \(\X_h\) is a
+quasi-isomorphism locally over the base by torus cohomology and hence
+globally by fine resolutions on the base.
+Multiplication by \(n\ge2\) acts by \(n^j\) in fibre degree \(j\),
+so this grading is rational, also obtained by splitting Leray into
+distinct eigenvalues. The symmetric rigidified class has eigenvalue
+\(n^2\) by the theorem of the cube and has the displayed fibre class.
+The circle Gysin sequence therefore gives, for either orientation,
+\begin{equation}\label{eq:ideal}
+ \ker\big(b^*:H^{2h}(\mathcal X_h)\longrightarrow H^{2h}(L)\big)
+ =\Theta H^{2h-2}(\mathcal X_h) .
+\end{equation}
+In fibre degree two the ideal on the right is exactly the polarization
+line with base coefficients, since
+\(\bigwedge^2 V=\Q\Theta\oplus\V_{1,1}\). Restriction of
+the Hodge bundle has the genus-\(h\) bundle as a subbundle and trivial
+quotient. The change on differential coefficients is upper triangular,
+with diagonal \(CT+D,1\) for the block action and \(I_h,1\) for the
+translations.
+
+\emph{Labels and transverse pullback.}
+On a marked abelian variety an elliptic map up to source isomorphism
+is a rank-two sublattice on a complex line. The line modulo that
+sublattice recovers the source, also for a nonsaturated sublattice.
+Automorphisms over the marked target are trivial since their difference
+from the identity maps into a finite kernel. Each label occurs once.
+For a fixed label the condition is smooth of complex codimension
+one less than the target genus. A real symplectic change making the
+plane the first symplectic plane gives the off-block equations.
+The branches are locally finite at fixed degree. On compact charts
+the polarization metric is uniformly equivalent to the Euclidean
+metric, and the area bounds the integral exterior product of a basis,
+giving finitely many planes and indices. We may therefore compute
+Gysin classes by adding the marked branches, using neat level and
+transfer if needed.
+In particular two choices of an elliptic factor count separately,
+even when they define the same local image.
+
+Write a lattice vector as \((a,a_0;b',b_0)\), meaning
+\((a,a_0)+\Omega(b',b_0)\). For any period matrix \(X+iY\) the squared
+norm of a period with real and imaginary labels \(A,B\) is
+\begin{equation}\label{eq:metric}
+ (A+XB)^tY^{-1}(A+XB)+B^tYB.
+\end{equation}
+On a complex line metric area is polarization area. Work over compact
+lifts in \(T,x,y,t\). If the last imaginary coordinate on the elliptic
+lattice has image \(\ell\mathbb Z\), \(\ell>0\), choose a generator
+\(e\) of its kernel and a second basis vector with last coordinate
+\(\ell\). By \eqref{eq:metric} any real multiple of \(e\) added to the latter leaves
+norm at least \(\ell\sqrt R\). Hence \(d\ge\|e\|\ell\sqrt R\). The norm
+of \(e\) dominates the norm of its projected period \(a+Tb'\), by block
+inversion in \eqref{eq:metric}. For large \(R\) the projection must be zero. Thus
+\(e\) is \(m>0\) times the last real generator, \(m\ell=d\), and the
+other period must satisfy \(a+Tb'+\ell z=0\). Its last real label is
+arbitrary modulo \(m\). This gives \(m\) copies of the \(\ell\)-torsion
+locus for each factorization.
+
+If the last imaginary coordinate vanishes identically, projection
+identifies the lattice with that of a degree-\(d\) map \(u:E\to A_T\).
+Indeed the projection on the complex line is nonzero since otherwise
+the periods would be entirely real, and the pairing is unchanged.
+The last coordinate of a lift differs from \(y^t(a+Tb')\) by the real
+number \(a_0+x^tb'-y^ta\). A complex-linear map from a complex line
+with real values is zero. Consequently the lift exists uniquely
+exactly when \(y^ta-x^tb'\) is integral on the projected lattice.
+This is the condition \(u^\dagger z=0\), by adjunction for the
+alternating forms. Its complex equation is regular since the adjoint
+is surjective. More explicitly, on the projected branch the two
+periods have ratio \(\tau_E\) in the upper half-plane. Write the
+projected labels as \(e_i=(a_i,b'_i)\), their last real coordinates as
+\(a_{0i}\), and \(r_i=a_{0i}+x^tb'_i-y^ta_i\). The last complex
+normal is
+\[
+ r_2-\tau_E r_1=a_{02}-\tau_Ea_{01}
+       +\langle (x,y),e_2\rangle+\tau_E\langle e_1,(x,y)\rangle ,
+\]
+where \(\langle(a,b),(a',b')\rangle=a^tb'-b^ta'\).
+This is a local holomorphic equation of the kernel of the adjoint
+in the basis \(1,\tau_E\). Its real rank is two. Together with the
+projected equations it gives multiplicity one with complex orientation.
+
+In both cases the equations are independent of \(w\), and restricting
+to fixed height is transverse. It follows that
+\begin{equation}\label{eq:link}
+ j_R^* Z_{g,d}=b^*\left(P_{h,d}+\sum_{m\ell=d}m[\mathcal X_h[\ell]]\right).
+\end{equation}
+The height bound need only hold near the support of each compact
+homology test. One can raise the height there, pull back Thom forms
+of the transverse branches, and use homotopy invariance. This proves
+the equality on the whole link.
+
+\emph{The fibre coefficient.}
+Each torsion locus is of pure top fibre degree. For the zero section
+this follows from \([n]_*[0]=[0]\), since pushforward in fibre degree
+\(j\) acts by \(n^{2h-j}\), and then one pulls back by \([\ell]\).
+Thus its class is \(\ell^{2h}\Theta^h/h!\).
+Over the elliptic map space the kernel divisor has class
+\((u^\dagger)^*[\mathbf0_E]\) of pure fibre degree two by the same
+argument. Base Gysin commutes with the fibre grading, seen either
+by the multiplication action or by a base Thom form. If \(e_1,e_2\)
+are the images of a positive symplectic basis of the source,
+adjunction sends a homology class \(t\) to the pair
+\((\langle t,e_2\rangle,\langle e_1,t\rangle)\). Pulling back the
+unit area form gives the flat coefficient
+\begin{equation}\label{eq:coefficient}
+ \kappa_u(t_1,t_2)=
+ \det\begin{pmatrix}
+ \langle t_1,e_2\rangle & \langle t_2,e_2\rangle\\
+ \langle e_1,t_1\rangle & \langle e_1,t_2\rangle
+ \end{pmatrix}.
+\end{equation}
+There is no division by \(d\), since the map to the elliptic torus is
+the adjoint. Contraction of \eqref{eq:coefficient} gives \(\langle e_1,e_2\rangle=d\),
+while contraction of \(\Theta\) gives \(h\). Thus \eqref{eq:primitive} lies in \eqref{eq:component}.
+The difference \(P_{h,d}-C_{h,d}\) and all the torsion terms in \eqref{eq:link}
+lie in the ideal \eqref{eq:ideal}, proving the proposition.
+\end{proof}
+
+\section{A compact test with primitive coefficients}\label{sec:test}
+
+\begin{theorem}\label{thm:period}
+For \(g\ge5\) and each \(f\in S_{2g}(\mathrm{SL}_2(\mathbb Z))\) there is
+a compactly supported test on \eqref{eq:component} with
+\begin{equation}\label{eq:period}
+ \mathcal T_f(C_{h,d})=-2\int_0^{i\infty}(T_d f)(z)z^{2g-4}\,dz,
+ \qquad d\ge1.
+\end{equation}
+The corresponding test on \(H^{2h}(\mathcal X_h)\) annihilates the
+entire theta ideal in that degree. The operator has \(a_1(T_df)=a_d(f)\).
+For \(g=9\), a Manin polynomial gives \(1\) on \(C_{8,1}\) and
+\(-528\) on \(C_{8,2}\).
+\end{theorem}
+
+We first construct the functional. In Section~\ref{sec:wall} we
+evaluate it for each lattice label, and in Section~\ref{sec:unfold}
+we sum over the labels.
+
+\subsection{The family and its homology coefficients}
+From now on \(h=g-1\ge4\), \(r=h-2\ge2\), \(N=2g-2=2r+4\).
+Take \(T\in\mathfrak H_r\) with no elliptic subvariety. Such matrices
+exist. Each rational symplectic two-plane cuts out a proper analytic
+locus of compatible complex structures, given after a symplectic change
+by vanishing of the first off-block. The countable union of these proper loci has
+measure zero.
+For \(z=u_0+iv_0\in\mathfrak H\), let
+\[
+ Q_z=v_0^{-1}\begin{pmatrix}|z|^2&u_0\\u_0&1\end{pmatrix},
+ \quad h_B=\begin{pmatrix}I_2&B\\0&I_r\end{pmatrix},
+ \quad S_0=\begin{pmatrix}X&P\\P^t&0\end{pmatrix}.
+\]
+Here \(B,P\) are real \(2\times r\) matrices and \(X\) is real symmetric
+of size two. Use the family with height \(H>0\)
+\begin{equation}\label{eq:family}
+ \Phi_H(z,B,P,X)=S_0+h_B\operatorname{diag}(iH Q_z,T)h_B^t
+ =\begin{pmatrix}X+iH Q_z+BTB^t&P+BT\\P^t+TB^t&T\end{pmatrix}.
+\end{equation}
+The real group \(U\) acting by this congruence and translation has law
+\[
+ (B,P,X)(B',P',X')=(B+B',P+P',X+X'+BP'^t+P'B^t).
+\]
+Its integral left quotient \(D=U(\mathbb Z)\backslash U\) is compact.
+Unit cubes, reducing \(B,P\) first and then the three entries of \(X\),
+give Haar probability \(d\mu\). Both translations are triangular with
+Jacobian one. The action on Betti homology is
+\begin{equation}\label{eq:action}
+ \rho(B,P,X)(a,b)=(h_Ba-S_0h_B^{-t}b,h_B^{-t}b).
+\end{equation}
+It is symplectic and follows by writing the new period as \(h_B\) times
+the old one. Integral group elements give changes of marking.
+
+Let \(\Gamma=\mathrm{SL}_2(\mathbb Z)\) act on \(z\) and on the
+group by \((B,P,X)\mapsto(\gamma B,\gamma P,\gamma X\gamma^t)\).
+This is a lattice and measure preserving automorphism. Since
+\(Q_{\gamma z}=\gamma Q_z\gamma^t\), \eqref{eq:family} transforms by congruence
+with \(k=\operatorname{diag}(\gamma,I_r)\), acting on Betti pairs by
+\((k,k^{-t})\).
+
+For a two-column \(v\) put \(\ell_v=(-v_2,v_1)\), \(w=\ell_v^t\).
+Extend \(v,w\) by lower zeros in \(h\) dimensions. Use the following
+left-invariant fields, specified at the identity, with \(e_j'\) the
+lower coordinate vectors,
+\[
+ A:\delta X=vv^t,\qquad P_j:\delta P=v(e_j')^t,\qquad
+ B_j:\delta B=v(e_j')^t .
+\]
+Define a field with coefficients in fibre homology at \(n_0=(B,P,X)\)
+by
+\begin{equation}\label{eq:field}
+ \begin{split}
+ D_v&=\rho(n_0)(0,w),\qquad V_v=\rho(n_0)(v,0),\\
+ W(v^N)&=\left(A\wedge\bigwedge_{j=1}^r(P_j\wedge B_j)\right)
+                      \otimes(D_v\wedge V_v).
+ \end{split}
+\end{equation}
+In particular the imaginary label of \(D_v\) is
+\((w,-B^tw)\) in block notation, and its real label is \(-S_0\)
+times that column. The pairing \(\Theta(D_v,V_v)\) is zero since
+\(w^tv=0\). The field has exterior degree \(1+2r=2h-3\) on the
+parameter group. Polynomial degree \(N\) defines it linearly on
+\(V_N=\operatorname{Sym}^N\mathbb C^2\), writing
+\(v^N=(v_1x+v_2y)^N\). Equivariance follows from \eqref{eq:action} and
+\(\ell_{\gamma v}=\ell_v\gamma^{-1}\).
+
+\subsection{A compact modular symbol}
+Choose \(F\in V_N\)
+satisfying
+\begin{equation}\label{eq:manin}
+ SF=-F,\qquad (1+U_0+U_0^2)F=0,\quad
+ S=\begin{pmatrix}0&-1\\1&0\end{pmatrix},\qquad
+ U_0=\begin{pmatrix}1&-1\\1&0\end{pmatrix}.
+\end{equation}
+There is a smooth affine-equivariant \(\Psi:\mathfrak H\to V_N\)
+constant high in every translated cusp, with
+\(\Psi(\gamma\infty)-\Psi(\gamma0)=\gamma F\).
+Here \(\Psi\) at a cusp means its constant value in a horoball.
+In fact the translation parts \(-F,U_0F\) on \(S,U_0\) satisfy
+the order two and three relations of \(\mathrm{PSL}_2(\mathbb Z)\)
+by \eqref{eq:manin}. This defines an affine action since those are
+the defining relations. The translation part on the cusp generator
+\(U_0S\) is \(-U_0F+U_0F=0\), so prescribe
+zero high at infinity and transport on disjoint horoballs. Extend
+by local averaging at finite stabilizers and affine partition of
+unity on the quotient. Then \(\omega=d\Psi\) transforms linearly,
+is closed and compactly supported modulo \(\Gamma\).
+
+\subsection{Integration and closedness}
+For a degree \(2h-2\) form \(\alpha\) on \(\mathcal A_h\) with
+coefficients in \(\bigwedge^2 V\), put
+\begin{equation}\label{eq:test}
+ \beta_\alpha(\xi)(F')=\int_D
+       (\Phi_H^*\alpha)(\xi\wedge W(F'))\,d\mu,\qquad
+ \mathcal T_F(\alpha)=2\int_{\Gamma\backslash\mathfrak H}
+                      \langle\beta_\alpha\wedge\omega\rangle .
+\end{equation}
+Contract the coefficient on the last tensor factor of \eqref{eq:field}. Use
+the complex orientation and one ordinary fundamental domain, or a
+torsion-free level divided by its index in the effective group.
+The scalar integrand descends by equivariance, including the
+measure-preserving change on \(D\) for the central sign.
+
+\begin{lemma}\label{lem:test}
+The functional \eqref{eq:test} kills exact forms and forms on the polarization
+line. On closed forms it is independent of \(H\).
+\end{lemma}
+
+\begin{proof}
+More generally integrate a form of degree \(2h-3+j\) on the
+\(2h-3\) vertical vectors of \(W\), placing the \(j\) horizontal
+arguments first. Denote the resulting \(j\)-form by \(\beta_\alpha\).
+We claim \(d\beta_\alpha=\beta_{d_\nabla\alpha}\).
+Horizontal differentiation passes under the integral. The mixed
+brackets vanish, since the vertical fields are independent of \(z\). For a pure power the only nonzero brackets of
+the displayed fields are \([P_i,B_j]=-2\delta_{ij}A\), whose insertion
+repeats \(A\). The coefficients \(D_v,V_v\) are parallel along every
+displayed field. At the identity the translation matrices kill \(w\),
+the shear kills \(v\) and its transpose kills \(w\). Use \eqref{eq:action} and
+left translation elsewhere. There is no \(z\) or \(H\) dependence in
+these Betti coefficients. Thus the remaining vertical derivatives
+integrate to zero by right invariance of Haar. Real pure powers span
+after complexification. Thus for \(\alpha=d_\nabla\eta\) the integrand
+is \(d\langle\beta_\eta,\omega\rangle\), which integrates to zero
+by compact support. For closed \(\alpha\),
+the same calculation with \(H\) as an extra variable and Stokes
+on a compact height interval prove height independence. The support on the parameter quotient
+is compact. Equivalently, contract vertical volume against \eqref{eq:field} and
+pair with \(\omega\) to obtain the smooth complementary form there.
+Pushing the resulting current forward gives the compact test.
+Finally, \(\Theta(D_v,V_v)=0\) gives the second vanishing.
+\end{proof}
+
+First projecting to fibre degree two extends \eqref{eq:test} to the cohomology
+of \(\mathcal X_h\). It factors through \eqref{eq:component} by isotropy, so \eqref{eq:ideal} makes
+it well defined on the image of \(b^*\). Extend linearly to the
+cohomology of \(L\) in this degree and precompose with \(j_R^*\).
+This gives a test on \(\mathcal A_g\), represented by compactly
+supported complementary cohomology by duality. Its values on the
+\(Z_{g,d}\) and Hodge polynomials are independent of the extension.
+
+\section{Elliptic lattices and the signed wall}\label{sec:wall}
+
+We may evaluate \eqref{eq:test} on \(P_{h,d}\) in place of \(C_{h,d}\).
+By \eqref{eq:coefficient} the resulting class on \(\A_h\) is the Gysin class of the
+elliptic branches with flat coefficient \(\kappa_u\).
+
+\subsection{The remaining labels}
+Fix \(d>0\). Raise \(H\) on compact lifts of the support of \(\omega\)
+with a small buffer. For the imaginary label \((n,b')\) in \eqref{eq:family} the
+imaginary part of the metric in \eqref{eq:metric} contributes
+\[
+ H n^t Q_z n+(b'+B^tn)^t\operatorname{Im}(T)(b'+B^tn).
+\]
+In particular it dominates \(cH\|n\|^2\) for a uniform \(c>0\).
+The \(n\)-projection of a degree-\(d\) lattice has rank at most one.
+Indeed two independent integral images have exterior norm at least one,
+forcing area at least \(cH\). Rank zero would project the complex line
+to the fixed \(T\)-block with both periods in its lattice. A nonzero
+projection would give an elliptic subvariety, while zero projection
+would make both periods real since then \(a+Tb'=0\) forces \(a=b'=0\).
+
+In rank one choose the kernel generator and a complementary period
+with upper imaginary label \(n\ne0\). As in \eqref{eq:metric} the kernel generator
+has norm at most \(d/\sqrt{cH}\). For a period in the kernel with
+lower labels \(a,b'\) the squared norm is at least
+\[
+ (a+\operatorname{Re}(T)b')^t\operatorname{Im}(T)^{-1}
+ (a+\operatorname{Re}(T)b')+(b')^t\operatorname{Im}(T)b'
+\]
+by block inversion. Its lower labels therefore vanish for large \(H\).
+In top and bottom blocks the two homology vectors are now
+\[
+ e_1=(p,0\,;\,0,0),\qquad e_2=(q,a\,;\,n,b'),\qquad p^tn=d .
+\]
+All labels are integral. The choices left are simultaneous sign
+and \(q\bmod\mathbb Zp\). In particular one may not replace \(p\)
+by a primitive ambient vector.
+
+Let \(s_1,s_2\) be the upper and lower parts of the complex period
+of \(e_2\). The normal equations are \(\ell_p s_1=0,\ s_2=0\),
+eliminating the source modulus along \(p\). On the full Siegel space
+these are regular holomorphic equations since symmetric variations
+send the nonzero imaginary label onto arbitrary columns. Subtract
+\(\ell_p B s_2\) from the first normal. At a zero this is a complex
+triangular row change of determinant one on the differential. We get
+\begin{equation}\label{eq:normals}
+ \begin{split}
+ \ell_p(s_1-Bs_2)&=\ell_p(q+Xn+Pb'-B(a+P^tn))+iH A_M(z),\\
+ s_2&=a+P^tn+T(b'+B^tn),\\
+ M&=(p,(-n_2,n_1)^t),\quad A_M(z)=\ell_p Q_z n,\quad\det M=d .
+ \end{split}
+\end{equation}
+Conversely these equations give a lattice on a complex line with
+the required orientation because \(p^tn>0\). At the wall \(Q_z n\)
+is a positive multiple of \(p\). Hence
+\((p^tQ_z^{-1}p)(n^tQ_z n)=d^2\), bounding both integral vectors
+uniformly on the compact lifts. Then \eqref{eq:normals} bounds \(a,b'\) and \(q\)
+after reducing the real multiplier of \(p\) modulo one.
+
+\subsection{The oriented normal determinant}
+The wall is oriented from \(M0\) to \(M\infty\), since
+\[
+ Q_{M\zeta}=M Q_\zeta M^t/d,\qquad
+ A_M(M\zeta)=d\,\operatorname{Re}\zeta/\operatorname{Im}\zeta .
+\]
+Thus increasing \(A_M\) followed by that tangent gives the complex
+orientation. The real first equation is transverse in \(X\) and
+the lower equations are transverse in \(P,B\). For the latter replace
+the pairs of real and imaginary rows by the pairs
+\(a_j+(P^tn)_j,\ b'_j+(B^tn)_j\). The positive determinant
+\(\det\operatorname{Im} T\) cancels the inverse density change.
+
+Evaluate the ordered real, imaginary normal volume on
+\(\xi,A,P_1,B_1,\ldots,P_r,B_r\). Only \(\xi\) contributes to
+the first imaginary row, by \(H\,dA_M(\xi)\). The real first
+row on \(A\) is \((\ell_p v)(n^tv)\). The lower paired block
+on the remaining columns is \((n^tv) I_{2r}\). Left translation
+of \(P_j\) also changes \(X\) by
+\(Be_j'v^t+v(e_j')^tB^t\), affecting only the unused entries in
+the first real row. With the row replacement just made the result is
+\[
+ -H\,dA_M(\xi)(\ell_p v)(n^tv)^{2r+1}.
+\]
+In \eqref{eq:coefficient}, \(V_v\) has real label \((v,0)\) and zero imaginary label,
+and \(D_v\) has upper imaginary label \(w\). The coefficient
+determinant is
+\[
+ \det\begin{pmatrix} *&n^tv\\p^tw&0\end{pmatrix}
+       =(\ell_p v)(n^tv).
+\]
+Indeed \(p^tw=-\ell_p v\). The normal volume has one minus sign
+from interchanging the first two rows, and the coefficient supplies
+one further copy of each linear factor.
+The factor \(H\) cancels against the delta density of \(H A_M\).
+
+For clarity the delta calculation pairs a transverse pullback with
+a smooth compactly supported form from \eqref{eq:test}. One can shrink smooth
+Thom representatives on the labelled branches. Straightening \eqref{eq:normals}
+near a zero and rescaling the normal variables leaves the normal
+volume times the delta density of the equations, with flat coefficient
+\eqref{eq:coefficient}. Terms with fewer normal differentials vanish in the limit.
+Local partitions on the immersion suffice, so even coincident images
+are summed without multiplying singular currents.
+
+\subsection{The two lattice densities}
+For fixed \(p,n\), integrate the remaining deltas over \(D\).
+
+\begin{enumerate}
+\item Put \(e=\gcd(p_1,p_2)>0\). The map
+  \(\mathbb Z^2/\mathbb Zp\to e\mathbb Z\) given by \(\ell_p\)
+  has fibres of size \(e\). At fixed \(P,B,a,b'\), the map
+  \(X\mapsto\ell_p X n\bmod e\mathbb Z\) from the symmetric
+  translation torus is onto by its nonzero differential. It is well defined since
+  \(e\mid\ell_p X n\) for integral \(X\). It sends Haar probability
+  to \(du/e\) on the circle of length \(e\). The sum over \(q\) in the
+  real first equation therefore integrates to \(e/e=1\).
+\item After that integral, sum over all \(a,b'\). Both \(P\mapsto P^tn\)
+  and \(B\mapsto B^tn\) are onto on the respective tori. Each periodic
+  delta has integral one, regardless of the content of \(n\).
+  The cube computation is valid across faces. An integral left
+  translation \((B_0,P_0,X_0)\) replaces \(a,b'\) by
+  \(a-P_0^tn,b'-B_0^tn\) and \(q\) by
+  \(q+B_0a-X_0n-P_0(b'-B_0^tn)\) modulo \(\mathbb Zp\), by \eqref{eq:action}.
+\end{enumerate}
+
+These Haar statements can also be applied to smooth periodic approximate
+identities of unit mass. The full term in \(\beta\) is therefore
+\begin{equation}\label{eq:wall}
+ -L_M\,\delta(A_M)dA_M,\qquad
+ L_M(v^N)=(\ell_p v)^2(n^tv)^{2g-4}.
+\end{equation}
+For \(g=9\) the two powers are 2 and 14. In the central period both
+would be 8, forcing cancellation by \eqref{eq:manin}.
+
+\section{Unfolding the periods}\label{sec:unfold}
+
+Let \(\mathcal M_d\) denote all integral matrices of determinant \(d\).
+The pairs in \eqref{eq:normals} correspond to \(\mathcal M_d/\{\pm1\}\).
+The effective modular group acts freely on these labels since \(M\)
+is invertible, even at a point with stabilizer or when two walls
+coincide. We have \(A_{\gamma M}(\gamma z)=A_M(z)\) and
+\(L_{\gamma M}(\gamma F')=L_M(F')\). In \eqref{eq:test} one may insert a
+compactly supported cutoff upstairs whose translates sum to one on
+the support modulo the group. Changing variables for each label and
+summing the cutoffs reduces the integral on each orbit to the
+oriented line integral of \(\omega\) on its representative. The local
+finiteness proved above permits this unfolding, and the two ends lie
+in rational cusps. Thus
+\begin{equation}\label{eq:sum}
+ \mathcal T_F(C_{h,d})=-2
+ \sum_{M\in\Gamma\backslash\mathcal M_d}
+ L_M\big(\Psi(M\infty)-\Psi(M0)\big).
+\end{equation}
+The representatives by row reduction are
+\(M=\left(\begin{smallmatrix}a&b\\0&c\end{smallmatrix}\right)\)
+with \(ac=d,\ a,c>0,\ 0\le b<c\). Scalar matrices remain in the
+sum. The factor two is our normalization in \eqref{eq:test}. In particular
+a rational \(F\) gives rational values on the entire span of the
+\(C_{h,d}\), since continued fractions resolve each cusp difference
+into a sum of \(\Gamma\)-translates of \(F\). This defines a rational
+functional on that span. It can be extended by rational linear algebra.
+No rationality of the smooth representative on the ambient space is needed.
+
+\subsection{A rational polynomial in genus nine}
+For \(d=1\) the value is
+\(-2[x^{N-2}y^2]F/\binom N2\). In genus nine write
+\(t_j=x^{16-j}y^j\) and take
+\[
+ F_9=-\tfrac{15}{2}\big(8(t_2-t_{14})-25(t_4-t_{12})
+                                      +26(t_6-t_{10})\big).
+\]
+Substitution gives \eqref{eq:manin} and the value \(1\), proving primitive
+survival already without modularity. For degree two the diagonal
+representatives contribute \(2^{14}+2^2\) together. The remaining
+matrix has \(a=b=1,c=2\). Its cusp difference is \(F_9-\gamma F_9\)
+for \(\gamma=\left(\begin{smallmatrix}1&0\\2&1\end{smallmatrix}\right)\)
+by splitting at zero. Since \(\operatorname{adj}(M)\) has rows
+\(n^t,\ell_p\), apply the degree-one coefficient rule to
+\(\operatorname{adj}(M)(F_9-\gamma F_9)\) in the column representation.
+This contributes \(-16916\), giving \(-528\).
+
+\subsection{From cusp differences to Hecke operators}
+For \eqref{eq:period} set
+\[
+ \nu=f(z)(zx+y)^N dz,\qquad F_f=\int_0^{i\infty}\nu .
+\]
+This closed differential satisfies \(\gamma^*\nu=\gamma\nu\) by
+weight \(N+2\). Exponential decay in cusp coordinates dominates
+all polynomial factors, giving convergent integrals between rational
+cusps. Path reversal by \(S\) and the triangle with vertices
+\(0,\infty,1\) cycled by \(U_0\) give \eqref{eq:manin}. The cusp differences
+of \(\Psi\) for \(F_f\) agree with these integrals along every
+unimodular edge and hence between all rational cusps by continued
+fractions. Only the differences are replaced in \eqref{eq:sum}. The test in
+\eqref{eq:test} remains compact.
+
+For \(M\) with bottom row \((C,D_0)\), substitute \(z=M\zeta\).
+The column \((z,1)^t=M(\zeta,1)^t/(C\zeta+D_0)\) and the two
+rows of the adjugate give
+\(n^t(z,1)^t=d\zeta/(C\zeta+D_0)\) and
+\(\ell_p(z,1)^t=d/(C\zeta+D_0)\). Including the derivative
+\(d/(C\zeta+D_0)^2\) gives
+\[
+ M^*(L_M(\nu))=
+ \frac{d^{N+1}}{(C\zeta+D_0)^{N+2}} f(M\zeta)\zeta^{N-2}\,d\zeta .
+\]
+The sum is exactly \eqref{eq:period} for \(\mathcal T_f=\mathcal T_{F_f}\).
+Indeed with \(k=N+2\) the operator is
+\(T_df=d^{k-1}\sum_{ac=d} c^{-k}\sum_{0\le b<c}f((az+b)/c)\).
+It preserves cusp forms by right permutation of cosets and the
+expansion at infinity. Summing roots of unity gives
+\begin{equation}\label{eq:hecke}
+ a_j(T_df)=\sum_{b\mid(d,j)} b^{k-1}a_{dj/b^2}(f).
+\end{equation}
+This proves Theorem~\ref{thm:period}.
+
+\section{Independence and the coefficient map}\label{sec:rank}
+
+\begin{proposition}\label{prop:rank}
+Let \(g\ge2\) and \(s=\dim S_{2g}\). The images of \(Z_{g,1},\ldots,Z_{g,s}\)
+are independent modulo \(\RH^{2g-2}(\A_g)\).
+\end{proposition}
+
+\begin{proof}
+Write \(k=2g\). Here \(E_4,E_6\) denote the normalized Eisenstein
+series and \(\Delta=(E_4^3-E_6^2)/1728\).
+To determine a basis of \(S_k^\vee\), write \(k=12m+r_0\) with
+\(r_0\in\{0,4,6,8,10,14\}\), \(m\ge0\). Use
+\(G_{r_0}=1,E_4,E_6,E_4^2,E_4E_6,E_4^2E_6\), respectively.
+The forms \(\Delta^j E_4^{3(m-j)}G_{r_0}\) for \(0\le j\le m\)
+start at \(q^j\) with coefficient one. The valence formula bounds
+order at infinity by \(m\). For \(r_0=14\) use the forced zeros at
+\(i\) and \(e^{2\pi i/3}\) by their stabilizers, costing at least
+\(1/2+1/3\). Thus \(s=m\) and the first \(s+1\) coefficient
+functionals are a basis, with the positive ones a basis on cusp forms.
+For \(2\le g\le4\) there is consequently nothing to prove.
+
+Suppose now \(g\ge5\) and put \(\sigma=2g-3\).
+For a cusp form \(f\), boundedness of
+\((\operatorname{Im} z)^{k/2}|f(z)|\) and Fourier inversion at
+height \(1/n\) give \(a_n(f)=O_f(n^g)\). Thus \(\sigma>g+1\)
+is in the range of absolute convergence. The operator
+\[
+ \mathcal D=\sum_{n\ge1} n^{-\sigma}T_n
+\]
+on \(S_k\) is invertible. To see norm convergence, use finitely many
+Fourier coefficients defining a norm on this finite dimensional
+space and apply \eqref{eq:hecke} with each fixed \(j\) on a basis. This gives
+\(\|T_n\|=O(n^g)\). Formula \eqref{eq:hecke} gives \(T_bT_c=T_{bc}\) for
+coprime indices by separating the divisors, and
+\(T_pT_{p^j}=T_{p^{j+1}}+p^{k-1}T_{p^{j-1}}\) for \(j\ge1\)
+by separating off the divisors containing \(p\). Hence the operators
+commute and
+\[
+ \mathcal D^{-1}=\prod_p(I-p^{-\sigma}T_p+p^{k-1-2\sigma}I).
+\]
+Indeed each local factor inverts the corresponding absolutely
+convergent prime-power sum by the recurrence. The inverse products
+converge in norm since both error series are summable, and the products
+of the prime-power sums converge to \(\mathcal D\) by absolute
+convergence. Equivalently on each normalized eigenform the scalar
+is \(L(f,2g-3)\ne0\).
+
+Termwise Mellin integration in \eqref{eq:period} is now justified since even the sum
+of the absolute integrals is bounded by a constant times
+\(\sum_{n\ge1}n^{g-\sigma}\) for fixed \(T_df\). Putting \(z=iy\)
+and integrating each exponential gives
+\begin{equation}\label{eq:mellin}
+ \mathcal T_f(C_{h,d})=
+ -2\,i^\sigma\frac{\Gamma(\sigma)}{(2\pi)^\sigma}
+                   a_d(\mathcal D f).
+\end{equation}
+Here \(a_n(T_df)=a_d(T_nf)\) by \eqref{eq:hecke}. Thus the series with coefficients
+\(\T_f(C_{h,d})\) exhaust \(S_{2g}\) as \(f\) varies.
+A relation modulo Hodge polynomials, tested by
+\eqref{eq:test} after the link pullback, gives a relation among the corresponding
+functionals on \(S_{2g}\). Taking the first \(s\) positive indices
+proves the proposition.
+\end{proof}
+
+\subsection*{The dimension of the cycle span}
+Theorem A of \cite{GGL} says that \(\sum_{d\ge0} Z_{g,d}q^d\)
+belongs to \(M_{2g}\otimes H^{2g-2}(\A_g,\C)\). In their normalization
+the pushforward along the compactified elliptic factor in
+\cite[Theorem 3.6, (25) and proof of Theorem A]{GGL} yields exactly
+\(Z_{g,0}\). The triangular rational basis above gives rationality
+of the tensor. Thus \(a_d\mapsto Z_{g,d}\) defines a surjection
+\(M_{2g}(\Q)^\vee\to\NL_g\). Proposition~\ref{prop:rank} shows that
+the inverse image of the tautological subspace is exactly \(\Q a_0\).
+By \cite[Theorem 13]{GKT}, the square-free monomials in
+\(\lambda_1,\ldots,\lambda_{g-1}\) are a basis of the tautological
+ring in rational cohomology. In particular \(\lambda_{g-1}\ne0\),
+so the coefficient map is injective. This proves the assertions on
+\(\NL_g\) in Theorem~\ref{thm:main}. It also identifies the normalized
+genus-nine test series as \(\Delta E_6\), since the test kills
+\(Z_{9,0}\) and its first coefficient is one.
+
+\section{The intersection-cohomology bound}\label{sec:upper}
+
+It remains to exclude additional pure classes. We give the degree
+estimate and the multiplicity calculation separately. The former
+already suffices for the bound if one keeps both half-spins.
+The latter explains why the extremal line is present in odd genus.
+
+\begin{proposition}\label{prop:upper}
+For every \(g\ge2\),
+\[
+ \dim\IH^{2g-2}(\A_g^{\Sat},\Q)\le p_{\rm dist}(g-1)+\dim S_{2g}.
+\]
+\end{proposition}
+
+\begin{proof}
+For \(g\le5\) this follows from \cite[Appendix, Theorem 32 and
+the polynomial preceding it]{HT}. Suppose \(g\ge6\). We use the
+level-one formula of Canning--Petersen--Ta\"ibi
+\cite[\S7, Theorem 7.1]{CPT} with trivial coefficients.
+Their Theorem 2.4 tabulates a range of weights through 23.
+Theorem 7.1 describes the graded \(L^2\)-cohomology in arbitrary
+rank, which has the Betti numbers of Satake intersection cohomology
+by the Zucker theorem. Only the grading is needed here.
+
+This formula uses the endoscopic classification for the split
+symplectic group. The qualification on p.~5 of \cite{CPT} concerns
+the standard and nonstandard weighted fundamental lemmas for Lie
+algebras over local fields of positive characteristic.
+We use Halleck-Dub\'e's preprint \cite[Theorems 1.1 and 1.4]{HD}
+for these two inputs. As explained in \cite[\S1.14]{HD},
+Waldspurger's comparison transfers the statements to characteristic
+zero in sufficiently large residue characteristic, and his reduction
+then gives the twisted group statement. In stabilization this is
+needed only outside a finite set of places, where the test functions
+are hyperspecial. For each fixed datum one enlarges that set to
+include the excluded characteristics. This suffices separately for
+every \(g\). The period calculation uses none of this classification.
+
+\smallskip
+\noindent\emph{Parameters.}
+Put \(D=g(g+1)/2\). The parameters for the trivial local system
+are sums of blocks \(\pi_i[d_i]\) of sizes \(n_i d_i\), with
+\(\pi_i\) self-dual level-one cuspidal on \(\GL_{n_i}\) and
+\([d_i]\) denoting the \(d_i\)-dimensional irreducible of the
+Arthur \(\SL_2\). Write \([d]\) alone for the block with trivial
+\(\GL_1\) factor. In the notation of \cite[\S2]{CPT} the shifted
+infinitesimal weights form the multiset
+\begin{equation}\label{eq:strings}
+ \left\{w+\frac{d_i-1}2-j:
+    i,\ w\text{ a weight of }\pi_i,\ 0\le j<d_i\right\}
+ =\{-g,-g+1,\ldots,g\}.
+\end{equation}
+There is one odd-dimensional block, numbered zero, with \(n_0\)
+odd and \(d_0=2c+1\). For \(i>0\), \(n_i\) is even, and if \(d_i\)
+is odd then \(4\mid n_i\) by the level-one orthogonal parity
+condition \cite[Appendix, Definitions 4--5]{HT},
+\cite[Definition 3.1.3 and Remark 3.1.4]{T}.
+With \(r_i=\lfloor n_i/2\rfloor\) we have
+\(\sum_i r_i d_i=g-c\), including the positive weights of \(\pi_0\).
+
+\smallskip
+\noindent\emph{Degrees.}
+Here is the bound in the proof of \cite[Appendix, Theorem 33]{HT}
+in the spin coordinates of \cite[\S7]{CPT}. Before taking the dual
+in Theorem 7.1, write a character of \(\C^\times\) as \(z^a\bar z^b\).
+For trivial coefficients its total exponent \(a+b\) gives the degree,
+since positive real \(x\) acts after dualizing by \(x^{-k}\) in degree
+\(k\) in \cite[(7.1)]{CPT}. Under the map \(\iota_{\R}\) there, take
+one coordinate from each reciprocal pair in the standard representation.
+Their exponent pairs are
+\[
+ \begin{array}{ll}
+ (j,j), & 1\le j\le c,\\
+ (w+b/2,-w+b/2), & w>0\text{ a weight of }\pi_i,\quad
+                       b=d_i-1,d_i-3,\ldots,1-d_i .
+ \end{array}
+\]
+Indeed the zero weight of \(\pi_0\) gives the first row. Each positive
+\(w\) gives the character \((z/|z|)^{2w}\) multiplied by \(|z|^b\).
+The positive first exponents in each block sum to \(D_i=|\tau_i|\)
+in the notation of \cite{CPT}. For the second row, positivity follows
+from disjointness of the strings for \(w\) and \(-w\) in
+\eqref{eq:strings}. Hence \(\sum_iD_i=D\).
+
+The formula assigns one tensor product per parameter. Its factors
+are the spin representation for block zero and one prescribed
+half-spin for each other block. In the full spin representation the
+exponent pairs are
+\[
+ (D_i/2,D_i/2)+\tfrac12\sum_{\nu}\epsilon_\nu(a_\nu,b_\nu),
+ \qquad \epsilon_\nu\in\{1,-1\},
+\]
+where \((a_\nu,b_\nu)\) runs over the coordinates of the block.
+Indeed, in the exterior algebra model each subset of the coordinates
+occurs once, with the half-determinant subtracted. The central lift
+has squared character \((z\bar z)^{D_i}\), giving the displayed shift.
+Dropping the parity restriction on the subsets can only enlarge the
+possible contributions. Each string costs at most
+\(\tfrac12\sum_b|b|=\lfloor d_i^2/4\rfloor\) in degree. Thus a contributing
+degree is at least
+\begin{equation}\label{eq:bound}
+ D-\frac{c(c+1)}2-\sum_i r_i\lfloor d_i^2/4\rfloor
+ \ \ge\ B(c):=D-\frac{c(c+1)}2-\frac{(g-c)^2}{4}.
+\end{equation}
+The inequality uses \(\sum_i r_id_i^2\le(\sum_i r_id_i)^2\).
+
+\smallskip
+\noindent\emph{The extremal blocks.}
+For \(c=g\) only \([2g+1]\) occurs. Choosing the signs on
+\((j,j)\) gives the degree polynomial
+\(\prod_{j=1}^g(1+t^{2j})\), with coefficient \(p_{\rm dist}(g-1)\)
+in degree \(2g-2\). The case \(c=g-1\) is impossible. Indeed
+\(r_0d_0\) would have to vanish since \(d_0>1\), and every other
+\(r_id_i\) is even. For \(0\le c\le g-3\), concavity bounds \(B(c)\)
+below by the smaller of
+\[
+ B(0)=g(g+2)/4,\qquad B(g-3)=3g-21/4 .
+\]
+Both exceed \(2g-1\) for \(g\ge6\).
+
+For \(c=g-2\) we have \(d_0=2g-3>2\), forcing \(r_0=0\).
+The remaining size four forms one block, since each \(n_i d_i\)
+for \(i>0\) is divisible by four. Its positive shifted weights
+are \(g,g-1\). For a \(\GL_4\) block with \(d_i=1\) the first
+bound in \eqref{eq:bound} is already
+\(D-(g-2)(g-1)/2=2g-1\), since both strings have zero shift.
+Thus in degree \(2g-2\) only the following possibility remains,
+\begin{equation}\label{eq:packet}
+ [2g-3]\oplus\pi[2],\qquad
+ \pi\text{ of infinitesimal weights }\ \pm(g-\tfrac12).
+\end{equation}
+These \(\pi\) correspond to normalized level-one cusp eigenforms of
+weight \(2g\) \cite[Appendix, Remark 4(i)]{HT}. There are at most
+\(s\) of them, since distinct normalized eigenforms have distinct
+systems of Fourier coefficients and are linearly independent.
+In the full spin calculation each degree shift is nonzero
+(\(\pm j\) and two choices of \(\pm1/2\)). Thus just one sign
+pattern attains \(B(g-2)=2g-2\) for each such parameter.
+\end{proof}
+
+\subsection{The sign in odd genus}\label{sec:sign}
+For \eqref{eq:packet} the two positions of the even block in
+\((g,g-1,\ldots,1)\) are \(J_1=\{1,2\}\). Exactly one is even.
+By the sign formula immediately preceding \cite[Theorem 2.4]{CPT}
+and \cite[(4.7.3)]{T}, the half-spin sign is
+\[
+ u_1=(-1)^1\epsilon(1/2,\pi)^{\min(2,2g-3)}=-1.
+\]
+The root number occurs squared for \(g\ge3\), even when it is \(-1\).
+In this block the exponent pairs are \((g,1-g),(g-1,-g)\).
+After the twist by \(D_1/2=(2g-1)/2\) in both coordinates, equal
+signs give \((2g-1,0),(0,2g-1)\). This is the positive half-spin
+since it contains a first exponent \(D_1\) \cite[p.~29]{CPT}.
+The selected negative half-spin, with opposite signs, gives
+\((g-1,g-1),(g,g)\). Thus the degree polynomial of this parameter is
+\[
+ (t^{2g-2}+t^{2g})\prod_{j=1}^{g-2}(1+t^{2j}).
+\]
+There is an independent check on the parity choice. The geometric
+lower bound and the full-spin upper bound force all \(s\) available
+lowest lines to occur, even without computing the sign.
+
+To decide degree \(2g-1\) as well, we must return to the possible
+\(\GL_4\) block. By \cite[Propositions 3.5.2 and 6.2.1]{T},
+the size-four orthogonal parameter with \(d_i=1\) and positive
+weights \(g,g-1\) requires two level-one elliptic cusp forms,
+one of weight \(g-(g-1)+1=2\). There is no such form. The other
+remaining parameters have only even degrees, so
+\(\IH^{2g-1}(\A_g^{\Sat},\Q)=0\) for \(g\ge6\).
+
+Ta\"ibi's earlier Remark 6(ii) in the appendix to \cite[p.~46]{HT}
+ascribes an odd-genus contribution in degree \(2g-1\) to this family
+and asserts that degree \(2g-2\) is tautological in odd genus.
+For odd \(g\ge9\) both assertions conflict with the later formula.
+The strict range in Theorem 33 of that appendix is unaffected.
+In genus nine \cite[Table 3]{CPT} lists \(\Delta_{17}[2]\oplus[15]\)
+with first Tate term \(\mathbb L^8\), of degree sixteen. The
+\(\Delta_{17}[2]\oplus[13]\) row in genus eight has the same first
+weight with coefficient system \(\V_{1,1}\) of weight two, hence
+degree fourteen. These are precisely the two degrees related by
+Proposition~\ref{prop:link}. The genus-nine period detects the product
+modulo \(\RH^{16}(\A_9)\) in ordinary cohomology.
+
+\begin{proof}[Completion of the proof of Theorem~\ref{thm:main}]
+Let \(X=\A_g^{\Sat}\) be the projective coarse compactification
+and \(U\) its open moduli space. By \cite[Lemma 2(2)]{D},
+\(\operatorname{Gr}^W_k\IH^k(X)\to\operatorname{Gr}^W_k\IH^k(U)\)
+is surjective. In the boundary exact sequence the term following
+\(\IH^k(U)\) has weights at least \(k+1\).
+Here \(\IH^k(X)\) is pure. The open space is a rational homology
+manifold, since a finite complex linear quotient has link a rational
+homology sphere by transfer and preservation of orientation.
+Thus \(\IH^k(U)=H^k(U,\Q)\), also the rational cohomology of the
+stack by finiteness of stabilizers. It has weights at least \(k\),
+so restriction maps onto \(W_k H^k(\A_g,\Q)\).
+
+Take \(k=2g-2\). All the classes on the right of \eqref{eq:pure}
+are algebraic, hence in this lowest weight. The square-free basis
+of \cite[Theorem 13]{GKT} contributes \(p_{\rm dist}(g-1)\) of
+them. Proposition~\ref{prop:rank} adds \(s\) independent classes.
+Proposition~\ref{prop:upper} leaves no kernel and no room for
+additional pure classes. This proves \eqref{eq:pure}, including
+the asserted Hodge type.
+\end{proof}
+
+\paragraph{AI assistance and review.}
+ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
+exposition, proof review and verification code.
+
+\begin{thebibliography}{GKT}\raggedright
+\bibitem[CPT]{CPT}
+S.~Canning, D.~Petersen and O.~Ta\"ibi,
+\emph{The low degree cohomology of compactifications of \(A_g\)},
+\href{https://arxiv.org/pdf/2601.05888v1}{arXiv:2601.05888v1} (2026).
+
+\bibitem[D]{D}
+A.~H.~Durfee, \emph{Intersection homology Betti numbers},
+\href{https://arxiv.org/pdf/alg-geom/9302004v1}{arXiv:alg-geom/9302004v1} (1993).
+
+\bibitem[GGL]{GGL}
+L.~Garc\'ia, F.~Greer and A.~Iribar L\'opez,
+\emph{Symplectic Noether--Lefschetz modularity},
+\href{https://arxiv.org/pdf/2611.37860v1}{arXiv:2611.37860v1} (2026).
+
+\bibitem[GKT]{GKT}
+J.~Giansiracusa, A.~Kupers and B.~Tshishiku,
+\emph{Characteristic classes of bundles of K3 manifolds and the Nielsen
+realization problem},
+\href{https://arxiv.org/pdf/1907.07782v2}{arXiv:1907.07782v2} (2019).
+
+\bibitem[HD]{HD}
+C.~Halleck-Dub\'e,
+\emph{The weighted fundamental lemma for non-split groups},
+\href{https://arxiv.org/pdf/2611.26750v1}{arXiv:2611.26750v1} (2026).
+
+\bibitem[HT]{HT}
+K.~Hulek and O.~Tommasi, with an appendix by O.~Ta\"ibi,
+\emph{The topology of \(A_g\) and its compactifications},
+\href{https://arxiv.org/pdf/1712.03771v3}{arXiv:1712.03771v3} (2018).
+
+\bibitem[T]{T}
+O.~Ta\"ibi, \emph{The Euler characteristic of \(\ell\)-adic local systems
+on \(A_n\)},
+\href{https://arxiv.org/pdf/2510.00656v2}{arXiv:2510.00656v2} (2026).
+\end{thebibliography}
+\end{document}

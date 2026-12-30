@@ -1,0 +1,29 @@
+{
+  "title": "Elliptic periods and the pure cohomology of \\(\\mathcal A_g\\) in degree \\(2g-2\\)",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "summary": "In every genus g ≥ 2 the lowest weight part of degree 2g−2 has a basis of square-free Hodge monomials and the first dim S_{2g} positive elliptic Noether–Lefschetz classes. Satake intersection cohomology restricts isomorphically to this space. Primitive periods and cohomological modularity give the full level-one modular dual for the elliptic cycle span.",
+  "status": "draft",
+  "published": false,
+  "catalogued_on": "2026-12-30",
+  "source": "main.tex",
+  "pdf": "paper.pdf",
+  "build": "SOURCE_DATE_EPOCH=1798588800 FORCE_SOURCE_DATE=1 latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex",
+  "abstract": "We determine the lowest weight part of the rational cohomology of the\nmoduli space of principally polarized abelian varieties in degree\n\\(2g-2\\) for every \\(g\\ge2\\). A basis consists of the square-free\nHodge monomials of codimension \\(g-1\\) and the first \\(s\\) elliptic\nNoether--Lefschetz classes, where \\(s\\) is the dimension of the space\nof level-one cusp forms of weight \\(2g\\). Restriction from Satake\nintersection cohomology is an isomorphism onto this space. We construct\ncompact tests on a rank-one link whose periods give Hecke translates\nevaluated at \\(2g-3\\), in the region of absolute convergence. The resulting\nindependence and cohomological modularity prove the dimension formula\nof Garc\\'ia, Greer and Iribar L\\'opez. We also give the uniform\nintersection-cohomology bound and explain the sign in odd genus.",
+  "abstract_format": "latex",
+  "abstract_source": "main.tex",
+  "verification": {
+    "scope": "Internal mathematical and source checks, LaTeX build and rational period checks in genera nine and fifteen. See README.md for review scope and the preprint dependencies.",
+    "sha256": {
+      "main.tex": "a7dd3144d511ccae36e7a6d6b265a859446defe9e86c669809bd74d4358f5ed6",
+      "paper.pdf": "e97287c2bfbbd3a2189df10bd0e3d446ff5ae1ddd3274efee19a38427523370c"
+    },
+    "limits": "The theorem concerns the lowest weight in ordinary rational cohomology at full level. No Chow modularity, Torelli nonvanishing, independent specialist review, formal verification or priority determination."
+  },
+  "next_steps": [
+    "Obtain independent specialist review of the marked rank-one pullback, the primitive coefficient and transversality for imprimitive sublattices.",
+    "Have an automorphic specialist reconstruct the spin-degree bound and half-spin sign in the conventions of Theorem 7.1 of Canning–Petersen–Taïbi, including the classification inputs."
+  ]
+}

@@ -190215,8 +190215,13 @@
           "sources": [
             {
               "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-              "sha256": "bc899212b837af6967801efad7a9eb199d96d8a18b305509052ba6a69c6232c3",
+              "sha256": "4137342d8e6124c1faa4c2ff8c5a436952c4bedef7d2bbaa35bb816958662ac3",
               "locator": "N1–N2, (1)–(16) and the genus-nine polynomial"
+            },
+            {
+              "path": "../unpublished/primitive-elliptic-periods/main.tex",
+              "sha256": "a7dd3144d511ccae36e7a6d6b265a859446defe9e86c669809bd74d4358f5ed6",
+              "locator": "thm:period"
             }
           ],
           "verification_note": "Internal written proof. CPython 3.12.3 checked three Manin inputs through degree eight, a mixed normal determinant at 17 slopes, isotropy and negative controls. These finite checks do not prove the geometric comparison.",
@@ -190251,11 +190256,35 @@
           "sources": [
             {
               "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-              "sha256": "bc899212b837af6967801efad7a9eb199d96d8a18b305509052ba6a69c6232c3",
+              "sha256": "4137342d8e6124c1faa4c2ff8c5a436952c4bedef7d2bbaa35bb816958662ac3",
               "locator": "N3, The full rank argument, (16)–(17)"
             }
           ],
           "verification_note": "Internal proof using cohomological modularity and the top Hodge pairing. The Euler product is absolutely convergent at 2g−3 for g ≥ 5. No central-value assumption, Chow modularity, Torelli conclusion or external review."
+        },
+        {
+          "id": "ARITH-NL-PURE",
+          "title": "Pure cohomology of A_g in degree 2g−2",
+          "state": "proved",
+          "scope": "For every g ≥ 2, restriction from rational Satake intersection cohomology in degree k=2g−2 to W_k H^k(A_g,Q) is an isomorphism. A basis consists of the squarefree Hodge monomials of codimension g−1 and Z_{g,1},…,Z_{g,s}, where s=dim S_{2g} at level one. Its dimension is the number of distinct-part partitions of g−1 plus s. All classes have type (g−1,g−1).",
+          "canonical_source": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+              "sha256": "4137342d8e6124c1faa4c2ff8c5a436952c4bedef7d2bbaa35bb816958662ac3",
+              "locator": "N4, (18), Pure cohomology in degree 2g−2"
+            }
+          ],
+          "verification_note": "Internal written proof. The period lower bound uses the absolutely convergent Hecke series independently of cycle modularity. The Satake upper bound imports the all-rank spin formula and Arthur’s classification, including the weighted fundamental lemma input in Halleck-Dubé. The conclusion concerns lowest weight, with no assertion about higher weights or Chow groups."
         },
         {
           "id": "ARITH-MAEDA-PERIOD-ORDERS",
@@ -198105,7 +198134,7 @@
         {
           "node": "VERIFY-ARITH-NL-PRIMITIVE-PERIOD",
           "kind": "verification",
-          "question": "Independently audit N1–N3, including the two cusp branches, theta quotient, transported covector, bracket cancellation, imprimitive multiplicities, unfolding and the two imported cohomological inputs. Replay the genus-nine and genus-fifteen tests.",
+          "question": "Independently audit N1–N4, including both cusp branches, the theta quotient, the transported covector, bracket cancellation, imprimitive multiplicities, unfolding, the Euler product and cohomological modularity. Check the unrestricted Satake bound, the half-spin sign, the degree 2g−1 exclusion and restriction to pure cohomology. Replay the genus-nine and genus-fifteen tests.",
           "source": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md"
         },
         {
@@ -198680,7 +198709,7 @@
         }
       ],
       "scope_notes": [
-        "The primitive elliptic period detects the genus-nine product modulo the rank-one normal class and yields the full level-one Noether–Lefschetz dimension for every g ≥ 2 in ordinary cohomology. The proof uses cohomological modularity. Independent mathematical review remains open.",
+        "The primitive elliptic period detects the genus-nine product modulo the rank-one normal class. For every g ≥ 2 the periods give full rank modulo tautological classes. Cohomological modularity gives the elliptic Noether–Lefschetz dimension. The level-one Satake bound gives a basis of W_{2g−2}H^{2g−2}(A_g,Q) and shows restriction from intersection cohomology is an isomorphism in that degree. Independent mathematical review remains open.",
         "For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.",
         "Companion preprints published on Hexagon on 2026-11-19: Pointwise Correlations of Quadratic Form Values and Splitting Semigroups (hexagon:2611.00672v1) and Exact Sumsets of Primitive Quadratic Norms (hexagon:2611.00673v1), with current editions in results/ and verified public deposits preserved under published/. The flagship contains CK/Smilansky ordinary fixed-shift asymptotics, shared arithmetic-model comparison, subgroup/coset sums, independent classical genus comparison and explicit primitive-form leading terms for fixed discriminants in one common quadratic field. The exact companion independently classifies all four discriminants -3,-7,-8,-11 with its existing certificates. Its proof does not depend on the flagship or the recent zero-free/graph inputs. Reciprocal companion citations express context rather than a proof implication. Public deposit does not establish external mathematical review, independent replay, formal verification or historical priority; the reserved Zenodo DOIs remain separately scoped until their public records are verified.",
         "For every fixed imaginary quadratic order, with arbitrary class group, primitive principal norm self-sums contain every sufficiently large pair-primitive locally admissible target. The local set is periodic with an explicit conductor-sensitive modulus; PL3All gives a closed table for every maximal order. Within fixed genera, finer class data leave the full leading coordinate convolution unchanged, with O_epsilon(N^(4/5+epsilon)) difference. This is an explicit consequence of the existing quaternary theorem. This coordinate-count route supplies no numerical general cutoff or unweighted leading constant. The separate value-correlation source records the latter conclusion using its stated analytic imports.",
@@ -577504,15 +577533,20 @@
         "title": "Elliptic maps on the rank-one link",
         "scope": "At h=g−1 ≥ 2 and d>0 the two branches on the oriented rank-one link give P_{h,d} and m copies of the ℓ-torsion locus for mℓ=d. Only the primitive part (1) remains after the circle pullback. This pullback is injective on the V(1,1) summand.",
         "topic": "arithmetic",
-        "kind": "source",
+        "kind": "claim",
         "origin": "internal",
         "status": "proved",
         "dependency_coverage": "partial",
         "sources": [
           {
             "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-            "sha256": "bc899212b837af6967801efad7a9eb199d96d8a18b305509052ba6a69c6232c3",
+            "sha256": "4137342d8e6124c1faa4c2ff8c5a436952c4bedef7d2bbaa35bb816958662ac3",
             "locator": "N1, (4)–(7), metric bound, lift criterion and contraction"
+          },
+          {
+            "path": "../unpublished/primitive-elliptic-periods/main.tex",
+            "sha256": "a7dd3144d511ccae36e7a6d6b265a859446defe9e86c669809bd74d4358f5ed6",
+            "locator": "prop:link"
           }
         ],
         "evidence_type": "written_proof"
@@ -577522,15 +577556,20 @@
         "title": "Compact period with primitive fibre coefficient",
         "scope": "For h=g−1 ≥ 4, every degree-2g−2 Manin polynomial defines a closed height-independent current on A_h with exterior-square coefficients, annihilating the polarization line.",
         "topic": "arithmetic",
-        "kind": "source",
+        "kind": "claim",
         "origin": "internal",
         "status": "proved",
         "dependency_coverage": "partial",
         "sources": [
           {
             "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-            "sha256": "bc899212b837af6967801efad7a9eb199d96d8a18b305509052ba6a69c6232c3",
+            "sha256": "4137342d8e6124c1faa4c2ff8c5a436952c4bedef7d2bbaa35bb816958662ac3",
             "locator": "A compact current on the rank-two parabolic, (8)–(12)"
+          },
+          {
+            "path": "../unpublished/primitive-elliptic-periods/main.tex",
+            "sha256": "a7dd3144d511ccae36e7a6d6b265a859446defe9e86c669809bd74d4358f5ed6",
+            "locator": "lem:test"
           }
         ],
         "evidence_type": "written_proof"
@@ -577547,7 +577586,7 @@
         "sources": [
           {
             "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-            "sha256": "bc899212b837af6967801efad7a9eb199d96d8a18b305509052ba6a69c6232c3",
+            "sha256": "4137342d8e6124c1faa4c2ff8c5a436952c4bedef7d2bbaa35bb816958662ac3",
             "locator": "Elliptic lattices and the signed wall, (13)–(14)"
           }
         ],
@@ -577565,7 +577604,7 @@
         "sources": [
           {
             "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-            "sha256": "bc899212b837af6967801efad7a9eb199d96d8a18b305509052ba6a69c6232c3",
+            "sha256": "4137342d8e6124c1faa4c2ff8c5a436952c4bedef7d2bbaa35bb816958662ac3",
             "locator": "N3, odd genera, including the zero cusp spaces in genera 3, 5 and 7"
           }
         ],
@@ -577573,9 +577612,199 @@
         "endpoint_role": "active_goal"
       },
       {
+        "id": "EXT-ARITH-NL-SPIN",
+        "title": "The low degree cohomology of compactifications of A_g",
+        "scope": "At level one over C with trivial coefficients, Satake intersection cohomology is computed by the L² decomposition into tensor products of spin and signed half-spin representations. The formula uses the parameter multiset for τ=ρ and the signs before Theorem 2.4. The table bound does not restrict Theorem 7.1.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+            "sha256": "4137342d8e6124c1faa4c2ff8c5a436952c4bedef7d2bbaa35bb816958662ac3",
+            "locator": "N4, S. Canning, D. Petersen and O. Taïbi, arXiv:2601.05888v1, §2, pp. 6 and 11, and §7, Theorem 7.1"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-NL-DURFEE",
+        "title": "Intersection homology Betti numbers",
+        "scope": "For an open subvariety U of a complex variety X, rational intersection cohomology restricts surjectively on Gr^W_k in degree k. Here X is projective Satake and U has finite quotient singularities.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+            "sha256": "4137342d8e6124c1faa4c2ff8c5a436952c4bedef7d2bbaa35bb816958662ac3",
+            "locator": "N4, A. H. Durfee, arXiv:alg-geom/9302004v1, Lemma 2(2)"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-NL-TAUTOLOGICAL",
+        "title": "Characteristic classes of bundles of K3 manifolds and the Nielsen realization problem",
+        "scope": "In ordinary rational cohomology of A_g the squarefree monomials in λ₁,…,λ_{g−1} form a basis of the tautological ring. In particular λ_{g−1} is nonzero for g ≥ 2.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+            "sha256": "4137342d8e6124c1faa4c2ff8c5a436952c4bedef7d2bbaa35bb816958662ac3",
+            "locator": "N4, J. Giansiracusa, A. Kupers and B. Tshishiku, arXiv:1907.07782v2, Theorem 13"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-NL-WFL",
+        "title": "The weighted fundamental lemma for non-split groups",
+        "scope": "Standard and nonstandard weighted fundamental lemmas for Lie algebras in good equal characteristic supply the outstanding input for twisted stabilization and Arthur’s classification for split symplectic groups. For each fixed g the finitely many excluded places are absorbed into the set of exceptional places.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+            "sha256": "4137342d8e6124c1faa4c2ff8c5a436952c4bedef7d2bbaa35bb816958662ac3",
+            "locator": "N4, C. Halleck-Dubé, arXiv:2611.26750v1, Theorems 1.1 and 1.4 and §1.14"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-NL-PARAMETERS",
+        "title": "The topology of A_g and its compactifications",
+        "scope": "Use the level-one parameter strings, the identification of the GL₂ factors with normalized elliptic cusp eigenforms and the trivial-coefficient calculation for g ≤ 5. The separate odd-genus assertions in Remark 6(ii) are comparison only.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+            "sha256": "4137342d8e6124c1faa4c2ff8c5a436952c4bedef7d2bbaa35bb816958662ac3",
+            "locator": "N4, K. Hulek and O. Tommasi, appendix by O. Taïbi, arXiv:1712.03771v3, Appendix, Remark 4, Definitions 4–5 and Theorem 32"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-NL-ORTHOGONAL",
+        "title": "The Euler characteristic of ℓ-adic local systems on A_n",
+        "scope": "At level one, an even orthogonal constituent with odd multiplicity parameter d has dimension divisible by four. For SO₄ with distinct positive integers w₁>w₂, the d=1 case requires two cuspidal PGL₂ factors of weights w₁+w₂+1 and w₁−w₂+1. The d=2 case is distinct. The half-spin sign includes both the root number and the even-position sign.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "origin": "external",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+            "sha256": "4137342d8e6124c1faa4c2ff8c5a436952c4bedef7d2bbaa35bb816958662ac3",
+            "locator": "N4, O. Taïbi, arXiv:2510.00656v2, Definition 3.1.3, Remark 3.1.4, (4.7.3) and Propositions 3.5.2 and 6.2.1"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-NL-CUSP-RANK",
+        "title": "Independent elliptic classes modulo Hodge polynomials",
+        "scope": "For g ≥ 2, s=dim S_{2g} at level one, the classes Z_{g,1},…,Z_{g,s} in ordinary cohomology are linearly independent modulo Hodge polynomials. This uses the rank of the periods themselves, without modularity of the cycle series.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+            "sha256": "4137342d8e6124c1faa4c2ff8c5a436952c4bedef7d2bbaa35bb816958662ac3",
+            "locator": "N2 and The full rank argument, (16)–(17), invertibility and the initial cusp coefficients"
+          },
+          {
+            "path": "../unpublished/primitive-elliptic-periods/main.tex",
+            "sha256": "a7dd3144d511ccae36e7a6d6b265a859446defe9e86c669809bd74d4358f5ed6",
+            "locator": "prop:rank"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-NL-SATAKE",
+        "title": "Satake intersection cohomology at the first possible extra degree",
+        "scope": "For g ≥ 2 at level one with trivial coefficients, the dimension of rational Satake IH^{2g−2} is bounded above by the number of partitions of g−1 into distinct positive parts plus dim S_{2g}. Only [2g+1] and π[2] ⊕ [2g−3] for weight-2g cusp eigenforms can contribute.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+            "sha256": "4137342d8e6124c1faa4c2ff8c5a436952c4bedef7d2bbaa35bb816958662ac3",
+            "locator": "N4, (19), spin weights and the equality case"
+          },
+          {
+            "path": "../unpublished/primitive-elliptic-periods/main.tex",
+            "sha256": "a7dd3144d511ccae36e7a6d6b265a859446defe9e86c669809bd74d4358f5ed6",
+            "locator": "prop:upper"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-NL-SATAKE-SIGN",
+        "title": "The half-spin sign and the adjacent odd degree",
+        "scope": "For g ≥ 6, level one and trivial coefficients, the sign for π[2] ⊕ [2g−3] is −1 in both parities. Its lowest class has degree 2g−2 and its contribution is even. Satake IH^{2g−1} vanishes.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+            "sha256": "4137342d8e6124c1faa4c2ff8c5a436952c4bedef7d2bbaa35bb816958662ac3",
+            "locator": "N4, half-spin sign and the comparison with Appendix Remark 6(ii)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-NL-PERIODS-AND-PURITY",
+        "title": "Elliptic periods and pure cohomology in degree 2g−2",
+        "scope": "For g ≥ 2 the pure-group basis and Satake restriction theorem hold together with the modular dual description of the elliptic class span. The intersection of that span with the tautological part is Qλ_{g−1}.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "../unpublished/primitive-elliptic-periods/main.tex",
+            "sha256": "a7dd3144d511ccae36e7a6d6b265a859446defe9e86c669809bd74d4358f5ed6",
+            "locator": "thm:main"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
         "id": "VERIFY-ARITH-NL-PRIMITIVE-PERIOD",
-        "title": "Review of primitive elliptic periods and the all-genus dimension",
-        "scope": "Independently audit N1–N3, including the two cusp branches, theta quotient, transported covector, bracket cancellation, imprimitive multiplicities, unfolding and the two imported cohomological inputs. Replay the genus-nine and genus-fifteen tests.",
+        "title": "Review of primitive elliptic periods and pure cohomology",
+        "scope": "Independently audit N1–N4, including both cusp branches, the theta quotient, the transported covector, bracket cancellation, imprimitive multiplicities, unfolding, the Euler product and cohomological modularity. Check the unrestricted Satake bound, the half-spin sign, the degree 2g−1 exclusion and restriction to pure cohomology. Replay the genus-nine and genus-fifteen tests.",
         "topic": "arithmetic",
         "kind": "gap",
         "origin": "internal",
@@ -577584,13 +577813,13 @@
         "sources": [
           {
             "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-            "sha256": "bc899212b837af6967801efad7a9eb199d96d8a18b305509052ba6a69c6232c3",
+            "sha256": "4137342d8e6124c1faa4c2ff8c5a436952c4bedef7d2bbaa35bb816958662ac3",
             "locator": "Evidence and review"
           }
         ],
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
-        "next_action": "Reconstruct the normal orientation and all-degree lattice count on marked charts and compare the induced primitive period with the Hecke series at 2g−3."
+        "next_action": "Reconstruct the normal orientation and all-degree lattice count, verify the Hecke period at 2g−3, then recompute the spin weights and the level-one SO₄ alternatives independently."
       },
       {
         "id": "EXT-ARITH-UNIVERSAL-LOW-WEIGHTS",
@@ -890541,7 +890770,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-          "sha256": "bc899212b837af6967801efad7a9eb199d96d8a18b305509052ba6a69c6232c3",
+          "sha256": "4137342d8e6124c1faa4c2ff8c5a436952c4bedef7d2bbaa35bb816958662ac3",
           "locator": "N1–N2, (12)–(16), coefficient Gysin, labelled unfolding and substitution"
         }
       },
@@ -890557,8 +890786,107 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-          "sha256": "bc899212b837af6967801efad7a9eb199d96d8a18b305509052ba6a69c6232c3",
+          "sha256": "4137342d8e6124c1faa4c2ff8c5a436952c4bedef7d2bbaa35bb816958662ac3",
           "locator": "N3, (16)–(17), invertible Hecke series, primitive restriction, top Hodge pairing and the low genera"
+        }
+      },
+      {
+        "id": "RULE-ARITH-NL-CUSP-RANK",
+        "premises": [
+          "SRC-ARITH-NL-RANK-ONE",
+          "ARITH-NL-PRIMITIVE-PERIOD"
+        ],
+        "conclusion": "ARITH-NL-CUSP-RANK",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+          "sha256": "4137342d8e6124c1faa4c2ff8c5a436952c4bedef7d2bbaa35bb816958662ac3",
+          "locator": "N2, (16)–(17) and the triangular cusp basis"
+        }
+      },
+      {
+        "id": "RULE-ARITH-NL-SATAKE",
+        "premises": [
+          "EXT-ARITH-NL-SPIN",
+          "EXT-ARITH-NL-PARAMETERS",
+          "EXT-ARITH-NL-ORTHOGONAL",
+          "EXT-ARITH-NL-WFL"
+        ],
+        "conclusion": "ARITH-NL-SATAKE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+          "sha256": "4137342d8e6124c1faa4c2ff8c5a436952c4bedef7d2bbaa35bb816958662ac3",
+          "locator": "N4, the spin degree bound, the level-one equality cases and the minimum degree for GL₄"
+        }
+      },
+      {
+        "id": "RULE-ARITH-NL-SATAKE-SIGN",
+        "premises": [
+          "ARITH-NL-SATAKE",
+          "EXT-ARITH-NL-SPIN",
+          "EXT-ARITH-NL-ORTHOGONAL"
+        ],
+        "conclusion": "ARITH-NL-SATAKE-SIGN",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+          "sha256": "4137342d8e6124c1faa4c2ff8c5a436952c4bedef7d2bbaa35bb816958662ac3",
+          "locator": "N4, the root number exponent, half-spin sign, SO₄ exclusion and vanishing in degree 2g−1"
+        }
+      },
+      {
+        "id": "RULE-ARITH-NL-PURE",
+        "premises": [
+          "ARITH-NL-CUSP-RANK",
+          "ARITH-NL-SATAKE",
+          "EXT-ARITH-NL-TAUTOLOGICAL",
+          "EXT-ARITH-NL-DURFEE"
+        ],
+        "conclusion": "ARITH-NL-PURE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+          "sha256": "4137342d8e6124c1faa4c2ff8c5a436952c4bedef7d2bbaa35bb816958662ac3",
+          "locator": "N4, comparison of the period lower bound and Satake upper bound via weight restriction"
+        }
+      },
+      {
+        "id": "RULE-ARITH-NL-DIMENSION-PAPER",
+        "premises": [
+          "ARITH-NL-PRIMITIVE-PERIOD",
+          "ARITH-NL-CUSP-RANK",
+          "EXT-ARITH-G8-MODULARITY",
+          "EXT-ARITH-NL-TAUTOLOGICAL"
+        ],
+        "conclusion": "ARITH-NL-DIMENSION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "../unpublished/primitive-elliptic-periods/main.tex",
+          "sha256": "a7dd3144d511ccae36e7a6d6b265a859446defe9e86c669809bd74d4358f5ed6",
+          "locator": "The dimension of the cycle span, cohomological modularity, the constant term and the initial Fourier coefficients"
+        }
+      },
+      {
+        "id": "RULE-ARITH-NL-PERIODS-AND-PURITY",
+        "premises": [
+          "ARITH-NL-DIMENSION",
+          "ARITH-NL-PURE",
+          "ARITH-NL-CUSP-RANK",
+          "ARITH-NL-SATAKE"
+        ],
+        "conclusion": "ARITH-NL-PERIODS-AND-PURITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "../unpublished/primitive-elliptic-periods/main.tex",
+          "sha256": "a7dd3144d511ccae36e7a6d6b265a859446defe9e86c669809bd74d4358f5ed6",
+          "locator": "thm:main, comparison of the two bases and intersection with the tautological subspace"
         }
       },
       {
@@ -890571,7 +890899,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-          "sha256": "bc899212b837af6967801efad7a9eb199d96d8a18b305509052ba6a69c6232c3",
+          "sha256": "4137342d8e6124c1faa4c2ff8c5a436952c4bedef7d2bbaa35bb816958662ac3",
           "locator": "N3 restricted to odd g ≥ 3"
         }
       },
@@ -1054146,7 +1054474,8 @@
           "urls": [
             "https://arxiv.org/pdf/2611.37860",
             "https://arxiv.org/pdf/2611.37860#page=3",
-            "https://arxiv.org/pdf/2611.37860#page=16"
+            "https://arxiv.org/pdf/2611.37860#page=16",
+            "https://arxiv.org/pdf/2611.37860v1"
           ],
           "verification": "source_read",
           "resource_type": "paper",
@@ -1054227,6 +1054556,22 @@
                 "EXT-ARITH-G8-MODULARITY",
                 "ARITH-NL-DIMENSION",
                 "GOAL-ARITH-ODD-NL-DIMENSION"
+              ]
+            },
+            {
+              "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+              "locator": "N4, p. 3 and Remark 4.2, the predicted pure quotient",
+              "role": "context",
+              "nodes": [
+                "ARITH-NL-PURE"
+              ]
+            },
+            {
+              "path": "../unpublished/primitive-elliptic-periods/main.tex",
+              "locator": "bibitem GGL — Theorem A, (2) and Conjecture 2",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-G8-MODULARITY"
               ]
             }
           ]
@@ -1057251,14 +1057596,17 @@
         {
           "id": "REF-ARITH-UNIVERSAL-LOW-WEIGHTS",
           "title": "The low degree cohomology of compactifications of A_g",
-          "citation": "S. Canning, D. Petersen and O. Taïbi, arXiv:2601.05888v1, Theorem 2.4 and Tables 2–4.",
+          "citation": "S. Canning, D. Petersen and O. Taïbi, arXiv:2601.05888v1, Theorem 2.4 and Tables 2–4, §2, pp. 6 and 11, and §7, Theorem 7.1.",
           "urls": [
             "https://arxiv.org/pdf/2601.05888",
-            "https://arxiv.org/pdf/2601.05888#page=13"
+            "https://arxiv.org/pdf/2601.05888#page=13",
+            "https://arxiv.org/pdf/2601.05888v1",
+            "https://arxiv.org/pdf/2601.05888v1#page=11",
+            "https://arxiv.org/pdf/2601.05888v1#page=29"
           ],
           "verification": "source_read",
           "resource_type": "paper",
-          "verification_basis": "At level one and k+|λ|≤8 no nonconstant Vλ contributes to Satake IHᵏ. At k=2g−2, λ=(s,s,0,…), g≥2, s>0, g+s=6,8,10 the dimension is one, from the first Tate term of the respective Type C row. Only dimensions are used.",
+          "verification_basis": "At level one and k+|λ|≤8 no nonconstant Vλ contributes to Satake IHᵏ. At k=2g−2, λ=(s,s,0,…), g≥2, s>0, g+s=6,8,10 the dimension is one, from the first Tate term of the respective Type C row. Only dimensions are used. At level one over C with trivial coefficients, Satake intersection cohomology is computed by the L² decomposition into tensor products of spin and signed half-spin representations. The formula uses the parameter multiset for τ=ρ and the signs before Theorem 2.4. The table bound does not restrict Theorem 7.1.",
           "uses": [
             {
               "path": "arithmetic/UNIVERSAL_ELLIPTIC_PERIODS.md",
@@ -1057275,6 +1057623,23 @@
               "role": "context",
               "nodes": [
                 "ARITH-NL-PRIMITIVE-PERIOD"
+              ]
+            },
+            {
+              "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+              "locator": "N4, §2, pp. 6 and 11, and §7, Theorem 7.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-NL-SPIN",
+                "ARITH-NL-SATAKE"
+              ]
+            },
+            {
+              "path": "../unpublished/primitive-elliptic-periods/main.tex",
+              "locator": "bibitem CPT — §2, pp. 6 and 11, and §7, Theorem 7.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-NL-SPIN"
               ]
             }
           ]
@@ -1062018,6 +1062383,181 @@
               "locator": "Lemma 3.1, (21)–(24), §3.2 p. 24 and Proposition 3.2 with §2.5"
             }
           ]
+        },
+        {
+          "id": "REF-ARITH-NL-DURFEE",
+          "title": "Intersection homology Betti numbers",
+          "citation": "A. H. Durfee, arXiv:alg-geom/9302004v1, Lemma 2(2).",
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "For an open subvariety U of a complex variety X, rational intersection cohomology restricts surjectively on Gr^W_k in degree k. Here X is projective Satake and U has finite quotient singularities.",
+          "urls": [
+            "https://arxiv.org/pdf/alg-geom/9302004v1",
+            "https://arxiv.org/pdf/alg-geom/9302004v1#page=3"
+          ],
+          "uses": [
+            {
+              "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+              "locator": "N4, Lemma 2(2)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-NL-DURFEE",
+                "ARITH-NL-PURE"
+              ]
+            },
+            {
+              "path": "../unpublished/primitive-elliptic-periods/main.tex",
+              "locator": "bibitem D — Lemma 2(2)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-NL-DURFEE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-NL-GKT",
+          "title": "Characteristic classes of bundles of K3 manifolds and the Nielsen realization problem",
+          "citation": "J. Giansiracusa, A. Kupers and B. Tshishiku, arXiv:1907.07782v2, Theorem 13.",
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "In ordinary rational cohomology of A_g the squarefree monomials in λ₁,…,λ_{g−1} form a basis of the tautological ring. In particular λ_{g−1} is nonzero for g ≥ 2.",
+          "urls": [
+            "https://arxiv.org/pdf/1907.07782v2",
+            "https://arxiv.org/pdf/1907.07782v2#page=8"
+          ],
+          "uses": [
+            {
+              "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+              "locator": "N4, Theorem 13",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-NL-TAUTOLOGICAL",
+                "ARITH-NL-PURE"
+              ]
+            },
+            {
+              "path": "../unpublished/primitive-elliptic-periods/main.tex",
+              "locator": "bibitem GKT — Theorem 13",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-NL-TAUTOLOGICAL"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-NL-HD",
+          "title": "The weighted fundamental lemma for non-split groups",
+          "citation": "C. Halleck-Dubé, arXiv:2611.26750v1, Theorems 1.1 and 1.4 and §1.14.",
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Standard and nonstandard weighted fundamental lemmas for Lie algebras in good equal characteristic supply the outstanding input for twisted stabilization and Arthur’s classification for split symplectic groups. For each fixed g the finitely many excluded places are absorbed into the set of exceptional places.",
+          "urls": [
+            "https://arxiv.org/pdf/2611.26750v1",
+            "https://arxiv.org/pdf/2611.26750v1#page=15"
+          ],
+          "uses": [
+            {
+              "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+              "locator": "N4, Theorems 1.1 and 1.4 and §1.14",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-NL-WFL",
+                "ARITH-NL-SATAKE"
+              ]
+            },
+            {
+              "path": "../unpublished/primitive-elliptic-periods/main.tex",
+              "locator": "bibitem HD — Theorems 1.1 and 1.4 and §1.14",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-NL-WFL"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-NL-HT",
+          "title": "The topology of A_g and its compactifications",
+          "citation": "K. Hulek and O. Tommasi, appendix by O. Taïbi, arXiv:1712.03771v3, Appendix, Remark 4, Definitions 4–5 and Theorem 32.",
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Use the level-one parameter strings, the identification of the GL₂ factors with normalized elliptic cusp eigenforms and the trivial-coefficient calculation for g ≤ 5. The separate odd-genus assertions in Remark 6(ii) are comparison only.",
+          "urls": [
+            "https://arxiv.org/pdf/1712.03771v3",
+            "https://arxiv.org/pdf/1712.03771v3#page=38",
+            "https://arxiv.org/pdf/1712.03771v3#page=45",
+            "https://arxiv.org/pdf/1712.03771v3#page=46"
+          ],
+          "uses": [
+            {
+              "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+              "locator": "N4, Appendix, Remark 4, Definitions 4–5 and Theorem 32",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-NL-PARAMETERS",
+                "ARITH-NL-SATAKE"
+              ]
+            },
+            {
+              "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+              "locator": "N4, Appendix, Remark 6(ii), p. 46",
+              "role": "context",
+              "nodes": [
+                "ARITH-NL-SATAKE"
+              ]
+            },
+            {
+              "path": "../unpublished/primitive-elliptic-periods/main.tex",
+              "locator": "bibitem HT — Appendix, Remark 4, Definitions 4–5 and Theorem 32",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-NL-PARAMETERS"
+              ]
+            },
+            {
+              "path": "../unpublished/primitive-elliptic-periods/main.tex",
+              "locator": "The sign in odd genus, Appendix, Remark 6(ii), p. 46",
+              "role": "context",
+              "nodes": [
+                "ARITH-NL-SATAKE-SIGN"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-NL-TAIBI",
+          "title": "The Euler characteristic of ℓ-adic local systems on A_n",
+          "citation": "O. Taïbi, arXiv:2510.00656v2, Definition 3.1.3, Remark 3.1.4, (4.7.3) and Propositions 3.5.2 and 6.2.1.",
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "At level one, an even orthogonal constituent with odd multiplicity parameter d has dimension divisible by four. For SO₄ with distinct positive integers w₁>w₂, the d=1 case requires two cuspidal PGL₂ factors of weights w₁+w₂+1 and w₁−w₂+1. The d=2 case is distinct. The half-spin sign includes both the root number and the even-position sign.",
+          "urls": [
+            "https://arxiv.org/pdf/2510.00656v2",
+            "https://arxiv.org/pdf/2510.00656v2#page=120",
+            "https://arxiv.org/pdf/2510.00656v2#page=28",
+            "https://arxiv.org/pdf/2510.00656v2#page=86"
+          ],
+          "uses": [
+            {
+              "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
+              "locator": "N4, Definition 3.1.3, Remark 3.1.4, (4.7.3) and Propositions 3.5.2 and 6.2.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-NL-ORTHOGONAL",
+                "ARITH-NL-SATAKE"
+              ]
+            },
+            {
+              "path": "../unpublished/primitive-elliptic-periods/main.tex",
+              "locator": "bibitem T — Definition 3.1.3, Remark 3.1.4, (4.7.3) and Propositions 3.5.2 and 6.2.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-NL-ORTHOGONAL"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1062682,6 +1063222,11 @@
           "path": "../unpublished/k3-brauer-growth/main.tex",
           "sha256": "1915642479675b58935a688e01256dae73109c6df0372961e3f91e3196cbd958",
           "bibitems": 12
+        },
+        {
+          "path": "../unpublished/primitive-elliptic-periods/main.tex",
+          "sha256": "a7dd3144d511ccae36e7a6d6b265a859446defe9e86c669809bd74d4358f5ed6",
+          "bibitems": 7
         }
       ],
       "metadata_sources": [
@@ -1075225,18 +1075770,22 @@
         },
         {
           "id": "REVIEW-ARITH-PRIMITIVE-ELLIPTIC-PERIODS",
-          "title": "Rank-one restriction and elliptic Noether–Lefschetz modularity",
+          "title": "Primitive elliptic periods and pure cohomology",
           "nodes": [
             "SRC-ARITH-NL-RANK-ONE",
             "ARITH-NL-PRIMITIVE-PERIOD",
             "ARITH-NL-DIMENSION",
-            "GOAL-ARITH-ODD-NL-DIMENSION"
+            "GOAL-ARITH-ODD-NL-DIMENSION",
+            "ARITH-NL-CUSP-RANK",
+            "ARITH-NL-SATAKE",
+            "ARITH-NL-SATAKE-SIGN",
+            "ARITH-NL-PURE"
           ],
           "relation": "classical_method",
-          "application": "Use the normal class to isolate the primitive kernel coefficient and cohomological modularity to bound the rank. Evaluate this coefficient by a rank-two parabolic period.",
-          "novelty_limit": "The cited modularity theorem gives the upper bound. The intersection cohomology table alone does not detect an ordinary product cycle. No priority claim.",
-          "remaining_obligation": "Audit both marked pullbacks and the comparison of the compact current with the Hecke series.",
-          "inspection_scope": "Compared the constant and all-homomorphism convention, the full coefficient map, the genus-eight and genus-nine rows, the rank-one normalization and the scope of the cap construction.",
+          "application": "Use the primitive coefficient to separate a full set of cusp coefficients modulo tautological classes. Compute the Satake upper bound using the full spin formula, then apply restriction to the open variety.",
+          "novelty_limit": "García–Greer–Iribar López state the pure quotient bound on p. 3. The unrestricted calculation spells out the equality case and the odd-genus sign. The finite tables alone imply no ordinary survival. No priority claim.",
+          "remaining_obligation": "Independently audit the marked pullback, the Hecke period, the automorphic inputs, the half-spin convention and the restriction to ordinary cohomology.",
+          "inspection_scope": "Compared the all-homomorphism and compactification conventions, the rank-one normalization, the scope of the cap construction, the parameter and sign formulas, the two genus-nine predictions and the weight restriction map.",
           "references": [
             {
               "paper_id": "REF-ARITH-G8-MODULARITY",
@@ -1075257,13 +1075806,43 @@
               "paper_id": "REF-ARITH-GW-YAO",
               "locator": "§§3–4, Lemmas 3.4 and 4.4",
               "statement": "The capping construction gives the modularity test in an orthogonal quotient."
+            },
+            {
+              "paper_id": "REF-ARITH-UNIVERSAL-LOW-WEIGHTS",
+              "locator": "§2, pp. 6 and 11, and §7, Theorem 7.1",
+              "statement": "At level one over C with trivial coefficients, Satake intersection cohomology is computed by the L² decomposition into tensor products of spin and signed half-spin representations. The formula uses the parameter multiset for τ=ρ and the signs before Theorem 2.4. The table bound does not restrict Theorem 7.1."
+            },
+            {
+              "paper_id": "REF-ARITH-NL-HT",
+              "locator": "Appendix, Remark 4, Definitions 4–5 and Theorem 32",
+              "statement": "Use the level-one parameter strings, the identification of the GL₂ factors with normalized elliptic cusp eigenforms and the trivial-coefficient calculation for g ≤ 5. The separate odd-genus assertions in Remark 6(ii) are comparison only."
+            },
+            {
+              "paper_id": "REF-ARITH-NL-TAIBI",
+              "locator": "Definition 3.1.3, Remark 3.1.4, (4.7.3) and Propositions 3.5.2 and 6.2.1",
+              "statement": "At level one, an even orthogonal constituent with odd multiplicity parameter d has dimension divisible by four. For SO₄ with distinct positive integers w₁>w₂, the d=1 case requires two cuspidal PGL₂ factors of weights w₁+w₂+1 and w₁−w₂+1. The d=2 case is distinct. The half-spin sign includes both the root number and the even-position sign."
+            },
+            {
+              "paper_id": "REF-ARITH-NL-HD",
+              "locator": "Theorems 1.1 and 1.4 and §1.14",
+              "statement": "Standard and nonstandard weighted fundamental lemmas for Lie algebras in good equal characteristic supply the outstanding input for twisted stabilization and Arthur’s classification for split symplectic groups. For each fixed g the finitely many excluded places are absorbed into the set of exceptional places."
+            },
+            {
+              "paper_id": "REF-ARITH-NL-DURFEE",
+              "locator": "Lemma 2(2)",
+              "statement": "For an open subvariety U of a complex variety X, rational intersection cohomology restricts surjectively on Gr^W_k in degree k. Here X is projective Satake and U has finite quotient singularities."
+            },
+            {
+              "paper_id": "REF-ARITH-NL-GKT",
+              "locator": "Theorem 13",
+              "statement": "In ordinary rational cohomology of A_g the squarefree monomials in λ₁,…,λ_{g−1} form a basis of the tautological ring. In particular λ_{g−1} is nonzero for g ≥ 2."
             }
           ],
           "proof_sources": [
             {
               "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-              "sha256": "bc899212b837af6967801efad7a9eb199d96d8a18b305509052ba6a69c6232c3",
-              "locator": "N1–N3, (4)–(17)"
+              "sha256": "4137342d8e6124c1faa4c2ff8c5a436952c4bedef7d2bbaa35bb816958662ac3",
+              "locator": "N1–N4, (4)–(19) and Pure cohomology in degree 2g−2"
             }
           ]
         },
@@ -1081504,15 +1082083,173 @@
             "JONES-FOUR-BRAID-PROFINITE-SEPARATION",
             "JONES-SALTER-LATTICES",
             "JONES-FOUR-BRAID-TWELVE-FACTORS",
-            "ARITH-K3-BRAUER-GROWTH"
+            "ARITH-K3-BRAUER-GROWTH",
+            "ARITH-NL-PRIMITIVE-PERIOD",
+            "ARITH-NL-DIMENSION",
+            "ARITH-NL-PURE"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
           "role": "documentation",
           "explanation": "Index of manuscripts in preparation with links to their current bundles.",
-          "sha256": "48ca9d80892dfde134cec9be2d94e63e3abdeee25b6375353e7cdc4518f6117b",
+          "sha256": "28c3ae51ef516a73b308f81b48deb2179359ce544580ac28079f9ac6cc247b16",
           "unmapped_statements": []
+        },
+        {
+          "path": "../unpublished/primitive-elliptic-periods/main.tex",
+          "sha256": "a7dd3144d511ccae36e7a6d6b265a859446defe9e86c669809bd74d4358f5ed6",
+          "role": "manuscript",
+          "claims": [
+            "ARITH-NL-PRIMITIVE-PERIOD",
+            "ARITH-NL-DIMENSION",
+            "ARITH-NL-PURE",
+            "ARITH-NL-CUSP-RANK",
+            "ARITH-NL-SATAKE",
+            "ARITH-NL-SATAKE-SIGN",
+            "ARITH-NL-PERIODS-AND-PURITY",
+            "SRC-ARITH-NL-PRIMITIVE-WALLS",
+            "SRC-ARITH-NL-RANK-ONE",
+            "SRC-ARITH-NL-PRIMITIVE-CURRENT"
+          ],
+          "dependencies": [
+            "EXT-ARITH-NL-SPIN",
+            "EXT-ARITH-NL-DURFEE",
+            "EXT-ARITH-G8-MODULARITY",
+            "EXT-ARITH-NL-TAUTOLOGICAL",
+            "EXT-ARITH-NL-WFL",
+            "EXT-ARITH-NL-PARAMETERS",
+            "EXT-ARITH-NL-ORTHOGONAL"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-NL-PRIMITIVE-PERIOD"
+          ],
+          "statements": [
+            {
+              "locator": "thm:main",
+              "kind": "theorem",
+              "line": 79,
+              "title": "thm:main",
+              "nodes": [
+                "ARITH-NL-PERIODS-AND-PURITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "prop:link",
+              "kind": "proposition",
+              "line": 157,
+              "title": "prop:link",
+              "nodes": [
+                "SRC-ARITH-NL-RANK-ONE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "thm:period",
+              "kind": "theorem",
+              "line": 324,
+              "title": "thm:period",
+              "nodes": [
+                "ARITH-NL-PRIMITIVE-PERIOD"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "lem:test",
+              "kind": "lemma",
+              "line": 444,
+              "title": "lem:test",
+              "nodes": [
+                "SRC-ARITH-NL-PRIMITIVE-CURRENT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "prop:rank",
+              "kind": "proposition",
+              "line": 700,
+              "title": "prop:rank",
+              "nodes": [
+                "ARITH-NL-CUSP-RANK"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "prop:upper",
+              "kind": "proposition",
+              "line": 786,
+              "title": "prop:upper",
+              "nodes": [
+                "ARITH-NL-SATAKE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Elliptic periods, the modular dual, the Satake parameter calculation and the pure cohomology basis."
+        },
+        {
+          "path": "../unpublished/primitive-elliptic-periods/paper.pdf",
+          "sha256": "e97287c2bfbbd3a2189df10bd0e3d446ff5ae1ddd3274efee19a38427523370c",
+          "role": "manuscript",
+          "claims": [
+            "ARITH-NL-PRIMITIVE-PERIOD",
+            "ARITH-NL-DIMENSION",
+            "ARITH-NL-PURE",
+            "ARITH-NL-CUSP-RANK",
+            "ARITH-NL-SATAKE",
+            "ARITH-NL-SATAKE-SIGN",
+            "ARITH-NL-PERIODS-AND-PURITY",
+            "SRC-ARITH-NL-PRIMITIVE-WALLS",
+            "SRC-ARITH-NL-RANK-ONE",
+            "SRC-ARITH-NL-PRIMITIVE-CURRENT"
+          ],
+          "dependencies": [
+            "EXT-ARITH-NL-SPIN",
+            "EXT-ARITH-NL-DURFEE",
+            "EXT-ARITH-G8-MODULARITY",
+            "EXT-ARITH-NL-TAUTOLOGICAL",
+            "EXT-ARITH-NL-WFL",
+            "EXT-ARITH-NL-PARAMETERS",
+            "EXT-ARITH-NL-ORTHOGONAL"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-NL-PRIMITIVE-PERIOD"
+          ],
+          "statements": [],
+          "explanation": "Current article PDF built from main.tex."
+        },
+        {
+          "path": "../unpublished/primitive-elliptic-periods/README.md",
+          "sha256": "a3e497b47d67e1b31c130f7257924795aa15bae7767646dbf558bfb600659198",
+          "role": "documentation",
+          "claims": [
+            "ARITH-NL-PRIMITIVE-PERIOD",
+            "ARITH-NL-DIMENSION",
+            "ARITH-NL-PURE"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-NL-PRIMITIVE-PERIOD"
+          ],
+          "statements": [],
+          "explanation": "Inputs, build, verification scope and review obligations."
+        },
+        {
+          "path": "../unpublished/primitive-elliptic-periods/metadata.json",
+          "sha256": "2dce5b7996996c3a0b54c24f4e202c5a8ce54c6bac3f51873e5a52cc6515afaf",
+          "role": "documentation",
+          "claims": [
+            "ARITH-NL-PRIMITIVE-PERIOD",
+            "ARITH-NL-DIMENSION",
+            "ARITH-NL-PURE"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "VERIFY-ARITH-NL-PRIMITIVE-PERIOD"
+          ],
+          "statements": [],
+          "explanation": "Current edition metadata for the unpublished manuscript."
         },
         {
           "path": "../unpublished/k3-brauer-growth/main.tex",
@@ -1440656,7 +1441393,7 @@
         },
         {
           "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-          "sha256": "bc899212b837af6967801efad7a9eb199d96d8a18b305509052ba6a69c6232c3",
+          "sha256": "4137342d8e6124c1faa4c2ff8c5a436952c4bedef7d2bbaa35bb816958662ac3",
           "role": "proof",
           "claims": [
             "SRC-ARITH-NL-RANK-ONE",
@@ -1440664,11 +1441401,21 @@
             "SRC-ARITH-NL-PRIMITIVE-WALLS",
             "ARITH-NL-PRIMITIVE-PERIOD",
             "ARITH-NL-DIMENSION",
-            "GOAL-ARITH-ODD-NL-DIMENSION"
+            "GOAL-ARITH-ODD-NL-DIMENSION",
+            "ARITH-NL-CUSP-RANK",
+            "ARITH-NL-SATAKE",
+            "ARITH-NL-SATAKE-SIGN",
+            "ARITH-NL-PURE"
           ],
           "dependencies": [
             "EXT-ARITH-G8-MODULARITY",
-            "EXT-ARITH-HODGE-CMOP"
+            "EXT-ARITH-HODGE-CMOP",
+            "EXT-ARITH-NL-SPIN",
+            "EXT-ARITH-NL-DURFEE",
+            "EXT-ARITH-NL-TAUTOLOGICAL",
+            "EXT-ARITH-NL-WFL",
+            "EXT-ARITH-NL-PARAMETERS",
+            "EXT-ARITH-NL-ORTHOGONAL"
           ],
           "gaps": [
             "VERIFY-ARITH-NL-PRIMITIVE-PERIOD"
@@ -1440677,7 +1441424,7 @@
             {
               "locator": "Proposition N1 (Rank-one restriction).",
               "kind": "proposition",
-              "line": 40,
+              "line": 43,
               "title": "Proposition N1 (Rank-one restriction).",
               "nodes": [
                 "SRC-ARITH-NL-RANK-ONE"
@@ -1440687,7 +1441434,7 @@
             {
               "locator": "Theorem N2 (Primitive period).",
               "kind": "theorem",
-              "line": 51,
+              "line": 54,
               "title": "Theorem N2 (Primitive period).",
               "nodes": [
                 "ARITH-NL-PRIMITIVE-PERIOD"
@@ -1440697,16 +1441444,27 @@
             {
               "locator": "Theorem N3 (Every genus).",
               "kind": "theorem",
-              "line": 63,
+              "line": 66,
               "title": "Theorem N3 (Every genus).",
               "nodes": [
                 "ARITH-NL-DIMENSION",
                 "GOAL-ARITH-ODD-NL-DIMENSION"
               ],
               "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem N4 (Pure cohomology).",
+              "kind": "theorem",
+              "line": 634,
+              "title": "Theorem N4 (Pure cohomology).",
+              "nodes": [
+                "ARITH-NL-PURE",
+                "ARITH-NL-SATAKE-SIGN"
+              ],
+              "mapping_kind": "exact-statement"
             }
           ],
-          "explanation": "Rank-one restriction, primitive period, genus-nine witness and full Hecke rank for the elliptic Noether–Lefschetz conjecture."
+          "explanation": "Rank-one restriction, primitive period, the full cusp rank, the modular dual and the all-genus calculation of the lowest weight part of degree 2g−2."
         },
         {
           "path": "arithmetic/check_primitive_elliptic_periods.py",
@@ -1471898,6 +1472656,34 @@
           "proof_locator": "proof of cor:uniform beginning at ../unpublished/k3-brauer-growth/main.tex:1127",
           "routes": [
             "RULE-ARITH-K3-BRAUER-GROWTH-UNIFORMITY"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/primitive-elliptic-periods/main.tex",
+          "source_path": "../unpublished/primitive-elliptic-periods/main.tex",
+          "locator": "proof of thm:main; reference prop:rank at line 978",
+          "conclusion": "ARITH-NL-PERIODS-AND-PURITY",
+          "conclusion_path": "../unpublished/primitive-elliptic-periods/main.tex",
+          "dependency": "ARITH-NL-CUSP-RANK",
+          "dependency_path": "../unpublished/primitive-elliptic-periods/main.tex",
+          "reference": "prop:rank",
+          "proof_locator": "proof of thm:main beginning at ../unpublished/primitive-elliptic-periods/main.tex:962",
+          "routes": [
+            "RULE-ARITH-NL-PERIODS-AND-PURITY"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/primitive-elliptic-periods/main.tex",
+          "source_path": "../unpublished/primitive-elliptic-periods/main.tex",
+          "locator": "proof of thm:main; reference prop:upper at line 979",
+          "conclusion": "ARITH-NL-PERIODS-AND-PURITY",
+          "conclusion_path": "../unpublished/primitive-elliptic-periods/main.tex",
+          "dependency": "ARITH-NL-SATAKE",
+          "dependency_path": "../unpublished/primitive-elliptic-periods/main.tex",
+          "reference": "prop:upper",
+          "proof_locator": "proof of thm:main beginning at ../unpublished/primitive-elliptic-periods/main.tex:962",
+          "routes": [
+            "RULE-ARITH-NL-PERIODS-AND-PURITY"
           ]
         }
       ],
