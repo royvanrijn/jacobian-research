@@ -70166,6 +70166,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal symbolic checks in Python 3.12.3 with SymPy 1.14.0. Uses generic four-strand faithfulness from Bharathram, Birman and Brendle v2.
 
+### JONES-FOUR-BRAID-TRACE-MINUS-FOURTEEN-ORBIT
+
+[An integral orbit test at folded trace minus fourteen](jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md)
+
+**Exact scope:** For unit-Jones knot neighbors at u=2, ρ=2 and n(L)=−14 the normalized plane isometry R belongs projectively to ⟨Y,Z⟩ exactly when the crossing arcs meet once in minimal position. Membership gives two unknots and holds for R₂₁ zero or of span at most three. At span four only the sign E ZY^±1 Z E up to diagonal powers and scalar can fail. The integral matrix example with this sign has no simultaneous braid conjugator. Its realization as a braid is unknown.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal symbolic checks in Python 3.12.3 with SymPy 1.14.0. The geometric criterion uses generic faithfulness from Bharathram, Birman and Brendle v2. The matrix example makes no braid image claim.
+
 ### JONES-FOUR-BRAID-BAND-POWERS
 
 [Jones degree for a conjugated unknotting crossing](jones-unknot/FOUR_BRAID_BAND_POWERS.md)

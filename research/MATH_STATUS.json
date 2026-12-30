@@ -98945,7 +98945,7 @@
           "scope": "For L of writhe u=0,±2 and X=B, the smoothing and positive-neighbor determinant identities force an integral fixed row w with we₂=1 and adj(I−M(L))=t^(u/2−1) adj((1+t)H) w* w. The right content divides (1+t)(1+t²), with complementary primitive evaluation. For two unit-Jones knot closures the smoothing fold gives the norm (5).",
           "canonical_source": "jones-unknot/FOUR_BRAID_UNKNOTTING_ONE.md",
           "checker": "jones-unknot/verify_four_braid_arcs.py",
-          "artifact_hash": "sha256:81f87176856e253cee7ef46327c583fb80ddbf8f6a641bdf2d4cb090c40dec33",
+          "artifact_hash": "sha256:b8d0b6b9d4eb815be4243a2aa0f0b98848f5221e813193efe975a02a14b5beed",
           "evidence": [],
           "proof_type": "written proof with symbolic controls",
           "independent_replay": false,
@@ -98963,7 +98963,7 @@
           "scope": "The visible writhe-zero family W=(AC)ʲ, L=W⁻¹ A⁻¹BC W B⁻¹, j≥2, has unknot and nonunit-Jones neighbors, the two unknot determinants, a primitive adjugate and n(L)=2+(2j+1)². A writhe-two example even matches the full fold of a trivial pair up to simultaneous conjugation.",
           "canonical_source": "jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md",
           "checker": "jones-unknot/verify_four_braid_arcs.py",
-          "artifact_hash": "sha256:81f87176856e253cee7ef46327c583fb80ddbf8f6a641bdf2d4cb090c40dec33",
+          "artifact_hash": "sha256:b8d0b6b9d4eb815be4243a2aa0f0b98848f5221e813193efe975a02a14b5beed",
           "evidence": [],
           "proof_type": "written proof with symbolic controls",
           "independent_replay": false,
@@ -98999,7 +98999,7 @@
           "scope": "For four-braid unit-Jones knot neighbors LX and LX⁻¹ with X a positive half twist and w(L)=0,±2, both are unknots if ρ=|n(LX)−n(L)|≤1, if ρ=2 and w(L)=0, or if (X,LXL⁻¹) is conjugate to (A,BᵇCB⁻ᵇ) for any integer b. At w(L)=2,ρ=2 an essential change requires n(L)=−14 and cancellation in the lifted intersection of arcs with distinct endpoints.",
           "canonical_source": "jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md",
           "checker": "jones-unknot/verify_four_braid_arcs.py",
-          "artifact_hash": "sha256:81f87176856e253cee7ef46327c583fb80ddbf8f6a641bdf2d4cb090c40dec33",
+          "artifact_hash": "sha256:b8d0b6b9d4eb815be4243a2aa0f0b98848f5221e813193efe975a02a14b5beed",
           "evidence": [],
           "proof_type": "written proof with symbolic controls",
           "independent_replay": false,
@@ -99009,6 +99009,24 @@
           "verification_note": "Internal symbolic checks in Python 3.12.3 with SymPy 1.14.0. Uses generic four-strand faithfulness from Bharathram, Birman and Brendle v2.",
           "dependency_coverage": "partial",
           "graph_scope_note": "For four-braid unit-Jones knot neighbors LX and LX⁻¹ with X a positive half twist and w(L)=0,±2, both are unknots if ρ=|n(LX)−n(L)|≤1, if ρ=2 and w(L)=0, or if (X,LXL⁻¹) is conjugate to (A,BᵇCB⁻ᵇ) for any integer b. At w(L)=2,ρ=2 an essential change requires n(L)=−14 and cancellation in the lifted intersection of arcs with distinct endpoints."
+        },
+        {
+          "id": "JONES-FOUR-BRAID-TRACE-MINUS-FOURTEEN-ORBIT",
+          "title": "An integral orbit test at folded trace minus fourteen",
+          "state": "proved",
+          "scope": "For unit-Jones knot neighbors at u=2, ρ=2 and n(L)=−14 the normalized plane isometry R belongs projectively to ⟨Y,Z⟩ exactly when the crossing arcs meet once in minimal position. Membership gives two unknots and holds for R₂₁ zero or of span at most three. At span four only the sign E ZY^±1 Z E up to diagonal powers and scalar can fail. The integral matrix example with this sign has no simultaneous braid conjugator. Its realization as a braid is unknown.",
+          "canonical_source": "jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md",
+          "checker": "jones-unknot/verify_four_braid_arcs.py",
+          "artifact_hash": "sha256:b8d0b6b9d4eb815be4243a2aa0f0b98848f5221e813193efe975a02a14b5beed",
+          "evidence": [],
+          "proof_type": "written proof with symbolic controls",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal symbolic checks in Python 3.12.3 with SymPy 1.14.0. The geometric criterion uses generic faithfulness from Bharathram, Birman and Brendle v2. The matrix example makes no braid image claim.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For unit-Jones knot neighbors at u=2, ρ=2 and n(L)=−14 the normalized plane isometry R belongs projectively to ⟨Y,Z⟩ exactly when the crossing arcs meet once in minimal position. Membership gives two unknots and holds for R₂₁ zero or of span at most three. At span four only the sign E ZY^±1 Z E up to diagonal powers and scalar can fail. The integral matrix example with this sign has no simultaneous braid conjugator. Its realization as a braid is unknown."
         },
         {
           "id": "JONES-FOUR-BRAID-BAND-POWERS",
@@ -395499,7 +395517,7 @@
         "sources": [
           {
             "path": "jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md",
-            "sha256": "3ee66c5bcd755116234b9fa15bed5258d4886ac80a35541dbaa9cdb706540088",
+            "sha256": "039ce60d3598ea71c97c0e4e131f143cd5b00be13dfc4d3556d51ef2a1dfb0a4",
             "locator": "From small trace changes to actual arcs"
           }
         ]
@@ -395516,7 +395534,7 @@
         "sources": [
           {
             "path": "jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md",
-            "sha256": "3ee66c5bcd755116234b9fa15bed5258d4886ac80a35541dbaa9cdb706540088",
+            "sha256": "039ce60d3598ea71c97c0e4e131f143cd5b00be13dfc4d3556d51ef2a1dfb0a4",
             "locator": "Intersection numbers and cancellation, (12)"
           }
         ]
@@ -395550,7 +395568,7 @@
         "sources": [
           {
             "path": "jones-unknot/verify_four_braid_arcs.py",
-            "sha256": "81f87176856e253cee7ef46327c583fb80ddbf8f6a641bdf2d4cb090c40dec33",
+            "sha256": "b8d0b6b9d4eb815be4243a2aa0f0b98848f5221e813193efe975a02a14b5beed",
             "locator": "check_obstructions and check_arcs"
           },
           {
@@ -395578,6 +395596,28 @@
         ]
       },
       {
+        "id": "JONES-FOUR-BRAID-ORBIT-IDENTITIES",
+        "kind": "source",
+        "title": "Plane isometry and sign at trace minus fourteen",
+        "scope": "The model determinant, fold and frame, the degree extrema for the sign change, the two specializations, integrality, unitarity, determinant and commutation of the constructed conjugator.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/verify_four_braid_arcs.py",
+            "sha256": "b8d0b6b9d4eb815be4243a2aa0f0b98848f5221e813193efe975a02a14b5beed",
+            "locator": "check_orbit"
+          },
+          {
+            "path": "jones-unknot/verify_four_braid_bands.py",
+            "sha256": "98198d64427544849cb3693797f2d7b59d2dbcbdd89a577faef929013b0c8692",
+            "locator": "A, B, C, d, I, t and equal"
+          }
+        ]
+      },
+      {
         "id": "GAP-JONES-FOUR-BRAID-VISIBLE-CROSSING",
         "kind": "gap",
         "title": "Unit Jones polynomial with a visible four-braid unknotting crossing",
@@ -395589,13 +395629,13 @@
         "sources": [
           {
             "path": "jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md",
-            "sha256": "3ee66c5bcd755116234b9fa15bed5258d4886ac80a35541dbaa9cdb706540088",
+            "sha256": "039ce60d3598ea71c97c0e4e131f143cd5b00be13dfc4d3556d51ef2a1dfb0a4",
             "locator": "The first remaining trace change and Remaining obligation"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "At u=2 and ρ=2 decide whether the fold B² h A⁻⁶ and the integral Gram data permit a monomial equivariant intersection with at least three crossings. For ρ≥3 control pairs outside (6)."
+        "next_action": "At u=2, ρ=2 and n(L)=−14 decide which plane isometries failing the word test can occur for actual braids, starting with E ZY^±1 Z E at span four. For ρ≥3 control pairs outside (6)."
       },
       {
         "id": "GAP-JONES-FOUR-BRAID-UNKNOTTING-ONE",
@@ -723002,7 +723042,7 @@
         "status": "proved",
         "proof": {
           "path": "jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md",
-          "sha256": "3ee66c5bcd755116234b9fa15bed5258d4886ac80a35541dbaa9cdb706540088",
+          "sha256": "039ce60d3598ea71c97c0e4e131f143cd5b00be13dfc4d3556d51ef2a1dfb0a4",
           "locator": "Why the determinant cannot force triviality"
         },
         "dependency_coverage": "partial"
@@ -723046,8 +723086,26 @@
         "status": "proved",
         "proof": {
           "path": "jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md",
-          "sha256": "3ee66c5bcd755116234b9fa15bed5258d4886ac80a35541dbaa9cdb706540088",
+          "sha256": "039ce60d3598ea71c97c0e4e131f143cd5b00be13dfc4d3556d51ef2a1dfb0a4",
           "locator": "The second pairing through Writhe zero and many intersections, (6)–(15)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-FOUR-BRAID-TRACE-MINUS-FOURTEEN-ORBIT",
+        "premises": [
+          "JONES-FOUR-BRAID-ARC-RIGIDITY",
+          "JONES-FOUR-BRAID-TRACE-SIX-PELL",
+          "JONES-FOLDING-KERNEL-CENTRALIZERS",
+          "JONES-GENERIC-BURAU-FAITHFULNESS",
+          "JONES-FOUR-BRAID-ORBIT-IDENTITIES"
+        ],
+        "conclusion": "JONES-FOUR-BRAID-TRACE-MINUS-FOURTEEN-ORBIT",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md",
+          "sha256": "039ce60d3598ea71c97c0e4e131f143cd5b00be13dfc4d3556d51ef2a1dfb0a4",
+          "locator": "An integral orbit test at trace minus fourteen through A matrix obstruction"
         },
         "dependency_coverage": "partial"
       },
@@ -723074,7 +723132,7 @@
         "status": "proved",
         "proof": {
           "path": "jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md",
-          "sha256": "3ee66c5bcd755116234b9fa15bed5258d4886ac80a35541dbaa9cdb706540088",
+          "sha256": "039ce60d3598ea71c97c0e4e131f143cd5b00be13dfc4d3556d51ef2a1dfb0a4",
           "locator": "Opening hypotheses and Remaining obligation. A single visible change to the unknot gives unknotting number one for the nontrivial neighbor."
         },
         "dependency_coverage": "partial"
@@ -952670,6 +952728,30 @@
           ],
           "verification": "source_read",
           "verification_basis": "Checked adjacency on p. 8, the branched double-cover reduction and twist relations on pp. 10–12 and the remark for Bₙ with n≥4."
+        },
+        {
+          "id": "REF-JONES-LEE-BURAU-IMAGE",
+          "title": "Salter's question on the image of the Burau representation of B₄",
+          "title_status": "source_title",
+          "citation": "Donsung Lee, arXiv:2412.11853v2, Theorem 1.2 and proof, pp. 16–17.",
+          "urls": [
+            "https://arxiv.org/pdf/2412.11853v2#page=16"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md",
+              "locator": "A matrix obstruction, sign involution in the generator centralizer",
+              "role": "context",
+              "nodes": [
+                "JONES-FOUR-BRAID-TRACE-MINUS-FOURTEEN-ORBIT"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the faithfulness hypothesis and the sign involution construction for the reduced Burau centralizer. The example at trace minus fourteen is proved directly here."
         },
         {
           "id": "REF-JONES-KORZUN-LANINA-SLEPTSOV",
@@ -1230994,12 +1231076,13 @@
         },
         {
           "path": "jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md",
-          "sha256": "3ee66c5bcd755116234b9fa15bed5258d4886ac80a35541dbaa9cdb706540088",
+          "sha256": "039ce60d3598ea71c97c0e4e131f143cd5b00be13dfc4d3556d51ef2a1dfb0a4",
           "role": "proof",
-          "explanation": "Integral Gram equations, essential determinant examples, arc geometry and detection for all middle powers.",
+          "explanation": "Integral Gram equations, essential determinant examples, arc geometry and detection for all middle powers. The trace minus fourteen orbit criterion separates unitary matrices from simultaneous braid conjugacy.",
           "claims": [
             "JONES-FOUR-BRAID-DETERMINANT-LIMIT",
-            "JONES-FOUR-BRAID-ARC-RIGIDITY"
+            "JONES-FOUR-BRAID-ARC-RIGIDITY",
+            "JONES-FOUR-BRAID-TRACE-MINUS-FOURTEEN-ORBIT"
           ],
           "dependencies": [
             "JONES-FOUR-BRAID-LAURENT-ADJUGATE",
@@ -1231013,7 +1231096,8 @@
             "JONES-HALF-TWIST-ARCS",
             "JONES-FIGURE-EIGHT-INSERTION",
             "JONES-FOLDING-KERNEL-CENTRALIZERS",
-            "JONES-ARC-MATRIX-IDENTITIES"
+            "JONES-ARC-MATRIX-IDENTITIES",
+            "JONES-FOUR-BRAID-ORBIT-IDENTITIES"
           ],
           "gaps": [
             "GAP-JONES-FOUR-BRAID-VISIBLE-CROSSING",
@@ -1231051,14 +1231135,16 @@
         },
         {
           "path": "jones-unknot/verify_four_braid_arcs.py",
-          "sha256": "81f87176856e253cee7ef46327c583fb80ddbf8f6a641bdf2d4cb090c40dec33",
+          "sha256": "b8d0b6b9d4eb815be4243a2aa0f0b98848f5221e813193efe975a02a14b5beed",
           "role": "evidence",
-          "explanation": "Symbolic products with independent Laurent power parameters and a matching folded pair.",
+          "explanation": "Symbolic products with independent Laurent power parameters and a matching folded pair. Includes the trace minus fourteen sign test and matrix construction.",
           "claims": [
             "JONES-ARC-MATRIX-IDENTITIES",
             "JONES-FOUR-BRAID-LAURENT-ADJUGATE",
             "JONES-FOUR-BRAID-DETERMINANT-LIMIT",
-            "JONES-FOUR-BRAID-ARC-RIGIDITY"
+            "JONES-FOUR-BRAID-ARC-RIGIDITY",
+            "JONES-FOUR-BRAID-ORBIT-IDENTITIES",
+            "JONES-FOUR-BRAID-TRACE-MINUS-FOURTEEN-ORBIT"
           ],
           "dependencies": [
             "JONES-BAND-MATRIX-IDENTITIES"

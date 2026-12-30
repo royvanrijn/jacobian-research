@@ -80,6 +80,7 @@ Knot-group representations, branched-cover bounds and explicit sharp families.
 | Essential crossings satisfying both Laurent determinants | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md) |
 | An integral centralizer argument at folded smoothing trace six | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_PELL.md) |
 | Detection by the folded trace change and the crossing arc | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md) |
+| An integral orbit test at folded trace minus fourteen | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md) |
 | Jones degree for a conjugated unknotting crossing | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_BAND_POWERS.md) |
 | Finite root-of-unity tests on the entire band family | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_BAND_POWERS.md) |
 | An Alexander and stable Khovanov criterion for the unknot band | Internal result | proved | [Source](../jones-unknot/STRONG_INVERSION_JONES.md) |

@@ -116,6 +116,54 @@ def check_arcs():
     print("Two symbolic twist models, Gram norms, phase corrections and projection table passed")
 
 
+def check_orbit():
+    c = d-1
+    Y = sp.diag(-t, 1)
+    Z = sp.Matrix([[1-c, -c*(t-1)], [1-1/t, c-1]])
+    E = sp.diag(1, -1)
+    S = sp.Matrix.hstack(I[:, 1], sp.ones(3, 1), sp.Matrix([t, t-1, -1]))
+    equal(S.T.subs(t, 1/t)*G*S/P, sp.diag(1, 1, c))
+    L = A*B**4*C*B**-4
+    N = a*b**4*a*b**-4
+    assert N.subs(t, -1) == sp.Matrix([[-11, -2], [-16, -3]])
+    frame = sp.Matrix.hstack(I[:, 1], L[:, 1], L.inv()[:, 1])
+    zero(frame.det()+(t-1)**2*(t**2+1)/t**6)
+    F = Z*Y*Z
+    zero(F[0, 0]-1+P*(1-c)**2)
+    zero(F[1, 0]-(t-1)*(t**3+1)/t**2)
+    assert sp.Poly(sp.cancel(t**2*F[0, 0]), t, modulus=2).is_irreducible
+    zero((Z*Y.inv()*Z)[0, 0]-F[0, 0].subs(t, 1/t))
+    zero((Z*Y.inv()*Z)[1, 0]-F[1, 0]/t)
+    R0 = E*F*E
+    D0 = sp.diag(P, 1)
+
+    def degrees(entry):
+        num, den = sp.fraction(sp.cancel(entry))
+
+        def ends(poly):
+            powers = sp.Poly(poly, t).monoms()
+            return powers[0][0], powers[-1][0]
+
+        upper, lower = ends(num)
+        high, low = ends(den)
+        return upper-high, lower-low
+
+    for R, pair in ((Z, (1, -1)), (R0, (3, -2)), (Z*R0, (4, -3))):
+        assert {degrees(entry) for entry in D0.inv()*R*D0} == {pair}
+    R = (-t)**14*Y**-35*R0
+    equal(R.T.subs(t, 1/t)*sp.diag(1, c)*R, sp.diag(1, c))
+    zero(R.det()-t**-6)
+    U = clean(S*sp.diag(1, R)*S.inv())
+    for entry in U:
+        denominator = sp.Poly(sp.fraction(entry)[1], t)
+        assert denominator.is_monomial and denominator.LC() == 1
+    equal(U*B, B*U)
+    equal(U.subs(t, 1), I)
+    equal(U.subs(t, -1), I)
+    print("Trace -14 frame, word test, span-four sign and integral isometry passed")
+
+
 if __name__ == "__main__":
     check_obstructions()
     check_arcs()
+    check_orbit()

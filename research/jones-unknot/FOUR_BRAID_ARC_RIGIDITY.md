@@ -22,7 +22,11 @@ following cases.
   \]
   for some integer \(b\).
 
-This includes disjoint arcs, arcs with disjoint interiors and one
+At \(u=2,\rho=2,n(L)=-14\) the [integral orbit test](#an-integral-orbit-test-at-trace-minus-fourteen)
+also gives detection whenever the lower left entry of the plane
+isometry vanishes or has Laurent span at most three.
+
+The geometric case includes disjoint arcs, arcs with disjoint interiors and one
 common endpoint, and arcs with four distinct endpoints and one
 interior intersection. The last configuration is (6) with \(b=2\).
 Indeed the full twist on the middle two points takes the right
@@ -458,6 +462,163 @@ For the latter, conjugate \(A B^b C^{-1}B^{-b}, B\) by
 by the same multiplication as in (15). Both neighbors again
 destabilize to unknots. This completes the geometric case.
 
+## An integral orbit test at trace minus fourteen
+
+Take \(u=2,\rho=2,n(L)=-14\) under the opening hypotheses. Use
+\(X=B\) and the model
+\[
+             L_0=A B^4 C B^{-4},\qquad
+             N(L_0)(-1)=\begin{pmatrix}-11&-2\\-16&-3\end{pmatrix}.
+\]
+Conjugate by a power of \(B\) so \(F(L)=F(L_0)\). Indeed in the
+\(A\) coordinates both have fold \(B^2 h A^{-6}\) up to a power
+of \(A\) acting by conjugation, by (10) and the trace. In \(B\)
+coordinates the upper right entry is \(-2\), so the power matching
+the folded matrices is unique.
+
+Use \(q=e_2\) and \(S,Y,Z\) from the
+[orthogonal plane calculation](FOUR_BRAID_PELL.md#a-word-and-the-action-on-the-plane).
+With \(M=M(L)\), define
+\[
+ K=[q,Mq,M^{-1}q],\quad U=KK_0^{-1},\qquad
+ S^{-1}US=\operatorname{diag}(1,R).
+\]
+Here \(K_0\) is the corresponding matrix for \(L_0\), with determinant
+\(-(t-1)^2(t^2+1)/t^6\). The Gram argument at (9) gives a unique
+isometry fixing \(q\) and conjugating \(M(L_0)\) to \(M\), namely
+\(U\). Thus the block form holds. The
+[pole argument](FOUR_BRAID_PELL.md#the-remaining-isometry) gives
+\(R\in\mathrm{GL}_2(\mathbb Z[t^{\pm1}])\) preserving
+\(\operatorname{diag}(1,c)\). The possible double pole at 1 is
+excluded by the same leading vector argument as a simple pole.
+In particular \(U\) is Laurent integral as well, since the only
+possible extra denominator from \(S^{-1}\) is \(1+t\) and
+\(K_0^{-1}\) is regular there. Since the last two columns of
+\(S(-1)\) sum to \(-q\) and are independent,
+\(R(-1)(1,1)^t=(1,1)^t\).
+
+**Criterion.** The two arcs intersect once in minimal position if
+and only if \(R\) belongs projectively to \(\langle Y,Z\rangle\).
+In that case both closures are unknots. This holds in particular
+if \(R_{21}=0\) or its Laurent span is at most three.
+
+Indeed one intersection gives (6) with \(b=2\). The proof of
+(14)–(15) and the phase correction then give simultaneous braid
+conjugacy to precisely \(L_0,B\). Conversely that conjugacy gives
+one intersection. A braid conjugator centralizes \(B\) and after
+rescaling to fix \(q\) must equal \(U\), so the projective condition
+is necessary by the plane calculation. If it holds, lift the word
+and rescale to fix \(q\). The two plane actions differ by a Laurent
+unit since both are Laurent invertible. They both fix \((1,1)^t\)
+at \(-1\), so that unit is \((-t)^j\), realized after rescaling
+by \(B^{-j}\). Faithfulness now gives the braid conjugacy.
+
+### Reading the word
+
+Set \(D_0=\operatorname{diag}(1+t,1)\). For a matrix \(R\) let
+\(s(R)\) be the largest upper degree minus the smallest order at
+zero over the nonzero entries of \(D_0^{-1}RD_0\). For any reduced
+word
+\[
+                 Y^{j_0} ZY^{j_1}\cdots ZY^{j_a},
+                 \qquad j_i\ne0\quad(0<i<a)
+\]
+we have \(s=2a+\sum |j_i|\). With \(a>0\) every entry is nonzero
+and the difference of the two row maxima of upper degree is
+\(j_0\). Indeed all four entries of \(D_0^{-1}ZD_0\) have upper
+degree 1 and order \(-1\). For fixed endpoints the interior choice
+at each power of \(Y\) is unique at either extreme. Taking extrema
+over the endpoints gives the formula. Scalar Laurent units do not
+affect the test. For a diagonal matrix check for a projective
+power of \(Y\) directly. Otherwise require four nonzero entries,
+recover \(j_0\) and replace \(R\) by \(ZY^{-j_0}R\), requiring a
+drop of \(2+|j_0|\) in \(s\). This terminates, and reversing
+successful steps recovers a word.
+
+### The first possible failure
+
+Write the first column as \((f,g)^t\). At \(-1\) the isometry fixes
+a nonisotropic vector, so it is \(I\) or the reflection \(-Z(-1)\)
+fixing that vector. Thus \(g(-1)=0,-2\). The equation
+\[
+                       f\bar f+c g\bar g=1
+\]
+gives \(g(1)=0\) by integrality. If \(g=0\) the diagonal criterion
+holds since the diagonal entries are units with value 1 at \(-1\).
+Otherwise write \(g=t^m(t-1)H_0(t)\) with \(H_0\) a polynomial of
+nonzero constant term. On the unit circle for \(0<c<2\),
+\[
+                  c(2-c)|H_0|^2\le1,\qquad |H_0(-1)|\le1 .
+\]
+Suppose the span of \(g\) is at most four, so \(\deg H_0\le3\).
+At a primitive sixth root the first bound gives the remainder of
+\(H_0\) modulo \(\Phi=t^2-t+1\) as \(0,\pm1,\pm t,\pm(t-1)\),
+by the norm \(a^2+ab+b^2\) of \(a+bt\).
+Since \(\Phi(-1)=3\), the bound at \(-1\) forces
+\[
+              H_0=k(t^3+1)+r,\qquad r=0,\ \pm1,\ \pm t,\ \pm t^2 .
+\]
+Indeed in the quotient \(kt+l\) one needs \(l=k\) except for
+remainder \(\pm(t-1)\), when \(l=k\pm1\).
+
+For \(r=0\) take \(c=1/2\), where \(|t^3+1|^2=5/8\), giving
+\(|k|=1\). For \(r=\pm1\) the same test gives
+\(1+5k(k\pm1)/8\le4/3\), forcing \(k=0\) since the constant
+term cannot vanish. For \(r=\pm t,\pm t^2\) the cross term is
+\(\pm k(c+2)(c-1)\). Choose \(c=1/2\) or \(3/2\) to make it
+positive for \(k\ne0\), already violating the bound. Thus
+\(H_0=\pm1\) or \(\pm(t^3+1)\).
+
+In the first case \(f\bar f=(1-c)^2\), so \(f\) is associated to
+\(1-c\). The first column agrees with that of \(-Z\) up to powers
+of \(-t\) in each row, since both agree at \(-1\). Adjust by a
+common scalar and a left power of \(Y\). The remaining right factor
+fixes the first basis vector and at \(-1\) fixes \((1,1)^t\), hence
+is a projective power of \(Y\). This proves the claimed span bound.
+
+In the second case the span is four. The norm of \(f\) is the norm
+of \(1-(1+t)(1-c)^2\), the upper left entry of \(ZYZ\).
+Its numerator up to units is \(t^5-t^4+t^3-t+1\), irreducible
+modulo two by testing the linear factors and \(t^2+t+1\).
+Thus \(f\) is associated to this entry or its reciprocal, the
+entry for \(ZY^{-1}Z\). The lower left entry of \(ZYZ\) is
+\((t-1)(t^3+1)/t^2\), and that of \(ZY^{-1}Z\) is its associate.
+Both vanish at \(-1\), leaving the relative sign undetermined.
+The same adjustment as before now gives, up to left and right
+powers of \(Y\) and a scalar, just
+\[
+      ZY^{\pm1}Z\quad\text{or}\quad E ZY^{\pm1}Z E,\qquad
+                         E=\operatorname{diag}(1,-1).
+\]
+The latter fail the test. For \(R_0=E ZYZ E\), the degree formula
+on the entries gives \(s(R_0)=5\) and \(j_0=0\), but
+\(s(ZR_0)=7\). The other sign gives its inverse.
+
+### A matrix obstruction
+
+The distinction between integral isometries and braid conjugators
+also occurs in [Lee, Theorem 1.2 and its proof](https://arxiv.org/pdf/2412.11853v2#page=16),
+which uses a sign involution to construct a nonimage element in
+a generator centralizer assuming faithfulness. Here the failed
+sign above gives a direct example adapted to the two Jones traces.
+Set
+\[
+       R_* = (-t)^{14}Y^{-35}R_0,\qquad
+       U_*=S\operatorname{diag}(1,R_*)S^{-1},\qquad
+       M_* = U_* M(L_0) U_*^{-1}.
+\]
+Indeed \(R_0(-1)=I\), so the pole of \(S^{-1}\) cancels. The powers
+make \(U_*(1)=U_*(-1)=I\) by multiplication. Thus \(U_*\) is an
+integral isometry of determinant \(t^{-6}\) fixing \(q\), and
+\(M_*\) has the same permutation specialization and quotient at
+\(-1\) as the model. With \(N=N(L_0)\), all determinants, the
+weighted Jones traces and (4), (5), (7) hold by simultaneous
+conjugation. Yet no braid centralizing \(B\) conjugates the model
+to \(M_*\), by uniqueness and the failed test. This is an example
+in the integral matrix group only. We have no braid realizing
+\(M_*\), and failure of simultaneous conjugacy does not decide
+whether \(M_*\) itself is in the Burau image.
+
 ## Remaining obligation
 
 The full determinant only controls the fixed lines. The Jones
@@ -466,7 +627,8 @@ two images. For general \(\rho\) it remains to recognize which
 such triples come from a braid, or to obtain a different obstruction
 to an essential change. In particular with \(|u|=2,\rho=2\),
 a monomial equivariant intersection with cancellation need not be
-covered by the parity proof. Configurations beyond (6) at larger
+covered by the parity proof. In the orbit test the first
+possible failure has span four and the sign \(E ZY^{\pm1}Z E\). Configurations beyond (6) at larger
 \(\rho\) also remain. None of these arguments moves an arbitrary
 unknotting disk into a four-braid diagram.
 
@@ -483,7 +645,8 @@ The [symbolic checks](verify_four_braid_arcs.py) use the
 determinant obstructions, including the first as an identity with
 \(p\) indeterminate, the matching fold in the second, the models
 with \(y=(-t)^b\) indeterminate, the two phase corrections, the
-Gram norms on the models and the projection table. Internal replay
+Gram norms on the models, the projection table, and the frame,
+sign and specialization calculations at trace minus fourteen. Internal replay
 passed. The geometric deductions and degree comparison are written
 arguments. There is no independent replay, formal verification or
 external review.

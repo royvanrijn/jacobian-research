@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 3369 cited resources; 1250 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 3370 cited resources; 1250 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-331 scoped comparisons name 897 DAG nodes, including 401 of 8961 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+331 scoped comparisons name 897 DAG nodes, including 401 of 8962 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -2888,6 +2888,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [S-unit counts are subexponential; minimal elliptic integral points are uniformly bounded](https://hexagonmath.org/pdf/2612.01636v1) | preprint | source_read | not retained; citation/application boundary recorded | 3 uses; ARITH-ELLIPTIC-GOOD-PLACE-SUPPORT-COUNT, ARITH-ERDOS937-INTEGRAL-VALUES, EXT-ARITH-GOEL-GOOD-PLACE-ELLIPTIC |
 | [S-unit points on analytic hypersurfaces](https://numdam.org/item/10.1016/j.ansens.2004.09.003.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-DIFFUSE-SUBRESULTANT-HEIGHT |
 | [Sabbah, Proximite evanescente II](https://www.numdam.org/item/CM_1987__64_2_213_0/) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
+| [Salter's question on the image of the Burau representation of B₄](https://arxiv.org/pdf/2412.11853v2#page=16) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; JONES-FOUR-BRAID-TRACE-MINUS-FOURTEEN-ORBIT |
 | [Sampling Signals With Finite Rate of Innovation](https://www.ee.cuhk.edu.hk/~tblu/monsite/pdfs/vetterli0201.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACT-ERDOS404-SIGNED-MATCHED-TAIL |
 | [Sato-Tate distributions and Galois endomorphism modules in genus 2](https://arxiv.org/pdf/1110.6638#page=11) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; EXT-ARITH-SERRE-SURFACE-TYPES |
 | [Scaling for a one-dimensional directed polymer with boundary conditions](https://arxiv.org/abs/0911.2446) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-PRIVATE-ONE-SUPERCRITICAL |
