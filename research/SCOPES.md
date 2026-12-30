@@ -70247,6 +70247,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal exact checks in Python 3.12.3 with SymPy 1.14.0. Uses the finite reflection group classification as stated in Brunat–Marin. The group and lifting arguments are written proofs.
 
+### JONES-FOUR-BRAID-CONGRUENCE
+
+[Finite congruences do not recognize the four-strand Burau image](jones-unknot/FOUR_BRAID_CONGRUENCE.md)
+
+**Exact scope:** For every finite list of finite commutative quotients of ℤ[t,t⁻¹], a single word in [K,[K,K]] matches D_* = M_* L₀⁻¹, although D_* is outside the reduced Burau image of B₄. Both the four-strand image and its folding-kernel subgroup are nonclosed for reduced and unreduced Burau. In the reduced representation the entire matched-fold sign family D_R passes all finite congruences, and for determinant-one Laurent isometries tests at residue orders ord(−t)≥5 can be discarded.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal replay with Python 3.12.3 and SymPy 1.14.0 of the image, jet and congruence checkers. Internal argument review of the exceptional layers, the mixed-characteristic lift and the product step. The all-depth inductions are written proofs. Uses the earlier specialized kernel and finite reflection group inputs.
+
 ### JONES-FOUR-BRAID-SPAN-SIX
 
 [Detection through plane span six at folded trace minus fourteen](jones-unknot/FOUR_BRAID_SPAN_SIX.md)

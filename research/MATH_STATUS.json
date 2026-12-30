@@ -99120,6 +99120,24 @@
           "graph_scope_note": "For determinant-one integral Laurent Burau isometries, deleting all tests at ord(−t)≥5 leaves simultaneous membership in ⟨M(x),M(y)⟩ at finite-field values and first jets unchanged. For R a word in Y, F=E ZY Z E and (−t)I, every such finite list admits a common word for the difference from the model with matched fold, including M_*M(L₀)⁻¹. The word can depend on the list."
         },
         {
+          "id": "JONES-FOUR-BRAID-CONGRUENCE",
+          "title": "Finite congruences do not recognize the four-strand Burau image",
+          "state": "proved",
+          "scope": "For every finite list of finite commutative quotients of ℤ[t,t⁻¹], a single word in [K,[K,K]] matches D_* = M_* L₀⁻¹, although D_* is outside the reduced Burau image of B₄. Both the four-strand image and its folding-kernel subgroup are nonclosed for reduced and unreduced Burau. In the reduced representation the entire matched-fold sign family D_R passes all finite congruences, and for determinant-one Laurent isometries tests at residue orders ord(−t)≥5 can be discarded.",
+          "canonical_source": "jones-unknot/FOUR_BRAID_CONGRUENCE.md",
+          "checker": "jones-unknot/verify_four_braid_congruence.py",
+          "artifact_hash": "sha256:b52cefd7422ce3cb98883012dbf39c36877f336fe546809dd15c5335c64320ac",
+          "evidence": [],
+          "proof_type": "written proof with exact integral lattice checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal replay with Python 3.12.3 and SymPy 1.14.0 of the image, jet and congruence checkers. Internal argument review of the exceptional layers, the mixed-characteristic lift and the product step. The all-depth inductions are written proofs. Uses the earlier specialized kernel and finite reflection group inputs.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For every finite list of finite commutative quotients of ℤ[t,t⁻¹], a single word in [K,[K,K]] matches D_* = M_* L₀⁻¹, although D_* is outside the reduced Burau image of B₄. Both the four-strand image and its folding-kernel subgroup are nonclosed for reduced and unreduced Burau. In the reduced representation the entire matched-fold sign family D_R passes all finite congruences, and for determinant-one Laurent isometries tests at residue orders ord(−t)≥5 can be discarded."
+        },
+        {
           "id": "JONES-FOUR-BRAID-SPAN-SIX",
           "title": "Detection through plane span six at folded trace minus fourteen",
           "state": "proved",
@@ -397024,7 +397042,7 @@
         "sources": [
           {
             "path": "jones-unknot/FOUR_BRAID_BURAU_IMAGE.md",
-            "sha256": "62f4464ed21f8bae550bd4ee7c1f29813a318562e3b75aff119e98d085585042",
+            "sha256": "8c9f1d1163d4f2ce9239485be60290f35a0e43b9e1660853af1f172674fd1a2c",
             "locator": "Comparing the fold at even orders"
           }
         ]
@@ -397041,7 +397059,7 @@
         "sources": [
           {
             "path": "jones-unknot/FOUR_BRAID_BURAU_IMAGE.md",
-            "sha256": "62f4464ed21f8bae550bd4ee7c1f29813a318562e3b75aff119e98d085585042",
+            "sha256": "8c9f1d1163d4f2ce9239485be60290f35a0e43b9e1660853af1f172674fd1a2c",
             "locator": "Two reflections at order nine"
           }
         ]
@@ -397058,7 +397076,7 @@
         "sources": [
           {
             "path": "jones-unknot/FOUR_BRAID_FINITE_IMAGES.md",
-            "sha256": "a68ec9840e00b5e92c25a206b6b303d986dc79262121c76d76109630fc5293a6",
+            "sha256": "7422222ac16ed484cc2e7131673fe049e191d200af00563e9280fea8ee2cba28",
             "locator": "The image at one value"
           }
         ]
@@ -397104,6 +397122,28 @@
             "path": "jones-unknot/verify_four_braid_bands.py",
             "sha256": "98198d64427544849cb3693797f2d7b59d2dbcbdd89a577faef929013b0c8692",
             "locator": "Burau matrices"
+          }
+        ]
+      },
+      {
+        "id": "JONES-CONGRUENCE-LATTICES",
+        "kind": "source",
+        "title": "Starting lattices for the four-strand congruence argument",
+        "scope": "The combined (t+1)²(t²−t+1) lattice and its bracket span have rank 16 with 2-primary indices and saturated rank-eight projections at Φ₆. The two dyadic starting tables have odd determinant. Includes the specified derivatives at ±1 and the unreduced basis identity.",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/verify_four_braid_congruence.py",
+            "sha256": "b52cefd7422ce3cb98883012dbf39c36877f336fe546809dd15c5335c64320ac",
+            "locator": "check_seeds, check_collision, check_two and check_unreduced"
+          },
+          {
+            "path": "jones-unknot/verify_four_braid_bands.py",
+            "sha256": "98198d64427544849cb3693797f2d7b59d2dbcbdd89a577faef929013b0c8692",
+            "locator": "A, B, C, I and t"
           }
         ]
       },
@@ -725620,7 +725660,7 @@
         "status": "proved",
         "proof": {
           "path": "jones-unknot/FOUR_BRAID_BURAU_IMAGE.md",
-          "sha256": "62f4464ed21f8bae550bd4ee7c1f29813a318562e3b75aff119e98d085585042",
+          "sha256": "8c9f1d1163d4f2ce9239485be60290f35a0e43b9e1660853af1f172674fd1a2c",
           "locator": "Comparing the fold at even orders through A finite certificate for all powers"
         },
         "dependency_coverage": "partial"
@@ -725638,8 +725678,25 @@
         "status": "proved",
         "proof": {
           "path": "jones-unknot/FOUR_BRAID_FINITE_IMAGES.md",
-          "sha256": "a68ec9840e00b5e92c25a206b6b303d986dc79262121c76d76109630fc5293a6",
+          "sha256": "7422222ac16ed484cc2e7131673fe049e191d200af00563e9280fea8ee2cba28",
           "locator": "The image at one value through The fourth roots"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JONES-FOUR-BRAID-CONGRUENCE",
+        "premises": [
+          "JONES-FOUR-BRAID-FINITE-IMAGES",
+          "JONES-FOUR-BRAID-BURAU-IMAGE",
+          "JONES-FOLDING-JET-WITNESSES",
+          "JONES-CONGRUENCE-LATTICES"
+        ],
+        "conclusion": "JONES-FOUR-BRAID-CONGRUENCE",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/FOUR_BRAID_CONGRUENCE.md",
+          "sha256": "6638f5f80bcbd344be018595d02740f3bdb02f236bb14f35172dec0fbe7283b1",
+          "locator": "A sufficient condition for congruence approximation through Passing to unreduced Burau, with the opening nonmembership argument"
         },
         "dependency_coverage": "partial"
       },
@@ -956497,6 +956554,30 @@
           ],
           "verification": "source_read",
           "verification_basis": "Read the existence of generating specializations and small-field examples. The arbitrary finite lists and first derivatives are treated locally."
+        },
+        {
+          "id": "REF-JONES-SALTER-DENSITY",
+          "title": "Linear-central filtrations and the image of the Burau representation",
+          "title_status": "source_title",
+          "citation": "Nick Salter, Theorem A and Corollary B, 15 May 2020 version, pp. 1–2.",
+          "urls": [
+            "https://nsalter.science.nd.edu/research/burauapprox.pdf"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "jones-unknot/FOUR_BRAID_CONGRUENCE.md",
+              "locator": "Opening comparison with the (t−1)-adic topology",
+              "role": "context",
+              "nodes": [
+                "JONES-FOUR-BRAID-CONGRUENCE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the two density statements for n≥5 and the definition of the s-adic filtration. The comparison does not imply the four-strand finite-congruence theorem."
         },
         {
           "id": "REF-JONES-KORZUN-LANINA-SLEPTSOV",
@@ -1236521,7 +1236602,7 @@
         },
         {
           "path": "jones-unknot/FOUR_BRAID_BURAU_IMAGE.md",
-          "sha256": "62f4464ed21f8bae550bd4ee7c1f29813a318562e3b75aff119e98d085585042",
+          "sha256": "8c9f1d1163d4f2ce9239485be60290f35a0e43b9e1660853af1f172674fd1a2c",
           "role": "proof",
           "explanation": "Fold comparisons at two even orders and a discrete reflection obstruction at order nine.",
           "claims": [
@@ -1236541,7 +1236622,7 @@
         },
         {
           "path": "jones-unknot/FOUR_BRAID_FINITE_IMAGES.md",
-          "sha256": "a68ec9840e00b5e92c25a206b6b303d986dc79262121c76d76109630fc5293a6",
+          "sha256": "7422222ac16ed484cc2e7131673fe049e191d200af00563e9280fea8ee2cba28",
           "role": "proof",
           "explanation": "Full simultaneous images at large orders and a common folding-kernel word for all finite first-order tests of the sign family.",
           "claims": [
@@ -1236562,6 +1236643,30 @@
               "locator": "Proposition.** Let \\(D\\) be any determinant-one matrix over",
               "nodes": [
                 "JONES-FOUR-BRAID-FINITE-IMAGES"
+              ]
+            }
+          ]
+        },
+        {
+          "path": "jones-unknot/FOUR_BRAID_CONGRUENCE.md",
+          "sha256": "6638f5f80bcbd344be018595d02740f3bdb02f236bb14f35172dec0fbe7283b1",
+          "role": "proof",
+          "explanation": "Simultaneous lifting over finite rings, including the exceptional root collisions, and nonclosure for both Burau representations.",
+          "claims": [
+            "JONES-FOUR-BRAID-CONGRUENCE"
+          ],
+          "dependencies": [
+            "JONES-FOUR-BRAID-FINITE-IMAGES",
+            "JONES-FOUR-BRAID-BURAU-IMAGE",
+            "JONES-FOLDING-JET-WITNESSES",
+            "JONES-CONGRUENCE-LATTICES"
+          ],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Theorem.** Both \\(M(K)\\) and \\(M(B_4)\\) are nonclosed. The same",
+              "nodes": [
+                "JONES-FOUR-BRAID-CONGRUENCE"
               ]
             }
           ]
@@ -1236613,6 +1236718,19 @@
           "claims": [
             "JONES-FOLDING-JET-WITNESSES",
             "JONES-FOUR-BRAID-FINITE-IMAGES"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": []
+        },
+        {
+          "path": "jones-unknot/verify_four_braid_congruence.py",
+          "sha256": "b52cefd7422ce3cb98883012dbf39c36877f336fe546809dd15c5335c64320ac",
+          "role": "evidence",
+          "explanation": "Derivatives, Smith entries, two binary rank tables and the unreduced change of basis.",
+          "claims": [
+            "JONES-CONGRUENCE-LATTICES",
+            "JONES-FOUR-BRAID-CONGRUENCE"
           ],
           "dependencies": [],
           "gaps": [],

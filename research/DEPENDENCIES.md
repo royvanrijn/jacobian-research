@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 24604 claim/source nodes, 19401 implication rules and 156 documented equivalence components. conditional: 269; falsified: 52; open: 1009; proved: 23274.
+The graph contains 24606 claim/source nodes, 19402 implication rules and 156 documented equivalence components. conditional: 269; falsified: 52; open: 1009; proved: 23276.
 
 The complete endpoint inventory contains 1215 records. Curated topic obligation lists omit 159 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -8604,6 +8604,7 @@ Knot-group representations, branched-cover bounds and explicit sharp families.
 | [JONES-FOUR-BRAID-TRACE-MINUS-FOURTEEN-ORBIT](jones-unknot/FOUR_BRAID_ARC_RIGIDITY.md) | proved | partial | none in declared routes |
 | [JONES-FOUR-BRAID-BURAU-IMAGE](jones-unknot/FOUR_BRAID_BURAU_IMAGE.md) | proved | partial | none in declared routes |
 | [JONES-FOUR-BRAID-FINITE-IMAGES](jones-unknot/FOUR_BRAID_FINITE_IMAGES.md) | proved | partial | none in declared routes |
+| [JONES-FOUR-BRAID-CONGRUENCE](jones-unknot/FOUR_BRAID_CONGRUENCE.md) | proved | partial | none in declared routes |
 | [JONES-FOUR-BRAID-SPAN-SIX](jones-unknot/FOUR_BRAID_SPAN_SIX.md) | proved | partial | none in declared routes |
 | [JONES-FOUR-BRAID-BAND-POWERS](jones-unknot/FOUR_BRAID_BAND_POWERS.md) | proved | partial | none in declared routes |
 | [JONES-FOUR-BRAID-BAND-DERIVATIVES](jones-unknot/FOUR_BRAID_BAND_POWERS.md) | proved | partial | none in declared routes |
@@ -8740,85 +8741,85 @@ flowchart LR
   class n18 proved
   n19["JONES-BAND-FLOER-RANK<br/>proved"]
   class n19 proved
-  n20["JONES-FOUR-BRAID-DETERMINANT-<br/>LIMIT<br/>proved"]
+  n20["JONES-FOUR-BRAID-CONGRUENCE<br/>proved"]
   class n20 proved
-  n21["JONES-UNKNOTTING-TOP-RANK<br/>proved"]
+  n21["JONES-FOUR-BRAID-DETERMINANT-<br/>LIMIT<br/>proved"]
   class n21 proved
-  n22["JONES-FOUR-BRAID-TRACE-SIX-<br/>PELL<br/>proved"]
+  n22["JONES-UNKNOTTING-TOP-RANK<br/>proved"]
   class n22 proved
-  n23["JONES-PRIME-LIFTS-THROUGH-NINE<br/>proved"]
+  n23["JONES-FOUR-BRAID-TRACE-SIX-<br/>PELL<br/>proved"]
   class n23 proved
-  n24["JONES-EKT-BAND-EXCLUSION<br/>proved"]
+  n24["JONES-PRIME-LIFTS-THROUGH-NINE<br/>proved"]
   class n24 proved
-  n25["JONES-REFLECTION-ZERO-EULER<br/>proved"]
+  n25["JONES-EKT-BAND-EXCLUSION<br/>proved"]
   class n25 proved
-  n26["JONES-SEVEN-BRAID-EXCLUSION<br/>proved"]
+  n26["JONES-REFLECTION-ZERO-EULER<br/>proved"]
   class n26 proved
-  n27["JONES-ALL-SHORT-MODELS<br/>proved"]
+  n27["JONES-SEVEN-BRAID-EXCLUSION<br/>proved"]
   class n27 proved
-  n28["JONES-FORMAL-SPLITTING-LIMIT<br/>proved"]
+  n28["JONES-ALL-SHORT-MODELS<br/>proved"]
   class n28 proved
-  n29["JONES-WATSON-MODEL-COMPONENTS<br/>proved"]
+  n29["JONES-FORMAL-SPLITTING-LIMIT<br/>proved"]
   class n29 proved
-  n30["JONES-GEOMETRIC-WATSON-SPAN<br/>proved"]
+  n30["JONES-WATSON-MODEL-COMPONENTS<br/>proved"]
   class n30 proved
-  n31["JONES-SPLIT-COMPONENT-RANKS<br/>proved"]
+  n31["JONES-GEOMETRIC-WATSON-SPAN<br/>proved"]
   class n31 proved
-  n32["JONES-ENCIRCLING-RANK<br/>proved"]
+  n32["JONES-SPLIT-COMPONENT-RANKS<br/>proved"]
   class n32 proved
-  n33["JONES-WATSON-CONCATENATION<br/>proved"]
+  n33["JONES-ENCIRCLING-RANK<br/>proved"]
   class n33 proved
-  n34["JONES-WATSON-RANK-SIXTEEN<br/>proved"]
+  n34["JONES-WATSON-CONCATENATION<br/>proved"]
   class n34 proved
-  n35["JONES-FOUR-BRAID-VISIBLE-<br/>CROSSING<br/>proved"]
+  n35["JONES-WATSON-RANK-SIXTEEN<br/>proved"]
   class n35 proved
-  n36["JONES-PROJECTED-TORSION<br/>proved"]
+  n36["JONES-FOUR-BRAID-VISIBLE-<br/>CROSSING<br/>proved"]
   class n36 proved
-  n37["JONES-WATSON-HALF-RANK<br/>proved"]
+  n37["JONES-PROJECTED-TORSION<br/>proved"]
   class n37 proved
-  n38["JONES-WATSON-SMALL-COMPONENTS<br/>proved"]
+  n38["JONES-WATSON-HALF-RANK<br/>proved"]
   class n38 proved
-  n39["JONES-CLASP-RANK<br/>proved"]
+  n39["JONES-WATSON-SMALL-COMPONENTS<br/>proved"]
   class n39 proved
-  n40["JONES-FLOER-FILLING-RANKS<br/>proved"]
+  n40["JONES-CLASP-RANK<br/>proved"]
   class n40 proved
-  n41["JONES-WRAPPING-DESCENT<br/>proved"]
+  n41["JONES-FLOER-FILLING-RANKS<br/>proved"]
   class n41 proved
-  n42["JONES-FOUR-BRAID-ARC-RIGIDITY<br/>proved"]
+  n42["JONES-WRAPPING-DESCENT<br/>proved"]
   class n42 proved
-  n43["JONES-WATSON-RANK-TWELVE<br/>proved"]
+  n43["JONES-FOUR-BRAID-ARC-RIGIDITY<br/>proved"]
   class n43 proved
-  n44["JONES-SMALL-BRANCH-BRAID<br/>proved"]
+  n44["JONES-WATSON-RANK-TWELVE<br/>proved"]
   class n44 proved
-  n45["JONES-WATSON-COMPONENT-<br/>ALEXANDER<br/>proved"]
+  n45["JONES-SMALL-BRANCH-BRAID<br/>proved"]
   class n45 proved
-  n46["JONES-WATSON-FLOER-BOUND<br/>proved"]
+  n46["JONES-WATSON-COMPONENT-<br/>ALEXANDER<br/>proved"]
   class n46 proved
-  n47["MRC-A6-AFFINE-EXAMPLES<br/>proved"]
+  n47["JONES-WATSON-FLOER-BOUND<br/>proved"]
   class n47 proved
-  n48["MRC-A7-BINARY-EXAMPLES<br/>proved"]
+  n48["MRC-A6-AFFINE-EXAMPLES<br/>proved"]
   class n48 proved
-  n49["MRC-A8-SIMPLE-QUOTIENTS<br/>proved"]
+  n49["MRC-A7-BINARY-EXAMPLES<br/>proved"]
   class n49 proved
-  n50["MRC-A6-COVER-TOPOLOGY<br/>proved"]
+  n50["MRC-A8-SIMPLE-QUOTIENTS<br/>proved"]
   class n50 proved
-  n51["JONES-HOPF-MAP-SLOPE<br/>proved"]
+  n51["MRC-A6-COVER-TOPOLOGY<br/>proved"]
   class n51 proved
-  n52["JONES-RATIONAL-UPSILON<br/>proved"]
+  n52["JONES-HOPF-MAP-SLOPE<br/>proved"]
   class n52 proved
-  n53["JONES-FOUR-BRAID-TRACE-MINUS-<br/>FOURTEEN-ORBIT<br/>proved"]
+  n53["JONES-RATIONAL-UPSILON<br/>proved"]
   class n53 proved
-  n54["JONES-FOUR-BRAID-BAND-<br/>DERIVATIVES<br/>proved"]
+  n54["JONES-FOUR-BRAID-TRACE-MINUS-<br/>FOURTEEN-ORBIT<br/>proved"]
   class n54 proved
-  n55["JONES-FOUR-BRAID-BAND-<br/>REDUCTION<br/>proved"]
+  n55["JONES-FOUR-BRAID-BAND-<br/>DERIVATIVES<br/>proved"]
   class n55 proved
-  n56["JONES-WATSON-MODEL-EXCLUSION<br/>proved"]
+  n56["JONES-FOUR-BRAID-BAND-<br/>REDUCTION<br/>proved"]
   class n56 proved
-  n57["JONES-WATSON-TWO-UNKNOTS<br/>proved"]
+  n57["JONES-WATSON-MODEL-EXCLUSION<br/>proved"]
   class n57 proved
-  n58["JONES-WRAPPING-TWO-SATELLITES<br/>proved"]
+  n58["JONES-WATSON-TWO-UNKNOTS<br/>proved"]
   class n58 proved
-  n59["MRC-COHOMOLOGY-IRREDUCIBLE-<br/>FACTOR-REDUCTION<br/>proved"]
+  n59["JONES-WRAPPING-TWO-SATELLITES<br/>proved"]
   class n59 proved
   n60["JONES-ABSOLUTE-FILLING-<br/>GRADINGS<br/>proved"]
   class n60 proved
@@ -8862,13 +8863,13 @@ flowchart LR
   class n79 proved
   r0{"AND<br/>DERIVE-JONES-ABSOLUTE-FILLING-<br/>GRADINGS<br/>+3 pinned sources<br/>proved"}
   class r0 proved
-  n52 --> r0
-  n40 --> r0
+  n53 --> r0
+  n41 --> r0
   r0 --> n60
   r1{"AND<br/>DERIVE-JONES-ALL-SHORT-MODELS<br/>+1 pinned source<br/>proved"}
   class r1 proved
   n17 --> r1
-  r1 --> n27
+  r1 --> n28
   r2{"AND<br/>DERIVE-JONES-ALL-SHORT-<br/>SPLITTING<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r2 proved
   n74 --> r2
@@ -8882,15 +8883,15 @@ flowchart LR
   r4 --> n6
   r5{"AND<br/>DERIVE-JONES-CLASP-RANK<br/>+1 pinned source<br/>proved"}
   class r5 proved
-  n32 --> r5
-  n34 --> r5
+  n33 --> r5
+  n35 --> r5
   n15 --> r5
-  r5 --> n39
+  r5 --> n40
   r6{"AND<br/>DERIVE-JONES-CONWAY-CLOSURES<br/>+1 omitted proof premise<br/>proved"}
   class r6 proved
   n63 --> r6
   n19 --> r6
-  n40 --> r6
+  n41 --> r6
   n16 --> r6
   r6 --> n68
   r7{"AND<br/>DERIVE-JONES-DOUBLE-FILLING-<br/>LAW<br/>+6 pinned sources<br/>proved"}
@@ -8898,12 +8899,12 @@ flowchart LR
   n60 --> r7
   n13 --> r7
   n19 --> r7
-  n44 --> r7
+  n45 --> r7
   r7 --> n64
   r8{"AND<br/>DERIVE-JONES-EKT-BAND-<br/>EXCLUSION<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
   class r8 proved
   n16 --> r8
-  r8 --> n24
+  r8 --> n25
   r9{"AND<br/>DERIVE-JONES-EKT-TWO-UNKNOT-<br/>NUMERATOR-REDUCTION<br/>+2 pinned sources<br/>proved"}
   class r9 proved
   r9 --> n15
@@ -8911,12 +8912,12 @@ flowchart LR
   class r10 proved
   n13 --> r10
   n18 --> r10
-  r10 --> n32
+  r10 --> n33
   r11{"AND<br/>DERIVE-JONES-FLOER-FILLING-<br/>RANKS<br/>proved"}
   class r11 proved
-  n34 --> r11
+  n35 --> r11
   n19 --> r11
-  r11 --> n40
+  r11 --> n41
   r12{"AND<br/>DERIVE-JONES-FLOER-SPARSE-<br/>SEVEN<br/>+1 pinned source<br/>proved"}
   class r12 proved
   r12 --> n2
@@ -8927,8 +8928,8 @@ flowchart LR
   class r14 proved
   n63 --> r14
   n19 --> r14
-  n34 --> r14
-  n40 --> r14
+  n35 --> r14
+  n41 --> r14
   r14 --> n69
   r15{"AND<br/>DERIVE-JONES-FORMAL-FILLING-<br/>MAPS<br/>+5 pinned sources<br/>proved"}
   class r15 proved
@@ -8938,7 +8939,7 @@ flowchart LR
   r16{"AND<br/>DERIVE-JONES-FORMAL-SPLITTING-<br/>LIMIT<br/>+1 pinned source<br/>proved"}
   class r16 proved
   n17 --> r16
-  r16 --> n28
+  r16 --> n29
   r17{"AND<br/>DERIVE-JONES-FORMAL-WATSON-<br/>CANCELLATION<br/>+1 pinned source<br/>proved"}
   class r17 proved
   r17 --> n17
@@ -8946,294 +8947,296 @@ flowchart LR
   class r18 proved
   n9 --> r18
   n12 --> r18
-  n35 --> r18
-  n22 --> r18
-  r18 --> n42
+  n36 --> r18
+  n23 --> r18
+  r18 --> n43
   r19{"AND<br/>DERIVE-JONES-FOUR-BRAID-BAND-<br/>DERIVATIVES<br/>+1 pinned source<br/>proved"}
   class r19 proved
   n8 --> r19
-  n44 --> r19
-  r19 --> n54
+  n45 --> r19
+  r19 --> n55
   r20{"AND<br/>DERIVE-JONES-FOUR-BRAID-BAND-<br/>POWERS<br/>+2 pinned sources<br/>proved"}
   class r20 proved
   r20 --> n8
   r21{"AND<br/>DERIVE-JONES-FOUR-BRAID-BAND-<br/>REDUCTION<br/>+3 pinned sources<br/>proved"}
   class r21 proved
   n1 --> r21
-  n44 --> r21
+  n45 --> r21
   n16 --> r21
-  r21 --> n55
+  r21 --> n56
   r22{"AND<br/>DERIVE-JONES-FOUR-BRAID-BURAU-<br/>IMAGE<br/>+5 pinned sources<br/>proved"}
   class r22 proved
   r22 --> n4
-  r23{"AND<br/>DERIVE-JONES-FOUR-BRAID-<br/>DETERMINANT-LIMIT<br/>+2 pinned sources<br/>proved"}
+  r23{"AND<br/>DERIVE-JONES-FOUR-BRAID-<br/>CONGRUENCE<br/>+2 pinned sources<br/>proved"}
   class r23 proved
-  n9 --> r23
+  n5 --> r23
+  n4 --> r23
   r23 --> n20
-  r24{"AND<br/>DERIVE-JONES-FOUR-BRAID-<br/>FINITE-IMAGES<br/>+5 pinned sources<br/>proved"}
+  r24{"AND<br/>DERIVE-JONES-FOUR-BRAID-<br/>DETERMINANT-LIMIT<br/>+2 pinned sources<br/>proved"}
   class r24 proved
-  r24 --> n5
-  r25{"AND<br/>DERIVE-JONES-FOUR-BRAID-FOLD-<br/>RESTRICTIONS<br/>+3 pinned sources<br/>proved"}
+  n9 --> r24
+  r24 --> n21
+  r25{"AND<br/>DERIVE-JONES-FOUR-BRAID-<br/>FINITE-IMAGES<br/>+5 pinned sources<br/>proved"}
   class r25 proved
-  r25 --> n12
-  r26{"AND<br/>DERIVE-JONES-FOUR-BRAID-<br/>LAURENT-ADJUGATE<br/>+2 pinned sources<br/>proved"}
+  r25 --> n5
+  r26{"AND<br/>DERIVE-JONES-FOUR-BRAID-FOLD-<br/>RESTRICTIONS<br/>+3 pinned sources<br/>proved"}
   class r26 proved
-  r26 --> n9
-  r27{"AND<br/>DERIVE-JONES-FOUR-BRAID-SPAN-<br/>SIX<br/>+1 pinned source<br/>proved"}
+  r26 --> n12
+  r27{"AND<br/>DERIVE-JONES-FOUR-BRAID-<br/>LAURENT-ADJUGATE<br/>+2 pinned sources<br/>proved"}
   class r27 proved
-  n53 --> r27
-  n4 --> r27
-  r27 --> n62
-  r28{"AND<br/>DERIVE-JONES-FOUR-BRAID-TRACE-<br/>MINUS-FOURTEEN-ORBIT<br/>+3 pinned sources<br/>proved"}
+  r27 --> n9
+  r28{"AND<br/>DERIVE-JONES-FOUR-BRAID-SPAN-<br/>SIX<br/>+1 pinned source<br/>proved"}
   class r28 proved
-  n42 --> r28
-  n22 --> r28
-  r28 --> n53
-  r29{"AND<br/>DERIVE-JONES-FOUR-BRAID-TRACE-<br/>SIX-PELL<br/>+5 pinned sources<br/>proved"}
+  n54 --> r28
+  n4 --> r28
+  r28 --> n62
+  r29{"AND<br/>DERIVE-JONES-FOUR-BRAID-TRACE-<br/>MINUS-FOURTEEN-ORBIT<br/>+3 pinned sources<br/>proved"}
   class r29 proved
-  n12 --> r29
-  r29 --> n22
-  r30{"AND<br/>DERIVE-JONES-FOUR-BRAID-TRACE-<br/>ZERO<br/>+3 pinned sources<br/>proved"}
+  n43 --> r29
+  n23 --> r29
+  r29 --> n54
+  r30{"AND<br/>DERIVE-JONES-FOUR-BRAID-TRACE-<br/>SIX-PELL<br/>+5 pinned sources<br/>proved"}
   class r30 proved
-  r30 --> n10
-  r31{"AND<br/>DERIVE-JONES-FOUR-BRAID-TWIST-<br/>EXCLUSION<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
+  n12 --> r30
+  r30 --> n23
+  r31{"AND<br/>DERIVE-JONES-FOUR-BRAID-TRACE-<br/>ZERO<br/>+3 pinned sources<br/>proved"}
   class r31 proved
-  r31 --> n14
-  r32{"AND<br/>DERIVE-JONES-FOUR-BRAID-<br/>VISIBLE-CROSSING<br/>+3 pinned sources<br/>+1 omitted proof premise<br/>proved"}
+  r31 --> n10
+  r32{"AND<br/>DERIVE-JONES-FOUR-BRAID-TWIST-<br/>EXCLUSION<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
   class r32 proved
-  r32 --> n35
-  r33{"AND<br/>DERIVE-JONES-FOUR-BRAID-<br/>WRITHE-FIVE<br/>+2 pinned sources<br/>proved"}
+  r32 --> n14
+  r33{"AND<br/>DERIVE-JONES-FOUR-BRAID-<br/>VISIBLE-CROSSING<br/>+3 pinned sources<br/>+1 omitted proof premise<br/>proved"}
   class r33 proved
-  r33 --> n1
-  r34{"AND<br/>DERIVE-JONES-FOUR-LONGITUDE-<br/>OBSTRUCTION<br/>+1 pinned source<br/>proved"}
+  r33 --> n36
+  r34{"AND<br/>DERIVE-JONES-FOUR-BRAID-<br/>WRITHE-FIVE<br/>+2 pinned sources<br/>proved"}
   class r34 proved
-  r34 --> n11
-  r35{"AND<br/>DERIVE-JONES-GEOMETRIC-WATSON-<br/>SPAN<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
+  r34 --> n1
+  r35{"AND<br/>DERIVE-JONES-FOUR-LONGITUDE-<br/>OBSTRUCTION<br/>+1 pinned source<br/>proved"}
   class r35 proved
-  r35 --> n30
-  r36{"AND<br/>DERIVE-JONES-HOPF-MAP-SLOPE<br/>+1 pinned source<br/>proved"}
+  r35 --> n11
+  r36{"AND<br/>DERIVE-JONES-GEOMETRIC-WATSON-<br/>SPAN<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
   class r36 proved
-  n40 --> r36
-  r36 --> n51
-  r37{"AND<br/>DERIVE-JONES-LINKING-ONE-TOP-<br/>RANK<br/>+1 pinned source<br/>proved"}
+  r36 --> n31
+  r37{"AND<br/>DERIVE-JONES-HOPF-MAP-SLOPE<br/>+1 pinned source<br/>proved"}
   class r37 proved
-  r37 --> n7
-  r38{"AND<br/>DERIVE-JONES-NEIGHBOR-TUNNEL-<br/>NUMBER<br/>proved"}
+  n41 --> r37
+  r37 --> n52
+  r38{"AND<br/>DERIVE-JONES-LINKING-ONE-TOP-<br/>RANK<br/>+1 pinned source<br/>proved"}
   class r38 proved
-  n58 --> r38
-  n69 --> r38
-  n34 --> r38
-  r38 --> n72
-  r39{"AND<br/>DERIVE-JONES-NONZERO-FLOER-<br/>TWISTS<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
+  r38 --> n7
+  r39{"AND<br/>DERIVE-JONES-NEIGHBOR-TUNNEL-<br/>NUMBER<br/>proved"}
   class r39 proved
+  n59 --> r39
   n69 --> r39
-  n68 --> r39
-  n40 --> r39
-  n19 --> r39
-  n52 --> r39
-  r39 --> n73
-  r40{"AND<br/>DERIVE-JONES-PRIME-LIFTS-<br/>THROUGH-NINE<br/>+1 pinned source<br/>proved"}
+  n35 --> r39
+  r39 --> n72
+  r40{"AND<br/>DERIVE-JONES-NONZERO-FLOER-<br/>TWISTS<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
   class r40 proved
-  n13 --> r40
-  r40 --> n23
-  r41{"AND<br/>DERIVE-JONES-PROJECTED-TORSION<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
+  n69 --> r40
+  n68 --> r40
+  n41 --> r40
+  n19 --> r40
+  n53 --> r40
+  r40 --> n73
+  r41{"AND<br/>DERIVE-JONES-PRIME-LIFTS-<br/>THROUGH-NINE<br/>+1 pinned source<br/>proved"}
   class r41 proved
-  n0 --> r41
-  n18 --> r41
-  r41 --> n36
-  r42{"AND<br/>DERIVE-JONES-RANK-SIXTEEN-<br/>SPECIALS<br/>+1 omitted proof premise<br/>proved"}
+  n13 --> r41
+  r41 --> n24
+  r42{"AND<br/>DERIVE-JONES-PROJECTED-TORSION<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
   class r42 proved
-  n34 --> r42
-  n57 --> r42
-  n37 --> r42
-  n30 --> r42
-  n31 --> r42
-  n56 --> r42
-  n2 --> r42
-  n63 --> r42
-  n69 --> r42
-  n36 --> r42
-  r42 --> n74
-  r43{"AND<br/>DERIVE-JONES-RATIONAL-UPSILON<br/>+1 pinned source<br/>proved"}
+  n0 --> r42
+  n18 --> r42
+  r42 --> n37
+  r43{"AND<br/>DERIVE-JONES-RANK-SIXTEEN-<br/>SPECIALS<br/>+1 omitted proof premise<br/>proved"}
   class r43 proved
-  n40 --> r43
-  n13 --> r43
-  r43 --> n52
-  r44{"AND<br/>DERIVE-JONES-REFLECTION-ZERO-<br/>EULER<br/>+1 pinned source<br/>proved"}
+  n35 --> r43
+  n58 --> r43
+  n38 --> r43
+  n31 --> r43
+  n32 --> r43
+  n57 --> r43
+  n2 --> r43
+  n63 --> r43
+  n69 --> r43
+  n37 --> r43
+  r43 --> n74
+  r44{"AND<br/>DERIVE-JONES-RATIONAL-UPSILON<br/>+1 pinned source<br/>proved"}
   class r44 proved
+  n41 --> r44
   n13 --> r44
-  n16 --> r44
-  r44 --> n25
-  r45{"AND<br/>DERIVE-JONES-SEVEN-BRAID-<br/>EXCLUSION<br/>+2 pinned sources<br/>proved"}
+  r44 --> n53
+  r45{"AND<br/>DERIVE-JONES-REFLECTION-ZERO-<br/>EULER<br/>+1 pinned source<br/>proved"}
   class r45 proved
   n13 --> r45
   n16 --> r45
   r45 --> n26
-  r46{"AND<br/>DERIVE-JONES-SMALL-BRANCH-<br/>BRAID<br/>proved"}
+  r46{"AND<br/>DERIVE-JONES-SEVEN-BRAID-<br/>EXCLUSION<br/>+2 pinned sources<br/>proved"}
   class r46 proved
-  n38 --> r46
-  r46 --> n44
-  r47{"AND<br/>DERIVE-JONES-SPLIT-COMPONENT-<br/>RANKS<br/>+1 omitted proof premise<br/>proved"}
+  n13 --> r46
+  n16 --> r46
+  r46 --> n27
+  r47{"AND<br/>DERIVE-JONES-SMALL-BRANCH-<br/>BRAID<br/>proved"}
   class r47 proved
-  r47 --> n31
-  r48{"AND<br/>DERIVE-JONES-SPLIT-FIRST-<br/>DIFFERENTIAL<br/>+1 pinned source<br/>proved"}
+  n39 --> r47
+  r47 --> n45
+  r48{"AND<br/>DERIVE-JONES-SPLIT-COMPONENT-<br/>RANKS<br/>+1 omitted proof premise<br/>proved"}
   class r48 proved
-  r48 --> n0
-  r49{"AND<br/>DERIVE-JONES-STRONG-INVERSION-<br/>CRITERION<br/>+3 pinned sources<br/>proved"}
+  r48 --> n32
+  r49{"AND<br/>DERIVE-JONES-SPLIT-FIRST-<br/>DIFFERENTIAL<br/>+1 pinned source<br/>proved"}
   class r49 proved
-  r49 --> n13
-  r50{"AND<br/>DERIVE-JONES-TWIST-GENUS-COST<br/>+1 omitted proof premise<br/>proved"}
+  r49 --> n0
+  r50{"AND<br/>DERIVE-JONES-STRONG-INVERSION-<br/>CRITERION<br/>+3 pinned sources<br/>proved"}
   class r50 proved
-  n61 --> r50
-  n40 --> r50
-  n19 --> r50
-  n38 --> r50
-  r50 --> n65
-  r51{"AND<br/>DERIVE-JONES-TWIST-TOP-RANK<br/>+1 pinned source<br/>proved"}
+  r50 --> n13
+  r51{"AND<br/>DERIVE-JONES-TWIST-GENUS-COST<br/>+1 omitted proof premise<br/>proved"}
   class r51 proved
-  n52 --> r51
-  n7 --> r51
-  n40 --> r51
-  n38 --> r51
-  n13 --> r51
-  r51 --> n61
-  r52{"AND<br/>DERIVE-JONES-UNKNOT-BAND-<br/>SKEIN-TRANSFER<br/>+2 pinned sources<br/>proved"}
+  n61 --> r51
+  n41 --> r51
+  n19 --> r51
+  n39 --> r51
+  r51 --> n65
+  r52{"AND<br/>DERIVE-JONES-TWIST-TOP-RANK<br/>+1 pinned source<br/>proved"}
   class r52 proved
-  r52 --> n16
-  r53{"AND<br/>DERIVE-JONES-UNKNOTTING-TOP-<br/>RANK<br/>+2 pinned sources<br/>proved"}
+  n53 --> r52
+  n7 --> r52
+  n41 --> r52
+  n39 --> r52
+  n13 --> r52
+  r52 --> n61
+  r53{"AND<br/>DERIVE-JONES-UNKNOT-BAND-<br/>SKEIN-TRANSFER<br/>+2 pinned sources<br/>proved"}
   class r53 proved
-  n11 --> r53
-  r53 --> n21
-  r54{"AND<br/>DERIVE-JONES-WATSON-<br/>CANCELLATION-BOUNDS<br/>+2 pinned sources<br/>proved"}
+  r53 --> n16
+  r54{"AND<br/>DERIVE-JONES-UNKNOTTING-TOP-<br/>RANK<br/>+2 pinned sources<br/>proved"}
   class r54 proved
-  r54 --> n18
-  r55{"AND<br/>DERIVE-JONES-WATSON-COMPONENT-<br/>ALEXANDER<br/>proved"}
+  n11 --> r54
+  r54 --> n22
+  r55{"AND<br/>DERIVE-JONES-WATSON-<br/>CANCELLATION-BOUNDS<br/>+2 pinned sources<br/>proved"}
   class r55 proved
-  n38 --> r55
-  n29 --> r55
-  n31 --> r55
-  r55 --> n45
-  r56{"AND<br/>DERIVE-JONES-WATSON-<br/>CONCATENATION<br/>+1 pinned source<br/>proved"}
+  r55 --> n18
+  r56{"AND<br/>DERIVE-JONES-WATSON-COMPONENT-<br/>ALEXANDER<br/>proved"}
   class r56 proved
-  n17 --> r56
-  n18 --> r56
-  r56 --> n33
-  r57{"AND<br/>DERIVE-JONES-WATSON-FLOER-<br/>BOUND<br/>+1 pinned source<br/>proved"}
+  n39 --> r56
+  n30 --> r56
+  n32 --> r56
+  r56 --> n46
+  r57{"AND<br/>DERIVE-JONES-WATSON-<br/>CONCATENATION<br/>+1 pinned source<br/>proved"}
   class r57 proved
-  n3 --> r57
-  n38 --> r57
-  r57 --> n46
-  r58{"AND<br/>DERIVE-JONES-WATSON-HALF-RANK<br/>+1 omitted proof premise<br/>proved"}
+  n17 --> r57
+  n18 --> r57
+  r57 --> n34
+  r58{"AND<br/>DERIVE-JONES-WATSON-FLOER-<br/>BOUND<br/>+1 pinned source<br/>proved"}
   class r58 proved
-  n18 --> r58
-  r58 --> n37
-  r59{"AND<br/>DERIVE-JONES-WATSON-MODEL-<br/>COMPONENTS<br/>+1 pinned source<br/>proved"}
+  n3 --> r58
+  n39 --> r58
+  r58 --> n47
+  r59{"AND<br/>DERIVE-JONES-WATSON-HALF-RANK<br/>+1 omitted proof premise<br/>proved"}
   class r59 proved
-  n17 --> r59
-  r59 --> n29
-  r60{"AND<br/>DERIVE-JONES-WATSON-MODEL-<br/>EXCLUSION<br/>+1 pinned source<br/>proved"}
+  n18 --> r59
+  r59 --> n38
+  r60{"AND<br/>DERIVE-JONES-WATSON-MODEL-<br/>COMPONENTS<br/>+1 pinned source<br/>proved"}
   class r60 proved
-  n0 --> r60
-  n29 --> r60
-  n3 --> r60
-  n45 --> r60
-  n30 --> r60
-  r60 --> n56
-  r61{"AND<br/>DERIVE-JONES-WATSON-RANK-<br/>SIXTEEN<br/>proved"}
+  n17 --> r60
+  r60 --> n30
+  r61{"AND<br/>DERIVE-JONES-WATSON-MODEL-<br/>EXCLUSION<br/>+1 pinned source<br/>proved"}
   class r61 proved
-  n19 --> r61
-  n13 --> r61
-  n18 --> r61
-  r61 --> n34
-  r62{"AND<br/>DERIVE-JONES-WATSON-RANK-<br/>TWELVE<br/>+1 omitted proof premise<br/>proved"}
+  n0 --> r61
+  n30 --> r61
+  n3 --> r61
+  n46 --> r61
+  n31 --> r61
+  r61 --> n57
+  r62{"AND<br/>DERIVE-JONES-WATSON-RANK-<br/>SIXTEEN<br/>proved"}
   class r62 proved
-  n37 --> r62
-  n30 --> r62
+  n19 --> r62
+  n13 --> r62
   n18 --> r62
-  r62 --> n43
-  r63{"AND<br/>DERIVE-JONES-WATSON-RANK-<br/>TWENTY-FOUR<br/>proved"}
+  r62 --> n35
+  r63{"AND<br/>DERIVE-JONES-WATSON-RANK-<br/>TWELVE<br/>+1 omitted proof premise<br/>proved"}
   class r63 proved
-  n21 --> r63
-  n40 --> r63
-  n69 --> r63
-  n68 --> r63
-  n63 --> r63
+  n38 --> r63
+  n31 --> r63
   n18 --> r63
-  r63 --> n75
-  r64{"AND<br/>DERIVE-JONES-WATSON-SMALL-<br/>COMPONENTS<br/>+1 omitted proof premise<br/>proved"}
+  r63 --> n44
+  r64{"AND<br/>DERIVE-JONES-WATSON-RANK-<br/>TWENTY-FOUR<br/>proved"}
   class r64 proved
-  n31 --> r64
-  n13 --> r64
+  n22 --> r64
+  n41 --> r64
+  n69 --> r64
+  n68 --> r64
+  n63 --> r64
   n18 --> r64
-  r64 --> n38
-  r65{"AND<br/>DERIVE-JONES-WATSON-TWO-<br/>UNKNOTS<br/>+2 pinned sources<br/>proved"}
+  r64 --> n75
+  r65{"AND<br/>DERIVE-JONES-WATSON-SMALL-<br/>COMPONENTS<br/>+1 omitted proof premise<br/>proved"}
   class r65 proved
-  n46 --> r65
-  n45 --> r65
-  n2 --> r65
-  r65 --> n57
-  r66{"AND<br/>DERIVE-JONES-WATSON-TWO-<br/>UNKNOTS-THROUGH-TWENTY<br/>+1 omitted proof premise<br/>proved"}
+  n32 --> r65
+  n13 --> r65
+  n18 --> r65
+  r65 --> n39
+  r66{"AND<br/>DERIVE-JONES-WATSON-TWO-<br/>UNKNOTS<br/>+2 pinned sources<br/>proved"}
   class r66 proved
-  n40 --> r66
-  n38 --> r66
-  n45 --> r66
-  n3 --> r66
+  n47 --> r66
+  n46 --> r66
   n2 --> r66
-  r66 --> n63
-  r67{"AND<br/>DERIVE-JONES-WRAPPING-DESCENT<br/>proved"}
+  r66 --> n58
+  r67{"AND<br/>DERIVE-JONES-WATSON-TWO-<br/>UNKNOTS-THROUGH-TWENTY<br/>+1 omitted proof premise<br/>proved"}
   class r67 proved
-  n32 --> r67
-  n34 --> r67
-  n16 --> r67
-  r67 --> n41
-  r68{"AND<br/>DERIVE-JONES-WRAPPING-TWO-<br/>SATELLITES<br/>+1 pinned source<br/>proved"}
+  n41 --> r67
+  n39 --> r67
+  n46 --> r67
+  n3 --> r67
+  n2 --> r67
+  r67 --> n63
+  r68{"AND<br/>DERIVE-JONES-WRAPPING-DESCENT<br/>proved"}
   class r68 proved
-  n32 --> r68
   n33 --> r68
-  n46 --> r68
-  n3 --> r68
-  r68 --> n58
-  r69{"AND<br/>DERIVE-JONES-Y2-NEIGHBOR-<br/>TORSION<br/>+1 pinned source<br/>proved"}
+  n35 --> r68
+  n16 --> r68
+  r68 --> n42
+  r69{"AND<br/>DERIVE-JONES-WRAPPING-TWO-<br/>SATELLITES<br/>+1 pinned source<br/>proved"}
   class r69 proved
-  n78 --> r69
+  n33 --> r69
   n34 --> r69
-  r69 --> n79
-  r70{"AND<br/>DERIVE-JONES-Y2-ORDINARY-LIFTS<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
+  n47 --> r69
+  n3 --> r69
+  r69 --> n59
+  r70{"AND<br/>DERIVE-JONES-Y2-NEIGHBOR-<br/>TORSION<br/>+1 pinned source<br/>proved"}
   class r70 proved
-  n74 --> r70
-  n36 --> r70
-  n0 --> r70
-  r70 --> n78
-  r71{"AND<br/>SOURCE-ROUTE-MRC-A6-AFFINE-<br/>EXAMPLES<br/>+2 omitted proof premises<br/>proved"}
+  n78 --> r70
+  n35 --> r70
+  r70 --> n79
+  r71{"AND<br/>DERIVE-JONES-Y2-ORDINARY-LIFTS<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r71 proved
-  r71 --> n47
-  r72{"AND<br/>SOURCE-ROUTE-MRC-A6-COVER-<br/>TOPOLOGY<br/>+3 omitted proof premises<br/>proved"}
+  n74 --> r71
+  n37 --> r71
+  n0 --> r71
+  r71 --> n78
+  r72{"AND<br/>SOURCE-ROUTE-MRC-A6-AFFINE-<br/>EXAMPLES<br/>+2 omitted proof premises<br/>proved"}
   class r72 proved
-  r72 --> n50
-  r73{"AND<br/>SOURCE-ROUTE-MRC-A6-RANK-<br/>THREE-AUGMENTATIONS<br/>+3 omitted proof premises<br/>proved"}
+  r72 --> n48
+  r73{"AND<br/>SOURCE-ROUTE-MRC-A6-COVER-<br/>TOPOLOGY<br/>+3 omitted proof premises<br/>proved"}
   class r73 proved
-  r73 --> n67
-  r74{"AND<br/>SOURCE-ROUTE-MRC-A7-BINARY-<br/>EXAMPLES<br/>+2 omitted proof premises<br/>proved"}
+  r73 --> n51
+  r74{"AND<br/>SOURCE-ROUTE-MRC-A6-RANK-<br/>THREE-AUGMENTATIONS<br/>+3 omitted proof premises<br/>proved"}
   class r74 proved
-  r74 --> n48
-  r75{"AND<br/>SOURCE-ROUTE-MRC-A8-SIMPLE-<br/>QUOTIENTS<br/>+3 omitted proof premises<br/>proved"}
+  r74 --> n67
+  r75{"AND<br/>SOURCE-ROUTE-MRC-A7-BINARY-<br/>EXAMPLES<br/>+2 omitted proof premises<br/>proved"}
   class r75 proved
   r75 --> n49
-  r76{"AND<br/>SOURCE-ROUTE-MRC-ALL-<br/>PARAMETER-HYPERBOLIC-DOUBLE-<br/>COVERS<br/>+12 omitted proof premises<br/>proved"}
+  r76{"AND<br/>SOURCE-ROUTE-MRC-A8-SIMPLE-<br/>QUOTIENTS<br/>+3 omitted proof premises<br/>proved"}
   class r76 proved
-  r76 --> n71
-  r77{"AND<br/>SOURCE-ROUTE-MRC-ALT-PRIME-<br/>FAMILIES<br/>+9 omitted proof premises<br/>proved"}
+  r76 --> n50
+  r77{"AND<br/>SOURCE-ROUTE-MRC-ALL-<br/>PARAMETER-HYPERBOLIC-DOUBLE-<br/>COVERS<br/>+12 omitted proof premises<br/>proved"}
   class r77 proved
-  r77 --> n66
-  r78{"AND<br/>ALL-COVERS-ALTERNATIVE-<br/>COFINITE-PRINCIPAL<br/>+3 omitted proof premises<br/>proved"}
+  r77 --> n71
+  r78{"AND<br/>SOURCE-ROUTE-MRC-ALT-PRIME-<br/>FAMILIES<br/>+9 omitted proof premises<br/>proved"}
   class r78 proved
-  r78 --> n76
-  r79{"AND<br/>SOURCE-ROUTE-MRC-COFINITE-<br/>PRIME-FAMILY-NONGRAPH<br/>+10 omitted proof premises<br/>proved"}
+  r78 --> n66
+  r79{"AND<br/>ALL-COVERS-ALTERNATIVE-<br/>COFINITE-PRINCIPAL<br/>+3 omitted proof premises<br/>proved"}
   class r79 proved
   r79 --> n76
-  r80{"AND<br/>DERIVE-MRC-COHOMOLOGY-<br/>IRREDUCIBLE-FACTOR-REDUCTION<br/>+1 pinned source<br/>+5 omitted proof premises<br/>proved"}
+  r80{"AND<br/>SOURCE-ROUTE-MRC-COFINITE-<br/>PRIME-FAMILY-NONGRAPH<br/>+10 omitted proof premises<br/>proved"}
   class r80 proved
-  r80 --> n59
+  r80 --> n76
   classDef proved fill:#e6f4ea,stroke:#2e7d32
   classDef conditional fill:#fff8e1,stroke:#a66b00
   classDef open fill:#fff4e5,stroke:#bf6a00
@@ -9242,7 +9245,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 81 routes (883 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 81 routes (885 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

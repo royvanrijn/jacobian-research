@@ -49,12 +49,12 @@ so would have the entire model fold by the
 [central kernel calculation](FOUR_BRAID_UNKNOTTING_ONE.md#from-the-two-skein-values-to-the-folded-smoothing).
 This gives membership by [(V3)](FOUR_BRAID_UNKNOTTING_ONE.md#lifting-matrix-relations).
 
-There is a sharp limitation to the proposed finite tests. For this
-same nonmember **every finite list of finite-field values and first
-derivatives admits one common word**. The
-[simultaneous finite image argument](FOUR_BRAID_FINITE_IMAGES.md)
-proves this also for the two signs with arbitrary diagonal powers
-after matching the fold. The word can depend on the list.
+Despite this obstruction, **every finite list of finite commutative
+quotients admits one common folding-kernel word** for the difference
+above. The [first-order witnesses](FOUR_BRAID_FINITE_IMAGES.md)
+supply the starting congruences for the
+[proof at all finite quotients](FOUR_BRAID_CONGRUENCE.md).
+The word can depend on the list.
 
 ## Comparing the fold at even orders
 
