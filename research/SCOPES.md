@@ -72416,6 +72416,8 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** The four-prime second pairing encodes all countable binary matrices throughout the height construction. Selecting between each base and its −7 twist also gives every countable graph on one sequence for a positive lower proportion by height. Only the normalized central valuations use a general BSD input. A zero bit allows a zero central value.
 
+**Authored scope assessment:** A positive lower proportion of curves by height realize every countable graph on subsequences of one prime sequence. Each pair twist has rank zero and Sha[2∞] trivial on edges or (ℤ/2)² on nonedges. Differences of first pairings are uniform on a prescribed row. Two candidate bases suffice for finite graphs by induced Ramsey, and four suffice for countable graphs by Milliken’s tree theorem. The prescribed base and row problems at 431 remain separate.
+
 **Authored scope assessment:** For every finite real polynomial certificate in Wang v2 Proposition 7.1, the integrated cost on a concentric copy of scale t is 42t^9. The loss on E star is at least 6π/715, and at least (6π/715)(12/17)^(9/2) survives removing all dominant shapes and their reflections. These are method bounds. Internal written argument using six-slot symmetry and an explicit spherical integral. No optimality claim, independent review or formal verification.
 
 **Authored scope assessment:** Every concentric chamber deletion of width u in [0,1] leaves a genuine joint sixth moment on all real shifts. With Wang v2 symmetry, trace, support and projection tests (P2)–(P3), a filtered positive representation allows the larger deficit 557223601558/27572864474169. Even all nonnegative sextics together with these tests cannot force 42. Whether they can improve on the polynomial ceiling 42−6π/715 remains open. Internal written proof with exact polynomial integration and a rational quadrature check. No zeta upper bound, independent replay, formal verification or external review.
@@ -117711,6 +117713,62 @@ Tracked obligations from the catalogue:
 **Conditional assumptions:** OpenAI strong elliptic BSD, 25 December 2026, Theorem 1.1.
 
 **Verification limits:** Uses Theorem 1.1 at rank zero and rank equality for vanishing. Sutherland reports eight successful StrongBSD checks with two author patches. No local formal replay or formal verification of this application.
+
+### ARITH-HECKE-TWO-DIFFERENCE-ROW
+
+[Simultaneous differences of first Cassels–Tate pairings on a prime row](arithmetic/HECKE_TWO_HEIGHT.md)
+
+**Exact scope:** For each height output E choose s+1 distinct labels from 1 and signed good three-cycle primes ℓ* ≡ 1 mod 8 with ℓ>5. Use 1 as reference if present. Among good transpositions congruent to 1 modulo 840, the supports and m old vertices, a specified row with r nonedges and any prescribed differences from the reference at those nonedges has relative natural density 2^(−m−sr). The old vertices are distinct good transpositions ≡ 1 mod 8 outside 3,5,7.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Singleton lifts share a module in each column. Separate ramification of the old classes and inertia at each comparison prime give all diagonal translations at fixed incidence and residues. This does not compute absolute first-bit frequencies.
+
+### ARITH-HECKE-TWO-HEIGHT-FINITE
+
+[Every finite graph on rank-zero two-prime twists with two candidate bases](arithmetic/HECKE_TWO_HEIGHT.md)
+
+**Exact scope:** For each height output E one of E and E^(−7) works for every finite ordered graph, in fact one base from any two distinct labels of Section 1. One increasing sequence of good transpositions ≡ 1 mod 840 contains all finite patterns arbitrarily far out. Each pair twist has rank zero and Sha[2∞] trivial on edges or (ℤ/2)² on nonedges. The liminf of the successful count divided by X^(5/6) is at least C_F/(2·105⁵).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Colour the host edges by the unique nonzero first bit on the complementary prime graph. Induced copies preserve both pair types. Unbounded winning block sizes fix the base once, and cross-block pairs have zero two-Selmer.
+
+### ARITH-HECKE-TWO-FOUR-BASES
+
+[Four candidate bases suffice for every countable graph on prime pairs](arithmetic/HECKE_TWO_HEIGHT.md)
+
+**Exact scope:** For each height output E, among any four distinct labels of Section 1 at least one base has a single increasing prime sequence realizing every countable graph by subsequences with (1) on every pair. At most three labels in that set fail countable universality.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Three comparison columns implement the two branch-dependent changes of bit. A homogeneous strong subtree fixes the two reference bits before choosing the base. Passing numbers then realize all graphs in increasing prime order.
+
+### ARITH-HECKE-TWO-HEIGHT-COUNTABLE
+
+[Every countable graph on rank-zero two-prime twists by height](arithmetic/HECKE_TWO_HEIGHT.md)
+
+**Exact scope:** A positive lower proportion of rational elliptic curves G by naive height have one increasing sequence of good transposition primes ≡ 1 mod 840, each 1 modulo all earlier primes. Every countable simple graph occurs on a subsequence. Every pair twist G^(pq) has rank zero and Sha[2∞] trivial on edges or (ℤ/2)² on nonedges. The liminf count over X^(5/6) is at least C_F′/(2·345⁵) for the refined input family.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The additional congruences precede the strict Selmer average. Choose one of the base twists by 1, −7, 17, −23 and recover the choice by reduction. The construction uses neither BSD nor the short character sum conjecture and leaves the fixed-431 questions open.
 
 ### ARITH-HECKE-GREENBERG-TWO
 

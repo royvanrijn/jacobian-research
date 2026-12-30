@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 24538 claim/source nodes, 19357 implication rules and 154 documented equivalence components. conditional: 269; falsified: 52; open: 1000; proved: 23217.
+The graph contains 24544 claim/source nodes, 19361 implication rules and 154 documented equivalence components. conditional: 269; falsified: 52; open: 1000; proved: 23223.
 
 The complete endpoint inventory contains 1206 records. Curated topic obligation lists omit 159 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -9938,6 +9938,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** The four-prime second pairing encodes all countable binary matrices throughout the height construction. Selecting between each base and its −7 twist also gives every countable graph on one sequence for a positive lower proportion by height. Only the normalized central valuations use a general BSD input. A zero bit allows a zero central value.
 
+**Authored scope assessment:** A positive lower proportion of curves by height realize every countable graph on subsequences of one prime sequence. Each pair twist has rank zero and Sha[2∞] trivial on edges or (ℤ/2)² on nonedges. Differences of first pairings are uniform on a prescribed row. Two candidate bases suffice for finite graphs by induced Ramsey, and four suffice for countable graphs by Milliken’s tree theorem. The prescribed base and row problems at 431 remain separate.
+
 **Authored scope assessment:** For every finite real polynomial certificate in Wang v2 Proposition 7.1, the integrated cost on a concentric copy of scale t is 42t^9. The loss on E star is at least 6π/715, and at least (6π/715)(12/17)^(9/2) survives removing all dominant shapes and their reflections. These are method bounds. Internal written argument using six-slot symmetry and an explicit spherical integral. No optimality claim, independent review or formal verification.
 
 **Authored scope assessment:** Every concentric chamber deletion of width u in [0,1] leaves a genuine joint sixth moment on all real shifts. With Wang v2 symmetry, trace, support and projection tests (P2)–(P3), a filtered positive representation allows the larger deficit 557223601558/27572864474169. Even all nonnegative sextics together with these tests cannot force 42. Whether they can improve on the polynomial ceiling 42−6π/715 remains open. Internal written proof with exact polynomial integration and a rational quadrature check. No zeta upper bound, independent replay, formal verification or external review.
@@ -13175,6 +13177,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-FOUR-OPPOSITE-BASES](arithmetic/HECKE_FOUR_HEIGHT.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-FOUR-HEIGHT-GRAPHS](arithmetic/HECKE_FOUR_HEIGHT.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-FOUR-HEIGHT-VALUES](arithmetic/HECKE_FOUR_HEIGHT.md) | conditional | partial | OpenAI strong elliptic BSD, 25 December 2026, Theorem 1.1 (open) |
+| [ARITH-HECKE-TWO-DIFFERENCE-ROW](arithmetic/HECKE_TWO_HEIGHT.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-TWO-HEIGHT-FINITE](arithmetic/HECKE_TWO_HEIGHT.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-TWO-FOUR-BASES](arithmetic/HECKE_TWO_HEIGHT.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-TWO-HEIGHT-COUNTABLE](arithmetic/HECKE_TWO_HEIGHT.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-GREENBERG-TWO](arithmetic/HECKE_RADO_FAMILY.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-GREENBERG-TWO-DESCENT](arithmetic/HECKE_RADO_FAMILY.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-GREENBERG-FIRST-LAYER](arithmetic/HECKE_GREENBERG_HEIGHT.md) | proved | partial | none in declared routes |
@@ -14954,7 +14960,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (9244 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (9250 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

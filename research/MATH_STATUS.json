@@ -171882,6 +171882,117 @@
           ]
         },
         {
+          "id": "ARITH-HECKE-TWO-DIFFERENCE-ROW",
+          "title": "Simultaneous differences of first Cassels–Tate pairings on a prime row",
+          "state": "proved",
+          "scope": "For each height output E choose s+1 distinct labels from 1 and signed good three-cycle primes ℓ* ≡ 1 mod 8 with ℓ>5. Use 1 as reference if present. Among good transpositions congruent to 1 modulo 840, the supports and m old vertices, a specified row with r nonedges and any prescribed differences from the reference at those nonedges has relative natural density 2^(−m−sr). The old vertices are distinct good transpositions ≡ 1 mod 8 outside 3,5,7.",
+          "canonical_source": "arithmetic/HECKE_TWO_HEIGHT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Singleton lifts share a module in each column. Separate ramification of the old classes and inertia at each comparison prime give all diagonal translations at fixed incidence and residues. This does not compute absolute first-bit frequencies.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_TWO_HEIGHT.md",
+              "sha256": "7202d77d234f2ab1f83c280c6d38377ad65e5b8a7364bc461ac66f7ca3c9c70c",
+              "locator": "Sections 1–2, Lemma 2, the local criterion (3) and inertia commutators (4)"
+            },
+            {
+              "path": "arithmetic/HECKE_FOUR_HEIGHT.md",
+              "sha256": "91ffe1bc8505ad10fc4064b2bad379bc2d53bb86c10768f2d650e40d452aad06",
+              "locator": "Sections 1 and 4, local checks and the single-pair argument of Lemma 2"
+            },
+            {
+              "path": "arithmetic/HECKE_RADO_FAMILY.md",
+              "sha256": "5bfe3b4b6e50b62d67b328fb4dd389e0b81e190ead26847a43c77ffa0c3851eb",
+              "locator": "The exact graph criterion, joint evaluation and progression law"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-TWO-HEIGHT-FINITE",
+          "title": "Every finite graph on rank-zero two-prime twists with two candidate bases",
+          "state": "proved",
+          "scope": "For each height output E one of E and E^(−7) works for every finite ordered graph, in fact one base from any two distinct labels of Section 1. One increasing sequence of good transpositions ≡ 1 mod 840 contains all finite patterns arbitrarily far out. Each pair twist has rank zero and Sha[2∞] trivial on edges or (ℤ/2)² on nonedges. The liminf of the successful count divided by X^(5/6) is at least C_F/(2·105⁵).",
+          "canonical_source": "arithmetic/HECKE_TWO_HEIGHT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Colour the host edges by the unique nonzero first bit on the complementary prime graph. Induced copies preserve both pair types. Unbounded winning block sizes fix the base once, and cross-block pairs have zero two-Selmer.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_TWO_HEIGHT.md",
+              "sha256": "7202d77d234f2ab1f83c280c6d38377ad65e5b8a7364bc461ac66f7ca3c9c70c",
+              "locator": "Proposition 3, Section 1 after the graph formula and the first paragraph of Section 5"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-TWO-FOUR-BASES",
+          "title": "Four candidate bases suffice for every countable graph on prime pairs",
+          "state": "proved",
+          "scope": "For each height output E, among any four distinct labels of Section 1 at least one base has a single increasing prime sequence realizing every countable graph by subsequences with (1) on every pair. At most three labels in that set fail countable universality.",
+          "canonical_source": "arithmetic/HECKE_TWO_HEIGHT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Three comparison columns implement the two branch-dependent changes of bit. A homogeneous strong subtree fixes the two reference bits before choosing the base. Passing numbers then realize all graphs in increasing prime order.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_TWO_HEIGHT.md",
+              "sha256": "7202d77d234f2ab1f83c280c6d38377ad65e5b8a7364bc461ac66f7ca3c9c70c",
+              "locator": "Section 4, Proposition 4, equation (5), completion to three levels and the antichain, with the exact groups in Section 1"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-TWO-HEIGHT-COUNTABLE",
+          "title": "Every countable graph on rank-zero two-prime twists by height",
+          "state": "proved",
+          "scope": "A positive lower proportion of rational elliptic curves G by naive height have one increasing sequence of good transposition primes ≡ 1 mod 840, each 1 modulo all earlier primes. Every countable simple graph occurs on a subsequence. Every pair twist G^(pq) has rank zero and Sha[2∞] trivial on edges or (ℤ/2)² on nonedges. The liminf count over X^(5/6) is at least C_F′/(2·345⁵) for the refined input family.",
+          "canonical_source": "arithmetic/HECKE_TWO_HEIGHT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The additional congruences precede the strict Selmer average. Choose one of the base twists by 1, −7, 17, −23 and recover the choice by reduction. The construction uses neither BSD nor the short character sum conjecture and leaves the fixed-431 questions open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_TWO_HEIGHT.md",
+              "sha256": "7202d77d234f2ab1f83c280c6d38377ad65e5b8a7364bc461ac66f7ca3c9c70c",
+              "locator": "Theorem 1 and Section 5, extra good fibres at 17 and 23, local masses and injective height count"
+            },
+            {
+              "path": "arithmetic/HECKE_RADO_FAMILY.md",
+              "sha256": "5bfe3b4b6e50b62d67b328fb4dd389e0b81e190ead26847a43c77ffa0c3851eb",
+              "locator": "Positive lower density by height, strict Selmer average, switching at 3 and 5 and recovery"
+            }
+          ]
+        },
+        {
           "id": "ARITH-HECKE-GREENBERG-TWO",
           "title": "One finite layer detects zero μ and bounded λ for the classical two-primary Selmer group",
           "state": "proved",
@@ -194450,6 +194561,7 @@
         "With four transposition factors at 431 and an old nonedge a,b, the second stopping event and survival past it each have relative upper density at least 1/64 except possibly at one third vertex per first type. At least two of 73,181,193 work for 13,137. The individual spin formula gives density 1/4 at r=2 under the short character sum conjecture, including for 181. Unconditional infinitude there remains open.",
         "At 431, for the nonedge 13,137 and any other nonedge in P₁, one infinite sequence supports every finite second-pairing word with a shared varying prime. Two increasing sequences realize any countable binary matrix. A stop gives rank zero and two-primary group (ℤ/4)². Survival allows a zero coefficient. Near-uniform absolute frequencies hold along common subsequences on a selected sequence. The base −91 gives every countable graph on one sequence.",
         "The four-prime second pairing encodes all countable binary matrices throughout the height construction. Selecting between each base and its −7 twist also gives every countable graph on one sequence for a positive lower proportion by height. Only the normalized central valuations use a general BSD input. A zero bit allows a zero central value.",
+        "A positive lower proportion of curves by height realize every countable graph on subsequences of one prime sequence. Each pair twist has rank zero and Sha[2∞] trivial on edges or (ℤ/2)² on nonedges. Differences of first pairings are uniform on a prescribed row. Two candidate bases suffice for finite graphs by induced Ramsey, and four suffice for countable graphs by Milliken’s tree theorem. The prescribed base and row problems at 431 remain separate.",
         "For every finite real polynomial certificate in Wang v2 Proposition 7.1, the integrated cost on a concentric copy of scale t is 42t^9. The loss on E star is at least 6π/715, and at least (6π/715)(12/17)^(9/2) survives removing all dominant shapes and their reflections. These are method bounds. Internal written argument using six-slot symmetry and an explicit spherical integral. No optimality claim, independent review or formal verification.",
         "Every concentric chamber deletion of width u in [0,1] leaves a genuine joint sixth moment on all real shifts. With Wang v2 symmetry, trace, support and projection tests (P2)–(P3), a filtered positive representation allows the larger deficit 557223601558/27572864474169. Even all nonnegative sextics together with these tests cannot force 42. Whether they can improve on the polynomial ceiling 42−6π/715 remains open. Internal written proof with exact polynomial integration and a rational quadrature check. No zeta upper bound, independent replay, formal verification or external review.",
         "For the 431 twists with four transpositions and sole edge pq, the eighth law is conditional on short character sums and takes the q limit before the p limit. The common box and the full geometric law remain open. The unconditional common-box eighth laws use either one split place supplying both marks or a plane at two with a transposition edge and two three-cycles. With the plane at two and only eligible three-cycles, uniform subsets of a single interval give the full geometric law and rank-zero proportion tending to one when both the selected and omitted counts grow."
@@ -548015,6 +548127,42 @@
         "evidence_type": "external_theorem"
       },
       {
+        "id": "EXT-HECKE-INDUCED-RAMSEY",
+        "title": "Monochromatic induced copies of a finite graph",
+        "scope": "Fox–Sudakov, arXiv:0706.4112v3, Corollary 1.5. For any finite graph of chromatic number at least two, taking its order as a degeneracy bound gives a finite host whose every two-edge-colouring contains a monochromatic induced copy of the graph.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_TWO_HEIGHT.md",
+            "sha256": "7202d77d234f2ab1f83c280c6d38377ad65e5b8a7364bc461ac66f7ca3c9c70c",
+            "locator": "Section 3, Corollary 1.5 applied to the complement of the ordered universal target"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HECKE-MILLIKEN-THREE",
+        "title": "Milliken’s tree theorem for three levels of the binary tree",
+        "scope": "Anglès d’Auriac et al., arXiv:2007.09739v2, Definition 2.20 and Theorem 2.26, proof in §4.1. Every four-colouring of height-three strong subtrees of the full binary tree, with unrestricted roots, is constant on all such subtrees of some infinite strong subtree.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_TWO_HEIGHT.md",
+            "sha256": "7202d77d234f2ab1f83c280c6d38377ad65e5b8a7364bc461ac66f7ca3c9c70c",
+            "locator": "Section 4, strong subtrees, the two entries of the colour and the application of Theorem 2.26"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
         "id": "EXT-HECKE-RADO-SEMISTABLE-MODULARITY",
         "title": "Modularity for semistable elliptic curves over Q",
         "scope": "Wiles, Theorem 0.4. Every semistable elliptic curve over Q is modular.",
@@ -861537,6 +861685,85 @@
         "assessment": "Use rank equality and finiteness, then apply (1.1) with empty regulator at rank zero."
       },
       {
+        "id": "RULE-ARITH-HECKE-TWO-DIFFERENCE-ROW",
+        "premises": [
+          "ARITH-HECKE-RADO-FAMILY-HEIGHT",
+          "ARITH-HECKE-RADO-FAMILY-TYPES",
+          "EXT-HECKE-RADO-UNCHANGED-PLACES",
+          "EXT-HECKE-SHA-TWIST-LINES",
+          "EXT-HECKE-ISOTROPIC-SWITCH",
+          "EXT-HECKE-CT-SUM-INTERSECTION",
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "EXT-HECKE-ELLIPTIC-ALTERNATION",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-TWO-DIFFERENCE-ROW",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_TWO_HEIGHT.md",
+          "sha256": "7202d77d234f2ab1f83c280c6d38377ad65e5b8a7364bc461ac66f7ca3c9c70c",
+          "locator": "Sections 1–2, Lemma 2, the local criterion (3) and inertia commutators (4)"
+        },
+        "assessment": "Singleton lifts share a module in each column. Separate ramification of the old classes and inertia at each comparison prime give all diagonal translations at fixed incidence and residues. This does not compute absolute first-bit frequencies."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-TWO-HEIGHT-FINITE",
+        "premises": [
+          "ARITH-HECKE-TWO-DIFFERENCE-ROW",
+          "EXT-HECKE-INDUCED-RAMSEY",
+          "ARITH-HECKE-RADO-FAMILY-HEIGHT",
+          "EXT-HECKE-ELLIPTIC-ALTERNATION",
+          "EXT-HECKE-FOUR-SELMER-RADICAL"
+        ],
+        "conclusion": "ARITH-HECKE-TWO-HEIGHT-FINITE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_TWO_HEIGHT.md",
+          "sha256": "7202d77d234f2ab1f83c280c6d38377ad65e5b8a7364bc461ac66f7ca3c9c70c",
+          "locator": "Proposition 3, Section 1 after the graph formula and the first paragraph of Section 5"
+        },
+        "assessment": "Colour the host edges by the unique nonzero first bit on the complementary prime graph. Induced copies preserve both pair types. Unbounded winning block sizes fix the base once, and cross-block pairs have zero two-Selmer."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-TWO-FOUR-BASES",
+        "premises": [
+          "ARITH-HECKE-TWO-DIFFERENCE-ROW",
+          "EXT-HECKE-MILLIKEN-THREE",
+          "EXT-HECKE-ELLIPTIC-ALTERNATION",
+          "EXT-HECKE-FOUR-SELMER-RADICAL"
+        ],
+        "conclusion": "ARITH-HECKE-TWO-FOUR-BASES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_TWO_HEIGHT.md",
+          "sha256": "7202d77d234f2ab1f83c280c6d38377ad65e5b8a7364bc461ac66f7ca3c9c70c",
+          "locator": "Section 4, Proposition 4, equation (5), completion to three levels and the antichain, with the exact groups in Section 1"
+        },
+        "assessment": "Three comparison columns implement the two branch-dependent changes of bit. A homogeneous strong subtree fixes the two reference bits before choosing the base. Passing numbers then realize all graphs in increasing prime order."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-TWO-HEIGHT-COUNTABLE",
+        "premises": [
+          "ARITH-HECKE-TWO-FOUR-BASES",
+          "ARITH-HECKE-RADO-FAMILY-HEIGHT",
+          "EXT-HECKE-RADO-PATERSON-CORESTRICTION",
+          "EXT-HECKE-RADO-LARGE-FAMILY-COUNT",
+          "EXT-ARITH-MAZUR-RUBIN-STRICT-RELAXED-TWO-SELMER-DIMENSION"
+        ],
+        "conclusion": "ARITH-HECKE-TWO-HEIGHT-COUNTABLE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_TWO_HEIGHT.md",
+          "sha256": "7202d77d234f2ab1f83c280c6d38377ad65e5b8a7364bc461ac66f7ca3c9c70c",
+          "locator": "Theorem 1 and Section 5, extra good fibres at 17 and 23, local masses and injective height count"
+        },
+        "assessment": "The additional congruences precede the strict Selmer average. Choose one of the base twists by 1, −7, 17, −23 and recover the choice by reduction. The construction uses neither BSD nor the short character sum conjecture and leaves the fixed-431 questions open."
+      },
+      {
         "id": "RULE-HECKE-RADO-FAMILY-HEIGHT-VIA-STRONG-BSD",
         "premises": [
           "ARITH-HECKE-RADO-FAMILY-HEIGHT",
@@ -920089,6 +920316,14 @@
                 "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
                 "COMB-THETA-GREEDY-PRIMES",
                 "COMB-THETA-FIXED-COLUMNS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_HEIGHT.md",
+              "locator": "Section 2, Theorem 3.1 after counting translations in the joint quotient",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-TWO-DIFFERENCE-ROW"
               ]
             }
           ],
@@ -978894,6 +979129,14 @@
               "nodes": [
                 "ARITH-HECKE-SPLIT-FOUR-EIGHTH"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_HEIGHT.md",
+              "locator": "Sections 1–2, Lemma 2.10 at good and multiplicative primes",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-TWO-DIFFERENCE-ROW"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1012306,6 +1012549,14 @@
               "nodes": [
                 "ARITH-HECKE-DYADIC-CANCELLATION"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_HEIGHT.md",
+              "locator": "Section 2, Theorem 4.5, Example 4.6, (8.2)–(8.4) and Theorem 8.4 for each column of (3)",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-TWO-DIFFERENCE-ROW"
+              ]
             }
           ]
         },
@@ -1020349,6 +1020600,14 @@
               "nodes": [
                 "ARITH-HECKE-GREENBERG-CLASSICAL-HEIGHT"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_HEIGHT.md",
+              "locator": "Section 5, Corollary 5.14 for the refined family with two further good fibres",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-TWO-HEIGHT-COUNTABLE"
+              ]
             }
           ]
         },
@@ -1020395,6 +1020654,14 @@
               "nodes": [
                 "ARITH-HECKE-GREENBERG-CLASSICAL-HEIGHT",
                 "ARITH-HECKE-GREENBERG-QUARTIC-PAIRS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_HEIGHT.md",
+              "locator": "Section 5, Proposition 3.16 and Theorem 3.17 for the count after two additional congruences",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-TWO-HEIGHT-COUNTABLE"
               ]
             }
           ]
@@ -1037298,9 +1037565,10 @@
         {
           "id": "REF-FOX-SUDAKOV-INDUCED-RAMSEY",
           "title": "Induced Ramsey-type theorems",
-          "citation": "Jacob Fox and Benny Sudakov, Advances in Mathematics 219 (2008), 1771–1800, Lemma 5.1.",
+          "citation": "Jacob Fox and Benny Sudakov, Advances in Mathematics 219 (2008), 1771–1800, Lemma 5.1. Also arXiv:0706.4112v3, Corollary 1.5.",
           "urls": [
-            "https://people.math.ethz.ch/~sudakovb/induced-ramsey.pdf#page=19"
+            "https://people.math.ethz.ch/~sudakovb/induced-ramsey.pdf#page=19",
+            "https://arxiv.org/pdf/0706.4112#page=7"
           ],
           "resource_type": "paper",
           "uses": [
@@ -1037311,10 +1037579,63 @@
               "nodes": [
                 "SRC-HECKE-FOUR-COLOUR-EMBEDDING"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_HEIGHT.md",
+              "locator": "Section 3, Corollary 1.5 supplying a finite induced Ramsey host for the complement",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-INDUCED-RAMSEY",
+                "ARITH-HECKE-TWO-HEIGHT-FINITE"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read Lemma 5.1 and the successive candidate set argument on pp. 1789–1790. Its target has two colours. The varying list sizes and three-colour estimates are proved here."
+          "verification_basis": "Read Lemma 5.1 and the successive candidate set argument on pp. 1789–1790. Its target has two colours. The varying list sizes and three-colour estimates are proved here. For the two-prime construction checked Corollary 1.5, Theorem 1.4 and the argument for Theorem 5.4 in §5 of arXiv v3, including the encoding of host nonedges."
+        },
+        {
+          "id": "REF-HECKE-MILLIKEN-COMPUTABILITY",
+          "title": "Milliken’s tree theorem and its applications: a computability-theoretic perspective",
+          "citation": "Paul-Elliot Anglès d’Auriac, Peter A. Cholak, Damir D. Dzhafarov, Benoît Monin and Ludovic Patey, arXiv:2007.09739v2, Definition 2.20, Theorems 2.26 and 4.6.",
+          "urls": [
+            "https://arxiv.org/pdf/2007.09739v2#page=27",
+            "https://arxiv.org/pdf/2007.09739v2#page=51"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_TWO_HEIGHT.md",
+              "locator": "Section 4, Theorem 2.26 for height three and four colours",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-MILLIKEN-THREE",
+                "ARITH-HECKE-TWO-FOUR-BASES"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the strong subtree definition, the leafless tree theorem and the prehomogeneity induction for the product form in §4.1. The colouring may be included in the oracle."
+        },
+        {
+          "id": "REF-HECKE-DOBRINEN-RADO",
+          "title": "Borel sets of Rado graphs and Ramsey’s theorem",
+          "citation": "Natasha Dobrinen, arXiv:1904.00266v5, §2.1, p. 8.",
+          "urls": [
+            "https://arxiv.org/pdf/1904.00266v5#page=8"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_TWO_HEIGHT.md",
+              "locator": "Section 4, the passing number convention for coding the complement",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-TWO-FOUR-BASES"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the discussion of antichains and passing numbers preceding Definition 2.6. The antichain and the arithmetic comparison are given directly in Section 4."
         },
         {
           "id": "REF-KIRSHNER-SAMORODNITSKY-SPHERES",
@@ -1379394,6 +1379715,78 @@
           "gaps": [],
           "explanation": "Enumerates the 32,768 binary quadratic tables in five variables and all pairs of translated tables. Checks the inertia and indicator identities, 106 private-coordinate tests, the four-way dependence and quadratic sign means through symplectic dimension six. Optional --theta checks the two marks and their product, including exact coefficients 120, 0 and 168. No prime sampling or proof of limits.",
           "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_TWO_HEIGHT.md",
+          "sha256": "7202d77d234f2ab1f83c280c6d38377ad65e5b8a7364bc461ac66f7ca3c9c70c",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-TWO-DIFFERENCE-ROW",
+            "ARITH-HECKE-TWO-HEIGHT-FINITE",
+            "ARITH-HECKE-TWO-FOUR-BASES",
+            "ARITH-HECKE-TWO-HEIGHT-COUNTABLE"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-RADO-FAMILY-HEIGHT",
+            "ARITH-HECKE-RADO-FAMILY-TYPES",
+            "EXT-HECKE-RADO-UNCHANGED-PLACES",
+            "EXT-HECKE-SHA-TWIST-LINES",
+            "EXT-HECKE-ISOTROPIC-SWITCH",
+            "EXT-HECKE-CT-SUM-INTERSECTION",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "EXT-HECKE-ELLIPTIC-ALTERNATION",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "EXT-HECKE-INDUCED-RAMSEY",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-HECKE-MILLIKEN-THREE",
+            "EXT-HECKE-RADO-PATERSON-CORESTRICTION",
+            "EXT-HECKE-RADO-LARGE-FAMILY-COUNT",
+            "EXT-ARITH-MAZUR-RUBIN-STRICT-RELAXED-TWO-SELMER-DIMENSION"
+          ],
+          "gaps": [],
+          "explanation": "Simultaneous first-pairing differences, induced Ramsey for two bases and a binary tree for four bases, with the two-prime height count.",
+          "statements": [
+            {
+              "locator": "Theorem 1 (Two primes by height).",
+              "kind": "theorem",
+              "line": 2,
+              "title": "Theorem 1 (Two primes by height).",
+              "nodes": [
+                "ARITH-HECKE-TWO-HEIGHT-COUNTABLE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma 2 (The difference row).",
+              "kind": "lemma",
+              "line": 90,
+              "title": "Lemma 2 (The difference row).",
+              "nodes": [
+                "ARITH-HECKE-TWO-DIFFERENCE-ROW"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition 3 (Induced Ramsey on the complement).",
+              "kind": "proposition",
+              "line": 226,
+              "title": "Proposition 3 (Induced Ramsey on the complement).",
+              "nodes": [
+                "ARITH-HECKE-TWO-HEIGHT-FINITE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition 4 (Two directions of branching).",
+              "kind": "proposition",
+              "line": 272,
+              "title": "Proposition 4 (Two directions of branching).",
+              "nodes": [
+                "ARITH-HECKE-TWO-FOUR-BASES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
         },
         {
           "path": "arithmetic/HECKE_TWO_MARKS.md",
