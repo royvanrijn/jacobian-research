@@ -1593,6 +1593,9 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | COMB-CODE-PAIRS-VALUES | proved | Nonadaptive readings required | Fixed lists decoding all length-m labelled binary linear codes from marked pair valuations with first independent columns and unknown dimension | exact: m(m+1)/2 |  |
 | COMB-BINARY-ELEVEN-LOWER | proved | Shortest length m(11,2) | Binary linear minimal codes of dimension 11, without a divisibility assumption | lower: 33 |  |
 | COMB-BINARY-ELEVEN-ODD | proved | Shortest length m(11,2) | Binary linear minimal codes of dimension 11, without a divisibility assumption | upper: 35 |  |
+| COMB-BINARY-ONE-COLUMN | proved | Shortest length m(k,2) | Binary minimal linear codes of integer dimension k≥64 | upper: 1 + ceil((2k−log₂ k+1)/log₂(4/3)) |  |
+| COMB-THETA-LOG-POOL | proved | Minimum universal pool size N(h) | One moving prime in the matching model at 431, integer dimension limit h≥64 | upper: 1 + ceil((2h−log₂ h+1)/log₂(4/3)) |  |
+| COMB-BINARY-TWO-WISE-DAVENPORT | proved | Two-wise Davenport constant D₂(C₂^r) | Elementary abelian 2-groups of integer rank r≥256, ordinary zero sums | lower: 1 + floor((2r+log₂ r−4)/log₂ 3) |  |
 | COMB-THETA-PARITY-FIELDS | proved | Governing field degree | Nonempty parity support T in the transposition graph at 431, product P_T and dyadic ramification indicator eta_T | exact: 24 |  |
 | COMB-THETA-PARITY-FIELDS | proved | Absolute governing field discriminant | Nonempty parity support T in the transposition graph at 431, product P_T and dyadic ramification indicator eta_T | exact: 2^(24 eta_T)(431 P_T)^12 |  |
 | COMB-THETA-UNIFORM-COUNTS | proved | Euclidean deviation of word counts from M/2^b | Eligible primes in (z,2z] with parameters M, m, S and z as in (4), any binary linear map | upper: 4 M d_m log(2z) (R_m(S)+log(2z))/sqrt(z) |  |

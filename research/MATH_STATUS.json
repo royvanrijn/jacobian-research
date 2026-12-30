@@ -196002,6 +196002,105 @@
           ]
         },
         {
+          "id": "COMB-BINARY-ONE-COLUMN",
+          "title": "One column gives a logarithmic saving for binary minimal codes",
+          "state": "proved",
+          "scope": "For each integer k≥64 there exists a binary minimal linear code of dimension k and length at most 1 + ceil((2k−log₂ k+1)/log₂(4/3)). A single column simultaneously repairs all disjoint pairs with probability tending exponentially to one for the indicated random initial matrix.",
+          "canonical_source": "combinatorics/BINARY_ONE_COLUMN.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "verification_note": "Prescribe one on every endpoint and extend linearly. Internal review checked the block relation count, character sum, tail and finite constants. The bound is existential. Priority is unverified.",
+          "sources": [
+            {
+              "path": "combinatorics/BINARY_ONE_COLUMN.md",
+              "sha256": "4690d3b38d5f6bf82af6cb5a0ab7ad07f7ec66ce6b56e77f7a6cb4906f99a913",
+              "locator": "Theorem (One additional column), (1) and the functional on endpoints"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Shortest length m(k,2)",
+              "domain": "Binary minimal linear codes of integer dimension k≥64",
+              "sense": "upper",
+              "expression": "1 + ceil((2k−log₂ k+1)/log₂(4/3))",
+              "units": "coordinates"
+            }
+          ]
+        },
+        {
+          "id": "COMB-THETA-LOG-POOL",
+          "title": "A logarithmic saving in the size of universal prime pools",
+          "state": "proved",
+          "scope": "For each integer h≥64 in the one-moving-prime matching model at 431, a universal pool of at most 1 + ceil((2h−log₂ h+1)/log₂(4/3)) fixed primes suffices with at most 2h factors per index.",
+          "canonical_source": "combinatorics/BINARY_ONE_COLUMN.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Apply the established minimum pool equality for h≥3. This uses the arithmetic inputs of the 431 construction. No nestedness, optimal factor limit or bound on prime sizes is asserted.",
+          "sources": [
+            {
+              "path": "combinatorics/BINARY_ONE_COLUMN.md",
+              "sha256": "4690d3b38d5f6bf82af6cb5a0ab7ad07f7ec66ce6b56e77f7a6cb4906f99a913",
+              "locator": "Corollary (Universal pools)"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Minimum universal pool size N(h)",
+              "domain": "One moving prime in the matching model at 431, integer dimension limit h≥64",
+              "sense": "upper",
+              "expression": "1 + ceil((2h−log₂ h+1)/log₂(4/3))",
+              "units": "fixed primes"
+            }
+          ]
+        },
+        {
+          "id": "COMB-BINARY-TWO-WISE-DAVENPORT",
+          "title": "A logarithmic term for the binary two-wise Davenport constant",
+          "state": "proved",
+          "scope": "For every integer r≥256, D₂(C₂^r) > (2r+log₂ r−4)/log₂ 3 for disjoint nonempty zero-sum subsequences of sequences in the elementary abelian group of order 2^r.",
+          "canonical_source": "combinatorics/BINARY_ONE_COLUMN.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "verification_note": "Invert (1) with integer rounding, pad the code to length r+k and take the columns of a parity check matrix. Internal review checked the rounding and the strict lower bound.",
+          "sources": [
+            {
+              "path": "combinatorics/BINARY_ONE_COLUMN.md",
+              "sha256": "4690d3b38d5f6bf82af6cb5a0ab7ad07f7ec66ce6b56e77f7a6cb4906f99a913",
+              "locator": "Corollary (Two-wise Davenport constant), (7) and proof"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Two-wise Davenport constant D₂(C₂^r)",
+              "domain": "Elementary abelian 2-groups of integer rank r≥256, ordinary zero sums",
+              "sense": "lower",
+              "expression": "1 + floor((2r+log₂ r−4)/log₂ 3)",
+              "units": "sequence terms"
+            }
+          ]
+        },
+        {
           "id": "COMB-THETA-PRIME-CODES",
           "title": "Distance and intersection thresholds for prime columns of the 431 graph",
           "state": "proved",
@@ -198608,6 +198707,7 @@
         "On consecutive primes of a fixed eligible class, at least 1+t(k−1) blocks recur for a fixed k-word reading. Realizing every list is open for fixed multipliers at arbitrary lengths. A pool chosen for a finite horizon achieves the optimal window at full dimension.",
         "At each length one span and finitely many signed prime sums suffice for consecutive lists. Their cancellation and the sharp small-span estimate are separate open routes. Even cancellation with any fixed cap on active characters is insufficient for arbitrary labels.",
         "In the one-moving-prime matching model the optimal pool size is m(h,2) for h>=3 and the optimal number of prime factors per index is 2 ceil(3h/4) for h>=2. Both hold together in dimensions four through eight. At nine and ten the optimal limit costs one extra prime, or the smallest pool costs two extra factors. A constant count requires 16 primes at six and 27 or 28 at nine.",
+        "For k≥64 one additional column gives m(k,2) ≤ 1 + ceil((2k−log₂ k+1)/log₂(4/3)). The same bound holds for universal pools chosen separately in each dimension. For r≥256 the two-wise Davenport constant of C₂^r exceeds (2r+log₂ r−4)/log₂ 3. No change to the limiting rate or the dimension-eleven question.",
         "Dimension ten needs 29 fixed primes. They can all be retained indefinitely in a family of asymptotic lower rate log2(4/3)/2. This rate concerns length and gives no bound on prime sizes or search time.",
         "Several moving primes give all minors of a uniform binary matrix. A common cutoff allows prescribed edges among the moving vertices for fixed sizes and progressions. A zero moving block gives twice each square corank as a two-Selmer dimension.",
         "Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.",
@@ -570471,6 +570571,24 @@
         "evidence_type": "external_theorem"
       },
       {
+        "id": "COMB-BINARY-BAD-PAIR-INDEPENDENCE",
+        "title": "Independence of endpoints of disjoint message pairs",
+        "scope": "For k≥64 and n=ceil((2k−log₂ k+1)/log₂(4/3)), a uniform binary k by n matrix has rank k and linearly independent endpoint occurrences over all unordered disjoint pairs of distinct nonzero messages with positive probability and with failure probability at most (6), exponentially small in k. The pair count divided by its mean tends to one in probability.",
+        "topic": "combinatorics",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/BINARY_ONE_COLUMN.md",
+            "sha256": "4690d3b38d5f6bf82af6cb5a0ab7ad07f7ec66ce6b56e77f7a6cb4906f99a913",
+            "locator": "Counting dependent families and Summing the probabilities, (2)–(6) and variance estimate"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
         "id": "COMB-BINARY-MINIMAL-SPANS",
         "title": "The two spans of a nonzero word in a minimal binary code",
         "scope": "In a rank-k generator matrix of a minimal binary code, for each nonzero word the columns on its support span the entire space and the columns off its support span a hyperplane. Each nonzero weight lies between k and n−k+1.",
@@ -879057,6 +879175,52 @@
         "assessment": "Enumerate all hyperplanes and replacement columns by linear conditions. The extreme weights force equations on the new row. All 97978 candidates remaining after these equations violate the weight bounds."
       },
       {
+        "id": "RULE-COMB-BINARY-ONE-COLUMN",
+        "premises": [
+          "COMB-BINARY-BAD-PAIR-INDEPENDENCE"
+        ],
+        "conclusion": "COMB-BINARY-ONE-COLUMN",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/BINARY_ONE_COLUMN.md",
+          "sha256": "4690d3b38d5f6bf82af6cb5a0ab7ad07f7ec66ce6b56e77f7a6cb4906f99a913",
+          "locator": "Theorem (One additional column), (1) and the functional on endpoints"
+        },
+        "assessment": "Prescribe one on every endpoint and extend linearly. Internal review checked the block relation count, character sum, tail and finite constants. The bound is existential. Priority is unverified."
+      },
+      {
+        "id": "RULE-COMB-THETA-LOG-POOL",
+        "premises": [
+          "COMB-BINARY-ONE-COLUMN",
+          "COMB-THETA-MINIMUM-POOL"
+        ],
+        "conclusion": "COMB-THETA-LOG-POOL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/BINARY_ONE_COLUMN.md",
+          "sha256": "4690d3b38d5f6bf82af6cb5a0ab7ad07f7ec66ce6b56e77f7a6cb4906f99a913",
+          "locator": "Corollary (Universal pools)"
+        },
+        "assessment": "Apply the established minimum pool equality for h≥3. This uses the arithmetic inputs of the 431 construction. No nestedness, optimal factor limit or bound on prime sizes is asserted."
+      },
+      {
+        "id": "RULE-COMB-BINARY-TWO-WISE-DAVENPORT",
+        "premises": [
+          "COMB-BINARY-ONE-COLUMN"
+        ],
+        "conclusion": "COMB-BINARY-TWO-WISE-DAVENPORT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/BINARY_ONE_COLUMN.md",
+          "sha256": "4690d3b38d5f6bf82af6cb5a0ab7ad07f7ec66ce6b56e77f7a6cb4906f99a913",
+          "locator": "Corollary (Two-wise Davenport constant), (7) and proof"
+        },
+        "assessment": "Invert (1) with integer rounding, pad the code to length r+k and take the columns of a parity check matrix. Internal review checked the rounding and the strict lower bound."
+      },
+      {
         "id": "RULE-COMB-THETA-PRIME-CODES",
         "premises": [
           "COMB-THETA-UNIFORM-COUNTS",
@@ -1009115,6 +1009279,14 @@
               "nodes": [
                 "COMB-THETA-PRIME-CODES"
               ]
+            },
+            {
+              "path": "combinatorics/BINARY_ONE_COLUMN.md",
+              "locator": "Theorem 2.11 on page 5, binary length comparison",
+              "role": "context",
+              "nodes": [
+                "COMB-BINARY-ONE-COLUMN"
+              ]
             }
           ]
         },
@@ -1033237,6 +1033409,112 @@
               ]
             }
           ]
+        },
+        {
+          "id": "REF-COMB-SAGLAM-LINEAR-GV",
+          "title": "Linear codes exceeding the Gilbert–Varshamov bound",
+          "citation": "Mert Saglam, arXiv:2612.08065v1, Section 2 and Remark 3.2, pp. 2–3 and 5.",
+          "identifiers": {
+            "arxiv": "2612.08065"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2612.08065#page=2"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "For binary low-weight vectors in a parity check kernel, absence of odd circuits allows one more check. Remark 3.2 also treats independence.",
+          "uses": [
+            {
+              "path": "combinatorics/BINARY_ONE_COLUMN.md",
+              "locator": "Section 2 and Remark 3.2, pp. 2–3 and 5",
+              "role": "context",
+              "nodes": [
+                "COMB-BINARY-BAD-PAIR-INDEPENDENCE",
+                "COMB-BINARY-ONE-COLUMN"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-YUAN-ZHU-LINEAR-GV",
+          "title": "A Θ(n)-Multiplicative Improvement of the Gilbert-Varshamov Bound for Linear and Quantum Codes",
+          "citation": "Chen Yuan and Ruiqi Zhu, arXiv:2611.16447v1, Theorem 3.1 and Lemmas 3.6–3.8, pp. 7–9.",
+          "identifiers": {
+            "arxiv": "2611.16447"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2611.16447#page=8"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "For fixed q and 0<δ<1−1/q the proof counts minimal dependent sets of projective messages with low-weight images, then avoids all such messages by a hyperplane.",
+          "uses": [
+            {
+              "path": "combinatorics/BINARY_ONE_COLUMN.md",
+              "locator": "Theorem 3.1 and Lemmas 3.6–3.8, pp. 7–9",
+              "role": "context",
+              "nodes": [
+                "COMB-BINARY-BAD-PAIR-INDEPENDENCE",
+                "COMB-BINARY-ONE-COLUMN"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-PLAGNE-SCHMID-DAVENPORT",
+          "title": "An application of coding theory to estimating Davenport constants",
+          "citation": "Alain Plagne and Wolfgang A. Schmid, arXiv:1007.0259v1, Proposition 7 and proof, pp. 7–8.",
+          "identifiers": {
+            "arxiv": "1007.0259"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1007.0259#page=7"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "For fixed j the count of j disjoint nonempty supports yields the leading lower bound jr/log₂(j+1) for the j-wise constant of C₂^r. The comparison uses j=2.",
+          "uses": [
+            {
+              "path": "combinatorics/BINARY_ONE_COLUMN.md",
+              "locator": "Proposition 7 and proof, pp. 7–8",
+              "role": "context",
+              "nodes": [
+                "COMB-BINARY-TWO-WISE-DAVENPORT"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-BORELLO-SCHMID-SCOTTI",
+          "title": "The geometry of intersecting codes and applications to additive combinatorics and factorization theory",
+          "citation": "Martino Borello, Wolfgang Schmid and Martin Scotti, arXiv:2406.04034v1, Remark 5.11 and Theorem 5.12, pp. 22–23.",
+          "identifiers": {
+            "arxiv": "2406.04034"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2406.04034#page=22"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "For p=2 and h=1 the correspondence concerns the ordinary two-wise constant and binary intersecting codes. The required direction follows directly from a parity check matrix.",
+          "uses": [
+            {
+              "path": "combinatorics/BINARY_ONE_COLUMN.md",
+              "locator": "Remark 5.11 and Theorem 5.12, pp. 22–23",
+              "role": "context",
+              "nodes": [
+                "COMB-BINARY-TWO-WISE-DAVENPORT"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1045759,6 +1046037,43 @@
               "path": "arithmetic/sources/wang-sixth-moment-2612.15262v2.pdf",
               "sha256": "58fe379ad52de3510a4e268ac25e2f49dd63951e87dea436b7f9157d345bc06d",
               "locator": "Sections 2.1, 2.3 and 4–7, especially Lemma 4.1 and Proposition 7.1, Appendix A.7"
+            }
+          ]
+        },
+        {
+          "id": "REVIEW-COMB-BINARY-ONE-COLUMN",
+          "title": "Eliminating short vectors and repairing disjoint pairs",
+          "nodes": [
+            "COMB-BINARY-BAD-PAIR-INDEPENDENCE",
+            "COMB-BINARY-ONE-COLUMN"
+          ],
+          "relation": "classical_method",
+          "application": "Use simultaneous linear prescriptions on a random set of messages. For disjoint pairs a minimal family of whole pairs has at most two independent relations, each meeting every pair.",
+          "novelty_limit": "The simultaneous prescription and minimal dependency strategy have precedents for minimum distance. The comparison establishes a saving over the stated binary bound only.",
+          "remaining_obligation": "Priority for the disjoint-pair estimate has not been established.",
+          "inspection_scope": "Checked the parity check argument, projective dependencies, generator restriction and binary bound against the proof of (1)–(6).",
+          "references": [
+            {
+              "paper_id": "REF-COMB-SAGLAM-LINEAR-GV",
+              "locator": "Section 2 and Remark 3.2, pp. 2–3 and 5",
+              "statement": "For binary low-weight vectors in a parity check kernel, absence of odd circuits allows one more check. Remark 3.2 also treats independence."
+            },
+            {
+              "paper_id": "REF-COMB-YUAN-ZHU-LINEAR-GV",
+              "locator": "Theorem 3.1 and Lemmas 3.6–3.8, pp. 7–9",
+              "statement": "For fixed q and 0<δ<1−1/q the proof counts minimal dependent sets of projective messages with low-weight images, then avoids all such messages by a hyperplane."
+            },
+            {
+              "paper_id": "REF-COMB-STRONG-BLOCKING-EXPANDERS",
+              "locator": "Theorem 2.11, p. 5",
+              "statement": "The binary strong blocking set bound is (2k−1)/log₂(4/3)."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "combinatorics/BINARY_ONE_COLUMN.md",
+              "sha256": "4690d3b38d5f6bf82af6cb5a0ab7ad07f7ec66ce6b56e77f7a6cb4906f99a913",
+              "locator": "Theorem (One additional column), counting and summation in (1)–(6)"
             }
           ]
         }
@@ -1416214,6 +1416529,56 @@
           "statements": [],
           "role": "evidence",
           "explanation": "Generate the first 11 by 64 rectangle of the 431 graph and check each message and pair."
+        },
+        {
+          "path": "combinatorics/BINARY_ONE_COLUMN.md",
+          "sha256": "4690d3b38d5f6bf82af6cb5a0ab7ad07f7ec66ce6b56e77f7a6cb4906f99a913",
+          "claims": [
+            "COMB-BINARY-BAD-PAIR-INDEPENDENCE",
+            "COMB-BINARY-ONE-COLUMN",
+            "COMB-THETA-LOG-POOL",
+            "COMB-BINARY-TWO-WISE-DAVENPORT"
+          ],
+          "dependencies": [
+            "COMB-THETA-MINIMUM-POOL",
+            "COMB-BINARY-ELEVEN-REPAIR"
+          ],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Theorem (One additional column).** Put $L=\\log_2(4/3)$. For every",
+              "kind": "theorem",
+              "line": 9,
+              "title": "Theorem (One additional column).** Put $L=\\log_2(4/3)$. For every",
+              "nodes": [
+                "COMB-BINARY-ONE-COLUMN",
+                "COMB-BINARY-BAD-PAIR-INDEPENDENCE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Universal pools).** For every $h\\ge64$, the number of",
+              "kind": "corollary",
+              "line": 172,
+              "title": "Corollary (Universal pools).** For every $h\\ge64$, the number of",
+              "nodes": [
+                "COMB-THETA-LOG-POOL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Two-wise Davenport constant).** For every integer $r\\ge256$,",
+              "kind": "corollary",
+              "line": 182,
+              "title": "Corollary (Two-wise Davenport constant).** For every integer $r\\ge256$,",
+              "nodes": [
+                "COMB-BINARY-TWO-WISE-DAVENPORT"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "role": "proof",
+          "explanation": "Direct probabilistic proof via minimal dependent families of pairs, one column, and consequences for fixed prime pools and ordinary binary zero sums. The dimension-eleven matrix illustrates the obstruction only."
         }
       ]
     },

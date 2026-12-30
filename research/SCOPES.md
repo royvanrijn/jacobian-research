@@ -130851,6 +130851,8 @@ At each length one span and finitely many signed prime sums suffice for consecut
 
 In the one-moving-prime matching model the optimal pool size is m(h,2) for h>=3 and the optimal number of prime factors per index is 2 ceil(3h/4) for h>=2. Both hold together in dimensions four through eight. At nine and ten the optimal limit costs one extra prime, or the smallest pool costs two extra factors. A constant count requires 16 primes at six and 27 or 28 at nine.
 
+For k≥64 one additional column gives m(k,2) ≤ 1 + ceil((2k−log₂ k+1)/log₂(4/3)). The same bound holds for universal pools chosen separately in each dimension. For r≥256 the two-wise Davenport constant of C₂^r exceeds (2r+log₂ r−4)/log₂ 3. No change to the limiting rate or the dimension-eleven question.
+
 Dimension ten needs 29 fixed primes. They can all be retained indefinitely in a family of asymptotic lower rate log2(4/3)/2. This rate concerns length and gives no bound on prime sizes or search time.
 
 Several moving primes give all minors of a uniform binary matrix. A common cutoff allows prescribed edges among the moving vertices for fixed sizes and progressions. A zero moving block gives twice each square corank as a two-Selmer dimension.
@@ -131610,6 +131612,48 @@ With consecutive prime columns in the 431 graph and independently sampled row pr
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Enumerate all hyperplanes and replacement columns by linear conditions. The extreme weights force equations on the new row. All 97978 candidates remaining after these equations violate the weight bounds.
+
+### COMB-BINARY-ONE-COLUMN
+
+[One column gives a logarithmic saving for binary minimal codes](combinatorics/BINARY_ONE_COLUMN.md)
+
+**Exact scope:** For each integer k≥64 there exists a binary minimal linear code of dimension k and length at most 1 + ceil((2k−log₂ k+1)/log₂(4/3)). A single column simultaneously repairs all disjoint pairs with probability tending exponentially to one for the indicated random initial matrix.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Prescribe one on every endpoint and extend linearly. Internal review checked the block relation count, character sum, tail and finite constants. The bound is existential. Priority is unverified.
+
+### COMB-THETA-LOG-POOL
+
+[A logarithmic saving in the size of universal prime pools](combinatorics/BINARY_ONE_COLUMN.md)
+
+**Exact scope:** For each integer h≥64 in the one-moving-prime matching model at 431, a universal pool of at most 1 + ceil((2h−log₂ h+1)/log₂(4/3)) fixed primes suffices with at most 2h factors per index.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Apply the established minimum pool equality for h≥3. This uses the arithmetic inputs of the 431 construction. No nestedness, optimal factor limit or bound on prime sizes is asserted.
+
+### COMB-BINARY-TWO-WISE-DAVENPORT
+
+[A logarithmic term for the binary two-wise Davenport constant](combinatorics/BINARY_ONE_COLUMN.md)
+
+**Exact scope:** For every integer r≥256, D₂(C₂^r) > (2r+log₂ r−4)/log₂ 3 for disjoint nonempty zero-sum subsequences of sequences in the elementary abelian group of order 2^r.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Invert (1) with integer rounding, pad the code to length r+k and take the columns of a parity check matrix. Internal review checked the rounding and the strict lower bound.
 
 ### COMB-THETA-PRIME-CODES
 
@@ -132693,6 +132737,7 @@ With consecutive prime columns in the 431 graph and independently sampled row pr
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
 |---|---|---|---|---|
+| COMB-BINARY-BAD-PAIR-INDEPENDENCE | claim | proved / complete | For k≥64 and n=ceil((2k−log₂ k+1)/log₂(4/3)), a uniform binary k by n matrix has rank k and linearly independent endpoint occurrences over all unordered disjoint pairs of distinct nonzero messages with positive probability and with failure probability at most (6), exponentially small in k. The pair count divided by its mean tends to one in probability. | [combinatorics/BINARY_ONE_COLUMN.md](combinatorics/BINARY_ONE_COLUMN.md): Counting dependent families and Summing the probabilities, (2)–(6) and variance estimate |
 | COMB-BINARY-MINIMAL-SPANS | claim | proved / partial | In a rank-k generator matrix of a minimal binary code, for each nonzero word the columns on its support span the entire space and the columns off its support span a hyperplane. Each nonzero weight lies between k and n−k+1. | [../unpublished/universal-binary-codes/main.tex](../unpublished/universal-binary-codes/main.tex): Section 4, proof of Lemma 4.2, the support and zero columns; [combinatorics/THETA_DIMENSION_TEN.md](combinatorics/THETA_DIMENSION_TEN.md): Section 1, the two spanning conditions |
 | COMB-BINARY-RADIUS-28 | claim | proved / partial | Every even binary linear code of length 28, dimension ten and distance at least ten containing the all-ones vector has covering radius at most eight. | [combinatorics/THETA_DIMENSION_TEN.md](combinatorics/THETA_DIMENSION_TEN.md): Section 2, covering radius by two shortenings and coset enumeration; [combinatorics/replay/check_binary_ten.cpp](combinatorics/replay/check_binary_ten.cpp): Seed, run and check24 including the final coset test |
 | GAP-COMB-THETA-SHARP-TUPLES | gap | open / partial | For every fixed t>=2 and every prescribed list with the fixed theta multipliers, does the number of ordered tuples of diameter at most lambda times the mean gap satisfy the liminf lower bound (3) of THETA_CONSECUTIVE with a positive constant independent of lambda along arbitrarily small fixed lambda? | [combinatorics/THETA_SHORT_TUPLES.md](combinatorics/THETA_SHORT_TUPLES.md): What the sharper estimate would cost |
