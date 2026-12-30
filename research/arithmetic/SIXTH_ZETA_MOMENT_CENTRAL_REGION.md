@@ -2,7 +2,7 @@
 
 Use the normalization \(R(T)\), exact degree-19 value \(C_{19}\), selected
 scales and chamber notation of the [lower-bound proof](SIXTH_ZETA_MOMENT_LOWER_BOUND.md).
-There are three distinct conclusions.
+There are four distinct conclusions.
 
 * Every finite real polynomial certificate in [Wang v2, Proposition 7.1](sources/wang-sixth-moment-2612.15262v2.pdf)
   on the stated region gives at most \(42-6\pi/715=41.97363698\ldots\).
@@ -15,6 +15,11 @@ There are three distinct conclusions.
   power. A real Maass cusp sum remains uncontrolled at the required
   scale. Section 6 gives a separate one-sided sufficient condition for
   \(\liminf R(T)\ge42\) using only the ordinary ternary divisor function.
+* Sections 7–8 reduce that entire pooled sign to large-conductor Maass
+  terms, then exchange the marked modulus and the twist. The result
+  has both a Dirichlet moment expression (C20) and a second spectral
+  expression (C22). Small Dirichlet conductors save a power. The
+  remaining signed estimate is open.
 
 These are internal arguments. Neither the conjectured lower bound nor
 the asymptotic follows without further arithmetic.
@@ -617,6 +622,594 @@ the proof. \(\square\)
 Condition (C14) is open. It preserves cancellation across the whole
 weight, uses \(d_3\) at zero spectral shifts with the full coalesced
 pole, and requires no uniformity in a shrinking cutoff at finite
-height. The spectral savings on (C10) cover only a subregion.
+height. The estimates of §5 alone cover only a subregion.
 Even a proof of (C14) would leave the upper bound in the
 Conrey–Ghosh asymptotic to establish.
+
+## 7. The signed Maass reduction for the entire pool
+
+The absolute estimates of §5 alone do not suffice. Near the triple
+tie the continuous bound can lose almost \(T^{1/4}\), and even the
+holomorphic bound can lose a power when \(x>z\). Two uses of the
+cusp information remove these losses. In the continuous spectrum
+the two first-coefficient bounds are correlated by reflection of
+the old translates. In weight two we keep the signs through a
+second trace formula and sum a complete variable before estimating
+the ternary divisor transform.
+
+**Proposition PooledSpectrum.** For each fixed cutoff in (C13) define
+\(\mathcal M_{\psi_\epsilon}\) by §5, including (C11), over **all**
+its blocks. For some \(c_\epsilon>0\),
+\[
+ \Sigma_{\psi_\epsilon}(0)=\mathcal M_{\psi_\epsilon}
+                          +O_\epsilon(T^{1-c_\epsilon}).        \tag{C15}
+\]
+The window is fixed. This is a power saving for the difference only.
+
+Use \(x=\log_T D,\ y=k-x,\ z=r-k\), without ordering. Up to
+\(O(1/L)\), \(z\ge\max(x,y)-\epsilon/4\) and \(r<3/2-\epsilon\).
+Thus \(k\le2r/3+\epsilon/4<1-5\epsilon/12\) and
+\(AD\ll T^{1+\epsilon/4}\). All three coordinates stay in a compact
+subset of \((0,1)\). We use the notation and initial transformations
+of §5. In particular \(A\) grows by a power and \(f/Q\ll
+T^{(\nu-z)/2}\). Blocks with no positive dual index are empty after
+truncation. The argument for small primitive conductors in §5
+uses only the upper bound on \(B\), the level multiplicity and (C11),
+so applies unchanged. Below, \(\ll_*\) allows \(T^{O(\nu+\eta)}\)
+for auxiliary \(\nu,\eta>0\) chosen sufficiently small after fixing
+\(\epsilon\). All uses of \(\epsilon\) as a small analytic loss in
+§5 now use \(\eta\).
+
+### The continuous spectrum
+
+Use [Young, Proposition 4.1, Theorem 8.1 and Proposition 9.1](sources/young-eisenstein-1710.03624v2.pdf)
+at weight zero and trivial nebentypus. Write \(M=h^2 U\) with
+\(\chi\) primitive of conductor \(h\) and let \(g_0\mid U\),
+\(C=(g_0,U/g_0)\). Here \(g_0\) is independent of \(gj=f\).
+The basis vector in Young (7.2) is
+\(D_{\chi,hg_0}/\sqrt{\varphi(hC)}\) in the cusp basis with the
+common \(dt/(4\pi)\) outside. Indeed the pair of primitive characters
+is \(\chi_1=\chi_2=\chi\) in his notation, with the conjugation
+already in (4.2). The squared length is the number of units
+modulo \((hg_0,M/(hg_0))=hC\) by the proof of Theorem 8.1.
+This is a change of basis at almost every real \(t\).
+
+At infinity its normalized coefficient at \(n>0\) is a linear
+combination of
+\[
+  \frac{\sqrt b}{\sqrt{uv}}\,1_{b\mid n}\lambda_\chi(n/b,t),
+ \quad u\mid g_0,\quad v\mid U/g_0,\quad b=vg_0/u,\qquad
+ \lambda_\chi(l,t)=\sum_{ij=l}\chi(i)\bar\chi(j)(j/i)^{it}.
+                                                               \tag{C16}
+\]
+Each multiplier is \(O_\eta(M^{-1/2+\eta}(2+|t|)^\eta)\).
+Negative indices add only the parity factor. To check the level
+power, (9.5) gives the common factor of modulus
+\(\sqrt{C/(Uh\varphi(hC))}\ll_\eta M^{-1/2+\eta}\)
+apart from the \(L\)-quotient. The translate in Proposition 4.1
+gives \(\sqrt b\). The Gauss sum has absolute value \(\sqrt h\),
+and \(|\Gamma(1/2+it)|^2=\pi/\cosh(\pi t)\) gives precisely the
+normalization of (35). The remaining inverse Dirichlet
+factor \(1/L(1+2it,\chi^2\chi_{0,M})\), with \(\chi_{0,M}\) the
+principal character, costs a subpower by [Blomer–Khan (BK), (11.3)](sources/blomer-khan-1706.01245v2.pdf)
+applied to the primitive inducing character, with the omitted Euler
+factors bounded by \(\prod_{p\mid M}(1-1/p)^{-1}\).
+
+At \(n=1\) only \(u=g_0,v=1\) occurs, gaining \(g_0^{-1/2}\).
+At the other cusp use Proposition 9.1 prime by prime. Up to a unit
+the vector has index \(g_0'\), obtained by replacing
+\(v_p(g_0)\) by \(v_p(U)-v_p(g_0)\) for \(p\mid a\).
+
+* For \(h=1\) the sum over \(n\asymp B\) in (C16) with this new
+  index costs \(\ll_* B/\sqrt{g_0'}\), before the common multiplier.
+  Indeed \(\sqrt b/(b\sqrt{uv})=1/(v\sqrt{g_0'})\), and the other
+  arithmetic coefficients cost only divisor bounds.
+  Now \(g_0g_0'\ge a\), so (36) gives \(\ll_* Q\sqrt A B/(M\sqrt a)\)
+  per pair. For fixed \(G\mid f\) there are \(O(AD/G)\) pairs.
+  Summing and dividing by \(AQ^2\) costs
+  \(\ll_* N/(AQ)=Q/T\).
+* For \(h>1\) shift the Mellin variable of the smooth \(n/B\)
+  weight to \(\sigma=1/2+\eta\). The Euler calculation of OKAF
+  Lemma 44 for \(b_{g,j}(bl)\lambda_\chi(l,t)\) gives
+  \(L(s+it,\chi)^3 L(s-it,\bar\chi)^3\) times a factor
+  \(\ll_*1\) there. At \(p\nmid bjh\) use the two parameters of
+  modulus one in (C16), whose product is one. At the other primes
+  the coefficients are polynomially bounded in the exponents
+  as in Lemma 44, also when both parameters vanish. Neither
+  character has a pole. The scale factor
+  \(\sqrt b(B/b)^\sigma\) is \(\ll_*\sqrt B\).
+  The smooth weights separate as for (37), with rapid decay in
+  \(t\) and in the imaginary part of \(s\). Thus the cost per pair
+  and character is \(\ll_* Q\sqrt{AB}/M\) times the integral of
+  the absolute product against a fixed rapidly decreasing majorant.
+
+For clarity, BK (11.2), with level parameter \(\lceil 2H_0\rceil^2\)
+and weight \((1+|t|)^{-15}\), bounds the integrated eighth moment
+over **all** primitive characters of conductor at most \(2H_0\) by
+\(O_\eta(H_0^{2+\eta})\), adjusting the auxiliary exponent.
+The same bound for the integrated sixth moment of nonprincipal
+characters at \(\sigma\), with a rapidly decreasing weight, follows
+by Cauchy's formula on the lines \(1/2,2\) with kernel
+\(e^{(w-s)^2}/(w-s)\). The right line is bounded and the left
+line gives a Gaussian convolution of \(1+|L|^8\) by Hölder.
+Polynomial growth in fixed strips justifies the horizontal limits.
+Bound the product above by the mean of the two sixth powers and
+integrate out the other variable. For \(M\asymp R=AD/G\) the
+condition \(h^2\mid M\) leaves \(O(R/h^2)\) levels, each with
+\(\ll_*1\) pairs. The dyadic character cost after the factor \(1/M\)
+is therefore \(\ll_*1\). Relative to \(AQ^2\) the nonprincipal
+bound is \(\ll_*1/(f K_B)\) per \(f,g,j,G,B\), summable with a
+power saving.
+
+### A second transform in weight two
+
+For \(l\ge4\) the first Bessel bound in §5 improves to \(K_B^{-3}\)
+in place of \(K_B^{-1}\), which suffices since \(AD\ll T^{1+\epsilon/4}\).
+For \(l=2\) the old bound suffices if \(x<z-\epsilon/8\).
+Otherwise \(z\ge y-\epsilon/4,\ x\ge z-\epsilon/8\) imply
+\(y\le1/2-\epsilon/8+O(1/L)\). Consequently
+\[
+                 \sqrt B/(m\sqrt a)\ll_* (G/f)T^{y-1/2}=o(1).
+\]
+In this range subtract the two signs in [Le Fourn, Proposition 1.3,
+(1.1)](sources/le-fourn-petersson-2017.pdf) with level \(am\),
+exact divisor \(a>1\) and indices \(1,n\). This is the full space
+with unscaled Petersson measure. The diagonal cancels, and the sum
+of the weight-two coefficient products in (35) is
+\[
+ -2\pi\sum_{m\mid c,\ (a,c)=1}
+       \frac{S(1,n\bar a;c)}{c\sqrt a}
+          J_1\left(\frac{4\pi\sqrt n}{c\sqrt a}\right).
+\]
+The factor on the coefficient side is \(1/(4\pi\sqrt n)\).
+Here \(c\) is a **new** modulus. The Bessel function and any fixed
+number of scaled derivatives in \(n\) cost \(O(\sqrt B/(c\sqrt a))\).
+
+For smooth dyadic \(W\) with bounded derivatives we use
+\[
+ \sum_n b_{g,j}(n) S(1,n\bar a;c) W(n/B)
+    \ll_* c^2+B/c,\qquad (a,c)=1,\quad c\le B^{2/3}.           \tag{C17}
+\]
+To prove this, write
+\(b_{g,j}(n)=\sum_{\ell\mid(j,n)}\mu(\ell)\tau(j/\ell)d_3(n/\ell)\)
+by checking prime powers in (34). Put \(Y=B/\ell,\ c'=c/(c,\ell)\).
+Open \(S\) using \(v\bmod c\) a unit. The twist on \(n/\ell\)
+has numerator a fixed unit times \(\bar v\bmod c'\). Its full
+polar term from OKAF Lemma 34 is independent of \(v\), and
+\(\sum_v^*e(v/c)=\mu(c)\). It costs \(\ll_*Y/c'\ll B/c\)
+up to the same losses, by (28) on a small circle of shifts
+\((0,\alpha,2\alpha)\) around zero and holomorphy of the sum.
+
+In the dual term of (33)–(34), for \(F\mid c'\) the complete sum
+over \(v\) has the form
+\[
+ \sum_{v\bmod c}^*e(v/c) S(1,\lambda v n';c'/F)
+   =\sum_{w\bmod c'/F}^*e(w/(c'/F))
+       c_c\big(1+(cF/c')\lambda n'\bar w\big),
+\]
+with \(\lambda\) a unit modulo \(c'\). It is bounded by
+\(\tau(c)c'/F\). Indeed in the divisor bound for the Ramanujan
+sum a divisor \(d'\mid c\) must be coprime to \(cF/c'\), hence
+divides \(c'/F\), and forces one class of \(w\bmod d'\).
+The \(n'\)-sum of the kernel majorant costs
+\(\ll_* c'^3/(YF^2)\) by (33), also when this is below one.
+Including \(YF/c'^2\) from (34) now gives
+\(\ll_* c'^2\sum_{F\mid c'}F^{-2}\). This proves (C17).
+
+For \(c>B^{2/3}\) use Weil's bound instead, giving
+\(O_\eta(B^{1+\eta}c^{1/2+\eta}j^\eta)\) for the left side.
+Sum the two estimates with the factor \(\sqrt B/(ac^2)\) from
+Petersson. After extracting \(\sqrt B\) the resulting bound is
+\[
+             \ll_* \frac{B^{2/3}}{am}+\frac B{am^3}.
+\]
+Indeed the tail of \(\sum_{m\mid c}c^{-3/2+\eta}\) above \(B^{2/3}\)
+is \(O_\eta(m^{-1}B^{-1/3+2\eta/3})\). The first transform costs
+\(Q\sqrt A/K_B\), with the same scaled smoothness in \(n\).
+After summing \(O(AD/G)\) pairs and dividing by \(AQ^2\) we get
+\[
+ \ll_*\frac{1}{f K_B^2}\left(B^{2/3}+\frac{BG^2}{D^2}\right).
+\]
+Summing uses \(G\le f,\ B\ll NT^\nu/f^2\) and gives
+\(\ll_*N^{2/3}/T+N/(TD^2)\). The first exponent is
+\(4r/3-2z-1\le-\epsilon/3+O(1/L)\), since \(z\ge r/3-\epsilon/6\).
+The second is \(2y-z-1<-\epsilon/4+O(1/L)\) in this range.
+This proves (C15), including the ties. \(\square\)
+
+## 8. Exchanging the marked modulus and the twist
+
+Here is a second spectral expression for the **same real sum**
+in (C15). The two conductor restrictions apply on different sides
+of the identity. They cannot be imposed simultaneously inside one
+spectral expansion.
+
+[BK Theorem 1, (1.4)–(1.9)](sources/blomer-khan-1706.01245v2.pdf)
+uses a coprime level and Hecke twist, an admissible test and
+\(1/2\le\Re s\le\Re w<3/4\). Even with the minimal Eisenstein
+series its input includes \(L(w,\pi)\) in addition to
+\(L(s,\pi)^3\). The sign in (1.6) tests parity. Our cusp operator
+\(W_a\) acts at primes of the level \(am\). Substituting \(a\)
+for the coprime twist is invalid.
+
+One can see the sign explicitly even on oldforms. Write
+\(M_0=a_0m_0,\ a_0=(M_0,a),\ R_a=a/a_0,\ R_m=m/m_0\).
+For \(l=l_a l_m\) with \(l_i\mid R_i\), put \(l^*=R_a l_m/l_a\).
+With \(D_l=\operatorname{diag}(\sqrt l,1/\sqrt l)\), the matrix
+\(D_l W_a D_{l^*}^{-1}\) is
+\[
+ a_0^{-1/2}\begin{pmatrix}
+ a_0 l_a&l_m\beta\\ M_0 R_m/l_m & a_0(R_a/l_a)\delta'
+ \end{pmatrix}
+\]
+in the notation of OKAF Lemma 42. This is an exact-divisor matrix
+at the primitive level. Thus \(W_a\) sends the translate \(u(lz)\)
+to \(\omega_\pi(a_0)u(l^*z)\), with the primitive Atkin–Lehner
+eigenvalue. With conjugation on the first coefficient the Maass
+class factor at positive \(n\) in (35) is
+\[
+ |\kappa_{\pi,M}|^2\omega_\pi(a_0)
+ \sum_{l\mid M/M_0}\left(\sum_\iota\overline{\xi_{\iota1}}\xi_{\iota l}\right)
+   \sqrt{l^*}\,1_{l^*\mid n}\lambda_\pi(n/l^*).                \tag{C18}
+\]
+This follows by expanding both vectors of Lemma 43. Negative
+indices add the parity of \(\pi\). For \(M=M_0\) the sum is just
+\(\lambda_\pi(n)\). There is no independent sign choice on the
+translates.
+
+We use the additive reciprocity step of BK (1.14), (8.7)
+before majorizing any of the retained classes. The inverse of the
+short numerator must be lifted with the correct distribution.
+Dirichlet characters keep track of this distribution and become
+the nebentypus on the other side. The price is a family of
+ramified Fourier indices.
+
+### A conductor cut before reciprocity
+
+Use real smooth dyadic partitions in \(v\asymp X,\ q\asymp Q\)
+in (C7)–(C8) at zero shifts. Write the weight as
+\[
+ F_q(v,u)=W_q(v)\Phi(2\pi u v/(qT)),\qquad
+ W_q(v)=\rho(\lambda_v) B(q;\lambda_v)\times
+                         \text{the two partition factors}.
+\]
+It is supported at \(u\asymp A=QT/X\), with \(1\ll A\ll q\)
+by powers. All scaled derivatives in \(v,u\) are
+\(O_\epsilon(\tau(q))\). Here \(u\) is the original numerator \(a\).
+For \(\chi\bmod q\) set
+\[
+ F_{q,\chi}(v)=\frac{1}{\varphi(q)}
+           \sum_{u\ge1}\overline{\chi(u)} F_q(v,u).
+\]
+Write \(E(b,c;F)\) for the zero-shift remainder at \(e(bn/c)\)
+with (6) subtracted. The real contribution of this block is
+\[
+ \sum_q\frac1q\sum_{\chi\bmod q,\ \chi(-1)=1}
+             \sum_{b\bmod q}^*\chi(b) E(-b,q;F_{q,\chi}).       \tag{C19}
+\]
+Indeed the character sum symmetrizes \(u\) and \(-u\).
+At the principal character one must retain the whole pole.
+By (33)–(34), the complete \(b\)-sum on the dual side, with
+\(c=q/f\), replaces \(S(1,\pm\bar b n;c)\) by
+\(\varphi(q)\mu(c)c_c(n)/\varphi(c)\), by opening the sum.
+The weight \(F_{q,1}\) costs \(\ll_* A/Q\). Since
+\(\sum_{n\le Y}|c_c(n)|\le Y\tau(c)\), the cost including the
+outer \(1/q\) is, per \(q\),
+\[
+ \ll_* \frac X{q^3}\frac{A}{Q}
+       \sum_{f\mid q} f\,\frac{\varphi(q)}{\varphi(q/f)}
+                           \frac{q^3}{X f^2}\ll_* A/Q .
+\]
+The kernel decay handles all dyadic tails. Thus the principal
+remainder costs \(\ll_* A\) per block.
+
+For a nonprincipal character write \(q=hR\), with \(\chi\)
+induced by the even primitive \(\chi_0\bmod h\). The pole in (C19)
+vanishes by orthogonality. Let \(\widehat F_q(s,w)\) be the double
+Mellin transform with measure \(v^s u^w\,dv\,du/(vu)\). Put
+\[
+ \begin{split}
+ D_\delta(s)&=\prod_{p^\beta\Vert\delta}\left[(1-Z_p)^3
+     \sum_{j\ge0}\binom{j+\beta+2}{2}Z_p^j\right],\qquad
+                  Z_p=\bar\chi_0(p)p^{-s},\\
+ U_q(w)&=\prod_{p\mid q}(1-\bar\chi_0(p)p^{-w}),\qquad
+ \Gamma_{\mathbb R}(w)=\pi^{-w/2}\Gamma(w/2).
+ \end{split}
+\]
+With both vertical lines \(\Re s=\Re w=1/2\) oriented upwards,
+the contribution including \(1/q\) is
+\[
+ \begin{split}
+ \mathcal D(q,\chi)={1\over q\varphi(q)}
+ \int\!\!\int \widehat F_q(s,w)
+ &\,h^{1-w}\frac{\Gamma_{\mathbb R}(1-w)}{\Gamma_{\mathbb R}(w)}
+     L(s,\bar\chi_0)^3 L(1-w,\chi_0) U_q(w)\\
+ &{}\times\sum_{\delta\mid R}\mu(R/\delta)\chi_0(R/\delta)
+           \delta^{1-s}D_\delta(s)\ \frac{ds\,dw}{(2\pi i)^2}.
+                                                               \tag{C20}
+ \end{split}
+\]
+Start with both real parts greater than one. In the complete
+\(b\)-sum exclude \((b,R)>1\) by Möbius inversion.
+The term with \(R/\delta\mid b\) gives
+\[
+ \mu(R/\delta)\chi_0(R/\delta)\delta\,1_{\delta\mid n}
+          \bar\chi_0(n/\delta)\tau(\chi_0)
+\]
+where \(\tau(\chi_0)\) is the positive-phase Gauss sum. This follows
+by summing the \(\delta\) lifts modulo \(h\) and using evenness.
+The \(n\)-series has local correction \(D_\delta\) from
+\(d_3(\delta l)\), and the \(u\)-series is
+\(U_q(w)L(w,\bar\chi_0)\). Move both lines to the center by
+entireness, polynomial growth and the rapid Mellin decay. Finally
+the primitive Dirichlet functional equation gives
+\[
+ \tau(\chi_0)L(w,\bar\chi_0)=
+ h^{1-w}\frac{\Gamma_{\mathbb R}(1-w)}{\Gamma_{\mathbb R}(w)}
+ L(1-w,\chi_0).
+\]
+Equivalently apply Poisson to the even theta series in residue
+classes modulo \(h\), then take Mellin transforms. The zero terms
+vanish by primitivity and \(h>1\), and the two Gauss sums multiply
+to \(h\). This removes the root number **before** absolute values.
+
+Fix \(0<\alpha<1/10\). The part of (C19) with \(h<T^{1/2-\alpha}\)
+saves a power. In fact for nonprincipal \(h\asymp H_0\) we have
+\[
+               \sum_{q\asymp Q}\sum_{\chi:\,h\asymp H_0}
+                  |\mathcal D(q,\chi)|\ll_\eta
+                         T^{1/2+\eta} H_0 .                   \tag{C21}
+\]
+On the two lines the gamma quotient has modulus one, the Mellin
+transform costs \(\ll\sqrt{XA}\tau(q)\) times arbitrary decay,
+and \(D_\delta,U_q\) cost subpowers since each local series after
+multiplication is a quadratic polynomial with coefficients
+\(O((\beta+1)^2)\). The complete divisor and conductor factors
+cost \(\ll_\eta\sqrt q\,T^\eta\) since \(hR=q\). Thus the prefactor is
+\(\ll_\eta T^{1/2+\eta}/Q\), allowing a change of \(\eta\).
+By (11.2) of BK as in §7 the integrated product costs
+\(\ll_\eta H_0^{2+\eta}\) summed over primitive characters
+(use \(|u|^3|v|\le(3|u|^4+|v|^4)/4\)). Each occurs for
+\(O(Q/H_0)\) multiples. This proves (C21). No squarefreeness
+restriction was made.
+
+### An exchange with the ramified factors retained
+
+**Proposition PooledReciprocity.** In each block put
+\[
+ J=T^\alpha\max(1,X/Q^2),\qquad
+ \Lambda_J(t)=\frac{\lambda(t/J)}
+                    {\sum_{j\in\mathbb Z}\lambda((t+j)/J)}
+\]
+where \(\lambda\ge0\) is smooth, compact in \((1,3)\), and positive
+on \([3/2,5/2]\). Use all even characters in (C19) with
+\(h\ge T^{1/2-\alpha}\), denoted by \(\sum_\chi'\).
+For \(b>0\) let
+\[
+ W_{\chi,b}(y)=F_{q,\chi}(Xy)e(-Xy/(qb)).
+\]
+Write \(k_\sigma[W]\) for the kernel in OKAF (33) at zero shifts
+with sign vector \(\sigma\in\{\pm1\}^3\) and test \(W\), and
+\(\sigma_*=\sigma_1\sigma_2\sigma_3\). Use
+\[
+ \mathcal A(n,f)=\sum_{gj=f}b_{g,j}(n)
+   =\prod_{p^\beta\Vert n f}
+       \frac{(i_p+1)(j_p+1)(\beta+2)}2,
+       \qquad i_p=v_p(n),\quad j_p=v_p(f).
+\]
+Indeed the local sum is \(\sum_{i=0}^{i_p}\sum_{j=0}^{j_p}(1+i+j)\).
+These are the two-index minimal Eisenstein coefficients of BK (4.2).
+
+Define the exchanged sum by adding over all the original blocks
+\[
+ \begin{split}
+ \mathcal R=\sum_{X,Q}\sum_q\frac1q\sum_\chi'
+   \sum_{\sigma}\sum_{f,n\ge1}
+    &\mathcal A(n,f)\bar\chi(f)
+       \sum_{c\ge1,\ (c,q)=1}\bar\chi(c)\,
+                 S(q,-\sigma_* n;c)\,P(fc),\\
+ P(b)&=\Lambda_J(b/q)\frac{X f}{b^2}
+       k_\sigma[W_{\chi,b}]\left(\frac{X f^2 n}{b^3}\right).
+                                                               \tag{C22}
+ \end{split}
+\]
+The remaining indices of \(P\) are implicit. For some \(c_0>0\)
+depending on \(\epsilon,\alpha\),
+\[
+ \Re\mathcal M_{\psi_\epsilon}
+    =\Re\Sigma_{\psi_\epsilon}(0)+O(T^{1-c_0})
+    =\sum_{X,Q}\sum_q\sum_\chi'\mathcal D(q,\chi)+O(T^{1-c_0})
+    =\Re\mathcal R+O(T^{1-c_0}).                                  \tag{C23}
+\]
+The sum of (C20) is real by pairing conjugate characters. We
+only need the real part of (C22).
+
+**Proof.** The first two comparisons are (C15) and (C19)–(C21).
+For a retained character the pole at \(q\) sums to zero.
+Replace its complete residue variable in (C19) by \(\bar b\bmod q\)
+and sum over positive lifts with weight \(\Lambda_J(b/q)\).
+The weights sum to one on each progression and are \(O(1/J)\)
+with bounded scaled derivatives of the same order. Reciprocity
+gives exactly
+\[
+  \chi(\bar b)e(-v\bar b/q)=
+      \bar\chi(b)e(v\bar q/b)e(-v/(qb)),\qquad v\in\mathbb Z.
+\]
+Thus the new twist has numerator \(+\bar q\bmod b\), and
+\(X/(qb)\ll T^{-\alpha}\) on the support. We retain the entire
+smooth phase. Apply (33)–(34) at modulus \(b\). They give \(b=fc\),
+the factor \(Xf/b^2\) **before** the external \(1/q\), and
+\(S(1,-\sigma_*qn;c)=S(q,-\sigma_*n;c)\). This proves (C22)
+apart from the new pole. All rearrangements are finite or absolutely
+convergent by (33), with \(b\asymp JQ\). For any fixed \(\nu>0\)
+one may truncate at \(f^2n\le (JQ)^3 T^\nu/X\) with arbitrarily
+large power saving.
+
+It would be expensive to sum the new residues character by character.
+For fixed \(v\) define
+\(P_q^*(v,b)=\sum_\chi'\bar\chi(b)F_{q,\chi}(v)\) on units.
+Then
+\[
+             \sum_{b\bmod q}^* |P_q^*(v,b)|
+                      \ll_\eta A T^\eta .                     \tag{C24}
+\]
+In fact the input on units is \(F_q(v,u)\) summed on each residue
+class, of counting \(L^1\) norm \(\ll A\tau(q)\). Projection onto
+characters of conductor dividing \(d\mid q\) averages over the
+fibres of reduction to units modulo \(d\), hence is contractive.
+Project onto exact conductor by Möbius inversion, select even
+characters by averaging with reflection, and permute by inversion.
+This costs at most \(\sum_{d\mid q}\tau(d)\) in norm, proving (C24).
+
+By OKAF (28) on a small circle as in (C17) the modulus-\(b\) polar
+functional is integration on this support against a density
+\(\ll_\eta T^\eta/b\), independently of the unit numerator.
+Thus summing lifts and using (C24) bounds all new polar terms on
+the block by
+\[
+       \ll_\eta T^\eta\sum_{q\asymp Q}\frac{XA}{q J Q}
+                   \ll_\eta T^{1+\eta}/J .
+\]
+This saves a power after all blocks. The original pole and this new
+one have different treatments. In particular removing the original
+pole from individual arcs without the principal calculation in
+(C19) would change the argument. \(\square\)
+
+### The second spectrum
+
+In (C22) the old marked divisor \(d\mid q\) is now on the twist.
+There is a genuine spectral interpretation of the \(c\)-sum, with
+no missing prime factors. Use [Drappeau, Lemmas 4.3 and 4.5](sources/drappeau-1504.05549v4.pdf)
+at level \(q\), nebentypus \(\chi\), \(r=q,\ s=1\) in his notation,
+with cusps \(\infty,1\) and his scaling matrices. Choose indices
+\(1,-\sigma_* nq^2\). His extra phase is one and
+\[
+ S_{\infty,1}(1,-\sigma_*nq^2;c\sqrt q)
+  =\bar\chi(c) S(\bar q,-\sigma_*nq^2;c)
+  =\bar\chi(c) S(q,-\sigma_*n;c).
+\]
+Indeed both classical sums equal \(S(1,-\sigma_*nq;c)\) since
+\(q\) is a unit modulo \(c\).
+In (4.13) or (4.14) use the compact smooth test
+\[
+ \phi(\xi)=t\sqrt q\,P(ft),\qquad t=4\pi\sqrt{qn}/\xi .
+\]
+The measure factor \(1/(c\sqrt q)\) cancels at \(t=c\).
+This gives exactly the full right hand side of that formula for
+the inner sum, including all its continuous terms and, on the
+positive side, the holomorphic terms. Use the spectral formula for
+each fixed \(f,n\) before summing, or take the finite truncation
+above. The savings of §7 concern the **original** spectrum only.
+
+### What the second cusp removes
+
+There is a further restriction on the cuspidal part of (C22).
+Write \(h\) for the conductor of the nebentypus. Among translates
+of forms new at \(N_0\mid q\), only
+\[
+             N_0=h s_0,\qquad s_0\ \text{squarefree},\qquad
+                    (s_0,h)=1                                 \tag{C25}
+\]
+can contribute. On each such translate the extra primes in \(s_0\)
+also give a factor \(1/s_0\) in absolute value on removing their
+squares from the second index in the normalization below. This is a coefficient
+identity, without an estimate for the oldspace Gram matrix.
+
+Here is a trace proof for both weight zero and even holomorphic
+weight. Use determinant-one slash operators, \(T_v\) for translation
+by \(v\), and \(\mathcal F_N=\left(\begin{smallmatrix}
+0&-1/\sqrt N\\ \sqrt N&0\end{smallmatrix}\right)\) for Fricke.
+With Drappeau's matrices,
+\(\sigma_1=T_1\mathcal F_q T_{1/q}\). Thus the last translation
+contributes phase one at the indicated index. For \(u\) new of
+level \(N_0\), meaning orthogonal to the translates from proper
+divisors carrying the character, we have
+\[
+       (u|D_l)|\mathcal F_q
+        =(u|\mathcal F_{N_0})|D_{q/(N_0l)},\qquad l\mid q/N_0 .
+\]
+Fricke swaps the character with its conjugate by matrix
+conjugation. It preserves newness since it is an isometry and the
+same identity at lower levels permutes the old spaces. Put
+\(v=u|\mathcal F_{N_0}\). In the normalization
+\(r_v(n)=\sqrt{|n|}\rho_{v,\infty}(n)\) using Drappeau's
+Fourier coefficients in §4.1.2, a dilation
+by \(b=q/(N_0l)\) gives \(\sqrt b\,r_v(-\sigma_*nq^2/b)\) at our
+index. In particular its argument is divisible by \(N_0^2\).
+
+Let \(N_0=pM'\) with \(h\mid M'\). Trace \(v|\mathcal F_{N_0}\)
+down to \(M'\) with the character. The trace vanishes by
+orthogonality, since summing the slash translates with inverse
+character over \(\Gamma_0(N_0)\backslash\Gamma_0(M')\) is adjoint
+to inclusion by integration on coset domains. If \(p\mid M'\) the representatives are
+\[
+      \gamma_j=\begin{pmatrix}1&0\\M'j&1\end{pmatrix},
+                           \quad 0\le j<p .
+\]
+They are distinct and exhaustive by the index formula. Conjugation
+by \(\mathcal F_{N_0}\) turns them into \(T_{-j/p}\). Hence
+\(\sum_j v|T_{-j/p}=0\) and every Fourier coefficient at a
+multiple of \(p\) vanishes. This proves (C25), since \(h\mid N_0\)
+and a violation supplies just such a prime. In either cuspidal
+space the second coefficient annihilates the entire span of the
+excluded translates, so one can take an orthonormal basis adapted
+to that span within each spectral eigenspace.
+
+If \(p\nmid M'\), choose \(pd'-b'M'=1\). There is one extra
+representative \(\left(\begin{smallmatrix}d'&b'\\M'&p\end{smallmatrix}\right)\),
+distinguished by the bottom right entry modulo \(p\).
+Its conjugate is \(W_pD_p\) where
+\[
+ W_p=p^{-1/2}\begin{pmatrix}p&-1\\-N_0 b'&pd'\end{pmatrix}.
+\]
+Thus \(\sum_j v|T_{-j/p}\) equals \((v|W_p)|D_p\) times a unit.
+The same trace argument applies to \(v|W_p\). Indeed \(W_p\)
+normalizes the group and preserves the character since conjugation
+preserves the bottom right entry modulo \(M'\). It interchanges the
+two translates of the space at \(M'\) up to units, since
+\(W_p D_p^{-1}\in\Gamma_0(M')\) and \(W_p^2\in\Gamma_0(N_0)\).
+This preserves the required orthogonality, as does Fricke.
+Comparing the coefficients at \(pm\) gives
+\[
+ |r_v(pm)|=p^{-1/2}|r_{v|W_p}(m)|,\qquad
+ |r_v(p^2m)|=p^{-1}|r_v(m)|.
+\]
+Iterate the second identity over \(p\mid s_0\). For example at
+\(q=h\) there is no such factor. At \(q=p^2h\) with \(p\nmid h\),
+level \(p^2h\) is excluded and level \(ph\) has the factor \(1/p\).
+
+### The remaining estimate
+
+There is a useful scale check. At \(f^2 n\asymp (JQ)^3/X\) the
+new Bessel argument is of order \(\sqrt{JQ^2/X}\), compared with
+\(T^{-1/2}\) in the original top blocks. The price of the exchange
+includes this change, the conductor of the character and the factor
+\(q^2\) in the second index. In (C20) the corresponding oscillation
+is explicit since
+\[
+ \widehat F_q(s,w)=(qT/(2\pi))^w\widehat\Phi(w)\widehat W_q(s-w)
+\]
+for the usual one-variable Mellin transforms. Estimating absolutely
+in (C21) can still lose \(H_0/\sqrt T\) up to subpowers. For example
+at \(H_0\asymp Q\) in (C10) the exponent \(k-1/2\) is between
+\(0.170\) and \(0.172\).
+
+Thus (C14) is equivalent to the same pooled inequality with
+\(\Re\mathcal R\), or with the real sum of (C20) restricted as in
+(C23). A remaining task is to bound that signed sum from below
+while keeping the factor \((qT/(2\pi h))^{i\Im w}\), the original
+mark and the local divisor sum together. The exchange and the two
+conductor cuts do not supply this bound.
+
+For a quantitative sufficient target, in one \(X,Q,H_0\) block
+let \(\mathcal S\) be the real sum in (C21) **without** absolute
+values, with the restriction of (C23). It would suffice to prove
+for each fixed cutoff and every \(\eta>0\) that
+\[
+         \mathcal S\ge -C_{\epsilon,\alpha,\eta,\Phi}
+                         T^{1/2+\eta}H_0^{1/2}.                 \tag{C26}
+\]
+Indeed \(H_0\ll Q\ll T^{1-5\epsilon/12}\), so
+\(\eta<5\epsilon/24\) leaves a power saving after the logarithmically
+many blocks. This would save a square root of the conductor over
+(C21) in the negative direction. It is stronger than (C14), which
+permits cancellation between these blocks as well.
