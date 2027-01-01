@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 3542 cited resources; 1301 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 3543 cited resources; 1301 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-351 scoped comparisons name 958 DAG nodes, including 447 of 9273 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+351 scoped comparisons name 958 DAG nodes, including 447 of 9276 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -1310,7 +1310,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Endomorphisms of superelliptic Jacobians](https://arxiv.org/abs/math/0605028) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-RANK-THREE-PROJECTIVE-ONLY-ABSOLUTELY-SIMPLE-EXAMPLES |
 | [Endomorphisms of Weyl Algebra and p-Curvatures](https://ir.library.osaka-u.ac.jp/repo/ouka/all/7472/1700ojm.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; DIX-POSITIONAL-INVERSE-DEGREE-BOUND, EXT-PLANE-POLYNOMIAL-INVERSE-DEGREE |
 | [Energy bounds, bilinear sums and their applications in function fields](https://arxiv.org/pdf/2112.02257#page=4) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; GAP-SPARSE-FIXED-SHIFT-CLASSICAL-HIGH-ENERGY |
-| [Energy-minimizing error-correcting codes](https://arxiv.org/abs/1212.1913) | paper | source_read | not retained; citation/application boundary recorded | 3 uses; COMB-FIVE-22, COMB-FIVE-23, COMB-UBC-OCTACODE |
+| [Energy-minimizing error-correcting codes](https://arxiv.org/abs/1212.1913) | paper | source_read | not retained; citation/application boundary recorded | 4 uses; COMB-FIVE-22, COMB-FIVE-23, COMB-SEVEN-COST, COMB-UBC-OCTACODE |
 | [Engelsma 447-tuple of diameter 3158](https://math.mit.edu/~primegaps/tuples/admissible_447_3158.txt) | dataset | source_read | not retained; citation/application boundary recorded | 1 uses; HL2-ENGELSMA-447-CRT |
 | [Entropy and set cardinality inequalities for partition-determined functions](https://arxiv.org/pdf/0901.0055) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACT-ERDOS404-COLLISION-COPY-TRANSFER |
 | [Epimorphic subgroups of algebraic groups](https://arxiv.org/pdf/1605.07769) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-MIXED-FLAG-INVARIANTS |
@@ -2463,6 +2463,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [On the Chow and cohomology rings of moduli spaces of stable curves](https://arxiv.org/pdf/2208.02357v2) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; EXT-ARITH-COMPACT-TYPE-STABLE |
 | [On the Chowla and twin primes conjectures over F_q[T]](https://arxiv.org/pdf/1808.04001#page=39) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; GAP-SPARSE-FIXED-SHIFT-CLASSICAL-HIGH-ENERGY |
 | [On the class number divisibility of pairs of quadratic fields obtained from points on elliptic curves](https://www.jstage.jst.go.jp/article/jmath/68/2/68_899/_pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-QUADRATIC-TWIST-SIMULTANEOUS-SMALL-TORSION-NORMS |
+| [On the Classification of All Self-Dual Additive Codes over GF(4) of Length up to 12](https://arxiv.org/abs/math/0504522) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; COMB-SEVEN-COST |
 | [On the classification of rational tangles](https://arxiv.org/abs/math/0311499v2) | paper | application_pending | not retained; citation/application boundary recorded | 5 uses;  |
 | [On the classification of rational tangles](https://homepages.math.uic.edu/~kauffman/rattl.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; JONES-FOX-BRANCHED-COVER-PRESENTATION |
 | [On the combinatorial and algebraic complexity of quantifier elimination](https://www.math.purdue.edu/~sbasu/jacm95.ps) | paper | source_read | [foundations/extended-geometry/sources/basu-pollack-roy-quantifier-elimination-1996-author.ps](foundations/extended-geometry/sources/basu-pollack-roy-quantifier-elimination-1996-author.ps) :: Theorems1.3.1-1.3.3 printed1004-1005 and complete Section6 assembly printed1041-1044; exact author PostScript, earlier subroutines imported. | 1 uses; SRC-EPA-BPR-EFFECTIVE-REAL-QUANTIFIER-ELIMINATION |
@@ -3308,7 +3309,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Synchronization of growing Collatz blocks and selected references](https://rstation.ai/problems/collatz/papers/124/v1) | paper | source_read | not retained; citation/application boundary recorded | 5 uses; ARITH-COLLATZ-ADJACENT-RETURNS, ARITH-COLLATZ-ALIGNED-FAILURE, ARITH-COLLATZ-BLOCK-TAIL, ARITH-COLLATZ-BOUNDARY-PRICE, ARITH-COLLATZ-PRESCRIBED-CLOCKS, ARITH-COLLATZ-UNIFORM-COMPLETIONS, ARITH-COLLATZ-UNIFORM-WINDOWS, EXT-ARITH-COLLATZ-SCALAR-PAIR |
 | [Sárközy–Szemerédi, Theorem II](https://real-j.mtak.hu/9363/1/MTA_MatematikaiLapok_1965.pdf#page=78) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [Séminaire de Géométrie Algébrique du Bois Marie 1960–61](https://grothendiecksga.com/read/sga1/en/XII.html) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-CYCLIC-FOUR-POINT-NONCM-BOUNDED-DEGREE |
-| [Table of general binary codes](https://aeb.win.tue.nl/codes/binary-1.html) | database | source_read | not retained; citation/application boundary recorded | 1 uses; COMB-FIVE-22, COMB-FIVE-23 |
+| [Table of general binary codes](https://aeb.win.tue.nl/codes/binary-1.html) | database | source_read | not retained; citation/application boundary recorded | 2 uses; COMB-FIVE-22, COMB-FIVE-23, COMB-SEVEN-COST, COMB-SEVEN-EXTENSION |
 | [Tail bounds for counts of zeros and eigenvalues, and an application to ratios](https://arxiv.org/pdf/1502.05658v3) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-HECKE-DYADIC-SIGNED-SMOOTH-REFLECTION |
 | [Tail probabilities of St. Petersburg sums, trimmed sums, and their limit](https://arxiv.org/pdf/1507.02846) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-HECKE-ST-PETERSBURG |
 | [Takasaki, Sections 2--3](https://arxiv.org/html/nlin/0610073v2) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |

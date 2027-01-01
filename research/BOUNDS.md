@@ -1669,6 +1669,14 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | COMB-FIVE-22 | proved | Least number of five-factor readings | The displayed binary (22,64,10) code of rank 11 in the affine minor model with at most five factors per index | exact: 13 |  |
 | COMB-FIVE-23 | proved | Maximum size of a uniformly quadratically encoded binary code | Length 23 with minimum distance at least ten or length 22 with minimum distance at least nine, translation kernel dimension at least two | exact: 64 |  |
 | COMB-FIVE-23 | proved | Maximum size of a binary code | Length 23, minimum distance at least ten and translation kernel of dimension at least four | exact: 64 |  |
+| COMB-SEVEN-EXTENSION | proved | Covering radius | Each of the three displayed binary (22,64,10) codes | exact: 8 |  |
+| COMB-SEVEN-EXTENSION | proved | Maximum code size | Binary length 23 and distance at least ten containing a displayed 64-word code with any one position appended | exact: 64 |  |
+| COMB-SEVEN-EXTENSION | proved | Maximum code size | Binary length 23 and distance at least ten containing 64 words whose projections are quadratic functions of six bits agreeing with f₂ on at least 41 labelled inputs | exact: 76 |  |
+| COMB-SEVEN-EXTENSION | proved | Maximum code size | Binary length 22 and distance at least nine containing 64 distinct words f₂(x)+w h(x) for a fixed mask w and degree at most two function h in the six original input bits | exact: 76 |  |
+| COMB-SEVEN-COST | proved | Number of genuinely quadratic coordinates | Seven binary inputs, quadratic encoder with each polar rank at most two, even length-23 code of size 128 and distance at least ten with trivial translation kernel | lower: 9 |  |
+| COMB-SEVEN-GROUPS | proved | Sufficient number of available primes | Finite table for affine binary minor readings of order at most two, allowing repeated twists | upper: 10 |  |
+| COMB-SEVEN-GROUPS | proved | Prime factors per index | Mixed-class ten-prime table for four-factor group readings | exact: 4 |  |
+| COMB-SEVEN-GROUPS | proved | Two-primary Tate–Shafarevich group order | Rank-zero twist corresponding to bit b of the four-factor table | exact: 4^(1−b) |  |
 | COMB-THETA-PARITY-FIELDS | proved | Governing field degree | Nonempty parity support T in the transposition graph at 431, product P_T and dyadic ramification indicator eta_T | exact: 24 |  |
 | COMB-THETA-PARITY-FIELDS | proved | Absolute governing field discriminant | Nonempty parity support T in the transposition graph at 431, product P_T and dyadic ramification indicator eta_T | exact: 2^(24 eta_T)(431 P_T)^12 |  |
 | COMB-THETA-UNIFORM-COUNTS | proved | Euclidean deviation of word counts from M/2^b | Eligible primes in (z,2z] with parameters M, m, S and z as in (4), any binary linear map | upper: 4 M d_m log(2z) (R_m(S)+log(2z))/sqrt(z) |  |

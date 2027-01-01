@@ -126,6 +126,9 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Asymptotically good nonlinear codes with five prime factors | Internal result | proved | [Source](FIVE_FACTOR_CODES.md) |
 | Three inequivalent binary codes of length 22 and distance ten | Internal result | proved | [Source](FIVE_FACTOR_CODES.md) |
 | Translation kernels at length 23 and distance ten | Internal result | proved | [Source](FIVE_FACTOR_CODES.md) |
+| Covering radii and a sharp limit on extensions of the length-22 examples | Internal result | proved | [Source](SEVEN_BIT_CODES.md) |
+| At least nine nonlinear coordinates in the even seven-bit problem with trivial kernel | Internal result | proved | [Source](SEVEN_BIT_CODES.md) |
+| Exact two-primary Tate–Shafarevich group patterns with four prime factors | Internal result | proved | [Source](SEVEN_BIT_CODES.md) |
 | Uniform codeword laws with all coefficients nonzero | Internal result | proved | [Source](THETA_GRAPH.md) |
 | Uniform graph cuts from four-prime coefficients modulo eight | Internal result | proved | [Source](THETA_CUTS.md) |
 | Potts partition functions and chromatic polynomials from prime densities | Internal result | proved | [Source](THETA_CUTS.md) |
@@ -279,6 +282,9 @@ Scope limits:
 - With five prime factors per index, concatenation gives asymptotically good nonlinear codes. Direct quadratic constructions of full binary span attain every rate below the binary Gilbert–Varshamov rate for fixed relative distance between zero and one half.
 - At length 22 three inequivalent codes of size 64 and distance ten match the unrestricted lower record and exceed the linear distance bound of nine. With five factors allowed, the ranks 9, 10 and 11 examples require 7, 11 and 13 five-factor readings respectively.
 - At binary length 23 and distance at least ten, 64 words is the exact maximum if the translation kernel has dimension at least four. For uniform quadratic outputs, dimension at least two suffices.
+- Each of the three length-22 examples has covering radius eight, ruling out a distance-ten extension preserving all 64 projected words at length 23. At length 22 and distance nine, allowing a single-mask quadratic change to the third example gives a maximum of 76 words.
+- At length 23 and distance ten, an even 128-word code with trivial translation kernel encoded by seven bits and quadratic coordinates of polar rank at most two needs at least nine nonlinear coordinates. Unrestricted existence remains open.
+- A table of ten primes turns binary minors of order at most two into rank-zero twists with four prime factors, preserving Hamming distances in the isomorphism types of the two-primary Tate–Shafarevich groups. Twists can recur in this table.
 - Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.
 - Direct four-vertex Pfaffian checks on one fixed subset per bit obey a dimension-distance obstruction to expansion. Two-term equalities between different readings of the same bit permit expanding check graphs. The degree-four lift after merging gives rate at least 1/4, relative distance above 1/128 and linear-time correction of a fixed fraction with high probability. No efficiency estimate for finding a prescribed message prime.
 - When the first bit vanishes identically, the next bit reads every binary linear code directly. Every output belongs to the code, and selection by two adjacencies gives uniform words on three quarters of admissible primes. This is optimal for the parity code under selection by rows and fixed congruences.

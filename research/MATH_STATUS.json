@@ -204689,6 +204689,182 @@
           ]
         },
         {
+          "checker": "combinatorics/replay/check_extension.py",
+          "artifact_hash": "sha256:ceb0e5447f7b099bc2307a0278be17ded37d162ac434b6d0db2da7d5e3c4ddd0",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/SEVEN_BIT_CODES.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_extension.py",
+            "combinatorics/replay/check_rank_one.cpp",
+            "combinatorics/replay/check_five_factor_codes.py"
+          ],
+          "id": "COMB-SEVEN-EXTENSION",
+          "title": "Covering radii and a sharp limit on extensions of the length-22 examples",
+          "scope": "All three displayed binary (22,64,10) codes have covering radius eight. With any one of these codes kept after puncturing, no word can be added at length 23 and distance ten. Among binary codes of length 22 and minimum distance at least nine containing 64 distinct words f₂(x)+w h(x) with a fixed binary mask w and a Boolean polynomial h of degree at most two on the six original bits, the maximum size is 76. The same sharp bound holds for quadratic projections agreeing with f₂ on at least 41 labelled inputs, also after parity extension to length 23.",
+          "proof_type": "written with finite checks",
+          "verification_note": "The Python checker tests covering radii and encodes the proposed extension as an exact satisfiability problem. The C++ checker enumerates single-mask perturbations and tests compatibility of all additional words. The maximum applies only with the prescribed form of the first 64 words.",
+          "sources": [
+            {
+              "path": "combinatorics/SEVEN_BIT_CODES.md",
+              "sha256": "d3cc0acf519e83498ffc2e73bd9d2ba429034a3d835e8ebc54f46fc7436b5f7a",
+              "locator": "The proposed extension"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Covering radius",
+              "sense": "exact",
+              "domain": "Each of the three displayed binary (22,64,10) codes",
+              "units": "bits",
+              "value": 8
+            },
+            {
+              "quantity": "Maximum code size",
+              "sense": "exact",
+              "domain": "Binary length 23 and distance at least ten containing a displayed 64-word code with any one position appended",
+              "units": "words",
+              "value": 64
+            },
+            {
+              "quantity": "Maximum code size",
+              "sense": "exact",
+              "domain": "Binary length 23 and distance at least ten containing 64 words whose projections are quadratic functions of six bits agreeing with f₂ on at least 41 labelled inputs",
+              "units": "words",
+              "value": 76
+            },
+            {
+              "quantity": "Maximum code size",
+              "sense": "exact",
+              "domain": "Binary length 22 and distance at least nine containing 64 distinct words f₂(x)+w h(x) for a fixed mask w and degree at most two function h in the six original input bits",
+              "units": "words",
+              "value": 76
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "combinatorics/replay/check_rank_one.cpp",
+              "sha256": "4288cf34480c038e78625c4aa78ac80c7125e58da0ffb7b60fec8131c95224f1"
+            },
+            {
+              "path": "combinatorics/replay/check_five_factor_codes.py",
+              "sha256": "5e7aad5a8b2de97febcdfc19f83877ccbd7bc418363c467d874bc3a2437e564a"
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_eight_products.cpp",
+          "artifact_hash": "sha256:ee185fb4df0d419afe551b807a5759f02e1a4bd820026e2cedf34672ae71d270",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/SEVEN_BIT_CODES.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_eight_products.cpp",
+            "combinatorics/replay/search_seven.cpp"
+          ],
+          "id": "COMB-SEVEN-COST",
+          "title": "At least nine nonlinear coordinates in the even seven-bit problem with trivial kernel",
+          "scope": "A seven-variable quadratic encoder for an even binary code of length 23, size 128, minimum distance at least ten and trivial translation kernel, with polar rank at most two in every coordinate, requires at least nine genuinely quadratic coordinates. The unrestricted existence question remains open.",
+          "proof_type": "written with finite checks",
+          "verification_note": "The exact checker tests 1,253,144 graph and hyperplane cases. The separate search over five million proposals found distance eight with 616 short pairs. A wider search without the rank-two restriction found distance eight with 592 short pairs. This search does not prove a bound on the remaining cases or on unrestricted binary codes.",
+          "sources": [
+            {
+              "path": "combinatorics/SEVEN_BIT_CODES.md",
+              "sha256": "d3cc0acf519e83498ffc2e73bd9d2ba429034a3d835e8ebc54f46fc7436b5f7a",
+              "locator": "How many nonlinear coordinates"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Number of genuinely quadratic coordinates",
+              "sense": "lower",
+              "domain": "Seven binary inputs, quadratic encoder with each polar rank at most two, even length-23 code of size 128 and distance at least ten with trivial translation kernel",
+              "units": "coordinates",
+              "value": 9
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "combinatorics/replay/search_seven.cpp",
+              "sha256": "19ad943bad29c5687f94482566b1116f039f25a664729ad9f1b4bfa85ba405cb"
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_four_factor_groups.py",
+          "artifact_hash": "sha256:28b8d2092181e3667921122ef34e243ffae97dfa6ab632881e6dfd68c148b984",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/SEVEN_BIT_CODES.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_four_factor_groups.py",
+            "combinatorics/replay/check_five_factor_codes.py",
+            "../unpublished/universal-binary-codes/verify.py",
+            "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp"
+          ],
+          "id": "COMB-SEVEN-GROUPS",
+          "title": "Exact two-primary Tate–Shafarevich group patterns with four prime factors",
+          "scope": "A fixed table of ten primes realizes every affine minor reading of order at most two by a twist with four distinct prime factors. The rank is zero and the complete two-primary Tate–Shafarevich group is trivial for a one and (ℤ/2)² for a zero. The resulting group lists preserve all Hamming distances, including distance ten in the three length-22 examples. The finite table permits repeated twists. For affine products plus an affine form fresh column choices also give distinct indices within each word.",
+          "proof_type": "written with finite checks",
+          "verification_note": "The SageMath checker replays signed lattice counts for the two tables and tests all 4,224 entries of the three length-22 examples. The group identification uses the theta normalization and ordinary comparison. Only the two-primary part is asserted.",
+          "sources": [
+            {
+              "path": "combinatorics/SEVEN_BIT_CODES.md",
+              "sha256": "d3cc0acf519e83498ffc2e73bd9d2ba429034a3d835e8ebc54f46fc7436b5f7a",
+              "locator": "Exact groups with four factors"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Sufficient number of available primes",
+              "sense": "upper",
+              "domain": "Finite table for affine binary minor readings of order at most two, allowing repeated twists",
+              "units": "primes",
+              "value": 10
+            },
+            {
+              "quantity": "Prime factors per index",
+              "sense": "exact",
+              "domain": "Mixed-class ten-prime table for four-factor group readings",
+              "units": "prime factors",
+              "value": 4
+            },
+            {
+              "quantity": "Two-primary Tate–Shafarevich group order",
+              "sense": "exact",
+              "domain": "Rank-zero twist corresponding to bit b of the four-factor table",
+              "units": "elements",
+              "expression": "4^(1−b)"
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "combinatorics/replay/check_five_factor_codes.py",
+              "sha256": "5e7aad5a8b2de97febcdfc19f83877ccbd7bc418363c467d874bc3a2437e564a"
+            },
+            {
+              "path": "../unpublished/universal-binary-codes/verify.py",
+              "sha256": "bc745f26244482ea37587871507af32a494ad511d63daa83bc2c88aa5e2850b6"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
+              "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe"
+            }
+          ]
+        },
+        {
           "checker": null,
           "artifact_hash": null,
           "independent_replay": false,
@@ -208672,6 +208848,9 @@
         "With five prime factors per index, concatenation gives asymptotically good nonlinear codes. Direct quadratic constructions of full binary span attain every rate below the binary Gilbert–Varshamov rate for fixed relative distance between zero and one half.",
         "At length 22 three inequivalent codes of size 64 and distance ten match the unrestricted lower record and exceed the linear distance bound of nine. With five factors allowed, the ranks 9, 10 and 11 examples require 7, 11 and 13 five-factor readings respectively.",
         "At binary length 23 and distance at least ten, 64 words is the exact maximum if the translation kernel has dimension at least four. For uniform quadratic outputs, dimension at least two suffices.",
+        "Each of the three length-22 examples has covering radius eight, ruling out a distance-ten extension preserving all 64 projected words at length 23. At length 22 and distance nine, allowing a single-mask quadratic change to the third example gives a maximum of 76 words.",
+        "At length 23 and distance ten, an even 128-word code with trivial translation kernel encoded by seven bits and quadratic coordinates of polar rank at most two needs at least nine nonlinear coordinates. Unrestricted existence remains open.",
+        "A table of ten primes turns binary minors of order at most two into rank-zero twists with four prime factors, preserving Hamming distances in the isomorphism types of the two-primary Tate–Shafarevich groups. Twists can recur in this table.",
         "Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.",
         "Direct four-vertex Pfaffian checks on one fixed subset per bit obey a dimension-distance obstruction to expansion. Two-term equalities between different readings of the same bit permit expanding check graphs. The degree-four lift after merging gives rate at least 1/4, relative distance above 1/128 and linear-time correction of a fixed fraction with high probability. No efficiency estimate for finding a prescribed message prime.",
         "When the first bit vanishes identically, the next bit reads every binary linear code directly. Every output belongs to the code, and selection by two adjacencies gives uniform words on three quarters of admissible primes. This is optimal for the parity code under selection by rows and fixed congruences.",
@@ -902165,6 +902344,58 @@
         "assessment": "Parity extension after puncturing preserves size and a four-dimensional translation subgroup. For this subgroup a code is a union of cosets, and the compatibility check bounds their number by four. For quadratic outputs the density of distances divisible by four and split character inequalities exclude two independent periods at size 128 or larger. A six-dimensional linear example attains both bounds."
       },
       {
+        "id": "RULE-COMB-SEVEN-EXTENSION",
+        "premises": [
+          "COMB-FIVE-22"
+        ],
+        "conclusion": "COMB-SEVEN-EXTENSION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/SEVEN_BIT_CODES.md",
+          "sha256": "d3cc0acf519e83498ffc2e73bd9d2ba429034a3d835e8ebc54f46fc7436b5f7a",
+          "locator": "The proposed extension"
+        },
+        "assessment": "Puncture the last bit to reduce a cross distance of ten to nine, which the covering radius excludes. With one switching mask, pairs made too close force equal switch values. Enumerate the surviving quadratic switches and bound mutually compatible additions."
+      },
+      {
+        "id": "RULE-COMB-SEVEN-COST",
+        "premises": [
+          "COMB-FIVE-22",
+          "COMB-FIVE-23"
+        ],
+        "conclusion": "COMB-SEVEN-COST",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/SEVEN_BIT_CODES.md",
+          "sha256": "d3cc0acf519e83498ffc2e73bd9d2ba429034a3d835e8ebc54f46fc7436b5f7a",
+          "locator": "How many nonlinear coordinates"
+        },
+        "assessment": "Use the kernel and parity restrictions to reduce eight products to hyperplane restrictions of graph systems. Test the necessary directional distance constraints and the compatibility of the fifteen remaining affine coordinates in every surviving case."
+      },
+      {
+        "id": "RULE-COMB-SEVEN-GROUPS",
+        "premises": [
+          "COMB-FIVE-22",
+          "COMB-UBC-MATCHINGS",
+          "ARITH-UBC-THETA-RATIO",
+          "ARITH-UBC-ORDINARY-RATIO",
+          "ARITH-UBC-GRAPH-KERNEL",
+          "ARITH-UBC-SHA",
+          "ARITH-UBC-PAIRING-ROW"
+        ],
+        "conclusion": "COMB-SEVEN-GROUPS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/SEVEN_BIT_CODES.md",
+          "sha256": "d3cc0acf519e83498ffc2e73bd9d2ba429034a3d835e8ebc54f46fc7436b5f7a",
+          "locator": "Exact groups with four factors"
+        },
+        "assessment": "Use mixed prime classes so the fourfold product is three modulo four. Signed counts give the dyadic length, and the alternating pairing determines the group at lengths zero and two. The first-pairing law on a prescribed row supplies fresh representatives for the affine product construction."
+      },
+      {
         "id": "RULE-ARITH-LEHMER-E8-SHARING",
         "premises": [
           "EXT-ARITH-LEHMER-DAVIDSON",
@@ -1068796,6 +1069027,14 @@
                 "COMB-FIVE-22",
                 "COMB-FIVE-23"
               ]
+            },
+            {
+              "path": "combinatorics/SEVEN_BIT_CODES.md",
+              "locator": "How many nonlinear coordinates, Krawtchouk convention",
+              "role": "context",
+              "nodes": [
+                "COMB-SEVEN-COST"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1069016,6 +1069255,15 @@
                 "COMB-FIVE-22",
                 "COMB-FIVE-23"
               ]
+            },
+            {
+              "path": "combinatorics/SEVEN_BIT_CODES.md",
+              "locator": "The proposed extension, length-23 unrestricted bounds",
+              "role": "context",
+              "nodes": [
+                "COMB-SEVEN-EXTENSION",
+                "COMB-SEVEN-COST"
+              ]
             }
           ]
         },
@@ -1069039,6 +1069287,33 @@
               "role": "context",
               "nodes": [
                 "COMB-FIVE-22"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-SEVEN-DANIELSEN-PARKER",
+          "title": "On the Classification of All Self-Dual Additive Codes over GF(4) of Length up to 12",
+          "citation": "L. E. Danielsen and M. G. Parker, arXiv:math/0504522.",
+          "identifiers": {
+            "arxiv": "math/0504522"
+          },
+          "urls": [
+            "https://arxiv.org/abs/math/0504522",
+            "https://arxiv.org/pdf/math/0504522"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Theorem 6 represents each self-dual additive code over GF(4) by an equivalent graph code. Theorem 11 shows that local complementation preserves code equivalence. The seven-bit note supplies its own reduction for the product coordinates.",
+          "uses": [
+            {
+              "path": "combinatorics/SEVEN_BIT_CODES.md",
+              "locator": "How many nonlinear coordinates, graph representations and local complementation",
+              "role": "context",
+              "nodes": [
+                "COMB-SEVEN-COST"
               ]
             }
           ]
@@ -1463515,6 +1463790,128 @@
           ],
           "gaps": [],
           "explanation": "Bound the isolated and boundary payments at four and five high neighbours, including the extra transfer from two pairs of fives.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/SEVEN_BIT_CODES.md",
+          "sha256": "d3cc0acf519e83498ffc2e73bd9d2ba429034a3d835e8ebc54f46fc7436b5f7a",
+          "role": "proof",
+          "claims": [
+            "COMB-SEVEN-EXTENSION",
+            "COMB-SEVEN-COST",
+            "COMB-SEVEN-GROUPS"
+          ],
+          "dependencies": [
+            "COMB-FIVE-22",
+            "COMB-FIVE-23",
+            "COMB-UBC-MATCHINGS",
+            "ARITH-UBC-THETA-RATIO",
+            "ARITH-UBC-ORDINARY-RATIO",
+            "ARITH-UBC-GRAPH-KERNEL",
+            "ARITH-UBC-SHA",
+            "ARITH-UBC-PAIRING-ROW"
+          ],
+          "gaps": [],
+          "explanation": "Covering and extension limits, a lower bound for nonlinear coordinates and an isometric realization in two-primary groups.",
+          "statements": [
+            {
+              "locator": "Theorem (Keeping the first half).** Each \\(C_i\\) has covering",
+              "kind": "theorem",
+              "line": 15,
+              "title": "Theorem (Keeping the first half).** Each \\(C_i\\) has covering",
+              "nodes": [
+                "COMB-SEVEN-EXTENSION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (At least nine products).** Suppose an injective quadratic",
+              "kind": "theorem",
+              "line": 125,
+              "title": "Theorem (At least nine products).** Suppose an injective quadratic",
+              "nodes": [
+                "COMB-SEVEN-COST"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Four factors).** For any binary code given by simultaneous",
+              "kind": "proposition",
+              "line": 382,
+              "title": "Proposition (Four factors).** For any binary code given by simultaneous",
+              "nodes": [
+                "COMB-SEVEN-GROUPS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_extension.py",
+          "sha256": "ceb0e5447f7b099bc2307a0278be17ded37d162ac434b6d0db2da7d5e3c4ddd0",
+          "role": "evidence",
+          "claims": [
+            "COMB-SEVEN-EXTENSION"
+          ],
+          "dependencies": [
+            "COMB-FIVE-22"
+          ],
+          "gaps": [],
+          "explanation": "Test covering radii for all three examples and check the exact constraints for the proposed seventh input.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/replay/check_rank_one.cpp",
+          "sha256": "4288cf34480c038e78625c4aa78ac80c7125e58da0ffb7b60fec8131c95224f1",
+          "role": "evidence",
+          "claims": [
+            "COMB-SEVEN-EXTENSION"
+          ],
+          "dependencies": [
+            "COMB-FIVE-22"
+          ],
+          "gaps": [],
+          "explanation": "Exhaust the single-mask quadratic perturbations of the third example and their mutually compatible additions.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/replay/check_eight_products.cpp",
+          "sha256": "ee185fb4df0d419afe551b807a5759f02e1a4bd820026e2cedf34672ae71d270",
+          "role": "evidence",
+          "claims": [
+            "COMB-SEVEN-COST"
+          ],
+          "dependencies": [
+            "COMB-FIVE-23"
+          ],
+          "gaps": [],
+          "explanation": "Test the graph and hyperplane cases for eight nonlinear outputs and the necessary affine-column constraints.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/replay/search_seven.cpp",
+          "sha256": "19ad943bad29c5687f94482566b1116f039f25a664729ad9f1b4bfa85ba405cb",
+          "role": "evidence",
+          "claims": [
+            "COMB-SEVEN-COST"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Replay a finite heuristic search for even length-23 codes. No exclusion or optimality result follows from this search.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/replay/check_four_factor_groups.py",
+          "sha256": "28b8d2092181e3667921122ef34e243ffae97dfa6ab632881e6dfd68c148b984",
+          "role": "evidence",
+          "claims": [
+            "COMB-SEVEN-GROUPS"
+          ],
+          "dependencies": [
+            "COMB-FIVE-22"
+          ],
+          "gaps": [],
+          "explanation": "Check both four-factor tables by signed counts, then verify every group pattern and distance on the three codes.",
           "statements": []
         }
       ]

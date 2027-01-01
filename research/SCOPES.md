@@ -134334,6 +134334,12 @@ At length 22 three inequivalent codes of size 64 and distance ten match the unre
 
 At binary length 23 and distance at least ten, 64 words is the exact maximum if the translation kernel has dimension at least four. For uniform quadratic outputs, dimension at least two suffices.
 
+Each of the three length-22 examples has covering radius eight, ruling out a distance-ten extension preserving all 64 projected words at length 23. At length 22 and distance nine, allowing a single-mask quadratic change to the third example gives a maximum of 76 words.
+
+At length 23 and distance ten, an even 128-word code with trivial translation kernel encoded by seven bits and quadratic coordinates of polar rank at most two needs at least nine nonlinear coordinates. Unrestricted existence remains open.
+
+A table of ten primes turns binary minors of order at most two into rank-zero twists with four prime factors, preserving Hamming distances in the isomorphism types of the two-primary Tate–Shafarevich groups. Twists can recur in this table.
+
 Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.
 
 Direct four-vertex Pfaffian checks on one fixed subset per bit obey a dimension-distance obstruction to expansion. Two-term equalities between different readings of the same bit permit expanding check graphs. The degree-four lift after merging gives rate at least 1/4, relative distance above 1/128 and linear-time correction of a fixed fraction with high probability. No efficiency estimate for finding a prescribed message prime.
@@ -136015,6 +136021,48 @@ The rank-four weights give a strict comparison at every positively charged verte
 **Current blockers:** none in declared routes.
 
 **Verification limits:** The C++ checker excludes five mutually compatible cosets of an even four-dimensional kernel and supplies a witness for 64 words. The Python checker verifies integer inequalities on 213 block profiles. The written reduction handles codes of either parity and larger translation kernels. No unrestricted length-23 upper bound of 64 follows.
+
+### COMB-SEVEN-EXTENSION
+
+[Covering radii and a sharp limit on extensions of the length-22 examples](combinatorics/SEVEN_BIT_CODES.md)
+
+**Exact scope:** All three displayed binary (22,64,10) codes have covering radius eight. With any one of these codes kept after puncturing, no word can be added at length 23 and distance ten. Among binary codes of length 22 and minimum distance at least nine containing 64 distinct words f₂(x)+w h(x) with a fixed binary mask w and a Boolean polynomial h of degree at most two on the six original bits, the maximum size is 76. The same sharp bound holds for quadratic projections agreeing with f₂ on at least 41 labelled inputs, also after parity extension to length 23.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The Python checker tests covering radii and encodes the proposed extension as an exact satisfiability problem. The C++ checker enumerates single-mask perturbations and tests compatibility of all additional words. The maximum applies only with the prescribed form of the first 64 words.
+
+### COMB-SEVEN-COST
+
+[At least nine nonlinear coordinates in the even seven-bit problem with trivial kernel](combinatorics/SEVEN_BIT_CODES.md)
+
+**Exact scope:** A seven-variable quadratic encoder for an even binary code of length 23, size 128, minimum distance at least ten and trivial translation kernel, with polar rank at most two in every coordinate, requires at least nine genuinely quadratic coordinates. The unrestricted existence question remains open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The exact checker tests 1,253,144 graph and hyperplane cases. The separate search over five million proposals found distance eight with 616 short pairs. A wider search without the rank-two restriction found distance eight with 592 short pairs. This search does not prove a bound on the remaining cases or on unrestricted binary codes.
+
+### COMB-SEVEN-GROUPS
+
+[Exact two-primary Tate–Shafarevich group patterns with four prime factors](combinatorics/SEVEN_BIT_CODES.md)
+
+**Exact scope:** A fixed table of ten primes realizes every affine minor reading of order at most two by a twist with four distinct prime factors. The rank is zero and the complete two-primary Tate–Shafarevich group is trivial for a one and (ℤ/2)² for a zero. The resulting group lists preserve all Hamming distances, including distance ten in the three length-22 examples. The finite table permits repeated twists. For affine products plus an affine form fresh column choices also give distinct indices within each word.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The SageMath checker replays signed lattice counts for the two tables and tests all 4,224 entries of the three length-22 examples. The group identification uses the theta normalization and ordinary comparison. Only the two-primary part is asserted.
 
 ### COMB-THETA-NONZERO-LAWS
 
