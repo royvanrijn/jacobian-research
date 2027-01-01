@@ -198513,7 +198513,7 @@
           "sources": [
             {
               "path": "arithmetic/x1020-search/README.md",
-              "sha256": "b451a89290280d817c0b142d664197beb17b9919ff97073fd64b603f7c6eb647",
+              "sha256": "eae00d1219befae31223816f3c568f35f74eb0d1f6602c96f8f12a7a4dba739c",
               "locator": "Certificates"
             },
             {
@@ -198568,7 +198568,7 @@
           "sources": [
             {
               "path": "arithmetic/x1020-search/README.md",
-              "sha256": "b451a89290280d817c0b142d664197beb17b9919ff97073fd64b603f7c6eb647",
+              "sha256": "eae00d1219befae31223816f3c568f35f74eb0d1f6602c96f8f12a7a4dba739c",
               "locator": "Conditional analytic bounds"
             },
             {
@@ -600483,7 +600483,7 @@
         "sources": [
           {
             "path": "arithmetic/x1020-search/README.md",
-            "sha256": "b451a89290280d817c0b142d664197beb17b9919ff97073fd64b603f7c6eb647",
+            "sha256": "eae00d1219befae31223816f3c568f35f74eb0d1f6602c96f8f12a7a4dba739c",
             "locator": "Certificates"
           },
           {
@@ -600556,7 +600556,7 @@
         "sources": [
           {
             "path": "arithmetic/x1020-search/README.md",
-            "sha256": "b451a89290280d817c0b142d664197beb17b9919ff97073fd64b603f7c6eb647",
+            "sha256": "eae00d1219befae31223816f3c568f35f74eb0d1f6602c96f8f12a7a4dba739c",
             "locator": "Conditional analytic bounds"
           },
           {
@@ -921067,7 +921067,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/x1020-search/README.md",
-          "sha256": "b451a89290280d817c0b142d664197beb17b9919ff97073fd64b603f7c6eb647",
+          "sha256": "eae00d1219befae31223816f3c568f35f74eb0d1f6602c96f8f12a7a4dba739c",
           "locator": "Certificates"
         },
         "dependency_coverage": "partial"
@@ -921082,7 +921082,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/x1020-search/README.md",
-          "sha256": "b451a89290280d817c0b142d664197beb17b9919ff97073fd64b603f7c6eb647",
+          "sha256": "eae00d1219befae31223816f3c568f35f74eb0d1f6602c96f8f12a7a4dba739c",
           "locator": "Conditional analytic bounds"
         },
         "dependency_coverage": "partial"
@@ -1087448,6 +1087448,36 @@
           "verification": "source_read",
           "title_status": "source_title",
           "verification_basis": "Read the GRH rank inequality and checked the even compactly supported test window and nonzero integral hypotheses. The two interval evaluations only need the bound for a single test function each."
+        },
+        {
+          "id": "REF-ARITH-ICARM-X1020-SIZE",
+          "title": "Elliptic Curve Rank Leaderboard",
+          "citation": "ICARM, NSF DMS 2425401. Overall size records in the 1 January 2027 database, with verifier and placement source at 3a00184c9531346e15c31a33354174ab60c9eb1d.",
+          "urls": [
+            "https://elliptic-rank.icarm.cloud/database.json",
+            "https://elliptic-rank.icarm.cloud/curve/8519",
+            "https://elliptic-rank.icarm.cloud/curve/8180",
+            "https://elliptic-rank.icarm.cloud/curve/9011",
+            "https://elliptic-rank.icarm.cloud/curve/6652",
+            "https://github.com/icarm/elliptic-rank/blob/3a00184c9531346e15c31a33354174ab60c9eb1d/src/verify.ts",
+            "https://github.com/icarm/elliptic-rank/blob/3a00184c9531346e15c31a33354174ab60c9eb1d/src/gate.ts"
+          ],
+          "resource_type": "database",
+          "verification": "source_read",
+          "title_status": "source_title",
+          "verification_basis": "Compared all 9,449 entries by rank threshold. Checked the metric definitions and four example rows. This supplies context only.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/x1020-search/README.md",
+              "locator": "ICARM size comparison",
+              "role": "context",
+              "nodes": [
+                "ARITH-X1020-SPECIALIZATION-SEARCH",
+                "SRC-ARITH-X1020-SPECIALIZATION-DATA"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1488002,7 +1488032,7 @@
         },
         {
           "path": "arithmetic/x1020-search/README.md",
-          "sha256": "b451a89290280d817c0b142d664197beb17b9919ff97073fd64b603f7c6eb647",
+          "sha256": "eae00d1219befae31223816f3c568f35f74eb0d1f6602c96f8f12a7a4dba739c",
           "role": "proof",
           "claims": [
             "ARITH-X1020-SPECIALIZATION-SEARCH",
@@ -1488016,7 +1488046,7 @@
           ],
           "gaps": [],
           "statements": [],
-          "explanation": "Certificates, bounded search, odd-sign follow-up and conditional analytic bounds."
+          "explanation": "Rational point certificates, ICARM size comparison, bounded search and conditional analytic bounds."
         },
         {
           "path": "arithmetic/x1020-search/witnesses.json",
@@ -1488168,6 +1488198,32 @@
           "gaps": [],
           "statements": [],
           "explanation": "Pinned explicit-formula replay, full prime sieve and sampled trace checks."
+        },
+        {
+          "path": "arithmetic/x1020-search/icarm.json",
+          "sha256": "6ead3a4b5a8e078c98a853a03ec9c97bd2f78062399b939fc0b69f2d3307f350",
+          "role": "evidence",
+          "claims": [
+            "ARITH-X1020-SPECIALIZATION-SEARCH",
+            "SRC-ARITH-X1020-SPECIALIZATION-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Snapshot minima, hypothetical placements and additional discriminant supports."
+        },
+        {
+          "path": "arithmetic/x1020-search/icarm.py",
+          "sha256": "1118d5f0f8d33678fdd5b7cad93047f728a0f50db3eaae862c6ae9896df8dc05",
+          "role": "evidence",
+          "claims": [
+            "ARITH-X1020-SPECIALIZATION-SEARCH",
+            "SRC-ARITH-X1020-SPECIALIZATION-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Compute ICARM size fields on the global minimal models and compare at the certified rank thresholds."
         }
       ]
     },

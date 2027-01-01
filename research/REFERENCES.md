@@ -4,7 +4,7 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 3636 cited resources; 1360 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 3637 cited resources; 1360 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
@@ -1321,6 +1321,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Elliptic Curve Data](https://johncremona.github.io/ecdata/) | dataset | source_read | not retained; citation/application boundary recorded | 4 uses; ARITH-ABC-FREY-MONODROMY-NORM-HEIGHT, ARITH-HECKE-SCALAR-SELMER-PAIR, ARITH-HECKE-WATKINS-RANK |
 | [Elliptic curve rank growth in multi-quadratic extensions](https://arxiv.org/pdf/2610.31925v2#page=2) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-HECKE-431-RANK-DICHOTOMY, ARITH-HECKE-HEIGHT-RANK-DICHOTOMY |
 | [Elliptic Curve Rank Leaderboard](https://elliptic-rank.icarm.cloud/curve/5643) | database | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-HECKE-LI-SEXTIC-THREE-RANKS, ARITH-HECKE-THREE-SELMER-GAP-SEVENTEEN, CERT-ARITH-LI-SEXTIC, CERT-ARITH-RECORD-THREE-CLASSES |
+| [Elliptic Curve Rank Leaderboard](https://elliptic-rank.icarm.cloud/database.json) | database | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-X1020-SPECIALIZATION-SEARCH, SRC-ARITH-X1020-SPECIALIZATION-DATA |
 | [Elliptic curve with LMFDB label 17.a3 (Cremona label 17a1)](https://www.lmfdb.org/EllipticCurve/Q/17/a/3) | dataset | source_read | not retained; citation/application boundary recorded | 1 uses; COMB-ODD-TWO-LEVELS |
 | [Elliptic Curves](https://www.jmilne.org/math/Books/ectext6.pdf) | book | source_read | [arithmetic/sources/milne-elliptic-curves-2006.pdf](arithmetic/sources/milne-elliptic-curves-2006.pdf) :: ChapterII Theorem4.1 pp62-63/Lemma5.9 p67; ChapterIV height interfacespp121-122/131 | 27 uses; ARITH-ELLIPTIC-CLASS-GROUP-RATIONAL-SHA-SEQUENCE, ARITH-ELLIPTIC-EXCEPTION-MATCHING-COUNT, ARITH-ELLIPTIC-FIVE-SATURATION-AND-53-IMAGE, ARITH-ELLIPTIC-JOINT-FIVE-ELEVEN-IMAGE, ARITH-ERDOS943-MULTIPLICATION-MAP-RESIDUE-LATTICES, ARITH-ERDOS943-PATH-PRODUCT-NORM-SQUARECLASS, ARITH-LYW-CUBE-BOX-ASYMPTOTIC, ARITH-PLANE-CUBIC-SMALL-POINTS-RANK-BOUND, ARITH-QUADRATIC-SPECTRAL-ELLIPTIC-DIVISOR-GATE, ARITH-QUADRATIC-SPECTRAL-PAIRING-CRITERION, EXT-ARITH-FIXED-CURVE-HEIGHTS, EXT-ARITH-MILNE-BOUNDED-FIELD-KUMMER, EXT-ELLIPTIC-CANONICAL-HEIGHT-LATTICE, EXT-ELLIPTIC-HASSE-FINITE-FIELD-BOUND, EXT-ELLIPTIC-LOCAL-FILTRATION-ADDITION, EXT-ELLIPTIC-NODAL-REDUCTION-GROUPS, EXT-ELLIPTIC-PADIC-COMPACT-QUOTIENTS, EXT-ELLIPTIC-SHORT-MODEL-FORMAL-ADDITION, EXT-ELLIPTIC-WEIL-DETERMINANT-IDENTITY, EXT-MILNE-COMPLEX-ELLIPTIC-MULTIPLICATION |
 | [Elliptic curves by rank](https://math.uwaterloo.ca/~mrubinst/elliptic_curves/index.html#mestre) | dataset | source_read | not retained; citation/application boundary recorded | 3 uses;  |

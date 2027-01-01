@@ -20,6 +20,64 @@ The search found no certificate for 29, 30 or 32. The point counts
 provide algebraic lower bounds. Neither saturation nor the absence of further rational points
 is asserted. The six fibres have different $j$-invariants.
 
+## ICARM size comparison
+
+**No overall size record for the six leading fibres.** We compared each
+curve to every entry with at least its certified rank lower bound, including
+higher ranks. The [ICARM database](https://elliptic-rank.icarm.cloud/database.json)
+retrieved on 1 January 2027 at 22:55 UTC contained 9,449 entries. Of these,
+440 qualified at 27 and 527 at 26. Smaller values win. Each ICARM row
+combines the best values column by column.
+
+| Parameter or minima | Rank threshold | $\log N$ | $\log\lvert\Delta\rvert$ | Faltings | Naive |
+|---|---:|---:|---:|---:|---:|
+| ICARM minima | 27 | 222.61 | 271.66 | 21.46 | 283.24 |
+| $-7401/4184$ | 27 | 310.41 | 370.99 | 29.63 | 379.49 |
+| $3183/6877$ | 27 | 320.56 | 377.45 | 30.24 | 388.26 |
+| ICARM minima | 26 | 209.57 | 249.90 | 19.54 | 258.38 |
+| $-5713/2297$ | 26 | 241.30 | 325.76 | 25.91 | 335.77 |
+| $13817/12392$ | 26 | 286.29 | 377.27 | 30.31 | 390.05 |
+| $28166/7495$ | 26 | 334.25 | 411.60 | 33.13 | 423.32 |
+| $2218/4843$ | 26 | 314.96 | 376.72 | 30.21 | 388.08 |
+
+The conductor and other three records belong respectively to entries
+[8519](https://elliptic-rank.icarm.cloud/curve/8519) and
+[8180](https://elliptic-rank.icarm.cloud/curve/8180) at 27, and to
+[9011](https://elliptic-rank.icarm.cloud/curve/9011) and
+[6652](https://elliptic-rank.icarm.cloud/curve/6652) at 26.
+The [full comparison](icarm.csv) gives each fibre's values and the
+applicable minima. None of the 365 minimal $(c_4,c_6)$ pairs occurred in
+the download. This is a database comparison only.
+
+Across all 365 fibres, none matched or beat a discriminant or height
+record. We checked 125 conductors without a record. The other 240 remain
+undetermined here and have blank cells. We used the saved bad primes,
+trial division through $10^5$ and bounded PARI factorization attempts.
+The smallest checked gap in $\log N$ was 20.60 at $-198/5$ (rank at
+least 24). For the other three fields the smallest gaps all occurred at
+$543/97$ (rank at least 25).
+
+[icarm.py](icarm.py) follows the board's
+[height definitions](https://github.com/icarm/elliptic-rank/blob/3a00184c9531346e15c31a33354174ab60c9eb1d/src/verify.ts)
+and [placement rule](https://github.com/icarm/elliptic-rank/blob/3a00184c9531346e15c31a33354174ab60c9eb1d/src/gate.ts).
+It uses global minimal models and natural logarithms. The height columns
+are $-\tfrac12\log|\operatorname{Im}(\overline{\omega_1}\omega_2)|$
+and $\log\max(|c_4|^3,c_6^2)$. PARI computes the periods at 80 decimal
+digits. The height comparisons use numerical values. Conductors are
+products of local factors after checking prime support against the
+minimal discriminant.
+
+Run `sage -python icarm.py` from this directory to reproduce the CSV
+against the [saved minima and prime supports](icarm.json).
+Add `--database /path/to/database.json` to rebuild the minima and
+placements from a full download. A later database may differ. The
+saved digest identifies the original input. We cross-checked the four
+fields on entries 8519, 9086, 8953 and 8180.
+
+This comparison uses the Elliptic Curve Rank Leaderboard maintained by
+the Institute for Computer-Aided Reasoning in Mathematics (ICARM) with
+support from NSF grant DMS 2425401.
+
 ## Certificates
 
 Write $r=a/b$ in lowest terms with $b>0$. Use the homogeneous specialization
