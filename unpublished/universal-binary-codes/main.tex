@@ -10,6 +10,7 @@
 \usepackage[colorlinks=true,allcolors=ink]{hyperref}
 \hypersetup{pdftitle={Universal Binary Codes in One Modular Form},pdfauthor={Roy van Rijn}}
 \newtheorem{theorem}{Theorem}[section]
+\newtheorem{corollary}[theorem]{Corollary}
 \newtheorem{lemma}[theorem]{Lemma}
 \newtheorem{proposition}[theorem]{Proposition}
 \newcommand{\F}{\mathbb F_2}
@@ -42,12 +43,13 @@ Optimizing separately, the least
 possible maximum number of prime factors per index is
 $2\lceil3h/4\rceil$ for $h\ge2$. The two minima hold together
 in dimensions four through eight. In dimensions nine and ten the
-optimal factor limit costs one extra prime. Matching parity makes each bit linear in a uniform adjacency
-column. Several moving primes give a uniform binary matrix
-and all its minors, even with a common prime bound. When
-the moving vertices are pairwise nonadjacent, twice each
-square submatrix's corank gives a two-Selmer dimension. When the first
-bit always vanishes, the next bit also gives every code uniformly
+optimal factor limit costs one extra prime. Several moving primes
+give all minors of a uniform binary matrix. Under affine restrictions
+on its entries we read any Boolean map and realize the uniform law
+on any set of $2^k$ words. For arbitrary word length the optimal
+worst-case factor count per minor is of order $2^{k/2}/\sqrt{k}$.
+With one moving prime and vanishing first bit, the next bit gives
+every binary linear code uniformly
 on a set of primes of relative density $3/4$. The parity code
 $(x,y,x+y)$ makes this sharp for selection by adjacencies and
 congruences.
@@ -92,8 +94,8 @@ odd-cardinality subset $S\subset F$ and read
 \end{equation}
 The quotient is an integer. Repeated subsets are allowed. Each bit
 must itself be a reading, even a coordinate identically zero.
-A code means a subspace of $\F^m$ with its coordinates in the given
-order. We call $F$ universal through dimension $h$ if every such code
+Except in Sections~7.4--7.5, a code means a subspace of $\F^m$ with
+its coordinates in the given order. We call $F$ universal through dimension $h$ if every such code
 of dimension at most $h$, for every finite $m$, can be obtained with
 all outputs in the code and all words equally frequent in natural
 density. The denominator for relative density counts admissible
@@ -157,6 +159,19 @@ uniform law on binary Grassmannians and prescribes simultaneous
 two-Selmer dimensions. Choosing primes successively only requires
 the one-prime law. For a common bound on all primes we also prove
 a bilinear estimate in the cubic field of a two-torsion point.
+
+Setting just the off-diagonal entries of a two by two matrix to
+zero lets us read two independent bits and their product. Valiant's
+path construction extends this observation to any Boolean map.
+Affine equations on the entries leave the inputs uniform, so a
+bijection onto any set of $N=2^k$ words gives its uniform law
+(Corollary~\ref{cor:nonlinear}). How much does this cost?
+A total of $O(N)$ fixed and moving primes suffices for arbitrary
+word length. To minimize the number of factors in a single reading
+we instead compress a truth table into a determinant with affine
+entries. Theorem~\ref{thm:nonlinearcost} gives matching orders of
+growth for both problems and shows why the two bounds cannot hold
+together.
 
 Section~\ref{sec:next} returns to one moving prime and asks
 what the next bit can do when the matching parity is always zero.
@@ -1201,6 +1216,214 @@ Expanding the indicator of a prescribed pattern as a product of
 half-sums of signs proves the formula.
 \end{proof}
 
+\subsection{Boolean formulas and nonlinear codes}
+
+Take two fixed vertices and two moving vertices. Require just the
+off-diagonal entries of $M$ to vanish, an event of relative
+density $1/4$. The diagonal entries $x,y$ remain independent fair
+bits in the limit. The two diagonal entries and the determinant
+give
+\[
+ \left(\frac{c(p_1q_1)}2,\frac{c(p_2q_2)}2,
+       \frac{c(3p_1p_2q_1q_2)}4\right)
+ \equiv (x,y,xy)\pmod2 .
+\]
+Thus $000,010,100,111$ occur equally often. This set contains zero
+and fails closure under addition.
+
+Here and in the next subsection we allow a code to be any nonempty
+subset of a binary cube. We condition $M$ on one nonempty affine
+subspace and read a fixed list of square minors as in
+Theorem~\ref{thm:minors}. A restriction of codimension $e$ has
+relative density $2^{-e}$. On it the matrix is uniform in the limit,
+with the same progressions and independently growing prime bounds.
+There is no condition on $B$.
+
+\begin{corollary}[Nonlinear universality]\label{cor:nonlinear}
+For any map $f:\F^k\to\F^\ell$ there is such an affine restriction
+with $k$ designated entries $x$ of $M$ free and uniform. For every
+admitted tuple the readings give $f(x)$, one normalized coefficient
+bit per coordinate. For a formula using binary AND, XOR, NOT and constants, a minor
+of order $d+1$ suffices, where $d$ counts the AND gates.
+
+The conditional relative density of a word $u$ is
+$2^{-k}|f^{-1}(u)|$. In particular a code admits a uniform reading
+in this model exactly when its size is a power of two.
+\end{corollary}
+\begin{proof}
+We use the path construction of Valiant
+\cite[Theorem 1 and Proposition 2]{Valiant} with affine entries.
+In a directed acyclic graph with source $s$ and sink $t$, sum the
+products of edge labels over paths from $s$ to $t$. A variable or
+constant uses one edge. To add two formulas, identify their sources
+and their sinks in otherwise disjoint graphs. To multiply, identify
+the first sink with the second source. These operations give XOR
+and AND. Negation adds an edge of weight one from source to sink.
+Only multiplication adds an internal vertex beyond those of the
+two subformulas, so there are $d+2$ vertices in all. Parallel edges
+combine by adding their labels, which preserves affinity.
+
+Let $D$ be the weighted adjacency matrix in topological order.
+Then $I+D$ has determinant one, and
+\[
+ ((I+D)^{-1})_{st}=(I+D+D^2+\cdots)_{st}
+\]
+is the path sum. The series terminates. Deleting row $t$ and
+column $s$ gives this sum as a determinant of order $d+1$, since
+signs disappear over $\F$. Every Boolean function has a formula,
+for instance the sum of the point indicators where it is one.
+
+For an empty output list take $m=\max(1,k)$ and $r=1$.
+Otherwise, for orders $s_1,\ldots,s_\ell$ take
+$m=k+\sum_j s_j$ and $r=\max_j s_j$. Reserve the first $k$ entries in column one for $x$.
+Give determinant $j$ its own $s_j$ fresh rows and the first
+$s_j$ columns. Equate each entry in these rectangles to
+its affine expression in $x$. All other entries are free. The
+restriction has codimension $\sum_j s_j^2$, since every equation
+solves for a different entry outside the input rows. It admits
+equally many completions for every input, including unused bits.
+Only affine relations among entries are tested, without
+selecting a desired word. Theorem~\ref{thm:minors} gives the
+pointwise readings and the fibre count.
+
+For a code of size $2^k$ choose any bijection from $\F^k$,
+including $k=0$ for a singleton. Conversely, equal fibres on any
+affine subspace force the support size to divide its cardinality,
+a power of two.
+\end{proof}
+
+A minor of order $s$ uses $2s$ selected primes and the extra
+factor $3$ for even $s$. Its degree in affine input coordinates
+is at most $s$,
+even after reducing powers by $x_i^2=x_i$. Squarefree monomials
+form a basis of the functions on a binary cube, since they span
+the point indicators and have the right cardinality. Hence the
+conjunction of $k\ge1$ bits requires order at least $k$, attained
+by the diagonal matrix. This concerns evaluation on the given
+inputs. The single bit $xy$ alone, for example, has frequency $1/4$
+of being one. Uniformity in the example comes from retaining the
+two inputs in the word.
+
+\subsection{The cost of nonlinear codes}
+
+Let $N=2^k$. Consider uniform realizations of all codes of $N$ words of
+arbitrary finite length in the preceding model. Let $P_k$ be the
+least total $m+r$ of fixed and moving primes sufficient in every
+case. Let $S_k$ be the least upper bound on the largest minor order
+when we allow any finite $m,r$. The affine space and readings may
+depend on the code. Each density limit is
+taken with its construction fixed.
+
+\begin{theorem}[Worst-case costs]\label{thm:nonlinearcost}
+As $k\to\infty$,
+\[
+ P_k=\Theta(N),\qquad S_k=\Theta\big(\sqrt{N/k}\big).
+\]
+The bound $O(\sqrt{N/k})$ on the largest minor order can be
+attained with $\log_2(m+r)=O(\sqrt{Nk})$ and requires
+$\log_2(m+r)=\Omega(\sqrt{Nk})$ in the worst case.
+The upper bounds allow
+the primes on the fixed side, the number of moving primes and
+the restriction to be chosen before the code or its length.
+\end{theorem}
+
+\begin{proof}
+Index $N$ words by the points of $\F^k$ and take as columns all
+$2^N$ Boolean functions on these points. The resulting words are
+distinct. Every other code of this size is obtained by selecting
+and repeating columns after labelling its words. In any realization
+of this particular code, different columns require different minors.
+There are at most $2^{m+r}$ choices of row and column sets, giving
+$P_k\ge N$.
+
+Conversely, take the complete binary tree of depth $k\ge1$, with the
+two edges at level $i$ labelled $1+x_i,x_i$. Direct edges away from
+the root and join all leaves to one sink by edges of weight one.
+Exactly one leaf is reached with nonzero weight. In the cofactor
+construction of Corollary~\ref{cor:nonlinear}, deleting both the
+row and the column of each unwanted leaf computes the indicator
+of the retained leaves. Thus one matrix of order $2N-1$ gives all
+the columns. As in the corollary we may reserve $k$ further rows
+for the input bits. This proves $P_k=O(N)$.
+
+For the lower bound on $S_k$ we must allow the realization of
+the code of all truth tables to use more than $k$ free bits and
+label the words in an arbitrary way. Compose it with a random affine map from $\F^k$
+into the admitted space of matrices. Choose the image of zero
+uniformly and the $k$ directions independently and uniformly in
+the translation space. Distinct inputs have independent uniform
+images, since their difference uses at least one random direction
+and the translation is independent. The expected number of
+unordered pairs giving the same word is $\binom N2/N$. Some map
+therefore hits at least $N/2$ distinct words, since every repeated
+occurrence costs at least one pair.
+
+Choose one input for each word hit. All binary patterns on these
+representatives occur among the columns. If the maximum order is
+$s$, pad smaller matrices with identity blocks. Each column now
+comes from an $s$ by $s$ matrix of affine forms in $k$ bits. There
+are only $2^{(k+1)s^2}$ such matrices, so $(k+1)s^2\ge N/2$.
+
+To bound $S_k$ from above we construct a small determinant for
+any one column. We put affine coefficients between two families
+of monomials, as in the polynomial construction of Boralevi et
+al.\ \cite[Proposition 5.2]{Boralevi}. Splitting the $k$ variables
+evenly would take about $2^{k/2}$ monomials on each side. We save
+a factor of order $\sqrt{k}$ by moving about $\log_2 k$ variables
+into the coefficients. The key is a change of coordinates on the
+Boolean cube.
+
+For $k\ge4$ put $t=\lfloor\log_2 k\rfloor-2$ and split the inputs
+into $y,v,z$ of lengths $a,b,t$, where $a+b=k-t$ and $|a-b|\le1$.
+List all $h=2^t-1-t$ squarefree monomials $M_i(z)$ of degree at
+least two. We have $h\le k/4\le a$. Change coordinates by
+\[
+ w_i=y_i+M_i(z)\quad(i\le h),\qquad w_i=y_i\quad(i>h).
+\]
+This change is its own inverse. Writing $w_S=\prod_{i\in S}w_i$
+and similarly for $v_T$, we claim that every function has the form
+\[
+             \sum_{S,T} w_S\,L_{ST}(y,v,z)\,v_T
+\]
+with affine $L_{ST}$. Expand in squarefree monomials in $w,v,z$.
+A nonlinear $z$-factor $M_i$ can be replaced by $y_i+w_i$.
+The first term goes into the affine coefficient and the second
+replaces $S$ by $S\cup\{i\}$, since $w_i^2=w_i$. This identity
+is only required on the cube.
+
+Make a tree on the $2^a$ subsets rooted at the empty set. Each
+nonempty $S$ has an incoming edge from $S\setminus\{i\}$ with
+label $w_i$, where $i=\max S$. For $i\le h$ use a direct edge
+labelled $y_i$ and a parallel path with fresh interior vertices
+and successive labels the variables of $M_i$. The path sum to
+$S$ is $w_S$. Only $2^h-1$ edges require this expansion, since
+all their endpoints are subsets of the first $h$ indices.
+Reverse the analogous tree on $b$ indices with labels $v_j$ so
+the path from $T$ to its root has weight $v_T$. Join each left
+$S$ to each right $T$ with label $L_{ST}$. Every path between
+the roots crosses once. All edge labels are affine in the original
+inputs. The cofactor has order at most
+\[
+  2^a+2^b+t2^h=O(2^{(k-t)/2})=O(\sqrt{N/k}),
+\]
+since $t2^h\le t2^{k/4}$ and $k/8<2^t\le k/4$. Thus $w$ occurs
+only in the path sums. The conditions on the primes remain affine.
+
+Finally pad these determinants to one order $s=O(\sqrt{N/k})$.
+Use $s$ moving primes and include $s$ copies of every possible
+row of $s$ affine forms, with $k$ extra rows for the inputs.
+This gives $m=k+s2^{(k+1)s}$. Selecting rows realizes each matrix
+up to a harmless permutation, even with repeated rows. Conversely
+there are at most $(m+r+1)^{2s}$ minors of order at most $s$,
+by listing the two index sets with padding. The required $2^N$
+columns force $\log_2(m+r+1)\ge N/(2s)$, proving the tradeoff.
+\end{proof}
+
+Since an order-$s$ reading uses $2s$ or $2s+1$ factors, the
+optimal worst-case factor count also has order $\sqrt{N/k}$.
+The construction can have very small selection density. These
+bounds imply no control of prime heights or saving in running time.
+
 \section{Codes in the next bit}\label{sec:next}
 
 Suppose the bit in \eqref{eq:bit} is identically zero. Can the
@@ -2019,10 +2242,11 @@ witnesses by six-vertex determinants using \eqref{eq:match}.
 For Section~\ref{sec:matrices} it counts 27 coefficients directly,
 including the seven maximal minors in the two examples. It checks
 the block rank formula on every subarray of all $2$ by $3$ matrices
-with each of the eight alternating moving blocks. The Selmer
-dimensions in the table use the kernel identification.
-The general density and the passage to six-factor coefficients
-are proved in the text.
+with each of the eight alternating moving blocks. The table's
+Selmer dimensions use the kernel identification.
+For Section~7.5, \texttt{nonlinear.py} builds affine matrices and
+checks their determinants against truth tables, including all
+four-bit functions at $(a,b,t)=(1,1,2)$.
 
 For Section~\ref{sec:small} the script tests all 1023 hyperplanes
 and verifies the weight identities as linear relations over
@@ -2036,12 +2260,10 @@ support. Edges among helpers can be arbitrary by the basis argument.
 The finite exclusions in Appendix~\ref{sec:jointproof} use
 \texttt{joint.cpp} and \texttt{pools.py}.
 
-For Section~\ref{sec:next}, \texttt{second.py} tests the binary
-linear algebra at $h=2,3,4$ over all rows and alternating forms
-on the surviving space. It also checks the sharp bound on
-triples of three-spaces in dimension four. These tests use no
-sampling of primes. The pairing comparison and the choice of
-the auxiliary primes are proved in Section~\ref{sec:next}.
+For Section~\ref{sec:next}, \texttt{second.py} tests all rows and
+alternating forms on the surviving space at $h=2,3,4$ and all
+triples of three-spaces in dimension four. These are binary checks.
+The pairing comparison and prime choices are proved in the text.
 
 \section{Proof of the joint bounds}\label{sec:jointproof}
 
@@ -2314,24 +2536,21 @@ The upper constructions and the evenness of the factor limit now
 give the asserted values of $N_{\le}$ and the two tradeoffs.
 
 \subsection{The constant count in dimension six}
-The minimal $[15,6]$ code is unique up to equivalence by
-\cite[p.~13]{CK}. Use its generator there. For each of the
-$2^{15}$ choices of the active set $X$ retain only spanning
-sets with $|X|=6+c$, $c\ge2$ by (*). For every nonzero $u$ let
-$t_u$ be its active weight and $J$ its vanishing helpers.
-Three necessary tests are
+Use the unique minimal $[15,6]$ code up to equivalence
+\cite[p.~13]{CK}, with columns $9,37,53,19,59,15,63,34,28$
+then $I_6$ (top bit first, weight one). By (*) retain only
+spanning $X$ with $|X|=6+c\ge8$. For $u\ne0$ with active weight
+$t_u$ and vanishing helpers $J$, we need
 \[
  t_u+6-r_X(u)\le10,\qquad 2t_u-c\le10,\qquad
  c+|J|+r_Y(u)\ge8 .
 \]
 The first is the forced-column bound. The second uses
-$\operatorname{rank}P\le c$. For the third, on the full eligible
-space the radical contains at least $6-r_Y(u)$ active directions.
-A ten-factor reading needs rank at least eight. The function
-\texttt{six} in \texttt{pools.py} excludes every choice. This proves
-$N_{=}(6)=16$ and completes the proof of Theorem~\ref{thm:jointcost}.
-Whether 27 primes suffice at constant count in dimension nine
-remains open here.
+$\operatorname{rank}P\le c$. For the third, the full eligible space
+has at least $6-r_Y(u)$ active radical directions and ten factors
+require rank at least eight. Testing all $2^{15}$ choices
+(\texttt{six} in \texttt{pools.py}) leaves none. Thus $N_{=}(6)=16$,
+as claimed in Theorem~\ref{thm:jointcost}. Whether $N_{=}(9)=27$ remains open here.
 
 \paragraph{AI assistance and review.}
 ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
@@ -2341,6 +2560,9 @@ exposition, proof review and verification code.
 \bibitem{ABDN} N. Alon, A. Bishnoi, S. Das and A. Neri,
 Strong blocking sets and minimal codes from expander graphs,
 \href{https://arxiv.org/abs/2305.15297v1}{arXiv:2305.15297v1}.
+\bibitem{Boralevi} A. Boralevi, J. van Doornmalen, J. Draisma,
+M. E. Hochstenbach and B. Plestenjak, Uniform determinantal representations,
+\href{https://arxiv.org/abs/1607.04873v1}{arXiv:1607.04873v1}.
 \bibitem{BB} S. Bouyuklieva and I. Bouyukliev,
 \href{https://pmc.ncbi.nlm.nih.gov/articles/PMC7340893/}{Classification of linear codes by extending their residuals},
 \emph{ICMS 2020}, Lecture Notes in Comput. Sci. \textbf{12097} (2020), 173--180.
@@ -2397,6 +2619,9 @@ density, \href{https://arxiv.org/abs/1603.08479v2}{arXiv:1603.08479v2}.
 \bibitem{SmithI} A. Smith, The distribution of $\ell^\infty$-Selmer groups in
 degree $\ell$ twist families I,
 \href{https://arxiv.org/abs/2207.05674v2}{arXiv:2207.05674v2}.
+\bibitem{Valiant} L. G. Valiant,
+\href{https://doi.org/10.1145/800135.804419}{Completeness classes in algebra},
+\emph{Proc. 11th ACM STOC} (1979), 249--261.
 \bibitem{Voight} J. Voight, \emph{\href{https://jvoight.github.io/quat-book.pdf}{Quaternion Algebras}}, Springer,
 2021, author's edition 1.0.7u.
 \bibitem{Wiles} A. Wiles, \href{https://annals.math.princeton.edu/1995/141-3/p01}{Modular elliptic curves and Fermat's Last

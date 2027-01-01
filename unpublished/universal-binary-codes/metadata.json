@@ -4,33 +4,34 @@
     "name": "Roy van Rijn",
     "orcid": "0009-0000-2808-0645"
   },
-  "summary": "One integral weight-3/2 cusp form realizes the uniform law on every binary linear code with a shared moving prime. The minimum fixed pool size equals the shortest minimal code length for dimension h at least three. By marking the complement coset we obtain the exact minimum 29 for dimension ten and lower bounds 32 and 35 for dimensions eleven and twelve. The separate optimal factor count is twice the ceiling of 3h/4 for h at least two. These minima are jointly attainable in dimensions four through eight. The optimal factor limit costs one extra fixed prime in dimensions nine and ten. Several moving primes realize every binary matrix and all its minors, with simultaneous two-Selmer dimensions and a joint distribution under a common bound. If the first bit always vanishes, the next bit realizes all codes uniformly on a set of relative density 3/4, sharp for adjacency and congruence selection.",
+  "summary": "One integral weight-3/2 cusp form realizes the uniform law on every binary linear code with a shared moving prime. The minimum fixed pool size equals the shortest minimal code length for dimension h at least three. By marking the complement coset we obtain the exact minimum 29 for dimension ten and lower bounds 32 and 35 for dimensions eleven and twelve. The separate optimal factor count is twice the ceiling of 3h/4 for h at least two. These minima are jointly attainable in dimensions four through eight. The optimal factor limit costs one extra fixed prime in dimensions nine and ten. Several moving primes realize every binary matrix and all its minors, with simultaneous two-Selmer dimensions and a joint distribution under a common bound. With affine restrictions on the matrix, every Boolean map is read one coefficient bit per coordinate. Uniform supports have exactly the power-of-two sizes. For N=2^k words of arbitrary length the separate worst-case costs have orders N for total primes and √(N/k) for factors per reading. If the first bit always vanishes, the next bit realizes all binary linear codes uniformly on a set of relative density 3/4, sharp for adjacency and congruence selection.",
   "status": "ready-for-review",
   "published": false,
-  "catalogued_on": "2026-12-30",
+  "catalogued_on": "2027-01-01",
   "source": "main.tex",
   "pdf": "paper.pdf",
   "source_bundle": "source.zip",
   "build": "SOURCE_DATE_EPOCH=1798588800 FORCE_SOURCE_DATE=1 latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex",
-  "abstract": "One integral cusp form of weight $3/2$ and level $1724$ realizes\nthe uniform distribution on every binary linear code. Each coordinate\nreads one bit of a Fourier coefficient at a squarefree index, with the\nsame prime varying in every coordinate. For dimension at most $h$ the\nfixed primes can be chosen before the code or its length. For $h\\ge3$\nthe minimum number of fixed primes equals the shortest length of a\nminimal binary code of dimension $h$. By marking the complement\ncoset and testing the resulting weight distribution we obtain\n$m(10,2)=29$, $m(11,2)\\ge32$ and $m(12,2)\\ge35$.\nOptimizing separately, the least\npossible maximum number of prime factors per index is\n$2\\lceil3h/4\\rceil$ for $h\\ge2$. The two minima hold together\nin dimensions four through eight. In dimensions nine and ten the\noptimal factor limit costs one extra prime. Matching parity makes each bit linear in a uniform adjacency\ncolumn. Several moving primes give a uniform binary matrix\nand all its minors, even with a common prime bound. When\nthe moving vertices are pairwise nonadjacent, twice each\nsquare submatrix's corank gives a two-Selmer dimension. When the first\nbit always vanishes, the next bit also gives every code uniformly\non a set of primes of relative density $3/4$. The parity code\n$(x,y,x+y)$ makes this sharp for selection by adjacencies and\ncongruences.",
+  "abstract": "One integral cusp form of weight $3/2$ and level $1724$ realizes\nthe uniform distribution on every binary linear code. Each coordinate\nreads one bit of a Fourier coefficient at a squarefree index, with the\nsame prime varying in every coordinate. For dimension at most $h$ the\nfixed primes can be chosen before the code or its length. For $h\\ge3$\nthe minimum number of fixed primes equals the shortest length of a\nminimal binary code of dimension $h$. By marking the complement\ncoset and testing the resulting weight distribution we obtain\n$m(10,2)=29$, $m(11,2)\\ge32$ and $m(12,2)\\ge35$.\nOptimizing separately, the least\npossible maximum number of prime factors per index is\n$2\\lceil3h/4\\rceil$ for $h\\ge2$. The two minima hold together\nin dimensions four through eight. In dimensions nine and ten the\noptimal factor limit costs one extra prime. Several moving primes\ngive all minors of a uniform binary matrix. Under affine restrictions\non its entries we read any Boolean map and realize the uniform law\non any set of $2^k$ words. For arbitrary word length the optimal\nworst-case factor count per minor is of order $2^{k/2}/\\sqrt{k}$.\nWith one moving prime and vanishing first bit, the next bit gives\nevery binary linear code uniformly\non a set of primes of relative density $3/4$. The parity code\n$(x,y,x+y)$ makes this sharp for selection by adjacencies and\ncongruences.",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification": {
-    "scope": "Internal proof and literature review, PDF-only reviews, exact SageMath and PARI/GP checks, C++ exclusions of three independent lines, all 4128 readings and 1642 pair coefficients of the ten constructions, 100472 next-bit row and form pairs, 455 three-space triples, clean archive rebuild and visual review of all 31 pages. See README.md.",
+    "scope": "Internal proof and literature review, PDF-only reviews, exact SageMath and PARI/GP checks, C++ exclusions of three independent lines, all 4128 readings and 1642 pair coefficients of the ten constructions, 100472 next-bit row and form pairs, 455 three-space triples, binary determinant checks on all truth tables through four inputs and selected larger cases, clean archive rebuild and visual review of all 33 pages. See README.md.",
     "sha256": {
-      "main.tex": "f7d7d019fc6190cec2d39b64aca7d0194e8604ea088b0c2569c82f265f00210e",
-      "paper.pdf": "d90b5e5ed3720b28f7a1df5afc013257a5dea7023ff2db9508030bf7f86ddf06",
+      "main.tex": "38e86154b65ec8978e316e3aeac95a251f72d70e764ffc45fdb46b116eb20e2c",
+      "paper.pdf": "e49487fd35834e2992e55908cfa9c1d00c8b722d5b3a7711323b0604c85b68cf",
       "symbols.gp": "16c5eb83985881f1f6d43dfa77d7f543fa65cbdd6a95771d0137729e864ed3f7",
       "verify.py": "bc745f26244482ea37587871507af32a494ad511d63daa83bc2c88aa5e2850b6",
-      "REPRODUCE.md": "43efd245483e39ea0c52688c95b1b6d5979b46d65383cf74e7d15250ab06d1c3",
-      "LITERATURE.md": "9abde14dae70064191b30d05c543a8c83f55ca103803e972504c99318ebc31e8",
-      "source.zip": "e684784511c6fc173ece9c62d0e005a3d3150c906c204515a66034028028cdaa",
-      "README.md": "2c933785c42ff34295112c130451a861f42ccb257605f08cbbfffacfe24f2f0e",
+      "REPRODUCE.md": "37d4974266dc43f98b05c45415277dcb899a325d1a59ba31f591084f39eda74b",
+      "LITERATURE.md": "1e6e4d66b4d6b9da7d4363add84ed8a6fb3fdc42ed3f658bc8f1a3ab746c2781",
+      "source.zip": "1010ccbe941dd48203fa5e558377b328b063b30865179dee285a357ab4371bcc",
+      "README.md": "5ae972fdbe69b567da8332e2b6b528dba34335d57ba358687514636e734ef26a",
       "pools.py": "eae37a4e6a548c12d06d4847e883352ce87c192563c63b41e0299cd4a256a6ed",
       "joint.cpp": "13818a069eb71d25bb14cc648cd46a3da9a91677e12d66edb5b11a2409b8174b",
-      "second.py": "a426f7f2e28141b2e941e05dec71b7a75db4febe93f6c62176fbce21b93e22e4"
+      "second.py": "a426f7f2e28141b2e941e05dec71b7a75db4febe93f6c62176fbce21b93e22e4",
+      "nonlinear.py": "14c088bd0447c4afb19b686d57e2c04c057a9cc9839409bc6dfb2efecdc37e75"
     },
-    "limits": "The shortest lengths in dimensions 5–9 and uniqueness in dimension 6 use Chubenko and Kurz. The constant-count minimum at nine is 27 or 28. The general rank test does not evaluate higher minima numerically. Dimensions 13 and 14 use a published exclusion without replay of its enumeration. The dimension-17 bound uses the tabulated distance bound at length 35 and dimension 17. The several-prime law fixes dimensions and progressions. The all-twist argument in the stated negative family requires mathematical review. No independent replay, formal verification, external review, priority claim, submission or deposit. For the next bit the uniform law uses a row restriction. The finite replay tests the binary model. There is no minimum-pool or minimum-factor claim for this digit."
+    "limits": "The shortest lengths in dimensions 5–9 and uniqueness in dimension 6 use Chubenko and Kurz. The constant-count minimum at nine is 27 or 28. The general rank test does not evaluate higher minima numerically. Dimensions 13 and 14 use a published exclusion without replay of its enumeration. The dimension-17 bound uses the tabulated distance bound at length 35 and dimension 17. The several-prime law fixes dimensions and progressions. The all-twist argument in the stated negative family requires mathematical review. No independent replay, formal verification, external review, priority claim, submission or deposit. For the next bit the uniform law uses a row restriction. The finite replay tests the binary model. There is no minimum-pool or minimum-factor claim for this digit. Nonlinear codes use one affine restriction on the cross adjacencies and a fixed minor per reading. The asymptotic costs allow unrestricted finite length and optimize separately, with no prime height, selection density or speed guarantee."
   },
   "next_steps": [
     "Seek specialist review of the local indices, Selmer specialization and Kato component in Appendix A.",
@@ -38,6 +39,7 @@
     "Check the character restriction, ray modulus and ninth-moment estimate of Lemma 7.3 in a separate review.",
     "Audit the length-35, dimension-17 distance bound behind the final table row and review the weight identities in Proposition 4.3.",
     "Audit the shortened-code enumeration and determine whether 27 primes suffice for exactly 14 factors in dimension nine.",
-    "Check the local comparisons and the common pairing in Lemmas 8.2 and 8.3 in an external arithmetic review."
+    "Check the local comparisons and the common pairing in Lemmas 8.2 and 8.3 in an external arithmetic review.",
+    "Review the affine conditioning, collision lower bound and shifted-variable determinant construction in Sections 7.4–7.5. Determine costs under a density constraint."
   ]
 }

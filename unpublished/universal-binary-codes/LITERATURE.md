@@ -141,6 +141,49 @@ changing the cited inputs was identified. The comparisons are limited to
 the statements inspected. They establish neither priority nor completeness
 of the search. No general Birch–Swinnerton-Dyer formula is an input.
 
+## Boolean formulas and nonlinear codes
+
+Reviewed 1 January 2027. Corollary 7.5 applies a classical determinant
+construction to Theorem 7.1. The proof of Theorem 7.6 also uses two
+families of monomials. Both arguments are given in full.
+
+* L. G. Valiant, [*Completeness classes in algebra*](https://doi.org/10.1145/800135.804419),
+  STOC 1979, 249–261. In the [conference paper](https://sites.math.washington.edu/~billey/colombia/references/valiant.completeness.1979.pdf)
+  the projection convention on p. 250 allows constants and variables.
+  Theorem 1 on p. 251 states the formula-size-plus-two bound. Its proof
+  represents addition and multiplication by parallel and serial paths,
+  then uses cycle covers. Proposition 2 on p. 252 treats Boolean formulas
+  on the cube. Over the binary field XOR is addition and negation adds
+  one. We allow all affine entries and take a cofactor. This counts only
+  binary AND gates in the order bound. The characteristic restriction
+  in the later permanent argument plays no role.
+* B. Grenet, E. Kaltofen, P. Koiran and N. Portier,
+  [*Symmetric Determinantal Representation of Formulas and Weakly Skew Circuits*](https://arxiv.org/pdf/1007.3804v4),
+  Section 1.2, pp. 4–5, point out that combining parallel edges in
+  the addition step can create sums of labels. Those sums are affine
+  here. We use a general square minor and need no symmetric
+  representation theorem.
+* A. Boralevi, J. van Doornmalen, J. Draisma, M. E. Hochstenbach
+  and B. Plestenjak, [*Uniform determinantal representations*](https://arxiv.org/pdf/1607.04873v1),
+  Proposition 5.2 and proof, pp. 10–11. For two polynomial spaces
+  connected to 1 whose products times affine forms span the required
+  polynomials, the construction gives order equal to the sum of their
+  dimensions minus one. Theorem 1.3 fixes the number of variables and
+  lets degree grow. Here the number of input bits grows. The two trees
+  exploit idempotence on the binary cube and a change of variables
+  confined to path sums. There is no claim of a formal polynomial
+  identity after multilinear reduction without imposing the field
+  equations.
+
+The arithmetic step uses the full uniform law of the cross adjacencies.
+No prescription of moving edges or common-bound cancellation estimate is
+needed. The cost lower bound tests all truth tables as columns of one
+code, allowing arbitrary labels and extra free bits. Its scope is one
+affine subspace and one fixed minor per reading, with unrestricted word
+length. Searches for affine determinants, Boolean functions, branching
+programs and coding by modular-form coefficients do not establish priority.
+Prime heights and the density cost of selection are separate problems.
+
 ## Minimal lengths and the complement coset
 
 The comparison fixes the edition of [Chubenko and Kurz, Section 4,

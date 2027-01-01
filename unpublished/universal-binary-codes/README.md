@@ -1,6 +1,6 @@
 # Universal Binary Codes in One Modular Form
 
-Roy van Rijn · 30 December 2026 · Ready for mathematical review
+Roy van Rijn · 1 January 2027 · Ready for mathematical review
 
 [Read the paper](paper.pdf) · [LaTeX source](main.tex) · [Source and supplement](source.zip) · [Literature review](LITERATURE.md) · [Reproduction instructions](REPRODUCE.md)
 
@@ -35,8 +35,25 @@ moving vertices. Theorem 7.4 proves the full edge law with a common
 prime bound for fixed dimensions and progressions. The proofs require
 no other manuscript from this project.
 
+[Corollary 7.5](paper.pdf#page=16) reads any Boolean map by imposing
+affine conditions on the entries of the matrix. Each output coordinate
+uses one normalized coefficient bit of the same form. With just the
+off-diagonal entries of a two by two matrix set to zero we get
+$(x,y,xy)$, uniform on $000,010,100,111$. In general the mass of a word
+is its number of preimages divided by $2^k$. Exactly the nonempty
+binary sets of power-of-two size admit a uniform law in this model.
+
+[Theorem 7.6](paper.pdf#page=17) treats $N=2^k$ words of unrestricted
+length. The separate worst-case costs have orders $N$ for the total
+number of fixed and moving primes and $\sqrt{N/k}$ for the maximum
+number of prime factors per reading. At the latter scale the logarithm
+of the total prime count has order $\sqrt{Nk}$ in the worst case.
+The [truth-table constructor](nonlinear.py) implements the small
+determinants. These bounds leave the sizes of the primes and the
+cost of finding admissible tuples uncontrolled.
+
 Section 8 asks what can be read when the first bit vanishes at every
-prime. Theorem 8.1 reads every code from the next bit of each coefficient
+prime. Theorem 8.1 reads every binary linear code from the next bit of each coefficient
 with no reference correction. Every output is a codeword. The law is
 uniform on the three quarters of admissible primes meeting at least one
 of two designated vertices. The three-coordinate parity code makes
@@ -54,9 +71,45 @@ example](../prescribing-sha/REPRODUCE.md) are in that paper.
 
 ## Verification and review
 
-The current PDF has 31 pages. The [metadata](metadata.json) pins the
-edition and supplement. The following internal checks were performed by
-Codex on 29–30 December 2026.
+The current PDF has 33 pages. The [metadata](metadata.json) pins the
+edition and supplement.
+
+### Nonlinear readings, 1 January 2027
+
+* **Proof and sources.** Checked the [determinant constructions](LITERATURE.md#boolean-formulas-and-nonlinear-codes),
+  terminal deletion, repeated labels and constants, the affine
+  codimension and both directions of the uniform-support criterion.
+  For the cost theorem, checked the code containing all truth tables
+  as columns, the collision bound with redundant inputs, the Boolean
+  substitution, the expansion of the first $2^h-1$ tree edges and the
+  row count. The proof uses the matrix law in Theorem 7.1, with no
+  restriction on the moving edges.
+* **PDF-only reading.** An isolated Codex reader received just the
+  33-page PDF with SHA-256
+  `4f0c8ba51e19225d7705b359b864911543ef38f30f0ef1eb2be73fb6f2ee2d98`
+  and the five reader questions. It identified the separate linear
+  optima, nonlinear universality and cost bounds, and next-bit law.
+  It traced the mechanism from matchings to minors, then to the
+  shifted variables and random affine restriction. It located the
+  hardest arithmetic comparison in Theorem 6.1 and Appendix A.3–A.6.
+  It distinguished the affine selection, unrestricted lengths, prime
+  size and density limits, and the gap at dimension nine. It found
+  no specific error in Sections 7.4–7.5. The PDF alone did not allow
+  it to audit the arithmetic references or replay the computations.
+  On its suggestion Appendix C.4 now gives the dimension-six generator.
+  Checked its columns against Chubenko and Kurz p. 13 and the replay.
+* **Final edition.** Appendix B describes the added checker. A clean
+  extraction rebuilt the PDF byte for byte with no box, citation or
+  reference warnings. Inspected all pages, including the revised
+  appendices and the 27 references. The extracted archive passed
+  `python3 nonlinear.py`, `python3 pools.py --binary` and
+  `python3 second.py`. The new checker covered every truth table on
+  zero through four bits and the [specified larger cases](REPRODUCE.md#nonlinear-readings).
+  The incorrect repeated-variable rule failed all four controls.
+  These were binary checks. The unchanged arithmetic and C++ programs
+  retain the earlier verification scope.
+
+### Earlier internal checks, 29–30 December 2026
 
 * **Scope and logic.** Checked the empty matching, zero and repeated
   coordinates, the two implications of the simplex test, inactive
@@ -182,3 +235,5 @@ Priorities for specialist review are the integral comparison in
 Appendix A and the transfer from optimal embeddings to the normalized
 theta coefficient. Further numerical joint minima from dimension eleven
 and the constant-count choice between 27 and 28 primes at nine remain open here.
+For the nonlinear model, exact optima and bounds with a prescribed
+minimum selection density remain to be determined.

@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 25115 claim/source nodes, 19767 implication rules and 157 documented equivalence components. conditional: 311; falsified: 55; open: 1047; proved: 23702.
+The graph contains 25117 claim/source nodes, 19769 implication rules and 157 documented equivalence components. conditional: 311; falsified: 55; open: 1047; proved: 23704.
 
 The complete endpoint inventory contains 1261 records. Curated topic obligation lists omit 161 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -15310,6 +15310,10 @@ Dimension ten needs 29 fixed primes. They can all be retained indefinitely in a 
 
 Several moving primes give all minors of a uniform binary matrix. A common cutoff allows prescribed edges among the moving vertices for fixed sizes and progressions. A zero moving block gives twice each square corank as a two-Selmer dimension.
 
+Affine restrictions on the cross adjacencies realize every fixed Boolean map with one coefficient bit per coordinate. The conditional law counts input fibres. The possible uniform supports are exactly the binary subsets of power-of-two size. The degree bound on the minor order is sharp for conjunctions.
+
+For uniform sets of N=2^k words of unrestricted finite length, the separate worst-case costs in this affine minor model have orders N for total primes and √(N/k) for factors per reading. At the second scale the required logarithm of the prime count has order √(Nk). Prime heights, selection densities and running times are separate questions.
+
 Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.
 
 Direct four-vertex Pfaffian checks on one fixed subset per bit obey a dimension-distance obstruction to expansion. Two-term equalities between different readings of the same bit permit expanding check graphs. The degree-four lift after merging gives rate at least 1/4, relative distance above 1/128 and linear-time correction of a fixed fraction with high probability. No efficiency estimate for finding a prescribed message prime.
@@ -15449,6 +15453,8 @@ The rank-four weights give a strict comparison at every positively charged verte
 | [COMB-UBC-MINORS](../unpublished/universal-binary-codes/main.tex) | proved | partial | none in declared routes |
 | [COMB-UBC-SELMER-PROFILES](../unpublished/universal-binary-codes/main.tex) | proved | partial | none in declared routes |
 | [COMB-UBC-JOINT-DENSITY](../unpublished/universal-binary-codes/main.tex) | proved | partial | none in declared routes |
+| [COMB-UBC-NONLINEAR](../unpublished/universal-binary-codes/main.tex) | proved | partial | none in declared routes |
+| [COMB-UBC-NONLINEAR-COSTS](../unpublished/universal-binary-codes/main.tex) | proved | partial | none in declared routes |
 | [COMB-THETA-NONZERO-LAWS](combinatorics/THETA_GRAPH.md) | proved | partial | none in declared routes |
 | [COMB-THETA-CUTS](combinatorics/THETA_CUTS.md) | proved | partial | none in declared routes |
 | [COMB-THETA-POTTS](combinatorics/THETA_CUTS.md) | proved | partial | none in declared routes |
@@ -16119,7 +16125,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 86 routes (357 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 86 routes (359 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

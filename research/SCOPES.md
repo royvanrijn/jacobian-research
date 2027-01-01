@@ -134025,6 +134025,10 @@ Dimension ten needs 29 fixed primes. They can all be retained indefinitely in a 
 
 Several moving primes give all minors of a uniform binary matrix. A common cutoff allows prescribed edges among the moving vertices for fixed sizes and progressions. A zero moving block gives twice each square corank as a two-Selmer dimension.
 
+Affine restrictions on the cross adjacencies realize every fixed Boolean map with one coefficient bit per coordinate. The conditional law counts input fibres. The possible uniform supports are exactly the binary subsets of power-of-two size. The degree bound on the minor order is sharp for conjunctions.
+
+For uniform sets of N=2^k words of unrestricted finite length, the separate worst-case costs in this affine minor model have orders N for total primes and √(N/k) for factors per reading. At the second scale the required logarithm of the prime count has order √(Nk). Prime heights, selection densities and running times are separate questions.
+
 Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.
 
 Direct four-vertex Pfaffian checks on one fixed subset per bit obey a dimension-distance obstruction to expansion. Two-term equalities between different readings of the same bit permit expanding check graphs. The degree-four lift after merging gives rate at least 1/4, relative distance above 1/128 and linear-time correction of a fixed fraction with high probability. No efficiency estimate for finding a prescribed message prime.
@@ -135608,6 +135612,34 @@ The rank-four weights give a strict comparison at every positively charged verte
 **Current blockers:** none in declared routes.
 
 **Verification limits:** One moving edge in a nontrivial sign product supplies bilinear cancellation. Patterns supported only on cross edges use the independent bounds. No growing matrix size or uniform estimate for growing progressions.
+
+### COMB-UBC-NONLINEAR
+
+[Boolean maps and uniform nonlinear codes from coefficient bits](../unpublished/universal-binary-codes/main.tex)
+
+**Exact scope:** For every fixed Boolean map on k bits, one affine restriction of the cross adjacencies M gives uniform inputs and reads each output coordinate from one normalized coefficient bit. With independently growing prime bounds the conditional density of each word is its fibre size divided by 2^k. A nonempty binary subset admits a uniform realization in this model exactly when its size is a power of two. For a formula with d binary AND gates and otherwise XOR, NOT and constants, a minor of order d+1 suffices. The algebraic degree bounds the order below, sharply for conjunctions of distinct variables.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The path construction uses affine entries over the binary field. The restriction tests only input adjacencies and leaves edges among moving primes unrestricted. The order bound applies to formulas, with no speed or general cost optimality claim.
+
+### COMB-UBC-NONLINEAR-COSTS
+
+[Worst-case prime and factor counts for uniform nonlinear codes](../unpublished/universal-binary-codes/main.tex)
+
+**Exact scope:** In the minor model with a nonempty affine restriction of M, take the worst case over sets of N=2^k distinct binary words of arbitrary finite length with the uniform law. As k tends to infinity, optimizing separately, the least total m+r of fixed and moving primes has order N, and the least maximum minor order and factor count per reading have order √(N/k). Achieving the latter scale requires log₂(m+r) of order at least √(Nk) in the worst case, and this order suffices. Dimensions are fixed in each prime density limit.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** All truth tables occur as columns of the lower-bound example. An affine restriction in the counting argument allows redundant inputs. The constructions optimize separate costs. The supplementary binary construction checks every four-bit truth table, selected tables in higher dimensions and an incorrect idempotence rule. It does not replay the arithmetic. No optimum for prime heights, selection density or running time is claimed.
 
 ### COMB-THETA-NONZERO-LAWS
 

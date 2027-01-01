@@ -40,7 +40,7 @@ online service, precomputed ideal table or other project files are needed.
   1, 7, 7, 1 at weights 0, 3, 4, 7. The passage from determinants
   to large-index coefficients uses Theorem 2.1. The checks do not
   enumerate the lattice points for all six-factor indices.
-* The two examples in Section 7 use 27 direct counts. In pair order
+* The two examples in Section 7.2 use 27 direct counts. In pair order
   12, 13, 14, 23, 24, 34 the six larger coefficients in the first
   example are 4, 8, −52, −60, 4 and −4. The example with moving edge
   7, 47 gives 16. The checker verifies the table by block nullities.
@@ -120,6 +120,44 @@ fixed = reading(POOLS[0], 7)
 This gives the seven fixed primes for the sum of the first three bits
 in dimension five. Multiply by the same admissible moving prime in
 each coordinate and use equation (1) with the actual factor count.
+
+## Nonlinear readings
+
+Run `python3 nonlinear.py` with assertions enabled (standard library,
+tested with Python 3.12.3). The constructor takes an integer truth table
+whose bit at position x is the value at input x. The low k bits of each
+returned entry give its linear coefficients and bit k gives its constant.
+Thus the matrix can be imposed entry by entry on the cross adjacencies
+using the designated inputs of Corollary 7.5. For example, the following
+table represents the conjunction of two bits.
+
+~~~python
+from nonlinear import affine_matrix, evaluate
+
+matrix = affine_matrix(2, 0b1000)
+assert [evaluate(2, matrix, x) for x in range(4)] == [0, 0, 0, 1]
+~~~
+
+The default split follows Section 7.5, with t set to zero for k below
+four. It need not give the smallest matrix for a particular function.
+The checker exhausts k from zero through three with that split. The
+following explicit splits exercise the nonlinear terms at small sizes.
+It computes each determinant by binary elimination on every input.
+
+| (a, b, t) | Order | Tables | Comparisons |
+|---|---:|---:|---:|
+| (1, 1, 2) | 4 | 65,536 | 1,048,576 |
+| (1, 2, 2) | 6 | 130 | 4,160 |
+| (4, 1, 3) | 40 | 354 | 90,624 |
+| (4, 2, 3) | 42 | 610 | 312,320 |
+
+The first row exhausts four-bit functions. Each later row uses the
+two constants, every point indicator and 96 tables from Python's
+`Random(431).getrandbits(2**k)`, restarting the generator per row.
+For each split the program also checks that replacing union by symmetric
+difference in the repeated-variable example changes the determinant at
+zero. These tests cover the binary construction. They do not sample
+primes, check densities or prove the asymptotic bounds.
 
 ## Next bit
 
