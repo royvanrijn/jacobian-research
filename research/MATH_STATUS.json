@@ -209061,6 +209061,172 @@
           ]
         },
         {
+          "id": "COMB-INTERLACE-CLIQUE-WINDOW",
+          "title": "Two consecutive sizes for the largest fully qualifying subpool",
+          "state": "proved",
+          "scope": "At 431, for M→∞ and zero offsets on even supports, the largest fully qualifying size on the cumulative or dyadic negative three-cycle sample lies in {k,k+1} except for proportion O(√(L/M)+δ), L=log₂ M, k=2L−2log₂ L+O(1). The threshold uses the clique mean. Equations (2) and (5) require only single cliques and pairs on at most 2k vertices. A qualifying s-set, s≥2, gives rank zero in degree 2^(s−1) with two-primary Sha order 2^(s·2^(s−1)).",
+          "canonical_source": "combinatorics/QUANTITATIVE_RANK_STABILITY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The overlap proof includes the diagonal. The GRH line of (5) is a conditional implication. The two-point statement concerns full qualification, without any upper bound on rank stability alone.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "combinatorics/QUANTITATIVE_RANK_STABILITY.md",
+              "sha256": "479b06b7c918341843ecc03b5787100388b7ffed49981684909be7d0110dba46",
+              "locator": "Theorem 1 and (1)–(6), field criterion, overlap sum and direct prime counts"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Exception to the two consecutive qualifying sizes",
+              "sense": "upper",
+              "domain": "M→∞, zero offsets on even supports, either signed 431 sample satisfying (2) with δ≤1/2",
+              "units": "relative proportion",
+              "expression": "O(√((log₂ M)/M)+δ)"
+            }
+          ]
+        },
+        {
+          "id": "COMB-INTERLACE-RANK-STABILITY",
+          "title": "Rank stability on prefixes for almost every negative three-cycle prime",
+          "state": "proved",
+          "scope": "There are fixed sequences of zero-offset primes at 431 giving (1) and (3) with exceptional fraction O(√((log₂ M)/M)). Unconditionally M≤c√(log log X) suffices for the constructed prefixes as M→∞. Under Dedekind GRH the short primes in (7) give degree 2^(√((log₂ X)/2)+O(1)) with O(M²) bits per fixed prime.",
+          "canonical_source": "combinatorics/QUANTITATIVE_RANK_STABILITY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The first range in Theorem 2 is an implication under Dedekind GRH. The unconditional prefix uses the one-parity construction of Lemma 3. X measures the moving prime.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "combinatorics/QUANTITATIVE_RANK_STABILITY.md",
+              "sha256": "479b06b7c918341843ecc03b5787100388b7ffed49981684909be7d0110dba46",
+              "locator": "Theorem 2, (6)–(8), fixed prefix choices and substitution into the test error"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Degree of a rank-zero even-product field",
+              "sense": "range",
+              "domain": "Constructed 431 prefix of size floor(c√(log log X)), small fixed c>0, almost every eligible q up to X or in (X,2X]",
+              "units": "degree over Q",
+              "expression": "Θ(log log X/(log log log X)²)"
+            },
+            {
+              "quantity": "Degree of a rank-zero even-product field",
+              "sense": "range",
+              "domain": "Short 431 prefix in (7), O(M²) bits per fixed prime, almost every eligible q up to X or in (X,2X]",
+              "units": "degree over Q",
+              "expression": "2^(√((log₂ X)/2)+O(1))",
+              "assumptions": [
+                "Dedekind GRH"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "COMB-INTERLACE-INSERTION",
+          "title": "Simultaneous insertion with prescribed zero offsets and short lists of test primes",
+          "state": "proved",
+          "scope": "After j insertions one distribution of a new prime satisfying the zero tests works for every list of at most r distinct signed three-cycle primes up to 2X. Its j changes per test prime are jointly within 2^(−a) in total variation of fair independent bits for each such list. The logarithmic height satisfies (8).",
+          "canonical_source": "combinatorics/QUANTITATIVE_RANK_STABILITY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "A single parity keeps one primitive sum and one vector sum. The relative class errors multiply the positive main term including any close zero. This statement concerns changes, with reference bits still unspecified.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "combinatorics/QUANTITATIVE_RANK_STABILITY.md",
+              "sha256": "479b06b7c918341843ecc03b5787100388b7ffed49981684909be7d0110dba46",
+              "locator": "Lemma 3, (8)–(10), signed local lifts, commutator translations and relative conditioning"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Logarithmic height of the next zero-offset prime",
+              "sense": "upper",
+              "domain": "Lemma 3 after j choices, X≥3, r≥0, a≥1, P_j the previous product",
+              "units": "natural logarithm",
+              "expression": "2^O(j+r+1) (a+1)² (log(862P_j)+r log(2X))"
+            }
+          ]
+        },
+        {
+          "id": "COMB-INTERLACE-CUTOFF-POOLS",
+          "title": "Unconditional rank stability on blocks of a single zero-offset sequence",
+          "state": "proved",
+          "scope": "For t=√(log₂ X) and (7), a pool at 431 with 2^O(M²) bits per prime gives (2) with δ=2^(−k) for both samples. With t rounded down, consecutive blocks in one sequence suffice. Except for proportion O(2^(−t/4)), (1) holds with s=t+O(1). The two-point estimate applies to the selected block.",
+          "canonical_source": "combinatorics/QUANTITATIVE_RANK_STABILITY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "An existence proof by centered moments on at most 2k test primes and a union over all possible reference assignments. The pool is fixed before sampling. The height allowance can far exceed X.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "combinatorics/QUANTITATIVE_RANK_STABILITY.md",
+              "sha256": "479b06b7c918341843ecc03b5787100388b7ffed49981684909be7d0110dba46",
+              "locator": "Theorem 4, (11), uniform pattern counts, reference translations and simultaneous blocks"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Degree of a rank-zero even-product field",
+              "sense": "range",
+              "domain": "Constructed 431 block for floor(√(log₂ X)), fixed primes of 2^O(M²) bits, almost every eligible q up to X or in (X,2X]",
+              "units": "degree over Q",
+              "expression": "2^(√(log₂ X)+O(1))"
+            }
+          ]
+        },
+        {
+          "id": "COMB-INTERLACE-PRIOR-CHOICE",
+          "title": "Prior choice without a height condition can exclude every good pair",
+          "state": "proved",
+          "scope": "For any finite sample of N≥2 negative three-cycle primes and M≥2, some preselected zero-offset M-pool at 431 has no good pair for at least floor(N/2) members.",
+          "canonical_source": "combinatorics/QUANTITATIVE_RANK_STABILITY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "No height restriction on the adversarial pool. This concerns simultaneous sampling, leaving the fixed-pool prime limit intact.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "combinatorics/QUANTITATIVE_RANK_STABILITY.md",
+              "sha256": "479b06b7c918341843ecc03b5787100388b7ffed49981684909be7d0110dba46",
+              "locator": "Proposition 5, prescribed changes and a monochromatic subpool"
+            }
+          ]
+        },
+        {
           "id": "COMB-CT-REVERSE-CHARACTER",
           "title": "A degree-twelve field for moments of a pairing parity",
           "state": "proved",
@@ -213162,6 +213328,7 @@
         "Shortening a six-variable bent family gives a general position liminf exponent above 0.21367980292. The length-47 construction gives 0.20901816672 separately. The new unweighted cutoff is impossible at length 14 and size 128. At length 16 and size 256 the cutoff of 7928 remains open. Quadratic encoders attain limsup rate at least 47/225.",
         "On every negative three-cycle prime at 431, eight translations per four-space attain limiting relative distance 105/256 at rate 1/128. Every fixed order s≥2 attains Δₛ at rate 2⁻²¹ with a square-root pool. The infinite product is the supremum. Attainment is proved with any diverging multiplier on √n, and remains open with a bounded multiplier.",
         "For zero-offset pools at 431 the good even subproducts have the full labelled interlace law. More than three quarters implies all. The typical fraction has a Gaussian limit after rescaling. At full qualification the multiquadratic group has binary length m·2^(m−1) for m≥2. The invariant-factor formula uses proper-subfield data, with a uniform list through four primes.",
+        "For a preselected zero-offset pool at 431, clique counts on at most 2k vertices give two possible maximal qualifying sizes near k=2log₂ M−2log₂log₂ M+O(1) in the stated ranges. Almost every eligible q gives rank zero with exact two-primary order in degree 2^(√((log₂ X)/2)+O(1)) on Dedekind GRH with O(M²)-bit primes. Unconditional constructions give shorter prefixes or degree 2^(√(log₂ X)+O(1)) on specially chosen blocks with much larger allowed heights. Prior choice by itself is insufficient.",
         "For single higher bits with one moving prime and O(√n) fixed primes, random restrictions cost j√(2k) to leading order between successive rank probabilities at the rates of S6. Third bits cost one unit above 105/256 and two above 3885/8192 through the next threshold under S10. A common pair realizes planes, so general third bits reach 63/128 at two units. S9 gives unconditional sharp intervals. The intervening bands remain open for arbitrary selectors."
       ]
     },
@@ -914595,6 +914762,90 @@
           "sha256": "267399b89ea9d5e8bd00048f7faf9954d357f70bb08610cc4c2d5f47cf0745a0",
           "locator": "A numerical field and finite controls, six coefficients and application of (16)"
         }
+      },
+      {
+        "id": "RULE-COMB-INTERLACE-CLIQUE-WINDOW",
+        "premises": [
+          "COMB-INTERLACE-TWISTS",
+          "COMB-INTERLACE-FIELD",
+          "COMB-CT-SIGNED-THREE-CYCLES",
+          "COMB-CT-FINITE-COUNTS"
+        ],
+        "conclusion": "COMB-INTERLACE-CLIQUE-WINDOW",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/QUANTITATIVE_RANK_STABILITY.md",
+          "sha256": "479b06b7c918341843ecc03b5787100388b7ffed49981684909be7d0110dba46",
+          "locator": "Theorem 1 and (1)–(6), field criterion, overlap sum and direct prime counts"
+        }
+      },
+      {
+        "id": "RULE-COMB-INTERLACE-RANK-STABILITY",
+        "premises": [
+          "COMB-INTERLACE-CLIQUE-WINDOW",
+          "COMB-INTERLACE-INSERTION",
+          "COMB-INTERLACE-GROWING"
+        ],
+        "conclusion": "COMB-INTERLACE-RANK-STABILITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/QUANTITATIVE_RANK_STABILITY.md",
+          "sha256": "479b06b7c918341843ecc03b5787100388b7ffed49981684909be7d0110dba46",
+          "locator": "Theorem 2, (6)–(8), fixed prefix choices and substitution into the test error"
+        }
+      },
+      {
+        "id": "RULE-COMB-INTERLACE-INSERTION",
+        "premises": [
+          "COMB-UBC-PFAFFIAN-OFFSETS",
+          "ARITH-UBC-PAIRING-ROW",
+          "ARITH-HECKE-RADO-SELMER",
+          "COMB-CT-PRIME-ENTRIES",
+          "COMB-CT-SIGNED-THREE-CYCLES",
+          "COMB-CT-EXTERIOR-FIELD",
+          "EXT-CM-NEWTON-THORNER-ZAMAN-ABELIAN-SUBGROUP-CHEBOTAREV",
+          "EXT-CM-NEWTON-STARK-SIMPLE-ZERO-DESCENT"
+        ],
+        "conclusion": "COMB-INTERLACE-INSERTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/QUANTITATIVE_RANK_STABILITY.md",
+          "sha256": "479b06b7c918341843ecc03b5787100388b7ffed49981684909be7d0110dba46",
+          "locator": "Lemma 3, (8)–(10), signed local lifts, commutator translations and relative conditioning"
+        }
+      },
+      {
+        "id": "RULE-COMB-INTERLACE-CUTOFF-POOLS",
+        "premises": [
+          "COMB-INTERLACE-CLIQUE-WINDOW",
+          "COMB-INTERLACE-INSERTION"
+        ],
+        "conclusion": "COMB-INTERLACE-CUTOFF-POOLS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/QUANTITATIVE_RANK_STABILITY.md",
+          "sha256": "479b06b7c918341843ecc03b5787100388b7ffed49981684909be7d0110dba46",
+          "locator": "Theorem 4, (11), uniform pattern counts, reference translations and simultaneous blocks"
+        }
+      },
+      {
+        "id": "RULE-COMB-INTERLACE-PRIOR-CHOICE",
+        "premises": [
+          "COMB-INTERLACE-INSERTION",
+          "COMB-INTERLACE-TWISTS"
+        ],
+        "conclusion": "COMB-INTERLACE-PRIOR-CHOICE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/QUANTITATIVE_RANK_STABILITY.md",
+          "sha256": "479b06b7c918341843ecc03b5787100388b7ffed49981684909be7d0110dba46",
+          "locator": "Proposition 5, prescribed changes and a monochromatic subpool"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -992170,6 +992421,15 @@
                 "EXT-CM-NEWTON-THORNER-ZAMAN-ABELIAN-SUBGROUP-CHEBOTAREV",
                 "COMB-CT-FINITE-COUNTS"
               ]
+            },
+            {
+              "path": "combinatorics/QUANTITATIVE_RANK_STABILITY.md",
+              "locator": "Lemma 3, relative class error in (10), Theorem 1.4",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CM-NEWTON-THORNER-ZAMAN-ABELIAN-SUBGROUP-CHEBOTAREV",
+                "COMB-INTERLACE-INSERTION"
+              ]
             }
           ],
           "verification_basis": "Checked Theorem 1.4 with the same abelian subgroup meeting two classes, the conductor parameter (1-11), and Theorem 3.1 on simplicity of a sufficiently close exceptional zero. The cancellation across the two classes is proved in P14."
@@ -992200,6 +992460,15 @@
               "nodes": [
                 "EXT-CM-NEWTON-STARK-SIMPLE-ZERO-DESCENT",
                 "COMB-CT-FINITE-COUNTS"
+              ]
+            },
+            {
+              "path": "combinatorics/QUANTITATIVE_RANK_STABILITY.md",
+              "locator": "Lemma 3, common character in (10), Lemma 3 and Theorem 3 of Stark",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CM-NEWTON-STARK-SIMPLE-ZERO-DESCENT",
+                "COMB-INTERLACE-INSERTION"
               ]
             }
           ]
@@ -1012602,6 +1012871,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-431-OPPOSITE-ROWS"
+              ]
+            },
+            {
+              "path": "combinatorics/QUANTITATIVE_RANK_STABILITY.md",
+              "locator": "Comparison after (1), Theorem 1.13 for cyclic extensions of prime degree",
+              "role": "context",
+              "nodes": [
+                "COMB-INTERLACE-CLIQUE-WINDOW"
               ]
             }
           ],
@@ -1078734,6 +1079011,31 @@
               "nodes": [
                 "EXT-COMB-LI-YAN-INTERLACE",
                 "COMB-INTERLACE-EXTREMA"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-BOLLOBAS-ERDOS-CLIQUES",
+          "title": "Cliques in random graphs",
+          "citation": "B. Bollobás and P. Erdős, Math. Proc. Cambridge Philos. Soc. 80 (1976), 419–427, §2, (4)–(7).",
+          "identifiers": {
+            "doi": "10.1017/S0305004100053056"
+          },
+          "urls": [
+            "https://combinatorica.hu/~p_erdos/1976-05.pdf#page=3"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Read the independent-edge hypotheses, ordered pair count and variance argument on pp. 419–421. Theorem 1 of the rank stability note derives the perturbed estimate directly.",
+          "uses": [
+            {
+              "path": "combinatorics/QUANTITATIVE_RANK_STABILITY.md",
+              "locator": "Theorem 1, overlap calculation after (3)",
+              "role": "context",
+              "nodes": [
+                "COMB-INTERLACE-CLIQUE-WINDOW"
               ]
             }
           ]
@@ -1476480,6 +1476782,88 @@
               "title": "Theorem 6 (Elementary divisors at full qualification).",
               "nodes": [
                 "COMB-INTERLACE-DIVISORS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/QUANTITATIVE_RANK_STABILITY.md",
+          "sha256": "479b06b7c918341843ecc03b5787100388b7ffed49981684909be7d0110dba46",
+          "role": "proof",
+          "claims": [
+            "COMB-INTERLACE-CLIQUE-WINDOW",
+            "COMB-INTERLACE-RANK-STABILITY",
+            "COMB-INTERLACE-INSERTION",
+            "COMB-INTERLACE-CUTOFF-POOLS",
+            "COMB-INTERLACE-PRIOR-CHOICE"
+          ],
+          "dependencies": [
+            "COMB-INTERLACE-TWISTS",
+            "COMB-INTERLACE-FIELD",
+            "COMB-CT-SIGNED-THREE-CYCLES",
+            "COMB-CT-FINITE-COUNTS",
+            "COMB-INTERLACE-CLIQUE-WINDOW",
+            "COMB-INTERLACE-INSERTION",
+            "COMB-INTERLACE-GROWING",
+            "COMB-UBC-PFAFFIAN-OFFSETS",
+            "ARITH-UBC-PAIRING-ROW",
+            "ARITH-HECKE-RADO-SELMER",
+            "COMB-CT-PRIME-ENTRIES",
+            "COMB-CT-EXTERIOR-FIELD",
+            "EXT-CM-NEWTON-THORNER-ZAMAN-ABELIAN-SUBGROUP-CHEBOTAREV",
+            "EXT-CM-NEWTON-STARK-SIMPLE-ZERO-DESCENT"
+          ],
+          "gaps": [],
+          "explanation": "Clique moments and the rank and order of even-product fields, with signed insertion, height ranges and a counterexample to unrestricted uniformity.",
+          "statements": [
+            {
+              "locator": "Theorem 1 (Two consecutive sizes).",
+              "kind": "theorem",
+              "line": 91,
+              "title": "Theorem 1 (Two consecutive sizes).",
+              "nodes": [
+                "COMB-INTERLACE-CLIQUE-WINDOW"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 2 (Fixed sequences).",
+              "kind": "theorem",
+              "line": 203,
+              "title": "Theorem 2 (Fixed sequences).",
+              "nodes": [
+                "COMB-INTERLACE-RANK-STABILITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma 3 (A simultaneous insertion).",
+              "kind": "lemma",
+              "line": 259,
+              "title": "Lemma 3 (A simultaneous insertion).",
+              "nodes": [
+                "COMB-INTERLACE-INSERTION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 4 (Longer fixed primes).",
+              "kind": "theorem",
+              "line": 436,
+              "title": "Theorem 4 (Longer fixed primes).",
+              "nodes": [
+                "COMB-INTERLACE-CUTOFF-POOLS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition 5 (An obstruction without height control).",
+              "kind": "proposition",
+              "line": 512,
+              "title": "Proposition 5 (An obstruction without height control).",
+              "nodes": [
+                "COMB-INTERLACE-PRIOR-CHOICE"
               ],
               "mapping_kind": "exact-statement"
             }

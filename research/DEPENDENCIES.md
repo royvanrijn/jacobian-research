@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 25347 claim/source nodes, 19924 implication rules and 157 documented equivalence components. conditional: 316; falsified: 55; open: 1063; proved: 23913.
+The graph contains 25352 claim/source nodes, 19929 implication rules and 157 documented equivalence components. conditional: 316; falsified: 55; open: 1063; proved: 23918.
 
 The complete endpoint inventory contains 1278 records. Curated topic obligation lists omit 162 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -15458,6 +15458,8 @@ On every negative three-cycle prime at 431, eight translations per four-space at
 
 For zero-offset pools at 431 the good even subproducts have the full labelled interlace law. More than three quarters implies all. The typical fraction has a Gaussian limit after rescaling. At full qualification the multiquadratic group has binary length m·2^(m−1) for m≥2. The invariant-factor formula uses proper-subfield data, with a uniform list through four primes.
 
+For a preselected zero-offset pool at 431, clique counts on at most 2k vertices give two possible maximal qualifying sizes near k=2log₂ M−2log₂log₂ M+O(1) in the stated ranges. Almost every eligible q gives rank zero with exact two-primary order in degree 2^(√((log₂ X)/2)+O(1)) on Dedekind GRH with O(M²)-bit primes. Unconditional constructions give shorter prefixes or degree 2^(√(log₂ X)+O(1)) on specially chosen blocks with much larger allowed heights. Prior choice by itself is insufficient.
+
 For single higher bits with one moving prime and O(√n) fixed primes, random restrictions cost j√(2k) to leading order between successive rank probabilities at the rates of S6. Third bits cost one unit above 105/256 and two above 3885/8192 through the next threshold under S10. A common pair realizes planes, so general third bits reach 63/128 at two units. S9 gives unconditional sharp intervals. The intervening bands remain open for arbitrary selectors.
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
@@ -15677,6 +15679,11 @@ For single higher bits with one moving prime and O(√n) fixed primes, random re
 | [COMB-INTERLACE-FIELD](combinatorics/ARITHMETIC_INTERLACE.md) | proved | partial | none in declared routes |
 | [COMB-INTERLACE-DIVISORS](combinatorics/ARITHMETIC_INTERLACE.md) | proved | partial | none in declared routes |
 | [COMB-INTERLACE-OCTIC](combinatorics/ARITHMETIC_INTERLACE.md) | proved | partial | none in declared routes |
+| [COMB-INTERLACE-CLIQUE-WINDOW](combinatorics/QUANTITATIVE_RANK_STABILITY.md) | proved | partial | none in declared routes |
+| [COMB-INTERLACE-RANK-STABILITY](combinatorics/QUANTITATIVE_RANK_STABILITY.md) | proved | partial | none in declared routes |
+| [COMB-INTERLACE-INSERTION](combinatorics/QUANTITATIVE_RANK_STABILITY.md) | proved | partial | none in declared routes |
+| [COMB-INTERLACE-CUTOFF-POOLS](combinatorics/QUANTITATIVE_RANK_STABILITY.md) | proved | partial | none in declared routes |
+| [COMB-INTERLACE-PRIOR-CHOICE](combinatorics/QUANTITATIVE_RANK_STABILITY.md) | proved | partial | none in declared routes |
 | [COMB-CT-REVERSE-CHARACTER](combinatorics/MINOR_HEIGHTS.md) | proved | partial | none in declared routes |
 | [COMB-CT-SHORT-WITNESSES](combinatorics/MINOR_HEIGHTS.md) | proved | partial | none in declared routes |
 | [COMB-CT-ALL-CUTOFFS-GRH](combinatorics/MINOR_HEIGHTS.md) | conditional | partial | Dedekind GRH for the Galois fields used in the forward and reverse prime counts (open) |
@@ -16365,7 +16372,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 86 routes (534 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 86 routes (539 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

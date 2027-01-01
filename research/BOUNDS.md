@@ -1793,6 +1793,11 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | COMB-INTERLACE-EXTREMA | proved | Largest nonperfect good fraction | Zero-offset negative three-cycle family with m≥3, even supports including the empty set | exact: 3/4 |  |
 | COMB-INTERLACE-FIELD | proved | Binary length of the field two-primary Sha | All even twists good, m≥2 in the zero-offset 431 family | exact: m·2^(m−1) |  |
 | COMB-INTERLACE-DIVISORS | proved | Exponent of the field two-primary Sha | All even twists good, m≥3 in the zero-offset 431 family | upper: 2^(m−ceil((m−3)/4)) |  |
+| COMB-INTERLACE-CLIQUE-WINDOW | proved | Exception to the two consecutive qualifying sizes | M→∞, zero offsets on even supports, either signed 431 sample satisfying (2) with δ≤1/2 | upper: O(√((log₂ M)/M)+δ) |  |
+| COMB-INTERLACE-RANK-STABILITY | proved | Degree of a rank-zero even-product field | Constructed 431 prefix of size floor(c√(log log X)), small fixed c>0, almost every eligible q up to X or in (X,2X] | range: Θ(log log X/(log log log X)²) |  |
+| COMB-INTERLACE-RANK-STABILITY | proved | Degree of a rank-zero even-product field | Short 431 prefix in (7), O(M²) bits per fixed prime, almost every eligible q up to X or in (X,2X] | range: 2^(√((log₂ X)/2)+O(1)) | Dedekind GRH |
+| COMB-INTERLACE-INSERTION | proved | Logarithmic height of the next zero-offset prime | Lemma 3 after j choices, X≥3, r≥0, a≥1, P_j the previous product | upper: 2^O(j+r+1) (a+1)² (log(862P_j)+r log(2X)) |  |
+| COMB-INTERLACE-CUTOFF-POOLS | proved | Degree of a rank-zero even-product field | Constructed 431 block for floor(√(log₂ X)), fixed primes of 2^O(M²) bits, almost every eligible q up to X or in (X,2X] | range: 2^(√(log₂ X)+O(1)) |  |
 | COMB-CT-REVERSE-CHARACTER | proved | Character field degree | A single fixed mask and corrected class in the reverse test | exact: 12 |  |
 | COMB-CT-REVERSE-CHARACTER | proved | Product character conductor times absolute base discriminant | Nonempty support T and left mask J including pivot in the old support when used | upper: (2·431·192 P_J P_T)^24 |  |
 | COMB-CT-SHORT-WITNESSES | proved | Moving prime bit length | Sufficiently large k, 0≤g≤k integral, L=ceil(log₂ k), either pairing sample | upper: k+g+10 log₂ k+O(1) |  |

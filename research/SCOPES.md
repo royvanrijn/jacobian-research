@@ -134654,6 +134654,8 @@ On every negative three-cycle prime at 431, eight translations per four-space at
 
 For zero-offset pools at 431 the good even subproducts have the full labelled interlace law. More than three quarters implies all. The typical fraction has a Gaussian limit after rescaling. At full qualification the multiquadratic group has binary length m·2^(m−1) for m≥2. The invariant-factor formula uses proper-subfield data, with a uniform list through four primes.
 
+For a preselected zero-offset pool at 431, clique counts on at most 2k vertices give two possible maximal qualifying sizes near k=2log₂ M−2log₂log₂ M+O(1) in the stated ranges. Almost every eligible q gives rank zero with exact two-primary order in degree 2^(√((log₂ X)/2)+O(1)) on Dedekind GRH with O(M²)-bit primes. Unconditional constructions give shorter prefixes or degree 2^(√(log₂ X)+O(1)) on specially chosen blocks with much larger allowed heights. Prior choice by itself is insufficient.
+
 For single higher bits with one moving prime and O(√n) fixed primes, random restrictions cost j√(2k) to leading order between successive rank probabilities at the rates of S6. Third bits cost one unit above 105/256 and two above 3885/8192 through the next threshold under S10. A common pair realizes planes, so general third bits reach 63/128 at two units. S9 gives unconditional sharp intervals. The intervening bands remain open for arbitrary selectors.
 
 ### COMB-PETERSEN-52
@@ -137669,6 +137671,76 @@ For single higher bits with one moving prime and O(√n) fixed primes, random re
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Sage 10.9 and g++ 13.3.0 replayed the offset certificate and the six new entries. Python 3.12.3 exhausted 33,867 graphs. The field group follows by proof, without an independent octic descent.
+
+### COMB-INTERLACE-CLIQUE-WINDOW
+
+[Two consecutive sizes for the largest fully qualifying subpool](combinatorics/QUANTITATIVE_RANK_STABILITY.md)
+
+**Exact scope:** At 431, for M→∞ and zero offsets on even supports, the largest fully qualifying size on the cumulative or dyadic negative three-cycle sample lies in {k,k+1} except for proportion O(√(L/M)+δ), L=log₂ M, k=2L−2log₂ L+O(1). The threshold uses the clique mean. Equations (2) and (5) require only single cliques and pairs on at most 2k vertices. A qualifying s-set, s≥2, gives rank zero in degree 2^(s−1) with two-primary Sha order 2^(s·2^(s−1)).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The overlap proof includes the diagonal. The GRH line of (5) is a conditional implication. The two-point statement concerns full qualification, without any upper bound on rank stability alone.
+
+### COMB-INTERLACE-RANK-STABILITY
+
+[Rank stability on prefixes for almost every negative three-cycle prime](combinatorics/QUANTITATIVE_RANK_STABILITY.md)
+
+**Exact scope:** There are fixed sequences of zero-offset primes at 431 giving (1) and (3) with exceptional fraction O(√((log₂ M)/M)). Unconditionally M≤c√(log log X) suffices for the constructed prefixes as M→∞. Under Dedekind GRH the short primes in (7) give degree 2^(√((log₂ X)/2)+O(1)) with O(M²) bits per fixed prime.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The first range in Theorem 2 is an implication under Dedekind GRH. The unconditional prefix uses the one-parity construction of Lemma 3. X measures the moving prime.
+
+### COMB-INTERLACE-INSERTION
+
+[Simultaneous insertion with prescribed zero offsets and short lists of test primes](combinatorics/QUANTITATIVE_RANK_STABILITY.md)
+
+**Exact scope:** After j insertions one distribution of a new prime satisfying the zero tests works for every list of at most r distinct signed three-cycle primes up to 2X. Its j changes per test prime are jointly within 2^(−a) in total variation of fair independent bits for each such list. The logarithmic height satisfies (8).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** A single parity keeps one primitive sum and one vector sum. The relative class errors multiply the positive main term including any close zero. This statement concerns changes, with reference bits still unspecified.
+
+### COMB-INTERLACE-CUTOFF-POOLS
+
+[Unconditional rank stability on blocks of a single zero-offset sequence](combinatorics/QUANTITATIVE_RANK_STABILITY.md)
+
+**Exact scope:** For t=√(log₂ X) and (7), a pool at 431 with 2^O(M²) bits per prime gives (2) with δ=2^(−k) for both samples. With t rounded down, consecutive blocks in one sequence suffice. Except for proportion O(2^(−t/4)), (1) holds with s=t+O(1). The two-point estimate applies to the selected block.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** An existence proof by centered moments on at most 2k test primes and a union over all possible reference assignments. The pool is fixed before sampling. The height allowance can far exceed X.
+
+### COMB-INTERLACE-PRIOR-CHOICE
+
+[Prior choice without a height condition can exclude every good pair](combinatorics/QUANTITATIVE_RANK_STABILITY.md)
+
+**Exact scope:** For any finite sample of N≥2 negative three-cycle primes and M≥2, some preselected zero-offset M-pool at 431 has no good pair for at least floor(N/2) members.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** No height restriction on the adversarial pool. This concerns simultaneous sampling, leaving the fixed-pool prime limit intact.
 
 ### COMB-CT-REVERSE-CHARACTER
 

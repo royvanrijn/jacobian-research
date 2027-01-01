@@ -223,6 +223,11 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Field rank and order characterize full qualification | Internal result | proved | [Source](ARITHMETIC_INTERLACE.md) |
 | Integral elementary divisors from one local lift per prime | Internal result | proved | [Source](ARITHMETIC_INTERLACE.md) |
 | An octic field with two-primary group C₈⁶ ⊕ C₄⁴ ⊕ C₂⁶ | Internal result | proved | [Source](ARITHMETIC_INTERLACE.md) |
+| Two consecutive sizes for the largest fully qualifying subpool | Internal result | proved | [Source](QUANTITATIVE_RANK_STABILITY.md) |
+| Rank stability on prefixes for almost every negative three-cycle prime | Internal result | proved | [Source](QUANTITATIVE_RANK_STABILITY.md) |
+| Simultaneous insertion with prescribed zero offsets and short lists of test primes | Internal result | proved | [Source](QUANTITATIVE_RANK_STABILITY.md) |
+| Unconditional rank stability on blocks of a single zero-offset sequence | Internal result | proved | [Source](QUANTITATIVE_RANK_STABILITY.md) |
+| Prior choice without a height condition can exclude every good pair | Internal result | proved | [Source](QUANTITATIVE_RANK_STABILITY.md) |
 | A degree-twelve field for moments of a pairing parity | Internal result | proved | [Source](MINOR_HEIGHTS.md) |
 | Short moving primes for k simultaneous pairing entries without GRH | Internal result | proved | [Source](MINOR_HEIGHTS.md) |
 | Linear fixed heights and all larger pairing cutoffs under Dedekind GRH | Internal result | conditional | [Source](MINOR_HEIGHTS.md) |
@@ -416,6 +421,7 @@ Scope limits:
 - Shortening a six-variable bent family gives a general position liminf exponent above 0.21367980292. The length-47 construction gives 0.20901816672 separately. The new unweighted cutoff is impossible at length 14 and size 128. At length 16 and size 256 the cutoff of 7928 remains open. Quadratic encoders attain limsup rate at least 47/225.
 - On every negative three-cycle prime at 431, eight translations per four-space attain limiting relative distance 105/256 at rate 1/128. Every fixed order s≥2 attains Δₛ at rate 2⁻²¹ with a square-root pool. The infinite product is the supremum. Attainment is proved with any diverging multiplier on √n, and remains open with a bounded multiplier.
 - For zero-offset pools at 431 the good even subproducts have the full labelled interlace law. More than three quarters implies all. The typical fraction has a Gaussian limit after rescaling. At full qualification the multiquadratic group has binary length m·2^(m−1) for m≥2. The invariant-factor formula uses proper-subfield data, with a uniform list through four primes.
+- For a preselected zero-offset pool at 431, clique counts on at most 2k vertices give two possible maximal qualifying sizes near k=2log₂ M−2log₂log₂ M+O(1) in the stated ranges. Almost every eligible q gives rank zero with exact two-primary order in degree 2^(√((log₂ X)/2)+O(1)) on Dedekind GRH with O(M²)-bit primes. Unconditional constructions give shorter prefixes or degree 2^(√(log₂ X)+O(1)) on specially chosen blocks with much larger allowed heights. Prior choice by itself is insufficient.
 - For single higher bits with one moving prime and O(√n) fixed primes, random restrictions cost j√(2k) to leading order between successive rank probabilities at the rates of S6. Third bits cost one unit above 105/256 and two above 3885/8192 through the next threshold under S10. A common pair realizes planes, so general third bits reach 63/128 at two units. S9 gives unconditional sharp intervals. The intervening bands remain open for arbitrary selectors.
 
 Tracked obligations (computed states):
