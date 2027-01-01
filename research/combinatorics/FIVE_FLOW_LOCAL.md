@@ -485,6 +485,94 @@ which receives at most three. This gives
 \(31c+32c/3=125c/3\). A radius-six ball has at most 190 vertices.
 This proves Theorem 3. \(\square\)
 
+## A quadratic test at one vertex
+
+The separation gives a version in which the graph being tested
+already has a flow. For a graph \(K\) let \(V_5(K)\) be its
+mod-five cycle space, \(W(K)\) the subset with full support.
+Orient the edges incident with a distinguished vertex outwards.
+
+**Theorem 4 (two pairs).** The general five-flow conjecture is
+equivalent to the following assertion.
+
+* Take a finite connected simple graph \(K\) with one vertex
+  \(o\) of degree at least eight and all others cubic, with girth
+  at least ten and no cyclic cut below six. At \(o\) choose
+  four distinct incident edges in two pairs. Let \(P,Q\) be
+  the two sums of paired readings. Require that splitting off
+  both pairs as described below gives a graph of girth at least
+  twelve.
+* Suppose \(P,Q\) are independent on \(V_5(K)\), and \(W(K)\)
+  contains a word with \(P\ne0,Q=0\) and a word with
+  \(P=0,Q\ne0\). Then \(W(K)\) contains a word with
+  \(PQ\ne0\).
+
+Here splitting off a pair means moving its two incidences to
+a fresh vertex and adding an edge from the fresh vertex to
+\(o\). The two new vertices are distinct. Their new edges
+carry \(P,Q\) up to sign. Conservation at the old vertex
+then holds automatically. This gives a linear bijection of
+cycle spaces by restriction to the old edge labels. No old
+edge is a bridge by the assumed full-support words, and each
+new edge carries a nonzero value in some lifted flow. Thus the
+split graph is bridgeless. The general conjecture on it gives
+the desired simultaneous word.
+
+Conversely, suppose the conjecture fails. By Theorems 1 and 3
+there is a ball failing the test in the girth-twelve class,
+with the required order bound. Take \(U\) as in Theorem 3 and
+let \(D\) be its graph with the exterior identified to \(o\).
+It has girth at least twelve, using the boundary separation
+for cycles through \(o\). Its \(c\) neighbors at \(o\) are
+the boundary vertices of \(U\).
+
+First contract **all** the \(c\) edges at \(o\) and keep the
+other edge labels. The resulting graph is the graph for the
+patch with all boundary vertices removed. Every pair of edges
+that used to enter one boundary vertex now has a sum \(L_i\)
+at the hub. On the full cycle space the possible vectors of
+sums are precisely the hyperplane \(\sum_i L_i=0\).
+Indeed arbitrary demands of total zero can be routed on the
+connected graph induced by \(U\) along a spanning tree when
+zeros are allowed. On full-support words some \(L_i\) must
+vanish, since reversing the contractions would otherwise give
+a full-support word on \(D\). For each \(i\) there is a word
+with just \(L_i=0\). To see this, contract only edge \(i\)
+of the star in \(D\). This is the graph for a proper subset
+of \(U\) and has a full-support word by minimality. It must
+give zero on the edge when lifted back. Now forget the other
+star readings too. This proves the claimed covering by
+hyperplanes, with a separate witness for each hyperplane.
+
+Finally choose **any two** of these edges \(i,j\) and contract
+just those two in \(D\) to obtain \(K\). All vertices except
+\(o\) are cubic and its degree is \(c+2\ge8\). Every cycle
+lifts through the contracted tree by adding at most two edges,
+so girth is at least ten, ruling out loops and parallel edges.
+Any cyclic cut below six would have a cycle away from the hub.
+That same shore has the same cut in the original cubic graph,
+where its complement contains a cycle outside \(U\) by Theorem 3.
+Thus the cut is impossible. The two pairs have independent
+sums \(P,Q\), since the projection of the sum-zero hyperplane
+onto these two coordinates is surjective. The two single-zero
+witnesses give both required words by retaining the other
+\(c-2\) nonzero readings. Yet \(PQ\) vanishes everywhere on
+\(W(K)\), since the split graph is \(D\). This proves Theorem 4.
+\(\square\)
+
+In particular the remaining assertion asks only to exclude a
+specific **reducible** quadratic in the kernel of evaluation on
+\(W(K)\). The two individual witnesses exclude a single factor
+vanishing everywhere. The
+[quadratic moment test](FIVE_FLOW_MOMENTS.md#the-weighted-pairing)
+motivates working directly with evaluation. Demanding injectivity
+on all quadratics would impose an additional condition. There
+is also a concrete restriction on mixing the two witnesses
+\(x,y\). The four ratios \(-x_e/y_e\) must all occur among the
+edge labels, since any missing \(t\ne0\) would give \(x+ty\)
+of full support with both sums nonzero. This last necessary
+condition alone gives no contradiction.
+
 ## A target for the general case
 
 A smallest counterexample from the proof of Theorem 1 has

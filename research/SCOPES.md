@@ -134869,7 +134869,7 @@ At oddness six and cyclic connectivity seven through nine, failure requires at l
 
 At cyclic connectivity nine a single complementary matching edge joining different odd cycles of a factor with six odd cycles suffices for a five-flow. This excludes every nonempty star and triangle. At nine the case of no direct adjacency in any minimum factor remains open. At seven and eight the difference theorem still gives a large nine-cut under its extra girth and cut conditions.
 
-For the general five-flow conjecture it suffices to find one passing ball at every fixed radius on sufficiently large cubic graphs of cyclic connectivity exactly six and girth at least twelve. Radius six passes. A minimal failure needs at least 250 vertices and internally separated exits. Arbitrary rounded partial signs can already obstruct completion with four holes.
+For the general five-flow conjecture it suffices to find one passing ball at every fixed radius on sufficiently large cubic graphs of cyclic connectivity exactly six and girth at least twelve. Radius six passes. A minimal failure needs at least 250 vertices and internally separated exits. Arbitrary rounded partial signs can already obstruct completion with four holes. Equivalently, exclude the two paired-sum hyperplanes covering all full-support words on the graphs of Theorem 4. Each pair separately has a nonzero witness.
 
 One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.
 
@@ -137942,6 +137942,20 @@ For three-row MR grids over GF(256) the upper bound 63 allows arbitrary global c
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Written proof using the short-cycle theorem. Its C++20 certificate was rerun internally, including the 11 and 12 step projections and the certified 5550-row bound.
+
+### COMB-FIVE-FLOW-TWO-PAIRS
+
+[A two-pair quadratic criterion equivalent to the five-flow conjecture](combinatorics/FIVE_FLOW_LOCAL.md)
+
+**Exact scope:** On a simple connected graph with one vertex of degree at least eight, all others cubic, girth at least ten and no cyclic cut below six, choose disjoint pairs of edges at that vertex whose splitting gives girth at least twelve. Suppose the sums P,Q are independent and each can be the sole zero among P,Q on a full-support word. The assertion that some full-support word has PQ nonzero in all such instances is equivalent to the general five-flow conjecture.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The proof uses the minimum failed patch and star contractions. Excluding this reducible quadratic on the indicated class remains open.
 
 ### COMB-ODD-ORIENTATION
 

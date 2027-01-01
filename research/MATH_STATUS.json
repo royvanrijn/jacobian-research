@@ -209858,7 +209858,7 @@
           "sources": [
             {
               "path": "combinatorics/FIVE_FLOW_LOCAL.md",
-              "sha256": "68acc706110f75044fb0b39d3275e8bb95bdd74b28ed509cc80ac4f972573abb",
+              "sha256": "d3b54ccd04cdef1a571d377f76376d990d6bab47c8b02a875e9a5ec186e58328",
               "locator": "Theorem 1, Signs and Hall’s condition through A repeating obstruction at exactly six, and (6)"
             },
             {
@@ -209900,7 +209900,7 @@
           "sources": [
             {
               "path": "combinatorics/FIVE_FLOW_LOCAL.md",
-              "sha256": "68acc706110f75044fb0b39d3275e8bb95bdd74b28ed509cc80ac4f972573abb",
+              "sha256": "d3b54ccd04cdef1a571d377f76376d990d6bab47c8b02a875e9a5ec186e58328",
               "locator": "Theorem 2, How much can be rounded through Currents and six witnesses"
             },
             {
@@ -209937,7 +209937,7 @@
           "sources": [
             {
               "path": "combinatorics/FIVE_FLOW_LOCAL.md",
-              "sha256": "68acc706110f75044fb0b39d3275e8bb95bdd74b28ed509cc80ac4f972573abb",
+              "sha256": "d3b54ccd04cdef1a571d377f76376d990d6bab47c8b02a875e9a5ec186e58328",
               "locator": "Theorem 3, A necessary density for a failed ball"
             },
             {
@@ -209947,7 +209947,7 @@
             },
             {
               "path": "combinatorics/FIVE_FLOW_LOCAL.md",
-              "sha256": "68acc706110f75044fb0b39d3275e8bb95bdd74b28ed509cc80ac4f972573abb",
+              "sha256": "d3b54ccd04cdef1a571d377f76376d990d6bab47c8b02a875e9a5ec186e58328",
               "locator": "Theorem 1, Signs and Hall’s condition through A repeating obstruction at exactly six, and (6)"
             }
           ],
@@ -209955,6 +209955,36 @@
           "checker": null,
           "artifact_hash": null,
           "evidence": []
+        },
+        {
+          "id": "COMB-FIVE-FLOW-TWO-PAIRS",
+          "title": "A two-pair quadratic criterion equivalent to the five-flow conjecture",
+          "state": "proved",
+          "scope": "On a simple connected graph with one vertex of degree at least eight, all others cubic, girth at least ten and no cyclic cut below six, choose disjoint pairs of edges at that vertex whose splitting gives girth at least twelve. Suppose the sums P,Q are independent and each can be the sole zero among P,Q on a full-support word. The assertion that some full-support word has PQ nonzero in all such instances is equivalent to the general five-flow conjecture.",
+          "canonical_source": "combinatorics/FIVE_FLOW_LOCAL.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The proof uses the minimum failed patch and star contractions. Excluding this reducible quadratic on the indicated class remains open.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_LOCAL.md",
+              "sha256": "d3b54ccd04cdef1a571d377f76376d990d6bab47c8b02a875e9a5ec186e58328",
+              "locator": "Theorem 4, A quadratic test at one vertex"
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_LOCAL.md",
+              "sha256": "d3b54ccd04cdef1a571d377f76376d990d6bab47c8b02a875e9a5ec186e58328",
+              "locator": "Theorem 3 and the contraction of the exterior"
+            }
+          ],
+          "bounds": []
         },
         {
           "checker": null,
@@ -216386,7 +216416,7 @@
         "With six odd cycles in a factor, two complementary matching edges joining four of them suffice at cyclic connectivity seven. Three edges pairing all six suffice at six, including oddness six with μ₂ = 3. At seven and eight a counterexample of oddness six requires all direct adjacencies among the odd cycles of every minimum factor to lie in a star or triangle.",
         "At oddness six and cyclic connectivity seven through nine, failure requires at least four pairs of marks isolated by cyclic cuts of size eight or ten for every marking of the four-pair theorem. At seven and eight a direct edge forces a four-cycle of ten-cuts. Repeated contacts along one factor cycle give a separate sufficient condition.",
         "At cyclic connectivity nine a single complementary matching edge joining different odd cycles of a factor with six odd cycles suffices for a five-flow. This excludes every nonempty star and triangle. At nine the case of no direct adjacency in any minimum factor remains open. At seven and eight the difference theorem still gives a large nine-cut under its extra girth and cut conditions.",
-        "For the general five-flow conjecture it suffices to find one passing ball at every fixed radius on sufficiently large cubic graphs of cyclic connectivity exactly six and girth at least twelve. Radius six passes. A minimal failure needs at least 250 vertices and internally separated exits. Arbitrary rounded partial signs can already obstruct completion with four holes.",
+        "For the general five-flow conjecture it suffices to find one passing ball at every fixed radius on sufficiently large cubic graphs of cyclic connectivity exactly six and girth at least twelve. Radius six passes. A minimal failure needs at least 250 vertices and internally separated exits. Arbitrary rounded partial signs can already obstruct completion with four holes. Equivalently, exclude the two paired-sum hyperplanes covering all full-support words on the graphs of Theorem 4. Each pair separately has a nonzero witness.",
         "One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.",
         "For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.",
         "Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.",
@@ -599338,11 +599368,16 @@
           },
           {
             "path": "combinatorics/FIVE_FLOW_LOCAL.md",
-            "sha256": "68acc706110f75044fb0b39d3275e8bb95bdd74b28ed509cc80ac4f972573abb",
+            "sha256": "d3b54ccd04cdef1a571d377f76376d990d6bab47c8b02a875e9a5ec186e58328",
             "locator": "Theorems 1 to 3 and A target for the general case"
+          },
+          {
+            "path": "combinatorics/FIVE_FLOW_LOCAL.md",
+            "sha256": "d3b54ccd04cdef1a571d377f76376d990d6bab47c8b02a875e9a5ec186e58328",
+            "locator": "Theorem 4, A quadratic test at one vertex"
           }
         ],
-        "next_action": "For each fixed radius find one ball passing the local tests in all sufficiently large cubic graphs of cyclic connectivity exactly six and girth at least twelve. Focus on dense patches satisfying (7). In the reduced class apply the four-cut and pairing bounds. At oddness six and connectivity nine, handle the case with no direct adjacency between odd cycles of any minimum factor. At seven and eight also treat nonempty stars and triangles, including small cyclic cuts. At six handle the exceptional six-cuts."
+        "next_action": "Rule out a cover of full-support words by the two paired-sum hyperplanes in Theorem 4, each with a separate witness. For each fixed radius find one ball passing the local tests in all sufficiently large cubic graphs of cyclic connectivity exactly six and girth at least twelve. Focus on dense patches satisfying (7). In the reduced class apply the four-cut and pairing bounds. At oddness six and connectivity nine, handle the case with no direct adjacency between odd cycles of any minimum factor. At seven and eight also treat nonempty stars and triangles, including small cyclic cuts. At six handle the exceptional six-cuts."
       },
       {
         "id": "GAP-COMB-FIVE-FLOW-DENSITY",
@@ -599418,11 +599453,16 @@
           },
           {
             "path": "combinatorics/FIVE_FLOW_LOCAL.md",
-            "sha256": "68acc706110f75044fb0b39d3275e8bb95bdd74b28ed509cc80ac4f972573abb",
+            "sha256": "d3b54ccd04cdef1a571d377f76376d990d6bab47c8b02a875e9a5ec186e58328",
             "locator": "Theorems 1 to 3 and A target for the general case"
+          },
+          {
+            "path": "combinatorics/FIVE_FLOW_LOCAL.md",
+            "sha256": "d3b54ccd04cdef1a571d377f76376d990d6bab47c8b02a875e9a5ec186e58328",
+            "locator": "Theorem 4, A quadratic test at one vertex"
           }
         ],
-        "next_action": "For each fixed radius find one ball passing the local tests in all sufficiently large cubic graphs of cyclic connectivity exactly six and girth at least twelve. Focus on dense patches satisfying (7). Prove positive density below the four-cut and pairing bounds. With six odd cycles, address the case without a direct edge at nine and the remaining configurations at six through eight. For larger oddness control the joint failures or force a nonzero cubic remainder."
+        "next_action": "Rule out a cover of full-support words by the two paired-sum hyperplanes in Theorem 4, each with a separate witness. For each fixed radius find one ball passing the local tests in all sufficiently large cubic graphs of cyclic connectivity exactly six and girth at least twelve. Focus on dense patches satisfying (7). Prove positive density below the four-cut and pairing bounds. With six odd cycles, address the case without a direct edge at nine and the remaining configurations at six through eight. For larger oddness control the joint failures or force a nonzero cubic remainder."
       },
       {
         "id": "GAP-COMB-KERNEL-AFFINE",
@@ -914701,7 +914741,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/FIVE_FLOW_LOCAL.md",
-          "sha256": "68acc706110f75044fb0b39d3275e8bb95bdd74b28ed509cc80ac4f972573abb",
+          "sha256": "d3b54ccd04cdef1a571d377f76376d990d6bab47c8b02a875e9a5ec186e58328",
           "locator": "Theorem 1, Signs and Hall’s condition through A repeating obstruction at exactly six, and (6)"
         },
         "assessment": "Route on a set by contracting the outside. Optimize the cut defect on monochromatic components. A cubic counterexample supplies a six-terminal piece forcing nonzero totals. Repeating blocks at cyclic connectivity exactly six forces local failures and linear defect."
@@ -914718,7 +914758,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/FIVE_FLOW_LOCAL.md",
-          "sha256": "68acc706110f75044fb0b39d3275e8bb95bdd74b28ed509cc80ac4f972573abb",
+          "sha256": "d3b54ccd04cdef1a571d377f76376d990d6bab47c8b02a875e9a5ec186e58328",
           "locator": "Theorem 2, How much can be rounded through Currents and six witnesses"
         },
         "assessment": "Use two oppositely signed completions for two holes. With four terminals, signed paths and a cubic auxiliary graph give bounded currents. Six witnesses force extremality and their triple intersections exclude changing just one fixed sign."
@@ -914734,10 +914774,28 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/FIVE_FLOW_LOCAL.md",
-          "sha256": "68acc706110f75044fb0b39d3275e8bb95bdd74b28ed509cc80ac4f972573abb",
+          "sha256": "d3b54ccd04cdef1a571d377f76376d990d6bab47c8b02a875e9a5ec186e58328",
           "locator": "Theorem 3, A necessary density for a failed ball"
         },
         "assessment": "Choose deleted vertices six steps apart and apply the short-cycle contraction inequality to the smallest graph and to the exterior hub of a minimal failed patch. Pack disjoint binary trees around its boundary."
+      },
+      {
+        "id": "RULE-COMB-FIVE-FLOW-TWO-PAIRS",
+        "premises": [
+          "COMB-FIVE-FLOW-BOUNDARY",
+          "COMB-FIVE-FLOW-LOCAL",
+          "SRC-COMB-FIVE-FLOW-ROUTING",
+          "SRC-COMB-FIVE-FLOW-COUNT"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-TWO-PAIRS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_LOCAL.md",
+          "sha256": "d3b54ccd04cdef1a571d377f76376d990d6bab47c8b02a875e9a5ec186e58328",
+          "locator": "Theorem 4, A quadratic test at one vertex"
+        },
+        "assessment": "Contract the exterior of a minimal failed patch. Boundary edge contractions give a cover with single-zero witnesses. Retain all but two star readings to get two independent linear factors. In reverse, splitting the pairs gives a bridgeless graph by the witnesses."
       },
       {
         "id": "RULE-COMB-ODD-ORIENTATION",
@@ -1485841,12 +1485899,13 @@
         },
         {
           "path": "combinatorics/FIVE_FLOW_LOCAL.md",
-          "sha256": "68acc706110f75044fb0b39d3275e8bb95bdd74b28ed509cc80ac4f972573abb",
+          "sha256": "d3b54ccd04cdef1a571d377f76376d990d6bab47c8b02a875e9a5ec186e58328",
           "role": "proof",
           "claims": [
             "COMB-FIVE-FLOW-LOCAL",
             "COMB-FIVE-FLOW-FOUR-HOLES",
-            "COMB-FIVE-FLOW-BOUNDARY"
+            "COMB-FIVE-FLOW-BOUNDARY",
+            "COMB-FIVE-FLOW-TWO-PAIRS"
           ],
           "dependencies": [
             "SRC-COMB-FIVE-FLOW-ROUTING",
@@ -1485860,7 +1485919,7 @@
             "GAP-COMB-TUTTE-FIVE-FLOW",
             "GAP-COMB-FIVE-FLOW-DENSITY"
           ],
-          "explanation": "Local equivalences by amplification, a four-hole rounding obstruction and the density required of a minimal failed patch.",
+          "explanation": "Local equivalences by amplification, a four-hole rounding obstruction and the density required of a minimal failed patch. The boundary gives a two-pair quadratic criterion.",
           "statements": [
             {
               "locator": "Theorem 1 (local tests).** The following statements are equivalent.",
@@ -1485889,6 +1485948,16 @@
               "title": "Theorem 3 (boundary separation).** In Theorem 1 we may",
               "nodes": [
                 "COMB-FIVE-FLOW-BOUNDARY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 4 (two pairs).** The general five-flow conjecture is",
+              "kind": "theorem",
+              "line": 494,
+              "title": "Theorem 4 (two pairs).** The general five-flow conjecture is",
+              "nodes": [
+                "COMB-FIVE-FLOW-TWO-PAIRS"
               ],
               "mapping_kind": "exact-statement"
             }
