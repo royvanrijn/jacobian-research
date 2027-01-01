@@ -4104,6 +4104,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Genus two sections from X948 and X1020 | Internal result | proved | [Source](x948-x1020/SEARCH.md) |
 | The recovered X1020 equation has a full rank-17 basis | Internal result | proved | [Source](x1020/README.md) |
 | The alternate degree-20 pencil on X1020 and its seventeen marked sections | Internal result | proved | [Source](x1020/PENCIL.md) |
+| Two rational fibres of X1020 with at least 27 independent points | Internal result | proved | [Source](x1020-search/README.md) |
+| GRH implies analytic rank at most 27 on each of the two leading X1020 fibres | Internal result | proved | [Source](x1020-search/README.md) |
 
 **Computed obligations:** 486 unresolved; 110 resolved within their exact scope.
 

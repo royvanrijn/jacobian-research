@@ -6,7 +6,7 @@ This index maps the retained current research and paper sources to graph stateme
 
 Generated navigation, tooling guides and immutable deposited archives are excluded from this current-source inventory. Archived publication integrity is checked separately.
 
-**Inventory:** 12004/12004 documents; 13769 explicit source declarations indexed. Current mappings pass.
+**Inventory:** 12017/12017 documents; 13769 explicit source declarations indexed. Current mappings pass.
 
 [Dependency graph](DEPENDENCIES.md) · [Exact scopes](SCOPES.md) · [Maintenance guide](DEPENDENCY_GUIDE.md)
 
@@ -3800,6 +3800,19 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [arithmetic/verify_zheng_mixed.py](arithmetic/verify_zheng_mixed.py) | evidence | 0 | ARITH-ZHENG-MIXED-FROBENIUS, ARITH-ZHENG-MIXED-INERTIA, VERIFY-ARITH-ZHENG-MIXED | Gross–Koblitz interval calculation including all coordinate and interval boundary corrections, finite field counts, power tests and inertia spectra. |
 | [arithmetic/verify_zheng_periods.py](arithmetic/verify_zheng_periods.py) | evidence | 0 | ARITH-ZHENG-PERIOD-FIELDS, ARITH-ZHENG-PERIOD-COORDINATES, ARITH-ZHENG-PERIOD-VALUES, VERIFY-ARITH-ZHENG-PERIODS | Finite rational checks of the Euler vectors, cancelled lists, two series intervals and non-CM test. No numerical inference of independence. |
 | [arithmetic/verify_zheng_quartic.py](arithmetic/verify_zheng_quartic.py) | evidence | 0 | ARITH-ZHENG-FROBENIUS, ARITH-ZHENG-SEPARATION, VERIFY-ARITH-ZHENG-QUARTIC | Exact Artin–Hasse walk sums, small-field counts, Newton and cyclotomic checks, separation at 37 and the first four sequence terms. |
+| [arithmetic/x1020-search/README.md](arithmetic/x1020-search/README.md) | proof | 0 | ARITH-X1020-SPECIALIZATION-SEARCH, ARITH-X1020-ANALYTIC-GRH, SRC-ARITH-X1020-SPECIALIZATION-DATA, SRC-ARITH-X1020-ANALYTIC-DATA | Certificates, bounded search, odd-sign follow-up and conditional analytic bounds. |
+| [arithmetic/x1020-search/analytic.json](arithmetic/x1020-search/analytic.json) | evidence | 0 | SRC-ARITH-X1020-ANALYTIC-DATA | Conductors, test windows, coefficients, prime block digests and interval enclosures. |
+| [arithmetic/x1020-search/analytic.py](arithmetic/x1020-search/analytic.py) | evidence | 0 | SRC-ARITH-X1020-ANALYTIC-DATA | Pinned explicit-formula replay, full prime sieve and sampled trace checks. |
+| [arithmetic/x1020-search/centres.json](arithmetic/x1020-search/centres.json) | evidence | 0 | SRC-ARITH-X1020-SPECIALIZATION-DATA | Fixed roster of 73 norm-12 section combinations. |
+| [arithmetic/x1020-search/prepare.py](arithmetic/x1020-search/prepare.py) | evidence | 0 | SRC-ARITH-X1020-SPECIALIZATION-DATA | Hash checks for the archived scanner, quartic maps and closest-vector helper. |
+| [arithmetic/x1020-search/promotion.json](arithmetic/x1020-search/promotion.json) | evidence | 0 | SRC-ARITH-X1020-SPECIALIZATION-DATA, SRC-ARITH-X1020-ANALYTIC-DATA | Additional sign trials and gains on the odd-sign subset. |
+| [arithmetic/x1020-search/results.json](arithmetic/x1020-search/results.json) | evidence | 0 | SRC-ARITH-X1020-SPECIALIZATION-DATA, SRC-ARITH-X1020-ANALYTIC-DATA | Rational specializations, section indices, search counts, additional points and two integral translations. |
+| [arithmetic/x1020-search/roots.py](arithmetic/x1020-search/roots.py) | evidence | 0 | SRC-ARITH-X1020-SPECIALIZATION-DATA, SRC-ARITH-X1020-ANALYTIC-DATA | Local root number verification and optional bounded descent. |
+| [arithmetic/x1020-search/score.py](arithmetic/x1020-search/score.py) | evidence | 0 | SRC-ARITH-X1020-SPECIALIZATION-DATA, SRC-ARITH-X1020-ANALYTIC-DATA | Projective Nagao scores and extended shortlists. |
+| [arithmetic/x1020-search/search.py](arithmetic/x1020-search/search.py) | evidence | 0 | SRC-ARITH-X1020-SPECIALIZATION-DATA | Quartic charts, adaptive search and replay of the successful arguments. |
+| [arithmetic/x1020-search/signs.json](arithmetic/x1020-search/signs.json) | evidence | 0 | SRC-ARITH-X1020-SPECIALIZATION-DATA, SRC-ARITH-X1020-ANALYTIC-DATA | Local signs and minimal discriminant factorizations for the six leading fibres. |
+| [arithmetic/x1020-search/verify.py](arithmetic/x1020-search/verify.py) | evidence | 0 | SRC-ARITH-X1020-SPECIALIZATION-DATA, SRC-ARITH-X1020-ANALYTIC-DATA | Exact group law, reduction, binary independence, distinct leading invariants and translations. |
+| [arithmetic/x1020-search/witnesses.json](arithmetic/x1020-search/witnesses.json) | evidence | 0 | SRC-ARITH-X1020-SPECIALIZATION-DATA, SRC-ARITH-X1020-ANALYTIC-DATA | The four frozen sets of nine extra rational points. |
 | [arithmetic/x1020/PENCIL.md](arithmetic/x1020/PENCIL.md) | proof | 0 | ARITH-X1020-ALTERNATE-FIBRATION, SRC-ARITH-X1020-PENCIL-DATA | The degree-20 pencil, conversion and identification of all 17 labels. |
 | [arithmetic/x1020/README.md](arithmetic/x1020/README.md) | proof | 0 | ARITH-X1020-MW17, SRC-ARITH-X1020-RANK-DATA | Rank and saturation, two good reductions and model change. |
 | [arithmetic/x1020/basis.py](arithmetic/x1020/basis.py) | evidence | 0 | SRC-ARITH-X1020-RANK-DATA | coordinates, lattice and upper. |

@@ -130392,6 +130392,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** SageMath 10.9 internally verified the pole checks, quartic identity, Weierstrass conversion and trace comparisons. The written proof identifies the classes by interpolation and injectivity of the linearizations. The affine source map is defined on a dense chart.
 
+### ARITH-X1020-SPECIALIZATION-SEARCH
+
+[Two rational fibres of X1020 with at least 27 independent points](arithmetic/x1020-search/README.md)
+
+**Exact scope:** The specializations of the compact rank-17 pencil at r = 3183/6877 and −7401/4184 each have Mordell–Weil rank at least 27 over Q. At −5713/2297, 13817/12392, 28166/7495 and 2218/4843 the rank is at least 26. The six j-invariants are distinct. No algebraic upper bound or saturation claim.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal exact rational and finite-field checks, including all 365 final sets. Scores, floating heights and signs do not enter the independence argument.
+
+### ARITH-X1020-ANALYTIC-GRH
+
+[GRH implies analytic rank at most 27 on each of the two leading X1020 fibres](arithmetic/x1020-search/README.md)
+
+**Exact scope:** For each of r = 3183/6877 and −7401/4184, assuming GRH for that elliptic curve’s L-function, its analytic rank is at most 27 by the explicit formula and odd parity. This implication gives no unconditional algebraic upper bound.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The implication assumes the stated GRH. Internal interval computations use the pinned radix-rank implementation with its prime traces. No proof of GRH, BSD or rank equality.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

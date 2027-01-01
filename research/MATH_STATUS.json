@@ -198488,6 +198488,140 @@
               "locator": "Original source coefficients and section"
             }
           ]
+        },
+        {
+          "id": "ARITH-X1020-SPECIALIZATION-SEARCH",
+          "title": "Two rational fibres of X1020 with at least 27 independent points",
+          "state": "proved",
+          "scope": "The specializations of the compact rank-17 pencil at r = 3183/6877 and −7401/4184 each have Mordell–Weil rank at least 27 over Q. At −5713/2297, 13817/12392, 28166/7495 and 2218/4843 the rank is at least 26. The six j-invariants are distinct. No algebraic upper bound or saturation claim.",
+          "canonical_source": "arithmetic/x1020-search/README.md",
+          "checker": "arithmetic/x1020-search/verify.py",
+          "artifact_hash": "sha256:11fe512e72b4c46223a9535d8b9d3d35a37d4b56a37d9e2d40fc31dc5002d5ef",
+          "evidence": [
+            "arithmetic/x1020/model.json",
+            "arithmetic/x1020-search/witnesses.json",
+            "arithmetic/x1020-search/results.json",
+            "arithmetic/x1020-search/verify.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Internal exact rational and finite-field checks, including all 365 final sets. Scores, floating heights and signs do not enter the independence argument.",
+          "sources": [
+            {
+              "path": "arithmetic/x1020-search/README.md",
+              "sha256": "b451a89290280d817c0b142d664197beb17b9919ff97073fd64b603f7c6eb647",
+              "locator": "Certificates"
+            },
+            {
+              "path": "arithmetic/x1020/model.json",
+              "sha256": "f29f38fc2834875ea883477e2440bced08fd0c112f24947c535c779100f5222f",
+              "locator": "A, B and ordered sections in ascending powers of r"
+            },
+            {
+              "path": "arithmetic/x1020-search/witnesses.json",
+              "sha256": "7a69159f3361e1348c1b770bd7b4d740173e859c6cf17efce99de72437821fee",
+              "locator": "The four frozen sets of nine extra rational points"
+            },
+            {
+              "path": "arithmetic/x1020-search/results.json",
+              "sha256": "be08a2e3b2b9946384a4dfc95f5e2fb2c97783d95ca4d6aaccabb224457e14b0",
+              "locator": "Rational specializations, section indices, search counts, additional points and two integral translations"
+            },
+            {
+              "path": "arithmetic/x1020-search/verify.py",
+              "sha256": "11fe512e72b4c46223a9535d8b9d3d35a37d4b56a37d9e2d40fc31dc5002d5ef",
+              "locator": "Exact group law, reduction, binary independence, distinct leading invariants and translations"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-X1020-ANALYTIC-GRH",
+          "title": "GRH implies analytic rank at most 27 on each of the two leading X1020 fibres",
+          "state": "proved",
+          "scope": "For each of r = 3183/6877 and −7401/4184, assuming GRH for that elliptic curve’s L-function, its analytic rank is at most 27 by the explicit formula and odd parity. This implication gives no unconditional algebraic upper bound.",
+          "canonical_source": "arithmetic/x1020-search/README.md",
+          "checker": "arithmetic/x1020-search/analytic.py",
+          "artifact_hash": "sha256:d1a0b079e4df86407203935aff5a74c9e1a1a4d708870bc41cb94ce5aaa5bd87",
+          "evidence": [
+            "arithmetic/x1020/model.json",
+            "arithmetic/x1020-search/witnesses.json",
+            "arithmetic/x1020-search/results.json",
+            "arithmetic/x1020-search/verify.py",
+            "arithmetic/x1020-search/signs.json",
+            "arithmetic/x1020-search/promotion.json",
+            "arithmetic/x1020-search/roots.py",
+            "arithmetic/x1020-search/score.py",
+            "arithmetic/x1020-search/analytic.json",
+            "arithmetic/x1020-search/analytic.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "The implication assumes the stated GRH. Internal interval computations use the pinned radix-rank implementation with its prime traces. No proof of GRH, BSD or rank equality.",
+          "sources": [
+            {
+              "path": "arithmetic/x1020-search/README.md",
+              "sha256": "b451a89290280d817c0b142d664197beb17b9919ff97073fd64b603f7c6eb647",
+              "locator": "Conditional analytic bounds"
+            },
+            {
+              "path": "arithmetic/x1020/model.json",
+              "sha256": "f29f38fc2834875ea883477e2440bced08fd0c112f24947c535c779100f5222f",
+              "locator": "A, B and ordered sections in ascending powers of r"
+            },
+            {
+              "path": "arithmetic/x1020-search/witnesses.json",
+              "sha256": "7a69159f3361e1348c1b770bd7b4d740173e859c6cf17efce99de72437821fee",
+              "locator": "The four frozen sets of nine extra rational points"
+            },
+            {
+              "path": "arithmetic/x1020-search/results.json",
+              "sha256": "be08a2e3b2b9946384a4dfc95f5e2fb2c97783d95ca4d6aaccabb224457e14b0",
+              "locator": "Rational specializations, section indices, search counts, additional points and two integral translations"
+            },
+            {
+              "path": "arithmetic/x1020-search/verify.py",
+              "sha256": "11fe512e72b4c46223a9535d8b9d3d35a37d4b56a37d9e2d40fc31dc5002d5ef",
+              "locator": "Exact group law, reduction, binary independence, distinct leading invariants and translations"
+            },
+            {
+              "path": "arithmetic/x1020-search/signs.json",
+              "sha256": "2eeb1595e7444806859933b501b3ed4a74e6fffdc7869bfbbf7015876451f3e1",
+              "locator": "Local signs and minimal discriminant factorizations for the six leading fibres"
+            },
+            {
+              "path": "arithmetic/x1020-search/promotion.json",
+              "sha256": "2dc6c5b01ca920e0cfd9faafa1cf82beafacad069376b3048e8dc3c2360c7aac",
+              "locator": "Additional sign trials and gains on the odd-sign subset"
+            },
+            {
+              "path": "arithmetic/x1020-search/roots.py",
+              "sha256": "5670592664310de3f8ee6886ca37f947c65b7dcd2fecff0f6c62377808d1df37",
+              "locator": "Local root number verification and optional bounded descent"
+            },
+            {
+              "path": "arithmetic/x1020-search/score.py",
+              "sha256": "6c4553968562f1bcb57e6018af5a23bf0b973cd7d3e7a6ec50cbcac74a0d213c",
+              "locator": "Projective Nagao scores and extended shortlists"
+            },
+            {
+              "path": "arithmetic/x1020-search/analytic.json",
+              "sha256": "f9ba52e5c3faa2673ca0b89b379aab884efe6b8c502f507d300401af53381559",
+              "locator": "Conductors, test windows, coefficients, prime block digests and interval enclosures"
+            },
+            {
+              "path": "arithmetic/x1020-search/analytic.py",
+              "sha256": "d1a0b079e4df86407203935aff5a74c9e1a1a4d708870bc41cb94ce5aaa5bd87",
+              "locator": "Pinned explicit-formula replay, full prime sieve and sampled trace checks"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -600335,6 +600469,147 @@
         "gap_kind": "mathematical",
         "endpoint_role": "active_goal",
         "next_action": "Seek a 41-column matching outside the ten-replacement neighborhood, or exploit simultaneous restrictions on Walsh frequencies to exclude width 63."
+      },
+      {
+        "id": "SRC-ARITH-X1020-SPECIALIZATION-DATA",
+        "title": "Point data and finite reductions of X1020 fibres",
+        "scope": "The 365 displayed point sets on smooth specializations have full binary reduction rank and a good prime of odd group order each. The two leading sets have 27 points each and their given integral replacements pass the same checks. The search logs describe bounded discovery only.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "finite_exact_computation",
+        "sources": [
+          {
+            "path": "arithmetic/x1020-search/README.md",
+            "sha256": "b451a89290280d817c0b142d664197beb17b9919ff97073fd64b603f7c6eb647",
+            "locator": "Certificates"
+          },
+          {
+            "path": "arithmetic/x1020/model.json",
+            "sha256": "f29f38fc2834875ea883477e2440bced08fd0c112f24947c535c779100f5222f",
+            "locator": "A, B and ordered sections in ascending powers of r"
+          },
+          {
+            "path": "arithmetic/x1020-search/witnesses.json",
+            "sha256": "7a69159f3361e1348c1b770bd7b4d740173e859c6cf17efce99de72437821fee",
+            "locator": "The four frozen sets of nine extra rational points"
+          },
+          {
+            "path": "arithmetic/x1020-search/results.json",
+            "sha256": "be08a2e3b2b9946384a4dfc95f5e2fb2c97783d95ca4d6aaccabb224457e14b0",
+            "locator": "Rational specializations, section indices, search counts, additional points and two integral translations"
+          },
+          {
+            "path": "arithmetic/x1020-search/verify.py",
+            "sha256": "11fe512e72b4c46223a9535d8b9d3d35a37d4b56a37d9e2d40fc31dc5002d5ef",
+            "locator": "Exact group law, reduction, binary independence, distinct leading invariants and translations"
+          },
+          {
+            "path": "arithmetic/x1020-search/prepare.py",
+            "sha256": "0cf23e5ed8f02d34177d8e864aec65f4c650c4ad37a9df0d9ff43fb8da720d6e",
+            "locator": "Hash checks for the archived scanner, quartic maps and closest-vector helper"
+          },
+          {
+            "path": "arithmetic/x1020-search/score.py",
+            "sha256": "6c4553968562f1bcb57e6018af5a23bf0b973cd7d3e7a6ec50cbcac74a0d213c",
+            "locator": "Projective Nagao scores and extended shortlists"
+          },
+          {
+            "path": "arithmetic/x1020-search/search.py",
+            "sha256": "fb920d19896404c516d053ed995a8444903807507c05eb7137a0e56d880d897d",
+            "locator": "Quartic charts, adaptive search and replay of the successful arguments"
+          },
+          {
+            "path": "arithmetic/x1020-search/centres.json",
+            "sha256": "c18d9389ce4baa5a915a7ea120f1d584fe1c54b0ccb4394ffa0f3319676bf568",
+            "locator": "Fixed roster of 73 norm-12 section combinations"
+          },
+          {
+            "path": "arithmetic/x1020-search/promotion.json",
+            "sha256": "2dc6c5b01ca920e0cfd9faafa1cf82beafacad069376b3048e8dc3c2360c7aac",
+            "locator": "Additional sign trials and gains on the odd-sign subset"
+          },
+          {
+            "path": "arithmetic/x1020-search/roots.py",
+            "sha256": "5670592664310de3f8ee6886ca37f947c65b7dcd2fecff0f6c62377808d1df37",
+            "locator": "Local root number verification and optional bounded descent"
+          },
+          {
+            "path": "arithmetic/x1020-search/signs.json",
+            "sha256": "2eeb1595e7444806859933b501b3ed4a74e6fffdc7869bfbbf7015876451f3e1",
+            "locator": "Local signs and minimal discriminant factorizations for the six leading fibres"
+          }
+        ]
+      },
+      {
+        "id": "SRC-ARITH-X1020-ANALYTIC-DATA",
+        "title": "Two explicit-formula evaluations on X1020",
+        "scope": "The two stored minimal discriminant factorizations and local signs give root number −1. The pinned radix-rank and Arb computations enclose the two stated explicit-formula quotients below 29. This is a finite computational input and makes no assertion of GRH.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "finite_exact_computation",
+        "sources": [
+          {
+            "path": "arithmetic/x1020-search/README.md",
+            "sha256": "b451a89290280d817c0b142d664197beb17b9919ff97073fd64b603f7c6eb647",
+            "locator": "Conditional analytic bounds"
+          },
+          {
+            "path": "arithmetic/x1020/model.json",
+            "sha256": "f29f38fc2834875ea883477e2440bced08fd0c112f24947c535c779100f5222f",
+            "locator": "A, B and ordered sections in ascending powers of r"
+          },
+          {
+            "path": "arithmetic/x1020-search/witnesses.json",
+            "sha256": "7a69159f3361e1348c1b770bd7b4d740173e859c6cf17efce99de72437821fee",
+            "locator": "The four frozen sets of nine extra rational points"
+          },
+          {
+            "path": "arithmetic/x1020-search/results.json",
+            "sha256": "be08a2e3b2b9946384a4dfc95f5e2fb2c97783d95ca4d6aaccabb224457e14b0",
+            "locator": "Rational specializations, section indices, search counts, additional points and two integral translations"
+          },
+          {
+            "path": "arithmetic/x1020-search/verify.py",
+            "sha256": "11fe512e72b4c46223a9535d8b9d3d35a37d4b56a37d9e2d40fc31dc5002d5ef",
+            "locator": "Exact group law, reduction, binary independence, distinct leading invariants and translations"
+          },
+          {
+            "path": "arithmetic/x1020-search/signs.json",
+            "sha256": "2eeb1595e7444806859933b501b3ed4a74e6fffdc7869bfbbf7015876451f3e1",
+            "locator": "Local signs and minimal discriminant factorizations for the six leading fibres"
+          },
+          {
+            "path": "arithmetic/x1020-search/promotion.json",
+            "sha256": "2dc6c5b01ca920e0cfd9faafa1cf82beafacad069376b3048e8dc3c2360c7aac",
+            "locator": "Additional sign trials and gains on the odd-sign subset"
+          },
+          {
+            "path": "arithmetic/x1020-search/roots.py",
+            "sha256": "5670592664310de3f8ee6886ca37f947c65b7dcd2fecff0f6c62377808d1df37",
+            "locator": "Local root number verification and optional bounded descent"
+          },
+          {
+            "path": "arithmetic/x1020-search/score.py",
+            "sha256": "6c4553968562f1bcb57e6018af5a23bf0b973cd7d3e7a6ec50cbcac74a0d213c",
+            "locator": "Projective Nagao scores and extended shortlists"
+          },
+          {
+            "path": "arithmetic/x1020-search/analytic.json",
+            "sha256": "f9ba52e5c3faa2673ca0b89b379aab884efe6b8c502f507d300401af53381559",
+            "locator": "Conductors, test windows, coefficients, prime block digests and interval enclosures"
+          },
+          {
+            "path": "arithmetic/x1020-search/analytic.py",
+            "sha256": "d1a0b079e4df86407203935aff5a74c9e1a1a4d708870bc41cb94ce5aaa5bd87",
+            "locator": "Pinned explicit-formula replay, full prime sieve and sampled trace checks"
+          }
+        ]
       }
     ],
     "implications": [
@@ -920780,6 +921055,37 @@
           "locator": "Theorem 2, its class-count specialization and Lemma 8, with the entropy calculation in HYPERCUBE.md, Constant compositions and triple entropy"
         },
         "assessment": "Use the two-group theorem with two sources and one outsider to obtain the weighted bound. The common-marginal entropy identification on positive class tensors uses the class proof in the research note."
+      },
+      {
+        "id": "RULE-ARITH-X1020-SPECIALIZATION-SEARCH",
+        "premises": [
+          "ARITH-X1020-ALTERNATE-FIBRATION",
+          "ARITH-X1020-MW17",
+          "SRC-ARITH-X1020-SPECIALIZATION-DATA"
+        ],
+        "conclusion": "ARITH-X1020-SPECIALIZATION-SEARCH",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/x1020-search/README.md",
+          "sha256": "b451a89290280d817c0b142d664197beb17b9919ff97073fd64b603f7c6eb647",
+          "locator": "Certificates"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "RULE-ARITH-X1020-ANALYTIC-GRH",
+        "premises": [
+          "ARITH-X1020-ALTERNATE-FIBRATION",
+          "SRC-ARITH-X1020-ANALYTIC-DATA"
+        ],
+        "conclusion": "ARITH-X1020-ANALYTIC-GRH",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/x1020-search/README.md",
+          "sha256": "b451a89290280d817c0b142d664197beb17b9919ff97073fd64b603f7c6eb647",
+          "locator": "Conditional analytic bounds"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1087093,6 +1087399,55 @@
               ]
             }
           ]
+        },
+        {
+          "id": "REF-ARITH-ELKIES-KLAGSBRUN-NEW-RANK-RECORDS",
+          "title": "New rank records for elliptic curves having rational torsion",
+          "citation": "Noam D. Elkies and Zev Klagsbrun, pp. 2–5.",
+          "urls": [
+            "https://www.math.auckland.ac.nz/~sgal018/ANTS/papers/Elkies-Klagsbrun.pdf"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/x1020-search/README.md",
+              "locator": "Bounded search",
+              "role": "context",
+              "nodes": [
+                "ARITH-X1020-SPECIALIZATION-SEARCH",
+                "SRC-ARITH-X1020-SPECIALIZATION-DATA"
+              ]
+            }
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "title_status": "source_title",
+          "verification_basis": "Checked Nagao’s first score, the projective sieve and the discussion of adding searches after a new point. The family and search charts differ."
+        },
+        {
+          "id": "REF-ARITH-HACKFORT-RADIX-RANK",
+          "title": "The radix Riemanniana: optimal test functions for analytic rank bounds of elliptic curves",
+          "citation": "Sabrina Hackfort, §2, explicit formula and rank bound, source revision 7f96064adeb96a13e2c91ec5860abab30a761be4.",
+          "urls": [
+            "https://github.com/sectio-aurea-q/radix-rank",
+            "https://github.com/sectio-aurea-q/radix-rank/blob/7f96064adeb96a13e2c91ec5860abab30a761be4/paper/radix_rank.tex"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/x1020-search/README.md",
+              "locator": "Conditional analytic bounds",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-X1020-ANALYTIC-GRH",
+                "SRC-ARITH-X1020-ANALYTIC-DATA"
+              ]
+            }
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "title_status": "source_title",
+          "verification_basis": "Read the GRH rank inequality and checked the even compactly supported test window and nonzero integral hypotheses. The two interval evaluations only need the bound for a single test function each."
         }
       ],
       "internal_citations": [
@@ -1487644,6 +1487999,175 @@
           "gaps": [],
           "explanation": "Fourteen rows of integer multipliers and exact pointwise and summed inequalities.",
           "statements": []
+        },
+        {
+          "path": "arithmetic/x1020-search/README.md",
+          "sha256": "b451a89290280d817c0b142d664197beb17b9919ff97073fd64b603f7c6eb647",
+          "role": "proof",
+          "claims": [
+            "ARITH-X1020-SPECIALIZATION-SEARCH",
+            "ARITH-X1020-ANALYTIC-GRH",
+            "SRC-ARITH-X1020-SPECIALIZATION-DATA",
+            "SRC-ARITH-X1020-ANALYTIC-DATA"
+          ],
+          "dependencies": [
+            "ARITH-X1020-MW17",
+            "ARITH-X1020-ALTERNATE-FIBRATION"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Certificates, bounded search, odd-sign follow-up and conditional analytic bounds."
+        },
+        {
+          "path": "arithmetic/x1020-search/witnesses.json",
+          "sha256": "7a69159f3361e1348c1b770bd7b4d740173e859c6cf17efce99de72437821fee",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X1020-SPECIALIZATION-DATA",
+            "SRC-ARITH-X1020-ANALYTIC-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "The four frozen sets of nine extra rational points."
+        },
+        {
+          "path": "arithmetic/x1020-search/results.json",
+          "sha256": "be08a2e3b2b9946384a4dfc95f5e2fb2c97783d95ca4d6aaccabb224457e14b0",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X1020-SPECIALIZATION-DATA",
+            "SRC-ARITH-X1020-ANALYTIC-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Rational specializations, section indices, search counts, additional points and two integral translations."
+        },
+        {
+          "path": "arithmetic/x1020-search/verify.py",
+          "sha256": "11fe512e72b4c46223a9535d8b9d3d35a37d4b56a37d9e2d40fc31dc5002d5ef",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X1020-SPECIALIZATION-DATA",
+            "SRC-ARITH-X1020-ANALYTIC-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact group law, reduction, binary independence, distinct leading invariants and translations."
+        },
+        {
+          "path": "arithmetic/x1020-search/prepare.py",
+          "sha256": "0cf23e5ed8f02d34177d8e864aec65f4c650c4ad37a9df0d9ff43fb8da720d6e",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X1020-SPECIALIZATION-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Hash checks for the archived scanner, quartic maps and closest-vector helper."
+        },
+        {
+          "path": "arithmetic/x1020-search/score.py",
+          "sha256": "6c4553968562f1bcb57e6018af5a23bf0b973cd7d3e7a6ec50cbcac74a0d213c",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X1020-SPECIALIZATION-DATA",
+            "SRC-ARITH-X1020-ANALYTIC-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Projective Nagao scores and extended shortlists."
+        },
+        {
+          "path": "arithmetic/x1020-search/search.py",
+          "sha256": "fb920d19896404c516d053ed995a8444903807507c05eb7137a0e56d880d897d",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X1020-SPECIALIZATION-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Quartic charts, adaptive search and replay of the successful arguments."
+        },
+        {
+          "path": "arithmetic/x1020-search/centres.json",
+          "sha256": "c18d9389ce4baa5a915a7ea120f1d584fe1c54b0ccb4394ffa0f3319676bf568",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X1020-SPECIALIZATION-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Fixed roster of 73 norm-12 section combinations."
+        },
+        {
+          "path": "arithmetic/x1020-search/signs.json",
+          "sha256": "2eeb1595e7444806859933b501b3ed4a74e6fffdc7869bfbbf7015876451f3e1",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X1020-SPECIALIZATION-DATA",
+            "SRC-ARITH-X1020-ANALYTIC-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Local signs and minimal discriminant factorizations for the six leading fibres."
+        },
+        {
+          "path": "arithmetic/x1020-search/promotion.json",
+          "sha256": "2dc6c5b01ca920e0cfd9faafa1cf82beafacad069376b3048e8dc3c2360c7aac",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X1020-SPECIALIZATION-DATA",
+            "SRC-ARITH-X1020-ANALYTIC-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Additional sign trials and gains on the odd-sign subset."
+        },
+        {
+          "path": "arithmetic/x1020-search/roots.py",
+          "sha256": "5670592664310de3f8ee6886ca37f947c65b7dcd2fecff0f6c62377808d1df37",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X1020-SPECIALIZATION-DATA",
+            "SRC-ARITH-X1020-ANALYTIC-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Local root number verification and optional bounded descent."
+        },
+        {
+          "path": "arithmetic/x1020-search/analytic.json",
+          "sha256": "f9ba52e5c3faa2673ca0b89b379aab884efe6b8c502f507d300401af53381559",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X1020-ANALYTIC-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Conductors, test windows, coefficients, prime block digests and interval enclosures."
+        },
+        {
+          "path": "arithmetic/x1020-search/analytic.py",
+          "sha256": "d1a0b079e4df86407203935aff5a74c9e1a1a4d708870bc41cb94ce5aaa5bd87",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X1020-ANALYTIC-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Pinned explicit-formula replay, full prime sieve and sampled trace checks."
         }
       ]
     },
