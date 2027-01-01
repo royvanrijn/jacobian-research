@@ -134358,7 +134358,7 @@ A strict projective witness requires at least 40 points, rank at least twelve an
 
 At degrees five and five or five and six a prescribed transfer can lie in a bad exterior class even when a transfer with identical contacts succeeds. A single deletion class can fail at both low neighbours. Bad classes containing transfers have at least 72 and 104 members respectively. Choosing a successful class without a catalogue remains open.
 
-The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers require at least twelve vertices of degree seven through eleven with at least two high neighbours. Higher leaves are absorbed in the path sum. Among components consisting entirely of sevens, only a seven incident with both triangular and nontriangular high edges can contribute positive charge in the combined bound. If there are no larger degrees, at least twelve such sevens are needed. The general charge sum remains open.
+The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers require at least twelve vertices of degree seven through eleven with at least two high neighbours. Higher leaves are absorbed in the path sum. Among components consisting entirely of sevens, only a seven with three or four high neighbours incident with both triangular and nontriangular high edges can contribute positive charge in the combined bound. If there are no larger degrees, at least twenty-four such sevens are needed. The general charge sum remains open.
 
 ### COMB-PETERSEN-52
 
@@ -137541,6 +137541,20 @@ The rank-four weights give a strict comparison at every positively charged verte
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal replay of thirteen disks with four complete rankings and nine missing required errors. The two gap orders require 38 and 58 marked cases for receipts from vertices with at most two high neighbours.
+
+### COMB-KEMPE-CORNERS
+
+[Twenty-four mixed sevens with three or four high neighbours](combinatorics/KEMPE_CORNERS.md)
+
+**Exact scope:** Suppose every vertex of degree at least seven in a least triangulated counterexample is a seven. At least twenty-four sevens each have three or four high neighbours and meet both a triangular and a nontriangular high edge. A mixed seven with five high neighbours has no positive contribution in the combined bound.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal replay of isolated receipts and the three-corner calculation. The checker counts 2,591 labelled cycle orders, 677 marked cases at the isolated edge and 31,264 ordered corner triples. Fifteen masks cover the 530 positive degree words up to symmetry. The count still permits positive charge at mixed vertices.
 
 ### COMB-PARITY-JOINS
 
