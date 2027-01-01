@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 25314 claim/source nodes, 19898 implication rules and 157 documented equivalence components. conditional: 314; falsified: 55; open: 1058; proved: 23887.
+The graph contains 25318 claim/source nodes, 19901 implication rules and 157 documented equivalence components. conditional: 314; falsified: 55; open: 1059; proved: 23890.
 
-The complete endpoint inventory contains 1273 records. Curated topic obligation lists omit 162 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 1274 records. Curated topic obligation lists omit 162 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -38,10 +38,10 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Dixmier and Weyl algebras | 33 | 8 | 2 | 23 | 1 | 11 |
 | Meridional rank | 26 | 3 | 3 | 20 | 4 | 4 |
 | Arithmetic fibres, discriminants and restricted-prime sums | 713 | 156 | 3 | 554 | 72 | 341 |
-| Combinatorics | 28 | 1 | 4 | 23 | 3 | 12 |
+| Combinatorics | 29 | 1 | 4 | 24 | 3 | 13 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
 | Set theory and determinacy | 6 | 0 | 0 | 6 | 0 | 3 |
-| **Distinct endpoints** | 1273 | 321 | 34 | 918 | 162 | 518 |
+| **Distinct endpoints** | 1274 | 321 | 34 | 919 | 162 | 519 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -15319,7 +15319,7 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
-**Computed obligation progress:** 3 falsified; 20 open.
+**Computed obligation progress:** 3 falsified; 21 open.
 
 Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.
 
@@ -15436,6 +15436,8 @@ At degrees five and five or five and six a prescribed transfer can lie in a bad 
 The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers require at least twelve vertices of degree seven through eleven with at least two high neighbours. Higher leaves are absorbed in the path sum. Among components consisting entirely of sevens, only a seven with three or four high neighbours incident with both triangular and nontriangular high edges can contribute positive charge in the combined bound. If there are no larger degrees, at least twenty-four such sevens are needed. The general charge sum remains open.
 
 Shortening a six-variable bent family gives a general position liminf exponent above 0.21367980292. The length-47 construction gives 0.20901816672 separately. The new unweighted cutoff is impossible at length 14 and size 128. At length 16 and size 256 the cutoff of 7928 remains open. Quadratic encoders attain limsup rate at least 47/225.
+
+On every negative three-cycle prime at 431, eight translations per four-space attain limiting relative distance 105/256 at rate 1/128. Every fixed order s≥2 attains Δₛ at rate 2⁻²¹ with a square-root pool. The infinite product is the supremum. Attainment is proved with any diverging multiplier on √n, and remains open with a bounded multiplier.
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
@@ -15768,6 +15770,9 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 | [COMB-CUBE-QUADRATIC](combinatorics/HYPERCUBE.md) | proved | partial | none in declared routes |
 | [COMB-CUBE-FINITE](combinatorics/HYPERCUBE.md) | proved | complete | none in declared routes |
 | [COMB-CUBE-COSETS](combinatorics/HYPERCUBE.md) | proved | complete | none in declared routes |
+| [COMB-THETA-BALANCED-FOUR](combinatorics/THETA_BALANCED_PFAFFIANS.md) | proved | partial | none in declared routes |
+| [COMB-THETA-BALANCED-ORDERS](combinatorics/THETA_BALANCED_PFAFFIANS.md) | proved | partial | none in declared routes |
+| [COMB-THETA-BALANCED-CEILING](combinatorics/THETA_BALANCED_PFAFFIANS.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -15790,6 +15795,7 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 | GAP-COMB-THETA-COMMON-WIDTH-POOL | mathematical | open | partial | For h≥11 when do the minimum pool and minimum width hold together, and what is the least pool size at a constant optimal count? | GAP-COMB-THETA-COMMON-WIDTH-POOL (open) |
 | GAP-COMB-THETA-SHARP-TUPLES | mathematical | open | partial | For every fixed t>=2 and every prescribed list with the fixed theta multipliers, does the number of ordered tuples of diameter at most lambda times the mean gap satisfy the liminf lower bound (3) of THETA_CONSECUTIVE with a positive constant independent of lambda along arbitrarily small fixed lambda? | GAP-COMB-THETA-SHARP-TUPLES (open) |
 | GAP-COMB-THETA-SIGNED-TESTS | mathematical | open | partial | For each fixed t>=2 with the same code, multipliers and residue, can one choose a fixed J as in the one-span theorem so that its simultaneous inequalities (2) hold at arbitrarily large X? | GAP-COMB-THETA-SIGNED-TESTS (open) |
+| GAP-COMB-THETA-UNSELECTED-LIMIT | mathematical | open | partial | Can d/n tend to ∏_{j≥1}(1−2^(1−2j)) at positive lower rate with O(√n) fixed primes, one coefficient per coordinate and the exact uniform limiting law on the whole negative three-cycle family? | GAP-COMB-THETA-UNSELECTED-LIMIT (open) |
 | GAP-COMB-TRIFFERENT-ADDITIVE | mathematical | open | partial | Does some additive C≤(𝔽₃²)^n have F(C)<(25/81)^n for independent uniform draws with replacement? | GAP-COMB-TRIFFERENT-ADDITIVE (open) |
 | GAP-COMB-TRIFFERENT-PROJECTIVE | mathematical | open | partial | Does any ternary projective point set S have mean 3^(−rank of the zero section) below (√5/3)^\|S\| over all functionals including zero? | GAP-COMB-TRIFFERENT-PROJECTIVE (open) |
 | GAP-COMB-UBC-PFAFFIAN-NR-DENSITY | mathematical | open | partial | What is the maximum selection density for uniform Nordstrom–Robinson over all six-factor third-layer supports in the independent pivot model? The labelled unit-hub layout has optimum 2^(-23). | GAP-COMB-UBC-PFAFFIAN-NR-DENSITY (open) |
@@ -16326,7 +16332,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 86 routes (515 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 86 routes (519 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

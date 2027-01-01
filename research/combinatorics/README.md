@@ -337,8 +337,11 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Quadratic encoders in general position over 128 outer symbols | Internal result | proved | [Source](HYPERCUBE.md) |
 | General position upper bounds in dimensions 12 through 16 | Internal result | proved | [Source](HYPERCUBE.md) |
 | Minimal interval counts for eight cosets of two fixed kernels | Internal result | proved | [Source](HYPERCUBE.md) |
+| Eight translations attain 105/256 on all negative three-cycle primes | Internal result | proved | [Source](THETA_BALANCED_PFAFFIANS.md) |
+| One positive rate for all fixed Pfaffian orders without rejection | Internal result | proved | [Source](THETA_BALANCED_PFAFFIANS.md) |
+| Sharp distance ceilings and the cost of shared helper rows | Internal result | proved | [Source](THETA_BALANCED_PFAFFIANS.md) |
 
-**Computed obligations:** 20 unresolved; 3 resolved within their exact scope.
+**Computed obligations:** 21 unresolved; 3 resolved within their exact scope.
 
 
 Scope limits:
@@ -401,6 +404,7 @@ Scope limits:
 - At degrees five and five or five and six a prescribed transfer can lie in a bad exterior class even when a transfer with identical contacts succeeds. A single deletion class can fail at both low neighbours. Bad classes containing transfers have at least 72 and 104 members respectively. Choosing a successful class without a catalogue remains open.
 - The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers require at least twelve vertices of degree seven through eleven with at least two high neighbours. Higher leaves are absorbed in the path sum. Among components consisting entirely of sevens, only a seven with three or four high neighbours incident with both triangular and nontriangular high edges can contribute positive charge in the combined bound. If there are no larger degrees, at least twenty-four such sevens are needed. The general charge sum remains open.
 - Shortening a six-variable bent family gives a general position liminf exponent above 0.21367980292. The length-47 construction gives 0.20901816672 separately. The new unweighted cutoff is impossible at length 14 and size 128. At length 16 and size 256 the cutoff of 7928 remains open. Quadratic encoders attain limsup rate at least 47/225.
+- On every negative three-cycle prime at 431, eight translations per four-space attain limiting relative distance 105/256 at rate 1/128. Every fixed order s≥2 attains Δₛ at rate 2⁻²¹ with a square-root pool. The infinite product is the supremum. Attainment is proved with any diverging multiplier on √n, and remains open with a bounded multiplier.
 
 Tracked obligations (computed states):
 
@@ -424,5 +428,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Can a binary code of length 22 and minimum distance at least ten contain 65 words?](BINARY_22_UPPER.md) — GAP-COMB-BINARY-22-65
 - **mathematical / open:** [What is the maximum selection density for uniform Nordstrom–Robinson over all six-factor third-layer supports in the independent pivot model? The labelled unit-hub layout has optimum 2^(-23).](ONE_PRIME_PFAFFIANS.md) — GAP-COMB-UBC-PFAFFIAN-NR-DENSITY
 - **mathematical / open:** [For k=binom(t,2), can one fixed ordered list of t vertices with O(k) bits per prime realize every actual first pairing matrix among the first O(2^k) eligible primes, with quantitative pointwise balance? The exact matching at the counting bound chooses vertices as a function of the sampled prime.](COMPLETE_PAIRING_HEIGHTS.md) — GAP-COMB-CT-FIXED-COUNTING-HEIGHT
+- **mathematical / open:** [Can d/n tend to ∏_{j≥1}(1−2^(1−2j)) at positive lower rate with O(√n) fixed primes, one coefficient per coordinate and the exact uniform limiting law on the whole negative three-cycle family?](THETA_BALANCED_PFAFFIANS.md) — GAP-COMB-THETA-UNSELECTED-LIMIT
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

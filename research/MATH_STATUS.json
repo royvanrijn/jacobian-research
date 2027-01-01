@@ -212141,6 +212141,137 @@
               "locator": "Proposition (Eight cosets)"
             }
           ]
+        },
+        {
+          "id": "COMB-THETA-BALANCED-FOUR",
+          "title": "Eight translations attain 105/256 on all negative three-cycle primes",
+          "state": "proved",
+          "scope": "At 431, one third-layer coefficient per coordinate, O(√n) fixed primes and every q in the negative three-cycle family give an injective nonlinear encoding of all alternating forms with rate tending to 1/128 and d/n→105/256. The limiting prime law at each length is exactly uniform, also in compatible progressions. Eight offsets are necessary and sufficient for exact local half disagreement on every rank-two step in dimension four.",
+          "canonical_source": "combinatorics/THETA_BALANCED_PFAFFIANS.md",
+          "checker": "combinatorics/replay/balanced_pfaffians.py",
+          "artifact_hash": "sha256:5eedac5b3b92f2646e5449218b79eb5a22720309888e064ebc949888a5c6cafb",
+          "evidence": [
+            "combinatorics/replay/balanced_pfaffians.py",
+            "combinatorics/replay/pfaffian_distance.py"
+          ],
+          "proof_type": "written with finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "The finite checks cover the binary identities only. Internal arithmetic comparison and manuscript review limits retained. The bounded pool multiplier at the infinite-product limit is open.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_BALANCED_PFAFFIANS.md",
+              "sha256": "973f13d764ea66546ea3e7e84250a3f51ea09a0fc19bee5e5b56f1e05946526d",
+              "locator": "Realizing translated restrictions, Theorem N1 and (1)–(3)"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Attainable limiting rate",
+              "sense": "lower",
+              "domain": "Third layer on the entire negative three-cycle family with square-root pool and limiting distance 105/256",
+              "units": "bits per coordinate",
+              "expression": "1/128"
+            },
+            {
+              "quantity": "Minimum number of offsets",
+              "sense": "exact",
+              "domain": "Single four-space translation block with half disagreement at every starting matrix for every rank-two change",
+              "units": "readings",
+              "expression": "8"
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "combinatorics/replay/pfaffian_distance.py",
+              "sha256": "2c76455638a096aa4445ce49ca1c51cc5f2a3d30d2a97d3ff9988b35a1eb2b15"
+            }
+          ]
+        },
+        {
+          "id": "COMB-THETA-BALANCED-ORDERS",
+          "title": "One positive rate for all fixed Pfaffian orders without rejection",
+          "state": "proved",
+          "scope": "At 431 on the entire negative three-cycle family, rate 2⁻²¹ and d/n=Δₛ+o(1) hold with 4≤2s≤log₂ t, t maximal with binom(t,2)≤2⁻²¹n, exactly uniform limiting words, one coefficient per coordinate, O(√n) factors per reading and O(4ˢ√n) fixed primes. Each fixed order has a square-root pool. For any u(n)→∞, the infinite product is attained with O(u(n)√n) fixed primes.",
+          "canonical_source": "combinatorics/THETA_BALANCED_PFAFFIANS.md",
+          "checker": "combinatorics/replay/balanced_pfaffians.py",
+          "artifact_hash": "sha256:5eedac5b3b92f2646e5449218b79eb5a22720309888e064ebc949888a5c6cafb",
+          "evidence": [
+            "combinatorics/replay/balanced_pfaffians.py",
+            "combinatorics/replay/pfaffian_distance.py"
+          ],
+          "proof_type": "written with finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "The finite checks cover the binary identities only. Internal arithmetic comparison and manuscript review limits retained. The bounded pool multiplier at the infinite-product limit is open.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_BALANCED_PFAFFIANS.md",
+              "sha256": "973f13d764ea66546ea3e7e84250a3f51ea09a0fc19bee5e5b56f1e05946526d",
+              "locator": "Theorem N2, (4), Keeping every message and The pool at the limit"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Attainable limiting rate",
+              "sense": "lower",
+              "domain": "Any fixed order s≥2 on the entire negative three-cycle family with square-root pool and limiting distance Δₛ",
+              "units": "bits per coordinate",
+              "expression": "1/2097152"
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "combinatorics/replay/pfaffian_distance.py",
+              "sha256": "2c76455638a096aa4445ce49ca1c51cc5f2a3d30d2a97d3ff9988b35a1eb2b15"
+            }
+          ]
+        },
+        {
+          "id": "COMB-THETA-BALANCED-CEILING",
+          "title": "Sharp distance ceilings and the cost of shared helper rows",
+          "state": "proved",
+          "scope": "For exact uniform limiting words of positive lower rate on all negative three-cycle primes, with O(√n) fixed P₁ vertices and arbitrary integrally normalized even supports, d/n≤meanᵢ Δ_{sᵢ}+o(1). For injective encoders using shared annihilator rows on the full t-dimensional core, fixed-order optimal distance needs (4ˢ−o(1))t rows, sufficient to leading order. At the infinite-product limit O(t) rows force mean codimension o(t).",
+          "canonical_source": "combinatorics/THETA_BALANCED_PFAFFIANS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "The helper obstruction assumes injectivity and shared annihilator rows. Internal arithmetic comparison and manuscript review limits retained. The bounded pool multiplier at the infinite-product limit is open.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_BALANCED_PFAFFIANS.md",
+              "sha256": "973f13d764ea66546ea3e7e84250a3f51ea09a0fc19bee5e5b56f1e05946526d",
+              "locator": "Theorem N3, (5) and The pool at the limit"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Sharp limiting relative distance",
+              "sense": "exact",
+              "domain": "Third-layer uniform positive-rate codes on the entire negative three-cycle family at 431 with square-root pool",
+              "units": "fraction",
+              "expression": "105/256"
+            },
+            {
+              "quantity": "Supremum of limiting relative distances",
+              "sense": "exact",
+              "domain": "Entire negative three-cycle family with positive lower rate, O(√n) fixed P₁ primes and one integrally normalized Pfaffian bit per even support",
+              "units": "fraction",
+              "expression": "∏_{j≥1}(1−2^(1−2j))"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -212263,6 +212394,12 @@
           "kind": "mathematical",
           "question": "For k=binom(t,2), can one fixed ordered list of t vertices with O(k) bits per prime realize every actual first pairing matrix among the first O(2^k) eligible primes, with quantitative pointwise balance? The exact matching at the counting bound chooses vertices as a function of the sampled prime.",
           "source": "combinatorics/COMPLETE_PAIRING_HEIGHTS.md"
+        },
+        {
+          "node": "GAP-COMB-THETA-UNSELECTED-LIMIT",
+          "kind": "mathematical",
+          "question": "Can d/n tend to ∏_{j≥1}(1−2^(1−2j)) at positive lower rate with O(√n) fixed primes, one coefficient per coordinate and the exact uniform limiting law on the whole negative three-cycle family?",
+          "source": "combinatorics/THETA_BALANCED_PFAFFIANS.md"
         }
       ],
       "gap_ids": [
@@ -212288,7 +212425,8 @@
         "GAP-COMB-CUBE-SMALL-SEPARATION",
         "GAP-COMB-BINARY-22-65",
         "GAP-COMB-UBC-PFAFFIAN-NR-DENSITY",
-        "GAP-COMB-CT-FIXED-COUNTING-HEIGHT"
+        "GAP-COMB-CT-FIXED-COUNTING-HEIGHT",
+        "GAP-COMB-THETA-UNSELECTED-LIMIT"
       ],
       "scope_notes": [
         "Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.",
@@ -212348,7 +212486,8 @@
         "A strict projective witness requires at least 40 points, rank at least twelve and nullity at least fourteen. Pairwise independence detects the fractional family even in projection. Disjoint supports of weights at most seven covering 20/21 of the positions exclude a gain in every dimension. At rank seven and length sixteen N≥43543. The two-basis minima at ranks seven and eight are 85291 and 390625.",
         "At degrees five and five or five and six a prescribed transfer can lie in a bad exterior class even when a transfer with identical contacts succeeds. A single deletion class can fail at both low neighbours. Bad classes containing transfers have at least 72 and 104 members respectively. Choosing a successful class without a catalogue remains open.",
         "The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers require at least twelve vertices of degree seven through eleven with at least two high neighbours. Higher leaves are absorbed in the path sum. Among components consisting entirely of sevens, only a seven with three or four high neighbours incident with both triangular and nontriangular high edges can contribute positive charge in the combined bound. If there are no larger degrees, at least twenty-four such sevens are needed. The general charge sum remains open.",
-        "Shortening a six-variable bent family gives a general position liminf exponent above 0.21367980292. The length-47 construction gives 0.20901816672 separately. The new unweighted cutoff is impossible at length 14 and size 128. At length 16 and size 256 the cutoff of 7928 remains open. Quadratic encoders attain limsup rate at least 47/225."
+        "Shortening a six-variable bent family gives a general position liminf exponent above 0.21367980292. The length-47 construction gives 0.20901816672 separately. The new unweighted cutoff is impossible at length 14 and size 128. At length 16 and size 256 the cutoff of 7928 remains open. Quadratic encoders attain limsup rate at least 47/225.",
+        "On every negative three-cycle prime at 431, eight translations per four-space attain limiting relative distance 105/256 at rate 1/128. Every fixed order s≥2 attains Δₛ at rate 2⁻²¹ with a square-root pool. The infinite product is the supremum. Attainment is proved with any diverging multiplier on √n, and remains open with a bounded multiplier."
       ]
     },
     {
@@ -594661,6 +594800,26 @@
           }
         ],
         "next_action": "Remove the εt slack with one ordered list throughout the sample, controlling integer occupancies in the last column without a choice of alternative vertices."
+      },
+      {
+        "id": "GAP-COMB-THETA-UNSELECTED-LIMIT",
+        "title": "Attaining the infinite product with a square-root pool and no rejection",
+        "scope": "Can d/n tend to ∏_{j≥1}(1−2^(1−2j)) at positive lower rate with O(√n) fixed primes, one coefficient per coordinate and the exact uniform limiting law on the whole negative three-cycle family?",
+        "topic": "combinatorics",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "endpoint_role": "stronger_theorem",
+        "sources": [
+          {
+            "path": "combinatorics/THETA_BALANCED_PFAFFIANS.md",
+            "sha256": "973f13d764ea66546ea3e7e84250a3f51ea09a0fc19bee5e5b56f1e05946526d",
+            "locator": "The pool at the limit"
+          }
+        ],
+        "next_action": "For full-dimensional tests, control nonsingularity on every translated codimension-two restriction using Θ(t²) offsets in the span of O(t) generators, while keeping the distance bound at higher ranks."
       }
     ],
     "implications": [
@@ -913125,6 +913284,67 @@
           "locator": "Constant compositions and triple entropy"
         },
         "assessment": "Apply deletion with repetitions after conditioning on common class counts. The entropy identification uses the additional argument on positive tensors in the same section."
+      },
+      {
+        "id": "RULE-COMB-THETA-BALANCED-FOUR",
+        "premises": [
+          "COMB-CT-SIGNED-THREE-CYCLES",
+          "COMB-THETA-THREE-CYCLE-PFAFFIANS",
+          "ARITH-UBC-PAIRING-ROW",
+          "ARITH-UBC-GRAPH-KERNEL",
+          "ARITH-UBC-KEEP-PAIRING",
+          "EXT-HECKE-CT-SUM-INTERSECTION",
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "COMB-UBC-PFAFFIAN-FIXED-DISTANCE",
+          "COMB-UBC-PFAFFIAN-GROWING-DISTANCE"
+        ],
+        "conclusion": "COMB-THETA-BALANCED-FOUR",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_BALANCED_PFAFFIANS.md",
+          "sha256": "973f13d764ea66546ea3e7e84250a3f51ea09a0fc19bee5e5b56f1e05946526d",
+          "locator": "Realizing translated restrictions, Theorem N1 and (1)–(3)"
+        },
+        "assessment": "Install offsets on the reference core by complete matched edges, then use the signed comparison. A Kerdock set balances every rank-two step. The two exact moment inequalities cover all larger differences simultaneously."
+      },
+      {
+        "id": "RULE-COMB-THETA-BALANCED-ORDERS",
+        "premises": [
+          "COMB-THETA-BALANCED-FOUR",
+          "COMB-UBC-PFAFFIAN-FIXED-DISTANCE",
+          "COMB-UBC-PFAFFIAN-GROWING-DISTANCE"
+        ],
+        "conclusion": "COMB-THETA-BALANCED-ORDERS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_BALANCED_PFAFFIANS.md",
+          "sha256": "973f13d764ea66546ea3e7e84250a3f51ea09a0fc19bee5e5b56f1e05946526d",
+          "locator": "Theorem N2, (4), Keeping every message and The pool at the limit"
+        },
+        "assessment": "Balance the last four positions in each block. Group sharing leaves o(n) starting bits relevant to distances. Bound small-rank means by wedge convolution and larger ones by preserving rank on most groups."
+      },
+      {
+        "id": "RULE-COMB-THETA-BALANCED-CEILING",
+        "premises": [
+          "COMB-THETA-BALANCED-FOUR",
+          "COMB-THETA-BALANCED-ORDERS",
+          "COMB-CT-SIGNED-THREE-CYCLES",
+          "COMB-THETA-THREE-CYCLE-PFAFFIANS",
+          "ARITH-UBC-PAIRING-ROW",
+          "COMB-CT-PRIME-ENTRIES",
+          "COMB-UBC-PFAFFIAN-DISTANCE-CEILING"
+        ],
+        "conclusion": "COMB-THETA-BALANCED-CEILING",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_BALANCED_PFAFFIANS.md",
+          "sha256": "973f13d764ea66546ea3e7e84250a3f51ea09a0fc19bee5e5b56f1e05946526d",
+          "locator": "Theorem N3, (5) and The pool at the limit"
+        },
+        "assessment": "Resolve simultaneous wedge relations conditional on the old signs. Average the collision estimate over components. Counting vanishing helper rows for fixed covectors gives the separate obstruction for injective encoders."
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1076960,6 +1077180,29 @@
               ]
             }
           ]
+        },
+        {
+          "id": "REF-COMB-KANTOR-KERDOCK-SETS",
+          "title": "An Exponential Number of Generalized Kerdock Codes",
+          "citation": "William M. Kantor, Information and Control 53 (1982), 74–80, §2, p. 75.",
+          "urls": [
+            "https://pages.uoregon.edu/kantor/PAPERS/ExpNumKerdockCodes.pdf#page=2"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected §2 for the binary alternating matrix definition and the associated quadratic code. The eight offsets and their Pfaffian distances are checked directly.",
+          "uses": [
+            {
+              "path": "combinatorics/THETA_BALANCED_PFAFFIANS.md",
+              "locator": "From 64 translations to eight, (2)",
+              "role": "context",
+              "nodes": [
+                "COMB-THETA-BALANCED-FOUR"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1142928,7 +1143171,9 @@
           "claims": [
             "COMB-UBC-PFAFFIAN-FIXED-DISTANCE",
             "COMB-UBC-PFAFFIAN-DISTANCE-CEILING",
-            "COMB-UBC-PFAFFIAN-GROWING-DISTANCE"
+            "COMB-UBC-PFAFFIAN-GROWING-DISTANCE",
+            "COMB-THETA-BALANCED-FOUR",
+            "COMB-THETA-BALANCED-ORDERS"
           ],
           "dependencies": [],
           "gaps": [],
@@ -1474212,6 +1474457,80 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "combinatorics/THETA_BALANCED_PFAFFIANS.md",
+          "sha256": "973f13d764ea66546ea3e7e84250a3f51ea09a0fc19bee5e5b56f1e05946526d",
+          "role": "proof",
+          "claims": [
+            "COMB-THETA-BALANCED-FOUR",
+            "COMB-THETA-BALANCED-ORDERS",
+            "COMB-THETA-BALANCED-CEILING"
+          ],
+          "dependencies": [
+            "COMB-CT-SIGNED-THREE-CYCLES",
+            "COMB-THETA-THREE-CYCLE-PFAFFIANS",
+            "ARITH-UBC-PAIRING-ROW",
+            "ARITH-UBC-GRAPH-KERNEL",
+            "ARITH-UBC-KEEP-PAIRING",
+            "EXT-HECKE-CT-SUM-INTERSECTION",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "COMB-UBC-PFAFFIAN-FIXED-DISTANCE",
+            "COMB-UBC-PFAFFIAN-GROWING-DISTANCE",
+            "COMB-THETA-BALANCED-FOUR",
+            "COMB-THETA-BALANCED-ORDERS",
+            "COMB-CT-PRIME-ENTRIES",
+            "COMB-UBC-PFAFFIAN-DISTANCE-CEILING"
+          ],
+          "gaps": [
+            "GAP-COMB-THETA-UNSELECTED-LIMIT"
+          ],
+          "explanation": "Balanced offsets, grouped restrictions, the unselected collision estimate and the shared helper bound.",
+          "statements": [
+            {
+              "locator": "Theorem N1 (The third bit).",
+              "kind": "theorem",
+              "line": 113,
+              "title": "Theorem N1 (The third bit).",
+              "nodes": [
+                "COMB-THETA-BALANCED-FOUR"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem N2 (Uniform rate).",
+              "kind": "theorem",
+              "line": 218,
+              "title": "Theorem N2 (Uniform rate).",
+              "nodes": [
+                "COMB-THETA-BALANCED-ORDERS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem N3 (Converse without selection).",
+              "kind": "theorem",
+              "line": 356,
+              "title": "Theorem N3 (Converse without selection).",
+              "nodes": [
+                "COMB-THETA-BALANCED-CEILING"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/balanced_pfaffians.py",
+          "sha256": "5eedac5b3b92f2646e5449218b79eb5a22720309888e064ebc949888a5c6cafb",
+          "role": "evidence",
+          "claims": [
+            "COMB-THETA-BALANCED-FOUR",
+            "COMB-THETA-BALANCED-ORDERS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Exact binary block tests, rational moment comparisons and six-dimensional tail translations.",
+          "statements": []
         }
       ]
     },

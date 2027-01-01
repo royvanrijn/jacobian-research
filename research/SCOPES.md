@@ -134366,7 +134366,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
-**Computed obligation progress:** 3 falsified; 20 open.
+**Computed obligation progress:** 3 falsified; 21 open.
 
 Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.
 
@@ -134483,6 +134483,8 @@ At degrees five and five or five and six a prescribed transfer can lie in a bad 
 The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers require at least twelve vertices of degree seven through eleven with at least two high neighbours. Higher leaves are absorbed in the path sum. Among components consisting entirely of sevens, only a seven with three or four high neighbours incident with both triangular and nontriangular high edges can contribute positive charge in the combined bound. If there are no larger degrees, at least twenty-four such sevens are needed. The general charge sum remains open.
 
 Shortening a six-variable bent family gives a general position liminf exponent above 0.21367980292. The length-47 construction gives 0.20901816672 separately. The new unweighted cutoff is impossible at length 14 and size 128. At length 16 and size 256 the cutoff of 7928 remains open. Quadratic encoders attain limsup rate at least 47/225.
+
+On every negative three-cycle prime at 431, eight translations per four-space attain limiting relative distance 105/256 at rate 1/128. Every fixed order s≥2 attains Δₛ at rate 2⁻²¹ with a square-root pool. The infinite product is the supremum. Attainment is proved with any diverging multiplier on √n, and remains open with a bounded multiplier.
 
 ### COMB-PETERSEN-52
 
@@ -139096,6 +139098,48 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 
 **Verification limits:** Enumerate all quotient triangle types, then check equality for each given set of eight labels. No claim for a different kernel.
 
+### COMB-THETA-BALANCED-FOUR
+
+[Eight translations attain 105/256 on all negative three-cycle primes](combinatorics/THETA_BALANCED_PFAFFIANS.md)
+
+**Exact scope:** At 431, one third-layer coefficient per coordinate, O(√n) fixed primes and every q in the negative three-cycle family give an injective nonlinear encoding of all alternating forms with rate tending to 1/128 and d/n→105/256. The limiting prime law at each length is exactly uniform, also in compatible progressions. Eight offsets are necessary and sufficient for exact local half disagreement on every rank-two step in dimension four.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The finite checks cover the binary identities only. Internal arithmetic comparison and manuscript review limits retained. The bounded pool multiplier at the infinite-product limit is open.
+
+### COMB-THETA-BALANCED-ORDERS
+
+[One positive rate for all fixed Pfaffian orders without rejection](combinatorics/THETA_BALANCED_PFAFFIANS.md)
+
+**Exact scope:** At 431 on the entire negative three-cycle family, rate 2⁻²¹ and d/n=Δₛ+o(1) hold with 4≤2s≤log₂ t, t maximal with binom(t,2)≤2⁻²¹n, exactly uniform limiting words, one coefficient per coordinate, O(√n) factors per reading and O(4ˢ√n) fixed primes. Each fixed order has a square-root pool. For any u(n)→∞, the infinite product is attained with O(u(n)√n) fixed primes.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The finite checks cover the binary identities only. Internal arithmetic comparison and manuscript review limits retained. The bounded pool multiplier at the infinite-product limit is open.
+
+### COMB-THETA-BALANCED-CEILING
+
+[Sharp distance ceilings and the cost of shared helper rows](combinatorics/THETA_BALANCED_PFAFFIANS.md)
+
+**Exact scope:** For exact uniform limiting words of positive lower rate on all negative three-cycle primes, with O(√n) fixed P₁ vertices and arbitrary integrally normalized even supports, d/n≤meanᵢ Δ_{sᵢ}+o(1). For injective encoders using shared annihilator rows on the full t-dimensional core, fixed-order optimal distance needs (4ˢ−o(1))t rows, sufficient to leading order. At the infinite-product limit O(t) rows force mean codimension o(t).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The helper obstruction assumes injectivity and shared annihilator rows. Internal arithmetic comparison and manuscript review limits retained. The bounded pool multiplier at the infinite-product limit is open.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -139165,6 +139209,7 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 - **GAP-COMB-BINARY-22-65** (mathematical; open): Can a binary code of length 22 and minimum distance at least ten contain 65 words?
 - **GAP-COMB-UBC-PFAFFIAN-NR-DENSITY** (mathematical; open): What is the maximum selection density for uniform Nordstrom–Robinson over all six-factor third-layer supports in the independent pivot model? The labelled unit-hub layout has optimum 2^(-23).
 - **GAP-COMB-CT-FIXED-COUNTING-HEIGHT** (mathematical; open): For k=binom(t,2), can one fixed ordered list of t vertices with O(k) bits per prime realize every actual first pairing matrix among the first O(2^k) eligible primes, with quantitative pointwise balance? The exact matching at the counting bound chooses vertices as a function of the sampled prime.
+- **GAP-COMB-THETA-UNSELECTED-LIMIT** (mathematical; open): Can d/n tend to ∏_{j≥1}(1−2^(1−2j)) at positive lower rate with O(√n) fixed primes, one coefficient per coordinate and the exact uniform limiting law on the whole negative three-cycle family?
 
 Tracked obligations from the catalogue:
 
@@ -139188,6 +139233,7 @@ Tracked obligations from the catalogue:
 - **GAP-COMB-BINARY-22-65 — mathematical; open.** [Can a binary code of length 22 and minimum distance at least ten contain 65 words?](combinatorics/BINARY_22_UPPER.md)
 - **GAP-COMB-UBC-PFAFFIAN-NR-DENSITY — mathematical; open.** [What is the maximum selection density for uniform Nordstrom–Robinson over all six-factor third-layer supports in the independent pivot model? The labelled unit-hub layout has optimum 2^(-23).](combinatorics/ONE_PRIME_PFAFFIANS.md)
 - **GAP-COMB-CT-FIXED-COUNTING-HEIGHT — mathematical; open.** [For k=binom(t,2), can one fixed ordered list of t vertices with O(k) bits per prime realize every actual first pairing matrix among the first O(2^k) eligible primes, with quantitative pointwise balance? The exact matching at the counting bound chooses vertices as a function of the sampled prime.](combinatorics/COMPLETE_PAIRING_HEIGHTS.md)
+- **GAP-COMB-THETA-UNSELECTED-LIMIT — mathematical; open.** [Can d/n tend to ∏_{j≥1}(1−2^(1−2j)) at positive lower rate with O(√n) fixed primes, one coefficient per coordinate and the exact uniform limiting law on the whole negative three-cycle family?](combinatorics/THETA_BALANCED_PFAFFIANS.md)
 
 ## Formal verification
 

@@ -9396,7 +9396,7 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 
 [Topic guide](combinatorics/README.md)
 
-**Computed obligations:** 20 unresolved; 3 resolved within their exact scope.
+**Computed obligations:** 21 unresolved; 3 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -9729,6 +9729,9 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | [Quadratic encoders in general position over 128 outer symbols](combinatorics/HYPERCUBE.md) | proved | proved | Binary encoders of degree at most two with general position image attain limsup rate at least 47/225, using the full once-shortened Nordstrom–Robinson alphabet. |
 | [General position upper bounds in dimensions 12 through 16](combinatorics/HYPERCUBE.md) | proved | proved | The respective upper bounds are 49, 73, 110, 164 and 248. At sizes 64, 81, 128 and 256 in lengths 12, 13, 14 and 16 every set has at least 277, 99, 367 and 136 distinct interval triples counting endpoints once. |
 | [Minimal interval counts for eight cosets of two fixed kernels](combinatorics/HYPERCUBE.md) | proved | proved | For the translation kernels of the full Nordstrom–Robinson code and of its specified shortening and puncturing, eight distinct cosets have minimum distinct triple counts 32512 and 5376 respectively, with endpoints unordered. |
+| [Eight translations attain 105/256 on all negative three-cycle primes](combinatorics/THETA_BALANCED_PFAFFIANS.md) | proved | proved | At 431, one third-layer coefficient per coordinate, O(√n) fixed primes and every q in the negative three-cycle family give an injective nonlinear encoding of all alternating forms with rate tending to 1/128 and d/n→105/256. The limiting prime law at each length is exactly uniform, also in compatible progressions. Eight offsets are necessary and sufficient for exact local half disagreement on every rank-two step in dimension four. |
+| [One positive rate for all fixed Pfaffian orders without rejection](combinatorics/THETA_BALANCED_PFAFFIANS.md) | proved | proved | At 431 on the entire negative three-cycle family, rate 2⁻²¹ and d/n=Δₛ+o(1) hold with 4≤2s≤log₂ t, t maximal with binom(t,2)≤2⁻²¹n, exactly uniform limiting words, one coefficient per coordinate, O(√n) factors per reading and O(4ˢ√n) fixed primes. Each fixed order has a square-root pool. For any u(n)→∞, the infinite product is attained with O(u(n)√n) fixed primes. |
+| [Sharp distance ceilings and the cost of shared helper rows](combinatorics/THETA_BALANCED_PFAFFIANS.md) | proved | proved | For exact uniform limiting words of positive lower rate on all negative three-cycle primes, with O(√n) fixed P₁ vertices and arbitrary integrally normalized even supports, d/n≤meanᵢ Δ_{sᵢ}+o(1). For injective encoders using shared annihilator rows on the full t-dimensional core, fixed-order optimal distance needs (4ˢ−o(1))t rows, sufficient to leading order. At the infinite-product limit O(t) rows force mean codimension o(t). |
 
 Tracked obligations (computed states):
 
@@ -9752,6 +9755,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Can a binary code of length 22 and minimum distance at least ten contain 65 words?](combinatorics/BINARY_22_UPPER.md) — GAP-COMB-BINARY-22-65
 - **mathematical / open:** [What is the maximum selection density for uniform Nordstrom–Robinson over all six-factor third-layer supports in the independent pivot model? The labelled unit-hub layout has optimum 2^(-23).](combinatorics/ONE_PRIME_PFAFFIANS.md) — GAP-COMB-UBC-PFAFFIAN-NR-DENSITY
 - **mathematical / open:** [For k=binom(t,2), can one fixed ordered list of t vertices with O(k) bits per prime realize every actual first pairing matrix among the first O(2^k) eligible primes, with quantitative pointwise balance? The exact matching at the counting bound chooses vertices as a function of the sampled prime.](combinatorics/COMPLETE_PAIRING_HEIGHTS.md) — GAP-COMB-CT-FIXED-COUNTING-HEIGHT
+- **mathematical / open:** [Can d/n tend to ∏_{j≥1}(1−2^(1−2j)) at positive lower rate with O(√n) fixed primes, one coefficient per coordinate and the exact uniform limiting law on the whole negative three-cycle family?](combinatorics/THETA_BALANCED_PFAFFIANS.md) — GAP-COMB-THETA-UNSELECTED-LIMIT
 
 ## Formal verification
 

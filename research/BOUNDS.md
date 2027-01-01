@@ -1812,6 +1812,11 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | COMB-CUBE-FINITE | proved | General position number | Binary cube Q_14 | upper: 110 |  |
 | COMB-CUBE-FINITE | proved | General position number | Binary cube Q_15 | upper: 164 |  |
 | COMB-CUBE-FINITE | proved | General position number | Binary cube Q_16 | upper: 248 |  |
+| COMB-THETA-BALANCED-FOUR | proved | Attainable limiting rate | Third layer on the entire negative three-cycle family with square-root pool and limiting distance 105/256 | lower: 1/128 |  |
+| COMB-THETA-BALANCED-FOUR | proved | Minimum number of offsets | Single four-space translation block with half disagreement at every starting matrix for every rank-two change | exact: 8 |  |
+| COMB-THETA-BALANCED-ORDERS | proved | Attainable limiting rate | Any fixed order s≥2 on the entire negative three-cycle family with square-root pool and limiting distance Δₛ | lower: 1/2097152 |  |
+| COMB-THETA-BALANCED-CEILING | proved | Sharp limiting relative distance | Third-layer uniform positive-rate codes on the entire negative three-cycle family at 431 with square-root pool | exact: 105/256 |  |
+| COMB-THETA-BALANCED-CEILING | proved | Supremum of limiting relative distances | Entire negative three-cycle family with positive lower rate, O(√n) fixed P₁ primes and one integrally normalized Pfaffian bit per even support | exact: ∏_{j≥1}(1−2^(1−2j)) |  |
 | HOPF-THREE-HEIGHT-QUINTIC-SAFETY | proved | length of ordinary initial moment prefix sufficient for purity | Regular three-height phases t*(C+t^2*D+t^4*E)/x with coefficient degree bounds 5,3,1, uniformly over characteristic-zero fields | upper: 650 |  |
 | HOPF-THREE-HEIGHT-QUINTIC-SAFETY | proved | number of selected moments sufficient for purity | Regular three-height phases t*(C+t^2*D+t^4*E)/x with coefficient degree bounds 5,3,1, uniformly over characteristic-zero fields | upper: 12 |  |
 | CM-RM-DICKSON-DELANNOY-DENSITY | proved | Relative lower natural density of p∤D_{⌊p^s/14⌋} | Primes p≡±1 mod 14, s≥1, central Delannoy numbers | lower: (13−3C)/14 > 0.01525 |  |

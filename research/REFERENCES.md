@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 3579 cited resources; 1320 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 3580 cited resources; 1320 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-353 scoped comparisons name 961 DAG nodes, including 449 of 9363 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+353 scoped comparisons name 961 DAG nodes, including 449 of 9366 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -691,6 +691,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [An explicit stationary phase formula for the local formal Fourier--Laplace transform](https://arxiv.org/abs/0706.3570v2) | paper | citation_only | not retained; citation/application boundary recorded | 8 uses;  |
 | [An explicit Vinogradov-Korobov zero-free region for Dirichlet L-functions](https://doi.org/10.1093/qmath/haae010) | paper | source_read | [arithmetic/sources/khale-dirichlet-zero-free-2210.06457v1.pdf](arithmetic/sources/khale-dirichlet-zero-free-2210.06457v1.pdf) :: Theorem 1.1, equation (1.2), preprint p.1 | 4 uses; ARITH-FBS-POWER-CHARACTER-ESTIMATES, ARITH-HEIMRATH-INERT-SHORT-INTERVALS, ARITH-HEIMRATH-SMALL-INERT-LABELS, ARITH-QUADRATIC-PAIR-SECOND-POOL-ENERGY, EXT-FBS-DIRICHLET-ZERO-INPUTS, EXT-QUADRATIC-PAIR-KHALE-ZERO-FREE-REGION |
 | [An exponential bound for sunflowers](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/An-exponential-bound-for-sunflowers-November-24-2026/paper.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ABC-PRIME-SUPPORT-SUNFLOWER-SUPERSATURATION |
+| [An Exponential Number of Generalized Kerdock Codes](https://pages.uoregon.edu/kantor/PAPERS/ExpNumKerdockCodes.pdf#page=2) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; COMB-THETA-BALANCED-FOUR |
 | [An Extension of Kedlaya’s Point-Counting Algorithm to Superelliptic Curves](https://www.iacr.org/archive/asiacrypt2001/22480482.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; JAC-KELLER-CYCLIC-CURVE-DIFFERENTIAL-REMAINDER |
 | [An extension of the Hermite–Biehler theorem with application to polynomials with one positive root](https://arxiv.org/abs/1701.07912v1) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; FACT-LOWER-FIVE-QUADRATIC-SECTOR-SFC-LEM-PICK-GENERAL |
 | [An extension of the method of steepest descents](https://doi.org/10.1017/S0305004100032655) | paper | source_read | not retained; citation/application boundary recorded | 4 uses; EXT-CFU-REGULAR-CUBIC-NORMAL-FORM, FACT-GAP-TWO-UNIQUE-REGULAR-CUBIC-COVER-SHEET, FACT-MULTIVARIATE-SHARED-RICE-NONZERO-CUBIC-CLASS, FACTORIAL-GAP-TWO-FULL-WINDOW-CUBIC-INVERSE, FACTORIAL-MULTIVARIATE-UNIFORM-EVENTUAL-MIRRORED-COMMON-SYMBOL-INTERLACING |
