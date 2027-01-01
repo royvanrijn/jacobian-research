@@ -134246,7 +134246,7 @@ A strict projective witness requires at least 40 points, rank at least twelve an
 
 At degrees five and five or five and six a prescribed transfer can lie in a bad exterior class even when a transfer with identical contacts succeeds. A single deletion class can fail at both low neighbours. Bad classes containing transfers have at least 72 and 104 members respectively. Choosing a successful class without a catalogue remains open.
 
-The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers require at least twelve vertices of degree seven through eleven with at least two high neighbours. Higher leaves are absorbed in the path sum. Among components consisting entirely of sevens, only a seven incident with both triangular and nontriangular high edges can contribute positive charge in the combined bound. If there are no larger degrees, at least eight such sevens are needed. The general charge sum remains open.
+The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers require at least twelve vertices of degree seven through eleven with at least two high neighbours. Higher leaves are absorbed in the path sum. Among components consisting entirely of sevens, only a seven incident with both triangular and nontriangular high edges can contribute positive charge in the combined bound. If there are no larger degrees, at least twelve such sevens are needed. The general charge sum remains open.
 
 ### COMB-PETERSEN-52
 
@@ -137373,6 +137373,20 @@ The rank-four weights give a strict comparison at every positively charged verte
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Written combination of the cycle savings, directed paths and corner estimates. Only uses previously tested disk exclusions. Positive charge at these mixed vertices and in components with larger degrees remains possible.
+
+### COMB-KEMPE-GAPS
+
+[Two units at a mixed seven](combinatorics/KEMPE_GAPS.md)
+
+**Exact scope:** If every high vertex in a least triangulated counterexample is a seven, let M consist of those incident with both a triangular and a nontriangular high edge. Then twice the size of M minus the number in M with five high neighbours is at least 24. In particular at least twelve members of M are necessary.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal replay of thirteen disks with four complete rankings and nine missing required errors. The two gap orders require 38 and 58 marked cases for receipts from vertices with at most two high neighbours.
 
 ### COMB-PARITY-JOINS
 

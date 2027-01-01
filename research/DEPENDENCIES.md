@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 25163 claim/source nodes, 19793 implication rules and 157 documented equivalence components. conditional: 311; falsified: 55; open: 1048; proved: 23749.
+The graph contains 25165 claim/source nodes, 19794 implication rules and 157 documented equivalence components. conditional: 311; falsified: 55; open: 1048; proved: 23751.
 
 The complete endpoint inventory contains 1262 records. Curated topic obligation lists omit 161 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -15360,7 +15360,7 @@ A strict projective witness requires at least 40 points, rank at least twelve an
 
 At degrees five and five or five and six a prescribed transfer can lie in a bad exterior class even when a transfer with identical contacts succeeds. A single deletion class can fail at both low neighbours. Bad classes containing transfers have at least 72 and 104 members respectively. Choosing a successful class without a catalogue remains open.
 
-The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers require at least twelve vertices of degree seven through eleven with at least two high neighbours. Higher leaves are absorbed in the path sum. Among components consisting entirely of sevens, only a seven incident with both triangular and nontriangular high edges can contribute positive charge in the combined bound. If there are no larger degrees, at least eight such sevens are needed. The general charge sum remains open.
+The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers require at least twelve vertices of degree seven through eleven with at least two high neighbours. Higher leaves are absorbed in the path sum. Among components consisting entirely of sevens, only a seven incident with both triangular and nontriangular high edges can contribute positive charge in the combined bound. If there are no larger degrees, at least twelve such sevens are needed. The general charge sum remains open.
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
@@ -15587,6 +15587,7 @@ The rank-four weights give a strict comparison at every positively charged verte
 | [COMB-KEMPE-BRIDGE](combinatorics/KEMPE_BRIDGE.md) | proved | complete | none in declared routes |
 | [COMB-KEMPE-TRIANGLE](combinatorics/KEMPE_TRIANGLE.md) | proved | complete | none in declared routes |
 | [COMB-KEMPE-BOUNDARY](combinatorics/KEMPE_BOUNDARY.md) | proved | complete | none in declared routes |
+| [COMB-KEMPE-GAPS](combinatorics/KEMPE_GAPS.md) | proved | complete | none in declared routes |
 | [COMB-PARITY-JOINS](combinatorics/PARITY_JOINS.md) | proved | complete | none in declared routes |
 | [COMB-REPAIR-POLYNOMIAL](combinatorics/REPAIR_POLYNOMIAL.md) | proved | complete | none in declared routes |
 | [COMB-REPAIR-DOUBLE](combinatorics/REPAIR_POLYNOMIAL.md) | proved | complete | none in declared routes |
@@ -16158,7 +16159,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 86 routes (378 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 86 routes (380 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

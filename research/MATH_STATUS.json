@@ -207605,6 +207605,42 @@
           ]
         },
         {
+          "checker": "combinatorics/replay/check_kempe_gaps.py",
+          "artifact_hash": "sha256:37f43640d0fcdb4814c3ccb82e093ca5936dafed86b7298c2e6a0c12a6c7fcd9",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/KEMPE_GAPS.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_kempe_gaps.py",
+            "combinatorics/replay/check_kempe_transfer.py",
+            "combinatorics/replay/check_kempe_continuation.py",
+            "combinatorics/replay/check_kempe_fork.py",
+            "combinatorics/replay/check_kempe_mixed.py",
+            "combinatorics/replay/check_kempe_subsets.cpp",
+            "combinatorics/replay/check_kempe_paths.py",
+            "combinatorics/replay/check_kempe_chain.py",
+            "combinatorics/replay/check_kempe_fringe.py",
+            "combinatorics/replay/check_kempe_rings.cpp",
+            "combinatorics/replay/check_kempe_flow.py"
+          ],
+          "id": "COMB-KEMPE-GAPS",
+          "title": "Two units at a mixed seven",
+          "scope": "If every high vertex in a least triangulated counterexample is a seven, let M consist of those incident with both a triangular and a nontriangular high edge. Then twice the size of M minus the number in M with five high neighbours is at least 24. In particular at least twelve members of M are necessary.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal replay of thirteen disks with four complete rankings and nine missing required errors. The two gap orders require 38 and 58 marked cases for receipts from vertices with at most two high neighbours.",
+          "sources": [
+            {
+              "path": "combinatorics/KEMPE_GAPS.md",
+              "sha256": "a1b804e06a02f35ffd427f77ba25a797e77e09a924c1355114fa809506473eba",
+              "locator": "Theorem (Two units at a mixed seven).** Suppose every high vertex"
+            }
+          ]
+        },
+        {
           "checker": null,
           "artifact_hash": null,
           "independent_replay": false,
@@ -208129,7 +208165,7 @@
         "The repair polynomial counts disjoint alternating cycles. Its least exponent is unbounded even at minimum degree five without separating triangles. The examples still have separating quadrilaterals. They do not bound the number of successive exchanges using intermediate matchings.",
         "A strict projective witness requires at least 40 points, rank at least twelve and nullity at least fourteen. Pairwise independence detects the fractional family even in projection. Disjoint supports of weights at most seven covering 20/21 of the positions exclude a gain in every dimension. At rank seven and length sixteen N≥43543. The two-basis minima at ranks seven and eight are 85291 and 390625.",
         "At degrees five and five or five and six a prescribed transfer can lie in a bad exterior class even when a transfer with identical contacts succeeds. A single deletion class can fail at both low neighbours. Bad classes containing transfers have at least 72 and 104 members respectively. Choosing a successful class without a catalogue remains open.",
-        "The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers require at least twelve vertices of degree seven through eleven with at least two high neighbours. Higher leaves are absorbed in the path sum. Among components consisting entirely of sevens, only a seven incident with both triangular and nontriangular high edges can contribute positive charge in the combined bound. If there are no larger degrees, at least eight such sevens are needed. The general charge sum remains open."
+        "The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers require at least twelve vertices of degree seven through eleven with at least two high neighbours. Higher leaves are absorbed in the path sum. Among components consisting entirely of sevens, only a seven incident with both triangular and nontriangular high edges can contribute positive charge in the combined bound. If there are no larger degrees, at least twelve such sevens are needed. The general charge sum remains open."
       ]
     },
     {
@@ -535768,6 +535804,74 @@
         "evidence_type": "exact_certificate"
       },
       {
+        "id": "SRC-COMB-GAPS-TEST",
+        "title": "Two low gaps at three high neighbours",
+        "scope": "Regenerate 202 signed sides, check coverage for a pair of pairs and for a singleton with a triple, then test direct and debit masks at the isolated edge and the far boundary. Walks have length at most fifteen.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_kempe_gaps.py",
+            "sha256": "37f43640d0fcdb4814c3ccb82e093ca5936dafed86b7298c2e6a0c12a6c7fcd9",
+            "locator": "cases, fits, coverage and check"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_transfer.py",
+            "sha256": "1e710a6be9f394767a9cfa8b5d2f7bfa156240fe6b614f0129a045dc3fc19316",
+            "locator": "checker"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_continuation.py",
+            "sha256": "4d4fc7dda7ee035e764e11a31f608496f450e6e91a28cfdc9cb9f626da4b17dc",
+            "locator": "marked_sides and low_third"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_fork.py",
+            "sha256": "07b70ab1eb6bc08a9df42bad0a01b8a9599fd7714cb83f53011bf280250e08cf",
+            "locator": "accounting"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_mixed.py",
+            "sha256": "285d411ccb671a2d6da3b7e059a7350173274065cabb81a668a1671101f7cab2",
+            "locator": "encode"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_subsets.cpp",
+            "sha256": "2e43cc09afbba2aff5474c8795fa9a1fe9ef9ee439d1e1953ceeccfa145d72ed",
+            "locator": "Disk, Table, Ring, Fill, permute, Work, obstruction and solve"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_paths.py",
+            "sha256": "e17cd0594c05460392a7d40adfa6d0d712e09866c954c1d070a5cc48f112f47e",
+            "locator": "arms, degrees, share and tester"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_chain.py",
+            "sha256": "645e9e8fc7841a7eb2d0ff0bb431821501fab648873769a719747fdf2010b408",
+            "locator": "SPOKES"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_fringe.py",
+            "sha256": "2a81f8486146f1cb1915903707ef111dd5336d8af28dadda4c9ad60c49998a47",
+            "locator": "orbit, DRIVER and game"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_rings.cpp",
+            "sha256": "59d4b7374c2d2bd1d770a88adf78514755adc7daa83b846a3218aa2823b40e81",
+            "locator": "Disk, Table, Ring, Fill and solve before main"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_flow.py",
+            "sha256": "d1f8f699ce9381c081e77caac656ebd71f4e00b6de440b958836c1b23f976b95",
+            "locator": "star and expose"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
         "id": "SRC-COMB-KEMPE-CUTS",
         "title": "Six planar triangulations and the two local contact tables",
         "scope": "Generate each trapped Kempe class from one seed, enumerate all sums by minimum length, solve both first-bit lifts and all second bits, verify every edge and count distinct planes. Check both local replacements and the initial disk and class.",
@@ -536101,9 +536205,14 @@
             "path": "combinatorics/KEMPE_BOUNDARY.md",
             "sha256": "a66c26c55c88ade11d01746cdd49a34cb35f57bc3ab0ca595ee15b0e619c3be7",
             "locator": "Replay and remaining charge"
+          },
+          {
+            "path": "combinatorics/KEMPE_GAPS.md",
+            "sha256": "a1b804e06a02f35ffd427f77ba25a797e77e09a924c1355114fa809506473eba",
+            "locator": "Replay and remaining charge"
           }
         ],
-        "next_action": "Bound the charge at a seven incident with both triangular and nontriangular high edges. Use the five possible gap patterns and the restrictions on amounts received from independent branches. Extend the local bounds to high components containing a vertex of degree at least eight.",
+        "next_action": "Combine the charges of mixed sevens on the same triangle. A bound for the whole group must retain the joint restrictions at the nontriangular high edge and the signs of the assignments at the two boundary edges. Components with a vertex of degree at least eight also remain open.",
         "assessment": "Prescribing the transfer fails at both edge types even with identical contacts. Prescribing one starting class and allowing both low neighbours can also fail. All three spheres have successful classes on the same edges."
       },
       {
@@ -860402,6 +860511,35 @@
           "path": "combinatorics/KEMPE_BOUNDARY.md",
           "sha256": "a66c26c55c88ade11d01746cdd49a34cb35f57bc3ab0ca595ee15b0e619c3be7",
           "locator": "Theorem (Sevens incident with both kinds of high edge)."
+        }
+      },
+      {
+        "id": "RULE-COMB-KEMPE-GAPS",
+        "premises": [
+          "SRC-COMB-GAPS-TEST",
+          "COMB-KEMPE-BOUNDARY",
+          "COMB-KEMPE-TRIANGLE",
+          "COMB-KEMPE-BRIDGE",
+          "COMB-KEMPE-PENTAGON",
+          "COMB-KEMPE-CONTINUATION",
+          "COMB-KEMPE-FORK",
+          "COMB-KEMPE-MIXED",
+          "COMB-KEMPE-PATHS",
+          "COMB-KEMPE-FLOW",
+          "COMB-KEMPE-CHAIN",
+          "COMB-KEMPE-CHARGE",
+          "COMB-KEMPE-SINGLE",
+          "SRC-COMB-KEMPE-SEPARATORS",
+          "COMB-KEMPE-INTERVALS",
+          "COMB-PLANAR-INCIDENCES"
+        ],
+        "conclusion": "COMB-KEMPE-GAPS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/KEMPE_GAPS.md",
+          "sha256": "a1b804e06a02f35ffd427f77ba25a797e77e09a924c1355114fa809506473eba",
+          "locator": "Theorem (Two units at a mixed seven).** Suppose every high vertex"
         }
       },
       {
@@ -1461815,6 +1461953,68 @@
               "title": "Theorem (Sevens incident with both kinds of high edge).",
               "nodes": [
                 "COMB-KEMPE-BOUNDARY"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_kempe_gaps.py",
+          "sha256": "37f43640d0fcdb4814c3ccb82e093ca5936dafed86b7298c2e6a0c12a6c7fcd9",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-COMB-GAPS-TEST",
+            "SRC-COMB-TRANSFER-TEST",
+            "SRC-COMB-CONTINUATION-TEST",
+            "SRC-COMB-FORK-TEST",
+            "SRC-COMB-MIXED-TEST",
+            "SRC-COMB-PATHS-TEST",
+            "SRC-COMB-CHAIN-TEST",
+            "SRC-COMB-FRINGE-TEST",
+            "SRC-COMB-FLOW-TEST"
+          ],
+          "gaps": [],
+          "explanation": "Regenerate 202 signed sides, check coverage for a pair of pairs and for a singleton with a triple, then test direct and debit masks at the isolated edge and the far boundary. Walks have length at most fifteen.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/KEMPE_GAPS.md",
+          "sha256": "a1b804e06a02f35ffd427f77ba25a797e77e09a924c1355114fa809506473eba",
+          "role": "evidence",
+          "claims": [
+            "COMB-KEMPE-GAPS"
+          ],
+          "dependencies": [
+            "SRC-COMB-GAPS-TEST",
+            "COMB-KEMPE-BOUNDARY",
+            "COMB-KEMPE-TRIANGLE",
+            "COMB-KEMPE-BRIDGE",
+            "COMB-KEMPE-PENTAGON",
+            "COMB-KEMPE-CONTINUATION",
+            "COMB-KEMPE-FORK",
+            "COMB-KEMPE-MIXED",
+            "COMB-KEMPE-PATHS",
+            "COMB-KEMPE-FLOW",
+            "COMB-KEMPE-CHAIN",
+            "COMB-KEMPE-CHARGE",
+            "COMB-KEMPE-SINGLE",
+            "SRC-COMB-KEMPE-SEPARATORS",
+            "COMB-KEMPE-INTERVALS",
+            "COMB-PLANAR-INCIDENCES"
+          ],
+          "gaps": [
+            "GAP-COMB-KEMPE-ADJACENT"
+          ],
+          "explanation": "Bound the combined costs at a seven with three high neighbours, two of them consecutive, by using both low gaps.",
+          "statements": [
+            {
+              "locator": "Theorem (Two units at a mixed seven).** Suppose every high vertex",
+              "kind": "theorem",
+              "line": 11,
+              "title": "Theorem (Two units at a mixed seven).** Suppose every high vertex",
+              "nodes": [
+                "COMB-KEMPE-GAPS"
               ],
               "mapping_kind": "exact-statement"
             }
