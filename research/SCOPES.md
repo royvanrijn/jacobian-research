@@ -136246,7 +136246,7 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 
 ### COMB-BINARY-22-UPPER
 
-[At most 81 binary words of length 22 and minimum distance ten](../unpublished/binary-distance-ten/main.tex)
+[At most 81 binary words of length 22 and minimum distance ten](combinatorics/BINARY_22_UPPER.md)
 
 **Exact scope:** Every binary code of length 22 and minimum Hamming distance at least ten has at most 81 words. Equivalently A(21,9) = A(22,10) ≤ 81. No linearity, prescribed encoder or symmetry is required.
 
@@ -136256,7 +136256,7 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal integer replay of six incidence types, two inequalities on all 42,046 row profiles and the final spectral comparisons. The proof uses no prior upper bound on A(22,10). The separate paired searches are heuristic. No independent review, formal verification or priority determination. The review edition checks the six incidence types using single-vertex classes and the row inequalities with exact rational arithmetic.
+**Verification limits:** Internal integer replay of six incidence types, two inequalities on all 42,046 row profiles and the final spectral comparisons. The proof uses no prior upper bound on A(22,10). The separate paired searches are heuristic. No independent review, formal verification or priority determination.
 
 ### COMB-BINARY-23-UPPER
 
@@ -136288,7 +136288,7 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 
 ### COMB-BINARY-22-EIGHTY
 
-[At most 80 binary words of length 22 and minimum distance ten](combinatorics/BINARY_MOMENTS.md)
+[At most 80 binary words of length 22 and minimum distance ten](../unpublished/binary-distance-ten/main.tex)
 
 **Exact scope:** Every binary code of length 22 with minimum distance at least ten has at most 80 words. Equivalently A(21,9) = A(22,10) ≤ 80. The proof excludes size 81 directly.
 
@@ -136298,7 +136298,7 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal exact checks of 15 incidence types, all triangle charges and six rational comparisons over 41,006 profiles and 6,505 energies. Only discovery uses a numerical solver. No independent review, formal verification or priority determination.
+**Verification limits:** Internal exact checks of 15 incidence types, all triangle charges and six rational comparisons over 41,006 profiles and 6,505 energies. Only discovery uses a numerical solver. No independent review, formal verification or priority determination. The review edition uses a static pair-orbit order and checks all six exact comparisons using outward bounds for square roots.
 
 ### COMB-BINARY-ODD-MOMENTS
 
@@ -138384,7 +138384,7 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Apply constant composition deletion to the shortened Walsh tensor. The upper endpoint applies only to the three-class optimization. Internal C++ and rational Python replay.
+**Verification limits:** Apply constant composition deletion to the shortened Walsh tensor. The upper endpoint applies only to the three-class optimization. Internal C++ and rational Python replay. The review edition regenerates the 27 entries by five-variable polynomial enumeration and cyclic rotations. Its auxiliary upper bound uses interpolation and longest-edge bisection. The entropy identification is in the research proof.
 
 ### COMB-CUBE-QUADRATIC
 
@@ -138435,10 +138435,9 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 | COMB-BINARY-BAD-PAIR-INDEPENDENCE | claim | proved / complete | For k≥64 and n=ceil((2k−log₂ k+1)/log₂(4/3)), a uniform binary k by n matrix has rank k and linearly independent endpoint occurrences over all unordered disjoint pairs of distinct nonzero messages with positive probability and with failure probability at most (6), exponentially small in k. The pair count divided by its mean tends to one in probability. | [combinatorics/BINARY_ONE_COLUMN.md](combinatorics/BINARY_ONE_COLUMN.md): Counting dependent families and Summing the probabilities, (2)–(6) and variance estimate |
 | COMB-BINARY-MINIMAL-SPANS | claim | proved / partial | In a rank-k generator matrix of a minimal binary code, for each nonzero word the columns on its support span the entire space and the columns off its support span a hyperplane. Each nonzero weight lies between k and n−k+1. | [../unpublished/universal-binary-codes/main.tex](../unpublished/universal-binary-codes/main.tex): Section 4, proof of Lemma 4.2, the support and zero columns; [combinatorics/THETA_DIMENSION_TEN.md](combinatorics/THETA_DIMENSION_TEN.md): Section 1, the two spanning conditions |
 | COMB-BINARY-RADIUS-28 | claim | proved / partial | Every even binary linear code of length 28, dimension ten and distance at least ten containing the all-ones vector has covering radius at most eight. | [combinatorics/THETA_DIMENSION_TEN.md](combinatorics/THETA_DIMENSION_TEN.md): Section 2, covering radius by two shortenings and coset enumeration; [combinatorics/replay/check_binary_ten.cpp](combinatorics/replay/check_binary_ten.cpp): Seed, run and check24 including the final coset test |
-| COMB-CUBE-COMPOSITIONS | claim | proved / complete | For a finite binary block partition with masses q and tilts r, the liminf rate is at least log₂(Z³/V)/(2n) in (2). For positive class tensors the supremum equals the optimized common-marginal entropy expression. | [combinatorics/HYPERCUBE.md](combinatorics/HYPERCUBE.md): Constant compositions and triple entropy |
-| COMB-CUBE-DELETION | claim | proved / complete | For any nonempty binary n-block C, integer statistic h and r>0, the general position liminf exponent is at least log₂(\|C\|³/V(r))/(2n), weighting each interval triple by r to the power h(x)+h(y)−2h(z). | [combinatorics/HYPERCUBE.md](combinatorics/HYPERCUBE.md): Lemma (Weighted deletion); [../unpublished/hypercube-general-position/main.tex](../unpublished/hypercube-general-position/main.tex): delete and weight, Lemmas 2 and 4 |
+| COMB-CUBE-DELETION | claim | proved / complete | For any nonempty binary n-block C, integer statistic h and r>0, the general position liminf exponent is at least log₂(\|C\|³/V(r))/(2n), weighting each interval triple by r to the power h(x)+h(y)−2h(z). More generally, if L_m words of length nm have at most T_m ordered interval triples including repetitions and L_m³/T_m grows exponentially, the liminf rate is at least liminf log₂(L_m³/T_m)/(2nm). | [combinatorics/HYPERCUBE.md](combinatorics/HYPERCUBE.md): Lemma (Weighted deletion); [../unpublished/hypercube-general-position/main.tex](../unpublished/hypercube-general-position/main.tex): delete and weight, Lemmas 2 and 4 |
 | COMB-CUBE-PROFILE-FORMULA | claim | proved / complete | At length 48 require distance 20 or 28 to each repeated linear-function word, then shorten one bit. The product of local interval counts, summed with a marked position, gives 96 times the shortened polynomial. | [combinatorics/HYPERCUBE.md](combinatorics/HYPERCUBE.md): Proposition (Block counts), profile inversion and marked position |
-| COMB-CUBE-SHORT-SIDES | claim | proved / complete | In the three nonquadratic classes of six-variable bent functions, permuting the two endpoints and complemented middle reduces enumeration to a difference of weight at most 20. The marked factor is (d)_s/(2^s (64)_s) for 0 ≤ s ≤ 3. | [combinatorics/HYPERCUBE.md](combinatorics/HYPERCUBE.md): Sixty-four Walsh centres and Proposition (Shortened bent counts) |
+| COMB-CUBE-SHORT-SIDES | claim | proved / complete | In the three nonquadratic classes of six-variable bent functions, permuting the two endpoints and complemented middle reduces enumeration to a difference of weight at most 20. The marked factor is (d)_s/(2^s (64)_s) for 0 ≤ s ≤ 3. | [combinatorics/HYPERCUBE.md](combinatorics/HYPERCUBE.md): Sixty-four Walsh centres and Proposition (Shortened bent counts); [../unpublished/hypercube-general-position/main.tex](../unpublished/hypercube-general-position/main.tex): bent, Proposition 8, one fixed bit and three cyclic rotations |
 | COMB-TRIFFERENT-AFFINE-FIBRES | claim | proved / complete | For b distinct points spanning a ternary affine space of dimension r, 1≤b≤7, the geometric mean of the three-shift rank bound exceeds β^b(3^(1/3)β)^(b/20). | [combinatorics/PROJECTIVE_TRIFFERENT.md](combinatorics/PROJECTIVE_TRIFFERENT.md): Disjoint short supports in arbitrary dimension, affine basis and product comparison; [combinatorics/replay/check_trifferent_joint.py](combinatorics/replay/check_trifferent_joint.py): geometric_products and check_disjoint |
 | COMB-TRIFFERENT-BASIS | claim | proved / complete | For simple ternary projective sets of m≥1 points and rank k≥2m/3, the mean of 3 to the negative zero-section rank is greater than (√5/3)^m. | [combinatorics/PROJECTIVE_TRIFFERENT.md](combinatorics/PROJECTIVE_TRIFFERENT.md): Rank and short dependencies, basis law and redundant rank increments |
 | COMB-TRIFFERENT-CIRCUITS | claim | proved / complete | For any sequence of strict ternary projective witnesses with m tending to infinity, relations of weight at most 0.0152m span dimension Ω(m). | [combinatorics/PROJECTIVE_TRIFFERENT.md](combinatorics/PROJECTIVE_TRIFFERENT.md): Proposition (Short dependencies), truncated product and deletion of pivot positions |
@@ -138464,6 +138463,7 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 | GAP-COMB-ODD-SIGNED-FORM | gap | open / partial | For each odd prime ℓ find a fixed half-integral-weight form and a cyclic twist prime set as in the localization theorem, with a fixed squarefree multiplier and predetermined separable normalizations satisfying both orientation tests, expansion (5) and conditional balance on every finite pool. | [combinatorics/ODD_PRIME_ORIENTATION.md](combinatorics/ODD_PRIME_ORIENTATION.md): A single-coefficient criterion |
 | GAP-COMB-THETA-SHARP-TUPLES | gap | open / partial | For every fixed t>=2 and every prescribed list with the fixed theta multipliers, does the number of ordered tuples of diameter at most lambda times the mean gap satisfy the liminf lower bound (3) of THETA_CONSECUTIVE with a positive constant independent of lambda along arbitrarily small fixed lambda? | [combinatorics/THETA_SHORT_TUPLES.md](combinatorics/THETA_SHORT_TUPLES.md): What the sharper estimate would cost |
 | GAP-COMB-THETA-SIGNED-TESTS | gap | open / partial | For each fixed t>=2 with the same code, multipliers and residue, can one choose a fixed J as in the one-span theorem so that its simultaneous inequalities (2) hold at arbitrarily large X? | [combinatorics/THETA_SHORT_TUPLES.md](combinatorics/THETA_SHORT_TUPLES.md): Theorem (Finite signed tests at one span). |
+| COMB-CUBE-COMPOSITIONS | claim | proved / complete | For a finite binary block partition with masses q and tilts r, the liminf rate is at least log₂(Z³/V)/(2n) in (2). For positive class tensors the supremum equals the optimized common-marginal entropy expression. | [combinatorics/HYPERCUBE.md](combinatorics/HYPERCUBE.md): Constant compositions and triple entropy; [../unpublished/hypercube-general-position/main.tex](../unpublished/hypercube-general-position/main.tex): composition, Lemma 7, class-count conditioning and lower bound |
 | COMB-UBC-MATCHINGS | claim | proved / partial | On even sets of transposition primes at 431, insert 3 exactly when the product is 1 modulo 4. The divided coefficient reads the corresponding principal determinant. New adjacency columns are uniform also within compatible fixed progressions in either residue class. | [../unpublished/universal-binary-codes/main.tex](../unpublished/universal-binary-codes/main.tex): thm:graph, Sections 2 and 6 |
 | COMB-UBC-TWO-VERTICES | claim | proved / partial | For arbitrary real weights of magnitude at most one on the transposition primes up to X, the off-diagonal bilinear sum of the adjacency signs is O(X^(2−1/18)). | [../unpublished/universal-binary-codes/main.tex](../unpublished/universal-binary-codes/main.tex): lem:edges, Section 7.3, cubic characters and ninth moment |
 | COMB-UBC-UNIVERSAL | claim | proved / partial | A common moving prime and one squarefree reading per coordinate realize the uniform law on every labelled binary linear code. Through dimension h the independent costs are m(h,2) fixed primes for h at least three, and 2 ceil(3h/4) factors for h at least two. | [../unpublished/universal-binary-codes/main.tex](../unpublished/universal-binary-codes/main.tex): thm:main, Sections 1–3 |

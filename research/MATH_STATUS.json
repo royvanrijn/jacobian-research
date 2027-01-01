@@ -205189,31 +205189,24 @@
           "title": "At most 81 binary words of length 22 and minimum distance ten",
           "state": "proved",
           "scope": "Every binary code of length 22 and minimum Hamming distance at least ten has at most 81 words. Equivalently A(21,9) = A(22,10) ≤ 81. No linearity, prescribed encoder or symmetry is required.",
-          "canonical_source": "../unpublished/binary-distance-ten/main.tex",
+          "canonical_source": "combinatorics/BINARY_22_UPPER.md",
           "checker": "combinatorics/replay/check_binary_22.cpp",
           "artifact_hash": "sha256:4613b601370f3b21561f4d0a8589655cfef6ae762040ad70cf08ff61d9608ad7",
           "evidence": [
-            "combinatorics/replay/check_binary_22.cpp",
-            "../unpublished/binary-distance-ten/incidence.cpp",
-            "../unpublished/binary-distance-ten/arithmetic.py"
+            "combinatorics/replay/check_binary_22.cpp"
           ],
           "proof_type": "written with finite checks",
           "independent_replay": false,
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Internal integer replay of six incidence types, two inequalities on all 42,046 row profiles and the final spectral comparisons. The proof uses no prior upper bound on A(22,10). The separate paired searches are heuristic. No independent review, formal verification or priority determination. The review edition checks the six incidence types using single-vertex classes and the row inequalities with exact rational arithmetic.",
+          "verification_note": "Internal integer replay of six incidence types, two inequalities on all 42,046 row profiles and the final spectral comparisons. The proof uses no prior upper bound on A(22,10). The separate paired searches are heuristic. No independent review, formal verification or priority determination.",
           "dependency_coverage": "complete",
           "sources": [
             {
               "path": "combinatorics/BINARY_22_UPPER.md",
               "sha256": "a5612c083963be9ad951a824f0e3a187c3b295b94d94e8b860d4ecc3fa336a24",
               "locator": "Theorem (Length 22), through Testing the third moment"
-            },
-            {
-              "path": "../unpublished/binary-distance-ten/main.tex",
-              "sha256": "f366ed7c467dc4462319c7cd9a69c84aa8d455390cf584111f47b1cec8353962",
-              "locator": "Theorem 1 at length 22, Sections 1–2, local and charge"
             }
           ],
           "bounds": [
@@ -205230,16 +205223,6 @@
               "domain": "Length 21, minimum distance at least 9",
               "units": "words",
               "value": 81
-            }
-          ],
-          "additional_checkers": [
-            {
-              "path": "../unpublished/binary-distance-ten/incidence.cpp",
-              "sha256": "1d631e7f1b6348d0f8290caf1aaa47d0753277044c48b45390485ce41a0f7554"
-            },
-            {
-              "path": "../unpublished/binary-distance-ten/arithmetic.py",
-              "sha256": "8c96eb6aec9aab51c4dbd1bcf5df098f49ec81c4c6c59e1c9d14fb295b5cdc95"
             }
           ]
         },
@@ -205270,7 +205253,7 @@
             },
             {
               "path": "../unpublished/binary-distance-ten/main.tex",
-              "sha256": "f366ed7c467dc4462319c7cd9a69c84aa8d455390cf584111f47b1cec8353962",
+              "sha256": "9779120c2b28305807899a22a0596a0679cb27cd743ddf964b90a08c646f4e6f",
               "locator": "Theorem 1 at length 23, Sections 1 and 3–5"
             }
           ],
@@ -205293,7 +205276,7 @@
           "additional_checkers": [
             {
               "path": "../unpublished/binary-distance-ten/arithmetic.py",
-              "sha256": "8c96eb6aec9aab51c4dbd1bcf5df098f49ec81c4c6c59e1c9d14fb295b5cdc95"
+              "sha256": "4c194ea6207a062ab38e550ee638499879f4704fd187a11b6183faf6967d0dc2"
             }
           ]
         },
@@ -205358,26 +205341,33 @@
           "title": "At most 80 binary words of length 22 and minimum distance ten",
           "state": "proved",
           "scope": "Every binary code of length 22 with minimum distance at least ten has at most 80 words. Equivalently A(21,9) = A(22,10) ≤ 80. The proof excludes size 81 directly.",
-          "canonical_source": "combinatorics/BINARY_MOMENTS.md",
+          "canonical_source": "../unpublished/binary-distance-ten/main.tex",
           "checker": "combinatorics/replay/binary_moments.py",
           "artifact_hash": "sha256:2206ced7ec37a9b355920fe2d1e691d4a4ec5a476526f7402dafbe2e885511a9",
           "evidence": [
             "combinatorics/replay/binary_moments.py",
             "combinatorics/replay/check_binary_triangles.cpp",
-            "combinatorics/replay/generate_binary_moments.py"
+            "combinatorics/replay/generate_binary_moments.py",
+            "../unpublished/binary-distance-ten/incidence.cpp",
+            "../unpublished/binary-distance-ten/arithmetic.py"
           ],
           "proof_type": "written with finite checks",
           "independent_replay": false,
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Internal exact checks of 15 incidence types, all triangle charges and six rational comparisons over 41,006 profiles and 6,505 energies. Only discovery uses a numerical solver. No independent review, formal verification or priority determination.",
+          "verification_note": "Internal exact checks of 15 incidence types, all triangle charges and six rational comparisons over 41,006 profiles and 6,505 energies. Only discovery uses a numerical solver. No independent review, formal verification or priority determination. The review edition uses a static pair-orbit order and checks all six exact comparisons using outward bounds for square roots.",
           "dependency_coverage": "complete",
           "sources": [
             {
               "path": "combinatorics/BINARY_MOMENTS.md",
               "sha256": "8ba77e1ba33f0729217712d62074135bee6c35cc05ac88a88c38891959f1de14",
               "locator": "Theorem (Eighty words), A common test through Six rational comparisons"
+            },
+            {
+              "path": "../unpublished/binary-distance-ten/main.tex",
+              "sha256": "9779120c2b28305807899a22a0596a0679cb27cd743ddf964b90a08c646f4e6f",
+              "locator": "Theorem 1 at length 22, Section 2, charge and local"
             }
           ],
           "bounds": [
@@ -205394,6 +205384,16 @@
               "domain": "Length 21, minimum distance at least 9",
               "units": "words",
               "value": 80
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "../unpublished/binary-distance-ten/incidence.cpp",
+              "sha256": "b994650d4468e2754f2aca57902c490984a571fe87426cf33d2ae2932db649fc"
+            },
+            {
+              "path": "../unpublished/binary-distance-ten/arithmetic.py",
+              "sha256": "4c194ea6207a062ab38e550ee638499879f4704fd187a11b6183faf6967d0dc2"
             }
           ]
         },
@@ -210165,8 +210165,8 @@
             },
             {
               "path": "../unpublished/hypercube-general-position/main.tex",
-              "sha256": "974efe8d07cfeedd4c0f6a1c30656bea7ff19474ef94c0b7aea1021baeb68c57",
-              "locator": "main, small and count in Sections 1–3"
+              "sha256": "a54ef9818f00c167d4a7bed169a12630d3f000c7e67870cc0919e16a080bbea1",
+              "locator": "fortyseven, small and count in Sections 2–3"
             }
           ],
           "bounds": [
@@ -210181,7 +210181,7 @@
           "additional_checkers": [
             {
               "path": "../unpublished/hypercube-general-position/intervals.py",
-              "sha256": "e497f2fcccca339359774162e7cf2ccc066ba52d9801ea37360404d05466d68d"
+              "sha256": "c05e46f28841a484cb0e5908f3a1b98a9422f9acd880b61789efad0620c09fcf"
             }
           ]
         },
@@ -210196,7 +210196,9 @@
           "evidence": [
             "combinatorics/replay/check_hypercube_rate.py",
             "combinatorics/replay/check_hypercube_bent.cpp",
-            "combinatorics/replay/check_hypercube.py"
+            "combinatorics/replay/check_hypercube.py",
+            "../unpublished/hypercube-general-position/bent.cpp",
+            "../unpublished/hypercube-general-position/intervals.py"
           ],
           "proof_type": "written+exact_certificate",
           "independent_replay": false,
@@ -210204,12 +210206,17 @@
           "external_review": false,
           "review_status": "internal_only",
           "dependency_coverage": "complete",
-          "verification_note": "Apply constant composition deletion to the shortened Walsh tensor. The upper endpoint applies only to the three-class optimization. Internal C++ and rational Python replay.",
+          "verification_note": "Apply constant composition deletion to the shortened Walsh tensor. The upper endpoint applies only to the three-class optimization. Internal C++ and rational Python replay. The review edition regenerates the 27 entries by five-variable polynomial enumeration and cyclic rotations. Its auxiliary upper bound uses interpolation and longest-edge bisection. The entropy identification is in the research proof.",
           "sources": [
             {
               "path": "combinatorics/HYPERCUBE.md",
               "sha256": "df7efe18008b370684b679f06724c3e3a7875b65d4bd11b2d36ee95f336db838",
               "locator": "Theorem (Bent block rate) and The three-class certificate"
+            },
+            {
+              "path": "../unpublished/hypercube-general-position/main.tex",
+              "sha256": "a54ef9818f00c167d4a7bed169a12630d3f000c7e67870cc0919e16a080bbea1",
+              "locator": "main and ceiling, Theorem 1 and Proposition 9 in Sections 1 and 4, explicit three-class ratio"
             }
           ],
           "bounds": [
@@ -210226,6 +210233,16 @@
               "sense": "upper",
               "value": 0.21367980293,
               "units": "bits per coordinate"
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "../unpublished/hypercube-general-position/bent.cpp",
+              "sha256": "196c476ca11168addc95cde33227620d1661b86e240fa5f5326e54f55b3c7db1"
+            },
+            {
+              "path": "../unpublished/hypercube-general-position/intervals.py",
+              "sha256": "c05e46f28841a484cb0e5908f3a1b98a9422f9acd880b61789efad0620c09fcf"
             }
           ]
         },
@@ -592351,7 +592368,7 @@
       {
         "id": "COMB-CUBE-DELETION",
         "title": "Deletion on a common level of the block statistic",
-        "scope": "For any nonempty binary n-block C, integer statistic h and r>0, the general position liminf exponent is at least log₂(|C|³/V(r))/(2n), weighting each interval triple by r to the power h(x)+h(y)−2h(z).",
+        "scope": "For any nonempty binary n-block C, integer statistic h and r>0, the general position liminf exponent is at least log₂(|C|³/V(r))/(2n), weighting each interval triple by r to the power h(x)+h(y)−2h(z). More generally, if L_m words of length nm have at most T_m ordered interval triples including repetitions and L_m³/T_m grows exponentially, the liminf rate is at least liminf log₂(L_m³/T_m)/(2nm).",
         "topic": "combinatorics",
         "kind": "claim",
         "status": "proved",
@@ -592365,7 +592382,7 @@
           },
           {
             "path": "../unpublished/hypercube-general-position/main.tex",
-            "sha256": "974efe8d07cfeedd4c0f6a1c30656bea7ff19474ef94c0b7aea1021baeb68c57",
+            "sha256": "a54ef9818f00c167d4a7bed169a12630d3f000c7e67870cc0919e16a080bbea1",
             "locator": "delete and weight, Lemmas 2 and 4"
           }
         ],
@@ -592403,6 +592420,11 @@
             "path": "combinatorics/HYPERCUBE.md",
             "sha256": "df7efe18008b370684b679f06724c3e3a7875b65d4bd11b2d36ee95f336db838",
             "locator": "Constant compositions and triple entropy"
+          },
+          {
+            "path": "../unpublished/hypercube-general-position/main.tex",
+            "sha256": "a54ef9818f00c167d4a7bed169a12630d3f000c7e67870cc0919e16a080bbea1",
+            "locator": "composition, Lemma 7, class-count conditioning and lower bound"
           }
         ],
         "evidence_type": "written_proof"
@@ -592421,6 +592443,11 @@
             "path": "combinatorics/HYPERCUBE.md",
             "sha256": "df7efe18008b370684b679f06724c3e3a7875b65d4bd11b2d36ee95f336db838",
             "locator": "Sixty-four Walsh centres and Proposition (Shortened bent counts)"
+          },
+          {
+            "path": "../unpublished/hypercube-general-position/main.tex",
+            "sha256": "a54ef9818f00c167d4a7bed169a12630d3f000c7e67870cc0919e16a080bbea1",
+            "locator": "bent, Proposition 8, one fixed bit and three cyclic rotations"
           }
         ],
         "evidence_type": "written_proof"
@@ -910223,6 +910250,21 @@
           "locator": "Theorem (Second residuals and the maximum clique count)"
         },
         "assessment": "Generate both catalogues by minimum-word residuals, check labelled masses and test the two difference maps on the same quotient. Complete the common-block and partition tests for at least eleven cliques per chosen edge and for maxima zero and one at length 34. No full lift enumeration in the intervening range."
+      },
+      {
+        "id": "RULE-COMB-CUBE-COMPOSITIONS",
+        "premises": [
+          "COMB-CUBE-DELETION"
+        ],
+        "conclusion": "COMB-CUBE-COMPOSITIONS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/HYPERCUBE.md",
+          "sha256": "df7efe18008b370684b679f06724c3e3a7875b65d4bd11b2d36ee95f336db838",
+          "locator": "Constant compositions and triple entropy"
+        },
+        "assessment": "Apply deletion with repetitions after conditioning on common class counts. The entropy identification uses the additional argument on positive tensors in the same section."
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1072616,7 +1072658,7 @@
               "locator": "bibitem Brouwer",
               "role": "context",
               "nodes": [
-                "COMB-BINARY-22-UPPER",
+                "COMB-BINARY-22-EIGHTY",
                 "COMB-BINARY-23-UPPER"
               ]
             },
@@ -1072660,7 +1072702,7 @@
               "locator": "bibitem GMS",
               "role": "context",
               "nodes": [
-                "COMB-BINARY-22-UPPER",
+                "COMB-BINARY-22-EIGHTY",
                 "COMB-BINARY-23-UPPER"
               ]
             },
@@ -1072702,7 +1072744,7 @@
               "locator": "bibitem Luo",
               "role": "context",
               "nodes": [
-                "COMB-BINARY-22-UPPER"
+                "COMB-BINARY-22-EIGHTY"
               ]
             }
           ]
@@ -1072734,7 +1072776,7 @@
               "locator": "bibitem Shoal",
               "role": "context",
               "nodes": [
-                "COMB-BINARY-22-UPPER"
+                "COMB-BINARY-22-EIGHTY"
               ]
             },
             {
@@ -1073086,7 +1073128,8 @@
               "locator": "bibitem survey",
               "role": "context",
               "nodes": [
-                "COMB-CUBE-RATE"
+                "COMB-CUBE-RATE",
+                "COMB-CUBE-BENT"
               ]
             }
           ]
@@ -1073130,12 +1073173,13 @@
               "locator": "bibitem R",
               "role": "context",
               "nodes": [
-                "COMB-CUBE-RATE"
+                "COMB-CUBE-RATE",
+                "COMB-CUBE-BENT"
               ]
             },
             {
               "path": "../unpublished/hypercube-general-position/main.tex",
-              "locator": "Section 4, Theorem 2 for q=128",
+              "locator": "Section 5, Theorem 2 for q=128",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-COMB-CUBE-INTERSECTION"
@@ -1073151,7 +1073195,8 @@
             "arxiv": "2003.12308"
           },
           "urls": [
-            "https://arxiv.org/pdf/2003.12308#page=8"
+            "https://arxiv.org/pdf/2003.12308#page=8",
+            "https://arxiv.org/abs/2003.12308v3"
           ],
           "local_sources": [],
           "verification": "source_read",
@@ -1073165,6 +1073210,14 @@
               "role": "context",
               "nodes": [
                 "COMB-CUBE-SHORT-SIDES",
+                "COMB-CUBE-BENT"
+              ]
+            },
+            {
+              "path": "../unpublished/hypercube-general-position/main.tex",
+              "locator": "bibitem PP",
+              "role": "context",
+              "nodes": [
                 "COMB-CUBE-BENT"
               ]
             }
@@ -1093124,8 +1093177,9 @@
         {
           "path": "../unpublished/README.md",
           "claims": [
-            "COMB-BINARY-22-UPPER",
+            "COMB-BINARY-22-EIGHTY",
             "COMB-BINARY-23-UPPER",
+            "COMB-CUBE-BENT",
             "COMB-CUBE-RATE",
             "IMAGE2-PRIMITIVE-BALANCED-DEGREE-SPECTRUM",
             "CM-SPLIT-RELATIVE-FROBENIUS-NORM-BOUNDS",
@@ -1469344,49 +1469398,50 @@
         },
         {
           "path": "../unpublished/binary-distance-ten/main.tex",
-          "sha256": "f366ed7c467dc4462319c7cd9a69c84aa8d455390cf584111f47b1cec8353962",
+          "sha256": "9779120c2b28305807899a22a0596a0679cb27cd743ddf964b90a08c646f4e6f",
           "role": "manuscript",
           "claims": [
-            "COMB-BINARY-22-UPPER",
+            "COMB-BINARY-22-EIGHTY",
             "COMB-BINARY-23-UPPER"
           ],
           "dependencies": [
-            "SRC-COMB-BINARY-22-LOCAL",
-            "SRC-COMB-BINARY-22-PROFILES",
+            "SRC-COMB-BINARY-TRIANGLES",
+            "SRC-COMB-BINARY-ENERGIES",
             "SRC-COMB-BINARY-23-REDUCTION"
           ],
           "gaps": [],
-          "explanation": "Arbitrary binary codes of minimum distance ten have at most 81 words at length 22 and 149 at length 23. The first exclusion uses a finite clique calculation. The second uses signed local equations.",
+          "explanation": "Arbitrary binary codes of minimum distance ten have at most 80 words at length 22 and 149 at length 23. The first exclusion uses a finite clique calculation. The second uses signed local equations.",
           "statements": [
             {
               "locator": "main",
               "kind": "theorem",
-              "line": 42,
+              "line": 43,
               "title": "main",
               "nodes": [
-                "COMB-BINARY-22-UPPER",
+                "COMB-BINARY-22-EIGHTY",
                 "COMB-BINARY-23-UPPER"
               ],
               "mapping_kind": "exact-statement"
             },
             {
-              "locator": "local",
+              "locator": "charge",
               "kind": "lemma",
-              "line": 149,
-              "title": "local",
+              "line": 163,
+              "title": "charge",
               "nodes": [
-                "COMB-BINARY-22-UPPER",
-                "SRC-COMB-BINARY-22-LOCAL"
+                "COMB-BINARY-22-EIGHTY",
+                "SRC-COMB-BINARY-TRIANGLES"
               ],
               "mapping_kind": "proof-step"
             },
             {
-              "locator": "charge",
+              "locator": "local",
               "kind": "lemma",
-              "line": 245,
-              "title": "charge",
+              "line": 220,
+              "title": "local",
               "nodes": [
-                "COMB-BINARY-22-UPPER"
+                "COMB-BINARY-22-EIGHTY",
+                "SRC-COMB-BINARY-TRIANGLES"
               ],
               "mapping_kind": "proof-step"
             }
@@ -1469394,15 +1469449,15 @@
         },
         {
           "path": "../unpublished/binary-distance-ten/binary-distance-ten.pdf",
-          "sha256": "fd07f02b69e7c1301784ef56ae3b132ce90760dace5220304f74f32e1f6846af",
+          "sha256": "c91d64b05979bf73e61d10db850ddde6bff09d000eaf332ff820df20f848b82e",
           "role": "manuscript",
           "claims": [
-            "COMB-BINARY-22-UPPER",
+            "COMB-BINARY-22-EIGHTY",
             "COMB-BINARY-23-UPPER"
           ],
           "dependencies": [
-            "SRC-COMB-BINARY-22-LOCAL",
-            "SRC-COMB-BINARY-22-PROFILES",
+            "SRC-COMB-BINARY-TRIANGLES",
+            "SRC-COMB-BINARY-ENERGIES",
             "SRC-COMB-BINARY-23-REDUCTION"
           ],
           "gaps": [],
@@ -1469411,10 +1469466,10 @@
         },
         {
           "path": "../unpublished/binary-distance-ten/README.md",
-          "sha256": "b04e1e131331c68e92870678a74edebe04e3e2afeab20defc14a7cd90d5b05b4",
+          "sha256": "257827f4c663cc27110a1b324b6db175f608a69556f4d4f18c695aaebe07045d",
           "role": "documentation",
           "claims": [
-            "COMB-BINARY-22-UPPER",
+            "COMB-BINARY-22-EIGHTY",
             "COMB-BINARY-23-UPPER"
           ],
           "dependencies": [],
@@ -1469424,10 +1469479,10 @@
         },
         {
           "path": "../unpublished/binary-distance-ten/metadata.json",
-          "sha256": "79121ec32fd0c3be0b7d3bd78b75045182a452f5029ce4577d751ef5d7d4218c",
+          "sha256": "f0982a27054734efd7722458fa953b8c2e94a46519da1ee51ab0e37114022b2c",
           "role": "documentation",
           "claims": [
-            "COMB-BINARY-22-UPPER",
+            "COMB-BINARY-22-EIGHTY",
             "COMB-BINARY-23-UPPER"
           ],
           "dependencies": [],
@@ -1469437,61 +1469492,66 @@
         },
         {
           "path": "../unpublished/binary-distance-ten/incidence.cpp",
-          "sha256": "1d631e7f1b6348d0f8290caf1aaa47d0753277044c48b45390485ce41a0f7554",
+          "sha256": "b994650d4468e2754f2aca57902c490984a571fe87426cf33d2ae2932db649fc",
           "role": "evidence",
           "claims": [
-            "COMB-BINARY-22-UPPER",
-            "SRC-COMB-BINARY-22-LOCAL"
+            "COMB-BINARY-22-EIGHTY",
+            "SRC-COMB-BINARY-TRIANGLES"
           ],
           "dependencies": [],
           "gaps": [],
-          "explanation": "Single-vertex reduction and complete clique tests in six incidence graphs.",
+          "explanation": "Static pair orbits, fifteen incidence types and the weighted tight-set calculation.",
           "statements": []
         },
         {
           "path": "../unpublished/binary-distance-ten/arithmetic.py",
-          "sha256": "8c96eb6aec9aab51c4dbd1bcf5df098f49ec81c4c6c59e1c9d14fb295b5cdc95",
+          "sha256": "4c194ea6207a062ab38e550ee638499879f4704fd187a11b6183faf6967d0dc2",
           "role": "evidence",
           "claims": [
-            "COMB-BINARY-22-UPPER",
+            "COMB-BINARY-22-EIGHTY",
             "COMB-BINARY-23-UPPER",
-            "SRC-COMB-BINARY-22-PROFILES",
+            "SRC-COMB-BINARY-ENERGIES",
             "SRC-COMB-BINARY-23-REDUCTION"
           ],
           "dependencies": [],
           "gaps": [],
-          "explanation": "Rational row tests, sign expansions, cell residues and case budgets.",
+          "explanation": "Triangle allocations, six rational comparisons, sign expansions, cell residues and case budgets.",
           "statements": []
         },
         {
           "path": "../unpublished/hypercube-general-position/main.tex",
-          "sha256": "974efe8d07cfeedd4c0f6a1c30656bea7ff19474ef94c0b7aea1021baeb68c57",
+          "sha256": "a54ef9818f00c167d4a7bed169a12630d3f000c7e67870cc0919e16a080bbea1",
           "role": "manuscript",
           "claims": [
+            "COMB-CUBE-BENT",
             "COMB-CUBE-RATE"
           ],
           "dependencies": [
             "COMB-CUBE-DELETION",
             "COMB-CUBE-PROFILE-FORMULA",
-            "SRC-COMB-CUBE-PROFILES"
+            "SRC-COMB-CUBE-PROFILES",
+            "COMB-CUBE-COMPOSITIONS",
+            "COMB-CUBE-SHORT-SIDES",
+            "SRC-COMB-CUBE-BENT-ENUMERATION",
+            "SRC-COMB-CUBE-BENT-RATIO"
           ],
           "gaps": [],
-          "explanation": "The lower limit of the binary hypercube general position exponent exceeds 0.20901816672. The two layers of weights 7 and 12 in length 20 separately beat (3/50) log2 11.",
+          "explanation": "The lower limit of the binary hypercube general position exponent exceeds 0.21367980292 with a shortened 63-bit block. A 47-bit block gives 0.20901816672. The two layers of weights 7 and 12 in length 20 separately beat (3/50) log2 11.",
           "statements": [
             {
               "locator": "main",
               "kind": "theorem",
-              "line": 61,
+              "line": 62,
               "title": "main",
               "nodes": [
-                "COMB-CUBE-RATE"
+                "COMB-CUBE-BENT"
               ],
               "mapping_kind": "exact-statement"
             },
             {
               "locator": "delete",
               "kind": "lemma",
-              "line": 87,
+              "line": 90,
               "title": "delete",
               "nodes": [
                 "COMB-CUBE-DELETION"
@@ -1469501,7 +1469561,7 @@
             {
               "locator": "small",
               "kind": "proposition",
-              "line": 125,
+              "line": 128,
               "title": "small",
               "nodes": [
                 "COMB-CUBE-RATE"
@@ -1469511,7 +1469571,7 @@
             {
               "locator": "weight",
               "kind": "lemma",
-              "line": 176,
+              "line": 179,
               "title": "weight",
               "nodes": [
                 "COMB-CUBE-DELETION"
@@ -1469521,11 +1469581,53 @@
             {
               "locator": "count",
               "kind": "proposition",
-              "line": 215,
+              "line": 218,
               "title": "count",
               "nodes": [
                 "COMB-CUBE-RATE",
                 "SRC-COMB-CUBE-PROFILES"
+              ],
+              "mapping_kind": "proof-step"
+            },
+            {
+              "locator": "fortyseven",
+              "kind": "proposition",
+              "line": 293,
+              "title": "fortyseven",
+              "nodes": [
+                "COMB-CUBE-RATE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "composition",
+              "kind": "lemma",
+              "line": 328,
+              "title": "composition",
+              "nodes": [
+                "COMB-CUBE-COMPOSITIONS"
+              ],
+              "mapping_kind": "proof-step"
+            },
+            {
+              "locator": "bent",
+              "kind": "proposition",
+              "line": 388,
+              "title": "bent",
+              "nodes": [
+                "COMB-CUBE-SHORT-SIDES",
+                "SRC-COMB-CUBE-BENT-ENUMERATION"
+              ],
+              "mapping_kind": "proof-step"
+            },
+            {
+              "locator": "ceiling",
+              "kind": "proposition",
+              "line": 551,
+              "title": "ceiling",
+              "nodes": [
+                "COMB-CUBE-BENT",
+                "SRC-COMB-CUBE-BENT-RATIO"
               ],
               "mapping_kind": "proof-step"
             }
@@ -1469533,15 +1469635,20 @@
         },
         {
           "path": "../unpublished/hypercube-general-position/hypercube-general-position.pdf",
-          "sha256": "098137433045382cfa758b80ca1e995a20ddf8ab6e1402da8b310e462bdb9fab",
+          "sha256": "11e80ccceeaa83aef0330c41765a24f8fb319f7f562d3c47a04a4a2bca48cb23",
           "role": "manuscript",
           "claims": [
+            "COMB-CUBE-BENT",
             "COMB-CUBE-RATE"
           ],
           "dependencies": [
             "COMB-CUBE-DELETION",
             "COMB-CUBE-PROFILE-FORMULA",
-            "SRC-COMB-CUBE-PROFILES"
+            "SRC-COMB-CUBE-PROFILES",
+            "COMB-CUBE-COMPOSITIONS",
+            "COMB-CUBE-SHORT-SIDES",
+            "SRC-COMB-CUBE-BENT-ENUMERATION",
+            "SRC-COMB-CUBE-BENT-RATIO"
           ],
           "gaps": [],
           "explanation": "Review edition of An improved exponential lower bound for general position sets in the hypercube.",
@@ -1469549,9 +1469656,10 @@
         },
         {
           "path": "../unpublished/hypercube-general-position/README.md",
-          "sha256": "172f340a383d6bf963b1ae227d9969af4296cb7487af3bf9fcacb3baebe13393",
+          "sha256": "250e04aef41849951c842446a3f5bc786e205ab3b644784ca6d236e0c471de93",
           "role": "documentation",
           "claims": [
+            "COMB-CUBE-BENT",
             "COMB-CUBE-RATE"
           ],
           "dependencies": [],
@@ -1469561,9 +1469669,10 @@
         },
         {
           "path": "../unpublished/hypercube-general-position/metadata.json",
-          "sha256": "f406715399ccfbe294b568f5702ba5bc6f64973456d903c8c28466bb42e64ac9",
+          "sha256": "5aa5c99d473e3ba53d3521c08aa361d9278736f55ab0a17e11138f8184e0f823",
           "role": "documentation",
           "claims": [
+            "COMB-CUBE-BENT",
             "COMB-CUBE-RATE"
           ],
           "dependencies": [],
@@ -1469573,15 +1469682,17 @@
         },
         {
           "path": "../unpublished/hypercube-general-position/intervals.py",
-          "sha256": "e497f2fcccca339359774162e7cf2ccc066ba52d9801ea37360404d05466d68d",
+          "sha256": "c05e46f28841a484cb0e5908f3a1b98a9422f9acd880b61789efad0620c09fcf",
           "role": "evidence",
           "claims": [
             "COMB-CUBE-RATE",
-            "SRC-COMB-CUBE-PROFILES"
+            "SRC-COMB-CUBE-PROFILES",
+            "COMB-CUBE-BENT",
+            "SRC-COMB-CUBE-BENT-RATIO"
           ],
           "dependencies": [],
           "gaps": [],
-          "explanation": "Direct shortened profile count, six-term polynomial and exact rate comparisons.",
+          "explanation": "Layer and shortened profile sums, tensor checks, exact logarithm bounds and sextic interpolation.",
           "statements": []
         },
         {
@@ -1469624,6 +1469735,20 @@
           "statements": [],
           "role": "evidence",
           "explanation": "Generate the residual catalogues, verify masses and test both maps. Exhaust common-block lifts for the marked edge cases specified in the theorem."
+        },
+        {
+          "path": "../unpublished/hypercube-general-position/bent.cpp",
+          "sha256": "196c476ca11168addc95cde33227620d1661b86e240fa5f5326e54f55b3c7db1",
+          "role": "evidence",
+          "claims": [
+            "COMB-CUBE-BENT",
+            "COMB-CUBE-SHORT-SIDES",
+            "SRC-COMB-CUBE-BENT-ENUMERATION"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Walsh half spectra from polynomial coefficients, derivative kernels, symmetry and cyclically weighted counts.",
+          "statements": []
         }
       ]
     },
@@ -1487363,13 +1487488,55 @@
         {
           "entrypoint": "../unpublished/hypercube-general-position/main.tex",
           "source_path": "../unpublished/hypercube-general-position/main.tex",
-          "locator": "proof of main; reference delete at line 292",
+          "locator": "proof of main; reference composition at line 532",
+          "conclusion": "COMB-CUBE-BENT",
+          "conclusion_path": "../unpublished/hypercube-general-position/main.tex",
+          "dependency": "COMB-CUBE-COMPOSITIONS",
+          "dependency_path": "../unpublished/hypercube-general-position/main.tex",
+          "reference": "composition",
+          "proof_locator": "proof of main beginning at ../unpublished/hypercube-general-position/main.tex:531",
+          "routes": [
+            "RULE-COMB-CUBE-BENT"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/hypercube-general-position/main.tex",
+          "source_path": "../unpublished/hypercube-general-position/main.tex",
+          "locator": "proof of main; reference bent at line 532",
+          "conclusion": "COMB-CUBE-BENT",
+          "conclusion_path": "../unpublished/hypercube-general-position/main.tex",
+          "dependency": "COMB-CUBE-SHORT-SIDES",
+          "dependency_path": "../unpublished/hypercube-general-position/main.tex",
+          "reference": "bent",
+          "proof_locator": "proof of main beginning at ../unpublished/hypercube-general-position/main.tex:531",
+          "routes": [
+            "RULE-COMB-CUBE-BENT"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/hypercube-general-position/main.tex",
+          "source_path": "../unpublished/hypercube-general-position/main.tex",
+          "locator": "proof of composition; reference delete at line 352",
+          "conclusion": "COMB-CUBE-COMPOSITIONS",
+          "conclusion_path": "../unpublished/hypercube-general-position/main.tex",
+          "dependency": "COMB-CUBE-DELETION",
+          "dependency_path": "../unpublished/hypercube-general-position/main.tex",
+          "reference": "delete",
+          "proof_locator": "proof of composition beginning at ../unpublished/hypercube-general-position/main.tex:341",
+          "routes": [
+            "RULE-COMB-CUBE-COMPOSITIONS"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/hypercube-general-position/main.tex",
+          "source_path": "../unpublished/hypercube-general-position/main.tex",
+          "locator": "proof of fortyseven; reference delete at line 302",
           "conclusion": "COMB-CUBE-RATE",
           "conclusion_path": "../unpublished/hypercube-general-position/main.tex",
           "dependency": "COMB-CUBE-DELETION",
           "dependency_path": "../unpublished/hypercube-general-position/main.tex",
           "reference": "delete",
-          "proof_locator": "proof of main beginning at ../unpublished/hypercube-general-position/main.tex:290",
+          "proof_locator": "proof of fortyseven beginning at ../unpublished/hypercube-general-position/main.tex:300",
           "routes": [
             "RULE-COMB-CUBE-RATE"
           ]
@@ -1487377,13 +1487544,13 @@
         {
           "entrypoint": "../unpublished/hypercube-general-position/main.tex",
           "source_path": "../unpublished/hypercube-general-position/main.tex",
-          "locator": "proof of main; reference weight at line 299",
+          "locator": "proof of fortyseven; reference weight at line 309",
           "conclusion": "COMB-CUBE-RATE",
           "conclusion_path": "../unpublished/hypercube-general-position/main.tex",
           "dependency": "COMB-CUBE-DELETION",
           "dependency_path": "../unpublished/hypercube-general-position/main.tex",
           "reference": "weight",
-          "proof_locator": "proof of main beginning at ../unpublished/hypercube-general-position/main.tex:290",
+          "proof_locator": "proof of fortyseven beginning at ../unpublished/hypercube-general-position/main.tex:300",
           "routes": [
             "RULE-COMB-CUBE-RATE"
           ]
@@ -1487391,13 +1487558,13 @@
         {
           "entrypoint": "../unpublished/hypercube-general-position/main.tex",
           "source_path": "../unpublished/hypercube-general-position/main.tex",
-          "locator": "proof of small; reference delete at line 160",
+          "locator": "proof of small; reference delete at line 163",
           "conclusion": "COMB-CUBE-RATE",
           "conclusion_path": "../unpublished/hypercube-general-position/main.tex",
           "dependency": "COMB-CUBE-DELETION",
           "dependency_path": "../unpublished/hypercube-general-position/main.tex",
           "reference": "delete",
-          "proof_locator": "proof of small beginning at ../unpublished/hypercube-general-position/main.tex:132",
+          "proof_locator": "proof of small beginning at ../unpublished/hypercube-general-position/main.tex:135",
           "routes": [
             "RULE-COMB-CUBE-RATE"
           ]

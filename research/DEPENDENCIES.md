@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 25258 claim/source nodes, 19850 implication rules and 157 documented equivalence components. conditional: 312; falsified: 55; open: 1056; proved: 23835.
+The graph contains 25258 claim/source nodes, 19851 implication rules and 157 documented equivalence components. conditional: 312; falsified: 55; open: 1056; proved: 23835.
 
 The complete endpoint inventory contains 1270 records. Curated topic obligation lists omit 162 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -15547,10 +15547,10 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 | [COMB-KERNEL-GRAPH](combinatorics/KERNEL_DISTANCE.md) | proved | partial | none in declared routes |
 | [COMB-FIVE-22](combinatorics/FIVE_FACTOR_CODES.md) | proved | partial | none in declared routes |
 | [COMB-FIVE-23](combinatorics/FIVE_FACTOR_CODES.md) | proved | complete | none in declared routes |
-| [COMB-BINARY-22-UPPER](../unpublished/binary-distance-ten/main.tex) | proved | complete | none in declared routes |
+| [COMB-BINARY-22-UPPER](combinatorics/BINARY_22_UPPER.md) | proved | complete | none in declared routes |
 | [COMB-BINARY-23-UPPER](../unpublished/binary-distance-ten/main.tex) | proved | complete | none in declared routes |
 | [COMB-BINARY-23-PROFILE](combinatorics/BINARY_23_UPPER.md) | proved | complete | none in declared routes |
-| [COMB-BINARY-22-EIGHTY](combinatorics/BINARY_MOMENTS.md) | proved | complete | none in declared routes |
+| [COMB-BINARY-22-EIGHTY](../unpublished/binary-distance-ten/main.tex) | proved | complete | none in declared routes |
 | [COMB-BINARY-ODD-MOMENTS](combinatorics/BINARY_MOMENTS.md) | proved | complete | none in declared routes |
 | [COMB-SEVEN-EXTENSION](combinatorics/SEVEN_BIT_CODES.md) | proved | partial | none in declared routes |
 | [COMB-SEVEN-COST](combinatorics/SEVEN_BIT_CODES.md) | proved | partial | none in declared routes |
@@ -15759,37 +15759,37 @@ flowchart LR
   class n10 proved
   n11["COMB-CHOICE-TRANSFER<br/>proved"]
   class n11 proved
-  n12["COMB-CUBE-BENT<br/>proved"]
+  n12["COMB-CUBE-COSETS<br/>proved"]
   class n12 proved
-  n13["COMB-CUBE-COSETS<br/>proved"]
+  n13["COMB-CUBE-QUADRATIC<br/>proved"]
   class n13 proved
-  n14["COMB-CUBE-QUADRATIC<br/>proved"]
+  n14["COMB-CUBE-RATE<br/>proved"]
   class n14 proved
-  n15["COMB-CUBE-RATE<br/>proved"]
+  n15["COMB-CUBE-FINITE<br/>proved"]
   class n15 proved
-  n16["COMB-CUBE-FINITE<br/>proved"]
+  n16["COMB-CDC-AFFINE<br/>proved"]
   class n16 proved
-  n17["COMB-CDC-AFFINE<br/>proved"]
+  n17["COMB-CDC-PENROSE<br/>proved"]
   class n17 proved
-  n18["COMB-CDC-PENROSE<br/>proved"]
+  n18["COMB-DYADIC-PACKING<br/>proved"]
   class n18 proved
-  n19["COMB-DYADIC-PACKING<br/>proved"]
+  n19["COMB-FIVE-23<br/>proved"]
   class n19 proved
-  n20["COMB-FIVE-23<br/>proved"]
+  n20["COMB-AFFINE-SLICES<br/>proved"]
   class n20 proved
-  n21["COMB-AFFINE-SLICES<br/>proved"]
+  n21["COMB-DYADIC-SWITCHES<br/>proved"]
   class n21 proved
-  n22["COMB-DYADIC-SWITCHES<br/>proved"]
+  n22["COMB-BINARY-TWO-WISE-DAVENPORT<br/>proved"]
   class n22 proved
-  n23["COMB-BINARY-TWO-WISE-DAVENPORT<br/>proved"]
+  n23["COMB-BINARY-ELEVEN-LOWER<br/>proved"]
   class n23 proved
-  n24["COMB-BINARY-ELEVEN-LOWER<br/>proved"]
+  n24["COMB-BINARY-MARKED-WEIGHTS<br/>proved"]
   class n24 proved
-  n25["COMB-BINARY-MARKED-WEIGHTS<br/>proved"]
+  n25["COMB-BINARY-MARKER-TABLE<br/>proved"]
   class n25 proved
-  n26["COMB-BINARY-MARKER-TABLE<br/>proved"]
+  n26["COMB-BINARY-ELEVEN-COLUMNS<br/>proved"]
   class n26 proved
-  n27["COMB-BINARY-ELEVEN-COLUMNS<br/>proved"]
+  n27["COMB-CUBE-BENT<br/>proved"]
   class n27 proved
   n28["COMB-CDC-LIFT<br/>proved"]
   class n28 proved
@@ -15916,12 +15916,12 @@ flowchart LR
   r5 --> n4
   r6{"AND<br/>RULE-COMB-AFFINE-DIRECTIONS<br/>proved"}
   class r6 proved
-  n21 --> r6
   n20 --> r6
+  n19 --> r6
   r6 --> n29
   r7{"AND<br/>RULE-COMB-AFFINE-SLICES<br/>+1 pinned source<br/>proved"}
   class r7 proved
-  r7 --> n21
+  r7 --> n20
   r8{"AND<br/>RULE-COMB-BF-COUNTS<br/>proved"}
   class r8 proved
   n53 --> r8
@@ -15937,7 +15937,7 @@ flowchart LR
   r10{"AND<br/>RULE-COMB-BF-SPLIT<br/>proved"}
   class r10 proved
   n64 --> r10
-  n17 --> r10
+  n16 --> r10
   r10 --> n70
   r11{"AND<br/>RULE-COMB-BF-TRANSFER<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r11 proved
@@ -15968,13 +15968,13 @@ flowchart LR
   r18{"AND<br/>RULE-COMB-BINARY-ELEVEN-<br/>COLUMNS<br/>+1 omitted proof premise<br/>proved"}
   class r18 proved
   n3 --> r18
-  r18 --> n27
+  r18 --> n26
   r19{"AND<br/>RULE-COMB-BINARY-ELEVEN-CYCLIC<br/>+1 omitted proof premise<br/>proved"}
   class r19 proved
   r19 --> n2
   r20{"AND<br/>RULE-COMB-BINARY-ELEVEN-EDGES<br/>proved"}
   class r20 proved
-  n24 --> r20
+  n23 --> r20
   n37 --> r20
   n44 --> r20
   r20 --> n49
@@ -15985,17 +15985,17 @@ flowchart LR
   r22{"AND<br/>RULE-COMB-BINARY-ELEVEN-LOWER<br/>proved"}
   class r22 proved
   n1 --> r22
-  r22 --> n24
+  r22 --> n23
   r23{"AND<br/>RULE-COMB-BINARY-ELEVEN-ODD<br/>+1 omitted proof premise<br/>proved"}
   class r23 proved
-  n24 --> r23
+  n23 --> r23
   r23 --> n36
   r24{"AND<br/>RULE-COMB-BINARY-ELEVEN-REPAIR<br/>+1 omitted proof premise<br/>proved"}
   class r24 proved
   r24 --> n3
   r25{"AND<br/>RULE-COMB-BINARY-ELEVEN-<br/>RESIDUALS<br/>proved"}
   class r25 proved
-  n24 --> r25
+  n23 --> r25
   r25 --> n37
   r26{"AND<br/>RULE-COMB-BINARY-ELEVEN-RIGID<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r26 proved
@@ -16004,17 +16004,17 @@ flowchart LR
   r27{"AND<br/>RULE-COMB-BINARY-MARKED-<br/>WEIGHTS<br/>proved"}
   class r27 proved
   n1 --> r27
-  r27 --> n25
+  r27 --> n24
   r28{"AND<br/>RULE-COMB-BINARY-MARKER-TABLE<br/>proved"}
   class r28 proved
   n1 --> r28
-  r28 --> n26
+  r28 --> n25
   r29{"AND<br/>RULE-COMB-BINARY-MINIMAL-TEN<br/>+1 omitted proof premise<br/>proved"}
   class r29 proved
   r29 --> n38
   r30{"AND<br/>RULE-COMB-BINARY-TEN-WEIGHTS<br/>proved"}
   class r30 proved
-  n25 --> r30
+  n24 --> r30
   r30 --> n38
   r31{"AND<br/>RULE-COMB-BINARY-ODD-MOMENTS<br/>+1 pinned source<br/>proved"}
   class r31 proved
@@ -16025,7 +16025,7 @@ flowchart LR
   r33{"AND<br/>RULE-COMB-BINARY-TWO-WISE-<br/>DAVENPORT<br/>proved"}
   class r33 proved
   n0 --> r33
-  r33 --> n23
+  r33 --> n22
   r34{"AND<br/>RULE-COMB-CDC-431<br/>+4 pinned sources<br/>proved"}
   class r34 proved
   n56 --> r34
@@ -16035,28 +16035,28 @@ flowchart LR
   r34 --> n65
   r35{"AND<br/>RULE-COMB-CDC-AFFINE<br/>+1 pinned source<br/>proved"}
   class r35 proved
-  r35 --> n17
+  r35 --> n16
   r36{"AND<br/>RULE-COMB-CDC-INVERSE<br/>proved"}
   class r36 proved
   n58 --> r36
   n56 --> r36
-  n17 --> r36
+  n16 --> r36
   r36 --> n61
   r37{"AND<br/>RULE-COMB-CDC-LIFT<br/>+1 pinned source<br/>proved"}
   class r37 proved
-  n17 --> r37
+  n16 --> r37
   r37 --> n28
   r38{"AND<br/>RULE-COMB-CDC-PENROSE<br/>+1 pinned source<br/>proved"}
   class r38 proved
-  r38 --> n18
+  r38 --> n17
   r39{"AND<br/>RULE-COMB-CDC-PRIMARY<br/>+3 omitted proof premises<br/>proved"}
   class r39 proved
   n56 --> r39
   r39 --> n58
   r40{"AND<br/>RULE-COMB-CDC-SELMER<br/>+2 omitted proof premises<br/>proved"}
   class r40 proved
-  n18 --> r40
   n17 --> r40
+  n16 --> r40
   n53 --> r40
   r40 --> n56
   r41{"AND<br/>RULE-COMB-CHOICE-SPOKES<br/>+2 pinned sources<br/>proved"}
@@ -16069,7 +16069,7 @@ flowchart LR
   class r43 conditional
   n58 --> r43
   n61 --> r43
-  n18 --> r43
+  n17 --> r43
   n64 --> r43
   n57 --> r43
   r43 --> n71
@@ -16077,7 +16077,7 @@ flowchart LR
   class r44 conditional
   n58 --> r44
   n61 --> r44
-  n18 --> r44
+  n17 --> r44
   n64 --> r44
   n57 --> r44
   r44 --> n71
@@ -16161,19 +16161,19 @@ flowchart LR
   r62 --> n68
   r63{"AND<br/>RULE-COMB-CUBE-BENT<br/>+2 pinned sources<br/>+2 omitted proof premises<br/>proved"}
   class r63 proved
-  r63 --> n12
+  r63 --> n27
   r64{"AND<br/>RULE-COMB-CUBE-COSETS<br/>+1 pinned source<br/>proved"}
   class r64 proved
-  r64 --> n13
+  r64 --> n12
   r65{"AND<br/>RULE-COMB-CUBE-FINITE<br/>+1 pinned source<br/>proved"}
   class r65 proved
-  r65 --> n16
+  r65 --> n15
   r66{"AND<br/>RULE-COMB-CUBE-QUADRATIC<br/>+3 pinned sources<br/>proved"}
   class r66 proved
-  r66 --> n14
+  r66 --> n13
   r67{"AND<br/>RULE-COMB-CUBE-RATE<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r67 proved
-  r67 --> n15
+  r67 --> n14
   r68{"AND<br/>RULE-COMB-CUTS-CHROMATIC<br/>proved"}
   class r68 proved
   n53 --> r68
@@ -16202,28 +16202,28 @@ flowchart LR
   r73 --> n73
   r74{"AND<br/>RULE-COMB-DYADIC-PACKING<br/>+1 pinned source<br/>proved"}
   class r74 proved
-  r74 --> n19
+  r74 --> n18
   r75{"AND<br/>RULE-COMB-DYADIC-ROWS<br/>+2 omitted proof premises<br/>proved"}
   class r75 proved
-  n19 --> r75
+  n18 --> r75
   r75 --> n74
   r76{"AND<br/>RULE-COMB-DYADIC-SWITCHES<br/>+2 pinned sources<br/>proved"}
   class r76 proved
-  r76 --> n22
+  r76 --> n21
   r77{"AND<br/>RULE-COMB-DYADIC-TUBES<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
   class r77 proved
   n74 --> r77
   r77 --> n76
   r78{"AND<br/>RULE-COMB-DYADIC-ZERO<br/>+3 omitted proof premises<br/>proved"}
   class r78 proved
-  n22 --> r78
+  n21 --> r78
   r78 --> n77
   r79{"AND<br/>RULE-COMB-FIVE-22<br/>+1 omitted proof premise<br/>proved"}
   class r79 proved
   r79 --> n46
   r80{"AND<br/>RULE-COMB-FIVE-23<br/>+1 pinned source<br/>proved"}
   class r80 proved
-  r80 --> n20
+  r80 --> n19
   r81{"AND<br/>RULE-COMB-FIVE-ASYMPTOTIC<br/>+3 omitted proof premises<br/>proved"}
   class r81 proved
   r81 --> n50

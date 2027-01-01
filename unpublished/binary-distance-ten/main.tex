@@ -21,14 +21,15 @@ of lengths 22 and 23}
 \keywords{Binary code, Hamming distance, distance distribution, character sum}
 \begin{document}
 \begin{abstract}
-We prove $A(22,10)\le81$ and $A(23,10)\le149$ for arbitrary binary
-codes. At length 22 we bound a third spectral moment from below by
-counting triangles of codewords. An exhaustive calculation with
-six incidence patterns supplies the local inequalities. At length 23
-a cubic polynomial and column parity force all but at most 26 pairs to have distances in
-$\{10,14,16\}$. Keeping the signs of individual character sums
-then gives incompatible congruences on the rows incident only to
-such pairs.
+We prove $A(22,10)\le80$ and $A(23,10)\le149$ for arbitrary binary
+codes. At length 22 we give a lower bound for a third spectral moment
+by counting triangles of codewords. An exhaustive calculation with
+fifteen incidence patterns supplies the local inequalities. The
+odd size of the putative code forces an additional contribution from
+the column sums. At length 23 a cubic polynomial and column parity
+force all but at most 26 pairs to have distances in $\{10,14,16\}$.
+Keeping the signs of individual character sums then gives incompatible
+congruences on the rows incident only to such pairs.
 \end{abstract}
 \maketitle
 
@@ -41,7 +42,7 @@ or automorphisms.
 
 \begin{theorem}\label{main}
 \[
-      A(21,9)=A(22,10)\le81,\qquad
+      A(21,9)=A(22,10)\le80,\qquad
       A(22,9)=A(23,10)\le149 .
 \]
 \end{theorem}
@@ -52,11 +53,11 @@ quadruples. Luo et al.\ \cite[Appendix F.2, p.~44]{Luo} reported 82
 on 5 November 2026. A second report of 82 by the Shoal team
 \cite{Shoal} on 17 November describes distant neighbours and
 a comparison of second and third moments. We use that general
-strategy. Our exclusion of 82 words uses a weighted count of
-triangles, including those forced when a local intersection
-condition fails. At length 23 the bound 150 appears already in
-the 1976 table of Best et al.\ \cite[Table~1]{Best76} and is
-also listed in \cite[Table~1]{GMS} and \cite{Brouwer}.
+strategy. Our bound improves both reports by two. We count
+several types of triangles and exploit the parity of the column
+sums. At length 23 the bound 150 appears
+already in the 1976 table of Best et al.\ \cite[Table~1]{Best76}
+and is also listed in \cite[Table~1]{GMS} and \cite{Brouwer}.
 
 Both arguments recover information lost on averaging over pairs.
 For example, a pair at distance 12 in the first argument is especially
@@ -74,256 +75,329 @@ appending a parity bit to a distance-nine code gives even weights
 and minimum distance at least ten. These operations prove both
 equalities and allow us to puncture and extend any putative example.
 By taking a subset first it suffices to exclude even codes of
-sizes exactly 82 and 150. The proofs use no earlier numerical upper
+sizes exactly 81 and 150. The proofs use no earlier numerical upper
 bound. Throughout we represent a bit $u$ by $(-1)^u$.
 
 \section{Length 22. Bounding the third moment}\label{length22}
 
-Let $H$ have the 82 sign vectors $x_i$ as rows. Put
+Let $H$ have the 81 sign vectors $x_i$ as rows. Put
 \[
- G=HH^T,\quad D=H^TH-82I,\quad E=\tr D^2,\quad
- P=HDH^T=G^2-82G .
+ G=HH^T,\quad D=H^TH-81I,\quad E=\tr D^2,\quad
+ P=HDH^T=G^2-81G .
 \]
-The column Gram matrix has diagonal 82. The number $E$ measures
-the total squared off-diagonal correlation. Two columns having
-numbers of minus signs of the same parity have inner product
-$2\bmod 4$. There are at least $2\binom{11}2=110$ unordered pairs
-of this kind, so $E\ge880$.
-
-For $i\ne j$ put $e_{ij}=(d(x_i,x_j)-10)/2$, and put $e_{ii}=0$.
-Write $B=(e_{ij})$ and
+Here $D$ has zero diagonal. Each off-diagonal entry is odd, so
+$E\ge22\cdot21=462$. For $i\ne j$ put
+$e_{ij}=(d(x_i,x_j)-10)/2$ and set $e_{ii}=0$. Write $B=(e_{ij})$ and
 \[
- r_i=46-\sum_j e_{ij},\qquad
- z_i=16\sum_j e_{ij}(e_{ij}-1)-996 .
+ r_i=91/2-\sum_j e_{ij},\qquad
+ z_i=16\sum_j e_{ij}(e_{ij}-1)-978 .
 \]
-With $J$ the all-ones matrix, $G=20I+2J-4B$ has row sums $4r_i$. Squaring gives
+With $J$ the all-ones matrix, $G=20I+2J-4B$ has row sums $4r_i$.
+Squaring gives
 \begin{equation}\label{P}
  P_{ii}=z_i,\quad
- P_{ij}=-492+168e_{ij}+8(r_i+r_j)+16(B^2)_{ij}\quad(i\ne j).
+ P_{ij}=41(4e_{ij}-2)-404+8(r_i+r_j)+16(B^2)_{ij}\quad(i\ne j).
 \end{equation}
 Indeed the diagonal of $G^2$ is
-$22^2+4\cdot81+16\sum_j e_{ij}(e_{ij}-1)$, and the cross terms
-between $J$ and $B$ give $-8(92-r_i-r_j)$.
+$22^2+4\cdot80+16\sum_j e_{ij}(e_{ij}-1)$, and the cross terms
+between $J$ and $B$ give $-8(91-r_i-r_j)$.
 Since $\tr D=0$, we have $\sum z_i=\tr P=E$.
 
-The eigenvalues of $D$ have magnitude at most $\sqrt E$, so the
-eigenvalues of $G$ belong to $[0,82+\sqrt E]$. Testing $G$ and
-$G^2$ on $\one$ and then taking the trace of $D^2H^TH$ gives
+Write $U=81+\sqrt E$. All eigenvalues of $D$ have magnitude at most
+$\sqrt E$, so the eigenvalues of $G$ belong to $[0,U]$.
+Each column sum is odd. Taking the sum of their squares, testing
+$G^2\preceq UG$ on the all-ones vector and taking a trace give
 \begin{align}
- &\sum_i r_i\ge0,\qquad
-       4\sum_i r_i^2\le(82+\sqrt E)\sum_i r_i, \label{rowsum}\\
- &\sum_i\norm{x_iD}^2=82E+\tr D^3\le(82+\sqrt E)E . \label{third}
+ 4\sum_i r_i&=\norm{H^T\one}^2\ge22,\qquad
+       4\sum_i r_i^2\le U\sum_i r_i, \label{rowsum}\\
+ \sum_i\norm{x_iD}^2&=81E+\tr D^3\le UE . \label{third}
 \end{align}
-We will test $x_iD$ against a weighted sum of other rows. The term
-$B^2$ in \eqref{P} explains why information on triangles will help.
+Our lower bound for the last sum will use the common neighbours
+counted with multiplicities by $B^2$.
 
 \subsection{Agreement sets}
-Fix a row. Write $t,a,b$ for its numbers of neighbours at distances
-$12,14,16$, respectively. Represent a neighbour by the set of
-coordinates where it agrees with the row. Distances between neighbours
-are symmetric difference sizes. At most one neighbour is at distance
-at least 18, since two sets of size at most four cannot be ten apart.
-Write $g$ for its value of $e_{ij}$ or zero if it is absent. Thus
-\begin{equation}\label{rz}
-  r=46-t-2a-3b-g,\qquad z=16(2a+6b+g(g-1))-996 .
-\end{equation}
-
-The $b$ six-sets meet pairwise in at most one point. Eight six-sets
-would give 48 incidences on 22 points. Balancing point degrees gives
-at least $18\binom22+4\binom32=30$ shared points counted with pair
-multiplicity, exceeding $\binom82$. Hence $b\le7$. For $g=4$
-the six-sets avoid a four-set, so $b\le4$ since five would occupy
-at least $30-\binom52=20$ points. For $g\ge5$ we have $b=0$,
-and for $g=6$ also $a=0$. Consequently for $g\ne6$,
+Fix a row as centre. Let $t,a,b$ count its neighbours at distances
+$12,14,16$. Represent each neighbour by its set of agreements with
+the centre. Distances are symmetric difference sizes. At most one
+neighbour is at distance at least 18, since two sets of size at most
+four cannot be ten apart. Denote its $e_{ij}$ by $g$ or put $g=0$
+if absent. Then
 \[
-           z+16r=16(3b+g(g-2)-t)-260\le76 .
+ r=91/2-t-2a-3b-g,\qquad z=16(2a+6b+g(g-1))-978.
 \]
-The remaining rows come in complementary pairs, with opposite
-row sums and $z=-516$ at both ends. Summing and applying
-\eqref{rowsum} proves $E\le82\cdot76=6232$.
-
-The $a$ eight-sets meet one another in at most three points and each
-six-set in at most two. For a family $U$ of eight-sets let $j(U)$
-count unordered pairs meeting in exactly two points, hence at distance 12.
-
-\begin{lemma}\label{local}
-With the preceding intersection restrictions on 22 points we have
-the following bounds.
-\begin{enumerate}
-\item For $b=6$ let $U$ consist of the eight-sets meeting every
-six-set in exactly two points. Then $3|U|-j(U)\le30$.
-\item For $b=7$ take all the eight-sets as $U$. Then $a\le9$.
-At $a=8$ one has $j(U)\ge2$, and at $a=9$ one has $j(U)\ge9$.
-\end{enumerate}
-\end{lemma}
-
-\begin{proof}[Proof by finite enumeration]
-Let $n_p$ count the six-sets through point $p$, let $u$ count unused
-points and let $m$ count disjoint pairs of six-sets. Subtracting
-$\sum_{n_p>0}(n_p-1)=6b-22+u$ from
-$\sum_p\binom{n_p}2=\binom b2-m$ gives
+Call the $b$ six-sets blocks. Two blocks meet in at most one point.
+Eight blocks would use 48 incidences on 22 points, giving at least
+$18\binom22+4\binom32=30$ pair intersections by balancing the
+point degrees, more than $\binom82$. Thus $b\le7$. If $g=4$ the
+blocks avoid the four-set and $b\le4$ since five need at least
+$30-\binom52=20$ points. For $g\ge5$ we have $b=0$, and $g=6$
+also forces $a=0$. Consequently, except at complementary pairs,
 \[
- m+u+\sum_{n_p>0}\binom{n_p-1}2=\binom b2-6b+22=1.
+ z+16r=-250+16(3b+g(g-2)-t)\le86 .
 \]
-There are three possibilities for each $b$. There is one unused point,
-one missing pair, or one triple point. In the last case let blocks
-$1,2,3$ share that point, and in the second let $1,2$ miss. Give
-every other intersecting pair its own point unless it already shares
-the triple point. Complete each six-set with private points. This
-determines each pattern up to renaming.
+Both ends of a complementary pair have $z=-498$ and their $r$'s
+cancel. Summing and using \eqref{rowsum} yields $E\le81\cdot86=6966$.
 
-Generate all $\binom{22}8$ possible vertices, retaining the eight-sets
-specified in the lemma. Join vertices whose intersection has size
-at most three and mark an edge for size two. It remains to exclude
-cliques violating the stated bounds on size and marked edges.
+An eight-set meets a block in at most two points, another eight-set
+in at most three and a four-set in at most one. A ten-set meets
+a block in at most three and an eight-set in at most four.
+An intersection smaller than its stated maximum will give us
+information about a triangle.
 
-For six blocks, deleting a vertex of marked degree at least three
-cannot decrease $3|U|-j(U)$. A smallest violation therefore has maximum
-marked degree at most two, a hereditary condition. Then $j(U)\le |U|$,
-so a violation is detected by size 16 at the latest.
-For seven blocks, testing sizes 8, 9 and 10 suffices.
-
-Here are the enumeration details. Label each point by the set of blocks
-containing it. Try every permutation of the $b$ blocks preserving
-the multiset of all 22 labels. Two vertices are equivalent exactly
-when one such permutation sends the multiset of their eight labels
-to the other. Indeed points of each label can then be matched bijectively
-inside and outside the vertices. This gives a point permutation preserving
-the graph and its marks. Order the vertex classes arbitrarily. For each
-class fix one representative as root and allow as partners all its
-neighbours in that class or earlier classes. Any violating clique can
-be moved to a tested one by choosing a vertex from its last class.
-\begin{center}
-\begin{tabular}{clrrr}
+\subsection{Assigning the contributions of a triangle}
+Choose $u\ge0$ and $y\ge2u$. Put $w_{ij}=u,6u,y$ at distances
+$12,16,18$ respectively and zero elsewhere. For each centre define
+$R$ by the following table, using $[v]_+=\max(0,v)$ and zero for
+unlisted cases.
+\[
+\begin{array}{ll@{\qquad}ll}
 \toprule
-$b$ & Exceptional incidence & Vertices & Classes & Recursive calls\\
-\midrule
-6 & Unused point &735&5&$8\,384\,461$\\
-6 & Missing pair &781&14&$8\,576\,928$\\
-6 & Triple point &807&12&$23\,827\,547$\\
-7 & Unused point &465&2&$2\,004\,327$\\
-7 & Missing pair &155&3&$143$\\
-7 & Triple point &591&10&$389\,910$\\
-\bottomrule
-\end{tabular}
-\end{center}
-At each node test the current clique. In the ordered candidate list,
-try each vertex and pass to the later candidates adjacent to it.
-For $b=7$ prune if even all remaining candidates cannot reach size
-eight. For $b=6$ reject additions that would give marked degree
-three at any vertex. A candidate with $p$ marks into the current
-clique adds at most $3-p$ to its score, since future marks can
-only decrease the gain. Prune when adding these upper bounds
-for all candidates still gives at most 30. The coarser bound of
-three per candidate also suffices for pruning. The table gives
-the counts in the accompanying enumeration, which orders classes
-by increasing size, breaking ties by first vertex in lexicographic
-subset order. For this order, sort points by label, encoded as
-$\sum_{i\text{ in label}}2^{i-1}$, and list the classes consecutively
-with vertices sorted within each class. No violation occurs.
-\end{proof}
-
-\subsection{Charging triangles to their sides}
-At each row define
-\[
- R=\begin{cases}
-       \max(0,3a-30)& b=6,\\
-       2 &(b,a)=(7,8),\\
-       9 &(b,a)=(7,9),\\
-       0 &\text{otherwise}.
-    \end{cases}
-\]
-For $v=8$ or 9 let $w_{ij}=w_{ji}$ have zero diagonal and the
-following values off the diagonal.
-\[
-\begin{array}{c|rrrrrrr}
- d &10&12&14&16&18&20&22\\ \hline
- w &0&v/8&0&v&22&18&0
+\text{Condition}&R&\text{Condition}&R\\ \midrule
+b=4,\ g=4 &[a-9]_+&b=7,\ a\le6 &[3t/2-15]_+\\
+b=5 &[a-13]_+&b=7,\ a=7 &[3t/2-6]_+\\
+b=6 &[4a-41]_+&b=7,\ a=8 &\max(2,3t/2-3/2)\\
+&&b=7,\ a=9 &\max(9,3t/2+6)\\\bottomrule
 \end{array}
 \]
 
 \begin{lemma}\label{charge}
-One has $\displaystyle\sum_{i,j}w_{ij}(B^2)_{ij}\ge v\sum_i R_i$.
+One has $a\le9$ when $b=7$, and
+$\displaystyle\sum_{i,j}w_{ij}(B^2)_{ij}\ge8u\sum_i R_i$.
 \end{lemma}
-\begin{proof}
-Expand the left side over ordered triples of distinct rows. For a
-triangle with sides $14,14,12$, the two orientations of the short
-side give $2(v/8)\cdot2\cdot2=v$. Its opposite vertex is unique.
-This pays for every pair counted by $j(U)$ at every centre.
 
-For $b=6$, each omitted eight-set meets some six-set in zero or
-one point. Choose one such six-set for each omission. This gives
-a triangle with sides $14,16,14$ or $14,16,12$. The two orientations
-of its side of length 16 give $8v$ or $4v$, respectively. In the
-first case only the two ends of that side can choose the triangle.
-In the second only the vertex incident to both 14 and 16 can do so.
-At a given vertex the choice identifies the omitted set uniquely.
-Thus each omission earns at least $4v$, from triangles disjoint in
-type from the first count. By Lemma~\ref{local},
-$j(U)+4(a-|U|)\ge3a-30$. For $b=7$ the first count alone suffices.
-All unused terms are nonnegative.
+\begin{proof}
+We allocate the left side among the three vertices of each triangle.
+An entry $c$ in the last column allocates $8uc$ to the vertex
+with the two indicated incident sides.
+\[
+\begin{array}{ccr}
+\toprule
+\text{Incident sides}&\text{Opposite side}&c\\ \midrule
+14,14&12&1\\
+14,16&12\text{ or }14&3\\
+14,18&12&1\\
+12,16&12,14\text{ or }16&3/2\\
+12,14&12&1/2\\\bottomrule
+\end{array}
+\]
+To see that these allocations fit, put $e_p=(p-10)/2$ and let $w_p$
+be the weight at distance $p$. A triangle with sides $p,q,s$ supplies
+$2(w_p e_qe_s+w_q e_pe_s+w_s e_pe_q)$, including both orientations.
+For sides $12,14,16$ this is $36u$, precisely $8u(3+3/2)$.
+For $14,14,16$ it is $48u$, paying 3 units twice.
+The remaining types receiving allocations are
+$12,14,14$, $12,14,18$, $12,12,16$, $12,16,16$ and $12,12,14$.
+Substitution at $y=2u$ gives at least the required $1,1,3,3,1$
+units respectively. Increasing $y$ preserves these inequalities.
+
+At the centre, let $J_8$ count pairs of eight-sets meeting in two
+points. Let $L$ count incidences of an eight-set and a block meeting
+in fewer than two points. The first two lines give $J_8+3L$ units.
+If $g=4$, each eight-set avoiding the four-set gives another unit.
+The finite incidence lemma below supplies the required estimates.
+
+For $b=4,g=4$ or $b=5$, remove every eight-set failing a maximum
+intersection with a block or the four-set, then one endpoint of
+each pair counted by $J_8$ still present. Each deletion is paid for.
+At most 9 or 13 sets remain by Lemma~\ref{local}(i).
+For $b=6$ apply Lemma~\ref{local}(ii) directly.
+
+For $b=7$ call a ten-set tight if it meets each block in three points.
+Each other ten-set earns at least $3/2$ units from the fourth line.
+A tight $T$ earns $p(T)/2$ from the last line, where $p(T)$ counts
+eight-sets meeting $T$ in three points. Thus we have at least
+\[
+ J_8+3L+\frac32 t-\frac12\sum_{T\ {\rm tight}}(3-p(T)).
+\]
+There are at most ten tight sets by Lemma~\ref{local}(iii), giving
+the bound when $a\le6$. For $a=7,8,9$ the sharper inequalities
+there give the stated bounds, retaining also the lower bounds on
+$J_8$. This proves the lemma subject to the following finite check.
+\end{proof}
+
+
+\subsection{The incidence calculation}
+\begin{lemma}\label{local}
+With the preceding notation and distance restrictions on 22 points
+the following assertions hold.
+\begin{enumerate}
+\item[(i)] For $b=4,g=4$ or $b=5$, a family of eight-sets meeting
+every block and any four-set in the maximum number of points, with
+$J_8=0$, has size at most 9 or 13 respectively.
+\item[(ii)] For $b=6$ we have $4a-J_8-3L\le41$.
+\item[(iii)] For $b=7$ we have $a\le9$ and at most ten tight sets.
+At $a=8,9$ we have $J_8\ge2,9$ respectively. For $a=7,8,9$,
+respectively,
+\[
+ \sum_{T\ {\rm tight}}(3-p(T))\le 2J_8+6L+
+ \begin{cases}12&a=7,\\3&a=8,\\-12&a=9.\end{cases}
+\]
+\end{enumerate}
+\end{lemma}
+\begin{proof}[Proof by finite enumeration]
+Use $n=18$ points for the blocks in (i) when $b=4$, reserving the
+four-set separately, and $n=22$ otherwise. Write $d_v$ for the
+degree of a point in the blocks, $h$ for the number of disjoint
+block pairs and $s$ for the number of unused points. Subtracting
+$\sum_{d_v>0}(d_v-1)=6b-n+s$ from
+$\sum_v\binom{d_v}2=\binom b2-h$ gives
+\[
+ h+s+\sum_{d_v>0}\binom{d_v-1}2=\binom b2-6b+n .
+\]
+The right side is $0,2,1,1$ at $b=4,5,6,7$. A point of degree
+four would require three units. Thus each unit is an unused point,
+a missing pair, or a triple point. Complete all remaining block
+pairs with ordinary double points and fill each block to six with
+private points. This determines all incidence labels up to
+permutations of equal labels.
+
+When two units are available, there are three choices including
+an unused point. Two missing pairs either meet or are disjoint.
+A missing pair and a triple can share one point or none in the
+block index set. Two triples must share exactly one index since
+there are only five indices and no pair can be repeated.
+This gives eight cases. The following table records the numbers
+of eligible eight-sets in the search. In the five-block row the
+cases occur in the order just described, with two unused points
+first, then an unused point with a missing pair or a triple.
+For one unit the order is unused point, missing pair, triple.
+\[
+\begin{array}{cl}
+\toprule
+ b&\text{Numbers of vertices}\\\midrule
+ 4&1944\\
+ 5&2115,\ 2268,\ 2214,\ 2520,\ 2484,\ 2484,\ 2430,\ 2268\\
+ 6&2685,\ 2195,\ 2916\\
+ 7&465,\ 155,\ 591\\\bottomrule
+\end{array}
+\]
+
+Generate the eight-subsets in increasing point order, stopping
+when an intersection cap is exceeded. In (i) require the stated
+equalities and join two sets exactly when their intersection has
+size at most three and differs from two. In (ii) and (iii) allow
+all intersections of size at most three and mark those of size two.
+
+In (ii) consider a smallest violating family. Give an eight-set
+value four minus three times the number of blocks where it misses
+the maximum. Its marked degree must be strictly smaller than its
+value, since otherwise deleting it would preserve the violation.
+Keep only values 4 and 1 and forbid marks at value 1. The score is
+the sum of the values less the number of marks. For (i) use value
+1 everywhere. For either search, each addition to a family satisfying
+the degree restrictions increases its score by at least one.
+It suffices to detect a score above $9,13,41$, respectively.
+
+For (iii), 21 incidences on a tight ten-set require a triple point
+and nine double points. There is only one possible triple point,
+and the remaining 18 double points support the nine-sets obtained
+by deleting it. For $N$ tight sets the distance condition gives
+$10\binom N2\le18N^2/4$, so $N\le10$. Generating all tight
+ten-sets gives 228 candidates in the triple case and none otherwise.
+Test every eight-set clique of size 7 through 10, rejecting size
+10 or a failure of the mark bounds. In each remaining clique keep
+the tight candidates meeting each eight-set in at most four points.
+Test the last inequality in (iii) by a second clique search with
+intersections at most five and vertex values $3-p(T)$. Discard
+nonpositive values, which cannot increase the maximum. The empty
+family is included.
+
+Here are full search rules for reproducing the computation.
+Permute adjacent points of equal incidence label and use any
+transposition of block indices preserving the multiset of labels.
+Lift such a transposition by matching equal labels in order after
+relabeling. These generators preserve all restrictions, including
+the tight-set test. Partition compatible unordered pairs into orbits
+under these generators by identifying each pair with its images.
+Order the orbits by their least pairs in lexicographic vertex order.
+For each orbit start with its least pair and allow only edges in
+that orbit or later ones. Indeed the earliest pair orbit in any
+violating family admits this choice of representative, and moving
+the family preserves all its pair orbits.
+
+At a node, try each candidate, passing to its child only later common
+neighbours. In (i) and (ii) drop extensions exceeding a marked degree
+cap. Stop a branch when the current score plus the sum of remaining
+values less their marks to the current family cannot exceed the
+limit. Further marks only decrease that bound. In (iii) stop when
+size seven is unreachable, testing the current family first. In the
+tight-set search, add remaining positive values for an upper bound.
+These tests exhaust the possibilities. The accompanying program
+finds no violation in any of the fifteen cases.
 \end{proof}
 
 \subsection{Testing a row against its neighbours}
 Write
 \[
- u_i=\sum_j w_{ij}x_j,\quad Y=\sum_j w_{ij},\quad
+ v_i=\sum_j w_{ij}x_j,\quad Y=\sum_j w_{ij},\quad
  W=\sum_j w_{ij}^2,\quad X=\sum_{j\ne i}w_{ij}(4e_{ij}-2).
 \]
-Then $x_i\cdot u_i=-X$ and $\norm{u_i}^2\le20W+2Y^2$, since
+Then $x_i\cdot v_i=-X$ and $\norm{v_i}^2\le20W+2Y^2$, since
 $G_{jk}\le2$ off the diagonal and the weights are nonnegative.
-Expanding $\norm{x_iD-u_i-\lambda x_i}^2\ge0$ gives
+Expanding $\norm{x_iD-v_i-\lambda x_i}^2\ge0$ gives
 \[
  \norm{x_iD}^2\ge 2\sum_j w_{ij}P_{ij}-20W-2Y^2
                          +2\lambda(z+X)-22\lambda^2 .
 \]
 Maximize at $\lambda=(z+X)/22$ and sum over $i$. In \eqref{P}
-the two imbalance terms have equal weighted sums by symmetry,
-and $-492+168e=-408+42(4e-2)$. Lemma~\ref{charge} gives
+the two imbalance terms have equal weighted sums by symmetry.
+Lemma~\ref{charge} and \eqref{third} now give
 \begin{equation}\label{test}
 \begin{split}
- \sum_i\norm{x_iD}^2&\ge\sum_i L_v(i),\\
- L_v&=\frac{(z+X)^2}{22}-20W-2Y^2
-                 +2\big((16r-408)Y+42X+16vR\big).
+ UE&\ge\sum_i L_i,\\
+ L_i&=\frac{(z+X)^2}{22}-20W-2Y^2
+                 +2\big((16r-404)Y+41X+128uR\big).
 \end{split}
 \end{equation}
-It is essential here to sum before applying the triangle estimate.
+It is essential to sum before applying the triangle estimate.
 
-The ratio of the weights at 12 and 16 reflects the factor eight
-in the first triangle count. To choose the remaining constants one
-can seek a lower bound affine in $z,r,r^2$ over all row counts,
-allowing a loss proportional to $r^2$ since \eqref{rowsum} controls
-its sum. Two choices suffice. Direct rational evaluation gives
-\begin{align}
- L_8&\ge140z+2850r-90r^2-260,\label{v8}\\
- L_9&\ge184z+3500r-80r^2-1300.\label{v9}
-\end{align}
-For reproducibility, take $g\in\{0,4,5,6\}$ and all nonnegative
-$t,a,b$ with $t+a+b+\one_{g\ne0}\le81$ and $b\le7$.
-For $g=4$ impose $b\le4$, for $g\ge5$ impose $b=0$ and for
-$g=6$ also $a=0$. For $b=7$ impose $a\le9$. For each of these
-$42046$ tuples use \eqref{rz} and the distance counts
+The last step is to bound $L_i$ below by an expression affine in
+$z,r,r^2$. For constants $A,H_0,Q$ take
 \[
- (81-t-a-b-\one_{g\ne0},t,a,b,\one_{g=4},\one_{g=5},\one_{g=6})
+ c=\min\{L_i-Az-H_0r+Qr^2\}
 \]
-in the weight table and \eqref{test}. The minimum left minus right
-is $68/11$ in \eqref{v8} and $140/11$ in \eqref{v9}. Both occur
-at $t=g=0,a=14,b=6$, where $r=0,z=28,R=12$.
+over all row counts specified below. With $Q\ge0$ and $H_0\ge QU/4$,
+summing this minorant, using $\sum z_i=E$ and applying \eqref{rowsum}
+twice gives
+\begin{equation}\label{finaltest}
+ 0\ge81c+(A-U)E+\tfrac{11}2(H_0-QU/4).
+\end{equation}
+The last term retains the odd column sums.
 
-On $880\le E\le1900$ use \eqref{v8}. The sum of $2850r-90r^2$
-is nonnegative by \eqref{rowsum} since $90(82+44)/4=2835$.
-On $1900\le E\le6232$ use \eqref{v9} and $80(82+79)/4=3220$.
-As $\sum z_i=E$, comparison with \eqref{third} gives
+Here are six rational choices giving a strictly positive right side
+in \eqref{finaltest}. Divide the last five columns by $100000$.
+\begin{center}\small
+\begin{tabular}{rrrrrr}
+\toprule
+$E$ & $u$ & $y$ & $A$ & $H_0$ & $Q$\\ \midrule
+462--1149&105022&1371878&12235019&209492640&5875182\\
+1150--1428&113856&1491371&13327690&228871919&6743804\\
+1429--2257&123388&1619406&14524295&250169476&7786514\\
+2258--3976&156684&2227082&18995854&326878675&9076345\\
+3977--5582&369563&4538026&50063576&935632159&24034778\\
+5583--6966&581395&6282979&100678580&1872841455&28758148\\
+\bottomrule
+\end{tabular}
+\end{center}
+For each row of this table take $g\in\{0,4,5,6\}$ and all
+nonnegative integers $a,b,t$ with $a+b+t+\one_{g>0}\le80$ and
+$b\le7$. Impose $b\le4$ if $g=4$, $b=0$ if $g\ge5$, $a=0$
+if $g=6$, and $a\le9$ if $b=7$. These are 41,006 profiles. Compute
+$r,z,R$ as above and use, with $f=\one_{g=4}$,
 \[
-\begin{array}{ll}
- (58-\sqrt E)E\le21320 & (880\le E\le1900),\\
- (102-\sqrt E)E\le106600 & (1900\le E\le6232).
-\end{array}
+ X=2ut+60ub+14yf,\quad Y=u(t+6b)+yf,\quad W=u^2(t+36b)+y^2f .
 \]
-Both left sides are concave. Using $30,44,79$ as strict upper bounds
-for the endpoint square roots, their endpoint values exceed
-$24640,26600$ and $110200,143336$, respectively. This contradiction
-proves the length-22 part of Theorem~\ref{main}.
+For example, the first minimum is $-916641451643/6875000000$.
+For every integer $E$ in the indicated interval, substitute
+\[
+ 81+\frac{1+\lfloor\sqrt{10^{24}E}\rfloor}{10^{12}}
+\]
+for $U$ in both the constraint $4H_0\ge QU$ and \eqref{finaltest}.
+This is an upper bound, so it only makes the two tests harder.
+In all six intervals the constraint holds and the right side is
+positive. This contradicts \eqref{finaltest} and proves the length-22
+assertion.
+
 
 \section{Length 23. From a cubic to local equations}\label{length23}
 
@@ -727,8 +801,8 @@ greater than two by \eqref{rank}. This contradiction completes the
 proof of Theorem~\ref{main}. \qed
 
 \subsection*{Computational material}
-The programs check the six graphs of
-Lemma~\ref{local}, verify \eqref{v8}--\eqref{v9} over the stated
+The programs check the fifteen graphs of
+Lemma~\ref{local}, test \eqref{finaltest} over the stated
 row domain and check arithmetic in the length-23 proof. They
 generate all inputs from the displayed parameters. The bounds
 concern unrestricted codes and do not determine either maximum.

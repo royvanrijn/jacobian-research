@@ -4,28 +4,28 @@
     "name": "Roy van Rijn",
     "orcid": "0009-0000-2808-0645"
   },
-  "summary": "Arbitrary binary codes of minimum distance ten have at most 81 words at length 22 and 149 at length 23. The first exclusion uses a finite clique calculation. The second uses signed local equations.",
+  "summary": "Arbitrary binary codes of minimum distance ten have at most 80 words at length 22 and 149 at length 23. The first exclusion uses a finite clique calculation. The second uses signed local equations.",
   "status": "ready-for-review",
   "published": false,
   "catalogued_on": "2027-01-01",
   "source": "main.tex",
   "pdf": "binary-distance-ten.pdf",
   "build": "SOURCE_DATE_EPOCH=1798761600 FORCE_SOURCE_DATE=1 latexmk -pdf -jobname=binary-distance-ten -interaction=nonstopmode -halt-on-error main.tex",
-  "abstract": "We prove $A(22,10)\\le81$ and $A(23,10)\\le149$ for arbitrary binary\ncodes. At length 22 we bound a third spectral moment from below by\ncounting triangles of codewords. An exhaustive calculation with\nsix incidence patterns supplies the local inequalities. At length 23\na cubic polynomial and column parity force all but at most 26 pairs to have distances in\n$\\{10,14,16\\}$. Keeping the signs of individual character sums\nthen gives incompatible congruences on the rows incident only to\nsuch pairs.",
+  "abstract": "We prove $A(22,10)\\le80$ and $A(23,10)\\le149$ for arbitrary binary\ncodes. At length 22 we give a lower bound for a third spectral moment\nby counting triangles of codewords. An exhaustive calculation with\nfifteen incidence patterns supplies the local inequalities. The\nodd size of the putative code forces an additional contribution from\nthe column sums. At length 23 a cubic polynomial and column parity\nforce all but at most 26 pairs to have distances in $\\{10,14,16\\}$.\nKeeping the signs of individual character sums then gives incompatible\ncongruences on the rows incident only to such pairs.",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification": {
-    "scope": "Internal proof and reference audit. Two implementations for the six incidence graphs and 42,046 row inequalities. Signed projection checks, cubic costs and 234 two-edge cases. Negative controls, clean reproducible build and inspection of ten pages.",
+    "scope": "Internal proof and reference audit. Two implementations for the fifteen incidence graphs and six rational comparisons over 41,006 profiles and 6,505 energies. Signed projection checks, cubic costs and 234 two-edge cases. Negative controls, clean reproducible build and inspection of eleven pages.",
     "sha256": {
-      "main.tex": "f366ed7c467dc4462319c7cd9a69c84aa8d455390cf584111f47b1cec8353962",
-      "binary-distance-ten.pdf": "fd07f02b69e7c1301784ef56ae3b132ce90760dace5220304f74f32e1f6846af",
-      "incidence.cpp": "1d631e7f1b6348d0f8290caf1aaa47d0753277044c48b45390485ce41a0f7554",
-      "arithmetic.py": "8c96eb6aec9aab51c4dbd1bcf5df098f49ec81c4c6c59e1c9d14fb295b5cdc95"
+      "main.tex": "9779120c2b28305807899a22a0596a0679cb27cd743ddf964b90a08c646f4e6f",
+      "binary-distance-ten.pdf": "c91d64b05979bf73e61d10db850ddde6bff09d000eaf332ff820df20f848b82e",
+      "incidence.cpp": "b994650d4468e2754f2aca57902c490984a571fe87426cf33d2ae2932db649fc",
+      "arithmetic.py": "4c194ea6207a062ab38e550ee638499879f4704fd187a11b6183faf6967d0dc2"
     },
     "limits": "The two implementations share the mathematical reductions. No independent external replay, formal verification, external review, global priority claim, submission or deposit."
   },
   "next_steps": [
-    "Have a second reader reconstruct the incidence lemma, triangular multiplicities and the two spectral comparisons.",
+    "Have a second reader reconstruct the incidence lemma, triangular multiplicities and the six spectral comparisons.",
     "Check the column switches, slice signs and rank loss at length 23, and replay the supplements independently.",
     "Refresh the comparison against the distance-ten tables and any newer certificate before submission."
   ]

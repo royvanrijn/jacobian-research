@@ -11,49 +11,93 @@ def check(test):
         raise ArithmeticError("failed comparison")
 
 
+def triangles():
+    # Charge all three vertices. The vertex between sides p and q
+    # sees the opposite side d. A unit here is 8u, with u=1, y=2.
+    prices = {12: 1, 16: 6, 18: 2}
+
+    def credit(p, q, d):
+        if p > q:
+            return credit(q, p, d)
+        if p == q == 14 and d == 12:
+            return 8
+        if (p, q) == (14, 16) and d in (12, 14):
+            return 24
+        if (p, q) == (14, 18) and d == 12:
+            return 8
+        if (p, q) == (12, 16) and d in (12, 14, 16):
+            return 12
+        if (p, q) == (12, 14) and d == 12:
+            return 4
+        return 0
+
+    for a, b, c in product(range(10, 23, 2), repeat=3):
+        triple = [(a, b, c), (b, c, a), (c, a, b)]
+        supply = sum(prices.get(d, 0)*(p-10)*(q-10)//2 for p, q, d in triple)
+        check(sum(credit(*t) for t in triple) <= supply)
+
+
 def length22():
-    # Compute the diagonal and row sum directly from the inner products.
-    # Retain exact fractions even where a denominator would cancel.
-    data = [(8, 140, 2850, 90, 260), (9, 184, 3500, 80, 1300)]
-    least = [10**9, 10**9]
-    count = 0
-    gram = [2-4*i for i in range(7)]
-    for far, b, a in product((None, 4, 5, 6), range(8), range(82)):
-        if far == 4 and b > 4 or far in (5, 6) and b or far == 6 and a:
+    from math import isqrt
+    triangles()
+    rows = []
+    for far, b, a in product((0, 18, 20, 22), range(8), range(81)):
+        if far == 18 and b > 4 or far >= 20 and b or far == 22 and a:
             continue
         if b == 7 and a > 9:
             continue
-        for t in range(82-a-b-(far is not None)):
-            count += 1
-            ns = [81-a-b-t-(far is not None), t, a, b, 0, 0, 0]
-            if far is not None:
+        for t in range(81-a-b-bool(far)):
+            ns = {10: 80-t-a-b-bool(far), 12: t, 14: a, 16: b}
+            if far:
                 ns[far] = 1
-            r = F(22+sum(n*g for n, g in zip(ns, gram)), 4)
-            z = 22**2 + sum(n*g*g for n, g in zip(ns, gram))-82*22
-            check(z+16*r <= 76 if far != 6 else z == -516)
-            credit = max(0, 3*a-30) if b == 6 else 0
+            r = F(22+sum(n*(22-2*w) for w, n in ns.items()), 4)
+            z = 22**2-81*22+sum(n*(22-2*w)**2 for w, n in ns.items())
+            check(z+16*r <= 86 if far != 22 else z == -498)
+            credit = 0
+            if b == 4 and far == 18:
+                credit = a-9
+            if b == 5:
+                credit = a-13
+            if b == 6:
+                credit = 4*a-41
             if b == 7:
-                credit = {8: 2, 9: 9}.get(a, 0)
-            for i, (v, slope, linear, square, loss) in enumerate(data):
-                weights = [0, F(v, 8), 0, v, 22, 18, 0]
-                terms = [n*w for n, w in zip(ns, weights)]
-                y = sum(terms)
-                norm = 20*sum(w*u for w, u in zip(weights, terms)) + 2*y*y
-                dot = sum(g*u for g, u in zip(gram, terms))
-                projection = (z-dot)/22
-                # Use the uncollected off-diagonal entries before regrouping by X.
-                inner = sum(u*(-492+168*e+16*r) for e, u in enumerate(terms))
-                lower = 2*(inner + 16*v*credit + projection*z)
-                lower -= norm + 2*projection*dot + 22*projection**2
-                slack = lower-(slope*z+linear*r-square*r*r-loss)
-                least[i] = min(least[i], slack)
-    check(count == 42046 and least == [F(68, 11), F(140, 11)])
-    for (_, slope, linear, square, loss), ends in zip(data, ((880, 1900), (1900, 6232))):
-        for energy in ends:
-            root = next(k for k in range(80) if k*k > energy)
-            check(4*linear >= square*(82+root))
-            check((slope-82-root)*energy > 82*loss)
-    print("length 22:", count, "rows, minimum slacks", *least)
+                credit = max({8: 2, 9: 9}.get(a, 0),
+                             F(3*t, 2)+{7: -6, 8: F(-3, 2), 9: 6}.get(a, -15))
+            rows.append((r, z, t, b, int(far == 18), max(credit, 0)))
+    check(len(rows) == 41006)
+    data = [
+        (1149, 105022, 1371878, 12235019, 209492640, 5875182),
+        (1428, 113856, 1491371, 13327690, 228871919, 6743804),
+        (2257, 123388, 1619406, 14524295, 250169476, 7786514),
+        (3976, 156684, 2227082, 18995854, 326878675, 9076345),
+        (5582, 369563, 4538026, 50063576, 935632159, 24034778),
+        (6966, 581395, 6282979, 100678580, 1872841455, 28758148)]
+    left = 462
+    for right, *values in data:
+        u, y, A, H, Q = [F(n, 100000) for n in values]
+        check(y >= 2*u >= 0 and Q >= 0)
+
+        def trial(r, z, t, b, f, R):
+            X = 2*t*u+10*6*b*u+14*y*f
+            Y = t*u+6*u*b+y*f
+            W = t*u*u+b*(6*u)**2+f*y*y
+            return ((z+X)**2/22-20*W-2*Y*Y+
+                    2*((16*r-404)*Y+41*X+128*u*R)-A*z-H*r+Q*r**2)
+
+        c = min(trial(*p) for p in rows)
+        # Upper approximation of the radical on a grid with step 10^-12.
+        def lower(E):
+            U = 81+F(isqrt(E*10**24)+1, 10**12)
+            check(4*H >= Q*U)
+            return 81*c+(A-U)*E+F(11, 2)*(H-Q*U/4)
+
+        gap = min(lower(E) for E in range(left, right+1))
+        check(gap > 0)
+        print("length 22:", len(rows), "rows, energies", left, right,
+              "minimum c", c, "positive margin", gap)
+        left = right+1
+    check(left == 6967)
+
 
 
 def polynomials():

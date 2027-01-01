@@ -4,28 +4,29 @@
     "name": "Roy van Rijn",
     "orcid": "0009-0000-2808-0645"
   },
-  "summary": "The lower limit of the binary hypercube general position exponent exceeds 0.20901816672. The two layers of weights 7 and 12 in length 20 separately beat (3/50) log2 11.",
+  "summary": "The lower limit of the binary hypercube general position exponent exceeds 0.21367980292 with a shortened 63-bit block. A 47-bit block gives 0.20901816672. The two layers of weights 7 and 12 in length 20 separately beat (3/50) log2 11.",
   "status": "ready-for-review",
   "published": false,
   "catalogued_on": "2027-01-01",
   "source": "main.tex",
   "pdf": "hypercube-general-position.pdf",
   "build": "SOURCE_DATE_EPOCH=1798761600 FORCE_SOURCE_DATE=1 latexmk -pdf -jobname=hypercube-general-position -interaction=nonstopmode -halt-on-error main.tex",
-  "abstract": "Let $\\operatorname{gp}(Q_N)$ be the largest size of a set of binary words of length $N$\nwith no three distinct members on a shortest path. We prove that\n$\\liminf_{N\\to\\infty}N^{-1}\\log_2\\operatorname{gp}(Q_N)>0.20901816672$.\nThe proof counts ordered triples in a block of length 47, with a weight\nthat distinguishes the middle word from the endpoints. A separate\nelementary construction using only the layers of weights 7 and 12 in\nlength 20 gives a rate above $0.20761981$, exceeding\n$(3/50)\\log_2 11$.",
+  "abstract": "Let $\\operatorname{gp}(Q_N)$ be the largest size of a set of binary words of length $N$\nwith no three distinct members on a shortest path. We prove that\n$\\liminf_{N\\to\\infty}N^{-1}\\log_2\\operatorname{gp}(Q_N)>0.21367980292$.\nWe count ordered interval triples among shortened truth tables of\nsix-variable bent functions. Fixing the frequencies of three classes\nallows the middle word and the two endpoints to receive different\nweights. A separate elementary construction using the layers of\nweights 7 and 12 in length 20 gives a rate above $0.20761981$,\nexceeding $(3/50)\\log_2 11$.",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification": {
-    "scope": "Internal proof and reference audit. Independent implementations of the layer and profile counts, a direct shortened sum, rational evaluation and outward-rounded log bounds. Negative control, clean reproducible build and inspection of five pages.",
+    "scope": "Internal proof and reference audit. Independent implementations of the layer and profile counts, a direct 47-bit sum, all 27 shortened bent entries, longest-edge subdivision of the three-class bound and outward-rounded log bounds. Negative control, clean reproducible build and inspection of eight pages.",
     "sha256": {
-      "main.tex": "974efe8d07cfeedd4c0f6a1c30656bea7ff19474ef94c0b7aea1021baeb68c57",
-      "hypercube-general-position.pdf": "098137433045382cfa758b80ca1e995a20ddf8ab6e1402da8b310e462bdb9fab",
-      "intervals.py": "e497f2fcccca339359774162e7cf2ccc066ba52d9801ea37360404d05466d68d"
+      "main.tex": "a54ef9818f00c167d4a7bed169a12630d3f000c7e67870cc0919e16a080bbea1",
+      "hypercube-general-position.pdf": "11e80ccceeaa83aef0330c41765a24f8fb319f7f562d3c47a04a4a2bca48cb23",
+      "bent.cpp": "196c476ca11168addc95cde33227620d1661b86e240fa5f5326e54f55b3c7db1",
+      "intervals.py": "c05e46f28841a484cb0e5908f3a1b98a9422f9acd880b61789efad0620c09fcf"
     },
     "limits": "The two implementations share the mathematical reductions. No independent external replay, formal verification, external review, global priority claim, submission or deposit."
   },
   "next_steps": [
-    "Check deletion with repetitions, the equal-sum class argument and padding to all lengths.",
-    "Recompute the shortened profile orbits and the five counts independently.",
+    "Check deletion with repetitions, conditioning on class counts and padding to all lengths.",
+    "Recompute the shortened profile orbits and the 27 ordered entries independently. Verify the sextic bound for this partition.",
     "Recheck comparisons in separation and general position, including concatenation over the full 128-symbol alphabet."
   ]
 }

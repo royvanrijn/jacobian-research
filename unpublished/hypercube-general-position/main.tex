@@ -1,5 +1,5 @@
 \documentclass[11pt,reqno]{amsart}
-\usepackage[letterpaper,hmargin=1.12in,vmargin=1.03in]{geometry}
+\usepackage[letterpaper,hmargin=1.12in,vmargin=0.88in]{geometry}
 \usepackage{amssymb,booktabs,xcolor}
 \usepackage[expansion=false]{microtype}
 \definecolor{ink}{RGB}{19,67,103}
@@ -18,17 +18,18 @@
 general position sets in the hypercube}
 \author{Roy van Rijn}
 \subjclass[2020]{05C12, 05D40, 94B65}
-\keywords{Hypercube, general position, separating system, probabilistic method}
+\keywords{Hypercube, general position, separating system, bent function, probabilistic method}
 \begin{document}
 \begin{abstract}
 Let $\operatorname{gp}(Q_N)$ be the largest size of a set of binary words of length $N$
 with no three distinct members on a shortest path. We prove that
-$\liminf_{N\to\infty}N^{-1}\log_2\operatorname{gp}(Q_N)>0.20901816672$.
-The proof counts ordered triples in a block of length 47, with a weight
-that distinguishes the middle word from the endpoints. A separate
-elementary construction using only the layers of weights 7 and 12 in
-length 20 gives a rate above $0.20761981$, exceeding
-$(3/50)\log_2 11$.
+$\liminf_{N\to\infty}N^{-1}\log_2\operatorname{gp}(Q_N)>0.21367980292$.
+We count ordered interval triples among shortened truth tables of
+six-variable bent functions. Fixing the frequencies of three classes
+allows the middle word and the two endpoints to receive different
+weights. A separate elementary construction using the layers of
+weights 7 and 12 in length 20 gives a rate above $0.20761981$,
+exceeding $(3/50)\log_2 11$.
 \end{abstract}
 \maketitle
 
@@ -59,11 +60,11 @@ in Section~\ref{comparison} why published results give
 $\alpha\ge47/225=0.208888\ldots$.
 
 \begin{theorem}\label{main}
-With $M=423263232$ one has
+For the shortened block of Section~\ref{classes}, let $P_*$ be
+the rational number defined by \eqref{ratio} and \eqref{trial}.
+Then
 \[
- \gamma\ \ge\ \frac{1}{94}\log_2
-  \frac{M^3\cdot56180}{5186376144441519575093847}
-  \ >\ 0.20901816672 .
+  \gamma\ \ge\ \frac{1}{126}\log_2 P_*\ >\ 0.21367980292 .
 \]
 \end{theorem}
 
@@ -72,10 +73,12 @@ set can itself contain many collinear triples. For example, take just
 two layers of the cube. If both endpoints have weight 7, a middle of
 weight 12 requires their supports to overlap in at most two places.
 The exact count below shows that the saving survives averaging over
-all endpoint layers. To obtain Theorem~\ref{main} we impose two
-possible distances from each of sixteen centres simultaneously.
-Finally, we exploit a small asymmetry between the middle and endpoints
-by restricting long words to one level of an additive statistic.
+all endpoint layers. Section~\ref{sixteen} imposes two possible
+distances from each of sixteen centres simultaneously, giving
+$\gamma>0.20901816672$. For Theorem~\ref{main} we use 64 centres
+and exploit an asymmetry between the middle and endpoints. The
+main counting step is to rotate a triple until one difference has
+weight at most 20. This makes the much larger block tractable.
 
 \section{An elementary proof using twenty bits}\label{elementary}
 
@@ -163,7 +166,7 @@ Taking logarithms and using Lemma~\ref{delete} proves the assertion.
 The rate in Proposition~\ref{small} is $0.20761981069\ldots$.
 It improves on $\beta$ but falls short of $47/225$.
 
-\section{Distinguishing the middle word}
+\section{Distinguishing the middle word}\label{sixteen}
 
 Fix $h:C\to\Z$. For $r>0$ define
 \[
@@ -287,7 +290,14 @@ the displayed coefficients. The accompanying program implements
 these intersections as bit sets and uses integer arithmetic throughout.
 \end{proof}
 
-\begin{proof}[Proof of Theorem~\ref{main}]
+\begin{proposition}\label{fortyseven}
+The length-47 construction gives
+\[
+ \gamma\ge\frac{1}{94}\log_2
+ \frac{423263232^3\cdot56180}{5186376144441519575093847}>0.20901816672 .
+\]
+\end{proposition}
+\begin{proof}
 The coefficients sum to $92319716532523576320$. Thus even at $r=1$
 Lemma~\ref{delete} gives a rate of $0.20901773607\ldots$.
 In particular $M_C^{675}>2^{94\cdot47}U_C^{225}$, which already
@@ -305,6 +315,282 @@ base-two logarithm. Rounding outwards to multiples of $2^{-128}$
 settles all 48 comparisons in the supplement and puts the weighted
 rate strictly between $0.20901816672$ and $0.20901816673$.
 \end{proof}
+
+\section{Sampling from three classes}\label{classes}
+
+The preceding construction used sixteen repeated linear patterns
+as centres. We now use 64 different linear patterns, each on 64
+coordinates. The resulting block has three useful classes of words.
+This gives two freedoms. We can sample the classes with different
+probabilities, and we can count a word differently according to
+whether it is a middle or an endpoint.
+
+\begin{lemma}\label{composition}
+Partition $C\subseteq Q_n$ into $s$ nonempty classes of sizes $m_i$.
+Let $T_{ijk}$ count interval triples with endpoints in classes $i,j$
+in that order and middle in class $k$, including repetitions. For
+positive vectors $q,r$ put
+\begin{equation}\label{ratio}
+ Z=\sum_i m_iq_i,\qquad
+ V=\sum_{i,j,k}T_{ijk}q_iq_jq_k\frac{r_i r_j}{r_k^2},\qquad
+ P(q,r)=Z^3/V .
+\end{equation}
+Then $\gamma\ge(2n)^{-1}\log_2 P(q,r)$.
+\end{lemma}
+
+\begin{proof}
+Give each individual word in class $i$ probability $q_i/Z$.
+In $m$ independent blocks choose a most probable vector of class
+counts and condition on it. Its probability is at least $(m+1)^{-s}$
+since there are at most $(m+1)^s$ possible vectors. All words with
+these counts are equiprobable. Take three such conditioned words
+independently. The product of the factors $r_i r_j/r_k^2$ across
+their blocks is one, since each word has the same class counts.
+For three unconditioned words the expectation of the interval
+indicator times this product is $(V/Z^3)^m$, by independence.
+The conditional interval probability is therefore at most
+$(m+1)^{3s}(V/Z^3)^m$. Apply Lemma~\ref{delete} to the chosen
+set when $P(q,r)>1$. Otherwise the assertion is trivial.
+\end{proof}
+
+\subsection{Choice of the block}
+Identify a word of length 64 with a Boolean function $f$ on $\F_2^6$.
+Use the words $u\mapsto v\cdot u$ as centres and allow distances
+28 and 36 to each. In other words, the Walsh sums
+\[
+       W_f(v)=\sum_{u\in\F_2^6}(-1)^{f(u)+u\cdot v}
+\]
+all have magnitude eight. Such functions are called bent.
+Polujan and Pott \cite[Table IV.1]{PP} list $5\,425\,430\,528$
+scalar bent functions in six variables in four extended-affine
+classes. We derive the counts needed here directly.
+
+Use squarefree polynomials over $\F_2$ for the functions.
+This representation is unique since the value at a subset of
+variables is the sum of the coefficients indexed by its subsets,
+a triangular system with diagonal one. Use functions of degree
+at most three. For each direction $v$ take the quadratic part of
+$f(u+v)+f(u)$. This is a linear map of $v$, as seen by expanding
+each cubic monomial. Use its ranks $3,5,6$ to define classes
+$1,2,3$ respectively, discarding the quadratic functions. Require
+$f(0)=0$ and delete this fixed bit, giving a block of length 63.
+Fixing the bit ensures that erasure neither creates nor destroys
+any interval relation.
+
+An affine permutation of the argument followed by addition of an
+affine function preserves the Walsh condition, by change of variables
+in the sum. It also preserves the rank, since the maps on directions
+and on quadratic forms modulo lower terms are invertible. It acts
+by a cube isometry. Before shortening, each class is therefore
+closed under complementation, so exactly half its words remain.
+The isometries also permute the positions transitively.
+
+\begin{proposition}\label{bent}
+For this shortened block
+\[
+ (m_1,m_2,m_3)=(119992320,671956992,1919877120).
+\]
+The following entries are $T_{ijk}/23998464$. Interchanging $i,j$
+leaves each entry unchanged. Diagonal rows are counted once.
+\begin{center}\normalfont
+\begin{tabular}{crrr}
+\toprule
+$ij$ & $k=1$ & $k=2$ & $k=3$\\\midrule
+11&2671573295&5177774000&8901921280\\
+12&8795952200&24445230320&47297550720\\
+13&20489571200&52848942720&136238569600\\
+22&22837898720&131535348532&260837483200\\
+23&50799114240&313803628320&782463166240\\
+33&121045084160&723871861440&2397863140720\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{proposition}
+
+\begin{proof}[Finite calculation]
+We describe the enumeration in four steps. The first two generate
+the words and reduce the choice of a middle. The last two avoid
+enumerating all pairs of endpoints.
+
+\smallskip\noindent\textit{1. Two halves.}
+Restrict the sixth variable to zero and one to get functions $f_0,f_1$
+on five variables. Their Walsh sums must have complementary supports
+and take values $0,\pm8$ since their sum and difference must be
+$\pm8$ at each frequency. The converse follows by the same calculation.
+
+Generate every five-variable polynomial of degree at most three by
+taking all $2^{20}$ subsets of the ten quadratic and ten cubic
+monomials and then adding the 64 affine functions. Test the Walsh
+sums before the affine additions, translating their supports by
+the added linear form. The constant term can only change their signs.
+Collect the passing halves by the support of the transform. This
+gives $14\,054\,656$ halves in $36\,518$ lists, each of size at most
+896. Pair each list with the list of complementary support in both
+orders and take the Cartesian products. Every full word occurs once
+because its two halves are determined.
+
+In each product the halves have identical cubic parts, as checked
+on the lists. Indeed the full polynomial is $f_0+t(f_0+f_1)$
+with $t$ the sixth variable. Its cubic coefficients are those of
+$f_0$ and the differences of the quadratic coefficients of the halves.
+For each of the $2^{20}$ possible cubic parts count the directions
+with zero quadratic difference. A kernel of size $2^{6-j}$ gives
+rank $j$. The rank-zero count is $1\,777\,664$ and the positive-rank
+counts are $2m_i$, with no further ranks encountered.
+
+\smallskip\noindent\textit{2. Fixing the middle.}
+In the table, bit $u$ of each hexadecimal integer is the value at
+the point with binary index $u$, starting at bit zero. The near
+count includes the representative itself and all ranks at distance
+at most 20. The final column counts orbits of nonzero near differences.
+\begin{center}
+\begin{tabular}{ccrrr}
+\toprule
+Class&Representative $z$&Stabilizer order&Near&Orbits\\\midrule
+1&\texttt{693c5af066ccaa00}&688128&15622869&97\\
+2&\texttt{5a963cf066ccaa00}&122880&15733077&279\\
+3&\texttt{5a963c66f0ccaa00}&43008&15617173&523\\
+\bottomrule
+\end{tabular}
+\end{center}
+For each representative enumerate the affine permutations $p(u)=a+Lu$
+for which $z(p(u))+z(u)$ is affine, the unique correction fixing $z$.
+Choose $a$ freely and each column of $L$ outside the span of earlier
+columns. The correction at zero and the chosen basis vectors
+determines it on their span. Reject an extension if the forced values
+disagree anywhere on the new coset. This tests each permissible
+permutation once. The representatives pass the class tests, and the
+stabilizer orders in the table times $2m_i$ equal
+$128\cdot64\prod_{j=0}^5(64-2^j)$, the full group order.
+Thus each full class is one orbit. It suffices to count at each
+listed $z$ and multiply by the corresponding full class size.
+
+\smallskip\noindent\textit{3. A short difference.}
+Before shortening, write an interval triple as $(x,y,\bar z)$
+by complementing the middle. At every coordinate exactly one of
+these three words differs from the other two. Indeed the forbidden
+case $x_i=y_i\ne z_i$ would make all three new bits equal.
+The numbers of coordinates where the exceptional word is first,
+second or third are respectively
+\[
+        (\ell,h,d)=(d_H(y,z),\,d_H(x,z),\,64-h-\ell).
+\]
+In particular $d$ counts original all-equal coordinates.
+All three numbers are even since the zero centre forces the
+original weights to be 28 or 36. Hence their minimum is at most 20.
+Cyclically rotating the three words preserves the condition, and
+complementing the new last word restores an interval triple.
+The individual class labels rotate with the words.
+
+Count only triples with $h\le\ell,d$. If the minimum occurs $t$
+times, accumulate all three cyclic rotations with weight $6/t$
+each. Divide the resulting counts by six. For each ordered output
+triple, exactly $t$ inverse rotations put a minimum in the second
+slot. This argument counts rotations with multiplicity even when
+words coincide. For example, when $x=z$ and $y$ differs from $z$
+in 16 positions the list is $(16,0,48)$, so there is exactly one
+eligible inverse rotation. When all three agree it is $(0,0,64)$
+and the multiplier drops from six to three.
+
+For any rotation let $d'$ be the new third count. Multiply the
+contribution by $d'/128$ for shortening. To see this, marking
+one position where all three original bits agree gives $d'$ choices.
+Each position is equally represented by transitivity, and exactly
+half the agreements there are zeros by simultaneous complementation.
+This is an averaging identity on the complete count, so it applies
+after restoring all choices of the middle.
+
+\smallskip\noindent\textit{4. Completing the intervals.}
+For each $z$ list all $x$ with $h\le20$ during the Cartesian product
+traversal. The case $x=z$ uses the distance histogram of every $y$
+to $z$ by class. For nonzero $x+z$, take the first unvisited difference
+and mark its distinct images under the stabilizer in Step 2. On
+differences only the permutation of positions remains. Repeating
+this operation gives the last column of the table. Use one difference
+per orbit, multiplying by its orbit size. Rank-zero words are omitted
+from the triple sums.
+
+For each selected difference and each pair of lists in Step 1, keep
+precisely the halves of $y$ agreeing with $z$ on the support of the
+difference in that half. This enforces
+$\operatorname{supp}(x+z)\cap\operatorname{supp}(y+z)=\varnothing$,
+exactly the original interval condition. Loop over the surviving
+Cartesian product, retaining $h\le\ell,d$, and accumulate as in Step 3.
+For original classes $i,j,k$ the contributions to entries $ijk,jki,kij$
+are proportional to $d,\ell,h$ respectively. This yields the displayed
+table with $\sum_{ijk}T_{ijk}=157168473449103986688$.
+
+For a fixed difference there are fewer than $2^{33}$ choices of $y$.
+The three rotated contributions per choice, before division by
+$6\cdot128$, sum to at most $6\cdot64$. Thus a 64-bit unsigned
+accumulator suffices locally. Multiplying by the orbit and class sizes
+and summing uses 128-bit unsigned integers. Even the full ordered
+triple count times $6\cdot64$ is less than $2^{108}$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+Use Proposition~\ref{bent} in Lemma~\ref{composition} with
+\begin{equation}\label{trial}
+ q=(422998,830999,1000000),\qquad
+ r=(986342,995871,1000000).
+\end{equation}
+The value of $Z$ is $2529029219770368$. Direct substitution gives
+\[
+ V=\frac{217193291976985483485408267987171737474400469496938641925705728}
+          {1709277852461223885753125}.
+\]
+The binary logarithm calculation in Section~\ref{sixteen} now gives
+$0.21367980292<\log_2 P(q,r)/126<0.21367980293$. This proves the
+claimed lower bound for all sufficiently large lengths.
+\end{proof}
+
+\subsection{How much can the weights improve?}
+The following check explains the precision in the choice of weights.
+It concerns the fixed classes of Proposition~\ref{bent} only.
+
+\begin{proposition}\label{ceiling}
+Let $P_*$ denote the value of \eqref{ratio} at \eqref{trial}.
+For every pair of positive vectors $q,r$ one has
+\[
+ P(q,r)\le B=P_*(1+10^{-11}),\qquad
+ \frac{\log_2 B}{126}<0.21367980293 .
+\]
+\end{proposition}
+\begin{proof}
+Put $a_i=q_i r_i$ and $D_k(a)=\sum_{ij}T_{ijk}a_i a_j$.
+For fixed $a$, we have $V=\sum_i D_i(a)q_i^3/a_i^2$.
+H\"older's inequality gives
+\[
+ P(q,r)\le\left(\sum_i\frac{m_i^{3/2}a_i}{\sqrt{D_i(a)}}\right)^2
+ \le L(a)\sum_i\frac{m_i^2 a_i s_i}{D_i(a)},\qquad
+ L(a)=\sum_i m_i a_i/s_i ,
+\]
+where the last step uses Cauchy--Schwarz with $s$ fixed at the
+vector $r$ in \eqref{trial}. The variables $q,r$ remain free.
+By homogeneity take $a$ on the closed coordinate simplex. All $D_i$
+are positive there. It suffices to check nonnegativity of the sextic
+\[
+ B\prod_i D_i-L(a)\sum_i m_i^2 a_i s_i\prod_{j\ne i}D_j .
+\]
+For a triangle with vertices $v_1,v_2,v_3$ substitute
+$a=\sum_i x_i v_i$. Nonnegative coefficients suffice on that
+triangle. Recover the 28 coefficients by evaluating at the
+nonnegative integer triples of sum six and solving the linear system
+over the rationals. The evaluation matrix is invertible. Indeed a
+polynomial of degree at most six in the first two coordinates
+vanishing on this grid vanishes on the line $x_1=0$ by its seven
+zeros there. Divide by $x_1$ and repeat on the lines $x_1=1,\ldots,6$.
+Homogeneity then recovers the polynomial in three variables.
+
+Start with the three coordinate vectors. If a coefficient is negative,
+bisect a longest edge, choosing the lexicographically last tied pair
+of indices, and test both children. Each child replaces one endpoint
+by the midpoint. Scaling all three vertices together clears denominators.
+There are 211 tests, reaching depth 32 with the initial triangle at
+depth zero. Every terminal triangle passes. The same logarithm test
+as above gives the strict numerical comparison.
+\end{proof}
+
 
 \section{Comparison with concatenation}\label{comparison}
 
@@ -350,6 +636,9 @@ exposition, proof review and verification code.
 \bibitem{K} S. Klav\v zar, B. Patk\'os, G. Rus and I. G. Yero,
 \emph{On general position sets in Cartesian products},
 \href{https://arxiv.org/abs/1907.04535v4}{arXiv:1907.04535v4} (2021).
+\bibitem{PP} A. Polujan and A. Pott,
+\emph{On design-theoretic aspects of Boolean and vectorial bent functions},
+\href{https://arxiv.org/abs/2003.12308v3}{arXiv:2003.12308v3} (2021).
 \bibitem{R} H. Randriambololona,
 \emph{$(2,1)$-separating systems beyond the probabilistic bound},
 \href{https://arxiv.org/abs/1010.5764v7}{arXiv:1010.5764v7} (2012).

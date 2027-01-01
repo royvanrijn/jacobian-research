@@ -163,6 +163,93 @@ def shortened():
     rate(47, cardinality, v, 20901816672)
 
 
+def sextic_bound(t, m, r, upper):
+    # Recover 28 monomial coefficients from 28 evaluations, including
+    # zeros. Invert the evaluation matrix once by rational elimination.
+    I = range(3)
+    grid = [(i, j, 6-i-j) for i in range(7) for j in range(7-i)]
+    n = len(grid)
+    a = [[Fraction(prod(x**y for x, y in zip(v, e))) for e in grid]+
+         [Fraction(i == j) for j in range(n)] for i, v in enumerate(grid)]
+    for j in range(n):
+        k = next(i for i in range(j, n) if a[i][j])
+        a[j], a[k] = a[k], a[j]
+        a[j] = [v/a[j][j] for v in a[j]]
+        for i in range(n):
+            if i != j and a[i][j]:
+                a[i] = [x-a[i][j]*y for x, y in zip(a[i], a[j])]
+    check(all(a[i][j] == (i == j) for i in range(n) for j in range(n)))
+    inv = [row[n:] for row in a]
+
+    # Evaluate a positive constant multiple of the cleared sextic.
+    def value(x):
+        d = [sum(t[i, j, k]*x[i]*x[j] for i in I for j in I) for k in I]
+        ell = sum(m[i]*x[i]*(prod(r)//r[i]) for i in I)
+        other = sum(m[i]**2*x[i]*r[i]*(prod(d)//d[i]) for i in I)
+        return upper.numerator*prod(r)*prod(d)-upper.denominator*ell*other
+
+    def covers(vertices):
+        vals = [value([sum(row[i]*w for row, w in zip(vertices, v)) for i in I])
+                for v in grid]
+        return all(sum(x*y for x, y in zip(row, vals)) >= 0 for row in inv)
+
+    # Keep one common denominator per triangle by doubling the vertices.
+    pending = [(0, [(1, 0, 0), (0, 1, 0), (0, 0, 1)])]
+    visits = maximum = 0
+    while pending:
+        depth, vs = pending.pop()
+        visits += 1
+        maximum = max(maximum, depth)
+        if covers(vs):
+            continue
+        check(depth < 60)
+        _, i, j = max((sum((x-y)**2 for x, y in zip(vs[i], vs[j])), i, j)
+                      for i in I for j in range(i+1, 3))
+        middle = tuple(x+y for x, y in zip(vs[i], vs[j]))
+        for side in (i, j):
+            child = [tuple(2*x for x in v) for v in vs]
+            child[side] = middle
+            pending.append((depth+1, child))
+    print("sextic visits", visits, "maximum depth", maximum)
+
+
+def bent(stream):
+    I = range(3)
+    triples = list(product(I, repeat=3))
+    table = [
+        [2671573295, 5177774000, 8901921280],
+        [8795952200, 24445230320, 47297550720],
+        [20489571200, 52848942720, 136238569600],
+        [22837898720, 131535348532, 260837483200],
+        [50799114240, 313803628320, 782463166240],
+        [121045084160, 723871861440, 2397863140720]]
+    pairs = [(i, j) for i in I for j in I if i <= j]
+    t = {}
+    for line in stream:
+        i, j, k, v = map(int, line.split())
+        key = (i-1, j-1, k-1)
+        check(key in triples and key not in t)
+        check(v == table[pairs.index(tuple(sorted(key[:2])))][k-1])
+        t[key] = v*23998464
+    check(sorted(t) == triples and sum(t.values()) == 157168473449103986688)
+    m = [119992320, 671956992, 1919877120]
+    q = [422998, 830999, 1000000]
+    r = [986342, 995871, 1000000]
+    mass = sum(a*b for a, b in zip(m, q))
+    check(mass == 2529029219770368)
+    cost = sum(Fraction(q[k], r[k]**2) *
+               sum(t[i, j, k]*q[i]*r[i]*q[j]*r[j] for i in I for j in I)
+               for k in I)
+    ratio = mass**3/cost
+    print("P", ratio)
+    rate(63, mass, cost, 21367980292)
+    upper = ratio*Fraction(10**11+1, 10**11)
+    sextic_bound(t, m, r, upper)
+    rate(63, mass, mass**3/upper, 21367980292)
+
+
 if __name__ == "__main__":
+    import sys
     elementary()
     shortened()
+    bent(sys.stdin)
