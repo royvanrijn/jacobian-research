@@ -203371,6 +203371,231 @@
           ]
         },
         {
+          "checker": "combinatorics/replay/theta_grassmann.py",
+          "artifact_hash": "sha256:afe342745e4252e63d85eaf0cad29a1229d25e8775f5c77f1420d6283a068c2d",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/THETA_GRASSMANN.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/theta_grassmann.py"
+          ],
+          "id": "COMB-UBC-PLANE-READINGS",
+          "title": "One pivot reads every plane of a common alternating form",
+          "scope": "For t≥2 a pool of at most 17t+1 fixed primes reads any list of binary planes by single second bits with 2t factors, including one moving prime. All outputs lie in the evaluation code. On the half meeting the pivot the form is uniform. On the other half it is a wedge of two independent uniform covectors.",
+          "proof_type": "written with finite checks",
+          "verification_note": "Finite binary checks through t=5 test the kernel and evaluation identities. The arithmetic comparison retains the manuscript review boundary.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_GRASSMANN.md",
+              "sha256": "5898a0961fa496a63e5ef3066784d8d1bd4d9a251aecb0bc40bf738c5d3f6cd7",
+              "locator": "Model and arithmetic inputs and Theorem 1 (One pivot)"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Selected fraction",
+              "sense": "exact",
+              "domain": "One pivot meeting the moving prime in the plane construction",
+              "units": "relative density",
+              "expression": "1/2"
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/theta_grassmann.py",
+          "artifact_hash": "sha256:afe342745e4252e63d85eaf0cad29a1229d25e8775f5c77f1420d6283a068c2d",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/THETA_GRASSMANN.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/theta_grassmann.py"
+          ],
+          "id": "COMB-UBC-PLANE-POOL",
+          "title": "Using omitted basis primes to cut out planes",
+          "scope": "For polynomially many planes in binary dimension t the same laws use at most 4t+O(√(t log t)) fixed primes and at most 3t/2+O(√(t log t)) factors per index. Both inputs may involve later vertices in the deletion argument.",
+          "proof_type": "written with finite checks",
+          "verification_note": "The binary replay includes a [15,6,6] puncturing with twelve fixed vertices. It tests no global lifts or actual coefficient values.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_GRASSMANN.md",
+              "sha256": "5898a0961fa496a63e5ef3066784d8d1bd4d9a251aecb0bc40bf738c5d3f6cd7",
+              "locator": "Theorem 2, Deleting any core vertices, Counting helpers and factors and A finite puncturing and replay"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Fixed prime count",
+              "sense": "upper",
+              "domain": "Prescribed polynomial-size lists of binary planes in dimension t",
+              "units": "primes",
+              "expression": "4t+O(√(t log t))"
+            },
+            {
+              "quantity": "Maximum index width",
+              "sense": "upper",
+              "domain": "Prescribed polynomial-size lists of binary planes in dimension t",
+              "units": "prime factors",
+              "expression": "3t/2+O(√(t log t))"
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/theta_grassmann.py",
+          "artifact_hash": "sha256:afe342745e4252e63d85eaf0cad29a1229d25e8775f5c77f1420d6283a068c2d",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/THETA_GRASSMANN.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/theta_grassmann.py"
+          ],
+          "id": "COMB-UBC-GRASSMANN-GV",
+          "title": "The Gilbert–Varshamov rate from one moving prime",
+          "scope": "For K=binom(t,2) and K/n→R in (0,1), a random n-plane puncturing has dimension K with high probability and distance fraction tending in probability to min(3/8,H₂⁻¹(1−R)). For 0<δ<3/8 one moving prime realizes the limiting rate 1−H₂(δ) with d≥ceil(δn), O(√n) fixed primes and selected fraction 1/2. At 3/8 distance is taken in the limit.",
+          "proof_type": "written with finite checks",
+          "verification_note": "Exact spectra through t=5 supplement the written proof. Exceptional puncturings need not follow the random limit. Densities fix the finite construction first.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_GRASSMANN.md",
+              "sha256": "5898a0961fa496a63e5ef3066784d8d1bd4d9a251aecb0bc40bf738c5d3f6cd7",
+              "locator": "Theorem 3 (Random puncturing) and A finite puncturing and replay"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Typical relative distance",
+              "sense": "exact",
+              "domain": "Random distinct planes with binom(t,2)/n→R in (0,1)",
+              "units": "limit in probability",
+              "expression": "min(3/8,H₂⁻¹(1−R))"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/THETA_GRASSMANN.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-UBC-SECOND-BIT-CAPACITY",
+          "title": "Quadratic information capacity of single second bits",
+          "scope": "For m≥3 fixed primes and one moving prime, with each first bit globally zero, the law is a mixture of at most 2^(2m+1) affine plane evaluation laws. Any uniform selected support has at most binom(m−1,2)+2m+1 bits of information. The coordinate triples give binom(m−1,2) independent bits on half the primes.",
+          "proof_type": "written",
+          "verification_note": "This counts information without a distance requirement. No prime-height bound is used.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_GRASSMANN.md",
+              "sha256": "5898a0961fa496a63e5ef3066784d8d1bd4d9a251aecb0bc40bf738c5d3f6cd7",
+              "locator": "Proposition 4 (A finite mixture) and the coordinate-plane construction"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Selected information",
+              "sense": "upper",
+              "domain": "Uniform supports from m≥3 fixed primes and one moving prime with identically zero first bits",
+              "units": "bits",
+              "expression": "binom(m−1,2)+2m+1"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/THETA_GRASSMANN.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-UBC-SECOND-BIT-DISTANCE",
+          "title": "A distance ceiling and sharp prime costs at three eighths",
+          "scope": "For uniform codes, including nonlinear ones, of length n and k=Ω(n) information bits with m=O(√n) fixed primes, one moving prime and selection density bounded below, single second bits with globally zero first bits give d≤3n/8−(3/16−o(1))√(2k). At limiting relative distance 3/8 the optimal leading constants in units of √(2k) are 4 fixed primes and 3/2 factors per index, attained together.",
+          "proof_type": "written",
+          "verification_note": "The selector may inspect the output. The upper endpoint is asymptotic. The rate of exceptional designs below the ceiling is not bounded by the random puncturing theorem.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_GRASSMANN.md",
+              "sha256": "5898a0961fa496a63e5ef3066784d8d1bd4d9a251aecb0bc40bf738c5d3f6cd7",
+              "locator": "Theorem 5 (Distance and costs), with endpoint attainment by Theorems 2–3"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Limiting relative distance",
+              "sense": "upper",
+              "domain": "Positive-rate uniform second-bit codes with one moving prime, square-root pool and density bounded below",
+              "units": "fraction",
+              "expression": "3/8"
+            },
+            {
+              "quantity": "Minimum leading fixed pool constant",
+              "sense": "exact",
+              "domain": "Positive rate and limiting distance 3/8 in the square-root pool model with density bounded below",
+              "units": "multiples of √(2k)",
+              "expression": "4"
+            },
+            {
+              "quantity": "Minimum leading maximum factor constant",
+              "sense": "exact",
+              "domain": "Positive rate and limiting distance 3/8 in the square-root pool model with density bounded below",
+              "units": "multiples of √(2k)",
+              "expression": "3/2"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/THETA_GRASSMANN.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-UBC-SECOND-BIT-PIVOT",
+          "title": "A common pivot direction is forced at half density",
+          "scope": "For uniform linear second-bit codes of dimension k with k/m→∞ and one moving prime, any selection of density at least 1/2 eventually has density exactly 1/2. The nonconstant kernels share a nonzero vector a and the row test z(a)=1 already gives the same uniform law.",
+          "proof_type": "written",
+          "verification_note": "The forced direction may be a linear combination of prime vertices. The exact density upper bound uses a linear target.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_GRASSMANN.md",
+              "sha256": "5898a0961fa496a63e5ef3066784d8d1bd4d9a251aecb0bc40bf738c5d3f6cd7",
+              "locator": "Theorem 6 (A common direction is forced)"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Selection density",
+              "sense": "upper",
+              "domain": "Linear second-bit outputs with k/m→∞, eventually, with an arbitrary selector",
+              "units": "relative density",
+              "expression": "1/2"
+            }
+          ]
+        },
+        {
           "checker": null,
           "artifact_hash": null,
           "independent_replay": false,
@@ -210886,6 +211111,7 @@
         "Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.",
         "Direct four-vertex Pfaffian checks on one fixed subset per bit obey a dimension-distance obstruction to expansion. Two-term equalities between different readings of the same bit permit expanding check graphs. The degree-four lift after merging gives rate at least 1/4, relative distance above 1/128 and linear-time correction of a fixed fraction with high probability. No efficiency estimate for finding a prescribed message prime.",
         "When the first bit vanishes identically, the next bit reads every binary linear code directly. Every output belongs to the code, and selection by two adjacencies gives uniform words on three quarters of admissible primes. This is optimal for the parity code under selection by rows and fixed congruences.",
+        "For codes chosen by puncturing the binary Grassmannian, a single pivot gives the Gilbert–Varshamov rate through limiting distance 3/8 with O(√n) fixed primes and one moving prime. In this positive-rate regime half the admissible primes is optimal for uniform linear codes. The 3/8 ceiling allows nonlinear codes at any selection density bounded below.",
         "The dimension-eleven minimum lies between 33 and 35. Length 33 requires an odd word. Below 35 a projective example must have trivial coordinate automorphism group. Both marked lengths require minimum words meeting in five positions. The maximum number of zero-sum cliques through an edge is at most ten, and at least two at marked length 34.",
         "With consecutive prime columns in the 431 graph and independently sampled row primes, the threshold for eventual minimality is log₂(4/3)/2. At equality the limiting relative minimum intersection is zero. This uses the imported Dedekind ERH theorem.",
         "The two deterministic prime constructions at 431 attain limiting rate log₂(4/3)/2. Classical density suffices for termination. Polynomial prime sizes use the 31/32 zero-free region and quantitative Chebotarev. Both selection algorithms take exponential time.",
@@ -906513,6 +906739,112 @@
         "assessment": "Condition on the projections to two rows. Separate differences with small ranks in the union bound and correlated pairs in the second moment. Use character orthogonality for span and shorten a sum of two row codes for the universal upper bound."
       },
       {
+        "id": "RULE-COMB-UBC-PLANE-READINGS",
+        "premises": [
+          "COMB-UBC-LAYER-LAW",
+          "ARITH-UBC-PAIRING-ROW",
+          "ARITH-UBC-KEEP-PAIRING",
+          "COMB-UBC-MATCHINGS"
+        ],
+        "conclusion": "COMB-UBC-PLANE-READINGS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_GRASSMANN.md",
+          "sha256": "5898a0961fa496a63e5ef3066784d8d1bd4d9a251aecb0bc40bf738c5d3f6cd7",
+          "locator": "Model and arithmetic inputs and Theorem 1 (One pivot)"
+        },
+        "assessment": "Cut each old kernel down to a pivot plus a plane using shared helpers. Pull back the preserved pairing by the row correction. On the complementary rows evaluate the wedge of the row and a uniform extension."
+      },
+      {
+        "id": "RULE-COMB-UBC-PLANE-POOL",
+        "premises": [
+          "COMB-UBC-PLANE-READINGS",
+          "ARITH-UBC-PAIRING-ROW",
+          "ARITH-UBC-KEEP-PAIRING",
+          "EXT-HECKE-CT-SUM-INTERSECTION",
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "EXT-HECKE-RADO-RELAXED-LIFT",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "ARITH-UBC-GRAPH-KERNEL"
+        ],
+        "conclusion": "COMB-UBC-PLANE-POOL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_GRASSMANN.md",
+          "sha256": "5898a0961fa496a63e5ef3066784d8d1bd4d9a251aecb0bc40bf738c5d3f6cd7",
+          "locator": "Theorem 2, Deleting any core vertices, Counting helpers and factors and A finite puncturing and replay"
+        },
+        "assessment": "Maintain the single-deletion identities at all vertices by simultaneous local vanishing of the global lifts. Use them with helpers and the moving prime present. Random basis supports and shared annihilators bound both costs."
+      },
+      {
+        "id": "RULE-COMB-UBC-GRASSMANN-GV",
+        "premises": [
+          "COMB-UBC-PLANE-READINGS"
+        ],
+        "conclusion": "COMB-UBC-GRASSMANN-GV",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_GRASSMANN.md",
+          "sha256": "5898a0961fa496a63e5ef3066784d8d1bd4d9a251aecb0bc40bf738c5d3f6cd7",
+          "locator": "Theorem 3 (Random puncturing) and A finite puncturing and replay"
+        },
+        "assessment": "Separate low ranks using the binary Grassmann weight formula. Use near-fair high ranks for a first moment bound, then pack forms of large pairwise rank distance for the matching typical upper limit."
+      },
+      {
+        "id": "RULE-COMB-UBC-SECOND-BIT-CAPACITY",
+        "premises": [
+          "COMB-UBC-LAYER-LAW",
+          "ARITH-UBC-PAIRING-ROW",
+          "COMB-UBC-MATCHINGS"
+        ],
+        "conclusion": "COMB-UBC-SECOND-BIT-CAPACITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_GRASSMANN.md",
+          "sha256": "5898a0961fa496a63e5ef3066784d8d1bd4d9a251aecb0bc40bf738c5d3f6cd7",
+          "locator": "Proposition 4 (A finite mixture) and the coordinate-plane construction"
+        },
+        "assessment": "The split-place comparison and every residual quadratic character in a wedge relation depend only on the row, the residue modulo eight and the old quadratic signs. Count the resulting affine images."
+      },
+      {
+        "id": "RULE-COMB-UBC-SECOND-BIT-DISTANCE",
+        "premises": [
+          "COMB-UBC-SECOND-BIT-CAPACITY",
+          "COMB-UBC-PLANE-POOL",
+          "COMB-UBC-GRASSMANN-GV"
+        ],
+        "conclusion": "COMB-UBC-SECOND-BIT-DISTANCE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_GRASSMANN.md",
+          "sha256": "5898a0961fa496a63e5ef3066784d8d1bd4d9a251aecb0bc40bf738c5d3f6cd7",
+          "locator": "Theorem 5 (Distance and costs), with endpoint attainment by Theorems 2–3"
+        },
+        "assessment": "Find a dense subset of a large affine component. Count distances on subcodes from contraction by a functional. The common kernel of the small contractions controls both the support deficit and the number of available equations per vertex."
+      },
+      {
+        "id": "RULE-COMB-UBC-SECOND-BIT-PIVOT",
+        "premises": [
+          "COMB-UBC-SECOND-BIT-CAPACITY",
+          "ARITH-UBC-PAIRING-ROW",
+          "COMB-UBC-MATCHINGS"
+        ],
+        "conclusion": "COMB-UBC-SECOND-BIT-PIVOT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_GRASSMANN.md",
+          "sha256": "5898a0961fa496a63e5ef3066784d8d1bd4d9a251aecb0bc40bf738c5d3f6cd7",
+          "locator": "Theorem 6 (A common direction is forced)"
+        },
+        "assessment": "Use all-ones probabilities on information positions with independent kernels and then on independent quotient planes. Off-pivot support is small. Matching masses on cosets of the common evaluation space gives exact equality."
+      },
+      {
         "id": "RULE-COMB-UBC-MINOR-HEIGHT",
         "premises": [
           "EXT-COMB-UBC-PRIME-CLASSES",
@@ -1038843,6 +1039175,15 @@
                 "EXT-HECKE-FOUR-SELMER-RADICAL",
                 "COMB-FOUR-HEIGHTS"
               ]
+            },
+            {
+              "path": "combinatorics/THETA_GRASSMANN.md",
+              "locator": "Deleting any core vertices, Theorem 1.3 and Definition 3.2 on liftable classes and local discrepancies",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-UBC-PLANE-POOL",
+                "EXT-HECKE-RADO-RELAXED-LIFT"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1042883,6 +1043224,16 @@
               "role": "mathematical_input",
               "nodes": [
                 "COMB-EXTERIOR-SYNCHRONIZATION"
+              ]
+            },
+            {
+              "path": "combinatorics/THETA_GRASSMANN.md",
+              "locator": "Deleting any core vertices, Example 4.6, equations (8.2)–(8.4), Theorem 8.4",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-UBC-PLANE-POOL",
+                "EXT-HECKE-CT-SUM-INTERSECTION",
+                "EXT-HECKE-SHAPIRO-PAIRING"
               ]
             }
           ]
@@ -1070435,6 +1070786,29 @@
           "verification_basis": "Inspected the Bessel transform, Petersson factors and positive-sign formula. The extra small-argument saving follows from the power series."
         },
         {
+          "id": "REF-COMB-NOGIN-GRASSMANN",
+          "title": "Codes associated to Grassmannians",
+          "citation": "D. Nogin, Arithmetic, Geometry and Coding Theory (Luminy, 1993), de Gruyter, 1996, pp. 145–154, Theorem 3.",
+          "urls": [
+            "https://www.researchgate.net/publication/245681409_Codes_associated_to_Grassmannians"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected Theorem 3 for the rank spectrum on G(2,m). The binary weight formula is rederived by counting ordered pairs.",
+          "uses": [
+            {
+              "path": "combinatorics/THETA_GRASSMANN.md",
+              "locator": "Theorem 3, binary specialization of the unpunctured weight spectrum",
+              "role": "context",
+              "nodes": [
+                "COMB-UBC-GRASSMANN-GV"
+              ]
+            }
+          ]
+        },
+        {
           "id": "REF-COMB-PUNCTURED-LOW-BIAS",
           "title": "Punctured Low-Bias Codes Behave Like Random Linear Codes",
           "citation": "Venkatesan Guruswami and Jonathan Mosheiff, Discrete Analysis 2024:4, arXiv:2109.11725.",
@@ -1070465,6 +1070839,14 @@
               "role": "context",
               "nodes": [
                 "COMB-EXTERIOR-THRESHOLD"
+              ]
+            },
+            {
+              "path": "combinatorics/THETA_GRASSMANN.md",
+              "locator": "Theorem 3, comparison with Theorem 1 on bias and rate slack",
+              "role": "context",
+              "nodes": [
+                "COMB-UBC-GRASSMANN-GV"
               ]
             }
           ]
@@ -1070531,7 +1070913,8 @@
             "arxiv": "2301.09457"
           },
           "urls": [
-            "https://arxiv.org/pdf/2301.09457#page=4"
+            "https://arxiv.org/pdf/2301.09457#page=4",
+            "https://arxiv.org/pdf/2301.09457#page=12"
           ],
           "local_sources": [],
           "verification": "source_read",
@@ -1070546,6 +1070929,14 @@
               "nodes": [
                 "COMB-TRIFFERENT-SIZE",
                 "GAP-COMB-TRIFFERENT-RATE"
+              ]
+            },
+            {
+              "path": "combinatorics/THETA_GRASSMANN.md",
+              "locator": "Theorem 1, binary affine blocking argument of the proof of Theorem 1.1 at codimension three",
+              "role": "context",
+              "nodes": [
+                "COMB-UBC-PLANE-READINGS"
               ]
             }
           ]
@@ -1469712,6 +1470103,108 @@
           ],
           "gaps": [],
           "explanation": "Binary plane, fibre and distance checks through dimension six, the fixed list of length 64 and 14 direct theta coefficients for E2.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/THETA_GRASSMANN.md",
+          "sha256": "5898a0961fa496a63e5ef3066784d8d1bd4d9a251aecb0bc40bf738c5d3f6cd7",
+          "role": "proof",
+          "claims": [
+            "COMB-UBC-PLANE-READINGS",
+            "COMB-UBC-PLANE-POOL",
+            "COMB-UBC-GRASSMANN-GV",
+            "COMB-UBC-SECOND-BIT-CAPACITY",
+            "COMB-UBC-SECOND-BIT-DISTANCE",
+            "COMB-UBC-SECOND-BIT-PIVOT"
+          ],
+          "dependencies": [
+            "COMB-UBC-LAYER-LAW",
+            "ARITH-UBC-PAIRING-ROW",
+            "ARITH-UBC-KEEP-PAIRING",
+            "COMB-UBC-MATCHINGS",
+            "EXT-HECKE-CT-SUM-INTERSECTION",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "EXT-HECKE-RADO-RELAXED-LIFT",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "ARITH-UBC-GRAPH-KERNEL"
+          ],
+          "gaps": [],
+          "explanation": "Pivot selection, simultaneous deletion, random Grassmann puncturings, information and distance bounds, endpoint costs and density rigidity.",
+          "statements": [
+            {
+              "locator": "Theorem 1 (One pivot).",
+              "kind": "theorem",
+              "line": 59,
+              "title": "Theorem 1 (One pivot).",
+              "nodes": [
+                "COMB-UBC-PLANE-READINGS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 2 (Smaller pool for polynomially many planes).",
+              "kind": "theorem",
+              "line": 115,
+              "title": "Theorem 2 (Smaller pool for polynomially many planes).",
+              "nodes": [
+                "COMB-UBC-PLANE-POOL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 3 (Random puncturing).",
+              "kind": "theorem",
+              "line": 262,
+              "title": "Theorem 3 (Random puncturing).",
+              "nodes": [
+                "COMB-UBC-GRASSMANN-GV"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition 4 (A finite mixture).",
+              "kind": "proposition",
+              "line": 349,
+              "title": "Proposition 4 (A finite mixture).",
+              "nodes": [
+                "COMB-UBC-SECOND-BIT-CAPACITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 5 (Distance and costs).",
+              "kind": "theorem",
+              "line": 394,
+              "title": "Theorem 5 (Distance and costs).",
+              "nodes": [
+                "COMB-UBC-SECOND-BIT-DISTANCE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 6 (A common direction is forced).",
+              "kind": "theorem",
+              "line": 492,
+              "title": "Theorem 6 (A common direction is forced).",
+              "nodes": [
+                "COMB-UBC-SECOND-BIT-PIVOT"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/theta_grassmann.py",
+          "sha256": "afe342745e4252e63d85eaf0cad29a1229d25e8775f5c77f1420d6283a068c2d",
+          "role": "evidence",
+          "claims": [
+            "COMB-UBC-PLANE-READINGS",
+            "COMB-UBC-PLANE-POOL",
+            "COMB-UBC-GRASSMANN-GV"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Binary plane support, row, wedge and spectrum checks through dimension five and a length-15 puncturing.",
           "statements": []
         },
         {

@@ -1637,6 +1637,15 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | COMB-EXTERIOR-DISTANCES | proved | Minimum distance | Fixed list of 64 three-spaces in E4 at m=6, 56080 words | exact: 14 |  |
 | COMB-EXTERIOR-THRESHOLD | proved | Supremum of limiting rates | Injective lists of binary three-spaces with positive limiting lower relative distance as m grows | exact: 63/128 |  |
 | COMB-EXTERIOR-THRESHOLD | proved | Limiting upper relative distance | Injective lists of binary three-spaces as m grows | upper: 21/64 |  |
+| COMB-UBC-PLANE-READINGS | proved | Selected fraction | One pivot meeting the moving prime in the plane construction | exact: 1/2 |  |
+| COMB-UBC-PLANE-POOL | proved | Fixed prime count | Prescribed polynomial-size lists of binary planes in dimension t | upper: 4t+O(√(t log t)) |  |
+| COMB-UBC-PLANE-POOL | proved | Maximum index width | Prescribed polynomial-size lists of binary planes in dimension t | upper: 3t/2+O(√(t log t)) |  |
+| COMB-UBC-GRASSMANN-GV | proved | Typical relative distance | Random distinct planes with binom(t,2)/n→R in (0,1) | exact: min(3/8,H₂⁻¹(1−R)) |  |
+| COMB-UBC-SECOND-BIT-CAPACITY | proved | Selected information | Uniform supports from m≥3 fixed primes and one moving prime with identically zero first bits | upper: binom(m−1,2)+2m+1 |  |
+| COMB-UBC-SECOND-BIT-DISTANCE | proved | Limiting relative distance | Positive-rate uniform second-bit codes with one moving prime, square-root pool and density bounded below | upper: 3/8 |  |
+| COMB-UBC-SECOND-BIT-DISTANCE | proved | Minimum leading fixed pool constant | Positive rate and limiting distance 3/8 in the square-root pool model with density bounded below | exact: 4 |  |
+| COMB-UBC-SECOND-BIT-DISTANCE | proved | Minimum leading maximum factor constant | Positive rate and limiting distance 3/8 in the square-root pool model with density bounded below | exact: 3/2 |  |
+| COMB-UBC-SECOND-BIT-PIVOT | proved | Selection density | Linear second-bit outputs with k/m→∞, eventually, with an arbitrary selector | upper: 1/2 |  |
 | COMB-UBC-MINOR-HEIGHT | proved | Sufficient maximum prime | m,r≥1 and u=m+ceil(log₂(r+1)), r representatives per column | upper: max(2^(8m+520)u^22, 2^(m+15)ru) |  |
 | COMB-UBC-HEIGHT-ORDER | proved | Worst-case maximum prime bit length | N=2^k, unrestricted lengths at optimal order | upper: O(√(Nk)) |  |
 | COMB-UBC-HEIGHT-ORDER | proved | Worst-case maximum index bit length | N=2^k, unrestricted lengths at optimal order | upper: O(N) |  |

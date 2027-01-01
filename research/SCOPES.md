@@ -134404,6 +134404,8 @@ Direct four-vertex Pfaffian checks on one fixed subset per bit obey a dimension-
 
 When the first bit vanishes identically, the next bit reads every binary linear code directly. Every output belongs to the code, and selection by two adjacencies gives uniform words on three quarters of admissible primes. This is optimal for the parity code under selection by rows and fixed congruences.
 
+For codes chosen by puncturing the binary Grassmannian, a single pivot gives the Gilbert–Varshamov rate through limiting distance 3/8 with O(√n) fixed primes and one moving prime. In this positive-rate regime half the admissible primes is optimal for uniform linear codes. The 3/8 ceiling allows nonlinear codes at any selection density bounded below.
+
 The dimension-eleven minimum lies between 33 and 35. Length 33 requires an odd word. Below 35 a projective example must have trivial coordinate automorphism group. Both marked lengths require minimum words meeting in five positions. The maximum number of zero-sum cliques through an edge is at most ten, and at least two at marked length 34.
 
 With consecutive prime columns in the 431 graph and independently sampled row primes, the threshold for eventual minimality is log₂(4/3)/2. At equality the limiting relative minimum intersection is zero. This uses the imported Dedekind ERH theorem.
@@ -135577,6 +135579,90 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Written first and second moment proof including the single small rank exception and the full span estimate. No boundary assertion, fast construction, simultaneous prime cutoff or optimal deterministic tradeoff at a fixed positive distance.
+
+### COMB-UBC-PLANE-READINGS
+
+[One pivot reads every plane of a common alternating form](combinatorics/THETA_GRASSMANN.md)
+
+**Exact scope:** For t≥2 a pool of at most 17t+1 fixed primes reads any list of binary planes by single second bits with 2t factors, including one moving prime. All outputs lie in the evaluation code. On the half meeting the pivot the form is uniform. On the other half it is a wedge of two independent uniform covectors.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Finite binary checks through t=5 test the kernel and evaluation identities. The arithmetic comparison retains the manuscript review boundary.
+
+### COMB-UBC-PLANE-POOL
+
+[Using omitted basis primes to cut out planes](combinatorics/THETA_GRASSMANN.md)
+
+**Exact scope:** For polynomially many planes in binary dimension t the same laws use at most 4t+O(√(t log t)) fixed primes and at most 3t/2+O(√(t log t)) factors per index. Both inputs may involve later vertices in the deletion argument.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The binary replay includes a [15,6,6] puncturing with twelve fixed vertices. It tests no global lifts or actual coefficient values.
+
+### COMB-UBC-GRASSMANN-GV
+
+[The Gilbert–Varshamov rate from one moving prime](combinatorics/THETA_GRASSMANN.md)
+
+**Exact scope:** For K=binom(t,2) and K/n→R in (0,1), a random n-plane puncturing has dimension K with high probability and distance fraction tending in probability to min(3/8,H₂⁻¹(1−R)). For 0<δ<3/8 one moving prime realizes the limiting rate 1−H₂(δ) with d≥ceil(δn), O(√n) fixed primes and selected fraction 1/2. At 3/8 distance is taken in the limit.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Exact spectra through t=5 supplement the written proof. Exceptional puncturings need not follow the random limit. Densities fix the finite construction first.
+
+### COMB-UBC-SECOND-BIT-CAPACITY
+
+[Quadratic information capacity of single second bits](combinatorics/THETA_GRASSMANN.md)
+
+**Exact scope:** For m≥3 fixed primes and one moving prime, with each first bit globally zero, the law is a mixture of at most 2^(2m+1) affine plane evaluation laws. Any uniform selected support has at most binom(m−1,2)+2m+1 bits of information. The coordinate triples give binom(m−1,2) independent bits on half the primes.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** This counts information without a distance requirement. No prime-height bound is used.
+
+### COMB-UBC-SECOND-BIT-DISTANCE
+
+[A distance ceiling and sharp prime costs at three eighths](combinatorics/THETA_GRASSMANN.md)
+
+**Exact scope:** For uniform codes, including nonlinear ones, of length n and k=Ω(n) information bits with m=O(√n) fixed primes, one moving prime and selection density bounded below, single second bits with globally zero first bits give d≤3n/8−(3/16−o(1))√(2k). At limiting relative distance 3/8 the optimal leading constants in units of √(2k) are 4 fixed primes and 3/2 factors per index, attained together.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The selector may inspect the output. The upper endpoint is asymptotic. The rate of exceptional designs below the ceiling is not bounded by the random puncturing theorem.
+
+### COMB-UBC-SECOND-BIT-PIVOT
+
+[A common pivot direction is forced at half density](combinatorics/THETA_GRASSMANN.md)
+
+**Exact scope:** For uniform linear second-bit codes of dimension k with k/m→∞ and one moving prime, any selection of density at least 1/2 eventually has density exactly 1/2. The nonconstant kernels share a nonzero vector a and the row test z(a)=1 already gives the same uniform law.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The forced direction may be a linear combination of prime vertices. The exact density upper bound uses a linear target.
 
 ### COMB-UBC-MINOR-HEIGHT
 

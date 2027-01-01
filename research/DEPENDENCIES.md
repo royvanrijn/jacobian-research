@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 25270 claim/source nodes, 19860 implication rules and 157 documented equivalence components. conditional: 312; falsified: 55; open: 1057; proved: 23846.
+The graph contains 25276 claim/source nodes, 19866 implication rules and 157 documented equivalence components. conditional: 312; falsified: 55; open: 1057; proved: 23852.
 
 The complete endpoint inventory contains 1271 records. Curated topic obligation lists omit 162 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -15398,6 +15398,8 @@ Direct four-vertex Pfaffian checks on one fixed subset per bit obey a dimension-
 
 When the first bit vanishes identically, the next bit reads every binary linear code directly. Every output belongs to the code, and selection by two adjacencies gives uniform words on three quarters of admissible primes. This is optimal for the parity code under selection by rows and fixed congruences.
 
+For codes chosen by puncturing the binary Grassmannian, a single pivot gives the Gilbert–Varshamov rate through limiting distance 3/8 with O(√n) fixed primes and one moving prime. In this positive-rate regime half the admissible primes is optimal for uniform linear codes. The 3/8 ceiling allows nonlinear codes at any selection density bounded below.
+
 The dimension-eleven minimum lies between 33 and 35. Length 33 requires an odd word. Below 35 a projective example must have trivial coordinate automorphism group. Both marked lengths require minimum words meeting in five positions. The maximum number of zero-sum cliques through an edge is at most ten, and at least two at marked length 34.
 
 With consecutive prime columns in the 431 graph and independently sampled row primes, the threshold for eventual minimality is log₂(4/3)/2. At equality the limiting relative minimum intersection is zero. This uses the imported Dedekind ERH theorem.
@@ -15504,6 +15506,12 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 | [COMB-EXTERIOR-FIBRES](combinatorics/EXTERIOR_CODES.md) | proved | partial | none in declared routes |
 | [COMB-EXTERIOR-DISTANCES](combinatorics/EXTERIOR_CODES.md) | proved | partial | none in declared routes |
 | [COMB-EXTERIOR-THRESHOLD](combinatorics/EXTERIOR_CODES.md) | proved | partial | none in declared routes |
+| [COMB-UBC-PLANE-READINGS](combinatorics/THETA_GRASSMANN.md) | proved | partial | none in declared routes |
+| [COMB-UBC-PLANE-POOL](combinatorics/THETA_GRASSMANN.md) | proved | partial | none in declared routes |
+| [COMB-UBC-GRASSMANN-GV](combinatorics/THETA_GRASSMANN.md) | proved | partial | none in declared routes |
+| [COMB-UBC-SECOND-BIT-CAPACITY](combinatorics/THETA_GRASSMANN.md) | proved | partial | none in declared routes |
+| [COMB-UBC-SECOND-BIT-DISTANCE](combinatorics/THETA_GRASSMANN.md) | proved | partial | none in declared routes |
+| [COMB-UBC-SECOND-BIT-PIVOT](combinatorics/THETA_GRASSMANN.md) | proved | partial | none in declared routes |
 | [COMB-UBC-MINOR-HEIGHT](combinatorics/MINOR_HEIGHTS.md) | proved | partial | none in declared routes |
 | [COMB-UBC-FINITE-SAMPLING](combinatorics/MINOR_HEIGHTS.md) | proved | partial | none in declared routes |
 | [COMB-UBC-HEIGHT-ORDER](combinatorics/MINOR_HEIGHTS.md) | proved | partial | none in declared routes |
@@ -16269,7 +16277,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 86 routes (474 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 86 routes (480 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
