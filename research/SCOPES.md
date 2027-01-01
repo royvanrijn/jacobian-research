@@ -134290,7 +134290,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
-**Computed obligation progress:** 3 falsified; 14 open.
+**Computed obligation progress:** 3 falsified; 15 open.
 
 Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.
 
@@ -134335,6 +134335,8 @@ The Nordstrom–Robinson code has 256 words, the maximum at length 16 and distan
 For Gray images over ℤ/4ℤ the number of odd generator entries in a column determines its least minor order in the given digits. For odd d≥5 and n=2^d the optimal maximum orders over free bases are (d+1)/2 for Kerdock and 3 for the Preparata-like dual. Separately, the total numbers of primes have optimal orders d and √n.
 
 Allowing fixed primes in both residue classes gives four factors per index for Nordstrom–Robinson concatenation and for full-span quadratic codes at all rates below 1−H₂(δ). The shared pivot keeps its pool and affine restriction. Four is optimal for nonaffine codes in this square-minor model.
+
+At the Gilbert–Varshamov rate, trivial kernel and full span hold together with one extra quadratic test on the input entries. Under affine selection alone a matching reaches all rates below min(2/3,T(δ)), including every rate below one half through δ=0.09. The strict gap to the full rate for random graph encoders leaves exceptional linear parts open.
 
 Reusing columns as rows gives uniform exact two-primary groups at every rate below 1−H₂(δ) with at most 2√n+O(1) primes and four factors per data twist. This uses edges among moving primes and 2(n−k)+O(√n) affine equations. Pairings on auxiliary twists at ones change the conditional mass from 2^(−Z) to 2^(−n) in the pivot-ordered iterated limit.
 
@@ -136133,6 +136135,34 @@ The rank-four weights give a strict comparison at every positively charged verte
 **Current blockers:** none in declared routes.
 
 **Verification limits:** The graph theorem gives the same column law for a pivot row in the class 3 modulo four. Counting proves the rate and class bound. The difference-set criterion concerns the specified systematic monomial family.
+
+### COMB-KERNEL-PARITY
+
+[Full span and trivial translation kernel at the Gilbert–Varshamov rate with one quadratic input test](combinatorics/KERNEL_DISTANCE.md)
+
+**Exact scope:** For 0<δ<1/2 and 0<R<1−H₂(δ), systematic length n binary codes of size 2^floor(Rn) have distance at least ceil(δn), full span and trivial translation kernel for all large n. The limiting boundary rate is attainable. Uniform readings use distinct four-prime indices and 2√n+O(1) primes. In addition to affine restrictions one parity of auxiliary four-prime minors is tested. It is quadratic in the cross entries and costs a factor of two in density.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal binary replay through nine bits and symbolic cell tests. The proof uses the fixed-length graph law. The parity test changes the affine-only model. No prime heights or independent replay.
+
+### COMB-KERNEL-GRAPH
+
+[A sharp random graph threshold for four-prime codes with trivial kernel](combinatorics/KERNEL_DISTANCE.md)
+
+**Exact scope:** For fixed 0<δ<1/2 and 0<R<min(2/3,T(δ)), a matching and a small bipartite graph give full-span systematic binary codes of size 2^floor(Rn), distance at least ceil(δn) and trivial translation kernel with high probability. One affine restriction gives uniform four-prime readings on 2√n+O(1) primes. Above T(δ) every predetermined graph without isolates fails with high probability for a uniform linear part. A separate random obstruction holds for all bounded polar ranks.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The internal checker tests small stars, spans, periods, two rational rate examples and both layouts. The random converse uses exponential tilting and pairwise independence. It does not exclude exceptional linear parts or settle equality.
 
 ### COMB-FIVE-22
 
@@ -138178,6 +138208,7 @@ The rank-four weights give a strict comparison at every positively charged verte
 - **GAP-COMB-TRIFFERENT-PROJECTIVE** (mathematical; open): Does any ternary projective point set S have mean 3^(−rank of the zero section) below (√5/3)^|S| over all functionals including zero?
 - **GAP-COMB-ODD-SINGLE-COEFFICIENT** (mathematical; open): For odd prime ℓ, can one fixed half-integral-weight form give uniform words of all labelled linear codes through single normalized squarefree coefficients at fixed multipliers times one moving prime?
 - **GAP-COMB-BINARY-23-128** (mathematical; open): Can a binary code of length 23 and minimum distance at least ten contain 128 words?
+- **GAP-COMB-KERNEL-AFFINE** (mathematical; open): Can uniform four-prime readings on one affine restriction and O(√n) primes attain every 0<R<min(1/2,1−H₂(δ)) for 0<δ<1/2 with full affine span and trivial translation kernel?
 
 Tracked obligations from the catalogue:
 
@@ -138195,6 +138226,7 @@ Tracked obligations from the catalogue:
 - **GAP-COMB-TRIFFERENT-PROJECTIVE — mathematical; open.** [Does any ternary projective point set S have mean 3^(−rank of the zero section) below (√5/3)^\|S\| over all functionals including zero?](combinatorics/PROJECTIVE_TRIFFERENT.md)
 - **GAP-COMB-ODD-SINGLE-COEFFICIENT — mathematical; open.** [For odd prime ℓ, can one fixed half-integral-weight form give uniform words of all labelled linear codes through single normalized squarefree coefficients at fixed multipliers times one moving prime?](combinatorics/ODD_PRIME_CODES.md)
 - **GAP-COMB-BINARY-23-128 — mathematical; open.** [Can a binary code of length 23 and minimum distance at least ten contain 128 words?](combinatorics/BINARY_23_UPPER.md)
+- **GAP-COMB-KERNEL-AFFINE — mathematical; open.** [Can uniform four-prime readings on one affine restriction and O(√n) primes attain every 0<R<min(1/2,1−H₂(δ)) for 0<δ<1/2 with full affine span and trivial translation kernel?](combinatorics/KERNEL_DISTANCE.md)
 
 ## Formal verification
 

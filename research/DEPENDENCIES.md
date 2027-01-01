@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 25211 claim/source nodes, 19828 implication rules and 157 documented equivalence components. conditional: 312; falsified: 55; open: 1050; proved: 23794.
+The graph contains 25214 claim/source nodes, 19830 implication rules and 157 documented equivalence components. conditional: 312; falsified: 55; open: 1051; proved: 23796.
 
-The complete endpoint inventory contains 1264 records. Curated topic obligation lists omit 161 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 1265 records. Curated topic obligation lists omit 161 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -38,10 +38,10 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Dixmier and Weyl algebras | 33 | 8 | 2 | 23 | 1 | 11 |
 | Meridional rank | 26 | 3 | 3 | 20 | 4 | 4 |
 | Arithmetic fibres, discriminants and restricted-prime sums | 712 | 156 | 3 | 553 | 72 | 340 |
-| Combinatorics | 20 | 0 | 4 | 16 | 2 | 7 |
+| Combinatorics | 21 | 0 | 4 | 17 | 2 | 8 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
 | Set theory and determinacy | 6 | 0 | 0 | 6 | 0 | 3 |
-| **Distinct endpoints** | 1264 | 320 | 34 | 910 | 161 | 512 |
+| **Distinct endpoints** | 1265 | 320 | 34 | 911 | 161 | 513 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -15311,7 +15311,7 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
-**Computed obligation progress:** 3 falsified; 14 open.
+**Computed obligation progress:** 3 falsified; 15 open.
 
 Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.
 
@@ -15356,6 +15356,8 @@ The Nordstrom–Robinson code has 256 words, the maximum at length 16 and distan
 For Gray images over ℤ/4ℤ the number of odd generator entries in a column determines its least minor order in the given digits. For odd d≥5 and n=2^d the optimal maximum orders over free bases are (d+1)/2 for Kerdock and 3 for the Preparata-like dual. Separately, the total numbers of primes have optimal orders d and √n.
 
 Allowing fixed primes in both residue classes gives four factors per index for Nordstrom–Robinson concatenation and for full-span quadratic codes at all rates below 1−H₂(δ). The shared pivot keeps its pool and affine restriction. Four is optimal for nonaffine codes in this square-minor model.
+
+At the Gilbert–Varshamov rate, trivial kernel and full span hold together with one extra quadratic test on the input entries. Under affine selection alone a matching reaches all rates below min(2/3,T(δ)), including every rate below one half through δ=0.09. The strict gap to the full rate for random graph encoders leaves exceptional linear parts open.
 
 Reusing columns as rows gives uniform exact two-primary groups at every rate below 1−H₂(δ) with at most 2√n+O(1) primes and four factors per data twist. This uses edges among moving primes and 2(n−k)+O(√n) affine equations. Pairings on auxiliary twists at ones change the conditional mass from 2^(−Z) to 2^(−n) in the pivot-ordered iterated limit.
 
@@ -15528,6 +15530,8 @@ The rank-four weights give a strict comparison at every positively charged verte
 | [COMB-UBC-OCTACODE](../unpublished/universal-binary-codes/main.tex) | proved | partial | none in declared routes |
 | [COMB-UBC-GRAY](../unpublished/universal-binary-codes/main.tex) | proved | partial | none in declared routes |
 | [COMB-FIVE-ASYMPTOTIC](combinatorics/FIVE_FACTOR_CODES.md) | proved | partial | none in declared routes |
+| [COMB-KERNEL-PARITY](combinatorics/KERNEL_DISTANCE.md) | proved | partial | none in declared routes |
+| [COMB-KERNEL-GRAPH](combinatorics/KERNEL_DISTANCE.md) | proved | partial | none in declared routes |
 | [COMB-FIVE-22](combinatorics/FIVE_FACTOR_CODES.md) | proved | partial | none in declared routes |
 | [COMB-FIVE-23](combinatorics/FIVE_FACTOR_CODES.md) | proved | complete | none in declared routes |
 | [COMB-BINARY-23-UPPER](combinatorics/BINARY_23_UPPER.md) | proved | complete | none in declared routes |
@@ -15678,6 +15682,7 @@ The rank-four weights give a strict comparison at every positively charged verte
 | GAP-COMB-CODE-LINEAR-CUBE | mathematical | open | partial | Can O(m+1) distinct primes in disjoint blocks realise all the prescribed elementary groups simultaneously at rank zero on the full cube for every length-m code? | GAP-COMB-CODE-LINEAR-CUBE (open) |
 | GAP-COMB-KEMPE-ADJACENT | mathematical | open | partial | Without a catalogue or the Four Colour Theorem, on every simple sphere triangulation after the small separator reductions with four-colourable contractions, find some edge of type 5,5 or 5,6 and a Kempe class of the double deletion containing both a transfer and a filling. | GAP-COMB-KEMPE-ADJACENT (open) |
 | GAP-COMB-KEMPE-PRESCRIBED | mathematical | falsified | complete | For every simple sphere triangulation and degree-five vertex, every trapped Kempe class on the deletion supplies at most three cuts whose sum extends to a first bit of a proper four-colouring. | none in declared routes |
+| GAP-COMB-KERNEL-AFFINE | mathematical | open | partial | Can uniform four-prime readings on one affine restriction and O(√n) primes attain every 0<R<min(1/2,1−H₂(δ)) for 0<δ<1/2 with full affine span and trivial translation kernel? | GAP-COMB-KERNEL-AFFINE (open) |
 | GAP-COMB-ODD-SINGLE-COEFFICIENT | mathematical | open | partial | For odd prime ℓ, can one fixed half-integral-weight form give uniform words of all labelled linear codes through single normalized squarefree coefficients at fixed multipliers times one moving prime? | GAP-COMB-ODD-SINGLE-COEFFICIENT (open) |
 | GAP-COMB-PAIRING-STRICT | mathematical | open | partial | For simple sphere triangulations of order at least nine prove 60L>P without invoking the Four Colour Theorem or an unavoidable catalogue. L is the rank-four star sum and P counts labelled Petersen maps on the dual. | GAP-COMB-PAIRING-STRICT (open) |
 | GAP-COMB-PARITY-CYCLE | mathematical | falsified | complete | In the cubic dual of every simple sphere triangulation, if a perfect matching has exactly two odd complementary cycles joined by a specified matching edge, some alternating cycle through that edge exchanges the matching to one with only even complementary cycles. | none in declared routes |
@@ -16220,7 +16225,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 86 routes (418 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 86 routes (421 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

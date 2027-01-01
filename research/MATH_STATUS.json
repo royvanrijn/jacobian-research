@@ -204873,6 +204873,90 @@
           ]
         },
         {
+          "checker": "combinatorics/replay/check_kernel_distance.py",
+          "artifact_hash": "sha256:b3a4306c7bcf1fb60a9ba238e58baf2c59604c971b840d333a2c906fee1af6a0",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/KERNEL_DISTANCE.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_kernel_distance.py"
+          ],
+          "id": "COMB-KERNEL-PARITY",
+          "title": "Full span and trivial translation kernel at the Gilbert–Varshamov rate with one quadratic input test",
+          "scope": "For 0<δ<1/2 and 0<R<1−H₂(δ), systematic length n binary codes of size 2^floor(Rn) have distance at least ceil(δn), full span and trivial translation kernel for all large n. The limiting boundary rate is attainable. Uniform readings use distinct four-prime indices and 2√n+O(1) primes. In addition to affine restrictions one parity of auxiliary four-prime minors is tested. It is quadratic in the cross entries and costs a factor of two in density.",
+          "proof_type": "written with finite checks",
+          "verification_note": "Internal binary replay through nine bits and symbolic cell tests. The proof uses the fixed-length graph law. The parity test changes the affine-only model. No prime heights or independent replay.",
+          "sources": [
+            {
+              "path": "combinatorics/KERNEL_DISTANCE.md",
+              "sha256": "0c93a55e6177b0bf42f7ce579164ce5fe47054699aaf164588bf03118aabff8f",
+              "locator": "Periods and polar forms, Theorem 1 and Packing the readings"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Achievable limiting rate",
+              "sense": "lower",
+              "domain": "Full-span systematic binary codes with trivial translation kernel, relative distance at least δ in (0,1/2), mixed four-prime readings with one extra quadratic equation",
+              "units": "bits per position",
+              "expression": "1−H₂(δ)"
+            },
+            {
+              "quantity": "Maximum dimension of a contained affine subspace",
+              "sense": "exact",
+              "domain": "Theorem 1 with k input bits and the shared sum of matched products",
+              "units": "dimensions",
+              "expression": "ceil(k/2)"
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_kernel_distance.py",
+          "artifact_hash": "sha256:b3a4306c7bcf1fb60a9ba238e58baf2c59604c971b840d333a2c906fee1af6a0",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/KERNEL_DISTANCE.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_kernel_distance.py"
+          ],
+          "id": "COMB-KERNEL-GRAPH",
+          "title": "A sharp random graph threshold for four-prime codes with trivial kernel",
+          "scope": "For fixed 0<δ<1/2 and 0<R<min(2/3,T(δ)), a matching and a small bipartite graph give full-span systematic binary codes of size 2^floor(Rn), distance at least ceil(δn) and trivial translation kernel with high probability. One affine restriction gives uniform four-prime readings on 2√n+O(1) primes. Above T(δ) every predetermined graph without isolates fails with high probability for a uniform linear part. A separate random obstruction holds for all bounded polar ranks.",
+          "proof_type": "written with finite checks",
+          "verification_note": "The internal checker tests small stars, spans, periods, two rational rate examples and both layouts. The random converse uses exponential tilting and pairwise independence. It does not exclude exceptional linear parts or settle equality.",
+          "sources": [
+            {
+              "path": "combinatorics/KERNEL_DISTANCE.md",
+              "sha256": "0c93a55e6177b0bf42f7ce579164ce5fe47054699aaf164588bf03118aabff8f",
+              "locator": "Periods and polar forms, Theorem 2, Proposition 3 and Packing the readings"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Achievable asymptotic rate",
+              "sense": "lower",
+              "domain": "Trivial-kernel full-span codes of relative distance at least δ in (0,1/2) with mixed four-prime minors and affine selection",
+              "units": "bits per position",
+              "expression": "min(2/3,T(δ)) as a supremum, T(δ) defined in Theorem 2"
+            },
+            {
+              "quantity": "Threshold for uniform linear parts",
+              "sense": "upper",
+              "domain": "Systematic quadratic encoders with trivial common radical and fixed coordinate polar ranks at most D≥2, 0<δ<1/2, g=1−H₂(δ)",
+              "units": "bits per position",
+              "expression": "g/(1+g(1−(1−δ)^D)/D)"
+            }
+          ]
+        },
+        {
           "checker": "combinatorics/replay/check_five_factor_codes.py",
           "artifact_hash": "sha256:5e7aad5a8b2de97febcdfc19f83877ccbd7bc418363c467d874bc3a2437e564a",
           "independent_replay": false,
@@ -209621,6 +209705,12 @@
           "kind": "mathematical",
           "question": "Can a binary code of length 23 and minimum distance at least ten contain 128 words?",
           "source": "combinatorics/BINARY_23_UPPER.md"
+        },
+        {
+          "node": "GAP-COMB-KERNEL-AFFINE",
+          "kind": "mathematical",
+          "question": "Can uniform four-prime readings on one affine restriction and O(√n) primes attain every 0<R<min(1/2,1−H₂(δ)) for 0<δ<1/2 with full affine span and trivial translation kernel?",
+          "source": "combinatorics/KERNEL_DISTANCE.md"
         }
       ],
       "gap_ids": [
@@ -209640,7 +209730,8 @@
         "GAP-COMB-TRIFFERENT-RATE",
         "GAP-COMB-TRIFFERENT-PROJECTIVE",
         "GAP-COMB-ODD-SINGLE-COEFFICIENT",
-        "GAP-COMB-BINARY-23-128"
+        "GAP-COMB-BINARY-23-128",
+        "GAP-COMB-KERNEL-AFFINE"
       ],
       "scope_notes": [
         "Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.",
@@ -209665,6 +209756,7 @@
         "The Nordstrom–Robinson code has 256 words, the maximum at length 16 and distance six. It exceeds the linear bound. An affine restriction of an 8 by 3 or 6 by 4 matrix reads the uniform code with at most five prime factors per index, optimal in the original model with fixed primes 1 and moving primes 3 modulo four.",
         "For Gray images over ℤ/4ℤ the number of odd generator entries in a column determines its least minor order in the given digits. For odd d≥5 and n=2^d the optimal maximum orders over free bases are (d+1)/2 for Kerdock and 3 for the Preparata-like dual. Separately, the total numbers of primes have optimal orders d and √n.",
         "Allowing fixed primes in both residue classes gives four factors per index for Nordstrom–Robinson concatenation and for full-span quadratic codes at all rates below 1−H₂(δ). The shared pivot keeps its pool and affine restriction. Four is optimal for nonaffine codes in this square-minor model.",
+        "At the Gilbert–Varshamov rate, trivial kernel and full span hold together with one extra quadratic test on the input entries. Under affine selection alone a matching reaches all rates below min(2/3,T(δ)), including every rate below one half through δ=0.09. The strict gap to the full rate for random graph encoders leaves exceptional linear parts open.",
         "Reusing columns as rows gives uniform exact two-primary groups at every rate below 1−H₂(δ) with at most 2√n+O(1) primes and four factors per data twist. This uses edges among moving primes and 2(n−k)+O(√n) affine equations. Pairings on auxiliary twists at ones change the conditional mass from 2^(−Z) to 2^(−n) in the pivot-ordered iterated limit.",
         "At length 22 three inequivalent codes of size 64 and distance ten match the unrestricted lower record and exceed the linear distance bound of nine. In the original prime classes with five factors allowed, the ranks 9, 10 and 11 examples require 7, 11 and 13 five-factor readings respectively.",
         "At length 23 the unrestricted upper bound for minimum distance ten is 149. The size-128 question remains open even though the averaged projection and capacity tests admit an integer distance distribution.",
@@ -591211,6 +591303,26 @@
         "next_action": "Seek a compatible signed Pfaffian formula over the odd field, including its unit and basis choices, or a mechanism avoiding squared readings. Integral-weight Hecke translates have bounded rank."
       },
       {
+        "id": "GAP-COMB-KERNEL-AFFINE",
+        "title": "Full Gilbert–Varshamov rate below one half with affine inputs and trivial kernel",
+        "scope": "Can uniform four-prime readings on one affine restriction and O(√n) primes attain every 0<R<min(1/2,1−H₂(δ)) for 0<δ<1/2 with full affine span and trivial translation kernel?",
+        "topic": "combinatorics",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "endpoint_role": "stronger_theorem",
+        "sources": [
+          {
+            "path": "combinatorics/KERNEL_DISTANCE.md",
+            "sha256": "0c93a55e6177b0bf42f7ce579164ce5fe47054699aaf164588bf03118aabff8f",
+            "locator": "What remains with affine inputs"
+          }
+        ],
+        "next_action": "Control the minimum weights of derivative cosets with a structured linear part, or construct a different affine parametrization. The random systematic obstruction in Proposition 3 applies even beyond graphs."
+      },
+      {
         "id": "EXT-COMB-UBC-PRIME-CLASSES",
         "title": "Explicit prime weights in the residue classes modulo 1724",
         "scope": "Bennett, Martin, O’Bryant and Rechnitzer, Theorem 1.2 with (1.10)–(1.11). For each reduced a modulo 1724 and x≥8·10⁹ the absolute difference between θ(x;1724,a) and x/860 is at most x/(840 log x).",
@@ -903309,6 +903421,36 @@
         "assessment": "Binary expansion of the outer encoder preserves affinity and a nonzero symbol projection recovers the whole inner code. In the direct construction count the possible quadratic differences before averaging over the linear coefficients. On a linear subspace of differences, independent systematic positions force a bipartition of their induced graph. Placing the pivot row prime in the moving residue class removes the multiplier 3 in each output without changing the array."
       },
       {
+        "id": "RULE-COMB-KERNEL-PARITY",
+        "premises": [
+          "COMB-UBC-MATCHINGS"
+        ],
+        "conclusion": "COMB-KERNEL-PARITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/KERNEL_DISTANCE.md",
+          "sha256": "0c93a55e6177b0bf42f7ce579164ce5fe47054699aaf164588bf03118aabff8f",
+          "locator": "Periods and polar forms, Theorem 1 and Packing the readings"
+        },
+        "assessment": "A shared quadratic form pairs all but at most one bit. Its derivative adds at most one bit of variation. A small bipartite graph supplies independent monomials and detects any unmatched bit. Zero pivots let the auxiliary test reuse systematic cells."
+      },
+      {
+        "id": "RULE-COMB-KERNEL-GRAPH",
+        "premises": [
+          "COMB-UBC-MATCHINGS"
+        ],
+        "conclusion": "COMB-KERNEL-GRAPH",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/KERNEL_DISTANCE.md",
+          "sha256": "0c93a55e6177b0bf42f7ce579164ce5fe47054699aaf164588bf03118aabff8f",
+          "locator": "Periods and polar forms, Theorem 2, Proposition 3 and Packing the readings"
+        },
+        "assessment": "Cancel independent parity positions and compare the generating functions of all minimal edge covers with that of a matching. Uniform variance under the tilt controls large stars. A separate rank estimate counts many directions for general bounded polar ranks."
+      },
+      {
         "id": "RULE-COMB-FIVE-22",
         "premises": [
           "COMB-UBC-MINORS"
@@ -1070689,6 +1070831,62 @@
               "role": "context",
               "nodes": [
                 "COMB-FOUR-HEIGHTS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-KERNEL-PLOTKIN",
+          "title": "Plotkin construction: Rank and Kernel",
+          "citation": "J. Borges and C. Fernández, arXiv:0707.3878v1 (2007).",
+          "identifiers": {
+            "arxiv": "0707.3878"
+          },
+          "urls": [
+            "https://arxiv.org/abs/0707.3878",
+            "https://arxiv.org/pdf/0707.3878"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "The explicit kernel formula and its proof use binary component codes of equal length containing zero. Kernel dimensions add.",
+          "uses": [
+            {
+              "path": "combinatorics/KERNEL_DISTANCE.md",
+              "locator": "Periods and polar forms, Theorem 1 and Corollary 2",
+              "role": "context",
+              "nodes": [
+                "COMB-KERNEL-PARITY",
+                "COMB-KERNEL-GRAPH"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-KERNEL-GRAY",
+          "title": "Z2Z4-linear codes: rank and kernel",
+          "citation": "C. Fernández-Córdoba, J. Pujol and M. Villanueva, arXiv:0807.4247v2 (2009).",
+          "identifiers": {
+            "arxiv": "0807.4247"
+          },
+          "urls": [
+            "https://arxiv.org/abs/0807.4247",
+            "https://arxiv.org/pdf/0807.4247"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "The proof includes the Gray images of the subgroup killed by two in the translation kernel, giving the dimension lower bound for each additive type.",
+          "uses": [
+            {
+              "path": "combinatorics/KERNEL_DISTANCE.md",
+              "locator": "Periods and polar forms, Lemmas 5 and 7",
+              "role": "context",
+              "nodes": [
+                "COMB-KERNEL-PARITY",
+                "COMB-KERNEL-GRAPH"
               ]
             }
           ]
@@ -1465322,6 +1465520,64 @@
           ]
         },
         {
+          "path": "combinatorics/KERNEL_DISTANCE.md",
+          "sha256": "0c93a55e6177b0bf42f7ce579164ce5fe47054699aaf164588bf03118aabff8f",
+          "role": "proof",
+          "claims": [
+            "COMB-KERNEL-PARITY",
+            "COMB-KERNEL-GRAPH"
+          ],
+          "dependencies": [
+            "COMB-UBC-MATCHINGS"
+          ],
+          "gaps": [
+            "GAP-COMB-KERNEL-AFFINE"
+          ],
+          "explanation": "Two kernel constructions, an exact threshold for uniform linear parts in the graph family and a general polar rank obstruction.",
+          "statements": [
+            {
+              "locator": "Theorem 1 (One quadratic input equation).** For \\(0<R<g\\) the stated",
+              "kind": "theorem",
+              "line": 66,
+              "title": "Theorem 1 (One quadratic input equation).** For \\(0<R<g\\) the stated",
+              "nodes": [
+                "COMB-KERNEL-PARITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 2 (Random linear parts).** For \\(0<R<\\min(2/3,T(\\delta))\\)",
+              "kind": "theorem",
+              "line": 135,
+              "title": "Theorem 2 (Random linear parts).** For \\(0<R<\\min(2/3,T(\\delta))\\)",
+              "nodes": [
+                "COMB-KERNEL-GRAPH"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition 3 (Random systematic encoders).** Let \\(Q\\) be any fixed",
+              "kind": "proposition",
+              "line": 276,
+              "title": "Proposition 3 (Random systematic encoders).** Let \\(Q\\) be any fixed",
+              "nodes": [
+                "COMB-KERNEL-GRAPH"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question.** Can one attain every \\(0<R<\\min(1/2,g)\\) with",
+              "kind": "open question",
+              "line": 437,
+              "title": "Open question.** Can one attain every \\(0<R<\\min(1/2,g)\\) with",
+              "nodes": [
+                "GAP-COMB-KERNEL-AFFINE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
           "path": "combinatorics/replay/check_uniform_groups.py",
           "sha256": "4abde0838d41ce08aa0b96ccaf609748a51939f7b7a41c824befd3d090da6e63",
           "role": "evidence",
@@ -1465347,6 +1465603,19 @@
           "dependencies": [],
           "gaps": [],
           "explanation": "Verify the three length-22 codes, their arithmetic readings and optimal costs, and the length-23 split polynomial inequalities.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/replay/check_kernel_distance.py",
+          "sha256": "b3a4306c7bcf1fb60a9ba238e58baf2c59604c971b840d333a2c906fee1af6a0",
+          "role": "evidence",
+          "claims": [
+            "COMB-KERNEL-PARITY",
+            "COMB-KERNEL-GRAPH"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Finite binary checks of the period and span formulas, star distributions, rational rate examples and block layouts.",
           "statements": []
         },
         {

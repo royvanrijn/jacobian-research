@@ -133,6 +133,8 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | The Nordstrom–Robinson code with five prime factors per index | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
 | Optimal minor orders and prime counts for Gray images | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
 | Full-span nonlinear codes up to the binary Gilbert–Varshamov rate with four prime factors | Internal result | proved | [Source](FIVE_FACTOR_CODES.md) |
+| Full span and trivial translation kernel at the Gilbert–Varshamov rate with one quadratic input test | Internal result | proved | [Source](KERNEL_DISTANCE.md) |
+| A sharp random graph threshold for four-prime codes with trivial kernel | Internal result | proved | [Source](KERNEL_DISTANCE.md) |
 | Three inequivalent binary codes of length 22 and distance ten | Internal result | proved | [Source](FIVE_FACTOR_CODES.md) |
 | Translation kernels at length 23 and distance ten | Internal result | proved | [Source](FIVE_FACTOR_CODES.md) |
 | At most 149 binary words of length 23 and minimum distance ten | Internal result | proved | [Source](BINARY_23_UPPER.md) |
@@ -276,7 +278,7 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Four binary queries remain optimal under adaptive choice | Internal result | proved | [Source](SPLIT_READINGS.md) |
 | Census of the 374 binary observation kernels | Internal result | proved | [Source](SPLIT_READINGS.md) |
 
-**Computed obligations:** 14 unresolved; 3 resolved within their exact scope.
+**Computed obligations:** 15 unresolved; 3 resolved within their exact scope.
 
 
 Scope limits:
@@ -303,6 +305,7 @@ Scope limits:
 - The Nordstrom–Robinson code has 256 words, the maximum at length 16 and distance six. It exceeds the linear bound. An affine restriction of an 8 by 3 or 6 by 4 matrix reads the uniform code with at most five prime factors per index, optimal in the original model with fixed primes 1 and moving primes 3 modulo four.
 - For Gray images over ℤ/4ℤ the number of odd generator entries in a column determines its least minor order in the given digits. For odd d≥5 and n=2^d the optimal maximum orders over free bases are (d+1)/2 for Kerdock and 3 for the Preparata-like dual. Separately, the total numbers of primes have optimal orders d and √n.
 - Allowing fixed primes in both residue classes gives four factors per index for Nordstrom–Robinson concatenation and for full-span quadratic codes at all rates below 1−H₂(δ). The shared pivot keeps its pool and affine restriction. Four is optimal for nonaffine codes in this square-minor model.
+- At the Gilbert–Varshamov rate, trivial kernel and full span hold together with one extra quadratic test on the input entries. Under affine selection alone a matching reaches all rates below min(2/3,T(δ)), including every rate below one half through δ=0.09. The strict gap to the full rate for random graph encoders leaves exceptional linear parts open.
 - Reusing columns as rows gives uniform exact two-primary groups at every rate below 1−H₂(δ) with at most 2√n+O(1) primes and four factors per data twist. This uses edges among moving primes and 2(n−k)+O(√n) affine equations. Pairings on auxiliary twists at ones change the conditional mass from 2^(−Z) to 2^(−n) in the pivot-ordered iterated limit.
 - At length 22 three inequivalent codes of size 64 and distance ten match the unrestricted lower record and exceed the linear distance bound of nine. In the original prime classes with five factors allowed, the ranks 9, 10 and 11 examples require 7, 11 and 13 five-factor readings respectively.
 - At length 23 the unrestricted upper bound for minimum distance ten is 149. The size-128 question remains open even though the averaged projection and capacity tests admit an integer distance distribution.
@@ -342,5 +345,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Does any ternary projective point set S have mean 3^(−rank of the zero section) below (√5/3)^|S| over all functionals including zero?](PROJECTIVE_TRIFFERENT.md) — GAP-COMB-TRIFFERENT-PROJECTIVE
 - **mathematical / open:** [For odd prime ℓ, can one fixed half-integral-weight form give uniform words of all labelled linear codes through single normalized squarefree coefficients at fixed multipliers times one moving prime?](ODD_PRIME_CODES.md) — GAP-COMB-ODD-SINGLE-COEFFICIENT
 - **mathematical / open:** [Can a binary code of length 23 and minimum distance at least ten contain 128 words?](BINARY_23_UPPER.md) — GAP-COMB-BINARY-23-128
+- **mathematical / open:** [Can uniform four-prime readings on one affine restriction and O(√n) primes attain every 0<R<min(1/2,1−H₂(δ)) for 0<δ<1/2 with full affine span and trivial translation kernel?](KERNEL_DISTANCE.md) — GAP-COMB-KERNEL-AFFINE
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

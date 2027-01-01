@@ -1671,6 +1671,10 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | COMB-FIVE-ASYMPTOTIC | proved | Largest dimension of a linear subspace in the difference set | Systematic binary encoders with parity bits equal to linear forms plus one edge product of the message graph | exact: maximum number of vertices inducing a bipartite graph |  |
 | COMB-FIVE-ASYMPTOTIC | proved | Minimum of the maximum factors per index | Full-span construction for 0<R<1−H₂(δ) and 0<δ<1/2, in the mixed square-minor model under affine restrictions | exact: 4 |  |
 | COMB-FIVE-ASYMPTOTIC | proved | Relative density | Shared pivot with a=ceil(√n), b=ceil(k/a), c=ceil((n−k+1)/a) at fixed length n, either prime convention | exact: 2^(−(n−k+a+b+c+1)) |  |
+| COMB-KERNEL-PARITY | proved | Achievable limiting rate | Full-span systematic binary codes with trivial translation kernel, relative distance at least δ in (0,1/2), mixed four-prime readings with one extra quadratic equation | lower: 1−H₂(δ) |  |
+| COMB-KERNEL-PARITY | proved | Maximum dimension of a contained affine subspace | Theorem 1 with k input bits and the shared sum of matched products | exact: ceil(k/2) |  |
+| COMB-KERNEL-GRAPH | proved | Achievable asymptotic rate | Trivial-kernel full-span codes of relative distance at least δ in (0,1/2) with mixed four-prime minors and affine selection | lower: min(2/3,T(δ)) as a supremum, T(δ) defined in Theorem 2 |  |
+| COMB-KERNEL-GRAPH | proved | Threshold for uniform linear parts | Systematic quadratic encoders with trivial common radical and fixed coordinate polar ranks at most D≥2, 0<δ<1/2, g=1−H₂(δ) | upper: g/(1+g(1−(1−δ)^D)/D) |  |
 | COMB-FIVE-22 | proved | Maximum number of outside words | Even length-22 codes of distance at least ten containing at least 54 words of any one displayed code, relative to that code | exact: 6 |  |
 | COMB-FIVE-22 | proved | Least possible maximum factor count | Binary length 22, 64 words and distance ten in the uniform affine minor model with fixed primes 1 and moving primes 3 modulo four | exact: 5 |  |
 | COMB-FIVE-22 | proved | Optimal minimum distance | Binary length 22 and 64 words | exact: 10 |  |
