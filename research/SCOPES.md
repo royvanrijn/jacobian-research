@@ -134721,6 +134721,8 @@ On 2n vertices the cubic reduction tests full five-flows by n−1 remaining edge
 
 For a connected bridgeless cubic graph of oddness 2m ≥ 6, cyclic connectivity at least 5m−5 suffices for a five-flow by four sign choices given a minimum factor. At 5m−4 up to three tests suffice for m ≥ 2. In the reduced class oddness six still leaves cyclic connectivity six through nine.
 
+For oddness 2m ≥ 4, a five-flow exists if cyclic connectivity exceeds 5m−4−(m−1)/2+√((m−1)log m). The exact pairing count gives 5m−6 from m = 14 and 5m−10 from m = 28. The same bounds apply to cuts separating two whole odd cycles of the chosen minimum factor.
+
 One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.
 
 For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.
@@ -137580,6 +137582,62 @@ For odd rank-one twists the halving code is Reed–Muller. At four primes the ei
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Written argument. Internal Python 3.12.3 controls check the arithmetic for 2 ≤ m ≤ 20 and all four path masks on a 36-vertex graph. The graph has a cyclic six-cut, checked against 384167 tree subsets. Three masks give full words. Exact controls also check the walk estimates and all 120 inclusion-minimal terminal sets on the four-dimensional cube. The general proof uses no enumeration.
+
+### COMB-FIVE-FLOW-PAIRINGS
+
+[A residual pairing test for five-flow signs](combinatorics/FIVE_FLOW_PAIRS.md)
+
+**Exact scope:** Connected bridgeless loopless cubic multigraph with a specified spanning 2-factor F containing 2m odd cycles, m ≥ 2. Fixed paths in either auxiliary multigraph leave a matching on the remaining marks. Every failure forces (4) at some index. Avoiding those m events certifies passage for every assignment on the even components.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Python 3.12.3 checks compare sign counts through eight pairs and conditional counts on three relabelled matchings, and route eight full words on a 66-vertex control. The written proof of this statement does not depend on the finite table.
+
+### COMB-FIVE-FLOW-PAIR-COUNT
+
+[Counting and constructing five-flows by conditional expectations](combinatorics/FIVE_FLOW_PAIRS.md)
+
+**Exact scope:** Connected bridgeless loopless cubic multigraph with a specified spanning 2-factor F containing 2m odd cycles, m ≥ 2. The alternating cycle polynomials give the exact exceptional fractions for each pairing. Formula (6) bounds the number of full words and hence the relative prime density. A sum below one gives a polynomial-time construction given the factor and path data.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Python 3.12.3 checks compare sign counts through eight pairs and conditional counts on three relabelled matchings, and route eight full words on a 66-vertex control. The written proof of this statement does not depend on the finite table.
+
+### COMB-FIVE-FLOW-TAIL
+
+[A five-flow bound with leading term 9ω/4](combinatorics/FIVE_FLOW_PAIRS.md)
+
+**Exact scope:** Connected bridgeless loopless cubic multigraph with a specified spanning 2-factor F containing 2m odd cycles, m ≥ 2. A nowhere-zero five-flow can be constructed in polynomial time given F if every cut separating two whole odd cycles of F exceeds 5m−4−(m−1)/2+√((m−1)log m), with natural logarithm. This applies in particular to cyclic connectivity and to oddness ω = 2m for a minimum factor.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Python 3.12.3 checks compare sign counts through eight pairs and conditional counts on three relabelled matchings, and route eight full words on a 66-vertex control. The written proof of this statement does not depend on the finite table.
+
+### COMB-FIVE-FLOW-PARTITIONS
+
+[Finite five-flow thresholds from alternating cycle partitions](combinatorics/FIVE_FLOW_PAIRS.md)
+
+**Exact scope:** Connected bridgeless loopless cubic multigraph with a specified spanning 2-factor F containing 2m odd cycles, m ≥ 2. The same construction works for cuts separating two whole odd cycles of F of size at least 5m−4−d, with d = 2, 3, 4, 5, 6 when m is at least 14, 17, 22, 25, 28 respectively.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Python 3.12.3 checks compare sign counts through eight pairs and conditional counts on three relabelled matchings, and route eight full words on a 66-vertex control. The table uses an exact finite proof over 48714 partition cases for 14 ≤ m ≤ 33, followed by a written tail bound.
 
 ### COMB-ODD-ORIENTATION
 

@@ -208609,6 +208609,182 @@
           ]
         },
         {
+          "id": "COMB-FIVE-FLOW-PAIRINGS",
+          "title": "A residual pairing test for five-flow signs",
+          "state": "proved",
+          "scope": "Connected bridgeless loopless cubic multigraph with a specified spanning 2-factor F containing 2m odd cycles, m ≥ 2. Fixed paths in either auxiliary multigraph leave a matching on the remaining marks. Every failure forces (4) at some index. Avoiding those m events certifies passage for every assignment on the even components.",
+          "canonical_source": "combinatorics/FIVE_FLOW_PAIRS.md",
+          "checker": "combinatorics/replay/check_five_flow_pairs.py",
+          "artifact_hash": "sha256:d2f8af3ea8513abb4aa62b11d2f06cf3fc426ed54c90d4d29a49f16f6620a5dc",
+          "evidence": [
+            "combinatorics/replay/check_five_flow_pairs.py",
+            "combinatorics/replay/check_five_flow_signs.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal Python 3.12.3 checks compare sign counts through eight pairs and conditional counts on three relabelled matchings, and route eight full words on a 66-vertex control. The written proof of this statement does not depend on the finite table.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_PAIRS.md",
+              "sha256": "754e4df281a4531a9ae8a5cd555bf3d3c626052d082169469fb9358493f7781f",
+              "locator": "Theorem 3 and Removing fixed paths, equation (4)"
+            },
+            {
+              "path": "combinatorics/replay/check_five_flow_pairs.py",
+              "sha256": "d2f8af3ea8513abb4aa62b11d2f06cf3fc426ed54c90d4d29a49f16f6620a5dc",
+              "locator": "Residual pairing controls and the 66-vertex example"
+            },
+            {
+              "path": "combinatorics/replay/check_five_flow_signs.py",
+              "sha256": "0ff9576c5e07e77734577e3dc1aa6360a908c446788da6127783b97389b14edd",
+              "locator": "route for the 66-vertex example"
+            }
+          ],
+          "bounds": []
+        },
+        {
+          "id": "COMB-FIVE-FLOW-PAIR-COUNT",
+          "title": "Counting and constructing five-flows by conditional expectations",
+          "state": "proved",
+          "scope": "Connected bridgeless loopless cubic multigraph with a specified spanning 2-factor F containing 2m odd cycles, m ≥ 2. The alternating cycle polynomials give the exact exceptional fractions for each pairing. Formula (6) bounds the number of full words and hence the relative prime density. A sum below one gives a polynomial-time construction given the factor and path data.",
+          "canonical_source": "combinatorics/FIVE_FLOW_PAIRS.md",
+          "checker": "combinatorics/replay/check_five_flow_pairs.py",
+          "artifact_hash": "sha256:d2f8af3ea8513abb4aa62b11d2f06cf3fc426ed54c90d4d29a49f16f6620a5dc",
+          "evidence": [
+            "combinatorics/replay/check_five_flow_pairs.py",
+            "combinatorics/replay/check_five_flow_signs.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal Python 3.12.3 checks compare sign counts through eight pairs and conditional counts on three relabelled matchings, and route eight full words on a 66-vertex control. The written proof of this statement does not depend on the finite table.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_PAIRS.md",
+              "sha256": "754e4df281a4531a9ae8a5cd555bf3d3c626052d082169469fb9358493f7781f",
+              "locator": "Theorem 4 and Counting the exceptional signs, equations (5)–(6)"
+            },
+            {
+              "path": "combinatorics/replay/check_five_flow_pairs.py",
+              "sha256": "d2f8af3ea8513abb4aa62b11d2f06cf3fc426ed54c90d4d29a49f16f6620a5dc",
+              "locator": "Residual pairing controls and the 66-vertex example"
+            },
+            {
+              "path": "combinatorics/replay/check_five_flow_signs.py",
+              "sha256": "0ff9576c5e07e77734577e3dc1aa6360a908c446788da6127783b97389b14edd",
+              "locator": "route for the 66-vertex example"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Number of full mod-five words",
+              "domain": "Connected bridgeless loopless cubic multigraph with a specified spanning 2-factor F containing 2m odd cycles, m ≥ 2, with the fixed certificates in Theorem 3",
+              "units": "mod-five flows",
+              "sense": "lower",
+              "expression": "2^(m+q) (1 − Σᵢ Uᵢ)"
+            }
+          ]
+        },
+        {
+          "id": "COMB-FIVE-FLOW-TAIL",
+          "title": "A five-flow bound with leading term 9ω/4",
+          "state": "proved",
+          "scope": "Connected bridgeless loopless cubic multigraph with a specified spanning 2-factor F containing 2m odd cycles, m ≥ 2. A nowhere-zero five-flow can be constructed in polynomial time given F if every cut separating two whole odd cycles of F exceeds 5m−4−(m−1)/2+√((m−1)log m), with natural logarithm. This applies in particular to cyclic connectivity and to oddness ω = 2m for a minimum factor.",
+          "canonical_source": "combinatorics/FIVE_FLOW_PAIRS.md",
+          "checker": "combinatorics/replay/check_five_flow_pairs.py",
+          "artifact_hash": "sha256:d2f8af3ea8513abb4aa62b11d2f06cf3fc426ed54c90d4d29a49f16f6620a5dc",
+          "evidence": [
+            "combinatorics/replay/check_five_flow_pairs.py",
+            "combinatorics/replay/check_five_flow_signs.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal Python 3.12.3 checks compare sign counts through eight pairs and conditional counts on three relabelled matchings, and route eight full words on a 66-vertex control. The written proof of this statement does not depend on the finite table.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_PAIRS.md",
+              "sha256": "754e4df281a4531a9ae8a5cd555bf3d3c626052d082169469fb9358493f7781f",
+              "locator": "Theorem 1, equation (1) and Proof of the connectivity bound through the exponential estimate following (7)"
+            },
+            {
+              "path": "combinatorics/replay/check_five_flow_pairs.py",
+              "sha256": "d2f8af3ea8513abb4aa62b11d2f06cf3fc426ed54c90d4d29a49f16f6620a5dc",
+              "locator": "Residual pairing controls and the 66-vertex example"
+            },
+            {
+              "path": "combinatorics/replay/check_five_flow_signs.py",
+              "sha256": "0ff9576c5e07e77734577e3dc1aa6360a908c446788da6127783b97389b14edd",
+              "locator": "route for the 66-vertex example"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Sufficient lower bound for cuts separating two whole odd cycles of F to guarantee a five-flow",
+              "domain": "Connected bridgeless loopless cubic multigraph with a specified spanning 2-factor F containing 2m odd cycles, m ≥ 2",
+              "units": "edges",
+              "sense": "lower",
+              "expression": "⌊5m−4−(m−1)/2+√((m−1)log m)⌋+1"
+            }
+          ]
+        },
+        {
+          "id": "COMB-FIVE-FLOW-PARTITIONS",
+          "title": "Finite five-flow thresholds from alternating cycle partitions",
+          "state": "proved",
+          "scope": "Connected bridgeless loopless cubic multigraph with a specified spanning 2-factor F containing 2m odd cycles, m ≥ 2. The same construction works for cuts separating two whole odd cycles of F of size at least 5m−4−d, with d = 2, 3, 4, 5, 6 when m is at least 14, 17, 22, 25, 28 respectively.",
+          "canonical_source": "combinatorics/FIVE_FLOW_PAIRS.md",
+          "checker": "combinatorics/replay/check_five_flow_pairs.py",
+          "artifact_hash": "sha256:d2f8af3ea8513abb4aa62b11d2f06cf3fc426ed54c90d4d29a49f16f6620a5dc",
+          "evidence": [
+            "combinatorics/replay/check_five_flow_pairs.py",
+            "combinatorics/replay/check_five_flow_signs.py"
+          ],
+          "proof_type": "written with exhaustive computation",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal Python 3.12.3 checks compare sign counts through eight pairs and conditional counts on three relabelled matchings, and route eight full words on a 66-vertex control. The table uses an exact finite proof over 48714 partition cases for 14 ≤ m ≤ 33, followed by a written tail bound.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_PAIRS.md",
+              "sha256": "754e4df281a4531a9ae8a5cd555bf3d3c626052d082169469fb9358493f7781f",
+              "locator": "Theorem 1, the table and Proof of the connectivity bound, equation (7), finite maxima and the tail at m ≥ 34"
+            },
+            {
+              "path": "combinatorics/replay/check_five_flow_pairs.py",
+              "sha256": "d2f8af3ea8513abb4aa62b11d2f06cf3fc426ed54c90d4d29a49f16f6620a5dc",
+              "locator": "Residual pairing controls and the 66-vertex example"
+            },
+            {
+              "path": "combinatorics/replay/check_five_flow_signs.py",
+              "sha256": "0ff9576c5e07e77734577e3dc1aa6360a908c446788da6127783b97389b14edd",
+              "locator": "route for the 66-vertex example"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Sufficient lower bound for cuts separating two whole odd cycles of F to guarantee a five-flow",
+              "domain": "Connected bridgeless loopless cubic multigraph with a specified spanning 2-factor F containing 2m odd cycles, m ≥ 2",
+              "units": "edges",
+              "sense": "lower",
+              "expression": "5m−4−d for d = 2, 3, 4, 5, 6 at m ≥ 14, 17, 22, 25, 28 respectively"
+            }
+          ]
+        },
+        {
           "checker": null,
           "artifact_hash": null,
           "independent_replay": false,
@@ -214908,6 +215084,7 @@
         "A smallest simple cubic counterexample with minimum cyclic cut size six forces signed linear equations on smaller matching and possibly two-star closures. The two-table step uses exact real linear arithmetic. For any connected loopless graph with a full five-flow, a bipartite graph of strong components preserves the codimension of the full words after projection.",
         "On 2n vertices the cubic reduction tests full five-flows by n−1 remaining edge factors. The weighted moment test sees orders zero through three. Higher finite orders give positive counts, and only infinite order means no passing word. Excluding infinite order in general remains open.",
         "For a connected bridgeless cubic graph of oddness 2m ≥ 6, cyclic connectivity at least 5m−5 suffices for a five-flow by four sign choices given a minimum factor. At 5m−4 up to three tests suffice for m ≥ 2. In the reduced class oddness six still leaves cyclic connectivity six through nine.",
+        "For oddness 2m ≥ 4, a five-flow exists if cyclic connectivity exceeds 5m−4−(m−1)/2+√((m−1)log m). The exact pairing count gives 5m−6 from m = 14 and 5m−10 from m = 28. The same bounds apply to cuts separating two whole odd cycles of the chosen minimum factor.",
         "One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.",
         "For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.",
         "Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.",
@@ -597618,6 +597795,42 @@
         "evidence_type": "written_proof"
       },
       {
+        "id": "SRC-COMB-FIVE-FLOW-ROUTING",
+        "title": "Integral routing for passing path signs",
+        "scope": "Connected bridgeless loopless cubic multigraph with a specified spanning 2-factor F containing 2m odd cycles, m ≥ 2. Alternating signs on the two matchings satisfying the cut inequalities give full mod-five words by integral routing. Different passing signs give distinct words.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/FIVE_FLOW_SIGNS.md",
+            "sha256": "c2a9cca8cb219af104f9c78852ffc820d125f9eea38d2c722c0c4d177db6e1f6",
+            "locator": "From signs to flows, the integral routing and recovery of the signs in (1)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "SRC-COMB-FIVE-FLOW-SEPARATED",
+        "title": "A fixed pair of intact cycles among the separated marks",
+        "scope": "Connected bridgeless loopless cubic multigraph with a specified spanning 2-factor F containing 2m odd cycles, m ≥ 2. Every failed sign test has at least one path pair with the two whole cycles on opposite sides and membership agreeing with both signs. The two multigraph cuts satisfy (3).",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/FIVE_FLOW_PAIRS.md",
+            "sha256": "754e4df281a4531a9ae8a5cd555bf3d3c626052d082169469fb9358493f7781f",
+            "locator": "Lemma 2 and A separated pair in each failed cut, equations (2)–(3)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
         "id": "GAP-COMB-TUTTE-FIVE-FLOW",
         "title": "Tutte’s five-flow conjecture",
         "scope": "Every finite bridgeless multigraph has an integer circulation with absolute values from one to four.",
@@ -597658,9 +597871,14 @@
             "path": "combinatorics/FIVE_FLOW_SIGNS.md",
             "sha256": "c2a9cca8cb219af104f9c78852ffc820d125f9eea38d2c722c0c4d177db6e1f6",
             "locator": "Theorems 1 and 4, Lemma 3 and Remaining range"
+          },
+          {
+            "path": "combinatorics/FIVE_FLOW_PAIRS.md",
+            "sha256": "754e4df281a4531a9ae8a5cd555bf3d3c626052d082169469fb9358493f7781f",
+            "locator": "Theorems 1, 3 and 4 and Scope of the test"
           }
         ],
-        "next_action": "In the reduced class it suffices to treat 6 ≤ cyclic connectivity ≤ 5ω/2−6. For oddness six this leaves six through nine. At connectivity 5ω/2−6 the four cuts could have eight excess edges while Theorem 4 forces only five at its threshold. Force a passing sign choice or a nonzero cubic remainder in the remaining range."
+        "next_action": "In the reduced class with oddness 2m ≥ 6, apply the four-cut and pairing bounds. Oddness six leaves cyclic connectivity six through nine. At nine the first residual pairing test alone can exclude no mask with L = 9. Rule out simultaneous failures below both bounds or force a nonzero cubic remainder."
       },
       {
         "id": "GAP-COMB-FIVE-FLOW-DENSITY",
@@ -597703,9 +597921,14 @@
             "path": "combinatorics/FIVE_FLOW_SIGNS.md",
             "sha256": "c2a9cca8cb219af104f9c78852ffc820d125f9eea38d2c722c0c4d177db6e1f6",
             "locator": "Theorems 1 and 4, Lemma 3 and Remaining range"
+          },
+          {
+            "path": "combinatorics/FIVE_FLOW_PAIRS.md",
+            "sha256": "754e4df281a4531a9ae8a5cd555bf3d3c626052d082169469fb9358493f7781f",
+            "locator": "Theorems 1, 3 and 4 and Scope of the test"
           }
         ],
-        "next_action": "For oddness ω ≥ 6, four path sign tests give positive relative density at cyclic connectivity at least 5ω/2−5. Prove a nonzero cubic remainder below this threshold in the reduced class, for instance by a crossed linear test of finite order."
+        "next_action": "Prove positive density below the four-cut and paired cycle bounds. The matching estimate (6) suffices when the sum of exceptional fractions is below one. Otherwise prove existence of a full word by a stronger joint sign test or a nonzero cubic remainder."
       },
       {
         "id": "GAP-COMB-KERNEL-AFFINE",
@@ -911659,6 +911882,69 @@
         "assessment": "Apply the cut calculation from the proof of Lemma 2 with the weaker connectivity, then the edge walk count and a map from the four-dimensional cube to a tree. The four pulled-back cuts and odd degrees require at least 4L+5 edges but only 4L+4 are available. The argument does not assume Lemma 2 at weaker connectivity."
       },
       {
+        "id": "RULE-COMB-FIVE-FLOW-PAIRINGS",
+        "premises": [
+          "SRC-COMB-FIVE-FLOW-SEPARATED"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-PAIRINGS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_PAIRS.md",
+          "sha256": "754e4df281a4531a9ae8a5cd555bf3d3c626052d082169469fb9358493f7781f",
+          "locator": "Theorem 3 and Removing fixed paths, equation (4)"
+        },
+        "assessment": "Contract the two intact cycles, remove edge-disjoint paths, and compare the induced cut on a residual pairing with the positive marks."
+      },
+      {
+        "id": "RULE-COMB-FIVE-FLOW-PAIR-COUNT",
+        "premises": [
+          "COMB-FIVE-FLOW-PAIRINGS",
+          "SRC-COMB-FIVE-FLOW-ROUTING",
+          "SRC-COMB-FIVE-FLOW-COUNT",
+          "COMB-FIVE-FLOW-PRIMES"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-PAIR-COUNT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_PAIRS.md",
+          "sha256": "754e4df281a4531a9ae8a5cd555bf3d3c626052d082169469fb9358493f7781f",
+          "locator": "Theorem 4 and Counting the exceptional signs, equations (5)–(6)"
+        },
+        "assessment": "The union bound on the m matching events gives the word count. Conditional expectations choose the signs, then apply routing, lifting and the density identity."
+      },
+      {
+        "id": "RULE-COMB-FIVE-FLOW-TAIL",
+        "premises": [
+          "COMB-FIVE-FLOW-PAIR-COUNT"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-TAIL",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_PAIRS.md",
+          "sha256": "754e4df281a4531a9ae8a5cd555bf3d3c626052d082169469fb9358493f7781f",
+          "locator": "Theorem 1, equation (1) and Proof of the connectivity bound through the exponential estimate following (7)"
+        },
+        "assessment": "The cycle polynomial bound (7) gives the exponential estimate uniformly over the residual pairings."
+      },
+      {
+        "id": "RULE-COMB-FIVE-FLOW-PARTITIONS",
+        "premises": [
+          "COMB-FIVE-FLOW-PAIR-COUNT"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-PARTITIONS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_PAIRS.md",
+          "sha256": "754e4df281a4531a9ae8a5cd555bf3d3c626052d082169469fb9358493f7781f",
+          "locator": "Theorem 1, the table and Proof of the connectivity bound, equation (7), finite maxima and the tail at m ≥ 34"
+        },
+        "assessment": "Exhaust the integer partitions for the specified deficits through m = 33. At m ≥ 34 apply (7) at one half."
+      },
+      {
         "id": "RULE-COMB-ODD-ORIENTATION",
         "premises": [
           "COMB-ODD-TWIST-GRAPH",
@@ -1082346,6 +1082632,18 @@
                 "COMB-FIVE-FLOW-SIGNS",
                 "COMB-FIVE-FLOW-FOUR-CUTS"
               ]
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_PAIRS.md",
+              "locator": "Introduction, Lemmas 2.3–2.4",
+              "role": "context",
+              "nodes": [
+                "SRC-COMB-FIVE-FLOW-SEPARATED",
+                "COMB-FIVE-FLOW-PAIRINGS",
+                "COMB-FIVE-FLOW-PAIR-COUNT",
+                "COMB-FIVE-FLOW-TAIL",
+                "COMB-FIVE-FLOW-PARTITIONS"
+              ]
             }
           ]
         },
@@ -1082380,6 +1082678,18 @@
                 "COMB-FIVE-FLOW-ORTHOGONAL",
                 "COMB-FIVE-FLOW-SIGNS",
                 "COMB-FIVE-FLOW-FOUR-CUTS"
+              ]
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_PAIRS.md",
+              "locator": "Introduction, Theorems 1–2",
+              "role": "context",
+              "nodes": [
+                "SRC-COMB-FIVE-FLOW-SEPARATED",
+                "COMB-FIVE-FLOW-PAIRINGS",
+                "COMB-FIVE-FLOW-PAIR-COUNT",
+                "COMB-FIVE-FLOW-TAIL",
+                "COMB-FIVE-FLOW-PARTITIONS"
               ]
             }
           ]
@@ -1481054,7 +1481364,8 @@
             "SRC-COMB-FIVE-FLOW-SHORES",
             "COMB-FIVE-FLOW-ORTHOGONAL",
             "COMB-FIVE-FLOW-SIGNS",
-            "COMB-FIVE-FLOW-FOUR-CUTS"
+            "COMB-FIVE-FLOW-FOUR-CUTS",
+            "SRC-COMB-FIVE-FLOW-ROUTING"
           ],
           "dependencies": [
             "SRC-COMB-FIVE-FLOW-COUNT",
@@ -1481108,6 +1481419,86 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "combinatorics/FIVE_FLOW_PAIRS.md",
+          "sha256": "754e4df281a4531a9ae8a5cd555bf3d3c626052d082169469fb9358493f7781f",
+          "role": "proof",
+          "claims": [
+            "SRC-COMB-FIVE-FLOW-SEPARATED",
+            "COMB-FIVE-FLOW-PAIRINGS",
+            "COMB-FIVE-FLOW-PAIR-COUNT",
+            "COMB-FIVE-FLOW-TAIL",
+            "COMB-FIVE-FLOW-PARTITIONS"
+          ],
+          "dependencies": [
+            "SRC-COMB-FIVE-FLOW-ROUTING",
+            "SRC-COMB-FIVE-FLOW-COUNT",
+            "COMB-FIVE-FLOW-PRIMES"
+          ],
+          "gaps": [
+            "GAP-COMB-TUTTE-FIVE-FLOW",
+            "GAP-COMB-FIVE-FLOW-DENSITY"
+          ],
+          "explanation": "The two auxiliary cuts, residual matching test, exact alternating cycle distribution, conditional sign construction and two sufficient connectivity bounds.",
+          "statements": [
+            {
+              "locator": "Theorem 1 (connectivity bound).** Any of the following conditions",
+              "kind": "theorem",
+              "line": 7,
+              "title": "Theorem 1 (connectivity bound).** Any of the following conditions",
+              "nodes": [
+                "COMB-FIVE-FLOW-TAIL",
+                "COMB-FIVE-FLOW-PARTITIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma 2 (separated pair).** For a failure (2) put",
+              "kind": "lemma",
+              "line": 87,
+              "title": "Lemma 2 (separated pair).** For a failure (2) put",
+              "nodes": [
+                "SRC-COMB-FIVE-FLOW-SEPARATED"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 3 (pairing certificate).** Every failure satisfies",
+              "kind": "theorem",
+              "line": 151,
+              "title": "Theorem 3 (pairing certificate).** Every failure satisfies",
+              "nodes": [
+                "COMB-FIVE-FLOW-PAIRINGS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 4 (count and construction).** With one fixed certificate",
+              "kind": "theorem",
+              "line": 186,
+              "title": "Theorem 4 (count and construction).** With one fixed certificate",
+              "nodes": [
+                "COMB-FIVE-FLOW-PAIR-COUNT"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_five_flow_pairs.py",
+          "sha256": "d2f8af3ea8513abb4aa62b11d2f06cf3fc426ed54c90d4d29a49f16f6620a5dc",
+          "role": "evidence",
+          "claims": [
+            "COMB-FIVE-FLOW-PAIRINGS",
+            "COMB-FIVE-FLOW-PAIR-COUNT",
+            "COMB-FIVE-FLOW-TAIL",
+            "COMB-FIVE-FLOW-PARTITIONS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Integer partition enumeration for the finite thresholds and internal controls on the cycle distribution, conditional expectations and eight full words.",
+          "statements": []
         },
         {
           "path": "combinatorics/replay/check_five_flow_signs.py",
