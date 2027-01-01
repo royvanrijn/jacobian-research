@@ -23,11 +23,12 @@ general position sets in the hypercube}
 \begin{abstract}
 Let $\operatorname{gp}(Q_N)$ be the largest size of a set of binary words of length $N$
 with no three distinct members on a shortest path. We prove that
-$\liminf_{N\to\infty}N^{-1}\log_2\operatorname{gp}(Q_N)>0.21367980292$.
-We count ordered interval triples among shortened truth tables of
-six-variable bent functions. Fixing the frequencies of three classes
-allows the middle word and the two endpoints to receive different
-weights. A separate elementary construction using the layers of
+$\liminf_{N\to\infty}N^{-1}\log_2\operatorname{gp}(Q_N)>0.21368717814$.
+We sample blocks of length 63 from three classes of shortened bent
+functions and two unions of Hamming spheres. Fixing the class counts
+allows different weights for a middle word and an endpoint. The
+spheres improve on every choice of weights for the three bent
+classes alone. A separate elementary construction using the layers of
 weights 7 and 12 in length 20 gives a rate above $0.20761981$,
 exceeding $(3/50)\log_2 11$.
 \end{abstract}
@@ -60,11 +61,11 @@ in Section~\ref{comparison} why published results give
 $\alpha\ge47/225=0.208888\ldots$.
 
 \begin{theorem}\label{main}
-For the shortened block of Section~\ref{classes}, let $P_*$ be
-the rational number defined by \eqref{ratio} and \eqref{trial}.
+Let $P_*$ be the ratio \eqref{ratio} for the five classes of
+Section~\ref{classes} at the weights \eqref{trial}.
 Then
 \[
-  \gamma\ \ge\ \frac{1}{126}\log_2 P_*\ >\ 0.21367980292 .
+  \gamma\ \ge\ \frac{1}{126}\log_2 P_*\ >\ 0.21368717814 .
 \]
 \end{theorem}
 
@@ -76,9 +77,12 @@ The exact count below shows that the saving survives averaging over
 all endpoint layers. Section~\ref{sixteen} imposes two possible
 distances from each of sixteen centres simultaneously, giving
 $\gamma>0.20901816672$. For Theorem~\ref{main} we use 64 centres
-and exploit an asymmetry between the middle and endpoints. The
-main counting step is to rotate a triple until one difference has
-weight at most 20. This makes the much larger block tractable.
+and first take words whose distances to all the centres are close
+to half the length. Rotating a triple until one difference has
+weight at most 20 makes the count tractable. The last gain comes
+from adding words very close to a centre or its complement. These added words
+are particularly unlikely to lie between two of the original words.
+Their combined sampling probability is less than $0.15\%$.
 
 \section{An elementary proof using twenty bits}\label{elementary}
 
@@ -316,11 +320,11 @@ settles all 48 comparisons in the supplement and puts the weighted
 rate strictly between $0.20901816672$ and $0.20901816673$.
 \end{proof}
 
-\section{Sampling from three classes}\label{classes}
+\section{Sampling from five classes}\label{classes}
 
 The preceding construction used sixteen repeated linear patterns
 as centres. We now use 64 different linear patterns, each on 64
-coordinates. The resulting block has three useful classes of words.
+coordinates. We first give a bound for an arbitrary partition.
 This gives two freedoms. We can sample the classes with different
 probabilities, and we can count a word differently according to
 whether it is a middle or an endpoint.
@@ -528,69 +532,204 @@ and summing uses 128-bit unsigned integers. Even the full ordered
 triple count times $6\cdot64$ is less than $2^{108}$.
 \end{proof}
 
-\begin{proof}[Proof of Theorem~\ref{main}]
-Use Proposition~\ref{bent} in Lemma~\ref{composition} with
-\begin{equation}\label{trial}
- q=(422998,830999,1000000),\qquad
- r=(986342,995871,1000000).
+\subsection{Two unions of spheres}\label{shells}
+First consider the three classes of Proposition~\ref{bent} alone.
+Take
+\begin{equation}\label{three}
+ q=(422998,830999,1000000),\qquad r=(986342,995871,1000000).
 \end{equation}
-The value of $Z$ is $2529029219770368$. Direct substitution gives
+Substitution in \eqref{ratio} gives $Z=2529029219770368$ and
+$0.21367980292<\log_2 P(q,r)/126<0.21367980293$. We will see that
+changing these weights can do very little. Instead we enlarge the
+block while retaining the same centres.
+
+Let $L$ be the 64 linear words restricted to the nonzero points of
+$\F_2^6$. Take as class 4 all words at distance 9 from some member
+of $L$, and as class 5 all words at distance 8 from some member of
+$\overline L$. Different centres in $L\cup\overline L$ are at
+distance 31, 32 or 63. Consequently all these spheres are disjoint.
+The first three classes have distances 28 or 36 to $L$ and 35 or 27
+to $\overline L$, so we have added
 \[
- V=\frac{217193291976985483485408267987171737474400469496938641925705728}
-          {1709277852461223885753125}.
+ m_4=64\binom{63}{9}=1514732148160,\qquad
+ m_5=64\binom{63}{8}=247865260608
 \]
-The binary logarithm calculation in Section~\ref{sixteen} now gives
-$0.21367980292<\log_2 P(q,r)/126<0.21367980293$. This proves the
-claimed lower bound for all sufficiently large lengths.
+new words in the two classes respectively.
+
+\smallskip\noindent\textit{Why a small admixture helps.}
+Add class $h=4$ or 5 alone to \eqref{three} with $r_h=10^6$ and
+$q_h=t/m_h$. Then $Z$ becomes $Z+t$. Write the new cost as
+$V+tW_h+O(t^2)$. Only triples with one new word contribute to $W_h$.
+The count below gives
+\[
+       0.749 < \frac{ZW_h}{3V} < 0.750 \qquad(h=4,5).
+\]
+Thus $\log P$ has positive right derivative at zero for either addition.
+The terms involving two or three new words limit the useful mass.
+We include all of them in the following calculation.
+
+\smallskip\noindent\textit{Counting the mixed triples.}
+Regard each bent word as its own centre of radius zero. The other
+radii are 9 and 8. For three ordered centres $u,v,w$ let $a,b,c$
+be their distances in the order $uv,uw,vw$ and put $p=(a+b+c)/2$.
+There are $63-p$ constant columns. In $p-c,p-b,p-a$ columns,
+respectively, just the first, second or third bit differs.
+Complement each column if necessary to make its majority bit zero.
+For the resulting pattern $e$ define
+\[
+ G_e(X,Y,Z)=\sum_{\substack{x,y,z\in\{0,1\}\\ x\ne y\ \mathrm{or}\ y=z}}
+          X^{x\oplus e_1}Y^{y\oplus e_2}Z^{z\oplus e_3},
+\]
+where $\oplus$ denotes binary addition. The number of interval
+triples from these spheres is the coefficient at the three radii in
+\begin{equation}\label{spheres}
+ G_{000}^{63-p}G_{100}^{p-c}G_{010}^{p-b}G_{001}^{p-a}.
+\end{equation}
+Indeed each exponent counts bit changes from its own centre, and
+the sum runs over the six legal columns. For example, if the third
+centre alone has positive radius $r$, the first two words are fixed.
+The third must flip the $p-a$ disagreement bits on their agreements
+and can flip any further bits on their differences, giving
+$\binom a{r-p+a}$.
+
+It remains to count the centre triples by distances. Use the
+following three rules, putting the slots in the requested order.
+Start with linear centres for both sphere classes. Finally replace
+each distance $d$ incident with exactly one class-5 slot by $63-d$.
+
+\begin{enumerate}
+\item For two bent words in classes $i,j$ at distance $d$, take the
+number of class-$j$ words at distance $d$ from the full representative
+of class $i$ in Step 4 of Proposition~\ref{bent}. Multiply by
+$2m_i(64-d)/128$ to count shortened ordered pairs, by the same marking
+argument as in Step 3. Each shortened word has distances 28 and 36
+to respectively 36 and 28 linear centres. Indeed $\sum_v W_f(v)=64$
+since $f(0)=0$. For a pair $f,g$ the identity
+\[
+ \sum_v W_f(v)W_g(v)=64\sum_u(-1)^{f(u)+g(u)}=64(64-2d)
+\]
+follows by character orthogonality. Hence the signs differ at $d$
+frequencies. Of these, $d/2$ have each ordering of the unequal
+signs. The two distances are both 28 at $36-d/2$ centres and both
+36 at $28-d/2$ centres.
+\item For one bent word choose the two linear centres independently
+from its lists of sizes 36 and 28. Within either list of size $s$
+there are $s$ equal pairs and $s(s-1)$ different ordered pairs.
+Across lists all pairs are different. Their mutual distance is zero
+for equal centres and 32 otherwise. Multiply by the bent class size.
+\item For three linear centres the counts are 64 for all equal,
+$64\cdot63$ for each specified equal pair with a different third,
+and $64\cdot63\cdot62$ for all different. Again unequal indices give
+distance 32.
+\end{enumerate}
+For convenience the following table supplies the only extra input
+to these rules. Entry $N_{ij}(d)$ in column $ij$ counts class-$j$
+words at distance $d$ from the class-$i$ representative before
+shortening. Omitted rows up to 32 vanish. Complementation gives
+$N_{ij}(64-d)=N_{ij}(d)$, and reversing ordered pairs gives
+$m_iN_{ij}(d)=m_jN_{ji}(d)$.
+\begin{center}\small
+\begin{tabular}{rrrrrrr}
+\toprule
+$d$&11&12&13&22&23&33\\
+\midrule
+0&1&0&0&1&0&1\\
+8&112&448&0&40&320&264\\
+12&1792&896&7168&5056&5120&9408\\
+14&4096&28672&57344&15360&51200&38912\\
+16&14924&98560&241920&92220&336640&329084\\
+18&86016&602112&2121728&691200&1771520&1863680\\
+20&682752&3244416&8422400&3075776&8970240&8792000\\
+22&1572864&11010048&33947648&11689984&33710080&33753088\\
+24&8255184&39283776&102882304&36316568&102668480&103082168\\
+26&11239424&78675968&248184832&86261760&247521280&246765568\\
+28&36498944&175725312&459612160&162385280&463498240&463987584\\
+30&31137792&217964544&684572672&236361728&676392960&676501504\\
+32&60996838&290644480&759653888&270124038&769902080&769507718\\
+\bottomrule
+\end{tabular}
+\end{center}
+For example, a class-1 word has 448 class-2 neighbours at distance
+eight. The number of ordered pairs of this kind after shortening is
+$2m_1\cdot448\cdot56/128$. For each pair, the first rule supplies
+32 linear centres at distance 28 from both. With class 4 in the
+middle no such centre contributes, since the two bent words
+agree in 24 places where the centre differs from them. Nine flips
+cannot repair all these positions.
+
+For each distance triple multiply its count by the coefficient in
+\eqref{spheres}, obtainable by multiplying one column at a time and
+discarding powers above the radii. Together with Proposition~\ref{bent}
+this gives all 125 entries. Two entries illustrating the effect of the middle are
+\[
+ T_{334}=17942918213279133204480,\qquad
+ T_{433}=41342740899381494415360,
+\]
+and the full table sums to $12017617171428112281628402180096$.
+For the derivative test above, sum the terms of \eqref{ratio} with
+exactly one index $h$ using $q_h=1/m_h$ to obtain $W_h$.
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+Use the entries of Proposition~\ref{bent} and Section~\ref{shells} in
+Lemma~\ref{composition}. Take
+\begin{equation}\label{trial}
+ \begin{aligned}
+ q&=(42254700000,83091300000,10^{11},199585,302377),\\
+ r&=(986359,995878,1000000,822350,858479).
+ \end{aligned}
+\end{equation}
+This gives $Z=253268998062970978816$. Substituting in \eqref{ratio}
+and using the logarithm calculation of Section~\ref{sixteen} gives
+$0.21368717814<\log_2 P_*/126<0.21368717815$.
 \end{proof}
 
 \subsection{How much can the weights improve?}
-The following check explains the precision in the choice of weights.
-It concerns the fixed classes of Proposition~\ref{bent} only.
-
 \begin{proposition}\label{ceiling}
-Let $P_*$ denote the value of \eqref{ratio} at \eqref{trial}.
-For every pair of positive vectors $q,r$ one has
+Fix either the three classes of Proposition~\ref{bent} or the five
+classes of Section~\ref{shells}. Let $P_0$ be the ratio at
+\eqref{three} or \eqref{trial}, respectively. For all positive
+vectors $q,r$ on the same classes,
 \[
- P(q,r)\le B=P_*(1+10^{-11}),\qquad
- \frac{\log_2 B}{126}<0.21367980293 .
+ P(q,r)\le B=P_0(1+10^{-11}).
 \]
+In the two cases $\log_2 B/126$ is below $0.21367980293$ and
+$0.21368717815$, respectively.
 \end{proposition}
 \begin{proof}
-Put $a_i=q_i r_i$ and $D_k(a)=\sum_{ij}T_{ijk}a_i a_j$.
-For fixed $a$, we have $V=\sum_i D_i(a)q_i^3/a_i^2$.
-H\"older's inequality gives
+Put $y_i=m_i q_i r_i$ and
+$D_k(y)=\sum_{ij}T_{ijk}y_i y_j/(m_i m_j m_k)$.
+Writing $u_i=m_i q_i$ gives $Z=\sum_i u_i$ and
+$V=\sum_i D_i(y) u_i^3/y_i^2$. H\"older's inequality gives
 \[
- P(q,r)\le\left(\sum_i\frac{m_i^{3/2}a_i}{\sqrt{D_i(a)}}\right)^2
- \le L(a)\sum_i\frac{m_i^2 a_i s_i}{D_i(a)},\qquad
- L(a)=\sum_i m_i a_i/s_i ,
+ P(q,r)\le\left(\sum_i\frac{y_i}{\sqrt{D_i(y)}}\right)^2
+ \le L(y)\sum_i\frac{y_i s_i}{D_i(y)},\qquad L(y)=\sum_i y_i/s_i .
 \]
-where the last step uses Cauchy--Schwarz with $s$ fixed at the
-vector $r$ in \eqref{trial}. The variables $q,r$ remain free.
-By homogeneity take $a$ on the closed coordinate simplex. All $D_i$
-are positive there. It suffices to check nonnegativity of the sextic
+The last step uses Cauchy--Schwarz with $s$ fixed at the trial
+vector $r$. The variables $q,r$ remain free. All entries of $T$
+are positive, so each $D_i$ is positive on the coordinate simplex.
+By homogeneity it suffices to check there that
 \[
- B\prod_i D_i-L(a)\sum_i m_i^2 a_i s_i\prod_{j\ne i}D_j .
+ B\prod_i D_i-L(y)\sum_i y_i s_i\prod_{j\ne i}D_j\ge0 .
 \]
-For a triangle with vertices $v_1,v_2,v_3$ substitute
-$a=\sum_i x_i v_i$. Nonnegative coefficients suffice on that
-triangle. Recover the 28 coefficients by evaluating at the
-nonnegative integer triples of sum six and solving the linear system
-over the rationals. The evaluation matrix is invertible. Indeed a
-polynomial of degree at most six in the first two coordinates
-vanishing on this grid vanishes on the line $x_1=0$ by its seven
-zeros there. Divide by $x_1$ and repeat on the lines $x_1=1,\ldots,6$.
-Homogeneity then recovers the polynomial in three variables.
 
-Start with the three coordinate vectors. If a coefficient is negative,
-bisect a longest edge, choosing the lexicographically last tied pair
-of indices, and test both children. Each child replaces one endpoint
-by the midpoint. Scaling all three vertices together clears denominators.
-There are 211 tests, reaching depth 32 with the initial triangle at
-depth zero. Every terminal triangle passes. The same logarithm test
-as above gives the strict numerical comparison.
+Here are the details of the rational check. Expand the left side in
+monomials, of total degree six or ten. Start with the coordinate
+vectors as vertices. At any simplex with vertices $v_i$ test the
+coefficients after substituting $y=\sum_i x_i v_i$. Nonnegative
+coefficients certify the simplex. Otherwise bisect a longest edge,
+measuring lengths after multiplying the coordinates by
+$(3,1,1)$ or $(3,1,1,30,40)$, respectively. Break ties by the
+lexicographically last increasing pair of indices. Test both children,
+each replacing one endpoint by the midpoint. For instance replacing
+$v_i$ by $(v_i+v_j)/2$ amounts to substituting $x_i/2$ for $x_i$
+and $x_j+x_i/2$ for $x_j$ in the parent polynomial. Multiplying
+all vertices by a common factor of two clears the new denominators.
+
+For three classes there are 161 tests through depth 34, and for five
+there are 2613 through depth 76, counting the root at depth zero.
+Every terminal simplex passes. The logarithm test gives the stated
+upper endpoints.
 \end{proof}
-
 
 \section{Comparison with concatenation}\label{comparison}
 

@@ -5,15 +5,16 @@ of binary words of length $N$ with no three distinct words on a geodesic.
 Then
 $$
  \liminf_{N\to\infty}\frac{\log_2 gp(Q_N)}N
- \ \ge\ R_*=\frac{\log_2 P}{126}>0.21367980292.
+ \ \ge\ R_*=\frac{\log_2 P_*}{126}>0.21368717814.
 $$
-Here $P$ is the rational ratio in the [three-class certificate](#the-three-class-certificate).
-This also bounds the limsup $\alpha$ from below. The proof uses all
-64 Walsh centres on six variables, drops the quadratic words and
-shortens at one position. Conditioning on the frequencies of three
-classes lets us give a different weight to a word when it is the middle
-of a triple. Within this three-class calculation the supremum is below
-$0.21367980293$. **The target $0.22$ remains open here.**
+Here $P_*$ is the [five-class ratio](#two-unions-of-spheres).
+This also bounds the limsup $\alpha$ from below. Three classes of
+nonquadratic bent functions are shortened at one position. Adding
+two unions of spheres around the linear words and their complements
+beats the three-class ceiling $0.21367980293$. The corresponding
+ceiling for all positive masses and tilts on these five classes is
+$0.21368717815$. Both ceilings concern only the specified deletion
+calculations. **The target $0.22$ remains open here.**
 
 The simpler [sixteen-centre construction](#sixteen-simultaneous-pairs-of-layers)
 gives $0.20901816672$ and [two layers](#two-layers-suffice) already
@@ -142,7 +143,7 @@ $a,b$, the best $p_i$ is proportional to $m_i(a_i^2 b_i)^{1/3}$,
 again by relative entropy. This gives (2) with $q_i=(a_i^2 b_i)^{1/3}$
 and $r_i=a_i/q_i$. Boundary supports follow by limits, and rational
 compositions suffice by approximating the positive maximizing $p$
-for any fixed trial. In the once-shortened example the group is
+for any fixed trial. For the three shortened bent classes the group is
 transitive within each class, so the uniform cell fillings also have
 uniform individual word marginals within classes.
 
@@ -328,6 +329,112 @@ and triple entropy for these three classes gives a rate strictly
 between $0.21367980292$ and $0.21367980293$. This upper bound concerns
 only that deletion calculation. Finer partitions or different centre
 systems could change it.
+
+### Two unions of spheres
+
+Let $L$ be the 64 linear words on the nonzero points of $\mathbb F_2^6$.
+Add to the three shortened bent classes the following two classes.
+
+| Class | Centres | Radius | Size |
+|---|---|---:|---:|
+| 4 | $L$ | 9 | 1514732148160 |
+| 5 | $\overline L$ | 8 | 247865260608 |
+
+The centres have mutual distances 31, 32 or 63, so all spheres are
+disjoint and each class has size $64\binom{63}{r}$ for its radius $r$.
+Shortened bent words are at distance 28 or 36 from every member of
+$L$, hence at least 27 from its complement. In particular these five
+classes partition their union.
+
+**Why these classes help.** In (2) keep the three-class trial above
+and add just one of $h=4,5$ with $r_h=10^6$ and $q_h=t/m_h$.
+The new numerator is $(Z+t)^3$. Write the cost as $V+tW_h+O(t^2)$.
+The coefficient $W_h$ is exactly the sum of terms with one index $h$,
+evaluated at $q_h=1/m_h$. In both cases
+$749/1000<ZW_h/(3V)<3/4$, so either addition increases the ratio for
+small positive $t$. The linear test uses just the one-sphere counts
+below. The full trial also accounts for all higher powers.
+
+**One sphere.** Use the distance histogram from the $h=0$ pass of the
+C++ enumeration. For each representative of class $i$, multiply the
+count at distance $d$ in class $j$ by $2m_i(64-d)/128$ to count shortened
+ordered pairs $(f,g)$ by the marking argument. For a fixed pair the
+distances $(a,b)$ to a common linear centre have multiplicities
+$$
+\begin{array}{c|rrrr}
+(a,b)&(28,28)&(28,36)&(36,28)&(36,36)\\ \hline
+\#&36-d/2&d/2&d/2&28-d/2 .
+\end{array}
+$$
+Indeed the Walsh signs of either full word sum to eight by orthogonality
+and the value zero at the origin. Their inner product is $64-2d$,
+also by orthogonality, so the two signs differ exactly $d$ times.
+Translate by the chosen centre. For a sphere word of weight $w=9$ or
+$55=63-8$, the choices as middle and as endpoint with $g$ in the middle
+respectively number
+$$
+  \binom{d}{w-(a+b-d)/2},\qquad
+  \binom{63-d}{w-(b+d-a)/2}.
+$$
+The first formula fixes the bits on agreements of $f,g$. In the second,
+the sphere word must equal $g$ wherever $f,g$ differ. Out-of-range
+binomials vanish. Count the reversed endpoint order separately.
+
+**Two or three spheres.** For one bent word its lists of linear centres
+at distances 28 and 36 have sizes 36 and 28. Choose the two indices
+independently, accounting for equal indices within each list. Multiply
+by the bent class size. For three linear indices the all-equal case,
+each specified pair alone equal, and the all-different case have counts
+$64,64\cdot63,64\cdot63\cdot62$, respectively. Distinct indices have
+distance 32. In either rule replace $d$ by $63-d$ for a pair involving
+exactly one class-5 centre.
+
+Use the bent word as a radius-zero centre. Let $d_i$ be the distance
+between the other two centres, $p=(d_1+d_2+d_3)/2$. The centre columns
+are constant $63-p$ times and have slot $i$ exceptional $p-d_i$ times,
+since a nonconstant column contributes to two distances. Complement
+columns to make their majority zero. For each column try the six legal
+triples, incrementing three exponents by the three bits flipped from
+the centre pattern. Multiply these local polynomials, discarding powers
+above the requested radii, and take the coefficient at the radii.
+The flip counts are exactly the three sphere conditions. This also
+gives an alternative calculation for one sphere. The [manuscript](../../unpublished/hypercube-general-position/main.tex)
+prints all required pair counts, so the additional calculation can
+be checked without repeating the bent enumeration.
+
+**Exact trial and ceiling.** The 125 entries are positive and sum to
+$12017617171428112281628402180096$. Use
+$$
+\begin{aligned}
+ q&=(42254700000,83091300000,10^{11},199585,302377),\\
+ r&=(986359,995878,1000000,822350,858479).
+\end{aligned}
+$$
+Then $Z=253268998062970978816$ and $P_*=Z^3/V$ in (2). The
+[rational checker](replay/check_hypercube_rate.py) gives
+$$
+ 0.21368717814 < \frac{\log_2 P_*}{126}
+ < \frac{\log_2(P_*(1+10^{-11}))}{126} < 0.21368717815 .
+$$
+For the upper bound put $y_i=m_i a_i$ and
+$E_k(y)=\sum T_{ijk}y_i y_j/(m_i m_j m_k)$ with the sum over $i,j$.
+The same Hölder and Cauchy–Schwarz bounds as above with the new fixed
+auxiliary vector $r$ reduce the test to nonnegativity of
+$$
+ P_*(1+10^{-11})\prod_i E_i
+ -\left(\sum_i y_i/r_i\right)\sum_i y_i r_i\prod_{j\ne i}E_j.
+$$
+Expand this degree-ten form in 1001 monomials. Start at the coordinate
+simplex, accepting a simplex when every coefficient in vertex coordinates
+is nonnegative. Otherwise bisect a longest edge after scaling coordinates
+by $(3,1,1,30,40)$ for the length comparison, taking the lexicographically
+last increasing pair on ties. Test both children. Replacing vertex $j$
+by its midpoint with $i$ and doubling all vertices substitutes $2x_i+x_j$
+for $x_i$, retains $x_j$ and doubles the other variables. The binomial
+expansion gives the child coefficients over integers. All leaves pass in
+2613 visits through depth 76. The entropy identity applies to fixed
+frequencies of the five classes. There is no upper bound here for
+subdividing a sphere into more classes or for unrestricted deletion.
 
 ## Two layers suffice
 
@@ -518,19 +625,19 @@ $$
 $$
 The table gives the **largest** admissible $B$. A dash means even
 $B=0$ fails. Each entry uses the exact comparison, including the
-weighted length-47 ratio and $(A,L)=(P,63)$.
+weighted length-47 ratio and $(A,L)=(P_*,63)$.
 
 | $(n,M)$ | Survey $\beta$ | Length 47 | $0.21$ | $R_*$ | $0.22$ |
 |---|---:|---:|---:|---:|---:|
 | 12, 64 | 84 | — | — | — | — |
-| 14, 128 | 2346 | 1827 | 1485 | 257 | — |
-| 16, 256 | 18579 | 15917 | 14165 | 7928 | — |
+| 14, 128 | 2346 | 1827 | 1485 | 255 | — |
+| 16, 256 | 18579 | 15917 | 14165 | 7916 | — |
 
 The minimum $M$ passing with $B=0$ is respectively $70,127,229$
 against $R_*$ and $78,143,263$ against $0.22$. These are necessary
 size tests since $(2M-1)/M^2$ decreases for $M\ge1$. At length 14
-the universal lower bound $367$ rules out the new cutoff $257$.
-At length 16 the lower bound $136$ leaves $7928$ open, though the
+the universal lower bound $367$ rules out the new cutoff $255$.
+At length 16 the lower bound $136$ leaves $7916$ open, though the
 eight-coset obstruction
 below rules it out for the indicated kernel. This does not decide
 the older unrestricted targets $1827,15917$ or separation at
@@ -634,7 +741,10 @@ python3 "$d/check_hypercube_small.py"
 
 The pipeline regenerates 1811 nonzero rows from the three representatives
 and the Walsh test, restores all orders, checks the marked tensors,
-bounds the optimized ratio and tests the integer cutoffs. The other
+adds the 98 mixed entries, bounds the three- and five-class optima
+and tests the integer cutoffs. The sphere routine is also checked
+against literal enumeration for all centre triples up to translation
+on the three-cube. The other
 commands check the layers, length-47 polynomial, nine universal bounds,
 survey cutoffs, inner distances and both complete coset comparisons.
 The linked square certificates are the only separate data input.

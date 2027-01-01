@@ -2,7 +2,8 @@
 from collections import Counter
 from fractions import Fraction as Q
 from itertools import permutations, product
-from math import perm, prod
+from math import comb, lcm, perm, prod
+from functools import cache
 import sys
 
 from check_hypercube import COUNTS, SIZE, ln_bounds
@@ -62,7 +63,7 @@ def controls():
 
 
 def read_counts(lines):
-    hist, seen = Counter(), set()
+    hist, seen, pairs = Counter(), set(), Counter()
     for line in lines:
         k, size, i, j, h, l, v = map(int, line.split())
         assert 1 <= min(i, j, k) <= max(i, j, k) <= 3 and size == SIZES[k-1]
@@ -71,6 +72,13 @@ def read_counts(lines):
         key = (i, j, k, h, l)
         assert key not in seen
         seen.add(key)
+        if h == 0:
+            assert i == k
+            # Undo tie weight, then impose a common zero at the erased bit.
+            w = v*size*(64-l)
+            divisor = (3 if l in (0, 64) else 6)*128
+            assert w % divisor == 0
+            pairs[i-1, j-1, l] = w//divisor
         restore(hist, i-1, j-1, k-1, h, l, d, v*size)
     assert len(seen) == 1811
     assert all(v % 12 == 0 for v in hist.values())
@@ -87,7 +95,10 @@ def read_counts(lines):
         counts.append(t)
     for row, (i, j) in zip(REDUCED, ((i, j) for i in I for j in I if i <= j)):
         assert all(counts[1][i, j, k] == 23998464*row[k] for k in I)
-    return counts
+    for i, j in product(I, repeat=2):
+        assert sum(pairs[i, j, l] for l in range(65)) == SIZES[i]*SIZES[j]//4
+        assert all(pairs[i, j, l] == pairs[j, i, l] for l in range(65))
+    return counts, pairs
 
 
 def log_interval(ratio, n):
@@ -107,7 +118,7 @@ def witness(t, s, q, r):
 
 
 def multiply(f, g):
-    # Homogeneous monomials use base-eight exponents. Total degree at most six.
+    # Each packed exponent stays strictly below the radix (8 or 16).
     h = Counter()
     for i, v in f.items():
         for j, w in g.items():
@@ -156,6 +167,158 @@ def certify(t, upper):
     assert sum(visits.values()) == 189 and max(visits) == 16
 
 
+MASSES5 = (42254700000, 83091300000, 10**11, 199585, 302377)
+TILTS5 = (986359, 995878, 10**6, 822350, 858479)
+J = range(5)
+SHELL = (3, 4)
+RADII = (9, 8)
+M5 = tuple(m//2 for m in SIZES) + tuple(64*comb(63, u) for u in RADII)
+
+
+@cache
+def flips(sides, radii, n=63):
+    # Three centre distances, each opposite the word in the same slot.
+    assert sum(sides) % 2 == 0
+    h = sum(sides)//2
+    numbers = [h-d for d in sides] + [n-h]
+    assert min(numbers) >= 0
+    dp = {(0, 0, 0): 1}
+    for odd, count in enumerate(numbers):
+        moves = []
+        for step in product((0, 1), repeat=3):
+            x, y, z = (bit ^ (i == odd) for i, bit in enumerate(step))
+            if x != y or x == z:
+                moves.append(step)
+        for _ in range(count):
+            nxt = Counter()
+            for (a, b, c), v in dp.items():
+                for x, y, z in moves:
+                    if a+x <= radii[0] and b+y <= radii[1] and c+z <= radii[2]:
+                        nxt[a+x, b+y, c+z] += v
+            dp = nxt
+    return dp.get(radii, 0)
+
+
+def test_flips():
+    for u, v in product(range(8), repeat=2):
+        sides = (v.bit_count(), u.bit_count(), (u ^ v).bit_count())
+        direct = Counter(((x ^ u).bit_count(), (y ^ v).bit_count(), z.bit_count())
+                         for x, y, z in product(range(8), repeat=3) if not (x ^ z) & (y ^ z))
+        for r in product(range(4), repeat=3):
+            assert flips(sides, r, 3) == direct[r]
+
+
+def extend(t, pairs):
+    # For one shell use weight 9 or 55 relative to the linear centre.
+    out = Counter(t)
+    for (i, j, d), v in pairs.items():
+        for x, y in product((1, -1), repeat=2):
+            # Number of centres with the specified pair of Walsh signs.
+            c = 16 + 2*(x+y) + (32-d)//2*x*y
+            a, b = 32-4*x, 32-4*y
+            for k, w in zip(SHELL, (9, 55)):
+                # k as middle, then k as endpoint with j in the middle.
+                z = w-(a+b-d)//2
+                if 0 <= z <= d:
+                    out[i, j, k] += v*c*comb(d, z)
+                z = w-(b+d-a)//2
+                if 0 <= z <= 63-d:
+                    out[i, k, j] += v*c*comb(63-d, z)
+                    out[k, i, j] += v*c*comb(63-d, z)
+
+    # For two and three shells, complement the class-5 centres in advance.
+    def adjust(d, i, j):
+        return 63-d if (i == 4) != (j == 4) else d
+
+    for i, j in product(SHELL, repeat=2):
+        u, v = RADII[i-3], RADII[j-3]
+        for x, y in product((28, 36), repeat=2):
+            for d in (0, 32):
+                mult = (64-x)*((x == y) if d == 0 else (64-y)-(x == y))
+                if not mult:
+                    continue
+                a, b, c = adjust(x, i, 0), adjust(y, j, 0), adjust(d, i, j)
+                p = mult*flips((b, a, c), (u, v, 0))
+                q = mult*flips((b, c, a), (u, 0, v))
+                for k in I:
+                    out[i, j, k] += M5[k]*p
+                    out[i, k, j] += M5[k]*q
+                    out[k, i, j] += M5[k]*q
+        for k in SHELL:
+            for a, b, c in product((0, 32), repeat=3):
+                mult = {0: 64, 32: 0, 64: 64*63, 96: 64*63*62}[a+b+c]
+                if mult:
+                    sides = (adjust(a, j, k), adjust(b, i, k), adjust(c, i, j))
+                    out[i, j, k] += mult*flips(sides, (u, v, RADII[k-3]))
+    assert all(out[i, j, k] == out[j, i, k] > 0 for i, j, k in product(J, repeat=3))
+    return out
+
+
+def five_rate(t):
+    z = sum(m*q for m, q in zip(M5, MASSES5))
+    cost = sum(Q(t[i, j, k]*MASSES5[i]*MASSES5[j]*MASSES5[k]*TILTS5[i]*TILTS5[j],
+                 TILTS5[k]**2) for i, j, k in product(J, repeat=3))
+    print("Five classes", M5, sum(t.values()), "Z", z, "V", cost)
+    return z**3/cost
+
+
+def certificate5(t, upper):
+    # Coordinates are endpoint masses m_i a_i. Scale every D_i/m_i
+    # by the same H to work over the integers.
+    e = [16**i for i in J]
+    H, S = lcm(*M5)**3, lcm(*TILTS5)
+    delta = [Counter() for k in J]
+    for (i, j, k), value in t.items():
+        delta[k][e[i]+e[j]] += value*(H//(M5[i]*M5[j]*M5[k]))
+    ell = {e[i]: S//TILTS5[i] for i in J}
+    f = {0: upper.numerator*S}
+    g = {0: upper.denominator*H}
+    for k in J:
+        f = multiply(f, delta[k])
+        for h, val in multiply(g, ell).items():
+            f[h+e[k]] -= val*TILTS5[k]
+        g = multiply(g, delta[k])
+    assert len(f) == comb(14, 4)
+    keys = sorted(f)
+    ids = {x: j for j, x in enumerate(keys)}
+
+    @cache
+    def terms(i, j):
+        # Replace vertex j by its midpoint with i. The child polynomial
+        # is f(..., 2*x_i+x_j, ..., x_j, ...) with other inputs doubled.
+        rows = []
+        for h in keys:
+            a, b = h//e[i] % 16, h//e[j] % 16
+            rows.append([(ids[h+(e[j]-e[i])*k], comb(a, k) << (10-b-k))
+                         for k in range(a+1)])
+        return rows
+
+    def visit(values, vs, depth):
+        visits[depth] += 1
+        if min(values) >= 0:
+            return
+        assert depth < 110
+
+        def edge(i, j):
+            return sum((x-y)**2 for x, y in zip(vs[i], vs[j])), i, j
+
+        _, u, v = max(edge(i, j) for j in J for i in range(j))
+        for i, j in ((u, v), (v, u)):
+            new = [tuple(2*x for x in col) for col in vs]
+            new[j] = tuple(x+y for x, y in zip(vs[i], vs[j]))
+            child = [0]*len(values)
+            for value, row in zip(values, terms(i, j)):
+                for index, coefficient in row:
+                    child[index] += coefficient*value
+            visit(child, new, depth+1)
+
+    visits = Counter()
+    metric = (3, 1, 1, 30, 40)
+    visit([f[k] for k in keys], [tuple(w*(i == j) for i, w in enumerate(metric)) for j in J], 0)
+    assert (sum(visits.values()), max(visits)) == (2613, 76)
+    print("Degree ten", sum(visits.values()), "visits, depth", max(visits))
+
+
 def thresholds(ratio):
     old_cost = sum(v*Q(160, 159)**j for j, v in enumerate(COUNTS, -2))
     old = SIZE**3 / old_cost
@@ -163,8 +326,8 @@ def thresholds(ratio):
     targets = ((old, 47), (Q(2**21), 50), (ratio, 63), (Q(2**11), 25))
     for n, m, limits, minima in (
         (12, 64, (None, None, None, None), (65, 66, 70, 78)),
-        (14, 128, (1827, 1485, 257, None), (116, 118, 127, 143)),
-        (16, 256, (15917, 14165, 7928, None), (206, 211, 229, 263)),
+        (14, 128, (1827, 1485, 255, None), (116, 118, 127, 143)),
+        (16, 256, (15917, 14165, 7916, None), (206, 211, 229, 263)),
     ):
         for (base, length), limit, minimum in zip(targets, limits, minima):
             def passes(size, bad):
@@ -181,7 +344,7 @@ if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Enable assertions")
     controls()
-    tables = read_counts(sys.stdin)
+    tables, pairs = read_counts(sys.stdin)
     for s, (t, q, r, digits) in enumerate(zip(
             tables,
             ((423435, 832668, 1000000), MASSES, (513780, 854873, 1000000), (580183, 873383, 1000000)),
@@ -195,4 +358,22 @@ if __name__ == "__main__":
     certify(tables[1], upper)
     assert log_interval(upper, 63)[1] < Q(21367980293, 10**11)
     print("Certified ratio", ratio)
-    thresholds(ratio)
+    test_flips()
+    five = extend(tables[1], pairs)
+    # At zero new mass the derivative of log(P) is positive iff
+    # (2*endpoint + middle)/3 is less than the old mean V/Z.
+    z = sum(q*m for q, m in zip(MASSES, M5))
+    for k in SHELL:
+        e = sum(five[k, i, j]*MASSES[i]*MASSES[j]*Q(TILTS[i]*10**6, TILTS[j]**2)
+                for i, j in product(I, repeat=2))
+        b = sum(five[i, j, k]*MASSES[i]*MASSES[j]*Q(TILTS[i]*TILTS[j], 10**12)
+                for i, j in product(I, repeat=2))
+        marginal = (2*e+b)*ratio/(3*M5[k]*z**2)
+        assert Q(749, 1000) < marginal < Q(750, 1000)
+    enlarged = five_rate(five)
+    print("Rate", float(log_interval(enlarged, 63)[0]))
+    assert log_interval(enlarged, 63)[0] > Q(21368717814, 10**11)
+    assert log_interval(enlarged*Q(10**11+1, 10**11), 63)[1] < Q(21368717815, 10**11)
+    assert sum(five.values()) == 12017617171428112281628402180096
+    certificate5(five, enlarged*Q(10**11+1, 10**11))
+    thresholds(enlarged)

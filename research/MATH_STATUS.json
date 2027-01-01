@@ -215199,12 +215199,12 @@
           "sources": [
             {
               "path": "combinatorics/HYPERCUBE.md",
-              "sha256": "df7efe18008b370684b679f06724c3e3a7875b65d4bd11b2d36ee95f336db838",
+              "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
               "locator": "Theorem (Hypercube rate), Two layers suffice and V(160/159)"
             },
             {
               "path": "../unpublished/hypercube-general-position/main.tex",
-              "sha256": "a54ef9818f00c167d4a7bed169a12630d3f000c7e67870cc0919e16a080bbea1",
+              "sha256": "2bbf7b564ee98a9df8a242dcc0b2a6a00629f1b1e01f1f02b64f9549ae9f46a2",
               "locator": "fortyseven, small and count in Sections 2–3"
             }
           ],
@@ -215220,18 +215220,18 @@
           "additional_checkers": [
             {
               "path": "../unpublished/hypercube-general-position/intervals.py",
-              "sha256": "c05e46f28841a484cb0e5908f3a1b98a9422f9acd880b61789efad0620c09fcf"
+              "sha256": "875e493b8207d1d42355baea6e7e1f9cb69c9d77bcfaf62affe693c4482e6bcf"
             }
           ]
         },
         {
           "id": "COMB-CUBE-BENT",
-          "title": "General position in the hypercube from shortened bent functions",
+          "title": "General position in the hypercube from bent functions and Hamming spheres",
           "state": "proved",
-          "scope": "The liminf of log₂ gp(Q_N)/N exceeds 0.21367980292. At length 63 the optimal constant-composition deletion rate for the three specified classes is below 0.21367980293. The unrestricted target 0.22 remains open here.",
+          "scope": "The liminf of log₂ gp(Q_N)/N exceeds 0.21368717814. For constant-composition deletion at length 63 the three bent classes alone give less than 0.21367980293 and the specified five classes give less than 0.21368717815. The unrestricted target 0.22 remains open here.",
           "canonical_source": "combinatorics/HYPERCUBE.md",
           "checker": "combinatorics/replay/check_hypercube_rate.py",
-          "artifact_hash": "sha256:517f995ca1251794a14ff0c392b502c9bbb2952bb45d7ac1eecddcb035863968",
+          "artifact_hash": "sha256:748688f765ee53bebf47806bcdb6b358b60b14a9385aa22a9e9c1c510c6ce17a",
           "evidence": [
             "combinatorics/replay/check_hypercube_rate.py",
             "combinatorics/replay/check_hypercube_bent.cpp",
@@ -215245,17 +215245,17 @@
           "external_review": false,
           "review_status": "internal_only",
           "dependency_coverage": "complete",
-          "verification_note": "Apply constant composition deletion to the shortened Walsh tensor. The upper endpoint applies only to the three-class optimization. Internal C++ and rational Python replay. The review edition regenerates the 27 entries by five-variable polynomial enumeration and cyclic rotations. Its auxiliary upper bound uses interpolation and longest-edge bisection. The entropy identification is in the research proof.",
+          "verification_note": "Constant-composition deletion for three shortened bent classes and two unions of spheres. Two internal implementations agree on all 125 entries. The upper endpoints use exact subdivisions for each specified partition only. The entropy identification is in the research proof.",
           "sources": [
             {
               "path": "combinatorics/HYPERCUBE.md",
-              "sha256": "df7efe18008b370684b679f06724c3e3a7875b65d4bd11b2d36ee95f336db838",
-              "locator": "Theorem (Bent block rate) and The three-class certificate"
+              "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
+              "locator": "Theorem (Bent block rate), The three-class certificate and Two unions of spheres"
             },
             {
               "path": "../unpublished/hypercube-general-position/main.tex",
-              "sha256": "a54ef9818f00c167d4a7bed169a12630d3f000c7e67870cc0919e16a080bbea1",
-              "locator": "main and ceiling, Theorem 1 and Proposition 9 in Sections 1 and 4, explicit three-class ratio"
+              "sha256": "2bbf7b564ee98a9df8a242dcc0b2a6a00629f1b1e01f1f02b64f9549ae9f46a2",
+              "locator": "main and ceiling, Theorem 1 and Proposition 9 in Sections 1 and 4, explicit three- and five-class ratios"
             }
           ],
           "bounds": [
@@ -215263,7 +215263,7 @@
               "quantity": "General position liminf exponent",
               "domain": "Binary cubes, liminf as N tends to infinity",
               "sense": "lower",
-              "value": 0.21367980292,
+              "value": 0.21368717814,
               "units": "bits per coordinate"
             },
             {
@@ -215272,16 +215272,23 @@
               "sense": "upper",
               "value": 0.21367980293,
               "units": "bits per coordinate"
+            },
+            {
+              "quantity": "Optimized constant-composition deletion exponent",
+              "domain": "Length 63, three shortened bent classes and spheres of radii 9 and 8 around linear words and their complements respectively",
+              "sense": "upper",
+              "value": 0.21368717815,
+              "units": "bits per coordinate"
             }
           ],
           "additional_checkers": [
             {
               "path": "../unpublished/hypercube-general-position/bent.cpp",
-              "sha256": "196c476ca11168addc95cde33227620d1661b86e240fa5f5326e54f55b3c7db1"
+              "sha256": "dda8d86741fb182a94aa30b42cd68887edd992694435a5f1b9950d47bbfa16f0"
             },
             {
               "path": "../unpublished/hypercube-general-position/intervals.py",
-              "sha256": "c05e46f28841a484cb0e5908f3a1b98a9422f9acd880b61789efad0620c09fcf"
+              "sha256": "875e493b8207d1d42355baea6e7e1f9cb69c9d77bcfaf62affe693c4482e6bcf"
             }
           ]
         },
@@ -215306,7 +215313,7 @@
           "sources": [
             {
               "path": "combinatorics/HYPERCUBE.md",
-              "sha256": "df7efe18008b370684b679f06724c3e3a7875b65d4bd11b2d36ee95f336db838",
+              "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
               "locator": "Proposition (Quadratic encoders)"
             }
           ],
@@ -215342,7 +215349,7 @@
           "sources": [
             {
               "path": "combinatorics/HYPERCUBE.md",
-              "sha256": "df7efe18008b370684b679f06724c3e3a7875b65d4bd11b2d36ee95f336db838",
+              "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
               "locator": "Proposition (Unrestricted triple bounds)"
             }
           ],
@@ -215405,7 +215412,7 @@
           "sources": [
             {
               "path": "combinatorics/HYPERCUBE.md",
-              "sha256": "df7efe18008b370684b679f06724c3e3a7875b65d4bd11b2d36ee95f336db838",
+              "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
               "locator": "Proposition (Eight cosets)"
             }
           ]
@@ -215642,7 +215649,7 @@
         {
           "node": "GAP-COMB-CUBE-SMALL-INTERVALS",
           "kind": "mathematical",
-          "question": "Is there a length-16 set of 256 words with at most 7928 distinct interval triples, counting endpoint order once?",
+          "question": "Is there a length-16 set of 256 words with at most 7916 distinct interval triples, counting endpoint order once?",
           "source": "combinatorics/HYPERCUBE.md"
         },
         {
@@ -215780,7 +215787,7 @@
         "A strict projective witness requires at least 40 points, rank at least twelve and nullity at least fourteen. Pairwise independence detects the fractional family even in projection. Disjoint supports of weights at most seven covering 20/21 of the positions exclude a gain in every dimension. At rank seven and length sixteen N≥43543. The two-basis minima at ranks seven and eight are 85291 and 390625.",
         "At degrees five and five or five and six a prescribed transfer can lie in a bad exterior class even when a transfer with identical contacts succeeds. A single deletion class can fail at both low neighbours. Bad classes containing transfers have at least 72 and 104 members respectively. Choosing a successful class without a catalogue remains open.",
         "The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers require at least twelve vertices of degree seven through eleven with at least two high neighbours. Higher leaves are absorbed in the path sum. Among components consisting entirely of sevens, only a seven with three or four high neighbours incident with both triangular and nontriangular high edges can contribute positive charge in the combined bound. If there are no larger degrees, at least twenty-four such sevens are needed. The general charge sum remains open.",
-        "Shortening a six-variable bent family gives a general position liminf exponent above 0.21367980292. The length-47 construction gives 0.20901816672 separately. The new unweighted cutoff is impossible at length 14 and size 128. At length 16 and size 256 the cutoff of 7928 remains open. Quadratic encoders attain limsup rate at least 47/225.",
+        "Three shortened bent classes and two unions of spheres give a general position liminf exponent above 0.21368717814. The length-47 construction gives 0.20901816672 separately. The new unweighted cutoff is impossible at length 14 and size 128. At length 16 and size 256 the cutoff of 7916 remains open. Quadratic encoders attain limsup rate at least 47/225.",
         "On every negative three-cycle prime at 431, eight translations per four-space attain limiting relative distance 105/256 at rate 1/128. Every fixed order s≥2 attains Δₛ at rate 2⁻²¹ with a square-root pool. The infinite product is the supremum. Attainment is proved with any diverging multiplier on √n, and remains open with a bounded multiplier.",
         "For zero-offset pools at 431 the good even subproducts have the full labelled interlace law. More than three quarters implies all. The typical fraction has a Gaussian limit after rescaling. At full qualification the multiquadratic group has binary length m·2^(m−1) for m≥2. The invariant factors are uniform through four primes. Five primes give exactly eleven types, determined by (23)–(25) from compatible rational cochains. Formula (19) still applies beyond five.",
         "Every binary matroid occurs on one 431 twist family. The four-Selmer images give the Tutte exponents and all minors. Over one real quadratic field, twice the connectivity counts exact order-four factors in the finite part of two-primary Sha. Signed eight-Selmer images give flow tests. The four-colour criterion still requires strict positivity.",
@@ -598818,12 +598825,12 @@
         "sources": [
           {
             "path": "combinatorics/HYPERCUBE.md",
-            "sha256": "df7efe18008b370684b679f06724c3e3a7875b65d4bd11b2d36ee95f336db838",
+            "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
             "locator": "Lemma (Weighted deletion)"
           },
           {
             "path": "../unpublished/hypercube-general-position/main.tex",
-            "sha256": "a54ef9818f00c167d4a7bed169a12630d3f000c7e67870cc0919e16a080bbea1",
+            "sha256": "2bbf7b564ee98a9df8a242dcc0b2a6a00629f1b1e01f1f02b64f9549ae9f46a2",
             "locator": "delete and weight, Lemmas 2 and 4"
           }
         ],
@@ -598859,12 +598866,12 @@
         "sources": [
           {
             "path": "combinatorics/HYPERCUBE.md",
-            "sha256": "df7efe18008b370684b679f06724c3e3a7875b65d4bd11b2d36ee95f336db838",
+            "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
             "locator": "Constant compositions and triple entropy"
           },
           {
             "path": "../unpublished/hypercube-general-position/main.tex",
-            "sha256": "a54ef9818f00c167d4a7bed169a12630d3f000c7e67870cc0919e16a080bbea1",
+            "sha256": "2bbf7b564ee98a9df8a242dcc0b2a6a00629f1b1e01f1f02b64f9549ae9f46a2",
             "locator": "composition, Lemma 7, class-count conditioning and lower bound"
           }
         ],
@@ -598882,12 +598889,12 @@
         "sources": [
           {
             "path": "combinatorics/HYPERCUBE.md",
-            "sha256": "df7efe18008b370684b679f06724c3e3a7875b65d4bd11b2d36ee95f336db838",
+            "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
             "locator": "Sixty-four Walsh centres and Proposition (Shortened bent counts)"
           },
           {
             "path": "../unpublished/hypercube-general-position/main.tex",
-            "sha256": "a54ef9818f00c167d4a7bed169a12630d3f000c7e67870cc0919e16a080bbea1",
+            "sha256": "2bbf7b564ee98a9df8a242dcc0b2a6a00629f1b1e01f1f02b64f9549ae9f46a2",
             "locator": "bent, Proposition 8, one fixed bit and three cyclic rotations"
           }
         ],
@@ -598913,8 +598920,8 @@
       },
       {
         "id": "SRC-COMB-CUBE-BENT-RATIO",
-        "title": "Rational rate, class optimization and cutoffs",
-        "scope": "The 1811 nonzero rows restore the four marked tensors. The trial ratio and subdivision of a homogeneous sextic give the length-63 interval (0.21367980292,0.21367980293) for the three-class optimum. The unweighted cutoffs at sizes 128 and 256 in lengths 14 and 16 are 257 and 7928 against this trial.",
+        "title": "Mixed interval counts, rational rates, class optimization and cutoffs",
+        "scope": "The 1811 nonzero rows restore the marked tensors and supply the distance counts for two sphere classes. The 125 entries and rational certificates put the five-class optimum in (0.21368717814,0.21368717815) and the three-class optimum in (0.21367980292,0.21367980293). Unweighted cutoffs at sizes 128 and 256 in lengths 14 and 16 are 255 and 7916 against the five-class trial.",
         "topic": "combinatorics",
         "kind": "source",
         "status": "proved",
@@ -598923,8 +598930,8 @@
         "sources": [
           {
             "path": "combinatorics/replay/check_hypercube_rate.py",
-            "sha256": "517f995ca1251794a14ff0c392b502c9bbb2952bb45d7ac1eecddcb035863968",
-            "locator": "read_counts, witness, positive, certify and thresholds"
+            "sha256": "748688f765ee53bebf47806bcdb6b358b60b14a9385aa22a9e9c1c510c6ce17a",
+            "locator": "read_counts, extend, five_rate, certify, certificate5 and thresholds"
           }
         ],
         "evidence_type": "exact_certificate"
@@ -598941,7 +598948,7 @@
         "sources": [
           {
             "path": "combinatorics/HYPERCUBE.md",
-            "sha256": "df7efe18008b370684b679f06724c3e3a7875b65d4bd11b2d36ee95f336db838",
+            "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
             "locator": "Proposition (Block counts), profile inversion and marked position"
           }
         ],
@@ -598959,7 +598966,7 @@
         "sources": [
           {
             "path": "combinatorics/HYPERCUBE.md",
-            "sha256": "df7efe18008b370684b679f06724c3e3a7875b65d4bd11b2d36ee95f336db838",
+            "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
             "locator": "A quadratic alternative over 128 symbols, Theorems 1.1–1.2 and equation (26)"
           }
         ],
@@ -598977,7 +598984,7 @@
         "sources": [
           {
             "path": "combinatorics/HYPERCUBE.md",
-            "sha256": "df7efe18008b370684b679f06724c3e3a7875b65d4bd11b2d36ee95f336db838",
+            "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
             "locator": "A quadratic alternative over 128 symbols, Lemma 9 and Corollary 11"
           }
         ],
@@ -599027,7 +599034,7 @@
       {
         "id": "GAP-COMB-CUBE-SMALL-INTERVALS",
         "title": "Unrestricted small inner blocks",
-        "scope": "Is there a length-16 set of 256 words with at most 7928 distinct interval triples, counting endpoint order once?",
+        "scope": "Is there a length-16 set of 256 words with at most 7916 distinct interval triples, counting endpoint order once?",
         "topic": "combinatorics",
         "kind": "gap",
         "status": "open",
@@ -599038,11 +599045,11 @@
         "sources": [
           {
             "path": "combinatorics/HYPERCUBE.md",
-            "sha256": "df7efe18008b370684b679f06724c3e3a7875b65d4bd11b2d36ee95f336db838",
+            "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
             "locator": "Finite obstructions and Changing the Nordstrom–Robinson cosets"
           }
         ],
-        "next_action": "Vary the translation kernel or strengthen the triple certificates. At length 14 and size 128 the required 257 is below the proved minimum bound of 367."
+        "next_action": "Vary the translation kernel or strengthen the triple certificates. At length 14 and size 128 the required 255 is below the proved minimum bound of 367."
       },
       {
         "id": "GAP-COMB-CUBE-SMALL-SEPARATION",
@@ -599058,7 +599065,7 @@
         "sources": [
           {
             "path": "combinatorics/HYPERCUBE.md",
-            "sha256": "df7efe18008b370684b679f06724c3e3a7875b65d4bd11b2d36ee95f336db838",
+            "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
             "locator": "Finite obstructions"
           }
         ],
@@ -918881,7 +918888,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/HYPERCUBE.md",
-          "sha256": "df7efe18008b370684b679f06724c3e3a7875b65d4bd11b2d36ee95f336db838",
+          "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
           "locator": "Theorem (Hypercube rate), Two layers suffice and V(160/159)"
         },
         "assessment": "Exact internal profile count and rational logarithm bounds. Apply weighted deletion and zero padding. No priority claim."
@@ -918899,10 +918906,10 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/HYPERCUBE.md",
-          "sha256": "df7efe18008b370684b679f06724c3e3a7875b65d4bd11b2d36ee95f336db838",
-          "locator": "Theorem (Bent block rate) and The three-class certificate"
+          "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
+          "locator": "Theorem (Bent block rate), The three-class certificate and Two unions of spheres"
         },
-        "assessment": "Apply constant composition deletion to the shortened Walsh tensor. The upper endpoint applies only to the three-class optimization. Internal C++ and rational Python replay."
+        "assessment": "Constant-composition deletion with the shortened Walsh counts and two unions of spheres. Upper bounds apply only to the corresponding partitions. Internal C++ and exact Python replay."
       },
       {
         "id": "RULE-COMB-CUBE-QUADRATIC",
@@ -918916,7 +918923,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/HYPERCUBE.md",
-          "sha256": "df7efe18008b370684b679f06724c3e3a7875b65d4bd11b2d36ee95f336db838",
+          "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
           "locator": "Proposition (Quadratic encoders)"
         },
         "assessment": "Intersect outer differences over the field of order 128 and substitute the checked inner map. The two imported theorems supply the outer rate."
@@ -918931,7 +918938,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/HYPERCUBE.md",
-          "sha256": "df7efe18008b370684b679f06724c3e3a7875b65d4bd11b2d36ee95f336db838",
+          "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
           "locator": "Proposition (Unrestricted triple bounds)"
         },
         "assessment": "Conditional squares give a lower bound for each code. Exact rational evaluation and heredity give the finite upper bounds."
@@ -918946,7 +918953,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/HYPERCUBE.md",
-          "sha256": "df7efe18008b370684b679f06724c3e3a7875b65d4bd11b2d36ee95f336db838",
+          "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
           "locator": "Proposition (Eight cosets)"
         },
         "assessment": "Enumerate all quotient triangle types, then check equality for each given set of eight labels. No claim for a different kernel."
@@ -919008,7 +919015,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/HYPERCUBE.md",
-          "sha256": "df7efe18008b370684b679f06724c3e3a7875b65d4bd11b2d36ee95f336db838",
+          "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
           "locator": "Constant compositions and triple entropy"
         },
         "assessment": "Apply deletion with repetitions after conditioning on common class counts. The entropy identification uses the additional argument on positive tensors in the same section."
@@ -1099296,7 +1099303,7 @@
           "proof_sources": [
             {
               "path": "combinatorics/HYPERCUBE.md",
-              "sha256": "df7efe18008b370684b679f06724c3e3a7875b65d4bd11b2d36ee95f336db838",
+              "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
               "locator": "Deletion with repetitions and Sixteen simultaneous pairs of layers"
             }
           ],
@@ -1099327,7 +1099334,7 @@
           "proof_sources": [
             {
               "path": "combinatorics/HYPERCUBE.md",
-              "sha256": "df7efe18008b370684b679f06724c3e3a7875b65d4bd11b2d36ee95f336db838",
+              "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
               "locator": "A quadratic alternative over 128 symbols"
             }
           ],
@@ -1483580,7 +1483587,7 @@
         },
         {
           "path": "combinatorics/HYPERCUBE.md",
-          "sha256": "df7efe18008b370684b679f06724c3e3a7875b65d4bd11b2d36ee95f336db838",
+          "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
           "role": "proof",
           "claims": [
             "COMB-CUBE-RATE",
@@ -1483606,7 +1483613,7 @@
             "GAP-COMB-CUBE-SMALL-INTERVALS",
             "GAP-COMB-CUBE-SMALL-SEPARATION"
           ],
-          "explanation": "Constant composition, Walsh interval counts and optimization, quadratic concatenation and small binary obstructions.",
+          "explanation": "Constant composition, Walsh and sphere counts, three- and five-class optimization, quadratic concatenation and small binary obstructions.",
           "statements": [
             {
               "locator": "Theorem (Bent block rate).** Write $gp(Q_N)$ for the largest number",
@@ -1483621,7 +1483628,7 @@
             {
               "locator": "Lemma (Weighted deletion).** For any integer statistic $h$ on $C$",
               "kind": "lemma",
-              "line": 43,
+              "line": 44,
               "title": "Lemma (Weighted deletion).** For any integer statistic $h$ on $C$",
               "nodes": [
                 "COMB-CUBE-DELETION"
@@ -1483631,7 +1483638,7 @@
             {
               "locator": "Proposition (Shortened bent counts).** For $s=1$, divide every entry",
               "kind": "proposition",
-              "line": 212,
+              "line": 213,
               "title": "Proposition (Shortened bent counts).** For $s=1$, divide every entry",
               "nodes": [
                 "COMB-CUBE-SHORT-SIDES"
@@ -1483641,7 +1483648,7 @@
             {
               "locator": "Theorem (Hypercube rate).** For the largest size $gp(Q_N)$ of a set",
               "kind": "theorem",
-              "line": 366,
+              "line": 473,
               "title": "Theorem (Hypercube rate).** For the largest size $gp(Q_N)$ of a set",
               "nodes": [
                 "COMB-CUBE-RATE"
@@ -1483651,7 +1483658,7 @@
             {
               "locator": "Proposition (Block counts).** This code has $M=423263232$ and",
               "kind": "proposition",
-              "line": 384,
+              "line": 491,
               "title": "Proposition (Block counts).** This code has $M=423263232$ and",
               "nodes": [
                 "COMB-CUBE-PROFILE-FORMULA"
@@ -1483661,7 +1483668,7 @@
             {
               "locator": "Proposition (Quadratic encoders).** Injective Boolean encoders of",
               "kind": "proposition",
-              "line": 459,
+              "line": 566,
               "title": "Proposition (Quadratic encoders).** Injective Boolean encoders of",
               "nodes": [
                 "COMB-CUBE-QUADRATIC"
@@ -1483671,7 +1483678,7 @@
             {
               "locator": "Proposition (Unrestricted triple bounds).** For every binary set",
               "kind": "proposition",
-              "line": 500,
+              "line": 607,
               "title": "Proposition (Unrestricted triple bounds).** For every binary set",
               "nodes": [
                 "COMB-CUBE-FINITE"
@@ -1483681,7 +1483688,7 @@
             {
               "locator": "Proposition (Eight cosets).** Let $K$ be the translation kernel",
               "kind": "proposition",
-              "line": 577,
+              "line": 684,
               "title": "Proposition (Eight cosets).** Let $K$ be the translation kernel",
               "nodes": [
                 "COMB-CUBE-COSETS"
@@ -1483705,7 +1483712,7 @@
         },
         {
           "path": "combinatorics/replay/check_hypercube_rate.py",
-          "sha256": "517f995ca1251794a14ff0c392b502c9bbb2952bb45d7ac1eecddcb035863968",
+          "sha256": "748688f765ee53bebf47806bcdb6b358b60b14a9385aa22a9e9c1c510c6ce17a",
           "role": "evidence",
           "claims": [
             "SRC-COMB-CUBE-BENT-RATIO",
@@ -1484138,7 +1484145,7 @@
         },
         {
           "path": "../unpublished/hypercube-general-position/main.tex",
-          "sha256": "a54ef9818f00c167d4a7bed169a12630d3f000c7e67870cc0919e16a080bbea1",
+          "sha256": "2bbf7b564ee98a9df8a242dcc0b2a6a00629f1b1e01f1f02b64f9549ae9f46a2",
           "role": "manuscript",
           "claims": [
             "COMB-CUBE-BENT",
@@ -1484154,12 +1484161,12 @@
             "SRC-COMB-CUBE-BENT-RATIO"
           ],
           "gaps": [],
-          "explanation": "The lower limit of the binary hypercube general position exponent exceeds 0.21367980292 with a shortened 63-bit block. A 47-bit block gives 0.20901816672. The two layers of weights 7 and 12 in length 20 separately beat (3/50) log2 11.",
+          "explanation": "The lower limit of the binary hypercube general position exponent exceeds 0.21368717814 using shortened bent words and two unions of spheres. The corresponding five-class deletion calculation is bounded above by 0.21368717815. Lengths 47 and 20 give separate improvements over the survey benchmark.",
           "statements": [
             {
               "locator": "main",
               "kind": "theorem",
-              "line": 62,
+              "line": 63,
               "title": "main",
               "nodes": [
                 "COMB-CUBE-BENT"
@@ -1484169,7 +1484176,7 @@
             {
               "locator": "delete",
               "kind": "lemma",
-              "line": 90,
+              "line": 94,
               "title": "delete",
               "nodes": [
                 "COMB-CUBE-DELETION"
@@ -1484179,7 +1484186,7 @@
             {
               "locator": "small",
               "kind": "proposition",
-              "line": 128,
+              "line": 132,
               "title": "small",
               "nodes": [
                 "COMB-CUBE-RATE"
@@ -1484189,7 +1484196,7 @@
             {
               "locator": "weight",
               "kind": "lemma",
-              "line": 179,
+              "line": 183,
               "title": "weight",
               "nodes": [
                 "COMB-CUBE-DELETION"
@@ -1484199,7 +1484206,7 @@
             {
               "locator": "count",
               "kind": "proposition",
-              "line": 218,
+              "line": 222,
               "title": "count",
               "nodes": [
                 "COMB-CUBE-RATE",
@@ -1484210,7 +1484217,7 @@
             {
               "locator": "fortyseven",
               "kind": "proposition",
-              "line": 293,
+              "line": 297,
               "title": "fortyseven",
               "nodes": [
                 "COMB-CUBE-RATE"
@@ -1484220,7 +1484227,7 @@
             {
               "locator": "composition",
               "kind": "lemma",
-              "line": 328,
+              "line": 332,
               "title": "composition",
               "nodes": [
                 "COMB-CUBE-COMPOSITIONS"
@@ -1484230,7 +1484237,7 @@
             {
               "locator": "bent",
               "kind": "proposition",
-              "line": 388,
+              "line": 392,
               "title": "bent",
               "nodes": [
                 "COMB-CUBE-SHORT-SIDES",
@@ -1484241,7 +1484248,7 @@
             {
               "locator": "ceiling",
               "kind": "proposition",
-              "line": 551,
+              "line": 687,
               "title": "ceiling",
               "nodes": [
                 "COMB-CUBE-BENT",
@@ -1484253,7 +1484260,7 @@
         },
         {
           "path": "../unpublished/hypercube-general-position/hypercube-general-position.pdf",
-          "sha256": "11e80ccceeaa83aef0330c41765a24f8fb319f7f562d3c47a04a4a2bca48cb23",
+          "sha256": "96e2df4a9b16cecf84ec1271efabbcc1dd26ce582a927b013b78baf0e9ac1816",
           "role": "manuscript",
           "claims": [
             "COMB-CUBE-BENT",
@@ -1484274,7 +1484281,7 @@
         },
         {
           "path": "../unpublished/hypercube-general-position/README.md",
-          "sha256": "250e04aef41849951c842446a3f5bc786e205ab3b644784ca6d236e0c471de93",
+          "sha256": "c8b689ba8c298bcd69e89a2dc93d1c2dedb6c3ecca65519b9401f71e6727f4d1",
           "role": "documentation",
           "claims": [
             "COMB-CUBE-BENT",
@@ -1484287,7 +1484294,7 @@
         },
         {
           "path": "../unpublished/hypercube-general-position/metadata.json",
-          "sha256": "5aa5c99d473e3ba53d3521c08aa361d9278736f55ab0a17e11138f8184e0f823",
+          "sha256": "4241153244a73e24d8bbcc1609648f8ef8cd85a85c5edec410960e11da4bd0d5",
           "role": "documentation",
           "claims": [
             "COMB-CUBE-BENT",
@@ -1484300,7 +1484307,7 @@
         },
         {
           "path": "../unpublished/hypercube-general-position/intervals.py",
-          "sha256": "c05e46f28841a484cb0e5908f3a1b98a9422f9acd880b61789efad0620c09fcf",
+          "sha256": "875e493b8207d1d42355baea6e7e1f9cb69c9d77bcfaf62affe693c4482e6bcf",
           "role": "evidence",
           "claims": [
             "COMB-CUBE-RATE",
@@ -1484310,7 +1484317,7 @@
           ],
           "dependencies": [],
           "gaps": [],
-          "explanation": "Layer and shortened profile sums, tensor checks, exact logarithm bounds and sextic interpolation.",
+          "explanation": "Layer and profile sums, mixed sphere coefficients, exact logarithms and degree-six and degree-ten subdivisions.",
           "statements": []
         },
         {
@@ -1484356,7 +1484363,7 @@
         },
         {
           "path": "../unpublished/hypercube-general-position/bent.cpp",
-          "sha256": "196c476ca11168addc95cde33227620d1661b86e240fa5f5326e54f55b3c7db1",
+          "sha256": "dda8d86741fb182a94aa30b42cd68887edd992694435a5f1b9950d47bbfa16f0",
           "role": "evidence",
           "claims": [
             "COMB-CUBE-BENT",
@@ -1484365,7 +1484372,7 @@
           ],
           "dependencies": [],
           "gaps": [],
-          "explanation": "Walsh half spectra from polynomial coefficients, derivative kernels, symmetry and cyclically weighted counts.",
+          "explanation": "Walsh half spectra from polynomial coefficients, derivative kernels, symmetry, pair histograms and cyclically weighted counts.",
           "statements": []
         },
         {
@@ -1503463,13 +1503470,13 @@
         {
           "entrypoint": "../unpublished/hypercube-general-position/main.tex",
           "source_path": "../unpublished/hypercube-general-position/main.tex",
-          "locator": "proof of main; reference composition at line 532",
+          "locator": "proof of main; reference composition at line 674",
           "conclusion": "COMB-CUBE-BENT",
           "conclusion_path": "../unpublished/hypercube-general-position/main.tex",
           "dependency": "COMB-CUBE-COMPOSITIONS",
           "dependency_path": "../unpublished/hypercube-general-position/main.tex",
           "reference": "composition",
-          "proof_locator": "proof of main beginning at ../unpublished/hypercube-general-position/main.tex:531",
+          "proof_locator": "proof of main beginning at ../unpublished/hypercube-general-position/main.tex:672",
           "routes": [
             "RULE-COMB-CUBE-BENT"
           ]
@@ -1503477,13 +1503484,13 @@
         {
           "entrypoint": "../unpublished/hypercube-general-position/main.tex",
           "source_path": "../unpublished/hypercube-general-position/main.tex",
-          "locator": "proof of main; reference bent at line 532",
+          "locator": "proof of main; reference bent at line 673",
           "conclusion": "COMB-CUBE-BENT",
           "conclusion_path": "../unpublished/hypercube-general-position/main.tex",
           "dependency": "COMB-CUBE-SHORT-SIDES",
           "dependency_path": "../unpublished/hypercube-general-position/main.tex",
           "reference": "bent",
-          "proof_locator": "proof of main beginning at ../unpublished/hypercube-general-position/main.tex:531",
+          "proof_locator": "proof of main beginning at ../unpublished/hypercube-general-position/main.tex:672",
           "routes": [
             "RULE-COMB-CUBE-BENT"
           ]
@@ -1503491,13 +1503498,13 @@
         {
           "entrypoint": "../unpublished/hypercube-general-position/main.tex",
           "source_path": "../unpublished/hypercube-general-position/main.tex",
-          "locator": "proof of composition; reference delete at line 352",
+          "locator": "proof of composition; reference delete at line 356",
           "conclusion": "COMB-CUBE-COMPOSITIONS",
           "conclusion_path": "../unpublished/hypercube-general-position/main.tex",
           "dependency": "COMB-CUBE-DELETION",
           "dependency_path": "../unpublished/hypercube-general-position/main.tex",
           "reference": "delete",
-          "proof_locator": "proof of composition beginning at ../unpublished/hypercube-general-position/main.tex:341",
+          "proof_locator": "proof of composition beginning at ../unpublished/hypercube-general-position/main.tex:345",
           "routes": [
             "RULE-COMB-CUBE-COMPOSITIONS"
           ]
@@ -1503505,13 +1503512,13 @@
         {
           "entrypoint": "../unpublished/hypercube-general-position/main.tex",
           "source_path": "../unpublished/hypercube-general-position/main.tex",
-          "locator": "proof of fortyseven; reference delete at line 302",
+          "locator": "proof of fortyseven; reference delete at line 306",
           "conclusion": "COMB-CUBE-RATE",
           "conclusion_path": "../unpublished/hypercube-general-position/main.tex",
           "dependency": "COMB-CUBE-DELETION",
           "dependency_path": "../unpublished/hypercube-general-position/main.tex",
           "reference": "delete",
-          "proof_locator": "proof of fortyseven beginning at ../unpublished/hypercube-general-position/main.tex:300",
+          "proof_locator": "proof of fortyseven beginning at ../unpublished/hypercube-general-position/main.tex:304",
           "routes": [
             "RULE-COMB-CUBE-RATE"
           ]
@@ -1503519,13 +1503526,13 @@
         {
           "entrypoint": "../unpublished/hypercube-general-position/main.tex",
           "source_path": "../unpublished/hypercube-general-position/main.tex",
-          "locator": "proof of fortyseven; reference weight at line 309",
+          "locator": "proof of fortyseven; reference weight at line 313",
           "conclusion": "COMB-CUBE-RATE",
           "conclusion_path": "../unpublished/hypercube-general-position/main.tex",
           "dependency": "COMB-CUBE-DELETION",
           "dependency_path": "../unpublished/hypercube-general-position/main.tex",
           "reference": "weight",
-          "proof_locator": "proof of fortyseven beginning at ../unpublished/hypercube-general-position/main.tex:300",
+          "proof_locator": "proof of fortyseven beginning at ../unpublished/hypercube-general-position/main.tex:304",
           "routes": [
             "RULE-COMB-CUBE-RATE"
           ]
@@ -1503533,13 +1503540,13 @@
         {
           "entrypoint": "../unpublished/hypercube-general-position/main.tex",
           "source_path": "../unpublished/hypercube-general-position/main.tex",
-          "locator": "proof of small; reference delete at line 163",
+          "locator": "proof of small; reference delete at line 167",
           "conclusion": "COMB-CUBE-RATE",
           "conclusion_path": "../unpublished/hypercube-general-position/main.tex",
           "dependency": "COMB-CUBE-DELETION",
           "dependency_path": "../unpublished/hypercube-general-position/main.tex",
           "reference": "delete",
-          "proof_locator": "proof of small beginning at ../unpublished/hypercube-general-position/main.tex:135",
+          "proof_locator": "proof of small beginning at ../unpublished/hypercube-general-position/main.tex:139",
           "routes": [
             "RULE-COMB-CUBE-RATE"
           ]

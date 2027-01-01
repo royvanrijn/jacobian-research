@@ -215,6 +215,9 @@ vector<Orbit> partition(int k,Tensor& zero) {
             add(zero,k,j,k,0,l,total[j][l]);
         }
         check(sum==sizes[j] && total[j][0]==Word(k==j));
+        // The shell calculation needs the pair distribution before shortening.
+        if (j>=k) for (int l=0;l<=64;l+=2)
+            cout<<"D "<<k<<" "<<j<<" "<<l<<" "<<total[j][l]<<"\n";
     }
     Covered seen;
     vector<Orbit> result;
@@ -282,7 +285,7 @@ int main() {
             sum[c]+=subtotal*sizes[k];
         }
     }
-    // Return the 27 entries in the units of the article.
+    // Return the 27 triple entries in the units of the article.
     constexpr Word divisor=Word(6)*128*23998464;
     for (int i=1;i<=3;++i) for (int j=1;j<=3;++j) for (int k=1;k<=3;++k) {
         Wide v=sum[cell(i,j,k)];

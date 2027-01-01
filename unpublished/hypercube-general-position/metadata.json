@@ -4,29 +4,29 @@
     "name": "Roy van Rijn",
     "orcid": "0009-0000-2808-0645"
   },
-  "summary": "The lower limit of the binary hypercube general position exponent exceeds 0.21367980292 with a shortened 63-bit block. A 47-bit block gives 0.20901816672. The two layers of weights 7 and 12 in length 20 separately beat (3/50) log2 11.",
+  "summary": "The lower limit of the binary hypercube general position exponent exceeds 0.21368717814 using shortened bent words and two unions of spheres. The corresponding five-class deletion calculation is bounded above by 0.21368717815. Lengths 47 and 20 give separate improvements over the survey benchmark.",
   "status": "ready-for-review",
   "published": false,
   "catalogued_on": "2027-01-01",
   "source": "main.tex",
   "pdf": "hypercube-general-position.pdf",
   "build": "SOURCE_DATE_EPOCH=1798761600 FORCE_SOURCE_DATE=1 latexmk -pdf -jobname=hypercube-general-position -interaction=nonstopmode -halt-on-error main.tex",
-  "abstract": "Let $\\operatorname{gp}(Q_N)$ be the largest size of a set of binary words of length $N$\nwith no three distinct members on a shortest path. We prove that\n$\\liminf_{N\\to\\infty}N^{-1}\\log_2\\operatorname{gp}(Q_N)>0.21367980292$.\nWe count ordered interval triples among shortened truth tables of\nsix-variable bent functions. Fixing the frequencies of three classes\nallows the middle word and the two endpoints to receive different\nweights. A separate elementary construction using the layers of\nweights 7 and 12 in length 20 gives a rate above $0.20761981$,\nexceeding $(3/50)\\log_2 11$.",
+  "abstract": "Let $\\operatorname{gp}(Q_N)$ be the largest size of a set of binary words of length $N$\nwith no three distinct members on a shortest path. We prove that\n$\\liminf_{N\\to\\infty}N^{-1}\\log_2\\operatorname{gp}(Q_N)>0.21368717814$.\nWe sample blocks of length 63 from three classes of shortened bent\nfunctions and two unions of Hamming spheres. Fixing the class counts\nallows different weights for a middle word and an endpoint. The\nspheres improve on every choice of weights for the three bent\nclasses alone. A separate elementary construction using the layers of\nweights 7 and 12 in length 20 gives a rate above $0.20761981$,\nexceeding $(3/50)\\log_2 11$.",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification": {
-    "scope": "Internal proof and reference audit. Independent implementations of the layer and profile counts, a direct 47-bit sum, all 27 shortened bent entries, longest-edge subdivision of the three-class bound and outward-rounded log bounds. Negative control, clean reproducible build and inspection of eight pages.",
+    "scope": "Internal proof and reference audit. Two implementations of the profile sums, bent counts, sphere extensions and logarithm bounds. All 125 ordered counts agree. Three-class and five-class upper certificates, three-bit controls, corrupted input rejection, clean reproducible build and inspection of ten pages.",
     "sha256": {
-      "main.tex": "a54ef9818f00c167d4a7bed169a12630d3f000c7e67870cc0919e16a080bbea1",
-      "hypercube-general-position.pdf": "11e80ccceeaa83aef0330c41765a24f8fb319f7f562d3c47a04a4a2bca48cb23",
-      "bent.cpp": "196c476ca11168addc95cde33227620d1661b86e240fa5f5326e54f55b3c7db1",
-      "intervals.py": "c05e46f28841a484cb0e5908f3a1b98a9422f9acd880b61789efad0620c09fcf"
+      "main.tex": "2bbf7b564ee98a9df8a242dcc0b2a6a00629f1b1e01f1f02b64f9549ae9f46a2",
+      "hypercube-general-position.pdf": "96e2df4a9b16cecf84ec1271efabbcc1dd26ce582a927b013b78baf0e9ac1816",
+      "bent.cpp": "dda8d86741fb182a94aa30b42cd68887edd992694435a5f1b9950d47bbfa16f0",
+      "intervals.py": "875e493b8207d1d42355baea6e7e1f9cb69c9d77bcfaf62affe693c4482e6bcf"
     },
     "limits": "The two implementations share the mathematical reductions. No independent external replay, formal verification, external review, global priority claim, submission or deposit."
   },
   "next_steps": [
     "Check deletion with repetitions, conditioning on class counts and padding to all lengths.",
-    "Recompute the shortened profile orbits and the 27 ordered entries independently. Verify the sextic bound for this partition.",
+    "Recompute the profiles, full pair histograms and all 125 entries independently. Check the mixed sphere counts and the degree-six and degree-ten subdivision certificates.",
     "Recheck comparisons in separation and general position, including concatenation over the full 128-symbol alphabet."
   ]
 }

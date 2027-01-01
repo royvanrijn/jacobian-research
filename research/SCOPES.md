@@ -134835,7 +134835,7 @@ At degrees five and five or five and six a prescribed transfer can lie in a bad 
 
 The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers require at least twelve vertices of degree seven through eleven with at least two high neighbours. Higher leaves are absorbed in the path sum. Among components consisting entirely of sevens, only a seven with three or four high neighbours incident with both triangular and nontriangular high edges can contribute positive charge in the combined bound. If there are no larger degrees, at least twenty-four such sevens are needed. The general charge sum remains open.
 
-Shortening a six-variable bent family gives a general position liminf exponent above 0.21367980292. The length-47 construction gives 0.20901816672 separately. The new unweighted cutoff is impossible at length 14 and size 128. At length 16 and size 256 the cutoff of 7928 remains open. Quadratic encoders attain limsup rate at least 47/225.
+Three shortened bent classes and two unions of spheres give a general position liminf exponent above 0.21368717814. The length-47 construction gives 0.20901816672 separately. The new unweighted cutoff is impossible at length 14 and size 128. At length 16 and size 256 the cutoff of 7916 remains open. Quadratic encoders attain limsup rate at least 47/225.
 
 On every negative three-cycle prime at 431, eight translations per four-space attain limiting relative distance 105/256 at rate 1/128. Every fixed order s≥2 attains Δₛ at rate 2⁻²¹ with a square-root pool. The infinite product is the supremum. Attainment is proved with any diverging multiplier on √n, and remains open with a bounded multiplier.
 
@@ -140295,9 +140295,9 @@ For odd rank-one twists the halving code is Reed–Muller. At four primes the ei
 
 ### COMB-CUBE-BENT
 
-[General position in the hypercube from shortened bent functions](combinatorics/HYPERCUBE.md)
+[General position in the hypercube from bent functions and Hamming spheres](combinatorics/HYPERCUBE.md)
 
-**Exact scope:** The liminf of log₂ gp(Q_N)/N exceeds 0.21367980292. At length 63 the optimal constant-composition deletion rate for the three specified classes is below 0.21367980293. The unrestricted target 0.22 remains open here.
+**Exact scope:** The liminf of log₂ gp(Q_N)/N exceeds 0.21368717814. For constant-composition deletion at length 63 the three bent classes alone give less than 0.21367980293 and the specified five classes give less than 0.21368717815. The unrestricted target 0.22 remains open here.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 
@@ -140305,7 +140305,7 @@ For odd rank-one twists the halving code is Reed–Muller. At four primes the ei
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Apply constant composition deletion to the shortened Walsh tensor. The upper endpoint applies only to the three-class optimization. Internal C++ and rational Python replay. The review edition regenerates the 27 entries by five-variable polynomial enumeration and cyclic rotations. Its auxiliary upper bound uses interpolation and longest-edge bisection. The entropy identification is in the research proof.
+**Verification limits:** Constant-composition deletion for three shortened bent classes and two unions of spheres. Two internal implementations agree on all 125 entries. The upper endpoints use exact subdivisions for each specified partition only. The entropy identification is in the research proof.
 
 ### COMB-CUBE-QUADRATIC
 
@@ -140459,7 +140459,7 @@ For odd rank-one twists the halving code is Reed–Muller. At four primes the ei
 - **GAP-COMB-FIVE-FLOW-DENSITY** (mathematical; open): For every fixed finite bridgeless multigraph, all the edge readings of Theorem 1 are simultaneously nonzero on a set of positive relative natural prime density.
 - **GAP-COMB-BINARY-23-128** (mathematical; open): Can a binary code of length 23 and minimum distance at least ten contain 128 words?
 - **GAP-COMB-KERNEL-AFFINE** (mathematical; open): Can uniform four-prime readings on one affine restriction and O(√n) primes attain every 0<R<min(1/2,1−H₂(δ)) for 0<δ<1/2 with full affine span and trivial translation kernel?
-- **GAP-COMB-CUBE-SMALL-INTERVALS** (mathematical; open): Is there a length-16 set of 256 words with at most 7928 distinct interval triples, counting endpoint order once?
+- **GAP-COMB-CUBE-SMALL-INTERVALS** (mathematical; open): Is there a length-16 set of 256 words with at most 7916 distinct interval triples, counting endpoint order once?
 - **GAP-COMB-CUBE-SMALL-SEPARATION** (mathematical; open): Is gp(Q₁₆) at least 169 or gp(Q₁₇) at least 256?
 - **GAP-COMB-BINARY-22-65** (mathematical; open): Can a binary code of length 22 and minimum distance at least ten contain 65 words?
 - **GAP-COMB-UBC-PFAFFIAN-NR-DENSITY** (mathematical; open): What is the maximum selection density for uniform Nordstrom–Robinson over all six-factor third-layer supports in the independent pivot model? The labelled unit-hub layout has optimum 2^(-23).
@@ -140486,7 +140486,7 @@ Tracked obligations from the catalogue:
 - **GAP-COMB-TUTTE-FIVE-FLOW — mathematical; open.** [Does every finite bridgeless multigraph admit a nowhere-zero integer five-flow, equivalently positive relative density of simultaneous nonvanishing at 17a1?](combinatorics/FIVE_FLOW.md)
 - **GAP-COMB-BINARY-23-128 — mathematical; open.** [Can a binary code of length 23 and minimum distance at least ten contain 128 words?](combinatorics/BINARY_23_UPPER.md)
 - **GAP-COMB-KERNEL-AFFINE — mathematical; open.** [Can uniform four-prime readings on one affine restriction and O(√n) primes attain every 0<R<min(1/2,1−H₂(δ)) for 0<δ<1/2 with full affine span and trivial translation kernel?](combinatorics/KERNEL_DISTANCE.md)
-- **GAP-COMB-CUBE-SMALL-INTERVALS — mathematical; open.** [Is there a length-16 set of 256 words with at most 7928 distinct interval triples, counting endpoint order once?](combinatorics/HYPERCUBE.md)
+- **GAP-COMB-CUBE-SMALL-INTERVALS — mathematical; open.** [Is there a length-16 set of 256 words with at most 7916 distinct interval triples, counting endpoint order once?](combinatorics/HYPERCUBE.md)
 - **GAP-COMB-CUBE-SMALL-SEPARATION — mathematical; open.** [Is gp(Q₁₆) at least 169 or gp(Q₁₇) at least 256?](combinatorics/HYPERCUBE.md)
 - **GAP-COMB-BINARY-22-65 — mathematical; open.** [Can a binary code of length 22 and minimum distance at least ten contain 65 words?](combinatorics/BINARY_22_UPPER.md)
 - **GAP-COMB-UBC-PFAFFIAN-NR-DENSITY — mathematical; open.** [What is the maximum selection density for uniform Nordstrom–Robinson over all six-factor third-layer supports in the independent pivot model? The labelled unit-hub layout has optimum 2^(-23).](combinatorics/ONE_PRIME_PFAFFIANS.md)

@@ -2,7 +2,8 @@
 from collections import defaultdict
 from fractions import Fraction
 from itertools import product
-from math import comb, prod
+from math import comb, lcm, prod
+from functools import cache
 
 
 def check(ok):
@@ -163,54 +164,181 @@ def shortened():
     rate(47, cardinality, v, 20901816672)
 
 
-def sextic_bound(t, m, r, upper):
-    # Recover 28 monomial coefficients from 28 evaluations, including
-    # zeros. Invert the evaluation matrix once by rational elimination.
-    I = range(3)
-    grid = [(i, j, 6-i-j) for i in range(7) for j in range(7-i)]
-    n = len(grid)
-    a = [[Fraction(prod(x**y for x, y in zip(v, e))) for e in grid]+
-         [Fraction(i == j) for j in range(n)] for i, v in enumerate(grid)]
-    for j in range(n):
-        k = next(i for i in range(j, n) if a[i][j])
-        a[j], a[k] = a[k], a[j]
-        a[j] = [v/a[j][j] for v in a[j]]
-        for i in range(n):
-            if i != j and a[i][j]:
-                a[i] = [x-a[i][j]*y for x, y in zip(a[i], a[j])]
-    check(all(a[i][j] == (i == j) for i in range(n) for j in range(n)))
-    inv = [row[n:] for row in a]
+def ceiling(t, m, r, upper):
+    """Clear the product of denominators, then bisect by weighted edge length."""
+    n = len(m)
+    I = range(n)
+    degree = 2*n
+    unit = [tuple(int(i == j) for j in I) for i in I]
+    zero = (0,)*n
 
-    # Evaluate a positive constant multiple of the cleared sextic.
-    def value(x):
-        d = [sum(t[i, j, k]*x[i]*x[j] for i in I for j in I) for k in I]
-        ell = sum(m[i]*x[i]*(prod(r)//r[i]) for i in I)
-        other = sum(m[i]**2*x[i]*r[i]*(prod(d)//d[i]) for i in I)
-        return upper.numerator*prod(r)*prod(d)-upper.denominator*ell*other
+    def times_linear(poly, factors):
+        result = defaultdict(int)
+        for key, c in poly.items():
+            for i, a in enumerate(factors):
+                if a:
+                    target = key[:i]+(key[i]+1,)+key[i+1:]
+                    result[target] += a*c
+        return result
 
-    def covers(vertices):
-        vals = [value([sum(row[i]*w for row, w in zip(vertices, v)) for i in I])
-                for v in grid]
-        return all(sum(x*y for x, y in zip(row, vals)) >= 0 for row in inv)
+    # In y_i = m_i a_i coordinates use the integral quadratics H D_k/m_k.
+    H = lcm(*m)**3
+    rows = [[[t[i, j, k]*H//(m[i]*m[j]*m[k]) for j in I] for i in I] for k in I]
 
-    # Keep one common denominator per triangle by doubling the vertices.
-    pending = [(0, [(1, 0, 0), (0, 1, 0), (0, 0, 1)])]
+    def times_quadratic(poly, k):
+        out = defaultdict(int)
+        for i in I:
+            part = times_linear(times_linear(poly, rows[k][i]), unit[i])
+            for key, value in part.items():
+                out[key] += value
+        return out
+
+    def term(omit):
+        p = {zero: 1}
+        for k in I:
+            if k != omit:
+                p = times_quadratic(p, k)
+        return p
+
+    S = prod(r)
+    poly = {key: c*upper.numerator*S for key, c in term(None).items()}
+    for k in I:
+        p = times_linear(times_linear(term(k), unit[k]), [S//a for a in r])
+        for key, c in p.items():
+            poly[key] -= c*upper.denominator*r[k]*H
+    keys = list(poly)
+    index = {k: i for i, k in enumerate(keys)}
+    check(len(keys) == comb(degree+n-1, n-1))
+
+    @cache
+    def stencil(i, j):
+        # Coefficient with powers (a,b) after i <- midpoint(i,j).
+        result = []
+        for key in keys:
+            a, b = key[i], key[j]
+            sources = []
+            for h in range(a+1):
+                k = list(key)
+                k[i] -= h
+                k[j] += h
+                sources.append((index[tuple(k)], comb(b+h, h)))
+            result.append((degree-a, sources))
+        return result
+
+    weights = [3, 1, 1, 30, 40][:n]
+    vertices = [tuple(x*y for x, y in zip(v, weights)) for v in unit]
+    stack = [(vertices, list(poly.values()), 0)]
     visits = maximum = 0
-    while pending:
-        depth, vs = pending.pop()
+    while stack:
+        vs, values, depth = stack.pop()
         visits += 1
         maximum = max(maximum, depth)
-        if covers(vs):
+        if min(values) >= 0:
             continue
-        check(depth < 60)
-        _, i, j = max((sum((x-y)**2 for x, y in zip(vs[i], vs[j])), i, j)
-                      for i in I for j in range(i+1, 3))
-        middle = tuple(x+y for x, y in zip(vs[i], vs[j]))
-        for side in (i, j):
-            child = [tuple(2*x for x in v) for v in vs]
-            child[side] = middle
-            pending.append((depth+1, child))
-    print("sextic visits", visits, "maximum depth", maximum)
+        check(depth < 100)
+        _, a, b = max((sum((x-y)**2 for x, y in zip(vs[i], vs[j])), i, j)
+                      for i in I for j in I if i < j)
+        for i, j in [(a, b), (b, a)]:
+            side = [tuple(2*x for x in v) for v in vs]
+            side[i] = tuple(x+y for x, y in zip(vs[i], vs[j]))
+            child = [sum(values[k]*c for k, c in sources) << shift
+                     for shift, sources in stencil(i, j)]
+            stack.append((side, child, depth+1))
+    check((visits, maximum) == {3: (161, 34), 5: (2613, 76)}[n])
+    print("degree", degree, "visits", visits, "maximum depth", maximum)
+
+
+@cache
+def coefficient(radii, distances, n=63):
+    # distances are d(0,1), d(0,2), d(1,2). Each column contributes
+    # a polynomial in the three flips. Encode exponent triples in radix 11
+    # and keep 168 bits per coefficient (the total is at most 6**63).
+    a, b, c = distances
+    h = (a+b+c)//2
+    counts = (n-h, h-c, h-b, h-a)
+    check(2*h == a+b+c and min(counts) >= 0 and max(radii) <= 9 and n <= 63)
+
+    def shift(i, j, k):
+        return 168*(i+11*j+121*k)
+
+    field = (1 << 168)-1
+    mask = sum(field << shift(*v) for v in product(*(range(r+1) for r in radii)))
+    value = 1
+    for bits, count in zip(((0, 0, 0), (1, 0, 0), (0, 1, 0), (0, 0, 1)), counts):
+        shifts = [shift(x ^ bits[0], y ^ bits[1], z ^ bits[2])
+                  for x, y, z in product((0, 1), repeat=3) if x != y or y == z]
+        for _ in range(count):
+            value = sum(value << s for s in shifts) & mask
+    return (value >> shift(*radii)) & field
+
+
+def shell_entries(t, m, pairs):
+    # First form centre triples using only linear words, then complement
+    # the centre of any class-5 word. All indices here start at zero.
+    sides = ((0, 1), (0, 2), (1, 2))
+    radii = [0, 0, 0, 9, 8]
+
+    def count(classes, ds):
+        adjusted = tuple(63-d if (classes[i] == 4) != (classes[j] == 4) else d
+                         for d, (i, j) in zip(ds, sides))
+        return coefficient(tuple(radii[k] for k in classes), adjusted)
+
+    def put(labels, lengths, number):
+        if not number:
+            return
+        i, j, k = labels
+        # The first two labels are of the same kind (bent or shell).
+        # The odd kind may occur in any one of the three positions.
+        a, b, c = lengths
+        for key, ds in [((i, j, k), (a, b, c)), ((i, k, j), (b, a, c)),
+                        ((k, i, j), (b, c, a))]:
+            t[key] += number*count(key, ds)
+
+    for (i, j, d), full in pairs.items():
+        check(full*(64-d) % 128 == 0)
+        short = full*(64-d)//128
+        # 36 centres with positive Walsh sign per word. Exactly d
+        # opposite signs between the two lists of 64.
+        for b, c in product((28, 36), repeat=2):
+            both = (64-b)-d//2 if b == c else d//2
+            for k in (3, 4):
+                put((i, j, k), (d, b, c), both*short)
+    for i, j in product((3, 4), repeat=2):
+        for k in range(3):
+            for b, c in product((28, 36), repeat=2):
+                equal = 64-b if b == c else 0
+                put((i, j, k), (0, b, c), m[k]*equal)
+                put((i, j, k), (32, b, c), m[k]*((64-b)*(64-c)-equal))
+        for k in (3, 4):
+            key = i, j, k
+            # By translation fix the first index at zero.
+            for x, y in product(range(64), repeat=2):
+                ds = (32*(x != 0), 32*(y != 0), 32*(x != y))
+                t[key] += 64*count(key, ds)
+    m.extend(64*comb(63, u) for u in radii[3:])
+    check(len(t) == 125 and all(t[i, j, k] == t[j, i, k] > 0 for i, j, k in t))
+    check(sum(t.values()) == 12017617171428112281628402180096)
+
+
+def printed_histogram():
+    rows = {
+        0: [1, 0, 0, 1, 0, 1],
+        8: [112, 448, 0, 40, 320, 264],
+        12: [1792, 896, 7168, 5056, 5120, 9408],
+        14: [4096, 28672, 57344, 15360, 51200, 38912],
+        16: [14924, 98560, 241920, 92220, 336640, 329084],
+        18: [86016, 602112, 2121728, 691200, 1771520, 1863680],
+        20: [682752, 3244416, 8422400, 3075776, 8970240, 8792000],
+        22: [1572864, 11010048, 33947648, 11689984, 33710080, 33753088],
+        24: [8255184, 39283776, 102882304, 36316568, 102668480, 103082168],
+        26: [11239424, 78675968, 248184832, 86261760, 247521280, 246765568],
+        28: [36498944, 175725312, 459612160, 162385280, 463498240, 463987584],
+        30: [31137792, 217964544, 684572672, 236361728, 676392960, 676501504],
+        32: [60996838, 290644480, 759653888, 270124038, 769902080, 769507718],
+    }
+    pairs = [(i, j) for i in range(3) for j in range(i, 3)]
+    return {(i, j, d): rows.get(min(d, 64-d), [0]*6)[k]
+            for k, (i, j) in enumerate(pairs) for d in range(0, 65, 2)}
 
 
 def bent(stream):
@@ -224,8 +352,19 @@ def bent(stream):
         [50799114240, 313803628320, 782463166240],
         [121045084160, 723871861440, 2397863140720]]
     pairs = [(i, j) for i in I for j in I if i <= j]
-    t = {}
-    for line in stream:
+    t = defaultdict(int)
+    hist = {}
+    if stream is None:  # Fast arithmetic check from the two printed tables.
+        hist = printed_histogram()
+        for i, j, k in triples:
+            t[i, j, k] = table[pairs.index(tuple(sorted((i, j))))][k]*23998464
+    for line in (() if stream is None else stream):
+        if line.startswith("D "):
+            i, j, d, v = map(int, line.split()[1:])
+            key = i-1, j-1, d
+            check(key not in hist and v >= 0)
+            hist[key] = v
+            continue
         i, j, k, v = map(int, line.split())
         key = (i-1, j-1, k-1)
         check(key in triples and key not in t)
@@ -233,23 +372,52 @@ def bent(stream):
         t[key] = v*23998464
     check(sorted(t) == triples and sum(t.values()) == 157168473449103986688)
     m = [119992320, 671956992, 1919877120]
-    q = [422998, 830999, 1000000]
-    r = [986342, 995871, 1000000]
+    check(hist == printed_histogram())
+    full = {}
+    for i, j in pairs:
+        check(sum(hist[i, j, d] for d in range(0, 65, 2)) == 2*m[j])
+        for d in range(0, 65, 2):
+            check(hist[i, j, d] == hist[i, j, 64-d])
+            full[i, j, d] = full[j, i, d] = hist[i, j, d]*2*m[i]
+    q, r = [422998, 830999, 1000000], [986342, 995871, 1000000]
+    mean = certify(t, m, q, r, 2529029219770368, 21367980292)
+    shell_entries(t, m, full)
+    for k in (3, 4):
+        # Linear coefficient for a new class of unit total mass and tilt 10^6.
+        a = [Fraction(u*v) for u, v in zip(q, r)] + [0, 0]
+        b = [Fraction(u, v*v) for u, v in zip(q, r)] + [0, 0]
+        a[k], b[k] = Fraction(10**6, m[k]), Fraction(1, 10**12*m[k])
+        linear = sum(a[x]*a[y]*b[z]*v for (x, y, z), v in t.items()
+                     if (x, y, z).count(k) == 1)
+        check(Fraction(749, 1000) < linear/(3*mean) < Fraction(3, 4))
+    certify(t, m, [42254700000, 83091300000, 10**11, 199585, 302377],
+            [986359, 995878, 10**6, 822350, 858479], 253268998062970978816, 21368717814)
+    return t
+
+
+def certify(t, m, q, r, expected, digits):
+    I = range(len(m))
     mass = sum(a*b for a, b in zip(m, q))
-    check(mass == 2529029219770368)
+    check(mass == expected)
     cost = sum(Fraction(q[k], r[k]**2) *
                sum(t[i, j, k]*q[i]*r[i]*q[j]*r[j] for i in I for j in I)
                for k in I)
     ratio = mass**3/cost
     print("P", ratio)
-    rate(63, mass, cost, 21367980292)
+    rate(63, mass, cost, digits)
     upper = ratio*Fraction(10**11+1, 10**11)
-    sextic_bound(t, m, r, upper)
-    rate(63, mass, mass**3/upper, 21367980292)
+    ceiling(t, m, r, upper)
+    rate(63, mass, mass**3/upper, digits)
+    return cost/mass
 
 
 if __name__ == "__main__":
     import sys
-    elementary()
-    shortened()
-    bent(sys.stdin)
+    if sys.argv[1:] == ["--tables"]:
+        bent(None)
+    elif len(sys.argv) == 1:
+        elementary()
+        shortened()
+        bent(sys.stdin)
+    else:
+        raise SystemExit("usage: intervals.py [--tables]")

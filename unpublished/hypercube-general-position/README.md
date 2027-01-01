@@ -3,12 +3,14 @@
 [Review PDF](hypercube-general-position.pdf) · [LaTeX source](main.tex) · [Edition and checksums](metadata.json) · [Bent enumeration](bent.cpp) · [Exact counts and arithmetic](intervals.py)
 
 **Ready for mathematical review.** Theorem 1 gives a lower limit above
-0.21367980292. Proposition 3 (page 2) is the independent elementary
+0.21368717814. Adding the spheres of Section 4.2 beats every choice of
+positive weights and tilts on the original three bent classes. The
+five-class optimum for this calculation lies below 0.21368717815
+(Proposition 9). Proposition 3 (page 2) is the independent elementary
 20-bit improvement over the survey benchmark. Proposition 6 gives
-the 47-bit intermediate result. The upper endpoint in Proposition 9
-applies only to the specified three-class calculation. There is no
-claim of convergence of the unrestricted rate, of an efficient
-deterministic construction or of a matching upper bound on the cube.
+the 47-bit intermediate result. Neither upper endpoint is an upper
+bound for general position in the cube. Convergence of the unrestricted
+rate and an efficient deterministic construction are not claimed.
 No submission or deposit has been made.
 
 ## Standalone build and replay
@@ -16,8 +18,8 @@ No submission or deposit has been made.
 Use Bash, GCC 13.3 with unsigned 128-bit integer support, CPython 3.12.3
 and TeX Live 2023/Debian (pdfTeX 1.40.25, latexmk 4.83) on 64-bit
 Linux. The enumeration uses memory for full half-word lists and a
-hash table. Allow 2 GiB of RAM. OpenMP is optional. The programs
-generate all inputs. There is no solver, seed, tolerance or time cutoff.
+hash table. Allow 2 GiB of RAM. OpenMP is optional. The full replay
+generates all inputs. There is no solver, seed, tolerance or time cutoff.
 
 ~~~sh
 SOURCE_DATE_EPOCH=1798761600 FORCE_SOURCE_DATE=1 latexmk -pdf -jobname=hypercube-general-position -interaction=nonstopmode -halt-on-error main.tex
@@ -25,22 +27,25 @@ g++ -std=c++20 -O3 -march=native -Wall -Wextra -D_GLIBCXX_ASSERTIONS -fopenmp be
 set -o pipefail && OMP_NUM_THREADS=6 /tmp/hypercube-bent | python3 intervals.py
 ~~~
 
-The C++ program writes 27 ordered entries in the units of Proposition 8
-to standard output. The Python program rejects missing, duplicate or
-incorrect entries and verifies the 20-, 47- and 63-bit rates. Expect
-97, 279 and 523 nonzero orbits, and 211 tests of the sextic through
-depth 32. The two final rates have the same bracket, 0.21367980292
-to 0.21367980293.
+The C++ program writes 198 distance rows for unordered class pairs
+and 27 ordered triple counts in the units of Proposition 8. The Python
+program checks both printed tables, computes the 98 additional entries
+and verifies the 20-, 47- and 63-bit rates. Expect 97, 279 and 523
+nonzero orbits. The upper bounds take 161 tests through depth 34 for
+the three classes and 2613 tests through depth 76 for the five.
+
+For a short check run `python3 intervals.py --tables` in this directory.
+It uses the two tables printed on pages 5 and 8 as inputs and checks
+the shell counts, both first derivatives, bounds and subdivisions.
+It skips the generation of the bent tables and the 20- and 47-bit proofs.
 
 ## Adversarial audit of 1 January 2027
 
-The authoring assistant examined the [research proof](../../research/combinatorics/HYPERCUBE.md)
-at revision `452d28942`. The original checks and the separate implementations
-in this directory passed. Both routes use the same interval criterion,
-blocks and symmetry arguments. A serial Clang 18 build with
-`-fsanitize=undefined -fno-sanitize-recover=all` produced exactly the
-same 27 entries as the parallel GCC build.
-
+The full replay above and the [research replay](../../research/combinatorics/HYPERCUBE.md#replay)
+both passed internally. The methods share the interval criterion,
+the sampling classes and symmetry reductions. A clean TeX-only build
+reproduced the designated PDF byte for byte. All ten pages were
+inspected. The log has no box warnings or unresolved references.
 
 - **Deletion.** The ordered event permits repetitions. A uniform union
   bound over three choices of middle handles overlapping events. Two
@@ -74,9 +79,7 @@ same 27 entries as the parallel GCC build.
   $5186376144441519575093847/56180$. Independent of the original series
   for logarithms, 48 binary digits by outward-rounded squaring on a
   $2^{-128}$ grid put the rate strictly between 0.20901816672 and
-  0.20901816673. A clean TeX-only build reproduced the PDF byte for
-  byte. All eight pages were rendered for inspection. The final log
-  has no box warnings, missing citations or unresolved references.
+  0.20901816673.
 
 - **Six variables.** The [original enumerator](../../research/combinatorics/replay/check_hypercube_bent.cpp)
   constructs 32-bit halves by joining pairs of 16-bit spectra. Here
@@ -98,19 +101,35 @@ same 27 entries as the parallel GCC build.
   128 comes from 64 positions and two bit values. The empty difference
   is evaluated separately from the whole distance distribution. The
   programs agree in all 27 ordered entries, with total 157,168,473,449,103,986,688.
-- **Lower bound and optimization.** The class-count restriction has
-  polynomial cost and cancels all tilts on retained triples. Checked
-  positivity, ordered endpoint multiplicities and the per-word masses.
-  The [original rational checker](../../research/combinatorics/replay/check_hypercube_rate.py)
-  expands a sextic and quarters each unresolved triangle. The new
-  program uses polynomial interpolation on 28 grid points and longest-edge
-  bisection. The cleared inequality uses a fixed auxiliary vector and
-  applies to every positive pair of weight vectors. Both rational
-  calculations give the same P. The logarithm is bounded independently
-  by outward-rounded squaring. Corrupting one tensor entry by one failed
-  the input check. Changing the proposed upper multiplier to 1−10⁻¹¹
-  failed the subdivision certificate.
-
+- **Sphere counts.** Class 4 has radius 9 around linear words.
+  Class 5 has radius 8 around their complements in length 63.
+  Distinct centres have distance at least 31. The pair histogram uses
+  full words before marking, and the Walsh sign calculation uses
+  words fixed to zero at the origin. The [research checker](../../research/combinatorics/replay/check_hypercube_rate.py)
+  counts one sphere by binomial coefficients and uses exponent triples
+  for two or three spheres. Here a single polynomial rule covers every
+  case. Encoding the exponents in radix 11 works because truncation
+  keeps each at most 9 before each step. Each coefficient fits in 168
+  bits since the sum is at most $6^{63}$. The three-centre calculation
+  fixes the first linear index and runs through all ordered choices
+  of the other two. All 125 entries matched individually. Their sum
+  is 12017617171428112281628402180096. Both polynomial routines agreed
+  with direct counts for all triples of three-bit centres up to translation
+  and every choice of radii. Altering the distance-8 count 112 to 113,
+  or increasing the first bent tensor entry by one, failed the input checks.
+- **Lower bound and optimization.** At the three-class trial, the
+  normalized first costs $ZW_h/(3V)$ are both strictly between 0.749
+  and 0.750. A numerical search suggested the two radii and weights.
+  Only the displayed rational choices enter the proof. In the five-class
+  trial $Z=253268998062970978816$ and the new classes together receive
+  less than 0.15 percent of the probability. The certificates fix the
+  auxiliary vector alone. The code here expands in endpoint masses
+  and collects each child coefficient from its parent terms. The
+  research code quarters triangles for the three-class result and
+  distributes parent coefficients to children by the binomial theorem
+  for the degree-ten calculation. Both checks of the five-class ceiling
+  use the same weighted edge rule. The logarithm bounds use outward
+  binary squaring here and a rational series in the research proof.
 
 ## Exact comparisons
 
@@ -138,9 +157,9 @@ and tower results. Neither is needed for Theorem 1 or Proposition 3.
 Give a reader only the PDF first. Ask what is new, why it works, where
 the hardest step is proved, what is limited, and what prevents
 verification. Then supply the programs and request fresh counts of
-the five coefficients and the 27 entries, especially the effect of
-shortening on the middle and endpoints. Check the orbit sizes,
-tied minima, the optimization inequality and the passage to the lower limit.
+the five coefficients, the pair histograms and the 125 entries. Check
+shortening, tied minima, the class-5 complement on exactly one end
+of a pair, the two subdivisions and the passage to the lower limit.
 
 PDF-only blind reading is outstanding. No external replay, formal
 verification or human review is claimed. Refresh comparisons and

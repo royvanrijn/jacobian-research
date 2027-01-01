@@ -1841,8 +1841,9 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | COMB-CT-FIXED-MATRICES | proved | Pointwise relative error | Large t, k=binom(t,2), g=ceil(εt) for fixed ε>0, first 2^(k+g) primes in either sample, one fixed ordered list | upper: O_ε(2^(−g/8)) |  |
 | COMB-CT-FINITE-CODES | proved | Moving prime bit length | Large m, b=m+binom(m−1,2), first 2^b P3 primes, adaptive exterior code | upper: b+log₂ b+O(1) |  |
 | COMB-CUBE-RATE | proved | General position liminf exponent | Binary cubes, liminf as N tends to infinity | lower: log₂(423263232³·56180/5186376144441519575093847)/94 |  |
-| COMB-CUBE-BENT | proved | General position liminf exponent | Binary cubes, liminf as N tends to infinity | lower: 0.21367980292 |  |
+| COMB-CUBE-BENT | proved | General position liminf exponent | Binary cubes, liminf as N tends to infinity | lower: 0.21368717814 |  |
 | COMB-CUBE-BENT | proved | Optimized constant-composition deletion exponent | Length 63, three nonquadratic bent classes with one bit shortened | upper: 0.21367980293 |  |
+| COMB-CUBE-BENT | proved | Optimized constant-composition deletion exponent | Length 63, three shortened bent classes and spheres of radii 9 and 8 around linear words and their complements respectively | upper: 0.21368717815 |  |
 | COMB-CUBE-QUADRATIC | proved | General position limsup exponent | Injective binary encoders of degree at most two | lower: 47/225 |  |
 | COMB-CUBE-FINITE | proved | General position number | Binary cube Q_12 | upper: 49 |  |
 | COMB-CUBE-FINITE | proved | General position number | Binary cube Q_13 | upper: 73 |  |
