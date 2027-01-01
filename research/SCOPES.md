@@ -134694,6 +134694,8 @@ For each odd prime ℓ, a fixed weight-two form reads linear codes using two Kur
 
 For a fixed nonempty bridgeless graph of cycle rank β, at most 2β−1 fixed primes on 17a1 give the five-flow event of relative density F_G(5)/5^β. Universal positivity remains open. Even at high girth and cyclic connectivity, repairing a prescribed zero by one circuit can create arbitrarily many new zeros.
 
+A cubic counterexample with a five-flow on every smoothed deletion would require a strict quadratic moment rank defect and exponentially many projective tangent words at every edge. A superposition family of cyclic connectivity six and unbounded oddness admits arbitrary forbidden edge values. The general blocking problem stays open.
+
 One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.
 
 For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.
@@ -137369,6 +137371,34 @@ For odd rank-one twists the halving code is Reed–Muller. At four primes the ei
 **Current blockers:** none in declared routes.
 
 **Verification limits:** The explicit layers give d disjoint cuts for each residue. An elementary counting argument permits large girth and cyclic connectivity. The graphs themselves have nowhere-zero flows.
+
+### COMB-FIVE-FLOW-TANGENT-MOMENTS
+
+[Quadratic moment obstruction at every tangent edge](combinatorics/FIVE_FLOW_MOMENTS.md)
+
+**Exact scope:** Let K of cycle rank b be a connected smoothed edge deletion of a connected simple cubic graph G. If K has a nowhere-zero five-flow and G does not, the product of the two marked forms is in the left kernel of M₂ but nowhere zero on the full-support words of K. Thus h₂ is strictly smaller than their quadratic evaluation rank. The weighted sums (3) vanish through degree b+4 and (4) bounds the number of witnesses.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The written argument uses the top-degree pairing and interpolation with cubic relations. It applies edge by edge under the stated hypotheses. The simultaneous obstruction remains open.
+
+### COMB-FIVE-FLOW-SUPERPOSITION
+
+[Affine five-flow avoidance at cyclic connectivity six and unbounded oddness](combinatorics/FIVE_FLOW_MOMENTS.md)
+
+**Exact scope:** For every connected bridgeless loopless cubic base on n vertices, the construction of Theorem 3 is simple cubic, cyclically 6-edge-connected of order 42n and has injective flow product multiplication through degree two over F₅. Bound (5) holds for arbitrary forbidden edge values. For each even N≥4 some wirings with n=9N have oddness at least N/2.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Python 3.12.3 and NumPy 1.26.4 replay of the finite pieces. The written proof propagates the ranks and counts and proves the cut and oddness bounds. No general decomposition of cubic graphs is assumed.
 
 ### COMB-ODD-ORIENTATION
 

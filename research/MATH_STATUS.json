@@ -208153,6 +208153,81 @@
           "bounds": []
         },
         {
+          "id": "COMB-FIVE-FLOW-TANGENT-MOMENTS",
+          "title": "Quadratic moment obstruction at every tangent edge",
+          "state": "proved",
+          "scope": "Let K of cycle rank b be a connected smoothed edge deletion of a connected simple cubic graph G. If K has a nowhere-zero five-flow and G does not, the product of the two marked forms is in the left kernel of M₂ but nowhere zero on the full-support words of K. Thus h₂ is strictly smaller than their quadratic evaluation rank. The weighted sums (3) vanish through degree b+4 and (4) bounds the number of witnesses.",
+          "canonical_source": "combinatorics/FIVE_FLOW_MOMENTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The written argument uses the top-degree pairing and interpolation with cubic relations. It applies edge by edge under the stated hypotheses. The simultaneous obstruction remains open.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_MOMENTS.md",
+              "sha256": "1c04f33b911e1888486ec2288d64fe27dba62f3396c3ee5e602fd0f84eba4564",
+              "locator": "Columns and tangencies, Theorem 2 and its interpolation proof"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Projective tangent words at the deleted edge",
+              "domain": "Connected simple cubic graph without a five-flow and a connected smoothed deletion K of rank b admitting a five-flow",
+              "units": "projective words",
+              "sense": "lower",
+              "expression": "3^⌊(b+2)/2⌋ (1+((b+2) mod 2))"
+            }
+          ]
+        },
+        {
+          "id": "COMB-FIVE-FLOW-SUPERPOSITION",
+          "title": "Affine five-flow avoidance at cyclic connectivity six and unbounded oddness",
+          "state": "proved",
+          "scope": "For every connected bridgeless loopless cubic base on n vertices, the construction of Theorem 3 is simple cubic, cyclically 6-edge-connected of order 42n and has injective flow product multiplication through degree two over F₅. Bound (5) holds for arbitrary forbidden edge values. For each even N≥4 some wirings with n=9N have oddness at least N/2.",
+          "canonical_source": "combinatorics/FIVE_FLOW_MOMENTS.md",
+          "checker": "combinatorics/replay/check_five_flow_moments.py",
+          "artifact_hash": "sha256:65031a8abbade667c5838a2e4044eb75b16c0fd1024d62479a3482a44d46cb30",
+          "evidence": [
+            "combinatorics/replay/check_five_flow_moments.py"
+          ],
+          "proof_type": "written with finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal Python 3.12.3 and NumPy 1.26.4 replay of the finite pieces. The written proof propagates the ranks and counts and proves the cut and oddness bounds. No general decomposition of cubic graphs is assumed.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_MOMENTS.md",
+              "sha256": "1c04f33b911e1888486ec2288d64fe27dba62f3396c3ee5e602fd0f84eba4564",
+              "locator": "Theorem 3, The two rank calculations, Cuts and Oddness"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Flows avoiding one prescribed value per edge",
+              "domain": "Theorem 3 on a connected loopless bridgeless cubic base B of order n, any port bijections",
+              "units": "mod-five flows",
+              "sense": "lower",
+              "expression": "5^β(B) 58^n 1324^(3n/2)"
+            },
+            {
+              "quantity": "Relative prime density of simultaneous nonvanishing",
+              "domain": "Theorem 3 on a connected loopless bridgeless cubic base of order n, edge readings on 17a1",
+              "units": "relative natural density",
+              "sense": "lower",
+              "expression": "(58/5^4)^n (1324/5^11)^(3n/2)"
+            }
+          ]
+        },
+        {
           "checker": null,
           "artifact_hash": null,
           "independent_replay": false,
@@ -214193,6 +214268,7 @@
         "A table of ten primes turns binary minors of order at most two into rank-zero twists with four prime factors, preserving Hamming distances in the isomorphism types of the two-primary Tate–Shafarevich groups. Twists can recur in this table.",
         "For each odd prime ℓ, a fixed weight-two form reads linear codes using two Kurihara modular-symbol sums per coordinate and a shared denominator. Several moving primes give all finite maps under affine restrictions. This uses Kurihara and Sakamoto’s rank-zero system. A single squarefree coefficient reading in half-integral weight remains open.",
         "For a fixed nonempty bridgeless graph of cycle rank β, at most 2β−1 fixed primes on 17a1 give the five-flow event of relative density F_G(5)/5^β. Universal positivity remains open. Even at high girth and cyclic connectivity, repairing a prescribed zero by one circuit can create arbitrarily many new zeros.",
+        "A cubic counterexample with a five-flow on every smoothed deletion would require a strict quadratic moment rank defect and exponentially many projective tangent words at every edge. A superposition family of cyclic connectivity six and unbounded oddness admits arbitrary forbidden edge values. The general blocking problem stays open.",
         "One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.",
         "For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.",
         "Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.",
@@ -596590,6 +596666,47 @@
         "evidence_type": "exact_certificate"
       },
       {
+        "id": "SRC-COMB-FIVE-FLOW-MOMENTS",
+        "title": "Weighted moment ranks and affine avoidance",
+        "scope": "Over F₅ let P be a homogeneous product of m linear forms on b variables with D=4b−m≥0. The weighted degree (i,D−i) moment rank hᵢ equals the rank of multiplication by P in degree i modulo fifth powers of the variables. At least ∑hᵢ vectors avoid any one forbidden value per form.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/FIVE_FLOW_MOMENTS.md",
+            "sha256": "1c04f33b911e1888486ec2288d64fe27dba62f3396c3ee5e602fd0f84eba4564",
+            "locator": "Lemma 1 and the degree-two consequence"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "CERT-COMB-FIVE-FLOW-MOMENTS",
+        "title": "Moment ranks for Petersen, K₃,₃ and a six-port flower graph",
+        "scope": "On Petersen both degree-two ranks are 20. The first halves of the moment ranks on K₃,₃ and H=J₇−{7,17} are (1,4,10,14) and (1,11,66,260,648). The two shore tests (6) hold on H. Neither Petersen nor J₇ has a nowhere-zero Klein group flow. Petersen minus vertex 0 is bridgeless and connected.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "combinatorics/FIVE_FLOW_MOMENTS.md",
+            "sha256": "1c04f33b911e1888486ec2288d64fe27dba62f3396c3ee5e602fd0f84eba4564",
+            "locator": "The two rank calculations, Cuts, Oddness and Finite checks"
+          },
+          {
+            "path": "combinatorics/replay/check_five_flow_moments.py",
+            "sha256": "65031a8abbade667c5838a2e4044eb75b16c0fd1024d62479a3482a44d46cb30",
+            "locator": "All checks in main() and its callees"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
         "id": "GAP-COMB-TUTTE-FIVE-FLOW",
         "title": "Tutte’s five-flow conjecture",
         "scope": "Every finite bridgeless multigraph has an integer circulation with absolute values from one to four.",
@@ -596605,9 +596722,14 @@
             "path": "combinatorics/FIVE_FLOW.md",
             "sha256": "1991c573d39e9221bd484fd02e490ff4a6d4c32d652b006351090d0058946d3c",
             "locator": "What remains, contraction at a minimum counterexample"
+          },
+          {
+            "path": "combinatorics/FIVE_FLOW_MOMENTS.md",
+            "sha256": "1c04f33b911e1888486ec2288d64fe27dba62f3396c3ee5e602fd0f84eba4564",
+            "locator": "Theorem 2 and What remains"
           }
         ],
-        "next_action": "In a smallest counterexample every flow nonzero throughout G/e balances separately at both ends of e. Find a deletion flow with a missing constant cut for some e. Theorem 3 blocks a choice based only on girth and cyclic connectivity."
+        "next_action": "In the cyclically 6-edge-connected cubic case of oddness at least six, exclude simultaneous strict rank defects (2) at all smoothed deletions. The witness count (4) and the marked products in (3) are necessary constraints."
       },
       {
         "id": "GAP-COMB-FIVE-FLOW-DENSITY",
@@ -596625,9 +596747,14 @@
             "path": "combinatorics/FIVE_FLOW.md",
             "sha256": "1991c573d39e9221bd484fd02e490ff4a6d4c32d652b006351090d0058946d3c",
             "locator": "What remains, contraction at a minimum counterexample"
+          },
+          {
+            "path": "combinatorics/FIVE_FLOW_MOMENTS.md",
+            "sha256": "1c04f33b911e1888486ec2288d64fe27dba62f3396c3ee5e602fd0f84eba4564",
+            "locator": "Theorem 2 and What remains"
           }
         ],
-        "next_action": "Control all four cut obstructions across the deletion fibre, or find a repair using several circuits. Single-edge mass 4/5 is insufficient."
+        "next_action": "For some smoothed deletion show that the product of its marked edge forms survives multiplication by its flow product modulo coordinate fifth powers. Theorem 3 gives positive prime density on a family of unbounded oddness."
       },
       {
         "id": "GAP-COMB-KERNEL-AFFINE",
@@ -910297,6 +910424,39 @@
         "assessment": "Merge equal flows on binary trees and pair equally coloured ports. Bound small cuts and short cycles in the same model."
       },
       {
+        "id": "RULE-COMB-FIVE-FLOW-TANGENT-MOMENTS",
+        "premises": [
+          "SRC-COMB-FIVE-FLOW-MOMENTS",
+          "SRC-COMB-FIVE-FLOW-COUNT"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-TANGENT-MOMENTS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_MOMENTS.md",
+          "sha256": "1c04f33b911e1888486ec2288d64fe27dba62f3396c3ee5e602fd0f84eba4564",
+          "locator": "Columns and tangencies, Theorem 2 and its interpolation proof"
+        },
+        "assessment": "Extract the linear coefficient in the deleted edge value. Compare the moment and evaluation kernels and count the divisors of a retained interpolation monomial."
+      },
+      {
+        "id": "RULE-COMB-FIVE-FLOW-SUPERPOSITION",
+        "premises": [
+          "SRC-COMB-FIVE-FLOW-MOMENTS",
+          "CERT-COMB-FIVE-FLOW-MOMENTS",
+          "COMB-FIVE-FLOW-PRIMES"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-SUPERPOSITION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_MOMENTS.md",
+          "sha256": "1c04f33b911e1888486ec2288d64fe27dba62f3396c3ee5e602fd0f84eba4564",
+          "locator": "Theorem 3, The two rank calculations, Cuts and Oddness"
+        },
+        "assessment": "Lift a base flow through independent arrays and flower pieces. Their highest components act injectively. Round small cuts and charge odd cycles to Petersen blocks."
+      },
+      {
         "id": "RULE-COMB-ODD-ORIENTATION",
         "premises": [
           "COMB-ODD-TWIST-GRAPH",
@@ -1080559,6 +1080719,106 @@
               "nodes": [
                 "SRC-COMB-FIVE-FLOW-CUTS",
                 "COMB-FIVE-FLOW-REPAIR"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-KOCHOL-SUPERPOSITION",
+          "title": "Flows in Graphs and Related Problems",
+          "citation": "M. Kochol, dissertation theses (2004), §1.2 and Theorem 1.13.",
+          "identifiers": {},
+          "urls": [
+            "https://www.avcr.cz/export/sites/avcr.cz/cs/veda-a-vyzkum/.content/dsc/dsc-teze/kochol_teze_dsc.pdf#page=13",
+            "https://www.avcr.cz/export/sites/avcr.cz/cs/veda-a-vyzkum/.content/dsc/dsc-teze/kochol_teze_dsc.pdf#page=8"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected the definitions of edge and vertex superposition and the statement about a smallest counterexample. The construction and proofs for the family are given directly.",
+          "uses": [
+            {
+              "path": "combinatorics/FIVE_FLOW_MOMENTS.md",
+              "locator": "Columns and tangencies and A family with high oddness",
+              "role": "context",
+              "nodes": [
+                "COMB-FIVE-FLOW-TANGENT-MOMENTS",
+                "COMB-FIVE-FLOW-SUPERPOSITION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-FIVE-FLOW-ODDNESS",
+          "title": "Nowhere-zero 5-flows on cubic graphs with oddness 4",
+          "citation": "G. Mazzuoccolo and E. Steffen, Theorem 1.2 and Corollary 1.3, doi:10.1002/jgt.22065.",
+          "identifiers": {},
+          "urls": [
+            "https://iris.univr.it/retrieve/e14ff6e5-5f7a-0209-e053-6605fe0ad24c/18_11_2015_5_Flow_odd_4_revised.pdf#page=2",
+            "https://doi.org/10.1002/jgt.22065"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected the cyclic connectivity six and oddness at most four hypotheses and the minimum counterexample corollary.",
+          "uses": [
+            {
+              "path": "combinatorics/FIVE_FLOW_MOMENTS.md",
+              "locator": "Columns and tangencies",
+              "role": "context",
+              "nodes": [
+                "COMB-FIVE-FLOW-TANGENT-MOMENTS",
+                "GAP-COMB-TUTTE-FIVE-FLOW"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-STEFFEN-ODD-CUTS",
+          "title": "Tutte’s 5-flow conjecture for highly cyclically connected cubic graphs",
+          "citation": "E. Steffen, arXiv:math/0607077v2, Theorem 2.",
+          "identifiers": {},
+          "urls": [
+            "https://arxiv.org/pdf/math/0607077v2#page=2"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Checked the sufficient condition in terms of oddness and cuts of a minimum 2-factor. It is separate from the smallest counterexample reduction.",
+          "uses": [
+            {
+              "path": "combinatorics/FIVE_FLOW_MOMENTS.md",
+              "locator": "Columns and tangencies",
+              "role": "context",
+              "nodes": [
+                "GAP-COMB-TUTTE-FIVE-FLOW"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-AJT-FIVE",
+          "title": "A proof of the Alon–Jaeger–Tarsi conjecture on nowhere-zero vectors over F5",
+          "citation": "G. Wang and W. Yang, Hexagon 2612.08926v1, Theorem 1.",
+          "identifiers": {},
+          "urls": [
+            "https://hexagonmath.org/pdf/2612.08926v1#page=2"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected the affine two-basis statement over F₅. The argument here is independent of it.",
+          "uses": [
+            {
+              "path": "combinatorics/FIVE_FLOW_MOMENTS.md",
+              "locator": "The weighted pairing",
+              "role": "context",
+              "nodes": [
+                "SRC-COMB-FIVE-FLOW-MOMENTS"
               ]
             }
           ]
@@ -1478496,6 +1478756,82 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "combinatorics/FIVE_FLOW_MOMENTS.md",
+          "sha256": "1c04f33b911e1888486ec2288d64fe27dba62f3396c3ee5e602fd0f84eba4564",
+          "role": "proof",
+          "claims": [
+            "SRC-COMB-FIVE-FLOW-MOMENTS",
+            "COMB-FIVE-FLOW-TANGENT-MOMENTS",
+            "COMB-FIVE-FLOW-SUPERPOSITION"
+          ],
+          "dependencies": [
+            "SRC-COMB-FIVE-FLOW-COUNT",
+            "COMB-FIVE-FLOW-PRIMES",
+            "CERT-COMB-FIVE-FLOW-MOMENTS"
+          ],
+          "gaps": [
+            "GAP-COMB-TUTTE-FIVE-FLOW",
+            "GAP-COMB-FIVE-FLOW-DENSITY"
+          ],
+          "explanation": "Weighted rank obstruction, interpolation bound and a family with quantitative affine avoidance and unbounded oddness.",
+          "statements": [
+            {
+              "locator": "Lemma 1 (moment ranks).** We have",
+              "kind": "lemma",
+              "line": 77,
+              "title": "Lemma 1 (moment ranks).** We have",
+              "nodes": [
+                "SRC-COMB-FIVE-FLOW-MOMENTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 2 (tangent moments).** Suppose \\(W(K)\\ne\\varnothing\\).",
+              "kind": "theorem",
+              "line": 123,
+              "title": "Theorem 2 (tangent moments).** Suppose \\(W(K)\\ne\\varnothing\\).",
+              "nodes": [
+                "COMB-FIVE-FLOW-TANGENT-MOMENTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 3 (superpositions).** The graph \\(S\\) is simple, cubic",
+              "kind": "theorem",
+              "line": 222,
+              "title": "Theorem 3 (superpositions).** The graph \\(S\\) is simple, cubic",
+              "nodes": [
+                "COMB-FIVE-FLOW-SUPERPOSITION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question.** Can a cubic blocking set in the reduced class",
+              "kind": "open question",
+              "line": 394,
+              "title": "Open question.** Can a cubic blocking set in the reduced class",
+              "nodes": [
+                "GAP-COMB-TUTTE-FIVE-FLOW",
+                "GAP-COMB-FIVE-FLOW-DENSITY"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_five_flow_moments.py",
+          "sha256": "65031a8abbade667c5838a2e4044eb75b16c0fd1024d62479a3482a44d46cb30",
+          "role": "evidence",
+          "claims": [
+            "CERT-COMB-FIVE-FLOW-MOMENTS",
+            "COMB-FIVE-FLOW-SUPERPOSITION"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Deterministic projective enumeration, finite-field ranks, Klein group tests and a complete check of the relevant shores of the flower piece.",
+          "statements": []
         },
         {
           "path": "combinatorics/replay/check_five_flow.py",
