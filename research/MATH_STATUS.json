@@ -208257,6 +208257,74 @@
           ]
         },
         {
+          "id": "COMB-FIVE-FLOW-CROSSED",
+          "title": "Two linear tests on the crossed reconnections of an edge",
+          "state": "proved",
+          "scope": "For any edge of a simple cubic graph, let R be the sum over its two crossed reconnections of full-support F₅ words with s₁+s₂ nonzero. Then 3R/4 ≤ F_G(5) ≤ 3R. In the zero case the original exterior counts are constant on the straight pairing and zero elsewhere, giving (2). In any feasible orientation the differences of integral box circulations span the mod-five cycle space on edges attaining interior values.",
+          "canonical_source": "combinatorics/FIVE_FLOW_CYCLE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written count in the four-terminal partition space and decomposition of integral circulations in the residual directions. It gives an exact positivity criterion and leaves the existence of a word passing one test open.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_CYCLE.md",
+              "sha256": "bcb32999f3eed3632fe326c38b1ecb8914d493f2f10cd0040983c22e41fccb5b",
+              "locator": "Two linear tests, Theorem 2, equations (1)–(2) and the span formula (2a)"
+            }
+          ],
+          "bounds": []
+        },
+        {
+          "id": "COMB-FIVE-FLOW-CYCLE",
+          "title": "A sharp cutoff at eleven for nonnegative five-flow boundary tables",
+          "state": "proved",
+          "scope": "Through length eleven at least 1/10000 of the weight of every nonnegative table in the F₅ zero-sum partition span extends across the cycle. This bounds F_G(5) after a short circuit contraction. From length twelve on an integer partition expansion is positive exactly on the nonextending words. It admits tangencies and both crossed obstructions at all cycle edges simultaneously.",
+          "canonical_source": "combinatorics/FIVE_FLOW_CYCLE.md",
+          "checker": "combinatorics/replay/check_five_flow_cycle.cpp",
+          "artifact_hash": "sha256:55719c1fba155b229c0cdbb81b78da800103afe55a8484068c6785c6e39acee0",
+          "evidence": [
+            "combinatorics/replay/check_five_flow_cycle.cpp",
+            "combinatorics/replay/five_flow_cycle.txt"
+          ],
+          "proof_type": "written with finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal GCC 13.3.0 replay. The Gram and projection inequalities use integer checks, including validation of every rounded proposal. The long-cycle table is formal. Realization by a graph and universal positivity remain open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_CYCLE.md",
+              "sha256": "bcb32999f3eed3632fe326c38b1ecb8914d493f2f10cd0040983c22e41fccb5b",
+              "locator": "Theorem 3, equations (3)–(6), Simultaneous tests around the cycle and the two projections"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Nowhere-zero mod-five flow count",
+              "domain": "Finite multigraph G with circuit C of length at most eleven, contraction removes exactly its edges",
+              "units": "mod-five flows",
+              "sense": "lower",
+              "expression": "F_{G/C}(5)/10000"
+            },
+            {
+              "quantity": "Relative prime density for the simultaneous tests on 17a1",
+              "domain": "Finite bridgeless G with circuit C of length at most eleven, writing ρ for the relative prime density",
+              "units": "relative natural density",
+              "sense": "lower",
+              "expression": "ρ(G/C)/50000"
+            }
+          ]
+        },
+        {
           "checker": null,
           "artifact_hash": null,
           "independent_replay": false,
@@ -214490,6 +214558,7 @@
         "For each odd prime ℓ, a fixed weight-two form reads linear codes using two Kurihara modular-symbol sums per coordinate and a shared denominator. Several moving primes give all finite maps under affine restrictions. This uses Kurihara and Sakamoto’s rank-zero system. A single squarefree coefficient reading in half-integral weight remains open.",
         "For a fixed nonempty bridgeless graph of cycle rank β, at most 2β−1 fixed primes on 17a1 give the five-flow event of relative density F_G(5)/5^β. Universal positivity remains open. Even at high girth and cyclic connectivity, repairing a prescribed zero by one circuit can create arbitrarily many new zeros.",
         "A cubic counterexample with a five-flow on every smoothed deletion would require a strict quadratic moment rank defect and exponentially many projective tangent words at every edge. A superposition family of cyclic connectivity six and unbounded oddness admits arbitrary forbidden edge values. The general blocking problem stays open.",
+        "In a simple cubic graph five-flow positivity is detected by two linear tests on crossed reconnections. Zero-sum partition identities and nonnegativity force extension through cycles of length at most eleven. At all greater lengths formal tables permit both obstructions around the entire cycle. Realization by graphs is unresolved.",
         "One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.",
         "For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.",
         "Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.",
@@ -597113,6 +597182,52 @@
         "evidence_type": "exact_certificate"
       },
       {
+        "id": "SRC-COMB-FIVE-FLOW-PARTITIONS",
+        "title": "Exterior flow counts in the zero-sum partition span",
+        "scope": "For nonzero boundary steps of total zero over F₅, exterior counts have an integer expansion in indicators that every block of a partition sums to zero. This also applies after fixing and removing zero positions.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/FIVE_FLOW_CYCLE.md",
+            "sha256": "bcb32999f3eed3632fe326c38b1ecb8914d493f2f10cd0040983c22e41fccb5b",
+            "locator": "Lemma 1 and Exterior counts"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "CERT-COMB-FIVE-FLOW-CYCLE",
+        "title": "Exact projection certificates at cycle lengths eleven and twelve",
+        "scope": "In the word orbits and notation of (6)–(7), the length-11 good test w is at most 9000000 with Pw at least 900. At twelve the bad vector z has entries at least 300000000 on its support and projection error at most 50000. The good Gram matrix has 147 independent null vectors and a principal block of order 5550 bounded below by I/100000.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "combinatorics/FIVE_FLOW_CYCLE.md",
+            "sha256": "bcb32999f3eed3632fe326c38b1ecb8914d493f2f10cd0040983c22e41fccb5b",
+            "locator": "Eleven steps, Twelve steps and Replaying the certificate"
+          },
+          {
+            "path": "combinatorics/replay/check_five_flow_cycle.cpp",
+            "sha256": "55719c1fba155b229c0cdbb81b78da800103afe55a8484068c6785c6e39acee0",
+            "locator": "All acceptance tests in main() and its callees"
+          },
+          {
+            "path": "combinatorics/replay/five_flow_cycle.txt",
+            "sha256": "0f5805d324f51240ed4dea2221e111997c21bac2e9ee767e9f1ead0abaa03788",
+            "locator": "dual11, primal12, omit12, kernel12"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
         "id": "GAP-COMB-TUTTE-FIVE-FLOW",
         "title": "Tutte’s five-flow conjecture",
         "scope": "Every finite bridgeless multigraph has an integer circulation with absolute values from one to four.",
@@ -597133,9 +597248,14 @@
             "path": "combinatorics/FIVE_FLOW_MOMENTS.md",
             "sha256": "1c04f33b911e1888486ec2288d64fe27dba62f3396c3ee5e602fd0f84eba4564",
             "locator": "Theorem 2 and What remains"
+          },
+          {
+            "path": "combinatorics/FIVE_FLOW_CYCLE.md",
+            "sha256": "bcb32999f3eed3632fe326c38b1ecb8914d493f2f10cd0040983c22e41fccb5b",
+            "locator": "Theorems 2–3 and Remaining implication"
           }
         ],
-        "next_action": "In the cyclically 6-edge-connected cubic case of oddness at least six, exclude simultaneous strict rank defects (2) at all smoothed deletions. The witness count (4) and the marked products in (3) are necessary constraints."
+        "next_action": "In a minimum cubic counterexample exclude simultaneous confinement to the two crossed hyperplanes at some edge. Nonnegative zero-sum partition counts for one cycle of length at least twelve permit both constraints at every cycle edge. Find a further condition on actual graph exteriors."
       },
       {
         "id": "GAP-COMB-FIVE-FLOW-DENSITY",
@@ -597158,9 +597278,14 @@
             "path": "combinatorics/FIVE_FLOW_MOMENTS.md",
             "sha256": "1c04f33b911e1888486ec2288d64fe27dba62f3396c3ee5e602fd0f84eba4564",
             "locator": "Theorem 2 and What remains"
+          },
+          {
+            "path": "combinatorics/FIVE_FLOW_CYCLE.md",
+            "sha256": "bcb32999f3eed3632fe326c38b1ecb8914d493f2f10cd0040983c22e41fccb5b",
+            "locator": "Theorems 2–3 and Remaining implication"
           }
         ],
-        "next_action": "For some smoothed deletion show that the product of its marked edge forms survives multiplication by its flow product modulo coordinate fifth powers. Theorem 3 gives positive prime density on a family of unbounded oddness."
+        "next_action": "Prove positivity of a crossed count at some edge in the reduced cubic class. A nonzero weighted moment against its linear form would suffice. The quantitative density transfer through short circuits stops at eleven for the partition test."
       },
       {
         "id": "GAP-COMB-KERNEL-AFFINE",
@@ -910929,6 +911054,40 @@
         "assessment": "Lift a base flow through independent arrays and flower pieces. Their highest components act injectively. Round small cuts and charge odd cycles to Petersen blocks."
       },
       {
+        "id": "RULE-COMB-FIVE-FLOW-CROSSED",
+        "premises": [
+          "SRC-COMB-FIVE-FLOW-PARTITIONS",
+          "SRC-COMB-FIVE-FLOW-COUNT"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-CROSSED",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_CYCLE.md",
+          "sha256": "bcb32999f3eed3632fe326c38b1ecb8914d493f2f10cd0040983c22e41fccb5b",
+          "locator": "Two linear tests, Theorem 2, equations (1)–(2) and the span formula (2a)"
+        },
+        "assessment": "Classify four-terminal words by the pairings they satisfy. Nonnegativity on two classes bounds the full count by the two crossed counts."
+      },
+      {
+        "id": "RULE-COMB-FIVE-FLOW-CYCLE",
+        "premises": [
+          "SRC-COMB-FIVE-FLOW-PARTITIONS",
+          "CERT-COMB-FIVE-FLOW-CYCLE",
+          "COMB-FIVE-FLOW-CROSSED",
+          "COMB-FIVE-FLOW-PRIMES"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-CYCLE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_CYCLE.md",
+          "sha256": "bcb32999f3eed3632fe326c38b1ecb8914d493f2f10cd0040983c22e41fccb5b",
+          "locator": "Theorem 3, equations (3)–(6), Simultaneous tests around the cycle and the two projections"
+        },
+        "assessment": "Average the Fourier reflection, prove the dual bound and project the bad array away from the good indicators. Lift by splitting steps and apply to contractions and the two linear tests."
+      },
+      {
         "id": "RULE-COMB-ODD-ORIENTATION",
         "premises": [
           "COMB-ODD-TWIST-GRAPH",
@@ -1081593,6 +1081752,32 @@
               "role": "context",
               "nodes": [
                 "SRC-COMB-FIVE-FLOW-MOMENTS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-FIVE-FLOW-GIRTH",
+          "title": "On Girth of Minimal Counterexample to 5-Flow Conjecture",
+          "citation": "R. Hušek et al., Bordeaux Graph Workshop (2016), extended abstract, pp. 168–170, Theorem 4, Lemma 5 and Table 1.",
+          "identifiers": {},
+          "urls": [
+            "https://bgw.labri.fr/2016/bgw2016-booklet.pdf#page=168"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read the girth statement, zero-sum partition formula attributed to Kochol, replacement criterion and reported orbit ranks. The current proofs and finite certificates are supplied separately.",
+          "uses": [
+            {
+              "path": "combinatorics/FIVE_FLOW_CYCLE.md",
+              "locator": "Introduction and comparison with the partition method",
+              "role": "context",
+              "nodes": [
+                "SRC-COMB-FIVE-FLOW-PARTITIONS",
+                "COMB-FIVE-FLOW-CROSSED",
+                "COMB-FIVE-FLOW-CYCLE"
               ]
             }
           ]
@@ -1479941,6 +1480126,85 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "combinatorics/FIVE_FLOW_CYCLE.md",
+          "sha256": "bcb32999f3eed3632fe326c38b1ecb8914d493f2f10cd0040983c22e41fccb5b",
+          "role": "proof",
+          "claims": [
+            "SRC-COMB-FIVE-FLOW-PARTITIONS",
+            "COMB-FIVE-FLOW-CROSSED",
+            "COMB-FIVE-FLOW-CYCLE"
+          ],
+          "dependencies": [
+            "SRC-COMB-FIVE-FLOW-COUNT",
+            "COMB-FIVE-FLOW-PRIMES",
+            "CERT-COMB-FIVE-FLOW-CYCLE",
+            "SRC-COMB-FIVE-FLOW-MOMENTS"
+          ],
+          "gaps": [
+            "GAP-COMB-TUTTE-FIVE-FLOW",
+            "GAP-COMB-FIVE-FLOW-DENSITY"
+          ],
+          "explanation": "Four-terminal linear tests, the quantitative contraction bound and the formal obstruction for every longer cycle.",
+          "statements": [
+            {
+              "locator": "Lemma 1 (partition span).** The exterior count on \\(\\Omega_d\\)",
+              "kind": "lemma",
+              "line": 40,
+              "title": "Lemma 1 (partition span).** The exterior count on \\(\\Omega_d\\)",
+              "nodes": [
+                "SRC-COMB-FIVE-FLOW-PARTITIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 2 (crossed pairings).** With \\(F_G(5)\\) counting",
+              "kind": "theorem",
+              "line": 68,
+              "title": "Theorem 2 (crossed pairings).** With \\(F_G(5)\\) counting",
+              "nodes": [
+                "COMB-FIVE-FLOW-CROSSED"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 3 (cycle boundary tables).** For \\(2\\le d\\le11\\), every",
+              "kind": "theorem",
+              "line": 174,
+              "title": "Theorem 3 (cycle boundary tables).** For \\(2\\le d\\le11\\), every",
+              "nodes": [
+                "COMB-FIVE-FLOW-CYCLE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_five_flow_cycle.cpp",
+          "sha256": "55719c1fba155b229c0cdbb81b78da800103afe55a8484068c6785c6e39acee0",
+          "role": "evidence",
+          "claims": [
+            "CERT-COMB-FIVE-FLOW-CYCLE",
+            "COMB-FIVE-FLOW-CYCLE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Integer Fourier transform, Gram matrix, verified dependencies and positive definite lower bound on the complementary block.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/replay/five_flow_cycle.txt",
+          "sha256": "0f5805d324f51240ed4dea2221e111997c21bac2e9ee767e9f1ead0abaa03788",
+          "role": "evidence",
+          "claims": [
+            "CERT-COMB-FIVE-FLOW-CYCLE",
+            "COMB-FIVE-FLOW-CYCLE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Orbit coordinates of both test vectors, omitted indices and integer entries determining the proposed null vectors.",
+          "statements": []
         },
         {
           "path": "combinatorics/replay/check_five_flow_moments.py",

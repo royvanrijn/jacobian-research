@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 3616 cited resources; 1346 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 3617 cited resources; 1346 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-356 scoped comparisons name 973 DAG nodes, including 453 of 9424 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+356 scoped comparisons name 973 DAG nodes, including 453 of 9426 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -2402,6 +2402,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [On general minimax theorems](https://doi.org/10.2140/pjm.1958.8.171) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; PIS-THREE-CELL-GLOBAL-FIRST-HARMONIC-EXACT-BLOCK-PRICE |
 | [On general position sets in Cartesian products](https://arxiv.org/pdf/1907.04535#page=17) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; COMB-CUBE-DELETION |
 | [On germs of mappings C^2 → C^2](https://www.math.univ-toulouse.fr/~orevkov/k-en.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; DIX-SMOOTH-RAMIFICATION-MONOMIAL-BRANCH-DEGREE, DIX-SMOOTH-RAMIFICATION-MULTIPLICITY-TWO-NORMAL-FORM |
+| [On Girth of Minimal Counterexample to 5-Flow Conjecture](https://bgw.labri.fr/2016/bgw2016-booklet.pdf#page=168) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; COMB-FIVE-FLOW-CROSSED, COMB-FIVE-FLOW-CYCLE, SRC-COMB-FIVE-FLOW-PARTITIONS |
 | [On Goren–Oort stratification for quaternionic Shimura varieties](https://arxiv.org/html/1308.0790v2#S5.SS1) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-RM-SPLIT-GOREN-OORT-DEGREE |
 | [On Greenberg’s generalized conjecture](https://www.sciencedirect.com/science/article/pii/S0022314X22001287) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-GREENBERG-ASCENT, ARITH-GREENBERG-DECOMPOSITION |
 | [On Greenberg’s generalized conjecture for families of number fields](https://arxiv.org/pdf/2505.07529) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-GREENBERG-ASCENT, ARITH-GREENBERG-DECOMPOSITION, ARITH-GREENBERG-INHERITANCE |

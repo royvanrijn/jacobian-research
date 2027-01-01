@@ -197,6 +197,8 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Unbounded loss when repairing one zero by a circuit | Internal result | proved | [Source](FIVE_FLOW.md) |
 | Quadratic moment obstruction at every tangent edge | Internal result | proved | [Source](FIVE_FLOW_MOMENTS.md) |
 | Affine five-flow avoidance at cyclic connectivity six and unbounded oddness | Internal result | proved | [Source](FIVE_FLOW_MOMENTS.md) |
+| Two linear tests on the crossed reconnections of an edge | Internal result | proved | [Source](FIVE_FLOW_CYCLE.md) |
+| A sharp cutoff at eleven for nonnegative five-flow boundary tables | Internal result | proved | [Source](FIVE_FLOW_CYCLE.md) |
 | Recovering Pfaffian orientations from pair and quadruple vanishing | Internal result | proved | [Source](ODD_PRIME_ORIENTATION.md) |
 | Ternary support and sign obstructions for two weight-3/2 forms | Internal result | proved | [Source](ODD_PRIME_ORIENTATION.md) |
 | Uniform codeword laws with all coefficients nonzero | Internal result | proved | [Source](THETA_GRAPH.md) |
@@ -428,6 +430,7 @@ Scope limits:
 - For each odd prime ℓ, a fixed weight-two form reads linear codes using two Kurihara modular-symbol sums per coordinate and a shared denominator. Several moving primes give all finite maps under affine restrictions. This uses Kurihara and Sakamoto’s rank-zero system. A single squarefree coefficient reading in half-integral weight remains open.
 - For a fixed nonempty bridgeless graph of cycle rank β, at most 2β−1 fixed primes on 17a1 give the five-flow event of relative density F_G(5)/5^β. Universal positivity remains open. Even at high girth and cyclic connectivity, repairing a prescribed zero by one circuit can create arbitrarily many new zeros.
 - A cubic counterexample with a five-flow on every smoothed deletion would require a strict quadratic moment rank defect and exponentially many projective tangent words at every edge. A superposition family of cyclic connectivity six and unbounded oddness admits arbitrary forbidden edge values. The general blocking problem stays open.
+- In a simple cubic graph five-flow positivity is detected by two linear tests on crossed reconnections. Zero-sum partition identities and nonnegativity force extension through cycles of length at most eleven. At all greater lengths formal tables permit both obstructions around the entire cycle. Realization by graphs is unresolved.
 - One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.
 - For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.
 - Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.

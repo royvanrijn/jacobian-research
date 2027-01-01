@@ -134713,6 +134713,8 @@ For a fixed nonempty bridgeless graph of cycle rank β, at most 2β−1 fixed pr
 
 A cubic counterexample with a five-flow on every smoothed deletion would require a strict quadratic moment rank defect and exponentially many projective tangent words at every edge. A superposition family of cyclic connectivity six and unbounded oddness admits arbitrary forbidden edge values. The general blocking problem stays open.
 
+In a simple cubic graph five-flow positivity is detected by two linear tests on crossed reconnections. Zero-sum partition identities and nonnegativity force extension through cycles of length at most eleven. At all greater lengths formal tables permit both obstructions around the entire cycle. Realization by graphs is unresolved.
+
 One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.
 
 For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.
@@ -137418,6 +137420,34 @@ For odd rank-one twists the halving code is Reed–Muller. At four primes the ei
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal Python 3.12.3 and NumPy 1.26.4 replay of the finite pieces. The written proof propagates the ranks and counts and proves the cut and oddness bounds. No general decomposition of cubic graphs is assumed.
+
+### COMB-FIVE-FLOW-CROSSED
+
+[Two linear tests on the crossed reconnections of an edge](combinatorics/FIVE_FLOW_CYCLE.md)
+
+**Exact scope:** For any edge of a simple cubic graph, let R be the sum over its two crossed reconnections of full-support F₅ words with s₁+s₂ nonzero. Then 3R/4 ≤ F_G(5) ≤ 3R. In the zero case the original exterior counts are constant on the straight pairing and zero elsewhere, giving (2). In any feasible orientation the differences of integral box circulations span the mod-five cycle space on edges attaining interior values.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written count in the four-terminal partition space and decomposition of integral circulations in the residual directions. It gives an exact positivity criterion and leaves the existence of a word passing one test open.
+
+### COMB-FIVE-FLOW-CYCLE
+
+[A sharp cutoff at eleven for nonnegative five-flow boundary tables](combinatorics/FIVE_FLOW_CYCLE.md)
+
+**Exact scope:** Through length eleven at least 1/10000 of the weight of every nonnegative table in the F₅ zero-sum partition span extends across the cycle. This bounds F_G(5) after a short circuit contraction. From length twelve on an integer partition expansion is positive exactly on the nonextending words. It admits tangencies and both crossed obstructions at all cycle edges simultaneously.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal GCC 13.3.0 replay. The Gram and projection inequalities use integer checks, including validation of every rounded proposal. The long-cycle table is formal. Realization by a graph and universal positivity remain open.
 
 ### COMB-ODD-ORIENTATION
 
