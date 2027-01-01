@@ -134368,7 +134368,7 @@ Direct four-vertex Pfaffian checks on one fixed subset per bit obey a dimension-
 
 When the first bit vanishes identically, the next bit reads every binary linear code directly. Every output belongs to the code, and selection by two adjacencies gives uniform words on three quarters of admissible primes. This is optimal for the parity code under selection by rows and fixed congruences.
 
-The dimension-eleven minimum lies between 33 and 35. Length 33 requires an odd word. Below 35 a projective example must have trivial coordinate automorphism group.
+The dimension-eleven minimum lies between 33 and 35. Length 33 requires an odd word. Below 35 a projective example must have trivial coordinate automorphism group. Both marked lengths require a pair of weight-11 words meeting in five positions.
 
 With consecutive prime columns in the 431 graph and independently sampled row primes, the threshold for eventual minimality is log₂(4/3)/2. At equality the limiting relative minimum intersection is zero. This uses the imported Dedekind ERH theorem.
 
@@ -135639,6 +135639,34 @@ A shortened length-47 block gives a general position liminf exponent above 0.209
 **Current blockers:** none in declared routes.
 
 **Verification limits:** The second and fourth dual counts force a large sum of quadratic characters. Bounding the number of contributing coordinates via the radical excludes all ranks, including repeated columns. Mark the complement and extend by parity.
+
+### COMB-BINARY-ELEVEN-RESIDUALS
+
+[Minimum words and their residuals in dimension eleven](combinatorics/BINARY_RESIDUALS.md)
+
+**Exact scope:** Binary dimension-12 codes containing all ones, of distance at least 11 with no three nonzero words partitioning the positions. Length 34 requires at least 68 weight-11 words, each with a [23,11,6] residual containing at least eight words of weight six. Length 35 requires at least ten weight-11 words, each with a residual of distance six or seven.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Signed weight counts and quadratic character sums include repeated columns. Triple intersections exclude doubly even parity extensions of residual distance above six. Check the interpolation, numerical bounds and partition criterion on all 174251 quotient lines.
+
+### COMB-BINARY-ELEVEN-ISOLATED
+
+[At most one residual of distance seven at marked length 35](combinatorics/BINARY_RESIDUALS.md)
+
+**Exact scope:** Binary dimension-12 codes containing all ones, of distance at least 11 with no three nonzero words partitioning the positions at length 35. At most one weight-11 word has residual distance seven. At least five pairs meet in five positions.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Enumerate the two extensions of the common second residual at overlaps one through four. Of 7904432 map pairs tested, 88250 reach the common block search and none admit a linear lift. The case of two distance-six residuals meeting along an edge is open.
 
 ### COMB-BINARY-ELEVEN-ODD
 

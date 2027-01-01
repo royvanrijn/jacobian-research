@@ -203490,6 +203490,58 @@
           ]
         },
         {
+          "id": "COMB-BINARY-ELEVEN-RESIDUALS",
+          "title": "Minimum words and their residuals in dimension eleven",
+          "state": "proved",
+          "scope": "Binary dimension-12 codes containing all ones, of distance at least 11 with no three nonzero words partitioning the positions. Length 34 requires at least 68 weight-11 words, each with a [23,11,6] residual containing at least eight words of weight six. Length 35 requires at least ten weight-11 words, each with a residual of distance six or seven.",
+          "canonical_source": "combinatorics/BINARY_RESIDUALS.md",
+          "checker": "combinatorics/replay/check_binary_residuals.py",
+          "artifact_hash": "sha256:a0edac45f8e0a9fcae4bcc5a54b383d3747fcc0bb352c1099a33a2cfc7bdfa4b",
+          "evidence": [
+            "combinatorics/replay/check_binary_residuals.py"
+          ],
+          "proof_type": "written with finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Signed weight counts and quadratic character sums include repeated columns. Triple intersections exclude doubly even parity extensions of residual distance above six. Check the interpolation, numerical bounds and partition criterion on all 174251 quotient lines.",
+          "sources": [
+            {
+              "path": "combinatorics/BINARY_RESIDUALS.md",
+              "sha256": "832df8d2e882c90bef8e3ec02e2408e7e9e740fafe9e4f02309a564b93deeb0b",
+              "locator": "Minimum words and their residuals, equations (1) through (8)"
+            }
+          ]
+        },
+        {
+          "id": "COMB-BINARY-ELEVEN-ISOLATED",
+          "title": "At most one residual of distance seven at marked length 35",
+          "state": "proved",
+          "scope": "Binary dimension-12 codes containing all ones, of distance at least 11 with no three nonzero words partitioning the positions at length 35. At most one weight-11 word has residual distance seven. At least five pairs meet in five positions.",
+          "canonical_source": "combinatorics/BINARY_RESIDUALS.md",
+          "checker": "combinatorics/replay/check_binary_isolated.cpp",
+          "artifact_hash": "sha256:863a50be7555f168c85cde555738c1b737959308e1b6c71dc692e2c42ef12890",
+          "evidence": [
+            "combinatorics/replay/check_binary_isolated.cpp"
+          ],
+          "proof_type": "written with exhaustive computation",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Enumerate the two extensions of the common second residual at overlaps one through four. Of 7904432 map pairs tested, 88250 reach the common block search and none admit a linear lift. The case of two distance-six residuals meeting along an edge is open.",
+          "sources": [
+            {
+              "path": "combinatorics/BINARY_RESIDUALS.md",
+              "sha256": "832df8d2e882c90bef8e3ec02e2408e7e9e740fafe9e4f02309a564b93deeb0b",
+              "locator": "Two isolated vertices cannot coexist"
+            }
+          ]
+        },
+        {
           "id": "COMB-BINARY-ELEVEN-ODD",
           "title": "The shortest projective example with odd-order symmetry has length 35",
           "state": "proved",
@@ -210238,7 +210290,7 @@
         "Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.",
         "Direct four-vertex Pfaffian checks on one fixed subset per bit obey a dimension-distance obstruction to expansion. Two-term equalities between different readings of the same bit permit expanding check graphs. The degree-four lift after merging gives rate at least 1/4, relative distance above 1/128 and linear-time correction of a fixed fraction with high probability. No efficiency estimate for finding a prescribed message prime.",
         "When the first bit vanishes identically, the next bit reads every binary linear code directly. Every output belongs to the code, and selection by two adjacencies gives uniform words on three quarters of admissible primes. This is optimal for the parity code under selection by rows and fixed congruences.",
-        "The dimension-eleven minimum lies between 33 and 35. Length 33 requires an odd word. Below 35 a projective example must have trivial coordinate automorphism group.",
+        "The dimension-eleven minimum lies between 33 and 35. Length 33 requires an odd word. Below 35 a projective example must have trivial coordinate automorphism group. Both marked lengths require a pair of weight-11 words meeting in five positions.",
         "With consecutive prime columns in the 431 graph and independently sampled row primes, the threshold for eventual minimality is log₂(4/3)/2. At equality the limiting relative minimum intersection is zero. This uses the imported Dedekind ERH theorem.",
         "The two deterministic prime constructions at 431 attain limiting rate log₂(4/3)/2. Classical density suffices for termination. Polynomial prime sizes use the 31/32 zero-free region and quantitative Chebotarev. Both selection algorithms take exponential time.",
         "At a degree-five deletion a class can be chosen by the configuration proof. A prescribed trapped class can lose every first bit in its span, even at minimum degree five.",
@@ -588982,9 +589034,14 @@
             "path": "combinatorics/BINARY_ELEVEN.md",
             "sha256": "e39bae734d7ec90268937329be1a25dea0fad87a570cce709a8e8930da2cac9d",
             "locator": "A direct test at the two remaining lengths"
+          },
+          {
+            "path": "combinatorics/BINARY_RESIDUALS.md",
+            "sha256": "832df8d2e882c90bef8e3ec02e2408e7e9e740fafe9e4f02309a564b93deeb0b",
+            "locator": "What remains"
           }
         ],
-        "next_action": "Seek a binary code containing all ones of dimension 12, distance at least 11 and length 34 or 35, excluding partitions of its positions by three nonzero words."
+        "next_action": "Classify the lifts from a binary [N−17,10,≥3] code containing all ones for marked lengths N=34,35. Two weight-11 words must meet in five positions. Test both difference blocks of size six and the common block of size five, then exclude every partition."
       },
       {
         "id": "EXT-COMB-CURETON-THORNER",
@@ -909620,6 +909677,36 @@
           "locator": "Proposition (Eight cosets)"
         },
         "assessment": "Enumerate all quotient triangle types, then check equality for each given set of eight labels. No claim for a different kernel."
+      },
+      {
+        "id": "RULE-COMB-BINARY-ELEVEN-RESIDUALS",
+        "premises": [
+          "COMB-BINARY-ELEVEN-LOWER"
+        ],
+        "conclusion": "COMB-BINARY-ELEVEN-RESIDUALS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/BINARY_RESIDUALS.md",
+          "sha256": "832df8d2e882c90bef8e3ec02e2408e7e9e740fafe9e4f02309a564b93deeb0b",
+          "locator": "Minimum words and their residuals, equations (1) through (8)"
+        },
+        "assessment": "Signed weight counts and quadratic character sums include repeated columns. Triple intersections exclude doubly even parity extensions of residual distance above six. Check the interpolation, numerical bounds and partition criterion on all 174251 quotient lines."
+      },
+      {
+        "id": "RULE-COMB-BINARY-ELEVEN-ISOLATED",
+        "premises": [
+          "COMB-BINARY-ELEVEN-RESIDUALS"
+        ],
+        "conclusion": "COMB-BINARY-ELEVEN-ISOLATED",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/BINARY_RESIDUALS.md",
+          "sha256": "832df8d2e882c90bef8e3ec02e2408e7e9e740fafe9e4f02309a564b93deeb0b",
+          "locator": "Two isolated vertices cannot coexist"
+        },
+        "assessment": "Enumerate the two extensions of the common second residual at overlaps one through four. Of 7904432 map pairs tested, 88250 reach the common block search and none admit a linear lift. The case of two distance-six residuals meeting along an edge is open."
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1072517,6 +1072604,58 @@
               "role": "context",
               "nodes": [
                 "COMB-AFFINE-SLICES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-GOLAY-PUNCTURE",
+          "title": "Locally triangular graphs and rectagraphs with symmetry",
+          "citation": "John Bamberg, Alice Devillers, Joanna B. Fawcett and Cheryl E. Praeger, arXiv:1407.8312v1.",
+          "identifiers": {
+            "arxiv": "1407.8312"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1407.8312#page=8"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read Section 2.5 on the extended binary Golay code and its puncturing, including the dimensions and distances.",
+          "uses": [
+            {
+              "path": "combinatorics/BINARY_RESIDUALS.md",
+              "locator": "Excluding Golay residuals and counting weight-six words",
+              "role": "context",
+              "nodes": [
+                "COMB-BINARY-ELEVEN-RESIDUALS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-GOLAY-DOUBLY-EVEN",
+          "title": "The codes and the lattices of Hadamard matrices",
+          "citation": "Akihiro Munemasa and Hiroki Tamura, arXiv:1006.2414v3.",
+          "identifiers": {
+            "arxiv": "1006.2414"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1006.2414#page=2"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read the introduction on the doubly even extended binary Golay code. No classification or uniqueness theorem is required.",
+          "uses": [
+            {
+              "path": "combinatorics/BINARY_RESIDUALS.md",
+              "locator": "Excluding Golay residuals and counting weight-six words",
+              "role": "context",
+              "nodes": [
+                "COMB-BINARY-ELEVEN-RESIDUALS"
               ]
             }
           ]
@@ -1468167,6 +1468306,70 @@
           "gaps": [],
           "explanation": "Exact integer orbit counts with rank subtraction, invariant submodules, the marked stabilizer and a labelled mass check.",
           "statements": []
+        },
+        {
+          "path": "combinatorics/BINARY_RESIDUALS.md",
+          "sha256": "832df8d2e882c90bef8e3ec02e2408e7e9e740fafe9e4f02309a564b93deeb0b",
+          "claims": [
+            "COMB-BINARY-ELEVEN-RESIDUALS",
+            "COMB-BINARY-ELEVEN-ISOLATED"
+          ],
+          "dependencies": [
+            "COMB-BINARY-ELEVEN-LOWER",
+            "COMB-BINARY-ELEVEN-ODD",
+            "COMB-THETA-MINIMUM-POOL"
+          ],
+          "gaps": [
+            "GAP-COMB-BINARY-ELEVEN"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem (Minimum words and their residuals).",
+              "kind": "theorem",
+              "line": 12,
+              "title": "Theorem (Minimum words and their residuals).",
+              "nodes": [
+                "COMB-BINARY-ELEVEN-RESIDUALS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Isolated vertices).",
+              "kind": "proposition",
+              "line": 364,
+              "title": "Proposition (Isolated vertices).",
+              "nodes": [
+                "COMB-BINARY-ELEVEN-ISOLATED"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "role": "proof",
+          "explanation": "Minimum words in marked codes of length 34 and 35, Golay obstruction and exhaustive elimination of two isolated vertices. The exact length and prime cost remain open."
+        },
+        {
+          "path": "combinatorics/replay/check_binary_residuals.py",
+          "sha256": "a0edac45f8e0a9fcae4bcc5a54b383d3747fcc0bb352c1099a33a2cfc7bdfa4b",
+          "claims": [],
+          "dependencies": [
+            "COMB-BINARY-ELEVEN-RESIDUALS"
+          ],
+          "gaps": [],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "Verify the polynomial identities and finite bounds and compare the weight criterion with all literal partitions."
+        },
+        {
+          "path": "combinatorics/replay/check_binary_isolated.cpp",
+          "sha256": "863a50be7555f168c85cde555738c1b737959308e1b6c71dc692e2c42ef12890",
+          "claims": [],
+          "dependencies": [
+            "COMB-BINARY-ELEVEN-ISOLATED"
+          ],
+          "gaps": [],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "Generate the common second residuals and exhaust the two difference maps and common-block lifts for two isolated vertices."
         }
       ]
     },
