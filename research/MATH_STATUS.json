@@ -208325,6 +208325,83 @@
           ]
         },
         {
+          "id": "COMB-FIVE-FLOW-SIX",
+          "title": "Signed linear equations forced by a cyclic six-edge cut",
+          "state": "proved",
+          "scope": "Let a connected simple cyclically 6-edge-connected cubic graph have a cyclic six-edge cut, with a nowhere-zero F₅ flow in every trivalent forest closure of either shore but none in the graph. Some matching closure forces a signed sum of two or three marked readings to vanish on all full words. A matching or two-star closure forces a signed relation on two. The readings in each relation are independent on the entire flow space.",
+          "canonical_source": "combinatorics/FIVE_FLOW_SIX.md",
+          "checker": "combinatorics/replay/check_five_flow_six.py",
+          "artifact_hash": "sha256:779362172214dac8377667ac851c4942aecefa1f4cbf8cc98a0e9a6394ca72ed",
+          "evidence": [
+            "combinatorics/replay/check_five_flow_six.py"
+          ],
+          "proof_type": "written with finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal Python 3.12.3 replay. Z3 5.5.0 returned unsatisfiable in all four real linear arithmetic cases. Two explicit integer tables escape all signed pair tests on matchings. No separately checked solver proof or graph realization of these tables.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_SIX.md",
+              "sha256": "c1044e9360d4ff7dc610b6303431fc02df35c051607062e826a0fa7a8c6f8894",
+              "locator": "Theorem 1, The two shores and equation (1)"
+            }
+          ],
+          "bounds": []
+        },
+        {
+          "id": "COMB-FIVE-FLOW-SPAN",
+          "title": "An exact reduction of the span of nowhere-zero five-flows",
+          "state": "proved",
+          "scope": "For any connected loopless multigraph H and full F₅ word w, the quotient of V(H) by the span of W(H) is isomorphic via Q_w to the cycle space of the bipartite graph J_w of strong components modulo the span of the projected words. Its dimension is at most the cycle rank of J_w, reduced by one if Q_w w is nonzero.",
+          "canonical_source": "combinatorics/FIVE_FLOW_SIX.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof by two routings and directed cycle decompositions. The Petersen example uses two explicit words. The reduction presupposes one full word.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_SIX.md",
+              "sha256": "c1044e9360d4ff7dc610b6303431fc02df35c051607062e826a0fa7a8c6f8894",
+              "locator": "Theorem 3, equations (2)–(3) and A two-dimensional check on Petersen"
+            }
+          ],
+          "bounds": []
+        },
+        {
+          "id": "COMB-FIVE-FLOW-CLOSURES",
+          "title": "Moment and cut constraints on the smaller six-edge closures",
+          "state": "proved",
+          "scope": "Each closure with a forced relation L in Theorem 1 has circular flow number five, deficient degree-one moment rank, and edge product divisible by L⁴ modulo fifth powers. Each full word forces two disjoint nonempty cuts of sizes divisible by five and a nonzero functional annihilating the projected words.",
+          "canonical_source": "combinatorics/FIVE_FLOW_SIX.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written consequence of the span formula, the orientation criterion and the weighted moment identity. The existence of the forced closures in the stated cases relies on the solver.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_SIX.md",
+              "sha256": "c1044e9360d4ff7dc610b6303431fc02df35c051607062e826a0fa7a8c6f8894",
+              "locator": "Corollary 4 and Consequences for a counterexample"
+            }
+          ],
+          "bounds": []
+        },
+        {
           "checker": null,
           "artifact_hash": null,
           "independent_replay": false,
@@ -214621,6 +214698,7 @@
         "For a fixed nonempty bridgeless graph of cycle rank β, at most 2β−1 fixed primes on 17a1 give the five-flow event of relative density F_G(5)/5^β. Universal positivity remains open. Even at high girth and cyclic connectivity, repairing a prescribed zero by one circuit can create arbitrarily many new zeros.",
         "A cubic counterexample with a five-flow on every smoothed deletion would require a strict quadratic moment rank defect and exponentially many projective tangent words at every edge. A superposition family of cyclic connectivity six and unbounded oddness admits arbitrary forbidden edge values. The general blocking problem stays open.",
         "In a simple cubic graph five-flow positivity is detected by two linear tests on crossed reconnections. Zero-sum partition identities and nonnegativity force extension through cycles of length at most eleven. At all greater lengths formal tables permit both obstructions around the entire cycle. Realization by graphs is unresolved.",
+        "A smallest simple cubic counterexample with minimum cyclic cut size six forces signed linear equations on smaller matching and possibly two-star closures. The two-table step uses exact real linear arithmetic. For any connected loopless graph with a full five-flow, a bipartite graph of strong components preserves the codimension of the full words after projection.",
         "One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.",
         "For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.",
         "Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.",
@@ -597290,6 +597368,29 @@
         "evidence_type": "exact_certificate"
       },
       {
+        "id": "CERT-COMB-FIVE-FLOW-SIX",
+        "title": "Two disjoint six-terminal tables and the forest tests",
+        "scope": "Two disjoint nonnegative real tables in the zero-sum partition span on six nonzero F₅ readings of sum zero, each meeting all 175 trivalent forest supports, force an equation from P or T and an equation from P or S as defined in Lemma 2. P alone is insufficient even for integer expansions. The refutations rely on the solver.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "combinatorics/FIVE_FLOW_SIX.md",
+            "sha256": "c1044e9360d4ff7dc610b6303431fc02df35c051607062e826a0fa7a8c6f8894",
+            "locator": "Lemma 2 and Exact decision problems, including the integer control and Replaying the finite step"
+          },
+          {
+            "path": "combinatorics/replay/check_five_flow_six.py",
+            "sha256": "779362172214dac8377667ac851c4942aecefa1f4cbf8cc98a0e9a6394ca72ed",
+            "locator": "The four calls of solver_case and control, including all input generation"
+          }
+        ],
+        "evidence_type": "exact_computation"
+      },
+      {
         "id": "GAP-COMB-TUTTE-FIVE-FLOW",
         "title": "Tutte’s five-flow conjecture",
         "scope": "Every finite bridgeless multigraph has an integer circulation with absolute values from one to four.",
@@ -597315,9 +597416,14 @@
             "path": "combinatorics/FIVE_FLOW_CYCLE.md",
             "sha256": "bcb32999f3eed3632fe326c38b1ecb8914d493f2f10cd0040983c22e41fccb5b",
             "locator": "Theorems 2–3 and Remaining implication"
+          },
+          {
+            "path": "combinatorics/FIVE_FLOW_SIX.md",
+            "sha256": "c1044e9360d4ff7dc610b6303431fc02df35c051607062e826a0fa7a8c6f8894",
+            "locator": "Theorems 1 and 3, Corollary 4 and What is left"
           }
         ],
-        "next_action": "In a minimum cubic counterexample exclude simultaneous confinement to the two crossed hyperplanes at some edge. Nonnegative zero-sum partition counts for one cycle of length at least twelve permit both constraints at every cycle edge. Find a further condition on actual graph exteriors."
+        "next_action": "In a minimum cubic counterexample with a cyclic six-edge cut, rule out the forced signed relations on smaller closures, for instance by spanning the projected cycle spaces of all matching closures. At higher cyclic connectivity, exclude simultaneous confinement in the two crossed graphs at some edge. The formal partition obstruction from length twelve remains."
       },
       {
         "id": "GAP-COMB-FIVE-FLOW-DENSITY",
@@ -597345,9 +597451,14 @@
             "path": "combinatorics/FIVE_FLOW_CYCLE.md",
             "sha256": "bcb32999f3eed3632fe326c38b1ecb8914d493f2f10cd0040983c22e41fccb5b",
             "locator": "Theorems 2–3 and Remaining implication"
+          },
+          {
+            "path": "combinatorics/FIVE_FLOW_SIX.md",
+            "sha256": "c1044e9360d4ff7dc610b6303431fc02df35c051607062e826a0fa7a8c6f8894",
+            "locator": "Theorems 1 and 3, Corollary 4 and What is left"
           }
         ],
-        "next_action": "Prove positivity of a crossed count at some edge in the reduced cubic class. A nonzero weighted moment against its linear form would suffice. The quantitative density transfer through short circuits stops at eleven for the partition test."
+        "next_action": "Prove positivity of a crossed count at some edge of the reduced cubic class. A nonzero weighted moment or spanning in the bipartite graph of Theorem 3 for one crossed reconnection would suffice. The quantitative density transfer through short circuits stops at eleven for the partition test."
       },
       {
         "id": "GAP-COMB-KERNEL-AFFINE",
@@ -911150,6 +911261,57 @@
         "assessment": "Average the Fourier reflection, prove the dual bound and project the bad array away from the good indicators. Lift by splitting steps and apply to contractions and the two linear tests."
       },
       {
+        "id": "RULE-COMB-FIVE-FLOW-SIX",
+        "premises": [
+          "SRC-COMB-FIVE-FLOW-PARTITIONS",
+          "CERT-COMB-FIVE-FLOW-SIX",
+          "SRC-COMB-FIVE-FLOW-COUNT"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-SIX",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_SIX.md",
+          "sha256": "c1044e9360d4ff7dc610b6303431fc02df35c051607062e826a0fa7a8c6f8894",
+          "locator": "Theorem 1, The two shores and equation (1)"
+        },
+        "assessment": "Apply the finite implication to the disjoint shore tables. Each forest reconnects the terminals in a smaller bridgeless graph and the selected readings extend freely when internal zeros are allowed."
+      },
+      {
+        "id": "RULE-COMB-FIVE-FLOW-SPAN",
+        "premises": [
+          "SRC-COMB-FIVE-FLOW-COUNT"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-SPAN",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_SIX.md",
+          "sha256": "c1044e9360d4ff7dc610b6303431fc02df35c051607062e826a0fa7a8c6f8894",
+          "locator": "Theorem 3, equations (2)–(3) and A two-dimensional check on Petersen"
+        },
+        "assessment": "Route arbitrary projected circulations through the two partitions. The kernel is a sum of cycle spaces spanned by differences of full words."
+      },
+      {
+        "id": "RULE-COMB-FIVE-FLOW-CLOSURES",
+        "premises": [
+          "COMB-FIVE-FLOW-SIX",
+          "COMB-FIVE-FLOW-SPAN",
+          "COMB-FIVE-FLOW-CROSSED",
+          "SRC-COMB-FIVE-FLOW-MOMENTS",
+          "SRC-COMB-FIVE-FLOW-COUNT"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-CLOSURES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_SIX.md",
+          "sha256": "c1044e9360d4ff7dc610b6303431fc02df35c051607062e826a0fa7a8c6f8894",
+          "locator": "Corollary 4 and Consequences for a counterexample"
+        },
+        "assessment": "Apply the nonzero annihilating form to the moment pairing, orientation span and projected words. Source components give the two cuts."
+      },
+      {
         "id": "RULE-COMB-ODD-ORIENTATION",
         "premises": [
           "COMB-ODD-TWIST-GRAPH",
@@ -1081897,6 +1082059,15 @@
                 "SRC-COMB-FIVE-FLOW-PARTITIONS",
                 "COMB-FIVE-FLOW-CROSSED",
                 "COMB-FIVE-FLOW-CYCLE"
+              ]
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_SIX.md",
+              "locator": "The finite implication, comparison with Lemma 5",
+              "role": "context",
+              "nodes": [
+                "COMB-FIVE-FLOW-SIX",
+                "CERT-COMB-FIVE-FLOW-SIX"
               ]
             }
           ]
@@ -1480335,6 +1480506,83 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "combinatorics/FIVE_FLOW_SIX.md",
+          "sha256": "c1044e9360d4ff7dc610b6303431fc02df35c051607062e826a0fa7a8c6f8894",
+          "role": "proof",
+          "claims": [
+            "COMB-FIVE-FLOW-SIX",
+            "CERT-COMB-FIVE-FLOW-SIX",
+            "COMB-FIVE-FLOW-SPAN",
+            "COMB-FIVE-FLOW-CLOSURES"
+          ],
+          "dependencies": [
+            "SRC-COMB-FIVE-FLOW-PARTITIONS",
+            "SRC-COMB-FIVE-FLOW-COUNT",
+            "COMB-FIVE-FLOW-CROSSED",
+            "SRC-COMB-FIVE-FLOW-MOMENTS"
+          ],
+          "gaps": [
+            "GAP-COMB-TUTTE-FIVE-FLOW",
+            "GAP-COMB-FIVE-FLOW-DENSITY"
+          ],
+          "explanation": "The two six-terminal tables, matching and star tests, projection through strong components and resulting moment and cut constraints.",
+          "statements": [
+            {
+              "locator": "Theorem 1 (six-edge cut).** In the setting above suppose",
+              "kind": "theorem",
+              "line": 51,
+              "title": "Theorem 1 (six-edge cut).** In the setting above suppose",
+              "nodes": [
+                "COMB-FIVE-FLOW-SIX"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma 2 (two tables, computer-assisted).** Let \\(f,g\\) be any",
+              "kind": "lemma",
+              "line": 116,
+              "title": "Lemma 2 (two tables, computer-assisted).** Let \\(f,g\\) be any",
+              "nodes": [
+                "CERT-COMB-FIVE-FLOW-SIX"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 3 (exact span reduction).** For every such \\(H,w\\),",
+              "kind": "theorem",
+              "line": 210,
+              "title": "Theorem 3 (exact span reduction).** For every such \\(H,w\\),",
+              "nodes": [
+                "COMB-FIVE-FLOW-SPAN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary 4 (constraints on each forced closure).** For each",
+              "kind": "corollary",
+              "line": 279,
+              "title": "Corollary 4 (constraints on each forced closure).** For each",
+              "nodes": [
+                "COMB-FIVE-FLOW-CLOSURES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_five_flow_six.py",
+          "sha256": "779362172214dac8377667ac851c4942aecefa1f4cbf8cc98a0e9a6394ca72ed",
+          "role": "evidence",
+          "claims": [
+            "CERT-COMB-FIVE-FLOW-SIX",
+            "COMB-FIVE-FLOW-SIX"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Constructs the six-terminal forest and equation systems, checks integer control tables and asks Z3 to refute four exact linear real arithmetic instances.",
+          "statements": []
         },
         {
           "path": "combinatorics/replay/check_five_flow_cycle.cpp",

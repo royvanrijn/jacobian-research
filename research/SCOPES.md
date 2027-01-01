@@ -134715,6 +134715,8 @@ A cubic counterexample with a five-flow on every smoothed deletion would require
 
 In a simple cubic graph five-flow positivity is detected by two linear tests on crossed reconnections. Zero-sum partition identities and nonnegativity force extension through cycles of length at most eleven. At all greater lengths formal tables permit both obstructions around the entire cycle. Realization by graphs is unresolved.
 
+A smallest simple cubic counterexample with minimum cyclic cut size six forces signed linear equations on smaller matching and possibly two-star closures. The two-table step uses exact real linear arithmetic. For any connected loopless graph with a full five-flow, a bipartite graph of strong components preserves the codimension of the full words after projection.
+
 One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.
 
 For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.
@@ -137448,6 +137450,48 @@ For odd rank-one twists the halving code is Reed–Muller. At four primes the ei
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal GCC 13.3.0 replay. The Gram and projection inequalities use integer checks, including validation of every rounded proposal. The long-cycle table is formal. Realization by a graph and universal positivity remain open.
+
+### COMB-FIVE-FLOW-SIX
+
+[Signed linear equations forced by a cyclic six-edge cut](combinatorics/FIVE_FLOW_SIX.md)
+
+**Exact scope:** Let a connected simple cyclically 6-edge-connected cubic graph have a cyclic six-edge cut, with a nowhere-zero F₅ flow in every trivalent forest closure of either shore but none in the graph. Some matching closure forces a signed sum of two or three marked readings to vanish on all full words. A matching or two-star closure forces a signed relation on two. The readings in each relation are independent on the entire flow space.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Python 3.12.3 replay. Z3 5.5.0 returned unsatisfiable in all four real linear arithmetic cases. Two explicit integer tables escape all signed pair tests on matchings. No separately checked solver proof or graph realization of these tables.
+
+### COMB-FIVE-FLOW-SPAN
+
+[An exact reduction of the span of nowhere-zero five-flows](combinatorics/FIVE_FLOW_SIX.md)
+
+**Exact scope:** For any connected loopless multigraph H and full F₅ word w, the quotient of V(H) by the span of W(H) is isomorphic via Q_w to the cycle space of the bipartite graph J_w of strong components modulo the span of the projected words. Its dimension is at most the cycle rank of J_w, reduced by one if Q_w w is nonzero.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof by two routings and directed cycle decompositions. The Petersen example uses two explicit words. The reduction presupposes one full word.
+
+### COMB-FIVE-FLOW-CLOSURES
+
+[Moment and cut constraints on the smaller six-edge closures](combinatorics/FIVE_FLOW_SIX.md)
+
+**Exact scope:** Each closure with a forced relation L in Theorem 1 has circular flow number five, deficient degree-one moment rank, and edge product divisible by L⁴ modulo fifth powers. Each full word forces two disjoint nonempty cuts of sizes divisible by five and a nonzero functional annihilating the projected words.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written consequence of the span formula, the orientation criterion and the weighted moment identity. The existence of the forced closures in the stated cases relies on the solver.
 
 ### COMB-ODD-ORIENTATION
 
