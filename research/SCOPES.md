@@ -72566,7 +72566,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** In Zheng’s quartic pencil the two reductions at 5 and 7 certify rank one and full SO for every rational t ≡ −3 modulo 35 with denominator prime to 35. Separation uses squared primitive traces. Products and compatible Chow sections remain conditional on Zheng v1.
 
-**Authored scope assessment:** The universal quartic determinant reduces to dominance of a relative Hilbert component. Lower-dimensional auxiliary families do not transfer the volume via mixed classes below 21 target factors. A transverse radial pencil excludes rational rank-21 hypergeometric pullbacks even on its orientation cover. The unrestricted cycle question stays open.
+**Authored scope assessment:** The universal quartic determinant reduces to dominance of a relative Hilbert component. Lower-dimensional auxiliary families do not transfer the volume via mixed classes below 21 target factors. A transverse radial pencil excludes rational rank-21 hypergeometric pullbacks even on its orientation cover. The volume lifts at every finite order from Fermat. The unrestricted vanishing question is equivalent to divergence of minimum section counts on fixed curves, or of minimum affine idempotent degrees. Both remain open.
 
 **Authored scope assessment:** For semistable elliptic curves with full residual image at a good ordinary prime p, the signed new spaces give simultaneous p-primary visibility in a modular quotient for every rank, including coprime odd fundamental twists, using the December finiteness input. At 433 the full cubic ray field kills both residual readings. Varying its action recovers them at fixed division depth.
 
@@ -122437,6 +122437,76 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Uses the specified Jordan conditions only. It leaves larger systems, other constructions and common covers satisfying the genus bound open.
+
+### ARITH-QUARTIC-FINITE-LIFTS
+
+[Finite lifts of the quartic volume with fixed rank](arithmetic/QUARTIC_VOLUME_LIFTS.md)
+
+**Exact scope:** Along the specified 19-direction pencil through Fermat, for one nonzero integer M and every N≥1 a rank-84 bundle exists modulo t^N with central character 84+Mε. Generic algebraicity gives a bundle over an oriented neighbourhood for some M.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Virtual lifts are compatible. The actual bundles at different orders may vary.
+
+### ARITH-QUARTIC-SURFACE-INSTABILITY
+
+[Every coordinate restriction of a pure volume bundle is unstable](arithmetic/QUARTIC_VOLUME_LIFTS.md)
+
+**Exact scope:** For a bundle of character R+Mε, M≠0, on the 21st power of the Fermat quartic, the sum of positive slope-filtration degrees on every coordinate surface is at least four. A fixed degree-two twist on a smooth plane section has at least that many sections. On curves outside the polarization line the indicated section counts either reach 20 or vary through at least three values.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof for the specified central character. These bounds do not increase with infinitesimal order.
+
+### ARITH-QUARTIC-SECTION-CRITERION
+
+[The universal quartic vanishing question on fixed plane curves](arithmetic/QUARTIC_VOLUME_LIFTS.md)
+
+**Exact scope:** The proposed generic vanishing is equivalent to divergence of b_N, the minimum over all rank-84 representatives on the Nth jet of the largest of 21 fixed twisted section counts. Each minimum is finite, nondecreasing and at least four. One curve suffices at cyclically invariant rank 1764.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The lower bound is uniform but constant. No divergence or uniform upper bound is proved.
+
+### ARITH-QUARTIC-IDEMPOTENT-ORDER
+
+[One finite order for each affine idempotent degree](arithmetic/QUARTIC_VOLUME_LIFTS.md)
+
+**Exact scope:** For the specified quartic pencil the least total degree d_N of a detecting size-84 idempotent on the affine product modulo t^N is finite and at most (2N−1)d₁. Proposed generic vanishing is equivalent to d_N tending to infinity and to d_(Q_d+1)>d for every d≥0 with the explicit Q_d of QL4.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** An all-cycle criterion with an unbounded degree parameter. No search up to a finite cutoff decides the universal assertion here.
+
+### ARITH-QUARTIC-DETECTING-POLYNOMIAL
+
+[A rational polynomial for the alternating quartic projection](arithmetic/QUARTIC_VOLUME_LIFTS.md)
+
+**Exact scope:** At the Fermat centre a degree-43 trace polynomial with rational coefficients detects the alternating component of the image bundle of an affine polynomial idempotent. Nonzero detection requires total degree at least three for any matrix size. At each fixed degree QL4 becomes a polynomial feasibility test over the algebraic closure of a rational function field.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The calculation is symbolic. Feasibility in arbitrary degrees remains open.
 
 ### ARITH-K3-HODGE-ORDERS
 

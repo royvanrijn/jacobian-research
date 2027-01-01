@@ -181192,6 +181192,126 @@
           ]
         },
         {
+          "id": "ARITH-QUARTIC-FINITE-LIFTS",
+          "title": "Finite lifts of the quartic volume with fixed rank",
+          "state": "proved",
+          "scope": "Along the specified 19-direction pencil through Fermat, for one nonzero integer M and every N≥1 a rank-84 bundle exists modulo t^N with central character 84+Mε. Generic algebraicity gives a bundle over an oriented neighbourhood for some M.",
+          "canonical_source": "arithmetic/QUARTIC_VOLUME_LIFTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Virtual lifts are compatible. The actual bundles at different orders may vary.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/QUARTIC_VOLUME_LIFTS.md",
+              "sha256": "a4a48adc214e9cc37e03be2170388028df2c10566d6977bc38b2109cdb0a2b50",
+              "locator": "QL1, central graph tensor, formal character and kernel–cokernel construction"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-QUARTIC-SURFACE-INSTABILITY",
+          "title": "Every coordinate restriction of a pure volume bundle is unstable",
+          "state": "proved",
+          "scope": "For a bundle of character R+Mε, M≠0, on the 21st power of the Fermat quartic, the sum of positive slope-filtration degrees on every coordinate surface is at least four. A fixed degree-two twist on a smooth plane section has at least that many sections. On curves outside the polarization line the indicated section counts either reach 20 or vary through at least three values.",
+          "canonical_source": "arithmetic/QUARTIC_VOLUME_LIFTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof for the specified central character. These bounds do not increase with infinitesimal order.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/QUARTIC_VOLUME_LIFTS.md",
+              "sha256": "a4a48adc214e9cc37e03be2170388028df2c10566d6977bc38b2109cdb0a2b50",
+              "locator": "QL2, nonzero contraction, corank variation and stable factors"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-QUARTIC-SECTION-CRITERION",
+          "title": "The universal quartic vanishing question on fixed plane curves",
+          "state": "proved",
+          "scope": "The proposed generic vanishing is equivalent to divergence of b_N, the minimum over all rank-84 representatives on the Nth jet of the largest of 21 fixed twisted section counts. Each minimum is finite, nondecreasing and at least four. One curve suffices at cyclically invariant rank 1764.",
+          "canonical_source": "arithmetic/QUARTIC_VOLUME_LIFTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The lower bound is uniform but constant. No divergence or uniform upper bound is proved.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/QUARTIC_VOLUME_LIFTS.md",
+              "sha256": "a4a48adc214e9cc37e03be2170388028df2c10566d6977bc38b2109cdb0a2b50",
+              "locator": "QL3 and A pencil which detects the generic question"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-QUARTIC-IDEMPOTENT-ORDER",
+          "title": "One finite order for each affine idempotent degree",
+          "state": "proved",
+          "scope": "For the specified quartic pencil the least total degree d_N of a detecting size-84 idempotent on the affine product modulo t^N is finite and at most (2N−1)d₁. Proposed generic vanishing is equivalent to d_N tending to infinity and to d_(Q_d+1)>d for every d≥0 with the explicit Q_d of QL4.",
+          "canonical_source": "arithmetic/QUARTIC_VOLUME_LIFTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "An all-cycle criterion with an unbounded degree parameter. No search up to a finite cutoff decides the universal assertion here.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/QUARTIC_VOLUME_LIFTS.md",
+              "sha256": "a4a48adc214e9cc37e03be2170388028df2c10566d6977bc38b2109cdb0a2b50",
+              "locator": "QL4, Gysin, polynomial lifting and effective verticality"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-QUARTIC-DETECTING-POLYNOMIAL",
+          "title": "A rational polynomial for the alternating quartic projection",
+          "state": "proved",
+          "scope": "At the Fermat centre a degree-43 trace polynomial with rational coefficients detects the alternating component of the image bundle of an affine polynomial idempotent. Nonzero detection requires total degree at least three for any matrix size. At each fixed degree QL4 becomes a polynomial feasibility test over the algebraic closure of a rational function field.",
+          "canonical_source": "arithmetic/QUARTIC_VOLUME_LIFTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The calculation is symbolic. Feasibility in arbitrary degrees remains open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/QUARTIC_VOLUME_LIFTS.md",
+              "sha256": "a4a48adc214e9cc37e03be2170388028df2c10566d6977bc38b2109cdb0a2b50",
+              "locator": "QL5, simplex periods and What would decide vanishing"
+            }
+          ]
+        },
+        {
           "id": "ARITH-K3-HODGE-ORDERS",
           "title": "Polynomial discriminant bounds for integral K3 Hodge endomorphism orders",
           "state": "proved",
@@ -199465,7 +199585,7 @@
         "For surfaces with extra endomorphisms, adelic index uses intersection with the connected integral group. The real multiplication result includes both primes at a split rational prime and the full residue field at an inert prime.",
         "Over Q the large-prime threefold theorem includes one additive prime below 127. Toric ranks one and two exclude the tensor unless the first Smith entry vanishes modulo p. The modular witness depends on the threefold. One unrestricted additive prime and general bounded-degree fields remain open.",
         "In Zheng’s quartic pencil the two reductions at 5 and 7 certify rank one and full SO for every rational t ≡ −3 modulo 35 with denominator prime to 35. Separation uses squared primitive traces. Products and compatible Chow sections remain conditional on Zheng v1.",
-        "The universal quartic determinant reduces to dominance of a relative Hilbert component. Lower-dimensional auxiliary families do not transfer the volume via mixed classes below 21 target factors. A transverse radial pencil excludes rational rank-21 hypergeometric pullbacks even on its orientation cover. The unrestricted cycle question stays open.",
+        "The universal quartic determinant reduces to dominance of a relative Hilbert component. Lower-dimensional auxiliary families do not transfer the volume via mixed classes below 21 target factors. A transverse radial pencil excludes rational rank-21 hypergeometric pullbacks even on its orientation cover. The volume lifts at every finite order from Fermat. The unrestricted vanishing question is equivalent to divergence of minimum section counts on fixed curves, or of minimum affine idempotent degrees. Both remain open.",
         "For semistable elliptic curves with full residual image at a good ordinary prime p, the signed new spaces give simultaneous p-primary visibility in a modular quotient for every rank, including coprime odd fundamental twists, using the December finiteness input. At 433 the full cubic ray field kills both residual readings. Varying its action recovers them at fixed division depth.",
         "At every good supersingular prime, including two, the residual image is full and a single finite-flat equation works for all finite-length coefficient modules. At two use biconnected uniqueness and parity at an auxiliary odd prime. At p≥5 dividing the odd twist discriminant d, anti-invariant flat cohomology gives the same single equation for both ordinary and supersingular reduction of E. With the stated finiteness inputs one modular quotient combines any finite set of full-image primes of good reduction for E, requiring p≥5 whenever p|d. Choosing U_q=χ_d(q) before twisting includes the cyclotomic quadratic d=(−1)^((p−1)/2)p. Use r+n_p auxiliary primes per nonzero group.",
         "The K3 Hodge order bounds cover all ranks. In rank one a cubic or septic action detects extra multiplication. Combining the compact loci with Picard divisors gives a polynomial count of bounded-degree exceptional parameters on curves of very general full primitive SO, including the Zheng quartic. It gives no height cutoff.",
@@ -566263,11 +566383,142 @@
             "path": "arithmetic/QUARTIC_DETERMINANT.md",
             "sha256": "5663669dfcb3023291508ca44634de416a208474e86a3758edc3fc7ec74e541b",
             "locator": "QD6 and A deformation test through the pencil"
+          },
+          {
+            "path": "arithmetic/QUARTIC_VOLUME_LIFTS.md",
+            "sha256": "a4a48adc214e9cc37e03be2170388028df2c10566d6977bc38b2109cdb0a2b50",
+            "locator": "QL3–QL5 and What would decide vanishing"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "active_goal",
-        "next_action": "Test the images through X(−3) on a very general line, allowing ramified base change and all flat limits. A direct transfer by a rank-21 hypergeometric pullback must also confront the nine A₂ fibres on the radial test pencil."
+        "next_action": "Prove divergence of the minimum b_N in QL3, or show the polynomial ideals in QL4–QL5 are unit ideals for all d≥3. A bounded sequence of representatives or one detecting solution beyond Q_d refutes the proposed vanishing. Finite-order existence and the constant lower bounds alone do not decide it."
+      },
+      {
+        "id": "EXT-QUARTIC-FORMAL-CHARACTER",
+        "title": "Formal lifts of filtered Chern characters",
+        "scope": "Bloch, Esnault and Kerz, Theorem 1.2. For a smooth projective scheme over k[[t]] in characteristic zero with all even generic Chow–Künneth projectors, a central rational virtual character remaining in the horizontal Hodge filtration comes from the rationalization of the inverse limit of integral K₀ groups.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/QUARTIC_VOLUME_LIFTS.md",
+            "sha256": "a4a48adc214e9cc37e03be2170388028df2c10566d6977bc38b2109cdb0a2b50",
+            "locator": "QL1, generic projectors and the single denominator"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-QUARTIC-CHERN-ISOMORPHISM",
+        "title": "Rational Chern character on the smooth oriented total space",
+        "scope": "Stacks 0FEY, finite dimensional smooth quasi-projective varieties over C. The Chern character capped with the fundamental class identifies rational vector bundle K₀ and rational Chow groups.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/QUARTIC_VOLUME_LIFTS.md",
+            "sha256": "a4a48adc214e9cc37e03be2170388028df2c10566d6977bc38b2109cdb0a2b50",
+            "locator": "QL1, preimages on the centre and the smooth total space"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-QUARTIC-CURVE-PUSHFORWARD",
+        "title": "Grothendieck–Riemann–Roch on the curve product",
+        "scope": "Stacks 02UO, proper smooth projection T × B → B, applied after a large twist with locally free direct images. The relative Todd class and character compute the alternating character of direct images.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/QUARTIC_VOLUME_LIFTS.md",
+            "sha256": "a4a48adc214e9cc37e03be2170388028df2c10566d6977bc38b2109cdb0a2b50",
+            "locator": "QL2, two-term complex and contraction"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-QUARTIC-SLOPE-BOUNDEDNESS",
+        "title": "Bounded sheaves with controlled maximal slope",
+        "scope": "Langer, Theorem 4.2 for pure sheaves of fixed Hilbert polynomial and bounded maximal slope on a fixed projective variety over C with an ample line bundle.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/QUARTIC_VOLUME_LIFTS.md",
+            "sha256": "a4a48adc214e9cc37e03be2170388028df2c10566d6977bc38b2109cdb0a2b50",
+            "locator": "QL3, passage from a slope bound to a common twist"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-QUARTIC-RELATIVE-QUOT",
+        "title": "Quot scheme over the quartic pencil",
+        "scope": "Nitsure, Theorem 5.2, over the noetherian line open with relative Segre embedding and a sum of twists of the structure sheaf as source. Fixed-polynomial quotients have a projective parameter scheme.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/QUARTIC_VOLUME_LIFTS.md",
+            "sha256": "a4a48adc214e9cc37e03be2170388028df2c10566d6977bc38b2109cdb0a2b50",
+            "locator": "QL3, one finite type scheme for arbitrary jet orders"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-QUARTIC-NOETHER-EXPONENT",
+        "title": "Noether exponent in affine space",
+        "scope": "Jelonek, Theorem 1.3. For an ideal generated by equations of degrees at most D in p variables over C with D≥1, the D^p power of its radical lies in the ideal.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/QUARTIC_VOLUME_LIFTS.md",
+            "sha256": "a4a48adc214e9cc37e03be2170388028df2c10566d6977bc38b2109cdb0a2b50",
+            "locator": "QL4, the vertical components through the central matrix"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-QUARTIC-CURVATURE",
+        "title": "Chern character from curvature",
+        "scope": "Dai, Lectures on Dirac Operators and Index Theory §3.2, (2.10). The trace of the exponential of normalized curvature represents the Chern character of a smooth complex vector bundle.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/QUARTIC_VOLUME_LIFTS.md",
+            "sha256": "a4a48adc214e9cc37e03be2170388028df2c10566d6977bc38b2109cdb0a2b50",
+            "locator": "QL5, projected connection on the image of an idempotent"
+          }
+        ],
+        "evidence_type": "external_theorem"
       },
       {
         "id": "EXT-HODGE-LATTICE-UNIQUENESS",
@@ -885098,6 +885349,85 @@
         }
       },
       {
+        "id": "RULE-ARITH-QUARTIC-FINITE-LIFTS",
+        "premises": [
+          "ARITH-QUARTIC-ORIENTATION-TEST",
+          "EXT-QUARTIC-FORMAL-CHARACTER",
+          "EXT-QUARTIC-CHERN-ISOMORPHISM"
+        ],
+        "conclusion": "ARITH-QUARTIC-FINITE-LIFTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUARTIC_VOLUME_LIFTS.md",
+          "sha256": "a4a48adc214e9cc37e03be2170388028df2c10566d6977bc38b2109cdb0a2b50",
+          "locator": "QL1, central graph tensor, formal character and kernel–cokernel construction"
+        }
+      },
+      {
+        "id": "RULE-ARITH-QUARTIC-SURFACE-INSTABILITY",
+        "premises": [
+          "EXT-QUARTIC-CURVE-PUSHFORWARD"
+        ],
+        "conclusion": "ARITH-QUARTIC-SURFACE-INSTABILITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUARTIC_VOLUME_LIFTS.md",
+          "sha256": "a4a48adc214e9cc37e03be2170388028df2c10566d6977bc38b2109cdb0a2b50",
+          "locator": "QL2, nonzero contraction, corank variation and stable factors"
+        }
+      },
+      {
+        "id": "RULE-ARITH-QUARTIC-SECTION-CRITERION",
+        "premises": [
+          "ARITH-QUARTIC-FINITE-LIFTS",
+          "ARITH-QUARTIC-SURFACE-INSTABILITY",
+          "ARITH-QUARTIC-ORIENTATION-TEST",
+          "EXT-QUARTIC-SLOPE-BOUNDEDNESS",
+          "EXT-QUARTIC-RELATIVE-QUOT"
+        ],
+        "conclusion": "ARITH-QUARTIC-SECTION-CRITERION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUARTIC_VOLUME_LIFTS.md",
+          "sha256": "a4a48adc214e9cc37e03be2170388028df2c10566d6977bc38b2109cdb0a2b50",
+          "locator": "QL3 and A pencil which detects the generic question"
+        }
+      },
+      {
+        "id": "RULE-ARITH-QUARTIC-IDEMPOTENT-ORDER",
+        "premises": [
+          "ARITH-QUARTIC-ORIENTATION-TEST",
+          "ARITH-QUARTIC-FINITE-LIFTS",
+          "EXT-QUARTIC-NOETHER-EXPONENT"
+        ],
+        "conclusion": "ARITH-QUARTIC-IDEMPOTENT-ORDER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUARTIC_VOLUME_LIFTS.md",
+          "sha256": "a4a48adc214e9cc37e03be2170388028df2c10566d6977bc38b2109cdb0a2b50",
+          "locator": "QL4, Gysin, polynomial lifting and effective verticality"
+        }
+      },
+      {
+        "id": "RULE-ARITH-QUARTIC-DETECTING-POLYNOMIAL",
+        "premises": [
+          "ARITH-QUARTIC-IDEMPOTENT-ORDER",
+          "EXT-QUARTIC-CURVATURE"
+        ],
+        "conclusion": "ARITH-QUARTIC-DETECTING-POLYNOMIAL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUARTIC_VOLUME_LIFTS.md",
+          "sha256": "a4a48adc214e9cc37e03be2170388028df2c10566d6977bc38b2109cdb0a2b50",
+          "locator": "QL5, simplex periods and What would decide vanishing"
+        }
+      },
+      {
         "id": "RULE-ARITH-K3-HODGE-ORDERS",
         "premises": [
           "ARITH-K3-FIXED-LEVEL-LIFT",
@@ -1052511,7 +1052841,7 @@
           ],
           "resource_type": "reference_work",
           "verification": "source_read",
-          "verification_basis": "Read Proposition 42.57.1 and its proof on the support filtration, Lemma 42.58.1 for X=Y and the agreement of products in Lemma 42.62.7. Applied to the smooth projective product over Q(m).",
+          "verification_basis": "Read Proposition 42.57.1 and its proof on the support filtration, Lemma 42.58.1 for X=Y and the agreement of products in Lemma 42.62.7. Applied to the smooth projective product over Q(m). QL1 uses 0FEY for rational preimages on the smooth centre and oriented total space.",
           "uses": [
             {
               "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
@@ -1052529,6 +1052859,15 @@
               "nodes": [
                 "EXT-ZHENG-CHERN-FILTRATION",
                 "ARITH-QUARTIC-ORIENTATION-TEST"
+              ]
+            },
+            {
+              "path": "arithmetic/QUARTIC_VOLUME_LIFTS.md",
+              "locator": "QL1 uses 0FEY for rational preimages on the smooth centre and oriented total space.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-QUARTIC-CHERN-ISOMORPHISM",
+                "ARITH-QUARTIC-FINITE-LIFTS"
               ]
             }
           ]
@@ -1052590,7 +1052929,7 @@
           ],
           "resource_type": "paper",
           "verification": "source_read",
-          "verification_basis": "QD1 uses Theorem 5.3 over the noetherian quartic base with the Segre embedding and trivial rank-one source. Checked the reduction from 5.2 and projectivity argument.",
+          "verification_basis": "QD1 uses Theorem 5.3 over the noetherian quartic base with the Segre embedding and trivial rank-one source. Checked the reduction from 5.2 and projectivity argument. QL3 uses Theorem 5.2 with a twisted free source over the noetherian pencil open.",
           "uses": [
             {
               "path": "arithmetic/QUARTIC_DETERMINANT.md",
@@ -1052599,6 +1052938,15 @@
               "nodes": [
                 "EXT-QUARTIC-RELATIVE-HILBERT",
                 "ARITH-QUARTIC-ORIENTATION-TEST"
+              ]
+            },
+            {
+              "path": "arithmetic/QUARTIC_VOLUME_LIFTS.md",
+              "locator": "QL3 uses Theorem 5.2 with a twisted free source over the noetherian pencil open.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-QUARTIC-RELATIVE-QUOT",
+                "ARITH-QUARTIC-SECTION-CRITERION"
               ]
             }
           ]
@@ -1052663,6 +1053011,202 @@
               "nodes": [
                 "ARITH-QUARTIC-ORIENTATION-TEST",
                 "ARITH-QUARTIC-VOLUME-SUPPORT"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-QUARTIC-FORMAL",
+          "title": "Deformation of algebraic cycle classes in characteristic zero",
+          "citation": "S. Bloch, H. Esnault and M. Kerz, Algebraic Geometry 1 (2014), 290–310.",
+          "urls": [
+            "https://content.algebraicgeometry.nl/2014-3/2014-3-015.pdf#page=2"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "QL1 uses Theorem 1.2. Checked the generic Chow–Künneth hypothesis, Hodge filtration and the tensor product outside the inverse limit.",
+          "uses": [
+            {
+              "path": "arithmetic/QUARTIC_VOLUME_LIFTS.md",
+              "locator": "QL1 uses Theorem 1.2. Checked the generic Chow–Künneth hypothesis, Hodge filtration and the tensor product outside the inverse limit.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-QUARTIC-FORMAL-CHARACTER",
+                "ARITH-QUARTIC-FINITE-LIFTS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-QUARTIC-CURVE-GRR",
+          "title": "Grothendieck–Riemann–Roch",
+          "citation": "The Stacks Project, Tag 02UO.",
+          "urls": [
+            "https://stacks.math.columbia.edu/tag/02UO"
+          ],
+          "resource_type": "reference_work",
+          "verification": "source_read",
+          "verification_basis": "QL2 applies the smooth proper formula with locally free higher images to the large twist, then subtracts the divisor term.",
+          "uses": [
+            {
+              "path": "arithmetic/QUARTIC_VOLUME_LIFTS.md",
+              "locator": "QL2 applies the smooth proper formula with locally free higher images to the large twist, then subtracts the divisor term.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-QUARTIC-CURVE-PUSHFORWARD",
+                "ARITH-QUARTIC-SURFACE-INSTABILITY"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-QUARTIC-LANGER",
+          "title": "Semistable sheaves in positive characteristic",
+          "citation": "A. Langer, Annals of Mathematics 159 (2004), 251–276.",
+          "urls": [
+            "https://annals.math.princeton.edu/wp-content/uploads/annals-v159-n1-p04.pdf#page=19"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "QL3 uses Theorem 4.2 for a fixed complex projective variety. The theorem covers algebraically closed fields, fixed polynomial and bounded maximal slope.",
+          "uses": [
+            {
+              "path": "arithmetic/QUARTIC_VOLUME_LIFTS.md",
+              "locator": "QL3 uses Theorem 4.2 for a fixed complex projective variety. The theorem covers algebraically closed fields, fixed polynomial and bounded maximal slope.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-QUARTIC-SLOPE-BOUNDEDNESS",
+                "ARITH-QUARTIC-SECTION-CRITERION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-QUARTIC-JELONEK",
+          "title": "On the effective Nullstellensatz",
+          "citation": "Z. Jelonek, Inventiones Mathematicae 162 (2005), 1–17.",
+          "urls": [
+            "https://www.researchgate.net/publication/227251322_On_the_effective_Nullstellensatz"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "QL4 uses Theorem 1.3 with ambient degree one. Checked all cases in the definition of the exponent on p. 2.",
+          "uses": [
+            {
+              "path": "arithmetic/QUARTIC_VOLUME_LIFTS.md",
+              "locator": "QL4 uses Theorem 1.3 with ambient degree one. Checked all cases in the definition of the exponent on p. 2.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-QUARTIC-NOETHER-EXPONENT",
+                "ARITH-QUARTIC-IDEMPOTENT-ORDER"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-QUARTIC-DAI",
+          "title": "Lectures on Dirac Operators and Index Theory",
+          "citation": "X. Dai, 7 January 2015.",
+          "urls": [
+            "https://web.math.ucsb.edu/~dai/book.pdf#page=43"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "QL5 uses §3.2, (2.10) for the trace curvature formula, with the projected connection computed in the proof.",
+          "uses": [
+            {
+              "path": "arithmetic/QUARTIC_VOLUME_LIFTS.md",
+              "locator": "QL5 uses §3.2, (2.10) for the trace curvature formula, with the projected connection computed in the proof.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-QUARTIC-CURVATURE",
+                "ARITH-QUARTIC-DETECTING-POLYNOMIAL"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-QUARTIC-PHAM",
+          "title": "Computing periods of hypersurfaces",
+          "citation": "E. C. Sertöz, arXiv:1803.08068.",
+          "urls": [
+            "https://arxiv.org/pdf/1803.08068#page=17"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "QL5 compares §§4.1 and 4.3 on Pham cycles. The affine integral and rational normalization are derived directly.",
+          "uses": [
+            {
+              "path": "arithmetic/QUARTIC_VOLUME_LIFTS.md",
+              "locator": "QL5 compares §§4.1 and 4.3 on Pham cycles. The affine integral and rational normalization are derived directly.",
+              "role": "context",
+              "nodes": [
+                "ARITH-QUARTIC-DETECTING-POLYNOMIAL"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-QUARTIC-FIXED-TRAITS",
+          "title": "Finite flat Kuga–Satake correspondences of fixed presentation rank on infinitesimal K3 deformations",
+          "citation": "cm_symmetry_scout, rStation 159 v1.",
+          "urls": [
+            "https://rstation.ai/problems/hodge_conjecture/papers/159"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "QL1 and QL3 compare §1, fixed presentation rank and twist boundedness for mixed classes over a trait.",
+          "uses": [
+            {
+              "path": "arithmetic/QUARTIC_VOLUME_LIFTS.md",
+              "locator": "QL1 and QL3 compare §1, fixed presentation rank and twist boundedness for mixed classes over a trait.",
+              "role": "context",
+              "nodes": [
+                "ARITH-QUARTIC-FINITE-LIFTS",
+                "ARITH-QUARTIC-SECTION-CRITERION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-QUARTIC-BRANCH-JETS",
+          "title": "First-order recognition of Kuga–Satake correspondences from finite covers of degree-two K3 surfaces",
+          "citation": "cm_symmetry_scout, rStation 160 v1.",
+          "urls": [
+            "https://rstation.ai/problems/hodge_conjecture/papers/160"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "QL4 compares §1, a finite jet test in a bounded branch model for a different tensor.",
+          "uses": [
+            {
+              "path": "arithmetic/QUARTIC_VOLUME_LIFTS.md",
+              "locator": "QL4 compares §1, a finite jet test in a bounded branch model for a different tensor.",
+              "role": "context",
+              "nodes": [
+                "ARITH-QUARTIC-IDEMPOTENT-ORDER"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-QUARTIC-DET-JETS",
+          "title": "An exact infinitesimal deformation locus for a determinant on a K3 power",
+          "citation": "cm_symmetry_scout, rStation 186 v1.",
+          "urls": [
+            "https://rstation.ai/problems/hodge_conjecture/papers/186"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "QL1 and QL3 compare §§3–4 and 7 for a rank-twelve determinant. The kernel and cokernel construction of §4 is adapted and proved here.",
+          "uses": [
+            {
+              "path": "arithmetic/QUARTIC_VOLUME_LIFTS.md",
+              "locator": "QL1 and QL3 compare §§3–4 and 7 for a rank-twelve determinant. The kernel and cokernel construction of §4 is adapted and proved here.",
+              "role": "context",
+              "nodes": [
+                "ARITH-QUARTIC-FINITE-LIFTS",
+                "ARITH-QUARTIC-SECTION-CRITERION"
               ]
             }
           ]
@@ -1437724,6 +1438268,84 @@
               "title": "Open question QD6.",
               "nodes": [
                 "GAP-ARITH-QUARTIC-VOLUME"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/QUARTIC_VOLUME_LIFTS.md",
+          "sha256": "a4a48adc214e9cc37e03be2170388028df2c10566d6977bc38b2109cdb0a2b50",
+          "role": "proof",
+          "claims": [
+            "ARITH-QUARTIC-FINITE-LIFTS",
+            "ARITH-QUARTIC-SURFACE-INSTABILITY",
+            "ARITH-QUARTIC-SECTION-CRITERION",
+            "ARITH-QUARTIC-IDEMPOTENT-ORDER",
+            "ARITH-QUARTIC-DETECTING-POLYNOMIAL"
+          ],
+          "dependencies": [
+            "ARITH-QUARTIC-ORIENTATION-TEST",
+            "EXT-QUARTIC-FORMAL-CHARACTER",
+            "EXT-QUARTIC-CHERN-ISOMORPHISM",
+            "EXT-QUARTIC-CURVE-PUSHFORWARD",
+            "EXT-QUARTIC-SLOPE-BOUNDEDNESS",
+            "EXT-QUARTIC-RELATIVE-QUOT",
+            "EXT-QUARTIC-NOETHER-EXPONENT",
+            "EXT-QUARTIC-CURVATURE"
+          ],
+          "gaps": [
+            "GAP-ARITH-QUARTIC-VOLUME"
+          ],
+          "explanation": "All-order existence and two criteria for generic vanishing. The numerical minima have fixed lower bounds. Their divergence is open.",
+          "statements": [
+            {
+              "locator": "Proposition QL1 (fixed rank at every order).",
+              "kind": "proposition",
+              "line": 80,
+              "title": "Proposition QL1 (fixed rank at every order).",
+              "nodes": [
+                "ARITH-QUARTIC-FINITE-LIFTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition QL2 (instability on every coordinate surface).",
+              "kind": "proposition",
+              "line": 139,
+              "title": "Proposition QL2 (instability on every coordinate surface).",
+              "nodes": [
+                "ARITH-QUARTIC-SURFACE-INSTABILITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem QL3 (section criterion).",
+              "kind": "theorem",
+              "line": 262,
+              "title": "Theorem QL3 (section criterion).",
+              "nodes": [
+                "ARITH-QUARTIC-SECTION-CRITERION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem QL4 (one order for each degree).",
+              "kind": "theorem",
+              "line": 377,
+              "title": "Theorem QL4 (one order for each degree).",
+              "nodes": [
+                "ARITH-QUARTIC-IDEMPOTENT-ORDER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition QL5 (explicit central test).",
+              "kind": "proposition",
+              "line": 448,
+              "title": "Proposition QL5 (explicit central test).",
+              "nodes": [
+                "ARITH-QUARTIC-DETECTING-POLYNOMIAL"
               ],
               "mapping_kind": "exact-statement"
             }

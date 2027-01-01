@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 25132 claim/source nodes, 19777 implication rules and 157 documented equivalence components. conditional: 311; falsified: 55; open: 1048; proved: 23718.
+The graph contains 25144 claim/source nodes, 19782 implication rules and 157 documented equivalence components. conditional: 311; falsified: 55; open: 1048; proved: 23730.
 
 The complete endpoint inventory contains 1262 records. Curated topic obligation lists omit 161 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -9829,7 +9829,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** In Zheng’s quartic pencil the two reductions at 5 and 7 certify rank one and full SO for every rational t ≡ −3 modulo 35 with denominator prime to 35. Separation uses squared primitive traces. Products and compatible Chow sections remain conditional on Zheng v1.
 
-**Authored scope assessment:** The universal quartic determinant reduces to dominance of a relative Hilbert component. Lower-dimensional auxiliary families do not transfer the volume via mixed classes below 21 target factors. A transverse radial pencil excludes rational rank-21 hypergeometric pullbacks even on its orientation cover. The unrestricted cycle question stays open.
+**Authored scope assessment:** The universal quartic determinant reduces to dominance of a relative Hilbert component. Lower-dimensional auxiliary families do not transfer the volume via mixed classes below 21 target factors. A transverse radial pencil excludes rational rank-21 hypergeometric pullbacks even on its orientation cover. The volume lifts at every finite order from Fermat. The unrestricted vanishing question is equivalent to divergence of minimum section counts on fixed curves, or of minimum affine idempotent degrees. Both remain open.
 
 **Authored scope assessment:** For semistable elliptic curves with full residual image at a good ordinary prime p, the signed new spaces give simultaneous p-primary visibility in a modular quotient for every rank, including coprime odd fundamental twists, using the December finiteness input. At 433 the full cubic ray field kills both residual readings. Varying its action recovers them at fixed division depth.
 
@@ -13607,6 +13607,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-QUARTIC-VOLUME-SUPPORT](arithmetic/QUARTIC_DETERMINANT.md) | proved | partial | none in declared routes |
 | [ARITH-QUARTIC-TRANSVERSE-PERIODS](arithmetic/QUARTIC_DETERMINANT.md) | proved | partial | none in declared routes |
 | [ARITH-QUARTIC-RADIAL-MONODROMY](arithmetic/QUARTIC_DETERMINANT.md) | proved | partial | none in declared routes |
+| [ARITH-QUARTIC-FINITE-LIFTS](arithmetic/QUARTIC_VOLUME_LIFTS.md) | proved | partial | none in declared routes |
+| [ARITH-QUARTIC-SURFACE-INSTABILITY](arithmetic/QUARTIC_VOLUME_LIFTS.md) | proved | partial | none in declared routes |
+| [ARITH-QUARTIC-SECTION-CRITERION](arithmetic/QUARTIC_VOLUME_LIFTS.md) | proved | partial | none in declared routes |
+| [ARITH-QUARTIC-IDEMPOTENT-ORDER](arithmetic/QUARTIC_VOLUME_LIFTS.md) | proved | partial | none in declared routes |
+| [ARITH-QUARTIC-DETECTING-POLYNOMIAL](arithmetic/QUARTIC_VOLUME_LIFTS.md) | proved | partial | none in declared routes |
 | [ARITH-K3-HODGE-ORDERS](arithmetic/K3_HODGE_LOCI.md) | proved | partial | none in declared routes |
 | [ARITH-K3-RM-TENSOR-LIST](arithmetic/K3_HODGE_LOCI.md) | proved | partial | none in declared routes |
 | [ARITH-K3-HODGE-LOCUS-DEGREE](arithmetic/K3_HODGE_LOCI.md) | proved | partial | none in declared routes |
@@ -15280,7 +15285,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (9601 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (9613 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
