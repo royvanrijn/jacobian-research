@@ -134336,7 +134336,7 @@ For Gray images over ℤ/4ℤ the number of odd generator entries in a column de
 
 Allowing fixed primes in both residue classes gives four factors per index for Nordstrom–Robinson concatenation and for full-span quadratic codes at all rates below 1−H₂(δ). The shared pivot keeps its pool and affine restriction. Four is optimal for nonaffine codes in this square-minor model.
 
-Extra columns realize the full-span codes by four-prime twists with exact two-primary groups. A path construction keeps the leading pool and affine costs below half the Gilbert–Varshamov rate. The extra pairing event has iterated density 2^(−Z) given the matrix, with Z zero positions.
+Reusing columns as rows gives uniform exact two-primary groups at every rate below 1−H₂(δ) with at most 2√n+O(1) primes and four factors per data twist. This uses edges among moving primes and 2(n−k)+O(√n) affine equations. Pairings on auxiliary twists at ones change the conditional mass from 2^(−Z) to 2^(−n) in the pivot-ordered iterated limit.
 
 At length 22 three inequivalent codes of size 64 and distance ten match the unrestricted lower record and exceed the linear distance bound of nine. In the original prime classes with five factors allowed, the ranks 9, 10 and 11 examples require 7, 11 and 13 five-factor readings respectively.
 
@@ -136204,9 +136204,9 @@ The rank-four weights give a strict comparison at every positively charged verte
 
 ### COMB-FOUR-HEIGHTS
 
-[Exact two-primary groups on full-span families with four prime factors](combinatorics/FIVE_FACTOR_CODES.md)
+[Uniform full-span codes from exact two-primary groups at the Gilbert–Varshamov rate](combinatorics/FIVE_FACTOR_CODES.md)
 
-**Exact scope:** For the full-span codes throughout 0<R<1−H₂(δ), extra moving columns give distinct four-prime indices with rank zero and complete two-primary Tate–Shafarevich group trivial at ones and (ℤ/2)² at zeros. For R<(1−H₂(δ))/2 a path construction retains a pool of 2√n+O(1) and affine codimension n−k+O(√n). At fixed admitted matrix the required pairing event has iterated relative density 2^(−Z) for Z zero positions.
+**Exact scope:** Fix 0<δ<1/2, 0<R<1−H₂(δ) and λ>√(4−2R), including λ=2. For all large n, systematic full-span codes of size 2^⌊Rn⌋ and distance at least ⌈δn⌉ have uniform readings by distinct four-prime rank-zero twists of one curve, with complete two-primary Tate–Shafarevich group trivial at ones and (ℤ/2)² at zeros. Reusing columns as rows in later blocks costs at most λ√n+O(1) primes and 2(n−k)+O(√n) affine graph equations. At each admitted graph the balanced pairing event has iterated density 2^(−n). In one fixed-row rectangle the extra-column and lower-rate path constructions can also be balanced.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -136214,7 +136214,7 @@ The rank-four weights give a strict comparison at every positively charged verte
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** The order of prime limits may depend on the boundary bits. Conditioning on the pairings can bias the message law. No common-bound assertion for these pairings or determination of odd-primary groups is made.
+**Verification limits:** The bounds follow pivot entries within pairs. Some moving edges carry data. No common cutoff, single fixed-row rectangle with both leading costs at full rate, odd-primary conclusion or coding optimum is claimed. Internal SageMath and GP checks cover the six-position example only. The proof uses the internal graph and row-pairing results.
 
 ### COMB-POLAR-NINE
 

@@ -15357,7 +15357,7 @@ For Gray images over ℤ/4ℤ the number of odd generator entries in a column de
 
 Allowing fixed primes in both residue classes gives four factors per index for Nordstrom–Robinson concatenation and for full-span quadratic codes at all rates below 1−H₂(δ). The shared pivot keeps its pool and affine restriction. Four is optimal for nonaffine codes in this square-minor model.
 
-Extra columns realize the full-span codes by four-prime twists with exact two-primary groups. A path construction keeps the leading pool and affine costs below half the Gilbert–Varshamov rate. The extra pairing event has iterated density 2^(−Z) given the matrix, with Z zero positions.
+Reusing columns as rows gives uniform exact two-primary groups at every rate below 1−H₂(δ) with at most 2√n+O(1) primes and four factors per data twist. This uses edges among moving primes and 2(n−k)+O(√n) affine equations. Pairings on auxiliary twists at ones change the conditional mass from 2^(−Z) to 2^(−n) in the pivot-ordered iterated limit.
 
 At length 22 three inequivalent codes of size 64 and distance ten match the unrestricted lower record and exceed the linear distance bound of nine. In the original prime classes with five factors allowed, the ranks 9, 10 and 11 examples require 7, 11 and 13 five-factor readings respectively.
 
@@ -16205,7 +16205,7 @@ flowchart LR
   r84{"AND<br/>RULE-COMB-FLOWER-TWO<br/>+1 pinned source<br/>proved"}
   class r84 proved
   r84 --> n11
-  r85{"AND<br/>RULE-COMB-FOUR-HEIGHTS<br/>+4 omitted proof premises<br/>proved"}
+  r85{"AND<br/>RULE-COMB-FOUR-HEIGHTS<br/>+1 pinned source<br/>+4 omitted proof premises<br/>proved"}
   class r85 proved
   n45 --> r85
   n33 --> r85

@@ -3,7 +3,10 @@
 Four prime factors per Fourier coefficient suffice for positive rate and
 positive relative distance. Concatenation gives a first example. A direct
 construction with quadratic coordinates reaches the binary Gilbert–Varshamov
-rate and has full affine span. At length 22 a search gives three inequivalent
+rate and has full affine span. By reusing columns as rows in later
+blocks, [the same rate and leading pool bound](#uniform-exact-groups-at-the-full-rate)
+hold for uniform readings from exact two-primary Tate–Shafarevich
+groups of rank-zero twists. At length 22 a search gives three inequivalent
 codes of size 64 and distance ten. They beat the linear distance bound and
 match the unrestricted size record. We give exact costs for those codes
 and an obstruction to improving the next length.
@@ -414,6 +417,258 @@ as an old vertex on the next step, which does not change any preceding
 twist. The iterated assertion follows using the reverse order of
 bounds as before. The traversal depends only on the designated
 message switches. It requires no additional output test.
+
+### Uniform exact groups at the full rate
+
+There are two separate savings. A pair of new columns can serve as
+two rows in every later block. This lets us spend two edges per
+parity position while using at most \(2\sqrt n+O(1)\) primes. To
+balance the selection, give each position a second twist with an
+always singular matrix. Test its pairing only when the data matrix
+is nonsingular. A constant number of new primes supplies all these
+auxiliary twists.
+
+**Theorem (Uniform exact groups).** Fix \(0<\delta<1/2\),
+\(0<R<1-H_2(\delta)\) and \(\lambda>\sqrt{4-2R}\), in particular
+\(\lambda=2\). For all sufficiently large \(n\), put \(k=\lfloor Rn\rfloor\).
+There are systematic binary codes of size \(2^k\), full affine span
+and minimum distance at least \(\lceil\delta n\rceil\) with the
+following realization.
+
+* Use at most \(\lambda\sqrt n+O(1)\) distinct primes per tuple,
+  including all the auxiliaries. The \(n\) labelled data indices
+  \(m_i\) are distinct products of four primes. On the selected tuples
+  every \(E^{(-m_i)}\) has rank zero and
+  \[
+                 X(-m_i)\simeq
+                 \begin{cases}
+                    (\mathbb Z/2)^2 & b_i=0,\\
+                    0 & b_i=1 .
+                 \end{cases}
+  \]
+* Impose an affine restriction of codimension \(e=2(n-k)+O(\sqrt n)\)
+  on the graph edges with at least one moving endpoint. At every
+  complete admitted graph the additional pairing event has relative
+  density \(2^{-n}\). In the single iterated counting rule below, the
+  selected tuples have relative density \(2^{-e-n}\), and each word
+  has conditional probability \(2^{-k}\).
+
+The pool bound is for **successive blocks of minors**. Some edges
+between moving primes carry information. The construction does not
+give the same result in one rectangle with all row primes fixed,
+or retain the direct construction's \(n-k+O(\sqrt n)\) affine cost.
+All limits fix \(n\). There is no common-cutoff or height estimate.
+The rate and distance count just the \(n\) data twists. Their group
+isomorphism types alone preserve all Hamming distances, so they
+correct up to \(\lfloor(\lceil\delta n\rceil-1)/2\rfloor\) errors.
+The auxiliary twists are selection tests and need not be transmitted.
+
+**Proof.** Choose a fixed integer \(h\ge2\) with
+\(\lambda^2(1-1/h)/2>2-R\). Put \(a=\lceil\lambda\sqrt n/h\rceil\).
+Use \(h\) disjoint blocks \(V_1,\ldots,V_h\) of \(a\) primes each in
+\(\mathcal P_3\). Fix \(W=V_1\) and pivots \(p_j\in\mathcal P_1\)
+for \(2\le j\le h\), all mutually nonadjacent by Theorem 2.1 of
+the coefficient paper. In block \(j\) use \(p_j\) and any one row
+\(v\in V_1\cup\cdots\cup V_{j-1}\), imposing \(A_{p_jv}=0\).
+No two of the data rows need occur together in a minor. The free
+edges from the earlier blocks to \(V_j\) give \((j-1)a\) slots per
+column. In total there are
+\[
+             \binom h2 a^2 \ \ge\ (2-R+\eta)n
+\]
+slots for some fixed \(\eta>0\). Each edge is budgeted just once,
+at its later endpoint.
+
+Take single columns in block order until their capacity reaches
+\(k\), overshooting by less than \(ha\). Pair off the remaining
+columns within each block, losing at most \(h\) columns. This leaves
+at least \(n-k+1\) row and column-pair slots for large \(n\). In
+each block with single columns add a common terminal column \(s_j\)
+in \(\mathcal P_3\), outside all blocks. The matrices on the two
+kinds of occupied slots, with the pivot first, are
+\[
+       \begin{pmatrix}0&1\\ x_i&*\end{pmatrix},
+       \qquad
+       \begin{pmatrix}T&1+T\\ L&L+Y\end{pmatrix}.
+\]
+The right column in the first matrix is \(s_j\). The second matrix
+uses one designated pair in \(V_j\). Its switch \(T\) is common to
+all rows of that pair. The determinants are \(x_i\) and \(L+TY\).
+Each product contains one \(\mathcal P_1\) and three \(\mathcal P_3\)
+primes. Its pivot identifies the block, then the earlier row and
+the two column primes identify the slot. Neither the edge between
+the columns nor edges between different rows enter the determinant.
+
+Give the pairs distinct message variables \(T\) and the possible
+rows distinct variables \(Y\) from a disjoint list. There are only
+\(O(\sqrt n)\) labels. One can also keep the triangle in the direct
+construction. Identify the first pair label with the second row
+label in \(W\), omit their common slot and use the first row with
+that pair and both rows with the second pair. All unordered products
+are still distinct. Fill out \(n-k\) parity slots and take independent
+uniform linear forms \(L\) in them. This is exactly the encoder of the
+[direct construction](#direct-construction) for a simple graph on
+\(O(\sqrt n)\) active variables. Its monomial proof gives full span.
+For a nonzero message difference there are at most \(2^{O(\sqrt n)}\)
+quadratic offsets and the linear difference is uniform. Thus the
+probability of a short difference is at most
+\(2^{O(\sqrt n)-(n-k)+nH_2(\delta)}=o(1)\). Fix a successful choice.
+
+The systematic entries recover all \(k\) independent bits. The two
+lower entries in every occupied parity slot then impose two equations
+on fresh edges. The pivot edges to earlier rows, single columns,
+terminals and paired columns cost only \(O(\sqrt n)\) more equations.
+Unused lower entries and the stars are free. The auxiliary construction
+below adds only a constant number of equations. This proves the
+codimension count.
+
+**One counting rule.** Count distinct labelled tuples with an upper
+bound for each successive prime choice. Visit blocks in increasing
+order. Within a block visit single columns before their terminal and
+visit the pairs in a fixed order. In each pair assign the first bound
+to the column with smaller pivot entry, breaking ties in label order.
+This convention is defined even off the affine restriction. Take
+limits from the last bound back to the first, with the auxiliary
+primes below visited last. Thus the bounds attach to roles, and the
+two labels of a pair can exchange bounds.
+
+To verify the normalization, partition **all** tuples by the full
+labelled graph extending the fixed vertices. On any one graph the
+permutation of the bounds is fixed. Divide its count by the product
+of the numbers of \(\mathcal P_3\) primes up to the respective bounds.
+The product is invariant under that permutation. At each step with
+\(d\) earlier vertices the specified row contributes \(2^{-d}\) by
+the arithmetic graph theorem, with finitely many coincidences
+excluded. Consequently every graph has limiting mass \(2^{-M}\),
+where \(M\) counts all edges with a moving endpoint. These finitely
+many masses sum to one. In particular the affine event has mass
+\(2^{-e}\) and uniform messages. This argument uses a common counting
+domain for all words, without first drawing a message.
+
+**Pairings.** Fix the whole admitted graph. In each parity pair the
+top zero now precedes the top one. At any data zero the old triple
+\(p_j,v,q\), with \(q\) the top-zero column, is edgeless. For a
+systematic zero the same holds with the single column as \(q\).
+The last column sees \((1,y,t)\). As in the extra-column proof the
+plane has wedge
+\[
+                    (v+y p_j)\wedge(q+t p_j).
+\]
+For a given last column the coefficient of \(v\wedge q\) distinguishes
+each such slot, including different single columns using one terminal.
+Lemma 8.2 therefore gives independent fair pairing bits at this step.
+It applies with **all** earlier primes fixed, since each old triple is
+a subset of them and the entire new row is prescribed. Every earlier
+test is already determined by those primes. Taking the innermost
+limit first multiplies the conditional factors even when a column
+is reused later as a row. This gives mass \(2^{-Z}\) for the data
+zeros alone.
+
+Partition the \(n\) positions into batches of size at most
+\(\binom a2\), and within each batch assign distinct unordered pairs
+\(\{u,v\}\subset W\). For each batch use one fresh \(t\in\mathcal P_3\)
+with \(A_{p_2t}=1\). Its auxiliary indices are \(p_2uvt\).
+They are distinct from the data indices, which use at least two
+moving primes. The old triple \(p_2,u,v\) is edgeless and the plane
+has wedge
+\[
+             (u+A_{ut}p_2)\wedge(v+A_{vt}p_2).
+\]
+The private coefficients of \(u\wedge v\) give the same independence
+within each batch. Pairs can be reused with the next \(t\). This
+costs \(\lceil n/\binom a2\rceil=O(1)\) primes and equations.
+
+At each position require a nonzero first pairing on the data plane
+if the determinant vanishes, and on the assigned auxiliary plane
+otherwise. The latter requirements contribute \(2^{-(n-Z)}\) after
+all data primes are fixed. Hence the joint probability is \(2^{-n}\)
+on **every** admitted graph. Each word has mass \(2^{-e-k-n}\)
+before normalizing. On the data planes the radical is \(2\mathrm{Sel}_4\).
+Its vanishing excludes a free Mordell–Weil direction and any element
+of order four in the two-primary group by Kummer, since there is no
+rational two-torsion. At ones even the two-Selmer group is zero.
+This proves the claimed groups and ranks. No condition is needed on
+the unused auxiliary pairings or on odd-primary groups.
+
+**Two ways to balance a rectangle.** The same auxiliary argument
+works in both preceding rectangular constructions. Reserve one
+lower fixed row as the auxiliary pivot and take the other lower rows
+as the pool for unordered pairs. These fixed primes are all in
+\(\mathcal P_1\), so use \(\mathcal P_3\) for the batch primes.
+The auxiliary supports now have three fixed vertices. Only \(O(1)\)
+primes are added, with no change in the leading affine cost. Use
+the same ordering convention on column pairs, or on a path start
+at the left end if its first pivot entry is zero and at the right
+end otherwise. The full-graph normalization applies verbatim.
+In particular the path result can be made uniform at its stated rate.
+
+Literal complementary determinants are another option if more
+columns are allowed. In the extra-column array duplicate all single
+columns and parity pairs with fresh primes, retaining the systematic
+terminal. Replace \(x_i\) by \(1+x_i\) in the copies of systematic
+slots and replace \(L\) by \(1+L\) in the copies of parity slots,
+keeping \(T,Y\) unchanged. The determinants are \(b_i,1+b_i\).
+Exactly one plane per pair needs a nonzero pairing. The same private
+wedges work even at the common terminal. All \(2n\) twists then
+have rank zero and complementary exact groups at conditional cost
+\(2^{-n}\), with \(1+2b+4c\) moving columns in the earlier notation.
+Merely changing the top row on the original pair cannot always do
+this. If \(L=Y=0\) then every determinant on that lower row vanishes.
+The batch construction avoids storing the complementary bits.
+
+**Arithmetic inputs.** The random linear estimate in
+[Theorem 4.2.1 of Guruswami, Rudra and Sudan](https://cse.buffalo.edu/faculty/atri/courses/coding-theory/book/prev-ver/web-coding-book-Jan31-2022.pdf#page=83)
+concerns random generators. Here the small set of possible offsets
+permits the same exponent. On the arithmetic side
+[Morgan, Proposition 3.3](https://arxiv.org/pdf/2309.02374#page=10)
+requires fixed-point-free Frobenius at the new ramified primes.
+Here Frobenius fixes a line. The input is the common-class calculation
+of **lem:rowform** in the coefficient paper, where both old classes
+vanish locally at the new prime. Its comparison uses
+[Morgan–Smith, §8.2, (8.2)–(8.4)](https://arxiv.org/pdf/2206.13403#page=35).
+The radical rule is [Morgan–Smith, Theorem 1.3 and Example 1.4](https://arxiv.org/pdf/2103.08530v3#page=5)
+for the Kummer conditions on \(E[2],E[4],E[2]\) of each twist.
+No distribution theorem for a further common twist is needed.
+
+### A six-position arithmetic example
+
+For \((x,y,z)\) read
+\[
+           (x,y,z,z+xy,x+yz,y+zx).
+\]
+The three products force full span. A change in one systematic
+bit also changes its opposite parity, and \(000,100\) attain
+distance two. Take \(W=(43,67,199)\) and pivots \(37,101\).
+The systematic products are \(37wrs\) for \(w\in W\). Reuse \(r\)
+as a row with pivot \(101\) and three fresh column pairs, taking
+\((T,Y,L)=(x,y,z)\) and its cyclic rotations. Here the lower
+increment varies with the pair, which leaves the wedge argument
+unchanged. For \(000\) take
+\[
+           (r,s)=(383,1867),\qquad (7,71),(127,311),(167,1051).
+\]
+The six coefficients are \((-120,-216,-24,-56,-120,232)\), all of
+valuation three. The two auxiliary primes \(107,991\) each use all
+three pairs of \(W\) with pivot \(37\). For \(111\) the word is
+\(111000\), so the first three pairing requirements move to the
+first auxiliary batch.
+
+The [replay](replay/check_uniform_groups.py) contains all eight
+tuples. Run at the repository root with assertions enabled.
+
+~~~sh
+sage -python research/combinatorics/replay/check_uniform_groups.py
+~~~
+
+With SageMath 10.9, GCC 13.3 and PARI/GP 2.15.4 the internal run
+checked 116 distinct edge indices and 53 distinct four-prime indices
+through \(6789524111\) by signed lattice counts. On each four-prime
+twist the first three [ellrank](https://pari.math.u-bordeaux.fr/dochtml/html-stable/Elliptic_curves.html#ellrank)
+entries were \((0,0,2(1-b))\), with \(b=0\) for every auxiliary.
+These are the two rank bounds and the dimension of
+\(\operatorname{Sha}[2]/2\operatorname{Sha}[4]\). The identified
+two-Selmer dimensions give the exact groups. This checks the
+example only. The uniformity and asymptotic statements use the proof.
 
 ## Three codes at length 22
 

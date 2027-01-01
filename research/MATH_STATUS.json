@@ -204816,7 +204816,7 @@
           "sources": [
             {
               "path": "combinatorics/FIVE_FACTOR_CODES.md",
-              "sha256": "9b31e5d61123ab9091a778a33094bff378d424fcf41b317169e4493553520926",
+              "sha256": "c50633a6e767c835f62c094c81b640afd2d7c4e415aaad5e1145bdb5c7d2cfa3",
               "locator": "Concatenation, Direct construction, Linear subspaces of the difference set"
             }
           ],
@@ -204896,7 +204896,7 @@
           "sources": [
             {
               "path": "combinatorics/FIVE_FACTOR_CODES.md",
-              "sha256": "9b31e5d61123ab9091a778a33094bff378d424fcf41b317169e4493553520926",
+              "sha256": "c50633a6e767c835f62c094c81b640afd2d7c4e415aaad5e1145bdb5c7d2cfa3",
               "locator": "Three codes at length 22, How many coefficients need five factors"
             }
           ],
@@ -204995,7 +204995,7 @@
           "sources": [
             {
               "path": "combinatorics/FIVE_FACTOR_CODES.md",
-              "sha256": "9b31e5d61123ab9091a778a33094bff378d424fcf41b317169e4493553520926",
+              "sha256": "c50633a6e767c835f62c094c81b640afd2d7c4e415aaad5e1145bdb5c7d2cfa3",
               "locator": "The next length"
             }
           ],
@@ -205199,8 +205199,8 @@
           ]
         },
         {
-          "checker": null,
-          "artifact_hash": null,
+          "checker": "combinatorics/replay/check_uniform_groups.py",
+          "artifact_hash": "sha256:4abde0838d41ce08aa0b96ccaf609748a51939f7b7a41c824befd3d090da6e63",
           "independent_replay": false,
           "formal_verification": false,
           "external_review": false,
@@ -205208,17 +205208,22 @@
           "dependency_coverage": "partial",
           "canonical_source": "combinatorics/FIVE_FACTOR_CODES.md",
           "state": "proved",
-          "evidence": [],
+          "evidence": [
+            "combinatorics/replay/check_uniform_groups.py",
+            "combinatorics/replay/check_four_factor_groups.py",
+            "../unpublished/universal-binary-codes/verify.py",
+            "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp"
+          ],
           "id": "COMB-FOUR-HEIGHTS",
-          "title": "Exact two-primary groups on full-span families with four prime factors",
-          "scope": "For the full-span codes throughout 0<R<1−H₂(δ), extra moving columns give distinct four-prime indices with rank zero and complete two-primary Tate–Shafarevich group trivial at ones and (ℤ/2)² at zeros. For R<(1−H₂(δ))/2 a path construction retains a pool of 2√n+O(1) and affine codimension n−k+O(√n). At fixed admitted matrix the required pairing event has iterated relative density 2^(−Z) for Z zero positions.",
-          "proof_type": "written",
-          "verification_note": "The order of prime limits may depend on the boundary bits. Conditioning on the pairings can bias the message law. No common-bound assertion for these pairings or determination of odd-primary groups is made.",
+          "title": "Uniform full-span codes from exact two-primary groups at the Gilbert–Varshamov rate",
+          "scope": "Fix 0<δ<1/2, 0<R<1−H₂(δ) and λ>√(4−2R), including λ=2. For all large n, systematic full-span codes of size 2^⌊Rn⌋ and distance at least ⌈δn⌉ have uniform readings by distinct four-prime rank-zero twists of one curve, with complete two-primary Tate–Shafarevich group trivial at ones and (ℤ/2)² at zeros. Reusing columns as rows in later blocks costs at most λ√n+O(1) primes and 2(n−k)+O(√n) affine graph equations. At each admitted graph the balanced pairing event has iterated density 2^(−n). In one fixed-row rectangle the extra-column and lower-rate path constructions can also be balanced.",
+          "proof_type": "written with finite example",
+          "verification_note": "The bounds follow pivot entries within pairs. Some moving edges carry data. No common cutoff, single fixed-row rectangle with both leading costs at full rate, odd-primary conclusion or coding optimum is claimed. Internal SageMath and GP checks cover the six-position example only. The proof uses the internal graph and row-pairing results.",
           "sources": [
             {
               "path": "combinatorics/FIVE_FACTOR_CODES.md",
-              "sha256": "9b31e5d61123ab9091a778a33094bff378d424fcf41b317169e4493553520926",
-              "locator": "Exact groups on full-span families"
+              "sha256": "c50633a6e767c835f62c094c81b640afd2d7c4e415aaad5e1145bdb5c7d2cfa3",
+              "locator": "Exact groups on full-span families, including Uniform exact groups at the full rate and A six-position arithmetic example"
             }
           ],
           "bounds": [
@@ -205232,7 +205237,7 @@
             {
               "quantity": "Prime factors per index",
               "sense": "exact",
-              "domain": "Distinct indices for the extra-column and path constructions with prescribed two-primary groups",
+              "domain": "Distinct data indices in the extra-column, path and successive-block constructions with prescribed two-primary groups",
               "units": "prime factors",
               "value": 4
             },
@@ -205242,6 +205247,48 @@
               "domain": "Original shared-pivot codes with the expanded array of 1+b+2c moving columns, before the pairing test",
               "units": "equations",
               "expression": "1+b+2c+2(n−k)"
+            },
+            {
+              "quantity": "Prime pool size",
+              "sense": "upper",
+              "domain": "Successive blocks with 0<δ<1/2, 0<R<1−H₂(δ), k=⌊Rn⌋, λ>√(4−2R) and all sufficiently large n, including auxiliary primes",
+              "units": "primes",
+              "expression": "λ√n+O(1)"
+            },
+            {
+              "quantity": "Affine codimension",
+              "sense": "exact",
+              "domain": "Successive blocks with 0<δ<1/2, 0<R<1−H₂(δ), k=⌊Rn⌋, λ>√(4−2R) and all sufficiently large n, on all graph edges with a moving endpoint before the pairing test",
+              "units": "equations",
+              "expression": "2(n−k)+O(√n)"
+            },
+            {
+              "quantity": "Conditional iterated relative density",
+              "sense": "exact",
+              "domain": "Successive blocks with 0<δ<1/2, 0<R<1−H₂(δ), k=⌊Rn⌋, λ>√(4−2R) and all sufficiently large n, balanced pairing event given any admitted labelled graph under the pivot ordering",
+              "units": "proportion",
+              "expression": "2^(−n)"
+            },
+            {
+              "quantity": "Conditional word probability",
+              "sense": "exact",
+              "domain": "Successive blocks with 0<δ<1/2, 0<R<1−H₂(δ), k=⌊Rn⌋, λ>√(4−2R) and all sufficiently large n, given both the affine restriction and the balanced pairing event in the iterated limit",
+              "units": "proportion",
+              "expression": "2^(−k)"
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "combinatorics/replay/check_four_factor_groups.py",
+              "sha256": "28b8d2092181e3667921122ef34e243ffae97dfa6ab632881e6dfd68c148b984"
+            },
+            {
+              "path": "../unpublished/universal-binary-codes/verify.py",
+              "sha256": "bc745f26244482ea37587871507af32a494ad511d63daa83bc2c88aa5e2850b6"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
+              "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe"
             }
           ]
         },
@@ -209569,7 +209616,7 @@
         "The Nordstrom–Robinson code has 256 words, the maximum at length 16 and distance six. It exceeds the linear bound. An affine restriction of an 8 by 3 or 6 by 4 matrix reads the uniform code with at most five prime factors per index, optimal in the original model with fixed primes 1 and moving primes 3 modulo four.",
         "For Gray images over ℤ/4ℤ the number of odd generator entries in a column determines its least minor order in the given digits. For odd d≥5 and n=2^d the optimal maximum orders over free bases are (d+1)/2 for Kerdock and 3 for the Preparata-like dual. Separately, the total numbers of primes have optimal orders d and √n.",
         "Allowing fixed primes in both residue classes gives four factors per index for Nordstrom–Robinson concatenation and for full-span quadratic codes at all rates below 1−H₂(δ). The shared pivot keeps its pool and affine restriction. Four is optimal for nonaffine codes in this square-minor model.",
-        "Extra columns realize the full-span codes by four-prime twists with exact two-primary groups. A path construction keeps the leading pool and affine costs below half the Gilbert–Varshamov rate. The extra pairing event has iterated density 2^(−Z) given the matrix, with Z zero positions.",
+        "Reusing columns as rows gives uniform exact two-primary groups at every rate below 1−H₂(δ) with at most 2√n+O(1) primes and four factors per data twist. This uses edges among moving primes and 2(n−k)+O(√n) affine equations. Pairings on auxiliary twists at ones change the conditional mass from 2^(−Z) to 2^(−n) in the pivot-ordered iterated limit.",
         "At length 22 three inequivalent codes of size 64 and distance ten match the unrestricted lower record and exceed the linear distance bound of nine. In the original prime classes with five factors allowed, the ranks 9, 10 and 11 examples require 7, 11 and 13 five-factor readings respectively.",
         "At binary length 23 and distance at least ten, 64 words is the exact maximum if the translation kernel has dimension at least four. For uniform quadratic outputs, dimension at least two suffices.",
         "Each of the three length-22 examples has covering radius eight, ruling out a distance-ten extension preserving all 64 projected words at length 23. At length 22 and distance nine, allowing a single-mask quadratic change to the third example gives a maximum of 76 words.",
@@ -903168,7 +903215,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/FIVE_FACTOR_CODES.md",
-          "sha256": "9b31e5d61123ab9091a778a33094bff378d424fcf41b317169e4493553520926",
+          "sha256": "c50633a6e767c835f62c094c81b640afd2d7c4e415aaad5e1145bdb5c7d2cfa3",
           "locator": "Concatenation, Direct construction, Linear subspaces of the difference set"
         },
         "assessment": "Binary expansion of the outer encoder preserves affinity and a nonzero symbol projection recovers the whole inner code. In the direct construction count the possible quadratic differences before averaging over the linear coefficients. On a linear subspace of differences, independent systematic positions force a bipartition of their induced graph. Placing the pivot row prime in the moving residue class removes the multiplier 3 in each output without changing the array."
@@ -903183,7 +903230,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/FIVE_FACTOR_CODES.md",
-          "sha256": "9b31e5d61123ab9091a778a33094bff378d424fcf41b317169e4493553520926",
+          "sha256": "c50633a6e767c835f62c094c81b640afd2d7c4e415aaad5e1145bdb5c7d2cfa3",
           "locator": "Three codes at length 22, How many coefficients need five factors"
         },
         "assessment": "Use the explicit order-one and order-two readings and the finite checks of the code invariants and of possible affine coordinates. Combine the size and distance comparisons with the affine minor law for the arithmetic interpretation."
@@ -903198,7 +903245,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/FIVE_FACTOR_CODES.md",
-          "sha256": "9b31e5d61123ab9091a778a33094bff378d424fcf41b317169e4493553520926",
+          "sha256": "c50633a6e767c835f62c094c81b640afd2d7c4e415aaad5e1145bdb5c7d2cfa3",
           "locator": "The next length"
         },
         "assessment": "Parity extension after puncturing preserves size and a four-dimensional translation subgroup. For this subgroup a code is a union of cosets, and the compatibility check bounds their number by four. For quadratic outputs the density of distances divisible by four and split character inequalities exclude two independent periods at size 128 or larger. A six-dimensional linear example attains both bounds."
@@ -903263,17 +903310,18 @@
           "COMB-UBC-SELMER-PROFILES",
           "ARITH-UBC-GRAPH-KERNEL",
           "ARITH-UBC-SHA",
-          "ARITH-UBC-PAIRING-ROW"
+          "ARITH-UBC-PAIRING-ROW",
+          "EXT-HECKE-FOUR-SELMER-RADICAL"
         ],
         "conclusion": "COMB-FOUR-HEIGHTS",
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/FIVE_FACTOR_CODES.md",
-          "sha256": "9b31e5d61123ab9091a778a33094bff378d424fcf41b317169e4493553520926",
+          "sha256": "c50633a6e767c835f62c094c81b640afd2d7c4e415aaad5e1145bdb5c7d2cfa3",
           "locator": "Exact groups on full-span families"
         },
-        "assessment": "Use complementary pivot entries so every zero has an earlier zero column. Independent exterior products in the old Selmer spaces give independent first pairings when the last column varies. Reuse adjacent columns along ordered paths for the lower rate range."
+        "assessment": "Pack one edge per systematic bit and two per parity bit across successive blocks. On each labelled graph assign the earlier bound to the top-zero column. Independent exterior products give one fair first pairing per zero and one per one on auxiliary planes indexed by fixed pairs. The finite arithmetic replay illustrates the construction."
       },
       {
         "id": "RULE-COMB-POLAR-NINE",
@@ -1007414,6 +1007462,14 @@
                 "ARITH-UBC-SHA"
               ],
               "role": "context"
+            },
+            {
+              "path": "combinatorics/FIVE_FACTOR_CODES.md",
+              "locator": "A six-position arithmetic example, interpretation of the first three ellrank entries",
+              "role": "context",
+              "nodes": [
+                "COMB-FOUR-HEIGHTS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1036297,6 +1036353,15 @@
                 "EXT-HECKE-FOUR-SELMER-RADICAL",
                 "COMB-UBC-LAYER-POOL"
               ]
+            },
+            {
+              "path": "combinatorics/FIVE_FACTOR_CODES.md",
+              "locator": "Uniform exact groups, radical for multiplication by two, Theorem 1.3 and Example 1.4",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-FOUR-SELMER-RADICAL",
+                "COMB-FOUR-HEIGHTS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1037330,6 +1037395,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-TWO-SHA-COMPARISON"
+              ]
+            },
+            {
+              "path": "combinatorics/FIVE_FACTOR_CODES.md",
+              "locator": "Uniform exact groups, fixed-point-free hypothesis of Proposition 3.3",
+              "role": "context",
+              "nodes": [
+                "COMB-FOUR-HEIGHTS"
               ]
             }
           ],
@@ -1040304,6 +1040377,15 @@
               "nodes": [
                 "EXT-HECKE-CT-SUM-INTERSECTION",
                 "EXT-HECKE-SHAPIRO-PAIRING"
+              ]
+            },
+            {
+              "path": "combinatorics/FIVE_FACTOR_CODES.md",
+              "locator": "Uniform exact groups, comparison behind the row lemma, §8.2 (8.2)–(8.4)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-CT-SUM-INTERSECTION",
+                "COMB-FOUR-HEIGHTS"
               ]
             }
           ]
@@ -1070481,7 +1070563,8 @@
           "citation": "V. Guruswami, A. Rudra and M. Sudan, draft of 31 January 2022.",
           "identifiers": {},
           "urls": [
-            "https://cse.buffalo.edu/faculty/atri/courses/coding-theory/book/prev-ver/web-coding-book-Jan31-2022.pdf"
+            "https://cse.buffalo.edu/faculty/atri/courses/coding-theory/book/prev-ver/web-coding-book-Jan31-2022.pdf",
+            "https://cse.buffalo.edu/faculty/atri/courses/coding-theory/book/prev-ver/web-coding-book-Jan31-2022.pdf#page=83"
           ],
           "local_sources": [],
           "verification": "source_read",
@@ -1070495,6 +1070578,14 @@
               "role": "context",
               "nodes": [
                 "COMB-FIVE-ASYMPTOTIC"
+              ]
+            },
+            {
+              "path": "combinatorics/FIVE_FACTOR_CODES.md",
+              "locator": "Uniform exact groups, comparison with Theorem 4.2.1",
+              "role": "context",
+              "nodes": [
+                "COMB-FOUR-HEIGHTS"
               ]
             }
           ]
@@ -1464964,7 +1465055,7 @@
         },
         {
           "path": "combinatorics/FIVE_FACTOR_CODES.md",
-          "sha256": "9b31e5d61123ab9091a778a33094bff378d424fcf41b317169e4493553520926",
+          "sha256": "c50633a6e767c835f62c094c81b640afd2d7c4e415aaad5e1145bdb5c7d2cfa3",
           "role": "proof",
           "claims": [
             "COMB-FIVE-ASYMPTOTIC",
@@ -1464980,15 +1465071,16 @@
             "COMB-UBC-SELMER-PROFILES",
             "ARITH-UBC-GRAPH-KERNEL",
             "ARITH-UBC-SHA",
-            "ARITH-UBC-PAIRING-ROW"
+            "ARITH-UBC-PAIRING-ROW",
+            "EXT-HECKE-FOUR-SELMER-RADICAL"
           ],
           "gaps": [],
-          "explanation": "Mixed four-prime constructions of full-span binary codes, their two-primary group patterns, a difference-set criterion, three length-22 examples in the original prime classes and a length-23 kernel bound.",
+          "explanation": "Four-prime full-span codes, uniform exact two-primary groups by successive blocks and auxiliary pairings, a difference-set criterion, three length-22 examples in the original prime classes and a length-23 kernel bound.",
           "statements": [
             {
               "locator": "Proposition (Concatenation).** A linear \\([N,K,D]\\) outer code over",
               "kind": "proposition",
-              "line": 41,
+              "line": 44,
               "title": "Proposition (Concatenation).** A linear \\([N,K,D]\\) outer code over",
               "nodes": [
                 "COMB-FIVE-ASYMPTOTIC"
@@ -1464998,7 +1465090,7 @@
             {
               "locator": "Theorem (Full span with four factors).** Fix \\(0<\\delta<1/2\\) and",
               "kind": "theorem",
-              "line": 96,
+              "line": 99,
               "title": "Theorem (Full span with four factors).** Fix \\(0<\\delta<1/2\\) and",
               "nodes": [
                 "COMB-FIVE-ASYMPTOTIC"
@@ -1465008,7 +1465100,7 @@
             {
               "locator": "Proposition (Bipartite induced subgraphs).** For the systematic",
               "kind": "proposition",
-              "line": 221,
+              "line": 224,
               "title": "Proposition (Bipartite induced subgraphs).** For the systematic",
               "nodes": [
                 "COMB-FIVE-ASYMPTOTIC"
@@ -1465018,7 +1465110,7 @@
             {
               "locator": "Proposition (Exact groups with extra columns).** For the same",
               "kind": "proposition",
-              "line": 280,
+              "line": 283,
               "title": "Proposition (Exact groups with extra columns).** For the same",
               "nodes": [
                 "COMB-FOUR-HEIGHTS"
@@ -1465028,8 +1465120,18 @@
             {
               "locator": "Proposition (Exact groups on paths).** Fix \\(0<\\delta<1/2\\) and",
               "kind": "proposition",
-              "line": 348,
+              "line": 351,
               "title": "Proposition (Exact groups on paths).** Fix \\(0<\\delta<1/2\\) and",
+              "nodes": [
+                "COMB-FOUR-HEIGHTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Uniform exact groups).** Fix \\(0<\\delta<1/2\\),",
+              "kind": "theorem",
+              "line": 430,
+              "title": "Theorem (Uniform exact groups).** Fix \\(0<\\delta<1/2\\),",
               "nodes": [
                 "COMB-FOUR-HEIGHTS"
               ],
@@ -1465038,7 +1465140,7 @@
             {
               "locator": "Theorem (Three systematic codes).** The following codes have length",
               "kind": "theorem",
-              "line": 423,
+              "line": 678,
               "title": "Theorem (Three systematic codes).** The following codes have length",
               "nodes": [
                 "COMB-FIVE-22"
@@ -1465048,7 +1465150,7 @@
             {
               "locator": "Theorem (Restrictions at length 23).** Let \\(C\\) be a binary code",
               "kind": "theorem",
-              "line": 662,
+              "line": 917,
               "title": "Theorem (Restrictions at length 23).** Let \\(C\\) be a binary code",
               "nodes": [
                 "COMB-FIVE-23"
@@ -1465056,6 +1465158,21 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "combinatorics/replay/check_uniform_groups.py",
+          "sha256": "4abde0838d41ce08aa0b96ccaf609748a51939f7b7a41c824befd3d090da6e63",
+          "role": "evidence",
+          "claims": [
+            "COMB-FOUR-HEIGHTS"
+          ],
+          "dependencies": [
+            "COMB-UBC-MATCHINGS",
+            "ARITH-UBC-SHA"
+          ],
+          "gaps": [],
+          "explanation": "Eight complete input tuples for a length-six example with row reuse and two auxiliary batches. Check the edges, coefficients, code parameters and GP two-descent outputs.",
+          "statements": []
         },
         {
           "path": "combinatorics/replay/check_five_factor_codes.py",
