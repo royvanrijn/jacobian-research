@@ -164,6 +164,7 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Three inequivalent binary codes of length 22 and distance ten | Internal result | proved | [Source](FIVE_FACTOR_CODES.md) |
 | Translation kernels at length 23 and distance ten | Internal result | proved | [Source](FIVE_FACTOR_CODES.md) |
 | At most 81 binary words of length 22 and minimum distance ten | Internal result | proved | [Source](BINARY_22_UPPER.md) |
+| At most 148 binary words of length 23 and minimum distance ten | Unpublished; independent review pending | proved | [Source](../../unpublished/binary-contacts/README.md) |
 | At most 149 binary words of length 23 and minimum distance ten | Unpublished; independent review pending | proved | [Source](../../unpublished/binary-distance-ten/README.md) |
 | Common neighbours and repeated differences in the 128-word profile | Internal result | proved | [Source](BINARY_23_UPPER.md) |
 | At most 80 binary words of length 22 and minimum distance ten | Unpublished; independent review pending | proved | [Source](../../unpublished/binary-distance-ten/README.md) |
@@ -337,7 +338,7 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | General position upper bounds in dimensions 12 through 16 | Internal result | proved | [Source](HYPERCUBE.md) |
 | Minimal interval counts for eight cosets of two fixed kernels | Internal result | proved | [Source](HYPERCUBE.md) |
 
-**Computed obligations:** 21 unresolved; 3 resolved within their exact scope.
+**Computed obligations:** 20 unresolved; 3 resolved within their exact scope.
 
 
 Scope limits:
@@ -373,8 +374,8 @@ Scope limits:
 - Reusing columns as rows gives uniform exact two-primary groups at every rate below 1−H₂(δ) with at most 2√n+O(1) primes and four factors per data twist. This uses edges among moving primes and 2(n−k)+O(√n) affine equations. Pairings on auxiliary twists at ones change the conditional mass from 2^(−Z) to 2^(−n) in the pivot-ordered iterated limit.
 - At length 22 three inequivalent codes of size 64 and distance ten match the unrestricted lower record and exceed the linear distance bound of nine. In the original prime classes with five factors allowed, the ranks 9, 10 and 11 examples require 7, 11 and 13 five-factor readings respectively.
 - At length 22 and minimum distance ten, 64 to 80 words remain possible for the maximum. Weighted triangles and odd column products exclude size 81. The construction question at size 65 remains open.
-- At length 27 and minimum distance twelve, opposite slices and pair congruences exclude 169 words, giving an upper bound of 168. At length 23 and distance ten, size 149 remains open in the five normalized column classes 0, 1, 2, 22 and 23.
-- At length 23 the unrestricted upper bound for minimum distance ten is 149. The formal 128-word distribution (1,74,22,14,17) would force trivial translation kernel and at least eight common words at distances divisible by four for every distance-12 or distance-16 pair. Neither its realizability nor the unrestricted size-128 question is settled.
+- At length 27 and minimum distance twelve, opposite slices and pair congruences exclude 169 words, giving an upper bound of 168. At length 23 and distance ten, a contact graph and opposite slices exclude all 149-word cases.
+- At length 23 the unrestricted upper bound for minimum distance ten is 148. The formal 128-word distribution (1,74,22,14,17) would force trivial translation kernel and at least eight common words at distances divisible by four for every distance-12 or distance-16 pair. Neither its realizability nor the unrestricted size-128 question is settled.
 - At binary length 23 and distance at least ten, 64 words is the exact maximum if the translation kernel has dimension at least four. For uniform quadratic outputs, dimension at least two suffices.
 - Each of the three length-22 examples has covering radius eight, ruling out a distance-ten extension preserving all 64 projected words at length 23. At length 22 and distance nine, allowing a single-mask quadratic change to the third example gives a maximum of 76 words.
 - A uniform code of 128 words of one parity at length 23 and distance at least ten needs at least twelve nonlinear coordinates for quadratic encoders of polar rank at most two. This holds with arbitrary translation kernel and equal fibres. At twelve the eleven affine slopes have one rank-seven configuration. On any seven-bit section at least two distinct polar planes must share a nonzero mask, regardless of multiplicities. Existence remains open.
@@ -421,7 +422,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Is there a length-16 set of 256 words with at most 7928 distinct interval triples, counting endpoint order once?](HYPERCUBE.md) — GAP-COMB-CUBE-SMALL-INTERVALS
 - **mathematical / open:** [Is gp(Q₁₆) at least 169 or gp(Q₁₇) at least 256?](HYPERCUBE.md) — GAP-COMB-CUBE-SMALL-SEPARATION
 - **mathematical / open:** [Can a binary code of length 22 and minimum distance at least ten contain 65 words?](BINARY_22_UPPER.md) — GAP-COMB-BINARY-22-65
-- **mathematical / open:** [Can a binary code of length 23 and minimum distance at least ten have 149 words?](BINARY_MOMENTS.md) — GAP-COMB-BINARY-23-149
 - **mathematical / open:** [What is the maximum selection density for uniform Nordstrom–Robinson over all six-factor third-layer supports in the independent pivot model? The labelled unit-hub layout has optimum 2^(-23).](ONE_PRIME_PFAFFIANS.md) — GAP-COMB-UBC-PFAFFIAN-NR-DENSITY
 - **mathematical / open:** [For k=binom(t,2), can one fixed ordered list of t vertices with O(k) bits per prime realize every actual first pairing matrix among the first O(2^k) eligible primes, with quantitative pointwise balance? The exact matching at the counting bound chooses vertices as a function of the sampled prime.](COMPLETE_PAIRING_HEIGHTS.md) — GAP-COMB-CT-FIXED-COUNTING-HEIGHT
 

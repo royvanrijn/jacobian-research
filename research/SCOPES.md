@@ -134366,7 +134366,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
-**Computed obligation progress:** 3 falsified; 21 open.
+**Computed obligation progress:** 3 falsified; 20 open.
 
 Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.
 
@@ -134430,9 +134430,9 @@ At length 22 three inequivalent codes of size 64 and distance ten match the unre
 
 At length 22 and minimum distance ten, 64 to 80 words remain possible for the maximum. Weighted triangles and odd column products exclude size 81. The construction question at size 65 remains open.
 
-At length 27 and minimum distance twelve, opposite slices and pair congruences exclude 169 words, giving an upper bound of 168. At length 23 and distance ten, size 149 remains open in the five normalized column classes 0, 1, 2, 22 and 23.
+At length 27 and minimum distance twelve, opposite slices and pair congruences exclude 169 words, giving an upper bound of 168. At length 23 and distance ten, a contact graph and opposite slices exclude all 149-word cases.
 
-At length 23 the unrestricted upper bound for minimum distance ten is 149. The formal 128-word distribution (1,74,22,14,17) would force trivial translation kernel and at least eight common words at distances divisible by four for every distance-12 or distance-16 pair. Neither its realizability nor the unrestricted size-128 question is settled.
+At length 23 the unrestricted upper bound for minimum distance ten is 148. The formal 128-word distribution (1,74,22,14,17) would force trivial translation kernel and at least eight common words at distances divisible by four for every distance-12 or distance-16 pair. Neither its realizability nor the unrestricted size-128 question is settled.
 
 At binary length 23 and distance at least ten, 64 words is the exact maximum if the translation kernel has dimension at least four. For uniform quadratic outputs, dimension at least two suffices.
 
@@ -136672,6 +136672,20 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 
 **Verification limits:** Internal integer replay of six incidence types, two inequalities on all 42,046 row profiles and the final spectral comparisons. The proof uses no prior upper bound on A(22,10). The separate paired searches are heuristic. No independent review, formal verification or priority determination.
 
+### COMB-BINARY-23-CONTACTS
+
+[At most 148 binary words of length 23 and minimum distance ten](../unpublished/binary-contacts/main.tex)
+
+**Exact scope:** Every binary code of length 23 with minimum distance at least ten has at most 148 words. Equivalently A(22,9) = A(23,10) ≤ 148. No restriction on linearity, parity or symmetry is required.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal integer verification of a graph potential and finite case analysis, including 12,834 budgets in the all-marked singleton class and three final cancellations. Independent replay, external review, formal verification and priority determination remain separate.
+
 ### COMB-BINARY-23-UPPER
 
 [At most 149 binary words of length 23 and minimum distance ten](../unpublished/binary-distance-ten/main.tex)
@@ -136746,7 +136760,7 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 
 [Five possible column classes at 149 words](combinatorics/BINARY_SLICES.md)
 
-**Exact scope:** At length 23, size 149 and minimum distance at least ten, a normalized even binary code can have 0, 1, 2, 22 or 23 column sign sums equal to one modulo eight. This necessary condition leaves the size question open.
+**Exact scope:** At length 23, size 149 and minimum distance at least ten, a normalized even binary code can have 0, 1, 2, 22 or 23 column sign sums equal to one modulo eight. The separate contact argument excludes all five classes.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 
@@ -139120,6 +139134,7 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 | GAP-COMB-THETA-SIGNED-TESTS | gap | open / partial | For each fixed t>=2 with the same code, multipliers and residue, can one choose a fixed J as in the one-span theorem so that its simultaneous inequalities (2) hold at arbitrarily large X? | [combinatorics/THETA_SHORT_TUPLES.md](combinatorics/THETA_SHORT_TUPLES.md): Theorem (Finite signed tests at one span). |
 | COMB-CUBE-COMPOSITIONS | claim | proved / complete | For a finite binary block partition with masses q and tilts r, the liminf rate is at least log₂(Z³/V)/(2n) in (2). For positive class tensors the supremum equals the optimized common-marginal entropy expression. | [combinatorics/HYPERCUBE.md](combinatorics/HYPERCUBE.md): Constant compositions and triple entropy; [../unpublished/hypercube-general-position/main.tex](../unpublished/hypercube-general-position/main.tex): composition, Lemma 7, class-count conditioning and lower bound |
 | COMB-UBC-MATCHINGS | claim | proved / partial | On even sets of transposition primes at 431, insert 3 exactly when the product is 1 modulo 4. The divided coefficient reads the corresponding principal determinant. New adjacency columns are uniform also within compatible fixed progressions in either residue class. | [../unpublished/universal-binary-codes/main.tex](../unpublished/universal-binary-codes/main.tex): thm:graph, Sections 2 and 6 |
+| GAP-COMB-BINARY-23-149 | gap | proved / complete | No binary code of length 23 and minimum distance at least ten has 149 words. | [combinatorics/BINARY_MOMENTS.md](combinatorics/BINARY_MOMENTS.md): Length 23 and Bounding the number of marks; [combinatorics/BINARY_SLICES.md](combinatorics/BINARY_SLICES.md): What remains at size 149; [../unpublished/binary-contacts/main.tex](../unpublished/binary-contacts/main.tex): Theorem 1, nonexistence of 149 words |
 | COMB-UBC-TWO-VERTICES | claim | proved / partial | For arbitrary real weights of magnitude at most one on the transposition primes up to X, the off-diagonal bilinear sum of the adjacency signs is O(X^(2−1/18)). | [../unpublished/universal-binary-codes/main.tex](../unpublished/universal-binary-codes/main.tex): lem:edges, Section 7.3, cubic characters and ninth moment |
 | COMB-UBC-UNIVERSAL | claim | proved / partial | A common moving prime and one squarefree reading per coordinate realize the uniform law on every labelled binary linear code. Through dimension h the independent costs are m(h,2) fixed primes for h at least three, and 2 ceil(3h/4) factors for h at least two. | [../unpublished/universal-binary-codes/main.tex](../unpublished/universal-binary-codes/main.tex): thm:main, Sections 1–3 |
 | COMB-THETA-SIMPLEX-TEST | claim | proved / partial | One bit per odd subset of a fixed 431 prime pool, with one common moving prime. Universality for all binary codes through dimension h is equivalent to containing every row of an h-dimensional binary subspace, including zero, among the Pfaffian cofactor rows, also with prescribed allowed subset sizes. | [combinatorics/THETA_UNIVERSAL_POOLS.md](combinatorics/THETA_UNIVERSAL_POOLS.md): Section 1, simplex test, matching row and adjugate; [../unpublished/universal-binary-codes/main.tex](../unpublished/universal-binary-codes/main.tex): lem:simplex |
@@ -139148,7 +139163,6 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 - **GAP-COMB-CUBE-SMALL-INTERVALS** (mathematical; open): Is there a length-16 set of 256 words with at most 7928 distinct interval triples, counting endpoint order once?
 - **GAP-COMB-CUBE-SMALL-SEPARATION** (mathematical; open): Is gp(Q₁₆) at least 169 or gp(Q₁₇) at least 256?
 - **GAP-COMB-BINARY-22-65** (mathematical; open): Can a binary code of length 22 and minimum distance at least ten contain 65 words?
-- **GAP-COMB-BINARY-23-149** (mathematical; open): Can a binary code of length 23 and minimum distance at least ten have 149 words?
 - **GAP-COMB-UBC-PFAFFIAN-NR-DENSITY** (mathematical; open): What is the maximum selection density for uniform Nordstrom–Robinson over all six-factor third-layer supports in the independent pivot model? The labelled unit-hub layout has optimum 2^(-23).
 - **GAP-COMB-CT-FIXED-COUNTING-HEIGHT** (mathematical; open): For k=binom(t,2), can one fixed ordered list of t vertices with O(k) bits per prime realize every actual first pairing matrix among the first O(2^k) eligible primes, with quantitative pointwise balance? The exact matching at the counting bound chooses vertices as a function of the sampled prime.
 
@@ -139172,7 +139186,6 @@ Tracked obligations from the catalogue:
 - **GAP-COMB-CUBE-SMALL-INTERVALS — mathematical; open.** [Is there a length-16 set of 256 words with at most 7928 distinct interval triples, counting endpoint order once?](combinatorics/HYPERCUBE.md)
 - **GAP-COMB-CUBE-SMALL-SEPARATION — mathematical; open.** [Is gp(Q₁₆) at least 169 or gp(Q₁₇) at least 256?](combinatorics/HYPERCUBE.md)
 - **GAP-COMB-BINARY-22-65 — mathematical; open.** [Can a binary code of length 22 and minimum distance at least ten contain 65 words?](combinatorics/BINARY_22_UPPER.md)
-- **GAP-COMB-BINARY-23-149 — mathematical; open.** [Can a binary code of length 23 and minimum distance at least ten have 149 words?](combinatorics/BINARY_MOMENTS.md)
 - **GAP-COMB-UBC-PFAFFIAN-NR-DENSITY — mathematical; open.** [What is the maximum selection density for uniform Nordstrom–Robinson over all six-factor third-layer supports in the independent pivot model? The labelled unit-hub layout has optimum 2^(-23).](combinatorics/ONE_PRIME_PFAFFIANS.md)
 - **GAP-COMB-CT-FIXED-COUNTING-HEIGHT — mathematical; open.** [For k=binom(t,2), can one fixed ordered list of t vertices with O(k) bits per prime realize every actual first pairing matrix among the first O(2^k) eligible primes, with quantitative pointwise balance? The exact matching at the counting bound chooses vertices as a function of the sampled prime.](combinatorics/COMPLETE_PAIRING_HEIGHTS.md)
 
