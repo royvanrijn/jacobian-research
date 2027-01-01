@@ -72472,6 +72472,10 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** At 431, moving first pairings on bare prime rows have a quartic residue formula. The joint first-bit law and arbitrary graphs with valuation-two nonedges use (C). All nine rows through weight two against 13 and 3461 are certified without (C). Disjoint finite graphs need at most ceil(H/2) auxiliary factors per vertex for H≥1. For the original countable sequence the accepted Selmer converse gives ranks 0 and 1 on every subproduct of both signs. The exact leading terms use a separate conditional BSD input.
 
+**Authored scope assessment:** For coded minors at 431 with a private cell of unit cofactor, a bit b gives two-Selmer dimension 2(1−b), regardless of the moving edges. For each fixed tuple, admissible common squarefree twists by three-cycle primes give independent geometric exponents on the zero bits and trivial two-primary groups on the ones, with simultaneous rank zero in relative density one.
+
+**Authored scope assessment:** For a whole finite table at 431 one varying transposition prime realizes simultaneous two-primary groups at rank zero with positive upper density at fixed height H. The Nordstrom–Robinson table uses 104 old primes plus 2H−1 auxiliaries to prescribe 2,048 exponents. The full group at −77,797,239 is (ℤ/8ℤ)² under the elliptic quotient hypothesis. Its two-primary part needs no such hypothesis.
+
 **Authored scope assessment:** At odd semistable conductor with S3 two-torsion, the Rado test is exactly base two-Selmer vanishing, negative discriminant and odd Tamagawa numbers. The full Selmer construction has positive lower density by height. One layer detects μ=0 with bounded λ. The six models have μ=0 on all odd fundamental twists of both signs. The exact λ formula and central comparison here use coprime twists. Five models give the graph. Smith gives positive density within their twist families on base-dependent progressions. The central result by height is conditional.
 
 **Authored scope assessment:** The integral cyclotomic main conjecture at 2 holds for the six specified models at 307, 431, 433, 503, 537 and 741 and every odd fundamental twist prime to the respective conductor. The algebraic layer bound alone gives Burungale–Tian (RF). For these six residual modules the strict dyadic kernel vanishes throughout the tower. Uniform determinant denominators use Theorem 4.8 only for admissible families.
@@ -117695,6 +117699,50 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal written proof. The replay verifies 96 edge tests and 45 distinct four-prime coefficients including one with r=7 and all nine ordered pairs of exponents through three. No independent descent, full higher natural density, uniform fixed pool for unbounded heights or result on the bare pair is claimed.
+
+### ARITH-UBC-SHA
+
+[Selmer dimensions and two-primary groups for nonlinear code readings](../unpublished/universal-binary-codes/main.tex)
+
+**Exact scope:** For a family of square readings with a private cell of unit cofactor for each, the bit b gives two-Selmer dimension 2(1−b) without a restriction on edges among the moving primes. This applies to the path, bordered Gray and Nordstrom–Robinson constructions. For each fixed tuple take a common positive squarefree multiplier m supported on good three-cycle primes, locally square at two and all bad primes. In relative density one the ranks vanish simultaneously. The two-primary groups are trivial on ones and (ℤ/2^rℤ)² on zeros with independent mass 2^(−r), r≥1. Each finite atom retains its mass at a fixed positive prime count at least its largest stopping level. On a stop at r the coefficient valuation is the minor order plus r. For the unmultiplied twist by −77,797,239 the two-primary group is (ℤ/8ℤ)².
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The finite checks use the Gray examples and exact ternary coefficients. The independent law uses the marked spaces and Vol. IV, Theorems G and H. The multiplier law fixes the original tuple and is distinct from sampling the prime adjacencies. No assertion on the odd-primary part follows from this law.
+
+### ARITH-HECKE-SHA-TABLES
+
+[One varying prime for a finite table of two-primary Tate–Shafarevich groups](arithmetic/HECKE_SHA_TABLES.md)
+
+**Exact scope:** At fixed height H a single varying transposition prime realizes simultaneous tables of paired two-primary cyclic factors at rank zero, with positive upper density for every assignment through H. With fixed slots and 2^k inputs the number of old vertices can be O(2^(k/2)), sharp in order for dense targets under joint exterior-square independence. For the 256 Nordstrom–Robinson words, 104 old vertices and 2H−1 extra fixed primes suffice to prescribe independently the 2,048 nontrivial pairs of cyclic factors through H.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The finite replay checks the combinatorics of the arrays. The one-prime assertion uses the simultaneous finite-height theorem. It does not give a natural density for arbitrary higher histories or a single preparation for unbounded heights.
+
+### ARITH-HECKE-SHA-TABLES-FULL
+
+[Whole groups for a twist and a finite array under the elliptic quotient hypothesis](arithmetic/HECKE_SHA_TABLES.md)
+
+**Exact scope:** Assuming the elliptic quotient identity of 25 December 2026, Theorem 1.8, the full Tate–Shafarevich group of the twist by −77,797,239 of the base curve of conductor 431 is (ℤ/8ℤ)². A finite array on fixed primes 89 and 13 with eight possible moving primes reads the Nordstrom–Robinson words using trivial groups and (ℤ/2ℤ)², allowing repeated indices.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** OpenAI elliptic quotient, 25 December 2026, Theorem 1.8 (open).
+
+**Conditional assumptions:** OpenAI elliptic quotient, 25 December 2026, Theorem 1.8.
+
+**Verification limits:** The coefficient and the two-primary conclusion suffice to exhaust the order supplied by the additional quotient identity. The assertion on the full group remains conditional.
 
 ### ARITH-HECKE-FOUR-COMPARISON
 

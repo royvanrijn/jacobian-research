@@ -33,10 +33,9 @@
 One integral cusp form of weight $3/2$ and level $1724$ realizes
 the uniform distribution on every binary linear code. Each bit reads one
 coefficient at a squarefree index with a common moving prime.
-For dimension at most $h$ the fixed primes can be chosen
-before the code or its length. For $h\ge3$
-the minimum number of fixed primes equals the shortest length of a
-minimal binary code of dimension $h$. Marking the complement
+One fixed pool works through dimension
+$h$. For $h\ge3$ its minimum size equals the shortest length of
+a minimal binary code of dimension $h$. Marking the complement
 coset gives
 $m(10,2)=29$, $m(11,2)\ge32$ and $m(12,2)\ge35$.
 Optimizing separately, the least
@@ -48,13 +47,12 @@ give all minors of a uniform binary matrix. Under affine restrictions
 on its entries we read any Boolean map and realize the uniform law
 on any set of $2^k$ words. For arbitrary word length the optimal
 worst-case factor count per minor is of order $2^{k/2}/\sqrt{k}$.
-Five factors suffice for the Nordstrom--Robinson code and six
-for the Gray images of the quaternary Kerdock duals.
+The Nordstrom--Robinson code needs five factors. Its bits prescribe
+two-Selmer dimensions, and a common further twist gives independent
+geometric exponents on the surviving planes.
 With one moving prime and vanishing first bit, the next bit gives
-every binary linear code uniformly
-on a set of primes of relative density $3/4$. The parity code
-$(x,y,x+y)$ makes this sharp for selection by adjacencies and
-congruences.
+all binary linear codes at relative density $3/4$, sharp for the
+parity code under adjacency and congruence selection.
 \end{abstract}
 \maketitle
 
@@ -96,7 +94,7 @@ odd-cardinality subset $S\subset F$ and read
 \end{equation}
 The quotient is an integer. Repeated subsets are allowed. Each bit
 must itself be a reading, even a coordinate identically zero.
-Except in Sections~7.4--7.7, a code means a subspace of $\F^m$ with
+Except in Sections~7.4--7.8, a code means a subspace of $\F^m$ with
 its coordinates in the given order. We call $F$ universal through dimension $h$ if every such code
 of dimension at most $h$, for every finite $m$, can be obtained with
 all outputs in the code and all words equally frequent in natural
@@ -182,6 +180,13 @@ We determine the least minor orders for Gray readings in
 given generator digits and obtain bounds for both the Kerdock
 family and its quaternary dual
 (Proposition~\ref{prop:octacode} and Theorem~\ref{thm:gray}).
+
+The same words prescribe the two-Selmer dimensions of a list
+of twists. A complementary minor equal to one keeps every
+kernel of a singular reading two-dimensional in the prime graph.
+Theorem~\ref{thm:sha} uses these minors to separate the pairings
+on the planes. One further common twist then gives a joint law
+for the complete two-primary Tate--Shafarevich groups.
 
 Section~\ref{sec:next} returns to one moving prime and asks
 what the next bit can do when the matching parity is always zero.
@@ -1716,6 +1721,186 @@ message digits. Minimizing over all bijections onto the words
 is a different question. None of these changes of representation
 alters the distances within a given code.
 
+\subsection{From a word to groups of twists}
+
+A zero determinant detects a nonzero Selmer group. To know its
+dimension we need a little more. Suppose each selected square
+$N_i$ of order $s_i\ge1$ has a specified cell whose complementary
+minor is one on the whole affine restriction. Thus deleting the
+cell's row and column leaves an invertible matrix. For the joint
+law below we also ask that the cell lie in no other selected square.
+This second condition will separate the pairings even when the
+twists share primes.
+
+Write $n_i$ for the index of the square and $b_i=\det N_i$.
+Put $X(D)=\operatorname{Sha}(E_D/\Q)[2^\infty]$ and
+$G_r=(\Z/2^r\Z)^2$ for $r\ge0$, with $G_0=0$.
+After fixing the original primes, call a positive squarefree
+integer $a$ admissible if all its primes are odd, good for all
+$E_{-n_i}$ and act as three-cycles on $V$, and $a$ is locally
+square at two and at every bad prime of the list.
+
+\begin{theorem}[Selmer dimensions and complete two-primary groups]\label{thm:sha}
+Under the complementary minor condition alone, for every tuple
+of the original primes,
+\[
+ \dim_{\F}\Sel_2(E_{-n_i})=2(1-b_i).
+\]
+For $c(n_i)\ne0$ the rank is zero and
+$X(-n_i)\simeq G_{v_2(c(n_i))-s_i}$. Neither assertion restricts
+the moving edges.
+
+Suppose also that the specified cells lie in no other selected
+square. Fix the tuple and vary one common admissible $a$ in
+increasing order. The dimensions persist. With relative density
+one all ranks are zero and the groups $X(-an_i)$ have the following
+joint law. A one gives the trivial group. At the zeros the
+groups are independently $G_{r_i}$ with
+\[
+  \Pr(r_i=j)=2^{-j}\quad(j\ge1),\qquad v_2(c(an_i))=s_i+r_i,
+\]
+where $r_i=0$ at the ones. For a prescribed finite tuple of
+exponents the same relative density $2^{-\sum_i r_i}$ holds
+among products of exactly $h$ primes for any fixed
+$h\ge\max(1,\max_i r_i)$.
+\end{theorem}
+
+\begin{proof}
+The corank of $N_i$ is $1-b_i$. An alternating form on a space
+of dimension at most one vanishes. Proposition~\ref{prop:profiles}
+therefore gives the first assertion, with the bits of
+Theorem~\ref{thm:minors}. The path cofactors of
+Corollary~\ref{cor:nonlinear} meet both conditions when given
+separate rows. Deleting the source row and sink column leaves a unit
+triangular matrix on the internal vertices. For
+Proposition~\ref{prop:octacode} use the entry opposite the pivot
+in each two by two square, or the whole entry for a singleton.
+In the rectangles of Theorem~\ref{thm:gray} use the last entry
+of each output row. The smaller total pool using shared paths
+still has unit complementary minors, but the source and sink
+cell is shared.
+
+For the length formula we may already include $a$, allowing
+$a=1$. The product $a$ is coprime to every $n_i$ since the
+primes dividing $n_i$ are bad for its twist. It is $1\bmod8$,
+and $(a/431)=1$ by the sign character of the two-division field.
+Thus $-an_i$ is again an odd negative fundamental discriminant
+inert at 431. Each added three-cycle contributes zero to the local
+sum. Proposition~\ref{prop:theta} and Theorem~\ref{thm:ordinary}
+give
+\[
+ \ell\Sel_{2^\infty}(E_{-an_i}/\Q)=2v_2(c(an_i))-2s_i .
+\]
+Finite length forces rank zero by Kummer and identifies this
+Selmer group with $X(-an_i)$. Its Cassels--Tate pairing is
+perfect and alternating \cite[Corollary 7]{PS}, since the origin
+gives a rational theta divisor and the two-primary divisible part
+vanishes. Thus it has cyclic factors in equal pairs. Indeed a maximal-order element pairs with an
+element of the same order to a value of that order. Split off
+this nondegenerate pair and iterate. For dimension zero or two
+on the subgroup killed by two, the length therefore determines
+the group. This proves the assertion at $a=1$.
+
+Here are the precise inputs for the joint assertion from
+\cite[Vol.~IV, Theorems G and H and the lifting rule before G]{Book}.
+Take a fixed finite nonempty list of elliptic curves over $\Q$
+with a common Weil-pairing preserving marking of their two-torsion
+of image $S_3$. Use the above admissibility condition for this
+list, with local squareness imposed on the product. Write
+$S_i$ for the original marked two-Selmer spaces. Theorem G keeps
+them fixed. If the exterior squares inject jointly into the
+exterior square of their sum, the first pairings are independent
+uniform alternating forms. More precisely G gives a translate of
+the restrictions of a uniform functional on the sum of the
+exterior squares, which gives this product law under injectivity.
+
+For the twists put $D_{i,j}=\Sel_{2^j}$ and
+$F_{i,j}=2^{j-1}D_{i,j}\subseteq S_i$. On $F_{i,j}$ pair a lift
+in $D_{i,j}$ against the second argument by Cassels--Tate on
+their images in $\operatorname{Sha}$. The lifting rule gives an
+alternating form with radical $F_{i,j+1}$. Theorem H gives
+independent uniform alternating forms at each fixed step $j\ge2$
+conditional on any positive-density earlier history under the same
+injectivity hypothesis. These assertions are relative to maximum
+conductor order, also for exactly $h$ prime factors through step
+$h$. In our family each conductor is multiplied by $a^2$, so the
+ordering is precisely by $a$.
+
+The original twists have the required common marking since
+twisting acts trivially on $V$ and preserves the Weil pairing.
+The kernel
+identification in Section~\ref{sec:switch} uses the same classes
+in $H^1(\Q,V)$, independent by ramification. Extend the kernel
+vectors by zero off the selected vertices. For $b_i=0$ a basis
+of the plane $S_i$ in fixed and moving coordinates has the form
+\[
+      (l,0),\quad (z,r),\qquad
+      N_i^{\mathsf T}l=0,\quad N_i r=0,\quad
+      N_i^{\mathsf T}z=B[J_i,J_i]r ,
+\]
+where $J_i$ is the moving column set and $l,r$ are nonzero.
+Solubility follows from $r^{\mathsf T}B[J_i,J_i]r=0$.
+The coordinates of $l$ and $r$ at the specified row and column
+are both one, by invertibility after deletion. Thus the exterior
+product of the basis vectors has coefficient one on that pair
+of vertices. Every other plane has coefficient zero there.
+Consequently
+\[
+ \bigoplus_i\bigwedge^2 S_i\longrightarrow
+             \bigwedge^2\Big(\sum_i S_i\Big)
+ \quad\text{is injective}.
+\]
+
+On a plane there is therefore one fair bit at each step
+until the first one. A first one at step $j$ kills the radical.
+Rational points modulo two lift at every step, so the rank is
+zero. An element of order $2^{j+1}$ in the direct limit would
+give a nonzero element of $F_{i,j+1}$. Hence the group is killed
+by $2^j$, and $F_{i,j}$ of dimension two forces both factors to
+have order $2^j$. Thus the prescribed stopping
+times have the stated product mass. In the unrestricted count
+the upper density of at least one plane still surviving after $h$
+steps is at most $\#\{i:b_i=0\}2^{-h}$. This proves the density-one
+assertion without assuming finiteness in advance.
+\end{proof}
+
+For the Nordstrom--Robinson readings the original restriction
+therefore gives 256 dimension profiles, each of conditional mass
+$1/256$. For instance the eleventh bit of the six by four example
+uses
+\[
+  77797239=3\cdot13\cdot181\cdot103\cdot107,\qquad
+  N_{11}=\begin{pmatrix}1&1\\0&0\end{pmatrix},\qquad
+  c(77797239)=-32 .
+\]
+The dimension is two and the length is $2\cdot5-4=6$, giving
+$X(-77797239)\simeq(\Z/8\Z)^2$.
+
+The original affine equations alone do not set the heights.
+For a finite illustration without extra factors take the three
+by eight array with fixed primes $(13,73,137)$. For every message
+there is a tuple with moving primes at most $4999$ for which
+all sixteen ranks vanish and $X(-n_i)\simeq G_{1-b_i}$ throughout.
+The supplement verifies this by the additional tests
+$2^{s_i+2}\nmid c(n_i)$. This search gives no frequency assertion.
+
+There is also a way to require a prescribed height at the zeros
+without biasing the word. In the iterated law count $a$ first for
+each fixed tuple, then take the original prime limits. Asking for
+height $j\ge1$ at every zero would weight a word with $z$ zeros
+by $2^{-jz}$. Instead include the complement of each bit. Duplicate
+its specified row on a fresh row and toggle the specified cell.
+The complementary minor is one, so this adds one to the determinant.
+The new cell in each copy and the original specified cells still
+belong to just one square each. These added row conditions are
+affine and have the same number of completions at every input.
+Now exactly one of each pair of bits is zero. For $\ell$ original
+readings the event that every pair gives one trivial group and
+one $G_j$, in either order, has relative density $2^{-j\ell}$
+for every input. Hence the conditional law of the input is unchanged.
+This works even with exactly $j$ auxiliary factors. It gives no
+uniform error estimate as the original primes grow.
+
 \section{Codes in the next bit}\label{sec:next}
 
 Suppose the bit in \eqref{eq:bit} is identically zero. Can the
@@ -2549,6 +2734,15 @@ repeated indices, using 126 pair checks and 124 five-factor
 indices. It also checks the two determinant constructions for
 small generators and the binary bases through dimension ten.
 
+For Section~7.8 it verifies the complementary minors and the
+Selmer dimensions for both arrays. The additional table with
+fixed primes $13,73,137$ uses 190 distinct output indices.
+The checker counts each coefficient directly and tests the
+valuations. The group interpretation uses the length and pairing
+arguments in the paper. A separate two-descent with PARI/GP
+checks the dimensions and first pairings at these indices and
+at $77797239$.
+
 For Section~\ref{sec:small} the script tests all 1023 hyperplanes
 and verifies the weight identities as linear relations over
 $\Q$. It applies the listed distance bounds to the seventeen rows.
@@ -2926,6 +3120,8 @@ quadratic twists of elliptic curves over $\Q$,
 \bibitem{PS} B. Poonen and M. Stoll, The Cassels--Tate pairing on
 polarized abelian varieties,
 \href{https://arxiv.org/abs/math/9911267}{arXiv:math/9911267}.
+\bibitem{Book} R. van Rijn, Hecke Algebras and Arithmetic at 2,
+Vol.~IV, 2026, \href{https://doi.org/10.5281/zenodo.25601687}{doi:10.5281/zenodo.25601687}.
 \bibitem{Smith} A. Smith, The congruent numbers have positive natural
 density, \href{https://arxiv.org/abs/1603.08479v2}{arXiv:1603.08479v2}.
 \bibitem{SmithI} A. Smith, The distribution of $\ell^\infty$-Selmer groups in

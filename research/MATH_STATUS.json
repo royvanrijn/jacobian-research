@@ -171218,7 +171218,7 @@
             },
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
-              "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+              "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
               "locator": "Sections 5–6 and Appendix A, coefficient normalization and local lines"
             },
             {
@@ -171419,6 +171419,168 @@
               "path": "combinatorics/replay/check_pfaffian_coefficients.py",
               "sha256": "79836a622c1181553b98357d91cf27b76de9c205e532490d68bed4cc08256612"
             },
+            {
+              "path": "../unpublished/universal-binary-codes/verify.py",
+              "sha256": "bc745f26244482ea37587871507af32a494ad511d63daa83bc2c88aa5e2850b6"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
+              "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe"
+            }
+          ]
+        },
+        {
+          "checker": "../unpublished/universal-binary-codes/gray.py",
+          "artifact_hash": "sha256:a89b1b3efdb279c2345b6687a6ffefb5a271fb55788208dc39b18021107fbf96",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "../unpublished/universal-binary-codes/main.tex",
+          "state": "proved",
+          "evidence": [
+            "../unpublished/universal-binary-codes/gray.py",
+            "../unpublished/universal-binary-codes/verify.py",
+            "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp"
+          ],
+          "id": "ARITH-UBC-SHA",
+          "title": "Selmer dimensions and two-primary groups for nonlinear code readings",
+          "scope": "For a family of square readings with a private cell of unit cofactor for each, the bit b gives two-Selmer dimension 2(1−b) without a restriction on edges among the moving primes. This applies to the path, bordered Gray and Nordstrom–Robinson constructions. For each fixed tuple take a common positive squarefree multiplier m supported on good three-cycle primes, locally square at two and all bad primes. In relative density one the ranks vanish simultaneously. The two-primary groups are trivial on ones and (ℤ/2^rℤ)² on zeros with independent mass 2^(−r), r≥1. Each finite atom retains its mass at a fixed positive prime count at least its largest stopping level. On a stop at r the coefficient valuation is the minor order plus r. For the unmultiplied twist by −77,797,239 the two-primary group is (ℤ/8ℤ)².",
+          "proof_type": "written with finite examples",
+          "verification_note": "The finite checks use the Gray examples and exact ternary coefficients. The independent law uses the marked spaces and Vol. IV, Theorems G and H. The multiplier law fixes the original tuple and is distinct from sampling the prime adjacencies. No assertion on the odd-primary part follows from this law.",
+          "sources": [
+            {
+              "path": "../unpublished/universal-binary-codes/main.tex",
+              "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
+              "locator": "thm:sha, Theorem 7.9 and the Nordstrom–Robinson application"
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "../unpublished/universal-binary-codes/verify.py",
+              "sha256": "bc745f26244482ea37587871507af32a494ad511d63daa83bc2c88aa5e2850b6"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
+              "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Two-Selmer dimension",
+              "sense": "exact",
+              "expression": "2(1−b)",
+              "domain": "Bit b of a square prime reading with a unit cofactor",
+              "units": "binary dimensions"
+            },
+            {
+              "quantity": "Simultaneous rank-zero relative density",
+              "sense": "exact",
+              "value": 1,
+              "domain": "Fixed coded tuple with private unit cofactors, all admissible common squarefree multipliers",
+              "units": "proportion"
+            },
+            {
+              "quantity": "Relative mass of a prescribed stopping tuple",
+              "sense": "exact",
+              "expression": "2^(−Σrᵢ)",
+              "domain": "Fixed readings with private unit cofactors and positive stops rᵢ for the zero bits, over admissible common multipliers",
+              "units": "proportion"
+            },
+            {
+              "quantity": "Coefficient valuation at two",
+              "sense": "exact",
+              "expression": "s+r",
+              "domain": "Order-s reading at a finite stop r for an admissible common multiplier",
+              "units": "valuation"
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_sha_tables.py",
+          "artifact_hash": "sha256:a44c0dc977f717436a4d634b98dbe3e16ef7390cfbcb0b45c899966b33964369",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_SHA_TABLES.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_sha_tables.py"
+          ],
+          "id": "ARITH-HECKE-SHA-TABLES",
+          "title": "One varying prime for a finite table of two-primary Tate–Shafarevich groups",
+          "scope": "At fixed height H a single varying transposition prime realizes simultaneous tables of paired two-primary cyclic factors at rank zero, with positive upper density for every assignment through H. With fixed slots and 2^k inputs the number of old vertices can be O(2^(k/2)), sharp in order for dense targets under joint exterior-square independence. For the 256 Nordstrom–Robinson words, 104 old vertices and 2H−1 extra fixed primes suffice to prescribe independently the 2,048 nontrivial pairs of cyclic factors through H.",
+          "proof_type": "written with finite examples",
+          "verification_note": "The finite replay checks the combinatorics of the arrays. The one-prime assertion uses the simultaneous finite-height theorem. It does not give a natural density for arbitrary higher histories or a single preparation for unbounded heights.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SHA_TABLES.md",
+              "sha256": "3eb576f4fcf6ad04bd9cda1c769168e6dd91d1f21159ed712a4ecff13e4c4bda",
+              "locator": "Finite tables, pool bounds and the Nordstrom–Robinson example"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Sufficient number of old vertices",
+              "sense": "upper",
+              "expression": "O(2^(k/2))",
+              "domain": "One-prime tables on 2^k inputs with a fixed number of slots",
+              "units": "primes"
+            },
+            {
+              "quantity": "Necessary number of old vertices",
+              "sense": "lower",
+              "expression": "Ω(2^(k/2))",
+              "domain": "Dense tables on 2^k inputs requiring joint exterior-square independence",
+              "units": "primes"
+            },
+            {
+              "quantity": "Sufficient number of old vertices",
+              "sense": "upper",
+              "value": 104,
+              "domain": "Entire Nordstrom–Robinson table with 2,048 independently prescribed pairs",
+              "units": "primes"
+            },
+            {
+              "quantity": "Sufficient number of extra fixed vertices",
+              "sense": "upper",
+              "expression": "2H−1",
+              "domain": "One-prime simultaneous tables of height H≥1",
+              "units": "primes"
+            }
+          ]
+        },
+        {
+          "checker": "../unpublished/universal-binary-codes/gray.py",
+          "artifact_hash": "sha256:a89b1b3efdb279c2345b6687a6ffefb5a271fb55788208dc39b18021107fbf96",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_SHA_TABLES.md",
+          "state": "proved",
+          "evidence": [
+            "../unpublished/universal-binary-codes/gray.py",
+            "../unpublished/universal-binary-codes/verify.py",
+            "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp"
+          ],
+          "id": "ARITH-HECKE-SHA-TABLES-FULL",
+          "title": "Whole groups for a twist and a finite array under the elliptic quotient hypothesis",
+          "scope": "Assuming the elliptic quotient identity of 25 December 2026, Theorem 1.8, the full Tate–Shafarevich group of the twist by −77,797,239 of the base curve of conductor 431 is (ℤ/8ℤ)². A finite array on fixed primes 89 and 13 with eight possible moving primes reads the Nordstrom–Robinson words using trivial groups and (ℤ/2ℤ)², allowing repeated indices.",
+          "proof_type": "written with finite examples",
+          "verification_note": "The coefficient and the two-primary conclusion suffice to exhaust the order supplied by the additional quotient identity. The assertion on the full group remains conditional.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SHA_TABLES.md",
+              "sha256": "3eb576f4fcf6ad04bd9cda1c769168e6dd91d1f21159ed712a4ecff13e4c4bda",
+              "locator": "Corollary (Whole groups, conditional)."
+            }
+          ],
+          "additional_checkers": [
             {
               "path": "../unpublished/universal-binary-codes/verify.py",
               "sha256": "bc745f26244482ea37587871507af32a494ad511d63daa83bc2c88aa5e2850b6"
@@ -199610,6 +199772,8 @@
         "The Rado graph at 431 uses every odd prime with (p/431)=−1. The central-value graph, fixed-prefix densities in compatible progressions and perfect matching rule follow without a BSD assumption. An ordinary two-adic comparison covers every odd fundamental discriminant prime to 431, using a quartic-layer computation and Kato’s divisibility away from two.",
         "Exact valuation colours at 431 use squarefree vertex labels with one transposition prime each. They realize every countable array in one sequence, with simultaneous minimal Selmer corank on all subproducts. The finite distribution for a common auxiliary twist and the constructed extension density have different denominators. Prescribing all exact weights on bare prime pairs remains open here.",
         "At 431, moving first pairings on bare prime rows have a quartic residue formula. The joint first-bit law and arbitrary graphs with valuation-two nonedges use (C). All nine rows through weight two against 13 and 3461 are certified without (C). Disjoint finite graphs need at most ceil(H/2) auxiliary factors per vertex for H≥1. For the original countable sequence the accepted Selmer converse gives ranks 0 and 1 on every subproduct of both signs. The exact leading terms use a separate conditional BSD input.",
+        "For coded minors at 431 with a private cell of unit cofactor, a bit b gives two-Selmer dimension 2(1−b), regardless of the moving edges. For each fixed tuple, admissible common squarefree twists by three-cycle primes give independent geometric exponents on the zero bits and trivial two-primary groups on the ones, with simultaneous rank zero in relative density one.",
+        "For a whole finite table at 431 one varying transposition prime realizes simultaneous two-primary groups at rank zero with positive upper density at fixed height H. The Nordstrom–Robinson table uses 104 old primes plus 2H−1 auxiliaries to prescribe 2,048 exponents. The full group at −77,797,239 is (ℤ/8ℤ)² under the elliptic quotient hypothesis. Its two-primary part needs no such hypothesis.",
         "At odd semistable conductor with S3 two-torsion, the Rado test is exactly base two-Selmer vanishing, negative discriminant and odd Tamagawa numbers. The full Selmer construction has positive lower density by height. One layer detects μ=0 with bounded λ. The six models have μ=0 on all odd fundamental twists of both signs. The exact λ formula and central comparison here use coprime twists. Five models give the graph. Smith gives positive density within their twist families on base-dependent progressions. The central result by height is conditional.",
         "The integral cyclotomic main conjecture at 2 holds for the six specified models at 307, 431, 433, 503, 537 and 741 and every odd fundamental twist prime to the respective conductor. The algebraic layer bound alone gives Burungale–Tian (RF). For these six residual modules the strict dyadic kernel vanishes throughout the tower. Uniform determinant denominators use Theorem 4.8 only for admissible families.",
         "For full S3 image over a number field, finite averages prescribe any fixed sequence of higher alternating pairings when the exterior squares inject jointly. With even initial two-Selmer dimension this gives rank zero and arbitrary doubled finite two-primary groups on every nonempty finite product. Smith already gives unrestricted single-curve existence. The support bound and common multipliers here are internal arguments without a density claim.",
@@ -202227,7 +202391,7 @@
             },
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
-              "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+              "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
               "locator": "Section 3.1, systematic strong blocking set"
             }
           ],
@@ -202306,7 +202470,7 @@
             },
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
-              "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+              "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
               "locator": "Sections 3.2 and 3.3, factor bound"
             }
           ],
@@ -202385,7 +202549,7 @@
             },
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
-              "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+              "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
               "locator": "prop:small"
             }
           ],
@@ -202447,7 +202611,7 @@
           "sources": [
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
-              "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+              "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
               "locator": "Section 4, lem:split, and the odd circuit construction"
             }
           ]
@@ -202471,7 +202635,7 @@
           "sources": [
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
-              "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+              "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
               "locator": "Appendix C.1, prop:rankcost, including the zero reading and (*)"
             }
           ]
@@ -202497,7 +202661,7 @@
           "sources": [
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
-              "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+              "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
               "locator": "Appendix C.3, the shortening and coset enumeration"
             }
           ]
@@ -202526,12 +202690,12 @@
           "sources": [
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
-              "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+              "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
               "locator": "Section 4, thm:jointcost and the ten constructions, Appendix C.2–C.4 for necessity"
             },
             {
               "path": "../unpublished/universal-binary-codes/LITERATURE.md",
-              "sha256": "909c382e426918b9b380a4cf9dde200275eceefeb9fc7c2c4c890c0b2554a60d",
+              "sha256": "6674e536e94288b3864869fc928cbbf5c9d9da2def1a497413450d45d45a01ba",
               "locator": "Joint pool size and number of factors, imported lengths and uniqueness"
             }
           ],
@@ -202569,7 +202733,7 @@
           "sources": [
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
-              "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+              "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
               "locator": "Section 8.2, lem:rowform"
             }
           ]
@@ -202593,7 +202757,7 @@
           "sources": [
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
-              "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+              "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
               "locator": "Section 8.3, lem:keepform"
             }
           ]
@@ -202619,7 +202783,7 @@
           "sources": [
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
-              "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+              "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
               "locator": "Section 8, thm:next, plane test and proof in Section 8.4"
             }
           ]
@@ -202764,7 +202928,7 @@
           "sources": [
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
-              "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+              "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
               "locator": "Section 4, lem:marker, both weight inequalities and the extra coordinate"
             }
           ]
@@ -202791,7 +202955,7 @@
           "sources": [
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
-              "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+              "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
               "locator": "Section 4, prop:marker, the length-32 polynomial and the even subcodes at lengths 29 and 35"
             }
           ],
@@ -202825,12 +202989,12 @@
           "sources": [
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
-              "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+              "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
               "locator": "Section 4, The remaining rows, conditional on the specified ordinary distance exclusions"
             },
             {
               "path": "../unpublished/universal-binary-codes/LITERATURE.md",
-              "sha256": "909c382e426918b9b380a4cf9dde200275eceefeb9fc7c2c4c890c0b2554a60d",
+              "sha256": "6674e536e94288b3864869fc928cbbf5c9d9da2def1a497413450d45d45a01ba",
               "locator": "Minimal lengths and the complement coset, all seventeen input rows and the external assumptions"
             }
           ],
@@ -203918,7 +204082,7 @@
           "sources": [
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
-              "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+              "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
               "locator": "thm:minors, Section 7.1, and its Grassmannian and matroid consequences"
             }
           ],
@@ -203951,7 +204115,7 @@
           "sources": [
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
-              "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+              "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
               "locator": "prop:profiles and the odd-cardinality variant, Sections 7.1–7.2"
             }
           ],
@@ -203981,7 +204145,7 @@
           "sources": [
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
-              "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+              "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
               "locator": "thm:joint, Section 7.3, test of each nontrivial sign product"
             }
           ]
@@ -204005,7 +204169,7 @@
           "sources": [
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
-              "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+              "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
               "locator": "cor:nonlinear, Section 7.4, proof and degree bound"
             }
           ]
@@ -204031,7 +204195,7 @@
           "sources": [
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
-              "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+              "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
               "locator": "thm:nonlinearcost, Section 7.5"
             }
           ],
@@ -204068,7 +204232,7 @@
         },
         {
           "checker": "../unpublished/universal-binary-codes/gray.py",
-          "artifact_hash": "sha256:5fef8743cd772d615b33ef696e6a586f2663c7b782ac3604cb81b4836502875c",
+          "artifact_hash": "sha256:a89b1b3efdb279c2345b6687a6ffefb5a271fb55788208dc39b18021107fbf96",
           "independent_replay": false,
           "formal_verification": false,
           "external_review": false,
@@ -204089,7 +204253,7 @@
           "sources": [
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
-              "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+              "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
               "locator": "prop:octacode, Proposition 7.7 and the prime example"
             }
           ],
@@ -204143,7 +204307,7 @@
         },
         {
           "checker": "../unpublished/universal-binary-codes/gray.py",
-          "artifact_hash": "sha256:5fef8743cd772d615b33ef696e6a586f2663c7b782ac3604cb81b4836502875c",
+          "artifact_hash": "sha256:a89b1b3efdb279c2345b6687a6ffefb5a271fb55788208dc39b18021107fbf96",
           "independent_replay": false,
           "formal_verification": false,
           "external_review": false,
@@ -204164,7 +204328,7 @@
           "sources": [
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
-              "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+              "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
               "locator": "thm:gray, Theorem 7.8 and proof"
             }
           ],
@@ -584544,7 +584708,7 @@
           },
           {
             "path": "../unpublished/universal-binary-codes/main.tex",
-            "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+            "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
             "locator": "lem:simplex"
           }
         ]
@@ -584566,7 +584730,7 @@
           },
           {
             "path": "../unpublished/universal-binary-codes/main.tex",
-            "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+            "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
             "locator": "lem:force"
           }
         ]
@@ -584590,7 +584754,7 @@
           },
           {
             "path": "../unpublished/universal-binary-codes/main.tex",
-            "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+            "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
             "locator": "Theorem 4.4 and Appendix C, constant count at nine and the general test"
           }
         ],
@@ -584980,7 +585144,7 @@
           },
           {
             "path": "../unpublished/universal-binary-codes/main.tex",
-            "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+            "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
             "locator": "Sections 5 and 7, A.1, A.3 and Appendix B"
           }
         ],
@@ -584998,7 +585162,7 @@
         "sources": [
           {
             "path": "../unpublished/universal-binary-codes/main.tex",
-            "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+            "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
             "locator": "prop:theta, Section 5"
           }
         ]
@@ -585015,7 +585179,7 @@
         "sources": [
           {
             "path": "../unpublished/universal-binary-codes/main.tex",
-            "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+            "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
             "locator": "thm:ordinary, equation (6) and Appendix A"
           }
         ]
@@ -585032,7 +585196,7 @@
         "sources": [
           {
             "path": "../unpublished/universal-binary-codes/main.tex",
-            "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+            "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
             "locator": "thm:graph, Sections 2 and 6"
           }
         ]
@@ -585049,7 +585213,7 @@
         "sources": [
           {
             "path": "../unpublished/universal-binary-codes/main.tex",
-            "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+            "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
             "locator": "thm:main, Sections 1–3"
           }
         ]
@@ -585561,7 +585725,7 @@
         "sources": [
           {
             "path": "../unpublished/universal-binary-codes/main.tex",
-            "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+            "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
             "locator": "Section 6.1, single-prime classes and the identification before Section 6.2"
           }
         ]
@@ -585578,7 +585742,7 @@
         "sources": [
           {
             "path": "../unpublished/universal-binary-codes/main.tex",
-            "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+            "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
             "locator": "lem:edges, Section 7.3, cubic characters and ninth moment"
           }
         ]
@@ -586283,7 +586447,7 @@
         "sources": [
           {
             "path": "../unpublished/universal-binary-codes/main.tex",
-            "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+            "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
             "locator": "Section 4, proof of Lemma 4.2, the support and zero columns"
           },
           {
@@ -900693,7 +900857,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+          "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
           "locator": "prop:theta, Section 5"
         },
         "assessment": "The two packets and their stabilizers give the class sum divided by the unit index. Taking the ratio removes both the absolute normalization and the common norm."
@@ -900712,7 +900876,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+          "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
           "locator": "thm:ordinary, equation (6) and Appendix A"
         },
         "assessment": "The translated symbols are normalized at −3. Matching degrees remove the missing integral factor in rational divisibility. Local errors are bounded in order in the tower and retained in (16) at augmentation. This route needs no small-conductor absolute BSD calculation."
@@ -900732,7 +900896,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+          "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
           "locator": "thm:graph, Sections 2 and 6"
         },
         "assessment": "The reference at −3 supplies base vanishing. Transposition lines give one alternating matrix, and the cocycle image over the residual field supplies uniform lifts after adjoining roots of unity."
@@ -900747,7 +900911,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+          "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
           "locator": "thm:main, Sections 1–3"
         },
         "assessment": "Standalone argument in Sections 2–3. The matching expansion forces a full subspace of rows, hence a strong blocking set. The maximum weight bound and paired triples attain the separate factor optimum. The auxiliary prime is absent from the model readings."
@@ -901204,7 +901368,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+          "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
           "locator": "Section 6.1, single-prime classes and the identification before Section 6.2"
         },
         "assessment": "Vanishing at the reference twist and the transverse local conditions produce the single-prime basis and its localization matrix. Reciprocity makes the matrix symmetric with zero diagonal."
@@ -901222,7 +901386,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+          "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
           "locator": "lem:edges, Section 7.3, cubic characters and ninth moment"
         },
         "assessment": "Restrict the single-prime classes to quadratic characters over the cubic field. Their pairwise products remain nontrivial by the joint image in Section 6.2. Complete a ninth moment on products of balanced prime generators using ray periodicity."
@@ -901237,7 +901401,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+          "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
           "locator": "thm:minors, Section 7.1, and its Grassmannian and matroid consequences"
         },
         "assessment": "Forbid edges within the fixed set. Every equal-sided matching is then crosswise, with the factor 3 determined by the parity of the order. The prime law applies one column at a time."
@@ -901253,7 +901417,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+          "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
           "locator": "prop:profiles and the odd-cardinality variant, Sections 7.1–7.2"
         },
         "assessment": "The possible second components form the radical of the restricted form. The kernel of projection has dimension a−rank N."
@@ -901269,7 +901433,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+          "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
           "locator": "thm:joint, Section 7.3, test of each nontrivial sign product"
         },
         "assessment": "Apply the two-variable estimate after fixing all but the endpoints of one moving edge. The other weights separate, and finite sign expansion gives the law."
@@ -901284,7 +901448,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+          "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
           "locator": "cor:nonlinear, Section 7.4, proof and degree bound"
         },
         "assessment": "Encode paths by a determinant with affine entries. Impose all entries on one matrix of prime adjacencies and count the input fibres using the uniform matrix law. A nonempty affine space has power-of-two size. Multilinear reduction cannot increase determinant degree."
@@ -901299,7 +901463,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+          "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
           "locator": "thm:nonlinearcost, Section 7.5"
         },
         "assessment": "Count all truth tables on a common support, using affine restriction to retain enough words. Decision trees bound the total number of primes. Two subset trees with shifted variables bound minor order, and a common collection of rows bounds the prime count at that order."
@@ -901314,7 +901478,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+          "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
           "locator": "prop:octacode, Proposition 7.7 and the prime example"
         },
         "assessment": "Use the Gray digits of a systematic octacode generator. Each nontrivial carry needs one product of linear forms, giving minors of order two. The simultaneous minors theorem supplies the density by counting eight systematic bits and one free cell in 24 entries. The linear distance bound excludes affine readings alone. A distance-distribution inequality bounds the size for all codes."
@@ -901330,7 +901494,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+          "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
           "locator": "thm:gray, Theorem 7.8 and proof"
         },
         "assessment": "The carry has polar rank 2⌊w/2⌋. A sum of products gives the upper bound, and an affine space of zeros forced by a kernel vector gives the converse. Use the affine hyperplane of Kerdock residue columns and a basis of affine planes with at most four incidences per point for the extended Hamming residue. Compare shared matrix constructions with lower bounds on the matrix size and use the simultaneous minors theorem."
@@ -901560,7 +901724,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+          "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
           "locator": "Section 4, lem:marker"
         },
         "assessment": "Append a zero coordinate and adjoin the vector of all ones. The added bit distinguishes the two cosets and compensates for the possible weight k−1 in the complement."
@@ -901575,7 +901739,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+          "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
           "locator": "Section 4, prop:marker"
         },
         "assessment": "Use dual-weight nonnegativity in dimension eleven. In even dimension apply quadratic sign sums to the even subcode, treating its possible zero column separately. Test the length-29 columns in all hyperplanes."
@@ -901590,7 +901754,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+          "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
           "locator": "Section 4, prop:marker, dimension ten"
         },
         "assessment": "Specialize the weight proof and the explicit hyperplane witness to dimension ten."
@@ -901605,7 +901769,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+          "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
           "locator": "Section 4, The remaining rows"
         },
         "assessment": "This is an implication from the two stated distance inputs. Parity extension and shortening reduce dimensions thirteen and fourteen to length 41. The residual at weight seventeen reduces dimension seventeen to length 35."
@@ -901621,7 +901785,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+          "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
           "locator": "Section 4, lem:split"
         },
         "assessment": "Omit the active part of the hyperplane basis and include its helper part. The kernel determines the reading independently of helper edges."
@@ -901640,7 +901804,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+          "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
           "locator": "Appendix C.1, prop:rankcost"
         },
         "assessment": "The full eligible matrix gives the upper rank. The radical on the requested support gives the least count. A bound on active length supplies zero."
@@ -901655,7 +901819,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+          "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
           "locator": "Appendix C.3, from the weight bounds through all three coset splits"
         },
         "assessment": "Shorten on nine columns and exhaust the shortened codes and extensions by three lines. Every orbit identification uses a checked coordinate permutation."
@@ -901677,7 +901841,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+          "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
           "locator": "Section 4, thm:jointcost, and Appendix C"
         },
         "assessment": "The maximum active word forces independent lines in the stated cases. The shortening exclusion prevents joint attainment at nine and ten. Basis exchange constructs the upper bounds. The unique dimension-six generator gives the constant-count obstruction."
@@ -901827,6 +901991,67 @@
         "assessment": "Weighted inversion bounds the mean total variation over fixed choices after taking the prime limsup. One prefix recurs along unbounded cutoffs. Pairing radicals read off the cyclic factors and the ordinary comparison reads off the valuation."
       },
       {
+        "id": "RULE-ARITH-UBC-SHA",
+        "premises": [
+          "COMB-UBC-SELMER-PROFILES",
+          "COMB-UBC-MINORS",
+          "ARITH-UBC-THETA-RATIO",
+          "ARITH-UBC-ORDINARY-RATIO",
+          "COMB-UBC-NONLINEAR",
+          "COMB-UBC-OCTACODE",
+          "COMB-UBC-GRAY",
+          "EXT-HECKE-ELLIPTIC-ALTERNATION",
+          "ARITH-UBC-GRAPH-KERNEL",
+          "ARITH-HECKE-JOINT-PAIRINGS",
+          "ARITH-HECKE-SECOND-PAIRINGS"
+        ],
+        "conclusion": "ARITH-UBC-SHA",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "../unpublished/universal-binary-codes/main.tex",
+          "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
+          "locator": "thm:sha, Theorem 7.9 and the Nordstrom–Robinson application"
+        },
+        "assessment": "A unit cofactor limits corank to one. The restriction of an alternating form to a line is zero. Each singular plane has a kernel wedge detected on its private coordinate, so their exterior squares inject jointly. The common-twist pairing laws give all fixed stopping probabilities, and exhaustion gives simultaneous rank zero. Compare theta and Selmer lengths for the valuations."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-SHA-TABLES",
+        "premises": [
+          "ARITH-HECKE-SHA-PROGRAMMING",
+          "ARITH-HECKE-SHA-ROW",
+          "COMB-UBC-MATCHINGS",
+          "ARITH-UBC-GRAPH-KERNEL",
+          "ARITH-UBC-SHA",
+          "COMB-UBC-OCTACODE"
+        ],
+        "conclusion": "ARITH-HECKE-SHA-TABLES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_SHA_TABLES.md",
+          "sha256": "3eb576f4fcf6ad04bd9cda1c769168e6dd91d1f21159ed712a4ecff13e4c4bda",
+          "locator": "Finite tables, pool bounds and the Nordstrom–Robinson example"
+        },
+        "assessment": "Assign old vertices so that the required exterior coordinates separate all inputs and slots. Count the available independent wedges for the converse. Apply the one-prime prescription to the entire finite list, with one common set of auxiliary primes."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-SHA-TABLES-FULL",
+        "premises": [
+          "ARITH-HECKE-431-FULL-SHA-ORDER",
+          "ARITH-UBC-SHA"
+        ],
+        "conclusion": "ARITH-HECKE-SHA-TABLES-FULL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_SHA_TABLES.md",
+          "sha256": "3eb576f4fcf6ad04bd9cda1c769168e6dd91d1f21159ed712a4ecff13e4c4bda",
+          "locator": "Corollary (Whole groups, conditional)."
+        },
+        "assessment": "Under the elliptic quotient identity, compare the full order with the two-primary order from the private cofactor and the valuation. Equality leaves no odd part."
+      },
+      {
         "id": "RULE-ARITH-UBC-PAIRING-ROW",
         "premises": [
           "ARITH-UBC-GRAPH-KERNEL",
@@ -901840,7 +902065,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+          "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
           "locator": "Section 8.2, lem:rowform"
         },
         "assessment": "Use the induced sum and intersection pairing, exterior relations and commutators fixing the row and congruences."
@@ -901858,7 +902083,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+          "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
           "locator": "Section 8.3, lem:keepform"
         },
         "assessment": "Prescribe the pairing before adjoining the message prime. Compare insertion in the two situations place by place."
@@ -901880,7 +902105,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+          "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
           "locator": "Section 8, thm:next and Sections 8.1 and 8.4"
         },
         "assessment": "Preserve one common pairing on the planes cut by the row. Contraction of three triple wedges gives the sharp upper bound."
@@ -1005046,6 +1005271,14 @@
                 "ARITH-HECKE-SHA-ROW",
                 "ARITH-HECKE-PAIRING-CODES"
               ]
+            },
+            {
+              "path": "../unpublished/universal-binary-codes/LITERATURE.md",
+              "locator": "Section 7.8, GP descent and first pairings",
+              "nodes": [
+                "ARITH-UBC-SHA"
+              ],
+              "role": "context"
             }
           ],
           "verification": "source_read",
@@ -1068177,6 +1068410,11 @@
           "citation": "R. van Rijn, Hecke Algebras and Arithmetic at 2, Vol.~IV, 2026, \\href{https://doi.org/10.5281/zenodo.25601687}{doi:10.5281/zenodo.25601687}."
         },
         {
+          "path": "../unpublished/universal-binary-codes/main.tex",
+          "locator": "bibitem Book",
+          "citation": "R. van Rijn, Hecke Algebras and Arithmetic at 2, Vol.~IV, 2026, \\href{https://doi.org/10.5281/zenodo.25601687}{doi:10.5281/zenodo.25601687}."
+        },
+        {
           "path": "../unpublished/prescribing-sha/main.tex",
           "locator": "bibitem Codes",
           "citation": "R. van Rijn, Universal Binary Codes in One Modular Form, 2026, \\S\\S2, 5--6, 8 and Appendix A."
@@ -1080375,7 +1080613,7 @@
             },
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
-              "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+              "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
               "locator": "Proposition 4.3, the cases of lengths 28 and 29"
             }
           ],
@@ -1454598,7 +1454836,7 @@
         },
         {
           "path": "../unpublished/universal-binary-codes/main.tex",
-          "sha256": "f7c3dfff2ee213f0ba034a3d279e74ee1c2bd72412986661d7fc1723f0683f27",
+          "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
           "claims": [
             "COMB-UBC-UNIVERSAL",
             "COMB-UBC-MATCHINGS",
@@ -1454618,6 +1454856,7 @@
             "COMB-UBC-NONLINEAR-COSTS",
             "COMB-UBC-OCTACODE",
             "COMB-UBC-GRAY",
+            "ARITH-UBC-SHA",
             "COMB-BINARY-COMPLEMENT-MARKER",
             "COMB-BINARY-MARKED-WEIGHTS",
             "COMB-BINARY-MARKER-TABLE",
@@ -1454638,7 +1454877,9 @@
             "EXT-HECKE-CT-SUM-INTERSECTION",
             "EXT-HECKE-SHAPIRO-PAIRING",
             "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
-            "EXT-HECKE-FOUR-SELMER-RADICAL"
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "ARITH-HECKE-JOINT-PAIRINGS",
+            "ARITH-HECKE-SECOND-PAIRINGS"
           ],
           "gaps": [
             "GAP-COMB-THETA-COMMON-WIDTH-POOL"
@@ -1454647,7 +1454888,7 @@
             {
               "locator": "thm:main",
               "kind": "theorem",
-              "line": 106,
+              "line": 104,
               "title": "Uniform words and optimal costs",
               "nodes": [
                 "COMB-UBC-UNIVERSAL"
@@ -1454657,7 +1454898,7 @@
             {
               "locator": "thm:graph",
               "kind": "theorem",
-              "line": 226,
+              "line": 231,
               "title": "Arithmetic graph",
               "nodes": [
                 "COMB-UBC-MATCHINGS"
@@ -1454667,7 +1454908,7 @@
             {
               "locator": "lem:simplex",
               "kind": "lemma",
-              "line": 259,
+              "line": 264,
               "title": "A test using the simplex code",
               "nodes": [
                 "COMB-THETA-SIMPLEX-TEST"
@@ -1454677,7 +1454918,7 @@
             {
               "locator": "lem:force",
               "kind": "lemma",
-              "line": 282,
+              "line": 287,
               "title": "Forced columns",
               "nodes": [
                 "COMB-THETA-FORCED-COLUMNS"
@@ -1454687,7 +1454928,7 @@
             {
               "locator": "prop:small",
               "kind": "proposition",
-              "line": 406,
+              "line": 411,
               "title": "prop:small",
               "nodes": [
                 "COMB-THETA-SMALL-OPTIMA"
@@ -1454697,7 +1454938,7 @@
             {
               "locator": "lem:marker",
               "kind": "lemma",
-              "line": 491,
+              "line": 496,
               "title": "lem:marker",
               "nodes": [
                 "COMB-BINARY-COMPLEMENT-MARKER"
@@ -1454707,7 +1454948,7 @@
             {
               "locator": "prop:marker",
               "kind": "proposition",
-              "line": 522,
+              "line": 527,
               "title": "prop:marker",
               "nodes": [
                 "COMB-BINARY-MARKED-WEIGHTS"
@@ -1454717,7 +1454958,7 @@
             {
               "locator": "thm:jointcost",
               "kind": "theorem",
-              "line": 666,
+              "line": 671,
               "title": "Joint costs",
               "nodes": [
                 "COMB-UBC-JOINT-COSTS"
@@ -1454727,7 +1454968,7 @@
             {
               "locator": "lem:split",
               "kind": "lemma",
-              "line": 703,
+              "line": 708,
               "title": "Splitting the hyperplane basis",
               "nodes": [
                 "COMB-UBC-SPLIT-BASIS"
@@ -1454737,7 +1454978,7 @@
             {
               "locator": "prop:theta",
               "kind": "proposition",
-              "line": 866,
+              "line": 871,
               "title": "Theta normalization",
               "nodes": [
                 "ARITH-UBC-THETA-RATIO"
@@ -1454747,7 +1454988,7 @@
             {
               "locator": "thm:ordinary",
               "kind": "theorem",
-              "line": 916,
+              "line": 921,
               "title": "Ordinary comparison",
               "nodes": [
                 "ARITH-UBC-ORDINARY-RATIO"
@@ -1454757,7 +1454998,7 @@
             {
               "locator": "thm:minors",
               "kind": "theorem",
-              "line": 1031,
+              "line": 1036,
               "title": "Simultaneous minors",
               "nodes": [
                 "COMB-UBC-MINORS"
@@ -1454767,7 +1455008,7 @@
             {
               "locator": "prop:profiles",
               "kind": "proposition",
-              "line": 1077,
+              "line": 1082,
               "title": "Selmer dimensions",
               "nodes": [
                 "COMB-UBC-SELMER-PROFILES"
@@ -1454777,7 +1455018,7 @@
             {
               "locator": "lem:edges",
               "kind": "lemma",
-              "line": 1136,
+              "line": 1141,
               "title": "Two moving vertices",
               "nodes": [
                 "COMB-UBC-TWO-VERTICES"
@@ -1454787,7 +1455028,7 @@
             {
               "locator": "thm:joint",
               "kind": "theorem",
-              "line": 1207,
+              "line": 1212,
               "title": "Joint density",
               "nodes": [
                 "COMB-UBC-JOINT-DENSITY"
@@ -1454797,7 +1455038,7 @@
             {
               "locator": "cor:nonlinear",
               "kind": "corollary",
-              "line": 1252,
+              "line": 1257,
               "title": "Nonlinear universality",
               "nodes": [
                 "COMB-UBC-NONLINEAR"
@@ -1454807,7 +1455048,7 @@
             {
               "locator": "thm:nonlinearcost",
               "kind": "theorem",
-              "line": 1327,
+              "line": 1332,
               "title": "Worst-case costs",
               "nodes": [
                 "COMB-UBC-NONLINEAR-COSTS"
@@ -1454817,7 +1455058,7 @@
             {
               "locator": "prop:octacode",
               "kind": "proposition",
-              "line": 1468,
+              "line": 1473,
               "title": "Sixteen readings",
               "nodes": [
                 "COMB-UBC-OCTACODE"
@@ -1454827,7 +1455068,7 @@
             {
               "locator": "thm:gray",
               "kind": "theorem",
-              "line": 1583,
+              "line": 1588,
               "title": "Costs of Gray readings",
               "nodes": [
                 "COMB-UBC-GRAY"
@@ -1454835,9 +1455076,19 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "thm:sha",
+              "kind": "theorem",
+              "line": 1743,
+              "title": "Selmer dimensions and complete two-primary groups",
+              "nodes": [
+                "ARITH-UBC-SHA"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "thm:next",
               "kind": "theorem",
-              "line": 1730,
+              "line": 1915,
               "title": "Uniform words in the next bit",
               "nodes": [
                 "COMB-UBC-SECOND-BIT"
@@ -1454847,7 +1455098,7 @@
             {
               "locator": "lem:rowform",
               "kind": "lemma",
-              "line": 1797,
+              "line": 1982,
               "title": "First pairings in a row",
               "nodes": [
                 "ARITH-UBC-PAIRING-ROW"
@@ -1454857,7 +1455108,7 @@
             {
               "locator": "lem:keepform",
               "kind": "lemma",
-              "line": 1901,
+              "line": 2086,
               "title": "Preserving a pairing",
               "nodes": [
                 "ARITH-UBC-KEEP-PAIRING"
@@ -1454867,7 +1455118,7 @@
             {
               "locator": "prop:rankcost",
               "kind": "proposition",
-              "line": 2595,
+              "line": 2789,
               "title": "Rank criterion",
               "nodes": [
                 "COMB-UBC-POOL-RANK-TEST"
@@ -1454876,11 +1455127,11 @@
             }
           ],
           "role": "manuscript",
-          "explanation": "Standalone paper on universal binary codes, minimal lengths, joint prime costs, minors, Selmer dimensions, Boolean maps, nonlinear costs, the octacode, Gray images and the raw next bit."
+          "explanation": "Paper on universal binary codes, minimal lengths, joint prime costs, minors, Selmer dimensions, Boolean maps, nonlinear costs, Gray images, two-primary groups and the raw next bit."
         },
         {
           "path": "../unpublished/universal-binary-codes/paper.pdf",
-          "sha256": "59f409b17aadcb1560662244db79a3c0e0cd1144445707de575a4ceb206565b0",
+          "sha256": "d3b0666da1094390f811e10819df2faeae894633fd33cad1c9387daefc279e52",
           "claims": [
             "COMB-UBC-UNIVERSAL",
             "COMB-UBC-MATCHINGS",
@@ -1454900,6 +1455151,7 @@
             "COMB-UBC-NONLINEAR-COSTS",
             "COMB-UBC-OCTACODE",
             "COMB-UBC-GRAY",
+            "ARITH-UBC-SHA",
             "COMB-BINARY-COMPLEMENT-MARKER",
             "COMB-BINARY-MARKED-WEIGHTS",
             "COMB-BINARY-MARKER-TABLE",
@@ -1454920,16 +1455172,18 @@
             "EXT-HECKE-CT-SUM-INTERSECTION",
             "EXT-HECKE-SHAPIRO-PAIRING",
             "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
-            "EXT-HECKE-FOUR-SELMER-RADICAL"
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "ARITH-HECKE-JOINT-PAIRINGS",
+            "ARITH-HECKE-SECOND-PAIRINGS"
           ],
           "gaps": [],
           "statements": [],
           "role": "manuscript",
-          "explanation": "Standalone paper on universal binary codes, minimal lengths, joint prime costs, minors, Selmer dimensions, Boolean maps, nonlinear costs, the octacode, Gray images and the raw next bit."
+          "explanation": "Paper on universal binary codes, minimal lengths, joint prime costs, minors, Selmer dimensions, Boolean maps, nonlinear costs, Gray images, two-primary groups and the raw next bit."
         },
         {
           "path": "../unpublished/universal-binary-codes/source.zip",
-          "sha256": "5c33620ca2438d70994fdac42ca238ab1f735d944f88d5955cc60e548ba10633",
+          "sha256": "63ceb8328857ac034090b85fea32572155b872fa1b92dd474fba67bf45714d42",
           "claims": [
             "COMB-UBC-UNIVERSAL",
             "COMB-UBC-MATCHINGS",
@@ -1454949,6 +1455203,7 @@
             "COMB-UBC-NONLINEAR-COSTS",
             "COMB-UBC-OCTACODE",
             "COMB-UBC-GRAY",
+            "ARITH-UBC-SHA",
             "COMB-BINARY-COMPLEMENT-MARKER",
             "COMB-BINARY-MARKED-WEIGHTS",
             "COMB-BINARY-MARKER-TABLE",
@@ -1454969,12 +1455224,14 @@
             "EXT-HECKE-CT-SUM-INTERSECTION",
             "EXT-HECKE-SHAPIRO-PAIRING",
             "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
-            "EXT-HECKE-FOUR-SELMER-RADICAL"
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "ARITH-HECKE-JOINT-PAIRINGS",
+            "ARITH-HECKE-SECOND-PAIRINGS"
           ],
           "gaps": [],
           "statements": [],
           "role": "evidence",
-          "explanation": "Standalone paper on universal binary codes, minimal lengths, joint prime costs, minors, Selmer dimensions, Boolean maps, nonlinear costs, the octacode, Gray images and the raw next bit."
+          "explanation": "Paper on universal binary codes, minimal lengths, joint prime costs, minors, Selmer dimensions, Boolean maps, nonlinear costs, Gray images, two-primary groups and the raw next bit."
         },
         {
           "path": "../unpublished/universal-binary-codes/verify.py",
@@ -1454992,7 +1455249,7 @@
         },
         {
           "path": "../unpublished/universal-binary-codes/metadata.json",
-          "sha256": "84e2e002ed0b3d023463782b928d4d0b8a6972637bae1db04ead6b4d241cc1ad",
+          "sha256": "a4609a2729cb33218dd2dcf9eee526f124754b3994f4eff591f525c9ddc76c64",
           "claims": [],
           "dependencies": [
             "COMB-UBC-UNIVERSAL",
@@ -1455001,7 +1455258,8 @@
             "COMB-UBC-NONLINEAR",
             "COMB-UBC-NONLINEAR-COSTS",
             "COMB-UBC-OCTACODE",
-            "COMB-UBC-GRAY"
+            "COMB-UBC-GRAY",
+            "ARITH-UBC-SHA"
           ],
           "gaps": [],
           "statements": [],
@@ -1455010,7 +1455268,7 @@
         },
         {
           "path": "../unpublished/universal-binary-codes/README.md",
-          "sha256": "e52fbe8ffdb52153dc85f822821e210807b62a8f63923a98fc35574559e725ef",
+          "sha256": "46dc0c15766e74e24f7a0a2300986666048af51d3405fae33d3e4a2a340a499c",
           "claims": [],
           "dependencies": [
             "COMB-UBC-UNIVERSAL",
@@ -1455020,7 +1455278,8 @@
             "COMB-UBC-NONLINEAR",
             "COMB-UBC-NONLINEAR-COSTS",
             "COMB-UBC-OCTACODE",
-            "COMB-UBC-GRAY"
+            "COMB-UBC-GRAY",
+            "ARITH-UBC-SHA"
           ],
           "gaps": [],
           "statements": [],
@@ -1455029,7 +1455288,7 @@
         },
         {
           "path": "../unpublished/universal-binary-codes/LITERATURE.md",
-          "sha256": "909c382e426918b9b380a4cf9dde200275eceefeb9fc7c2c4c890c0b2554a60d",
+          "sha256": "6674e536e94288b3864869fc928cbbf5c9d9da2def1a497413450d45d45a01ba",
           "claims": [],
           "dependencies": [
             "COMB-UBC-UNIVERSAL",
@@ -1455040,7 +1455299,8 @@
             "COMB-UBC-NONLINEAR",
             "COMB-UBC-NONLINEAR-COSTS",
             "COMB-UBC-OCTACODE",
-            "COMB-UBC-GRAY"
+            "COMB-UBC-GRAY",
+            "ARITH-UBC-SHA"
           ],
           "gaps": [],
           "statements": [],
@@ -1455049,7 +1455309,7 @@
         },
         {
           "path": "../unpublished/universal-binary-codes/REPRODUCE.md",
-          "sha256": "640894dd0ac4da1e84628b6b1d9935c22b781f9d8ad7314bb11239e7fa748cb5",
+          "sha256": "26de4073f2a344dc38f362684cd1239bbe6e23df1426290425212cc0bd8034d2",
           "claims": [],
           "dependencies": [
             "COMB-UBC-UNIVERSAL",
@@ -1455057,7 +1455317,8 @@
             "COMB-UBC-SECOND-BIT",
             "COMB-UBC-NONLINEAR-COSTS",
             "COMB-UBC-OCTACODE",
-            "COMB-UBC-GRAY"
+            "COMB-UBC-GRAY",
+            "ARITH-UBC-SHA"
           ],
           "gaps": [],
           "statements": [],
@@ -1455978,16 +1456239,18 @@
         },
         {
           "path": "../unpublished/universal-binary-codes/gray.py",
-          "sha256": "5fef8743cd772d615b33ef696e6a586f2663c7b782ac3604cb81b4836502875c",
+          "sha256": "a89b1b3efdb279c2345b6687a6ffefb5a271fb55788208dc39b18021107fbf96",
           "claims": [
             "COMB-UBC-OCTACODE",
-            "COMB-UBC-GRAY"
+            "COMB-UBC-GRAY",
+            "ARITH-UBC-SHA",
+            "ARITH-HECKE-SHA-TABLES-FULL"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
           "role": "evidence",
-          "explanation": "Finite checks for the octacode and Gray images. Run python3 gray.py --binary for binary checks and sage -python gray.py for the arithmetic replay with verify.py and the ternary counter."
+          "explanation": "Finite checks for the octacode, Gray images and Selmer readings. Run python3 gray.py --binary for binary checks and sage -python gray.py for the arithmetic replay with verify.py and the ternary counter."
         },
         {
           "path": "arithmetic/HECKE_FIXED_FOUR.md",
@@ -1462019,6 +1462282,60 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "arithmetic/HECKE_SHA_TABLES.md",
+          "sha256": "3eb576f4fcf6ad04bd9cda1c769168e6dd91d1f21159ed712a4ecff13e4c4bda",
+          "gaps": [],
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-SHA-TABLES",
+            "ARITH-HECKE-SHA-TABLES-FULL"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-SHA-PROGRAMMING",
+            "ARITH-HECKE-SHA-ROW",
+            "COMB-UBC-MATCHINGS",
+            "ARITH-UBC-GRAPH-KERNEL",
+            "ARITH-UBC-SHA",
+            "COMB-UBC-OCTACODE",
+            "ARITH-HECKE-431-FULL-SHA-ORDER"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem (Simultaneous tables).** Choose the active sets first.",
+              "kind": "theorem",
+              "line": 27,
+              "title": "Theorem (Simultaneous tables).** Choose the active sets first.",
+              "nodes": [
+                "ARITH-HECKE-SHA-TABLES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Whole groups, conditional).",
+              "kind": "corollary",
+              "line": 180,
+              "title": "Corollary (Whole groups, conditional).",
+              "nodes": [
+                "ARITH-HECKE-SHA-TABLES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "One-prime simultaneous finite tables, bounds on the old pool, a Nordstrom–Robinson example and a separate conditional whole-group calculation."
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_sha_tables.py",
+          "sha256": "a44c0dc977f717436a4d634b98dbe3e16ef7390cfbcb0b45c899966b33964369",
+          "gaps": [],
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-SHA-TABLES"
+          ],
+          "dependencies": [],
+          "statements": [],
+          "explanation": "Finite combinatorial checks for simultaneous two-primary tables. Run python3 arithmetic/hecke-slice-profiles/replay/check_sha_tables.py from research."
         }
       ]
     },
@@ -1479128,13 +1479445,13 @@
         {
           "entrypoint": "../unpublished/universal-binary-codes/main.tex",
           "source_path": "../unpublished/universal-binary-codes/main.tex",
-          "locator": "proof of lem:keepform; reference lem:rowform at line 1920",
+          "locator": "proof of lem:keepform; reference lem:rowform at line 2105",
           "conclusion": "ARITH-UBC-KEEP-PAIRING",
           "conclusion_path": "../unpublished/universal-binary-codes/main.tex",
           "dependency": "ARITH-UBC-PAIRING-ROW",
           "dependency_path": "../unpublished/universal-binary-codes/main.tex",
           "reference": "lem:rowform",
-          "proof_locator": "proof of lem:keepform beginning at ../unpublished/universal-binary-codes/main.tex:1915",
+          "proof_locator": "proof of lem:keepform beginning at ../unpublished/universal-binary-codes/main.tex:2100",
           "routes": [
             "RULE-ARITH-UBC-KEEP-PAIRING"
           ]
@@ -1479142,13 +1479459,13 @@
         {
           "entrypoint": "../unpublished/universal-binary-codes/main.tex",
           "source_path": "../unpublished/universal-binary-codes/main.tex",
-          "locator": "proof of lem:keepform; reference thm:graph at line 1919",
+          "locator": "proof of lem:keepform; reference thm:graph at line 2104",
           "conclusion": "ARITH-UBC-KEEP-PAIRING",
           "conclusion_path": "../unpublished/universal-binary-codes/main.tex",
           "dependency": "COMB-UBC-MATCHINGS",
           "dependency_path": "../unpublished/universal-binary-codes/main.tex",
           "reference": "thm:graph",
-          "proof_locator": "proof of lem:keepform beginning at ../unpublished/universal-binary-codes/main.tex:1915",
+          "proof_locator": "proof of lem:keepform beginning at ../unpublished/universal-binary-codes/main.tex:2100",
           "routes": [
             "RULE-ARITH-UBC-KEEP-PAIRING"
           ]
@@ -1479156,13 +1479473,111 @@
         {
           "entrypoint": "../unpublished/universal-binary-codes/main.tex",
           "source_path": "../unpublished/universal-binary-codes/main.tex",
-          "locator": "proof of thm:gray; reference thm:minors at line 1620",
+          "locator": "proof of thm:sha; reference thm:ordinary at line 1789",
+          "conclusion": "ARITH-UBC-SHA",
+          "conclusion_path": "../unpublished/universal-binary-codes/main.tex",
+          "dependency": "ARITH-UBC-ORDINARY-RATIO",
+          "dependency_path": "../unpublished/universal-binary-codes/main.tex",
+          "reference": "thm:ordinary",
+          "proof_locator": "proof of thm:sha beginning at ../unpublished/universal-binary-codes/main.tex:1768",
+          "routes": [
+            "RULE-ARITH-UBC-SHA"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/universal-binary-codes/main.tex",
+          "source_path": "../unpublished/universal-binary-codes/main.tex",
+          "locator": "proof of thm:sha; reference prop:theta at line 1789",
+          "conclusion": "ARITH-UBC-SHA",
+          "conclusion_path": "../unpublished/universal-binary-codes/main.tex",
+          "dependency": "ARITH-UBC-THETA-RATIO",
+          "dependency_path": "../unpublished/universal-binary-codes/main.tex",
+          "reference": "prop:theta",
+          "proof_locator": "proof of thm:sha beginning at ../unpublished/universal-binary-codes/main.tex:1768",
+          "routes": [
+            "RULE-ARITH-UBC-SHA"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/universal-binary-codes/main.tex",
+          "source_path": "../unpublished/universal-binary-codes/main.tex",
+          "locator": "proof of thm:sha; reference thm:gray at line 1778",
+          "conclusion": "ARITH-UBC-SHA",
+          "conclusion_path": "../unpublished/universal-binary-codes/main.tex",
+          "dependency": "COMB-UBC-GRAY",
+          "dependency_path": "../unpublished/universal-binary-codes/main.tex",
+          "reference": "thm:gray",
+          "proof_locator": "proof of thm:sha beginning at ../unpublished/universal-binary-codes/main.tex:1768",
+          "routes": [
+            "RULE-ARITH-UBC-SHA"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/universal-binary-codes/main.tex",
+          "source_path": "../unpublished/universal-binary-codes/main.tex",
+          "locator": "proof of thm:sha; reference thm:minors at line 1772",
+          "conclusion": "ARITH-UBC-SHA",
+          "conclusion_path": "../unpublished/universal-binary-codes/main.tex",
+          "dependency": "COMB-UBC-MINORS",
+          "dependency_path": "../unpublished/universal-binary-codes/main.tex",
+          "reference": "thm:minors",
+          "proof_locator": "proof of thm:sha beginning at ../unpublished/universal-binary-codes/main.tex:1768",
+          "routes": [
+            "RULE-ARITH-UBC-SHA"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/universal-binary-codes/main.tex",
+          "source_path": "../unpublished/universal-binary-codes/main.tex",
+          "locator": "proof of thm:sha; reference cor:nonlinear at line 1773",
+          "conclusion": "ARITH-UBC-SHA",
+          "conclusion_path": "../unpublished/universal-binary-codes/main.tex",
+          "dependency": "COMB-UBC-NONLINEAR",
+          "dependency_path": "../unpublished/universal-binary-codes/main.tex",
+          "reference": "cor:nonlinear",
+          "proof_locator": "proof of thm:sha beginning at ../unpublished/universal-binary-codes/main.tex:1768",
+          "routes": [
+            "RULE-ARITH-UBC-SHA"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/universal-binary-codes/main.tex",
+          "source_path": "../unpublished/universal-binary-codes/main.tex",
+          "locator": "proof of thm:sha; reference prop:octacode at line 1776",
+          "conclusion": "ARITH-UBC-SHA",
+          "conclusion_path": "../unpublished/universal-binary-codes/main.tex",
+          "dependency": "COMB-UBC-OCTACODE",
+          "dependency_path": "../unpublished/universal-binary-codes/main.tex",
+          "reference": "prop:octacode",
+          "proof_locator": "proof of thm:sha beginning at ../unpublished/universal-binary-codes/main.tex:1768",
+          "routes": [
+            "RULE-ARITH-UBC-SHA"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/universal-binary-codes/main.tex",
+          "source_path": "../unpublished/universal-binary-codes/main.tex",
+          "locator": "proof of thm:sha; reference prop:profiles at line 1770",
+          "conclusion": "ARITH-UBC-SHA",
+          "conclusion_path": "../unpublished/universal-binary-codes/main.tex",
+          "dependency": "COMB-UBC-SELMER-PROFILES",
+          "dependency_path": "../unpublished/universal-binary-codes/main.tex",
+          "reference": "prop:profiles",
+          "proof_locator": "proof of thm:sha beginning at ../unpublished/universal-binary-codes/main.tex:1768",
+          "routes": [
+            "RULE-ARITH-UBC-SHA"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/universal-binary-codes/main.tex",
+          "source_path": "../unpublished/universal-binary-codes/main.tex",
+          "locator": "proof of thm:gray; reference thm:minors at line 1625",
           "conclusion": "COMB-UBC-GRAY",
           "conclusion_path": "../unpublished/universal-binary-codes/main.tex",
           "dependency": "COMB-UBC-MINORS",
           "dependency_path": "../unpublished/universal-binary-codes/main.tex",
           "reference": "thm:minors",
-          "proof_locator": "proof of thm:gray beginning at ../unpublished/universal-binary-codes/main.tex:1602",
+          "proof_locator": "proof of thm:gray beginning at ../unpublished/universal-binary-codes/main.tex:1607",
           "routes": [
             "RULE-COMB-UBC-GRAY"
           ]
@@ -1479170,13 +1479585,13 @@
         {
           "entrypoint": "../unpublished/universal-binary-codes/main.tex",
           "source_path": "../unpublished/universal-binary-codes/main.tex",
-          "locator": "proof of thm:gray; reference cor:nonlinear at line 1653",
+          "locator": "proof of thm:gray; reference cor:nonlinear at line 1658",
           "conclusion": "COMB-UBC-GRAY",
           "conclusion_path": "../unpublished/universal-binary-codes/main.tex",
           "dependency": "COMB-UBC-NONLINEAR",
           "dependency_path": "../unpublished/universal-binary-codes/main.tex",
           "reference": "cor:nonlinear",
-          "proof_locator": "proof of thm:gray beginning at ../unpublished/universal-binary-codes/main.tex:1602",
+          "proof_locator": "proof of thm:gray beginning at ../unpublished/universal-binary-codes/main.tex:1607",
           "routes": [
             "RULE-COMB-UBC-GRAY"
           ]
@@ -1479184,13 +1479599,13 @@
         {
           "entrypoint": "../unpublished/universal-binary-codes/main.tex",
           "source_path": "../unpublished/universal-binary-codes/main.tex",
-          "locator": "proof of thm:joint; reference thm:minors at line 1216",
+          "locator": "proof of thm:joint; reference thm:minors at line 1221",
           "conclusion": "COMB-UBC-JOINT-DENSITY",
           "conclusion_path": "../unpublished/universal-binary-codes/main.tex",
           "dependency": "COMB-UBC-MINORS",
           "dependency_path": "../unpublished/universal-binary-codes/main.tex",
           "reference": "thm:minors",
-          "proof_locator": "proof of thm:joint beginning at ../unpublished/universal-binary-codes/main.tex:1214",
+          "proof_locator": "proof of thm:joint beginning at ../unpublished/universal-binary-codes/main.tex:1219",
           "routes": [
             "RULE-COMB-UBC-JOINT-DENSITY"
           ]
@@ -1479198,13 +1479613,13 @@
         {
           "entrypoint": "../unpublished/universal-binary-codes/main.tex",
           "source_path": "../unpublished/universal-binary-codes/main.tex",
-          "locator": "proof of thm:joint; reference lem:edges at line 1221",
+          "locator": "proof of thm:joint; reference lem:edges at line 1226",
           "conclusion": "COMB-UBC-JOINT-DENSITY",
           "conclusion_path": "../unpublished/universal-binary-codes/main.tex",
           "dependency": "COMB-UBC-TWO-VERTICES",
           "dependency_path": "../unpublished/universal-binary-codes/main.tex",
           "reference": "lem:edges",
-          "proof_locator": "proof of thm:joint beginning at ../unpublished/universal-binary-codes/main.tex:1214",
+          "proof_locator": "proof of thm:joint beginning at ../unpublished/universal-binary-codes/main.tex:1219",
           "routes": [
             "RULE-COMB-UBC-JOINT-DENSITY"
           ]
@@ -1479212,13 +1479627,13 @@
         {
           "entrypoint": "../unpublished/universal-binary-codes/main.tex",
           "source_path": "../unpublished/universal-binary-codes/main.tex",
-          "locator": "proof of thm:minors; reference thm:graph at line 1052",
+          "locator": "proof of thm:minors; reference thm:graph at line 1057",
           "conclusion": "COMB-UBC-MINORS",
           "conclusion_path": "../unpublished/universal-binary-codes/main.tex",
           "dependency": "COMB-UBC-MATCHINGS",
           "dependency_path": "../unpublished/universal-binary-codes/main.tex",
           "reference": "thm:graph",
-          "proof_locator": "proof of thm:minors beginning at ../unpublished/universal-binary-codes/main.tex:1044",
+          "proof_locator": "proof of thm:minors beginning at ../unpublished/universal-binary-codes/main.tex:1049",
           "routes": [
             "RULE-COMB-UBC-MINORS"
           ]
@@ -1479226,13 +1479641,13 @@
         {
           "entrypoint": "../unpublished/universal-binary-codes/main.tex",
           "source_path": "../unpublished/universal-binary-codes/main.tex",
-          "locator": "proof of cor:nonlinear; reference thm:minors at line 1296",
+          "locator": "proof of cor:nonlinear; reference thm:minors at line 1301",
           "conclusion": "COMB-UBC-NONLINEAR",
           "conclusion_path": "../unpublished/universal-binary-codes/main.tex",
           "dependency": "COMB-UBC-MINORS",
           "dependency_path": "../unpublished/universal-binary-codes/main.tex",
           "reference": "thm:minors",
-          "proof_locator": "proof of cor:nonlinear beginning at ../unpublished/universal-binary-codes/main.tex:1263",
+          "proof_locator": "proof of cor:nonlinear beginning at ../unpublished/universal-binary-codes/main.tex:1268",
           "routes": [
             "RULE-COMB-UBC-NONLINEAR"
           ]
@@ -1479240,13 +1479655,13 @@
         {
           "entrypoint": "../unpublished/universal-binary-codes/main.tex",
           "source_path": "../unpublished/universal-binary-codes/main.tex",
-          "locator": "proof of thm:nonlinearcost; reference cor:nonlinear at line 1353",
+          "locator": "proof of thm:nonlinearcost; reference cor:nonlinear at line 1358",
           "conclusion": "COMB-UBC-NONLINEAR-COSTS",
           "conclusion_path": "../unpublished/universal-binary-codes/main.tex",
           "dependency": "COMB-UBC-NONLINEAR",
           "dependency_path": "../unpublished/universal-binary-codes/main.tex",
           "reference": "cor:nonlinear",
-          "proof_locator": "proof of thm:nonlinearcost beginning at ../unpublished/universal-binary-codes/main.tex:1340",
+          "proof_locator": "proof of thm:nonlinearcost beginning at ../unpublished/universal-binary-codes/main.tex:1345",
           "routes": [
             "RULE-COMB-UBC-NONLINEAR-COSTS"
           ]
@@ -1479254,13 +1479669,13 @@
         {
           "entrypoint": "../unpublished/universal-binary-codes/main.tex",
           "source_path": "../unpublished/universal-binary-codes/main.tex",
-          "locator": "proof of prop:octacode; reference thm:minors at line 1503",
+          "locator": "proof of prop:octacode; reference thm:minors at line 1508",
           "conclusion": "COMB-UBC-OCTACODE",
           "conclusion_path": "../unpublished/universal-binary-codes/main.tex",
           "dependency": "COMB-UBC-MINORS",
           "dependency_path": "../unpublished/universal-binary-codes/main.tex",
           "reference": "thm:minors",
-          "proof_locator": "proof of prop:octacode beginning at ../unpublished/universal-binary-codes/main.tex:1478",
+          "proof_locator": "proof of prop:octacode beginning at ../unpublished/universal-binary-codes/main.tex:1483",
           "routes": [
             "RULE-COMB-UBC-OCTACODE"
           ]
@@ -1479268,13 +1479683,13 @@
         {
           "entrypoint": "../unpublished/universal-binary-codes/main.tex",
           "source_path": "../unpublished/universal-binary-codes/main.tex",
-          "locator": "proof of thm:next; reference lem:keepform at line 1952",
+          "locator": "proof of thm:next; reference lem:keepform at line 2137",
           "conclusion": "COMB-UBC-SECOND-BIT",
           "conclusion_path": "../unpublished/universal-binary-codes/main.tex",
           "dependency": "ARITH-UBC-KEEP-PAIRING",
           "dependency_path": "../unpublished/universal-binary-codes/main.tex",
           "reference": "lem:keepform",
-          "proof_locator": "proof of thm:next beginning at ../unpublished/universal-binary-codes/main.tex:1947",
+          "proof_locator": "proof of thm:next beginning at ../unpublished/universal-binary-codes/main.tex:2132",
           "routes": [
             "RULE-COMB-UBC-SECOND-BIT"
           ]
@@ -1479282,13 +1479697,13 @@
         {
           "entrypoint": "../unpublished/universal-binary-codes/main.tex",
           "source_path": "../unpublished/universal-binary-codes/main.tex",
-          "locator": "proof of thm:next; reference lem:keepform at line 1970",
+          "locator": "proof of thm:next; reference lem:keepform at line 2155",
           "conclusion": "COMB-UBC-SECOND-BIT",
           "conclusion_path": "../unpublished/universal-binary-codes/main.tex",
           "dependency": "ARITH-UBC-KEEP-PAIRING",
           "dependency_path": "../unpublished/universal-binary-codes/main.tex",
           "reference": "lem:keepform",
-          "proof_locator": "proof of thm:next beginning at ../unpublished/universal-binary-codes/main.tex:1947",
+          "proof_locator": "proof of thm:next beginning at ../unpublished/universal-binary-codes/main.tex:2132",
           "routes": [
             "RULE-COMB-UBC-SECOND-BIT"
           ]
@@ -1479296,13 +1479711,13 @@
         {
           "entrypoint": "../unpublished/universal-binary-codes/main.tex",
           "source_path": "../unpublished/universal-binary-codes/main.tex",
-          "locator": "proof of thm:next; reference lem:rowform at line 1977",
+          "locator": "proof of thm:next; reference lem:rowform at line 2162",
           "conclusion": "COMB-UBC-SECOND-BIT",
           "conclusion_path": "../unpublished/universal-binary-codes/main.tex",
           "dependency": "ARITH-UBC-PAIRING-ROW",
           "dependency_path": "../unpublished/universal-binary-codes/main.tex",
           "reference": "lem:rowform",
-          "proof_locator": "proof of thm:next beginning at ../unpublished/universal-binary-codes/main.tex:1947",
+          "proof_locator": "proof of thm:next beginning at ../unpublished/universal-binary-codes/main.tex:2132",
           "routes": [
             "RULE-COMB-UBC-SECOND-BIT"
           ]
@@ -1479310,13 +1479725,13 @@
         {
           "entrypoint": "../unpublished/universal-binary-codes/main.tex",
           "source_path": "../unpublished/universal-binary-codes/main.tex",
-          "locator": "proof of thm:next; reference lem:rowform at line 1991",
+          "locator": "proof of thm:next; reference lem:rowform at line 2176",
           "conclusion": "COMB-UBC-SECOND-BIT",
           "conclusion_path": "../unpublished/universal-binary-codes/main.tex",
           "dependency": "ARITH-UBC-PAIRING-ROW",
           "dependency_path": "../unpublished/universal-binary-codes/main.tex",
           "reference": "lem:rowform",
-          "proof_locator": "proof of thm:next beginning at ../unpublished/universal-binary-codes/main.tex:1947",
+          "proof_locator": "proof of thm:next beginning at ../unpublished/universal-binary-codes/main.tex:2132",
           "routes": [
             "RULE-COMB-UBC-SECOND-BIT"
           ]
@@ -1479324,13 +1479739,13 @@
         {
           "entrypoint": "../unpublished/universal-binary-codes/main.tex",
           "source_path": "../unpublished/universal-binary-codes/main.tex",
-          "locator": "proof of thm:next; reference lem:rowform at line 2003",
+          "locator": "proof of thm:next; reference lem:rowform at line 2188",
           "conclusion": "COMB-UBC-SECOND-BIT",
           "conclusion_path": "../unpublished/universal-binary-codes/main.tex",
           "dependency": "ARITH-UBC-PAIRING-ROW",
           "dependency_path": "../unpublished/universal-binary-codes/main.tex",
           "reference": "lem:rowform",
-          "proof_locator": "proof of thm:next beginning at ../unpublished/universal-binary-codes/main.tex:1947",
+          "proof_locator": "proof of thm:next beginning at ../unpublished/universal-binary-codes/main.tex:2132",
           "routes": [
             "RULE-COMB-UBC-SECOND-BIT"
           ]
@@ -1479338,13 +1479753,13 @@
         {
           "entrypoint": "../unpublished/universal-binary-codes/main.tex",
           "source_path": "../unpublished/universal-binary-codes/main.tex",
-          "locator": "proof of thm:next; reference lem:marker at line 1962",
+          "locator": "proof of thm:next; reference lem:marker at line 2147",
           "conclusion": "COMB-UBC-SECOND-BIT",
           "conclusion_path": "../unpublished/universal-binary-codes/main.tex",
           "dependency": "COMB-BINARY-COMPLEMENT-MARKER",
           "dependency_path": "../unpublished/universal-binary-codes/main.tex",
           "reference": "lem:marker",
-          "proof_locator": "proof of thm:next beginning at ../unpublished/universal-binary-codes/main.tex:1947",
+          "proof_locator": "proof of thm:next beginning at ../unpublished/universal-binary-codes/main.tex:2132",
           "routes": [
             "RULE-COMB-UBC-SECOND-BIT"
           ]

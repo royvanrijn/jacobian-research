@@ -32,7 +32,7 @@ Section 7 reads a binary matrix and all its minors on the same primes.
 It gives a uniform Grassmannian law and a formula for the simultaneous
 2-Selmer dimensions, including the contribution from edges between
 moving vertices. Theorem 7.4 proves the full edge law with a common
-prime bound for fixed dimensions and progressions. The proofs require
+prime bound for fixed dimensions and progressions. Sections 7.1–7.7 require
 no other manuscript from this project.
 
 [Corollary 7.5](paper.pdf#page=16) reads any Boolean map by imposing
@@ -72,6 +72,25 @@ code with at most four incidences at each point. The separate optimal
 total prime counts have orders $d$ and $\sqrt n$, respectively.
 See the [family conventions](LITERATURE.md#gray-images-and-prime-costs).
 
+[Theorem 7.9](paper.pdf#page=22) reads the word in two-Selmer
+dimensions. A bit $b$ with a unit complementary minor gives dimension
+$2(1-b)$ for every prime tuple. If each specified cell belongs to just
+its own reading, fix the tuple and take one further common admissible
+squarefree twist. The two-primary groups are trivial at the ones.
+At the zeros they are independently $(\mathbb Z/2^j)^2$ with probability
+$2^{-j}$ for each $j\ge1$. The joint law uses the
+[marked pairing theorems](LITERATURE.md#selmer-dimensions-and-complete-two-primary-groups).
+For the unmultiplied twist by −77,797,239 the two-primary group is
+$(\mathbb Z/8)^2$. A [separate finite table](REPRODUCE.md#groups-of-twists)
+uses extra valuation tests to achieve trivial groups and
+$(\mathbb Z/2)^2$ across all 4,096 coordinates.
+
+The [one-prime application](../../research/arithmetic/HECKE_SHA_TABLES.md)
+prepares every word together. The 2,048 exponents at the zero positions
+can be assigned simultaneously up to a fixed height, with positive
+upper density for each assignment. The note treats the additional
+hypothesis needed for its finite whole-group examples separately.
+
 Section 8 asks what can be read when the first bit vanishes at every
 prime. Theorem 8.1 reads every binary linear code from the next bit of each coefficient
 with no reference correction. Every output is a codeword. The law is
@@ -91,8 +110,41 @@ example](../prescribing-sha/REPRODUCE.md) are in that paper.
 
 ## Verification and review
 
-The current PDF has 37 pages. The [metadata](metadata.json) pins the
+The current PDF has 40 pages. The [metadata](metadata.json) pins the
 edition and supplement.
+
+### Two-primary groups, 1 January 2027
+
+* **Proof and sources.** Checked the simultaneous marked spaces,
+  independent exterior coordinates, the length correction with and
+  without the prime 3, conductor order, fixed-factor range and tail
+  bound. Requiring the same height at each zero would weight words
+  by their number of zeros. The copied and toggled readings in
+  Section 7.8 make this count constant. The multiplier limit is
+  taken before the input prime limits.
+* **PDF-only reading.** A fresh isolated Codex reader received just
+  the 39-page PDF with SHA-256
+  `3ce0d495a33ede503e912af4638aed4d79dde2e48db26c3841f13850af5cc65e`
+  and the five reader questions. It described the linear and
+  nonlinear code constructions, the two-primary law and the next
+  bit. It traced the reductions from matchings through minors to
+  the exterior-square injection. It identified the ordinary comparison
+  in Appendix A and the marked pairing input to Theorem 7.9 as the
+  main difficulties. It distinguished the unique-cell condition,
+  the order of the limits, the finite witnesses and the cost model.
+  It could not check the precise hypotheses of the external pairing
+  results or Kato's normalization or replay the programs from the PDF.
+* **Final edition.** In response, the proof now states the applicable
+  hypotheses, the ordering and the lifting rule of Volume IV and
+  derives the cyclic orders explicitly. Rechecked the affected pages
+  and all 40 rendered pages including 31 references. A clean extraction
+  reproduced the PDF and both CSV exports byte for byte with no TeX
+  box, citation or reference warnings. The extracted binary pool,
+  next-bit, nonlinear and Gray checks passed. Direct lattice counts
+  at 190 distinct indices and GP descent on each agree for all 256
+  words of the extra table. At −77,797,239 the first pairing vanishes.
+  The higher exponent follows from the length argument, beyond what
+  the descent checks. No odd-primary law is asserted.
 
 ### Gray readings, 1 January 2027
 

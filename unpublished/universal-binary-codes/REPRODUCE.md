@@ -245,3 +245,49 @@ sixteen indices and their signed coefficients. Divide the first eight
 by two and the last eight by four before reducing modulo two. This
 table witnesses existence. The limiting uniform law follows from the
 proof with the spare entry left free.
+
+## Groups of twists
+
+The standard arithmetic replay includes the tests for Section 7.8.
+To export the table of 4,096 readings, give a new file name.
+
+~~~sh
+sage -python gray.py --groups-csv groups.csv
+~~~
+
+The binary pass verifies that deleting the designated row and column
+leaves determinant one, that toggling the cell complements the bit,
+and that no other reading uses that cell. For every message and both
+values of the spare entry it computes graph nullities with each possible
+moving block on the chosen one or two columns.
+
+For the six by four example it checks that the eleventh index is
+77,797,239 with cross rows 11 and 00 and signed coefficient −32.
+PARI/GP with effort zero gives first three ellrank components 0, 2, 0.
+The descent alone leaves the rank undetermined. The length formula
+gives rank zero and two cyclic factors of order eight.
+
+For the extra table with fixed primes 13, 73, 137, use the three by
+eight transpose, set the spare entry to zero and process the columns
+in order. Take the smallest unused representative of the required
+column with the following extra tests.
+
+* For columns two through five require both five-factor coefficients
+  involving column one and the current column to be nonzero modulo 16.
+* For columns six through eight require all three two-factor coefficients
+  to be nonzero modulo eight, including the spare position.
+
+The replay counts 510 pair coefficients and 316 five-factor coefficients
+including rejections. The selected words use 190 distinct indices through
+5,315,221,743. All have valuation equal to the minor order on a one and
+one greater on a zero. The CSV lists the negative discriminant, signed
+coefficient, dimension, rank and cyclic orders of the two-primary group
+at each coordinate. A separate GP descent on those 190 twists returns
+the first three components 0, 0, 0 and 0, 0, 2 exactly 95 times each.
+These witnesses involve extra selection. They do not sample a density.
+
+The supplementary function pure_grid also checks 25 coefficients
+through index 72,325,227 on fixed primes 89 and 13. It checks all eight
+possibilities for the two by two matrix with rows (1,x) and (y,z).
+The absolute coefficient is four or eight according as the determinant
+is one or zero. The program makes no claim about odd-primary groups.

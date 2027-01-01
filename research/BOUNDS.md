@@ -1341,6 +1341,14 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | ARITH-HECKE-BIANCHI-EIGHT | proved | Length of the ideal obstructing marked Bianchi compatibility | Full effective image at 431 over the imaginary quadratic field of discriminant −31 | upper: 9 |  |
 | ARITH-HECKE-BIANCHI-SIX | proved | Length of the ideal obstructing marked Bianchi compatibility | Full effective image at 431 over the imaginary quadratic field of discriminant −31 | upper: 8 |  |
 | ARITH-HECKE-BIANCHI-ORDERED | proved | Length of the ideal of dyadic ordinary traces and ordered products alone | Full effective image at 431 over the imaginary quadratic field of discriminant −31 | upper: 7 |  |
+| ARITH-UBC-SHA | proved | Two-Selmer dimension | Bit b of a square prime reading with a unit cofactor | exact: 2(1−b) |  |
+| ARITH-UBC-SHA | proved | Simultaneous rank-zero relative density | Fixed coded tuple with private unit cofactors, all admissible common squarefree multipliers | exact: 1 |  |
+| ARITH-UBC-SHA | proved | Relative mass of a prescribed stopping tuple | Fixed readings with private unit cofactors and positive stops rᵢ for the zero bits, over admissible common multipliers | exact: 2^(−Σrᵢ) |  |
+| ARITH-UBC-SHA | proved | Coefficient valuation at two | Order-s reading at a finite stop r for an admissible common multiplier | exact: s+r |  |
+| ARITH-HECKE-SHA-TABLES | proved | Sufficient number of old vertices | One-prime tables on 2^k inputs with a fixed number of slots | upper: O(2^(k/2)) |  |
+| ARITH-HECKE-SHA-TABLES | proved | Necessary number of old vertices | Dense tables on 2^k inputs requiring joint exterior-square independence | lower: Ω(2^(k/2)) |  |
+| ARITH-HECKE-SHA-TABLES | proved | Sufficient number of old vertices | Entire Nordstrom–Robinson table with 2,048 independently prescribed pairs | upper: 104 |  |
+| ARITH-HECKE-SHA-TABLES | proved | Sufficient number of extra fixed vertices | One-prime simultaneous tables of height H≥1 | upper: 2H−1 |  |
 | ARITH-HECKE-DYADIC-SUBSETS | proved | Frequency of rank zero and doubled cyclic two-primary Sha of exponent 2^j | Uniform k-subsets of the N individually admissible three-cycle primes in [X,2X] for fixed A/Q with full S₃ on A[2] and dim Sel₂(A)=2. Fixed j≥1, j≤k≤N−j, arbitrary deterministic symmetric difference. | exact: 2^(−j) + O_{A,j}(exp(−c_{A,j}√log X)) |  |
 | ARITH-HECKE-FOUR-QUADRATIC-BITS | proved | Sufficient maximum prime length | Increasing primes in either fixed type U at −91, every three-colour pattern on m labelled vertices, m tending to infinity | upper: O(m²) via averaged Chebotarev |  |
 | ARITH-HECKE-FOUR-LINEAR-BITS | proved | Sufficient maximum prime length | Increasing primes in either fixed type U at −91, every three-colour pattern on m labelled vertices, m tending to infinity | upper: 4m + 2 log₂ m + O(1) |  |

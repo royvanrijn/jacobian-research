@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 25165 claim/source nodes, 19794 implication rules and 157 documented equivalence components. conditional: 311; falsified: 55; open: 1048; proved: 23751.
+The graph contains 25168 claim/source nodes, 19797 implication rules and 157 documented equivalence components. conditional: 312; falsified: 55; open: 1048; proved: 23753.
 
 The complete endpoint inventory contains 1262 records. Curated topic obligation lists omit 161 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -9735,6 +9735,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** At 431, moving first pairings on bare prime rows have a quartic residue formula. The joint first-bit law and arbitrary graphs with valuation-two nonedges use (C). All nine rows through weight two against 13 and 3461 are certified without (C). Disjoint finite graphs need at most ceil(H/2) auxiliary factors per vertex for H≥1. For the original countable sequence the accepted Selmer converse gives ranks 0 and 1 on every subproduct of both signs. The exact leading terms use a separate conditional BSD input.
 
+**Authored scope assessment:** For coded minors at 431 with a private cell of unit cofactor, a bit b gives two-Selmer dimension 2(1−b), regardless of the moving edges. For each fixed tuple, admissible common squarefree twists by three-cycle primes give independent geometric exponents on the zero bits and trivial two-primary groups on the ones, with simultaneous rank zero in relative density one.
+
+**Authored scope assessment:** For a whole finite table at 431 one varying transposition prime realizes simultaneous two-primary groups at rank zero with positive upper density at fixed height H. The Nordstrom–Robinson table uses 104 old primes plus 2H−1 auxiliaries to prescribe 2,048 exponents. The full group at −77,797,239 is (ℤ/8ℤ)² under the elliptic quotient hypothesis. Its two-primary part needs no such hypothesis.
+
 **Authored scope assessment:** At odd semistable conductor with S3 two-torsion, the Rado test is exactly base two-Selmer vanishing, negative discriminant and odd Tamagawa numbers. The full Selmer construction has positive lower density by height. One layer detects μ=0 with bounded λ. The six models have μ=0 on all odd fundamental twists of both signs. The exact λ formula and central comparison here use coprime twists. Five models give the graph. Smith gives positive density within their twist families on base-dependent progressions. The central result by height is conditional.
 
 **Authored scope assessment:** The integral cyclotomic main conjecture at 2 holds for the six specified models at 307, 431, 433, 503, 537 and 741 and every odd fundamental twist prime to the respective conductor. The algebraic layer bound alone gives Burungale–Tian (RF). For these six residual modules the strict dyadic kernel vanishes throughout the tower. Uniform determinant denominators use Theorem 4.8 only for admissible families.
@@ -13276,6 +13280,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-SHA-EDGE](arithmetic/HECKE_SHA_PROGRAMMING.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-SHA-CANCELLATION](arithmetic/HECKE_SHA_PROGRAMMING.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-SHA-PROGRAMMING](arithmetic/HECKE_SHA_PROGRAMMING.md) | proved | partial | none in declared routes |
+| [ARITH-UBC-SHA](../unpublished/universal-binary-codes/main.tex) | proved | partial | none in declared routes |
+| [ARITH-HECKE-SHA-TABLES](arithmetic/HECKE_SHA_TABLES.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-SHA-TABLES-FULL](arithmetic/HECKE_SHA_TABLES.md) | conditional | partial | OpenAI elliptic quotient, 25 December 2026, Theorem 1.8 (open) |
 | [ARITH-HECKE-FOUR-COMPARISON](arithmetic/HECKE_FIXED_FOUR.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-FOUR-TRANSLATIONS](arithmetic/HECKE_FIXED_FOUR.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-FOUR-UNIFORM](arithmetic/HECKE_FOUR_QUARTER.md) | proved | partial | none in declared routes |
@@ -15290,7 +15297,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (9619 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (9622 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

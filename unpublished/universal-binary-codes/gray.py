@@ -73,6 +73,28 @@ def read(H, entries):
     return tuple(bits)
 
 
+def profiles(H, entries):
+    """Test both choices of an alternating edge on every two by two reading."""
+    cells = [({(i, j)}, (i, j)) for i, j in entries]
+    for i, j in PIVOTS:
+        cells.append(({(0, 0), (0, j), (i, 0), (i, j)}, (i, j)))
+    for (positions, cell), b in zip(cells, read(H, entries)):
+        assert sum(cell in other for other, _ in cells) == 1
+        i, j = cell
+        N = [[H[i][j]]] if len(positions) == 1 else [[H[0][0], H[0][j]], [H[i][0], H[i][j]]]
+        s = len(N)
+        assert det([r[:-1] for r in N[:-1]]) == 1
+        assert det(N) == b
+        N[-1][-1] ^= 1
+        assert det(N) == 1-b
+        N[-1][-1] ^= 1
+        for edge in range(s):
+            graph = [[0]*s + r for r in N]
+            graph += [list(c) + [edge*int(u != v) for v in range(s)]
+                      for u, c in enumerate(zip(*N))]
+            assert 2*s-rank(map(pack, graph)) == 2*(1-b)
+
+
 def octacode():
     # The cyclic generator in (51), including the check column.
     cyclic = [[1] + [0]*i + [3, 1, 2, 1] + [0]*(3-i) for i in range(4)]
@@ -93,6 +115,7 @@ def octacode():
             for spare in (0, 1):
                 H[-1][-1] = spare
                 assert read(H, entries) == word
+                profiles(H, entries)
                 arrays[height].append(pack(b for r in H for b in r))
     for values in arrays.values():
         assert len(set(values)) == 512
@@ -316,7 +339,108 @@ def verify(height, transpose, fixed, bound, counts, sample=None):
     return tuples, indices, coeff
 
 
-def arithmetic(output):
+def complete_groups(counts):
+    """Finite witnesses only. Extra valuation tests are part of this selection."""
+    fixed = (13, 73, 137)
+    coeff, table = columns(fixed, 4999, counts)
+    words = {}
+    tested = {}
+    for z in product(range(4), repeat=4):
+        H, entries = encode(z, 8)
+        chosen = []
+        for i, row in enumerate(H):
+            for q in table[tuple(row)]:
+                if q in chosen:
+                    continue
+                if 1 <= i <= 4:
+                    terms = [3*fixed[0]*p*chosen[0]*q for p in fixed[1:]]
+                    if terms[0] not in coeff:
+                        coeff.update(counts(sorted(terms)))
+                    if any(coeff[n] % 16 == 0 for n in terms):
+                        continue
+                if i >= 5 and any(coeff[p*q] % 8 == 0 for p in fixed):
+                    continue
+                chosen.append(q)
+                break
+            else:
+                raise AssertionError((z, i))
+        assert H == [[coeff[q*p]//2 % 2 for p in fixed] for q in chosen]
+        assert read(H, entries) == gray(z)
+        indices = ([chosen[i]*fixed[j] for i, j in entries] +
+                   [3*chosen[0]*chosen[i]*fixed[0]*fixed[j] for i, j in PIVOTS])
+        for n, bit, d in zip(indices, gray(z), [2]*8 + [4]*8):
+            assert coeff[n] % (2*d) == d*bit and coeff[n] % (4*d) != 0
+            tested[n] = coeff[n]
+        words[z] = (tuple(chosen), tuple(indices), tuple(coeff[n] for n in indices))
+    assert len(set(m for m, _, _ in words.values())) == 256
+    assert len(tested) == 190 and max(tested) == 5315221743
+    assert max(max(m) for m, _, _ in words.values()) == 4999
+    print(len(coeff), "counts including rejected candidates, largest index", max(coeff))
+    print("All 4096 readings have valuation s or s+1 at", len(tested), "indices")
+    return words
+
+
+def pure_grid(counts):
+    """Eight order-two readings and two order-one readings with pure dyadic coefficients."""
+    fixed = (89, 13)
+    pivot, data, single = (7, 67), (271, 311, 47, 31), (211, 43)
+    moving = pivot + data + single
+    assert len(set(moving)) == 8
+    assert all(in_class(p, 1) for p in fixed) and all(in_class(q, 3) for q in moving)
+    base = 3*89*13
+    ns = [base] + [p*q for p in fixed for q in moving]
+    ns += [base*r*t for r in pivot for t in data]
+    c = counts(sorted(ns))
+    assert c[base] == 0
+    assert [[c[p*q] for q in moving] for p in fixed] == [
+        [-6, 14, 4, 0, 2, -2, 4, 2], [0, 2, 0, -6, 4, 2, 2, 2]]
+    assert [[c[base*r*t] for t in data] for r in pivot] == [
+        [8, -4, 8, -4], [-8, 4, 4, -8]]
+    for x, y, z in product(range(2), repeat=3):
+        q, r = pivot[y], data[2*x+z]
+        M = [[c[p*t]//2 % 2 for t in (q, r)] for p in fixed]
+        assert M == [[1, x], [y, z]]
+        assert abs(c[base*q*r]) == 8 >> ((x & y) ^ z)
+    assert [c[89*q] for q in single] == [4, 2]
+    print("Pure dyadic grid", len(c), "direct counts through", max(c))
+
+
+def descent(groups):
+    """Numerical cross-check of the Selmer dimensions and first alternating forms."""
+    expected = {}
+    for z, (_, indices, _) in groups.items():
+        for n, b in zip(indices, gray(z)):
+            assert expected.setdefault(n, (0, 0, 2*(1-b))) == (0, 0, 2*(1-b))
+    assert Counter(expected.values()) == {(0, 0, 2):95, (0, 0, 0):95}
+    expected[77797239] = (0, 2, 0)
+    source = ['E=ellinit([1,-1,1,-9,-8]);']
+    for n in sorted(expected):
+        source.append(f'r=ellrank(elltwist(E,-{n}),0);print({n}," ",r[1]," ",r[2]," ",r[3]);')
+    run = subprocess.run(['gp', '-q', '-f', '-s', '256M'], text=True, capture_output=True,
+                         input='\n'.join(source)+'\n', check=True)
+    assert not run.stderr, run.stderr
+    result = {}
+    for row in run.stdout.splitlines():
+        n, low, high, pairing = map(int, row.split())
+        result[n] = (low, high, pairing)
+    assert result == expected
+    print("GP descent and first pairings on 190 indices and the twist by -77797239")
+
+
+def group_table(output, groups):
+    with output.open('x', newline='', encoding='utf-8') as stream:
+        writer = csv.writer(stream)
+        writer.writerow(['message', 'coordinate', 'bit', 'fixed_tuple', 'moving_tuple',
+                         'twist_D', 'coefficient', 'minor_order', 'selmer_dimension',
+                         'rank', 'two_primary_Sha_cyclic_orders'])
+        for z, (moving, indices, values) in groups.items():
+            for i, (n, c, bit) in enumerate(zip(indices, values, gray(z)), 1):
+                writer.writerow([' '.join(map(str, z)), i, bit, '13 73 137',
+                                 ' '.join(map(str, moving)), -n, c, 1 + (i > 8),
+                                 2*(1-bit), 0, 'trivial' if bit else '2 2'])
+
+
+def arithmetic(output, group_output):
     from verify import forms
     here = Path(__file__).resolve().parent
     src = here / 'counts.cpp'
@@ -342,10 +466,17 @@ def arithmetic(output):
         six, ix, c = verify(6, False, (13, 181, 241, 401, 557, 577), 9187, counts, (1, 0, 1, 0))
         z = (1, 0, 1, 0)
         assert six[z] == (103, 83, 107, 599)
+        assert ix[z][10] == 77797239 and c[77797239] == -32
+        assert [[c[p*q]//2 % 2 for q in (103, 107)] for p in (13, 181)] == [[1, 1], [0, 0]]
         assert [c[n] for n in ix[z]] == [-12, 2, 0, 0, -24, 2, 4, 20, 44, 20, -32, 40, -48, -212, 44, 0]
         eight, _, _ = verify(8, False, (13, 241, 401, 557, 577, 853, 1249, 1553),
                              47287, counts, (2, 2, 1, 2))
         assert max(map(max, eight.values())) == 47287
+        pure_grid(counts)
+        groups = complete_groups(counts)
+    descent(groups)
+    if group_output:
+        group_table(group_output, groups)
     if output:
         with output.open('x', newline='', encoding='utf-8') as stream:
             writer = csv.writer(stream)
@@ -363,10 +494,13 @@ if __name__ == '__main__':
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument('--binary', action='store_true', help='omit prime and lattice checks')
     mode.add_argument('--csv', type=Path, help='write the checked witnesses to a new file')
+    parser.add_argument('--groups-csv', type=Path, help='export all 4096 two-primary group readings')
     args = parser.parse_args()
+    if args.binary and args.groups_csv:
+        parser.error('--groups-csv needs the lattice checks')
     octacode()
     check_columns()
     check_bases()
     length64()
     if not args.binary:
-        arithmetic(args.csv)
+        arithmetic(args.csv, args.groups_csv)

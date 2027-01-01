@@ -365,3 +365,38 @@ a first Cassels–Tate pairing on a surviving plane.
 The upper bound 3/4 is for unions of adjacency rows refined by
 fixed congruences, with the three-coordinate parity code as witness.
 The paper makes no optimality claim for the new pool or factor count.
+
+## Selmer dimensions and complete two-primary groups
+
+Reviewed 1 January 2027 for Theorem 7.9.
+
+* R. van Rijn, [*Hecke Algebras and Arithmetic at 2*, Volume IV](https://doi.org/10.5281/zenodo.25601687),
+  Theorems G and H. Checked the current statements in the sections
+  on simultaneous Cassels–Tate pairings and prescribing higher primary
+  groups, including the lifting rule before G and the fixed-factor
+  count in the supplement to H. G treats a fixed finite list with a
+  common symplectic marking of the two-torsion of image S₃. All added
+  primes are good odd three-cycles. The product is locally square at
+  the bad primes and at two. G preserves the marked spaces and
+  translates the first forms by restrictions of one functional.
+  H tests higher forms on wedges of nonzero sum with the earlier
+  history fixed. It gives the same assertion through step h among
+  products of exactly h primes. Our new check is the independence
+  of the wedges in the common cohomology space, using the specified
+  cells of the minors. The hypotheses do not permit taking a common
+  growing bound for original primes and multipliers in this deduction.
+* The radical and alternating properties use the Morgan–Smith and
+  Poonen–Stoll results discussed above. A nonzero coefficient gives
+  finite two-primary Selmer length via Proposition 5.1 and Theorem 6.1.
+  Kummer then removes the rational rank, and the two-primary group
+  has no divisible part. Alternation and nondegeneracy give equal
+  pairs of cyclic factors.
+* [PARI/GP, ellrank](https://pari.math.u-bordeaux.fr/dochtml/html-stable/Elliptic_curves.html#ellrank)
+  describes the rank bounds and the two-part of the Cassels pairing.
+  The curve has no rational two-torsion. The third component tests
+  the rank of the first form. It cannot certify exponent eight on
+  a plane whose first form vanishes.
+
+The group law uses a further common twist. The unmultiplied coefficient
+examples use no distributional theorem for higher pairings. None of
+these conclusions determines the odd-primary part.
