@@ -209291,6 +209291,110 @@
           ]
         },
         {
+          "id": "COMB-STABILIZER-ENTROPY",
+          "title": "Stabilizer entropies from order-four factors over one quadratic field",
+          "state": "proved",
+          "scope": "For any nonempty binary fundamental graph the entropy in bits of its graph state across X is half the exact C₄ multiplicity in two-primary Sha modulo its divisible subgroup at the twist supported on I △ X. For every pure state on N≥1 qubits with a stabilizer of dimension N, the binary column matroid of its generator matrix gives four times the entropy at each paired subset. Each realization uses a fixed all-support zero-offset pool at 431, one q and one real quadratic field.",
+          "canonical_source": "combinatorics/STABILIZER_ERASURES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written deduction from the signed trace theorem. The graph and paired entropy identities are established quantum results. No number field descent is replayed here.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "combinatorics/STABILIZER_ERASURES.md",
+              "sha256": "b1e3e5aad96cbc3288b5dab4ebafa0eee6d710d790d56ed125145eaeacda49a6",
+              "locator": "Theorem 1 and (1)–(4), including the two cut conventions"
+            }
+          ]
+        },
+        {
+          "id": "COMB-STABILIZER-ERASURES",
+          "title": "Exact erasure correction and optimal fidelity from three Sha multiplicities",
+          "state": "proved",
+          "scope": "For any qubit [[n,k]] stabilizer code, n≥1, use one doubled Choi family on 2(n+k) labels. For each revealed physical erasure T the difference Δ=m(R)+m(T)−m(R∪T) equals four times the dimension of logical Pauli classes supported on T, or four times the mutual information in bits. Optimal entanglement fidelity for the maximally mixed logical input is 2^(−Δ/4). Exact recovery is equivalent to Δ=0, and the least size with Δ>0 gives distance when k>0.",
+          "canonical_source": "combinatorics/STABILIZER_ERASURES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof including the known logical dimension and fidelity identities in the qubit case. The three-prime illustration separately uses the triangle certificate. The general result does not require that numerical example.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "combinatorics/STABILIZER_ERASURES.md",
+              "sha256": "b1e3e5aad96cbc3288b5dab4ebafa0eee6d710d790d56ed125145eaeacda49a6",
+              "locator": "Theorem 2, (5), the Choi label projection and the syndrome sector bound"
+            }
+          ]
+        },
+        {
+          "id": "COMB-STABILIZER-SELMER-IMAGES",
+          "title": "Supported logical classes and the sum of two eight-Selmer images",
+          "state": "proved",
+          "scope": "For the same doubled qubit Choi representation, marked rational four-Selmer cocycle subspaces give all supported logical subspaces in a fixed quotient. Inside common residual cohomology over K the sum of the two eight-Selmer images for the reference and the erasure has codimension Δ/2. Its index gives inverse squared optimal entanglement fidelity, with exact correction precisely at index one.",
+          "canonical_source": "combinatorics/STABILIZER_ERASURES.md",
+          "checker": "combinatorics/replay/check_stabilizer_erasures.py",
+          "artifact_hash": "sha256:64d9b45be7b4d7f6bf2b9802a8f81e0faa6b170a7f4058c305eeb6040be5f5e4",
+          "evidence": [
+            "combinatorics/replay/check_stabilizer_erasures.py"
+          ],
+          "proof_type": "written with finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. Python 3.12.3 compared the binary matrices, stabilizer supports, physical centralizers and codimensions on 166,870 reference/erasure pairs through five vertices and 656 on the wheel. The check uses prescribed forms and computes no Sha groups.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "combinatorics/STABILIZER_ERASURES.md",
+              "sha256": "b1e3e5aad96cbc3288b5dab4ebafa0eee6d710d790d56ed125145eaeacda49a6",
+              "locator": "Corollary 3, (6)–(7), the fixed completions and Sources and checks"
+            },
+            {
+              "path": "combinatorics/replay/check_stabilizer_erasures.py",
+              "sha256": "64d9b45be7b4d7f6bf2b9802a8f81e0faa6b170a7f4058c305eeb6040be5f5e4",
+              "locator": "check_graph, all labelled graphs through five vertices and the six-vertex wheel"
+            },
+            {
+              "path": "combinatorics/replay/check_arithmetic_interlace.py",
+              "sha256": "84371c7a20eb51ba56a84092735b3793f18b9ff8d9ebc1a632a1370eb5c5090e",
+              "locator": "rank"
+            },
+            {
+              "path": "combinatorics/replay/check_code_l_values.py",
+              "sha256": "6f2ca2e5887b4992f6e07550a50187ca224688229a9c832ffa8edc3c241ed334",
+              "locator": "apply"
+            },
+            {
+              "path": "combinatorics/replay/check_quantum_codes.py",
+              "sha256": "a3f6955dfe210280687788d9dc592a2868d700d72ee4c7dc279b56748f87157e",
+              "locator": "matrix"
+            },
+            {
+              "path": "combinatorics/replay/check_selmer_cuts.py",
+              "sha256": "62ce9876403ccd51539330a9b2dfb950cd8fc783356b7134d187b707440d1a03",
+              "locator": "dot and import of gp"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+              "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15",
+              "locator": "gp import only, no PARI calls"
+            }
+          ]
+        },
+        {
           "id": "COMB-INTERLACE-EXTREMA",
           "title": "Sharp three-quarter rigidity and the masses of all extremizers",
           "state": "proved",
@@ -214075,6 +214179,7 @@
         "On every negative three-cycle prime at 431, eight translations per four-space attain limiting relative distance 105/256 at rate 1/128. Every fixed order s≥2 attains Δₛ at rate 2⁻²¹ with a square-root pool. The infinite product is the supremum. Attainment is proved with any diverging multiplier on √n, and remains open with a bounded multiplier.",
         "For zero-offset pools at 431 the good even subproducts have the full labelled interlace law. More than three quarters implies all. The typical fraction has a Gaussian limit after rescaling. At full qualification the multiquadratic group has binary length m·2^(m−1) for m≥2. The invariant factors are uniform through four primes. Five primes give exactly eleven types, determined by (23)–(25) from compatible rational cochains. Formula (19) still applies beyond five.",
         "Every binary matroid occurs on one 431 twist family. The four-Selmer images give the Tutte exponents and all minors. Over one real quadratic field, twice the connectivity counts exact order-four factors in the finite part of two-primary Sha. Signed eight-Selmer images give flow tests. The four-colour criterion still requires strict positivity.",
+        "One family of twists over one real quadratic field records every cut entropy of a pure qubit stabilizer state. For a stabilizer code the order-four multiplicities give the logical dimension supported on each erased set and the optimal recovery fidelity. Locating the logical classes uses marked Selmer images.",
         "One moving prime gives quantum stabilizer codes up to the Gilbert–Varshamov rate. Fix the binary code first. At 431 the full pairing and the pair readings each work on any edgeless pool, with relative success density tending to one. The shorter simultaneous cutoff uses Dedekind GRH.",
         "For a preselected zero-offset pool at 431, clique counts on at most 2k vertices give two possible maximal qualifying sizes near k=2log₂ M−2log₂log₂ M+O(1) in the stated ranges. Almost every eligible q gives rank zero with exact two-primary order in degree 2^(√((log₂ X)/2)+O(1)) on Dedekind GRH with O(M²)-bit primes. Unconditional constructions give shorter prefixes or degree 2^(√(log₂ X)+O(1)) on specially chosen blocks with much larger allowed heights. Prior choice by itself is insufficient.",
         "For single higher bits with one moving prime and O(√n) fixed primes, random restrictions cost j√(2k) to leading order between successive rank probabilities at the rates of S6. Third bits cost one unit above 105/256 and two above 3885/8192 through the next threshold under S10. A common pair realizes planes, so general third bits reach 63/128 at two units. S9 gives unconditional sharp intervals. The intervening bands remain open for arbitrary selectors.",
@@ -915816,6 +915921,50 @@
         }
       },
       {
+        "id": "RULE-COMB-STABILIZER-ENTROPY",
+        "premises": [
+          "COMB-SELMER-MATROID-TRACES"
+        ],
+        "conclusion": "COMB-STABILIZER-ENTROPY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/STABILIZER_ERASURES.md",
+          "sha256": "b1e3e5aad96cbc3288b5dab4ebafa0eee6d710d790d56ed125145eaeacda49a6",
+          "locator": "Theorem 1 and (1)–(4), including the two cut conventions"
+        }
+      },
+      {
+        "id": "RULE-COMB-STABILIZER-ERASURES",
+        "premises": [
+          "COMB-STABILIZER-ENTROPY"
+        ],
+        "conclusion": "COMB-STABILIZER-ERASURES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/STABILIZER_ERASURES.md",
+          "sha256": "b1e3e5aad96cbc3288b5dab4ebafa0eee6d710d790d56ed125145eaeacda49a6",
+          "locator": "Theorem 2, (5), the Choi label projection and the syndrome sector bound"
+        }
+      },
+      {
+        "id": "RULE-COMB-STABILIZER-SELMER-IMAGES",
+        "premises": [
+          "COMB-STABILIZER-ERASURES",
+          "COMB-SELMER-MATROID-MINORS",
+          "COMB-SELMER-MATROID-TRACES"
+        ],
+        "conclusion": "COMB-STABILIZER-SELMER-IMAGES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/STABILIZER_ERASURES.md",
+          "sha256": "b1e3e5aad96cbc3288b5dab4ebafa0eee6d710d790d56ed125145eaeacda49a6",
+          "locator": "Corollary 3, (6)–(7), the fixed completions and Sources and checks"
+        }
+      },
+      {
         "id": "RULE-COMB-INTERLACE-EXTREMA",
         "premises": [
           "COMB-INTERLACE-TWISTS",
@@ -1080810,6 +1080959,168 @@
               "role": "context",
               "nodes": [
                 "COMB-SELMER-MATROID-FLOWS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-HEIN-EISERT-BRIEGEL",
+          "title": "Multi-party entanglement in graph states",
+          "citation": "M. Hein, J. Eisert and H. J. Briegel, arXiv:quant-ph/0307130v7.",
+          "urls": [
+            "https://arxiv.org/pdf/quant-ph/0307130#page=7"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Proposition 3, (41)–(43) and proof (80)–(84). The uniform orthogonal mixture yields entropy in bits equal to binary cut-rank.",
+          "uses": [
+            {
+              "path": "combinatorics/STABILIZER_ERASURES.md",
+              "locator": "Sources and checks. Proposition 3, (41)–(43) and proof (80)–(84). The uniform orthogonal mixture yields entropy in bits equal to binary cut-rank.",
+              "role": "context",
+              "nodes": [
+                "COMB-STABILIZER-ENTROPY"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-GROSS-WALTER",
+          "title": "Stabilizer information inequalities from phase space distributions",
+          "citation": "David Gross and Michael Walter, arXiv:1302.6990v3.",
+          "urls": [
+            "https://arxiv.org/pdf/1302.6990#page=3"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Theorem 1, (8)–(9) and proof steps 4–5 on p. 7. The supported subgroup determines the reduced entropy, including for qubits.",
+          "uses": [
+            {
+              "path": "combinatorics/STABILIZER_ERASURES.md",
+              "locator": "Sources and checks. Theorem 1, (8)–(9) and proof steps 4–5 on p. 7. The supported subgroup determines the reduced entropy, including for qubits.",
+              "role": "context",
+              "nodes": [
+                "COMB-STABILIZER-ENTROPY"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-SONG-CAO-DOUBLING",
+          "title": "Arithmetic of qudit dimensions governs erasure correction on the Fano plane and stabilizer-state entanglement",
+          "citation": "Xidan Song and Ruifeng Cao, arXiv:2610.18905v2.",
+          "urls": [
+            "https://arxiv.org/pdf/2610.18905#page=23"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Corollary 1 and proof in Supplementary Note 1.4. The classical code of paired stabilizer coordinates has connectivity twice the cut entropy.",
+          "uses": [
+            {
+              "path": "combinatorics/STABILIZER_ERASURES.md",
+              "locator": "Sources and checks. Corollary 1 and proof in Supplementary Note 1.4. The classical code of paired stabilizer coordinates has connectivity twice the cut entropy.",
+              "role": "context",
+              "nodes": [
+                "COMB-STABILIZER-ENTROPY"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-GANGULY-PAIR-RANK",
+          "title": "Symplectic Matroids, Stabilizer Codes, and Quantum Secret-Sharing",
+          "citation": "Sayantan Ganguly, arXiv:2611.27300v2.",
+          "urls": [
+            "https://arxiv.org/pdf/2611.27300#page=6"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Lemma 8 proves the paired graph rank by elimination. Theorem 9 and Corollary 5 give the access criterion for one surjective dealer.",
+          "uses": [
+            {
+              "path": "combinatorics/STABILIZER_ERASURES.md",
+              "locator": "Sources and checks. Lemma 8 proves the paired graph rank by elimination. Theorem 9 and Corollary 5 give the access criterion for one surjective dealer.",
+              "role": "context",
+              "nodes": [
+                "COMB-STABILIZER-ENTROPY",
+                "COMB-STABILIZER-ERASURES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-VAN-DEN-NEST-GRAPH",
+          "title": "Graphical description of the action of local Clifford transformations on graph states",
+          "citation": "Maarten Van den Nest, Jeroen Dehaene and Bart De Moor, arXiv:quant-ph/0308151v2.",
+          "urls": [
+            "https://arxiv.org/pdf/quant-ph/0308151#page=3"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Theorem 1, §III. Local Clifford operations and a basis change give a graph representation of a qubit stabilizer state. The proof here uses the paired ranks directly.",
+          "uses": [
+            {
+              "path": "combinatorics/STABILIZER_ERASURES.md",
+              "locator": "Sources and checks. Theorem 1, §III. Local Clifford operations and a basis change give a graph representation of a qubit stabilizer state. The proof here uses the paired ranks directly.",
+              "role": "context",
+              "nodes": [
+                "COMB-STABILIZER-ENTROPY"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-LI-FISHER-LOGICAL",
+          "title": "Statistical mechanics of quantum error correcting codes",
+          "citation": "Yaodong Li and Matthew P. A. Fisher, arXiv:2007.03822v4.",
+          "urls": [
+            "https://arxiv.org/pdf/2007.03822#page=5"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Theorem 1, (12)–(14), and Appendix A.2, (A10)–(A26) and conclusion. Logical dimension equals reference mutual information in bits for a purification of the maximally mixed code state.",
+          "uses": [
+            {
+              "path": "combinatorics/STABILIZER_ERASURES.md",
+              "locator": "Sources and checks. Theorem 1, (12)–(14), and Appendix A.2, (A10)–(A26) and conclusion. Logical dimension equals reference mutual information in bits for a purification of the maximally mixed code state.",
+              "role": "context",
+              "nodes": [
+                "COMB-STABILIZER-ERASURES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-MAO-FANG-RECOVERY",
+          "title": "Reliability of quantum communication over erasure channels",
+          "citation": "Hongyu Mao and Kun Fang, arXiv:2611.24054v1.",
+          "urls": [
+            "https://arxiv.org/pdf/2611.24054#page=10"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Equation (40), Lemmas 2.1–2.2, and Theorem 2.1, (54). For a Clifford encoder at prime local dimension and revealed pattern, matching syndrome recovery and arbitrary recovery bounds give the reciprocal logical group size as optimal Bell overlap.",
+          "uses": [
+            {
+              "path": "combinatorics/STABILIZER_ERASURES.md",
+              "locator": "Sources and checks. Equation (40), Lemmas 2.1–2.2, and Theorem 2.1, (54). For a Clifford encoder at prime local dimension and revealed pattern, matching syndrome recovery and arbitrary recovery bounds give the reciprocal logical group size as optimal Bell overlap.",
+              "role": "context",
+              "nodes": [
+                "COMB-STABILIZER-ERASURES"
               ]
             }
           ]
@@ -1479088,6 +1479399,71 @@
           ],
           "gaps": [],
           "explanation": "Direct counts and point witnesses for the two triples. Binary checks of the rank, intersection, radical and flow identities through six labels.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/STABILIZER_ERASURES.md",
+          "sha256": "b1e3e5aad96cbc3288b5dab4ebafa0eee6d710d790d56ed125145eaeacda49a6",
+          "role": "proof",
+          "claims": [
+            "COMB-STABILIZER-ENTROPY",
+            "COMB-STABILIZER-ERASURES",
+            "COMB-STABILIZER-SELMER-IMAGES"
+          ],
+          "dependencies": [
+            "COMB-SELMER-MATROID-TRACES",
+            "COMB-SELMER-MATROID-MINORS",
+            "COMB-STABILIZER-ENTROPY",
+            "COMB-STABILIZER-ERASURES",
+            "COMB-SELMER-MATROID-TRIANGLE"
+          ],
+          "gaps": [],
+          "explanation": "Entropy, erasure fidelity and logical subspaces from the trace theorem. Only the repetition example needs the three-prime certificate.",
+          "statements": [
+            {
+              "locator": "Theorem 1 (Entropy of all cuts).",
+              "kind": "theorem",
+              "line": 33,
+              "title": "Theorem 1 (Entropy of all cuts).",
+              "nodes": [
+                "COMB-STABILIZER-ENTROPY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 2 (Logical operators and optimal recovery).",
+              "kind": "theorem",
+              "line": 97,
+              "title": "Theorem 2 (Logical operators and optimal recovery).",
+              "nodes": [
+                "COMB-STABILIZER-ERASURES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary 3 (Logical subspaces and eight-Selmer images).",
+              "kind": "corollary",
+              "line": 169,
+              "title": "Corollary 3 (Logical subspaces and eight-Selmer images).",
+              "nodes": [
+                "COMB-STABILIZER-SELMER-IMAGES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_stabilizer_erasures.py",
+          "sha256": "64d9b45be7b4d7f6bf2b9802a8f81e0faa6b170a7f4058c305eeb6040be5f5e4",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "COMB-STABILIZER-ENTROPY",
+            "COMB-STABILIZER-ERASURES",
+            "COMB-STABILIZER-SELMER-IMAGES"
+          ],
+          "gaps": [],
+          "explanation": "Exact finite binary controls for the doubled graph, logical quotient and sum of radicals. No arithmetic descent.",
           "statements": []
         },
         {

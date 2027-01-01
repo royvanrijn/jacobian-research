@@ -134720,6 +134720,8 @@ For zero-offset pools at 431 the good even subproducts have the full labelled in
 
 Every binary matroid occurs on one 431 twist family. The four-Selmer images give the Tutte exponents and all minors. Over one real quadratic field, twice the connectivity counts exact order-four factors in the finite part of two-primary Sha. Signed eight-Selmer images give flow tests. The four-colour criterion still requires strict positivity.
 
+One family of twists over one real quadratic field records every cut entropy of a pure qubit stabilizer state. For a stabilizer code the order-four multiplicities give the logical dimension supported on each erased set and the optimal recovery fidelity. Locating the logical classes uses marked Selmer images.
+
 One moving prime gives quantum stabilizer codes up to the Gilbert–Varshamov rate. Fix the binary code first. At 431 the full pairing and the pair readings each work on any edgeless pool, with relative success density tending to one. The shorter simultaneous cutoff uses Dedekind GRH.
 
 For a preselected zero-offset pool at 431, clique counts on at most 2k vertices give two possible maximal qualifying sizes near k=2log₂ M−2log₂log₂ M+O(1) in the stated ranges. Almost every eligible q gives rank zero with exact two-primary order in degree 2^(√((log₂ X)/2)+O(1)) on Dedekind GRH with O(M²)-bit primes. Unconditional constructions give shorter prefixes or degree 2^(√(log₂ X)+O(1)) on specially chosen blocks with much larger allowed heights. Prior choice by itself is insufficient.
@@ -137755,6 +137757,48 @@ For odd rank-one twists the halving code is Reed–Muller. At four primes the ei
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal Sage 10.9 and g++ 13.3.0 replay of fifteen coefficients, three points, the eight offsets and a failing triple, with binary controls on 1,303 systematic matrices through six elements. The point search used PARI/GP 2.15.4. The number field conclusion uses the trace theorem. The pair readings require the internal ordinary comparison.
+
+### COMB-STABILIZER-ENTROPY
+
+[Stabilizer entropies from order-four factors over one quadratic field](combinatorics/STABILIZER_ERASURES.md)
+
+**Exact scope:** For any nonempty binary fundamental graph the entropy in bits of its graph state across X is half the exact C₄ multiplicity in two-primary Sha modulo its divisible subgroup at the twist supported on I △ X. For every pure state on N≥1 qubits with a stabilizer of dimension N, the binary column matroid of its generator matrix gives four times the entropy at each paired subset. Each realization uses a fixed all-support zero-offset pool at 431, one q and one real quadratic field.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written deduction from the signed trace theorem. The graph and paired entropy identities are established quantum results. No number field descent is replayed here.
+
+### COMB-STABILIZER-ERASURES
+
+[Exact erasure correction and optimal fidelity from three Sha multiplicities](combinatorics/STABILIZER_ERASURES.md)
+
+**Exact scope:** For any qubit [[n,k]] stabilizer code, n≥1, use one doubled Choi family on 2(n+k) labels. For each revealed physical erasure T the difference Δ=m(R)+m(T)−m(R∪T) equals four times the dimension of logical Pauli classes supported on T, or four times the mutual information in bits. Optimal entanglement fidelity for the maximally mixed logical input is 2^(−Δ/4). Exact recovery is equivalent to Δ=0, and the least size with Δ>0 gives distance when k>0.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof including the known logical dimension and fidelity identities in the qubit case. The three-prime illustration separately uses the triangle certificate. The general result does not require that numerical example.
+
+### COMB-STABILIZER-SELMER-IMAGES
+
+[Supported logical classes and the sum of two eight-Selmer images](combinatorics/STABILIZER_ERASURES.md)
+
+**Exact scope:** For the same doubled qubit Choi representation, marked rational four-Selmer cocycle subspaces give all supported logical subspaces in a fixed quotient. Inside common residual cohomology over K the sum of the two eight-Selmer images for the reference and the erasure has codimension Δ/2. Its index gives inverse squared optimal entanglement fidelity, with exact correction precisely at index one.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Python 3.12.3 compared the binary matrices, stabilizer supports, physical centralizers and codimensions on 166,870 reference/erasure pairs through five vertices and 656 on the wheel. The check uses prescribed forms and computes no Sha groups.
 
 ### COMB-INTERLACE-EXTREMA
 
