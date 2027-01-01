@@ -1,0 +1,66 @@
+HEXAGON   /   LOCAL SUBMISSION FIELDS
+https://hexagonmath.org/submit
+
+01   THE WORK
+
+Title
+Elliptic Noether–Lefschetz classes and the pure cohomology of $\mathcal A_g$ in degree $2g-2$
+
+Abstract
+We prove the dimension conjecture of García, Greer and Iribar López for elliptic Noether–Lefschetz classes on the moduli space of principally polarized abelian varieties in every genus $g\ge2$. Let $s$ be the dimension of the space of level-one cusp forms of weight $2g$. The classes counting elliptic homomorphisms of degrees $1,\ldots,s$ and the square-free Hodge monomials of codimension $g-1$ form a basis of the lowest weight part of rational cohomology in degree $2g-2$. Restriction from Satake intersection cohomology is an isomorphism onto this space. We construct compact tests in a rank-two cusp that turn the elliptic classes into Hecke periods at $2g-2$. Absolute convergence of the Euler product there gives independence modulo tautological classes in both parities.
+
+Author comments
+9 pages. Sections 3 and 4 give the direct period formula. Section 5 treats the Satake bound and the half-spin sign in odd genus.
+
+Primary subject
+math.AG — Algebraic Geometry
+
+Tags
+Noether–Lefschetz cycles, principally polarized abelian varieties, Siegel modular varieties, modular symbols, Hecke operators, intersection cohomology
+
+Cross-list
+math.NT — Number Theory
+
+MSC2020
+14K10, 11F67, 14C30, 11F46
+
+arXiv identifier
+Leave empty.
+
+02   CONTRIBUTOR
+
+Roy van Rijn   ·   ORCID 0009-0000-2808-0645
+Affiliation left empty.
+
+Text origin
+Primarily AI-generated
+
+Human understanding
+Choose at submission. No selection has been made.
+
+Provenance statement
+OpenAI ChatGPT and Codex assisted with the arguments, literature checks, writing, revision and internal proof review, including a PDF-only reading. Python was used for finite checks of the period coefficients and local determinants. The proof does not depend on these checks.
+
+03   TOOLS USED
+
+OpenAI                       ChatGPT
+OpenAI                       Codex
+Python Software Foundation   Python 3.12.3
+
+04   FORMALIZATION
+
+None.
+
+05   FILES AND LICENSE
+
+Upload primitive-elliptic-periods-hexagon-source.zip only.
+Entry point   main.tex   ·   pdfLaTeX with inline bibliography
+AI provenance files   None
+License   CC BY 4.0
+
+BEFORE SUBMISSION
+
+Check the rendered title, abstract and PDF in the final preview.
+Confirm the text origin, human understanding and distribution rights.
+The three intellectual responsibility declarations on correctness,
+mathematical interest and citation diligence remain for the contributor.

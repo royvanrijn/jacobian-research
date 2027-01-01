@@ -1,5 +1,11 @@
 # Primitive elliptic periods and the Noether–Lefschetz dimension
 
+For the dimension and pure cohomology the shortest proof is the
+[direct period on the unmarked space](../../unpublished/primitive-elliptic-periods/main.tex)
+(Theorem 2 and Proposition 3). The marked argument below also determines
+the primitive coefficient on the universal abelian variety. The two
+periods have different exponents.
+
 In genus nine the restriction of the product to the rank-one link
 detects the class
 \[
@@ -92,6 +98,37 @@ prove modularity. Here the homological test is constructed inside a
 symplectic parabolic quotient. We use GGL's cohomological modularity
 for the upper bound. No assumption on Hecke orbits or central values
 is needed.
+
+## Direct proof of independence
+
+In the notation of (8)–(14) below, take the base genus to be \(g\)
+itself, \(r=g-2\ge2\), and omit the fibre homology factor
+\(D_v\wedge V_v\). The vertical wedge has degree \(2g-3\) and
+polynomial degree \(2g-2\). The changes of marking act on the complex
+torus by constant linear maps, so the Hodge bundle of the family is
+flat. This kills the Hodge polynomials directly. For compact support
+subtract the differential of a cutoff times the primitive of the
+cusp differential vanishing at infinity, extended equivariantly.
+The geodesic integrals stay unchanged.
+
+The normal determinant alone gives
+\(-(\ell_pv)(n^tv)^{2g-3}\) after removing the height and transverse
+density. Pair in the order \(\omega_f\wedge\beta\) to cancel the sign.
+The two lattice densities remain one and the adjugate substitution
+gives
+\[
+  \mathcal P_f(Z_{g,d})=\int_0^{i\infty}(T_df)(z)z^{2g-3}\,dz .
+\]
+See the [complete construction and proof](../../unpublished/primitive-elliptic-periods/paper.pdf),
+§§3–4. This holds for \(g\ge4\), \(d>0\), \(f\in S_{2g}\).
+A relation modulo Hodge polynomials makes the period vanish on the
+image of the same linear combination of Hecke operators. A nonzero
+image contains a common eigenform by commutativity. Its Euler product
+at \(2g-2>g+1\) is absolutely convergent and nonzero. Thus the
+operator vanishes. Taking first coefficients proves independence for
+\(1\le d\le s\) by the triangular basis in N3. For \(g<4\) this is
+empty. This route to the lower bound in N4 needs neither N1 nor
+cohomological modularity.
 
 ## The link and its two branches
 
@@ -763,6 +800,18 @@ transport in (9), isotropy and the signed determinant at 17 slopes
 by \(H d\det\operatorname{Im} T\) in the \(M\zeta\) chart at \(\zeta=i\).
 The rational local data test one branch only. The exclusion of other
 branches uses the generic \(T\) argument in the proof.
+
+For the direct test take \(g=9\) and the symmetric odd degree-16
+Manin polynomial with coefficients \(\tfrac23(24,-154,273,-143)\)
+at \(y\)-degrees \(1,3,5,7\) and reflected degrees. On each edge
+read slot 1 divided by 16 in place of the marked slot 2. The checker
+matches \(\Delta E_6\) through degree eight, with the three contributions
+\(32768,-33298,2\) in degree two and the scalar contribution \(2^{16}\)
+in degree four. For the same degree-twelve label in base genus nine,
+the determinant without the two marked rows or columns, divided by
+\(H d\det\operatorname{Im} T\), equals \(-(2t-4)(2+2t)^{15}\)
+at all 17 integer slopes from \(-8\) to \(8\). Both the marked and
+direct checks passed on CPython 3.12.3.
 
 These are finite controls on an internal written argument. An internal
 AI cross-check covered both branch counts, the transported coefficient,

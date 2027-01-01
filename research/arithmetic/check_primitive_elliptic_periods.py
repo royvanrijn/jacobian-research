@@ -1,4 +1,4 @@
-"""Rational controls for the primitive elliptic periods in genera 9 and 15."""
+"""Rational controls for the direct and marked elliptic periods."""
 
 from fractions import Fraction as Q
 from math import comb, gcd
@@ -23,7 +23,14 @@ F15 = even_antisymmetric((-22680000, 74614188, -98188000, 69215685,
 G15 = even_antisymmetric((0, 312, -2000, 5565, -8500, 6745), Q(1, 23040000))
 
 
-def period(f, d, primitive_matrices=False):
+# Coefficients of x^(16-j)y^j in an odd Manin polynomial. The direct
+# geodesic functional reads slot 1 divided by 16, normalized to one.
+DIRECT9 = tuple(Q(2, 3)*(24, -154, 273, -143)[min(j, 16-j)//2] if j % 2 else Q(0)
+                for j in range(17))
+
+
+def period(f, d, primitive_matrices=False, *, marked=True):
+    slot = 2 if marked else 1
     total = 0
     for a in range(1, d+1):
         if d % a:
@@ -32,11 +39,11 @@ def period(f, d, primitive_matrices=False):
         for b in range(c):
             if primitive_matrices and gcd(a, b, c) > 1:
                 continue
-            # adj(M) has rows n^t and ell_p. The marked test uses two
-            # factors of ell_p, so extract the coefficient with y-degree 2.
+            # adj(M) has rows n^t and ell_p. Extract one factor
+            # of ell_p directly, or two in the marked construction.
             for gamma in edges(b, c):
-                total += coefficient(f, multiply(((c, -b), (0, a)), gamma), 2)
-    return Q(-2*total, comb(len(f)-1, 2))
+                total += coefficient(f, multiply(((c, -b), (0, a)), gamma), slot)
+    return Q((-2 if marked else 1)*total, comb(len(f)-1, slot))
 
 
 def series(limit):
@@ -61,9 +68,9 @@ def series(limit):
     return f9, f15, g15
 
 
-def mixed_normal(slope):
-    """Differentiate the complex branch and the two Betti rows on X_8."""
-    h, height = 8, 7
+def mixed_normal(slope, *, marked=True):
+    """Differentiate the branch on A_9 or the branch with two Betti rows on X_8."""
+    h, height = (8 if marked else 9), 7
     r = h-2
     p, n, q = [2, 4], [2, 2], [2, -2]
     d = 12
@@ -124,7 +131,7 @@ def mixed_normal(slope):
         def project(m):
             z = apply(m, imag)
             return [p[0]*z[1]-p[1]*z[0]]+z[2:]
-        return [t for pair in zip(project(dx), project(dy)) for t in pair]+[0, 0]
+        return [t for pair in zip(project(dx), project(dy)) for t in pair]+([0, 0] if marked else [])
 
     def vertical(u, w):
         # E(lambda, -), E(mu, -) with E((u,w),(u',w'))=u.w'-w.u'.
@@ -145,6 +152,8 @@ def mixed_normal(slope):
 
         cols += [column(congruence(shear, cross), zeros()),
                  column(shear_derivative(R), shear_derivative(V))]
+    if not marked:
+        return determinant(transpose(cols))/(height*d*determinant(V))
     # h_B^{-t} extends the upper covector by -B^t w, even at a zero.
     upper = [-slope, 1]
     w = upper + [-x for x in apply(transpose(B), upper)]
@@ -171,6 +180,16 @@ def main():
             "omitted scalar matrix")
     for t in range(-8, 9):
         require(mixed_normal(t) == -(2*t-4)**2*(2+2*t)**14, ("normal", t))
+    require(manin(DIRECT9), "direct Manin relations")
+    require([period(DIRECT9, d, marked=False) for d in range(1, 9)] == series(8)[0][1:],
+            "direct periods versus Delta E6")
+    require(period(DIRECT9, 4, marked=False)
+            - period(DIRECT9, 4, primitive_matrices=True, marked=False) == 2**16,
+            "direct scalar contribution")
+    for t in range(-8, 9):
+        require(mixed_normal(t, marked=False) == -(2*t-4)*(2+2*t)**15,
+                ("direct normal", t))
+    print("Direct genus-nine periods through degree 8, scalar and 17 normal checks passed.")
     print("Manin and Fourier checks through degree 8 passed.")
     print("Periods in degrees 1, 2:", rows)
     print("Mixed degree-12 normals on X_8 at 17 slopes and negative controls passed.")

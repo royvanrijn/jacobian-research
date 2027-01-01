@@ -1,29 +1,35 @@
 {
-  "title": "Elliptic periods and the pure cohomology of \\(\\mathcal A_g\\) in degree \\(2g-2\\)",
+  "title": "Elliptic Noether–Lefschetz classes and the pure cohomology of \\(\\mathcal A_g\\) in degree \\(2g-2\\)",
   "author": {
     "name": "Roy van Rijn",
     "orcid": "0009-0000-2808-0645"
   },
-  "summary": "In every genus g ≥ 2 the lowest weight part of degree 2g−2 has a basis of square-free Hodge monomials and the first dim S_{2g} positive elliptic Noether–Lefschetz classes. Satake intersection cohomology restricts isomorphically to this space. Primitive periods and cohomological modularity give the full level-one modular dual for the elliptic cycle span.",
-  "status": "draft",
+  "summary": "For every g ≥ 2 the lowest weight in degree 2g−2 has a basis of square-free Hodge monomials and the first dim S_{2g} elliptic homomorphism classes. Direct periods at 2g−2 give independence. Satake intersection cohomology restricts isomorphically to this space.",
+  "status": "ready-for-review",
   "published": false,
   "catalogued_on": "2026-12-30",
   "source": "main.tex",
   "pdf": "paper.pdf",
-  "build": "SOURCE_DATE_EPOCH=1798588800 FORCE_SOURCE_DATE=1 latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex",
-  "abstract": "We determine the lowest weight part of the rational cohomology of the\nmoduli space of principally polarized abelian varieties in degree\n\\(2g-2\\) for every \\(g\\ge2\\). A basis consists of the square-free\nHodge monomials of codimension \\(g-1\\) and the first \\(s\\) elliptic\nNoether--Lefschetz classes, where \\(s\\) is the dimension of the space\nof level-one cusp forms of weight \\(2g\\). Restriction from Satake\nintersection cohomology is an isomorphism onto this space. We construct\ncompact tests on a rank-one link whose periods give Hecke translates\nevaluated at \\(2g-3\\), in the region of absolute convergence. The resulting\nindependence and cohomological modularity prove the dimension formula\nof Garc\\'ia, Greer and Iribar L\\'opez. We also give the uniform\nintersection-cohomology bound and explain the sign in odd genus.",
+  "build": "SOURCE_DATE_EPOCH=1798761600 FORCE_SOURCE_DATE=1 latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex",
+  "abstract": "We prove the dimension conjecture of Garc\\'ia, Greer and Iribar L\\'opez\nfor elliptic Noether--Lefschetz classes on the moduli space of principally\npolarized abelian varieties in every genus \\(g\\ge2\\). Let \\(s\\) be the\ndimension of the space of level-one cusp forms of weight \\(2g\\).\nThe classes counting elliptic homomorphisms of degrees \\(1,\\ldots,s\\)\nand the square-free Hodge monomials of codimension \\(g-1\\) form a basis\nof the lowest weight part of rational cohomology in degree \\(2g-2\\). Restriction from Satake intersection\ncohomology is an isomorphism onto this space. We construct compact tests\nin a rank-two cusp that turn the elliptic classes into Hecke periods at\n\\(2g-2\\). Absolute convergence of the Euler product there gives independence\nmodulo tautological classes in both parities.",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification": {
-    "scope": "Internal mathematical and source checks, LaTeX build and rational period checks in genera nine and fifteen. See README.md for review scope and the preprint dependencies.",
+    "scope": "Internal proof and reference audit, isolated PDF-only AI reading with revisions, rational coefficient and determinant checks, visual review and clean archive rebuild. See README.md.",
     "sha256": {
-      "main.tex": "a7dd3144d511ccae36e7a6d6b265a859446defe9e86c669809bd74d4358f5ed6",
-      "paper.pdf": "e97287c2bfbbd3a2189df10bd0e3d446ff5ae1ddd3274efee19a38427523370c"
+      "main.tex": "9c26ef5201ae6484e3e1e027baf546569e54185135cef6ef9a9711d6b5110f5e",
+      "paper.pdf": "af4711d47cd97e8b33a9a8e36719f67b78cc60bf559ecbaea1b54668cb2efd21",
+      "primitive-elliptic-periods-hexagon-source.zip": "3377093032a38031f14b3d8eb406c3d9692590cea4ebf6e02a649c48011ca9bf",
+      "hexagon-metadata.json": "1f3381a7620d8a6450c67e43f90b058ee17c786cbe62eed412d29d12431201a4",
+      "HEXAGON.txt": "72e9c21940370da51e464614642e6722ff6146c03039c15f2355b9c191f13aff"
     },
-    "limits": "The theorem concerns the lowest weight in ordinary rational cohomology at full level. No Chow modularity, Torelli nonvanishing, independent specialist review, formal verification or priority determination."
+    "limits": "Level one, lowest weight in ordinary rational cohomology. No Chow modularity, Torelli nonvanishing, independent specialist review, formal verification or priority determination."
   },
   "next_steps": [
-    "Obtain independent specialist review of the marked rank-one pullback, the primitive coefficient and transversality for imprimitive sublattices.",
-    "Have an automorphic specialist reconstruct the spin-degree bound and half-spin sign in the conventions of Theorem 7.1 of Canning–Petersen–Taïbi, including the classification inputs."
-  ]
+    "Seek specialist review of the rank-two current, the imprimitive lattice densities and the all-rank spin formula.",
+    "At submission the contributor must choose the human-understanding declaration and confirm the intellectual responsibilities and distribution rights."
+  ],
+  "revised_on": "2027-01-01",
+  "source_bundle": "primitive-elliptic-periods-hexagon-source.zip",
+  "hexagon_fields": "hexagon-metadata.json"
 }

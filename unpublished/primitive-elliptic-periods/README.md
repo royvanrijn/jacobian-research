@@ -1,113 +1,118 @@
-# Elliptic periods and the pure cohomology of A_g in degree 2g−2
+# Elliptic Noether–Lefschetz classes and the pure cohomology of A_g in degree 2g−2
 
 [Article](paper.pdf) · [LaTeX](main.tex) · [Mathematical record](../../research/arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md)
 
-García–Greer–Iribar López prove cohomological modularity and state the
-upper bound for the pure quotient. Their Theorem B under Hecke simplicity
-and Corollary B.1 cover selected genera. The new lower bound pairs a
-primitive coefficient on the rank-one link against an off-centre period.
-It gives full rank on the entire cusp space. The pure-group argument
-combines this with the all-rank formula in Canning–Petersen–Taïbi §7.
+[Hexagon source ZIP](primitive-elliptic-periods-hexagon-source.zip) · [Copy-ready form](HEXAGON.txt) · [Form data and checksums](hexagon-metadata.json)
+
+Ready for mathematical review. The local package has not been submitted.
+The [submission form](https://hexagonmath.org/submit), [source requirements](https://hexagonmath.org/about)
+and [guidelines](https://hexagonmath.org/guidelines) were checked on 1 January 2027.
+The author selected CC BY 4.0 and reserved the human-understanding declaration
+for submission. The contributor must confirm the declarations and preview.
+Only the ZIP goes in the source field.
 
 ## Scope and build
 
-Theorem 1 concerns ordinary rational cohomology over the complex numbers
-at full level. It determines the lowest weight in degree \(2g-2\).
-It makes no assertion about higher weights, the Chow analogue or pullback
-to curves. The proof does not depend on a computation.
+Theorem 1 concerns ordinary rational cohomology of the complex moduli stack
+at full level. It determines the lowest weight in degree \(2g-2\). It makes
+no assertion about higher weights, Chow modularity or Torelli pullbacks.
 
-Run in this directory with TeX Live 2023/Debian and latexmk 4.83.
+Run in this directory or in a clean extraction of the ZIP with TeX Live
+2023/Debian and latexmk 4.83.
 
 ```sh
-SOURCE_DATE_EPOCH=1798588800 FORCE_SOURCE_DATE=1 latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex
+SOURCE_DATE_EPOCH=1798761600 FORCE_SOURCE_DATE=1 latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex
 ```
 
-The bibliography is included. A separate build using only the source
-produced a byte-identical PDF. The log had no unresolved references,
-warnings or box diagnostics. All 12 pages were rendered and inspected,
-including the normal equations, sign calculation and references.
-[Metadata](metadata.json) pins the current source and PDF.
+The ZIP contains only `main.tex` with the bibliography included. The clean
+build reproduced the reviewed nine-page PDF byte for byte. The default
+job name also gave identical extracted text. The logs had no unresolved
+references, warnings or box diagnostics. All nine rendered pages were
+inspected, including the orientation calculation, spin weights and references.
+[Metadata](metadata.json) pins the current source, PDF and local package.
 
-## Proof and references
+## Argument and sources
 
-- Proposition 2, Theorem 3 and Lemma 4 give the marked link, compact test
-  and signed wall integral. Proposition 5 uses the Hecke series at
-  \(2g-3\) and a triangular Fourier basis. Neither the cycle modularity
-  theorem nor the endoscopic classification enters this lower bound.
-- The coefficient map uses García–Greer–Iribar López v1, Theorem A,
-  §3 Theorem 3.6 and (25), including the compactified elliptic
-  pushforward and the constant term. Theorem B and Corollary B.1
-  specify the earlier range. Theorem 13 of Giansiracusa–Kupers–Tshishiku
-  v2 gives the cohomological basis and nonzero constant line directly.
-- Proposition 6 uses the Betti formula in Canning–Petersen–Taïbi v1,
-  §7, Theorem 7.1, with trivial coefficient system. We checked the
-  degree convention against (7.1), the level-one parity against
-  Taïbi v2, Remark 3.1.4 and the appendix to Hulek–Tommasi v3,
-  Definitions 4–5. The proof uses the minimum of the degree bound
-  on the truncated interval. The full-spin estimate suffices.
-- Section 7.1 compares Appendix Remark 6(ii) with the sign formula
-  preceding CPT Theorem 2.4 and the Type C calculation. Taïbi v2
-  (4.7.3) fixes the even-position sign. Propositions 3.5.2 and 6.2.1
+- Theorem 2 gives the direct test on the unmarked moduli stack. It uses
+  \(g-2\) fixed coordinates, the flatness of the pulled-back Hodge
+  bundle and the two exponents \(1,2g-3\). Sections 3–4 prove the
+  compact support, transversality, lattice densities and Hecke normalization.
+  Proposition 3 uses a common eigenvector in the image of a putative
+  Hecke relation and absolute convergence at \(2g-2\). This lower bound
+  needs neither cycle modularity nor the endoscopic classification.
+  The separate marked calculation in the mathematical record detects
+  the primitive coefficient on the universal family at \(2g-3\).
+- García–Greer–Iribar López v1, Theorem A, Theorem 3.6 and (25), give
+  modularity with all homomorphisms and the stated constant. Their
+  Theorem B and Corollary B.1 give the earlier conditional reduction
+  and selected genera. They state the pure quotient bound on p. 3.
+  Yao v1, Theorem 1.1, gives the same level-one modularity. The mention
+  of Cheek–Tamura–Xia follows García–Greer–Iribar López p. 3.
+  Petersen v4, §§5.4–5.5, uses a central symbol in genus two.
+  The new period gives full cusp rank without a central-value hypothesis.
+- Giansiracusa–Kupers–Tshishiku v2, Theorem 13, gives the square-free
+  cohomology basis. Durfee, Lemma 2(2), applies to the projective coarse
+  Satake variety and its rationally smooth open subset. Surjectivity on
+  the lowest weight becomes an isomorphism by comparing the dimensions.
+- Proposition 5 uses the all-rank Betti formula in Canning–Petersen–Taïbi
+  v1, §7, Theorem 7.1, with trivial coefficients. We checked the degree
+  convention against (7.1), the level-one parity against Taïbi v2,
+  Remark 3.1.4 and the appendix to Hulek–Tommasi v3, Definitions 4–5.
+  Bounding by both half-spins suffices for the main theorem.
+- Section 5.1 compares Appendix Remark 6(ii) with the sign formula
+  preceding CPT Theorem 2.4 and the Type C calculation. Taïbi v2,
+  (4.7.3), fixes the even-position sign. Propositions 3.5.2 and 6.2.1
   exclude the four-dimensional orthogonal alternative in the adjacent
-  odd degree. Table 3 gives the two weight-16 examples. It has a finite
-  cutoff and supplies no all-genus estimate.
-- For the classification proviso on CPT p. 5 the argument imports
-  Halleck-Dubé v1, Theorems 1.1 and 1.4, with the comparison and
-  stabilization argument of §1.14. This is a recent preprint input.
-  Durfee, Lemma 2(2), applies to the projective coarse Satake variety
-  and its rationally smooth open subset. Surjectivity on the lowest
-  weight becomes an isomorphism by comparing the two bounds.
-- These are checks on the cited statements and their application.
-  They do not constitute a new verification of the full trace formula,
-  weighted fundamental lemmas or modularity theorem. The bibliography
-  gives the versions used. No priority determination is claimed.
+  odd degree. Table 3 gives the genus-nine example within its cutoff.
+- The classification proviso on CPT p. 5 uses Halleck-Dubé v1,
+  Theorems 1.1 and 1.4 and the deduction in §1.14. The transfer and
+  stabilization references are reported via that preprint. The checks
+  concern the cited statements and their application. They do not
+  independently verify the full trace formula or weighted fundamental
+  lemmas. No priority determination is claimed.
 
 ## Internal review
 
-The PDF-only reading used the 12-page edition with SHA-256
-`0eb3b790f87a1a5dcde6c260149e8fa1c8dceead42e2083d2f3bf28bd96dc94f`.
-A fresh ChatGPT reader received only the compiled article and five
-review questions. It read text extracted from all pages without
-consulting other files, research history or outside sources.
+An isolated OpenAI AI reader received only the nine-page PDF with SHA-256
+`c1a05feb54f93e1bab94e5106b12a50cd1092800930bf116422c4e9706100fb1`
+and the review questions. It read all pages by text extraction, without
+the source, research history or external references.
 
-1. The reader identified the compact period and full cusp rank as the
-   main contribution, and distinguished the known modularity and stated
-   upper bound from the uniform calculation and restriction conclusion.
-2. It recovered the primitive quotient, unequal exponents and the
-   invertible Hecke series as the mechanism.
-3. It located the hardest comparison in Lemma 4 and §§4–5, including
-   the determinant, nonsaturated counts and labelled unfolding.
-4. It identified the lowest-weight restriction and the open Chow analogue.
-5. The main obstacle was verification of the automorphic imports from
-   the PDF alone. The reader also requested separation of the adjacent
-   degree, a narrower statement of rationality and removal of repetition.
+1. It identified the all-genus dimension result, pure basis, restriction
+   isomorphism and odd-genus correction.
+2. It recovered flatness, the oriented geodesics, the absolutely
+   convergent Hecke period and the upper bound of one line per eigenform.
+3. It located the hardest step in §§4.1–4.4 and reconstructed the normal
+   determinant, wedge sign, imprimitive multiplicities and sign quotient.
+4. It distinguished the level-one lowest-weight conclusion and the
+   classification dependency from the open Chow question.
+5. It found no internal error. The PDF alone did not establish the
+   external hypotheses or priority. It requested more precise pointers
+   for the transfer, a local-to-global Thom argument and a scalar check.
 
-The revision explains how the weighted fundamental lemmas enter, isolates
-the degree \(2g-1\) exclusion, and states rationality on the tested span.
-A separate source-based AI referee reconstructed the branch counts, current,
-normal determinant and spin sign. It caught an erroneous reference to a
-quotient by Hodge classes. The product is algebraic and is detected modulo
-the tautological subspace. The corrected passages were checked in the
-rebuilt PDF. These reviews are internal.
+The revision supplies all three on pp. 6–7. The recheck used the
+compact inverse image on the immersion, the equality of the two
+multipliers \(m^{2g-2}\) for \(mI\), and the locators in Halleck-Dubé
+§1.14. We also clarified the homomorphism degrees and the Hecke action.
+The current PDF incorporates these edits.
 
-From the repository root, the optional check is
+Run the optional exact checks from the repository root with
 
 ```sh
 python3 research/arithmetic/check_primitive_elliptic_periods.py
 ```
 
-On CPython 3.12.3 it matched the three period series through degree eight
-with first pairs \((1,-528),(1,0),(0,1)\), and passed the mixed
-degree-twelve determinant at 17 slopes and the negative controls.
-A separate AI calculation with alternative coset representatives and
-the Eisenstein formula for the discriminant also recovered the three
-series through degree eight. These finite checks do not certify the
-geometry or the all-rank assertion.
+On CPython 3.12.3 both genus-nine periods matched \(\Delta E_6\)
+through degree eight. Omitting \(2I\) changed the degree-four coefficient
+by \(2^{16}\). Both signed degree-twelve determinants passed at 17 slopes,
+including the two zero directions. The two marked genus-fifteen inputs
+gave first pairs \((1,0),(0,1)\) and matched their series through degree
+eight. The corrupted tensors were rejected. These checks are finite
+controls. No computation is needed for the proof.
 
 ## Outstanding review
 
-Obtain independent specialist review of the descent of the marked
-branches, the primitive coefficient and the current paired with their
-Thom classes. Separately check the application of the all-rank formula,
-the classification inputs, and the half-spin convention against the
+Obtain independent specialist review of the parabolic current, pullback
+of the labelled immersion and lattice densities. Separately check the
+all-rank formula, classification and half-spin conventions against the
 primary proofs. There has been no external review or formal verification.
