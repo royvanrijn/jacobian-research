@@ -134350,7 +134350,9 @@ At binary length 23 and distance at least ten, 64 words is the exact maximum if 
 
 Each of the three length-22 examples has covering radius eight, ruling out a distance-ten extension preserving all 64 projected words at length 23. At length 22 and distance nine, allowing a single-mask quadratic change to the third example gives a maximum of 76 words.
 
-At length 23 and distance ten, an even 128-word code with trivial translation kernel encoded by seven bits and quadratic coordinates of polar rank at most two needs at least ten nonlinear coordinates. Five doubled planes are also excluded. The unrestricted target remains open.
+A uniform code of 128 words of one parity at length 23 and distance at least ten needs at least twelve nonlinear coordinates for quadratic encoders of polar rank at most two. This holds with arbitrary translation kernel and equal fibres. At twelve, a trivial kernel forces one configuration of eleven affine slopes. The existence question remains open.
+
+There are 17,393,579 ten-plane stabilizer orbits of rank seven with every projection onto. Fixing the eleven affine slopes at twelve products leaves only 48 linear symmetries. Six subspaces give a filter on thirty directions before the affine terms of the products are chosen.
 
 A table of ten primes turns binary minors of order at most two into rank-zero twists with four prime factors, preserving Hamming distances in the isomorphism types of the two-primary Tate–Shafarevich groups. Twists can recur in this table.
 
@@ -136323,6 +136325,62 @@ A shortened length-47 block gives a general position liminf exponent above 0.209
 **Current blockers:** none in declared routes.
 
 **Verification limits:** The exact search counts 4,840,382,925 slope sets allowing up to four replacements. It tests direction weights, saturation and parity equations, then additivity of two maps on the seven-bit space.
+
+### COMB-AFFINE-SLICES
+
+[At least twelve quadratic products for 128 words of length 23](combinatorics/AFFINE_SLICES.md)
+
+**Exact scope:** If a uniform binary input gives 128 equiprobable words of one parity at length 23 and distance at least ten, and each coordinate is affine or a product of two linear forms plus an affine form, at least twelve positions are nonlinear. At equality a trivial translation kernel forces a single rank-seven affine slope configuration up to linear equivalence and permutations.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The argument allows redundant inputs with equal fibres and requires no orbit computation. It does not cover polar rank four or arbitrary codes.
+
+### COMB-AFFINE-DIRECTIONS
+
+[Thirty test directions at twelve products](combinatorics/AFFINE_SLICES.md)
+
+**Exact scope:** At equality with trivial translation kernel, take a seven-bit section. Six common kernels of five dependent affine slopes allow only two distance patterns per kernel. The directions with nonzero derivative labels of odd multiplicity number zero, two or four in each. If there are none throughout the thirty directions then all twelve planes occur evenly.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Python 3.12.3 internal replay checked the 21,840 normalized presentations, the six kernels and the four possible nonzero residual classes. The filter gives necessary conditions only.
+
+### COMB-STABILIZER-TEN
+
+[Exactly 17,393,579 ten-plane stabilizer orbits](combinatorics/STABILIZER_ORBITS.md)
+
+**Exact scope:** In binary dimension seven there are 17,393,579 spanning multisets of ten planes with zero wedge sum up to linear equivalence, including 17,391,368 indecomposables. These are the [[10,3]] stabilizer orbits with surjective pair projections under local Clifford operations and permutations. With arbitrary projections the count is 29,545,493.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Python 3.12.3 integer calculation with a separate labelled mass identity. The comparison with self-dual extension counts does not enter the orbit calculation.
+
+### COMB-STABILIZER-TWELVE
+
+[Stabilizer orbits with eleven prescribed affine slopes](combinatorics/STABILIZER_ORBITS.md)
+
+**Exact scope:** For spanning plane multisets of zero wedge sum in seven binary dimensions the unmarked counts are 3,779,276,954 at eleven planes and 817,155,160,860 at twelve. Marking the eleven affine slopes forced at twelve products with trivial translation kernel gives 2,752,150,248,888,865,689,763,203 orbits under the order-48 subgroup.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Python 3.12.3 run also recovered the unmarked twelve-plane count by both methods. No distance or affine completion test is included in these counts.
 
 ### COMB-ODD-TWIST-GRAPH
 

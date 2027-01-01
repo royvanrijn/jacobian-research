@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 3560 cited resources; 1301 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 3562 cited resources; 1301 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-353 scoped comparisons name 961 DAG nodes, including 449 of 9306 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+353 scoped comparisons name 961 DAG nodes, including 449 of 9310 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -2475,7 +2475,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [On the Chow and cohomology rings of moduli spaces of stable curves](https://arxiv.org/pdf/2208.02357v2) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; EXT-ARITH-COMPACT-TYPE-STABLE |
 | [On the Chowla and twin primes conjectures over F_q[T]](https://arxiv.org/pdf/1808.04001#page=39) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; GAP-SPARSE-FIXED-SHIFT-CLASSICAL-HIGH-ENERGY |
 | [On the class number divisibility of pairs of quadratic fields obtained from points on elliptic curves](https://www.jstage.jst.go.jp/article/jmath/68/2/68_899/_pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-QUADRATIC-TWIST-SIMULTANEOUS-SMALL-TORSION-NORMS |
-| [On the Classification of All Self-Dual Additive Codes over GF(4) of Length up to 12](https://arxiv.org/abs/math/0504522) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; COMB-POLAR-NINE, COMB-SEVEN-COST |
+| [On the Classification of All Self-Dual Additive Codes over GF(4) of Length up to 12](https://arxiv.org/abs/math/0504522) | paper | source_read | not retained; citation/application boundary recorded | 3 uses; COMB-POLAR-NINE, COMB-SEVEN-COST, COMB-STABILIZER-TEN |
 | [On the classification of rational tangles](https://arxiv.org/abs/math/0311499v2) | paper | application_pending | not retained; citation/application boundary recorded | 5 uses;  |
 | [On the classification of rational tangles](https://homepages.math.uic.edu/~kauffman/rattl.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; JONES-FOX-BRANCHED-COVER-PRESENTATION |
 | [On the combinatorial and algebraic complexity of quantifier elimination](https://www.math.purdue.edu/~sbasu/jacm95.ps) | paper | source_read | [foundations/extended-geometry/sources/basu-pollack-roy-quantifier-elimination-1996-author.ps](foundations/extended-geometry/sources/basu-pollack-roy-quantifier-elimination-1996-author.ps) :: Theorems1.3.1-1.3.3 printed1004-1005 and complete Section6 assembly printed1041-1044; exact author PostScript, earlier subroutines imported. | 1 uses; SRC-EPA-BPR-EFFECTIVE-REAL-QUANTIFIER-ELIMINATION |
@@ -3127,6 +3127,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Shnidman and Weiss](https://arxiv.org/abs/2112.12864) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [Short consecutive products cover every residue](https://itsdavis.com/solved-conjectures/results/erdos-404-factorial-sums/hankel/) | webpage | source_read | not retained; citation/application boundary recorded | 1 uses; FACT-ERDOS404-PRESCRIBED-PRODUCT-MINORS |
 | [Shortest Reconfiguration of Perfect Matchings via Alternating Cycles](https://arxiv.org/pdf/1907.01700#page=2) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; COMB-PARITY-EXCHANGE |
+| [Sidon sets, sum-free sets and linear codes](https://arxiv.org/pdf/2304.07906#page=7) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; COMB-AFFINE-SLICES |
 | [Siegel modular forms (mod p) and algebraic modular forms](https://arxiv.org/abs/math/0306224) | paper | source_read | not retained; citation/application boundary recorded | 2 uses;  |
 | [Siegel's theorem via the Lawrence-Venkatesh method](https://arxiv.org/abs/2101.07111v2) | preprint | source_read | [arithmetic/sources/noordman-siegel-2101.07111v2.pdf](arithmetic/sources/noordman-siegel-2101.07111v2.pdf) :: Corollary4.3p9: finiteness of S-integral points on elliptic curves. Supports a scoped genus-one squareclass obstruction, not existence for675 | 1 uses; ARITH-ERDOS675-FINITE-SQUARECLASS-OBSTRUCTION, EXT-ERDOS675-SIEGEL-ELLIPTIC-INTEGRAL-POINTS |
 | [Sieve Methods](https://books.google.com/books?id=keKvAAAAQBAJ&pg=PA310) | book | citation_only | not retained; citation/application boundary recorded | 2 uses; GAP-ERDOS675-HR-NUMERICAL-CHOICE |
@@ -3161,6 +3162,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Slopes of modular forms and the ghost conjecture (unabridged version)](https://arxiv.org/pdf/1607.04658) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-GHOST-TWO, ARITH-GHOST-TWO-SPECIALIZATION |
 | [Slopes of modular forms and the ghost conjecture, II](https://arxiv.org/pdf/1710.01572) | paper | source_read | not retained; citation/application boundary recorded | 3 uses; ARITH-BUZZARD-CALEGARI-DISTRIBUTION, ARITH-BUZZARD-CALEGARI-LEVEL-TWO, ARITH-BUZZARD-CALEGARI-MAXIMUM, ARITH-MAEDA-MERSENNE-SYSTEMS |
 | [Slopes of overconvergent 2-adic modular forms](https://arxiv.org/pdf/math/0311364) | paper | source_read | not retained; citation/application boundary recorded | 10 uses; ARITH-BUZZARD-CALEGARI-CLASSICAL, ARITH-BUZZARD-CALEGARI-REFLECTION, ARITH-BUZZARD-FIELD-PROPORTIONS, ARITH-BUZZARD-QUARTIC, ARITH-BUZZARD-UNBOUNDED-DEGREES, ARITH-EIGENCURVE-CLASSICAL, ARITH-EIGENCURVE-CLASSICAL-CUT, ARITH-GHOST-TWO, ARITH-MAEDA-DYADIC-SLOPES, ARITH-MAEDA-ODD-INDEX, ARITH-MAEDA-RECTANGULAR-FACTORS, ARITH-MAEDA-TRACE-TEST, EXT-ARITH-BUZZARD-CALEGARI-SUM |
+| [Small Binary Stabilizer Subsystem Codes](https://arxiv.org/pdf/2501.17447#page=12) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; COMB-STABILIZER-TEN |
 | [Small Contractions of Symplectic 4-folds](https://arxiv.org/pdf/math/0201028#page=3) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-K3-QUADRATIC-DEGREE, EXT-K3-WW-PLANES |
 | [Small Counterexamples to the Gaussian Moments Conjecture](https://arxiv.org/abs/2607.18186) | paper | citation_only | not retained; citation/application boundary recorded | 22 uses; GAUSSIAN-TWO-POLE-MOMENT-TRANSFORM, GAUSSIAN-W-AFFINE-SCALAR-CLASSIFICATION, GLT-EXACT-LONG-P3-MOMENT-INTERTWINER, GLT-NGE3-ALLFIELD-UNIT-COUNTERPAIR, GMC3-FIVE-TERM-QUARTIC-CLASSIFICATION, GMC3-SHARP-CIRCULAR-SUPPORT-ALL-DEGREES |
 | [Small doubling and the Freiman-Ruzsa theorem](https://people.maths.ox.ac.uk/greenbj/papers/addcomb2009-3.pdf) | reference_work | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-QUADRATIC-PRINCIPAL-DIVISOR-LOG-HEIGHT |

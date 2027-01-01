@@ -1707,6 +1707,11 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | COMB-POLAR-NINE | proved | Number of genuinely quadratic coordinates | Seven binary inputs, quadratic encoder with each polar rank at most two, even length-23 code of size 128 and distance at least ten with trivial translation kernel | lower: 10 |  |
 | COMB-POLAR-PAIRS | proved | Minimum distance | Even seven-variable quadratic code of length 23 and size 128 with thirteen affine positions and five doubled rank-two polar planes spanning seven dimensions | upper: 8 |  |
 | COMB-POLAR-SLOPES | proved | Minimum distance | Even seven-bit encoder of size 128 with the specified five doubled polar planes and at least nine of the thirteen original affine slopes at length 23 | upper: 8 |  |
+| COMB-AFFINE-SLICES | proved | Nonlinear positions | Uniform binary (23,128,≥10) words of one parity from quadratics of polar rank at most two | lower: 12 |  |
+| COMB-STABILIZER-TEN | proved | Spanning polar orbits | Ten planes in binary dimension seven with zero sum of wedges, up to GL(7,2) | exact: 17393579 |  |
+| COMB-STABILIZER-TWELVE | proved | Spanning polar orbits | Eleven planes in binary dimension seven with zero sum of wedges, up to GL(7,2) | exact: 3779276954 |  |
+| COMB-STABILIZER-TWELVE | proved | Spanning polar orbits | Twelve planes in binary dimension seven with zero sum of wedges, up to GL(7,2) | exact: 817155160860 |  |
+| COMB-STABILIZER-TWELVE | proved | Spanning polar orbits | Twelve planes in binary dimension seven with zero sum of wedges, preserving the eleven prescribed affine slopes | exact: 2752150248888865689763203 |  |
 | COMB-ODD-TWIST-GRAPH | proved | Relative natural density | Each specified column on m fixed vertices, among the indicated primes with the fixed basis convention | exact: ℓ^(−m) |  |
 | COMB-ODD-TWO-LEVELS | proved | Kurihara number modulo three | 11a1, primes 67, 79, 97, 103 and generators 2, 3, 5, 5 in order | exact: 1 |  |
 | COMB-ODD-PFAFFIAN-COSTS | proved | Minimum universal pool size | Signed Pfaffians over odd prime power q, all coordinate units free, h≥3 or h=2 and q≥5 | exact: m(h,q) |  |

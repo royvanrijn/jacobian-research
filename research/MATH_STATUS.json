@@ -205573,6 +205573,150 @@
           "external_review": false,
           "review_status": "internal_only",
           "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/AFFINE_SLICES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-AFFINE-SLICES",
+          "title": "At least twelve quadratic products for 128 words of length 23",
+          "scope": "If a uniform binary input gives 128 equiprobable words of one parity at length 23 and distance at least ten, and each coordinate is affine or a product of two linear forms plus an affine form, at least twelve positions are nonlinear. At equality a trivial translation kernel forces a single rank-seven affine slope configuration up to linear equivalence and permutations.",
+          "proof_type": "written",
+          "verification_note": "The argument allows redundant inputs with equal fibres and requires no orbit computation. It does not cover polar rank four or arbitrary codes.",
+          "sources": [
+            {
+              "path": "combinatorics/AFFINE_SLICES.md",
+              "sha256": "dc649c3d1767ccffda3f3666fe6f889094ea9dca70fc25f991ee4d93f7f7450b",
+              "locator": "Affine positions, Fixing four positions and When every four slopes are independent"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Nonlinear positions",
+              "sense": "lower",
+              "domain": "Uniform binary (23,128,≥10) words of one parity from quadratics of polar rank at most two",
+              "units": "positions",
+              "value": 12
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_affine_slices.py",
+          "artifact_hash": "sha256:c68fd7513a40945d1e5cb926339e26f034139b24ef1fefa7fdbcf5adf9df9c09",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/AFFINE_SLICES.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_affine_slices.py"
+          ],
+          "id": "COMB-AFFINE-DIRECTIONS",
+          "title": "Thirty test directions at twelve products",
+          "scope": "At equality with trivial translation kernel, take a seven-bit section. Six common kernels of five dependent affine slopes allow only two distance patterns per kernel. The directions with nonzero derivative labels of odd multiplicity number zero, two or four in each. If there are none throughout the thirty directions then all twelve planes occur evenly.",
+          "proof_type": "written with finite checks",
+          "verification_note": "Python 3.12.3 internal replay checked the 21,840 normalized presentations, the six kernels and the four possible nonzero residual classes. The filter gives necessary conditions only.",
+          "sources": [
+            {
+              "path": "combinatorics/AFFINE_SLICES.md",
+              "sha256": "dc649c3d1767ccffda3f3666fe6f889094ea9dca70fc25f991ee4d93f7f7450b",
+              "locator": "The remaining twelve-product case, including Six kernels and Replay and use"
+            }
+          ],
+          "bounds": []
+        },
+        {
+          "checker": "combinatorics/replay/check_stabilizer_orbits.py",
+          "artifact_hash": "sha256:9a6c9c9771ec20b3d59f42a4ff6137b4d5e122f0daf6535e6c554439d2d71f6b",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/STABILIZER_ORBITS.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_stabilizer_orbits.py"
+          ],
+          "id": "COMB-STABILIZER-TEN",
+          "title": "Exactly 17,393,579 ten-plane stabilizer orbits",
+          "scope": "In binary dimension seven there are 17,393,579 spanning multisets of ten planes with zero wedge sum up to linear equivalence, including 17,391,368 indecomposables. These are the [[10,3]] stabilizer orbits with surjective pair projections under local Clifford operations and permutations. With arbitrary projections the count is 29,545,493.",
+          "proof_type": "written with finite checks",
+          "verification_note": "Internal Python 3.12.3 integer calculation with a separate labelled mass identity. The comparison with self-dual extension counts does not enter the orbit calculation.",
+          "sources": [
+            {
+              "path": "combinatorics/STABILIZER_ORBITS.md",
+              "sha256": "dcf657d94fa3284a7c99f1b1c8a194badb963bb0c4ab19eb054a2ff5b1a67c4c",
+              "locator": "Counting polar planes by stabilizer orbits, Direct orbit count and Labelled mass and replay"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Spanning polar orbits",
+              "sense": "exact",
+              "domain": "Ten planes in binary dimension seven with zero sum of wedges, up to GL(7,2)",
+              "units": "orbits",
+              "value": 17393579
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_stabilizer_orbits.py",
+          "artifact_hash": "sha256:9a6c9c9771ec20b3d59f42a4ff6137b4d5e122f0daf6535e6c554439d2d71f6b",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/STABILIZER_ORBITS.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_stabilizer_orbits.py"
+          ],
+          "id": "COMB-STABILIZER-TWELVE",
+          "title": "Stabilizer orbits with eleven prescribed affine slopes",
+          "scope": "For spanning plane multisets of zero wedge sum in seven binary dimensions the unmarked counts are 3,779,276,954 at eleven planes and 817,155,160,860 at twelve. Marking the eleven affine slopes forced at twelve products with trivial translation kernel gives 2,752,150,248,888,865,689,763,203 orbits under the order-48 subgroup.",
+          "proof_type": "written with finite checks",
+          "verification_note": "Internal Python 3.12.3 run also recovered the unmarked twelve-plane count by both methods. No distance or affine completion test is included in these counts.",
+          "sources": [
+            {
+              "path": "combinatorics/STABILIZER_ORBITS.md",
+              "sha256": "dcf657d94fa3284a7c99f1b1c8a194badb963bb0c4ab19eb054a2ff5b1a67c4c",
+              "locator": "Eleven and twelve planes, with and without marked slopes"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Spanning polar orbits",
+              "sense": "exact",
+              "domain": "Eleven planes in binary dimension seven with zero sum of wedges, up to GL(7,2)",
+              "units": "orbits",
+              "value": 3779276954
+            },
+            {
+              "quantity": "Spanning polar orbits",
+              "sense": "exact",
+              "domain": "Twelve planes in binary dimension seven with zero sum of wedges, up to GL(7,2)",
+              "units": "orbits",
+              "value": 817155160860
+            },
+            {
+              "quantity": "Spanning polar orbits",
+              "sense": "exact",
+              "domain": "Twelve planes in binary dimension seven with zero sum of wedges, preserving the eleven prescribed affine slopes",
+              "units": "orbits",
+              "value": 2752150248888865689763203
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
           "canonical_source": "combinatorics/ODD_PRIME_CODES.md",
           "state": "proved",
           "evidence": [],
@@ -210085,7 +210229,8 @@
         "At length 23 the unrestricted upper bound for minimum distance ten is 149. The size-128 question remains open even though the averaged projection and capacity tests admit an integer distance distribution.",
         "At binary length 23 and distance at least ten, 64 words is the exact maximum if the translation kernel has dimension at least four. For uniform quadratic outputs, dimension at least two suffices.",
         "Each of the three length-22 examples has covering radius eight, ruling out a distance-ten extension preserving all 64 projected words at length 23. At length 22 and distance nine, allowing a single-mask quadratic change to the third example gives a maximum of 76 words.",
-        "At length 23 and distance ten, an even 128-word code with trivial translation kernel encoded by seven bits and quadratic coordinates of polar rank at most two needs at least ten nonlinear coordinates. Five doubled planes are also excluded. The unrestricted target remains open.",
+        "A uniform code of 128 words of one parity at length 23 and distance at least ten needs at least twelve nonlinear coordinates for quadratic encoders of polar rank at most two. This holds with arbitrary translation kernel and equal fibres. At twelve, a trivial kernel forces one configuration of eleven affine slopes. The existence question remains open.",
+        "There are 17,393,579 ten-plane stabilizer orbits of rank seven with every projection onto. Fixing the eleven affine slopes at twelve products leaves only 48 linear symmetries. Six subspaces give a filter on thirty directions before the affine terms of the products are chosen.",
         "A table of ten primes turns binary minors of order at most two into rank-zero twists with four prime factors, preserving Hamming distances in the isomorphism types of the two-primary Tate–Shafarevich groups. Twists can recur in this table.",
         "For each odd prime ℓ, a fixed weight-two form reads linear codes using two Kurihara modular-symbol sums per coordinate and a shared denominator. Several moving primes give all finite maps under affine restrictions. This uses Kurihara and Sakamoto’s rank-zero system. A single squarefree coefficient reading in half-integral weight remains open.",
         "One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.",
@@ -591959,6 +592104,42 @@
           }
         ],
         "next_action": "Test other inner alphabets. A length-16 subset containing an antipodal pair and any third word fails."
+      },
+      {
+        "id": "SRC-COMB-FOUR-AFFINES",
+        "title": "A dependent quadruple leaves at most seven affine positions in a slice",
+        "scope": "In a uniform same-parity binary (23,128,≥10) encoding with polar ranks at most two, fixing four dependent affine positions leaves sixteen words and at most seven more affine positions. Equality gives a period on the twelve product positions.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "combinatorics/AFFINE_SLICES.md",
+            "sha256": "dc649c3d1767ccffda3f3666fe6f889094ea9dca70fc25f991ee4d93f7f7450b",
+            "locator": "Fixing four positions"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "SRC-COMB-PLANE-ACTION",
+        "title": "Isotropic spaces as multisets of polar planes",
+        "scope": "A rank-seven isotropic binary subspace on ten symplectic pairs with all projections onto, up to local basis changes and permutation, is a spanning multiset of ten binary planes up to GL(7,2), with zero sum of their basis wedges. Cycle sums and character orthogonality count the fixed multisets.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "combinatorics/STABILIZER_ORBITS.md",
+            "sha256": "dcf657d94fa3284a7c99f1b1c8a194badb963bb0c4ab19eb054a2ff5b1a67c4c",
+            "locator": "What the stabilizer equivalence counts and Direct orbit count"
+          }
+        ],
+        "evidence_type": "written_proof"
       }
     ],
     "implications": [
@@ -904252,6 +904433,67 @@
         "assessment": "Group equal derivative characters and impose the equations forced by equality of the mean and minimum weights. Propagate domains under addition and branch until all simultaneous assignments are decided."
       },
       {
+        "id": "RULE-COMB-AFFINE-SLICES",
+        "premises": [
+          "SRC-COMB-FOUR-AFFINES"
+        ],
+        "conclusion": "COMB-AFFINE-SLICES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/AFFINE_SLICES.md",
+          "sha256": "dc649c3d1767ccffda3f3666fe6f889094ea9dca70fc25f991ee4d93f7f7450b",
+          "locator": "Affine positions, Fixing four positions and When every four slopes are independent"
+        },
+        "assessment": "If every four affine slopes are independent, adjoin zero. The augmented kernel of any twelve Sidon points has exactly twelve weight-six words. Double counting those words after deletion excludes thirteen points."
+      },
+      {
+        "id": "RULE-COMB-AFFINE-DIRECTIONS",
+        "premises": [
+          "COMB-AFFINE-SLICES"
+        ],
+        "conclusion": "COMB-AFFINE-DIRECTIONS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/AFFINE_SLICES.md",
+          "sha256": "dc649c3d1767ccffda3f3666fe6f889094ea9dca70fc25f991ee4d93f7f7450b",
+          "locator": "The remaining twelve-product case, including Six kernels and Replay and use"
+        },
+        "assessment": "On each eight-word slice use sign sums to force a matching or a single exceptional pair. Analyze the integer character coefficients of each derivative. Test the possible surviving linear forms modulo each label, then count incidences of odd planes."
+      },
+      {
+        "id": "RULE-COMB-STABILIZER-TEN",
+        "premises": [
+          "SRC-COMB-PLANE-ACTION"
+        ],
+        "conclusion": "COMB-STABILIZER-TEN",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/STABILIZER_ORBITS.md",
+          "sha256": "dcf657d94fa3284a7c99f1b1c8a194badb963bb0c4ab19eb054a2ff5b1a67c4c",
+          "locator": "Counting polar planes by stabilizer orbits, Direct orbit count and Labelled mass and replay"
+        },
+        "assessment": "Average fixed multiset counts over rational canonical forms, subtract lower rank and remove multisets of indecomposable factors."
+      },
+      {
+        "id": "RULE-COMB-STABILIZER-TWELVE",
+        "premises": [
+          "SRC-COMB-PLANE-ACTION",
+          "COMB-AFFINE-SLICES"
+        ],
+        "conclusion": "COMB-STABILIZER-TWELVE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/STABILIZER_ORBITS.md",
+          "sha256": "dcf657d94fa3284a7c99f1b1c8a194badb963bb0c4ab19eb054a2ff5b1a67c4c",
+          "locator": "Eleven and twelve planes, with and without marked slopes"
+        },
+        "assessment": "Recover exact span before averaging over the slope stabilizer, by counting invariant submodules using injections on each primary part."
+      },
+      {
         "id": "RULE-COMB-ODD-TWIST-GRAPH",
         "premises": [
           "EXT-COMB-ODD-KMR",
@@ -1071916,13 +1072158,14 @@
           },
           "urls": [
             "https://arxiv.org/abs/math/0504522",
-            "https://arxiv.org/pdf/math/0504522"
+            "https://arxiv.org/pdf/math/0504522",
+            "https://arxiv.org/pdf/math/0504522#page=11"
           ],
           "local_sources": [],
           "verification": "source_read",
           "resource_type": "paper",
           "title_status": "source_title",
-          "verification_basis": "Theorem 6 represents each self-dual additive code over GF(4) by an equivalent graph code. Theorem 11 shows that local complementation preserves code equivalence. The seven-bit note supplies its own reduction for the product coordinates.",
+          "verification_basis": "Theorem 6 represents each self-dual additive code over GF(4) by an equivalent graph code. Theorem 11 shows that local complementation preserves code equivalence. The seven-bit note supplies its own reduction for the product coordinates. Theorem 12 and Tables 1–2 give graph equivalence and the numbers of self-dual classes at lengths nine and ten used in the extension comparison.",
           "uses": [
             {
               "path": "combinatorics/SEVEN_BIT_CODES.md",
@@ -1071938,6 +1072181,14 @@
               "role": "context",
               "nodes": [
                 "COMB-POLAR-NINE"
+              ]
+            },
+            {
+              "path": "combinatorics/STABILIZER_ORBITS.md",
+              "locator": "Counting extensions versus counting spaces, Theorems 6, 11, 12 and Tables 1–2",
+              "role": "context",
+              "nodes": [
+                "COMB-STABILIZER-TEN"
               ]
             }
           ]
@@ -1072214,6 +1072465,58 @@
               "role": "context",
               "nodes": [
                 "COMB-CUBE-FINITE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-CROSS-VANDETH",
+          "title": "Small Binary Stabilizer Subsystem Codes",
+          "citation": "Andrew Cross and Drew Vandeth, arXiv:2501.17447.",
+          "identifiers": {
+            "arxiv": "2501.17447"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2501.17447#page=12"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read the scope of local Clifford permutation equivalence and Tables 2–3 for the rank-seven comparisons at seven through nine qubits.",
+          "uses": [
+            {
+              "path": "combinatorics/STABILIZER_ORBITS.md",
+              "locator": "Indecomposables, Tables 2–3",
+              "role": "context",
+              "nodes": [
+                "COMB-STABILIZER-TEN"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-CZERWINSKI-POTT",
+          "title": "Sidon sets, sum-free sets and linear codes",
+          "citation": "Ingo Czerwinski and Alexander Pott, arXiv:2304.07906.",
+          "identifiers": {
+            "arxiv": "2304.07906"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2304.07906#page=7"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read the Sidon definition, linear code correspondence and Table 1 for the twelve-point example in dimension seven. The sharp bound and the marked equivalence used here are derived directly.",
+          "uses": [
+            {
+              "path": "combinatorics/AFFINE_SLICES.md",
+              "locator": "When every four slopes are independent, Table 1",
+              "role": "context",
+              "nodes": [
+                "COMB-AFFINE-SLICES"
               ]
             }
           ]
@@ -1467757,6 +1468060,112 @@
           "dependencies": [],
           "gaps": [],
           "explanation": "Rational distance multipliers and square vectors for nine pairs of parameters.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/AFFINE_SLICES.md",
+          "sha256": "dc649c3d1767ccffda3f3666fe6f889094ea9dca70fc25f991ee4d93f7f7450b",
+          "role": "proof",
+          "claims": [
+            "COMB-AFFINE-SLICES",
+            "COMB-AFFINE-DIRECTIONS"
+          ],
+          "dependencies": [
+            "SRC-COMB-FOUR-AFFINES"
+          ],
+          "gaps": [],
+          "explanation": "Four fixed positions, Sidon counting, the six kernels, the character filter and its even-multiplicity case.",
+          "statements": [
+            {
+              "locator": "Theorem (Affine positions).** Let a uniform binary input of any",
+              "kind": "theorem",
+              "line": 2,
+              "title": "Theorem (Affine positions).** Let a uniform binary input of any",
+              "nodes": [
+                "COMB-AFFINE-SLICES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Six kernels).** For twelve products and trivial",
+              "kind": "proposition",
+              "line": 179,
+              "title": "Proposition (Six kernels).** For twelve products and trivial",
+              "nodes": [
+                "COMB-AFFINE-DIRECTIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/STABILIZER_ORBITS.md",
+          "sha256": "dcf657d94fa3284a7c99f1b1c8a194badb963bb0c4ab19eb054a2ff5b1a67c4c",
+          "role": "proof",
+          "claims": [
+            "COMB-STABILIZER-TEN",
+            "COMB-STABILIZER-TWELVE"
+          ],
+          "dependencies": [
+            "SRC-COMB-PLANE-ACTION",
+            "COMB-AFFINE-SLICES",
+            "COMB-FIVE-ASYMPTOTIC",
+            "COMB-SEVEN-GROUPS",
+            "COMB-POLAR-PAIRS"
+          ],
+          "gaps": [],
+          "explanation": "Stabilizer equivalence, extension comparison, Burnside counts, invariant subspaces, affine slope stabilizer and arithmetic interpretation.",
+          "statements": [
+            {
+              "locator": "Theorem.** There are **17,393,579** multisets of ten binary planes",
+              "kind": "theorem",
+              "line": 2,
+              "title": "Theorem.** There are **17,393,579** multisets of ten binary planes",
+              "nodes": [
+                "COMB-STABILIZER-TEN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem.** For full-span plane multisets of wedge sum zero in",
+              "kind": "theorem",
+              "line": 189,
+              "title": "Theorem.** For full-span plane multisets of wedge sum zero in",
+              "nodes": [
+                "COMB-STABILIZER-TWELVE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_affine_slices.py",
+          "sha256": "c68fd7513a40945d1e5cb926339e26f034139b24ef1fefa7fdbcf5adf9df9c09",
+          "role": "evidence",
+          "claims": [
+            "COMB-AFFINE-DIRECTIONS"
+          ],
+          "dependencies": [
+            "COMB-AFFINE-SLICES"
+          ],
+          "gaps": [],
+          "explanation": "Check the affine slope presentations, intersections and derivative congruences, with a callable necessary test for twelve planes.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/replay/check_stabilizer_orbits.py",
+          "sha256": "9a6c9c9771ec20b3d59f42a4ff6137b4d5e122f0daf6535e6c554439d2d71f6b",
+          "role": "evidence",
+          "claims": [
+            "COMB-STABILIZER-TEN",
+            "COMB-STABILIZER-TWELVE"
+          ],
+          "dependencies": [
+            "SRC-COMB-PLANE-ACTION",
+            "COMB-AFFINE-SLICES"
+          ],
+          "gaps": [],
+          "explanation": "Exact integer orbit counts with rank subtraction, invariant submodules, the marked stabilizer and a labelled mass check.",
           "statements": []
         }
       ]
