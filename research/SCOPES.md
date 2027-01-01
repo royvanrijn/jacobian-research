@@ -134869,6 +134869,8 @@ At oddness six and cyclic connectivity seven through nine, failure requires at l
 
 At cyclic connectivity nine a single complementary matching edge joining different odd cycles of a factor with six odd cycles suffices for a five-flow. This excludes every nonempty star and triangle. At nine the case of no direct adjacency in any minimum factor remains open. At seven and eight the difference theorem still gives a large nine-cut under its extra girth and cut conditions.
 
+For the general five-flow conjecture it suffices to find one passing ball at every fixed radius on sufficiently large cubic graphs of cyclic connectivity exactly six and girth at least twelve. Radius six passes. A minimal failure needs at least 250 vertices and internally separated exits. Arbitrary rounded partial signs can already obstruct completion with four holes.
+
 One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.
 
 For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.
@@ -137898,6 +137900,48 @@ For three-row MR grids over GF(256) the upper bound 63 allows arbitrary global c
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Written reduction and explicit table. Internal Python 3.12.3 checks cover sign labels, attachment counts, potential drops and 1803 integer coefficient comparisons in 18 cases. The earlier order and sign checks also ran. The graph arguments are written proofs.
+
+### COMB-FIVE-FLOW-LOCAL
+
+[Local cut tests equivalent to Tutte’s five-flow conjecture](combinatorics/FIVE_FLOW_LOCAL.md)
+
+**Exact scope:** For connected simple cubic graphs of cyclic edge-connectivity exactly six, existence of a signing passing all subset cuts on one radius-r ball for each fixed r on all sufficiently large graphs is equivalent to the general five-flow conjecture. So are the bounded weighted Hall tests of (1) and uniform sublinear worst cut excess. A smallest cubic counterexample would have minimum worst excess two.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Python 3.12.3 checks enumerate the short terminal types, compare Hall defects for 96 signings on three graphs and verify (6) on 5880 connected shores with their signings. The general amplification is a written proof.
+
+### COMB-FIVE-FLOW-FOUR-HOLES
+
+[Four holes can obstruct rounding even at high cyclic connectivity](combinatorics/FIVE_FLOW_LOCAL.md)
+
+**Exact scope:** Two zeros in a partial sign vector satisfying (5) on a cubic graph can be filled. For every k ≥ 3 there are arbitrarily large simple connected three-edge-colourable cubic graphs of girth and cyclic connectivity at least k with a vertex of the rounded polytope having four zeros and all other entries signs. Every passing signing changes at least two fixed signs.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Python 3.12.3 checks verify the two current directions and prefix intersections for h from 3 to 12. The existence and unrestricted claims are written proofs.
+
+### COMB-FIVE-FLOW-BOUNDARY
+
+[Separated boundary edges of minimal failed balls](combinatorics/FIVE_FLOW_LOCAL.md)
+
+**Exact scope:** The local equivalences still hold with girth at least twelve. In this class at order greater than 2(3·2^r−2), any inclusion-minimal failed subset U of a radius-r ball has c ≥ 6 exits spaced at distance at least ten internally and |U| ≥ 125c/3 ≥ 250. All radius-six balls pass at this order threshold.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof using the short-cycle theorem. Its C++20 certificate was rerun internally, including the 11 and 12 step projections and the certified 5550-row bound.
 
 ### COMB-ODD-ORIENTATION
 

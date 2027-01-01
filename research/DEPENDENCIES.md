@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 25488 claim/source nodes, 20020 implication rules and 158 documented equivalence components. conditional: 316; falsified: 56; open: 1067; proved: 24049.
+The graph contains 25491 claim/source nodes, 20023 implication rules and 158 documented equivalence components. conditional: 316; falsified: 56; open: 1067; proved: 24052.
 
 The complete endpoint inventory contains 1283 records. Curated topic obligation lists omit 162 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -15457,6 +15457,8 @@ At oddness six and cyclic connectivity seven through nine, failure requires at l
 
 At cyclic connectivity nine a single complementary matching edge joining different odd cycles of a factor with six odd cycles suffices for a five-flow. This excludes every nonempty star and triangle. At nine the case of no direct adjacency in any minimum factor remains open. At seven and eight the difference theorem still gives a large nine-cut under its extra girth and cut conditions.
 
+For the general five-flow conjecture it suffices to find one passing ball at every fixed radius on sufficiently large cubic graphs of cyclic connectivity exactly six and girth at least twelve. Radius six passes. A minimal failure needs at least 250 vertices and internally separated exits. Arbitrary rounded partial signs can already obstruct completion with four holes.
+
 One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.
 
 For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.
@@ -15729,6 +15731,9 @@ For three-row MR grids over GF(256) the upper bound 63 allows arbitrary global c
 | [COMB-FIVE-FLOW-NINE](combinatorics/FIVE_FLOW_NINE.md) | proved | complete | none in declared routes |
 | [COMB-FIVE-FLOW-OVERLAPS](combinatorics/FIVE_FLOW_OVERLAPS.md) | proved | complete | none in declared routes |
 | [COMB-FIVE-FLOW-DIRECT-NINE](combinatorics/FIVE_FLOW_DIRECT_NINE.md) | proved | complete | none in declared routes |
+| [COMB-FIVE-FLOW-LOCAL](combinatorics/FIVE_FLOW_LOCAL.md) | proved | complete | none in declared routes |
+| [COMB-FIVE-FLOW-FOUR-HOLES](combinatorics/FIVE_FLOW_LOCAL.md) | proved | complete | none in declared routes |
+| [COMB-FIVE-FLOW-BOUNDARY](combinatorics/FIVE_FLOW_LOCAL.md) | proved | complete | none in declared routes |
 | [COMB-ODD-ORIENTATION](combinatorics/ODD_PRIME_ORIENTATION.md) | proved | partial | none in declared routes |
 | [COMB-ODD-THETA-TESTS](combinatorics/ODD_PRIME_ORIENTATION.md) | proved | partial | none in declared routes |
 | [COMB-THETA-NONZERO-LAWS](combinatorics/THETA_GRAPH.md) | proved | partial | none in declared routes |
@@ -16480,7 +16485,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 86 routes (626 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 86 routes (629 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

@@ -209843,6 +209843,120 @@
           "bounds": []
         },
         {
+          "id": "COMB-FIVE-FLOW-LOCAL",
+          "title": "Local cut tests equivalent to Tutte’s five-flow conjecture",
+          "state": "proved",
+          "scope": "For connected simple cubic graphs of cyclic edge-connectivity exactly six, existence of a signing passing all subset cuts on one radius-r ball for each fixed r on all sufficiently large graphs is equivalent to the general five-flow conjecture. So are the bounded weighted Hall tests of (1) and uniform sublinear worst cut excess. A smallest cubic counterexample would have minimum worst excess two.",
+          "canonical_source": "combinatorics/FIVE_FLOW_LOCAL.md",
+          "proof_type": "written proof with internal finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal Python 3.12.3 checks enumerate the short terminal types, compare Hall defects for 96 signings on three graphs and verify (6) on 5880 connected shores with their signings. The general amplification is a written proof.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_LOCAL.md",
+              "sha256": "68acc706110f75044fb0b39d3275e8bb95bdd74b28ed509cc80ac4f972573abb",
+              "locator": "Theorem 1, Signs and Hall’s condition through A repeating obstruction at exactly six, and (6)"
+            },
+            {
+              "path": "combinatorics/replay/check_five_flow_local.py",
+              "sha256": "9dd996e1f7cce793823c3e5f4f689bf5bc5c322db69341f257968f9e05b23626",
+              "locator": "patterns and graph_checks"
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_CYCLE.md",
+              "sha256": "bcb32999f3eed3632fe326c38b1ecb8914d493f2f10cd0040983c22e41fccb5b",
+              "locator": "Exterior counts"
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_MOMENTS.md",
+              "sha256": "1c04f33b911e1888486ec2288d64fe27dba62f3396c3ee5e602fd0f84eba4564",
+              "locator": "Cuts"
+            }
+          ],
+          "bounds": [],
+          "checker": "combinatorics/replay/check_five_flow_local.py",
+          "artifact_hash": "sha256:9dd996e1f7cce793823c3e5f4f689bf5bc5c322db69341f257968f9e05b23626",
+          "evidence": [
+            "combinatorics/replay/check_five_flow_local.py"
+          ]
+        },
+        {
+          "id": "COMB-FIVE-FLOW-FOUR-HOLES",
+          "title": "Four holes can obstruct rounding even at high cyclic connectivity",
+          "state": "proved",
+          "scope": "Two zeros in a partial sign vector satisfying (5) on a cubic graph can be filled. For every k ≥ 3 there are arbitrarily large simple connected three-edge-colourable cubic graphs of girth and cyclic connectivity at least k with a vertex of the rounded polytope having four zeros and all other entries signs. Every passing signing changes at least two fixed signs.",
+          "canonical_source": "combinatorics/FIVE_FLOW_LOCAL.md",
+          "proof_type": "written proof with internal finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal Python 3.12.3 checks verify the two current directions and prefix intersections for h from 3 to 12. The existence and unrestricted claims are written proofs.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_LOCAL.md",
+              "sha256": "68acc706110f75044fb0b39d3275e8bb95bdd74b28ed509cc80ac4f972573abb",
+              "locator": "Theorem 2, How much can be rounded through Currents and six witnesses"
+            },
+            {
+              "path": "combinatorics/replay/check_five_flow_local.py",
+              "sha256": "9dd996e1f7cce793823c3e5f4f689bf5bc5c322db69341f257968f9e05b23626",
+              "locator": "traces"
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW.md",
+              "sha256": "1991c573d39e9221bd484fd02e490ff4a6d4c32d652b006351090d0058946d3c",
+              "locator": "Choosing the pairings"
+            }
+          ],
+          "bounds": [],
+          "checker": "combinatorics/replay/check_five_flow_local.py",
+          "artifact_hash": "sha256:9dd996e1f7cce793823c3e5f4f689bf5bc5c322db69341f257968f9e05b23626",
+          "evidence": [
+            "combinatorics/replay/check_five_flow_local.py"
+          ]
+        },
+        {
+          "id": "COMB-FIVE-FLOW-BOUNDARY",
+          "title": "Separated boundary edges of minimal failed balls",
+          "state": "proved",
+          "scope": "The local equivalences still hold with girth at least twelve. In this class at order greater than 2(3·2^r−2), any inclusion-minimal failed subset U of a radius-r ball has c ≥ 6 exits spaced at distance at least ten internally and |U| ≥ 125c/3 ≥ 250. All radius-six balls pass at this order threshold.",
+          "canonical_source": "combinatorics/FIVE_FLOW_LOCAL.md",
+          "proof_type": "written deduction using the short-cycle theorem",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof using the short-cycle theorem. Its C++20 certificate was rerun internally, including the 11 and 12 step projections and the certified 5550-row bound.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_LOCAL.md",
+              "sha256": "68acc706110f75044fb0b39d3275e8bb95bdd74b28ed509cc80ac4f972573abb",
+              "locator": "Theorem 3, A necessary density for a failed ball"
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_CYCLE.md",
+              "sha256": "bcb32999f3eed3632fe326c38b1ecb8914d493f2f10cd0040983c22e41fccb5b",
+              "locator": "Theorem 3 and (4)"
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_LOCAL.md",
+              "sha256": "68acc706110f75044fb0b39d3275e8bb95bdd74b28ed509cc80ac4f972573abb",
+              "locator": "Theorem 1, Signs and Hall’s condition through A repeating obstruction at exactly six, and (6)"
+            }
+          ],
+          "bounds": [],
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": []
+        },
+        {
           "checker": null,
           "artifact_hash": null,
           "independent_replay": false,
@@ -216272,6 +216386,7 @@
         "With six odd cycles in a factor, two complementary matching edges joining four of them suffice at cyclic connectivity seven. Three edges pairing all six suffice at six, including oddness six with μ₂ = 3. At seven and eight a counterexample of oddness six requires all direct adjacencies among the odd cycles of every minimum factor to lie in a star or triangle.",
         "At oddness six and cyclic connectivity seven through nine, failure requires at least four pairs of marks isolated by cyclic cuts of size eight or ten for every marking of the four-pair theorem. At seven and eight a direct edge forces a four-cycle of ten-cuts. Repeated contacts along one factor cycle give a separate sufficient condition.",
         "At cyclic connectivity nine a single complementary matching edge joining different odd cycles of a factor with six odd cycles suffices for a five-flow. This excludes every nonempty star and triangle. At nine the case of no direct adjacency in any minimum factor remains open. At seven and eight the difference theorem still gives a large nine-cut under its extra girth and cut conditions.",
+        "For the general five-flow conjecture it suffices to find one passing ball at every fixed radius on sufficiently large cubic graphs of cyclic connectivity exactly six and girth at least twelve. Radius six passes. A minimal failure needs at least 250 vertices and internally separated exits. Arbitrary rounded partial signs can already obstruct completion with four holes.",
         "One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.",
         "For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.",
         "Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.",
@@ -599220,9 +599335,14 @@
             "path": "combinatorics/FIVE_FLOW_DIRECT_NINE.md",
             "sha256": "5115bd1ca9d491c2f560d5c5e1528fbd475ee0d3b23855898e2de97e15ec5c53",
             "locator": "Theorem 1, The marking and the four tests through Eighteen cut inequalities, especially (2), (3) and the signed count."
+          },
+          {
+            "path": "combinatorics/FIVE_FLOW_LOCAL.md",
+            "sha256": "68acc706110f75044fb0b39d3275e8bb95bdd74b28ed509cc80ac4f972573abb",
+            "locator": "Theorems 1 to 3 and A target for the general case"
           }
         ],
-        "next_action": "In the reduced class apply the four-cut and pairing bounds. At oddness six and connectivity nine, handle the case with no direct adjacency between odd cycles of any minimum factor. At seven and eight also treat nonempty stars and triangles, including small cyclic cuts. At six handle the exceptional six-cuts."
+        "next_action": "For each fixed radius find one ball passing the local tests in all sufficiently large cubic graphs of cyclic connectivity exactly six and girth at least twelve. Focus on dense patches satisfying (7). In the reduced class apply the four-cut and pairing bounds. At oddness six and connectivity nine, handle the case with no direct adjacency between odd cycles of any minimum factor. At seven and eight also treat nonempty stars and triangles, including small cyclic cuts. At six handle the exceptional six-cuts."
       },
       {
         "id": "GAP-COMB-FIVE-FLOW-DENSITY",
@@ -599295,9 +599415,14 @@
             "path": "combinatorics/FIVE_FLOW_DIRECT_NINE.md",
             "sha256": "5115bd1ca9d491c2f560d5c5e1528fbd475ee0d3b23855898e2de97e15ec5c53",
             "locator": "Theorem 1, The marking and the four tests through Eighteen cut inequalities, especially (2), (3) and the signed count."
+          },
+          {
+            "path": "combinatorics/FIVE_FLOW_LOCAL.md",
+            "sha256": "68acc706110f75044fb0b39d3275e8bb95bdd74b28ed509cc80ac4f972573abb",
+            "locator": "Theorems 1 to 3 and A target for the general case"
           }
         ],
-        "next_action": "Prove positive density below the four-cut and pairing bounds. With six odd cycles, address the case without a direct edge at nine and the remaining configurations at six through eight. For larger oddness control the joint failures or force a nonzero cubic remainder."
+        "next_action": "For each fixed radius find one ball passing the local tests in all sufficiently large cubic graphs of cyclic connectivity exactly six and girth at least twelve. Focus on dense patches satisfying (7). Prove positive density below the four-cut and pairing bounds. With six odd cycles, address the case without a direct edge at nine and the remaining configurations at six through eight. For larger oddness control the joint failures or force a nonzero cubic remainder."
       },
       {
         "id": "GAP-COMB-KERNEL-AFFINE",
@@ -914564,6 +914689,57 @@
         "assessment": "Keep internal vertices of the second path off the four free odd cycles. Use the four comparisons and size dichotomy. Tip signs bound comparisons involving either end of the direct edge. A signed potential count bounds four cell boundaries when all shores are large. Eighteen cut inequalities exclude simultaneous failure."
       },
       {
+        "id": "RULE-COMB-FIVE-FLOW-LOCAL",
+        "premises": [
+          "SRC-COMB-FIVE-FLOW-ROUTING",
+          "SRC-COMB-FIVE-FLOW-COUNT",
+          "COMB-FIVE-FLOW-CROSSED",
+          "COMB-FIVE-FLOW-SUPERPOSITION"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-LOCAL",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_LOCAL.md",
+          "sha256": "68acc706110f75044fb0b39d3275e8bb95bdd74b28ed509cc80ac4f972573abb",
+          "locator": "Theorem 1, Signs and Hall’s condition through A repeating obstruction at exactly six, and (6)"
+        },
+        "assessment": "Route on a set by contracting the outside. Optimize the cut defect on monochromatic components. A cubic counterexample supplies a six-terminal piece forcing nonzero totals. Repeating blocks at cyclic connectivity exactly six forces local failures and linear defect."
+      },
+      {
+        "id": "RULE-COMB-FIVE-FLOW-FOUR-HOLES",
+        "premises": [
+          "SRC-COMB-FIVE-FLOW-ROUTING",
+          "SRC-COMB-FIVE-FLOW-COUNT",
+          "COMB-FIVE-FLOW-REPAIR"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-FOUR-HOLES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_LOCAL.md",
+          "sha256": "68acc706110f75044fb0b39d3275e8bb95bdd74b28ed509cc80ac4f972573abb",
+          "locator": "Theorem 2, How much can be rounded through Currents and six witnesses"
+        },
+        "assessment": "Use two oppositely signed completions for two holes. With four terminals, signed paths and a cubic auxiliary graph give bounded currents. Six witnesses force extremality and their triple intersections exclude changing just one fixed sign."
+      },
+      {
+        "id": "RULE-COMB-FIVE-FLOW-BOUNDARY",
+        "premises": [
+          "COMB-FIVE-FLOW-LOCAL",
+          "COMB-FIVE-FLOW-CYCLE"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-BOUNDARY",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_LOCAL.md",
+          "sha256": "68acc706110f75044fb0b39d3275e8bb95bdd74b28ed509cc80ac4f972573abb",
+          "locator": "Theorem 3, A necessary density for a failed ball"
+        },
+        "assessment": "Choose deleted vertices six steps apart and apply the short-cycle contraction inequality to the smallest graph and to the exterior hub of a minimal failed patch. Pack disjoint binary trees around its boundary."
+      },
+      {
         "id": "RULE-COMB-ODD-ORIENTATION",
         "premises": [
           "COMB-ODD-TWIST-GRAPH",
@@ -1085704,17 +1085880,18 @@
         {
           "id": "REF-COMB-KOCHOL-SUPERPOSITION",
           "title": "Flows in Graphs and Related Problems",
-          "citation": "M. Kochol, dissertation theses (2004), §1.2 and Theorem 1.13.",
+          "citation": "M. Kochol, dissertation theses (2004), §1.2 and Theorems 1.13 and 2.8.",
           "identifiers": {},
           "urls": [
             "https://www.avcr.cz/export/sites/avcr.cz/cs/veda-a-vyzkum/.content/dsc/dsc-teze/kochol_teze_dsc.pdf#page=13",
-            "https://www.avcr.cz/export/sites/avcr.cz/cs/veda-a-vyzkum/.content/dsc/dsc-teze/kochol_teze_dsc.pdf#page=8"
+            "https://www.avcr.cz/export/sites/avcr.cz/cs/veda-a-vyzkum/.content/dsc/dsc-teze/kochol_teze_dsc.pdf#page=8",
+            "https://www.avcr.cz/export/sites/avcr.cz/cs/veda-a-vyzkum/.content/dsc/dsc-teze/kochol_teze_dsc.pdf#page=15"
           ],
           "local_sources": [],
           "verification": "source_read",
           "resource_type": "paper",
           "title_status": "source_title",
-          "verification_basis": "Inspected the definitions of edge and vertex superposition and the statement about a smallest counterexample. The construction and proofs for the family are given directly.",
+          "verification_basis": "Inspected the definitions of edge and vertex superposition and the statement about a smallest counterexample. The construction and proofs for the family are given directly. Checked Theorem 2.8 on sublinear 5-reluctance at cyclic connectivity at least five.",
           "uses": [
             {
               "path": "combinatorics/FIVE_FLOW_MOMENTS.md",
@@ -1085724,8 +1085901,42 @@
                 "COMB-FIVE-FLOW-TANGENT-MOMENTS",
                 "COMB-FIVE-FLOW-SUPERPOSITION"
               ]
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_LOCAL.md",
+              "locator": "Theorem 1, contextual comparison and small-cut reduction",
+              "role": "context",
+              "nodes": [
+                "COMB-FIVE-FLOW-LOCAL"
+              ]
             }
           ]
+        },
+        {
+          "id": "REF-COMB-KOCHOL-SMALLEST",
+          "title": "Reduction of the 5-Flow Conjecture to cyclically 6-edge-connected snarks",
+          "title_status": "source_title",
+          "citation": "Martin Kochol, J. Combin. Theory Ser. B 90 (2004), 139–145.",
+          "identifiers": {
+            "doi": "10.1016/S0095-8956(03)00080-7"
+          },
+          "urls": [
+            "https://doi.org/10.1016/S0095-8956(03)00080-7"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "combinatorics/FIVE_FLOW_LOCAL.md",
+              "locator": "The small-cut reduction",
+              "role": "context",
+              "nodes": [
+                "COMB-FIVE-FLOW-LOCAL"
+              ]
+            }
+          ],
+          "verification": "citation_only",
+          "verification_basis": "The publisher abstract states the minimum-counterexample reduction, also given in Theorem 1.13 of the author’s dissertation theses. The proof in the local note is self-contained."
         },
         {
           "id": "REF-COMB-FIVE-FLOW-ODDNESS",
@@ -1485626,6 +1485837,74 @@
           "dependencies": [],
           "gaps": [],
           "explanation": "Checks the sign, attachment and potential calculations, enumerates the 18 cases and verifies the table with integer arithmetic.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/FIVE_FLOW_LOCAL.md",
+          "sha256": "68acc706110f75044fb0b39d3275e8bb95bdd74b28ed509cc80ac4f972573abb",
+          "role": "proof",
+          "claims": [
+            "COMB-FIVE-FLOW-LOCAL",
+            "COMB-FIVE-FLOW-FOUR-HOLES",
+            "COMB-FIVE-FLOW-BOUNDARY"
+          ],
+          "dependencies": [
+            "SRC-COMB-FIVE-FLOW-ROUTING",
+            "SRC-COMB-FIVE-FLOW-COUNT",
+            "COMB-FIVE-FLOW-CROSSED",
+            "COMB-FIVE-FLOW-SUPERPOSITION",
+            "COMB-FIVE-FLOW-REPAIR",
+            "COMB-FIVE-FLOW-CYCLE"
+          ],
+          "gaps": [
+            "GAP-COMB-TUTTE-FIVE-FLOW",
+            "GAP-COMB-FIVE-FLOW-DENSITY"
+          ],
+          "explanation": "Local equivalences by amplification, a four-hole rounding obstruction and the density required of a minimal failed patch.",
+          "statements": [
+            {
+              "locator": "Theorem 1 (local tests).** The following statements are equivalent.",
+              "kind": "theorem",
+              "line": 19,
+              "title": "Theorem 1 (local tests).** The following statements are equivalent.",
+              "nodes": [
+                "COMB-FIVE-FLOW-LOCAL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 2 (four holes).** Two holes in a partial signing",
+              "kind": "theorem",
+              "line": 283,
+              "title": "Theorem 2 (four holes).** Two holes in a partial signing",
+              "nodes": [
+                "COMB-FIVE-FLOW-FOUR-HOLES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 3 (boundary separation).** In Theorem 1 we may",
+              "kind": "theorem",
+              "line": 419,
+              "title": "Theorem 3 (boundary separation).** In Theorem 1 we may",
+              "nodes": [
+                "COMB-FIVE-FLOW-BOUNDARY"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_five_flow_local.py",
+          "sha256": "9dd996e1f7cce793823c3e5f4f689bf5bc5c322db69341f257968f9e05b23626",
+          "role": "evidence",
+          "claims": [
+            "COMB-FIVE-FLOW-LOCAL",
+            "COMB-FIVE-FLOW-FOUR-HOLES"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Checks the small boundary patterns, two cut identities on small graphs and the terminal witness construction for ten path parameters.",
           "statements": []
         },
         {
