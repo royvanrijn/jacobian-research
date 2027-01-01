@@ -85,6 +85,11 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | The first pairing controls all layers with earlier bits identically zero | Internal result | proved | [Source](HIGHER_BITS.md) |
 | Optimal density and smallest universal pool from a common first pairing | Internal result | proved | [Source](HIGHER_BITS.md) |
 | Optimal higher-layer selection using first and second coefficient bits | Internal result | proved | [Source](HIGHER_BITS.md) |
+| A common trilinear form for all second-bit readings on three-spaces | Internal result | proved | [Source](EXTERIOR_CODES.md) |
+| Four edgeless primes whose unmodified triple readings fail synchronization | Internal result | proved | [Source](EXTERIOR_CODES.md) |
+| Weights, fibres and total variation for trilinear forms with a linear factor | Internal result | proved | [Source](EXTERIOR_CODES.md) |
+| Exact ordered distances in the nonlinear Grassmann subset | Internal result | proved | [Source](EXTERIOR_CODES.md) |
+| Asymptotically good nonlinear codes on every eligible prime | Internal result | proved | [Source](EXTERIOR_CODES.md) |
 | Explicit prime bounds for every binary matrix on a common pool | Internal result | proved | [Source](MINOR_HEIGHTS.md) |
 | Relative accuracy under arbitrary affine conditioning at a finite cutoff | Internal result | proved | [Source](MINOR_HEIGHTS.md) |
 | Sharp prime and coefficient bit lengths at optimal minor order | Internal result | proved | [Source](MINOR_HEIGHTS.md) |
@@ -316,6 +321,7 @@ Scope limits:
 - At each length one span and finitely many signed prime sums suffice for consecutive lists. Their cancellation and the sharp small-span estimate are separate open routes. Even cancellation with any fixed cap on active characters is insufficient for arbitrary labels.
 - In the one-moving-prime matching model the optimal pool size is m(h,2) for h>=3 and the optimal number of prime factors per index is 2 ceil(3h/4) for h>=2. Both hold together in dimensions four through eight. At nine and ten the optimal limit costs one extra prime, or the smallest pool costs two extra factors. A constant count requires 16 primes at six and 27 at nine.
 - At the optimal common width of 18, the fixed pool size lies in 33–36 at eleven and 35–41 at twelve. In general width 2 ceil(3h/4) is possible on at most 4.883h+O(1) fixed primes.
+- One moving prime gives asymptotically good nonlinear codes without selection. The second bits evaluate z ∧ B on fixed three-spaces. Rate 1/4 and relative distance 1/10 are attainable with full span, trivial translation kernel and total variation (1+o(1))2^(−m) from uniform on the support. Exact uniformity fails. First take prime densities for each fixed design.
 - When the first two bits vanish identically, a nonzero third bit is one with frequency 217/512. Rows and congruences cannot give a fair bit. With a common pairing or calibrated lower-bit probes the sharp selected density is 217/256, with m(h,2)+4 fixed primes for h≥3.
 - At optimal worst-case minor order on N=2^k words of arbitrary length the largest prime needs Θ(√(Nk)) bits and the largest index Θ(N). A finite cutoff also gives multiplicative control under every affine restriction without GRH.
 - For k≥64 one additional column gives m(k,2) ≤ 1 + ceil((2k−log₂ k+1)/log₂(4/3)). The same bound holds for universal pools chosen separately in each dimension. For r≥256 the two-wise Davenport constant of C₂^r exceeds (2r+log₂ r−4)/log₂ 3. No change to the limiting rate or the dimension-eleven question.

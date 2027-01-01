@@ -1631,6 +1631,12 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | COMB-UBC-LAYER-LAW | proved | Frequency of one | Nonzero third bit with the first two bits identically zero | exact: 217/512 |  |
 | COMB-UBC-LAYER-POOL | proved | Maximum relative density | Third layer, positive dimension with common pairing selection | exact: 217/256 |  |
 | COMB-UBC-LAYER-POOL | proved | Least universal fixed pool | h≥3, k≥2 at the optimal density with common pairing access | exact: 2k−2+m(h,2) |  |
+| COMB-EXTERIOR-SYNCHRONIZATION | proved | Fixed pool size | Every three-space of a binary m-space, m≥3, simultaneous second bits by E1 | upper: 45m |  |
+| COMB-EXTERIOR-SYNCHRONIZATION | proved | Factors per index | E1 construction with m≥3 and q in the 3 modulo 4 class | exact: 2m−2 |  |
+| COMB-EXTERIOR-FIBRES | proved | Minimum distance | All three-spaces, trilinear forms with a linear factor over F₂, m≥3 | exact: 2^(3(m−3)) |  |
+| COMB-EXTERIOR-DISTANCES | proved | Minimum distance | Fixed list of 64 three-spaces in E4 at m=6, 56080 words | exact: 14 |  |
+| COMB-EXTERIOR-THRESHOLD | proved | Supremum of limiting rates | Injective lists of binary three-spaces with positive limiting lower relative distance as m grows | exact: 63/128 |  |
+| COMB-EXTERIOR-THRESHOLD | proved | Limiting upper relative distance | Injective lists of binary three-spaces as m grows | upper: 21/64 |  |
 | COMB-UBC-MINOR-HEIGHT | proved | Sufficient maximum prime | m,r≥1 and u=m+ceil(log₂(r+1)), r representatives per column | upper: max(2^(8m+520)u^22, 2^(m+15)ru) |  |
 | COMB-UBC-HEIGHT-ORDER | proved | Worst-case maximum prime bit length | N=2^k, unrestricted lengths at optimal order | upper: O(√(Nk)) |  |
 | COMB-UBC-HEIGHT-ORDER | proved | Worst-case maximum index bit length | N=2^k, unrestricted lengths at optimal order | upper: O(N) |  |

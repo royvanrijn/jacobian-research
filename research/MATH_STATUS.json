@@ -203175,6 +203175,202 @@
           "bounds": []
         },
         {
+          "checker": "combinatorics/replay/exterior_codes.py",
+          "artifact_hash": "sha256:679a593c1ead3405495f5692f9250537b38d06cad34108b5e5a7a6b8fd5999f8",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/EXTERIOR_CODES.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/exterior_codes.py"
+          ],
+          "id": "COMB-EXTERIOR-SYNCHRONIZATION",
+          "title": "A common trilinear form for all second-bit readings on three-spaces",
+          "scope": "For m≥3 the conductor-431 graph admits a fixed pool of at most 45m primes realizing every binary three-space with a common core. On every eligible moving prime in the 3 modulo 4 class the second bits are evaluations of z ∧ B with 2m−2 factors per index. The adjacency row is uniform and the actual pairing is conditionally uniform on its kernel. The law holds in compatible fixed progressions and extends to both new prime classes with the factor 3 convention.",
+          "proof_type": "written with finite checks",
+          "verification_note": "The written comparison uses the manuscript’s ordinary length and pairing results. The binary replay checks kernels and surviving plane identities through dimension six, without constructing the preserving primes.",
+          "sources": [
+            {
+              "path": "combinatorics/EXTERIOR_CODES.md",
+              "sha256": "e446f0d09009f1924008e58c0f4b9d0073239d8ef1aaedf22375c9ea0324c165",
+              "locator": "E1, The joint law and synchronization including Both residue classes"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Fixed pool size",
+              "sense": "upper",
+              "domain": "Every three-space of a binary m-space, m≥3, simultaneous second bits by E1",
+              "units": "fixed primes",
+              "expression": "45m"
+            },
+            {
+              "quantity": "Factors per index",
+              "sense": "exact",
+              "domain": "E1 construction with m≥3 and q in the 3 modulo 4 class",
+              "units": "prime factors",
+              "expression": "2m−2"
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/exterior_codes.py",
+          "artifact_hash": "sha256:679a593c1ead3405495f5692f9250537b38d06cad34108b5e5a7a6b8fd5999f8",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/EXTERIOR_CODES.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/exterior_codes.py",
+            "combinatorics/replay/check_pfaffian_coefficients.py",
+            "../unpublished/universal-binary-codes/verify.py",
+            "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp"
+          ],
+          "id": "COMB-EXTERIOR-RAW-TRIPLES",
+          "title": "Four edgeless primes whose unmodified triple readings fail synchronization",
+          "scope": "At 101, 181, 257, 281 and moving prime 7, the four complementary second bits have z ∧ T nonzero. An edgeless core by itself does not synchronize all its coordinate triples.",
+          "proof_type": "written with finite checks",
+          "verification_note": "Exact internal SageMath and C++ lattice counts for 14 indices, including all six old pairs. This only rules out automatic agreement.",
+          "sources": [
+            {
+              "path": "combinatorics/EXTERIOR_CODES.md",
+              "sha256": "e446f0d09009f1924008e58c0f4b9d0073239d8ef1aaedf22375c9ea0324c165",
+              "locator": "E2, Why independent triples alone can fail, and Exact replay"
+            }
+          ],
+          "bounds": [],
+          "additional_checkers": [
+            {
+              "path": "combinatorics/replay/check_pfaffian_coefficients.py",
+              "sha256": "79836a622c1181553b98357d91cf27b76de9c205e532490d68bed4cc08256612"
+            },
+            {
+              "path": "../unpublished/universal-binary-codes/verify.py",
+              "sha256": "bc745f26244482ea37587871507af32a494ad511d63daa83bc2c88aa5e2850b6"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
+              "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe"
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/exterior_codes.py",
+          "artifact_hash": "sha256:679a593c1ead3405495f5692f9250537b38d06cad34108b5e5a7a6b8fd5999f8",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/EXTERIOR_CODES.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/exterior_codes.py"
+          ],
+          "id": "COMB-EXTERIOR-FIBRES",
+          "title": "Weights, fibres and total variation for trilinear forms with a linear factor",
+          "scope": "For m≥3 with M=2^m, D=binom(m−1,2) and N the number of three-spaces, the full support has S=1+(M−1)(2^D−1)−6N words. The masses in units of 1/(M2^D) are 2^D+M−1 at zero, seven on nonzero decomposables and one elsewhere on the support. The exact rank weights give the full enumerator. Every injective list preserves these masses, with total variation asymptotic to 2^(−m) from support-uniform and trivial translation kernel from m=6. No nontrivial projected support has exact uniformity.",
+          "proof_type": "written with finite checks",
+          "verification_note": "Fibre and weight counts replayed for m=3 to 6. The zero row has its full arithmetic mass. There is no uniform relative error at every individual word.",
+          "sources": [
+            {
+              "path": "combinatorics/EXTERIOR_CODES.md",
+              "sha256": "e446f0d09009f1924008e58c0f4b9d0073239d8ef1aaedf22375c9ea0324c165",
+              "locator": "E3, Fibres and exact weights through How close to uniform"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Minimum distance",
+              "sense": "exact",
+              "domain": "All three-spaces, trilinear forms with a linear factor over F₂, m≥3",
+              "units": "bits",
+              "expression": "2^(3(m−3))"
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/exterior_codes.py",
+          "artifact_hash": "sha256:679a593c1ead3405495f5692f9250537b38d06cad34108b5e5a7a6b8fd5999f8",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/EXTERIOR_CODES.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/exterior_codes.py"
+          ],
+          "id": "COMB-EXTERIOR-DISTANCES",
+          "title": "Exact ordered distances in the nonlinear Grassmann subset",
+          "scope": "For the complete binary evaluations of forms with a linear factor, equations (4)–(7) and the two representation sums compute the ordered pair distance distribution for every m≥3. A specified 64-coordinate list at m=6 preserves 56080 words with distance 14.",
+          "proof_type": "written with finite checks",
+          "verification_note": "Compared the character sums with exact Walsh autocorrelation in dimensions three through six. The example uses positions 89i modulo 1395, 0≤i<64 in the specified order.",
+          "sources": [
+            {
+              "path": "combinatorics/EXTERIOR_CODES.md",
+              "sha256": "e446f0d09009f1924008e58c0f4b9d0073239d8ef1aaedf22375c9ea0324c165",
+              "locator": "E4, Ordered distances, including differences without a factor, and Exact replay"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Minimum distance",
+              "sense": "exact",
+              "domain": "Fixed list of 64 three-spaces in E4 at m=6, 56080 words",
+              "units": "bits",
+              "expression": "14"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/EXTERIOR_CODES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-EXTERIOR-THRESHOLD",
+          "title": "Asymptotically good nonlinear codes on every eligible prime",
+          "scope": "Let D=binom(m−1,2), D/n→R>0 finite, 0<δ<21/64 and E_s=s(1−H₂(δ/s)). For n independent uniform three-spaces all distinct tensors have distance at least δn with probability tending to one below min(E_(7/8),E_(63/64)/2) and zero above it. Below threshold the full-span nonlinear codes have rate tending to R and asymptotically uniform words from every eligible moving prime. The order of limits fixes the design before taking prime densities. The rate supremum for positive relative distance over all injective lists is 63/128.",
+          "proof_type": "written",
+          "verification_note": "Written first and second moment proof including the single small rank exception and the full span estimate. No boundary assertion, fast construction, simultaneous prime cutoff or optimal deterministic tradeoff at a fixed positive distance.",
+          "sources": [
+            {
+              "path": "combinatorics/EXTERIOR_CODES.md",
+              "sha256": "e446f0d09009f1924008e58c0f4b9d0073239d8ef1aaedf22375c9ea0324c165",
+              "locator": "E5, Positive rate without discarding words through Full span and deterministic obstructions"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Supremum of limiting rates",
+              "sense": "exact",
+              "domain": "Injective lists of binary three-spaces with positive limiting lower relative distance as m grows",
+              "units": "bits per coordinate",
+              "expression": "63/128"
+            },
+            {
+              "quantity": "Limiting upper relative distance",
+              "sense": "upper",
+              "domain": "Injective lists of binary three-spaces as m grows",
+              "units": "proportion",
+              "expression": "21/64"
+            }
+          ]
+        },
+        {
           "checker": null,
           "artifact_hash": null,
           "independent_replay": false,
@@ -210662,6 +210858,7 @@
         "At each length one span and finitely many signed prime sums suffice for consecutive lists. Their cancellation and the sharp small-span estimate are separate open routes. Even cancellation with any fixed cap on active characters is insufficient for arbitrary labels.",
         "In the one-moving-prime matching model the optimal pool size is m(h,2) for h>=3 and the optimal number of prime factors per index is 2 ceil(3h/4) for h>=2. Both hold together in dimensions four through eight. At nine and ten the optimal limit costs one extra prime, or the smallest pool costs two extra factors. A constant count requires 16 primes at six and 27 at nine.",
         "At the optimal common width of 18, the fixed pool size lies in 33–36 at eleven and 35–41 at twelve. In general width 2 ceil(3h/4) is possible on at most 4.883h+O(1) fixed primes.",
+        "One moving prime gives asymptotically good nonlinear codes without selection. The second bits evaluate z ∧ B on fixed three-spaces. Rate 1/4 and relative distance 1/10 are attainable with full span, trivial translation kernel and total variation (1+o(1))2^(−m) from uniform on the support. Exact uniformity fails. First take prime densities for each fixed design.",
         "When the first two bits vanish identically, a nonzero third bit is one with frequency 217/512. Rows and congruences cannot give a fair bit. With a common pairing or calibrated lower-bit probes the sharp selected density is 217/256, with m(h,2)+4 fixed primes for h≥3.",
         "At optimal worst-case minor order on N=2^k words of arbitrary length the largest prime needs Θ(√(Nk)) bits and the largest index Θ(N). A finite cutoff also gives multiplicative control under every affine restriction without GRH.",
         "For k≥64 one additional column gives m(k,2) ≤ 1 + ceil((2k−log₂ k+1)/log₂(4/3)). The same bound holds for universal pools chosen separately in each dimension. For r≥256 the two-wise Davenport constant of C₂^r exceeds (2r+log₂ r−4)/log₂ 3. No change to the limiting rate or the dimension-eleven question.",
@@ -906229,6 +906426,93 @@
         "assessment": "Read each surviving basis plane by a triple and correct its fixed offset in the simultaneous pairing law. Thin the row-zero stratum, where every output is zero, by a dyadic congruence."
       },
       {
+        "id": "RULE-COMB-EXTERIOR-SYNCHRONIZATION",
+        "premises": [
+          "COMB-UBC-MATCHINGS",
+          "ARITH-UBC-PAIRING-ROW",
+          "ARITH-UBC-KEEP-PAIRING",
+          "ARITH-UBC-GRAPH-KERNEL",
+          "ARITH-UBC-ORDINARY-RATIO",
+          "ARITH-UBC-THETA-RATIO",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-CT-SUM-INTERSECTION",
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "COMB-EXTERIOR-SYNCHRONIZATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/EXTERIOR_CODES.md",
+          "sha256": "e446f0d09009f1924008e58c0f4b9d0073239d8ef1aaedf22375c9ea0324c165",
+          "locator": "E1, The joint law and synchronization including Both residue classes"
+        },
+        "assessment": "Cut each three-space by independent helper rows. The preserving insertion lemma gives an actual common pairing, and restriction to the kernel of a uniform row gives the exterior law."
+      },
+      {
+        "id": "RULE-COMB-EXTERIOR-RAW-TRIPLES",
+        "premises": [
+          "COMB-UBC-MATCHINGS",
+          "CERT-UBC-431-FINITE"
+        ],
+        "conclusion": "COMB-EXTERIOR-RAW-TRIPLES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/EXTERIOR_CODES.md",
+          "sha256": "e446f0d09009f1924008e58c0f4b9d0073239d8ef1aaedf22375c9ea0324c165",
+          "locator": "E2, Why independent triples alone can fail, and Exact replay"
+        },
+        "assessment": "Compute the six core edges, four row entries and four complementary readings directly. Wedging the resulting form with the row gives the volume form."
+      },
+      {
+        "id": "RULE-COMB-EXTERIOR-FIBRES",
+        "premises": [
+          "COMB-EXTERIOR-SYNCHRONIZATION"
+        ],
+        "conclusion": "COMB-EXTERIOR-FIBRES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/EXTERIOR_CODES.md",
+          "sha256": "e446f0d09009f1924008e58c0f4b9d0073239d8ef1aaedf22375c9ea0324c165",
+          "locator": "E3, Fibres and exact weights through How close to uniform"
+        },
+        "assessment": "Count nonzero linear divisors and the special zero row separately. Count paired planes and bound all nonzero differences by contraction. Compare the resulting law to uniform on its support."
+      },
+      {
+        "id": "RULE-COMB-EXTERIOR-DISTANCES",
+        "premises": [
+          "COMB-EXTERIOR-FIBRES"
+        ],
+        "conclusion": "COMB-EXTERIOR-DISTANCES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/EXTERIOR_CODES.md",
+          "sha256": "e446f0d09009f1924008e58c0f4b9d0073239d8ef1aaedf22375c9ea0324c165",
+          "locator": "E4, Ordered distances, including differences without a factor, and Exact replay"
+        },
+        "assessment": "Classify a difference by the three ranks and common radical. Use alternating character sums and weight each endpoint by reciprocal divisor multiplicity. Check the shorter list by autocorrelation."
+      },
+      {
+        "id": "RULE-COMB-EXTERIOR-THRESHOLD",
+        "premises": [
+          "COMB-EXTERIOR-SYNCHRONIZATION",
+          "COMB-EXTERIOR-FIBRES",
+          "COMB-EXTERIOR-DISTANCES"
+        ],
+        "conclusion": "COMB-EXTERIOR-THRESHOLD",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/EXTERIOR_CODES.md",
+          "sha256": "e446f0d09009f1924008e58c0f4b9d0073239d8ef1aaedf22375c9ea0324c165",
+          "locator": "E5, Positive rate without discarding words through Full span and deterministic obstructions"
+        },
+        "assessment": "Condition on the projections to two rows. Separate differences with small ranks in the union bound and correlated pairs in the second moment. Use character orthogonality for span and shorten a sum of two row codes for the universal upper bound."
+      },
+      {
         "id": "RULE-COMB-UBC-MINOR-HEIGHT",
         "premises": [
           "EXT-COMB-UBC-PRIME-CLASSES",
@@ -1039601,6 +1039885,14 @@
               "nodes": [
                 "COMB-FOUR-HEIGHTS"
               ]
+            },
+            {
+              "path": "combinatorics/EXTERIOR_CODES.md",
+              "locator": "E1 comparison, fixed-vector hypothesis in Proposition 3.3",
+              "role": "context",
+              "nodes": [
+                "COMB-EXTERIOR-SYNCHRONIZATION"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1042583,6 +1042875,14 @@
               "nodes": [
                 "EXT-HECKE-CT-SUM-INTERSECTION",
                 "COMB-FOUR-HEIGHTS"
+              ]
+            },
+            {
+              "path": "combinatorics/EXTERIOR_CODES.md",
+              "locator": "E1 comparison for both prime classes, §8.2 (8.2)–(8.4) on common classes",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-EXTERIOR-SYNCHRONIZATION"
               ]
             }
           ]
@@ -1070142,7 +1070442,8 @@
             "arxiv": "2109.11725"
           },
           "urls": [
-            "https://arxiv.org/pdf/2109.11725#page=6"
+            "https://arxiv.org/pdf/2109.11725#page=6",
+            "https://arxiv.org/pdf/2109.11725#page=8"
           ],
           "local_sources": [],
           "verification": "source_read",
@@ -1070156,6 +1070457,14 @@
               "role": "context",
               "nodes": [
                 "COMB-THETA-PRIME-CODES"
+              ]
+            },
+            {
+              "path": "combinatorics/EXTERIOR_CODES.md",
+              "locator": "E5 comparison with the small-bias hypothesis of Theorem 1",
+              "role": "context",
+              "nodes": [
+                "COMB-EXTERIOR-THRESHOLD"
               ]
             }
           ]
@@ -1073339,7 +1073648,8 @@
             "arxiv": "0710.5161"
           },
           "urls": [
-            "https://arxiv.org/pdf/0710.5161#page=5"
+            "https://arxiv.org/pdf/0710.5161#page=5",
+            "https://arxiv.org/pdf/0710.5161#page=11"
           ],
           "local_sources": [],
           "verification": "source_read",
@@ -1073353,6 +1073663,41 @@
               "role": "context",
               "nodes": [
                 "COMB-UBC-LAYER-POOL"
+              ]
+            },
+            {
+              "path": "combinatorics/EXTERIOR_CODES.md",
+              "locator": "E3 comparison with the Grassmann minimum in Proposition 17 and Corollary 18",
+              "role": "context",
+              "nodes": [
+                "COMB-EXTERIOR-FIBRES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-KAIPA-PILLAI-THREE",
+          "title": "Weight spectrum of codes associated with the Grassmannian G(3, 7)",
+          "citation": "Krishna Kaipa and Harish K. Pillai, arXiv:1203.0290v2.",
+          "identifiers": {
+            "arxiv": "1203.0290"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1203.0290#page=5"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read the Grassmann evaluation conventions, the rank and contraction formulas in Theorems II.6–II.7 and the full dimension-seven spectrum statement in IV.4. The present subset and its pair counts are treated directly.",
+          "uses": [
+            {
+              "path": "combinatorics/EXTERIOR_CODES.md",
+              "locator": "E3–E4 comparison, Theorems II.6–II.7 and IV.4",
+              "role": "context",
+              "nodes": [
+                "COMB-EXTERIOR-FIBRES",
+                "COMB-EXTERIOR-DISTANCES"
               ]
             }
           ]
@@ -1469273,6 +1469618,101 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "combinatorics/EXTERIOR_CODES.md",
+          "sha256": "e446f0d09009f1924008e58c0f4b9d0073239d8ef1aaedf22375c9ea0324c165",
+          "role": "proof",
+          "claims": [
+            "COMB-EXTERIOR-SYNCHRONIZATION",
+            "COMB-EXTERIOR-RAW-TRIPLES",
+            "COMB-EXTERIOR-FIBRES",
+            "COMB-EXTERIOR-DISTANCES",
+            "COMB-EXTERIOR-THRESHOLD"
+          ],
+          "dependencies": [
+            "COMB-UBC-MATCHINGS",
+            "ARITH-UBC-PAIRING-ROW",
+            "ARITH-UBC-KEEP-PAIRING",
+            "ARITH-UBC-GRAPH-KERNEL",
+            "ARITH-UBC-ORDINARY-RATIO",
+            "ARITH-UBC-THETA-RATIO",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-HECKE-CT-SUM-INTERSECTION",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "CERT-UBC-431-FINITE"
+          ],
+          "gaps": [],
+          "explanation": "Prime synchronization and its obstruction, exact nonlinear spectra, asymptotic law and random distance threshold.",
+          "statements": [
+            {
+              "locator": "Theorem E1 (One pairing for all three-spaces).",
+              "kind": "theorem",
+              "line": 34,
+              "title": "Theorem E1 (One pairing for all three-spaces).",
+              "nodes": [
+                "COMB-EXTERIOR-SYNCHRONIZATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition E2 (A failed synchronization).",
+              "kind": "proposition",
+              "line": 114,
+              "title": "Proposition E2 (A failed synchronization).",
+              "nodes": [
+                "COMB-EXTERIOR-RAW-TRIPLES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem E3 (Support and prime law).",
+              "kind": "theorem",
+              "line": 151,
+              "title": "Theorem E3 (Support and prime law).",
+              "nodes": [
+                "COMB-EXTERIOR-FIBRES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem E4 (Distance distribution).",
+              "kind": "theorem",
+              "line": 261,
+              "title": "Theorem E4 (Distance distribution).",
+              "nodes": [
+                "COMB-EXTERIOR-DISTANCES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem E5 (Sharp threshold for independent uniform three-spaces).",
+              "kind": "theorem",
+              "line": 406,
+              "title": "Theorem E5 (Sharp threshold for independent uniform three-spaces).",
+              "nodes": [
+                "COMB-EXTERIOR-THRESHOLD"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/exterior_codes.py",
+          "sha256": "679a593c1ead3405495f5692f9250537b38d06cad34108b5e5a7a6b8fd5999f8",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "COMB-EXTERIOR-SYNCHRONIZATION",
+            "COMB-EXTERIOR-RAW-TRIPLES",
+            "COMB-EXTERIOR-FIBRES",
+            "COMB-EXTERIOR-DISTANCES",
+            "CERT-UBC-431-FINITE"
+          ],
+          "gaps": [],
+          "explanation": "Binary plane, fibre and distance checks through dimension six, the fixed list of length 64 and 14 direct theta coefficients for E2.",
+          "statements": []
         },
         {
           "path": "combinatorics/MINOR_HEIGHTS.md",

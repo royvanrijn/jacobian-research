@@ -134348,6 +134348,8 @@ In the one-moving-prime matching model the optimal pool size is m(h,2) for h>=3 
 
 At the optimal common width of 18, the fixed pool size lies in 33–36 at eleven and 35–41 at twelve. In general width 2 ceil(3h/4) is possible on at most 4.883h+O(1) fixed primes.
 
+One moving prime gives asymptotically good nonlinear codes without selection. The second bits evaluate z ∧ B on fixed three-spaces. Rate 1/4 and relative distance 1/10 are attainable with full span, trivial translation kernel and total variation (1+o(1))2^(−m) from uniform on the support. Exact uniformity fails. First take prime densities for each fixed design.
+
 When the first two bits vanish identically, a nonzero third bit is one with frequency 217/512. Rows and congruences cannot give a fair bit. With a common pairing or calibrated lower-bit probes the sharp selected density is 217/256, with m(h,2)+4 fixed primes for h≥3.
 
 At optimal worst-case minor order on N=2^k words of arbitrary length the largest prime needs Θ(√(Nk)) bits and the largest index Θ(N). A finite cutoff also gives multiplicative control under every affine restriction without GRH.
@@ -135505,6 +135507,76 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 **Current blockers:** none in declared routes.
 
 **Verification limits:** The table is existential and independent of the requested outputs. Congruence thinning need not give the same conditional law within progressions fixing the thinning residue.
+
+### COMB-EXTERIOR-SYNCHRONIZATION
+
+[A common trilinear form for all second-bit readings on three-spaces](combinatorics/EXTERIOR_CODES.md)
+
+**Exact scope:** For m≥3 the conductor-431 graph admits a fixed pool of at most 45m primes realizing every binary three-space with a common core. On every eligible moving prime in the 3 modulo 4 class the second bits are evaluations of z ∧ B with 2m−2 factors per index. The adjacency row is uniform and the actual pairing is conditionally uniform on its kernel. The law holds in compatible fixed progressions and extends to both new prime classes with the factor 3 convention.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The written comparison uses the manuscript’s ordinary length and pairing results. The binary replay checks kernels and surviving plane identities through dimension six, without constructing the preserving primes.
+
+### COMB-EXTERIOR-RAW-TRIPLES
+
+[Four edgeless primes whose unmodified triple readings fail synchronization](combinatorics/EXTERIOR_CODES.md)
+
+**Exact scope:** At 101, 181, 257, 281 and moving prime 7, the four complementary second bits have z ∧ T nonzero. An edgeless core by itself does not synchronize all its coordinate triples.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Exact internal SageMath and C++ lattice counts for 14 indices, including all six old pairs. This only rules out automatic agreement.
+
+### COMB-EXTERIOR-FIBRES
+
+[Weights, fibres and total variation for trilinear forms with a linear factor](combinatorics/EXTERIOR_CODES.md)
+
+**Exact scope:** For m≥3 with M=2^m, D=binom(m−1,2) and N the number of three-spaces, the full support has S=1+(M−1)(2^D−1)−6N words. The masses in units of 1/(M2^D) are 2^D+M−1 at zero, seven on nonzero decomposables and one elsewhere on the support. The exact rank weights give the full enumerator. Every injective list preserves these masses, with total variation asymptotic to 2^(−m) from support-uniform and trivial translation kernel from m=6. No nontrivial projected support has exact uniformity.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Fibre and weight counts replayed for m=3 to 6. The zero row has its full arithmetic mass. There is no uniform relative error at every individual word.
+
+### COMB-EXTERIOR-DISTANCES
+
+[Exact ordered distances in the nonlinear Grassmann subset](combinatorics/EXTERIOR_CODES.md)
+
+**Exact scope:** For the complete binary evaluations of forms with a linear factor, equations (4)–(7) and the two representation sums compute the ordered pair distance distribution for every m≥3. A specified 64-coordinate list at m=6 preserves 56080 words with distance 14.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Compared the character sums with exact Walsh autocorrelation in dimensions three through six. The example uses positions 89i modulo 1395, 0≤i<64 in the specified order.
+
+### COMB-EXTERIOR-THRESHOLD
+
+[Asymptotically good nonlinear codes on every eligible prime](combinatorics/EXTERIOR_CODES.md)
+
+**Exact scope:** Let D=binom(m−1,2), D/n→R>0 finite, 0<δ<21/64 and E_s=s(1−H₂(δ/s)). For n independent uniform three-spaces all distinct tensors have distance at least δn with probability tending to one below min(E_(7/8),E_(63/64)/2) and zero above it. Below threshold the full-span nonlinear codes have rate tending to R and asymptotically uniform words from every eligible moving prime. The order of limits fixes the design before taking prime densities. The rate supremum for positive relative distance over all injective lists is 63/128.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written first and second moment proof including the single small rank exception and the full span estimate. No boundary assertion, fast construction, simultaneous prime cutoff or optimal deterministic tradeoff at a fixed positive distance.
 
 ### COMB-UBC-MINOR-HEIGHT
 
