@@ -420820,6 +420820,119 @@
         ]
       },
       {
+        "id": "SRC-ARITH-GENUS-TWO-CONIC-SEARCH",
+        "kind": "source",
+        "title": "Rational point certificates for genus two curves from four-node sextics",
+        "scope": "The 91 retained sections have the listed rational point lower bounds. Two distinct curves each have at least 570 rational points. The 1,024 retained plane sextics have four ordinary nodes and pairwise distinct projective signatures. Finite certificates only. No completeness or priority claim.",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "finite_exact_computation",
+        "sources": [
+          {
+            "path": "arithmetic/genus-two-conic-search/README.md",
+            "sha256": "288d508b2e280706694b4c57cea62912e6b7c20028b644b9d2c012c24a60aa35",
+            "locator": "Exact checks on the retained data"
+          },
+          {
+            "path": "arithmetic/genus-two-conic-search/verify.py",
+            "sha256": "bf8d6150bdc29a01191c33beefdc7fce8cf629feb506f21e55df644a59c4861a",
+            "locator": "summary, validate, signed_points and check_crossings"
+          },
+          {
+            "path": "arithmetic/genus-two-conic-search/prepare.py",
+            "sha256": "b03d8c709521ae676db4f40efb1aded8a76bf89abd9cbc9de5cbc56ff1fd2d39",
+            "locator": "nodecheck and preparation of the branch sextic"
+          },
+          {
+            "path": "arithmetic/genus-two-conic-search/node_invariants.py",
+            "sha256": "78e2eaf772f042e629723095107ccff3c21d322fdac1c356263069a261d93dca",
+            "locator": "signature"
+          },
+          {
+            "path": "arithmetic/genus-two-conic-search/sections.jsonl",
+            "sha256": "734a32379329774e5e17c2eab12470cd225f5507af9837562f1ddbd38ff098b4",
+            "locator": "All 91 sections, including m0087 and m1676"
+          },
+          {
+            "path": "arithmetic/genus-two-conic-search/models.jsonl",
+            "sha256": "e5185f1b298c4c6e91a0547a96f4532ac261c546489f4249ba99c370cd4f8dcc",
+            "locator": "The 1024 plane sextics, nodes and search statistics"
+          },
+          {
+            "path": "arithmetic/genus-two-conic-search/crossings.txt",
+            "sha256": "c5a291ff79ecc9ff0e5ed1c41add1c79d03059909419d9f48eb8114063e468ae",
+            "locator": "Nine conic splitting certificates for m1676"
+          },
+          {
+            "path": "arithmetic/genus-two-conic-search/export.py",
+            "sha256": "dec2ce8e2fbbed12c56b486ff24d3424d53c5e5bfe9f215b418a3c42335f137a",
+            "locator": "Extract sections and check the counting stages"
+          },
+          {
+            "path": "arithmetic/genus-two-conic-search/identity.gp",
+            "sha256": "021703d7710e5ba06490c669e675e3c2de62acf0b899f2291982ea418b9ddddd",
+            "locator": "Pullback identities for the sampled models"
+          },
+          {
+            "path": "arithmetic/genus-two-conic-search/incidence.cpp",
+            "sha256": "238584a1e669fd035ec80447037f31d13a7a60c0d0689051ae9c50edb8c9dadb",
+            "locator": "Collinear conic crossings and incidence scores"
+          },
+          {
+            "path": "arithmetic/genus-two-conic-search/patch_lift.py",
+            "sha256": "a38cdd1a22e2e37fb3a153267e4f086097cafccd937ac91505848d6843d19556",
+            "locator": "Node restrictions for the upstream lifting code"
+          },
+          {
+            "path": "arithmetic/genus-two-conic-search/sieve.c",
+            "sha256": "d2d4bbc6fd49db9fc1f8bc0868c38e1a32fea03eb67773c8d1c22cdfa43a8898",
+            "locator": "Split conic sieve modulo 41"
+          },
+          {
+            "path": "arithmetic/genus-two-conic-search/spread.py",
+            "sha256": "7e2f818e2fcce8952f761f01d088424cda1efed9c11ac7f6a2bc774b936f2408",
+            "locator": "Deterministic subsample from the remaining configurations"
+          },
+          {
+            "path": "arithmetic/genus-two-conic-search/stratify.py",
+            "sha256": "54a8a56cc2623b588c28cccf485cabbd7a8e4539d3b09099e7d586e335f9a503",
+            "locator": "Additional section selection by height"
+          },
+          {
+            "path": "arithmetic/genus-two-conic-search/upstream.blobs",
+            "sha256": "712c7c032bde57cb23436190c39a42580b5020f3e0245d09e88ae53ec2b26355",
+            "locator": "Required files of the upstream program and data"
+          },
+          {
+            "path": "arithmetic/genus-two-conic-search/replay.sh",
+            "sha256": "0d4495f5597d1c56e82289336faadaba1d47b820f6db8a8fa1d8a870111c871f",
+            "locator": "Build and replay instructions for both search modes"
+          },
+          {
+            "path": "arithmetic/genus-two-conic-search/one.sh",
+            "sha256": "ff3e29117eb3e06b6fa1fe394ecf0f2998c4f663f4710a24fb8dafe04ac1b103",
+            "locator": "Generate and search one model"
+          },
+          {
+            "path": "arithmetic/genus-two-conic-search/search.sh",
+            "sha256": "625f4b4c23f999828e2cc103c745324c1d36a9fd914a2ec241e0967c4f578a35",
+            "locator": "Rank sections via conic crossings"
+          },
+          {
+            "path": "arithmetic/genus-two-conic-search/rescue.sh",
+            "sha256": "895e4825044d909119892065a8e5eb4a38db311325a8782285c416a61e2be4f9",
+            "locator": "Additional line search on the first 256 models"
+          },
+          {
+            "path": "arithmetic/genus-two-conic-search/count.sh",
+            "sha256": "34a165e5e026cb1a589887afdfd354674f7dccd7cecf598d5fc00ebaa9b257a1",
+            "locator": "Successive height bounds and cubic interpolation"
+          }
+        ]
+      },
+      {
         "id": "SRC-ERDOS364-POWER-OF-TWO-EXPONENT-CERTIFICATE",
         "kind": "source",
         "title": "Exact forced exponent prime certificate for a power-of-two center",
@@ -929984,6 +930097,78 @@
       "schema_version": 1,
       "papers": [
         {
+          "id": "EXT-SUTHERLAND-G2-738",
+          "title": "A genus 2 curve with 738 rational points",
+          "citation": "Andrew V. Sutherland, web note, 18 November 2026.",
+          "identifiers": {},
+          "urls": [
+            "https://math.mit.edu/~drew/g2ratpoints738.html"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/genus-two-conic-search/README.md",
+              "locator": "Opening comparison and selection by height",
+              "role": "context",
+              "nodes": [
+                "SRC-ARITH-GENUS-TWO-CONIC-SEARCH"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "web_note",
+          "title_status": "source_title",
+          "verification_basis": "Read the model census, line selection, interpolation and reported counts. The 2,381 models searched for lines have one through three nodes."
+        },
+        {
+          "id": "EXT-SUTHERLAND-G2-738-CODE",
+          "title": "g2ratpoints738",
+          "citation": "Andrew V. Sutherland, source programs and Elkies data at revision 32f1f72184c6c84ee92a78f1b0ff618f037f2d68.",
+          "identifiers": {},
+          "urls": [
+            "https://github.com/AndrewVSutherland2/g2ratpoints738/tree/32f1f72184c6c84ee92a78f1b0ff618f037f2d68"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/genus-two-conic-search/README.md",
+              "locator": "Search and limits, steps 1–6",
+              "role": "context",
+              "nodes": [
+                "SRC-ARITH-GENUS-TWO-CONIC-SEARCH"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "software",
+          "title_status": "source_title",
+          "verification_basis": "Inspected and used the selected model construction and point search routines. Exact files are pinned in upstream.blobs. Point certificates are checked separately."
+        },
+        {
+          "id": "EXT-ZARHIN-HYPERELLIPTIC-1999",
+          "title": "Hyperelliptic Jacobians without complex multiplication",
+          "citation": "Yuri G. Zarhin, arXiv math/9909052v2, Theorem 2.1, p. 2.",
+          "identifiers": {},
+          "urls": [
+            "https://arxiv.org/pdf/math/9909052#page=2"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/genus-two-conic-search/README.md",
+              "locator": "Exact checks on the retained data, final paragraph on the two Jacobians",
+              "role": "mathematical_input",
+              "nodes": [
+                "SRC-ARITH-GENUS-TWO-CONIC-SEARCH"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "preprint",
+          "title_status": "source_title",
+          "verification_basis": "Checked Theorem 2.1 in characteristic zero for irreducible degree at least five with symmetric or alternating Galois group. The S6 tests give geometric endomorphism ring Z for the two degree six examples. Used only for the interpretation of the leading curves."
+        },
+        {
           "id": "EXT-CHOPRA-RAO-K-PARTITION-POLYTOPE",
           "title": "Facets of the k-partition polytope",
           "citation": "Sunil Chopra and M. R. Rao, Discrete Applied Mathematics 61 (1995), 27–48.",
@@ -1129083,6 +1129268,138 @@
           "statements": [],
           "role": "reference",
           "explanation": "Granville, pp. 199–204. Multi-term abc gives a uniform result for a single large common exponent. Theorem 1 concerns varying common exponents with coprime variables."
+        },
+        {
+          "path": "arithmetic/genus-two-conic-search/README.md",
+          "sha256": "288d508b2e280706694b4c57cea62912e6b7c20028b644b9d2c012c24a60aa35",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-GENUS-TWO-CONIC-SEARCH"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Four-node genus two search. Exact checks on the retained data."
+        },
+        {
+          "path": "arithmetic/genus-two-conic-search/verify.py",
+          "sha256": "bf8d6150bdc29a01191c33beefdc7fce8cf629feb506f21e55df644a59c4861a",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-GENUS-TWO-CONIC-SEARCH"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Four-node genus two search. summary, validate, signed_points and check_crossings."
+        },
+        {
+          "path": "arithmetic/genus-two-conic-search/prepare.py",
+          "sha256": "b03d8c709521ae676db4f40efb1aded8a76bf89abd9cbc9de5cbc56ff1fd2d39",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-GENUS-TWO-CONIC-SEARCH"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Four-node genus two search. nodecheck and preparation of the branch sextic."
+        },
+        {
+          "path": "arithmetic/genus-two-conic-search/node_invariants.py",
+          "sha256": "78e2eaf772f042e629723095107ccff3c21d322fdac1c356263069a261d93dca",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-GENUS-TWO-CONIC-SEARCH"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Four-node genus two search. signature."
+        },
+        {
+          "path": "arithmetic/genus-two-conic-search/crossings.txt",
+          "sha256": "c5a291ff79ecc9ff0e5ed1c41add1c79d03059909419d9f48eb8114063e468ae",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-GENUS-TWO-CONIC-SEARCH"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Four-node genus two search. Nine conic splitting certificates for m1676."
+        },
+        {
+          "path": "arithmetic/genus-two-conic-search/export.py",
+          "sha256": "dec2ce8e2fbbed12c56b486ff24d3424d53c5e5bfe9f215b418a3c42335f137a",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-GENUS-TWO-CONIC-SEARCH"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Four-node genus two search. Extract sections and check the counting stages."
+        },
+        {
+          "path": "arithmetic/genus-two-conic-search/incidence.cpp",
+          "sha256": "238584a1e669fd035ec80447037f31d13a7a60c0d0689051ae9c50edb8c9dadb",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-GENUS-TWO-CONIC-SEARCH"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Four-node genus two search. Collinear conic crossings and incidence scores."
+        },
+        {
+          "path": "arithmetic/genus-two-conic-search/patch_lift.py",
+          "sha256": "a38cdd1a22e2e37fb3a153267e4f086097cafccd937ac91505848d6843d19556",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-GENUS-TWO-CONIC-SEARCH"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Four-node genus two search. Node restrictions for the upstream lifting code."
+        },
+        {
+          "path": "arithmetic/genus-two-conic-search/sieve.c",
+          "sha256": "d2d4bbc6fd49db9fc1f8bc0868c38e1a32fea03eb67773c8d1c22cdfa43a8898",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-GENUS-TWO-CONIC-SEARCH"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Four-node genus two search. Split conic sieve modulo 41."
+        },
+        {
+          "path": "arithmetic/genus-two-conic-search/spread.py",
+          "sha256": "7e2f818e2fcce8952f761f01d088424cda1efed9c11ac7f6a2bc774b936f2408",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-GENUS-TWO-CONIC-SEARCH"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Four-node genus two search. Deterministic subsample from the remaining configurations."
+        },
+        {
+          "path": "arithmetic/genus-two-conic-search/stratify.py",
+          "sha256": "54a8a56cc2623b588c28cccf485cabbd7a8e4539d3b09099e7d586e335f9a503",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-GENUS-TWO-CONIC-SEARCH"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Four-node genus two search. Additional section selection by height."
         },
         {
           "path": "arithmetic/verify_erdos_364_power_centers.cpp",
