@@ -212,6 +212,9 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Counting and constructing five-flows by conditional expectations | Internal result | proved | [Source](FIVE_FLOW_PAIRS.md) |
 | A five-flow bound with leading term 9ω/4 | Internal result | proved | [Source](FIVE_FLOW_PAIRS.md) |
 | Finite five-flow thresholds from alternating cycle partitions | Internal result | proved | [Source](FIVE_FLOW_PAIRS.md) |
+| Two edges joining four odd cycles force a five-flow at connectivity seven | Internal result | proved | [Source](FIVE_FLOW_ODD_SIX.md) |
+| A directed path test between two of six marks | Internal result | proved | [Source](FIVE_FLOW_ODD_SIX.md) |
+| Pairing all six odd cycles forces a five-flow at connectivity six | Internal result | proved | [Source](FIVE_FLOW_ODD_SIX.md) |
 | Recovering Pfaffian orientations from pair and quadruple vanishing | Internal result | proved | [Source](ODD_PRIME_ORIENTATION.md) |
 | Ternary support and sign obstructions for two weight-3/2 forms | Internal result | proved | [Source](ODD_PRIME_ORIENTATION.md) |
 | Uniform codeword laws with all coefficients nonzero | Internal result | proved | [Source](THETA_GRAPH.md) |
@@ -449,6 +452,7 @@ Scope limits:
 - On 2n vertices the cubic reduction tests full five-flows by n−1 remaining edge factors. The weighted moment test sees orders zero through three. Higher finite orders give positive counts, and only infinite order means no passing word. Excluding infinite order in general remains open.
 - For a connected bridgeless cubic graph of oddness 2m ≥ 6, cyclic connectivity at least 5m−5 suffices for a five-flow by four sign choices given a minimum factor. At 5m−4 up to three tests suffice for m ≥ 2. In the reduced class oddness six still leaves cyclic connectivity six through nine.
 - For oddness 2m ≥ 4, a five-flow exists if cyclic connectivity exceeds 5m−4−(m−1)/2+√((m−1)log m). The exact pairing count gives 5m−6 from m = 14 and 5m−10 from m = 28. The same bounds apply to cuts separating two whole odd cycles of the chosen minimum factor.
+- With six odd cycles in a factor, two complementary matching edges joining four of them suffice at cyclic connectivity seven. Three edges pairing all six suffice at six, including oddness six with μ₂ = 3. At seven through nine a counterexample of oddness six requires all direct adjacencies among the odd cycles of every minimum factor to lie in a star or triangle.
 - One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.
 - For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.
 - Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.

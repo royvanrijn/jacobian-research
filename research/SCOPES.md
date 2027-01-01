@@ -134723,6 +134723,8 @@ For a connected bridgeless cubic graph of oddness 2m ≥ 6, cyclic connectivity 
 
 For oddness 2m ≥ 4, a five-flow exists if cyclic connectivity exceeds 5m−4−(m−1)/2+√((m−1)log m). The exact pairing count gives 5m−6 from m = 14 and 5m−10 from m = 28. The same bounds apply to cuts separating two whole odd cycles of the chosen minimum factor.
 
+With six odd cycles in a factor, two complementary matching edges joining four of them suffice at cyclic connectivity seven. Three edges pairing all six suffice at six, including oddness six with μ₂ = 3. At seven through nine a counterexample of oddness six requires all direct adjacencies among the odd cycles of every minimum factor to lie in a star or triangle.
+
 One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.
 
 For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.
@@ -137638,6 +137640,48 @@ For odd rank-one twists the halving code is Reed–Muller. At four primes the ei
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal Python 3.12.3 checks compare sign counts through eight pairs and conditional counts on three relabelled matchings, and route eight full words on a 66-vertex control. The table uses an exact finite proof over 48714 partition cases for 14 ≤ m ≤ 33, followed by a written tail bound.
+
+### COMB-FIVE-FLOW-ODD-SIX
+
+[Two edges joining four odd cycles force a five-flow at connectivity seven](combinatorics/FIVE_FLOW_ODD_SIX.md)
+
+**Exact scope:** Connected bridgeless loopless cubic multigraph with cyclic edge-connectivity at least six and a specified spanning 2-factor F with exactly six odd cycles. Suppose two edges outside F join four different odd cycles in pairs. At cyclic connectivity at least seven, or at six with row A excluded for the four prescribed tests, one test gives a nowhere-zero five-flow. In particular at six it suffices to have no cyclic six-cut with four edges outside F.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. Internal Python 3.12.3 checks cover the table and cut arithmetic and verify routing on two 50-vertex graphs of cyclic connectivity seven and six. The tests include failures of sizes eleven and six, and both sets of eight choices at three marked edges on the second graph. Minimum oddness is not asserted for the examples.
+
+### COMB-FIVE-FLOW-DIRECTED
+
+[A directed path test between two of six marks](combinatorics/FIVE_FLOW_ODD_SIX.md)
+
+**Exact scope:** Connected bridgeless loopless cubic multigraph with cyclic edge-connectivity at least six and a specified spanning 2-factor F with exactly six odd cycles. A directed path from a negative to a positive mark avoiding the other four marked triples suffices at connectivity seven. At six it suffices to realize the same path with two signings on the same components giving different unordered sign partitions of the other four marks. A passing test gives a nowhere-zero five-flow.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. Internal Python 3.12.3 checks cover the table and cut arithmetic and verify routing on two 50-vertex graphs of cyclic connectivity seven and six. The tests include failures of sizes eleven and six, and both sets of eight choices at three marked edges on the second graph. Minimum oddness is not asserted for the examples.
+
+### COMB-FIVE-FLOW-THREE-EDGES
+
+[Pairing all six odd cycles forces a five-flow at connectivity six](combinatorics/FIVE_FLOW_ODD_SIX.md)
+
+**Exact scope:** Connected bridgeless loopless cubic multigraph with cyclic edge-connectivity at least six and a specified spanning 2-factor F with exactly six odd cycles. Suppose three edges outside F pair all six odd cycles. Mark their ends and fix any cycle signs. One of the eight path choices gives a nowhere-zero five-flow. In particular this covers oddness six and minimum intersection μ₂ = 3 of two perfect matchings.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. Internal Python 3.12.3 checks cover the table and cut arithmetic and verify routing on two 50-vertex graphs of cyclic connectivity seven and six. The tests include failures of sizes eleven and six, and both sets of eight choices at three marked edges on the second graph. Minimum oddness is not asserted for the examples.
 
 ### COMB-ODD-ORIENTATION
 

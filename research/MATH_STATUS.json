@@ -208785,6 +208785,136 @@
           ]
         },
         {
+          "id": "COMB-FIVE-FLOW-ODD-SIX",
+          "title": "Two edges joining four odd cycles force a five-flow at connectivity seven",
+          "state": "proved",
+          "scope": "Connected bridgeless loopless cubic multigraph with cyclic edge-connectivity at least six and a specified spanning 2-factor F with exactly six odd cycles. Suppose two edges outside F join four different odd cycles in pairs. At cyclic connectivity at least seven, or at six with row A excluded for the four prescribed tests, one test gives a nowhere-zero five-flow. In particular at six it suffices to have no cyclic six-cut with four edges outside F.",
+          "canonical_source": "combinatorics/FIVE_FLOW_ODD_SIX.md",
+          "checker": "combinatorics/replay/check_five_flow_odd_six.py",
+          "artifact_hash": "sha256:d73fe493a99bea81118ee7b4418ce357bd591efa0b7a1fbe57e8123e0bda1c58",
+          "evidence": [
+            "combinatorics/replay/check_five_flow_odd_six.py",
+            "combinatorics/replay/check_five_flow_signs.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof. Internal Python 3.12.3 checks cover the table and cut arithmetic and verify routing on two 50-vertex graphs of cyclic connectivity seven and six. The tests include failures of sizes eleven and six, and both sets of eight choices at three marked edges on the second graph. Minimum oddness is not asserted for the examples.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_ODD_SIX.md",
+              "sha256": "2dc83172dc0211c9f94b4e735975dd13396c931a8baa2d73a0b380a52f0dcbfc",
+              "locator": "Theorem 1 and Two edges and the six-cut exclusion through The four separate regions, equations (2)–(4)"
+            },
+            {
+              "path": "combinatorics/replay/check_five_flow_odd_six.py",
+              "sha256": "d73fe493a99bea81118ee7b4418ce357bd591efa0b7a1fbe57e8123e0bda1c58",
+              "locator": "arithmetic, example and six_cut for the two 50-vertex controls"
+            },
+            {
+              "path": "combinatorics/replay/check_five_flow_signs.py",
+              "sha256": "0ff9576c5e07e77734577e3dc1aa6360a908c446788da6127783b97389b14edd",
+              "locator": "route for the two 50-vertex controls"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Sufficient cyclic edge-connectivity for a nowhere-zero five-flow",
+              "domain": "Connected bridgeless loopless cubic multigraph with a spanning 2-factor with six odd cycles and two edges of the complementary matching joining four distinct odd cycles in pairs",
+              "units": "edges",
+              "sense": "lower",
+              "expression": "7"
+            }
+          ]
+        },
+        {
+          "id": "COMB-FIVE-FLOW-DIRECTED",
+          "title": "A directed path test between two of six marks",
+          "state": "proved",
+          "scope": "Connected bridgeless loopless cubic multigraph with cyclic edge-connectivity at least six and a specified spanning 2-factor F with exactly six odd cycles. A directed path from a negative to a positive mark avoiding the other four marked triples suffices at connectivity seven. At six it suffices to realize the same path with two signings on the same components giving different unordered sign partitions of the other four marks. A passing test gives a nowhere-zero five-flow.",
+          "canonical_source": "combinatorics/FIVE_FLOW_ODD_SIX.md",
+          "checker": "combinatorics/replay/check_five_flow_odd_six.py",
+          "artifact_hash": "sha256:d73fe493a99bea81118ee7b4418ce357bd591efa0b7a1fbe57e8123e0bda1c58",
+          "evidence": [
+            "combinatorics/replay/check_five_flow_odd_six.py",
+            "combinatorics/replay/check_five_flow_signs.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof. Internal Python 3.12.3 checks cover the table and cut arithmetic and verify routing on two 50-vertex graphs of cyclic connectivity seven and six. The tests include failures of sizes eleven and six, and both sets of eight choices at three marked edges on the second graph. Minimum oddness is not asserted for the examples.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_ODD_SIX.md",
+              "sha256": "2dc83172dc0211c9f94b4e735975dd13396c931a8baa2d73a0b380a52f0dcbfc",
+              "locator": "Theorem 3 and A directed path between two marks, including the corner parity argument"
+            },
+            {
+              "path": "combinatorics/replay/check_five_flow_odd_six.py",
+              "sha256": "d73fe493a99bea81118ee7b4418ce357bd591efa0b7a1fbe57e8123e0bda1c58",
+              "locator": "arithmetic, example and six_cut for the two 50-vertex controls"
+            },
+            {
+              "path": "combinatorics/replay/check_five_flow_signs.py",
+              "sha256": "0ff9576c5e07e77734577e3dc1aa6360a908c446788da6127783b97389b14edd",
+              "locator": "route for the two 50-vertex controls"
+            }
+          ],
+          "bounds": []
+        },
+        {
+          "id": "COMB-FIVE-FLOW-THREE-EDGES",
+          "title": "Pairing all six odd cycles forces a five-flow at connectivity six",
+          "state": "proved",
+          "scope": "Connected bridgeless loopless cubic multigraph with cyclic edge-connectivity at least six and a specified spanning 2-factor F with exactly six odd cycles. Suppose three edges outside F pair all six odd cycles. Mark their ends and fix any cycle signs. One of the eight path choices gives a nowhere-zero five-flow. In particular this covers oddness six and minimum intersection μ₂ = 3 of two perfect matchings.",
+          "canonical_source": "combinatorics/FIVE_FLOW_ODD_SIX.md",
+          "checker": "combinatorics/replay/check_five_flow_odd_six.py",
+          "artifact_hash": "sha256:d73fe493a99bea81118ee7b4418ce357bd591efa0b7a1fbe57e8123e0bda1c58",
+          "evidence": [
+            "combinatorics/replay/check_five_flow_odd_six.py",
+            "combinatorics/replay/check_five_flow_signs.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof. Internal Python 3.12.3 checks cover the table and cut arithmetic and verify routing on two 50-vertex graphs of cyclic connectivity seven and six. The tests include failures of sizes eleven and six, and both sets of eight choices at three marked edges on the second graph. Minimum oddness is not asserted for the examples.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_ODD_SIX.md",
+              "sha256": "2dc83172dc0211c9f94b4e735975dd13396c931a8baa2d73a0b380a52f0dcbfc",
+              "locator": "Theorem 4, Three matching edges at connectivity six, equations (5)–(7), Returning to four tests and the introductory parity argument for μ₂"
+            },
+            {
+              "path": "combinatorics/replay/check_five_flow_odd_six.py",
+              "sha256": "d73fe493a99bea81118ee7b4418ce357bd591efa0b7a1fbe57e8123e0bda1c58",
+              "locator": "arithmetic, example and six_cut for the two 50-vertex controls"
+            },
+            {
+              "path": "combinatorics/replay/check_five_flow_signs.py",
+              "sha256": "0ff9576c5e07e77734577e3dc1aa6360a908c446788da6127783b97389b14edd",
+              "locator": "route for the two 50-vertex controls"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Sufficient cyclic edge-connectivity for a nowhere-zero five-flow",
+              "domain": "Connected bridgeless loopless cubic multigraph with a spanning 2-factor having six odd cycles paired by three edges of the complementary matching",
+              "units": "edges",
+              "sense": "lower",
+              "expression": "6"
+            }
+          ]
+        },
+        {
           "checker": null,
           "artifact_hash": null,
           "independent_replay": false,
@@ -215085,6 +215215,7 @@
         "On 2n vertices the cubic reduction tests full five-flows by n−1 remaining edge factors. The weighted moment test sees orders zero through three. Higher finite orders give positive counts, and only infinite order means no passing word. Excluding infinite order in general remains open.",
         "For a connected bridgeless cubic graph of oddness 2m ≥ 6, cyclic connectivity at least 5m−5 suffices for a five-flow by four sign choices given a minimum factor. At 5m−4 up to three tests suffice for m ≥ 2. In the reduced class oddness six still leaves cyclic connectivity six through nine.",
         "For oddness 2m ≥ 4, a five-flow exists if cyclic connectivity exceeds 5m−4−(m−1)/2+√((m−1)log m). The exact pairing count gives 5m−6 from m = 14 and 5m−10 from m = 28. The same bounds apply to cuts separating two whole odd cycles of the chosen minimum factor.",
+        "With six odd cycles in a factor, two complementary matching edges joining four of them suffice at cyclic connectivity seven. Three edges pairing all six suffice at six, including oddness six with μ₂ = 3. At seven through nine a counterexample of oddness six requires all direct adjacencies among the odd cycles of every minimum factor to lie in a star or triangle.",
         "One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.",
         "For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.",
         "Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.",
@@ -597831,6 +597962,24 @@
         "evidence_type": "written_proof"
       },
       {
+        "id": "SRC-COMB-FIVE-FLOW-SIX-TYPES",
+        "title": "The four possible failures with six odd cycles",
+        "scope": "Connected bridgeless loopless cubic multigraph with cyclic edge-connectivity at least six and a specified spanning 2-factor F with exactly six odd cycles. For alternating path signs every failing shore is cyclic, with (cut size, sign sum) equal to (6,4), (7,5) or (11,7). Every crossing edge of the two matchings has positive end inside and the four rows give the edge counts and mark disagreements.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/FIVE_FLOW_ODD_SIX.md",
+            "sha256": "2dc83172dc0211c9f94b4e735975dd13396c931a8baa2d73a0b380a52f0dcbfc",
+            "locator": "Lemma 2 and The four kinds of failure, table following (1)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
         "id": "GAP-COMB-TUTTE-FIVE-FLOW",
         "title": "Tutte’s five-flow conjecture",
         "scope": "Every finite bridgeless multigraph has an integer circulation with absolute values from one to four.",
@@ -597876,9 +598025,14 @@
             "path": "combinatorics/FIVE_FLOW_PAIRS.md",
             "sha256": "754e4df281a4531a9ae8a5cd555bf3d3c626052d082169469fb9358493f7781f",
             "locator": "Theorems 1, 3 and 4 and Scope of the test"
+          },
+          {
+            "path": "combinatorics/FIVE_FLOW_ODD_SIX.md",
+            "sha256": "2dc83172dc0211c9f94b4e735975dd13396c931a8baa2d73a0b380a52f0dcbfc",
+            "locator": "Theorems 1, 3 and 4 and Remaining range"
           }
         ],
-        "next_action": "In the reduced class with oddness 2m ≥ 6, apply the four-cut and pairing bounds. Oddness six leaves cyclic connectivity six through nine. At nine the first residual pairing test alone can exclude no mask with L = 9. Rule out simultaneous failures below both bounds or force a nonzero cubic remainder."
+        "next_action": "In the reduced class apply the four-cut and pairing bounds. At oddness six a counterexample requires μ₂ ≥ 4. At cyclic connectivity seven through nine direct adjacencies among the odd cycles of every minimum factor lie in a star or triangle. At six also treat two disjoint adjacencies when the exceptional six-cuts occur. Force a passing sign test or a nonzero cubic remainder in the remaining cases."
       },
       {
         "id": "GAP-COMB-FIVE-FLOW-DENSITY",
@@ -597926,9 +598080,14 @@
             "path": "combinatorics/FIVE_FLOW_PAIRS.md",
             "sha256": "754e4df281a4531a9ae8a5cd555bf3d3c626052d082169469fb9358493f7781f",
             "locator": "Theorems 1, 3 and 4 and Scope of the test"
+          },
+          {
+            "path": "combinatorics/FIVE_FLOW_ODD_SIX.md",
+            "sha256": "2dc83172dc0211c9f94b4e735975dd13396c931a8baa2d73a0b380a52f0dcbfc",
+            "locator": "Theorems 1, 3 and 4 and Remaining range"
           }
         ],
-        "next_action": "Prove positive density below the four-cut and paired cycle bounds. The matching estimate (6) suffices when the sum of exceptional fractions is below one. Otherwise prove existence of a full word by a stronger joint sign test or a nonzero cubic remainder."
+        "next_action": "Prove positive density below the four-cut and pairing bounds. For six odd cycles go beyond the two-edge, three-edge and directed path tests. For larger oddness control the joint failures or force a nonzero cubic remainder."
       },
       {
         "id": "GAP-COMB-KERNEL-AFFINE",
@@ -911945,6 +912104,71 @@
         "assessment": "Exhaust the integer partitions for the specified deficits through m = 33. At m ≥ 34 apply (7) at one half."
       },
       {
+        "id": "RULE-SRC-COMB-FIVE-FLOW-SIX-TYPES",
+        "premises": [
+          "SRC-COMB-FIVE-FLOW-SEPARATED"
+        ],
+        "conclusion": "SRC-COMB-FIVE-FLOW-SIX-TYPES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_ODD_SIX.md",
+          "sha256": "2dc83172dc0211c9f94b4e735975dd13396c931a8baa2d73a0b380a52f0dcbfc",
+          "locator": "Lemma 2 and The four kinds of failure, table following (1)"
+        },
+        "assessment": "Use cyclicity, matching cancellation and cubic parity to restrict the four rows at m = 3."
+      },
+      {
+        "id": "RULE-COMB-FIVE-FLOW-ODD-SIX",
+        "premises": [
+          "SRC-COMB-FIVE-FLOW-SIX-TYPES",
+          "SRC-COMB-FIVE-FLOW-ROUTING",
+          "SRC-COMB-FIVE-FLOW-COUNT"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-ODD-SIX",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_ODD_SIX.md",
+          "sha256": "2dc83172dc0211c9f94b4e735975dd13396c931a8baa2d73a0b380a52f0dcbfc",
+          "locator": "Theorem 1 and Two edges and the six-cut exclusion through The four separate regions, equations (2)–(4)"
+        },
+        "assessment": "Uncross four tests after deleting the two edges. Additivity forces four disjoint regions, three of them triples splitting three factor cycles with just four available factor edges. Apply routing and lifting."
+      },
+      {
+        "id": "RULE-COMB-FIVE-FLOW-DIRECTED",
+        "premises": [
+          "SRC-COMB-FIVE-FLOW-SIX-TYPES",
+          "SRC-COMB-FIVE-FLOW-ROUTING",
+          "SRC-COMB-FIVE-FLOW-COUNT"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-DIRECTED",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_ODD_SIX.md",
+          "sha256": "2dc83172dc0211c9f94b4e735975dd13396c931a8baa2d73a0b380a52f0dcbfc",
+          "locator": "Theorem 3 and A directed path between two marks, including the corner parity argument"
+        },
+        "assessment": "Membership changes on the directed path control the two extra marks in the corner parity calculation. The corner cut bounds contradict two failures. Apply routing and lifting."
+      },
+      {
+        "id": "RULE-COMB-FIVE-FLOW-THREE-EDGES",
+        "premises": [
+          "SRC-COMB-FIVE-FLOW-SIX-TYPES",
+          "COMB-FIVE-FLOW-ODD-SIX"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-THREE-EDGES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_ODD_SIX.md",
+          "sha256": "2dc83172dc0211c9f94b4e735975dd13396c931a8baa2d73a0b380a52f0dcbfc",
+          "locator": "Theorem 4, Three matching edges at connectivity six, equations (5)–(7), Returning to four tests and the introductory parity argument for μ₂"
+        },
+        "assessment": "The two-mark traces of exceptional six-cuts form a matching. Compare active pairs with two complementary choices splitting it. The edge counts (6) and (7) leave at most one pair per sign. Fix the third edge to exclude row A and apply the four tests of Theorem 1."
+      },
+      {
         "id": "RULE-COMB-ODD-ORIENTATION",
         "premises": [
           "COMB-ODD-TWIST-GRAPH",
@@ -1082605,7 +1082829,9 @@
             "https://iris.univr.it/retrieve/e14ff6e5-5f7a-0209-e053-6605fe0ad24c/18_11_2015_5_Flow_odd_4_revised.pdf#page=2",
             "https://doi.org/10.1002/jgt.22065",
             "https://arxiv.org/pdf/1412.5398#page=3",
-            "https://arxiv.org/pdf/1412.5398#page=4"
+            "https://arxiv.org/pdf/1412.5398#page=4",
+            "https://arxiv.org/pdf/1412.5398#page=2",
+            "https://arxiv.org/pdf/1412.5398#page=8"
           ],
           "local_sources": [],
           "verification": "source_read",
@@ -1082643,6 +1082869,42 @@
                 "COMB-FIVE-FLOW-PAIR-COUNT",
                 "COMB-FIVE-FLOW-TAIL",
                 "COMB-FIVE-FLOW-PARTITIONS"
+              ]
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_ODD_SIX.md",
+              "locator": "Introduction and A directed path between two marks, Theorem 1.2 and Claims 3.6–3.8",
+              "role": "context",
+              "nodes": [
+                "SRC-COMB-FIVE-FLOW-SIX-TYPES",
+                "COMB-FIVE-FLOW-ODD-SIX",
+                "COMB-FIVE-FLOW-DIRECTED",
+                "COMB-FIVE-FLOW-THREE-EDGES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-STEFFEN-INTERSECTING",
+          "title": "Intersecting 1-factors and nowhere-zero 5-flows",
+          "citation": "E. Steffen, Intersecting 1-factors and nowhere-zero 5-flows, arXiv:1306.5645v1 (2013), Theorems 1.2 and 1.3 and Proposition 2.1.",
+          "identifiers": {},
+          "urls": [
+            "https://arxiv.org/pdf/1306.5645#page=2"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read the two cyclic connectivity hypotheses for μ₂, the parity bound on oddness, and the minimum factor formulation. The note includes its own parity argument at equality.",
+          "uses": [
+            {
+              "path": "combinatorics/FIVE_FLOW_ODD_SIX.md",
+              "locator": "Introduction and Theorem 4, the comparison for oddness six and μ₂ = 3",
+              "role": "context",
+              "nodes": [
+                "COMB-FIVE-FLOW-ODD-SIX",
+                "COMB-FIVE-FLOW-THREE-EDGES"
               ]
             }
           ]
@@ -1481498,6 +1481760,84 @@
           "dependencies": [],
           "gaps": [],
           "explanation": "Integer partition enumeration for the finite thresholds and internal controls on the cycle distribution, conditional expectations and eight full words.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/FIVE_FLOW_ODD_SIX.md",
+          "sha256": "2dc83172dc0211c9f94b4e735975dd13396c931a8baa2d73a0b380a52f0dcbfc",
+          "role": "proof",
+          "claims": [
+            "SRC-COMB-FIVE-FLOW-SIX-TYPES",
+            "COMB-FIVE-FLOW-ODD-SIX",
+            "COMB-FIVE-FLOW-DIRECTED",
+            "COMB-FIVE-FLOW-THREE-EDGES"
+          ],
+          "dependencies": [
+            "SRC-COMB-FIVE-FLOW-SEPARATED",
+            "SRC-COMB-FIVE-FLOW-ROUTING",
+            "SRC-COMB-FIVE-FLOW-COUNT",
+            "COMB-FIVE-FLOW-FOUR-CUTS"
+          ],
+          "gaps": [
+            "GAP-COMB-TUTTE-FIVE-FLOW",
+            "GAP-COMB-FIVE-FLOW-DENSITY"
+          ],
+          "explanation": "Four types of failed sign test, four cuts at two matching edges, a directed path and corner parity test, and the exclusion of simultaneous failures at three matching edges.",
+          "statements": [
+            {
+              "locator": "Theorem 1 (two edges).** If \\(\\lambda_c\\ge7\\) and \\(A_F\\)",
+              "kind": "theorem",
+              "line": 10,
+              "title": "Theorem 1 (two edges).** If \\(\\lambda_c\\ge7\\) and \\(A_F\\)",
+              "nodes": [
+                "COMB-FIVE-FLOW-ODD-SIX"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma 2 (classification).** Every failure is cyclic, with one",
+              "kind": "lemma",
+              "line": 61,
+              "title": "Lemma 2 (classification).** Every failure is cyclic, with one",
+              "nodes": [
+                "SRC-COMB-FIVE-FLOW-SIX-TYPES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 3 (directed path).** Suppose that in one alternating",
+              "kind": "theorem",
+              "line": 255,
+              "title": "Theorem 3 (directed path).** Suppose that in one alternating",
+              "nodes": [
+                "COMB-FIVE-FLOW-DIRECTED"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 4 (three edges).** If \\(A_F\\) has a perfect matching,",
+              "kind": "theorem",
+              "line": 325,
+              "title": "Theorem 4 (three edges).** If \\(A_F\\) has a perfect matching,",
+              "nodes": [
+                "COMB-FIVE-FLOW-THREE-EDGES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_five_flow_odd_six.py",
+          "sha256": "d73fe493a99bea81118ee7b4418ce357bd591efa0b7a1fbe57e8123e0bda1c58",
+          "role": "evidence",
+          "claims": [
+            "COMB-FIVE-FLOW-ODD-SIX",
+            "COMB-FIVE-FLOW-DIRECTED",
+            "COMB-FIVE-FLOW-THREE-EDGES"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Internal arithmetic controls and 50-vertex examples with exact cut checks and integral routing at cyclic connectivity seven and six.",
           "statements": []
         },
         {

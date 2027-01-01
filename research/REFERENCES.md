@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 3619 cited resources; 1355 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 3620 cited resources; 1355 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-356 scoped comparisons name 973 DAG nodes, including 453 of 9440 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+356 scoped comparisons name 973 DAG nodes, including 453 of 9443 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -1874,6 +1874,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Interlace Polynomials for Multimatroids and Delta-Matroids](https://arxiv.org/pdf/1010.4678#page=18) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; COMB-SELMER-MATROID-MINORS |
 | [Interlacing on the unit circle via coefficientwise reciprocals](https://arxiv.org/abs/2609.34551v1) | paper | citation_only | not retained; citation/application boundary recorded | 4 uses; FACTORIAL-IDENTICAL-DISJOINT-MONOMIAL-PAIR-ALL-ORDER, FACTORIAL-LINKED-BETA-UNEQUAL-PROFILE-NONCOLLINEAR, FACTORIAL-MULTIVARIATE-BOTH-PRIVATE-EXPONENT-SUM-TWO, FACTORIAL-OVERLAPPING-SWAP-PAIR-UNIFORM-CLOSURE, GAP-FACTORIAL-LINKED-BETA-REGULAR-CHAIN |
 | [Interpolation p-adique](https://www.numdam.org/articles/10.24033/bsmf.1606/) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-SFC-TRUNCATED-FACTORIAL-CONSTANT-SHIFT-INTERPOLATION |
+| [Intersecting 1-factors and nowhere-zero 5-flows](https://arxiv.org/pdf/1306.5645#page=2) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; COMB-FIVE-FLOW-ODD-SIX, COMB-FIVE-FLOW-THREE-EDGES |
 | [Intersecting Rational Beatty Sequences](https://www2.math.ethz.ch/EMIS/journals/INTEGERS/papers/n50/n50.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-COLLATZ-SINGLE-CHANGE |
 | [Intersection homology Betti numbers](https://arxiv.org/pdf/alg-geom/9302004v1) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-NL-PURE, EXT-ARITH-NL-DURFEE |
 | [Intersection theory on moduli of smooth complete intersections](https://arxiv.org/pdf/2201.06024v1) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-NL-CHOW-FOUR, EXT-ARITH-NL-M4 |
@@ -2316,7 +2317,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Notes on the Bombieri asymptotic sieve](https://terrytao.wordpress.com/2016/07/17/notes-on-the-bombieri-asymptotic-sieve) | webpage | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [Notes on the parity conjecture](https://arxiv.org/pdf/1009.5389) | paper | source_read | [arithmetic/sources/dokchitser-parity-notes-1009.5389v2.pdf](arithmetic/sources/dokchitser-parity-notes-1009.5389v2.pdf) :: §§3.3–3.4, Theorem 3.12, Proposition 3.17 and Examples 3.20–3.22, pp. 20–22 | 1 uses; EXT-ARITH-DOKCHITSER-LOCAL-SIGNS |
 | [Notes on Topological Stability](https://webhomes.maths.ed.ac.uk/~v1ranick/surgery/mather.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-SPHERE-CONDUCTOR-18-FIXED-BOUNDARY-STRATUM |
-| [Nowhere-zero 5-flows on cubic graphs with oddness 4](https://iris.univr.it/retrieve/e14ff6e5-5f7a-0209-e053-6605fe0ad24c/18_11_2015_5_Flow_odd_4_revised.pdf#page=2) | paper | source_read | not retained; citation/application boundary recorded | 3 uses; COMB-FIVE-FLOW-FOUR-CUTS, COMB-FIVE-FLOW-ORTHOGONAL, COMB-FIVE-FLOW-PAIR-COUNT, COMB-FIVE-FLOW-PAIRINGS, COMB-FIVE-FLOW-PARTITIONS, COMB-FIVE-FLOW-SIGNS, COMB-FIVE-FLOW-TAIL, COMB-FIVE-FLOW-TANGENT-MOMENTS, GAP-COMB-TUTTE-FIVE-FLOW, SRC-COMB-FIVE-FLOW-SEPARATED, SRC-COMB-FIVE-FLOW-SHORES |
+| [Nowhere-zero 5-flows on cubic graphs with oddness 4](https://iris.univr.it/retrieve/e14ff6e5-5f7a-0209-e053-6605fe0ad24c/18_11_2015_5_Flow_odd_4_revised.pdf#page=2) | paper | source_read | not retained; citation/application boundary recorded | 4 uses; COMB-FIVE-FLOW-DIRECTED, COMB-FIVE-FLOW-FOUR-CUTS, COMB-FIVE-FLOW-ODD-SIX, COMB-FIVE-FLOW-ORTHOGONAL, COMB-FIVE-FLOW-PAIR-COUNT, COMB-FIVE-FLOW-PAIRINGS, COMB-FIVE-FLOW-PARTITIONS, COMB-FIVE-FLOW-SIGNS, COMB-FIVE-FLOW-TAIL, COMB-FIVE-FLOW-TANGENT-MOMENTS, COMB-FIVE-FLOW-THREE-EDGES, GAP-COMB-TUTTE-FIVE-FLOW, SRC-COMB-FIVE-FLOW-SEPARATED, SRC-COMB-FIVE-FLOW-SHORES, SRC-COMB-FIVE-FLOW-SIX-TYPES |
 | [Nowhere-Zero Flow Polynomials](https://arxiv.org/pdf/math/0309347#page=3) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; COMB-FIVE-FLOW-CUBICS |
 | [Nowhere-zero flow reconfiguration](https://arxiv.org/pdf/2512.17342v4#page=9) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; COMB-FIVE-FLOW-REPAIR, SRC-COMB-FIVE-FLOW-CUTS |
 | [Null-homotopic knots have Property R](https://arxiv.org/pdf/2201.10613) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; JONES-LINKING-ONE-TOP-RANK |
