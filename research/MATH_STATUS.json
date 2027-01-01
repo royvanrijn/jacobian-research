@@ -208030,6 +208030,98 @@
           ]
         },
         {
+          "id": "COMB-FIVE-FLOW-PRIMES",
+          "title": "Five-flow densities from a forest on the chords",
+          "state": "proved",
+          "scope": "For any fixed finite bridgeless multigraph of cycle rank β, 17a1 gives a uniform mod-five flow from a single moving nonidentity unipotent prime, with one signed localization up to fixed units per edge. One scalar Kurihara number suffices per nonvanishing test. The full-support mass is F_G(5)/5^β. At 431 two binary flows from one prime give F_G(4)/4^β.",
+          "canonical_source": "combinatorics/FIVE_FLOW.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The arithmetic inputs are the rank-zero system and the binary matching graph. The depth-first forest is chosen for the graph. The density identity does not establish positivity.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW.md",
+              "sha256": "1991c573d39e9221bd484fd02e490ff4a6d4c32d652b006351090d0058946d3c",
+              "locator": "The arithmetic readings, Theorem 1 and the four-flow analogue"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Fixed prime pool size",
+              "domain": "Nonempty finite bridgeless multigraph of cycle rank β, signed readings on 17a1",
+              "units": "fixed primes",
+              "sense": "upper",
+              "expression": "2β−1"
+            },
+            {
+              "quantity": "Fixed prime pool size",
+              "domain": "Nonempty finite bridgeless multigraph of cycle rank β, two binary flow words on 431",
+              "units": "fixed primes",
+              "sense": "upper",
+              "expression": "4β−2"
+            }
+          ]
+        },
+        {
+          "id": "COMB-FIVE-FLOW-EXAMPLES",
+          "title": "A simultaneous test at 1061 and the Petersen flow densities",
+          "state": "proved",
+          "scope": "On three parallel edges, fixed primes 251,421,431 and moving prime 1061 pass all three nonvanishing tests on 17a1. The relative density is 12/25. Petersen gives 48/3125 at five and zero at four.",
+          "canonical_source": "combinatorics/FIVE_FLOW.md",
+          "checker": "combinatorics/replay/check_five_flow.py",
+          "artifact_hash": "sha256:2853db147ec605d3f0d7aa819f5a7f7ba1f4a6ecdb4c51d7a16a662597947283",
+          "evidence": [
+            "combinatorics/replay/check_five_flow.py"
+          ],
+          "proof_type": "written with finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal Python and SageMath 10.9 controls. The pair sums force noncancellation of the four-prime Pfaffian. No direct signed evaluation or limiting density computation.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW.md",
+              "sha256": "1991c573d39e9221bd484fd02e490ff4a6d4c32d652b006351090d0058946d3c",
+              "locator": "A prime passing all three tests and Finite checks"
+            }
+          ],
+          "bounds": []
+        },
+        {
+          "id": "COMB-FIVE-FLOW-REPAIR",
+          "title": "Unbounded loss when repairing one zero by a circuit",
+          "state": "proved",
+          "scope": "For all d≥1 and k≥3 there exist arbitrarily large simple connected three-edge-colourable cubic graphs of girth and cyclic edge connectivity at least k with a mod-five flow zero just on e. Every nonzero circuit shift through e creates at least d new zeros.",
+          "canonical_source": "combinatorics/FIVE_FLOW.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The explicit layers give d disjoint cuts for each residue. An elementary counting argument permits large girth and cyclic connectivity. The graphs themselves have nowhere-zero flows.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW.md",
+              "sha256": "1991c573d39e9221bd484fd02e490ff4a6d4c32d652b006351090d0058946d3c",
+              "locator": "Theorem 3, including Keeping a proper edge colouring and Choosing the pairings"
+            }
+          ],
+          "bounds": []
+        },
+        {
           "checker": null,
           "artifact_hash": null,
           "independent_replay": false,
@@ -213678,6 +213770,12 @@
           "source": "combinatorics/ODD_PRIME_CODES.md"
         },
         {
+          "node": "GAP-COMB-TUTTE-FIVE-FLOW",
+          "kind": "mathematical",
+          "question": "Does every finite bridgeless multigraph admit a nowhere-zero integer five-flow, equivalently positive relative density of simultaneous nonvanishing at 17a1?",
+          "source": "combinatorics/FIVE_FLOW.md"
+        },
+        {
           "node": "GAP-COMB-BINARY-23-128",
           "kind": "mathematical",
           "question": "Can a binary code of length 23 and minimum distance at least ten contain 128 words?",
@@ -213749,6 +213847,8 @@
         "GAP-COMB-TRIFFERENT-RATE",
         "GAP-COMB-TRIFFERENT-PROJECTIVE",
         "GAP-COMB-ODD-SINGLE-COEFFICIENT",
+        "GAP-COMB-TUTTE-FIVE-FLOW",
+        "GAP-COMB-FIVE-FLOW-DENSITY",
         "GAP-COMB-BINARY-23-128",
         "GAP-COMB-KERNEL-AFFINE",
         "GAP-COMB-CUBE-SMALL-INTERVALS",
@@ -213800,6 +213900,7 @@
         "There are 17,393,579 ten-plane stabilizer orbits of rank seven with every projection onto. Fixing the eleven affine slopes at twelve products leaves only 48 linear symmetries. Six subspaces give a filter on thirty directions before the affine terms of the products are chosen.",
         "A table of ten primes turns binary minors of order at most two into rank-zero twists with four prime factors, preserving Hamming distances in the isomorphism types of the two-primary Tate–Shafarevich groups. Twists can recur in this table.",
         "For each odd prime ℓ, a fixed weight-two form reads linear codes using two Kurihara modular-symbol sums per coordinate and a shared denominator. Several moving primes give all finite maps under affine restrictions. This uses Kurihara and Sakamoto’s rank-zero system. A single squarefree coefficient reading in half-integral weight remains open.",
+        "For a fixed nonempty bridgeless graph of cycle rank β, at most 2β−1 fixed primes on 17a1 give the five-flow event of relative density F_G(5)/5^β. Universal positivity remains open. Even at high girth and cyclic connectivity, repairing a prescribed zero by one circuit can create arbitrarily many new zeros.",
         "One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.",
         "For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.",
         "Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.",
@@ -595920,6 +596021,105 @@
         "next_action": "On a candidate prime subclass with compatible index congruences, check two-prime support and vanishing four-Pfaffians of its signed pair coefficients before attempting the larger expansions."
       },
       {
+        "id": "SRC-COMB-FIVE-FLOW-COUNT",
+        "title": "Counting and lifting modular flows",
+        "scope": "For every finite multigraph a finite abelian group of order Q gives F_G(Q) nowhere-zero flows. Full support over the field of five elements is equivalent in existence to a nowhere-zero integer five-flow.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/FIVE_FLOW.md",
+            "sha256": "1991c573d39e9221bd484fd02e490ff4a6d4c32d652b006351090d0058946d3c",
+            "locator": "Counting and lifting, formula (1) and the circuit rounding proof"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "SRC-COMB-FIVE-FLOW-CUTS",
+        "title": "A shortest path test for one zero edge",
+        "scope": "For a nowhere-zero mod-five flow on G−e, the fewest zeros created by sending t≠0 around one circuit through e equals the maximum number of disjoint separating cuts constantly −t outwards. A strict real circulation in (1,4) on the deletion suffices for some repair.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/FIVE_FLOW.md",
+            "sha256": "1991c573d39e9221bd484fd02e490ff4a6d4c32d652b006351090d0058946d3c",
+            "locator": "Proposition 2, the strict circulation criterion and (4)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "CERT-COMB-FIVE-FLOW",
+        "title": "Six pair residues on 17a1 and finite flow checks",
+        "scope": "Direct SageMath plus-symbol sums at the six pairs of 251,421,431,1061 with generators 6,2,7,2 give 0,1,2,2,1,3 modulo five. The five-vertex layouts and five explicit count comparisons pass.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "combinatorics/FIVE_FLOW.md",
+            "sha256": "1991c573d39e9221bd484fd02e490ff4a6d4c32d652b006351090d0058946d3c",
+            "locator": "A prime passing all three tests and Finite checks"
+          },
+          {
+            "path": "combinatorics/replay/check_five_flow.py",
+            "sha256": "2853db147ec605d3f0d7aa819f5a7f7ba1f4a6ecdb4c51d7a16a662597947283",
+            "locator": "All assertions including symbols()"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "GAP-COMB-TUTTE-FIVE-FLOW",
+        "title": "Tutte’s five-flow conjecture",
+        "scope": "Every finite bridgeless multigraph has an integer circulation with absolute values from one to four.",
+        "topic": "combinatorics",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "sources": [
+          {
+            "path": "combinatorics/FIVE_FLOW.md",
+            "sha256": "1991c573d39e9221bd484fd02e490ff4a6d4c32d652b006351090d0058946d3c",
+            "locator": "What remains, contraction at a minimum counterexample"
+          }
+        ],
+        "next_action": "In a smallest counterexample every flow nonzero throughout G/e balances separately at both ends of e. Find a deletion flow with a missing constant cut for some e. Theorem 3 blocks a choice based only on girth and cyclic connectivity."
+      },
+      {
+        "id": "GAP-COMB-FIVE-FLOW-DENSITY",
+        "title": "Simultaneous nonvanishing of the edge readings at 17a1",
+        "scope": "For every fixed finite bridgeless multigraph, all the edge readings of Theorem 1 are simultaneously nonzero on a set of positive relative natural prime density.",
+        "topic": "combinatorics",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "sources": [
+          {
+            "path": "combinatorics/FIVE_FLOW.md",
+            "sha256": "1991c573d39e9221bd484fd02e490ff4a6d4c32d652b006351090d0058946d3c",
+            "locator": "What remains, contraction at a minimum counterexample"
+          }
+        ],
+        "next_action": "Control all four cut obstructions across the deletion fibre, or find a repair using several circuits. Single-edge mass 4/5 is insufficient."
+      },
+      {
         "id": "GAP-COMB-KERNEL-AFFINE",
         "title": "Full Gilbert–Varshamov rate below one half with affine inputs and trivial kernel",
         "scope": "Can uniform four-prime readings on one affine restriction and O(√n) primes attain every 0<R<min(1/2,1−H₂(δ)) for 0<δ<1/2 with full affine span and trivial translation kernel?",
@@ -909441,6 +909641,58 @@
         "assessment": "Take a marked column of the odd adjugate, evaluate the dual line and localize at a fresh prime. A valid mark realizes each nonzero cofactor row up to fixed scalar. A zero triple supplies a zero reading."
       },
       {
+        "id": "RULE-COMB-FIVE-FLOW-PRIMES",
+        "premises": [
+          "SRC-COMB-FIVE-FLOW-COUNT",
+          "COMB-ODD-TWIST-GRAPH",
+          "COMB-ODD-KURIHARA",
+          "COMB-ODD-TWO-LEVELS",
+          "COMB-ODD-SIGNED-LOCALIZATION",
+          "COMB-THETA-RADO",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-PRIMES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW.md",
+          "sha256": "1991c573d39e9221bd484fd02e490ff4a6d4c32d652b006351090d0058946d3c",
+          "locator": "The arithmetic readings, Theorem 1 and the four-flow analogue"
+        },
+        "assessment": "One incidence block on the chord forest gives every edge functional. Apply the signed and binary column laws and count full support."
+      },
+      {
+        "id": "RULE-COMB-FIVE-FLOW-EXAMPLES",
+        "premises": [
+          "CERT-COMB-FIVE-FLOW",
+          "COMB-FIVE-FLOW-PRIMES"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-EXAMPLES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW.md",
+          "sha256": "1991c573d39e9221bd484fd02e490ff4a6d4c32d652b006351090d0058946d3c",
+          "locator": "A prime passing all three tests and Finite checks"
+        },
+        "assessment": "Compare squared cross products with equal common multipliers and use the exact finite counts."
+      },
+      {
+        "id": "RULE-COMB-FIVE-FLOW-REPAIR",
+        "premises": [
+          "SRC-COMB-FIVE-FLOW-CUTS"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-REPAIR",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW.md",
+          "sha256": "1991c573d39e9221bd484fd02e490ff4a6d4c32d652b006351090d0058946d3c",
+          "locator": "Theorem 3, including Keeping a proper edge colouring and Choosing the pairings"
+        },
+        "assessment": "Merge equal flows on binary trees and pair equally coloured ports. Bound small cuts and short cycles in the same model."
+      },
+      {
         "id": "RULE-COMB-ODD-ORIENTATION",
         "premises": [
           "COMB-ODD-TWIST-GRAPH",
@@ -926961,6 +927213,50 @@
               "locator": "(10)–(12)"
             },
             "assessment": "The two deficits are controlled by the same upper bound."
+          }
+        ]
+      },
+      {
+        "id": "EQUIV-COMB-FIVE-FLOW",
+        "title": "Integer five-flows and simultaneous nonvanishing on 17a1",
+        "members": [
+          "GAP-COMB-TUTTE-FIVE-FLOW",
+          "GAP-COMB-FIVE-FLOW-DENSITY"
+        ],
+        "directions": [
+          {
+            "id": "RULE-COMB-FIVE-FLOW-TO-DENSITY",
+            "premises": [
+              "GAP-COMB-TUTTE-FIVE-FLOW",
+              "COMB-FIVE-FLOW-PRIMES",
+              "SRC-COMB-FIVE-FLOW-COUNT"
+            ],
+            "conclusion": "GAP-COMB-FIVE-FLOW-DENSITY",
+            "status": "proved",
+            "dependency_coverage": "partial",
+            "proof": {
+              "path": "combinatorics/FIVE_FLOW.md",
+              "sha256": "1991c573d39e9221bd484fd02e490ff4a6d4c32d652b006351090d0058946d3c",
+              "locator": "Counting and lifting, formula (1) and the circuit rounding proof and Theorem 1"
+            },
+            "assessment": "Reduce the integer circulation modulo five. Each resulting word has positive mass."
+          },
+          {
+            "id": "RULE-COMB-FIVE-DENSITY-TO-FLOW",
+            "premises": [
+              "GAP-COMB-FIVE-FLOW-DENSITY",
+              "COMB-FIVE-FLOW-PRIMES",
+              "SRC-COMB-FIVE-FLOW-COUNT"
+            ],
+            "conclusion": "GAP-COMB-TUTTE-FIVE-FLOW",
+            "status": "proved",
+            "dependency_coverage": "partial",
+            "proof": {
+              "path": "combinatorics/FIVE_FLOW.md",
+              "sha256": "1991c573d39e9221bd484fd02e490ff4a6d4c32d652b006351090d0058946d3c",
+              "locator": "Counting and lifting, formula (1) and the circuit rounding proof and Theorem 1"
+            },
+            "assessment": "A positive mass gives a full-support word. Round its normalized lift with the boundary fixed."
           }
         ]
       }
@@ -1079286,6 +1079582,55 @@
               "role": "context",
               "nodes": [
                 "COMB-ODD-TWO-LEVELS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-TUTTE-FIVE-CHALLENGE",
+          "title": "Tutte Five Flow",
+          "citation": "Conjectures.io, FullOldProblemsCatalog.TutteFiveFlow.conjecture.",
+          "identifiers": {},
+          "urls": [
+            "https://conjectures.io/problems/fulloldproblemscatalog-tuttefiveflow-conjecture"
+          ],
+          "local_sources": [],
+          "verification": "citation_only",
+          "resource_type": "website",
+          "title_status": "source_title",
+          "verification_basis": "Public challenge description for the target. No Lean check or submission.",
+          "uses": [
+            {
+              "path": "combinatorics/FIVE_FLOW.md",
+              "locator": "Opening and What remains",
+              "role": "context",
+              "nodes": [
+                "GAP-COMB-TUTTE-FIVE-FLOW"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-FLOW-RECONFIGURATION",
+          "title": "Nowhere-zero flow reconfiguration",
+          "citation": "Esperet, Hendrey, Lagoutte, Marseloo, Norin and Steiner, arXiv:2512.17342v4, Theorem 3.4 and Lemma 3.5.",
+          "identifiers": {},
+          "urls": [
+            "https://arxiv.org/pdf/2512.17342v4#page=9"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected the frozen-flow statement and directed contraction proof. They concern a nowhere-zero starting flow. The one-zero construction and its counting proof are self-contained.",
+          "uses": [
+            {
+              "path": "combinatorics/FIVE_FLOW.md",
+              "locator": "Repairing one zero, comparison after (4)",
+              "role": "context",
+              "nodes": [
+                "SRC-COMB-FIVE-FLOW-CUTS",
+                "COMB-FIVE-FLOW-REPAIR"
               ]
             }
           ]
@@ -1476825,6 +1477170,88 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "combinatorics/FIVE_FLOW.md",
+          "sha256": "1991c573d39e9221bd484fd02e490ff4a6d4c32d652b006351090d0058946d3c",
+          "role": "proof",
+          "claims": [
+            "SRC-COMB-FIVE-FLOW-COUNT",
+            "COMB-FIVE-FLOW-PRIMES",
+            "COMB-FIVE-FLOW-EXAMPLES",
+            "SRC-COMB-FIVE-FLOW-CUTS",
+            "COMB-FIVE-FLOW-REPAIR"
+          ],
+          "dependencies": [
+            "COMB-ODD-TWIST-GRAPH",
+            "COMB-ODD-KURIHARA",
+            "COMB-ODD-TWO-LEVELS",
+            "COMB-ODD-SIGNED-LOCALIZATION",
+            "COMB-THETA-RADO",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "CERT-COMB-FIVE-FLOW"
+          ],
+          "gaps": [
+            "GAP-COMB-TUTTE-FIVE-FLOW",
+            "GAP-COMB-FIVE-FLOW-DENSITY"
+          ],
+          "explanation": "Graph-specific arithmetic realization, finite examples, integer lift, exact repair criterion and obstruction with arbitrary loss.",
+          "statements": [
+            {
+              "locator": "Theorem 1 (A common pool for the edges).",
+              "kind": "theorem",
+              "line": 97,
+              "title": "Theorem 1 (A common pool for the edges).",
+              "nodes": [
+                "COMB-FIVE-FLOW-PRIMES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition 2 (The exact number of new zeros).",
+              "kind": "proposition",
+              "line": 212,
+              "title": "Proposition 2 (The exact number of new zeros).",
+              "nodes": [
+                "SRC-COMB-FIVE-FLOW-CUTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 3 (Unbounded loss).",
+              "kind": "theorem",
+              "line": 272,
+              "title": "Theorem 3 (Unbounded loss).",
+              "nodes": [
+                "COMB-FIVE-FLOW-REPAIR"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question (Tutte).** Does the simultaneous nonvanishing event",
+              "kind": "open question",
+              "line": 427,
+              "title": "Open question (Tutte).** Does the simultaneous nonvanishing event",
+              "nodes": [
+                "GAP-COMB-TUTTE-FIVE-FLOW",
+                "GAP-COMB-FIVE-FLOW-DENSITY"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_five_flow.py",
+          "sha256": "2853db147ec605d3f0d7aa819f5a7f7ba1f4a6ecdb4c51d7a16a662597947283",
+          "role": "evidence",
+          "claims": [
+            "CERT-COMB-FIVE-FLOW",
+            "COMB-FIVE-FLOW-EXAMPLES"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Depth-first chord sets and incidence checks, two flow counts by two methods and direct pair sums on 17a1.",
+          "statements": []
         },
         {
           "path": "combinatorics/replay/check_odd_orientation.py",

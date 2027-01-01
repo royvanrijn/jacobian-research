@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 3591 cited resources; 1320 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 3593 cited resources; 1320 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-354 scoped comparisons name 963 DAG nodes, including 451 of 9404 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+354 scoped comparisons name 963 DAG nodes, including 451 of 9407 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -2303,6 +2303,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Notes on the Bombieri asymptotic sieve](https://terrytao.wordpress.com/2016/07/17/notes-on-the-bombieri-asymptotic-sieve) | webpage | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [Notes on the parity conjecture](https://arxiv.org/pdf/1009.5389) | paper | source_read | [arithmetic/sources/dokchitser-parity-notes-1009.5389v2.pdf](arithmetic/sources/dokchitser-parity-notes-1009.5389v2.pdf) :: §§3.3–3.4, Theorem 3.12, Proposition 3.17 and Examples 3.20–3.22, pp. 20–22 | 1 uses; EXT-ARITH-DOKCHITSER-LOCAL-SIGNS |
 | [Notes on Topological Stability](https://webhomes.maths.ed.ac.uk/~v1ranick/surgery/mather.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-SPHERE-CONDUCTOR-18-FIXED-BOUNDARY-STRATUM |
+| [Nowhere-zero flow reconfiguration](https://arxiv.org/pdf/2512.17342v4#page=9) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; COMB-FIVE-FLOW-REPAIR, SRC-COMB-FIVE-FLOW-CUTS |
 | [Null-homotopic knots have Property R](https://arxiv.org/pdf/2201.10613) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; JONES-LINKING-ONE-TOP-RANK |
 | [Number field search results](https://www.lmfdb.org/NumberField/?galois_group=9T27) | dataset | source_read | not retained; citation/application boundary recorded | 1 uses; SRC-HECKE-DESCENT-NONICS |
 | [Number of common roots and resultant of two tropical univariate polynomials](https://arxiv.org/pdf/1608.02394) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-TROPICAL-MINORS |
@@ -3796,6 +3797,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Tropical Linear Spaces](https://arxiv.org/pdf/math/0410455) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; FACTORIAL-MULTIVARIATE-DISTINCT-SLOPE-CHARACTER-OBSTRUCTION, FACTORIAL-MULTIVARIATE-VALUED-ROOT-PAIR-LIFT-TEST |
 | [Tunnel Number One Genus One Non-Simple Knots](https://doi.org/10.3836/tjm/1270041615) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; JONES-NEIGHBOR-TUNNEL-NUMBER |
 | [Turaev torsion, definite 4-manifolds, and quasi-alternating knots](https://arxiv.org/pdf/1106.5559#page=6) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; JONES-NEIGHBOR-CASSON-JET |
+| [Tutte Five Flow](https://conjectures.io/problems/fulloldproblemscatalog-tuttefiveflow-conjecture) | website | citation_only | not retained; citation/application boundary recorded | 1 uses; GAP-COMB-TUTTE-FIVE-FLOW |
 | [Twin primes and the parity problem](https://mrammurty-ai.github.io/TwinPrimes-Parity.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; GAP-REFLECTED-PRIME-GAUSSIAN-NORM-POINTWISE |
 | [Twin squareful numbers](https://doi.org/10.1017/S144678871200016X) | paper | source_read | [arithmetic/sources/chan-twin-squareful-2012.pdf](arithmetic/sources/chan-twin-squareful-2012.pdf) :: Theorems 3–4 and complete fixed-shift proof | 4 uses; ARITH-ERDOS943-2026-LITERATURE-TRANSFER-BOUNDARIES, ARITH-ERDOS943-SQUAREFULL-REPRESENTATIONS-FIVE-FOURTEENTHS, ARITH-ERDOS943-SQUAREFULL-REPRESENTATIONS-SEVEN-NINETEENTHS, ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE |
 | [Twins of powerful numbers](https://doi.org/10.7169/facm/2013.49.2.12) | paper | source_read | not retained; citation/application boundary recorded | 8 uses; ARITH-ERDOS943-2026-LITERATURE-TRANSFER-BOUNDARIES, ARITH-ERDOS943-SQUAREFULL-REPRESENTATIONS-FIVE-FOURTEENTHS, ARITH-ERDOS943-SQUAREFULL-REPRESENTATIONS-ONE-THIRD, ARITH-ERDOS943-SQUAREFULL-REPRESENTATIONS-SEVEN-NINETEENTHS, ARITH-ERDOS943-SQUAREFULL-REPRESENTATIONS-THREE-TENTHS, ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE, ARITH-POWERFUL-SUM-GRAPH-BOUND |

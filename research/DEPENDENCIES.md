@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 25365 claim/source nodes, 19941 implication rules and 157 documented equivalence components. conditional: 316; falsified: 56; open: 1063; proved: 23930.
+The graph contains 25373 claim/source nodes, 19946 implication rules and 158 documented equivalence components. conditional: 316; falsified: 56; open: 1065; proved: 23936.
 
-The complete endpoint inventory contains 1279 records. Curated topic obligation lists omit 162 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 1281 records. Curated topic obligation lists omit 162 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -38,10 +38,10 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Dixmier and Weyl algebras | 33 | 8 | 2 | 23 | 1 | 11 |
 | Meridional rank | 26 | 3 | 3 | 20 | 4 | 4 |
 | Arithmetic fibres, discriminants and restricted-prime sums | 716 | 156 | 3 | 557 | 72 | 344 |
-| Combinatorics | 31 | 1 | 5 | 25 | 3 | 14 |
+| Combinatorics | 33 | 1 | 5 | 27 | 3 | 14 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
 | Set theory and determinacy | 6 | 0 | 0 | 6 | 0 | 3 |
-| **Distinct endpoints** | 1279 | 321 | 35 | 923 | 162 | 523 |
+| **Distinct endpoints** | 1281 | 321 | 35 | 925 | 162 | 523 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -206,6 +206,7 @@ Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TO
 | MAEDA-CHARACTER-SEQUENCE-EQUIVALENCE | GAP-ARITH-MAEDA-PAIR-SEQUENCE; GAP-ARITH-MAEDA-SIGN-SEQUENCE | MAEDA-SIGN-TO-PAIR-SEQUENCE: ARITH-MAEDA-SIGN-CRITERION, ARITH-MAEDA-PAIR-TRACES; MAEDA-PAIR-TO-SIGN-SEQUENCE: ARITH-MAEDA-SIGN-CRITERION, ARITH-MAEDA-PAIR-TRACES |
 | MAEDA-MERSENNE-SEQUENCE-EQUIVALENCE | GAP-ARITH-MAEDA-MERSENNE-SEQUENCE; GAP-ARITH-MAEDA-MERSENNE-ROWS; GAP-ARITH-MAEDA-MERSENNE-RANKS | MAEDA-MERSENNE-ROWS-TO-SEQUENCE: ARITH-MAEDA-MERSENNE-SIGNS; MAEDA-MERSENNE-SEQUENCE-TO-ROWS: ARITH-MAEDA-MERSENNE-SIGNS; MAEDA-MERSENNE-RANKS-TO-SEQUENCE: ARITH-MAEDA-MERSENNE-RANK; MAEDA-MERSENNE-SEQUENCE-TO-RANKS: ARITH-MAEDA-MERSENNE-RANK |
 | EQUIV-ARITH-HECKE-DYADIC-CENTRAL-LOGS | GAP-ARITH-HECKE-DYADIC-LOG-RATIO; GAP-ARITH-HECKE-DYADIC-LOG-CENTRE; GAP-ARITH-HECKE-DYADIC-LOG-SIGNED | RULE-GAP-ARITH-HECKE-DYADIC-LOG-RATIO-TO-CENTRE: ARITH-HECKE-DYADIC-LOG-GAUSSIAN-TRANSFER; RULE-GAP-ARITH-HECKE-DYADIC-LOG-CENTRE-TO-RATIO: ARITH-HECKE-DYADIC-LOG-GAUSSIAN-TRANSFER; RULE-GAP-ARITH-HECKE-DYADIC-LOG-RATIO-TO-SIGNED: ARITH-HECKE-DYADIC-LOG-SPARSE-BANDS; RULE-GAP-ARITH-HECKE-DYADIC-LOG-SIGNED-TO-RATIO: ARITH-HECKE-DYADIC-LOG-SPARSE-BANDS |
+| EQUIV-COMB-FIVE-FLOW | GAP-COMB-TUTTE-FIVE-FLOW; GAP-COMB-FIVE-FLOW-DENSITY | RULE-COMB-FIVE-FLOW-TO-DENSITY: COMB-FIVE-FLOW-PRIMES, SRC-COMB-FIVE-FLOW-COUNT; RULE-COMB-FIVE-DENSITY-TO-FLOW: COMB-FIVE-FLOW-PRIMES, SRC-COMB-FIVE-FLOW-COUNT |
 
 ## Moments and vanishing
 
@@ -15343,7 +15344,7 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
-**Computed obligation progress:** 4 falsified; 22 open.
+**Computed obligation progress:** 4 falsified; 24 open.
 
 Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.
 
@@ -15422,6 +15423,8 @@ There are 17,393,579 ten-plane stabilizer orbits of rank seven with every projec
 A table of ten primes turns binary minors of order at most two into rank-zero twists with four prime factors, preserving Hamming distances in the isomorphism types of the two-primary Tate–Shafarevich groups. Twists can recur in this table.
 
 For each odd prime ℓ, a fixed weight-two form reads linear codes using two Kurihara modular-symbol sums per coordinate and a shared denominator. Several moving primes give all finite maps under affine restrictions. This uses Kurihara and Sakamoto’s rank-zero system. A single squarefree coefficient reading in half-integral weight remains open.
+
+For a fixed nonempty bridgeless graph of cycle rank β, at most 2β−1 fixed primes on 17a1 give the five-flow event of relative density F_G(5)/5^β. Universal positivity remains open. Even at high girth and cyclic connectivity, repairing a prescribed zero by one circuit can create arbitrarily many new zeros.
 
 One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.
 
@@ -15659,6 +15662,9 @@ For single higher bits with one moving prime and O(√n) fixed primes, random re
 | [COMB-ODD-CODES](combinatorics/ODD_PRIME_CODES.md) | proved | partial | none in declared routes |
 | [COMB-ODD-HECKE-RANK](combinatorics/ODD_PRIME_CODES.md) | proved | partial | none in declared routes |
 | [COMB-ODD-SIGNED-LOCALIZATION](combinatorics/ODD_PRIME_ORIENTATION.md) | proved | partial | none in declared routes |
+| [COMB-FIVE-FLOW-PRIMES](combinatorics/FIVE_FLOW.md) | proved | partial | none in declared routes |
+| [COMB-FIVE-FLOW-EXAMPLES](combinatorics/FIVE_FLOW.md) | proved | partial | none in declared routes |
+| [COMB-FIVE-FLOW-REPAIR](combinatorics/FIVE_FLOW.md) | proved | complete | none in declared routes |
 | [COMB-ODD-ORIENTATION](combinatorics/ODD_PRIME_ORIENTATION.md) | proved | partial | none in declared routes |
 | [COMB-ODD-THETA-TESTS](combinatorics/ODD_PRIME_ORIENTATION.md) | proved | partial | none in declared routes |
 | [COMB-THETA-NONZERO-LAWS](combinatorics/THETA_GRAPH.md) | proved | partial | none in declared routes |
@@ -15863,6 +15869,8 @@ For single higher bits with one moving prime and O(√n) fixed primes, random re
 | GAP-COMB-BINARY-23-149 | mathematical | proved / discharged | complete | No binary code of length 23 and minimum distance at least ten has 149 words. | none in declared routes |
 | GAP-COMB-KEMPE-TRIPLE | mathematical | open | partial | Without invoking the Four Colour Theorem or a catalogue of unavoidable configurations, give a direct argument at a degree-five vertex of a simple sphere triangulation with four-colourable deletion finding some Kempe class and at most three of its cuts whose sum lifts to a first bit with bipartite equal-bit graph. | GAP-COMB-KEMPE-ADJACENT (open); GAP-COMB-PARITY-FIVE (open) |
 | GAP-COMB-ODD-SINGLE-COEFFICIENT | mathematical | open | partial | For odd prime ℓ, can one fixed half-integral-weight form give uniform words of all labelled linear codes through single normalized squarefree coefficients at fixed multipliers times one moving prime? | GAP-COMB-ODD-SIGNED-FORM (open) |
+| GAP-COMB-FIVE-FLOW-DENSITY | mathematical | open | partial | For every fixed finite bridgeless multigraph, all the edge readings of Theorem 1 are simultaneously nonzero on a set of positive relative natural prime density. | EQUIV-COMB-FIVE-FLOW (open) |
+| GAP-COMB-TUTTE-FIVE-FLOW | mathematical | open | partial | Every finite bridgeless multigraph has an integer circulation with absolute values from one to four. | EQUIV-COMB-FIVE-FLOW (open) |
 | GAP-COMB-THETA-CONSECUTIVE | mathematical | open | partial | With the same fixed theta multipliers for a nontrivial code and one fixed eligible residue modulo 1724, does every ordered list of arbitrary finite length occur on consecutive primes of that class? | GAP-COMB-THETA-SHARP-TUPLES (open); GAP-COMB-THETA-SIGNED-TESTS (open) |
 
 ```mermaid
@@ -16390,7 +16398,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 86 routes (547 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 86 routes (555 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

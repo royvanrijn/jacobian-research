@@ -134592,7 +134592,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
-**Computed obligation progress:** 4 falsified; 22 open.
+**Computed obligation progress:** 4 falsified; 24 open.
 
 Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.
 
@@ -134671,6 +134671,8 @@ There are 17,393,579 ten-plane stabilizer orbits of rank seven with every projec
 A table of ten primes turns binary minors of order at most two into rank-zero twists with four prime factors, preserving Hamming distances in the isomorphism types of the two-primary Tate–Shafarevich groups. Twists can recur in this table.
 
 For each odd prime ℓ, a fixed weight-two form reads linear codes using two Kurihara modular-symbol sums per coordinate and a shared denominator. Several moving primes give all finite maps under affine restrictions. This uses Kurihara and Sakamoto’s rank-zero system. A single squarefree coefficient reading in half-integral weight remains open.
+
+For a fixed nonempty bridgeless graph of cycle rank β, at most 2β−1 fixed primes on 17a1 give the five-flow event of relative density F_G(5)/5^β. Universal positivity remains open. Even at high girth and cyclic connectivity, repairing a prescribed zero by one circuit can create arbitrarily many new zeros.
 
 One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.
 
@@ -137302,6 +137304,48 @@ For single higher bits with one moving prime and O(√n) fixed primes, random re
 
 **Verification limits:** Uses the rank-zero preprint theorem with its dual singular line. This evaluates one cohomology class. It does not evaluate one Fourier coefficient.
 
+### COMB-FIVE-FLOW-PRIMES
+
+[Five-flow densities from a forest on the chords](combinatorics/FIVE_FLOW.md)
+
+**Exact scope:** For any fixed finite bridgeless multigraph of cycle rank β, 17a1 gives a uniform mod-five flow from a single moving nonidentity unipotent prime, with one signed localization up to fixed units per edge. One scalar Kurihara number suffices per nonvanishing test. The full-support mass is F_G(5)/5^β. At 431 two binary flows from one prime give F_G(4)/4^β.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The arithmetic inputs are the rank-zero system and the binary matching graph. The depth-first forest is chosen for the graph. The density identity does not establish positivity.
+
+### COMB-FIVE-FLOW-EXAMPLES
+
+[A simultaneous test at 1061 and the Petersen flow densities](combinatorics/FIVE_FLOW.md)
+
+**Exact scope:** On three parallel edges, fixed primes 251,421,431 and moving prime 1061 pass all three nonvanishing tests on 17a1. The relative density is 12/25. Petersen gives 48/3125 at five and zero at four.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Python and SageMath 10.9 controls. The pair sums force noncancellation of the four-prime Pfaffian. No direct signed evaluation or limiting density computation.
+
+### COMB-FIVE-FLOW-REPAIR
+
+[Unbounded loss when repairing one zero by a circuit](combinatorics/FIVE_FLOW.md)
+
+**Exact scope:** For all d≥1 and k≥3 there exist arbitrarily large simple connected three-edge-colourable cubic graphs of girth and cyclic edge connectivity at least k with a mod-five flow zero just on e. Every nonzero circuit shift through e creates at least d new zeros.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The explicit layers give d disjoint cuts for each residue. An elementary counting argument permits large girth and cyclic connectivity. The graphs themselves have nowhere-zero flows.
+
 ### COMB-ODD-ORIENTATION
 
 [Recovering Pfaffian orientations from pair and quadruple vanishing](combinatorics/ODD_PRIME_ORIENTATION.md)
@@ -139762,6 +139806,8 @@ For single higher bits with one moving prime and O(√n) fixed primes, random re
 - **GAP-COMB-TRIFFERENT-RATE** (mathematical; open): Does limsup log₃ T_L(N)/N exceed log₃(9/5)/4 for ternary linear trifferent codes?
 - **GAP-COMB-TRIFFERENT-PROJECTIVE** (mathematical; open): Does any ternary projective point set S have mean 3^(−rank of the zero section) below (√5/3)^|S| over all functionals including zero?
 - **GAP-COMB-ODD-SINGLE-COEFFICIENT** (mathematical; open): For odd prime ℓ, can one fixed half-integral-weight form give uniform words of all labelled linear codes through single normalized squarefree coefficients at fixed multipliers times one moving prime?
+- **GAP-COMB-TUTTE-FIVE-FLOW** (mathematical; open): Every finite bridgeless multigraph has an integer circulation with absolute values from one to four.
+- **GAP-COMB-FIVE-FLOW-DENSITY** (mathematical; open): For every fixed finite bridgeless multigraph, all the edge readings of Theorem 1 are simultaneously nonzero on a set of positive relative natural prime density.
 - **GAP-COMB-BINARY-23-128** (mathematical; open): Can a binary code of length 23 and minimum distance at least ten contain 128 words?
 - **GAP-COMB-KERNEL-AFFINE** (mathematical; open): Can uniform four-prime readings on one affine restriction and O(√n) primes attain every 0<R<min(1/2,1−H₂(δ)) for 0<δ<1/2 with full affine span and trivial translation kernel?
 - **GAP-COMB-CUBE-SMALL-INTERVALS** (mathematical; open): Is there a length-16 set of 256 words with at most 7928 distinct interval triples, counting endpoint order once?
@@ -139788,6 +139834,7 @@ Tracked obligations from the catalogue:
 - **GAP-COMB-TRIFFERENT-RATE — mathematical; open.** [Does limsup log₃ T_L(N)/N exceed log₃(9/5)/4 for ternary linear trifferent codes?](combinatorics/LINEAR_TRIFFERENT.md)
 - **GAP-COMB-TRIFFERENT-PROJECTIVE — mathematical; open.** [Does any ternary projective point set S have mean 3^(−rank of the zero section) below (√5/3)^\|S\| over all functionals including zero?](combinatorics/PROJECTIVE_TRIFFERENT.md)
 - **GAP-COMB-ODD-SINGLE-COEFFICIENT — mathematical; open.** [For odd prime ℓ, can one fixed half-integral-weight form give uniform words of all labelled linear codes through single normalized squarefree coefficients at fixed multipliers times one moving prime?](combinatorics/ODD_PRIME_CODES.md)
+- **GAP-COMB-TUTTE-FIVE-FLOW — mathematical; open.** [Does every finite bridgeless multigraph admit a nowhere-zero integer five-flow, equivalently positive relative density of simultaneous nonvanishing at 17a1?](combinatorics/FIVE_FLOW.md)
 - **GAP-COMB-BINARY-23-128 — mathematical; open.** [Can a binary code of length 23 and minimum distance at least ten contain 128 words?](combinatorics/BINARY_23_UPPER.md)
 - **GAP-COMB-KERNEL-AFFINE — mathematical; open.** [Can uniform four-prime readings on one affine restriction and O(√n) primes attain every 0<R<min(1/2,1−H₂(δ)) for 0<δ<1/2 with full affine span and trivial translation kernel?](combinatorics/KERNEL_DISTANCE.md)
 - **GAP-COMB-CUBE-SMALL-INTERVALS — mathematical; open.** [Is there a length-16 set of 256 words with at most 7928 distinct interval triples, counting endpoint order once?](combinatorics/HYPERCUBE.md)

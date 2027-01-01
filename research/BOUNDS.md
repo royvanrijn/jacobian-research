@@ -1775,6 +1775,8 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | COMB-ODD-HECKE-RANK | proved | Dimension of the span of reduced readings | Fixed integral-weight form and one common moving prime at coprime indices with row and column scaling | upper: dim Hecke span of f |  |
 | COMB-ODD-SIGNED-LOCALIZATION | proved | Minimum universal pool size | One marked localization per coordinate with fixed units and labelled bases over an odd prime field, h≥2 | exact: m(h,ℓ) |  |
 | COMB-ODD-SIGNED-LOCALIZATION | proved | Minimum universal pool size | One marked localization per coordinate with fixed units and labelled bases over an odd prime field, h=1 | exact: 3 |  |
+| COMB-FIVE-FLOW-PRIMES | proved | Fixed prime pool size | Nonempty finite bridgeless multigraph of cycle rank β, signed readings on 17a1 | upper: 2β−1 |  |
+| COMB-FIVE-FLOW-PRIMES | proved | Fixed prime pool size | Nonempty finite bridgeless multigraph of cycle rank β, two binary flow words on 431 | upper: 4β−2 |  |
 | COMB-THETA-PARITY-FIELDS | proved | Governing field degree | Nonempty parity support T in the transposition graph at 431, product P_T and dyadic ramification indicator eta_T | exact: 24 |  |
 | COMB-THETA-PARITY-FIELDS | proved | Absolute governing field discriminant | Nonempty parity support T in the transposition graph at 431, product P_T and dyadic ramification indicator eta_T | exact: 2^(24 eta_T)(431 P_T)^12 |  |
 | COMB-THETA-UNIFORM-COUNTS | proved | Euclidean deviation of word counts from M/2^b | Eligible primes in (z,2z] with parameters M, m, S and z as in (4), any binary linear map | upper: 4 M d_m log(2z) (R_m(S)+log(2z))/sqrt(z) |  |

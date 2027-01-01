@@ -192,6 +192,9 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Universal odd-prime codes from two modular-symbol sums and a common denominator | Internal result | proved | [Source](ODD_PRIME_CODES.md) |
 | A fixed integral-weight form has bounded one-prime reading rank | Internal result | proved | [Source](ODD_PRIME_CODES.md) |
 | One signed localization per coordinate over every odd prime field | Internal result | proved | [Source](ODD_PRIME_ORIENTATION.md) |
+| Five-flow densities from a forest on the chords | Internal result | proved | [Source](FIVE_FLOW.md) |
+| A simultaneous test at 1061 and the Petersen flow densities | Internal result | proved | [Source](FIVE_FLOW.md) |
+| Unbounded loss when repairing one zero by a circuit | Internal result | proved | [Source](FIVE_FLOW.md) |
 | Recovering Pfaffian orientations from pair and quadruple vanishing | Internal result | proved | [Source](ODD_PRIME_ORIENTATION.md) |
 | Ternary support and sign obstructions for two weight-3/2 forms | Internal result | proved | [Source](ODD_PRIME_ORIENTATION.md) |
 | Uniform codeword laws with all coefficients nonzero | Internal result | proved | [Source](THETA_GRAPH.md) |
@@ -364,7 +367,7 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | One positive rate for all fixed Pfaffian orders without rejection | Internal result | proved | [Source](THETA_BALANCED_PFAFFIANS.md) |
 | Sharp distance ceilings and the cost of shared helper rows | Internal result | proved | [Source](THETA_BALANCED_PFAFFIANS.md) |
 
-**Computed obligations:** 22 unresolved; 4 resolved within their exact scope.
+**Computed obligations:** 24 unresolved; 4 resolved within their exact scope.
 
 
 Scope limits:
@@ -408,6 +411,7 @@ Scope limits:
 - There are 17,393,579 ten-plane stabilizer orbits of rank seven with every projection onto. Fixing the eleven affine slopes at twelve products leaves only 48 linear symmetries. Six subspaces give a filter on thirty directions before the affine terms of the products are chosen.
 - A table of ten primes turns binary minors of order at most two into rank-zero twists with four prime factors, preserving Hamming distances in the isomorphism types of the two-primary Tate–Shafarevich groups. Twists can recur in this table.
 - For each odd prime ℓ, a fixed weight-two form reads linear codes using two Kurihara modular-symbol sums per coordinate and a shared denominator. Several moving primes give all finite maps under affine restrictions. This uses Kurihara and Sakamoto’s rank-zero system. A single squarefree coefficient reading in half-integral weight remains open.
+- For a fixed nonempty bridgeless graph of cycle rank β, at most 2β−1 fixed primes on 17a1 give the five-flow event of relative density F_G(5)/5^β. Universal positivity remains open. Even at high girth and cyclic connectivity, repairing a prescribed zero by one circuit can create arbitrarily many new zeros.
 - One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.
 - For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.
 - Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.
@@ -449,6 +453,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Does limsup log₃ T_L(N)/N exceed log₃(9/5)/4 for ternary linear trifferent codes?](LINEAR_TRIFFERENT.md) — GAP-COMB-TRIFFERENT-RATE
 - **mathematical / open:** [Does any ternary projective point set S have mean 3^(−rank of the zero section) below (√5/3)^|S| over all functionals including zero?](PROJECTIVE_TRIFFERENT.md) — GAP-COMB-TRIFFERENT-PROJECTIVE
 - **mathematical / open:** [For odd prime ℓ, can one fixed half-integral-weight form give uniform words of all labelled linear codes through single normalized squarefree coefficients at fixed multipliers times one moving prime?](ODD_PRIME_CODES.md) — GAP-COMB-ODD-SINGLE-COEFFICIENT
+- **mathematical / open:** [Does every finite bridgeless multigraph admit a nowhere-zero integer five-flow, equivalently positive relative density of simultaneous nonvanishing at 17a1?](FIVE_FLOW.md) — GAP-COMB-TUTTE-FIVE-FLOW
 - **mathematical / open:** [Can a binary code of length 23 and minimum distance at least ten contain 128 words?](BINARY_23_UPPER.md) — GAP-COMB-BINARY-23-128
 - **mathematical / open:** [Can uniform four-prime readings on one affine restriction and O(√n) primes attain every 0<R<min(1/2,1−H₂(δ)) for 0<δ<1/2 with full affine span and trivial translation kernel?](KERNEL_DISTANCE.md) — GAP-COMB-KERNEL-AFFINE
 - **mathematical / open:** [Is there a length-16 set of 256 words with at most 7928 distinct interval triples, counting endpoint order once?](HYPERCUBE.md) — GAP-COMB-CUBE-SMALL-INTERVALS
