@@ -209254,6 +209254,137 @@
           ]
         },
         {
+          "id": "COMB-CT-QUANTUM-GV",
+          "title": "Quantum stabilizer codes from one moving prime",
+          "state": "proved",
+          "scope": "At 431, fix n edgeless vertices in P₁ and a binary [n,k] code C, 1≤k≤n. On negative three-cycle primes the graph of the full first pairing or of the pair entries restricted to C⊥ gives an [[n,k,D]] stabilizer with D≤d(C). For d≤d(C) the exact mean (1) bounds failure of purity to d. For 0<δ<1/2, h=H₂(δ)+δ log₂ 3 and 0<R≤1−h, k=floor(Rn), d=ceil(δn), such C exist and failure is Oδ(2^(−n(1−R−h))/√n) for each fixed choice. Take relative prime densities first, then n→∞.",
+          "canonical_source": "combinatorics/QUANTUM_CODES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof of the stabilizer and distance statements. The signed pairing comparison makes the full and pair matrices fixed translates on arbitrary edgeless pools. No ordinary theta comparison or extra selection of primes is required.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "combinatorics/QUANTUM_CODES.md",
+              "sha256": "f982db745003ae97b13fff76d768403cf5e8463994523793f783b11f99c5bc24",
+              "locator": "The arithmetic input and Theorem 1, (1)–(4), including the X and Y interchange and rounding"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Mean number of nonidentity commuting Pauli labels below weight d",
+              "domain": "Negative three-cycle prime limit at 431, n edgeless fixed vertices, fixed binary [n,k] code C and 1≤d≤d(C)",
+              "units": "labels",
+              "sense": "exact",
+              "expression": "2^(k−n) Σ_{j=1}^{d−1} binom(n,j)(3^j−1)"
+            }
+          ]
+        },
+        {
+          "id": "COMB-CT-FIVE-QUBITS",
+          "title": "A five-qubit code at q = 3 and the exact density of five-cycles",
+          "state": "proved",
+          "scope": "The pair twists at 13,241,269,401,853 and q=3 give the cycle 1,3,4,2,5,1 and a pure [[5,1,3]] code for the binary repetition code C. For this C the relative density of purity to three is 3/256 among negative three-cycle primes. The explicit witness uses pair entries only.",
+          "canonical_source": "combinatorics/QUANTUM_CODES.md",
+          "checker": "combinatorics/replay/check_quantum_codes.py",
+          "artifact_hash": "sha256:a3f6955dfe210280687788d9dc592a2868d700d72ee4c7dc279b56748f87157e",
+          "evidence": [
+            "combinatorics/replay/check_quantum_codes.py"
+          ],
+          "proof_type": "written with finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "PARI/GP 2.15.4 and Python 3.12.3 internally checked all ten twists and direct commutation on 1024 graphs. Separate controls cover all graph and subspace choices through length four. Only the exact pair example needs the descent outputs.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "combinatorics/QUANTUM_CODES.md",
+              "sha256": "f982db745003ae97b13fff76d768403cf5e8463994523793f783b11f99c5bc24",
+              "locator": "Proposition (A five-cycle), the pair descent table, syndromes and Finite checks"
+            },
+            {
+              "path": "combinatorics/replay/check_quantum_codes.py",
+              "sha256": "a3f6955dfe210280687788d9dc592a2868d700d72ee4c7dc279b56748f87157e",
+              "locator": "POOL, Q, pair_graph, matrix, check_space and main"
+            },
+            {
+              "path": "combinatorics/replay/check_selmer_cuts.py",
+              "sha256": "62ce9876403ccd51539330a9b2dfb950cd8fc783356b7134d187b707440d1a03",
+              "locator": "dot, span and import of gp"
+            },
+            {
+              "path": "combinatorics/replay/check_code_l_values.py",
+              "sha256": "6f2ca2e5887b4992f6e07550a50187ca224688229a9c832ffa8edc3c241ed334",
+              "locator": "codes for the finite subspace controls"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+              "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15",
+              "locator": "gp wrapper for PARI/GP"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Relative density of purity to three",
+              "domain": "Five labelled pair readings at 431 on an edgeless pool, repetition code C, negative three-cycle prime limit",
+              "units": "fraction",
+              "sense": "exact",
+              "expression": "3/256"
+            }
+          ]
+        },
+        {
+          "id": "COMB-CT-QUANTUM-HEIGHT",
+          "title": "Prime cutoffs for the quantum distance bound",
+          "state": "proved",
+          "scope": "For the same stabilizers on edgeless pools with log P=O(n²), the failure bound (2) holds simultaneously on cumulative and dyadic negative three-cycle samples for log z≥A n³ with A sufficiently large. Each fixed prime can have O(n) bits. Separately on Dedekind GRH, log₂ z≥2(1−R)n+6 log₂ n suffices, or 2hn+6 log₂ n for Oδ(1/√n) failure. Each nonconstant parity left by summation has a degree-384 governing field.",
+          "canonical_source": "combinatorics/QUANTUM_CODES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The two disjoint sums of cocycles and one corrected primitive suffice per parity. Uses the single-character estimates in (20) and separately (21) with its GRH hypothesis. No complete graph distribution at linear bit lengths or efficient search is claimed.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "combinatorics/QUANTUM_CODES.md",
+              "sha256": "f982db745003ae97b13fff76d768403cf5e8463994523793f783b11f99c5bc24",
+              "locator": "Theorem 2, (5)–(6), the disjoint-support character sum, degree-384 calculation and Chebotarev estimates"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Sufficient cutoff log₂ z for quantum distance",
+              "domain": "Negative three-cycle primes up to z or in (z,2z], log P=O(n²), k=floor(Rn), d=ceil(δn)≤d(C), 0<R≤1−H₂(δ)−δ log₂ 3, 0<δ<1/2, failure bound (2)",
+              "units": "bits",
+              "sense": "upper",
+              "expression": "O(n³)"
+            },
+            {
+              "quantity": "Sufficient cutoff log₂ z for quantum distance",
+              "domain": "Negative three-cycle primes up to z or in (z,2z], log P=O(n²), k=floor(Rn), d=ceil(δn)≤d(C), 0<R≤1−H₂(δ)−δ log₂ 3, 0<δ<1/2, failure bound (2)",
+              "units": "bits",
+              "sense": "upper",
+              "expression": "2(1−R)n+6 log₂ n",
+              "assumptions": [
+                "Dedekind GRH"
+              ]
+            }
+          ]
+        },
+        {
           "id": "COMB-INTERLACE-FIVE",
           "title": "Eleven two-primary groups for the complete pairing graph in degree sixteen",
           "state": "proved",
@@ -213567,6 +213698,7 @@
         "Shortening a six-variable bent family gives a general position liminf exponent above 0.21367980292. The length-47 construction gives 0.20901816672 separately. The new unweighted cutoff is impossible at length 14 and size 128. At length 16 and size 256 the cutoff of 7928 remains open. Quadratic encoders attain limsup rate at least 47/225.",
         "On every negative three-cycle prime at 431, eight translations per four-space attain limiting relative distance 105/256 at rate 1/128. Every fixed order s≥2 attains Δₛ at rate 2⁻²¹ with a square-root pool. The infinite product is the supremum. Attainment is proved with any diverging multiplier on √n, and remains open with a bounded multiplier.",
         "For zero-offset pools at 431 the good even subproducts have the full labelled interlace law. More than three quarters implies all. The typical fraction has a Gaussian limit after rescaling. At full qualification the multiquadratic group has binary length m·2^(m−1) for m≥2. The invariant factors are uniform through four primes. Five primes give exactly eleven types, determined by (23)–(25) from compatible rational cochains. Formula (19) still applies beyond five.",
+        "One moving prime gives quantum stabilizer codes up to the Gilbert–Varshamov rate. Fix the binary code first. At 431 the full pairing and the pair readings each work on any edgeless pool, with relative success density tending to one. The shorter simultaneous cutoff uses Dedekind GRH.",
         "For a preselected zero-offset pool at 431, clique counts on at most 2k vertices give two possible maximal qualifying sizes near k=2log₂ M−2log₂log₂ M+O(1) in the stated ranges. Almost every eligible q gives rank zero with exact two-primary order in degree 2^(√((log₂ X)/2)+O(1)) on Dedekind GRH with O(M²)-bit primes. Unconditional constructions give shorter prefixes or degree 2^(√(log₂ X)+O(1)) on specially chosen blocks with much larger allowed heights. Prior choice by itself is insufficient.",
         "For single higher bits with one moving prime and O(√n) fixed primes, random restrictions cost j√(2k) to leading order between successive rank probabilities at the rates of S6. Third bits cost one unit above 105/256 and two above 3885/8192 through the next threshold under S10. A common pair realizes planes, so general third bits reach 63/128 at two units. S9 gives unconditional sharp intervals. The intervening bands remain open for arbitrary selectors."
       ]
@@ -915105,6 +915237,61 @@
         }
       },
       {
+        "id": "RULE-COMB-CT-QUANTUM-GV",
+        "premises": [
+          "COMB-INTERLACE-TWISTS",
+          "COMB-CT-SIGNED-THREE-CYCLES"
+        ],
+        "conclusion": "COMB-CT-QUANTUM-GV",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/QUANTUM_CODES.md",
+          "sha256": "f982db745003ae97b13fff76d768403cf5e8463994523793f783b11f99c5bc24",
+          "locator": "The arithmetic input and Theorem 1, (1)–(4), including the X and Y interchange and rounding"
+        }
+      },
+      {
+        "id": "RULE-COMB-CT-FIVE-QUBITS",
+        "premises": [
+          "COMB-CT-QUANTUM-GV",
+          "COMB-CT-SIGNED-THREE-CYCLES",
+          "COMB-INTERLACE-TWISTS",
+          "ARITH-HECKE-RADO-SELMER",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS"
+        ],
+        "conclusion": "COMB-CT-FIVE-QUBITS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/QUANTUM_CODES.md",
+          "sha256": "f982db745003ae97b13fff76d768403cf5e8463994523793f783b11f99c5bc24",
+          "locator": "Proposition (A five-cycle), the pair descent table, syndromes and Finite checks"
+        }
+      },
+      {
+        "id": "RULE-COMB-CT-QUANTUM-HEIGHT",
+        "premises": [
+          "COMB-CT-QUANTUM-GV",
+          "COMB-CT-SIGNED-THREE-CYCLES",
+          "COMB-UBC-MINOR-HEIGHT",
+          "COMB-CT-EXTERIOR-FIELD",
+          "COMB-CT-FINITE-COUNTS",
+          "EXT-CM-NEWTON-THORNER-ZAMAN-ABELIAN-SUBGROUP-CHEBOTAREV",
+          "EXT-CM-NEWTON-STARK-SIMPLE-ZERO-DESCENT",
+          "EXT-COMB-GRENIE-MOLTENI-CHEBOTAREV"
+        ],
+        "conclusion": "COMB-CT-QUANTUM-HEIGHT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/QUANTUM_CODES.md",
+          "sha256": "f982db745003ae97b13fff76d768403cf5e8463994523793f783b11f99c5bc24",
+          "locator": "Theorem 2, (5)–(6), the disjoint-support character sum, degree-384 calculation and Chebotarev estimates"
+        }
+      },
+      {
         "id": "RULE-COMB-INTERLACE-FIVE",
         "premises": [
           "COMB-INTERLACE-DIVISORS",
@@ -1019178,6 +1019365,15 @@
               "nodes": [
                 "ARITH-HECKE-WATKINS-RANK"
               ]
+            },
+            {
+              "path": "combinatorics/QUANTUM_CODES.md",
+              "locator": "Five qubits at the prime three, technical explanation of r₂+s and s",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS",
+                "COMB-CT-FIVE-QUBITS"
+              ]
             }
           ]
         },
@@ -1079523,6 +1079719,106 @@
           "local_sources": [],
           "verification": "source_read",
           "verification_basis": "Theorem 1.2(3) and the proof reference in §5.1 inspected for comparison of the negative-sign alternatives."
+        },
+        {
+          "id": "REF-COMB-SCHLINGEMANN-GRAPH",
+          "title": "Stabilizer codes can be realized as graph codes",
+          "citation": "D. Schlingemann, arXiv:quant-ph/0111080v1",
+          "identifiers": {
+            "arxiv": "quant-ph/0111080v1"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/quant-ph/0111080"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Theorem IV.1, (15)–(19) and Lemma V.2. With no auxiliary input the isotropic space consists of (Ax,x) for x in the kernel of the transpose of the injective input block.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "combinatorics/QUANTUM_CODES.md",
+              "locator": "Relation to graph codes, Theorem IV.1, (15)–(19) and Lemma V.2",
+              "role": "context",
+              "nodes": [
+                "COMB-CT-QUANTUM-GV"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-SCHLINGEMANN-WERNER",
+          "title": "Quantum error-correcting codes associated with graphs",
+          "citation": "D. Schlingemann and R. F. Werner, arXiv:quant-ph/0012111v1",
+          "identifiers": {
+            "arxiv": "quant-ph/0012111v1"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/quant-ph/0012111"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "§IV, Figure 1 and (17). The five-cycle with a central input detects both types of two-site configurations over finite abelian groups.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "combinatorics/QUANTUM_CODES.md",
+              "locator": "Relation to graph codes, §IV, Figure 1 and (17)",
+              "role": "context",
+              "nodes": [
+                "COMB-CT-FIVE-QUBITS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-KOVALEV-DUMER-PRYADKO",
+          "title": "Low-complexity quantum codes designed via codeword-stabilized framework",
+          "citation": "A. A. Kovalev, I. Dumer and L. P. Pryadko, arXiv:1108.5490v1",
+          "identifiers": {
+            "arxiv": "1108.5490v1"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1108.5490"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "§V, (24)–(27). For a fixed graph, counting binary codes gives pure additive codes up to the smaller of the graph-state distance and the stated volume threshold.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "combinatorics/QUANTUM_CODES.md",
+              "locator": "Relation to graph codes, §V, (24)–(27)",
+              "role": "context",
+              "nodes": [
+                "COMB-CT-QUANTUM-GV"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-KHESIN-LU-SHOR",
+          "title": "Universal graph representation of stabilizer codes",
+          "citation": "A. B. Khesin, J. Z. Lu and P. W. Shor, arXiv:2411.14448v1",
+          "identifiers": {
+            "arxiv": "2411.14448v1"
+          },
+          "urls": [
+            "https://arxiv.org/html/2411.14448v1"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "Theorems V.6–V.7 and Figure 10. The usual quantum rate is recalled and a localized random-edge construction treats growing distances through n/log n with generator weight control.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "combinatorics/QUANTUM_CODES.md",
+              "locator": "Relation to graph codes, Theorems V.6–V.7 and Figure 10",
+              "role": "context",
+              "nodes": [
+                "COMB-CT-QUANTUM-GV"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1093033,6 +1093329,48 @@
           "application": "All shortened words can be used, with binary degree at most two under an appropriate labeling.",
           "novelty_limit": "The rate follows by combining published inputs and does not establish a first use of this combination.",
           "remaining_obligation": "Independent audit of the characteristic-two application and literature comparison remain."
+        },
+        {
+          "id": "REVIEW-COMB-QUANTUM-GRAPHS",
+          "title": "The graph stabilizer and quantum volume estimate",
+          "nodes": [
+            "COMB-CT-QUANTUM-GV",
+            "COMB-CT-FIVE-QUBITS"
+          ],
+          "relation": "classical_method",
+          "proof_sources": [
+            {
+              "path": "combinatorics/QUANTUM_CODES.md",
+              "sha256": "f982db745003ae97b13fff76d768403cf5e8463994523793f783b11f99c5bc24",
+              "locator": "Theorem 1, the five-cycle proposition and Relation to graph codes"
+            }
+          ],
+          "references": [
+            {
+              "paper_id": "REF-COMB-SCHLINGEMANN-GRAPH",
+              "locator": "Theorem IV.1, (15)–(19) and Lemma V.2",
+              "statement": "With no auxiliary input the isotropic space consists of (Ax,x) for x in the kernel of the transpose of the injective input block."
+            },
+            {
+              "paper_id": "REF-COMB-SCHLINGEMANN-WERNER",
+              "locator": "§IV, Figure 1 and (17)",
+              "statement": "The five-cycle with a central input detects both types of two-site configurations over finite abelian groups."
+            },
+            {
+              "paper_id": "REF-COMB-KOVALEV-DUMER-PRYADKO",
+              "locator": "§V, (24)–(27)",
+              "statement": "For a fixed graph, counting binary codes gives pure additive codes up to the smaller of the graph-state distance and the stated volume threshold."
+            },
+            {
+              "paper_id": "REF-COMB-KHESIN-LU-SHOR",
+              "locator": "Theorems V.6–V.7 and Figure 10",
+              "statement": "The usual quantum rate is recalled and a localized random-edge construction treats growing distances through n/log n with generator weight control."
+            }
+          ],
+          "inspection_scope": "Checked the restricted graph and its input block, both five-cycle erasure configurations, the fixed-graph count and the distance range of the localized random ensemble.",
+          "application": "Set the input image to C and exchange the Pauli blocks. The proof here fixes C and averages over the arithmetic output graph, pairing X and Y to obtain the exact mean.",
+          "novelty_limit": "The graph stabilizer, five-qubit code and asymptotic quantum rate are classical. The calculation realizes them by Cassels–Tate matrices.",
+          "remaining_obligation": "No priority claim for the fixed-code average or arithmetic realization. Independent review remains outstanding."
         }
       ]
     },
@@ -1477449,6 +1477787,77 @@
           ],
           "gaps": [],
           "explanation": "All labelled graphs through six vertices, exact first two moments, Walsh coefficients, small binary relation ranks and optional q=7691 lattice counts.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/QUANTUM_CODES.md",
+          "sha256": "f982db745003ae97b13fff76d768403cf5e8463994523793f783b11f99c5bc24",
+          "role": "proof",
+          "claims": [
+            "COMB-CT-QUANTUM-GV",
+            "COMB-CT-FIVE-QUBITS",
+            "COMB-CT-QUANTUM-HEIGHT"
+          ],
+          "dependencies": [
+            "COMB-INTERLACE-TWISTS",
+            "COMB-CT-SIGNED-THREE-CYCLES",
+            "COMB-CT-QUANTUM-GV",
+            "ARITH-HECKE-RADO-SELMER",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS",
+            "COMB-UBC-MINOR-HEIGHT",
+            "COMB-CT-EXTERIOR-FIELD",
+            "COMB-CT-FINITE-COUNTS",
+            "EXT-CM-NEWTON-THORNER-ZAMAN-ABELIAN-SUBGROUP-CHEBOTAREV",
+            "EXT-CM-NEWTON-STARK-SIMPLE-ZERO-DESCENT",
+            "EXT-COMB-GRENIE-MOLTENI-CHEBOTAREV"
+          ],
+          "gaps": [],
+          "explanation": "Fixed classical code, exact commuting weight counts, arithmetic five-cycle and prime cutoffs by degree-384 parity tests.",
+          "statements": [
+            {
+              "locator": "Theorem 1 (One moving prime).",
+              "kind": "theorem",
+              "line": 50,
+              "title": "Theorem 1 (One moving prime).",
+              "nodes": [
+                "COMB-CT-QUANTUM-GV"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (A five-cycle).",
+              "kind": "proposition",
+              "line": 145,
+              "title": "Proposition (A five-cycle).",
+              "nodes": [
+                "COMB-CT-FIVE-QUBITS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 2 (Prime cutoffs).",
+              "kind": "theorem",
+              "line": 189,
+              "title": "Theorem 2 (Prime cutoffs).",
+              "nodes": [
+                "COMB-CT-QUANTUM-HEIGHT"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_quantum_codes.py",
+          "sha256": "a3f6955dfe210280687788d9dc592a2868d700d72ee4c7dc279b56748f87157e",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "COMB-CT-QUANTUM-GV",
+            "COMB-CT-FIVE-QUBITS"
+          ],
+          "gaps": [],
+          "explanation": "Ten pair descents at q=3, all five-vertex graphs with repetition dual and the individual and aggregate counts for every space through four vertices.",
           "statements": []
         }
       ]

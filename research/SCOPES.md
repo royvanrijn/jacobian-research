@@ -134714,6 +134714,8 @@ On every negative three-cycle prime at 431, eight translations per four-space at
 
 For zero-offset pools at 431 the good even subproducts have the full labelled interlace law. More than three quarters implies all. The typical fraction has a Gaussian limit after rescaling. At full qualification the multiquadratic group has binary length m·2^(m−1) for m≥2. The invariant factors are uniform through four primes. Five primes give exactly eleven types, determined by (23)–(25) from compatible rational cochains. Formula (19) still applies beyond five.
 
+One moving prime gives quantum stabilizer codes up to the Gilbert–Varshamov rate. Fix the binary code first. At 431 the full pairing and the pair readings each work on any edgeless pool, with relative success density tending to one. The shorter simultaneous cutoff uses Dedekind GRH.
+
 For a preselected zero-offset pool at 431, clique counts on at most 2k vertices give two possible maximal qualifying sizes near k=2log₂ M−2log₂log₂ M+O(1) in the stated ranges. Almost every eligible q gives rank zero with exact two-primary order in degree 2^(√((log₂ X)/2)+O(1)) on Dedekind GRH with O(M²)-bit primes. Unconditional constructions give shorter prefixes or degree 2^(√(log₂ X)+O(1)) on specially chosen blocks with much larger allowed heights. Prior choice by itself is insufficient.
 
 For single higher bits with one moving prime and O(√n) fixed primes, random restrictions cost j√(2k) to leading order between successive rank probabilities at the rates of S6. Third bits cost one unit above 105/256 and two above 3885/8192 through the next threshold under S10. A common pair realizes planes, so general third bits reach 63/128 at two units. S9 gives unconditional sharp intervals. The intervening bands remain open for arbitrary selectors.
@@ -137731,6 +137733,48 @@ For single higher bits with one moving prime and O(√n) fixed primes, random re
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Sage 10.9 and g++ 13.3.0 replayed the offset certificate and the six new entries. Python 3.12.3 exhausted 33,867 graphs. The field group follows by proof, without an independent octic descent.
+
+### COMB-CT-QUANTUM-GV
+
+[Quantum stabilizer codes from one moving prime](combinatorics/QUANTUM_CODES.md)
+
+**Exact scope:** At 431, fix n edgeless vertices in P₁ and a binary [n,k] code C, 1≤k≤n. On negative three-cycle primes the graph of the full first pairing or of the pair entries restricted to C⊥ gives an [[n,k,D]] stabilizer with D≤d(C). For d≤d(C) the exact mean (1) bounds failure of purity to d. For 0<δ<1/2, h=H₂(δ)+δ log₂ 3 and 0<R≤1−h, k=floor(Rn), d=ceil(δn), such C exist and failure is Oδ(2^(−n(1−R−h))/√n) for each fixed choice. Take relative prime densities first, then n→∞.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof of the stabilizer and distance statements. The signed pairing comparison makes the full and pair matrices fixed translates on arbitrary edgeless pools. No ordinary theta comparison or extra selection of primes is required.
+
+### COMB-CT-FIVE-QUBITS
+
+[A five-qubit code at q = 3 and the exact density of five-cycles](combinatorics/QUANTUM_CODES.md)
+
+**Exact scope:** The pair twists at 13,241,269,401,853 and q=3 give the cycle 1,3,4,2,5,1 and a pure [[5,1,3]] code for the binary repetition code C. For this C the relative density of purity to three is 3/256 among negative three-cycle primes. The explicit witness uses pair entries only.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** PARI/GP 2.15.4 and Python 3.12.3 internally checked all ten twists and direct commutation on 1024 graphs. Separate controls cover all graph and subspace choices through length four. Only the exact pair example needs the descent outputs.
+
+### COMB-CT-QUANTUM-HEIGHT
+
+[Prime cutoffs for the quantum distance bound](combinatorics/QUANTUM_CODES.md)
+
+**Exact scope:** For the same stabilizers on edgeless pools with log P=O(n²), the failure bound (2) holds simultaneously on cumulative and dyadic negative three-cycle samples for log z≥A n³ with A sufficiently large. Each fixed prime can have O(n) bits. Separately on Dedekind GRH, log₂ z≥2(1−R)n+6 log₂ n suffices, or 2hn+6 log₂ n for Oδ(1/√n) failure. Each nonconstant parity left by summation has a degree-384 governing field.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The two disjoint sums of cocycles and one corrected primitive suffice per parity. Uses the single-character estimates in (20) and separately (21) with its GRH hypothesis. No complete graph distribution at linear bit lengths or efficient search is claimed.
 
 ### COMB-INTERLACE-FIVE
 
