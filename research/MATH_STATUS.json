@@ -171592,6 +171592,65 @@
           ]
         },
         {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_sha_shape_codes.py",
+          "artifact_hash": "sha256:70ecc0ec5260c83d5b1ba2eeacd7adedb5169b0c3d2a184b2bfb0fd478a2c5ba",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_SHA_SHAPE_CODES.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_sha_shape_codes.py"
+          ],
+          "id": "ARITH-HECKE-SHA-SHAPE-CODES",
+          "title": "Fixed-support codes in two-primary Tate–Shafarevich groups at constant BSD valuation",
+          "scope": "For the curve [1,−1,1,−9,−8], fixed d,T,H and length m, use one varying transposition prime, 2H−1 common fixed primes and 2d fixed primes per coordinate from an old pool of size O_d(√m). Every word in the partitions of T into d parts from 1 to H occurs with positive upper prime density at rank zero, two-Selmer dimension 2d, two-primary order 2^(2T) and normalized valuation 2T. Group probabilities follow (2) to arbitrary accuracy along common cutoffs after preparation. Equal-mass alphabets have arbitrary size at d=3. For the two order-256 types at d=2, a uniform preliminary Frobenius message on any binary code has model success probability 4^(−m) on imposing valuation eight throughout.",
+          "proof_type": "written with finite examples",
+          "verification_note": "Internal proof and exact matrix enumeration through dimension six with 119 terminating paths through height seven and 256 preliminary tests. The two order-256 types have raw model ratio 20 to 1. The preliminary law has natural density, the higher approximation uses common cutoffs and tolerance-dependent preparation. No constraint on odd-primary Sha.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SHA_SHAPE_CODES.md",
+              "sha256": "a8a9e10355bb753279fe28d6078c8a7645ed83d3ea23c9d141c5a11a29a29270",
+              "locator": "Theorem 1, (1)–(3), equal probabilities and the uniform preliminary message at order 256"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Sufficient number of old vertices",
+              "sense": "upper",
+              "expression": "O_d(√m)",
+              "domain": "m fixed supports with two-Selmer dimension 2d in the one-prime group alphabet",
+              "units": "primes"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_SHA_SHAPE_CODES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SHA-UNIFORM-SELECTION",
+          "title": "Uniform relative word frequencies through all cutoffs after thinning one prime row",
+          "scope": "For any nonempty finite code of the fixed-order group types and any 0<η<1, a single preparation admits deterministic thinning with uniform limiting word frequencies at all cutoffs. Each retained word attains at least (1−η) times the minimum model word mass relative to the row along common cutoffs. This gives positive upper prime density. The thinning may precede the choice of subcode. Condition (8) characterizes the possibility of selecting a positive natural density for each word.",
+          "proof_type": "written",
+          "verification_note": "Internal written proof. The first-step Chebotarev error is used only on a fixed finite array before its size grows. No positive lower density or all-cutoff law for the unthinned higher events is proved.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SHA_SHAPE_CODES.md",
+              "sha256": "a8a9e10355bb753279fe28d6078c8a7645ed83d3ea23c9d141c5a11a29a29270",
+              "locator": "Theorem 2 and (4)–(8), bin estimate, balancing and positive natural density criterion"
+            }
+          ]
+        },
+        {
           "checker": "arithmetic/hecke-slice-profiles/replay/check_fixed_sha_row.py",
           "artifact_hash": "sha256:64ff40106a30397b45231d7b5cab16571f5945e7fd3b705bcb921ee4f3dd54c9",
           "independent_replay": false,
@@ -199550,6 +199609,12 @@
           "source": "arithmetic/BUZZARD_FIELD_DENSITY.md"
         },
         {
+          "node": "GAP-ARITH-HECKE-SHA-SHAPE-DENSITY",
+          "kind": "mathematical",
+          "question": "Can fixed supports for each finite code of two-primary group types at constant valuation admit a uniform selection of positive natural prime density? In particular, can both order-256 types occur with a positive common lower bound in every fixed proportional interval in one prepared row?",
+          "source": "arithmetic/HECKE_SHA_SHAPE_CODES.md"
+        },
+        {
           "node": "GAP-ARITH-HECKE-FOUR-181",
           "kind": "mathematical",
           "question": "With a=13, b=137 and p=181 fixed, prove infinitely many q in the row missing a,b and meeting p with c(abpq) equal to 16 modulo 32. More generally, is the relative natural density of stopping at r equal to 2^(-r) for every positive r?",
@@ -199870,6 +199935,7 @@
         "At 431, moving first pairings on bare prime rows have a quartic residue formula. The joint first-bit law and arbitrary graphs with valuation-two nonedges use (C). All nine rows through weight two against 13 and 3461 are certified without (C). Disjoint finite graphs need at most ceil(H/2) auxiliary factors per vertex for H≥1. For the original countable sequence the accepted Selmer converse gives ranks 0 and 1 on every subproduct of both signs. The exact leading terms use a separate conditional BSD input.",
         "For coded minors at 431 with a private cell of unit cofactor, a bit b gives two-Selmer dimension 2(1−b), regardless of the moving edges. For each fixed tuple, admissible common squarefree twists by three-cycle primes give independent geometric exponents on the zero bits and trivial two-primary groups on the ones, with simultaneous rank zero in relative density one.",
         "For a whole finite table at 431 one varying transposition prime realizes simultaneous two-primary groups at rank zero with positive upper density at fixed height H. The Nordstrom–Robinson table uses 104 old primes plus 2H−1 auxiliaries to prescribe 2,048 exponents. The full group at −77,797,239 is (ℤ/8ℤ)² under the elliptic quotient hypothesis. Its two-primary part needs no such hypothesis.",
+        "At 431 one moving prime realizes any finite code in two-primary groups with rank, two-Selmer dimension, order and normalized valuation fixed coordinatewise. At order 256 the two raw model masses are in ratio 20 to 1. Equal model masses occur at two-rank six. Deterministic thinning gives exact uniform relative frequencies at all cutoffs and positive upper prime density. Positive natural density after selection remains open.",
         "At odd semistable conductor with S3 two-torsion, the Rado test is exactly base two-Selmer vanishing, negative discriminant and odd Tamagawa numbers. The full Selmer construction has positive lower density by height. One layer detects μ=0 with bounded λ. The six models have μ=0 on all odd fundamental twists of both signs. The exact λ formula and central comparison here use coprime twists. Five models give the graph. Smith gives positive density within their twist families on base-dependent progressions. The central result by height is conditional.",
         "The integral cyclotomic main conjecture at 2 holds for the six specified models at 307, 431, 433, 503, 537 and 741 and every odd fundamental twist prime to the respective conductor. The algebraic layer bound alone gives Burungale–Tian (RF). For these six residual modules the strict dyadic kernel vanishes throughout the tower. Uniform determinant denominators use Theorem 4.8 only for admissible families.",
         "For full S3 image over a number field, finite averages prescribe any fixed sequence of higher alternating pairings when the exterior squares inject jointly. With even initial two-Selmer dimension this gives rank zero and arbitrary doubled finite two-primary groups on every nonempty finite product. Smith already gives unrestricted single-curve existence. The support bound and common multipliers here are internal arguments without a density claim.",
@@ -200614,6 +200680,7 @@
         "GAP-ARITH-BUZZARD-RAMIFICATION",
         "GAP-ARITH-BUZZARD-MAXIMUM-DEGREE",
         "GAP-ARITH-BUZZARD-AVERAGE-DEGREE-LAW",
+        "GAP-ARITH-HECKE-SHA-SHAPE-DENSITY",
         "GAP-ARITH-HECKE-FOUR-181",
         "GAP-ARITH-HECKE-FOUR-OPTIMAL-BITS",
         "GAP-ARITH-HECKE-FOUR-EIGHTH",
@@ -588902,6 +588969,27 @@
         ]
       },
       {
+        "id": "GAP-ARITH-HECKE-SHA-SHAPE-DENSITY",
+        "title": "Positive natural density for uniform words in fixed-order two-primary groups",
+        "scope": "Can fixed supports for each finite code of two-primary group types at constant valuation admit a uniform selection of positive natural prime density? In particular, can both order-256 types occur with a positive common lower bound in every fixed proportional interval in one prepared row?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "mathematical_obligation",
+        "gap_kind": "mathematical",
+        "endpoint_role": "stronger_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_SHA_SHAPE_CODES.md",
+            "sha256": "a8a9e10355bb753279fe28d6078c8a7645ed83d3ea23c9d141c5a11a29a29270",
+            "locator": "The remaining density question, positive natural density and (8)"
+          }
+        ],
+        "next_action": "Prove the supply bound (8) with one fixed choice of auxiliary primes for all large cutoffs and all words. The average over preparations in (5) permits different exceptional choices in different bins."
+      },
+      {
         "id": "GAP-ARITH-HECKE-FOUR-181",
         "title": "Individual second stopping event at the fixed triple 13,137,181",
         "scope": "With a=13, b=137 and p=181 fixed, prove infinitely many q in the row missing a,b and meeting p with c(abpq) equal to 16 modulo 32. More generally, is the relative natural density of stopping at r equal to 2^(-r) for every positive r?",
@@ -905929,6 +906017,43 @@
         "assessment": "Under the elliptic quotient identity, compare the full order with the two-primary order from the private cofactor and the valuation. Equality leaves no odd part."
       },
       {
+        "id": "RULE-ARITH-HECKE-SHA-SHAPE-CODES",
+        "premises": [
+          "ARITH-HECKE-SHA-TABLES",
+          "ARITH-HECKE-SHA-PROGRAMMING",
+          "ARITH-HECKE-SHA-CANCELLATION",
+          "ARITH-HECKE-RADO-SELMER",
+          "ARITH-HECKE-431-ORDINARY-TWO-PART"
+        ],
+        "conclusion": "ARITH-HECKE-SHA-SHAPE-CODES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_SHA_SHAPE_CODES.md",
+          "sha256": "a8a9e10355bb753279fe28d6078c8a7645ed83d3ea23c9d141c5a11a29a29270",
+          "locator": "Theorem 1, (1)–(3), equal probabilities and the uniform preliminary message at order 256"
+        },
+        "assessment": "Index the private pairs of the table by coordinate, fix the sum of exponents and count all histories with the required radical dimensions. The first-form Frobenius test equalizes preliminary words and their model probability of attaining the prescribed common length."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-SHA-UNIFORM-SELECTION",
+        "premises": [
+          "ARITH-HECKE-SHA-SHAPE-CODES",
+          "ARITH-HECKE-SHA-CANCELLATION",
+          "ARITH-HECKE-SHA-EDGE",
+          "EXT-CM-LO-EFFECTIVE-GENUS-CHARACTER-CHEBOTAREV"
+        ],
+        "conclusion": "ARITH-HECKE-SHA-UNIFORM-SELECTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_SHA_SHAPE_CODES.md",
+          "sha256": "a8a9e10355bb753279fe28d6078c8a7645ed83d3ea23c9d141c5a11a29a29270",
+          "locator": "Theorem 2 and (4)–(8), bin estimate, balancing and positive natural density criterion"
+        },
+        "assessment": "Apply fixed-field effective Chebotarev at the first step of the weighted induction in each bin. Select a single path by the weighted error up to dyadic endpoints. Capping the equal counts per bin controls incomplete bins while losing negligible weight. The greedy count proves the natural-density criterion."
+      },
+      {
         "id": "RULE-ARITH-UBC-PAIRING-ROW",
         "premises": [
           "ARITH-UBC-GRAPH-KERNEL",
@@ -987543,6 +987668,14 @@
               ],
               "locator": "Theorems 1.1, 1.3 and 1.4",
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/HECKE_SHA_SHAPE_CODES.md",
+              "locator": "Theorem 1.3, Theorem 9.2 and partial summation for a fixed finite Galois field in (5)",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-SHA-UNIFORM-SELECTION"
+              ]
             }
           ]
         },
@@ -1037359,6 +1037492,15 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-TWO-SHA-COMPARISON"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_SHA_SHAPE_CODES.md",
+              "locator": "Assumption 1.1(1) and Theorem 1.5 on integer twists in the remaining density question",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SHA-SHAPE-CODES",
+                "GAP-ARITH-HECKE-SHA-SHAPE-DENSITY"
               ]
             }
           ],
@@ -1467989,6 +1468131,72 @@
           "dependencies": [],
           "statements": [],
           "explanation": "Finite combinatorial checks for simultaneous two-primary tables. Run python3 arithmetic/hecke-slice-profiles/replay/check_sha_tables.py from research."
+        },
+        {
+          "path": "arithmetic/HECKE_SHA_SHAPE_CODES.md",
+          "sha256": "a8a9e10355bb753279fe28d6078c8a7645ed83d3ea23c9d141c5a11a29a29270",
+          "gaps": [
+            "GAP-ARITH-HECKE-SHA-SHAPE-DENSITY"
+          ],
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-SHA-SHAPE-CODES",
+            "ARITH-HECKE-SHA-UNIFORM-SELECTION"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-SHA-TABLES",
+            "ARITH-HECKE-SHA-PROGRAMMING",
+            "ARITH-HECKE-SHA-CANCELLATION",
+            "ARITH-HECKE-RADO-SELMER",
+            "ARITH-HECKE-431-ORDINARY-TWO-PART",
+            "ARITH-HECKE-SHA-EDGE",
+            "EXT-CM-LO-EFFECTIVE-GENUS-CHARACTER-CHEBOTAREV"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem 1 (Codes at constant valuation).",
+              "kind": "theorem",
+              "line": 39,
+              "title": "Theorem 1 (Codes at constant valuation).",
+              "nodes": [
+                "ARITH-HECKE-SHA-SHAPE-CODES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 2 (Uniform words at all cutoffs after thinning).",
+              "kind": "theorem",
+              "line": 241,
+              "title": "Theorem 2 (Uniform words at all cutoffs after thinning).",
+              "nodes": [
+                "ARITH-HECKE-SHA-UNIFORM-SELECTION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question (Positive natural density).",
+              "kind": "open question",
+              "line": 374,
+              "title": "Open question (Positive natural density).",
+              "nodes": [
+                "GAP-ARITH-HECKE-SHA-SHAPE-DENSITY"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Fixed-order group alphabets on fixed coordinate supports, alternating history masses, uniform selection and an interval criterion for natural density."
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_sha_shape_codes.py",
+          "sha256": "70ecc0ec5260c83d5b1ba2eeacd7adedb5169b0c3d2a184b2bfb0fd478a2c5ba",
+          "gaps": [],
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-SHA-SHAPE-CODES"
+          ],
+          "dependencies": [],
+          "statements": [],
+          "explanation": "Exact finite checks of group masses and first-form word tests by enumeration over the binary field. No prime estimates."
         },
         {
           "path": "combinatorics/FIVE_FACTOR_CODES.md",

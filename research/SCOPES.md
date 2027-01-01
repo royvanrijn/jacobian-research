@@ -72064,7 +72064,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 479 open; 108 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 480 open; 108 proved / discharged.
 
 **Authored scope assessment:** The primitive elliptic period detects the genus-nine product modulo the rank-one normal class. For every g ≥ 2 the periods give full rank modulo tautological classes. Cohomological modularity gives the elliptic Noether–Lefschetz dimension. The level-one Satake bound gives a basis of W_{2g−2}H^{2g−2}(A_g,Q) and shows restriction from intersection cohomology is an isomorphism in that degree. Independent mathematical review remains open.
 
@@ -72475,6 +72475,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** For coded minors at 431 with a private cell of unit cofactor, a bit b gives two-Selmer dimension 2(1−b), regardless of the moving edges. For each fixed tuple, admissible common squarefree twists by three-cycle primes give independent geometric exponents on the zero bits and trivial two-primary groups on the ones, with simultaneous rank zero in relative density one.
 
 **Authored scope assessment:** For a whole finite table at 431 one varying transposition prime realizes simultaneous two-primary groups at rank zero with positive upper density at fixed height H. The Nordstrom–Robinson table uses 104 old primes plus 2H−1 auxiliaries to prescribe 2,048 exponents. The full group at −77,797,239 is (ℤ/8ℤ)² under the elliptic quotient hypothesis. Its two-primary part needs no such hypothesis.
+
+**Authored scope assessment:** At 431 one moving prime realizes any finite code in two-primary groups with rank, two-Selmer dimension, order and normalized valuation fixed coordinatewise. At order 256 the two raw model masses are in ratio 20 to 1. Equal model masses occur at two-rank six. Deterministic thinning gives exact uniform relative frequencies at all cutoffs and positive upper prime density. Positive natural density after selection remains open.
 
 **Authored scope assessment:** At odd semistable conductor with S3 two-torsion, the Rado test is exactly base two-Selmer vanishing, negative discriminant and odd Tamagawa numbers. The full Selmer construction has positive lower density by height. One layer detects μ=0 with bounded λ. The six models have μ=0 on all odd fundamental twists of both signs. The exact λ formula and central comparison here use coprime twists. Five models give the graph. Smith gives positive density within their twist families on base-dependent progressions. The central result by height is conditional.
 
@@ -117746,6 +117748,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** The coefficient and the two-primary conclusion suffice to exhaust the order supplied by the additional quotient identity. The assertion on the full group remains conditional.
 
+### ARITH-HECKE-SHA-SHAPE-CODES
+
+[Fixed-support codes in two-primary Tate–Shafarevich groups at constant BSD valuation](arithmetic/HECKE_SHA_SHAPE_CODES.md)
+
+**Exact scope:** For the curve [1,−1,1,−9,−8], fixed d,T,H and length m, use one varying transposition prime, 2H−1 common fixed primes and 2d fixed primes per coordinate from an old pool of size O_d(√m). Every word in the partitions of T into d parts from 1 to H occurs with positive upper prime density at rank zero, two-Selmer dimension 2d, two-primary order 2^(2T) and normalized valuation 2T. Group probabilities follow (2) to arbitrary accuracy along common cutoffs after preparation. Equal-mass alphabets have arbitrary size at d=3. For the two order-256 types at d=2, a uniform preliminary Frobenius message on any binary code has model success probability 4^(−m) on imposing valuation eight throughout.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof and exact matrix enumeration through dimension six with 119 terminating paths through height seven and 256 preliminary tests. The two order-256 types have raw model ratio 20 to 1. The preliminary law has natural density, the higher approximation uses common cutoffs and tolerance-dependent preparation. No constraint on odd-primary Sha.
+
+### ARITH-HECKE-SHA-UNIFORM-SELECTION
+
+[Uniform relative word frequencies through all cutoffs after thinning one prime row](arithmetic/HECKE_SHA_SHAPE_CODES.md)
+
+**Exact scope:** For any nonempty finite code of the fixed-order group types and any 0<η<1, a single preparation admits deterministic thinning with uniform limiting word frequencies at all cutoffs. Each retained word attains at least (1−η) times the minimum model word mass relative to the row along common cutoffs. This gives positive upper prime density. The thinning may precede the choice of subcode. Condition (8) characterizes the possibility of selecting a positive natural density for each word.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. The first-step Chebotarev error is used only on a fixed finite array before its size grows. No positive lower density or all-cutoff law for the unthinned higher events is proved.
+
 ### ARITH-HECKE-FOUR-COMPARISON
 
 [A two-entry test for comparing second pairings at four factors](arithmetic/HECKE_FIXED_FOUR.md)
@@ -133858,6 +133888,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-BUZZARD-RAMIFICATION** (mathematical; open): Decide whether ramification indices in level-one coefficient fields at two are unbounded. QF4 realizes index two at arbitrarily large residue degree.
 - **GAP-ARITH-BUZZARD-MAXIMUM-DEGREE** (mathematical; open): Determine the optimal growth of the running maximum of the full local degree over level-one forms up to weight X. QF5 gives an exact staircase only for the degree of the normalized a₂ residue.
 - **GAP-ARITH-BUZZARD-AVERAGE-DEGREE-LAW** (mathematical; open): Determine convergence of the distribution of full local degrees over level-one forms after weight averaging or along dyadically convergent weight sequences at fixed e. QF6 gives tightness and solves these problems for the normalized a₂ residue degree.
+- **GAP-ARITH-HECKE-SHA-SHAPE-DENSITY** (mathematical; open): Can fixed supports for each finite code of two-primary group types at constant valuation admit a uniform selection of positive natural prime density? In particular, can both order-256 types occur with a positive common lower bound in every fixed proportional interval in one prepared row?
 - **GAP-ARITH-HECKE-FOUR-181** (mathematical; open): With a=13, b=137 and p=181 fixed, prove infinitely many q in the row missing a,b and meeting p with c(abpq) equal to 16 modulo 32. More generally, is the relative natural density of stopping at r equal to 2^(-r) for every positive r?
 - **GAP-ARITH-HECKE-FOUR-OPTIMAL-BITS** (mathematical; open): Determine the optimal leading coefficients limsup b₂(m)/m and limsup b₃(m)/m for increasing vertex primes at −91. Does each equal one? The coefficient 4 for continuing quarter-sized choices under (4) alone need not be optimal for arithmetic embeddings.
 - **GAP-ARITH-HECKE-FOUR-EIGHTH** (mathematical; open): Prove unconditionally that the relative frequency of Sha[2∞]=(Z/8)² tends to 1/8 for D=−abpq in the quarter-law family with p,q in one dyadic box. Treat the fixed nonedge 13,137 and determine the law also when both original marks vary.
@@ -134266,6 +134297,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-BUZZARD-RAMIFICATION — mathematical; open.** [Decide whether ramification indices in level-one coefficient fields at two are unbounded. QF4 realizes index two at arbitrarily large residue degree.](arithmetic/BUZZARD_FIELD_DENSITY.md)
 - **GAP-ARITH-BUZZARD-MAXIMUM-DEGREE — mathematical; open.** [Determine the optimal growth of the running maximum of the full local degree over level-one forms up to weight X. QF5 gives an exact staircase only for the degree of the normalized a₂ residue.](arithmetic/BUZZARD_FIELD_DENSITY.md)
 - **GAP-ARITH-BUZZARD-AVERAGE-DEGREE-LAW — mathematical; open.** [Determine convergence of the distribution of full local degrees over level-one forms after weight averaging or along dyadically convergent weight sequences at fixed e. QF6 gives tightness and solves these problems for the normalized a₂ residue degree.](arithmetic/BUZZARD_FIELD_DENSITY.md)
+- **GAP-ARITH-HECKE-SHA-SHAPE-DENSITY — mathematical; open.** [Can fixed supports for each finite code of two-primary group types at constant valuation admit a uniform selection of positive natural prime density? In particular, can both order-256 types occur with a positive common lower bound in every fixed proportional interval in one prepared row?](arithmetic/HECKE_SHA_SHAPE_CODES.md)
 - **GAP-ARITH-HECKE-FOUR-181 — mathematical; open.** [With a=13, b=137 and p=181 fixed, prove infinitely many q in the row missing a,b and meeting p with c(abpq) equal to 16 modulo 32. More generally, is the relative natural density of stopping at r equal to 2^(-r) for every positive r?](arithmetic/HECKE_FIXED_FOUR.md)
 - **GAP-ARITH-HECKE-FOUR-OPTIMAL-BITS — mathematical; open.** [Determine the optimal leading coefficients limsup b₂(m)/m and limsup b₃(m)/m for increasing vertex primes at −91. Does each equal one? The coefficient 4 for continuing quarter-sized choices under (4) alone need not be optimal for arithmetic embeddings.](arithmetic/HECKE_FOUR_UNIVERSALITY.md)
 - **GAP-ARITH-HECKE-FOUR-EIGHTH — mathematical; open.** [Prove unconditionally that the relative frequency of Sha\[2∞\]=(Z/8)² tends to 1/8 for D=−abpq in the quarter-law family with p,q in one dyadic box. Treat the fixed nonedge 13,137 and determine the law also when both original marks vary.](arithmetic/HECKE_FOUR_THIRD.md)
