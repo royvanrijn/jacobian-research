@@ -134592,7 +134592,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
-**Computed obligation progress:** 3 falsified; 23 open.
+**Computed obligation progress:** 4 falsified; 22 open.
 
 Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.
 
@@ -134712,7 +134712,7 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 
 On every negative three-cycle prime at 431, eight translations per four-space attain limiting relative distance 105/256 at rate 1/128. Every fixed order s≥2 attains Δₛ at rate 2⁻²¹ with a square-root pool. The infinite product is the supremum. Attainment is proved with any diverging multiplier on √n, and remains open with a bounded multiplier.
 
-For zero-offset pools at 431 the good even subproducts have the full labelled interlace law. More than three quarters implies all. The typical fraction has a Gaussian limit after rescaling. At full qualification the multiquadratic group has binary length m·2^(m−1) for m≥2. The invariant-factor formula uses proper-subfield data, with a uniform list through four primes.
+For zero-offset pools at 431 the good even subproducts have the full labelled interlace law. More than three quarters implies all. The typical fraction has a Gaussian limit after rescaling. At full qualification the multiquadratic group has binary length m·2^(m−1) for m≥2. The invariant factors are uniform through four primes. Five primes give exactly eleven types, determined by (23)–(25) from compatible rational cochains. Formula (19) still applies beyond five.
 
 For a preselected zero-offset pool at 431, clique counts on at most 2k vertices give two possible maximal qualifying sizes near k=2log₂ M−2log₂log₂ M+O(1) in the stated ranges. Almost every eligible q gives rank zero with exact two-primary order in degree 2^(√((log₂ X)/2)+O(1)) on Dedekind GRH with O(M²)-bit primes. Unconditional constructions give shorter prefixes or degree 2^(√(log₂ X)+O(1)) on specially chosen blocks with much larger allowed heights. Prior choice by itself is insufficient.
 
@@ -137732,6 +137732,20 @@ For single higher bits with one moving prime and O(√n) fixed primes, random re
 
 **Verification limits:** Sage 10.9 and g++ 13.3.0 replayed the offset certificate and the six new entries. Python 3.12.3 exhausted 33,867 graphs. The field group follows by proof, without an independent octic descent.
 
+### COMB-INTERLACE-FIVE
+
+[Eleven two-primary groups for the complete pairing graph in degree sixteen](combinatorics/ARITHMETIC_INTERLACE.md)
+
+**Exact scope:** At m=5 with all even twists good, the halved second differences R of the compatible integral lifts and S of their supportwise inverses give all multiplicities by (24). The binary rank of H is rank R. All 32,768 pairs satisfying (25) occur. The eleven group types of order 2^80 can occur for one negative three-cycle twist over different fields sharing four vertices.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Arithmetic existence by Chebotarev. Internal CPython 3.12.3 checks enumerate the pairs and compute Smith forms modulo 32 on one integral lift per pair. No numerical field descent. Review the error cups in (31), compatibility (33) and simultaneous Frobenius prescriptions.
+
 ### COMB-INTERLACE-CLIQUE-WINDOW
 
 [Two consecutive sizes for the largest fully qualifying subpool](combinatorics/QUANTITATIVE_RANK_STABILITY.md)
@@ -139654,7 +139668,7 @@ For single higher bits with one moving prime and O(√n) fixed primes, random re
 - **GAP-COMB-UBC-PFAFFIAN-NR-DENSITY** (mathematical; open): What is the maximum selection density for uniform Nordstrom–Robinson over all six-factor third-layer supports in the independent pivot model? The labelled unit-hub layout has optimum 2^(-23).
 - **GAP-COMB-CT-FIXED-COUNTING-HEIGHT** (mathematical; open): For k=binom(t,2), can one fixed ordered list of t vertices with O(k) bits per prime realize every actual first pairing matrix among the first O(2^k) eligible primes, with quantitative pointwise balance? The exact matching at the counting bound chooses vertices as a function of the sampled prime.
 - **GAP-COMB-THETA-UNSELECTED-LIMIT** (mathematical; open): Can d/n tend to ∏_{j≥1}(1−2^(1−2j)) at positive lower rate with O(√n) fixed primes, one coefficient per coordinate and the exact uniform limiting law on the whole negative three-cycle family?
-- **GAP-COMB-INTERLACE-UNIVERSAL-DIVISORS** (mathematical; open): In the all-good case for m≥5, are the two-primary invariant factors over the even-product field determined by m alone? Formula (19) uses additional readings over proper subfields.
+- **GAP-COMB-INTERLACE-UNIVERSAL-DIVISORS** (mathematical; falsified): For every m≥5 at full qualification the invariant factors of the two-primary group over the even-product field depend only on m.
 - **GAP-COMB-UBC-PFAFFIAN-SELECTION** (mathematical; open): In the one-moving-prime model with m=O(√n), positive lower rate and bounded orders ≤s, is c≥j√(2k)−o(√k) necessary at limiting distance strictly above Eₛ,ⱼ up to Uⱼ of S9, for arbitrary supports and selection? In particular resolve the bands immediately above 105/256 and 3885/8192 for third bits without the affine input hypothesis.
 
 Tracked obligations from the catalogue:
@@ -139680,7 +139694,6 @@ Tracked obligations from the catalogue:
 - **GAP-COMB-UBC-PFAFFIAN-NR-DENSITY — mathematical; open.** [What is the maximum selection density for uniform Nordstrom–Robinson over all six-factor third-layer supports in the independent pivot model? The labelled unit-hub layout has optimum 2^(-23).](combinatorics/ONE_PRIME_PFAFFIANS.md)
 - **GAP-COMB-CT-FIXED-COUNTING-HEIGHT — mathematical; open.** [For k=binom(t,2), can one fixed ordered list of t vertices with O(k) bits per prime realize every actual first pairing matrix among the first O(2^k) eligible primes, with quantitative pointwise balance? The exact matching at the counting bound chooses vertices as a function of the sampled prime.](combinatorics/COMPLETE_PAIRING_HEIGHTS.md)
 - **GAP-COMB-THETA-UNSELECTED-LIMIT — mathematical; open.** [Can d/n tend to ∏_{j≥1}(1−2^(1−2j)) at positive lower rate with O(√n) fixed primes, one coefficient per coordinate and the exact uniform limiting law on the whole negative three-cycle family?](combinatorics/THETA_BALANCED_PFAFFIANS.md)
-- **GAP-COMB-INTERLACE-UNIVERSAL-DIVISORS — mathematical; open.** [In the all-good case for m≥5, are the two-primary invariant factors over the even-product field determined by m alone? Formula (19) uses additional readings over proper subfields.](combinatorics/ARITHMETIC_INTERLACE.md)
 - **GAP-COMB-UBC-PFAFFIAN-SELECTION — mathematical; open.** [In the one-moving-prime model with m=O(√n), positive lower rate and bounded orders ≤s, is c≥j√(2k)−o(√k) necessary at limiting distance strictly above Eₛ,ⱼ up to Uⱼ of S9, for arbitrary supports and selection? In particular resolve the bands immediately above 105/256 and 3885/8192 for third bits without the affine input hypothesis.](combinatorics/THETA_SELECTION.md)
 
 ## Formal verification

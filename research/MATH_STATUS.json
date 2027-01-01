@@ -174756,7 +174756,7 @@
             },
             {
               "path": "combinatorics/ARITHMETIC_INTERLACE.md",
-              "sha256": "267399b89ea9d5e8bd00048f7faf9954d357f70bb08610cc4c2d5f47cf0745a0",
+              "sha256": "187e65a700acb1c9e43377d55f39d86445676d7c9b573a1477f3b1663e30b1a1",
               "locator": "Theorems 1 and 5, (1) and (14)–(15), field argument extended in (11)"
             },
             {
@@ -209075,7 +209075,7 @@
           "sources": [
             {
               "path": "combinatorics/ARITHMETIC_INTERLACE.md",
-              "sha256": "267399b89ea9d5e8bd00048f7faf9954d357f70bb08610cc4c2d5f47cf0745a0",
+              "sha256": "187e65a700acb1c9e43377d55f39d86445676d7c9b573a1477f3b1663e30b1a1",
               "locator": "Theorem 1, (1)–(3), including the matching recursion"
             }
           ]
@@ -209099,7 +209099,7 @@
           "sources": [
             {
               "path": "combinatorics/ARITHMETIC_INTERLACE.md",
-              "sha256": "267399b89ea9d5e8bd00048f7faf9954d357f70bb08610cc4c2d5f47cf0745a0",
+              "sha256": "187e65a700acb1c9e43377d55f39d86445676d7c9b573a1477f3b1663e30b1a1",
               "locator": "Theorem 2, (4)–(5) and the labelled count"
             }
           ],
@@ -209132,7 +209132,7 @@
           "sources": [
             {
               "path": "combinatorics/ARITHMETIC_INTERLACE.md",
-              "sha256": "267399b89ea9d5e8bd00048f7faf9954d357f70bb08610cc4c2d5f47cf0745a0",
+              "sha256": "187e65a700acb1c9e43377d55f39d86445676d7c9b573a1477f3b1663e30b1a1",
               "locator": "Theorem 3, (6)–(12), overlap conditioning, plane expansion and truncated moments"
             }
           ]
@@ -209156,7 +209156,7 @@
           "sources": [
             {
               "path": "combinatorics/ARITHMETIC_INTERLACE.md",
-              "sha256": "267399b89ea9d5e8bd00048f7faf9954d357f70bb08610cc4c2d5f47cf0745a0",
+              "sha256": "187e65a700acb1c9e43377d55f39d86445676d7c9b573a1477f3b1663e30b1a1",
               "locator": "Theorem 4, (13), the signed discrepancy bound and the induction on fixed-prime heights"
             }
           ]
@@ -209180,7 +209180,7 @@
           "sources": [
             {
               "path": "combinatorics/ARITHMETIC_INTERLACE.md",
-              "sha256": "267399b89ea9d5e8bd00048f7faf9954d357f70bb08610cc4c2d5f47cf0745a0",
+              "sha256": "187e65a700acb1c9e43377d55f39d86445676d7c9b573a1477f3b1663e30b1a1",
               "locator": "Theorem 5, (14)–(15), local contributions and signed traces"
             }
           ],
@@ -209213,7 +209213,7 @@
           "sources": [
             {
               "path": "combinatorics/ARITHMETIC_INTERLACE.md",
-              "sha256": "267399b89ea9d5e8bd00048f7faf9954d357f70bb08610cc4c2d5f47cf0745a0",
+              "sha256": "187e65a700acb1c9e43377d55f39d86445676d7c9b573a1477f3b1663e30b1a1",
               "locator": "Theorem 6, (16)–(22), the signed lattice and Fourier inversion"
             }
           ],
@@ -209248,8 +209248,60 @@
           "sources": [
             {
               "path": "combinatorics/ARITHMETIC_INTERLACE.md",
-              "sha256": "267399b89ea9d5e8bd00048f7faf9954d357f70bb08610cc4c2d5f47cf0745a0",
+              "sha256": "187e65a700acb1c9e43377d55f39d86445676d7c9b573a1477f3b1663e30b1a1",
               "locator": "A numerical field and finite controls, six coefficients and application of (16)"
+            }
+          ]
+        },
+        {
+          "id": "COMB-INTERLACE-FIVE",
+          "title": "Eleven two-primary groups for the complete pairing graph in degree sixteen",
+          "state": "proved",
+          "scope": "At m=5 with all even twists good, the halved second differences R of the compatible integral lifts and S of their supportwise inverses give all multiplicities by (24). The binary rank of H is rank R. All 32,768 pairs satisfying (25) occur. The eleven group types of order 2^80 can occur for one negative three-cycle twist over different fields sharing four vertices.",
+          "canonical_source": "combinatorics/ARITHMETIC_INTERLACE.md",
+          "checker": "combinatorics/replay/check_interlace_five.py",
+          "artifact_hash": "sha256:e6f008ac324018fd77c4a8d4ccec2e4f4fc5c6a5fce3af5441100c7cff64dc21",
+          "evidence": [
+            "combinatorics/replay/check_interlace_five.py",
+            "combinatorics/replay/check_arithmetic_interlace.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Arithmetic existence by Chebotarev. Internal CPython 3.12.3 checks enumerate the pairs and compute Smith forms modulo 32 on one integral lift per pair. No numerical field descent. Review the error cups in (31), compatibility (33) and simultaneous Frobenius prescriptions.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "combinatorics/ARITHMETIC_INTERLACE.md",
+              "sha256": "187e65a700acb1c9e43377d55f39d86445676d7c9b573a1477f3b1663e30b1a1",
+              "locator": "Theorem 7, (23)–(36), two quadratic trace constructions, the local errors, and the two prime selections"
+            },
+            {
+              "path": "arithmetic/HECKE_EVEN_SECOND.md",
+              "sha256": "d9709d59f080a5a238f9e3ea4d7f22086dc21ecb97b0e91f815f664d637f8f33",
+              "locator": "Compatible lifts with local errors and (3), before radical restriction"
+            },
+            {
+              "path": "arithmetic/HECKE_EVEN_DEGREE.md",
+              "sha256": "a8d57c74607b6ab61d3faca518f0915f8fc5e3d175396c60506146d9d818c890",
+              "locator": "Local conditions and the first cut, and The last prime as input, (9)–(10)"
+            },
+            {
+              "path": "arithmetic/HECKE_SHA_PROGRAMMING.md",
+              "sha256": "845196116ed6ba17b8e7322ef4e35f54fb7743ae5cf14ffadf5e252720a05629",
+              "locator": "The local comparison, (5)–(6) for common locally trivial inputs at the new primes"
+            },
+            {
+              "path": "combinatorics/replay/check_interlace_five.py",
+              "sha256": "e6f008ac324018fd77c4a8d4ccec2e4f4fc5c6a5fce3af5441100c7cff64dc21",
+              "locator": "main, relation and smith, one deterministic lift per allowed pair"
+            },
+            {
+              "path": "combinatorics/replay/check_arithmetic_interlace.py",
+              "sha256": "84371c7a20eb51ba56a84092735b3793f18b9ff8d9ebc1a632a1370eb5c5090e",
+              "locator": "rank, binary row elimination"
             }
           ]
         },
@@ -213420,12 +213472,6 @@
           "source": "combinatorics/THETA_BALANCED_PFAFFIANS.md"
         },
         {
-          "node": "GAP-COMB-INTERLACE-UNIVERSAL-DIVISORS",
-          "kind": "mathematical",
-          "question": "In the all-good case for m≥5, are the two-primary invariant factors over the even-product field determined by m alone? Formula (19) uses additional readings over proper subfields.",
-          "source": "combinatorics/ARITHMETIC_INTERLACE.md"
-        },
-        {
           "node": "GAP-COMB-UBC-PFAFFIAN-SELECTION",
           "kind": "mathematical",
           "question": "In the one-moving-prime model with m=O(√n), positive lower rate and bounded orders ≤s, is c≥j√(2k)−o(√k) necessary at limiting distance strictly above Eₛ,ⱼ up to Uⱼ of S9, for arbitrary supports and selection? In particular resolve the bands immediately above 105/256 and 3885/8192 for third bits without the affine input hypothesis.",
@@ -213520,7 +213566,7 @@
         "The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers require at least twelve vertices of degree seven through eleven with at least two high neighbours. Higher leaves are absorbed in the path sum. Among components consisting entirely of sevens, only a seven with three or four high neighbours incident with both triangular and nontriangular high edges can contribute positive charge in the combined bound. If there are no larger degrees, at least twenty-four such sevens are needed. The general charge sum remains open.",
         "Shortening a six-variable bent family gives a general position liminf exponent above 0.21367980292. The length-47 construction gives 0.20901816672 separately. The new unweighted cutoff is impossible at length 14 and size 128. At length 16 and size 256 the cutoff of 7928 remains open. Quadratic encoders attain limsup rate at least 47/225.",
         "On every negative three-cycle prime at 431, eight translations per four-space attain limiting relative distance 105/256 at rate 1/128. Every fixed order s≥2 attains Δₛ at rate 2⁻²¹ with a square-root pool. The infinite product is the supremum. Attainment is proved with any diverging multiplier on √n, and remains open with a bounded multiplier.",
-        "For zero-offset pools at 431 the good even subproducts have the full labelled interlace law. More than three quarters implies all. The typical fraction has a Gaussian limit after rescaling. At full qualification the multiquadratic group has binary length m·2^(m−1) for m≥2. The invariant-factor formula uses proper-subfield data, with a uniform list through four primes.",
+        "For zero-offset pools at 431 the good even subproducts have the full labelled interlace law. More than three quarters implies all. The typical fraction has a Gaussian limit after rescaling. At full qualification the multiquadratic group has binary length m·2^(m−1) for m≥2. The invariant factors are uniform through four primes. Five primes give exactly eleven types, determined by (23)–(25) from compatible rational cochains. Formula (19) still applies beyond five.",
         "For a preselected zero-offset pool at 431, clique counts on at most 2k vertices give two possible maximal qualifying sizes near k=2log₂ M−2log₂log₂ M+O(1) in the stated ranges. Almost every eligible q gives rank zero with exact two-primary order in degree 2^(√((log₂ X)/2)+O(1)) on Dedekind GRH with O(M²)-bit primes. Unconditional constructions give shorter prefixes or degree 2^(√(log₂ X)+O(1)) on specially chosen blocks with much larger allowed heights. Prior choice by itself is insufficient.",
         "For single higher bits with one moving prime and O(√n) fixed primes, random restrictions cost j√(2k) to leading order between successive rank probabilities at the rates of S6. Third bits cost one unit above 105/256 and two above 3885/8192 through the next threshold under S10. A common pair realizes planes, so general third bits reach 63/128 at two units. S9 gives unconditional sharp intervals. The intervening bands remain open for arbitrary selectors."
       ]
@@ -596001,7 +596047,7 @@
         "sources": [
           {
             "path": "combinatorics/ARITHMETIC_INTERLACE.md",
-            "sha256": "267399b89ea9d5e8bd00048f7faf9954d357f70bb08610cc4c2d5f47cf0745a0",
+            "sha256": "187e65a700acb1c9e43377d55f39d86445676d7c9b573a1477f3b1663e30b1a1",
             "locator": "Theorem 2, cited input and application of the diagonal completion and equality tests"
           }
         ],
@@ -596010,22 +596056,23 @@
       {
         "id": "GAP-COMB-INTERLACE-UNIVERSAL-DIVISORS",
         "title": "Uniformity of the integral group beyond four primes",
-        "scope": "In the all-good case for m≥5, are the two-primary invariant factors over the even-product field determined by m alone? Formula (19) uses additional readings over proper subfields.",
+        "scope": "For every m≥5 at full qualification the invariant factors of the two-primary group over the even-product field depend only on m.",
         "topic": "combinatorics",
         "kind": "gap",
-        "status": "open",
+        "status": "falsified",
         "origin": "internal",
         "dependency_coverage": "partial",
         "sources": [
           {
             "path": "combinatorics/ARITHMETIC_INTERLACE.md",
-            "sha256": "267399b89ea9d5e8bd00048f7faf9954d357f70bb08610cc4c2d5f47cf0745a0",
-            "locator": "Theorem 6, (18)–(22) and the scope after (16)"
+            "sha256": "187e65a700acb1c9e43377d55f39d86445676d7c9b573a1477f3b1663e30b1a1",
+            "locator": "Theorem 7, (23)–(36), two quadratic trace constructions, the local errors, and the two prime selections"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "stronger_theorem",
-        "next_action": "At five primes compare the binary ranks of the relation (21) as the local lifts in (18) vary through arithmetic examples. Formal variation of a matrix alone would not prove realizability."
+        "evidence_type": "mathematical_obligation",
+        "assessment": "Refuted by COMB-INTERLACE-FIVE. Already for one curve in degree sixteen the complete rational graph allows binary dimensions 40, 38 and 36. No classification at m≥6 is asserted."
       }
     ],
     "implications": [
@@ -914953,7 +915000,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/ARITHMETIC_INTERLACE.md",
-          "sha256": "267399b89ea9d5e8bd00048f7faf9954d357f70bb08610cc4c2d5f47cf0745a0",
+          "sha256": "187e65a700acb1c9e43377d55f39d86445676d7c9b573a1477f3b1663e30b1a1",
           "locator": "Theorem 1, (1)–(3), including the matching recursion"
         }
       },
@@ -914968,7 +915015,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/ARITHMETIC_INTERLACE.md",
-          "sha256": "267399b89ea9d5e8bd00048f7faf9954d357f70bb08610cc4c2d5f47cf0745a0",
+          "sha256": "187e65a700acb1c9e43377d55f39d86445676d7c9b573a1477f3b1663e30b1a1",
           "locator": "Theorem 2, (4)–(5) and the labelled count"
         }
       },
@@ -914982,7 +915029,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/ARITHMETIC_INTERLACE.md",
-          "sha256": "267399b89ea9d5e8bd00048f7faf9954d357f70bb08610cc4c2d5f47cf0745a0",
+          "sha256": "187e65a700acb1c9e43377d55f39d86445676d7c9b573a1477f3b1663e30b1a1",
           "locator": "Theorem 3, (6)–(12), overlap conditioning, plane expansion and truncated moments"
         }
       },
@@ -915003,7 +915050,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/ARITHMETIC_INTERLACE.md",
-          "sha256": "267399b89ea9d5e8bd00048f7faf9954d357f70bb08610cc4c2d5f47cf0745a0",
+          "sha256": "187e65a700acb1c9e43377d55f39d86445676d7c9b573a1477f3b1663e30b1a1",
           "locator": "Theorem 4, (13), the signed discrepancy bound and the induction on fixed-prime heights"
         }
       },
@@ -915021,7 +915068,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/ARITHMETIC_INTERLACE.md",
-          "sha256": "267399b89ea9d5e8bd00048f7faf9954d357f70bb08610cc4c2d5f47cf0745a0",
+          "sha256": "187e65a700acb1c9e43377d55f39d86445676d7c9b573a1477f3b1663e30b1a1",
           "locator": "Theorem 5, (14)–(15), local contributions and signed traces"
         }
       },
@@ -915037,7 +915084,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/ARITHMETIC_INTERLACE.md",
-          "sha256": "267399b89ea9d5e8bd00048f7faf9954d357f70bb08610cc4c2d5f47cf0745a0",
+          "sha256": "187e65a700acb1c9e43377d55f39d86445676d7c9b573a1477f3b1663e30b1a1",
           "locator": "Theorem 6, (16)–(22), the signed lattice and Fourier inversion"
         }
       },
@@ -915053,9 +915100,33 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/ARITHMETIC_INTERLACE.md",
-          "sha256": "267399b89ea9d5e8bd00048f7faf9954d357f70bb08610cc4c2d5f47cf0745a0",
+          "sha256": "187e65a700acb1c9e43377d55f39d86445676d7c9b573a1477f3b1663e30b1a1",
           "locator": "A numerical field and finite controls, six coefficients and application of (16)"
         }
+      },
+      {
+        "id": "RULE-COMB-INTERLACE-FIVE",
+        "premises": [
+          "COMB-INTERLACE-DIVISORS",
+          "COMB-CT-SIGNED-THREE-CYCLES",
+          "COMB-UBC-PFAFFIAN-OFFSETS",
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "EXT-HECKE-EVEN-LOCAL-LIFTS",
+          "EXT-HECKE-CT-SUM-INTERSECTION",
+          "EXT-HECKE-KUMMER-INDUCED-LIFT",
+          "EXT-HECKE-SHA-TWIST-LINES",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "COMB-INTERLACE-FIVE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/ARITHMETIC_INTERLACE.md",
+          "sha256": "187e65a700acb1c9e43377d55f39d86445676d7c9b573a1477f3b1663e30b1a1",
+          "locator": "Theorem 7, (23)–(36), two quadratic trace constructions, the local errors, and the two prime selections"
+        },
+        "assessment": "Uses the pointwise cochains of HECKE_EVEN_SECOND before restriction and the first cut of HECKE_EVEN_DEGREE with consistent first entries. The local comparison and the fixed-prime arguments are applied directly. No growing-base distribution theorem is needed."
       },
       {
         "id": "RULE-COMB-INTERLACE-CLIQUE-WINDOW",
@@ -1043434,11 +1043505,12 @@
             },
             {
               "path": "combinatorics/ARITHMETIC_INTERLACE.md",
-              "locator": "Theorems 1 and 5, lifting and local tuples, Theorem 1.3, Example 1.4 and (3.7)",
+              "locator": "Theorems 1 and 5, lifting and local tuples, Theorem 1.3, Example 1.4 and (3.7), and Theorem 7, (30)–(31) and the input-prime calculation, Definitions 3.2 and 3.8, (3.5)–(3.7) and Lemma 3.9",
               "role": "mathematical_input",
               "nodes": [
                 "COMB-INTERLACE-TWISTS",
-                "COMB-INTERLACE-FIELD"
+                "COMB-INTERLACE-FIELD",
+                "COMB-INTERLACE-FIVE"
               ]
             },
             {
@@ -1047616,11 +1047688,12 @@
             },
             {
               "path": "combinatorics/ARITHMETIC_INTERLACE.md",
-              "locator": "Theorems 5 and 6, signed restriction and trace adjunction, Corollary 4.9",
+              "locator": "Theorems 5 and 6, signed restriction and trace adjunction, Corollary 4.9, and Theorem 7, (28)–(30) and the second quadratic extension, Example 4.6, Corollary 4.9, (8.4) and Theorem 8.4",
               "role": "mathematical_input",
               "nodes": [
                 "COMB-INTERLACE-FIELD",
-                "COMB-INTERLACE-DIVISORS"
+                "COMB-INTERLACE-DIVISORS",
+                "COMB-INTERLACE-FIVE"
               ]
             },
             {
@@ -1050441,6 +1050514,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-SHA-TWO-BLOCK-CLASSIFICATION"
+              ]
+            },
+            {
+              "path": "combinatorics/ARITHMETIC_INTERLACE.md",
+              "locator": "Theorem 7, comparison with Proposition 2.2 on multiquadratic Selmer bounds",
+              "role": "context",
+              "nodes": [
+                "COMB-INTERLACE-FIVE"
               ]
             }
           ]
@@ -1477147,7 +1477228,7 @@
         },
         {
           "path": "combinatorics/ARITHMETIC_INTERLACE.md",
-          "sha256": "267399b89ea9d5e8bd00048f7faf9954d357f70bb08610cc4c2d5f47cf0745a0",
+          "sha256": "187e65a700acb1c9e43377d55f39d86445676d7c9b573a1477f3b1663e30b1a1",
           "role": "proof",
           "claims": [
             "COMB-INTERLACE-TWISTS",
@@ -1477156,7 +1477237,8 @@
             "COMB-INTERLACE-GROWING",
             "COMB-INTERLACE-FIELD",
             "COMB-INTERLACE-DIVISORS",
-            "COMB-INTERLACE-OCTIC"
+            "COMB-INTERLACE-OCTIC",
+            "COMB-INTERLACE-FIVE"
           ],
           "dependencies": [
             "COMB-CT-SIGNED-THREE-CYCLES",
@@ -1477175,17 +1477257,22 @@
             "COMB-INTERLACE-FIELD",
             "COMB-INTERLACE-DIVISORS",
             "COMB-THETA-THREE-CYCLE-PFAFFIANS",
-            "COMB-THETA-THREE-CYCLE-CERTIFICATE"
+            "COMB-THETA-THREE-CYCLE-CERTIFICATE",
+            "EXT-HECKE-EVEN-LOCAL-LIFTS",
+            "EXT-HECKE-CT-SUM-INTERSECTION",
+            "EXT-HECKE-KUMMER-INDUCED-LIFT",
+            "EXT-HECKE-SHA-TWIST-LINES",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
           ],
           "gaps": [
             "GAP-COMB-INTERLACE-UNIVERSAL-DIVISORS"
           ],
-          "explanation": "Interlace law, labelled extremizers, normal limit, growing prime range and integral field calculation for the 431 twists.",
+          "explanation": "Interlace law, extremizers, normal limit, growing prime range and integral field calculation, including arithmetic realisation and classification in degree sixteen.",
           "statements": [
             {
               "locator": "Theorem 1 (The joint law).",
               "kind": "theorem",
-              "line": 46,
+              "line": 48,
               "title": "Theorem 1 (The joint law).",
               "nodes": [
                 "COMB-INTERLACE-TWISTS"
@@ -1477195,7 +1477282,7 @@
             {
               "locator": "Theorem 2 (Spectrum and rigidity).",
               "kind": "theorem",
-              "line": 139,
+              "line": 141,
               "title": "Theorem 2 (Spectrum and rigidity).",
               "nodes": [
                 "COMB-INTERLACE-EXTREMA"
@@ -1477205,7 +1477292,7 @@
             {
               "locator": "Theorem 3 (Fluctuation law).",
               "kind": "theorem",
-              "line": 226,
+              "line": 228,
               "title": "Theorem 3 (Fluctuation law).",
               "nodes": [
                 "COMB-INTERLACE-GAUSSIAN"
@@ -1477215,7 +1477302,7 @@
             {
               "locator": "Theorem 4 (Uniform transfer).",
               "kind": "theorem",
-              "line": 402,
+              "line": 404,
               "title": "Theorem 4 (Uniform transfer).",
               "nodes": [
                 "COMB-INTERLACE-GROWING"
@@ -1477225,7 +1477312,7 @@
             {
               "locator": "Theorem 5 (Rigidity over the field).",
               "kind": "theorem",
-              "line": 529,
+              "line": 531,
               "title": "Theorem 5 (Rigidity over the field).",
               "nodes": [
                 "COMB-INTERLACE-FIELD"
@@ -1477235,14 +1477322,36 @@
             {
               "locator": "Theorem 6 (Elementary divisors at full qualification).",
               "kind": "theorem",
-              "line": 671,
+              "line": 673,
               "title": "Theorem 6 (Elementary divisors at full qualification).",
               "nodes": [
                 "COMB-INTERLACE-DIVISORS"
               ],
               "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 7 (Five primes).",
+              "kind": "theorem",
+              "line": 988,
+              "title": "Theorem 7 (Five primes).",
+              "nodes": [
+                "COMB-INTERLACE-FIVE"
+              ],
+              "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "combinatorics/replay/check_interlace_five.py",
+          "sha256": "e6f008ac324018fd77c4a8d4ccec2e4f4fc5c6a5fce3af5441100c7cff64dc21",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "COMB-INTERLACE-FIVE"
+          ],
+          "gaps": [],
+          "explanation": "Four-cycle span, one direct Fourier and Smith check modulo 32 per allowed pair, and all eleven multiplicity tuples.",
+          "statements": []
         },
         {
           "path": "combinatorics/QUANTITATIVE_RANK_STABILITY.md",

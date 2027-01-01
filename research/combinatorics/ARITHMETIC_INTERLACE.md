@@ -7,7 +7,9 @@ The fraction of successes has a sharp gap from \(3/4\) to \(1\), but
 typically lies near \(0.41942244\), with Gaussian fluctuations on scale
 \((\sqrt3/2)^m\) for \(m\) fixed primes followed by a prime limit and
 then \(m\to\infty\). We also give simultaneous limits and an integral
-calculation over the field of the even products.
+calculation over the field of the even products. With five primes
+the complete rational graph allows [eleven different two-primary
+groups in degree sixteen](#eleven-groups-in-degree-sixteen).
 
 ## One matrix for the whole family
 
@@ -727,8 +729,8 @@ between \(v_2(N)\) and the Smith valuations. Then
    \ \oplus\ C_2^{\,mN-\sum_{\alpha=1}^s(e_\alpha+1)} .\quad}     \tag{19}
 \]
 All multiplicities are even. Formula (19) is a structure theorem
-with finite arithmetic inputs. It does not assert a list depending
-on \(m\) alone beyond (16).
+with finite arithmetic inputs. Theorem 7 shows why the
+additional information matters at five primes.
 
 ### Producing the matrix
 
@@ -920,8 +922,8 @@ The field conclusions concern the rigid case. Below full
 qualification a positive \(d_T\) does not by itself separate points,
 divisible classes and finite higher powers of two. Formula (14)
 and the hypotheses on (15) make this distinction explicit.
-Whether the lower-field readings in (18) can be eliminated from
-the general list of invariant factors is a separate question.
+At five primes we can replace the lower-field readings in (18)
+by rational cochains. The first rational graph alone loses information.
 
 ## A numerical field and finite controls
 
@@ -966,3 +968,605 @@ The example option used the same
 indices through \(1,210,355,743\), reproducing the row above.
 These are finite controls. In particular they neither prove the
 Gaussian limit nor compute the octic group by a separate descent.
+
+## Eleven groups in degree sixteen
+
+Write \(ij\) for the set \(\{i,j\}\), and similarly for larger sets.
+Assume \(m=5\) and full qualification. For any family of integral
+skew matrices \(W_T\equiv M[T]\pmod2\) indexed by nonempty even
+sets define the binary alternating matrix
+\[
+  \mathcal D(W)_{ij}
+    =\frac12\sum_{T\supseteq ij}(W_T)_{ij}\pmod2\quad(i\ne j).
+                                                               \tag{23}
+\]
+There are four terms. This is the mixed second difference divided
+by two, since changing the signs of two odd terms does not change
+the bit. Equivalently write \(W_T=J[T]+2P_T'\), with \(J\) as
+after (22). The bit is the quadratic coefficient of the upper
+entry of \(P_T'\bmod2\) on the two free membership bits.
+
+**Theorem 7 (Five primes).**
+Take either \(W_T=U_T\) from (21) or
+the integral entries modulo four of
+[the skew lift (3)](../arithmetic/HECKE_EVEN_SECOND.md#a-skew-lift-of-the-first-matrices)
+on the rational twists \(A_T\), constructed below before restriction
+to any radical. Both give the same matrices
+\[
+  R=\mathcal D(W),\qquad S=\mathcal D(W^{-1}).
+\]
+Inversion here is on each support separately. Set
+\(r=\operatorname{rank}_2 R,\ s=\operatorname{rank}_2 S\) and
+\(\epsilon=\mathbf1_{R=S,\ R\mathbf1=0}\). Then
+\[
+ \operatorname{rank}_2 H=r,\qquad
+ X\simeq C_2^a\oplus C_4^b\oplus C_8^c\oplus C_{16}^s,\qquad
+ \begin{cases}
+ a=16-2r-2\epsilon,\\
+ c=a+2r-2s,\\
+ b=40-r-a-c-s .
+ \end{cases}                                                    \tag{24}
+\]
+The possible pairs are **exactly** the binary alternating matrices with
+\[
+      R\mathbf1=S\mathbf1,\qquad
+      \sum_{i<j}R_{ij}=\sum_{i<j}S_{ij}\quad\text{in }\mathbb F_2.
+                                                               \tag{25}
+\]
+Every pair occurs for infinitely many pools and, on each such
+constructed pool, infinitely many \(q\). In fact one can fix the
+first four vertices and prescribe \(R\) by choosing the fifth.
+Varying \(q\) on that pool then gives every allowed \(S\).
+
+Here are three cases. A cycle denotes its adjacency matrix.
+
+| \(R\) | \(S\) | \((a,b,c,s)\) | \(\dim X[2]\) |
+|---|---|---|---|
+| zero | zero | \((14,12,14,0)\) | 40 |
+| zero | four-cycle | \((16,10,12,2)\) | 40 |
+| one edge | same edge | \((12,12,12,2)\) | 38 |
+
+The first two groups occur over the **same field** for different
+twists. All eleven groups can also occur for the **same curve**
+over different fields. In every case the rational
+pair graph is complete, the marked first forms on even supports
+are identical and the order upstairs is \(2^{80}\).
+
+To count the types from (24)–(25), the zero graph, a four-cycle
+and the complete graph have ranks \(0,2,4\), even degrees and
+even edge counts. Thus all six unequal ordered rank pairs occur.
+Equal ranks give \(\epsilon=1\) by using the same representative
+twice. For equal positive ranks one can instead use one edge
+or two disjoint edges twice to obtain \(\epsilon=0\). These
+eleven cases are distinct since the group recovers \(r,s\)
+and then \(\epsilon\).
+
+For comparison, [Paterson, Proposition 2.2](https://arxiv.org/pdf/2401.08828#page=5)
+bounds the binary dimension for a multiquadratic field using
+genus theory and a corestriction bound. Here the fixed space has
+dimension five and the full trace to the base is zero in every case.
+We need the positions of the classes under intermediate traces.
+
+We first compute (24) integrally. We then compare two choices
+of lifts over each quadratic field, so that the bits in (23)
+can be read by first pairings there. This is what allows us to
+prescribe them by choosing primes.
+
+### The two ends of the Smith form
+
+First use \(W=U\). Write \(e_i\) for the identity coset in \(L_i\).
+In the signed bases Fourier inversion of (21) gives, for \(i\ne j\),
+\[
+ (s_0e_i)^tH(t_0e_j)
+   =\tfrac12\sum_{T\supseteq ij}\chi_T(s_0t_0)(U_T)_{ij}.
+                                                               \tag{26}
+\]
+This is (22) inverted. The sign is affine in the two free bits
+in the exponent, so it changes zero, two or four signs. Every
+entry of the block reduces to \(R_{ij}\). Likewise \(16C\) is
+integral with the same formula using \(U_T^{-1}\), hence reduces
+to constant blocks \(S_{ij}\). Duplicating rows and columns
+preserves rank. Thus \(40-r\) factors are nontrivial and exactly
+\(s\) have order sixteen, since \(C=H^{-1}\). The total length
+is 80, so only \(a\) remains to be computed.
+
+For a family \(W\) as in (23), denote the upper corrections by
+\(p_{ij}(T)=(W_T-J[T])_{ij}/2\bmod2\), symmetric in the two
+indices. For \(\{u,v\}=[5]\setminus ijk\) put
+\[
+ d_{ik}(uv;j)=p_{ik}(ijku)+p_{ik}(ijkv).
+\]
+Expansion of the inverse modulo four gives
+\[
+  S_{ij}+R_{ij}
+       =\sum_{k\notin ij}\big(d_{ik}(uv;j)+d_{jk}(uv;i)\big).    \tag{27}
+\]
+Indeed \(J[T]^{-1}\) contributes zero to (23) by its character
+formula. The correction to the inverse, after division by two,
+is \(M[T]p(T)M[T]\). Its \(ij\) entry is \(p_{ij}\) plus
+\(p_{ik}+p_{jk}\) for each other member \(k\), since terms with
+both indices outside \(ij\) cancel. In (27) one individual
+\(p_{ik}(T)\) on a four-set toggles the four edges from \(i,k\)
+to the other two vertices of \(T\). This proves necessity in (25).
+
+### Counting factors of order two
+
+On \(B=\ker(H\bmod2)\) the alternating form
+\(\beta(x,y)=x^tHy/2\bmod2\) uses arbitrary integral lifts.
+Its rank is \(a\). Indeed in separate Smith bases for the left
+and right kernels just the valuation-one entries contribute.
+Modulo two let \(I_i\) be the augmentation ideal in \(L_i/2\),
+\(I=\bigoplus I_i\) and \(I^{(h)}=\bigoplus I_i^h\).
+By (26), \(B\) consists of \(I\) and constants
+\(\sum c_i e_i\) with \(c\in\ker R\).
+
+Use \(G=\Gamma\) as a binary vector space, writing its inertia
+vectors as \(g_i\). Lift a product of differences using factors
+\(1-g_l\). With a total of two factors on the two sides of
+\(\beta\), at indices \(l,n\), (26) counts modulo two the
+supports containing \(i,j,l,n\). For distinct blocks this is
+one exactly when these four indices are distinct. With three
+or more factors it is zero. In dimension four any four of the
+five inertia vectors form a basis, so the two-factor value is
+\(\det(g_i,g_j,g_l,g_n)\), also for equal blocks.
+
+Consequently on \(I\) the form is pulled back from the perfect
+exterior product on \(\bigwedge^2 G\) by the surjection
+\[
+ I\longrightarrow\bigwedge^2G,\qquad
+     (1-g_l)e_i\longmapsto g_i\wedge g_l,\qquad I^{(2)}\mapsto0 .
+\]
+Here \(I_i/I_i^2=G/\langle g_i\rangle\) by the square-zero
+variable description. This part has rank six. A constant \(c\)
+pairs with \(I^{(2)}\) by determinants against \(\sum c_i g_i\).
+These tests detect every nonzero vector by completing to a basis.
+Hence constants outside the kernel of this last map contribute
+twice its rank on \(\ker R\). Explicitly, split off the nonsingular
+six-space, then pair a complement in the constants with dual
+vectors in \(I^{(2)}\), which is orthogonal to \(I\).
+
+The only possible remaining constant is \(w=\sum e_i\), present
+if \(R\mathbf1=0\). It contributes two more to the rank precisely
+if its functional on \(I\) does not factor through \(\bigwedge^2G\).
+Indeed after the preceding splittings it can pair only with the
+remaining radical of \(I\), and it vanishes on \(I^{(2)}\).
+Write \(\lambda_{ij}=\beta((1-g_j)e_i,w)\). The diagonal and
+row sums vanish. For \(i\ne j\), (26) gives
+\[
+ \lambda_{ij}=R_{ij}+\sum_{k\notin ij}(1+d_{ik}(uv;j)).
+\]
+The \(j\)-block counts all four terms, and each other block
+\(k\ne i,j\) gives the halved sum of two odd entries. Thus
+\(\lambda+\lambda^t=R+S\). Factorisation is precisely symmetry,
+since a symmetric zero-diagonal table with zero row sums defines
+an alternating form on the five generators modulo their sole
+relation. This proves \(a=6+2(5-r)-2\epsilon\) and (24).
+
+### Quadratic fields and compatible traces
+
+For distinct \(u,v\) put \(F_{uv}=\mathbb Q(\sqrt{p_up_v})\).
+For \(J_0\subseteq[5]\setminus uv\) take the two even supports
+\(T,T'=T\mathbin{\triangle}uv\) agreeing with \(J_0\) outside
+\(uv\). Call them a row. Write \(T_{uv}(J_0)\) for binary Selmer
+over \(F_{uv}\) of \(A_T\), viewed by Shapiro on
+\(V[\operatorname{Gal}(F_{uv}/\mathbb Q)]\), with coordinate
+sum \(\pi\) and diagonal \(\Delta\). Let \(B_{uv}(J_0)\) be its
+binary first form. This construction also works for the reference
+base \(E\) with any consistent first graph, meaning that all
+even first forms are principal submatrices of one graph.
+
+We need just the first cut of
+[the even-subproduct calculation](../arithmetic/HECKE_EVEN_DEGREE.md#local-conditions-and-the-first-cut).
+Here the rational first forms may be nonzero. Their **sum on
+the intersection** vanishes by consistency. Hence
+[Morgan–Smith, (8.4) and Theorem 8.4](https://arxiv.org/pdf/2206.13403#page=35)
+give
+\[
+  \pi T_{uv}(J_0)=\langle a_i:i\in J_0\rangle,\qquad
+  \ker\pi=\Delta\langle a_i:i\in J_0\cup uv\rangle .             \tag{28}
+\]
+Indeed the global space for the sum of local conditions relaxes
+\(u,v\). Subtracting singleton inertia there and on \(J_0\)
+leaves a base Selmer class, hence zero. Every listed class works
+by nonadjacency. The diagonal is injective by absence of residual
+invariants. This gives dimension \(2|J_0|+2\).
+
+Adding a vertex \(k\) to \(J_0\) gives an inclusion of the spaces
+and every old class is locally zero at \(k\). To see this, the
+two conditions differ only at \(k\). At \(u,v\) both curves have
+good reduction after ramification, at two the twists are unramified
+and good, at 431 their ratio is square, and at \(q\) residual
+cohomology vanishes even in degree two. At any retained ramified
+vertex a unit twist preserves the line in residue degree one and
+becomes square in degree two. At \(k\) the good and ramified
+conditions are transverse of total dimension two **each** over
+the places above \(k\), by the norm calculation in the cited
+first cut. Relaxation adds at most two and contains the larger
+space, proving the assertions by dimension.
+
+Choose \(Y_i^{uv}\in T_{uv}(\{i\})\) tracing to \(a_i\). Put
+\(b_{ij}(uv;J_0)=B_{uv}(J_0)(Y_i^{uv},Y_j^{uv})\) for \(ij\subseteq J_0\).
+On \(T_{uv}(J_0)\) the difference on adding \(k\) kills
+\(\ker\pi\) against the whole space. Indeed adjunction pairs
+a diagonal generator with a lift by the rational pairing on a
+parent containing that generator, evaluated on the trace. These
+bits agree in the two rows. In particular
+\[
+    b_{ij}(uv;ij)+b_{ij}(uv;ijk)                                \tag{29}
+\]
+is independent of the lifts. Diagonal versus diagonal always gives
+zero because the trace is zero.
+
+### Reading the integral entries on a row
+
+First construct lifts from (21). Fix \(i\in J_0\), put
+\(B_0=\operatorname{Gal}(K/F_{uv})\), \(\eta=\chi_T|_{B_0}\)
+and \(N_\eta=\sum_{g\in B_0}\eta(g)g\). In \(L_i\) let
+\(y_i=(v_{T,i}+v_{T',i})/2\), where \(v_{T,i}\) is the
+character vector used in (21). Thus \(y_i\) is the signed sum
+over \(B_0/\langle g_i\rangle\). We claim
+\[
+                   H y_i/2\in N_\eta L .
+\]
+Indeed its block at \(l\) is the sum of
+\((U_T)_{li}v_{T,l}\) and the primed term, omitting absent
+terms. For \(l\notin uv\) this sum is even, since both terms
+are present or both absent and the parities agree. On such a
+block the signed norm image is twice the integral \(\eta\)-space
+if \(g_l\) has sign minus, and zero otherwise. For \(l\in uv\)
+the action on cosets is free over \(B_0\), so the entire integral
+\(\eta\)-space is the norm image. This proves the claim.
+
+By trace surjectivity and restriction injectivity in Theorem 5
+this class in \(X[2]\) comes from a unique binary class over
+\(F_{uv}\) on the row. Its restriction is independent of \(J_0\),
+as \(y_i\bmod2\) is independent and \(HL\) is the relation
+lattice. Its trace to \(\mathbb Q\) is \(a_i\). In fact summing
+the two translates with the appropriate sign replaces \(y_i\)
+by \(v_{T,i}\), and \(Hv_{T,i}/2\) pairs with the generators
+\(x_l\) by \(\delta_{il}/2\) since \(HC=1\). This characterizes
+the restricted \(a_i\) in the invariant group. Thus these are
+lifts \(Y_i^{uv}\) as in (28). To compute their pairing take
+\(z\in L\) with \(N_\eta z=Hy_j/2\). Adjunction gives
+\[
+ \frac{b_{ij}(uv;J_0)}2
+ =-\frac{y_i^t z}{2}
+ =-\frac{y_i^t H y_j}{32}
+ =-\frac{(U_T)_{ij}+(U_{T'})_{ij}}4\pmod{\mathbb Z_2}.           \tag{30}
+\]
+Here \(N_\eta y_i=8y_i\), and the two character vectors
+within a block are orthogonal of squared length eight.
+The sign is immaterial for this binary value.
+
+We now prove (30) with \(U\) replaced by the rational skew lift
+\(W\) and with a second compatible choice of \(Y\). The restriction
+of the second pairing to the surviving radical gives no information
+here since every nonempty even first matrix is invertible.
+
+Use [compatible lifts with local errors](../arithmetic/HECKE_EVEN_SECOND.md#compatible-lifts-with-local-errors),
+taking the base \(A\). The pointwise construction there needs
+only base Selmer vanishing, the vertex switches and the one-bit
+local choices. These hold here by Theorem 1 and the local checks
+above, including the unramified choice at two and vanishing at
+\(q\). In detail choose local eight-Kummer cocycles \(F_{i,w}^T\)
+with \(4F_{i,w}^T=a_i\) exactly on representatives. At each other
+vertex write \(a_i=dP\) locally with \(P\in V\) and use the
+twisted coboundary of a fixed point mapping to \(P\) under four. Elsewhere choose one lift per local twist
+bit. Then \(2F_{i,w}^T\) is affine on the slice containing \(i\)
+with increments in \(V\). Choose global four-torsion cocycles
+\(X_i^T\) doubling to \(a_i\) with errors
+\[
+           e_{i,w}^T=X_i^T-2F_{i,w}^T
+\]
+in the base binary Kummer condition in cohomology. Poitou–Tate
+as in the cited construction gives these at the origin and unit
+neighbours. Interpolate affinely with increments in \(V\).
+Changing the sign action in the cocycle equation adds the relative
+character cupped with \(a_i\), so the interpolation works on the
+entire slice. At a switched vertex \(l\) the unramified error
+bit is the rational first entry \(il\), by pairing with \(a_l\).
+Choose cochains \(2f_i^T=X_i^T\) in eight-torsion and use exactly
+\[
+   (W_T)_{ij}/4=\sum_w\operatorname{inv}_w
+   (F_{j,w}^T\smile_8 f_i^T-\epsilon_{ij}^T),\qquad
+   d\epsilon_{ij}^T=a_j\smile_2 df_i^T                         \tag{31}
+\]
+from the skew lift. Its doubling is the first entry divided by
+two. We need only the upper triangle, completed by skew symmetry.
+
+On the product of the parents use the sum and difference isogeny
+\(\phi\) to the Weil restriction, with adjoint \(\psi\) and
+\(\psi\phi=2\). In geometric coordinates put
+\(Y_i=\phi(X_i^T,X_i^{T'})\). Its sum is \(a_i\), and its two
+coordinates in \(V\) are independent of the row for fixed \(i,u,v\)
+by affine interpolation. Suppress the place and write tuples
+without superscripts. Locally \(Y_i=2\phi F_i+\Delta E_i\),
+where \(E_i=e_i^T+e_i^{T'}\). The class of \(E_i\) vanishes
+where both parents are switched, by consistent first entries.
+Elsewhere it is Kummer on an unswitched parent, so \(\Delta E_i\)
+is Kummer. This proves membership. Here \(\phi F_i\) takes values
+in four-torsion because \(\phi\) kills the diagonal on \(V\).
+
+For precision about the remaining errors, take a local four-Kummer
+lift \(G_i\) doubling to \(\Delta E_i\). Use \(\phi f_i\) globally
+and \(\phi F_i+G_i\) locally in
+[Morgan–Smith, Definition 3.8 and Lemma 3.9](../arithmetic/sources/morgan-smith-cassels-tate-2103.08530v3.pdf#page=15).
+Their difference \(D_i=\phi(f_i-F_i)-G_i\) lies in the induced
+two-torsion. Its sum \(\pi D_i\) is a cocycle since its
+differential before summing is diagonal. The sum of the two
+primitives in (31) works since
+\(d\phi f_i=\Delta(df_i^T+df_i^{T'})\) and \(\pi Y_j=a_j\).
+The \(2\phi F_j\) part of \(Y_j\smile_2 D_i\) equals
+\(\phi F_j\smile_4 D_i\). Local Kummer isotropy removes
+\(\phi F_i+G_i\) in the latter cup, and
+\(\phi F_j\smile_4\phi f_i\) is the sum of the parent eight-cups
+in geometric coordinates. Indeed write their parent values
+as \((P_0,P_1),(Q_0,Q_1)\) in symplectic coordinates modulo
+eight, including the Galois action on the second argument.
+Each pair agrees modulo two. The four-torsion coordinates are
+\((P_0\pm P_1)/2\) and \((Q_0\pm Q_1)/2\) modulo four.
+Adding their two determinant pairings divided by four gives
+\((\det(P_0,Q_0)+\det(P_1,Q_1))/8\) modulo one.
+
+The extra cup is \(E_j\smile_2\pi D_i\). It has zero invariant.
+At a common switched place \(E_j\) is locally trivial. Otherwise
+take an unswitched parent. Since \(\psi\Delta=0\) on binary
+points, \(\psi G_i\) is binary and Kummer on each parent, and
+\(\psi D_i=(\pi D_i,\pi D_i)=e_i-\psi G_i\).
+Thus \(\pi D_i\) and \(E_j\) are both Kummer on the chosen parent.
+This proves (30) for (31), including the contributions away from
+the radicals.
+
+### Why the choices disappear
+
+Equation (30) says \(b_{ij}(uv;J_0)=1+p_{ij}(T)+p_{ij}(T')\).
+Thus (29) equals \(R_{ij}\), for either construction. Moreover
+(27) becomes
+\[
+  S_{ij}+R_{ij}
+     =\sum_{k\notin ij}\big(b_{ik}(uv;ijk)+b_{jk}(uv;ijk)\big),
+       \qquad uv=[5]\setminus ijk .                              \tag{32}
+\]
+Here one needs compatible choices across the three directions.
+
+Both constructions satisfy the following identity after restriction
+to \(K\) in residual cohomology. For \(u,v,l\) distinct and
+different from \(i\),
+\[
+                Y_i^{uv}+Y_i^{ul}+Y_i^{vl}=a_i .                 \tag{33}
+\]
+For the integral construction the indicators of the three kernels
+of the characters \(uv,ul,vl\) sum to one modulo two on the
+cosets of \(g_i\). Apply \(H/2\) as in the trace calculation.
+For the cochain construction the first coordinate is \(a_i\)
+plus the increment of \(X_i\) in direction \(uv\), and the
+three increments sum to zero. Use the identity embedding for
+Shapiro throughout.
+
+Two such choices differ at \(i,uv\) by a diagonal combination
+of \(a_i,a_u,a_v\) by (28). Write \(h_i^{uv}\) for the sum of
+its coefficients. These bits sum to zero on each triangle by (33),
+independence and residual restriction injectivity. As the first
+graph is complete, the change in \(b_{ik}(uv;ijk)\) is
+\(h_i^{uv}+h_k^{uv}\) by adjunction. In (32) the two \(k\)
+terms cancel and the other terms sum over triangles. This proves
+agreement for \(S\). It also lets us compute (32) with any lifts
+satisfying (33).
+
+The interpretation of (29) uses binary data alone. By (8.4)
+of Morgan–Smith the sum of the two first pairings on the common
+space is the obstruction pairing for adjoining \(\sqrt{p_kp_v}\)
+over \(F_{uv}\). Its sequence has diagonal and sum maps on the
+induced binary modules. The global intersection is \(T_{uv}(ij)\).
+The local sum relaxes at \(k\) and agrees with both parents
+elsewhere. The binary **middle** conditions are Kummer
+on the biquadratic field. All these conditions on the three
+modules are unchanged on replacing \(A\) by \(E\). Indeed at
+a vertex with ramification in the field the inducing twist becomes
+good, and at other pool vertices use the same unit comparisons
+as in (28). At two use good unramified twisting over each completion.
+At 431 both roots split and the multiplicative discriminant has
+odd valuation. At infinity use the negative discriminant and at
+\(q\) use the three-cycle. See the [signed local conditions](THETA_THREE_CYCLES.md#the-local-conditions).
+Thus (29) can be prescribed **before** choosing \(q\), even if
+the reference pair bits are not all ones. Equivalently, on
+\(A_{ij}\) over the biquadratic field \(K_{ij}\), binary Selmer
+has dimension \(14-2R_{ij}\). Indeed its trace kernel has dimension
+eight by (28) for \(ijk\) and relaxation at \(k\) (the dimension
+bound from \(ij\) is already attained). The image has dimension
+\(6-2R_{ij}\) by Theorem 8.4 on the common six-space, since the
+sum factors through its two-dimensional trace by (29).
+
+### Prescribing all ten entries of R
+
+Work first on \(E\). Use the
+[third-vertex insertion lemma](ONE_PRIME_PFAFFIANS.md#prescribing-changes-of-pairing)
+to choose four vertices, each \(1\bmod8\), each \(13\bmod431\)
+and each \(1\) modulo earlier vertices, with no adjacencies and
+all insertion bits zero. At the fifth vertex \(p\) keep these
+requirements. The lemma supplies a nonempty Frobenius condition.
+We explain how to refine it. In this construction the vertices
+split at one another in all the indicated quadratic roots.
+
+We use the following two facts from the insertion proof and the
+[local comparison (5)–(6)](../arithmetic/HECKE_SHA_PROGRAMMING.md#the-local-comparison).
+
+* Besides congruences, residual action and the old singleton values,
+  the tests at \(p\) use primitives of old singleton cups and
+  cocycles on a single quadratic induction of \(V\) with sum
+  an old singleton. For the old-pair changes use a reference
+  prime with the same labels. For changes with \(p\) an endpoint
+  use the induced lifts in the insertion proof.
+* For common locally zero inputs \(X,Y\) at two new primes, the
+  change of first pairing under the relative twist by their
+  product is the sum of the two Frobenius bits
+  \[
+    \gamma(\sigma)+e(P,Y(\sigma)),\qquad
+    (\sigma-1)P=X(\sigma),\qquad d\gamma=X\smile Y .             \tag{34}
+  \]
+  The ratio must split at the old bad places, as it does here.
+  The formula works also on the quadratic induction, with the
+  direct sum Weil pairing. Local isotropy gives the primitive.
+  Remove extra odd inertia as in the comparison. If \(a,b\)
+  fix the module then left multiplication by \([a,b]\) fixes
+  all cocycle values and changes the bit by
+  \[
+                   e(X(a),Y(b))+e(X(b),Y(a)).                   \tag{35}
+  \]
+  This follows by comparing \(ab\) and \(ba\) in the differential.
+  The bit is conjugacy invariant on the stated local locus.
+
+For each old \(i\) take \(f_i\) fixing the residual action and
+quadratic characters, zero on all other singletons and with
+arbitrary prescribed value on \(a_i\). One may take products of
+pairs of conjugates of inertia at \(i\). Each conjugate gives
+one of the three nonzero vectors by the residual \(S_3\) action,
+and the other singletons are unramified. Let \(\tau_u\) be inertia
+switching the root at \(u\). On a cocycle \(Z\) for any of the
+binary inductions, if \(f\) acts trivially on the module then
+\[
+                   Z([\tau_u,f])=(\tau_u-1)Z(f).                 \tag{36}
+\]
+
+First treat the four entries with endpoint \(p\). For \(i\)
+write \(u,v,l\) for the three remaining old vertices. On the
+quadratic induction at \(uv\) choose \(Y_i\) as in (28).
+For the extension adjoining \(\sqrt{p_lp_v}\) we can lift it
+through block sum to a binary Selmer cocycle \(Z_i\) on the
+four coordinates over the biquadratic field, using supports
+with outside index \(i\) only (base twist \(iv\)).
+Indeed the two quadratic spaces have outside sets \(i,il\),
+and the difference of their first pairings kills the diagonal
+by (28) and hence factors through a line. It vanishes by
+alternation. Theorem 8.4 gives \(Z_i\), chosen before \(p\).
+
+Now change the outside sets to \(ip,ipl\) by twisting by \(p p_v\).
+At old vertices the new unit \(p\) is square and the factor \(p_v\)
+is absorbed at \(v\) after ramification, with all other unit
+comparisons as above. At two and 431 the ratio is square.
+Thus \(Z_i\) still satisfies every middle condition except
+possibly at \(p\). There \(Y_i\) is locally zero by (28), so
+the unramified value of \(Z_i\) modulo Frobenius minus one
+is diagonal for the block sum, say \((z,z)\) in two blocks
+of two. In the obstruction pairing take the global lift \(Z_i\)
+and a local coboundary lift at \(p\). By Definition 3.2 the
+only term is the unramified class \(z\) paired with a lift
+\(Y_p\) of \(a_p\). We can choose its inertia to be \((m,0)\),
+\(m\) the nonzero fixed vector of transposition Frobenius. Indeed
+localisation of \(T_{uv}(\{p\})\) fills the two ramified lines
+by (28) and transversality, and that inertia forces trace \(a_p\).
+Thus \(R_{ip}\) is the bit of the first component of \(z\) in
+the one-dimensional coinvariant space. This uses just the perfect
+local pairing of the unramified and transverse lines. It is the
+split case of [the input calculation (9)–(10)](../arithmetic/HECKE_EVEN_DEGREE.md#the-last-prime-as-input).
+Either component gives the same bit by lift independence.
+
+Multiply Frobenius on the left by
+\([\,\tau_l,[\tau_u,f_i]\,]\). It fixes all initial tests.
+Indeed the inner commutator has zero singleton values, so the
+outer one fixes their primitives by (35), and two differences
+kill every one-root induction. On \(Z_i\) the two differences
+in (36) give the full four-coordinate norm, duplicating
+\(a_i(f_i)\) in every coordinate. Choose that value nonzero
+in the coinvariants. This flips precisely \(R_{ip}\) among
+the four endpoint entries. On another \(Z_j\) the differences
+either vanish or give the full norm of a vector with sum
+\(a_j(f_i)=0\). We may therefore prescribe the four bits.
+
+For each old pair \(ij\) use its two other old vertices \(u,v\)
+in (29), so \(k\) is the new vertex. Fix the two lifts at \(uv\)
+before choosing \(p\). They are locally zero at every admitted
+\(p\) by (28). The first term of (29) is fixed and the second
+varies by (34). Use
+\[
+                       [[\tau_u,f_i],f_j]
+\]
+with endpoint values pairing to one. Both inner arguments of
+the outer commutator act trivially on every module. It therefore
+fixes all \(Z\)'s and the one-root cocycles. It fixes singleton
+primitives since \([\tau_u,f_i]\) has zero singleton values.
+In (35) the first argument of the pairing has been acted on
+by \(\tau_u-1\), the norm on the two coordinates. Pairing this
+with the other vector reads the pairing of their sums. Thus only
+the two selected endpoints contribute and their bit changes by
+one. This prescribes the remaining six entries.
+
+All actions, cocycles, congruences and primitives used for the
+moving prime factor through a common finite Galois quotient by
+continuity. The comparisons are made within the initial Frobenius
+condition, each translation preserving it. One may start from
+an admissible prime outside the finite ramification set and apply
+Chebotarev after each translation. The calculation of an endpoint
+bit is invariant under conjugacy since changes of the selected
+place merely permute the two equivalent readings. This gives
+infinitely many distinct fifth primes for every \(R\).
+
+### Varying the inverse differences
+
+On a fixed constructed pool choose \(q\in\mathcal Q_-\) giving
+the complete first graph by Theorem 1. Fix its congruences at
+eight, 431 and the pool primes. As \(q\) varies with these labels,
+the binary spaces (28) remain unchanged, as in the comparison
+after (33). Keep one system of lifts satisfying (33). At a new
+three-cycle prime their local classes vanish, since Frobenius
+minus one is invertible also on the two-coordinate induction
+(the square still acts by a three-cycle). Thus (34) applies both
+to the rational first entries and to every \(b\) in (32).
+
+Choose three distinct vertices \(i,k,u\). Translate Frobenius
+by \([[\tau_u,f_i],f_k]\) with singleton values pairing to one.
+It fixes the rational graph, since the inner commutator is zero
+on all singletons. By (35)–(36) it changes exactly the \(b\)'s
+with endpoints \(i,k\) and quadratic direction containing \(u\).
+If \(a',b'\) are the other two vertices, (32) therefore toggles
+the four edges between \(\{i,k\}\) and \(\{a',b'\}\). In detail,
+a term using endpoints \(i,k\) in \(S_{ij}\) has direction the
+complement of \(ijk\), so \(j\) can be \(a'\) or \(b'\) and
+cannot be \(u\). The same holds starting at \(k\). The matrix
+\(R\) stays fixed by (29).
+
+These are all four-cycles. They span precisely the space of
+even-degree graphs with even edge count. Indeed the six triangles
+through a fixed vertex form a basis for the even-degree space,
+by reading the six opposite edges. Even sums of basis triangles
+are generated by sums of two sharing an edge, since the graph
+of incident pairs on the other four vertices is connected.
+Each such sum is a four-cycle. This proves sufficiency in (25)
+by Chebotarev in the common finite quotient, and completes (24).
+
+To keep the curve fixed, take any finite list of targets
+\((R,S)\) obeying (25), using the same first four primes and a
+distinct fifth prime for each. Prescribe the complete graph on
+each pool at once. Only the union of their pair lists is needed. The [signed comparison on each pair](THETA_THREE_CYCLES.md#the-joint-distribution)
+uses its own singleton primitive. The commutator \([f_i,f_j]\)
+flips just that pair, since every other singleton vanishes on
+the selected inertia products. The four-cycle translations on
+one pool preserve (32) on every other pool. Indeed the private
+fifth vertex is either an endpoint \(i,k\) or the omitted
+vertex \(u\). In the first case its singleton evaluation is
+absent on every other pool, and in the second its inertia acts
+trivially on their quadratic directions. Formula (35) then gives
+zero. Thus one common negative three-cycle twist realises all
+the targets, in particular all eleven types. The fields are
+distinct by ramification. This proves
+arithmetic nonuniqueness already at the first size beyond (16).
+The argument makes no assertion of a classification at \(m\ge6\).
+
+### Finite checks for degree sixteen
+
+Run at the repository root with CPython 3.12.3.
+
+~~~sh
+python3 research/combinatorics/replay/check_interlace_five.py
+~~~
+
+The [checker](replay/check_interlace_five.py) enumerates all
+\(1024\cdot32\) allowed pairs by the four-cycle span and checks
+the eleven resulting tuples in the order of (24). For each pair
+it also chooses one deterministic integral lift, inverts the
+individual blocks modulo four and checks (26) and the Smith
+multiplicities directly modulo 32. The internal run passed.
+The lift checks sample the lower coefficients. The proof of
+realisation is by prime selection above, without a numerical
+field descent. No probability law for the unreduced entries of
+(31) is used.
