@@ -130420,6 +130420,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** The implication assumes the stated GRH. Internal interval computations use the pinned radix-rank implementation with its prime traces. No proof of GRH, BSD or rank equality.
 
+### ARITH-X1020-BASE-CHANGES
+
+[Rank at least 18 and 19 by base change on X1020](arithmetic/x1020-raise/README.md)
+
+**Exact scope:** Over the compact parameter line at least 40,076 distinct rational quadratic covers give generic rank at least 18. The 1,326 pairs among the 52 covers split at r = 2 give degree-four genus-one bases of positive rational rank and generic rank at least 19 on the pullback. This gives no rank-19 assertion over a rational function field or uniform bound on specializations.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Sage and PARI checks with geometry.py --all --sample. The independence proof uses specialization at smooth branch fibres and separate sign changes. The enumerator supplies candidates only.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

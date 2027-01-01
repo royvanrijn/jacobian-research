@@ -4106,6 +4106,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | The alternate degree-20 pencil on X1020 and its seventeen marked sections | Internal result | proved | [Source](x1020/PENCIL.md) |
 | Two rational fibres of X1020 with at least 27 independent points | Internal result | proved | [Source](x1020-search/README.md) |
 | GRH implies analytic rank at most 27 on each of the two leading X1020 fibres | Internal result | proved | [Source](x1020-search/README.md) |
+| Rank at least 18 and 19 by base change on X1020 | Internal result | proved | [Source](x1020-raise/README.md) |
 
 **Computed obligations:** 486 unresolved; 110 resolved within their exact scope.
 

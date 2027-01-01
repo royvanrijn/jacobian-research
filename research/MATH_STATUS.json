@@ -198513,7 +198513,7 @@
           "sources": [
             {
               "path": "arithmetic/x1020-search/README.md",
-              "sha256": "eae00d1219befae31223816f3c568f35f74eb0d1f6602c96f8f12a7a4dba739c",
+              "sha256": "69977f8a248a9cfe5763f8d7b20c7c0f2ea3c06469dba3489589c36675d7987f",
               "locator": "Certificates"
             },
             {
@@ -198568,7 +198568,7 @@
           "sources": [
             {
               "path": "arithmetic/x1020-search/README.md",
-              "sha256": "eae00d1219befae31223816f3c568f35f74eb0d1f6602c96f8f12a7a4dba739c",
+              "sha256": "69977f8a248a9cfe5763f8d7b20c7c0f2ea3c06469dba3489589c36675d7987f",
               "locator": "Conditional analytic bounds"
             },
             {
@@ -198620,6 +198620,61 @@
               "path": "arithmetic/x1020-search/analytic.py",
               "sha256": "d1a0b079e4df86407203935aff5a74c9e1a1a4d708870bc41cb94ce5aaa5bd87",
               "locator": "Pinned explicit-formula replay, full prime sieve and sampled trace checks"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-X1020-BASE-CHANGES",
+          "title": "Rank at least 18 and 19 by base change on X1020",
+          "state": "proved",
+          "scope": "Over the compact parameter line at least 40,076 distinct rational quadratic covers give generic rank at least 18. The 1,326 pairs among the 52 covers split at r = 2 give degree-four genus-one bases of positive rational rank and generic rank at least 19 on the pullback. This gives no rank-19 assertion over a rational function field or uniform bound on specializations.",
+          "canonical_source": "arithmetic/x1020-raise/README.md",
+          "checker": "arithmetic/x1020-raise/geometry.py",
+          "artifact_hash": "sha256:3d70211f8aa265c0c5240a309258ee83e97b0999efef7e26cc35ed20652c55f7",
+          "evidence": [
+            "arithmetic/x1020/model.json",
+            "arithmetic/x1020/surface.py",
+            "arithmetic/x1020-search/verify.py",
+            "arithmetic/x1020-raise/geometry.py",
+            "arithmetic/x1020-raise/traces.cpp"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Internal Sage and PARI checks with geometry.py --all --sample. The independence proof uses specialization at smooth branch fibres and separate sign changes. The enumerator supplies candidates only.",
+          "sources": [
+            {
+              "path": "arithmetic/x1020-raise/README.md",
+              "sha256": "98c26cc8665323cf27d5b8ef52feec997ef6af34a73c4630ff1f8a930e144543",
+              "locator": "Rank-raising base changes of X1020"
+            },
+            {
+              "path": "arithmetic/x1020/model.json",
+              "sha256": "f29f38fc2834875ea883477e2440bced08fd0c112f24947c535c779100f5222f",
+              "locator": "Compact coefficients, sections and height matrix"
+            },
+            {
+              "path": "arithmetic/x1020/surface.py",
+              "sha256": "ca1a547d5f8f81c30bb7590137142a8a89157cd7da4123f55d0c3a18fe496cdc",
+              "locator": "polynomials and load_surface"
+            },
+            {
+              "path": "arithmetic/x1020-search/verify.py",
+              "sha256": "11fe512e72b4c46223a9535d8b9d3d35a37d4b56a37d9e2d40fc31dc5002d5ef",
+              "locator": "specialize and certificate"
+            },
+            {
+              "path": "arithmetic/x1020-raise/geometry.py",
+              "sha256": "3d70211f8aa265c0c5240a309258ee83e97b0999efef7e26cc35ed20652c55f7",
+              "locator": "Exact identities, rational conic points, disjoint branch pairs, infinite-order tests and specialization certificates"
+            },
+            {
+              "path": "arithmetic/x1020-raise/traces.cpp",
+              "sha256": "a2ccb65245bbc8a4b540ec38fa6e31fc3552247721de2666a33560bf732c69e5",
+              "locator": "Short trace candidates in the compact Gram matrix"
             }
           ]
         }
@@ -600510,7 +600565,7 @@
       {
         "id": "SRC-ARITH-X1020-SPECIALIZATION-DATA",
         "title": "Point data and finite reductions of X1020 fibres",
-        "scope": "The 365 displayed point sets on smooth specializations have full binary reduction rank and a good prime of odd group order each. The two leading sets have 27 points each and their given integral replacements pass the same checks. The search logs describe bounded discovery only.",
+        "scope": "The 365 displayed point sets on smooth specializations have full binary reduction rank and a good prime of odd group order each. The two leading sets have 27 points each and their given integral replacements pass the same checks. The search logs describe bounded discovery only. The score-selected supplement verifies 33 additions across seven distinct fibres against the initial sets.",
         "kind": "source",
         "status": "proved",
         "topic": "arithmetic",
@@ -600520,7 +600575,7 @@
         "sources": [
           {
             "path": "arithmetic/x1020-search/README.md",
-            "sha256": "eae00d1219befae31223816f3c568f35f74eb0d1f6602c96f8f12a7a4dba739c",
+            "sha256": "69977f8a248a9cfe5763f8d7b20c7c0f2ea3c06469dba3489589c36675d7987f",
             "locator": "Certificates"
           },
           {
@@ -600577,6 +600632,16 @@
             "path": "arithmetic/x1020-search/signs.json",
             "sha256": "2eeb1595e7444806859933b501b3ed4a74e6fffdc7869bfbbf7015876451f3e1",
             "locator": "Local signs and minimal discriminant factorizations for the six leading fibres"
+          },
+          {
+            "path": "arithmetic/x1020-search/followup.py",
+            "sha256": "8551203bf7958bb759cdc9647951dec71232486993bb8547f0a81cc3304a369e",
+            "locator": "Score selection, point and sign jobs, successful chart replay and joint independence checks"
+          },
+          {
+            "path": "arithmetic/x1020-search/followup.json",
+            "sha256": "8da01a8ca18172b5204ec2025e94565c2dace7f9abe8dca4aeb866f589a4eac0",
+            "locator": "Additional rational points, reduction certificates, chart arguments and local signs in selection order"
           }
         ]
       },
@@ -600593,7 +600658,7 @@
         "sources": [
           {
             "path": "arithmetic/x1020-search/README.md",
-            "sha256": "eae00d1219befae31223816f3c568f35f74eb0d1f6602c96f8f12a7a4dba739c",
+            "sha256": "69977f8a248a9cfe5763f8d7b20c7c0f2ea3c06469dba3489589c36675d7987f",
             "locator": "Conditional analytic bounds"
           },
           {
@@ -600693,6 +600758,49 @@
           }
         ],
         "evidence_type": "written_proof"
+      },
+      {
+        "id": "SRC-ARITH-X1020-BASE-CHANGE-DATA",
+        "title": "Quadratic sections and positive-rank bases of X1020",
+        "scope": "The 40,076 verified trace words give sections on conics with rational points and distinct irreducible branch quadratics coprime to the discriminant. For every pair among the 52 split over 2 the cubic quotient has a point with incompatible good reduction orders. The two displayed fibres pass independent-point checks of sizes 18 and 19. No exhaustive lattice enumeration is assumed.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "finite_exact_computation",
+        "sources": [
+          {
+            "path": "arithmetic/x1020-raise/README.md",
+            "sha256": "98c26cc8665323cf27d5b8ef52feec997ef6af34a73c4630ff1f8a930e144543",
+            "locator": "Rank-raising base changes of X1020"
+          },
+          {
+            "path": "arithmetic/x1020/model.json",
+            "sha256": "f29f38fc2834875ea883477e2440bced08fd0c112f24947c535c779100f5222f",
+            "locator": "Compact coefficients, sections and height matrix"
+          },
+          {
+            "path": "arithmetic/x1020/surface.py",
+            "sha256": "ca1a547d5f8f81c30bb7590137142a8a89157cd7da4123f55d0c3a18fe496cdc",
+            "locator": "polynomials and load_surface"
+          },
+          {
+            "path": "arithmetic/x1020-search/verify.py",
+            "sha256": "11fe512e72b4c46223a9535d8b9d3d35a37d4b56a37d9e2d40fc31dc5002d5ef",
+            "locator": "specialize and certificate"
+          },
+          {
+            "path": "arithmetic/x1020-raise/geometry.py",
+            "sha256": "3d70211f8aa265c0c5240a309258ee83e97b0999efef7e26cc35ed20652c55f7",
+            "locator": "Exact identities, rational conic points, disjoint branch pairs, infinite-order tests and specialization certificates"
+          },
+          {
+            "path": "arithmetic/x1020-raise/traces.cpp",
+            "sha256": "a2ccb65245bbc8a4b540ec38fa6e31fc3552247721de2666a33560bf732c69e5",
+            "locator": "Short trace candidates in the compact Gram matrix"
+          }
+        ]
       }
     ],
     "implications": [
@@ -921150,7 +921258,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/x1020-search/README.md",
-          "sha256": "eae00d1219befae31223816f3c568f35f74eb0d1f6602c96f8f12a7a4dba739c",
+          "sha256": "69977f8a248a9cfe5763f8d7b20c7c0f2ea3c06469dba3489589c36675d7987f",
           "locator": "Certificates"
         },
         "dependency_coverage": "partial"
@@ -921165,7 +921273,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/x1020-search/README.md",
-          "sha256": "eae00d1219befae31223816f3c568f35f74eb0d1f6602c96f8f12a7a4dba739c",
+          "sha256": "69977f8a248a9cfe5763f8d7b20c7c0f2ea3c06469dba3489589c36675d7987f",
           "locator": "Conditional analytic bounds"
         },
         "dependency_coverage": "partial"
@@ -921200,6 +921308,22 @@
           "locator": "Choosing the 128 assignments, Four-trit weighted experiment and Direct enumeration"
         },
         "assessment": "Restriction to a subset preserves separation. The orbit and both retained tables have direct finite tests. Every smaller coalition can be enlarged while excluding the outsider."
+      },
+      {
+        "id": "RULE-ARITH-X1020-BASE-CHANGES",
+        "premises": [
+          "ARITH-X1020-ALTERNATE-FIBRATION",
+          "ARITH-X1020-MW17",
+          "SRC-ARITH-X1020-BASE-CHANGE-DATA"
+        ],
+        "conclusion": "ARITH-X1020-BASE-CHANGES",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/x1020-raise/README.md",
+          "sha256": "98c26cc8665323cf27d5b8ef52feec997ef6af34a73c4630ff1f8a930e144543",
+          "locator": "Rank-raising base changes of X1020"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1087204,7 +1087328,7 @@
         {
           "id": "REF-ARITH-ELKIES-X948-R17",
           "title": "An elliptic K3 surface X/Q(t) with Mordell-Weil rank 17, I: Formulas for X and base changes of rank 18 and 19",
-          "citation": "Noam D. Elkies, arXiv:2608.25406v1, Theorems 3 and 4, §§2.1 and 2.3.",
+          "citation": "Noam D. Elkies, arXiv:2608.25406v1, Theorems 3 and 4, §§2.1, 2.3 and 3, Lemma 7 and Proposition 8.",
           "urls": [
             "https://arxiv.org/pdf/2608.25406"
           ],
@@ -1087218,12 +1087342,21 @@
                 "SRC-ARITH-X948-SECTION-DATA",
                 "ARITH-X948-MARKED-MODEL"
               ]
+            },
+            {
+              "path": "arithmetic/x1020-raise/README.md",
+              "locator": "Constructing a section",
+              "role": "context",
+              "nodes": [
+                "ARITH-X1020-BASE-CHANGES",
+                "SRC-ARITH-X1020-BASE-CHANGE-DATA"
+              ]
             }
           ],
           "local_sources": [],
           "verification": "source_read",
           "title_status": "source_title",
-          "verification_basis": "Read the explicit fibration, the marked sections, the four high-rank parameters and the base-change statement. The equation and polynomial point identities are checked locally. The published fibre ranks are comparison data."
+          "verification_basis": "Read the explicit fibration, the marked sections, the four high-rank parameters and the base-change statement. The equation and polynomial point identities are checked locally. The published fibre ranks are comparison data. Section 3 motivates the height-10 trace search and genus-one compositum. The X1020 construction has its own identity checks and independence proof."
         },
         {
           "id": "REF-COMB-SEPARATING-FRAMEPROOF",
@@ -1488198,7 +1488331,7 @@
         },
         {
           "path": "arithmetic/x1020-search/README.md",
-          "sha256": "eae00d1219befae31223816f3c568f35f74eb0d1f6602c96f8f12a7a4dba739c",
+          "sha256": "69977f8a248a9cfe5763f8d7b20c7c0f2ea3c06469dba3489589c36675d7987f",
           "role": "proof",
           "claims": [
             "ARITH-X1020-SPECIALIZATION-SEARCH",
@@ -1488430,6 +1488563,70 @@
           "gaps": [],
           "explanation": "Regenerates two tables, checks pair packing, weighted profiles, direct separation and design and deletion comparisons.",
           "statements": []
+        },
+        {
+          "path": "arithmetic/x1020-raise/README.md",
+          "sha256": "98c26cc8665323cf27d5b8ef52feec997ef6af34a73c4630ff1f8a930e144543",
+          "role": "proof",
+          "claims": [
+            "ARITH-X1020-BASE-CHANGES",
+            "SRC-ARITH-X1020-BASE-CHANGE-DATA"
+          ],
+          "dependencies": [
+            "ARITH-X1020-MW17",
+            "ARITH-X1020-ALTERNATE-FIBRATION"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Rank-raising base changes of X1020."
+        },
+        {
+          "path": "arithmetic/x1020-raise/geometry.py",
+          "sha256": "3d70211f8aa265c0c5240a309258ee83e97b0999efef7e26cc35ed20652c55f7",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X1020-BASE-CHANGE-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact identities, rational conic points, disjoint branch pairs, infinite-order tests and specialization certificates."
+        },
+        {
+          "path": "arithmetic/x1020-raise/traces.cpp",
+          "sha256": "a2ccb65245bbc8a4b540ec38fa6e31fc3552247721de2666a33560bf732c69e5",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X1020-BASE-CHANGE-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Short trace candidates in the compact Gram matrix."
+        },
+        {
+          "path": "arithmetic/x1020-search/followup.py",
+          "sha256": "8551203bf7958bb759cdc9647951dec71232486993bb8547f0a81cc3304a369e",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X1020-SPECIALIZATION-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Score selection, point and sign jobs, successful chart replay and joint independence checks."
+        },
+        {
+          "path": "arithmetic/x1020-search/followup.json",
+          "sha256": "8da01a8ca18172b5204ec2025e94565c2dace7f9abe8dca4aeb866f589a4eac0",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X1020-SPECIALIZATION-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Additional rational points, reduction certificates, chart arguments and local signs in selection order."
         }
       ]
     },

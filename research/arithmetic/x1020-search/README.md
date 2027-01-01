@@ -49,7 +49,7 @@ The [full comparison](icarm.csv) gives each fibre's values and the
 applicable minima. None of the 365 minimal $(c_4,c_6)$ pairs occurred in
 the download. This is a database comparison only.
 
-Across all 365 fibres, none matched or beat a discriminant or height
+At the bounds in the original roster, none of the 365 fibres matched or beat a discriminant or height
 record. We checked 125 conductors without a record. The other 240 remain
 undetermined here and have blank cells. We used the saved bad primes,
 trial division through $10^5$ and bounded PARI factorization attempts.
@@ -115,7 +115,9 @@ each integral replacement. It needs only Python 3 and the stored data.
 For $-61/50,37/3,-13/2$ the search kept 16 section images before adding
 points. The zero-based `omit` indices record the exclusions. A failed
 mod-two test does not prove a dependence over $\mathbb Q$. Across the
-365 parameters the certified set sizes are as follows.
+365 parameters the certified set sizes in the original roster are as follows.
+The [score-selected follow-up](#score-selected-follow-up) adds points to
+seven sets without overwriting the inputs to either the search or the ICARM comparison.
 
 | Size | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -238,7 +240,8 @@ ordering can vary with the environment. These are internal checks.
 We then took all 35 other fibres with a lower bound of 23 to 25 and
 the 39 remaining fibres scoring above 215 at the last prime cutoff.
 Of the 74, local calculations with an 18-second budget per curve gave
-16 negative signs and 19 positive signs. The other 39 remain unclassified.
+16 negative signs and 19 positive signs. The other 39 entered the next
+selection with unknown sign.
 [The promotion roster](promotion.json) stores each starting size and every
 completed factorization and local sign. For each of the 16 negative signs
 we ran the diverse pass again on its own best set. This gave 11 new
@@ -261,6 +264,45 @@ rank-25 seeds used fresh masks, favouring the larger norms, with height
 on its enlarged set gave no increase. These are passes `odd0` and `odd1`.
 In all, the 16 promoted fibres gained 13 independent directions across
 3,968 charts. The first six leaders were excluded from this follow-up.
+
+## Score-selected follow-up
+
+Of the 39 unknown signs we selected the 16 highest final scores, breaking
+ties by the ordered numerator and denominator. In parallel we retried
+factorization for up to 90 seconds per selected curve. We found signs
+$-1$ at $221/224$ and $+1$ at $-25/11$ and $183/172$. Thirteen timed out
+and 23 were outside this batch. The two earlier odd-sign improvements
+at $-5531/7019$ and $-62/219$ received the same point search. Both
+retained 25 independent points with no gain.
+
+Each round drew a fresh sample of 4,096 masks and tested the 128 representatives
+with largest estimated norms at height 98,304. After a gain we rebuilt the
+height matrix and continued for at most four rounds. All 18 searches
+ended with a zero-gain round. In 31 rounds (3,968 charts) the following
+seven sets gained **33 independent points** in total. The six leaders
+were outside the batch. No fibre in it reached 26.
+
+| $r$ | Initial count | Gains by round | Final count |
+|---:|---:|---:|---:|
+| $4968/6125$ | 17 | 3, 3, 2, 0 | 25 |
+| $1320/199$ | 21 | 4, 0 | 25 |
+| $-31573/3712$ | 17 | 1, 1, 0 | 19 |
+| $-5282/4777$ | 19 | 5, 1, 0 | 25 |
+| $-1679/1185$ | 19 | 2, 1, 3, 0 | 25 |
+| $25183/8155$ | 17 | 1, 0 | 18 |
+| $-1151/2259$ | 18 | 6, 0 | 24 |
+
+Run `sage -python followup.py` here to check the [supplement](followup.json)
+against the original roster. This verifies selection, local signs where
+known, point coordinates and the full independence certificates.
+In the scratch environment above, `sage -python "$src/followup.py" --hits`
+also reconstructs every gain from its chart. For discovery, run the
+same script with `--search` and `--local` in separate processes there.
+These write `point_runs.json` and `local.json` in roster order. The
+supplement joins them by parameter and includes the final sieve score.
+Factorization times and chart order can vary. The stopping rule provides
+no upper bound. The [base changes](../x1020-raise/README.md) give larger
+generic starting sets.
 
 ## Conditional analytic bounds
 
