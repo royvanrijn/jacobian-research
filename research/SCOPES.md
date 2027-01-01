@@ -134128,7 +134128,7 @@ A strict projective witness requires at least 40 points, rank at least twelve an
 
 At degrees five and five or five and six a prescribed transfer can lie in a bad exterior class even when a transfer with identical contacts succeeds. A single deletion class can fail at both low neighbours. Bad classes containing transfers have at least 72 and 104 members respectively. Choosing a successful class without a catalogue remains open.
 
-The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers require at least twelve vertices of degree seven through eleven with at least two high neighbours. A different division of charge excludes arbitrary unions of paths and cycles of sevens. If all high vertices are sevens and induce no triangle, at least 24 have three high neighbours. The general charge sum remains open.
+The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers require at least twelve vertices of degree seven through eleven with at least two high neighbours. All higher leaves are absorbed in the path sum. If the high vertices are all sevens and induce no triangle, at least 36 are needed, plus one per five with five high neighbours. At least 24 sevens then have three high neighbours and a six in the two-position gap. The general charge sum remains open.
 
 ### COMB-PETERSEN-52
 
@@ -137086,7 +137086,7 @@ The rank-four weights give a strict comparison at every positively charged verte
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal replay using 212 ordinary and 105 heavy marked cases, two tests on a private flank and the written charge accounting. Positive middle assignments and fives with five high neighbours remain possible.
+**Verification limits:** Internal replay using 212 ordinary and 105 heavy marked cases. The corrected tests delete consecutive pairs and verify both degrees. Three heavy words require the second tip test.
 
 ### COMB-KEMPE-MIXED
 
@@ -137101,6 +137101,48 @@ The rank-four weights give a strict comparison at every positively charged verte
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal replay using 139 complete rankings and seven missing single errors, with five direct small controls and odd-wheel checks up to length nineteen. The leaf conclusion for the transfer charge does not apply directly to the distinct path sum.
+
+### COMB-KEMPE-ARRIVAL
+
+[Removing higher leaves from the path sum](combinatorics/KEMPE_ARRIVAL.md)
+
+**Exact scope:** In a least triangulated counterexample each vertex y of degree at least eight with at most one high neighbour has W(y) nonpositive. If its unique high neighbour x is a seven with at most two high neighbours then W(y)+p(x,y) is also nonpositive. Thus the branch sum can omit all isolated vertices and leaves while retaining its side counts.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal replay of three complete rankings on odd runs, followed by 65 complete rankings and 16 missing required errors for the two-centre tests at degrees nine through eleven.
+
+### COMB-KEMPE-PENTAGON
+
+[Branch deficits and five-cycles of sevens](combinatorics/KEMPE_PENTAGON.md)
+
+**Exact scope:** In a least triangulated counterexample whose high vertices are all sevens and induce no triangle, all middle assignments above one and certain smaller assignments are absorbed. Each five with five high neighbours has remaining allowance at most one. For F such fives and E selected branches, at least 36+F+3|E|/2 high vertices are needed. With F zero at least 24 other branches need positive middle assignments.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal replay of 57 generated disks with 19 complete rankings and 38 missing required errors. The proof uses the corrected branch tests and the written count on five-cycles. Residual middle assignments can still be positive.
+
+### COMB-KEMPE-CONTINUATION
+
+[Continuation through a pair of fives](combinatorics/KEMPE_CONTINUATION.md)
+
+**Exact scope:** In a least triangulated counterexample whose high vertices are all sevens and induce no triangle, at least 24 branching sevens have a six in their two-position gap. This holds regardless of how many fives have five high neighbours.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal two-centre and three-centre checks on walks of length at most seventeen support a written argument continuing charge along directed side edges. The branches with a six in the pair remain possible.
 
 ### COMB-PARITY-JOINS
 

@@ -218,7 +218,17 @@ For the latter, the [rank-four incidence](KEMPE_CHARGE.md#the-charge-and-the-com
 on an edge at either centre is positive. Its colouring with just
 this error must induce an unranked exterior word admitting such a
 filling. Repeated exterior positions are allowed. A 7 in a test
-mask means a retained vertex with no degree requirement.
+mask means that the position is initially retained. A subsequent
+deletion at such a position uses the degree supplied by the
+hypotheses of that test.
+
+When deleting two consecutive positions of this walk together,
+let a vertex of degree \(D\) in the pair have \(l\) neighbours already
+deleted. One more neighbour is its partner. Its remaining
+\(D-l-1\) contacts therefore form a path of \(D-l-2\) edges. A
+single deletion instead gives \(D-l-1\) edges. For the pairs
+below the checker verifies adjacency on the old walk and checks
+both degrees after constructing the new disk.
 
 ### Ordinary side bound
 
@@ -242,20 +252,24 @@ the centres at \(d\) as low. Excluding this gives one unit of
 Use the two outer neighbours of a private five as in the path
 proof when the original rim has length at most fifteen.
 
-The only outstanding obligations are for the opposite exceptional
-word. The outside tip \(v\) of \(Tc\) is then the second five of
-that word. Delete it too. Its only contacts on the ten-cycle are
-\(T,c\). Indeed the second ring at \(y\) gives just those contacts
-on its link, and \(v\) cannot be adjacent to \(Z\) by the induced
-quadrilateral through \(T,y\). A contact with an exclusive
+The only outstanding obligations concern the case where \(T\in A\)
+has the exceptional word, read starting at \(c\) and ending at
+\(b\). In particular \(T\) has degree seven. The outside tip \(v\)
+of \(Tc\) is the second five of that word. Its only contacts on
+the ten-cycle are \(T,c\). Indeed the second ring at \(y\) gives
+just those contacts on its link. An edge from \(v\) to \(Z\) would
+make an induced quadrilateral through \(T,y\). A contact with an exclusive
 neighbour of \(Z\) would give an induced pentagon through
 \(v,T,y,Z\) and this neighbour. Its compulsory apex by the
 [short separator reductions](KEMPE_RINGS.md#choosing-the-class-at-a-degree-five-vertex)
 would have to be a common tip of \(Z,y\) adjacent to \(T\),
-which neither \(a\) nor \(d\) is. Thus with \(T\) retained,
-\(v\) has just one earlier deleted contact and its replacement
-path has \(5-1-2=2\) edges. These tests prove the required zero
-bound.
+which neither \(a\) nor \(d\) is.
+
+Delete \(v,T\) together. The pair is consecutive on the exposed walk
+because \(v\) is the outside tip of \(Tc\). The only earlier deleted
+contact of \(v\) is \(c\). Those of \(T\) are \(y,b,c\), since the
+ten-cycle is induced. Their paths have \(5-1-2=2\) and \(7-3-2=2\)
+edges respectively. The four tests give the required zero bound.
 
 ### Extra information from the middle edge
 
@@ -266,21 +280,32 @@ where \(y\) is not its middle neighbour. This means two
 nonconsecutive highs among the four interior positions of \(s\),
 excluding the pair at indices 1 and 4.
 
-In each case the outer neighbour of the common five \(a\)
-is a five, by the heavy-edge condition on \(X\). By the second
-rings at both centres its contacts on the ten-cycle are exactly
-\(s_4,a,X\). Delete it with path length \(3-l\), where
-\(l=1+{\bf1}_{s_4\text{ low}}\) counts its earlier deleted
-contacts. All words are excluded except
-\[
-                            5676757575 .
-\]
-This is a side in \(J\). Here the low-neighbour test at \(d\)
-forces \(\beta(yZ)\ge1\), as required.
+The outer neighbour \(v\) of the common five \(a\) is the next
+vertex beyond \(a\) on the \(X\) side. It is a five by the heavy-edge
+condition. Its contacts on the ten-cycle are exactly \(s_4,a,X\)
+by the second rings at both centres. The edge \(vX\) is on the
+exposed walk, since \(v\) is the outside tip of \(aX\). Delete
+\(v,X\) together. At \(v\) the number of earlier deleted contacts
+is \(l=1+{\bf1}_{s_4\text{ low}}\). At \(X\in A\) they are
+\(y,a,b\), since the ten-cycle is induced. Hence the two paths
+have \(3-l\) and \(7-3-2=2\) edges respectively.
 
-Finally suppose \(p(X,y)=2\) and reflect so the five next to
-\(b\) on the \(X\) side is private. Use the ten-cycle for \(X,y\)
-starting at \(a\), with the mask \(5777557577\). The five at
+All degree words are excluded except
+\[
+                5666757575,\qquad 5675757575,\qquad 5676757575 .
+\]
+In each word the common tip \(d\) is a five flanked by low
+vertices \(s_1,c\). The test at \(d\) excludes a low outside
+neighbour, forcing \(\beta(yZ)\ge1\). In the first word \(Z\in A\)
+has \(p(Z,y)=-1\) by the exceptional division of negative charge
+in the path proof, and \(g(yZ)=1\). Thus \(R(Z,y)\le-3/2\), enough
+for statement 2 at \(h=0\). The other two words have \(Z\in J\),
+so the unit of \(\beta\) gives statement 3.
+
+Finally suppose \(h=0\), both \(Z,T\) have degree seven and
+\(p(X,y)=2\). Reflect so the five next to \(b\) on the \(X\)
+side is private. Use the ten-cycle for \(X,y\) starting at \(a\),
+with the mask \(5777557577\). The five at
 index 4 is private, index 5 is \(b\), index 6 is \(T\) of
 degree seven and index 7 is \(c\) of degree five. The outside
 neighbour of \(b\) is low since it touches the private five.
@@ -300,6 +325,11 @@ Run with CPython 3.12.3 and g++ 13.3.0 from the repository root.
 python3 -B research/combinatorics/replay/check_kempe_fork.py
 ~~~
 
+The earlier tests at the opposite exceptional side and at \(a\)
+used the pair formula while deleting only \(v\). This gave \(v\)
+degree four. The corrected tests delete its adjacent seven as
+well and verify both degrees.
+
 The calculation checks all \(3^5\) assignments around an all-high
 five. It generates 167 ordinary degree words with 212 marked cases.
 Shorter masks leave 59 words with 66 marked cases. In the heavy
@@ -315,9 +345,9 @@ skipped disks. All exposed walks have length at most sixteen.
 | Full ten-cycle words | 2 | 0 | 57 |
 | Outside neighbour at \(d\) | 19 | 29 | 0 |
 | Private five | 3 | 2 | 4 |
-| Opposite exceptional side | 1 | 3 | 0 |
-| Five forced at \(a\) | 54 | 30 | 1 |
-| Other tip in the remaining word | 0 | 1 | 0 |
+| Opposite exceptional side, deleting \(v,T\) | 1 | 3 | 0 |
+| Five forced at \(a\), deleting \(v,X\) | 62 | 20 | 3 |
+| Other tip in the remaining words | 0 | 3 | 0 |
 | Two-unit assignment | 0 | 2 | 0 |
 
 An inconclusive test removes nothing. The calculation uses no
@@ -327,3 +357,11 @@ Equation (2) separates the two remaining sources in that case.
 One needs to control positive middle assignments and fives
 surrounded by high vertices. High triangles and higher degrees
 also remain in (1).
+
+The [five-cycle bound](KEMPE_PENTAGON.md) absorbs all middle
+assignments above one in the triangle-free case of sevens and
+reduces the allowance per all-high five to at most one.
+Independently, [continuation through a pair of fives](KEMPE_CONTINUATION.md)
+requires at least 24 branches with a six in the two-position gap
+under the same hypotheses. In general the [higher leaf calculation](KEMPE_ARRIVAL.md)
+drops all isolated vertices and leaves from the sum over \(O\).

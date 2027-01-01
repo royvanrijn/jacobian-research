@@ -354,6 +354,6 @@ exception from the transfer argument. It still allows positive
 charge along paths. The [path division](KEMPE_PATHS.md) and
 [branching bound](KEMPE_FORK.md) use different charges. One
 cannot delete the leaves from those sums by appealing to (1).
-The smaller positive assignments in (2) and the contributions
-from higher vertices without a positive incoming assignment still
-need control.
+The [calculation at a higher leaf](KEMPE_ARRIVAL.md) handles
+the smaller positive assignments in (2) and removes every
+higher leaf from the path sum.
