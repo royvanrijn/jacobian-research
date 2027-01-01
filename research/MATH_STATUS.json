@@ -216008,7 +216008,7 @@
           "sources": [
             {
               "path": "combinatorics/TERNARY_FINGERPRINTS.md",
-              "sha256": "84b12833686accdf3a61cb35236490aa13ccaa689cc5571d3305ec33eaa9cf95",
+              "sha256": "b33302773c1d9ee810e04cb03a7948aaea464a2256cabe340e339fde52de654d",
               "locator": "The short construction, Four-trit weighted experiment and Direct enumeration"
             }
           ],
@@ -216017,6 +216017,44 @@
               "quantity": "Minimum length of a ternary 4-frameproof code",
               "domain": "128 words, narrow-sense marking assumption, exact symbols",
               "sense": "upper",
+              "value": 27,
+              "units": "trits"
+            }
+          ]
+        },
+        {
+          "id": "COMB-SEPARATING-26",
+          "title": "Length 26 obstructions for ternary 4-frameproof codes",
+          "scope": "For 128 recipients the minimum ternary length is 27 if every word has at most eight nonzeros and the outsider must be separated at a nonzero. Existing binary tables yield 136 words at 27 and 124 at 26. At length 26 no 124-row five-mark pair packing can be extended even by an unrestricted word. Keeping the zero rows after any one puncture of the 128-row table gives maximum completion size 110. Five weight-nine cyclic orbits cannot achieve the pair bound two after two deletions.",
+          "state": "proved",
+          "proof_type": "written+exact_certificate",
+          "canonical_source": "combinatorics/TERNARY_FINGERPRINTS.md",
+          "checker": "combinatorics/replay/check_length26.cpp",
+          "artifact_hash": "sha256:2c6d25aed460037fad2d8062812a2c31c881e2957c46de909d6246039e682195",
+          "evidence": [
+            "combinatorics/replay/check_length26.cpp",
+            "combinatorics/replay/check_extensions.py",
+            "combinatorics/data/a52.8.5.124H",
+            "combinatorics/data/a54.8.5.140H"
+          ],
+          "dependency_coverage": "complete",
+          "verification_note": "Internal graph enumeration for weights 5 through 8, 5,370,652 cyclic weight-nine orbits with the internal pair bound, 27 fixed cores and two point pairings. No unrestricted optimum, world record or priority claim. Completion results require the specified fixed rows.",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "sources": [
+            {
+              "path": "combinatorics/TERNARY_FINGERPRINTS.md",
+              "sha256": "b33302773c1d9ee810e04cb03a7948aaea464a2256cabe340e339fde52de654d",
+              "locator": "Is 27 a record? and What would length 26 require?"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Minimum length of a ternary 4-frameproof code with nonzero witnesses",
+              "domain": "128 words, at most eight marks per word, all witnesses required at a nonzero position of the target",
+              "sense": "lower",
               "value": 27,
               "units": "trits"
             }
@@ -600918,7 +600956,7 @@
         "sources": [
           {
             "path": "combinatorics/TERNARY_FINGERPRINTS.md",
-            "sha256": "84b12833686accdf3a61cb35236490aa13ccaa689cc5571d3305ec33eaa9cf95",
+            "sha256": "b33302773c1d9ee810e04cb03a7948aaea464a2256cabe340e339fde52de654d",
             "locator": "Proposition (Five marks)"
           }
         ],
@@ -600966,6 +601004,147 @@
             "locator": "Short trace candidates in the compact Gram matrix"
           }
         ]
+      },
+      {
+        "id": "SRC-COMB-SEPARATING-LOCAL",
+        "title": "Private-pair graphs and nine-mark shift comparisons",
+        "scope": "The regular, A and B inequalities hold for all permitted labelled graphs on five to eight vertices. The triangle inequality excludes k = 3 through 128. Among 4,200 orbits with no internal single shifts, all 7,464 compatible pairs have at least four single shifts.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_length26.cpp",
+            "sha256": "2c6d25aed460037fad2d8062812a2c31c881e2957c46de909d6246039e682195",
+            "locator": "graphs, verify, seeds, cyclic"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-COMB-SEPARATING-TABLES",
+        "title": "Point pairing and possible repairs of the punctured table",
+        "scope": "The two retained binary inputs give pair packings of size 136 at length 27 and 124 at length 26. At each puncture the core has minimum mark frequency at least nine and at most eight possible new rows satisfying the necessary pair condition and weight at least five. All have weight five and the completion test gives 110.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_extensions.py",
+            "sha256": "8b492eaa97e8b998176b5c2a214b38a5a03a6a22d08fcb9da1f2547254d0c9c4",
+            "locator": "comparison, shorter, candidates and punctures"
+          },
+          {
+            "path": "combinatorics/data/a52.8.5.124H",
+            "sha256": "2fccaafc620c5bbfc36ad95282ae2f704c26755306a703d35c4966ac1a84c5bc",
+            "locator": "Hexadecimal supports after the base header"
+          },
+          {
+            "path": "combinatorics/data/a54.8.5.140H",
+            "sha256": "d4a2e1fcde2b66379d5fdfd6fb8622d3cbd35240b6b67398b7c157d6ffdd7b99",
+            "locator": "Hexadecimal supports after the base header"
+          },
+          {
+            "path": "combinatorics/data/fingerprints27.csv",
+            "sha256": "1ce823d32bfcacc302ef1b2a9cc06ec88d07e64bce96400a058338d59390dc6d",
+            "locator": "Rows 1 through 128"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "COMB-SEPARATING-CONVERSION",
+        "title": "Ternary conversion of a 54-point packing",
+        "scope": "Removing four specified rows and pairing points of the Łojewski input yields 136 ternary 4-frameproof rows of length 27.",
+        "topic": "combinatorics",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/TERNARY_FINGERPRINTS.md",
+            "sha256": "b33302773c1d9ee810e04cb03a7948aaea464a2256cabe340e339fde52de654d",
+            "locator": "Proposition (Conversion at length 27)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "COMB-SEPARATING-EIGHT-MARKS",
+        "title": "Eight-mark obstruction",
+        "scope": "For 128 words with at most eight marks and separation required at a marked target position, length 27 is necessary and sufficient.",
+        "topic": "combinatorics",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/TERNARY_FINGERPRINTS.md",
+            "sha256": "b33302773c1d9ee810e04cb03a7948aaea464a2256cabe340e339fde52de654d",
+            "locator": "Theorem (Eight marks)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "COMB-SEPARATING-FIXED",
+        "title": "Exact size after retaining a punctured core",
+        "scope": "For every deleted coordinate in the selected table the fixed zero rows admit a maximum ternary 4-frameproof completion of size 110, allowing arbitrary weights and zero witnesses.",
+        "topic": "combinatorics",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/TERNARY_FINGERPRINTS.md",
+            "sha256": "b33302773c1d9ee810e04cb03a7948aaea464a2256cabe340e339fde52de654d",
+            "locator": "Proposition (Fixed rows)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "COMB-SEPARATING-MAXIMAL",
+        "title": "Maximality at 124 rows",
+        "scope": "At length 26 the maximum five-mark packing size is 124, and no such packing admits an arbitrary further ternary word preserving 4-frameproofness.",
+        "topic": "combinatorics",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/TERNARY_FINGERPRINTS.md",
+            "sha256": "b33302773c1d9ee810e04cb03a7948aaea464a2256cabe340e339fde52de654d",
+            "locator": "Proposition (Maximal packings)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "COMB-SEPARATING-CYCLIC-NINE",
+        "title": "Five cyclic orbits with nine marks",
+        "scope": "Any two deletions from five distinct length-26 cyclic orbits of weight nine leave two rows sharing at least three marks.",
+        "topic": "combinatorics",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/TERNARY_FINGERPRINTS.md",
+            "sha256": "b33302773c1d9ee810e04cb03a7948aaea464a2256cabe340e339fde52de654d",
+            "locator": "Proposition (Cyclic nine-mark search)"
+          }
+        ],
+        "evidence_type": "written_proof"
       }
     ],
     "implications": [
@@ -921522,7 +921701,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/TERNARY_FINGERPRINTS.md",
-          "sha256": "84b12833686accdf3a61cb35236490aa13ccaa689cc5571d3305ec33eaa9cf95",
+          "sha256": "b33302773c1d9ee810e04cb03a7948aaea464a2256cabe340e339fde52de654d",
           "locator": "Proposition (Five marks)"
         },
         "assessment": "At most four matching marks can be supplied. Removing private marks leaves a pair packing, so an incidence count excludes length 26 in the specified class."
@@ -921538,7 +921717,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/TERNARY_FINGERPRINTS.md",
-          "sha256": "84b12833686accdf3a61cb35236490aa13ccaa689cc5571d3305ec33eaa9cf95",
+          "sha256": "b33302773c1d9ee810e04cb03a7948aaea464a2256cabe340e339fde52de654d",
           "locator": "Choosing the 128 assignments, Four-trit weighted experiment and Direct enumeration"
         },
         "assessment": "Restriction to a subset preserves separation. The orbit and both retained tables have direct finite tests. Every smaller coalition can be enlarged while excluding the outsider."
@@ -921558,6 +921737,105 @@
           "locator": "Rank-raising base changes of X1020"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "RULE-COMB-SEPARATING-CONVERSION",
+        "premises": [
+          "SRC-COMB-SEPARATING-TABLES"
+        ],
+        "conclusion": "COMB-SEPARATING-CONVERSION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/TERNARY_FINGERPRINTS.md",
+          "sha256": "b33302773c1d9ee810e04cb03a7948aaea464a2256cabe340e339fde52de654d",
+          "locator": "Proposition (Conversion at length 27)"
+        },
+        "assessment": "The retained binary supports lose no marks on pairing and meet pairwise at most once."
+      },
+      {
+        "id": "RULE-COMB-SEPARATING-EIGHT-MARKS",
+        "premises": [
+          "COMB-SEPARATING-FIVE-MARKS",
+          "SRC-COMB-SEPARATING-LOCAL"
+        ],
+        "conclusion": "COMB-SEPARATING-EIGHT-MARKS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/TERNARY_FINGERPRINTS.md",
+          "sha256": "b33302773c1d9ee810e04cb03a7948aaea464a2256cabe340e339fde52de654d",
+          "locator": "Theorem (Eight marks)"
+        },
+        "assessment": "A forbidden matching bounds the shared pairs. Per-mark contributions, private pairs and triangles in seven-sets rule out the 26-position case."
+      },
+      {
+        "id": "RULE-COMB-SEPARATING-FIXED",
+        "premises": [
+          "COMB-SEPARATING-FIVE-MARKS",
+          "SRC-COMB-SEPARATING-128",
+          "SRC-COMB-SEPARATING-TABLES"
+        ],
+        "conclusion": "COMB-SEPARATING-FIXED",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/TERNARY_FINGERPRINTS.md",
+          "sha256": "b33302773c1d9ee810e04cb03a7948aaea464a2256cabe340e339fde52de654d",
+          "locator": "Proposition (Fixed rows)"
+        },
+        "assessment": "Bound missed zeros for independent suppliers and enumerate the possible additions as cliques. The full cyclic family supplies the lower bound."
+      },
+      {
+        "id": "RULE-COMB-SEPARATING-MAXIMAL",
+        "premises": [
+          "COMB-SEPARATING-FIVE-MARKS",
+          "COMB-SEPARATING-FIXED",
+          "SRC-COMB-SEPARATING-TABLES"
+        ],
+        "conclusion": "COMB-SEPARATING-MAXIMAL",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/TERNARY_FINGERPRINTS.md",
+          "sha256": "b33302773c1d9ee810e04cb03a7948aaea464a2256cabe340e339fde52de654d",
+          "locator": "Proposition (Maximal packings)"
+        },
+        "assessment": "The Boisclair file gives the lower bound. Incidence slack forces minimum mark degree eight, so the supplier argument forces another five-mark packing row."
+      },
+      {
+        "id": "RULE-COMB-SEPARATING-CYCLIC-NINE",
+        "premises": [
+          "SRC-COMB-SEPARATING-LOCAL"
+        ],
+        "conclusion": "COMB-SEPARATING-CYCLIC-NINE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/TERNARY_FINGERPRINTS.md",
+          "sha256": "b33302773c1d9ee810e04cb03a7948aaea464a2256cabe340e339fde52de654d",
+          "locator": "Proposition (Cyclic nine-mark search)"
+        },
+        "assessment": "Double counting singles forces three orbits without internal singles. Compatible pairs among them would exceed the total single budget."
+      },
+      {
+        "id": "RULE-COMB-SEPARATING-26",
+        "premises": [
+          "COMB-SEPARATING-CONVERSION",
+          "COMB-SEPARATING-EIGHT-MARKS",
+          "COMB-SEPARATING-FIXED",
+          "COMB-SEPARATING-MAXIMAL",
+          "COMB-SEPARATING-CYCLIC-NINE"
+        ],
+        "conclusion": "COMB-SEPARATING-26",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/TERNARY_FINGERPRINTS.md",
+          "sha256": "b33302773c1d9ee810e04cb03a7948aaea464a2256cabe340e339fde52de654d",
+          "locator": "Is 27 a record? and What would length 26 require?"
+        },
+        "assessment": "The conversion matches length 27. Each length-26 obstruction has its own support, fixed-subcode or symmetry hypotheses."
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1088046,6 +1088324,71 @@
               ]
             }
           ]
+        },
+        {
+          "id": "REF-COMB-SEPARATING-CWC",
+          "title": "Bounds for binary constant weight codes",
+          "citation": "A. E. Brouwer, distance-eight table. Numerical inputs by J. Boisclair at (52,8,5) and R. Łojewski at (54,8,5).",
+          "identifiers": {},
+          "urls": [
+            "https://aeb.win.tue.nl/codes/Andw.html#d8",
+            "https://aeb.win.tue.nl/codes/cwc/d8/a52.8.5.124H",
+            "https://aeb.win.tue.nl/codes/cwc/d8/a54.8.5.140H"
+          ],
+          "local_sources": [
+            {
+              "path": "combinatorics/data/a52.8.5.124H",
+              "sha256": "2fccaafc620c5bbfc36ad95282ae2f704c26755306a703d35c4966ac1a84c5bc",
+              "locator": "Original hexadecimal input"
+            },
+            {
+              "path": "combinatorics/data/a54.8.5.140H",
+              "sha256": "d4a2e1fcde2b66379d5fdfd6fb8622d3cbd35240b6b67398b7c157d6ffdd7b99",
+              "locator": "Original hexadecimal input"
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "database",
+          "title_status": "source_title",
+          "verification_basis": "Read the table, checked both files and converted the masks by explicit pairings.",
+          "uses": [
+            {
+              "path": "combinatorics/TERNARY_FINGERPRINTS.md",
+              "locator": "Conversion at length 27 and Maximal packings",
+              "role": "mathematical_input",
+              "nodes": [
+                "SRC-COMB-SEPARATING-TABLES",
+                "COMB-SEPARATING-CONVERSION",
+                "COMB-SEPARATING-MAXIMAL"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-SEPARATING-PRIVATE",
+          "title": "New bounds on the number of tests for disjunct matrices",
+          "citation": "C. Shangguan and G. Ge, arXiv:1501.03566, Lemma III.2.",
+          "identifiers": {
+            "arxiv": "1501.03566"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1501.03566#page=3"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected the no-isolated-column hypothesis, d+s with 1 ≤ s ≤ d−1 and the matching argument. The note proves the needed version through weight eight directly.",
+          "uses": [
+            {
+              "path": "combinatorics/TERNARY_FINGERPRINTS.md",
+              "locator": "Theorem (Eight marks)",
+              "role": "context",
+              "nodes": [
+                "COMB-SEPARATING-EIGHT-MARKS"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1101739,6 +1102082,33 @@
           "application": "Set the input image to C and exchange the Pauli blocks. The proof here fixes C and averages over the arithmetic output graph, pairing X and Y to obtain the exact mean.",
           "novelty_limit": "The graph stabilizer, five-qubit code and asymptotic quantum rate are classical. The calculation realizes them by Cassels–Tate matrices.",
           "remaining_obligation": "No priority claim for the fixed-code average or arithmetic realization. Independent review remains outstanding."
+        },
+        {
+          "id": "ANT-COMB-SEPARATING-27",
+          "title": "A binary packing already suffices for 27 ternary positions",
+          "relation": "comparison_only",
+          "nodes": [
+            "COMB-SEPARATING-26",
+            "COMB-SEPARATING-CONVERSION"
+          ],
+          "references": [
+            {
+              "paper_id": "REF-COMB-SEPARATING-CWC",
+              "locator": "A(54,8,5), 140 hexadecimal rows",
+              "statement": "The 140 supports have weight five and intersect pairwise in at most one point."
+            }
+          ],
+          "inspection_scope": "Checked the published numerical file directly including the unused point pairs.",
+          "application": "Dropping four rows permits a perfect pairing of the points and gives 136 ternary words.",
+          "novelty_limit": "The 27-position code does not establish a strict improvement over available constructions.",
+          "remaining_obligation": "The unrestricted minimum length and priority of this conversion are undetermined.",
+          "proof_sources": [
+            {
+              "path": "combinatorics/TERNARY_FINGERPRINTS.md",
+              "sha256": "b33302773c1d9ee810e04cb03a7948aaea464a2256cabe340e339fde52de654d",
+              "locator": "Proposition (Conversion at length 27)"
+            }
+          ]
         }
       ]
     },
@@ -1488874,25 +1489244,83 @@
         },
         {
           "path": "combinatorics/TERNARY_FINGERPRINTS.md",
-          "sha256": "84b12833686accdf3a61cb35236490aa13ccaa689cc5571d3305ec33eaa9cf95",
+          "sha256": "b33302773c1d9ee810e04cb03a7948aaea464a2256cabe340e339fde52de654d",
           "role": "proof",
           "claims": [
             "COMB-SEPARATING-128",
-            "COMB-SEPARATING-FIVE-MARKS"
+            "COMB-SEPARATING-FIVE-MARKS",
+            "COMB-SEPARATING-26",
+            "COMB-SEPARATING-CONVERSION",
+            "COMB-SEPARATING-EIGHT-MARKS",
+            "COMB-SEPARATING-FIXED",
+            "COMB-SEPARATING-MAXIMAL",
+            "COMB-SEPARATING-CYCLIC-NINE"
           ],
           "dependencies": [
-            "SRC-COMB-SEPARATING-128"
+            "SRC-COMB-SEPARATING-128",
+            "SRC-COMB-SEPARATING-TABLES",
+            "SRC-COMB-SEPARATING-LOCAL"
           ],
           "gaps": [],
-          "explanation": "Five-mark construction and length obstruction, inverse-moment selection, four-trit orbit and finite comparisons.",
+          "explanation": "Cyclic packing and weighted trials, binary table conversions, the eight-mark lower bound and two completion arguments, with a separate cyclic weight-nine exclusion.",
           "statements": [
+            {
+              "locator": "Proposition (Conversion at length 27).** The binary code of size 140",
+              "kind": "proposition",
+              "line": 54,
+              "title": "Proposition (Conversion at length 27).** The binary code of size 140",
+              "nodes": [
+                "COMB-SEPARATING-CONVERSION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
             {
               "locator": "Proposition (Five marks).** There is a ternary 4-frameproof code of",
               "kind": "proposition",
-              "line": 37,
+              "line": 82,
               "title": "Proposition (Five marks).** There is a ternary 4-frameproof code of",
               "nodes": [
                 "COMB-SEPARATING-FIVE-MARKS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Eight marks).** Suppose every word has at most eight nonzero",
+              "kind": "theorem",
+              "line": 277,
+              "title": "Theorem (Eight marks).** Suppose every word has at most eight nonzero",
+              "nodes": [
+                "COMB-SEPARATING-EIGHT-MARKS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Fixed rows).** Delete any one position from the 128-row",
+              "kind": "proposition",
+              "line": 367,
+              "title": "Proposition (Fixed rows).** Delete any one position from the 128-row",
+              "nodes": [
+                "COMB-SEPARATING-FIXED"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Maximal packings).** At length 26 the bound of 124 in",
+              "kind": "proposition",
+              "line": 414,
+              "title": "Proposition (Maximal packings).** At length 26 the bound of 124 in",
+              "nodes": [
+                "COMB-SEPARATING-MAXIMAL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Cyclic nine-mark search).** Take five distinct full shift",
+              "kind": "proposition",
+              "line": 442,
+              "title": "Proposition (Cyclic nine-mark search).** Take five distinct full shift",
+              "nodes": [
+                "COMB-SEPARATING-CYCLIC-NINE"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -1488975,6 +1489403,35 @@
           "gaps": [],
           "statements": [],
           "explanation": "Additional rational points, reduction certificates, chart arguments and local signs in selection order."
+        },
+        {
+          "path": "combinatorics/replay/check_length26.cpp",
+          "sha256": "2c6d25aed460037fad2d8062812a2c31c881e2957c46de909d6246039e682195",
+          "role": "evidence",
+          "claims": [
+            "SRC-COMB-SEPARATING-LOCAL",
+            "COMB-SEPARATING-EIGHT-MARKS",
+            "COMB-SEPARATING-CYCLIC-NINE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "All shared-pair graphs needed for the eight-mark result and the nine-mark shift enumeration.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/replay/check_extensions.py",
+          "sha256": "8b492eaa97e8b998176b5c2a214b38a5a03a6a22d08fcb9da1f2547254d0c9c4",
+          "role": "evidence",
+          "claims": [
+            "SRC-COMB-SEPARATING-TABLES",
+            "COMB-SEPARATING-CONVERSION",
+            "COMB-SEPARATING-FIXED",
+            "COMB-SEPARATING-MAXIMAL"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Point pairing checks of the 52- and 54-point tables and all legal five-mark candidates for the 27 punctured cores.",
+          "statements": []
         }
       ]
     },
