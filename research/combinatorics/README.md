@@ -151,6 +151,9 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Sharp scalar costs of signed Pfaffian readings over odd finite fields | Internal result | proved | [Source](ODD_PRIME_CODES.md) |
 | Universal odd-prime codes from two modular-symbol sums and a common denominator | Internal result | proved | [Source](ODD_PRIME_CODES.md) |
 | A fixed integral-weight form has bounded one-prime reading rank | Internal result | proved | [Source](ODD_PRIME_CODES.md) |
+| One signed localization per coordinate over every odd prime field | Internal result | proved | [Source](ODD_PRIME_ORIENTATION.md) |
+| Recovering Pfaffian orientations from pair and quadruple vanishing | Internal result | proved | [Source](ODD_PRIME_ORIENTATION.md) |
+| Ternary support and sign obstructions for two weight-3/2 forms | Internal result | proved | [Source](ODD_PRIME_ORIENTATION.md) |
 | Uniform codeword laws with all coefficients nonzero | Internal result | proved | [Source](THETA_GRAPH.md) |
 | Uniform graph cuts from four-prime coefficients modulo eight | Internal result | proved | [Source](THETA_CUTS.md) |
 | Potts partition functions and chromatic polynomials from prime densities | Internal result | proved | [Source](THETA_CUTS.md) |
@@ -314,6 +317,7 @@ Scope limits:
 - At length 23 and distance ten, an even 128-word code with trivial translation kernel encoded by seven bits and quadratic coordinates of polar rank at most two needs at least ten nonlinear coordinates. Five doubled planes are also excluded. The unrestricted target remains open.
 - A table of ten primes turns binary minors of order at most two into rank-zero twists with four prime factors, preserving Hamming distances in the isomorphism types of the two-primary Tate–Shafarevich groups. Twists can recur in this table.
 - For each odd prime ℓ, a fixed weight-two form reads linear codes using two Kurihara modular-symbol sums per coordinate and a shared denominator. Several moving primes give all finite maps under affine restrictions. This uses Kurihara and Sakamoto’s rank-zero system. A single squarefree coefficient reading in half-integral weight remains open.
+- One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.
 - For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.
 - Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.
 - Direct four-vertex Pfaffian checks on one fixed subset per bit obey a dimension-distance obstruction to expansion. Two-term equalities between different readings of the same bit permit expanding check graphs. The degree-four lift after merging gives rate at least 1/4, relative distance above 1/128 and linear-time correction of a fixed fraction with high probability. No efficiency estimate for finding a prescribed message prime.

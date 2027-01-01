@@ -205542,7 +205542,7 @@
           "sources": [
             {
               "path": "combinatorics/ODD_PRIME_CODES.md",
-              "sha256": "f7ac4fbe9eb5b36f648231b704d186f990cdec20e67204dea65918a8b084ec35",
+              "sha256": "bb399ec753e227fec1404e75cf2829b282d7534ac47c2eb76edd6a63f4081635",
               "locator": "An alternating matrix for cyclic twists"
             }
           ],
@@ -205575,7 +205575,7 @@
           "sources": [
             {
               "path": "combinatorics/ODD_PRIME_CODES.md",
-              "sha256": "f7ac4fbe9eb5b36f648231b704d186f990cdec20e67204dea65918a8b084ec35",
+              "sha256": "bb399ec753e227fec1404e75cf2829b282d7534ac47c2eb76edd6a63f4081635",
               "locator": "A determinant identity for one weight-two form"
             }
           ],
@@ -205602,7 +205602,7 @@
           "sources": [
             {
               "path": "combinatorics/ODD_PRIME_CODES.md",
-              "sha256": "f7ac4fbe9eb5b36f648231b704d186f990cdec20e67204dea65918a8b084ec35",
+              "sha256": "bb399ec753e227fec1404e75cf2829b282d7534ac47c2eb76edd6a63f4081635",
               "locator": "Curves for every odd prime, A ternary computation"
             }
           ],
@@ -205635,7 +205635,7 @@
           "sources": [
             {
               "path": "combinatorics/ODD_PRIME_CODES.md",
-              "sha256": "f7ac4fbe9eb5b36f648231b704d186f990cdec20e67204dea65918a8b084ec35",
+              "sha256": "bb399ec753e227fec1404e75cf2829b282d7534ac47c2eb76edd6a63f4081635",
               "locator": "One moving vertex and the price of a scalar"
             }
           ],
@@ -205689,7 +205689,7 @@
           "sources": [
             {
               "path": "combinatorics/ODD_PRIME_CODES.md",
-              "sha256": "f7ac4fbe9eb5b36f648231b704d186f990cdec20e67204dea65918a8b084ec35",
+              "sha256": "bb399ec753e227fec1404e75cf2829b282d7534ac47c2eb76edd6a63f4081635",
               "locator": "Reading linear codes by polarization, Reading arbitrary maps"
             }
           ],
@@ -205736,7 +205736,7 @@
           "sources": [
             {
               "path": "combinatorics/ODD_PRIME_CODES.md",
-              "sha256": "f7ac4fbe9eb5b36f648231b704d186f990cdec20e67204dea65918a8b084ec35",
+              "sha256": "bb399ec753e227fec1404e75cf2829b282d7534ac47c2eb76edd6a63f4081635",
               "locator": "The single Fourier coefficient question"
             }
           ],
@@ -205747,6 +205747,105 @@
               "domain": "Fixed integral-weight form and one common moving prime at coprime indices with row and column scaling",
               "units": "dimensions",
               "expression": "dim Hecke span of f"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/ODD_PRIME_ORIENTATION.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-ODD-SIGNED-LOCALIZATION",
+          "title": "One signed localization per coordinate over every odd prime field",
+          "scope": "Under the simultaneous Kurihara identity hypotheses, the negative finite coordinate at r of the marked class on odd S is δ∅ d_(S−i) w_i Pf A[S,r]. With one system for the chosen curve, fixed residue labelling and fixed coordinate units, all labelled linear codes occur uniformly without an affine restriction. The minimum pool through dimension h≥2 is m(h,ℓ), including four at h=2 and ℓ=3. At h=1 it is three.",
+          "proof_type": "written",
+          "verification_note": "Uses the rank-zero preprint theorem with its dual singular line. This evaluates one cohomology class. It does not evaluate one Fourier coefficient.",
+          "sources": [
+            {
+              "path": "combinatorics/ODD_PRIME_ORIENTATION.md",
+              "sha256": "0ee3d08ee6102c4055655866ddb8357225c2aac60e36183c068d589a17f0e5ff",
+              "locator": "One localization, (1)–(2) and the code corollary. Basis changes and the comparison at 27"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Minimum universal pool size",
+              "sense": "exact",
+              "domain": "One marked localization per coordinate with fixed units and labelled bases over an odd prime field, h≥2",
+              "units": "vertices",
+              "expression": "m(h,ℓ)"
+            },
+            {
+              "quantity": "Minimum universal pool size",
+              "sense": "exact",
+              "domain": "One marked localization per coordinate with fixed units and labelled bases over an odd prime field, h=1",
+              "units": "vertices",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/ODD_PRIME_ORIENTATION.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-ODD-ORIENTATION",
+          "title": "Recovering Pfaffian orientations from pair and quadruple vanishing",
+          "scope": "On an alternating graph over an odd prime field with projective column extension, the same edge support and preservation of vanishing four-Pfaffians force B=cTAT for a scalar unit c and diagonal units T. At three one need only test quadruples with a missing edge. With equal pair squares only a global sign and vertex signs remain. The coefficient expansion and conditional balance suffice for the single-coefficient law. If a common moving unit is free, almost every fixed pair of real parameters in the stated rule supplies balance.",
+          "proof_type": "written",
+          "verification_note": "The rigidity proof uses extra vertices from the whole prime set. Balance is necessary for the uniform pair column. Existence of a form satisfying the sufficient conditions remains open.",
+          "sources": [
+            {
+              "path": "combinatorics/ODD_PRIME_ORIENTATION.md",
+              "sha256": "0ee3d08ee6102c4055655866ddb8357225c2aac60e36183c068d589a17f0e5ff",
+              "locator": "Recovering the orientation, (3). A single-coefficient criterion, (5) and the cycle test"
+            }
+          ],
+          "bounds": []
+        },
+        {
+          "checker": "combinatorics/replay/check_odd_orientation.py",
+          "artifact_hash": "sha256:700536c89a74d2dc810a2bc0adeb57089a56a5a34f4bf2926255eec2331b531b",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/ODD_PRIME_ORIENTATION.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_odd_orientation.py",
+            "combinatorics/replay/odd_four.cpp"
+          ],
+          "id": "COMB-ODD-THETA-TESTS",
+          "title": "Ternary support and sign obstructions for two weight-3/2 forms",
+          "scope": "For 11a1 at three no linear combination of the specified theta series at levels 44 and 108 matches two-prime Kurihara support on the 2 by 3 rectangle (4), even with local row and column scalings. Its five primes belong to one Frobenius class. On a separate 2 by 2 rectangle the level-44 coefficients have full support but determinant −356, whereas the required cross matrix has rank one.",
+          "proof_type": "written with finite checks",
+          "verification_note": "Internal SageMath and C++ replay. The sign rectangle uses the wider domain of unipotent primes. Neither test excludes other prime sets or forms. The signed correction conjecture at 27 is separate.",
+          "sources": [
+            {
+              "path": "combinatorics/ODD_PRIME_ORIENTATION.md",
+              "sha256": "0ee3d08ee6102c4055655866ddb8357225c2aac60e36183c068d589a17f0e5ff",
+              "locator": "Two weight-three-halves tests, (4), rectangle obstruction and replay"
+            }
+          ],
+          "bounds": [],
+          "additional_checkers": [
+            {
+              "path": "combinatorics/replay/odd_four.cpp",
+              "sha256": "ae727c96881b883ff19baa3b7eae356eec1374c70f48315bbfff6fe7859f06ae"
             }
           ]
         },
@@ -209765,6 +209864,7 @@
         "At length 23 and distance ten, an even 128-word code with trivial translation kernel encoded by seven bits and quadratic coordinates of polar rank at most two needs at least ten nonlinear coordinates. Five doubled planes are also excluded. The unrestricted target remains open.",
         "A table of ten primes turns binary minors of order at most two into rank-zero twists with four prime factors, preserving Hamming distances in the isomorphism types of the two-primary Tate–Shafarevich groups. Twists can recur in this table.",
         "For each odd prime ℓ, a fixed weight-two form reads linear codes using two Kurihara modular-symbol sums per coordinate and a shared denominator. Several moving primes give all finite maps under affine restrictions. This uses Kurihara and Sakamoto’s rank-zero system. A single squarefree coefficient reading in half-integral weight remains open.",
+        "One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.",
         "For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.",
         "Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.",
         "Direct four-vertex Pfaffian checks on one fixed subset per bit obey a dimension-distance obstruction to expansion. Two-term equalities between different readings of the same bit permit expanding check graphs. The degree-four lift after merging gives rate at least 1/4, relative distance above 1/128 and linear-time correction of a fixed fraction with high probability. No efficiency estimate for finding a prescribed message prime.",
@@ -591204,7 +591304,7 @@
         "sources": [
           {
             "path": "combinatorics/ODD_PRIME_CODES.md",
-            "sha256": "f7ac4fbe9eb5b36f648231b704d186f990cdec20e67204dea65918a8b084ec35",
+            "sha256": "bb399ec753e227fec1404e75cf2829b282d7534ac47c2eb76edd6a63f4081635",
             "locator": "Local and global conditions, exact specialization of the cyclic twist results"
           }
         ],
@@ -591222,7 +591322,7 @@
         "sources": [
           {
             "path": "combinatorics/ODD_PRIME_CODES.md",
-            "sha256": "f7ac4fbe9eb5b36f648231b704d186f990cdec20e67204dea65918a8b084ec35",
+            "sha256": "bb399ec753e227fec1404e75cf2829b282d7534ac47c2eb76edd6a63f4081635",
             "locator": "A determinant identity for one weight-two form, arithmetic input and three recurrences"
           }
         ],
@@ -591240,7 +591340,7 @@
         "sources": [
           {
             "path": "combinatorics/ODD_PRIME_CODES.md",
-            "sha256": "f7ac4fbe9eb5b36f648231b704d186f990cdec20e67204dea65918a8b084ec35",
+            "sha256": "bb399ec753e227fec1404e75cf2829b282d7534ac47c2eb76edd6a63f4081635",
             "locator": "Curves for every odd prime and A ternary computation, image and normalization hypotheses"
           }
         ],
@@ -591258,7 +591358,7 @@
         "sources": [
           {
             "path": "combinatorics/ODD_PRIME_CODES.md",
-            "sha256": "f7ac4fbe9eb5b36f648231b704d186f990cdec20e67204dea65918a8b084ec35",
+            "sha256": "bb399ec753e227fec1404e75cf2829b282d7534ac47c2eb76edd6a63f4081635",
             "locator": "The single Fourier coefficient question, coefficient formula"
           }
         ],
@@ -591276,7 +591376,7 @@
         "sources": [
           {
             "path": "combinatorics/ODD_PRIME_CODES.md",
-            "sha256": "f7ac4fbe9eb5b36f648231b704d186f990cdec20e67204dea65918a8b084ec35",
+            "sha256": "bb399ec753e227fec1404e75cf2829b282d7534ac47c2eb76edd6a63f4081635",
             "locator": "One moving vertex and the price of a scalar, support containment"
           }
         ],
@@ -591296,11 +591396,64 @@
         "sources": [
           {
             "path": "combinatorics/ODD_PRIME_CODES.md",
-            "sha256": "f7ac4fbe9eb5b36f648231b704d186f990cdec20e67204dea65918a8b084ec35",
+            "sha256": "bb399ec753e227fec1404e75cf2829b282d7534ac47c2eb76edd6a63f4081635",
             "locator": "The single Fourier coefficient question"
+          },
+          {
+            "path": "combinatorics/ODD_PRIME_ORIENTATION.md",
+            "sha256": "0ee3d08ee6102c4055655866ddb8357225c2aac60e36183c068d589a17f0e5ff",
+            "locator": "A single-coefficient criterion"
           }
         ],
-        "next_action": "Seek a compatible signed Pfaffian formula over the odd field, including its unit and basis choices, or a mechanism avoiding squared readings. Integral-weight Hecke translates have bounded rank."
+        "next_action": "Compare one proposed coefficient to the marked localization (2) on the required rows. Test support, alternating cycle products and the moving scalar separately. The level-44 and level-108 examples exclude specific comparisons only."
+      },
+      {
+        "id": "CERT-COMB-ODD-THETA-TESTS",
+        "title": "Exact 11a1 ternary sums and lattice counts",
+        "scope": "The generator and curve checks, comparison of the Manin path at 67·757, the pair and theta tables and the four-prime sum at 4,554,767,017 in the two ternary tests.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_odd_orientation.py",
+            "sha256": "700536c89a74d2dc810a2bc0adeb57089a56a5a34f4bf2926255eec2331b531b",
+            "locator": "All assertions, test inputs, weights and theta Gram matrices"
+          },
+          {
+            "path": "combinatorics/replay/odd_four.cpp",
+            "sha256": "ae727c96881b883ff19baa3b7eae356eec1374c70f48315bbfff6fe7859f06ae",
+            "locator": "Integer half sum with the supplied edge and weight tables"
+          },
+          {
+            "path": "combinatorics/ODD_PRIME_ORIENTATION.md",
+            "sha256": "0ee3d08ee6102c4055655866ddb8357225c2aac60e36183c068d589a17f0e5ff",
+            "locator": "Replay, parameters and finite domain"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "GAP-COMB-ODD-SIGNED-FORM",
+        "title": "A form satisfying the simultaneous orientation and balance tests",
+        "scope": "For each odd prime ℓ find a fixed half-integral-weight form and a cyclic twist prime set as in the localization theorem, with a fixed squarefree multiplier and predetermined separable normalizations satisfying both orientation tests, expansion (5) and conditional balance on every finite pool.",
+        "topic": "combinatorics",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "sources": [
+          {
+            "path": "combinatorics/ODD_PRIME_ORIENTATION.md",
+            "sha256": "0ee3d08ee6102c4055655866ddb8357225c2aac60e36183c068d589a17f0e5ff",
+            "locator": "A single-coefficient criterion"
+          }
+        ],
+        "next_action": "On a candidate prime subclass with compatible index congruences, check two-prime support and vanishing four-Pfaffians of its signed pair coefficients before attempting the larger expansions."
       },
       {
         "id": "GAP-COMB-KERNEL-AFFINE",
@@ -903626,7 +903779,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/ODD_PRIME_CODES.md",
-          "sha256": "f7ac4fbe9eb5b36f648231b704d186f990cdec20e67204dea65918a8b084ec35",
+          "sha256": "bb399ec753e227fec1404e75cf2829b282d7534ac47c2eb76edd6a63f4081635",
           "locator": "An alternating matrix for cyclic twists"
         },
         "assessment": "Choose a Frobenius class with common evaluations at the exceptional places. Use one transverse class per vertex and reciprocity. Restrict independent cocycles to the compositum and count their coinvariants up to common scalar. A separate residue label fixes bases."
@@ -903642,7 +903795,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/ODD_PRIME_CODES.md",
-          "sha256": "f7ac4fbe9eb5b36f648231b704d186f990cdec20e67204dea65918a8b084ec35",
+          "sha256": "bb399ec753e227fec1404e75cf2829b282d7534ac47c2eb76edd6a63f4081635",
           "locator": "A determinant identity for one weight-two form"
         },
         "assessment": "The empty-index unit forces base vanishing by reciprocity and the independent cocycle calculation. The three rank-zero recurrences give a column of the adjugate, even at singular matrices."
@@ -903657,7 +903810,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/ODD_PRIME_CODES.md",
-          "sha256": "f7ac4fbe9eb5b36f648231b704d186f990cdec20e67204dea65918a8b084ec35",
+          "sha256": "bb399ec753e227fec1404e75cf2829b282d7534ac47c2eb76edd6a63f4081635",
           "locator": "Curves for every odd prime, A ternary computation"
         },
         "assessment": "Use a rational point of order t dividing the point counts, the count at two and Serre’s semistable criterion. Inertia supplies the full unipotent subgroup and an independent conjugate. Sum the four-prime symbol by continued fractions."
@@ -903672,7 +903825,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/ODD_PRIME_CODES.md",
-          "sha256": "f7ac4fbe9eb5b36f648231b704d186f990cdec20e67204dea65918a8b084ec35",
+          "sha256": "bb399ec753e227fec1404e75cf2829b282d7534ac47c2eb76edd6a63f4081635",
           "locator": "One moving vertex and the price of a scalar"
         },
         "assessment": "Kernel lines force a strong blocking set. Project its hyperplane sections for the upper bound. An ordered alternating block supplies scalar cosets. Count available supports through a low-multiplicity point or line in dimensions two and three."
@@ -903690,7 +903843,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/ODD_PRIME_CODES.md",
-          "sha256": "f7ac4fbe9eb5b36f648231b704d186f990cdec20e67204dea65918a8b084ec35",
+          "sha256": "bb399ec753e227fec1404e75cf2829b282d7534ac47c2eb76edd6a63f4081635",
           "locator": "Reading linear codes by polarization, Reading arbitrary maps"
         },
         "assessment": "Normalize by a nonzero anchor. Realize Y+L and Y−L as signed rows up to fixed scalar, then subtract their normalized squares. For finite maps use affine determinants of F+1 and F−1 with a shared identity minor."
@@ -903705,10 +903858,80 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/ODD_PRIME_CODES.md",
-          "sha256": "f7ac4fbe9eb5b36f648231b704d186f990cdec20e67204dea65918a8b084ec35",
+          "sha256": "bb399ec753e227fec1404e75cf2829b282d7534ac47c2eb76edd6a63f4081635",
           "locator": "The single Fourier coefficient question"
         },
         "assessment": "The readings are evaluations on Hecke translates. All larger minors vanish before scaling and remain zero on integral reduction."
+      },
+      {
+        "id": "RULE-COMB-ODD-SIGNED-LOCALIZATION",
+        "premises": [
+          "COMB-ODD-TWIST-GRAPH",
+          "COMB-ODD-KURIHARA",
+          "COMB-ODD-TWO-LEVELS",
+          "COMB-ODD-PFAFFIAN-COSTS",
+          "EXT-COMB-ODD-RANK-ZERO"
+        ],
+        "conclusion": "COMB-ODD-SIGNED-LOCALIZATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/ODD_PRIME_ORIENTATION.md",
+          "sha256": "0ee3d08ee6102c4055655866ddb8357225c2aac60e36183c068d589a17f0e5ff",
+          "locator": "One localization, (1)–(2) and the code corollary. Basis changes and the comparison at 27"
+        },
+        "assessment": "Take a marked column of the odd adjugate, evaluate the dual line and localize at a fresh prime. A valid mark realizes each nonzero cofactor row up to fixed scalar. A zero triple supplies a zero reading."
+      },
+      {
+        "id": "RULE-COMB-ODD-ORIENTATION",
+        "premises": [
+          "COMB-ODD-TWIST-GRAPH",
+          "COMB-ODD-KURIHARA",
+          "COMB-ODD-PFAFFIAN-COSTS"
+        ],
+        "conclusion": "COMB-ODD-ORIENTATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/ODD_PRIME_ORIENTATION.md",
+          "sha256": "0ee3d08ee6102c4055655866ddb8357225c2aac60e36183c068d589a17f0e5ff",
+          "locator": "Recovering the orientation, (3). A single-coefficient criterion, (5) and the cycle test"
+        },
+        "assessment": "Ratios on nonadjacent pairs yield one multiplicative function. Triangles and four-Pfaffians force the identity over a prime field. Expansion gives the larger coefficients and balance gives the column law."
+      },
+      {
+        "id": "RULE-COMB-ODD-THETA-TESTS",
+        "premises": [
+          "COMB-ODD-KURIHARA",
+          "COMB-ODD-TWO-LEVELS",
+          "EXT-ARITH-HECKE-THETA-TATE-MODULAR",
+          "CERT-COMB-ODD-THETA-TESTS"
+        ],
+        "conclusion": "COMB-ODD-THETA-TESTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/ODD_PRIME_ORIENTATION.md",
+          "sha256": "0ee3d08ee6102c4055655866ddb8357225c2aac60e36183c068d589a17f0e5ff",
+          "locator": "Two weight-three-halves tests, (4), rectangle obstruction and replay"
+        },
+        "assessment": "Compare row valuations for the two possible unit cases. The resolvent identifies the conjugacy class. On the second rectangle the missing edge and vanishing quadruple force a singular cross matrix."
+      },
+      {
+        "id": "RULE-GAP-COMB-ODD-SINGLE-COEFFICIENT",
+        "premises": [
+          "COMB-ODD-ORIENTATION",
+          "GAP-COMB-ODD-SIGNED-FORM"
+        ],
+        "conclusion": "GAP-COMB-ODD-SINGLE-COEFFICIENT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/ODD_PRIME_ORIENTATION.md",
+          "sha256": "0ee3d08ee6102c4055655866ddb8357225c2aac60e36183c068d589a17f0e5ff",
+          "locator": "A single-coefficient criterion, conclusion from the two tests and balance"
+        },
+        "assessment": "The signed comparison and balance imply the code law by the coefficient criterion. Existence of such a form is a separate open sufficient condition."
       },
       {
         "id": "RULE-ARITH-LEHMER-E8-SHARING",
@@ -1060858,6 +1061081,14 @@
                 "CERT-ARITH-HECKE-THETA-TATE",
                 "ARITH-HECKE-THETA-TATE-27"
               ]
+            },
+            {
+              "path": "combinatorics/ODD_PRIME_ORIENTATION.md",
+              "locator": "Two weight-three-halves tests, §2.1, the ternary forms and Table 1",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-ODD-THETA-TESTS"
+              ]
             }
           ]
         },
@@ -1061016,6 +1061247,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-HECKE-THETA-TATE-MODULAR"
+              ]
+            },
+            {
+              "path": "combinatorics/ODD_PRIME_ORIENTATION.md",
+              "locator": "Two weight-three-halves tests, Remark 7.10 and Theorem 7.17 after adjoining a square",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-ODD-THETA-TESTS"
               ]
             }
           ]
@@ -1071101,6 +1071340,14 @@
               "nodes": [
                 "EXT-COMB-ODD-RANK-ZERO"
               ]
+            },
+            {
+              "path": "combinatorics/ODD_PRIME_ORIENTATION.md",
+              "locator": "One localization, §2.1 (1)–(3), dual factor in Remark 2.2 and Theorem 3.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-ODD-SIGNED-LOCALIZATION"
+              ]
             }
           ]
         },
@@ -1071150,6 +1071397,58 @@
               "role": "context",
               "nodes": [
                 "COMB-UBC-LAYER-POOL"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-ODD-BOUSSAIRI-CHERGUI",
+          "title": "Skew-symmetric matrices and their principal minors",
+          "citation": "Abderrahim Boussaïri and Brahim Chergui, arXiv:1403.0095v2, Theorem 7 and following example.",
+          "identifiers": {
+            "arxiv": "1403.0095"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1403.0095#page=4"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Checked density, HL-indecomposability, characteristic and equality of minors through order four. The proof in the note uses a separate extension hypothesis and zero data.",
+          "uses": [
+            {
+              "path": "combinatorics/ODD_PRIME_ORIENTATION.md",
+              "locator": "Recovering the orientation, finite dense comparison",
+              "role": "context",
+              "nodes": [
+                "COMB-ODD-ORIENTATION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-ODD-CFKRS",
+          "title": "Integral moments of L-functions",
+          "citation": "J. B. Conrey, D. W. Farmer, J. P. Keating, M. O. Rubinstein and N. C. Snaith, arXiv:math/0206018v3, (5.3.15)–(5.3.18).",
+          "identifiers": {
+            "arxiv": "math/0206018"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/math/0206018v3#page=62"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Checked the conductor-11 series, both congruence lattices, the sign and negative discriminant conditions on pp. 62–63. No moment conjecture or central-value formula is used.",
+          "uses": [
+            {
+              "path": "combinatorics/ODD_PRIME_ORIENTATION.md",
+              "locator": "Two weight-three-halves tests, sign and lattices at 11",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-ODD-THETA-TESTS"
               ]
             }
           ]
@@ -1466021,7 +1466320,7 @@
         },
         {
           "path": "combinatorics/ODD_PRIME_CODES.md",
-          "sha256": "f7ac4fbe9eb5b36f648231b704d186f990cdec20e67204dea65918a8b084ec35",
+          "sha256": "bb399ec753e227fec1404e75cf2829b282d7534ac47c2eb76edd6a63f4081635",
           "role": "proof",
           "claims": [
             "COMB-ODD-TWIST-GRAPH",
@@ -1466047,7 +1466346,7 @@
             {
               "locator": "Theorem (Cyclic twist graph).** There is a positive-density set",
               "kind": "theorem",
-              "line": 39,
+              "line": 41,
               "title": "Theorem (Cyclic twist graph).** There is a positive-density set",
               "nodes": [
                 "COMB-ODD-TWIST-GRAPH"
@@ -1466057,7 +1466356,7 @@
             {
               "locator": "Theorem (Simultaneous modular-symbol identity).** The base",
               "kind": "theorem",
-              "line": 184,
+              "line": 186,
               "title": "Theorem (Simultaneous modular-symbol identity).** The base",
               "nodes": [
                 "COMB-ODD-KURIHARA"
@@ -1466067,7 +1466366,7 @@
             {
               "locator": "Proposition (Two levels suffice).** Use the following single",
               "kind": "proposition",
-              "line": 253,
+              "line": 255,
               "title": "Proposition (Two levels suffice).** Use the following single",
               "nodes": [
                 "COMB-ODD-TWO-LEVELS"
@@ -1466077,7 +1466376,7 @@
             {
               "locator": "Theorem (Scalar costs).** Put \\(d=[\\mathbb F_q^\\times:C]\\).",
               "kind": "theorem",
-              "line": 350,
+              "line": 352,
               "title": "Theorem (Scalar costs).** Put \\(d=[\\mathbb F_q^\\times:C]\\).",
               "nodes": [
                 "COMB-ODD-PFAFFIAN-COSTS"
@@ -1466087,7 +1466386,7 @@
             {
               "locator": "Theorem (Linear codes from one moving prime).** For every odd",
               "kind": "theorem",
-              "line": 495,
+              "line": 497,
               "title": "Theorem (Linear codes from one moving prime).** For every odd",
               "nodes": [
                 "COMB-ODD-CODES"
@@ -1466097,7 +1466396,7 @@
             {
               "locator": "Theorem (Finite maps).** For every odd prime \\(\\ell\\), every",
               "kind": "theorem",
-              "line": 543,
+              "line": 545,
               "title": "Theorem (Finite maps).** For every odd prime \\(\\ell\\), every",
               "nodes": [
                 "COMB-ODD-CODES"
@@ -1466107,7 +1466406,7 @@
             {
               "locator": "Proposition (Integral-weight obstruction).** Let \\(f\\) be one",
               "kind": "proposition",
-              "line": 605,
+              "line": 607,
               "title": "Proposition (Integral-weight obstruction).** Let \\(f\\) be one",
               "nodes": [
                 "COMB-ODD-HECKE-RANK"
@@ -1466313,6 +1466612,120 @@
           ],
           "gaps": [],
           "explanation": "Rank and support replay on the complete lists at 9, 11 and 12 and lattice pair checks at 9.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/ODD_PRIME_ORIENTATION.md",
+          "sha256": "0ee3d08ee6102c4055655866ddb8357225c2aac60e36183c068d589a17f0e5ff",
+          "role": "proof",
+          "claims": [
+            "COMB-ODD-SIGNED-LOCALIZATION",
+            "COMB-ODD-ORIENTATION",
+            "COMB-ODD-THETA-TESTS"
+          ],
+          "dependencies": [
+            "COMB-ODD-TWIST-GRAPH",
+            "COMB-ODD-KURIHARA",
+            "COMB-ODD-TWO-LEVELS",
+            "COMB-ODD-PFAFFIAN-COSTS",
+            "EXT-COMB-ODD-RANK-ZERO",
+            "EXT-ARITH-HECKE-THETA-TATE-MODULAR",
+            "CERT-COMB-ODD-THETA-TESTS"
+          ],
+          "gaps": [
+            "GAP-COMB-ODD-SINGLE-COEFFICIENT",
+            "GAP-COMB-ODD-SIGNED-FORM"
+          ],
+          "explanation": "Signed cohomological readings, reconstruction from zeros, two ternary obstructions and a sufficient coefficient criterion.",
+          "statements": [
+            {
+              "locator": "Theorem (Signed localization).** For every such set and mark,",
+              "kind": "theorem",
+              "line": 58,
+              "title": "Theorem (Signed localization).** For every such set and mark,",
+              "nodes": [
+                "COMB-ODD-SIGNED-LOCALIZATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Codes from a single class per coordinate).** For each",
+              "kind": "corollary",
+              "line": 96,
+              "title": "Corollary (Codes from a single class per coordinate).** For each",
+              "nodes": [
+                "COMB-ODD-SIGNED-LOCALIZATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Orientation from vanishing).** Suppose \\(A\\) is alternating",
+              "kind": "theorem",
+              "line": 176,
+              "title": "Theorem (Orientation from vanishing).** Suppose \\(A\\) is alternating",
+              "nodes": [
+                "COMB-ODD-ORIENTATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Pencil obstruction).** No fixed combination",
+              "kind": "proposition",
+              "line": 289,
+              "title": "Proposition (Pencil obstruction).** No fixed combination",
+              "nodes": [
+                "COMB-ODD-THETA-TESTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Rectangle obstruction).** On all nonidentity",
+              "kind": "proposition",
+              "line": 332,
+              "title": "Proposition (Rectangle obstruction).** On all nonidentity",
+              "nodes": [
+                "COMB-ODD-THETA-TESTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Coefficient comparison and uniformity).** The following",
+              "kind": "proposition",
+              "line": 404,
+              "title": "Proposition (Coefficient comparison and uniformity).** The following",
+              "nodes": [
+                "COMB-ODD-ORIENTATION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_odd_orientation.py",
+          "sha256": "700536c89a74d2dc810a2bc0adeb57089a56a5a34f4bf2926255eec2331b531b",
+          "role": "evidence",
+          "claims": [
+            "CERT-COMB-ODD-THETA-TESTS",
+            "COMB-ODD-THETA-TESTS"
+          ],
+          "dependencies": [
+            "COMB-ODD-TWO-LEVELS"
+          ],
+          "gaps": [],
+          "explanation": "Check all prime, lattice, Manin and weighted symbol inputs for the two ternary obstructions.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/replay/odd_four.cpp",
+          "sha256": "ae727c96881b883ff19baa3b7eae356eec1374c70f48315bbfff6fe7859f06ae",
+          "role": "evidence",
+          "claims": [
+            "CERT-COMB-ODD-THETA-TESTS",
+            "COMB-ODD-THETA-TESTS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Evaluate the four-prime half sum in unsigned 64-bit arithmetic with tables from the Sage driver.",
           "statements": []
         }
       ]

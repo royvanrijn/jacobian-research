@@ -4,7 +4,9 @@ Fix an odd prime \(\ell\) and put \(k=\mathbb F_\ell\). For this
 alphabet a single weight-two form suffices for the constructions
 below. The arithmetic reading is a **Kurihara number**, a weighted
 sum of modular symbols of that form indexed by a squarefree conductor.
-It need not be a Fourier coefficient.
+It need not be a Fourier coefficient. Keeping the underlying
+class instead gives [one signed localization per coordinate](ODD_PRIME_ORIENTATION.md#one-localization)
+for all linear codes, with no affine restriction.
 
 * One moving prime gives the uniform law on any labelled linear
   code with two sums per coordinate and one common denominator.
@@ -629,7 +631,12 @@ On the half-integral-weight side the Hecke relation is at \(r^2\),
 so this argument does not bound readings at squarefree multiples
 by \(r\). A signed single-coefficient identity on that side, or
 another construction outside the rank obstruction, remains open
-here. So does the optimal pool for the two-sum model of (2).
-Neither (1) nor a Selmer vanishing test determines a signed square
-root. No statement about entire Tate–Shafarevich groups follows
-from the dimensions in this note alone.
+here. The [orientation criterion](ODD_PRIME_ORIENTATION.md#a-single-coefficient-criterion)
+separates agreement on pairs and quadruples, compatibility on larger
+sets and balance of the moving scalar. The
+[ternary obstructions](ODD_PRIME_ORIENTATION.md#two-weight-three-halves-tests)
+rule out specific comparisons for the forms at levels 44 and 108.
+The optimal pool for the two-sum model of (2) is also open.
+An individual determinant or Selmer vanishing test supplies no sign.
+No statement about entire Tate–Shafarevich groups follows from the
+dimensions in this note alone.

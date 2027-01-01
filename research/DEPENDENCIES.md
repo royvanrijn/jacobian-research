@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 25214 claim/source nodes, 19830 implication rules and 157 documented equivalence components. conditional: 312; falsified: 55; open: 1051; proved: 23796.
+The graph contains 25219 claim/source nodes, 19834 implication rules and 157 documented equivalence components. conditional: 312; falsified: 55; open: 1052; proved: 23800.
 
-The complete endpoint inventory contains 1265 records. Curated topic obligation lists omit 161 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 1266 records. Curated topic obligation lists omit 162 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -38,10 +38,10 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Dixmier and Weyl algebras | 33 | 8 | 2 | 23 | 1 | 11 |
 | Meridional rank | 26 | 3 | 3 | 20 | 4 | 4 |
 | Arithmetic fibres, discriminants and restricted-prime sums | 712 | 156 | 3 | 553 | 72 | 340 |
-| Combinatorics | 21 | 0 | 4 | 17 | 2 | 8 |
+| Combinatorics | 22 | 0 | 4 | 18 | 3 | 7 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
 | Set theory and determinacy | 6 | 0 | 0 | 6 | 0 | 3 |
-| **Distinct endpoints** | 1265 | 320 | 34 | 911 | 161 | 513 |
+| **Distinct endpoints** | 1266 | 320 | 34 | 912 | 162 | 512 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -15375,6 +15375,8 @@ A table of ten primes turns binary minors of order at most two into rank-zero tw
 
 For each odd prime ℓ, a fixed weight-two form reads linear codes using two Kurihara modular-symbol sums per coordinate and a shared denominator. Several moving primes give all finite maps under affine restrictions. This uses Kurihara and Sakamoto’s rank-zero system. A single squarefree coefficient reading in half-integral weight remains open.
 
+One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.
+
 For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.
 
 Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.
@@ -15548,6 +15550,9 @@ The rank-four weights give a strict comparison at every positively charged verte
 | [COMB-ODD-PFAFFIAN-COSTS](combinatorics/ODD_PRIME_CODES.md) | proved | partial | none in declared routes |
 | [COMB-ODD-CODES](combinatorics/ODD_PRIME_CODES.md) | proved | partial | none in declared routes |
 | [COMB-ODD-HECKE-RANK](combinatorics/ODD_PRIME_CODES.md) | proved | partial | none in declared routes |
+| [COMB-ODD-SIGNED-LOCALIZATION](combinatorics/ODD_PRIME_ORIENTATION.md) | proved | partial | none in declared routes |
+| [COMB-ODD-ORIENTATION](combinatorics/ODD_PRIME_ORIENTATION.md) | proved | partial | none in declared routes |
+| [COMB-ODD-THETA-TESTS](combinatorics/ODD_PRIME_ORIENTATION.md) | proved | partial | none in declared routes |
 | [COMB-THETA-NONZERO-LAWS](combinatorics/THETA_GRAPH.md) | proved | partial | none in declared routes |
 | [COMB-THETA-CUTS](combinatorics/THETA_CUTS.md) | proved | partial | none in declared routes |
 | [COMB-THETA-POTTS](combinatorics/THETA_CUTS.md) | proved | partial | none in declared routes |
@@ -15683,7 +15688,7 @@ The rank-four weights give a strict comparison at every positively charged verte
 | GAP-COMB-KEMPE-ADJACENT | mathematical | open | partial | Without a catalogue or the Four Colour Theorem, on every simple sphere triangulation after the small separator reductions with four-colourable contractions, find some edge of type 5,5 or 5,6 and a Kempe class of the double deletion containing both a transfer and a filling. | GAP-COMB-KEMPE-ADJACENT (open) |
 | GAP-COMB-KEMPE-PRESCRIBED | mathematical | falsified | complete | For every simple sphere triangulation and degree-five vertex, every trapped Kempe class on the deletion supplies at most three cuts whose sum extends to a first bit of a proper four-colouring. | none in declared routes |
 | GAP-COMB-KERNEL-AFFINE | mathematical | open | partial | Can uniform four-prime readings on one affine restriction and O(√n) primes attain every 0<R<min(1/2,1−H₂(δ)) for 0<δ<1/2 with full affine span and trivial translation kernel? | GAP-COMB-KERNEL-AFFINE (open) |
-| GAP-COMB-ODD-SINGLE-COEFFICIENT | mathematical | open | partial | For odd prime ℓ, can one fixed half-integral-weight form give uniform words of all labelled linear codes through single normalized squarefree coefficients at fixed multipliers times one moving prime? | GAP-COMB-ODD-SINGLE-COEFFICIENT (open) |
+| GAP-COMB-ODD-SIGNED-FORM | mathematical | open | partial | For each odd prime ℓ find a fixed half-integral-weight form and a cyclic twist prime set as in the localization theorem, with a fixed squarefree multiplier and predetermined separable normalizations satisfying both orientation tests, expansion (5) and conditional balance on every finite pool. | GAP-COMB-ODD-SIGNED-FORM (open) |
 | GAP-COMB-PAIRING-STRICT | mathematical | open | partial | For simple sphere triangulations of order at least nine prove 60L>P without invoking the Four Colour Theorem or an unavoidable catalogue. L is the rank-four star sum and P counts labelled Petersen maps on the dual. | GAP-COMB-PAIRING-STRICT (open) |
 | GAP-COMB-PARITY-CYCLE | mathematical | falsified | complete | In the cubic dual of every simple sphere triangulation, if a perfect matching has exactly two odd complementary cycles joined by a specified matching edge, some alternating cycle through that edge exchanges the matching to one with only even complementary cycles. | none in declared routes |
 | GAP-COMB-PARITY-FIVE | mathematical | open | partial | Give a catalogue-free proof or counterexample. In a simple sphere triangulation of minimum degree five without separating 3- or 4-cycles or a 5-cycle with at least two vertices on each open side, take any degree-five deletion colouring with four rim colours. Choose one of the two partitions in which the singleton pair is nonadjacent and give the centre its bit. The resulting dual matching succeeds or can be made successful by one alternating cycle through one of its two equal-bit spokes. | GAP-COMB-PARITY-FIVE (open) |
@@ -15697,6 +15702,7 @@ The rank-four weights give a strict comparison at every positively charged verte
 | VERIFY-COMB-CODE-LOCAL-PAIRINGS | verification | open | partial | Independently check the reference curve and local lifts in (3)–(6), the disappearance of quadratic terms on new left coordinates and the noncircular construction (7). | VERIFY-COMB-CODE-LOCAL-PAIRINGS (open) |
 | GAP-COMB-TRIFFERENT-RATE | mathematical | open | partial | Does limsup log₃ T_L(N)/N exceed log₃(9/5)/4 for ternary linear trifferent codes? | GAP-COMB-TRIFFERENT-ADDITIVE (open); GAP-COMB-TRIFFERENT-PROJECTIVE (open) |
 | GAP-COMB-KEMPE-TRIPLE | mathematical | open | partial | Without invoking the Four Colour Theorem or a catalogue of unavoidable configurations, give a direct argument at a degree-five vertex of a simple sphere triangulation with four-colourable deletion finding some Kempe class and at most three of its cuts whose sum lifts to a first bit with bipartite equal-bit graph. | GAP-COMB-KEMPE-ADJACENT (open); GAP-COMB-PARITY-FIVE (open) |
+| GAP-COMB-ODD-SINGLE-COEFFICIENT | mathematical | open | partial | For odd prime ℓ, can one fixed half-integral-weight form give uniform words of all labelled linear codes through single normalized squarefree coefficients at fixed multipliers times one moving prime? | GAP-COMB-ODD-SIGNED-FORM (open) |
 | GAP-COMB-THETA-CONSECUTIVE | mathematical | open | partial | With the same fixed theta multipliers for a nontrivial code and one fixed eligible residue modulo 1724, does every ordered list of arbitrary finite length occur on consecutive primes of that class? | GAP-COMB-THETA-SHARP-TUPLES (open); GAP-COMB-THETA-SIGNED-TESTS (open) |
 
 ```mermaid
@@ -16225,7 +16231,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 86 routes (421 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 86 routes (426 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

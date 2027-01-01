@@ -1715,6 +1715,8 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | COMB-ODD-CODES | proved | Prime factors per conductor | One-moving-prime linear construction for h≥1 with two sums and a shared denominator | upper: 2(h+1) |  |
 | COMB-ODD-CODES | proved | Relative density | Nonzero anchor among the indicated primes in the one-moving-prime construction | exact: 1−1/ℓ |  |
 | COMB-ODD-HECKE-RANK | proved | Dimension of the span of reduced readings | Fixed integral-weight form and one common moving prime at coprime indices with row and column scaling | upper: dim Hecke span of f |  |
+| COMB-ODD-SIGNED-LOCALIZATION | proved | Minimum universal pool size | One marked localization per coordinate with fixed units and labelled bases over an odd prime field, h≥2 | exact: m(h,ℓ) |  |
+| COMB-ODD-SIGNED-LOCALIZATION | proved | Minimum universal pool size | One marked localization per coordinate with fixed units and labelled bases over an odd prime field, h=1 | exact: 3 |  |
 | COMB-THETA-PARITY-FIELDS | proved | Governing field degree | Nonempty parity support T in the transposition graph at 431, product P_T and dyadic ramification indicator eta_T | exact: 24 |  |
 | COMB-THETA-PARITY-FIELDS | proved | Absolute governing field discriminant | Nonempty parity support T in the transposition graph at 431, product P_T and dyadic ramification indicator eta_T | exact: 2^(24 eta_T)(431 P_T)^12 |  |
 | COMB-THETA-UNIFORM-COUNTS | proved | Euclidean deviation of word counts from M/2^b | Eligible primes in (z,2z] with parameters M, m, S and z as in (4), any binary linear map | upper: 4 M d_m log(2z) (R_m(S)+log(2z))/sqrt(z) |  |

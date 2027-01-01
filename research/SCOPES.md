@@ -134354,6 +134354,8 @@ A table of ten primes turns binary minors of order at most two into rank-zero tw
 
 For each odd prime ℓ, a fixed weight-two form reads linear codes using two Kurihara modular-symbol sums per coordinate and a shared denominator. Several moving primes give all finite maps under affine restrictions. This uses Kurihara and Sakamoto’s rank-zero system. A single squarefree coefficient reading in half-integral weight remains open.
 
+One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.
+
 For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.
 
 Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.
@@ -136388,6 +136390,48 @@ The rank-four weights give a strict comparison at every positively charged verte
 
 **Verification limits:** The argument does not bound squarefree readings of half-integral-weight forms or modular-symbol sums.
 
+### COMB-ODD-SIGNED-LOCALIZATION
+
+[One signed localization per coordinate over every odd prime field](combinatorics/ODD_PRIME_ORIENTATION.md)
+
+**Exact scope:** Under the simultaneous Kurihara identity hypotheses, the negative finite coordinate at r of the marked class on odd S is δ∅ d_(S−i) w_i Pf A[S,r]. With one system for the chosen curve, fixed residue labelling and fixed coordinate units, all labelled linear codes occur uniformly without an affine restriction. The minimum pool through dimension h≥2 is m(h,ℓ), including four at h=2 and ℓ=3. At h=1 it is three.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the rank-zero preprint theorem with its dual singular line. This evaluates one cohomology class. It does not evaluate one Fourier coefficient.
+
+### COMB-ODD-ORIENTATION
+
+[Recovering Pfaffian orientations from pair and quadruple vanishing](combinatorics/ODD_PRIME_ORIENTATION.md)
+
+**Exact scope:** On an alternating graph over an odd prime field with projective column extension, the same edge support and preservation of vanishing four-Pfaffians force B=cTAT for a scalar unit c and diagonal units T. At three one need only test quadruples with a missing edge. With equal pair squares only a global sign and vertex signs remain. The coefficient expansion and conditional balance suffice for the single-coefficient law. If a common moving unit is free, almost every fixed pair of real parameters in the stated rule supplies balance.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The rigidity proof uses extra vertices from the whole prime set. Balance is necessary for the uniform pair column. Existence of a form satisfying the sufficient conditions remains open.
+
+### COMB-ODD-THETA-TESTS
+
+[Ternary support and sign obstructions for two weight-3/2 forms](combinatorics/ODD_PRIME_ORIENTATION.md)
+
+**Exact scope:** For 11a1 at three no linear combination of the specified theta series at levels 44 and 108 matches two-prime Kurihara support on the 2 by 3 rectangle (4), even with local row and column scalings. Its five primes belong to one Frobenius class. On a separate 2 by 2 rectangle the level-44 coefficients have full support but determinant −356, whereas the required cross matrix has rank one.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal SageMath and C++ replay. The sign rectangle uses the wider domain of unipotent primes. Neither test excludes other prime sets or forms. The signed correction conjecture at 27 is separate.
+
 ### COMB-THETA-NONZERO-LAWS
 
 [Uniform codeword laws with all coefficients nonzero](combinatorics/THETA_GRAPH.md)
@@ -138181,6 +138225,7 @@ The rank-four weights give a strict comparison at every positively charged verte
 | COMB-TRIFFERENT-TILT | claim | proved / complete | For a nonzero dual word of block weight w, (7) bounds the logarithm of its correction relative to (2/25)^w using the codimension and projection ranks of its coordinatewise annihilator in the code. | [combinatorics/LINEAR_TRIFFERENT.md](combinatorics/LINEAR_TRIFFERENT.md): A lower bound on each correction, (6)–(7) |
 | COMB-TRIFFERENT-TRIANGLES | claim | proved / complete | For the indicated triangle caps and minimum evaluation weights, (6) gives N≥86006 for two bases at (7,14), ≥58478 at (7,15), ≥43958 at (7,16) and ≥402762 at (8,16). | [combinatorics/PROJECTIVE_TRIFFERENT.md](combinatorics/PROJECTIVE_TRIFFERENT.md): A lower bound from the number of triangles, (4) and (6); [combinatorics/replay/check_trifferent_weights.py](combinatorics/replay/check_trifferent_weights.py): SMALL and triangles |
 | GAP-COMB-KEMPE-PRESCRIBED | gap | falsified / complete | For every simple sphere triangulation and degree-five vertex, every trapped Kempe class on the deletion supplies at most three cuts whose sum extends to a first bit of a proper four-colouring. | [combinatorics/KEMPE_SPAN.md](combinatorics/KEMPE_SPAN.md): Theorem (Failure of the entire span).; [combinatorics/replay/check_kempe_span.py](combinatorics/replay/check_kempe_span.py): Python 3 checker; [combinatorics/replay/check_kempe_cuts.py](combinatorics/replay/check_kempe_cuts.py): Seed and edge data for order 142 |
+| GAP-COMB-ODD-SIGNED-FORM | gap | open / partial | For each odd prime ℓ find a fixed half-integral-weight form and a cyclic twist prime set as in the localization theorem, with a fixed squarefree multiplier and predetermined separable normalizations satisfying both orientation tests, expansion (5) and conditional balance on every finite pool. | [combinatorics/ODD_PRIME_ORIENTATION.md](combinatorics/ODD_PRIME_ORIENTATION.md): A single-coefficient criterion |
 | GAP-COMB-THETA-SHARP-TUPLES | gap | open / partial | For every fixed t>=2 and every prescribed list with the fixed theta multipliers, does the number of ordered tuples of diameter at most lambda times the mean gap satisfy the liminf lower bound (3) of THETA_CONSECUTIVE with a positive constant independent of lambda along arbitrarily small fixed lambda? | [combinatorics/THETA_SHORT_TUPLES.md](combinatorics/THETA_SHORT_TUPLES.md): What the sharper estimate would cost |
 | GAP-COMB-THETA-SIGNED-TESTS | gap | open / partial | For each fixed t>=2 with the same code, multipliers and residue, can one choose a fixed J as in the one-span theorem so that its simultaneous inequalities (2) hold at arbitrarily large X? | [combinatorics/THETA_SHORT_TUPLES.md](combinatorics/THETA_SHORT_TUPLES.md): Theorem (Finite signed tests at one span). |
 | COMB-UBC-MATCHINGS | claim | proved / partial | On even sets of transposition primes at 431, insert 3 exactly when the product is 1 modulo 4. The divided coefficient reads the corresponding principal determinant. New adjacency columns are uniform also within compatible fixed progressions in either residue class. | [../unpublished/universal-binary-codes/main.tex](../unpublished/universal-binary-codes/main.tex): thm:graph, Sections 2 and 6 |
