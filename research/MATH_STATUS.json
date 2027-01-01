@@ -209375,7 +209375,7 @@
             },
             {
               "path": "../unpublished/quantum-entanglement-sha/main.tex",
-              "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+              "sha256": "ac355512bfb21dc254749579f89060cd3216a55d42ed25f6b83d7da59f9109a6",
               "locator": "prescription"
             }
           ]
@@ -209428,12 +209428,12 @@
             },
             {
               "path": "../unpublished/quantum-entanglement-sha/main.tex",
-              "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+              "sha256": "ac355512bfb21dc254749579f89060cd3216a55d42ed25f6b83d7da59f9109a6",
               "locator": "trace"
             },
             {
               "path": "../unpublished/quantum-entanglement-sha/main.tex",
-              "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+              "sha256": "ac355512bfb21dc254749579f89060cd3216a55d42ed25f6b83d7da59f9109a6",
               "locator": "cut"
             }
           ]
@@ -209537,7 +209537,7 @@
             },
             {
               "path": "../unpublished/quantum-entanglement-sha/main.tex",
-              "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+              "sha256": "ac355512bfb21dc254749579f89060cd3216a55d42ed25f6b83d7da59f9109a6",
               "locator": "main"
             }
           ]
@@ -209566,7 +209566,7 @@
             },
             {
               "path": "../unpublished/quantum-entanglement-sha/main.tex",
-              "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+              "sha256": "ac355512bfb21dc254749579f89060cd3216a55d42ed25f6b83d7da59f9109a6",
               "locator": "erasure"
             }
           ]
@@ -209627,7 +209627,7 @@
             },
             {
               "path": "../unpublished/quantum-entanglement-sha/main.tex",
-              "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+              "sha256": "ac355512bfb21dc254749579f89060cd3216a55d42ed25f6b83d7da59f9109a6",
               "locator": "index"
             }
           ]
@@ -209651,7 +209651,7 @@
           "sources": [
             {
               "path": "../unpublished/quantum-entanglement-sha/main.tex",
-              "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+              "sha256": "ac355512bfb21dc254749579f89060cd3216a55d42ed25f6b83d7da59f9109a6",
               "locator": "ineq"
             }
           ]
@@ -209675,7 +209675,7 @@
           "sources": [
             {
               "path": "../unpublished/quantum-entanglement-sha/main.tex",
-              "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+              "sha256": "ac355512bfb21dc254749579f89060cd3216a55d42ed25f6b83d7da59f9109a6",
               "locator": "saturation"
             }
           ]
@@ -209699,7 +209699,7 @@
           "sources": [
             {
               "path": "../unpublished/quantum-entanglement-sha/main.tex",
-              "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+              "sha256": "ac355512bfb21dc254749579f89060cd3216a55d42ed25f6b83d7da59f9109a6",
               "locator": "weights"
             }
           ]
@@ -209723,8 +209723,45 @@
           "sources": [
             {
               "path": "../unpublished/quantum-entanglement-sha/main.tex",
-              "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+              "sha256": "ac355512bfb21dc254749579f89060cd3216a55d42ed25f6b83d7da59f9109a6",
               "locator": "transition"
+            }
+          ]
+        },
+        {
+          "id": "COMB-SHA-JOINT-DISTANCE",
+          "title": "Minimum distance and the erasure transition in one Sha ensemble",
+          "state": "proved",
+          "scope": "In the conditioned graph ensemble (5.1), take 0<δ<1/2, 0<r≤1−H₂(δ)−δ log₂ 3, k=floor(rn), d=ceil(δn). Outside conditional prime probability Oδ(n^(−1/2) 2^(−n(1−r−H₂(δ)−δ log₂ 3))), m(R)+m(T)=m(R∪T) simultaneously for every |T|<d. Conditioning on purity to d preserves the independent-erasure limits of Theorem 5.1. The finite height theorems use separate direct sampling.",
+          "canonical_source": "../unpublished/quantum-entanglement-sha/main.tex",
+          "checker": "../unpublished/quantum-entanglement-sha/verify.py",
+          "artifact_hash": "sha256:c118ce7683a88fa1b4983ec99e2d4bbce6f6a18f12273f95f1f7183610b410a3",
+          "evidence": [
+            "../unpublished/quantum-entanglement-sha/verify.py",
+            "../unpublished/quantum-entanglement-sha/certificate.txt"
+          ],
+          "proof_type": "written with finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Corollary 7.2 conditions on the full-rank reference block. Internal Python replay on 1,719 full-rank graph cases through five total sites and 21,306 erasure patterns. The finite checks do not prove the prime limits.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "sha256": "ac355512bfb21dc254749579f89060cd3216a55d42ed25f6b83d7da59f9109a6",
+              "locator": "jointgv"
+            },
+            {
+              "path": "../unpublished/quantum-entanglement-sha/verify.py",
+              "sha256": "c118ce7683a88fa1b4983ec99e2d4bbce6f6a18f12273f95f1f7183610b410a3",
+              "locator": "graph_codes, reference-block conditional weight means and physical erasure checks"
+            },
+            {
+              "path": "../unpublished/quantum-entanglement-sha/certificate.txt",
+              "sha256": "c2df71254a83c843890a7858e1bdfba1e9506ff6a314f72a14916ac387886c32",
+              "locator": "Input for the separate example checks in the shared replay"
             }
           ]
         },
@@ -209742,17 +209779,17 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Internal proof by local comparison in Lemma 6.1 and binary inversion in Proposition 7.1. The factor product may vary with the cut.",
+          "verification_note": "Internal proof by local comparison in Lemma 6.1 and binary inversion in Proposition 8.1. The factor product may vary with the cut.",
           "dependency_coverage": "partial",
           "sources": [
             {
               "path": "../unpublished/quantum-entanglement-sha/main.tex",
-              "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+              "sha256": "ac355512bfb21dc254749579f89060cd3216a55d42ed25f6b83d7da59f9109a6",
               "locator": "calibrate"
             },
             {
               "path": "../unpublished/quantum-entanglement-sha/main.tex",
-              "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+              "sha256": "ac355512bfb21dc254749579f89060cd3216a55d42ed25f6b83d7da59f9109a6",
               "locator": "add"
             }
           ]
@@ -209764,7 +209801,7 @@
           "scope": "Twelve explicit primes of product 208323300714268452175067528916838344437 and 66 auxiliary primes give all three Choi entropy and erasure profiles over the quadratic field of the product. The five-qubit scale is four, the two CSS scales are two. Every balanced cut of the five-qubit Choi state has rank zero and two-primary Sha C₄^12. The weight-three nontrivial undetected Pauli counts are 30, 21 and 39.",
           "canonical_source": "../unpublished/quantum-entanglement-sha/main.tex",
           "checker": "../unpublished/quantum-entanglement-sha/verify.py",
-          "artifact_hash": "sha256:6653643b22c2d9d3212d05f0efddfec2343c98405ad5e4e54dee470331de390c",
+          "artifact_hash": "sha256:c118ce7683a88fa1b4983ec99e2d4bbce6f6a18f12273f95f1f7183610b410a3",
           "evidence": [
             "../unpublished/quantum-entanglement-sha/verify.py",
             "../unpublished/quantum-entanglement-sha/certificate.txt"
@@ -209779,12 +209816,12 @@
           "sources": [
             {
               "path": "../unpublished/quantum-entanglement-sha/main.tex",
-              "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+              "sha256": "ac355512bfb21dc254749579f89060cd3216a55d42ed25f6b83d7da59f9109a6",
               "locator": "examples"
             },
             {
               "path": "../unpublished/quantum-entanglement-sha/verify.py",
-              "sha256": "6653643b22c2d9d3212d05f0efddfec2343c98405ad5e4e54dee470331de390c",
+              "sha256": "c118ce7683a88fa1b4983ec99e2d4bbce6f6a18f12273f95f1f7183610b410a3",
               "locator": "Full rational descent replay and binary checks on all site subsets"
             },
             {
@@ -209988,6 +210025,11 @@
               "path": "combinatorics/QUANTUM_CODES.md",
               "sha256": "f982db745003ae97b13fff76d768403cf5e8463994523793f783b11f99c5bc24",
               "locator": "The arithmetic input and Theorem 1, (1)–(4), including the X and Y interchange and rounding"
+            },
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "sha256": "ac355512bfb21dc254749579f89060cd3216a55d42ed25f6b83d7da59f9109a6",
+              "locator": "gv"
             }
           ],
           "bounds": [
@@ -210043,6 +210085,16 @@
               "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
               "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15",
               "locator": "gp wrapper for PARI/GP"
+            },
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "sha256": "ac355512bfb21dc254749579f89060cd3216a55d42ed25f6b83d7da59f9109a6",
+              "locator": "Section 7.2, the five-cycle and the pair readings at q=3"
+            },
+            {
+              "path": "../unpublished/quantum-entanglement-sha/verify.py",
+              "sha256": "c118ce7683a88fa1b4983ec99e2d4bbce6f6a18f12273f95f1f7183610b410a3",
+              "locator": "check_cycle, ten independent pair rank tests at q=3"
             }
           ],
           "bounds": [
@@ -210076,6 +210128,16 @@
               "path": "combinatorics/QUANTUM_CODES.md",
               "sha256": "f982db745003ae97b13fff76d768403cf5e8463994523793f783b11f99c5bc24",
               "locator": "Theorem 2, (5)–(6), the disjoint-support character sum, degree-384 calculation and Chebotarev estimates"
+            },
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "sha256": "ac355512bfb21dc254749579f89060cd3216a55d42ed25f6b83d7da59f9109a6",
+              "locator": "cutoffs"
+            },
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "sha256": "ac355512bfb21dc254749579f89060cd3216a55d42ed25f6b83d7da59f9109a6",
+              "locator": "smallpool"
             }
           ],
           "bounds": [
@@ -214582,7 +214644,7 @@
         "For zero-offset pools at 431 the good even subproducts have the full labelled interlace law. More than three quarters implies all. The typical fraction has a Gaussian limit after rescaling. At full qualification the multiquadratic group has binary length m·2^(m−1) for m≥2. The invariant factors are uniform through four primes. Five primes give exactly eleven types, determined by (23)–(25) from compatible rational cochains. Formula (19) still applies beyond five.",
         "Every binary matroid occurs on one 431 twist family. The four-Selmer images give the Tutte exponents and all minors. Over one real quadratic field, twice the connectivity counts exact order-four factors in the finite part of two-primary Sha. Signed eight-Selmer images give flow tests. The four-colour criterion still requires strict positivity.",
         "One family of twists over one real quadratic field records every cut entropy of a pure qubit stabilizer state. For a stabilizer code the order-four multiplicities give the logical dimension supported on each erased set and the optimal recovery fidelity. Locating the logical classes uses marked Selmer images.",
-        "The labelled multiplicities also give the support distributions of undetected Pauli errors. The two erasure thresholds concern a conditioned prime ensemble with the prime limit taken first. An affine choice of extra twist factors gives explicit five-qubit, Steane and Shor examples over a single field. Saturation determines the whole two-primary group.",
+        "The labelled multiplicities also give the support distributions of undetected Pauli errors. The two erasure thresholds concern a conditioned prime ensemble with the prime limit taken first. At the quantum Gilbert–Varshamov rate, all erasures below the target distance are simultaneously correctable with high conditional prime density. An affine choice of extra twist factors gives explicit five-qubit, Steane and Shor examples over a single field. Saturation determines the whole two-primary group.",
         "One moving prime gives quantum stabilizer codes up to the Gilbert–Varshamov rate. Fix the binary code first. At 431 the full pairing and the pair readings each work on any edgeless pool, with relative success density tending to one. The shorter simultaneous cutoff uses Dedekind GRH.",
         "For a preselected zero-offset pool at 431, clique counts on at most 2k vertices give two possible maximal qualifying sizes near k=2log₂ M−2log₂log₂ M+O(1) in the stated ranges. Almost every eligible q gives rank zero with exact two-primary order in degree 2^(√((log₂ X)/2)+O(1)) on Dedekind GRH with O(M²)-bit primes. Unconditional constructions give shorter prefixes or degree 2^(√(log₂ X)+O(1)) on specially chosen blocks with much larger allowed heights. Prior choice by itself is insufficient.",
         "For single higher bits with one moving prime and O(√n) fixed primes, random restrictions cost j√(2k) to leading order between successive rank probabilities at the rates of S6. Third bits cost one unit above 105/256 and two above 3885/8192 through the next threshold under S10. A common pair realizes planes, so general third bits reach 63/128 at two units. S9 gives unconditional sharp intervals. The intervening bands remain open for arbitrary selectors.",
@@ -917029,7 +917091,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/quantum-entanglement-sha/main.tex",
-          "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+          "sha256": "ac355512bfb21dc254749579f89060cd3216a55d42ed25f6b83d7da59f9109a6",
           "locator": "ineq"
         }
       },
@@ -917044,7 +917106,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/quantum-entanglement-sha/main.tex",
-          "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+          "sha256": "ac355512bfb21dc254749579f89060cd3216a55d42ed25f6b83d7da59f9109a6",
           "locator": "saturation"
         }
       },
@@ -917059,7 +917121,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/quantum-entanglement-sha/main.tex",
-          "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+          "sha256": "ac355512bfb21dc254749579f89060cd3216a55d42ed25f6b83d7da59f9109a6",
           "locator": "weights"
         }
       },
@@ -917076,8 +917138,24 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/quantum-entanglement-sha/main.tex",
-          "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+          "sha256": "ac355512bfb21dc254749579f89060cd3216a55d42ed25f6b83d7da59f9109a6",
           "locator": "transition"
+        }
+      },
+      {
+        "id": "RULE-COMB-SHA-JOINT-DISTANCE",
+        "premises": [
+          "COMB-SHA-ERASURE-TRANSITION",
+          "COMB-STABILIZER-ERASURES",
+          "COMB-CT-QUANTUM-GV"
+        ],
+        "conclusion": "COMB-SHA-JOINT-DISTANCE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "../unpublished/quantum-entanglement-sha/main.tex",
+          "sha256": "ac355512bfb21dc254749579f89060cd3216a55d42ed25f6b83d7da59f9109a6",
+          "locator": "jointgv"
         }
       },
       {
@@ -917091,7 +917169,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/quantum-entanglement-sha/main.tex",
-          "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+          "sha256": "ac355512bfb21dc254749579f89060cd3216a55d42ed25f6b83d7da59f9109a6",
           "locator": "calibrate"
         }
       },
@@ -917111,7 +917189,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/quantum-entanglement-sha/main.tex",
-          "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+          "sha256": "ac355512bfb21dc254749579f89060cd3216a55d42ed25f6b83d7da59f9109a6",
           "locator": "examples"
         }
       },
@@ -917126,7 +917204,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/quantum-entanglement-sha/main.tex",
-          "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+          "sha256": "ac355512bfb21dc254749579f89060cd3216a55d42ed25f6b83d7da59f9109a6",
           "locator": "main"
         }
       },
@@ -952194,6 +952272,14 @@
               "nodes": [
                 "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
                 "COMB-CT-REVERSE-CHARACTER"
+              ]
+            },
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "locator": "bibitem CFT Chapter V, Theorem 5.3, the Artin map on principal ideles and surjectivity for the cubic field characters.",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-CT-QUANTUM-HEIGHT"
               ]
             }
           ],
@@ -995108,6 +995194,14 @@
                 "EXT-CM-NEWTON-THORNER-ZAMAN-ABELIAN-SUBGROUP-CHEBOTAREV",
                 "COMB-INTERLACE-INSERTION"
               ]
+            },
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "locator": "bibitem TZ Theorem 1.1 at bounded degree with Stark's descent to one of three fixed quadratic fields.",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-CT-QUANTUM-HEIGHT"
+              ]
             }
           ],
           "verification_basis": "Checked Theorem 1.4 with the same abelian subgroup meeting two classes, the conductor parameter (1-11), and Theorem 3.1 on simplicity of a sufficiently close exceptional zero. The cancellation across the two classes is proved in P14."
@@ -995147,6 +995241,14 @@
               "nodes": [
                 "EXT-CM-NEWTON-STARK-SIMPLE-ZERO-DESCENT",
                 "COMB-INTERLACE-INSERTION"
+              ]
+            },
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "locator": "bibitem Stark Lemma 10, pp. 146–147, real zeros within 1/(16 log |D|) of one descend to a quadratic subfield for a normal extension of Q.",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-CT-QUANTUM-HEIGHT"
               ]
             }
           ]
@@ -1044747,6 +1044849,14 @@
                 "ARITH-HECKE-SHA-SHAPE-CODES",
                 "GAP-ARITH-HECKE-SHA-SHAPE-DENSITY"
               ]
+            },
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "locator": "bibitem Smith Proposition 5.5 and Section 5.2 of v2, moment method. Lemma 7.4 supplies the box and character argument here.",
+              "role": "context",
+              "nodes": [
+                "COMB-CT-QUANTUM-HEIGHT"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1050611,7 +1050721,8 @@
           "urls": [
             "https://sites.unimi.it/molteni/research/papers-pdf/44-molteni-An_explicit_Chebotarev_density_theorem_under_GRH.pdf#page=3",
             "https://arxiv.org/pdf/1709.07609",
-            "https://arxiv.org/pdf/1709.07609v3#page=3"
+            "https://arxiv.org/pdf/1709.07609v3#page=3",
+            "https://arxiv.org/abs/1709.07609v3"
           ],
           "local_sources": [],
           "verification": "source_read",
@@ -1050695,6 +1050806,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "COMB-INTERLACE-GROWING"
+              ]
+            },
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "locator": "bibitem GM Corollary 1.2, second inequality in arXiv v3. Under Dedekind GRH use the unramified class count in the degree-384 field.",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-CT-QUANTUM-HEIGHT"
               ]
             }
           ]
@@ -1082430,7 +1082549,8 @@
             "arxiv": "quant-ph/0111080v1"
           },
           "urls": [
-            "https://arxiv.org/pdf/quant-ph/0111080"
+            "https://arxiv.org/pdf/quant-ph/0111080",
+            "https://arxiv.org/abs/quant-ph/0111080"
           ],
           "resource_type": "paper",
           "verification": "source_read",
@@ -1082440,6 +1082560,14 @@
             {
               "path": "combinatorics/QUANTUM_CODES.md",
               "locator": "Relation to graph codes, Theorem IV.1, (15)–(19) and Lemma V.2",
+              "role": "context",
+              "nodes": [
+                "COMB-CT-QUANTUM-GV"
+              ]
+            },
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "locator": "bibitem Sch Theorem IV.1 and Lemma V.2, injective input block and graph of the symmetric output map on the transpose kernel.",
               "role": "context",
               "nodes": [
                 "COMB-CT-QUANTUM-GV"
@@ -1082455,7 +1082583,8 @@
             "arxiv": "quant-ph/0012111v1"
           },
           "urls": [
-            "https://arxiv.org/pdf/quant-ph/0012111"
+            "https://arxiv.org/pdf/quant-ph/0012111",
+            "https://arxiv.org/abs/quant-ph/0012111"
           ],
           "resource_type": "paper",
           "verification": "source_read",
@@ -1082465,6 +1082594,14 @@
             {
               "path": "combinatorics/QUANTUM_CODES.md",
               "locator": "Relation to graph codes, §IV, Figure 1 and (17)",
+              "role": "context",
+              "nodes": [
+                "COMB-CT-FIVE-QUBITS"
+              ]
+            },
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "locator": "bibitem SW Section IV, the fivefold graph code with a single input.",
               "role": "context",
               "nodes": [
                 "COMB-CT-FIVE-QUBITS"
@@ -1082480,7 +1082617,8 @@
             "arxiv": "1108.5490v1"
           },
           "urls": [
-            "https://arxiv.org/pdf/1108.5490"
+            "https://arxiv.org/pdf/1108.5490",
+            "https://arxiv.org/abs/1108.5490"
           ],
           "resource_type": "paper",
           "verification": "source_read",
@@ -1082490,6 +1082628,14 @@
             {
               "path": "combinatorics/QUANTUM_CODES.md",
               "locator": "Relation to graph codes, §V, (24)–(27)",
+              "role": "context",
+              "nodes": [
+                "COMB-CT-QUANTUM-GV"
+              ]
+            },
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "locator": "bibitem KDP Section V, (24)–(27), fixing the graph and counting over classical codes subject to the graph distance restriction.",
               "role": "context",
               "nodes": [
                 "COMB-CT-QUANTUM-GV"
@@ -1082505,7 +1082651,8 @@
             "arxiv": "2411.14448v1"
           },
           "urls": [
-            "https://arxiv.org/html/2411.14448v1"
+            "https://arxiv.org/html/2411.14448v1",
+            "https://arxiv.org/abs/2411.14448v1"
           ],
           "resource_type": "paper",
           "verification": "source_read",
@@ -1082515,6 +1082662,14 @@
             {
               "path": "combinatorics/QUANTUM_CODES.md",
               "locator": "Relation to graph codes, Theorems V.6–V.7 and Figure 10",
+              "role": "context",
+              "nodes": [
+                "COMB-CT-QUANTUM-GV"
+              ]
+            },
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "locator": "bibitem KLS Theorems V.6–V.7 in the v1 PDF, the quantum Gilbert–Varshamov rate and a separate ensemble with generator control at sublinear distances.",
               "role": "context",
               "nodes": [
                 "COMB-CT-QUANTUM-GV"
@@ -1102862,6 +1103017,7 @@
             "COMB-SHA-BALANCED-SATURATION",
             "COMB-SHA-ERROR-WEIGHTS",
             "COMB-SHA-ERASURE-TRANSITION",
+            "COMB-SHA-JOINT-DISTANCE",
             "COMB-SHA-AFFINE-CORRECTION",
             "COMB-SHA-THREE-CODES",
             "COMB-BINARY-23-CONTACTS",
@@ -1481733,7 +1481889,7 @@
         },
         {
           "path": "../unpublished/quantum-entanglement-sha/main.tex",
-          "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+          "sha256": "ac355512bfb21dc254749579f89060cd3216a55d42ed25f6b83d7da59f9109a6",
           "role": "manuscript",
           "claims": [
             "COMB-STABILIZER-ENTROPY",
@@ -1481744,22 +1481900,30 @@
             "COMB-SHA-ERROR-WEIGHTS",
             "COMB-SHA-ERASURE-TRANSITION",
             "COMB-SHA-AFFINE-CORRECTION",
-            "COMB-SHA-THREE-CODES"
+            "COMB-SHA-THREE-CODES",
+            "COMB-CT-QUANTUM-GV",
+            "COMB-CT-FIVE-QUBITS",
+            "COMB-CT-QUANTUM-HEIGHT",
+            "COMB-SHA-JOINT-DISTANCE"
           ],
           "dependencies": [
             "COMB-SELMER-MATROID-TRACES",
             "COMB-INTERLACE-TWISTS",
             "COMB-CT-SIGNED-THREE-CYCLES",
             "COMB-UBC-PFAFFIAN-OFFSETS",
-            "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS"
+            "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS",
+            "COMB-UBC-TWO-VERTICES",
+            "EXT-CM-NEWTON-STARK-SIMPLE-ZERO-DESCENT",
+            "EXT-CM-NEWTON-THORNER-ZAMAN-ABELIAN-SUBGROUP-CHEBOTAREV",
+            "EXT-COMB-GRENIE-MOLTENI-CHEBOTAREV"
           ],
           "gaps": [],
-          "explanation": "Signed trace, simultaneous prescription, quantum consequences and calibrated code examples. The numerical data enter only Section 7.",
+          "explanation": "Entropy, erasures and the joint distance guarantee. Direct prime sampling has separate finite height bounds. Only the examples in Sections 7.2 and 8 use finite descents.",
           "statements": [
             {
               "locator": "main",
               "kind": "theorem",
-              "line": 106,
+              "line": 111,
               "title": "Simultaneous realization",
               "nodes": [
                 "COMB-STABILIZER-ENTROPY"
@@ -1481769,7 +1481933,7 @@
             {
               "locator": "prescription",
               "kind": "proposition",
-              "line": 217,
+              "line": 230,
               "title": "One matrix on all supports",
               "nodes": [
                 "COMB-INTERLACE-TWISTS"
@@ -1481779,7 +1481943,7 @@
             {
               "locator": "trace",
               "kind": "theorem",
-              "line": 240,
+              "line": 253,
               "title": "Signed trace",
               "nodes": [
                 "COMB-SELMER-MATROID-TRACES"
@@ -1481789,7 +1481953,7 @@
             {
               "locator": "cut",
               "kind": "lemma",
-              "line": 341,
+              "line": 354,
               "title": "Cut identity",
               "nodes": [
                 "COMB-SELMER-MATROID-TRACES"
@@ -1481799,7 +1481963,7 @@
             {
               "locator": "ineq",
               "kind": "corollary",
-              "line": 399,
+              "line": 412,
               "title": "Rank inequalities",
               "nodes": [
                 "COMB-SHA-RANK-INEQUALITIES"
@@ -1481809,7 +1481973,7 @@
             {
               "locator": "saturation",
               "kind": "theorem",
-              "line": 435,
+              "line": 448,
               "title": "Saturation",
               "nodes": [
                 "COMB-SHA-BALANCED-SATURATION"
@@ -1481819,7 +1481983,7 @@
             {
               "locator": "erasure",
               "kind": "theorem",
-              "line": 494,
+              "line": 507,
               "title": "Known erasure",
               "nodes": [
                 "COMB-STABILIZER-ERASURES"
@@ -1481829,7 +1481993,7 @@
             {
               "locator": "index",
               "kind": "proposition",
-              "line": 540,
+              "line": 553,
               "title": "Selmer index",
               "nodes": [
                 "COMB-STABILIZER-SELMER-IMAGES"
@@ -1481839,7 +1482003,7 @@
             {
               "locator": "weights",
               "kind": "theorem",
-              "line": 576,
+              "line": 589,
               "title": "Weight recovery",
               "nodes": [
                 "COMB-SHA-ERROR-WEIGHTS"
@@ -1481849,7 +1482013,7 @@
             {
               "locator": "transition",
               "kind": "theorem",
-              "line": 640,
+              "line": 653,
               "title": "Two thresholds and the critical window",
               "nodes": [
                 "COMB-SHA-ERASURE-TRANSITION"
@@ -1481859,7 +1482023,7 @@
             {
               "locator": "add",
               "kind": "lemma",
-              "line": 831,
+              "line": 844,
               "title": "Additivity",
               "nodes": [
                 "COMB-SHA-AFFINE-CORRECTION"
@@ -1481867,9 +1482031,49 @@
               "mapping_kind": "proof-step"
             },
             {
+              "locator": "gv",
+              "kind": "theorem",
+              "line": 1051,
+              "title": "Distance from one moving prime",
+              "nodes": [
+                "COMB-CT-QUANTUM-GV"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "jointgv",
+              "kind": "corollary",
+              "line": 1113,
+              "title": "Distance and erasures in the same family",
+              "nodes": [
+                "COMB-SHA-JOINT-DISTANCE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "cutoffs",
+              "kind": "theorem",
+              "line": 1171,
+              "title": "Prime cutoffs",
+              "nodes": [
+                "COMB-CT-QUANTUM-HEIGHT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "smallpool",
+              "kind": "lemma",
+              "line": 1199,
+              "title": "Small independent sets",
+              "nodes": [
+                "COMB-CT-QUANTUM-HEIGHT"
+              ],
+              "mapping_kind": "proof-step"
+            },
+            {
               "locator": "calibrate",
               "kind": "proposition",
-              "line": 994,
+              "line": 1380,
               "title": "Simultaneous correction of the two forms",
               "nodes": [
                 "COMB-SHA-AFFINE-CORRECTION"
@@ -1481879,7 +1482083,7 @@
             {
               "locator": "examples",
               "kind": "theorem",
-              "line": 1073,
+              "line": 1459,
               "title": "Explicit twists",
               "nodes": [
                 "COMB-SHA-THREE-CODES"
@@ -1481890,7 +1482094,7 @@
         },
         {
           "path": "../unpublished/quantum-entanglement-sha/paper.pdf",
-          "sha256": "4423c86f2ccf4e5dd926fcfcad792287d8f5c1c751604320353f5ce4d59a0407",
+          "sha256": "8cb9b8afbb4a59864af8e038b972f7bc50aedaf26c5c5f1a506563ec3cf9b074",
           "role": "manuscript",
           "claims": [
             "COMB-STABILIZER-ENTROPY",
@@ -1481901,14 +1482105,22 @@
             "COMB-SHA-ERROR-WEIGHTS",
             "COMB-SHA-ERASURE-TRANSITION",
             "COMB-SHA-AFFINE-CORRECTION",
-            "COMB-SHA-THREE-CODES"
+            "COMB-SHA-THREE-CODES",
+            "COMB-CT-QUANTUM-GV",
+            "COMB-CT-FIVE-QUBITS",
+            "COMB-CT-QUANTUM-HEIGHT",
+            "COMB-SHA-JOINT-DISTANCE"
           ],
           "dependencies": [
             "COMB-SELMER-MATROID-TRACES",
             "COMB-INTERLACE-TWISTS",
             "COMB-CT-SIGNED-THREE-CYCLES",
             "COMB-UBC-PFAFFIAN-OFFSETS",
-            "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS"
+            "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS",
+            "COMB-UBC-TWO-VERTICES",
+            "EXT-CM-NEWTON-STARK-SIMPLE-ZERO-DESCENT",
+            "EXT-CM-NEWTON-THORNER-ZAMAN-ABELIAN-SUBGROUP-CHEBOTAREV",
+            "EXT-COMB-GRENIE-MOLTENI-CHEBOTAREV"
           ],
           "gaps": [],
           "explanation": "Compiled article including the two tables, transition diagram and finite descent certificate.",
@@ -1481916,14 +1482128,17 @@
         },
         {
           "path": "../unpublished/quantum-entanglement-sha/verify.py",
-          "sha256": "6653643b22c2d9d3212d05f0efddfec2343c98405ad5e4e54dee470331de390c",
+          "sha256": "c118ce7683a88fa1b4983ec99e2d4bbce6f6a18f12273f95f1f7183610b410a3",
           "role": "evidence",
           "claims": [],
           "dependencies": [
-            "COMB-SHA-THREE-CODES"
+            "COMB-SHA-THREE-CODES",
+            "COMB-CT-QUANTUM-GV",
+            "COMB-CT-FIVE-QUBITS",
+            "COMB-SHA-JOINT-DISTANCE"
           ],
           "gaps": [],
-          "explanation": "Replays rational descents and derives the printed twist masks, entropies and exact Pauli counts.",
+          "explanation": "Checks the conditional commuting counts and reference erasure test through five sites, ten q=3 pair readings, twelve-prime descent certificate, twist masks and exact Pauli counts.",
           "statements": []
         },
         {
@@ -1481940,7 +1482155,7 @@
         },
         {
           "path": "../unpublished/quantum-entanglement-sha/metadata.json",
-          "sha256": "5ae678a2fc22b1de4913366d3d56339cdd63c77818aa803293b75ad775dab73a",
+          "sha256": "cbad3ed8afbaeec19fcf5bca9325de5ca6b906fc8deb166ce5e9ef351ac037cd",
           "role": "documentation",
           "claims": [],
           "dependencies": [
@@ -1481952,7 +1482167,11 @@
             "COMB-SHA-ERROR-WEIGHTS",
             "COMB-SHA-ERASURE-TRANSITION",
             "COMB-SHA-AFFINE-CORRECTION",
-            "COMB-SHA-THREE-CODES"
+            "COMB-SHA-THREE-CODES",
+            "COMB-CT-QUANTUM-GV",
+            "COMB-CT-FIVE-QUBITS",
+            "COMB-CT-QUANTUM-HEIGHT",
+            "COMB-SHA-JOINT-DISTANCE"
           ],
           "gaps": [],
           "explanation": "Manuscript metadata, environment, verification scope and file hashes.",
@@ -1481960,7 +1482179,7 @@
         },
         {
           "path": "../unpublished/quantum-entanglement-sha/README.md",
-          "sha256": "13511ba291830afaf894bc8bef3245ee7fcead47b13ce81331ca5feaf9c64343",
+          "sha256": "c7366792da5cd2eb4a5d46319397bee73763e496a3cac7b595d5dd2a45971af7",
           "role": "documentation",
           "claims": [],
           "dependencies": [
@@ -1481972,7 +1482191,11 @@
             "COMB-SHA-ERROR-WEIGHTS",
             "COMB-SHA-ERASURE-TRANSITION",
             "COMB-SHA-AFFINE-CORRECTION",
-            "COMB-SHA-THREE-CODES"
+            "COMB-SHA-THREE-CODES",
+            "COMB-CT-QUANTUM-GV",
+            "COMB-CT-FIVE-QUBITS",
+            "COMB-CT-QUANTUM-HEIGHT",
+            "COMB-SHA-JOINT-DISTANCE"
           ],
           "gaps": [],
           "explanation": "Mathematical scope, build and replay commands, literature comparison and blind-reader record.",
@@ -1499844,13 +1500067,41 @@
         {
           "entrypoint": "../unpublished/quantum-entanglement-sha/main.tex",
           "source_path": "../unpublished/quantum-entanglement-sha/main.tex",
-          "locator": "proof of examples; reference cut at line 1151",
+          "locator": "proof of jointgv; reference gv at line 1129",
+          "conclusion": "COMB-SHA-JOINT-DISTANCE",
+          "conclusion_path": "../unpublished/quantum-entanglement-sha/main.tex",
+          "dependency": "COMB-CT-QUANTUM-GV",
+          "dependency_path": "../unpublished/quantum-entanglement-sha/main.tex",
+          "reference": "gv",
+          "proof_locator": "proof of jointgv beginning at ../unpublished/quantum-entanglement-sha/main.tex:1123",
+          "routes": [
+            "RULE-COMB-SHA-JOINT-DISTANCE"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/quantum-entanglement-sha/main.tex",
+          "source_path": "../unpublished/quantum-entanglement-sha/main.tex",
+          "locator": "proof of jointgv; reference erasure at line 1131",
+          "conclusion": "COMB-SHA-JOINT-DISTANCE",
+          "conclusion_path": "../unpublished/quantum-entanglement-sha/main.tex",
+          "dependency": "COMB-STABILIZER-ERASURES",
+          "dependency_path": "../unpublished/quantum-entanglement-sha/main.tex",
+          "reference": "erasure",
+          "proof_locator": "proof of jointgv beginning at ../unpublished/quantum-entanglement-sha/main.tex:1123",
+          "routes": [
+            "RULE-COMB-SHA-JOINT-DISTANCE"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/quantum-entanglement-sha/main.tex",
+          "source_path": "../unpublished/quantum-entanglement-sha/main.tex",
+          "locator": "proof of examples; reference cut at line 1537",
           "conclusion": "COMB-SHA-THREE-CODES",
           "conclusion_path": "../unpublished/quantum-entanglement-sha/main.tex",
           "dependency": "COMB-SELMER-MATROID-TRACES",
           "dependency_path": "../unpublished/quantum-entanglement-sha/main.tex",
           "reference": "cut",
-          "proof_locator": "proof of examples beginning at ../unpublished/quantum-entanglement-sha/main.tex:1116",
+          "proof_locator": "proof of examples beginning at ../unpublished/quantum-entanglement-sha/main.tex:1502",
           "routes": [
             "RULE-COMB-SHA-THREE-CODES"
           ]
@@ -1499858,13 +1500109,13 @@
         {
           "entrypoint": "../unpublished/quantum-entanglement-sha/main.tex",
           "source_path": "../unpublished/quantum-entanglement-sha/main.tex",
-          "locator": "proof of examples; reference calibrate at line 1151",
+          "locator": "proof of examples; reference calibrate at line 1537",
           "conclusion": "COMB-SHA-THREE-CODES",
           "conclusion_path": "../unpublished/quantum-entanglement-sha/main.tex",
           "dependency": "COMB-SHA-AFFINE-CORRECTION",
           "dependency_path": "../unpublished/quantum-entanglement-sha/main.tex",
           "reference": "calibrate",
-          "proof_locator": "proof of examples beginning at ../unpublished/quantum-entanglement-sha/main.tex:1116",
+          "proof_locator": "proof of examples beginning at ../unpublished/quantum-entanglement-sha/main.tex:1502",
           "routes": [
             "RULE-COMB-SHA-THREE-CODES"
           ]
@@ -1499872,13 +1500123,13 @@
         {
           "entrypoint": "../unpublished/quantum-entanglement-sha/main.tex",
           "source_path": "../unpublished/quantum-entanglement-sha/main.tex",
-          "locator": "proof of examples; reference saturation at line 1152",
+          "locator": "proof of examples; reference saturation at line 1538",
           "conclusion": "COMB-SHA-THREE-CODES",
           "conclusion_path": "../unpublished/quantum-entanglement-sha/main.tex",
           "dependency": "COMB-SHA-BALANCED-SATURATION",
           "dependency_path": "../unpublished/quantum-entanglement-sha/main.tex",
           "reference": "saturation",
-          "proof_locator": "proof of examples beginning at ../unpublished/quantum-entanglement-sha/main.tex:1116",
+          "proof_locator": "proof of examples beginning at ../unpublished/quantum-entanglement-sha/main.tex:1502",
           "routes": [
             "RULE-COMB-SHA-THREE-CODES"
           ]
@@ -1499886,13 +1500137,13 @@
         {
           "entrypoint": "../unpublished/quantum-entanglement-sha/main.tex",
           "source_path": "../unpublished/quantum-entanglement-sha/main.tex",
-          "locator": "proof of main; reference prescription at line 386",
+          "locator": "proof of main; reference prescription at line 399",
           "conclusion": "COMB-STABILIZER-ENTROPY",
           "conclusion_path": "../unpublished/quantum-entanglement-sha/main.tex",
           "dependency": "COMB-INTERLACE-TWISTS",
           "dependency_path": "../unpublished/quantum-entanglement-sha/main.tex",
           "reference": "prescription",
-          "proof_locator": "proof of main beginning at ../unpublished/quantum-entanglement-sha/main.tex:378",
+          "proof_locator": "proof of main beginning at ../unpublished/quantum-entanglement-sha/main.tex:391",
           "routes": [
             "RULE-COMB-STABILIZER-ENTROPY-ARTICLE"
           ]
@@ -1499900,13 +1500151,13 @@
         {
           "entrypoint": "../unpublished/quantum-entanglement-sha/main.tex",
           "source_path": "../unpublished/quantum-entanglement-sha/main.tex",
-          "locator": "proof of main; reference cut at line 386",
+          "locator": "proof of main; reference cut at line 399",
           "conclusion": "COMB-STABILIZER-ENTROPY",
           "conclusion_path": "../unpublished/quantum-entanglement-sha/main.tex",
           "dependency": "COMB-SELMER-MATROID-TRACES",
           "dependency_path": "../unpublished/quantum-entanglement-sha/main.tex",
           "reference": "cut",
-          "proof_locator": "proof of main beginning at ../unpublished/quantum-entanglement-sha/main.tex:378",
+          "proof_locator": "proof of main beginning at ../unpublished/quantum-entanglement-sha/main.tex:391",
           "routes": [
             "RULE-COMB-STABILIZER-ENTROPY-ARTICLE"
           ]
@@ -1499914,13 +1500165,13 @@
         {
           "entrypoint": "../unpublished/quantum-entanglement-sha/main.tex",
           "source_path": "../unpublished/quantum-entanglement-sha/main.tex",
-          "locator": "proof of main; reference trace at line 388",
+          "locator": "proof of main; reference trace at line 401",
           "conclusion": "COMB-STABILIZER-ENTROPY",
           "conclusion_path": "../unpublished/quantum-entanglement-sha/main.tex",
           "dependency": "COMB-SELMER-MATROID-TRACES",
           "dependency_path": "../unpublished/quantum-entanglement-sha/main.tex",
           "reference": "trace",
-          "proof_locator": "proof of main beginning at ../unpublished/quantum-entanglement-sha/main.tex:378",
+          "proof_locator": "proof of main beginning at ../unpublished/quantum-entanglement-sha/main.tex:391",
           "routes": [
             "RULE-COMB-STABILIZER-ENTROPY-ARTICLE"
           ]

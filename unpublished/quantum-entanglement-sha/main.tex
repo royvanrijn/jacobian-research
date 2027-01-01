@@ -61,7 +61,12 @@ complementary rational Selmer problems by one level. Applied to an
 encoding, the multiplicities determine the optimal entanglement fidelity
 after each known erasure and the support distribution of undetected
 Pauli errors. We prove a transition law for these multiplicities in a
-specified prime ensemble. A separate construction with auxiliary twist
+specified prime ensemble. The same ensemble attains the quantum
+Gilbert--Varshamov rate with probability tending to one.
+Direct sampling of the physical graph by one prime gives finite
+height bounds, unconditional and under the generalized Riemann
+hypothesis for Dedekind zeta functions.
+A separate construction with auxiliary twist
 factors gives explicit realizations of the five-qubit, Steane and Shor
 codes over the same field. In the five-qubit example every balanced cut
 forces rank zero and twelve cyclic factors of order four, exhausting
@@ -161,6 +166,14 @@ linear rank inequalities to groups of twists. In a prime ensemble
 selecting uniform graph states, the normalized multiplicity difference
 has two transitions, one at the erasure threshold and the other at
 the complementary threshold.
+
+Distance gives a different guarantee. A code of distance $d$
+corrects \emph{every} erasure of fewer than $d$ sites. In
+Section~\ref{sec:gv} we prove that the same ensemble attains the
+quantum Gilbert--Varshamov rate, including its boundary. To control
+prime heights we also give a direct sampling rule with a fixed
+classical code. Each sign needed for the distance estimate uses
+a field of degree 384, independent of the block length.
 
 The separate quantum identities are known. Hein, Eisert and Briegel
 \cite[Proposition 3]{HEB} compute graph cut entropies. Gross and Walter
@@ -633,9 +646,9 @@ $2^k$ by \eqref{entropy}, so the state purifies an $[[n,k]]$ code.
 
 All probabilities below first take relative prime density for
 fixed $n,k$. We then let $n$ grow. In particular $K$ is common to
-all cuts and moving primes at a given size. We assert no uniform
-bound on how far out in the primes one must go. The selection in
-\eqref{event} becomes sparse.
+all cuts and moving primes at a given size. The selection in
+\eqref{event} becomes sparse. The height bounds in
+Section~\ref{sec:gv} concern a different sampling rule.
 
 \begin{theorem}[Two thresholds and the critical window]\label{transition}
 Suppose $k/n\to r\in(0,1)$ in the ensemble \eqref{event}. For a
@@ -984,10 +997,383 @@ supplies the next prime. Induction and \eqref{offset} now give
 $H(q)_{ij}=\beta_{ij}+v_{ij}(q)$ on every support. This proves
 Proposition~\ref{prescription}.
 
+\section{Minimum distance at the quantum Gilbert--Varshamov rate}\label{sec:gv}
+
+An erasure theorem for an independently chosen set does not protect
+against a set chosen after seeing the code. We now bound the minimum
+distance. There are two ways to sample the same random matrix in the
+prime limit. The erasure ensemble already contains it as a block.
+For a finite height bound we sample it directly from rational
+pairings, avoiding the sparse condition \eqref{event}.
+
+\subsection{Fixing the classical code first}
+Let $C\le\F^n$ be a binary $[n,k]$ code of minimum distance $d(C)$,
+where $1\le k\le n$. Put $L_0=C^\perp$ for the ordinary dot product.
+For an alternating binary matrix $M$ use the stabilizer labels
+\begin{equation}\label{graphcode}
+             S_M=\{(x,Mx):x\in L_0\}.
+\end{equation}
+Symmetry makes this space isotropic. Choose Hermitian Pauli lifts
+of a basis. No nonempty product is scalar, so the common positive
+projector has trace $2^{n-\dim L_0}=2^k$. This is the graph code of
+\cite[Theorem IV.1 and Lemma V.2]{Sch}, with the two coordinate
+blocks exchanged. In fact for a full row rank generator $G$ of $C$
+and any alternating $k$ by $k$ matrix $J$, the graph with adjacency
+\[
+             \Gamma=\begin{pmatrix}J&G\\G^t&M\end{pmatrix}
+\]
+has maximally mixed reference on the first $k$ sites. Vanishing of
+both reference coordinates forces the graph vector to be $(0,x)$
+with $Gx=0$. Thus the physical stabilizer is exactly \eqref{graphcode}.
+
+For direct sampling choose any independent set of $n$ primes as in
+\eqref{edgeless}, now indexed by $[n]$, and put $P_*=\prod_i p_i$.
+Before varying $q\in\Qm$ choose either the full matrix or the pair
+rule. Respectively these give
+\[
+ M(q)=B_{[n]}(-q),\qquad\text{or}\qquad
+ M(q)_{ij}=B_{\{i,j\}}(-q)_{ij}\quad(i<j),
+\]
+with symmetric completion and zero diagonal in the second rule.
+The first uses a single twist $E^{(-qP_*)}$ over $\Q$. By
+\eqref{offset} the matrices differ by a fixed alternating matrix.
+Both are uniform in relative prime density by Section~\ref{sec:primes}.
+No vanishing of the third-vertex changes is needed.
+
+Call a code \emph{pure to $d$} if no nonidentity Pauli of weight
+below $d$ commutes with the stabilizer. This excludes low-weight
+stabilizers too. Write $D$ for quantum distance and put
+\[
+ h(\delta)=H_2(\delta)+\delta\log_2 3,\qquad
+ H_2(x)=-x\log_2 x-(1-x)\log_2(1-x).
+\]
+
+\begin{theorem}[Distance from one moving prime]\label{gv}
+For each $q$ we have $D\le d(C)$. For $1\le d\le d(C)$ the mean
+number of nonidentity commuting Pauli labels of weight below $d$,
+in the relative prime limit, is
+\begin{equation}\label{gvmean}
+          2^{k-n}B_n(d),\qquad
+          B_n(d)=\sum_{j=1}^{d-1}\binom nj(3^j-1).
+\end{equation}
+This bounds the probability of failing purity to $d$, hence also
+$\Pr(D<d)$.
+
+Fix $0<\delta<1/2$ and $0<r\le1-h(\delta)$. For
+$k=\lfloor rn\rfloor$ and $d=\lceil\delta n\rceil$, classical codes
+with $d(C)\ge d$ exist for all sufficiently large $n$.
+For each such choice the failure probability is
+\begin{equation}\label{gvbound}
+              O_\delta\!\left(n^{-1/2}
+                           2^{-n(1-r-h(\delta))}\right).
+\end{equation}
+Thus the relative density of primes giving distance at least $d$
+tends to one even at the rate boundary.
+\end{theorem}
+
+\begin{proof}
+A label $(a,b)$ commutes with $S_M$ precisely when $b+Ma\in C$.
+For $0\ne b\in C$ the label $(0,b)$ is outside $S_M$ and gives
+a logical Pauli, proving the upper bound. Below $d\le d(C)$ no
+nonzero label with $a=0$ commutes.
+
+The calculation that follows will also handle finite samples.
+The commuting indicator is
+\[
+     2^{k-n}\sum_{x\in L_0}(-1)^{x\cdot b+x^tMa}.
+\]
+Fix $a\ne0$ and the support of $(a,b)$. If $x_i=a_i=1$ for some
+$i$, toggling $b_i$ interchanges $X$ and $Y$ there and cancels that
+term upon summation over $b$. For the remaining $x\ne0$ the two
+supports are disjoint. The bit $x^tMa$ is then a nonempty sum of
+distinct upper triangular entries and has zero mean sign under
+the uniform law. Only $x=0$ survives. Each support of size $j$
+has $3^j-1$ labels with $a\ne0$, giving \eqref{gvmean}. Apply
+Markov's inequality.
+
+A uniform $k$-space contains each nonzero word with probability
+$(2^k-1)/(2^n-1)\le 2^{k-n}$. The expected number of words of
+weights $1,\ldots,d-1$ is at most
+$2^{k-n}\sum_{j=1}^{d-1}\binom nj$, exponentially small since
+$1-r\ge h(\delta)>H_2(\delta)$. For the quantum count the ratio
+of successive terms going down from $d-1$ in $\binom nj3^j$ is
+$j/(3(n-j+1))$, bounded away from one. Stirling's formula at
+$j=\delta n+O(1)$ gives $B_n(d)\ll_\delta 2^{nh(\delta)}/\sqrt n$,
+which proves \eqref{gvbound}.
+\end{proof}
+
+Kovalev, Dumer and Pryadko \cite[Section V, (24)--(27)]{KDP}
+fix a graph and count over classical codes, with a restriction from
+the graph-state distance. Here the classical space stays fixed and
+the varying prime supplies the graph. The rate is the usual quantum
+Gilbert--Varshamov rate. For comparison, \cite[Theorems V.6--V.7]{KLS}
+also study a graph ensemble controlling generator weights at growing
+sublinear distances. We impose no sparsity condition.
+
+\begin{corollary}[Distance and erasures in the same family]\label{jointgv}
+With the rounding and rate of Theorem~\ref{gv}, the conditional
+prime ensemble \eqref{event} satisfies, except with probability
+bounded by \eqref{gvbound},
+\[
+        m(R)+m(T)=m(RT)\qquad\text{for every }T\subseteq P,\quad |T|<d .
+\]
+Conditioning further on purity to $d$ preserves all the limits in
+Theorem~\ref{transition}.
+\end{corollary}
+\begin{proof}
+Under \eqref{event} the reference block $G$ is uniform among
+full row rank matrices, so $C$ is uniform among $k$-spaces.
+The independent physical block $M$ is uniform alternating.
+The preceding classical first moment bounds the probability that
+$d(C)<d$ by $O_\delta(2^{-n(1-r-H_2(\delta))})$.
+For every other $C$, Theorem~\ref{gv} bounds the conditional
+failure probability. The erasure equivalence in
+Theorem~\ref{erasure} now gives the simultaneous equalities.
+Purity has probability $1-o(1)$, so conditioning on it changes
+probabilities and expectations of bounded variables by $o(1)$.
+For the exponential failure bounds away from the thresholds it
+suffices to divide by the probability of purity.
+\end{proof}
+
+\subsection{A small exact density}
+For $C=\langle11111\rangle$ the syndrome of $(a,b)$ is the class
+of $b+Ma$ modulo complementation. Purity to three means that the
+fifteen single-qubit errors have distinct nonzero syndromes, since
+a collision gives a commuting product. The $Z,X,Y$ syndromes at a
+vertex are its singleton, its neighbourhood and its closed
+neighbourhood. Degrees zero and four yield a zero syndrome, and
+degrees one and three yield a collision with a singleton.
+Thus every degree must be two. Conversely on a five-cycle the
+syndromes run through all singletons, diagonals and sides, using
+complements for the closed neighbourhoods. The label $(e_i,Me_i)$
+is logical of weight three since $e_i$ has odd weight.
+There are $5!/10=12$ cycles, giving relative density $12/2^{10}=3/256$.
+
+At $q=3$ the pair rule on $(13,241,269,401,853)$ gives the
+cycle $1,3,4,2,5,1$.
+Using the two descent outputs described in Section~\ref{sec:explicit}
+on the ten twists $E^{(-3p_ip_j)}$ gives two-Selmer dimension two
+throughout and first pairing ranks
+\[
+                     0,2,0,2,0,2,2,2,0,0
+\]
+in lexicographic pair order. The dimensions certify independence
+by Section~\ref{sec:primes}. The corresponding Choi graph with
+one reference is the wheel of \cite[Section IV]{SW}. We return
+to its order-four multiplicities in Section~\ref{sec:explicit}.
+
+\subsection{Finite prime heights for direct sampling}
+The full matrix has $\binom n2$ free bits. Sampling all those bits
+almost uniformly would be an unnecessarily strong requirement for
+distance. The cancellation in the proof of \eqref{gvmean} leaves
+only signs that can each be evaluated in a field of bounded degree.
+
+\begin{theorem}[Prime cutoffs]\label{cutoffs}
+Use the direct sampling rules of Theorem~\ref{gv} and its asymptotic
+parameters. Fix an independent set with $\log P_*\le Bn^2$ and a
+classical $C$ of distance at least $d$ before sampling. Here $B$
+is fixed and $\log$ denotes the natural logarithm. Such sets exist
+with each $p_i$ of $O(n)$ bits for a suitable absolute $B$.
+
+Sample uniformly among $q\in\Qm$ up to $z$ or in $(z,2z]$. The
+failure bound \eqref{gvbound}, with the constant allowed to depend
+also on $B$, holds as $n$ tends to infinity if
+\begin{equation}\label{uncondheight}
+                         \log z\ge A n^3
+\end{equation}
+for a sufficiently large $A$ depending only on $B$.
+Under the generalized Riemann hypothesis for Dedekind zeta functions
+it suffices that
+\begin{equation}\label{grhheight}
+                 \log_2 z\ge 2(1-r)n+6\log_2 n .
+\end{equation}
+For failure $O_{\delta,B}(n^{-1/2})$ alone one can replace $1-r$
+in \eqref{grhheight} by $h(\delta)$.
+\end{theorem}
+
+We first supply the fixed primes, then prove the analytic estimates
+for a single sign. The bounds apply to the code property under
+direct sampling. They give neither a height for the simultaneous
+Sha prescription of Theorem~\ref{main} nor a search-time guarantee.
+
+\begin{lemma}[Small independent sets]\label{smallpool}
+For all sufficiently large $n$ there are $n$ independent primes
+$p_i\le 2^{64n}$.
+\end{lemma}
+\begin{proof}
+We give a moment argument in the spirit of
+\cite[Proposition 5.5 and Section 5.2]{Smith}.
+Let $\mathcal P$ consist of the primes $p\equiv1\bmod4$ with
+$(p/431)=-1$. We use the local matrix $A_{ps}$ from
+Section~\ref{sec:primes}. For every subset $\mathcal B$ of the
+primes in $\mathcal P$ up to $X$ we claim
+\begin{equation}\label{discrep}
+ \left|\sum_{\substack{p,s\in\mathcal B\\p\ne s}}(-1)^{A_{ps}}\right|
+                      \ll X^{2-1/18}.
+\end{equation}
+
+Fix a transposition $\tau$ in $\Gal(F/\Q)$ and let
+$K_0=F^{\langle\tau\rangle}$, the cubic field of Section~\ref{sec:primes}.
+The quotient map $\lambda:V\to V/(\tau-1)V\simeq\F$ is invariant
+under $G_{K_0}$. Hence $\chi_p=(-1)^{\lambda(a_p)}$ on this subgroup
+is a quadratic character. For $s\ne p$ the unique degree-one prime
+over $s$ has Frobenius value $(-1)^{A_{ps}}$, since at that prime
+the residual Frobenius is $\tau$. The characters for distinct $p$
+are distinct already over $F$ by joint evaluation, which only uses
+independence of the cocycles by ramification.
+
+The class number is one. Choose a generator $z_s$ of this prime
+ideal positive at the real place and of size $O(s^{1/3})$ at all
+embeddings. Multiplication by powers of the positive unit $13-6t$
+makes the real size comparable to $s^{1/3}$, and the norm controls
+the complex size. Put $D_0=8\cdot431$. On positive principal
+generators coprime to $D_0p$, the ideal character $\chi_p$ depends
+only on the generator modulo $D_0p\mathcal O_{K_0}$. Indeed the
+character is unramified outside $2,431,p$ and infinity. A positive
+quotient congruent to one there is a local square at these finite
+places by Hensel's lemma, so apply global reciprocity
+\cite[Chapter V, Theorem 5.3]{CFT}. Extend the resulting character
+of unit residues by zero on nonunits to get $\psi_p$. In particular
+$\psi_p(z_p)=0$. For distinct $p,p'$ the product $\psi_p\psi_{p'}$
+sums to zero over a complete period modulo $D_0pp'$. Otherwise the
+product character would be trivial on the unit residues, hence on
+every ideal prime to the modulus since each has a positive generator.
+This contradicts surjectivity of the Artin map.
+
+Write $S$ for the sum in \eqref{discrep}. By H\"older,
+$|S|^9\le X^8\sum_{p\in\mathcal B}|\sum_{s\in\mathcal B}\psi_p(z_s)|^9$.
+Choose signs $\epsilon_p$ removing the absolute values on the ninth
+powers. Group the ordered products of nine $z_s$ by value $z$.
+Ideal factorization bounds each multiplicity by $9!$, so the sum of
+their squares is $O(X^9)$. The products lie in a box of side $O(X^3)$
+in integral coordinates. Cauchy--Schwarz gives
+\[
+ |S|^{18}\ll X^{25}\sum_{z\ {\rm in\ box}}
+                 \left|\sum_{p\in\mathcal B}\epsilon_p\psi_p(z)\right|^2 .
+\]
+Diagonal terms cost $O(X^{10})$. For each off-diagonal pair, tile
+by complete cubes of side $D_0pp'$. The boundary contributes at
+most $O(X^6 D_0pp')=O(X^8)$ points. Thus $|S|^{18}\ll X^{35}$,
+proving \eqref{discrep}.
+
+Start with all the primes in $\mathcal P$ up to $X=2^{64n}$,
+numbering $\gg X/\log X$ by the prime number theorem in fixed
+progressions. Whenever $|\mathcal B|\gg 3^{-n}X/\log X$ the right
+side of \eqref{discrep} is $o(|\mathcal B|^2)$, since $2^{64/18}>9$.
+Some vertex has at least $|\mathcal B|/3$ other vertices with
+entry zero. Select it and retain only those vertices. After $j$
+choices at least $3^{-j}$ of the initial set remain, so the argument
+continues for $n$ steps.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{cutoffs}]
+Lemma~\ref{smallpool} gives the required height of the fixed primes.
+For the chosen prime sample define
+\[
+ \eta=\max_{\substack{x,a\ne0\\\supp x\cap\supp a=\varnothing}}
+      \left|\mathbb E_q(-1)^{x^t M(q)a}\right|,
+\]
+taking zero for an empty maximum. The proof of \eqref{gvmean}
+shows that the sample mean differs from $2^{k-n}B_n(d)$ by at most
+$\eta B_n(d)$. Indeed the cancellation for overlapping supports
+holds for each $q$ separately and the remaining coefficients have
+absolute sum at most one per error.
+
+\smallskip
+\noindent\textit{A field of degree 384.}
+Orient each cross pair from $\supp x$ to $\supp a$ using symmetry
+of the first pairing. In \eqref{psi} we may absorb all old local
+terms into $\gamma_{ij}$ by adding quadratic characters.
+For clarity, let $\chi_b$ denote the additive character of $\sqrt b$.
+At two the only nonsplit case is $-q\equiv5\bmod8$, detected by
+$\chi_2(\Fr_q)$. At $p_i,p_j$ the nonsplit bits are
+$\chi_{p_i}(\Fr_q),\chi_{p_j}(\Fr_q)$ by reciprocity.
+At 431 and infinity the nonsplit cases are constant on $\Qm$,
+and $\chi_{-1}(\Fr_q)=1$. Each term in \eqref{compare} is zero
+in the split case and fixed for the other local character. Thus
+these additions suffice and leave the differential unchanged.
+
+Write $\alpha_i$ for the marked cocycle at $p_i$ in this calculation
+and $\widetilde\gamma_{ij}$ for the corrected primitive in the chosen
+orientation. Set
+\[
+ u=\sum_i x_i\alpha_i,\qquad v=\sum_j a_j\alpha_j,\qquad
+ \gamma=\sum_{i\in\supp x,\ j\in\supp a}\widetilde\gamma_{ij}.
+\]
+Then $d_{\rm coh}\gamma=u\cup_e v$ by bilinearity. At
+$\sigma=\Fr_q$ the inverse of $\sigma-1$ is linear on $V$.
+Summing \eqref{psi} over the cross pairs therefore gives the
+desired bit, up to a constant from the chosen rule, as
+\begin{equation}\label{compressed}
+         \gamma(\sigma)+e((\sigma-1)^{-1}u(\sigma),v(\sigma)).
+\end{equation}
+Retain the action on $V$ and $\sqrt{-1}$, the values of $u,v$,
+and this one primitive. The cocycle laws and
+$\gamma(gh)=\gamma(g)+\gamma(h)+e(u(g),g v(h))$
+make these data a finite Galois quotient. The first field
+$F(\sqrt{-1})$ has degree twelve. The two independent cocycles
+supply all $4^2$ translations over it by joint evaluation.
+Lifts of $(U,0),(0,W)$ with $e(U,W)=1$ have a commutator fixing
+all preceding data and toggling the last bit by \eqref{comm}.
+Thus the resulting Galois field $L_1$ has degree $12\cdot4^2\cdot2=384$.
+The sign in \eqref{compressed}, extended by zero off the eligible
+elements, is a class function by the local calculation. Multiplication
+by this commutator reverses it on the eligible elements, giving mean
+zero.
+
+\smallskip
+\noindent\textit{Prime counts.}
+All quadratic subfields of $L_1$ lie in $F(\sqrt{-1})$. Indeed
+any quadratic character kills the commutator just constructed.
+On the remaining translation kernel $V\oplus V$ it must be invariant
+under $S_3$, hence trivial. This observation controls exceptional
+real zeros uniformly.
+
+Put $T_0=\log(862P_*)$ and let $D_1^*$ be the absolute discriminant
+of $L_1$. Only primes dividing $862P_*$ can ramify, by the choice
+of primitives. Thus $\log D_1^*\ll T_0$. In detail, at a prime $p$
+of ramification index $e_0$ the different exponent is at most
+$e_0-1+e_0\ord_p(e_0)$. Over the unramified part, evaluate the
+derivative of an Eisenstein polynomial at a uniformizer. The terms
+have distinct valuations modulo $e_0$, so the leading term gives
+the bound. Now use $e_0\mid384$. No eligible prime is lost.
+
+By Stark's descent \cite[Lemma 10]{Stark}, a real zero $\beta$ of
+$\zeta_{L_1}$ with $1-\beta\le1/(16\log D_1^*)$ is a zero of a
+quadratic subfield, since $L_1/\Q$ is Galois. There are only the
+three fixed quadratic fields in $F(\sqrt{-1})$, and each zeta
+function has a pole at one. Thus any exceptional zero satisfies
+$1-\beta\gg1/T_0$ uniformly. Apply Thorner--Zaman
+\cite[Theorem 1.1]{TZ} to each conjugacy class of $L_1/\Q$.
+For $\log z\ge C_0 T_0$ the secondary logarithmic integral relative
+to the main one is $O(\exp(-c\log z/T_0))$ by this zero bound.
+The two relative error terms are bounded by the two exponentials
+below since the degree is fixed. Under Dedekind GRH use instead
+\cite[Corollary 1.2, second inequality]{GM}, whose absolute error
+per class is $O(\sqrt z(T_0+\log(2z)))$.
+In both cases sum against the sign, cancelling the main terms.
+Subtract endpoints for the dyadic range and divide by the sample
+size, asymptotic to $z/(6\log z)$ in either range by the fixed
+field $F(\sqrt{-1})$. With absolute positive constants this gives
+\[
+ \eta\ll\begin{cases}
+  e^{-c\log z/T_0}+e^{-c\sqrt{\log z}},&\log z\ge C_0T_0,\\
+  \log(2z)(T_0+\log(2z))/\sqrt z,&\text{under Dedekind GRH}.
+ \end{cases}
+\]
+Since $T_0=O_B(n^2)$, \eqref{uncondheight} with $A$ large gives
+$\eta\ll_B 2^{-(1-r)n}$. The same follows from \eqref{grhheight}
+under GRH. At the lower endpoint the numerator is $O_B(n^3)$
+and the ratio decreases thereafter for large $n$. The weaker
+cutoff similarly gives $\eta\ll_B 2^{-nh(\delta)}$.
+Multiplication by the volume bound for $B_n(d)$ proves the theorem.
+\end{proof}
+
 \section{Three codes over an explicit common field}\label{sec:explicit}
 
-The preceding induction need not produce small primes. We can use
-an arbitrary independent set instead if we allow a product of signed
+The small primes in Lemma~\ref{smallpool} need not satisfy the extra
+pairing conditions imposed in Section~\ref{sec:primes}. We can use
+an arbitrary independent set if we allow a product of signed
 auxiliary primes that depends on the cut. Only the rational twist
 parameter changes. The quadratic field stays fixed.
 
@@ -1150,8 +1536,9 @@ Affineness gives \eqref{curves} on every cut.
 \end{enumerate}
 Now apply Proposition~\ref{calibrate} and Lemma~\ref{cut}.
 The wheel calculation in Theorem~\ref{saturation} proves the last
-assertion. Only the explicit numerical choices in this section use
-the finite descent outputs.
+assertion. The descents certify these particular curves. The
+five-cycle at $q=3$ in Section~\ref{sec:gv} uses its own ten
+pair descents. Neither calculation enters the general theorems.
 \end{proof}
 
 \begin{table}[ht]
@@ -1221,6 +1608,9 @@ Stabilizer Codes and Quantum Error Correction,
 \bibitem{GW} D. Gross and M. Walter,
 Stabilizer information inequalities from phase space distributions,
 \href{https://arxiv.org/abs/1302.6990v3}{arXiv:1302.6990v3}.
+\bibitem{GM} L. Greni\'e and G. Molteni, An explicit Chebotarev
+density theorem under GRH,
+\href{https://arxiv.org/abs/1709.07609v3}{arXiv:1709.07609v3}.
 \bibitem{Gullans} M. J. Gullans, S. Krastanov, D. A. Huse, L. Jiang and S. T. Flammia,
 Quantum coding with low-depth random circuits,
 \href{https://arxiv.org/abs/2010.09775v2}{arXiv:2010.09775v2}.
@@ -1233,9 +1623,15 @@ How entangled can two couples get?,
 \bibitem{HGS} F. Huber, O. G\"uhne and J. Siewert,
 Absolutely maximally entangled states of seven qubits do not exist,
 \href{https://arxiv.org/abs/1608.06228v3}{arXiv:1608.06228v3}.
+\bibitem{KLS} A. B. Khesin, J. Z. Lu and P. W. Shor,
+Universal graph representation of stabilizer codes,
+\href{https://arxiv.org/abs/2411.14448v1}{arXiv:2411.14448v1}.
 \bibitem{KMR} Z. Klagsbrun, B. Mazur and K. Rubin,
 Disparity in Selmer ranks of quadratic twists of elliptic curves,
 \href{https://arxiv.org/abs/1111.2321v4}{arXiv:1111.2321v4}.
+\bibitem{KDP} A. A. Kovalev, I. Dumer and L. P. Pryadko,
+Low-complexity quantum codes designed via codeword-stabilized framework,
+\href{https://arxiv.org/abs/1108.5490}{arXiv:1108.5490}.
 \bibitem{LF} Y. Li and M. P. A. Fisher,
 Statistical mechanics of quantum error correcting codes,
 \href{https://arxiv.org/abs/2007.03822v4}{arXiv:2007.03822v4}.
@@ -1245,6 +1641,9 @@ Reliability of quantum communication over erasure channels,
 \bibitem{MR} B. Mazur and K. Rubin,
 Ranks of twists of elliptic curves and Hilbert's tenth problem,
 \href{https://arxiv.org/abs/0904.3709v3}{arXiv:0904.3709v3}.
+\bibitem{CFT} J. S. Milne,
+\href{https://www.jmilne.org/math/CourseNotes/CFT.pdf}{Class Field Theory},
+version 4.03.
 \bibitem{Morgan} A. Morgan,
 Hasse principle for Kummer varieties in the case of generic $2$-torsion,
 \href{https://arxiv.org/abs/2309.02374v2}{arXiv:2309.02374v2}.
@@ -1266,8 +1665,24 @@ Quantum Weight Enumerators,
 \bibitem{Prescribe} R. van Rijn,
 Prescribing Two-Primary Tate--Shafarevich Groups with One Varying Prime,
 \href{https://hexagonmath.org/2612.12593v1}{Hexagon:2612.12593v1}.
+\bibitem{Sch} D. Schlingemann,
+Stabilizer codes can be realized as graph codes,
+\href{https://arxiv.org/abs/quant-ph/0111080}{arXiv:quant-ph/0111080}.
+\bibitem{SW} D. Schlingemann and R. F. Werner,
+Quantum error-correcting codes associated with graphs,
+\href{https://arxiv.org/abs/quant-ph/0012111}{arXiv:quant-ph/0012111}.
+\bibitem{Smith} A. Smith, The distribution of $\ell^\infty$-Selmer
+groups in degree $\ell$ twist families I,
+\href{https://arxiv.org/abs/2207.05674v2}{arXiv:2207.05674v2}.
 \bibitem{SC} X. Song and R. Cao,
 Arithmetic of qudit dimensions governs erasure correction on the Fano plane and stabilizer-state entanglement,
 \href{https://arxiv.org/abs/2610.18905v2}{arXiv:2610.18905v2}.
+\bibitem{Stark} H. M. Stark,
+\href{https://doi.org/10.1007/BF01405166}{Some effective cases of the
+Brauer--Siegel theorem}, Invent. Math. 23 (1974), 135--152.
+\bibitem{TZ} J. Thorner and A. Zaman,
+\href{https://msp.org/ant/2019/13-5/ant-v13-n5-p02-s.pdf}{A unified
+and improved Chebotarev density theorem},
+Algebra Number Theory 13 (2019), 1039--1068.
 \end{thebibliography}
 \end{document}

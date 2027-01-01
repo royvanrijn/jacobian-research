@@ -134761,7 +134761,7 @@ Every binary matroid occurs on one 431 twist family. The four-Selmer images give
 
 One family of twists over one real quadratic field records every cut entropy of a pure qubit stabilizer state. For a stabilizer code the order-four multiplicities give the logical dimension supported on each erased set and the optimal recovery fidelity. Locating the logical classes uses marked Selmer images.
 
-The labelled multiplicities also give the support distributions of undetected Pauli errors. The two erasure thresholds concern a conditioned prime ensemble with the prime limit taken first. An affine choice of extra twist factors gives explicit five-qubit, Steane and Shor examples over a single field. Saturation determines the whole two-primary group.
+The labelled multiplicities also give the support distributions of undetected Pauli errors. The two erasure thresholds concern a conditioned prime ensemble with the prime limit taken first. At the quantum Gilbert–Varshamov rate, all erasures below the target distance are simultaneously correctable with high conditional prime density. An affine choice of extra twist factors gives explicit five-qubit, Steane and Shor examples over a single field. Saturation determines the whole two-primary group.
 
 One moving prime gives quantum stabilizer codes up to the Gilbert–Varshamov rate. Fix the binary code first. At 431 the full pairing and the pair readings each work on any edgeless pool, with relative success density tending to one. The shorter simultaneous cutoff uses Dedekind GRH.
 
@@ -137953,6 +137953,20 @@ For odd rank-one twists the halving code is Reed–Muller. At four primes the ei
 
 **Verification limits:** Internal proof using marginal rectangular rank deficiencies and the binomial central limit theorem. The conditioning is sparse. No uniform prime-height or worst-case erasure guarantee.
 
+### COMB-SHA-JOINT-DISTANCE
+
+[Minimum distance and the erasure transition in one Sha ensemble](../unpublished/quantum-entanglement-sha/main.tex)
+
+**Exact scope:** In the conditioned graph ensemble (5.1), take 0<δ<1/2, 0<r≤1−H₂(δ)−δ log₂ 3, k=floor(rn), d=ceil(δn). Outside conditional prime probability Oδ(n^(−1/2) 2^(−n(1−r−H₂(δ)−δ log₂ 3))), m(R)+m(T)=m(R∪T) simultaneously for every |T|<d. Conditioning on purity to d preserves the independent-erasure limits of Theorem 5.1. The finite height theorems use separate direct sampling.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Corollary 7.2 conditions on the full-rank reference block. Internal Python replay on 1,719 full-rank graph cases through five total sites and 21,306 erasure patterns. The finite checks do not prove the prime limits.
+
 ### COMB-SHA-AFFINE-CORRECTION
 
 [Affine correction for complementary rational pairings](../unpublished/quantum-entanglement-sha/main.tex)
@@ -137965,7 +137979,7 @@ For odd rank-one twists the halving code is Reed–Muller. At four primes the ei
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal proof by local comparison in Lemma 6.1 and binary inversion in Proposition 7.1. The factor product may vary with the cut.
+**Verification limits:** Internal proof by local comparison in Lemma 6.1 and binary inversion in Proposition 8.1. The factor product may vary with the cut.
 
 ### COMB-SHA-THREE-CODES
 

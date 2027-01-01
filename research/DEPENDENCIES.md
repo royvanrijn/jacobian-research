@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 25414 claim/source nodes, 19974 implication rules and 158 documented equivalence components. conditional: 316; falsified: 56; open: 1066; proved: 23976.
+The graph contains 25415 claim/source nodes, 19975 implication rules and 158 documented equivalence components. conditional: 316; falsified: 56; open: 1066; proved: 23977.
 
 The complete endpoint inventory contains 1282 records. Curated topic obligation lists omit 162 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -15479,7 +15479,7 @@ Every binary matroid occurs on one 431 twist family. The four-Selmer images give
 
 One family of twists over one real quadratic field records every cut entropy of a pure qubit stabilizer state. For a stabilizer code the order-four multiplicities give the logical dimension supported on each erased set and the optimal recovery fidelity. Locating the logical classes uses marked Selmer images.
 
-The labelled multiplicities also give the support distributions of undetected Pauli errors. The two erasure thresholds concern a conditioned prime ensemble with the prime limit taken first. An affine choice of extra twist factors gives explicit five-qubit, Steane and Shor examples over a single field. Saturation determines the whole two-primary group.
+The labelled multiplicities also give the support distributions of undetected Pauli errors. The two erasure thresholds concern a conditioned prime ensemble with the prime limit taken first. At the quantum Gilbert–Varshamov rate, all erasures below the target distance are simultaneously correctable with high conditional prime density. An affine choice of extra twist factors gives explicit five-qubit, Steane and Shor examples over a single field. Saturation determines the whole two-primary group.
 
 One moving prime gives quantum stabilizer codes up to the Gilbert–Varshamov rate. Fix the binary code first. At 431 the full pairing and the pair readings each work on any edgeless pool, with relative success density tending to one. The shorter simultaneous cutoff uses Dedekind GRH.
 
@@ -15718,6 +15718,7 @@ For odd rank-one twists the halving code is Reed–Muller. At four primes the ei
 | [COMB-SHA-BALANCED-SATURATION](../unpublished/quantum-entanglement-sha/main.tex) | proved | partial | none in declared routes |
 | [COMB-SHA-ERROR-WEIGHTS](../unpublished/quantum-entanglement-sha/main.tex) | proved | partial | none in declared routes |
 | [COMB-SHA-ERASURE-TRANSITION](../unpublished/quantum-entanglement-sha/main.tex) | proved | partial | none in declared routes |
+| [COMB-SHA-JOINT-DISTANCE](../unpublished/quantum-entanglement-sha/main.tex) | proved | partial | none in declared routes |
 | [COMB-SHA-AFFINE-CORRECTION](../unpublished/quantum-entanglement-sha/main.tex) | proved | partial | none in declared routes |
 | [COMB-SHA-THREE-CODES](../unpublished/quantum-entanglement-sha/main.tex) | proved | partial | none in declared routes |
 | [COMB-INTERLACE-EXTREMA](combinatorics/ARITHMETIC_INTERLACE.md) | proved | partial | none in declared routes |
@@ -16428,7 +16429,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 86 routes (576 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 86 routes (577 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

@@ -8,7 +8,7 @@ from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from functools import reduce
 from itertools import combinations
-from math import prod
+from math import comb, prod
 from operator import xor
 from pathlib import Path
 import re
@@ -232,6 +232,71 @@ def example(data, solve, form, printed):
     print("weights", weights, "erasures", sorted(leakage.items()))
 
 
+def check_cycle():
+    primes = (13, 241, 269, 401, 853)
+    assert all(prime(p) and p % 4 == 1 and pow(p, 215, 431) == 430 for p in primes)
+    assert Q[1] == -3
+    ranks = (0, 2, 0, 2, 0, 2, 2, 2, 0, 0)
+    gp_batch([(-3*p*q, 2, s) for (p, q), s in
+              zip(combinations(primes, 2), ranks, strict=True)])
+    edges = [ij for ij, s in zip(combinations(range(1, 6), 2), ranks, strict=True) if s]
+    assert edges == [(1, 3), (1, 5), (2, 4), (2, 5), (3, 4)]
+    print("Ten q=3 pair descents passed")
+
+
+def graph_codes():
+    # Physical sites first. Fix both G and J when testing the shell means.
+    accepted = patterns = 0
+    for size in range(2, 6):
+        pairs = list(combinations(range(size), 2))
+        for k in range(1, size//2+1):
+            n = size-k
+            physical = (1 << n)-1
+            reference = ((1 << size)-1) ^ physical
+            words = range(1 << n)
+            totals, counts = Counter(), Counter()
+            distances = {}
+            for mask in range(1 << len(pairs)):
+                graph = [0]*size
+                for bit in bits(mask):
+                    i, j = pairs[bit]
+                    graph[i] |= 1 << j
+                    graph[j] |= 1 << i
+                block = tuple(graph[n:])
+                g = [row & physical for row in block]
+                if len(eliminate(g)) < k:
+                    continue
+                accepted += 1
+                counts[block] += 1
+                dc = min(linear(g, y).bit_count() for y in range(1, 1 << k))
+                distances[block] = dc
+                stabilizer = {(x, linear(graph, x)) for x in words
+                              if not linear(graph, x) & reference}
+                assert len(stabilizer) == 1 << (n-k)
+                commuting = {(a, b) for a in words for b in words if a or b
+                             if all(((a & y).bit_count() + (b & x).bit_count()) % 2 == 0
+                                    for x, y in stabilizer)}
+                logical = commuting - stabilizer
+                distance = min((a | b).bit_count() for a, b in logical)
+                assert distance <= dc
+                for j in range(1, dc):
+                    totals[block, j] += sum((a | b).bit_count() == j for a, b in commuting)
+
+                def mult(x):
+                    return 4*len(eliminate(graph[i] & ~x for i in bits(x)))
+
+                for t in words:
+                    patterns += 1
+                    fail = any((a | b) & ~t == 0 for a, b in logical)
+                    assert fail == (mult(reference)+mult(t) != mult(reference | t))
+                    assert not fail or t.bit_count() >= distance
+            for block, count in counts.items():
+                assert count == 1 << comb(n, 2)
+                for j in range(1, distances[block]):
+                    assert totals[block, j] * (1 << (n-k)) == count*comb(n, j)*(3**j-1)
+    print("Full-rank graph cases", accepted, "erasure patterns", patterns)
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Enable assertions")
@@ -245,5 +310,7 @@ if __name__ == "__main__":
     solve, form = calibration(rows, probes)
     if not args.binary:
         controls(form)
+        check_cycle()
+    graph_codes()
     for data, printed in zip(examples(), printed_masks(), strict=True):
         example(data, solve, form, printed)
