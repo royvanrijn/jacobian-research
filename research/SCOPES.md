@@ -134799,6 +134799,8 @@ At oddness six and cyclic connectivity seven through nine, failure requires at l
 
 At cyclic connectivity nine a direct edge between odd cycles forces a sharper condition for failure. Two of the required ten-cut shores must have a difference giving a one-mark nine-cut with at least 33 vertices per side. At seven and eight this holds under the additional girth and cut conditions of the difference theorem.
 
+At cyclic connectivity nine with a direct edge and six odd cycles, any two free marks can be prescribed. Failure requires two large nine-cuts for a completion. With at most three such cuts, at least two must leave all four free cycles intact.
+
 One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.
 
 For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.
@@ -137798,6 +137800,20 @@ For odd rank-one twists the halving code is Reed–Muller. At four primes the ei
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Written reduction with an explicit finite table. Internal Python 3.12.3 replay checks the rational walk bounds, coverage by 25 cases and 2275 integer coefficient inequalities from the table. The checker does not verify the reduction from graph cuts.
+
+### COMB-FIVE-FLOW-OVERLAPS
+
+[Two large nine-cuts forced by moving marks at oddness six](combinatorics/FIVE_FLOW_OVERLAPS.md)
+
+**Exact scope:** Connected bridgeless loopless cubic multigraph of cyclic edge-connectivity at least nine. A specified 2-factor has six odd cycles and a complementary matching edge e joins two of them. For any even matching phases and arbitrary marks on two of the other four odd cycles, a counterexample needs a completion with two distinct R-closed nine-cuts isolating one free mark and having at least 33 vertices per side. One is a difference of two ten-cut shores. This forces the double coverage in (1). At most one such large nine-cut in the graph suffices for a five-flow.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written reduction with an explicit finite table. Internal Python 3.12.3 checks cover 38 further cases and 3083 integer coefficient comparisons. The preceding 25-case checker was also run. The scripts do not verify the reductions from graphs.
 
 ### COMB-ODD-ORIENTATION
 
