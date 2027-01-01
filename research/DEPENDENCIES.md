@@ -15373,7 +15373,7 @@ At binary length 23 and distance at least ten, 64 words is the exact maximum if 
 
 Each of the three length-22 examples has covering radius eight, ruling out a distance-ten extension preserving all 64 projected words at length 23. At length 22 and distance nine, allowing a single-mask quadratic change to the third example gives a maximum of 76 words.
 
-A uniform code of 128 words of one parity at length 23 and distance at least ten needs at least twelve nonlinear coordinates for quadratic encoders of polar rank at most two. This holds with arbitrary translation kernel and equal fibres. At twelve the eleven affine slopes have one rank-seven configuration. Two distinct polar planes must intersect or a plane must occur at least four times. Existence remains open.
+A uniform code of 128 words of one parity at length 23 and distance at least ten needs at least twelve nonlinear coordinates for quadratic encoders of polar rank at most two. This holds with arbitrary translation kernel and equal fibres. At twelve the eleven affine slopes have one rank-seven configuration. On any seven-bit section at least two distinct polar planes must share a nonzero mask, regardless of multiplicities. Existence remains open.
 
 There are 17,393,579 ten-plane stabilizer orbits of rank seven with every projection onto. Fixing the eleven affine slopes at twelve products leaves only 48 linear symmetries. Six subspaces give a filter on thirty directions before the affine terms of the products are chosen.
 
@@ -15917,6 +15917,7 @@ flowchart LR
   r6{"AND<br/>RULE-COMB-AFFINE-DIRECTIONS<br/>proved"}
   class r6 proved
   n21 --> r6
+  n20 --> r6
   r6 --> n29
   r7{"AND<br/>RULE-COMB-AFFINE-SLICES<br/>+1 pinned source<br/>proved"}
   class r7 proved

@@ -8,8 +8,8 @@ plus an affine form. Then **at most eleven positions are affine**.
 If eleven are affine and the translation kernel is trivial, their
 slopes have rank seven and just one possible configuration up to
 linear equivalence and reordering. The finite checks below remove the
-kernel hypothesis at equality and require intersecting distinct planes
-or a plane of multiplicity at least four.
+kernel hypothesis at equality and require two distinct planes to
+intersect nontrivially.
 
 Here a product is counted once per genuinely quadratic coordinate.
 These are exactly the quadratics of polar rank two, since a rank-two
@@ -448,76 +448,155 @@ kernel and zero elsewhere. The lower bound is \(39-3\cdot9=12\).
 These integer tests exclude every cubic. No claim about a general
 nonlinear projection or a general weight-twelve period is needed.
 
-### Distinct planes must intersect or a plane must recur four times
+### Two distinct planes must intersect
 
 **Proposition (Disjoint planes).** In the rank-seven configuration,
-on any seven-bit section, either two distinct polar planes share a
-nonzero mask or some plane occurs at least four times.
+on any seven-bit section, two distinct polar planes share a nonzero
+mask. This holds for arbitrary multiplicities and translation kernel.
 
-Suppose otherwise. The distance patterns and character tests of
-the six kernels apply without a kernel assumption, since they only
-use the indicated slopes, parity and the product condition. Count
-nonzero labels of odd multiplicity over the seven directions of
-each kernel, counting shared directions twice. Their total is at
-most \(6\cdot12=72\). Every plane occurring oddly contributes at
-least 20, because no other plane can supply its active label.
-The minimum 20 follows by evaluating the six restrictions of each
-of the 2667 binary planes. Thus at most three planes occur oddly.
-Their number is even, and two different planes cannot have zero
-polar sum since their images differ. All multiplicities are even,
-so we have six distinct doubled planes.
+Suppose otherwise. Group the products by plane. The distance patterns
+and character tests of the six kernels apply without a kernel
+assumption, since they only use the indicated slopes, parity and the
+product condition. Count nonzero labels of odd multiplicity over the
+seven directions of each kernel, counting shared directions twice.
+Their total is at most \(6\cdot12=72\). Every plane occurring oddly
+contributes at least 20, because no other plane can supply its active
+label. The minimum 20 follows by evaluating the six restrictions of
+each of the 2667 binary planes. Thus at most three planes occur oddly.
+Their number is even, and two different planes cannot have zero polar
+sum since their images differ. All multiplicities are even.
 
-For each pair let \(l\) be the slope of the sum of its two bits.
-The six slopes XOR to the XOR of the eleven affine masks.
+There must be at least four distinct planes. Otherwise their span has
+dimension at most six. If it is at most five, the common radical has
+dimension at least two. Along this subspace every derivative is
+constant, giving a translation kernel of dimension at least two by
+injectivity. This contradicts the [quadratic kernel bound](FIVE_FACTOR_CODES.md#the-next-length).
+If the span has dimension six, there are three planes with independent
+joint bases. Use one product \(ab\) throughout each group, absorbing
+basis changes into the affine terms. For any direction \(u\) one can
+make the three product differences zero simultaneously. Indeed on a
+pair of factors the equation is
+\(a(u)b(x)+b(u)a(x)=a(u)b(u)\), soluble even in an inactive pair.
+Thus deleting all quadratic terms preserves the distance bound and
+injectivity, contrary to the affine-position theorem.
 
-Call a pair contributing at \(u\) if its polar label is nonzero
-and \(l(u)=0\). Its two derivative signs then coincide, giving
-coefficient of magnitude two. No other pair can change that
-coefficient. On a balanced kernel, at most two directions have
-nonconstant sign sum, with one coefficient of magnitude two
-each. Indeed the active parity is even and all coefficients are
-even, so only the single-frequency alternative for the matching
-can vary. The unbalanced case is impossible. In the exceptional
-direction the three labels in the unbalanced column's plane would
-have to occur, but that pair is inactive there and all other
-planes are disjoint from it. Thus each kernel allows at most two
-contributions in total. A zero slope would contribute at least four
-on a kernel where the plane is active, so is impossible. For one pair the count is
-the difference of the sizes of two subspaces in a three-space,
-one cut out by \(l\), the other by \(l\) and the two factors.
-If the latter has size one the difference is at least three, already
-excluded. Otherwise the count is even. A contributing pair uses up that
-kernel's allowance.
+#### What the group slopes force
 
-At an arbitrary \(u\) let \(n\) be the number of contributing pairs
-and \(r\) the rank of their labels. The maximum over starting inputs
-of their total sign contribution is at least
-\(b(u)=\max(0,4r-2n)\). The mean is zero, and solving for \(r\)
-independent signs makes each contribute two while the others cost
-at most two apiece. All other active pairs cancel. For each affine
-slope \(v\), sum the maximum full sign sums on its kernel. The
-inactive product signs sum nonnegatively there, since each is a
-character on the subspace where its polar label vanishes. The affine
-signs likewise contribute at least 64 in total. Therefore
+Write \(2k\) for the group size and \(l\) for the slope of the sum
+of its bits. All group slopes XOR to the XOR of the eleven affine
+masks. At direction \(u\) where the group is active, its sign
+coefficient is \(2k-2j\), with \(j\) the number of derivative bits
+equal to one at zero. Since \(j\bmod2=l(u)\), call the group
+**forced** when active and \(l(u)\ne k\bmod2\). Its coefficient
+then has magnitude at least two. No other group can change it.
+
+On a balanced kernel, at most two directions have nonconstant sign
+sum, each with one coefficient of magnitude two. Indeed active parity
+is even and all coefficients are even, so only the single-frequency
+alternative for the matching can vary. The unbalanced case is
+impossible. In the exceptional direction all three labels in the
+unbalanced column's plane would have to occur, but its entire group
+is inactive there and all other planes are disjoint from it. Thus
+each kernel permits at most two forced occurrences in total.
+
+For one group and one kernel this count cannot be one. For odd \(k\)
+it is the size of \(\ker l\) in the kernel minus the size after also
+annihilating the two factors. The former size is at least four.
+For even \(k\) start instead with the set \(l=1\), either empty or
+of size four, and subtract its intersection with the common radical,
+either empty or of power-of-two size. Consequently the sets of kernels
+used by different groups are disjoint. A zero slope with odd \(k\)
+would force at least four directions on a kernel where the plane is
+active. A zero slope with even \(k\) never forces a contribution.
+
+#### Testing the remaining directions
+
+For arbitrary \(u\), let \(n\) be the number of forced groups and \(r\)
+the rank of their labels. The maximum over starting inputs of the
+total active sign contribution is at least
 \[
-                  \sum_{v(u)=0} b(u)\le 23+63\cdot3-64=148 .
+                        b(u)=\max(0,4r-2n).
+\]
+Here is why larger coefficients and optional contributions do not
+invalidate the bound. There are at least four groups and twelve
+positions, hence at most one group of six or two of four, with all
+other groups of size two. Unforced nonzero coefficients have magnitude
+four and their labels are independent, since there are at most two
+and they are distinct. Include these \(j\) labels first in a basis
+for all contributing labels. If a forced coefficient has magnitude
+six, it is the only one of that magnitude and there are no optional
+nonzero terms, so include it first instead. Complete the basis to
+rank \(R\) with forced labels. The independent signs can all be made
+positive. Every remaining coefficient has magnitude two. This gives
+at least
+\[
+               4j+2(R-j)-2(n-R+j)=4R-2n .
+\]
+The mean is zero, and \(R\ge r\). This argument will also let us
+increase \(r\) when a particular optional label is known to contribute.
+
+For \(s=1,2,3\) take the common kernel \(K\) of any \(s\) affine
+slopes. The inactive signs sum nonnegatively on \(K\) since each
+is a character on the subspace where its polar label vanishes.
+The affine signs contribute at least \(s|K|\). Sum the maximum
+sign sums on \(K\), including the value 23 at zero, to obtain
+\[
+       \sum_{u\in K} b(u)\le (3-s)2^{7-s}+20
+                              \ \in\ \{148,52,20\}.
 \]
 
 Enumerate every plane as \(a<b<a\mathbin{\rm xor}b\), and every
-nonzero \(l\). Exactly 15252 choices contribute at most twice on
-each kernel. Choose six in a fixed order, requiring disjoint point
-sets and disjoint sets of used kernels, then test the slope XOR.
-No spanning requirement is imposed. The checker evaluates the largest
-of the eleven hyperplane sums on the 1064 remaining choices.
+nonzero \(l\). Use O and E for odd and even \(k\). Exactly 15252
+O choices and 1873 E choices force at most two occurrences on
+each kernel. Omit groups of type E with \(l=0\) temporarily.
+Choose groups in a fixed order within types, requiring disjoint
+point sets and disjoint sets of used kernels, then test the slope
+XOR. Repetitions in the following list of possible multiplicities
+are intentional. A six has the same forced test as a two.
 
-| Largest sum | 184 | 188 | 192 | 204 | 208 |
-|---|---:|---:|---:|---:|---:|
-| Choices | 48 | 24 | 944 | 24 | 24 |
+| Group sizes before omissions | Types tested | Choices | \(s\) | Smallest maximum over \(K\) | Survivors |
+|---|---|---:|---:|---:|---:|
+| 2,2,2,2,2,2 | OOOOOO | 1064 | 1 | 184 | 0 |
+| 4,2,2,2,2 | EOOOO | 9120 | 1 | 168 | 0 |
+| 4,2,2,2,2 or 6,2,2,2 | OOOO | 17008 | 2 | 60 | 0 |
+| 4,4,2,2 | EEOO | 1608 | 1 | 152 | 0 |
+| 4,4,2,2 | EOO | 8460 | 2 | 56 | 0 |
+| 4,4,2,2 | OO | 2250 | 3 | 16 | 24 |
 
-All violate 148. It remains to treat intersecting planes and higher
-multiplicities in the rank-seven configuration, with simultaneous
-linear terms and all directions. The unrestricted code question
-does not require a quadratic encoder at all.
+#### Two groups of four with zero total slope
+
+Take one omitted group on plane \(P\), writing the four coordinates
+with the same product. The four affine terms have slopes whose
+differences span a space \(D\) of dimension at most two, by the zero
+sum. In an active direction the coefficient has magnitude four
+exactly on \(D^\perp\), where all four derivatives agree. Thus
+\[
+                  D^\perp\setminus P^\perp
+\]
+must avoid the thirty directions. If \(D=P\), deleting these four
+products preserves every distance. Inactive product differences
+are zero and active directions always have two of the four bits
+changing, with or without the common product. This violates the
+affine-position bound. Otherwise enlarge \(D\), if needed, to any
+plane different from \(P\). This can only shrink the displayed set,
+so the remaining directions still guarantee a coefficient of
+magnitude four.
+
+There are 5882 ordered plane choices \((P,D)\) with \(P\ne D\)
+passing the avoidance test. For each of the 24 survivors take all
+such choices with \(P\) disjoint from the two already chosen planes.
+In each guaranteed direction increase \(r\) by one if the label
+from \(P\) is independent of the forced labels. The two original
+labels, when both present, are distinct and independent. Hence it
+suffices to check that the new nonzero label differs from the XOR
+of the present labels, as equality with either single label is
+already excluded. The strengthened bound for \(s=3\) fails on all
+105432 choices. No test on the second omitted group is needed.
+
+This leaves the case of intersecting distinct planes. The group
+counts above would no longer be valid because contributions from
+different planes can cancel at a common label. The unrestricted
+code question does not require a quadratic encoder at all.
 
 ### Replay and use
 
@@ -539,10 +618,14 @@ normalized lists are reached from the displayed one by adjacent
 basis swaps and exchanges of a basis element \(e_i\) with an
 extra mask \(x\) having bit \(i\) set. The latter is the
 involution \(v\mapsto v+v_i(x+e_i)\). The lower bound of twelve products itself is
-independent of these computations. Excluding dependent quadruples at equality uses the cubic tests.
+independent of these computations. Excluding dependent quadruples at
+equality uses the cubic tests. The disjoint plane proof uses the
+quadratic part of the [kernel argument](FIVE_FACTOR_CODES.md#the-next-length),
+including its split character certificates.
 
 The function **passes** takes twelve pairs of basis masks in
 the displayed affine coordinates. It checks full span, the polar sum,
-the three local patterns and the even-multiplicity conclusion.
+a nontrivial intersection of distinct planes, the three local patterns
+and the even-multiplicity conclusion.
 A positive return is only a necessary condition. The internal run
 used Python 3.12.3.

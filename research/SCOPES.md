@@ -134352,7 +134352,7 @@ At binary length 23 and distance at least ten, 64 words is the exact maximum if 
 
 Each of the three length-22 examples has covering radius eight, ruling out a distance-ten extension preserving all 64 projected words at length 23. At length 22 and distance nine, allowing a single-mask quadratic change to the third example gives a maximum of 76 words.
 
-A uniform code of 128 words of one parity at length 23 and distance at least ten needs at least twelve nonlinear coordinates for quadratic encoders of polar rank at most two. This holds with arbitrary translation kernel and equal fibres. At twelve the eleven affine slopes have one rank-seven configuration. Two distinct polar planes must intersect or a plane must occur at least four times. Existence remains open.
+A uniform code of 128 words of one parity at length 23 and distance at least ten needs at least twelve nonlinear coordinates for quadratic encoders of polar rank at most two. This holds with arbitrary translation kernel and equal fibres. At twelve the eleven affine slopes have one rank-seven configuration. On any seven-bit section at least two distinct polar planes must share a nonzero mask, regardless of multiplicities. Existence remains open.
 
 There are 17,393,579 ten-plane stabilizer orbits of rank seven with every projection onto. Fixing the eleven affine slopes at twelve products leaves only 48 linear symmetries. Six subspaces give a filter on thirty directions before the affine terms of the products are chosen.
 
@@ -136430,7 +136430,7 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 
 [Restrictions on the eleven affine positions and twelve polar planes](combinatorics/AFFINE_SLICES.md)
 
-**Exact scope:** In the uniform same-parity (23,128,≥10) case with twelve quadratic products, every four affine slopes are independent. There is only one rank-seven configuration, for any translation kernel. On a seven-bit section two distinct planes must intersect nontrivially or a plane must occur at least four times. The six kernels give necessary derivative tests. With trivial kernel, even label multiplicities throughout the thirty directions force six doubled planes.
+**Exact scope:** In the uniform same-parity (23,128,≥10) case with twelve quadratic products, every four affine slopes are independent. There is only one rank-seven configuration, for any translation kernel. On a seven-bit section at least two distinct polar planes must intersect nontrivially. The six kernels give necessary derivative tests. With trivial kernel, even label multiplicities throughout the thirty directions force six doubled planes.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -136438,7 +136438,7 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal integer replay with Python 3.12.3 excludes 65,536 and 32,768 cubic candidates for the dependent case and checks the six kernels, four residual classes, 21,840 normalized presentations and 1,064 disjoint paired configurations. Intersecting planes and higher multiplicities remain open.
+**Verification limits:** Internal integer replay with Python 3.12.3 excludes 65,536 and 32,768 cubic candidates for the dependent case and checks the six kernels, four residual classes, 21,840 normalized presentations, all disjoint multiplicity profiles and 105,432 final quartet tests. Intersecting distinct planes remain open.
 
 ### COMB-STABILIZER-TEN
 

@@ -78,8 +78,10 @@ def passes(planes):
         return False
     odd = {u: {v for v, m in Counter(labels(u)).items() if v and m % 2}
            for u in DIRECTIONS}
+    counts = Counter(tuple(sorted((a, b, a ^ b))) for a, b in planes)
+    if not any(set(p).intersection(q) for p, q in combinations(counts, 2)):
+        return False
     if not any(odd.values()):
-        counts = Counter(tuple(sorted((a, b, a ^ b))) for a, b in planes)
         return all(m % 2 == 0 for m in counts.values())
     for kernel in KERNELS:
         sets = [odd[u] for u in kernel if odd[u]]
@@ -216,51 +218,105 @@ def disjoint_planes():
     kernels = [sum(1 << u for u in h) for h in KERNELS]
     active = [support[a] | support[b] for a, b, _ in planes]
     assert min(sum((k & t).bit_count() for k in kernels) for t in active) == 20
-    groups = [[] for _ in range(64)]
-    for (a, b, c), t in zip(planes, active):
-        points = (1 << a) | (1 << b) | (1 << c)
+    points = [sum(1 << v for v in plane) for plane in planes]
+    labels = [[a*bit(b, u) ^ b*bit(a, u) for u in range(128)]
+              for a, b, _ in planes]
+    # Odd and even refer to half the multiplicity. Omit unforced even blocks.
+    groups = {tag: [[] for _ in range(64)] for tag in 'OE'}
+    for i, t in enumerate(active):
         for l in nonzero:
-            change = t & ~support[l]
-            counts = [(k & change).bit_count() for k in kernels]
-            if max(counts) <= 2:
-                used = sum(1 << i for i, n in enumerate(counts) if n)
-                groups[used].append((points, l, a, b, change))
-    assert sum(map(len, groups)) == 15252
-    # Larger masks first. The list for each free mask keeps the same order.
-    order = sorted(range(64), key=int.bit_count, reverse=True)
-    records = [(m, row) for m in order for row in groups[m]]
-    allowed = [[j for j, (m, _) in enumerate(records) if m & free == m]
-               for free in range(64)]
-    histogram = Counter()
+            for tag, change in [('O', t & ~support[l]), ('E', t & support[l])]:
+                counts = [(k & change).bit_count() for k in kernels]
+                if max(counts) <= 2:
+                    used = sum(1 << j for j, n in enumerate(counts) if n)
+                    groups[tag][used].append((i, l, change))
+    assert [sum(map(len, groups[tag])) for tag in 'OE'] == [15252, 1873]
+    records, allowed, last = {}, {}, {}
+    for tag in 'OE':
+        order = sorted(range(64), key=int.bit_count, reverse=True)
+        rows = [(m, *row) for m in order for row in groups[tag][m]]
+        records[tag] = rows
+        for free in range(64):
+            available = [j for j, (m, *_) in enumerate(rows) if m & free == m]
+            allowed[tag, free] = available
+            by_slope = [[] for _ in range(128)]
+            for j in available:
+                by_slope[rows[j][2]].append(j)
+            last[tag, free] = by_slope
 
-    def test(chosen):
-        costs = []
-        for u in nonzero:
-            labels = [a*bit(b, u) ^ b*bit(a, u)
-                      for _, _, a, b, change in chosen if change >> u & 1]
-            costs.append(max(0, 4*binary_rank(labels) - 2*len(labels)))
-        largest = max(sum(costs[u-1] for u in nonzero if not bit(v, u))
-                      for v in SLOPES)
-        assert largest > 148
-        histogram[largest] += 1
+    def tests(size):
+        return [tuple(u for u in nonzero if not any(bit(x, u) for x in group))
+                for group in combinations(SLOPES, size)]
 
-    def visit(start, free, taken, remaining, chosen):
-        for j in allowed[free]:
-            if j < start:
+    spaces = {size: tests(size) for size in (1, 2, 3)}
+    expected = {'OOOOOO': (1064, 184), 'EOOOO': (9120, 168),
+                'OOOO': (17008, 60), 'EEOO': (1608, 152),
+                'EOO': (8460, 56), 'OO': (2250, 16)}
+    special = []
+    for pattern, size in [('OOOOOO', 1), ('EOOOO', 1), ('OOOO', 2),
+                          ('EEOO', 1), ('EOO', 2), ('OO', 3)]:
+        histogram = Counter()
+
+        def test(chosen, taken):
+            costs = [0]
+            for u in nonzero:
+                forced = [labels[i][u] for i, t in chosen if t >> u & 1]
+                costs.append(max(0, 4*binary_rank(forced)-2*len(forced)))
+            largest = max(sum(costs[u] for u in h) for h in spaces[size])
+            histogram[largest] += 1
+            if largest <= (3-size)*(128 >> size)+20:
+                assert pattern == 'OO'
+                special.append((chosen, taken, costs))
+
+        def visit(start, free, taken, remaining, chosen):
+            pos = len(chosen)
+            tag = pattern[pos]
+            final = pos+1 == len(pattern)
+            candidates = last[tag, free][remaining] if final else allowed[tag, free]
+            for j in candidates:
+                if j < start:
+                    continue
+                m, i, l, change = records[tag][j]
+                if points[i] & taken:
+                    continue
+                new = chosen + [(i, change)]
+                if final:
+                    test(new, taken | points[i])
+                else:
+                    visit(j+1 if pattern[pos+1] == tag else 0, free ^ m,
+                          taken | points[i], remaining ^ l, new)
+
+        visit(0, 63, 0, reduce(xor, SLOPES), [])
+        assert (sum(histogram.values()), min(histogram)) == expected[pattern]
+        print(pattern, sum(histogram.values()), "maximum costs", sorted(histogram.items()),
+              flush=True)
+    assert len(special) == 24
+    # One quartet with zero total slope. Try all enlargements of its
+    # slope-difference span to a plane distinct from the polar plane.
+    seen = sum(1 << u for u in DIRECTIONS)
+    quartets = [(i, t & ~s) for i, t in enumerate(active)
+                for j, s in enumerate(active) if i != j and not t & ~s & seen]
+    assert len(quartets) == 5882
+    total = 0
+    for chosen, taken, costs in special:
+        # Two forced labels are independent. A third distinct nonzero
+        # label increases the rank unless it is their sum.
+        (a, s), (b, t) = chosen
+        sums = [(labels[a][u] if s >> u & 1 else 0)
+                ^ (labels[b][u] if t >> u & 1 else 0) for u in range(128)]
+        limits = [(sum(1 << u for u in h), (20-sum(costs[u] for u in h))//4)
+                  for h in spaces[3]]
+        limits.sort(key=lambda pair: pair[1])
+        independent = [sum(1 << u for u in nonzero if row[u] != sums[u])
+                       for row in labels]
+        for i, change in quartets:
+            if points[i] & taken:
                 continue
-            m, row = records[j]
-            points, l = row[:2]
-            if points & taken:
-                continue
-            if len(chosen) == 5:
-                if remaining == l:
-                    test(chosen + [row])
-            else:
-                visit(j+1, free ^ m, taken | points, remaining ^ l, chosen + [row])
-
-    visit(0, 63, 0, reduce(xor, SLOPES), [])
-    assert histogram == {184: 48, 188: 24, 192: 944, 204: 24, 208: 24}
-    print("Maximum hyperplane costs", sorted(histogram.items()))
+            extra = change & independent[i]
+            assert any((extra & h).bit_count() > limit for h, limit in limits)
+            total += 1
+    assert total == 105432
+    print("Quartet tests", total)
 
 
 def main():
@@ -308,6 +364,9 @@ def main():
     assert set(uses) == set(DIRECTIONS)
     assert {frozenset(h) for h in spaces} == {frozenset(h) for h in KERNELS}
     doubled = [(1, 2), (4, 8), (16, 32), (64, 1), (2, 4), (8, 16)] * 2
+    disjoint = [(1, 2), (4, 8), (16, 32), (64, 5), (9, 17), (6, 33)]
+    assert len({v for a, b in disjoint for v in (a, b, a ^ b)}) == 18
+    assert not passes(disjoint * 2)
     assert passes(doubled)
     assert passes([(b, a ^ b) for a, b in reversed(doubled)])
     assert not passes([(1, 2)] * 12)

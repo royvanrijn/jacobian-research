@@ -205817,7 +205817,7 @@
           "sources": [
             {
               "path": "combinatorics/AFFINE_SLICES.md",
-              "sha256": "204759fc6c1459d9e07b7582bcca6766d82f189df009f784f932417ebc60e0bf",
+              "sha256": "eebb1e36e3c6b71b4655ce2f5668de9d5245f08d6944c7a68172c1c178557766",
               "locator": "Affine positions, Fixing four positions and When every four slopes are independent"
             }
           ],
@@ -205833,7 +205833,7 @@
         },
         {
           "checker": "combinatorics/replay/check_affine_slices.py",
-          "artifact_hash": "sha256:e953c6f95c50dead6e04fb3769bbf5cb8da9df363e8929df1e8fdcdc41b6bdc6",
+          "artifact_hash": "sha256:12324543dc4d6b1b1106b1e9492869443dae059b4f68a4949c11ad3d8e1db231",
           "independent_replay": false,
           "formal_verification": false,
           "external_review": false,
@@ -205846,13 +205846,13 @@
           ],
           "id": "COMB-AFFINE-DIRECTIONS",
           "title": "Restrictions on the eleven affine positions and twelve polar planes",
-          "scope": "In the uniform same-parity (23,128,≥10) case with twelve quadratic products, every four affine slopes are independent. There is only one rank-seven configuration, for any translation kernel. On a seven-bit section two distinct planes must intersect nontrivially or a plane must occur at least four times. The six kernels give necessary derivative tests. With trivial kernel, even label multiplicities throughout the thirty directions force six doubled planes.",
+          "scope": "In the uniform same-parity (23,128,≥10) case with twelve quadratic products, every four affine slopes are independent. There is only one rank-seven configuration, for any translation kernel. On a seven-bit section at least two distinct polar planes must intersect nontrivially. The six kernels give necessary derivative tests. With trivial kernel, even label multiplicities throughout the thirty directions force six doubled planes.",
           "proof_type": "written with finite checks",
-          "verification_note": "Internal integer replay with Python 3.12.3 excludes 65,536 and 32,768 cubic candidates for the dependent case and checks the six kernels, four residual classes, 21,840 normalized presentations and 1,064 disjoint paired configurations. Intersecting planes and higher multiplicities remain open.",
+          "verification_note": "Internal integer replay with Python 3.12.3 excludes 65,536 and 32,768 cubic candidates for the dependent case and checks the six kernels, four residual classes, 21,840 normalized presentations, all disjoint multiplicity profiles and 105,432 final quartet tests. Intersecting distinct planes remain open.",
           "sources": [
             {
               "path": "combinatorics/AFFINE_SLICES.md",
-              "sha256": "204759fc6c1459d9e07b7582bcca6766d82f189df009f784f932417ebc60e0bf",
+              "sha256": "eebb1e36e3c6b71b4655ce2f5668de9d5245f08d6944c7a68172c1c178557766",
               "locator": "The remaining twelve-product case, including Dependent slopes, Disjoint planes and Replay and use"
             }
           ],
@@ -210526,7 +210526,7 @@
         "At length 23 the unrestricted upper bound for minimum distance ten is 149. The formal 128-word distribution (1,74,22,14,17) would force trivial translation kernel and at least eight common words at distances divisible by four for every distance-12 or distance-16 pair. Neither its realizability nor the unrestricted size-128 question is settled.",
         "At binary length 23 and distance at least ten, 64 words is the exact maximum if the translation kernel has dimension at least four. For uniform quadratic outputs, dimension at least two suffices.",
         "Each of the three length-22 examples has covering radius eight, ruling out a distance-ten extension preserving all 64 projected words at length 23. At length 22 and distance nine, allowing a single-mask quadratic change to the third example gives a maximum of 76 words.",
-        "A uniform code of 128 words of one parity at length 23 and distance at least ten needs at least twelve nonlinear coordinates for quadratic encoders of polar rank at most two. This holds with arbitrary translation kernel and equal fibres. At twelve the eleven affine slopes have one rank-seven configuration. Two distinct polar planes must intersect or a plane must occur at least four times. Existence remains open.",
+        "A uniform code of 128 words of one parity at length 23 and distance at least ten needs at least twelve nonlinear coordinates for quadratic encoders of polar rank at most two. This holds with arbitrary translation kernel and equal fibres. At twelve the eleven affine slopes have one rank-seven configuration. On any seven-bit section at least two distinct polar planes must share a nonzero mask, regardless of multiplicities. Existence remains open.",
         "There are 17,393,579 ten-plane stabilizer orbits of rank seven with every projection onto. Fixing the eleven affine slopes at twelve products leaves only 48 linear symmetries. Six subspaces give a filter on thirty directions before the affine terms of the products are chosen.",
         "A table of ten primes turns binary minors of order at most two into rank-zero twists with four prime factors, preserving Hamming distances in the isomorphism types of the two-primary Tate–Shafarevich groups. Twists can recur in this table.",
         "For each odd prime ℓ, a fixed weight-two form reads linear codes using two Kurihara modular-symbol sums per coordinate and a shared denominator. Several moving primes give all finite maps under affine restrictions. This uses Kurihara and Sakamoto’s rank-zero system. A single squarefree coefficient reading in half-integral weight remains open.",
@@ -592038,7 +592038,7 @@
             "locator": "What survives at 128 words"
           }
         ],
-        "next_action": "Test the zero binary sum and minimum common set size for all centres jointly with the pair incidences and bounds on each actual difference. Other size-128 profiles remain possible. At twelve products test the Sidon configuration with intersecting planes or multiplicity at least four."
+        "next_action": "Test the zero binary sum and minimum common set size for all centres jointly with the pair incidences and bounds on each actual difference. Other size-128 profiles remain possible. At twelve products test the Sidon configuration with at least two distinct intersecting planes. Couple the signs at their shared labels."
       },
       {
         "id": "SRC-COMB-BINARY-TRIANGLES",
@@ -592608,7 +592608,7 @@
         "sources": [
           {
             "path": "combinatorics/AFFINE_SLICES.md",
-            "sha256": "204759fc6c1459d9e07b7582bcca6766d82f189df009f784f932417ebc60e0bf",
+            "sha256": "eebb1e36e3c6b71b4655ce2f5668de9d5245f08d6944c7a68172c1c178557766",
             "locator": "Fixing four positions"
           }
         ],
@@ -904979,7 +904979,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/AFFINE_SLICES.md",
-          "sha256": "204759fc6c1459d9e07b7582bcca6766d82f189df009f784f932417ebc60e0bf",
+          "sha256": "eebb1e36e3c6b71b4655ce2f5668de9d5245f08d6944c7a68172c1c178557766",
           "locator": "Affine positions, Fixing four positions and When every four slopes are independent"
         },
         "assessment": "If every four affine slopes are independent, adjoin zero. The augmented kernel of any twelve Sidon points has exactly twelve weight-six words. Double counting those words after deletion excludes thirteen points."
@@ -904987,17 +904987,18 @@
       {
         "id": "RULE-COMB-AFFINE-DIRECTIONS",
         "premises": [
-          "COMB-AFFINE-SLICES"
+          "COMB-AFFINE-SLICES",
+          "COMB-FIVE-23"
         ],
         "conclusion": "COMB-AFFINE-DIRECTIONS",
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/AFFINE_SLICES.md",
-          "sha256": "204759fc6c1459d9e07b7582bcca6766d82f189df009f784f932417ebc60e0bf",
+          "sha256": "eebb1e36e3c6b71b4655ce2f5668de9d5245f08d6944c7a68172c1c178557766",
           "locator": "The remaining twelve-product case, including Dependent slopes, Disjoint planes and Replay and use"
         },
-        "assessment": "At a dependent quadruple use the complementary period, the two even projections and character inequalities for the half-distance cubic. On the Sidon projection combine the six derivative tests, odd-label incidence and simultaneous hyperplane bounds on pair slopes."
+        "assessment": "At a dependent quadruple use the complementary period, the two even projections and character inequalities for the half-distance cubic. On the Sidon projection combine the six derivative tests, the quadratic kernel bound, odd-label incidence and simultaneous rank bounds on subspaces fixing up to three affine positions. For a quartet with zero total slope use the span of slope differences."
       },
       {
         "id": "RULE-COMB-STABILIZER-TEN",
@@ -1469151,17 +1469152,18 @@
         },
         {
           "path": "combinatorics/AFFINE_SLICES.md",
-          "sha256": "204759fc6c1459d9e07b7582bcca6766d82f189df009f784f932417ebc60e0bf",
+          "sha256": "eebb1e36e3c6b71b4655ce2f5668de9d5245f08d6944c7a68172c1c178557766",
           "role": "proof",
           "claims": [
             "COMB-AFFINE-SLICES",
             "COMB-AFFINE-DIRECTIONS"
           ],
           "dependencies": [
-            "SRC-COMB-FOUR-AFFINES"
+            "SRC-COMB-FOUR-AFFINES",
+            "COMB-FIVE-23"
           ],
           "gaps": [],
-          "explanation": "Four fixed positions, Sidon counting, the six kernels, the character filter and its even-multiplicity case. The dependent projection and disjoint plane exclusions use integer character bounds.",
+          "explanation": "Four fixed positions, Sidon counting, the six kernels, the character filter and its even-multiplicity case. The dependent projection and disjoint plane exclusions use integer character bounds and tests on repeated planes of arbitrary multiplicity.",
           "statements": [
             {
               "locator": "Theorem (Affine positions).** Let a uniform binary input of any",
@@ -1469247,16 +1469249,17 @@
         },
         {
           "path": "combinatorics/replay/check_affine_slices.py",
-          "sha256": "e953c6f95c50dead6e04fb3769bbf5cb8da9df363e8929df1e8fdcdc41b6bdc6",
+          "sha256": "12324543dc4d6b1b1106b1e9492869443dae059b4f68a4949c11ad3d8e1db231",
           "role": "evidence",
           "claims": [
             "COMB-AFFINE-DIRECTIONS"
           ],
           "dependencies": [
-            "COMB-AFFINE-SLICES"
+            "COMB-AFFINE-SLICES",
+            "COMB-FIVE-23"
           ],
           "gaps": [],
-          "explanation": "Check the affine slope presentations, intersections and derivative congruences, with a callable necessary test for twelve planes. The dependent projection and disjoint plane exclusions use integer character bounds.",
+          "explanation": "Check the affine slope presentations, intersections and derivative congruences, with a callable necessary test for twelve planes. The dependent projection and disjoint plane exclusions use integer character bounds and tests on repeated planes of arbitrary multiplicity.",
           "statements": []
         },
         {
