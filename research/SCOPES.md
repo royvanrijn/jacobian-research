@@ -72064,7 +72064,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 482 open; 108 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 483 open; 108 proved / discharged.
 
 **Authored scope assessment:** The primitive elliptic period detects the genus-nine product modulo the rank-one normal class. For every g ≥ 2 the periods give full rank modulo tautological classes. Cohomological modularity gives the elliptic Noether–Lefschetz dimension. The level-one Satake bound gives a basis of W_{2g−2}H^{2g−2}(A_g,Q) and shows restriction from intersection cohomology is an isomorphism in that degree. Independent mathematical review remains open.
 
@@ -72789,6 +72789,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** The four-prime second pairing encodes all countable binary matrices throughout the height construction. Selecting between each base and its −7 twist also gives every countable graph on one sequence for a positive lower proportion by height. Only the normalized central valuations use a general BSD input. A zero bit allows a zero central value.
 
 **Authored scope assessment:** Every height output, including the optional −7 twist, has the signed uniform pairing, simultaneous Pfaffians and universal binary linear codes. With the accepted corank-zero converse a single integral weight-3/2 form per curve reads all linear codes at indices mᵥ q². Squarefree digits reading the actual Pfaffians use the separate relative two-part comparison.
+
+**Authored scope assessment:** A positive lower proportion of all rational elliptic curves A by height have a fixed prime twist B and one totally real multiquadratic tower. Over every finite subfield F of degree n with r ramified rational primes, A has rank zero and two-primary Sha of order 2^(nr), and B has full two-primary Selmer corank n. The accepted low-corank converse on the rational subproducts gives both ranks of B equal to n and analytic rank zero for A.
 
 **Authored scope assessment:** A positive lower proportion of curves by height realize every countable graph on subsequences of one prime sequence. Each pair twist has rank zero and Sha[2∞] trivial on edges or (ℤ/2)² on nonedges. Differences of first pairings are uniform on a prescribed row. Two candidate bases suffice for finite graphs by induced Ramsey, and four suffice for countable graphs by Milliken’s tree theorem. The prescribed base and row problems at 431 remain separate.
 
@@ -119448,6 +119450,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Uses the accepted external Theorem 1.1 at p=2 only for rational twists of full Selmer corank one. Its proof audit remains separate.
 
+### ARITH-HECKE-HEIGHT-OPPOSITE-ROWS
+
+[Simultaneous pairing differences and unchanged entries at composite conductor](arithmetic/HECKE_RANK_DICHOTOMY_HEIGHT.md)
+
+**Exact scope:** For a rational elliptic curve E with S₃ on E[2], let M>1 be a squarefree product of multiplicative primes >7 with odd minimal discriminant valuation. Fix c mod M with Jacobi symbol −1. Eligible d are nonzero squarefree signed integers prime to M with Sel₂(E^(d)/ℚ)=0. For any two distinct eligible bases and a vertices satisfying (5), (5a) and the zero row conditions, one new prime gives any prescribed difference row and preserves entries in all three insertion orders on both bases. The sufficient tests have relative prime density 2^(−dim ℋ−2a−3 binom(a,2)) in the progression. The primes are ≡c mod M and ≡1 mod 840, the other odd bad primes, the absolute twist parameters and each earlier prime.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The common vertex test works across different local conditions. After removing the ramified coordinate, the old kernel projects into ℋ. All primes of M are checked individually. The density concerns finite tests only.
+
+### ARITH-HECKE-HEIGHT-COMPLETE-PAIRINGS
+
+[At most one exceptional twist per progression and complete first pairings by height](arithmetic/HECKE_RANK_DICHOTOMY_HEIGHT.md)
+
+**Exact scope:** For a rational elliptic curve E with S₃ on E[2], let M>1 be a squarefree product of multiplicative primes >7 with odd minimal discriminant valuation. Fix c mod M with Jacobi symbol −1. Eligible d are nonzero squarefree signed integers prime to M with Sel₂(E^(d)/ℚ)=0. For fixed E,M,c all but at most one eligible d admit a single infinite list with empty Selmer graph and complete first Cassels–Tate matrix on every finite support. The primes are ≡c mod M and ≡1 mod 840, the other odd bad primes, the absolute twist parameters and each earlier prime. Among all rational curves A, the lower limit of the successful count below height X divided by X^(5/6) is at least C_ℱ/(2·105^5)>0 by choosing A from E and E^(−7) for each height output E.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Infinite thinning precedes the choice of p₁ and every depth. The −7 switch is recovered at 7. The height bound counts A alone. No effectiveness after thinning.
+
+### ARITH-HECKE-HEIGHT-TOWER-SELMER
+
+[One totally real tower with exact primary order for a positive proportion by height](arithmetic/HECKE_RANK_DICHOTOMY_HEIGHT.md)
+
+**Exact scope:** For the bases of (11), including a positive lower proportion of all rational elliptic curves A by naive height, fix B=A^(p₁), K_m=ℚ(√(p₁pᵢ) for 2≤i≤m) from one infinite list. Every rational subproduct twist of A of size t has full 2-primary Selmer (ℚ₂/ℤ₂)^ε ⊕ C₂^(t−ε), ε=t mod 2. At every finite subfield F of the union, with n=[F:ℚ] and r ramified rational primes, rank A(F)=0, |Sha(A/F)[2^∞]|=2^(nr) and full 2-primary Selmer corank of B/F equals n. Here n=2^(m−1), r=m at K_m for m≥2 and r=0 at K₁.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** No converse, full Sha finiteness hypothesis or leading terms. The reduced primary pairing rules out a single higher cyclic factor. The local contribution equals the sum of rational lengths.
+
+### ARITH-HECKE-HEIGHT-RANK-DICHOTOMY
+
+[Rank zero and rank equal to the field degree on one tower by height](arithmetic/HECKE_RANK_DICHOTOMY_HEIGHT.md)
+
+**Exact scope:** For the same positive lower proportion of all A/ℚ by height and one prime list per A, put B=A^(p₁). With the accepted low-corank converse at two, every rational subproduct twist A_T has analytic and Mordell–Weil ranks ε=|T| mod 2 and Sha[2^∞] ≅ C₂^(|T|−ε). On every finite F in the totally real tower both ranks of A/F are zero and both ranks of B/F equal [F:ℚ]. All these entire Sha groups are finite.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The external Theorem 1.1 is applied only over ℚ at full two-primary Selmer corank zero or one. Its retrospective proof audit remains separate. No leading coefficient or odd-primary order claim.
+
 ### ARITH-HECKE-TWO-POISSON
 
 [Poisson thresholds for ordered three-colour and rank-zero universality at 431](arithmetic/HECKE_TWO_FRONTIER.md)
@@ -133870,6 +133928,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-RADO-PRIME-ROWS** (mathematical; open): For each fixed H≥1, any finite list of distinct old primes p_i congruent to 13 modulo 3448 and every choice 0≤k_i≤H, are there arbitrarily large primes q in that progression with V(p_i q)=2k_i for all i?
 - **VERIFY-ARITH-HECKE-TWO-SHA-GRAPH** (verification; open): Independently audit the simultaneous edge comparison and full two-primary graph law. Check the orthogonal lifts, the two inertia groups, ramification after label expansion, the nonnegative average and the two limits.
 - **VERIFY-ARITH-HECKE-431-RANK-DICHOTOMY** (verification; open): Independently audit the common classes for distinct signed bases at 431, the two types of induced lift in (8), independence in (10), thinning before fixing p₁, persistence of the odd line, and both local signs and the factor n/2 in (11). Check the separate converse application.
+- **VERIFY-ARITH-HECKE-HEIGHT-RANK-DICHOTOMY** (verification; open): Independently review the transfer to arbitrary odd multiplicative valuations, the enlarged kernel in (9), all simultaneous translations in (10), the injective height count and the two local actions in (14). Check the separate application of the rational converse and ramified Euler factors.
 - **GAP-ARITH-HECKE-EVEN-TOWERS** (mathematical; open): Determine the joint higher pairing and entire two-primary group law for arbitrary graphs and partial survival on all even subproducts. Height two on active graphs is settled. Does the conditional mixture agree at every remaining step?
 - **VERIFY-ARITH-HECKE-EVEN-SUBPRODUCTS** (verification; open): Independently audit the local carries, first and higher comparisons, restriction dimensions and both averages. Check the mixed second law, especially the theta diagonal, the common lifts on eight twists and the projected obstruction.
 - **GAP-ARITH-HECKE-TWO-FIXED-BASE** (mathematical; open): Is there a density-one subset of Z such that for each fixed d in it the three-colour product law of Theorem 1 holds for every fixed sample size in each cell as Y tends to infinity?
@@ -134294,6 +134353,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-RADO-PRIME-ROWS — mathematical; open.** [For each fixed H≥1, any finite list of distinct old primes p_i congruent to 13 modulo 3448 and every choice 0≤k_i≤H, are there arbitrarily large primes q in that progression with V(p_i q)=2k_i for all i?](arithmetic/HECKE_RADO_COLOURS.md)
 - **VERIFY-ARITH-HECKE-TWO-SHA-GRAPH — verification; open.** [Independently audit the simultaneous edge comparison and full two-primary graph law. Check the orthogonal lifts, the two inertia groups, ramification after label expansion, the nonnegative average and the two limits.](arithmetic/HECKE_TWO_SHA_GRAPH.md)
 - **VERIFY-ARITH-HECKE-431-RANK-DICHOTOMY — verification; open.** [Independently audit the common classes for distinct signed bases at 431, the two types of induced lift in (8), independence in (10), thinning before fixing p₁, persistence of the odd line, and both local signs and the factor n/2 in (11). Check the separate converse application.](arithmetic/HECKE_RANK_DICHOTOMY.md)
+- **VERIFY-ARITH-HECKE-HEIGHT-RANK-DICHOTOMY — verification; open.** [Independently review the transfer to arbitrary odd multiplicative valuations, the enlarged kernel in (9), all simultaneous translations in (10), the injective height count and the two local actions in (14). Check the separate application of the rational converse and ramified Euler factors.](arithmetic/HECKE_RANK_DICHOTOMY_HEIGHT.md)
 - **GAP-ARITH-HECKE-EVEN-TOWERS — mathematical; open.** [Determine the joint higher pairing and entire two-primary group law for arbitrary graphs and partial survival on all even subproducts. Height two on active graphs is settled. Does the conditional mixture agree at every remaining step?](arithmetic/HECKE_EVEN_SECOND.md)
 - **VERIFY-ARITH-HECKE-EVEN-SUBPRODUCTS — verification; open.** [Independently audit the local carries, first and higher comparisons, restriction dimensions and both averages. Check the mixed second law, especially the theta diagonal, the common lifts on eight twists and the projected obstruction.](arithmetic/HECKE_EVEN_SECOND.md)
 - **GAP-ARITH-HECKE-TWO-FIXED-BASE — mathematical; open.** [Is there a density-one subset of Z such that for each fixed d in it the three-colour product law of Theorem 1 holds for every fixed sample size in each cell as Y tends to infinity?](arithmetic/HECKE_TWO_RANDOM.md)

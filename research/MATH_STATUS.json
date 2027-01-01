@@ -174791,6 +174791,191 @@
           ]
         },
         {
+          "id": "ARITH-HECKE-HEIGHT-OPPOSITE-ROWS",
+          "title": "Simultaneous pairing differences and unchanged entries at composite conductor",
+          "state": "proved",
+          "scope": "For a rational elliptic curve E with S₃ on E[2], let M>1 be a squarefree product of multiplicative primes >7 with odd minimal discriminant valuation. Fix c mod M with Jacobi symbol −1. Eligible d are nonzero squarefree signed integers prime to M with Sel₂(E^(d)/ℚ)=0. For any two distinct eligible bases and a vertices satisfying (5), (5a) and the zero row conditions, one new prime gives any prescribed difference row and preserves entries in all three insertion orders on both bases. The sufficient tests have relative prime density 2^(−dim ℋ−2a−3 binom(a,2)) in the progression. The primes are ≡c mod M and ≡1 mod 840, the other odd bad primes, the absolute twist parameters and each earlier prime.",
+          "canonical_source": "arithmetic/HECKE_RANK_DICHOTOMY_HEIGHT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The common vertex test works across different local conditions. After removing the ramified coordinate, the old kernel projects into ℋ. All primes of M are checked individually. The density concerns finite tests only.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_RANK_DICHOTOMY_HEIGHT.md",
+              "sha256": "4692b128c138b4179facdcab4e211cd7861e6f71a3a9aa84c2e9a2fbc0ee6bc1",
+              "locator": "Sections 1–2, Lemma 4, (5)–(10), including the sum of local conditions and the translations preserving (5a)"
+            },
+            {
+              "path": "arithmetic/HECKE_RANK_DICHOTOMY.md",
+              "sha256": "c1d04a656c7b0b1c66f69c8ecd6e51e3fb04e54153ce4409a9197086bba98f92",
+              "locator": "Lemma 3, common vertices and translations at 431 extended in Sections 1–2"
+            },
+            {
+              "path": "arithmetic/HECKE_PFAFFIANS_HEIGHT.md",
+              "sha256": "488b7a369c4e169742a2626b68ecfc71cd0980fde979b43fd431b8de693935be",
+              "locator": "Theorem 1, (2)–(3) and ordering of the three insertion tests"
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_HEIGHT.md",
+              "sha256": "7202d77d234f2ab1f83c280c6d38377ad65e5b8a7364bc461ac66f7ca3c9c70c",
+              "locator": "Lemma 2, local lift test (3) and translation (4), with the kernel enlarged here"
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_FIXED.md",
+              "sha256": "42a8bb4c6acaaa9c6d09df5d3d49f13500e2510eb1b93f7005726530e3d1bfa3",
+              "locator": "Common vertices across different bases, condition (1)"
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_RANDOM.md",
+              "sha256": "858a3b60db118e38e3d1ffa3d9dc244bf64dbc53d8eb403f9ba3543d47a51cd2",
+              "locator": "Local switches and the old classes, (3)"
+            },
+            {
+              "path": "arithmetic/HECKE_SHA_PROGRAMMING.md",
+              "sha256": "845196116ed6ba17b8e7322ef4e35f54fb7743ae5cf14ffadf5e252720a05629",
+              "locator": "Local comparison (5)–(6) for the primitive at a transposition"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-HEIGHT-COMPLETE-PAIRINGS",
+          "title": "At most one exceptional twist per progression and complete first pairings by height",
+          "state": "proved",
+          "scope": "For a rational elliptic curve E with S₃ on E[2], let M>1 be a squarefree product of multiplicative primes >7 with odd minimal discriminant valuation. Fix c mod M with Jacobi symbol −1. Eligible d are nonzero squarefree signed integers prime to M with Sel₂(E^(d)/ℚ)=0. For fixed E,M,c all but at most one eligible d admit a single infinite list with empty Selmer graph and complete first Cassels–Tate matrix on every finite support. The primes are ≡c mod M and ≡1 mod 840, the other odd bad primes, the absolute twist parameters and each earlier prime. Among all rational curves A, the lower limit of the successful count below height X divided by X^(5/6) is at least C_ℱ/(2·105^5)>0 by choosing A from E and E^(−7) for each height output E.",
+          "canonical_source": "arithmetic/HECKE_RANK_DICHOTOMY_HEIGHT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Infinite thinning precedes the choice of p₁ and every depth. The −7 switch is recovered at 7. The height bound counts A alone. No effectiveness after thinning.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_RANK_DICHOTOMY_HEIGHT.md",
+              "sha256": "4692b128c138b4179facdcab4e211cd7861e6f71a3a9aa84c2e9a2fbc0ee6bc1",
+              "locator": "Proposition 3, the selection in Section 3, (11) and the injective count (12)"
+            },
+            {
+              "path": "arithmetic/HECKE_RADO_FAMILY.md",
+              "sha256": "5bfe3b4b6e50b62d67b328fb4dd389e0b81e190ead26847a43c77ffa0c3851eb",
+              "locator": "Positive lower density by height, strict Selmer average, injectivity and C_ℱ"
+            },
+            {
+              "path": "arithmetic/HECKE_FOUR_HEIGHT.md",
+              "sha256": "91ffe1bc8505ad10fc4064b2bad379bc2d53bb86c10768f2d650e40d452aad06",
+              "locator": "Section 1, the common conditions for E and the −7 twist"
+            },
+            {
+              "path": "arithmetic/HECKE_PFAFFIANS_HEIGHT.md",
+              "sha256": "488b7a369c4e169742a2626b68ecfc71cd0980fde979b43fd431b8de693935be",
+              "locator": "Theorem 1 and Section 1, squarefree part N₀ and admissible progressions"
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_HEIGHT.md",
+              "sha256": "7202d77d234f2ab1f83c280c6d38377ad65e5b8a7364bc461ac66f7ca3c9c70c",
+              "locator": "Sections 1–2 and 5, candidate pair and height cost"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Exceptional eligible bases without a complete pairing list",
+              "sense": "upper",
+              "domain": "Fixed E, M and c as in Proposition 3, across the entire set of eligible d",
+              "units": "twists",
+              "expression": "1",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-HEIGHT-TOWER-SELMER",
+          "title": "One totally real tower with exact primary order for a positive proportion by height",
+          "state": "proved",
+          "scope": "For the bases of (11), including a positive lower proportion of all rational elliptic curves A by naive height, fix B=A^(p₁), K_m=ℚ(√(p₁pᵢ) for 2≤i≤m) from one infinite list. Every rational subproduct twist of A of size t has full 2-primary Selmer (ℚ₂/ℤ₂)^ε ⊕ C₂^(t−ε), ε=t mod 2. At every finite subfield F of the union, with n=[F:ℚ] and r ramified rational primes, rank A(F)=0, |Sha(A/F)[2^∞]|=2^(nr) and full 2-primary Selmer corank of B/F equals n. Here n=2^(m−1), r=m at K_m for m≥2 and r=0 at K₁.",
+          "canonical_source": "arithmetic/HECKE_RANK_DICHOTOMY_HEIGHT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "No converse, full Sha finiteness hypothesis or leading terms. The reduced primary pairing rules out a single higher cyclic factor. The local contribution equals the sum of rational lengths.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_RANK_DICHOTOMY_HEIGHT.md",
+              "sha256": "4692b128c138b4179facdcab4e211cd7861e6f71a3a9aa84c2e9a2fbc0ee6bc1",
+              "locator": "Theorem 1, (1)–(3), Sections 4–5, character isogeny (13), both signs and the local recursion (14)"
+            },
+            {
+              "path": "arithmetic/HECKE_RANK_DICHOTOMY.md",
+              "sha256": "c1d04a656c7b0b1c66f69c8ecd6e51e3fb04e54153ce4409a9197086bba98f92",
+              "locator": "The two sets of characters and the local contribution to the order, (11)"
+            },
+            {
+              "path": "arithmetic/HECKE_SHA_EXPONENT.md",
+              "sha256": "abe40014e0b4fff333c1770e10d2af71717a37ddabcbf2b7979cc0ced72d2e98",
+              "locator": "Signed descent with transposition primes, proof of (8)"
+            },
+            {
+              "path": "arithmetic/HECKE_SQUAREFREE_FOUR.md",
+              "sha256": "e51c50ef06718291160cbc4b1f653a2300e0d7fc3fc73cd418df60b006cf6e6a",
+              "locator": "Why the answer stops at four, perfect alternating reduced pairing"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Binary length of the field two-primary Sha",
+              "sense": "exact",
+              "domain": "A of Theorem 1 over any finite F in the tower, n=[F:ℚ], r rational primes ramifying in F",
+              "units": "bits",
+              "expression": "n·r"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-HEIGHT-RANK-DICHOTOMY",
+          "title": "Rank zero and rank equal to the field degree on one tower by height",
+          "state": "proved",
+          "scope": "For the same positive lower proportion of all A/ℚ by height and one prime list per A, put B=A^(p₁). With the accepted low-corank converse at two, every rational subproduct twist A_T has analytic and Mordell–Weil ranks ε=|T| mod 2 and Sha[2^∞] ≅ C₂^(|T|−ε). On every finite F in the totally real tower both ranks of A/F are zero and both ranks of B/F equal [F:ℚ]. All these entire Sha groups are finite.",
+          "canonical_source": "arithmetic/HECKE_RANK_DICHOTOMY_HEIGHT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The external Theorem 1.1 is applied only over ℚ at full two-primary Selmer corank zero or one. Its retrospective proof audit remains separate. No leading coefficient or odd-primary order claim.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_RANK_DICHOTOMY_HEIGHT.md",
+              "sha256": "4692b128c138b4179facdcab4e211cd7861e6f71a3a9aa84c2e9a2fbc0ee6bc1",
+              "locator": "Corollary 2, (4) and Section 6, character products including ramified factors"
+            },
+            {
+              "path": "arithmetic/sources/openai-selmer-converse-every-prime-2026-10-07.pdf",
+              "sha256": "bdb2f21b345a4f0fc9943a4e39bee27fedae5cf1e6842c40b3a77bd528ddea01",
+              "locator": "Theorem 1.1, p. 3, at 2 in both coranks"
+            }
+          ]
+        },
+        {
           "id": "ARITH-HECKE-TWO-POISSON",
           "title": "Poisson thresholds for ordered three-colour and rank-zero universality at 431",
           "state": "proved",
@@ -198757,6 +198942,12 @@
           "source": "arithmetic/HECKE_RANK_DICHOTOMY.md"
         },
         {
+          "node": "VERIFY-ARITH-HECKE-HEIGHT-RANK-DICHOTOMY",
+          "kind": "verification",
+          "question": "Independently review the transfer to arbitrary odd multiplicative valuations, the enlarged kernel in (9), all simultaneous translations in (10), the injective height count and the two local actions in (14). Check the separate application of the rational converse and ramified Euler factors.",
+          "source": "arithmetic/HECKE_RANK_DICHOTOMY_HEIGHT.md"
+        },
+        {
           "node": "GAP-ARITH-HECKE-EVEN-TOWERS",
           "kind": "mathematical",
           "question": "Determine the joint higher pairing and entire two-primary group law for arbitrary graphs and partial survival on all even subproducts. Height two on active graphs is settled. Does the conditional mixture agree at every remaining step?",
@@ -200518,6 +200709,7 @@
         "At 431, for the nonedge 13,137 and any other nonedge in P₁, one infinite sequence supports every finite second-pairing word with a shared varying prime. Two increasing sequences realize any countable binary matrix. A stop gives rank zero and two-primary group (ℤ/4)². Survival allows a zero coefficient. Near-uniform absolute frequencies hold along common subsequences on a selected sequence. The base −91 gives every countable graph on one sequence.",
         "The four-prime second pairing encodes all countable binary matrices throughout the height construction. Selecting between each base and its −7 twist also gives every countable graph on one sequence for a positive lower proportion by height. Only the normalized central valuations use a general BSD input. A zero bit allows a zero central value.",
         "Every height output, including the optional −7 twist, has the signed uniform pairing, simultaneous Pfaffians and universal binary linear codes. With the accepted corank-zero converse a single integral weight-3/2 form per curve reads all linear codes at indices mᵥ q². Squarefree digits reading the actual Pfaffians use the separate relative two-part comparison.",
+        "A positive lower proportion of all rational elliptic curves A by height have a fixed prime twist B and one totally real multiquadratic tower. Over every finite subfield F of degree n with r ramified rational primes, A has rank zero and two-primary Sha of order 2^(nr), and B has full two-primary Selmer corank n. The accepted low-corank converse on the rational subproducts gives both ranks of B equal to n and analytic rank zero for A.",
         "A positive lower proportion of curves by height realize every countable graph on subsequences of one prime sequence. Each pair twist has rank zero and Sha[2∞] trivial on edges or (ℤ/2)² on nonedges. Differences of first pairings are uniform on a prescribed row. Two candidate bases suffice for finite graphs by induced Ramsey, and four suffice for countable graphs by Milliken’s tree theorem. The prescribed base and row problems at 431 remain separate.",
         "For every finite real polynomial certificate in Wang v2 Proposition 7.1, the integrated cost on a concentric copy of scale t is 42t^9. The loss on E star is at least 6π/715, and at least (6π/715)(12/17)^(9/2) survives removing all dominant shapes and their reflections. These are method bounds. Internal written argument using six-slot symmetry and an explicit spherical integral. No optimality claim, independent review or formal verification.",
         "Every concentric chamber deletion of width u in [0,1] leaves a genuine joint sixth moment on all real shifts. With Wang v2 symmetry, trace, support and projection tests (P2)–(P3), a filtered positive representation allows the larger deficit 557223601558/27572864474169. Even all nonnegative sextics together with these tests cannot force 42. Whether they can improve on the polynomial ceiling 42−6π/715 remains open. Internal written proof with exact polynomial integration and a rational quadrature check. No zeta upper bound, independent replay, formal verification or external review.",
@@ -200884,6 +201076,7 @@
         "GAP-ARITH-HECKE-RADO-PRIME-ROWS",
         "VERIFY-ARITH-HECKE-TWO-SHA-GRAPH",
         "VERIFY-ARITH-HECKE-431-RANK-DICHOTOMY",
+        "VERIFY-ARITH-HECKE-HEIGHT-RANK-DICHOTOMY",
         "GAP-ARITH-HECKE-EVEN-TOWERS",
         "VERIFY-ARITH-HECKE-EVEN-SUBPRODUCTS",
         "GAP-ARITH-HECKE-TWO-FIXED-BASE",
@@ -565145,6 +565338,26 @@
         "next_action": "Check (9)–(12) on all four twists with common labels, then the order of summation in (13) and the exceptional-set quantifiers after (14)."
       },
       {
+        "id": "VERIFY-ARITH-HECKE-HEIGHT-RANK-DICHOTOMY",
+        "title": "Review the height transfer of the rank dichotomy",
+        "scope": "Independently review the transfer to arbitrary odd multiplicative valuations, the enlarged kernel in (9), all simultaneous translations in (10), the injective height count and the two local actions in (14). Check the separate application of the rational converse and ramified Euler factors.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_RANK_DICHOTOMY_HEIGHT.md",
+            "sha256": "4692b128c138b4179facdcab4e211cd7861e6f71a3a9aa84c2e9a2fbc0ee6bc1",
+            "locator": "Proposition 3, Lemma 4, (11)–(14) and Corollary 2"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Check the diagonal kernel when the two twists have different old Kummer lines, then reconstruct the descent on a non-coordinate subspace of even supports."
+      },
+      {
         "id": "VERIFY-ARITH-HECKE-431-RANK-DICHOTOMY",
         "title": "Review the infinite rank dichotomy at 431",
         "scope": "Independently audit the common classes for distinct signed bases at 431, the two types of induced lift in (8), independence in (10), thinning before fixing p₁, persistence of the odd line, and both local signs and the factor n/2 in (11). Check the separate converse application.",
@@ -887654,6 +887867,87 @@
         }
       },
       {
+        "id": "RULE-ARITH-HECKE-HEIGHT-OPPOSITE-ROWS",
+        "premises": [
+          "ARITH-HECKE-RADO-FAMILY-TYPES",
+          "EXT-HECKE-RADO-UNCHANGED-PLACES",
+          "EXT-HECKE-SHA-TWIST-LINES",
+          "EXT-HECKE-ISOTROPIC-SWITCH",
+          "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+          "EXT-HECKE-CT-SUM-INTERSECTION",
+          "EXT-HECKE-KUMMER-INDUCED-LIFT",
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "EXT-HECKE-ELLIPTIC-ALTERNATION",
+          "EXT-ARITH-SERRE-ABHN",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-HEIGHT-OPPOSITE-ROWS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_RANK_DICHOTOMY_HEIGHT.md",
+          "sha256": "4692b128c138b4179facdcab4e211cd7861e6f71a3a9aa84c2e9a2fbc0ee6bc1",
+          "locator": "Sections 1–2, Lemma 4, (5)–(10), including the sum of local conditions and the translations preserving (5a)"
+        },
+        "assessment": "The common vertex test works across different local conditions. After removing the ramified coordinate, the old kernel projects into ℋ. All primes of M are checked individually. The density concerns finite tests only."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-HEIGHT-COMPLETE-PAIRINGS",
+        "premises": [
+          "ARITH-HECKE-HEIGHT-OPPOSITE-ROWS",
+          "ARITH-HECKE-RADO-FAMILY-HEIGHT",
+          "ARITH-HECKE-HEIGHT-SIGNED-PAIRINGS",
+          "ARITH-HECKE-TWO-DIFFERENCE-ROW",
+          "EXT-HECKE-RADO-PATERSON-CORESTRICTION",
+          "EXT-HECKE-RADO-LARGE-FAMILY-COUNT"
+        ],
+        "conclusion": "ARITH-HECKE-HEIGHT-COMPLETE-PAIRINGS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_RANK_DICHOTOMY_HEIGHT.md",
+          "sha256": "4692b128c138b4179facdcab4e211cd7861e6f71a3a9aa84c2e9a2fbc0ee6bc1",
+          "locator": "Proposition 3, the selection in Section 3, (11) and the injective count (12)"
+        },
+        "assessment": "Infinite thinning precedes the choice of p₁ and every depth. The −7 switch is recovered at 7. The height bound counts A alone. No effectiveness after thinning."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-HEIGHT-TOWER-SELMER",
+        "premises": [
+          "ARITH-HECKE-HEIGHT-COMPLETE-PAIRINGS",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-ELLIPTIC-ALTERNATION",
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "EXT-HECKE-SHA-LOCAL-GLOBAL",
+          "EXT-ARITH-GONZALEZ-AVILES-RESTRICTION"
+        ],
+        "conclusion": "ARITH-HECKE-HEIGHT-TOWER-SELMER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_RANK_DICHOTOMY_HEIGHT.md",
+          "sha256": "4692b128c138b4179facdcab4e211cd7861e6f71a3a9aa84c2e9a2fbc0ee6bc1",
+          "locator": "Theorem 1, (1)–(3), Sections 4–5, character isogeny (13), both signs and the local recursion (14)"
+        },
+        "assessment": "No converse, full Sha finiteness hypothesis or leading terms. The reduced primary pairing rules out a single higher cyclic factor. The local contribution equals the sum of rational lengths."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-HEIGHT-RANK-DICHOTOMY",
+        "premises": [
+          "ARITH-HECKE-HEIGHT-TOWER-SELMER",
+          "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE"
+        ],
+        "conclusion": "ARITH-HECKE-HEIGHT-RANK-DICHOTOMY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_RANK_DICHOTOMY_HEIGHT.md",
+          "sha256": "4692b128c138b4179facdcab4e211cd7861e6f71a3a9aa84c2e9a2fbc0ee6bc1",
+          "locator": "Corollary 2, (4) and Section 6, character products including ramified factors"
+        },
+        "assessment": "The external Theorem 1.1 is applied only over ℚ at full two-primary Selmer corank zero or one. Its retrospective proof audit remains separate. No leading coefficient or odd-primary order claim."
+      },
+      {
         "id": "RULE-ARITH-HECKE-TWO-POISSON",
         "premises": [
           "ARITH-HECKE-TWO-RANDOM"
@@ -953161,6 +953455,14 @@
               "nodes": [
                 "ARITH-HECKE-431-OPPOSITE-ROWS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_RANK_DICHOTOMY_HEIGHT.md",
+              "locator": "Lemma 4, Theorem 3.1 for each fixed finite quotient after (10)",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-HEIGHT-OPPOSITE-ROWS"
+              ]
             }
           ],
           "resource_type": "paper",
@@ -1012880,6 +1013182,14 @@
               "nodes": [
                 "COMB-INTERLACE-CLIQUE-WINDOW"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_RANK_DICHOTOMY_HEIGHT.md",
+              "locator": "Sections 1–2, Lemmas 2.10(iii) and 2.11 on odd multiplicative valuations and transverse lines",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-HEIGHT-OPPOSITE-ROWS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1015962,6 +1016272,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-431-RANK-DICHOTOMY"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_RANK_DICHOTOMY_HEIGHT.md",
+              "locator": "Corollary 2 and Section 6, Theorem 1.1 at p=2, r=0,1 on rational subproducts",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-HEIGHT-RANK-DICHOTOMY"
               ]
             }
           ],
@@ -1041543,6 +1041861,14 @@
               "nodes": [
                 "ARITH-HECKE-431-OPPOSITE-ROWS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_RANK_DICHOTOMY_HEIGHT.md",
+              "locator": "Section 1, Lemmas 3.7, 5.2, 5.4 and Theorem 3.9 with its Lagrangian proof",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-HEIGHT-OPPOSITE-ROWS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1043131,6 +1043457,15 @@
                 "ARITH-HECKE-431-OPPOSITE-ROWS",
                 "ARITH-HECKE-431-TOWER-SELMER"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_RANK_DICHOTOMY_HEIGHT.md",
+              "locator": "Definition 3.2 at (7), Theorem 1.3 and Example 1.4 for (1), Poitou–Tate (3.7) for (14)",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-HEIGHT-OPPOSITE-ROWS",
+                "ARITH-HECKE-HEIGHT-TOWER-SELMER"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1043654,6 +1043989,15 @@
               "nodes": [
                 "ARITH-HECKE-HEIGHT-SIGNED-PAIRINGS",
                 "ARITH-HECKE-HEIGHT-PFAFFIAN-CODES"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_RANK_DICHOTOMY_HEIGHT.md",
+              "locator": "Sections 2 and 4, alternating elliptic pairing on the reduced two-primary group",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-HEIGHT-OPPOSITE-ROWS",
+                "ARITH-HECKE-HEIGHT-TOWER-SELMER"
               ]
             }
           ],
@@ -1047287,6 +1047631,15 @@
                 "ARITH-HECKE-431-OPPOSITE-ROWS",
                 "ARITH-HECKE-431-TOWER-SELMER"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_RANK_DICHOTOMY_HEIGHT.md",
+              "locator": "Lemma 4, Example 4.6 and (8.2)–(8.4), Theorem 8.4. Sections 4–5, Corollary 4.9 on traces",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-HEIGHT-OPPOSITE-ROWS",
+                "ARITH-HECKE-HEIGHT-TOWER-SELMER"
+              ]
             }
           ]
         },
@@ -1049116,7 +1049469,8 @@
           "title": "On quadratic twists of elliptic curves and some applications of a refined version of Yu’s formula",
           "citation": "Derong Qiu, arXiv:1003.4393v3 (2014).",
           "urls": [
-            "https://arxiv.org/pdf/1003.4393#page=6"
+            "https://arxiv.org/pdf/1003.4393#page=6",
+            "https://arxiv.org/pdf/1003.4393#page=8"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -1049130,6 +1049484,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-QUADRATIC-TEN-MODELS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_RANK_DICHOTOMY_HEIGHT.md",
+              "locator": "Section 5, Theorem 2.1 requires full finiteness, compared with (14)",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-HEIGHT-TOWER-SELMER"
               ]
             }
           ]
@@ -1056367,6 +1056729,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-TWO-HEIGHT-COUNTABLE"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_RANK_DICHOTOMY_HEIGHT.md",
+              "locator": "Section 3, Proposition 2.13 and Corollary 5.14 on the height input family with strict conditions at 3 and 5",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-HEIGHT-COMPLETE-PAIRINGS"
               ]
             }
           ]
@@ -1079058,6 +1079428,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-431-RANK-DICHOTOMY"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_RANK_DICHOTOMY_HEIGHT.md",
+              "locator": "After Corollary 2, Theorem 1.2(3) and §5.1 on the simple-zero branch",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-HEIGHT-RANK-DICHOTOMY"
               ]
             }
           ],
@@ -1424521,6 +1424899,85 @@
               "title": "Lemma 3 (Opposite rows with zero offsets).",
               "nodes": [
                 "ARITH-HECKE-431-OPPOSITE-ROWS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_RANK_DICHOTOMY_HEIGHT.md",
+          "sha256": "4692b128c138b4179facdcab4e211cd7861e6f71a3a9aa84c2e9a2fbc0ee6bc1",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-HEIGHT-OPPOSITE-ROWS",
+            "ARITH-HECKE-HEIGHT-COMPLETE-PAIRINGS",
+            "ARITH-HECKE-HEIGHT-TOWER-SELMER",
+            "ARITH-HECKE-HEIGHT-RANK-DICHOTOMY"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-RADO-FAMILY-TYPES",
+            "EXT-HECKE-RADO-UNCHANGED-PLACES",
+            "EXT-HECKE-SHA-TWIST-LINES",
+            "EXT-HECKE-ISOTROPIC-SWITCH",
+            "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+            "EXT-HECKE-CT-SUM-INTERSECTION",
+            "EXT-HECKE-KUMMER-INDUCED-LIFT",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "EXT-HECKE-ELLIPTIC-ALTERNATION",
+            "EXT-ARITH-SERRE-ABHN",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "ARITH-HECKE-RADO-FAMILY-HEIGHT",
+            "ARITH-HECKE-HEIGHT-SIGNED-PAIRINGS",
+            "ARITH-HECKE-TWO-DIFFERENCE-ROW",
+            "EXT-HECKE-RADO-PATERSON-CORESTRICTION",
+            "EXT-HECKE-RADO-LARGE-FAMILY-COUNT",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-HECKE-SHA-LOCAL-GLOBAL",
+            "EXT-ARITH-GONZALEZ-AVILES-RESTRICTION",
+            "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-HEIGHT-RANK-DICHOTOMY"
+          ],
+          "explanation": "Joint preservation and difference rows for distinct eligible bases, Ramsey selection by height, integral primary order and the analytic rank comparison.",
+          "statements": [
+            {
+              "locator": "Theorem 1 (One tower per curve).",
+              "kind": "theorem",
+              "line": 14,
+              "title": "Theorem 1 (One tower per curve).",
+              "nodes": [
+                "ARITH-HECKE-HEIGHT-TOWER-SELMER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary 2 (Ranks and orders of vanishing).",
+              "kind": "corollary",
+              "line": 51,
+              "title": "Corollary 2 (Ranks and orders of vanishing).",
+              "nodes": [
+                "ARITH-HECKE-HEIGHT-RANK-DICHOTOMY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition 3 (At most one exception).",
+              "kind": "proposition",
+              "line": 112,
+              "title": "Proposition 3 (At most one exception).",
+              "nodes": [
+                "ARITH-HECKE-HEIGHT-COMPLETE-PAIRINGS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma 4 (Preserving entries while prescribing differences).",
+              "kind": "lemma",
+              "line": 177,
+              "title": "Lemma 4 (Preserving entries while prescribing differences).",
+              "nodes": [
+                "ARITH-HECKE-HEIGHT-OPPOSITE-ROWS"
               ],
               "mapping_kind": "exact-statement"
             }
