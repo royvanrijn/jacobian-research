@@ -367,9 +367,10 @@ class. The two retained spectra are
 
 The two-position exhaustion is local to the specified first example.
 Both annealing searches are heuristic. The distance-ten question
-remains open for more general encoders. In particular the directional
-inequality can be used to screen polar planes at nine or more products
-before assigning the affine parts.
+remains open for more general encoders. The [polar screen](POLAR_SCREEN.md)
+extends the lower bound to ten products under the same hypotheses
+and rules out five doubled planes at ten, including the first
+example here with every affine term free.
 
 ## Exact groups with four factors
 

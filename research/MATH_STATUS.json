@@ -204344,7 +204344,7 @@
           ],
           "id": "COMB-UBC-OCTACODE",
           "title": "The Nordstrom–Robinson code with five prime factors per index",
-          "scope": "The binary Gray image of the octacode has length 16, minimum distance six and 256 words. This size is optimal among all binary codes with these parameters and exceeds the linear upper bound of 128. An affine restriction of an 8 by 3 or 6 by 4 matrix of cross adjacencies has relative density 2^(-15) and realizes the uniform law with one normalized coefficient bit per coordinate. The least possible maximum minor order is two, giving a sharp limit of five factors per index in this model.",
+          "scope": "The binary Gray image of the octacode has length 16, minimum distance six and 256 words. This size is optimal among all binary codes with these parameters and exceeds the linear upper bound of 128. An affine restriction of an 8 by 3 or 6 by 4 matrix of cross adjacencies has relative density 2^(-15) and realizes the uniform law with one normalized coefficient bit per coordinate. The least possible maximum minor order is two, giving a sharp limit of five factors per index in the original model with fixed primes 1 and moving primes 3 modulo four.",
           "proof_type": "written with finite checks",
           "verification_note": "The finite checks compare all 256 words with the quaternary construction. The arithmetic replay checks all 4096 readings by direct lattice counts for the three by eight transpose, plus all pair adjacencies and one complete word directly for each original array. The conditional density follows from the simultaneous minors theorem. No minimum total number of primes is claimed.",
           "sources": [
@@ -204397,7 +204397,7 @@
               "quantity": "Minimum of the maximum factors per index",
               "sense": "exact",
               "value": 5,
-              "domain": "Uniform Nordstrom–Robinson code from fixed minors of one affinely restricted prime adjacency matrix",
+              "domain": "Uniform Nordstrom–Robinson code from fixed minors of one affinely restricted prime adjacency matrix with fixed primes 1 and moving primes 3 modulo four",
               "units": "prime factors"
             }
           ]
@@ -204489,14 +204489,14 @@
           "state": "proved",
           "evidence": [],
           "id": "COMB-FIVE-ASYMPTOTIC",
-          "title": "Asymptotically good nonlinear codes with five prime factors",
-          "scope": "Concatenating a positive-dimensional linear [N,K,D] code over the field of 256 elements with Nordstrom–Robinson gives a nonlinear binary code of length 16N, size 2^(8K) and distance at least 6D. Direct systematic quadratic constructions of full binary span attain every rate 0<R<1−H₂(δ) for fixed 0<δ<1/2. Both constructions admit uniform readings by minors of order at most two under affine restrictions. For systematic parity coordinates given by linear forms plus edge products, the largest dimension of a linear subspace in the difference set is the maximum order of an induced bipartite subgraph on the message coordinates. The full-span family uses 2√n+O(1) primes and codimension n−k+O(√n). Positive rate and relative distance require codimension at least linear in length.",
+          "title": "Full-span nonlinear codes up to the binary Gilbert–Varshamov rate with four prime factors",
+          "scope": "Concatenating a positive-dimensional linear [N,K,D] code over the field of 256 elements with Nordstrom–Robinson gives a nonlinear binary code of length 16N, size 2^(8K) and distance at least 6D. Direct systematic quadratic constructions of full binary span attain every rate 0<R<1−H₂(δ) for fixed 0<δ<1/2. Both constructions admit uniform readings by minors of order at most two under affine restrictions. Allowing fixed primes in both classes gives four prime factors per output, optimal for nonaffine codes among square minors. For systematic parity coordinates given by linear forms plus edge products, the largest dimension of a linear subspace in the difference set is the maximum order of an induced bipartite subgraph on the message coordinates. The full-span family uses 2√n+O(1) primes and codimension n−k+O(√n). Positive rate and relative distance require codimension at least linear in length.",
           "proof_type": "written",
-          "verification_note": "The asymptotic claims follow from counting and an affine substitution in the simultaneous minors theorem. The graph formula concerns the specified systematic monomial family.",
+          "verification_note": "The graph theorem gives the same column law for a pivot row in the class 3 modulo four. Counting proves the rate and class bound. The difference-set criterion concerns the specified systematic monomial family.",
           "sources": [
             {
               "path": "combinatorics/FIVE_FACTOR_CODES.md",
-              "sha256": "7859834470e0af1f722f556f31f66e1e87ea6278a3a37878024f591d094dd69a",
+              "sha256": "9b31e5d61123ab9091a778a33094bff378d424fcf41b317169e4493553520926",
               "locator": "Concatenation, Direct construction, Linear subspaces of the difference set"
             }
           ],
@@ -204511,7 +204511,7 @@
             {
               "quantity": "Number of inequivalent codes",
               "sense": "lower",
-              "domain": "Full-span systematic five-factor family, k=floor(Rn), 0<R<1−H₂(δ), 0<δ<1/2, minimum distance at least ceil(δn)",
+              "domain": "Full-span systematic four-factor family, k=floor(Rn), 0<R<1−H₂(δ), 0<δ<1/2, minimum distance at least ceil(δn)",
               "units": "isometry classes",
               "expression": "(1−o(1)) 2^(k(n−k))/(2^n n!)"
             },
@@ -204525,7 +204525,7 @@
             {
               "quantity": "Achievable asymptotic rate",
               "sense": "lower",
-              "domain": "Supremum for full-span nonlinear binary codes of relative distance at least δ, 0<δ<1/2, in the affine minor model with at most five factors",
+              "domain": "Supremum for full-span nonlinear binary codes of relative distance at least δ, 0<δ<1/2, in the mixed affine minor model with at most four factors",
               "units": "bits per position",
               "expression": "1−H₂(δ)"
             },
@@ -204535,6 +204535,20 @@
               "domain": "Systematic binary encoders with parity bits equal to linear forms plus one edge product of the message graph",
               "units": "dimensions",
               "expression": "maximum number of vertices inducing a bipartite graph"
+            },
+            {
+              "quantity": "Minimum of the maximum factors per index",
+              "sense": "exact",
+              "domain": "Full-span construction for 0<R<1−H₂(δ) and 0<δ<1/2, in the mixed square-minor model under affine restrictions",
+              "units": "prime factors",
+              "value": 4
+            },
+            {
+              "quantity": "Relative density",
+              "sense": "exact",
+              "domain": "Shared pivot with a=ceil(√n), b=ceil(k/a), c=ceil((n−k+1)/a) at fixed length n, either prime convention",
+              "units": "proportion",
+              "expression": "2^(−(n−k+a+b+c+1))"
             }
           ]
         },
@@ -204556,13 +204570,13 @@
           ],
           "id": "COMB-FIVE-22",
           "title": "Three inequivalent binary codes of length 22 and distance ten",
-          "scope": "Three binary codes of length 22, size 64 and minimum distance ten have respective ranks 9, 10 and 11 and translation kernel dimensions 3, 1 and 0. With at most five prime factors per reading the minimum numbers of five-factor readings for these codes are respectively 7, 11 and 13. At this length and size ten is the optimal distance and the binary linear upper bound is nine. At distance ten the maximum power-of-two size is 64. No larger code of distance ten retains at least 54 words of any of the three codes.",
+          "scope": "Three binary codes of length 22, size 64 and minimum distance ten have respective ranks 9, 10 and 11 and translation kernel dimensions 3, 1 and 0. In the original model with fixed primes 1 and moving primes 3 modulo four and at most five factors per reading the minimum numbers of five-factor readings for these codes are respectively 7, 11 and 13. At this length and size ten is the optimal distance and the binary linear upper bound is nine. At distance ten the maximum power-of-two size is 64. No larger code of distance ten retains at least 54 words of any of the three codes.",
           "proof_type": "written with finite checks",
           "verification_note": "The Python checker tests the three binary constructions and the obstructions to using fewer five-factor readings. The arithmetic realization uses the simultaneous minors theorem. The size matches the unrestricted lower record. No unrestricted size optimum or classification of all codes is claimed.",
           "sources": [
             {
               "path": "combinatorics/FIVE_FACTOR_CODES.md",
-              "sha256": "7859834470e0af1f722f556f31f66e1e87ea6278a3a37878024f591d094dd69a",
+              "sha256": "9b31e5d61123ab9091a778a33094bff378d424fcf41b317169e4493553520926",
               "locator": "Three codes at length 22, How many coefficients need five factors"
             }
           ],
@@ -204577,7 +204591,7 @@
             {
               "quantity": "Least possible maximum factor count",
               "sense": "exact",
-              "domain": "Binary length 22, 64 words and distance ten in the uniform affine minor model",
+              "domain": "Binary length 22, 64 words and distance ten in the uniform affine minor model with fixed primes 1 and moving primes 3 modulo four",
               "units": "prime factors",
               "value": 5
             },
@@ -204605,21 +204619,21 @@
             {
               "quantity": "Least number of five-factor readings",
               "sense": "exact",
-              "domain": "The displayed binary (22,64,10) code of rank 9 in the affine minor model with at most five factors per index",
+              "domain": "The displayed binary (22,64,10) code of rank 9 in the affine minor model with at most five factors per index with fixed primes 1 and moving primes 3 modulo four",
               "units": "coordinates",
               "value": 7
             },
             {
               "quantity": "Least number of five-factor readings",
               "sense": "exact",
-              "domain": "The displayed binary (22,64,10) code of rank 10 in the affine minor model with at most five factors per index",
+              "domain": "The displayed binary (22,64,10) code of rank 10 in the affine minor model with at most five factors per index with fixed primes 1 and moving primes 3 modulo four",
               "units": "coordinates",
               "value": 11
             },
             {
               "quantity": "Least number of five-factor readings",
               "sense": "exact",
-              "domain": "The displayed binary (22,64,10) code of rank 11 in the affine minor model with at most five factors per index",
+              "domain": "The displayed binary (22,64,10) code of rank 11 in the affine minor model with at most five factors per index with fixed primes 1 and moving primes 3 modulo four",
               "units": "coordinates",
               "value": 13
             }
@@ -204661,7 +204675,7 @@
           "sources": [
             {
               "path": "combinatorics/FIVE_FACTOR_CODES.md",
-              "sha256": "7859834470e0af1f722f556f31f66e1e87ea6278a3a37878024f591d094dd69a",
+              "sha256": "9b31e5d61123ab9091a778a33094bff378d424fcf41b317169e4493553520926",
               "locator": "The next length"
             }
           ],
@@ -204711,7 +204725,7 @@
           "sources": [
             {
               "path": "combinatorics/SEVEN_BIT_CODES.md",
-              "sha256": "d3cc0acf519e83498ffc2e73bd9d2ba429034a3d835e8ebc54f46fc7436b5f7a",
+              "sha256": "031d7361d4a551d80ba2e5f73abb6697113afcb658cf00c87a6c2ffa3b9ae400",
               "locator": "The proposed extension"
             }
           ],
@@ -204778,7 +204792,7 @@
           "sources": [
             {
               "path": "combinatorics/SEVEN_BIT_CODES.md",
-              "sha256": "d3cc0acf519e83498ffc2e73bd9d2ba429034a3d835e8ebc54f46fc7436b5f7a",
+              "sha256": "031d7361d4a551d80ba2e5f73abb6697113afcb658cf00c87a6c2ffa3b9ae400",
               "locator": "How many nonlinear coordinates"
             }
           ],
@@ -204822,7 +204836,7 @@
           "sources": [
             {
               "path": "combinatorics/SEVEN_BIT_CODES.md",
-              "sha256": "d3cc0acf519e83498ffc2e73bd9d2ba429034a3d835e8ebc54f46fc7436b5f7a",
+              "sha256": "031d7361d4a551d80ba2e5f73abb6697113afcb658cf00c87a6c2ffa3b9ae400",
               "locator": "Exact groups with four factors"
             }
           ],
@@ -204861,6 +204875,158 @@
             {
               "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
               "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/FIVE_FACTOR_CODES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-FOUR-HEIGHTS",
+          "title": "Exact two-primary groups on full-span families with four prime factors",
+          "scope": "For the full-span codes throughout 0<R<1−H₂(δ), extra moving columns give distinct four-prime indices with rank zero and complete two-primary Tate–Shafarevich group trivial at ones and (ℤ/2)² at zeros. For R<(1−H₂(δ))/2 a path construction retains a pool of 2√n+O(1) and affine codimension n−k+O(√n). At fixed admitted matrix the required pairing event has iterated relative density 2^(−Z) for Z zero positions.",
+          "proof_type": "written",
+          "verification_note": "The order of prime limits may depend on the boundary bits. Conditioning on the pairings can bias the message law. No common-bound assertion for these pairings or determination of odd-primary groups is made.",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FACTOR_CODES.md",
+              "sha256": "9b31e5d61123ab9091a778a33094bff378d424fcf41b317169e4493553520926",
+              "locator": "Exact groups on full-span families"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Conditional iterated relative density",
+              "sense": "exact",
+              "domain": "Nonzero first pairings at all Z zeros for a fixed admitted cross matrix in the extra-column or path construction",
+              "units": "proportion",
+              "expression": "2^(−Z)"
+            },
+            {
+              "quantity": "Prime factors per index",
+              "sense": "exact",
+              "domain": "Distinct indices for the extra-column and path constructions with prescribed two-primary groups",
+              "units": "prime factors",
+              "value": 4
+            },
+            {
+              "quantity": "Affine codimension",
+              "sense": "exact",
+              "domain": "Original shared-pivot codes with the expanded array of 1+b+2c moving columns, before the pairing test",
+              "units": "equations",
+              "expression": "1+b+2c+2(n−k)"
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_nine_products.cpp",
+          "artifact_hash": "sha256:88f0bb82542b80ced6cae244b6fbb34ed87c9169c8fdd064705e6b3e32c04c08",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/POLAR_SCREEN.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_nine_products.cpp"
+          ],
+          "id": "COMB-POLAR-NINE",
+          "title": "At least ten nonlinear positions in the even seven-bit problem with trivial kernel",
+          "scope": "An even length-23 binary code of size 128 and distance at least ten with trivial translation kernel, encoded by seven variables with each coordinate quadratic of polar rank at most two, requires at least ten nonlinear positions. It suffices that the polar planes span seven dimensions in place of triviality of the kernel.",
+          "proof_type": "written with finite checks",
+          "verification_note": "The integer checker tests 18,488,344 graph restrictions in which both forms of each of the nine pairs are independent. The 204,320 surviving presentations reduce to 366 representatives, all excluded by triple tests, linear replacements or equal-plane constraints.",
+          "sources": [
+            {
+              "path": "combinatorics/POLAR_SCREEN.md",
+              "sha256": "cb96fd2876aae0970167ccfa13cee7e6907ec92b9c51ee1a82fb69765af0cf23",
+              "locator": "Screening nine products"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Number of genuinely quadratic coordinates",
+              "sense": "lower",
+              "domain": "Seven binary inputs, quadratic encoder with each polar rank at most two, even length-23 code of size 128 and distance at least ten with trivial translation kernel",
+              "units": "coordinates",
+              "value": 10
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_five_pairs.cpp",
+          "artifact_hash": "sha256:48b023bbc627256d695e29b129174a2d7d3446aa23cdb1b1e8d0841c4c0a3654",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/POLAR_SCREEN.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_five_pairs.cpp"
+          ],
+          "id": "COMB-POLAR-PAIRS",
+          "title": "Five doubled polar planes spanning seven dimensions cannot attain distance ten",
+          "scope": "For an even quadratic seven-bit code of length 23 and size 128 with thirteen affine positions and five doubled rank-two polar planes spanning seven dimensions, the minimum distance is at most eight. This includes the trivial-kernel case. All affine terms are free.",
+          "proof_type": "written with finite checks",
+          "verification_note": "The checker covers 109 types of relations. Linear replacements exclude 83 and the bounds on pair and triple intersections of affine slope kernels exclude 26. A six-dimensional example shows a limit of the separate slope lists.",
+          "sources": [
+            {
+              "path": "combinatorics/POLAR_SCREEN.md",
+              "sha256": "cb96fd2876aae0970167ccfa13cee7e6907ec92b9c51ee1a82fb69765af0cf23",
+              "locator": "Five doubled planes"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Minimum distance",
+              "sense": "upper",
+              "domain": "Even seven-variable quadratic code of length 23 and size 128 with thirteen affine positions and five doubled rank-two polar planes spanning seven dimensions",
+              "units": "bits",
+              "value": 8
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_pair_slopes.cpp",
+          "artifact_hash": "sha256:3060b6309ab0e5fc3cedb3d45651884da7816c35cd7c9065a9bc474204bdddf4",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/POLAR_SCREEN.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_pair_slopes.cpp"
+          ],
+          "id": "COMB-POLAR-SLOPES",
+          "title": "Simultaneous affine constraints for the doubled planes of the search example",
+          "scope": "For the five doubled polar planes of the displayed ten-product example and at least nine of its thirteen affine slopes, every even seven-variable quadratic code of length 23 and size 128 has minimum distance at most eight. No translation-kernel restriction is needed.",
+          "proof_type": "written with finite checks",
+          "verification_note": "The exact search counts 4,840,382,925 slope sets allowing up to four replacements. It tests direction weights, saturation and parity equations, then additivity of two maps on the seven-bit space.",
+          "sources": [
+            {
+              "path": "combinatorics/POLAR_SCREEN.md",
+              "sha256": "cb96fd2876aae0970167ccfa13cee7e6907ec92b9c51ee1a82fb69765af0cf23",
+              "locator": "Reassigning the affine terms of the ten-product example"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Minimum distance",
+              "sense": "upper",
+              "domain": "Even seven-bit encoder of size 128 with the specified five doubled polar planes and at least nine of the thirteen original affine slopes at length 23",
+              "units": "bits",
+              "value": 8
             }
           ]
         },
@@ -208843,13 +209009,14 @@
         "Several moving primes give all minors of a uniform binary matrix. A common cutoff allows prescribed edges among the moving vertices for fixed sizes and progressions. A zero moving block gives twice each square corank as a two-Selmer dimension.",
         "Affine restrictions on the cross adjacencies realize every fixed Boolean map with one coefficient bit per coordinate. The conditional law counts input fibres. The possible uniform supports are exactly the binary subsets of power-of-two size. The degree bound on the minor order is sharp for conjunctions.",
         "For uniform sets of N=2^k words of unrestricted finite length, the separate worst-case costs in this affine minor model have orders N for total primes and √(N/k) for factors per reading. At the second scale the required logarithm of the prime count has order √(Nk). Prime heights, selection densities and running times are separate questions.",
-        "The Nordstrom–Robinson code has 256 words, the maximum at length 16 and distance six. It exceeds the linear bound. An affine restriction of an 8 by 3 or 6 by 4 matrix reads the uniform code with at most five prime factors per index, optimal in the minor model.",
+        "The Nordstrom–Robinson code has 256 words, the maximum at length 16 and distance six. It exceeds the linear bound. An affine restriction of an 8 by 3 or 6 by 4 matrix reads the uniform code with at most five prime factors per index, optimal in the original model with fixed primes 1 and moving primes 3 modulo four.",
         "For Gray images over ℤ/4ℤ the number of odd generator entries in a column determines its least minor order in the given digits. For odd d≥5 and n=2^d the optimal maximum orders over free bases are (d+1)/2 for Kerdock and 3 for the Preparata-like dual. Separately, the total numbers of primes have optimal orders d and √n.",
-        "With five prime factors per index, concatenation gives asymptotically good nonlinear codes. Direct quadratic constructions of full binary span attain every rate below the binary Gilbert–Varshamov rate for fixed relative distance between zero and one half.",
-        "At length 22 three inequivalent codes of size 64 and distance ten match the unrestricted lower record and exceed the linear distance bound of nine. With five factors allowed, the ranks 9, 10 and 11 examples require 7, 11 and 13 five-factor readings respectively.",
+        "Allowing fixed primes in both residue classes gives four factors per index for Nordstrom–Robinson concatenation and for full-span quadratic codes at all rates below 1−H₂(δ). The shared pivot keeps its pool and affine restriction. Four is optimal for nonaffine codes in this square-minor model.",
+        "Extra columns realize the full-span codes by four-prime twists with exact two-primary groups. A path construction keeps the leading pool and affine costs below half the Gilbert–Varshamov rate. The extra pairing event has iterated density 2^(−Z) given the matrix, with Z zero positions.",
+        "At length 22 three inequivalent codes of size 64 and distance ten match the unrestricted lower record and exceed the linear distance bound of nine. In the original prime classes with five factors allowed, the ranks 9, 10 and 11 examples require 7, 11 and 13 five-factor readings respectively.",
         "At binary length 23 and distance at least ten, 64 words is the exact maximum if the translation kernel has dimension at least four. For uniform quadratic outputs, dimension at least two suffices.",
         "Each of the three length-22 examples has covering radius eight, ruling out a distance-ten extension preserving all 64 projected words at length 23. At length 22 and distance nine, allowing a single-mask quadratic change to the third example gives a maximum of 76 words.",
-        "At length 23 and distance ten, an even 128-word code with trivial translation kernel encoded by seven bits and quadratic coordinates of polar rank at most two needs at least nine nonlinear coordinates. Unrestricted existence remains open.",
+        "At length 23 and distance ten, an even 128-word code with trivial translation kernel encoded by seven bits and quadratic coordinates of polar rank at most two needs at least ten nonlinear coordinates. Five doubled planes are also excluded. The unrestricted target remains open.",
         "A table of ten primes turns binary minors of order at most two into rank-zero twists with four prime factors, preserving Hamming distances in the isomorphism types of the two-primary Tate–Shafarevich groups. Twists can recur in this table.",
         "Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.",
         "Direct four-vertex Pfaffian checks on one fixed subset per bit obey a dimension-distance obstruction to expansion. Two-term equalities between different readings of the same bit permit expanding check graphs. The degree-four lift after merging gives rate at least 1/4, relative distance above 1/128 and linear-time correction of a fixed fraction with high probability. No efficiency estimate for finding a prescribed message prime.",
@@ -902301,17 +902468,18 @@
         "id": "RULE-COMB-FIVE-ASYMPTOTIC",
         "premises": [
           "COMB-UBC-MINORS",
-          "COMB-UBC-OCTACODE"
+          "COMB-UBC-OCTACODE",
+          "COMB-UBC-MATCHINGS"
         ],
         "conclusion": "COMB-FIVE-ASYMPTOTIC",
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/FIVE_FACTOR_CODES.md",
-          "sha256": "7859834470e0af1f722f556f31f66e1e87ea6278a3a37878024f591d094dd69a",
+          "sha256": "9b31e5d61123ab9091a778a33094bff378d424fcf41b317169e4493553520926",
           "locator": "Concatenation, Direct construction, Linear subspaces of the difference set"
         },
-        "assessment": "Binary expansion of the outer encoder preserves affinity and a nonzero symbol projection recovers the whole inner code. In the direct construction count the possible quadratic differences before averaging over the linear coefficients. On a linear subspace of differences, independent systematic positions force a bipartition of their induced graph."
+        "assessment": "Binary expansion of the outer encoder preserves affinity and a nonzero symbol projection recovers the whole inner code. In the direct construction count the possible quadratic differences before averaging over the linear coefficients. On a linear subspace of differences, independent systematic positions force a bipartition of their induced graph. Placing the pivot row prime in the moving residue class removes the multiplier 3 in each output without changing the array."
       },
       {
         "id": "RULE-COMB-FIVE-22",
@@ -902323,7 +902491,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/FIVE_FACTOR_CODES.md",
-          "sha256": "7859834470e0af1f722f556f31f66e1e87ea6278a3a37878024f591d094dd69a",
+          "sha256": "9b31e5d61123ab9091a778a33094bff378d424fcf41b317169e4493553520926",
           "locator": "Three codes at length 22, How many coefficients need five factors"
         },
         "assessment": "Use the explicit order-one and order-two readings and the finite checks of the code invariants and of possible affine coordinates. Combine the size and distance comparisons with the affine minor law for the arithmetic interpretation."
@@ -902338,7 +902506,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/FIVE_FACTOR_CODES.md",
-          "sha256": "7859834470e0af1f722f556f31f66e1e87ea6278a3a37878024f591d094dd69a",
+          "sha256": "9b31e5d61123ab9091a778a33094bff378d424fcf41b317169e4493553520926",
           "locator": "The next length"
         },
         "assessment": "Parity extension after puncturing preserves size and a four-dimensional translation subgroup. For this subgroup a code is a union of cosets, and the compatibility check bounds their number by four. For quadratic outputs the density of distances divisible by four and split character inequalities exclude two independent periods at size 128 or larger. A six-dimensional linear example attains both bounds."
@@ -902353,7 +902521,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/SEVEN_BIT_CODES.md",
-          "sha256": "d3cc0acf519e83498ffc2e73bd9d2ba429034a3d835e8ebc54f46fc7436b5f7a",
+          "sha256": "031d7361d4a551d80ba2e5f73abb6697113afcb658cf00c87a6c2ffa3b9ae400",
           "locator": "The proposed extension"
         },
         "assessment": "Puncture the last bit to reduce a cross distance of ten to nine, which the covering radius excludes. With one switching mask, pairs made too close force equal switch values. Enumerate the surviving quadratic switches and bound mutually compatible additions."
@@ -902369,7 +902537,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/SEVEN_BIT_CODES.md",
-          "sha256": "d3cc0acf519e83498ffc2e73bd9d2ba429034a3d835e8ebc54f46fc7436b5f7a",
+          "sha256": "031d7361d4a551d80ba2e5f73abb6697113afcb658cf00c87a6c2ffa3b9ae400",
           "locator": "How many nonlinear coordinates"
         },
         "assessment": "Use the kernel and parity restrictions to reduce eight products to hyperplane restrictions of graph systems. Test the necessary directional distance constraints and the compatibility of the fifteen remaining affine coordinates in every surviving case."
@@ -902390,10 +902558,77 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/SEVEN_BIT_CODES.md",
-          "sha256": "d3cc0acf519e83498ffc2e73bd9d2ba429034a3d835e8ebc54f46fc7436b5f7a",
+          "sha256": "031d7361d4a551d80ba2e5f73abb6697113afcb658cf00c87a6c2ffa3b9ae400",
           "locator": "Exact groups with four factors"
         },
         "assessment": "Use mixed prime classes so the fourfold product is three modulo four. Signed counts give the dyadic length, and the alternating pairing determines the group at lengths zero and two. The first-pairing law on a prescribed row supplies fresh representatives for the affine product construction."
+      },
+      {
+        "id": "RULE-COMB-FOUR-HEIGHTS",
+        "premises": [
+          "COMB-FIVE-ASYMPTOTIC",
+          "COMB-UBC-MATCHINGS",
+          "COMB-UBC-SELMER-PROFILES",
+          "ARITH-UBC-GRAPH-KERNEL",
+          "ARITH-UBC-SHA",
+          "ARITH-UBC-PAIRING-ROW"
+        ],
+        "conclusion": "COMB-FOUR-HEIGHTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/FIVE_FACTOR_CODES.md",
+          "sha256": "9b31e5d61123ab9091a778a33094bff378d424fcf41b317169e4493553520926",
+          "locator": "Exact groups on full-span families"
+        },
+        "assessment": "Use complementary pivot entries so every zero has an earlier zero column. Independent exterior products in the old Selmer spaces give independent first pairings when the last column varies. Reuse adjacent columns along ordered paths for the lower rate range."
+      },
+      {
+        "id": "RULE-COMB-POLAR-NINE",
+        "premises": [
+          "COMB-SEVEN-COST",
+          "COMB-FIVE-23"
+        ],
+        "conclusion": "COMB-POLAR-NINE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/POLAR_SCREEN.md",
+          "sha256": "cb96fd2876aae0970167ccfa13cee7e6907ec92b9c51ee1a82fb69765af0cf23",
+          "locator": "Screening nine products"
+        },
+        "assessment": "Extend the isotropic image to a graph on nine vertices and test every codimension-two restriction. Combine directional covering radii on common slope kernels before assigning individual affine terms."
+      },
+      {
+        "id": "RULE-COMB-POLAR-PAIRS",
+        "premises": [
+          "COMB-SEVEN-COST",
+          "COMB-FIVE-23"
+        ],
+        "conclusion": "COMB-POLAR-PAIRS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/POLAR_SCREEN.md",
+          "sha256": "cb96fd2876aae0970167ccfa13cee7e6907ec92b9c51ee1a82fb69765af0cf23",
+          "locator": "Five doubled planes"
+        },
+        "assessment": "Enumerate the three-dimensional relation spaces up to changes of basis. Average the active derivative sign bound over all orders of the five pairs and intersect possible pair-sum slopes."
+      },
+      {
+        "id": "RULE-COMB-POLAR-SLOPES",
+        "premises": [
+          "COMB-SEVEN-COST"
+        ],
+        "conclusion": "COMB-POLAR-SLOPES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/POLAR_SCREEN.md",
+          "sha256": "cb96fd2876aae0970167ccfa13cee7e6907ec92b9c51ee1a82fb69765af0cf23",
+          "locator": "Reassigning the affine terms of the ten-product example"
+        },
+        "assessment": "Group equal derivative characters and impose the equations forced by equality of the mean and minimum weights. Propagate domains under addition and branch until all simultaneous assignments are decided."
       },
       {
         "id": "RULE-ARITH-LEHMER-E8-SHARING",
@@ -1069264,6 +1069499,14 @@
                 "COMB-SEVEN-EXTENSION",
                 "COMB-SEVEN-COST"
               ]
+            },
+            {
+              "path": "combinatorics/POLAR_SCREEN.md",
+              "locator": "Opening paragraph, unrestricted binary bounds",
+              "role": "context",
+              "nodes": [
+                "COMB-POLAR-NINE"
+              ]
             }
           ]
         },
@@ -1069314,6 +1069557,14 @@
               "role": "context",
               "nodes": [
                 "COMB-SEVEN-COST"
+              ]
+            },
+            {
+              "path": "combinatorics/POLAR_SCREEN.md",
+              "locator": "Screening nine products, graph representation and local complementation",
+              "role": "context",
+              "nodes": [
+                "COMB-POLAR-NINE"
               ]
             }
           ]
@@ -1463576,25 +1463827,31 @@
         },
         {
           "path": "combinatorics/FIVE_FACTOR_CODES.md",
-          "sha256": "7859834470e0af1f722f556f31f66e1e87ea6278a3a37878024f591d094dd69a",
+          "sha256": "9b31e5d61123ab9091a778a33094bff378d424fcf41b317169e4493553520926",
           "role": "proof",
           "claims": [
             "COMB-FIVE-ASYMPTOTIC",
             "COMB-FIVE-22",
-            "COMB-FIVE-23"
+            "COMB-FIVE-23",
+            "COMB-FOUR-HEIGHTS"
           ],
           "dependencies": [
             "COMB-UBC-MINORS",
             "COMB-UBC-OCTACODE",
-            "SRC-COMB-FIVE-KERNEL-TEST"
+            "SRC-COMB-FIVE-KERNEL-TEST",
+            "COMB-UBC-MATCHINGS",
+            "COMB-UBC-SELMER-PROFILES",
+            "ARITH-UBC-GRAPH-KERNEL",
+            "ARITH-UBC-SHA",
+            "ARITH-UBC-PAIRING-ROW"
           ],
           "gaps": [],
-          "explanation": "Five-factor readings of asymptotically good nonlinear codes, a difference-set criterion, three optimal-distance examples of length 22 and a length-23 bound under a kernel hypothesis.",
+          "explanation": "Mixed four-prime constructions of full-span binary codes, their two-primary group patterns, a difference-set criterion, three length-22 examples in the original prime classes and a length-23 kernel bound.",
           "statements": [
             {
               "locator": "Proposition (Concatenation).** A linear \\([N,K,D]\\) outer code over",
               "kind": "proposition",
-              "line": 37,
+              "line": 41,
               "title": "Proposition (Concatenation).** A linear \\([N,K,D]\\) outer code over",
               "nodes": [
                 "COMB-FIVE-ASYMPTOTIC"
@@ -1463602,10 +1463859,10 @@
               "mapping_kind": "exact-statement"
             },
             {
-              "locator": "Theorem (Full span with five factors).** Fix \\(0<\\delta<1/2\\) and",
+              "locator": "Theorem (Full span with four factors).** Fix \\(0<\\delta<1/2\\) and",
               "kind": "theorem",
-              "line": 83,
-              "title": "Theorem (Full span with five factors).** Fix \\(0<\\delta<1/2\\) and",
+              "line": 96,
+              "title": "Theorem (Full span with four factors).** Fix \\(0<\\delta<1/2\\) and",
               "nodes": [
                 "COMB-FIVE-ASYMPTOTIC"
               ],
@@ -1463614,7 +1463871,7 @@
             {
               "locator": "Proposition (Bipartite induced subgraphs).** For the systematic",
               "kind": "proposition",
-              "line": 173,
+              "line": 221,
               "title": "Proposition (Bipartite induced subgraphs).** For the systematic",
               "nodes": [
                 "COMB-FIVE-ASYMPTOTIC"
@@ -1463622,9 +1463879,29 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "Proposition (Exact groups with extra columns).** For the same",
+              "kind": "proposition",
+              "line": 280,
+              "title": "Proposition (Exact groups with extra columns).** For the same",
+              "nodes": [
+                "COMB-FOUR-HEIGHTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Exact groups on paths).** Fix \\(0<\\delta<1/2\\) and",
+              "kind": "proposition",
+              "line": 348,
+              "title": "Proposition (Exact groups on paths).** Fix \\(0<\\delta<1/2\\) and",
+              "nodes": [
+                "COMB-FOUR-HEIGHTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "Theorem (Three systematic codes).** The following codes have length",
               "kind": "theorem",
-              "line": 207,
+              "line": 423,
               "title": "Theorem (Three systematic codes).** The following codes have length",
               "nodes": [
                 "COMB-FIVE-22"
@@ -1463634,7 +1463911,7 @@
             {
               "locator": "Theorem (Restrictions at length 23).** Let \\(C\\) be a binary code",
               "kind": "theorem",
-              "line": 446,
+              "line": 662,
               "title": "Theorem (Restrictions at length 23).** Let \\(C\\) be a binary code",
               "nodes": [
                 "COMB-FIVE-23"
@@ -1463794,7 +1464071,7 @@
         },
         {
           "path": "combinatorics/SEVEN_BIT_CODES.md",
-          "sha256": "d3cc0acf519e83498ffc2e73bd9d2ba429034a3d835e8ebc54f46fc7436b5f7a",
+          "sha256": "031d7361d4a551d80ba2e5f73abb6697113afcb658cf00c87a6c2ffa3b9ae400",
           "role": "proof",
           "claims": [
             "COMB-SEVEN-EXTENSION",
@@ -1463837,7 +1464114,7 @@
             {
               "locator": "Proposition (Four factors).** For any binary code given by simultaneous",
               "kind": "proposition",
-              "line": 382,
+              "line": 383,
               "title": "Proposition (Four factors).** For any binary code given by simultaneous",
               "nodes": [
                 "COMB-SEVEN-GROUPS"
@@ -1463912,6 +1464189,98 @@
           ],
           "gaps": [],
           "explanation": "Check both four-factor tables by signed counts, then verify every group pattern and distance on the three codes.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/POLAR_SCREEN.md",
+          "sha256": "cb96fd2876aae0970167ccfa13cee7e6907ec92b9c51ee1a82fb69765af0cf23",
+          "role": "proof",
+          "claims": [
+            "COMB-POLAR-NINE",
+            "COMB-POLAR-PAIRS",
+            "COMB-POLAR-SLOPES"
+          ],
+          "dependencies": [
+            "COMB-SEVEN-COST",
+            "COMB-FIVE-23"
+          ],
+          "gaps": [],
+          "explanation": "Subspace sign bounds for length 23, a nine-product exclusion and two exclusions for repeated planes.",
+          "statements": [
+            {
+              "locator": "Theorem (At least ten products).** Under the main hypotheses at",
+              "kind": "theorem",
+              "line": 22,
+              "title": "Theorem (At least ten products).** Under the main hypotheses at",
+              "nodes": [
+                "COMB-POLAR-NINE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Five doubled planes).** Consider an even quadratic",
+              "kind": "proposition",
+              "line": 180,
+              "title": "Proposition (Five doubled planes).** Consider an even quadratic",
+              "nodes": [
+                "COMB-POLAR-PAIRS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Up to four replacements).** No even code of length",
+              "kind": "proposition",
+              "line": 290,
+              "title": "Proposition (Up to four replacements).** No even code of length",
+              "nodes": [
+                "COMB-POLAR-SLOPES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_nine_products.cpp",
+          "sha256": "88f0bb82542b80ced6cae244b6fbb34ed87c9169c8fdd064705e6b3e32c04c08",
+          "role": "evidence",
+          "claims": [
+            "COMB-POLAR-NINE"
+          ],
+          "dependencies": [
+            "COMB-SEVEN-COST",
+            "COMB-FIVE-23"
+          ],
+          "gaps": [],
+          "explanation": "The integer checker tests 18,488,344 graph restrictions in which both forms of each of the nine pairs are independent. The 204,320 surviving presentations reduce to 366 representatives, all excluded by triple tests, linear replacements or equal-plane constraints.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/replay/check_five_pairs.cpp",
+          "sha256": "48b023bbc627256d695e29b129174a2d7d3446aa23cdb1b1e8d0841c4c0a3654",
+          "role": "evidence",
+          "claims": [
+            "COMB-POLAR-PAIRS"
+          ],
+          "dependencies": [
+            "COMB-SEVEN-COST",
+            "COMB-FIVE-23"
+          ],
+          "gaps": [],
+          "explanation": "The checker covers 109 types of relations. Linear replacements exclude 83 and the bounds on pair and triple intersections of affine slope kernels exclude 26. A six-dimensional example shows a limit of the separate slope lists.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/replay/check_pair_slopes.cpp",
+          "sha256": "3060b6309ab0e5fc3cedb3d45651884da7816c35cd7c9065a9bc474204bdddf4",
+          "role": "evidence",
+          "claims": [
+            "COMB-POLAR-SLOPES"
+          ],
+          "dependencies": [
+            "COMB-SEVEN-COST"
+          ],
+          "gaps": [],
+          "explanation": "The exact search counts 4,840,382,925 slope sets allowing up to four replacements. It tests direction weights, saturation and parity equations, then additivity of two maps on the seven-bit space.",
           "statements": []
         }
       ]

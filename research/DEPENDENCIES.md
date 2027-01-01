@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 25182 claim/source nodes, 19808 implication rules and 157 documented equivalence components. conditional: 312; falsified: 55; open: 1048; proved: 23767.
+The graph contains 25186 claim/source nodes, 19812 implication rules and 157 documented equivalence components. conditional: 312; falsified: 55; open: 1048; proved: 23771.
 
 The complete endpoint inventory contains 1262 records. Curated topic obligation lists omit 161 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -15345,19 +15345,21 @@ Affine restrictions on the cross adjacencies realize every fixed Boolean map wit
 
 For uniform sets of N=2^k words of unrestricted finite length, the separate worst-case costs in this affine minor model have orders N for total primes and √(N/k) for factors per reading. At the second scale the required logarithm of the prime count has order √(Nk). Prime heights, selection densities and running times are separate questions.
 
-The Nordstrom–Robinson code has 256 words, the maximum at length 16 and distance six. It exceeds the linear bound. An affine restriction of an 8 by 3 or 6 by 4 matrix reads the uniform code with at most five prime factors per index, optimal in the minor model.
+The Nordstrom–Robinson code has 256 words, the maximum at length 16 and distance six. It exceeds the linear bound. An affine restriction of an 8 by 3 or 6 by 4 matrix reads the uniform code with at most five prime factors per index, optimal in the original model with fixed primes 1 and moving primes 3 modulo four.
 
 For Gray images over ℤ/4ℤ the number of odd generator entries in a column determines its least minor order in the given digits. For odd d≥5 and n=2^d the optimal maximum orders over free bases are (d+1)/2 for Kerdock and 3 for the Preparata-like dual. Separately, the total numbers of primes have optimal orders d and √n.
 
-With five prime factors per index, concatenation gives asymptotically good nonlinear codes. Direct quadratic constructions of full binary span attain every rate below the binary Gilbert–Varshamov rate for fixed relative distance between zero and one half.
+Allowing fixed primes in both residue classes gives four factors per index for Nordstrom–Robinson concatenation and for full-span quadratic codes at all rates below 1−H₂(δ). The shared pivot keeps its pool and affine restriction. Four is optimal for nonaffine codes in this square-minor model.
 
-At length 22 three inequivalent codes of size 64 and distance ten match the unrestricted lower record and exceed the linear distance bound of nine. With five factors allowed, the ranks 9, 10 and 11 examples require 7, 11 and 13 five-factor readings respectively.
+Extra columns realize the full-span codes by four-prime twists with exact two-primary groups. A path construction keeps the leading pool and affine costs below half the Gilbert–Varshamov rate. The extra pairing event has iterated density 2^(−Z) given the matrix, with Z zero positions.
+
+At length 22 three inequivalent codes of size 64 and distance ten match the unrestricted lower record and exceed the linear distance bound of nine. In the original prime classes with five factors allowed, the ranks 9, 10 and 11 examples require 7, 11 and 13 five-factor readings respectively.
 
 At binary length 23 and distance at least ten, 64 words is the exact maximum if the translation kernel has dimension at least four. For uniform quadratic outputs, dimension at least two suffices.
 
 Each of the three length-22 examples has covering radius eight, ruling out a distance-ten extension preserving all 64 projected words at length 23. At length 22 and distance nine, allowing a single-mask quadratic change to the third example gives a maximum of 76 words.
 
-At length 23 and distance ten, an even 128-word code with trivial translation kernel encoded by seven bits and quadratic coordinates of polar rank at most two needs at least nine nonlinear coordinates. Unrestricted existence remains open.
+At length 23 and distance ten, an even 128-word code with trivial translation kernel encoded by seven bits and quadratic coordinates of polar rank at most two needs at least ten nonlinear coordinates. Five doubled planes are also excluded. The unrestricted target remains open.
 
 A table of ten primes turns binary minors of order at most two into rank-zero twists with four prime factors, preserving Hamming distances in the isomorphism types of the two-primary Tate–Shafarevich groups. Twists can recur in this table.
 
@@ -15510,6 +15512,10 @@ The rank-four weights give a strict comparison at every positively charged verte
 | [COMB-SEVEN-EXTENSION](combinatorics/SEVEN_BIT_CODES.md) | proved | partial | none in declared routes |
 | [COMB-SEVEN-COST](combinatorics/SEVEN_BIT_CODES.md) | proved | partial | none in declared routes |
 | [COMB-SEVEN-GROUPS](combinatorics/SEVEN_BIT_CODES.md) | proved | partial | none in declared routes |
+| [COMB-FOUR-HEIGHTS](combinatorics/FIVE_FACTOR_CODES.md) | proved | partial | none in declared routes |
+| [COMB-POLAR-NINE](combinatorics/POLAR_SCREEN.md) | proved | partial | none in declared routes |
+| [COMB-POLAR-PAIRS](combinatorics/POLAR_SCREEN.md) | proved | partial | none in declared routes |
+| [COMB-POLAR-SLOPES](combinatorics/POLAR_SCREEN.md) | proved | partial | none in declared routes |
 | [COMB-THETA-NONZERO-LAWS](combinatorics/THETA_GRAPH.md) | proved | partial | none in declared routes |
 | [COMB-THETA-CUTS](combinatorics/THETA_CUTS.md) | proved | partial | none in declared routes |
 | [COMB-THETA-POTTS](combinatorics/THETA_CUTS.md) | proved | partial | none in declared routes |
@@ -15774,13 +15780,13 @@ flowchart LR
   class n55 proved
   n56["COMB-CUTS-UNIVERSAL<br/>proved"]
   class n56 proved
-  n57["COMB-CDC-INVERSE<br/>proved"]
+  n57["COMB-FOUR-HEIGHTS<br/>proved"]
   class n57 proved
-  n58["COMB-CODE-THETA-NEGATIVE<br/>proved"]
+  n58["COMB-CDC-INVERSE<br/>proved"]
   class n58 proved
-  n59["COMB-CUTS-FOUR-COLOUR<br/>proved"]
+  n59["COMB-CODE-THETA-NEGATIVE<br/>proved"]
   class n59 proved
-  n60["COMB-HADWIGER-431<br/>proved"]
+  n60["COMB-CUTS-FOUR-COLOUR<br/>proved"]
   class n60 proved
   n61["COMB-BF-COUNTS<br/>proved"]
   class n61 proved
@@ -15843,7 +15849,7 @@ flowchart LR
   class r6 proved
   n49 --> r6
   n52 --> r6
-  n57 --> r6
+  n58 --> r6
   r6 --> n61
   r7{"AND<br/>RULE-COMB-BF-PETERSEN<br/>+2 pinned sources<br/>proved"}
   class r7 proved
@@ -15919,7 +15925,7 @@ flowchart LR
   n52 --> r24
   n54 --> r24
   n20 --> r24
-  n57 --> r24
+  n58 --> r24
   r24 --> n62
   r25{"AND<br/>RULE-COMB-CDC-AFFINE<br/>+1 pinned source<br/>proved"}
   class r25 proved
@@ -15929,7 +15935,7 @@ flowchart LR
   n54 --> r26
   n52 --> r26
   n7 --> r26
-  r26 --> n57
+  r26 --> n58
   r27{"AND<br/>RULE-COMB-CDC-LIFT<br/>+1 pinned source<br/>proved"}
   class r27 proved
   n7 --> r27
@@ -15956,7 +15962,7 @@ flowchart LR
   r33{"AND<br/>RULE-COMB-CODE-L-VALUES<br/>+1 omitted proof premise<br/>conditional"}
   class r33 conditional
   n54 --> r33
-  n57 --> r33
+  n58 --> r33
   n8 --> r33
   n61 --> r33
   n53 --> r33
@@ -15964,7 +15970,7 @@ flowchart LR
   r34{"AND<br/>RULE-COMB-CODE-L-VALUES-LOW-<br/>CORANK<br/>+1 omitted proof premise<br/>conditional"}
   class r34 conditional
   n54 --> r34
-  n57 --> r34
+  n58 --> r34
   n8 --> r34
   n61 --> r34
   n53 --> r34
@@ -15972,7 +15978,7 @@ flowchart LR
   r35{"AND<br/>RULE-COMB-CODE-LINEAR-PRIMES<br/>+3 omitted proof premises<br/>proved"}
   class r35 proved
   n52 --> r35
-  n57 --> r35
+  n58 --> r35
   r35 --> n63
   r36{"AND<br/>RULE-COMB-CODE-PAIRS<br/>+4 omitted proof premises<br/>proved"}
   class r36 proved
@@ -15995,7 +16001,7 @@ flowchart LR
   r41{"AND<br/>RULE-COMB-CODE-POLYNOMIAL-CUBE<br/>+4 pinned sources<br/>+3 omitted proof premises<br/>proved"}
   class r41 proved
   n52 --> r41
-  n57 --> r41
+  n58 --> r41
   r41 --> n64
   r42{"AND<br/>RULE-COMB-CODE-THETA-FORM<br/>+3 pinned sources<br/>+1 omitted proof premise<br/>proved"}
   class r42 proved
@@ -16004,7 +16010,7 @@ flowchart LR
   class r43 proved
   n30 --> r43
   n54 --> r43
-  r43 --> n58
+  r43 --> n59
   r44{"AND<br/>RULE-COMB-CODE-THETA-PAIRS<br/>+3 omitted proof premises<br/>proved"}
   class r44 proved
   n30 --> r44
@@ -16012,18 +16018,18 @@ flowchart LR
   r44 --> n51
   r45{"AND<br/>RULE-COMB-CODE-THETA-<br/>SQUAREFREE<br/>+1 omitted proof premise<br/>proved"}
   class r45 proved
+  n59 --> r45
   n58 --> r45
-  n57 --> r45
   r45 --> n66
   r46{"AND<br/>RULE-COMB-CODE-THETA-<br/>SQUAREFREE-LOW-CORANK<br/>+1 omitted proof premise<br/>conditional"}
   class r46 conditional
+  n59 --> r46
   n58 --> r46
-  n57 --> r46
   r46 --> n66
   r47{"AND<br/>RULE-COMB-CODE-THETA-<br/>SQUAREFREE-STRONG-BSD<br/>+1 omitted proof premise<br/>conditional"}
   class r47 conditional
+  n59 --> r47
   n58 --> r47
-  n57 --> r47
   r47 --> n66
   r48{"AND<br/>RULE-COMB-CODE-THETA-SYNDROME<br/>+1 omitted proof premise<br/>proved"}
   class r48 proved
@@ -16045,7 +16051,7 @@ flowchart LR
   r52{"AND<br/>RULE-COMB-CODE-UNIT-BASES<br/>+3 omitted proof premises<br/>conditional"}
   class r52 conditional
   n52 --> r52
-  n57 --> r52
+  n58 --> r52
   r52 --> n65
   r53{"AND<br/>RULE-COMB-CUTS-CHROMATIC<br/>proved"}
   class r53 proved
@@ -16064,7 +16070,7 @@ flowchart LR
   n49 --> r56
   n53 --> r56
   n56 --> r56
-  r56 --> n59
+  r56 --> n60
   r57{"AND<br/>RULE-COMB-CUTS-UNIVERSAL<br/>+2 omitted proof premises<br/>proved"}
   class r57 proved
   n49 --> r57
@@ -16097,7 +16103,7 @@ flowchart LR
   r65{"AND<br/>RULE-COMB-FIVE-23<br/>+1 pinned source<br/>proved"}
   class r65 proved
   r65 --> n10
-  r66{"AND<br/>RULE-COMB-FIVE-ASYMPTOTIC<br/>+2 omitted proof premises<br/>proved"}
+  r66{"AND<br/>RULE-COMB-FIVE-ASYMPTOTIC<br/>+3 omitted proof premises<br/>proved"}
   class r66 proved
   r66 --> n45
   r67{"AND<br/>RULE-COMB-FIVE-CENSUS<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
@@ -16173,9 +16179,11 @@ flowchart LR
   r84{"AND<br/>RULE-COMB-FLOWER-TWO<br/>+1 pinned source<br/>proved"}
   class r84 proved
   r84 --> n11
-  r85{"AND<br/>RULE-COMB-HADWIGER-431<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
+  r85{"AND<br/>RULE-COMB-FOUR-HEIGHTS<br/>+4 omitted proof premises<br/>proved"}
   class r85 proved
-  r85 --> n60
+  n45 --> r85
+  n33 --> r85
+  r85 --> n57
   classDef proved fill:#e6f4ea,stroke:#2e7d32
   classDef conditional fill:#fff8e1,stroke:#a66b00
   classDef open fill:#fff4e5,stroke:#bf6a00
@@ -16184,7 +16192,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 86 routes (389 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 86 routes (393 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

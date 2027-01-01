@@ -1,6 +1,6 @@
-# Nonlinear binary codes with five prime factors
+# Nonlinear binary codes from small minors
 
-Five prime factors per Fourier coefficient suffice for positive rate and
+Four prime factors per Fourier coefficient suffice for positive rate and
 positive relative distance. Concatenation gives a first example. A direct
 construction with quadratic coordinates reaches the binary Gilbert–Varshamov
 rate and has full affine span. At length 22 a search gives three inequivalent
@@ -14,7 +14,11 @@ Use the fixed weight-\(3/2\) form of level 1724, with coefficients \(c(n)\),
 from [Universal Binary Codes in One Modular Form](../../unpublished/universal-binary-codes/main.tex).
 We use its simultaneous minors theorem and its systematic octacode
 construction, labelled **thm:minors** and **prop:octacode** in the source.
-Here are the conventions needed below.
+Write \(\mathcal P_i\) for the odd primes congruent to \(i\) modulo
+four that are nonsquares modulo 431. The mixed model allows fixed
+primes from either class, still with no edges between them. The
+following conventions describe the original model used for all
+five-factor cost comparisons at length 22.
 
 * Take an \(m\) by \(r\) matrix \(M\) of bits \(c(p_iq_j)/2\bmod 2\).
   The fixed primes \(p_i\) are 1 modulo four with no edges between them,
@@ -41,7 +45,8 @@ code with parameters
 \[
             n=16N,\qquad M_{\rm words}=2^{8K},\qquad d\ge 6D .
 \]
-Each index may be required to have exactly five prime factors. One can
+Each index can use exactly four prime factors in the mixed model,
+or five in the original model. One can
 take rate \(1/4\) and relative distance at least \(3/32\) for arbitrarily
 large \(N\).
 
@@ -58,6 +63,14 @@ differing symbol contributes at least six binary differences. Some outer
 coordinate is nonzero as a linear functional and hence surjective.
 The corresponding block projection is the full Nordstrom–Robinson code.
 An affine image could only have affine projections.
+
+For the four-factor version give each output its own two by two
+rectangle. Stack rectangles on disjoint row pairs or put them
+side by side on disjoint column pairs. Put the first prime of
+each row pair in \(\mathcal P_3\) and its second in \(\mathcal P_1\).
+The mixed calculation below applies to each rectangle. Tiling a
+square of \(\lceil\sqrt{16N}\rceil^2\) rectangle slots still needs
+only \(O(\sqrt N)\) primes.
 
 For even \(N\), take a uniformly random \(N/2\) by \(N\) generator over
 the field. A fixed nonzero input gives a uniform word, so the probability
@@ -81,12 +94,14 @@ Write \(H_2(t)=-t\log_2 t-(1-t)\log_2(1-t)\). The benchmark is the
 [Gilbert–Varshamov bound, Theorem 4.2.1 of Guruswami, Rudra and Sudan](https://cse.buffalo.edu/faculty/atri/courses/coding-theory/book/prev-ver/web-coding-book-Jan31-2022.pdf).
 The estimate below proves the rate directly within the minor model.
 
-**Theorem (Full span with five factors).** Fix \(0<\delta<1/2\) and
+**Theorem (Full span with four factors).** Fix \(0<\delta<1/2\) and
 \(0<R<1-H_2(\delta)\). For all sufficiently large \(n\), put
 \(k=\lfloor Rn\rfloor\). There are systematic codes with \(2^k\) words,
 minimum distance at least \(\lceil\delta n\rceil\), and affine span
-\(\mathbb F_2^n\). They admit uniform readings with exactly five factors
-per index and \(2\sqrt n+O(1)\) fixed and moving primes in total.
+\(\mathbb F_2^n\). They admit uniform readings with exactly four prime
+factors per index in the mixed model, or five in the original model.
+In both versions the prime pool has size \(2\sqrt n+O(1)\) and
+the affine restriction has codimension \(n-k+O(\sqrt n)\).
 There are at least
 \[
         (1-o(1))\,2^{k(n-k)}/(2^n n!)
@@ -145,7 +160,40 @@ the triangle on \(1,2,a+1\). Their unordered label pairs are distinct.
 They define \(G\). Place the corresponding entries of \(xB\) in them.
 Leave unused cells free. The minor on each occupied cell and the
 top left pivot gives exactly the desired bit. The affine codimension
-is \(n-k+a+b+c+1\). This proves the theorem.
+is \(e=n-k+a+b+c+1\), since the \(k\) systematic entries
+recover all labels and the unused interior entries are free.
+
+**Mixed prime classes.** Choose the fixed pivot row prime
+\(p_0\in\mathcal P_3\) first. Take the other \(p_i\in\mathcal P_1\)
+successively with no edges to earlier rows. This is possible by the
+[arithmetic graph theorem](../../unpublished/universal-binary-codes/main.tex)
+(**thm:graph**). The moving \(q_0,\ldots,q_{b+c}\in\mathcal P_3\)
+are distinct from one another and from \(p_0\). The cross entries,
+including the pivot column, are
+\[
+ M_{0j}=c(3p_0q_j)/2,\qquad M_{ij}=c(p_iq_j)/2\quad(i>0)
+ \pmod2 .
+\]
+The graph theorem gives every column with relative density
+\(2^{-(a+1)}\). At each fixed length multiply the column counts
+and discard coincidences of density zero as the individual bounds
+grow. Thus the same affine subspace has relative density \(2^{-e}\)
+and uniform messages, without any test on the outputs. The pool
+size is \(a+b+c+2\), counting the vertices as before.
+
+Every perfect matching on rows \(0,i\) and columns \(0,j\) pairs
+the two rows with the two columns, regardless of the moving edge.
+The product of these vertices is three modulo four. Thus
+\[
+       \det M[\{0,i\},\{0,j\}]
+         =c(p_0p_iq_0q_j)/4\pmod2 .
+\]
+The multiplier 3 in the auxiliary top-row entries never occurs in
+an output. This proves the theorem. Four is optimal for a nonaffine
+code in this mixed square-minor model. A minor of order \(s\)
+uses at least \(2s\) distinct primes. With at most three factors
+there are only entries and constants, whose image on an affine
+restriction is affine.
 
 **Cost of the restriction.** The order of growth in the total pool is
 optimal since \(mr\ge k\). Positive rate and relative distance also
@@ -203,7 +251,175 @@ and distance at least \(d(C)\), since every nonzero difference has
 weight at least \(d(C)\). A triangle removes this particular obstruction.
 It does not guarantee a distance gain.
 
+## Exact groups on full-span families
+
+For \(E=[1,-1,1,-9,-8]\) put
+\(X(D)=\operatorname{Sha}(E^{(D)}/\mathbb Q)[2^\infty]\) and
+\(G_j=(\mathbb Z/2^j\mathbb Z)^2\) for \(j\ge0\). We use the
+[coefficient paper](../../unpublished/universal-binary-codes/main.tex),
+in particular **prop:profiles**, **thm:sha** and **lem:rowform**.
+The graph kernel and length arguments apply in the mixed classes.
+All four primes have the required nonsquare symbol, and the negative
+of each index is an odd fundamental discriminant inert at 431.
+In this section write \(m\) for an individual index.
+
+For each bit \(b\), the two-Selmer dimension is \(2(1-b)\). The unit
+pivot gives corank exactly \(1-b\) and the restriction of the moving
+alternating matrix to a space of dimension at most one is zero.
+If \(c(m)\ne0\) the proof of Theorem 7.9 gives rank zero and
+\(X(-m)=G_{v_2(c(m))-2}\). In particular this holds with \(G_0\) at
+ones. A zero does not itself specify the height. For example the
+all-ones two by two matrix has determinant zero. Removing any one
+vertex leaves at least one cross edge and thus an alternating matrix
+of rank two on three vertices. The old kernel has dimension one,
+so Lemma 8.2 controls only a zero alternating restriction, for every
+choice of the last vertex and of the moving edge. The lemma alone
+does not supply the desired variation of the pairing on this plane.
+
+### A larger array with exact groups on the same codes
+
+**Proposition (Exact groups with extra columns).** For the same
+full-span codes every message has a simultaneous realization with
+distinct four-prime indices, all ranks zero and \(X(-m_i)=G_{1-b_i}\)
+at every bit. Given a complete admitted cross matrix, the required
+first pairings have iterated relative density \(2^{-Z}\), where
+\(Z\) counts the zeros of the word. The group isomorphism types
+therefore encode every pairwise distance. This asserts only the
+two-primary part.
+
+**Proof.** Keep the same \(a+1\) rows and their prime classes,
+the \(b\) systematic columns, one moving pivot \(q_0\), and two
+columns for each of the \(c\) parity columns. The input labels are
+affine. Put \(Y_i\) for the original left boundary of row \(i\)
+and \(X_j\) for the original top boundary of parity column \(j\).
+All moving columns are in \(\mathcal P_3\). On a systematic cell read
+\[
+ \begin{pmatrix}0&1\\ x_s&*\end{pmatrix}
+\]
+with \(q_0\) second and its lower entries arbitrary. On the cell
+with linear form \(L_{ij}\) and product \(Y_i X_j\), use
+\[
+ \begin{pmatrix} X_j & 1+X_j\\ L_{ij} & L_{ij}+Y_i\end{pmatrix}.
+\]
+It has determinant \(L_{ij}+X_jY_i\). Leave both lower entries
+free at an unused cell. With \(r=1+b+2c\) columns the affine
+codimension is \(r+2(n-k)\). Indeed the \(k\) systematic bits
+recover the message, and \(r+k+2(n-k)\) cells are prescribed by it.
+The pool is \(a+1+r\). For the original arrays this is
+\((3-R)\sqrt n+O(1)\). If choosing the graph anew, one can take
+\(a=\lceil\sqrt{2n-k}\rceil,\ b=\lceil k/a\rceil,\
+c=\lceil(n-k+1)/a\rceil\) in the same full-span proof. Then the
+pool is \(2\sqrt{2n-k}+O(1)\).
+
+Fix a complete cross matrix in this restriction. In each parity pair
+take the column with top entry zero first and the other last. For the
+systematic block take all top-zero columns first and \(q_0\) last.
+Use iterated prime densities, varying each last column in the inner
+limit for its block. In a zero cell the first column must be \(00\).
+The old vertices \(p_0,p_i,q\), with \(q\) that first column prime,
+have no edges between them. The last column has row \((1,y,t)\)
+on them, where \(t\) is its unrestricted edge to \(q\). The full
+two-Selmer plane is the old plane
+\[
+        \langle p_i+y p_0,\ q+t p_0\rangle .
+\]
+For all zero cells handled by this particular last column the wedges
+are independent. Each has coefficient one on the private pair
+\(p_i\wedge q\), zero there for all others. Fix the entire row to the
+old vertices, including any previous columns, and refine by compatible
+residues. Lemma 8.2 makes these first pairings independent fair bits
+because restriction from the ambient alternating forms is onto. The
+law is independent of the unspecified edges and the residue choices,
+so it persists after summing over them. Repeat for all blocks.
+Consequently conditional on the matrix, the probability of nonzero
+first pairings on all \(Z\) zero cells is \(2^{-Z}\) in these iterated
+limits. On this event the first radicals vanish. The lifting argument
+in Theorem 7.9 then gives rank zero and exactly \(G_1\) at every zero,
+and \(G_0\) holds throughout at ones.
+
+The order within parity pairs depends only on the boundary bits \(X_j\),
+never on the lower entries. No single common-bound density is proved
+for the pairing conditions. Uniformity of the message holds at the
+affine-restriction stage. Selecting the additional event on unsampled
+messages would in general bias them by \(2^{-Z}\). One can sample
+the input first and then realize its groups.
+
+### Keeping the leading pool and affine costs at a lower rate
+
+**Proposition (Exact groups on paths).** Fix \(0<\delta<1/2\) and
+\(0<R<(1-H_2(\delta))/2\). For \(k=\lfloor Rn\rfloor\) and all
+large \(n\), full-span systematic codes with minimum distance at
+least \(\lceil\delta n\rceil\) admit the preceding conditional exact
+group assertion, with four factors per reading, \(2\sqrt n+O(1)\)
+primes and \(n-k+O(\sqrt n)\) affine restrictions. The additional
+pairing mass per message is still \(2^{-Z}\).
+
+**Proof.** Take \(a=\lceil\sqrt n\rceil\) lower rows in \(\mathcal P_1\) and
+two pivot rows in \(\mathcal P_3\), all independent. Choose a fixed
+integer \(h>(1-R)/R\). Divide the \(n-k\) parity coordinates as
+equally as possible into \(h\) blocks. Keep the \(k\) systematic
+positions in a separate block. In a block with \(N\) positions use
+a path of \(\lceil N/a\rceil+1\) moving columns in \(\mathcal P_3\).
+Place one position in each row-edge slot, leaving excess slots unused.
+Separate the paths for different blocks. Their total number of columns
+is \(r=\sqrt n+O(1)\).
+
+In parity block \(l\) put \(t=x_l\). In the systematic block put
+\(t=0\). Number vertices from zero and put alternating entries
+\(t,1+t,t,\ldots\) on the first pivot row, and their complements
+on the second. For edge \(j,j+1\) use the first pivot for even \(j\)
+and the second for odd \(j\). Thus the selected top row is always
+\((t,1+t)\). Each systematic edge reads its first lower entry, so
+put its assigned systematic bit there. For every parity block and
+each lower row choose independent uniform linear forms \(L_j\) on
+the \(k\) bits at all its vertices. The edge output is
+\[
+                        L_j+t(L_j+L_{j+1}).
+\]
+Prescribe all unused cells as well. The systematic slots recover
+the input, giving affine codimension \((a+2)r-k=n-k+O(\sqrt n)\).
+
+For two distinct inputs the differences on the parity positions
+are independent uniform bits. If one input is zero, the other uses
+distinct cells because its switches are constant along each path.
+For two nonzero inputs, evaluation of any one random linear form
+at them gives independent uniform bits, and the same distinct-cell
+argument applies separately to each input. A union bound over the
+first input and difference \(u\ne0\) gives failure probability at
+most
+\[
+  2^{k-(n-k)} \sum_{u\ne0}\ \sum_{j<\lceil\delta n\rceil-|u|}
+                          {n-k\choose j}
+       \le 2^{2k-n+nH_2(\delta)}=o(1).
+\]
+In each block the differences \(L_j+L_{j+1}\) are independent uniform
+forms since they are edge differences on disjoint paths. Project their
+coefficient vectors away from the first \(h\) bits. A block of \(N\)
+positions has dependency probability at most \(2^{N-(k-h)}\), which
+decays exponentially by the choice of \(h\). When all these vectors
+are independent within their blocks, the mixed quadratic terms
+\(x_l x_v\), \(v>h\), force independence modulo the systematic
+positions. Zero is present, so the affine span is full. For each
+occupied parity edge, restricting its output to \(x_l=1\) determines
+the entire linear form \(L_{j+1}\), since this affine hyperplane
+spans the message space. These forms are distinct random parameters
+for different edges. As the code is systematic this gives at least
+\((1-o(1))2^{k(n-k)}/(2^n n!)\) isometry classes.
+
+Finally traverse each path forward when \(t=0\), backward otherwise.
+At each edge the new endpoint then has top one on the selected pivot
+and the preceding endpoint top zero. Apply the previous wedge argument
+to all zero cells on this edge at once. The new vertex can be used
+as an old vertex on the next step, which does not change any preceding
+twist. The iterated assertion follows using the reverse order of
+bounds as before. The traversal depends only on the designated
+message switches. It requires no additional output test.
+
 ## Three codes at length 22
+
+For the rest of this note the cost comparisons use the original
+model with every fixed prime in \(\mathcal P_1\) and every moving
+prime in \(\mathcal P_3\).
 
 **Theorem (Three systematic codes).** The following codes have length
 22, size 64 and minimum distance ten. They are pairwise inequivalent.

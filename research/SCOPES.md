@@ -134324,19 +134324,21 @@ Affine restrictions on the cross adjacencies realize every fixed Boolean map wit
 
 For uniform sets of N=2^k words of unrestricted finite length, the separate worst-case costs in this affine minor model have orders N for total primes and √(N/k) for factors per reading. At the second scale the required logarithm of the prime count has order √(Nk). Prime heights, selection densities and running times are separate questions.
 
-The Nordstrom–Robinson code has 256 words, the maximum at length 16 and distance six. It exceeds the linear bound. An affine restriction of an 8 by 3 or 6 by 4 matrix reads the uniform code with at most five prime factors per index, optimal in the minor model.
+The Nordstrom–Robinson code has 256 words, the maximum at length 16 and distance six. It exceeds the linear bound. An affine restriction of an 8 by 3 or 6 by 4 matrix reads the uniform code with at most five prime factors per index, optimal in the original model with fixed primes 1 and moving primes 3 modulo four.
 
 For Gray images over ℤ/4ℤ the number of odd generator entries in a column determines its least minor order in the given digits. For odd d≥5 and n=2^d the optimal maximum orders over free bases are (d+1)/2 for Kerdock and 3 for the Preparata-like dual. Separately, the total numbers of primes have optimal orders d and √n.
 
-With five prime factors per index, concatenation gives asymptotically good nonlinear codes. Direct quadratic constructions of full binary span attain every rate below the binary Gilbert–Varshamov rate for fixed relative distance between zero and one half.
+Allowing fixed primes in both residue classes gives four factors per index for Nordstrom–Robinson concatenation and for full-span quadratic codes at all rates below 1−H₂(δ). The shared pivot keeps its pool and affine restriction. Four is optimal for nonaffine codes in this square-minor model.
 
-At length 22 three inequivalent codes of size 64 and distance ten match the unrestricted lower record and exceed the linear distance bound of nine. With five factors allowed, the ranks 9, 10 and 11 examples require 7, 11 and 13 five-factor readings respectively.
+Extra columns realize the full-span codes by four-prime twists with exact two-primary groups. A path construction keeps the leading pool and affine costs below half the Gilbert–Varshamov rate. The extra pairing event has iterated density 2^(−Z) given the matrix, with Z zero positions.
+
+At length 22 three inequivalent codes of size 64 and distance ten match the unrestricted lower record and exceed the linear distance bound of nine. In the original prime classes with five factors allowed, the ranks 9, 10 and 11 examples require 7, 11 and 13 five-factor readings respectively.
 
 At binary length 23 and distance at least ten, 64 words is the exact maximum if the translation kernel has dimension at least four. For uniform quadratic outputs, dimension at least two suffices.
 
 Each of the three length-22 examples has covering radius eight, ruling out a distance-ten extension preserving all 64 projected words at length 23. At length 22 and distance nine, allowing a single-mask quadratic change to the third example gives a maximum of 76 words.
 
-At length 23 and distance ten, an even 128-word code with trivial translation kernel encoded by seven bits and quadratic coordinates of polar rank at most two needs at least nine nonlinear coordinates. Unrestricted existence remains open.
+At length 23 and distance ten, an even 128-word code with trivial translation kernel encoded by seven bits and quadratic coordinates of polar rank at most two needs at least ten nonlinear coordinates. Five doubled planes are also excluded. The unrestricted target remains open.
 
 A table of ten primes turns binary minors of order at most two into rank-zero twists with four prime factors, preserving Hamming distances in the isomorphism types of the two-primary Tate–Shafarevich groups. Twists can recur in this table.
 
@@ -135956,7 +135958,7 @@ The rank-four weights give a strict comparison at every positively charged verte
 
 [The Nordstrom–Robinson code with five prime factors per index](../unpublished/universal-binary-codes/main.tex)
 
-**Exact scope:** The binary Gray image of the octacode has length 16, minimum distance six and 256 words. This size is optimal among all binary codes with these parameters and exceeds the linear upper bound of 128. An affine restriction of an 8 by 3 or 6 by 4 matrix of cross adjacencies has relative density 2^(-15) and realizes the uniform law with one normalized coefficient bit per coordinate. The least possible maximum minor order is two, giving a sharp limit of five factors per index in this model.
+**Exact scope:** The binary Gray image of the octacode has length 16, minimum distance six and 256 words. This size is optimal among all binary codes with these parameters and exceeds the linear upper bound of 128. An affine restriction of an 8 by 3 or 6 by 4 matrix of cross adjacencies has relative density 2^(-15) and realizes the uniform law with one normalized coefficient bit per coordinate. The least possible maximum minor order is two, giving a sharp limit of five factors per index in the original model with fixed primes 1 and moving primes 3 modulo four.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -135982,9 +135984,9 @@ The rank-four weights give a strict comparison at every positively charged verte
 
 ### COMB-FIVE-ASYMPTOTIC
 
-[Asymptotically good nonlinear codes with five prime factors](combinatorics/FIVE_FACTOR_CODES.md)
+[Full-span nonlinear codes up to the binary Gilbert–Varshamov rate with four prime factors](combinatorics/FIVE_FACTOR_CODES.md)
 
-**Exact scope:** Concatenating a positive-dimensional linear [N,K,D] code over the field of 256 elements with Nordstrom–Robinson gives a nonlinear binary code of length 16N, size 2^(8K) and distance at least 6D. Direct systematic quadratic constructions of full binary span attain every rate 0<R<1−H₂(δ) for fixed 0<δ<1/2. Both constructions admit uniform readings by minors of order at most two under affine restrictions. For systematic parity coordinates given by linear forms plus edge products, the largest dimension of a linear subspace in the difference set is the maximum order of an induced bipartite subgraph on the message coordinates. The full-span family uses 2√n+O(1) primes and codimension n−k+O(√n). Positive rate and relative distance require codimension at least linear in length.
+**Exact scope:** Concatenating a positive-dimensional linear [N,K,D] code over the field of 256 elements with Nordstrom–Robinson gives a nonlinear binary code of length 16N, size 2^(8K) and distance at least 6D. Direct systematic quadratic constructions of full binary span attain every rate 0<R<1−H₂(δ) for fixed 0<δ<1/2. Both constructions admit uniform readings by minors of order at most two under affine restrictions. Allowing fixed primes in both classes gives four prime factors per output, optimal for nonaffine codes among square minors. For systematic parity coordinates given by linear forms plus edge products, the largest dimension of a linear subspace in the difference set is the maximum order of an induced bipartite subgraph on the message coordinates. The full-span family uses 2√n+O(1) primes and codimension n−k+O(√n). Positive rate and relative distance require codimension at least linear in length.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -135992,13 +135994,13 @@ The rank-four weights give a strict comparison at every positively charged verte
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** The asymptotic claims follow from counting and an affine substitution in the simultaneous minors theorem. The graph formula concerns the specified systematic monomial family.
+**Verification limits:** The graph theorem gives the same column law for a pivot row in the class 3 modulo four. Counting proves the rate and class bound. The difference-set criterion concerns the specified systematic monomial family.
 
 ### COMB-FIVE-22
 
 [Three inequivalent binary codes of length 22 and distance ten](combinatorics/FIVE_FACTOR_CODES.md)
 
-**Exact scope:** Three binary codes of length 22, size 64 and minimum distance ten have respective ranks 9, 10 and 11 and translation kernel dimensions 3, 1 and 0. With at most five prime factors per reading the minimum numbers of five-factor readings for these codes are respectively 7, 11 and 13. At this length and size ten is the optimal distance and the binary linear upper bound is nine. At distance ten the maximum power-of-two size is 64. No larger code of distance ten retains at least 54 words of any of the three codes.
+**Exact scope:** Three binary codes of length 22, size 64 and minimum distance ten have respective ranks 9, 10 and 11 and translation kernel dimensions 3, 1 and 0. In the original model with fixed primes 1 and moving primes 3 modulo four and at most five factors per reading the minimum numbers of five-factor readings for these codes are respectively 7, 11 and 13. At this length and size ten is the optimal distance and the binary linear upper bound is nine. At distance ten the maximum power-of-two size is 64. No larger code of distance ten retains at least 54 words of any of the three codes.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -136063,6 +136065,62 @@ The rank-four weights give a strict comparison at every positively charged verte
 **Current blockers:** none in declared routes.
 
 **Verification limits:** The SageMath checker replays signed lattice counts for the two tables and tests all 4,224 entries of the three length-22 examples. The group identification uses the theta normalization and ordinary comparison. Only the two-primary part is asserted.
+
+### COMB-FOUR-HEIGHTS
+
+[Exact two-primary groups on full-span families with four prime factors](combinatorics/FIVE_FACTOR_CODES.md)
+
+**Exact scope:** For the full-span codes throughout 0<R<1−H₂(δ), extra moving columns give distinct four-prime indices with rank zero and complete two-primary Tate–Shafarevich group trivial at ones and (ℤ/2)² at zeros. For R<(1−H₂(δ))/2 a path construction retains a pool of 2√n+O(1) and affine codimension n−k+O(√n). At fixed admitted matrix the required pairing event has iterated relative density 2^(−Z) for Z zero positions.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The order of prime limits may depend on the boundary bits. Conditioning on the pairings can bias the message law. No common-bound assertion for these pairings or determination of odd-primary groups is made.
+
+### COMB-POLAR-NINE
+
+[At least ten nonlinear positions in the even seven-bit problem with trivial kernel](combinatorics/POLAR_SCREEN.md)
+
+**Exact scope:** An even length-23 binary code of size 128 and distance at least ten with trivial translation kernel, encoded by seven variables with each coordinate quadratic of polar rank at most two, requires at least ten nonlinear positions. It suffices that the polar planes span seven dimensions in place of triviality of the kernel.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The integer checker tests 18,488,344 graph restrictions in which both forms of each of the nine pairs are independent. The 204,320 surviving presentations reduce to 366 representatives, all excluded by triple tests, linear replacements or equal-plane constraints.
+
+### COMB-POLAR-PAIRS
+
+[Five doubled polar planes spanning seven dimensions cannot attain distance ten](combinatorics/POLAR_SCREEN.md)
+
+**Exact scope:** For an even quadratic seven-bit code of length 23 and size 128 with thirteen affine positions and five doubled rank-two polar planes spanning seven dimensions, the minimum distance is at most eight. This includes the trivial-kernel case. All affine terms are free.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The checker covers 109 types of relations. Linear replacements exclude 83 and the bounds on pair and triple intersections of affine slope kernels exclude 26. A six-dimensional example shows a limit of the separate slope lists.
+
+### COMB-POLAR-SLOPES
+
+[Simultaneous affine constraints for the doubled planes of the search example](combinatorics/POLAR_SCREEN.md)
+
+**Exact scope:** For the five doubled polar planes of the displayed ten-product example and at least nine of its thirteen affine slopes, every even seven-variable quadratic code of length 23 and size 128 has minimum distance at most eight. No translation-kernel restriction is needed.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The exact search counts 4,840,382,925 slope sets allowing up to four replacements. It tests direction weights, saturation and parity equations, then additivity of two maps on the seven-bit space.
 
 ### COMB-THETA-NONZERO-LAWS
 
