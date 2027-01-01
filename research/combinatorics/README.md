@@ -234,6 +234,10 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | A five-qubit code at q = 3 and the exact density of five-cycles | Internal result | proved | [Source](QUANTUM_CODES.md) |
 | Prime cutoffs for the quantum distance bound | Internal result | proved | [Source](QUANTUM_CODES.md) |
 | Eleven two-primary groups for the complete pairing graph in degree sixteen | Internal result | proved | [Source](ARITHMETIC_INTERLACE.md) |
+| Extended Hamming halves and the integral lattice in degree eight | Internal result | proved | [Source](MORDELL_WEIL_CODES.md) |
+| All division tests, integral basis, index and regulator from the rational twists | Internal result | proved | [Source](MORDELL_WEIL_CODES.md) |
+| A sign-independent obstruction to eighths | Internal result | proved | [Source](MORDELL_WEIL_CODES.md) |
+| How the even twists constrain eighths and force failure on infinite towers | Internal result | proved | [Source](MORDELL_WEIL_CODES.md) |
 | Two consecutive sizes for the largest fully qualifying subpool | Internal result | proved | [Source](QUANTITATIVE_RANK_STABILITY.md) |
 | Rank stability on prefixes for almost every negative three-cycle prime | Internal result | proved | [Source](QUANTITATIVE_RANK_STABILITY.md) |
 | Simultaneous insertion with prescribed zero offsets and short lists of test primes | Internal result | proved | [Source](QUANTITATIVE_RANK_STABILITY.md) |
@@ -437,6 +441,7 @@ Scope limits:
 - One moving prime gives quantum stabilizer codes up to the Gilbert–Varshamov rate. Fix the binary code first. At 431 the full pairing and the pair readings each work on any edgeless pool, with relative success density tending to one. The shorter simultaneous cutoff uses Dedekind GRH.
 - For a preselected zero-offset pool at 431, clique counts on at most 2k vertices give two possible maximal qualifying sizes near k=2log₂ M−2log₂log₂ M+O(1) in the stated ranges. Almost every eligible q gives rank zero with exact two-primary order in degree 2^(√((log₂ X)/2)+O(1)) on Dedekind GRH with O(M²)-bit primes. Unconditional constructions give shorter prefixes or degree 2^(√(log₂ X)+O(1)) on specially chosen blocks with much larger allowed heights. Prior choice by itself is insufficient.
 - For single higher bits with one moving prime and O(√n) fixed primes, random restrictions cost j√(2k) to leading order between successive rank probabilities at the rates of S6. Third bits cost one unit above 105/256 and two above 3885/8192 through the next threshold under S10. A common pair realizes planes, so general third bits reach 63/128 at two units. S9 gives unconditional sharp intervals. The intervening bands remain open for arbitrary selectors.
+- For odd rank-one twists the halving code is Reed–Muller. At four primes the eight generators have index 32. Higher divisions distinguish literal sums from parity words with an integral lift. Eighths can fail already on five vertices with the complete first graph.
 
 Tracked obligations (computed states):
 

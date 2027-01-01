@@ -209652,6 +209652,163 @@
           ]
         },
         {
+          "id": "COMB-MW-HAMMING",
+          "title": "Extended Hamming halves and the integral lattice in degree eight",
+          "state": "proved",
+          "scope": "On the complete odd-support construction under the stated local hypotheses and rank one on each rational twist (or the accepted converse), the halving code is RM(m−3,m−1). The parity words with some quarter-divisible lift give RM(m−4,m−1). At m=4 the quotient by the rational generators is C₄ ⊕ C₂³ and the regulator is 2⁻¹⁰ times the product of the eight absolute heights. Exactly 16 of 256 orientations give the literal all-eight quarter.",
+          "canonical_source": "combinatorics/MORDELL_WEIL_CODES.md",
+          "checker": "combinatorics/replay/check_mordell_weil_codes.py",
+          "artifact_hash": "sha256:e404e534e8ecd972b08c352296cdc8956faa2b4b784fc92b9146f3ca8bae573e",
+          "evidence": [
+            "combinatorics/replay/check_mordell_weil_codes.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "The rank-one input can be supplied directly. The replay enumerates words and orientations for every syndrome and the full lattice modulo four for one formal input.",
+          "sources": [
+            {
+              "path": "combinatorics/MORDELL_WEIL_CODES.md",
+              "sha256": "b1d35009eb9e931662c0919ef44e79c838cab582d6ad357c837af4b97bd23faf",
+              "locator": "Theorem 1, (1)–(5), fixed classes and the monomial basis"
+            },
+            {
+              "path": "combinatorics/replay/check_mordell_weil_codes.py",
+              "sha256": "e404e534e8ecd972b08c352296cdc8956faa2b4b784fc92b9146f3ca8bae573e",
+              "locator": "check_four"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Index of the rational character generators in the Mordell–Weil lattice",
+              "sense": "exact",
+              "domain": "Four-prime complete odd-support construction with rank-one generators and the local conditions of Theorem 1",
+              "units": "index",
+              "expression": "32"
+            }
+          ]
+        },
+        {
+          "id": "COMB-MW-DIVISION",
+          "title": "All division tests, integral basis, index and regulator from the rational twists",
+          "state": "proved",
+          "scope": "At every m under Theorem 1 an inertia matrix on the separate division fibres through 2^max(0,m−2) tests arbitrary integral coefficients, including literal binary sums. Its Smith reduction gives the full lattice and Gram matrix by (9). The corrected layers satisfy (5), with simultaneous equality exactly when a top all-odd lift exists for m≥3. No orientation makes every corrected quarter literal for m≥6.",
+          "canonical_source": "combinatorics/MORDELL_WEIL_CODES.md",
+          "checker": "combinatorics/replay/check_mordell_weil_codes.py",
+          "artifact_hash": "sha256:e404e534e8ecd972b08c352296cdc8956faa2b4b784fc92b9146f3ca8bae573e",
+          "evidence": [
+            "combinatorics/replay/check_mordell_weil_codes.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "The finite matrix needs the individual incidence values, not just the first graph. The replay accepts those values and returns a basis. No numerical rational generators or heights assumed.",
+          "sources": [
+            {
+              "path": "combinatorics/MORDELL_WEIL_CODES.md",
+              "sha256": "b1d35009eb9e931662c0919ef44e79c838cab582d6ad357c837af4b97bd23faf",
+              "locator": "Theorem 2, (6)–(11) and Literal sums and carries"
+            },
+            {
+              "path": "combinatorics/replay/check_mordell_weil_codes.py",
+              "sha256": "e404e534e8ecd972b08c352296cdc8956faa2b4b784fc92b9146f3ca8bae573e",
+              "locator": "divides and basis"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Binary logarithm of the saturation index",
+              "sense": "upper",
+              "domain": "Complete odd-support construction under Theorem 1 with n=m−1≥2",
+              "units": "bits",
+              "expression": "(n−2)2^(n−1)+1"
+            }
+          ]
+        },
+        {
+          "id": "COMB-MW-EIGHTHS",
+          "title": "A sign-independent obstruction to eighths",
+          "state": "proved",
+          "scope": "The parity words with an eighth-divisible lift are exactly the kernel of (12) in RM(m−5,m−1) for m≥5. At five primes the ten bits on the constant word determine the two possible Smith forms and regulator factors in (13). Literal eighths also need the congruences (10).",
+          "canonical_source": "combinatorics/MORDELL_WEIL_CODES.md",
+          "checker": "combinatorics/replay/check_mordell_weil_codes.py",
+          "artifact_hash": "sha256:e404e534e8ecd972b08c352296cdc8956faa2b4b784fc92b9146f3ca8bae573e",
+          "evidence": [
+            "combinatorics/replay/check_mordell_weil_codes.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "The checker tests the moment image on all forty formal digit directions, both Smith forms on sample inputs and the graph relations. Arithmetic occurrence is separate.",
+          "sources": [
+            {
+              "path": "combinatorics/MORDELL_WEIL_CODES.md",
+              "sha256": "b1d35009eb9e931662c0919ef44e79c838cab582d6ad357c837af4b97bd23faf",
+              "locator": "Theorem 3, (12)–(14), symmetry and star relations"
+            },
+            {
+              "path": "combinatorics/replay/check_mordell_weil_codes.py",
+              "sha256": "e404e534e8ecd972b08c352296cdc8956faa2b4b784fc92b9146f3ca8bae573e",
+              "locator": "omega and check_five"
+            }
+          ]
+        },
+        {
+          "id": "COMB-MW-TOWER-OBSTRUCTION",
+          "title": "How the even twists constrain eighths and force failure on infinite towers",
+          "state": "proved",
+          "scope": "At 431 on five vertices with all offsets zero and complete first graph, the obstruction has even edge count and degree vector R1 from the even twists. On a fixed pool it is uniform over the 32 solutions in negative three-cycle prime density conditional on the complete graph. Both indices occur on one pool. Some infinite rank-dichotomy lists have a strict third layer at every m≥5.",
+          "canonical_source": "combinatorics/MORDELL_WEIL_CODES.md",
+          "checker": "combinatorics/replay/check_mordell_weil_codes.py",
+          "artifact_hash": "sha256:e404e534e8ecd972b08c352296cdc8956faa2b4b784fc92b9146f3ca8bae573e",
+          "evidence": [
+            "combinatorics/replay/check_mordell_weil_codes.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "The replay checks (15) on the origin and a basis for the quadratic arrays, the self-dual code and translation rank. The arithmetic comparison and simultaneous prime choice are written proofs. Occurrence of the larger index with all tower progressions is not asserted.",
+          "sources": [
+            {
+              "path": "combinatorics/MORDELL_WEIL_CODES.md",
+              "sha256": "b1d35009eb9e931662c0919ef44e79c838cab582d6ad357c837af4b97bd23faf",
+              "locator": "Theorem 4, (15)–(22), the four-parent comparison and Keeping the tower progressions"
+            },
+            {
+              "path": "combinatorics/replay/check_mordell_weil_codes.py",
+              "sha256": "e404e534e8ecd972b08c352296cdc8956faa2b4b784fc92b9146f3ca8bae573e",
+              "locator": "check_five, the graph translations and skew lifts"
+            },
+            {
+              "path": "combinatorics/ARITHMETIC_INTERLACE.md",
+              "sha256": "187e65a700acb1c9e43377d55f39d86445676d7c9b573a1477f3b1663e30b1a1",
+              "locator": "Theorem 7, (23), (29), (31) and Prescribing all ten entries of R"
+            },
+            {
+              "path": "arithmetic/HECKE_EVEN_SECOND.md",
+              "sha256": "d9709d59f080a5a238f9e3ea4d7f22086dc21ecb97b0e91f815f664d637f8f33",
+              "locator": "Compatible lifts with local errors, (3), the diagonal and degree proofs"
+            },
+            {
+              "path": "arithmetic/HECKE_RANK_DICHOTOMY.md",
+              "sha256": "c1d04a656c7b0b1c66f69c8ecd6e51e3fb04e54153ce4409a9197086bba98f92",
+              "locator": "Lemma 3, (6)–(10) and the relative row prescriptions"
+            }
+          ]
+        },
+        {
           "id": "COMB-INTERLACE-CLIQUE-WINDOW",
           "title": "Two consecutive sizes for the largest fully qualifying subpool",
           "state": "proved",
@@ -213925,7 +214082,8 @@
         "Every binary matroid occurs on one 431 twist family. The four-Selmer images give the Tutte exponents and all minors. Over one real quadratic field, twice the connectivity counts exact order-four factors in the finite part of two-primary Sha. Signed eight-Selmer images give flow tests. The four-colour criterion still requires strict positivity.",
         "One moving prime gives quantum stabilizer codes up to the Gilbert–Varshamov rate. Fix the binary code first. At 431 the full pairing and the pair readings each work on any edgeless pool, with relative success density tending to one. The shorter simultaneous cutoff uses Dedekind GRH.",
         "For a preselected zero-offset pool at 431, clique counts on at most 2k vertices give two possible maximal qualifying sizes near k=2log₂ M−2log₂log₂ M+O(1) in the stated ranges. Almost every eligible q gives rank zero with exact two-primary order in degree 2^(√((log₂ X)/2)+O(1)) on Dedekind GRH with O(M²)-bit primes. Unconditional constructions give shorter prefixes or degree 2^(√(log₂ X)+O(1)) on specially chosen blocks with much larger allowed heights. Prior choice by itself is insufficient.",
-        "For single higher bits with one moving prime and O(√n) fixed primes, random restrictions cost j√(2k) to leading order between successive rank probabilities at the rates of S6. Third bits cost one unit above 105/256 and two above 3885/8192 through the next threshold under S10. A common pair realizes planes, so general third bits reach 63/128 at two units. S9 gives unconditional sharp intervals. The intervening bands remain open for arbitrary selectors."
+        "For single higher bits with one moving prime and O(√n) fixed primes, random restrictions cost j√(2k) to leading order between successive rank probabilities at the rates of S6. Third bits cost one unit above 105/256 and two above 3885/8192 through the next threshold under S10. A common pair realizes planes, so general third bits reach 63/128 at two units. S9 gives unconditional sharp intervals. The intervening bands remain open for arbitrary selectors.",
+        "For odd rank-one twists the halving code is Reed–Muller. At four primes the eight generators have index 32. Higher divisions distinguish literal sums from parity words with an integral lift. Eighths can fail already on five vertices with the complete first graph."
       ]
     },
     {
@@ -915842,6 +916000,78 @@
           "sha256": "479b06b7c918341843ecc03b5787100388b7ffed49981684909be7d0110dba46",
           "locator": "Proposition 5, prescribed changes and a monochromatic subpool"
         }
+      },
+      {
+        "id": "RULE-COMB-MW-HAMMING",
+        "premises": [
+          "ARITH-HECKE-431-RANK-DICHOTOMY",
+          "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "COMB-INTERLACE-FIELD",
+          "ARITH-HECKE-HEIGHT-SIGNED-PAIRINGS"
+        ],
+        "conclusion": "COMB-MW-HAMMING",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/MORDELL_WEIL_CODES.md",
+          "sha256": "b1d35009eb9e931662c0919ef44e79c838cab582d6ad357c837af4b97bd23faf",
+          "locator": "Theorem 1, (1)–(5), fixed classes and the monomial basis"
+        }
+      },
+      {
+        "id": "RULE-COMB-MW-DIVISION",
+        "premises": [
+          "COMB-MW-HAMMING"
+        ],
+        "conclusion": "COMB-MW-DIVISION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/MORDELL_WEIL_CODES.md",
+          "sha256": "b1d35009eb9e931662c0919ef44e79c838cab582d6ad357c837af4b97bd23faf",
+          "locator": "Theorem 2, (6)–(11) and Literal sums and carries"
+        }
+      },
+      {
+        "id": "RULE-COMB-MW-EIGHTHS",
+        "premises": [
+          "COMB-MW-DIVISION"
+        ],
+        "conclusion": "COMB-MW-EIGHTHS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/MORDELL_WEIL_CODES.md",
+          "sha256": "b1d35009eb9e931662c0919ef44e79c838cab582d6ad357c837af4b97bd23faf",
+          "locator": "Theorem 3, (12)–(14), symmetry and star relations"
+        }
+      },
+      {
+        "id": "RULE-COMB-MW-TOWER-OBSTRUCTION",
+        "premises": [
+          "COMB-MW-EIGHTHS",
+          "COMB-INTERLACE-FIVE",
+          "COMB-INTERLACE-TWISTS",
+          "ARITH-HECKE-431-OPPOSITE-ROWS",
+          "COMB-CT-SIGNED-THREE-CYCLES",
+          "EXT-HECKE-EVEN-LOCAL-LIFTS",
+          "EXT-HECKE-SHA-LOCAL-GLOBAL",
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "ARITH-HECKE-SHA-PROGRAMMING",
+          "ARITH-HECKE-SEL-VERTEX-TEST",
+          "ARITH-HECKE-EVEN-SECOND"
+        ],
+        "conclusion": "COMB-MW-TOWER-OBSTRUCTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/MORDELL_WEIL_CODES.md",
+          "sha256": "b1d35009eb9e931662c0919ef44e79c838cab582d6ad357c837af4b97bd23faf",
+          "locator": "Theorem 4, (15)–(22), the four-parent comparison and Keeping the tower progressions"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -954208,6 +954438,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-HEIGHT-OPPOSITE-ROWS"
+              ]
+            },
+            {
+              "path": "combinatorics/MORDELL_WEIL_CODES.md",
+              "locator": "Theorem 4, Theorem 3.1 applied to finite Frobenius tests",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-MW-TOWER-OBSTRUCTION"
               ]
             }
           ],
@@ -1017027,6 +1017265,14 @@
               "nodes": [
                 "ARITH-HECKE-HEIGHT-RANK-DICHOTOMY"
               ]
+            },
+            {
+              "path": "combinatorics/MORDELL_WEIL_CODES.md",
+              "locator": "Theorem 1, Theorem 1.1 at p=2 with primary corank one",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-MW-HAMMING"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1044230,6 +1044476,14 @@
               "nodes": [
                 "COMB-SELMER-MATROID-TRACES"
               ]
+            },
+            {
+              "path": "combinatorics/MORDELL_WEIL_CODES.md",
+              "locator": "Theorem 4, Poitou–Tate (3.6)–(3.7), Definition 3.2 and naturality in Theorem 1.3(ii)",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-MW-TOWER-OBSTRUCTION"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1045330,6 +1045584,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-431-OPPOSITE-ROWS"
+              ]
+            },
+            {
+              "path": "combinatorics/MORDELL_WEIL_CODES.md",
+              "locator": "Theorem 4, scope of Proposition 3.3 at a bad reference prime",
+              "role": "context",
+              "nodes": [
+                "COMB-MW-TOWER-OBSTRUCTION"
               ]
             }
           ],
@@ -1048413,6 +1048675,14 @@
               "nodes": [
                 "COMB-SELMER-MATROID-TRACES"
               ]
+            },
+            {
+              "path": "combinatorics/MORDELL_WEIL_CODES.md",
+              "locator": "Theorem 4, diagonal and sum comparison (8.4) used for (22)",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-MW-TOWER-OBSTRUCTION"
+              ]
             }
           ]
         },
@@ -1050243,7 +1050513,8 @@
           "citation": "Derong Qiu, arXiv:1003.4393v3 (2014).",
           "urls": [
             "https://arxiv.org/pdf/1003.4393#page=6",
-            "https://arxiv.org/pdf/1003.4393#page=8"
+            "https://arxiv.org/pdf/1003.4393#page=8",
+            "https://arxiv.org/pdf/1003.4393#page=5"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -1050265,6 +1050536,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-HEIGHT-TOWER-SELMER"
+              ]
+            },
+            {
+              "path": "combinatorics/MORDELL_WEIL_CODES.md",
+              "locator": "Literal sums and carries, Lemma 1.3 on a quadratic norm index",
+              "role": "context",
+              "nodes": [
+                "COMB-MW-DIVISION"
               ]
             }
           ]
@@ -1080438,6 +1080717,29 @@
               "role": "context",
               "nodes": [
                 "COMB-SELMER-MATROID-FLOWS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-KOSITWATTANARERK-OGGIER",
+          "title": "Connections Between Construction D and Related Constructions of Lattices",
+          "citation": "Wittawat Kositwattanarerk and Frédérique Oggier, arXiv:1308.6175v2, Theorem 1.",
+          "urls": [
+            "https://arxiv.org/pdf/1308.6175#page=7"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification": "source_read",
+          "verification_basis": "Theorem 1 relates Schur closure to the code formula being a lattice. Here the carry implication is proved directly for literal quarters.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "combinatorics/MORDELL_WEIL_CODES.md",
+              "locator": "Literal sums and carries, Theorem 1 on Schur closure",
+              "role": "context",
+              "nodes": [
+                "COMB-MW-DIVISION"
               ]
             }
           ]
@@ -1478646,6 +1478948,94 @@
           ],
           "gaps": [],
           "explanation": "Direct counts and point witnesses for the two triples. Binary checks of the rank, intersection, radical and flow identities through six labels.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/MORDELL_WEIL_CODES.md",
+          "sha256": "b1d35009eb9e931662c0919ef44e79c838cab582d6ad357c837af4b97bd23faf",
+          "role": "proof",
+          "claims": [
+            "COMB-MW-HAMMING",
+            "COMB-MW-DIVISION",
+            "COMB-MW-EIGHTHS",
+            "COMB-MW-TOWER-OBSTRUCTION"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-431-RANK-DICHOTOMY",
+            "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "COMB-INTERLACE-FIELD",
+            "ARITH-HECKE-HEIGHT-SIGNED-PAIRINGS",
+            "COMB-INTERLACE-FIVE",
+            "COMB-INTERLACE-TWISTS",
+            "ARITH-HECKE-431-OPPOSITE-ROWS",
+            "COMB-CT-SIGNED-THREE-CYCLES",
+            "EXT-HECKE-EVEN-LOCAL-LIFTS",
+            "EXT-HECKE-SHA-LOCAL-GLOBAL",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "ARITH-HECKE-SHA-PROGRAMMING",
+            "ARITH-HECKE-SEL-VERTEX-TEST",
+            "ARITH-HECKE-EVEN-SECOND"
+          ],
+          "gaps": [],
+          "explanation": "Rational Kummer marks, all division tests, the four-prime basis, and the obstruction at five primes including arithmetic variation and infinite lists.",
+          "statements": [
+            {
+              "locator": "Theorem 1 (Halves and the four-prime lattice).",
+              "kind": "theorem",
+              "line": 86,
+              "title": "Theorem 1 (Halves and the four-prime lattice).",
+              "nodes": [
+                "COMB-MW-HAMMING"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 2 (Integral basis and regulator).",
+              "kind": "theorem",
+              "line": 232,
+              "title": "Theorem 2 (Integral basis and regulator).",
+              "nodes": [
+                "COMB-MW-DIVISION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 3 (Eighths).",
+              "kind": "theorem",
+              "line": 379,
+              "title": "Theorem 3 (Eighths).",
+              "nodes": [
+                "COMB-MW-EIGHTHS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 4 (Arithmetic of the obstruction).",
+              "kind": "theorem",
+              "line": 446,
+              "title": "Theorem 4 (Arithmetic of the obstruction).",
+              "nodes": [
+                "COMB-MW-TOWER-OBSTRUCTION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_mordell_weil_codes.py",
+          "sha256": "e404e534e8ecd972b08c352296cdc8956faa2b4b784fc92b9146f3ca8bae573e",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "COMB-MW-HAMMING",
+            "COMB-MW-DIVISION",
+            "COMB-MW-EIGHTHS",
+            "COMB-MW-TOWER-OBSTRUCTION"
+          ],
+          "gaps": [],
+          "explanation": "Finite division and basis routines, exhaustive four-prime controls and formal five-prime moment, skew-matrix and translation checks.",
           "statements": []
         }
       ]

@@ -134724,6 +134724,8 @@ For a preselected zero-offset pool at 431, clique counts on at most 2k vertices 
 
 For single higher bits with one moving prime and O(√n) fixed primes, random restrictions cost j√(2k) to leading order between successive rank probabilities at the rates of S6. Third bits cost one unit above 105/256 and two above 3885/8192 through the next threshold under S10. A common pair realizes planes, so general third bits reach 63/128 at two units. S9 gives unconditional sharp intervals. The intervening bands remain open for arbitrary selectors.
 
+For odd rank-one twists the halving code is Reed–Muller. At four primes the eight generators have index 32. Higher divisions distinguish literal sums from parity words with an integral lift. Eighths can fail already on five vertices with the complete first graph.
+
 ### COMB-PETERSEN-52
 
 [Rigidity of the two Petersen counterexamples of order 52](../unpublished/petersen-rigidity/main.tex)
@@ -137891,6 +137893,62 @@ For single higher bits with one moving prime and O(√n) fixed primes, random re
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Arithmetic existence by Chebotarev. Internal CPython 3.12.3 checks enumerate the pairs and compute Smith forms modulo 32 on one integral lift per pair. No numerical field descent. Review the error cups in (31), compatibility (33) and simultaneous Frobenius prescriptions.
+
+### COMB-MW-HAMMING
+
+[Extended Hamming halves and the integral lattice in degree eight](combinatorics/MORDELL_WEIL_CODES.md)
+
+**Exact scope:** On the complete odd-support construction under the stated local hypotheses and rank one on each rational twist (or the accepted converse), the halving code is RM(m−3,m−1). The parity words with some quarter-divisible lift give RM(m−4,m−1). At m=4 the quotient by the rational generators is C₄ ⊕ C₂³ and the regulator is 2⁻¹⁰ times the product of the eight absolute heights. Exactly 16 of 256 orientations give the literal all-eight quarter.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The rank-one input can be supplied directly. The replay enumerates words and orientations for every syndrome and the full lattice modulo four for one formal input.
+
+### COMB-MW-DIVISION
+
+[All division tests, integral basis, index and regulator from the rational twists](combinatorics/MORDELL_WEIL_CODES.md)
+
+**Exact scope:** At every m under Theorem 1 an inertia matrix on the separate division fibres through 2^max(0,m−2) tests arbitrary integral coefficients, including literal binary sums. Its Smith reduction gives the full lattice and Gram matrix by (9). The corrected layers satisfy (5), with simultaneous equality exactly when a top all-odd lift exists for m≥3. No orientation makes every corrected quarter literal for m≥6.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The finite matrix needs the individual incidence values, not just the first graph. The replay accepts those values and returns a basis. No numerical rational generators or heights assumed.
+
+### COMB-MW-EIGHTHS
+
+[A sign-independent obstruction to eighths](combinatorics/MORDELL_WEIL_CODES.md)
+
+**Exact scope:** The parity words with an eighth-divisible lift are exactly the kernel of (12) in RM(m−5,m−1) for m≥5. At five primes the ten bits on the constant word determine the two possible Smith forms and regulator factors in (13). Literal eighths also need the congruences (10).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The checker tests the moment image on all forty formal digit directions, both Smith forms on sample inputs and the graph relations. Arithmetic occurrence is separate.
+
+### COMB-MW-TOWER-OBSTRUCTION
+
+[How the even twists constrain eighths and force failure on infinite towers](combinatorics/MORDELL_WEIL_CODES.md)
+
+**Exact scope:** At 431 on five vertices with all offsets zero and complete first graph, the obstruction has even edge count and degree vector R1 from the even twists. On a fixed pool it is uniform over the 32 solutions in negative three-cycle prime density conditional on the complete graph. Both indices occur on one pool. Some infinite rank-dichotomy lists have a strict third layer at every m≥5.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The replay checks (15) on the origin and a basis for the quadratic arrays, the self-dual code and translation rank. The arithmetic comparison and simultaneous prime choice are written proofs. Occurrence of the larger index with all tower progressions is not asserted.
 
 ### COMB-INTERLACE-CLIQUE-WINDOW
 

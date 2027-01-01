@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 25373 claim/source nodes, 19946 implication rules and 158 documented equivalence components. conditional: 316; falsified: 56; open: 1065; proved: 23936.
+The graph contains 25377 claim/source nodes, 19950 implication rules and 158 documented equivalence components. conditional: 316; falsified: 56; open: 1065; proved: 23940.
 
 The complete endpoint inventory contains 1281 records. Curated topic obligation lists omit 162 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -15476,6 +15476,8 @@ For a preselected zero-offset pool at 431, clique counts on at most 2k vertices 
 
 For single higher bits with one moving prime and O(√n) fixed primes, random restrictions cost j√(2k) to leading order between successive rank probabilities at the rates of S6. Third bits cost one unit above 105/256 and two above 3885/8192 through the next threshold under S10. A common pair realizes planes, so general third bits reach 63/128 at two units. S9 gives unconditional sharp intervals. The intervening bands remain open for arbitrary selectors.
 
+For odd rank-one twists the halving code is Reed–Muller. At four primes the eight generators have index 32. Higher divisions distinguish literal sums from parity words with an integral lift. Eighths can fail already on five vertices with the complete first graph.
+
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
 | [COMB-PETERSEN-52](../unpublished/petersen-rigidity/main.tex) | proved | complete | none in declared routes |
@@ -15704,6 +15706,10 @@ For single higher bits with one moving prime and O(√n) fixed primes, random re
 | [COMB-CT-FIVE-QUBITS](combinatorics/QUANTUM_CODES.md) | proved | partial | none in declared routes |
 | [COMB-CT-QUANTUM-HEIGHT](combinatorics/QUANTUM_CODES.md) | proved | partial | none in declared routes |
 | [COMB-INTERLACE-FIVE](combinatorics/ARITHMETIC_INTERLACE.md) | proved | partial | none in declared routes |
+| [COMB-MW-HAMMING](combinatorics/MORDELL_WEIL_CODES.md) | proved | partial | none in declared routes |
+| [COMB-MW-DIVISION](combinatorics/MORDELL_WEIL_CODES.md) | proved | partial | none in declared routes |
+| [COMB-MW-EIGHTHS](combinatorics/MORDELL_WEIL_CODES.md) | proved | partial | none in declared routes |
+| [COMB-MW-TOWER-OBSTRUCTION](combinatorics/MORDELL_WEIL_CODES.md) | proved | partial | none in declared routes |
 | [COMB-INTERLACE-CLIQUE-WINDOW](combinatorics/QUANTITATIVE_RANK_STABILITY.md) | proved | partial | none in declared routes |
 | [COMB-INTERLACE-RANK-STABILITY](combinatorics/QUANTITATIVE_RANK_STABILITY.md) | proved | partial | none in declared routes |
 | [COMB-INTERLACE-INSERTION](combinatorics/QUANTITATIVE_RANK_STABILITY.md) | proved | partial | none in declared routes |
@@ -16398,7 +16404,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 86 routes (555 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 86 routes (559 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
