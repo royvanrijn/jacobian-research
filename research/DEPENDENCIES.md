@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 25478 claim/source nodes, 20014 implication rules and 158 documented equivalence components. conditional: 316; falsified: 56; open: 1067; proved: 24039.
+The graph contains 25479 claim/source nodes, 20015 implication rules and 158 documented equivalence components. conditional: 316; falsified: 56; open: 1067; proved: 24040.
 
 The complete endpoint inventory contains 1283 records. Curated topic obligation lists omit 162 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -15448,13 +15448,11 @@ For a connected bridgeless cubic graph of oddness 2m ≥ 6, cyclic connectivity 
 
 For oddness 2m ≥ 4, a five-flow exists if cyclic connectivity exceeds 5m−4−(m−1)/2+√((m−1)log m). The exact pairing count gives 5m−6 from m = 14 and 5m−10 from m = 28. The same bounds apply to cuts separating two whole odd cycles of the chosen minimum factor.
 
-With six odd cycles in a factor, two complementary matching edges joining four of them suffice at cyclic connectivity seven. Three edges pairing all six suffice at six, including oddness six with μ₂ = 3. At seven through nine a counterexample of oddness six requires all direct adjacencies among the odd cycles of every minimum factor to lie in a star or triangle.
+With six odd cycles in a factor, two complementary matching edges joining four of them suffice at cyclic connectivity seven. Three edges pairing all six suffice at six, including oddness six with μ₂ = 3. At seven and eight a counterexample of oddness six requires all direct adjacencies among the odd cycles of every minimum factor to lie in a star or triangle.
 
-At oddness six and cyclic connectivity seven through nine, failure requires at least four pairs of marks isolated by cyclic cuts of size eight or ten for every marking of the four-pair theorem. A direct edge forces a four-cycle of ten-cuts. Repeated contacts along one factor cycle give a separate sufficient condition.
+At oddness six and cyclic connectivity seven through nine, failure requires at least four pairs of marks isolated by cyclic cuts of size eight or ten for every marking of the four-pair theorem. At seven and eight a direct edge forces a four-cycle of ten-cuts. Repeated contacts along one factor cycle give a separate sufficient condition.
 
-At cyclic connectivity nine a direct edge between odd cycles forces a sharper condition for failure. Two of the required ten-cut shores must have a difference giving a one-mark nine-cut with at least 33 vertices per side. At seven and eight this holds under the additional girth and cut conditions of the difference theorem.
-
-At cyclic connectivity nine with a direct edge and six odd cycles, any two free marks can be prescribed. Failure requires two large nine-cuts for a completion. With at most three such cuts, at least two must leave all four free cycles intact.
+At cyclic connectivity nine a single complementary matching edge joining different odd cycles of a factor with six odd cycles suffices for a five-flow. This excludes every nonempty star and triangle. At nine the case of no direct adjacency in any minimum factor remains open. At seven and eight the difference theorem still gives a large nine-cut under its extra girth and cut conditions.
 
 One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.
 
@@ -15727,6 +15725,7 @@ For three-row MR grids over GF(256) the upper bound 63 allows arbitrary global c
 | [COMB-FIVE-FLOW-CONTACTS](combinatorics/FIVE_FLOW_FOUR_PAIRS.md) | proved | complete | none in declared routes |
 | [COMB-FIVE-FLOW-NINE](combinatorics/FIVE_FLOW_NINE.md) | proved | complete | none in declared routes |
 | [COMB-FIVE-FLOW-OVERLAPS](combinatorics/FIVE_FLOW_OVERLAPS.md) | proved | complete | none in declared routes |
+| [COMB-FIVE-FLOW-DIRECT-NINE](combinatorics/FIVE_FLOW_DIRECT_NINE.md) | proved | complete | none in declared routes |
 | [COMB-ODD-ORIENTATION](combinatorics/ODD_PRIME_ORIENTATION.md) | proved | partial | none in declared routes |
 | [COMB-ODD-THETA-TESTS](combinatorics/ODD_PRIME_ORIENTATION.md) | proved | partial | none in declared routes |
 | [COMB-THETA-NONZERO-LAWS](combinatorics/THETA_GRAPH.md) | proved | partial | none in declared routes |
@@ -16477,7 +16476,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 86 routes (622 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 86 routes (623 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

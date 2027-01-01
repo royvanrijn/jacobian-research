@@ -134821,13 +134821,11 @@ For a connected bridgeless cubic graph of oddness 2m ≥ 6, cyclic connectivity 
 
 For oddness 2m ≥ 4, a five-flow exists if cyclic connectivity exceeds 5m−4−(m−1)/2+√((m−1)log m). The exact pairing count gives 5m−6 from m = 14 and 5m−10 from m = 28. The same bounds apply to cuts separating two whole odd cycles of the chosen minimum factor.
 
-With six odd cycles in a factor, two complementary matching edges joining four of them suffice at cyclic connectivity seven. Three edges pairing all six suffice at six, including oddness six with μ₂ = 3. At seven through nine a counterexample of oddness six requires all direct adjacencies among the odd cycles of every minimum factor to lie in a star or triangle.
+With six odd cycles in a factor, two complementary matching edges joining four of them suffice at cyclic connectivity seven. Three edges pairing all six suffice at six, including oddness six with μ₂ = 3. At seven and eight a counterexample of oddness six requires all direct adjacencies among the odd cycles of every minimum factor to lie in a star or triangle.
 
-At oddness six and cyclic connectivity seven through nine, failure requires at least four pairs of marks isolated by cyclic cuts of size eight or ten for every marking of the four-pair theorem. A direct edge forces a four-cycle of ten-cuts. Repeated contacts along one factor cycle give a separate sufficient condition.
+At oddness six and cyclic connectivity seven through nine, failure requires at least four pairs of marks isolated by cyclic cuts of size eight or ten for every marking of the four-pair theorem. At seven and eight a direct edge forces a four-cycle of ten-cuts. Repeated contacts along one factor cycle give a separate sufficient condition.
 
-At cyclic connectivity nine a direct edge between odd cycles forces a sharper condition for failure. Two of the required ten-cut shores must have a difference giving a one-mark nine-cut with at least 33 vertices per side. At seven and eight this holds under the additional girth and cut conditions of the difference theorem.
-
-At cyclic connectivity nine with a direct edge and six odd cycles, any two free marks can be prescribed. Failure requires two large nine-cuts for a completion. With at most three such cuts, at least two must leave all four free cycles intact.
+At cyclic connectivity nine a single complementary matching edge joining different odd cycles of a factor with six odd cycles suffices for a five-flow. This excludes every nonempty star and triangle. At nine the case of no direct adjacency in any minimum factor remains open. At seven and eight the difference theorem still gives a large nine-cut under its extra girth and cut conditions.
 
 One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.
 
@@ -137844,6 +137842,20 @@ For three-row MR grids over GF(256) the upper bound 63 allows arbitrary global c
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Written reduction with an explicit finite table. Internal Python 3.12.3 checks cover 38 further cases and 3083 integer coefficient comparisons. The preceding 25-case checker was also run. The scripts do not verify the reductions from graphs.
+
+### COMB-FIVE-FLOW-DIRECT-NINE
+
+[One edge joining odd cycles forces a five-flow at cyclic connectivity nine](combinatorics/FIVE_FLOW_DIRECT_NINE.md)
+
+**Exact scope:** Connected bridgeless loopless cubic multigraph of cyclic edge-connectivity at least nine. A specified 2-factor has six odd cycles and a complementary matching edge joins two of them. A nowhere-zero integer five-flow exists. Thus at oddness six and connectivity nine a counterexample must have no direct adjacency between odd cycles of any minimum factor.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written reduction and explicit table. Internal Python 3.12.3 checks cover sign labels, attachment counts, potential drops and 1803 integer coefficient comparisons in 18 cases. The earlier order and sign checks also ran. The graph arguments are written proofs.
 
 ### COMB-ODD-ORIENTATION
 
