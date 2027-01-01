@@ -202483,7 +202483,7 @@
           "sources": [
             {
               "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
-              "sha256": "e734db9e79c4676b7721fbb9f432e8ed88b8626998ac620482ed9b3cdd7e1064",
+              "sha256": "e897ba0c46de7e0746e25dbbb6c24df97fabcfebf284f4e330bc3bebe5dc8d17",
               "locator": "Section 3, minimum pool theorem and systematic construction"
             },
             {
@@ -202562,7 +202562,7 @@
           "sources": [
             {
               "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
-              "sha256": "e734db9e79c4676b7721fbb9f432e8ed88b8626998ac620482ed9b3cdd7e1064",
+              "sha256": "e897ba0c46de7e0746e25dbbb6c24df97fabcfebf284f4e330bc3bebe5dc8d17",
               "locator": "Section 4, minimum factor count, maximum weight and paired triples"
             },
             {
@@ -202641,7 +202641,7 @@
           "sources": [
             {
               "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
-              "sha256": "e734db9e79c4676b7721fbb9f432e8ed88b8626998ac620482ed9b3cdd7e1064",
+              "sha256": "e897ba0c46de7e0746e25dbbb6c24df97fabcfebf284f4e330bc3bebe5dc8d17",
               "locator": "Sections 5–6, small dimensions, constant factor counts and explicit primes"
             },
             {
@@ -202783,7 +202783,7 @@
           "title": "Jointly optimal fixed primes and factor limits through dimension ten",
           "scope": "For h≥4 the least pool at the optimal limit is bounded above by the least size of a strong blocking set containing 2 floor(h/4) independent lines, with equality for h congruent to 0 or 1 modulo 4. For dimensions 5–10 the least sizes at that limit are 13,15,20,24,27,30. Requiring equality for each reading gives 13,16,20,24,27 or 28,30. On the smallest pools at nine and ten the least limits are 16 and 18.",
           "proof_type": "written with finite checks",
-          "verification_note": "Chubenko and Kurz Section 4 supplies the minima in dimensions five through nine and uniqueness at six. Their classification was not replayed. Internal checks include all 32768 active sets at six, the maximum-word cases at ten including two weight-three differences, the three-line exclusion, 1642 pair coefficients and 4128 readings. The exact constant count at nine and numerical minima above ten remain open here.",
+          "verification_note": "Chubenko and Kurz Section 4 supplies the minima in dimensions five through nine and uniqueness at six. Their classification was not replayed. Internal checks include all 32768 active sets at six, the maximum-word cases at ten including two weight-three differences, the three-line exclusion, 1642 pair coefficients and 4128 readings. The manuscript leaves a two-value interval at nine. COMB-UBC-CONSTANT-NINE settles this entry.",
           "sources": [
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
@@ -202882,6 +202882,326 @@
               "path": "../unpublished/universal-binary-codes/main.tex",
               "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
               "locator": "Section 8, thm:next, plane test and proof in Section 8.4"
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_constant_pools.py",
+          "artifact_hash": "sha256:ec9c2fc170f042891990a9791d9a05fe75d01cd33e65b486997d95986e18873c",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/CONSTANT_POOLS.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_constant_pools.py",
+            "../unpublished/universal-binary-codes/pools.py",
+            "../unpublished/universal-binary-codes/verify.py",
+            "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp"
+          ],
+          "id": "COMB-UBC-CONSTANT-NINE",
+          "title": "Exactly fourteen factors on a smallest eligible pool of 27 primes",
+          "scope": "In the one-moving-prime model N_=(9)=27, including the zero reading. At width 18 the least constant-count pool lies in 33–36 at eleven and 35–41 at twelve.",
+          "proof_type": "written with finite checks",
+          "verification_note": "Internal binary and SageMath 10.9 runs checked all 512, 2048 and 4096 readings. At nine the 27 primes were checked by 260 pair counts. The larger cases are abstract graphs. Full indices use the matching theorem.",
+          "sources": [
+            {
+              "path": "combinatorics/CONSTANT_POOLS.md",
+              "sha256": "468f8ca64092947c19ac23acc3ea6944070bdbedd517fd767e71e8e0cc9b7795",
+              "locator": "The missing entry in dimension nine, including Replay"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Minimum constant-width pool",
+              "sense": "exact",
+              "domain": "Dimension 9 with exactly 14 factors in every index",
+              "units": "fixed primes",
+              "value": 27
+            },
+            {
+              "quantity": "Minimum constant-width pool",
+              "sense": "upper",
+              "domain": "Dimension 11 with exactly 18 factors in every index",
+              "units": "fixed primes",
+              "value": 36
+            },
+            {
+              "quantity": "Minimum constant-width pool",
+              "sense": "upper",
+              "domain": "Dimension 12 with exactly 18 factors in every index",
+              "units": "fixed primes",
+              "value": 41
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "../unpublished/universal-binary-codes/pools.py",
+              "sha256": "eae37a4e6a548c12d06d4847e883352ce87c192563c63b41e0299cd4a256a6ed"
+            },
+            {
+              "path": "../unpublished/universal-binary-codes/verify.py",
+              "sha256": "bc745f26244482ea37587871507af32a494ad511d63daa83bc2c88aa5e2850b6"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
+              "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/CONSTANT_POOLS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-UBC-ACTIVE-LISTS",
+          "title": "Active configurations and a test for common width on helper relations",
+          "scope": "Put p=2 floor(h/4). At the optimal limit in dimension 4d+1≥9 the active list consists of p independent lines and a singleton or p−1 lines and a full or once-punctured Fano plane in independent spans. At 4d≥8 the standard lines reduce constant width to a form on helper relations. At 4d+2 and 4d+3 there are at least p−4 and p−6 independent lines respectively.",
+          "proof_type": "written",
+          "verification_note": "The helper form criterion applies to the listed full-rank cases. The full Fano plane still requires the extended rank criterion. Small dimensions can have vacuous line bounds.",
+          "sources": [
+            {
+              "path": "combinatorics/CONSTANT_POOLS.md",
+              "sha256": "468f8ca64092947c19ac23acc3ea6944070bdbedd517fd767e71e8e0cc9b7795",
+              "locator": "Active sets when the dimension is one modulo four through Independent lines in the remaining residue classes"
+            }
+          ],
+          "bounds": []
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/CONSTANT_POOLS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-UBC-COMMON-WIDTH-BOUND",
+          "title": "A common optimal factor count with fewer than 4.883h plus boundedly many primes",
+          "scope": "For h≥8, p=2 floor(h/4), b=h−2p, the constant-width minimum is at most h+p+1+ceil(log base 4/3 of (7^p 3^b)).",
+          "proof_type": "written",
+          "verification_note": "The existence proof allows repeated helper columns at distinct vertices.",
+          "sources": [
+            {
+              "path": "combinatorics/CONSTANT_POOLS.md",
+              "sha256": "468f8ca64092947c19ac23acc3ea6944070bdbedd517fd767e71e8e0cc9b7795",
+              "locator": "A uniform upper bound for common width"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Pool size at common optimal width",
+              "sense": "upper",
+              "domain": "h≥8, p=2 floor(h/4), b=h−2p",
+              "units": "fixed primes",
+              "expression": "h+p+1+ceil(log_(4/3)(7^p 3^b))"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/HIGHER_BITS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-UBC-LAYER-LAW",
+          "title": "The first pairing controls all layers with earlier bits identically zero",
+          "scope": "For layer k≥2 the old kernel must have dimension at least 2k−1. A nonzero reading has dimension exactly 2k−1 there, and frequency product over j=1,…,k of (1−2^(1−2j)). For k≥3 no positive-density selection by adjacency rows and fixed congruences gives a fair bit.",
+          "proof_type": "written",
+          "verification_note": "Earlier bits must vanish for every moving prime before selection. No secondary pairing distribution is asserted for accidental lower-bit zeros.",
+          "sources": [
+            {
+              "path": "combinatorics/HIGHER_BITS.md",
+              "sha256": "2eabb5b31e93735188cd5ae16648c1598f1a442f30b97c2d0d7db281613c7de9",
+              "locator": "The law and two kinds of selection, proof of the single-coordinate law"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Frequency of one",
+              "sense": "exact",
+              "domain": "Nonzero third bit with the first two bits identically zero",
+              "units": "relative density",
+              "expression": "217/512"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/HIGHER_BITS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-UBC-LAYER-POOL",
+          "title": "Optimal density and smallest universal pool from a common first pairing",
+          "scope": "For k≥2 write r=2k−2. With global earlier-bit divisibility and access to the first pairing on a common subspace, the sharp density is the product over j=2,…,k of (1−2^(1−2j)). At this density the least universal fixed pool through dimension h is r+m(h,2) for h≥3 and r+3,r+4 for h=1,2. The pool sizes also apply at the sharp row-only density 3/4 for k=2, h≥2.",
+          "proof_type": "written",
+          "verification_note": "Written argument using the manuscript pairing and valuation results. The pool includes a zero reading. A smaller density without global code membership need not force the same wedge relations.",
+          "sources": [
+            {
+              "path": "combinatorics/HIGHER_BITS.md",
+              "sha256": "2eabb5b31e93735188cd5ae16648c1598f1a442f30b97c2d0d7db281613c7de9",
+              "locator": "Keeping the common pairing while omitting basis primes, The pool and selector, Lower bound at the optimal density"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Maximum relative density",
+              "sense": "exact",
+              "domain": "Third layer, positive dimension with common pairing selection",
+              "units": "proportion",
+              "expression": "217/256"
+            },
+            {
+              "quantity": "Least universal fixed pool",
+              "sense": "exact",
+              "domain": "h≥3, k≥2 at the optimal density with common pairing access",
+              "units": "fixed primes",
+              "expression": "2k−2+m(h,2)"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/HIGHER_BITS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-UBC-LAYER-PROBES",
+          "title": "Optimal higher-layer selection using first and second coefficient bits",
+          "scope": "For k≥3 the optimal pooled law over the full moving-prime family is attained by first and second bit probes, fixed congruences and a finite table of offsets with no extra fixed primes. A separate version uses 2k−2 additional primes and lower layers without offsets.",
+          "proof_type": "written",
+          "verification_note": "The table is existential and independent of the requested outputs. Congruence thinning need not give the same conditional law within progressions fixing the thinning residue.",
+          "sources": [
+            {
+              "path": "combinatorics/HIGHER_BITS.md",
+              "sha256": "2eabb5b31e93735188cd5ae16648c1598f1a442f30b97c2d0d7db281613c7de9",
+              "locator": "Selecting with auxiliary coefficients through Exact selection with no additional fixed primes"
+            }
+          ],
+          "bounds": []
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/MINOR_HEIGHTS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-UBC-MINOR-HEIGHT",
+          "title": "Explicit prime bounds for every binary matrix on a common pool",
+          "scope": "For m,r≥1 and u=m+ceil(log₂(r+1)), an m-pool with prescribed graph gives r moving representatives of every m-bit column with every prime at most max(2^(8m+520)u^22,2^(m+15)ru). An empty fixed graph gives simultaneous minors. No GRH or prescription of moving edges is needed.",
+          "proof_type": "written",
+          "verification_note": "The algebraic input is the character construction inside the two-vertex proof. The separate shorter cutoff in the note explicitly assumes Dedekind GRH.",
+          "sources": [
+            {
+              "path": "combinatorics/MINOR_HEIGHTS.md",
+              "sha256": "369d547d4dd3c56da7a3c13cbc9df490e158183b682bc7154effc64b9442bfd4",
+              "locator": "A finite supply of columns through Choosing the fixed primes"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Sufficient maximum prime",
+              "sense": "upper",
+              "domain": "m,r≥1 and u=m+ceil(log₂(r+1)), r representatives per column",
+              "units": "prime size",
+              "expression": "max(2^(8m+520)u^22, 2^(m+15)ru)"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/MINOR_HEIGHTS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-UBC-FINITE-SAMPLING",
+          "title": "Relative accuracy under arbitrary affine conditioning at a finite cutoff",
+          "scope": "For integer B≥1 and v=m+ceil(log₂(rB+1)), choose the fixed prime graph up to 2^(8m+520)v^22(rB)^12. Uniform ordered distinct moving primes up to that cutoff give each matrix probability within multiplicative exp(±1/B) of uniform and exp(±2/B) under every nonempty affine restriction. Under Dedekind GRH a separate interval bound supplies witnesses on any prescribed bounded pool.",
+          "proof_type": "written",
+          "verification_note": "Finite sampling error applies to a pool chosen for the specified cutoff. Only the alternative interval estimate uses GRH.",
+          "sources": [
+            {
+              "path": "combinatorics/MINOR_HEIGHTS.md",
+              "sha256": "369d547d4dd3c56da7a3c13cbc9df490e158183b682bc7154effc64b9442bfd4",
+              "locator": "Uniform sampling up to a finite cutoff and A shorter bound under Dedekind GRH"
+            }
+          ],
+          "bounds": []
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/MINOR_HEIGHTS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-UBC-HEIGHT-ORDER",
+          "title": "Sharp prime and coefficient bit lengths at optimal minor order",
+          "scope": "With N=2^k words of unrestricted finite length and largest minor order at most C√(N/k) for sufficiently large C, the worst-case minimum bit lengths are Θ(√(Nk)) per prime and Θ(N) per coefficient index. One formula with d binary AND gates uses O(d+1+log(k+1)) bits per prime, hence O(2^D+log(k+1)) for fan-in-two Boolean circuits of depth D over AND, XOR and NOT.",
+          "proof_type": "written",
+          "verification_note": "The matching lower bounds require arbitrary word lengths. Unfolding can duplicate gates. No efficient search or computational pseudorandomness claim.",
+          "sources": [
+            {
+              "path": "combinatorics/MINOR_HEIGHTS.md",
+              "sha256": "369d547d4dd3c56da7a3c13cbc9df490e158183b682bc7154effc64b9442bfd4",
+              "locator": "Sharp height orders and circuit depth"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Worst-case maximum prime bit length",
+              "sense": "upper",
+              "domain": "N=2^k, unrestricted lengths at optimal order",
+              "units": "bits",
+              "expression": "O(√(Nk))"
+            },
+            {
+              "quantity": "Worst-case maximum index bit length",
+              "sense": "upper",
+              "domain": "N=2^k, unrestricted lengths at optimal order",
+              "units": "bits",
+              "expression": "O(N)"
             }
           ]
         },
@@ -209174,7 +209494,7 @@
         {
           "node": "GAP-COMB-THETA-COMMON-WIDTH-POOL",
           "kind": "mathematical",
-          "question": "Can 27 fixed primes give exactly 14 factors in every reading at h=9, or are 28 necessary? For h≥11 determine when both minima can hold together and the least pool size at a constant optimal count.",
+          "question": "For h≥11 when do the minimum pool and minimum width hold together, and what is the least pool size at a constant optimal count?",
           "source": "combinatorics/THETA_UNIVERSAL_POOLS.md"
         },
         {
@@ -209237,7 +209557,10 @@
         "At 431 every neighbourhood on h bounded vertices occurs in a common interval. A chosen pool of at most 6h primes gives every word of every code of dimension at most h a moving prime of h+O(log h) bits. Relative errors are O(1/h) from 2^(h+40)h^7 onwards. The estimates use the imported Dedekind ERH theorem and concern a single varying prime.",
         "On consecutive primes of a fixed eligible class, at least 1+t(k−1) blocks recur for a fixed k-word reading. Realizing every list is open for fixed multipliers at arbitrary lengths. A pool chosen for a finite horizon achieves the optimal window at full dimension.",
         "At each length one span and finitely many signed prime sums suffice for consecutive lists. Their cancellation and the sharp small-span estimate are separate open routes. Even cancellation with any fixed cap on active characters is insufficient for arbitrary labels.",
-        "In the one-moving-prime matching model the optimal pool size is m(h,2) for h>=3 and the optimal number of prime factors per index is 2 ceil(3h/4) for h>=2. Both hold together in dimensions four through eight. At nine and ten the optimal limit costs one extra prime, or the smallest pool costs two extra factors. A constant count requires 16 primes at six and 27 or 28 at nine.",
+        "In the one-moving-prime matching model the optimal pool size is m(h,2) for h>=3 and the optimal number of prime factors per index is 2 ceil(3h/4) for h>=2. Both hold together in dimensions four through eight. At nine and ten the optimal limit costs one extra prime, or the smallest pool costs two extra factors. A constant count requires 16 primes at six and 27 at nine.",
+        "At the optimal common width of 18, the fixed pool size lies in 33–36 at eleven and 35–41 at twelve. In general width 2 ceil(3h/4) is possible on at most 4.883h+O(1) fixed primes.",
+        "When the first two bits vanish identically, a nonzero third bit is one with frequency 217/512. Rows and congruences cannot give a fair bit. With a common pairing or calibrated lower-bit probes the sharp selected density is 217/256, with m(h,2)+4 fixed primes for h≥3.",
+        "At optimal worst-case minor order on N=2^k words of arbitrary length the largest prime needs Θ(√(Nk)) bits and the largest index Θ(N). A finite cutoff also gives multiplicative control under every affine restriction without GRH.",
         "For k≥64 one additional column gives m(k,2) ≤ 1 + ceil((2k−log₂ k+1)/log₂(4/3)). The same bound holds for universal pools chosen separately in each dimension. For r≥256 the two-wise Davenport constant of C₂^r exceeds (2r+log₂ r−4)/log₂ 3. No change to the limiting rate or the dimension-eleven question.",
         "Dimension ten needs 29 fixed primes. They can all be retained indefinitely in a family of asymptotic lower rate log2(4/3)/2. This rate concerns length and gives no bound on prime sizes or search time.",
         "Several moving primes give all minors of a uniform binary matrix. A common cutoff allows prescribed edges among the moving vertices for fixed sizes and progressions. A zero moving block gives twice each square corank as a two-Selmer dimension.",
@@ -585776,7 +586099,7 @@
         "sources": [
           {
             "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
-            "sha256": "e734db9e79c4676b7721fbb9f432e8ed88b8626998ac620482ed9b3cdd7e1064",
+            "sha256": "e897ba0c46de7e0746e25dbbb6c24df97fabcfebf284f4e330bc3bebe5dc8d17",
             "locator": "Section 1, simplex test, matching row and adjugate"
           },
           {
@@ -585798,7 +586121,7 @@
         "sources": [
           {
             "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
-            "sha256": "e734db9e79c4676b7721fbb9f432e8ed88b8626998ac620482ed9b3cdd7e1064",
+            "sha256": "e897ba0c46de7e0746e25dbbb6c24df97fabcfebf284f4e330bc3bebe5dc8d17",
             "locator": "Section 2, active vertices and annihilators"
           },
           {
@@ -585811,7 +586134,7 @@
       {
         "id": "GAP-COMB-THETA-COMMON-WIDTH-POOL",
         "title": "Pool size at the optimal constant number of prime factors",
-        "scope": "Can 27 fixed primes give exactly 14 factors in every reading at h=9, or are 28 necessary? For h≥11 determine when both minima can hold together and the least pool size at a constant optimal count.",
+        "scope": "For h≥11 when do the minimum pool and minimum width hold together, and what is the least pool size at a constant optimal count?",
         "topic": "combinatorics",
         "kind": "gap",
         "status": "open",
@@ -585822,16 +586145,21 @@
         "sources": [
           {
             "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
-            "sha256": "e734db9e79c4676b7721fbb9f432e8ed88b8626998ac620482ed9b3cdd7e1064",
+            "sha256": "e897ba0c46de7e0746e25dbbb6c24df97fabcfebf284f4e330bc3bebe5dc8d17",
             "locator": "Sections 4–5 and the final question in Section 7"
+          },
+          {
+            "path": "combinatorics/CONSTANT_POOLS.md",
+            "sha256": "468f8ca64092947c19ac23acc3ea6944070bdbedd517fd767e71e8e0cc9b7795",
+            "locator": "The missing entry in dimension nine and A test on helper relations"
           },
           {
             "path": "../unpublished/universal-binary-codes/main.tex",
             "sha256": "7de36a9a91be8f864edfc243c2873eee19a50cfbeb302cc70fd1c2dc1d78d03d",
-            "locator": "Theorem 4.4 and Appendix C, constant count at nine and the general test"
+            "locator": "Theorem 4.4 and Appendix C, line criterion and general rank test"
           }
         ],
-        "next_action": "At h=9 restrict to sets of size 27 containing four independent lines. Test the active ranks and the full eligible rank of Appendix C.1, allowing repeated forced columns or a zero column if possible. For higher dimensions use the line criterion and the general rank test on shortest blocking sets."
+        "next_action": "At eleven close the interval 33–36 and at twelve close 35–41. At multiples of four use the helper relation criterion with the standard lines. In dimensions one modulo four test the three possible active lists."
       },
       {
         "id": "EXT-PIS-CIRCLE-BOX-RIESZ-SOBOLEV",
@@ -590746,6 +591074,24 @@
           }
         ],
         "next_action": "Seek a compatible signed Pfaffian formula over the odd field, including its unit and basis choices, or a mechanism avoiding squared readings. Integral-weight Hecke translates have bounded rank."
+      },
+      {
+        "id": "EXT-COMB-UBC-PRIME-CLASSES",
+        "title": "Explicit prime weights in the residue classes modulo 1724",
+        "scope": "Bennett, Martin, O’Bryant and Rechnitzer, Theorem 1.2 with (1.10)–(1.11). For each reduced a modulo 1724 and x≥8·10⁹ the absolute difference between θ(x;1724,a) and x/860 is at most x/(840 log x).",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "combinatorics/MINOR_HEIGHTS.md",
+            "sha256": "369d547d4dd3c56da7a3c13cbc9df490e158183b682bc7154effc64b9442bfd4",
+            "locator": "Choosing the fixed primes, the 215 reduced classes in each part"
+          }
+        ],
+        "evidence_type": "external_theorem"
       }
     ],
     "implications": [
@@ -901851,7 +902197,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
-          "sha256": "e734db9e79c4676b7721fbb9f432e8ed88b8626998ac620482ed9b3cdd7e1064",
+          "sha256": "e897ba0c46de7e0746e25dbbb6c24df97fabcfebf284f4e330bc3bebe5dc8d17",
           "locator": "Section 1, simplex test, matching row and adjugate"
         },
         "assessment": "Matching expansion, the adjugate of an odd alternating matrix and uniformity of the fresh adjacency column."
@@ -901866,7 +902212,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
-          "sha256": "e734db9e79c4676b7721fbb9f432e8ed88b8626998ac620482ed9b3cdd7e1064",
+          "sha256": "e897ba0c46de7e0746e25dbbb6c24df97fabcfebf284f4e330bc3bebe5dc8d17",
           "locator": "Section 2, active vertices and annihilators"
         },
         "assessment": "Every nonzero row generates the restricted kernel. Active adjacency functionals vanish by linearity."
@@ -901883,7 +902229,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
-          "sha256": "e734db9e79c4676b7721fbb9f432e8ed88b8626998ac620482ed9b3cdd7e1064",
+          "sha256": "e897ba0c46de7e0746e25dbbb6c24df97fabcfebf284f4e330bc3bebe5dc8d17",
           "locator": "Section 3, minimum pool theorem and systematic construction"
         },
         "assessment": "Recover a strong blocking set from every realizing graph and realize a systematic set with no additional basis primes."
@@ -901900,7 +902246,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
-          "sha256": "e734db9e79c4676b7721fbb9f432e8ed88b8626998ac620482ed9b3cdd7e1064",
+          "sha256": "e897ba0c46de7e0746e25dbbb6c24df97fabcfebf284f4e330bc3bebe5dc8d17",
           "locator": "Section 4, minimum factor count, maximum weight and paired triples"
         },
         "assessment": "Maximum weight controls the number of inactive constraints. The probabilistic construction attains the even rounding in every dimension."
@@ -901918,7 +902264,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
-          "sha256": "e734db9e79c4676b7721fbb9f432e8ed88b8626998ac620482ed9b3cdd7e1064",
+          "sha256": "e897ba0c46de7e0746e25dbbb6c24df97fabcfebf284f4e330bc3bebe5dc8d17",
           "locator": "Sections 5–6, small dimensions, constant factor counts and explicit primes"
         },
         "assessment": "Finite hyperplane weights, odd-subset counts and explicit alternating matrices prove the small minima. The two example pools are checked separately."
@@ -903681,6 +904027,174 @@
           "locator": "Section 8, thm:next and Sections 8.1 and 8.4"
         },
         "assessment": "Preserve one common pairing on the planes cut by the row. Contraction of three triple wedges gives the sharp upper bound."
+      },
+      {
+        "id": "RULE-COMB-UBC-CONSTANT-NINE",
+        "premises": [
+          "COMB-UBC-SPLIT-BASIS",
+          "COMB-UBC-JOINT-COSTS",
+          "COMB-UBC-MATCHINGS",
+          "COMB-THETA-MINIMUM-POOL",
+          "COMB-BINARY-ELEVEN-LOWER",
+          "COMB-BINARY-MARKED-WEIGHTS"
+        ],
+        "conclusion": "COMB-UBC-CONSTANT-NINE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/CONSTANT_POOLS.md",
+          "sha256": "468f8ca64092947c19ac23acc3ea6944070bdbedd517fd767e71e8e0cc9b7795",
+          "locator": "The missing entry in dimension nine, including Replay"
+        },
+        "assessment": "Test the active and helper hyperplane ranks. Choose the active part of the hyperplane basis of size 2 floor(h/4) and take the initial vertices for zero. The earlier variable-width minimum supplies necessity at nine."
+      },
+      {
+        "id": "RULE-COMB-UBC-ACTIVE-LISTS",
+        "premises": [
+          "COMB-UBC-JOINT-COSTS",
+          "COMB-UBC-POOL-RANK-TEST",
+          "COMB-UBC-SPLIT-BASIS",
+          "COMB-THETA-FORCED-COLUMNS"
+        ],
+        "conclusion": "COMB-UBC-ACTIVE-LISTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/CONSTANT_POOLS.md",
+          "sha256": "468f8ca64092947c19ac23acc3ea6944070bdbedd517fd767e71e8e0cc9b7795",
+          "locator": "Active sets when the dimension is one modulo four through Independent lines in the remaining residue classes"
+        },
+        "assessment": "Saturating a maximum word controls the signs of its groups modulo the active zero span. Rule out dependent maximum zeros and split off the full-rank active quotient where forced."
+      },
+      {
+        "id": "RULE-COMB-UBC-COMMON-WIDTH-BOUND",
+        "premises": [
+          "COMB-UBC-SPLIT-BASIS",
+          "COMB-UBC-MATCHINGS",
+          "COMB-THETA-MINIMUM-POOL",
+          "COMB-THETA-MINIMUM-FACTORS"
+        ],
+        "conclusion": "COMB-UBC-COMMON-WIDTH-BOUND",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/CONSTANT_POOLS.md",
+          "sha256": "468f8ca64092947c19ac23acc3ea6944070bdbedd517fd767e71e8e0cc9b7795",
+          "locator": "A uniform upper bound for common width"
+        },
+        "assessment": "Each active line permits seven disjoint ordered pairs of evaluations. Bound simultaneous missed intersections and deficient ranks of the vanishing helper subsets."
+      },
+      {
+        "id": "RULE-COMB-UBC-LAYER-LAW",
+        "premises": [
+          "ARITH-UBC-PAIRING-ROW",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "ARITH-UBC-GRAPH-KERNEL",
+          "COMB-UBC-MATCHINGS"
+        ],
+        "conclusion": "COMB-UBC-LAYER-LAW",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/HIGHER_BITS.md",
+          "sha256": "2eabb5b31e93735188cd5ae16648c1598f1a442f30b97c2d0d7db281613c7de9",
+          "locator": "The law and two kinds of selection, proof of the single-coordinate law"
+        },
+        "assessment": "A detected row removes one dimension. Equality of primary length and two-Selmer dimension is equivalent to nonsingularity of the first alternating form. Count such forms by successively splitting off planes."
+      },
+      {
+        "id": "RULE-COMB-UBC-LAYER-POOL",
+        "premises": [
+          "COMB-UBC-LAYER-LAW",
+          "ARITH-UBC-PAIRING-ROW",
+          "ARITH-UBC-KEEP-PAIRING",
+          "EXT-HECKE-CT-SUM-INTERSECTION",
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "COMB-UBC-MATCHINGS",
+          "COMB-THETA-MINIMUM-POOL",
+          "COMB-UBC-SECOND-BIT"
+        ],
+        "conclusion": "COMB-UBC-LAYER-POOL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/HIGHER_BITS.md",
+          "sha256": "2eabb5b31e93735188cd5ae16648c1598f1a442f30b97c2d0d7db281613c7de9",
+          "locator": "Keeping the common pairing while omitting basis primes, The pool and selector, Lower bound at the optimal density"
+        },
+        "assessment": "Choose globally liftable classes with zero later local restrictions by commutator translations. Deleting omitted basis primes preserves the common pairing. Pfaffian coefficients force a space of decomposable wedges and hence the strong blocking lower bound."
+      },
+      {
+        "id": "RULE-COMB-UBC-LAYER-PROBES",
+        "premises": [
+          "COMB-UBC-LAYER-LAW",
+          "COMB-UBC-LAYER-POOL",
+          "ARITH-UBC-PAIRING-ROW",
+          "ARITH-UBC-KEEP-PAIRING",
+          "COMB-UBC-MATCHINGS"
+        ],
+        "conclusion": "COMB-UBC-LAYER-PROBES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/HIGHER_BITS.md",
+          "sha256": "2eabb5b31e93735188cd5ae16648c1598f1a442f30b97c2d0d7db281613c7de9",
+          "locator": "Selecting with auxiliary coefficients through Exact selection with no additional fixed primes"
+        },
+        "assessment": "Read each surviving basis plane by a triple and correct its fixed offset in the simultaneous pairing law. Thin the row-zero stratum, where every output is zero, by a dyadic congruence."
+      },
+      {
+        "id": "RULE-COMB-UBC-MINOR-HEIGHT",
+        "premises": [
+          "EXT-COMB-UBC-PRIME-CLASSES",
+          "COMB-UBC-TWO-VERTICES",
+          "COMB-UBC-MINORS",
+          "COMB-UBC-MATCHINGS"
+        ],
+        "conclusion": "COMB-UBC-MINOR-HEIGHT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/MINOR_HEIGHTS.md",
+          "sha256": "369d547d4dd3c56da7a3c13cbc9df490e158183b682bc7154effc64b9442bfd4",
+          "locator": "A finite supply of columns through Choosing the fixed primes"
+        },
+        "assessment": "Average shifts of the cubic-field completion box to suppress cross terms in a sixth moment. At every step split all cells using one prime outside the union of exceptional sets."
+      },
+      {
+        "id": "RULE-COMB-UBC-FINITE-SAMPLING",
+        "premises": [
+          "COMB-UBC-MINOR-HEIGHT",
+          "COMB-THETA-UNIFORM-COUNTS",
+          "EXT-COMB-GRENIE-MOLTENI-CHEBOTAREV"
+        ],
+        "conclusion": "COMB-UBC-FINITE-SAMPLING",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/MINOR_HEIGHTS.md",
+          "sha256": "369d547d4dd3c56da7a3c13cbc9df490e158183b682bc7154effc64b9442bfd4",
+          "locator": "Uniform sampling up to a finite cutoff and A shorter bound under Dedekind GRH"
+        },
+        "assessment": "Require smaller bias at each split and bound the logarithm of the correction from sampling without replacement. For the conditional GRH bound use the individual parity fields."
+      },
+      {
+        "id": "RULE-COMB-UBC-HEIGHT-ORDER",
+        "premises": [
+          "COMB-UBC-MINOR-HEIGHT",
+          "COMB-UBC-NONLINEAR-COSTS",
+          "COMB-UBC-NONLINEAR"
+        ],
+        "conclusion": "COMB-UBC-HEIGHT-ORDER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/MINOR_HEIGHTS.md",
+          "sha256": "369d547d4dd3c56da7a3c13cbc9df490e158183b682bc7154effc64b9442bfd4",
+          "locator": "Sharp height orders and circuit depth"
+        },
+        "assessment": "Transpose the catalogue of affine rows to put the small side in the prime exponent. Count the distinct minors and distinct squarefree indices forced by the complete truth table."
       },
       {
         "id": "RULE-ARITH-HECKE-FOUR-COMPARISON",
@@ -978731,13 +979245,14 @@
           },
           "urls": [
             "https://doi.org/10.1215/ijm/1552442669",
-            "https://personal.math.ubc.ca/~gerg/papers/downloads/EBPAP.pdf"
+            "https://personal.math.ubc.ca/~gerg/papers/downloads/EBPAP.pdf",
+            "https://arxiv.org/pdf/1802.00085#page=5"
           ],
           "local_sources": [],
           "verification": "source_read",
           "resource_type": "paper",
           "title_status": "source_title",
-          "verification_basis": "Published Theorem 1.3 gives the fixed-modulus prime counting error for q at least three, and (1.15) gives the ordinary count error used at modulus two.",
+          "verification_basis": "Published Theorem 1.3 gives the fixed-modulus prime counting error for q at least three, and (1.15) gives the ordinary count error used at modulus two. Also read Theorem 1.2 and (1.10)–(1.11) for the θ estimate modulo 1724.",
           "uses": [
             {
               "path": "factorial/image-rigidity/MULTIVARIATE_SPREAD_OUT_PRIVATE_PRIME_DENSITY.md",
@@ -978762,6 +979277,14 @@
               ],
               "role": "mathematical_input",
               "locator": "Theorem 1.3 and (1.15), fixed-modulus prime counting estimates"
+            },
+            {
+              "path": "combinatorics/MINOR_HEIGHTS.md",
+              "locator": "Choosing the fixed primes, Theorem 1.2, equations (1.10)–(1.11)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-COMB-UBC-PRIME-CLASSES"
+              ]
             }
           ]
         },
@@ -1035765,6 +1036288,15 @@
                 "ARITH-HECKE-EVEN-SECOND",
                 "EXT-HECKE-EVEN-LOCAL-LIFTS"
               ]
+            },
+            {
+              "path": "combinatorics/HIGHER_BITS.md",
+              "locator": "Single-coordinate law and choice of lifts, Theorem 1.3, Example 1.4 and Definition 3.2",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-FOUR-SELMER-RADICAL",
+                "COMB-UBC-LAYER-POOL"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1039764,6 +1040296,15 @@
               "nodes": [
                 "ARITH-HECKE-EVEN-DEGREE"
               ]
+            },
+            {
+              "path": "combinatorics/HIGHER_BITS.md",
+              "locator": "Choice of lifts, Example 4.6 and equations (8.2)–(8.4)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-CT-SUM-INTERSECTION",
+                "EXT-HECKE-SHAPIRO-PAIRING"
+              ]
             }
           ]
         },
@@ -1040241,6 +1040782,14 @@
               "nodes": [
                 "EXT-COMB-GRENIE-MOLTENI-CHEBOTAREV",
                 "ARITH-HECKE-DYADIC-SUBSET-CHARACTERS"
+              ]
+            },
+            {
+              "path": "combinatorics/MINOR_HEIGHTS.md",
+              "locator": "A shorter bound under Dedekind GRH, Corollary 1.2 on the parity fields",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-COMB-GRENIE-MOLTENI-CHEBOTAREV"
               ]
             }
           ]
@@ -1070124,6 +1070673,32 @@
               "role": "context",
               "nodes": [
                 "COMB-ODD-TWO-LEVELS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-GHORPADE-PATIL-PILLAI",
+          "title": "Decomposable subspaces, linear sections of Grassmann varieties, and higher weights of Grassmann codes",
+          "citation": "Sudhir R. Ghorpade, Arunkumar R. Patil and Harish K. Pillai, Finite Fields and Their Applications 15 (2009), 54–68.",
+          "identifiers": {
+            "arxiv": "0710.5161"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/0710.5161#page=5"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read Lemma 5 and Theorem 6 for the two types of decomposable subspaces. The case used for the pool lower bound is proved in the note.",
+          "uses": [
+            {
+              "path": "combinatorics/HIGHER_BITS.md",
+              "locator": "Lower bound at the optimal density, Lemma 5 and Theorem 6",
+              "role": "context",
+              "nodes": [
+                "COMB-UBC-LAYER-POOL"
               ]
             }
           ]
@@ -1456628,7 +1457203,7 @@
         },
         {
           "path": "combinatorics/THETA_UNIVERSAL_POOLS.md",
-          "sha256": "e734db9e79c4676b7721fbb9f432e8ed88b8626998ac620482ed9b3cdd7e1064",
+          "sha256": "e897ba0c46de7e0746e25dbbb6c24df97fabcfebf284f4e330bc3bebe5dc8d17",
           "claims": [
             "COMB-THETA-SIMPLEX-TEST",
             "COMB-THETA-FORCED-COLUMNS",
@@ -1456641,7 +1457216,10 @@
             "COMB-UBC-SPLIT-BASIS",
             "COMB-UBC-POOL-RANK-TEST",
             "COMB-UBC-THREE-LINES",
-            "COMB-UBC-JOINT-COSTS"
+            "COMB-UBC-JOINT-COSTS",
+            "COMB-UBC-CONSTANT-NINE",
+            "COMB-UBC-ACTIVE-LISTS",
+            "COMB-UBC-COMMON-WIDTH-BOUND"
           ],
           "gaps": [
             "GAP-COMB-THETA-COMMON-WIDTH-POOL"
@@ -1464951,6 +1465529,191 @@
           ],
           "gaps": [],
           "explanation": "Check 11a1 and 17a1 and evaluate the ternary pair and four-prime Kurihara sums with a continued fraction replay.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/CONSTANT_POOLS.md",
+          "sha256": "468f8ca64092947c19ac23acc3ea6944070bdbedd517fd767e71e8e0cc9b7795",
+          "role": "proof",
+          "claims": [
+            "COMB-UBC-CONSTANT-NINE",
+            "COMB-UBC-ACTIVE-LISTS",
+            "COMB-UBC-COMMON-WIDTH-BOUND"
+          ],
+          "dependencies": [
+            "COMB-UBC-SPLIT-BASIS",
+            "COMB-UBC-JOINT-COSTS",
+            "COMB-UBC-MATCHINGS",
+            "COMB-THETA-MINIMUM-POOL",
+            "COMB-BINARY-ELEVEN-LOWER",
+            "COMB-BINARY-MARKED-WEIGHTS",
+            "COMB-UBC-POOL-RANK-TEST",
+            "COMB-THETA-FORCED-COLUMNS",
+            "COMB-THETA-MINIMUM-FACTORS"
+          ],
+          "gaps": [
+            "GAP-COMB-THETA-COMMON-WIDTH-POOL"
+          ],
+          "explanation": "Exact constant width at nine, higher certificates, active sets, helper rank obstructions and the random extension bound.",
+          "statements": [
+            {
+              "locator": "Theorem.** \\(N_{=}(9)=27\\). Further,",
+              "kind": "theorem",
+              "line": 11,
+              "title": "Theorem.** \\(N_{=}(9)=27\\). Further,",
+              "nodes": [
+                "COMB-UBC-CONSTANT-NINE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition.** For \\(b=1,\\ h\\ge9\\), any realizing pool at the",
+              "kind": "proposition",
+              "line": 107,
+              "title": "Proposition.** For \\(b=1,\\ h\\ge9\\), any realizing pool at the",
+              "nodes": [
+                "COMB-UBC-ACTIVE-LISTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary.** For each of these active lists a constant optimal count",
+              "kind": "corollary",
+              "line": 202,
+              "title": "Corollary.** For each of these active lists a constant optimal count",
+              "nodes": [
+                "COMB-UBC-ACTIVE-LISTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition.** At the optimal factor limit the active list contains",
+              "kind": "proposition",
+              "line": 236,
+              "title": "Proposition.** At the optimal factor limit the active list contains",
+              "nodes": [
+                "COMB-UBC-ACTIVE-LISTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem.** For \\(h\\ge8\\) one has",
+              "kind": "theorem",
+              "line": 329,
+              "title": "Theorem.** For \\(h\\ge8\\) one has",
+              "nodes": [
+                "COMB-UBC-COMMON-WIDTH-BOUND"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/HIGHER_BITS.md",
+          "sha256": "2eabb5b31e93735188cd5ae16648c1598f1a442f30b97c2d0d7db281613c7de9",
+          "role": "proof",
+          "claims": [
+            "COMB-UBC-LAYER-LAW",
+            "COMB-UBC-LAYER-POOL",
+            "COMB-UBC-LAYER-PROBES"
+          ],
+          "dependencies": [
+            "ARITH-UBC-PAIRING-ROW",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "ARITH-UBC-GRAPH-KERNEL",
+            "COMB-UBC-MATCHINGS",
+            "ARITH-UBC-KEEP-PAIRING",
+            "EXT-HECKE-CT-SUM-INTERSECTION",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "COMB-THETA-MINIMUM-POOL",
+            "COMB-UBC-SECOND-BIT"
+          ],
+          "gaps": [],
+          "explanation": "First pairing criterion and optimal selector, deletion and exterior tensor arguments for the sharp pool, and lower-layer probes.",
+          "statements": [
+            {
+              "locator": "Theorem (Layer laws and optimal pools).** Let \\(k\\ge2,\\ s=k-1,\\ r=2s\\). Define",
+              "kind": "theorem",
+              "line": 10,
+              "title": "Theorem (Layer laws and optimal pools).** Let \\(k\\ge2,\\ s=k-1,\\ r=2s\\). Define",
+              "nodes": [
+                "COMB-UBC-LAYER-LAW",
+                "COMB-UBC-LAYER-POOL",
+                "COMB-UBC-LAYER-PROBES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/MINOR_HEIGHTS.md",
+          "sha256": "369d547d4dd3c56da7a3c13cbc9df490e158183b682bc7154effc64b9442bfd4",
+          "role": "proof",
+          "claims": [
+            "COMB-UBC-MINOR-HEIGHT",
+            "COMB-UBC-FINITE-SAMPLING",
+            "COMB-UBC-HEIGHT-ORDER"
+          ],
+          "dependencies": [
+            "EXT-COMB-UBC-PRIME-CLASSES",
+            "COMB-UBC-TWO-VERTICES",
+            "COMB-UBC-MINORS",
+            "COMB-UBC-MATCHINGS",
+            "COMB-THETA-UNIFORM-COUNTS",
+            "EXT-COMB-GRENIE-MOLTENI-CHEBOTAREV",
+            "COMB-UBC-NONLINEAR-COSTS",
+            "COMB-UBC-NONLINEAR"
+          ],
+          "gaps": [],
+          "explanation": "Sixth moment, cell splitting, finite sampling and sharp height orders.",
+          "statements": [
+            {
+              "locator": "Theorem.** For integers \\(m,r\\ge1\\) put",
+              "kind": "theorem",
+              "line": 17,
+              "title": "Theorem.** For integers \\(m,r\\ge1\\) put",
+              "nodes": [
+                "COMB-UBC-MINOR-HEIGHT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Finite sampling).** For an integer \\(B\\ge1\\) set",
+              "kind": "proposition",
+              "line": 147,
+              "title": "Proposition (Finite sampling).** For an integer \\(B\\ge1\\) set",
+              "nodes": [
+                "COMB-UBC-FINITE-SAMPLING"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Worst-case bit lengths).** Let \\(N=2^k\\), with \\(k\\) tending to infinity. In the model of",
+              "kind": "theorem",
+              "line": 215,
+              "title": "Theorem (Worst-case bit lengths).** Let \\(N=2^k\\), with \\(k\\) tending to infinity. In the model of",
+              "nodes": [
+                "COMB-UBC-HEIGHT-ORDER"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_constant_pools.py",
+          "sha256": "ec9c2fc170f042891990a9791d9a05fe75d01cd33e65b486997d95986e18873c",
+          "role": "evidence",
+          "claims": [
+            "COMB-UBC-CONSTANT-NINE"
+          ],
+          "dependencies": [
+            "COMB-UBC-SPLIT-BASIS",
+            "COMB-UBC-JOINT-COSTS",
+            "COMB-UBC-MATCHINGS"
+          ],
+          "gaps": [],
+          "explanation": "Rank and support replay on the complete lists at 9, 11 and 12 and lattice pair checks at 9.",
           "statements": []
         }
       ]

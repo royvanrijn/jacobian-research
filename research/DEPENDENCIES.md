@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 25198 claim/source nodes, 19818 implication rules and 157 documented equivalence components. conditional: 312; falsified: 55; open: 1049; proved: 23782.
+The graph contains 25208 claim/source nodes, 19827 implication rules and 157 documented equivalence components. conditional: 312; falsified: 55; open: 1049; proved: 23792.
 
 The complete endpoint inventory contains 1263 records. Curated topic obligation lists omit 161 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -15333,7 +15333,13 @@ On consecutive primes of a fixed eligible class, at least 1+t(k−1) blocks recu
 
 At each length one span and finitely many signed prime sums suffice for consecutive lists. Their cancellation and the sharp small-span estimate are separate open routes. Even cancellation with any fixed cap on active characters is insufficient for arbitrary labels.
 
-In the one-moving-prime matching model the optimal pool size is m(h,2) for h>=3 and the optimal number of prime factors per index is 2 ceil(3h/4) for h>=2. Both hold together in dimensions four through eight. At nine and ten the optimal limit costs one extra prime, or the smallest pool costs two extra factors. A constant count requires 16 primes at six and 27 or 28 at nine.
+In the one-moving-prime matching model the optimal pool size is m(h,2) for h>=3 and the optimal number of prime factors per index is 2 ceil(3h/4) for h>=2. Both hold together in dimensions four through eight. At nine and ten the optimal limit costs one extra prime, or the smallest pool costs two extra factors. A constant count requires 16 primes at six and 27 at nine.
+
+At the optimal common width of 18, the fixed pool size lies in 33–36 at eleven and 35–41 at twelve. In general width 2 ceil(3h/4) is possible on at most 4.883h+O(1) fixed primes.
+
+When the first two bits vanish identically, a nonzero third bit is one with frequency 217/512. Rows and congruences cannot give a fair bit. With a common pairing or calibrated lower-bit probes the sharp selected density is 217/256, with m(h,2)+4 fixed primes for h≥3.
+
+At optimal worst-case minor order on N=2^k words of arbitrary length the largest prime needs Θ(√(Nk)) bits and the largest index Θ(N). A finite cutoff also gives multiplicative control under every affine restriction without GRH.
 
 For k≥64 one additional column gives m(k,2) ≤ 1 + ceil((2k−log₂ k+1)/log₂(4/3)). The same bound holds for universal pools chosen separately in each dimension. For r≥256 the two-wise Davenport constant of C₂^r exceeds (2r+log₂ r−4)/log₂ 3. No change to the limiting rate or the dimension-eleven question.
 
@@ -15466,6 +15472,15 @@ The rank-four weights give a strict comparison at every positively charged verte
 | [ARITH-UBC-PAIRING-ROW](../unpublished/universal-binary-codes/main.tex) | proved | partial | none in declared routes |
 | [ARITH-UBC-KEEP-PAIRING](../unpublished/universal-binary-codes/main.tex) | proved | partial | none in declared routes |
 | [COMB-UBC-SECOND-BIT](../unpublished/universal-binary-codes/main.tex) | proved | partial | none in declared routes |
+| [COMB-UBC-CONSTANT-NINE](combinatorics/CONSTANT_POOLS.md) | proved | partial | none in declared routes |
+| [COMB-UBC-ACTIVE-LISTS](combinatorics/CONSTANT_POOLS.md) | proved | partial | none in declared routes |
+| [COMB-UBC-COMMON-WIDTH-BOUND](combinatorics/CONSTANT_POOLS.md) | proved | partial | none in declared routes |
+| [COMB-UBC-LAYER-LAW](combinatorics/HIGHER_BITS.md) | proved | partial | none in declared routes |
+| [COMB-UBC-LAYER-POOL](combinatorics/HIGHER_BITS.md) | proved | partial | none in declared routes |
+| [COMB-UBC-LAYER-PROBES](combinatorics/HIGHER_BITS.md) | proved | partial | none in declared routes |
+| [COMB-UBC-MINOR-HEIGHT](combinatorics/MINOR_HEIGHTS.md) | proved | partial | none in declared routes |
+| [COMB-UBC-FINITE-SAMPLING](combinatorics/MINOR_HEIGHTS.md) | proved | partial | none in declared routes |
+| [COMB-UBC-HEIGHT-ORDER](combinatorics/MINOR_HEIGHTS.md) | proved | partial | none in declared routes |
 | [COMB-PFAFFIAN-LOCALITY](combinatorics/THETA_PFAFFIAN_CODES.md) | proved | partial | none in declared routes |
 | [COMB-PFAFFIAN-EQUAL-READINGS](combinatorics/THETA_PFAFFIAN_CODES.md) | proved | partial | none in declared routes |
 | [COMB-PFAFFIAN-QUARTETS](combinatorics/THETA_PFAFFIAN_CODES.md) | proved | partial | none in declared routes |
@@ -15665,7 +15680,7 @@ The rank-four weights give a strict comparison at every positively charged verte
 | GAP-COMB-PARITY-FIVE | mathematical | open | partial | Give a catalogue-free proof or counterexample. In a simple sphere triangulation of minimum degree five without separating 3- or 4-cycles or a 5-cycle with at least two vertices on each open side, take any degree-five deletion colouring with four rim colours. Choose one of the two partitions in which the singleton pair is nonadjacent and give the centre its bit. The resulting dual matching succeeds or can be made successful by one alternating cycle through one of its two equal-bit spokes. | GAP-COMB-PARITY-FIVE (open) |
 | GAP-COMB-PARITY-SHARED | mathematical | falsified | complete | Under the hypotheses of GAP-COMB-PARITY-FIVE, whenever both immediate tests fail, one admissible starting bit admits a single-cycle repair through a mark whose target cut shares a companion with that starting bit on the induced exterior after deleting the centre and its five neighbours. | none in declared routes |
 | GAP-COMB-PARITY-THREE | mathematical | falsified | complete | Under the hypotheses of GAP-COMB-PARITY-FIVE, whenever both immediate tests fail, some ordinary repair of either admissible start has a target cut sharing a companion on the exterior with some initial projection, allowing the sum projection and a choice independent of the start. | none in declared routes |
-| GAP-COMB-THETA-COMMON-WIDTH-POOL | mathematical | open | partial | Can 27 fixed primes give exactly 14 factors in every reading at h=9, or are 28 necessary? For h≥11 determine when both minima can hold together and the least pool size at a constant optimal count. | GAP-COMB-THETA-COMMON-WIDTH-POOL (open) |
+| GAP-COMB-THETA-COMMON-WIDTH-POOL | mathematical | open | partial | For h≥11 when do the minimum pool and minimum width hold together, and what is the least pool size at a constant optimal count? | GAP-COMB-THETA-COMMON-WIDTH-POOL (open) |
 | GAP-COMB-THETA-SHARP-TUPLES | mathematical | open | partial | For every fixed t>=2 and every prescribed list with the fixed theta multipliers, does the number of ordered tuples of diameter at most lambda times the mean gap satisfy the liminf lower bound (3) of THETA_CONSECUTIVE with a positive constant independent of lambda along arbitrarily small fixed lambda? | GAP-COMB-THETA-SHARP-TUPLES (open) |
 | GAP-COMB-THETA-SIGNED-TESTS | mathematical | open | partial | For each fixed t>=2 with the same code, multipliers and residue, can one choose a fixed J as in the one-span theorem so that its simultaneous inequalities (2) hold at arbitrarily large X? | GAP-COMB-THETA-SIGNED-TESTS (open) |
 | GAP-COMB-TRIFFERENT-ADDITIVE | mathematical | open | partial | Does some additive C≤(𝔽₃²)^n have F(C)<(25/81)^n for independent uniform draws with replacement? | GAP-COMB-TRIFFERENT-ADDITIVE (open) |
@@ -16203,7 +16218,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 86 routes (405 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 86 routes (415 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

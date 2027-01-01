@@ -312,8 +312,15 @@ count from a requirement of equality, also for zero.
 | 6 | 15 | 10 | 15 | 16 |
 | 7 | 20 | 12 | 20 | 20 |
 | 8 | 24 | 12 | 24 | 24 |
-| 9 | 26 | 14 | 27 | 27–28 |
+| 9 | 26 | 14 | 27 | 27 |
 | 10 | 29 | 16 | 30 | 30 |
+
+The [constant-width construction](CONSTANT_POOLS.md) settles the
+last entry at nine, including the zero reading. It also gives
+common width 18 with 36 fixed primes in dimension eleven and 41 in
+dimension twelve. These are upper bounds. The same note gives the
+active configurations in dimensions one modulo four and a common
+width bound with leading pool constant below 4.883.
 
 At minimum pool size the least possible maxima in dimensions nine
 and ten are 16 and 18. A maximum word at the optimal limit would
@@ -408,7 +415,6 @@ These are finite internal checks. The matching theorem supplies the
 passage to coefficients and natural densities in general. The reduction
 to strong blocking sets and the factor bound are finite linear algebra.
 No priority, independent replay, formal verification or external review
-is claimed. In dimension nine can 27 primes give exactly 14 factors
-in every reading, or are 28 necessary? For dimensions at least eleven
+is claimed. For dimensions at least eleven
 which shortest blocking sets attain the factor limit, and what pool
 size is required for a constant count?

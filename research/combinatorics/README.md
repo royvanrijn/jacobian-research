@@ -79,6 +79,15 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | First pairing restrictions for any transposition row | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
 | Fixed auxiliary primes preserving an actual pairing | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
 | Uniform binary codes from the next coefficient bit | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
+| Exactly fourteen factors on a smallest eligible pool of 27 primes | Internal result | proved | [Source](CONSTANT_POOLS.md) |
+| Active configurations and a test for common width on helper relations | Internal result | proved | [Source](CONSTANT_POOLS.md) |
+| A common optimal factor count with fewer than 4.883h plus boundedly many primes | Internal result | proved | [Source](CONSTANT_POOLS.md) |
+| The first pairing controls all layers with earlier bits identically zero | Internal result | proved | [Source](HIGHER_BITS.md) |
+| Optimal density and smallest universal pool from a common first pairing | Internal result | proved | [Source](HIGHER_BITS.md) |
+| Optimal higher-layer selection using first and second coefficient bits | Internal result | proved | [Source](HIGHER_BITS.md) |
+| Explicit prime bounds for every binary matrix on a common pool | Internal result | proved | [Source](MINOR_HEIGHTS.md) |
+| Relative accuracy under arbitrary affine conditioning at a finite cutoff | Internal result | proved | [Source](MINOR_HEIGHTS.md) |
+| Sharp prime and coefficient bit lengths at optimal minor order | Internal result | proved | [Source](MINOR_HEIGHTS.md) |
 | A locality obstruction for four-vertex Pfaffian checks | Internal result | proved | [Source](THETA_PFAFFIAN_CODES.md) |
 | Two-term Pfaffian identities for equal readings | Internal result | proved | [Source](THETA_PFAFFIAN_CODES.md) |
 | Simultaneous four-term checks on distinct coefficient readings | Internal result | proved | [Source](THETA_PFAFFIAN_CODES.md) |
@@ -281,7 +290,10 @@ Scope limits:
 - At 431 every neighbourhood on h bounded vertices occurs in a common interval. A chosen pool of at most 6h primes gives every word of every code of dimension at most h a moving prime of h+O(log h) bits. Relative errors are O(1/h) from 2^(h+40)h^7 onwards. The estimates use the imported Dedekind ERH theorem and concern a single varying prime.
 - On consecutive primes of a fixed eligible class, at least 1+t(k−1) blocks recur for a fixed k-word reading. Realizing every list is open for fixed multipliers at arbitrary lengths. A pool chosen for a finite horizon achieves the optimal window at full dimension.
 - At each length one span and finitely many signed prime sums suffice for consecutive lists. Their cancellation and the sharp small-span estimate are separate open routes. Even cancellation with any fixed cap on active characters is insufficient for arbitrary labels.
-- In the one-moving-prime matching model the optimal pool size is m(h,2) for h>=3 and the optimal number of prime factors per index is 2 ceil(3h/4) for h>=2. Both hold together in dimensions four through eight. At nine and ten the optimal limit costs one extra prime, or the smallest pool costs two extra factors. A constant count requires 16 primes at six and 27 or 28 at nine.
+- In the one-moving-prime matching model the optimal pool size is m(h,2) for h>=3 and the optimal number of prime factors per index is 2 ceil(3h/4) for h>=2. Both hold together in dimensions four through eight. At nine and ten the optimal limit costs one extra prime, or the smallest pool costs two extra factors. A constant count requires 16 primes at six and 27 at nine.
+- At the optimal common width of 18, the fixed pool size lies in 33–36 at eleven and 35–41 at twelve. In general width 2 ceil(3h/4) is possible on at most 4.883h+O(1) fixed primes.
+- When the first two bits vanish identically, a nonzero third bit is one with frequency 217/512. Rows and congruences cannot give a fair bit. With a common pairing or calibrated lower-bit probes the sharp selected density is 217/256, with m(h,2)+4 fixed primes for h≥3.
+- At optimal worst-case minor order on N=2^k words of arbitrary length the largest prime needs Θ(√(Nk)) bits and the largest index Θ(N). A finite cutoff also gives multiplicative control under every affine restriction without GRH.
 - For k≥64 one additional column gives m(k,2) ≤ 1 + ceil((2k−log₂ k+1)/log₂(4/3)). The same bound holds for universal pools chosen separately in each dimension. For r≥256 the two-wise Davenport constant of C₂^r exceeds (2r+log₂ r−4)/log₂ 3. No change to the limiting rate or the dimension-eleven question.
 - Dimension ten needs 29 fixed primes. They can all be retained indefinitely in a family of asymptotic lower rate log2(4/3)/2. This rate concerns length and gives no bound on prime sizes or search time.
 - Several moving primes give all minors of a uniform binary matrix. A common cutoff allows prescribed edges among the moving vertices for fixed sizes and progressions. A zero moving block gives twice each square corank as a two-Selmer dimension.
@@ -321,7 +333,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Can O(m+1) distinct primes in disjoint blocks realise all the prescribed elementary groups simultaneously at rank zero on the full cube for every length-m code?](CODE_L_VALUES.md) — GAP-COMB-CODE-LINEAR-CUBE
 - **verification / open:** [Independently check the reference curve and local lifts in (3)–(6), the disappearance of quadratic terms on new left coordinates and the noncircular construction (7).](CODE_L_VALUES.md) — VERIFY-COMB-CODE-LOCAL-PAIRINGS
 - **mathematical / open:** [With the same fixed theta multipliers for a nontrivial code and one fixed eligible residue modulo 1724, does every ordered list of arbitrary finite length occur on consecutive primes of that class?](THETA_CONSECUTIVE.md) — GAP-COMB-THETA-CONSECUTIVE
-- **mathematical / open:** [Can 27 fixed primes give exactly 14 factors in every reading at h=9, or are 28 necessary? For h≥11 determine when both minima can hold together and the least pool size at a constant optimal count.](THETA_UNIVERSAL_POOLS.md) — GAP-COMB-THETA-COMMON-WIDTH-POOL
+- **mathematical / open:** [For h≥11 when do the minimum pool and minimum width hold together, and what is the least pool size at a constant optimal count?](THETA_UNIVERSAL_POOLS.md) — GAP-COMB-THETA-COMMON-WIDTH-POOL
 - **mathematical / open:** [Is there a minimal binary linear code of dimension 11 and length 33 or 34?](BINARY_ELEVEN.md) — GAP-COMB-BINARY-ELEVEN
 - **mathematical / open:** [Does some additive C≤(𝔽₃²)^n have F(C)<(25/81)^n for independent uniform draws with replacement?](LINEAR_TRIFFERENT.md) — GAP-COMB-TRIFFERENT-ADDITIVE
 - **mathematical / open:** [Does limsup log₃ T_L(N)/N exceed log₃(9/5)/4 for ternary linear trifferent codes?](LINEAR_TRIFFERENT.md) — GAP-COMB-TRIFFERENT-RATE

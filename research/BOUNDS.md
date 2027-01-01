@@ -1623,6 +1623,16 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | COMB-CODE-PAIRS | proved | Distinct primes in the union of pair twist supports | Labelled binary linear codes of length m ≥ 0 in the marked graph construction at 431 | upper: m+2 |  |
 | COMB-CODE-PAIRS-VALUES | proved | Worst-case adaptive readings at dimension b | Deterministic decoders of all length-m labelled binary linear codes from marked pair valuations with first independent columns and unknown b, 0 ≤ b ≤ m | exact: m+b(m−b) |  |
 | COMB-CODE-PAIRS-VALUES | proved | Nonadaptive readings required | Fixed lists decoding all length-m labelled binary linear codes from marked pair valuations with first independent columns and unknown dimension | exact: m(m+1)/2 |  |
+| COMB-UBC-CONSTANT-NINE | proved | Minimum constant-width pool | Dimension 9 with exactly 14 factors in every index | exact: 27 |  |
+| COMB-UBC-CONSTANT-NINE | proved | Minimum constant-width pool | Dimension 11 with exactly 18 factors in every index | upper: 36 |  |
+| COMB-UBC-CONSTANT-NINE | proved | Minimum constant-width pool | Dimension 12 with exactly 18 factors in every index | upper: 41 |  |
+| COMB-UBC-COMMON-WIDTH-BOUND | proved | Pool size at common optimal width | h≥8, p=2 floor(h/4), b=h−2p | upper: h+p+1+ceil(log_(4/3)(7^p 3^b)) |  |
+| COMB-UBC-LAYER-LAW | proved | Frequency of one | Nonzero third bit with the first two bits identically zero | exact: 217/512 |  |
+| COMB-UBC-LAYER-POOL | proved | Maximum relative density | Third layer, positive dimension with common pairing selection | exact: 217/256 |  |
+| COMB-UBC-LAYER-POOL | proved | Least universal fixed pool | h≥3, k≥2 at the optimal density with common pairing access | exact: 2k−2+m(h,2) |  |
+| COMB-UBC-MINOR-HEIGHT | proved | Sufficient maximum prime | m,r≥1 and u=m+ceil(log₂(r+1)), r representatives per column | upper: max(2^(8m+520)u^22, 2^(m+15)ru) |  |
+| COMB-UBC-HEIGHT-ORDER | proved | Worst-case maximum prime bit length | N=2^k, unrestricted lengths at optimal order | upper: O(√(Nk)) |  |
+| COMB-UBC-HEIGHT-ORDER | proved | Worst-case maximum index bit length | N=2^k, unrestricted lengths at optimal order | upper: O(N) |  |
 | COMB-BINARY-ELEVEN-LOWER | proved | Shortest length m(11,2) | Binary linear minimal codes of dimension 11, without a divisibility assumption | lower: 33 |  |
 | COMB-BINARY-ELEVEN-ODD | proved | Shortest length m(11,2) | Binary linear minimal codes of dimension 11, without a divisibility assumption | upper: 35 |  |
 | COMB-BINARY-ONE-COLUMN | proved | Shortest length m(k,2) | Binary minimal linear codes of integer dimension k≥64 | upper: 1 + ceil((2k−log₂ k+1)/log₂(4/3)) |  |

@@ -134312,7 +134312,13 @@ On consecutive primes of a fixed eligible class, at least 1+t(k−1) blocks recu
 
 At each length one span and finitely many signed prime sums suffice for consecutive lists. Their cancellation and the sharp small-span estimate are separate open routes. Even cancellation with any fixed cap on active characters is insufficient for arbitrary labels.
 
-In the one-moving-prime matching model the optimal pool size is m(h,2) for h>=3 and the optimal number of prime factors per index is 2 ceil(3h/4) for h>=2. Both hold together in dimensions four through eight. At nine and ten the optimal limit costs one extra prime, or the smallest pool costs two extra factors. A constant count requires 16 primes at six and 27 or 28 at nine.
+In the one-moving-prime matching model the optimal pool size is m(h,2) for h>=3 and the optimal number of prime factors per index is 2 ceil(3h/4) for h>=2. Both hold together in dimensions four through eight. At nine and ten the optimal limit costs one extra prime, or the smallest pool costs two extra factors. A constant count requires 16 primes at six and 27 at nine.
+
+At the optimal common width of 18, the fixed pool size lies in 33–36 at eleven and 35–41 at twelve. In general width 2 ceil(3h/4) is possible on at most 4.883h+O(1) fixed primes.
+
+When the first two bits vanish identically, a nonzero third bit is one with frequency 217/512. Rows and congruences cannot give a fair bit. With a common pairing or calibrated lower-bit probes the sharp selected density is 217/256, with m(h,2)+4 fixed primes for h≥3.
+
+At optimal worst-case minor order on N=2^k words of arbitrary length the largest prime needs Θ(√(Nk)) bits and the largest index Θ(N). A finite cutoff also gives multiplicative control under every affine restriction without GRH.
 
 For k≥64 one additional column gives m(k,2) ≤ 1 + ceil((2k−log₂ k+1)/log₂(4/3)). The same bound holds for universal pools chosen separately in each dimension. For r≥256 the two-wise Davenport constant of C₂^r exceeds (2r+log₂ r−4)/log₂ 3. No change to the limiting rate or the dimension-eleven question.
 
@@ -135326,7 +135332,7 @@ The rank-four weights give a strict comparison at every positively charged verte
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Chubenko and Kurz Section 4 supplies the minima in dimensions five through nine and uniqueness at six. Their classification was not replayed. Internal checks include all 32768 active sets at six, the maximum-word cases at ten including two weight-three differences, the three-line exclusion, 1642 pair coefficients and 4128 readings. The exact constant count at nine and numerical minima above ten remain open here.
+**Verification limits:** Chubenko and Kurz Section 4 supplies the minima in dimensions five through nine and uniqueness at six. Their classification was not replayed. Internal checks include all 32768 active sets at six, the maximum-word cases at ten including two weight-three differences, the three-line exclusion, 1642 pair coefficients and 4128 readings. The manuscript leaves a two-value interval at nine. COMB-UBC-CONSTANT-NINE settles this entry.
 
 ### ARITH-UBC-PAIRING-ROW
 
@@ -135369,6 +135375,132 @@ The rank-four weights give a strict comparison at every positively charged verte
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal proof and finite binary replay on 100472 row and form pairs and 455 triples of three-spaces. No claim of optimal new pool size or factor count.
+
+### COMB-UBC-CONSTANT-NINE
+
+[Exactly fourteen factors on a smallest eligible pool of 27 primes](combinatorics/CONSTANT_POOLS.md)
+
+**Exact scope:** In the one-moving-prime model N_=(9)=27, including the zero reading. At width 18 the least constant-count pool lies in 33–36 at eleven and 35–41 at twelve.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal binary and SageMath 10.9 runs checked all 512, 2048 and 4096 readings. At nine the 27 primes were checked by 260 pair counts. The larger cases are abstract graphs. Full indices use the matching theorem.
+
+### COMB-UBC-ACTIVE-LISTS
+
+[Active configurations and a test for common width on helper relations](combinatorics/CONSTANT_POOLS.md)
+
+**Exact scope:** Put p=2 floor(h/4). At the optimal limit in dimension 4d+1≥9 the active list consists of p independent lines and a singleton or p−1 lines and a full or once-punctured Fano plane in independent spans. At 4d≥8 the standard lines reduce constant width to a form on helper relations. At 4d+2 and 4d+3 there are at least p−4 and p−6 independent lines respectively.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The helper form criterion applies to the listed full-rank cases. The full Fano plane still requires the extended rank criterion. Small dimensions can have vacuous line bounds.
+
+### COMB-UBC-COMMON-WIDTH-BOUND
+
+[A common optimal factor count with fewer than 4.883h plus boundedly many primes](combinatorics/CONSTANT_POOLS.md)
+
+**Exact scope:** For h≥8, p=2 floor(h/4), b=h−2p, the constant-width minimum is at most h+p+1+ceil(log base 4/3 of (7^p 3^b)).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The existence proof allows repeated helper columns at distinct vertices.
+
+### COMB-UBC-LAYER-LAW
+
+[The first pairing controls all layers with earlier bits identically zero](combinatorics/HIGHER_BITS.md)
+
+**Exact scope:** For layer k≥2 the old kernel must have dimension at least 2k−1. A nonzero reading has dimension exactly 2k−1 there, and frequency product over j=1,…,k of (1−2^(1−2j)). For k≥3 no positive-density selection by adjacency rows and fixed congruences gives a fair bit.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Earlier bits must vanish for every moving prime before selection. No secondary pairing distribution is asserted for accidental lower-bit zeros.
+
+### COMB-UBC-LAYER-POOL
+
+[Optimal density and smallest universal pool from a common first pairing](combinatorics/HIGHER_BITS.md)
+
+**Exact scope:** For k≥2 write r=2k−2. With global earlier-bit divisibility and access to the first pairing on a common subspace, the sharp density is the product over j=2,…,k of (1−2^(1−2j)). At this density the least universal fixed pool through dimension h is r+m(h,2) for h≥3 and r+3,r+4 for h=1,2. The pool sizes also apply at the sharp row-only density 3/4 for k=2, h≥2.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument using the manuscript pairing and valuation results. The pool includes a zero reading. A smaller density without global code membership need not force the same wedge relations.
+
+### COMB-UBC-LAYER-PROBES
+
+[Optimal higher-layer selection using first and second coefficient bits](combinatorics/HIGHER_BITS.md)
+
+**Exact scope:** For k≥3 the optimal pooled law over the full moving-prime family is attained by first and second bit probes, fixed congruences and a finite table of offsets with no extra fixed primes. A separate version uses 2k−2 additional primes and lower layers without offsets.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The table is existential and independent of the requested outputs. Congruence thinning need not give the same conditional law within progressions fixing the thinning residue.
+
+### COMB-UBC-MINOR-HEIGHT
+
+[Explicit prime bounds for every binary matrix on a common pool](combinatorics/MINOR_HEIGHTS.md)
+
+**Exact scope:** For m,r≥1 and u=m+ceil(log₂(r+1)), an m-pool with prescribed graph gives r moving representatives of every m-bit column with every prime at most max(2^(8m+520)u^22,2^(m+15)ru). An empty fixed graph gives simultaneous minors. No GRH or prescription of moving edges is needed.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The algebraic input is the character construction inside the two-vertex proof. The separate shorter cutoff in the note explicitly assumes Dedekind GRH.
+
+### COMB-UBC-FINITE-SAMPLING
+
+[Relative accuracy under arbitrary affine conditioning at a finite cutoff](combinatorics/MINOR_HEIGHTS.md)
+
+**Exact scope:** For integer B≥1 and v=m+ceil(log₂(rB+1)), choose the fixed prime graph up to 2^(8m+520)v^22(rB)^12. Uniform ordered distinct moving primes up to that cutoff give each matrix probability within multiplicative exp(±1/B) of uniform and exp(±2/B) under every nonempty affine restriction. Under Dedekind GRH a separate interval bound supplies witnesses on any prescribed bounded pool.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Finite sampling error applies to a pool chosen for the specified cutoff. Only the alternative interval estimate uses GRH.
+
+### COMB-UBC-HEIGHT-ORDER
+
+[Sharp prime and coefficient bit lengths at optimal minor order](combinatorics/MINOR_HEIGHTS.md)
+
+**Exact scope:** With N=2^k words of unrestricted finite length and largest minor order at most C√(N/k) for sufficiently large C, the worst-case minimum bit lengths are Θ(√(Nk)) per prime and Θ(N) per coefficient index. One formula with d binary AND gates uses O(d+1+log(k+1)) bits per prime, hence O(2^D+log(k+1)) for fan-in-two Boolean circuits of depth D over AND, XOR and NOT.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The matching lower bounds require arbitrary word lengths. Unfolding can duplicate gates. No efficient search or computational pseudorandomness claim.
 
 ### COMB-PFAFFIAN-LOCALITY
 
@@ -138023,7 +138155,7 @@ The rank-four weights give a strict comparison at every positively charged verte
 - **GAP-COMB-CODE-LINEAR-CUBE** (mathematical; open): Can O(m+1) distinct primes in disjoint blocks realise all the prescribed elementary groups simultaneously at rank zero on the full cube for every length-m code?
 - **VERIFY-COMB-CODE-LOCAL-PAIRINGS** (verification; open): Independently check the reference curve and local lifts in (3)–(6), the disappearance of quadratic terms on new left coordinates and the noncircular construction (7).
 - **GAP-COMB-THETA-CONSECUTIVE** (mathematical; open): With the same fixed theta multipliers for a nontrivial code and one fixed eligible residue modulo 1724, does every ordered list of arbitrary finite length occur on consecutive primes of that class?
-- **GAP-COMB-THETA-COMMON-WIDTH-POOL** (mathematical; open): Can 27 fixed primes give exactly 14 factors in every reading at h=9, or are 28 necessary? For h≥11 determine when both minima can hold together and the least pool size at a constant optimal count.
+- **GAP-COMB-THETA-COMMON-WIDTH-POOL** (mathematical; open): For h≥11 when do the minimum pool and minimum width hold together, and what is the least pool size at a constant optimal count?
 - **GAP-COMB-BINARY-ELEVEN** (mathematical; open): Is there a minimal binary linear code of dimension 11 and length 33 or 34?
 - **GAP-COMB-TRIFFERENT-ADDITIVE** (mathematical; open): Does some additive C≤(𝔽₃²)^n have F(C)<(25/81)^n for independent uniform draws with replacement?
 - **GAP-COMB-TRIFFERENT-RATE** (mathematical; open): Does limsup log₃ T_L(N)/N exceed log₃(9/5)/4 for ternary linear trifferent codes?
@@ -138039,7 +138171,7 @@ Tracked obligations from the catalogue:
 - **GAP-COMB-CODE-LINEAR-CUBE — mathematical; open.** [Can O(m+1) distinct primes in disjoint blocks realise all the prescribed elementary groups simultaneously at rank zero on the full cube for every length-m code?](combinatorics/CODE_L_VALUES.md)
 - **VERIFY-COMB-CODE-LOCAL-PAIRINGS — verification; open.** [Independently check the reference curve and local lifts in (3)–(6), the disappearance of quadratic terms on new left coordinates and the noncircular construction (7).](combinatorics/CODE_L_VALUES.md)
 - **GAP-COMB-THETA-CONSECUTIVE — mathematical; open.** [With the same fixed theta multipliers for a nontrivial code and one fixed eligible residue modulo 1724, does every ordered list of arbitrary finite length occur on consecutive primes of that class?](combinatorics/THETA_CONSECUTIVE.md)
-- **GAP-COMB-THETA-COMMON-WIDTH-POOL — mathematical; open.** [Can 27 fixed primes give exactly 14 factors in every reading at h=9, or are 28 necessary? For h≥11 determine when both minima can hold together and the least pool size at a constant optimal count.](combinatorics/THETA_UNIVERSAL_POOLS.md)
+- **GAP-COMB-THETA-COMMON-WIDTH-POOL — mathematical; open.** [For h≥11 when do the minimum pool and minimum width hold together, and what is the least pool size at a constant optimal count?](combinatorics/THETA_UNIVERSAL_POOLS.md)
 - **GAP-COMB-BINARY-ELEVEN — mathematical; open.** [Is there a minimal binary linear code of dimension 11 and length 33 or 34?](combinatorics/BINARY_ELEVEN.md)
 - **GAP-COMB-TRIFFERENT-ADDITIVE — mathematical; open.** [Does some additive C≤(𝔽₃²)^n have F(C)<(25/81)^n for independent uniform draws with replacement?](combinatorics/LINEAR_TRIFFERENT.md)
 - **GAP-COMB-TRIFFERENT-RATE — mathematical; open.** [Does limsup log₃ T_L(N)/N exceed log₃(9/5)/4 for ternary linear trifferent codes?](combinatorics/LINEAR_TRIFFERENT.md)
