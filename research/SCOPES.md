@@ -134290,7 +134290,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
-**Computed obligation progress:** 3 falsified; 12 open.
+**Computed obligation progress:** 3 falsified; 13 open.
 
 Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.
 
@@ -134341,6 +134341,10 @@ Each of the three length-22 examples has covering radius eight, ruling out a dis
 At length 23 and distance ten, an even 128-word code with trivial translation kernel encoded by seven bits and quadratic coordinates of polar rank at most two needs at least ten nonlinear coordinates. Five doubled planes are also excluded. The unrestricted target remains open.
 
 A table of ten primes turns binary minors of order at most two into rank-zero twists with four prime factors, preserving Hamming distances in the isomorphism types of the two-primary Tate–Shafarevich groups. Twists can recur in this table.
+
+For each odd prime ℓ, a fixed weight-two form reads linear codes using two Kurihara modular-symbol sums per coordinate and a shared denominator. Several moving primes give all finite maps under affine restrictions. This uses Kurihara and Sakamoto’s rank-zero system. A single squarefree coefficient reading in half-integral weight remains open.
+
+For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.
 
 Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.
 
@@ -136121,6 +136125,90 @@ The rank-four weights give a strict comparison at every positively charged verte
 **Current blockers:** none in declared routes.
 
 **Verification limits:** The exact search counts 4,840,382,925 slope sets allowing up to four replacements. It tests direction weights, saturation and parity equations, then additivity of two maps on the seven-bit space.
+
+### COMB-ODD-TWIST-GRAPH
+
+[Alternating graphs and norm-kernel Selmer groups for cyclic twists](combinatorics/ODD_PRIME_CODES.md)
+
+**Exact scope:** For E over Q with good reduction at odd ℓ, full residual image and zero ℓ-Selmer group, a positive-density set of nonidentity unipotent primes admits a simultaneous alternating matrix. Each nonempty even subset gives an order-ℓ character whose norm-kernel (1−ζℓ)-Selmer group is the principal kernel. Moving columns are projectively uniform with the mass of zero retained. A fixed residue labelling lifts them to uniform vectors.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The local invariant space is one-dimensional. The twist has dimension ℓ−1. No claim is made of uniformity conditional on fixing the additional residue label.
+
+### COMB-ODD-KURIHARA
+
+[Simultaneous determinant formula for Kurihara numbers](combinatorics/ODD_PRIME_CODES.md)
+
+**Exact scope:** For good odd ℓ, full ℓ-adic image, E(Qℓ)[ℓ]=0 and L(E,1)/Ω⁺ an ℓ-adic unit, the base ℓ-Selmer group vanishes and each Kurihara number on a finite set of nonidentity unipotent primes is δ₁ times the product of fixed vertex units times the corresponding principal determinant. On the cyclic twist subclass nonzero sums detect trivial (1−ζℓ)-Selmer group for nonempty even sets.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The arithmetic input is Theorem 3.1 of Kurihara and Sakamoto, arXiv:2612.45776v1. The determinant gives a squared Pfaffian. This is a weighted sum of modular symbols.
+
+### COMB-ODD-TWO-LEVELS
+
+[Two explicit elliptic curves for all odd alphabets](combinatorics/ODD_PRIME_CODES.md)
+
+**Exact scope:** Use 11a1 for every odd prime other than 5 and 11, and 17a1 for 5 and 11. In these ranges the image is full ℓ-adically, reduction is good, local ℓ-torsion is zero and the normalized L-value is a unit. The four-prime ternary Kurihara number of 11a1 at 52,882,363 with the indicated generators is one.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** SageMath 10.9 checks both curve models, the period ratios and the ternary sums. The two normalization calls may share data. The four-prime example alone does not establish a general formula.
+
+### COMB-ODD-PFAFFIAN-COSTS
+
+[Sharp scalar costs of signed Pfaffian readings over odd finite fields](combinatorics/ODD_PRIME_CODES.md)
+
+**Exact scope:** For odd prime power q, one uniform moving column, signed Pfaffians in a fixed order and free coordinate units in C of index d, the smallest universal pool through dimension h≥3 is m(h,q) when d=1. For h=2 this holds except at q=3 where five vertices are necessary. If d>1 and h≥2, the cost is between m(h,q) and m(h,q)+1+ceil(log₂ d), with the upper bound exact for h=2,3. Zero must be a reading.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Finite-field statement. The cost convention counts only vertices. It does not assert a signed coefficient identity.
+
+### COMB-ODD-CODES
+
+[Universal odd-prime codes from two modular-symbol sums and a common denominator](combinatorics/ODD_PRIME_CODES.md)
+
+**Exact scope:** For each odd prime ℓ a fixed weight-two form gives the uniform law on all labelled linear codes through dimension h≥1 using one moving prime, m(h+1,ℓ) fixed primes, two Kurihara numbers per coordinate and one common denominator. With several moving primes and affine restrictions every finite map between powers of the field can be read, hence every uniform support of size ℓ^a.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The theorem uses Kurihara and Sakamoto, Theorem 3.1. Each reading is a weighted modular-symbol sum. The linear pool bound is an upper bound. The shared anchor is an input condition.
+
+### COMB-ODD-HECKE-RANK
+
+[A fixed integral-weight form has bounded one-prime reading rank](combinatorics/ODD_PRIME_CODES.md)
+
+**Exact scope:** For a fixed integral-weight modular form of fixed level and character with algebraic coefficients in a number field, scaled a_(n_i r) read at one moving prime r coprime to the level and all n_i span at most the dimension of the Hecke span after integral reduction. Arbitrary fixed row scalars and a common moving scalar are allowed. The bound is one for a normalized eigenform.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The argument does not bound squarefree readings of half-integral-weight forms or modular-symbol sums.
 
 ### COMB-THETA-NONZERO-LAWS
 
@@ -137940,6 +138028,7 @@ The rank-four weights give a strict comparison at every positively charged verte
 - **GAP-COMB-TRIFFERENT-ADDITIVE** (mathematical; open): Does some additive C≤(𝔽₃²)^n have F(C)<(25/81)^n for independent uniform draws with replacement?
 - **GAP-COMB-TRIFFERENT-RATE** (mathematical; open): Does limsup log₃ T_L(N)/N exceed log₃(9/5)/4 for ternary linear trifferent codes?
 - **GAP-COMB-TRIFFERENT-PROJECTIVE** (mathematical; open): Does any ternary projective point set S have mean 3^(−rank of the zero section) below (√5/3)^|S| over all functionals including zero?
+- **GAP-COMB-ODD-SINGLE-COEFFICIENT** (mathematical; open): For odd prime ℓ, can one fixed half-integral-weight form give uniform words of all labelled linear codes through single normalized squarefree coefficients at fixed multipliers times one moving prime?
 
 Tracked obligations from the catalogue:
 
@@ -137955,6 +138044,7 @@ Tracked obligations from the catalogue:
 - **GAP-COMB-TRIFFERENT-ADDITIVE — mathematical; open.** [Does some additive C≤(𝔽₃²)^n have F(C)<(25/81)^n for independent uniform draws with replacement?](combinatorics/LINEAR_TRIFFERENT.md)
 - **GAP-COMB-TRIFFERENT-RATE — mathematical; open.** [Does limsup log₃ T_L(N)/N exceed log₃(9/5)/4 for ternary linear trifferent codes?](combinatorics/LINEAR_TRIFFERENT.md)
 - **GAP-COMB-TRIFFERENT-PROJECTIVE — mathematical; open.** [Does any ternary projective point set S have mean 3^(−rank of the zero section) below (√5/3)^\|S\| over all functionals including zero?](combinatorics/PROJECTIVE_TRIFFERENT.md)
+- **GAP-COMB-ODD-SINGLE-COEFFICIENT — mathematical; open.** [For odd prime ℓ, can one fixed half-integral-weight form give uniform words of all labelled linear codes through single normalized squarefree coefficients at fixed multipliers times one moving prime?](combinatorics/ODD_PRIME_CODES.md)
 
 ## Formal verification
 

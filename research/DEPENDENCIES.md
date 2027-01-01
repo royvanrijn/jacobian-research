@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 25186 claim/source nodes, 19812 implication rules and 157 documented equivalence components. conditional: 312; falsified: 55; open: 1048; proved: 23771.
+The graph contains 25198 claim/source nodes, 19818 implication rules and 157 documented equivalence components. conditional: 312; falsified: 55; open: 1049; proved: 23782.
 
-The complete endpoint inventory contains 1262 records. Curated topic obligation lists omit 161 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 1263 records. Curated topic obligation lists omit 161 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -38,10 +38,10 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Dixmier and Weyl algebras | 33 | 8 | 2 | 23 | 1 | 11 |
 | Meridional rank | 26 | 3 | 3 | 20 | 4 | 4 |
 | Arithmetic fibres, discriminants and restricted-prime sums | 712 | 156 | 3 | 553 | 72 | 340 |
-| Combinatorics | 18 | 0 | 4 | 14 | 2 | 5 |
+| Combinatorics | 19 | 0 | 4 | 15 | 2 | 6 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
 | Set theory and determinacy | 6 | 0 | 0 | 6 | 0 | 3 |
-| **Distinct endpoints** | 1262 | 320 | 34 | 908 | 161 | 510 |
+| **Distinct endpoints** | 1263 | 320 | 34 | 909 | 161 | 511 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -15311,7 +15311,7 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
-**Computed obligation progress:** 3 falsified; 12 open.
+**Computed obligation progress:** 3 falsified; 13 open.
 
 Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.
 
@@ -15362,6 +15362,10 @@ Each of the three length-22 examples has covering radius eight, ruling out a dis
 At length 23 and distance ten, an even 128-word code with trivial translation kernel encoded by seven bits and quadratic coordinates of polar rank at most two needs at least ten nonlinear coordinates. Five doubled planes are also excluded. The unrestricted target remains open.
 
 A table of ten primes turns binary minors of order at most two into rank-zero twists with four prime factors, preserving Hamming distances in the isomorphism types of the two-primary Tate–Shafarevich groups. Twists can recur in this table.
+
+For each odd prime ℓ, a fixed weight-two form reads linear codes using two Kurihara modular-symbol sums per coordinate and a shared denominator. Several moving primes give all finite maps under affine restrictions. This uses Kurihara and Sakamoto’s rank-zero system. A single squarefree coefficient reading in half-integral weight remains open.
+
+For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.
 
 Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.
 
@@ -15516,6 +15520,12 @@ The rank-four weights give a strict comparison at every positively charged verte
 | [COMB-POLAR-NINE](combinatorics/POLAR_SCREEN.md) | proved | partial | none in declared routes |
 | [COMB-POLAR-PAIRS](combinatorics/POLAR_SCREEN.md) | proved | partial | none in declared routes |
 | [COMB-POLAR-SLOPES](combinatorics/POLAR_SCREEN.md) | proved | partial | none in declared routes |
+| [COMB-ODD-TWIST-GRAPH](combinatorics/ODD_PRIME_CODES.md) | proved | partial | none in declared routes |
+| [COMB-ODD-KURIHARA](combinatorics/ODD_PRIME_CODES.md) | proved | partial | none in declared routes |
+| [COMB-ODD-TWO-LEVELS](combinatorics/ODD_PRIME_CODES.md) | proved | partial | none in declared routes |
+| [COMB-ODD-PFAFFIAN-COSTS](combinatorics/ODD_PRIME_CODES.md) | proved | partial | none in declared routes |
+| [COMB-ODD-CODES](combinatorics/ODD_PRIME_CODES.md) | proved | partial | none in declared routes |
+| [COMB-ODD-HECKE-RANK](combinatorics/ODD_PRIME_CODES.md) | proved | partial | none in declared routes |
 | [COMB-THETA-NONZERO-LAWS](combinatorics/THETA_GRAPH.md) | proved | partial | none in declared routes |
 | [COMB-THETA-CUTS](combinatorics/THETA_CUTS.md) | proved | partial | none in declared routes |
 | [COMB-THETA-POTTS](combinatorics/THETA_CUTS.md) | proved | partial | none in declared routes |
@@ -15649,6 +15659,7 @@ The rank-four weights give a strict comparison at every positively charged verte
 | GAP-COMB-CODE-LINEAR-CUBE | mathematical | open | partial | Can O(m+1) distinct primes in disjoint blocks realise all the prescribed elementary groups simultaneously at rank zero on the full cube for every length-m code? | GAP-COMB-CODE-LINEAR-CUBE (open) |
 | GAP-COMB-KEMPE-ADJACENT | mathematical | open | partial | Without a catalogue or the Four Colour Theorem, on every simple sphere triangulation after the small separator reductions with four-colourable contractions, find some edge of type 5,5 or 5,6 and a Kempe class of the double deletion containing both a transfer and a filling. | GAP-COMB-KEMPE-ADJACENT (open) |
 | GAP-COMB-KEMPE-PRESCRIBED | mathematical | falsified | complete | For every simple sphere triangulation and degree-five vertex, every trapped Kempe class on the deletion supplies at most three cuts whose sum extends to a first bit of a proper four-colouring. | none in declared routes |
+| GAP-COMB-ODD-SINGLE-COEFFICIENT | mathematical | open | partial | For odd prime ℓ, can one fixed half-integral-weight form give uniform words of all labelled linear codes through single normalized squarefree coefficients at fixed multipliers times one moving prime? | GAP-COMB-ODD-SINGLE-COEFFICIENT (open) |
 | GAP-COMB-PAIRING-STRICT | mathematical | open | partial | For simple sphere triangulations of order at least nine prove 60L>P without invoking the Four Colour Theorem or an unavoidable catalogue. L is the rank-four star sum and P counts labelled Petersen maps on the dual. | GAP-COMB-PAIRING-STRICT (open) |
 | GAP-COMB-PARITY-CYCLE | mathematical | falsified | complete | In the cubic dual of every simple sphere triangulation, if a perfect matching has exactly two odd complementary cycles joined by a specified matching edge, some alternating cycle through that edge exchanges the matching to one with only even complementary cycles. | none in declared routes |
 | GAP-COMB-PARITY-FIVE | mathematical | open | partial | Give a catalogue-free proof or counterexample. In a simple sphere triangulation of minimum degree five without separating 3- or 4-cycles or a 5-cycle with at least two vertices on each open side, take any degree-five deletion colouring with four rim colours. Choose one of the two partitions in which the singleton pair is nonadjacent and give the centre its bit. The resulting dual matching succeeds or can be made successful by one alternating cycle through one of its two equal-bit spokes. | GAP-COMB-PARITY-FIVE (open) |
@@ -16192,7 +16203,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 86 routes (393 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 86 routes (405 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

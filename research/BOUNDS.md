@@ -1685,6 +1685,16 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | COMB-POLAR-NINE | proved | Number of genuinely quadratic coordinates | Seven binary inputs, quadratic encoder with each polar rank at most two, even length-23 code of size 128 and distance at least ten with trivial translation kernel | lower: 10 |  |
 | COMB-POLAR-PAIRS | proved | Minimum distance | Even seven-variable quadratic code of length 23 and size 128 with thirteen affine positions and five doubled rank-two polar planes spanning seven dimensions | upper: 8 |  |
 | COMB-POLAR-SLOPES | proved | Minimum distance | Even seven-bit encoder of size 128 with the specified five doubled polar planes and at least nine of the thirteen original affine slopes at length 23 | upper: 8 |  |
+| COMB-ODD-TWIST-GRAPH | proved | Relative natural density | Each specified column on m fixed vertices, among the indicated primes with the fixed basis convention | exact: ℓ^(−m) |  |
+| COMB-ODD-TWO-LEVELS | proved | Kurihara number modulo three | 11a1, primes 67, 79, 97, 103 and generators 2, 3, 5, 5 in order | exact: 1 |  |
+| COMB-ODD-PFAFFIAN-COSTS | proved | Minimum universal pool size | Signed Pfaffians over odd prime power q, all coordinate units free, h≥3 or h=2 and q≥5 | exact: m(h,q) |  |
+| COMB-ODD-PFAFFIAN-COSTS | proved | Minimum universal pool size | Signed Pfaffians over the ternary field with all coordinate units free, h=2 and zero required | exact: 5 |  |
+| COMB-ODD-PFAFFIAN-COSTS | proved | Minimum universal pool size | Odd prime power q, signed Pfaffians, fixed order, free units of index d>1, h=2 or 3 | exact: m(h,q)+1+ceil(log₂ d) |  |
+| COMB-ODD-PFAFFIAN-COSTS | proved | Minimum universal pool size | Odd prime power q, signed Pfaffians, fixed order, free units of index d>1, h≥4 | upper: m(h,q)+1+ceil(log₂ d) |  |
+| COMB-ODD-CODES | proved | Sufficient fixed pool size | Linear codes through dimension h≥1 over an odd prime field with one moving prime and the ratio construction | upper: m(h+1,ℓ) |  |
+| COMB-ODD-CODES | proved | Prime factors per conductor | One-moving-prime linear construction for h≥1 with two sums and a shared denominator | upper: 2(h+1) |  |
+| COMB-ODD-CODES | proved | Relative density | Nonzero anchor among the indicated primes in the one-moving-prime construction | exact: 1−1/ℓ |  |
+| COMB-ODD-HECKE-RANK | proved | Dimension of the span of reduced readings | Fixed integral-weight form and one common moving prime at coprime indices with row and column scaling | upper: dim Hecke span of f |  |
 | COMB-THETA-PARITY-FIELDS | proved | Governing field degree | Nonempty parity support T in the transposition graph at 431, product P_T and dyadic ramification indicator eta_T | exact: 24 |  |
 | COMB-THETA-PARITY-FIELDS | proved | Absolute governing field discriminant | Nonempty parity support T in the transposition graph at 431, product P_T and dyadic ramification indicator eta_T | exact: 2^(24 eta_T)(431 P_T)^12 |  |
 | COMB-THETA-UNIFORM-COUNTS | proved | Euclidean deviation of word counts from M/2^b | Eligible primes in (z,2z] with parameters M, m, S and z as in (4), any binary linear map | upper: 4 M d_m log(2z) (R_m(S)+log(2z))/sqrt(z) |  |

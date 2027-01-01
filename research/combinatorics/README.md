@@ -133,6 +133,12 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | At least ten nonlinear positions in the even seven-bit problem with trivial kernel | Internal result | proved | [Source](POLAR_SCREEN.md) |
 | Five doubled polar planes spanning seven dimensions cannot attain distance ten | Internal result | proved | [Source](POLAR_SCREEN.md) |
 | Simultaneous affine constraints for the doubled planes of the search example | Internal result | proved | [Source](POLAR_SCREEN.md) |
+| Alternating graphs and norm-kernel Selmer groups for cyclic twists | Internal result | proved | [Source](ODD_PRIME_CODES.md) |
+| Simultaneous determinant formula for Kurihara numbers | Internal result | proved | [Source](ODD_PRIME_CODES.md) |
+| Two explicit elliptic curves for all odd alphabets | Internal result | proved | [Source](ODD_PRIME_CODES.md) |
+| Sharp scalar costs of signed Pfaffian readings over odd finite fields | Internal result | proved | [Source](ODD_PRIME_CODES.md) |
+| Universal odd-prime codes from two modular-symbol sums and a common denominator | Internal result | proved | [Source](ODD_PRIME_CODES.md) |
+| A fixed integral-weight form has bounded one-prime reading rank | Internal result | proved | [Source](ODD_PRIME_CODES.md) |
 | Uniform codeword laws with all coefficients nonzero | Internal result | proved | [Source](THETA_GRAPH.md) |
 | Uniform graph cuts from four-prime coefficients modulo eight | Internal result | proved | [Source](THETA_CUTS.md) |
 | Potts partition functions and chromatic polynomials from prime densities | Internal result | proved | [Source](THETA_CUTS.md) |
@@ -260,7 +266,7 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Four binary queries remain optimal under adaptive choice | Internal result | proved | [Source](SPLIT_READINGS.md) |
 | Census of the 374 binary observation kernels | Internal result | proved | [Source](SPLIT_READINGS.md) |
 
-**Computed obligations:** 12 unresolved; 3 resolved within their exact scope.
+**Computed obligations:** 13 unresolved; 3 resolved within their exact scope.
 
 
 Scope limits:
@@ -290,6 +296,8 @@ Scope limits:
 - Each of the three length-22 examples has covering radius eight, ruling out a distance-ten extension preserving all 64 projected words at length 23. At length 22 and distance nine, allowing a single-mask quadratic change to the third example gives a maximum of 76 words.
 - At length 23 and distance ten, an even 128-word code with trivial translation kernel encoded by seven bits and quadratic coordinates of polar rank at most two needs at least ten nonlinear coordinates. Five doubled planes are also excluded. The unrestricted target remains open.
 - A table of ten primes turns binary minors of order at most two into rank-zero twists with four prime factors, preserving Hamming distances in the isomorphism types of the two-primary Tate–Shafarevich groups. Twists can recur in this table.
+- For each odd prime ℓ, a fixed weight-two form reads linear codes using two Kurihara modular-symbol sums per coordinate and a shared denominator. Several moving primes give all finite maps under affine restrictions. This uses Kurihara and Sakamoto’s rank-zero system. A single squarefree coefficient reading in half-integral weight remains open.
+- For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.
 - Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.
 - Direct four-vertex Pfaffian checks on one fixed subset per bit obey a dimension-distance obstruction to expansion. Two-term equalities between different readings of the same bit permit expanding check graphs. The degree-four lift after merging gives rate at least 1/4, relative distance above 1/128 and linear-time correction of a fixed fraction with high probability. No efficiency estimate for finding a prescribed message prime.
 - When the first bit vanishes identically, the next bit reads every binary linear code directly. Every output belongs to the code, and selection by two adjacencies gives uniform words on three quarters of admissible primes. This is optimal for the parity code under selection by rows and fixed congruences.
@@ -318,5 +326,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Does some additive C≤(𝔽₃²)^n have F(C)<(25/81)^n for independent uniform draws with replacement?](LINEAR_TRIFFERENT.md) — GAP-COMB-TRIFFERENT-ADDITIVE
 - **mathematical / open:** [Does limsup log₃ T_L(N)/N exceed log₃(9/5)/4 for ternary linear trifferent codes?](LINEAR_TRIFFERENT.md) — GAP-COMB-TRIFFERENT-RATE
 - **mathematical / open:** [Does any ternary projective point set S have mean 3^(−rank of the zero section) below (√5/3)^|S| over all functionals including zero?](PROJECTIVE_TRIFFERENT.md) — GAP-COMB-TRIFFERENT-PROJECTIVE
+- **mathematical / open:** [For odd prime ℓ, can one fixed half-integral-weight form give uniform words of all labelled linear codes through single normalized squarefree coefficients at fixed multipliers times one moving prime?](ODD_PRIME_CODES.md) — GAP-COMB-ODD-SINGLE-COEFFICIENT
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

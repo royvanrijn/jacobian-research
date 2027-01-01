@@ -205038,6 +205038,233 @@
           "external_review": false,
           "review_status": "internal_only",
           "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/ODD_PRIME_CODES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-ODD-TWIST-GRAPH",
+          "title": "Alternating graphs and norm-kernel Selmer groups for cyclic twists",
+          "scope": "For E over Q with good reduction at odd ℓ, full residual image and zero ℓ-Selmer group, a positive-density set of nonidentity unipotent primes admits a simultaneous alternating matrix. Each nonempty even subset gives an order-ℓ character whose norm-kernel (1−ζℓ)-Selmer group is the principal kernel. Moving columns are projectively uniform with the mass of zero retained. A fixed residue labelling lifts them to uniform vectors.",
+          "proof_type": "written",
+          "verification_note": "The local invariant space is one-dimensional. The twist has dimension ℓ−1. No claim is made of uniformity conditional on fixing the additional residue label.",
+          "sources": [
+            {
+              "path": "combinatorics/ODD_PRIME_CODES.md",
+              "sha256": "f7ac4fbe9eb5b36f648231b704d186f990cdec20e67204dea65918a8b084ec35",
+              "locator": "An alternating matrix for cyclic twists"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Relative natural density",
+              "sense": "exact",
+              "domain": "Each specified column on m fixed vertices, among the indicated primes with the fixed basis convention",
+              "units": "proportion",
+              "expression": "ℓ^(−m)"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/ODD_PRIME_CODES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-ODD-KURIHARA",
+          "title": "Simultaneous determinant formula for Kurihara numbers",
+          "scope": "For good odd ℓ, full ℓ-adic image, E(Qℓ)[ℓ]=0 and L(E,1)/Ω⁺ an ℓ-adic unit, the base ℓ-Selmer group vanishes and each Kurihara number on a finite set of nonidentity unipotent primes is δ₁ times the product of fixed vertex units times the corresponding principal determinant. On the cyclic twist subclass nonzero sums detect trivial (1−ζℓ)-Selmer group for nonempty even sets.",
+          "proof_type": "written",
+          "verification_note": "The arithmetic input is Theorem 3.1 of Kurihara and Sakamoto, arXiv:2612.45776v1. The determinant gives a squared Pfaffian. This is a weighted sum of modular symbols.",
+          "sources": [
+            {
+              "path": "combinatorics/ODD_PRIME_CODES.md",
+              "sha256": "f7ac4fbe9eb5b36f648231b704d186f990cdec20e67204dea65918a8b084ec35",
+              "locator": "A determinant identity for one weight-two form"
+            }
+          ],
+          "bounds": []
+        },
+        {
+          "checker": "combinatorics/replay/check_odd_symbols.py",
+          "artifact_hash": "sha256:8d8a80eb40bb64575ab6fdd01f499cbf9106e90b762f434b11a433738866aa87",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/ODD_PRIME_CODES.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_odd_symbols.py"
+          ],
+          "id": "COMB-ODD-TWO-LEVELS",
+          "title": "Two explicit elliptic curves for all odd alphabets",
+          "scope": "Use 11a1 for every odd prime other than 5 and 11, and 17a1 for 5 and 11. In these ranges the image is full ℓ-adically, reduction is good, local ℓ-torsion is zero and the normalized L-value is a unit. The four-prime ternary Kurihara number of 11a1 at 52,882,363 with the indicated generators is one.",
+          "proof_type": "written with finite checks",
+          "verification_note": "SageMath 10.9 checks both curve models, the period ratios and the ternary sums. The two normalization calls may share data. The four-prime example alone does not establish a general formula.",
+          "sources": [
+            {
+              "path": "combinatorics/ODD_PRIME_CODES.md",
+              "sha256": "f7ac4fbe9eb5b36f648231b704d186f990cdec20e67204dea65918a8b084ec35",
+              "locator": "Curves for every odd prime, A ternary computation"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Kurihara number modulo three",
+              "sense": "exact",
+              "domain": "11a1, primes 67, 79, 97, 103 and generators 2, 3, 5, 5 in order",
+              "units": "residue",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/ODD_PRIME_CODES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-ODD-PFAFFIAN-COSTS",
+          "title": "Sharp scalar costs of signed Pfaffian readings over odd finite fields",
+          "scope": "For odd prime power q, one uniform moving column, signed Pfaffians in a fixed order and free coordinate units in C of index d, the smallest universal pool through dimension h≥3 is m(h,q) when d=1. For h=2 this holds except at q=3 where five vertices are necessary. If d>1 and h≥2, the cost is between m(h,q) and m(h,q)+1+ceil(log₂ d), with the upper bound exact for h=2,3. Zero must be a reading.",
+          "proof_type": "written",
+          "verification_note": "Finite-field statement. The cost convention counts only vertices. It does not assert a signed coefficient identity.",
+          "sources": [
+            {
+              "path": "combinatorics/ODD_PRIME_CODES.md",
+              "sha256": "f7ac4fbe9eb5b36f648231b704d186f990cdec20e67204dea65918a8b084ec35",
+              "locator": "One moving vertex and the price of a scalar"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Minimum universal pool size",
+              "sense": "exact",
+              "domain": "Signed Pfaffians over odd prime power q, all coordinate units free, h≥3 or h=2 and q≥5",
+              "units": "vertices",
+              "expression": "m(h,q)"
+            },
+            {
+              "quantity": "Minimum universal pool size",
+              "sense": "exact",
+              "domain": "Signed Pfaffians over the ternary field with all coordinate units free, h=2 and zero required",
+              "units": "vertices",
+              "value": 5
+            },
+            {
+              "quantity": "Minimum universal pool size",
+              "sense": "exact",
+              "domain": "Odd prime power q, signed Pfaffians, fixed order, free units of index d>1, h=2 or 3",
+              "units": "vertices",
+              "expression": "m(h,q)+1+ceil(log₂ d)"
+            },
+            {
+              "quantity": "Minimum universal pool size",
+              "sense": "upper",
+              "domain": "Odd prime power q, signed Pfaffians, fixed order, free units of index d>1, h≥4",
+              "units": "vertices",
+              "expression": "m(h,q)+1+ceil(log₂ d)"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/ODD_PRIME_CODES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-ODD-CODES",
+          "title": "Universal odd-prime codes from two modular-symbol sums and a common denominator",
+          "scope": "For each odd prime ℓ a fixed weight-two form gives the uniform law on all labelled linear codes through dimension h≥1 using one moving prime, m(h+1,ℓ) fixed primes, two Kurihara numbers per coordinate and one common denominator. With several moving primes and affine restrictions every finite map between powers of the field can be read, hence every uniform support of size ℓ^a.",
+          "proof_type": "written",
+          "verification_note": "The theorem uses Kurihara and Sakamoto, Theorem 3.1. Each reading is a weighted modular-symbol sum. The linear pool bound is an upper bound. The shared anchor is an input condition.",
+          "sources": [
+            {
+              "path": "combinatorics/ODD_PRIME_CODES.md",
+              "sha256": "f7ac4fbe9eb5b36f648231b704d186f990cdec20e67204dea65918a8b084ec35",
+              "locator": "Reading linear codes by polarization, Reading arbitrary maps"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Sufficient fixed pool size",
+              "sense": "upper",
+              "domain": "Linear codes through dimension h≥1 over an odd prime field with one moving prime and the ratio construction",
+              "units": "primes",
+              "expression": "m(h+1,ℓ)"
+            },
+            {
+              "quantity": "Prime factors per conductor",
+              "sense": "upper",
+              "domain": "One-moving-prime linear construction for h≥1 with two sums and a shared denominator",
+              "units": "prime factors",
+              "expression": "2(h+1)"
+            },
+            {
+              "quantity": "Relative density",
+              "sense": "exact",
+              "domain": "Nonzero anchor among the indicated primes in the one-moving-prime construction",
+              "units": "proportion",
+              "expression": "1−1/ℓ"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/ODD_PRIME_CODES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-ODD-HECKE-RANK",
+          "title": "A fixed integral-weight form has bounded one-prime reading rank",
+          "scope": "For a fixed integral-weight modular form of fixed level and character with algebraic coefficients in a number field, scaled a_(n_i r) read at one moving prime r coprime to the level and all n_i span at most the dimension of the Hecke span after integral reduction. Arbitrary fixed row scalars and a common moving scalar are allowed. The bound is one for a normalized eigenform.",
+          "proof_type": "written",
+          "verification_note": "The argument does not bound squarefree readings of half-integral-weight forms or modular-symbol sums.",
+          "sources": [
+            {
+              "path": "combinatorics/ODD_PRIME_CODES.md",
+              "sha256": "f7ac4fbe9eb5b36f648231b704d186f990cdec20e67204dea65918a8b084ec35",
+              "locator": "The single Fourier coefficient question"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Dimension of the span of reduced readings",
+              "sense": "upper",
+              "domain": "Fixed integral-weight form and one common moving prime at coprime indices with row and column scaling",
+              "units": "dimensions",
+              "expression": "dim Hecke span of f"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
           "canonical_source": "combinatorics/THETA_GRAPH.md",
           "state": "proved",
           "evidence": [],
@@ -208973,6 +209200,12 @@
           "kind": "mathematical",
           "question": "Does any ternary projective point set S have mean 3^(−rank of the zero section) below (√5/3)^|S| over all functionals including zero?",
           "source": "combinatorics/PROJECTIVE_TRIFFERENT.md"
+        },
+        {
+          "node": "GAP-COMB-ODD-SINGLE-COEFFICIENT",
+          "kind": "mathematical",
+          "question": "For odd prime ℓ, can one fixed half-integral-weight form give uniform words of all labelled linear codes through single normalized squarefree coefficients at fixed multipliers times one moving prime?",
+          "source": "combinatorics/ODD_PRIME_CODES.md"
         }
       ],
       "gap_ids": [
@@ -208990,7 +209223,8 @@
         "GAP-COMB-BINARY-ELEVEN",
         "GAP-COMB-TRIFFERENT-ADDITIVE",
         "GAP-COMB-TRIFFERENT-RATE",
-        "GAP-COMB-TRIFFERENT-PROJECTIVE"
+        "GAP-COMB-TRIFFERENT-PROJECTIVE",
+        "GAP-COMB-ODD-SINGLE-COEFFICIENT"
       ],
       "scope_notes": [
         "Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.",
@@ -209018,6 +209252,8 @@
         "Each of the three length-22 examples has covering radius eight, ruling out a distance-ten extension preserving all 64 projected words at length 23. At length 22 and distance nine, allowing a single-mask quadratic change to the third example gives a maximum of 76 words.",
         "At length 23 and distance ten, an even 128-word code with trivial translation kernel encoded by seven bits and quadratic coordinates of polar rank at most two needs at least ten nonlinear coordinates. Five doubled planes are also excluded. The unrestricted target remains open.",
         "A table of ten primes turns binary minors of order at most two into rank-zero twists with four prime factors, preserving Hamming distances in the isomorphism types of the two-primary Tate–Shafarevich groups. Twists can recur in this table.",
+        "For each odd prime ℓ, a fixed weight-two form reads linear codes using two Kurihara modular-symbol sums per coordinate and a shared denominator. Several moving primes give all finite maps under affine restrictions. This uses Kurihara and Sakamoto’s rank-zero system. A single squarefree coefficient reading in half-integral weight remains open.",
+        "For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.",
         "Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.",
         "Direct four-vertex Pfaffian checks on one fixed subset per bit obey a dimension-distance obstruction to expansion. Two-term equalities between different readings of the same bit permit expanding check graphs. The degree-four lift after merging gives rate at least 1/4, relative distance above 1/128 and linear-time correction of a fixed fraction with high probability. No efficiency estimate for finding a prescribed message prime.",
         "When the first bit vanishes identically, the next bit reads every binary linear code directly. Every output belongs to the code, and selection by two adjacencies gives uniform words on three quarters of admissible primes. This is optimal for the parity code under selection by rows and fixed congruences.",
@@ -590400,6 +590636,116 @@
             "locator": "Four-dimensional kernel enumeration and coset compatibility test in main and its callees"
           }
         ]
+      },
+      {
+        "id": "EXT-COMB-ODD-KMR",
+        "title": "Local planes, parity and cyclic twist Selmer conditions at odd primes",
+        "scope": "Klagsbrun, Mazur and Rubin, Theorem 3.1, Lemmas 3.4 and 3.7, Theorem 3.9, Definitions 5.1 and 5.3, Lemmas 5.2 and 5.4 and Proposition 5.9. Over Q with E[ℓ], ℓ odd, the local Tate form is symmetric and global pairings sum to zero. At good r≠ℓ with one-dimensional invariants and r≡1 modulo ℓ, ramification switches the unramified line to the unique transverse isotropic line. Switching one such line reverses Selmer parity. The twist computes the (1−ζℓ)-Selmer group of the norm kernel.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "combinatorics/ODD_PRIME_CODES.md",
+            "sha256": "f7ac4fbe9eb5b36f648231b704d186f990cdec20e67204dea65918a8b084ec35",
+            "locator": "Local and global conditions, exact specialization of the cyclic twist results"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-COMB-ODD-RANK-ZERO",
+        "title": "Rank-zero system with Kurihara numbers as its scalars",
+        "scope": "Kurihara and Sakamoto, arXiv:2612.45776v1, §§1.3–1.4 and 2.1, Theorem 3.1 at exponent one. For a rational elliptic curve with good reduction at odd ℓ and full ℓ-adic image, the finite-structure rank-zero system has associated scalars #E(Qℓ)[ℓ^∞] times the modular-symbol sums in (8). We use the three recurrences when the local factor is one. This imports the preprint theorem only.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "combinatorics/ODD_PRIME_CODES.md",
+            "sha256": "f7ac4fbe9eb5b36f648231b704d186f990cdec20e67204dea65918a8b084ec35",
+            "locator": "A determinant identity for one weight-two form, arithmetic input and three recurrences"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-COMB-ODD-CURVE-INPUTS",
+        "title": "Semistable residual image criterion, Tate parameters and Manin constants",
+        "scope": "Serre, Proposition 21 for semistable curves over Q with a bad valuation of j prime to ℓ. A proper residual image forces ℓ to divide the point counts at good primes away from ℓ. Tate uniformization gives the inertia action after an unramified extension at multiplicative reduction. Česnavičius, Theorem 2.11, makes the optimal quotient Manin constant a unit at all primes for squarefree levels.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "combinatorics/ODD_PRIME_CODES.md",
+            "sha256": "f7ac4fbe9eb5b36f648231b704d186f990cdec20e67204dea65918a8b084ec35",
+            "locator": "Curves for every odd prime and A ternary computation, image and normalization hypotheses"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-COMB-ODD-HECKE",
+        "title": "Coprime coefficients of a Hecke translate",
+        "scope": "Diamond and Im, Proposition 3.4.3. For an integral-weight form of fixed level and character and prime r away from the level, the coefficient at n of T_r f is a_(nr)(f) whenever r does not divide n.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "combinatorics/ODD_PRIME_CODES.md",
+            "sha256": "f7ac4fbe9eb5b36f648231b704d186f990cdec20e67204dea65918a8b084ec35",
+            "locator": "The single Fourier coefficient question, coefficient formula"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-COMB-ODD-MINIMAL",
+        "title": "Minimal codes and strong blocking sets over finite fields",
+        "scope": "Alon, Bishnoi, Das and Neri, Theorem 2.8. For a nondegenerate linear code over a finite field, minimality is equivalent to the projective columns of a generator forming a strong blocking set. The note includes the support proof.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "combinatorics/ODD_PRIME_CODES.md",
+            "sha256": "f7ac4fbe9eb5b36f648231b704d186f990cdec20e67204dea65918a8b084ec35",
+            "locator": "One moving vertex and the price of a scalar, support containment"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "GAP-COMB-ODD-SINGLE-COEFFICIENT",
+        "title": "Single squarefree coefficient readings in odd characteristic",
+        "scope": "For odd prime ℓ, can one fixed half-integral-weight form give uniform words of all labelled linear codes through single normalized squarefree coefficients at fixed multipliers times one moving prime?",
+        "topic": "combinatorics",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "endpoint_role": "stronger_theorem",
+        "sources": [
+          {
+            "path": "combinatorics/ODD_PRIME_CODES.md",
+            "sha256": "f7ac4fbe9eb5b36f648231b704d186f990cdec20e67204dea65918a8b084ec35",
+            "locator": "The single Fourier coefficient question"
+          }
+        ],
+        "next_action": "Seek a compatible signed Pfaffian formula over the odd field, including its unit and basis choices, or a mechanism avoiding squared readings. Integral-weight Hecke translates have bounded rank."
       }
     ],
     "implications": [
@@ -902631,6 +902977,101 @@
         "assessment": "Group equal derivative characters and impose the equations forced by equality of the mean and minimum weights. Propagate domains under addition and branch until all simultaneous assignments are decided."
       },
       {
+        "id": "RULE-COMB-ODD-TWIST-GRAPH",
+        "premises": [
+          "EXT-COMB-ODD-KMR",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "COMB-ODD-TWIST-GRAPH",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/ODD_PRIME_CODES.md",
+          "sha256": "f7ac4fbe9eb5b36f648231b704d186f990cdec20e67204dea65918a8b084ec35",
+          "locator": "An alternating matrix for cyclic twists"
+        },
+        "assessment": "Choose a Frobenius class with common evaluations at the exceptional places. Use one transverse class per vertex and reciprocity. Restrict independent cocycles to the compositum and count their coinvariants up to common scalar. A separate residue label fixes bases."
+      },
+      {
+        "id": "RULE-COMB-ODD-KURIHARA",
+        "premises": [
+          "COMB-ODD-TWIST-GRAPH",
+          "EXT-COMB-ODD-RANK-ZERO"
+        ],
+        "conclusion": "COMB-ODD-KURIHARA",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/ODD_PRIME_CODES.md",
+          "sha256": "f7ac4fbe9eb5b36f648231b704d186f990cdec20e67204dea65918a8b084ec35",
+          "locator": "A determinant identity for one weight-two form"
+        },
+        "assessment": "The empty-index unit forces base vanishing by reciprocity and the independent cocycle calculation. The three rank-zero recurrences give a column of the adjugate, even at singular matrices."
+      },
+      {
+        "id": "RULE-COMB-ODD-TWO-LEVELS",
+        "premises": [
+          "EXT-COMB-ODD-CURVE-INPUTS"
+        ],
+        "conclusion": "COMB-ODD-TWO-LEVELS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/ODD_PRIME_CODES.md",
+          "sha256": "f7ac4fbe9eb5b36f648231b704d186f990cdec20e67204dea65918a8b084ec35",
+          "locator": "Curves for every odd prime, A ternary computation"
+        },
+        "assessment": "Use a rational point of order t dividing the point counts, the count at two and Serre’s semistable criterion. Inertia supplies the full unipotent subgroup and an independent conjugate. Sum the four-prime symbol by continued fractions."
+      },
+      {
+        "id": "RULE-COMB-ODD-PFAFFIAN-COSTS",
+        "premises": [
+          "EXT-COMB-ODD-MINIMAL"
+        ],
+        "conclusion": "COMB-ODD-PFAFFIAN-COSTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/ODD_PRIME_CODES.md",
+          "sha256": "f7ac4fbe9eb5b36f648231b704d186f990cdec20e67204dea65918a8b084ec35",
+          "locator": "One moving vertex and the price of a scalar"
+        },
+        "assessment": "Kernel lines force a strong blocking set. Project its hyperplane sections for the upper bound. An ordered alternating block supplies scalar cosets. Count available supports through a low-multiplicity point or line in dimensions two and three."
+      },
+      {
+        "id": "RULE-COMB-ODD-CODES",
+        "premises": [
+          "COMB-ODD-TWIST-GRAPH",
+          "COMB-ODD-KURIHARA",
+          "COMB-ODD-TWO-LEVELS",
+          "COMB-ODD-PFAFFIAN-COSTS"
+        ],
+        "conclusion": "COMB-ODD-CODES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/ODD_PRIME_CODES.md",
+          "sha256": "f7ac4fbe9eb5b36f648231b704d186f990cdec20e67204dea65918a8b084ec35",
+          "locator": "Reading linear codes by polarization, Reading arbitrary maps"
+        },
+        "assessment": "Normalize by a nonzero anchor. Realize Y+L and Y−L as signed rows up to fixed scalar, then subtract their normalized squares. For finite maps use affine determinants of F+1 and F−1 with a shared identity minor."
+      },
+      {
+        "id": "RULE-COMB-ODD-HECKE-RANK",
+        "premises": [
+          "EXT-COMB-ODD-HECKE"
+        ],
+        "conclusion": "COMB-ODD-HECKE-RANK",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/ODD_PRIME_CODES.md",
+          "sha256": "f7ac4fbe9eb5b36f648231b704d186f990cdec20e67204dea65918a8b084ec35",
+          "locator": "The single Fourier coefficient question"
+        },
+        "assessment": "The readings are evaluations on Hecke translates. All larger minors vanish before scaling and remain zero on integral reduction."
+      },
+      {
         "id": "RULE-ARITH-LEHMER-E8-SHARING",
         "premises": [
           "EXT-ARITH-LEHMER-DAVIDSON",
@@ -943211,6 +943652,14 @@
               "nodes": [
                 "ARITH-HECKE-WATKINS-QUATERNIONIC-TWIST"
               ]
+            },
+            {
+              "path": "combinatorics/ODD_PRIME_CODES.md",
+              "locator": "Curves for every odd prime, Proposition 21 on printed page 306",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-COMB-ODD-CURVE-INPUTS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -945623,6 +946072,14 @@
               "nodes": [
                 "ARITH-HECKE-TWO-FIXED-DIFFERENCES",
                 "ARITH-HECKE-TWO-FIXED-REFINEMENTS"
+              ]
+            },
+            {
+              "path": "combinatorics/ODD_PRIME_CODES.md",
+              "locator": "An alternating matrix for cyclic twists, Theorem 3.1 in natural density",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
               ]
             }
           ],
@@ -1000514,6 +1000971,14 @@
                 "ARITH-HECKE-SELMER-DIVISION-INDEPENDENCE",
                 "ARITH-HECKE-TATE-LATTICE-RAISING"
               ]
+            },
+            {
+              "path": "combinatorics/ODD_PRIME_CODES.md",
+              "locator": "Curves for every odd prime, Theorem 1 and the parameter at a multiplicative prime",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-COMB-ODD-CURVE-INPUTS"
+              ]
             }
           ]
         },
@@ -1003112,6 +1003577,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-WATKINS-LOCAL-DEGREE"
+              ]
+            },
+            {
+              "path": "combinatorics/ODD_PRIME_CODES.md",
+              "locator": "A ternary computation, Theorem 2.11 at squarefree levels",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-COMB-ODD-CURVE-INPUTS"
               ]
             }
           ],
@@ -1006145,6 +1006618,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-X011-NEGATIVE-TWIST-FIVE-SELMER-CLASS-COMPARISON"
+              ]
+            },
+            {
+              "path": "combinatorics/ODD_PRIME_CODES.md",
+              "locator": "Curves for every odd prime, 11a1 identification",
+              "role": "context",
+              "nodes": [
+                "COMB-ODD-TWO-LEVELS"
               ]
             }
           ],
@@ -1033787,6 +1034268,14 @@
               "nodes": [
                 "ARITH-HECKE-TWO-FOUR-PAIRINGS"
               ]
+            },
+            {
+              "path": "combinatorics/ODD_PRIME_CODES.md",
+              "locator": "Local and global conditions, Theorems 3.1 and 3.9, Lemmas 3.4, 3.7, 5.2, 5.4 and Proposition 5.9 at odd primes",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-COMB-ODD-KMR"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1039683,6 +1040172,14 @@
               "nodes": [
                 "COMB-THETA-GREEDY-PRIMES",
                 "COMB-THETA-FIXED-COLUMNS"
+              ]
+            },
+            {
+              "path": "combinatorics/ODD_PRIME_CODES.md",
+              "locator": "One moving vertex and the price of a scalar, Theorem 2.8 for nondegenerate codes",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-COMB-ODD-MINIMAL"
               ]
             }
           ]
@@ -1063593,11 +1064090,12 @@
           "citation": "F. Diamond and J. Im, Canadian Mathematical Society Conference Proceedings 17 (1995), 39–133, Theorem 12.5.14, p. 124.",
           "resource_type": "paper",
           "urls": [
-            "https://wstein.org/msri06/stein/Diamond-Im-Modular_forms_and_modular_curves.pdf#page=86"
+            "https://wstein.org/msri06/stein/Diamond-Im-Modular_forms_and_modular_curves.pdf#page=86",
+            "https://wstein.org/edu/Fall2003/252/references/diamond-im/Diamond-Im-Modular_forms_and_modular_curves.pdf"
           ],
           "local_sources": [],
           "verification": "source_read",
-          "verification_basis": "Read the statement for an auxiliary prime away from the local prime and the explanation via conductor preservation. Use the same automorphic factor at two via Emerton Theorem 2.3.1.",
+          "verification_basis": "Read the statement for an auxiliary prime away from the local prime and the explanation via conductor preservation. Use the same automorphic factor at two via Emerton Theorem 2.3.1. Also read Proposition 3.4.3 for the Hecke coefficient at a coprime index.",
           "uses": [
             {
               "path": "arithmetic/MAZUR_CRYSTALLINE_TWO.md",
@@ -1063605,6 +1064103,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-MAZUR-CRYSTALLINE-TWO-CONDUCTOR"
+              ]
+            },
+            {
+              "path": "combinatorics/ODD_PRIME_CODES.md",
+              "locator": "The single Fourier coefficient question, Proposition 3.4.3 on coprime indices",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-COMB-ODD-HECKE"
               ]
             }
           ]
@@ -1069565,6 +1070071,59 @@
               "role": "context",
               "nodes": [
                 "COMB-POLAR-NINE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-KURIHARA-SAKAMOTO-RANK-ZERO",
+          "title": "Kolyvagin systems of rank 0 and Selmer groups for self-dual Galois representations",
+          "citation": "Masato Kurihara and Ryotaro Sakamoto, arXiv:2612.45776v1, 29 December 2026.",
+          "identifiers": {
+            "arxiv": "2612.45776"
+          },
+          "urls": [
+            "https://arxiv.org/abs/2612.45776",
+            "https://arxiv.org/pdf/2612.45776v1",
+            "https://arxiv.org/pdf/2612.45776v1#page=15",
+            "https://arxiv.org/pdf/2612.45776v1#page=9"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read the prime and Selmer conditions in §§1.3–1.4, the three relations in §2.1, (7)–(8) and Theorem 3.1 with the local torsion factor. Only the system at exponent one is used. This is a preprint input.",
+          "uses": [
+            {
+              "path": "combinatorics/ODD_PRIME_CODES.md",
+              "locator": "A determinant identity for one weight-two form, §§1–3 of the preprint and Theorem 3.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-COMB-ODD-RANK-ZERO"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-ODD-17A3",
+          "title": "Elliptic curve with LMFDB label 17.a3 (Cremona label 17a1)",
+          "citation": "LMFDB, elliptic curve 17.a3.",
+          "identifiers": {},
+          "urls": [
+            "https://www.lmfdb.org/EllipticCurve/Q/17/a/3"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "dataset",
+          "title_status": "source_title",
+          "verification_basis": "Inspected the curve entry for the label. The note checks the model and required data in SageMath.",
+          "uses": [
+            {
+              "path": "combinatorics/ODD_PRIME_CODES.md",
+              "locator": "Curves for every odd prime, 17a1 identification",
+              "role": "context",
+              "nodes": [
+                "COMB-ODD-TWO-LEVELS"
               ]
             }
           ]
@@ -1464281,6 +1464840,117 @@
           ],
           "gaps": [],
           "explanation": "The exact search counts 4,840,382,925 slope sets allowing up to four replacements. It tests direction weights, saturation and parity equations, then additivity of two maps on the seven-bit space.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/ODD_PRIME_CODES.md",
+          "sha256": "f7ac4fbe9eb5b36f648231b704d186f990cdec20e67204dea65918a8b084ec35",
+          "role": "proof",
+          "claims": [
+            "COMB-ODD-TWIST-GRAPH",
+            "COMB-ODD-KURIHARA",
+            "COMB-ODD-TWO-LEVELS",
+            "COMB-ODD-PFAFFIAN-COSTS",
+            "COMB-ODD-CODES",
+            "COMB-ODD-HECKE-RANK"
+          ],
+          "dependencies": [
+            "EXT-COMB-ODD-KMR",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "EXT-COMB-ODD-RANK-ZERO",
+            "EXT-COMB-ODD-CURVE-INPUTS",
+            "EXT-COMB-ODD-HECKE",
+            "EXT-COMB-ODD-MINIMAL"
+          ],
+          "gaps": [
+            "GAP-COMB-ODD-SINGLE-COEFFICIENT"
+          ],
+          "explanation": "Cyclic twist kernels, the rank-zero determinant identity, explicit curves, signed scalar costs, universal polarized readings and the integral-weight rank obstruction.",
+          "statements": [
+            {
+              "locator": "Theorem (Cyclic twist graph).** There is a positive-density set",
+              "kind": "theorem",
+              "line": 39,
+              "title": "Theorem (Cyclic twist graph).** There is a positive-density set",
+              "nodes": [
+                "COMB-ODD-TWIST-GRAPH"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Simultaneous modular-symbol identity).** The base",
+              "kind": "theorem",
+              "line": 184,
+              "title": "Theorem (Simultaneous modular-symbol identity).** The base",
+              "nodes": [
+                "COMB-ODD-KURIHARA"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Two levels suffice).** Use the following single",
+              "kind": "proposition",
+              "line": 253,
+              "title": "Proposition (Two levels suffice).** Use the following single",
+              "nodes": [
+                "COMB-ODD-TWO-LEVELS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Scalar costs).** Put \\(d=[\\mathbb F_q^\\times:C]\\).",
+              "kind": "theorem",
+              "line": 350,
+              "title": "Theorem (Scalar costs).** Put \\(d=[\\mathbb F_q^\\times:C]\\).",
+              "nodes": [
+                "COMB-ODD-PFAFFIAN-COSTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Linear codes from one moving prime).** For every odd",
+              "kind": "theorem",
+              "line": 495,
+              "title": "Theorem (Linear codes from one moving prime).** For every odd",
+              "nodes": [
+                "COMB-ODD-CODES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Finite maps).** For every odd prime \\(\\ell\\), every",
+              "kind": "theorem",
+              "line": 543,
+              "title": "Theorem (Finite maps).** For every odd prime \\(\\ell\\), every",
+              "nodes": [
+                "COMB-ODD-CODES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Integral-weight obstruction).** Let \\(f\\) be one",
+              "kind": "proposition",
+              "line": 605,
+              "title": "Proposition (Integral-weight obstruction).** Let \\(f\\) be one",
+              "nodes": [
+                "COMB-ODD-HECKE-RANK"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_odd_symbols.py",
+          "sha256": "8d8a80eb40bb64575ab6fdd01f499cbf9106e90b762f434b11a433738866aa87",
+          "role": "evidence",
+          "claims": [
+            "COMB-ODD-TWO-LEVELS"
+          ],
+          "dependencies": [
+            "EXT-COMB-ODD-CURVE-INPUTS"
+          ],
+          "gaps": [],
+          "explanation": "Check 11a1 and 17a1 and evaluate the ternary pair and four-prime Kurihara sums with a continued fraction replay.",
           "statements": []
         }
       ]
