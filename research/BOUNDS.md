@@ -1850,6 +1850,7 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | COMB-CUBE-FINITE | proved | General position number | Binary cube Q_14 | upper: 110 |  |
 | COMB-CUBE-FINITE | proved | General position number | Binary cube Q_15 | upper: 164 |  |
 | COMB-CUBE-FINITE | proved | General position number | Binary cube Q_16 | upper: 248 |  |
+| COMB-SEPARATING-RATES | proved | Ternary (4,1) separating rate | Liminf over code lengths, alphabet of size 3, at most four coalition members and one outsider | lower: 0.05515468 |  |
 | COMB-THETA-BALANCED-FOUR | proved | Attainable limiting rate | Third layer on the entire negative three-cycle family with square-root pool and limiting distance 105/256 | lower: 1/128 |  |
 | COMB-THETA-BALANCED-FOUR | proved | Minimum number of offsets | Single four-space translation block with half disagreement at every starting matrix for every rank-two change | exact: 8 |  |
 | COMB-THETA-BALANCED-ORDERS | proved | Attainable limiting rate | Any fixed order s≥2 on the entire negative three-cycle family with square-root pool and limiting distance Δₛ | lower: 1/2097152 |  |

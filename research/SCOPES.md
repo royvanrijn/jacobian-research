@@ -140393,6 +140393,20 @@ For odd rank-one twists the halving code is Reed–Muller. At four primes the ei
 
 **Verification limits:** Enumerate all quotient triangle types, then check equality for each given set of eight labels. No claim for a different kernel.
 
+### COMB-SEPARATING-RATES
+
+[Separating codes, frameproof rates and the limits of short blocks](combinatorics/SEPARATING.md)
+
+**Exact scope:** The base-3 liminf rate for ternary (4,1) separation exceeds 0.05515468. For fixed q and ℓ, the optimal common-type deletion exponent for any n = o(s) has leading coefficient (q−1)(ln 2)² for ℓ = 1 or C(q,ℓ) in (7) for ℓ ≥ 2, in nats at scale s^(−ℓ−1). Binary cover-free testing gives (ln 2)² or (ℓ/e)^ℓ respectively. The ceilings concern this method only.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Analytic proofs of block deletion, the common-type variational identity and the asymptotic ceilings. Internal rational checks of the ternary trial, the independent-entry optimum comparison, the coefficient ratios and 512 small hit events. No priority claim.
+
 ### COMB-THETA-BALANCED-FOUR
 
 [Eight translations attain 105/256 on all negative three-cycle primes](combinatorics/THETA_BALANCED_PFAFFIANS.md)
@@ -140473,8 +140487,12 @@ For odd rank-one twists the halving code is Reed–Muller. At four primes the ei
 | GAP-COMB-THETA-SHARP-TUPLES | gap | open / partial | For every fixed t>=2 and every prescribed list with the fixed theta multipliers, does the number of ordered tuples of diameter at most lambda times the mean gap satisfy the liminf lower bound (3) of THETA_CONSECUTIVE with a positive constant independent of lambda along arbitrarily small fixed lambda? | [combinatorics/THETA_SHORT_TUPLES.md](combinatorics/THETA_SHORT_TUPLES.md): What the sharper estimate would cost |
 | GAP-COMB-THETA-SIGNED-TESTS | gap | open / partial | For each fixed t>=2 with the same code, multipliers and residue, can one choose a fixed J as in the one-span theorem so that its simultaneous inequalities (2) hold at arbitrarily large X? | [combinatorics/THETA_SHORT_TUPLES.md](combinatorics/THETA_SHORT_TUPLES.md): Theorem (Finite signed tests at one span). |
 | COMB-CUBE-COMPOSITIONS | claim | proved / complete | For a finite binary block partition with masses q and tilts r, the liminf rate is at least log₂(Z³/V)/(2n) in (2). For positive class tensors the supremum equals the optimized common-marginal entropy expression. | [combinatorics/HYPERCUBE.md](combinatorics/HYPERCUBE.md): Constant compositions and triple entropy; [../unpublished/hypercube-general-position/main.tex](../unpublished/hypercube-general-position/main.tex): composition, Lemma 7, class-count conditioning and lower bound |
+| COMB-SEPARATING-OUTSIDER | claim | proved / complete | For one outsider and fixed coalition law, (2) exactly optimizes (1). At length one, (3) reduces the q-symbol optimization to one real parameter. | [combinatorics/SEPARATING.md](combinatorics/SEPARATING.md): Proposition (Optimal outsider weight) |
+| COMB-SEPARATING-TYPES | claim | proved / complete | For fixed q,n,s,ℓ, the conditional failure exponent in (8) optimized over limiting compositions equals the supremum of (1) for each of the two conditions. | [combinatorics/SEPARATING.md](combinatorics/SEPARATING.md): Proposition (Exact common-type exponent) |
+| COMB-SEPARATING-SINGLE | claim | proved / complete | For ℓ = 1, n = o(s), the supremum of (1) satisfies (5), its binary cover-free analogue and the stated q/s → ρ extension for ordinary separation. | [combinatorics/SEPARATING.md](combinatorics/SEPARATING.md): Theorem (Sharp coefficient for one outsider) and Corollary (Growing alphabet) |
 | COMB-UBC-MATCHINGS | claim | proved / partial | On even sets of transposition primes at 431, insert 3 exactly when the product is 1 modulo 4. The divided coefficient reads the corresponding principal determinant. New adjacency columns are uniform also within compatible fixed progressions in either residue class. | [../results/universal-binary-codes/main.tex](../results/universal-binary-codes/main.tex): thm:graph, Sections 2 and 6 |
 | GAP-COMB-BINARY-23-149 | gap | proved / complete | No binary code of length 23 and minimum distance at least ten has 149 words. | [combinatorics/BINARY_MOMENTS.md](combinatorics/BINARY_MOMENTS.md): Length 23 and Bounding the number of marks; [combinatorics/BINARY_SLICES.md](combinatorics/BINARY_SLICES.md): What remains at size 149; [../unpublished/binary-distance-ten/main.tex](../unpublished/binary-distance-ten/main.tex): Theorem 1, nonexistence of 149 words |
+| COMB-SEPARATING-GROUPS | claim | proved / complete | For fixed q and ℓ ≥ 2 and n = o(s), (7) gives the supremal leading coefficient of (1), with the stated binary cover-free analogue and scalar formula at ℓ = 2. | [combinatorics/SEPARATING.md](combinatorics/SEPARATING.md): Theorem (Sharp coefficient for two groups) and Corollary (A pair of outsiders) |
 | COMB-UBC-TWO-VERTICES | claim | proved / partial | For arbitrary real weights of magnitude at most one on the transposition primes up to X, the off-diagonal bilinear sum of the adjacency signs is O(X^(2−1/18)). | [../results/universal-binary-codes/main.tex](../results/universal-binary-codes/main.tex): lem:edges, Section 7.3, cubic characters and ninth moment |
 | COMB-UBC-UNIVERSAL | claim | proved / partial | A common moving prime and one squarefree reading per coordinate realize the uniform law on every labelled binary linear code. Through dimension h the independent costs are m(h,2) fixed primes for h at least three, and 2 ceil(3h/4) factors for h at least two. | [../results/universal-binary-codes/main.tex](../results/universal-binary-codes/main.tex): thm:main, Sections 1–3 |
 | COMB-UBC-PFAFFIAN-PREDICTION | claim | proved / partial | For fixed j and bounded orders with arbitrary supports in S8, a fixed distance gap above the worst local doubled squared prediction loss on a j-cut forces c≥j√(2k)−o(√k). A gap above the maximum uniform j-step disagreement costs Ω(√k). | [combinatorics/THETA_SELECTION.md](combinatorics/THETA_SELECTION.md): Theorem S8, (17)–(19), predicting on a slice and the density increment |

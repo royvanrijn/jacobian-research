@@ -215571,6 +215571,41 @@
           ]
         },
         {
+          "id": "COMB-SEPARATING-RATES",
+          "title": "Separating codes, frameproof rates and the limits of short blocks",
+          "scope": "The base-3 liminf rate for ternary (4,1) separation exceeds 0.05515468. For fixed q and ℓ, the optimal common-type deletion exponent for any n = o(s) has leading coefficient (q−1)(ln 2)² for ℓ = 1 or C(q,ℓ) in (7) for ℓ ≥ 2, in nats at scale s^(−ℓ−1). Binary cover-free testing gives (ln 2)² or (ℓ/e)^ℓ respectively. The ceilings concern this method only.",
+          "state": "proved",
+          "proof_type": "written+exact_certificate",
+          "canonical_source": "combinatorics/SEPARATING.md",
+          "checker": "combinatorics/replay/check_separating.py",
+          "artifact_hash": "sha256:ddacfe4f76e14546f785888627fcea6a79eb19e206856a5bd1e090827c5dfdff",
+          "evidence": [
+            "combinatorics/replay/check_separating.py"
+          ],
+          "dependency_coverage": "complete",
+          "verification_note": "Analytic proofs of block deletion, the common-type variational identity and the asymptotic ceilings. Internal rational checks of the ternary trial, the independent-entry optimum comparison, the coefficient ratios and 512 small hit events. No priority claim.",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "sources": [
+            {
+              "path": "combinatorics/SEPARATING.md",
+              "sha256": "b82a7a7217c596138fec93251342cb5a5c8684d6cfaec45f76317c373b653622",
+              "locator": "One outsider, How long must the blocks be?, Several outsiders and What the ceiling covers"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Ternary (4,1) separating rate",
+              "domain": "Liminf over code lengths, alphabet of size 3, at most four coalition members and one outsider",
+              "sense": "lower",
+              "value": 0.05515468,
+              "units": "trits per coordinate"
+            }
+          ]
+        },
+        {
           "id": "COMB-THETA-BALANCED-FOUR",
           "title": "Eight translations attain 105/256 on all negative three-cycle primes",
           "state": "proved",
@@ -599809,6 +599844,132 @@
             "locator": "Original source coefficients and section"
           }
         ]
+      },
+      {
+        "id": "COMB-SEPARATING-DELETION",
+        "title": "Constant composition for two groups of words",
+        "scope": "For q,s ≥ 2 and ℓ ≥ 1, common block counts give (1) for separation and binary cover-free testing. Symmetrizing the slot weights within each side loses nothing.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/SEPARATING.md",
+            "sha256": "b82a7a7217c596138fec93251342cb5a5c8684d6cfaec45f76317c373b653622",
+            "locator": "Lemma (Block deletion)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "COMB-SEPARATING-HITS",
+        "title": "Retaining witnesses under resampling",
+        "scope": "For n ≤ s sets of individual outcomes, the probability of hitting all with s independent draws of one law satisfies (4), with no independence hypothesis on the sets.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/SEPARATING.md",
+            "sha256": "b82a7a7217c596138fec93251342cb5a5c8684d6cfaec45f76317c373b653622",
+            "locator": "Lemma (Retaining witnesses)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "COMB-SEPARATING-OUTSIDER",
+        "title": "Eliminating the outsider law",
+        "scope": "For one outsider and fixed coalition law, (2) exactly optimizes (1). At length one, (3) reduces the q-symbol optimization to one real parameter.",
+        "topic": "combinatorics",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/SEPARATING.md",
+            "sha256": "b82a7a7217c596138fec93251342cb5a5c8684d6cfaec45f76317c373b653622",
+            "locator": "Proposition (Optimal outsider weight)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "COMB-SEPARATING-SINGLE",
+        "title": "Frameproof and disjunctive deletion coefficients",
+        "scope": "For ℓ = 1, n = o(s), the supremum of (1) satisfies (5), its binary cover-free analogue and the stated q/s → ρ extension for ordinary separation.",
+        "topic": "combinatorics",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/SEPARATING.md",
+            "sha256": "b82a7a7217c596138fec93251342cb5a5c8684d6cfaec45f76317c373b653622",
+            "locator": "Theorem (Sharp coefficient for one outsider) and Corollary (Growing alphabet)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "COMB-SEPARATING-GROUPS",
+        "title": "Sharp coefficient for two groups with at least two outsiders",
+        "scope": "For fixed q and ℓ ≥ 2 and n = o(s), (7) gives the supremal leading coefficient of (1), with the stated binary cover-free analogue and scalar formula at ℓ = 2.",
+        "topic": "combinatorics",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/SEPARATING.md",
+            "sha256": "b82a7a7217c596138fec93251342cb5a5c8684d6cfaec45f76317c373b653622",
+            "locator": "Theorem (Sharp coefficient for two groups) and Corollary (A pair of outsiders)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "COMB-SEPARATING-TYPES",
+        "title": "Exact entropy exponent for common block counts",
+        "scope": "For fixed q,n,s,ℓ, the conditional failure exponent in (8) optimized over limiting compositions equals the supremum of (1) for each of the two conditions.",
+        "topic": "combinatorics",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/SEPARATING.md",
+            "sha256": "b82a7a7217c596138fec93251342cb5a5c8684d6cfaec45f76317c373b653622",
+            "locator": "Proposition (Exact common-type exponent)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "SRC-COMB-SEPARATING-TRIAL",
+        "title": "Ternary trial and coefficient comparisons",
+        "scope": "The trial with masses (82,82,461)/625 has rate in (0.05515468,0.05515469). The polynomial identity, the comparison below 0.050078, ratios above 1.30600 and 2.30 and the 512 specified small examples pass rational checks.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_separating.py",
+            "sha256": "ddacfe4f76e14546f785888627fcea6a79eb19e206856a5bd1e090827c5dfdff",
+            "locator": "trial, ternary, ratios and witnesses"
+          }
+        ],
+        "evidence_type": "exact_certificate"
       }
     ],
     "implications": [
@@ -920055,6 +920216,87 @@
           "locator": "The pencil and cubic through Identification of all 17 labels"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "RULE-COMB-SEPARATING-OUTSIDER",
+        "premises": [
+          "COMB-SEPARATING-DELETION"
+        ],
+        "conclusion": "COMB-SEPARATING-OUTSIDER",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/SEPARATING.md",
+          "sha256": "b82a7a7217c596138fec93251342cb5a5c8684d6cfaec45f76317c373b653622",
+          "locator": "Proposition (Optimal outsider weight)"
+        },
+        "assessment": "Hölder with equality and the single change of sign of the second derivative."
+      },
+      {
+        "id": "RULE-COMB-SEPARATING-SINGLE",
+        "premises": [
+          "COMB-SEPARATING-OUTSIDER",
+          "COMB-SEPARATING-HITS"
+        ],
+        "conclusion": "COMB-SEPARATING-SINGLE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/SEPARATING.md",
+          "sha256": "b82a7a7217c596138fec93251342cb5a5c8684d6cfaec45f76317c373b653622",
+          "locator": "Theorem (Sharp coefficient for one outsider) and Corollary (Growing alphabet)"
+        },
+        "assessment": "Apply the hit inequality and Hölder to the inverse moment, then match the upper estimate with product laws."
+      },
+      {
+        "id": "RULE-COMB-SEPARATING-GROUPS",
+        "premises": [
+          "COMB-SEPARATING-DELETION",
+          "COMB-SEPARATING-SINGLE"
+        ],
+        "conclusion": "COMB-SEPARATING-GROUPS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/SEPARATING.md",
+          "sha256": "b82a7a7217c596138fec93251342cb5a5c8684d6cfaec45f76317c373b653622",
+          "locator": "Theorem (Sharp coefficient for two groups) and Corollary (A pair of outsiders)"
+        },
+        "assessment": "The uniform inverse moment (6) controls the tilted distribution conditional on failure. Stationarity then forces the outsider law to approach the coalition law in relative error."
+      },
+      {
+        "id": "RULE-COMB-SEPARATING-TYPES",
+        "premises": [
+          "COMB-SEPARATING-DELETION"
+        ],
+        "conclusion": "COMB-SEPARATING-TYPES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/SEPARATING.md",
+          "sha256": "b82a7a7217c596138fec93251342cb5a5c8684d6cfaec45f76317c373b653622",
+          "locator": "Proposition (Exact common-type exponent)"
+        },
+        "assessment": "Approximate joint tables with equal margins, pad with diagonal tuples and dualize the positive maximum entropy law."
+      },
+      {
+        "id": "RULE-COMB-SEPARATING-RATES",
+        "premises": [
+          "COMB-SEPARATING-OUTSIDER",
+          "COMB-SEPARATING-SINGLE",
+          "COMB-SEPARATING-GROUPS",
+          "COMB-SEPARATING-TYPES",
+          "SRC-COMB-SEPARATING-TRIAL"
+        ],
+        "conclusion": "COMB-SEPARATING-RATES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/SEPARATING.md",
+          "sha256": "b82a7a7217c596138fec93251342cb5a5c8684d6cfaec45f76317c373b653622",
+          "locator": "Example (Ternary four-member coalition), (5), (7), Corollary (A pair of outsiders) and (8)"
+        },
+        "assessment": "The rational trial supplies the finite lower bound. Combining the coefficient results with the common-type exponent gives ceilings only for this deletion calculation."
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1086063,6 +1086305,137 @@
           "verification": "source_read",
           "title_status": "source_title",
           "verification_basis": "Read the explicit fibration, the marked sections, the four high-rank parameters and the base-change statement. The equation and polynomial point identities are checked locally. The published fibre ranks are comparison data."
+        },
+        {
+          "id": "REF-COMB-SEPARATING-FRAMEPROOF",
+          "title": "New Bounds For Frameproof Codes",
+          "citation": "C. Shangguan, X. Wang, G. Ge and Y. Miao, arXiv:1411.5782, Theorem V.1 and Remark V.1.",
+          "identifiers": {
+            "arxiv": "1411.5782"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1411.5782#page=5"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Checked the hypothesis q ≤ w+1 and the independent distributions in the deletion argument and optimization remark.",
+          "uses": [
+            {
+              "path": "combinatorics/SEPARATING.md",
+              "locator": "Comparisons and scope, independent-entry objective",
+              "role": "context",
+              "nodes": [
+                "COMB-SEPARATING-RATES",
+                "COMB-SEPARATING-OUTSIDER"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-SEPARATING-VOROBEV",
+          "title": "Bounds on the rate of separating codes",
+          "citation": "I. V. Vorob’ev, Problems of Information Transmission 53 (2017), 30–41, Theorem 3.",
+          "identifiers": {
+            "doi": "10.1134/S0032946017010021"
+          },
+          "urls": [
+            "https://www.mathnet.ru/php/archive.phtml?jrnid=ppi&option_lang=eng&paperid=2225&wshow=paper"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected Definition 1, Theorem 3 and the proof in the Russian original, pp. 34, 38 and 41–42. The conditional estimate uses at most ℓ distinct rare symbols.",
+          "uses": [
+            {
+              "path": "combinatorics/SEPARATING.md",
+              "locator": "Comparisons and scope, Theorem 3, (13), (20)–(22)",
+              "role": "context",
+              "nodes": [
+                "COMB-SEPARATING-SINGLE",
+                "COMB-SEPARATING-GROUPS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-SEPARATING-DISJUNCTIVE",
+          "title": "Bounds on the Rate of Disjunctive Codes",
+          "citation": "A. G. D’yachkov, I. V. Vorobyev, N. A. Polyanskii and V. Yu. Shchukin, Problems of Information Transmission 50 (2014), 27–56.",
+          "identifiers": {},
+          "urls": [
+            "https://nikitapolyanskii.com/writings/2014-25-bounds-disjunctive/paper.pdf#page=2"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Checked the single-outsider formulas and the multiple-outsider statement (26). The latter is affected by the 2016 erratum.",
+          "uses": [
+            {
+              "path": "combinatorics/SEPARATING.md",
+              "locator": "Comparisons and scope, (4)–(8) and Theorem 4",
+              "role": "context",
+              "nodes": [
+                "COMB-SEPARATING-SINGLE",
+                "COMB-SEPARATING-TYPES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-SEPARATING-ERRATUM",
+          "title": "Erratum to “Bounds on the rate of disjunctive codes”",
+          "citation": "A. G. D’yachkov, I. V. Vorobyev, N. A. Polyanskii and V. Yu. Shchukin, Problems of Information Transmission 52 (2016), 200.",
+          "identifiers": {
+            "doi": "10.1134/S0032946016020083"
+          },
+          "urls": [
+            "https://www.mathnet.ru/php/archive.phtml?jrnid=ppi&option_lang=eng&paperid=2208&wshow=paper"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read the Russian correction on page 111 identifying an error deriving (69) and the affected Theorems 2, 4 and 5.",
+          "uses": [
+            {
+              "path": "combinatorics/SEPARATING.md",
+              "locator": "Comparisons and scope, 2016 correction at (69)",
+              "role": "context",
+              "nodes": [
+                "COMB-SEPARATING-TYPES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-SEPARATING-SYMMETRIC",
+          "title": "Symmetric Disjunctive List-Decoding Codes",
+          "citation": "A. G. D’yachkov, I. V. Vorobyev, N. A. Polyanskii and V. Yu. Shchukin, arXiv:1410.8385, Theorem 3.",
+          "identifiers": {
+            "arxiv": "1410.8385"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1410.8385#page=6"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected the symmetric coverage definition and fixed-list asymptotic (9) with L = 1.",
+          "uses": [
+            {
+              "path": "combinatorics/SEPARATING.md",
+              "locator": "Comparisons and scope, Theorem 3 and Table 1",
+              "role": "context",
+              "nodes": [
+                "COMB-SEPARATING-SINGLE"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1486199,6 +1486572,120 @@
           "gaps": [],
           "statements": [],
           "explanation": "Projection, conversion identities, component traces and unique lifting."
+        },
+        {
+          "path": "combinatorics/SEPARATING.md",
+          "sha256": "b82a7a7217c596138fec93251342cb5a5c8684d6cfaec45f76317c373b653622",
+          "role": "proof",
+          "claims": [
+            "COMB-SEPARATING-RATES",
+            "COMB-SEPARATING-DELETION",
+            "COMB-SEPARATING-HITS",
+            "COMB-SEPARATING-OUTSIDER",
+            "COMB-SEPARATING-SINGLE",
+            "COMB-SEPARATING-GROUPS",
+            "COMB-SEPARATING-TYPES"
+          ],
+          "dependencies": [
+            "SRC-COMB-SEPARATING-TRIAL"
+          ],
+          "gaps": [],
+          "explanation": "Two-group deletion, ternary trial, retention of witnesses, sharp short-block coefficients and common-type entropy optimization.",
+          "statements": [
+            {
+              "locator": "Lemma (Block deletion).** Fix a nonempty support $C\\subseteq[q]^n$,",
+              "kind": "lemma",
+              "line": 34,
+              "title": "Lemma (Block deletion).** Fix a nonempty support $C\\subseteq[q]^n$,",
+              "nodes": [
+                "COMB-SEPARATING-DELETION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Optimal outsider weight).** For fixed $u$, let $D(z)$",
+              "kind": "proposition",
+              "line": 79,
+              "title": "Proposition (Optimal outsider weight).** For fixed $u$, let $D(z)$",
+              "nodes": [
+                "COMB-SEPARATING-OUTSIDER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Retaining witnesses).** For $s$ independent draws from a law",
+              "kind": "lemma",
+              "line": 130,
+              "title": "Lemma (Retaining witnesses).** For $s$ independent draws from a law",
+              "nodes": [
+                "COMB-SEPARATING-HITS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Sharp coefficient for one outsider).** Fix $q$. As",
+              "kind": "theorem",
+              "line": 149,
+              "title": "Theorem (Sharp coefficient for one outsider).** Fix $q$. As",
+              "nodes": [
+                "COMB-SEPARATING-SINGLE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Growing alphabet).** For ordinary separation with",
+              "kind": "corollary",
+              "line": 198,
+              "title": "Corollary (Growing alphabet).** For ordinary separation with",
+              "nodes": [
+                "COMB-SEPARATING-SINGLE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Sharp coefficient for two groups).** Fix $q$ and",
+              "kind": "theorem",
+              "line": 214,
+              "title": "Theorem (Sharp coefficient for two groups).** Fix $q$ and",
+              "nodes": [
+                "COMB-SEPARATING-GROUPS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (A pair of outsiders).** For $\\ell=2$, putting $h=q-1$,",
+              "kind": "corollary",
+              "line": 305,
+              "title": "Corollary (A pair of outsiders).** For $\\ell=2$, putting $h=q-1$,",
+              "nodes": [
+                "COMB-SEPARATING-GROUPS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Exact common-type exponent).** At fixed $q,n,s,\\ell$,",
+              "kind": "proposition",
+              "line": 328,
+              "title": "Proposition (Exact common-type exponent).** At fixed $q,n,s,\\ell$,",
+              "nodes": [
+                "COMB-SEPARATING-TYPES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_separating.py",
+          "sha256": "ddacfe4f76e14546f785888627fcea6a79eb19e206856a5bd1e090827c5dfdff",
+          "role": "evidence",
+          "claims": [
+            "SRC-COMB-SEPARATING-TRIAL",
+            "COMB-SEPARATING-RATES"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Rational rate and ratio checks, polynomial identity and small tests of the witness inequality.",
+          "statements": []
         }
       ]
     },

@@ -401,6 +401,7 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Quadratic encoders in general position over 128 outer symbols | Internal result | proved | [Source](HYPERCUBE.md) |
 | General position upper bounds in dimensions 12 through 16 | Internal result | proved | [Source](HYPERCUBE.md) |
 | Minimal interval counts for eight cosets of two fixed kernels | Internal result | proved | [Source](HYPERCUBE.md) |
+| Separating codes, frameproof rates and the limits of short blocks | Internal result | proved | [Source](SEPARATING.md) |
 | Eight translations attain 105/256 on all negative three-cycle primes | Internal result | proved | [Source](THETA_BALANCED_PFAFFIANS.md) |
 | One positive rate for all fixed Pfaffian orders without rejection | Internal result | proved | [Source](THETA_BALANCED_PFAFFIANS.md) |
 | Sharp distance ceilings and the cost of shared helper rows | Internal result | proved | [Source](THETA_BALANCED_PFAFFIANS.md) |
