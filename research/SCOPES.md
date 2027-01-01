@@ -134755,6 +134755,8 @@ With six odd cycles in a factor, two complementary matching edges joining four o
 
 At oddness six and cyclic connectivity seven through nine, failure requires at least four pairs of marks isolated by cyclic cuts of size eight or ten for every marking of the four-pair theorem. A direct edge forces a four-cycle of ten-cuts. Repeated contacts along one factor cycle give a separate sufficient condition.
 
+At cyclic connectivity nine a direct edge between odd cycles forces a sharper condition for failure. Two of the required ten-cut shores must have a difference giving a one-mark nine-cut with at least 33 vertices per side. At seven and eight this holds under the additional girth and cut conditions of the difference theorem.
+
 One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.
 
 For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.
@@ -137740,6 +137742,20 @@ For odd rank-one twists the halving code is Reed–Muller. At four primes the ei
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Written proof. Internal Python 3.12.3 checks enumerate cuts using verified spanning trees and test eight sign choices on each of four graphs of cyclic connectivity at least seven. The factors have six odd cycles, without a claim of minimum oddness. No proof step depends on the examples.
+
+### COMB-FIVE-FLOW-NINE
+
+[A nine-cut forced by two ten-cuts at oddness six](combinatorics/FIVE_FLOW_NINE.md)
+
+**Exact scope:** Connected bridgeless loopless cubic multigraph of cyclic edge-connectivity at least seven and girth at least nine. A specified 2-factor has six odd cycles and a complementary matching edge e joins two of them. Use a marking as in Theorem 1 with first path e and no cyclic cut of size seven or eight closed on R. The girth and cut conditions hold automatically at cyclic connectivity nine. Failure of a five-flow forces four R-closed ten-cuts with six matching exits on the four prescribed pairs and at least 30 vertices per side. Two such shores sharing one mark have differences of order at least ten with boundary sizes nine and nine or eleven. The nine-cut isolates one of the four marks off e and has at least 33 vertices per side.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written reduction with an explicit finite table. Internal Python 3.12.3 replay checks the rational walk bounds, coverage by 25 cases and 2275 integer coefficient inequalities from the table. The checker does not verify the reduction from graph cuts.
 
 ### COMB-ODD-ORIENTATION
 

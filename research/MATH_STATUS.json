@@ -209161,6 +209161,43 @@
           "bounds": []
         },
         {
+          "id": "COMB-FIVE-FLOW-NINE",
+          "title": "A nine-cut forced by two ten-cuts at oddness six",
+          "state": "proved",
+          "scope": "Connected bridgeless loopless cubic multigraph of cyclic edge-connectivity at least seven and girth at least nine. A specified 2-factor has six odd cycles and a complementary matching edge e joins two of them. Use a marking as in Theorem 1 with first path e and no cyclic cut of size seven or eight closed on R. The girth and cut conditions hold automatically at cyclic connectivity nine. Failure of a five-flow forces four R-closed ten-cuts with six matching exits on the four prescribed pairs and at least 30 vertices per side. Two such shores sharing one mark have differences of order at least ten with boundary sizes nine and nine or eleven. The nine-cut isolates one of the four marks off e and has at least 33 vertices per side.",
+          "canonical_source": "combinatorics/FIVE_FLOW_NINE.md",
+          "checker": "combinatorics/replay/check_five_flow_nine.py",
+          "artifact_hash": "sha256:af417cdef4290db425f1fd7487e914cdb13cd7e3e2815adcc9c2990838292a82",
+          "evidence": [
+            "combinatorics/replay/check_five_flow_nine.py"
+          ],
+          "proof_type": "written proof with explicit finite cut inequalities",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written reduction with an explicit finite table. Internal Python 3.12.3 replay checks the rational walk bounds, coverage by 25 cases and 2275 integer coefficient inequalities from the table. The checker does not verify the reduction from graph cuts.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_NINE.md",
+              "sha256": "5a876bac920925d216219328e70368fd8222b2ebb5faeed6ba438226bfedee4f",
+              "locator": "Theorem 1, Sizes of shores through The cut sums, equations (1)–(5) and the table of 25 cases. Checking the argument and its limits for the weighted consequence."
+            },
+            {
+              "path": "combinatorics/replay/check_five_flow_nine.py",
+              "sha256": "af417cdef4290db425f1fd7487e914cdb13cd7e3e2815adcc9c2990838292a82",
+              "locator": "check_walks, check_faces, minimal_sets, verify and check_table"
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_FOUR_PAIRS.md",
+              "sha256": "3291dd60bd0a55abc49a6566fd3481aefdcb2e59fe553d85e2351049acbb2258",
+              "locator": "Marks and cuts, construction of the three paths and the four tips on cycles"
+            }
+          ],
+          "bounds": []
+        },
+        {
           "checker": null,
           "artifact_hash": null,
           "independent_replay": false,
@@ -215463,6 +215500,7 @@
         "For oddness 2m ≥ 4, a five-flow exists if cyclic connectivity exceeds 5m−4−(m−1)/2+√((m−1)log m). The exact pairing count gives 5m−6 from m = 14 and 5m−10 from m = 28. The same bounds apply to cuts separating two whole odd cycles of the chosen minimum factor.",
         "With six odd cycles in a factor, two complementary matching edges joining four of them suffice at cyclic connectivity seven. Three edges pairing all six suffice at six, including oddness six with μ₂ = 3. At seven through nine a counterexample of oddness six requires all direct adjacencies among the odd cycles of every minimum factor to lie in a star or triangle.",
         "At oddness six and cyclic connectivity seven through nine, failure requires at least four pairs of marks isolated by cyclic cuts of size eight or ten for every marking of the four-pair theorem. A direct edge forces a four-cycle of ten-cuts. Repeated contacts along one factor cycle give a separate sufficient condition.",
+        "At cyclic connectivity nine a direct edge between odd cycles forces a sharper condition for failure. Two of the required ten-cut shores must have a difference giving a one-mark nine-cut with at least 33 vertices per side. At seven and eight this holds under the additional girth and cut conditions of the difference theorem.",
         "One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.",
         "For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.",
         "Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.",
@@ -598395,9 +598433,14 @@
             "path": "combinatorics/FIVE_FLOW_FOUR_PAIRS.md",
             "sha256": "3291dd60bd0a55abc49a6566fd3481aefdcb2e59fe553d85e2351049acbb2258",
             "locator": "Theorems 1 and 2, the weighted cut condition (4) and Remaining range"
+          },
+          {
+            "path": "combinatorics/FIVE_FLOW_NINE.md",
+            "sha256": "5a876bac920925d216219328e70368fd8222b2ebb5faeed6ba438226bfedee4f",
+            "locator": "Theorem 1, Sizes of shores through The cut sums, equations (1)–(5) and the table of 25 cases. Checking the argument and its limits for the weighted consequence."
           }
         ],
-        "next_action": "In the reduced class apply the four-cut and pairing bounds. At oddness six a counterexample requires μ₂ ≥ 4. At seven through nine exclude the four required two-mark cuts for some marking, or force a passing test in their presence. A direct edge requires a four-cycle of ten-cuts with six matching exits. At six also treat two disjoint adjacencies with exceptional six-cuts."
+        "next_action": "In the reduced class apply the four-cut and pairing bounds. At oddness six with a direct edge and connectivity nine, exclude the required nine-cut differences for some marking or handle them in the sign tests. At seven and eight also treat smaller girth and cuts closed on R below nine. Without a direct edge use the four-pair alternatives. At six handle the exceptional six-cuts."
       },
       {
         "id": "GAP-COMB-FIVE-FLOW-DENSITY",
@@ -598455,9 +598498,14 @@
             "path": "combinatorics/FIVE_FLOW_FOUR_PAIRS.md",
             "sha256": "3291dd60bd0a55abc49a6566fd3481aefdcb2e59fe553d85e2351049acbb2258",
             "locator": "Theorems 1 and 2, the weighted cut condition (4) and Remaining range"
+          },
+          {
+            "path": "combinatorics/FIVE_FLOW_NINE.md",
+            "sha256": "5a876bac920925d216219328e70368fd8222b2ebb5faeed6ba438226bfedee4f",
+            "locator": "Theorem 1, Sizes of shores through The cut sums, equations (1)–(5) and the table of 25 cases. Checking the argument and its limits for the weighted consequence."
           }
         ],
-        "next_action": "Prove positive density below the four-cut and pairing bounds. With six odd cycles, handle the exceptional six-cuts and the surviving four-pair patterns at seven through nine when contacts do not suffice. For larger oddness control the joint failures or force a nonzero cubic remainder."
+        "next_action": "Prove positive density below the four-cut and pairing bounds. With six odd cycles address the nine-cut differences, the remaining four-pair patterns and the exceptional six-cuts. For larger oddness control the joint failures or force a nonzero cubic remainder."
       },
       {
         "id": "GAP-COMB-KERNEL-AFFINE",
@@ -912759,6 +912807,25 @@
         "assessment": "Count unsplit contact paths against the budget of at most seven matching exits, using cancellation on intact odd cycles for equality cases. Apply routing and lifting."
       },
       {
+        "id": "RULE-COMB-FIVE-FLOW-NINE",
+        "premises": [
+          "SRC-COMB-FIVE-FLOW-SIX-TYPES",
+          "COMB-FIVE-FLOW-ODD-SIX",
+          "SRC-COMB-FIVE-FLOW-ROUTING",
+          "SRC-COMB-FIVE-FLOW-COUNT",
+          "COMB-FIVE-FLOW-FOUR-PAIRS"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-NINE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_NINE.md",
+          "sha256": "5a876bac920925d216219328e70368fd8222b2ebb5faeed6ba438226bfedee4f",
+          "locator": "Theorem 1, Sizes of shores through The cut sums, equations (1)–(5) and the table of 25 cases. Checking the argument and its limits for the weighted consequence."
+        },
+        "assessment": "Use the marking construction of the four-pair theorem. Apply the classification, routing and lifting and exclude two disjoint direct edges. Four comparisons give ten-cuts. The walk bound, size dichotomy and table of cut sums force two large differences, one with nine exits."
+      },
+      {
         "id": "RULE-COMB-ODD-ORIENTATION",
         "premises": [
           "COMB-ODD-TWIST-GRAPH",
@@ -1083612,6 +1083679,14 @@
                 "COMB-FIVE-FLOW-FOUR-PAIRS",
                 "COMB-FIVE-FLOW-CONTACTS"
               ]
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_NINE.md",
+              "locator": "Introduction, Theorem 1.2 and Lemma 2.4",
+              "role": "context",
+              "nodes": [
+                "COMB-FIVE-FLOW-NINE"
+              ]
             }
           ]
         },
@@ -1083692,6 +1083767,14 @@
               "nodes": [
                 "COMB-FIVE-FLOW-FOUR-PAIRS",
                 "COMB-FIVE-FLOW-CONTACTS"
+              ]
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_NINE.md",
+              "locator": "Introduction, Theorem 2",
+              "role": "context",
+              "nodes": [
+                "COMB-FIVE-FLOW-NINE"
               ]
             }
           ]
@@ -1083800,6 +1083883,14 @@
               "nodes": [
                 "SRC-COMB-FIVE-FLOW-SHORES",
                 "COMB-FIVE-FLOW-FOUR-CUTS"
+              ]
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_NINE.md",
+              "locator": "Sizes of shores, odd-girth walk bound before (2)",
+              "role": "context",
+              "nodes": [
+                "COMB-FIVE-FLOW-NINE"
               ]
             }
           ]
@@ -1482789,6 +1482880,50 @@
           "dependencies": [],
           "gaps": [],
           "explanation": "Internal connectivity and two-mark cut checks by spanning tree enumeration, contact subpaths and sign tests on four explicit graphs.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/FIVE_FLOW_NINE.md",
+          "sha256": "5a876bac920925d216219328e70368fd8222b2ebb5faeed6ba438226bfedee4f",
+          "role": "proof",
+          "claims": [
+            "COMB-FIVE-FLOW-NINE"
+          ],
+          "dependencies": [
+            "SRC-COMB-FIVE-FLOW-SIX-TYPES",
+            "COMB-FIVE-FLOW-ODD-SIX",
+            "SRC-COMB-FIVE-FLOW-ROUTING",
+            "SRC-COMB-FIVE-FLOW-COUNT",
+            "COMB-FIVE-FLOW-FOUR-PAIRS"
+          ],
+          "gaps": [
+            "GAP-COMB-TUTTE-FIVE-FLOW",
+            "GAP-COMB-FIVE-FLOW-DENSITY"
+          ],
+          "explanation": "Four sign comparisons for a prescribed direct edge. Sizes of shores and the finite cut inequalities force a large nine-cut as a difference.",
+          "statements": [
+            {
+              "locator": "Theorem 1 (difference of ten-cuts).** Suppose \\(G\\) has girth at",
+              "kind": "theorem",
+              "line": 30,
+              "title": "Theorem 1 (difference of ten-cuts).** Suppose \\(G\\) has girth at",
+              "nodes": [
+                "COMB-FIVE-FLOW-NINE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_five_flow_nine.py",
+          "sha256": "af417cdef4290db425f1fd7487e914cdb13cd7e3e2815adcc9c2990838292a82",
+          "role": "evidence",
+          "claims": [
+            "COMB-FIVE-FLOW-NINE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Rational walk bounds, enumeration of the two groups of cases, and exact coefficient and margin checks using the proof table.",
           "statements": []
         },
         {
