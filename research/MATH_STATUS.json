@@ -208498,6 +208498,117 @@
           ]
         },
         {
+          "id": "COMB-FIVE-FLOW-ORTHOGONAL",
+          "title": "Binary orthogonality of failing path signs for five-flows",
+          "state": "proved",
+          "scope": "Connected bridgeless loopless cubic multigraph with a specified spanning 2-factor having 2m odd cycles, m ≥ 2, and cyclic edge-connectivity ≥ K = 5m−4. With the marks, matchings and cycle signs fixed as in (1), all failures for even m have the same weight parity. For odd m the failures of either parity lie in a translate of a self-orthogonal binary subspace, at most 2^((m−1)/2) in each class.",
+          "canonical_source": "combinatorics/FIVE_FLOW_SIGNS.md",
+          "checker": "combinatorics/replay/check_five_flow_signs.py",
+          "artifact_hash": "sha256:0ff9576c5e07e77734577e3dc1aa6360a908c446788da6127783b97389b14edd",
+          "evidence": [
+            "combinatorics/replay/check_five_flow_signs.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument. Internal Python 3.12.3 controls check the arithmetic for 2 ≤ m ≤ 20 and all four path masks on a 36-vertex graph. The graph has a cyclic six-cut, checked against 384167 tree subsets. Three masks give full words. Exact controls also check the walk estimates and all 120 inclusion-minimal terminal sets on the four-dimensional cube. The general proof uses no enumeration.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_SIGNS.md",
+              "sha256": "c2a9cca8cb219af104f9c78852ffc820d125f9eea38d2c722c0c4d177db6e1f6",
+              "locator": "Lemma 3 and Comparing failures, equations (2)–(5)"
+            }
+          ],
+          "bounds": []
+        },
+        {
+          "id": "COMB-FIVE-FLOW-SIGNS",
+          "title": "Five-flows at cyclic connectivity 5m−4 for 2m odd cycles",
+          "state": "proved",
+          "scope": "Connected bridgeless loopless cubic multigraph with a specified spanning 2-factor having 2m odd cycles, m ≥ 2, and cyclic edge-connectivity ≥ K = 5m−4. At most two prescribed sign tests for even m and three for odd m suffice to construct a nowhere-zero five-flow. With q cycle components of the two matchings the count satisfies (7), giving positive relative prime density and a nonzero cubic remainder.",
+          "canonical_source": "combinatorics/FIVE_FLOW_SIGNS.md",
+          "checker": "combinatorics/replay/check_five_flow_signs.py",
+          "artifact_hash": "sha256:0ff9576c5e07e77734577e3dc1aa6360a908c446788da6127783b97389b14edd",
+          "evidence": [
+            "combinatorics/replay/check_five_flow_signs.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument. Internal Python 3.12.3 controls check the arithmetic for 2 ≤ m ≤ 20 and all four path masks on a 36-vertex graph. The graph has a cyclic six-cut, checked against 384167 tree subsets. Three masks give full words. Exact controls also check the walk estimates and all 120 inclusion-minimal terminal sets on the four-dimensional cube. The general proof uses no enumeration.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_SIGNS.md",
+              "sha256": "c2a9cca8cb219af104f9c78852ffc820d125f9eea38d2c722c0c4d177db6e1f6",
+              "locator": "Theorem 1, From signs to flows and The prescribed tests, equations (1) and (6)–(7)"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Sufficient cyclic edge-connectivity for a nowhere-zero five-flow",
+              "domain": "Connected bridgeless loopless cubic multigraph with a spanning 2-factor containing 2m odd cycles, m ≥ 2",
+              "units": "edges",
+              "sense": "lower",
+              "expression": "5m−4"
+            },
+            {
+              "quantity": "Number of full mod-five flow words",
+              "domain": "Connected bridgeless loopless cubic multigraph with a specified spanning 2-factor having 2m odd cycles, m ≥ 2, and cyclic edge-connectivity ≥ K = 5m−4, with q cycles in the union of the two matchings",
+              "units": "mod-five flows",
+              "sense": "lower",
+              "expression": "2^q times 2^(m−1) for even m or 2^q times (2^m−2^((m+1)/2)) for odd m"
+            }
+          ]
+        },
+        {
+          "id": "COMB-FIVE-FLOW-FOUR-CUTS",
+          "title": "Four cuts force a five-flow at cyclic connectivity 5m−5",
+          "state": "proved",
+          "scope": "Connected bridgeless loopless cubic multigraph with a specified spanning 2-factor having 2m odd cycles, m ≥ 3, and cyclic edge-connectivity ≥ 5m−5. For any fixed starting signs at least one of (8) passes, giving a nowhere-zero five-flow and at least 2^(q+m−2) full words with q cycles in the union of the two matchings. Dividing by 5^β gives a positive relative prime density bound.",
+          "canonical_source": "combinatorics/FIVE_FLOW_SIGNS.md",
+          "checker": "combinatorics/replay/check_five_flow_signs.py",
+          "artifact_hash": "sha256:0ff9576c5e07e77734577e3dc1aa6360a908c446788da6127783b97389b14edd",
+          "evidence": [
+            "combinatorics/replay/check_five_flow_signs.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument. Internal Python 3.12.3 controls check the arithmetic for 2 ≤ m ≤ 20 and all four path masks on a 36-vertex graph. The graph has a cyclic six-cut, checked against 384167 tree subsets. Three masks give full words. Exact controls also check the walk estimates and all 120 inclusion-minimal terminal sets on the four-dimensional cube. The general proof uses no enumeration.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_SIGNS.md",
+              "sha256": "c2a9cca8cb219af104f9c78852ffc820d125f9eea38d2c722c0c4d177db6e1f6",
+              "locator": "Theorem 4, Four cuts at one less connectivity, equations (8)–(11), From signs to flows and the proof of Lemma 2"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Sufficient cyclic edge-connectivity for a nowhere-zero five-flow",
+              "domain": "Connected bridgeless loopless cubic multigraph with a spanning 2-factor containing 2m odd cycles, m ≥ 3",
+              "units": "edges",
+              "sense": "lower",
+              "expression": "5m−5"
+            },
+            {
+              "quantity": "Number of full mod-five flow words",
+              "domain": "Connected bridgeless loopless cubic multigraph with a specified spanning 2-factor having 2m odd cycles, m ≥ 3, and cyclic edge-connectivity ≥ 5m−5, with q cycles in the union of the two matchings",
+              "units": "mod-five flows",
+              "sense": "lower",
+              "expression": "2^(q+m−2)"
+            }
+          ]
+        },
+        {
           "checker": null,
           "artifact_hash": null,
           "independent_replay": false,
@@ -214796,6 +214907,7 @@
         "In a simple cubic graph five-flow positivity is detected by two linear tests on crossed reconnections. Zero-sum partition identities and nonnegativity force extension through cycles of length at most eleven. At all greater lengths formal tables permit both obstructions around the entire cycle. Realization by graphs is unresolved.",
         "A smallest simple cubic counterexample with minimum cyclic cut size six forces signed linear equations on smaller matching and possibly two-star closures. The two-table step uses exact real linear arithmetic. For any connected loopless graph with a full five-flow, a bipartite graph of strong components preserves the codimension of the full words after projection.",
         "On 2n vertices the cubic reduction tests full five-flows by n−1 remaining edge factors. The weighted moment test sees orders zero through three. Higher finite orders give positive counts, and only infinite order means no passing word. Excluding infinite order in general remains open.",
+        "For a connected bridgeless cubic graph of oddness 2m ≥ 6, cyclic connectivity at least 5m−5 suffices for a five-flow by four sign choices given a minimum factor. At 5m−4 up to three tests suffice for m ≥ 2. In the reduced class oddness six still leaves cyclic connectivity six through nine.",
         "One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.",
         "For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.",
         "Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.",
@@ -597488,6 +597600,24 @@
         "evidence_type": "exact_computation"
       },
       {
+        "id": "SRC-COMB-FIVE-FLOW-SHORES",
+        "title": "The shores of a failing alternating path sign choice",
+        "scope": "Connected bridgeless loopless cubic multigraph with a specified spanning 2-factor having 2m odd cycles, m ≥ 2, and cyclic edge-connectivity ≥ K = 5m−4. Each failure of (1) has cut size K with 3m−2 complementary matching edges and 2m−2 factor matching edges. Its positive shore has exactly the positive marks, and each shore has at least 3K−8 vertices for m ≥ 3 and nine for m = 2.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/FIVE_FLOW_SIGNS.md",
+            "sha256": "c2a9cca8cb219af104f9c78852ffc820d125f9eea38d2c722c0c4d177db6e1f6",
+            "locator": "From signs to flows, Lemma 2 and The cut at equality"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
         "id": "GAP-COMB-TUTTE-FIVE-FLOW",
         "title": "Tutte’s five-flow conjecture",
         "scope": "Every finite bridgeless multigraph has an integer circulation with absolute values from one to four.",
@@ -597523,9 +597653,14 @@
             "path": "combinatorics/FIVE_FLOW_CUBICS.md",
             "sha256": "d36a9a4563db6d7bd88b58e2ecd95f216a5356968b3ffe74e2bbd7d0231a52bc",
             "locator": "Theorems 1–2 and Application to the blocking problem"
+          },
+          {
+            "path": "combinatorics/FIVE_FLOW_SIGNS.md",
+            "sha256": "c2a9cca8cb219af104f9c78852ffc820d125f9eea38d2c722c0c4d177db6e1f6",
+            "locator": "Theorems 1 and 4, Lemma 3 and Remaining range"
           }
         ],
-        "next_action": "In the cubic reduction prove that the product Q of the remaining n−1 edge readings survives the triangular cubics, or force a nonzero signed remainder at some crossed reconnection. Vanishing modulo the fourth power of the root misses higher orders. At a cyclic six-edge cut the matching and star closures give further necessary equations."
+        "next_action": "In the reduced class it suffices to treat 6 ≤ cyclic connectivity ≤ 5ω/2−6. For oddness six this leaves six through nine. At connectivity 5ω/2−6 the four cuts could have eight excess edges while Theorem 4 forces only five at its threshold. Force a passing sign choice or a nonzero cubic remainder in the remaining range."
       },
       {
         "id": "GAP-COMB-FIVE-FLOW-DENSITY",
@@ -597563,9 +597698,14 @@
             "path": "combinatorics/FIVE_FLOW_CUBICS.md",
             "sha256": "d36a9a4563db6d7bd88b58e2ecd95f216a5356968b3ffe74e2bbd7d0231a52bc",
             "locator": "Theorems 1–2 and Application to the blocking problem"
+          },
+          {
+            "path": "combinatorics/FIVE_FLOW_SIGNS.md",
+            "sha256": "c2a9cca8cb219af104f9c78852ffc820d125f9eea38d2c722c0c4d177db6e1f6",
+            "locator": "Theorems 1 and 4, Lemma 3 and Remaining range"
           }
         ],
-        "next_action": "Prove that a crossed linear test has finite order at some edge in the reduced cubic class. A nonzero weighted moment suffices. Higher finite orders still give positive counts and hence positive relative density."
+        "next_action": "For oddness ω ≥ 6, four path sign tests give positive relative density at cyclic connectivity at least 5ω/2−5. Prove a nonzero cubic remainder below this threshold in the reduced class, for instance by a crossed linear test of finite order."
       },
       {
         "id": "GAP-COMB-KERNEL-AFFINE",
@@ -911470,6 +911610,55 @@
         "assessment": "Multiply by divisors of the complementary monomial and count independent leading terms. Each independent vanishing linear test consumes a distinct exponent two. Apply to the deletion, reconnection and closure criteria."
       },
       {
+        "id": "RULE-COMB-FIVE-FLOW-ORTHOGONAL",
+        "premises": [
+          "SRC-COMB-FIVE-FLOW-SHORES"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-ORTHOGONAL",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_SIGNS.md",
+          "sha256": "c2a9cca8cb219af104f9c78852ffc820d125f9eea38d2c722c0c4d177db6e1f6",
+          "locator": "Lemma 3 and Comparing failures, equations (2)–(5)"
+        },
+        "assessment": "Parity forces one difference below the cyclic cut threshold. Order the shores by size and apply cut submodularity twice to obtain orthogonality in each parity class when m is odd."
+      },
+      {
+        "id": "RULE-COMB-FIVE-FLOW-SIGNS",
+        "premises": [
+          "COMB-FIVE-FLOW-ORTHOGONAL",
+          "SRC-COMB-FIVE-FLOW-COUNT",
+          "COMB-FIVE-FLOW-CUBICS",
+          "COMB-FIVE-FLOW-PRIMES"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-SIGNS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_SIGNS.md",
+          "sha256": "c2a9cca8cb219af104f9c78852ffc820d125f9eea38d2c722c0c4d177db6e1f6",
+          "locator": "Theorem 1, From signs to flows and The prescribed tests, equations (1) and (6)–(7)"
+        },
+        "assessment": "The indicated two or three masks contradict simultaneous failure. Route integral demands of capacity three for a passing mask and recover the signs from the full word. Apply the counting, cubic and prime identities."
+      },
+      {
+        "id": "RULE-COMB-FIVE-FLOW-FOUR-CUTS",
+        "premises": [
+          "SRC-COMB-FIVE-FLOW-COUNT",
+          "COMB-FIVE-FLOW-PRIMES"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-FOUR-CUTS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_SIGNS.md",
+          "sha256": "c2a9cca8cb219af104f9c78852ffc820d125f9eea38d2c722c0c4d177db6e1f6",
+          "locator": "Theorem 4, Four cuts at one less connectivity, equations (8)–(11), From signs to flows and the proof of Lemma 2"
+        },
+        "assessment": "Apply the cut calculation from the proof of Lemma 2 with the weaker connectivity, then the edge walk count and a map from the four-dimensional cube to a tree. The four pulled-back cuts and odd degrees require at least 4L+5 edges but only 4L+4 are available. The argument does not assume Lemma 2 at weaker connectivity."
+      },
+      {
         "id": "RULE-COMB-ODD-ORIENTATION",
         "premises": [
           "COMB-ODD-TWIST-GRAPH",
@@ -1082128,13 +1082317,15 @@
           "identifiers": {},
           "urls": [
             "https://iris.univr.it/retrieve/e14ff6e5-5f7a-0209-e053-6605fe0ad24c/18_11_2015_5_Flow_odd_4_revised.pdf#page=2",
-            "https://doi.org/10.1002/jgt.22065"
+            "https://doi.org/10.1002/jgt.22065",
+            "https://arxiv.org/pdf/1412.5398#page=3",
+            "https://arxiv.org/pdf/1412.5398#page=4"
           ],
           "local_sources": [],
           "verification": "source_read",
           "resource_type": "paper",
           "title_status": "source_title",
-          "verification_basis": "Inspected the cyclic connectivity six and oddness at most four hypotheses and the minimum counterexample corollary.",
+          "verification_basis": "Inspected the cyclic connectivity six and oddness at most four hypotheses and the minimum counterexample corollary. Read arXiv:1412.5398v1, Theorem 2.1, Lemmas 2.3–2.4 and the comparison of two path signs in Section 3.",
           "uses": [
             {
               "path": "combinatorics/FIVE_FLOW_MOMENTS.md",
@@ -1082143,6 +1082334,17 @@
               "nodes": [
                 "COMB-FIVE-FLOW-TANGENT-MOMENTS",
                 "GAP-COMB-TUTTE-FIVE-FLOW"
+              ]
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_SIGNS.md",
+              "locator": "Introduction and From signs to flows, Theorem 2.1, Lemmas 2.3–2.4 and Section 3",
+              "role": "context",
+              "nodes": [
+                "SRC-COMB-FIVE-FLOW-SHORES",
+                "COMB-FIVE-FLOW-ORTHOGONAL",
+                "COMB-FIVE-FLOW-SIGNS",
+                "COMB-FIVE-FLOW-FOUR-CUTS"
               ]
             }
           ]
@@ -1082159,7 +1082361,7 @@
           "verification": "source_read",
           "resource_type": "paper",
           "title_status": "source_title",
-          "verification_basis": "Checked the sufficient condition in terms of oddness and cuts of a minimum 2-factor. It is separate from the smallest counterexample reduction.",
+          "verification_basis": "Checked the sufficient condition in terms of oddness and cuts of a minimum 2-factor. It is separate from the smallest counterexample reduction. Read Theorem 1 in the v2 PDF and the alternating path construction and the cut bound of Proposition 1.",
           "uses": [
             {
               "path": "combinatorics/FIVE_FLOW_MOMENTS.md",
@@ -1082167,6 +1082369,17 @@
               "role": "context",
               "nodes": [
                 "GAP-COMB-TUTTE-FIVE-FLOW"
+              ]
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_SIGNS.md",
+              "locator": "Introduction and The cut at equality, Theorems 1–2 and Section 3",
+              "role": "context",
+              "nodes": [
+                "SRC-COMB-FIVE-FLOW-SHORES",
+                "COMB-FIVE-FLOW-ORTHOGONAL",
+                "COMB-FIVE-FLOW-SIGNS",
+                "COMB-FIVE-FLOW-FOUR-CUTS"
               ]
             }
           ]
@@ -1082250,6 +1082463,31 @@
               "role": "context",
               "nodes": [
                 "COMB-FIVE-FLOW-CUBICS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-AHL-MOORE",
+          "title": "The Moore bound for irregular graphs",
+          "citation": "N. Alon, S. Hoory and N. Linial, The Moore bound for irregular graphs (2002), Theorem 1.",
+          "identifiers": {},
+          "urls": [
+            "https://web.math.princeton.edu/~nalon/PDFS/ahl1.pdf#page=2"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read the average degree statement and the odd girth Moore sum. The special walk estimate for degrees two and three is proved in the note.",
+          "uses": [
+            {
+              "path": "combinatorics/FIVE_FLOW_SIGNS.md",
+              "locator": "Lemma 2 and Theorem 4, the walk counts for a shore",
+              "role": "context",
+              "nodes": [
+                "SRC-COMB-FIVE-FLOW-SHORES",
+                "COMB-FIVE-FLOW-FOUR-CUTS"
               ]
             }
           ]
@@ -1480807,6 +1481045,83 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "combinatorics/FIVE_FLOW_SIGNS.md",
+          "sha256": "c2a9cca8cb219af104f9c78852ffc820d125f9eea38d2c722c0c4d177db6e1f6",
+          "role": "proof",
+          "claims": [
+            "SRC-COMB-FIVE-FLOW-SHORES",
+            "COMB-FIVE-FLOW-ORTHOGONAL",
+            "COMB-FIVE-FLOW-SIGNS",
+            "COMB-FIVE-FLOW-FOUR-CUTS"
+          ],
+          "dependencies": [
+            "SRC-COMB-FIVE-FLOW-COUNT",
+            "COMB-FIVE-FLOW-CUBICS",
+            "COMB-FIVE-FLOW-PRIMES"
+          ],
+          "gaps": [
+            "GAP-COMB-TUTTE-FIVE-FLOW",
+            "GAP-COMB-FIVE-FLOW-DENSITY"
+          ],
+          "explanation": "Minimum cyclic cuts from failed path signs, parity of corners, self-orthogonality of the failures and the four-cut argument at one lower connectivity.",
+          "statements": [
+            {
+              "locator": "Theorem 1 (path signs).** If every cyclic cut has size at least",
+              "kind": "theorem",
+              "line": 24,
+              "title": "Theorem 1 (path signs).** If every cyclic cut has size at least",
+              "nodes": [
+                "COMB-FIVE-FLOW-SIGNS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma 2 (shape and size).** Under the hypotheses of Theorem 1,",
+              "kind": "lemma",
+              "line": 91,
+              "title": "Lemma 2 (shape and size).** Under the hypotheses of Theorem 1,",
+              "nodes": [
+                "SRC-COMB-FIVE-FLOW-SHORES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma 3 (parity and orthogonality).** Under the hypotheses of",
+              "kind": "lemma",
+              "line": 163,
+              "title": "Lemma 3 (parity and orthogonality).** Under the hypotheses of",
+              "nodes": [
+                "COMB-FIVE-FLOW-ORTHOGONAL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 4 (four tests).** Let \\(m\\ge3\\) and suppose all cyclic cuts",
+              "kind": "theorem",
+              "line": 276,
+              "title": "Theorem 4 (four tests).** Let \\(m\\ge3\\) and suppose all cyclic cuts",
+              "nodes": [
+                "COMB-FIVE-FLOW-FOUR-CUTS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_five_flow_signs.py",
+          "sha256": "0ff9576c5e07e77734577e3dc1aa6360a908c446788da6127783b97389b14edd",
+          "role": "evidence",
+          "claims": [
+            "COMB-FIVE-FLOW-ORTHOGONAL",
+            "COMB-FIVE-FLOW-SIGNS",
+            "COMB-FIVE-FLOW-FOUR-CUTS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Internal controls for the endpoint arithmetic, cube maps, the masks and a sign choice failing on a cyclically six-edge-connected graph with a different choice passing.",
+          "statements": []
         },
         {
           "path": "combinatorics/replay/check_five_flow_cubics.py",

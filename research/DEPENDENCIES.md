@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 25422 claim/source nodes, 19981 implication rules and 158 documented equivalence components. conditional: 316; falsified: 56; open: 1066; proved: 23984.
+The graph contains 25426 claim/source nodes, 19984 implication rules and 158 documented equivalence components. conditional: 316; falsified: 56; open: 1066; proved: 23988.
 
 The complete endpoint inventory contains 1282 records. Curated topic obligation lists omit 162 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -15437,6 +15437,8 @@ A smallest simple cubic counterexample with minimum cyclic cut size six forces s
 
 On 2n vertices the cubic reduction tests full five-flows by n−1 remaining edge factors. The weighted moment test sees orders zero through three. Higher finite orders give positive counts, and only infinite order means no passing word. Excluding infinite order in general remains open.
 
+For a connected bridgeless cubic graph of oddness 2m ≥ 6, cyclic connectivity at least 5m−5 suffices for a five-flow by four sign choices given a minimum factor. At 5m−4 up to three tests suffice for m ≥ 2. In the reduced class oddness six still leaves cyclic connectivity six through nine.
+
 One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.
 
 For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.
@@ -15692,6 +15694,9 @@ For odd rank-one twists the halving code is Reed–Muller. At four primes the ei
 | [COMB-FIVE-FLOW-CUBICS](combinatorics/FIVE_FLOW_CUBICS.md) | proved | complete | none in declared routes |
 | [COMB-FIVE-FLOW-ORDER](combinatorics/FIVE_FLOW_CUBICS.md) | proved | complete | none in declared routes |
 | [COMB-FIVE-FLOW-ESCAPE](combinatorics/FIVE_FLOW_CUBICS.md) | proved | partial | none in declared routes |
+| [COMB-FIVE-FLOW-ORTHOGONAL](combinatorics/FIVE_FLOW_SIGNS.md) | proved | complete | none in declared routes |
+| [COMB-FIVE-FLOW-SIGNS](combinatorics/FIVE_FLOW_SIGNS.md) | proved | complete | none in declared routes |
+| [COMB-FIVE-FLOW-FOUR-CUTS](combinatorics/FIVE_FLOW_SIGNS.md) | proved | complete | none in declared routes |
 | [COMB-ODD-ORIENTATION](combinatorics/ODD_PRIME_ORIENTATION.md) | proved | partial | none in declared routes |
 | [COMB-ODD-THETA-TESTS](combinatorics/ODD_PRIME_ORIENTATION.md) | proved | partial | none in declared routes |
 | [COMB-THETA-NONZERO-LAWS](combinatorics/THETA_GRAPH.md) | proved | partial | none in declared routes |
@@ -16439,7 +16444,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 86 routes (584 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 86 routes (588 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

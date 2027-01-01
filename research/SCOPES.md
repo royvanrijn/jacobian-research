@@ -134719,6 +134719,8 @@ A smallest simple cubic counterexample with minimum cyclic cut size six forces s
 
 On 2n vertices the cubic reduction tests full five-flows by n−1 remaining edge factors. The weighted moment test sees orders zero through three. Higher finite orders give positive counts, and only infinite order means no passing word. Excluding infinite order in general remains open.
 
+For a connected bridgeless cubic graph of oddness 2m ≥ 6, cyclic connectivity at least 5m−5 suffices for a five-flow by four sign choices given a minimum factor. At 5m−4 up to three tests suffice for m ≥ 2. In the reduced class oddness six still leaves cyclic connectivity six through nine.
+
 One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.
 
 For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.
@@ -137536,6 +137538,48 @@ For odd rank-one twists the halving code is Reed–Muller. At four primes the ei
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Written argument. Internal Python 3.12.3 controls on five graphs compare algebra ranks with enumeration and the weighted coefficient identity on every basis monomial. The cases include nonreduced factors and a ring where the moment test vanishes. No computation is required for the general proof.
+
+### COMB-FIVE-FLOW-ORTHOGONAL
+
+[Binary orthogonality of failing path signs for five-flows](combinatorics/FIVE_FLOW_SIGNS.md)
+
+**Exact scope:** Connected bridgeless loopless cubic multigraph with a specified spanning 2-factor having 2m odd cycles, m ≥ 2, and cyclic edge-connectivity ≥ K = 5m−4. With the marks, matchings and cycle signs fixed as in (1), all failures for even m have the same weight parity. For odd m the failures of either parity lie in a translate of a self-orthogonal binary subspace, at most 2^((m−1)/2) in each class.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument. Internal Python 3.12.3 controls check the arithmetic for 2 ≤ m ≤ 20 and all four path masks on a 36-vertex graph. The graph has a cyclic six-cut, checked against 384167 tree subsets. Three masks give full words. Exact controls also check the walk estimates and all 120 inclusion-minimal terminal sets on the four-dimensional cube. The general proof uses no enumeration.
+
+### COMB-FIVE-FLOW-SIGNS
+
+[Five-flows at cyclic connectivity 5m−4 for 2m odd cycles](combinatorics/FIVE_FLOW_SIGNS.md)
+
+**Exact scope:** Connected bridgeless loopless cubic multigraph with a specified spanning 2-factor having 2m odd cycles, m ≥ 2, and cyclic edge-connectivity ≥ K = 5m−4. At most two prescribed sign tests for even m and three for odd m suffice to construct a nowhere-zero five-flow. With q cycle components of the two matchings the count satisfies (7), giving positive relative prime density and a nonzero cubic remainder.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument. Internal Python 3.12.3 controls check the arithmetic for 2 ≤ m ≤ 20 and all four path masks on a 36-vertex graph. The graph has a cyclic six-cut, checked against 384167 tree subsets. Three masks give full words. Exact controls also check the walk estimates and all 120 inclusion-minimal terminal sets on the four-dimensional cube. The general proof uses no enumeration.
+
+### COMB-FIVE-FLOW-FOUR-CUTS
+
+[Four cuts force a five-flow at cyclic connectivity 5m−5](combinatorics/FIVE_FLOW_SIGNS.md)
+
+**Exact scope:** Connected bridgeless loopless cubic multigraph with a specified spanning 2-factor having 2m odd cycles, m ≥ 3, and cyclic edge-connectivity ≥ 5m−5. For any fixed starting signs at least one of (8) passes, giving a nowhere-zero five-flow and at least 2^(q+m−2) full words with q cycles in the union of the two matchings. Dividing by 5^β gives a positive relative prime density bound.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument. Internal Python 3.12.3 controls check the arithmetic for 2 ≤ m ≤ 20 and all four path masks on a 36-vertex graph. The graph has a cyclic six-cut, checked against 384167 tree subsets. Three masks give full words. Exact controls also check the walk estimates and all 120 inclusion-minimal terminal sets on the four-dimensional cube. The general proof uses no enumeration.
 
 ### COMB-ODD-ORIENTATION
 
