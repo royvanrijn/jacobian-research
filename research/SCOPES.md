@@ -134246,7 +134246,7 @@ A strict projective witness requires at least 40 points, rank at least twelve an
 
 At degrees five and five or five and six a prescribed transfer can lie in a bad exterior class even when a transfer with identical contacts succeeds. A single deletion class can fail at both low neighbours. Bad classes containing transfers have at least 72 and 104 members respectively. Choosing a successful class without a catalogue remains open.
 
-The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers require at least twelve vertices of degree seven through eleven with at least two high neighbours. Higher leaves are absorbed in the path sum. Components of sevens with no high triangles contribute at most zero by the cycle and transfer arguments. A least counterexample must have a vertex of degree at least eight or a triangle in the high graph with a vertex of degree at least three in that graph. The general charge sum remains open.
+The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers require at least twelve vertices of degree seven through eleven with at least two high neighbours. Higher leaves are absorbed in the path sum. Among components consisting entirely of sevens, only a seven incident with both triangular and nontriangular high edges can contribute positive charge in the combined bound. If there are no larger degrees, at least eight such sevens are needed. The general charge sum remains open.
 
 ### COMB-PETERSEN-52
 
@@ -137345,6 +137345,34 @@ The rank-four weights give a strict comparison at every positively charged verte
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal calculation of 90 further disks with 55 complete rankings and 35 missing required errors. The proof combines simultaneous cycle savings, continuation and bounds on shared deficits. Components with higher degrees or a high triangle meeting a branch remain open.
+
+### COMB-KEMPE-TRIANGLE
+
+[Accounting on triangles of high vertices](combinatorics/KEMPE_TRIANGLE.md)
+
+**Exact scope:** In a least triangulated counterexample the branch sum can omit sevens incident only with triangular high edges. It need only count components meeting a seven with both kinds of high edge or a vertex of degree at least eight. A seven with both kinds contributes at most three, improving to one if it has five high neighbours.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal replay of single-star tests, 308 ordered boundary pairs covered by 28 masks, and 18,474 ordered corner triples reduced to 38 disks and nine refinements. The written argument groups contributions to a high triangle and bounds receipts in mixed components.
+
+### COMB-KEMPE-BOUNDARY
+
+[Sevens incident with both kinds of high edge](combinatorics/KEMPE_BOUNDARY.md)
+
+**Exact scope:** If every high vertex in a least triangulated counterexample is a seven, at least eight high vertices each meet both an edge on a high triangle and one on no high triangle. The sum of six minus the number of high neighbours over these mixed vertices is at least 24.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written combination of the cycle savings, directed paths and corner estimates. Only uses previously tested disk exclusions. Positive charge at these mixed vertices and in components with larger degrees remains possible.
 
 ### COMB-PARITY-JOINS
 
