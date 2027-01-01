@@ -202,6 +202,9 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Signed linear equations forced by a cyclic six-edge cut | Internal result | proved | [Source](FIVE_FLOW_SIX.md) |
 | An exact reduction of the span of nowhere-zero five-flows | Internal result | proved | [Source](FIVE_FLOW_SIX.md) |
 | Moment and cut constraints on the smaller six-edge closures | Internal result | proved | [Source](FIVE_FLOW_SIX.md) |
+| An exact five-flow test with n−1 remaining edge factors | Internal result | proved | [Source](FIVE_FLOW_CUBICS.md) |
+| The first nonzero five-flow moment and the loss of degree | Internal result | proved | [Source](FIVE_FLOW_CUBICS.md) |
+| Support and span of the words passing a five-flow test | Internal result | proved | [Source](FIVE_FLOW_CUBICS.md) |
 | Recovering Pfaffian orientations from pair and quadruple vanishing | Internal result | proved | [Source](ODD_PRIME_ORIENTATION.md) |
 | Ternary support and sign obstructions for two weight-3/2 forms | Internal result | proved | [Source](ODD_PRIME_ORIENTATION.md) |
 | Uniform codeword laws with all coefficients nonzero | Internal result | proved | [Source](THETA_GRAPH.md) |
@@ -436,6 +439,7 @@ Scope limits:
 - A cubic counterexample with a five-flow on every smoothed deletion would require a strict quadratic moment rank defect and exponentially many projective tangent words at every edge. A superposition family of cyclic connectivity six and unbounded oddness admits arbitrary forbidden edge values. The general blocking problem stays open.
 - In a simple cubic graph five-flow positivity is detected by two linear tests on crossed reconnections. Zero-sum partition identities and nonnegativity force extension through cycles of length at most eleven. At all greater lengths formal tables permit both obstructions around the entire cycle. Realization by graphs is unresolved.
 - A smallest simple cubic counterexample with minimum cyclic cut size six forces signed linear equations on smaller matching and possibly two-star closures. The two-table step uses exact real linear arithmetic. For any connected loopless graph with a full five-flow, a bipartite graph of strong components preserves the codimension of the full words after projection.
+- On 2n vertices the cubic reduction tests full five-flows by n−1 remaining edge factors. The weighted moment test sees orders zero through three. Higher finite orders give positive counts, and only infinite order means no passing word. Excluding infinite order in general remains open.
 - One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.
 - For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.
 - Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.

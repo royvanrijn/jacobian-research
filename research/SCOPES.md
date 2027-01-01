@@ -134717,6 +134717,8 @@ In a simple cubic graph five-flow positivity is detected by two linear tests on 
 
 A smallest simple cubic counterexample with minimum cyclic cut size six forces signed linear equations on smaller matching and possibly two-star closures. The two-table step uses exact real linear arithmetic. For any connected loopless graph with a full five-flow, a bipartite graph of strong components preserves the codimension of the full words after projection.
 
+On 2n vertices the cubic reduction tests full five-flows by n−1 remaining edge factors. The weighted moment test sees orders zero through three. Higher finite orders give positive counts, and only infinite order means no passing word. Excluding infinite order in general remains open.
+
 One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.
 
 For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.
@@ -137492,6 +137494,48 @@ For odd rank-one twists the halving code is Reed–Muller. At four primes the ei
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Written consequence of the span formula, the orientation criterion and the weighted moment identity. The existence of the forced closures in the stated cases relies on the solver.
+
+### COMB-FIVE-FLOW-CUBICS
+
+[An exact five-flow test with n−1 remaining edge factors](combinatorics/FIVE_FLOW_CUBICS.md)
+
+**Exact scope:** For a connected bridgeless loopless cubic multigraph on 2n vertices, choose the triangular cubics (1) over F₅. With Q the product of the remaining n−1 readings, the rank of multiplication by QA after root normalization counts projective full words with A nonzero for every homogeneous test A. Existence is equivalent to nonzero homogeneous remainder, even with nilpotents in the normalized algebra.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument. Internal Python 3.12.3 controls on five graphs compare algebra ranks with enumeration and the weighted coefficient identity on every basis monomial. The cases include nonreduced factors and a ring where the moment test vanishes. No computation is required for the general proof.
+
+### COMB-FIVE-FLOW-ORDER
+
+[The first nonzero five-flow moment and the loss of degree](combinatorics/FIVE_FLOW_CUBICS.md)
+
+**Exact scope:** In the cubic reduction for 2n vertices, a degree-j test A of finite root order s has first nonzero normalized weighted moment in degree n+1−j+s. The degree of the full edge product times A as a reduced function is 3n+j−4⌊s/4⌋. The weighted moment matrix for 0 ≤ j ≤ n+4 loses precisely the rows with order at least four, including infinite order. Rings of digons attain finite orders of arbitrary size.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument. Internal Python 3.12.3 controls on five graphs compare algebra ranks with enumeration and the weighted coefficient identity on every basis monomial. The cases include nonreduced factors and a ring where the moment test vanishes. No computation is required for the general proof.
+
+### COMB-FIVE-FLOW-ESCAPE
+
+[Support and span of the words passing a five-flow test](combinatorics/FIVE_FLOW_CUBICS.md)
+
+**Exact scope:** For a connected bridgeless loopless cubic multigraph of order 2n, a degree-j homogeneous test with finite order s has at least N(n+1−j+s) passing projective words, with span of codimension at most ⌊(n−1+j−s)/2⌋. Here N(d)=3^⌊d/2⌋(1+(d mod 2)). The bounds apply to crossed tests and to the marked product on a smoothed deletion. They do not prove finite order.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument. Internal Python 3.12.3 controls on five graphs compare algebra ranks with enumeration and the weighted coefficient identity on every basis monomial. The cases include nonreduced factors and a ring where the moment test vanishes. No computation is required for the general proof.
 
 ### COMB-ODD-ORIENTATION
 

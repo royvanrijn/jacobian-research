@@ -208402,6 +208402,102 @@
           "bounds": []
         },
         {
+          "id": "COMB-FIVE-FLOW-CUBICS",
+          "title": "An exact five-flow test with n−1 remaining edge factors",
+          "state": "proved",
+          "scope": "For a connected bridgeless loopless cubic multigraph on 2n vertices, choose the triangular cubics (1) over F₅. With Q the product of the remaining n−1 readings, the rank of multiplication by QA after root normalization counts projective full words with A nonzero for every homogeneous test A. Existence is equivalent to nonzero homogeneous remainder, even with nilpotents in the normalized algebra.",
+          "canonical_source": "combinatorics/FIVE_FLOW_CUBICS.md",
+          "checker": "combinatorics/replay/check_five_flow_cubics.py",
+          "artifact_hash": "sha256:3baca3dbea0f8c3187727b492dd226ace0bf64b38363068dd0084176c59de910",
+          "evidence": [
+            "combinatorics/replay/check_five_flow_cubics.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument. Internal Python 3.12.3 controls on five graphs compare algebra ranks with enumeration and the weighted coefficient identity on every basis monomial. The cases include nonreduced factors and a ring where the moment test vanishes. No computation is required for the general proof.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_CUBICS.md",
+              "sha256": "d36a9a4563db6d7bd88b58e2ecd95f216a5356968b3ffe74e2bbd7d0231a52bc",
+              "locator": "Choosing the cubics and Theorem 1, equations (1)–(2)"
+            }
+          ],
+          "bounds": []
+        },
+        {
+          "id": "COMB-FIVE-FLOW-ORDER",
+          "title": "The first nonzero five-flow moment and the loss of degree",
+          "state": "proved",
+          "scope": "In the cubic reduction for 2n vertices, a degree-j test A of finite root order s has first nonzero normalized weighted moment in degree n+1−j+s. The degree of the full edge product times A as a reduced function is 3n+j−4⌊s/4⌋. The weighted moment matrix for 0 ≤ j ≤ n+4 loses precisely the rows with order at least four, including infinite order. Rings of digons attain finite orders of arbitrary size.",
+          "canonical_source": "combinatorics/FIVE_FLOW_CUBICS.md",
+          "checker": "combinatorics/replay/check_five_flow_cubics.py",
+          "artifact_hash": "sha256:3baca3dbea0f8c3187727b492dd226ace0bf64b38363068dd0084176c59de910",
+          "evidence": [
+            "combinatorics/replay/check_five_flow_cubics.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument. Internal Python 3.12.3 controls on five graphs compare algebra ranks with enumeration and the weighted coefficient identity on every basis monomial. The cases include nonreduced factors and a ring where the moment test vanishes. No computation is required for the general proof.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_CUBICS.md",
+              "sha256": "d36a9a4563db6d7bd88b58e2ecd95f216a5356968b3ffe74e2bbd7d0231a52bc",
+              "locator": "Theorem 2, equations (3)–(5) and A sharp loss of information"
+            }
+          ],
+          "bounds": []
+        },
+        {
+          "id": "COMB-FIVE-FLOW-ESCAPE",
+          "title": "Support and span of the words passing a five-flow test",
+          "state": "proved",
+          "scope": "For a connected bridgeless loopless cubic multigraph of order 2n, a degree-j homogeneous test with finite order s has at least N(n+1−j+s) passing projective words, with span of codimension at most ⌊(n−1+j−s)/2⌋. Here N(d)=3^⌊d/2⌋(1+(d mod 2)). The bounds apply to crossed tests and to the marked product on a smoothed deletion. They do not prove finite order.",
+          "canonical_source": "combinatorics/FIVE_FLOW_CUBICS.md",
+          "checker": "combinatorics/replay/check_five_flow_cubics.py",
+          "artifact_hash": "sha256:3baca3dbea0f8c3187727b492dd226ace0bf64b38363068dd0084176c59de910",
+          "evidence": [
+            "combinatorics/replay/check_five_flow_cubics.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument. Internal Python 3.12.3 controls on five graphs compare algebra ranks with enumeration and the weighted coefficient identity on every basis monomial. The cases include nonreduced factors and a ring where the moment test vanishes. No computation is required for the general proof.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_CUBICS.md",
+              "sha256": "d36a9a4563db6d7bd88b58e2ecd95f216a5356968b3ffe74e2bbd7d0231a52bc",
+              "locator": "Corollary 3, Support and span, equation (6) and Application to the blocking problem"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Projective full words passing a homogeneous test",
+              "domain": "Connected bridgeless loopless cubic multigraph on 2n vertices over F₅, test A of degree j and finite order s in Theorem 2, d=n+1−j+s",
+              "units": "projective words",
+              "sense": "lower",
+              "expression": "3^⌊d/2⌋(1+(d mod 2))"
+            },
+            {
+              "quantity": "Codimension of the span of passing words",
+              "domain": "Connected bridgeless loopless cubic multigraph on 2n vertices over F₅, test A of degree j and finite order s in Theorem 2",
+              "units": "dimensions over F₅",
+              "sense": "upper",
+              "expression": "⌊(n−1+j−s)/2⌋"
+            }
+          ]
+        },
+        {
           "checker": null,
           "artifact_hash": null,
           "independent_replay": false,
@@ -214699,6 +214795,7 @@
         "A cubic counterexample with a five-flow on every smoothed deletion would require a strict quadratic moment rank defect and exponentially many projective tangent words at every edge. A superposition family of cyclic connectivity six and unbounded oddness admits arbitrary forbidden edge values. The general blocking problem stays open.",
         "In a simple cubic graph five-flow positivity is detected by two linear tests on crossed reconnections. Zero-sum partition identities and nonnegativity force extension through cycles of length at most eleven. At all greater lengths formal tables permit both obstructions around the entire cycle. Realization by graphs is unresolved.",
         "A smallest simple cubic counterexample with minimum cyclic cut size six forces signed linear equations on smaller matching and possibly two-star closures. The two-table step uses exact real linear arithmetic. For any connected loopless graph with a full five-flow, a bipartite graph of strong components preserves the codimension of the full words after projection.",
+        "On 2n vertices the cubic reduction tests full five-flows by n−1 remaining edge factors. The weighted moment test sees orders zero through three. Higher finite orders give positive counts, and only infinite order means no passing word. Excluding infinite order in general remains open.",
         "One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.",
         "For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.",
         "Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.",
@@ -597421,9 +597518,14 @@
             "path": "combinatorics/FIVE_FLOW_SIX.md",
             "sha256": "c1044e9360d4ff7dc610b6303431fc02df35c051607062e826a0fa7a8c6f8894",
             "locator": "Theorems 1 and 3, Corollary 4 and What is left"
+          },
+          {
+            "path": "combinatorics/FIVE_FLOW_CUBICS.md",
+            "sha256": "d36a9a4563db6d7bd88b58e2ecd95f216a5356968b3ffe74e2bbd7d0231a52bc",
+            "locator": "Theorems 1–2 and Application to the blocking problem"
           }
         ],
-        "next_action": "In a minimum cubic counterexample with a cyclic six-edge cut, rule out the forced signed relations on smaller closures, for instance by spanning the projected cycle spaces of all matching closures. At higher cyclic connectivity, exclude simultaneous confinement in the two crossed graphs at some edge. The formal partition obstruction from length twelve remains."
+        "next_action": "In the cubic reduction prove that the product Q of the remaining n−1 edge readings survives the triangular cubics, or force a nonzero signed remainder at some crossed reconnection. Vanishing modulo the fourth power of the root misses higher orders. At a cyclic six-edge cut the matching and star closures give further necessary equations."
       },
       {
         "id": "GAP-COMB-FIVE-FLOW-DENSITY",
@@ -597456,9 +597558,14 @@
             "path": "combinatorics/FIVE_FLOW_SIX.md",
             "sha256": "c1044e9360d4ff7dc610b6303431fc02df35c051607062e826a0fa7a8c6f8894",
             "locator": "Theorems 1 and 3, Corollary 4 and What is left"
+          },
+          {
+            "path": "combinatorics/FIVE_FLOW_CUBICS.md",
+            "sha256": "d36a9a4563db6d7bd88b58e2ecd95f216a5356968b3ffe74e2bbd7d0231a52bc",
+            "locator": "Theorems 1–2 and Application to the blocking problem"
           }
         ],
-        "next_action": "Prove positivity of a crossed count at some edge of the reduced cubic class. A nonzero weighted moment or spanning in the bipartite graph of Theorem 3 for one crossed reconnection would suffice. The quantitative density transfer through short circuits stops at eleven for the partition test."
+        "next_action": "Prove that a crossed linear test has finite order at some edge in the reduced cubic class. A nonzero weighted moment suffices. Higher finite orders still give positive counts and hence positive relative density."
       },
       {
         "id": "GAP-COMB-KERNEL-AFFINE",
@@ -911312,6 +911419,57 @@
         "assessment": "Apply the nonzero annihilating form to the moment pairing, orientation span and projected words. Source components give the two cuts."
       },
       {
+        "id": "RULE-COMB-FIVE-FLOW-CUBICS",
+        "premises": [
+          "SRC-COMB-FIVE-FLOW-COUNT"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-CUBICS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_CUBICS.md",
+          "sha256": "d36a9a4563db6d7bd88b58e2ecd95f216a5356968b3ffe74e2bbd7d0231a52bc",
+          "locator": "Choosing the cubics and Theorem 1, equations (1)–(2)"
+        },
+        "assessment": "Choose a basis by conservation and split each cubic at nonzero parents. On every first zero branch a remaining factor already vanishes in the base field. The surviving field components give the rank."
+      },
+      {
+        "id": "RULE-COMB-FIVE-FLOW-ORDER",
+        "premises": [
+          "COMB-FIVE-FLOW-CUBICS",
+          "SRC-COMB-FIVE-FLOW-MOMENTS"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-ORDER",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_CUBICS.md",
+          "sha256": "d36a9a4563db6d7bd88b58e2ecd95f216a5356968b3ffe74e2bbd7d0231a52bc",
+          "locator": "Theorem 2, equations (3)–(5) and A sharp loss of information"
+        },
+        "assessment": "Iterated Lagrange interpolation gives the top coefficient functional. Complement the leading monomial and use scaling to identify the first moment and the reduced function degree."
+      },
+      {
+        "id": "RULE-COMB-FIVE-FLOW-ESCAPE",
+        "premises": [
+          "COMB-FIVE-FLOW-CUBICS",
+          "COMB-FIVE-FLOW-ORDER",
+          "COMB-FIVE-FLOW-TANGENT-MOMENTS",
+          "COMB-FIVE-FLOW-CROSSED",
+          "COMB-FIVE-FLOW-SIX",
+          "COMB-FIVE-FLOW-PRIMES"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-ESCAPE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_CUBICS.md",
+          "sha256": "d36a9a4563db6d7bd88b58e2ecd95f216a5356968b3ffe74e2bbd7d0231a52bc",
+          "locator": "Corollary 3, Support and span, equation (6) and Application to the blocking problem"
+        },
+        "assessment": "Multiply by divisors of the complementary monomial and count independent leading terms. Each independent vanishing linear test consumes a distinct exponent two. Apply to the deletion, reconnection and closure criteria."
+      },
+      {
         "id": "RULE-COMB-ODD-ORIENTATION",
         "premises": [
           "COMB-ODD-TWIST-GRAPH",
@@ -1082068,6 +1082226,30 @@
               "nodes": [
                 "COMB-FIVE-FLOW-SIX",
                 "CERT-COMB-FIVE-FLOW-SIX"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-ONN-FLOW-POLYNOMIALS",
+          "title": "Nowhere-Zero Flow Polynomials",
+          "citation": "S. Onn, Nowhere-Zero Flow Polynomials (2003), arXiv:math/0309347, Theorem 2.1.",
+          "identifiers": {},
+          "urls": [
+            "https://arxiv.org/pdf/math/0309347#page=3"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read the polynomial, the ideal criterion in Theorem 2.1 and the root description in Proposition 2.2. Used for comparison with the characteristic-five triangular quotient only.",
+          "uses": [
+            {
+              "path": "combinatorics/FIVE_FLOW_CUBICS.md",
+              "locator": "Introduction, comparison with Theorem 2.1",
+              "role": "context",
+              "nodes": [
+                "COMB-FIVE-FLOW-CUBICS"
               ]
             }
           ]
@@ -1480570,6 +1480752,75 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "combinatorics/FIVE_FLOW_CUBICS.md",
+          "sha256": "d36a9a4563db6d7bd88b58e2ecd95f216a5356968b3ffe74e2bbd7d0231a52bc",
+          "role": "proof",
+          "claims": [
+            "COMB-FIVE-FLOW-CUBICS",
+            "COMB-FIVE-FLOW-ORDER",
+            "COMB-FIVE-FLOW-ESCAPE"
+          ],
+          "dependencies": [
+            "SRC-COMB-FIVE-FLOW-COUNT",
+            "SRC-COMB-FIVE-FLOW-MOMENTS",
+            "COMB-FIVE-FLOW-TANGENT-MOMENTS",
+            "COMB-FIVE-FLOW-CROSSED",
+            "COMB-FIVE-FLOW-SIX",
+            "COMB-FIVE-FLOW-PRIMES"
+          ],
+          "gaps": [
+            "GAP-COMB-TUTTE-FIVE-FLOW",
+            "GAP-COMB-FIVE-FLOW-DENSITY"
+          ],
+          "explanation": "Triangular cubic quotient, exact support rank, moment order, reduced function degree and applications to simultaneous nonvanishing.",
+          "statements": [
+            {
+              "locator": "Theorem 1 (normal form and rank).** For every homogeneous",
+              "kind": "theorem",
+              "line": 65,
+              "title": "Theorem 1 (normal form and rank).** For every homogeneous",
+              "nodes": [
+                "COMB-FIVE-FLOW-CUBICS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 2 (first nonzero moment).** Suppose \\(s=s(A)<\\infty\\).",
+              "kind": "theorem",
+              "line": 107,
+              "title": "Theorem 2 (first nonzero moment).** Suppose \\(s=s(A)<\\infty\\).",
+              "nodes": [
+                "COMB-FIVE-FLOW-ORDER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary 3 (support of a test).** With the hypotheses of",
+              "kind": "corollary",
+              "line": 187,
+              "title": "Corollary 3 (support of a test).** With the hypotheses of",
+              "nodes": [
+                "COMB-FIVE-FLOW-ESCAPE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_five_flow_cubics.py",
+          "sha256": "3baca3dbea0f8c3187727b492dd226ace0bf64b38363068dd0084176c59de910",
+          "role": "evidence",
+          "claims": [
+            "COMB-FIVE-FLOW-CUBICS",
+            "COMB-FIVE-FLOW-ORDER",
+            "COMB-FIVE-FLOW-ESCAPE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Controls for the rank, coefficient pairing and order formulas by direct point counts and independent polynomial reduction on five fixed graphs.",
+          "statements": []
         },
         {
           "path": "combinatorics/replay/check_five_flow_six.py",
