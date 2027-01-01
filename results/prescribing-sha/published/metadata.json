@@ -1,0 +1,35 @@
+{
+  "title": "Prescribing Two-Primary Tate–Shafarevich Groups with One Varying Prime",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "summary": "For a curve of conductor 431 one varying prime realizes prescribed two-primary Tate–Shafarevich groups simultaneously at any fixed finite height, after height-dependent preparation. After preparation the first pairing bits realize any binary affine code without constant coordinates, uniformly. On four-prime rows the first pairing is balanced. At most one third prime per type can fail the two upper-density bounds. The individual second pairing has a degree-96 residue formula and a conditional quarter law.",
+  "status": "published-preprint",
+  "publication_date": "2026-12-30",
+  "hexagon": "https://hexagonmath.org/2612.12593v1",
+  "license": "CC-BY-4.0",
+  "pdf": "paper.pdf",
+  "source": "source.zip",
+  "source_bundle": "source.zip",
+  "source_member_sha256": {
+    "main.tex": "a49a06a21021ffde5114cac77cbd22b265d77a3259e0b370471f0abee9ff1a95"
+  },
+  "verification": {
+    "scope": "The public PDF and main.tex in the downloaded source ZIP match the sizes and SHA-256 digests in the Hexagon v1 record.",
+    "limits": "These checks establish file identity only. Independent mathematical review remains open.",
+    "evidence": [
+      "hexagon-metadata.json",
+      "deposited-files.json"
+    ]
+  },
+  "publication_record_checked": "2027-01-01",
+  "current_edition": "../",
+  "abstract": "A single varying prime can control the Tate–Shafarevich groups of several elliptic curves simultaneously. For a fixed elliptic curve of conductor $431$, we prove that, after a finite preparation depending on the prescribed height, one common prime realizes arbitrary assignments of paired cyclic two-primary factors across finitely many rank-zero quadratic twists. Every prescribed assignment occurs with positive upper prime density. The construction controls the full two-primary group, rather than merely the dimension of the two-Selmer group. Moreover, the first Cassels–Tate pairing bits realize the uniform distribution on every binary affine code without constant coordinates, revealing a direct connection between arithmetic obstructions and coding theory. We also obtain infinitude results for twists with Tate–Shafarevich group $(\\mathbb Z/4\\mathbb Z)^2$ and an explicit degree-$96$ residue-symbol description of the second pairing, yielding a conditional density formula.",
+  "abstract_format": "latex",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  }
+}

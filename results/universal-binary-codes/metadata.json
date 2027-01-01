@@ -5,7 +5,7 @@
     "orcid": "0009-0000-2808-0645"
   },
   "summary": "One integral weight-3/2 cusp form realizes the uniform law on every binary linear code with a shared moving prime. The minimum fixed pool size equals the shortest minimal code length for dimension h at least three. By marking the complement coset we obtain the exact minimum 29 for dimension ten and lower bounds 32 and 35 for dimensions eleven and twelve. The separate optimal factor count is twice the ceiling of 3h/4 for h at least two. These minima are jointly attainable in dimensions four through eight. The optimal factor limit costs one extra fixed prime in dimensions nine and ten. Several moving primes realize every binary matrix and all its minors, with simultaneous two-Selmer dimensions and a joint distribution under a common bound. With affine restrictions on the matrix, every Boolean map is read one coefficient bit per coordinate. Uniform supports have exactly the power-of-two sizes. For N=2^k words of arbitrary length the separate worst-case costs have orders N for total primes and √(N/k) for factors per reading. The Nordstrom–Robinson code needs five factors per index in this model. For quaternary Gray images the exact order for each bit in generator digits is one plus half the number of odd column entries rounded down. Six factors suffice for the Gray images of quaternary Kerdock duals. A unit cofactor gives two-Selmer dimension twice the complementary bit. With a distinct cell belonging only to each reading, a further common admissible squarefree twist gives independent geometric exponents for the two-primary groups at the zeros. If the first bit always vanishes, the next bit realizes all binary linear codes uniformly on a set of relative density 3/4, sharp for adjacency and congruence selection.",
-  "status": "ready-for-review",
+  "status": "revision",
   "published": false,
   "catalogued_on": "2027-01-01",
   "source": "main.tex",
@@ -25,14 +25,14 @@
       "REPRODUCE.md": "26de4073f2a344dc38f362684cd1239bbe6e23df1426290425212cc0bd8034d2",
       "LITERATURE.md": "6674e536e94288b3864869fc928cbbf5c9d9da2def1a497413450d45d45a01ba",
       "source.zip": "63ceb8328857ac034090b85fea32572155b872fa1b92dd474fba67bf45714d42",
-      "README.md": "46dc0c15766e74e24f7a0a2300986666048af51d3405fae33d3e4a2a340a499c",
+      "README.md": "c0533cd31819f91d9cbc11b13ddfeec329a26516dba5335ccad9b35987d93568",
       "pools.py": "eae37a4e6a548c12d06d4847e883352ce87c192563c63b41e0299cd4a256a6ed",
       "joint.cpp": "13818a069eb71d25bb14cc648cd46a3da9a91677e12d66edb5b11a2409b8174b",
       "second.py": "a426f7f2e28141b2e941e05dec71b7a75db4febe93f6c62176fbce21b93e22e4",
       "nonlinear.py": "14c088bd0447c4afb19b686d57e2c04c057a9cc9839409bc6dfb2efecdc37e75",
       "gray.py": "a89b1b3efdb279c2345b6687a6ffefb5a271fb55788208dc39b18021107fbf96"
     },
-    "limits": "The shortest lengths in dimensions 5–9 and uniqueness in dimension 6 use Chubenko and Kurz. The constant-count minimum at nine is 27 or 28. The general rank test does not evaluate higher minima numerically. Dimensions 13 and 14 use a published exclusion without replay of its enumeration. The dimension-17 bound uses the tabulated distance bound at length 35 and dimension 17. The several-prime law fixes dimensions and progressions. The all-twist argument in the stated negative family requires mathematical review. No independent replay, formal verification, external review, priority claim, submission or deposit. For the next bit the uniform law uses a row restriction. The finite replay tests the binary model. There is no minimum-pool or minimum-factor claim for this digit. Nonlinear codes use one affine restriction on the cross adjacencies and a fixed minor per reading. The asymptotic costs allow unrestricted finite length and optimize separately, with no prime height, selection density or speed guarantee. Gray order lower bounds for the longer families assume independent generator digits. The original arrays use the minors theorem outside one directly counted word each. The orthogonal family is Preparata-like. No improvement on known binary code parameters is claimed. Theorem 7.9 uses Volume IV, Theorems G and H. Its law fixes the original tuple before averaging admissible squarefree multipliers. Its finite group table uses additional valuation tests. No distribution of odd-primary groups or simultaneous error bound in the input primes is claimed."
+    "limits": "The shortest lengths in dimensions 5–9 and uniqueness in dimension 6 use Chubenko and Kurz. The constant-count minimum at nine is 27 or 28. The general rank test does not evaluate higher minima numerically. Dimensions 13 and 14 use a published exclusion without replay of its enumeration. The dimension-17 bound uses the tabulated distance bound at length 35 and dimension 17. The several-prime law fixes dimensions and progressions. The all-twist argument in the stated negative family requires mathematical review. No independent replay, formal verification, external review or priority claim. For the next bit the uniform law uses a row restriction. The finite replay tests the binary model. There is no minimum-pool or minimum-factor claim for this digit. Nonlinear codes use one affine restriction on the cross adjacencies and a fixed minor per reading. The asymptotic costs allow unrestricted finite length and optimize separately, with no prime height, selection density or speed guarantee. Gray order lower bounds for the longer families assume independent generator digits. The original arrays use the minors theorem outside one directly counted word each. The orthogonal family is Preparata-like. No improvement on known binary code parameters is claimed. Theorem 7.9 uses Volume IV, Theorems G and H. Its law fixes the original tuple before averaging admissible squarefree multipliers. Its finite group table uses additional valuation tests. No distribution of odd-primary groups or simultaneous error bound in the input primes is claimed."
   },
   "next_steps": [
     "Seek specialist review of the local indices, Selmer specialization and Kato component in Appendix A.",
@@ -44,5 +44,19 @@
     "Review the affine conditioning, collision lower bound and shifted-variable determinant construction in Sections 7.4–7.5. Determine costs under a density constraint.",
     "Determine the minimum total prime count for Nordstrom–Robinson and the minimum minor orders under arbitrary uniform labellings for the longer families.",
     "Audit the exterior-square injection, lifting rule, and both orders of counting in Theorem 7.9 against Volume IV."
-  ]
+  ],
+  "review_status": "ready-for-review",
+  "submission": {
+    "venue": "Hexagon",
+    "identifier": "hexagon:2612.12589v1",
+    "status": "published",
+    "url": "https://hexagonmath.org/2612.12589v1",
+    "publication_date": "2026-12-30",
+    "public_record_verified": true,
+    "verified_on": "2027-01-01"
+  },
+  "submitted": true,
+  "hexagon": "https://hexagonmath.org/2612.12589v1",
+  "published_edition": "published/",
+  "publication_record_checked": "2027-01-01"
 }

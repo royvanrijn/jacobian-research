@@ -74,7 +74,7 @@ own edge, with no edges to helpers or core. Require its primes in
 order to be one modulo eight and all earlier primes and \(13\bmod431\).
 Prescribe zero insertion change on the core for the first, and the
 generator on the core when inserting the second after its partner.
-[The manuscript](../../unpublished/universal-binary-codes/main.tex),
+[The manuscript](../../results/universal-binary-codes/main.tex),
 §§8.2–8.3, gives the single-space law with the full row prescribed.
 The second row detects the partner and kills the core.
 
@@ -386,7 +386,7 @@ the remaining term is
 \]
 with the inverse on the residual two-torsion space.
 
-As in [§8.2 of the manuscript](../../unpublished/universal-binary-codes/main.tex),
+As in [§8.2 of the manuscript](../../results/universal-binary-codes/main.tex),
 a relation \(\sum x\wedge y=0\) writes \(\sum x\otimes y\) as a sum
 of squares \(w\otimes w\). On two-torsion the invariant quadratic
 form equal to one off zero polarizes to the Weil pairing \(e\).
@@ -507,6 +507,6 @@ steps, and the rational bounds used for large steps. The companion
 replay passed its [recorded finite checks](PFAFFIAN_DISTANCE.md#finite-checks-and-review-boundary).
 The existence arguments and prime laws are written proofs. The
 arithmetic uses the internal ordinary comparison with the
-[existing review limits](../../unpublished/universal-binary-codes/README.md).
+[existing review limits](../../results/universal-binary-codes/README.md).
 No independent replay, prime witnesses for these designs, formal
 verification or priority claim is implied.

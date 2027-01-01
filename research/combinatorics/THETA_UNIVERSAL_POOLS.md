@@ -302,7 +302,7 @@ gives all sixteen rows using five fixed primes per reading. $\square$
 
 ### Higher dimensions
 
-The [paper](../../unpublished/universal-binary-codes/paper.pdf),
+The [paper](../../results/universal-binary-codes/paper.pdf),
 Theorem 4.4 and Appendix C, distinguishes a bound on every factor
 count from a requirement of equality, also for zero.
 
@@ -339,9 +339,9 @@ rank. For $h\equiv0,1\pmod4$ the line condition is also necessary
 for joint attainment with varying counts. Proposition C.1 tests
 both versions on a shortest blocking set in every dimension $h\ge8$.
 
-The [prime lists and support selector](../../unpublished/universal-binary-codes/pools.py)
-cover all ten upper constructions. The [finite exclusions](../../unpublished/universal-binary-codes/joint.cpp)
-and the [replay instructions](../../unpublished/universal-binary-codes/REPRODUCE.md)
+The [prime lists and support selector](../../results/universal-binary-codes/pools.py)
+cover all ten upper constructions. The [finite exclusions](../../results/universal-binary-codes/joint.cpp)
+and the [replay instructions](../../results/universal-binary-codes/REPRODUCE.md)
 give the tests and inputs. The shortest lengths in dimensions five
 through nine and uniqueness in dimension six use Chubenko and Kurz,
 Section 4, without repeating that classification.

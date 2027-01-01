@@ -15,7 +15,7 @@
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification": {
-    "scope": "Written argument for a fixed surface, both leading constants, the explicit Fermat quartic example and the uniform criterion with both bounds assumed. No computational proof, formal verification, independent replay, external review, submission, deposit or priority claim.",
+    "scope": "Written argument for a fixed surface, both leading constants, the explicit Fermat quartic example and the uniform criterion with both bounds assumed. No computational proof, formal verification, independent replay, external review or priority claim.",
     "sha256": {
       "main.tex": "1915642479675b58935a688e01256dae73109c6df0372961e3f91e3196cbd958",
       "k3-brauer-growth.pdf": "9c04488bb40a347d677bd51ea3bb299fba61480515f008d0aa422a3d574ed900"
@@ -47,5 +47,18 @@
     "Check the split unitary equality cases, the first-layer constants and the passage to an equivalent for every large degree limit in Sections 3, 4 and 6 independently.",
     "Review the arithmetic constant independently, including mixed support in (16), descent and the integral action in (17)–(18), and the Gaussian Frobenius approximation and level costs in (19).",
     "Arrange a fully isolated PDF-only reading without repository instructions or project context."
-  ]
+  ],
+  "submission": {
+    "venue": "Hexagon",
+    "identifier": "hexagon:2612.12599v1",
+    "status": "published",
+    "url": "https://hexagonmath.org/2612.12599v1",
+    "publication_date": "2026-12-30",
+    "public_record_verified": true,
+    "verified_on": "2027-01-01"
+  },
+  "submitted": true,
+  "hexagon": "https://hexagonmath.org/2612.12599v1",
+  "published_edition": "published/",
+  "publication_record_checked": "2027-01-01"
 }

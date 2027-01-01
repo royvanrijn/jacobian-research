@@ -16,6 +16,50 @@ url: "https://github.com/royvanrijn/jacobian-research"
 references:
   - type: article
     status: preprint
+    title: "Exact growth of Brauer invariants of a fixed K3 surface"
+    authors:
+      - family-names: van Rijn
+        given-names: Roy
+        orcid: "https://orcid.org/0009-0000-2808-0645"
+    year: 2026
+    version: "2612.12599v1"
+    url: "https://hexagonmath.org/2612.12599v1"
+
+  - type: article
+    status: preprint
+    title: "Prescribing Two-Primary Tate–Shafarevich Groups with One Varying Prime"
+    authors:
+      - family-names: van Rijn
+        given-names: Roy
+        orcid: "https://orcid.org/0009-0000-2808-0645"
+    year: 2026
+    version: "2612.12593v1"
+    url: "https://hexagonmath.org/2612.12593v1"
+
+  - type: article
+    status: preprint
+    title: "Universal Binary Codes in One Modular Form"
+    authors:
+      - family-names: van Rijn
+        given-names: Roy
+        orcid: "https://orcid.org/0009-0000-2808-0645"
+    year: 2026
+    version: "2612.12589v1"
+    url: "https://hexagonmath.org/2612.12589v1"
+
+  - type: article
+    status: preprint
+    title: "A weight-four counterexample to the local congruence conjecture of Conti and Gräf"
+    authors:
+      - family-names: van Rijn
+        given-names: Roy
+        orcid: "https://orcid.org/0009-0000-2808-0645"
+    year: 2026
+    version: "2612.12583v1"
+    url: "https://hexagonmath.org/2612.12583v1"
+
+  - type: article
+    status: preprint
     title: "Minimal cones and interior regularity for planar fractional perimeter"
     authors:
       - family-names: van Rijn

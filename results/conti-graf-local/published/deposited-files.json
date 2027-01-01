@@ -1,0 +1,26 @@
+{
+  "record": "https://hexagonmath.org/2612.12583v1",
+  "retrieved": "2027-01-01",
+  "pdf_download": "https://hexagonmath.org/pdf/2612.12583v1",
+  "source_download": "https://hexagonmath.org/src/2612.12583v1",
+  "metadata_download": "https://hexagonmath.org/api/v1/works/2612.12583v1",
+  "source_tree": "https://hexagonmath.org/api/v1/works/2612.12583v1/source",
+  "source_bundle_note": "Hexagon packages the source download separately. The public ZIP contains only main.tex. The version record lists the original upload and its digest without a download link.",
+  "files": [
+    {
+      "file": "paper.pdf",
+      "md5": "d1c118e5152652a7a34b469baea095ad",
+      "sha256": "43e55f0f81afe18f958939b3c1a6e208e5c6284b50cb80ea0b1bce9489dc001c"
+    },
+    {
+      "file": "source.zip",
+      "md5": "8922af6e8a6adcdff3d239e5ed25b132",
+      "sha256": "8009fc78249e595dbe39118f48b5a600fe7de720ef521bc57bfaa6ce6ec9af7f"
+    },
+    {
+      "file": "hexagon-metadata.json",
+      "md5": "d3b75487a5adc1ce76ff7a7edab123b8",
+      "sha256": "8755957ba0674acc206543e895f7bee7744fd3dcb83ef07e86bf977fe80a15c7"
+    }
+  ]
+}

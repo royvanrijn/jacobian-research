@@ -255,7 +255,7 @@ when \(2\operatorname{Sel}_4=0\). Any element of higher order
 would give an element of order four. This image is the radical
 of the alternating first form by [Morgan–Smith, Theorem 1.3 and
 Example 1.4](https://arxiv.org/pdf/2103.08530v3#page=5) and
-[§8.1 of the code manuscript](../../unpublished/universal-binary-codes/main.tex).
+[§8.1 of the code manuscript](../../results/universal-binary-codes/main.tex).
 Thus in any basis of the kernel
 \[
   2^{-(|T|+r_T)/2} c(qP_T)\bmod2
@@ -308,7 +308,7 @@ code, for every compatible progression.
 **Proof.** Identify \(W\) with the edgeless core \(X\) just chosen.
 Use the [helper construction](THETA_GRASSMANN.md#reading-arbitrary-planes)
 directly on \(W\). For a list of linear forms \(\lambda_h\), choose
-the primes \(h\) as in [Lemma 8.3 of the manuscript](../../unpublished/universal-binary-codes/main.tex).
+the primes \(h\) as in [Lemma 8.3 of the manuscript](../../results/universal-binary-codes/main.tex).
 They have the prescribed rows, zero mutual edges and
 \(B_{X+h}(1)=B_X(1)\) on \(\ker\lambda_h\). Here \(X+h\)
 means adjoining \(h\).

@@ -3205,11 +3205,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | The ordinary two-part for all odd twists away from 431 | Internal result | proved | [Source](HECKE_431_ORDINARY.md) |
 | Exact geometric valuations from one common auxiliary twist | Internal result | proved | [Source](HECKE_RADO_COLOURS.md) |
 | Simultaneous next bits at a fixed transposition row | Internal result | proved | [Source](HECKE_SHA_PROGRAMMING.md) |
-| Affine binary codes in the first Cassels–Tate pairings | Unpublished; independent review pending | proved | [Source](../../unpublished/prescribing-sha/README.md) |
+| Affine binary codes in the first Cassels–Tate pairings | Published preprints | proved | [Source](../../results/README.md) |
 | An edge preserving Selmer spaces under Weil restriction | Internal result | proved | [Source](HECKE_SHA_PROGRAMMING.md) |
 | Higher pairing cancellation with finite choices before a final prime | Internal result | proved | [Source](HECKE_SHA_PROGRAMMING.md) |
 | Prescribing two-primary Sha with one moving vertex | Internal result | proved | [Source](HECKE_SHA_PROGRAMMING.md) |
-| Selmer dimensions and two-primary groups for nonlinear code readings | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
+| Selmer dimensions and two-primary groups for nonlinear code readings | Local revision of [Hexagon preprint](https://hexagonmath.org/2612.12589v1) | proved | [Source](../../results/universal-binary-codes/README.md) |
 | One varying prime for a finite table of two-primary Tate–Shafarevich groups | Internal result | proved | [Source](HECKE_SHA_TABLES.md) |
 | Whole groups for a twist and a finite array under the elliptic quotient hypothesis | Internal result | conditional | [Source](HECKE_SHA_TABLES.md) |
 | Fixed-support codes in two-primary Tate–Shafarevich groups at constant BSD valuation | Internal result | proved | [Source](HECKE_SHA_SHAPE_CODES.md) |

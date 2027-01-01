@@ -107,7 +107,7 @@ the first form vanishes exactly when the labels agree.
 Each of the four sets has prime density $1/32$. Indeed the residue
 conditions cost a factor $1/4$, the two missing edges another
 $1/4$ by the row law, and the label $1/2$ by
-[the first pairing in a row, Lemma 8.2](../../unpublished/universal-binary-codes/main.tex).
+[the first pairing in a row, Lemma 8.2](../../results/universal-binary-codes/main.tex).
 For either label on $Q$, incidence $I_p(q)=A_{pq}$ with any fixed
 list of distinct third primes consists of independent fair bits.
 The row law gives the incidences and the single-plane assertion

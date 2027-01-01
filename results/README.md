@@ -6,6 +6,10 @@ Each title links to the current paper, its main results and its sources. The edi
 
 | Paper | Public version | Archived files |
 |---|---|---|
+| [Exact growth of Brauer invariants of a fixed K3 surface](k3-brauer-growth/) | [Hexagon v1 · 30 December 2026](https://hexagonmath.org/2612.12599v1) | [Files](k3-brauer-growth/published/) |
+| [Prescribing Two-Primary Tate–Shafarevich Groups with One Varying Prime](prescribing-sha/) | [Hexagon v1 · 30 December 2026](https://hexagonmath.org/2612.12593v1) | [Files](prescribing-sha/published/) |
+| [Universal Binary Codes in One Modular Form](universal-binary-codes/) | [Hexagon v1 · 30 December 2026](https://hexagonmath.org/2612.12589v1) | [Files](universal-binary-codes/published/) |
+| [A weight-four counterexample to the local congruence conjecture of Conti and Gräf](conti-graf-local/) | [Hexagon v1 · 30 December 2026](https://hexagonmath.org/2612.12583v1) | [Files](conti-graf-local/published/) |
 | [Minimal cones and interior regularity for planar fractional perimeter](planar-fractional-perimeter-cones/) | [Hexagon v1 · 29 December 2026](https://hexagonmath.org/2612.11065v1) | [Files](planar-fractional-perimeter-cones/published/) |
 | [Sharp multiplicity one for K3 point counts modulo p](k3-multiplicity-one/) | [Hexagon v1 · 29 December 2026](https://hexagonmath.org/2612.11048v1) | [Files](k3-multiplicity-one/published/) |
 | [Modular degree and two-Selmer groups](watkins/) | [Hexagon v1 · 29 December 2026](https://hexagonmath.org/2612.11038v1) | [Files](watkins/published/) |

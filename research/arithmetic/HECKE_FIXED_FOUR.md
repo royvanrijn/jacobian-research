@@ -38,7 +38,7 @@ $S=\langle x,y\rangle$, $x=a_a,\ y=a_b$. Put
 \[
   r_p(q)=v_2(c(abpq))-2,
 \]
-with value $\infty$ at zero, using the [level 1724 form](../../unpublished/universal-binary-codes/main.tex).
+with value $\infty$ at zero, using the [level 1724 form](../../results/universal-binary-codes/main.tex).
 For finite $r\ge1$, the event $r_p(q)=r$ is equivalent to
 $\operatorname{Sha}(E_D/\mathbb Q)[2^\infty]\simeq(\mathbb Z/2^r)^2$.
 Indeed a group of this type already exhausts the two dimensions
@@ -65,7 +65,7 @@ Partition the third primes by
 \[
              \tau_p=B_{abp}(x,y)\in\mathbb F_2.
 \]
-Both types have positive natural density by [Lemma 8.2](../../unpublished/universal-binary-codes/main.tex)
+Both types have positive natural density by [Lemma 8.2](../../results/universal-binary-codes/main.tex)
 with zero row on $a,b$ and moving prime in $\mathcal P_1$.
 For primes in $\mathcal R_p$ write $P_p(X)$ for the proportion
 through $X$ with $r_p(q)=2$, and $T_p(X)$ for the proportion with
@@ -102,7 +102,7 @@ For every $p$ as above,
 \]
 To see this, compare insertion of $p$ before and after twisting
 by $-q$. Use the [sum and intersection comparison](https://arxiv.org/pdf/2206.13403#page=35)
-and the cochains in [Section 8.2 of the coding paper](../../unpublished/universal-binary-codes/main.tex).
+and the cochains in [Section 8.2 of the coding paper](../../results/universal-binary-codes/main.tex).
 The two comparisons use the same character of $p$ and the same
 inputs. At $p,q$ the inputs are locally zero and the same
 coboundary lifts work. At every other place where the character
@@ -408,7 +408,7 @@ zero coefficients, with no assigned finite stopping height.
 At $q=10771$ and $102811$ the respective coefficients $-256,768$
 give rank zero and group $(\mathbb Z/64)^2$. The [finite
 replay](hecke-slice-profiles/replay/check_fixed_sha_row.py)
-uses SageMath 10.9, the [Brandt line](../../unpublished/universal-binary-codes/verify.py)
+uses SageMath 10.9, the [Brandt line](../../results/universal-binary-codes/verify.py)
 and the [exact ternary count](hecke-slice-profiles/replay/prime_spin_theta.cpp)
 compiled with g++ 13.3. Run from the repository root with
 
@@ -454,7 +454,7 @@ Use the two sets
  \end{aligned}
 \]
 Each set has natural density $1/32$ among primes by the row law and
-Lemma 8.2 of the [coding paper](../../unpublished/universal-binary-codes/main.tex).
+Lemma 8.2 of the [coding paper](../../results/universal-binary-codes/main.tex).
 Indeed the two residue tests modulo 4 and 431 together cost
 a factor $1/4$, missing $a,b$ costs $1/4$, and the type costs $1/2$.
 On $P\times Q$ write
@@ -604,7 +604,7 @@ increasing order in $\mathcal P_3$, requiring misses at $13,137$,
 hits at all $2m$ primes and divisibility by 16 of all the
 four-prime coefficients. Record their residues modulo 32 until one
 block has seen all words. Use the [pair coefficients and exact
-ternary forms](../../unpublished/universal-binary-codes/main.tex)
+ternary forms](../../results/universal-binary-codes/main.tex)
 as in Section 6, with arbitrary-precision integers for unbounded
 inputs. This finds actual witnesses without identifying
 the finite deletion in Theorem 4.

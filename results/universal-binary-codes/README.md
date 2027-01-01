@@ -1,8 +1,12 @@
 # Universal Binary Codes in One Modular Form
 
-Roy van Rijn · 1 January 2027 · Ready for mathematical review
+**Roy van Rijn** · [Hexagon preprint v1](https://hexagonmath.org/2612.12589v1) · 30 December 2026 · [Deposited files](published/)
 
-[Read the paper](paper.pdf) · [LaTeX source](main.tex) · [Source and supplement](source.zip) · [Literature review](LITERATURE.md) · [Reproduction instructions](REPRODUCE.md)
+[Current PDF](paper.pdf) · [LaTeX source](main.tex) · [Source and supplement](source.zip) · [Literature review](LITERATURE.md) · [Reproduction instructions](REPRODUCE.md)
+
+**Local revision · 1 January 2027** · 40 pages · Ready for mathematical review
+
+The [31-page Hexagon edition](published/paper.pdf) covers linear codes, prime costs, matrix minors and the next coefficient bit. The local revision adds Sections 7.4–7.8 on nonlinear codes, Gray images and two-primary groups. The review record below describes the local revision.
 
 Theorem 1.1 constructs uniform binary linear codes by reading a single bit
 per coordinate with a common moving prime. It determines two separate
@@ -340,7 +344,7 @@ edition and supplement.
   and the placement of the 25 bibliography entries.
 
 The review is internal. There has been no independent replay, formal
-verification, external human review, submission or public deposit.
+verification or external human review.
 Priorities for specialist review are the integral comparison in
 Appendix A and the transfer from optimal embeddings to the normalized
 theta coefficient. Further numerical joint minima from dimension eleven

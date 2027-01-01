@@ -7,7 +7,7 @@ import sys
 import tempfile
 
 ROOT = Path(__file__).resolve().parents[3]
-sys.path.insert(0, str(ROOT / 'unpublished/universal-binary-codes'))
+sys.path.insert(0, str(ROOT / 'results/universal-binary-codes'))
 from verify import forms
 from sage.all import ZZ
 

@@ -79,7 +79,7 @@ def check_inertia():
 def check_anchor():
     # Sage implementation with integer roots, separate from the C++ row count.
     sys.path.insert(0, str(Path(__file__).resolve().parents[4] /
-                           'unpublished/universal-binary-codes'))
+                           'results/universal-binary-codes'))
     from verify import ZZ, forms, half_count
     grams = forms()
 

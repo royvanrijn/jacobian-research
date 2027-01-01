@@ -556,11 +556,11 @@ each possible pair of local vectors, the forward and reverse
 relations on all $96^2$ pairs and the transported scalar in (9)
 on 1,024 four-torsion inputs. To check the initial bit as well,
 use the SageMath 10.9 Python interpreter with the same dependencies as
-[the coding paper](../../unpublished/universal-binary-codes/REPRODUCE.md).
+[the coding paper](../../results/universal-binary-codes/REPRODUCE.md).
 
     python3 research/arithmetic/hecke-slice-profiles/replay/check_four_spin.py --anchor
 
-The integer-root count in [verify.py](../../unpublished/universal-binary-codes/verify.py)
+The integer-root count in [verify.py](../../results/universal-binary-codes/verify.py)
 gives the old pair coefficients $0,0,4$ in lexicographic order,
 then $0,12,-6$ against $487$ and $-208$ at the four-prime index.
 The [row replay](hecke-slice-profiles/replay/check_fixed_sha_row.py)

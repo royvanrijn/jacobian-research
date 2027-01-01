@@ -1,6 +1,6 @@
 # Prime heights for simultaneous minors
 
-For the small determinants in [Section 7.5](../../unpublished/universal-binary-codes/main.tex),
+For the small determinants in [Section 7.5](../../results/universal-binary-codes/main.tex),
 the large catalogue of affine rows can be moved to the **moving** side
 by transposition. Only the short side then enters the exponent in
 the prime search. The required prime bit length has sharp order

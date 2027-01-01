@@ -16,7 +16,7 @@ changes the model, as explained at the end.
 ## Readings and cost
 
 Use the graph, curve and marking of
-[Universal Binary Codes in One Modular Form](../../unpublished/universal-binary-codes/main.tex),
+[Universal Binary Codes in One Modular Form](../../results/universal-binary-codes/main.tex),
 §§2, 6 and 8. The primes in \(\mathcal P_i\) are odd, congruent
 to \(i\bmod4\) and nonsquare modulo 431. Fix an odd subset \(S\)
 of a finite pool in \(\mathcal P_1\) and vary \(q\in\mathcal P_3\).
@@ -60,7 +60,7 @@ time assertion.
 
 As in the manuscript the arithmetic results use its ordinary
 comparison at 431, including the review obligations in its
-[verification record](../../unpublished/universal-binary-codes/README.md).
+[verification record](../../results/universal-binary-codes/README.md).
 The constructions below choose primes by existence. The joint
 law for three-spaces in [Exterior codes, E1](EXTERIOR_CODES.md)
 uses a full core and auxiliary primes. Its E2 illustrates why
@@ -349,7 +349,7 @@ for these two types. Taking \(1+H_{\lfloor h/2\rfloor}\) for
 needs the finite test above, on just \(2r\) variables by restriction
 and extension. We do not give a closed classification of that test.
 The kernel-vector method here is the alternating version of the
-[Gray cost argument](../../unpublished/universal-binary-codes/main.tex)
+[Gray cost argument](../../results/universal-binary-codes/main.tex)
 in Theorem 7.8.
 
 ### Selection for one quadratic
@@ -411,7 +411,7 @@ weight one. There are \(a+2\) vertices. For the weighted adjacency
 \(D\) in topological order the source-sink entry of \((1+D)^{-1}\)
 is the path sum. Deleting the sink row and source column gives that
 cofactor, with parallel labels added in the field. This is the
-construction of [Corollary 7.5](../../unpublished/universal-binary-codes/main.tex)
+construction of [Corollary 7.5](../../results/universal-binary-codes/main.tex)
 following Valiant. The affine input law gives the fibre formula.
 An order \(s\) bit has Boolean degree at most \(s\), so a conjunction
 of \(h\ge2\) inputs needs exactly \(2h+2\) factors in this model,
@@ -427,7 +427,7 @@ with \(O(N^2)\) prescribed entries handles all truth tables, at
 zero offsets. Small orders can use a common extra unit pair.
 
 For the better factor bound use the Boolean determinant construction
-proved in [Theorem 7.6](../../unpublished/universal-binary-codes/main.tex).
+proved in [Theorem 7.6](../../results/universal-binary-codes/main.tex).
 To recall the saving, split the inputs into \(y,v,z\) of lengths
 \(a,b,t\) with \(t=\lfloor\log_2 h\rfloor-2\) for \(h\ge4\)
 and \(a,b\) balanced. Put \(w_i=y_i+M_i(z)\) for the list of

@@ -2,7 +2,9 @@
 
 [Read the paper](k3-brauer-growth.pdf) · [LaTeX source](main.tex) · [Edition and review record](metadata.json)
 
-This draft studies one fixed projective K3 surface over a number field.
+**Roy van Rijn** · [Hexagon preprint v1](https://hexagonmath.org/2612.12599v1) · 30 December 2026 · [Deposited files](published/)
+
+This paper studies one fixed projective K3 surface over a number field.
 Theorem 1.1 gives the leading constant for the largest group of geometric
 Brauer classes fixed over an extension of degree at most \(D\).
 Theorem 1.2 gives the leading constant for the arithmetic
@@ -53,4 +55,3 @@ PDF reading remains open. Independent mathematical review should focus
 on Lemmas 3.1, 5.1 and 5.2 and both bounds in Proposition 6.2,
 then on the lift criterion (17), attainment and the joint Galois image
 in the Fermat example.
-No submission or deposit has been made.

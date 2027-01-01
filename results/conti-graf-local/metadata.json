@@ -20,10 +20,23 @@
       "main.tex": "dd928a68914b026bda676902aa131147a5a1d98c5b4fc05be97e9f25e276ccea",
       "conti-graf-local.pdf": "c7e355aaf8a3bf6d67f81f9107de07aca50f7069809bf1500b0b48659e480aed"
     },
-    "limits": "Written proofs. The algebra check is supplementary. No independent replay, formal verification, external review, isolated PDF-only reading, submission, deposit or priority claim."
+    "limits": "Written proofs. The algebra check is supplementary. No independent replay, formal verification, external review, isolated PDF-only reading or priority claim."
   },
   "next_steps": [
     "Have a specialist check the interpretation of the v1 sign and dual, the height-three comparison over the root tower and the reduction of the filtered quotient at u=0, including v(1/L)=1.",
-    "Obtain an isolated reading of this PDF and record the contribution, idea, hardest step, limitations and any obstacle to verification before deciding on submission."
-  ]
+    "Obtain an isolated reading of this PDF and record the contribution, idea, hardest step, limitations and any obstacle to verification."
+  ],
+  "submission": {
+    "venue": "Hexagon",
+    "identifier": "hexagon:2612.12583v1",
+    "status": "published",
+    "url": "https://hexagonmath.org/2612.12583v1",
+    "publication_date": "2026-12-30",
+    "public_record_verified": true,
+    "verified_on": "2027-01-01"
+  },
+  "submitted": true,
+  "hexagon": "https://hexagonmath.org/2612.12583v1",
+  "published_edition": "published/",
+  "publication_record_checked": "2027-01-01"
 }

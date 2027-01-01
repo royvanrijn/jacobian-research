@@ -32,9 +32,9 @@
       "bridge.gp": "adf33b253b521d1bf1ff938cbcae6a29455383eae6da9acef92939c940ba1d10",
       "paper.pdf": "4f343f42fad33f9af4d1a1b43c9e5c646e77c4b20ebebf6a77999b60f89e4081",
       "source.zip": "64bbc4f87716784ae640ea289987c5afc2c3286d711a5a2928c6eb02e190d4d8",
-      "README.md": "e7a76b704edd26caaab89549edc9996577c9228bd9524a03bacb2c98819eb117"
+      "README.md": "15418f81d054cfff824d2cd4802e9dec221d050513c9fe90944e5bf2fcf7c39b"
     },
-    "limits": "The affine word law controls first pairings only. Height-dependent fixed factors and positive upper density. The individual quarter law assumes C_1728. Infinitude for the named third prime 181 is unresolved here. The interpretation of higher coefficient counts requires a separate valuation comparison. No independent replay, formal verification, external review, priority claim, submission or deposit."
+    "limits": "The affine word law controls first pairings only. Height-dependent fixed factors and positive upper density. The individual quarter law assumes C_1728. Infinitude for the named third prime 181 is unresolved here. The interpretation of higher coefficient counts requires a separate valuation comparison. No independent replay, formal verification, external review or priority claim."
   },
   "next_steps": [
     "Seek specialist review of marked Selmer preservation and the weighted descent on the pairing index.",
@@ -42,5 +42,18 @@
     "Check the normalized ray classes and the cup-order and inertia corrections in §7 independently.",
     "Obtain analytic review of the directed relation estimates and the fixed-divisor sieve.",
     "Obtain a separate replay of the finite arithmetic and review of the comparison in §9."
-  ]
+  ],
+  "submission": {
+    "venue": "Hexagon",
+    "identifier": "hexagon:2612.12593v1",
+    "status": "published",
+    "url": "https://hexagonmath.org/2612.12593v1",
+    "publication_date": "2026-12-30",
+    "public_record_verified": true,
+    "verified_on": "2027-01-01"
+  },
+  "submitted": true,
+  "hexagon": "https://hexagonmath.org/2612.12593v1",
+  "published_edition": "published/",
+  "publication_record_checked": "2027-01-01"
 }

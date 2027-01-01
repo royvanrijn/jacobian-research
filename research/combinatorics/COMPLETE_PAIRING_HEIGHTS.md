@@ -179,7 +179,7 @@ lifts. Require zero change on old pairs on inserting the new vertex,
 and \(b_{p,i}(\sigma)\in(\sigma-1)V\) at its Frobenius \(\sigma\).
 For the former tests one can compare to a fixed vertex of the
 required row and local squareclasses by the cochain formula of
-[Lemma 8.2](../../unpublished/universal-binary-codes/main.tex).
+[Lemma 8.2](../../results/universal-binary-codes/main.tex).
 Equivalently compare to the old twist directly. The old local terms
 are fixed on these squareclasses, and at the new prime the varying
 bit is the primitive plus the local coboundary term. This saves the degree cost of retaining the full cyclotomic
@@ -732,7 +732,7 @@ pool and \(u-3\) helpers spanning \(K^\perp\). This avoids requiring
 a separate collection of helpers for each possible vertex list.
 
 We record the height check for the helpers. Apply the proof of
-[Lemma 8.3](../../unpublished/universal-binary-codes/main.tex)
+[Lemma 8.3](../../results/universal-binary-codes/main.tex)
 with quadratic splitting in place of congruence to one at each
 old vertex and earlier helper, \(1\bmod8\) and nonsquare modulo
 431. Its local argument needs only these squareclasses. Specify

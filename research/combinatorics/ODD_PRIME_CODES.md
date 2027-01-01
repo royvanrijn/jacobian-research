@@ -20,7 +20,7 @@ for all linear codes, with no affine restriction.
   convention matters even for ternary codes of dimension three.
   The two-sum model has a different cost question.
 
-The starting point is the [binary construction](../../unpublished/universal-binary-codes/main.tex),
+The starting point is the [binary construction](../../results/universal-binary-codes/main.tex),
 Theorems 1.1 and 2.1. In odd characteristic the determinant of an
 alternating matrix is a **square**. A vanishing test alone cannot
 give the proposed alphabet. The arithmetic input that retains the

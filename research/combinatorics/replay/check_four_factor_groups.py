@@ -11,8 +11,8 @@ import tempfile
 
 def counts(indices):
     root = next(p for p in Path(__file__).resolve().parents
-                if (p / "unpublished/universal-binary-codes/verify.py").is_file())
-    sys.path.insert(0, str(root / "unpublished/universal-binary-codes"))
+                if (p / "results/universal-binary-codes/verify.py").is_file())
+    sys.path.insert(0, str(root / "results/universal-binary-codes"))
     from verify import forms
     src = root / "research/arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp"
     ternary = forms()

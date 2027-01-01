@@ -466,7 +466,7 @@ retain the following data.
   \(8\cdot431\), the \(k\) square roots of old primes and the \(k\)
   vertex cocycles.
 * Take one normalized binary cup primitive for each old pair, as in
-  [the row comparison](../../unpublished/universal-binary-codes/main.tex)
+  [the row comparison](../../results/universal-binary-codes/main.tex)
   (Lemma 8.2). Comparing with a fixed new vertex having the same
   local squares suffices, since the ratio then splits at all old
   places. These cochains test the changes on old pairs.

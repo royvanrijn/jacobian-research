@@ -1,0 +1,35 @@
+{
+  "title": "Exact growth of Brauer invariants of a fixed K3 surface",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "summary": "For a fixed projective K3 surface over a number field, the maximum order of the Galois invariants of its geometric Brauer group over extensions of degree at most D is asymptotic to C D^{2/(m−1)} for totally real endomorphisms and C D^{2/m}(log log D)^{1/m} for CM endomorphisms. Here m is the dimension over the full Hodge endomorphism field. The arithmetic transcendental quotient has its own asymptotic equivalent with the same exponents. The ratio of leading constants is a quotient of attained exceptional maxima. It is 1/64 for the Fermat quartic over Q(μ₈).",
+  "status": "published-preprint",
+  "publication_date": "2026-12-30",
+  "hexagon": "https://hexagonmath.org/2612.12599v1",
+  "license": "CC-BY-4.0",
+  "pdf": "paper.pdf",
+  "source": "source.zip",
+  "source_bundle": "source.zip",
+  "source_member_sha256": {
+    "main.tex": "1915642479675b58935a688e01256dae73109c6df0372961e3f91e3196cbd958"
+  },
+  "verification": {
+    "scope": "The public PDF and main.tex in the downloaded source ZIP match the sizes and SHA-256 digests in the Hexagon v1 record.",
+    "limits": "These checks establish file identity only. Independent mathematical review remains open.",
+    "evidence": [
+      "hexagon-metadata.json",
+      "deposited-files.json"
+    ]
+  },
+  "publication_record_checked": "2027-01-01",
+  "current_edition": "../",
+  "abstract": "How many Brauer classes on a fixed K3 surface can become visible over field extensions of bounded degree? We determine the exact asymptotic growth, including the leading constant, for both Galois-invariant geometric Brauer classes and the arithmetic transcendental Brauer quotient. Let $m$ be the dimension of the transcendental Hodge structure over its full endomorphism field. The growth is asymptotic to $CD^{2/(m-1)}$ in the totally real case and $CD^{2/m}(\\log\\log D)^{1/m}$ in the CM case. Although the two maxima share the same growth exponents, their leading constants can differ. On the Fermat quartic over $\\mathbb Q(\\mu_8)$, the arithmetic maximum is exactly $1/64$ of the geometric maximum for every degree bound. These results connect the quantitative growth of Brauer invariants to the Mumford–Tate group and the arithmetic of descent.",
+  "abstract_format": "latex",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  }
+}

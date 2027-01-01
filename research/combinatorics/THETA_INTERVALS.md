@@ -849,7 +849,7 @@ with constants depending on the reference set. The raw entries
 on \(S\), or on separately chosen such \(T\)'s, one per pair,
 are uniform in the limit even given the entire row. For \(T=\{a,b\}\)
 the entry is also the four-factor second-bit probe of
-[§8.1 of the manuscript](../../unpublished/universal-binary-codes/main.tex)
+[§8.1 of the manuscript](../../results/universal-binary-codes/main.tex)
 on this pivot sample, using its additional ordinary comparison.
 
 For joint control across **all** rows a sufficient field degree is
@@ -885,7 +885,7 @@ calculation as after (19). At \(q\) both inputs are local coboundaries.
 Solve \((\tau-1)P=x_a'(\tau)\) and replace the inverse in \(\psi\)
 by this solution. Its ambiguity pairs to zero with \(x_b'(\tau)\)
 in the image line. This is the conjugacy-invariant test of
-[Lemma 8.2](../../unpublished/universal-binary-codes/main.tex),
+[Lemma 8.2](../../results/universal-binary-codes/main.tex),
 where under conjugation by \(g\) one replaces \(P\) by \(gP+x_a'(g)\).
 At old places the local terms depend only on the fixed inputs and
 the local squareclasses of \(-q\). These are determined by the row

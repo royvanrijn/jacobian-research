@@ -17,7 +17,7 @@ each fixed design, then let \(m\) grow. For simultaneous prime heights see
 
 ## The joint law and synchronization
 
-Use [Universal Binary Codes in One Modular Form](../../unpublished/universal-binary-codes/main.tex),
+Use [Universal Binary Codes in One Modular Form](../../results/universal-binary-codes/main.tex),
 §§2, 5, 6, 8 and Appendix A, including its ordinary comparison and review
 limits. The curve is
 \[
@@ -636,7 +636,7 @@ uses the same difference multiplicities on the 64 specified positions.
 
 The arithmetic command checks the prime conditions of E2 and regenerates
 the 14 coefficients using the existing [count routine](replay/check_pfaffian_coefficients.py),
-[Brandt line](../../unpublished/universal-binary-codes/verify.py)
+[Brandt line](../../results/universal-binary-codes/verify.py)
 and [integer lattice counter](../arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp).
 For each ternary lattice use the completed first square, take one of the
 two nonzero root classes modulo 431 to divide out by sign, and solve

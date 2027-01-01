@@ -27,7 +27,7 @@ Use $E_0=[1,-1,1,-9,-8]$, write $E_D$ for its twist by $D$ and put
 $V=E_0[2]$. Here $\operatorname{Sha}$ denotes the Tate–Shafarevich group. Use
 $\mathbb F_2$ for forms, vector spaces and additive Weil pairings.
 The coefficients $c(n)$ belong to the level 1724 form of
-[*Universal Binary Codes in One Modular Form*, §§2, 5–6 and Appendix A](../../unpublished/universal-binary-codes/main.tex).
+[*Universal Binary Codes in One Modular Form*, §§2, 5–6 and Appendix A](../../results/universal-binary-codes/main.tex).
 We recall precisely the inputs used here.
 
 * The residual field has group $S_3$ and sign field
@@ -740,7 +740,7 @@ gives infinitely many witnesses per prescription.
 
 The [replay](hecke-slice-profiles/replay/check_sha_programming.py)
 checks primality, residue classes, 96 edge tests and 45 distinct
-four-prime coefficients. It reconstructs the [Brandt line](../../unpublished/universal-binary-codes/verify.py)
+four-prime coefficients. It reconstructs the [Brandt line](../../results/universal-binary-codes/verify.py)
 and uses the [counting interface](../combinatorics/replay/check_pfaffian_coefficients.py)
 to enumerate [ternary lattice vectors](hecke-slice-profiles/replay/prime_spin_theta.cpp).
 For fixed pairs it tests $c(3ab)/2\bmod 2$ and for pairs meeting

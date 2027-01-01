@@ -72,13 +72,13 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | The smallest universal prime pool equals the shortest minimal binary code length | Internal result | proved | [Source](THETA_UNIVERSAL_POOLS.md) |
 | Optimal number of prime factors per universal coefficient | Internal result | proved | [Source](THETA_UNIVERSAL_POOLS.md) |
 | Nine primes and one bit modulo sixteen for dimension four | Internal result | proved | [Source](THETA_UNIVERSAL_POOLS.md) |
-| Reading a hyperplane basis split between active columns and helpers | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
-| Rank criterion for simultaneous attainment on a shortest blocking set | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
-| Exclusion of three independent lines at lengths 26 and 29 | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
-| Jointly optimal fixed primes and factor limits through dimension ten | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
-| First pairing restrictions for any transposition row | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
-| Fixed auxiliary primes preserving an actual pairing | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
-| Uniform binary codes from the next coefficient bit | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
+| Reading a hyperplane basis split between active columns and helpers | Local revision of [Hexagon preprint](https://hexagonmath.org/2612.12589v1) | proved | [Source](../../results/universal-binary-codes/README.md) |
+| Rank criterion for simultaneous attainment on a shortest blocking set | Local revision of [Hexagon preprint](https://hexagonmath.org/2612.12589v1) | proved | [Source](../../results/universal-binary-codes/README.md) |
+| Exclusion of three independent lines at lengths 26 and 29 | Local revision of [Hexagon preprint](https://hexagonmath.org/2612.12589v1) | proved | [Source](../../results/universal-binary-codes/README.md) |
+| Jointly optimal fixed primes and factor limits through dimension ten | Local revision of [Hexagon preprint](https://hexagonmath.org/2612.12589v1) | proved | [Source](../../results/universal-binary-codes/README.md) |
+| First pairing restrictions for any transposition row | Local revision of [Hexagon preprint](https://hexagonmath.org/2612.12589v1) | proved | [Source](../../results/universal-binary-codes/README.md) |
+| Fixed auxiliary primes preserving an actual pairing | Local revision of [Hexagon preprint](https://hexagonmath.org/2612.12589v1) | proved | [Source](../../results/universal-binary-codes/README.md) |
+| Uniform binary codes from the next coefficient bit | Local revision of [Hexagon preprint](https://hexagonmath.org/2612.12589v1) | proved | [Source](../../results/universal-binary-codes/README.md) |
 | Exactly fourteen factors on a smallest eligible pool of 27 primes | Internal result | proved | [Source](CONSTANT_POOLS.md) |
 | Active configurations and a test for common width on helper relations | Internal result | proved | [Source](CONSTANT_POOLS.md) |
 | A common optimal factor count with fewer than 4.883h plus boundedly many primes | Internal result | proved | [Source](CONSTANT_POOLS.md) |
@@ -118,9 +118,9 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Two-term Pfaffian identities for equal readings | Internal result | proved | [Source](THETA_PFAFFIAN_CODES.md) |
 | Simultaneous four-term checks on distinct coefficient readings | Internal result | proved | [Source](THETA_PFAFFIAN_CODES.md) |
 | Asymptotically good expander codes with Pfaffian checks | Internal result | proved | [Source](THETA_PFAFFIAN_CODES.md) |
-| A complement marker for minimal binary codes | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
-| Weight proofs for binary minimal lengths in dimensions ten through twelve | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
-| Consequences of ordinary distance exclusions for minimal lengths | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
+| A complement marker for minimal binary codes | Local revision of [Hexagon preprint](https://hexagonmath.org/2612.12589v1) | proved | [Source](../../results/universal-binary-codes/README.md) |
+| Weight proofs for binary minimal lengths in dimensions ten through twelve | Local revision of [Hexagon preprint](https://hexagonmath.org/2612.12589v1) | proved | [Source](../../results/universal-binary-codes/README.md) |
+| Consequences of ordinary distance exclusions for minimal lengths | Local revision of [Hexagon preprint](https://hexagonmath.org/2612.12589v1) | proved | [Source](../../results/universal-binary-codes/README.md) |
 | The shortest minimal binary code of dimension ten has length 29 | Internal result | proved | [Source](THETA_DIMENSION_TEN.md) |
 | At least 33 coordinates for a minimal binary code of dimension eleven | Internal result | proved | [Source](BINARY_ELEVEN.md) |
 | Minimum words and their residuals in dimension eleven | Internal result | proved | [Source](BINARY_RESIDUALS.md) |
@@ -154,13 +154,13 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Twenty-nine fixed primes are optimal through dimension ten | Internal result | proved | [Source](THETA_DIMENSION_TEN.md) |
 | A growing family of minimal codes and universal prime pools | Internal result | proved | [Source](THETA_DIMENSION_TEN.md) |
 | All bases of any binary matroid from one coefficient bit per subset | Internal result | proved | [Source](THETA_GRAPH.md) |
-| All minors of a uniform binary matrix in one Fourier expansion | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
-| Simultaneous two-Selmer dimensions for binary submatrices | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
-| A common prime bound for the full matrix and moving edges | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
-| Boolean maps and uniform nonlinear codes from coefficient bits | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
-| Worst-case prime and factor counts for uniform nonlinear codes | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
-| The Nordstrom–Robinson code with five prime factors per index | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
-| Optimal minor orders and prime counts for Gray images | Unpublished; independent review pending | proved | [Source](../../unpublished/universal-binary-codes/README.md) |
+| All minors of a uniform binary matrix in one Fourier expansion | Local revision of [Hexagon preprint](https://hexagonmath.org/2612.12589v1) | proved | [Source](../../results/universal-binary-codes/README.md) |
+| Simultaneous two-Selmer dimensions for binary submatrices | Local revision of [Hexagon preprint](https://hexagonmath.org/2612.12589v1) | proved | [Source](../../results/universal-binary-codes/README.md) |
+| A common prime bound for the full matrix and moving edges | Local revision of [Hexagon preprint](https://hexagonmath.org/2612.12589v1) | proved | [Source](../../results/universal-binary-codes/README.md) |
+| Boolean maps and uniform nonlinear codes from coefficient bits | Local revision of [Hexagon preprint](https://hexagonmath.org/2612.12589v1) | proved | [Source](../../results/universal-binary-codes/README.md) |
+| Worst-case prime and factor counts for uniform nonlinear codes | Local revision of [Hexagon preprint](https://hexagonmath.org/2612.12589v1) | proved | [Source](../../results/universal-binary-codes/README.md) |
+| The Nordstrom–Robinson code with five prime factors per index | Local revision of [Hexagon preprint](https://hexagonmath.org/2612.12589v1) | proved | [Source](../../results/universal-binary-codes/README.md) |
+| Optimal minor orders and prime counts for Gray images | Local revision of [Hexagon preprint](https://hexagonmath.org/2612.12589v1) | proved | [Source](../../results/universal-binary-codes/README.md) |
 | Full-span nonlinear codes up to the binary Gilbert–Varshamov rate with four prime factors | Internal result | proved | [Source](FIVE_FACTOR_CODES.md) |
 | Full span and trivial translation kernel at the Gilbert–Varshamov rate with one quadratic input test | Internal result | proved | [Source](KERNEL_DISTANCE.md) |
 | A sharp random graph threshold for four-prime codes with trivial kernel | Internal result | proved | [Source](KERNEL_DISTANCE.md) |

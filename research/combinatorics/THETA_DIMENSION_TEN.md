@@ -2,7 +2,7 @@
 
 In the [one-bit model](THETA_UNIVERSAL_POOLS.md#1-the-model-and-the-simplex-test)
 of *Universal Binary Codes in One Modular Form* the answer is
-$N(10)=m(10,2)=29$. The [paper, Proposition 4.3](../../unpublished/universal-binary-codes/paper.pdf#page=7)
+$N(10)=m(10,2)=29$. The [paper, Proposition 4.3](../../results/universal-binary-codes/paper.pdf#page=7)
 proves the coding obstruction by weight identities and quadratic
 character sums. A second route uses a nonexistence result of Jaffe.
 The argument applies without a divisibility assumption. Section 2 gives
@@ -78,11 +78,11 @@ This proves attainment. $\square$
 
 More generally $m(k,2)\ge n_2(k+1,k)-1$, where $n_2(K,d)$ is the
 shortest length for dimension $K$ and distance at least $d$.
-[Section 4 of the paper](../../unpublished/universal-binary-codes/main.tex)
+[Section 4 of the paper](../../results/universal-binary-codes/main.tex)
 applies this to all of Table 2. Its direct proofs give 29, 32 and 35
 as lower bounds in dimensions 10–12. A published exclusion gives
 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17
-uses a [tabulated input](../../unpublished/universal-binary-codes/LITERATURE.md#minimal-lengths-and-the-complement-coset).
+uses a [tabulated input](../../results/universal-binary-codes/LITERATURE.md#minimal-lengths-and-the-complement-coset).
 These comparisons make no priority claim.
 
 ## 2. A finite proof of the obstruction
@@ -253,7 +253,7 @@ $\square$
 ## 3. An optimal arithmetic witness
 
 Let $g=\sum c(n)q^n$ be the weight-$3/2$, level-1724 form in
-[*Universal Binary Codes in One Modular Form*](../../unpublished/universal-binary-codes/paper.pdf).
+[*Universal Binary Codes in One Modular Form*](../../results/universal-binary-codes/paper.pdf).
 Write $\mathcal P_i$ for primes $p\equiv i\bmod4$ with $(p/431)=-1$.
 Choose a pool in $\mathcal P_1$. Each output bit is
 $$
@@ -279,7 +279,7 @@ and nineteen auxiliary primes attaining it.
 **Proof.** The lower bound follows from the
 [minimum pool theorem](THETA_UNIVERSAL_POOLS.md#3-exact-pool-size)
 and Section 1. For the witness use Theorem 2.1 of the
-[manuscript](../../unpublished/universal-binary-codes/main.tex).
+[manuscript](../../results/universal-binary-codes/main.tex).
 The edge between distinct fixed primes $p,r$ is $c(3pr)/2\bmod2$.
 The 3 is used to identify fixed edges and is absent from the output
 indices. Direct ternary lattice counts give zero for all 45 data edges

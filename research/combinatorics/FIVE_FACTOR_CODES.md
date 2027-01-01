@@ -14,7 +14,7 @@ and an obstruction to improving the next length.
 ## Concatenation
 
 Use the fixed weight-\(3/2\) form of level 1724, with coefficients \(c(n)\),
-from [Universal Binary Codes in One Modular Form](../../unpublished/universal-binary-codes/main.tex).
+from [Universal Binary Codes in One Modular Form](../../results/universal-binary-codes/main.tex).
 We use its simultaneous minors theorem and its systematic octacode
 construction, labelled **thm:minors** and **prop:octacode** in the source.
 Write \(\mathcal P_i\) for the odd primes congruent to \(i\) modulo
@@ -169,7 +169,7 @@ recover all labels and the unused interior entries are free.
 **Mixed prime classes.** Choose the fixed pivot row prime
 \(p_0\in\mathcal P_3\) first. Take the other \(p_i\in\mathcal P_1\)
 successively with no edges to earlier rows. This is possible by the
-[arithmetic graph theorem](../../unpublished/universal-binary-codes/main.tex)
+[arithmetic graph theorem](../../results/universal-binary-codes/main.tex)
 (**thm:graph**). The moving \(q_0,\ldots,q_{b+c}\in\mathcal P_3\)
 are distinct from one another and from \(p_0\). The cross entries,
 including the pivot column, are
@@ -259,7 +259,7 @@ It does not guarantee a distance gain.
 For \(E=[1,-1,1,-9,-8]\) put
 \(X(D)=\operatorname{Sha}(E^{(D)}/\mathbb Q)[2^\infty]\) and
 \(G_j=(\mathbb Z/2^j\mathbb Z)^2\) for \(j\ge0\). We use the
-[coefficient paper](../../unpublished/universal-binary-codes/main.tex),
+[coefficient paper](../../results/universal-binary-codes/main.tex),
 in particular **prop:profiles**, **thm:sha** and **lem:rowform**.
 The graph kernel and length arguments apply in the mixed classes.
 All four primes have the required nonsquare symbol, and the negative
@@ -1136,7 +1136,7 @@ For the 192 prime witnesses replace **--primes** with **--csv** and
 a fresh output path. Each row gives the code number, the six-bit
 information mask, the fixed and moving primes, the 22 indices and
 the corresponding bits in position order. The SageMath 10.9 replay
-uses [the form construction](../../unpublished/universal-binary-codes/verify.py)
+uses [the form construction](../../results/universal-binary-codes/verify.py)
 and [the lattice counter](../arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp)
 compiled with GCC 13.3. The CSV has SHA-256
 ~~~

@@ -6,7 +6,7 @@ $$
 $$
 The lower bound is a weight argument. It also excludes even codes at
 length 33. At the other end, [Chubenko and Kurz, §4, Table 2](https://arxiv.org/html/2312.00885v3#S4)
-give 31–35 and exhibit length 35. The [complement marker](../../unpublished/universal-binary-codes/main.tex)
+give 31–35 and exhibit length 35. The [complement marker](../../results/universal-binary-codes/main.tex)
 in Proposition 4.3 gives 32 as a lower bound. Here we count how many
 coordinate characters can contribute to a quadratic sum after adding
 a parity bit. The lower bound uses no classification or computer search.

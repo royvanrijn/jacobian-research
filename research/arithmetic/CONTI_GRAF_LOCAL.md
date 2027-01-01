@@ -13,7 +13,7 @@ traces and hence for stable lattices.
 
 The target is [Conti–Gräf v1, Conjecture 2.1](https://arxiv.org/pdf/2602.15211v1#page=8)
 (also Conjecture 2), with the standard semistable normalization explained
-below. The [standalone paper](../../unpublished/conti-graf-local/)
+below. The [standalone paper](../../results/conti-graf-local/)
 gives two finite proofs. The first uses Kisin modules. The second uses
 the filtered quotient constructed after CG-L2. Neither needs a
 deformation ring or any modular computation. We also check the

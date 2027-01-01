@@ -20,7 +20,7 @@ for all sufficiently large lengths.
 
 ## Model and arithmetic inputs
 
-Use [Universal Binary Codes in One Modular Form](../../unpublished/universal-binary-codes/main.tex),
+Use [Universal Binary Codes in One Modular Form](../../results/universal-binary-codes/main.tex),
 Theorem 2.1, §§5–6 and §8. All primes are odd nonsquares modulo 431.
 The \(m\) fixed primes are \(1\bmod4\), the single moving prime \(q\)
 is \(3\bmod4\). Densities are relative natural densities among these

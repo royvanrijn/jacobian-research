@@ -1,6 +1,6 @@
 # Universal codes after identically vanishing lower bits
 
-Use the single moving prime model of [Universal Binary Codes in One Modular Form](../../unpublished/universal-binary-codes/main.tex), §§2, 6, 8. Fix a finite pool \(F\) in \(\mathcal P_1\) and vary \(q\) in \(\mathcal P_3\). All densities are relative natural densities there and all vector spaces below are binary. For an odd subset \(S\) of the pool put
+Use the single moving prime model of [Universal Binary Codes in One Modular Form](../../results/universal-binary-codes/main.tex), §§2, 6, 8. Fix a finite pool \(F\) in \(\mathcal P_1\) and vary \(q\) in \(\mathcal P_3\). All densities are relative natural densities there and all vector spaces below are binary. For an odd subset \(S\) of the pool put
 \[
  a_S(q)=2^{-(|S|+1)/2} c\left(q\prod_{p\in S} p\right).
 \]

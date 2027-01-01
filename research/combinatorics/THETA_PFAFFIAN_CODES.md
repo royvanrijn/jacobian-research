@@ -31,7 +31,7 @@ parameters or claim of priority is intended.
 
 ## 1. The identity and the obstruction
 
-Work over $\mathbb F_2$. Use the [arithmetic graph theorem](../../unpublished/universal-binary-codes/main.tex)
+Work over $\mathbb F_2$. Use the [arithmetic graph theorem](../../results/universal-binary-codes/main.tex)
 of *Universal Binary Codes in One Modular Form*, Theorem 2.1. On a
 fixed prime pool $F$ let $A$ be the adjacency matrix. Write $p(T)$ for
 the Pfaffian on an even set, with $p(\varnothing)=1$. This equals the
@@ -569,7 +569,7 @@ fallback succeeded. These are individual trials, without certification
 of the asymptotic expansion conditions on these draws.
 
 The [coefficient checker](replay/check_pfaffian_coefficients.py) uses
-SageMath 10.9, the [form computation](../../unpublished/universal-binary-codes/verify.py)
+SageMath 10.9, the [form computation](../../results/universal-binary-codes/verify.py)
 and the [ternary counter](../arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp)
 compiled with g++ 13.3.0. It checks primality and residues and counts
 55 fixed pair coefficients at $3ab$ and 64 moving pair coefficients

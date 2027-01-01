@@ -55,6 +55,17 @@ class CurrentNavigationTests(unittest.TestCase):
         self.write_navigation(changed)
         research.check_navigation(changed)
 
+    def test_later_revision_links_to_its_own_guide_and_identifies_the_preprint(self):
+        paper = self.root.parent / "results" / "paper"
+        paper.mkdir(parents=True)
+        (paper / "metadata.json").write_text(
+            '{"status":"revision","hexagon":"https://hexagonmath.org/2612.12589v1"}')
+        topic = self.data["topics"][0]
+        topic["results"][0]["canonical_source"] = "../results/paper/main.tex"
+        page = research.render_topic(topic)
+        self.assertIn("Local revision of [Hexagon preprint](https://hexagonmath.org/2612.12589v1)", page)
+        self.assertIn("[Source](../../results/paper/README.md)", page)
+
     def test_rendering_cannot_target_a_published_file(self):
         self.data["topics"][0]["readme"] = "../results/paper/main.tex"
         with self.assertRaisesRegex(AssertionError, "topic guide must be its own README"):

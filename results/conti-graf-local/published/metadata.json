@@ -1,0 +1,35 @@
+{
+  "title": "A weight-four counterexample to the local congruence conjecture of Conti and Gräf",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "summary": "In the standard semistable normalization the opposite-sign local parameters ±1/3125 at five in weight four give exact depth one, though Conti–Gräf Conjecture 2.1 predicts depth at least six. Two proofs cover every p ≥ 5 in weight four with negative parameter valuations. No conclusion about global Conjecture 1.9.",
+  "status": "published-preprint",
+  "publication_date": "2026-12-30",
+  "hexagon": "https://hexagonmath.org/2612.12583v1",
+  "license": "CC-BY-4.0",
+  "pdf": "paper.pdf",
+  "source": "source.zip",
+  "source_bundle": "source.zip",
+  "source_member_sha256": {
+    "main.tex": "dd928a68914b026bda676902aa131147a5a1d98c5b4fc05be97e9f25e276ccea"
+  },
+  "verification": {
+    "scope": "The public PDF and main.tex in the downloaded source ZIP match the sizes and SHA-256 digests in the Hexagon v1 record.",
+    "limits": "These checks establish file identity only. Independent mathematical review remains open.",
+    "evidence": [
+      "hexagon-metadata.json",
+      "deposited-files.json"
+    ]
+  },
+  "publication_record_checked": "2027-01-01",
+  "current_edition": "../",
+  "abstract": "We disprove the local congruence conjecture of Conti and Gräf by exhibiting two opposite-sign semistable Galois representations in weight four, with parameters $1/3125$ and $-1/3125$. Their traces are congruent modulo $5$, but not modulo $25$, despite satisfying the hypotheses of the conjecture. Two independent proofs establish that this phenomenon persists for every prime $p\\ge5$ in weight four when both parameters have negative valuation. The obstruction is therefore not an isolated numerical exception, but a systematic feature of the local representations. The corresponding global conjecture on modular twins remains open.",
+  "abstract_format": "latex",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  }
+}

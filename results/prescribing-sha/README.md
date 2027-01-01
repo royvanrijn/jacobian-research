@@ -1,8 +1,10 @@
 # Prescribing Two-Primary Tate–Shafarevich Groups with One Varying Prime
 
-Roy van Rijn · 30 December 2026 · Ready for mathematical review
+**Roy van Rijn** · [Hexagon preprint v1](https://hexagonmath.org/2612.12593v1) · 30 December 2026 · [Deposited files](published/)
 
 [Paper](paper.pdf) · [LaTeX](main.tex) · [Source and supplement](source.zip) · [Literature](LITERATURE.md) · [Reproduction](REPRODUCE.md)
+
+The local source bundle includes the computational supplement. Hexagon’s [public source](published/source.zip) contains only the matching `main.tex`.
 
 The paper studies quadratic twists of the elliptic curve with coefficients [1, −1, 1, −9, −8] and discriminant −431. All prime factors are transpositions in its two-division field. The only parameter that varies after the preparation is one common rational prime.
 
@@ -47,4 +49,4 @@ A second isolated Codex reader received only the expanded PDF, SHA-256 434560d9a
 
 The revision limits the obstruction to planes under Theorem 3.1, explains repetitions and the local argument, and states explicitly that the weights in (5.4) may be complex. The product already conjugated the second factor. References [2] and [13] now have identifiers. Reference [14] is the companion manuscript linked above, with section locators. The revised pages were checked internally without a further blind reading.
 
-External human review, independent replay, formal verification, submission and deposit have not occurred. Specialist review should focus on the comparison over auxiliary fields, the quantifiers in Lemma 5.1, the normalized ray classes and local signs in §7, and the short-factor sieve in Appendix A.
+External human review, independent replay and formal verification remain open. Specialist review should focus on the comparison over auxiliary fields, the quantifiers in Lemma 5.1, the normalized ray classes and local signs in §7, and the short-factor sieve in Appendix A.

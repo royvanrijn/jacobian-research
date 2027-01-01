@@ -10,14 +10,10 @@ Drafts and standalone notes with their current review status.
 | [Improved upper bounds for binary codes of lengths 22 and 23](binary-distance-ten/) | ready for review |
 | [An improved exponential lower bound for general position sets in the hypercube](hypercube-general-position/) | ready for review |
 | [Elliptic Noether–Lefschetz classes and the pure cohomology of \(\mathcal A_g\) in degree \(2g-2\)](primitive-elliptic-periods/) | ready for review |
-| [Exact growth of Brauer invariants of a fixed K3 surface](k3-brauer-growth/) | draft |
 | [The profinite and congruence closures of the four-strand Burau image](four-strand-burau/) | ready for review |
 | [The Buzzard–Calegari polygon and classical slopes at two](buzzard-calegari/) | ready for review |
-| [Prescribing Two-Primary Tate–Shafarevich Groups with One Varying Prime](prescribing-sha/) | ready for review |
-| [Universal Binary Codes in One Modular Form](universal-binary-codes/) | ready for review |
 | [Rigidity of the two Petersen colouring counterexamples of order 52](petersen-rigidity/) | ready for review |
 | [Transcendental Frobenius traces and the limits of algebraic reciprocity](transcendental-frobenius-traces/) | draft |
-| [A weight-four counterexample to the local congruence conjecture of Conti and Gräf](conti-graf-local/) | ready for review |
 | [The Gorenstein kernel in genus two and the classification for curves of compact type](compact-type-gorenstein/) | draft |
 | [Greenberg's conjectures in cubic families and inheritance in multiple ℤₚ-extensions](greenberg-complex-cubics/) | draft |
 | [All-index coprimality and nonvanishing for elliptic factorial moments](elliptic-factorial-moments/) | draft |

@@ -35,7 +35,7 @@ tail factors' deficits after the first factor, and
 
 Use the [layer law](HIGHER_BITS.md#proof-of-the-single-coordinate-law)
 and the level-1724 form in
-[Universal Binary Codes in One Modular Form](../../unpublished/universal-binary-codes/main.tex),
+[Universal Binary Codes in One Modular Form](../../results/universal-binary-codes/main.tex),
 Theorem 2.1 and §§6, 8. The fixed primes are \(1\bmod4\), the one moving
 prime \(q\) is \(3\bmod4\), and all are nonsquares modulo 431. Each
 coordinate has its own fixed odd support \(S\) from the pool and reads
@@ -57,7 +57,7 @@ constructions may compute functions of the lower bits, including
 rank tests. They need no requested-layer coefficient. The law and
 code membership are required on the selection. We do not impose
 code membership on rejected primes. The arithmetic
-inputs retain the [manuscript's review limits](../../unpublished/universal-binary-codes/README.md),
+inputs retain the [manuscript's review limits](../../results/universal-binary-codes/README.md),
 including its ordinary comparison. There are no height, efficiency or
 independent verification claims.
 

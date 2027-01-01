@@ -297,7 +297,7 @@ There are \(3\binom j2\) binary tests to set to zero.
   \(d\gamma_{i\ell}=x_i\cup_e x_\ell\) and
   \((\sigma-1)w_i=x_i(\sigma)\). The latter equation is soluble by
   the zero row, and the ambiguity pairs to zero. This is the
-  [row comparison, Lemma 8.2](../../unpublished/universal-binary-codes/main.tex)
+  [row comparison, Lemma 8.2](../../results/universal-binary-codes/main.tex)
   with a fixed comparison vertex. The ratio character splits at
   the old places because only local squareclasses matter there.
   Use primitives unramified outside \(2,431\) and the old primes.

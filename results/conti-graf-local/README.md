@@ -2,7 +2,7 @@
 
 [Four-page paper](conti-graf-local.pdf) · [LaTeX source](main.tex) · [Edition and review record](metadata.json)
 
-Prepared for mathematical review. No submission or public deposit.
+**Roy van Rijn** · [Hexagon preprint v1](https://hexagonmath.org/2612.12583v1) · 30 December 2026 · [Deposited files](published/)
 
 For \(p=5\), weight four and \(L=-L'=1/3125\), the two
 [local hypotheses](https://arxiv.org/pdf/2602.15211v1#page=8)

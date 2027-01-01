@@ -16,7 +16,7 @@ prime in the width and only fixed primes in the pool.
 \]
 Only the dimension-nine value is determined here.
 
-Use [Theorem 4.4 and Appendix C](../../unpublished/universal-binary-codes/main.tex)
+Use [Theorem 4.4 and Appendix C](../../results/universal-binary-codes/main.tex)
 for \(N_{\le}(9)=27\), [the length obstruction](BINARY_ELEVEN.md#the-length-obstruction)
 for \(m(11,2)\ge33\), and Proposition 4.3 of the manuscript for
 \(m(12,2)\ge35\). The latter two lower bounds apply already to
@@ -76,7 +76,7 @@ helpers leaves nullity at least nine. At twelve the seventeen active
 vertices used have rank at most six.
 
 At nine the checker includes 27 explicit primes in \(\mathcal P_1\),
-the largest 187861. It uses [the paper's selector](../../unpublished/universal-binary-codes/pools.py)
+the largest 187861. It uses [the paper's selector](../../results/universal-binary-codes/pools.py)
 to give the thirteen fixed factors for every mask. With any moving
 \(q\in\mathcal P_3\) the product \(n\) is already three modulo four.
 Every output test is \(c(n)\equiv128\bmod256\). The graph theorem
@@ -96,7 +96,7 @@ The graph test checks the support, the kernel and the width for all
 realization of the fixed graph by primes is existential throughout.
 The second command also tests primality and residue classes at nine
 and recomputes the 78 active pairs and 182 active-helper pairs using
-[the Brandt line](../../unpublished/universal-binary-codes/verify.py)
+[the Brandt line](../../results/universal-binary-codes/verify.py)
 and [the lattice counter](../arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp).
 In the internal run with SageMath 10.9 and GCC 13.3.0 the largest
 pair index was 58009034607. The two higher-dimensional lists use

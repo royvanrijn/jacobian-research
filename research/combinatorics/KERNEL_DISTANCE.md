@@ -317,7 +317,7 @@ pairwise independence argument. \(\square\)
 
 ## Packing the readings
 
-By the [arithmetic graph theorem](../../unpublished/universal-binary-codes/main.tex)
+By the [arithmetic graph theorem](../../results/universal-binary-codes/main.tex)
 (**thm:graph**), take pairwise nonadjacent fixed row primes from either
 class \(1,3\bmod4\) and moving column primes from class \(3\).
 All are distinct nonsquares modulo 431. Two rows of opposite classes and

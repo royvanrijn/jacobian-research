@@ -110,7 +110,7 @@ and uniformity on the common set.
 
 * The row law gives independent incidences even after requiring
   misses at 7 and 13. Apply [the coding lemma on first pairings in
-  a row](../../unpublished/universal-binary-codes/main.tex) (Lemma 8.2)
+  a row](../../results/universal-binary-codes/main.tex) (Lemma 8.2)
   with the single old subset \(\{7,13\}\) and the whole specified row.
   Its space is the full plane, so the extra label is fair on each
   row. Thus \(U\) has density \(1/32\) among primes.

@@ -339,7 +339,7 @@ def primes(layouts, output):
     """Count pair edges. Larger indices are evaluated by the simultaneous minors theorem."""
     from math import prod
     root = Path(__file__).resolve().parents[3]
-    sys.path.insert(0, str(root / "unpublished/universal-binary-codes"))
+    sys.path.insert(0, str(root / "results/universal-binary-codes"))
     from verify import forms
     from sage.all import ZZ
 

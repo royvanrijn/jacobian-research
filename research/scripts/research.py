@@ -263,6 +263,9 @@ def render_topic(topic: dict, evaluation: dict | None = None) -> str:
             elif in_collection and paper_meta.get("hexagon"):
                 state = f"[Published monograph]({paper_meta['hexagon']})"
                 source = str(paper / "README.md")
+            elif paper_meta.get("status") == "revision" and paper_meta.get("hexagon"):
+                state = f"Local revision of [Hexagon preprint]({paper_meta['hexagon']})"
+                source = str(paper / "README.md")
             else:
                 state = "Published preprints"
                 source = "../results/README.md"

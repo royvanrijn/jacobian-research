@@ -12,7 +12,7 @@ import tempfile
 from sage.all import ZZ, prime_range
 
 ROOT = Path(__file__).resolve().parents[4]
-sys.path.insert(0, str(ROOT/'unpublished/universal-binary-codes'))
+sys.path.insert(0, str(ROOT/'results/universal-binary-codes'))
 from verify import forms
 
 TRIPLE = (13, 137, 181)

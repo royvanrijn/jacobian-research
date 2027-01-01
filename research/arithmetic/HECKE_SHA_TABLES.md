@@ -5,7 +5,7 @@ For the curve \(E=[1,-1,1,-9,-8]\) write
 \(G_r=(\mathbb Z/2^r)^2\), with \(G_0=0\). There are three different
 ways to vary a word of twists.
 
-* In [Theorem 7.9](../../unpublished/universal-binary-codes/main.tex)
+* In [Theorem 7.9](../../results/universal-binary-codes/main.tex)
   the original affine conditions alone give
   \(\dim\operatorname{Sel}_2=2(1-b)\) for each bit of the
   Nordstrom–Robinson word. If a common admissible product of
@@ -46,7 +46,7 @@ after preparation. The assertion includes repeated words, constant
 coordinates and mixed groups in the same word.
 
 **Proof.** We apply [the simultaneous history theorem](HECKE_SHA_PROGRAMMING.md#3-prescribing-every-finite-height)
-(Theorem 4.1 of [the one-prime paper](../../unpublished/prescribing-sha/main.tex)).
+(Theorem 4.1 of [the one-prime paper](../../results/prescribing-sha/main.tex)).
 It takes a finite graph on old primes in \(\mathcal P_1\) and a
 list of even vertex sets. With \(S_{i,x}\) the marked adjacency
 kernels, extended by zero to the old pool, its hypothesis is
@@ -56,7 +56,7 @@ kernels, extended by zero to the old pool, its hypothesis is
        \quad\text{injective}.                                      \tag{1}
 \]
 The graph may be specified in advance by Theorem 2.1 of the
-[coefficient paper](../../unpublished/universal-binary-codes/main.tex).
+[coefficient paper](../../results/universal-binary-codes/main.tex).
 We now give the required graph.
 
 Let \(Q\) be the smallest power of two at least
@@ -88,7 +88,7 @@ adjoins \(H\) isolated edges including the last prime. The successive
 radicals vanish by step \(H+1\), so the lifting rule gives exactly
 the stated groups and rank zero. For \(H=1\) one may take the
 entire row in which \(q\) meets just the new fixed vertex and use
-[Theorem 3.1](../../unpublished/prescribing-sha/main.tex) for the
+[Theorem 3.1](../../results/prescribing-sha/main.tex) for the
 exact first-form law. At higher steps the common-cutoff approximation
 in Theorem 4.1 suffices for positive upper density. No natural
 density on a single prime progression at arbitrary height is implied.
@@ -113,7 +113,7 @@ The rule for the old edges uses only the input and the entries
 of the matrix. Each reading uses two or four old primes and the
 same \(2H\) new ones.
 
-Use the notation of [Section 7.6](../../unpublished/universal-binary-codes/paper.pdf#page=19).
+Use the notation of [Section 7.6](../../results/universal-binary-codes/paper.pdf#page=19).
 Keep its five by three block. Place the eight systematic bits in
 row order in rows 2 through 5, columns 4 and 5, appending zeros
 in the two unused entries of row one. Thus each reading has its
@@ -228,7 +228,7 @@ with Python 3.10 or later. It checks the projection construction on
 small tables, finds the block matching, builds a single graph, and
 tests all 4,096 marked kernels including the exterior coordinates
 and the eight extra pairs. It does not choose the old primes or
-replay the one-prime history theorem. The [lattice replay](../../unpublished/universal-binary-codes/REPRODUCE.md#groups-of-twists)
+replay the one-prime history theorem. The [lattice replay](../../results/universal-binary-codes/REPRODUCE.md#groups-of-twists)
 checks the signed coefficients in the finite array and the example
 at \(77\,797\,239\). The graph and valuation arguments have internal
 review only.

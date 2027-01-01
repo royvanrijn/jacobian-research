@@ -378,7 +378,7 @@ For \(E=[1,-1,1,-9,-8]\) put
 \(X(D)=\operatorname{Sha}(E^{(D)}/\mathbb Q)[2^\infty]\) and
 \(G_0=0,\ G_1=(\mathbb Z/2)^2\).
 Use the arithmetic graph, theta normalization and ordinary comparison
-of [the coefficient paper](../../unpublished/universal-binary-codes/main.tex)
+of [the coefficient paper](../../results/universal-binary-codes/main.tex)
 (Theorem 2.1, **prop:theta** and Theorem 6.1).
 
 **Proposition (Four factors).** For any binary code given by simultaneous
@@ -484,7 +484,7 @@ The odd-primary subgroups are undetermined.
 Run at the repository root with assertions enabled. The covering test
 uses Python 3.10 or later. Omit **--sat** to run it without Z3.
 The Boolean replay used Z3 4.15.3. The arithmetic replay used
-SageMath 10.9, the [form construction](../../unpublished/universal-binary-codes/verify.py)
+SageMath 10.9, the [form construction](../../results/universal-binary-codes/verify.py)
 and [lattice counter](../arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp).
 The C++ runs used GCC 13.3 on x86-64 Linux. The annealing runs use
 floating-point thresholds. Their reported spectra and the finite
