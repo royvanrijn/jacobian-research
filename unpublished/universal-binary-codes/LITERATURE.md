@@ -184,6 +184,54 @@ length. Searches for affine determinants, Boolean functions, branching
 programs and coding by modular-form coefficients do not establish priority.
 Prime heights and the density cost of selection are separate problems.
 
+## Gray images and prime costs
+
+Reviewed 1 January 2027 for Sections 7.6–7.7. The code names and
+parameters are classical. The paper derives the costs for matrices of
+prime adjacencies and gives its own distance comparisons at length 16.
+
+* [Sloane's introduction](https://neilsloane.com/doc/Z4.html) gives
+  the cubic lift, the zero-sum column and the Gray sequence 00, 01,
+  11, 10. For the generator and family identifications see Hammons,
+  Kumar, Calderbank, Sloane and Solé,
+  [*The ℤ₄-linearity of Kerdock, Preparata, Goethals and related codes*](https://arxiv.org/abs/math/0207208v1).
+  In the [full text](https://arxiv.org/pdf/math/0207208v1) equations
+  (14)–(15) and Theorem 1 give the Gray isometry, up to interleaving
+  the two halves. We reduce the first matrix of (51) on its first
+  four columns. Theorem 12 identifies its image. The integer carry
+  in (8) applies also to dependent generators or order-two rows.
+* For odd d at least three, with n equal to 2 raised to d, (49)–(50)
+  and Theorem 10 give the quaternary Kerdock construction of rank
+  d+1, binary length 2n and distance n minus 2 raised to (d−1)/2.
+  Theorem 14 concerns the Gray image of its quaternary dual of rank
+  n−d−1, at distance six. For d at least five, Theorem 15 distinguishes
+  that image from Preparata's original code by the span. Theorem 7.8
+  needs only the residue columns of (49). Its hypotheses allow other
+  lifts without making the same distance claims.
+* F. I. Solov'eva, [*Minimum weight bases for quaternary Reed–Muller codes*](https://doi.org/10.33048/semi.2021.18.103),
+  pp. 1362–1363, discusses binary minimum-weight bases by the Plotkin
+  construction around Corollary 1. Our induction needs an additional
+  bound on the number of rows through each coordinate. It keeps two
+  lists of unused pairs and proves that bound directly.
+* M. Kumar, [*A quadratic lower bound for homogeneous algebraic branching
+  programs*](https://eccc.weizmann.ac.il/report/2017/028/revision/1/download/),
+  Lemma 3.9 on p. 13. The statement assumes a homogeneous polynomial
+  represented as a determinant of affine forms. The proof fixes a
+  kernel vector at zero. The same equations apply at a Boolean zero
+  under pointwise equality. We combine them with the polar rank and
+  the independent high digit. The characteristic restrictions for
+  later applications in Kumar's paper are unnecessary here.
+* H. Cohn and Y. Zhao, [*Energy-minimizing error-correcting codes*](https://arxiv.org/abs/1212.1913),
+  Table I and Section II. The table gives the Nordstrom–Robinson
+  distances. We use the binary Krawtchouk convention of (1). The
+  degree-four bound after parity extension is proved by expanding
+  the polynomial and summing squares directly.
+
+These comparisons do not establish priority. The arithmetic construction
+preserves the given binary words. Strict improvement over the linear
+bound at length 16 comes from the octacode itself. At this length the
+all-code bound leaves no room for an increase in size at distance six.
+
 ## Minimal lengths and the complement coset
 
 The comparison fixes the edition of [Chubenko and Kurz, Section 4,

@@ -171,3 +171,77 @@ Of the 455 triples of distinct three-spaces in four dimensions,
 420 have one compatible row out of sixteen and 35 have twelve.
 This tests finite linear algebra. The choice of primes and the
 identification of the second bit with a pairing use Section 8.
+
+## Gray readings
+
+Run these commands in the extracted archive with Python assertions enabled.
+The second command includes the first and uses the same SageMath and C++
+tools as the joint pool checks. Omit the CSV option to check without
+creating a table. The output path must be new.
+
+~~~sh
+python3 gray.py --binary
+sage -python gray.py --csv nordstrom-robinson.csv
+~~~
+
+The binary checks put the octacode in systematic form by row operations
+modulo four. For each of the 256 messages they compare the eight systematic
+entries and eight order-two determinants with direct Gray conversion, for
+both values of the last cell in both arrays. Each affine space has dimension
+nine. The word span has dimension eleven, the minimum pairwise distance is
+six and the weight counts are 1, 112, 30, 112, 1 at weights 0, 6, 8, 10, 16.
+The distance polynomial is checked at all seventeen arguments.
+
+For every message and generator column with zero through four symbols,
+69,905 pairs in all, the two bordered determinants and the selected
+path minors give the bits of the inner product modulo four. The checker
+verifies the rank, the plane conditions and both lists of spare incidences
+through dimension ten. It lifts the bases for dimensions 3, 5, 7 and 9
+using a check matrix with entries zero and one.
+
+For a separate length-64 test, the coefficients in increasing order of
+the polynomial after (51) of Hammons et al. are 11120122010303133013212213.
+The six shifted rows with a zero-sum column give the quaternary Kerdock
+code. The checker compares all 4,096 words with the bordered readings
+and obtains minimum Lee weight 28. After row reduction every column
+has odd weight modulo two, with maximum five. On the dual side, lift
+the 26 plane rows by correcting the six pivot entries by even amounts.
+The maximum number of odd entries in a column is four. Thus order
+three suffices for both codes.
+
+For that dual, 2,081 distinct syndromes account for all errors of Lee
+weight at most two, by the Gray isometry. Two words at distance at most
+four would have intersecting balls of radius two. Every dual word has
+even Lee weight since the sum of the binary check rows is all ones.
+The radius-three ball exceeds the 4,096 syndromes, forcing distance six.
+
+### Prime witnesses
+
+The arithmetic replay reconstructs the ternary forms with verify.py
+and compiles counts.cpp in a temporary directory. In each array it
+sets the spare cell to zero, groups moving primes by their computed
+columns and uses the first unused representative, in column order.
+The three rows of this table are separate constructions.
+
+| Fixed primes in order | Moving primes per word | Largest moving prime | Pair checks | Distinct five-factor indices counted directly |
+| --- | ---: | ---: | ---: | ---: |
+| 17, 313, 233 | 8 | 947 | 126 | 124 |
+| 13, 181, 241, 401, 557, 577 | 4 | 9187 | 1683 | 8 |
+| 13, 241, 401, 557, 577, 853, 1249, 1553 | 3 | 47287 | 9764 | 8 |
+
+Every row checks all 256 tuples by exact pair coefficients and minors.
+Pair checks include the fixed pairs with index three times their product.
+The first row also counts **every output coefficient** directly, through
+index 842096139. There are 4,096 readings with repetitions. The other
+two rows directly count the full word for messages (1,0,1,0) and
+(2,2,1,2), respectively, and use Theorem 7.1 for the remaining
+five-factor readings. The six-fixed-prime example checks all sixteen
+signed integers printed in Section 7.6.
+
+The CSV gives one row per message. Fields contain space-separated
+integers in the paper's order. It includes all three moving tuples,
+and for the three-fixed-prime construction also the fixed tuple, all
+sixteen indices and their signed coefficients. Divide the first eight
+by two and the last eight by four before reducing modulo two. This
+table witnesses existence. The limiting uniform law follows from the
+proof with the spare entry left free.

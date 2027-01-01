@@ -1636,6 +1636,16 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | COMB-UBC-NONLINEAR-COSTS | proved | Worst-case minimum of the maximum minor order | Uniform laws on N=2^k distinct binary words of any finite length, affine restrictions of M, k tending to infinity after each fixed-size density limit | range: Θ(√(N/k)) |  |
 | COMB-UBC-NONLINEAR-COSTS | proved | Worst-case minimum of the maximum factors per index | Uniform laws on N=2^k distinct binary words of any finite length, affine restrictions of M, k tending to infinity after each fixed-size density limit | range: Θ(√(N/k)) |  |
 | COMB-UBC-NONLINEAR-COSTS | proved | Worst-case optimal scale of log₂(m+r) | Uniform laws on N=2^k distinct binary words of any finite length, affine restrictions of M, k tending to infinity after each fixed-size density limit, maximum minor order O(√(N/k)) | range: Θ(√(Nk)) |  |
+| COMB-UBC-OCTACODE | proved | Relative density | The two octacode restrictions on 8 by 3 or 6 by 4 adjacencies | exact: 2^(-15) |  |
+| COMB-UBC-OCTACODE | proved | Maximum size of a binary code | Length 16 and minimum distance at least six | exact: 256 |  |
+| COMB-UBC-OCTACODE | proved | Maximum size of a binary linear code | Length 16 and minimum distance at least six | upper: 128 |  |
+| COMB-UBC-OCTACODE | proved | Minimum of the maximum minor order | Uniform Nordstrom–Robinson code from fixed minors of one affinely restricted prime adjacency matrix | exact: 2 |  |
+| COMB-UBC-OCTACODE | proved | Minimum of the maximum factors per index | Uniform Nordstrom–Robinson code from fixed minors of one affinely restricted prime adjacency matrix | exact: 5 |  |
+| COMB-UBC-GRAY | proved | Least minor order for a Gray bit | One column with w odd entries of a fixed quaternary generator in its prescribed binary digits | exact: 1+⌊w/2⌋ |  |
+| COMB-UBC-GRAY | proved | Minimum of the maximum minor order over free bases | Quaternary Kerdock generator with first-order Reed–Muller residue, n=2^d columns, odd d≥3 | exact: (d+1)/2 |  |
+| COMB-UBC-GRAY | proved | Minimum of the maximum minor order over free bases | Quaternary Preparata-like dual with extended Hamming residue, n=2^d columns, odd d≥5 | exact: 3 |  |
+| COMB-UBC-GRAY | proved | Least total number of fixed and moving primes | Quaternary Kerdock generator with first-order Reed–Muller residue, n=2^d columns, odd d≥3, uniform Gray image in the affine minor model as d tends to infinity | range: Θ(d) |  |
+| COMB-UBC-GRAY | proved | Least total number of fixed and moving primes | Quaternary Preparata-like dual with extended Hamming residue, n=2^d columns, odd d≥5, uniform Gray image in the affine minor model as d tends to infinity | range: Θ(√n) |  |
 | COMB-THETA-PARITY-FIELDS | proved | Governing field degree | Nonempty parity support T in the transposition graph at 431, product P_T and dyadic ramification indicator eta_T | exact: 24 |  |
 | COMB-THETA-PARITY-FIELDS | proved | Absolute governing field discriminant | Nonempty parity support T in the transposition graph at 431, product P_T and dyadic ramification indicator eta_T | exact: 2^(24 eta_T)(431 P_T)^12 |  |
 | COMB-THETA-UNIFORM-COUNTS | proved | Euclidean deviation of word counts from M/2^b | Eligible primes in (z,2z] with parameters M, m, S and z as in (4), any binary linear map | upper: 4 M d_m log(2z) (R_m(S)+log(2z))/sqrt(z) |  |

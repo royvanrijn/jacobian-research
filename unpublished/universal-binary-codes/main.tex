@@ -31,13 +31,13 @@
 \raggedbottom
 \begin{abstract}
 One integral cusp form of weight $3/2$ and level $1724$ realizes
-the uniform distribution on every binary linear code. Each coordinate
-reads one bit of a Fourier coefficient at a squarefree index, with the
-same prime varying in every coordinate. For dimension at most $h$ the
-fixed primes can be chosen before the code or its length. For $h\ge3$
+the uniform distribution on every binary linear code. Each bit reads one
+coefficient at a squarefree index with a common moving prime.
+For dimension at most $h$ the fixed primes can be chosen
+before the code or its length. For $h\ge3$
 the minimum number of fixed primes equals the shortest length of a
-minimal binary code of dimension $h$. By marking the complement
-coset and testing the resulting weight distribution we obtain
+minimal binary code of dimension $h$. Marking the complement
+coset gives
 $m(10,2)=29$, $m(11,2)\ge32$ and $m(12,2)\ge35$.
 Optimizing separately, the least
 possible maximum number of prime factors per index is
@@ -48,6 +48,8 @@ give all minors of a uniform binary matrix. Under affine restrictions
 on its entries we read any Boolean map and realize the uniform law
 on any set of $2^k$ words. For arbitrary word length the optimal
 worst-case factor count per minor is of order $2^{k/2}/\sqrt{k}$.
+Five factors suffice for the Nordstrom--Robinson code and six
+for the Gray images of the quaternary Kerdock duals.
 With one moving prime and vanishing first bit, the next bit gives
 every binary linear code uniformly
 on a set of primes of relative density $3/4$. The parity code
@@ -94,7 +96,7 @@ odd-cardinality subset $S\subset F$ and read
 \end{equation}
 The quotient is an integer. Repeated subsets are allowed. Each bit
 must itself be a reading, even a coordinate identically zero.
-Except in Sections~7.4--7.5, a code means a subspace of $\F^m$ with
+Except in Sections~7.4--7.7, a code means a subspace of $\F^m$ with
 its coordinates in the given order. We call $F$ universal through dimension $h$ if every such code
 of dimension at most $h$, for every finite $m$, can be obtained with
 all outputs in the code and all words equally frequent in natural
@@ -172,6 +174,14 @@ we instead compress a truth table into a determinant with affine
 entries. Theorem~\ref{thm:nonlinearcost} gives matching orders of
 growth for both problems and shows why the two bounds cannot hold
 together.
+
+For a concrete nonlinear example, the sixteen bits of a
+Nordstrom--Robinson word fit in a six by four matrix. The
+carries in addition modulo four share a row of this matrix.
+We determine the least minor orders for Gray readings in
+given generator digits and obtain bounds for both the Kerdock
+family and its quaternary dual
+(Proposition~\ref{prop:octacode} and Theorem~\ref{thm:gray}).
 
 Section~\ref{sec:next} returns to one moving prime and asks
 what the next bit can do when the matching parity is always zero.
@@ -1231,7 +1241,7 @@ give
 Thus $000,010,100,111$ occur equally often. This set contains zero
 and fails closure under addition.
 
-Here and in the next subsection we allow a code to be any nonempty
+For the rest of this section we allow a code to be any nonempty
 subset of a binary cube. We condition $M$ on one nonempty affine
 subspace and read a fixed list of square minors as in
 Theorem~\ref{thm:minors}. A restriction of codimension $e$ has
@@ -1423,6 +1433,288 @@ Since an order-$s$ reading uses $2s$ or $2s+1$ factors, the
 optimal worst-case factor count also has order $\sqrt{N/k}$.
 The construction can have very small selection density. These
 bounds imply no control of prime heights or saving in running time.
+
+\subsection{The Nordstrom--Robinson code}
+
+There is an economical alternative to a truth table when the code
+comes from arithmetic modulo four. Write a generator column as
+$g=a+2b$ and the message as $x+2y$, with binary vectors of the
+same length. Use the Gray map
+$\phi(u+2v)=(v,v+u)$, keeping the two bits of each symbol together.
+The inner product modulo four has digits
+\begin{equation}\label{eq:carry}
+ u=a\cdot x,\qquad v=L+\sum_{i<j}a_i a_j x_i x_j,\qquad
+ L=a\cdot y+b\cdot x .
+\end{equation}
+Indeed, among $h$ unit summands the carry is
+$\lfloor h/2\rfloor\equiv\binom h2\bmod2$. For three summands it
+costs just one product, since
+\[
+  x_i x_j+x_i x_l+x_j x_l=(x_i+x_j)(x_i+x_l)+x_i.
+\]
+
+For the octacode use the systematic generator $[I_4\mid A]$ over
+$\Z/4\Z$ with
+\[
+ A=\begin{pmatrix}
+ 3&1&2&1\\1&2&3&1\\3&3&3&2\\2&3&1&1
+ \end{pmatrix}.
+\]
+This is the first matrix of \cite[(51), Theorem 12]{HKCSS}
+after row reduction. Its Gray image is the Nordstrom--Robinson
+code. Each column of $A$ has three odd entries. The four triples
+allow us to share both factors of the products.
+
+\begin{proposition}[Sixteen readings]\label{prop:octacode}
+The Nordstrom--Robinson code admits uniform readings with eight
+fixed and three moving primes, or six fixed and four moving primes.
+Both restrictions have relative density $2^{-15}$. The maximum
+of five prime factors per index is optimal in the affine minor
+model. The code has the maximum possible size $256$ at binary
+length $16$ and distance six. A linear code has size at most $128$
+at these parameters.
+\end{proposition}
+
+\begin{proof}
+Subscript $u,L$ in \eqref{eq:carry} by the column number in
+$[I_4\mid A]$. Put
+\begin{gather*}
+ U=x_1+x_2,\quad V=x_3+x_4,\quad D=x_1+x_3,\quad E=x_2+x_4,\\
+ (R_5,R_6,R_7,R_8)=(L_5+x_1,L_6+x_3,L_7+x_4,L_8+x_2).
+\end{gather*}
+Prescribe the upper left block of $M$ to be
+\[
+ \begin{pmatrix}
+ 1&U&V\\
+ D&R_5&R_6\\
+ D&R_5+u_5&R_6+u_6\\
+ E&R_8&R_7\\
+ E&R_8+u_8&R_7+u_7
+ \end{pmatrix}.
+\]
+Pair row one with each other row and column one with either
+other column. The eight determinants give the last four Gray
+pairs, since $DU,DV,EV,EU$ supply their products in order.
+Place the first four Gray pairs $(y_i,y_i+x_i)$ in the remaining
+three rows in row order, or down column four and then in the
+first two positions of row six. In either case one cell is free.
+The eight systematic entries recover the input, so imposing
+the displayed block costs exactly fifteen affine equations.
+Theorem~\ref{thm:minors} gives the claimed density and equal
+conditional masses $1/256$.
+
+For completeness, the distance and the comparisons can be checked
+directly. The Gray distance is Lee distance, as one sees on the
+cycle $0,1,2,3$. Thus it suffices to measure weights from zero.
+With $(w(0),\ldots,w(3))=(0,1,2,1)$ and weights added over coordinates,
+the finite sum is
+\[
+ \sum_{z\in\{0,1,2,3\}^4} T^{w(z)+w(zA\bmod4)}
+   =1+112T^6+30T^8+112T^{10}+T^{16}.
+\]
+If a binary linear code had dimension eight and distance $d\ge6$,
+delete the support of a minimum word. The kernel consists of zero
+and that word by minimality. In each remaining nonzero coset one
+lift has at most $d/2$ ones in the deleted positions. The image
+therefore has dimension seven and distance at least three. Padding
+to length ten contradicts disjointness of the radius-one balls,
+since $128\cdot11>2^{10}$. This also excludes higher dimensions
+by taking a subspace. The Gray image contains zero, so it cannot
+be affine. Readings with fewer than five factors have order at
+most one and always give an affine image.
+
+For arbitrary codes we give a short Delsarte bound
+(cf.\ \cite[Section II, Table I]{CZ}). Replace the last bit by the parity of the first fifteen.
+No distance falls below six, since distances decrease by at most
+one and become even. For two words put $X=16-2d$ at distance $d$.
+Write $K_j$ for the elementary symmetric function of degree $j$
+in the sixteen signs $(-1)^{z_i+z'_i}$, whose sum is $X$. Expanding,
+\[
+ (X+16)X(X^2-16)=480+480K_1+144K_2+96K_3+24K_4 .
+\]
+Each $K_j$ sums to a sum of squares over ordered pairs, one square
+per $j$-subset of positions. The left side is nonpositive at every
+allowed off-diagonal value $4,0,-4,-8,-12,-16$. With $B$ words
+we obtain $480B^2\le32\cdot16\cdot240B$, proving $B\le256$.
+\end{proof}
+
+With six fixed primes, take
+$(13,181,241,401,557,577)$. The moving tuple $(103,83,107,599)$
+gives message $(1,0,1,0)$. In Gray order the signed coefficients are
+\[
+ (-12,2,0,0,-24,2,4,20,\quad44,20,-32,40,-48,-212,44,0).
+\]
+Divide the first eight by two and the last eight by four, then
+reduce modulo two to get $0100010011000110$.
+
+For three moving primes use the eight by three array.
+Choose the eight fixed primes to be $(13,241,401,557,577,853,1249,1553)$. For each message set the
+spare entry to zero and read the columns in order.
+For each column take the least unused $q\in\PP_3$ with that
+column of adjacencies, starting afresh for each message.
+All 256 tuples use $q\le47287$. Transpose the array and repeat
+with fixed primes $(17,313,233)$. Now $q\le947$ suffices for
+all eight moving primes. The supplement checks every output
+of this last construction directly. The spare entry stays free in the density assertion.
+
+\subsection{Gray images and their costs}
+
+A large generator can still give small minors if very few entries
+in each column are odd. Conversely the number of odd entries will
+give an exact lower bound when the input digits are specified.
+Here we require each matrix entry to be affine in the independent
+binary digits of the message, with optional extra free bits, and
+the readings to agree on every input. An affine parametrization
+always gives a valid restriction on $M$. Its image is affine and
+all fibres have equal size, even if some input digits are redundant.
+
+For the family applications take odd $d\ge3$, $n=2^d$ and $k=d+1$.
+Let $H$ be any $k$ by $n$ matrix over $\Z/4\Z$ whose columns
+reduce to $(1,t)$, once each for $t\in\F^d$. Consider its row
+code and its orthogonal code $\ker H$. The standard Kerdock
+generator \cite[(49), Theorems 10, 14 and 15]{HKCSS} has this
+form, since the nonzero field elements run through the powers
+of a primitive element. For this generator the two Gray images are the Kerdock and
+Preparata-like codes. For $d\ge5$ the latter is distinct from
+the original Preparata code. We use only the indicated residues
+for the cost bounds, without attributing the classical distances
+to arbitrary lifts.
+
+\begin{theorem}[Costs of Gray readings]\label{thm:gray}
+For any quaternary generator with independent uniform message
+symbols, its binary Gray image is read uniformly. For a column
+with $w$ odd entries the least minor order for either bit on
+these digits is
+\[
+                       1+\lfloor w/2\rfloor .
+\]
+For the two codes defined by $H$, minimize the largest order over
+all free generator bases. For the row code the minimum is $k/2$.
+For the orthogonal code it is two at $d=3$ and three for $d\ge5$.
+In particular six factors suffice throughout the orthogonal family.
+
+Optimizing the total number of fixed and moving primes separately
+gives orders of growth $\Theta(d)$ for the row code and
+$\Theta(\sqrt n)$ for the orthogonal code. These total-count lower
+bounds allow arbitrary uniform labellings.
+\end{theorem}
+
+\begin{proof}
+Uniform symbols map uniformly to the quaternary code by the
+equal sizes of the kernel cosets. The Gray map is bijective. To compute
+the sum of pair products in \eqref{eq:carry}, start with one
+variable if $w$ is odd and none otherwise. Append the remaining
+variables in pairs $p,q$. If $P$ is the sum of those already
+present, the increment is
+\[
+               pq+(p+q)P=(p+q)(P+p)+p .
+\]
+With $h=\lfloor w/2\rfloor$ this writes either output as
+$L'+\sum_{i=1}^h U_i V_i$ with affine forms. It equals
+\[
+           \det\begin{pmatrix} I_h& U\\ V^{\mathsf T}& L'\end{pmatrix}.
+\]
+Use two choices of the last row, differing by $u$ in the last
+entry, for the two bits. Thus a symbol of order $s=h+1$ fits in
+an $(s+1)$ by $s$ rectangle. Disjoint rectangles can share the
+same column positions on separate rows. Theorem~\ref{thm:minors}
+now gives all readings with at most $\max s$ moving primes.
+
+For sharpness take $w>0$. On the $w$ active low digits the
+polar form of the quadratic part has matrix $I+J$ with $J$ all
+ones. It has rank $2h$, since its kernel consists of constants
+when $w$ is odd and is zero otherwise. The high-digit linear part
+is nonzero, so one independent coordinate $Z$ absorbs all linear
+terms, leaving $Z+Q$ with $Q$ quadratic on the other coordinates.
+On an affine subspace of zeros, projection away from $Z$ is
+injective. The projected directions are totally isotropic for
+the polar form by taking second differences. They have codimension
+at least $h$ in the projection space, by quotienting out the
+radical and using the dimension bound for an isotropic space
+in dimension $2h$. Thus the affine space has codimension at least
+$h+1$ in the original space. Now use the kernel argument of
+\cite[Lemma 3.9]{Kumar}. At any zero of an order-$s$
+determinant fix a nonzero right kernel vector $v$. The
+equations $M[I,J]v=0$ give an affine space of zeros of codimension
+at most $s$. This argument needs only equality of functions on the cube.
+For $w=0$ the output is linear and vanishes at zero, whereas the
+empty minor is one.
+
+\smallskip\noindent\emph{The row code.}
+A unit pivot minor exists since the residue columns span.
+In any free basis the residue columns form a hyperplane
+$\lambda(a)=1$ in $\F^k$. This contains a vector of weight at
+least $k-1$, by changing at most one bit of the all-ones vector.
+Conversely make a pivot submatrix the identity. Then $\lambda$
+is the sum of the coordinates, so all weights are odd and at
+most $k-1$. This proves the order assertion.
+
+For a small total pool use the path formula in the proof of
+Corollary~\ref{cor:nonlinear}. Between source $s$ and sink $t$
+place three groups of $k$ vertices $A_i,B_i,C_i$. The only edges
+and their labels are
+\[
+ s\xrightarrow{x_i} A_i,\quad A_i\xrightarrow{x_j} B_j\ (i<j),\quad
+ s\xrightarrow{y_i} B_i,\quad B_i\xrightarrow{1} t,\quad
+ s\xrightarrow{x_i} C_i,\quad C_i\xrightarrow{1} t .
+\]
+For the bit $v+\epsilon u$, retain $A_i,B_i$ where $a_i=1$
+and $C_i$ where $b_i+\epsilon a_i=1$. The sum of path weights is
+exactly \eqref{eq:carry} with $\epsilon u$ added. All readings
+are minors of the same $(3k+1)$-square matrix obtained by deleting
+the sink row and source column from identity plus adjacency.
+Omit both the row and column of every discarded vertex.
+Conversely the $2n$ bits are distinct as functions on the code.
+Different columns have different high-digit linear parts and
+the two bits in one column differ by a nonzero form. A pool of
+$P$ primes gives at most $2^P$ choices of a minor.
+
+\smallskip\noindent\emph{The orthogonal code.}
+Solving on the same pivot columns gives a free module of rank
+$n-k$ reducing onto the binary space
+\[
+ \mathcal H_d=\{z:\ \sum_t z_t=0,\ \sum_t z_t t=0\}.
+\]
+Any binary basis lifts to a free basis, since its matrix in the
+free coordinates is invertible modulo two and hence modulo four.
+Every nonzero binary row has weight at least four. Thus the
+column weights sum to at least $4(n-k)$, exceeding $3n$ for
+$d\ge5$. At $d=3$ the residue space equals the row space of
+the binary check matrix by orthogonality and dimension, so the
+row-code argument applies.
+
+We construct a basis of $\mathcal H_d$ of weight-four rows with
+each point used at most four times. Give every point four copies
+and spend one per occurrence. Maintain the unused copies in two
+lists of $d+1$ pairs each, with the differences in each list
+spanning $\F^d$. At $d=1$ the basis is empty and each list has
+two copies of the pair $(0,1)$.
+
+Duplicate the construction in both halves of $\F^{d+1}$. In
+the first list choose $d$ pairs with independent differences,
+the same in each half. For each chosen pair take its two endpoints in each
+half to form a four-point row. These rows satisfy
+both checks. The sum of the point labels in the first half
+vanishes on the old rows and gives the $d$ independent differences
+on the new rows. Hence the rows are independent, and their count
+$2(2^d-d-1)+d$ is the dimension required. One unused pair
+$(p,q)$ from the first list remains in each half. Re-pair its
+four copies vertically, joining the two copies of $p$ and the
+two of $q$. Append one vertical pair to each copy of the second
+list. The differences in each new list now span all $d+1$ directions.
+This proves the induction and the order bound.
+
+Finally, place one four by three rectangle per symbol in a
+$\lceil\sqrt n\rceil$ by $\lceil\sqrt n\rceil$ array of rectangles.
+This gives the total bound while retaining the small minors.
+Conversely an $m$ by $r$ matrix must have $mr\ge2(n-k)$ to
+produce all $4^{n-k}$ words, so $m+r\ge2\sqrt{2(n-k)}$.
+\end{proof}
+
+The order lower bounds for the two families concern the stated
+message digits. Minimizing over all bijections onto the words
+is a different question. None of these changes of representation
+alters the distances within a given code.
 
 \section{Codes in the next bit}\label{sec:next}
 
@@ -2248,6 +2540,15 @@ For Section~7.5, \texttt{nonlinear.py} builds affine matrices and
 checks their determinants against truth tables, including all
 four-bit functions at $(a,b,t)=(1,1,2)$.
 
+For Sections~7.6--7.7, \texttt{gray.py} compares the octacode
+with both arrays and checks the pair adjacencies for all 256 words
+in each. It counts the sixteen coefficients of the
+displayed word directly. For the three by eight transpose it
+checks all $256\cdot16$ readings by direct lattice counts at
+repeated indices, using 126 pair checks and 124 five-factor
+indices. It also checks the two determinant constructions for
+small generators and the binary bases through dimension ten.
+
 For Section~\ref{sec:small} the script tests all 1023 hyperplanes
 and verifies the weight identities as linear relations over
 $\Q$. It applies the listed distance bounds to the seventeen rows.
@@ -2572,17 +2873,28 @@ M. E. Hochstenbach and B. Plestenjak, Uniform determinantal representations,
 \bibitem{Cam} P. J. Cameron, The random graph, \href{https://arxiv.org/abs/1301.7544}{arXiv:1301.7544}.
 \bibitem{CK} V. Chubenko and S. Kurz, Divisible minimal codes,
 \href{https://arxiv.org/abs/2312.00885v3}{arXiv:2312.00885v3}.
+\bibitem{CZ} H. Cohn and Y. Zhao,
+\href{https://arxiv.org/abs/1212.1913}{Energy-minimizing error-correcting codes},
+arXiv:1212.1913.
 \bibitem{Grassl} M. Grassl,
 \href{https://www.codetables.de/}{Bounds on the minimum distance of linear codes},
 binary tables, entries $(35,17)$, $(46,16)$, $(48,17)$ and $(52,18)$.
 \bibitem{Greenberg} R. Greenberg, Iwasawa theory for elliptic curves,
 \href{https://arxiv.org/abs/math/9809206}{arXiv:math/9809206}.
+\bibitem{HKCSS} A. R. Hammons, Jr., P. V. Kumar, A. R. Calderbank,
+N. J. A. Sloane and P. Sol\'e,
+\href{https://arxiv.org/abs/math/0207208v1}{The $\Z_4$-linearity of Kerdock,
+Preparata, Goethals and related codes}, IEEE Trans. Inform. Theory
+\textbf{40} (1994), 301--319.
 \bibitem{Kato} K. Kato, \href{https://www.numdam.org/item/AST_2004__295__117_0/}{$p$-adic Hodge theory and values of zeta
 functions of modular forms}, \emph{Ast\'erisque} \textbf{295}
 (2004), 117--290.
 \bibitem{KMR} Z. Klagsbrun, B. Mazur and K. Rubin,
 Disparity in Selmer ranks of quadratic twists of elliptic curves,
 \href{https://arxiv.org/abs/1111.2321v4}{arXiv:1111.2321v4}.
+\bibitem{Kumar} M. Kumar,
+\href{https://eccc.weizmann.ac.il/report/2017/028/revision/1/download/}{A quadratic lower bound for homogeneous algebraic branching programs},
+ECCC TR17-028, revision 1.
 \bibitem{Lenstra} H. Lenstra, \emph{\href{https://websites.math.leidenuniv.nl/algebra/Lenstra-Chebotarev.pdf}{The Chebotarev Density Theorem}},
 lecture notes, Theorem 3.1.
 \bibitem{MR} B. Mazur and K. Rubin,

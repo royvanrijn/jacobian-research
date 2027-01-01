@@ -52,6 +52,26 @@ The [truth-table constructor](nonlinear.py) implements the small
 determinants. These bounds leave the sizes of the primes and the
 cost of finding admissible tuples uncontrolled.
 
+[Proposition 7.7](paper.pdf#page=19) realizes all 256 words of the
+Nordstrom–Robinson code with eight fixed and three moving primes or
+six fixed and four moving primes. The restriction has density $2^{-15}$.
+The maximum of five prime factors per index is sharp. At length 16
+and distance six the size is optimal among all binary codes, twice
+the upper bound for linear ones. The [prime replay](gray.py) also
+transposes the first array and checks all 4,096 output bits directly
+with fixed primes 17, 313, 233 and eight moving primes at most 947.
+It can [export the tuples and coefficients](REPRODUCE.md#prime-witnesses).
+
+[Theorem 7.8](paper.pdf#page=20) gives the least minor order
+$1+\lfloor w/2\rfloor$ for either Gray bit when a generator column
+has $w$ odd entries and the message digits are given. At quaternary
+length $n=2^d$ with odd $d\ge5$, the best maximum orders over free
+generator bases are $(d+1)/2$ for Kerdock and three for the
+Preparata-like dual. The latter uses a basis of the extended Hamming
+code with at most four incidences at each point. The separate optimal
+total prime counts have orders $d$ and $\sqrt n$, respectively.
+See the [family conventions](LITERATURE.md#gray-images-and-prime-costs).
+
 Section 8 asks what can be read when the first bit vanishes at every
 prime. Theorem 8.1 reads every binary linear code from the next bit of each coefficient
 with no reference correction. Every output is a codeword. The law is
@@ -71,8 +91,46 @@ example](../prescribing-sha/REPRODUCE.md) are in that paper.
 
 ## Verification and review
 
-The current PDF has 33 pages. The [metadata](metadata.json) pins the
+The current PDF has 37 pages. The [metadata](metadata.json) pins the
 edition and supplement.
+
+### Gray readings, 1 January 2027
+
+* **Proof and sources.** Checked the [quaternary conventions and prior
+  arguments](LITERATURE.md#gray-images-and-prime-costs), the ordering
+  of all eight parity minors, and the spare cell in both arrays.
+  Rechecked the distance polynomial, the kernel-vector and isotropic
+  dimension bounds, the pivot lift, the two lists of spare pairs and
+  the induced path minors. The family order lower bounds refer to the
+  given generator digits. The counting lower bounds on total primes
+  also cover other uniform labellings.
+* **PDF-only reading.** An isolated Codex reader received just the
+  37-page PDF with SHA-256
+  `a87840e9666764e3f7351d330e399a9e9bbff9931ed1e7b55f9fe4c4c5442b4d`
+  and the five reader questions. It identified the separate linear
+  optima, the joint and nonlinear costs, the Gray constructions and
+  the next-bit law. It traced the reductions through matching parity,
+  uniform edges, blocking sets, determinants and pairings. It located
+  the main difficulty in Theorem 6.1 and Appendix A, especially the
+  degree comparison and local indices, with another in Lemmas 8.2–8.3.
+  It distinguished affine conditioning, the qualification on Gray
+  digits, the unresolved joint cost at nine, and the absence of prime
+  height or effective density bounds. It found no specific contradiction.
+  The PDF alone did not allow it to replay the computations, audit
+  Kato's component and the pairing inputs or assess priority.
+* **Final edition.** Added the Kumar and Cohn–Zhao attributions and
+  clarified the induction. Inspected all rendered pages, in particular
+  pp. 19–22 and the 30 references. The extracted archive rebuilt the
+  PDF byte for byte with no box, citation or reference warnings.
+  The extracted binary pool, next-bit and nonlinear checks passed.
+  The [Gray replay](REPRODUCE.md#gray-readings) reproduced the
+  witness table byte for byte. It tested both spare values, all
+  32,640 pairwise distances, all 69,905 generator column and message
+  pairs through four symbols, the plane bases through dimension ten
+  and a length-64 Kerdock code and its quaternary dual. It checked
+  the small prime pairs in three arrays and all 4,096 output readings
+  directly for the three by eight transpose. These finite checks
+  leave the general density and family results to the proofs.
 
 ### Nonlinear readings, 1 January 2027
 
@@ -235,5 +293,7 @@ Priorities for specialist review are the integral comparison in
 Appendix A and the transfer from optimal embeddings to the normalized
 theta coefficient. Further numerical joint minima from dimension eleven
 and the constant-count choice between 27 and 28 primes at nine remain open here.
-For the nonlinear model, exact optima and bounds with a prescribed
-minimum selection density remain to be determined.
+Open questions include the least total number of primes for the
+Nordstrom–Robinson code, the minimum orders with arbitrary labellings
+of the longer Gray images, and bounds with a prescribed minimum
+selection density.

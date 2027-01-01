@@ -134174,6 +134174,10 @@ Affine restrictions on the cross adjacencies realize every fixed Boolean map wit
 
 For uniform sets of N=2^k words of unrestricted finite length, the separate worst-case costs in this affine minor model have orders N for total primes and √(N/k) for factors per reading. At the second scale the required logarithm of the prime count has order √(Nk). Prime heights, selection densities and running times are separate questions.
 
+The Nordstrom–Robinson code has 256 words, the maximum at length 16 and distance six. It exceeds the linear bound. An affine restriction of an 8 by 3 or 6 by 4 matrix reads the uniform code with at most five prime factors per index, optimal in the minor model.
+
+For Gray images over ℤ/4ℤ the number of odd generator entries in a column determines its least minor order in the given digits. For odd d≥5 and n=2^d the optimal maximum orders over free bases are (d+1)/2 for Kerdock and 3 for the Preparata-like dual. Separately, the total numbers of primes have optimal orders d and √n.
+
 Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.
 
 Direct four-vertex Pfaffian checks on one fixed subset per bit obey a dimension-distance obstruction to expansion. Two-term equalities between different readings of the same bit permit expanding check graphs. The degree-four lift after merging gives rate at least 1/4, relative distance above 1/128 and linear-time correction of a fixed fraction with high probability. No efficiency estimate for finding a prescribed message prime.
@@ -135785,6 +135789,34 @@ The rank-four weights give a strict comparison at every positively charged verte
 **Current blockers:** none in declared routes.
 
 **Verification limits:** All truth tables occur as columns of the lower-bound example. An affine restriction in the counting argument allows redundant inputs. The constructions optimize separate costs. The supplementary binary construction checks every four-bit truth table, selected tables in higher dimensions and an incorrect idempotence rule. It does not replay the arithmetic. No optimum for prime heights, selection density or running time is claimed.
+
+### COMB-UBC-OCTACODE
+
+[The Nordstrom–Robinson code with five prime factors per index](../unpublished/universal-binary-codes/main.tex)
+
+**Exact scope:** The binary Gray image of the octacode has length 16, minimum distance six and 256 words. This size is optimal among all binary codes with these parameters and exceeds the linear upper bound of 128. An affine restriction of an 8 by 3 or 6 by 4 matrix of cross adjacencies has relative density 2^(-15) and realizes the uniform law with one normalized coefficient bit per coordinate. The least possible maximum minor order is two, giving a sharp limit of five factors per index in this model.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The finite checks compare all 256 words with the quaternary construction. The arithmetic replay checks all 4096 readings by direct lattice counts for the three by eight transpose, plus all pair adjacencies and one complete word directly for each original array. The conditional density follows from the simultaneous minors theorem. No minimum total number of primes is claimed.
+
+### COMB-UBC-GRAY
+
+[Optimal minor orders and prime counts for Gray images](../unpublished/universal-binary-codes/main.tex)
+
+**Exact scope:** For a linear code over ℤ/4ℤ in fixed generator digits, each Gray bit of a column with w odd entries has least affine determinant order 1+⌊w/2⌋. At quaternary length n=2^d, minimizing the maximum order over free bases gives (d+1)/2 for the Kerdock family for odd d≥3 and three for the Preparata-like dual for odd d≥5. Optimizing the total number of fixed and moving primes separately for the uniform laws gives orders d and √n, respectively, in the affine minor model as odd d increases.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The lower bounds for minor order concern the specified generator digits. The total prime bounds use a separate optimization. The family names refer to quaternary generators and their duals with the indicated binary residues. The Preparata-like family is the Gray image of the quaternary dual. The checks include all message and column pairs through four symbols, the plane bases through dimension ten and the two binary codes of length 64.
 
 ### COMB-THETA-NONZERO-LAWS
 
