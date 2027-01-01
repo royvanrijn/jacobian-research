@@ -130322,6 +130322,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** SageMath 10.9 internally verified the projection, conic intersections and all 130 deeper point lists. A local search replay matched both JSONL certificates. No unrestricted maximum follows.
 
+### ARITH-X948-MARKED-MODEL
+
+[X948 with seventeen marked sections over Q(t)](arithmetic/x948-x1020/README.md)
+
+**Exact scope:** The stored elliptic fibration has the 17 displayed polynomial points and squarefree degree-24 discriminant. The degree matrix has determinant 948 and P₂ − P₁₇ gives a section of degrees (6,9) after the base-coordinate change.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** SageMath 10.9 internally checked the section equations, degree matrix and pole. The benchmark fibre ranks are external context.
+
+### ARITH-X1020-MARKED-SOURCE
+
+[Recovered X1020 source fibration and marked point](arithmetic/x948-x1020/README.md)
+
+**Exact scope:** The recovered short Weierstrass equation over Q(t) has a section of degrees (6,9), split nodal cubics at discriminant orders 10, 3, 3 and 4 and a squarefree residual quartic. Corrected counts agree with the archive at 41, 41², 59 and 59².
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** SageMath 10.9 internally reconstructed and verified the coefficient arrays. The separate degree-20 fibration and historical Picard assertion are outside this result.
+
+### ARITH-X948-X1020-GENUS-TWO-SECTIONS
+
+[Genus two sections from X948 and X1020](arithmetic/x948-x1020/SEARCH.md)
+
+**Exact scope:** On the X948 double plane 503 certified split conics give 17 triple crossings away from the marked singularity. One of their 136 secants gives a smooth genus two curve with at least 50 rational points. Both X1020 presentations yield examples with at least eight points. These are finite lower bounds.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** SageMath 10.9 internally checked 504 conic identities and all 406 deeper point lists. A local replay reproduced the 63,571-test summary and both certificate files. No completeness or isomorphism-class count is asserted.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

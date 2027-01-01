@@ -4099,6 +4099,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Independent odd degrees in even genus | Internal result | proved | [Source](SMOOTH_ELLIPTIC_HURWITZ.md) |
 | X1092 has a full rational rank-17 basis and specializes to curve 302 | Internal result | proved | [Source](x1092/README.md) |
 | Genus two sections from the X1092 quartic | Internal result | proved | [Source](x1092/README.md) |
+| X948 with seventeen marked sections over Q(t) | Internal result | proved | [Source](x948-x1020/README.md) |
+| Recovered X1020 source fibration and marked point | Internal result | proved | [Source](x948-x1020/README.md) |
+| Genus two sections from X948 and X1020 | Internal result | proved | [Source](x948-x1020/SEARCH.md) |
 
 **Computed obligations:** 486 unresolved; 110 resolved within their exact scope.
 

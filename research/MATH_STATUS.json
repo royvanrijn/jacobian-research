@@ -198111,6 +198111,267 @@
               "locator": "Shared search input for replay.sh"
             }
           ]
+        },
+        {
+          "id": "ARITH-X948-MARKED-MODEL",
+          "title": "X948 with seventeen marked sections over Q(t)",
+          "state": "proved",
+          "scope": "The stored elliptic fibration has the 17 displayed polynomial points and squarefree degree-24 discriminant. The degree matrix has determinant 948 and P₂ − P₁₇ gives a section of degrees (6,9) after the base-coordinate change.",
+          "canonical_source": "arithmetic/x948-x1020/README.md",
+          "checker": "arithmetic/x948-x1020/models.py",
+          "artifact_hash": "sha256:31569a47be6aa86142684206233edc7e5805cf2a9aff8f17019562070490e7c7",
+          "evidence": [
+            "arithmetic/x948-x1020/models.py",
+            "arithmetic/x948-x1020/x948.json",
+            "arithmetic/x948-x1020/x948-sections.json"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "SageMath 10.9 internally checked the section equations, degree matrix and pole. The benchmark fibre ranks are external context.",
+          "sources": [
+            {
+              "path": "arithmetic/x948-x1020/README.md",
+              "sha256": "71ec0bb7ff9ab71523308fcd14d918906c261e20b753b22ff99d83851081ce3d",
+              "locator": "X948 and specialization"
+            },
+            {
+              "path": "arithmetic/x948-x1020/models.py",
+              "sha256": "31569a47be6aa86142684206233edc7e5805cf2a9aff8f17019562070490e7c7",
+              "locator": "polynomials, load_surface, check_x948, recover and check_x1020"
+            },
+            {
+              "path": "arithmetic/x948-x1020/x948.json",
+              "sha256": "6f4d8d9d85a5b6880a1f6c1381c7ed8988972e8c6ba551109d745dc0013c9869",
+              "locator": "Archived short Weierstrass equation"
+            },
+            {
+              "path": "arithmetic/x948-x1020/x948-sections.json",
+              "sha256": "b3dcf536b9e18d82291b2a5453a32e0419f5b17688c1d04bac3bd9fb02df09ea",
+              "locator": "Archived polynomial points and chords"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-X1020-MARKED-SOURCE",
+          "title": "Recovered X1020 source fibration and marked point",
+          "state": "proved",
+          "scope": "The recovered short Weierstrass equation over Q(t) has a section of degrees (6,9), split nodal cubics at discriminant orders 10, 3, 3 and 4 and a squarefree residual quartic. Corrected counts agree with the archive at 41, 41², 59 and 59².",
+          "canonical_source": "arithmetic/x948-x1020/README.md",
+          "checker": "arithmetic/x948-x1020/models.py",
+          "artifact_hash": "sha256:31569a47be6aa86142684206233edc7e5805cf2a9aff8f17019562070490e7c7",
+          "evidence": [
+            "arithmetic/x948-x1020/models.py",
+            "arithmetic/x948-x1020/x1020.json",
+            "arithmetic/x1092/rank.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "SageMath 10.9 internally reconstructed and verified the coefficient arrays. The separate degree-20 fibration and historical Picard assertion are outside this result.",
+          "sources": [
+            {
+              "path": "arithmetic/x948-x1020/README.md",
+              "sha256": "71ec0bb7ff9ab71523308fcd14d918906c261e20b753b22ff99d83851081ce3d",
+              "locator": "X1020 source reconstruction"
+            },
+            {
+              "path": "arithmetic/x948-x1020/models.py",
+              "sha256": "31569a47be6aa86142684206233edc7e5805cf2a9aff8f17019562070490e7c7",
+              "locator": "polynomials, load_surface, check_x948, recover and check_x1020"
+            },
+            {
+              "path": "arithmetic/x948-x1020/x1020.json",
+              "sha256": "03b5801e823aa29ee15ab79f66fbf23091de9fb60d066f54f5a0f7901d11dada",
+              "locator": "Reconstructed rational parameters, equation and section"
+            },
+            {
+              "path": "arithmetic/x1092/rank.py",
+              "sha256": "ec69e51a931c0f8687c42ef2f2f76bc024855eb9750c4e4c4b7c2226d7c7cc98",
+              "locator": "count, projective Weierstrass fibres"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-X948-X1020-GENUS-TWO-SECTIONS",
+          "title": "Genus two sections from X948 and X1020",
+          "state": "proved",
+          "scope": "On the X948 double plane 503 certified split conics give 17 triple crossings away from the marked singularity. One of their 136 secants gives a smooth genus two curve with at least 50 rational points. Both X1020 presentations yield examples with at least eight points. These are finite lower bounds.",
+          "canonical_source": "arithmetic/x948-x1020/SEARCH.md",
+          "checker": "arithmetic/x948-x1020/check.py",
+          "artifact_hash": "sha256:7e7ebe0bc8a1fbc03948dc1d011fafe09afe82ff265279d931137233be391f5e",
+          "evidence": [
+            "arithmetic/x948-x1020/models.py",
+            "arithmetic/x948-x1020/x948.json",
+            "arithmetic/x948-x1020/x948-sections.json",
+            "arithmetic/x948-x1020/x1020.json",
+            "arithmetic/x1092/rank.py",
+            "arithmetic/x948-x1020/check.py",
+            "arithmetic/x948-x1020/planes.json",
+            "arithmetic/x948-x1020/conics.jsonl",
+            "arithmetic/x948-x1020/sections.jsonl",
+            "arithmetic/x948-x1020/summary.json",
+            "arithmetic/x948-x1020/cross.py",
+            "arithmetic/x948-x1020/dual.py",
+            "arithmetic/x948-x1020/panel.py",
+            "arithmetic/x948-x1020/wide.py",
+            "arithmetic/x948-x1020/pack.py",
+            "arithmetic/x948-x1020/replay.sh",
+            "arithmetic/x1092/check_plane.py",
+            "arithmetic/x1092/pair.py",
+            "arithmetic/x1092/search.py",
+            "arithmetic/genus-two-conic-search/upstream.blobs",
+            "arithmetic/genus-two-conic-search/sieve.c",
+            "arithmetic/genus-two-conic-search/verify.py",
+            "arithmetic/genus-two-conic-search/patch_lift.py",
+            "arithmetic/genus-two-conic-search/prepare.py",
+            "arithmetic/genus-two-conic-search/node_invariants.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "SageMath 10.9 internally checked 504 conic identities and all 406 deeper point lists. A local replay reproduced the 63,571-test summary and both certificate files. No completeness or isomorphism-class count is asserted.",
+          "sources": [
+            {
+              "path": "arithmetic/x948-x1020/SEARCH.md",
+              "sha256": "5626c20490a3f908314b8f8673ce3bef1698107371c69c36e78ac40dd9fb9fa2",
+              "locator": "From a marked section to a plane and Exact lower bounds"
+            },
+            {
+              "path": "arithmetic/x948-x1020/models.py",
+              "sha256": "31569a47be6aa86142684206233edc7e5805cf2a9aff8f17019562070490e7c7",
+              "locator": "polynomials, load_surface, check_x948, recover and check_x1020"
+            },
+            {
+              "path": "arithmetic/x948-x1020/x948.json",
+              "sha256": "6f4d8d9d85a5b6880a1f6c1381c7ed8988972e8c6ba551109d745dc0013c9869",
+              "locator": "Archived short Weierstrass equation"
+            },
+            {
+              "path": "arithmetic/x948-x1020/x948-sections.json",
+              "sha256": "b3dcf536b9e18d82291b2a5453a32e0419f5b17688c1d04bac3bd9fb02df09ea",
+              "locator": "Archived polynomial points and chords"
+            },
+            {
+              "path": "arithmetic/x948-x1020/x1020.json",
+              "sha256": "03b5801e823aa29ee15ab79f66fbf23091de9fb60d066f54f5a0f7901d11dada",
+              "locator": "Reconstructed rational parameters, equation and section"
+            },
+            {
+              "path": "arithmetic/x1092/rank.py",
+              "sha256": "ec69e51a931c0f8687c42ef2f2f76bc024855eb9750c4e4c4b7c2226d7c7cc98",
+              "locator": "count, projective Weierstrass fibres"
+            },
+            {
+              "path": "arithmetic/x948-x1020/check.py",
+              "sha256": "7e7ebe0bc8a1fbc03948dc1d011fafe09afe82ff265279d931137233be391f5e",
+              "locator": "check_planes, check_curves and check_sections"
+            },
+            {
+              "path": "arithmetic/x948-x1020/planes.json",
+              "sha256": "56dfa8d0c32d6d82c3d82b3484df7daf2efad50002542d425163791b16ea9827",
+              "locator": "Projection matrices, branch forms, singularities and split lines"
+            },
+            {
+              "path": "arithmetic/x948-x1020/conics.jsonl",
+              "sha256": "c68c1d2ddc4fc1b395dcdcf7e2471a3a65ae6bcd6c0d6acbc763d621ca6ee85c",
+              "locator": "504 identities S = g² + qh"
+            },
+            {
+              "path": "arithmetic/x948-x1020/sections.jsonl",
+              "sha256": "91d02126080bea3b63742803d20fceb240b027d777c91f142f32d6628f6fb49f",
+              "locator": "406 smooth section and rational point certificates"
+            },
+            {
+              "path": "arithmetic/x948-x1020/summary.json",
+              "sha256": "e335329528298a413e608cc9ff023798cec391e59fa4f1df6babda793884614e",
+              "locator": "First-pass distributions and output digests"
+            },
+            {
+              "path": "arithmetic/x948-x1020/cross.py",
+              "sha256": "ba74b1d74b3821678c0c4debc120802f6c583a4d14fdf75d86b780c8a31e78f3",
+              "locator": "Change of coordinates for conic intersections"
+            },
+            {
+              "path": "arithmetic/x948-x1020/dual.py",
+              "sha256": "f450f092ac40b3a6a4f2171d11f03f2e8506b1447902c29b0d4ad5333ae09311",
+              "locator": "Selection of mixed joins by dual forms"
+            },
+            {
+              "path": "arithmetic/x948-x1020/panel.py",
+              "sha256": "de9004455bbe58adc2404dbfc0742a55be8dc07be1c9ecca3355c7def54d9296",
+              "locator": "Parametrization, secants and seeded line searches"
+            },
+            {
+              "path": "arithmetic/x948-x1020/wide.py",
+              "sha256": "fd81832a2e1fd951f6f2ac4b347d7373ab27f37e5db92714a2251bd783200410",
+              "locator": "GMP plane sieve adaptation"
+            },
+            {
+              "path": "arithmetic/x948-x1020/pack.py",
+              "sha256": "1807c224b0120c761b13c804bb71205be3b00b2b861d28cf9f0d34809430fa8c",
+              "locator": "Panel selection and certificates"
+            },
+            {
+              "path": "arithmetic/x948-x1020/replay.sh",
+              "sha256": "1484260a0331db54cd9667b4e60ce1c0030c0c3b95d1daa4e22b524599f9cdfe",
+              "locator": "Search regeneration and byte comparisons"
+            },
+            {
+              "path": "arithmetic/x1092/check_plane.py",
+              "sha256": "512a5dc24c672fba856ac094ac48530ff0f214b32e5e5656f1f85de26726693d",
+              "locator": "Shared input to the section verifier or search replay"
+            },
+            {
+              "path": "arithmetic/x1092/pair.py",
+              "sha256": "326cd336ee2b4f4a952674ad3e0ff19ddb6f5066cf982e774ab74893183405e0",
+              "locator": "Shared input to the section verifier or search replay"
+            },
+            {
+              "path": "arithmetic/x1092/search.py",
+              "sha256": "e23c70e2c3fde63972691aaaacfc79a0124981eef0f464189403052345fc0305",
+              "locator": "Shared input to the section verifier or search replay"
+            },
+            {
+              "path": "arithmetic/genus-two-conic-search/upstream.blobs",
+              "sha256": "712c7c032bde57cb23436190c39a42580b5020f3e0245d09e88ae53ec2b26355",
+              "locator": "Shared input to the section verifier or search replay"
+            },
+            {
+              "path": "arithmetic/genus-two-conic-search/sieve.c",
+              "sha256": "d2d4bbc6fd49db9fc1f8bc0868c38e1a32fea03eb67773c8d1c22cdfa43a8898",
+              "locator": "Shared input to the section verifier or search replay"
+            },
+            {
+              "path": "arithmetic/genus-two-conic-search/verify.py",
+              "sha256": "bf8d6150bdc29a01191c33beefdc7fce8cf629feb506f21e55df644a59c4861a",
+              "locator": "Shared input to the section verifier or search replay"
+            },
+            {
+              "path": "arithmetic/genus-two-conic-search/patch_lift.py",
+              "sha256": "a38cdd1a22e2e37fb3a153267e4f086097cafccd937ac91505848d6843d19556",
+              "locator": "Shared input to the section verifier or search replay"
+            },
+            {
+              "path": "arithmetic/genus-two-conic-search/prepare.py",
+              "sha256": "b03d8c709521ae676db4f40efb1aded8a76bf89abd9cbc9de5cbc56ff1fd2d39",
+              "locator": "Shared input to the section verifier or search replay"
+            },
+            {
+              "path": "arithmetic/genus-two-conic-search/node_invariants.py",
+              "sha256": "78e2eaf772f042e629723095107ccff3c21d322fdac1c356263069a261d93dca",
+              "locator": "Shared input to the section verifier or search replay"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -599102,6 +599363,190 @@
             "locator": "Generic and specialized ranks, Artin–Tate formula and two-prime test"
           }
         ]
+      },
+      {
+        "id": "SRC-ARITH-X948-SECTION-DATA",
+        "title": "Polynomial sections and degree matrix for X948",
+        "scope": "The archived coefficients satisfy the 17 point identities with squarefree degree-24 discriminant. The matrix of degrees defined in the source is positive definite with determinant 948. The x-coordinate of P₂ − P₁₇ has denominator proportional to (t − 55/13)².",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "finite_exact_computation",
+        "sources": [
+          {
+            "path": "arithmetic/x948-x1020/README.md",
+            "sha256": "71ec0bb7ff9ab71523308fcd14d918906c261e20b753b22ff99d83851081ce3d",
+            "locator": "X948 and specialization"
+          },
+          {
+            "path": "arithmetic/x948-x1020/models.py",
+            "sha256": "31569a47be6aa86142684206233edc7e5805cf2a9aff8f17019562070490e7c7",
+            "locator": "polynomials, load_surface, check_x948, recover and check_x1020"
+          },
+          {
+            "path": "arithmetic/x948-x1020/x948.json",
+            "sha256": "6f4d8d9d85a5b6880a1f6c1381c7ed8988972e8c6ba551109d745dc0013c9869",
+            "locator": "Archived short Weierstrass equation"
+          },
+          {
+            "path": "arithmetic/x948-x1020/x948-sections.json",
+            "sha256": "b3dcf536b9e18d82291b2a5453a32e0419f5b17688c1d04bac3bd9fb02df09ea",
+            "locator": "Archived polynomial points and chords"
+          }
+        ]
+      },
+      {
+        "id": "SRC-ARITH-X1020-SOURCE-DATA",
+        "title": "Rational chart, split tangents and count checks for X1020",
+        "scope": "The stored coefficients solve the seven chart equations over Q and recover from the given seed at 41. The discriminant orders, tangents and four corrected fibre totals pass the stated exact tests.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "finite_exact_computation",
+        "sources": [
+          {
+            "path": "arithmetic/x948-x1020/README.md",
+            "sha256": "71ec0bb7ff9ab71523308fcd14d918906c261e20b753b22ff99d83851081ce3d",
+            "locator": "X1020 source reconstruction"
+          },
+          {
+            "path": "arithmetic/x948-x1020/models.py",
+            "sha256": "31569a47be6aa86142684206233edc7e5805cf2a9aff8f17019562070490e7c7",
+            "locator": "polynomials, load_surface, check_x948, recover and check_x1020"
+          },
+          {
+            "path": "arithmetic/x948-x1020/x1020.json",
+            "sha256": "03b5801e823aa29ee15ab79f66fbf23091de9fb60d066f54f5a0f7901d11dada",
+            "locator": "Reconstructed rational parameters, equation and section"
+          },
+          {
+            "path": "arithmetic/x1092/rank.py",
+            "sha256": "ec69e51a931c0f8687c42ef2f2f76bc024855eb9750c4e4c4b7c2226d7c7cc98",
+            "locator": "count, projective Weierstrass fibres"
+          }
+        ]
+      },
+      {
+        "id": "SRC-ARITH-X948-X1020-PLANE-DATA",
+        "title": "Three plane projections and genus two certificates",
+        "scope": "The three stored forms satisfy the square scaling checks for the stated substitutions. The 18 line restrictions, 504 conic identities, X948 rational intersections and 406 section certificates satisfy the retained checks.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "finite_exact_computation",
+        "sources": [
+          {
+            "path": "arithmetic/x948-x1020/SEARCH.md",
+            "sha256": "5626c20490a3f908314b8f8673ce3bef1698107371c69c36e78ac40dd9fb9fa2",
+            "locator": "From a marked section to a plane and Exact lower bounds"
+          },
+          {
+            "path": "arithmetic/x948-x1020/check.py",
+            "sha256": "7e7ebe0bc8a1fbc03948dc1d011fafe09afe82ff265279d931137233be391f5e",
+            "locator": "check_planes, check_curves and check_sections"
+          },
+          {
+            "path": "arithmetic/x948-x1020/planes.json",
+            "sha256": "56dfa8d0c32d6d82c3d82b3484df7daf2efad50002542d425163791b16ea9827",
+            "locator": "Projection matrices, branch forms, singularities and split lines"
+          },
+          {
+            "path": "arithmetic/x948-x1020/conics.jsonl",
+            "sha256": "c68c1d2ddc4fc1b395dcdcf7e2471a3a65ae6bcd6c0d6acbc763d621ca6ee85c",
+            "locator": "504 identities S = g² + qh"
+          },
+          {
+            "path": "arithmetic/x948-x1020/sections.jsonl",
+            "sha256": "91d02126080bea3b63742803d20fceb240b027d777c91f142f32d6628f6fb49f",
+            "locator": "406 smooth section and rational point certificates"
+          },
+          {
+            "path": "arithmetic/x948-x1020/summary.json",
+            "sha256": "e335329528298a413e608cc9ff023798cec391e59fa4f1df6babda793884614e",
+            "locator": "First-pass distributions and output digests"
+          },
+          {
+            "path": "arithmetic/x948-x1020/cross.py",
+            "sha256": "ba74b1d74b3821678c0c4debc120802f6c583a4d14fdf75d86b780c8a31e78f3",
+            "locator": "Change of coordinates for conic intersections"
+          },
+          {
+            "path": "arithmetic/x948-x1020/dual.py",
+            "sha256": "f450f092ac40b3a6a4f2171d11f03f2e8506b1447902c29b0d4ad5333ae09311",
+            "locator": "Selection of mixed joins by dual forms"
+          },
+          {
+            "path": "arithmetic/x948-x1020/panel.py",
+            "sha256": "de9004455bbe58adc2404dbfc0742a55be8dc07be1c9ecca3355c7def54d9296",
+            "locator": "Parametrization, secants and seeded line searches"
+          },
+          {
+            "path": "arithmetic/x948-x1020/wide.py",
+            "sha256": "fd81832a2e1fd951f6f2ac4b347d7373ab27f37e5db92714a2251bd783200410",
+            "locator": "GMP plane sieve adaptation"
+          },
+          {
+            "path": "arithmetic/x948-x1020/pack.py",
+            "sha256": "1807c224b0120c761b13c804bb71205be3b00b2b861d28cf9f0d34809430fa8c",
+            "locator": "Panel selection and certificates"
+          },
+          {
+            "path": "arithmetic/x948-x1020/replay.sh",
+            "sha256": "1484260a0331db54cd9667b4e60ce1c0030c0c3b95d1daa4e22b524599f9cdfe",
+            "locator": "Search regeneration and byte comparisons"
+          },
+          {
+            "path": "arithmetic/x1092/check_plane.py",
+            "sha256": "512a5dc24c672fba856ac094ac48530ff0f214b32e5e5656f1f85de26726693d",
+            "locator": "Shared input to the section verifier or search replay"
+          },
+          {
+            "path": "arithmetic/x1092/pair.py",
+            "sha256": "326cd336ee2b4f4a952674ad3e0ff19ddb6f5066cf982e774ab74893183405e0",
+            "locator": "Shared input to the section verifier or search replay"
+          },
+          {
+            "path": "arithmetic/x1092/search.py",
+            "sha256": "e23c70e2c3fde63972691aaaacfc79a0124981eef0f464189403052345fc0305",
+            "locator": "Shared input to the section verifier or search replay"
+          },
+          {
+            "path": "arithmetic/genus-two-conic-search/upstream.blobs",
+            "sha256": "712c7c032bde57cb23436190c39a42580b5020f3e0245d09e88ae53ec2b26355",
+            "locator": "Shared input to the section verifier or search replay"
+          },
+          {
+            "path": "arithmetic/genus-two-conic-search/sieve.c",
+            "sha256": "d2d4bbc6fd49db9fc1f8bc0868c38e1a32fea03eb67773c8d1c22cdfa43a8898",
+            "locator": "Shared input to the section verifier or search replay"
+          },
+          {
+            "path": "arithmetic/genus-two-conic-search/verify.py",
+            "sha256": "bf8d6150bdc29a01191c33beefdc7fce8cf629feb506f21e55df644a59c4861a",
+            "locator": "Shared input to the section verifier or search replay"
+          },
+          {
+            "path": "arithmetic/genus-two-conic-search/patch_lift.py",
+            "sha256": "a38cdd1a22e2e37fb3a153267e4f086097cafccd937ac91505848d6843d19556",
+            "locator": "Shared input to the section verifier or search replay"
+          },
+          {
+            "path": "arithmetic/genus-two-conic-search/prepare.py",
+            "sha256": "b03d8c709521ae676db4f40efb1aded8a76bf89abd9cbc9de5cbc56ff1fd2d39",
+            "locator": "Shared input to the section verifier or search replay"
+          },
+          {
+            "path": "arithmetic/genus-two-conic-search/node_invariants.py",
+            "sha256": "78e2eaf772f042e629723095107ccff3c21d322fdac1c356263069a261d93dca",
+            "locator": "Shared input to the section verifier or search replay"
+          }
+        ]
       }
     ],
     "implications": [
@@ -919251,6 +919696,50 @@
           "locator": "Projection and point certificates"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "RULE-ARITH-X948-MARKED-MODEL",
+        "premises": [
+          "SRC-ARITH-X948-SECTION-DATA"
+        ],
+        "conclusion": "ARITH-X948-MARKED-MODEL",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/x948-x1020/README.md",
+          "sha256": "71ec0bb7ff9ab71523308fcd14d918906c261e20b753b22ff99d83851081ce3d",
+          "locator": "X948 and specialization"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "RULE-ARITH-X1020-MARKED-SOURCE",
+        "premises": [
+          "SRC-ARITH-X1020-SOURCE-DATA"
+        ],
+        "conclusion": "ARITH-X1020-MARKED-SOURCE",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/x948-x1020/README.md",
+          "sha256": "71ec0bb7ff9ab71523308fcd14d918906c261e20b753b22ff99d83851081ce3d",
+          "locator": "X1020 source reconstruction"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "RULE-ARITH-X948-X1020-GENUS-TWO-SECTIONS",
+        "premises": [
+          "ARITH-X948-MARKED-MODEL",
+          "ARITH-X1020-MARKED-SOURCE",
+          "SRC-ARITH-X948-X1020-PLANE-DATA"
+        ],
+        "conclusion": "ARITH-X948-X1020-GENUS-TWO-SECTIONS",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/x948-x1020/SEARCH.md",
+          "sha256": "5626c20490a3f908314b8f8673ce3bef1698107371c69c36e78ac40dd9fb9fa2",
+          "locator": "From a marked section to a plane and Exact lower bounds"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -930690,6 +931179,15 @@
               "nodes": [
                 "SRC-ARITH-GENUS-TWO-CONIC-SEARCH"
               ]
+            },
+            {
+              "path": "arithmetic/x948-x1020/SEARCH.md",
+              "locator": "Opening comparison with 738",
+              "role": "context",
+              "nodes": [
+                "SRC-ARITH-X948-X1020-PLANE-DATA",
+                "ARITH-X948-X1020-GENUS-TWO-SECTIONS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -930722,6 +931220,15 @@
               "nodes": [
                 "SRC-ARITH-X1092-DOUBLE-PLANE-DATA",
                 "ARITH-X1092-GENUS-TWO-SECTIONS"
+              ]
+            },
+            {
+              "path": "arithmetic/x948-x1020/SEARCH.md",
+              "locator": "Selection and replay, external search routines",
+              "role": "context",
+              "nodes": [
+                "SRC-ARITH-X948-X1020-PLANE-DATA",
+                "ARITH-X948-X1020-GENUS-TWO-SECTIONS"
               ]
             }
           ],
@@ -1085165,6 +1085672,30 @@
           "verification": "source_read",
           "title_status": "source_title",
           "verification_basis": "Read the two-prime comparison and the Artin–Tate formula with its Tate hypothesis and square Brauer factor. Applied only after the finite-field Tate equality."
+        },
+        {
+          "id": "REF-ARITH-ELKIES-X948-R17",
+          "title": "An elliptic K3 surface X/Q(t) with Mordell-Weil rank 17, I: Formulas for X and base changes of rank 18 and 19",
+          "citation": "Noam D. Elkies, arXiv:2608.25406v1, Theorems 3 and 4, §§2.1 and 2.3.",
+          "urls": [
+            "https://arxiv.org/pdf/2608.25406"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/x948-x1020/README.md",
+              "locator": "X948 and specialization, coefficients, published specializations and base changes",
+              "role": "context",
+              "nodes": [
+                "SRC-ARITH-X948-SECTION-DATA",
+                "ARITH-X948-MARKED-MODEL"
+              ]
+            }
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "title_status": "source_title",
+          "verification_basis": "Read the explicit fibration, the marked sections, the four high-rank parameters and the base-change statement. The equation and polynomial point identities are checked locally. The published fibre ranks are comparison data."
         }
       ],
       "internal_citations": [
@@ -1484973,6 +1485504,182 @@
           "gaps": [],
           "statements": [],
           "explanation": "Lifting split lines over the rationals."
+        },
+        {
+          "path": "arithmetic/x948-x1020/README.md",
+          "sha256": "71ec0bb7ff9ab71523308fcd14d918906c261e20b753b22ff99d83851081ce3d",
+          "role": "proof",
+          "claims": [
+            "ARITH-X948-MARKED-MODEL",
+            "ARITH-X1020-MARKED-SOURCE",
+            "SRC-ARITH-X948-SECTION-DATA",
+            "SRC-ARITH-X1020-SOURCE-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Loading the models, X948 and specialization, X1020 source reconstruction."
+        },
+        {
+          "path": "arithmetic/x948-x1020/SEARCH.md",
+          "sha256": "5626c20490a3f908314b8f8673ce3bef1698107371c69c36e78ac40dd9fb9fa2",
+          "role": "proof",
+          "claims": [
+            "ARITH-X948-X1020-GENUS-TWO-SECTIONS",
+            "SRC-ARITH-X948-X1020-PLANE-DATA"
+          ],
+          "dependencies": [
+            "ARITH-X948-MARKED-MODEL",
+            "ARITH-X1020-MARKED-SOURCE"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "From a marked section to a plane, Exact lower bounds, Selection and replay."
+        },
+        {
+          "path": "arithmetic/x948-x1020/models.py",
+          "sha256": "31569a47be6aa86142684206233edc7e5805cf2a9aff8f17019562070490e7c7",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X948-SECTION-DATA",
+            "SRC-ARITH-X1020-SOURCE-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "polynomials, load_surface, check_x948, recover and check_x1020."
+        },
+        {
+          "path": "arithmetic/x948-x1020/x948.json",
+          "sha256": "6f4d8d9d85a5b6880a1f6c1381c7ed8988972e8c6ba551109d745dc0013c9869",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X948-SECTION-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Archived short Weierstrass equation."
+        },
+        {
+          "path": "arithmetic/x948-x1020/x948-sections.json",
+          "sha256": "b3dcf536b9e18d82291b2a5453a32e0419f5b17688c1d04bac3bd9fb02df09ea",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X948-SECTION-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Archived polynomial points and chords."
+        },
+        {
+          "path": "arithmetic/x948-x1020/x1020.json",
+          "sha256": "03b5801e823aa29ee15ab79f66fbf23091de9fb60d066f54f5a0f7901d11dada",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X1020-SOURCE-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Reconstructed rational parameters, equation and section."
+        },
+        {
+          "path": "arithmetic/x948-x1020/check.py",
+          "sha256": "7e7ebe0bc8a1fbc03948dc1d011fafe09afe82ff265279d931137233be391f5e",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X948-X1020-PLANE-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "check_planes, check_curves and check_sections."
+        },
+        {
+          "path": "arithmetic/x948-x1020/planes.json",
+          "sha256": "56dfa8d0c32d6d82c3d82b3484df7daf2efad50002542d425163791b16ea9827",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X948-X1020-PLANE-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Projection matrices, branch forms, singularities and split lines."
+        },
+        {
+          "path": "arithmetic/x948-x1020/summary.json",
+          "sha256": "e335329528298a413e608cc9ff023798cec391e59fa4f1df6babda793884614e",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X948-X1020-PLANE-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "First-pass distributions and output digests."
+        },
+        {
+          "path": "arithmetic/x948-x1020/cross.py",
+          "sha256": "ba74b1d74b3821678c0c4debc120802f6c583a4d14fdf75d86b780c8a31e78f3",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X948-X1020-PLANE-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Change of coordinates for conic intersections."
+        },
+        {
+          "path": "arithmetic/x948-x1020/dual.py",
+          "sha256": "f450f092ac40b3a6a4f2171d11f03f2e8506b1447902c29b0d4ad5333ae09311",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X948-X1020-PLANE-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Selection of mixed joins by dual forms."
+        },
+        {
+          "path": "arithmetic/x948-x1020/panel.py",
+          "sha256": "de9004455bbe58adc2404dbfc0742a55be8dc07be1c9ecca3355c7def54d9296",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X948-X1020-PLANE-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Parametrization, secants and seeded line searches."
+        },
+        {
+          "path": "arithmetic/x948-x1020/wide.py",
+          "sha256": "fd81832a2e1fd951f6f2ac4b347d7373ab27f37e5db92714a2251bd783200410",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X948-X1020-PLANE-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "GMP plane sieve adaptation."
+        },
+        {
+          "path": "arithmetic/x948-x1020/pack.py",
+          "sha256": "1807c224b0120c761b13c804bb71205be3b00b2b861d28cf9f0d34809430fa8c",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X948-X1020-PLANE-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Panel selection and certificates."
         }
       ]
     },

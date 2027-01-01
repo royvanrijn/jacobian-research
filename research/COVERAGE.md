@@ -6,7 +6,7 @@ This index maps the retained current research and paper sources to graph stateme
 
 Generated navigation, tooling guides and immutable deposited archives are excluded from this current-source inventory. Archived publication integrity is checked separately.
 
-**Inventory:** 11973/11973 documents; 13740 explicit source declarations indexed. Current mappings pass.
+**Inventory:** 11987/11987 documents; 13740 explicit source declarations indexed. Current mappings pass.
 
 [Dependency graph](DEPENDENCIES.md) · [Exact scopes](SCOPES.md) · [Maintenance guide](DEPENDENCY_GUIDE.md)
 
@@ -3811,6 +3811,20 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [arithmetic/x1092/rank.py](arithmetic/x1092/rank.py) | evidence | 0 | SRC-ARITH-X1092-RANK-DATA | heights, specialize, count and upper. |
 | [arithmetic/x1092/search.py](arithmetic/x1092/search.py) | evidence | 0 | SRC-ARITH-X1092-DOUBLE-PLANE-DATA | Integral basis, sextic restriction, geometric seeds and point search. |
 | [arithmetic/x1092/split.py](arithmetic/x1092/split.py) | evidence | 0 | SRC-ARITH-X1092-DOUBLE-PLANE-DATA | Lifting split lines over the rationals. |
+| [arithmetic/x948-x1020/README.md](arithmetic/x948-x1020/README.md) | proof | 0 | ARITH-X948-MARKED-MODEL, ARITH-X1020-MARKED-SOURCE, SRC-ARITH-X948-SECTION-DATA, SRC-ARITH-X1020-SOURCE-DATA | Loading the models, X948 and specialization, X1020 source reconstruction. |
+| [arithmetic/x948-x1020/SEARCH.md](arithmetic/x948-x1020/SEARCH.md) | proof | 0 | ARITH-X948-X1020-GENUS-TWO-SECTIONS, SRC-ARITH-X948-X1020-PLANE-DATA | From a marked section to a plane, Exact lower bounds, Selection and replay. |
+| [arithmetic/x948-x1020/check.py](arithmetic/x948-x1020/check.py) | evidence | 0 | SRC-ARITH-X948-X1020-PLANE-DATA | check_planes, check_curves and check_sections. |
+| [arithmetic/x948-x1020/cross.py](arithmetic/x948-x1020/cross.py) | evidence | 0 | SRC-ARITH-X948-X1020-PLANE-DATA | Change of coordinates for conic intersections. |
+| [arithmetic/x948-x1020/dual.py](arithmetic/x948-x1020/dual.py) | evidence | 0 | SRC-ARITH-X948-X1020-PLANE-DATA | Selection of mixed joins by dual forms. |
+| [arithmetic/x948-x1020/models.py](arithmetic/x948-x1020/models.py) | evidence | 0 | SRC-ARITH-X948-SECTION-DATA, SRC-ARITH-X1020-SOURCE-DATA | polynomials, load_surface, check_x948, recover and check_x1020. |
+| [arithmetic/x948-x1020/pack.py](arithmetic/x948-x1020/pack.py) | evidence | 0 | SRC-ARITH-X948-X1020-PLANE-DATA | Panel selection and certificates. |
+| [arithmetic/x948-x1020/panel.py](arithmetic/x948-x1020/panel.py) | evidence | 0 | SRC-ARITH-X948-X1020-PLANE-DATA | Parametrization, secants and seeded line searches. |
+| [arithmetic/x948-x1020/planes.json](arithmetic/x948-x1020/planes.json) | evidence | 0 | SRC-ARITH-X948-X1020-PLANE-DATA | Projection matrices, branch forms, singularities and split lines. |
+| [arithmetic/x948-x1020/summary.json](arithmetic/x948-x1020/summary.json) | evidence | 0 | SRC-ARITH-X948-X1020-PLANE-DATA | First-pass distributions and output digests. |
+| [arithmetic/x948-x1020/wide.py](arithmetic/x948-x1020/wide.py) | evidence | 0 | SRC-ARITH-X948-X1020-PLANE-DATA | GMP plane sieve adaptation. |
+| [arithmetic/x948-x1020/x1020.json](arithmetic/x948-x1020/x1020.json) | evidence | 0 | SRC-ARITH-X1020-SOURCE-DATA | Reconstructed rational parameters, equation and section. |
+| [arithmetic/x948-x1020/x948-sections.json](arithmetic/x948-x1020/x948-sections.json) | evidence | 0 | SRC-ARITH-X948-SECTION-DATA | Archived polynomial points and chords. |
+| [arithmetic/x948-x1020/x948.json](arithmetic/x948-x1020/x948.json) | evidence | 0 | SRC-ARITH-X948-SECTION-DATA | Archived short Weierstrass equation. |
 | [combinatorics/AFFINE_SLICES.md](combinatorics/AFFINE_SLICES.md) | proof | 4 | COMB-AFFINE-SLICES, COMB-AFFINE-DIRECTIONS | Four fixed positions, Sidon counting, the six kernels, the character filter and its even-multiplicity case. The dependent projection and disjoint plane exclusions use integer character bounds and tests on repeated planes of arbitrary multiplicity. |
 | [combinatorics/ARITHMETIC_INTERLACE.md](combinatorics/ARITHMETIC_INTERLACE.md) | proof | 7 | COMB-INTERLACE-TWISTS, COMB-INTERLACE-EXTREMA, COMB-INTERLACE-GAUSSIAN, COMB-INTERLACE-GROWING, COMB-INTERLACE-FIELD, COMB-INTERLACE-DIVISORS, COMB-INTERLACE-OCTIC, COMB-INTERLACE-FIVE, GAP-COMB-INTERLACE-UNIVERSAL-DIVISORS | Interlace law, extremizers, normal limit, growing prime range and integral field calculation, including arithmetic realisation and classification in degree sixteen. |
 | [combinatorics/BERGE_FULKERSON.md](combinatorics/BERGE_FULKERSON.md) | evidence | 5 | COMB-BF-COUNTS, COMB-BF-SPLIT, COMB-BF-PETERSEN, COMB-BF-TWENTY-TWO, COMB-BF-TRANSFER | Counts of six perfect matchings via marked Selmer groups at 431. Transfer to five even subgraphs retaining a full-support three-space can fail on the same graph and becomes exponentially rare along an explicit family. The general existence conjectures remain open here. |
