@@ -72572,7 +72572,9 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** The universal quartic determinant reduces to dominance of a relative Hilbert component. Lower-dimensional auxiliary families do not transfer the volume via mixed classes below 21 target factors. A transverse radial pencil excludes rational rank-21 hypergeometric pullbacks even on its orientation cover. The volume lifts at every finite order from Fermat. The unrestricted vanishing question is equivalent to divergence of minimum section counts on fixed curves, or of minimum affine idempotent degrees. Both remain open.
 
-**Authored scope assessment:** At Fermat, generic vanishing would force b_N ≫ (log N/log log N)^(1/82) on the algebraically independent pencil. Each rational period direction separately has a bound. The unconditional divisibility obstruction concerns constructions from at most nine input slots, with denominators controlled at 29.
+**Authored scope assessment:** At Fermat, generic vanishing would force b_N ≫ (log N/log log N)^(1/82) on the algebraically independent pencil. Each rational period direction separately has a bound. The four-plane calculation QG3 treats inputs through nine positions.
+
+**Authored scope assessment:** On separate nine-dimensional unitary families through Fermat, all proper Hodge inputs through 20 positions together give exactly the ideal 29^(2d) at depth d. A direct 21-factor cycle could escape it. Unrestricted section costs and detecting degrees on a chosen dense sequence each test generic vanishing. Growth of the actual cycle indices in QU3 is open.
 
 **Authored scope assessment:** For semistable elliptic curves with full residual image at a good ordinary prime p, the signed new spaces give simultaneous p-primary visibility in a modular quotient for every rank, including coprime odd fundamental twists, using the December finiteness input. At 433 the full cubic ray field kills both residual readings. Varying its action recovers them at fixed division depth.
 
@@ -122599,6 +122601,62 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Unconditional for these input operations, including a fixed output denominator. Arbitrary 21-slot classes and integral cycle realization at ten slots are outside the statement.
+
+### ARITH-QUARTIC-UNITARY-GERMS
+
+[Algebraic volume on nine-dimensional unitary germs through Fermat](arithmetic/QUARTIC_UNITARY_LIMIT.md)
+
+**Exact scope:** On the marked germs with period [ω+z] for z in g B₊, g a rational rotation of the negative Fermat summand, a rational Hodge isometry supplies an algebraic volume and a common rank-84 witness near the centre for each germ. At a very general point the Picard rank is two and rational primitive Hodge tensors are killed by the unitary Lie algebra on the rank-20 summand.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument using the square theorem and the marked Hodge locus. No uniform bound over the rotations.
+
+### ARITH-QUARTIC-PROPER-POWER-IDEALS
+
+[Exact alternating ideals for every proper power on unitary quartics](arithmetic/QUARTIC_UNITARY_LIMIT.md)
+
+**Exact scope:** At 29-adic depth d on the QU1 germs satisfying (2), integral Hodge inputs on ≤20 factors generate alternating ideal 29^(2d) over ℤ_(29), even allowing arbitrary contractions. Adding 21-factor inputs enlarges it by precisely their direct alternating coefficients. For the contracted 20-factor tensor the ideal from ≤19 factors is 29^d. Equation (5a) gives every cutoff from 2 through 20.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Equality uses all local-integral Hodge inputs. For algebraic cycle inputs the divisibility holds. The upper construction need not be algebraic with those denominators.
+
+### ARITH-QUARTIC-CYCLE-INDEX-BOUNDS
+
+[Bounds for unrestricted cycles and jet minima from two cycle indices](arithmetic/QUARTIC_UNITARY_LIMIT.md)
+
+**Exact scope:** On each QU2 germ let m₂₀ and m₂₁ be the 29-adic indices of algebraic multiples of the primitive contracted and full volumes. Then m₂₀ ≤ m₂₁ ≤ m₂₀+2d. Unrestricted jet minima have supremum B_g with (1+B_g)^(11·2^20) ≫ 29^m₂₁. Integral detecting cycles have mass ≫ 29^m₂₁ and unless purely alternating on the primitive component have mass ≫ 29^(L/2) for the precision L in (2).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The costs and indices concern arbitrary representatives. Neither index has been shown to grow. The two coefficient quotients measure what a bounded-cost witness would require.
+
+### ARITH-QUARTIC-DENSE-UNITARY-TEST
+
+[Unrestricted growth tests on a dense sequence of positive quartic families](arithmetic/QUARTIC_UNITARY_LIMIT.md)
+
+**Exact scope:** One can choose a QU2 germ at each depth so that the union along every infinite subsequence is Zariski dense in the algebraic Fermat slice. Generic vanishing is equivalent to divergence of the unrestricted section suprema B_g, and to divergence of the least detecting Segre degrees at very general points of these germs. If vanishing fails both are bounded.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Equivalence and a sufficient condition in terms of actual cycle indices. The choice of rotations matters. No divergence conclusion without further input.
 
 ### ARITH-K3-HODGE-ORDERS
 

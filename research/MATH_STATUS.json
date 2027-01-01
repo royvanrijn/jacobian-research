@@ -181546,6 +181546,102 @@
           ]
         },
         {
+          "id": "ARITH-QUARTIC-UNITARY-GERMS",
+          "title": "Algebraic volume on nine-dimensional unitary germs through Fermat",
+          "state": "proved",
+          "scope": "On the marked germs with period [ω+z] for z in g B₊, g a rational rotation of the negative Fermat summand, a rational Hodge isometry supplies an algebraic volume and a common rank-84 witness near the centre for each germ. At a very general point the Picard rank is two and rational primitive Hodge tensors are killed by the unitary Lie algebra on the rank-20 summand.",
+          "canonical_source": "arithmetic/QUARTIC_UNITARY_LIMIT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument using the square theorem and the marked Hodge locus. No uniform bound over the rotations.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/QUARTIC_UNITARY_LIMIT.md",
+              "sha256": "d6e45b506c966739a359c027084333086facacefdf419159f50ab4ed5bc4f004",
+              "locator": "QU1, Buskin correspondence, marked branch and equation (1)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-QUARTIC-PROPER-POWER-IDEALS",
+          "title": "Exact alternating ideals for every proper power on unitary quartics",
+          "state": "proved",
+          "scope": "At 29-adic depth d on the QU1 germs satisfying (2), integral Hodge inputs on ≤20 factors generate alternating ideal 29^(2d) over ℤ_(29), even allowing arbitrary contractions. Adding 21-factor inputs enlarges it by precisely their direct alternating coefficients. For the contracted 20-factor tensor the ideal from ≤19 factors is 29^d. Equation (5a) gives every cutoff from 2 through 20.",
+          "canonical_source": "arithmetic/QUARTIC_UNITARY_LIMIT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Equality uses all local-integral Hodge inputs. For algebraic cycle inputs the divisibility holds. The upper construction need not be algebraic with those denominators.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/QUARTIC_UNITARY_LIMIT.md",
+              "sha256": "d6e45b506c966739a359c027084333086facacefdf419159f50ab4ed5bc4f004",
+              "locator": "QU2, equations (2)–(5a), lowering, contraction and sharpness"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-QUARTIC-CYCLE-INDEX-BOUNDS",
+          "title": "Bounds for unrestricted cycles and jet minima from two cycle indices",
+          "state": "proved",
+          "scope": "On each QU2 germ let m₂₀ and m₂₁ be the 29-adic indices of algebraic multiples of the primitive contracted and full volumes. Then m₂₀ ≤ m₂₁ ≤ m₂₀+2d. Unrestricted jet minima have supremum B_g with (1+B_g)^(11·2^20) ≫ 29^m₂₁. Integral detecting cycles have mass ≫ 29^m₂₁ and unless purely alternating on the primitive component have mass ≫ 29^(L/2) for the precision L in (2).",
+          "canonical_source": "arithmetic/QUARTIC_UNITARY_LIMIT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The costs and indices concern arbitrary representatives. Neither index has been shown to grow. The two coefficient quotients measure what a bounded-cost witness would require.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/QUARTIC_UNITARY_LIMIT.md",
+              "sha256": "d6e45b506c966739a359c027084333086facacefdf419159f50ab4ed5bc4f004",
+              "locator": "QU3, equations (6)–(8), the Gaussian norm and bounded Quot scheme"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-QUARTIC-DENSE-UNITARY-TEST",
+          "title": "Unrestricted growth tests on a dense sequence of positive quartic families",
+          "state": "proved",
+          "scope": "One can choose a QU2 germ at each depth so that the union along every infinite subsequence is Zariski dense in the algebraic Fermat slice. Generic vanishing is equivalent to divergence of the unrestricted section suprema B_g, and to divergence of the least detecting Segre degrees at very general points of these germs. If vanishing fails both are bounded.",
+          "canonical_source": "arithmetic/QUARTIC_UNITARY_LIMIT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Equivalence and a sufficient condition in terms of actual cycle indices. The choice of rotations matters. No divergence conclusion without further input.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/QUARTIC_UNITARY_LIMIT.md",
+              "sha256": "d6e45b506c966739a359c027084333086facacefdf419159f50ab4ed5bc4f004",
+              "locator": "QU4, equations (9)–(10), hyperplane monodromy and bounded Hilbert polynomials"
+            }
+          ]
+        },
+        {
           "id": "ARITH-K3-HODGE-ORDERS",
           "title": "Polynomial discriminant bounds for integral K3 Hodge endomorphism orders",
           "state": "proved",
@@ -199822,7 +199918,8 @@
         "Over Q the large-prime threefold theorem includes one additive prime below 127. Toric ranks one and two exclude the tensor unless the first Smith entry vanishes modulo p. The modular witness depends on the threefold. One unrestricted additive prime and general bounded-degree fields remain open.",
         "In Zheng’s quartic pencil the two reductions at 5 and 7 certify rank one and full SO for every rational t ≡ −3 modulo 35 with denominator prime to 35. Separation uses squared primitive traces. Products and compatible Chow sections remain conditional on Zheng v1.",
         "The universal quartic determinant reduces to dominance of a relative Hilbert component. Lower-dimensional auxiliary families do not transfer the volume via mixed classes below 21 target factors. A transverse radial pencil excludes rational rank-21 hypergeometric pullbacks even on its orientation cover. The volume lifts at every finite order from Fermat. The unrestricted vanishing question is equivalent to divergence of minimum section counts on fixed curves, or of minimum affine idempotent degrees. Both remain open.",
-        "At Fermat, generic vanishing would force b_N ≫ (log N/log log N)^(1/82) on the algebraically independent pencil. Each rational period direction separately has a bound. The unconditional divisibility obstruction concerns constructions from at most nine input slots, with denominators controlled at 29.",
+        "At Fermat, generic vanishing would force b_N ≫ (log N/log log N)^(1/82) on the algebraically independent pencil. Each rational period direction separately has a bound. The four-plane calculation QG3 treats inputs through nine positions.",
+        "On separate nine-dimensional unitary families through Fermat, all proper Hodge inputs through 20 positions together give exactly the ideal 29^(2d) at depth d. A direct 21-factor cycle could escape it. Unrestricted section costs and detecting degrees on a chosen dense sequence each test generic vanishing. Growth of the actual cycle indices in QU3 is open.",
         "For semistable elliptic curves with full residual image at a good ordinary prime p, the signed new spaces give simultaneous p-primary visibility in a modular quotient for every rank, including coprime odd fundamental twists, using the December finiteness input. At 433 the full cubic ray field kills both residual readings. Varying its action recovers them at fixed division depth.",
         "At every good supersingular prime, including two, the residual image is full and a single finite-flat equation works for all finite-length coefficient modules. At two use biconnected uniqueness and parity at an auxiliary odd prime. At p≥5 dividing the odd twist discriminant d, anti-invariant flat cohomology gives the same single equation for both ordinary and supersingular reduction of E. With the stated finiteness inputs one modular quotient combines any finite set of full-image primes of good reduction for E, requiring p≥5 whenever p|d. Choosing U_q=χ_d(q) before twisting includes the cyclotomic quadratic d=(−1)^((p−1)/2)p. Use r+n_p auxiliary primes per nonzero group.",
         "The K3 Hodge order bounds cover all ranks. In rank one a cubic or septic action detects extra multiplication. Combining the compact loci with Picard divisors gives a polynomial count of bounded-degree exceptional parameters on curves of very general full primitive SO, including the Zheng quartic. It gives no height cutoff.",
@@ -567459,11 +567556,16 @@
             "path": "arithmetic/QUARTIC_SECTION_GROWTH.md",
             "sha256": "1162f3ab9998652083d160ae07adc002cb0c3876fbc1a756f80352974a2da12e",
             "locator": "QG1–QG3 and The remaining implication"
+          },
+          {
+            "path": "arithmetic/QUARTIC_UNITARY_LIMIT.md",
+            "sha256": "d6e45b506c966739a359c027084333086facacefdf419159f50ab4ed5bc4f004",
+            "locator": "QU2–QU4 and The outstanding step"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "active_goal",
-        "next_action": "Prove unconditional divergence of the unrestricted b_N, or construct witnesses with cost o((log N/log log N)^(1/82)) on a subsequence to refute vanishing. Test the rational period grids of QG2 without imposing the nine-slot restriction in QG3. The affine polynomial criterion QL4–QL5 is another open route."
+        "next_action": "On QU4's dense sequence of unitary germs, prove divergence of unrestricted section costs or detecting degrees, or bound them on an infinite subsequence to refute vanishing. Unbounded 29-adic cycle index for the contracted 20-factor volume would suffice for vanishing. QU2 controls proper Hodge constructions only. The full-slot cycle indices in QU3 and the affine criterion QL4–QL5 remain open."
       },
       {
         "id": "EXT-QUARTIC-FORMAL-CHARACTER",
@@ -567641,6 +567743,24 @@
             "path": "arithmetic/QUARTIC_SECTION_GROWTH.md",
             "sha256": "1162f3ab9998652083d160ae07adc002cb0c3876fbc1a756f80352974a2da12e",
             "locator": "QG2, algebraicity along the marked subspace germ"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-QUARTIC-REDUCED-FIBRES",
+        "title": "Geometric reducedness on an open of the base",
+        "scope": "Stacks Lemma 37.26.4. For a finite type morphism over an irreducible base with geometrically reduced generic fibre, the fibres are geometrically reduced over a nonempty open.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/QUARTIC_UNITARY_LIMIT.md",
+            "sha256": "d6e45b506c966739a359c027084333086facacefdf419159f50ab4ed5bc4f004",
+            "locator": "QU4, bounded degree and the reduction of the projective incidence"
           }
         ],
         "evidence_type": "external_theorem"
@@ -886786,6 +886906,82 @@
         }
       },
       {
+        "id": "RULE-ARITH-QUARTIC-UNITARY-GERMS",
+        "premises": [
+          "ARITH-QUARTIC-ORIENTATION-TEST",
+          "ARITH-QUARTIC-FINITE-LIFTS",
+          "ARITH-QUARTIC-RATIONAL-DIRECTIONS",
+          "EXT-QUARTIC-FERMAT-LATTICE",
+          "EXT-QUARTIC-LOCAL-TORELLI",
+          "EXT-CM-BUSKIN",
+          "EXT-ZHENG-BOUNDED-HODGE-LOCUS"
+        ],
+        "conclusion": "ARITH-QUARTIC-UNITARY-GERMS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUARTIC_UNITARY_LIMIT.md",
+          "sha256": "d6e45b506c966739a359c027084333086facacefdf419159f50ab4ed5bc4f004",
+          "locator": "QU1, Buskin correspondence, marked branch and equation (1)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-QUARTIC-PROPER-POWER-IDEALS",
+        "premises": [
+          "ARITH-QUARTIC-UNITARY-GERMS",
+          "ARITH-QUARTIC-ORIENTATION-TEST"
+        ],
+        "conclusion": "ARITH-QUARTIC-PROPER-POWER-IDEALS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUARTIC_UNITARY_LIMIT.md",
+          "sha256": "d6e45b506c966739a359c027084333086facacefdf419159f50ab4ed5bc4f004",
+          "locator": "QU2, equations (2)–(5a), lowering, contraction and sharpness"
+        }
+      },
+      {
+        "id": "RULE-ARITH-QUARTIC-CYCLE-INDEX-BOUNDS",
+        "premises": [
+          "ARITH-QUARTIC-UNITARY-GERMS",
+          "ARITH-QUARTIC-PROPER-POWER-IDEALS",
+          "ARITH-QUARTIC-ORIENTATION-TEST",
+          "ARITH-QUARTIC-SECTION-CRITERION",
+          "ARITH-QUARTIC-NINE-SLOT-DIVISIBILITY",
+          "EXT-QUARTIC-RELATIVE-QUOT"
+        ],
+        "conclusion": "ARITH-QUARTIC-CYCLE-INDEX-BOUNDS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUARTIC_UNITARY_LIMIT.md",
+          "sha256": "d6e45b506c966739a359c027084333086facacefdf419159f50ab4ed5bc4f004",
+          "locator": "QU3, equations (6)–(8), the Gaussian norm and bounded Quot scheme"
+        }
+      },
+      {
+        "id": "RULE-ARITH-QUARTIC-DENSE-UNITARY-TEST",
+        "premises": [
+          "ARITH-QUARTIC-UNITARY-GERMS",
+          "ARITH-QUARTIC-CYCLE-INDEX-BOUNDS",
+          "ARITH-QUARTIC-ORIENTATION-TEST",
+          "ARITH-QUARTIC-FINITE-LIFTS",
+          "ARITH-QUARTIC-SECTION-CRITERION",
+          "EXT-QUARTIC-LOCAL-TORELLI",
+          "EXT-QUARTIC-RELATIVE-QUOT",
+          "EXT-QUARTIC-RELATIVE-HILBERT",
+          "EXT-QUARTIC-REDUCED-FIBRES"
+        ],
+        "conclusion": "ARITH-QUARTIC-DENSE-UNITARY-TEST",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUARTIC_UNITARY_LIMIT.md",
+          "sha256": "d6e45b506c966739a359c027084333086facacefdf419159f50ab4ed5bc4f004",
+          "locator": "QU4, equations (9)–(10), hyperplane monodromy and bounded Hilbert polynomials"
+        }
+      },
+      {
         "id": "RULE-ARITH-K3-HODGE-ORDERS",
         "premises": [
           "ARITH-K3-FIXED-LEVEL-LIFT",
@@ -1049539,6 +1049735,17 @@
                 "ARITH-QUARTIC-RATIONAL-DIRECTIONS",
                 "ARITH-QUARTIC-NINE-SLOT-DIVISIBILITY"
               ]
+            },
+            {
+              "path": "arithmetic/QUARTIC_UNITARY_LIMIT.md",
+              "locator": "QU1 and QU4 use the Fermat splitting and period chart of QG2–QG3, Chapter 3 §2.6 and Chapter 6 Proposition 2.8.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-QUARTIC-FERMAT-LATTICE",
+                "EXT-QUARTIC-LOCAL-TORELLI",
+                "ARITH-QUARTIC-UNITARY-GERMS",
+                "ARITH-QUARTIC-DENSE-UNITARY-TEST"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1052646,7 +1052853,8 @@
           "title": "Every rational Hodge isometry between two K3 surfaces is algebraic",
           "citation": "N. Buskin, arXiv:1510.02852v3, Theorem 1.1 and CM corollary.",
           "urls": [
-            "https://arxiv.org/pdf/1510.02852#page=2"
+            "https://arxiv.org/pdf/1510.02852#page=2",
+            "https://arxiv.org/pdf/1510.02852v3#page=2"
           ],
           "resource_type": "paper",
           "uses": [
@@ -1052666,6 +1052874,15 @@
               "nodes": [
                 "EXT-CM-BUSKIN",
                 "ARITH-ZHENG-UNIFORM-CORRESPONDENCES"
+              ]
+            },
+            {
+              "path": "arithmetic/QUARTIC_UNITARY_LIMIT.md",
+              "locator": "QU1, Theorem 1.1 for the rational Hodge isometry J_g of a projective complex K3.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CM-BUSKIN",
+                "ARITH-QUARTIC-UNITARY-GERMS"
               ]
             }
           ],
@@ -1054427,6 +1054644,17 @@
                 "EXT-QUARTIC-RELATIVE-QUOT",
                 "ARITH-QUARTIC-SECTION-GROWTH"
               ]
+            },
+            {
+              "path": "arithmetic/QUARTIC_UNITARY_LIMIT.md",
+              "locator": "QU3–QU4 use Theorems 5.2–5.3 through QL3 and QD1 for bounded families and closed images.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-QUARTIC-RELATIVE-QUOT",
+                "EXT-QUARTIC-RELATIVE-HILBERT",
+                "ARITH-QUARTIC-CYCLE-INDEX-BOUNDS",
+                "ARITH-QUARTIC-DENSE-UNITARY-TEST"
+              ]
             }
           ]
         },
@@ -1054786,6 +1055014,51 @@
           ]
         },
         {
+          "id": "REF-QUARTIC-LOWER-POWERS",
+          "title": "Integral determinant tensors, contractions and lower powers of K3 surfaces",
+          "citation": "S. Pineda Montoya and V. Menđušić, Hexagon 2612.10045v1.",
+          "urls": [
+            "https://hexagonmath.org/pdf/2612.10045v1#page=2",
+            "https://hexagonmath.org/pdf/2612.10045v1#page=15"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "QU2–QU3 compare Theorem 2.1 for special orthogonal inputs and Propositions 4.1–4.2 on cycle quotients and degree bounds. The unitary input ideals and the coordinate estimates are proved here.",
+          "uses": [
+            {
+              "path": "arithmetic/QUARTIC_UNITARY_LIMIT.md",
+              "locator": "QU2–QU3 compare Theorem 2.1 for special orthogonal inputs and Propositions 4.1–4.2 on cycle quotients and degree bounds. The unitary input ideals and the coordinate estimates are proved here.",
+              "role": "context",
+              "nodes": [
+                "ARITH-QUARTIC-PROPER-POWER-IDEALS",
+                "ARITH-QUARTIC-CYCLE-INDEX-BOUNDS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-QUARTIC-REDUCED-FIBRES",
+          "title": "Reduced fibres",
+          "citation": "The Stacks Project, Tag 0574.",
+          "urls": [
+            "https://stacks.math.columbia.edu/tag/0574"
+          ],
+          "resource_type": "reference_work",
+          "verification": "source_read",
+          "verification_basis": "QU4 uses Lemma 37.26.4 on the reduction of a finite type incidence over an irreducible base with geometrically reduced generic fibre.",
+          "uses": [
+            {
+              "path": "arithmetic/QUARTIC_UNITARY_LIMIT.md",
+              "locator": "QU4 uses Lemma 37.26.4 on the reduction of a finite type incidence over an irreducible base with geometrically reduced generic fibre.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-QUARTIC-REDUCED-FIBRES",
+                "ARITH-QUARTIC-DENSE-UNITARY-TEST"
+              ]
+            }
+          ]
+        },
+        {
           "id": "REF-ZHENG-SAITO",
           "title": "The discriminant and the determinant of a hypersurface of even dimension",
           "citation": "T. Saito, arXiv:1110.1717v2.",
@@ -1054914,6 +1055187,16 @@
               "nodes": [
                 "EXT-ZHENG-BOUNDED-HODGE-LOCUS",
                 "ARITH-QUARTIC-RATIONAL-DIRECTIONS"
+              ]
+            },
+            {
+              "path": "arithmetic/QUARTIC_UNITARY_LIMIT.md",
+              "locator": "QU1, Theorem 1.1 on the integral endomorphism after clearing denominators and QU3 for the additional divisor.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ZHENG-BOUNDED-HODGE-LOCUS",
+                "ARITH-QUARTIC-UNITARY-GERMS",
+                "ARITH-QUARTIC-CYCLE-INDEX-BOUNDS"
               ]
             }
           ]
@@ -1440145,6 +1440428,77 @@
               "title": "Proposition QG3 (a denominator required in arity at most nine).",
               "nodes": [
                 "ARITH-QUARTIC-NINE-SLOT-DIVISIBILITY"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/QUARTIC_UNITARY_LIMIT.md",
+          "sha256": "d6e45b506c966739a359c027084333086facacefdf419159f50ab4ed5bc4f004",
+          "role": "proof",
+          "claims": [
+            "ARITH-QUARTIC-UNITARY-GERMS",
+            "ARITH-QUARTIC-PROPER-POWER-IDEALS",
+            "ARITH-QUARTIC-CYCLE-INDEX-BOUNDS",
+            "ARITH-QUARTIC-DENSE-UNITARY-TEST"
+          ],
+          "dependencies": [
+            "ARITH-QUARTIC-ORIENTATION-TEST",
+            "ARITH-QUARTIC-FINITE-LIFTS",
+            "ARITH-QUARTIC-SECTION-CRITERION",
+            "ARITH-QUARTIC-RATIONAL-DIRECTIONS",
+            "ARITH-QUARTIC-NINE-SLOT-DIVISIBILITY",
+            "EXT-QUARTIC-FERMAT-LATTICE",
+            "EXT-QUARTIC-LOCAL-TORELLI",
+            "EXT-CM-BUSKIN",
+            "EXT-ZHENG-BOUNDED-HODGE-LOCUS",
+            "EXT-QUARTIC-RELATIVE-QUOT",
+            "EXT-QUARTIC-RELATIVE-HILBERT",
+            "EXT-QUARTIC-REDUCED-FIBRES"
+          ],
+          "gaps": [
+            "GAP-ARITH-QUARTIC-VOLUME"
+          ],
+          "explanation": "Sharp ideal for proper Hodge constructions, two cycle indices and unrestricted criteria on dense positive families. No vanishing proof.",
+          "statements": [
+            {
+              "locator": "Proposition QU1 (positive families and their infinitesimal symmetries).",
+              "kind": "proposition",
+              "line": 47,
+              "title": "Proposition QU1 (positive families and their infinitesimal symmetries).",
+              "nodes": [
+                "ARITH-QUARTIC-UNITARY-GERMS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem QU2 (exact alternating ideal).",
+              "kind": "theorem",
+              "line": 155,
+              "title": "Theorem QU2 (exact alternating ideal).",
+              "nodes": [
+                "ARITH-QUARTIC-PROPER-POWER-IDEALS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem QU3 (cycle indices and cost).",
+              "kind": "theorem",
+              "line": 349,
+              "title": "Theorem QU3 (cycle indices and cost).",
+              "nodes": [
+                "ARITH-QUARTIC-CYCLE-INDEX-BOUNDS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem QU4 (unrestricted tests on positive families).",
+              "kind": "theorem",
+              "line": 478,
+              "title": "Theorem QU4 (unrestricted tests on positive families).",
+              "nodes": [
+                "ARITH-QUARTIC-DENSE-UNITARY-TEST"
               ],
               "mapping_kind": "exact-statement"
             }
