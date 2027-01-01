@@ -139,8 +139,8 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | A sharp random graph threshold for four-prime codes with trivial kernel | Internal result | proved | [Source](KERNEL_DISTANCE.md) |
 | Three inequivalent binary codes of length 22 and distance ten | Internal result | proved | [Source](FIVE_FACTOR_CODES.md) |
 | Translation kernels at length 23 and distance ten | Internal result | proved | [Source](FIVE_FACTOR_CODES.md) |
-| At most 81 binary words of length 22 and minimum distance ten | Internal result | proved | [Source](BINARY_22_UPPER.md) |
-| At most 149 binary words of length 23 and minimum distance ten | Internal result | proved | [Source](BINARY_23_UPPER.md) |
+| At most 81 binary words of length 22 and minimum distance ten | Unpublished; independent review pending | proved | [Source](../../unpublished/binary-distance-ten/README.md) |
+| At most 149 binary words of length 23 and minimum distance ten | Unpublished; independent review pending | proved | [Source](../../unpublished/binary-distance-ten/README.md) |
 | Covering radii and a sharp limit on extensions of the length-22 examples | Internal result | proved | [Source](SEVEN_BIT_CODES.md) |
 | At least nine nonlinear coordinates in the even seven-bit problem with trivial kernel | Internal result | proved | [Source](SEVEN_BIT_CODES.md) |
 | Exact two-primary Tate–Shafarevich group patterns with four prime factors | Internal result | proved | [Source](SEVEN_BIT_CODES.md) |
@@ -287,7 +287,7 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Four fixed binary sums are necessary and sufficient | Internal result | proved | [Source](SPLIT_READINGS.md) |
 | Four binary queries remain optimal under adaptive choice | Internal result | proved | [Source](SPLIT_READINGS.md) |
 | Census of the 374 binary observation kernels | Internal result | proved | [Source](SPLIT_READINGS.md) |
-| General position in the hypercube from sixteen pairs of layers | Internal result | proved | [Source](HYPERCUBE.md) |
+| General position in the hypercube from sixteen pairs of layers | Unpublished; independent review pending | proved | [Source](../../unpublished/hypercube-general-position/README.md) |
 | Quadratic encoders in general position over 128 outer symbols | Internal result | proved | [Source](HYPERCUBE.md) |
 | General position upper bounds in dimensions 12 through 16 | Internal result | proved | [Source](HYPERCUBE.md) |
 | Minimal interval counts for eight cosets of two fixed kernels | Internal result | proved | [Source](HYPERCUBE.md) |

@@ -1,0 +1,360 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[letterpaper,hmargin=1.12in,vmargin=1.03in]{geometry}
+\usepackage{amssymb,booktabs,xcolor}
+\usepackage[expansion=false]{microtype}
+\definecolor{ink}{RGB}{19,67,103}
+\usepackage[colorlinks=true,allcolors=ink]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\F}{\mathbb F}
+\newcommand{\Z}{\mathbb Z}
+\raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+\hypersetup{pdftitle={An improved exponential lower bound for general position sets in the hypercube},pdfauthor={Roy van Rijn}}
+\DeclareMathOperator{\gp}{gp}
+\title[General position in the hypercube]{An improved exponential lower bound for\\
+general position sets in the hypercube}
+\author{Roy van Rijn}
+\subjclass[2020]{05C12, 05D40, 94B65}
+\keywords{Hypercube, general position, separating system, probabilistic method}
+\begin{document}
+\begin{abstract}
+Let $\operatorname{gp}(Q_N)$ be the largest size of a set of binary words of length $N$
+with no three distinct members on a shortest path. We prove that
+$\liminf_{N\to\infty}N^{-1}\log_2\operatorname{gp}(Q_N)>0.20901816672$.
+The proof counts ordered triples in a block of length 47, with a weight
+that distinguishes the middle word from the endpoints. A separate
+elementary construction using only the layers of weights 7 and 12 in
+length 20 gives a rate above $0.20761981$, exceeding
+$(3/50)\log_2 11$.
+\end{abstract}
+\maketitle
+
+\section{Choosing where to sample}
+
+In the cube $Q_N=\{0,1\}^N$ edges change one bit. A shortest path
+changes each differing bit once and leaves every other bit alone.
+Consequently $z$ lies on some shortest path from $x$ to $y$, written
+$z\in[x,y]$, precisely when
+\[
+             x_i=y_i\quad\Longrightarrow\quad z_i=x_i
+             \qquad(1\le i\le N).
+\]
+Thus a set is in general position if for every choice of three different
+words, with one designated as the middle, there is a coordinate where
+the endpoints agree and the middle differs. This is also the binary
+$(2,1)$-separation condition.
+
+Write $\gamma$ and $\alpha$ for the lower and upper limits of
+$N^{-1}\log_2\gp(Q_N)$, respectively. Three independent fair bits
+satisfy the interval condition with probability $3/4$. Sampling words
+independently and deleting violations gives the familiar exponent
+$\tfrac12\log_2(4/3)$. Randriambololona \cite[Theorem~1]{R} proved
+$\alpha\ge\beta=(3/50)\log_2 11=0.207565897\ldots$ by concatenation,
+the bound quoted in \cite[p.~19]{survey}. There is a stronger comparison
+available by using all 128 inner words in that argument. We explain
+in Section~\ref{comparison} why published results give
+$\alpha\ge47/225=0.208888\ldots$.
+
+\begin{theorem}\label{main}
+With $M=423263232$ one has
+\[
+ \gamma\ \ge\ \frac{1}{94}\log_2
+  \frac{M^3\cdot56180}{5186376144441519575093847}
+  \ >\ 0.20901816672 .
+\]
+\end{theorem}
+
+The aim is to make the interval event rarer per bit. A useful sampling
+set can itself contain many collinear triples. For example, take just
+two layers of the cube. If both endpoints have weight 7, a middle of
+weight 12 requires their supports to overlap in at most two places.
+The exact count below shows that the saving survives averaging over
+all endpoint layers. To obtain Theorem~\ref{main} we impose two
+possible distances from each of sixteen centres simultaneously.
+Finally, we exploit a small asymmetry between the middle and endpoints
+by restricting long words to one level of an additive statistic.
+
+\section{An elementary proof using twenty bits}\label{elementary}
+
+For a nonempty $C\subseteq Q_n$ put $M_C=|C|$ and let $U_C$ count
+ordered $(x,y,z)\in C^3$ with $z\in[x,y]$, including repetitions.
+These repetitions matter even in triples of distinct long words,
+which can coincide in entire blocks.
+
+\begin{lemma}\label{delete}
+Suppose $L_m$ words of length $nm$ contain at most $T_m$ ordered
+interval triples, including repetitions. If $L_m^3/T_m$ grows
+exponentially in $m$, then
+\[
+ \gamma\ge\liminf_{m\to\infty}
+     \frac{\log_2(L_m^3/T_m)}{2nm}.
+\]
+In particular $\gamma\ge(2n)^{-1}\log_2(M_C^3/U_C)$.
+\end{lemma}
+
+\begin{proof}
+Draw $K=\lfloor\sqrt{L_m^3/T_m}\rfloor$ words uniformly and
+independently, with replacement. Among triples of distinct sample
+indices, the expected number having an interval relation in some
+order is at most
+\[
+             3\binom K3\, T_m/L_m^3\le K/2 .
+\]
+There are three choices of the middle. Fix a sample meeting this bound
+and discard one index from each offending triple, taking the union
+of the discards. At least $K/2$ indices remain. For large $m$ this is
+at least three, so the surviving words are distinct. Indeed a repeated
+pair together with any third index would have been an offending triple.
+Appending fewer than $n$ fixed bits preserves all distances and covers
+all intervening lengths. This proves the first assertion. For $C^m$
+the two counts are $M_C^m$ and $U_C^m$ by the coordinate criterion.
+If $U_C=M_C^3$, the asserted bound is zero.
+\end{proof}
+
+This is the Cartesian power argument of Klav\v zar, Patk\'os, Rus and
+Yero \cite[Theorem~5.1 and the star example]{K}, with the sampling
+distribution supported on a subset of the ambient cube. In particular
+the interval is always taken in the cube. For a related use of failure
+probabilities and a parity restriction in perfect hashing see Yuan
+and Zhu \cite[Lemmas 2.1 and 3.1]{YZ}. In that problem a separating
+coordinate must show all three symbols distinct.
+
+\begin{proposition}\label{small}
+The words of weights $7$ and $12$ in $Q_{20}$ give
+\[
+      \gamma\ge\frac1{40}\log_2\frac{203490^3}{26646341337630}
+         >\beta .
+\]
+\end{proposition}
+\begin{proof}
+Let $A_n(i,j,k)$ count interval triples of the indicated weights, with
+$k$ the weight of the middle. For supports of sizes $i,j$ meeting in
+$t$ positions, the middle contains their intersection and chooses its
+remaining ones from their symmetric difference. Thus
+\begin{equation}\label{layers}
+ A_n(i,j,k)=\binom ni\sum_{t=0}^{\min(i,j,k)}
+   \binom it\binom{n-i}{j-t}\binom{i+j-2t}{k-t}.
+\end{equation}
+Impossible choices give zero. Substitution gives the following six
+counts, with both orders included in the mixed row.
+\begin{center}
+\begin{tabular}{lrr}
+\toprule
+Endpoint weights & Middle weight 7 & Middle weight 12\\
+\midrule
+$7,7$ & $1\,997\,005\,510\,800$ & $25\,374\,389\,040$\\
+$7,12$ or $12,7$ & $8\,086\,316\,628\,000$ & $8\,086\,316\,628\,000$\\
+$12,12$ & $152\,246\,334\,240$ & $8\,299\,081\,847\,550$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Their sum is $U_C=26646341337630$ and
+$M_C=\binom{20}7+\binom{20}{12}=203490$.
+Now $316U_C<M_C^3$ and
+\[
+       316^5=3150905752576>3138428376721=11^{12}.
+\]
+Taking logarithms and using Lemma~\ref{delete} proves the assertion.
+\end{proof}
+
+The rate in Proposition~\ref{small} is $0.20761981069\ldots$.
+It improves on $\beta$ but falls short of $47/225$.
+
+\section{Distinguishing the middle word}
+
+Fix $h:C\to\Z$. For $r>0$ define
+\[
+ V_C(r)=\sum_{\substack{x,y,z\in C\\z\in[x,y]}}
+                     r^{h(x)+h(y)-2h(z)}.
+\]
+At $r=1$ this gives $U_C$. To use $r\ne1$, the key is to make
+every relevant product of weights exactly one.
+
+\begin{lemma}\label{weight}
+For every such $h$ and $r$,
+$\gamma\ge(2n)^{-1}\log_2(M_C^3/V_C(r))$.
+\end{lemma}
+\begin{proof}
+In $C^m$ retain a largest class of words with the same sum of $h$
+over their $m$ blocks. Its size is at least
+$M_C^m/(1+m(\max h-\min h))$. On a triple from this class the sum
+of the exponents is zero. Summing the positive weights over all
+interval triples of $C^m$ therefore bounds the number in the class
+by $V_C(r)^m$. Apply Lemma~\ref{delete} when $V_C(r)<M_C^3$,
+since the polynomial loss contributes zero to the rate. Otherwise
+the conclusion follows from $\gamma\ge0$.
+\end{proof}
+
+\subsection*{Sixteen centres}
+Index sixteen blocks of three coordinates by $a\in\F_2^4$.
+For each $b\in\F_2^4$ use the centre with all three bits of block $a$
+equal to $a\cdot b$ over $\F_2$. Keep the words at distance either
+20 or 28 from every centre, allowing the choice to depend on the
+centre. Require the first bit of block $0$ to be zero and delete
+that bit. This gives our set $C\subseteq Q_{47}$. We take $h$ to be
+the weight in the two surviving positions of block $0$.
+
+Here is why these distances are convenient. Write $w_a$ for the
+weight of block $a$ before deletion, $s_a=3-2w_a$ and
+$H_{ba}=(-1)^{a\cdot b}$. Then $(Hs)_b$ equals 48 minus twice
+the distance to centre $b$. The target values are $\pm8$.
+Orthogonality gives $H^2=16I$, so all possible weight profiles
+are obtained by taking
+\begin{equation}\label{w}
+       e\in\{-1,1\}^{16},\qquad w_a=(6-(He)_a)/4
+\end{equation}
+and retaining precisely integral entries with $0\le w_a\le n_a$,
+where $n_0=2$ and $n_a=3$ otherwise. Conversely every choice of
+supports of these sizes gives an allowed word, since the deleted
+zero contributes no weight. Thus even the shortened profiles can
+be generated from only $2^{16}$ sign vectors.
+
+\begin{proposition}\label{count}
+The set $C$ has size $423263232$. In increasing order of $d$ the
+coefficients of $V_C$ are
+\[
+\begin{array}{r@{\qquad}r}
+\toprule
+ d &[r^d]V_C\\ \midrule
+ -2&11\,342\,488\,435\,149\,392\,640\\
+ -1&20\,472\,912\,882\,442\,460\,160\\
+  0&29\,247\,773\,592\,317\,575\,680\\
+  1&20\,176\,939\,189\,438\,940\,160\\
+  2&11\,079\,602\,433\,175\,207\,680\\
+\bottomrule
+\end{array}
+\]
+All other coefficients vanish.
+\end{proposition}
+
+\begin{proof}[Finite calculation]
+Let $\mathcal P$ be the profiles in \eqref{w}. We use the exact sums
+\begin{align}
+ M_C&=\sum_{x\in\mathcal P}\prod_a\binom{n_a}{x_a},\nonumber\\
+ V_C(r)&=\sum_{x,y,z\in\mathcal P}r^{x_0+y_0-2z_0}
+             \prod_a A_{n_a}(x_a,y_a,z_a).\label{sum}
+\end{align}
+Indeed for fixed profiles each block can be filled independently.
+Each surviving bit in block zero contributes $-1,0$ or $1$ to the
+exponent. For an alternative way of evaluating the local factors,
+$A_n(i,j,k)$ is the coefficient of $X^iY^jZ^k$ in
+\[
+                   (1+X+XZ+Y+YZ+XYZ)^n
+\]
+by listing the six allowed triples at one bit.
+
+We describe the full enumeration for \eqref{sum}. Use the following
+moves simultaneously on all three profiles.
+\begin{enumerate}
+\item Permute the blocks by adding one coordinate of the index to
+a different coordinate over $\F_2$.
+\item For one coordinate of the index, complement all blocks where
+that coordinate is one. On such blocks replace $w_a$ by $3-w_a$.
+\end{enumerate}
+The first moves act by invertible linear changes, permuting the
+centres by the inverse transpose. The second translate the centre
+labels. Both fix block zero pointwise, preserve the interval relation
+and leave the exponent unchanged. Hence the inner sum over $y,z$
+is constant on each orbit of $x$.
+
+Of the $65536$ choices in \eqref{w}, $11648$ survive. Closing a
+remaining profile under the moves until no new image appears, then
+removing that orbit and repeating, gives the following partition.
+The entries in a row are written in order of binary indices $0$ to $15$.
+\begin{center}
+\begin{tabular}{crr}
+\toprule
+First profile & Orbit size & Words per profile\\
+\midrule
+\texttt{0002022202222220} & 2688 & $3^{10}$\\
+\texttt{1001013203121221} & 4480 & $2\cdot3^9$\\
+\texttt{2000022202220222} & 4480 & $3^9$\\
+\bottomrule
+\end{tabular}
+\end{center}
+For each displayed $x$ and each $y\in\mathcal P$, start with
+$Z=\mathcal P$ and for each $a$ intersect $Z$ with
+\[
+ \bigcup_{k:\ A_{n_a}(x_a,y_a,k)>0}\{z\in\mathcal P:z_a=k\}.
+\]
+This removes exactly the zero products. For each remaining $z$,
+add the product in \eqref{sum} times the orbit size to the entry
+indexed by $x_0+y_0-2z_0$. Initializing all entries at zero yields
+the displayed coefficients. The accompanying program implements
+these intersections as bit sets and uses integer arithmetic throughout.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+The coefficients sum to $92319716532523576320$. Thus even at $r=1$
+Lemma~\ref{delete} gives a rate of $0.20901773607\ldots$.
+In particular $M_C^{675}>2^{94\cdot47}U_C^{225}$, which already
+proves $\gamma>47/225$. The negative derivative at 1 suggests
+increasing $r$ slightly. Direct substitution gives
+\[
+      V_C(160/159)=\frac{5186376144441519575093847}{56180}<V_C(1).
+\]
+Lemma~\ref{weight} proves the result. For clarity, the decimal bounds
+can be certified by normalizing $M_C^3/V_C(r)$ to $2^j u$ with
+$1\le u<2$ and squaring $u$ successively. Output a binary digit one
+and divide the square by two if it is at least two, otherwise output
+zero and keep the square. These are the fractional digits of the
+base-two logarithm. Rounding outwards to multiples of $2^{-128}$
+settles all 48 comparisons in the supplement and puts the weighted
+rate strictly between $0.20901816672$ and $0.20901816673$.
+\end{proof}
+
+\section{Comparison with concatenation}\label{comparison}
+
+Randriambololona \cite[pp.~3--4]{R} takes 121 of the 128 words
+of a once-shortened Nordstrom--Robinson code of length 15. Its
+nonzero distances are $6,8,10$, so $10<6+6$ excludes a third
+word on any interval. Using the full alphabet gives the following
+consequence of the same method.
+
+Write $A(q)$ for the limsup of the maximum number of rational
+points divided by the genus of a curve over $\F_q$ as the genus
+tends to infinity. Bassa, Beelen, Garcia and Stichtenoth
+\cite[Theorem~1.2]{BBGS} with the coprime split $7=3+4$ over
+the base field of order two give
+\[
+             A(128)\ge 2(1/7+1/15)^{-1}=105/11>4 .
+\]
+Thus \cite[Theorem~2]{R} gives linear intersecting codes over
+$\F_{128}$ with asymptotic rate at least
+$(1-11/105)/2=47/105$. In such a code any two nonzero words have
+intersecting supports. For three distinct outer words $x,y,z$,
+some position therefore has both $x-z$ and $y-z$ nonzero.
+Replacing symbols by the 128 inner words separates the middle there,
+whether the endpoints have equal or unequal symbols. Hence
+$\alpha\ge(7/15)(47/105)=47/225$.
+
+This comparison uses an asymptotic sequence of lengths. Theorem~\ref{main}
+holds for the lower limit and uses no algebraic geometry. It gives
+existence by sampling, with no assertion of an efficient deterministic
+construction or of equality of the two limits.
+
+\paragraph{AI assistance and review.}
+ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
+exposition, proof review and verification code.
+
+\begin{thebibliography}{9}\raggedright
+\bibitem{BBGS} A. Bassa, P. Beelen, A. Garcia and H. Stichtenoth,
+\emph{Towers of function fields over non-prime finite fields},
+\href{https://arxiv.org/abs/1202.5922v2}{arXiv:1202.5922v2} (2013).
+\bibitem{survey} U. Chandran S.V., S. Klav\v zar and J. Tuite,
+\emph{The general position problem: a survey},
+\href{https://arxiv.org/abs/2501.19385v5}{arXiv:2501.19385v5} (2026).
+\bibitem{K} S. Klav\v zar, B. Patk\'os, G. Rus and I. G. Yero,
+\emph{On general position sets in Cartesian products},
+\href{https://arxiv.org/abs/1907.04535v4}{arXiv:1907.04535v4} (2021).
+\bibitem{R} H. Randriambololona,
+\emph{$(2,1)$-separating systems beyond the probabilistic bound},
+\href{https://arxiv.org/abs/1010.5764v7}{arXiv:1010.5764v7} (2012).
+\bibitem{YZ} C. Yuan and R. Zhu,
+\emph{Improving the trifference lower bound via non-perfect hashing},
+\href{https://arxiv.org/abs/2611.11262v2}{arXiv:2611.11262v2} (2026).
+\end{thebibliography}
+\end{document}

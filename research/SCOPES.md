@@ -136230,7 +136230,7 @@ A shortened length-47 block gives a general position liminf exponent above 0.209
 
 ### COMB-BINARY-22-UPPER
 
-[At most 81 binary words of length 22 and minimum distance ten](combinatorics/BINARY_22_UPPER.md)
+[At most 81 binary words of length 22 and minimum distance ten](../unpublished/binary-distance-ten/main.tex)
 
 **Exact scope:** Every binary code of length 22 and minimum Hamming distance at least ten has at most 81 words. Equivalently A(21,9) = A(22,10) ≤ 81. No linearity, prescribed encoder or symmetry is required.
 
@@ -136240,11 +136240,11 @@ A shortened length-47 block gives a general position liminf exponent above 0.209
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal integer replay of six incidence types, two inequalities on all 42,046 row profiles and the final spectral comparisons. The proof uses no prior upper bound on A(22,10). The separate paired searches are heuristic. No independent review, formal verification or priority determination.
+**Verification limits:** Internal integer replay of six incidence types, two inequalities on all 42,046 row profiles and the final spectral comparisons. The proof uses no prior upper bound on A(22,10). The separate paired searches are heuristic. No independent review, formal verification or priority determination. The review edition checks the six incidence types using single-vertex classes and the row inequalities with exact rational arithmetic.
 
 ### COMB-BINARY-23-UPPER
 
-[At most 149 binary words of length 23 and minimum distance ten](combinatorics/BINARY_23_UPPER.md)
+[At most 149 binary words of length 23 and minimum distance ten](../unpublished/binary-distance-ten/main.tex)
 
 **Exact scope:** Every binary code of length 23 and minimum Hamming distance at least ten has at most 149 words. Equivalently A(22,9) = A(23,10) ≤ 149. There is no assumption on linearity, encoding, parity or translation kernel.
 
@@ -136254,7 +136254,7 @@ A shortened length-47 block gives a general position liminf exponent above 0.209
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** The self-contained proof counts signed distance-16 neighbors at regular rows. The internal arithmetic replay checks character expansions, integer budgets, congruences, 234 tuples in the rank bound and a formal size-128 distribution. It does not construct a code or formally verify the proof.
+**Verification limits:** The self-contained proof counts signed distance-16 neighbors at regular rows. The internal arithmetic replay checks character expansions, integer budgets, congruences, 234 tuples in the rank bound and a formal size-128 distribution. It does not construct a code or formally verify the proof. The review edition checks the cell residues by enumerating tables modulo four and verifies the rank estimate by a single weighted Cauchy–Schwarz bound.
 
 ### COMB-SEVEN-EXTENSION
 
@@ -138302,7 +138302,7 @@ A shortened length-47 block gives a general position liminf exponent above 0.209
 
 ### COMB-CUBE-RATE
 
-[General position in the hypercube from sixteen pairs of layers](combinatorics/HYPERCUBE.md)
+[General position in the hypercube from sixteen pairs of layers](../unpublished/hypercube-general-position/main.tex)
 
 **Exact scope:** The liminf of log₂ gp(Q_N)/N exceeds 0.20901816672. The length-47 set has 423263232 words and 92319716532523576320 ordered interval triples. Unweighted deletion already gives 0.209017736. Weights 7 and 12 in length 20 suffice to beat (3/50)log₂ 11.
 
@@ -138312,7 +138312,7 @@ A shortened length-47 block gives a general position liminf exponent above 0.209
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Exact internal profile count and rational logarithm bounds. Apply weighted deletion and zero padding. No priority claim.
+**Verification limits:** Exact internal profile count and rational logarithm bounds. Apply weighted deletion and zero padding. No priority claim. A second internal implementation sums directly over 11,648 shortened profiles and brackets the logarithms by outward-rounded binary squaring.
 
 ### COMB-CUBE-QUADRATIC
 
@@ -138363,7 +138363,7 @@ A shortened length-47 block gives a general position liminf exponent above 0.209
 | COMB-BINARY-BAD-PAIR-INDEPENDENCE | claim | proved / complete | For k≥64 and n=ceil((2k−log₂ k+1)/log₂(4/3)), a uniform binary k by n matrix has rank k and linearly independent endpoint occurrences over all unordered disjoint pairs of distinct nonzero messages with positive probability and with failure probability at most (6), exponentially small in k. The pair count divided by its mean tends to one in probability. | [combinatorics/BINARY_ONE_COLUMN.md](combinatorics/BINARY_ONE_COLUMN.md): Counting dependent families and Summing the probabilities, (2)–(6) and variance estimate |
 | COMB-BINARY-MINIMAL-SPANS | claim | proved / partial | In a rank-k generator matrix of a minimal binary code, for each nonzero word the columns on its support span the entire space and the columns off its support span a hyperplane. Each nonzero weight lies between k and n−k+1. | [../unpublished/universal-binary-codes/main.tex](../unpublished/universal-binary-codes/main.tex): Section 4, proof of Lemma 4.2, the support and zero columns; [combinatorics/THETA_DIMENSION_TEN.md](combinatorics/THETA_DIMENSION_TEN.md): Section 1, the two spanning conditions |
 | COMB-BINARY-RADIUS-28 | claim | proved / partial | Every even binary linear code of length 28, dimension ten and distance at least ten containing the all-ones vector has covering radius at most eight. | [combinatorics/THETA_DIMENSION_TEN.md](combinatorics/THETA_DIMENSION_TEN.md): Section 2, covering radius by two shortenings and coset enumeration; [combinatorics/replay/check_binary_ten.cpp](combinatorics/replay/check_binary_ten.cpp): Seed, run and check24 including the final coset test |
-| COMB-CUBE-DELETION | claim | proved / complete | For any nonempty binary n-block C, integer statistic h and r>0, the general position liminf exponent is at least log₂(\|C\|³/V(r))/(2n), weighting each interval triple by r to the power h(x)+h(y)−2h(z). | [combinatorics/HYPERCUBE.md](combinatorics/HYPERCUBE.md): Lemma (Weighted deletion) |
+| COMB-CUBE-DELETION | claim | proved / complete | For any nonempty binary n-block C, integer statistic h and r>0, the general position liminf exponent is at least log₂(\|C\|³/V(r))/(2n), weighting each interval triple by r to the power h(x)+h(y)−2h(z). | [combinatorics/HYPERCUBE.md](combinatorics/HYPERCUBE.md): Lemma (Weighted deletion); [../unpublished/hypercube-general-position/main.tex](../unpublished/hypercube-general-position/main.tex): delete and weight, Lemmas 2 and 4 |
 | COMB-CUBE-PROFILE-FORMULA | claim | proved / complete | At length 48 require distance 20 or 28 to each repeated linear-function word, then shorten one bit. The product of local interval counts, summed with a marked position, gives 96 times the shortened polynomial. | [combinatorics/HYPERCUBE.md](combinatorics/HYPERCUBE.md): Proposition (Block counts), profile inversion and marked position |
 | COMB-TRIFFERENT-AFFINE-FIBRES | claim | proved / complete | For b distinct points spanning a ternary affine space of dimension r, 1≤b≤7, the geometric mean of the three-shift rank bound exceeds β^b(3^(1/3)β)^(b/20). | [combinatorics/PROJECTIVE_TRIFFERENT.md](combinatorics/PROJECTIVE_TRIFFERENT.md): Disjoint short supports in arbitrary dimension, affine basis and product comparison; [combinatorics/replay/check_trifferent_joint.py](combinatorics/replay/check_trifferent_joint.py): geometric_products and check_disjoint |
 | COMB-TRIFFERENT-BASIS | claim | proved / complete | For simple ternary projective sets of m≥1 points and rank k≥2m/3, the mean of 3 to the negative zero-section rank is greater than (√5/3)^m. | [combinatorics/PROJECTIVE_TRIFFERENT.md](combinatorics/PROJECTIVE_TRIFFERENT.md): Rank and short dependencies, basis law and redundant rank increments |

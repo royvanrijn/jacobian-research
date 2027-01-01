@@ -15544,8 +15544,8 @@ A shortened length-47 block gives a general position liminf exponent above 0.209
 | [COMB-KERNEL-GRAPH](combinatorics/KERNEL_DISTANCE.md) | proved | partial | none in declared routes |
 | [COMB-FIVE-22](combinatorics/FIVE_FACTOR_CODES.md) | proved | partial | none in declared routes |
 | [COMB-FIVE-23](combinatorics/FIVE_FACTOR_CODES.md) | proved | complete | none in declared routes |
-| [COMB-BINARY-22-UPPER](combinatorics/BINARY_22_UPPER.md) | proved | complete | none in declared routes |
-| [COMB-BINARY-23-UPPER](combinatorics/BINARY_23_UPPER.md) | proved | complete | none in declared routes |
+| [COMB-BINARY-22-UPPER](../unpublished/binary-distance-ten/main.tex) | proved | complete | none in declared routes |
+| [COMB-BINARY-23-UPPER](../unpublished/binary-distance-ten/main.tex) | proved | complete | none in declared routes |
 | [COMB-SEVEN-EXTENSION](combinatorics/SEVEN_BIT_CODES.md) | proved | partial | none in declared routes |
 | [COMB-SEVEN-COST](combinatorics/SEVEN_BIT_CODES.md) | proved | partial | none in declared routes |
 | [COMB-SEVEN-GROUPS](combinatorics/SEVEN_BIT_CODES.md) | proved | partial | none in declared routes |
@@ -15692,7 +15692,7 @@ A shortened length-47 block gives a general position liminf exponent above 0.209
 | [COMB-SPLIT-READINGS-FOUR](combinatorics/SPLIT_READINGS.md) | proved | complete | none in declared routes |
 | [COMB-SPLIT-READINGS-ADAPTIVE](combinatorics/SPLIT_READINGS.md) | proved | complete | none in declared routes |
 | [COMB-SPLIT-READINGS-CENSUS](combinatorics/SPLIT_READINGS.md) | proved | complete | none in declared routes |
-| [COMB-CUBE-RATE](combinatorics/HYPERCUBE.md) | proved | complete | none in declared routes |
+| [COMB-CUBE-RATE](../unpublished/hypercube-general-position/main.tex) | proved | complete | none in declared routes |
 | [COMB-CUBE-QUADRATIC](combinatorics/HYPERCUBE.md) | proved | partial | none in declared routes |
 | [COMB-CUBE-FINITE](combinatorics/HYPERCUBE.md) | proved | complete | none in declared routes |
 | [COMB-CUBE-COSETS](combinatorics/HYPERCUBE.md) | proved | complete | none in declared routes |
