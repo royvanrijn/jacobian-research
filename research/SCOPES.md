@@ -134725,6 +134725,8 @@ For oddness 2m ≥ 4, a five-flow exists if cyclic connectivity exceeds 5m−4�
 
 With six odd cycles in a factor, two complementary matching edges joining four of them suffice at cyclic connectivity seven. Three edges pairing all six suffice at six, including oddness six with μ₂ = 3. At seven through nine a counterexample of oddness six requires all direct adjacencies among the odd cycles of every minimum factor to lie in a star or triangle.
 
+At oddness six and cyclic connectivity seven through nine, failure requires at least four pairs of marks isolated by cyclic cuts of size eight or ten for every marking of the four-pair theorem. A direct edge forces a four-cycle of ten-cuts. Repeated contacts along one factor cycle give a separate sufficient condition.
+
 One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.
 
 For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.
@@ -137682,6 +137684,34 @@ For odd rank-one twists the halving code is Reed–Muller. At four primes the ei
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Written proof. Internal Python 3.12.3 checks cover the table and cut arithmetic and verify routing on two 50-vertex graphs of cyclic connectivity seven and six. The tests include failures of sizes eleven and six, and both sets of eight choices at three marked edges on the second graph. Minimum oddness is not asserted for the examples.
+
+### COMB-FIVE-FLOW-FOUR-PAIRS
+
+[Four pairs of marks forced by failure at oddness six](combinatorics/FIVE_FLOW_FOUR_PAIRS.md)
+
+**Exact scope:** Connected bridgeless loopless cubic multigraph of cyclic edge-connectivity at least seven with a specified spanning 2-factor F containing exactly six odd cycles. For every marking in Theorem 1 lack of a five-flow requires four distinct pairs on cyclic cuts of size eight or ten closed on R. With a direct edge, all four cross pairs of the other paths require ten-cuts with six complementary matching edges. With no direct edge the matching alternatives in Theorem 1 hold. In either case the candidate cuts satisfy (4).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. Internal Python 3.12.3 checks enumerate cuts using verified spanning trees and test eight sign choices on each of four graphs of cyclic connectivity at least seven. The factors have six odd cycles, without a claim of minimum oddness. No proof step depends on the examples.
+
+### COMB-FIVE-FLOW-CONTACTS
+
+[Five-flows from repeated contacts with the odd cycles](combinatorics/FIVE_FLOW_FOUR_PAIRS.md)
+
+**Exact scope:** Connected bridgeless loopless cubic multigraph of cyclic edge-connectivity at least seven with a specified spanning 2-factor F containing exactly six odd cycles. Every alternating sign test passes if an even factor cycle has eight disjoint subpaths each contacting all six odd cycles, or an odd cycle has ten each contacting the other five. The table lowers the counts to seven and nine if the other odd cycles have at most eleven exits each, and to eight for an odd centre with at most nine exits at each other odd cycle.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. Internal Python 3.12.3 checks enumerate cuts using verified spanning trees and test eight sign choices on each of four graphs of cyclic connectivity at least seven. The factors have six odd cycles, without a claim of minimum oddness. No proof step depends on the examples.
 
 ### COMB-ODD-ORIENTATION
 
