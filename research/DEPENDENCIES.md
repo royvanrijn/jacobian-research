@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 25361 claim/source nodes, 19937 implication rules and 157 documented equivalence components. conditional: 316; falsified: 56; open: 1063; proved: 23926.
+The graph contains 25365 claim/source nodes, 19941 implication rules and 157 documented equivalence components. conditional: 316; falsified: 56; open: 1063; proved: 23930.
 
 The complete endpoint inventory contains 1279 records. Curated topic obligation lists omit 162 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -15465,6 +15465,8 @@ On every negative three-cycle prime at 431, eight translations per four-space at
 
 For zero-offset pools at 431 the good even subproducts have the full labelled interlace law. More than three quarters implies all. The typical fraction has a Gaussian limit after rescaling. At full qualification the multiquadratic group has binary length m·2^(m−1) for m≥2. The invariant factors are uniform through four primes. Five primes give exactly eleven types, determined by (23)–(25) from compatible rational cochains. Formula (19) still applies beyond five.
 
+Every binary matroid occurs on one 431 twist family. The four-Selmer images give the Tutte exponents and all minors. Over one real quadratic field, twice the connectivity counts exact order-four factors in the finite part of two-primary Sha. Signed eight-Selmer images give flow tests. The four-colour criterion still requires strict positivity.
+
 One moving prime gives quantum stabilizer codes up to the Gilbert–Varshamov rate. Fix the binary code first. At 431 the full pairing and the pair readings each work on any edgeless pool, with relative success density tending to one. The shorter simultaneous cutoff uses Dedekind GRH.
 
 For a preselected zero-offset pool at 431, clique counts on at most 2k vertices give two possible maximal qualifying sizes near k=2log₂ M−2log₂log₂ M+O(1) in the stated ranges. Almost every eligible q gives rank zero with exact two-primary order in degree 2^(√((log₂ X)/2)+O(1)) on Dedekind GRH with O(M²)-bit primes. Unconditional constructions give shorter prefixes or degree 2^(√(log₂ X)+O(1)) on specially chosen blocks with much larger allowed heights. Prior choice by itself is insufficient.
@@ -15682,6 +15684,10 @@ For single higher bits with one moving prime and O(√n) fixed primes, random re
 | [COMB-THETA-THREE-CYCLE-DENSITY](combinatorics/THETA_THREE_CYCLES.md) | proved | partial | none in declared routes |
 | [COMB-THETA-THREE-CYCLE-CERTIFICATE](combinatorics/THETA_THREE_CYCLES.md) | proved | partial | none in declared routes |
 | [COMB-INTERLACE-TWISTS](combinatorics/ARITHMETIC_INTERLACE.md) | proved | partial | none in declared routes |
+| [COMB-SELMER-MATROID-MINORS](combinatorics/SELMER_MATROIDS.md) | proved | partial | none in declared routes |
+| [COMB-SELMER-MATROID-TRACES](combinatorics/SELMER_MATROIDS.md) | proved | partial | none in declared routes |
+| [COMB-SELMER-MATROID-FLOWS](combinatorics/SELMER_MATROIDS.md) | proved | partial | none in declared routes |
+| [COMB-SELMER-MATROID-TRIANGLE](combinatorics/SELMER_MATROIDS.md) | proved | partial | none in declared routes |
 | [COMB-INTERLACE-EXTREMA](combinatorics/ARITHMETIC_INTERLACE.md) | proved | partial | none in declared routes |
 | [COMB-INTERLACE-GAUSSIAN](combinatorics/ARITHMETIC_INTERLACE.md) | proved | partial | none in declared routes |
 | [COMB-INTERLACE-GROWING](combinatorics/ARITHMETIC_INTERLACE.md) | proved | partial | none in declared routes |
@@ -16384,7 +16390,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 86 routes (543 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 86 routes (547 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

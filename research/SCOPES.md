@@ -134714,6 +134714,8 @@ On every negative three-cycle prime at 431, eight translations per four-space at
 
 For zero-offset pools at 431 the good even subproducts have the full labelled interlace law. More than three quarters implies all. The typical fraction has a Gaussian limit after rescaling. At full qualification the multiquadratic group has binary length m·2^(m−1) for m≥2. The invariant factors are uniform through four primes. Five primes give exactly eleven types, determined by (23)–(25) from compatible rational cochains. Formula (19) still applies beyond five.
 
+Every binary matroid occurs on one 431 twist family. The four-Selmer images give the Tutte exponents and all minors. Over one real quadratic field, twice the connectivity counts exact order-four factors in the finite part of two-primary Sha. Signed eight-Selmer images give flow tests. The four-colour criterion still requires strict positivity.
+
 One moving prime gives quantum stabilizer codes up to the Gilbert–Varshamov rate. Fix the binary code first. At 431 the full pairing and the pair readings each work on any edgeless pool, with relative success density tending to one. The shorter simultaneous cutoff uses Dedekind GRH.
 
 For a preselected zero-offset pool at 431, clique counts on at most 2k vertices give two possible maximal qualifying sizes near k=2log₂ M−2log₂log₂ M+O(1) in the stated ranges. Almost every eligible q gives rank zero with exact two-primary order in degree 2^(√((log₂ X)/2)+O(1)) on Dedekind GRH with O(M²)-bit primes. Unconditional constructions give shorter prefixes or degree 2^(√(log₂ X)+O(1)) on specially chosen blocks with much larger allowed heights. Prior choice by itself is insufficient.
@@ -137649,6 +137651,62 @@ For single higher bits with one moving prime and O(√n) fixed primes, random re
 **Current blockers:** none in declared routes.
 
 **Verification limits:** The rank and group law uses only the signed comparison. The additional Fourier reading uses the separate ordinary theorem.
+
+### COMB-SELMER-MATROID-MINORS
+
+[Tutte polynomials and all minors from four-Selmer images](combinatorics/SELMER_MATROIDS.md)
+
+**Exact scope:** For every finite systematic binary matroid, one all-support zero-offset pool at 431 realizes its labelled fundamental matrix on a relative 2^(−binom(m,2)) of negative three-cycle primes for m≥1. The two parts of the liftable classes give nullity and corank. All minors use subquotients of those images. Dual complementation uses the same twist and bases are precisely the good supports.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof using the arithmetic interlace theorem. Coefficient positivity here is the combinatorial deletion–contraction proof with Selmer tests.
+
+### COMB-SELMER-MATROID-TRACES
+
+[Second pairings and exact order-four factors measure matroid connectivity](combinatorics/SELMER_MATROIDS.md)
+
+**Exact scope:** For every nonempty pool realizing Theorem 1, the common real quadratic field obtained by adjoining the square root of the full product gives the exact signed trace sequence (4) at every finite two-power level. The higher forms split as orthogonal sums one level lower. The second forms add under symmetric difference. Their ranks and the multiplicities of cyclic order-four factors in the finite part of two-primary Sha are 2(r(X)+r(complement X)−r), with no rank or finiteness hypothesis.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. The trace argument uses the full residual Selmer space over the quadratic field, adjunction and the left kernel at every level. No numerical eight-descent is asserted.
+
+### COMB-SELMER-MATROID-FLOWS
+
+[Flows and cuts from simultaneous eight-Selmer lifting tests](combinatorics/SELMER_MATROIDS.md)
+
+**Exact scope:** For the same field and nonempty pool, signed images for the empty index and m singletons recover every cycle and cocycle constraint in common residual cohomology. Tuples avoiding the indicated subspaces count flows over binary vector groups. The unsigned exclusion works for loopless graphs. The signed version allows loops and recovers the binary matroid Penrose polynomial.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof. This gives a four-colour criterion and a nonnegative count. Universal strict positivity for bridgeless plane graphs is not proved by the argument.
+
+### COMB-SELMER-MATROID-TRIANGLE
+
+[A triangle over Q(√130013) and an obstruction on odd supports](combinatorics/SELMER_MATROIDS.md)
+
+**Exact scope:** The primes 13, 73 and 137 have zero offsets on every support and give the triangle at 647. The −84118411 twist has rank one over Q and Q(√130013), with two-primary Sha respectively C₂² and C₄². The even-certified pool 13,181,241,653 has lifting dimension one on its first triple at 463 although its pair matrix there predicts three.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Sage 10.9 and g++ 13.3.0 replay of fifteen coefficients, three points, the eight offsets and a failing triple, with binary controls on 1,303 systematic matrices through six elements. The point search used PARI/GP 2.15.4. The number field conclusion uses the trace theorem. The pair readings require the internal ordinary comparison.
 
 ### COMB-INTERLACE-EXTREMA
 

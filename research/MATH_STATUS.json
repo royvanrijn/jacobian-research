@@ -209081,6 +209081,129 @@
           ]
         },
         {
+          "id": "COMB-SELMER-MATROID-MINORS",
+          "title": "Tutte polynomials and all minors from four-Selmer images",
+          "state": "proved",
+          "scope": "For every finite systematic binary matroid, one all-support zero-offset pool at 431 realizes its labelled fundamental matrix on a relative 2^(−binom(m,2)) of negative three-cycle primes for m≥1. The two parts of the liftable classes give nullity and corank. All minors use subquotients of those images. Dual complementation uses the same twist and bases are precisely the good supports.",
+          "canonical_source": "combinatorics/SELMER_MATROIDS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof using the arithmetic interlace theorem. Coefficient positivity here is the combinatorial deletion–contraction proof with Selmer tests.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "combinatorics/SELMER_MATROIDS.md",
+              "sha256": "af4e7030eda8ef09508906bb7b7ccbb94da827bbf6e9cb107b913b0945944cbf",
+              "locator": "Theorem 1, (1)–(3) and Deletion, contraction and coefficient positivity"
+            }
+          ]
+        },
+        {
+          "id": "COMB-SELMER-MATROID-TRACES",
+          "title": "Second pairings and exact order-four factors measure matroid connectivity",
+          "state": "proved",
+          "scope": "For every nonempty pool realizing Theorem 1, the common real quadratic field obtained by adjoining the square root of the full product gives the exact signed trace sequence (4) at every finite two-power level. The higher forms split as orthogonal sums one level lower. The second forms add under symmetric difference. Their ranks and the multiplicities of cyclic order-four factors in the finite part of two-primary Sha are 2(r(X)+r(complement X)−r), with no rank or finiteness hypothesis.",
+          "canonical_source": "combinatorics/SELMER_MATROIDS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. The trace argument uses the full residual Selmer space over the quadratic field, adjunction and the left kernel at every level. No numerical eight-descent is asserted.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "combinatorics/SELMER_MATROIDS.md",
+              "sha256": "af4e7030eda8ef09508906bb7b7ccbb94da827bbf6e9cb107b913b0945944cbf",
+              "locator": "Theorem 2, (4)–(6), Proof of the trace sequence and Proof of the pairing and multiplicity formulas"
+            }
+          ]
+        },
+        {
+          "id": "COMB-SELMER-MATROID-FLOWS",
+          "title": "Flows and cuts from simultaneous eight-Selmer lifting tests",
+          "state": "proved",
+          "scope": "For the same field and nonempty pool, signed images for the empty index and m singletons recover every cycle and cocycle constraint in common residual cohomology. Tuples avoiding the indicated subspaces count flows over binary vector groups. The unsigned exclusion works for loopless graphs. The signed version allows loops and recovers the binary matroid Penrose polynomial.",
+          "canonical_source": "combinatorics/SELMER_MATROIDS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof. This gives a four-colour criterion and a nonnegative count. Universal strict positivity for bridgeless plane graphs is not proved by the argument.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "combinatorics/SELMER_MATROIDS.md",
+              "sha256": "af4e7030eda8ef09508906bb7b7ccbb94da827bbf6e9cb107b913b0945944cbf",
+              "locator": "Theorem 3, (7)–(9), the unsigned test, plane duality and the Penrose formula"
+            }
+          ]
+        },
+        {
+          "id": "COMB-SELMER-MATROID-TRIANGLE",
+          "title": "A triangle over Q(√130013) and an obstruction on odd supports",
+          "state": "proved",
+          "scope": "The primes 13, 73 and 137 have zero offsets on every support and give the triangle at 647. The −84118411 twist has rank one over Q and Q(√130013), with two-primary Sha respectively C₂² and C₄². The even-certified pool 13,181,241,653 has lifting dimension one on its first triple at 463 although its pair matrix there predicts three.",
+          "canonical_source": "combinatorics/SELMER_MATROIDS.md",
+          "checker": "combinatorics/replay/check_selmer_matroids.py",
+          "artifact_hash": "sha256:1876b261d4f41d314df84adffad2937d860b36456678d881bc0de54ebc0a43a3",
+          "evidence": [
+            "combinatorics/replay/check_selmer_matroids.py"
+          ],
+          "proof_type": "written with finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal Sage 10.9 and g++ 13.3.0 replay of fifteen coefficients, three points, the eight offsets and a failing triple, with binary controls on 1,303 systematic matrices through six elements. The point search used PARI/GP 2.15.4. The number field conclusion uses the trace theorem. The pair readings require the internal ordinary comparison.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "combinatorics/SELMER_MATROIDS.md",
+              "sha256": "af4e7030eda8ef09508906bb7b7ccbb94da827bbf6e9cb107b913b0945944cbf",
+              "locator": "Proposition 4, the point and coefficient tables, odd-support obstruction and verification"
+            },
+            {
+              "path": "combinatorics/replay/check_selmer_matroids.py",
+              "sha256": "1876b261d4f41d314df84adffad2937d860b36456678d881bc0de54ebc0a43a3",
+              "locator": "point_bits, certificate, check_matrix and the full loop through six labels"
+            },
+            {
+              "path": "combinatorics/replay/check_code_theta.py",
+              "sha256": "90ce54434b7740c2c895582a4fb7c15e18c8e2649392994a22aec9dd8bc22b05",
+              "locator": "direct_counts"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_prime_spin.py",
+              "sha256": "1821b4b399de8b2dbbff70c130b5feb24e6b7e86f184c19ab12ce93ad06f56b5",
+              "locator": "ternary and forms"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_raised_brandt.py",
+              "sha256": "e5450c5e09d41c786320d563f37735bf26a6450389357effd485ea6265221603",
+              "locator": "ideals, hom and lattices"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
+              "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe",
+              "locator": "root, count and main"
+            }
+          ]
+        },
+        {
           "id": "COMB-INTERLACE-EXTREMA",
           "title": "Sharp three-quarter rigidity and the masses of all extremizers",
           "state": "proved",
@@ -213698,6 +213821,7 @@
         "Shortening a six-variable bent family gives a general position liminf exponent above 0.21367980292. The length-47 construction gives 0.20901816672 separately. The new unweighted cutoff is impossible at length 14 and size 128. At length 16 and size 256 the cutoff of 7928 remains open. Quadratic encoders attain limsup rate at least 47/225.",
         "On every negative three-cycle prime at 431, eight translations per four-space attain limiting relative distance 105/256 at rate 1/128. Every fixed order s≥2 attains Δₛ at rate 2⁻²¹ with a square-root pool. The infinite product is the supremum. Attainment is proved with any diverging multiplier on √n, and remains open with a bounded multiplier.",
         "For zero-offset pools at 431 the good even subproducts have the full labelled interlace law. More than three quarters implies all. The typical fraction has a Gaussian limit after rescaling. At full qualification the multiquadratic group has binary length m·2^(m−1) for m≥2. The invariant factors are uniform through four primes. Five primes give exactly eleven types, determined by (23)–(25) from compatible rational cochains. Formula (19) still applies beyond five.",
+        "Every binary matroid occurs on one 431 twist family. The four-Selmer images give the Tutte exponents and all minors. Over one real quadratic field, twice the connectivity counts exact order-four factors in the finite part of two-primary Sha. Signed eight-Selmer images give flow tests. The four-colour criterion still requires strict positivity.",
         "One moving prime gives quantum stabilizer codes up to the Gilbert–Varshamov rate. Fix the binary code first. At 431 the full pairing and the pair readings each work on any edgeless pool, with relative success density tending to one. The shorter simultaneous cutoff uses Dedekind GRH.",
         "For a preselected zero-offset pool at 431, clique counts on at most 2k vertices give two possible maximal qualifying sizes near k=2log₂ M−2log₂log₂ M+O(1) in the stated ranges. Almost every eligible q gives rank zero with exact two-primary order in degree 2^(√((log₂ X)/2)+O(1)) on Dedekind GRH with O(M²)-bit primes. Unconditional constructions give shorter prefixes or degree 2^(√(log₂ X)+O(1)) on specially chosen blocks with much larger allowed heights. Prior choice by itself is insufficient.",
         "For single higher bits with one moving prime and O(√n) fixed primes, random restrictions cost j√(2k) to leading order between successive rank probabilities at the rates of S6. Third bits cost one unit above 105/256 and two above 3885/8192 through the next threshold under S10. A common pair realizes planes, so general third bits reach 63/128 at two units. S9 gives unconditional sharp intervals. The intervening bands remain open for arbitrary selectors."
@@ -915137,6 +915261,74 @@
         }
       },
       {
+        "id": "RULE-COMB-SELMER-MATROID-MINORS",
+        "premises": [
+          "COMB-INTERLACE-TWISTS"
+        ],
+        "conclusion": "COMB-SELMER-MATROID-MINORS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/SELMER_MATROIDS.md",
+          "sha256": "af4e7030eda8ef09508906bb7b7ccbb94da827bbf6e9cb107b913b0945944cbf",
+          "locator": "Theorem 1, (1)–(3) and Deletion, contraction and coefficient positivity"
+        }
+      },
+      {
+        "id": "RULE-COMB-SELMER-MATROID-TRACES",
+        "premises": [
+          "COMB-SELMER-MATROID-MINORS",
+          "COMB-CT-SIGNED-THREE-CYCLES",
+          "EXT-HECKE-CT-SUM-INTERSECTION",
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "EXT-HECKE-FOUR-SELMER-RADICAL"
+        ],
+        "conclusion": "COMB-SELMER-MATROID-TRACES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/SELMER_MATROIDS.md",
+          "sha256": "af4e7030eda8ef09508906bb7b7ccbb94da827bbf6e9cb107b913b0945944cbf",
+          "locator": "Theorem 2, (4)–(6), Proof of the trace sequence and Proof of the pairing and multiplicity formulas"
+        }
+      },
+      {
+        "id": "RULE-COMB-SELMER-MATROID-FLOWS",
+        "premises": [
+          "COMB-SELMER-MATROID-MINORS",
+          "COMB-SELMER-MATROID-TRACES"
+        ],
+        "conclusion": "COMB-SELMER-MATROID-FLOWS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/SELMER_MATROIDS.md",
+          "sha256": "af4e7030eda8ef09508906bb7b7ccbb94da827bbf6e9cb107b913b0945944cbf",
+          "locator": "Theorem 3, (7)–(9), the unsigned test, plane duality and the Penrose formula"
+        }
+      },
+      {
+        "id": "RULE-COMB-SELMER-MATROID-TRIANGLE",
+        "premises": [
+          "COMB-SELMER-MATROID-MINORS",
+          "COMB-SELMER-MATROID-TRACES",
+          "COMB-SELMER-MATROID-FLOWS",
+          "COMB-CT-SIGNED-THREE-CYCLES",
+          "COMB-THETA-THREE-CYCLE-PFAFFIANS",
+          "COMB-THETA-THREE-CYCLE-CERTIFICATE",
+          "COMB-THETA-RADO",
+          "COMB-CODE-THETA-FORM"
+        ],
+        "conclusion": "COMB-SELMER-MATROID-TRIANGLE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/SELMER_MATROIDS.md",
+          "sha256": "af4e7030eda8ef09508906bb7b7ccbb94da827bbf6e9cb107b913b0945944cbf",
+          "locator": "Proposition 4, the point and coefficient tables, odd-support obstruction and verification"
+        }
+      },
+      {
         "id": "RULE-COMB-INTERLACE-EXTREMA",
         "premises": [
           "COMB-INTERLACE-TWISTS",
@@ -1043734,6 +1043926,14 @@
                 "ARITH-HECKE-HEIGHT-OPPOSITE-ROWS",
                 "ARITH-HECKE-HEIGHT-TOWER-SELMER"
               ]
+            },
+            {
+              "path": "combinatorics/SELMER_MATROIDS.md",
+              "locator": "Theorem 2, proof of (4). Theorem 1.3 and Example 1.4 for the left kernel with kernel A[2] and quotient A[2^j].",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-SELMER-MATROID-TRACES"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1047908,6 +1048108,14 @@
               "nodes": [
                 "ARITH-HECKE-HEIGHT-OPPOSITE-ROWS",
                 "ARITH-HECKE-HEIGHT-TOWER-SELMER"
+              ]
+            },
+            {
+              "path": "combinatorics/SELMER_MATROIDS.md",
+              "locator": "Theorem 2, (4)–(5). Equation (8.4) and the restriction sequence, Corollary 4.9(1)–(2) for the two Kummer sequences.",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-SELMER-MATROID-TRACES"
               ]
             }
           ]
@@ -1079816,6 +1080024,75 @@
               "role": "context",
               "nodes": [
                 "COMB-CT-QUANTUM-GV"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-BRIJDER-HOOGEBOOM-WEIGHTED",
+          "title": "Interlace Polynomials for Multimatroids and Delta-Matroids",
+          "citation": "Robert Brijder and Hendrik Jan Hoogeboom, arXiv:1010.4678v6, Theorem 24.",
+          "urls": [
+            "https://arxiv.org/pdf/1010.4678#page=18"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Theorem 24 and proof on pp. 18–19 identify the distance to a basis with the sum of nullity and corank for arbitrary matroids and give the weighted Tutte identity.",
+          "uses": [
+            {
+              "path": "combinatorics/SELMER_MATROIDS.md",
+              "locator": "Verification and comparison. Theorem 24 and proof on pp. 18–19 identify the distance to a basis with the sum of nullity and corank for arbitrary matroids and give the weighted Tutte identity.",
+              "role": "context",
+              "nodes": [
+                "COMB-SELMER-MATROID-MINORS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-OUM-CUT-RANK",
+          "title": "Rank-width and vertex-minors",
+          "citation": "Sang-il Oum, Journal of Combinatorial Theory, Series B 95 (2005), 79–100. Proposition 3.1 in the linked version.",
+          "urls": [
+            "https://mathsci.kaist.ac.kr/~sangil/pdf/vertexminor.pdf#page=7"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Proposition 3.1 and its block-rank proof for the binary matroid of a bipartite graph. Oum adds one in the connectivity function.",
+          "uses": [
+            {
+              "path": "combinatorics/SELMER_MATROIDS.md",
+              "locator": "Verification and comparison. Proposition 3.1 and its block-rank proof for the binary matroid of a bipartite graph. Oum adds one in the connectivity function.",
+              "role": "context",
+              "nodes": [
+                "COMB-SELMER-MATROID-TRACES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-ELLIS-MONAGHAN-MOFFATT-TOPOLOGICAL",
+          "title": "Evaluations of topological Tutte polynomials",
+          "citation": "Joanna A. Ellis-Monaghan and Iain Moffatt, arXiv:1108.3321v3, Theorems 4.2 and 5.4.",
+          "urls": [
+            "https://arxiv.org/pdf/1108.3321#page=11"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Theorem 4.2 on medial valuations for embedded graphs, Proposition 4.3 on the specializations and Theorem 5.4 on the Petrie dual of a connected loopless plane graph, including the four-colour reduction.",
+          "uses": [
+            {
+              "path": "combinatorics/SELMER_MATROIDS.md",
+              "locator": "Verification and comparison. Theorem 4.2 on medial valuations for embedded graphs, Proposition 4.3 on the specializations and Theorem 5.4 on the Petrie dual of a connected loopless plane graph, including the four-colour reduction.",
+              "role": "context",
+              "nodes": [
+                "COMB-SELMER-MATROID-FLOWS"
               ]
             }
           ]
@@ -1477858,6 +1478135,90 @@
           ],
           "gaps": [],
           "explanation": "Ten pair descents at q=3, all five-vertex graphs with repetition dual and the individual and aggregate counts for every space through four vertices.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/SELMER_MATROIDS.md",
+          "sha256": "af4e7030eda8ef09508906bb7b7ccbb94da827bbf6e9cb107b913b0945944cbf",
+          "role": "proof",
+          "claims": [
+            "COMB-SELMER-MATROID-MINORS",
+            "COMB-SELMER-MATROID-TRACES",
+            "COMB-SELMER-MATROID-FLOWS",
+            "COMB-SELMER-MATROID-TRIANGLE"
+          ],
+          "dependencies": [
+            "COMB-INTERLACE-TWISTS",
+            "COMB-SELMER-MATROID-MINORS",
+            "COMB-CT-SIGNED-THREE-CYCLES",
+            "EXT-HECKE-CT-SUM-INTERSECTION",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "COMB-SELMER-MATROID-TRACES",
+            "COMB-SELMER-MATROID-FLOWS",
+            "COMB-THETA-THREE-CYCLE-PFAFFIANS",
+            "COMB-THETA-THREE-CYCLE-CERTIFICATE",
+            "COMB-THETA-RADO",
+            "COMB-CODE-THETA-FORM"
+          ],
+          "gaps": [],
+          "explanation": "Rational lifting spaces and minors, quadratic trace descent, the connectivity and flow identities, and a triangle with an odd-support control.",
+          "statements": [
+            {
+              "locator": "Theorem 1 (The Tutte sum and all minors).",
+              "kind": "theorem",
+              "line": 54,
+              "title": "Theorem 1 (The Tutte sum and all minors).",
+              "nodes": [
+                "COMB-SELMER-MATROID-MINORS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 2 (Signed traces and the second pairing).",
+              "kind": "theorem",
+              "line": 154,
+              "title": "Theorem 2 (Signed traces and the second pairing).",
+              "nodes": [
+                "COMB-SELMER-MATROID-TRACES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 3 (Single-element tests).",
+              "kind": "theorem",
+              "line": 291,
+              "title": "Theorem 3 (Single-element tests).",
+              "nodes": [
+                "COMB-SELMER-MATROID-FLOWS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition 4 (A three-prime certificate).",
+              "kind": "proposition",
+              "line": 378,
+              "title": "Proposition 4 (A three-prime certificate).",
+              "nodes": [
+                "COMB-SELMER-MATROID-TRIANGLE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_selmer_matroids.py",
+          "sha256": "1876b261d4f41d314df84adffad2937d860b36456678d881bc0de54ebc0a43a3",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "COMB-SELMER-MATROID-MINORS",
+            "COMB-SELMER-MATROID-TRACES",
+            "COMB-SELMER-MATROID-FLOWS",
+            "COMB-SELMER-MATROID-TRIANGLE"
+          ],
+          "gaps": [],
+          "explanation": "Direct counts and point witnesses for the two triples. Binary checks of the rank, intersection, radical and flow identities through six labels.",
           "statements": []
         }
       ]
