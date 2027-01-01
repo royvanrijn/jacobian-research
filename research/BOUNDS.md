@@ -1787,6 +1787,9 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | COMB-CT-SIGNED-THREE-CYCLES | proved | Governing field degree | Signed three-cycle changes for m marked vertices and b independent parities including i to detect the negative sign | exact: 12·4^m·2^b |  |
 | COMB-THETA-THREE-CYCLE-PLANES | proved | Factors per plane reading | All planes in binary dimension t≥2, principal core with shared helpers and one negative three-cycle prime | upper: 2t−1 |  |
 | COMB-THETA-THREE-CYCLE-DENSITY | proved | Maximum uniform sample density | Full raw entry matrix on m≥4 fixed edgeless P₁ primes with unrestricted selection of the moving prime | exact: 1/6 |  |
+| COMB-INTERLACE-EXTREMA | proved | Largest nonperfect good fraction | Zero-offset negative three-cycle family with m≥3, even supports including the empty set | exact: 3/4 |  |
+| COMB-INTERLACE-FIELD | proved | Binary length of the field two-primary Sha | All even twists good, m≥2 in the zero-offset 431 family | exact: m·2^(m−1) |  |
+| COMB-INTERLACE-DIVISORS | proved | Exponent of the field two-primary Sha | All even twists good, m≥3 in the zero-offset 431 family | upper: 2^(m−ceil((m−3)/4)) |  |
 | COMB-CT-REVERSE-CHARACTER | proved | Character field degree | A single fixed mask and corrected class in the reverse test | exact: 12 |  |
 | COMB-CT-REVERSE-CHARACTER | proved | Product character conductor times absolute base discriminant | Nonempty support T and left mask J including pivot in the old support when used | upper: (2·431·192 P_J P_T)^24 |  |
 | COMB-CT-SHORT-WITNESSES | proved | Moving prime bit length | Sufficiently large k, 0≤g≤k integral, L=ceil(log₂ k), either pairing sample | upper: k+g+10 log₂ k+O(1) |  |

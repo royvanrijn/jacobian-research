@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 25325 claim/source nodes, 19907 implication rules and 157 documented equivalence components. conditional: 315; falsified: 55; open: 1060; proved: 23895.
+The graph contains 25334 claim/source nodes, 19914 implication rules and 157 documented equivalence components. conditional: 315; falsified: 55; open: 1061; proved: 23903.
 
-The complete endpoint inventory contains 1275 records. Curated topic obligation lists omit 162 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 1276 records. Curated topic obligation lists omit 162 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -38,10 +38,10 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Dixmier and Weyl algebras | 33 | 8 | 2 | 23 | 1 | 11 |
 | Meridional rank | 26 | 3 | 3 | 20 | 4 | 4 |
 | Arithmetic fibres, discriminants and restricted-prime sums | 714 | 156 | 3 | 555 | 72 | 342 |
-| Combinatorics | 29 | 1 | 4 | 24 | 3 | 13 |
+| Combinatorics | 30 | 1 | 4 | 25 | 3 | 14 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
 | Set theory and determinacy | 6 | 0 | 0 | 6 | 0 | 3 |
-| **Distinct endpoints** | 1275 | 321 | 34 | 920 | 162 | 520 |
+| **Distinct endpoints** | 1276 | 321 | 34 | 921 | 162 | 521 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -15327,7 +15327,7 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
-**Computed obligation progress:** 3 falsified; 21 open.
+**Computed obligation progress:** 3 falsified; 22 open.
 
 Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.
 
@@ -15446,6 +15446,8 @@ The rank-four weights give a strict comparison at every positively charged verte
 Shortening a six-variable bent family gives a general position liminf exponent above 0.21367980292. The length-47 construction gives 0.20901816672 separately. The new unweighted cutoff is impossible at length 14 and size 128. At length 16 and size 256 the cutoff of 7928 remains open. Quadratic encoders attain limsup rate at least 47/225.
 
 On every negative three-cycle prime at 431, eight translations per four-space attain limiting relative distance 105/256 at rate 1/128. Every fixed order s≥2 attains Δₛ at rate 2⁻²¹ with a square-root pool. The infinite product is the supremum. Attainment is proved with any diverging multiplier on √n, and remains open with a bounded multiplier.
+
+For zero-offset pools at 431 the good even subproducts have the full labelled interlace law. More than three quarters implies all. The typical fraction has a Gaussian limit after rescaling. At full qualification the multiquadratic group has binary length m·2^(m−1) for m≥2. The invariant-factor formula uses proper-subfield data, with a uniform list through four primes.
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
@@ -15654,6 +15656,13 @@ On every negative three-cycle prime at 431, eight translations per four-space at
 | [COMB-THETA-THREE-CYCLE-PLANES](combinatorics/THETA_THREE_CYCLES.md) | proved | partial | none in declared routes |
 | [COMB-THETA-THREE-CYCLE-DENSITY](combinatorics/THETA_THREE_CYCLES.md) | proved | partial | none in declared routes |
 | [COMB-THETA-THREE-CYCLE-CERTIFICATE](combinatorics/THETA_THREE_CYCLES.md) | proved | partial | none in declared routes |
+| [COMB-INTERLACE-TWISTS](combinatorics/ARITHMETIC_INTERLACE.md) | proved | partial | none in declared routes |
+| [COMB-INTERLACE-EXTREMA](combinatorics/ARITHMETIC_INTERLACE.md) | proved | partial | none in declared routes |
+| [COMB-INTERLACE-GAUSSIAN](combinatorics/ARITHMETIC_INTERLACE.md) | proved | partial | none in declared routes |
+| [COMB-INTERLACE-GROWING](combinatorics/ARITHMETIC_INTERLACE.md) | proved | partial | none in declared routes |
+| [COMB-INTERLACE-FIELD](combinatorics/ARITHMETIC_INTERLACE.md) | proved | partial | none in declared routes |
+| [COMB-INTERLACE-DIVISORS](combinatorics/ARITHMETIC_INTERLACE.md) | proved | partial | none in declared routes |
+| [COMB-INTERLACE-OCTIC](combinatorics/ARITHMETIC_INTERLACE.md) | proved | partial | none in declared routes |
 | [COMB-CT-REVERSE-CHARACTER](combinatorics/MINOR_HEIGHTS.md) | proved | partial | none in declared routes |
 | [COMB-CT-SHORT-WITNESSES](combinatorics/MINOR_HEIGHTS.md) | proved | partial | none in declared routes |
 | [COMB-CT-ALL-CUTOFFS-GRH](combinatorics/MINOR_HEIGHTS.md) | conditional | partial | Dedekind GRH for the Galois fields used in the forward and reverse prime counts (open) |
@@ -15791,6 +15800,7 @@ On every negative three-cycle prime at 431, eight translations per four-space at
 | GAP-COMB-CT-FIXED-COUNTING-HEIGHT | mathematical | open | partial | For k=binom(t,2), can one fixed ordered list of t vertices with O(k) bits per prime realize every actual first pairing matrix among the first O(2^k) eligible primes, with quantitative pointwise balance? The exact matching at the counting bound chooses vertices as a function of the sampled prime. | GAP-COMB-CT-FIXED-COUNTING-HEIGHT (open) |
 | GAP-COMB-CUBE-SMALL-INTERVALS | mathematical | open | partial | Is there a length-16 set of 256 words with at most 7928 distinct interval triples, counting endpoint order once? | GAP-COMB-CUBE-SMALL-INTERVALS (open) |
 | GAP-COMB-CUBE-SMALL-SEPARATION | mathematical | open | partial | Is gp(Q₁₆) at least 169 or gp(Q₁₇) at least 256? | GAP-COMB-CUBE-SMALL-SEPARATION (open) |
+| GAP-COMB-INTERLACE-UNIVERSAL-DIVISORS | mathematical | open | partial | In the all-good case for m≥5, are the two-primary invariant factors over the even-product field determined by m alone? Formula (19) uses additional readings over proper subfields. | GAP-COMB-INTERLACE-UNIVERSAL-DIVISORS (open) |
 | GAP-COMB-KEMPE-ADJACENT | mathematical | open | partial | Without a catalogue or the Four Colour Theorem, on every simple sphere triangulation after the small separator reductions with four-colourable contractions, find some edge of type 5,5 or 5,6 and a Kempe class of the double deletion containing both a transfer and a filling. | GAP-COMB-KEMPE-ADJACENT (open) |
 | GAP-COMB-KEMPE-PRESCRIBED | mathematical | falsified | complete | For every simple sphere triangulation and degree-five vertex, every trapped Kempe class on the deletion supplies at most three cuts whose sum extends to a first bit of a proper four-colouring. | none in declared routes |
 | GAP-COMB-KERNEL-AFFINE | mathematical | open | partial | Can uniform four-prime readings on one affine restriction and O(√n) primes attain every 0<R<min(1/2,1−H₂(δ)) for 0<δ<1/2 with full affine span and trivial translation kernel? | GAP-COMB-KERNEL-AFFINE (open) |
@@ -16340,7 +16350,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 86 routes (519 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 86 routes (528 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

@@ -134442,7 +134442,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
-**Computed obligation progress:** 3 falsified; 21 open.
+**Computed obligation progress:** 3 falsified; 22 open.
 
 Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.
 
@@ -134561,6 +134561,8 @@ The rank-four weights give a strict comparison at every positively charged verte
 Shortening a six-variable bent family gives a general position liminf exponent above 0.21367980292. The length-47 construction gives 0.20901816672 separately. The new unweighted cutoff is impossible at length 14 and size 128. At length 16 and size 256 the cutoff of 7928 remains open. Quadratic encoders attain limsup rate at least 47/225.
 
 On every negative three-cycle prime at 431, eight translations per four-space attain limiting relative distance 105/256 at rate 1/128. Every fixed order s≥2 attains Δₛ at rate 2⁻²¹ with a square-root pool. The infinite product is the supremum. Attainment is proved with any diverging multiplier on √n, and remains open with a bounded multiplier.
+
+For zero-offset pools at 431 the good even subproducts have the full labelled interlace law. More than three quarters implies all. The typical fraction has a Gaussian limit after rescaling. At full qualification the multiquadratic group has binary length m·2^(m−1) for m≥2. The invariant-factor formula uses proper-subfield data, with a uniform list through four primes.
 
 ### COMB-PETERSEN-52
 
@@ -137436,6 +137438,104 @@ On every negative three-cycle prime at 431, eight translations per four-space at
 
 **Verification limits:** Sage 10.9 and g++ 13.3.0 internally counted 67 distinct indices and tested all 64 offsets. The passage to every q uses the constant-offset theorem.
 
+### COMB-INTERLACE-TWISTS
+
+[An arithmetic interlace polynomial for even subproduct twists](combinatorics/ARITHMETIC_INTERLACE.md)
+
+**Exact scope:** At 431 on negative three-cycle primes and m≥1 pairwise nonadjacent fixed vertices with zero offsets, each principal nullity equals the four-Selmer lifting dimension on that support. All labelled good-set tables have the uniform graph matching law, also in compatible progressions. Good means rank zero and elementary two-primary Sha of dimension the support size. Even offsets suffice for the even law.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The rank and group law uses only the signed comparison. The additional Fourier reading uses the separate ordinary theorem.
+
+### COMB-INTERLACE-EXTREMA
+
+[Sharp three-quarter rigidity and the masses of all extremizers](combinatorics/ARITHMETIC_INTERLACE.md)
+
+**Exact scope:** On the same even supports, including the empty product, fractions above two thirds are exactly 2(1+2^(−r))/3 for odd r≤m. Above three quarters every twist qualifies. At fixed rank the equality patterns and prime masses are (5), including the rank-five six-part exception.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The graph classification is imported from Li–Yan. The prime law counts partitions by closed neighborhoods and accounts for all six markings.
+
+### COMB-INTERLACE-GAUSSIAN
+
+[Gaussian fluctuations for the interlace count of a uniform graph](combinatorics/ARITHMETIC_INTERLACE.md)
+
+**Exact scope:** For the uniform binary alternating graph law and hence the iterated prime limit, p=∏(1−2^(1−2j)), j≥1. The good fraction has bias asymptotic to (2p/3)(3/4)^m, variance asymptotic to (2p²/3)(3/4)^m and a standard normal limit centered at p on the corresponding scale.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The entropy proof takes moments only after deleting negligible squared mass. The small graph checks include all Fourier coefficients through order six.
+
+### COMB-INTERLACE-GROWING
+
+[Growing zero-offset pools in a simultaneous prime limit](combinatorics/ARITHMETIC_INTERLACE.md)
+
+**Exact scope:** The complete graph law and Gaussian asymptotics transfer on the cumulative and dyadic negative three-cycle samples under (13). Nested pools allow m≤c(log log z)^(1/3). Separately on Dedekind GRH, O(m²)-bit fixed primes allow total variation convergence at binom(m,2)+4m+O(log m) moving bits and the stated stronger moment and relative ranges.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The square-root estimates are implications on Dedekind GRH. The unconditional bound handles a possible exceptional zero through the signed input.
+
+### COMB-INTERLACE-FIELD
+
+[Field rank and order characterize full qualification](combinatorics/ARITHMETIC_INTERLACE.md)
+
+**Exact scope:** Let K=Q(√(p₁pᵢ) for i≥2), N=2^(m−1), m≥2, A=E^(−q). Full qualification is equivalent to rank zero over K and order 2^(mN) of X=Sha(A/K)[2^∞]. The fixed group then has binary dimension m and NX has dimension two for m=2,3 and zero afterwards. Formula (15) allows any finite rank-zero case.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Includes residue degree two at a pool prime and unramified descent at two. No odd-primary finiteness is required.
+
+### COMB-INTERLACE-DIVISORS
+
+[Integral elementary divisors from one local lift per prime](combinatorics/ARITHMETIC_INTERLACE.md)
+
+**Exact scope:** At full qualification (18)–(19) determine the entire two-primary group using proper subfields for m≥3. Its exponent divides 2^(m−ceil((m−3)/4)). For m=2,3,4 the multiplicities of cyclic factors of orders 2,4,8 are (0,2,0), (2,2,2), (6,4,6).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** A perfect alternating pairing gives an integral inverse relation. The all-m formula uses local lifts and pairings over proper subfields.
+
+### COMB-INTERLACE-OCTIC
+
+[An octic field with two-primary group C₈⁶ ⊕ C₄⁴ ⊕ C₂⁶](combinatorics/ARITHMETIC_INTERLACE.md)
+
+**Exact scope:** For the fixed primes 13,181,241,653 and q=7691, all eight even twists qualify. The negative twist has rank zero and two-primary group C₈⁶ ⊕ C₄⁴ ⊕ C₂⁶ over the even-product field.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Sage 10.9 and g++ 13.3.0 replayed the offset certificate and the six new entries. Python 3.12.3 exhausted 33,867 graphs. The field group follows by proof, without an independent octic descent.
+
 ### COMB-CT-REVERSE-CHARACTER
 
 [A degree-twelve field for moments of a pairing parity](combinatorics/MINOR_HEIGHTS.md)
@@ -139286,6 +139386,7 @@ On every negative three-cycle prime at 431, eight translations per four-space at
 - **GAP-COMB-UBC-PFAFFIAN-NR-DENSITY** (mathematical; open): What is the maximum selection density for uniform Nordstrom–Robinson over all six-factor third-layer supports in the independent pivot model? The labelled unit-hub layout has optimum 2^(-23).
 - **GAP-COMB-CT-FIXED-COUNTING-HEIGHT** (mathematical; open): For k=binom(t,2), can one fixed ordered list of t vertices with O(k) bits per prime realize every actual first pairing matrix among the first O(2^k) eligible primes, with quantitative pointwise balance? The exact matching at the counting bound chooses vertices as a function of the sampled prime.
 - **GAP-COMB-THETA-UNSELECTED-LIMIT** (mathematical; open): Can d/n tend to ∏_{j≥1}(1−2^(1−2j)) at positive lower rate with O(√n) fixed primes, one coefficient per coordinate and the exact uniform limiting law on the whole negative three-cycle family?
+- **GAP-COMB-INTERLACE-UNIVERSAL-DIVISORS** (mathematical; open): In the all-good case for m≥5, are the two-primary invariant factors over the even-product field determined by m alone? Formula (19) uses additional readings over proper subfields.
 
 Tracked obligations from the catalogue:
 
@@ -139310,6 +139411,7 @@ Tracked obligations from the catalogue:
 - **GAP-COMB-UBC-PFAFFIAN-NR-DENSITY — mathematical; open.** [What is the maximum selection density for uniform Nordstrom–Robinson over all six-factor third-layer supports in the independent pivot model? The labelled unit-hub layout has optimum 2^(-23).](combinatorics/ONE_PRIME_PFAFFIANS.md)
 - **GAP-COMB-CT-FIXED-COUNTING-HEIGHT — mathematical; open.** [For k=binom(t,2), can one fixed ordered list of t vertices with O(k) bits per prime realize every actual first pairing matrix among the first O(2^k) eligible primes, with quantitative pointwise balance? The exact matching at the counting bound chooses vertices as a function of the sampled prime.](combinatorics/COMPLETE_PAIRING_HEIGHTS.md)
 - **GAP-COMB-THETA-UNSELECTED-LIMIT — mathematical; open.** [Can d/n tend to ∏_{j≥1}(1−2^(1−2j)) at positive lower rate with O(√n) fixed primes, one coefficient per coordinate and the exact uniform limiting law on the whole negative three-cycle family?](combinatorics/THETA_BALANCED_PFAFFIANS.md)
+- **GAP-COMB-INTERLACE-UNIVERSAL-DIVISORS — mathematical; open.** [In the all-good case for m≥5, are the two-primary invariant factors over the even-product field determined by m alone? Formula (19) uses additional readings over proper subfields.](combinatorics/ARITHMETIC_INTERLACE.md)
 
 ## Formal verification
 
