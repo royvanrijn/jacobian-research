@@ -72064,7 +72064,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 478 open; 108 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 479 open; 108 proved / discharged.
 
 **Authored scope assessment:** The primitive elliptic period detects the genus-nine product modulo the rank-one normal class. For every g ≥ 2 the periods give full rank modulo tautological classes. Cohomological modularity gives the elliptic Noether–Lefschetz dimension. The level-one Satake bound gives a basis of W_{2g−2}H^{2g−2}(A_g,Q) and shows restriction from intersection cohomology is an isomorphism in that degree. Independent mathematical review remains open.
 
@@ -72565,6 +72565,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** Over Q the large-prime threefold theorem includes one additive prime below 127. Toric ranks one and two exclude the tensor unless the first Smith entry vanishes modulo p. The modular witness depends on the threefold. One unrestricted additive prime and general bounded-degree fields remain open.
 
 **Authored scope assessment:** In Zheng’s quartic pencil the two reductions at 5 and 7 certify rank one and full SO for every rational t ≡ −3 modulo 35 with denominator prime to 35. Separation uses squared primitive traces. Products and compatible Chow sections remain conditional on Zheng v1.
+
+**Authored scope assessment:** The universal quartic determinant reduces to dominance of a relative Hilbert component. Lower-dimensional auxiliary families do not transfer the volume via mixed classes below 21 target factors. A transverse radial pencil excludes rational rank-21 hypergeometric pullbacks even on its orientation cover. The unrestricted cycle question stays open.
 
 **Authored scope assessment:** For semistable elliptic curves with full residual image at a good ordinary prime p, the signed new spaces give simultaneous p-primary visibility in a modular quotient for every rank, including coprime odd fundamental twists, using the December finiteness input. At 433 the full cubic ray field kills both residual readings. Varying its action recovers them at fixed division depth.
 
@@ -122366,6 +122368,76 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Conditional implication only. Zheng v1 theorem scopes and the uses of fullness were inspected. No independent verification of the determinant construction or the Chow lifting argument.
 
+### ARITH-QUARTIC-ORIENTATION-TEST
+
+[A Hilbert scheme test for the universal quartic determinant](arithmetic/QUARTIC_DETERMINANT.md)
+
+**Exact scope:** On the 21st power of smooth complex quartics, nonzero geometric generic projection, a rational anti-invariant relative volume on the orientation cover, a dominating Hilbert component with negative projected square and primitive determinant algebraicity on very general or all smooth fibres are equivalent.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Equivalence and specialization only. No component is shown to dominate or excluded in all degrees.
+
+### ARITH-QUARTIC-MIXED-HODGE-OBSTRUCTION
+
+[Mixed Hodge classes from lower-dimensional families cannot transfer a quartic volume below 21 factors](arithmetic/QUARTIC_DETERMINANT.md)
+
+**Exact scope:** Fix countably many smooth projective families over smooth complex algebraic bases of dimension ≤18. For a very general quartic X and any finite product Y of their fibres, all rational Hodge classes on X^a × Y are SO-invariant in the X factors alone. They are O-invariant for a<21 or dimension or codimension below 21.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument. Auxiliary parameters are independent. No restriction is proved on the existence of the pure volume at 21 factors.
+
+### ARITH-QUARTIC-VOLUME-SUPPORT
+
+[Simultaneous exterior powers on resolutions of quartic volume witnesses](arithmetic/QUARTIC_DETERMINANT.md)
+
+**Exact scope:** Under SO invariance through tensor degree 21, the resolution of any integral 21-dimensional subvariety detecting the volume contains binom(21,m) independent copies of ∧^m V in degree 2m for 1≤m≤20. Every proper pair image is a divisor failing rational singularities. Applies to a very general quartic and the ZQ1 fibres.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Necessary conditions on arbitrary irreducible witnesses, with no upper bound on their complexity.
+
+### ARITH-QUARTIC-TRANSVERSE-PERIODS
+
+[Transverse quartic families with rational orientation covers](arithmetic/QUARTIC_DETERMINANT.md)
+
+**Exact scope:** Adding s z⁴ to the Zheng quartic gives independent period directions at s=0 and determinant character 1−(1−(27/256)²s)³t. The arbitrary ternary tail has period rank nine. The mixed Hodge obstruction holds on very general members for auxiliary base dimensions ≤1 and ≤8 respectively.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The period and determinant calculations supply no determinant cycle. The full Hodge group at −3 uses ZQ1 only.
+
+### ARITH-QUARTIC-RADIAL-MONODROMY
+
+[Nine A₂ fibres obstruct rank-21 hypergeometric pullbacks through every smooth Zheng quartic](arithmetic/QUARTIC_DETERMINANT.md)
+
+**Exact scope:** The radial pencil through each smooth complex Zheng quartic has rational orientation cover. Under λ=r^k for every k≥1 the primitive projective local system is no rational pullback of a rank-21 system with cyclic ends and nontrivial rank-one difference at 1. A common cover of radial degree N and genus g must satisfy 53(g−1)≥82N.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the specified Jordan conditions only. It leaves larger systems, other constructions and common covers satisfying the genus bound open.
+
 ### ARITH-K3-HODGE-ORDERS
 
 [Polynomial discriminant bounds for integral K3 Hodge endomorphism orders](arithmetic/K3_HODGE_LOCI.md)
@@ -129949,6 +130021,7 @@ Tracked obligations from the catalogue:
 | ARITH-PRIMITIVE-NORM-GENUS-FINITE-CERTIFICATES | claim | proved / partial | Exact checker verifies20736symmetric finite-density identities,2880CRT normalization checks,46080sign transports,250admissible original target classes modulo400 and505deep-five cases. Positive selected densities are5/4or5/2; finite/gcd/cofactor identities have algebraic proofs in the note. This is finite arithmetic evidence, not a verifier of the analytic distribution theorem. | [arithmetic/verify_primitive_norm_genus_filters.py](arithmetic/verify_primitive_norm_genus_filters.py): Exact normalization, periodicity, cofactor transport and CRT coverage; [arithmetic/primitive_norm_genus_filter_checks.json](arithmetic/primitive_norm_genus_filter_checks.json): Actual root replay with complete scope and target tables |
 | ARITH-QUADRATIC-INDICATOR-PAIR-FINITE-CHECKS | claim | proved / partial | Exact finite checks through65536 compare327680 representation/prime-factor membership cases;121656 residue memberships,3584 rational pair-density enclosures for fixed shifts1..128,28 singleton enclosures,5 exact shift-one normalizations,128 bad-set enlargement identities and explicit character/order/nonprincipal-form guards. No asymptotic or growing-range conclusion is tested. | [arithmetic/verify_quadratic_indicator_pairs.py](arithmetic/verify_quadratic_indicator_pairs.py): Complete finite direct-coordinate, classification, rational residue enclosure, normalization and scope-guard loops |
 | ARITH-QUADRATIC-INERT-CONDUCTOR | claim | proved / partial | For any unramified quadratic extension at p>3, a self-adjoint isotropic pencil with nonzero discriminant of valuation 2e or 2e+1, e≥1, content exponent k and level exponent t=0,1 has normalized multiplicity at most C(1+e)^3 p^b with b as in (23). At (e,k)=(2,1),(3,1),(4,2) the exponent pairs for t=0,1 are (0,2),(0,2),(2,2). | [arithmetic/QUADRATIC_UNITARY_AVERAGE.md](arithmetic/QUADRATIC_UNITARY_AVERAGE.md): The local lattices and their weights, (9), and The inert conductor count, (23)–(25) |
+| ARITH-QUARTIC-RADIAL-CHARACTER | claim | proved / partial | For F=−x⁴+x³y+G(y,z,w) the gradient resultant is proportional to Δ(G)²Δ(G+(27/256)y⁴). On the smooth open writing G+(27/256)y⁴=λH₀ gives square class λΔ(H₀) over C. | [arithmetic/QUARTIC_DETERMINANT.md](arithmetic/QUARTIC_DETERMINANT.md): A larger family from the same elimination, first derivative and degree 27 |
 | ARITH-QUATERNION-LEVEL-POWER-NEW-PROJECTOR | claim | proved / partial | At Eichler level exponent a>=2 at a split prime r, the full local newspace projector on the quaternionic divisor lattice has denominator dividing r^2 for a>=3 and r(r^2-1) for a=2. Thus at 2 it clears with a universal factor 12, including at coefficient prime 2. | [arithmetic/ABC_FREY_FULL_LEVEL_CONGRUENCES.md](arithmetic/ABC_FREY_FULL_LEVEL_CONGRUENCES.md): Removing a prime power from the old subspace at bounded cost, (HN3); [arithmetic/sources/kohel-hecke-module-structure.pdf](arithmetic/sources/kohel-hecke-module-structure.pdf): Sections 3.2 and 4.3, Theorem 4.3; [arithmetic/sources/casselman-atkin-lehner-1973.pdf](arithmetic/sources/casselman-atkin-lehner-1973.pdf): Theorem 1 and its dimension corollary |
 | ARITH-REFLECTED-PRIME-DETERMINANT-T-FRAME-AVERAGING | claim | proved / partial | For primitive physical points P=(u,v) with (uv,T)=1 and side lengths at least X^delta, canonical determinant-T frames have the continuous frame law and independent uniform projective lines at the coprime squarefree test modulus S=X^o(1), with density zeta(2)^(-1) product_{p\|T}(1-1/p)/(1+1/p) and a power-saving averaged error. The count covers both physical orientations by an exact coordinate swap. | [arithmetic/REFLECTED_PRIME_NORM_POINTWISE.md](arithmetic/REFLECTED_PRIME_NORM_POINTWISE.md): Section 2, (5)-(6) |
 | ARITH-REFLECTED-PRIME-GAUSSIAN-NORM-TYPE-I | claim | proved / partial | Classically and uniformly for T comparable to X, the two reflected Vaughan Type I terms equal V(Z)^(-1) times the banked norm mean with the exact target-dependent prime-sieve weight w_{Z,T}, up to arbitrary fixed log savings. Nonreduced classes reduce via h=g*g_- with g=(c,T), and the trimmed-bank estimate uses distribution of untrimmed subsets after expanding the deleted divisibilities. The mean recovers C(T) in (PN.1). | [arithmetic/REFLECTED_PRIME_NORM_POINTWISE.md](arithmetic/REFLECTED_PRIME_NORM_POINTWISE.md): Section 1, (1)-(4) |
@@ -133413,6 +133486,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-SERRE-TENSOR** (verification; open): Independently audit integral tensor splitting, the return to full inertia and uniqueness and descent of the matrix algebra in the six-dimensional alternatives.
 - **GAP-ARITH-SERRE-THREEFOLD-UNIFORMITY** (mathematical; open): Exclude the remaining tensor case uniformly for full Mumford–Tate abelian threefolds over number fields of degree at most d, allowing unstable reduction.
 - **VERIFY-ARITH-ZHENG-QUARTIC** (verification; open): Independently replay the two Frobenius polynomials and review the truncation, discriminants and Hodge descent. Audit Zheng’s determinant and Chow inputs separately before removing the cycle assumption.
+- **GAP-ARITH-QUARTIC-VOLUME** (mathematical; open): On the universal smooth complex quartic family, does every component of every relative Hilbert scheme on the 21st power with negative projected self-intersection have proper image? Equivalently, is the rational primitive volume nonalgebraic on a very general fibre?
 - **VERIFY-ARITH-K3-HODGE-LOCI** (verification; open): Independently check the exterior-power projector, both trace-dual formulas, the short-basis cover, compact volume estimate and curve pullback for all K3 Hodge group jumps.
 - **VERIFY-ARITH-HECKE-WATKINS-ADDITIVE** (verification; open): Audit the preprint imports, comparisons, twists, descent, the order-three and order-six theorem and the invariant argument for cyclic image. Include the exact triples, edge argument, central support, exceptional charts and global consequences. Include the characteristic-two identification on Artin rings, both Hecke maps, the cusp half-difference and the split lattice and tangent calculations. Include the choice of leaf, family order, special fibre and top Tor index at split two. Include split exceptional finiteness, both global bounds and the signed invariant functional. Include the split quaternionic form and cyclic bound. Audit the strict comparison and conditional rank corollary. Review the positive twists, descent through the sign quotient and the Manin constant comparison in Theorem 14.3. Review the replacement cycle proof and exponent-eight divisibilities independently.
 - **VERIFY-ARITH-HECKE-WATKINS-UNIVERSAL-SELMER** (verification; open): Independently review the universal Selmer argument. Check the real fixed points, the quadratic trace and local translations, the order-eight image at two and the reduction of the dual order-four kernel to conductors 15 and 17.
@@ -133818,6 +133892,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-SERRE-TENSOR — verification; open.** [Independently audit integral tensor splitting, the return to full inertia and uniqueness and descent of the matrix algebra in the six-dimensional alternatives.](arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md)
 - **GAP-ARITH-SERRE-THREEFOLD-UNIFORMITY — mathematical; open.** [Exclude the remaining tensor case uniformly for full Mumford–Tate abelian threefolds over number fields of degree at most d, allowing unstable reduction.](arithmetic/ABELIAN_THREEFOLD_TENSOR_INERTIA.md)
 - **VERIFY-ARITH-ZHENG-QUARTIC — verification; open.** [Independently replay the two Frobenius polynomials and review the truncation, discriminants and Hodge descent. Audit Zheng’s determinant and Chow inputs separately before removing the cycle assumption.](arithmetic/ZHENG_QUARTIC.md)
+- **GAP-ARITH-QUARTIC-VOLUME — mathematical; open.** [On the universal smooth complex quartic family, does every component of every relative Hilbert scheme on the 21st power with negative projected self-intersection have proper image? Equivalently, is the rational primitive volume nonalgebraic on a very general fibre?](arithmetic/QUARTIC_DETERMINANT.md)
 - **VERIFY-ARITH-K3-HODGE-LOCI — verification; open.** [Independently check the exterior-power projector, both trace-dual formulas, the short-basis cover, compact volume estimate and curve pullback for all K3 Hodge group jumps.](arithmetic/K3_HODGE_LOCI.md)
 - **VERIFY-ARITH-HECKE-WATKINS-ADDITIVE — verification; open.** [Independently review the conditional Watkins proof, including the preprint inputs, both split comparisons, quadratic completions, divided traces, the variable principal series cusp and Hecke action on differential lattices. Review the positive twists, descent through the sign quotient and the Manin constant comparison in Theorem 14.3.](arithmetic/HECKE_WATKINS_ADDITIVE.md)
 - **VERIFY-ARITH-HECKE-WATKINS-UNIVERSAL-SELMER — verification; open.** [Independently review the universal Selmer argument. Check the real fixed points, the quadratic trace and local translations, the order-eight image at two and the reduction of the dual order-four kernel to conductors 15 and 17.](arithmetic/HECKE_WATKINS_UNIVERSAL_SELMER.md)

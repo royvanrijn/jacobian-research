@@ -3537,6 +3537,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Picard rank one and full Hodge group at t ≡ −3 mod 35 in Zheng’s quartic pencil | Internal result | proved | [Source](ZHENG_QUARTIC.md) |
 | An explicit infinite sequence of pairwise Hodge-unrelated quartics | Internal result | proved | [Source](ZHENG_QUARTIC.md) |
 | Conditional Hodge and Tate conjectures for products of the certified quartics | Internal result | conditional | [Source](ZHENG_QUARTIC.md) |
+| A Hilbert scheme test for the universal quartic determinant | Internal result | proved | [Source](QUARTIC_DETERMINANT.md) |
+| Mixed Hodge classes from lower-dimensional families cannot transfer a quartic volume below 21 factors | Internal result | proved | [Source](QUARTIC_DETERMINANT.md) |
+| Simultaneous exterior powers on resolutions of quartic volume witnesses | Internal result | proved | [Source](QUARTIC_DETERMINANT.md) |
+| Transverse quartic families with rational orientation covers | Internal result | proved | [Source](QUARTIC_DETERMINANT.md) |
+| Nine A₂ fibres obstruct rank-21 hypergeometric pullbacks through every smooth Zheng quartic | Internal result | proved | [Source](QUARTIC_DETERMINANT.md) |
 | Polynomial discriminant bounds for integral K3 Hodge endomorphism orders | Internal result | proved | [Source](K3_HODGE_LOCI.md) |
 | A finite tensor list for rank-one K3 real multiplication | Internal result | proved | [Source](K3_HODGE_LOCI.md) |
 | Polynomial total degree for all bounded-degree K3 Hodge jumps | Internal result | proved | [Source](K3_HODGE_LOCI.md) |
@@ -4056,7 +4061,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Rank of elliptic Hurwitz cycles on smooth curves | Internal result | proved | [Source](SMOOTH_ELLIPTIC_HURWITZ.md) |
 | Independent odd degrees in even genus | Internal result | proved | [Source](SMOOTH_ELLIPTIC_HURWITZ.md) |
 
-**Computed obligations:** 480 unresolved; 110 resolved within their exact scope.
+**Computed obligations:** 481 unresolved; 110 resolved within their exact scope.
 
 
 Scope limits:
@@ -4311,6 +4316,7 @@ Scope limits:
 - For surfaces with extra endomorphisms, adelic index uses intersection with the connected integral group. The real multiplication result includes both primes at a split rational prime and the full residue field at an inert prime.
 - Over Q the large-prime threefold theorem includes one additive prime below 127. Toric ranks one and two exclude the tensor unless the first Smith entry vanishes modulo p. The modular witness depends on the threefold. One unrestricted additive prime and general bounded-degree fields remain open.
 - In Zheng’s quartic pencil the two reductions at 5 and 7 certify rank one and full SO for every rational t ≡ −3 modulo 35 with denominator prime to 35. Separation uses squared primitive traces. Products and compatible Chow sections remain conditional on Zheng v1.
+- The universal quartic determinant reduces to dominance of a relative Hilbert component. Lower-dimensional auxiliary families do not transfer the volume via mixed classes below 21 target factors. A transverse radial pencil excludes rational rank-21 hypergeometric pullbacks even on its orientation cover. The unrestricted cycle question stays open.
 - For semistable elliptic curves with full residual image at a good ordinary prime p, the signed new spaces give simultaneous p-primary visibility in a modular quotient for every rank, including coprime odd fundamental twists, using the December finiteness input. At 433 the full cubic ray field kills both residual readings. Varying its action recovers them at fixed division depth.
 - At every good supersingular prime, including two, the residual image is full and a single finite-flat equation works for all finite-length coefficient modules. At two use biconnected uniqueness and parity at an auxiliary odd prime. At p≥5 dividing the odd twist discriminant d, anti-invariant flat cohomology gives the same single equation for both ordinary and supersingular reduction of E. With the stated finiteness inputs one modular quotient combines any finite set of full-image primes of good reduction for E, requiring p≥5 whenever p|d. Choosing U_q=χ_d(q) before twisting includes the cyclotomic quadratic d=(−1)^((p−1)/2)p. Use r+n_p auxiliary primes per nonzero group.
 - The K3 Hodge order bounds cover all ranks. In rank one a cubic or septic action detects extra multiplication. Combining the compact loci with Picard divisors gives a polynomial count of bounded-degree exceptional parameters on curves of very general full primitive SO, including the Zheng quartic. It gives no height cutoff.
@@ -4666,6 +4672,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit integral tensor splitting, the return to full inertia and uniqueness and descent of the matrix algebra in the six-dimensional alternatives.](ABELIAN_THREEFOLD_TENSOR_INERTIA.md) — VERIFY-ARITH-SERRE-TENSOR
 - **mathematical / open:** [Exclude the remaining tensor case uniformly for full Mumford–Tate abelian threefolds over number fields of degree at most d, allowing unstable reduction.](ABELIAN_THREEFOLD_TENSOR_INERTIA.md) — GAP-ARITH-SERRE-THREEFOLD-UNIFORMITY
 - **verification / open:** [Independently replay the two Frobenius polynomials and review the truncation, discriminants and Hodge descent. Audit Zheng’s determinant and Chow inputs separately before removing the cycle assumption.](ZHENG_QUARTIC.md) — VERIFY-ARITH-ZHENG-QUARTIC
+- **mathematical / open:** [On the universal smooth complex quartic family, does every component of every relative Hilbert scheme on the 21st power with negative projected self-intersection have proper image? Equivalently, is the rational primitive volume nonalgebraic on a very general fibre?](QUARTIC_DETERMINANT.md) — GAP-ARITH-QUARTIC-VOLUME
 - **verification / open:** [Independently check the exterior-power projector, both trace-dual formulas, the short-basis cover, compact volume estimate and curve pullback for all K3 Hodge group jumps.](K3_HODGE_LOCI.md) — VERIFY-ARITH-K3-HODGE-LOCI
 - **verification / open:** [Independently review the conditional Watkins proof, including the preprint inputs, both split comparisons, quadratic completions, divided traces, the variable principal series cusp and Hecke action on differential lattices. Review the positive twists, descent through the sign quotient and the Manin constant comparison in Theorem 14.3.](HECKE_WATKINS_ADDITIVE.md) — VERIFY-ARITH-HECKE-WATKINS-ADDITIVE
 - **verification / open:** [Independently review the universal Selmer argument. Check the real fixed points, the quadratic trace and local translations, the order-eight image at two and the reduction of the dual order-four kernel to conductors 15 and 17.](HECKE_WATKINS_UNIVERSAL_SELMER.md) — VERIFY-ARITH-HECKE-WATKINS-UNIVERSAL-SELMER

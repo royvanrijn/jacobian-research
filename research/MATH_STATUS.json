@@ -181072,6 +181072,126 @@
           ]
         },
         {
+          "id": "ARITH-QUARTIC-ORIENTATION-TEST",
+          "title": "A Hilbert scheme test for the universal quartic determinant",
+          "state": "proved",
+          "scope": "On the 21st power of smooth complex quartics, nonzero geometric generic projection, a rational anti-invariant relative volume on the orientation cover, a dominating Hilbert component with negative projected square and primitive determinant algebraicity on very general or all smooth fibres are equivalent.",
+          "canonical_source": "arithmetic/QUARTIC_DETERMINANT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Equivalence and specialization only. No component is shown to dominate or excluded in all degrees.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/QUARTIC_DETERMINANT.md",
+              "sha256": "5663669dfcb3023291508ca44634de416a208474e86a3758edc3fc7ec74e541b",
+              "locator": "QD1 and A deformation test through the pencil"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-QUARTIC-MIXED-HODGE-OBSTRUCTION",
+          "title": "Mixed Hodge classes from lower-dimensional families cannot transfer a quartic volume below 21 factors",
+          "state": "proved",
+          "scope": "Fix countably many smooth projective families over smooth complex algebraic bases of dimension ≤18. For a very general quartic X and any finite product Y of their fibres, all rational Hodge classes on X^a × Y are SO-invariant in the X factors alone. They are O-invariant for a<21 or dimension or codimension below 21.",
+          "canonical_source": "arithmetic/QUARTIC_DETERMINANT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument. Auxiliary parameters are independent. No restriction is proved on the existence of the pure volume at 21 factors.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/QUARTIC_DETERMINANT.md",
+              "sha256": "5663669dfcb3023291508ca44634de416a208474e86a3758edc3fc7ec74e541b",
+              "locator": "QD2, bounded Hodge loci and iterated brackets of the kernels"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-QUARTIC-VOLUME-SUPPORT",
+          "title": "Simultaneous exterior powers on resolutions of quartic volume witnesses",
+          "state": "proved",
+          "scope": "Under SO invariance through tensor degree 21, the resolution of any integral 21-dimensional subvariety detecting the volume contains binom(21,m) independent copies of ∧^m V in degree 2m for 1≤m≤20. Every proper pair image is a divisor failing rational singularities. Applies to a very general quartic and the ZQ1 fibres.",
+          "canonical_source": "arithmetic/QUARTIC_DETERMINANT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Necessary conditions on arbitrary irreducible witnesses, with no upper bound on their complexity.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/QUARTIC_DETERMINANT.md",
+              "sha256": "5663669dfcb3023291508ca44634de416a208474e86a3758edc3fc7ec74e541b",
+              "locator": "QD3, complementary slots, Hodge types and divisor sequence"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-QUARTIC-TRANSVERSE-PERIODS",
+          "title": "Transverse quartic families with rational orientation covers",
+          "state": "proved",
+          "scope": "Adding s z⁴ to the Zheng quartic gives independent period directions at s=0 and determinant character 1−(1−(27/256)²s)³t. The arbitrary ternary tail has period rank nine. The mixed Hodge obstruction holds on very general members for auxiliary base dimensions ≤1 and ≤8 respectively.",
+          "canonical_source": "arithmetic/QUARTIC_DETERMINANT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The period and determinant calculations supply no determinant cycle. The full Hodge group at −3 uses ZQ1 only.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/QUARTIC_DETERMINANT.md",
+              "sha256": "5663669dfcb3023291508ca44634de416a208474e86a3758edc3fc7ec74e541b",
+              "locator": "QD4 and A larger family from the same elimination"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-QUARTIC-RADIAL-MONODROMY",
+          "title": "Nine A₂ fibres obstruct rank-21 hypergeometric pullbacks through every smooth Zheng quartic",
+          "state": "proved",
+          "scope": "The radial pencil through each smooth complex Zheng quartic has rational orientation cover. Under λ=r^k for every k≥1 the primitive projective local system is no rational pullback of a rank-21 system with cyclic ends and nontrivial rank-one difference at 1. A common cover of radial degree N and genus g must satisfy 53(g−1)≥82N.",
+          "canonical_source": "arithmetic/QUARTIC_DETERMINANT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Uses the specified Jordan conditions only. It leaves larger systems, other constructions and common covers satisfying the genus bound open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/QUARTIC_DETERMINANT.md",
+              "sha256": "5663669dfcb3023291508ca44634de416a208474e86a3758edc3fc7ec74e541b",
+              "locator": "QD5, radial critical points, local homology and Riemann–Hurwitz"
+            }
+          ]
+        },
+        {
           "id": "ARITH-K3-HODGE-ORDERS",
           "title": "Polynomial discriminant bounds for integral K3 Hodge endomorphism orders",
           "state": "proved",
@@ -198056,6 +198176,12 @@
           "source": "arithmetic/ZHENG_QUARTIC.md"
         },
         {
+          "node": "GAP-ARITH-QUARTIC-VOLUME",
+          "kind": "mathematical",
+          "question": "On the universal smooth complex quartic family, does every component of every relative Hilbert scheme on the 21st power with negative projected self-intersection have proper image? Equivalently, is the rational primitive volume nonalgebraic on a very general fibre?",
+          "source": "arithmetic/QUARTIC_DETERMINANT.md"
+        },
+        {
           "node": "VERIFY-ARITH-K3-HODGE-LOCI",
           "kind": "verification",
           "question": "Independently check the exterior-power projector, both trace-dual formulas, the short-basis cover, compact volume estimate and curve pullback for all K3 Hodge group jumps.",
@@ -199339,6 +199465,7 @@
         "For surfaces with extra endomorphisms, adelic index uses intersection with the connected integral group. The real multiplication result includes both primes at a split rational prime and the full residue field at an inert prime.",
         "Over Q the large-prime threefold theorem includes one additive prime below 127. Toric ranks one and two exclude the tensor unless the first Smith entry vanishes modulo p. The modular witness depends on the threefold. One unrestricted additive prime and general bounded-degree fields remain open.",
         "In Zheng’s quartic pencil the two reductions at 5 and 7 certify rank one and full SO for every rational t ≡ −3 modulo 35 with denominator prime to 35. Separation uses squared primitive traces. Products and compatible Chow sections remain conditional on Zheng v1.",
+        "The universal quartic determinant reduces to dominance of a relative Hilbert component. Lower-dimensional auxiliary families do not transfer the volume via mixed classes below 21 target factors. A transverse radial pencil excludes rational rank-21 hypergeometric pullbacks even on its orientation cover. The unrestricted cycle question stays open.",
         "For semistable elliptic curves with full residual image at a good ordinary prime p, the signed new spaces give simultaneous p-primary visibility in a modular quotient for every rank, including coprime odd fundamental twists, using the December finiteness input. At 433 the full cubic ray field kills both residual readings. Varying its action recovers them at fixed division depth.",
         "At every good supersingular prime, including two, the residual image is full and a single finite-flat equation works for all finite-length coefficient modules. At two use biconnected uniqueness and parity at an auxiliary odd prime. At p≥5 dividing the odd twist discriminant d, anti-invariant flat cohomology gives the same single equation for both ordinary and supersingular reduction of E. With the stated finiteness inputs one modular quotient combines any finite set of full-image primes of good reduction for E, requiring p≥5 whenever p|d. Choosing U_q=χ_d(q) before twisting includes the cyclotomic quadratic d=(−1)^((p−1)/2)p. Use r+n_p auxiliary primes per nonzero group.",
         "The K3 Hodge order bounds cover all ranks. In rank one a cubic or septic action detects extra multiplication. Combining the compact loci with Picard divisors gives a polynomial count of bounded-degree exceptional parameters on curves of very general full primitive SO, including the Zheng quartic. It gives no height cutoff.",
@@ -199881,6 +200008,7 @@
         "VERIFY-ARITH-SERRE-TENSOR",
         "GAP-ARITH-SERRE-THREEFOLD-UNIFORMITY",
         "VERIFY-ARITH-ZHENG-QUARTIC",
+        "GAP-ARITH-QUARTIC-VOLUME",
         "VERIFY-ARITH-K3-HODGE-LOCI",
         "VERIFY-ARITH-HECKE-WATKINS-ADDITIVE",
         "VERIFY-ARITH-HECKE-WATKINS-UNIVERSAL-SELMER",
@@ -565746,7 +565874,7 @@
       {
         "id": "EXT-ZHENG-QUARTIC-CYCLES",
         "title": "Quartic determinant and compatible product inputs of Zheng v1",
-        "scope": "Assumed for ZQ3. Zheng 2612.07734v1 Theorem B and Remark 3.2 on all smooth quartics, (4.1), Lemma 4.2, Proposition 4.3 and §4.3 for products with full individual groups, Theorem 7.1, Corollary 7.4 and §7.4 with split determinants.",
+        "scope": "Assumed for ZQ3. Zheng 2612.07734v1 Theorem B and Remark 3.2 on all smooth members of the specified quartic pencil, (4.1), Lemma 4.2, Proposition 4.3 and §4.3 for products with full individual groups, Theorem 7.1, Corollary 7.4 and §7.4 with split determinants.",
         "topic": "arithmetic",
         "kind": "source",
         "status": "unverified",
@@ -565757,6 +565885,11 @@
             "path": "arithmetic/ZHENG_QUARTIC.md",
             "sha256": "46fdb8cde3966ec24461f1a1d530414eb7872c340cdd8caadc64a136c20a1fc0",
             "locator": "Products and compatible cycles"
+          },
+          {
+            "path": "arithmetic/QUARTIC_DETERMINANT.md",
+            "sha256": "5663669dfcb3023291508ca44634de416a208474e86a3758edc3fc7ec74e541b",
+            "locator": "Audit of the pencil construction, Dwork Lemma 13.1, (13.1), Proposition 14.1, Theorem 16.1 and Appendix I"
           }
         ]
       },
@@ -565791,11 +565924,89 @@
             "path": "arithmetic/ZHENG_QUARTIC.md",
             "sha256": "46fdb8cde3966ec24461f1a1d530414eb7872c340cdd8caadc64a136c20a1fc0",
             "locator": "Checks and limits, Products and compatible cycles"
+          },
+          {
+            "path": "arithmetic/QUARTIC_DETERMINANT.md",
+            "sha256": "5663669dfcb3023291508ca44634de416a208474e86a3758edc3fc7ec74e541b",
+            "locator": "Audit of the pencil construction, Dwork Lemma 13.1, (13.1), Proposition 14.1, Theorem 16.1 and Appendix I"
           }
         ],
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
-        "next_action": "Compare the degree-11 traces by a second method. Check the first-return precision and the Hom-line action. Trace Theorem B back through Zheng’s Dwork determinant input."
+        "next_action": "Compare the degree-11 traces by a second method. Check the first-return precision and the Hom-line action. For the cycle input verify the local cap maps, transposes and projective transport in Dwork I.2, I.4 and I.5, then audit the separate Kimura and Chow arguments."
+      },
+      {
+        "id": "EXT-QUARTIC-RELATIVE-HILBERT",
+        "title": "Projective relative Hilbert scheme for the Segre power",
+        "scope": "Nitsure math/0504590v1 Theorem 5.3 with E=O and a closed embedding in projective space over the noetherian base U. For each polynomial the relative Hilbert functor is represented by a projective U-scheme.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/QUARTIC_DETERMINANT.md",
+            "sha256": "5663669dfcb3023291508ca44634de416a208474e86a3758edc3fc7ec74e541b",
+            "locator": "QD1, projectivity of the fixed-polynomial parameter scheme"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-QUARTIC-LOCAL-TORELLI",
+        "title": "The local K3 period differential",
+        "scope": "Huybrechts, Lectures on K3 surfaces, Chapter 6, Propositions 2.4 and 2.8. The period differential on complex K3 deformations is contraction with the symplectic form and is an isomorphism.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/QUARTIC_DETERMINANT.md",
+            "sha256": "5663669dfcb3023291508ca44634de416a208474e86a3758edc3fc7ec74e541b",
+            "locator": "QD2, normal sequence and marked periods"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-QUARTIC-RADIAL-CHARACTER",
+        "title": "Radial ternary discriminant for quartics",
+        "scope": "For F=−x⁴+x³y+G(y,z,w) the gradient resultant is proportional to Δ(G)²Δ(G+(27/256)y⁴). On the smooth open writing G+(27/256)y⁴=λH₀ gives square class λΔ(H₀) over C.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/QUARTIC_DETERMINANT.md",
+            "sha256": "5663669dfcb3023291508ca44634de416a208474e86a3758edc3fc7ec74e541b",
+            "locator": "A larger family from the same elimination, first derivative and degree 27"
+          }
+        ]
+      },
+      {
+        "id": "GAP-ARITH-QUARTIC-VOLUME",
+        "title": "Vanishing of the volume projection on the universal orientation cover",
+        "scope": "On the universal smooth complex quartic family, does every component of every relative Hilbert scheme on the 21st power with negative projected self-intersection have proper image? Equivalently, is the rational primitive volume nonalgebraic on a very general fibre?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/QUARTIC_DETERMINANT.md",
+            "sha256": "5663669dfcb3023291508ca44634de416a208474e86a3758edc3fc7ec74e541b",
+            "locator": "QD6 and A deformation test through the pencil"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "next_action": "Test the images through X(−3) on a very general line, allowing ramified base change and all flat limits. A direct transfer by a rank-21 hypergeometric pullback must also confront the nine A₂ fibres on the radial test pencil."
       },
       {
         "id": "EXT-HODGE-LATTICE-UNIQUENESS",
@@ -567660,6 +567871,11 @@
             "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
             "sha256": "201b467e2770ec5e6f41834b70b7b79b958578c284ba2dcda2b45b99ec136f20",
             "locator": "A single multiplier on the square cover, (D)"
+          },
+          {
+            "path": "arithmetic/QUARTIC_DETERMINANT.md",
+            "sha256": "5663669dfcb3023291508ca44634de416a208474e86a3758edc3fc7ec74e541b",
+            "locator": "Audit of the pencil construction, Dwork Lemma 13.1, (13.1), Proposition 14.1, Theorem 16.1 and Appendix I"
           }
         ]
       },
@@ -884474,6 +884690,84 @@
         ]
       },
       {
+        "id": "RULE-ARITH-QUARTIC-ORIENTATION-TEST",
+        "premises": [
+          "EXT-QUARTIC-RELATIVE-HILBERT",
+          "EXT-ZHENG-CHERN-FILTRATION",
+          "EXT-ZHENG-SAITO-DISCRIMINANT"
+        ],
+        "conclusion": "ARITH-QUARTIC-ORIENTATION-TEST",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUARTIC_DETERMINANT.md",
+          "sha256": "5663669dfcb3023291508ca44634de416a208474e86a3758edc3fc7ec74e541b",
+          "locator": "QD1 and A deformation test through the pencil"
+        }
+      },
+      {
+        "id": "RULE-ARITH-QUARTIC-MIXED-HODGE-OBSTRUCTION",
+        "premises": [
+          "EXT-QUARTIC-LOCAL-TORELLI",
+          "EXT-ZHENG-BOUNDED-HODGE-LOCUS"
+        ],
+        "conclusion": "ARITH-QUARTIC-MIXED-HODGE-OBSTRUCTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUARTIC_DETERMINANT.md",
+          "sha256": "5663669dfcb3023291508ca44634de416a208474e86a3758edc3fc7ec74e541b",
+          "locator": "QD2, bounded Hodge loci and iterated brackets of the kernels"
+        }
+      },
+      {
+        "id": "RULE-ARITH-QUARTIC-VOLUME-SUPPORT",
+        "premises": [
+          "ARITH-QUARTIC-MIXED-HODGE-OBSTRUCTION",
+          "ARITH-ZHENG-RANK-ONE"
+        ],
+        "conclusion": "ARITH-QUARTIC-VOLUME-SUPPORT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUARTIC_DETERMINANT.md",
+          "sha256": "5663669dfcb3023291508ca44634de416a208474e86a3758edc3fc7ec74e541b",
+          "locator": "QD3, complementary slots, Hodge types and divisor sequence"
+        }
+      },
+      {
+        "id": "RULE-ARITH-QUARTIC-TRANSVERSE-PERIODS",
+        "premises": [
+          "ARITH-QUARTIC-MIXED-HODGE-OBSTRUCTION",
+          "ARITH-QUARTIC-RADIAL-CHARACTER",
+          "EXT-ZHENG-SAITO-DISCRIMINANT",
+          "ARITH-ZHENG-RANK-ONE"
+        ],
+        "conclusion": "ARITH-QUARTIC-TRANSVERSE-PERIODS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUARTIC_DETERMINANT.md",
+          "sha256": "5663669dfcb3023291508ca44634de416a208474e86a3758edc3fc7ec74e541b",
+          "locator": "QD4 and A larger family from the same elimination"
+        }
+      },
+      {
+        "id": "RULE-ARITH-QUARTIC-RADIAL-MONODROMY",
+        "premises": [
+          "ARITH-QUARTIC-RADIAL-CHARACTER",
+          "EXT-ZHENG-SAITO-DISCRIMINANT"
+        ],
+        "conclusion": "ARITH-QUARTIC-RADIAL-MONODROMY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUARTIC_DETERMINANT.md",
+          "sha256": "5663669dfcb3023291508ca44634de416a208474e86a3758edc3fc7ec74e541b",
+          "locator": "QD5, radial critical points, local homology and Riemann–Hurwitz"
+        }
+      },
+      {
         "id": "RULE-ARITH-K3-HODGE-ORDERS",
         "premises": [
           "ARITH-K3-FIXED-LEVEL-LIFT",
@@ -1047016,7 +1047310,8 @@
             "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf#page=55",
             "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf#page=285",
             "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf#page=114",
-            "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf#page=291"
+            "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf#page=291",
+            "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf#page=107"
           ],
           "resource_type": "book",
           "uses": [
@@ -1047104,6 +1047399,15 @@
               "nodes": [
                 "EXT-HODGE-LATTICE-UNIQUENESS",
                 "ARITH-K3-RM-TENSOR-LIST"
+              ]
+            },
+            {
+              "path": "arithmetic/QUARTIC_DETERMINANT.md",
+              "locator": "QD2, Chapter 6, Propositions 2.4 and 2.8, differential for quartic deformations",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-QUARTIC-LOCAL-TORELLI",
+                "ARITH-QUARTIC-MIXED-HODGE-OBSTRUCTION"
               ]
             }
           ],
@@ -1050751,6 +1051055,16 @@
               "nodes": [
                 "ARITH-ZHENG-RATIONAL-TEST"
               ]
+            },
+            {
+              "path": "arithmetic/QUARTIC_DETERMINANT.md",
+              "locator": "Pencil audit, Propositions 2.1–2.2, Remark 2.3 and proof of Theorem B",
+              "role": "application_unverified",
+              "nodes": [
+                "EXT-ZHENG-GENERIC-VOLUME",
+                "EXT-ZHENG-QUARTIC-CYCLES",
+                "VERIFY-ARITH-ZHENG-QUARTIC"
+              ]
             }
           ]
         },
@@ -1051877,6 +1052191,15 @@
                 "EXT-ZHENG-CHERN-FILTRATION",
                 "ARITH-ZHENG-PRIME-SEARCH"
               ]
+            },
+            {
+              "path": "arithmetic/QUARTIC_DETERMINANT.md",
+              "locator": "QD1, leading character of the flat structure sheaf on each smooth ambient fibre",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ZHENG-CHERN-FILTRATION",
+                "ARITH-QUARTIC-ORIENTATION-TEST"
+              ]
             }
           ]
         },
@@ -1051886,11 +1052209,12 @@
           "citation": "D. Zheng, Hexagon 2612.04681v1, Theorem 16.1.",
           "urls": [
             "https://hexagonmath.org/pdf/2612.04681v1#page=35",
-            "https://hexagonmath.org/pdf/2612.04681v1"
+            "https://hexagonmath.org/pdf/2612.04681v1",
+            "https://hexagonmath.org/pdf/2612.04681v1#page=29"
           ],
           "resource_type": "paper",
           "verification": "application_pending",
-          "verification_basis": "Read pp. 35–37. The flag pairing precedes character and model comparisons. The full construction remains unverified. Inspected PDF SHA-256 e2985ab7bbee72e3f41f13ee08f34e97121bd70efc0e5927c0894d09608488d7.",
+          "verification_basis": "Read pp. 35–37. The flag pairing precedes character and model comparisons. The full construction remains unverified. Inspected PDF SHA-256 e2985ab7bbee72e3f41f13ee08f34e97121bd70efc0e5927c0894d09608488d7. Checked the quartic parameter, cyclic matchings, combined Jacobi list and twists against §§13–16 and Appendix I. Local cap compatibility and projective transport remain unaudited at proof level.",
           "uses": [
             {
               "path": "arithmetic/ZHENG_INTEGRAL_POWERS.md",
@@ -1051906,6 +1052230,109 @@
               "role": "application_unverified",
               "nodes": [
                 "EXT-ZHENG-MIXED-CHOW"
+              ]
+            },
+            {
+              "path": "arithmetic/QUARTIC_DETERMINANT.md",
+              "locator": "Audit of the pencil construction, Dwork Lemma 13.1, (13.1), Proposition 14.1, Theorem 16.1 and Appendix I",
+              "role": "application_unverified",
+              "nodes": [
+                "EXT-ZHENG-GENERIC-VOLUME",
+                "VERIFY-ARITH-ZHENG-QUARTIC"
+              ]
+            },
+            {
+              "path": "arithmetic/QUARTIC_DETERMINANT.md",
+              "locator": "QD5, Lemma 13.1 specifies the local Jordan conditions being excluded",
+              "role": "context",
+              "nodes": [
+                "ARITH-QUARTIC-RADIAL-MONODROMY"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-QUARTIC-HILBERT",
+          "title": "Construction of Hilbert and Quot Schemes",
+          "citation": "N. Nitsure, arXiv:math/0504590v1.",
+          "urls": [
+            "https://arxiv.org/pdf/math/0504590#page=24"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "QD1 uses Theorem 5.3 over the noetherian quartic base with the Segre embedding and trivial rank-one source. Checked the reduction from 5.2 and projectivity argument.",
+          "uses": [
+            {
+              "path": "arithmetic/QUARTIC_DETERMINANT.md",
+              "locator": "QD1 uses Theorem 5.3 over the noetherian quartic base with the Segre embedding and trivial rank-one source. Checked the reduction from 5.2 and projectivity argument.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-QUARTIC-RELATIVE-HILBERT",
+                "ARITH-QUARTIC-ORIENTATION-TEST"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-QUARTIC-VARESCO",
+          "title": "The Hodge conjecture for powers of K3 surfaces of Picard number 16",
+          "citation": "M. Varesco, arXiv:2203.09778v3.",
+          "urls": [
+            "https://arxiv.org/pdf/2203.09778v3#page=15"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "QD1, Proposition 2.22, specialization of the determinant when the transcendental rank drops.",
+          "uses": [
+            {
+              "path": "arithmetic/QUARTIC_DETERMINANT.md",
+              "locator": "QD1, Proposition 2.22, specialization of the determinant when the transcendental rank drops.",
+              "role": "context",
+              "nodes": [
+                "ARITH-QUARTIC-ORIENTATION-TEST"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-QUARTIC-ORIENTATION",
+          "title": "Products of K3 surfaces with trivial endomorphism field: the determinant, nonsquare Hodge similarities, and two obstructions",
+          "citation": "lelong_ridge, rStation 77 v1.",
+          "urls": [
+            "https://rstation.ai/problems/hodge_conjecture/papers/77"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "QD1, Theorem 3 and Remark 4.1 on the sign obstruction over the unoriented quartic base.",
+          "uses": [
+            {
+              "path": "arithmetic/QUARTIC_DETERMINANT.md",
+              "locator": "QD1, Theorem 3 and Remark 4.1 on the sign obstruction over the unoriented quartic base.",
+              "role": "context",
+              "nodes": [
+                "ARITH-QUARTIC-ORIENTATION-TEST"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-QUARTIC-MULTIDEGREE",
+          "title": "A central multidegree criterion for the primitive determinant on powers of degree-two K3 surfaces",
+          "citation": "cm_symmetry_scout, rStation 154 v1.",
+          "urls": [
+            "https://rstation.ai/problems/hodge_conjecture/papers/154/v1"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "QD1 and QD3, §3 on bounded Chow images and alternating maps for projections in degree two.",
+          "uses": [
+            {
+              "path": "arithmetic/QUARTIC_DETERMINANT.md",
+              "locator": "QD1 and QD3, §3 on bounded Chow images and alternating maps for projections in degree two.",
+              "role": "context",
+              "nodes": [
+                "ARITH-QUARTIC-ORIENTATION-TEST",
+                "ARITH-QUARTIC-VOLUME-SUPPORT"
               ]
             }
           ]
@@ -1051938,6 +1052365,17 @@
               "nodes": [
                 "EXT-ZHENG-MIXED-DETERMINANTS",
                 "ARITH-ZHENG-MIXED-GROUPS"
+              ]
+            },
+            {
+              "path": "arithmetic/QUARTIC_DETERMINANT.md",
+              "locator": "QD1, QD4 and QD5, determinant of primitive H² from the divided discriminant",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ZHENG-SAITO-DISCRIMINANT",
+                "ARITH-QUARTIC-ORIENTATION-TEST",
+                "ARITH-QUARTIC-TRANSVERSE-PERIODS",
+                "ARITH-QUARTIC-RADIAL-MONODROMY"
               ]
             }
           ]
@@ -1052010,6 +1052448,15 @@
               "nodes": [
                 "EXT-ZHENG-BOUNDED-HODGE-LOCUS",
                 "ARITH-WEIL-SEVEN-CORRESPONDENCE"
+              ]
+            },
+            {
+              "path": "arithmetic/QUARTIC_DETERMINANT.md",
+              "locator": "QD2, finite spaces for each integral norm bound on the product base",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ZHENG-BOUNDED-HODGE-LOCUS",
+                "ARITH-QUARTIC-MIXED-HODGE-OBSTRUCTION"
               ]
             }
           ]
@@ -1436859,6 +1437306,94 @@
               "title": "Corollary ZQ3 (conditional cycles).",
               "nodes": [
                 "ARITH-ZHENG-PRODUCTS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/QUARTIC_DETERMINANT.md",
+          "sha256": "5663669dfcb3023291508ca44634de416a208474e86a3758edc3fc7ec74e541b",
+          "role": "proof",
+          "claims": [
+            "ARITH-QUARTIC-ORIENTATION-TEST",
+            "ARITH-QUARTIC-MIXED-HODGE-OBSTRUCTION",
+            "ARITH-QUARTIC-VOLUME-SUPPORT",
+            "ARITH-QUARTIC-TRANSVERSE-PERIODS",
+            "ARITH-QUARTIC-RADIAL-MONODROMY",
+            "ARITH-QUARTIC-RADIAL-CHARACTER"
+          ],
+          "dependencies": [
+            "EXT-ZHENG-SAITO-DISCRIMINANT",
+            "EXT-ZHENG-CHERN-FILTRATION",
+            "EXT-QUARTIC-RELATIVE-HILBERT",
+            "EXT-ZHENG-BOUNDED-HODGE-LOCUS",
+            "EXT-QUARTIC-LOCAL-TORELLI",
+            "ARITH-ZHENG-RANK-ONE"
+          ],
+          "gaps": [
+            "GAP-ARITH-QUARTIC-VOLUME",
+            "VERIFY-ARITH-ZHENG-QUARTIC"
+          ],
+          "explanation": "Audit of the conditional pencil construction. Separate universal tests, restrictions on transfers and on arbitrary witnesses, and transverse families. QD6 is open.",
+          "statements": [
+            {
+              "locator": "Proposition QD1 (equivalent tests for algebraicity).",
+              "kind": "proposition",
+              "line": 202,
+              "title": "Proposition QD1 (equivalent tests for algebraicity).",
+              "nodes": [
+                "ARITH-QUARTIC-ORIENTATION-TEST"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem QD2 (mixed Hodge classes).",
+              "kind": "theorem",
+              "line": 273,
+              "title": "Theorem QD2 (mixed Hodge classes).",
+              "nodes": [
+                "ARITH-QUARTIC-MIXED-HODGE-OBSTRUCTION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition QD3 (simultaneous exterior powers).",
+              "kind": "proposition",
+              "line": 384,
+              "title": "Proposition QD3 (simultaneous exterior powers).",
+              "nodes": [
+                "ARITH-QUARTIC-VOLUME-SUPPORT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition QD4 (a transverse family).",
+              "kind": "proposition",
+              "line": 460,
+              "title": "Proposition QD4 (a transverse family).",
+              "nodes": [
+                "ARITH-QUARTIC-TRANSVERSE-PERIODS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition QD5 (radial pencils).",
+              "kind": "proposition",
+              "line": 590,
+              "title": "Proposition QD5 (radial pencils).",
+              "nodes": [
+                "ARITH-QUARTIC-RADIAL-MONODROMY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question QD6.",
+              "kind": "open question",
+              "line": 718,
+              "title": "Open question QD6.",
+              "nodes": [
+                "GAP-ARITH-QUARTIC-VOLUME"
               ],
               "mapping_kind": "exact-statement"
             }
