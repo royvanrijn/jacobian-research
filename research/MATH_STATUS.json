@@ -197941,6 +197941,176 @@
             }
           ],
           "verification_note": "Separate arithmetic strengthening using the integral factorization in BC1. Independent review remains open."
+        },
+        {
+          "id": "ARITH-X1092-ELLIPTIC-PARENT",
+          "title": "X1092 has a full rational rank-17 basis and specializes to curve 302",
+          "state": "proved",
+          "scope": "The recovered elliptic K3 surface has geometric Picard number 19 and geometric Mordell–Weil lattice of rank 17 and determinant 1092, with a full basis over Q(t). At zero its sections span a primitive rank-17 subgroup of the displayed rank-31 group. The fibre rank is at least 31.",
+          "canonical_source": "arithmetic/x1092/README.md",
+          "checker": "arithmetic/x1092/rank.py",
+          "artifact_hash": "sha256:ec69e51a931c0f8687c42ef2f2f76bc024855eb9750c4e4c4b7c2226d7c7cc98",
+          "evidence": [
+            "arithmetic/x1092/construction_inputs.json",
+            "arithmetic/x1092/model.json",
+            "arithmetic/x1092/pencil.py",
+            "arithmetic/x1092/rank.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "SageMath 10.9 internally reconstructed the pencil and checked the height, specialization and point-count data. The rank deduction uses the written two-prime argument. No exact rank claim for the fibre.",
+          "sources": [
+            {
+              "path": "arithmetic/x1092/README.md",
+              "sha256": "77852730bfef629053e4b8b4fe3da764f40cde7d4b0ecec660a816e2cf839d20",
+              "locator": "Generic and specialized ranks"
+            },
+            {
+              "path": "arithmetic/x1092/construction_inputs.json",
+              "sha256": "8641c09069fc04b77a819b4602873858ed90a0eb858fde1b699e020f56b3129c",
+              "locator": "Historical quartic, 15 lines, four conics and marked section indices"
+            },
+            {
+              "path": "arithmetic/x1092/model.json",
+              "sha256": "cd7c31222450794c013a4429a862f526a61b6a2930296259182a1467585f816b",
+              "locator": "Rational functions, height Gram matrix, 31 points and specialization embedding"
+            },
+            {
+              "path": "arithmetic/x1092/pencil.py",
+              "sha256": "f2aea4ad23b5407658c9240fc180ec7a0652a2640051fda41bcb32eaa31b390d",
+              "locator": "Pencil conversion and reconstruction of all marked points"
+            },
+            {
+              "path": "arithmetic/x1092/rank.py",
+              "sha256": "ec69e51a931c0f8687c42ef2f2f76bc024855eb9750c4e4c4b7c2226d7c7cc98",
+              "locator": "heights, specialize, count and upper"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-X1092-GENUS-TWO-SECTIONS",
+          "title": "Genus two sections from the X1092 quartic",
+          "state": "proved",
+          "scope": "Projection gives a one-node double plane. Among the 544 certified split conics, 15 rational triple crossings off the node determine 105 distinct secants. Two additional sections have at least 94 rational points each and differ over Q. No completeness or novelty claim.",
+          "canonical_source": "arithmetic/x1092/README.md",
+          "checker": "arithmetic/x1092/check_plane.py",
+          "artifact_hash": "sha256:512a5dc24c672fba856ac094ac48530ff0f214b32e5e5656f1f85de26726693d",
+          "evidence": [
+            "arithmetic/x1092/construction_inputs.json",
+            "arithmetic/x1092/model.json",
+            "arithmetic/x1092/pencil.py",
+            "arithmetic/x1092/plane.json",
+            "arithmetic/x1092/check_plane.py",
+            "arithmetic/x1092/pair.py",
+            "arithmetic/x1092/search.py",
+            "arithmetic/x1092/sections.jsonl",
+            "arithmetic/x1092/conics.jsonl",
+            "arithmetic/x1092/split.py",
+            "arithmetic/x1092/pack.py",
+            "arithmetic/x1092/replay.sh",
+            "arithmetic/genus-two-conic-search/upstream.blobs",
+            "arithmetic/genus-two-conic-search/sieve.c",
+            "arithmetic/genus-two-conic-search/verify.py",
+            "arithmetic/genus-two-conic-search/patch_lift.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "SageMath 10.9 internally verified the projection, conic intersections and all 130 deeper point lists. A local search replay matched both JSONL certificates. No unrestricted maximum follows.",
+          "sources": [
+            {
+              "path": "arithmetic/x1092/README.md",
+              "sha256": "77852730bfef629053e4b8b4fe3da764f40cde7d4b0ecec660a816e2cf839d20",
+              "locator": "Projection and point certificates"
+            },
+            {
+              "path": "arithmetic/x1092/construction_inputs.json",
+              "sha256": "8641c09069fc04b77a819b4602873858ed90a0eb858fde1b699e020f56b3129c",
+              "locator": "Historical quartic, 15 lines, four conics and marked section indices"
+            },
+            {
+              "path": "arithmetic/x1092/model.json",
+              "sha256": "cd7c31222450794c013a4429a862f526a61b6a2930296259182a1467585f816b",
+              "locator": "Rational functions, height Gram matrix, 31 points and specialization embedding"
+            },
+            {
+              "path": "arithmetic/x1092/pencil.py",
+              "sha256": "f2aea4ad23b5407658c9240fc180ec7a0652a2640051fda41bcb32eaa31b390d",
+              "locator": "Pencil conversion and reconstruction of all marked points"
+            },
+            {
+              "path": "arithmetic/x1092/plane.json",
+              "sha256": "9c2a2513ea9984c651f02ce8537f48a9ba4108907a1d6acaf33cb73c5f5a432d",
+              "locator": "Projection matrix, sextic, node, split lines and triple crossings"
+            },
+            {
+              "path": "arithmetic/x1092/check_plane.py",
+              "sha256": "512a5dc24c672fba856ac094ac48530ff0f214b32e5e5656f1f85de26726693d",
+              "locator": "check_projection, check_curves and check_points"
+            },
+            {
+              "path": "arithmetic/x1092/pair.py",
+              "sha256": "326cd336ee2b4f4a952674ad3e0ff19ddb6f5066cf982e774ab74893183405e0",
+              "locator": "Exact elimination and rational intersections"
+            },
+            {
+              "path": "arithmetic/x1092/search.py",
+              "sha256": "e23c70e2c3fde63972691aaaacfc79a0124981eef0f464189403052345fc0305",
+              "locator": "Integral basis, sextic restriction, geometric seeds and point search"
+            },
+            {
+              "path": "arithmetic/x1092/sections.jsonl",
+              "sha256": "0a76e7fc08397a0b0abd597f6b9f41692992f62fa451df4ea645d6f6ae8c11df",
+              "locator": "The 130 section and point certificates"
+            },
+            {
+              "path": "arithmetic/x1092/conics.jsonl",
+              "sha256": "d085bba46a808a4cd85e812b6a490a87efb788b4b6351129bfe75afc543bd016",
+              "locator": "544 identities S = g² + qh"
+            },
+            {
+              "path": "arithmetic/x1092/split.py",
+              "sha256": "1b9a4a32f4cdbe97695a24482b3de2ec49302b699def666d8efb39331dbdcd69",
+              "locator": "Lifting split lines over the rationals"
+            },
+            {
+              "path": "arithmetic/x1092/pack.py",
+              "sha256": "3a0708612ed48a787727590086ccb0d147c3b84fed8c7f4bd84d2716ff1d13cb",
+              "locator": "Stage selection and portable certificates"
+            },
+            {
+              "path": "arithmetic/x1092/replay.sh",
+              "sha256": "aa92fd47a5043be9edc15809070c0df4fb1c0909158c551021cd369aaaafd33a",
+              "locator": "Full search replay and byte comparisons"
+            },
+            {
+              "path": "arithmetic/genus-two-conic-search/upstream.blobs",
+              "sha256": "712c7c032bde57cb23436190c39a42580b5020f3e0245d09e88ae53ec2b26355",
+              "locator": "Shared search input for replay.sh"
+            },
+            {
+              "path": "arithmetic/genus-two-conic-search/sieve.c",
+              "sha256": "d2d4bbc6fd49db9fc1f8bc0868c38e1a32fea03eb67773c8d1c22cdfa43a8898",
+              "locator": "Shared search input for replay.sh"
+            },
+            {
+              "path": "arithmetic/genus-two-conic-search/verify.py",
+              "sha256": "bf8d6150bdc29a01191c33beefdc7fce8cf629feb506f21e55df644a59c4861a",
+              "locator": "Shared search input for replay.sh"
+            },
+            {
+              "path": "arithmetic/genus-two-conic-search/patch_lift.py",
+              "sha256": "a38cdd1a22e2e37fb3a153267e4f086097cafccd937ac91505848d6843d19556",
+              "locator": "Shared search input for replay.sh"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -598699,6 +598869,191 @@
         "endpoint_role": "stronger_theorem",
         "evidence_type": "mathematical_obligation",
         "assessment": "Refuted by COMB-INTERLACE-FIVE. Already for one curve in degree sixteen the complete rational graph allows binary dimensions 40, 38 and 36. No classification at m≥6 is asserted."
+      },
+      {
+        "id": "SRC-ARITH-X1092-QUARTIC-PENCIL",
+        "title": "The X1092 quartic pencil and marked sections",
+        "scope": "The pencil W=tL on the retained quartic gives the stored Weierstrass equation and all 17 marked rational functions by a tangent frame and a quadratic substitution with rational inverse on the torus.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "finite_exact_computation",
+        "sources": [
+          {
+            "path": "arithmetic/x1092/README.md",
+            "sha256": "77852730bfef629053e4b8b4fe3da764f40cde7d4b0ecec660a816e2cf839d20",
+            "locator": "Recovered construction"
+          },
+          {
+            "path": "arithmetic/x1092/construction_inputs.json",
+            "sha256": "8641c09069fc04b77a819b4602873858ed90a0eb858fde1b699e020f56b3129c",
+            "locator": "Historical quartic, 15 lines, four conics and marked section indices"
+          },
+          {
+            "path": "arithmetic/x1092/model.json",
+            "sha256": "cd7c31222450794c013a4429a862f526a61b6a2930296259182a1467585f816b",
+            "locator": "Rational functions, height Gram matrix, 31 points and specialization embedding"
+          },
+          {
+            "path": "arithmetic/x1092/pencil.py",
+            "sha256": "f2aea4ad23b5407658c9240fc180ec7a0652a2640051fda41bcb32eaa31b390d",
+            "locator": "Pencil conversion and reconstruction of all marked points"
+          }
+        ]
+      },
+      {
+        "id": "SRC-ARITH-X1092-RANK-DATA",
+        "title": "Exact height, specialization and reduction data for X1092",
+        "scope": "The stored equation has 24 simple bad fibres. Its section degree matrix is positive definite with determinant 1092 and the index-two candidate has odd norm. The two pairs of fibre counts at 149 and 151 give the recorded traces. The fibre at zero has 31 independent displayed points by good reduction and the 17 columns have unit Smith factors.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "finite_exact_computation",
+        "sources": [
+          {
+            "path": "arithmetic/x1092/README.md",
+            "sha256": "77852730bfef629053e4b8b4fe3da764f40cde7d4b0ecec660a816e2cf839d20",
+            "locator": "Generic and specialized ranks"
+          },
+          {
+            "path": "arithmetic/x1092/rank.py",
+            "sha256": "ec69e51a931c0f8687c42ef2f2f76bc024855eb9750c4e4c4b7c2226d7c7cc98",
+            "locator": "heights, specialize, count and upper"
+          },
+          {
+            "path": "arithmetic/x1092/model.json",
+            "sha256": "cd7c31222450794c013a4429a862f526a61b6a2930296259182a1467585f816b",
+            "locator": "Rational functions, height Gram matrix, 31 points and specialization embedding"
+          }
+        ]
+      },
+      {
+        "id": "SRC-ARITH-X1092-DOUBLE-PLANE-DATA",
+        "title": "Projection and rational intersections on the X1092 double plane",
+        "scope": "The square-scaled quartic discriminant, the single ordinary plane node, 23 split lines, 544 split conics, their rational pair intersections and 130 section point certificates satisfy the retained exact checks. This covers the stored curves only.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "finite_exact_computation",
+        "sources": [
+          {
+            "path": "arithmetic/x1092/README.md",
+            "sha256": "77852730bfef629053e4b8b4fe3da764f40cde7d4b0ecec660a816e2cf839d20",
+            "locator": "Projection and point certificates"
+          },
+          {
+            "path": "arithmetic/x1092/construction_inputs.json",
+            "sha256": "8641c09069fc04b77a819b4602873858ed90a0eb858fde1b699e020f56b3129c",
+            "locator": "Historical quartic, 15 lines, four conics and marked section indices"
+          },
+          {
+            "path": "arithmetic/x1092/plane.json",
+            "sha256": "9c2a2513ea9984c651f02ce8537f48a9ba4108907a1d6acaf33cb73c5f5a432d",
+            "locator": "Projection matrix, sextic, node, split lines and triple crossings"
+          },
+          {
+            "path": "arithmetic/x1092/check_plane.py",
+            "sha256": "512a5dc24c672fba856ac094ac48530ff0f214b32e5e5656f1f85de26726693d",
+            "locator": "check_projection, check_curves and check_points"
+          },
+          {
+            "path": "arithmetic/x1092/pair.py",
+            "sha256": "326cd336ee2b4f4a952674ad3e0ff19ddb6f5066cf982e774ab74893183405e0",
+            "locator": "Exact elimination and rational intersections"
+          },
+          {
+            "path": "arithmetic/x1092/search.py",
+            "sha256": "e23c70e2c3fde63972691aaaacfc79a0124981eef0f464189403052345fc0305",
+            "locator": "Integral basis, sextic restriction, geometric seeds and point search"
+          },
+          {
+            "path": "arithmetic/x1092/sections.jsonl",
+            "sha256": "0a76e7fc08397a0b0abd597f6b9f41692992f62fa451df4ea645d6f6ae8c11df",
+            "locator": "The 130 section and point certificates"
+          },
+          {
+            "path": "arithmetic/x1092/conics.jsonl",
+            "sha256": "d085bba46a808a4cd85e812b6a490a87efb788b4b6351129bfe75afc543bd016",
+            "locator": "544 identities S = g² + qh"
+          },
+          {
+            "path": "arithmetic/x1092/split.py",
+            "sha256": "1b9a4a32f4cdbe97695a24482b3de2ec49302b699def666d8efb39331dbdcd69",
+            "locator": "Lifting split lines over the rationals"
+          },
+          {
+            "path": "arithmetic/x1092/pack.py",
+            "sha256": "3a0708612ed48a787727590086ccb0d147c3b84fed8c7f4bd84d2716ff1d13cb",
+            "locator": "Stage selection and portable certificates"
+          },
+          {
+            "path": "arithmetic/x1092/replay.sh",
+            "sha256": "aa92fd47a5043be9edc15809070c0df4fb1c0909158c551021cd369aaaafd33a",
+            "locator": "Full search replay and byte comparisons"
+          },
+          {
+            "path": "arithmetic/genus-two-conic-search/upstream.blobs",
+            "sha256": "712c7c032bde57cb23436190c39a42580b5020f3e0245d09e88ae53ec2b26355",
+            "locator": "Shared search input for replay.sh"
+          },
+          {
+            "path": "arithmetic/genus-two-conic-search/sieve.c",
+            "sha256": "d2d4bbc6fd49db9fc1f8bc0868c38e1a32fea03eb67773c8d1c22cdfa43a8898",
+            "locator": "Shared search input for replay.sh"
+          },
+          {
+            "path": "arithmetic/genus-two-conic-search/verify.py",
+            "sha256": "bf8d6150bdc29a01191c33beefdc7fce8cf629feb506f21e55df644a59c4861a",
+            "locator": "Shared search input for replay.sh"
+          },
+          {
+            "path": "arithmetic/genus-two-conic-search/patch_lift.py",
+            "sha256": "a38cdd1a22e2e37fb3a153267e4f086097cafccd937ac91505848d6843d19556",
+            "locator": "Shared search input for replay.sh"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-K3-TATE-ODD-FINITE-FIELDS",
+        "title": "Divisor classes on K3 surfaces over finite fields of odd characteristic",
+        "scope": "Madapusi Pera, Theorem 1. For a K3 surface over a finite field of odd characteristic and an invertible prime ℓ, the rational ℓ-adic Chern class map identifies Picard classes with Galois invariants of H²(1).",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/sources/madapusi-pera-1301.6326v3.pdf",
+            "sha256": "59cb094351b9ac3b882af3afb7effb88e6fc91dcb3c2ebe19bd662a0c14ca8b4",
+            "locator": "Theorem 1, page 1"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-K3-ARTIN-TATE-DISCRIMINANT",
+        "title": "Artin–Tate discriminant classes and the two-prime test",
+        "scope": "For an elliptic K3 over a finite field with the Tate equality, the Artin–Tate formula gives the absolute Picard discriminant up to squares from the leading Frobenius factor divided by q^(21−ρ). Full-rank good specializations must have equal geometric discriminants modulo squares. Elsenhans–Jahnel §1, especially 1.7–1.8.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/x1092/README.md",
+            "sha256": "77852730bfef629053e4b8b4fe3da764f40cde7d4b0ecec660a816e2cf839d20",
+            "locator": "Generic and specialized ranks, Artin–Tate formula and two-prime test"
+          }
+        ]
       }
     ],
     "implications": [
@@ -918796,6 +919151,39 @@
           "sha256": "b1d35009eb9e931662c0919ef44e79c838cab582d6ad357c837af4b97bd23faf",
           "locator": "Theorem 4, (15)–(22), the four-parent comparison and Keeping the tower progressions"
         }
+      },
+      {
+        "id": "RULE-ARITH-X1092-ELLIPTIC-PARENT",
+        "premises": [
+          "SRC-ARITH-X1092-QUARTIC-PENCIL",
+          "SRC-ARITH-X1092-RANK-DATA",
+          "EXT-ARITH-SCHUETT-SHIODA-ELLIPTIC-SURFACE-MORDELL-WEIL-HEIGHTS",
+          "EXT-ARITH-K3-TATE-ODD-FINITE-FIELDS",
+          "EXT-ARITH-K3-ARTIN-TATE-DISCRIMINANT"
+        ],
+        "conclusion": "ARITH-X1092-ELLIPTIC-PARENT",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/x1092/README.md",
+          "sha256": "77852730bfef629053e4b8b4fe3da764f40cde7d4b0ecec660a816e2cf839d20",
+          "locator": "Generic and specialized ranks"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "RULE-ARITH-X1092-GENUS-TWO-SECTIONS",
+        "premises": [
+          "SRC-ARITH-X1092-QUARTIC-PENCIL",
+          "SRC-ARITH-X1092-DOUBLE-PLANE-DATA"
+        ],
+        "conclusion": "ARITH-X1092-GENUS-TWO-SECTIONS",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/x1092/README.md",
+          "sha256": "77852730bfef629053e4b8b4fe3da764f40cde7d4b0ecec660a816e2cf839d20",
+          "locator": "Projection and point certificates"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -930258,6 +930646,15 @@
               "role": "context",
               "nodes": [
                 "SRC-ARITH-GENUS-TWO-CONIC-SEARCH"
+              ]
+            },
+            {
+              "path": "arithmetic/x1092/README.md",
+              "locator": "Reproduction, external search software",
+              "role": "context",
+              "nodes": [
+                "SRC-ARITH-X1092-DOUBLE-PLANE-DATA",
+                "ARITH-X1092-GENUS-TWO-SECTIONS"
               ]
             }
           ],
@@ -1015652,6 +1016049,15 @@
                 "EXT-ARITH-SCHUETT-SHIODA-ELLIPTIC-SURFACE-MORDELL-WEIL-HEIGHTS",
                 "ARITH-PELL-MORDELL-GENERIC-INTEGRAL-MORDELL-WEIL-BASES"
               ]
+            },
+            {
+              "path": "arithmetic/x1092/README.md",
+              "locator": "Generic and specialized ranks, Corollary 6.13 and §11.8",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-X1092-ELLIPTIC-PARENT",
+                "EXT-ARITH-SCHUETT-SHIODA-ELLIPTIC-SURFACE-MORDELL-WEIL-HEIGHTS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1062677,15 +1063083,24 @@
                 "EXT-K3-ABSOLUTE-HODGE",
                 "ARITH-K3-AGREEMENT-DENSITY"
               ]
+            },
+            {
+              "path": "arithmetic/x1092/README.md",
+              "locator": "Generic and specialized ranks, Theorem 1 over the two quadratic finite fields",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-X1092-ELLIPTIC-PARENT",
+                "EXT-ARITH-K3-TATE-ODD-FINITE-FIELDS"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked §§2.1, 3.1–3.4, 4.1, Proposition 4.2 and Corollary 4.4 for the rational period map and integral local system in characteristic zero. Inspected PDF SHA-256 59cb094351b9ac3b882af3afb7effb88e6fc91dcb3c2ebe19bd662a0c14ca8b4. Checked the relative Picard convention, discriminant kernel, rational period map and comparison at every prime in characteristic zero. Checked Propositions 1.2 and 4.6(3,4), Theorems 1.3 and 1.8 on descent, abelian motives and de Rham comparison.",
+          "verification_basis": "Checked §§2.1, 3.1–3.4, 4.1, Proposition 4.2 and Corollary 4.4 for the rational period map and integral local system in characteristic zero. Inspected PDF SHA-256 59cb094351b9ac3b882af3afb7effb88e6fc91dcb3c2ebe19bd662a0c14ca8b4. Checked the relative Picard convention, discriminant kernel, rational period map and comparison at every prime in characteristic zero. Checked Propositions 1.2 and 4.6(3,4), Theorems 1.3 and 1.8 on descent, abelian motives and de Rham comparison. Theorem 1 checked for the X1092 reductions in odd characteristic.",
           "local_sources": [
             {
               "path": "arithmetic/sources/madapusi-pera-1301.6326v3.pdf",
               "sha256": "59cb094351b9ac3b882af3afb7effb88e6fc91dcb3c2ebe19bd662a0c14ca8b4",
-              "locator": "§§2.1, 2.3, 2.10, 3.1–3.4, 4.1, Proposition 4.2, Corollary 4.4 and Proposition 4.6(1)"
+              "locator": "§§2.1, 2.3, 2.10, 3.1–3.4, 4.1, Proposition 4.2, Corollary 4.4 and Proposition 4.6(1), also Theorem 1"
             }
           ]
         },
@@ -1084635,6 +1085050,30 @@
               ]
             }
           ]
+        },
+        {
+          "id": "REF-ARITH-ELSENHANS-JAHNEL-SINGULAR-QUARTICS",
+          "title": "On the computation of the Picard group for certain singular quartic surfaces",
+          "citation": "Andreas-Stephan Elsenhans and Jörg Jahnel, §1, especially 1.7–1.8.",
+          "urls": [
+            "https://math.uni-paderborn.de/fileadmin-eim/mathematik/AG-Computeralgebra/Publications-elsenhans/det2m_r3.pdf"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/x1092/README.md",
+              "locator": "Generic and specialized ranks, discriminants at the two primes",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-K3-ARTIN-TATE-DISCRIMINANT",
+                "ARITH-X1092-ELLIPTIC-PARENT"
+              ]
+            }
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "title_status": "source_title",
+          "verification_basis": "Read the two-prime comparison and the Artin–Tate formula with its Tate hypothesis and square Brauer factor. Applied only after the finite-field Tate equality."
         }
       ],
       "internal_citations": [
@@ -1484257,6 +1484696,148 @@
           "gaps": [],
           "explanation": "Mathematical scope, build and replay commands, literature comparison and blind-reader record.",
           "statements": []
+        },
+        {
+          "path": "arithmetic/x1092/README.md",
+          "sha256": "77852730bfef629053e4b8b4fe3da764f40cde7d4b0ecec660a816e2cf839d20",
+          "role": "proof",
+          "claims": [
+            "ARITH-X1092-ELLIPTIC-PARENT",
+            "ARITH-X1092-GENUS-TWO-SECTIONS",
+            "SRC-ARITH-X1092-QUARTIC-PENCIL",
+            "SRC-ARITH-X1092-RANK-DATA",
+            "SRC-ARITH-X1092-DOUBLE-PLANE-DATA"
+          ],
+          "dependencies": [
+            "EXT-ARITH-SCHUETT-SHIODA-ELLIPTIC-SURFACE-MORDELL-WEIL-HEIGHTS",
+            "EXT-ARITH-K3-TATE-ODD-FINITE-FIELDS",
+            "EXT-ARITH-K3-ARTIN-TATE-DISCRIMINANT"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Recovered construction, generic and specialized ranks, projection and point certificates."
+        },
+        {
+          "path": "arithmetic/x1092/model.json",
+          "sha256": "cd7c31222450794c013a4429a862f526a61b6a2930296259182a1467585f816b",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X1092-QUARTIC-PENCIL",
+            "SRC-ARITH-X1092-RANK-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Rational functions, height Gram matrix, 31 points and specialization embedding."
+        },
+        {
+          "path": "arithmetic/x1092/construction_inputs.json",
+          "sha256": "8641c09069fc04b77a819b4602873858ed90a0eb858fde1b699e020f56b3129c",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X1092-QUARTIC-PENCIL",
+            "SRC-ARITH-X1092-DOUBLE-PLANE-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Historical quartic, 15 lines, four conics and marked section indices."
+        },
+        {
+          "path": "arithmetic/x1092/pencil.py",
+          "sha256": "f2aea4ad23b5407658c9240fc180ec7a0652a2640051fda41bcb32eaa31b390d",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X1092-QUARTIC-PENCIL"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Pencil conversion and reconstruction of all marked points."
+        },
+        {
+          "path": "arithmetic/x1092/rank.py",
+          "sha256": "ec69e51a931c0f8687c42ef2f2f76bc024855eb9750c4e4c4b7c2226d7c7cc98",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X1092-RANK-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "heights, specialize, count and upper."
+        },
+        {
+          "path": "arithmetic/x1092/check_plane.py",
+          "sha256": "512a5dc24c672fba856ac094ac48530ff0f214b32e5e5656f1f85de26726693d",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X1092-DOUBLE-PLANE-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "check_projection, check_curves and check_points."
+        },
+        {
+          "path": "arithmetic/x1092/plane.json",
+          "sha256": "9c2a2513ea9984c651f02ce8537f48a9ba4108907a1d6acaf33cb73c5f5a432d",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X1092-DOUBLE-PLANE-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Projection matrix, sextic, node, split lines and triple crossings."
+        },
+        {
+          "path": "arithmetic/x1092/pair.py",
+          "sha256": "326cd336ee2b4f4a952674ad3e0ff19ddb6f5066cf982e774ab74893183405e0",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X1092-DOUBLE-PLANE-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact elimination and rational intersections."
+        },
+        {
+          "path": "arithmetic/x1092/search.py",
+          "sha256": "e23c70e2c3fde63972691aaaacfc79a0124981eef0f464189403052345fc0305",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X1092-DOUBLE-PLANE-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Integral basis, sextic restriction, geometric seeds and point search."
+        },
+        {
+          "path": "arithmetic/x1092/pack.py",
+          "sha256": "3a0708612ed48a787727590086ccb0d147c3b84fed8c7f4bd84d2716ff1d13cb",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X1092-DOUBLE-PLANE-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Stage selection and portable certificates."
+        },
+        {
+          "path": "arithmetic/x1092/split.py",
+          "sha256": "1b9a4a32f4cdbe97695a24482b3de2ec49302b699def666d8efb39331dbdcd69",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X1092-DOUBLE-PLANE-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Lifting split lines over the rationals."
         }
       ]
     },

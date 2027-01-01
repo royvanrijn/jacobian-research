@@ -4097,6 +4097,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Elliptic periods of genus-two symmetric powers | Internal result | proved | [Source](SMOOTH_ELLIPTIC_HURWITZ.md) |
 | Rank of elliptic Hurwitz cycles on smooth curves | Internal result | proved | [Source](SMOOTH_ELLIPTIC_HURWITZ.md) |
 | Independent odd degrees in even genus | Internal result | proved | [Source](SMOOTH_ELLIPTIC_HURWITZ.md) |
+| X1092 has a full rational rank-17 basis and specializes to curve 302 | Internal result | proved | [Source](x1092/README.md) |
+| Genus two sections from the X1092 quartic | Internal result | proved | [Source](x1092/README.md) |
 
 **Computed obligations:** 486 unresolved; 110 resolved within their exact scope.
 

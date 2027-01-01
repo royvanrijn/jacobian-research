@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 25439 claim/source nodes, 19994 implication rules and 158 documented equivalence components. conditional: 316; falsified: 56; open: 1066; proved: 24001.
+The graph contains 25446 claim/source nodes, 19996 implication rules and 158 documented equivalence components. conditional: 316; falsified: 56; open: 1066; proved: 24008.
 
 The complete endpoint inventory contains 1282 records. Curated topic obligation lists omit 162 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -14179,6 +14179,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HURWITZ-SURFACE-PERIODS](arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md) | proved | partial | none in declared routes |
 | [ARITH-HURWITZ-SMOOTH-RANK](arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md) | proved | partial | none in declared routes |
 | [ARITH-HURWITZ-ODD-DEGREES](arithmetic/SMOOTH_ELLIPTIC_HURWITZ.md) | proved | partial | none in declared routes |
+| [ARITH-X1092-ELLIPTIC-PARENT](arithmetic/x1092/README.md) | proved | partial | none in declared routes |
+| [ARITH-X1092-GENUS-TWO-SECTIONS](arithmetic/x1092/README.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -15339,7 +15341,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (9673 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (9680 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

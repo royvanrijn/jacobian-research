@@ -130294,6 +130294,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Separate arithmetic strengthening using the integral factorization in BC1. Independent review remains open.
 
+### ARITH-X1092-ELLIPTIC-PARENT
+
+[X1092 has a full rational rank-17 basis and specializes to curve 302](arithmetic/x1092/README.md)
+
+**Exact scope:** The recovered elliptic K3 surface has geometric Picard number 19 and geometric Mordell–Weil lattice of rank 17 and determinant 1092, with a full basis over Q(t). At zero its sections span a primitive rank-17 subgroup of the displayed rank-31 group. The fibre rank is at least 31.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** SageMath 10.9 internally reconstructed the pencil and checked the height, specialization and point-count data. The rank deduction uses the written two-prime argument. No exact rank claim for the fibre.
+
+### ARITH-X1092-GENUS-TWO-SECTIONS
+
+[Genus two sections from the X1092 quartic](arithmetic/x1092/README.md)
+
+**Exact scope:** Projection gives a one-node double plane. Among the 544 certified split conics, 15 rational triple crossings off the node determine 105 distinct secants. Two additional sections have at least 94 rational points each and differ over Q. No completeness or novelty claim.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** SageMath 10.9 internally verified the projection, conic intersections and all 130 deeper point lists. A local search replay matched both JSONL certificates. No unrestricted maximum follows.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

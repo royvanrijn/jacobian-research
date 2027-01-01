@@ -6,7 +6,7 @@ This index maps the retained current research and paper sources to graph stateme
 
 Generated navigation, tooling guides and immutable deposited archives are excluded from this current-source inventory. Archived publication integrity is checked separately.
 
-**Inventory:** 11960/11960 documents; 13739 explicit source declarations indexed. Current mappings pass.
+**Inventory:** 11971/11971 documents; 13739 explicit source declarations indexed. Current mappings pass.
 
 [Dependency graph](DEPENDENCIES.md) · [Exact scopes](SCOPES.md) · [Maintenance guide](DEPENDENCY_GUIDE.md)
 
@@ -3800,6 +3800,17 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [arithmetic/verify_zheng_mixed.py](arithmetic/verify_zheng_mixed.py) | evidence | 0 | ARITH-ZHENG-MIXED-FROBENIUS, ARITH-ZHENG-MIXED-INERTIA, VERIFY-ARITH-ZHENG-MIXED | Gross–Koblitz interval calculation including all coordinate and interval boundary corrections, finite field counts, power tests and inertia spectra. |
 | [arithmetic/verify_zheng_periods.py](arithmetic/verify_zheng_periods.py) | evidence | 0 | ARITH-ZHENG-PERIOD-FIELDS, ARITH-ZHENG-PERIOD-COORDINATES, ARITH-ZHENG-PERIOD-VALUES, VERIFY-ARITH-ZHENG-PERIODS | Finite rational checks of the Euler vectors, cancelled lists, two series intervals and non-CM test. No numerical inference of independence. |
 | [arithmetic/verify_zheng_quartic.py](arithmetic/verify_zheng_quartic.py) | evidence | 0 | ARITH-ZHENG-FROBENIUS, ARITH-ZHENG-SEPARATION, VERIFY-ARITH-ZHENG-QUARTIC | Exact Artin–Hasse walk sums, small-field counts, Newton and cyclotomic checks, separation at 37 and the first four sequence terms. |
+| [arithmetic/x1092/README.md](arithmetic/x1092/README.md) | proof | 0 | ARITH-X1092-ELLIPTIC-PARENT, ARITH-X1092-GENUS-TWO-SECTIONS, SRC-ARITH-X1092-QUARTIC-PENCIL, SRC-ARITH-X1092-RANK-DATA, SRC-ARITH-X1092-DOUBLE-PLANE-DATA | Recovered construction, generic and specialized ranks, projection and point certificates. |
+| [arithmetic/x1092/check_plane.py](arithmetic/x1092/check_plane.py) | evidence | 0 | SRC-ARITH-X1092-DOUBLE-PLANE-DATA | check_projection, check_curves and check_points. |
+| [arithmetic/x1092/construction_inputs.json](arithmetic/x1092/construction_inputs.json) | evidence | 0 | SRC-ARITH-X1092-QUARTIC-PENCIL, SRC-ARITH-X1092-DOUBLE-PLANE-DATA | Historical quartic, 15 lines, four conics and marked section indices. |
+| [arithmetic/x1092/model.json](arithmetic/x1092/model.json) | evidence | 0 | SRC-ARITH-X1092-QUARTIC-PENCIL, SRC-ARITH-X1092-RANK-DATA | Rational functions, height Gram matrix, 31 points and specialization embedding. |
+| [arithmetic/x1092/pack.py](arithmetic/x1092/pack.py) | evidence | 0 | SRC-ARITH-X1092-DOUBLE-PLANE-DATA | Stage selection and portable certificates. |
+| [arithmetic/x1092/pair.py](arithmetic/x1092/pair.py) | evidence | 0 | SRC-ARITH-X1092-DOUBLE-PLANE-DATA | Exact elimination and rational intersections. |
+| [arithmetic/x1092/pencil.py](arithmetic/x1092/pencil.py) | evidence | 0 | SRC-ARITH-X1092-QUARTIC-PENCIL | Pencil conversion and reconstruction of all marked points. |
+| [arithmetic/x1092/plane.json](arithmetic/x1092/plane.json) | evidence | 0 | SRC-ARITH-X1092-DOUBLE-PLANE-DATA | Projection matrix, sextic, node, split lines and triple crossings. |
+| [arithmetic/x1092/rank.py](arithmetic/x1092/rank.py) | evidence | 0 | SRC-ARITH-X1092-RANK-DATA | heights, specialize, count and upper. |
+| [arithmetic/x1092/search.py](arithmetic/x1092/search.py) | evidence | 0 | SRC-ARITH-X1092-DOUBLE-PLANE-DATA | Integral basis, sextic restriction, geometric seeds and point search. |
+| [arithmetic/x1092/split.py](arithmetic/x1092/split.py) | evidence | 0 | SRC-ARITH-X1092-DOUBLE-PLANE-DATA | Lifting split lines over the rationals. |
 | [combinatorics/AFFINE_SLICES.md](combinatorics/AFFINE_SLICES.md) | proof | 4 | COMB-AFFINE-SLICES, COMB-AFFINE-DIRECTIONS | Four fixed positions, Sidon counting, the six kernels, the character filter and its even-multiplicity case. The dependent projection and disjoint plane exclusions use integer character bounds and tests on repeated planes of arbitrary multiplicity. |
 | [combinatorics/ARITHMETIC_INTERLACE.md](combinatorics/ARITHMETIC_INTERLACE.md) | proof | 7 | COMB-INTERLACE-TWISTS, COMB-INTERLACE-EXTREMA, COMB-INTERLACE-GAUSSIAN, COMB-INTERLACE-GROWING, COMB-INTERLACE-FIELD, COMB-INTERLACE-DIVISORS, COMB-INTERLACE-OCTIC, COMB-INTERLACE-FIVE, GAP-COMB-INTERLACE-UNIVERSAL-DIVISORS | Interlace law, extremizers, normal limit, growing prime range and integral field calculation, including arithmetic realisation and classification in degree sixteen. |
 | [combinatorics/BERGE_FULKERSON.md](combinatorics/BERGE_FULKERSON.md) | evidence | 5 | COMB-BF-COUNTS, COMB-BF-SPLIT, COMB-BF-PETERSEN, COMB-BF-TWENTY-TWO, COMB-BF-TRANSFER | Counts of six perfect matchings via marked Selmer groups at 431. Transfer to five even subgraphs retaining a full-support three-space can fail on the same graph and becomes exponentially rare along an explicit family. The general existence conjectures remain open here. |
