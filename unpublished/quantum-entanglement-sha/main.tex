@@ -1,0 +1,1273 @@
+\documentclass[11pt,reqno]{amsart}
+\ifdefined\pdftrailerid
+  \pdftrailerid{<\pdfmdfivesum file {main.tex}><\pdfmdfivesum file {main.tex}>}
+\fi
+\usepackage[letterpaper,hmargin=1.12in,vmargin=1.04in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amssymb,booktabs,verbatim}
+\usepackage[expansion=false]{microtype}
+\usepackage{tikz}
+\definecolor{ink}{RGB}{19,66,100}
+\definecolor{teal}{RGB}{0,112,106}
+\usepackage[colorlinks=true,allcolors=ink]{hyperref}
+\hypersetup{pdftitle={Quantum Entanglement and Error Correction in Tate--Shafarevich Groups},pdfauthor={Roy van Rijn}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\numberwithin{equation}{section}
+\newcommand{\F}{\mathbb F_2}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Sel}{\operatorname{Sel}}
+\newcommand{\Sha}{\operatorname{Sha}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\rad}{\operatorname{rad}}
+\newcommand{\ct}{\operatorname{CT}}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\Fr}{\operatorname{Frob}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\wt}{\operatorname{wt}}
+\newcommand{\mult}{\operatorname{mult}}
+\newcommand{\Div}{\mathrm{div}}
+\newcommand{\Qm}{\mathcal Q_{-}}
+\newcommand{\A}{\mathcal A}
+\newcommand{\D}{\mathcal D}
+\newcommand{\LL}{\mathcal L}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\1}{\mathbf 1}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\inv}{\operatorname{inv}}
+\newcommand{\cor}{\operatorname{cor}}
+\newcommand{\res}{\operatorname{res}}
+\newcommand{\codim}{\operatorname{codim}}
+\newcommand{\Fe}{F_{\rm e}^{\rm opt}}
+\title[Quantum entanglement in Tate--Shafarevich groups]{Quantum Entanglement and Error Correction\\ in Tate--Shafarevich Groups}
+\author{Roy van Rijn}
+\subjclass[2020]{11G05, 11R45, 81P45, 94B05}
+\keywords{Cassels--Tate pairing, quadratic twist, stabilizer code, cut-rank, quantum erasure}
+\begin{document}
+\raggedbottom
+\begin{abstract}
+For every pure qubit stabilizer state we realize four times the entropy
+of each subsystem, in bits, as the multiplicity of the cyclic factor of
+order four in a two-primary Tate--Shafarevich group modulo its divisible
+subgroup. All subsystems use twists of one elliptic curve over one real
+quadratic field. The key step is a signed trace formula that raises two
+complementary rational Selmer problems by one level. Applied to an
+encoding, the multiplicities determine the optimal entanglement fidelity
+after each known erasure and the support distribution of undetected
+Pauli errors. We prove a transition law for these multiplicities in a
+specified prime ensemble. A separate construction with auxiliary twist
+factors gives explicit realizations of the five-qubit, Steane and Shor
+codes over the same field. In the five-qubit example every balanced cut
+forces rank zero and twelve cyclic factors of order four, exhausting
+the two-primary group.
+\end{abstract}
+\maketitle
+
+\section{One field for all subsystems}
+
+Can the groups attached to a family of elliptic curves record how much
+information a quantum code loses when specified qubits disappear?
+Consider the five-qubit code encoding one qubit. Entangle its input with
+a reference qubit. Each three of the resulting six qubits have entropy
+three bits. We will give twelve primes, a real quadratic field $K$ and
+an explicit rule assigning a twist $A_X$ to every subset $X$ of the six
+qubits. For all twenty triples the rule gives
+\[
+          \rk A_X(K)=0,\qquad
+          \Sha(A_X/K)[2^\infty]\simeq(\Z/4\Z)^{12}.
+\]
+The smaller cuts have fewer factors of order four. Their multiplicities
+also count errors. For example, they give exactly thirty undetected
+nontrivial Pauli errors of weight three.
+
+Throughout, $E$ has Weierstrass coefficients $[1,-1,1,-9,-8]$ over
+$\Q$ and discriminant $-431$. Write $E^{(d)}$ for its quadratic
+twist by $d$. For an elliptic
+curve $A/K$ write
+\[
+ h_K(A)=\mult_{\Z/4\Z}\big(\Sha(A/K)[2^\infty]/\Div\big).
+\]
+Here $\Div$ is the maximal divisible subgroup. We count cyclic summands
+of \emph{exact} order four. A cyclic group of order eight contributes
+zero. Put
+\[
+ \Qm=\{q\text{ prime}:q\nmid862,\ q\equiv3\bmod4,\
+                    x^3-x-8\text{ irreducible modulo }q\}.
+\]
+For a set $U$ of prime labels write $P_U=\prod_{i\in U}p_i$.
+All entropies are von Neumann entropies with base-two logarithms.
+
+\begin{theorem}[Simultaneous realization]\label{main}
+For every $N\ge1$ there are $2N$ distinct primes $p_i\equiv1\bmod4$
+with $(p_i/431)=-1$, indexed by a set $L$ of two labels per qubit,
+such that the following holds over $K=\Q(\sqrt{P_L})$.
+
+For every pure stabilizer state on these $N$ qubits choose $N$ basis
+columns $I$ in a binary stabilizer generator matrix. If $X'$ denotes
+the two labels of each site in $X$, put
+\[
+       A_X=E^{(-qP_{I\triangle X'})},\qquad m(X)=h_K(A_X).
+\]
+There is a set of $q\in\Qm$ of relative natural density
+$2^{-\binom{2N}{2}}$ on which, simultaneously for every $X$,
+\begin{equation}\label{four}
+                       m(X)=4S(\rho_X).
+\end{equation}
+On that set $m(X)=2N$ forces rank zero over $K$ and
+$\Sha(A_X/K)[2^\infty]\simeq(\Z/4\Z)^{2N}$.
+\end{theorem}
+
+The density specifies one labelled matrix. Other matrices may give the
+same entropies. The primes defining $K$ can be chosen before the state,
+and $q$ is then fixed across all cuts. Complementary cuts give
+isomorphic curves over $K$. We use no hypothesis on finiteness of
+$\Sha$.
+
+\subsection*{Why order four appears}
+Write a binary matrix in systematic form $[1_I\mid B]$. Its fundamental
+graph has parts $I,J$ and cross matrix $B$. We arrange that on every
+rational subproduct the first Cassels--Tate pairing is the corresponding
+principal submatrix of this graph. For a cut $Y$, use the two supports
+$I\triangle Y$ and its complement. An edge lies inside one of these
+supports precisely when it crosses the cut. The two twists become
+isomorphic over $K$.
+
+The crucial point is that the two rational Selmer groups at level two
+supply \emph{all} the classes upstairs at level two. Every such class
+has a half at level four. The obstruction to halving again consists of
+the two rational first pairings, side by side. Thus the number of
+factors of order four is the rank of the symmetric matrix of crossing
+edges, twice the rank of the rectangular cut matrix. For a graph state
+on this bipartite graph the latter rank is already the entropy. For
+general stabilizers we take both Pauli coordinates at each site. This
+doubles the cut-rank once more.
+
+\subsection*{Consequences and antecedents}
+In the Choi state of an encoding, $R$ will denote the whole reference
+and $T$ a set of erased physical qubits. In the paired construction
+the formula
+\[
+ \Fe(T)=2^{-[m(R)+m(T)-m(R\cup T)]/4}
+\]
+gives the optimal entanglement fidelity. It also leads to an index of
+two eight-Selmer images. We recover weight enumerators and transfer
+linear rank inequalities to groups of twists. In a prime ensemble
+selecting uniform graph states, the normalized multiplicity difference
+has two transitions, one at the erasure threshold and the other at
+the complementary threshold.
+
+The separate quantum identities are known. Hein, Eisert and Briegel
+\cite[Proposition 3]{HEB} compute graph cut entropies. Gross and Walter
+\cite[Theorem 1 and Corollary 3]{GW} treat stabilizer reductions and
+information inequalities. The proof of Song and Cao
+\cite[Corollary 1, Supplementary Note 1.4]{SC} gives exactly the
+paired-coordinate doubling used here. Ganguly \cite[Lemma 8 and
+Theorem 9]{Gang} gives the graph rank and a single-dealer access
+criterion. Li and Fisher \cite[Theorem 1]{LF} identify supported logical
+dimension with mutual information. Mao and Fang \cite[Theorem 2.1]{MF}
+prove the optimal fixed-erasure fidelity formula. We give the short
+qubit arguments to keep track of the normalizations.
+
+On the arithmetic side, Morgan and Smith \cite{MS,Field} give the
+kernel, adjunction and quadratic comparison theorems used below.
+Morgan \cite[Proposition 3.3]{Morgan} compares first pairings with
+splitting at the old places. The prime variation in \cite[Sections
+2--3]{Prescribe} uses a moving transposition with a prescribed row.
+Here the moving prime acts by a three-cycle. We need simultaneous
+control on overlapping supports, including odd supports, and a passage
+from rational first pairings to actual groups over one field.
+Sections~\ref{sec:trace} and~\ref{sec:primes} prove these steps.
+Section~\ref{sec:explicit} gives a second construction in which a
+fixed list of auxiliary primes compensates for the dependence on the
+other vertices. It yields the numerical examples.
+
+\section{Complementary twists and the signed trace}\label{sec:trace}
+
+Write $V=E[2]$ and use the canonical identification on two-torsion
+under quadratic twisting. The two-division field has group $S_3$ and
+quadratic subfield $\Q(\sqrt{-431})$. Indeed the cubic $t^3-t-8$ is
+irreducible modulo three and has discriminant $-4\cdot431$. The
+element $(3t^2+7t)/8$ is a root of the cubic obtained by completing
+the square on $E$. Thus $K$ is disjoint from the two-division field,
+and no twist has nonzero rational two-torsion over either field.
+
+\subsection{Rational input}
+For this section let $L$ have any size $l\ge1$. The hypothesis we
+need on the primes $p_i$ is that there are independent classes
+$a_i\in H^1(\Q,V)$ for which
+\begin{equation}\label{edgeless}
+ \Sel_2(E^{(dP_U)}/\Q)=W_U:=\langle a_i:i\in U\rangle
+                  \qquad(U\subseteq L).
+\end{equation}
+Here $d$ is any product of distinct $-q$ with $q\in\Qm$, including
+the empty product. The common local conditions off the $p_i$ are
+those for $E^{(d)}$. At $p_i$ there are two transverse lines according
+as $i\notin U$ or $i\in U$. We call such a set of primes independent.
+Write $B_U(d)$ for the first Cassels--Tate pairing on this space in
+the indicated basis, reading $1/2$ as $1\in\F$. The pairing is
+alternating since the origin is a rational theta divisor
+\cite[Corollary 7]{PS}.
+
+\begin{proposition}[One matrix on all supports]\label{prescription}
+Independent sets of every size $l$ can be chosen so that
+\[
+                     B_U(-q)=H(q)[U]\qquad(U\subseteq L)
+\]
+for every $q\in\Qm$, with $H(q)$ uniform on the alternating binary
+$l$ by $l$ matrices in relative natural prime density. The set
+$\Qm$ has density $1/6$ among primes.
+\end{proposition}
+
+We prove the proposition in Section~\ref{sec:primes}. The next argument
+works on any independent set, even if the simultaneous matrix property
+fails. For one support $U$ fix the same $d$ on both sides. Set
+\[
+ A_+=E^{(dP_U)},\quad A_-=E^{(dP_{L\setminus U})},\quad
+ D_j^\pm=\Sel_{2^j}(A_\pm/\Q),\quad D_j=\Sel_{2^j}(A_+/K).
+\]
+The curves differ by the twist by $P_L$. Identify them over $K$.
+Denote restrictions by $i_\pm$ and traces by $t_\pm$, transporting
+the minus maps through this isomorphism. Its sign does not affect the
+subspaces. If $\sigma$ is the nonidentity automorphism acting on the
+plus model, $i_\pm t_\pm=1\pm\sigma$ by summing conjugates.
+
+\begin{theorem}[Signed trace]\label{trace}
+In $H^1(K,V)$ we have $D_1=W=\res W_L$. For every $j\ge1$,
+\begin{align}
+ 2D_{j+1}&=i_+D_j^+\oplus i_-D_j^-,\label{traceimage}\\
+ 0\longrightarrow W\longrightarrow D_{j+1}
+ &\xrightarrow{(t_+,t_-)}D_j^+\oplus D_j^-\longrightarrow0
+ \quad\text{is exact}.\label{traceexact}
+\end{align}
+In particular
+\begin{equation}\label{read}
+ h_K(A_+)=\rk B_U(d)+\rk B_{L\setminus U}(d)
+          =l-\dim 4D_3 .
+\end{equation}
+If this number is $l$, then $A_+(K)$ has rank zero and
+$\Sha(A_+/K)[2^\infty]\simeq(\Z/4\Z)^l$.
+\end{theorem}
+
+\begin{proof}
+We view each tower inside its direct limit. The inclusions of torsion
+modules give injections on global cohomology since the quotient modules
+have no invariants. The local Kummer condition is vanishing in
+cohomology of the curve and is unchanged under these inclusions.
+Thus $D_j$ is precisely the subgroup killed by $2^j$ in the limit,
+and likewise over $\Q$. Restriction on $H^1(\Q,V)$ is injective by
+inflation--restriction.
+
+On two-torsion the traces coincide. Their image lies in
+$W_U\cap W_{L\setminus U}=0$ since norms preserve Kummer conditions.
+The exact sequence following \cite[(8.4)]{Field} now puts all of $D_1$
+in the restriction of the rational Selmer structure with the
+\emph{sum} of the two local conditions. That sum is unrestricted at
+the $p_i$ and unchanged elsewhere. At each $p_i$ the quotient by
+the unramified line is one-dimensional, generated by $a_i$ there.
+Subtracting the indicated $a_i$ leaves an element of
+$\Sel_2(E^{(d)}/\Q)=0$. Conversely the two restrictions already contain
+every $a_i$. This proves $D_1=W$.
+
+The map $i_++i_-$ from the two rational groups is injective at every
+level since it is injective on the subgroup killed by two. For
+$w\in D_{j+1}$, the traces lie in $D_j^\pm$ because $2^jw\in W$ has
+zero traces. We have
+\[
+                  2w=i_+t_+w+i_-t_-w.
+\]
+To see that every summand on the right can occur, consider the sequence
+with kernel $A_\pm[2]$, middle term $A_\pm[2^{j+1}]$ and quotient
+$A_\pm[2^j]$ by doubling, with the point Kummer conditions. These
+conditions are exact by the maps on local points. For $u\in D_j^\pm$
+and $v\in W$, restriction adjunction gives
+\[
+              \ct_K(i_\pm u,v)=\ct_\Q(u,t_\pm v)=0 .
+\]
+Indeed the dual kernel is identified with two-torsion by the principal
+polarization, and restriction and norm of points give the local
+compatibilities in \cite[Corollary 4.9]{Field}. The left kernel theorem
+\cite[Theorem 1.3 and Example 1.4]{MS} says exactly that
+$i_\pm u\in2D_{j+1}$. Joint injectivity gives surjectivity of the
+two traces together and identifies their common kernel with $W$.
+
+At $j=1$ we get $2D_2=W$ and $D_2\simeq(\Z/4\Z)^l$. Thus $4D_3$
+is the direct sum of the two images $i_\pm(2D_2^\pm)$ by
+\eqref{traceimage} at $j=2$. These rational images are the radicals
+of the first pairings by the same kernel theorem. In fact the second
+form upstairs on $W$ is the orthogonal sum of those first forms.
+If $2w=x=i_+x_++i_-x_-$ then $t_\pm w=x_\pm$ by uniqueness.
+Pair $w$ with $y=i_+y_++i_-y_-$ and apply trace adjunction in the
+other direction. This gives
+$\sum_\pm\ct_\Q(x_\pm,y_\pm)$ independently of the half chosen.
+Here $w$ is the first input of the pairing for
+$0\to A_+[2]\to A_+[8]\to A_+[4]\to0$. On either rational side
+the first input after adjunction is killed by two. Pulling that
+sequence for $A_\pm$ back along $A_\pm[2]\hookrightarrow A_\pm[4]$
+gives the four-torsion sequence with its point conditions.
+Naturality thus identifies the resulting pairing with the first one.
+
+Finally the direct limit is an extension of $\Sha[2^\infty]$ by
+$A_+(K)\otimes\Q_2/\Z_2$, split as abelian groups by divisibility.
+A two-primary torsion group of finite two-rank is a sum of finitely
+many finite cyclic and Pr\"ufer groups. Indeed its compact dual modulo
+two is finite, so lifts of generators generate the dual over $\Z_2$
+by successive approximation, and the module structure theorem applies.
+The difference $\dim 2D_2-\dim 4D_3$ counts exactly the cyclic factors
+of order four. Larger or divisible summands contribute to both terms.
+If the difference is $l$, these factors exhaust the two-rank, proving
+the last assertion.
+\end{proof}
+
+\section{From columns to cuts}
+
+Let $M$ be the column matroid of $G=[1_I\mid B]$ over $\F$ with
+columns $L=I\sqcup J$. Thus $r(Y)$ is the dimension of the span of
+the columns in $Y$. Write $\bar Y=L\setminus Y$. Take
+\[
+  H=\begin{pmatrix}0&B\\ B^t&0\end{pmatrix},\qquad
+  \mu(Y)=h_K(E^{(dP_{I\triangle Y})}).
+\]
+Here and below we require the two rational forms on the complementary
+supports to be the indicated principal submatrices of $H$, as in
+Proposition~\ref{prescription}. We will also allow $d$ to depend on
+the unordered pair of supports in Section~\ref{sec:explicit}.
+
+\begin{lemma}[Cut identity]\label{cut}
+For every $Y$,
+\[
+ \mu(Y)=2\rk H[Y,\bar Y]=2\lambda_M(Y),\qquad
+ \lambda_M(Y)=r(Y)+r(\bar Y)-r(L).
+\]
+\end{lemma}
+\begin{proof}
+Put $I_Y=I\cap Y$, and similarly for $J$. The support $I\triangle Y$
+consists of $I_{\bar Y}$ and $J_Y$. Its form has rank
+$2\rk B[I_{\bar Y},J_Y]$ since a matrix and its transpose have equal
+rank. Add the complementary rank by \eqref{read}. The two rectangular
+blocks occupy disjoint rows and columns in $H[Y,\bar Y]$.
+Eliminating the identity columns gives
+$r(Y)=|I_Y|+\rk B[I_{\bar Y},J_Y]$. Adding its complement proves the
+second equality.
+\end{proof}
+
+Represent a Pauli operator up to scalar by $(x,z)\in\F^{2N}$,
+for the exponents of $X$ and $Z$. Two operators commute when
+$x\cdot z'+z\cdot x'=0$. A pure stabilizer state is fixed by a group
+of commuting signed Paulis whose label space $\D$ has dimension $N$.
+It is self-dual for this symplectic form. Let $\D_X$ denote its
+subspace supported in $X$, and abbreviate $S(\rho_X)$ to $S(X)$.
+The density matrix is the group average, the rank-one projector
+onto the common fixed space. Only elements supported in $X$ survive
+the partial trace. The resulting matrix is a scalar times a projector
+of rank $2^{|X|-\dim\D_X}$, by taking the trace of the subgroup
+average. Hence
+\begin{equation}\label{entropy}
+                         S(X)=|X|-\dim\D_X .
+\end{equation}
+For a graph state the space is $\{(x,\Gamma x)\}$ for a symmetric
+zero-diagonal adjacency matrix $\Gamma$. Formula~\eqref{entropy}
+gives $S(X)=\rk\Gamma[X,\bar X]$. In particular the graph of $H$
+itself has $\mu(Y)=2S(Y)$, with one label per vertex.
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+Take a generator matrix with row space $\D$, and use row operations
+to make the columns in $I$ the identity. Keep both original column
+labels at each site. For the set $X'$ of those labels we have
+\begin{equation}\label{paired}
+ r(X')=N-\dim\D_{X^c}=|X|+S(X)
+\end{equation}
+by projection and purity. Thus $\lambda_M(X')=2S(X)$. Prescribe
+$H(q)=H$ by Proposition~\ref{prescription} and use Lemma~\ref{cut}
+with $m(X)=\mu(X')$. The last assertion follows from
+Theorem~\ref{trace}.
+\end{proof}
+
+\subsection{Inequalities for different twists}
+We use $m(X)=cS(X)$ with $c=4$ in the paired construction and
+$c=2$ for the bipartite graph itself. Local unitaries preserve each
+entropy. In particular applying Hadamard gates on $J$ turns the graph
+of $H$ into the uniform superposition on the row space of $G$.
+Indeed its generators become translations by the rows and signs
+from the orthogonal space.
+
+\begin{corollary}[Rank inequalities]\label{ineq}
+All balanced binary linear rank inequalities on disjoint blocks of
+sites hold for the corresponding $m$ over the common field.
+In particular $m$ is submodular and, writing $AB$ for $A\cup B$ and
+\[
+ I_m(A:B\mid C)=m(AC)+m(BC)-m(C)-m(ABC),
+ \qquad I_m(A:B)=I_m(A:B\mid\varnothing),
+\]
+we have the Ingleton inequality
+\[
+ I_m(A:B\mid C)+I_m(A:B\mid D)+I_m(C:D)\ \ge\ I_m(A:B).
+\]
+\end{corollary}
+\begin{proof}
+In either case apply \eqref{paired} to the state. Balance means that
+for each block the coefficients of terms containing it sum to zero.
+Thus the term $|X|$ cancels and the positive scale $c$ preserves the
+inequality. Submodularity follows directly by taking sums and
+intersections of spans. For Ingleton let $A,B,C,D$ also denote the
+four spans. In units of $c$, the first term is the dimension of the
+intersection of the images of $A,B$ modulo $C$, at least
+$\dim U-\dim(U\cap C)$ for $U=A\cap B$. Use the same estimate
+modulo $D$. Since
+$\dim(U\cap C)+\dim(U\cap D)\le\dim U+\dim(C\cap D)$, the result
+follows.
+\end{proof}
+
+The general transfer of balanced inequalities follows the stabilizer
+entropy principle of \cite{GW}. The arithmetic assertion concerns this
+family with its specified labelling. It imposes no such inequality on
+arbitrarily selected elliptic curves.
+
+\subsection{When the multiplicities determine the whole two-primary group}
+For the paired construction the Selmer two-rank is exactly $2N$.
+This gives a sharp distinction between even and odd numbers of sites.
+
+\begin{theorem}[Saturation]\label{saturation}
+For a paired realization with exactly $2N$ prime labels, the following
+are equivalent for a cut $X$.
+\begin{enumerate}
+\item $m(X)=2N$.
+\item $|X|=N/2$ and $\rho_X$ is maximally mixed.
+\item $\rk A_X(K)=0$ and $\Sha(A_X/K)[2^\infty]\simeq(\Z/4\Z)^{2N}$.
+\end{enumerate}
+For even $N>0$, saturation at every balanced cut is possible precisely
+for $N=2,6$.
+\end{theorem}
+\begin{proof}
+Use $S(X)\le\min(|X|,N-|X|)$, with equality at the midpoint exactly
+for a maximally mixed reduction. Now apply \eqref{four} and
+\eqref{read}. For the simultaneous assertion put $N=2t$.
+All subsets of size at most $t$ have maximally mixed reduction by
+partial trace, hence support no nonzero stabilizer. By purity and
+\eqref{entropy}, each $(t+1)$-set supports exactly three nonzero
+elements, all of full support on that set. For $t\ge2$ a $(t+2)$-set
+supports fifteen nonzero elements, forcing $3(t+2)\le15$. When $t=2$,
+take two independent elements on a triple. Their sum has full support,
+so at every site they have distinct nonzero labels. They anticommute
+at all three sites, a contradiction. A Bell pair realizes $t=1$.
+For $t=3$ take a five-cycle with a hub joined to every vertex.
+Put the hub and two rim vertices on one side. If the two are adjacent,
+their cut rows are distinct unit vectors. Otherwise the two rows have
+weight two and are distinct. In either case adjoining the all-ones
+hub row gives rank three.
+\end{proof}
+
+This recovers the even qubit stabilizer cases of the absolute maximal
+entanglement problem (compare \cite{HS,HGS}). The conclusion exhausts
+the two-primary part, leaving odd-primary groups unrestricted.
+
+\section{Erasure, recovery and error weights}
+
+Let $P$ consist of $n$ physical sites of an $[[n,k]]$ stabilizer
+code, $1\le k\le n$, and let $R$ be $k$ reference qubits.
+Take the pure Choi state by applying a Clifford encoding isometry
+to one half of $k$ Bell pairs. More generally we can use any stabilizer
+purification of the normalized code projector with this reference.
+An input change of basis is a unitary on $R$ and leaves the relevant
+entropies unchanged. Denote the physical stabilizer label space by
+$S_0$, and the Choi stabilizer space by $\D$. Then
+$\D_R=0$ and $\D_P=S_0$, since the reference is maximally mixed
+and the physical marginal is the normalized projector.
+
+For a known erasure $T\subseteq P$ write $V_T$ for the physical
+Paulis supported in $T$, modulo phases. Write $\perp$ for symplectic
+orthogonality. Set
+\[
+ \LL_T=(S_0^\perp\cap V_T)/(S_0\cap V_T),\qquad
+ \Delta(T)=m(R)+m(T)-m(RT)=ck+m(T)-m(P\setminus T).
+\]
+Thus $\LL_T$ consists of the logical Paulis admitting a representative
+in $T$. Our fidelity convention is overlap with the pure maximally
+entangled input after decoding, optimized over all trace-preserving
+quantum recoveries.
+
+\begin{theorem}[Known erasure]\label{erasure}
+In either realization with $m=cS$,
+\begin{equation}\label{lost}
+   \ell(T):=\dim\LL_T=I(R:T)=\Delta(T)/c,\qquad
+   \Fe(T)=2^{-\ell(T)} .
+\end{equation}
+In particular the erasure is exactly correctable if and only if
+$\Delta(T)=0$. The minimum $|T|$ with $\Delta(T)>0$ is the distance.
+\end{theorem}
+\begin{proof}
+Projection of $\D$ to $P$ is injective and lands in $S_0^\perp$,
+hence is onto by dimension $n+k$. It identifies $\D_{RT}$ with
+$S_0^\perp\cap V_T$ and $\D_T$ with $S_0\cap V_T$. Subtract their
+dimensions using \eqref{entropy} to obtain $k+S(T)-S(RT)$.
+
+After erasure we may supply a maximally mixed replacement for $T$,
+which can also be discarded. This channel averages uniformly over
+$V_T$ since the average kills every nonidentity Pauli on $T$.
+Measuring the syndrome splits this mixture into orthogonal sectors.
+Within each sector the errors are uniform on a coset of
+$S_0^\perp\cap V_T$. Inverting a representative leaves a uniform
+mixture of $h=2^{\ell(T)}$ distinct logical Paulis $U_g$, modulo phase,
+since each has the same number of representatives. Decoding achieves
+overlap $1/h$ since only the identity has nonzero trace.
+
+For the converse, compose any recovery with the isometric embedding
+of the logical space into a fixed syndrome sector given by that
+representative. Write $Q_j$ for the resulting Kraus operators and
+$b=2^k$. Expanding the maximally entangled vector, the overlap in
+this sector is
+\[
+ \frac{1}{hb^2}\sum_{j,g}|\tr(Q_j U_g)|^2
+ \le \frac{1}{hb}\sum_j\tr(Q_j^\dagger Q_j)=\frac1h .
+\]
+This is Bessel's inequality for the orthonormal matrices
+$U_g^\dagger/\sqrt b$. Averaging proves optimality. When $h=1$ the
+representative correction works on every input, and exact correction
+requires unit overlap. Minimizing the weight of a nontrivial logical
+representative gives the last assertion.
+\end{proof}
+
+\subsection{The images inside one Selmer group}
+The isomorphism types suffice for \eqref{lost}. Marking the Selmer
+images gives more information. In the paired construction put
+$J_X=4\Sel_8(A_X/K)\subset W$ via the common two-torsion.
+
+\begin{proposition}[Selmer index]\label{index}
+There is a fixed identification $W\simeq\D\oplus\D$ carrying $J_X$
+to two copies of $\D_X\oplus\D_{X^c}$. In particular
+\[
+ \codim_W(J_R+J_T)=2\ell(T),\qquad
+ \Fe(T)=[W:J_R+J_T]^{-1/2}.
+\]
+\end{proposition}
+\begin{proof}
+On the basis coordinates $W_I$ complete $u$ to $(u,B^tu)$, and
+on $W_J$ complete $v$ to $(Bv,v)$. The first image is $\D$ and
+the second is its ordinary dot-product orthogonal. Swapping the two
+Pauli labels at each site in the second image identifies it with
+$\D$ by symplectic self-duality, preserving paired supports.
+By \eqref{traceimage}, $J_X$ consists of the two rational radicals.
+On $I\triangle X'$ the basis component has $u$ supported outside
+$X'$ with $(B^tu)_{J\cap X'}=0$. It therefore completes exactly to
+$\D_{X^c}$. The other component has $v$ supported inside $X'$ and
+$(Bv)_{I\setminus X'}=0$, giving $\D_X$ after the swap. The opposite
+support interchanges the roles.
+
+Write $U=P\setminus T$. In each copy the sum in question is
+$\D_P+\D_{RU}$, with intersection $\D_U$ between these summands.
+Its codimension is
+$ n+k-\dim\D_P-\dim\D_{RU}+\dim\D_U=k+S(T)-S(U)$.
+This proves both formulas. In the first copy, intersecting $J_{RT}$
+with labels supported on $RT$ and projecting modulo $\D_P$ locates
+$\LL_T$ inside $\D/\D_P\simeq S_0^\perp/S_0$.
+\end{proof}
+
+\subsection{From erasure sets to exact weights}
+We count physical Pauli operators up to phase, retaining different
+representatives of the same logical class. An undetected nontrivial
+error is a zero-syndrome Pauli acting nontrivially on the code.
+This distinction matters for degenerate codes.
+
+\begin{theorem}[Weight recovery]\label{weights}
+Let $a_j$ count undetected nontrivial errors of weight $j$.
+Their enumerator is
+\begin{equation}\label{enumerator}
+ \sum_{j=0}^n a_j z^j=
+ \sum_{T\subseteq P} 2^{|T|-m(T)/c}
+                  (2^{\Delta(T)/c}-1)z^{|T|}(1-z)^{n-|T|}.
+\end{equation}
+Replacing the parenthesized factor by $1$ or $2^{\Delta(T)/c}$
+gives the stabilizer or the Pauli normalizer enumerator, respectively.
+All three exact support distributions are determined.
+\end{theorem}
+\begin{proof}
+The stabilizer supported inside $T$ has size $2^{|T|-S(T)}$.
+The normalizer supported there is larger by index $|\LL_T|$.
+Their difference $b(T)$ is the coefficient preceding
+$z^{|T|}(1-z)^{n-|T|}$ on the right. Inclusion--exclusion gives
+$\sum_{T\subseteq U}(-1)^{|U|-|T|}b(T)$ for support exactly $U$.
+Multiply by $z^{|U|}$ and sum. The two other counts follow by the
+same inversion.
+\end{proof}
+
+This is the support transform underlying quantum weight enumerators
+\cite[Theorem 4]{Rains}. For independent errors, each nonidentity
+Pauli having probability $p/3$ at a site, the probability of a
+nontrivial undetected error is
+$\sum_j a_j(p/3)^j(1-p)^{n-j}$, as in \cite[Proposition 5]{ABKL}.
+This statistic concerns detection. For independent \emph{flagged}
+erasures with probability $p$, the optimal average overlap instead is
+\[
+ \sum_{T\subseteq P}p^{|T|}(1-p)^{n-|T|}
+            2^{-\Delta(T)/c}.
+\]
+Each erasure has its own recovery because the flag is observed.
+
+\section{A transition in prime density}\label{sec:transition}
+
+Fix $N=n+k$ and the $2N$ primes of Proposition~\ref{prescription}.
+Order the labels as two copies of $R\sqcup P$ and let $I$ be the
+first copy. Select moving primes by
+\begin{equation}\label{event}
+ H(q)=\begin{pmatrix}0&\Gamma\\\Gamma&0\end{pmatrix},
+ \qquad \Gamma=\Gamma^t,\quad \Gamma_{ii}=0,\quad
+                       \rk\Gamma[R,P]=k .
+\end{equation}
+This is an arithmetic condition on rational first pairings. Within
+$\Qm$ its relative density is
+\begin{equation}\label{density}
+ 2^{\binom N2-\binom{2N}2}
+          \prod_{i=0}^{k-1}(1-2^{i-n}).
+\end{equation}
+Indeed, among all labelled graphs the $k$ by $n$ reference block
+is uniform, and successive independent rows give the product.
+Conditionally $\Gamma$ is a uniform simple graph subject to this
+full-rank condition. Its graph state has maximally mixed reference.
+The physical marginal is a normalized stabilizer projector of rank
+$2^k$ by \eqref{entropy}, so the state purifies an $[[n,k]]$ code.
+
+All probabilities below first take relative prime density for
+fixed $n,k$. We then let $n$ grow. In particular $K$ is common to
+all cuts and moving primes at a given size. We assert no uniform
+bound on how far out in the primes one must go. The selection in
+\eqref{event} becomes sparse.
+
+\begin{theorem}[Two thresholds and the critical window]\label{transition}
+Suppose $k/n\to r\in(0,1)$ in the ensemble \eqref{event}. For a
+fixed set $T$ of size $t$ chosen independently of the graph, put
+$L_n=\Delta(T)/4$. If $t/n\to x$, then in mean absolute deviation
+from the stated limit,
+\begin{equation}\label{ramp}
+ \frac{L_n}{n}\ \longrightarrow\
+       f_r(x)=\min\{2r,\max\{0,r+2x-1\}\}.
+\end{equation}
+Away from $x_\pm=(1\pm r)/2$, the equality
+$L_n=\min\{2k,\max\{0,k+2t-n\}\}$ fails with exponentially small
+probability. Along sequences with fixed integer $d=n-k-2t$,
+\begin{equation}\label{critical}
+ \Pr(L_n=0)\ \longrightarrow\
+ \begin{cases}
+  \prod_{j=d+1}^\infty(1-2^{-j}),&d\ge0,\\
+  0,&d<0 .
+ \end{cases}
+\end{equation}
+For independent erasures of probability $p$ the limit in
+\eqref{ramp} holds with $x=p$. Below $x_-$ the probability of exact
+recovery tends to one, and above $x_-$ it tends to zero.
+If $k=rn+o(\sqrt n)$ and $p=x_-+a/\sqrt n$ for fixed real $a$, then
+\[
+  \lim\Pr(L_n=0)=\lim\mathbb E\,2^{-L_n}
+      =\Phi\left(\frac{-a}{\sqrt{x_-(1-x_-)}}\right),
+\]
+where $\Phi$ is the standard normal distribution function.
+\end{theorem}
+
+\begin{proof}
+Work first with an unconditioned uniform simple graph. For a cut of
+size $s$ its rectangular matrix has independent fair entries. Write
+$e_s$ for its rank deficiency from $\min(s,N-s)$, with the cut
+understood. Counting nonzero vectors killed on the smaller side gives
+\[
+ \mathbb E(2^{e_s}-1)
+   =(2^{\min(s,N-s)}-1)2^{-\max(s,N-s)}\le 2^{-|N-2s|}.
+\]
+This bounds both the mean deficiency and the probability of any
+deficiency. Conditioning multiplies the bounds by at most the reciprocal
+of the product in \eqref{density}, which tends to one.
+
+Apply the estimate to $T$ and $RT$. Since $L_n=k+S(T)-S(RT)$,
+replacing each rank by its maximum gives
+\[
+ k+\min(t,N-t)-\min(k+t,n-t)=\min(2k,\max(0,k+2t-n)).
+\]
+The mean absolute error is bounded by the sum of the two expected
+deficiencies. Away from the two breakpoints both gaps are linear
+in $n$, proving the first claims without any independence between
+the two cut ranks.
+
+For fixed $d$ the $T$ cut has gap $2k+d$ and rank $t$ with probability
+tending to one. On the event $S(T)=t$, we have $L_n=0$ if and only
+if the $(k+t)$ by $(n-t)$ cut of $RT$ has row rank $k+t$.
+For $d<0$ this is impossible. Otherwise the unconditioned probability
+is $\prod_{j=d+1}^{n-t}(1-2^{-j})$. The reference condition changes
+probabilities by $o(1)$.
+
+For independent erasures use the law of large numbers for $t$,
+boundedness of $L_n/n$, and the same conditional estimates. At the
+lower window the binomial central limit theorem gives
+\[
+ \frac{t-(n-k)/2}{\sqrt n}
+  \ \Longrightarrow\ \mathcal N(a,x_-(1-x_-)).
+\]
+The band $|t-(n-k)/2|\le n^{1/4}$ has probability tending to zero.
+Outside it and within $o(n)$ of the lower threshold with high
+probability, both deficiencies vanish except with probability
+$o(1)$. Below the band $L_n=0$, and above it $L_n\ge2n^{1/4}$ on
+this event. The two limits follow.
+\end{proof}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=8.1cm,y=2.35cm,>=stealth,font=\small]
+\draw[->] (0,0)--(1.09,0) node[right] {$x$};
+\draw[->] (0,0)--(0,1.27) node[above] {$f_{1/2}(x)$};
+\draw[densely dashed,gray] (0,1)--(.75,1)--(.75,0);
+\draw[ultra thick,teal] (0,0)--(.25,0)--(.75,1)--(1,1);
+\foreach \x/\lab in {0/0,.25/{1/4},.75/{3/4},1/1}
+ \draw (\x,0)--(\x,-.045) node[below] {$\lab$};
+\node[left] at (0,1) {$1$};
+\node[ink] at (.125,.20) {correctable};
+\node[ink] at (.47,.90) {partial loss};
+\node[ink] at (.88,.65) {full loss};
+\end{tikzpicture}
+\caption{Lost logical Pauli dimension per physical qubit at rate
+$1/2$. The vertical coordinate is a difference of three order-four
+multiplicities divided by $4n$.}\label{fig:threshold}
+\end{figure}
+
+Figure~\ref{fig:threshold} shows both changes of slope. The lower
+threshold agrees with the quantum erasure capacity boundary
+\cite{BDS}. Random binary matrices also govern the erasure transition
+studied in \cite[(22) and following discussion]{Gullans}. Here the probability measure
+is induced by prime density and the observable uses group structures.
+The result is for a specified erasure or an independently sampled
+one. The estimates do not give simultaneous correction of every set
+of a given size.
+
+\section{Prescribing the rational pairings}\label{sec:primes}
+
+We prove Proposition~\ref{prescription} in three steps. First we
+choose primes at which switching a local condition contributes a
+single independent class. Next we compute the change of a pairing
+entry under an additional twist. Finally we choose the primes so that
+adding any third vertex leaves the entry unchanged. The last step is
+needed because a prescription on the full support alone gives no
+control of the forms on smaller supports.
+
+\subsection{Local lines and joint evaluation}
+We use the base calculation $\Sel_2(E/\Q)=0$ of
+\cite[Section 2, Base vanishing]{Prescribe}. To recall the descent,
+in $\Q(t)$ for $t^3-t-8=0$ the maximal order has basis
+$1,t,(t^2-t)/2$ of discriminant $-431$. The Minkowski bound is
+less than six, three and five are inert, and the three primes over
+two are generated by $t-2,(t^2-t-2)/2,(t^2-3t+2)/2$.
+In cubic descent by $x-(3t^2+7t)/8$ the norm is square. The good
+odd conditions are unramified. At 431 the two factors have different
+residual roots and residue degrees one, so an integral abscissa can
+give a positive valuation at only one of them, necessarily even.
+Negative valuations are even by the monic cubic, and continuity
+treats the roots. At two, ordering the roots of $t$ by
+$24,13,27\bmod32$, the points with $x=0,2,6$ give even valuations
+and odd parts
+\[
+             (7,5,3),\quad (1,5,5),\quad (5,5,1)\pmod8 .
+\]
+They generate the local image of size $2|E[2](\Q_2)|=8$.
+Consequently only units of square norm remain globally. By unit
+rank one and the sign of the norm of $-1$ there is only one possible
+nontrivial class. The norm-one unit $13-6t$ has residues $(5,7,3)$
+and fails the second-coordinate test at two.
+
+Consider primes $p\equiv1\bmod4$ with $(p/431)=-1$.
+By reciprocity they act on $V$ as transpositions. The space
+$H^1(\Q_p,V)$ has dimension two with unramified line
+$L_p=V/(\Fr_p-1)V$. A ramified twist gives a transverse Kummer line
+$M_p$ by \cite[Lemma 2.11]{MR}. Both are totally singular for the same
+nondegenerate quadratic refinement by \cite[Lemmas 5.2 and 5.4]{KMR}.
+The sum of their generators is nonsingular, so the ramified line
+is independent of the unit part. At $q\in\Qm$ a three-cycle has
+neither invariants nor coinvariants. Thus $H^1(\Q_q,V)=0$, by the
+unramified and tame inertia sequence.
+
+All products of $p$ and $-q$ used here are $1\bmod4$. At two they
+give unramified twists with good reduction. At 431 the reduction is
+multiplicative of discriminant valuation one and the twists are
+unramified. In both cases the Kummer conditions are unchanged
+\cite[Lemma 2.10]{MR}. At infinity a transposition acts with equal
+kernel and image for $1+\mathrm{conj}$, so $H^1(\mathbb R,V)=0$.
+Elsewhere at good odd places off the support the conditions are
+unramified.
+
+Switching just $L_p$ to $M_p$ gives a group injecting into $M_p$
+by base vanishing. Its dimension is odd by the parity theorem
+\cite[Theorem 3.9]{KMR} for the two singular Selmer structures
+differing in one line. Write $a_p$ for its generator. On any finite
+set of these primes the $a_p$ span the relaxed group by cancellation
+of ramification. In the coordinates $L_s\oplus M_s$ write
+$\operatorname{loc}_s(a_p)=(A_{sp},\1_{s=p})$. The diagonal is
+zero. Reciprocity on $a_p\cup_e a_s$ for the additive Weil pairing
+$e$ gives $A_{sp}=A_{ps}$, since all other local terms vanish by
+isotropy. Thus the group for support $U$ is the kernel of $A[U]$
+in these coordinates. Condition~\eqref{edgeless} is equivalent to
+$A=0$ on the selected set. In particular for distinct selected
+vertices $i,j$ the class $a_i$ vanishes locally at $p_j$.
+
+Fix representatives of the $a_i$. On the subgroup fixing
+$F=\Q(V)$ the simultaneous evaluations fill $V^l$. Indeed
+$H^1(S_3,V)=0$ by the normal subgroup of order three with zero
+invariants. A proper joint image would be a proper submodule of a
+sum of simple copies of $V$, so a nonzero combination of coordinates
+would vanish since $\operatorname{End}_{S_3} V=\F$.
+Inflation--restriction contradicts independence. We retain the same
+image after fixing any finite abelian extension of $\Q$, since the
+lost quotient would have trivial conjugation action and $V^l$ has
+no trivial quotient.
+
+\subsection{Changes under insertion}
+On an independent set put $\beta_{ij}=B_{\{i,j\}}(1)_{ij}$ for $i<j$.
+Define changes
+\[
+ \delta_{k;ij}=B_{\{i,j,k\}}(1)_{ij}+\beta_{ij},\qquad
+ v_{ij}(q)=B_{\{i,j\}}(-q)_{ij}+\beta_{ij}.
+\]
+The following additivity will also let us replace the existential
+choice of primes by numerical data.
+
+\begin{lemma}[Additivity]\label{add}
+For any independent set, $i,j\in U$, $i<j$, and any allowed $d$,
+\begin{equation}\label{offset}
+ B_U(d)_{ij}=\beta_{ij}+
+    \sum_{k\in U\setminus\{i,j\}}\delta_{k;ij}
+                   +\sum_{q\mid d}v_{ij}(q).
+\end{equation}
+\end{lemma}
+\begin{proof}
+Compare two twists differing by one factor $p_k$ or $-q$, with
+quadratic character $\chi$ written additively. For $x=a_i,y=a_j$
+the sum of the two first pairings is the Cassels--Tate pairing
+of the sequence
+\begin{equation}\label{induced}
+ 0\longrightarrow V\xrightarrow{\mathrm{diag}}
+ \operatorname{Ind}_{\ker\chi}^{G_\Q}V\xrightarrow{+}V
+ \longrightarrow0
+\end{equation}
+with sum, induced point Kummer and intersection local conditions,
+respectively \cite[Example 4.6 and Section 8.2]{Field}. The middle
+module is two copies over the quadratic field with the factors
+interchanged by the character. In particular $y$ satisfies the dual
+kernel condition by local self-duality of both Kummer images.
+
+Choose a scalar cochain $\gamma$ with $d_{\rm coh}\gamma=x\cup_e y$.
+It exists by local isotropy and injectivity of the global Brauer
+group into the sum of its localizations. We take it unramified off
+$2,431,p_i,p_j$. Indeed at any additional odd prime the inputs are
+unramified and the restriction to inertia is a character. The only
+possible nonzero one is tame quadratic, removed by adding the
+quadratic character of that prime. Only finitely many occur.
+With $f=(x,0)$ and any admissible local cocycle lift $f_w$ of $x$,
+the formula of \cite[Definition 3.2]{MS} gives the local contribution
+\begin{equation}\label{compare}
+ \inv_w\left(\mathrm{diag}^{-1}(f-f_w)\cup_e y+
+                                   \chi\cup\gamma\right).
+\end{equation}
+In fact $d_{\rm coh}f=\mathrm{diag}(\chi\cup x)$, giving exactly the
+displayed correction by the cup rule. At split places take $f_w=f$.
+At a good odd place where everything is unramified, lift the Frobenius
+value to an unramified cocycle. The invariant is zero by inflation
+from the residue group.
+
+We compare this sum for different base products containing $i,j$
+and omitting the inserted factor. At the inserted prime and at any
+prime whose membership changes, $x$ vanishes locally as a class.
+If $x=d_{\rm coh}P$ there, the same coboundary $d_{\rm coh}(P,0)$
+works on both bases. At a retained odd prime where $\chi$ is
+nonsplit unramified, all rational local units become squares over the
+quadratic extension. The ratio of the two bases is a unit, so the
+induced conditions agree in the given two-torsion marking. This
+also treats 431. At two the ratio defines at most the unramified
+quadratic extension and the same argument applies. At infinity
+both real and complex first cohomology vanish. Thus identical lifts
+work in \eqref{compare}, including its primitive term. The change is
+independent of the other factors. Inserting them one at a time
+proves \eqref{offset}.
+\end{proof}
+
+\subsection{A moving prime and commutators}
+First hold any independent set fixed. Consider a new factor $-q$.
+At the old places the terms of \eqref{compare} are fixed on each
+compatible reduced progression modulo $8\cdot431 P_L$.
+This retains nonsplit local terms, in particular at 431 since
+$(q/431)=1$ but $(-q/431)=-1$. Write $\tau$ for Frobenius at $q$
+and $P=(\tau-1)^{-1}x(\tau)$. The coboundary lift at $q$ gives
+\begin{equation}\label{psi}
+               \gamma(\tau)+e(P,y(\tau)).
+\end{equation}
+Indeed the local cup in \eqref{compare} becomes $\chi$ cupped with
+the unramified character $\gamma+e(P,y)$, and the ramified character
+pairs with its Frobenius bit. This is the local calculation of
+\cite[(3.5)--(3.6)]{Morgan}. It also works if a new prime acts by a
+transposition and the old row is zero. Then choose any $P$ solving
+$(\tau-1)P=x(\tau)$. The ambiguity pairs to zero with $y(\tau)$
+since $y(\tau)\in(\tau-1)V$ and the fixed space annihilates this
+image.
+
+For $g,h$ fixing $V$, the differential of $\gamma_{ij}$ gives
+\begin{equation}\label{comm}
+ \gamma_{ij}([g,h])=e(a_i(g),a_j(h))+e(a_i(h),a_j(g)).
+\end{equation}
+The commutator kills every evaluation and cyclotomic character.
+Multiplying $\tau$ on the left by it adds \eqref{comm} to
+\eqref{psi}, with the same $P$. Take evaluations supported at $i$
+and $j$ respectively with pairing one. This toggles just that entry.
+All data factor through a common finite Galois quotient by continuity.
+The tests are invariant under conjugacy. For \eqref{psi} this follows
+also by substituting $sP+x(s)$ for $P$ under conjugation by $s$ and
+using the differential of $\gamma$. Consequently left translations
+give equal cardinalities of all bit patterns, and Chebotarev gives
+joint uniformity of $v(q)$ on each such progression. The group $S_3$
+has two three-cycles and its only quadratic subfield is distinct
+from $\Q(\sqrt{-1})$, giving density $1/6$ for $\Qm$.
+
+\subsection{Making every third-vertex change zero}
+Choose successive $p_j$ congruent to $1$ modulo eight and every
+earlier $p_i$, and to $13$ modulo 431. This last residue is a
+nonsquare, so the required transposition is compatible with the
+congruences. Indeed the cyclotomic intersection with $F$ is just
+the sign field for this modulus. Joint evaluation lets us make the
+row zero by prescribing the earlier cocycle values on Frobenius
+modulo $(\tau-1)V$. Equation~\eqref{comm} now lets us set all
+$\delta_{j;ik}$ on earlier pairs to zero without changing this row.
+We must still control $\delta_{k;ij}$ for each \emph{ordered} pair
+of distinct earlier indices $k,i$.
+
+Before choosing $p_j$, apply \eqref{induced} with $\chi_k$ the
+character of $p_k$ to the base twist by $p_i$. Its common Selmer
+space with the twist by $p_ip_k$ is the line on $a_i$.
+The sum pairing vanishes on that line by alternation. By the kernel
+theorem \cite[Theorem 8.4]{Field}, $a_i$ has a global induced Selmer
+lift. Adjust by a coboundary so the projection is exactly the chosen
+cocycle and write the lift as
+\[
+ (a_i,0)+\mathrm{diag}\, b_{k,i},\qquad
+                  d_{\rm coh} b_{k,i}=\chi_k\cup a_i .
+\]
+Avoid the finite ramification of all these lifts when choosing $p_j$.
+
+Use this global cocycle as the cochain lift for the base $p_ip_j$
+with second input $a_j$. The primitive in the Cassels--Tate
+definition can now be zero. Away from $p_j$ the lift still satisfies
+the local conditions. At two, $p_i,p_k$ the new unit is square,
+at 431 use the unramified quadratic extension of $\chi_k$, at the
+other good odd places use unramified conditions, and the real sign
+has not changed. At $p_j$, $\chi_k$ splits by reciprocity and
+$a_i$ vanishes locally. The lift has two equal unramified local
+classes, represented by $b_{k,i}(\tau)$ modulo $(\tau-1)V$.
+Subtract a local coboundary lifting $a_i$. Pairing the discrepancy
+with the transverse generator $a_j$ reads exactly this coinvariant
+bit, since the two lines pair perfectly. This computes $\delta_{k;ij}$.
+
+For $g,h$ fixing $V$ we have
+\[
+ b_{k,i}([g,h])=\chi_k(g)a_i(h)+\chi_k(h)a_i(g).
+\]
+Choose $g$ with character vector the unit at $k$ and all earlier
+evaluations zero. Take $h$ with character vector zero and arbitrary
+evaluations. This is possible by joint evaluation, since the
+characters are independent over $F$ by ramification at their separate
+primes. Left translation of $\tau$ by this commutator adds $a_i(h)$
+to the block with first index $k$ only. The translations
+\eqref{comm} on earlier pairs vanish because all $a_i(g)$ vanish.
+Thus we can kill every ordered change while retaining all previous
+conditions. In summary, the first commutators set the changes on
+earlier pairs, with no constraint on the mixed pairs. The second
+commutators set the mixed pairs while fixing the earlier changes.
+Both preserve the zero row and the congruences.
+The coinvariant tests are conjugacy invariant since they
+are the local classes of the indicated lifts on the zero row.
+Using one finite Galois quotient retaining the lifts, Chebotarev
+supplies the next prime. Induction and \eqref{offset} now give
+$H(q)_{ij}=\beta_{ij}+v_{ij}(q)$ on every support. This proves
+Proposition~\ref{prescription}.
+
+\section{Three codes over an explicit common field}\label{sec:explicit}
+
+The preceding induction need not produce small primes. We can use
+an arbitrary independent set instead if we allow a product of signed
+auxiliary primes that depends on the cut. Only the rational twist
+parameter changes. The quadratic field stays fixed.
+
+\begin{proposition}[Simultaneous correction of the two forms]\label{calibrate}
+Let $L$ be an ordered independent set of size $l$ and choose
+$\binom l2$ auxiliary primes $q_s\in\Qm$ whose vectors $v(q_s)$
+form a basis. For every alternating $H$ there is an affine function
+$z$ of the support indicator $u=\1_U$ such that
+$z(U)=z(L\setminus U)$ and, for $d_U=\prod_s(-q_s)^{z_s(U)}$,
+\[
+ B_U(d_U)=H[U],\qquad B_{L\setminus U}(d_U)=H[L\setminus U].
+\]
+Such auxiliary primes exist on every independent set.
+\end{proposition}
+\begin{proof}
+Joint uniformity in Section~\ref{sec:primes} gives the basis.
+Solve the invertible system
+\begin{equation}\label{solve}
+ \sum_s z_s(U)v_{ij}(q_s)=H_{ij}+\beta_{ij}
+       +\sum_{k\ne i,j}(1+u_i+u_k)\delta_{k;ij}\qquad(i<j).
+\end{equation}
+The right side is affine and unchanged by complement. For endpoints
+on the same side, the last coefficient is one just when $k$ lies
+on their side. Equation~\eqref{offset} gives both desired entries.
+For separated endpoints no entry is required. Using the smaller
+endpoint in \eqref{solve} simply fixes a choice on those pairs.
+\end{proof}
+
+\subsection{The labels and the curves}
+In order from $1$ to $12$ the primes are
+\[
+ (193,257,281,313,1049,1721,4057,4561,5021,5737,6961,7129).
+\]
+Thus all three constructions use the field
+\[
+              K=\Q(\sqrt{208323300714268452175067528916838344437}).
+\]
+Take $q_1,\ldots,q_{66}$ to be the first 64 primes of $\Qm$ in
+increasing order followed by its 66th and 73rd primes, $2579,2803$.
+For each code the reference is site one. The following descriptions
+specify $I$, the matrix $H$, and a partition of the labels into
+sites. Let $Y(X)$ be the union of the parts for sites in $X$.
+For the two CSS codes, extra zero columns represent isolated graph
+vertices grouped with the reference. These are product states and
+contribute no entropy. We use the conventional code descriptions
+in \cite[Tables 3.1, 3.2 and 3.4]{Gottesman} up to site permutation
+and local gates.
+
+\smallskip
+\noindent\textbf{Five-qubit code.}
+Take $I=\{1,\ldots,6\}$ and $H$ as in \eqref{event} for the wheel
+with hub 1 and rim $2,3,4,5,6$ in cyclic order. Site $i$ has labels
+$\{i,i+6\}$ and $c=4$. The physical stabilizers have labels
+$(x,Cx)$ for even $x$ on the rim, where $C$ is the cycle adjacency
+matrix. Indeed the hub coordinates must vanish. The cyclic shifts of
+$10010$ span this even space since the step-two edges form a cycle.
+They give $XZZXI$ and its translates, the five-qubit checks.
+
+\smallskip
+\noindent\textbf{Steane code.}
+Take $I=\{1,\ldots,4\}$ and the fundamental graph of the systematic
+matrix with extra columns $14,13,11,7,0,0,0,0$. Integers encode
+column bits with row one least significant. Sites are $1,\ldots,8$
+in order with labels $9$ through $12$ attached to site one, and $c=2$.
+The unpadded rows have weight four and pairwise overlap two, hence
+span a self-dual code. Shortening at 1 leaves the last three rows.
+After deletion of column 1 their seven columns are precisely the
+nonzero binary triples. In the uniform superposition description,
+both the $X$ and $Z$ checks on the physical sites are therefore those
+of the Steane code.
+
+\smallskip
+\noindent\textbf{Shor code.}
+Take $I=\{1,2,3\}$ and extra columns $7,1,1,2,2,4,4,0,0$.
+Sites are in order $4,1,2,3,5,6,7,8,9,10$, with labels $11,12$
+attached to 4, and $c=2$. In the uniform superposition the first
+three basis bits $a,b,c'$ are repeated on triples $(1,5,6)$,
+$(2,7,8)$ and $(3,9,10)$ of labels. The reference label 4 holds
+their parity. A Hadamard there gives the two logical words
+$2^{-3/2}(\ket{000}\pm\ket{111})^{\otimes3}$, paired with the
+reference basis.
+
+\begin{theorem}[Explicit twists]\label{examples}
+Use the constant $z_0$ and site masks $z_i$ of Table~\ref{tab:masks},
+where the low bit corresponds to $q_1=3$. For every subset $X$ set
+\begin{equation}\label{curves}
+ U=I\triangle Y(X),\qquad z=z_0+\sum_{i\in X}z_i,\qquad
+ A_X=E^{\left(P_U\prod_{s=1}^{66}(-q_s)^{z[s]}\right)} .
+\end{equation}
+Addition is binary exclusive or and $z[s]$ is bit $s$ counted from
+one. Then $h_K(A_X)=cS(X)$ for each code's Choi state. All twenty
+three-site cuts of the five-qubit encoding have rank zero and
+two-primary group $(\Z/4\Z)^{12}$.
+\end{theorem}
+
+\begin{table}[ht]
+\caption{Hexadecimal masks in \eqref{curves}. Row 0 is the constant,
+row 1 toggles the reference, and the remaining rows toggle physical
+sites in the stated order.}\label{tab:masks}
+\centering\small
+\begin{tabular}{r@{\quad}ccc}
+\toprule
+ & Five-qubit & Steane & Shor\\
+\midrule
+0&\texttt{19f2e86c85760796d}&\texttt{056345b23c5cbf124}&\texttt{3b514b9124276927e}\\
+1&\texttt{1c6654217fbf68149}&\texttt{0eacdafc3b9e97e74}&\texttt{117c9d721f486073b}\\
+2&\texttt{32b5ff49381b350a8}&\texttt{1a668479899bcbd95}&\texttt{20e8ef3bbaab35aa9}\\
+3&\texttt{04bcf5187c3450139}&\texttt{1f39bfeeacaa3de3b}&\texttt{1a668479899bcbd95}\\
+4&\texttt{24bde2434ee3afce4}&\texttt{3a94ed8f84b719366}&\texttt{1f39bfeeacaa3de3b}\\
+5&\texttt{3aa8af5ca1ffd2e6a}&\texttt{2e163e02bb22028a8}&\texttt{2e163e02bb22028a8}\\
+6&\texttt{347a136fd48c70256}&\texttt{0b2cf2cc55aed90c9}&\texttt{0b2cf2cc55aed90c9}\\
+7& &\texttt{3c8ebb1ac5145dbe0}&\texttt{3c8ebb1ac5145dbe0}\\
+8& &\texttt{28d37b30b180fed3d}&\texttt{28d37b30b180fed3d}\\
+9& & &\texttt{1b854af6d09e6df02}\\
+10& & &\texttt{1e290fccca54b6f82}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+For the five-qubit reference the support is $U=\{2,3,4,5,6,7\}$.
+Adding the first two rows gives the mask \texttt{0594bc4dfac96f824}
+and the resulting multiplicity is four.
+Adding all site rows to any mask leaves it unchanged, as the
+complement symmetry predicts.
+
+\begin{proof}
+We give the finite descent procedure and its outputs so the calculation
+can be repeated from the printed data. All twelve primes satisfy
+$p_i\equiv1\bmod4$ and $(p_i/431)=-1$. For a rational twist parameter
+$D$ use PARI/GP 2.15.4 \cite{PARI} on
+\[
+ \texttt{ellrank(elltwist(ellinit([1,-1,1,-9,-8]),D))}.
+\]
+Write the output as $[r_0,R_0,s,\text{points}]$. Use only the pair
+$(R_0+s,s)$. The first entry is the two-Selmer dimension since
+there is no rational two-torsion. The second is the dimension of
+$\Sha[2]/2\Sha[4]$, the rank of the first pairing by the kernel
+theorem and the Kummer sequences. Indeed all point classes lift
+and the image from four-Selmer maps onto $2\Sha[4]$.
+No determination of the Mordell--Weil rank by point search is needed.
+
+Put $d_0=1$, $d_s=-q_s$ for $1\le s\le66$.
+The following loops use lexicographic order on pairs and triples.
+Appendix~\ref{app:data} records every pair reading and triple witness.
+\begin{enumerate}
+\item For $0\le s\le66$ and $i<j$, take $D=d_s p_i p_j$.
+All $4422$ first entries are two. For $s=0$ this proves independence
+by the local matrix $A$. Record half the second entry as the bit
+$w_s(i,j)$, since an alternating plane has rank zero or two.
+Thus $\beta=w_0$ and $v(q_s)=w_s+w_0$. Binary elimination gives
+rank 66 for the 66 differences.
+\item For each $i<j<k$ find an index $0\le s\le48$ with output pair
+$(3,0)$ for $D=d_s p_ip_jp_k$. All 220 triples have such a witness.
+The entire alternating form then vanishes. By \eqref{offset},
+$\delta_{k;ij}=w_s(i,j)$ and the two other entries are obtained by
+permutation. One witness per triple suffices.
+\item Solve \eqref{solve} at $I$ to obtain row 0 of the table.
+For row $i>0$ solve it at $I\triangle Y(\{i\})$ and add row 0.
+Affineness gives \eqref{curves} on every cut.
+\end{enumerate}
+Now apply Proposition~\ref{calibrate} and Lemma~\ref{cut}.
+The wheel calculation in Theorem~\ref{saturation} proves the last
+assertion. Only the explicit numerical choices in this section use
+the finite descent outputs.
+\end{proof}
+
+\begin{table}[ht]
+\caption{$N_i$ counts physical triples with $\ell(T)=i$.
+$a_j$ counts nontrivial undetected errors of weight $j$.
+Omitted weights have count zero.}
+\label{tab:errors}
+\centering
+\begin{tabular}{lrrrrrrr}
+\toprule
+Code & $N_0$ & $N_1$ & $N_2$ & $a_3$ & $a_5$ & $a_7$ & $a_9$\\
+\midrule
+Five-qubit &0&0&10&30&18&0&0\\
+Steane &28&0&7&21&126&45&0\\
+Shor &54&30&0&39&207&333&189\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:errors} follows by forming the two principal submatrices
+for each $X$ in \eqref{curves}, summing their binary ranks, and
+applying \eqref{lost} and \eqref{enumerator}. For instance, for the
+five-qubit code each physical triple has $\ell=2$ and $S(T)=3$.
+It supports exactly three undetected nontrivial errors and no proper
+subset supports one. For Shor, every triple that fails correction
+has optimal overlap $1/2$. For Steane the seven failing triples
+have overlap $1/4$. Thus even at the same distance the three
+arithmetic families distinguish different amounts of lost information.
+
+\appendix
+\section{Descent data for the twelve primes}\label{app:data}
+
+For Theorem~\ref{examples}, read $w_0,\ldots,w_{66}$ across rows in
+hexadecimal. Bits run from the least significant in lexicographic
+pair order $(1,2),(1,3),\ldots,(11,12)$. The second block lists
+decimal witness indices $s$ in lexicographic triple order, twenty
+per line. Each specifies a descent with output pair $(3,0)$.
+
+For example $w_0(1,2)=0$ and $w_1(1,2)=1$. The first witness is
+$s=1$, so the form for $-3p_1p_2p_3$ vanishes. The change on the
+first pair when inserting $p_3$ is therefore $\delta_{3;12}=1$.
+This illustrates why the auxiliary correction is needed.
+
+\begingroup
+\fontsize{10}{10.5}\selectfont
+\verbatiminput{certificate.txt}
+\endgroup
+
+\paragraph{AI assistance and review.}
+ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
+exposition, proof review and verification code.
+
+\begin{thebibliography}{99}
+\raggedright
+\bibitem{ABKL} A. Ashikhmin, A. Barg, E. Knill and S. Litsyn,
+Quantum Error Detection I: Statement of the Problem,
+\href{https://arxiv.org/abs/quant-ph/9906126v1}{arXiv:quant-ph/9906126v1}.
+\bibitem{BDS} C. H. Bennett, D. P. DiVincenzo and J. A. Smolin,
+Capacities of Quantum Erasure Channels,
+\href{https://arxiv.org/abs/quant-ph/9701015v2}{arXiv:quant-ph/9701015v2}.
+\bibitem{Gang} S. Ganguly,
+Symplectic Matroids, Stabilizer Codes, and Quantum Secret-Sharing,
+\href{https://arxiv.org/abs/2611.27300v2}{arXiv:2611.27300v2}.
+\bibitem{Gottesman} D. Gottesman,
+Stabilizer Codes and Quantum Error Correction,
+\href{https://arxiv.org/abs/quant-ph/9705052v1}{arXiv:quant-ph/9705052v1}.
+\bibitem{GW} D. Gross and M. Walter,
+Stabilizer information inequalities from phase space distributions,
+\href{https://arxiv.org/abs/1302.6990v3}{arXiv:1302.6990v3}.
+\bibitem{Gullans} M. J. Gullans, S. Krastanov, D. A. Huse, L. Jiang and S. T. Flammia,
+Quantum coding with low-depth random circuits,
+\href{https://arxiv.org/abs/2010.09775v2}{arXiv:2010.09775v2}.
+\bibitem{HEB} M. Hein, J. Eisert and H. J. Briegel,
+Multi-party entanglement in graph states,
+\href{https://arxiv.org/abs/quant-ph/0307130v7}{arXiv:quant-ph/0307130v7}.
+\bibitem{HS} A. Higuchi and A. Sudbery,
+How entangled can two couples get?,
+\href{https://arxiv.org/abs/quant-ph/0005013v2}{arXiv:quant-ph/0005013v2}.
+\bibitem{HGS} F. Huber, O. G\"uhne and J. Siewert,
+Absolutely maximally entangled states of seven qubits do not exist,
+\href{https://arxiv.org/abs/1608.06228v3}{arXiv:1608.06228v3}.
+\bibitem{KMR} Z. Klagsbrun, B. Mazur and K. Rubin,
+Disparity in Selmer ranks of quadratic twists of elliptic curves,
+\href{https://arxiv.org/abs/1111.2321v4}{arXiv:1111.2321v4}.
+\bibitem{LF} Y. Li and M. P. A. Fisher,
+Statistical mechanics of quantum error correcting codes,
+\href{https://arxiv.org/abs/2007.03822v4}{arXiv:2007.03822v4}.
+\bibitem{MF} H. Mao and K. Fang,
+Reliability of quantum communication over erasure channels,
+\href{https://arxiv.org/abs/2611.24054v1}{arXiv:2611.24054v1}.
+\bibitem{MR} B. Mazur and K. Rubin,
+Ranks of twists of elliptic curves and Hilbert's tenth problem,
+\href{https://arxiv.org/abs/0904.3709v3}{arXiv:0904.3709v3}.
+\bibitem{Morgan} A. Morgan,
+Hasse principle for Kummer varieties in the case of generic $2$-torsion,
+\href{https://arxiv.org/abs/2309.02374v2}{arXiv:2309.02374v2}.
+\bibitem{MS} A. Morgan and A. Smith,
+The Cassels--Tate pairing for finite Galois modules,
+\href{https://arxiv.org/abs/2103.08530v3}{arXiv:2103.08530v3}.
+\bibitem{Field} A. Morgan and A. Smith,
+Field change for the Cassels--Tate pairing and applications to class groups,
+\href{https://arxiv.org/abs/2206.13403}{arXiv:2206.13403}.
+\bibitem{PARI} The PARI Group,
+PARI/GP 2.15.4,
+\href{https://pari.math.u-bordeaux.fr/dochtml/html-stable/Elliptic_curves.html\#ellrank}{\texttt{ellrank}, technical explanation}.
+\bibitem{PS} B. Poonen and M. Stoll,
+The Cassels--Tate pairing on polarized abelian varieties,
+\href{https://arxiv.org/abs/math/9911267}{arXiv:math/9911267}.
+\bibitem{Rains} E. Rains,
+Quantum Weight Enumerators,
+\href{https://arxiv.org/abs/quant-ph/9612015v1}{arXiv:quant-ph/9612015v1}.
+\bibitem{Prescribe} R. van Rijn,
+Prescribing Two-Primary Tate--Shafarevich Groups with One Varying Prime,
+\href{https://hexagonmath.org/2612.12593v1}{Hexagon:2612.12593v1}.
+\bibitem{SC} X. Song and R. Cao,
+Arithmetic of qudit dimensions governs erasure correction on the Fano plane and stabilizer-state entanglement,
+\href{https://arxiv.org/abs/2610.18905v2}{arXiv:2610.18905v2}.
+\end{thebibliography}
+\end{document}

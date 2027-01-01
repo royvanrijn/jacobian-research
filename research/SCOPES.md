@@ -134759,6 +134759,8 @@ Every binary matroid occurs on one 431 twist family. The four-Selmer images give
 
 One family of twists over one real quadratic field records every cut entropy of a pure qubit stabilizer state. For a stabilizer code the order-four multiplicities give the logical dimension supported on each erased set and the optimal recovery fidelity. Locating the logical classes uses marked Selmer images.
 
+The labelled multiplicities also give the support distributions of undetected Pauli errors. The two erasure thresholds concern a conditioned prime ensemble with the prime limit taken first. An affine choice of extra twist factors gives explicit five-qubit, Steane and Shor examples over a single field. Saturation determines the whole two-primary group.
+
 One moving prime gives quantum stabilizer codes up to the Gilbert–Varshamov rate. Fix the binary code first. At 431 the full pairing and the pair readings each work on any edgeless pool, with relative success density tending to one. The shorter simultaneous cutoff uses Dedekind GRH.
 
 For a preselected zero-offset pool at 431, clique counts on at most 2k vertices give two possible maximal qualifying sizes near k=2log₂ M−2log₂log₂ M+O(1) in the stated ranges. Almost every eligible q gives rank zero with exact two-primary order in degree 2^(√((log₂ X)/2)+O(1)) on Dedekind GRH with O(M²)-bit primes. Unconditional constructions give shorter prefixes or degree 2^(√(log₂ X)+O(1)) on specially chosen blocks with much larger allowed heights. Prior choice by itself is insufficient.
@@ -137864,6 +137866,90 @@ For odd rank-one twists the halving code is Reed–Muller. At four primes the ei
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal written proof. Python 3.12.3 compared the binary matrices, stabilizer supports, physical centralizers and codimensions on 166,870 reference/erasure pairs through five vertices and 656 on the wheel. The check uses prescribed forms and computes no Sha groups.
+
+### COMB-SHA-RANK-INEQUALITIES
+
+[Balanced rank inequalities for order-four multiplicities](../unpublished/quantum-entanglement-sha/main.tex)
+
+**Exact scope:** Every balanced binary linear rank inequality on disjoint site blocks holds for the labelled exact order-four multiplicities in a common paired stabilizer or bipartite graph family. This includes submodularity and Ingleton.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written reduction by cancellation of the modular support-size term. This is a consequence of the stabilizer entropy representation for the specified twists.
+
+### COMB-SHA-BALANCED-SATURATION
+
+[Maximal entanglement determines the whole two-primary group](../unpublished/quantum-entanglement-sha/main.tex)
+
+**Exact scope:** In the paired construction on exactly 2N primes, multiplicity 2N is equivalent to a balanced maximally mixed reduction, and to rank zero and two-primary Sha isomorphic to C₄^(2N). For even N>0 every balanced cut can attain this precisely at N=2 and 6.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof by the two-rank bound, Pauli support counts, the Bell pair and the wheel. No odd-primary assertion.
+
+### COMB-SHA-ERROR-WEIGHTS
+
+[Exact Pauli error support and weight distributions from Sha](../unpublished/quantum-entanglement-sha/main.tex)
+
+**Exact scope:** For an [[n,k]] qubit stabilizer code with 1≤k≤n the Choi multiplicities determine exact support counts and weight enumerators of stabilizers, normalizer Paulis and undetected nontrivial errors. The last count on subsets of T is 2^(|T|−m(T)/c) times (2^(Δ(T)/c)−1), with c=4 for paired labels or 2 for a bipartite realization.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal subset inversion proof. Physical representatives up to phase are counted individually. The finite code checks are recorded separately.
+
+### COMB-SHA-ERASURE-TRANSITION
+
+[Two thresholds for a difference of three Sha multiplicities](../unpublished/quantum-entanglement-sha/main.tex)
+
+**Exact scope:** Take relative prime density at fixed n,k in the paired graph ensemble of (5.1) before n tends to infinity with k/n tending to r in (0,1). For independent erasure choice of asymptotic fraction x, Δ/(4n) converges in mean to min(2r,max(0,r+2x−1)). Theorem 5.1 includes exponential bounds off both thresholds for fixed erasures, the fixed-gap product limit and the lower binomial window for k=rn+o(√n).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof using marginal rectangular rank deficiencies and the binomial central limit theorem. The conditioning is sparse. No uniform prime-height or worst-case erasure guarantee.
+
+### COMB-SHA-AFFINE-CORRECTION
+
+[Affine correction for complementary rational pairings](../unpublished/quantum-entanglement-sha/main.tex)
+
+**Exact scope:** On any independent l-prime set in the stated 431 family, a basis of binomial(l,2) signed three-cycle changes exists. For every alternating binary target a complement-invariant affine choice of signed factors realizes both prescribed principal forms on every complementary pair, over one quadratic field.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof by local comparison in Lemma 6.1 and binary inversion in Proposition 7.1. The factor product may vary with the cut.
+
+### COMB-SHA-THREE-CODES
+
+[Five-qubit, Steane and Shor twists over one explicit field](../unpublished/quantum-entanglement-sha/main.tex)
+
+**Exact scope:** Twelve explicit primes of product 208323300714268452175067528916838344437 and 66 auxiliary primes give all three Choi entropy and erasure profiles over the quadratic field of the product. The five-qubit scale is four, the two CSS scales are two. Every balanced cut of the five-qubit Choi state has rank zero and two-primary Sha C₄^12. The weight-three nontrivial undetected Pauli counts are 30, 21 and 39.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Python 3.12.3 and PARI/GP 2.15.4 replay of 4,422 pair descents, 220 triple witnesses, five composite controls, printed masks and all 1,344 site subsets. The arithmetic group interpretation uses the written trace proof. No independent replay.
 
 ### COMB-INTERLACE-EXTREMA
 

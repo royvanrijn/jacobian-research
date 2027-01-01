@@ -1,0 +1,31 @@
+{
+  "title": "Quantum Entanglement and Error Correction in Tate–Shafarevich Groups",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "summary": "For pure qubit stabilizer states, exact order-four multiplicities over one real quadratic field recover all cut entropies. Applications include erasure recovery, error weights, balanced rank inequalities, two-primary saturation, a conditioned prime-density transition and explicit twists for three codes.",
+  "status": "draft",
+  "published": false,
+  "catalogued_on": "2027-01-01",
+  "source": "main.tex",
+  "pdf": "paper.pdf",
+  "build": "SOURCE_DATE_EPOCH=1798761600 FORCE_SOURCE_DATE=1 latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex",
+  "abstract": "For every pure qubit stabilizer state we realize four times the entropy\nof each subsystem, in bits, as the multiplicity of the cyclic factor of\norder four in a two-primary Tate--Shafarevich group modulo its divisible\nsubgroup. All subsystems use twists of one elliptic curve over one real\nquadratic field. The key step is a signed trace formula that raises two\ncomplementary rational Selmer problems by one level. Applied to an\nencoding, the multiplicities determine the optimal entanglement fidelity\nafter each known erasure and the support distribution of undetected\nPauli errors. We prove a transition law for these multiplicities in a\nspecified prime ensemble. A separate construction with auxiliary twist\nfactors gives explicit realizations of the five-qubit, Steane and Shor\ncodes over the same field. In the five-qubit example every balanced cut\nforces rank zero and twelve cyclic factors of order four, exhausting\nthe two-primary group.",
+  "abstract_format": "latex",
+  "abstract_source": "main.tex",
+  "verification": {
+    "scope": "Internal proof and literature checks, PDF-only AI reading of a prior edition, clean byte-identical build and visual review of all 16 pages. Internal replay of 4,642 descents, five composite controls, printed masks and all 1,344 site subsets.",
+    "sha256": {
+      "main.tex": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+      "paper.pdf": "4423c86f2ccf4e5dd926fcfcad792287d8f5c1c751604320353f5ce4d59a0407",
+      "verify.py": "6653643b22c2d9d3212d05f0efddfec2343c98405ad5e4e54dee470331de390c",
+      "certificate.txt": "c2df71254a83c843890a7858e1bdfba1e9506ff6a314f72a14916ac387886c32"
+    },
+    "limits": "The finite descents support Section 7. The passage to the two-primary groups uses the written theorems. No independent replay, formal verification or external review."
+  },
+  "next_steps": [
+    "Seek specialist review of signed trace and the simultaneous pairing construction.",
+    "Independently replay the twelve-prime descent certificate."
+  ]
+}

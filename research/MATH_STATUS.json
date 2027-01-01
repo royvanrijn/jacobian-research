@@ -209304,6 +209304,11 @@
               "path": "combinatorics/ARITHMETIC_INTERLACE.md",
               "sha256": "f15229884df482b3324a02ed5effec3f7bc95ea2f8c954184392d4e80095c71a",
               "locator": "Theorem 1, (1)–(3), including the matching recursion"
+            },
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+              "locator": "prescription"
             }
           ]
         },
@@ -209352,6 +209357,16 @@
               "path": "combinatorics/SELMER_MATROIDS.md",
               "sha256": "af4e7030eda8ef09508906bb7b7ccbb94da827bbf6e9cb107b913b0945944cbf",
               "locator": "Theorem 2, (4)–(6), Proof of the trace sequence and Proof of the pairing and multiplicity formulas"
+            },
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+              "locator": "trace"
+            },
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+              "locator": "cut"
             }
           ]
         },
@@ -209451,6 +209466,11 @@
               "path": "combinatorics/STABILIZER_ERASURES.md",
               "sha256": "b1e3e5aad96cbc3288b5dab4ebafa0eee6d710d790d56ed125145eaeacda49a6",
               "locator": "Theorem 1 and (1)–(4), including the two cut conventions"
+            },
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+              "locator": "main"
             }
           ]
         },
@@ -209475,6 +209495,11 @@
               "path": "combinatorics/STABILIZER_ERASURES.md",
               "sha256": "b1e3e5aad96cbc3288b5dab4ebafa0eee6d710d790d56ed125145eaeacda49a6",
               "locator": "Theorem 2, (5), the Choi label projection and the syndrome sector bound"
+            },
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+              "locator": "erasure"
             }
           ]
         },
@@ -209531,6 +209556,173 @@
               "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
               "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15",
               "locator": "gp import only, no PARI calls"
+            },
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+              "locator": "index"
+            }
+          ]
+        },
+        {
+          "id": "COMB-SHA-RANK-INEQUALITIES",
+          "title": "Balanced rank inequalities for order-four multiplicities",
+          "state": "proved",
+          "scope": "Every balanced binary linear rank inequality on disjoint site blocks holds for the labelled exact order-four multiplicities in a common paired stabilizer or bipartite graph family. This includes submodularity and Ingleton.",
+          "canonical_source": "../unpublished/quantum-entanglement-sha/main.tex",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written reduction by cancellation of the modular support-size term. This is a consequence of the stabilizer entropy representation for the specified twists.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+              "locator": "ineq"
+            }
+          ]
+        },
+        {
+          "id": "COMB-SHA-BALANCED-SATURATION",
+          "title": "Maximal entanglement determines the whole two-primary group",
+          "state": "proved",
+          "scope": "In the paired construction on exactly 2N primes, multiplicity 2N is equivalent to a balanced maximally mixed reduction, and to rank zero and two-primary Sha isomorphic to C₄^(2N). For even N>0 every balanced cut can attain this precisely at N=2 and 6.",
+          "canonical_source": "../unpublished/quantum-entanglement-sha/main.tex",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof by the two-rank bound, Pauli support counts, the Bell pair and the wheel. No odd-primary assertion.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+              "locator": "saturation"
+            }
+          ]
+        },
+        {
+          "id": "COMB-SHA-ERROR-WEIGHTS",
+          "title": "Exact Pauli error support and weight distributions from Sha",
+          "state": "proved",
+          "scope": "For an [[n,k]] qubit stabilizer code with 1≤k≤n the Choi multiplicities determine exact support counts and weight enumerators of stabilizers, normalizer Paulis and undetected nontrivial errors. The last count on subsets of T is 2^(|T|−m(T)/c) times (2^(Δ(T)/c)−1), with c=4 for paired labels or 2 for a bipartite realization.",
+          "canonical_source": "../unpublished/quantum-entanglement-sha/main.tex",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal subset inversion proof. Physical representatives up to phase are counted individually. The finite code checks are recorded separately.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+              "locator": "weights"
+            }
+          ]
+        },
+        {
+          "id": "COMB-SHA-ERASURE-TRANSITION",
+          "title": "Two thresholds for a difference of three Sha multiplicities",
+          "state": "proved",
+          "scope": "Take relative prime density at fixed n,k in the paired graph ensemble of (5.1) before n tends to infinity with k/n tending to r in (0,1). For independent erasure choice of asymptotic fraction x, Δ/(4n) converges in mean to min(2r,max(0,r+2x−1)). Theorem 5.1 includes exponential bounds off both thresholds for fixed erasures, the fixed-gap product limit and the lower binomial window for k=rn+o(√n).",
+          "canonical_source": "../unpublished/quantum-entanglement-sha/main.tex",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof using marginal rectangular rank deficiencies and the binomial central limit theorem. The conditioning is sparse. No uniform prime-height or worst-case erasure guarantee.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+              "locator": "transition"
+            }
+          ]
+        },
+        {
+          "id": "COMB-SHA-AFFINE-CORRECTION",
+          "title": "Affine correction for complementary rational pairings",
+          "state": "proved",
+          "scope": "On any independent l-prime set in the stated 431 family, a basis of binomial(l,2) signed three-cycle changes exists. For every alternating binary target a complement-invariant affine choice of signed factors realizes both prescribed principal forms on every complementary pair, over one quadratic field.",
+          "canonical_source": "../unpublished/quantum-entanglement-sha/main.tex",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof by local comparison in Lemma 6.1 and binary inversion in Proposition 7.1. The factor product may vary with the cut.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+              "locator": "calibrate"
+            },
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+              "locator": "add"
+            }
+          ]
+        },
+        {
+          "id": "COMB-SHA-THREE-CODES",
+          "title": "Five-qubit, Steane and Shor twists over one explicit field",
+          "state": "proved",
+          "scope": "Twelve explicit primes of product 208323300714268452175067528916838344437 and 66 auxiliary primes give all three Choi entropy and erasure profiles over the quadratic field of the product. The five-qubit scale is four, the two CSS scales are two. Every balanced cut of the five-qubit Choi state has rank zero and two-primary Sha C₄^12. The weight-three nontrivial undetected Pauli counts are 30, 21 and 39.",
+          "canonical_source": "../unpublished/quantum-entanglement-sha/main.tex",
+          "checker": "../unpublished/quantum-entanglement-sha/verify.py",
+          "artifact_hash": "sha256:6653643b22c2d9d3212d05f0efddfec2343c98405ad5e4e54dee470331de390c",
+          "evidence": [
+            "../unpublished/quantum-entanglement-sha/verify.py",
+            "../unpublished/quantum-entanglement-sha/certificate.txt"
+          ],
+          "proof_type": "written with finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal Python 3.12.3 and PARI/GP 2.15.4 replay of 4,422 pair descents, 220 triple witnesses, five composite controls, printed masks and all 1,344 site subsets. The arithmetic group interpretation uses the written trace proof. No independent replay.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+              "locator": "examples"
+            },
+            {
+              "path": "../unpublished/quantum-entanglement-sha/verify.py",
+              "sha256": "6653643b22c2d9d3212d05f0efddfec2343c98405ad5e4e54dee470331de390c",
+              "locator": "Full rational descent replay and binary checks on all site subsets"
+            },
+            {
+              "path": "../unpublished/quantum-entanglement-sha/certificate.txt",
+              "sha256": "c2df71254a83c843890a7858e1bdfba1e9506ff6a314f72a14916ac387886c32",
+              "locator": "Appendix A, 67 rows and 220 triple indices"
             }
           ]
         },
@@ -214321,6 +214513,7 @@
         "For zero-offset pools at 431 the good even subproducts have the full labelled interlace law. More than three quarters implies all. The typical fraction has a Gaussian limit after rescaling. At full qualification the multiquadratic group has binary length m·2^(m−1) for m≥2. The invariant factors are uniform through four primes. Five primes give exactly eleven types, determined by (23)–(25) from compatible rational cochains. Formula (19) still applies beyond five.",
         "Every binary matroid occurs on one 431 twist family. The four-Selmer images give the Tutte exponents and all minors. Over one real quadratic field, twice the connectivity counts exact order-four factors in the finite part of two-primary Sha. Signed eight-Selmer images give flow tests. The four-colour criterion still requires strict positivity.",
         "One family of twists over one real quadratic field records every cut entropy of a pure qubit stabilizer state. For a stabilizer code the order-four multiplicities give the logical dimension supported on each erased set and the optimal recovery fidelity. Locating the logical classes uses marked Selmer images.",
+        "The labelled multiplicities also give the support distributions of undetected Pauli errors. The two erasure thresholds concern a conditioned prime ensemble with the prime limit taken first. An affine choice of extra twist factors gives explicit five-qubit, Steane and Shor examples over a single field. Saturation determines the whole two-primary group.",
         "One moving prime gives quantum stabilizer codes up to the Gilbert–Varshamov rate. Fix the binary code first. At 431 the full pairing and the pair readings each work on any edgeless pool, with relative success density tending to one. The shorter simultaneous cutoff uses Dedekind GRH.",
         "For a preselected zero-offset pool at 431, clique counts on at most 2k vertices give two possible maximal qualifying sizes near k=2log₂ M−2log₂log₂ M+O(1) in the stated ranges. Almost every eligible q gives rank zero with exact two-primary order in degree 2^(√((log₂ X)/2)+O(1)) on Dedekind GRH with O(M²)-bit primes. Unconditional constructions give shorter prefixes or degree 2^(√(log₂ X)+O(1)) on specially chosen blocks with much larger allowed heights. Prior choice by itself is insufficient.",
         "For single higher bits with one moving prime and O(√n) fixed primes, random restrictions cost j√(2k) to leading order between successive rank probabilities at the rates of S6. Third bits cost one unit above 105/256 and two above 3885/8192 through the next threshold under S10. A common pair realizes planes, so general third bits reach 63/128 at two units. S9 gives unconditional sharp intervals. The intervening bands remain open for arbitrary selectors.",
@@ -916668,6 +916861,117 @@
         }
       },
       {
+        "id": "RULE-COMB-SHA-RANK-INEQUALITIES",
+        "premises": [
+          "COMB-STABILIZER-ENTROPY"
+        ],
+        "conclusion": "COMB-SHA-RANK-INEQUALITIES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "../unpublished/quantum-entanglement-sha/main.tex",
+          "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+          "locator": "ineq"
+        }
+      },
+      {
+        "id": "RULE-COMB-SHA-BALANCED-SATURATION",
+        "premises": [
+          "COMB-STABILIZER-ENTROPY",
+          "COMB-SELMER-MATROID-TRACES"
+        ],
+        "conclusion": "COMB-SHA-BALANCED-SATURATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "../unpublished/quantum-entanglement-sha/main.tex",
+          "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+          "locator": "saturation"
+        }
+      },
+      {
+        "id": "RULE-COMB-SHA-ERROR-WEIGHTS",
+        "premises": [
+          "COMB-STABILIZER-ENTROPY",
+          "COMB-STABILIZER-ERASURES"
+        ],
+        "conclusion": "COMB-SHA-ERROR-WEIGHTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "../unpublished/quantum-entanglement-sha/main.tex",
+          "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+          "locator": "weights"
+        }
+      },
+      {
+        "id": "RULE-COMB-SHA-ERASURE-TRANSITION",
+        "premises": [
+          "COMB-INTERLACE-TWISTS",
+          "COMB-STABILIZER-ENTROPY",
+          "COMB-STABILIZER-ERASURES",
+          "COMB-CT-SIGNED-THREE-CYCLES"
+        ],
+        "conclusion": "COMB-SHA-ERASURE-TRANSITION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "../unpublished/quantum-entanglement-sha/main.tex",
+          "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+          "locator": "transition"
+        }
+      },
+      {
+        "id": "RULE-COMB-SHA-AFFINE-CORRECTION",
+        "premises": [
+          "COMB-CT-SIGNED-THREE-CYCLES",
+          "COMB-UBC-PFAFFIAN-OFFSETS"
+        ],
+        "conclusion": "COMB-SHA-AFFINE-CORRECTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "../unpublished/quantum-entanglement-sha/main.tex",
+          "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+          "locator": "calibrate"
+        }
+      },
+      {
+        "id": "RULE-COMB-SHA-THREE-CODES",
+        "premises": [
+          "COMB-SHA-AFFINE-CORRECTION",
+          "COMB-SELMER-MATROID-TRACES",
+          "COMB-STABILIZER-ENTROPY",
+          "COMB-STABILIZER-ERASURES",
+          "COMB-SHA-BALANCED-SATURATION",
+          "COMB-SHA-ERROR-WEIGHTS",
+          "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS"
+        ],
+        "conclusion": "COMB-SHA-THREE-CODES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "../unpublished/quantum-entanglement-sha/main.tex",
+          "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+          "locator": "examples"
+        }
+      },
+      {
+        "id": "RULE-COMB-STABILIZER-ENTROPY-ARTICLE",
+        "premises": [
+          "COMB-SELMER-MATROID-TRACES",
+          "COMB-INTERLACE-TWISTS"
+        ],
+        "conclusion": "COMB-STABILIZER-ENTROPY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "../unpublished/quantum-entanglement-sha/main.tex",
+          "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+          "locator": "main"
+        }
+      },
+      {
         "id": "RULE-COMB-INTERLACE-EXTREMA",
         "premises": [
           "COMB-INTERLACE-TWISTS",
@@ -1015103,6 +1015407,15 @@
               "nodes": [
                 "ARITH-HECKE-HEIGHT-OPPOSITE-ROWS"
               ]
+            },
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "locator": "bibitem MR Lemmas 2.10 and 2.11 on unramified twists at good or odd multiplicative places and transverse local Kummer images.",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-SHA-AFFINE-CORRECTION",
+                "COMB-INTERLACE-TWISTS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1016321,6 +1016634,14 @@
               "role": "context",
               "nodes": [
                 "COMB-FOUR-HEIGHTS"
+              ]
+            },
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "locator": "bibitem PARI ellrank technical explanation, unconditional two-Selmer and first pairing dimensions for rational twists without rational two-torsion.",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-SHA-THREE-CODES"
               ]
             }
           ],
@@ -1043799,6 +1044120,15 @@
               "nodes": [
                 "ARITH-HECKE-HEIGHT-OPPOSITE-ROWS"
               ]
+            },
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "locator": "bibitem KMR Lemmas 5.2 and 5.4 and Theorem 3.9, common quadratic structure, singular lines and parity under a one-line change.",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-SHA-AFFINE-CORRECTION",
+                "COMB-INTERLACE-TWISTS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1045413,6 +1045743,15 @@
               "nodes": [
                 "COMB-MW-TOWER-OBSTRUCTION"
               ]
+            },
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "locator": "bibitem MS Theorem 1.3, Example 1.4 and Definition 3.2, kernel theorem, point conditions and cochain definition.",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-SELMER-MATROID-TRACES",
+                "COMB-SHA-AFFINE-CORRECTION"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1045946,6 +1046285,15 @@
                 "ARITH-HECKE-HEIGHT-OPPOSITE-ROWS",
                 "ARITH-HECKE-HEIGHT-TOWER-SELMER"
               ]
+            },
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "locator": "bibitem PS Corollary 7, alternation with a rational theta divisor.",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-SELMER-MATROID-TRACES",
+                "COMB-SHA-AFFINE-CORRECTION"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1045964,7 +1046312,8 @@
             "https://api.repository.cam.ac.uk/server/api/core/bitstreams/cd15c83e-4515-41c7-b6bc-daf3c3b6f2c3/content",
             "https://arxiv.org/pdf/2309.02374#page=10",
             "https://arxiv.org/pdf/2309.02374#page=11",
-            "https://arxiv.org/pdf/2309.02374#page=17"
+            "https://arxiv.org/pdf/2309.02374#page=17",
+            "https://arxiv.org/abs/2309.02374v2"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -1046521,6 +1046870,15 @@
               "role": "context",
               "nodes": [
                 "COMB-MW-TOWER-OBSTRUCTION"
+              ]
+            },
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "locator": "bibitem Morgan Proposition 3.3 and (3.5)–(3.6), moving-prime calculation. Section 6 supplies the nonsplit and transposition arguments.",
+              "role": "context",
+              "nodes": [
+                "COMB-SHA-AFFINE-CORRECTION",
+                "COMB-INTERLACE-TWISTS"
               ]
             }
           ],
@@ -1049611,6 +1049969,16 @@
               "role": "mathematical_input",
               "nodes": [
                 "COMB-MW-TOWER-OBSTRUCTION"
+              ]
+            },
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "locator": "bibitem Field Example 4.6, Corollary 4.9, (8.2)–(8.4) and Theorem 8.4, adjunction, sum pairing and induced Selmer lift.",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-SELMER-MATROID-TRACES",
+                "COMB-SHA-AFFINE-CORRECTION",
+                "COMB-INTERLACE-TWISTS"
               ]
             }
           ]
@@ -1082043,7 +1082411,8 @@
           "title": "Multi-party entanglement in graph states",
           "citation": "M. Hein, J. Eisert and H. J. Briegel, arXiv:quant-ph/0307130v7.",
           "urls": [
-            "https://arxiv.org/pdf/quant-ph/0307130#page=7"
+            "https://arxiv.org/pdf/quant-ph/0307130#page=7",
+            "https://arxiv.org/abs/quant-ph/0307130v7"
           ],
           "local_sources": [],
           "verification": "source_read",
@@ -1082058,6 +1082427,14 @@
               "nodes": [
                 "COMB-STABILIZER-ENTROPY"
               ]
+            },
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "locator": "bibitem HEB Proposition 3, graph-state entropy equals binary cut-rank in bits.",
+              "role": "context",
+              "nodes": [
+                "COMB-STABILIZER-ENTROPY"
+              ]
             }
           ]
         },
@@ -1082066,7 +1082443,8 @@
           "title": "Stabilizer information inequalities from phase space distributions",
           "citation": "David Gross and Michael Walter, arXiv:1302.6990v3.",
           "urls": [
-            "https://arxiv.org/pdf/1302.6990#page=3"
+            "https://arxiv.org/pdf/1302.6990#page=3",
+            "https://arxiv.org/abs/1302.6990v3"
           ],
           "local_sources": [],
           "verification": "source_read",
@@ -1082081,6 +1082459,15 @@
               "nodes": [
                 "COMB-STABILIZER-ENTROPY"
               ]
+            },
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "locator": "bibitem GW Theorem 1 and Corollary 3, reduced stabilizer entropies and balanced inequalities.",
+              "role": "context",
+              "nodes": [
+                "COMB-STABILIZER-ENTROPY",
+                "COMB-SHA-RANK-INEQUALITIES"
+              ]
             }
           ]
         },
@@ -1082089,7 +1082476,8 @@
           "title": "Arithmetic of qudit dimensions governs erasure correction on the Fano plane and stabilizer-state entanglement",
           "citation": "Xidan Song and Ruifeng Cao, arXiv:2610.18905v2.",
           "urls": [
-            "https://arxiv.org/pdf/2610.18905#page=23"
+            "https://arxiv.org/pdf/2610.18905#page=23",
+            "https://arxiv.org/abs/2610.18905v2"
           ],
           "local_sources": [],
           "verification": "source_read",
@@ -1082104,6 +1082492,14 @@
               "nodes": [
                 "COMB-STABILIZER-ENTROPY"
               ]
+            },
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "locator": "bibitem SC Corollary 1, proof in Supplementary Note 1.4, paired stabilizer coordinate doubling.",
+              "role": "context",
+              "nodes": [
+                "COMB-STABILIZER-ENTROPY"
+              ]
             }
           ]
         },
@@ -1082112,7 +1082508,8 @@
           "title": "Symplectic Matroids, Stabilizer Codes, and Quantum Secret-Sharing",
           "citation": "Sayantan Ganguly, arXiv:2611.27300v2.",
           "urls": [
-            "https://arxiv.org/pdf/2611.27300#page=6"
+            "https://arxiv.org/pdf/2611.27300#page=6",
+            "https://arxiv.org/abs/2611.27300v2"
           ],
           "local_sources": [],
           "verification": "source_read",
@@ -1082123,6 +1082520,15 @@
             {
               "path": "combinatorics/STABILIZER_ERASURES.md",
               "locator": "Sources and checks. Lemma 8 proves the paired graph rank by elimination. Theorem 9 and Corollary 5 give the access criterion for one surjective dealer.",
+              "role": "context",
+              "nodes": [
+                "COMB-STABILIZER-ENTROPY",
+                "COMB-STABILIZER-ERASURES"
+              ]
+            },
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "locator": "bibitem Gang Lemma 8 and Theorem 9, paired graph rank and single-dealer access.",
               "role": "context",
               "nodes": [
                 "COMB-STABILIZER-ENTROPY",
@@ -1082159,7 +1082565,8 @@
           "title": "Statistical mechanics of quantum error correcting codes",
           "citation": "Yaodong Li and Matthew P. A. Fisher, arXiv:2007.03822v4.",
           "urls": [
-            "https://arxiv.org/pdf/2007.03822#page=5"
+            "https://arxiv.org/pdf/2007.03822#page=5",
+            "https://arxiv.org/abs/2007.03822v4"
           ],
           "local_sources": [],
           "verification": "source_read",
@@ -1082174,6 +1082581,14 @@
               "nodes": [
                 "COMB-STABILIZER-ERASURES"
               ]
+            },
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "locator": "bibitem LF Theorem 1 and Appendix A.2, supported logical dimension equals reference mutual information.",
+              "role": "context",
+              "nodes": [
+                "COMB-STABILIZER-ERASURES"
+              ]
             }
           ]
         },
@@ -1082182,7 +1082597,8 @@
           "title": "Reliability of quantum communication over erasure channels",
           "citation": "Hongyu Mao and Kun Fang, arXiv:2611.24054v1.",
           "urls": [
-            "https://arxiv.org/pdf/2611.24054#page=10"
+            "https://arxiv.org/pdf/2611.24054#page=10",
+            "https://arxiv.org/abs/2611.24054v1"
           ],
           "local_sources": [],
           "verification": "source_read",
@@ -1082193,6 +1082609,14 @@
             {
               "path": "combinatorics/STABILIZER_ERASURES.md",
               "locator": "Sources and checks. Equation (40), Lemmas 2.1–2.2, and Theorem 2.1, (54). For a Clifford encoder at prime local dimension and revealed pattern, matching syndrome recovery and arbitrary recovery bounds give the reciprocal logical group size as optimal Bell overlap.",
+              "role": "context",
+              "nodes": [
+                "COMB-STABILIZER-ERASURES"
+              ]
+            },
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "locator": "bibitem MF Theorem 2.1, optimal overlap for a Clifford code and a fixed revealed erasure.",
               "role": "context",
               "nodes": [
                 "COMB-STABILIZER-ERASURES"
@@ -1082219,6 +1082643,167 @@
               "role": "context",
               "nodes": [
                 "COMB-MW-DIVISION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-QUANTUM-ABKL",
+          "title": "Quantum Error Detection I: Statement of the Problem",
+          "citation": "A. Ashikhmin, A. Barg, E. Knill and S. Litsyn, arXiv:quant-ph/9906126v1.",
+          "urls": [
+            "https://arxiv.org/abs/quant-ph/9906126v1"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Proposition 5, probability of an undetected stabilizer error from the difference of the two weight enumerators.",
+          "uses": [
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "locator": "bibitem ABKL Proposition 5, probability of an undetected stabilizer error from the difference of the two weight enumerators.",
+              "role": "context",
+              "nodes": [
+                "COMB-SHA-ERROR-WEIGHTS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-QUANTUM-BDS",
+          "title": "Capacities of Quantum Erasure Channels",
+          "citation": "C. H. Bennett, D. P. DiVincenzo and J. A. Smolin, arXiv:quant-ph/9701015v2.",
+          "urls": [
+            "https://arxiv.org/abs/quant-ph/9701015v2"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Page 2, the erasure capacity boundary. Comparison only.",
+          "uses": [
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "locator": "bibitem BDS Page 2, the erasure capacity boundary. Comparison only.",
+              "role": "context",
+              "nodes": [
+                "COMB-SHA-ERASURE-TRANSITION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-QUANTUM-GOTTESMAN",
+          "title": "Stabilizer Codes and Quantum Error Correction",
+          "citation": "D. Gottesman, arXiv:quant-ph/9705052v1.",
+          "urls": [
+            "https://arxiv.org/abs/quant-ph/9705052v1"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Tables 3.1, 3.2 and 3.4, stabilizer generators up to site permutation and local gates.",
+          "uses": [
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "locator": "bibitem Gottesman Tables 3.1, 3.2 and 3.4, stabilizer generators up to site permutation and local gates.",
+              "role": "context",
+              "nodes": [
+                "COMB-SHA-THREE-CODES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-QUANTUM-GULLANS",
+          "title": "Quantum coding with low-depth random circuits",
+          "citation": "M. J. Gullans, S. Krastanov, D. A. Huse, L. Jiang and S. T. Flammia, arXiv:2010.09775v2.",
+          "urls": [
+            "https://arxiv.org/abs/2010.09775v2"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Equation (22) and the ensuing random binary matrix discussion. The ensemble here uses conditioned graph states.",
+          "uses": [
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "locator": "bibitem Gullans Equation (22) and the ensuing random binary matrix discussion. The ensemble here uses conditioned graph states.",
+              "role": "context",
+              "nodes": [
+                "COMB-SHA-ERASURE-TRANSITION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-QUANTUM-HS",
+          "title": "How entangled can two couples get?",
+          "citation": "A. Higuchi and A. Sudbery, arXiv:quant-ph/0005013v2.",
+          "urls": [
+            "https://arxiv.org/abs/quant-ph/0005013v2"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Theorem 1, nonexistence of a four-qubit state with all two-site reductions maximally mixed.",
+          "uses": [
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "locator": "bibitem HS Theorem 1, nonexistence of a four-qubit state with all two-site reductions maximally mixed.",
+              "role": "context",
+              "nodes": [
+                "COMB-SHA-BALANCED-SATURATION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-QUANTUM-HGS",
+          "title": "Absolutely maximally entangled states of seven qubits do not exist",
+          "citation": "F. Huber, O. Gühne and J. Siewert, arXiv:1608.06228v3.",
+          "urls": [
+            "https://arxiv.org/abs/1608.06228v3"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Introduction, known qubit cases of absolute maximal entanglement. The even stabilizer classification is proved here.",
+          "uses": [
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "locator": "bibitem HGS Introduction, known qubit cases of absolute maximal entanglement. The even stabilizer classification is proved here.",
+              "role": "context",
+              "nodes": [
+                "COMB-SHA-BALANCED-SATURATION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-QUANTUM-RAINS",
+          "title": "Quantum Weight Enumerators",
+          "citation": "E. Rains, arXiv:quant-ph/9612015v1.",
+          "urls": [
+            "https://arxiv.org/abs/quant-ph/9612015v1"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Theorem 4, quantum weight enumerator support transform.",
+          "uses": [
+            {
+              "path": "../unpublished/quantum-entanglement-sha/main.tex",
+              "locator": "bibitem Rains Theorem 4, quantum weight enumerator support transform.",
+              "role": "context",
+              "nodes": [
+                "COMB-SHA-ERROR-WEIGHTS"
               ]
             }
           ]
@@ -1082489,6 +1083074,11 @@
           "path": "../results/prescribing-sha/main.tex",
           "locator": "bibitem Codes",
           "citation": "R. van Rijn, Universal Binary Codes in One Modular Form, 2026, \\S\\S2, 5--6, 8 and Appendix A."
+        },
+        {
+          "path": "../unpublished/quantum-entanglement-sha/main.tex",
+          "locator": "bibitem Prescribe (Section 2, base descent and local graph)",
+          "citation": "R. van Rijn, Prescribing Two-Primary Tate--Shafarevich Groups with One Varying Prime, Hexagon 2612.12593v1."
         }
       ],
       "scanned_bibliographies": [
@@ -1102083,6 +1102673,12 @@
         {
           "path": "../unpublished/README.md",
           "claims": [
+            "COMB-SHA-RANK-INEQUALITIES",
+            "COMB-SHA-BALANCED-SATURATION",
+            "COMB-SHA-ERROR-WEIGHTS",
+            "COMB-SHA-ERASURE-TRANSITION",
+            "COMB-SHA-AFFINE-CORRECTION",
+            "COMB-SHA-THREE-CODES",
             "COMB-BINARY-23-CONTACTS",
             "COMB-BINARY-22-EIGHTY",
             "COMB-BINARY-23-UPPER",
@@ -1102122,7 +1102718,7 @@
           "statements": [],
           "role": "documentation",
           "explanation": "Index of manuscripts in preparation with links to their current bundles.",
-          "sha256": "d69ebba54c1e2930491776c33aa2dfab1fc791e1ba6118269a4e7f7aad0c4cb9",
+          "sha256": "4f06e67d401d6ae08af857b9f2381eca42b0d4c195b8a8593745e5ee0aae06f0",
           "unmapped_statements": []
         },
         {
@@ -1480870,6 +1481466,253 @@
           "gaps": [],
           "explanation": "Finite division and basis routines, exhaustive four-prime controls and formal five-prime moment, skew-matrix and translation checks.",
           "statements": []
+        },
+        {
+          "path": "../unpublished/quantum-entanglement-sha/main.tex",
+          "sha256": "5d45e976b0989ca6f018d4d064cf090cde1af6f666b7a1012e3208f681fad9f0",
+          "role": "manuscript",
+          "claims": [
+            "COMB-STABILIZER-ENTROPY",
+            "COMB-STABILIZER-ERASURES",
+            "COMB-STABILIZER-SELMER-IMAGES",
+            "COMB-SHA-RANK-INEQUALITIES",
+            "COMB-SHA-BALANCED-SATURATION",
+            "COMB-SHA-ERROR-WEIGHTS",
+            "COMB-SHA-ERASURE-TRANSITION",
+            "COMB-SHA-AFFINE-CORRECTION",
+            "COMB-SHA-THREE-CODES"
+          ],
+          "dependencies": [
+            "COMB-SELMER-MATROID-TRACES",
+            "COMB-INTERLACE-TWISTS",
+            "COMB-CT-SIGNED-THREE-CYCLES",
+            "COMB-UBC-PFAFFIAN-OFFSETS",
+            "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS"
+          ],
+          "gaps": [],
+          "explanation": "Signed trace, simultaneous prescription, quantum consequences and calibrated code examples. The numerical data enter only Section 7.",
+          "statements": [
+            {
+              "locator": "main",
+              "kind": "theorem",
+              "line": 106,
+              "title": "Simultaneous realization",
+              "nodes": [
+                "COMB-STABILIZER-ENTROPY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "prescription",
+              "kind": "proposition",
+              "line": 217,
+              "title": "One matrix on all supports",
+              "nodes": [
+                "COMB-INTERLACE-TWISTS"
+              ],
+              "mapping_kind": "proof-step"
+            },
+            {
+              "locator": "trace",
+              "kind": "theorem",
+              "line": 240,
+              "title": "Signed trace",
+              "nodes": [
+                "COMB-SELMER-MATROID-TRACES"
+              ],
+              "mapping_kind": "proof-step"
+            },
+            {
+              "locator": "cut",
+              "kind": "lemma",
+              "line": 341,
+              "title": "Cut identity",
+              "nodes": [
+                "COMB-SELMER-MATROID-TRACES"
+              ],
+              "mapping_kind": "proof-step"
+            },
+            {
+              "locator": "ineq",
+              "kind": "corollary",
+              "line": 399,
+              "title": "Rank inequalities",
+              "nodes": [
+                "COMB-SHA-RANK-INEQUALITIES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "saturation",
+              "kind": "theorem",
+              "line": 435,
+              "title": "Saturation",
+              "nodes": [
+                "COMB-SHA-BALANCED-SATURATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "erasure",
+              "kind": "theorem",
+              "line": 494,
+              "title": "Known erasure",
+              "nodes": [
+                "COMB-STABILIZER-ERASURES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "index",
+              "kind": "proposition",
+              "line": 540,
+              "title": "Selmer index",
+              "nodes": [
+                "COMB-STABILIZER-SELMER-IMAGES"
+              ],
+              "mapping_kind": "proof-step"
+            },
+            {
+              "locator": "weights",
+              "kind": "theorem",
+              "line": 576,
+              "title": "Weight recovery",
+              "nodes": [
+                "COMB-SHA-ERROR-WEIGHTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "transition",
+              "kind": "theorem",
+              "line": 640,
+              "title": "Two thresholds and the critical window",
+              "nodes": [
+                "COMB-SHA-ERASURE-TRANSITION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "add",
+              "kind": "lemma",
+              "line": 831,
+              "title": "Additivity",
+              "nodes": [
+                "COMB-SHA-AFFINE-CORRECTION"
+              ],
+              "mapping_kind": "proof-step"
+            },
+            {
+              "locator": "calibrate",
+              "kind": "proposition",
+              "line": 994,
+              "title": "Simultaneous correction of the two forms",
+              "nodes": [
+                "COMB-SHA-AFFINE-CORRECTION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "examples",
+              "kind": "theorem",
+              "line": 1073,
+              "title": "Explicit twists",
+              "nodes": [
+                "COMB-SHA-THREE-CODES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "../unpublished/quantum-entanglement-sha/paper.pdf",
+          "sha256": "4423c86f2ccf4e5dd926fcfcad792287d8f5c1c751604320353f5ce4d59a0407",
+          "role": "manuscript",
+          "claims": [
+            "COMB-STABILIZER-ENTROPY",
+            "COMB-STABILIZER-ERASURES",
+            "COMB-STABILIZER-SELMER-IMAGES",
+            "COMB-SHA-RANK-INEQUALITIES",
+            "COMB-SHA-BALANCED-SATURATION",
+            "COMB-SHA-ERROR-WEIGHTS",
+            "COMB-SHA-ERASURE-TRANSITION",
+            "COMB-SHA-AFFINE-CORRECTION",
+            "COMB-SHA-THREE-CODES"
+          ],
+          "dependencies": [
+            "COMB-SELMER-MATROID-TRACES",
+            "COMB-INTERLACE-TWISTS",
+            "COMB-CT-SIGNED-THREE-CYCLES",
+            "COMB-UBC-PFAFFIAN-OFFSETS",
+            "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS"
+          ],
+          "gaps": [],
+          "explanation": "Compiled article including the two tables, transition diagram and finite descent certificate.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/quantum-entanglement-sha/verify.py",
+          "sha256": "6653643b22c2d9d3212d05f0efddfec2343c98405ad5e4e54dee470331de390c",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "COMB-SHA-THREE-CODES"
+          ],
+          "gaps": [],
+          "explanation": "Replays rational descents and derives the printed twist masks, entropies and exact Pauli counts.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/quantum-entanglement-sha/certificate.txt",
+          "sha256": "c2df71254a83c843890a7858e1bdfba1e9506ff6a314f72a14916ac387886c32",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "COMB-SHA-THREE-CODES"
+          ],
+          "gaps": [],
+          "explanation": "The 67 pair rows and 220 triple witnesses printed directly in Appendix A.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/quantum-entanglement-sha/metadata.json",
+          "sha256": "5ae678a2fc22b1de4913366d3d56339cdd63c77818aa803293b75ad775dab73a",
+          "role": "documentation",
+          "claims": [],
+          "dependencies": [
+            "COMB-STABILIZER-ENTROPY",
+            "COMB-STABILIZER-ERASURES",
+            "COMB-STABILIZER-SELMER-IMAGES",
+            "COMB-SHA-RANK-INEQUALITIES",
+            "COMB-SHA-BALANCED-SATURATION",
+            "COMB-SHA-ERROR-WEIGHTS",
+            "COMB-SHA-ERASURE-TRANSITION",
+            "COMB-SHA-AFFINE-CORRECTION",
+            "COMB-SHA-THREE-CODES"
+          ],
+          "gaps": [],
+          "explanation": "Manuscript metadata, environment, verification scope and file hashes.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/quantum-entanglement-sha/README.md",
+          "sha256": "13511ba291830afaf894bc8bef3245ee7fcead47b13ce81331ca5feaf9c64343",
+          "role": "documentation",
+          "claims": [],
+          "dependencies": [
+            "COMB-STABILIZER-ENTROPY",
+            "COMB-STABILIZER-ERASURES",
+            "COMB-STABILIZER-SELMER-IMAGES",
+            "COMB-SHA-RANK-INEQUALITIES",
+            "COMB-SHA-BALANCED-SATURATION",
+            "COMB-SHA-ERROR-WEIGHTS",
+            "COMB-SHA-ERASURE-TRANSITION",
+            "COMB-SHA-AFFINE-CORRECTION",
+            "COMB-SHA-THREE-CODES"
+          ],
+          "gaps": [],
+          "explanation": "Mathematical scope, build and replay commands, literature comparison and blind-reader record.",
+          "statements": []
         }
       ]
     },
@@ -1498732,6 +1499575,90 @@
           "proof_locator": "proof of small beginning at ../unpublished/hypercube-general-position/main.tex:135",
           "routes": [
             "RULE-COMB-CUBE-RATE"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/quantum-entanglement-sha/main.tex",
+          "source_path": "../unpublished/quantum-entanglement-sha/main.tex",
+          "locator": "proof of examples; reference cut at line 1151",
+          "conclusion": "COMB-SHA-THREE-CODES",
+          "conclusion_path": "../unpublished/quantum-entanglement-sha/main.tex",
+          "dependency": "COMB-SELMER-MATROID-TRACES",
+          "dependency_path": "../unpublished/quantum-entanglement-sha/main.tex",
+          "reference": "cut",
+          "proof_locator": "proof of examples beginning at ../unpublished/quantum-entanglement-sha/main.tex:1116",
+          "routes": [
+            "RULE-COMB-SHA-THREE-CODES"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/quantum-entanglement-sha/main.tex",
+          "source_path": "../unpublished/quantum-entanglement-sha/main.tex",
+          "locator": "proof of examples; reference calibrate at line 1151",
+          "conclusion": "COMB-SHA-THREE-CODES",
+          "conclusion_path": "../unpublished/quantum-entanglement-sha/main.tex",
+          "dependency": "COMB-SHA-AFFINE-CORRECTION",
+          "dependency_path": "../unpublished/quantum-entanglement-sha/main.tex",
+          "reference": "calibrate",
+          "proof_locator": "proof of examples beginning at ../unpublished/quantum-entanglement-sha/main.tex:1116",
+          "routes": [
+            "RULE-COMB-SHA-THREE-CODES"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/quantum-entanglement-sha/main.tex",
+          "source_path": "../unpublished/quantum-entanglement-sha/main.tex",
+          "locator": "proof of examples; reference saturation at line 1152",
+          "conclusion": "COMB-SHA-THREE-CODES",
+          "conclusion_path": "../unpublished/quantum-entanglement-sha/main.tex",
+          "dependency": "COMB-SHA-BALANCED-SATURATION",
+          "dependency_path": "../unpublished/quantum-entanglement-sha/main.tex",
+          "reference": "saturation",
+          "proof_locator": "proof of examples beginning at ../unpublished/quantum-entanglement-sha/main.tex:1116",
+          "routes": [
+            "RULE-COMB-SHA-THREE-CODES"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/quantum-entanglement-sha/main.tex",
+          "source_path": "../unpublished/quantum-entanglement-sha/main.tex",
+          "locator": "proof of main; reference prescription at line 386",
+          "conclusion": "COMB-STABILIZER-ENTROPY",
+          "conclusion_path": "../unpublished/quantum-entanglement-sha/main.tex",
+          "dependency": "COMB-INTERLACE-TWISTS",
+          "dependency_path": "../unpublished/quantum-entanglement-sha/main.tex",
+          "reference": "prescription",
+          "proof_locator": "proof of main beginning at ../unpublished/quantum-entanglement-sha/main.tex:378",
+          "routes": [
+            "RULE-COMB-STABILIZER-ENTROPY-ARTICLE"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/quantum-entanglement-sha/main.tex",
+          "source_path": "../unpublished/quantum-entanglement-sha/main.tex",
+          "locator": "proof of main; reference cut at line 386",
+          "conclusion": "COMB-STABILIZER-ENTROPY",
+          "conclusion_path": "../unpublished/quantum-entanglement-sha/main.tex",
+          "dependency": "COMB-SELMER-MATROID-TRACES",
+          "dependency_path": "../unpublished/quantum-entanglement-sha/main.tex",
+          "reference": "cut",
+          "proof_locator": "proof of main beginning at ../unpublished/quantum-entanglement-sha/main.tex:378",
+          "routes": [
+            "RULE-COMB-STABILIZER-ENTROPY-ARTICLE"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/quantum-entanglement-sha/main.tex",
+          "source_path": "../unpublished/quantum-entanglement-sha/main.tex",
+          "locator": "proof of main; reference trace at line 388",
+          "conclusion": "COMB-STABILIZER-ENTROPY",
+          "conclusion_path": "../unpublished/quantum-entanglement-sha/main.tex",
+          "dependency": "COMB-SELMER-MATROID-TRACES",
+          "dependency_path": "../unpublished/quantum-entanglement-sha/main.tex",
+          "reference": "trace",
+          "proof_locator": "proof of main beginning at ../unpublished/quantum-entanglement-sha/main.tex:378",
+          "routes": [
+            "RULE-COMB-STABILIZER-ENTROPY-ARTICLE"
           ]
         }
       ],
