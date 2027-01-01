@@ -134290,7 +134290,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
-**Computed obligation progress:** 3 falsified; 17 open.
+**Computed obligation progress:** 3 falsified; 18 open.
 
 Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.
 
@@ -134341,6 +134341,8 @@ At the Gilbert–Varshamov rate, trivial kernel and full span hold together with
 Reusing columns as rows gives uniform exact two-primary groups at every rate below 1−H₂(δ) with at most 2√n+O(1) primes and four factors per data twist. This uses edges among moving primes and 2(n−k)+O(√n) affine equations. Pairings on auxiliary twists at ones change the conditional mass from 2^(−Z) to 2^(−n) in the pivot-ordered iterated limit.
 
 At length 22 three inequivalent codes of size 64 and distance ten match the unrestricted lower record and exceed the linear distance bound of nine. In the original prime classes with five factors allowed, the ranks 9, 10 and 11 examples require 7, 11 and 13 five-factor readings respectively.
+
+At length 22 and minimum distance ten the unrestricted upper bound is 81. A weighted count of triangles excludes size 82. The construction question at size 65 remains open.
 
 At length 23 the unrestricted upper bound for minimum distance ten is 149. The size-128 question remains open even though the averaged projection and capacity tests admit an integer distance distribution.
 
@@ -136195,6 +136197,20 @@ A shortened length-47 block gives a general position liminf exponent above 0.209
 **Current blockers:** none in declared routes.
 
 **Verification limits:** The C++ checker excludes five mutually compatible cosets of an even four-dimensional kernel and supplies a witness for 64 words. The Python checker verifies integer inequalities on 213 block profiles. The written reduction handles codes of either parity and larger translation kernels. No unrestricted length-23 upper bound of 64 follows.
+
+### COMB-BINARY-22-UPPER
+
+[At most 81 binary words of length 22 and minimum distance ten](combinatorics/BINARY_22_UPPER.md)
+
+**Exact scope:** Every binary code of length 22 and minimum Hamming distance at least ten has at most 81 words. Equivalently A(21,9) = A(22,10) ≤ 81. No linearity, prescribed encoder or symmetry is required.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal integer replay of six incidence types, two inequalities on all 42,046 row profiles and the final spectral comparisons. The proof uses no prior upper bound on A(22,10). The separate paired searches are heuristic. No independent review, formal verification or priority determination.
 
 ### COMB-BINARY-23-UPPER
 
@@ -138316,6 +138332,7 @@ A shortened length-47 block gives a general position liminf exponent above 0.209
 - **GAP-COMB-KERNEL-AFFINE** (mathematical; open): Can uniform four-prime readings on one affine restriction and O(√n) primes attain every 0<R<min(1/2,1−H₂(δ)) for 0<δ<1/2 with full affine span and trivial translation kernel?
 - **GAP-COMB-CUBE-SMALL-INTERVALS** (mathematical; open): Is there a length-14 set of 128 words with at most 2346 distinct interval triples or a length-16 set of 256 with at most 18579, counting endpoint order once?
 - **GAP-COMB-CUBE-SMALL-SEPARATION** (mathematical; open): Is gp(Q₁₆) at least 169 or gp(Q₁₇) at least 256?
+- **GAP-COMB-BINARY-22-65** (mathematical; open): Can a binary code of length 22 and minimum distance at least ten contain 65 words?
 
 Tracked obligations from the catalogue:
 
@@ -138336,6 +138353,7 @@ Tracked obligations from the catalogue:
 - **GAP-COMB-KERNEL-AFFINE — mathematical; open.** [Can uniform four-prime readings on one affine restriction and O(√n) primes attain every 0<R<min(1/2,1−H₂(δ)) for 0<δ<1/2 with full affine span and trivial translation kernel?](combinatorics/KERNEL_DISTANCE.md)
 - **GAP-COMB-CUBE-SMALL-INTERVALS — mathematical; open.** [Is there a length-14 set of 128 words with at most 2346 distinct interval triples or a length-16 set of 256 with at most 18579, counting endpoint order once?](combinatorics/HYPERCUBE.md)
 - **GAP-COMB-CUBE-SMALL-SEPARATION — mathematical; open.** [Is gp(Q₁₆) at least 169 or gp(Q₁₇) at least 256?](combinatorics/HYPERCUBE.md)
+- **GAP-COMB-BINARY-22-65 — mathematical; open.** [Can a binary code of length 22 and minimum distance at least ten contain 65 words?](combinatorics/BINARY_22_UPPER.md)
 
 ## Formal verification
 

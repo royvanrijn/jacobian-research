@@ -205107,6 +205107,48 @@
           ]
         },
         {
+          "id": "COMB-BINARY-22-UPPER",
+          "title": "At most 81 binary words of length 22 and minimum distance ten",
+          "state": "proved",
+          "scope": "Every binary code of length 22 and minimum Hamming distance at least ten has at most 81 words. Equivalently A(21,9) = A(22,10) ≤ 81. No linearity, prescribed encoder or symmetry is required.",
+          "canonical_source": "combinatorics/BINARY_22_UPPER.md",
+          "checker": "combinatorics/replay/check_binary_22.cpp",
+          "artifact_hash": "sha256:4613b601370f3b21561f4d0a8589655cfef6ae762040ad70cf08ff61d9608ad7",
+          "evidence": [
+            "combinatorics/replay/check_binary_22.cpp"
+          ],
+          "proof_type": "written with finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal integer replay of six incidence types, two inequalities on all 42,046 row profiles and the final spectral comparisons. The proof uses no prior upper bound on A(22,10). The separate paired searches are heuristic. No independent review, formal verification or priority determination.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/BINARY_22_UPPER.md",
+              "sha256": "a5612c083963be9ad951a824f0e3a187c3b295b94d94e8b860d4ecc3fa336a24",
+              "locator": "Theorem (Length 22), through Testing the third moment"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Maximum size of a binary code",
+              "sense": "upper",
+              "domain": "Length 22, minimum distance at least 10",
+              "units": "words",
+              "value": 81
+            },
+            {
+              "quantity": "Maximum size of a binary code",
+              "sense": "upper",
+              "domain": "Length 21, minimum distance at least 9",
+              "units": "words",
+              "value": 81
+            }
+          ]
+        },
+        {
           "id": "COMB-BINARY-23-UPPER",
           "title": "At most 149 binary words of length 23 and minimum distance ten",
           "state": "proved",
@@ -209982,6 +210024,12 @@
           "kind": "mathematical",
           "question": "Is gp(Q₁₆) at least 169 or gp(Q₁₇) at least 256?",
           "source": "combinatorics/HYPERCUBE.md"
+        },
+        {
+          "node": "GAP-COMB-BINARY-22-65",
+          "kind": "mathematical",
+          "question": "Can a binary code of length 22 and minimum distance at least ten contain 65 words?",
+          "source": "combinatorics/BINARY_22_UPPER.md"
         }
       ],
       "gap_ids": [
@@ -210004,7 +210052,8 @@
         "GAP-COMB-BINARY-23-128",
         "GAP-COMB-KERNEL-AFFINE",
         "GAP-COMB-CUBE-SMALL-INTERVALS",
-        "GAP-COMB-CUBE-SMALL-SEPARATION"
+        "GAP-COMB-CUBE-SMALL-SEPARATION",
+        "GAP-COMB-BINARY-22-65"
       ],
       "scope_notes": [
         "Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.",
@@ -210032,6 +210081,7 @@
         "At the Gilbert–Varshamov rate, trivial kernel and full span hold together with one extra quadratic test on the input entries. Under affine selection alone a matching reaches all rates below min(2/3,T(δ)), including every rate below one half through δ=0.09. The strict gap to the full rate for random graph encoders leaves exceptional linear parts open.",
         "Reusing columns as rows gives uniform exact two-primary groups at every rate below 1−H₂(δ) with at most 2√n+O(1) primes and four factors per data twist. This uses edges among moving primes and 2(n−k)+O(√n) affine equations. Pairings on auxiliary twists at ones change the conditional mass from 2^(−Z) to 2^(−n) in the pivot-ordered iterated limit.",
         "At length 22 three inequivalent codes of size 64 and distance ten match the unrestricted lower record and exceed the linear distance bound of nine. In the original prime classes with five factors allowed, the ranks 9, 10 and 11 examples require 7, 11 and 13 five-factor readings respectively.",
+        "At length 22 and minimum distance ten the unrestricted upper bound is 81. A weighted count of triangles excludes size 82. The construction question at size 65 remains open.",
         "At length 23 the unrestricted upper bound for minimum distance ten is 149. The size-128 question remains open even though the averaged projection and capacity tests admit an integer distance distribution.",
         "At binary length 23 and distance at least ten, 64 words is the exact maximum if the translation kernel has dimension at least four. For uniform quadratic outputs, dimension at least two suffices.",
         "Each of the three length-22 examples has covering radius eight, ruling out a distance-ten extension preserving all 64 projected words at length 23. At length 22 and distance nine, allowing a single-mask quadratic change to the third example gives a maximum of 76 words.",
@@ -591412,6 +591462,77 @@
         "next_action": "Reconstruct (5)–(9) from the two individual recurrences and check the integral block specialization and change of basis in (10)–(11)."
       },
       {
+        "id": "SRC-COMB-BINARY-22-LOCAL",
+        "title": "Distance-12 pairs among the distance-14 neighbors",
+        "scope": "On 22 points consider six-sets meeting in at most one point and eight-sets meeting in at most three points, with cross intersections at most two. For six six-sets, the u eight-sets meeting each in two have at least 3u−30 pairs meeting in two. For seven six-sets there are at most nine eight-sets, and at sizes eight and nine there are at least two and nine pairs meeting in two respectively.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "exact_certificate",
+        "sources": [
+          {
+            "path": "combinatorics/BINARY_22_UPPER.md",
+            "sha256": "a5612c083963be9ad951a824f0e3a187c3b295b94d94e8b860d4ecc3fa336a24",
+            "locator": "The local counts, Lemma (Six and seven neighbors)"
+          },
+          {
+            "path": "combinatorics/replay/check_binary_22.cpp",
+            "sha256": "4613b601370f3b21561f4d0a8589655cfef6ae762040ad70cf08ff61d9608ad7",
+            "locator": "incidence, candidates, symmetries, six, seven and local"
+          }
+        ]
+      },
+      {
+        "id": "SRC-COMB-BINARY-22-PROFILES",
+        "title": "Two inequalities on the length-22 distance counts",
+        "scope": "On the 42,046 integer profiles specified under (5), the two row inequalities (5) with weights 8 and 9 have minimum margins 68/11 and 140/11 respectively.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "exact_certificate",
+        "sources": [
+          {
+            "path": "combinatorics/BINARY_22_UPPER.md",
+            "sha256": "a5612c083963be9ad951a824f0e3a187c3b295b94d94e8b860d4ecc3fa336a24",
+            "locator": "Testing the third moment, equations (4) and (5) and the profile domain"
+          },
+          {
+            "path": "combinatorics/replay/check_binary_22.cpp",
+            "sha256": "4613b601370f3b21561f4d0a8589655cfef6ae762040ad70cf08ff61d9608ad7",
+            "locator": "profiles and the two parameter lists in main"
+          }
+        ]
+      },
+      {
+        "id": "GAP-COMB-BINARY-22-65",
+        "title": "65 words of length 22 and distance ten",
+        "scope": "Can a binary code of length 22 and minimum distance at least ten contain 65 words?",
+        "topic": "combinatorics",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "sources": [
+          {
+            "path": "combinatorics/BINARY_22_UPPER.md",
+            "sha256": "a5612c083963be9ad951a824f0e3a187c3b295b94d94e8b860d4ecc3fa336a24",
+            "locator": "The construction question"
+          },
+          {
+            "path": "combinatorics/replay/search_paired_codes.cpp",
+            "sha256": "92eff2f08a4fbbda1a64a6aa51aeb710cdcfc00e438921a23e065e5693f612f7",
+            "locator": "Joint searches at splits 32+33 through 18+47"
+          }
+        ],
+        "next_action": "Search both punctured classes jointly with within-class distance ten and cross distance nine. Use the incidence restrictions on the restored words to prune partial configurations. The heuristic trials give no exclusion."
+      },
+      {
         "id": "SRC-COMB-BINARY-23-REDUCTION",
         "title": "Column parity and local equations for 150 words",
         "scope": "In a hypothetical even binary (23,150,10) code there are one or three even columns. There are at most 26 or 5 unordered pairs outside distances 10, 14 and 16, respectively. After switching columns the odd-column graph has at most four edges or zero edges respectively. Equations (3) and (4) hold at every regular row.",
@@ -903980,6 +904101,22 @@
         "assessment": "Parity extension after puncturing preserves size and a four-dimensional translation subgroup. For this subgroup a code is a union of cosets, and the compatibility check bounds their number by four. For quadratic outputs the density of distances divisible by four and split character inequalities exclude two independent periods at size 128 or larger. A six-dimensional linear example attains both bounds."
       },
       {
+        "id": "RULE-COMB-BINARY-22-UPPER",
+        "premises": [
+          "SRC-COMB-BINARY-22-LOCAL",
+          "SRC-COMB-BINARY-22-PROFILES"
+        ],
+        "conclusion": "COMB-BINARY-22-UPPER",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/BINARY_22_UPPER.md",
+          "sha256": "a5612c083963be9ad951a824f0e3a187c3b295b94d94e8b860d4ecc3fa336a24",
+          "locator": "Theorem (Length 22), equations (1)–(5) and the final two intervals"
+        },
+        "assessment": "Puncture and restore parity. Count triangles by the two orientations of a selected side, then test the column Gram deviation against weighted neighbor sums. The two row bounds contradict the spectral upper estimate on the entire range 880 to 6232."
+      },
+      {
         "id": "RULE-COMB-BINARY-23-UPPER",
         "premises": [
           "SRC-COMB-BINARY-23-REDUCTION"
@@ -1071618,6 +1071755,79 @@
               "role": "context",
               "nodes": [
                 "COMB-BINARY-23-UPPER"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-BINARY-22-GMS",
+          "title": "Semidefinite code bounds based on quadruple distances",
+          "citation": "D. C. Gijswijt, H. D. Mittelmann and A. Schrijver, arXiv:1005.4959, Table 1.",
+          "identifiers": {},
+          "urls": [
+            "https://arxiv.org/pdf/1005.4959"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "The definition and Table 1 give 47 at length 21 and 84 at length 22 for minimum distance ten. The first number guides the heuristic split range only.",
+          "uses": [
+            {
+              "path": "combinatorics/BINARY_22_UPPER.md",
+              "locator": "Opening comparison and The construction question",
+              "role": "context",
+              "nodes": [
+                "COMB-BINARY-22-UPPER",
+                "GAP-COMB-BINARY-22-65"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-BINARY-22-TCSEXAM",
+          "title": "TCSExam: Evaluating Frontier LLMs on the Full Range of TCS Research",
+          "citation": "Y. Luo, Z. Liu, Y. Yuan, Z. Yang and A. C. Yao, arXiv:2611.07962, Appendix F.2, p. 44.",
+          "identifiers": {},
+          "urls": [
+            "https://arxiv.org/pdf/2611.07962#page=44"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "The passage reports Astra’s 82 and a separate size-64 construction. No replay of that proof.",
+          "uses": [
+            {
+              "path": "combinatorics/BINARY_22_UPPER.md",
+              "locator": "Opening comparison",
+              "role": "context",
+              "nodes": [
+                "COMB-BINARY-22-UPPER"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-BINARY-22-SHOAL",
+          "title": "A(22,10) ≤ 82: a binary code of length 22 and distance 10 has at most 82 words",
+          "citation": "The Shoal team, 17 November 2026, version 1, §§2–6.",
+          "identifiers": {},
+          "urls": [
+            "https://shoal.club/news/binary-code-a22-10/"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "report",
+          "title_status": "source_title",
+          "verification_basis": "Read the method, result and limitations of the reported bound of 82. The report describes distant neighbors and spectral moments. Its private proof was not replayed.",
+          "uses": [
+            {
+              "path": "combinatorics/BINARY_22_UPPER.md",
+              "locator": "Opening comparison",
+              "role": "context",
+              "nodes": [
+                "COMB-BINARY-22-UPPER"
               ]
             }
           ]
@@ -1466669,6 +1466879,80 @@
           ],
           "gaps": [],
           "explanation": "Bound the isolated and boundary payments at four and five high neighbours, including the extra transfer from two pairs of fives.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/BINARY_22_UPPER.md",
+          "sha256": "a5612c083963be9ad951a824f0e3a187c3b295b94d94e8b860d4ecc3fa336a24",
+          "role": "proof",
+          "claims": [
+            "SRC-COMB-BINARY-22-LOCAL",
+            "SRC-COMB-BINARY-22-PROFILES",
+            "COMB-BINARY-22-UPPER"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-COMB-BINARY-22-65"
+          ],
+          "explanation": "Weighted triangle counts and third moments exclude 82 words. A separate construction problem asks for 65.",
+          "statements": [
+            {
+              "locator": "Theorem (Length 22).** Every binary code of length 22 with minimum",
+              "kind": "theorem",
+              "line": 2,
+              "title": "Theorem (Length 22).** Every binary code of length 22 with minimum",
+              "nodes": [
+                "COMB-BINARY-22-UPPER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Six and seven neighbors).** With the intersection restrictions",
+              "kind": "lemma",
+              "line": 106,
+              "title": "Lemma (Six and seven neighbors).** With the intersection restrictions",
+              "nodes": [
+                "SRC-COMB-BINARY-22-LOCAL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question.** Can a binary code of length 22 and minimum distance",
+              "kind": "open question",
+              "line": 300,
+              "title": "Open question.** Can a binary code of length 22 and minimum distance",
+              "nodes": [
+                "GAP-COMB-BINARY-22-65"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_binary_22.cpp",
+          "sha256": "4613b601370f3b21561f4d0a8589655cfef6ae762040ad70cf08ff61d9608ad7",
+          "role": "evidence",
+          "claims": [
+            "SRC-COMB-BINARY-22-LOCAL",
+            "SRC-COMB-BINARY-22-PROFILES",
+            "COMB-BINARY-22-UPPER"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Exhaustion of the two neighborhood lemmas and exact integer verification of the profile and spectral comparisons.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/replay/search_paired_codes.cpp",
+          "sha256": "92eff2f08a4fbbda1a64a6aa51aeb710cdcfc00e438921a23e065e5693f612f7",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-COMB-BINARY-22-65",
+            "GAP-COMB-BINARY-23-128"
+          ],
+          "explanation": "Heuristic simultaneous searches of both classes, including shared quadratic terms at length 23. No impossibility follows.",
           "statements": []
         },
         {

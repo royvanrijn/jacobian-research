@@ -1685,6 +1685,8 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | COMB-FIVE-22 | proved | Least number of five-factor readings | The displayed binary (22,64,10) code of rank 11 in the affine minor model with at most five factors per index with fixed primes 1 and moving primes 3 modulo four | exact: 13 |  |
 | COMB-FIVE-23 | proved | Maximum size of a uniformly quadratically encoded binary code | Length 23 with minimum distance at least ten or length 22 with minimum distance at least nine, translation kernel dimension at least two | exact: 64 |  |
 | COMB-FIVE-23 | proved | Maximum size of a binary code | Length 23, minimum distance at least ten and translation kernel of dimension at least four | exact: 64 |  |
+| COMB-BINARY-22-UPPER | proved | Maximum size of a binary code | Length 22, minimum distance at least 10 | upper: 81 |  |
+| COMB-BINARY-22-UPPER | proved | Maximum size of a binary code | Length 21, minimum distance at least 9 | upper: 81 |  |
 | COMB-BINARY-23-UPPER | proved | Maximum size of a binary code | Length 23, minimum distance at least 10 | upper: 149 |  |
 | COMB-BINARY-23-UPPER | proved | Maximum size of a binary code | Length 22, minimum distance at least 9 | upper: 149 |  |
 | COMB-SEVEN-EXTENSION | proved | Covering radius | Each of the three displayed binary (22,64,10) codes | exact: 8 |  |

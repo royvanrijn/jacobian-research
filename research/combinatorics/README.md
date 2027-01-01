@@ -137,6 +137,7 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | A sharp random graph threshold for four-prime codes with trivial kernel | Internal result | proved | [Source](KERNEL_DISTANCE.md) |
 | Three inequivalent binary codes of length 22 and distance ten | Internal result | proved | [Source](FIVE_FACTOR_CODES.md) |
 | Translation kernels at length 23 and distance ten | Internal result | proved | [Source](FIVE_FACTOR_CODES.md) |
+| At most 81 binary words of length 22 and minimum distance ten | Internal result | proved | [Source](BINARY_22_UPPER.md) |
 | At most 149 binary words of length 23 and minimum distance ten | Internal result | proved | [Source](BINARY_23_UPPER.md) |
 | Covering radii and a sharp limit on extensions of the length-22 examples | Internal result | proved | [Source](SEVEN_BIT_CODES.md) |
 | At least nine nonlinear coordinates in the even seven-bit problem with trivial kernel | Internal result | proved | [Source](SEVEN_BIT_CODES.md) |
@@ -285,7 +286,7 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | General position upper bounds in dimensions 12 through 16 | Internal result | proved | [Source](HYPERCUBE.md) |
 | Minimal interval counts for eight cosets of two fixed kernels | Internal result | proved | [Source](HYPERCUBE.md) |
 
-**Computed obligations:** 17 unresolved; 3 resolved within their exact scope.
+**Computed obligations:** 18 unresolved; 3 resolved within their exact scope.
 
 
 Scope limits:
@@ -315,6 +316,7 @@ Scope limits:
 - At the Gilbert–Varshamov rate, trivial kernel and full span hold together with one extra quadratic test on the input entries. Under affine selection alone a matching reaches all rates below min(2/3,T(δ)), including every rate below one half through δ=0.09. The strict gap to the full rate for random graph encoders leaves exceptional linear parts open.
 - Reusing columns as rows gives uniform exact two-primary groups at every rate below 1−H₂(δ) with at most 2√n+O(1) primes and four factors per data twist. This uses edges among moving primes and 2(n−k)+O(√n) affine equations. Pairings on auxiliary twists at ones change the conditional mass from 2^(−Z) to 2^(−n) in the pivot-ordered iterated limit.
 - At length 22 three inequivalent codes of size 64 and distance ten match the unrestricted lower record and exceed the linear distance bound of nine. In the original prime classes with five factors allowed, the ranks 9, 10 and 11 examples require 7, 11 and 13 five-factor readings respectively.
+- At length 22 and minimum distance ten the unrestricted upper bound is 81. A weighted count of triangles excludes size 82. The construction question at size 65 remains open.
 - At length 23 the unrestricted upper bound for minimum distance ten is 149. The size-128 question remains open even though the averaged projection and capacity tests admit an integer distance distribution.
 - At binary length 23 and distance at least ten, 64 words is the exact maximum if the translation kernel has dimension at least four. For uniform quadratic outputs, dimension at least two suffices.
 - Each of the three length-22 examples has covering radius eight, ruling out a distance-ten extension preserving all 64 projected words at length 23. At length 22 and distance nine, allowing a single-mask quadratic change to the third example gives a maximum of 76 words.
@@ -357,5 +359,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Can uniform four-prime readings on one affine restriction and O(√n) primes attain every 0<R<min(1/2,1−H₂(δ)) for 0<δ<1/2 with full affine span and trivial translation kernel?](KERNEL_DISTANCE.md) — GAP-COMB-KERNEL-AFFINE
 - **mathematical / open:** [Is there a length-14 set of 128 words with at most 2346 distinct interval triples or a length-16 set of 256 with at most 18579, counting endpoint order once?](HYPERCUBE.md) — GAP-COMB-CUBE-SMALL-INTERVALS
 - **mathematical / open:** [Is gp(Q₁₆) at least 169 or gp(Q₁₇) at least 256?](HYPERCUBE.md) — GAP-COMB-CUBE-SMALL-SEPARATION
+- **mathematical / open:** [Can a binary code of length 22 and minimum distance at least ten contain 65 words?](BINARY_22_UPPER.md) — GAP-COMB-BINARY-22-65
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.
