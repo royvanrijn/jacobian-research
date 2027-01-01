@@ -134246,7 +134246,7 @@ A strict projective witness requires at least 40 points, rank at least twelve an
 
 At degrees five and five or five and six a prescribed transfer can lie in a bad exterior class even when a transfer with identical contacts succeeds. A single deletion class can fail at both low neighbours. Bad classes containing transfers have at least 72 and 104 members respectively. Choosing a successful class without a catalogue remains open.
 
-The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers require at least twelve vertices of degree seven through eleven with at least two high neighbours. All higher leaves are absorbed in the path sum. If the high vertices are all sevens and induce no triangle, at least 36 are needed, plus one per five with five high neighbours. At least 24 sevens then have three high neighbours and a six in the two-position gap. The general charge sum remains open.
+The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers require at least twelve vertices of degree seven through eleven with at least two high neighbours. Higher leaves are absorbed in the path sum. Components of sevens with no high triangles contribute at most zero by the cycle and transfer arguments. A least counterexample must have a vertex of degree at least eight or a triangle in the high graph with a vertex of degree at least three in that graph. The general charge sum remains open.
 
 ### COMB-PETERSEN-52
 
@@ -137289,6 +137289,62 @@ The rank-four weights give a strict comparison at every positively charged verte
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal two-centre and three-centre checks on walks of length at most seventeen support a written argument continuing charge along directed side edges. The branches with a six in the pair remain possible.
+
+### COMB-KEMPE-CYCLE
+
+[Full payment on five-cycles](combinatorics/KEMPE_CYCLE.md)
+
+**Exact scope:** In a least triangulated counterexample whose high vertices are all sevens and induce no triangle, the unselected positive middle shares off the cycles plus half the number of positive middle assignments on them total at least 24 plus half the number of all-A or all-J cycles. The cycles here are links of fives surrounded by high vertices.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal replay of 24 disks with 14 complete rankings and ten missing required errors. The written count supplies an extra half on a mixed five-cycle with two runs.
+
+### COMB-KEMPE-TRANSFER
+
+[Transfer to an adjacent side](combinatorics/KEMPE_TRANSFER.md)
+
+**Exact scope:** In the triangle-free case of sevens, at a branch y with h at least one, middle X and side Z in A and p(X,y) positive, the signed terms including the g reservation satisfy 2R(Z,y)+R(X,y) at most h.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal replay from 5,389 marked cases. The three-centre masks and full tests leave 40 pairs, all excluded by one further vertex. Maximum walk length eighteen.
+
+### COMB-KEMPE-RECEIPT
+
+[A middle receipt through a six](combinatorics/KEMPE_RECEIPT.md)
+
+**Exact scope:** In the triangle-free case of sevens let y have h at least one and middle X in J0, with y a side at a singleton six of X. If X has a positive middle assignment then the two sides at y including possible receipts after edge debits cost at most h minus a half. For h equal to two the assignment condition on X is unnecessary.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal replay of 68 cases with an extra five, 16 pair deletions with nine follow-up tests, and all 49 pairs at two sixes. The bound does not itself settle further claims on the same deficit.
+
+### COMB-KEMPE-BRIDGE
+
+[High triangles or a larger degree](combinatorics/KEMPE_BRIDGE.md)
+
+**Exact scope:** A least triangulated counterexample must have a vertex of degree at least eight or a triangle in the high graph H with a vertex of degree at least three in H. In the branch sum after removing higher leaves one may omit every component of H containing only sevens and having no such triangle.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal calculation of 90 further disks with 55 complete rankings and 35 missing required errors. The proof combines simultaneous cycle savings, continuation and bounds on shared deficits. Components with higher degrees or a high triangle meeting a branch remain open.
 
 ### COMB-PARITY-JOINS
 

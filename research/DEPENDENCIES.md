@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 25152 claim/source nodes, 19787 implication rules and 157 documented equivalence components. conditional: 311; falsified: 55; open: 1048; proved: 23738.
+The graph contains 25160 claim/source nodes, 19791 implication rules and 157 documented equivalence components. conditional: 311; falsified: 55; open: 1048; proved: 23746.
 
 The complete endpoint inventory contains 1262 records. Curated topic obligation lists omit 161 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -15360,7 +15360,7 @@ A strict projective witness requires at least 40 points, rank at least twelve an
 
 At degrees five and five or five and six a prescribed transfer can lie in a bad exterior class even when a transfer with identical contacts succeeds. A single deletion class can fail at both low neighbours. Bad classes containing transfers have at least 72 and 104 members respectively. Choosing a successful class without a catalogue remains open.
 
-The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers require at least twelve vertices of degree seven through eleven with at least two high neighbours. All higher leaves are absorbed in the path sum. If the high vertices are all sevens and induce no triangle, at least 36 are needed, plus one per five with five high neighbours. At least 24 sevens then have three high neighbours and a six in the two-position gap. The general charge sum remains open.
+The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers require at least twelve vertices of degree seven through eleven with at least two high neighbours. Higher leaves are absorbed in the path sum. Components of sevens with no high triangles contribute at most zero by the cycle and transfer arguments. A least counterexample must have a vertex of degree at least eight or a triangle in the high graph with a vertex of degree at least three in that graph. The general charge sum remains open.
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
@@ -15581,6 +15581,10 @@ The rank-four weights give a strict comparison at every positively charged verte
 | [COMB-KEMPE-ARRIVAL](combinatorics/KEMPE_ARRIVAL.md) | proved | complete | none in declared routes |
 | [COMB-KEMPE-PENTAGON](combinatorics/KEMPE_PENTAGON.md) | proved | complete | none in declared routes |
 | [COMB-KEMPE-CONTINUATION](combinatorics/KEMPE_CONTINUATION.md) | proved | complete | none in declared routes |
+| [COMB-KEMPE-CYCLE](combinatorics/KEMPE_CYCLE.md) | proved | complete | none in declared routes |
+| [COMB-KEMPE-TRANSFER](combinatorics/KEMPE_TRANSFER.md) | proved | complete | none in declared routes |
+| [COMB-KEMPE-RECEIPT](combinatorics/KEMPE_RECEIPT.md) | proved | complete | none in declared routes |
+| [COMB-KEMPE-BRIDGE](combinatorics/KEMPE_BRIDGE.md) | proved | complete | none in declared routes |
 | [COMB-PARITY-JOINS](combinatorics/PARITY_JOINS.md) | proved | complete | none in declared routes |
 | [COMB-REPAIR-POLYNOMIAL](combinatorics/REPAIR_POLYNOMIAL.md) | proved | complete | none in declared routes |
 | [COMB-REPAIR-DOUBLE](combinatorics/REPAIR_POLYNOMIAL.md) | proved | complete | none in declared routes |
@@ -16152,7 +16156,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 86 routes (367 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 86 routes (375 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

@@ -340,3 +340,9 @@ This internal calculation removes \(J_0\) from the bound in the
 triangle-free case with all highs seven. Each vertex of \(J_1\)
 or \(J_2\) can still contribute up to one. The argument also leaves
 open high triangles and vertices of higher degree.
+
+The [cycle count](KEMPE_CYCLE.md) and the
+[transfer inequality](KEMPE_TRANSFER.md), together with the
+[direct receipt bound](KEMPE_RECEIPT.md), allow the
+[complete charge argument](KEMPE_BRIDGE.md) under the same
+two restrictions on the high vertices.

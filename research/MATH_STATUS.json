@@ -207396,8 +207396,153 @@
           "sources": [
             {
               "path": "combinatorics/KEMPE_CONTINUATION.md",
-              "sha256": "39b169b2d4257ab423c0be58ca377808d133ca523f01e915c98d52a4eac00ba2",
+              "sha256": "18e779aab514c6e96cfa6c6fc9a6bee80c5762b6453d43cc29f2a6128f411919",
               "locator": "Theorem (Continuation through a pair of fives).** Under these"
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_kempe_cycle.py",
+          "artifact_hash": "sha256:392f9aae9571e5a9968968367010977c28e717cb40570e32d5d260765873fef6",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/KEMPE_CYCLE.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_kempe_cycle.py",
+            "combinatorics/replay/check_kempe_seven.py",
+            "combinatorics/replay/check_kempe_pentagon.py",
+            "combinatorics/replay/check_kempe_mixed.py",
+            "combinatorics/replay/check_kempe_subsets.cpp",
+            "combinatorics/replay/check_kempe_paths.py",
+            "combinatorics/replay/check_kempe_chain.py",
+            "combinatorics/replay/check_kempe_fringe.py",
+            "combinatorics/replay/check_kempe_rings.cpp",
+            "combinatorics/replay/check_kempe_flow.py"
+          ],
+          "id": "COMB-KEMPE-CYCLE",
+          "title": "Full payment on five-cycles",
+          "scope": "In a least triangulated counterexample whose high vertices are all sevens and induce no triangle, the unselected positive middle shares off the cycles plus half the number of positive middle assignments on them total at least 24 plus half the number of all-A or all-J cycles. The cycles here are links of fives surrounded by high vertices.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal replay of 24 disks with 14 complete rankings and ten missing required errors. The written count supplies an extra half on a mixed five-cycle with two runs.",
+          "sources": [
+            {
+              "path": "combinatorics/KEMPE_CYCLE.md",
+              "sha256": "453dba13ef0a37c907f89ec16b65c2ba384642cc5f27a3c717deaf5c7158db77",
+              "locator": "Theorem (Full payment on five-cycles).** Under these hypotheses"
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_kempe_transfer.py",
+          "artifact_hash": "sha256:1e710a6be9f394767a9cfa8b5d2f7bfa156240fe6b614f0129a045dc3fc19316",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/KEMPE_TRANSFER.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_kempe_transfer.py",
+            "combinatorics/replay/check_kempe_continuation.py",
+            "combinatorics/replay/check_kempe_fork.py",
+            "combinatorics/replay/check_kempe_pentagon.py",
+            "combinatorics/replay/check_kempe_mixed.py",
+            "combinatorics/replay/check_kempe_subsets.cpp",
+            "combinatorics/replay/check_kempe_paths.py",
+            "combinatorics/replay/check_kempe_chain.py",
+            "combinatorics/replay/check_kempe_fringe.py",
+            "combinatorics/replay/check_kempe_rings.cpp",
+            "combinatorics/replay/check_kempe_flow.py"
+          ],
+          "id": "COMB-KEMPE-TRANSFER",
+          "title": "Transfer to an adjacent side",
+          "scope": "In the triangle-free case of sevens, at a branch y with h at least one, middle X and side Z in A and p(X,y) positive, the signed terms including the g reservation satisfy 2R(Z,y)+R(X,y) at most h.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal replay from 5,389 marked cases. The three-centre masks and full tests leave 40 pairs, all excluded by one further vertex. Maximum walk length eighteen.",
+          "sources": [
+            {
+              "path": "combinatorics/KEMPE_TRANSFER.md",
+              "sha256": "b21e71f5e4e15373f64f96bdd67f5af9d1d183443b36eb3cfaa09dbefcf16dd9",
+              "locator": "Theorem (Transfer to an adjacent side).** If \\(h\\ge1\\),"
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_kempe_receipt.py",
+          "artifact_hash": "sha256:e3d2bf071cc6ace31062f59c94428d494587ae50143a71f08a691907f93808c9",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/KEMPE_RECEIPT.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_kempe_receipt.py",
+            "combinatorics/replay/check_kempe_transfer.py",
+            "combinatorics/replay/check_kempe_continuation.py",
+            "combinatorics/replay/check_kempe_fork.py",
+            "combinatorics/replay/check_kempe_pentagon.py",
+            "combinatorics/replay/check_kempe_mixed.py",
+            "combinatorics/replay/check_kempe_subsets.cpp",
+            "combinatorics/replay/check_kempe_paths.py",
+            "combinatorics/replay/check_kempe_chain.py",
+            "combinatorics/replay/check_kempe_fringe.py",
+            "combinatorics/replay/check_kempe_rings.cpp",
+            "combinatorics/replay/check_kempe_flow.py"
+          ],
+          "id": "COMB-KEMPE-RECEIPT",
+          "title": "A middle receipt through a six",
+          "scope": "In the triangle-free case of sevens let y have h at least one and middle X in J0, with y a side at a singleton six of X. If X has a positive middle assignment then the two sides at y including possible receipts after edge debits cost at most h minus a half. For h equal to two the assignment condition on X is unnecessary.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal replay of 68 cases with an extra five, 16 pair deletions with nine follow-up tests, and all 49 pairs at two sixes. The bound does not itself settle further claims on the same deficit.",
+          "sources": [
+            {
+              "path": "combinatorics/KEMPE_RECEIPT.md",
+              "sha256": "59746fe7deff2cfb25460ad50c7e69563599f27c19b98abcadd344224a94de17",
+              "locator": "Theorem (A middle receipt through a six).** Suppose \\(h=h(y)\\ge1\\),"
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_kempe_bridge.py",
+          "artifact_hash": "sha256:d60223bd88fba87f242ba87591c97d3368afb77344179cad7468f90ae90b692c",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/KEMPE_BRIDGE.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_kempe_bridge.py",
+            "combinatorics/replay/check_kempe_transfer.py",
+            "combinatorics/replay/check_kempe_continuation.py",
+            "combinatorics/replay/check_kempe_fork.py",
+            "combinatorics/replay/check_kempe_pentagon.py",
+            "combinatorics/replay/check_kempe_mixed.py",
+            "combinatorics/replay/check_kempe_subsets.cpp",
+            "combinatorics/replay/check_kempe_paths.py",
+            "combinatorics/replay/check_kempe_chain.py",
+            "combinatorics/replay/check_kempe_fringe.py",
+            "combinatorics/replay/check_kempe_rings.cpp",
+            "combinatorics/replay/check_kempe_flow.py"
+          ],
+          "id": "COMB-KEMPE-BRIDGE",
+          "title": "High triangles or a larger degree",
+          "scope": "A least triangulated counterexample must have a vertex of degree at least eight or a triangle in the high graph H with a vertex of degree at least three in H. In the branch sum after removing higher leaves one may omit every component of H containing only sevens and having no such triangle.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal calculation of 90 further disks with 55 complete rankings and 35 missing required errors. The proof combines simultaneous cycle savings, continuation and bounds on shared deficits. Components with higher degrees or a high triangle meeting a branch remain open.",
+          "sources": [
+            {
+              "path": "combinatorics/KEMPE_BRIDGE.md",
+              "sha256": "352c6c8b20f6628a8c49026e47f49b6d5f9ef9ebb81b1c895afae713e956b3c3",
+              "locator": "Theorem (High triangles or a larger degree).** Such a triangulation"
             }
           ]
         },
@@ -207926,7 +208071,7 @@
         "The repair polynomial counts disjoint alternating cycles. Its least exponent is unbounded even at minimum degree five without separating triangles. The examples still have separating quadrilaterals. They do not bound the number of successive exchanges using intermediate matchings.",
         "A strict projective witness requires at least 40 points, rank at least twelve and nullity at least fourteen. Pairwise independence detects the fractional family even in projection. Disjoint supports of weights at most seven covering 20/21 of the positions exclude a gain in every dimension. At rank seven and length sixteen N≥43543. The two-basis minima at ranks seven and eight are 85291 and 390625.",
         "At degrees five and five or five and six a prescribed transfer can lie in a bad exterior class even when a transfer with identical contacts succeeds. A single deletion class can fail at both low neighbours. Bad classes containing transfers have at least 72 and 104 members respectively. Choosing a successful class without a catalogue remains open.",
-        "The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers require at least twelve vertices of degree seven through eleven with at least two high neighbours. All higher leaves are absorbed in the path sum. If the high vertices are all sevens and induce no triangle, at least 36 are needed, plus one per five with five high neighbours. At least 24 sevens then have three high neighbours and a six in the two-position gap. The general charge sum remains open."
+        "The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers require at least twelve vertices of degree seven through eleven with at least two high neighbours. Higher leaves are absorbed in the path sum. Components of sevens with no high triangles contribute at most zero by the cycle and transfer arguments. A least counterexample must have a vertex of degree at least eight or a triangle in the high graph with a vertex of degree at least three in that graph. The general charge sum remains open."
       ]
     },
     {
@@ -535230,6 +535375,283 @@
         "evidence_type": "exact_certificate"
       },
       {
+        "id": "SRC-COMB-CYCLE-TEST",
+        "title": "Isolated branches of cycles of sevens",
+        "scope": "Regenerate 256 oriented sides. Test three consecutive outside fives, the cases with just one half saved at an isolated marking and an assignment to an outside side, through walk length sixteen.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_kempe_cycle.py",
+            "sha256": "392f9aae9571e5a9968968367010977c28e717cb40570e32d5d260765873fef6",
+            "locator": "marked_sides, cost_one, patches and check"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_seven.py",
+            "sha256": "f5d5570185e8462ade21a4edc7261e2d93a3ad80f7b5c82f7e8202ce89dede47",
+            "locator": "wheel"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_pentagon.py",
+            "sha256": "a096f9bdd27aed00dfc34fcb5db6b1c60f5b7ae9143b50ded1feb14794eb583c",
+            "locator": "delete"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_mixed.py",
+            "sha256": "285d411ccb671a2d6da3b7e059a7350173274065cabb81a668a1671101f7cab2",
+            "locator": "encode"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_subsets.cpp",
+            "sha256": "2e43cc09afbba2aff5474c8795fa9a1fe9ef9ee439d1e1953ceeccfa145d72ed",
+            "locator": "Disk, Table, Ring, Fill, permute, Work, obstruction and solve"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_paths.py",
+            "sha256": "e17cd0594c05460392a7d40adfa6d0d712e09866c954c1d070a5cc48f112f47e",
+            "locator": "arms, degrees, share and tester"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_chain.py",
+            "sha256": "645e9e8fc7841a7eb2d0ff0bb431821501fab648873769a719747fdf2010b408",
+            "locator": "SPOKES"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_fringe.py",
+            "sha256": "2a81f8486146f1cb1915903707ef111dd5336d8af28dadda4c9ad60c49998a47",
+            "locator": "orbit, DRIVER and game"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_rings.cpp",
+            "sha256": "59d4b7374c2d2bd1d770a88adf78514755adc7daa83b846a3218aa2823b40e81",
+            "locator": "Disk, Table, Ring, Fill and solve before main"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_flow.py",
+            "sha256": "d1f8f699ce9381c081e77caac656ebd71f4e00b6de440b958836c1b23f976b95",
+            "locator": "star and expose"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-COMB-TRANSFER-TEST",
+        "title": "Joint tests for two positive assignments",
+        "scope": "Test every potential violation on the 202 oriented sides with low tips, using two stars, an added high neighbour and when necessary a forced low vertex. Masks cover only the cases they exclude.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_kempe_transfer.py",
+            "sha256": "1e710a6be9f394767a9cfa8b5d2f7bfa156240fe6b614f0129a045dc3fc19316",
+            "locator": "candidates, short_tests, three, broad_tests, outside, checker and main"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_continuation.py",
+            "sha256": "4d4fc7dda7ee035e764e11a31f608496f450e6e91a28cfdc9cb9f626da4b17dc",
+            "locator": "marked_sides, zero_sides, paired and low_third"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_fork.py",
+            "sha256": "07b70ab1eb6bc08a9df42bad0a01b8a9599fd7714cb83f53011bf280250e08cf",
+            "locator": "accounting and delete_pair"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_pentagon.py",
+            "sha256": "a096f9bdd27aed00dfc34fcb5db6b1c60f5b7ae9143b50ded1feb14794eb583c",
+            "locator": "delete"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_mixed.py",
+            "sha256": "285d411ccb671a2d6da3b7e059a7350173274065cabb81a668a1671101f7cab2",
+            "locator": "encode"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_subsets.cpp",
+            "sha256": "2e43cc09afbba2aff5474c8795fa9a1fe9ef9ee439d1e1953ceeccfa145d72ed",
+            "locator": "Disk, Table, Ring, Fill, permute, Work, obstruction and solve"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_paths.py",
+            "sha256": "e17cd0594c05460392a7d40adfa6d0d712e09866c954c1d070a5cc48f112f47e",
+            "locator": "arms, degrees, share and tester"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_chain.py",
+            "sha256": "645e9e8fc7841a7eb2d0ff0bb431821501fab648873769a719747fdf2010b408",
+            "locator": "SPOKES"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_fringe.py",
+            "sha256": "2a81f8486146f1cb1915903707ef111dd5336d8af28dadda4c9ad60c49998a47",
+            "locator": "orbit, DRIVER and game"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_rings.cpp",
+            "sha256": "59d4b7374c2d2bd1d770a88adf78514755adc7daa83b846a3218aa2823b40e81",
+            "locator": "Disk, Table, Ring, Fill and solve before main"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_flow.py",
+            "sha256": "d1f8f699ce9381c081e77caac656ebd71f4e00b6de440b958836c1b23f976b95",
+            "locator": "star and expose"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-COMB-RECEIPT-TEST",
+        "title": "Direct receipts in the middle",
+        "scope": "Cover both orders of one six in the pair, including possible side receipts from J0. At two sixes test both neighbours simultaneously. Use the interval and single-error tests through walk length eighteen.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_kempe_receipt.py",
+            "sha256": "e3d2bf071cc6ace31062f59c94428d494587ae50143a71f08a691907f93808c9",
+            "locator": "add_arm, one_six and two_sixes"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_transfer.py",
+            "sha256": "1e710a6be9f394767a9cfa8b5d2f7bfa156240fe6b614f0129a045dc3fc19316",
+            "locator": "three and checker"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_continuation.py",
+            "sha256": "4d4fc7dda7ee035e764e11a31f608496f450e6e91a28cfdc9cb9f626da4b17dc",
+            "locator": "marked_sides, zero_sides, paired and low_third"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_fork.py",
+            "sha256": "07b70ab1eb6bc08a9df42bad0a01b8a9599fd7714cb83f53011bf280250e08cf",
+            "locator": "accounting and delete_pair"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_pentagon.py",
+            "sha256": "a096f9bdd27aed00dfc34fcb5db6b1c60f5b7ae9143b50ded1feb14794eb583c",
+            "locator": "delete"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_mixed.py",
+            "sha256": "285d411ccb671a2d6da3b7e059a7350173274065cabb81a668a1671101f7cab2",
+            "locator": "encode"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_subsets.cpp",
+            "sha256": "2e43cc09afbba2aff5474c8795fa9a1fe9ef9ee439d1e1953ceeccfa145d72ed",
+            "locator": "Disk, Table, Ring, Fill, permute, Work, obstruction and solve"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_paths.py",
+            "sha256": "e17cd0594c05460392a7d40adfa6d0d712e09866c954c1d070a5cc48f112f47e",
+            "locator": "arms, degrees, share and tester"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_chain.py",
+            "sha256": "645e9e8fc7841a7eb2d0ff0bb431821501fab648873769a719747fdf2010b408",
+            "locator": "SPOKES"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_fringe.py",
+            "sha256": "2a81f8486146f1cb1915903707ef111dd5336d8af28dadda4c9ad60c49998a47",
+            "locator": "orbit, DRIVER and game"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_rings.cpp",
+            "sha256": "59d4b7374c2d2bd1d770a88adf78514755adc7daa83b846a3218aa2823b40e81",
+            "locator": "Disk, Table, Ring, Fill and solve before main"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_flow.py",
+            "sha256": "d1f8f699ce9381c081e77caac656ebd71f4e00b6de440b958836c1b23f976b95",
+            "locator": "star and expose"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-COMB-BRIDGE-TEST",
+        "title": "Transfers between branching sevens",
+        "scope": "Verify the local exclusions at one six, isolated branches, compulsory neighbours, extensions at two sixes and a share of two. Use the interval and single-error tests through walk length seventeen.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_kempe_bridge.py",
+            "sha256": "d60223bd88fba87f242ba87591c97d3368afb77344179cad7468f90ae90b692c",
+            "locator": "coverage, junctions, isolated, helpers, extensions, heavy and check"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_transfer.py",
+            "sha256": "1e710a6be9f394767a9cfa8b5d2f7bfa156240fe6b614f0129a045dc3fc19316",
+            "locator": "three and checker"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_continuation.py",
+            "sha256": "4d4fc7dda7ee035e764e11a31f608496f450e6e91a28cfdc9cb9f626da4b17dc",
+            "locator": "marked_sides, zero_sides, paired and low_third"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_fork.py",
+            "sha256": "07b70ab1eb6bc08a9df42bad0a01b8a9599fd7714cb83f53011bf280250e08cf",
+            "locator": "accounting and delete_pair"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_pentagon.py",
+            "sha256": "a096f9bdd27aed00dfc34fcb5db6b1c60f5b7ae9143b50ded1feb14794eb583c",
+            "locator": "delete"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_mixed.py",
+            "sha256": "285d411ccb671a2d6da3b7e059a7350173274065cabb81a668a1671101f7cab2",
+            "locator": "encode"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_subsets.cpp",
+            "sha256": "2e43cc09afbba2aff5474c8795fa9a1fe9ef9ee439d1e1953ceeccfa145d72ed",
+            "locator": "Disk, Table, Ring, Fill, permute, Work, obstruction and solve"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_paths.py",
+            "sha256": "e17cd0594c05460392a7d40adfa6d0d712e09866c954c1d070a5cc48f112f47e",
+            "locator": "arms, degrees, share and tester"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_chain.py",
+            "sha256": "645e9e8fc7841a7eb2d0ff0bb431821501fab648873769a719747fdf2010b408",
+            "locator": "SPOKES"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_fringe.py",
+            "sha256": "2a81f8486146f1cb1915903707ef111dd5336d8af28dadda4c9ad60c49998a47",
+            "locator": "orbit, DRIVER and game"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_rings.cpp",
+            "sha256": "59d4b7374c2d2bd1d770a88adf78514755adc7daa83b846a3218aa2823b40e81",
+            "locator": "Disk, Table, Ring, Fill and solve before main"
+          },
+          {
+            "path": "combinatorics/replay/check_kempe_flow.py",
+            "sha256": "d1f8f699ce9381c081e77caac656ebd71f4e00b6de440b958836c1b23f976b95",
+            "locator": "star and expose"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
         "id": "SRC-COMB-KEMPE-CUTS",
         "title": "Six planar triangulations and the two local contact tables",
         "scope": "Generate each trapped Kempe class from one seed, enumerate all sums by minimum length, solve both first-bit lifts and all second bits, verify every edge and count distinct planes. Check both local replacements and the initial disk and class.",
@@ -535531,11 +535953,31 @@
           },
           {
             "path": "combinatorics/KEMPE_CONTINUATION.md",
-            "sha256": "39b169b2d4257ab423c0be58ca377808d133ca523f01e915c98d52a4eac00ba2",
+            "sha256": "18e779aab514c6e96cfa6c6fc9a6bee80c5762b6453d43cc29f2a6128f411919",
+            "locator": "Replay and remaining charge"
+          },
+          {
+            "path": "combinatorics/KEMPE_CYCLE.md",
+            "sha256": "453dba13ef0a37c907f89ec16b65c2ba384642cc5f27a3c717deaf5c7158db77",
+            "locator": "Replay and remaining charge"
+          },
+          {
+            "path": "combinatorics/KEMPE_TRANSFER.md",
+            "sha256": "b21e71f5e4e15373f64f96bdd67f5af9d1d183443b36eb3cfaa09dbefcf16dd9",
+            "locator": "Replay and remaining charge"
+          },
+          {
+            "path": "combinatorics/KEMPE_RECEIPT.md",
+            "sha256": "59746fe7deff2cfb25460ad50c7e69563599f27c19b98abcadd344224a94de17",
+            "locator": "Replay and remaining charge"
+          },
+          {
+            "path": "combinatorics/KEMPE_BRIDGE.md",
+            "sha256": "352c6c8b20f6628a8c49026e47f49b6d5f9ef9ebb81b1c895afae713e956b3c3",
             "locator": "Replay and remaining charge"
           }
         ],
-        "next_action": "Bound residual middle assignments and the remaining unit per five surrounded by sevens in the triangle-free case. Combine this with continuation through branches having two fives in the pair. In the general path sum, handle degrees at least eight with at least two high neighbours and triangles of high vertices.",
+        "next_action": "Treat components of the high graph meeting a triangle with a vertex of high degree at least three, or containing a vertex of full degree at least eight. For triangular edges first group the contributions at the three corners of each high face. Check both the boundary of each such group and receipts at adjacent branches.",
         "assessment": "Prescribing the transfer fails at both edge types even with identical contacts. Prescribing one starting class and allowing both low neighbours can also fail. All three spheres have successful classes on the same edges."
       },
       {
@@ -859683,8 +860125,108 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/KEMPE_CONTINUATION.md",
-          "sha256": "39b169b2d4257ab423c0be58ca377808d133ca523f01e915c98d52a4eac00ba2",
+          "sha256": "18e779aab514c6e96cfa6c6fc9a6bee80c5762b6453d43cc29f2a6128f411919",
           "locator": "Theorem (Continuation through a pair of fives).** Under these"
+        }
+      },
+      {
+        "id": "RULE-COMB-KEMPE-CYCLE",
+        "premises": [
+          "SRC-COMB-CYCLE-TEST",
+          "COMB-KEMPE-PENTAGON",
+          "COMB-KEMPE-FORK",
+          "COMB-KEMPE-MIXED",
+          "COMB-KEMPE-PATHS",
+          "COMB-KEMPE-CHAIN",
+          "COMB-KEMPE-CHARGE",
+          "SRC-COMB-KEMPE-SEPARATORS",
+          "COMB-KEMPE-INTERVALS",
+          "COMB-PLANAR-INCIDENCES"
+        ],
+        "conclusion": "COMB-KEMPE-CYCLE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/KEMPE_CYCLE.md",
+          "sha256": "453dba13ef0a37c907f89ec16b65c2ba384642cc5f27a3c717deaf5c7158db77",
+          "locator": "Theorem (Full payment on five-cycles).** Under these hypotheses"
+        }
+      },
+      {
+        "id": "RULE-COMB-KEMPE-TRANSFER",
+        "premises": [
+          "SRC-COMB-TRANSFER-TEST",
+          "COMB-KEMPE-CONTINUATION",
+          "COMB-KEMPE-PENTAGON",
+          "COMB-KEMPE-FORK",
+          "COMB-KEMPE-MIXED",
+          "COMB-KEMPE-PATHS",
+          "COMB-KEMPE-CHAIN",
+          "COMB-KEMPE-CHARGE",
+          "SRC-COMB-KEMPE-SEPARATORS",
+          "COMB-KEMPE-INTERVALS",
+          "COMB-PLANAR-INCIDENCES"
+        ],
+        "conclusion": "COMB-KEMPE-TRANSFER",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/KEMPE_TRANSFER.md",
+          "sha256": "b21e71f5e4e15373f64f96bdd67f5af9d1d183443b36eb3cfaa09dbefcf16dd9",
+          "locator": "Theorem (Transfer to an adjacent side).** If \\(h\\ge1\\),"
+        }
+      },
+      {
+        "id": "RULE-COMB-KEMPE-RECEIPT",
+        "premises": [
+          "SRC-COMB-RECEIPT-TEST",
+          "COMB-KEMPE-TRANSFER",
+          "COMB-KEMPE-CONTINUATION",
+          "COMB-KEMPE-PENTAGON",
+          "COMB-KEMPE-FORK",
+          "COMB-KEMPE-MIXED",
+          "COMB-KEMPE-PATHS",
+          "COMB-KEMPE-CHAIN",
+          "COMB-KEMPE-CHARGE",
+          "SRC-COMB-KEMPE-SEPARATORS",
+          "COMB-KEMPE-INTERVALS",
+          "COMB-PLANAR-INCIDENCES"
+        ],
+        "conclusion": "COMB-KEMPE-RECEIPT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/KEMPE_RECEIPT.md",
+          "sha256": "59746fe7deff2cfb25460ad50c7e69563599f27c19b98abcadd344224a94de17",
+          "locator": "Theorem (A middle receipt through a six).** Suppose \\(h=h(y)\\ge1\\),"
+        }
+      },
+      {
+        "id": "RULE-COMB-KEMPE-BRIDGE",
+        "premises": [
+          "SRC-COMB-BRIDGE-TEST",
+          "COMB-KEMPE-RECEIPT",
+          "COMB-KEMPE-TRANSFER",
+          "COMB-KEMPE-CYCLE",
+          "COMB-KEMPE-CONTINUATION",
+          "COMB-KEMPE-ARRIVAL",
+          "COMB-KEMPE-PENTAGON",
+          "COMB-KEMPE-FORK",
+          "COMB-KEMPE-MIXED",
+          "COMB-KEMPE-PATHS",
+          "COMB-KEMPE-CHAIN",
+          "COMB-KEMPE-CHARGE",
+          "SRC-COMB-KEMPE-SEPARATORS",
+          "COMB-KEMPE-INTERVALS",
+          "COMB-PLANAR-INCIDENCES"
+        ],
+        "conclusion": "COMB-KEMPE-BRIDGE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/KEMPE_BRIDGE.md",
+          "sha256": "352c6c8b20f6628a8c49026e47f49b6d5f9ef9ebb81b1c895afae713e956b3c3",
+          "locator": "Theorem (High triangles or a larger degree).** Such a triangulation"
         }
       },
       {
@@ -1460728,7 +1461270,7 @@
         },
         {
           "path": "combinatorics/KEMPE_CONTINUATION.md",
-          "sha256": "39b169b2d4257ab423c0be58ca377808d133ca523f01e915c98d52a4eac00ba2",
+          "sha256": "18e779aab514c6e96cfa6c6fc9a6bee80c5762b6453d43cc29f2a6128f411919",
           "role": "evidence",
           "claims": [
             "COMB-KEMPE-CONTINUATION"
@@ -1460756,6 +1461298,239 @@
               "title": "Theorem (Continuation through a pair of fives).** Under these",
               "nodes": [
                 "COMB-KEMPE-CONTINUATION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_kempe_cycle.py",
+          "sha256": "392f9aae9571e5a9968968367010977c28e717cb40570e32d5d260765873fef6",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-COMB-CYCLE-TEST",
+            "SRC-COMB-SEVEN-TEST",
+            "SRC-COMB-PENTAGON-TEST",
+            "SRC-COMB-MIXED-TEST",
+            "SRC-COMB-PATHS-TEST",
+            "SRC-COMB-CHAIN-TEST",
+            "SRC-COMB-FRINGE-TEST",
+            "SRC-COMB-FLOW-TEST"
+          ],
+          "gaps": [],
+          "explanation": "Regenerate 256 oriented sides. Test three consecutive outside fives, the cases with just one half saved at an isolated marking and an assignment to an outside side, through walk length sixteen.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/KEMPE_CYCLE.md",
+          "sha256": "453dba13ef0a37c907f89ec16b65c2ba384642cc5f27a3c717deaf5c7158db77",
+          "role": "evidence",
+          "claims": [
+            "COMB-KEMPE-CYCLE"
+          ],
+          "dependencies": [
+            "SRC-COMB-CYCLE-TEST",
+            "COMB-KEMPE-PENTAGON",
+            "COMB-KEMPE-FORK",
+            "COMB-KEMPE-MIXED",
+            "COMB-KEMPE-PATHS",
+            "COMB-KEMPE-CHAIN",
+            "COMB-KEMPE-CHARGE",
+            "SRC-COMB-KEMPE-SEPARATORS",
+            "COMB-KEMPE-INTERVALS",
+            "COMB-PLANAR-INCIDENCES"
+          ],
+          "gaps": [
+            "GAP-COMB-KEMPE-ADJACENT"
+          ],
+          "explanation": "Count edge ends around fives with all neighbours high and use the unmarked end when the marked side has no allowance.",
+          "statements": [
+            {
+              "locator": "Theorem (Full payment on five-cycles).** Under these hypotheses",
+              "kind": "theorem",
+              "line": 39,
+              "title": "Theorem (Full payment on five-cycles).** Under these hypotheses",
+              "nodes": [
+                "COMB-KEMPE-CYCLE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_kempe_transfer.py",
+          "sha256": "1e710a6be9f394767a9cfa8b5d2f7bfa156240fe6b614f0129a045dc3fc19316",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-COMB-TRANSFER-TEST",
+            "SRC-COMB-CONTINUATION-TEST",
+            "SRC-COMB-FORK-TEST",
+            "SRC-COMB-PENTAGON-TEST",
+            "SRC-COMB-MIXED-TEST",
+            "SRC-COMB-PATHS-TEST",
+            "SRC-COMB-CHAIN-TEST",
+            "SRC-COMB-FRINGE-TEST",
+            "SRC-COMB-FLOW-TEST"
+          ],
+          "gaps": [],
+          "explanation": "Test every potential violation on the 202 oriented sides with low tips, using two stars, an added high neighbour and when necessary a forced low vertex. Masks cover only the cases they exclude.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/KEMPE_TRANSFER.md",
+          "sha256": "b21e71f5e4e15373f64f96bdd67f5af9d1d183443b36eb3cfaa09dbefcf16dd9",
+          "role": "evidence",
+          "claims": [
+            "COMB-KEMPE-TRANSFER"
+          ],
+          "dependencies": [
+            "SRC-COMB-TRANSFER-TEST",
+            "COMB-KEMPE-CONTINUATION",
+            "COMB-KEMPE-PENTAGON",
+            "COMB-KEMPE-FORK",
+            "COMB-KEMPE-MIXED",
+            "COMB-KEMPE-PATHS",
+            "COMB-KEMPE-CHAIN",
+            "COMB-KEMPE-CHARGE",
+            "SRC-COMB-KEMPE-SEPARATORS",
+            "COMB-KEMPE-INTERVALS",
+            "COMB-PLANAR-INCIDENCES"
+          ],
+          "gaps": [
+            "GAP-COMB-KEMPE-ADJACENT"
+          ],
+          "explanation": "Control one side after a positive middle assignment, with the half-unit reservations for high flanks.",
+          "statements": [
+            {
+              "locator": "Theorem (Transfer to an adjacent side).** If \\(h\\ge1\\),",
+              "kind": "theorem",
+              "line": 37,
+              "title": "Theorem (Transfer to an adjacent side).** If \\(h\\ge1\\),",
+              "nodes": [
+                "COMB-KEMPE-TRANSFER"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_kempe_receipt.py",
+          "sha256": "e3d2bf071cc6ace31062f59c94428d494587ae50143a71f08a691907f93808c9",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-COMB-RECEIPT-TEST",
+            "SRC-COMB-TRANSFER-TEST",
+            "SRC-COMB-CONTINUATION-TEST",
+            "SRC-COMB-FORK-TEST",
+            "SRC-COMB-PENTAGON-TEST",
+            "SRC-COMB-MIXED-TEST",
+            "SRC-COMB-PATHS-TEST",
+            "SRC-COMB-CHAIN-TEST",
+            "SRC-COMB-FRINGE-TEST",
+            "SRC-COMB-FLOW-TEST"
+          ],
+          "gaps": [],
+          "explanation": "Cover both orders of one six in the pair, including possible side receipts from J0. At two sixes test both neighbours simultaneously. Use the interval and single-error tests through walk length eighteen.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/KEMPE_RECEIPT.md",
+          "sha256": "59746fe7deff2cfb25460ad50c7e69563599f27c19b98abcadd344224a94de17",
+          "role": "evidence",
+          "claims": [
+            "COMB-KEMPE-RECEIPT"
+          ],
+          "dependencies": [
+            "SRC-COMB-RECEIPT-TEST",
+            "COMB-KEMPE-TRANSFER",
+            "COMB-KEMPE-CONTINUATION",
+            "COMB-KEMPE-PENTAGON",
+            "COMB-KEMPE-FORK",
+            "COMB-KEMPE-MIXED",
+            "COMB-KEMPE-PATHS",
+            "COMB-KEMPE-CHAIN",
+            "COMB-KEMPE-CHARGE",
+            "SRC-COMB-KEMPE-SEPARATORS",
+            "COMB-KEMPE-INTERVALS",
+            "COMB-PLANAR-INCIDENCES"
+          ],
+          "gaps": [
+            "GAP-COMB-KEMPE-ADJACENT"
+          ],
+          "explanation": "Pay a half arriving in the middle from a branch using its singleton six.",
+          "statements": [
+            {
+              "locator": "Theorem (A middle receipt through a six).** Suppose \\(h=h(y)\\ge1\\),",
+              "kind": "theorem",
+              "line": 45,
+              "title": "Theorem (A middle receipt through a six).** Suppose \\(h=h(y)\\ge1\\),",
+              "nodes": [
+                "COMB-KEMPE-RECEIPT"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_kempe_bridge.py",
+          "sha256": "d60223bd88fba87f242ba87591c97d3368afb77344179cad7468f90ae90b692c",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-COMB-BRIDGE-TEST",
+            "SRC-COMB-TRANSFER-TEST",
+            "SRC-COMB-CONTINUATION-TEST",
+            "SRC-COMB-FORK-TEST",
+            "SRC-COMB-PENTAGON-TEST",
+            "SRC-COMB-MIXED-TEST",
+            "SRC-COMB-PATHS-TEST",
+            "SRC-COMB-CHAIN-TEST",
+            "SRC-COMB-FRINGE-TEST",
+            "SRC-COMB-FLOW-TEST"
+          ],
+          "gaps": [],
+          "explanation": "Verify the local exclusions at one six, isolated branches, compulsory neighbours, extensions at two sixes and a share of two. Use the interval and single-error tests through walk length seventeen.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/KEMPE_BRIDGE.md",
+          "sha256": "352c6c8b20f6628a8c49026e47f49b6d5f9ef9ebb81b1c895afae713e956b3c3",
+          "role": "evidence",
+          "claims": [
+            "COMB-KEMPE-BRIDGE"
+          ],
+          "dependencies": [
+            "SRC-COMB-BRIDGE-TEST",
+            "COMB-KEMPE-RECEIPT",
+            "COMB-KEMPE-TRANSFER",
+            "COMB-KEMPE-CYCLE",
+            "COMB-KEMPE-CONTINUATION",
+            "COMB-KEMPE-ARRIVAL",
+            "COMB-KEMPE-PENTAGON",
+            "COMB-KEMPE-FORK",
+            "COMB-KEMPE-MIXED",
+            "COMB-KEMPE-PATHS",
+            "COMB-KEMPE-CHAIN",
+            "COMB-KEMPE-CHARGE",
+            "SRC-COMB-KEMPE-SEPARATORS",
+            "COMB-KEMPE-INTERVALS",
+            "COMB-PLANAR-INCIDENCES"
+          ],
+          "gaps": [
+            "GAP-COMB-KEMPE-ADJACENT"
+          ],
+          "explanation": "Combine the charge bounds inside each triangle-free component of sevens, accounting for shared costs at the ends of directed paths.",
+          "statements": [
+            {
+              "locator": "Theorem (High triangles or a larger degree).** Such a triangulation",
+              "kind": "theorem",
+              "line": 6,
+              "title": "Theorem (High triangles or a larger degree).** Such a triangulation",
+              "nodes": [
+                "COMB-KEMPE-BRIDGE"
               ],
               "mapping_kind": "exact-statement"
             }
