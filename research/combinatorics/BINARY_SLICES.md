@@ -480,7 +480,7 @@ other part. Apply (9) within each group of original clique size
 \(n'\) when \(1+U+m+n'\) is odd. Such pairs cost 96 each after
 the parity cut and the subtraction for displaced pairs.
 These are relaxations. In particular a code must realize the same
-links at every row in both slices. The [contact argument](../../unpublished/binary-contacts/main.tex)
+links at every row in both slices. The [contact argument](../../unpublished/binary-distance-ten/main.tex)
 excludes 149 words in all five classes using an independent set of
 rows and sharper bounds on short links.
 

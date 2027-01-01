@@ -15645,7 +15645,7 @@ For odd rank-one twists the halving code is Reed–Muller. At four primes the ei
 | [COMB-FIVE-22](combinatorics/FIVE_FACTOR_CODES.md) | proved | partial | none in declared routes |
 | [COMB-FIVE-23](combinatorics/FIVE_FACTOR_CODES.md) | proved | complete | none in declared routes |
 | [COMB-BINARY-22-UPPER](combinatorics/BINARY_22_UPPER.md) | proved | complete | none in declared routes |
-| [COMB-BINARY-23-CONTACTS](../unpublished/binary-contacts/main.tex) | proved | complete | none in declared routes |
+| [COMB-BINARY-23-CONTACTS](../unpublished/binary-distance-ten/main.tex) | proved | complete | none in declared routes |
 | [COMB-BINARY-23-UPPER](../unpublished/binary-distance-ten/main.tex) | proved | complete | none in declared routes |
 | [COMB-BINARY-23-PROFILE](combinatorics/BINARY_23_UPPER.md) | proved | complete | none in declared routes |
 | [COMB-BINARY-22-EIGHTY](../unpublished/binary-distance-ten/main.tex) | proved | complete | none in declared routes |

@@ -136982,7 +136982,7 @@ For odd rank-one twists the halving code is Reed–Muller. At four primes the ei
 
 ### COMB-BINARY-23-CONTACTS
 
-[At most 148 binary words of length 23 and minimum distance ten](../unpublished/binary-contacts/main.tex)
+[At most 148 binary words of length 23 and minimum distance ten](../unpublished/binary-distance-ten/main.tex)
 
 **Exact scope:** Every binary code of length 23 with minimum distance at least ten has at most 148 words. Equivalently A(22,9) = A(23,10) ≤ 148. No restriction on linearity, parity or symmetry is required.
 
@@ -137006,7 +137006,7 @@ For odd rank-one twists the halving code is Reed–Muller. At four primes the ei
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** The self-contained proof counts signed distance-16 neighbors at regular rows. The internal arithmetic replay checks character expansions, integer budgets, congruences, 234 tuples in the rank bound and a formal size-128 distribution. It does not construct a code or formally verify the proof. The review edition checks the cell residues by enumerating tables modulo four and verifies the rank estimate by a single weighted Cauchy–Schwarz bound.
+**Verification limits:** The self-contained proof counts signed distance-16 neighbors at regular rows. The internal arithmetic replay checks character expansions, integer budgets, congruences, 234 tuples in the rank bound and a formal size-128 distribution. It does not construct a code or formally verify the proof. The appendix supplement checks the cell residues by enumerating tables modulo four and verifies the rank estimate by a single weighted Cauchy–Schwarz bound.
 
 ### COMB-BINARY-23-PROFILE
 
@@ -137034,7 +137034,7 @@ For odd rank-one twists the halving code is Reed–Muller. At four primes the ei
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal exact checks of 15 incidence types, all triangle charges and six rational comparisons over 41,006 profiles and 6,505 energies. Only discovery uses a numerical solver. No independent review, formal verification or priority determination. The review edition uses a static pair-orbit order and checks all six exact comparisons using outward bounds for square roots.
+**Verification limits:** Internal exact checks of 15 incidence types, all triangle charges and six rational comparisons over 41,006 profiles and 6,505 energies. Only discovery uses a numerical solver. No independent review, formal verification or priority determination. The manuscript supplement uses a static pair-orbit order and checks all six exact comparisons using outward bounds for square roots.
 
 ### COMB-BINARY-ODD-MOMENTS
 
@@ -139933,7 +139933,7 @@ For odd rank-one twists the halving code is Reed–Muller. At four primes the ei
 | GAP-COMB-THETA-SIGNED-TESTS | gap | open / partial | For each fixed t>=2 with the same code, multipliers and residue, can one choose a fixed J as in the one-span theorem so that its simultaneous inequalities (2) hold at arbitrarily large X? | [combinatorics/THETA_SHORT_TUPLES.md](combinatorics/THETA_SHORT_TUPLES.md): Theorem (Finite signed tests at one span). |
 | COMB-CUBE-COMPOSITIONS | claim | proved / complete | For a finite binary block partition with masses q and tilts r, the liminf rate is at least log₂(Z³/V)/(2n) in (2). For positive class tensors the supremum equals the optimized common-marginal entropy expression. | [combinatorics/HYPERCUBE.md](combinatorics/HYPERCUBE.md): Constant compositions and triple entropy; [../unpublished/hypercube-general-position/main.tex](../unpublished/hypercube-general-position/main.tex): composition, Lemma 7, class-count conditioning and lower bound |
 | COMB-UBC-MATCHINGS | claim | proved / partial | On even sets of transposition primes at 431, insert 3 exactly when the product is 1 modulo 4. The divided coefficient reads the corresponding principal determinant. New adjacency columns are uniform also within compatible fixed progressions in either residue class. | [../results/universal-binary-codes/main.tex](../results/universal-binary-codes/main.tex): thm:graph, Sections 2 and 6 |
-| GAP-COMB-BINARY-23-149 | gap | proved / complete | No binary code of length 23 and minimum distance at least ten has 149 words. | [combinatorics/BINARY_MOMENTS.md](combinatorics/BINARY_MOMENTS.md): Length 23 and Bounding the number of marks; [combinatorics/BINARY_SLICES.md](combinatorics/BINARY_SLICES.md): What remains at size 149; [../unpublished/binary-contacts/main.tex](../unpublished/binary-contacts/main.tex): Theorem 1, nonexistence of 149 words |
+| GAP-COMB-BINARY-23-149 | gap | proved / complete | No binary code of length 23 and minimum distance at least ten has 149 words. | [combinatorics/BINARY_MOMENTS.md](combinatorics/BINARY_MOMENTS.md): Length 23 and Bounding the number of marks; [combinatorics/BINARY_SLICES.md](combinatorics/BINARY_SLICES.md): What remains at size 149; [../unpublished/binary-distance-ten/main.tex](../unpublished/binary-distance-ten/main.tex): Theorem 1, nonexistence of 149 words |
 | COMB-UBC-TWO-VERTICES | claim | proved / partial | For arbitrary real weights of magnitude at most one on the transposition primes up to X, the off-diagonal bilinear sum of the adjacency signs is O(X^(2−1/18)). | [../results/universal-binary-codes/main.tex](../results/universal-binary-codes/main.tex): lem:edges, Section 7.3, cubic characters and ninth moment |
 | COMB-UBC-UNIVERSAL | claim | proved / partial | A common moving prime and one squarefree reading per coordinate realize the uniform law on every labelled binary linear code. Through dimension h the independent costs are m(h,2) fixed primes for h at least three, and 2 ceil(3h/4) factors for h at least two. | [../results/universal-binary-codes/main.tex](../results/universal-binary-codes/main.tex): thm:main, Sections 1–3 |
 | COMB-UBC-PFAFFIAN-PREDICTION | claim | proved / partial | For fixed j and bounded orders with arbitrary supports in S8, a fixed distance gap above the worst local doubled squared prediction loss on a j-cut forces c≥j√(2k)−o(√k). A gap above the maximum uniform j-step disagreement costs Ω(√k). | [combinatorics/THETA_SELECTION.md](combinatorics/THETA_SELECTION.md): Theorem S8, (17)–(19), predicting on a slice and the density increment |

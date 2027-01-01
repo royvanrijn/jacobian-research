@@ -16,7 +16,7 @@ belong to \(\{0,1,2,3,19,20,21,22,23\}\). At length 27, size 169 and
 minimum distance at least twelve, **every** column must have sign sum
 \(1\bmod8\). These are necessary conditions.
 
-**Length 23.** The [contact argument](../../unpublished/binary-contacts/main.tex)
+**Length 23.** The [contact argument](../../unpublished/binary-distance-ten/main.tex)
 excludes all 149-word cases and gives \(A(23,10)\le148\). The
 [exclusion of 150](BINARY_23_UPPER.md) is a separate argument.
 
@@ -326,9 +326,10 @@ multiple of eight.
 At the least representatives this expression is **8 modulo 16**
 at every vertex. To check this, put \(B=a+b+c\), \(d_i=\deg(i)\),
 and on the other vertices set \(D_j={\bf1}_{j\in A}+q_{ij}\bmod2\).
-Their sum \(s\) is even by the degree rule. The cut of \(D\)
-in the graph with \(i\) removed has even size, since each vertex
-of \(D\) there has degree \(w+1\bmod2\). Also \(4\mid s(n-1-s)\).
+Their sum \(s\) is even by the degree rule. For \(j\in D\) we have
+\(q_{ij}={\bf1}_{j\in W}\), so after deleting \(i\) each such vertex
+has degree \(d_j-q_{ij}\equiv w\bmod2\). Thus the cut of \(D\) has
+even size. Also \(4\mid s(n-1-s)\).
 By (6) the number \(h_i\) of marked triples through \(i\) is
 \(B-d_i\bmod4\) on \(W\), and \(\binom{n-1}{2}-(B-d_i)\bmod4\)
 on \(A\). Substitute into

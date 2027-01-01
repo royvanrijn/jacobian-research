@@ -206970,11 +206970,11 @@
           "title": "At most 148 binary words of length 23 and minimum distance ten",
           "state": "proved",
           "scope": "Every binary code of length 23 with minimum distance at least ten has at most 148 words. Equivalently A(22,9) = A(23,10) ≤ 148. No restriction on linearity, parity or symmetry is required.",
-          "canonical_source": "../unpublished/binary-contacts/main.tex",
-          "checker": "../unpublished/binary-contacts/contacts.py",
+          "canonical_source": "../unpublished/binary-distance-ten/main.tex",
+          "checker": "../unpublished/binary-distance-ten/contacts.py",
           "artifact_hash": "sha256:605c1cd5548a807d0f7554356914ad76c0cc7c484557d3f411fa55fc410a9f69",
           "evidence": [
-            "../unpublished/binary-contacts/contacts.py"
+            "../unpublished/binary-distance-ten/contacts.py"
           ],
           "proof_type": "written with finite checks",
           "independent_replay": false,
@@ -206985,9 +206985,9 @@
           "dependency_coverage": "complete",
           "sources": [
             {
-              "path": "../unpublished/binary-contacts/main.tex",
-              "sha256": "c9d443544393f2781ed5b318341b604674001056865fa0db2df7bdac718ca5cf",
-              "locator": "Theorem 1 (main), including Lemmas 2 (ind) and 3 (support), Sections 2–6"
+              "path": "../unpublished/binary-distance-ten/main.tex",
+              "sha256": "b72b6d7f52d1f13a5271f9344a5ce6c855e21f8b7e23a5bff314ea26d32450ea",
+              "locator": "Theorem 1 (main) at length 23, Sections 1 and 3–7, including Lemmas 4 (ind) and 5 (support)"
             }
           ],
           "bounds": [
@@ -207024,7 +207024,7 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "The self-contained proof counts signed distance-16 neighbors at regular rows. The internal arithmetic replay checks character expansions, integer budgets, congruences, 234 tuples in the rank bound and a formal size-128 distribution. It does not construct a code or formally verify the proof. The review edition checks the cell residues by enumerating tables modulo four and verifies the rank estimate by a single weighted Cauchy–Schwarz bound.",
+          "verification_note": "The self-contained proof counts signed distance-16 neighbors at regular rows. The internal arithmetic replay checks character expansions, integer budgets, congruences, 234 tuples in the rank bound and a formal size-128 distribution. It does not construct a code or formally verify the proof. The appendix supplement checks the cell residues by enumerating tables modulo four and verifies the rank estimate by a single weighted Cauchy–Schwarz bound.",
           "dependency_coverage": "complete",
           "sources": [
             {
@@ -207034,8 +207034,8 @@
             },
             {
               "path": "../unpublished/binary-distance-ten/main.tex",
-              "sha256": "9779120c2b28305807899a22a0596a0679cb27cd743ddf964b90a08c646f4e6f",
-              "locator": "Theorem 1 at length 23, Sections 1 and 3–5"
+              "sha256": "b72b6d7f52d1f13a5271f9344a5ce6c855e21f8b7e23a5bff314ea26d32450ea",
+              "locator": "Proposition 6 (direct), Appendix A, using equations (6) and (7) of Section 3"
             }
           ],
           "bounds": [
@@ -207137,17 +207137,17 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Internal exact checks of 15 incidence types, all triangle charges and six rational comparisons over 41,006 profiles and 6,505 energies. Only discovery uses a numerical solver. No independent review, formal verification or priority determination. The review edition uses a static pair-orbit order and checks all six exact comparisons using outward bounds for square roots.",
+          "verification_note": "Internal exact checks of 15 incidence types, all triangle charges and six rational comparisons over 41,006 profiles and 6,505 energies. Only discovery uses a numerical solver. No independent review, formal verification or priority determination. The manuscript supplement uses a static pair-orbit order and checks all six exact comparisons using outward bounds for square roots.",
           "dependency_coverage": "complete",
           "sources": [
             {
               "path": "combinatorics/BINARY_MOMENTS.md",
-              "sha256": "243ec2354f528f7fbc62b516888faedf0ebba2d4059a83337336a21613bb4120",
+              "sha256": "81cd083f00bf062fe2d819ce2079dd39d066e36f9d8b376c111d4fee5c086ed4",
               "locator": "Theorem (Eighty words), A common test through Six rational comparisons"
             },
             {
               "path": "../unpublished/binary-distance-ten/main.tex",
-              "sha256": "9779120c2b28305807899a22a0596a0679cb27cd743ddf964b90a08c646f4e6f",
+              "sha256": "b72b6d7f52d1f13a5271f9344a5ce6c855e21f8b7e23a5bff314ea26d32450ea",
               "locator": "Theorem 1 at length 22, Section 2, charge and local"
             }
           ],
@@ -207199,7 +207199,7 @@
           "sources": [
             {
               "path": "combinatorics/BINARY_MOMENTS.md",
-              "sha256": "243ec2354f528f7fbc62b516888faedf0ebba2d4059a83337336a21613bb4120",
+              "sha256": "81cd083f00bf062fe2d819ce2079dd39d066e36f9d8b376c111d4fee5c086ed4",
               "locator": "Theorem (Odd sizes), The character test at odd sizes through Bounding the number of marks"
             }
           ]
@@ -207226,7 +207226,7 @@
           "sources": [
             {
               "path": "combinatorics/BINARY_SLICES.md",
-              "sha256": "200271fba17af27b8f8cf833733ebcaebe2af9694471bafa09e24cb43792898a",
+              "sha256": "4a82a5b7813fb53242a5d04228ed7bb8f4ee44c7e02923a7795e1df982bb6fed",
               "locator": "Theorem (Length 27) through Short sums and the last links"
             }
           ],
@@ -207269,7 +207269,7 @@
           "sources": [
             {
               "path": "combinatorics/BINARY_SLICES.md",
-              "sha256": "200271fba17af27b8f8cf833733ebcaebe2af9694471bafa09e24cb43792898a",
+              "sha256": "4a82a5b7813fb53242a5d04228ed7bb8f4ee44c7e02923a7795e1df982bb6fed",
               "locator": "Theorem (Five classes) through What remains at size 149"
             }
           ]
@@ -596225,7 +596225,7 @@
         "sources": [
           {
             "path": "combinatorics/BINARY_MOMENTS.md",
-            "sha256": "243ec2354f528f7fbc62b516888faedf0ebba2d4059a83337336a21613bb4120",
+            "sha256": "81cd083f00bf062fe2d819ce2079dd39d066e36f9d8b376c111d4fee5c086ed4",
             "locator": "Allocating a triangle and Incidence and clique bounds"
           },
           {
@@ -596248,7 +596248,7 @@
         "sources": [
           {
             "path": "combinatorics/BINARY_MOMENTS.md",
-            "sha256": "243ec2354f528f7fbc62b516888faedf0ebba2d4059a83337336a21613bb4120",
+            "sha256": "81cd083f00bf062fe2d819ce2079dd39d066e36f9d8b376c111d4fee5c086ed4",
             "locator": "Six rational comparisons"
           },
           {
@@ -596271,7 +596271,7 @@
         "sources": [
           {
             "path": "combinatorics/BINARY_MOMENTS.md",
-            "sha256": "243ec2354f528f7fbc62b516888faedf0ebba2d4059a83337336a21613bb4120",
+            "sha256": "81cd083f00bf062fe2d819ce2079dd39d066e36f9d8b376c111d4fee5c086ed4",
             "locator": "Signed cost beyond the least representatives and Bounding the number of marks"
           },
           {
@@ -596285,7 +596285,7 @@
       {
         "id": "SRC-COMB-BINARY-MATCHING",
         "title": "Independence bound and contact counts",
-        "scope": "The matched-graph potential of Lemma 2 forces a large independent set under the edge and matching tests. Equations (10)–(11) and Lemma 3 exclude the prescribed independent sets under the contact tests.",
+        "scope": "The matched-graph potential of Lemma 4 forces a large independent set under the edge and matching tests. Equations (17)–(18) and Lemma 5 exclude the prescribed independent sets under the contact tests.",
         "topic": "combinatorics",
         "kind": "source",
         "status": "proved",
@@ -596293,12 +596293,12 @@
         "dependency_coverage": "complete",
         "sources": [
           {
-            "path": "../unpublished/binary-contacts/main.tex",
-            "sha256": "c9d443544393f2781ed5b318341b604674001056865fa0db2df7bdac718ca5cf",
-            "locator": "Sections 3 and 4, including Lemmas 2 and 3"
+            "path": "../unpublished/binary-distance-ten/main.tex",
+            "sha256": "b72b6d7f52d1f13a5271f9344a5ce6c855e21f8b7e23a5bff314ea26d32450ea",
+            "locator": "Sections 4 and 5, including Lemmas 4 and 5"
           },
           {
-            "path": "../unpublished/binary-contacts/contacts.py",
+            "path": "../unpublished/binary-distance-ten/contacts.py",
             "sha256": "605c1cd5548a807d0f7554356914ad76c0cc7c484557d3f411fa55fc410a9f69",
             "locator": "cert, potential, obstruction and controls"
           }
@@ -596316,12 +596316,12 @@
         "dependency_coverage": "complete",
         "sources": [
           {
-            "path": "../unpublished/binary-contacts/main.tex",
-            "sha256": "c9d443544393f2781ed5b318341b604674001056865fa0db2df7bdac718ca5cf",
-            "locator": "Sections 2, 5 and 6"
+            "path": "../unpublished/binary-distance-ten/main.tex",
+            "sha256": "b72b6d7f52d1f13a5271f9344a5ce6c855e21f8b7e23a5bff314ea26d32450ea",
+            "locator": "Sections 3, 6 and 7"
           },
           {
-            "path": "../unpublished/binary-contacts/contacts.py",
+            "path": "../unpublished/binary-distance-ten/contacts.py",
             "sha256": "605c1cd5548a807d0f7554356914ad76c0cc7c484557d3f411fa55fc410a9f69",
             "locator": "coarse_profiles, mixed, even_lists, slice_possible, short_impossible, zero and replay"
           }
@@ -596342,17 +596342,17 @@
         "sources": [
           {
             "path": "combinatorics/BINARY_MOMENTS.md",
-            "sha256": "243ec2354f528f7fbc62b516888faedf0ebba2d4059a83337336a21613bb4120",
+            "sha256": "81cd083f00bf062fe2d819ce2079dd39d066e36f9d8b376c111d4fee5c086ed4",
             "locator": "Length 23 and Bounding the number of marks"
           },
           {
             "path": "combinatorics/BINARY_SLICES.md",
-            "sha256": "200271fba17af27b8f8cf833733ebcaebe2af9694471bafa09e24cb43792898a",
+            "sha256": "4a82a5b7813fb53242a5d04228ed7bb8f4ee44c7e02923a7795e1df982bb6fed",
             "locator": "What remains at size 149"
           },
           {
-            "path": "../unpublished/binary-contacts/main.tex",
-            "sha256": "c9d443544393f2781ed5b318341b604674001056865fa0db2df7bdac718ca5cf",
+            "path": "../unpublished/binary-distance-ten/main.tex",
+            "sha256": "b72b6d7f52d1f13a5271f9344a5ce6c855e21f8b7e23a5bff314ea26d32450ea",
             "locator": "Theorem 1, nonexistence of 149 words"
           }
         ],
@@ -596371,7 +596371,7 @@
         "sources": [
           {
             "path": "combinatorics/BINARY_SLICES.md",
-            "sha256": "200271fba17af27b8f8cf833733ebcaebe2af9694471bafa09e24cb43792898a",
+            "sha256": "4a82a5b7813fb53242a5d04228ed7bb8f4ee44c7e02923a7795e1df982bb6fed",
             "locator": "From characters to opposite slices through Short sums and the last links"
           },
           {
@@ -596394,7 +596394,7 @@
         "sources": [
           {
             "path": "combinatorics/BINARY_SLICES.md",
-            "sha256": "200271fba17af27b8f8cf833733ebcaebe2af9694471bafa09e24cb43792898a",
+            "sha256": "4a82a5b7813fb53242a5d04228ed7bb8f4ee44c7e02923a7795e1df982bb6fed",
             "locator": "Length 23 through Finishing four classes"
           },
           {
@@ -909992,7 +909992,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/BINARY_MOMENTS.md",
-          "sha256": "243ec2354f528f7fbc62b516888faedf0ebba2d4059a83337336a21613bb4120",
+          "sha256": "81cd083f00bf062fe2d819ce2079dd39d066e36f9d8b376c111d4fee5c086ed4",
           "locator": "The row test at length 22, Six rational comparisons"
         },
         "assessment": "The signed first moment bounds the total weighted credits by the spectral energy. Odd singleton and pair floors and the complementary pair cancellation put every size-81 candidate in the excluded range."
@@ -910007,7 +910007,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/BINARY_MOMENTS.md",
-          "sha256": "243ec2354f528f7fbc62b516888faedf0ebba2d4059a83337336a21613bb4120",
+          "sha256": "81cd083f00bf062fe2d819ce2079dd39d066e36f9d8b376c111d4fee5c086ed4",
           "locator": "The character test at odd sizes, equation (5) and final comparison"
         },
         "assessment": "Normalization preserves even row weights. The excesses exceed the two cubic slacks of 32,560 and 18,144 respectively, excluding the stated classes."
@@ -910022,9 +910022,9 @@
         "status": "proved",
         "dependency_coverage": "complete",
         "proof": {
-          "path": "../unpublished/binary-contacts/main.tex",
-          "sha256": "c9d443544393f2781ed5b318341b604674001056865fa0db2df7bdac718ca5cf",
-          "locator": "Theorem 1 and Sections 1–6"
+          "path": "../unpublished/binary-distance-ten/main.tex",
+          "sha256": "b72b6d7f52d1f13a5271f9344a5ce6c855e21f8b7e23a5bff314ea26d32450ea",
+          "locator": "Theorem 1 at length 23 and Sections 1 and 3–7"
         },
         "assessment": "Normalize a 149-word subset. Apply the contact test to each character budget. Opposite slices and the link identities eliminate the remaining cases. Puncturing and extending by parity give the equality."
       },
@@ -910037,8 +910037,8 @@
         "status": "proved",
         "dependency_coverage": "complete",
         "proof": {
-          "path": "../unpublished/binary-contacts/main.tex",
-          "sha256": "c9d443544393f2781ed5b318341b604674001056865fa0db2df7bdac718ca5cf",
+          "path": "../unpublished/binary-distance-ten/main.tex",
+          "sha256": "b72b6d7f52d1f13a5271f9344a5ce6c855e21f8b7e23a5bff314ea26d32450ea",
           "locator": "Theorem 1"
         },
         "assessment": "A maximum at most 148 precludes a subset of size 149."
@@ -910054,7 +910054,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/BINARY_SLICES.md",
-          "sha256": "200271fba17af27b8f8cf833733ebcaebe2af9694471bafa09e24cb43792898a",
+          "sha256": "4a82a5b7813fb53242a5d04228ed7bb8f4ee44c7e02923a7795e1df982bb6fed",
           "locator": "Theorem (Length 27), From characters to opposite slices and Short sums and the last links"
         },
         "assessment": "Select 169 rows and normalize by parity. Every column sum is one modulo eight by the earlier restriction. The degree, slice and link bounds exclude all remaining budgets."
@@ -910070,7 +910070,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/BINARY_SLICES.md",
-          "sha256": "200271fba17af27b8f8cf833733ebcaebe2af9694471bafa09e24cb43792898a",
+          "sha256": "4a82a5b7813fb53242a5d04228ed7bb8f4ee44c7e02923a7795e1df982bb6fed",
           "locator": "Theorem (Five classes) and Finishing four classes"
         },
         "assessment": "The mixed-profile tests remove four of the nine column classes permitted by the earlier restriction."
@@ -1080265,7 +1080265,8 @@
               "role": "context",
               "nodes": [
                 "COMB-BINARY-22-EIGHTY",
-                "COMB-BINARY-23-UPPER"
+                "COMB-BINARY-23-UPPER",
+                "COMB-BINARY-23-CONTACTS"
               ]
             },
             {
@@ -1080283,14 +1080284,6 @@
               "role": "context",
               "nodes": [
                 "COMB-BINARY-27-UPPER"
-              ]
-            },
-            {
-              "path": "../unpublished/binary-contacts/main.tex",
-              "locator": "bibitem Brouwer",
-              "role": "context",
-              "nodes": [
-                "COMB-BINARY-23-CONTACTS"
               ]
             }
           ]
@@ -1080325,7 +1080318,8 @@
               "role": "context",
               "nodes": [
                 "COMB-BINARY-22-EIGHTY",
-                "COMB-BINARY-23-UPPER"
+                "COMB-BINARY-23-UPPER",
+                "COMB-BINARY-23-CONTACTS"
               ]
             },
             {
@@ -1080342,14 +1080336,6 @@
               "role": "context",
               "nodes": [
                 "COMB-BINARY-27-UPPER"
-              ]
-            },
-            {
-              "path": "../unpublished/binary-contacts/main.tex",
-              "locator": "bibitem GMS",
-              "role": "context",
-              "nodes": [
-                "COMB-BINARY-23-CONTACTS"
               ]
             }
           ]
@@ -1080456,14 +1080442,7 @@
               "locator": "bibitem Best",
               "role": "context",
               "nodes": [
-                "COMB-BINARY-23-UPPER"
-              ]
-            },
-            {
-              "path": "../unpublished/binary-contacts/main.tex",
-              "locator": "bibitem Best",
-              "role": "context",
-              "nodes": [
+                "COMB-BINARY-23-UPPER",
                 "COMB-BINARY-23-CONTACTS"
               ]
             }
@@ -1080499,7 +1080478,8 @@
               "locator": "bibitem TY",
               "role": "context",
               "nodes": [
-                "COMB-BINARY-23-UPPER"
+                "COMB-BINARY-23-UPPER",
+                "COMB-BINARY-23-CONTACTS"
               ]
             },
             {
@@ -1080509,14 +1080489,6 @@
               "nodes": [
                 "COMB-BINARY-22-EIGHTY",
                 "COMB-BINARY-ODD-MOMENTS"
-              ]
-            },
-            {
-              "path": "../unpublished/binary-contacts/main.tex",
-              "locator": "bibitem TY",
-              "role": "context",
-              "nodes": [
-                "COMB-BINARY-23-CONTACTS"
               ]
             }
           ]
@@ -1081279,7 +1081251,8 @@
               "locator": "bibitem Best76",
               "role": "context",
               "nodes": [
-                "COMB-BINARY-23-UPPER"
+                "COMB-BINARY-23-UPPER",
+                "COMB-BINARY-23-CONTACTS"
               ]
             }
           ]
@@ -1081303,7 +1081276,8 @@
               "locator": "bibitem CZL",
               "role": "context",
               "nodes": [
-                "COMB-BINARY-23-UPPER"
+                "COMB-BINARY-23-UPPER",
+                "COMB-BINARY-23-CONTACTS"
               ]
             }
           ]
@@ -1081343,10 +1081317,10 @@
           ],
           "verification": "source_read",
           "resource_type": "paper",
-          "verification_basis": "The IBM Research abstract states the degree-sum lower bound and recurrence for triangle-free graphs. This is context only. Lemma 2 proves the variant allowing a matching directly.",
+          "verification_basis": "The IBM Research abstract states the degree-sum lower bound and recurrence for triangle-free graphs. This is context only. Lemma 4 proves the variant allowing a matching directly.",
           "uses": [
             {
-              "path": "../unpublished/binary-contacts/main.tex",
+              "path": "../unpublished/binary-distance-ten/main.tex",
               "locator": "bibitem Shearer",
               "role": "context",
               "nodes": [
@@ -1101654,7 +1101628,7 @@
           "statements": [],
           "role": "documentation",
           "explanation": "Index of manuscripts in preparation with links to their current bundles.",
-          "sha256": "aaed856febd95f965f1279ad6796eabb1450010b08d2fefdaa517f77f008831a",
+          "sha256": "d69ebba54c1e2930491776c33aa2dfab1fc791e1ba6118269a4e7f7aad0c4cb9",
           "unmapped_statements": []
         },
         {
@@ -1477557,7 +1477531,7 @@
         },
         {
           "path": "combinatorics/BINARY_MOMENTS.md",
-          "sha256": "243ec2354f528f7fbc62b516888faedf0ebba2d4059a83337336a21613bb4120",
+          "sha256": "81cd083f00bf062fe2d819ce2079dd39d066e36f9d8b376c111d4fee5c086ed4",
           "role": "proof",
           "claims": [
             "SRC-COMB-BINARY-TRIANGLES",
@@ -1477635,7 +1477609,7 @@
         },
         {
           "path": "combinatorics/BINARY_SLICES.md",
-          "sha256": "200271fba17af27b8f8cf833733ebcaebe2af9694471bafa09e24cb43792898a",
+          "sha256": "4a82a5b7813fb53242a5d04228ed7bb8f4ee44c7e02923a7795e1df982bb6fed",
           "role": "proof",
           "claims": [
             "SRC-COMB-BINARY-27-SLICES",
@@ -1479247,94 +1479221,7 @@
           "explanation": "Generate the common second residuals and exhaust the two difference maps and common-block lifts for two isolated vertices."
         },
         {
-          "path": "../unpublished/binary-contacts/main.tex",
-          "sha256": "c9d443544393f2781ed5b318341b604674001056865fa0db2df7bdac718ca5cf",
-          "role": "manuscript",
-          "claims": [
-            "COMB-BINARY-23-CONTACTS",
-            "SRC-COMB-BINARY-MATCHING",
-            "SRC-COMB-BINARY-CONTACT-PROFILES"
-          ],
-          "dependencies": [],
-          "gaps": [],
-          "explanation": "A contact graph, orthogonal representation and signed character sums exclude 149 words.",
-          "statements": [
-            {
-              "locator": "main",
-              "kind": "theorem",
-              "line": 36,
-              "title": "main",
-              "nodes": [
-                "COMB-BINARY-23-CONTACTS"
-              ],
-              "mapping_kind": "exact-statement"
-            },
-            {
-              "locator": "ind",
-              "kind": "lemma",
-              "line": 166,
-              "title": "ind",
-              "nodes": [
-                "SRC-COMB-BINARY-MATCHING"
-              ],
-              "mapping_kind": "proof-step"
-            },
-            {
-              "locator": "support",
-              "kind": "lemma",
-              "line": 354,
-              "title": "support",
-              "nodes": [
-                "SRC-COMB-BINARY-MATCHING"
-              ],
-              "mapping_kind": "proof-step"
-            }
-          ]
-        },
-        {
-          "path": "../unpublished/binary-contacts/binary-contacts.pdf",
-          "sha256": "391c60daa96d731a7347f82110e40ad5cc7886eff22e3084f7599d97703af1d4",
-          "role": "manuscript",
-          "claims": [
-            "COMB-BINARY-23-CONTACTS",
-            "SRC-COMB-BINARY-MATCHING",
-            "SRC-COMB-BINARY-CONTACT-PROFILES"
-          ],
-          "dependencies": [],
-          "gaps": [],
-          "explanation": "Compiled manuscript of the contact bound.",
-          "statements": []
-        },
-        {
-          "path": "../unpublished/binary-contacts/README.md",
-          "sha256": "6f1e4265d67729f3cfc36136dc5727d5641476bb21cd961bb3d036271b7553b6",
-          "role": "documentation",
-          "claims": [
-            "COMB-BINARY-23-CONTACTS",
-            "SRC-COMB-BINARY-MATCHING",
-            "SRC-COMB-BINARY-CONTACT-PROFILES"
-          ],
-          "dependencies": [],
-          "gaps": [],
-          "explanation": "Internal review, replay instructions and remaining review tasks.",
-          "statements": []
-        },
-        {
-          "path": "../unpublished/binary-contacts/metadata.json",
-          "sha256": "0798039a2d71bc31aff2f014fe620d16818075a22f71d194f7b35aee55cd1ef7",
-          "role": "documentation",
-          "claims": [
-            "COMB-BINARY-23-CONTACTS",
-            "SRC-COMB-BINARY-MATCHING",
-            "SRC-COMB-BINARY-CONTACT-PROFILES"
-          ],
-          "dependencies": [],
-          "gaps": [],
-          "explanation": "Manuscript metadata and checksums.",
-          "statements": []
-        },
-        {
-          "path": "../unpublished/binary-contacts/contacts.py",
+          "path": "../unpublished/binary-distance-ten/contacts.py",
           "sha256": "605c1cd5548a807d0f7554356914ad76c0cc7c484557d3f411fa55fc410a9f69",
           "role": "evidence",
           "claims": [
@@ -1479348,7 +1479235,7 @@
           "statements": []
         },
         {
-          "path": "../unpublished/binary-contacts/generate.py",
+          "path": "../unpublished/binary-distance-ten/generate.py",
           "sha256": "69e7e16436626ace91dc3f14c09b5480310be4f985ff5b579f4bba8e67b21c02",
           "role": "evidence",
           "claims": [
@@ -1479361,35 +1479248,38 @@
         },
         {
           "path": "../unpublished/binary-distance-ten/main.tex",
-          "sha256": "9779120c2b28305807899a22a0596a0679cb27cd743ddf964b90a08c646f4e6f",
+          "sha256": "b72b6d7f52d1f13a5271f9344a5ce6c855e21f8b7e23a5bff314ea26d32450ea",
           "role": "manuscript",
           "claims": [
             "COMB-BINARY-22-EIGHTY",
+            "COMB-BINARY-23-CONTACTS",
             "COMB-BINARY-23-UPPER"
           ],
           "dependencies": [
             "SRC-COMB-BINARY-TRIANGLES",
             "SRC-COMB-BINARY-ENERGIES",
+            "SRC-COMB-BINARY-MATCHING",
+            "SRC-COMB-BINARY-CONTACT-PROFILES",
             "SRC-COMB-BINARY-23-REDUCTION"
           ],
           "gaps": [],
-          "explanation": "Arbitrary binary codes of minimum distance ten have at most 80 words at length 22 and 149 at length 23. The first exclusion uses a finite clique calculation. The second uses signed local equations.",
+          "explanation": "For unrestricted binary codes of minimum distance at least ten, the upper bounds are 80 words at length 22 and 148 at length 23. An appendix gives a separate proof of the bound 149 at length 23 without the contact graph certificate.",
           "statements": [
             {
               "locator": "main",
               "kind": "theorem",
-              "line": 43,
+              "line": 46,
               "title": "main",
               "nodes": [
                 "COMB-BINARY-22-EIGHTY",
-                "COMB-BINARY-23-UPPER"
+                "COMB-BINARY-23-CONTACTS"
               ],
               "mapping_kind": "exact-statement"
             },
             {
               "locator": "charge",
               "kind": "lemma",
-              "line": 163,
+              "line": 197,
               "title": "charge",
               "nodes": [
                 "COMB-BINARY-22-EIGHTY",
@@ -1479400,57 +1479290,92 @@
             {
               "locator": "local",
               "kind": "lemma",
-              "line": 220,
+              "line": 253,
               "title": "local",
               "nodes": [
                 "COMB-BINARY-22-EIGHTY",
                 "SRC-COMB-BINARY-TRIANGLES"
               ],
               "mapping_kind": "proof-step"
+            },
+            {
+              "locator": "ind",
+              "kind": "lemma",
+              "line": 550,
+              "title": "ind",
+              "nodes": [
+                "SRC-COMB-BINARY-MATCHING"
+              ],
+              "mapping_kind": "proof-step"
+            },
+            {
+              "locator": "support",
+              "kind": "lemma",
+              "line": 740,
+              "title": "support",
+              "nodes": [
+                "SRC-COMB-BINARY-MATCHING"
+              ],
+              "mapping_kind": "proof-step"
+            },
+            {
+              "locator": "direct",
+              "kind": "proposition",
+              "line": 1213,
+              "title": "direct",
+              "nodes": [
+                "COMB-BINARY-23-UPPER"
+              ],
+              "mapping_kind": "exact-statement"
             }
           ]
         },
         {
           "path": "../unpublished/binary-distance-ten/binary-distance-ten.pdf",
-          "sha256": "c91d64b05979bf73e61d10db850ddde6bff09d000eaf332ff820df20f848b82e",
+          "sha256": "bdc47d4cf33dea75f290729a3b27a90b072a7d98e06d59645e10a767aaa51c6b",
           "role": "manuscript",
           "claims": [
             "COMB-BINARY-22-EIGHTY",
+            "COMB-BINARY-23-CONTACTS",
             "COMB-BINARY-23-UPPER"
           ],
           "dependencies": [
             "SRC-COMB-BINARY-TRIANGLES",
             "SRC-COMB-BINARY-ENERGIES",
+            "SRC-COMB-BINARY-MATCHING",
+            "SRC-COMB-BINARY-CONTACT-PROFILES",
             "SRC-COMB-BINARY-23-REDUCTION"
           ],
           "gaps": [],
-          "explanation": "Review edition of Improved upper bounds for binary codes of lengths 22 and 23.",
+          "explanation": "Combined manuscript with the bounds 80 and 148 and a separate argument for 149 in Appendix A.",
           "statements": []
         },
         {
           "path": "../unpublished/binary-distance-ten/README.md",
-          "sha256": "257827f4c663cc27110a1b324b6db175f608a69556f4d4f18c695aaebe07045d",
+          "sha256": "649fd814546ebfda79101d371dd50fdce8f445663b5966b4c129c36f5ce8224a",
           "role": "documentation",
           "claims": [
             "COMB-BINARY-22-EIGHTY",
+            "COMB-BINARY-23-CONTACTS",
             "COMB-BINARY-23-UPPER"
           ],
           "dependencies": [],
           "gaps": [],
-          "explanation": "Reproduction, audit of reductions, source comparison and review tasks.",
+          "explanation": "Reproduction, audit of reductions, source comparison and review tasks for both lengths.",
           "statements": []
         },
         {
           "path": "../unpublished/binary-distance-ten/metadata.json",
-          "sha256": "f0982a27054734efd7722458fa953b8c2e94a46519da1ee51ab0e37114022b2c",
+          "sha256": "f5559c350f862ad3958fe5a12391cb52b58a0e73cfd3bd6ad7a4f2e13b63fbc7",
           "role": "documentation",
           "claims": [
             "COMB-BINARY-22-EIGHTY",
+            "COMB-BINARY-23-CONTACTS",
             "COMB-BINARY-23-UPPER"
           ],
           "dependencies": [],
           "gaps": [],
-          "explanation": "Source, computation and PDF hashes for the unpublished review edition.",
+          "explanation": "Source, computation and PDF hashes for the combined manuscript.",
           "statements": []
         },
         {

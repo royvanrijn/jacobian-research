@@ -167,7 +167,7 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Three inequivalent binary codes of length 22 and distance ten | Internal result | proved | [Source](FIVE_FACTOR_CODES.md) |
 | Translation kernels at length 23 and distance ten | Internal result | proved | [Source](FIVE_FACTOR_CODES.md) |
 | At most 81 binary words of length 22 and minimum distance ten | Internal result | proved | [Source](BINARY_22_UPPER.md) |
-| At most 148 binary words of length 23 and minimum distance ten | Unpublished; independent review pending | proved | [Source](../../unpublished/binary-contacts/README.md) |
+| At most 148 binary words of length 23 and minimum distance ten | Unpublished; independent review pending | proved | [Source](../../unpublished/binary-distance-ten/README.md) |
 | At most 149 binary words of length 23 and minimum distance ten | Unpublished; independent review pending | proved | [Source](../../unpublished/binary-distance-ten/README.md) |
 | Common neighbours and repeated differences in the 128-word profile | Internal result | proved | [Source](BINARY_23_UPPER.md) |
 | At most 80 binary words of length 22 and minimum distance ten | Unpublished; independent review pending | proved | [Source](../../unpublished/binary-distance-ten/README.md) |

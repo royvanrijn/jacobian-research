@@ -6,8 +6,7 @@ Drafts and standalone notes with their current review status.
 
 | Paper | Status |
 |---|---|
-| [At most 148 binary words of length 23 and minimum distance ten](binary-contacts/) | draft |
-| [Improved upper bounds for binary codes of lengths 22 and 23](binary-distance-ten/) | ready for review |
+| [Improved upper bounds for binary codes of lengths 22 and 23](binary-distance-ten/) | draft |
 | [An improved exponential lower bound for general position sets in the hypercube](hypercube-general-position/) | ready for review |
 | [Elliptic Noether–Lefschetz classes and the pure cohomology of \(\mathcal A_g\) in degree \(2g-2\)](primitive-elliptic-periods/) | ready for review |
 | [The profinite and congruence closures of the four-strand Burau image](four-strand-burau/) | ready for review |

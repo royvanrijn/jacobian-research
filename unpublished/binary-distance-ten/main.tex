@@ -12,71 +12,105 @@
 \widowpenalty=10000
 \hypersetup{pdftitle={Improved upper bounds for binary codes of lengths 22 and 23},pdfauthor={Roy van Rijn}}
 \DeclareMathOperator{\tr}{tr}
+\newcommand{\F}{\mathbb F}
+\newcommand{\wt}{\operatorname{wt}}
 \newcommand{\one}{\mathbf{1}}
 \newcommand{\norm}[1]{\lVert#1\rVert}
 \title[Binary codes of lengths 22 and 23]{Improved upper bounds for binary codes\\
 of lengths 22 and 23}
 \author{Roy van Rijn}
-\subjclass[2020]{94B65, 05B40, 05C50}
-\keywords{Binary code, Hamming distance, distance distribution, character sum}
+\subjclass[2020]{94B65, 05B40, 05C50, 05C69}
+\keywords{Binary code, Hamming distance, independent set, character sum}
 \begin{document}
 \begin{abstract}
-We prove $A(22,10)\le80$ and $A(23,10)\le149$ for arbitrary binary
-codes. At length 22 we give a lower bound for a third spectral moment
-by counting triangles of codewords. An exhaustive calculation with
-fifteen incidence patterns supplies the local inequalities. The
-odd size of the putative code forces an additional contribution from
-the column sums. At length 23 a cubic polynomial and column parity
-force all but at most 26 pairs to have distances in $\{10,14,16\}$.
-Keeping the signs of individual character sums then gives incompatible
-congruences on the rows incident only to such pairs.
+We prove $A(22,10)\le80$ and $A(23,10)\le148$ for arbitrary binary
+codes by excluding codes of sizes 81 and 149, respectively. At length 22
+we count triangles of codewords and use the parity of column sums to
+obtain incompatible bounds on a third spectral moment. At length 23
+we join words at distances divisible by four. A cubic moment limits the
+number of edges, forcing a large independent set in many cases. A binary
+orthogonal representation then forces more edges incident to this set
+than the first two character moments allow. Signed sums on opposite
+coordinate slices exclude the remaining cases. Both proofs use finite
+integer checks.
 \end{abstract}
 \maketitle
 
 \section{Two exclusions at distance ten}
 
-Let $A(n,d)$ be the largest size of a subset of $\{0,1\}^n$ whose
-distinct elements have Hamming distance at least $d$. We prove
-the following bounds without hypotheses on the encoder, linearity
-or automorphisms.
+How many binary words of a given length can we choose if each pair
+must differ in at least ten positions? Write $A(n,d)$ for the largest
+size of a subset of $\{0,1\}^n$ with minimum Hamming distance at least
+$d$. We impose no linearity or symmetry conditions.
 
 \begin{theorem}\label{main}
 \[
       A(21,9)=A(22,10)\le80,\qquad
-      A(22,9)=A(23,10)\le149 .
+      A(22,9)=A(23,10)\le148 .
 \]
 \end{theorem}
 
-For length 22, Gijswijt, Mittelmann and Schrijver
-\cite[Table~1]{GMS} obtained 84 by semidefinite programming on
-quadruples. Luo et al.\ \cite[Appendix F.2, p.~44]{Luo} reported 82
-on 5 November 2026. A second report of 82 by the Shoal team
-\cite{Shoal} on 17 November describes distant neighbours and
-a comparison of second and third moments. We use that general
-strategy. Our bound improves both reports by two. We count
-several types of triangles and exploit the parity of the column
-sums. At length 23 the bound 150 appears
-already in the 1976 table of Best et al.\ \cite[Table~1]{Best76}
-and is also listed in \cite[Table~1]{GMS} and \cite{Brouwer}.
-
-Both arguments recover information lost on averaging over pairs.
-For example, a pair at distance 12 in the first argument is especially
-useful if both words are at distance 14 from a third word. Counting
-such triangles makes a lower bound for a squared norm large enough
-to contradict its spectral upper bound. In the second argument we
-count the neighbours of a given word at distance 16, then repeat
-the count with a sign for agreement in each position. The resulting
-local equations force agreement of many columns, or linear dependence
-on a large set of rows. The length-22 proof is computer-assisted.
-We give all the case arguments for length 23 in the text.
-
 Puncturing one position decreases distance by at most one. Conversely,
 appending a parity bit to a distance-nine code gives even weights
-and minimum distance at least ten. These operations prove both
-equalities and allow us to puncture and extend any putative example.
-By taking a subset first it suffices to exclude even codes of
-sizes exactly 81 and 150. The proofs use no earlier numerical upper
-bound. Throughout we represent a bit $u$ by $(-1)^u$.
+and minimum distance at least ten. This proves both equalities.
+Taking a subset before puncturing and extending, we need only
+exclude even codes of sizes 81 and 149, respectively.
+
+At length 22, Gijswijt, Mittelmann and Schrijver
+\cite[Table~1]{GMS} obtained 84 by semidefinite programming on
+quadruples. Luo et al.\ \cite[Appendix F.2, p.~44]{Luo} and the
+Shoal team \cite{Shoal} each reported 82. At length 23 the upper
+bound 150 appears in the 1976 table of Best et al.\
+\cite[Table~1]{Best76} and in Brouwer's table \cite{Brouwer}.
+The quadruple bound of \cite[Proposition~1 and Table~1]{GMS}
+at these parameters is 151.324. Our proofs use none of these
+numerical bounds. Both exact maxima remain undetermined here.
+
+\subsection*{From pair counts to local constraints}
+Represent a bit $u$ by $(-1)^u$. The inner product of two rows
+$x,y$ is $n-2d(x,y)$. Summing over ordered pairs gives the sum of
+the squares of the column sums. When the number of rows is odd,
+each column contributes at least one. In both proofs we exploit this
+parity and keep track of which pairs share a word.
+
+At length 22 we follow the strategy of comparing spectral moments
+described in \cite{Shoal}. For example, two words at distance 12
+contribute more information if they are both at distance 14 from
+a third word. Section~\ref{length22} counts these triangles and
+several other types. The difficulty is to use the same triangle
+at different centres without exceeding its contribution to the
+moment. Fifteen incidence patterns suffice to check the resulting
+local inequalities. The odd column sums supply the last term
+in the contradiction.
+
+At length 23 call a pair at distance 12, 16 or 20 a \emph{contact}.
+The distance-16 edges alone form a triangle-free graph, since each
+coordinate contributes at most two to the perimeter of a triangle.
+A cubic moment limits the other contacts. We delete vertices until
+the remaining distance-12 edges form a matching and all distance-20
+edges are gone. When the edge count is small enough, a large
+independent set follows from a degree estimate
+(Lemma~\ref{ind}). This extends the degree-sum approach of
+Shearer \cite{Shearer} to a graph in which triangles can occur
+along the matching.
+
+Why should an independent set be a problem? In a binary orthogonal
+representation, 21 independent words leave only three dimensions
+free. Every outside word touching exactly two of the 21 has the
+same residual vector. Disjoint pairs of neighbours therefore force
+new contacts. Section~\ref{orthogonal} uses this restriction to
+bound the number of outside words with few contacts, while the
+first two character moments bound the total number of contacts
+to the set.
+
+A second graph, on the 23 positions, records pair character sums
+modulo eight. It controls the cost of the exceptional distances in
+the cubic moment. Where the independent-set argument alone does
+not suffice, we compare signed sums on the two slices of a
+coordinate. Sections~\ref{profiles} and~\ref{zero} give the finite
+case analysis. Appendix~\ref{hand} shows how the same cubic and
+signed counts give the weaker bound 149 by hand. The proof of
+Theorem~\ref{main} is independent of the appendix.
 
 \section{Length 22. Bounding the third moment}\label{length22}
 
@@ -214,7 +248,6 @@ the bound when $a\le6$. For $a=7,8,9$ the sharper inequalities
 there give the stated bounds, retaining also the lower bounds on
 $J_8$. This proves the lemma subject to the following finite check.
 \end{proof}
-
 
 \subsection{The incidence calculation}
 \begin{lemma}\label{local}
@@ -364,6 +397,7 @@ twice gives
 \end{equation}
 The last term retains the odd column sums.
 
+\begin{samepage}
 Here are six rational choices giving a strictly positive right side
 in \eqref{finaltest}. Divide the last five columns by $100000$.
 \begin{center}\small
@@ -379,6 +413,7 @@ $E$ & $u$ & $y$ & $A$ & $H_0$ & $Q$\\ \midrule
 \bottomrule
 \end{tabular}
 \end{center}
+\end{samepage}
 For each row of this table take $g\in\{0,4,5,6\}$ and all
 nonnegative integers $a,b,t$ with $a+b+t+\one_{g>0}\le80$ and
 $b\le7$. Impose $b\le4$ if $g=4$, $b=0$ if $g\ge5$, $a=0$
@@ -396,49 +431,808 @@ for $U$ in both the constraint $4H_0\ge QU$ and \eqref{finaltest}.
 This is an upper bound, so it only makes the two tests harder.
 In all six intervals the constraint holds and the right side is
 positive. This contradicts \eqref{finaltest} and proves the length-22
-assertion.
+assertion of Theorem~\ref{main}.
 
+\section{Length 23. Character sums and the cost of contacts}\label{costs}
 
-\section{Length 23. From a cubic to local equations}\label{length23}
-
-Now take 150 rows of length 23. All notation for the rows starts
-afresh. For a set $I$ of positions let $S_I=\sum_x\prod_{i\in I}x_i$,
-omitting braces and commas in subscripts. Call a column even or
-odd according to the number of minus signs. Negating a column
-preserves this parity and all distances. The rows retain a common
-binary weight parity, which may change.
-
-The congruence method in \cite[Theorem~8]{Best} concerns the case
-$M=A(n,d)\equiv2\bmod4$. We derive what we need directly at size
-150. Chen, Zhu and Long \cite[Theorem~2]{CZL} bound the sum
-of squares of character sums on a subspace by counting cosets.
-See also the projection and capacity inequalities of Tseng and Yu
-\cite[Lemma~6 and Theorems 7 and 13]{TY}. We retain the signs by
-working with \emph{individual} cells. In a projection onto $J$ the count $n_v$
-at pattern $v$ satisfies
+Let $C$ be an even code of length 23 and minimum distance at least ten.
+Write $x_I=\prod_{i\in I}x_i$ and $S_I=\sum_{x\in C}x_I$, omitting
+braces and commas in subscripts. For $X=x\cdot y$ put
+$K_j=\sum_{|I|=j}x_Iy_I$. Thus $K_1=X$, $2K_2=X^2-23$ and
+$6K_3=X^3-67X$. We use
 \[
-  2^{|J|}n_v=\sum_{I\subseteq J}S_I\prod_{i\in I}v_i
+ P(X)=(X-3)(X+5)(X+9)=118+70K_1+22K_2+6K_3,\qquad
+ 8W(X)=4+K_1+K_2.
 \]
-by expanding the indicator. In particular the all-plus cell gives
+The cubic vanishes at three distances, and the quadratic distinguishes
+distance 16 from the other two.
+\[
+\begin{array}{c|rrrrrrrr}
+ d&0&10&12&14&16&18&20&22\\ \hline
+ -P/128&-140&0&1&0&0&4&15&36\\
+ W&35&0&-1&0&3&8&15&24
+\end{array}
+\]
+Let $e$ be the sum of $-P/128$ over unordered pairs of distinct
+words. Since $\sum_{x,y\in C}x_Iy_I=S_I^2$, summing the cubic
+over ordered pairs, including the diagonal, gives
+\begin{equation}\label{cubic}
+ 70\sum_i S_i^2+22\sum_{i<j} S_{ij}^2+6\sum_{i<j<k} S_{ijk}^2
+       +256e=|C|(17920-118|C|).
+\end{equation}
+
+The signs of the sums are constrained by integer cell counts.
+A pattern $\epsilon$ on $J$ occurs $n_\epsilon$ times, where
+expanding its indicator gives
+\begin{equation}\label{cells}
+ 2^{|J|}n_\epsilon=\sum_{I\subseteq J}\epsilon_I S_I .
+\end{equation}
+Best et al.\ \cite[Theorem~8]{Best} use column congruences for
+extremal size $|C|\equiv2\bmod4$. Chen, Zhu and Long
+\cite[Theorem~2]{CZL} bound sums of squares by counting cosets.
+See also the projection and capacity bounds of Tseng and Yu
+\cite[Lemma~6 and Theorems 7 and 13]{TY}. We derive the residues
+we need directly from individual cells at fixed size.
+
+\subsection{The column graph at size 149}
+From now until the end of Section~\ref{zero}, take $|C|=149$.
+Switch all columns of odd weight, negating their signs. Their number
+is even by row parity, and switching changes column parity since
+the code size is odd. Hence all rows and columns now have even weight.
+Every $S_I$ is one modulo four by column parity. At levels one to
+three write
+\[
+ S_i=1-4p_i+8u_i,\quad S_{ij}=1-4q_{ij}+8v_{ij},\quad
+ S_{ijk}=1-4h_{ijk}+8g_{ijk}
+\]
+with binary marks $p,q,h_{ijk}$. Let $A$ be the $m$ positions with
+$p_i=0$, and $B$ the $w=23-m$ others. Write $a,b,c$ for the numbers
+of edges of $q$ in $A$, in $B$ and across. Write $h=\sum h_{ijk}$.
+All sums of displacements count unordered index sets once. Put
+$U=\sum|u_i|$, $V=\sum|v_{ij}|$ and let $V_i,G_i$ count the absolute
+pair and triple displacements incident to $i$.
+
+The all-plus triple in \eqref{cells} gives
+\begin{equation}\label{marks}
+ h_{ijk}\equiv |\{i,j,k\}\cap A|+q_{ij}+q_{ik}+q_{jk}\pmod2 .
+\end{equation}
+Summing the two-minus cell $(149-S_i-S_j+S_{ij})/4$ over $j\ne i$
+gives an even total by row and column parity. Hence
+$d_i=\deg_q(i)\equiv w+p_i\bmod2$, and $c$ is even.
+Also $a+b\equiv w\bmod2$ by summing $K_1+K_2$ against the all-plus
+vector, since $4+K_1+K_2$ is divisible by eight at every even distance.
+
+Let $D_1,D_2,D_3$ be the costs of the displacements. At a mark
+$\eta$ a displacement $z$ costs $16\lambda((1-4\eta)z+4z^2)$
+with $\lambda=70,22,6$, respectively. Subtracting the squares
+of the least representatives in \eqref{cubic} gives
+\begin{equation}\label{budget}
+ D_1+D_2+D_3+256e=32560-560w-176(a+b+c)-48h .
+\end{equation}
+In particular the costs per unit are at least $1120,352,96$,
+respectively, and at unmarked pairs and triples at least $1056,288$.
+For $Z(Y)=(\sum_{x\in Y}x_I)_{1\le |I|\le2}$ put $F=\norm{Z(C)}^2$.
+Then
+\begin{equation}\label{energy}
+ F=276+8(w+a+b+c)+D_1/70+D_2/22 .
+\end{equation}
+
+We will also need
+\begin{equation}\label{incidence-parity}
+ G_i\equiv 1+u_i+V+V_i\pmod2,\qquad D_1+D_2+D_3\ge544 .
+\end{equation}
+Indeed, summing $8W$ at the all-plus centre with multiplier $y_i-1$
+gives
+\[
+ 3(S_i-149)+\sum_{j\ne i}S_{ij}+
+ \sum_{j<k,\ j,k\ne i}S_{ijk}-\sum_{j<k}S_{jk}\equiv0\pmod{16}.
+\]
+At zero displacements the left side is eight modulo 16. To see this,
+put $l=a+b+c$. On deleting $i$, switch $q$ across the set of $j$
+with $\one_{j\in A}+q_{ij}$ odd. Equivalently, take the
+$j$ with $p_j=q_{ij}$. Their number is even since
+$w-p_i+d_i$ is even. Each has degree $d_j-q_{ij}\equiv w\bmod2$
+after deletion. Thus the cut contains an even number of edges.
+The number of possible pairs across it is a multiple of four,
+so switching leaves the edge count equal to $l-d_i$ modulo four. By
+\eqref{marks} the number of marks through $i$ is this count on $B$
+and its complement in $\binom{22}2$ on $A$. Substitution gives the
+stated residue and hence the parity in \eqref{incidence-parity}. For the cost
+bound only $U=0,V\le1$ need checking. Without a pair displacement
+at least eight triple units are needed. With one pair, precisely its
+two endpoints require odd incidence, which one triple cannot supply.
+
+\section{Forcing an independent set}\label{force}
+
+In a graph with a specified matching call the other edges plain.
+Write $\alpha$ for the maximum size of an independent set.
+The following bound allows triangles along the matching.
+\begin{lemma}\label{ind}
+Suppose the plain graph is triangle-free, each matching edge is in
+at most four triangles, and the total maximum degree is at most 44.
+With $N$ vertices, $E$ edges in all and $H$ matching edges,
+\[
+ 10^7\alpha\ \ge\ 2224260N-103936E-451680H .
+\]
+\end{lemma}
+\begin{proof}
+A type $(d,m')$ records the total degree and the indicator of being
+matched. In this proof only, write $m'$ as $i$. Use five numbers
+$f,b,p,q,r$ for each type. The accompanying table gives their
+numerators with denominator $10^{11}$, indexed by $-d$ for $(d,0)$
+and by $d$ for $(d,1)$. Here are all the tests on the table.
+We suppress the type subscript at a vertex and use primes at its
+neighbour of type $(d',i')$.
+\[
+ 10^7 f\ge2224260-51968d-225840i,\qquad b\ge0,\quad r\le0 .
+\]
+Losing $j$ plain neighbours increases $f$ by at least $jb$ for
+$0\le j\le d-i$. The same holds starting at $(d-1,0)$ with the
+original $b$ if $i=1$, and the gain $a=f_{d-1,0}-f$ on losing
+the mate alone is nonnegative.
+
+For a plain edge let $x,y$ indicate the triangles completed by the
+respective mates of its ends. For every $x\le i,y\le i'$ in
+$\{0,1\}$ with $x+y<\min(d,d')$ check
+\begin{equation}\label{credit}
+ p+xq+yr+p'+yq'+xr'\le(d'-1-x-y)b+(d-1-x-y)b'.
+\end{equation}
+Test this when $d>i,d'>i'$. For unmatched vertices require
+$(d+1)f-dp-2\lfloor d/2\rfloor r\le1$. For a matched pair put
+\[
+ L(d,d',t)=(d+1)f-(d-1)p-tq-2\lfloor(d-1)/2\rfloor r-(d'-1-t)a .
+\]
+Require $L(d,d',t)+L(d',d,t)\le2$ for all integers from zero to
+$\min(4,d-1,d'-1)$. These finite tests are performed by
+\texttt{potential}. Linear programming to find the table need
+not be reproduced.
+
+We prove $\alpha\ge\sum f$ by induction from the empty graph.
+Sum the loss in this potential on deleting a closed neighbourhood
+over all choices of centre. Each vertex disappears $d+1$ times.
+On a plain edge the first vertex survives and loses its neighbour
+$d'-1-x-y$ times, since every common neighbour must be a mate.
+Thus \eqref{credit} assigns valid lower bounds for the combined gain
+on both orientations. At a vertex the sum of the $y$ indicators is
+twice the number of matching edges among its plain neighbours,
+at most $2\lfloor(d-i)/2\rfloor$. This term matters even at an
+unmatched vertex. At a matched vertex the sum of the $x$ indicators
+is the number $t$ of triangles through its matching edge. It loses
+its mate while surviving $d'-1-t$ times. Consequently the loss
+summed over the choices of centre is at most $N$ by the last two
+tests. Some deletion costs at most one, and its centre can be
+added to the independent set given by induction. Summing the
+linear lower bound for $f$ proves the lemma.
+\end{proof}
+
+\subsection{Deleting the expensive contacts}
+For any two distinct words there are at most six common distance-16 neighbours,
+and at most four if the words are at distance 12. Indeed their
+distance $l$ is at most 14 if such a neighbour exists. The neighbour
+differs in $l/2$ of the $l$ varying places, and agrees with the pair
+in $7-l/2$ of the fixed places. Thus the projections of the neighbours
+on the varying places have minimum distance at least $l-4$.
+For $l=10,12,14$ the bounds are $6,4,3$ by
+$(l-4)\binom{M}2\le lM^2/4$ on $M$ projections, counting differences
+coordinate by coordinate.
+
+First delete an endpoint of a distance-20 pair while possible,
+then a vertex on two or more distance-12 pairs while possible.
+Write $R$ for the deleted set, $r=|R|$ and $H_0=e-2r\ge0$.
+The remaining contact graph has $N=149-r$ vertices with at most
+$H_0$ matching edges at distance 12. Its plain edges have distance 16.
+It satisfies the triangle conditions of Lemma~\ref{ind}.
+If a degree exceeds 44 then at least 44 plain neighbours contain
+only matching edges, giving an independent set of size 22 directly.
+
+We give precise upper bounds for the remaining edge count $E$.
+Writing $z_x=Z(\{x\})$, expansion gives
+\begin{align}
+ \norm{Z(Y)}^2&=280|Y|-4|Y|^2+16\sum_{\{x,y\}\subset Y} W(x\cdot y),
+ \label{norm}\\
+ 8\sum_{y\in C,\ y\ne x}W(x\cdot y)&=316+z_x\cdot Z(C).
+ \label{row}
+\end{align}
+The full sum of $W$ on unordered distinct pairs is
+$(47084+F)/16$. It pays at least three per contact less four
+per unit of exceptional weight. Thus
+\begin{equation}\label{edge1}
+ E\le(47084+F+64e)/48-2r .
+\end{equation}
+Indeed, for each deletion charged to a distance-20 edge, the
+surplus on this edge alone pays for the second lost contact.
+
+Put $J=\min(\lfloor r^2/4\rfloor,\lfloor(20r+3r^2)/24\rfloor)$.
+There are at most $J$ distance-16 edges inside $R$. For the first
+bound sum the degrees at the ends of each such edge, at most $r$,
+and apply Cauchy--Schwarz. The second follows from
+$0\le\norm{\sum_{x\in R}x}^2$, using inner products at most three,
+or minus nine at distance 16. For any lower bound
+$L\le316+z_x\cdot Z(C)$ valid for every word we have
+\begin{equation}\label{edge2}
+ 48(E-J)\le47084+F+64H_0-2rL .
+\end{equation}
+In fact subtract \eqref{row} summed on $R$ from the full pair sum
+in units of $16W$, restoring the internal pairs once. In those
+units the internal distance-16 edges cost at most $48J$. Positive
+internal contributions at distances $18,20,22$ are at most
+$64$ times the remaining weight on the pair, even allowing two
+units already charged for deleting a distance-20 endpoint.
+Each surviving distance-12 pair needs 64 units to count as an edge.
+This proves \eqref{edge2}. We may also replace $rL$ by
+\[
+ 316r-\sqrt{F(280r+8r^2+32e)}
+\]
+by \eqref{norm}, since internal distances $18,20,22$ contribute
+at most $32e$ there. For a pointwise estimate, writing $s=\sum x_i$,
+\[
+ -3s+(s^2-23)/2=(s-3)^2/2-16
+\]
+gives $L=300-4(m+a+b+c)-8(U+V)$ by bounding every correction in
+absolute value. All these estimates permit replacing $F$ by an
+upper bound.
+
+\section{The cost of a large independent set}\label{orthogonal}
+
+Let $S$ be an independent set of $t=21$ or 22 words in the full
+contact graph. For $x\notin S$ write $T_x\subseteq S$ for its neighbours
+there, and $D(S)=\sum_{x\notin S}|T_x|$. Then
+\begin{equation}\label{upper}
+ 24D(S)\le316t+\sqrt{(280t-4t^2)F}+32e .
+\end{equation}
+Indeed sum \eqref{row} over $S$. Each crossing contact contributes
+at least 24, allowing a deficit of 32 for each pair at distance 12.
+The other crossing pairs contribute nonnegatively. Internal pairs contribute
+$X_0=16\sum_{\{x,y\}\subset S}W(x\cdot y)\ge0$. By \eqref{norm}
+the square root initially has the additional $X_0$ inside the
+factor multiplying $F$, but we also subtract $X_0$ outside.
+The resulting expression decreases in $X_0$, since
+$F\le276+32560/22<1800$ by \eqref{budget} and \eqref{energy}.
+
+\subsection{An orthogonal representation}
+On the even subspace of $\F_2^{23}$ with two further binary entries
+use the quadratic function to $\mathbb Z/4\mathbb Z$
+\[
+ Q(v,a',b')=\wt(v)+a'+2a'b' .
+\]
+Its polar difference divided by two is the nonsingular bilinear form
+$v\cdot w+a'c'+a'd'+b'c'$ against $(w,c',d')$. Lift a word $v$
+to $(v,1,\wt(v)/2\bmod2)$. These vectors have $Q=1$ and their
+off-diagonal products are exactly the contact indicators, by the
+formula for the weight of a binary sum. Thus the lifts of $S$
+are orthonormal.
+
+In their orthogonal complement of dimension $k=24-t$, $Q$ is ordinary
+weight modulo four in a suitable basis. Here are details to fix the
+sign. The sum of $\mathrm i^Q$ on the whole space is
+$2\operatorname{Re}(1+\mathrm i)^{23}=2^{12}$. Removing $t$ orthogonal
+unit vectors divides this by $(1+\mathrm i)^t$, leaving
+$(1+\mathrm i)^k$. The complement cannot be alternating since the sum
+would be real. Split off vectors of norm one. In dimension three a
+remaining alternating plane with symplectic basis $u,v$ and orthogonal
+unit $z$ gives the orthonormal basis $z+u,z+v,z+u+v$.
+In an orthonormal basis a value three in place of one multiplies
+the sum by $-\mathrm i$. As $k\le3$, none occurs.
+
+A word outside $S$ is therefore specified uniquely by $T_x$ and a
+label in $\F_2^k$ of weight $1-|T_x|$ modulo four. A singleton
+support would duplicate a word of $S$. For $t=22$ there are at most
+two empty supports and no supports of size two. Every triple has
+label $11$. Delete at most $e$ words outside $S$ to remove all
+distance-12 and distance-20 edges, always keeping $S$.
+Two remaining triples cannot meet in one point. Their lifts would
+have product one and form a triangle with that point. Hence their
+binary supports are orthonormal and number at most 22. We conclude
+\begin{equation}\label{large}
+ D(S)\ge4\cdot127-8-22-e=478-e\qquad(t=22).
+\end{equation}
+
+\subsection{The case of 21 words}
+Whenever \eqref{large} and \eqref{upper} exclude $t=22$, take
+$S$ of size 21 in the graph remaining after the $r$ deletions.
+An outside word with empty support would extend $S$ to an independent
+set of size 22, even if the word had been deleted. Pairs
+have label $111$ and triples have one of the three weight-two labels.
+Write $M$ for the number of pair supports after the $r$ deletions.
+Delete at most $H_0$ more words outside $S$ to remove the matching.
+Write $M'$ and $P'$ for the remaining numbers of pairs and triples.
+
+\begin{lemma}\label{support}
+With this notation, $M\le20$ and $M'+P'\le54$. Consequently
+$D(S)\ge438-e$.
+\end{lemma}
+\begin{proof}
+Regard the $M$ pairs as edges of a simple graph on $S$.
+Two pair words are contacts precisely when their supports are
+disjoint. If the graph is a star, $M\le20$. Otherwise its maximum
+degree is at most ten. Indeed for any point $i$ there is an edge
+not using $i$. Its word and $i$ have all but at most two of the
+edges through $i$ as common contact neighbours. At most two of
+these neighbours use a matching contact, and there are at most
+six common distance-16 neighbours.
+
+If no three edges are disjoint, a maximum matching covers all edges
+by at most four endpoints. This suffices at maximum degree at most
+four. At a vertex of degree at least five the graph off that vertex
+cannot contain two disjoint edges, since some incident edge avoids
+both. It is a star or triangle with possible isolates, giving
+$M\le10+10$. If instead there are three disjoint edges $a_1,a_2,a_3$,
+their words form a triangle. Say the first two are matched. At most
+four edges avoid both $a_1,a_2$, including $a_3$. Besides the three
+chosen edges at most twelve join different chosen edges. Of those
+meeting only $a_1$ or only $a_2$, apart from the chosen edges,
+at most one occurs in total. Indeed its word must be matched to
+the third word by the triangle with that word and the other of
+the first two. Thus $M\le3+12+3+1$.
+
+After the matching is removed the pair graph has no three disjoint
+edges. A triple support is constant on every component of this graph.
+Otherwise it would meet a pair once and form a contact triangle,
+since $111$ is orthogonal to its label. It therefore avoids every
+component of size at least four. Let $s$ count all vertices of
+such components and put $k=21-s$.
+
+Within each triple label the supports are orthonormal, as before.
+Group them into components under intersection. Intersecting distinct
+triples share two points, and this relation is transitive on distinct
+triples, since two two-subsets of a triple meet. A component of at
+least two triples either shares a fixed pair or is contained in four
+points. Indeed from $abc,abd$ any triple missing the common pair
+must be $acd$ or $bcd$, precluding a fifth point. A fixed pair
+has at most six common distance-16 neighbours. Thus a component of
+size $u\ge2$ uses at least $4+2[u-4]_+$ points, where
+$[z]_+=\max(0,z)$, and $u\le6$. In particular five triples
+need seven points and six need eight, since each case requires
+a fixed pair.
+
+If the other two labels have in total $n>16$ triples, at most
+three components in the chosen label have size at least two.
+Choose two triples in each such component. They already have two
+common neighbours in $S$. Any triple of another label avoiding the
+whole component is a further common neighbour because the labels
+have product one. Thus at least $n-4$ triples meet each component,
+whereas each triple meets at most three components. Four would
+require $4(n-4)\le3n$.
+
+If the other two labels together have at most 16 triples, then
+$P'\le k+16$ by orthonormality in the chosen label. Otherwise, for each
+label with $l\le3$ nonsingleton components and $j$ singletons,
+put $a=k-4l-3j\ge0$. The number in that label is at most
+\[
+ 4l+j+\min\{2l,2\lfloor a/4\rfloor+\one_{a\equiv3\bmod4}\}.
+\]
+Indeed a component with five triples uses three points beyond
+the first four, and one with six uses four. Thus every two extra
+triples cost at least four points and an unpaired extra costs three.
+This gives the following bounds, also allowing $P'\le k+16$.
+\[
+\begin{array}{c|rrrrr}
+ k\text{ at most}&21&17&15&14&11\\ \hline
+ P'\text{ at most}&48&42&39&36&33
+\end{array}
+\]
+For $s=0$, at most two nontrivial components give $M'\le6$.
+For $s=4,5$, the large component has at most ten edges if alone,
+and if there is another nontrivial component both have matching
+number one, giving at most $s-1+3$ edges. For $6\le s\le9$ we have
+$M'\le2s$. With two components use the same star argument.
+With one, use the degree sum if the maximum degree is at most four,
+and otherwise delete a maximum-degree vertex to leave a star or
+triangle. Finally $M'\le20$ when $s\ge10$. The table now gives
+$M'+P'\le54$ throughout.
+
+Relative to four contacts per outside word, the first $r$ deletions
+cost at most $2r$. The surviving pair and triple words cost
+$2M'+P'$, and the matching deletions cost at most $H_0+M-M'$.
+Thus $D(S)\ge4\cdot128-e-M-M'-P'\ge438-e$.
+\end{proof}
+
+\subsection{The integer test}
+Given upper bounds for $F$ and $e$ we try each exact $e$ and every
+$r=0,\ldots,\lfloor e/2\rfloor$. Use \eqref{edge2} with the aggregate
+estimate, and either \eqref{edge1} or \eqref{edge2} with the pointwise
+estimate. Round the lesser edge bound down. Round the lower bound of
+Lemma~\ref{ind} up with $H=H_0$ and this edge bound. Require a result
+at least 21, and always require \eqref{upper} to contradict
+\eqref{large}. If only 21 is guaranteed, require \eqref{upper} also
+to contradict Lemma~\ref{support}. Passing all these checks excludes
+the budget. The maximum-degree exception already gives 22 words.
+For example, take $e=30$, $F\le600$, $L=270$ and $r=10$.
+Then \eqref{edge2} gives $E\le914$, so the lemma guarantees 21
+words. The contact upper bounds for 21 and 22 words are 381 and
+395, below the required 408 and 448. For $0\le e\le20$ the test
+succeeds with
+$F\le276+(32560-256e)/22$ and no pointwise estimate.
+We henceforth take $e\ge21$.
+
+\section{Counting marked triples}\label{profiles}
+For a lower bound on $h$ let $R_0$ denote the resulting upper bound
+on the right of \eqref{budget}. Discard $R_0<21\cdot256$.
+We first treat $m>0$. Enumerate $a,b,c$ in their full ranges subject
+to the parities of Section~\ref{costs}. Require $2b+c\ge w$ when
+$w$ is even and $2a+c\ge m$ when $m$ is even, by the odd degrees.
+
+Use each class in turn as a set of $n$ vertices with $s=23-n$
+outside positions. On $A$ take the complement of the induced graph
+of $q$, on $B$ the induced graph itself. Write $l$ for its size.
+By \eqref{marks} internal marks count triples with an odd number of
+edges. Marks with two vertices inside and one anchor outside count
+nonedges after switching across the anchor's neighbourhood.
+
+For $n\ge3$ switch across the neighbourhood of a vertex in the
+fewest odd triples. This isolates it, preserves triangle parities
+and leaves $i$ edges, one per odd triple through that vertex.
+Thus the internal count is at least
+\[
+ g=\min_i\max\{\lceil ni/3\rceil,i(n-1-i)\},\qquad
+ \min_{0\le j<n}|l-j(n-j)|\le i\le\binom{n-1}2 .
+\]
+The second term counts $i(n-2)$ edge incidences less at most
+$2\binom i2$ for adjacent pairs. Set $g=0$ for smaller $n$.
+For $s>0$ the anchor count is at least
+\[
+ f=\max\{0,s(\tbinom n2-l)-nc+\lceil c^2/s\rceil\}
+\]
+by summing cut sizes at cross degrees of sum $c$. Moreover an
+internal triple and an anchor give either an odd triple or at least
+one switched nonedge. Hence for $n\ge2$ add to $g+f$ the ceiling of
+\[
+ [s\tbinom n3-sg-(n-2)f]_+/\max(s,n-2).
+\]
+For $s=0$ use just $g$, and for $n<2$ use zero. Sum the two class
+bounds.
+
+For $m=1,22,23$ strengthen this sum by taking its maximum with
+the following bound. On the larger class choose a switch leaving
+the fewest edges $z$. Its parts have sizes $j,k=n-j$, with
+$j\le k$ at even $n$ and $j$ even otherwise. Try all such $j$ and
+$z=|l-jk|,|l-jk|+2,\ldots,l$. There are $t=(z+jk-l)/2$ switched
+edges across the parts. The number $o$ of switched odd degrees is
+\[
+\begin{array}{c|cc}
+ m& j\text{ even}&j\text{ odd}\\ \hline
+ 1&n-c&c\\
+ 22&c&n-c\\
+ 23&j&\text{--}
+\end{array}
+\]
+by the degree rule and the possible single anchor. Require $2z\ge o$.
+Use the internal lower bound
+\[
+ \max\left\{\lceil nz/3\rceil,z(n-1-z),
+ z(n-2)-2\binom{2z-o+1}2,(z-t)\min(j,k)-(n-2)t\right\}.
+\]
+Indeed every vertex lies in at least $z$ odd triples by minimality.
+For the third term concentrate excess degrees beyond the first on
+one vertex, since at least $o$ degrees are positive. For the last,
+omit the crossing edges, count triples with one internal edge and
+a vertex opposite, then restore the omitted edges. Add the anchor
+bound $\max(f,s(\binom n2-\lfloor n^2/4\rfloor-z))$ with zero if
+$s=0$, since any two switches differ by a cut.
+
+For each resulting profile try $21\le e\le(R_0-544)/256$, using
+\[
+ F\le276+8(w+a+b+c)+(R_0-256e)/22 .
+\]
+For $m\le2$ use the pointwise estimate with
+$U+V\le\lfloor(R_0-256e)/352\rfloor$. The complete counts before
+and after including the range of $e$ are
+\[
+\begin{array}{c|rrrrr}
+m&1&2&21&22&23\\ \hline
+\text{profiles}&100&28&4&3&127\\
+\text{budgets}&133&61&0&5&233
+\end{array}
+\]
+All other positive classes have zero profiles. The integer test
+excludes every one of these budgets.
+
+\section{The all-marked singleton class}\label{zero}
+
+Here $m=0$, so $q$ has even degrees and an odd number $b$ of edges.
+The remaining cost before pair and triple marks is 19680.
+We describe the entire enumeration to specify the domain of the
+last checks.
+
+\subsection{Degree lists and budgets}
+Generate descending lists of 23 even degrees with sum $2b$,
+for odd $b$ with $176b+21\cdot256\le19680$. For a prefix of length
+$j$ require its sum at most
+$j(j-1)+\sum_{i>j}\min(j,d_i)$ by counting edges. While the tail
+is unspecified, replace its contribution by the lesser of its
+degree sum and $j(23-j)$. At each step try every even next degree
+up to the preceding one for which the rest can fit.
+Use the bounds
+\[
+ 3h\ge\sum_i|b-d_i(23-d_i)|,\qquad
+ h=23b-\sum_i d_i^2+4T ,
+\]
+where $T$ counts graph triangles. The first switches the neighbourhood
+of each vertex to isolate it. The second counts edge incidences in
+triples, subtracts twice the adjacent edge pairs, and corrects for
+triangles. For each vertex $i$ sum $[d_i+d_j-23]_+$ over the $d_i$
+smallest other degrees. The total is at most $6T$ by counting common
+neighbours on oriented edges. For $b=3$ the graph is a triangle and
+$h=61$. Use these lower bounds for $h$ in $R_0=19680-176b-48h$.
+
+In this class the pair parity is
+\begin{equation}\label{link}
+ \sum_{k\ne i,j}g_{ijk}\equiv U+v_{ij}+V_i+V_j+(q^2)_{ij}\pmod2 .
+\end{equation}
+For fixed $i,j$ sum the all-minus triple cell over $k$. The sum
+is even by row parity. At the representatives the cell is
+$20-(l-(l\bmod2))/2$ where $l$ counts edges on the triple.
+Its parity is the sum of the three pairwise products of these edge
+indicators. The terms with $q_{ij}$ cancel by even degrees.
+All seven displacements contribute to the cell modulo two,
+giving \eqref{link}.
+
+Write $r_0$ for the number of isolates and $r_2$ for the number of
+degree-two vertices after the first two positions. A set of
+\[
+ P_0=\max(r_0,d_1+d_2-44+r_2)
+\]
+vertices can be taken to be either isolates or vertices adjacent
+exactly to the first two. Indeed the latter two have at least
+$d_1+d_2-2-21$ common neighbours in the tail before excluding
+$21-r_2$ vertices. Call the selected vertices twins. A triple
+containing two twins is unmarked, so its cost pays at least 96 per
+unit for \emph{each} incident twin. For odd $U$ at least
+$\binom{P_0}2-\lfloor P_0^2/4\rfloor-V$ twin pairs require odd
+incidence in \eqref{link}, after allowing a cut and the displaced
+pairs. A triple meeting three twins pays for all three pairs.
+
+Try all nonnegative $U,V$ with $1120U+352V+21\cdot256\le R_0$.
+Let $v_0$ be the number of distinct marked pairs with nonzero
+displacement, from zero to $\min(b,V)$. Use
+\[
+ A_0=352v_0+1056(V-v_0)\le D_2 .
+\]
+This holds also for repeated units by the cost formula. For a lower
+bound $B_0$ on $D_3$ take the maximum of zero, the twin-pair bound
+above times 96 when applicable, and $96\lceil f/3\rceil$ where
+$f=23-U-2V$ for even $V$, $2-U$ for $V=1$, and zero otherwise,
+by \eqref{incidence-parity}. Try each $e\ge21$ with
+\[
+ J_0=R_0-1120U-A_0-256e\ge B_0,\qquad
+ D_3+D_2-A_0\le J_0 .
+\]
+Use the graph test with
+$F\le276+8(23+b)+(R_0-256e-B_0)/22$ and the pointwise estimate.
+For $b>20$ allow the additional lower bound
+\[
+ L=256-4(44-d_1-d_2+b-d_1-d_2+1)-8(U+V).
+\]
+Indeed the graph of all pairs meeting either of the first two
+positions differs from $q$ in at most $44-d_1-d_2+b-d_1-d_2+1$
+edges, by counting omissions and additions. For that graph put
+$y=x_1+x_2$. Before displacements the expression in \eqref{row}
+is $300+(s-3)^2/2-4y(s-y)-4x_1x_2$, at least 256 by completing
+the square for $y=0,\pm2$.
+
+\subsection{Opposite slices}
+Choose $n=[r_0-U]_+$ isolates with $u_i=0$. At each such $i$
+and each word with $x_i=1$ sum only over the opposite slice.
+Since $h_{ijk}=q_{jk}$, expansion of $W$ gives
+\begin{align}
+ 2\sum_{y_i=-1} W(x\cdot y)&=57-L_i(x),&
+ L_i(x)&=\sum_{j<k,\ j,k\ne i}(g_{ijk}-v_{jk})x_jx_k .\label{opposite}
+\end{align}
+Indeed $x_i y_i=-1$ cancels the linear terms on the other positions,
+and there are 76 opposite words. On the 73 plus words
+\begin{equation}\label{mean}
+ \sum L_i=D_{3,i}/96-D_{2,\bar i}/352
+\end{equation}
+where the subscripts select triples through $i$ and pairs avoiding
+$i$. Multiply each coefficient by
+$(S_{jk}+S_{ijk})/2=1-4q_{jk}+4(v_{jk}+g_{ijk})$ to see this.
+
+The coefficient graph of $L_i$, with multiplicity given by absolute
+value, has constant degree parity $U+V_i$ by \eqref{link}.
+Hence $L_i$ is constant modulo four on the plus slice, since changing
+an even number of signs cuts an even number of edges. Its length
+(the sum of absolute coefficients) is odd by \eqref{incidence-parity}.
+For length below nine, let the baseline be the unique one of $3,-3$
+in this residue class modulo four. If the sum of $W$ in \eqref{opposite}
+is divisible by three, $L_i$ is odd and divisible by three, so equals
+the baseline. Otherwise at least one exceptional pair crosses the slice
+at this row. The deviation is at most eight, or four at length below five.
+
+Try all counts $l,j,s$ of lengths at least nine, five through eight,
+and below five, with sum $n$. As length is at most $G_i+V-V_i$,
+require
+\[
+ H=96(l[9-V]_++j[5-V]_+)\le J_0 .
+\]
+The cost can be summed because a marked triple meets at most one
+isolate. For $s>0$ require
+$219\le4e+A_0/352+J_0/96$ by \eqref{mean}. Also require
+\[
+ (s+j/2)\left(219-\frac{A_0+J_0-H}{352}\right)
+ \le48e+3J_0/96 .
+\]
+Indeed weight the middle group by one half. Each distance-12 pair
+crosses twelve columns and affects at most one plus row per column.
+A heavier pair crosses at most 22 columns, at most twelve times
+its weight. Sum the deviations and use $\sum_i D_{3,i}=3D_3$.
+
+\subsection{Five terms}
+Suppose $U$ is even, $V\le5$ and $n>0$. Divide the cost of each
+triple equally among its incident selected isolates if any. Choose
+a vertex with least assigned cost and let $i_0$ be the floor of
+this cost in units of 96. Try $0\le i_0\le J_0/(96n)$.
+At this vertex $i$ we have
+\[
+ G_i\le i_0,\quad D_{3,i}/96\le3i_0+2,\quad
+ D_2\le A_0+J_0-96ni_0 .
+\]
+If $i_0>2$ or $V+i_0>6$, retain the budget for the subsequent
+tests. Otherwise the length is
+at most five. With baseline $3$, the other values are $-1,-5$.
+The latter needs at least two units of crossing weight on that
+row, since the opposite sum is one modulo three whereas one
+distance-12 edge contributes minus one. Thus require
+$219-3i_0-2\le4e$ for this baseline.
+
+With baseline $-3$, the value $1$ needs at least two units and
+$5$ needs at least one. We claim the latter occurs at most
+$B=\lfloor(70+6i_0)/4\rfloor$ times. At length five the coefficient
+multigraph has even degrees, since 22 odd degrees would need
+eleven edges. It contains a triangle or a five-cycle by decomposition
+into cycles, allowing doubled edges. A value five aligns every term.
+On a cycle edge the sum of $x_jx_k$ on the slice, taken with the
+required sign, is at most $-1+6|g_{ijk}|$. Indeed there is no
+cancellation of opposite units in a length-five sum with at most
+six units available. For a pair correction alone the signed sum
+is at most $-1$. A nonzero triple correction has magnitude one
+and cannot be negative at a mark, since larger magnitudes or that
+sign cost at least three assigned units by the cost formula.
+Its signed sum is at most five, with a pair correction of opposite
+sign only decreasing it.
+
+On a triangle the indicator of alignment is one fourth of one
+plus the three signed products when consistent, giving $B$. On
+a five-cycle fix compatible signs on the five vertices. The square
+of their signed sum is 25 at alignment. The five chords have
+absolute slice sums at most three, since all available noncancelling
+terms are on the cycle. Summing the square gives an upper bound
+$(385+12i_0)/25\le(70+6i_0)/4$. Thus for this baseline require
+\[
+ 219-(A_0+J_0-96ni_0)/352\le 2e+6B .
+\]
+The checker uses the weaker right side $\max(4e,2e+6B)$.
+
+\subsection{Coincident links}
+For a twin with $u_i=V_i=0$ call the array $(g_{ijk})_{j<k}$ its
+link, zero on pairs containing $i$. There are at least
+\[
+ R=P_0-U-2(V-v_0)-v_0\one_{P_0>r_0}
+\]
+such twins, choosing isolates in a tie. For even $V$ require
+$J_0\ge96R$ by \eqref{incidence-parity}. For odd $V$ the link masses are even.
+If $J_0<192R$ one link is zero. Then all links in this group have
+even degrees by \eqref{link}, since the common-neighbour counts
+agree and the twin pairs have even common-neighbour count.
+A nonzero link costs at least four assigned units. Indeed mass
+two with even degrees needs a doubled edge, costing at least 960
+if marked or 1344 before sharing if unmarked. There are therefore
+at least $R-\lfloor J_0/384\rfloor$ zero links.
+
+Suppose $U=0$ and at least 13 of these links vanish. For $i,j$
+in this group, subtract the two signed sums to obtain
+\begin{equation}\label{twin}
+ \sum_y W(x\cdot y)(y_i-y_j)=(37-s)(x_i-x_j)/2,\qquad s=\sum_k x_k .
+\end{equation}
+In $8W$ the linear term contributes $(149-1)(x_i-x_j)$.
+The quadratic contributes $-4s(x_i-x_j)$, using $S_k=-3$ and
+the common triple representatives. Corrections agree because
+neighbourhoods coincide and triples containing two twins are
+unmarked.
+
+When $s\not\equiv1\bmod3$ and $x$ is mixed on the group,
+\eqref{twin} needs at least two incident weight units. Otherwise,
+reducing modulo three, a single distance-12 neighbour must agree
+with $x$ on the group or be its opposite. Indeed its signs must
+be a nonconstant affine function of the two signs there. Neither
+possibility permits distance 12. At most four rows are constant
+on the group, since each fixed pattern leaves length at most ten.
+Now $s\equiv3\bmod4$, so $(s-7)(s+5)$ is nonnegative for
+$s\equiv1\bmod3$ and always at least $-32$. Summing gives
+\[
+ -32(e+4)\le\sum_x(s-7)(s+5)
+ =-1144-8b+16\sum_{j<k}v_{jk}\le-1144-8b+16V .
+\]
+
+For $V=7$, even $U$ and $n>0$ there is a further test. If
+$J_0<192(n-2(V-v_0))$, some selected isolate with $V_i=0$
+has zero link. Equation \eqref{link} forces every $V_j$ even.
+Thus at least $n-(V-v_0)-\lfloor J_0/384\rfloor$ selected isolates
+have $V_i=0$ and zero link. If this is at least 13 then
+$L=-\sum v_{jk}x_jx_k$ is common to all these columns. Its graph
+has even degrees, so its residue modulo four is fixed on all rows.
+It has length seven. Except on the at most four constant rows,
+a deviation from the fixed baseline $3$ or $-3$ requires a crossing
+exception at every plus position in the group. At most $e$ mixed
+rows deviate. Indeed a deviating row of incident weight one has
+a distance-12 neighbour constant on the group by \eqref{twin}
+with the coefficient modified by $\sum u_kx_k$ when $U\ne0$.
+The same expansion works since $u_i=u_j=0$. A mixed neighbour
+would again have to agree or be opposite. Charge this whole edge
+to the mixed row. Every other deviating mixed row can charge half
+of its incident weight. No edge is overcharged. Consequently
+\[
+ 447-4V-(A_0+3J_0)/352\le8(e+4).
+\]
+Here $-\sum_x L=D_2/352+4\sum v_{jk}^2$ and
+$704\sum(v_{jk}^2-|v_{jk}|)\le D_2-A_0$ by the displacement
+formula, allowing just one cheap unit per displaced marked pair.
+
+\subsection{The final cancellations}
+For $V=6$ and even $U$ require $J_0\ge96n$. At a selected isolate
+with even $V_i$ the link mass is odd. For odd $V_i$ the coefficient
+degrees are all odd, requiring $G_i+6-V_i\ge11$, hence $G_i\ge6$.
+The enumeration gives 134 degree lists and 12,834 budgets. Of these
+880 remain after the contact test, and 244 after the three length
+ranges. After the further tests the only triples $(b,e,J_0)$ are
+\[
+ (3,39,2016),\qquad (3,38,2272),\qquad (5,37,1952).
+\]
+In each case $U=0,V=6,v_0=b$ and
+$96n\le J_0<96(n+5)$ with $J_0-96n<704$. Hence all isolates
+have even $V_i$. All marked pairs have displacement $+1$ and all
+other displaced pairs have displacement $-1$, with no repetitions,
+since a departure costs at least 704 extra.
+
+There is an isolate with a single positive link edge on a marked
+pair. Indeed every isolate costs at least one assigned unit. A
+mass-one link has endpoints of odd $V_j$ by \eqref{link}, so neither
+is an isolate. It cannot share its cost. Unless it is positive on
+a mark it costs at least three units, as does a link of larger odd
+mass. There are at least 18 isolates in these lists, so the extra
+budget cannot pay for this at every isolate. At the chosen isolate
+the link edge cancels the pair displacement. The remaining length
+is at most five. In the alignment argument every surviving term
+is now a pair correction alone, giving $B=17$ (the cancelled edge
+has slice sum five and could be a chord of a five-cycle, adding
+at most four to the numerator 385, still sufficient).
+But $218>4e$ and
+\[
+ 219-(A_0+J_0-96n)/352>\max(4e,2e+102)
+\]
+in all three cases. This excludes both baselines and proves
+Theorem~\ref{main}. \qed
+
+\appendix
+\section{A direct exclusion of 150 words}\label{hand}
+
+The gain from the graph and slice calculations can be seen by
+changing the parity of the proposed size. With one more word,
+\eqref{cubic} leaves so few exceptional pairs that we can argue
+on the rows incident to none of them.
+
+\begin{proposition}\label{direct}
+There is no binary code of length 23, minimum distance at least
+ten and size 150. Thus $A(22,9)=A(23,10)\le149$.
+\end{proposition}
+
+Again puncture and extend, now with $|C|=150$. We retain $S_I$,
+$P$, $W$ and the cell counts of Section~\ref{costs}. The other
+notation in this appendix is local. Call a column even or odd
+according to the number of minus signs. Negating a column preserves
+this parity and all distances. The rows retain a common binary
+weight parity, which may change. The all-plus cell in \eqref{cells}
+gives
 \begin{equation}\label{cell}
  S_{ijk}\equiv-150-S_i-S_j-S_k-S_{ij}-S_{ik}-S_{jk}\pmod8 .
 \end{equation}
 
 \subsection{The cost of exceptional pairs}
-For sign vectors $x,v$ set $X=x\cdot v=23-2d(x,v)$ and let
-$K_j$ be the elementary symmetric polynomial of degree $j$ in
-the 23 products $x_i v_i$. Thus $K_1=X$, $2K_2=X^2-23$ and
-$6K_3=X^3-67X$. The polynomial
-\[
- P(X)=(X-3)(X+5)(X+9)=118+70K_1+22K_2+6K_3
-\]
-takes values $17920,0,-128,0,0,-512,-1920,-4608$ at distances
-$0,10,12,14,16,18,20,22$, respectively. Call an unordered pair of
-different rows \emph{exceptional} if its distance lies outside
-$\{10,14,16\}$, and write $e$ for the number of such pairs.
-A row is \emph{regular} if it belongs to none. At most $2e$ rows
-are irregular. Summing over ordered pairs gives
-\begin{equation}\label{budget}
+Call an unordered pair of different rows \emph{exceptional} if
+its distance lies outside $\{10,14,16\}$. In this appendix let
+$e$ count these pairs, each once. A row is \emph{regular} if it
+belongs to none. At most $2e$ rows are irregular. Each exceptional
+pair has weight $-P/128\ge1$, so \eqref{cubic} implies
+\begin{equation}\label{budget150}
  70\sum_i S_i^2+22\sum_{i<j} S_{ij}^2+6\sum_{i<j<k} S_{ijk}^2
        +256e\le150(17920-118\cdot150)=33000 .
 \end{equation}
@@ -499,7 +1293,7 @@ as necessary so that $S_a\equiv2\bmod8$ on each.
 At a regular row $x$ let $f,c$ count the neighbours at 14 and 16.
 Put $L=\sum_i S_i x_i$ and $z_k=\sum_{v:d(x,v)=16}x_kv_k$.
 The sum of $X$ over $v$ gives the first identity below. For the
-second, sum $(X-3)(X+5)/2=4+K_1+K_2$, which takes the values
+second, sum $8W(X)=(X-3)(X+5)/2=4+K_1+K_2$, which takes the values
 $280,0,0,24$ at distances $0,10,14,16$.
 \begin{equation}\label{localc}
  L=470-8f-12c,\qquad
@@ -517,7 +1311,7 @@ The decisive extra constraint is $z_k\equiv c\bmod2$ for every $k$.
 We first use \eqref{localz} to force identical signs and then,
 in the last case, to force a rank bound.
 
-\section{Three even columns}
+\subsection{Three even columns}
 
 Here $R=1472$. All single sums $S_i$ on odd columns vanish and those on even columns
 equal 2, since the least deviations cost 4480 and 2240. Write
@@ -526,6 +1320,7 @@ signs and $S_{ai}=4q_{ai}$ for mixed pairs with $a$ even. Among
 odd columns $S_{ij}=-2+8B_{ij}$ and $S_{ijk}\equiv0\bmod8$.
 By \eqref{cell}, $S_{aij}\equiv2(-1)^{q_{ai}+q_{aj}}\bmod8$.
 
+\begin{samepage}
 Discard all odd indices touched by the deviations in this table.
 \begin{center}
 \begin{tabular}{lrr}
@@ -540,6 +1335,7 @@ $S_{aij}\ne2(-1)^{q_{ai}+q_{aj}}$ &192&2\\
 \bottomrule
 \end{tabular}
 \end{center}
+\end{samepage}
 Each discarded index costs at least 96 on average. At least
 $20-\lfloor1472/96\rfloor=5$ remain. For any remaining $k$ and
 regular row with $A=1$, equation \eqref{localz} becomes
@@ -555,7 +1351,7 @@ every such row.
 
 For each of the three even-column patterns with $A=1$ there are
 at least 14 rows. Indeed $|S_{ab}|\le6$ and $|S_{abc}|\le15$
-for the even columns by the costs in \eqref{budget}, and the cell
+for the even columns by the costs in \eqref{budget150}, and the cell
 formula gives at least $(150-6-3\cdot6-15)/8>13$.
 At least $42-10=32$ such rows are regular. Yet fixing five agreeing
 columns gives only two cells. In a cell of size $N>0$, deleting
@@ -563,7 +1359,7 @@ the five fixed positions gives $10\binom N2\le18N^2/4$, since
 each position separates at most $N^2/4$ pairs. Thus $N\le10$,
 a contradiction.
 
-\section{One even column}\label{one}
+\subsection{One even column}\label{one}
 
 Index the even column by 0. Denote its sign by $a$, the 22 others
 by $y_i$, and set $t=\sum_i y_i$. Indices $i,j,k$ now range over
@@ -581,7 +1377,7 @@ The mixed pairs cost $352\sum q_i^2$. By \eqref{cell},
 All arrays are symmetric in their odd indices. Their $\ell^1$
 norms count each unordered index set once.
 
-\subsection{Determining row parity}
+\subsubsection{Determining row parity}
 Let $\rho$ denote the common binary row parity after switching.
 Take the binary inner product of odd column $i$ with the sum of
 all columns, obtaining $\rho$ modulo two. The diagonal contributes
@@ -619,10 +1415,10 @@ Reduction modulo 16 gives divisibility by four. If $H=0$, then
 $t^2\equiv32\bmod48$, whereas a multiple of four has square
 0 or 16 modulo 48.
 
-\subsection{No edges}
+\subsubsection{No edges}
 Here $q_i=2Q_i$ and $S_{ijk}=8U_{ijk}$.
-Write $C_p=70((2+8p)^2-4)$. From \eqref{budget} we obtain
-\begin{equation}\label{zero}
+Write $C_p=70((2+8p)^2-4)$. From \eqref{budget150} we obtain
+\begin{equation}\label{zero150}
 \begin{split}
  C_p+4480\sum l_i^2+1408\norm Q_1+704\norm B_1
              +192\norm G_1+384\norm U_1+256e\le6848 .
@@ -653,7 +1449,7 @@ For regular plus rows $z_k$ is odd, so
 \begin{equation}\label{Tplus}
                 T_k\equiv1-D-3l_k y_k\pmod6 .
 \end{equation}
-The four array terms in \eqref{zero} can be regrouped as
+The four array terms in \eqref{zero150} can be regrouped as
 \begin{equation}\label{mass}
          96\sum_k m_k+1312\norm Q_1+512\norm B_1+96\norm U_1
 \end{equation}
@@ -702,7 +1498,7 @@ $T$ values therefore sum to $2\bmod6$, forcing both to be one.
 The plus rows and minus disagreements together give at least
 $76+38-2e\ge86$ positive values, contradicting 79.
 
-\subsection{Two edges}
+\subsubsection{Two edges}
 Let $J$ be the set of endpoints and $O$ the odd-degree vertices.
 Each edge belongs to 20 triples. A triple containing both edges
 is unmarked, giving the following residual cost $R_*$ after
@@ -798,14 +1594,19 @@ corresponding to the edges. But the coefficient matrix on $K$ is
 $(2-2p)I$. By independence on the full plus slice these forms have
 rank $|K|$ there. Removing at most $2e$ irregular rows leaves rank
 greater than two by \eqref{rank}. This contradiction completes the
-proof of Theorem~\ref{main}. \qed
+proof of Proposition~\ref{direct}. \qed
 
-\subsection*{Computational material}
-The programs check the fifteen graphs of
-Lemma~\ref{local}, test \eqref{finaltest} over the stated
-row domain and check arithmetic in the length-23 proof. They
-generate all inputs from the displayed parameters. The bounds
-concern unrestricted codes and do not determine either maximum.
+\section*{Computational material}
+The incidence search checks the fifteen graphs in Lemma~\ref{local}.
+A rational calculation tests the triangle allocations and
+\eqref{finaltest} over the full row and energy ranges. For length 23
+the accompanying integer program supplies the table for
+Lemma~\ref{ind}, verifies its inequalities and generates the degree
+lists and budgets of Sections~\ref{profiles} and~\ref{zero}.
+It clears denominators and uses integer square roots. An optional
+linear program searches for potentials. Only the verified rational
+inequalities enter the proof. The supplement also checks the
+arithmetic of Appendix~\ref{hand}.
 
 \paragraph{AI assistance and review.}
 ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
@@ -838,6 +1639,9 @@ new upper bounds for binary codes}, \href{https://doi.org/10.5281/zenodo.2359964
 \href{https://shoal.club/news/binary-code-a22-10/}{\emph{$A(22,10)\le82$:
 a binary code of length 22 and distance 10 has at most 82 words}},
 v1, 17 November 2026.
+\bibitem{Shearer} J. B. Shearer,
+\href{https://research.ibm.com/publications/a-note-on-the-independence-number-of-triangle-free-graphs-ii}{\emph{A note on the independence number of triangle-free graphs, II}},
+J. Combin. Theory Ser. B \textbf{53} (1991).
 \bibitem{TY} P.-C. Tseng and W.-H. Yu,
 \emph{Integer projections and capacity: new upper bounds for binary codes},
 \href{https://arxiv.org/abs/2612.18146v2}{arXiv:2612.18146v2} (2026).

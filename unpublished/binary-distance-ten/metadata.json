@@ -4,29 +4,31 @@
     "name": "Roy van Rijn",
     "orcid": "0009-0000-2808-0645"
   },
-  "summary": "Arbitrary binary codes of minimum distance ten have at most 80 words at length 22 and 149 at length 23. The first exclusion uses a finite clique calculation. The second uses signed local equations.",
-  "status": "ready-for-review",
+  "summary": "For unrestricted binary codes of minimum distance at least ten, the upper bounds are 80 words at length 22 and 148 at length 23. An appendix gives a separate proof of the bound 149 at length 23 without the contact graph certificate.",
+  "status": "draft",
   "published": false,
   "catalogued_on": "2027-01-01",
   "source": "main.tex",
   "pdf": "binary-distance-ten.pdf",
   "build": "SOURCE_DATE_EPOCH=1798761600 FORCE_SOURCE_DATE=1 latexmk -pdf -jobname=binary-distance-ten -interaction=nonstopmode -halt-on-error main.tex",
-  "abstract": "We prove $A(22,10)\\le80$ and $A(23,10)\\le149$ for arbitrary binary\ncodes. At length 22 we give a lower bound for a third spectral moment\nby counting triangles of codewords. An exhaustive calculation with\nfifteen incidence patterns supplies the local inequalities. The\nodd size of the putative code forces an additional contribution from\nthe column sums. At length 23 a cubic polynomial and column parity\nforce all but at most 26 pairs to have distances in $\\{10,14,16\\}$.\nKeeping the signs of individual character sums then gives incompatible\ncongruences on the rows incident only to such pairs.",
+  "abstract": "We prove $A(22,10)\\le80$ and $A(23,10)\\le148$ for arbitrary binary\ncodes by excluding codes of sizes 81 and 149, respectively. At length 22\nwe count triangles of codewords and use the parity of column sums to\nobtain incompatible bounds on a third spectral moment. At length 23\nwe join words at distances divisible by four. A cubic moment limits the\nnumber of edges, forcing a large independent set in many cases. A binary\northogonal representation then forces more edges incident to this set\nthan the first two character moments allow. Signed sums on opposite\ncoordinate slices exclude the remaining cases. Both proofs use finite\ninteger checks.",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification": {
-    "scope": "Internal proof and reference audit. Two implementations for the fifteen incidence graphs and six rational comparisons over 41,006 profiles and 6,505 energies. Signed projection checks, cubic costs and 234 two-edge cases. Negative controls, clean reproducible build and inspection of eleven pages.",
+    "scope": "Internal replay of all 15 incidence graphs, six rational comparisons over 41,006 profiles and 6,505 energies, the 89-row potential, 432 positive-class budgets, 134 degree lists and 12,834 class-zero budgets. Direct checks on 5,273 small graphs with specified matchings. Appendix arithmetic includes 234 two-edge cases. Clean byte-identical build and visual inspection of all 21 pages.",
     "sha256": {
-      "main.tex": "9779120c2b28305807899a22a0596a0679cb27cd743ddf964b90a08c646f4e6f",
-      "binary-distance-ten.pdf": "c91d64b05979bf73e61d10db850ddde6bff09d000eaf332ff820df20f848b82e",
+      "main.tex": "b72b6d7f52d1f13a5271f9344a5ce6c855e21f8b7e23a5bff314ea26d32450ea",
+      "binary-distance-ten.pdf": "bdc47d4cf33dea75f290729a3b27a90b072a7d98e06d59645e10a767aaa51c6b",
       "incidence.cpp": "b994650d4468e2754f2aca57902c490984a571fe87426cf33d2ae2932db649fc",
-      "arithmetic.py": "4c194ea6207a062ab38e550ee638499879f4704fd187a11b6183faf6967d0dc2"
+      "arithmetic.py": "4c194ea6207a062ab38e550ee638499879f4704fd187a11b6183faf6967d0dc2",
+      "contacts.py": "605c1cd5548a807d0f7554356914ad76c0cc7c484557d3f411fa55fc410a9f69",
+      "generate.py": "69e7e16436626ace91dc3f14c09b5480310be4f985ff5b579f4bba8e67b21c02"
     },
-    "limits": "The two implementations share the mathematical reductions. No independent external replay, formal verification, external review, global priority claim, submission or deposit."
+    "limits": "The programs depend on the written reductions. No PDF-only blind reading, independent replay, formal verification, external review, global priority claim, submission or deposit."
   },
   "next_steps": [
-    "Have a second reader reconstruct the incidence lemma, triangular multiplicities and the six spectral comparisons.",
-    "Check the column switches, slice signs and rank loss at length 23, and replay the supplements independently.",
-    "Refresh the comparison against the distance-ten tables and any newer certificate before submission."
+    "Request a PDF-only reading of the incidence and support lemmas, the five-term slice estimate and the appendix rank argument.",
+    "Independently replay both exclusions, particularly the triangle allocations, degree lists and all-marked singleton budgets.",
+    "Refresh the comparison with the distance-ten tables and any newer certificates before submission."
   ]
 }
