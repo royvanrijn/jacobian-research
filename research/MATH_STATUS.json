@@ -174684,6 +174684,113 @@
           ]
         },
         {
+          "id": "ARITH-HECKE-431-OPPOSITE-ROWS",
+          "title": "Opposite pairing rows and zero offsets on one infinite list at 431",
+          "state": "proved",
+          "scope": "For any two distinct nonzero squarefree signed parameters d prime to 431 with Sel₂(E^(d)/ℚ)=0, E=[1,−1,1,−9,−8], and any nonsquare c mod 431, there are increasing primes ≡c mod 431 and ≡1 mod 840, both absolute parameters and every earlier prime. On every finite support the bases have a common marked two-Selmer basis, all pair entries are opposite and inserting any third vertex leaves each entry unchanged.",
+          "canonical_source": "arithmetic/HECKE_RANK_DICHOTOMY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The height arguments are adapted at 431. Separate ramification and the common localization tests allow different base conditions. Neither individual absolute row is prescribed.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_RANK_DICHOTOMY.md",
+              "sha256": "c1d04a656c7b0b1c66f69c8ecd6e51e3fb04e54153ce4409a9197086bba98f92",
+              "locator": "Lemma 3, (5)–(10), including the common vertices, induced lifts and the two commutator translations"
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_HEIGHT.md",
+              "sha256": "7202d77d234f2ab1f83c280c6d38377ad65e5b8a7364bc461ac66f7ca3c9c70c",
+              "locator": "Lemma 2, the induced lift and difference row, adapted in (7)–(10)"
+            },
+            {
+              "path": "arithmetic/HECKE_PFAFFIANS_HEIGHT.md",
+              "sha256": "488b7a369c4e169742a2626b68ecfc71cd0980fde979b43fd431b8de693935be",
+              "locator": "Theorem 1, Choosing the fixed primes, the three insertion orders"
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_FIXED.md",
+              "sha256": "42a8bb4c6acaaa9c6d09df5d3d49f13500e2510eb1b93f7005726530e3d1bfa3",
+              "locator": "Common vertices across different bases, (1), adapted here for signed parameters"
+            },
+            {
+              "path": "arithmetic/HECKE_SHA_PROGRAMMING.md",
+              "sha256": "845196116ed6ba17b8e7322ef4e35f54fb7743ae5cf14ffadf5e252720a05629",
+              "locator": "Local comparison (5)–(6), transposition formula and conjugation"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-431-TOWER-SELMER",
+          "title": "One infinite prime list with rank zero, exact primary order and complementary Selmer corank",
+          "state": "proved",
+          "scope": "For fixed nonsquare c mod 431, at most one nonzero squarefree signed d prime to 431 with Sel₂(A/ℚ)=0, A=E^(d), fails (1)–(4). Every finite support of size t has complete first matrix and full primary Selmer group (ℚ₂/ℤ₂)^ε ⊕ C₂^(t−ε), ε=t mod 2. Put B=A^(p₁), K_m=ℚ(√(p₁pᵢ) for 2≤i≤m). Every finite subfield L of their union, degree n with r ramified rational primes, gives rank A(L)=0, |Sha(A/L)[2^∞]|=2^(nr) and full 2-primary Selmer corank n for B. At K_m, n=2^(m−1) and r=m for m≥2, r=0 for m=1.",
+          "canonical_source": "arithmetic/HECKE_RANK_DICHOTOMY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "No rank converse or BSD input. Includes Z and all negative three-cycle parameters across both odd residues 3 and 7 mod 8. The list is existential. The finite-level order includes the extra local half.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_RANK_DICHOTOMY.md",
+              "sha256": "c1d04a656c7b0b1c66f69c8ecd6e51e3fb04e54153ce4409a9197086bba98f92",
+              "locator": "Theorem 1, (1)–(4), Ramsey selection, lifting on the odd line, signed traces and the order recursion (11)"
+            },
+            {
+              "path": "arithmetic/HECKE_SHA_PROGRAMMING.md",
+              "sha256": "845196116ed6ba17b8e7322ef4e35f54fb7743ae5cf14ffadf5e252720a05629",
+              "locator": "Section 1, all levels of the radical rule (2)"
+            },
+            {
+              "path": "combinatorics/ARITHMETIC_INTERLACE.md",
+              "sha256": "267399b89ea9d5e8bd00048f7faf9954d357f70bb08610cc4c2d5f47cf0745a0",
+              "locator": "Theorems 1 and 5, (1) and (14)–(15), field argument extended in (11)"
+            },
+            {
+              "path": "arithmetic/HECKE_SHA_EXPONENT.md",
+              "sha256": "abe40014e0b4fff333c1770e10d2af71717a37ddabcbf2b7979cc0ced72d2e98",
+              "locator": "Signed descent with transposition primes, proof of (8), both local actions"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-431-RANK-DICHOTOMY",
+          "title": "The infinite rank dichotomy at 431 via the low-corank converse",
+          "state": "proved",
+          "scope": "On the same tower for each successful base of Theorem 1, the external low-corank converse at two gives rational rank one and Sha[2^∞] ≅ C₂^(t−1) on every odd support of size t. For every finite L in the tower, B(L) ⊗ ℚ is the regular rational representation. In particular rank B(K_m)=2^(m−1) simultaneously with rank A(K_m)=0 and primary order 2^(m·2^(m−1)) for A at every m≥2.",
+          "canonical_source": "arithmetic/HECKE_RANK_DICHOTOMY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Uses the accepted external Theorem 1.1 at p=2 only for rational twists of full Selmer corank one. Its proof audit remains separate.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_RANK_DICHOTOMY.md",
+              "sha256": "c1d04a656c7b0b1c66f69c8ecd6e51e3fb04e54153ce4409a9197086bba98f92",
+              "locator": "Corollary 2, the odd character bijection and Where the rank converse enters"
+            }
+          ]
+        },
+        {
           "id": "ARITH-HECKE-TWO-POISSON",
           "title": "Poisson thresholds for ordered three-colour and rank-zero universality at 431",
           "state": "proved",
@@ -198644,6 +198751,12 @@
           "source": "arithmetic/HECKE_TWO_SHA_GRAPH.md"
         },
         {
+          "node": "VERIFY-ARITH-HECKE-431-RANK-DICHOTOMY",
+          "kind": "verification",
+          "question": "Independently audit the common classes for distinct signed bases at 431, the two types of induced lift in (8), independence in (10), thinning before fixing p₁, persistence of the odd line, and both local signs and the factor n/2 in (11). Check the separate converse application.",
+          "source": "arithmetic/HECKE_RANK_DICHOTOMY.md"
+        },
+        {
           "node": "GAP-ARITH-HECKE-EVEN-TOWERS",
           "kind": "mathematical",
           "question": "Determine the joint higher pairing and entire two-primary group law for arbitrary graphs and partial survival on all even subproducts. Height two on active graphs is settled. Does the conditional mixture agree at every remaining step?",
@@ -200414,6 +200527,7 @@
         "For the retained conductor blocks H of (C10) or (C13), lift with J=max(X/Q,T/H). At cost Oη(T^η√(TH)) remove (C37), including n≪c, and the smooth union minᵢ ℓuᵢ≤J√(H/T) in (C30). On (C10) this also removes f≥T^0.64. The signed remainder (C38), the pooled sign and the lower constant 42 remain open. Internal proof by a large sieve and double Poisson summation with the original even conductor projection. Python 3.12.3 integer checks cover finite instances of (C28), (C30), (C31) and (C35) only. No independent review or formal verification.",
         "For the pooled (C13) weights, (C39) removes the lift for every J≥1 with the exact conductor projection. After pooling nonprincipal conductors, (C44) and (C46) reduce (C14) to the signed cosine sum (C48) with a power-saving error. The balanced range, the sign and the lower constant 42 remain open. Internal proof using Poisson summation, character fourth moments and Pascadi v1 (4.11). Python 3.12.3 integer checks cover 10,120 shift fibres and 6,898 centered Fourier transforms only. No independent review or formal verification.",
         "The 431 random graph law gives relative product frequencies for all patterns of any prescribed size o(log X) at prime scale X for almost all zero two-Selmer bases up to X. The ordered universality thresholds have distinct Poisson laws for three colours and rank-zero copies. For each fixed nonsquare residue and deterministic schedule, one random prime per interval almost surely gives ordered countable universality on subsequences outside at most two bases in Z. Exact fixed-base frequencies remain open. The absolute sign reduces to a scalar Rédei symbol over the fixed cubic, a fixed-module evaluation and separate vertex factors.",
+        "For each nonsquare residue at 431, at most one squarefree signed twist prime to 431 with vanishing two-Selmer misses the tower construction. One prime per label gives K_m=ℚ(√(p₁pᵢ) for 2≤i≤m). For m≥2 the rank of A is zero and its two-primary Sha has order 2^(m·2^(m−1)). The twist by p₁ has full Selmer corank 2^(m−1). Its matching rank uses the external low-corank converse on the odd supports.",
         "For a relative density-one set of zero two-Selmer bases at 431, the pairs of a fixed sample in one cell at Y=d have independent limiting two-primary groups (ℤ/2^j)² with probabilities 2^(−j−1) for j≥0. All sampled ranks are zero with probability tending to one. The explicit growing sample range applies to fixed depth. The individual fixed-base limit remains open.",
         "For 431 twisted by k→∞ interval primes with k=X^{o(1)}, the normalized prime sum is Gaussian independently of the full marked two-power Selmer tower. Under elliptic RH the shifted laws, central upper tails and a quarter-Gaussian lower bound for odd derivative intervals follow. The central joint laws are equivalent to one sign-averaged upper estimate on O(log L) translated prime bands. This estimate and the shrinking ratio limit remain open. The half-support laws alone permit sharp nonzero ratio losses. At even sign the three-quarter test reduces to two and three factors under elliptic RH. The upper bound 11/6 needed for a factor 1/12 remains open. Reflection models have an excess even strictly inside the band.",
         "At 431 the first pairings on all even subproducts have the affine law (1) on the induced kernels, including an odd sum on the Petersen graph. Given six active pair groups in the growing-base limit, the four-prime twist has independent uniform forms on successive radicals. With all pairs active and every earlier form zero, the level h entries are independent uniform degree-at-most-h functions across pairs on the even extra subsets. The five-vertex four-term sum becomes fair at the second pairing. The integral law for general histories is conjectural.",
@@ -200769,6 +200883,7 @@
         "GAP-ARITH-HECKE-RADO-TWO-NONEDGES",
         "GAP-ARITH-HECKE-RADO-PRIME-ROWS",
         "VERIFY-ARITH-HECKE-TWO-SHA-GRAPH",
+        "VERIFY-ARITH-HECKE-431-RANK-DICHOTOMY",
         "GAP-ARITH-HECKE-EVEN-TOWERS",
         "VERIFY-ARITH-HECKE-EVEN-SUBPRODUCTS",
         "GAP-ARITH-HECKE-TWO-FIXED-BASE",
@@ -564863,6 +564978,26 @@
         "next_action": "Check (9)–(12) on all four twists with common labels, then the order of summation in (13) and the exceptional-set quantifiers after (14)."
       },
       {
+        "id": "VERIFY-ARITH-HECKE-431-RANK-DICHOTOMY",
+        "title": "Review the infinite rank dichotomy at 431",
+        "scope": "Independently audit the common classes for distinct signed bases at 431, the two types of induced lift in (8), independence in (10), thinning before fixing p₁, persistence of the odd line, and both local signs and the factor n/2 in (11). Check the separate converse application.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_RANK_DICHOTOMY.md",
+            "sha256": "c1d04a656c7b0b1c66f69c8ecd6e51e3fb04e54153ce4409a9197086bba98f92",
+            "locator": "Lemma 3 through Corollary 2, final review paragraph"
+          }
+        ],
+        "gap_kind": "verification",
+        "endpoint_role": "source_audit",
+        "next_action": "Reconstruct (8) on an arbitrary support and both translations at a new prime. Follow each active label down a quadratic flag in (11)."
+      },
+      {
         "id": "GAP-ARITH-HECKE-EVEN-TOWERS",
         "title": "Higher joint law on all even subproducts at 431",
         "scope": "Determine the joint higher pairing and entire two-primary group law for arbitrary graphs and partial survival on all even subproducts. Height two on active graphs is settled. Does the conditional mixture agree at every remaining step?",
@@ -887294,6 +887429,64 @@
         }
       },
       {
+        "id": "RULE-ARITH-HECKE-431-OPPOSITE-ROWS",
+        "premises": [
+          "ARITH-HECKE-RADO-SELMER",
+          "EXT-HECKE-RADO-UNCHANGED-PLACES",
+          "EXT-HECKE-SHA-TWIST-LINES",
+          "EXT-HECKE-ISOTROPIC-SWITCH",
+          "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+          "EXT-HECKE-CT-SUM-INTERSECTION",
+          "EXT-HECKE-KUMMER-INDUCED-LIFT",
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "EXT-HECKE-ELLIPTIC-ALTERNATION",
+          "EXT-ARITH-SERRE-ABHN",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-431-OPPOSITE-ROWS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_RANK_DICHOTOMY.md",
+          "sha256": "c1d04a656c7b0b1c66f69c8ecd6e51e3fb04e54153ce4409a9197086bba98f92",
+          "locator": "Lemma 3, (5)–(10), including the common vertices, induced lifts and the two commutator translations"
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-431-TOWER-SELMER",
+        "premises": [
+          "ARITH-HECKE-431-OPPOSITE-ROWS",
+          "COMB-CT-SIGNED-THREE-CYCLES",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-ELLIPTIC-ALTERNATION",
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "EXT-HECKE-SHA-LOCAL-GLOBAL"
+        ],
+        "conclusion": "ARITH-HECKE-431-TOWER-SELMER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_RANK_DICHOTOMY.md",
+          "sha256": "c1d04a656c7b0b1c66f69c8ecd6e51e3fb04e54153ce4409a9197086bba98f92",
+          "locator": "Theorem 1, (1)–(4), Ramsey selection, lifting on the odd line, signed traces and the order recursion (11)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-HECKE-431-RANK-DICHOTOMY",
+        "premises": [
+          "ARITH-HECKE-431-TOWER-SELMER",
+          "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE"
+        ],
+        "conclusion": "ARITH-HECKE-431-RANK-DICHOTOMY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_RANK_DICHOTOMY.md",
+          "sha256": "c1d04a656c7b0b1c66f69c8ecd6e51e3fb04e54153ce4409a9197086bba98f92",
+          "locator": "Corollary 2, the odd character bijection and Where the rank converse enters"
+        }
+      },
+      {
         "id": "RULE-ARITH-HECKE-TWO-POISSON",
         "premises": [
           "ARITH-HECKE-TWO-RANDOM"
@@ -952709,6 +952902,14 @@
                 "ARITH-HECKE-HEIGHT-THETA-RATIOS",
                 "ARITH-HECKE-HEIGHT-SQUARE-CODES"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_RANK_DICHOTOMY.md",
+              "locator": "Lemma 3 after (10), Theorem 3.1 on the common finite Galois quotient",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-431-OPPOSITE-ROWS"
+              ]
             }
           ],
           "resource_type": "paper",
@@ -1012394,6 +1012595,14 @@
                 "ARITH-HECKE-HEIGHT-SIGNED-PAIRINGS",
                 "ARITH-HECKE-HEIGHT-SQUAREFREE-BITS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_RANK_DICHOTOMY.md",
+              "locator": "Lemma 3, common classes and (8), Lemmas 2.10–2.11 on multiplicative and transverse conditions",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-431-OPPOSITE-ROWS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1015468,6 +1015677,14 @@
                 "ARITH-HECKE-HEIGHT-THETA-RATIOS",
                 "ARITH-HECKE-HEIGHT-SQUAREFREE-BITS",
                 "ARITH-HECKE-HEIGHT-SQUARE-CODES"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_RANK_DICHOTOMY.md",
+              "locator": "Corollary 2, Theorem 1.1 at two for rational odd supports of full Selmer corank one",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-431-RANK-DICHOTOMY"
               ]
             }
           ],
@@ -1041041,6 +1041258,14 @@
               "nodes": [
                 "ARITH-HECKE-HEIGHT-SIGNED-PAIRINGS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_RANK_DICHOTOMY.md",
+              "locator": "Lemma 3, (6), Theorem 3.9 and its localization proof, Lemmas 5.2 and 5.4",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-431-OPPOSITE-ROWS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1042620,6 +1042845,15 @@
               "nodes": [
                 "ARITH-HECKE-SHA-ABSOLUTE"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_RANK_DICHOTOMY.md",
+              "locator": "(8)–(9), (3) and (11), Definition 3.2, Theorem 1.3, Example 1.4 and (3.7)",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-431-OPPOSITE-ROWS",
+                "ARITH-HECKE-431-TOWER-SELMER"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1043703,6 +1043937,14 @@
               "nodes": [
                 "COMB-CT-SIGNED-THREE-CYCLES",
                 "COMB-THETA-THREE-CYCLE-DENSITY"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_RANK_DICHOTOMY.md",
+              "locator": "Comparison before (10), Proposition 3.3 excludes transpositions. The local calculation is adapted using the zero row.",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-431-OPPOSITE-ROWS"
               ]
             }
           ],
@@ -1046758,6 +1047000,15 @@
               "nodes": [
                 "COMB-INTERLACE-FIELD",
                 "COMB-INTERLACE-DIVISORS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_RANK_DICHOTOMY.md",
+              "locator": "Lemma 3, (7)–(8), Example 4.6, (8.2)–(8.4) and Theorem 8.4, and the trace adjunction in Corollary 4.9 for (11)",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-431-OPPOSITE-ROWS",
+                "ARITH-HECKE-431-TOWER-SELMER"
               ]
             }
           ]
@@ -1078486,6 +1078737,31 @@
               ]
             }
           ]
+        },
+        {
+          "id": "REF-ARITH-COSTA-LOZANO-ROBLEDO-MULTIQUADRATIC",
+          "title": "Elliptic curve rank growth in multi-quadratic extensions",
+          "citation": "Dylan T. Costa and Álvaro Lozano-Robledo, arXiv:2610.31925v2, 4 November 2026, Theorem 1.2(3)",
+          "identifiers": {
+            "arxiv": "2610.31925v2"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2610.31925v2#page=2"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_RANK_DICHOTOMY.md",
+              "locator": "After Corollary 2, comparison with Theorem 1.2(3a)–(3b) for negative signs",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-431-RANK-DICHOTOMY"
+              ]
+            }
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "verification_basis": "Theorem 1.2(3) and the proof reference in §5.1 inspected for comparison of the negative-sign alternatives."
         }
       ],
       "internal_citations": [
@@ -1423880,6 +1424156,69 @@
               "title": "Theorem 5 (A four-cycle test and one quartic field).",
               "nodes": [
                 "ARITH-HECKE-TWO-FIXED-TEST"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_RANK_DICHOTOMY.md",
+          "sha256": "c1d04a656c7b0b1c66f69c8ecd6e51e3fb04e54153ce4409a9197086bba98f92",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-431-OPPOSITE-ROWS",
+            "ARITH-HECKE-431-TOWER-SELMER",
+            "ARITH-HECKE-431-RANK-DICHOTOMY"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-RADO-SELMER",
+            "EXT-HECKE-RADO-UNCHANGED-PLACES",
+            "EXT-HECKE-SHA-TWIST-LINES",
+            "EXT-HECKE-ISOTROPIC-SWITCH",
+            "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+            "EXT-HECKE-CT-SUM-INTERSECTION",
+            "EXT-HECKE-KUMMER-INDUCED-LIFT",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "EXT-HECKE-ELLIPTIC-ALTERNATION",
+            "EXT-ARITH-SERRE-ABHN",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "COMB-CT-SIGNED-THREE-CYCLES",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-HECKE-SHA-LOCAL-GLOBAL",
+            "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE"
+          ],
+          "gaps": [
+            "VERIFY-ARITH-HECKE-431-RANK-DICHOTOMY"
+          ],
+          "explanation": "Simultaneous opposite pairings with zero offsets at 431, one infinite Ramsey subsequence, exact field order and the separate rank-one converse.",
+          "statements": [
+            {
+              "locator": "Theorem 1 (One tower, without a rank converse).",
+              "kind": "theorem",
+              "line": 34,
+              "title": "Theorem 1 (One tower, without a rank converse).",
+              "nodes": [
+                "ARITH-HECKE-431-TOWER-SELMER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary 2 (Rank dichotomy with the low-corank converse).",
+              "kind": "corollary",
+              "line": 59,
+              "title": "Corollary 2 (Rank dichotomy with the low-corank converse).",
+              "nodes": [
+                "ARITH-HECKE-431-RANK-DICHOTOMY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma 3 (Opposite rows with zero offsets).",
+              "kind": "lemma",
+              "line": 97,
+              "title": "Lemma 3 (Opposite rows with zero offsets).",
+              "nodes": [
+                "ARITH-HECKE-431-OPPOSITE-ROWS"
               ],
               "mapping_kind": "exact-statement"
             }

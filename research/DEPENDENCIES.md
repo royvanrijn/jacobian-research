@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 25343 claim/source nodes, 19921 implication rules and 157 documented equivalence components. conditional: 316; falsified: 55; open: 1062; proved: 23910.
+The graph contains 25347 claim/source nodes, 19924 implication rules and 157 documented equivalence components. conditional: 316; falsified: 55; open: 1063; proved: 23913.
 
-The complete endpoint inventory contains 1277 records. Curated topic obligation lists omit 162 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 1278 records. Curated topic obligation lists omit 162 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -37,11 +37,11 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Factorial moments and rigidity | 207 | 84 | 2 | 121 | 34 | 34 |
 | Dixmier and Weyl algebras | 33 | 8 | 2 | 23 | 1 | 11 |
 | Meridional rank | 26 | 3 | 3 | 20 | 4 | 4 |
-| Arithmetic fibres, discriminants and restricted-prime sums | 714 | 156 | 3 | 555 | 72 | 342 |
+| Arithmetic fibres, discriminants and restricted-prime sums | 715 | 156 | 3 | 556 | 72 | 343 |
 | Combinatorics | 31 | 1 | 4 | 26 | 3 | 15 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
 | Set theory and determinacy | 6 | 0 | 0 | 6 | 0 | 3 |
-| **Distinct endpoints** | 1277 | 321 | 34 | 922 | 162 | 522 |
+| **Distinct endpoints** | 1278 | 321 | 34 | 923 | 162 | 523 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -9327,7 +9327,7 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 481 open; 108 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 482 open; 108 proved / discharged.
 
 **Authored scope assessment:** The primitive elliptic period detects the genus-nine product modulo the rank-one normal class. For every g ≥ 2 the periods give full rank modulo tautological classes. Cohomological modularity gives the elliptic Noether–Lefschetz dimension. The level-one Satake bound gives a basis of W_{2g−2}H^{2g−2}(A_g,Q) and shows restriction from intersection cohomology is an isomorphism in that degree. Independent mathematical review remains open.
 
@@ -10070,6 +10070,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 **Authored scope assessment:** For the pooled (C13) weights, (C39) removes the lift for every J≥1 with the exact conductor projection. After pooling nonprincipal conductors, (C44) and (C46) reduce (C14) to the signed cosine sum (C48) with a power-saving error. The balanced range, the sign and the lower constant 42 remain open. Internal proof using Poisson summation, character fourth moments and Pascadi v1 (4.11). Python 3.12.3 integer checks cover 10,120 shift fibres and 6,898 centered Fourier transforms only. No independent review or formal verification.
 
 **Authored scope assessment:** The 431 random graph law gives relative product frequencies for all patterns of any prescribed size o(log X) at prime scale X for almost all zero two-Selmer bases up to X. The ordered universality thresholds have distinct Poisson laws for three colours and rank-zero copies. For each fixed nonsquare residue and deterministic schedule, one random prime per interval almost surely gives ordered countable universality on subsequences outside at most two bases in Z. Exact fixed-base frequencies remain open. The absolute sign reduces to a scalar Rédei symbol over the fixed cubic, a fixed-module evaluation and separate vertex factors.
+
+**Authored scope assessment:** For each nonsquare residue at 431, at most one squarefree signed twist prime to 431 with vanishing two-Selmer misses the tower construction. One prime per label gives K_m=ℚ(√(p₁pᵢ) for 2≤i≤m). For m≥2 the rank of A is zero and its two-primary Sha has order 2^(m·2^(m−1)). The twist by p₁ has full Selmer corank 2^(m−1). Its matching rank uses the external low-corank converse on the odd supports.
 
 **Authored scope assessment:** For a relative density-one set of zero two-Selmer bases at 431, the pairs of a fixed sample in one cell at Y=d have independent limiting two-primary groups (ℤ/2^j)² with probabilities 2^(−j−1) for j≥0. All sampled ranks are zero with probability tending to one. The explicit growing sample range applies to fixed depth. The individual fixed-base limit remains open.
 
@@ -13402,6 +13404,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-TWO-FIXED-COUNTABLE](arithmetic/HECKE_TWO_FIXED.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-TWO-FIXED-REFINEMENTS](arithmetic/HECKE_TWO_FIXED.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-TWO-FIXED-TEST](arithmetic/HECKE_TWO_FIXED.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-431-OPPOSITE-ROWS](arithmetic/HECKE_RANK_DICHOTOMY.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-431-TOWER-SELMER](arithmetic/HECKE_RANK_DICHOTOMY.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-431-RANK-DICHOTOMY](arithmetic/HECKE_RANK_DICHOTOMY.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-TWO-POISSON](arithmetic/HECKE_TWO_FRONTIER.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-TWO-TEMPERED](arithmetic/HECKE_TWO_FRONTIER.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-TWO-WIDE-WINDOW](arithmetic/HECKE_TWO_FRONTIER.md) | proved | partial | none in declared routes |
@@ -14440,6 +14445,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | VERIFY-ARITH-GREENBERG-DECOMPOSITION | verification | open | partial | Independently audit the block ranks and stabilizer average, the complex cubic argument at all primes, iteration, simultaneous line choice, torsion transfer, commutators and inertia at two, exact offsets, the converse and residual codimension. | VERIFY-ARITH-GREENBERG-DECOMPOSITION (open) |
 | VERIFY-ARITH-GU-LI-TWISTS | verification | open | partial | Independently audit the Gu–Li ranks, both cubic norm blocks, the strict local conditions, the scalar quotient at 27 and its quadratic interpolation. Replay both certificates and verify the isogenous groups. | VERIFY-ARITH-GU-LI-TWISTS (open) |
 | VERIFY-ARITH-HALL-CUBIC-FIELD-AND-PADE-APPLICATIONS | verification | open | partial | Audit the local field-index, effective first-height, occupied-branch, and other scoped estimates in the retained Hall note, including the exact hypotheses of the imported cubic-field, Thue, and Padé theorems. A uniform power bound for the first Hall height remains open. | VERIFY-ARITH-HALL-CUBIC-FIELD-AND-PADE-APPLICATIONS (open) |
+| VERIFY-ARITH-HECKE-431-RANK-DICHOTOMY | verification | open | partial | Independently audit the common classes for distinct signed bases at 431, the two types of induced lift in (8), independence in (10), thinning before fixing p₁, persistence of the odd line, and both local signs and the factor n/2 in (11). Check the separate converse application. | VERIFY-ARITH-HECKE-431-RANK-DICHOTOMY (open) |
 | VERIFY-ARITH-HECKE-ARBITRARY-RANK-VISIBILITY | verification | open | partial | Independently check the signed quotient and Tate lattice, specialization of the normalized cocycle matrix, local loss and augmented determinant bound, pairing with the longer lifts and graph quotient. Replay the interval certificate at 9517 separately. | VERIFY-ARITH-HECKE-ARBITRARY-RANK-VISIBILITY (open) |
 | VERIFY-ARITH-HECKE-CYCLIC-TWO-POWER-NEAR-COMPANIONS | verification | open | partial | Independently audit the cyclic cubic proof, especially the ray quotient, conditional translation on successive radicals, change of marking, strict self-comparison and bounded losses at the three-prime block. | VERIFY-ARITH-HECKE-CYCLIC-TWO-POWER-NEAR-COMPANIONS (open) |
 | VERIFY-ARITH-HECKE-DYADIC-GOLDFELD | verification | open | partial | Independently audit the one-interval Selmer tower in (U) and (D). Check (4b), the restricted rectangle and drift (7a), the comparisons (11)–(15) with products and the conditional exceptional-support estimate (16). | VERIFY-ARITH-HECKE-DYADIC-GOLDFELD (open) |
@@ -15322,7 +15328,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (9643 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (9647 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
