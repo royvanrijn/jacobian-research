@@ -130364,6 +130364,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** SageMath 10.9 internally checked 504 conic identities and all 406 deeper point lists. A local replay reproduced the 63,571-test summary and both certificate files. No completeness or isomorphism-class count is asserted.
 
+### ARITH-X1020-MW17
+
+[The recovered X1020 equation has a full rank-17 basis](arithmetic/x1020/README.md)
+
+**Exact scope:** The elliptic K3 equation in the compact parameter r and the archived parameter u has geometric Picard number 19 and torsion-free geometric Mordell–Weil lattice of rank 17 and determinant 1020. The 17 displayed rational sections form a saturated basis over Q(r) and over the algebraic closure of the constant field.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** SageMath 10.9 internally checked both models, the basis, the index obstruction and the four finite-field counts. The geometric upper bound uses the written two-prime argument. No specialized rank assertion.
+
+### ARITH-X1020-ALTERNATE-FIBRATION
+
+[The alternate degree-20 pencil on X1020 and its seventeen marked sections](arithmetic/x1020/PENCIL.md)
+
+**Exact scope:** On the marked X1020 source the stored ratio N₁/N₀ gives a base point free genus-one pencil of degree 20 on the old generic fibre. With the first nonidentity component of the old I₄ as origin, its generic fibre is the recovered rank-17 curve. The ordered basis agrees with the 17 transported divisor classes.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** SageMath 10.9 internally verified the pole checks, quartic identity, Weierstrass conversion and trace comparisons. The written proof identifies the classes by interpolation and injectivity of the linearizations. The affine source map is defined on a dense chart.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

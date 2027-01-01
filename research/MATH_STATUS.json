@@ -198135,7 +198135,7 @@
           "sources": [
             {
               "path": "arithmetic/x948-x1020/README.md",
-              "sha256": "71ec0bb7ff9ab71523308fcd14d918906c261e20b753b22ff99d83851081ce3d",
+              "sha256": "c37cd84d04f2030771098ad9a88e178ce143efdcb766a700844dc1678b363137",
               "locator": "X948 and specialization"
             },
             {
@@ -198178,7 +198178,7 @@
           "sources": [
             {
               "path": "arithmetic/x948-x1020/README.md",
-              "sha256": "71ec0bb7ff9ab71523308fcd14d918906c261e20b753b22ff99d83851081ce3d",
+              "sha256": "c37cd84d04f2030771098ad9a88e178ce143efdcb766a700844dc1678b363137",
               "locator": "X1020 source reconstruction"
             },
             {
@@ -198370,6 +198370,122 @@
               "path": "arithmetic/genus-two-conic-search/node_invariants.py",
               "sha256": "78e2eaf772f042e629723095107ccff3c21d322fdac1c356263069a261d93dca",
               "locator": "Shared input to the section verifier or search replay"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-X1020-MW17",
+          "title": "The recovered X1020 equation has a full rank-17 basis",
+          "state": "proved",
+          "scope": "The elliptic K3 equation in the compact parameter r and the archived parameter u has geometric Picard number 19 and torsion-free geometric Mordell–Weil lattice of rank 17 and determinant 1020. The 17 displayed rational sections form a saturated basis over Q(r) and over the algebraic closure of the constant field.",
+          "canonical_source": "arithmetic/x1020/README.md",
+          "checker": "arithmetic/x1020/basis.py",
+          "artifact_hash": "sha256:dbc1985b1a16efe5c27ff14124a9de1af1a3532b9ab0c3fe07688bc497f5ecb8",
+          "evidence": [
+            "arithmetic/x1020/model.json",
+            "arithmetic/x1020/surface.py",
+            "arithmetic/x1020/basis.py",
+            "arithmetic/x1092/rank.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "SageMath 10.9 internally checked both models, the basis, the index obstruction and the four finite-field counts. The geometric upper bound uses the written two-prime argument. No specialized rank assertion.",
+          "sources": [
+            {
+              "path": "arithmetic/x1020/README.md",
+              "sha256": "723f127df2af2147af76997aec0aedb99581630128a295e95f31768f4404b8b6",
+              "locator": "Rank and saturation"
+            },
+            {
+              "path": "arithmetic/x1020/model.json",
+              "sha256": "f29f38fc2834875ea883477e2440bced08fd0c112f24947c535c779100f5222f",
+              "locator": "Compact polynomials, ordered basis, Gram matrix, base change and archived coefficient digest"
+            },
+            {
+              "path": "arithmetic/x1020/surface.py",
+              "sha256": "ca1a547d5f8f81c30bb7590137142a8a89157cd7da4123f55d0c3a18fe496cdc",
+              "locator": "Homogeneous change of base, generic curve and smooth fibre loader"
+            },
+            {
+              "path": "arithmetic/x1020/basis.py",
+              "sha256": "dbc1985b1a16efe5c27ff14124a9de1af1a3532b9ab0c3fe07688bc497f5ecb8",
+              "locator": "coordinates, lattice and upper"
+            },
+            {
+              "path": "arithmetic/x1092/rank.py",
+              "sha256": "ec69e51a931c0f8687c42ef2f2f76bc024855eb9750c4e4c4b7c2226d7c7cc98",
+              "locator": "count, projective Weierstrass fibres"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-X1020-ALTERNATE-FIBRATION",
+          "title": "The alternate degree-20 pencil on X1020 and its seventeen marked sections",
+          "state": "proved",
+          "scope": "On the marked X1020 source the stored ratio N₁/N₀ gives a base point free genus-one pencil of degree 20 on the old generic fibre. With the first nonidentity component of the old I₄ as origin, its generic fibre is the recovered rank-17 curve. The ordered basis agrees with the 17 transported divisor classes.",
+          "canonical_source": "arithmetic/x1020/PENCIL.md",
+          "checker": "arithmetic/x1020/maps.py",
+          "artifact_hash": "sha256:1aac714d814f1133752bc0ab7e5fe8369f2e361f68bf2472f77adc845dcc9b06",
+          "evidence": [
+            "arithmetic/x1020/model.json",
+            "arithmetic/x1020/surface.py",
+            "arithmetic/x1020/pencil.json",
+            "arithmetic/x1020/pencil.py",
+            "arithmetic/x1020/maps.py",
+            "arithmetic/x948-x1020/models.py",
+            "arithmetic/x948-x1020/x1020.json"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "SageMath 10.9 internally verified the pole checks, quartic identity, Weierstrass conversion and trace comparisons. The written proof identifies the classes by interpolation and injectivity of the linearizations. The affine source map is defined on a dense chart.",
+          "sources": [
+            {
+              "path": "arithmetic/x1020/PENCIL.md",
+              "sha256": "d8df1278eb5e2f60a042c2b7f343d97c368ddd41fb9842efd7a670b9af3653b8",
+              "locator": "The pencil and cubic through Identification of all 17 labels"
+            },
+            {
+              "path": "arithmetic/x1020/model.json",
+              "sha256": "f29f38fc2834875ea883477e2440bced08fd0c112f24947c535c779100f5222f",
+              "locator": "Compact polynomials, ordered basis, Gram matrix, base change and archived coefficient digest"
+            },
+            {
+              "path": "arithmetic/x1020/surface.py",
+              "sha256": "ca1a547d5f8f81c30bb7590137142a8a89157cd7da4123f55d0c3a18fe496cdc",
+              "locator": "Homogeneous change of base, generic curve and smooth fibre loader"
+            },
+            {
+              "path": "arithmetic/x1020/pencil.json",
+              "sha256": "dad3320fc3dfb02b0a084f6d83e01fa330c3959a0fd9b59cb1f8beaea74867ce",
+              "locator": "Four source forms, quartic relation, tangent roots and integral marking"
+            },
+            {
+              "path": "arithmetic/x1020/pencil.py",
+              "sha256": "061b00bf808a6c5625f7f2b21fa7abaa2e95e1aac1fde57276e54d466bd6ebf7",
+              "locator": "Source divisors, encoded charts, quartic identity and trace generator transport"
+            },
+            {
+              "path": "arithmetic/x1020/maps.py",
+              "sha256": "1aac714d814f1133752bc0ab7e5fe8369f2e361f68bf2472f77adc845dcc9b06",
+              "locator": "Projection, conversion identities, component traces and unique lifting"
+            },
+            {
+              "path": "arithmetic/x948-x1020/models.py",
+              "sha256": "31569a47be6aa86142684206233edc7e5805cf2a9aff8f17019562070490e7c7",
+              "locator": "polynomials, la and mu"
+            },
+            {
+              "path": "arithmetic/x948-x1020/x1020.json",
+              "sha256": "03b5801e823aa29ee15ab79f66fbf23091de9fb60d066f54f5a0f7901d11dada",
+              "locator": "Original source coefficients and section"
             }
           ]
         }
@@ -599432,7 +599548,7 @@
         "sources": [
           {
             "path": "arithmetic/x948-x1020/README.md",
-            "sha256": "71ec0bb7ff9ab71523308fcd14d918906c261e20b753b22ff99d83851081ce3d",
+            "sha256": "c37cd84d04f2030771098ad9a88e178ce143efdcb766a700844dc1678b363137",
             "locator": "X948 and specialization"
           },
           {
@@ -599465,7 +599581,7 @@
         "sources": [
           {
             "path": "arithmetic/x948-x1020/README.md",
-            "sha256": "71ec0bb7ff9ab71523308fcd14d918906c261e20b753b22ff99d83851081ce3d",
+            "sha256": "c37cd84d04f2030771098ad9a88e178ce143efdcb766a700844dc1678b363137",
             "locator": "X1020 source reconstruction"
           },
           {
@@ -599600,6 +599716,97 @@
             "path": "arithmetic/genus-two-conic-search/node_invariants.py",
             "sha256": "78e2eaf772f042e629723095107ccff3c21d322fdac1c356263069a261d93dca",
             "locator": "Shared input to the section verifier or search replay"
+          }
+        ]
+      },
+      {
+        "id": "SRC-ARITH-X1020-RANK-DATA",
+        "title": "Polynomial, height and reduction data for the X1020 rank-17 equation",
+        "scope": "The two coordinate presentations and 17 point identities agree after the stored linear fractional substitution and scaling. The degree and intersection matrices coincide with the positive definite stored matrix of determinant 1020. The unique nonzero radical class modulo two has half-vector norm 7, and the good reductions at 131 and 139 give the four stated counts.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "finite_exact_computation",
+        "sources": [
+          {
+            "path": "arithmetic/x1020/README.md",
+            "sha256": "723f127df2af2147af76997aec0aedb99581630128a295e95f31768f4404b8b6",
+            "locator": "Rank and saturation"
+          },
+          {
+            "path": "arithmetic/x1020/model.json",
+            "sha256": "f29f38fc2834875ea883477e2440bced08fd0c112f24947c535c779100f5222f",
+            "locator": "Compact polynomials, ordered basis, Gram matrix, base change and archived coefficient digest"
+          },
+          {
+            "path": "arithmetic/x1020/surface.py",
+            "sha256": "ca1a547d5f8f81c30bb7590137142a8a89157cd7da4123f55d0c3a18fe496cdc",
+            "locator": "Homogeneous change of base, generic curve and smooth fibre loader"
+          },
+          {
+            "path": "arithmetic/x1020/basis.py",
+            "sha256": "dbc1985b1a16efe5c27ff14124a9de1af1a3532b9ab0c3fe07688bc497f5ecb8",
+            "locator": "coordinates, lattice and upper"
+          },
+          {
+            "path": "arithmetic/x1092/rank.py",
+            "sha256": "ec69e51a931c0f8687c42ef2f2f76bc024855eb9750c4e4c4b7c2226d7c7cc98",
+            "locator": "count, projective Weierstrass fibres"
+          }
+        ]
+      },
+      {
+        "id": "SRC-ARITH-X1020-PENCIL-DATA",
+        "title": "X1020 component, cubic and trace certificates",
+        "scope": "The four source forms satisfy the pole and independence tests, the quartic relation, the pointed cubic substitution and the integral transport identities. All 17 trace labels match at seven smooth fibres modulo 1013 and each section linearization has full column rank.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "finite_exact_computation",
+        "sources": [
+          {
+            "path": "arithmetic/x1020/PENCIL.md",
+            "sha256": "d8df1278eb5e2f60a042c2b7f343d97c368ddd41fb9842efd7a670b9af3653b8",
+            "locator": "The pencil and cubic through Identification of all 17 labels"
+          },
+          {
+            "path": "arithmetic/x1020/model.json",
+            "sha256": "f29f38fc2834875ea883477e2440bced08fd0c112f24947c535c779100f5222f",
+            "locator": "Compact polynomials, ordered basis, Gram matrix, base change and archived coefficient digest"
+          },
+          {
+            "path": "arithmetic/x1020/surface.py",
+            "sha256": "ca1a547d5f8f81c30bb7590137142a8a89157cd7da4123f55d0c3a18fe496cdc",
+            "locator": "Homogeneous change of base, generic curve and smooth fibre loader"
+          },
+          {
+            "path": "arithmetic/x1020/pencil.json",
+            "sha256": "dad3320fc3dfb02b0a084f6d83e01fa330c3959a0fd9b59cb1f8beaea74867ce",
+            "locator": "Four source forms, quartic relation, tangent roots and integral marking"
+          },
+          {
+            "path": "arithmetic/x1020/pencil.py",
+            "sha256": "061b00bf808a6c5625f7f2b21fa7abaa2e95e1aac1fde57276e54d466bd6ebf7",
+            "locator": "Source divisors, encoded charts, quartic identity and trace generator transport"
+          },
+          {
+            "path": "arithmetic/x1020/maps.py",
+            "sha256": "1aac714d814f1133752bc0ab7e5fe8369f2e361f68bf2472f77adc845dcc9b06",
+            "locator": "Projection, conversion identities, component traces and unique lifting"
+          },
+          {
+            "path": "arithmetic/x948-x1020/models.py",
+            "sha256": "31569a47be6aa86142684206233edc7e5805cf2a9aff8f17019562070490e7c7",
+            "locator": "polynomials, la and mu"
+          },
+          {
+            "path": "arithmetic/x948-x1020/x1020.json",
+            "sha256": "03b5801e823aa29ee15ab79f66fbf23091de9fb60d066f54f5a0f7901d11dada",
+            "locator": "Original source coefficients and section"
           }
         ]
       }
@@ -919780,7 +919987,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/x948-x1020/README.md",
-          "sha256": "71ec0bb7ff9ab71523308fcd14d918906c261e20b753b22ff99d83851081ce3d",
+          "sha256": "c37cd84d04f2030771098ad9a88e178ce143efdcb766a700844dc1678b363137",
           "locator": "X948 and specialization"
         },
         "dependency_coverage": "partial"
@@ -919794,7 +920001,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/x948-x1020/README.md",
-          "sha256": "71ec0bb7ff9ab71523308fcd14d918906c261e20b753b22ff99d83851081ce3d",
+          "sha256": "c37cd84d04f2030771098ad9a88e178ce143efdcb766a700844dc1678b363137",
           "locator": "X1020 source reconstruction"
         },
         "dependency_coverage": "partial"
@@ -919812,6 +920019,40 @@
           "path": "arithmetic/x948-x1020/SEARCH.md",
           "sha256": "5626c20490a3f908314b8f8673ce3bef1698107371c69c36e78ac40dd9fb9fa2",
           "locator": "From a marked section to a plane and Exact lower bounds"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "RULE-ARITH-X1020-MW17",
+        "premises": [
+          "SRC-ARITH-X1020-RANK-DATA",
+          "EXT-ARITH-SCHUETT-SHIODA-ELLIPTIC-SURFACE-MORDELL-WEIL-HEIGHTS",
+          "EXT-ARITH-K3-TATE-ODD-FINITE-FIELDS",
+          "EXT-ARITH-K3-ARTIN-TATE-DISCRIMINANT"
+        ],
+        "conclusion": "ARITH-X1020-MW17",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/x1020/README.md",
+          "sha256": "723f127df2af2147af76997aec0aedb99581630128a295e95f31768f4404b8b6",
+          "locator": "Rank and saturation"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "RULE-ARITH-X1020-ALTERNATE-FIBRATION",
+        "premises": [
+          "ARITH-X1020-MARKED-SOURCE",
+          "ARITH-X1020-MW17",
+          "SRC-ARITH-X1020-PENCIL-DATA",
+          "EXT-ARITH-SCHUETT-SHIODA-ELLIPTIC-SURFACE-MORDELL-WEIL-HEIGHTS"
+        ],
+        "conclusion": "ARITH-X1020-ALTERNATE-FIBRATION",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/x1020/PENCIL.md",
+          "sha256": "d8df1278eb5e2f60a042c2b7f343d97c368ddd41fb9842efd7a670b9af3653b8",
+          "locator": "The pencil and cubic through Identification of all 17 labels"
         },
         "dependency_coverage": "partial"
       }
@@ -1016706,6 +1016947,24 @@
                 "ARITH-X1092-ELLIPTIC-PARENT",
                 "EXT-ARITH-SCHUETT-SHIODA-ELLIPTIC-SURFACE-MORDELL-WEIL-HEIGHTS"
               ]
+            },
+            {
+              "path": "arithmetic/x1020/README.md",
+              "locator": "Rank and saturation, Corollary 6.13, Theorem 11.5 and §11.8",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-X1020-MW17",
+                "EXT-ARITH-SCHUETT-SHIODA-ELLIPTIC-SURFACE-MORDELL-WEIL-HEIGHTS"
+              ]
+            },
+            {
+              "path": "arithmetic/x1020/PENCIL.md",
+              "locator": "Divisors on the source and Identification of all 17 labels, §§4.3, 6 and 11",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-X1020-ALTERNATE-FIBRATION",
+                "EXT-ARITH-SCHUETT-SHIODA-ELLIPTIC-SURFACE-MORDELL-WEIL-HEIGHTS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1063740,6 +1063999,15 @@
                 "ARITH-X1092-ELLIPTIC-PARENT",
                 "EXT-ARITH-K3-TATE-ODD-FINITE-FIELDS"
               ]
+            },
+            {
+              "path": "arithmetic/x1020/README.md",
+              "locator": "Two good reductions, Theorem 1",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-X1020-MW17",
+                "EXT-ARITH-K3-TATE-ODD-FINITE-FIELDS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1085755,6 +1086023,15 @@
               "nodes": [
                 "EXT-ARITH-K3-ARTIN-TATE-DISCRIMINANT",
                 "ARITH-X1092-ELLIPTIC-PARENT"
+              ]
+            },
+            {
+              "path": "arithmetic/x1020/README.md",
+              "locator": "Two good reductions, Artin–Tate and discriminant comparison",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-X1020-MW17",
+                "EXT-ARITH-K3-ARTIN-TATE-DISCRIMINANT"
               ]
             }
           ],
@@ -1485641,7 +1485918,7 @@
         },
         {
           "path": "arithmetic/x948-x1020/README.md",
-          "sha256": "71ec0bb7ff9ab71523308fcd14d918906c261e20b753b22ff99d83851081ce3d",
+          "sha256": "c37cd84d04f2030771098ad9a88e178ce143efdcb766a700844dc1678b363137",
           "role": "proof",
           "claims": [
             "ARITH-X948-MARKED-MODEL",
@@ -1485814,6 +1486091,114 @@
           "gaps": [],
           "statements": [],
           "explanation": "Panel selection and certificates."
+        },
+        {
+          "path": "arithmetic/x1020/README.md",
+          "sha256": "723f127df2af2147af76997aec0aedb99581630128a295e95f31768f4404b8b6",
+          "role": "proof",
+          "claims": [
+            "ARITH-X1020-MW17",
+            "SRC-ARITH-X1020-RANK-DATA"
+          ],
+          "dependencies": [
+            "EXT-ARITH-SCHUETT-SHIODA-ELLIPTIC-SURFACE-MORDELL-WEIL-HEIGHTS",
+            "EXT-ARITH-K3-TATE-ODD-FINITE-FIELDS",
+            "EXT-ARITH-K3-ARTIN-TATE-DISCRIMINANT"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Rank and saturation, two good reductions and model change."
+        },
+        {
+          "path": "arithmetic/x1020/PENCIL.md",
+          "sha256": "d8df1278eb5e2f60a042c2b7f343d97c368ddd41fb9842efd7a670b9af3653b8",
+          "role": "proof",
+          "claims": [
+            "ARITH-X1020-ALTERNATE-FIBRATION",
+            "SRC-ARITH-X1020-PENCIL-DATA"
+          ],
+          "dependencies": [
+            "ARITH-X1020-MW17",
+            "ARITH-X1020-MARKED-SOURCE",
+            "EXT-ARITH-SCHUETT-SHIODA-ELLIPTIC-SURFACE-MORDELL-WEIL-HEIGHTS"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "The degree-20 pencil, conversion and identification of all 17 labels."
+        },
+        {
+          "path": "arithmetic/x1020/surface.py",
+          "sha256": "ca1a547d5f8f81c30bb7590137142a8a89157cd7da4123f55d0c3a18fe496cdc",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X1020-RANK-DATA",
+            "SRC-ARITH-X1020-PENCIL-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Homogeneous change of base, generic curve and smooth fibre loader."
+        },
+        {
+          "path": "arithmetic/x1020/model.json",
+          "sha256": "f29f38fc2834875ea883477e2440bced08fd0c112f24947c535c779100f5222f",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X1020-RANK-DATA",
+            "SRC-ARITH-X1020-PENCIL-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Compact polynomials, ordered basis, Gram matrix, base change and archived coefficient digest."
+        },
+        {
+          "path": "arithmetic/x1020/basis.py",
+          "sha256": "dbc1985b1a16efe5c27ff14124a9de1af1a3532b9ab0c3fe07688bc497f5ecb8",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X1020-RANK-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "coordinates, lattice and upper."
+        },
+        {
+          "path": "arithmetic/x1020/pencil.json",
+          "sha256": "dad3320fc3dfb02b0a084f6d83e01fa330c3959a0fd9b59cb1f8beaea74867ce",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X1020-PENCIL-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Four source forms, quartic relation, tangent roots and integral marking."
+        },
+        {
+          "path": "arithmetic/x1020/pencil.py",
+          "sha256": "061b00bf808a6c5625f7f2b21fa7abaa2e95e1aac1fde57276e54d466bd6ebf7",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X1020-PENCIL-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Source divisors, encoded charts, quartic identity and trace generator transport."
+        },
+        {
+          "path": "arithmetic/x1020/maps.py",
+          "sha256": "1aac714d814f1133752bc0ab7e5fe8369f2e361f68bf2472f77adc845dcc9b06",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X1020-PENCIL-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Projection, conversion identities, component traces and unique lifting."
         }
       ]
     },

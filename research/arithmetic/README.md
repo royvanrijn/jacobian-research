@@ -4102,6 +4102,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | X948 with seventeen marked sections over Q(t) | Internal result | proved | [Source](x948-x1020/README.md) |
 | Recovered X1020 source fibration and marked point | Internal result | proved | [Source](x948-x1020/README.md) |
 | Genus two sections from X948 and X1020 | Internal result | proved | [Source](x948-x1020/SEARCH.md) |
+| The recovered X1020 equation has a full rank-17 basis | Internal result | proved | [Source](x1020/README.md) |
+| The alternate degree-20 pencil on X1020 and its seventeen marked sections | Internal result | proved | [Source](x1020/PENCIL.md) |
 
 **Computed obligations:** 486 unresolved; 110 resolved within their exact scope.
 

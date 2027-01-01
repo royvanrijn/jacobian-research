@@ -6,7 +6,7 @@ This index maps the retained current research and paper sources to graph stateme
 
 Generated navigation, tooling guides and immutable deposited archives are excluded from this current-source inventory. Archived publication integrity is checked separately.
 
-**Inventory:** 11989/11989 documents; 13741 explicit source declarations indexed. Current mappings pass.
+**Inventory:** 11997/11997 documents; 13741 explicit source declarations indexed. Current mappings pass.
 
 [Dependency graph](DEPENDENCIES.md) · [Exact scopes](SCOPES.md) · [Maintenance guide](DEPENDENCY_GUIDE.md)
 
@@ -3800,6 +3800,14 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [arithmetic/verify_zheng_mixed.py](arithmetic/verify_zheng_mixed.py) | evidence | 0 | ARITH-ZHENG-MIXED-FROBENIUS, ARITH-ZHENG-MIXED-INERTIA, VERIFY-ARITH-ZHENG-MIXED | Gross–Koblitz interval calculation including all coordinate and interval boundary corrections, finite field counts, power tests and inertia spectra. |
 | [arithmetic/verify_zheng_periods.py](arithmetic/verify_zheng_periods.py) | evidence | 0 | ARITH-ZHENG-PERIOD-FIELDS, ARITH-ZHENG-PERIOD-COORDINATES, ARITH-ZHENG-PERIOD-VALUES, VERIFY-ARITH-ZHENG-PERIODS | Finite rational checks of the Euler vectors, cancelled lists, two series intervals and non-CM test. No numerical inference of independence. |
 | [arithmetic/verify_zheng_quartic.py](arithmetic/verify_zheng_quartic.py) | evidence | 0 | ARITH-ZHENG-FROBENIUS, ARITH-ZHENG-SEPARATION, VERIFY-ARITH-ZHENG-QUARTIC | Exact Artin–Hasse walk sums, small-field counts, Newton and cyclotomic checks, separation at 37 and the first four sequence terms. |
+| [arithmetic/x1020/PENCIL.md](arithmetic/x1020/PENCIL.md) | proof | 0 | ARITH-X1020-ALTERNATE-FIBRATION, SRC-ARITH-X1020-PENCIL-DATA | The degree-20 pencil, conversion and identification of all 17 labels. |
+| [arithmetic/x1020/README.md](arithmetic/x1020/README.md) | proof | 0 | ARITH-X1020-MW17, SRC-ARITH-X1020-RANK-DATA | Rank and saturation, two good reductions and model change. |
+| [arithmetic/x1020/basis.py](arithmetic/x1020/basis.py) | evidence | 0 | SRC-ARITH-X1020-RANK-DATA | coordinates, lattice and upper. |
+| [arithmetic/x1020/maps.py](arithmetic/x1020/maps.py) | evidence | 0 | SRC-ARITH-X1020-PENCIL-DATA | Projection, conversion identities, component traces and unique lifting. |
+| [arithmetic/x1020/model.json](arithmetic/x1020/model.json) | evidence | 0 | SRC-ARITH-X1020-RANK-DATA, SRC-ARITH-X1020-PENCIL-DATA | Compact polynomials, ordered basis, Gram matrix, base change and archived coefficient digest. |
+| [arithmetic/x1020/pencil.json](arithmetic/x1020/pencil.json) | evidence | 0 | SRC-ARITH-X1020-PENCIL-DATA | Four source forms, quartic relation, tangent roots and integral marking. |
+| [arithmetic/x1020/pencil.py](arithmetic/x1020/pencil.py) | evidence | 0 | SRC-ARITH-X1020-PENCIL-DATA | Source divisors, encoded charts, quartic identity and trace generator transport. |
+| [arithmetic/x1020/surface.py](arithmetic/x1020/surface.py) | evidence | 0 | SRC-ARITH-X1020-RANK-DATA, SRC-ARITH-X1020-PENCIL-DATA | Homogeneous change of base, generic curve and smooth fibre loader. |
 | [arithmetic/x1092/README.md](arithmetic/x1092/README.md) | proof | 0 | ARITH-X1092-ELLIPTIC-PARENT, ARITH-X1092-GENUS-TWO-SECTIONS, SRC-ARITH-X1092-QUARTIC-PENCIL, SRC-ARITH-X1092-RANK-DATA, SRC-ARITH-X1092-DOUBLE-PLANE-DATA | Recovered construction, generic and specialized ranks, projection and point certificates. |
 | [arithmetic/x1092/check_plane.py](arithmetic/x1092/check_plane.py) | evidence | 0 | SRC-ARITH-X1092-DOUBLE-PLANE-DATA | check_projection, check_curves and check_points. |
 | [arithmetic/x1092/construction_inputs.json](arithmetic/x1092/construction_inputs.json) | evidence | 0 | SRC-ARITH-X1092-QUARTIC-PENCIL, SRC-ARITH-X1092-DOUBLE-PLANE-DATA | Historical quartic, 15 lines, four conics and marked section indices. |

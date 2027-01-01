@@ -8,7 +8,7 @@ the checks below. They do not reprove Picard numbers or saturation.
 | Model | Marked points available here | Useful test |
 | --- | ---: | --- |
 | [X948](x948.json) | [17 sections](x948-sections.json) | Specialization, rank jumps and quadratic base change |
-| [X1020](x1020.json) | One section on the source fibration | Split singular fibres, changes of fibration and reconstruction of the second pencil |
+| [X1020](x1020.json) | One on the source, [17 on the alternate pencil](../x1020/README.md) | Split singular fibres, changes of fibration and specialization |
 
 ## Loading the models
 
@@ -72,8 +72,7 @@ The same historical commit contains
 `research/elkies-k3/DET1020_EXPLICIT_RATIONAL_SOURCE_2026-09-15.md`,
 `DET1020_CENTER_COMPONENT_SOURCE_CHART_2026-09-15.md` and
 `scripts/certify_det1020_explicit_source.py` under that directory.
-The generated coefficient packet was unavailable. The reconstruction
-uses the archived parameters
+The reconstruction starts from the archived parameters
 
 $$
 r=203702/35733,\qquad e=(r^2-106)/84,\qquad
@@ -111,10 +110,10 @@ correction $(9+2+2+3)q=16q$ for the split fibres. The
 | 41 | 2,436 | 2,860,376 |
 | 59 | 4,548 | 12,193,016 |
 
-The historical `DET1020_COMPLETE_MW17_EQUATION_2026-09-15.md` describes
-a different fibration of source degree 20 on this surface. Its generated
-pencil, Weierstrass coefficients and 17 section pairs have not been
-recovered here. A reconstruction can be tested by checking both rational
-maps, the displayed sections and the reported determinant 1020 against
-the source. The four counts are consistency checks and do not establish
-identity with a missing file.
+The recovered [degree-20 pencil and its 17 sections](../x1020/README.md)
+use this same source. The four polynomials here agree coefficient by
+coefficient with the archived source certificate. The loader in this
+directory keeps the original parameter $t$. Use the
+[alternate loader](../x1020/surface.py) for the rank-17 fibration in its
+compact coordinate $r$ or its historical coordinate $u$. This new $r$
+is unrelated to the fixed construction constant above.
