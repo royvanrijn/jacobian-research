@@ -2,7 +2,7 @@
 
 The target is 128 binary words of length 23 and minimum distance ten.
 [Brouwer's table](https://aeb.win.tue.nl/codes/binary-1.html) lists
-\(96\le A(23,10)\le150\). We have no improvement to that record.
+\(96\le A(23,10)\le150\). See the [upper bound of 149](BINARY_23_UPPER.md).
 Here are two exclusions, finite searches and a construction transferring
 distances to exact two-primary groups.
 

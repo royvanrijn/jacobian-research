@@ -205023,6 +205023,48 @@
           ]
         },
         {
+          "id": "COMB-BINARY-23-UPPER",
+          "title": "At most 149 binary words of length 23 and minimum distance ten",
+          "state": "proved",
+          "scope": "Every binary code of length 23 and minimum Hamming distance at least ten has at most 149 words. Equivalently A(22,9) = A(23,10) ≤ 149. There is no assumption on linearity, encoding, parity or translation kernel.",
+          "canonical_source": "combinatorics/BINARY_23_UPPER.md",
+          "checker": "combinatorics/replay/check_binary_23_upper.py",
+          "artifact_hash": "sha256:f2d7b57506b901efb6e129c7619f25869dd19a16ccc8e77c03ac4d974ea6ba47",
+          "evidence": [
+            "combinatorics/replay/check_binary_23_upper.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The self-contained proof counts signed distance-16 neighbors at regular rows. The internal arithmetic replay checks character expansions, integer budgets, congruences, 234 tuples in the rank bound and a formal size-128 distribution. It does not construct a code or formally verify the proof.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/BINARY_23_UPPER.md",
+              "sha256": "50a8c0e6b523e53d24b7bcf40c6cbfcd2b49bc7f950fc01d9a8b89146cc01ea8",
+              "locator": "Theorem (Length 23), through Two edges after switching"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Maximum size of a binary code",
+              "sense": "upper",
+              "domain": "Length 23, minimum distance at least 10",
+              "units": "words",
+              "value": 149
+            },
+            {
+              "quantity": "Maximum size of a binary code",
+              "sense": "upper",
+              "domain": "Length 22, minimum distance at least 9",
+              "units": "words",
+              "value": 149
+            }
+          ]
+        },
+        {
           "checker": "combinatorics/replay/check_extension.py",
           "artifact_hash": "sha256:ceb0e5447f7b099bc2307a0278be17ded37d162ac434b6d0db2da7d5e3c4ddd0",
           "independent_replay": false,
@@ -205045,7 +205087,7 @@
           "sources": [
             {
               "path": "combinatorics/SEVEN_BIT_CODES.md",
-              "sha256": "031d7361d4a551d80ba2e5f73abb6697113afcb658cf00c87a6c2ffa3b9ae400",
+              "sha256": "fae1e0e8500b63d86bb90c8c15a2c6ab529cc05e333799f3255966fffdceac0e",
               "locator": "The proposed extension"
             }
           ],
@@ -205112,7 +205154,7 @@
           "sources": [
             {
               "path": "combinatorics/SEVEN_BIT_CODES.md",
-              "sha256": "031d7361d4a551d80ba2e5f73abb6697113afcb658cf00c87a6c2ffa3b9ae400",
+              "sha256": "fae1e0e8500b63d86bb90c8c15a2c6ab529cc05e333799f3255966fffdceac0e",
               "locator": "How many nonlinear coordinates"
             }
           ],
@@ -205156,7 +205198,7 @@
           "sources": [
             {
               "path": "combinatorics/SEVEN_BIT_CODES.md",
-              "sha256": "031d7361d4a551d80ba2e5f73abb6697113afcb658cf00c87a6c2ffa3b9ae400",
+              "sha256": "fae1e0e8500b63d86bb90c8c15a2c6ab529cc05e333799f3255966fffdceac0e",
               "locator": "Exact groups with four factors"
             }
           ],
@@ -209573,6 +209615,12 @@
           "kind": "mathematical",
           "question": "For odd prime ℓ, can one fixed half-integral-weight form give uniform words of all labelled linear codes through single normalized squarefree coefficients at fixed multipliers times one moving prime?",
           "source": "combinatorics/ODD_PRIME_CODES.md"
+        },
+        {
+          "node": "GAP-COMB-BINARY-23-128",
+          "kind": "mathematical",
+          "question": "Can a binary code of length 23 and minimum distance at least ten contain 128 words?",
+          "source": "combinatorics/BINARY_23_UPPER.md"
         }
       ],
       "gap_ids": [
@@ -209591,7 +209639,8 @@
         "GAP-COMB-TRIFFERENT-ADDITIVE",
         "GAP-COMB-TRIFFERENT-RATE",
         "GAP-COMB-TRIFFERENT-PROJECTIVE",
-        "GAP-COMB-ODD-SINGLE-COEFFICIENT"
+        "GAP-COMB-ODD-SINGLE-COEFFICIENT",
+        "GAP-COMB-BINARY-23-128"
       ],
       "scope_notes": [
         "Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.",
@@ -209618,6 +209667,7 @@
         "Allowing fixed primes in both residue classes gives four factors per index for Nordstrom–Robinson concatenation and for full-span quadratic codes at all rates below 1−H₂(δ). The shared pivot keeps its pool and affine restriction. Four is optimal for nonaffine codes in this square-minor model.",
         "Reusing columns as rows gives uniform exact two-primary groups at every rate below 1−H₂(δ) with at most 2√n+O(1) primes and four factors per data twist. This uses edges among moving primes and 2(n−k)+O(√n) affine equations. Pairings on auxiliary twists at ones change the conditional mass from 2^(−Z) to 2^(−n) in the pivot-ordered iterated limit.",
         "At length 22 three inequivalent codes of size 64 and distance ten match the unrestricted lower record and exceed the linear distance bound of nine. In the original prime classes with five factors allowed, the ranks 9, 10 and 11 examples require 7, 11 and 13 five-factor readings respectively.",
+        "At length 23 the unrestricted upper bound for minimum distance ten is 149. The size-128 question remains open even though the averaged projection and capacity tests admit an integer distance distribution.",
         "At binary length 23 and distance at least ten, 64 words is the exact maximum if the translation kernel has dimension at least four. For uniform quadratic outputs, dimension at least two suffices.",
         "Each of the three length-22 examples has covering radius eight, ruling out a distance-ten extension preserving all 64 projected words at length 23. At length 22 and distance nine, allowing a single-mask quadratic change to the third example gives a maximum of 76 words.",
         "At length 23 and distance ten, an even 128-word code with trivial translation kernel encoded by seven bits and quadratic coordinates of polar rank at most two needs at least ten nonlinear coordinates. Five doubled planes are also excluded. The unrestricted target remains open.",
@@ -590995,6 +591045,44 @@
         "next_action": "Reconstruct (5)–(9) from the two individual recurrences and check the integral block specialization and change of basis in (10)–(11)."
       },
       {
+        "id": "SRC-COMB-BINARY-23-REDUCTION",
+        "title": "Column parity and local equations for 150 words",
+        "scope": "In a hypothetical even binary (23,150,10) code there are one or three even columns. There are at most 26 or 5 unordered pairs outside distances 10, 14 and 16, respectively. After switching columns the odd-column graph has at most four edges or zero edges respectively. Equations (3) and (4) hold at every regular row.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/BINARY_23_UPPER.md",
+            "sha256": "50a8c0e6b523e53d24b7bcf40c6cbfcd2b49bc7f950fc01d9a8b89146cc01ea8",
+            "locator": "Integer projections and the cubic, Switching the odd columns, The local equations"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "GAP-COMB-BINARY-23-128",
+        "title": "128 words of length 23 and distance ten",
+        "scope": "Can a binary code of length 23 and minimum distance at least ten contain 128 words?",
+        "topic": "combinatorics",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "sources": [
+          {
+            "path": "combinatorics/BINARY_23_UPPER.md",
+            "sha256": "50a8c0e6b523e53d24b7bcf40c6cbfcd2b49bc7f950fc01d9a8b89146cc01ea8",
+            "locator": "What survives at 128 words"
+          }
+        ],
+        "next_action": "Couple the per-coordinate counts at pairs of centers and pairs of coordinates. The formal distribution supported at 0, 10, 12, 14 and 16 survives the averaged inequalities. Excluding that one distribution would still leave other profiles."
+      },
+      {
         "id": "SRC-COMB-FIVE-KERNEL-TEST",
         "title": "Compatibility test for five cosets at length 23",
         "scope": "For even binary four-dimensional subspaces of length 23 and minimum distance at least ten, no five distinct even cosets have pairwise distance at least ten. The enumeration also finds a pair of nonzero cosets compatible with each other and with zero.",
@@ -903251,6 +903339,21 @@
         "assessment": "Parity extension after puncturing preserves size and a four-dimensional translation subgroup. For this subgroup a code is a union of cosets, and the compatibility check bounds their number by four. For quadratic outputs the density of distances divisible by four and split character inequalities exclude two independent periods at size 128 or larger. A six-dimensional linear example attains both bounds."
       },
       {
+        "id": "RULE-COMB-BINARY-23-UPPER",
+        "premises": [
+          "SRC-COMB-BINARY-23-REDUCTION"
+        ],
+        "conclusion": "COMB-BINARY-23-UPPER",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/BINARY_23_UPPER.md",
+          "sha256": "50a8c0e6b523e53d24b7bcf40c6cbfcd2b49bc7f950fc01d9a8b89146cc01ea8",
+          "locator": "Theorem (Length 23), Three even columns and One even column"
+        },
+        "assessment": "Puncture and extend by parity. With three even columns, five odd columns agree too often for the length-18 capacity. With one even column, row parity leaves zero or two switched edges. Two sparse columns force at least 86 positive values of a triple with only 79. In the two-edge case the regular plus rows give incompatible ranks."
+      },
+      {
         "id": "RULE-COMB-SEVEN-EXTENSION",
         "premises": [
           "COMB-FIVE-22"
@@ -903260,7 +903363,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/SEVEN_BIT_CODES.md",
-          "sha256": "031d7361d4a551d80ba2e5f73abb6697113afcb658cf00c87a6c2ffa3b9ae400",
+          "sha256": "fae1e0e8500b63d86bb90c8c15a2c6ab529cc05e333799f3255966fffdceac0e",
           "locator": "The proposed extension"
         },
         "assessment": "Puncture the last bit to reduce a cross distance of ten to nine, which the covering radius excludes. With one switching mask, pairs made too close force equal switch values. Enumerate the surviving quadratic switches and bound mutually compatible additions."
@@ -903276,7 +903379,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/SEVEN_BIT_CODES.md",
-          "sha256": "031d7361d4a551d80ba2e5f73abb6697113afcb658cf00c87a6c2ffa3b9ae400",
+          "sha256": "fae1e0e8500b63d86bb90c8c15a2c6ab529cc05e333799f3255966fffdceac0e",
           "locator": "How many nonlinear coordinates"
         },
         "assessment": "Use the kernel and parity restrictions to reduce eight products to hyperplane restrictions of graph systems. Test the necessary directional distance constraints and the compatibility of the fifteen remaining affine coordinates in every surviving case."
@@ -903297,7 +903400,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/SEVEN_BIT_CODES.md",
-          "sha256": "031d7361d4a551d80ba2e5f73abb6697113afcb658cf00c87a6c2ffa3b9ae400",
+          "sha256": "fae1e0e8500b63d86bb90c8c15a2c6ab529cc05e333799f3255966fffdceac0e",
           "locator": "Exact groups with four factors"
         },
         "assessment": "Use mixed prime classes so the fourfold product is three modulo four. Signed counts give the dyadic length, and the alternating pairing determines the group at lengths zero and two. The first-pairing law on a prescribed row supplies fresh representatives for the affine product construction."
@@ -1070652,6 +1070755,65 @@
               "role": "context",
               "nodes": [
                 "COMB-POLAR-NINE"
+              ]
+            },
+            {
+              "path": "combinatorics/BINARY_23_UPPER.md",
+              "locator": "Opening comparison for distance ten at length 23",
+              "role": "context",
+              "nodes": [
+                "COMB-BINARY-23-UPPER"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-BINARY-23-BBMOS",
+          "title": "Bounds for Binary Codes of Length Less Than 25",
+          "citation": "M. R. Best, A. E. Brouwer, F. J. MacWilliams, A. M. Odlyzko and N. J. A. Sloane, IEEE Transactions on Information Theory 24 (1978), 81–93.",
+          "identifiers": {},
+          "urls": [
+            "https://neilsloane.com/doc/Me54.pdf#page=7"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Theorem 8 and its proof give the modulo-four character method for extremal size two modulo four. The fixed-size calculation in the note derives the needed residues directly.",
+          "uses": [
+            {
+              "path": "combinatorics/BINARY_23_UPPER.md",
+              "locator": "Integer projections and the cubic",
+              "role": "context",
+              "nodes": [
+                "SRC-COMB-BINARY-23-REDUCTION",
+                "COMB-BINARY-23-UPPER"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-BINARY-23-TSENG-YU",
+          "title": "Integer projections and capacity: new upper bounds for binary codes",
+          "citation": "P.-C. Tseng and W.-H. Yu, arXiv:2612.18146v2 (2026).",
+          "identifiers": {},
+          "urls": [
+            "https://arxiv.org/pdf/2612.18146"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Checked Lemmas 5 and 6, Theorems 7 and 13, Corollary 10 and Table I. Cell integrality and shortening are used before averaging and proved directly. Table I gives no length-23 distance-ten improvement.",
+          "uses": [
+            {
+              "path": "combinatorics/BINARY_23_UPPER.md",
+              "locator": "Integer projections and the cubic, Three even columns, What survives at 128 words",
+              "role": "context",
+              "nodes": [
+                "SRC-COMB-BINARY-23-REDUCTION",
+                "COMB-BINARY-23-UPPER",
+                "GAP-COMB-BINARY-23-128"
               ]
             }
           ]
@@ -1465324,8 +1465486,59 @@
           "statements": []
         },
         {
+          "path": "combinatorics/BINARY_23_UPPER.md",
+          "sha256": "50a8c0e6b523e53d24b7bcf40c6cbfcd2b49bc7f950fc01d9a8b89146cc01ea8",
+          "role": "proof",
+          "claims": [
+            "SRC-COMB-BINARY-23-REDUCTION",
+            "COMB-BINARY-23-UPPER"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-COMB-BINARY-23-128"
+          ],
+          "explanation": "Individual sign congruences at vertices outside the exceptional pairs exclude size 150. A separate distance distribution tests the scope at size 128.",
+          "statements": [
+            {
+              "locator": "Theorem (Length 23).** A binary code of length 23 and minimum Hamming distance",
+              "kind": "theorem",
+              "line": 2,
+              "title": "Theorem (Length 23).** A binary code of length 23 and minimum Hamming distance",
+              "nodes": [
+                "COMB-BINARY-23-UPPER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question.** Can 128 words occur? At size 128 the right side",
+              "kind": "open question",
+              "line": 441,
+              "title": "Open question.** Can 128 words occur? At size 128 the right side",
+              "nodes": [
+                "GAP-COMB-BINARY-23-128"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_binary_23_upper.py",
+          "sha256": "f2d7b57506b901efb6e129c7619f25869dd19a16ccc8e77c03ac4d974ea6ba47",
+          "role": "evidence",
+          "claims": [
+            "SRC-COMB-BINARY-23-REDUCTION",
+            "COMB-BINARY-23-UPPER"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-COMB-BINARY-23-128"
+          ],
+          "explanation": "Arithmetic audit of the polynomial, sign residues, budget inequalities and size-128 relaxation.",
+          "statements": []
+        },
+        {
           "path": "combinatorics/SEVEN_BIT_CODES.md",
-          "sha256": "031d7361d4a551d80ba2e5f73abb6697113afcb658cf00c87a6c2ffa3b9ae400",
+          "sha256": "fae1e0e8500b63d86bb90c8c15a2c6ab529cc05e333799f3255966fffdceac0e",
           "role": "proof",
           "claims": [
             "COMB-SEVEN-EXTENSION",

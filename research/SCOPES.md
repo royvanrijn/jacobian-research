@@ -134290,7 +134290,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
-**Computed obligation progress:** 3 falsified; 13 open.
+**Computed obligation progress:** 3 falsified; 14 open.
 
 Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.
 
@@ -134339,6 +134339,8 @@ Allowing fixed primes in both residue classes gives four factors per index for N
 Reusing columns as rows gives uniform exact two-primary groups at every rate below 1−H₂(δ) with at most 2√n+O(1) primes and four factors per data twist. This uses edges among moving primes and 2(n−k)+O(√n) affine equations. Pairings on auxiliary twists at ones change the conditional mass from 2^(−Z) to 2^(−n) in the pivot-ordered iterated limit.
 
 At length 22 three inequivalent codes of size 64 and distance ten match the unrestricted lower record and exceed the linear distance bound of nine. In the original prime classes with five factors allowed, the ranks 9, 10 and 11 examples require 7, 11 and 13 five-factor readings respectively.
+
+At length 23 the unrestricted upper bound for minimum distance ten is 149. The size-128 question remains open even though the averaged projection and capacity tests admit an integer distance distribution.
 
 At binary length 23 and distance at least ten, 64 words is the exact maximum if the translation kernel has dimension at least four. For uniform quadratic outputs, dimension at least two suffices.
 
@@ -136159,6 +136161,20 @@ The rank-four weights give a strict comparison at every positively charged verte
 **Current blockers:** none in declared routes.
 
 **Verification limits:** The C++ checker excludes five mutually compatible cosets of an even four-dimensional kernel and supplies a witness for 64 words. The Python checker verifies integer inequalities on 213 block profiles. The written reduction handles codes of either parity and larger translation kernels. No unrestricted length-23 upper bound of 64 follows.
+
+### COMB-BINARY-23-UPPER
+
+[At most 149 binary words of length 23 and minimum distance ten](combinatorics/BINARY_23_UPPER.md)
+
+**Exact scope:** Every binary code of length 23 and minimum Hamming distance at least ten has at most 149 words. Equivalently A(22,9) = A(23,10) ≤ 149. There is no assumption on linearity, encoding, parity or translation kernel.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The self-contained proof counts signed distance-16 neighbors at regular rows. The internal arithmetic replay checks character expansions, integer budgets, congruences, 234 tuples in the rank bound and a formal size-128 distribution. It does not construct a code or formally verify the proof.
 
 ### COMB-SEVEN-EXTENSION
 
@@ -138161,6 +138177,7 @@ The rank-four weights give a strict comparison at every positively charged verte
 - **GAP-COMB-TRIFFERENT-RATE** (mathematical; open): Does limsup log₃ T_L(N)/N exceed log₃(9/5)/4 for ternary linear trifferent codes?
 - **GAP-COMB-TRIFFERENT-PROJECTIVE** (mathematical; open): Does any ternary projective point set S have mean 3^(−rank of the zero section) below (√5/3)^|S| over all functionals including zero?
 - **GAP-COMB-ODD-SINGLE-COEFFICIENT** (mathematical; open): For odd prime ℓ, can one fixed half-integral-weight form give uniform words of all labelled linear codes through single normalized squarefree coefficients at fixed multipliers times one moving prime?
+- **GAP-COMB-BINARY-23-128** (mathematical; open): Can a binary code of length 23 and minimum distance at least ten contain 128 words?
 
 Tracked obligations from the catalogue:
 
@@ -138177,6 +138194,7 @@ Tracked obligations from the catalogue:
 - **GAP-COMB-TRIFFERENT-RATE — mathematical; open.** [Does limsup log₃ T_L(N)/N exceed log₃(9/5)/4 for ternary linear trifferent codes?](combinatorics/LINEAR_TRIFFERENT.md)
 - **GAP-COMB-TRIFFERENT-PROJECTIVE — mathematical; open.** [Does any ternary projective point set S have mean 3^(−rank of the zero section) below (√5/3)^\|S\| over all functionals including zero?](combinatorics/PROJECTIVE_TRIFFERENT.md)
 - **GAP-COMB-ODD-SINGLE-COEFFICIENT — mathematical; open.** [For odd prime ℓ, can one fixed half-integral-weight form give uniform words of all labelled linear codes through single normalized squarefree coefficients at fixed multipliers times one moving prime?](combinatorics/ODD_PRIME_CODES.md)
+- **GAP-COMB-BINARY-23-128 — mathematical; open.** [Can a binary code of length 23 and minimum distance at least ten contain 128 words?](combinatorics/BINARY_23_UPPER.md)
 
 ## Formal verification
 
