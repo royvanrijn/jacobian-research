@@ -134727,7 +134727,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
-**Computed obligation progress:** 4 falsified; 24 open.
+**Computed obligation progress:** 4 falsified; 25 open.
 
 Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.
 
@@ -134884,6 +134884,8 @@ For a preselected zero-offset pool at 431, clique counts on at most 2k vertices 
 For single higher bits with one moving prime and O(√n) fixed primes, random restrictions cost j√(2k) to leading order between successive rank probabilities at the rates of S6. Third bits cost one unit above 105/256 and two above 3885/8192 through the next threshold under S10. A common pair realizes planes, so general third bits reach 63/128 at two units. S9 gives unconditional sharp intervals. The intervening bands remain open for arbitrary selectors.
 
 For odd rank-one twists the halving code is Reed–Muller. At four primes the eight generators have index 32. Higher divisions distinguish literal sums from parity words with an integral lift. Eighths can fail already on five vertices with the complete first graph.
+
+For three-row MR grids over GF(256) the upper bound 63 allows arbitrary global coefficients. The limit of 29 shared columns compares a wider grid to the specific 40-cap after normalization. The exact width is open here.
 
 ### COMB-PETERSEN-52
 
@@ -140449,6 +140451,20 @@ For odd rank-one twists the halving code is Reed–Muller. At four primes the ei
 
 **Verification limits:** The helper obstruction assumes injectivity and shared annihilator rows. Internal arithmetic comparison and manuscript review limits retained. The bounded pool multiplier at the infinite-product limit is open.
 
+### COMB-MR-GRID
+
+[Maximally recoverable three-row grids over GF(256)](combinatorics/MR_GRID.md)
+
+**Exact scope:** For linear three-row tensor-product grids over GF(256) with one local parity in each row and column and one global parity, the greatest MR width is between 40 and 63 inclusive. Any wider-than-40 example shares at most 29 normalized columns with the specified 40-cap grid.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Python 3.12.3 replay. All cycles at width 40, all 14 Walsh profiles at width 64, and the ten-column replacement obstruction. The cap comes from Edel and Bierbrauer. Exact optimum and priority unresolved.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -140489,9 +140505,13 @@ For odd rank-one twists the halving code is Reed–Muller. At four primes the ei
 | COMB-CUBE-COMPOSITIONS | claim | proved / complete | For a finite binary block partition with masses q and tilts r, the liminf rate is at least log₂(Z³/V)/(2n) in (2). For positive class tensors the supremum equals the optimized common-marginal entropy expression. | [combinatorics/HYPERCUBE.md](combinatorics/HYPERCUBE.md): Constant compositions and triple entropy; [../unpublished/hypercube-general-position/main.tex](../unpublished/hypercube-general-position/main.tex): composition, Lemma 7, class-count conditioning and lower bound |
 | COMB-SEPARATING-OUTSIDER | claim | proved / complete | For one outsider and fixed coalition law, (2) exactly optimizes (1). At length one, (3) reduces the q-symbol optimization to one real parameter. | [combinatorics/SEPARATING.md](combinatorics/SEPARATING.md): Proposition (Optimal outsider weight) |
 | COMB-SEPARATING-TYPES | claim | proved / complete | For fixed q,n,s,ℓ, the conditional failure exponent in (8) optimized over limiting compositions equals the supremum of (1) for each of the two conditions. | [combinatorics/SEPARATING.md](combinatorics/SEPARATING.md): Proposition (Exact common-type exponent) |
+| COMB-MR-GRID-CAP | claim | proved / complete | The specified 40-column grid over GF(256) is MR with one global parity. | [combinatorics/MR_GRID.md](combinatorics/MR_GRID.md): Proposition 6 |
+| COMB-MR-GRID-CERTIFICATE | claim | proved / complete | The dual bounds on the sum of T contradict the Walsh product identity for 64 triples. | [combinatorics/MR_GRID.md](combinatorics/MR_GRID.md): Lemma 5 and (5)–(6) |
 | COMB-SEPARATING-SINGLE | claim | proved / complete | For ℓ = 1, n = o(s), the supremum of (1) satisfies (5), its binary cover-free analogue and the stated q/s → ρ extension for ordinary separation. | [combinatorics/SEPARATING.md](combinatorics/SEPARATING.md): Theorem (Sharp coefficient for one outsider) and Corollary (Growing alphabet) |
 | COMB-UBC-MATCHINGS | claim | proved / partial | On even sets of transposition primes at 431, insert 3 exactly when the product is 1 modulo 4. The divided coefficient reads the corresponding principal determinant. New adjacency columns are uniform also within compatible fixed progressions in either residue class. | [../results/universal-binary-codes/main.tex](../results/universal-binary-codes/main.tex): thm:graph, Sections 2 and 6 |
 | GAP-COMB-BINARY-23-149 | gap | proved / complete | No binary code of length 23 and minimum distance at least ten has 149 words. | [combinatorics/BINARY_MOMENTS.md](combinatorics/BINARY_MOMENTS.md): Length 23 and Bounding the number of marks; [combinatorics/BINARY_SLICES.md](combinatorics/BINARY_SLICES.md): What remains at size 149; [../unpublished/binary-distance-ten/main.tex](../unpublished/binary-distance-ten/main.tex): Theorem 1, nonexistence of 149 words |
+| COMB-MR-GRID-REPLACEMENTS | claim | proved / complete | Any width ≥ 41 MR grid in this normalization retains at most 29 of the specified 40 columns, even with arbitrary new columns. | [combinatorics/MR_GRID.md](combinatorics/MR_GRID.md): Proposition 7 and (7) |
+| COMB-MR-GRID-UPPER | claim | proved / complete | Arbitrary global coefficients in a three-row MR tensor-product grid over GF(256) with one global check allow at most 63 columns. | [combinatorics/MR_GRID.md](combinatorics/MR_GRID.md): Theorem 1, deletion after Lemma 2 and Lemma 5 |
 | COMB-SEPARATING-GROUPS | claim | proved / complete | For fixed q and ℓ ≥ 2 and n = o(s), (7) gives the supremal leading coefficient of (1), with the stated binary cover-free analogue and scalar formula at ℓ = 2. | [combinatorics/SEPARATING.md](combinatorics/SEPARATING.md): Theorem (Sharp coefficient for two groups) and Corollary (A pair of outsiders) |
 | COMB-UBC-TWO-VERTICES | claim | proved / partial | For arbitrary real weights of magnitude at most one on the transposition primes up to X, the off-diagonal bilinear sum of the adjacency signs is O(X^(2−1/18)). | [../results/universal-binary-codes/main.tex](../results/universal-binary-codes/main.tex): lem:edges, Section 7.3, cubic characters and ninth moment |
 | COMB-UBC-UNIVERSAL | claim | proved / partial | A common moving prime and one squarefree reading per coordinate realize the uniform law on every labelled binary linear code. Through dimension h the independent costs are m(h,2) fixed primes for h at least three, and 2 ceil(3h/4) factors for h at least two. | [../results/universal-binary-codes/main.tex](../results/universal-binary-codes/main.tex): thm:main, Sections 1–3 |
@@ -140529,6 +140549,7 @@ For odd rank-one twists the halving code is Reed–Muller. At four primes the ei
 - **GAP-COMB-THETA-UNSELECTED-LIMIT** (mathematical; open): Can d/n tend to ∏_{j≥1}(1−2^(1−2j)) at positive lower rate with O(√n) fixed primes, one coefficient per coordinate and the exact uniform limiting law on the whole negative three-cycle family?
 - **GAP-COMB-INTERLACE-UNIVERSAL-DIVISORS** (mathematical; falsified): For every m≥5 at full qualification the invariant factors of the two-primary group over the even-product field depend only on m.
 - **GAP-COMB-UBC-PFAFFIAN-SELECTION** (mathematical; open): In the one-moving-prime model with m=O(√n), positive lower rate and bounded orders ≤s, is c≥j√(2k)−o(√k) necessary at limiting distance strictly above Eₛ,ⱼ up to Uⱼ of S9, for arbitrary supports and selection? In particular resolve the bands immediately above 105/256 and 3885/8192 for third bits without the affine input hypothesis.
+- **GAP-COMB-MR-GRID-WIDTH** (mathematical; open): What is the greatest width of a linear MR grid T_{3×n}(1,1,1) over GF(256)? The verified interval is 40 through 63. In particular, is width 41 attainable?
 
 Tracked obligations from the catalogue:
 
@@ -140555,6 +140576,7 @@ Tracked obligations from the catalogue:
 - **GAP-COMB-CT-FIXED-COUNTING-HEIGHT — mathematical; open.** [For k=binom(t,2), can one fixed ordered list of t vertices with O(k) bits per prime realize every actual first pairing matrix among the first O(2^k) eligible primes, with quantitative pointwise balance? The exact matching at the counting bound chooses vertices as a function of the sampled prime.](combinatorics/COMPLETE_PAIRING_HEIGHTS.md)
 - **GAP-COMB-THETA-UNSELECTED-LIMIT — mathematical; open.** [Can d/n tend to ∏_{j≥1}(1−2^(1−2j)) at positive lower rate with O(√n) fixed primes, one coefficient per coordinate and the exact uniform limiting law on the whole negative three-cycle family?](combinatorics/THETA_BALANCED_PFAFFIANS.md)
 - **GAP-COMB-UBC-PFAFFIAN-SELECTION — mathematical; open.** [In the one-moving-prime model with m=O(√n), positive lower rate and bounded orders ≤s, is c≥j√(2k)−o(√k) necessary at limiting distance strictly above Eₛ,ⱼ up to Uⱼ of S9, for arbitrary supports and selection? In particular resolve the bands immediately above 105/256 and 3885/8192 for third bits without the affine input hypothesis.](combinatorics/THETA_SELECTION.md)
+- **GAP-COMB-MR-GRID-WIDTH — mathematical; open.** [What is the greatest width of a linear MR grid T_{3×n}(1,1,1) over GF(256)? The verified interval is 40 through 63. In particular, is width 41 attainable?](combinatorics/MR_GRID.md)
 
 ## Formal verification
 

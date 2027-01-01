@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 25466 claim/source nodes, 20008 implication rules and 158 documented equivalence components. conditional: 316; falsified: 56; open: 1066; proved: 24028.
+The graph contains 25478 claim/source nodes, 20013 implication rules and 158 documented equivalence components. conditional: 316; falsified: 56; open: 1067; proved: 24039.
 
-The complete endpoint inventory contains 1282 records. Curated topic obligation lists omit 162 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 1283 records. Curated topic obligation lists omit 162 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -38,10 +38,10 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Dixmier and Weyl algebras | 33 | 8 | 2 | 23 | 1 | 11 |
 | Meridional rank | 26 | 3 | 3 | 20 | 4 | 4 |
 | Arithmetic fibres, discriminants and restricted-prime sums | 717 | 156 | 3 | 558 | 72 | 345 |
-| Combinatorics | 33 | 1 | 5 | 27 | 3 | 14 |
+| Combinatorics | 34 | 1 | 5 | 28 | 3 | 15 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
 | Set theory and determinacy | 6 | 0 | 0 | 6 | 0 | 3 |
-| **Distinct endpoints** | 1282 | 321 | 35 | 926 | 162 | 524 |
+| **Distinct endpoints** | 1283 | 321 | 35 | 927 | 162 | 525 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -15354,7 +15354,7 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
-**Computed obligation progress:** 4 falsified; 24 open.
+**Computed obligation progress:** 4 falsified; 25 open.
 
 Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.
 
@@ -15511,6 +15511,8 @@ For a preselected zero-offset pool at 431, clique counts on at most 2k vertices 
 For single higher bits with one moving prime and O(√n) fixed primes, random restrictions cost j√(2k) to leading order between successive rank probabilities at the rates of S6. Third bits cost one unit above 105/256 and two above 3885/8192 through the next threshold under S10. A common pair realizes planes, so general third bits reach 63/128 at two units. S9 gives unconditional sharp intervals. The intervening bands remain open for arbitrary selectors.
 
 For odd rank-one twists the halving code is Reed–Muller. At four primes the eight generators have index 32. Higher divisions distinguish literal sums from parity words with an integral lift. Eighths can fail already on five vertices with the complete first graph.
+
+For three-row MR grids over GF(256) the upper bound 63 allows arbitrary global coefficients. The limit of 29 shared columns compares a wider grid to the specific 40-cap after normalization. The exact width is open here.
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
@@ -15911,6 +15913,7 @@ For odd rank-one twists the halving code is Reed–Muller. At four primes the ei
 | [COMB-THETA-BALANCED-FOUR](combinatorics/THETA_BALANCED_PFAFFIANS.md) | proved | partial | none in declared routes |
 | [COMB-THETA-BALANCED-ORDERS](combinatorics/THETA_BALANCED_PFAFFIANS.md) | proved | partial | none in declared routes |
 | [COMB-THETA-BALANCED-CEILING](combinatorics/THETA_BALANCED_PFAFFIANS.md) | proved | partial | none in declared routes |
+| [COMB-MR-GRID](combinatorics/MR_GRID.md) | proved | complete | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -15925,6 +15928,7 @@ For odd rank-one twists the halving code is Reed–Muller. At four primes the ei
 | GAP-COMB-KEMPE-ADJACENT | mathematical | open | partial | Without a catalogue or the Four Colour Theorem, on every simple sphere triangulation after the small separator reductions with four-colourable contractions, find some edge of type 5,5 or 5,6 and a Kempe class of the double deletion containing both a transfer and a filling. | GAP-COMB-KEMPE-ADJACENT (open) |
 | GAP-COMB-KEMPE-PRESCRIBED | mathematical | falsified | complete | For every simple sphere triangulation and degree-five vertex, every trapped Kempe class on the deletion supplies at most three cuts whose sum extends to a first bit of a proper four-colouring. | none in declared routes |
 | GAP-COMB-KERNEL-AFFINE | mathematical | open | partial | Can uniform four-prime readings on one affine restriction and O(√n) primes attain every 0<R<min(1/2,1−H₂(δ)) for 0<δ<1/2 with full affine span and trivial translation kernel? | GAP-COMB-KERNEL-AFFINE (open) |
+| GAP-COMB-MR-GRID-WIDTH | mathematical | open | partial | What is the greatest width of a linear MR grid T_{3×n}(1,1,1) over GF(256)? The verified interval is 40 through 63. In particular, is width 41 attainable? | GAP-COMB-MR-GRID-WIDTH (open) |
 | GAP-COMB-ODD-SIGNED-FORM | mathematical | open | partial | For each odd prime ℓ find a fixed half-integral-weight form and a cyclic twist prime set as in the localization theorem, with a fixed squarefree multiplier and predetermined separable normalizations satisfying both orientation tests, expansion (5) and conditional balance on every finite pool. | GAP-COMB-ODD-SIGNED-FORM (open) |
 | GAP-COMB-PAIRING-STRICT | mathematical | open | partial | For simple sphere triangulations of order at least nine prove 60L>P without invoking the Four Colour Theorem or an unavoidable catalogue. L is the rank-four star sum and P counts labelled Petersen maps on the dual. | GAP-COMB-PAIRING-STRICT (open) |
 | GAP-COMB-PARITY-CYCLE | mathematical | falsified | complete | In the cubic dual of every simple sphere triangulation, if a perfect matching has exactly two odd complementary cycles joined by a specified matching edge, some alternating cycle through that edge exchanges the matching to one with only even complementary cycles. | none in declared routes |
@@ -16473,7 +16477,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 86 routes (610 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 86 routes (622 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

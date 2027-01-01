@@ -405,8 +405,9 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Eight translations attain 105/256 on all negative three-cycle primes | Internal result | proved | [Source](THETA_BALANCED_PFAFFIANS.md) |
 | One positive rate for all fixed Pfaffian orders without rejection | Internal result | proved | [Source](THETA_BALANCED_PFAFFIANS.md) |
 | Sharp distance ceilings and the cost of shared helper rows | Internal result | proved | [Source](THETA_BALANCED_PFAFFIANS.md) |
+| Maximally recoverable three-row grids over GF(256) | Internal result | proved | [Source](MR_GRID.md) |
 
-**Computed obligations:** 24 unresolved; 4 resolved within their exact scope.
+**Computed obligations:** 25 unresolved; 4 resolved within their exact scope.
 
 
 Scope limits:
@@ -489,6 +490,7 @@ Scope limits:
 - For a preselected zero-offset pool at 431, clique counts on at most 2k vertices give two possible maximal qualifying sizes near k=2log₂ M−2log₂log₂ M+O(1) in the stated ranges. Almost every eligible q gives rank zero with exact two-primary order in degree 2^(√((log₂ X)/2)+O(1)) on Dedekind GRH with O(M²)-bit primes. Unconditional constructions give shorter prefixes or degree 2^(√(log₂ X)+O(1)) on specially chosen blocks with much larger allowed heights. Prior choice by itself is insufficient.
 - For single higher bits with one moving prime and O(√n) fixed primes, random restrictions cost j√(2k) to leading order between successive rank probabilities at the rates of S6. Third bits cost one unit above 105/256 and two above 3885/8192 through the next threshold under S10. A common pair realizes planes, so general third bits reach 63/128 at two units. S9 gives unconditional sharp intervals. The intervening bands remain open for arbitrary selectors.
 - For odd rank-one twists the halving code is Reed–Muller. At four primes the eight generators have index 32. Higher divisions distinguish literal sums from parity words with an integral lift. Eighths can fail already on five vertices with the complete first graph.
+- For three-row MR grids over GF(256) the upper bound 63 allows arbitrary global coefficients. The limit of 29 shared columns compares a wider grid to the specific 40-cap after normalization. The exact width is open here.
 
 Tracked obligations (computed states):
 
@@ -515,5 +517,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [For k=binom(t,2), can one fixed ordered list of t vertices with O(k) bits per prime realize every actual first pairing matrix among the first O(2^k) eligible primes, with quantitative pointwise balance? The exact matching at the counting bound chooses vertices as a function of the sampled prime.](COMPLETE_PAIRING_HEIGHTS.md) — GAP-COMB-CT-FIXED-COUNTING-HEIGHT
 - **mathematical / open:** [Can d/n tend to ∏_{j≥1}(1−2^(1−2j)) at positive lower rate with O(√n) fixed primes, one coefficient per coordinate and the exact uniform limiting law on the whole negative three-cycle family?](THETA_BALANCED_PFAFFIANS.md) — GAP-COMB-THETA-UNSELECTED-LIMIT
 - **mathematical / open:** [In the one-moving-prime model with m=O(√n), positive lower rate and bounded orders ≤s, is c≥j√(2k)−o(√k) necessary at limiting distance strictly above Eₛ,ⱼ up to Uⱼ of S9, for arbitrary supports and selection? In particular resolve the bands immediately above 105/256 and 3885/8192 for third bits without the affine input hypothesis.](THETA_SELECTION.md) — GAP-COMB-UBC-PFAFFIAN-SELECTION
+- **mathematical / open:** [What is the greatest width of a linear MR grid T_{3×n}(1,1,1) over GF(256)? The verified interval is 40 through 63. In particular, is width 41 attainable?](MR_GRID.md) — GAP-COMB-MR-GRID-WIDTH
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

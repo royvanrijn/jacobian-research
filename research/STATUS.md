@@ -9424,7 +9424,7 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 
 [Topic guide](combinatorics/README.md)
 
-**Computed obligations:** 24 unresolved; 4 resolved within their exact scope.
+**Computed obligations:** 25 unresolved; 4 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -9825,6 +9825,7 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | [Eight translations attain 105/256 on all negative three-cycle primes](combinatorics/THETA_BALANCED_PFAFFIANS.md) | proved | proved | At 431, one third-layer coefficient per coordinate, O(√n) fixed primes and every q in the negative three-cycle family give an injective nonlinear encoding of all alternating forms with rate tending to 1/128 and d/n→105/256. The limiting prime law at each length is exactly uniform, also in compatible progressions. Eight offsets are necessary and sufficient for exact local half disagreement on every rank-two step in dimension four. |
 | [One positive rate for all fixed Pfaffian orders without rejection](combinatorics/THETA_BALANCED_PFAFFIANS.md) | proved | proved | At 431 on the entire negative three-cycle family, rate 2⁻²¹ and d/n=Δₛ+o(1) hold with 4≤2s≤log₂ t, t maximal with binom(t,2)≤2⁻²¹n, exactly uniform limiting words, one coefficient per coordinate, O(√n) factors per reading and O(4ˢ√n) fixed primes. Each fixed order has a square-root pool. For any u(n)→∞, the infinite product is attained with O(u(n)√n) fixed primes. |
 | [Sharp distance ceilings and the cost of shared helper rows](combinatorics/THETA_BALANCED_PFAFFIANS.md) | proved | proved | For exact uniform limiting words of positive lower rate on all negative three-cycle primes, with O(√n) fixed P₁ vertices and arbitrary integrally normalized even supports, d/n≤meanᵢ Δ_{sᵢ}+o(1). For injective encoders using shared annihilator rows on the full t-dimensional core, fixed-order optimal distance needs (4ˢ−o(1))t rows, sufficient to leading order. At the infinite-product limit O(t) rows force mean codimension o(t). |
+| [Maximally recoverable three-row grids over GF(256)](combinatorics/MR_GRID.md) | proved | proved | For linear three-row tensor-product grids over GF(256) with one local parity in each row and column and one global parity, the greatest MR width is between 40 and 63 inclusive. Any wider-than-40 example shares at most 29 normalized columns with the specified 40-cap grid. |
 
 Tracked obligations (computed states):
 
@@ -9851,6 +9852,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [For k=binom(t,2), can one fixed ordered list of t vertices with O(k) bits per prime realize every actual first pairing matrix among the first O(2^k) eligible primes, with quantitative pointwise balance? The exact matching at the counting bound chooses vertices as a function of the sampled prime.](combinatorics/COMPLETE_PAIRING_HEIGHTS.md) — GAP-COMB-CT-FIXED-COUNTING-HEIGHT
 - **mathematical / open:** [Can d/n tend to ∏_{j≥1}(1−2^(1−2j)) at positive lower rate with O(√n) fixed primes, one coefficient per coordinate and the exact uniform limiting law on the whole negative three-cycle family?](combinatorics/THETA_BALANCED_PFAFFIANS.md) — GAP-COMB-THETA-UNSELECTED-LIMIT
 - **mathematical / open:** [In the one-moving-prime model with m=O(√n), positive lower rate and bounded orders ≤s, is c≥j√(2k)−o(√k) necessary at limiting distance strictly above Eₛ,ⱼ up to Uⱼ of S9, for arbitrary supports and selection? In particular resolve the bands immediately above 105/256 and 3885/8192 for third bits without the affine input hypothesis.](combinatorics/THETA_SELECTION.md) — GAP-COMB-UBC-PFAFFIAN-SELECTION
+- **mathematical / open:** [What is the greatest width of a linear MR grid T_{3×n}(1,1,1) over GF(256)? The verified interval is 40 through 63. In particular, is width 41 attainable?](combinatorics/MR_GRID.md) — GAP-COMB-MR-GRID-WIDTH
 
 ## Formal verification
 

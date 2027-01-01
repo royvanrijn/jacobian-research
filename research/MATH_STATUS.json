@@ -215735,6 +215735,41 @@
               "expression": "∏_{j≥1}(1−2^(1−2j))"
             }
           ]
+        },
+        {
+          "id": "COMB-MR-GRID",
+          "title": "Maximally recoverable three-row grids over GF(256)",
+          "scope": "For linear three-row tensor-product grids over GF(256) with one local parity in each row and column and one global parity, the greatest MR width is between 40 and 63 inclusive. Any wider-than-40 example shares at most 29 normalized columns with the specified 40-cap grid.",
+          "state": "proved",
+          "proof_type": "written+exact_certificate",
+          "canonical_source": "combinatorics/MR_GRID.md",
+          "checker": "combinatorics/replay/check_grid_walsh.py",
+          "artifact_hash": "sha256:b809c7c90dc45abae5d4e5ec145c4e635ea1863735b48325b1678c11a773ef7e",
+          "additional_checkers": [
+            {
+              "path": "combinatorics/replay/check_grid_cap.py",
+              "sha256": "5d1de0b2d0e3c5fe2e4708e4628edbb0ebe7f28158bb712902dbb3cb1b8c8b40",
+              "locator": "cycles and replacements"
+            }
+          ],
+          "evidence": [
+            "combinatorics/replay/check_grid_walsh.py",
+            "combinatorics/replay/check_grid_cap.py"
+          ],
+          "dependency_coverage": "complete",
+          "verification_note": "Internal Python 3.12.3 replay. All cycles at width 40, all 14 Walsh profiles at width 64, and the ten-column replacement obstruction. The cap comes from Edel and Bierbrauer. Exact optimum and priority unresolved.",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "sources": [
+            {
+              "path": "combinatorics/MR_GRID.md",
+              "sha256": "e2418553ee7eff0454bb394e7c7f8e6c12ee6c6fc766aa467b980cd021e65c02",
+              "locator": "Theorem 1 and Propositions 6–7, with Lemmas 2, 4 and 5"
+            }
+          ],
+          "bounds": []
         }
       ],
       "open_questions": [
@@ -215875,6 +215910,12 @@
           "kind": "mathematical",
           "question": "In the one-moving-prime model with m=O(√n), positive lower rate and bounded orders ≤s, is c≥j√(2k)−o(√k) necessary at limiting distance strictly above Eₛ,ⱼ up to Uⱼ of S9, for arbitrary supports and selection? In particular resolve the bands immediately above 105/256 and 3885/8192 for third bits without the affine input hypothesis.",
           "source": "combinatorics/THETA_SELECTION.md"
+        },
+        {
+          "node": "GAP-COMB-MR-GRID-WIDTH",
+          "kind": "mathematical",
+          "question": "What is the greatest width of a linear MR grid T_{3×n}(1,1,1) over GF(256)? The verified interval is 40 through 63. In particular, is width 41 attainable?",
+          "source": "combinatorics/MR_GRID.md"
         }
       ],
       "gap_ids": [
@@ -215905,7 +215946,8 @@
         "GAP-COMB-CT-FIXED-COUNTING-HEIGHT",
         "GAP-COMB-THETA-UNSELECTED-LIMIT",
         "GAP-COMB-INTERLACE-UNIVERSAL-DIVISORS",
-        "GAP-COMB-UBC-PFAFFIAN-SELECTION"
+        "GAP-COMB-UBC-PFAFFIAN-SELECTION",
+        "GAP-COMB-MR-GRID-WIDTH"
       ],
       "scope_notes": [
         "Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.",
@@ -215985,7 +216027,8 @@
         "One moving prime gives quantum stabilizer codes up to the Gilbert–Varshamov rate. Fix the binary code first. At 431 the full pairing and the pair readings each work on any edgeless pool, with relative success density tending to one. The shorter simultaneous cutoff uses Dedekind GRH.",
         "For a preselected zero-offset pool at 431, clique counts on at most 2k vertices give two possible maximal qualifying sizes near k=2log₂ M−2log₂log₂ M+O(1) in the stated ranges. Almost every eligible q gives rank zero with exact two-primary order in degree 2^(√((log₂ X)/2)+O(1)) on Dedekind GRH with O(M²)-bit primes. Unconditional constructions give shorter prefixes or degree 2^(√(log₂ X)+O(1)) on specially chosen blocks with much larger allowed heights. Prior choice by itself is insufficient.",
         "For single higher bits with one moving prime and O(√n) fixed primes, random restrictions cost j√(2k) to leading order between successive rank probabilities at the rates of S6. Third bits cost one unit above 105/256 and two above 3885/8192 through the next threshold under S10. A common pair realizes planes, so general third bits reach 63/128 at two units. S9 gives unconditional sharp intervals. The intervening bands remain open for arbitrary selectors.",
-        "For odd rank-one twists the halving code is Reed–Muller. At four primes the eight generators have index 32. Higher divisions distinguish literal sums from parity words with an integral lift. Eighths can fail already on five vertices with the complete first graph."
+        "For odd rank-one twists the halving code is Reed–Muller. At four primes the eight generators have index 32. Higher divisions distinguish literal sums from parity words with an integral lift. Eighths can fail already on five vertices with the complete first graph.",
+        "For three-row MR grids over GF(256) the upper bound 63 allows arbitrary global coefficients. The limit of 29 shared columns compares a wider grid to the specific 40-cap after normalization. The exact width is open here."
       ]
     },
     {
@@ -599970,6 +600013,242 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "COMB-MR-GRID-CYCLES",
+        "title": "One global check and tricolored sum-free triples",
+        "scope": "For three rows and n ≥ 2 with nonzero tensor-product local weights in GF(256), MR is equivalent to (1) on the three row differences. Subfamilies preserve (1).",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/MR_GRID.md",
+            "sha256": "e2418553ee7eff0454bb394e7c7f8e6c12ee6c6fc766aa467b980cd021e65c02",
+            "locator": "Lemma 2 and its spanning forest proof"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "COMB-MR-GRID-COLLISIONS",
+        "title": "A collision bound for binary additive matchings",
+        "scope": "For n ≥ 2 tricolored sum-free triples in a binary vector space of size q, 4n² ≤ q(n+3). At q = 256 this gives n ≤ 66.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/MR_GRID.md",
+            "sha256": "e2418553ee7eff0454bb394e7c7f8e6c12ee6c6fc766aa467b980cd021e65c02",
+            "locator": "Proposition 3, common differences and pair sums"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "Size of a tricolored sum-free set",
+            "domain": "Binary vector space of order q, size n ≥ 2",
+            "units": "triples",
+            "sense": "upper",
+            "expression": "(q + sqrt(q² + 48q))/8"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "COMB-MR-GRID-WALSH",
+        "title": "Walsh weights modulo four and restricted second moments",
+        "scope": "For 64 tricolored sum-free triples in F₂⁸ the three half-magnitudes obey (3), (4), the product bound and the fourteen linear and quadratic support profiles.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/MR_GRID.md",
+            "sha256": "e2418553ee7eff0454bb394e7c7f8e6c12ee6c6fc766aa467b980cd021e65c02",
+            "locator": "Lemma 4, including the minimum weight argument"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "SRC-COMB-MR-GRID-CERTIFICATE",
+        "title": "Fourteen exact Walsh inequalities",
+        "scope": "Every eligible residue triple satisfies (5), and the sum estimate (6) is strictly below 30720d on each of the 14 profiles.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_grid_walsh.py",
+            "sha256": "b809c7c90dc45abae5d4e5ec145c4e635ea1863735b48325b1678c11a773ef7e",
+            "locator": "CERTIFICATE, profiles, allowed, verify and main"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "COMB-MR-GRID-CERTIFICATE",
+        "title": "No size-64 tricolored sum-free set in eight binary dimensions",
+        "scope": "The dual bounds on the sum of T contradict the Walsh product identity for 64 triples.",
+        "topic": "combinatorics",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/MR_GRID.md",
+            "sha256": "e2418553ee7eff0454bb394e7c7f8e6c12ee6c6fc766aa467b980cd021e65c02",
+            "locator": "Lemma 5 and (5)–(6)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "COMB-MR-GRID-UPPER",
+        "title": "At most 63 columns for general byte coefficients",
+        "scope": "Arbitrary global coefficients in a three-row MR tensor-product grid over GF(256) with one global check allow at most 63 columns.",
+        "topic": "combinatorics",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/MR_GRID.md",
+            "sha256": "e2418553ee7eff0454bb394e7c7f8e6c12ee6c6fc766aa467b980cd021e65c02",
+            "locator": "Theorem 1, deletion after Lemma 2 and Lemma 5"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "Maximum MR width",
+            "domain": "Linear tensor-product T_{3×n}(1,1,1) over GF(256) with arbitrary global coefficients",
+            "units": "columns",
+            "sense": "upper",
+            "value": 63
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "SRC-COMB-MR-GRID-CAP",
+        "title": "Byte labels of the affine 40-cap",
+        "scope": "The packed 40 points give columns (p,Wp,0) with no zero rectangle or six-cycle.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_grid_cap.py",
+            "sha256": "5d1de0b2d0e3c5fe2e4708e4628edbb0ebe7f28158bb712902dbb3cb1b8c8b40",
+            "locator": "cap, columns, cycles and negative controls in main"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "COMB-MR-GRID-CAP",
+        "title": "Forty columns from an affine cap",
+        "scope": "The specified 40-column grid over GF(256) is MR with one global parity.",
+        "topic": "combinatorics",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/MR_GRID.md",
+            "sha256": "e2418553ee7eff0454bb394e7c7f8e6c12ee6c6fc766aa467b980cd021e65c02",
+            "locator": "Proposition 6"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "Maximum MR width",
+            "domain": "Linear tensor-product T_{3×n}(1,1,1) over GF(256) with arbitrary global coefficients",
+            "units": "columns",
+            "sense": "lower",
+            "value": 40
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "SRC-COMB-MR-GRID-REPLACEMENTS",
+        "title": "Finite secant covers and pair compatibility",
+        "scope": "The 117 covering representatives in the cap checker give 3,076,832 visits through size ten and no surviving clique of the required size.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_grid_cap.py",
+            "sha256": "5d1de0b2d0e3c5fe2e4708e4628edbb0ebe7f28158bb712902dbb3cb1b8c8b40",
+            "locator": "permutations, secants, seeds, deletions, possible and replacements"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "COMB-MR-GRID-REPLACEMENTS",
+        "title": "Ten replacements cannot improve the 40-cap",
+        "scope": "Any width ≥ 41 MR grid in this normalization retains at most 29 of the specified 40 columns, even with arbitrary new columns.",
+        "topic": "combinatorics",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/MR_GRID.md",
+            "sha256": "e2418553ee7eff0454bb394e7c7f8e6c12ee6c6fc766aa467b980cd021e65c02",
+            "locator": "Proposition 7 and (7)"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "Shared normalized columns",
+            "domain": "Width ≥ 41 MR grid T_{3×n}(1,1,1) over GF(256) compared with the specified packed 40-cap",
+            "sense": "upper",
+            "value": 29,
+            "units": "columns"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "GAP-COMB-MR-GRID-WIDTH",
+        "title": "Exact MR width over a byte",
+        "scope": "What is the greatest width of a linear MR grid T_{3×n}(1,1,1) over GF(256)? The verified interval is 40 through 63. In particular, is width 41 attainable?",
+        "topic": "combinatorics",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "combinatorics/MR_GRID.md",
+            "sha256": "e2418553ee7eff0454bb394e7c7f8e6c12ee6c6fc766aa467b980cd021e65c02",
+            "locator": "Replay and remaining question"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "next_action": "Seek a 41-column matching outside the ten-replacement neighborhood, or exploit simultaneous restrictions on Walsh frequencies to exclude width 63."
       }
     ],
     "implications": [
@@ -920297,6 +920576,88 @@
           "locator": "Example (Ternary four-member coalition), (5), (7), Corollary (A pair of outsiders) and (8)"
         },
         "assessment": "The rational trial supplies the finite lower bound. Combining the coefficient results with the common-type exponent gives ceilings only for this deletion calculation."
+      },
+      {
+        "id": "RULE-COMB-MR-GRID-CERTIFICATE",
+        "premises": [
+          "COMB-MR-GRID-WALSH",
+          "SRC-COMB-MR-GRID-CERTIFICATE"
+        ],
+        "conclusion": "COMB-MR-GRID-CERTIFICATE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/MR_GRID.md",
+          "sha256": "e2418553ee7eff0454bb394e7c7f8e6c12ee6c6fc766aa467b980cd021e65c02",
+          "locator": "Lemma 5"
+        },
+        "assessment": "Use the moment bounds with nonnegative costs and the profile lower weights with nonnegative discounts. Every cleared inequality is strict after summation."
+      },
+      {
+        "id": "RULE-COMB-MR-GRID-UPPER",
+        "premises": [
+          "COMB-MR-GRID-CYCLES",
+          "COMB-MR-GRID-CERTIFICATE"
+        ],
+        "conclusion": "COMB-MR-GRID-UPPER",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/MR_GRID.md",
+          "sha256": "e2418553ee7eff0454bb394e7c7f8e6c12ee6c6fc766aa467b980cd021e65c02",
+          "locator": "Excluding 64 by Walsh coefficients"
+        },
+        "assessment": "Keep any 64 columns of a putative wider matching and apply the exclusion."
+      },
+      {
+        "id": "RULE-COMB-MR-GRID-CAP",
+        "premises": [
+          "COMB-MR-GRID-CYCLES",
+          "SRC-COMB-MR-GRID-CAP"
+        ],
+        "conclusion": "COMB-MR-GRID-CAP",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/MR_GRID.md",
+          "sha256": "e2418553ee7eff0454bb394e7c7f8e6c12ee6c6fc766aa467b980cd021e65c02",
+          "locator": "Proposition 6"
+        },
+        "assessment": "Use the packed coordinates as binary labels and apply the cycle test."
+      },
+      {
+        "id": "RULE-COMB-MR-GRID-REPLACEMENTS",
+        "premises": [
+          "COMB-MR-GRID-CAP",
+          "COMB-MR-GRID-CYCLES",
+          "SRC-COMB-MR-GRID-REPLACEMENTS"
+        ],
+        "conclusion": "COMB-MR-GRID-REPLACEMENTS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/MR_GRID.md",
+          "sha256": "e2418553ee7eff0454bb394e7c7f8e6c12ee6c6fc766aa467b980cd021e65c02",
+          "locator": "Proposition 7, steps 1–3"
+        },
+        "assessment": "Every extension deletes a secant cover. Reduce the cover by verified affine maps, test supersets, and require pair compatibility with retained columns."
+      },
+      {
+        "id": "RULE-COMB-MR-GRID",
+        "premises": [
+          "COMB-MR-GRID-CAP",
+          "COMB-MR-GRID-UPPER",
+          "COMB-MR-GRID-REPLACEMENTS"
+        ],
+        "conclusion": "COMB-MR-GRID",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/MR_GRID.md",
+          "sha256": "e2418553ee7eff0454bb394e7c7f8e6c12ee6c6fc766aa467b980cd021e65c02",
+          "locator": "Theorem 1"
+        },
+        "assessment": "Combine the certified construction, unrestricted upper bound and separate restriction on sharing columns."
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1086433,6 +1086794,114 @@
               "role": "context",
               "nodes": [
                 "COMB-SEPARATING-SINGLE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-MR-GRID-BDG",
+          "title": "Improved Constructions and Lower Bounds for Maximally Recoverable Grid Codes",
+          "citation": "J. Brakensiek, M. Dhar and S. Gopi, arXiv:2509.15013v2, Theorems 13 and 17.",
+          "identifiers": {
+            "arxiv": "2509.15013"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2509.15013v2#page=8"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected the binary blocks for power-of-two width and the odd-field hypothesis on arithmetic progressions.",
+          "uses": [
+            {
+              "path": "combinatorics/MR_GRID.md",
+              "locator": "What the literature supplies",
+              "role": "context",
+              "nodes": [
+                "COMB-MR-GRID",
+                "COMB-MR-GRID-CAP"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-MR-GRID-KURZ",
+          "title": "An Unbounded Characteristic Gap for Maximally Recoverable Grid Codes",
+          "citation": "J. Kurz, arXiv:2612.39280v1, §§1.1 and 2, Theorems 1 and 2, Figure 2(b).",
+          "identifiers": {
+            "arxiv": "2612.39280"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2612.39280v1#page=2"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected normalization, the cycle criterion, the TCSF observation and finite versus asymptotic scope. The separate preprint [11] remains unchecked.",
+          "uses": [
+            {
+              "path": "combinatorics/MR_GRID.md",
+              "locator": "What the literature supplies",
+              "role": "context",
+              "nodes": [
+                "COMB-MR-GRID",
+                "COMB-MR-GRID-CYCLES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-MR-GRID-KLEINBERG",
+          "title": "A nearly tight upper bound on tri-colored sum-free sets in characteristic 2",
+          "citation": "R. Kleinberg, arXiv:1605.08416v1, Theorem 1.",
+          "identifiers": {
+            "arxiv": "1605.08416"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1605.08416v1#page=2"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected the target set definition, degree cutoff and rank proof. The p = 2, dimension-eight estimate is 111.",
+          "uses": [
+            {
+              "path": "combinatorics/MR_GRID.md",
+              "locator": "What the literature supplies",
+              "role": "context",
+              "nodes": [
+                "COMB-MR-GRID-UPPER",
+                "COMB-MR-GRID-COLLISIONS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-MR-GRID-CAP",
+          "title": "The largest cap in AG(4,4) and its uniqueness",
+          "citation": "Y. Edel and J. Bierbrauer, Designs, Codes and Cryptography 29 (2003), 99–104, §2, Lemma 3 and Theorems 1–2.",
+          "identifiers": {
+            "doi": "10.1023/A:1024144223076"
+          },
+          "urls": [
+            "https://www.yvesedel.de/Papers/a40cap.pdf"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected the coordinate formula, affine maps and scope of the cap classification. The grid proof rechecks the used actions and point set directly.",
+          "uses": [
+            {
+              "path": "combinatorics/MR_GRID.md",
+              "locator": "What the literature supplies",
+              "role": "context",
+              "nodes": [
+                "COMB-MR-GRID-CAP",
+                "COMB-MR-GRID-REPLACEMENTS"
               ]
             }
           ]
@@ -1486685,6 +1487154,140 @@
           "dependencies": [],
           "gaps": [],
           "explanation": "Rational rate and ratio checks, polynomial identity and small tests of the witness inequality.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/MR_GRID.md",
+          "sha256": "e2418553ee7eff0454bb394e7c7f8e6c12ee6c6fc766aa467b980cd021e65c02",
+          "role": "proof",
+          "claims": [
+            "COMB-MR-GRID",
+            "COMB-MR-GRID-CYCLES",
+            "COMB-MR-GRID-COLLISIONS",
+            "COMB-MR-GRID-WALSH",
+            "COMB-MR-GRID-CERTIFICATE",
+            "COMB-MR-GRID-UPPER",
+            "COMB-MR-GRID-CAP",
+            "COMB-MR-GRID-REPLACEMENTS"
+          ],
+          "dependencies": [
+            "SRC-COMB-MR-GRID-CERTIFICATE",
+            "SRC-COMB-MR-GRID-CAP",
+            "SRC-COMB-MR-GRID-REPLACEMENTS"
+          ],
+          "gaps": [
+            "GAP-COMB-MR-GRID-WIDTH"
+          ],
+          "explanation": "Cycle reduction, collision and Walsh bounds, packed cap and obstruction to replacing up to ten columns.",
+          "statements": [
+            {
+              "locator": "Theorem 1 (width).** Let $N$ be the greatest width of a linear maximally",
+              "kind": "theorem",
+              "line": 2,
+              "title": "Theorem 1 (width).** Let $N$ be the greatest width of a linear maximally",
+              "nodes": [
+                "COMB-MR-GRID"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma 2 (cycle criterion).** Use one tensor-product local check per row",
+              "kind": "lemma",
+              "line": 47,
+              "title": "Lemma 2 (cycle criterion).** Use one tensor-product local check per row",
+              "nodes": [
+                "COMB-MR-GRID-CYCLES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition 3 (pair sums).** For (1) of size $n\\ge2$ in a binary vector",
+              "kind": "proposition",
+              "line": 81,
+              "title": "Proposition 3 (pair sums).** For (1) of size $n\\ge2$ in a binary vector",
+              "nodes": [
+                "COMB-MR-GRID-COLLISIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma 4 (Walsh constraints).** At width 64, summing over nonzero $f$,",
+              "kind": "lemma",
+              "line": 120,
+              "title": "Lemma 4 (Walsh constraints).** At width 64, summing over nonzero $f$,",
+              "nodes": [
+                "COMB-MR-GRID-WALSH"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma 5 (integer certificate).** For every profile the constraints",
+              "kind": "lemma",
+              "line": 173,
+              "title": "Lemma 5 (integer certificate).** For every profile the constraints",
+              "nodes": [
+                "COMB-MR-GRID-CERTIFICATE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition 6 (construction).** The following labels give 40 columns",
+              "kind": "proposition",
+              "line": 206,
+              "title": "Proposition 6 (construction).** The following labels give 40 columns",
+              "nodes": [
+                "COMB-MR-GRID-CAP"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition 7 (replacement obstruction).** A family satisfying (1) of",
+              "kind": "proposition",
+              "line": 230,
+              "title": "Proposition 7 (replacement obstruction).** A family satisfying (1) of",
+              "nodes": [
+                "COMB-MR-GRID-REPLACEMENTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question.** What is $N$ between 40 and 63? A width-41 witness",
+              "kind": "open question",
+              "line": 296,
+              "title": "Open question.** What is $N$ between 40 and 63? A width-41 witness",
+              "nodes": [
+                "GAP-COMB-MR-GRID-WIDTH"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_grid_cap.py",
+          "sha256": "5d1de0b2d0e3c5fe2e4708e4628edbb0ebe7f28158bb712902dbb3cb1b8c8b40",
+          "role": "evidence",
+          "claims": [
+            "SRC-COMB-MR-GRID-CAP",
+            "COMB-MR-GRID-CAP",
+            "SRC-COMB-MR-GRID-REPLACEMENTS",
+            "COMB-MR-GRID-REPLACEMENTS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Byte construction, exhaustive cycle checks, verified symmetries, deletion enumeration and clique test.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/replay/check_grid_walsh.py",
+          "sha256": "b809c7c90dc45abae5d4e5ec145c4e635ea1863735b48325b1678c11a773ef7e",
+          "role": "evidence",
+          "claims": [
+            "SRC-COMB-MR-GRID-CERTIFICATE",
+            "COMB-MR-GRID-CERTIFICATE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Fourteen rows of integer multipliers and exact pointwise and summed inequalities.",
           "statements": []
         }
       ]

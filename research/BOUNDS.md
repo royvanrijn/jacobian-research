@@ -2638,6 +2638,10 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | ARITH-K3-PERIOD-AREA | proved | pullback degree of the period embedding | algebraic maps from smooth connected curves to the level-three K3 period quotient; {"p": "genus of completion", "s": "geometric punctures", "w": "weight in (9)"} | upper: w max(0,2p−2+s) |  |
 | ARITH-HECKE-SYMMETRIC-SPAN | proved | rank needed for a saturated lattice of approximations | HI2, p prime, n≥0, m≥1 integral, all matrices in M₂(ℤₚ) | upper: (p³+p²+p+1)m² |  |
 | ARITH-FROBENIUS-TRACE-MATCHING | proved | upper natural and upper Dirichlet density of exact trace agreement | Corollary 1.2, irreducible without descent and arbitrary algebraic data | upper: 1−\|S\|/\|Φ\| ≤ 1−1/d² |  |
+| COMB-MR-GRID-COLLISIONS | proved | Size of a tricolored sum-free set | Binary vector space of order q, size n ≥ 2 | upper: (q + sqrt(q² + 48q))/8 |  |
+| COMB-MR-GRID-UPPER | proved | Maximum MR width | Linear tensor-product T_{3×n}(1,1,1) over GF(256) with arbitrary global coefficients | upper: 63 |  |
+| COMB-MR-GRID-CAP | proved | Maximum MR width | Linear tensor-product T_{3×n}(1,1,1) over GF(256) with arbitrary global coefficients | lower: 40 |  |
+| COMB-MR-GRID-REPLACEMENTS | proved | Shared normalized columns | Width ≥ 41 MR grid T_{3×n}(1,1,1) over GF(256) compared with the specified packed 40-cap | upper: 29 |  |
 
 ## Comparable improvements
 
