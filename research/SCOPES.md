@@ -134410,6 +134410,8 @@ When the first bit vanishes identically, the next bit reads every binary linear 
 
 For codes chosen by puncturing the binary Grassmannian, a single pivot gives the Gilbert–Varshamov rate through limiting distance 3/8 with O(√n) fixed primes and one moving prime. In this positive-rate regime half the admissible primes is optimal for uniform linear codes. The 3/8 ceiling allows nonlinear codes at any selection density bounded below.
 
+For three-cycle primes q ≡ 3 mod 4, three-prime coefficients give the uniform alternating form and five-prime coefficients give its quadratic Pfaffians on a suitable pool. No pivot is needed. The absolute density 1/6 is sharp for the full raw entry matrix with at least four labels. The half-density result for Grassmann codes uses moving transpositions.
+
 For single second bits with one moving prime and O(√n) fixed primes, put bⱼ=(1−4⁻ʲ)/2. At bₛ<δ≤bₛ₊₁ and any positive rate R≤1−H₂(δ), the least leading cost −log₂(density) is s√(2Rn) for limiting distance at least δ. Requiring d≥ceil(δn) shifts equality to the next step. The converse allows nonlinear uniform outputs and arbitrary selectors.
 
 The dimension-eleven minimum lies between 33 and 35. Length 33 requires an odd word. Below 35 a projective example must have trivial coordinate automorphism group. Both marked lengths require minimum words meeting in five positions. The maximum number of zero-sum cliques through an edge is at most ten, and at least two at marked length 34.
@@ -137181,6 +137183,76 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 **Current blockers:** none in declared routes.
 
 **Verification limits:** The square-root error is an implication under GRH. The unconditional bound has effective constants without numerical onset.
+
+### COMB-CT-SIGNED-THREE-CYCLES
+
+[Signed three-cycle twists preserve the marked spaces at 431](combinatorics/THETA_THREE_CYCLES.md)
+
+**Exact scope:** For q any odd good three-cycle prime use q*=(-1/q)q. For every fixed support of transpositions 1 mod 4 the marked two-Selmer kernel is unchanged and the changes of first pairings agree on intersections. On m nonadjacent vertices all entries are jointly uniform in every compatible fixed progression. A field for b independent parities retaining residual action and all cocycles has degree 6·4^m·2^b, doubled with i.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses Morgan’s local calculation at the moving place. At two, 431, infinity and old vertices keep the primitive term and absorb the local characters. Substitution in the finite counts retains the distinct unconditional and GRH hypotheses.
+
+### COMB-THETA-THREE-CYCLE-PFAFFIANS
+
+[Three-prime entries and five-prime Pfaffians without a pivot](combinatorics/THETA_THREE_CYCLES.md)
+
+**Exact scope:** On all good three-cycle primes q ≡ 3 mod 4 the bits c(qp_i p_j)/4 mod 2 are jointly uniform for every fixed edgeless pool in P₁. For every pool size one can choose the vertices so that for every even T the bit c(qP_T)/2^|T| mod 2 equals the principal Pfaffian on those same entries. A four-set uses c(qP_T)/16 mod 2. Arbitrary edgeless pools can have fixed offsets.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the internal ordinary comparison, the four-Selmer radical and the fixed-prime insertion lemma. Uniformity concerns each fixed finite pool, including in compatible progressions.
+
+### COMB-THETA-THREE-CYCLE-PLANES
+
+[Every plane of the uniform alternating form on all negative three-cycle primes](combinatorics/THETA_THREE_CYCLES.md)
+
+**Exact scope:** Any list of binary planes in dimension t≥2 has a uniform evaluation code on the full negative three-cycle sample at 431. Each evaluation is one coefficient bit. All planes need at most 17t fixed primes and 2t−1 factors per index. Polynomial lists admit 4t+O(√(t log t)) fixed primes and 3t/2+O(√(t log t)) factors.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The reference helper and deletion comparisons precede the signed variation. The transposition selection bounds retain their original population.
+
+### COMB-THETA-THREE-CYCLE-DENSITY
+
+[Sharp prime density for the full three-prime entry matrix](combinatorics/THETA_THREE_CYCLES.md)
+
+**Exact scope:** For fixed edgeless P₁ pools of size m≥2 the maximal population by residual type and fixed congruences is the set of three-cycles 3 mod 4, of prime density 1/6. For m≥4 the same upper density holds with arbitrary selection. At completely split q ≡ 3 mod 4 the matrix has rank at most two, each marginal is 3/8 and each four-set fails the unshifted Pfaffian test with probability 105/256.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The split-prime proof uses the common strict kernel and a separate commutator on a plane. The arbitrary-selection upper bound requires four labels. Output thinning in dimensions two and three is treated separately.
+
+### COMB-THETA-THREE-CYCLE-CERTIFICATE
+
+[Four explicit primes with no pairing offsets](combinatorics/THETA_THREE_CYCLES.md)
+
+**Exact scope:** For the pool (13,181,241,653) equation (1) holds for every negative three-cycle prime. Eight rows exclude all 63 nonzero offsets. The edgeless pool (13,137,181,269) fails (1) at 19.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Sage 10.9 and g++ 13.3.0 internally counted 67 distinct indices and tested all 64 offsets. The passage to every q uses the constant-offset theorem.
 
 ### COMB-CT-REVERSE-CHARACTER
 

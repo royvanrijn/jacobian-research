@@ -204,6 +204,11 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Degree and ramification for compatible first pairing tuples | Internal result | proved | [Source](THETA_INTERVALS.md) |
 | One prime for all entries of a marked alternating form at 431 | Internal result | proved | [Source](THETA_INTERVALS.md) |
 | Finite counts of simultaneous pairing entries for fixed pools | Internal result | proved | [Source](THETA_INTERVALS.md) |
+| Signed three-cycle twists preserve the marked spaces at 431 | Internal result | proved | [Source](THETA_THREE_CYCLES.md) |
+| Three-prime entries and five-prime Pfaffians without a pivot | Internal result | proved | [Source](THETA_THREE_CYCLES.md) |
+| Every plane of the uniform alternating form on all negative three-cycle primes | Internal result | proved | [Source](THETA_THREE_CYCLES.md) |
+| Sharp prime density for the full three-prime entry matrix | Internal result | proved | [Source](THETA_THREE_CYCLES.md) |
+| Four explicit primes with no pairing offsets | Internal result | proved | [Source](THETA_THREE_CYCLES.md) |
 | A degree-twelve field for moments of a pairing parity | Internal result | proved | [Source](MINOR_HEIGHTS.md) |
 | Short moving primes for k simultaneous pairing entries without GRH | Internal result | proved | [Source](MINOR_HEIGHTS.md) |
 | Linear fixed heights and all larger pairing cutoffs under Dedekind GRH | Internal result | conditional | [Source](MINOR_HEIGHTS.md) |
@@ -374,6 +379,7 @@ Scope limits:
 - Direct four-vertex Pfaffian checks on one fixed subset per bit obey a dimension-distance obstruction to expansion. Two-term equalities between different readings of the same bit permit expanding check graphs. The degree-four lift after merging gives rate at least 1/4, relative distance above 1/128 and linear-time correction of a fixed fraction with high probability. No efficiency estimate for finding a prescribed message prime.
 - When the first bit vanishes identically, the next bit reads every binary linear code directly. Every output belongs to the code, and selection by two adjacencies gives uniform words on three quarters of admissible primes. This is optimal for the parity code under selection by rows and fixed congruences.
 - For codes chosen by puncturing the binary Grassmannian, a single pivot gives the Gilbert–Varshamov rate through limiting distance 3/8 with O(√n) fixed primes and one moving prime. In this positive-rate regime half the admissible primes is optimal for uniform linear codes. The 3/8 ceiling allows nonlinear codes at any selection density bounded below.
+- For three-cycle primes q ≡ 3 mod 4, three-prime coefficients give the uniform alternating form and five-prime coefficients give its quadratic Pfaffians on a suitable pool. No pivot is needed. The absolute density 1/6 is sharp for the full raw entry matrix with at least four labels. The half-density result for Grassmann codes uses moving transpositions.
 - For single second bits with one moving prime and O(√n) fixed primes, put bⱼ=(1−4⁻ʲ)/2. At bₛ<δ≤bₛ₊₁ and any positive rate R≤1−H₂(δ), the least leading cost −log₂(density) is s√(2Rn) for limiting distance at least δ. Requiring d≥ceil(δn) shifts equality to the next step. The converse allows nonlinear uniform outputs and arbitrary selectors.
 - The dimension-eleven minimum lies between 33 and 35. Length 33 requires an odd word. Below 35 a projective example must have trivial coordinate automorphism group. Both marked lengths require minimum words meeting in five positions. The maximum number of zero-sum cliques through an edge is at most ten, and at least two at marked length 34.
 - With consecutive prime columns in the 431 graph and independently sampled row primes, the threshold for eventual minimality is log₂(4/3)/2. At equality the limiting relative minimum intersection is zero. This uses the imported Dedekind ERH theorem.

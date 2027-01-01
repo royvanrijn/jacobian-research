@@ -1778,6 +1778,9 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | COMB-CT-PRIME-ENTRIES | proved | Governing field degree | Three-cycles 1 mod 8, m nonadjacent vertices and b independent entries | exact: 24·4^m·2^b |  |
 | COMB-CT-PRIME-ENTRIES | proved | Governing field degree | Pivot 13, m other nonadjacent vertices and all rows and entries | upper: 24·8^(m+1)·2^binom(m+1,2) |  |
 | COMB-CT-FINITE-COUNTS | proved | Moving prime bit length | Fixed polynomial bit heights in m, either 431 sample, rank b, relative accuracy 1/B | upper: 2b+O(m+log(mB+2)) | Dedekind GRH |
+| COMB-CT-SIGNED-THREE-CYCLES | proved | Governing field degree | Signed three-cycle changes for m marked vertices and b independent parities including i to detect the negative sign | exact: 12·4^m·2^b |  |
+| COMB-THETA-THREE-CYCLE-PLANES | proved | Factors per plane reading | All planes in binary dimension t≥2, principal core with shared helpers and one negative three-cycle prime | upper: 2t−1 |  |
+| COMB-THETA-THREE-CYCLE-DENSITY | proved | Maximum uniform sample density | Full raw entry matrix on m≥4 fixed edgeless P₁ primes with unrestricted selection of the moving prime | exact: 1/6 |  |
 | COMB-CT-REVERSE-CHARACTER | proved | Character field degree | A single fixed mask and corrected class in the reverse test | exact: 12 |  |
 | COMB-CT-REVERSE-CHARACTER | proved | Product character conductor times absolute base discriminant | Nonempty support T and left mask J including pivot in the old support when used | upper: (2·431·192 P_J P_T)^24 |  |
 | COMB-CT-SHORT-WITNESSES | proved | Moving prime bit length | Sufficiently large k, 0≤g≤k integral, L=ceil(log₂ k), either pairing sample | upper: k+g+10 log₂ k+O(1) |  |

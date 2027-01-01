@@ -6,7 +6,7 @@ This index maps the retained current research and paper sources to graph stateme
 
 Generated navigation, tooling guides and immutable deposited archives are excluded from this current-source inventory. Archived publication integrity is checked separately.
 
-**Inventory:** 11894/11894 documents; 13620 explicit source declarations indexed. Current mappings pass.
+**Inventory:** 11896/11896 documents; 13625 explicit source declarations indexed. Current mappings pass.
 
 [Dependency graph](DEPENDENCIES.md) · [Exact scopes](SCOPES.md) · [Maintenance guide](DEPENDENCY_GUIDE.md)
 
@@ -3866,6 +3866,7 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [combinatorics/THETA_PRIME_CODES.md](combinatorics/THETA_PRIME_CODES.md) | proof | 1 | COMB-THETA-PRIME-CODES | Consecutive column primes with sparse and dense message estimates, matching second moments and a finite rectangle. |
 | [combinatorics/THETA_SELECTION.md](combinatorics/THETA_SELECTION.md) | proof | 5 | COMB-UBC-ALTERNATING-MESSAGES, COMB-UBC-RESTRICTED-PUNCTURING, COMB-UBC-SELECTION-COST, COMB-UBC-SELECTION-HALF, COMB-UBC-CONTRACTION-QUANTILE | Exact rank costs, typical restricted distance, a contraction quantile estimate and the sharp density exponent for general uniform selection including moving targets. |
 | [combinatorics/THETA_SHORT_TUPLES.md](combinatorics/THETA_SHORT_TUPLES.md) | proof | 4 | COMB-THETA-ORDINARY-GAP-COST, COMB-THETA-FINITE-SIGNED-CRITERION, COMB-THETA-FACTORIAL-MOMENTS, COMB-THETA-FIXED-ORDER-OBSTRUCTION, GAP-COMB-THETA-CONSECUTIVE, GAP-COMB-THETA-SHARP-TUPLES, GAP-COMB-THETA-SIGNED-TESTS | The cost of the sharp pair bound, the finite signed criterion, a sieve estimate and the fixed-order obstruction for artificial labels. |
+| [combinatorics/THETA_THREE_CYCLES.md](combinatorics/THETA_THREE_CYCLES.md) | proof | 5 | COMB-CT-SIGNED-THREE-CYCLES, COMB-THETA-THREE-CYCLE-PFAFFIANS, COMB-THETA-THREE-CYCLE-PLANES, COMB-THETA-THREE-CYCLE-DENSITY, COMB-THETA-THREE-CYCLE-CERTIFICATE | Signed local comparison, simultaneous coefficient readings, the split-prime obstruction and the four-prime certificate. |
 | [combinatorics/THETA_UNIVERSAL_POOLS.md](combinatorics/THETA_UNIVERSAL_POOLS.md) | proof | 5 | COMB-THETA-SIMPLEX-TEST, COMB-THETA-FORCED-COLUMNS, COMB-THETA-MINIMUM-POOL, COMB-THETA-MINIMUM-FACTORS, COMB-THETA-SMALL-OPTIMA, GAP-COMB-THETA-COMMON-WIDTH-POOL | Exact separate minima, first four joint examples and the higher-dimensional line test, bounds and remaining questions from the paper. |
 | [combinatorics/data/steinberger_rings.txt](combinatorics/data/steinberger_rings.txt) | evidence | 0 |  | Ordered ring sizes and all graph edges from Steinberger’s free completions with earlier rank-zero counts for comparison. |
 | [combinatorics/replay/binary_moments.py](combinatorics/replay/binary_moments.py) | evidence | 0 | SRC-COMB-BINARY-ENERGIES, SRC-COMB-BINARY-ODD-MARKS, COMB-BINARY-22-EIGHTY, COMB-BINARY-ODD-MOMENTS | Exact rational spectral verification and integer graph costs, with small controls. |
@@ -3983,6 +3984,7 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [combinatorics/replay/check_theta_prime_codes.py](combinatorics/replay/check_theta_prime_codes.py) | evidence | 0 |  | Generate the first 11 by 64 rectangle of the 431 graph and check each message and pair. |
 | [combinatorics/replay/check_theta_short_tuples.py](combinatorics/replay/check_theta_short_tuples.py) | evidence | 0 |  | Checks the rational approximation coefficients, small parity blocks and the actual two-prime Walsh table in the dyadic window. |
 | [combinatorics/replay/check_theta_ten.py](combinatorics/replay/check_theta_ten.py) | evidence | 0 |  | Recheck the binary witnesses, grow the prime pools and compare adjacency bits against direct ternary counts. |
+| [combinatorics/replay/check_theta_three_cycles.py](combinatorics/replay/check_theta_three_cycles.py) | evidence | 0 |  | Direct ternary counts on two edgeless pools and elimination of the 63 nonzero offsets. |
 | [combinatorics/replay/check_theta_universal_pools.py](combinatorics/replay/check_theta_universal_pools.py) | evidence | 0 |  | Lattice counts, independent cubic adjacency checks and cofactor tests for the finite examples. |
 | [combinatorics/replay/check_trifferent_bases.cpp](combinatorics/replay/check_trifferent_bases.cpp) | evidence | 0 |  | Enumerate complementary bases, one-point extensions and directly recount the minima. |
 | [combinatorics/replay/check_trifferent_gluing.py](combinatorics/replay/check_trifferent_gluing.py) | evidence | 0 |  | Exact verification of the convex invariant for rooted projective pieces. |

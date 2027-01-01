@@ -207998,6 +207998,180 @@
           ]
         },
         {
+          "id": "COMB-CT-SIGNED-THREE-CYCLES",
+          "title": "Signed three-cycle twists preserve the marked spaces at 431",
+          "state": "proved",
+          "scope": "For q any odd good three-cycle prime use q*=(-1/q)q. For every fixed support of transpositions 1 mod 4 the marked two-Selmer kernel is unchanged and the changes of first pairings agree on intersections. On m nonadjacent vertices all entries are jointly uniform in every compatible fixed progression. A field for b independent parities retaining residual action and all cocycles has degree 6·4^m·2^b, doubled with i.",
+          "canonical_source": "combinatorics/THETA_THREE_CYCLES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Uses Morgan’s local calculation at the moving place. At two, 431, infinity and old vertices keep the primitive term and absorb the local characters. Substitution in the finite counts retains the distinct unconditional and GRH hypotheses.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_THREE_CYCLES.md",
+              "sha256": "65191618d8e424429706c790e75cd92d7f18b85c2dbd57063b5e10616c473320",
+              "locator": "Signed three-cycle twists, the local conditions, comparison (2) and the joint distribution"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Governing field degree",
+              "domain": "Signed three-cycle changes for m marked vertices and b independent parities including i to detect the negative sign",
+              "sense": "exact",
+              "expression": "12·4^m·2^b",
+              "units": "degree over Q"
+            }
+          ]
+        },
+        {
+          "id": "COMB-THETA-THREE-CYCLE-PFAFFIANS",
+          "title": "Three-prime entries and five-prime Pfaffians without a pivot",
+          "state": "proved",
+          "scope": "On all good three-cycle primes q ≡ 3 mod 4 the bits c(qp_i p_j)/4 mod 2 are jointly uniform for every fixed edgeless pool in P₁. For every pool size one can choose the vertices so that for every even T the bit c(qP_T)/2^|T| mod 2 equals the principal Pfaffian on those same entries. A four-set uses c(qP_T)/16 mod 2. Arbitrary edgeless pools can have fixed offsets.",
+          "canonical_source": "combinatorics/THETA_THREE_CYCLES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Uses the internal ordinary comparison, the four-Selmer radical and the fixed-prime insertion lemma. Uniformity concerns each fixed finite pool, including in compatible progressions.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_THREE_CYCLES.md",
+              "sha256": "65191618d8e424429706c790e75cd92d7f18b85c2dbd57063b5e10616c473320",
+              "locator": "Reading one form on many supports, equations (1) and (3)–(5)"
+            }
+          ]
+        },
+        {
+          "id": "COMB-THETA-THREE-CYCLE-PLANES",
+          "title": "Every plane of the uniform alternating form on all negative three-cycle primes",
+          "state": "proved",
+          "scope": "Any list of binary planes in dimension t≥2 has a uniform evaluation code on the full negative three-cycle sample at 431. Each evaluation is one coefficient bit. All planes need at most 17t fixed primes and 2t−1 factors per index. Polynomial lists admit 4t+O(√(t log t)) fixed primes and 3t/2+O(√(t log t)) factors.",
+          "canonical_source": "combinatorics/THETA_THREE_CYCLES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The reference helper and deletion comparisons precede the signed variation. The transposition selection bounds retain their original population.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_THREE_CYCLES.md",
+              "sha256": "65191618d8e424429706c790e75cd92d7f18b85c2dbd57063b5e10616c473320",
+              "locator": "Corollary (A uniform form on the whole prime family)"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Factors per plane reading",
+              "domain": "All planes in binary dimension t≥2, principal core with shared helpers and one negative three-cycle prime",
+              "sense": "upper",
+              "expression": "2t−1",
+              "units": "prime factors"
+            }
+          ]
+        },
+        {
+          "id": "COMB-THETA-THREE-CYCLE-DENSITY",
+          "title": "Sharp prime density for the full three-prime entry matrix",
+          "state": "proved",
+          "scope": "For fixed edgeless P₁ pools of size m≥2 the maximal population by residual type and fixed congruences is the set of three-cycles 3 mod 4, of prime density 1/6. For m≥4 the same upper density holds with arbitrary selection. At completely split q ≡ 3 mod 4 the matrix has rank at most two, each marginal is 3/8 and each four-set fails the unshifted Pfaffian test with probability 105/256.",
+          "canonical_source": "combinatorics/THETA_THREE_CYCLES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The split-prime proof uses the common strict kernel and a separate commutator on a plane. The arbitrary-selection upper bound requires four labels. Output thinning in dimensions two and three is treated separately.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_THREE_CYCLES.md",
+              "sha256": "65191618d8e424429706c790e75cd92d7f18b85c2dbd57063b5e10616c473320",
+              "locator": "How large can the population be? Equation (6), the rank-four bound and the split-prime failure rate"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Maximum uniform sample density",
+              "domain": "Full raw entry matrix on m≥4 fixed edgeless P₁ primes with unrestricted selection of the moving prime",
+              "sense": "exact",
+              "expression": "1/6",
+              "units": "absolute prime density"
+            }
+          ]
+        },
+        {
+          "id": "COMB-THETA-THREE-CYCLE-CERTIFICATE",
+          "title": "Four explicit primes with no pairing offsets",
+          "state": "proved",
+          "scope": "For the pool (13,181,241,653) equation (1) holds for every negative three-cycle prime. Eight rows exclude all 63 nonzero offsets. The edgeless pool (13,137,181,269) fails (1) at 19.",
+          "canonical_source": "combinatorics/THETA_THREE_CYCLES.md",
+          "checker": "combinatorics/replay/check_theta_three_cycles.py",
+          "artifact_hash": "sha256:13a880a9a85e2619ac8d23ea3667abca50ff05d99d5b6d05b56199710654bb8f",
+          "evidence": [
+            "combinatorics/replay/check_theta_three_cycles.py"
+          ],
+          "proof_type": "written with finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Sage 10.9 and g++ 13.3.0 internally counted 67 distinct indices and tested all 64 offsets. The passage to every q uses the constant-offset theorem.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_THREE_CYCLES.md",
+              "sha256": "65191618d8e424429706c790e75cd92d7f18b85c2dbd57063b5e10616c473320",
+              "locator": "An explicit four-prime pool, eight coefficient rows and the control at 19"
+            },
+            {
+              "path": "combinatorics/replay/check_theta_three_cycles.py",
+              "sha256": "13a880a9a85e2619ac8d23ea3667abca50ff05d99d5b6d05b56199710654bb8f",
+              "locator": "CORE, CONTROL, SAMPLE, indices, pfaffian and main"
+            },
+            {
+              "path": "combinatorics/replay/check_code_theta.py",
+              "sha256": "90ce54434b7740c2c895582a4fb7c15e18c8e2649392994a22aec9dd8bc22b05",
+              "locator": "direct_counts"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_prime_spin.py",
+              "sha256": "1821b4b399de8b2dbbff70c130b5feb24e6b7e86f184c19ab12ce93ad06f56b5",
+              "locator": "ternary and forms"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_raised_brandt.py",
+              "sha256": "e5450c5e09d41c786320d563f37735bf26a6450389357effd485ea6265221603",
+              "locator": "ideals, hom and lattices"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
+              "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe",
+              "locator": "root, count and main"
+            }
+          ]
+        },
+        {
           "id": "COMB-CT-REVERSE-CHARACTER",
           "title": "A degree-twelve field for moments of a pairing parity",
           "state": "proved",
@@ -211796,6 +211970,7 @@
         "Direct four-vertex Pfaffian checks on one fixed subset per bit obey a dimension-distance obstruction to expansion. Two-term equalities between different readings of the same bit permit expanding check graphs. The degree-four lift after merging gives rate at least 1/4, relative distance above 1/128 and linear-time correction of a fixed fraction with high probability. No efficiency estimate for finding a prescribed message prime.",
         "When the first bit vanishes identically, the next bit reads every binary linear code directly. Every output belongs to the code, and selection by two adjacencies gives uniform words on three quarters of admissible primes. This is optimal for the parity code under selection by rows and fixed congruences.",
         "For codes chosen by puncturing the binary Grassmannian, a single pivot gives the Gilbert–Varshamov rate through limiting distance 3/8 with O(√n) fixed primes and one moving prime. In this positive-rate regime half the admissible primes is optimal for uniform linear codes. The 3/8 ceiling allows nonlinear codes at any selection density bounded below.",
+        "For three-cycle primes q ≡ 3 mod 4, three-prime coefficients give the uniform alternating form and five-prime coefficients give its quadratic Pfaffians on a suitable pool. No pivot is needed. The absolute density 1/6 is sharp for the full raw entry matrix with at least four labels. The half-density result for Grassmann codes uses moving transpositions.",
         "For single second bits with one moving prime and O(√n) fixed primes, put bⱼ=(1−4⁻ʲ)/2. At bₛ<δ≤bₛ₊₁ and any positive rate R≤1−H₂(δ), the least leading cost −log₂(density) is s√(2Rn) for limiting distance at least δ. Requiring d≥ceil(δn) shifts equality to the next step. The converse allows nonlinear uniform outputs and arbitrary selectors.",
         "The dimension-eleven minimum lies between 33 and 35. Length 33 requires an odd word. Below 35 a projective example must have trivial coordinate automorphism group. Both marked lengths require minimum words meeting in five positions. The maximum number of zero-sum cliques through an edge is at most ten, and at least two at marked length 34.",
         "With consecutive prime columns in the 431 graph and independently sampled row primes, the threshold for eventual minimality is log₂(4/3)/2. At equality the limiting relative minimum intersection is zero. This uses the imported Dedekind ERH theorem.",
@@ -863427,6 +863602,103 @@
         }
       },
       {
+        "id": "RULE-COMB-CT-SIGNED-THREE-CYCLES",
+        "premises": [
+          "ARITH-HECKE-RADO-SELMER",
+          "EXT-HECKE-RADO-UNCHANGED-PLACES",
+          "EXT-HECKE-SHA-TWIST-LINES",
+          "EXT-HECKE-CT-SUM-INTERSECTION",
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "EXT-HECKE-RADO-RELAXED-LIFT",
+          "EXT-HECKE-MORGAN-PRIME-TWIST",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "COMB-CT-PRIME-ENTRIES",
+          "COMB-CT-FINITE-COUNTS"
+        ],
+        "conclusion": "COMB-CT-SIGNED-THREE-CYCLES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_THREE_CYCLES.md",
+          "sha256": "65191618d8e424429706c790e75cd92d7f18b85c2dbd57063b5e10616c473320",
+          "locator": "Signed three-cycle twists, the local conditions, comparison (2) and the joint distribution"
+        }
+      },
+      {
+        "id": "RULE-COMB-THETA-THREE-CYCLE-PFAFFIANS",
+        "premises": [
+          "COMB-CT-SIGNED-THREE-CYCLES",
+          "COMB-CODE-THETA-FORM",
+          "ARITH-HECKE-431-ORDINARY-TWO-PART",
+          "EXT-HECKE-RADO-TATE-CUBIC",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "COMB-UBC-PFAFFIAN-OFFSETS"
+        ],
+        "conclusion": "COMB-THETA-THREE-CYCLE-PFAFFIANS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_THREE_CYCLES.md",
+          "sha256": "65191618d8e424429706c790e75cd92d7f18b85c2dbd57063b5e10616c473320",
+          "locator": "Reading one form on many supports, equations (1) and (3)–(5)"
+        }
+      },
+      {
+        "id": "RULE-COMB-THETA-THREE-CYCLE-PLANES",
+        "premises": [
+          "COMB-CT-SIGNED-THREE-CYCLES",
+          "COMB-THETA-THREE-CYCLE-PFAFFIANS",
+          "ARITH-UBC-KEEP-PAIRING",
+          "COMB-UBC-PLANE-READINGS",
+          "COMB-UBC-PLANE-POOL",
+          "COMB-UBC-GRASSMANN-GV"
+        ],
+        "conclusion": "COMB-THETA-THREE-CYCLE-PLANES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_THREE_CYCLES.md",
+          "sha256": "65191618d8e424429706c790e75cd92d7f18b85c2dbd57063b5e10616c473320",
+          "locator": "Corollary (A uniform form on the whole prime family)"
+        }
+      },
+      {
+        "id": "RULE-COMB-THETA-THREE-CYCLE-DENSITY",
+        "premises": [
+          "COMB-CT-SIGNED-THREE-CYCLES",
+          "COMB-THETA-THREE-CYCLE-PFAFFIANS",
+          "ARITH-HECKE-RADO-SELMER",
+          "EXT-HECKE-SHA-TWIST-LINES",
+          "ARITH-HECKE-431-ORDINARY-TWO-PART",
+          "COMB-CODE-THETA-FORM",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "COMB-THETA-THREE-CYCLE-DENSITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_THREE_CYCLES.md",
+          "sha256": "65191618d8e424429706c790e75cd92d7f18b85c2dbd57063b5e10616c473320",
+          "locator": "How large can the population be? Equation (6), the rank-four bound and the split-prime failure rate"
+        }
+      },
+      {
+        "id": "RULE-COMB-THETA-THREE-CYCLE-CERTIFICATE",
+        "premises": [
+          "COMB-THETA-THREE-CYCLE-PFAFFIANS",
+          "COMB-THETA-RADO",
+          "COMB-CODE-THETA-FORM"
+        ],
+        "conclusion": "COMB-THETA-THREE-CYCLE-CERTIFICATE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_THREE_CYCLES.md",
+          "sha256": "65191618d8e424429706c790e75cd92d7f18b85c2dbd57063b5e10616c473320",
+          "locator": "An explicit four-prime pool, eight coefficient rows and the control at 19"
+        }
+      },
+      {
         "id": "RULE-COMB-CT-REVERSE-CHARACTER",
         "premises": [
           "COMB-CT-PRIME-ENTRIES",
@@ -1010121,6 +1010393,15 @@
               "nodes": [
                 "ARITH-HECKE-EVEN-DEGREE"
               ]
+            },
+            {
+              "path": "combinatorics/THETA_THREE_CYCLES.md",
+              "locator": "Lemmas 2.10 and 2.11 in the local conditions and the split-prime comparison",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-CT-SIGNED-THREE-CYCLES",
+                "COMB-THETA-THREE-CYCLE-DENSITY"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1038725,6 +1039006,14 @@
               "nodes": [
                 "EXT-COMB-ODD-KMR"
               ]
+            },
+            {
+              "path": "combinatorics/THETA_THREE_CYCLES.md",
+              "locator": "Lemmas 5.2 and 5.4 on the common quadratic plane at old primes",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-CT-SIGNED-THREE-CYCLES"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1040268,6 +1040557,16 @@
                 "EXT-HECKE-KUMMER-INDUCED-LIFT",
                 "COMB-CT-PRIME-ENTRIES"
               ]
+            },
+            {
+              "path": "combinatorics/THETA_THREE_CYCLES.md",
+              "locator": "Definition 3.2 for (2), Theorem 1.3 and Example 1.4 for (4)",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-CT-SIGNED-THREE-CYCLES",
+                "COMB-THETA-THREE-CYCLE-PFAFFIANS",
+                "COMB-THETA-THREE-CYCLE-DENSITY"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1041333,6 +1041632,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "COMB-CT-PRIME-ENTRIES"
+              ]
+            },
+            {
+              "path": "combinatorics/THETA_THREE_CYCLES.md",
+              "locator": "Remark 3.2 and the calculation (3.5)–(3.6) in Proposition 3.3, retaining old local terms in (2)",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-CT-SIGNED-THREE-CYCLES",
+                "COMB-THETA-THREE-CYCLE-DENSITY"
               ]
             }
           ],
@@ -1044353,6 +1044661,15 @@
               "nodes": [
                 "EXT-HECKE-KUMMER-INDUCED-LIFT",
                 "COMB-CT-PRIME-ENTRIES"
+              ]
+            },
+            {
+              "path": "combinatorics/THETA_THREE_CYCLES.md",
+              "locator": "Example 4.6 and §8.2, (8.2)–(8.4) for the comparison (2)",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-CT-SIGNED-THREE-CYCLES",
+                "COMB-THETA-THREE-CYCLE-PLANES"
               ]
             }
           ]
@@ -1424549,6 +1424866,108 @@
           ],
           "gaps": [],
           "explanation": "Five-data-prime example, exact splitting field discriminants, root counts, columns and determinant tests.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/THETA_THREE_CYCLES.md",
+          "sha256": "65191618d8e424429706c790e75cd92d7f18b85c2dbd57063b5e10616c473320",
+          "role": "proof",
+          "claims": [
+            "COMB-CT-SIGNED-THREE-CYCLES",
+            "COMB-THETA-THREE-CYCLE-PFAFFIANS",
+            "COMB-THETA-THREE-CYCLE-PLANES",
+            "COMB-THETA-THREE-CYCLE-DENSITY",
+            "COMB-THETA-THREE-CYCLE-CERTIFICATE"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-RADO-SELMER",
+            "EXT-HECKE-RADO-UNCHANGED-PLACES",
+            "EXT-HECKE-SHA-TWIST-LINES",
+            "EXT-HECKE-CT-SUM-INTERSECTION",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "EXT-HECKE-RADO-RELAXED-LIFT",
+            "EXT-HECKE-MORGAN-PRIME-TWIST",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "COMB-CT-PRIME-ENTRIES",
+            "COMB-CT-FINITE-COUNTS",
+            "COMB-CT-SIGNED-THREE-CYCLES",
+            "COMB-CODE-THETA-FORM",
+            "ARITH-HECKE-431-ORDINARY-TWO-PART",
+            "EXT-HECKE-RADO-TATE-CUBIC",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "COMB-UBC-PFAFFIAN-OFFSETS",
+            "COMB-THETA-THREE-CYCLE-PFAFFIANS",
+            "ARITH-UBC-KEEP-PAIRING",
+            "COMB-UBC-PLANE-READINGS",
+            "COMB-UBC-PLANE-POOL",
+            "COMB-UBC-GRASSMANN-GV",
+            "COMB-THETA-RADO"
+          ],
+          "gaps": [],
+          "explanation": "Signed local comparison, simultaneous coefficient readings, the split-prime obstruction and the four-prime certificate.",
+          "statements": [
+            {
+              "locator": "Theorem (Signed changes of the first pairing).",
+              "kind": "theorem",
+              "line": 55,
+              "title": "Theorem (Signed changes of the first pairing).",
+              "nodes": [
+                "COMB-CT-SIGNED-THREE-CYCLES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Simultaneous principal Pfaffians).",
+              "kind": "theorem",
+              "line": 268,
+              "title": "Theorem (Simultaneous principal Pfaffians).",
+              "nodes": [
+                "COMB-THETA-THREE-CYCLE-PFAFFIANS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (A uniform form on the whole prime family).",
+              "kind": "corollary",
+              "line": 297,
+              "title": "Corollary (A uniform form on the whole prime family).",
+              "nodes": [
+                "COMB-THETA-THREE-CYCLE-PLANES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Sharp prime density for the entry matrix).",
+              "kind": "theorem",
+              "line": 355,
+              "title": "Theorem (Sharp prime density for the entry matrix).",
+              "nodes": [
+                "COMB-THETA-THREE-CYCLE-DENSITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (A certificate for all negative three-cycle primes).",
+              "kind": "proposition",
+              "line": 449,
+              "title": "Proposition (A certificate for all negative three-cycle primes).",
+              "nodes": [
+                "COMB-THETA-THREE-CYCLE-CERTIFICATE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_theta_three_cycles.py",
+          "sha256": "13a880a9a85e2619ac8d23ea3667abca50ff05d99d5b6d05b56199710654bb8f",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "COMB-THETA-THREE-CYCLE-CERTIFICATE"
+          ],
+          "gaps": [],
+          "explanation": "Direct ternary counts on two edgeless pools and elimination of the 63 nonzero offsets.",
           "statements": []
         },
         {
