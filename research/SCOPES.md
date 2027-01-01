@@ -134346,13 +134346,13 @@ At length 22 and minimum distance ten, 64 to 80 words remain possible for the ma
 
 At sizes 149 and 169 for the (23,10) and (27,12) entries, signed projections restrict the column residues. At (27,12) all 27 normalized sign sums must equal one modulo eight. Neither size is excluded.
 
-At length 23 the unrestricted upper bound for minimum distance ten is 149. The size-128 question remains open even though the averaged projection and capacity tests admit an integer distance distribution.
+At length 23 the unrestricted upper bound for minimum distance ten is 149. The formal 128-word distribution (1,74,22,14,17) would force trivial translation kernel and at least eight common words at distances divisible by four for every distance-12 or distance-16 pair. Neither its realizability nor the unrestricted size-128 question is settled.
 
 At binary length 23 and distance at least ten, 64 words is the exact maximum if the translation kernel has dimension at least four. For uniform quadratic outputs, dimension at least two suffices.
 
 Each of the three length-22 examples has covering radius eight, ruling out a distance-ten extension preserving all 64 projected words at length 23. At length 22 and distance nine, allowing a single-mask quadratic change to the third example gives a maximum of 76 words.
 
-A uniform code of 128 words of one parity at length 23 and distance at least ten needs at least twelve nonlinear coordinates for quadratic encoders of polar rank at most two. This holds with arbitrary translation kernel and equal fibres. At twelve, a trivial kernel forces one configuration of eleven affine slopes. The existence question remains open.
+A uniform code of 128 words of one parity at length 23 and distance at least ten needs at least twelve nonlinear coordinates for quadratic encoders of polar rank at most two. This holds with arbitrary translation kernel and equal fibres. At twelve the eleven affine slopes have one rank-seven configuration. Two distinct polar planes must intersect or a plane must occur at least four times. Existence remains open.
 
 There are 17,393,579 ten-plane stabilizer orbits of rank seven with every projection onto. Fixing the eleven affine slopes at twelve products leaves only 48 linear symmetries. Six subspaces give a filter on thirty directions before the affine terms of the products are chosen.
 
@@ -136272,6 +136272,20 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 
 **Verification limits:** The self-contained proof counts signed distance-16 neighbors at regular rows. The internal arithmetic replay checks character expansions, integer budgets, congruences, 234 tuples in the rank bound and a formal size-128 distribution. It does not construct a code or formally verify the proof. The review edition checks the cell residues by enumerating tables modulo four and verifies the rank estimate by a single weighted Cauchy–Schwarz bound.
 
+### COMB-BINARY-23-PROFILE
+
+[Common neighbours and repeated differences in the 128-word profile](combinatorics/BINARY_23_UPPER.md)
+
+**Exact scope:** For a binary length-23 code of size 128 with average counts 1,74,22,14,17 at 0,10,12,14,16, every distance-12 or distance-16 pair has at least eight words at distances divisible by four from both, counting the endpoints. No affine plane has weights 12,16,16 on its directions. A fixed nonzero difference occurs on at most 32,42,16,42 unordered pairs respectively, so the translation kernel is trivial. Realizability remains open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Python 3.12.3 integer replay checks four cubic separators on 76, 57, 59 and 41 profiles and four split character certificates. The proof assumes the stated distribution. It does not show that every size-128 code would have this distribution.
+
 ### COMB-BINARY-22-EIGHTY
 
 [At most 80 binary words of length 22 and minimum distance ten](combinatorics/BINARY_MOMENTS.md)
@@ -136414,9 +136428,9 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 
 ### COMB-AFFINE-DIRECTIONS
 
-[Thirty test directions at twelve products](combinatorics/AFFINE_SLICES.md)
+[Restrictions on the eleven affine positions and twelve polar planes](combinatorics/AFFINE_SLICES.md)
 
-**Exact scope:** At equality with trivial translation kernel, take a seven-bit section. Six common kernels of five dependent affine slopes allow only two distance patterns per kernel. The directions with nonzero derivative labels of odd multiplicity number zero, two or four in each. If there are none throughout the thirty directions then all twelve planes occur evenly.
+**Exact scope:** In the uniform same-parity (23,128,≥10) case with twelve quadratic products, every four affine slopes are independent. There is only one rank-seven configuration, for any translation kernel. On a seven-bit section two distinct planes must intersect nontrivially or a plane must occur at least four times. The six kernels give necessary derivative tests. With trivial kernel, even label multiplicities throughout the thirty directions force six doubled planes.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -136424,7 +136438,7 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Python 3.12.3 internal replay checked the 21,840 normalized presentations, the six kernels and the four possible nonzero residual classes. The filter gives necessary conditions only.
+**Verification limits:** Internal integer replay with Python 3.12.3 excludes 65,536 and 32,768 cubic candidates for the dependent case and checks the six kernels, four residual classes, 21,840 normalized presentations and 1,064 disjoint paired configurations. Intersecting planes and higher multiplicities remain open.
 
 ### COMB-STABILIZER-TEN
 

@@ -205250,7 +205250,7 @@
           "scope": "Every binary code of length 23 and minimum Hamming distance at least ten has at most 149 words. Equivalently A(22,9) = A(23,10) ≤ 149. There is no assumption on linearity, encoding, parity or translation kernel.",
           "canonical_source": "../unpublished/binary-distance-ten/main.tex",
           "checker": "combinatorics/replay/check_binary_23_upper.py",
-          "artifact_hash": "sha256:f2d7b57506b901efb6e129c7619f25869dd19a16ccc8e77c03ac4d974ea6ba47",
+          "artifact_hash": "sha256:9d411589ee4651e086077be3c80aaff696bf78ebf3979b743fe76c3a319aac84",
           "evidence": [
             "combinatorics/replay/check_binary_23_upper.py",
             "../unpublished/binary-distance-ten/arithmetic.py"
@@ -205265,7 +205265,7 @@
           "sources": [
             {
               "path": "combinatorics/BINARY_23_UPPER.md",
-              "sha256": "50a8c0e6b523e53d24b7bcf40c6cbfcd2b49bc7f950fc01d9a8b89146cc01ea8",
+              "sha256": "5d1a1ad192a5d88107c2e208d0da8b9b16304cc8a974fa2d0b8f0fb8c639a2e6",
               "locator": "Theorem (Length 23), through Two edges after switching"
             },
             {
@@ -205294,6 +205294,62 @@
             {
               "path": "../unpublished/binary-distance-ten/arithmetic.py",
               "sha256": "8c96eb6aec9aab51c4dbd1bcf5df098f49ec81c4c6c59e1c9d14fb295b5cdc95"
+            }
+          ]
+        },
+        {
+          "id": "COMB-BINARY-23-PROFILE",
+          "title": "Common neighbours and repeated differences in the 128-word profile",
+          "state": "proved",
+          "scope": "For a binary length-23 code of size 128 with average counts 1,74,22,14,17 at 0,10,12,14,16, every distance-12 or distance-16 pair has at least eight words at distances divisible by four from both, counting the endpoints. No affine plane has weights 12,16,16 on its directions. A fixed nonzero difference occurs on at most 32,42,16,42 unordered pairs respectively, so the translation kernel is trivial. Realizability remains open.",
+          "canonical_source": "combinatorics/BINARY_23_UPPER.md",
+          "checker": "combinatorics/replay/check_binary_23_upper.py",
+          "artifact_hash": "sha256:9d411589ee4651e086077be3c80aaff696bf78ebf3979b743fe76c3a319aac84",
+          "evidence": [
+            "combinatorics/replay/check_binary_23_upper.py"
+          ],
+          "proof_type": "written with finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Python 3.12.3 integer replay checks four cubic separators on 76, 57, 59 and 41 profiles and four split character certificates. The proof assumes the stated distribution. It does not show that every size-128 code would have this distribution.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/BINARY_23_UPPER.md",
+              "sha256": "5d1a1ad192a5d88107c2e208d0da8b9b16304cc8a974fa2d0b8f0fb8c639a2e6",
+              "locator": "What survives at 128 words, Compatibility of the centres and How often a difference can occur"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Multiplicity of a fixed difference",
+              "sense": "upper",
+              "domain": "Binary length 23, size 128 with counts 1,74,22,14,17 at 0,10,12,14,16 and difference weight 10",
+              "units": "unordered pairs",
+              "value": 32
+            },
+            {
+              "quantity": "Multiplicity of a fixed difference",
+              "sense": "upper",
+              "domain": "Binary length 23, size 128 with counts 1,74,22,14,17 at 0,10,12,14,16 and difference weight 12",
+              "units": "unordered pairs",
+              "value": 42
+            },
+            {
+              "quantity": "Multiplicity of a fixed difference",
+              "sense": "upper",
+              "domain": "Binary length 23, size 128 with counts 1,74,22,14,17 at 0,10,12,14,16 and difference weight 14",
+              "units": "unordered pairs",
+              "value": 16
+            },
+            {
+              "quantity": "Multiplicity of a fixed difference",
+              "sense": "upper",
+              "domain": "Binary length 23, size 128 with counts 1,74,22,14,17 at 0,10,12,14,16 and difference weight 16",
+              "units": "unordered pairs",
+              "value": 42
             }
           ]
         },
@@ -205761,7 +205817,7 @@
           "sources": [
             {
               "path": "combinatorics/AFFINE_SLICES.md",
-              "sha256": "dc649c3d1767ccffda3f3666fe6f889094ea9dca70fc25f991ee4d93f7f7450b",
+              "sha256": "204759fc6c1459d9e07b7582bcca6766d82f189df009f784f932417ebc60e0bf",
               "locator": "Affine positions, Fixing four positions and When every four slopes are independent"
             }
           ],
@@ -205777,7 +205833,7 @@
         },
         {
           "checker": "combinatorics/replay/check_affine_slices.py",
-          "artifact_hash": "sha256:c68fd7513a40945d1e5cb926339e26f034139b24ef1fefa7fdbcf5adf9df9c09",
+          "artifact_hash": "sha256:e953c6f95c50dead6e04fb3769bbf5cb8da9df363e8929df1e8fdcdc41b6bdc6",
           "independent_replay": false,
           "formal_verification": false,
           "external_review": false,
@@ -205789,15 +205845,15 @@
             "combinatorics/replay/check_affine_slices.py"
           ],
           "id": "COMB-AFFINE-DIRECTIONS",
-          "title": "Thirty test directions at twelve products",
-          "scope": "At equality with trivial translation kernel, take a seven-bit section. Six common kernels of five dependent affine slopes allow only two distance patterns per kernel. The directions with nonzero derivative labels of odd multiplicity number zero, two or four in each. If there are none throughout the thirty directions then all twelve planes occur evenly.",
+          "title": "Restrictions on the eleven affine positions and twelve polar planes",
+          "scope": "In the uniform same-parity (23,128,≥10) case with twelve quadratic products, every four affine slopes are independent. There is only one rank-seven configuration, for any translation kernel. On a seven-bit section two distinct planes must intersect nontrivially or a plane must occur at least four times. The six kernels give necessary derivative tests. With trivial kernel, even label multiplicities throughout the thirty directions force six doubled planes.",
           "proof_type": "written with finite checks",
-          "verification_note": "Python 3.12.3 internal replay checked the 21,840 normalized presentations, the six kernels and the four possible nonzero residual classes. The filter gives necessary conditions only.",
+          "verification_note": "Internal integer replay with Python 3.12.3 excludes 65,536 and 32,768 cubic candidates for the dependent case and checks the six kernels, four residual classes, 21,840 normalized presentations and 1,064 disjoint paired configurations. Intersecting planes and higher multiplicities remain open.",
           "sources": [
             {
               "path": "combinatorics/AFFINE_SLICES.md",
-              "sha256": "dc649c3d1767ccffda3f3666fe6f889094ea9dca70fc25f991ee4d93f7f7450b",
-              "locator": "The remaining twelve-product case, including Six kernels and Replay and use"
+              "sha256": "204759fc6c1459d9e07b7582bcca6766d82f189df009f784f932417ebc60e0bf",
+              "locator": "The remaining twelve-product case, including Dependent slopes, Disjoint planes and Replay and use"
             }
           ],
           "bounds": []
@@ -210467,10 +210523,10 @@
         "At length 22 three inequivalent codes of size 64 and distance ten match the unrestricted lower record and exceed the linear distance bound of nine. In the original prime classes with five factors allowed, the ranks 9, 10 and 11 examples require 7, 11 and 13 five-factor readings respectively.",
         "At length 22 and minimum distance ten, 64 to 80 words remain possible for the maximum. Weighted triangles and odd column products exclude size 81. The construction question at size 65 remains open.",
         "At sizes 149 and 169 for the (23,10) and (27,12) entries, signed projections restrict the column residues. At (27,12) all 27 normalized sign sums must equal one modulo eight. Neither size is excluded.",
-        "At length 23 the unrestricted upper bound for minimum distance ten is 149. The size-128 question remains open even though the averaged projection and capacity tests admit an integer distance distribution.",
+        "At length 23 the unrestricted upper bound for minimum distance ten is 149. The formal 128-word distribution (1,74,22,14,17) would force trivial translation kernel and at least eight common words at distances divisible by four for every distance-12 or distance-16 pair. Neither its realizability nor the unrestricted size-128 question is settled.",
         "At binary length 23 and distance at least ten, 64 words is the exact maximum if the translation kernel has dimension at least four. For uniform quadratic outputs, dimension at least two suffices.",
         "Each of the three length-22 examples has covering radius eight, ruling out a distance-ten extension preserving all 64 projected words at length 23. At length 22 and distance nine, allowing a single-mask quadratic change to the third example gives a maximum of 76 words.",
-        "A uniform code of 128 words of one parity at length 23 and distance at least ten needs at least twelve nonlinear coordinates for quadratic encoders of polar rank at most two. This holds with arbitrary translation kernel and equal fibres. At twelve, a trivial kernel forces one configuration of eleven affine slopes. The existence question remains open.",
+        "A uniform code of 128 words of one parity at length 23 and distance at least ten needs at least twelve nonlinear coordinates for quadratic encoders of polar rank at most two. This holds with arbitrary translation kernel and equal fibres. At twelve the eleven affine slopes have one rank-seven configuration. Two distinct polar planes must intersect or a plane must occur at least four times. Existence remains open.",
         "There are 17,393,579 ten-plane stabilizer orbits of rank seven with every projection onto. Fixing the eleven affine slopes at twelve products leaves only 48 linear symmetries. Six subspaces give a filter on thirty directions before the affine terms of the products are chosen.",
         "A table of ten primes turns binary minors of order at most two into rank-zero twists with four prime factors, preserving Hamming distances in the isomorphism types of the two-primary Tate–Shafarevich groups. Twists can recur in this table.",
         "For each odd prime ℓ, a fixed weight-two form reads linear codes using two Kurihara modular-symbol sums per coordinate and a shared denominator. Several moving primes give all finite maps under affine restrictions. This uses Kurihara and Sakamoto’s rank-zero system. A single squarefree coefficient reading in half-integral weight remains open.",
@@ -591940,8 +591996,26 @@
         "sources": [
           {
             "path": "combinatorics/BINARY_23_UPPER.md",
-            "sha256": "50a8c0e6b523e53d24b7bcf40c6cbfcd2b49bc7f950fc01d9a8b89146cc01ea8",
+            "sha256": "5d1a1ad192a5d88107c2e208d0da8b9b16304cc8a974fa2d0b8f0fb8c639a2e6",
             "locator": "Integer projections and the cubic, Switching the odd columns, The local equations"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "SRC-COMB-BINARY-23-DESIGN",
+        "title": "Strength three and fixed shell sizes at every centre",
+        "scope": "If a binary code has length 23, size 128 and average counts 1,74,22,14,17 at 0,10,12,14,16, it is a strength-three orthogonal array with these counts at every word. Every character sum is divisible by 16.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/BINARY_23_UPPER.md",
+            "sha256": "5d1a1ad192a5d88107c2e208d0da8b9b16304cc8a974fa2d0b8f0fb8c639a2e6",
+            "locator": "What survives at 128 words and first two paragraphs of the common-neighbour proof"
           }
         ],
         "evidence_type": "written_proof"
@@ -591960,11 +592034,11 @@
         "sources": [
           {
             "path": "combinatorics/BINARY_23_UPPER.md",
-            "sha256": "50a8c0e6b523e53d24b7bcf40c6cbfcd2b49bc7f950fc01d9a8b89146cc01ea8",
+            "sha256": "5d1a1ad192a5d88107c2e208d0da8b9b16304cc8a974fa2d0b8f0fb8c639a2e6",
             "locator": "What survives at 128 words"
           }
         ],
-        "next_action": "Couple the per-coordinate counts at pairs of centers and pairs of coordinates. The formal distribution supported at 0, 10, 12, 14 and 16 survives the averaged inequalities. Excluding that one distribution would still leave other profiles."
+        "next_action": "Test the zero binary sum and minimum common set size for all centres jointly with the pair incidences and bounds on each actual difference. Other size-128 profiles remain possible. At twelve products test the Sidon configuration with intersecting planes or multiplicity at least four."
       },
       {
         "id": "SRC-COMB-BINARY-TRIANGLES",
@@ -592534,7 +592608,7 @@
         "sources": [
           {
             "path": "combinatorics/AFFINE_SLICES.md",
-            "sha256": "dc649c3d1767ccffda3f3666fe6f889094ea9dca70fc25f991ee4d93f7f7450b",
+            "sha256": "204759fc6c1459d9e07b7582bcca6766d82f189df009f784f932417ebc60e0bf",
             "locator": "Fixing four positions"
           }
         ],
@@ -904724,10 +904798,25 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/BINARY_23_UPPER.md",
-          "sha256": "50a8c0e6b523e53d24b7bcf40c6cbfcd2b49bc7f950fc01d9a8b89146cc01ea8",
+          "sha256": "5d1a1ad192a5d88107c2e208d0da8b9b16304cc8a974fa2d0b8f0fb8c639a2e6",
           "locator": "Theorem (Length 23), Three even columns and One even column"
         },
         "assessment": "Puncture and extend by parity. With three even columns, five odd columns agree too often for the length-18 capacity. With one even column, row parity leaves zero or two switched edges. Two sparse columns force at least 86 positive values of a triple with only 79. In the two-edge case the regular plus rows give incompatible ranks."
+      },
+      {
+        "id": "RULE-COMB-BINARY-23-PROFILE",
+        "premises": [
+          "SRC-COMB-BINARY-23-DESIGN"
+        ],
+        "conclusion": "COMB-BINARY-23-PROFILE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/BINARY_23_UPPER.md",
+          "sha256": "5d1a1ad192a5d88107c2e208d0da8b9b16304cc8a974fa2d0b8f0fb8c639a2e6",
+          "locator": "What survives at 128 words, Compatibility of the centres and How often a difference can occur"
+        },
+        "assessment": "Common words have binary sum zero. Four of them would span an excluded affine plane by the third moments. Bound the operator norm of split character sums by covers with orthogonal families to limit paired endpoints."
       },
       {
         "id": "RULE-COMB-BINARY-22-EIGHTY",
@@ -904890,7 +904979,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/AFFINE_SLICES.md",
-          "sha256": "dc649c3d1767ccffda3f3666fe6f889094ea9dca70fc25f991ee4d93f7f7450b",
+          "sha256": "204759fc6c1459d9e07b7582bcca6766d82f189df009f784f932417ebc60e0bf",
           "locator": "Affine positions, Fixing four positions and When every four slopes are independent"
         },
         "assessment": "If every four affine slopes are independent, adjoin zero. The augmented kernel of any twelve Sidon points has exactly twelve weight-six words. Double counting those words after deletion excludes thirteen points."
@@ -904905,10 +904994,10 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/AFFINE_SLICES.md",
-          "sha256": "dc649c3d1767ccffda3f3666fe6f889094ea9dca70fc25f991ee4d93f7f7450b",
-          "locator": "The remaining twelve-product case, including Six kernels and Replay and use"
+          "sha256": "204759fc6c1459d9e07b7582bcca6766d82f189df009f784f932417ebc60e0bf",
+          "locator": "The remaining twelve-product case, including Dependent slopes, Disjoint planes and Replay and use"
         },
-        "assessment": "On each eight-word slice use sign sums to force a matching or a single exceptional pair. Analyze the integer character coefficients of each derivative. Test the possible surviving linear forms modulo each label, then count incidences of odd planes."
+        "assessment": "At a dependent quadruple use the complementary period, the two even projections and character inequalities for the half-distance cubic. On the Sidon projection combine the six derivative tests, odd-label incidence and simultaneous hyperplane bounds on pair slopes."
       },
       {
         "id": "RULE-COMB-STABILIZER-TEN",
@@ -1468094,17 +1468183,19 @@
         },
         {
           "path": "combinatorics/BINARY_23_UPPER.md",
-          "sha256": "50a8c0e6b523e53d24b7bcf40c6cbfcd2b49bc7f950fc01d9a8b89146cc01ea8",
+          "sha256": "5d1a1ad192a5d88107c2e208d0da8b9b16304cc8a974fa2d0b8f0fb8c639a2e6",
           "role": "proof",
           "claims": [
             "SRC-COMB-BINARY-23-REDUCTION",
-            "COMB-BINARY-23-UPPER"
+            "COMB-BINARY-23-UPPER",
+            "SRC-COMB-BINARY-23-DESIGN",
+            "COMB-BINARY-23-PROFILE"
           ],
           "dependencies": [],
           "gaps": [
             "GAP-COMB-BINARY-23-128"
           ],
-          "explanation": "Individual sign congruences at vertices outside the exceptional pairs exclude size 150. A separate distance distribution tests the scope at size 128.",
+          "explanation": "Individual sign congruences at vertices outside the exceptional pairs exclude size 150. A separate distance distribution tests the scope at size 128. The size-128 tests include four-centre cubic certificates and multiplicity bounds on fixed differences.",
           "statements": [
             {
               "locator": "Theorem (Length 23).** A binary code of length 23 and minimum Hamming distance",
@@ -1468125,22 +1468216,43 @@
                 "GAP-COMB-BINARY-23-128"
               ],
               "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Common neighbours).** Suppose the formal distribution",
+              "kind": "proposition",
+              "line": 507,
+              "title": "Proposition (Common neighbours).** Suppose the formal distribution",
+              "nodes": [
+                "COMB-BINARY-23-PROFILE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Difference multiplicities).** Under the same formal",
+              "kind": "proposition",
+              "line": 621,
+              "title": "Proposition (Difference multiplicities).** Under the same formal",
+              "nodes": [
+                "COMB-BINARY-23-PROFILE"
+              ],
+              "mapping_kind": "exact-statement"
             }
           ]
         },
         {
           "path": "combinatorics/replay/check_binary_23_upper.py",
-          "sha256": "f2d7b57506b901efb6e129c7619f25869dd19a16ccc8e77c03ac4d974ea6ba47",
+          "sha256": "9d411589ee4651e086077be3c80aaff696bf78ebf3979b743fe76c3a319aac84",
           "role": "evidence",
           "claims": [
             "SRC-COMB-BINARY-23-REDUCTION",
-            "COMB-BINARY-23-UPPER"
+            "COMB-BINARY-23-UPPER",
+            "COMB-BINARY-23-PROFILE"
           ],
           "dependencies": [],
           "gaps": [
             "GAP-COMB-BINARY-23-128"
           ],
-          "explanation": "Arithmetic audit of the polynomial, sign residues, budget inequalities and size-128 relaxation.",
+          "explanation": "Arithmetic audit of the polynomial, sign residues, budget inequalities and size-128 relaxation. The size-128 tests include four-centre cubic certificates and multiplicity bounds on fixed differences.",
           "statements": []
         },
         {
@@ -1469039,7 +1469151,7 @@
         },
         {
           "path": "combinatorics/AFFINE_SLICES.md",
-          "sha256": "dc649c3d1767ccffda3f3666fe6f889094ea9dca70fc25f991ee4d93f7f7450b",
+          "sha256": "204759fc6c1459d9e07b7582bcca6766d82f189df009f784f932417ebc60e0bf",
           "role": "proof",
           "claims": [
             "COMB-AFFINE-SLICES",
@@ -1469049,7 +1469161,7 @@
             "SRC-COMB-FOUR-AFFINES"
           ],
           "gaps": [],
-          "explanation": "Four fixed positions, Sidon counting, the six kernels, the character filter and its even-multiplicity case.",
+          "explanation": "Four fixed positions, Sidon counting, the six kernels, the character filter and its even-multiplicity case. The dependent projection and disjoint plane exclusions use integer character bounds.",
           "statements": [
             {
               "locator": "Theorem (Affine positions).** Let a uniform binary input of any",
@@ -1469064,8 +1469176,28 @@
             {
               "locator": "Proposition (Six kernels).** For twelve products and trivial",
               "kind": "proposition",
-              "line": 179,
+              "line": 180,
               "title": "Proposition (Six kernels).** For twelve products and trivial",
+              "nodes": [
+                "COMB-AFFINE-DIRECTIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Dependent slopes).** At eleven affine positions every",
+              "kind": "proposition",
+              "line": 333,
+              "title": "Proposition (Dependent slopes).** At eleven affine positions every",
+              "nodes": [
+                "COMB-AFFINE-DIRECTIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Disjoint planes).** In the rank-seven configuration,",
+              "kind": "proposition",
+              "line": 452,
+              "title": "Proposition (Disjoint planes).** In the rank-seven configuration,",
               "nodes": [
                 "COMB-AFFINE-DIRECTIONS"
               ],
@@ -1469115,7 +1469247,7 @@
         },
         {
           "path": "combinatorics/replay/check_affine_slices.py",
-          "sha256": "c68fd7513a40945d1e5cb926339e26f034139b24ef1fefa7fdbcf5adf9df9c09",
+          "sha256": "e953c6f95c50dead6e04fb3769bbf5cb8da9df363e8929df1e8fdcdc41b6bdc6",
           "role": "evidence",
           "claims": [
             "COMB-AFFINE-DIRECTIONS"
@@ -1469124,7 +1469256,7 @@
             "COMB-AFFINE-SLICES"
           ],
           "gaps": [],
-          "explanation": "Check the affine slope presentations, intersections and derivative congruences, with a callable necessary test for twelve planes.",
+          "explanation": "Check the affine slope presentations, intersections and derivative congruences, with a callable necessary test for twelve planes. The dependent projection and disjoint plane exclusions use integer character bounds.",
           "statements": []
         },
         {

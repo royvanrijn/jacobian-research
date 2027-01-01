@@ -6,7 +6,7 @@ No search over codes. The graph and rank deductions are in the written proof.
 from collections import Counter
 from fractions import Fraction
 from itertools import combinations, product
-from math import comb
+from math import comb, prod
 
 N, M = 23, 150
 SIGNS = (-1, 1)
@@ -209,6 +209,107 @@ def relaxation():
 
 
 
+def even_neighbours():
+    """Cubic separators for four common neighbours (including both centres)."""
+    separators = {
+        (12, 12, 12): (0, 64, -66, 4, -36, 17, -1, 3, 10),
+        (12, 12, 16): (0, -12, -12, 12, -12, 9, -3, -4, 11),
+        (16, 12, 12): (0, 36, -36, 12, -24, 9, -3, 3, 8),
+        (12, 16, 16): (-24, 8, -24, 24, 24, 13, -17, -17, 24),
+    }
+    for (u, v, w), c in separators.items():
+        d = (0, u, v, w)
+        sizes = (23-(u+v+w)//2, (u+v-w)//2, (u+w-v)//2, (v+w-u)//2)
+        assert sum(sizes) == 23 and min(sizes) >= 0
+        # The nine orbit sums in the order used in the proof.
+        def evaluate(moment):
+            def power(k):
+                return sum(moment((i,)*k) for i in range(4))
+
+            def cross(k, directions):
+                return sum(moment((i,)*k + (i ^ j,))
+                           for i in range(4) for j in directions
+                           if k == 2 or i < (i ^ j))
+
+            terms = (moment(()), power(1), power(2), cross(1, [1]),
+                     cross(1, [2, 3]), power(3), cross(2, [1]), cross(2, [2, 3]),
+                     sum(moment(idx) for idx in combinations(range(4), 3)))
+            return sum(a*b for a, b in zip(c, terms))
+
+        def at(dist):
+            vals = [(j-10)//2 for j in dist]
+            return evaluate(lambda idx: prod(vals[i] for i in idx))
+
+        def total(idx):
+            y = sum(23-2*d[i ^ j] for i, j in combinations(idx, 2))
+            return (128, 96, 72+8*y, 54+6*y)[len(idx)]
+
+        outside = evaluate(total) - sum(at([d[i ^ j] for i in range(4)])
+                                        for j in range(4))
+        tests = []
+        for a, b, e, f in product(*(range(n+1) for n in sizes)):
+            dist = (a+b+e+f, u+a+f-b-e, v+a+e-b-f, w+a+b-e-f)
+            if any(j not in (10, 12, 14, 16) for j in dist):
+                continue
+            if (v == 12 and any(dist[i] % 4 == dist[i ^ 1] % 4 == 0
+                                for i in (0, 2))):
+                continue
+            tests.append(at(dist))
+        assert tests and max(tests) <= 0 < outside
+        print("Affine plane", d[1:], "outside total", outside,
+              "individual upper bound", max(tests), "profiles", len(tests))
+
+
+def difference_bounds():
+    """The four split character certificates, with integer scaling."""
+    # Distance coefficients, low moments, high moments, slack, operator bound.
+    rows = {
+        10: ((852, -1992, -420, 0), (-146, 0, -58, 86, 0),
+             {(0, 10): 1392, (1, 10): 696, (2, 10): 174}, 22272, 1740),
+        12: ((-136, -280, 0, 0), (0, -37, -22, -15, -22),
+             {(0, 10): 45}, 1920, 270),
+        14: ((5, -11, -11, 5), (-2, 0, 0, 0, 2),
+             {(0, 14): 2, (1, 14): 2}, 64, 2),
+        16: ((0, 0, -576, -1120), (-107, 0, -80, 388, 316),
+             {(0, 14): 99, (0, 16): 198, (3, 16): 198}, 15840, 2178),
+    }
+    dist = (10, 12, 14, 16)
+    low = ((0, 2), (1, 0), (1, 2), (2, 0), (3, 0))
+    # Fractional covers of the high-degree masks by orthogonal families.
+    # A family type records the number of characters in each layer.
+    covers = {
+        10: [(783, (1, 1, 12)), (348, (0, 1, 12)), (609, (1, 13, 0))],
+        12: [(270, (11,))],
+        14: [(2, (1, 9))],
+        16: [(198, (15, 1, 0)), (594, (15, 0, 0)), (1386, (0, 0, 5))],
+    }
+    limits = []
+    for w, (dc, lc, high, slack, norm) in rows.items():
+        def split(i, j, a, b):
+            def k(r, d, n):
+                return sum((-1)**l * comb(d, l)*comb(n-d, r-l)
+                           for l in range(r+1))
+            return k(i, a, 23-w) * k(j, b, w)
+
+        assert sum(cost for cost, _ in covers[w]) == norm
+        for j, ((x, y), c) in enumerate(high.items()):
+            assert sum(cost*counts[j] for cost, counts in covers[w]) == (
+                c*comb(23-w, x)*comb(w, y))
+        coef = dict(zip(dist, dc))
+        def poly(a, b):
+            return sum(c*split(i, j, a, b)
+                       for (i, j), c in [*zip(low, lc), *high.items()])
+
+        profiles = [(a, b) for a in range(24-w) for b in range(w//2+1)
+                    if a+b in dist and a+w-b in dist]
+        assert max(poly(a, b)+coef[a+b]+coef[a+w-b] for a, b in profiles) == 0
+        counts = (74, 22, 14, 17)
+        assert sum(c*(n-(d == w)) for d, c, n in zip(dist, dc, counts)) - poly(0, 0) == slack
+        limits.append(128*(64*norm)**2 // (2*(64*norm+2*slack)**2))
+    assert limits == [32, 42, 16, 42]
+    print("Maximum unordered pairs per difference", limits)
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Run without -O so assertions are active")
@@ -220,4 +321,6 @@ if __name__ == "__main__":
     no_edges()
     print("Two-edge budget tuples checked:", two_edges())
     relaxation()
+    even_neighbours()
+    difference_bounds()
     print("Arithmetic checks passed, including the size-128 relaxation.")

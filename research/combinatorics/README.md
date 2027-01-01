@@ -142,6 +142,7 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Translation kernels at length 23 and distance ten | Internal result | proved | [Source](FIVE_FACTOR_CODES.md) |
 | At most 81 binary words of length 22 and minimum distance ten | Unpublished; independent review pending | proved | [Source](../../unpublished/binary-distance-ten/README.md) |
 | At most 149 binary words of length 23 and minimum distance ten | Unpublished; independent review pending | proved | [Source](../../unpublished/binary-distance-ten/README.md) |
+| Common neighbours and repeated differences in the 128-word profile | Internal result | proved | [Source](BINARY_23_UPPER.md) |
 | At most 80 binary words of length 22 and minimum distance ten | Internal result | proved | [Source](BINARY_MOMENTS.md) |
 | Column congruences at sizes 149 and 169 | Internal result | proved | [Source](BINARY_MOMENTS.md) |
 | Covering radii and a sharp limit on extensions of the length-22 examples | Internal result | proved | [Source](SEVEN_BIT_CODES.md) |
@@ -152,7 +153,7 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Five doubled polar planes spanning seven dimensions cannot attain distance ten | Internal result | proved | [Source](POLAR_SCREEN.md) |
 | Simultaneous affine constraints for the doubled planes of the search example | Internal result | proved | [Source](POLAR_SCREEN.md) |
 | At least twelve quadratic products for 128 words of length 23 | Internal result | proved | [Source](AFFINE_SLICES.md) |
-| Thirty test directions at twelve products | Internal result | proved | [Source](AFFINE_SLICES.md) |
+| Restrictions on the eleven affine positions and twelve polar planes | Internal result | proved | [Source](AFFINE_SLICES.md) |
 | Exactly 17,393,579 ten-plane stabilizer orbits | Internal result | proved | [Source](STABILIZER_ORBITS.md) |
 | Stabilizer orbits with eleven prescribed affine slopes | Internal result | proved | [Source](STABILIZER_ORBITS.md) |
 | Alternating graphs and norm-kernel Selmer groups for cyclic twists | Internal result | proved | [Source](ODD_PRIME_CODES.md) |
@@ -328,10 +329,10 @@ Scope limits:
 - At length 22 three inequivalent codes of size 64 and distance ten match the unrestricted lower record and exceed the linear distance bound of nine. In the original prime classes with five factors allowed, the ranks 9, 10 and 11 examples require 7, 11 and 13 five-factor readings respectively.
 - At length 22 and minimum distance ten, 64 to 80 words remain possible for the maximum. Weighted triangles and odd column products exclude size 81. The construction question at size 65 remains open.
 - At sizes 149 and 169 for the (23,10) and (27,12) entries, signed projections restrict the column residues. At (27,12) all 27 normalized sign sums must equal one modulo eight. Neither size is excluded.
-- At length 23 the unrestricted upper bound for minimum distance ten is 149. The size-128 question remains open even though the averaged projection and capacity tests admit an integer distance distribution.
+- At length 23 the unrestricted upper bound for minimum distance ten is 149. The formal 128-word distribution (1,74,22,14,17) would force trivial translation kernel and at least eight common words at distances divisible by four for every distance-12 or distance-16 pair. Neither its realizability nor the unrestricted size-128 question is settled.
 - At binary length 23 and distance at least ten, 64 words is the exact maximum if the translation kernel has dimension at least four. For uniform quadratic outputs, dimension at least two suffices.
 - Each of the three length-22 examples has covering radius eight, ruling out a distance-ten extension preserving all 64 projected words at length 23. At length 22 and distance nine, allowing a single-mask quadratic change to the third example gives a maximum of 76 words.
-- A uniform code of 128 words of one parity at length 23 and distance at least ten needs at least twelve nonlinear coordinates for quadratic encoders of polar rank at most two. This holds with arbitrary translation kernel and equal fibres. At twelve, a trivial kernel forces one configuration of eleven affine slopes. The existence question remains open.
+- A uniform code of 128 words of one parity at length 23 and distance at least ten needs at least twelve nonlinear coordinates for quadratic encoders of polar rank at most two. This holds with arbitrary translation kernel and equal fibres. At twelve the eleven affine slopes have one rank-seven configuration. Two distinct polar planes must intersect or a plane must occur at least four times. Existence remains open.
 - There are 17,393,579 ten-plane stabilizer orbits of rank seven with every projection onto. Fixing the eleven affine slopes at twelve products leaves only 48 linear symmetries. Six subspaces give a filter on thirty directions before the affine terms of the products are chosen.
 - A table of ten primes turns binary minors of order at most two into rank-zero twists with four prime factors, preserving Hamming distances in the isomorphism types of the two-primary Tate–Shafarevich groups. Twists can recur in this table.
 - For each odd prime ℓ, a fixed weight-two form reads linear codes using two Kurihara modular-symbol sums per coordinate and a shared denominator. Several moving primes give all finite maps under affine restrictions. This uses Kurihara and Sakamoto’s rank-zero system. A single squarefree coefficient reading in half-integral weight remains open.

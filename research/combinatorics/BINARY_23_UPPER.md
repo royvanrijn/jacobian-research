@@ -503,12 +503,200 @@ not impose compatibility across pairs of coordinates or different
 centers. They provide no construction. The [kernel restrictions](FIVE_FACTOR_CODES.md#the-next-length)
 and [polar restrictions](POLAR_SCREEN.md) concern special families.
 
+### Compatibility of the centres
+
+**Proposition (Common neighbours).** Suppose the formal distribution
+above is realized, even just as an average. For a word \(x\) let
+\(D_x\) consist of all words at distance divisible by four from \(x\),
+including \(x\). Every \(D_x\) has size 40. For \(d(x,y)=12\) or
+16, the size of \(D_x\cap D_y\) is a multiple of four at least eight.
+There is no affine plane with three direction weights \(12,16,16\).
+
+Use binary addition for words, writing \(X_{xz}=23-2d(x,z)\) for
+their sign inner product. The three vanishing character levels give
+a strength-three orthogonal array. In particular every polynomial
+of degree at most three in the signs has the same average as on the
+full cube. At each centre the zeroth through third moments of
+\(X_{xz}\), after subtracting the diagonal, uniquely determine the
+four off-diagonal counts by Vandermonde inversion. Thus every centre
+has the displayed distribution. Each character sum, of any degree,
+is divisible by 16. Expand its sign product as a product of one
+minus twice a bit. Terms of degrees up to three sum to signed
+multiples of 128 and all higher coefficients are divisible by 16.
+
+Here are simultaneous restrictions on a centre and its coordinate
+pairs. Use agreement sets with \(x\), of sizes \(13,11,9,7\).
+If \(r_i\) counts the seven-sets containing \(i\), the four incidence
+counts there are
+\[
+             (47-r_i,\ 3r_i-5,\ 21-3r_i,\ r_i),
+      \qquad 3\le r_i\le7,\qquad \sum r_i=119 .
+\]
+This follows from the one-coordinate equations above with
+\(v=17-r_i\), requiring all counts to lie within their shell sizes.
+If a coordinate pair occurs in \(a\) seven-sets and \(b\) nine-sets,
+its four off-diagonal counts are
+\[
+                 (18+2a+b,\ 13-3a-2b,\ b,\ a).
+\]
+Indeed the pair agrees on 32 words including \(x\), and each of the
+other 21 coordinates differs on 16 of them. These counts apply
+simultaneously. For example summing \(a\) and \(b\) over pairs
+through \(i\) gives \(6r_i\) and \(8(21-3r_i)\).
+
+For another centre put \(e_x(z)=(3-X_{xz})/4=(d(x,z)-10)/2\),
+including the diagonal value \(-5\). It is odd exactly on \(D_x\).
+The symmetric difference of \(D_x,D_y\) has size divisible by eight,
+since the difference modulo two of their indicators is affine in
+the binary word \(z\). Indeed half the weight of an even vector
+modulo two equals its second elementary symmetric function, with
+polar form given by the dot product on even vectors. Apply this
+to \(z+x,z+y\) and use the character divisibility above.
+Hence the intersection size is divisible by four.
+
+Moreover the binary sum of the common words is zero. In sign notation
+write \(x_i,y_i,z_i\) for the corresponding signs. Orthogonality
+through triples gives
+\[
+ \sum_z e_x(z)e_y(z)=8(9+X_{xy}),\qquad
+ \sum_z e_x(z)e_y(z)z_i=-24(x_i+y_i).
+\]
+Subtract and halve. The sum of \(e_x e_y\) over the negative signs
+in column \(i\) is even. This proves the assertion on every coordinate.
+
+If \(d(x,y)=12,16\), both endpoints lie in the intersection. Size
+four would give an affine plane by the zero sum. Translate and label
+its points \(p_0=0,p_1,p_2,p_3=p_1+p_2\) with the original endpoints
+first. All three nonzero weights \(u,v,w\) belong to \(\{12,16\}\).
+The corresponding membership indicators sum to zero modulo two.
+The polar term \(p_1\cdot p_2\) is zero since all three weights are
+divisible by four. Thus \(D_{p_0}\triangle D_{p_1}\) equals
+\(D_{p_2}\triangle D_{p_3}\). Both intersections have size four,
+so no outside word has two distances divisible by four within either
+indicated pair.
+
+The following small cubic certificates exclude this situation.
+For an outside word put \(t_i=e_{p_i}(z)\), with indices added by
+binary XOR. Use the nine polynomials
+\[
+ 1,\quad \sum t_i,\quad\sum t_i^2,\quad L_1,\quad L_2+L_3,\quad
+ \sum t_i^3,\quad M_1,\quad M_2+M_3,\quad\sum_{i<j<k}t_it_jt_k ,
+ \qquad
+ L_j=\sum_{i<i\oplus j}t_it_{i\oplus j},\quad
+ M_j=\sum_i t_i^2 t_{i\oplus j}.
+\]
+Each row gives coefficients in this order.
+
+| \(u,v,w\) | Coefficients | Outside profiles | Required outside sum |
+|---|---|---:|---:|
+| 12,12,12 | 0,64,−66,4,−36,17,−1,3,10 | 76 | 384 |
+| 12,12,16 | 0,−12,−12,12,−12,9,−3,−4,11 | 57 | 368 |
+| 16,12,12 | 0,36,−36,12,−24,9,−3,3,8 | 59 | 160 |
+| 12,16,16 | −24,8,−24,24,24,13,−17,−17,24 | 41 | 304 |
+
+In the last row relabel the directions freely and omit even the
+intersection restriction. Three sixteens are impossible since the
+union of two generating supports would have size 24. Otherwise
+swap the last two points if needed. To check the sign on outside
+words divide the coordinates according to the bits of \(p_1,p_2\)
+in order \(00,11,10,01\). The block sizes are
+\[
+ 23-(u+v+w)/2,\quad (u+v-w)/2,\quad (u+w-v)/2,\quad(v+w-u)/2 .
+\]
+Range each block weight from zero through its size. Compute the four
+distances by complementing the selected blocks, keep only allowed
+distances and impose the indicated pair restriction in the first
+three rows. The maximum polynomial value is zero in every row.
+Yet the required sum is positive. For a monomial of degree zero,
+one, two or three the sum over all words is respectively
+\[
+                   128,\quad96,\quad72+8Y,\quad54+6Y,
+\]
+where \(Y\) sums \(X_{p_i p_j}\) over pairs of factor occurrences,
+including repetitions. This follows by expanding the sign products.
+Subtracting the four plane evaluations gives the last column.
+This proves the proposition.
+
+### How often a difference can occur
+
+**Proposition (Difference multiplicities).** Under the same formal
+distribution, a fixed difference of weight \(10,12,14,16\) occurs
+on at most \(32,42,16,42\) unordered pairs respectively. In
+particular no nonzero translation period is possible.
+
+Fix the difference of weight \(W\). For any pair \(x,y\) with that
+difference let \(a,b\) count the positions where \(z\) differs from
+\(x\) outside and inside its support. Define \(K_{ij}\) as the product
+of the two ordinary Krawtchouk polynomials in those blocks, of degrees
+\(i,j\), respectively. Equivalently sum the difference characters
+over all choices of \(i\) outside and \(j\) inside positions. Take
+\(P\) to be the indicated high-degree combination, \(L\) the
+combination at indices \((0,2),(1,0),(1,2),(2,0),(3,0)\), and \(c\)
+a function on the four distances in increasing order.
+
+| \(W\) | \(P\) | \(L\) coefficients | \(c\) | \(s\) | \(N\) |
+|---|---|---|---|---:|---:|
+| 10 | \(174(8K_{0,10}+4K_{1,10}+K_{2,10})\) | −146,0,−58,86,0 | 852,−1992,−420,0 | 22272 | 1740 |
+| 12 | \(45K_{0,10}\) | 0,−37,−22,−15,−22 | −136,−280,0,0 | 1920 | 270 |
+| 14 | \(2(K_{0,14}+K_{1,14})\) | −2,0,0,0,2 | 5,−11,−11,5 | 64 | 2 |
+| 16 | \(99(K_{0,14}+2K_{0,16}+2K_{3,16})\) | −107,0,−80,388,316 | 0,0,−576,−1120 | 15840 | 2178 |
+
+For \(0\le a\le23-W,\ 0\le b\le W/2\) with both distances allowed,
+the table satisfies
+\[
+  P(a,b)+L(a,b)+c(a+b)+c(a+W-b)\le0,\qquad
+  s=\sum_d (A_d-{\bf1}_{d=W})c(d)-(P+L)(0,0)>0 ,
+\]
+where \(d\) ranges over the four positive distances. The checker
+evaluates all such profiles. All inside degrees are even, so the
+same inequality holds on replacing \(b\) by \(W-b\). Sum over the
+126 other words, then restore both endpoints. Since \(L\) sums to
+zero by the design property, \(\sum_z P(x,z)\le-2s\) at every
+paired endpoint.
+
+On the entire code define the positive semidefinite matrix
+\(T=(P(x,z)/128)_{x,z}\) for the fixed coordinate split.
+Its operator norm is at most \(N\). Indeed each character contributes
+an orthogonal projector onto its sign column with its indicated
+coefficient. Within a family of masks differing pairwise on at most
+three positions the columns are orthogonal. Use the following
+covers after removing the common factor in each row.
+
+* At ten, suppress the fixed inside mask. Give weight \(1/2\) to
+  each of the thirteen families consisting of an outside singleton
+  \(i\) and all pairs through \(i\). Give weight \(7/2\) to the
+  family of all singletons. Include the empty outside mask in
+  the singleton family and in a fraction 9/13 of each star by
+  splitting its coefficient. This gives it weight eight at total
+  cost ten.
+* At twelve the inside masks omit a pair. Give weight \(1/2\) to
+  each star of omitted pairs, costing six.
+* At fourteen there is just one family.
+* At sixteen the same stars cost eight. Include the full inside
+  mask in four stars to give it weight two. For outside triples
+  with full inside mask, use all triples containing a prescribed
+  pair, with weight \(2/3\) for each of the 21 pairs. This costs
+  fourteen more.
+
+Let \(p\) be the fraction of paired endpoints. The contraction
+\(I-2T/N\) sends the all-ones vector to a vector with entries at
+least \(1+2s/(64N)\) on them. Its squared norm is at most 128.
+Thus \(p\le(1+2s/(64N))^{-2}\). Taking the floor of \(64p\)'s
+upper bound gives the stated integers.
+
+These restrictions leave geometric realizability open. A further
+test is to assign the common sets simultaneously, with binary sum
+zero and the coordinate-pair incidences above, while respecting the
+multiplicities of the actual differences. Even excluding this profile
+would not rule out other size-128 distributions.
+
 ## Scope and arithmetic checks
 
 The proof is internal and written. The [integer checker](replay/check_binary_23_upper.py)
 recomputes the budgets and residue tests, checks the local polynomial
 expansions by character multiplication, and verifies the finite bounds
-in the case splits. It also checks the size-128 distribution above.
+in the case splits. It also checks the size-128 distribution, the four cubic separators
+and the four difference certificates above.
 Run from the repository root with Python 3.12.3
 and the standard library.
 

@@ -94,9 +94,180 @@ def passes(planes):
     return True
 
 
+def kernel_words(missing):
+    """Order by adjoining the least new binary word as the next basis vector."""
+    labels = [i for i in range(16) if i not in missing]
+    words = [0]
+    for u in range(2048):
+        if u.bit_count() % 2 or u in words:
+            continue
+        if not reduce(xor, (x for j, x in enumerate(labels) if u >> j & 1), 0):
+            words += [v ^ u for v in words]
+    assert len(set(words)) == len(words) == 64
+    assert all(words[u ^ v] == words[u] ^ words[v] for u in range(64)
+               for v in range(64))
+    return words
+
+
+def columns(degree):
+    return [sum(1 << x for x in range(64) if x & m == m)
+            for m in range(1, 64) if m.bit_count() <= degree]
+
+
+def restricted_basis(cols, mask):
+    """Separate a basis of evaluations on mask and a basis vanishing there."""
+    pivots = {}
+    kernel = []
+    for col in cols:
+        while col & mask:
+            i = (col & mask).bit_length() - 1
+            if i not in pivots:
+                pivots[i] = col
+                break
+            col ^= pivots[i]
+        else:
+            assert col
+            kernel.append(col)
+    return pivots, kernel
+
+
+# The first entry counts copies of the trivial character. Further entries
+# are nonzero character masks, repeated to indicate multiplicity.
+CUTS = [
+    [(3, 1, 4, 8, 26, 32, 32, 43, 60), (2, 1, 2, 16, 51),
+     (2, 2, 8, 21, 63), (3, 2, 4, 9, 21, 26), (3, 1, 6, 8, 21, 26),
+     (2, 16, 21, 26, 63), (2, 16, 32, 51, 60, 63),
+     (4, 1, 8, 16, 26, 32, 32, 60, 63)],
+    [(2, 2, 4, 8, 16), (1, 27, 45, 54)],
+]
+
+
+def projection_test(missing, cuts):
+    words = kernel_words(missing)
+    weight = [w.bit_count() for w in words]
+    mask = sum(1 << i for i, w in enumerate(weight) if w == 4)
+    assert min(weight[1:]) == 4 and max(weight) <= 10
+    pivots, kernel = restricted_basis(columns(2), mask)
+    assert len(pivots) == 20
+    assert kernel == [sum(1 << i for i, w in enumerate(weight) if w % 4)]
+    assert len(restricted_basis(columns(1), kernel[0])[0]) == 6
+
+    pivots, kernel = restricted_basis(columns(3), mask)
+    f = 0
+    while (f ^ mask) & mask:
+        f ^= pivots[((f ^ mask) & mask).bit_length()-1]
+    pool = [f]
+    for v in kernel:
+        pool += [x ^ v for x in pool]
+    assert len(pool) == len(set(pool)) and all((x & mask) == mask for x in pool)
+    active = [u for u in range(1, 64) if weight[u] != 4]
+    # For each cut tabulate the maximum contribution when F(u) is zero
+    # or one. Negative coefficients use the lower endpoint.
+    def prepare(cut):
+        copies, *others = cut
+        assert copies > 0 and all(0 < i < 64 for i in others)
+        rhs = 39*copies - 9*len(others)
+        table = []
+        for u in active:
+            c = copies + sum(1-2*bit(u, v) for v in others)
+            k = (weight[u]-6)//2
+            table.append(tuple(c*((k+j)**2 if c >= 0 else (k+j) % 2)
+                               for j in (0, 1)))
+        return rhs, table
+
+    def passes_cut(poly, test):
+        rhs, table = test
+        return sum(row[poly >> u & 1] for u, row in zip(active, table)) >= rhs
+
+    counts = [len(pool)]
+    for group in [[(1,)], [(1, v) for v in range(1, 64)], cuts]:
+        for cut in group:
+            test = prepare(cut)
+            pool = [p for p in pool if passes_cut(p, test)]
+        counts.append(len(pool))
+    print("Omitted labels", missing, "weight-four directions", mask.bit_count(),
+          "cubic counts", counts)
+    return counts
+
+
+def dependent_quadruple():
+    assert projection_test([0, 1, 2, 4, 8], CUTS[0]) == [65536, 57364, 832, 0]
+    assert projection_test([0, 1, 2, 3, 4], CUTS[1]) == [32768, 26012, 728, 0]
+
+
+def binary_rank(vectors):
+    basis = {}
+    for x in vectors:
+        while x:
+            i = x.bit_length()
+            if i not in basis:
+                basis[i] = x
+                break
+            x ^= basis[i]
+    return len(basis)
+
+
+def disjoint_planes():
+    nonzero = range(1, 128)
+    planes = [(a, b, a ^ b) for a, b in combinations(nonzero, 2) if b < a ^ b]
+    assert len(planes) == 2667
+    # Bit masks on the 127 directions, with bit zero left unused.
+    support = [sum(bit(v, u) << u for u in nonzero) for v in range(128)]
+    kernels = [sum(1 << u for u in h) for h in KERNELS]
+    active = [support[a] | support[b] for a, b, _ in planes]
+    assert min(sum((k & t).bit_count() for k in kernels) for t in active) == 20
+    groups = [[] for _ in range(64)]
+    for (a, b, c), t in zip(planes, active):
+        points = (1 << a) | (1 << b) | (1 << c)
+        for l in nonzero:
+            change = t & ~support[l]
+            counts = [(k & change).bit_count() for k in kernels]
+            if max(counts) <= 2:
+                used = sum(1 << i for i, n in enumerate(counts) if n)
+                groups[used].append((points, l, a, b, change))
+    assert sum(map(len, groups)) == 15252
+    # Larger masks first. The list for each free mask keeps the same order.
+    order = sorted(range(64), key=int.bit_count, reverse=True)
+    records = [(m, row) for m in order for row in groups[m]]
+    allowed = [[j for j, (m, _) in enumerate(records) if m & free == m]
+               for free in range(64)]
+    histogram = Counter()
+
+    def test(chosen):
+        costs = []
+        for u in nonzero:
+            labels = [a*bit(b, u) ^ b*bit(a, u)
+                      for _, _, a, b, change in chosen if change >> u & 1]
+            costs.append(max(0, 4*binary_rank(labels) - 2*len(labels)))
+        largest = max(sum(costs[u-1] for u in nonzero if not bit(v, u))
+                      for v in SLOPES)
+        assert largest > 148
+        histogram[largest] += 1
+
+    def visit(start, free, taken, remaining, chosen):
+        for j in allowed[free]:
+            if j < start:
+                continue
+            m, row = records[j]
+            points, l = row[:2]
+            if points & taken:
+                continue
+            if len(chosen) == 5:
+                if remaining == l:
+                    test(chosen + [row])
+            else:
+                visit(j+1, free ^ m, taken | points, remaining ^ l, chosen + [row])
+
+    visit(0, 63, 0, reduce(xor, SLOPES), [])
+    assert histogram == {184: 48, 188: 24, 192: 944, 204: 24, 208: 24}
+    print("Maximum hyperplane costs", sorted(histogram.items()))
+
+
 def main():
     if not __debug__:
         raise RuntimeError("Enable assertions")
+    dependent_quadruple()
+    disjoint_planes()
     shapes = normalize()
     assert len(shapes) == 21840 and shapes == orbit()
     print("Normalized lists", len(shapes), "in one orbit")
