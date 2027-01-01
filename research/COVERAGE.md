@@ -6,7 +6,7 @@ This index maps the retained current research and paper sources to graph stateme
 
 Generated navigation, tooling guides and immutable deposited archives are excluded from this current-source inventory. Archived publication integrity is checked separately.
 
-**Inventory:** 12019/12019 documents; 13769 explicit source declarations indexed. Current mappings pass.
+**Inventory:** 12021/12021 documents; 13770 explicit source declarations indexed. Current mappings pass.
 
 [Dependency graph](DEPENDENCIES.md) · [Exact scopes](SCOPES.md) · [Maintenance guide](DEPENDENCY_GUIDE.md)
 
@@ -3951,6 +3951,7 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [combinatorics/SPLIT_UNIVERSAL.md](combinatorics/SPLIT_UNIVERSAL.md) | evidence | 3 | COMB-SPLIT-UNIVERSAL, COMB-SPLIT-UNIVERSAL-RESTRICTED, COMB-SPLIT-UNIVERSAL-431 | Four rings with an independent parity obstruction for each split, a larger tree allowing any two matchings to stay fixed, exhaustive transfer tests and realisation on the same marked Selmer space. |
 | [combinatorics/STABILIZER_ERASURES.md](combinatorics/STABILIZER_ERASURES.md) | proof | 3 | COMB-STABILIZER-ENTROPY, COMB-STABILIZER-ERASURES, COMB-STABILIZER-SELMER-IMAGES | Entropy, erasure fidelity and logical subspaces from the trace theorem. Only the repetition example needs the three-prime certificate. |
 | [combinatorics/STABILIZER_ORBITS.md](combinatorics/STABILIZER_ORBITS.md) | proof | 2 | COMB-STABILIZER-TEN, COMB-STABILIZER-TWELVE | Stabilizer equivalence, extension comparison, Burnside counts, invariant subspaces, affine slope stabilizer and arithmetic interpretation. |
+| [combinatorics/TERNARY_FINGERPRINTS.md](combinatorics/TERNARY_FINGERPRINTS.md) | proof | 1 | COMB-SEPARATING-128, COMB-SEPARATING-FIVE-MARKS | Five-mark construction and length obstruction, inverse-moment selection, four-trit orbit and finite comparisons. |
 | [combinatorics/THETA_BALANCED_PFAFFIANS.md](combinatorics/THETA_BALANCED_PFAFFIANS.md) | proof | 3 | COMB-THETA-BALANCED-FOUR, COMB-THETA-BALANCED-ORDERS, COMB-THETA-BALANCED-CEILING, GAP-COMB-THETA-UNSELECTED-LIMIT | Balanced offsets, grouped restrictions, the unselected collision estimate and the shared helper bound. |
 | [combinatorics/THETA_CONSECUTIVE.md](combinatorics/THETA_CONSECUTIVE.md) | proof | 3 | COMB-THETA-RECURRENT-BLOCKS, COMB-THETA-UNIVERSAL-WINDOW, COMB-THETA-SHORT-TUPLE-CRITERION, GAP-COMB-THETA-CONSECUTIVE | Recurrent blocks, construction for a finite horizon and the implication from a short-tuple estimate. Fixed multipliers at all lengths remain a separate goal. |
 | [combinatorics/THETA_CUTS.md](combinatorics/THETA_CUTS.md) | proof | 2 | COMB-THETA-CUTS, COMB-THETA-POTTS | Four-prime matching parity on stars, the uniform cut law and weighted edge averages for arbitrary graphs. |
@@ -3992,6 +3993,7 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [combinatorics/replay/check_cycle_covers.py](combinatorics/replay/check_cycle_covers.py) | evidence | 0 |  | Direct enumeration, the signed and positive counts, two blocked flows, the Petersen census, cut-code reconstruction, joint exterior ranks and marked prime matrices. The deep option checks Selmer dimensions with PARI/GP 2.15.4 for all 73 twists. |
 | [combinatorics/replay/check_eight_products.cpp](combinatorics/replay/check_eight_products.cpp) | evidence | 0 | COMB-SEVEN-COST | Test the graph and hyperplane cases for eight nonlinear outputs and the necessary affine-column constraints. |
 | [combinatorics/replay/check_extension.py](combinatorics/replay/check_extension.py) | evidence | 0 | COMB-SEVEN-EXTENSION | Test covering radii for all three examples and check the exact constraints for the proposed seventh input. |
+| [combinatorics/replay/check_fingerprints.py](combinatorics/replay/check_fingerprints.py) | evidence | 0 | SRC-COMB-SEPARATING-128, COMB-SEPARATING-128, COMB-SEPARATING-FIVE-MARKS | Regenerates two tables, checks pair packing, weighted profiles, direct separation and design and deletion comparisons. |
 | [combinatorics/replay/check_five_factor_codes.py](combinatorics/replay/check_five_factor_codes.py) | evidence | 0 | COMB-FIVE-22, COMB-FIVE-23 | Verify the three length-22 codes, their arithmetic readings and optimal costs, and the length-23 split polynomial inequalities. |
 | [combinatorics/replay/check_five_factor_kernel.cpp](combinatorics/replay/check_five_factor_kernel.cpp) | evidence | 0 | COMB-FIVE-22 | Enumerate possible even four-dimensional translation subgroups and test whether five cosets fit. Check all local changes through ten deletions at length 22. |
 | [combinatorics/replay/check_five_flow.py](combinatorics/replay/check_five_flow.py) | evidence | 0 | CERT-COMB-FIVE-FLOW, COMB-FIVE-FLOW-EXAMPLES | Depth-first chord sets and incidence checks, two flow counts by two methods and direct pair sums on 17a1. |

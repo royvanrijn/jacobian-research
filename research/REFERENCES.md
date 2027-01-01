@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 3637 cited resources; 1360 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 3639 cited resources; 1360 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-356 scoped comparisons name 973 DAG nodes, including 453 of 9459 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+356 scoped comparisons name 973 DAG nodes, including 453 of 9460 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -867,6 +867,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Bounding the exponential sum on squares of some sifted sequences](https://arxiv.org/html/2604.09448v1) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses; ARITHMETIC-SIMULTANEOUS-NORM-SUMS, GAP-ARITH-M12-GLOBAL-COUNTING |
 | [Bounding the least prime ideal in the Chebotarev density theorem](https://arxiv.org/pdf/1508.00287#page=2) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-K3-POLYNOMIAL-PRIME |
 | [Bounding the radii of balls meeting every connected component of semi-algebraic sets](https://arxiv.org/abs/0911.1340) | paper | source_read | [factorial/image-rigidity/sources/basu-roy-explicit-radius-2010.pdf](factorial/image-rigidity/sources/basu-roy-explicit-radius-2010.pdf) :: Theorem 3 p. 5, definitions p. 3 and Section 5 pp. 13–14 | 1 uses; FACTORIAL-SFC-EXPLICIT-GAUSSIAN-CUTOFF-TRANSFER, SRC-FACT-BASU-ROY-BOUNDED-WEAK-SIGN-RADIUS |
+| [Bounds and Algorithms for Frameproof Codes and Related Combinatorial Structures](https://arxiv.org/pdf/2303.07211#page=5) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; COMB-SEPARATING-128 |
 | [Bounds for Binary Codes of Length Less Than 25](https://neilsloane.com/doc/Me54.pdf#page=7) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; COMB-BINARY-23-CONTACTS, COMB-BINARY-23-UPPER, SRC-COMB-BINARY-23-REDUCTION |
 | [Bounds for binary codes of length less than 25](https://ir.cwi.nl/pub/6624/6624D.pdf) | report | source_read | not retained; citation/application boundary recorded | 1 uses; COMB-BINARY-23-CONTACTS, COMB-BINARY-23-UPPER |
 | [Bounds for moments of ℓ-torsion in class groups](https://arxiv.org/pdf/2309.07204) | paper | source_read | not retained; citation/application boundary recorded | 3 uses; ARITH-ABC-HIGHER-ODD-PRIME-PATH-SIGNED-TORSION-MOMENTS, ARITH-ELLIPTIC-CONDUCTOR-2GAMMA-MOMENT, ARITH-ELLIPTIC-CONDUCTOR-4GAMMA-MOMENT, ARITH-X011-NEGATIVE-TWIST-FULL-FIVE-SELMER-MOMENTS |
@@ -1692,6 +1693,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Grothendieck Inequalities for Semidefinite Programs with Rank Constraint](https://theoryofcomputing.org/articles/v010a004/v010a004.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; PIS-THREE-CELL-CROSS-ROTATION-BOUNDED-RANK-LIMIT |
 | [Grothendieck–Riemann–Roch](https://stacks.math.columbia.edu/tag/02UO) | reference_work | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-QUARTIC-SURFACE-INSTABILITY, EXT-QUARTIC-CURVE-PUSHFORWARD |
 | [Group actions on affine cones](https://arxiv.org/pdf/0905.4647v2) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; HESSIAN-PLINTH-AND-INVARIANT-REPLICA-EXTENSION |
+| [Group divisible designs with block size five](https://arxiv.org/pdf/2202.13911#page=6) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; COMB-SEPARATING-128 |
 | [Group schemes of prime order](https://www.numdam.org/item/ASENS_1970_4_3_1_1_0.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-RM-SPLIT-ISOGENY-TRACE-ZERO-RETURN |
 | [Group Theory and Three-Dimensional Manifolds](https://doi.org/10.1007/BF01112046) | book | source_read | [meridional-rank/representations/sources/stallings-1971.pdf](meridional-rank/representations/sources/stallings-1971.pdf) :: Theorem1.B.5, printedp6; author discussion and references23/24 | 7 uses; EXT-GRUSHKO |
 | [Groupes algébriques associés aux modules de Hodge–Tate](https://www.numdam.org/article/AST_1979__65__155_0.pdf) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-ZHENG-PERIOD-SEPARATION, CM-MULTIPLICITY-ONE-EXACT-FROBENIUS-POWER, EXT-CM-SEN-HODGE-TATE-LIE-OPERATOR |

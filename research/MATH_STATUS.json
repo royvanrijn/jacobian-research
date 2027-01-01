@@ -215787,6 +215787,43 @@
           ]
         },
         {
+          "id": "COMB-SEPARATING-128",
+          "title": "Ternary fingerprints for 128 recipients",
+          "scope": "A 27-trit code for 128 recipients prevents any coalition of at most four from reproducing an outsider under the narrow-sense marking assumption. Length 27 is optimal with at most five nonzero positions per word and a required nonzero witness on the target. A weighted four-trit block orbit gives a second code of length 64. Neither table guarantees separation after one erasure.",
+          "state": "proved",
+          "proof_type": "written+exact_certificate",
+          "canonical_source": "combinatorics/TERNARY_FINGERPRINTS.md",
+          "checker": "combinatorics/replay/check_fingerprints.py",
+          "artifact_hash": "sha256:0e9e3dafe0bac05d8a9d06eae1d858aa1b053ff0900eea9eaea7f469fcbfc4d6",
+          "evidence": [
+            "combinatorics/replay/check_fingerprints.py",
+            "combinatorics/data/fingerprints27.csv",
+            "combinatorics/data/fingerprints64.csv"
+          ],
+          "dependency_coverage": "complete",
+          "verification_note": "Internal CPython 3.12 replay of the seed construction, the restricted counting bound by written proof, and 1,322,832,000 coalition–outsider checks per table. In 256 fixed trials the weighted orbit passed 192 times and the unweighted control 196. No claim of unrestricted optimality, tracing, independent review or a solution for growing blocks.",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "sources": [
+            {
+              "path": "combinatorics/TERNARY_FINGERPRINTS.md",
+              "sha256": "84b12833686accdf3a61cb35236490aa13ccaa689cc5571d3305ec33eaa9cf95",
+              "locator": "The short construction, Four-trit weighted experiment and Direct enumeration"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Minimum length of a ternary 4-frameproof code",
+              "domain": "128 words, narrow-sense marking assumption, exact symbols",
+              "sense": "upper",
+              "value": 27,
+              "units": "trits"
+            }
+          ]
+        },
+        {
           "id": "COMB-THETA-BALANCED-FOUR",
           "title": "Eight translations attain 105/256 on all negative three-cycle primes",
           "state": "proved",
@@ -600610,6 +600647,52 @@
             "locator": "Pinned explicit-formula replay, full prime sieve and sampled trace checks"
           }
         ]
+      },
+      {
+        "id": "SRC-COMB-SEPARATING-128",
+        "title": "Two explicit ternary tables and finite separation checks",
+        "scope": "Five cyclic seeds yield 135 words of weight five, with at most one matching mark per pair. The selected 128 rows and the 128-row weighted orbit each pass all 10,668,000 size-four tests against every outsider. Both have a one-position witness of tightness.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_fingerprints.py",
+            "sha256": "0e9e3dafe0bac05d8a9d06eae1d858aa1b053ff0900eea9eaea7f469fcbfc4d6",
+            "locator": "packed, weighted, certify, comparison, benchmarks and exhaustive"
+          },
+          {
+            "path": "combinatorics/data/fingerprints27.csv",
+            "sha256": "1ce823d32bfcacc302ef1b2a9cc06ec88d07e64bce96400a058338d59390dc6d",
+            "locator": "IDs 1 through 128"
+          },
+          {
+            "path": "combinatorics/data/fingerprints64.csv",
+            "sha256": "002bbbe019331036beb52b23980ba26097011b82c9bea279d53458857959f698",
+            "locator": "IDs 1 through 128"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "COMB-SEPARATING-FIVE-MARKS",
+        "title": "Five-mark ternary packing and its length limit",
+        "scope": "The 135-word construction works at length 27. At length at most 26 any code with at most five nonzero positions per word requiring separation on a nonzero position of the target has at most 124 words.",
+        "topic": "combinatorics",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/TERNARY_FINGERPRINTS.md",
+            "sha256": "84b12833686accdf3a61cb35236490aa13ccaa689cc5571d3305ec33eaa9cf95",
+            "locator": "Proposition (Five marks)"
+          }
+        ],
+        "evidence_type": "written_proof"
       }
     ],
     "implications": [
@@ -921086,6 +921169,37 @@
           "locator": "Conditional analytic bounds"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "RULE-COMB-SEPARATING-FIVE-MARKS",
+        "premises": [
+          "SRC-COMB-SEPARATING-128"
+        ],
+        "conclusion": "COMB-SEPARATING-FIVE-MARKS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/TERNARY_FINGERPRINTS.md",
+          "sha256": "84b12833686accdf3a61cb35236490aa13ccaa689cc5571d3305ec33eaa9cf95",
+          "locator": "Proposition (Five marks)"
+        },
+        "assessment": "At most four matching marks can be supplied. Removing private marks leaves a pair packing, so an incidence count excludes length 26 in the specified class."
+      },
+      {
+        "id": "RULE-COMB-SEPARATING-128",
+        "premises": [
+          "COMB-SEPARATING-FIVE-MARKS",
+          "SRC-COMB-SEPARATING-128"
+        ],
+        "conclusion": "COMB-SEPARATING-128",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/TERNARY_FINGERPRINTS.md",
+          "sha256": "84b12833686accdf3a61cb35236490aa13ccaa689cc5571d3305ec33eaa9cf95",
+          "locator": "Choosing the 128 assignments, Four-trit weighted experiment and Direct enumeration"
+        },
+        "assessment": "Restriction to a subset preserves separation. The orbit and both retained tables have direct finite tests. Every smaller coalition can be enlarged while excluding the outsider."
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1087475,6 +1087589,58 @@
               "nodes": [
                 "ARITH-X1020-SPECIALIZATION-SEARCH",
                 "SRC-ARITH-X1020-SPECIALIZATION-DATA"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-SEPARATING-FORBES",
+          "title": "Group divisible designs with block size five",
+          "citation": "A. D. Forbes, arXiv:2202.13911v2, Theorem 3.1, p. 6.",
+          "identifiers": {
+            "arxiv": "2202.13911"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2202.13911#page=6"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read the type 4^12 8^1 construction and regenerated all 144 blocks from its three bases, checking each point pair.",
+          "uses": [
+            {
+              "path": "combinatorics/TERNARY_FINGERPRINTS.md",
+              "locator": "Finite comparisons, 28 trits by design conversion",
+              "role": "context",
+              "nodes": [
+                "COMB-SEPARATING-128"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-SEPARATING-DALAI",
+          "title": "Bounds and Algorithms for Frameproof Codes and Related Combinatorial Structures",
+          "citation": "M. Dalai, S. Della Fiore, A. A. Rescigno and U. Vaccaro, arXiv:2303.07211v1, Theorem IV.3, p. 5.",
+          "identifiers": {
+            "arxiv": "2303.07211"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2303.07211#page=5"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Checked the stated expurgation inequality at q = 3, k = 4, n = 128. The note counts the four-member coalitions directly.",
+          "uses": [
+            {
+              "path": "combinatorics/TERNARY_FINGERPRINTS.md",
+              "locator": "Finite comparisons, 95 and 85 trits by independent symbols",
+              "role": "context",
+              "nodes": [
+                "COMB-SEPARATING-128"
               ]
             }
           ]
@@ -1488224,6 +1488390,46 @@
           "gaps": [],
           "statements": [],
           "explanation": "Compute ICARM size fields on the global minimal models and compare at the certified rank thresholds."
+        },
+        {
+          "path": "combinatorics/TERNARY_FINGERPRINTS.md",
+          "sha256": "84b12833686accdf3a61cb35236490aa13ccaa689cc5571d3305ec33eaa9cf95",
+          "role": "proof",
+          "claims": [
+            "COMB-SEPARATING-128",
+            "COMB-SEPARATING-FIVE-MARKS"
+          ],
+          "dependencies": [
+            "SRC-COMB-SEPARATING-128"
+          ],
+          "gaps": [],
+          "explanation": "Five-mark construction and length obstruction, inverse-moment selection, four-trit orbit and finite comparisons.",
+          "statements": [
+            {
+              "locator": "Proposition (Five marks).** There is a ternary 4-frameproof code of",
+              "kind": "proposition",
+              "line": 37,
+              "title": "Proposition (Five marks).** There is a ternary 4-frameproof code of",
+              "nodes": [
+                "COMB-SEPARATING-FIVE-MARKS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_fingerprints.py",
+          "sha256": "0e9e3dafe0bac05d8a9d06eae1d858aa1b053ff0900eea9eaea7f469fcbfc4d6",
+          "role": "evidence",
+          "claims": [
+            "SRC-COMB-SEPARATING-128",
+            "COMB-SEPARATING-128",
+            "COMB-SEPARATING-FIVE-MARKS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Regenerates two tables, checks pair packing, weighted profiles, direct separation and design and deletion comparisons.",
+          "statements": []
         }
       ]
     },

@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 25483 claim/source nodes, 20017 implication rules and 158 documented equivalence components. conditional: 316; falsified: 56; open: 1067; proved: 24044.
+The graph contains 25486 claim/source nodes, 20019 implication rules and 158 documented equivalence components. conditional: 316; falsified: 56; open: 1067; proved: 24047.
 
 The complete endpoint inventory contains 1283 records. Curated topic obligation lists omit 162 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -15911,6 +15911,7 @@ For three-row MR grids over GF(256) the upper bound 63 allows arbitrary global c
 | [COMB-CUBE-FINITE](combinatorics/HYPERCUBE.md) | proved | complete | none in declared routes |
 | [COMB-CUBE-COSETS](combinatorics/HYPERCUBE.md) | proved | complete | none in declared routes |
 | [COMB-SEPARATING-RATES](../unpublished/hypercube-general-position/main.tex) | proved | complete | none in declared routes |
+| [COMB-SEPARATING-128](combinatorics/TERNARY_FINGERPRINTS.md) | proved | complete | none in declared routes |
 | [COMB-THETA-BALANCED-FOUR](combinatorics/THETA_BALANCED_PFAFFIANS.md) | proved | partial | none in declared routes |
 | [COMB-THETA-BALANCED-ORDERS](combinatorics/THETA_BALANCED_PFAFFIANS.md) | proved | partial | none in declared routes |
 | [COMB-THETA-BALANCED-CEILING](combinatorics/THETA_BALANCED_PFAFFIANS.md) | proved | partial | none in declared routes |
@@ -16478,7 +16479,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 86 routes (623 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 86 routes (626 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

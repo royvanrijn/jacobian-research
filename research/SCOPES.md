@@ -140449,6 +140449,20 @@ For three-row MR grids over GF(256) the upper bound 63 allows arbitrary global c
 
 **Verification limits:** Analytic proofs of block deletion, the common-type variational identity and the asymptotic ceilings. Internal rational checks of the ternary trial, the independent-entry optimum comparison, the coefficient ratios and 512 small hit events. No priority claim.
 
+### COMB-SEPARATING-128
+
+[Ternary fingerprints for 128 recipients](combinatorics/TERNARY_FINGERPRINTS.md)
+
+**Exact scope:** A 27-trit code for 128 recipients prevents any coalition of at most four from reproducing an outsider under the narrow-sense marking assumption. Length 27 is optimal with at most five nonzero positions per word and a required nonzero witness on the target. A weighted four-trit block orbit gives a second code of length 64. Neither table guarantees separation after one erasure.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal CPython 3.12 replay of the seed construction, the restricted counting bound by written proof, and 1,322,832,000 coalition–outsider checks per table. In 256 fixed trials the weighted orbit passed 192 times and the unweighted control 196. No claim of unrestricted optimality, tracing, independent review or a solution for growing blocks.
+
 ### COMB-THETA-BALANCED-FOUR
 
 [Eight translations attain 105/256 on all negative three-cycle primes](combinatorics/THETA_BALANCED_PFAFFIANS.md)
@@ -140549,6 +140563,7 @@ For three-row MR grids over GF(256) the upper bound 63 allows arbitrary global c
 | COMB-SEPARATING-TYPES | claim | proved / complete | For fixed q,n,s,ℓ, the conditional failure exponent in (8) optimized over limiting compositions equals the supremum of (1) for each of the two conditions. | [combinatorics/SEPARATING.md](combinatorics/SEPARATING.md): Proposition (Exact common-type exponent); [../unpublished/hypercube-general-position/main.tex](../unpublished/hypercube-general-position/main.tex): entropy, Proposition 17 in Appendix A |
 | COMB-MR-GRID-CAP | claim | proved / complete | The specified 40-column grid over GF(256) is MR with one global parity. | [combinatorics/MR_GRID.md](combinatorics/MR_GRID.md): Proposition 6 |
 | COMB-MR-GRID-CERTIFICATE | claim | proved / complete | The dual bounds on the sum of T contradict the Walsh product identity for 64 triples. | [combinatorics/MR_GRID.md](combinatorics/MR_GRID.md): Lemma 5 and (5)–(6) |
+| COMB-SEPARATING-FIVE-MARKS | claim | proved / complete | The 135-word construction works at length 27. At length at most 26 any code with at most five nonzero positions per word requiring separation on a nonzero position of the target has at most 124 words. | [combinatorics/TERNARY_FINGERPRINTS.md](combinatorics/TERNARY_FINGERPRINTS.md): Proposition (Five marks) |
 | COMB-SEPARATING-SINGLE | claim | proved / complete | For ℓ = 1, n = o(s), the supremum of (1) satisfies (5), its binary cover-free analogue and the stated q/s → ρ extension for ordinary separation. | [combinatorics/SEPARATING.md](combinatorics/SEPARATING.md): Theorem (Sharp coefficient for one outsider) and Corollary (Growing alphabet); [../unpublished/hypercube-general-position/main.tex](../unpublished/hypercube-general-position/main.tex): singlelimit and growing, Section 3.2, Theorem 14 and Corollary 15 |
 | COMB-UBC-MATCHINGS | claim | proved / partial | On even sets of transposition primes at 431, insert 3 exactly when the product is 1 modulo 4. The divided coefficient reads the corresponding principal determinant. New adjacency columns are uniform also within compatible fixed progressions in either residue class. | [../results/universal-binary-codes/main.tex](../results/universal-binary-codes/main.tex): thm:graph, Sections 2 and 6 |
 | GAP-COMB-BINARY-23-149 | gap | proved / complete | No binary code of length 23 and minimum distance at least ten has 149 words. | [combinatorics/BINARY_MOMENTS.md](combinatorics/BINARY_MOMENTS.md): Length 23 and Bounding the number of marks; [combinatorics/BINARY_SLICES.md](combinatorics/BINARY_SLICES.md): What remains at size 149; [../unpublished/binary-distance-ten/main.tex](../unpublished/binary-distance-ten/main.tex): Theorem 1, nonexistence of 149 words |
