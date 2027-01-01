@@ -72,6 +72,63 @@ def check_first_tests(forms, ranks):
     print("256 first tests: 7 admitted per bit, joint mass 7/1024 per successful bit")
 
 
+def check_interval_tests(forms):
+    # A two-plane has three nonzero vectors. Read the alternating form on
+    # a basis independently of the Pfaffian formula used for the cover.
+    planes = {tuple(sorted((x, y, x ^ y))) for x, y in combinations(range(1, 16), 2)}
+    assert len(planes) == 35
+
+    def wedge(x, y):
+        return sum(((((x >> i) & (y >> j)) ^ ((x >> j) & (y >> i))) & 1) << t
+                   for t, (i, j) in enumerate(combinations(range(4), 2)))
+
+    masks = {wedge(x, y) for x, y, _ in planes}
+    assert len(masks) == 35
+    for z, rank in enumerate(forms):
+        assert sum((z & mask).bit_count() % 2 for mask in masks) == {0: 0, 2: 16, 4: 20}[rank]
+
+    def pf(z):
+        return ((z & (z >> 5)) ^ ((z >> 1) & (z >> 4)) ^ ((z >> 2) & (z >> 3))) & 1
+
+    assert all(pf(z) == (r == 4) for z, r in enumerate(forms))
+    pairs = [(a, b) for a, b in product(range(64), repeat=2) if pf(a) ^ pf(b) ^ pf(a ^ b)]
+    assert len(pairs) == 63 * 32
+    for a, b in pairs:
+        for origin in range(64):
+            assert sum(forms[origin ^ t] == 4 for t in (0, a, b, a ^ b)) in (1, 3)
+    assert Fraction(len(pairs), 64**4) == Fraction(63, 2**19)
+    print("B: 35 plane tests and 2016 polar pairs at each of 64 origins")
+
+    # Formal coefficient vectors of H_i + j V_0 with H_0 = 0.
+    cells = [(1 << i if i else 0) | j for i in range(7) for j in range(2)]
+    sizes = Counter()
+    for origin, *others in combinations(cells, 4):
+        offsets = [origin ^ x for x in others]
+        a, b, c = offsets
+        size = len({0, a, b, c, a ^ b, a ^ c, b ^ c, a ^ b ^ c})
+        sizes[size] += 1
+        assert (size == 4) == (a ^ b == c)
+    assert sizes == {4: 21, 8: 980}
+    print("B: 21 rectangles and 980 independent four-cell tests on seven rows")
+
+    # Pair each of the two equal-bit rows in a balanced split. Exhaust
+    # both origins and all assignments on the zero rectangle of odd parity.
+    hits = 0
+    for h1, h2, h3, v, parity0, parity1 in product(range(2), repeat=6):
+        h = (0, h1, h2, h3)
+        if sum(h) != 2 or v or not (parity0 and parity1):
+            continue
+        hits += 1
+        for origin in (0, 1):
+            active = [(i, j) for i in range(4) for j in range(2) if not (origin ^ h[i] ^ (j & v))]
+            assert len(active) == 4 and len({i for i, j in active}) == 2
+            for third in product(range(2), repeat=4):
+                if sum(third) % 2 == (parity0, parity1)[origin]:
+                    assert any(third) and not all(third)
+    assert Fraction(hits * 35, 64**2) == Fraction(105, 4096)
+    print("A: 3 of 64 comparison patterns, both origins and all odd third-bit assignments")
+
+
 def verify():
     forms = list(form_ranks(4))
     ranks = {2: Counter(form_ranks(2)), 4: Counter(forms), 6: Counter(form_ranks(6))}
@@ -95,6 +152,7 @@ def verify():
         assert len({mass(r) for r in letters}) == 1
     print("20:1 raw ratio, equal-mass binary example and alphabets of sizes 1 through 16")
     check_first_tests(forms, ranks)
+    check_interval_tests(forms)
 
 
 if __name__ == "__main__":

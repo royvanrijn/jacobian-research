@@ -72476,7 +72476,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** For a whole finite table at 431 one varying transposition prime realizes simultaneous two-primary groups at rank zero with positive upper density at fixed height H. The Nordstrom–Robinson table uses 104 old primes plus 2H−1 auxiliaries to prescribe 2,048 exponents. The full group at −77,797,239 is (ℤ/8ℤ)² under the elliptic quotient hypothesis. Its two-primary part needs no such hypothesis.
 
-**Authored scope assessment:** At 431 one moving prime realizes any finite code in two-primary groups with rank, two-Selmer dimension, order and normalized valuation fixed coordinatewise. At order 256 the two raw model masses are in ratio 20 to 1. Equal model masses occur at two-rank six. Deterministic thinning gives exact uniform relative frequencies at all cutoffs and positive upper prime density. Positive natural density after selection remains open.
+**Authored scope assessment:** At 431 one moving prime realizes any finite code in two-primary groups with rank, two-Selmer dimension, order and normalized valuation fixed coordinatewise. At order 256 the two raw model masses are in ratio 20 to 1. Equal model masses occur at two-rank six. Deterministic thinning gives exact uniform relative frequencies at all cutoffs and positive upper prime density. In every sufficiently late fixed proportional interval one of fourteen products supplies both order-256 types. A finite list with the product selected per prime gives all words at every prime of a positive-density Frobenius set. Natural density after thinning with a single fixed product remains open.
 
 **Authored scope assessment:** At odd semistable conductor with S3 two-torsion, the Rado test is exactly base two-Selmer vanishing, negative discriminant and odd Tamagawa numbers. The full Selmer construction has positive lower density by height. One layer detects μ=0 with bounded λ. The six models have μ=0 on all odd fundamental twists of both signs. The exact λ formula and central comparison here use coprime twists. Five models give the graph. Smith gives positive density within their twist families on base-dependent progressions. The central result by height is conditional.
 
@@ -117775,6 +117775,50 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal written proof. The first-step Chebotarev error is used only on a fixed finite array before its size grows. No positive lower density or all-cutoff law for the unthinned higher events is proved.
+
+### ARITH-HECKE-SHA-SHAPE-INTERVALS
+
+[Order-256 groups in proportional intervals on fourteen candidate supports](arithmetic/HECKE_SHA_SHAPE_CODES.md)
+
+**Exact scope:** With n≥7 first alternatives and two second alternatives, for every fixed 0≤s<1 each sufficiently late interval of row indices (⌊sN⌋,N] has at least n−6 cells with A frequency ≥105/2^16 and B frequency ≥63/2^22 simultaneously. The successful cells may change with the interval. The two Frobenius union bounds apply already at n=4.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof. Matching the first forms gives common lifts on the proper radical. The mixed third sum is a biquadratic first evaluation. The finite check covers 1,001 four-cell choices at n=7, the active rectangles and all translates of 2,016 polar pairs. It does not construct the fields.
+
+### ARITH-HECKE-SHA-SHAPE-SPINS
+
+[Conditional density of the order-256 type B and a relative third sign](arithmetic/HECKE_SHA_SHAPE_CODES.md)
+
+**Exact scope:** Under the short real character sum conjecture (C), the second form given the first is uniform on each fixed cell of Theorem 3, giving relative natural density 7/1024 for B. On the common rank-two first form with zero second difference, the common second bit is fair and the third difference is fair on survival. Failure of (8) on both supports forces the absolute signed means on one support to have both 0 and 1 in the closed set of proportional-interval limits.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** HYP-ARITH-HECKE-SHORT-REAL-SUMS (open).
+
+**Conditional assumptions:** HYP-ARITH-HECKE-SHORT-REAL-SUMS.
+
+**Verification limits:** Internal conditional proof. A diagonal and a lift of the last fixed vertex span the two unramified coordinates. Asymmetry of the directed symbol gives cancellation under (C). The plane test is finite and no control of an individual third sign follows.
+
+### ARITH-HECKE-SHA-SHAPE-ALL-WORDS
+
+[Every word at each prime of a Frobenius set with a finite choice of common products](arithmetic/HECKE_SHA_SHAPE_CODES.md)
+
+**Exact scope:** At any fixed height H≥2 and length m with the partition alphabet of Theorem 1, fix the coordinate supports and a finite list of common products. They can be chosen so the full history law over the list is within any prescribed positive total variation error of the model at each prime of a Frobenius subset of relative density arbitrarily close to one in the prepared row. All words occur at each such prime. Choosing a common product per prime gives uniform words of positive natural prime density.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Cauchy–Schwarz removes the label weight before comparison. Maximizing over actual arrays within each finite first-form label gives the Frobenius subset. This allows different products at different primes.
 
 ### ARITH-HECKE-FOUR-COMPARISON
 

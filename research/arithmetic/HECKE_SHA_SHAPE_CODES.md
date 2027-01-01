@@ -35,6 +35,15 @@ of the message law.
   The ambient lower density and convergence on the unthinned family
   remain separate questions.
 
+At order 256, [Theorem 3](#what-can-rotate-at-order-256) gives
+fourteen products such that in every late proportional interval
+one of them supplies **both** letters. Under a short character sum
+hypothesis [Theorem 4](#spin-tests-on-two-fixed-supports) gives the
+individual density of \(B\) and isolates a remaining third sign for
+\(A\). With the choice of common product allowed to depend on the
+prime, [Theorem 5](#uniform-words-if-the-common-product-may-be-selected)
+gives all words at each prime in a positive-density Frobenius set.
+
 ## Fixed supports
 
 **Theorem 1 (Codes at constant valuation).**
@@ -403,6 +412,539 @@ one would want the actual limits \(A_w(N)/N\to p_w\). Neither
 conclusion follows from (6). In particular (4) gives no positive
 lower prime density.
 
+## What can rotate at order 256?
+
+Use four independent old vertices, with space \(S\) of dimension four.
+Take \(n\ge4\) choices \(u_i\) at the first ordinary step and two
+choices \(v_j\) at the second, \(0\le i<n,\ j=0,1\). Write
+\[
+ P_{ij}=p_1u_i p_2 v_j p_3,\qquad
+ D_{ij}(q)=-P_{ij} q\prod_{p\in I}p,\quad |I|=4 .
+\]
+Each of these is a fixed support. In this section a frequency means
+the number of hits divided by the number of row primes in the
+interval of indices \((\lfloor sN\rfloor,N]\) in (8).
+
+**Theorem 3 (Simultaneous supply on a finite array).**
+One can make this preparation with the following properties.
+
+* On any four rows \(i\) of the array, the union of the eight
+  \(A\)-events contains a Frobenius set of relative density at least
+  \(105/4096\) in \(\mathcal Q\).
+* On **any four distinct cells**, the union of the four \(B\)-events
+  contains a Frobenius set of relative density at least
+  \(63/2^{19}\) in \(\mathcal Q\).
+* For \(n=7\), in every sufficiently late interval for each fixed
+  \(s<1\), **the same cell for both types** has frequencies at least
+  \(105/2^{16}\) for \(A\) and \(63/2^{22}\) for \(B\). The cell may
+  depend on the interval. For general \(n\ge7\), at least \(n-6\)
+  cells work in each such interval.
+
+The first two assertions use just first pairings on elliptic curves
+and on quadratic and biquadratic restrictions of scalars. No estimate
+on a spin at a single prime is used.
+
+### Matching the first forms
+
+Use [Lemma 3 and the finite array](HECKE_SHA_PROGRAMMING.md#a-finite-array-of-choices).
+At each ordinary step take an infinite supply of alternatives before
+retaining the indicated finite number. Keep alternatives with identical
+first forms on every entry of the list entering that step, after
+twisting by the new edge. This is pigeonholing on finite marked spaces.
+In particular, at the second step include the restrictions comparing
+**every** pair of first choices. Include all the corresponding
+comparisons in the list for the last step.
+
+Equality persists after the later edges. Indeed when exchanging
+two alternatives the ratio is locally square at all earlier places
+and the later vertices. At a later vertex this follows by reciprocity
+from residues \(1\) or \(-1\) modulo the two alternatives, both of
+which are \(1\bmod4\). The relative character is unchanged, and the
+old classes vanish at both exchanged primes. The [local comparison
+(5)–(6)](HECKE_SHA_PROGRAMMING.md#the-local-comparison) therefore
+uses the same two evaluations before and after the later edges.
+One can keep the same primitive since the coefficient module and
+cocycles agree and it was already unramified outside the old places.
+
+Thus the elliptic first form \(C\) is common to every cell, uniform
+on 64 values by the first-step translations. Put \(U=\operatorname{rad} C\).
+For a horizontal comparison \(i,k\) write \(R_j\) for the restriction
+from \(\mathbb Q(\sqrt{u_i u_k})\) at column \(j\), including the final
+twist. Its marked two-Selmer space and first pairing are the same
+at both columns. Write \(\rho\) for coordinate sum and \(\Delta\)
+for diagonal. The [orthogonal lift formula (9)](HECKE_SHA_PROGRAMMING.md#5-lowering-the-pairing-index)
+at step two now gives the following identities of forms on \(U\).
+\[
+ C_{2,ij}=M+H_i+jV_0,\qquad M=C_{2,00},\qquad H_0=0 .              \tag{9}
+\]
+Indeed horizontal differences are independent of \(j\), and the
+vertical difference at row zero is read on the restriction from
+\(\mathbb Q(\sqrt{v_0v_1})\). All offsets are Frobenius tests.
+This does not assert that \(M\) is one.
+
+Given \(C\), the \(n-1\) horizontal offsets and \(V_0\) are
+independent uniform forms in natural density. For \(H_i\) use the
+[commutator translation (11)](HECKE_SHA_PROGRAMMING.md#the-cancellation-needed)
+with inertia at \(u_i\), \(i\ne0\). Of the comparisons with row
+zero it changes only the one indexed by \(i\), by a pullback
+\(\rho^*\beta\). The orthogonality tests are preserved and the
+offset changes by \(\beta|_U\). Inertia at \(v_1\) works for
+\(V_0\). The final commutator fixes the localizations for the
+entire array. These translations are bijections on a common finite
+Galois quotient, so give the assertion by Chebotarev. Any row can
+serve as origin.
+
+### A second difference on a plane
+
+Suppose \(C\) has radical a plane \(U=\langle x,y\rangle\).
+Fix a pair \(i,k\) with \(H_i=H_k\). There is a Frobenius bit
+\(L_{ik}\) such that whenever the four second forms on these two
+rows vanish,
+\[
+              \sum_{r\in\{i,k\},\,j=0,1} C_{3,rj}(x,y)=L_{ik}.    \tag{10}
+\]
+The bit is defined even when the four second forms do not vanish.
+For disjoint such pairs the bits are independent and fair given
+\(C\) and all the offsets in (9).
+
+Here is the lift argument for a **proper** radical. Let \(T\) be
+the common two-Selmer space of \(R_j\), \(D\) its first form,
+\(K=\ker(\rho|_T)\) and \(T'=\operatorname{rad}D\). We have
+\(\Delta S\subset K\) and \(D(Z,\Delta s)=C(\rho Z,s)\) by adjunction
+for the embedding of either elliptic factor. Hence \(\rho K^\perp
+\subset U\). The step-two comparison gives equality, and on
+\(K^\perp\) reads the sum of the two second forms on \(U\).
+Their equality makes \(K^\perp\) totally isotropic. Since
+\((K^\perp)^\perp=K+T'\), we get \(\rho T'=U\).
+
+In fact \(K\cap T'=\Delta U\). For \(k_0\) in the intersection take a
+four-Selmer lift \(z\) with \(2z=k_0\). With the sum-and-difference
+isogeny \(\phi\) of the comparison, \(\phi^\dagger z=(a,b)\) is
+killed by two, hence \(a,b\in S\). Then
+\(k_0=\phi\phi^\dagger z=\Delta(a+b)\). Pairing \(z\) with
+\(\Delta s\) by either embedding gives \(C(a,s)=C(b,s)\) for
+all \(s\in S\), so \(a+b\in U\). Conversely \(\Delta U\subset T'\)
+by adjunction. This uses the Kummer-compatible naturality in the
+[lifting rule](HECKE_SHA_PROGRAMMING.md#1-from-a-graph-kernel-to-an-exact-group).
+
+Choose common lifts \(X,Y\in T'\) of \(x,y\), using just the
+first-form data. When the elliptic second forms vanish, every such
+lift is orthogonal to \(\Delta U\) for the second pairing on \(R_j\).
+Indeed pairing against \(\Delta s\), \(s\in U\), gives the elliptic
+second pairing of the projection against \(s\) by adjunction on a
+four-Selmer lift. The step-three comparison gives the horizontal
+sum as \(C^{R_j}_2(X,Y)\). Now compare \(R_0,R_1\) at step two.
+Their second sum on \(X,Y\) is always defined and is an orthogonal
+first pairing on the biquadratic restriction. This defines \(L_{ik}\)
+and proves (10).
+
+Use successive inertia differences at \(u_i,v_1\) in (11) of the
+one-prime proof. Their product kills every one-field module and
+the biquadratic modules for the other disjoint pairs. On the chosen
+module it is the full norm. It preserves the choices of \(X,Y\)
+and the final orthogonality tests, and adds \(\beta(x,y)\) to the
+last evaluation. Taking this bit to be one proves the asserted
+conditional law. In particular we have not conditioned a Chebotarev
+count on the unknown value of \(M\).
+
+### Counting the two events
+
+On four rows, require rank two for \(C\), the four horizontal
+bits split two and two, \(V_0=0\), and \(L_{ik}=1\) on each
+equal pair. The relative density is
+\[
+              \frac{35}{64}\,\frac38\,\frac12\,\frac14
+                       =\frac{105}{4096}.
+\]
+Whatever \(M\) is, one pair of rows has all four second forms
+zero. Its third bits sum to one, so at least one group is \(A\).
+With the other value of \(M\) the other pair would work.
+
+For \(B\) take \(C=0\). Identify the second forms with six bits,
+and write \(Q(Z)=Z_{12}Z_{34}+Z_{13}Z_{24}+Z_{14}Z_{23}\).
+Nonsingularity means \(Q=1\), and its polar form is nondegenerate.
+For any four distinct cells subtract the first offset from all four.
+The remaining three offsets are either independent uniform six-bit
+vectors or two independent uniform vectors and their sum. Indeed a
+relation amounts to a nonempty even subset with even incidence
+at each row and column in (9). Only a rectangle allows one.
+
+In the independent case require the third vector to be the sum of
+the first two. In both cases require polar product one for the first
+two. These tests have joint conditional probability at least
+\((63/64)(1/2)(1/64)\). On the resulting affine plane of four
+forms the sum of the four Pfaffians is one, regardless of the
+translate. At least one group is \(B\). Including the probability
+\(1/64\) of \(C=0\) gives the second bound.
+
+A positive-density Frobenius test has that same limiting frequency
+in every fixed proportional interval by subtraction. There are only
+finitely many tests. Eventually at most three cells are below the
+stated \(B\) threshold, since four such frequencies would sum to
+less than half the union bound. Similarly at most three rows have
+both cells below the \(A\) threshold. Deleting those rows and every
+row with a deficient \(B\) cell leaves at least \(n-6\) rows.
+This proves Theorem 3. Already for \(n=4\), if the choice of cell
+may depend on the prime, the two disjoint first-form tests give
+positive natural density for each letter after selecting a witnessing
+cell and thinning by (8).
+
+## Spin tests on two fixed supports
+
+Keep column zero and two rows \(0,1\) from this preparation. Put
+\[
+ \mathcal D=\{q\in\mathcal Q:\operatorname{rank} C=2,\ H_1=0\}.
+\]
+It is Frobenian with relative density \(35/128\). On it write \(b\)
+for the common second bit. When \(b=0\), write \(c_i\) for the third
+bit of row \(i\) on the common plane. The group is \(A\) precisely
+when \(c_i=1\) on this event.
+
+**Theorem 4 (Individual second forms and a relative third sign).**
+Assume [the short real character sum conjecture (C)](HECKE_PRIME_SPIN.md#a-conditional-distribution-theorem)
+for every fixed exponent. On **each fixed cell**, given the first
+form, the second form is uniform on its radical in natural prime
+density. In particular \(B\) has relative density \(7/1024\) on
+\(\mathcal Q\). On \(\mathcal D\) the bit \(b\) is fair, and on
+\(b=0\) the bit \(c_0+c_1\) is fair. These conditional uniformities
+persist under any further fixed Frobenius tests of positive density
+on their respective first-form strata.
+
+The reductions to directed residue symbols below are unconditional.
+For the prime sums we use (C) in the form of Koymans–Milović,
+§2.5. For each fixed \(k\ge3\), sums of nonprincipal real Dirichlet
+characters of modulus at most \(R^k\) on intervals of length at
+most \(R\) are \(O_k(R^{1-\delta_k})\) for some \(\delta_k>0\).
+Their [Theorem 1](https://arxiv.org/pdf/1809.09597#page=2) assumes
+a Galois field and excludes inverse pairs. Here we use the extension
+to directed relations proved in the individual spin argument.
+
+### Two local corrections on the restriction
+
+Write \(p=p_3\). Start just before the last edge. Let \(B_0\) be an
+elliptic member or the horizontal quadratic restriction. Put
+\(B_r=B_0^{(-pr)}\) and \(W=B_0[2]\). Use \(T\) for the fixed
+two-Selmer space of \(B_0\) and \(B_r\), locally zero at \(p,r\).
+The correction space we need consists of fixed classes of
+\(\operatorname{Sel}_2(B_0^{(p)})\) whose values span the whole
+unramified local cohomology on \(W\) at every final \(r\).
+Each member of \(T\) still satisfies the conditions after inserting
+just \(p\). It vanishes there, the old vertex and dyadic square
+classes are unchanged, and the unramified twist at 431 preserves
+the Kummer condition as in [Lemma 3](HECKE_SHA_PROGRAMMING.md#why-no-new-classes-enter).
+The comparison field splits at 431 and at \(p,r\).
+
+On an elliptic member use \(a_p\), since the only new edge is \(pr\).
+On the restriction we need **two** classes. Before inserting \(p\),
+coordinate sum maps \(T\) onto \(S\) by equality of the two elliptic
+first forms and the [sum and intersection sequence](HECKE_FIXED_FOUR.md#3-comparing-two-third-primes)
+([Morgan–Smith, (8.4) and Theorem 8.4](https://arxiv.org/pdf/2206.13403#page=35)). After inserting \(p\) on
+both curves their two-Selmer spaces are both \(S+\langle a_p\rangle\)
+by the graph formula. The same sequence says that the image of
+the new coordinate sum is the radical of the sum of the two
+first pairings on this space. It contains \(S\) by persistence of
+\(T\). An alternating form cannot have rank one, so the image
+contains \(a_p\) too. Take a fixed lift of \(a_p\) and \(\Delta a_p\).
+At \(r\) the unramified space is two copies of a line. The lift
+has nonzero sum and the diagonal spans the kernel. This supplies
+both corrections without a spin involving the moving singleton \(a_r\).
+
+### Transport and asymmetry
+
+We detail the application of the [four-prime cochain calculation](HECKE_FOUR_SPIN.md#2-transporting-the-lifts-within-a-ray-class)
+and the [simultaneous transport](HECKE_FOUR_THIRD.md#3-transport-with-one-unramified-correction).
+Work on a fixed first-form stratum, including first forms on the
+restriction when used. Consider a sum of second evaluations on
+pairs \(Z,Z'\in T\) in the appropriate first radicals. Make a
+separate copy for each simple wedge. The two cases needed are
+
+1. a nonzero bivector on one elliptic radical, and
+2. one restriction evaluation on lifts \(X,Y\) projecting to \(x,y\)
+   as in (10), optionally plus the elliptic bit \(b\).
+
+In case 2 the lifts in the first radical exist on all of \(\mathcal D\)
+by the proof of (10). Their second evaluation \(d\) agrees with
+\(c_0+c_1\) when \(b=0\). Thus the sign on that event, extended
+by zero, is \(\big((-1)^d+(-1)^{d+b}\big)/2\).
+
+For each input cocycle allow all shifts by \(dP\), \(P\in W\),
+where \(d\) here denotes coboundary. At a marked moving prime
+there is exactly one \(P\) allowing a four-Selmer lift with this
+double and locally zero as a cocycle. Indeed the local curve is
+a ramified twist of a good curve, or two such factors. On each
+factor the group modulo two is generated by local two-torsion
+and the generator has no half by inertia acting as \(-1\) on
+four-torsion. Hence a lift with zero local reduction in cohomology
+is a coboundary. Its inertia vector on a tame generator is independent
+of lift for a fixed double because \(T\) is unramified. Changing
+the double by \(dP\) shifts this vector by \(P\). With vector zero,
+the local coboundary comes from \(W\) and can be subtracted globally.
+
+For each choice of shifted inputs take binary primitives
+\(d\gamma=Z'\smile Z\) and \(d\eta_l=Z'\smile U_l\) for the
+correction classes \(U_l\) just constructed, using the Weil pairing.
+All inputs are Kummer on \(B_0^{(p)}\), so isotropy and Brauer
+injectivity apply. Remove extra odd inertia as in the
+[local comparison](HECKE_SHA_PROGRAMMING.md#the-local-comparison).
+Use a common finite Galois field \(M_0\) for these data, all
+first-form and row tests, any extra Frobenius tests and \(\sqrt{-1}\).
+At a representative \(g\) for a Frobenius class require the shifted
+\(Z,Z'\) to vanish on \(g\), and make \(\gamma(g)=0\) by adding
+the character of \(-1\) if needed. Here \(r\equiv3\bmod4\).
+The inputs and \(\gamma\) now vanish on the absolute group of
+\(J=M_0^{\langle g\rangle}\). The zero-inertia test descends to
+the marked degree-one prime in \(J\), since conjugating the lift
+by an element fixing this marking transports its inertia vector
+linearly when the doubled cocycle vanishes there.
+
+Use the primes of \(J\) with symbol \(g\) in \(M_0/J\), of constant
+multiplicity \(|C_{\operatorname{Gal}(M_0/\mathbb Q)}(g)|/|\langle
+g\rangle|\) per rational prime of the class. Refine by narrow ray
+class with modulus 8 above two and exponent one over the fixed
+odd bad primes, including \(p\) and ramification of \(M_0\).
+For a choice of shifts admitting simultaneous normalization take
+a reference \(\mathfrak w\) in the class with those lifts. Skip
+empty choices. As in the transport proof, write
+\((z)=\mathfrak q/\mathfrak w\) with the ray and sign conditions,
+so \(N z=q/w\). The permutation Kummer cocycle of \(z\), with
+basis at \(h\langle g\rangle\) mapped to \((1,Z(h),\gamma(h))\),
+gives \((\chi,U,L)\) with
+\[
+       dU=Z\smile\chi,\qquad dL=Z'\smile U+\gamma\smile\chi,
+       \qquad \chi=\chi_{q/w}.
+\]
+The shifted four-lift at \(w\) transports as
+\(Z_4+U+\chi Z+\sum_l\delta_l U_l\), with \(\chi Z\) pointwise.
+The first three terms have unramified \(W\)-valued discrepancy
+at \(q\), killed in cohomology by the corrections above. At \(w\)
+all corrections are unramified and the new curve is good. At the
+old places \(q/w\) is square, \(U\) is a coboundary modulo a
+multiple of \(Z\), and the \(U_l\) are Kummer there since \(-w\)
+is locally square at the old vertices, \(p\), two and 431.
+At infinity use vanishing on each real factor. Thus normalization
+propagates over the whole marked ray class, also for the other
+input. There is no additional lift indicator.
+
+In [the evaluation (7)](HECKE_FOUR_THIRD.md#the-sign-after-the-lift-tests)
+replace \(U_*\) by \(U+\sum_l\delta_l U_l\) and \(L_*\) by
+\(L+\sum_l\delta_l\eta_l\). The two differential equations hold
+with these substitutions. The split local lifts and the diagonal
+and anti-diagonal lifts at \(q,w\) in that calculation apply
+componentwise, since both moving places split in the comparison
+field. Each \(\eta_l\) restricts to a quadratic character over
+\(J\) with equal values at the two markings by the ray condition.
+Thus the extra terms cancel, leaving for each summand the change
+\[
+        \sum_{v=q,w}\big(\Gamma(\operatorname{Fr}_v)/2+
+                                      L(\operatorname{Fr}_v)\big),
+ \qquad d\Gamma=Z'_4\smile Z_4,\quad \Gamma\bmod2=\gamma .
+\]
+Here the primitive on four-torsion is chosen as in that calculation,
+unramified at the marked \(w\). Its half on the absolute group of
+\(J\) is a character because both lifts there take values in the
+two-torsion, isotropic for the four-Weil pairing.
+
+Using the same \(z\) throughout, the remaining moving symbol is
+\[
+       \left(\frac{\prod_{h\langle g\rangle:\ \sum\gamma(h)=1}
+                                h(z)}{\mathfrak q}\right)_J .       \tag{11}
+\]
+As in [the signed prime average, (8)–(9)](HECKE_FOUR_THIRD.md#4-a-signed-prime-average),
+the evaluation at \(\mathfrak w\) is a fixed residue test on the
+generator, the character factors give ray tests, and replacing
+\(z\) by an integral generator divided by a fixed denominator
+uses only a finite unit adjustment. The corrected prime value is
+independent of generator by the pairing identity. The row is
+bi-invariant under \(\langle g\rangle\) and excludes the identity.
+
+On the subgroup fixing the modules the sum of the indicators at
+\(h,h^{-1}\) equals \(\sum e_W(Z'(h),Z(h))\). In case 1 this is
+nonzero somewhere by joint evaluation on \(S\), since two linear
+functionals detect any nonzero bivector, including one of rank four.
+In case 2 take \(h_1,h_2\) fixing all modules and evaluating on
+\(x,y\) as \((v,0),(0,w')\) with \(e(v,w')=1\).
+For inertia \(g_1\) at \(u_1\) the commutator \(k=[g_1,h_1]\)
+evaluates as \((\Delta v,0)\) on \(X,Y\) and as zero on elliptic
+inputs. The inverse sum at \(kh_2\) differs from that at \(h_2\)
+by one. Thus in both cases there is an asymmetric edge. The
+[directed relation estimate (6)–(8)](HECKE_PRIME_SPIN.md#the-relation-on-embeddings)
+under (C) gives mean zero. Summing the finitely many classes and
+undoing the marking multiplicities proves Theorem 4 by Fourier
+inversion. In particular uniformity at \(C=0\) gives
+\((1/64)(28/64)\). Fixed proportional intervals follow by subtraction.
+
+### Weaker tests and the missing absolute sign
+
+For the lower bound for \(B\) alone there is a smaller test. At
+\(C=0\) let \(Z\) count the planes of \(S\) where \(C_2\) is
+nonzero. For ranks \(0,2,4\) it equals \(0,16,20\), respectively.
+Indeed for each vector outside the radical there are eight partners
+pairing to one, and each plane is counted six times. Thus
+\[
+             \Pr(B\mid C=0)\ \ge\ (\mathbb E[Z\mid C=0]-16)/4 .
+\]
+This holds empirically. A common positive margin over 16 on the
+intervals suffices. For example fair signs on the 35 simple wedges
+give \(35/2\) and a lower bound \(3/8\) on this stratum. It would
+suffice for the **sum** of their 35 signed means to stay below
+3 by a fixed margin. This avoids all rank-four bivectors in (11).
+
+For \(A\) consider the signed mean \(m_i\) of \((-1)^{c_i}\) on
+\(\mathcal D,\ b=0\) within an interval. Under (C) that sample
+has relative frequency \(35/256+o(1)\) in \(\mathcal Q\). On it
+Theorem 4 gives
+\[
+                      |m_0|+|m_1|\le1+o(1).                       \tag{12}
+\]
+Indeed the two signs agree half the time, so both their mean sum
+and their mean difference have absolute value at most \(1+o(1)\).
+Let \(\mathcal L\) be the closure of the union over **fixed** \(s\)
+of the subsequential limits of \(m_0\). If \(1\notin\mathcal L\),
+row zero satisfies (8) for both letters. If \(0\notin\mathcal L\),
+row one does, by (12). In either case the positive margin is
+uniform in \(s\) by compactness, since the \(A\) contribution from
+this sample is \((35/512)(1-m_i)+o(1)\). Hence failure on both
+supports under (C) forces **both 0 and 1** into this one set of
+limits. Even convergence of the single prefix mean \(m_0\) to an
+unspecified value would suffice, by subtraction. Neither (C) nor
+the required control of this absolute third sign is proved here.
+
+One can weaken the analytic inputs explicitly. Use the simple-wedge
+margin above on each of the two supports, and require only a fixed
+positive lower bound \(\rho\) on the mean over \(\mathcal D\) of
+\[
+  \frac{1+(-1)^b-(-1)^d-(-1)^{b+d}}4
+          =\mathbf1_{\{b=0,\ c_0\ne c_1\}},
+\]
+in the sense of (8). Each signed term reduces to (11). If \(a_i\)
+is the interval frequency **within** \(\mathcal D\) of \(A\) on
+support \(i\), then \(a_0+a_1\ge\rho-o(1)\). It suffices that the
+closed set of fixed-\(s\) limit points of \(a_0\) have diameter
+less than \(\rho\). Indeed if it contains zero its maximum is
+strictly below \(\rho\), so the second support works. Otherwise
+the first works. This criterion needs neither unbiased spins nor a
+specific value for the absolute third frequency.
+
+There is an exact limitation on using just the comparisons through
+height three. For each \(q\) add the restriction of one arbitrary
+alternating form \(\beta_q\) on \(S\) to **every** elliptic third
+form in the array. This keeps all first and second forms, all
+third differences on common inputs and all tests (9)–(11).
+In particular even exact second spin data and all the relative
+third signs allow the following formal modification. In successive
+blocks ending at indices \(N_t\) with \(N_{t-1}/N_t\to0\), designate
+each cell infinitely often. Extend that cell's third form to \(S\)
+and use it as \(\beta_q\). The cell then has zero third form and
+no \(A\) throughout its block, and every cell has lower \(A\)
+frequency zero. This concerns the information in the stated
+identities. It does not construct modified arithmetic pairings.
+
+## Uniform words if the common product may be selected
+
+There is a different way to use the comparison fields. One can
+decide from first-pairing data alone that **every** word is available
+at a prime, though identifying a witnessing product can require
+higher pairings.
+
+**Theorem 5 (All words at each prime of a Frobenius set).**
+For the alphabets of Theorem 1 and \(H\ge2\), fix \(\epsilon>0\).
+There are fixed coordinate supports \(I_i\), one finite list of
+common products \(P\) as in Theorem 1, and a Frobenius subset
+\(\mathcal Q'\) of relative density \(>1-\epsilon\) in the prepared
+row such that at **every** \(q\in\mathcal Q'\) the law of the whole
+history tuple for a uniform choice of product has total variation
+distance \(<\epsilon\) from \(\mu\). One may require every history
+tuple to be present at every such prime.
+
+Consequently any nonempty code admits exactly uniform limiting
+frequencies on a set of positive natural prime density if the
+common \(P\) can be selected from the list for each prime.
+For example, cycle through the desired words in order on
+\(\mathcal Q'\) and use the first witnessing product for each.
+All outputs still satisfy (1). When \(H=1\) the only alphabet
+letter is obtained on the nondegenerate first-form test with
+one fixed product.
+
+**Proof.** Use the array for (5), now with a different choice
+of ordinary alternatives than in Theorem 3. Choose \(L\) divisible
+by the number of possible first tuples. At the last ordinary
+step distribute its \(L\) alternatives equally over the first
+tuples for one fixed preceding path. This is possible by the
+\(d=0\) commutator argument of Lemma 4 of the one-prime theorem,
+with the second vertex at this step in \(\mathcal P_1\).
+The congruences, splitting and localization tests on the entire
+list are preserved. For two alternatives the difference of their
+elliptic first tuples is identical for every preceding path and
+after every final edge. Indeed the exchange character splits at
+all those other vertices, and the same old cocycles and primitives
+on the initial spaces give the difference as in Theorem 3.
+Thus the first tuple is exactly uniform over paths for every \(q\).
+
+For fixed \(L\) label the row by all first forms on the entire
+finite comparison list after the final twist. The labels are
+Frobenian. Give each occurring label its relative Chebotarev
+mass, ignoring finitely many ramified primes. From each label
+choose **any one** prime having it, together with the whole array
+of actual histories at that prime. Denote expectation on these
+representatives by \(\mathbb E_\ell\). The choice may maximize a
+discrepancy separately for each label since the arrays are finite.
+
+For a signed history test \(f\) as in
+[Lemma 4, (10)](HECKE_SHA_PROGRAMMING.md#the-cancellation-needed),
+with nonzero projected wedge sum and \(j-1\) ordinary steps left,
+we claim
+\[
+ \mathbb E_\ell\left|\mathbb E_{\mathbf u} f(\mathbf u,q_\ell)\right|
+                  \le d_j(L)\qquad(j\ge2),\quad d_j(L)\to0 .      \tag{13}
+\]
+The absolute value is **inside** the label average. At step one
+use only the signed estimate \(\mathbb E_\ell f=0\), which is exact
+because the entire test is part of the label. For the induction
+write the remaining choices as \(u,\mathbf v\), move the
+\(\mathbf v\) average outside the absolute value by the triangle
+inequality, and apply Cauchy–Schwarz in \((\ell,\mathbf v)\).
+The square is bounded by
+\[
+ L^{-1}+L^{-2}\sum_{u\ne u'}
+ \left|\mathbb E_{\ell,\mathbf v}
+                 f(u,\mathbf v,q_\ell)f(u',\mathbf v,q_\ell)\right|.
+\]
+For each pair the pointwise orthogonal comparison and the
+zero extension on failed lift tests give exactly the Fourier
+expansion used after (12) in Lemma 4. Every term has nonzero
+new projected sum by the translation on the new full sets.
+The coefficients depend on the pair and the formal earlier
+history, whose indicator is kept inside the test. The expansion
+has bounded size independent of \(L\). For \(j=2\) take the signed
+step-one expectation. Otherwise (13) bounds each signed average
+by the triangle inequality. Hence \(d_2\le L^{-1/2}\) and
+\(d_j^2\le L^{-1}+O(d_{j-1})\) for \(j>2\), using the enlarged
+list bounds as in Lemma 4. No weight depending jointly on the
+last prime and the averaged choice has been inserted.
+
+Fix any earlier ordinary choices and apply (13) on the last
+\(j-1\) ordinary steps. Average the bounds over those earlier
+choices. As in the proof of (5), exterior-square injectivity
+persists on the radicals. Fourier inversion therefore bounds
+the label mean of the absolute error of every child mass from
+its parent mass divided by the number of children. Summing
+through the finite tree from the exactly uniform first tuple
+gives
+\[
+ \mathbb E_\ell\max_{q\text{ of label }\ell}
+     \left\|\operatorname{Law}_{\mathbf u}
+              (\text{histories at }q)-\mu\right\|_{\rm TV}=o_{L\to\infty}(1).
+\]
+Here the representatives were chosen to attain the maxima.
+Take a threshold smaller than \(\epsilon\) and the least model
+atom. Markov's inequality discards labels of total mass less
+than \(\epsilon\) for sufficiently large \(L\). The remaining
+finite union gives \(\mathcal Q'\). This is an existence
+argument for the union, with no bound on finding the maximizing
+representatives. The quantifiers still allow the witnessing
+product to depend on \(q\). The fixed-product question (8)
+remains open.
+
 ## Finite checks
 
 Run the [exact model check](hecke-slice-profiles/replay/check_sha_shape_codes.py)
@@ -418,5 +960,10 @@ the order-256 first tests and equal-mass examples. The proof of (4)
 uses the bin estimate and the deterministic cap. The internal run with
 Python 3.12.3 matched 119 terminating dimension paths and both success
 masses among the 256 first tests. It checked (3) for sizes 1 through 16.
-These finite checks neither compute a prime preparation nor establish
-a density.
+For Theorems 3 and 4 the same run counted the 35 plane tests,
+checked 2,016 polar pairs at all 64 origins and split the 1,001
+four-cell choices into 21 rectangles and 980 independent cases.
+It checked both origins and all odd third-bit assignments on the
+active rectangle for each of the three passing patterns among the
+64 offset and parity choices. These finite checks neither compute
+a prime preparation nor establish a density.
