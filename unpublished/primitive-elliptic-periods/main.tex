@@ -1,5 +1,5 @@
 \documentclass[11pt,reqno]{amsart}
-\usepackage[a4paper,hmargin=29mm,top=27mm,bottom=28mm]{geometry}
+\usepackage[a4paper,hmargin=27mm,top=24mm,bottom=24mm]{geometry}
 \usepackage{amssymb,mathtools}
 \usepackage[expansion=false]{microtype}
 \usepackage{xcolor}
@@ -43,7 +43,8 @@ of the lowest weight part of rational cohomology in degree \(2g-2\). Restriction
 cohomology is an isomorphism onto this space. We construct compact tests
 in a rank-two cusp that turn the elliptic classes into Hecke periods at
 \(2g-2\). Absolute convergence of the Euler product there gives independence
-modulo tautological classes in both parities.
+modulo tautological classes in both parities. In genus four we also prove
+modularity in the rational Chow ring. Quartic theta expansions give the product class \(20\lambda_3\).
 \end{abstract}
 \maketitle
 
@@ -110,7 +111,10 @@ non-tautological class. Corollary B.1 proves the conjecture for
 They also state the bound \(s\) for the dimension of the pure quotient
 \cite[p.~3 and Remark 4.2]{GGL}. We give the uniform calculation,
 including the odd-genus sign, in Section~\ref{sec:upper}.
-The theorem leaves modularity in the Chow ring open.
+For the Chow question in \cite[Conjecture 1]{GGL}, periods alone
+cannot distinguish rational equivalence from homological equivalence.
+In Section~\ref{sec:chow} we give a separate algebraic proof in genus
+four. It uses the geometry of the complement of the Jacobian locus.
 
 \subsection*{The period that detects every eigenform}
 The main point is to separate the cusp forms without any assumption
@@ -158,7 +162,7 @@ For every \(g\ge2\) the images of \(Z_{g,1},\ldots,Z_{g,s}\) in
 
 \begin{proof}
 Write \(k=2g=12m+r_0\) with \(r_0\in\{0,4,6,8,10,14\}\), \(m\ge0\).
-Let \(G_{r_0}=1,E_4,E_6,E_4^2,E_4E_6,E_4^2E_6\), respectively, for the
+Take the forms \(G_{r_0}=1,E_4,E_6,E_4^2,E_4E_6,E_4^2E_6\), respectively, for the
 normalized Eisenstein series \(E_4,E_6\), and set
 \(\Delta=(E_4^3-E_6^2)/1728\).
 The forms \(\Delta^j E_4^{3(m-j)}G_{r_0}\), \(0\le j\le m\),
@@ -742,17 +746,215 @@ additional pure classes. This proves \eqref{eq:pure}, including
 the asserted Hodge type.
 \end{proof}
 
+\section{Chow modularity in genus four}\label{sec:chow}
+
+Write \(C_{g,d}\) for the rational Chow classes defining \(Z_{g,d}\),
+including the same constant term. Conjecture 1 of \cite{GGL} asks
+whether their series is modular before applying the cycle class map.
+In genus four the space of modular forms is spanned by \(E_8\).
+Thus the first positive coefficient would have to be \(20\lambda_3\).
+Canning, Oprea and Pandharipande prove that the difference is killed by
+\(\lambda_1\) and ask whether it vanishes \cite[Proposition 37 and
+paragraph before its proof]{COP}. We prove the equality by finding a support
+for \(\lambda_3\).
+
+\begin{theorem}\label{thm:chow}
+Let \(J\subset\A_4\) be the closed Jacobian locus. The kernel of
+restriction to \(\A_4\setminus J\) in rational Chow codimension three
+is precisely \(\Q\lambda_1^3\oplus\Q\lambda_3\). In particular,
+in \(\mathrm{CH}^3(\A_4)_{\Q}\) one has
+\[
+ [\A_1\times\A_3]=20\lambda_3,\qquad
+ \sum_{d\ge0} C_{4,d}q^d=\frac{\lambda_3}{24}E_8(q).
+\]
+In particular \(C_{4,d}=20\sum_{b\mid d} b^7\lambda_3\) for \(d>0\).
+\end{theorem}
+
+\begin{proof}
+The locus \(J\) is the image of the
+proper compact-type Torelli map \(t:\mathcal M_4^{\rm ct}\to\A_4\)
+\cite[\S1.6]{IL}. It contains every decomposable fourfold, since
+principally polarized factors of dimension at most three are products
+of Jacobians. Put \(U=\A_4\setminus J\). The Schottky divisor has
+class a nonzero multiple of \(\lambda_1\) \cite[proof of Proposition 37]{COP}.
+Thus on \(U\) we have \(\lambda_1=0\) and also
+\(\lambda_2=\lambda_1^2/2=0\) by Mumford's relation.
+
+\smallskip
+\noindent\emph{Quartics at the origin.}
+Let \(\pi:X\to U\) be the universal abelian fourfold and
+\(\mathbb E\) its Hodge bundle. Use the rigidified line bundle
+\(L\) obtained by pulling the normalized Poincar\'e bundle back
+along the graph of the polarization. It restricts to \(2\Theta\)
+for any symmetric theta divisor. The bundle \(F=\pi_*L\) has rank
+16, with no higher direct images. Its sections are even, as is seen
+on the second-order theta basis. Let \(V\) consist of those vanishing
+to order at least four at the origin, the system \(\Gamma_{00}\).
+It has rank five by \cite[\S1.1]{I} since all fibres are indecomposable.
+The even jets through order three have graded pieces
+\(\mathcal O,\operatorname{Sym}^2\mathbb E\) by rigidification and
+inversion. Their total rank is eleven, so evaluation is surjective and
+\[
+ [V]=[F]-[\mathcal O]-[\operatorname{Sym}^2\mathbb E]\quad\text{in }K_0(U).
+\]
+
+Here is the geometric input. By Izadi's theorem
+\cite[Theorem 4(ii), Corollary 6.20]{I}, the degree-four terms of
+these sections have no common projective zero on any fibre over \(U\).
+On \(p:\mathbb P(\mathbb E^\vee)\to U\), parametrizing lines in the
+tangent space at zero, evaluation in the chosen direction therefore gives
+a surjection \(p^*V\to\mathcal O(4)\). With \(\xi=c_1(\mathcal O(1))\),
+\begin{equation}\label{eq:quartic}
+ 0=c_5(p^*V^\vee\otimes\mathcal O(4))
+   =\sum_{i=0}^5(-1)^i p^*c_i(V)(4\xi)^{5-i}.
+\end{equation}
+
+\smallskip
+\noindent\emph{The coefficient of \(\lambda_3\).}
+All calculations can be made on a neat level and descended by finite
+transfer. For \(l=c_1(L)\), multiplication by two pulls \(l\) back
+to \(4l\) and has degree \(4^4\). Thus \(\pi_*l^j=0\) for \(j\ne4\).
+Grothendieck--Riemann--Roch gives
+\[
+ \operatorname{ch}(F)=16\,\operatorname{td}(\mathbb E^\vee)
+                   =16\quad\text{through codimension three on }U .
+\]
+Indeed the Todd terms there involve only \(\lambda_1,\lambda_2\).
+For Chern roots \(x_i\) of \(\mathbb E\),
+\[
+ \sum_{i\le j}(x_i+x_j)^3
+ =8\sum_i x_i^3+3\Big(\sum_i x_i\Big)\Big(\sum_i x_i^2\Big).
+\]
+The lower power sums vanish. Newton's identities now give
+\(c_1(V)=c_2(V)=0\) and \(c_3(V)=-8\lambda_3\).
+
+The projective bundle formula gives \(p_*\xi^3=1\) and
+\(p_*\xi^6=\lambda_3\), since the latter is the degree-three part of
+\(1/c(\mathbb E^\vee)\). Multiply \eqref{eq:quartic} by \(\xi\)
+and push down. The terms with \(i>3\) disappear, leaving
+\[
+ 0=4^5\lambda_3-4^2c_3(V)=1152\lambda_3
+ \quad\text{in }\mathrm{CH}^3(U)_{\Q}.
+\]
+
+\smallskip
+\noindent\emph{Localization.}
+The kernel contains \(\lambda_1^3\) and \(\lambda_3\).
+They are independent by van der Geer's presentation
+\cite[Theorem 1]{COP}. To bound the kernel from above, remove the
+decomposable locus \(D\) first. On \(\A_4\setminus D\), the part of
+\(J\) that remains is covered properly by \(\mathcal M_4\), since a
+singular compact-type curve has decomposable Jacobian. Every
+seven-cycle on \(J\setminus D\) lifts rationally to a seven-cycle on
+\(\mathcal M_4\), by taking a closed point of the generic fibre over
+each component, closing it up and dividing by the pushforward degree.
+But \(\dim\mathrm{CH}^2(\mathcal M_4)_{\Q}\le1\) by Faber's
+calculation \cite[Corollary 4.4]{DL}. Only the bound is needed.
+It also follows from the vanishing of codimension two on the
+nonhyperelliptic open \cite[Theorem 4.2 and \S4.5]{DL} and
+irreducibility of the seven-dimensional hyperelliptic locus.
+
+By localization the kernel on \(\A_4\setminus D\) thus has dimension
+at most one. A second localization adds at most one dimension, since
+the product loci of types \(1+3\) and \(2+2\) have dimensions seven
+and six respectively. This proves the kernel assertion.
+The product class lies in this kernel, so equals its tautological
+projection \(20\lambda_3\) by \cite[Theorem 6, (9)]{CMOP}.
+
+\smallskip
+\noindent\emph{All degrees.}
+We give the cycle argument in any genus, following
+\cite[Proposition 18]{IL} and \cite[(38)--(39)]{GGL}. For a prime
+\(p\), let \(H_p\) be unnormalized pull-push along isogenies
+with polarization multiplier \(p\). Set
+\[
+ D_p=\frac{H_p}{\prod_{i=1}^{g-2}(1+p^i)}
+                   -(p^{g-1}+p^g)\,\mathrm{id}.
+\]
+It acts on Hodge polynomials by \(1+p^{2g-1}\), since isogenies
+identify Hodge bundles and \(H_p\) has degree \(\prod_{i=1}^g(1+p^i)\).
+For \(j>0\) the identity in Chow is
+\begin{equation}\label{eq:chowhecke}
+ D_p C_{g,j}=C_{g,pj}+p^{2g-1} C_{g,j/p},
+\end{equation}
+where nonintegral indices give zero.
+
+In fact split \(C_{g,pj}=R_0+R_1+R_2\) by the rank of \(u(E[p])\).
+A lift through a multiplier-\(p\) isogeny is equivalent to choosing a
+Lagrangian in \(A[p]\) containing this isotropic image. Indeed for
+\(f:A'\to A\) the Lagrangian is \(\ker f^\dagger\).
+The map \(f^\dagger u\) factors through \([p]\) exactly under that
+containment, and the factor gives the unique lift since
+\(ff^\dagger=[p]\). Passing to
+the symplectic quotient \(u(E[p])^\perp/u(E[p])\) gives \(\prod_{i=1}^{g-r}(1+p^i)\) choices
+in rank \(r\), by counting flags of a line in a Lagrangian.
+Factoring through \([p]\) gives \(R_0=C_{g,j/p}\).
+Marking a line in the kernel on \(E[p]\) gives
+\(R_1+(p+1)R_0=(p+1)C_{g,j}\), since after quotienting by the line
+one recovers a degree-\(j\) map with one of \(p+1\) incoming cyclic
+covers. These are counts of finite \'etale choices on the labelled
+stacks. After division by \(\prod_{i=1}^{g-2}(1+p^i)\), the weighted
+sum is
+\[
+ R_2+(1+p^{g-1})R_1+(1+p^{g-1})(1+p^g)R_0
+ = C_{g,pj}+(p^{g-1}+p^g)C_{g,j}+p^{2g-1}C_{g,j/p}.
+\]
+This gives \eqref{eq:chowhecke}.
+
+Now \(C_{4,1}=20\lambda_3\). Induction using \eqref{eq:chowhecke}
+gives \(C_{4,d}=20\lambda_3\sum_{b\mid d}b^7\), since the divisor
+sums satisfy the same prime recurrence. This proves the theorem.
+\end{proof}
+
+\subsection*{What remains in higher genus}
+On indecomposable fivefolds \(\Gamma_{00}\) has rank sixteen.
+The same top Chern class would push down from a projective
+four-space bundle to codimension at least twelve, too high to give
+the needed relation in codimension four.
+
+For \(s=\dim S_{2g}>0\), define \(B:M_{2g}(\Q)^\vee\to
+\mathrm{CH}^{g-1}(\A_g)_{\Q}\) by \(B(a_j)=C_{g,j}\) for \(0\le j\le s\).
+Modularity is equivalent to \(B(a_d)=C_{g,d}\) for all \(d\).
+It suffices to check this at the primes and finitely many composites,
+\[
+ d=p\quad(p>s),\qquad d=pj\quad(p\le s,\ 1\le j\le s),
+ \qquad p\text{ prime}.
+\]
+Indeed, for \(p\le s\), \eqref{eq:chowhecke} and \eqref{eq:hecke}
+give \(D_pB=BT_p^\vee\) on the basis, including \(a_0\).
+For \(p>s\), start at \(d=p\) and use these small-prime identities
+to obtain \(C_{g,pj}=B(a_{pj})\) by induction on \(j\le s\), removing
+one prime factor of \(j\) at a time. Thus \(D_pB=BT_p^\vee\) for
+every prime. Induction from \(d=1\) now gives all coefficients.
+When \(s=0\) the first positive coefficient alone suffices.
+Theorem~\ref{thm:main} shows the differences are homologically trivial.
+Their vanishing in rational Chow in general remains open.
+
 \paragraph{AI assistance and review.}
 ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
 exposition, proof review and verification code.
-OpenAI Codex also assisted with the direct period argument and manuscript
-revision. The proof uses no computer calculation.
+OpenAI Codex also assisted with the direct period argument, the genus-four
+Chow calculation and manuscript revision. The proof uses no computer calculation.
 
-\begin{thebibliography}{GKT}\raggedright
+\begin{thebibliography}{CMOP}\raggedright
+\bibitem[CMOP]{CMOP}
+S.~Canning, S.~Molcho, D.~Oprea and R.~Pandharipande,
+\emph{Tautological projection for cycles on the moduli space of abelian varieties},
+\href{https://arxiv.org/pdf/2401.15768v4}{arXiv:2401.15768v4} (2025).
+
+\bibitem[COP]{COP}
+S.~Canning, D.~Oprea and R.~Pandharipande,
+\emph{Tautological and non-tautological cycles on the moduli space of abelian varieties},
+\href{https://arxiv.org/pdf/2408.08718v3}{arXiv:2408.08718v3} (2025).
+
 \bibitem[CPT]{CPT}
 S.~Canning, D.~Petersen and O.~Ta\"ibi,
 \emph{The low degree cohomology of compactifications of \(A_g\)},
 \href{https://arxiv.org/pdf/2601.05888v1}{arXiv:2601.05888v1} (2026).
+
+\bibitem[DL]{DL}
+A.~Di Lorenzo, \emph{Intersection theory on moduli of smooth complete intersections},
+\href{https://arxiv.org/pdf/2201.06024v1}{arXiv:2201.06024v1} (2022).
 
 \bibitem[D]{D}
 A.~H.~Durfee, \emph{Intersection homology Betti numbers},
@@ -778,6 +980,17 @@ C.~Halleck-Dub\'e,
 K.~Hulek and O.~Tommasi, with an appendix by O.~Ta\"ibi,
 \emph{The topology of \(A_g\) and its compactifications},
 \href{https://arxiv.org/pdf/1712.03771v3}{arXiv:1712.03771v3} (2018).
+
+\bibitem[IL]{IL}
+A.~Iribar L\'opez, \emph{Noether--Lefschetz cycles on the moduli space of
+abelian varieties},
+\href{https://arxiv.org/pdf/2411.09910v2}{arXiv:2411.09910v2} (2025).
+
+\bibitem[I]{I}
+E.~Izadi, \emph{The geometric structure of \(\A_4\), the structure of
+the Prym map, double solids and \(\Gamma_{00}\)-divisors},
+\href{https://doi.org/10.1515/crll.1995.462.93}{J. Reine Angew. Math.
+\textbf{462} (1995), 93--158}.
 
 \bibitem[P]{P}
 D.~Petersen, \emph{Tautological rings of spaces of pointed genus two

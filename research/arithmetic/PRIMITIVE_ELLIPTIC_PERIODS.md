@@ -778,6 +778,78 @@ All seven dimensions survive, six tautological and one detected
 modulo them by the product period. The table illustrates the formula
 within its weight cutoff of 23.
 
+## Rational Chow in genus four
+
+**Theorem N5 (Chow kernel and elliptic modularity in genus four).**
+Work on the complex stack at full level with rational Chow groups.
+Let \(J\) be the closed Jacobian locus, \(U=\mathcal A_4\setminus J\),
+and \(C_{g,d}\) the Chow lift given by the defining pushforward of
+\(Z_{g,d}\) (including its constant convention). Then
+\[
+ \ker(\mathrm{CH}^3(\mathcal A_4)\to\mathrm{CH}^3(U))
+ =\mathbb Q\lambda_1^3\oplus\mathbb Q\lambda_3,\qquad
+ \sum_{d\ge0}C_{4,d}q^d=\frac{\lambda_3}{24}E_8(q).
+\]
+In particular the product class is \(20\lambda_3\) and for \(d>0\)
+the coefficient is \(20\sigma_7(d)\lambda_3\), counting all maps.
+
+The [complete proof](../../unpublished/primitive-elliptic-periods/main.tex)
+is Theorem 6, §6, (14)–(15). It is independent of the cohomology and
+classification arguments. The issue raised in [Canning–Oprea–Pandharipande,
+v3, p. 45](https://arxiv.org/pdf/2408.08718v3#page=45) is the class
+itself. Annihilation of the difference by \(\lambda_1\) alone
+does not give the equality.
+
+* The Schottky divisor kills \(\lambda_1\) on \(U\).
+  [Izadi, §1.1 and Corollary 6.20](https://mathweb.ucsd.edu/~eizadi/papers/JReineAng1995.pdf#page=56)
+  supplies the rank-five space of \(2\Theta\)-sections vanishing to
+  order four and basepoint freeness of its quartic terms. This applies
+  to every point of \(U\), including vanishing theta-nulls.
+  With the rigidified bundle the even jet quotient has ranks one and
+  ten. Riemann–Roch and the symmetric-square cubic power sum give
+  \(c_3(V)=-8\lambda_3\) for the kernel. In the lines convention on
+  \(\mathbb P(\mathbb E^\vee)\), \(p_*\xi^6=+\lambda_3\).
+  Pushing (14) times \(\xi\) therefore gives
+  \((4^5+8\cdot4^2)\lambda_3=0\) on \(U\).
+* Remove decomposables first. Proper Torelli and
+  [Di Lorenzo, v1, Theorem 4.2 and §4.5](https://arxiv.org/pdf/2201.06024v1#page=32)
+  give at most one independent seven-cycle from the remaining Jacobians.
+  Only the dimension bound is used. The nonhyperelliptic open has zero
+  codimension-two Chow and the hyperelliptic locus is irreducible of
+  dimension seven. This avoids the erroneous exponent three for its
+  class in the proof of Corollary 4.4. Decomposables contribute at most
+  one more seven-cycle. Both independent Hodge classes are in the kernel.
+  This makes the product tautological, so
+  [CMOP, v4, Theorem 6, (9)](https://arxiv.org/pdf/2401.15768v4#page=7)
+  fixes its class. No multiplicativity conjecture is used.
+* [Iribar López, v2, §1.6 and Proposition 18](https://arxiv.org/pdf/2411.09910v2)
+  gives the proper map and the Hecke approach. The rank count of
+  [GGL, (38)–(39)](https://arxiv.org/pdf/2611.37860v1#page=24)
+  works on the labelled stacks. In (15) the operator subtracts
+  \(p^{g-1}+p^g\) after normalization. The coefficient of the
+  lower index is \(p^{2g-1}\), including imprimitive maps.
+
+### Remaining Chow question
+
+For \(s=\dim S_{2g}>0\), let \(B(a_i)=C_{g,i}\) on the coefficient
+basis \(0\le i\le s\). Section 6 reduces Chow modularity to
+\(B(a_d)=C_{g,d}\) at primes \(d>s\) and the finite set of
+\(d=pj\) for primes \(p\le s\), \(1\le j\le s\).
+The small-prime identities give intertwining on a basis, then lift
+each large prime to its first \(s\) multiples. This is still an
+infinite family. N3 shows why no cohomological period can distinguish
+the proposed differences.
+
+For \(s=0\) the degree-one identity suffices. Genera two and three
+already have tautological Chow by Canning–Oprea–Pandharipande,
+Theorem 1(iii). The next target is
+\([\mathcal A_1\times\mathcal A_4]=11\lambda_4\) on \(\mathcal A_5\).
+Their Proposition 38 gives a Torelli pullback identity. Pullback
+does not prove the identity on the ambient space. The rank of
+\(\Gamma_{00}\) is sixteen in genus five and (14) would land in
+codimension at least twelve. No higher-genus Chow solution is claimed.
+
+
 ## Evidence and review
 
 Run `python3 research/arithmetic/check_primitive_elliptic_periods.py`
@@ -824,7 +896,10 @@ lattice densities and the labelled unfolding, then check the imported
 modularity and top Hodge pairing.
 Review of (18) should check the level-one packet restrictions, spin weights,
 the exceptional size-four case and the sign against the primary sources.
+For N5, audit the quartic evaluation, localization and Hecke normalization.
+The same checker tests the symmetric-square cubic identity on 256 tuples
+and compares the rank counts with the coefficients of E₄² through 64.
 See the [manuscript review record](../../unpublished/primitive-elliptic-periods/README.md).
 There is no claim of external review,
-independent replay, formal verification, priority, Chow modularity or
+independent replay, formal verification, priority, all-genus Chow modularity or
 Torelli nonvanishing.

@@ -14,8 +14,8 @@ Only the ZIP goes in the source field.
 ## Scope and build
 
 Theorem 1 concerns ordinary rational cohomology of the complex moduli stack
-at full level. It determines the lowest weight in degree \(2g-2\). It makes
-no assertion about higher weights, Chow modularity or Torelli pullbacks.
+at full level. It determines the lowest weight in degree \(2g-2\). Theorem 6 proves Chow modularity in genus four. Higher weights,
+general Chow modularity and Torelli nonvanishing are outside these claims.
 
 Run in this directory or in a clean extraction of the ZIP with TeX Live
 2023/Debian and latexmk 4.83.
@@ -25,10 +25,10 @@ SOURCE_DATE_EPOCH=1798761600 FORCE_SOURCE_DATE=1 latexmk -pdf -jobname=paper -in
 ```
 
 The ZIP contains only `main.tex` with the bibliography included. The clean
-build reproduced the reviewed nine-page PDF byte for byte. The default
+build reproduced the reviewed eleven-page PDF byte for byte. The default
 job name also gave identical extracted text. The logs had no unresolved
-references, warnings or box diagnostics. All nine rendered pages were
-inspected, including the orientation calculation, spin weights and references.
+references, warnings or box diagnostics. All eleven rendered pages were
+inspected, including the orientation calculation, spin weights, quartic evaluation, Hecke counts and references.
 [Metadata](metadata.json) pins the current source, PDF and local package.
 
 ## Argument and sources
@@ -94,7 +94,7 @@ The revision supplies all three on pp. 6–7. The recheck used the
 compact inverse image on the immersion, the equality of the two
 multipliers \(m^{2g-2}\) for \(mI\), and the locators in Halleck-Dubé
 §1.14. We also clarified the homomorphism degrees and the Hecke action.
-The current PDF incorporates these edits.
+The current PDF retains these edits.
 
 Run the optional exact checks from the repository root with
 
@@ -110,9 +110,51 @@ gave first pairs \((1,0),(0,1)\) and matched their series through degree
 eight. The corrupted tensors were rejected. These checks are finite
 controls. No computation is needed for the proof.
 
+## Genus-four argument and review
+
+Theorem 6 on pp. 9–11 is independent of Theorems 1 and 2. The rank
+and base locus used in (14) are in Izadi §1.1, Theorem 4(ii) and
+Corollary 6.20. We checked the distinction between the closed Jacobian
+locus and the theta-null divisor against pp. 94–96 and 146–147, including
+the use of the degree and origin multiplicity in §§6.16–6.19. We checked
+the Chow presentation and the Schottky application in Canning–Oprea–
+Pandharipande v3, Theorem 1 and proof of Proposition 37, the projection
+in Canning–Molcho–Oprea–Pandharipande v4, (9), and properness in Iribar
+López v2, §1.6. For the smooth-curve bound we used Di Lorenzo v1,
+Theorem 4.2 and §4.5. Only vanishing on the nonhyperelliptic open and
+the dimension and irreducibility of its complement are needed. We
+checked the isogeny argument against Iribar López v2, Proposition 18,
+and García–Greer–Iribar López v1, (38)–(39).
+
+A new isolated OpenAI reader received only the eleven-page PDF with
+SHA-256 `75e15783eea82ad26c9e1fbf745464a93835085f3bb7762310479814e5ddbd43`
+and the five questions. It extracted all pages without repository,
+conversation or external source access.
+
+1. It identified independence, exhaustion of lowest weight and the
+   genus-four Chow kernel and modularity statement.
+2. It recovered the cusp test, the matching dimension bound and the
+   quartic argument on the complement followed by localization.
+3. It found §§4.1–4.4 the hardest part and recovered both signed
+   multiplicities. It checked the Chern coefficients −8 and 1152.
+4. It distinguished the genus-four result from general Chow modularity.
+5. The PDF did not establish the external classification, Izadi's
+   hypotheses or priority. The reader detected a missing exponent in
+   the subtraction defining the normalized operator.
+
+We corrected the subtraction to \(p^{g-1}+p^g\), verified the Hodge
+eigenvalue and supplied the lift criterion and the three weights on
+pp. 10–11. The recurrence now proves the full series directly.
+Intertwining for the small primes reduces the remaining test to primes
+and finitely many composites per genus. The checker verifies the cubic
+power sum on the grid \(\{0,1,2,3\}^4\) and the normalized counts
+against \(E_4^2\) through degree 64. These are algebra checks only.
+
+
 ## Outstanding review
 
 Obtain independent specialist review of the parabolic current, pullback
 of the labelled immersion and lattice densities. Separately check the
 all-rank formula, classification and half-spin conventions against the
-primary proofs. There has been no external review or formal verification.
+primary proofs. Independently audit the quartic jet bundle, the two localization steps and the Chow recurrence.
+There has been no external review or formal verification.

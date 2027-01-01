@@ -1,4 +1,4 @@
-"""Rational controls for the direct and marked elliptic periods."""
+"""Rational controls for the elliptic periods and genus-four Chow formulas."""
 
 from fractions import Fraction as Q
 from math import comb, gcd
@@ -165,7 +165,38 @@ def mixed_normal(slope, *, marked=True):
     return determinant(transpose(cols))/(height*d*determinant(V))
 
 
+def chow_controls():
+    """Finite checks of the printed Chow formulas, not cycle comparisons."""
+    # The cubic power-sum identity has degree <= 3 in each root.
+    from itertools import combinations_with_replacement, product
+    for roots in product(range(4), repeat=4):
+        lhs = sum((x+y)**3 for x, y in combinations_with_replacement(roots, 2))
+        rhs = 8*sum(x**3 for x in roots)+3*sum(roots)*sum(x*x for x in roots)
+        require(lhs == rhs, ("symmetric square", roots))
+
+    def sigma(n, k):
+        return sum(b**k for b in range(1, n+1) if n % b == 0)
+
+    # E4^2 compared with the series from the three Lagrangian counts.
+    e4 = [1]+[240*sigma(d, 3) for d in range(1, 65)]
+    chow = [Q(1, 24), 20]
+    for d in range(2, 65):
+        p = next(k for k in range(2, d+1) if d % k == 0)
+        j = d//p
+        r0 = chow[j//p] if j % p == 0 else 0
+        r1 = (p+1)*(chow[j]-r0)
+        lagrangians = (1+p**3)*(1+p**4)
+        r2 = lagrangians*(chow[j]-r0)-(1+p**3)*r1
+        require(lagrangians-(p**3+p**4) == 1+p**7, ("Hodge eigenvalue", p))
+        chow.append(r0+r1+r2)
+    for d, value in enumerate(chow):
+        require(24*value == sum(e4[i]*e4[d-i] for i in range(d+1)), ("E8", d))
+    print("Cubic power sums on 256 tuples and genus-four Hecke counts against E4^2 through 64 passed.")
+
+
+
 def main():
+    chow_controls()
     rows = []
     for f, target in zip((F9, F15, G15), series(8)):
         require(manin(f), "Manin relations")

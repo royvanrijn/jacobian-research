@@ -7,10 +7,10 @@ Title
 Elliptic Noether–Lefschetz classes and the pure cohomology of $\mathcal A_g$ in degree $2g-2$
 
 Abstract
-We prove the dimension conjecture of García, Greer and Iribar López for elliptic Noether–Lefschetz classes on the moduli space of principally polarized abelian varieties in every genus $g\ge2$. Let $s$ be the dimension of the space of level-one cusp forms of weight $2g$. The classes counting elliptic homomorphisms of degrees $1,\ldots,s$ and the square-free Hodge monomials of codimension $g-1$ form a basis of the lowest weight part of rational cohomology in degree $2g-2$. Restriction from Satake intersection cohomology is an isomorphism onto this space. We construct compact tests in a rank-two cusp that turn the elliptic classes into Hecke periods at $2g-2$. Absolute convergence of the Euler product there gives independence modulo tautological classes in both parities.
+We prove the dimension conjecture of García, Greer and Iribar López for elliptic Noether–Lefschetz classes on the moduli space of principally polarized abelian varieties in every genus $g\ge2$. Let $s$ be the dimension of the space of level-one cusp forms of weight $2g$. The classes counting elliptic homomorphisms of degrees $1,\ldots,s$ and the square-free Hodge monomials of codimension $g-1$ form a basis of the lowest weight part of rational cohomology in degree $2g-2$. Restriction from Satake intersection cohomology is an isomorphism onto this space. We construct compact tests in a rank-two cusp that turn the elliptic classes into Hecke periods at $2g-2$. Absolute convergence of the Euler product there gives independence modulo tautological classes in both parities. In genus four we also prove modularity in the rational Chow ring. Quartic theta expansions give the product class $20\lambda_3$.
 
 Author comments
-9 pages. Sections 3 and 4 give the direct period formula. Section 5 treats the Satake bound and the half-spin sign in odd genus.
+11 pages. Sections 3 and 4 give the direct period formula. Section 5 treats the Satake bound and the half-spin sign in odd genus. Section 6 proves Chow modularity in genus four using quartic theta expansions and localization.
 
 Primary subject
 math.AG — Algebraic Geometry

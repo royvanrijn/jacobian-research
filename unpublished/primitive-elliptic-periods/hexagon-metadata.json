@@ -7,8 +7,8 @@
   "formChecked": "2027-01-01",
   "fields": {
     "title": "Elliptic Noether–Lefschetz classes and the pure cohomology of $\\mathcal A_g$ in degree $2g-2$",
-    "abstract": "We prove the dimension conjecture of García, Greer and Iribar López for elliptic Noether–Lefschetz classes on the moduli space of principally polarized abelian varieties in every genus $g\\ge2$. Let $s$ be the dimension of the space of level-one cusp forms of weight $2g$. The classes counting elliptic homomorphisms of degrees $1,\\ldots,s$ and the square-free Hodge monomials of codimension $g-1$ form a basis of the lowest weight part of rational cohomology in degree $2g-2$. Restriction from Satake intersection cohomology is an isomorphism onto this space. We construct compact tests in a rank-two cusp that turn the elliptic classes into Hecke periods at $2g-2$. Absolute convergence of the Euler product there gives independence modulo tautological classes in both parities.",
-    "comments": "9 pages. Sections 3 and 4 give the direct period formula. Section 5 treats the Satake bound and the half-spin sign in odd genus.",
+    "abstract": "We prove the dimension conjecture of García, Greer and Iribar López for elliptic Noether–Lefschetz classes on the moduli space of principally polarized abelian varieties in every genus $g\\ge2$. Let $s$ be the dimension of the space of level-one cusp forms of weight $2g$. The classes counting elliptic homomorphisms of degrees $1,\\ldots,s$ and the square-free Hodge monomials of codimension $g-1$ form a basis of the lowest weight part of rational cohomology in degree $2g-2$. Restriction from Satake intersection cohomology is an isomorphism onto this space. We construct compact tests in a rank-two cusp that turn the elliptic classes into Hecke periods at $2g-2$. Absolute convergence of the Euler product there gives independence modulo tautological classes in both parities. In genus four we also prove modularity in the rational Chow ring. Quartic theta expansions give the product class $20\\lambda_3$.",
+    "comments": "11 pages. Sections 3 and 4 give the direct period formula. Section 5 treats the Satake bound and the half-spin sign in odd genus. Section 6 proves Chow modularity in genus four using quartic theta expansions and localization.",
     "subject": "math.AG",
     "tags": [
       "Noether–Lefschetz cycles",
@@ -70,11 +70,11 @@
       "main.tex"
     ],
     "engine": "pdfLaTeX",
-    "bytes": 15301,
-    "sha256": "3377093032a38031f14b3d8eb406c3d9692590cea4ebf6e02a649c48011ca9bf",
-    "sourceSha256": "9c26ef5201ae6484e3e1e027baf546569e54185135cef6ef9a9711d6b5110f5e",
-    "pdfSha256": "af4711d47cd97e8b33a9a8e36719f67b78cc60bf559ecbaea1b54668cb2efd21",
-    "pages": 9,
+    "bytes": 18907,
+    "sha256": "a2715aae8982042961be40f471631974ca28f2a61f25f0b21ae05ce3a45591b7",
+    "sourceSha256": "bdde101686614cbb4e93461e536f8d449ba522d34e968a39fddfdb91c600ccf7",
+    "pdfSha256": "4dc1b5b1947ed1f29827b67d976c9ac48691cddca3adf1279e1ec6805b4ee942",
+    "pages": 11,
     "buildCommand": "SOURCE_DATE_EPOCH=1798761600 FORCE_SOURCE_DATE=1 latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex",
     "localBuild": "Clean extraction with TeX Live 2023/Debian and latexmk 4.83 produced a byte-identical PDF. The default main.pdf build had identical extracted text."
   }
