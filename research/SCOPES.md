@@ -134340,6 +134340,8 @@ Any fixed list of words occurs on prime progressions with relative frequency |C|
 
 At 431 every neighbourhood on h bounded vertices occurs in a common interval. A chosen pool of at most 6h primes gives every word of every code of dimension at most h a moving prime of h+O(log h) bits. Relative errors are O(1/h) from 2^(h+40)h^7 onwards. The estimates use the imported Dedekind ERH theorem and concern a single varying prime.
 
+For k selected Cassels–Tate entries one moving prime of k+O(log k) bits and O(√k) fixed primes suffice. Without GRH the fixed cost is O(k²/log k) bits per prime, or O(k) with (1+ε)k+O(log k) moving bits for fixed ε>0. Dedekind GRH gives both short heights together and relative error O(1/k) at every larger cutoff. The readings use three-cycles or a transposition row detecting 13. With much larger fixed primes the first 2^k eligible primes give exact uniformity at k+log₂ k+O(1) moving bits.
+
 On consecutive primes of a fixed eligible class, at least 1+t(k−1) blocks recur for a fixed k-word reading. Realizing every list is open for fixed multipliers at arbitrary lengths. A pool chosen for a finite horizon achieves the optimal window at full dimension.
 
 At each length one span and finitely many signed prime sums suffice for consecutive lists. Their cancellation and the sharp small-span estimate are separate open routes. Even cancellation with any fixed cap on active characters is insufficient for arbitrary labels.
@@ -137079,6 +137081,106 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Simultaneous splits on ordered blocks of eligible primes, a two-boundary-block estimate and the fixed-prefix tail. The data are chosen for the dimension bound.
+
+### COMB-CT-EXTERIOR-FIELD
+
+[Degree and ramification for compatible first pairing tuples](combinatorics/THETA_INTERVALS.md)
+
+**Exact scope:** For a common marked S₃ two-torsion module over Q, s odd bad primes of product P, joint Selmer span dimension u and wedge span dimension h, retain the input fields and b independent readings of the changes, b≤h. The field has degree n=3·2^(s+2+2u+b), finite ramification confined to 2P and root discriminant at most 2Pn. Use locally square good three-cycle prime twists.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the marked commutators of Theorem G. The degree includes the full cocycle and quadratic inputs.
+
+### COMB-CT-PRIME-ENTRIES
+
+[One prime for all entries of a marked alternating form at 431](combinatorics/THETA_INTERVALS.md)
+
+**Exact scope:** For m nonadjacent fixed vertices 1 mod 4, all first pairing entries vary independently in the prime limit on three-cycles 1 mod 8 without old square tests. On moving transpositions 3 mod 4 detecting an extra isolated pivot 13 the same holds on the corrected basis even at fixed row. Changes persist on subsets. Reference terms on the pivot sample are affine in the two endpoint row bits.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Cocycle lift on the common line, including nonsplit local discrepancy. The extra second-bit interpretation uses the manuscript comparison separately.
+
+### COMB-CT-FINITE-COUNTS
+
+[Finite counts of simultaneous pairing entries for fixed pools](combinatorics/THETA_INTERVALS.md)
+
+**Exact scope:** For the two prime samples at 431, cumulative and dyadic rank-b affine image counts have Euclidean discrepancy at most Mε about the actual mean. The unconditional bound (20) cancels the possible exceptional character. Separately (21) under Dedekind GRH gives 2b+O(m+log(mB+2)) moving bits for relative error at most 1/B with polynomial fixed bit heights.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The square-root error is an implication under GRH. The unconditional bound has effective constants without numerical onset.
+
+### COMB-CT-REVERSE-CHARACTER
+
+[A degree-twelve field for moments of a pairing parity](combinatorics/MINOR_HEIGHTS.md)
+
+**Exact scope:** For a fixed nonempty left mask, splitting by its row sum in the pivot case, all moving signs at a right candidate are quadratic characters at one degree-one prime in a degree-12 field. Every nonempty product has a nonprincipal primitive character with conductor bound (3). Its lift quotient has order at most 192.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The quadratic characters may depend on the moving primes. The field depends on the mask and corrected class. The group check is separate from the proof.
+
+### COMB-CT-SHORT-WITNESSES
+
+[Short moving primes for k simultaneous pairing entries without GRH](combinatorics/MINOR_HEIGHTS.md)
+
+**Exact scope:** For large k and integer 0≤g≤k, at most 2 ceil(√k)+O(log k) fixed vertices of O(k²/(g+ceil(log₂ k))) bits give k selected first pairing entries of one form or individual probes. Each word has probability 2^(−k)(1+O(1/k)) for every cumulative and dyadic cutoff from 2^(k+g)k^10 through 2^(4k). This works on either the pivot or the three-cycle sample.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Smoothed ideal moments, shrinking column sizes and simultaneous tests for affine offsets. Internal check of 192 group states and 147 pair and 207 four-factor coefficients. No global lift replay or uniformity claim for free entries.
+
+### COMB-CT-ALL-CUTOFFS-GRH
+
+[Linear fixed heights and all larger pairing cutoffs under Dedekind GRH](combinatorics/MINOR_HEIGHTS.md)
+
+**Exact scope:** Under Dedekind GRH the same two choices of moving sample admit O(√k) fixed primes of O(k) bits and k selected entries with relative error O(1/k) simultaneously at every cumulative or dyadic cutoff z≥2^k k^10.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Dedekind GRH for the Galois fields used in the forward and reverse prime counts (open).
+
+**Conditional assumptions:** Dedekind GRH for the Galois fields used in the forward and reverse prime counts.
+
+**Verification limits:** The forward and reverse counts both use the GRH estimate. No reliance on a formal replay of ERH.
+
+### COMB-CT-EXACT-TABLE
+
+[Exact uniform pairing tables at the counting bound](combinatorics/MINOR_HEIGHTS.md)
+
+**Exact scope:** In either population one edgeless pool can prescribe arbitrary alternating matrices of changes for a finite list of primes, with actual entries differing by one common translation. Taking the first 2^k eligible primes gives exact uniformity on any k chosen entries using the least m with binom(m,2)≥k and an extra pivot in the transposition case.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Explicit recurrence (7) using a joint reverse field for the entire table. This bound permits very large fixed heights and gives no discrepancy guarantee beyond the list.
 
 ### COMB-THETA-RECURRENT-BLOCKS
 

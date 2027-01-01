@@ -17,7 +17,12 @@ their mutual nonadjacency. The [same pool](#one-pool-for-all-larger-cutoffs)
 also gives relative error of order at most \(1/h\) for every cutoff
 from \(2^{h+40}h^7\) onwards.
 
-We use the imported Dedekind ERH theorem in the
+The [pairing estimates](#governing-fields-for-simultaneous-first-pairings)
+below treat a different reading, with one prime prescribing an entire
+alternating form. They include unconditional counts, the original
+transposition primes with a pivot, and separate GRH bounds.
+
+For the adjacency intervals we use the imported Dedekind ERH theorem in the
 [analytic input below](#the-analytic-input). The graph counts only use
 the Selmer description. The coefficient interpretation also uses the
 internal ordinary comparison at 431 through the [matching rule](THETA_GRAPH.md#reading-the-full-graph).
@@ -550,3 +555,361 @@ the parities from the separate edges, with no excluded reductions.
 The checker also tests all 32 determinant readings on the 109 columns.
 These are finite controls. They do not prove the uniform estimates
 or independently verify the theta identity.
+
+## Governing fields for simultaneous first pairings
+
+We first take the moving prime to be a **three-cycle** on \(V\).
+It preserves a large marked space. A transposition in \(\mathcal P_3\)
+instead imposes a row equation on the old classes. We use actual first
+Cassels–Tate entries, identifying \(1/2\) with one, without a theta
+coefficient or a rank-zero assumption.
+
+Here is first the field cost in the general
+[simultaneous pairing theorem](../arithmetic/HECKE_PRIME_DEPTH.md#simultaneous-casselstate-pairings).
+Take finitely many elliptic curves over \(\mathbb Q\) with the same
+marked \(S_3\)-module \(V\) of two-torsion. Write \(S_i\) for the
+marked two-Selmer spaces,
+\(u=\dim\sum S_i\), \(h=\dim\sum\bigwedge^2 S_i\), with the latter
+sum inside the exterior square of the former. Let \(P\) be the
+product of the \(s\) distinct odd bad primes of the list. At good
+three-cycle primes locally square at two and all bad primes, all
+compatible tuples are obtained by translating the initial tuple
+by the dual of the wedge sum.
+
+**Proposition (Field cost of the exterior square).**
+One joint Galois field for these tuples and the eligibility tests has
+\[
+ n=3\cdot 2^{s+2+2u+h},\qquad
+ \operatorname{ram}_{\rm fin}\subseteq\{\ell:\ell\mid 2P\},
+ \qquad |D|^{1/n}\le 2Pn.                                      \tag{15}
+\]
+For \(b\) independent parities of the changes replace \(h\) by \(b\).
+In particular a single nonconstant Walsh test costs only one extra
+quadratic layer over the cocycle and eligibility field. If a proposed
+list of entries has a wedge relation, all assignments violating its
+translated relation are impossible in this family.
+
+Indeed the quadratic field of the sign is in
+\(\mathbb Q(\zeta_8,\sqrt p:p\mid P)\), of degree \(2^{s+2}\).
+The intersection with the residual field is exactly that sign field.
+The independent cocycles supply all \(4^u\) translations, also after
+the abelian base change. Take cup primitives for pairs whose wedges
+form a basis, as in [Theorem G, proof](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/pairings.tex).
+Their restrictions over the cocycle field with these quadratics are
+central characters with joint image \(\mathbb F_2^h\), by the
+commutators below. Quotient by the kernel of the \(b\) readings
+there. Odd inertia outside the stated support can be removed from
+each primitive by subtracting the character of that prime. This
+works because the cocycles and action are unramified there, so
+the primitive on inertia is a character and the only possible
+nonzero one is tame quadratic. Only finitely many occur.
+
+The discriminant bound applies throughout this section to any
+Galois field of degree \(n\) unramified outside \(2P\). At \(\ell\)
+pass above the unramified part to a uniformizer with Eisenstein
+polynomial of degree \(e\). Its derivative has valuation at most
+\(e-1+e v_\ell(e)\) in uniformizer units, as its nonzero terms have
+distinct valuations modulo \(e\). The derivative generates the
+different since the uniformizer generates the integer ring over
+the unramified part. Thus the rational discriminant exponent divided
+by \(n\) is at most \(1-1/e+v_\ell(e)\). Multiply, using \(e\mid n\).
+This also bounds wild ramification without a height for auxiliary
+cochains.
+
+### Keeping a constant density of moving primes
+
+Return to the curve at 431. Fix \(m\) pairwise nonadjacent vertices
+\(S\subset\mathcal P_1\). Put \(P_S=\prod_{a\in S}a\) and use
+\[
+ \mathcal Q=\{q\nmid 2\cdot431:\ q\text{ prime},\quad
+      q\equiv1\bmod8,\quad \bar\rho(\mathrm{Frob}_q)
+                              \text{ a three-cycle}\}.
+\]
+It has prime density \(1/12\) by disjointness of \(F\) and
+\(\mathbb Q(\zeta_8)\). In particular \(q\) is square at 431 by
+the sign and reciprocity. We impose **no** condition on \((q/a)\).
+Requiring splitting at all \(m\) vertices as well would reduce the
+density by \(2^{-m}\).
+
+For \(T\subseteq S\) let \(B_T(q)\) be the first form for
+\(E^{(P_T q)}\), allowing also \(q=1\) for the reference form.
+The common basis is \((a_p)_{p\in T}\) by the
+[local lines](../arithmetic/HECKE_RADO_VALUES.md#why-half-of-all-primes-work).
+At the new prime \(H^1(\mathbb Q_q,V)=0\) by duality and the local
+Euler characteristic. At each old vertex the ramified Kummer line
+is independent of the unit part, and all other conditions agree.
+Set \(D_{ab}(q)=(B_{\{a,b\}}(q)+B_{\{a,b\}}(1))(a_a,a_b)\).
+
+**Theorem (Simultaneous entries without local square tests).**
+For all \(a\ne b\) in \(T\),
+\[
+ (B_T(q)+B_T(1))(a_a,a_b)=D_{ab}(q).                            \tag{16}
+\]
+The entire upper triangle on \(S\) is uniform in the prime limit
+on \(\mathcal Q\). A field including the residual action, \(\zeta_8\),
+all \(m\) cocycles and \(b\) independent linear readings has
+\[
+    n_b=24\cdot4^m 2^b,\qquad
+    |D|^{1/n_b}\le 862\,P_S n_b,                                \tag{17}
+\]
+with possible finite ramification only at \(2,431,S\).
+Take \(b=\binom m2\) for all entries. For a single parity one
+may retain just the cocycles on its support. In (16) the changes
+agree even though the reference forms may differ.
+
+**Proof of the local identity.** This is the induced lift calculation
+of [the two differences](../arithmetic/HECKE_KUMMER_OCTICS.md#the-two-differences-at-a-common-transposition)
+with a separate lift for each singleton. Write \(x=a_a,\ y=a_b\)
+also for chosen cocycles, \(e\) for the additive Weil pairing,
+\(\chi=\chi_q\) for the character of \(\sqrt q\). Use
+[Morgan–Smith, §8.2, (8.2)–(8.4) and Theorem 8.4](https://arxiv.org/pdf/2206.13403#page=35)
+and [Definition 3.2](https://arxiv.org/pdf/2103.08530v3#page=11).
+The sum of the forms uses the diagonal and sum sequence
+\[
+ 0\longrightarrow V\xrightarrow{\Delta}
+ \operatorname{Ind}_{\ker\chi}^{G_{\mathbb Q}}V
+ \xrightarrow{+} V\longrightarrow0
+\]
+with the middle Kummer condition over the quadratic extension,
+and outer sum and intersection conditions. For the base \(E^{(a)}\)
+the common group is a line. Both forms are alternating, so the sum
+vanishes and \(x\) has an induced Selmer lift. Choose it in coordinates
+\((x,0)+\Delta u_{a,q}\), correcting the projection by a coboundary.
+The interchange of the two coordinates gives
+\[
+ u(gh)=u(g)+g u(h)+\chi(g)\,g x(h).                            \tag{18}
+\]
+It is unramified outside \(2,431,a,q\) by the good unramified
+condition, including on the induced module.
+
+Use this same global cocycle lift for \(E^{(P_T)}\). The correction
+in Definition 3.2 can be zero. At two and 431 the quadratic algebra
+splits and both copies of the Kummer condition are unchanged by
+the other unit twists. The real place splits too. At \(a,q\) and
+all other added vertices except \(b\), the local class of \(y\)
+is zero, so any local discrepancy pairs to zero. At remaining good
+unramified places the lift already satisfies the condition.
+At \(b\), \(x\) is locally zero. For Frobenius \(\sigma\), choose
+\(P\in V\) with \(x(\sigma)=(\sigma-1)P\). The local coboundary of
+\((P,0)\) is an allowed lift. Subtracting it leaves the diagonal of
+an unramified cocycle. With \(v_\sigma\) the unique nonzero fixed
+vector, its contribution is
+\[
+ D_{ab}(q)=e\big(u_{a,q}(\sigma)+\chi_q(\sigma)\sigma P,
+                    v_\sigma\big).                            \tag{19}
+\]
+Indeed \(y\) generates the transverse line, so the Tate pairing is
+the nonzero functional on \(V/(\sigma-1)V\), just \(e(-,v_\sigma)\).
+Changing \(P\) adds at most \(v_\sigma\) inside the pairing.
+This handles nonsplit \(b\) as well. The calculation did not use
+the other vertices, proving (16).
+
+**Proof of the field assertion.** For the pair twist take a primitive
+\(d\gamma_{ab}=x\cup_e y\), normalized outside \(2,431,a,b\) as in
+(15). Local isotropy and Brauer reciprocity give existence.
+[Morgan, Proposition 3.3 and (3.5)–(3.6)](https://arxiv.org/pdf/2309.02374#page=10)
+assumes splitting at every old bad place. To account for the two
+exceptions use the cochain lift \((x,0)\) in the same sequence.
+Its differential is \(\Delta(\chi\cup x)\), so the correction is
+\(\chi\cup\gamma_{ab}\). At a split place take the lift itself.
+At an unramified good place away from \(q\) use an unramified
+cocycle lift of the Frobenius value. The local two-cocycle then
+inflates from the residue group and has zero invariant. At \(q\)
+use the coboundary as above. The invariant of the ramified character
+cupped with the unramified character is the latter's Frobenius bit
+\[
+ \psi_{ab}(\tau)=\gamma_{ab}(\tau)+
+       e((\tau-1)^{-1}x(\tau),y(\tau)),
+ \qquad \tau=\mathrm{Frob}_q .
+\]
+This is conjugacy invariant by Morgan's Remark 3.2. At \(a,b\)
+the local expression depends only on the local quadratic character,
+the fixed base and the fixed cochains. It is zero for the split
+character. The only other possibility is the unique unramified
+quadratic character, so the two contributions together are
+\(c_a\chi_a(\tau)+c_b\chi_b(\tau)\) for fixed bits, by reciprocity
+since \(a,b\equiv1\bmod4\). Absorb them by adding these characters
+to \(\gamma_{ab}\). This normalization needs no extra field in
+(17). For evaluation one can instead use (19).
+
+Over \(F(\zeta_8)\) the cocycles still give \(V^m\) by the
+[simultaneous evaluation argument](../arithmetic/HECKE_RADO_VALUES.md#why-half-of-all-primes-work).
+On their common kernel each primitive is a character fixed by
+conjugation, directly by its differential. On \(g,h\) fixing \(V\),
+\[
+ \gamma_{ab}([g,h])=e(x(g),y(h))+e(x(h),y(g)).
+\]
+Choose translations supported respectively at \(a,b\), with
+pairing one. This shifts just that entry and fixes all abelian
+data. For general independent cocycles and wedges in (15) the
+same construction gives all decomposable dual wedges, which span.
+Thus each fibre has all \(2^b\) values equally often, including after
+fixing abelian labels. This proves (17) and the limiting assertion
+by Chebotarev. The support and different argument of (15) applies.
+For a single desired tuple one can already take an unramified
+representative of the corresponding conjugacy class up to
+\((862 P_S n_b)^{310n_b}\) unconditionally by
+[Kadiri–Wong, Theorem 1](https://arxiv.org/pdf/2105.14181#page=1).
+The same argument in (15) gives \((2Pn)^{310n}\), since every
+prime in the excluded support ramifies in the quadratic input field.
+
+### Finite counts for a given pool
+
+Use either primes up to \(z\) or those in \((z,2z]\), \(z\ge e^4\).
+Write \(I\) for the integral of \(du/\log u\) over that range
+(start at 2), \(M=I/12\), \(N\) for the sample size in \(\mathcal Q\).
+For a rank-\(b\) affine reading of the upper triangle let \(N_w\)
+be its counts on the affine image. For each nontrivial Walsh
+character we have a signed class function of mean zero on every
+abelian fibre by the commutators. Use
+\[
+ n=48\cdot4^m,\quad R=\log(862\,P_S n),\quad U=n(R+\log n).
+\]
+There are no missed eligible ramified primes, since \(S\) consists
+of transpositions. The following bounds use **different inputs**.
+
+* Unconditionally, for \(\log z\ge C U\), put
+  \[
+  \epsilon=C\{\exp(-c\log z/U)+
+                       \exp(-c\sqrt{(\log z)/n})\}.
+  \]
+  Here and below \(C,c>0\) in this estimate are absolute effective
+  constants. Then
+  \[
+       \sum_w (N_w-2^{-b}N)^2\le M^2\epsilon^2 .                \tag{20}
+  \]
+  Indeed use [Thorner–Zaman, Theorem 1.4](https://msp.org/ant/2019/13-5/ant-v13-n5-p02-s.pdf)
+  on the cyclic subgroup of each representative. Its logarithmic
+  conductor parameter is at most \(U\) by conductor–discriminant,
+  and the base degree is at most \(n\). A real zero with
+  \(1-\beta\ge1/(8U)\) costs at most the first error after
+  adjusting constants. A closer zero contributes one common
+  quadratic character by [Stark's simple-zero argument](../foundations/extended-geometry/CM_NEWTON_UNCONDITIONAL_COFACTOR_SIEVE.md#uniform-chebotarev-averaging).
+  In detail, the simple zero descends to a field of degree at most
+  two. On a cyclic subgroup the exceptional Hecke character is
+  trivial if its fixed field contains that field, and otherwise
+  cuts out the quadratic compositum, by zeta factorization.
+  This term sums to zero against the signed test. Summing the
+  remaining errors with class fractions and subtracting endpoints
+  costs \(M\epsilon\) per character. Parseval gives (20).
+  The denominator \(N\sim M\) uses only the fixed field
+  \(F(\zeta_8)\). Thus, for example, relative error \(O(1/B)\)
+  for every word holds for \(B\ge1\) when
+  \(\log z\ge C[U L+n L^2]\), \(L=1+b+\log B\), with \(C\)
+  sufficiently large. The onset for the fixed field is effective
+  as well, using Theorem 1.1 and (1.4) of Thorner–Zaman.
+* On **Dedekind GRH**, (20) holds with
+  \[
+          \epsilon=4n\log(2z)(R+\log(2z))/\sqrt z.               \tag{21}
+  \]
+  Indeed use (3) as in (6), summing fractions only over the
+  eligible \(1/12\). This estimate also bounds \(|N-M|/M\)
+  by using the trivial test. For a cumulative count one applies
+  (3) just at \(z\), with \(I\ge(z-2)/\log z\).
+  In particular for polynomial bit lengths in \(m\) of the
+  fixed primes, \(2b+4m+O(\log(mB+2))\) moving bits suffice
+  for relative error at most \(1/B\), enlarging the constant
+  for the given polynomial. For (15) on the locally square sample
+  use \(n\) from (15) with \(h\) replaced by one,
+  \(R=\log(2Pn)\), and \(M=I\cdot 2/(3\cdot2^{s+2})\).
+  The fraction here fixes every quadratic label and takes the
+  two three-cycles out of the three even residual elements.
+
+For either estimate the pointwise relative error is at most
+\(2^b M\epsilon/N\) when \(N>0\), and total variation at most
+\(2^{b/2}M\epsilon/(2N)\). The same calculation applies to a
+linear map of several induced forms using (16) and their fixed
+offsets. For a [chosen pool](MINOR_HEIGHTS.md#short-primes-for-pairing-entries)
+one can replace the leading \(2b\) by \(b\) for the message bits.
+
+### The original transposition family
+
+One can keep the moving prime in \(\mathcal P_3\) as in the
+coefficient construction. Add the fixed pivot \(p_0=13\) to \(S\)
+with zero edges to \(S\), write \(S^+=S\cup\{p_0\}\), and use
+\[
+ \mathcal Q_*=\{q\in\mathcal P_3:A_{p_0q}=1\},
+ \qquad z_a=A_{aq},\qquad x_a'=a_a+z_a a_{p_0}\quad(a\in S).
+\]
+Its prime density is \(1/8\) by (1). For \(T\subseteq S\) use the
+pairing on \(E^{(-q p_0 P_T)}\). Its full two-Selmer basis is
+\((x_a')_{a\in T}\). Indeed the row detects the pivot, forcing
+the new coordinate to vanish and imposing just the row equation.
+For the reference form on \(E^{(p_0P_T)}\) evaluate on the **same**
+vectors. Denote the change at \(a,b\) for \(T=\{a,b\}\) by
+\(D^*_{ab}(q)\).
+
+**Corollary (A pivot and a varying marked basis).**
+The change is \(D^*_{ab}(q)\) on every \(T\) containing \(a,b\).
+The actual entry is therefore of the form
+\[
+       D^*_{ab}(q)+c_{ab}+l_{ab}z_a+r_{ab}z_b                 \tag{22}
+\]
+with constants depending on the reference set. The raw entries
+on \(S\), or on separately chosen such \(T\)'s, one per pair,
+are uniform in the limit even given the entire row. For \(T=\{a,b\}\)
+the entry is also the four-factor second-bit probe of
+[§8.1 of the manuscript](../../unpublished/universal-binary-codes/main.tex)
+on this pivot sample, using its additional ordinary comparison.
+
+For joint control across **all** rows a sufficient field degree is
+\(24\cdot8^{m+1}2^{\binom{m+1}2}\). On any one row a rank-\(b\)
+reading needs at most \(24\cdot8^{m+1}2^b\). In each case use
+\(P_{S^+}\) in (17) with that degree. For (20) and (21) take
+\(n=48\cdot8^{m+1}\), \(P_{S^+}\) instead of \(P_S\), and
+\(M=I/8\), or \(M=2^{-m}I/8\) on a specified row. These bounds
+allow arbitrary fixed coefficients in (22).
+
+**Proof.** In (18) take \(\chi_q\) now to be the character of
+\(\sqrt{-q}\), and first use the base \(E^{(p_0 a)}\) and
+\(x=x_a'\). Its common Selmer space with the new twist is the line
+on \(x_a'\), by the pivot. Thus the same induced lift exists,
+unramified outside \(2,431,p_0,a,q\). Use it on the larger base
+\(E^{(p_0P_T)}\) against \(y=x_b'\). At \(q\) both inputs are zero
+locally by the row equations. At \(a\) and the other vertices besides
+\(b,p_0\) the class of \(y\) vanishes. At the pivot, if the quadratic
+algebra splits, the two Kummer lines are unchanged by extra unit
+twists. Otherwise it is unramified quadratic and every such unit
+becomes square. At two, \(-q\equiv1\bmod4\) and the added primes
+are \(1\bmod4\). In the split case use good reduction and unramified
+twists in both copies. Otherwise all the added factors become squares
+over the unramified quadratic extension. At 431 the character splits
+by reciprocity and the two \(I_1\) conditions are unchanged. At
+infinity all extra factors are positive. Thus (19) holds unchanged
+with \(x_a'\) and \(D^*_{ab}\), since \(y\) still generates the
+transverse line at \(b\). Bilinearity of the reference form and its
+zero diagonal give (22).
+
+For the forward count first fix the row. Use the same cochain
+calculation as after (19). At \(q\) both inputs are local coboundaries.
+Solve \((\tau-1)P=x_a'(\tau)\) and replace the inverse in \(\psi\)
+by this solution. Its ambiguity pairs to zero with \(x_b'(\tau)\)
+in the image line. This is the conjugacy-invariant test of
+[Lemma 8.2](../../unpublished/universal-binary-codes/main.tex),
+where under conjugation by \(g\) one replaces \(P\) by \(gP+x_a'(g)\).
+At old places the local terms depend only on the fixed inputs and
+the local squareclasses of \(-q\). These are determined by the row
+and the additional labels from \(\zeta_8,\sqrt p\) for \(p\in S^+\),
+using \(p\equiv1\bmod4\). They cost at most \(4\cdot2^{m+1}\)
+over \(F\). Use the \(m+1\) old cocycles. For all rows keep the
+primitives of all distinct unordered basis pairs on \(S^+\).
+Reversing the order adds the primitive \(g\mapsto e(x(g),y(g))\)
+of the symmetrized cup, and a square uses the invariant quadratic
+refinement equal to one off zero. Thus every corrected pair has
+a primitive there by bilinear expansion. On a given row retain
+only the \(b\) combinations required. Using the full reference set
+suffices by (22) even for readings on smaller sets. Commutators
+give every translation since the corrected vectors are independent.
+The signed functions therefore still cancel on abelian fibres.
+For unrestricted rows sum the estimates **with** their row fractions,
+which total \(1/8\), proving the bounds.
+
+For the denominator on a specified row one can use (21) directly
+on its indicator. Unconditionally, apply the same prime estimate
+as in (20) to the row field generated by \(F,i\) and the old
+vertex cocycles. Every quadratic subfield lies in \(F(i)\),
+since \(V^{m+1}\) has zero coinvariants for \(S_3\). A close
+exceptional zero for that field therefore descends to one of a
+fixed finite list of quadratic fields. The effective fixed-field
+bound above then gives \(N\asymp M\) in the stated sufficient
+range for relative error, including for a specified row.

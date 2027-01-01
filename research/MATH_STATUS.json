@@ -203848,7 +203848,7 @@
           "sources": [
             {
               "path": "combinatorics/MINOR_HEIGHTS.md",
-              "sha256": "369d547d4dd3c56da7a3c13cbc9df490e158183b682bc7154effc64b9442bfd4",
+              "sha256": "fd4351cbbdd86c4c931e537ed43cb88f53eb4293bc7a151d979814b1b7520c62",
               "locator": "A finite supply of columns through Choosing the fixed primes"
             }
           ],
@@ -203881,7 +203881,7 @@
           "sources": [
             {
               "path": "combinatorics/MINOR_HEIGHTS.md",
-              "sha256": "369d547d4dd3c56da7a3c13cbc9df490e158183b682bc7154effc64b9442bfd4",
+              "sha256": "fd4351cbbdd86c4c931e537ed43cb88f53eb4293bc7a151d979814b1b7520c62",
               "locator": "Uniform sampling up to a finite cutoff and A shorter bound under Dedekind GRH"
             }
           ],
@@ -203906,7 +203906,7 @@
           "sources": [
             {
               "path": "combinatorics/MINOR_HEIGHTS.md",
-              "sha256": "369d547d4dd3c56da7a3c13cbc9df490e158183b682bc7154effc64b9442bfd4",
+              "sha256": "fd4351cbbdd86c4c931e537ed43cb88f53eb4293bc7a151d979814b1b7520c62",
               "locator": "Sharp height orders and circuit depth"
             }
           ],
@@ -207495,7 +207495,7 @@
           "sources": [
             {
               "path": "combinatorics/THETA_INTERVALS.md",
-              "sha256": "3aa225f8b01a58d7e01c014ed5c6a16edfb128c853671533931fa4b4891dd105",
+              "sha256": "09c3313ff6ce7654f6e8534ed58d9930a5abcb993b279b798f26d105a87f8b2a",
               "locator": "Lemma (Degree and exact discriminant of a parity field)."
             }
           ],
@@ -207542,7 +207542,7 @@
           "sources": [
             {
               "path": "combinatorics/THETA_INTERVALS.md",
-              "sha256": "3aa225f8b01a58d7e01c014ed5c6a16edfb128c853671533931fa4b4891dd105",
+              "sha256": "09c3313ff6ce7654f6e8534ed58d9930a5abcb993b279b798f26d105a87f8b2a",
               "locator": "Theorem (Uniform linear readings)."
             }
           ],
@@ -207575,7 +207575,7 @@
           "sources": [
             {
               "path": "combinatorics/THETA_INTERVALS.md",
-              "sha256": "3aa225f8b01a58d7e01c014ed5c6a16edfb128c853671533931fa4b4891dd105",
+              "sha256": "09c3313ff6ce7654f6e8534ed58d9930a5abcb993b279b798f26d105a87f8b2a",
               "locator": "Corollary (A common interval for arbitrary prefixes)."
             }
           ],
@@ -207608,7 +207608,7 @@
           "sources": [
             {
               "path": "combinatorics/THETA_INTERVALS.md",
-              "sha256": "3aa225f8b01a58d7e01c014ed5c6a16edfb128c853671533931fa4b4891dd105",
+              "sha256": "09c3313ff6ce7654f6e8534ed58d9930a5abcb993b279b798f26d105a87f8b2a",
               "locator": "Theorem (A prescribed graph with all short witnesses)."
             }
           ],
@@ -207644,7 +207644,7 @@
           "sources": [
             {
               "path": "combinatorics/THETA_INTERVALS.md",
-              "sha256": "3aa225f8b01a58d7e01c014ed5c6a16edfb128c853671533931fa4b4891dd105",
+              "sha256": "09c3313ff6ce7654f6e8534ed58d9930a5abcb993b279b798f26d105a87f8b2a",
               "locator": "Corollary (A universal pool with a short moving prime)."
             }
           ],
@@ -207684,7 +207684,7 @@
           "sources": [
             {
               "path": "combinatorics/THETA_INTERVALS.md",
-              "sha256": "3aa225f8b01a58d7e01c014ed5c6a16edfb128c853671533931fa4b4891dd105",
+              "sha256": "09c3313ff6ce7654f6e8534ed58d9930a5abcb993b279b798f26d105a87f8b2a",
               "locator": "Proposition (Counting lower bounds)."
             }
           ],
@@ -207724,7 +207724,7 @@
           "sources": [
             {
               "path": "combinatorics/THETA_INTERVALS.md",
-              "sha256": "3aa225f8b01a58d7e01c014ed5c6a16edfb128c853671533931fa4b4891dd105",
+              "sha256": "09c3313ff6ce7654f6e8534ed58d9930a5abcb993b279b798f26d105a87f8b2a",
               "locator": "Corollary (A single pool for every larger cutoff)."
             }
           ],
@@ -207735,6 +207735,304 @@
               "sense": "upper",
               "expression": "2^(h+40)h^7",
               "units": "prime size"
+            }
+          ]
+        },
+        {
+          "id": "COMB-CT-EXTERIOR-FIELD",
+          "title": "Degree and ramification for compatible first pairing tuples",
+          "state": "proved",
+          "scope": "For a common marked S₃ two-torsion module over Q, s odd bad primes of product P, joint Selmer span dimension u and wedge span dimension h, retain the input fields and b independent readings of the changes, b≤h. The field has degree n=3·2^(s+2+2u+b), finite ramification confined to 2P and root discriminant at most 2Pn. Use locally square good three-cycle prime twists.",
+          "canonical_source": "combinatorics/THETA_INTERVALS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Uses the marked commutators of Theorem G. The degree includes the full cocycle and quadratic inputs.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_INTERVALS.md",
+              "sha256": "09c3313ff6ce7654f6e8534ed58d9930a5abcb993b279b798f26d105a87f8b2a",
+              "locator": "Proposition (Field cost of the exterior square), (15)"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Joint governing degree",
+              "sense": "exact",
+              "domain": "Marked S₃ family with s odd bad primes, u old classes and b independent parities",
+              "units": "degree over Q",
+              "expression": "3·2^(s+2+2u+b)"
+            },
+            {
+              "quantity": "Root discriminant",
+              "sense": "upper",
+              "domain": "Same field of degree n with odd support product P",
+              "units": "root discriminant",
+              "expression": "2Pn"
+            }
+          ]
+        },
+        {
+          "id": "COMB-CT-PRIME-ENTRIES",
+          "title": "One prime for all entries of a marked alternating form at 431",
+          "state": "proved",
+          "scope": "For m nonadjacent fixed vertices 1 mod 4, all first pairing entries vary independently in the prime limit on three-cycles 1 mod 8 without old square tests. On moving transpositions 3 mod 4 detecting an extra isolated pivot 13 the same holds on the corrected basis even at fixed row. Changes persist on subsets. Reference terms on the pivot sample are affine in the two endpoint row bits.",
+          "canonical_source": "combinatorics/THETA_INTERVALS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Cocycle lift on the common line, including nonsplit local discrepancy. The extra second-bit interpretation uses the manuscript comparison separately.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_INTERVALS.md",
+              "sha256": "09c3313ff6ce7654f6e8534ed58d9930a5abcb993b279b798f26d105a87f8b2a",
+              "locator": "Equations (16)–(19) and Corollary (A pivot and a varying marked basis), (22)"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Governing field degree",
+              "sense": "exact",
+              "domain": "Three-cycles 1 mod 8, m nonadjacent vertices and b independent entries",
+              "units": "degree over Q",
+              "expression": "24·4^m·2^b"
+            },
+            {
+              "quantity": "Governing field degree",
+              "sense": "upper",
+              "domain": "Pivot 13, m other nonadjacent vertices and all rows and entries",
+              "units": "degree over Q",
+              "expression": "24·8^(m+1)·2^binom(m+1,2)"
+            }
+          ]
+        },
+        {
+          "id": "COMB-CT-FINITE-COUNTS",
+          "title": "Finite counts of simultaneous pairing entries for fixed pools",
+          "state": "proved",
+          "scope": "For the two prime samples at 431, cumulative and dyadic rank-b affine image counts have Euclidean discrepancy at most Mε about the actual mean. The unconditional bound (20) cancels the possible exceptional character. Separately (21) under Dedekind GRH gives 2b+O(m+log(mB+2)) moving bits for relative error at most 1/B with polynomial fixed bit heights.",
+          "canonical_source": "combinatorics/THETA_INTERVALS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The square-root error is an implication under GRH. The unconditional bound has effective constants without numerical onset.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_INTERVALS.md",
+              "sha256": "09c3313ff6ce7654f6e8534ed58d9930a5abcb993b279b798f26d105a87f8b2a",
+              "locator": "Finite counts for a given pool, (20)–(21), and the pivot corollary"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Moving prime bit length",
+              "sense": "upper",
+              "domain": "Fixed polynomial bit heights in m, either 431 sample, rank b, relative accuracy 1/B",
+              "units": "bits",
+              "expression": "2b+O(m+log(mB+2))",
+              "assumptions": [
+                "Dedekind GRH"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "COMB-CT-REVERSE-CHARACTER",
+          "title": "A degree-twelve field for moments of a pairing parity",
+          "state": "proved",
+          "scope": "For a fixed nonempty left mask, splitting by its row sum in the pivot case, all moving signs at a right candidate are quadratic characters at one degree-one prime in a degree-12 field. Every nonempty product has a nonprincipal primitive character with conductor bound (3). Its lift quotient has order at most 192.",
+          "canonical_source": "combinatorics/MINOR_HEIGHTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The quadratic characters may depend on the moving primes. The field depends on the mask and corrected class. The group check is separate from the proof.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "combinatorics/MINOR_HEIGHTS.md",
+              "sha256": "fd4351cbbdd86c4c931e537ed43cb88f53eb4293bc7a151d979814b1b7520c62",
+              "locator": "Lemma (A quadratic character over a degree-twelve field), (3)"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Character field degree",
+              "sense": "exact",
+              "domain": "A single fixed mask and corrected class in the reverse test",
+              "units": "degree over Q",
+              "expression": "12"
+            },
+            {
+              "quantity": "Product character conductor times absolute base discriminant",
+              "sense": "upper",
+              "domain": "Nonempty support T and left mask J including pivot in the old support when used",
+              "units": "absolute norm product",
+              "expression": "(2·431·192 P_J P_T)^24"
+            }
+          ]
+        },
+        {
+          "id": "COMB-CT-SHORT-WITNESSES",
+          "title": "Short moving primes for k simultaneous pairing entries without GRH",
+          "state": "proved",
+          "scope": "For large k and integer 0≤g≤k, at most 2 ceil(√k)+O(log k) fixed vertices of O(k²/(g+ceil(log₂ k))) bits give k selected first pairing entries of one form or individual probes. Each word has probability 2^(−k)(1+O(1/k)) for every cumulative and dyadic cutoff from 2^(k+g)k^10 through 2^(4k). This works on either the pivot or the three-cycle sample.",
+          "canonical_source": "combinatorics/MINOR_HEIGHTS.md",
+          "checker": "combinatorics/replay/check_pairing_heights.py",
+          "artifact_hash": "sha256:bed12db14723fdf6655c146ac72741a873b7091373eaa078aeed31659d79c669",
+          "evidence": [
+            "combinatorics/replay/check_pairing_heights.py",
+            "combinatorics/replay/check_pfaffian_coefficients.py",
+            "../unpublished/universal-binary-codes/verify.py",
+            "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp"
+          ],
+          "proof_type": "written with finite controls",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Smoothed ideal moments, shrinking column sizes and simultaneous tests for affine offsets. Internal check of 192 group states and 147 pair and 207 four-factor coefficients. No global lift replay or uniformity claim for free entries.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "combinatorics/MINOR_HEIGHTS.md",
+              "sha256": "fd4351cbbdd86c4c931e537ed43cb88f53eb4293bc7a151d979814b1b7520c62",
+              "locator": "Theorem (Short witnesses for simultaneous pairings), unconditional (2)–(6) and finite pivot example"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Moving prime bit length",
+              "sense": "upper",
+              "domain": "Sufficiently large k, 0≤g≤k integral, L=ceil(log₂ k), either pairing sample",
+              "units": "bits",
+              "expression": "k+g+10 log₂ k+O(1)"
+            },
+            {
+              "quantity": "Largest fixed prime bit length",
+              "sense": "upper",
+              "domain": "Sufficiently large k, 0≤g≤k integral, L=ceil(log₂ k), either pairing sample",
+              "units": "bits",
+              "expression": "O(k²/(g+L))"
+            },
+            {
+              "quantity": "Fixed prime count",
+              "sense": "upper",
+              "domain": "Sufficiently large k, 0≤g≤k integral, L=ceil(log₂ k), either pairing sample",
+              "units": "primes",
+              "expression": "2 ceil(√k)+O(log k)"
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "combinatorics/replay/check_pfaffian_coefficients.py",
+              "sha256": "79836a622c1181553b98357d91cf27b76de9c205e532490d68bed4cc08256612",
+              "locator": "counts"
+            },
+            {
+              "path": "../unpublished/universal-binary-codes/verify.py",
+              "sha256": "bc745f26244482ea37587871507af32a494ad511d63daa83bc2c88aa5e2850b6",
+              "locator": "forms and Brandt lattices"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
+              "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe",
+              "locator": "count and main"
+            }
+          ]
+        },
+        {
+          "id": "COMB-CT-ALL-CUTOFFS-GRH",
+          "title": "Linear fixed heights and all larger pairing cutoffs under Dedekind GRH",
+          "state": "proved",
+          "scope": "Under Dedekind GRH the same two choices of moving sample admit O(√k) fixed primes of O(k) bits and k selected entries with relative error O(1/k) simultaneously at every cumulative or dyadic cutoff z≥2^k k^10.",
+          "canonical_source": "combinatorics/MINOR_HEIGHTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The forward and reverse counts both use the GRH estimate. No reliance on a formal replay of ERH.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "combinatorics/MINOR_HEIGHTS.md",
+              "sha256": "fd4351cbbdd86c4c931e537ed43cb88f53eb4293bc7a151d979814b1b7520c62",
+              "locator": "Shorter fixed primes on Dedekind GRH and All stated cutoffs"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Largest fixed prime bit length",
+              "sense": "upper",
+              "domain": "All cumulative and dyadic cutoffs z≥2^k k^10 for the k selected entries",
+              "units": "bits",
+              "expression": "O(k)"
+            }
+          ]
+        },
+        {
+          "id": "COMB-CT-EXACT-TABLE",
+          "title": "Exact uniform pairing tables at the counting bound",
+          "state": "proved",
+          "scope": "In either population one edgeless pool can prescribe arbitrary alternating matrices of changes for a finite list of primes, with actual entries differing by one common translation. Taking the first 2^k eligible primes gives exact uniformity on any k chosen entries using the least m with binom(m,2)≥k and an extra pivot in the transposition case.",
+          "canonical_source": "combinatorics/MINOR_HEIGHTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Explicit recurrence (7) using a joint reverse field for the entire table. This bound permits very large fixed heights and gives no discrepancy guarantee beyond the list.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "combinatorics/MINOR_HEIGHTS.md",
+              "sha256": "fd4351cbbdd86c4c931e537ed43cb88f53eb4293bc7a151d979814b1b7520c62",
+              "locator": "Proposition (A prescribed finite table), (7) and the cyclic ordering"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Moving prime bit length",
+              "sense": "upper",
+              "domain": "First 2^k eligible moving primes, least m with binom(m,2)≥k, any k entries, optional pivot 13",
+              "units": "bits",
+              "expression": "k+log₂ k+O(1)"
+            },
+            {
+              "quantity": "Largest fixed prime bit length",
+              "sense": "upper",
+              "domain": "First 2^k eligible moving primes, least m with binom(m,2)≥k, any k entries, optional pivot 13",
+              "units": "bits",
+              "expression": "2^O(k 2^k)"
             }
           ]
         },
@@ -211320,6 +211618,7 @@
         "A fixed four-prime test modulo eight reads independent uniform cuts. The resulting prime averages give the multivariate Tutte polynomial and exact colouring probabilities. The linear reading estimate also controls the error at finite cutoffs for the chosen vertices.",
         "Any fixed list of words occurs on prime progressions with relative frequency |C|^(−t) in an eligible residue class. General finite-complexity systems require compatible abelian residues and positive local factors. The field and complexity stay fixed.",
         "At 431 every neighbourhood on h bounded vertices occurs in a common interval. A chosen pool of at most 6h primes gives every word of every code of dimension at most h a moving prime of h+O(log h) bits. Relative errors are O(1/h) from 2^(h+40)h^7 onwards. The estimates use the imported Dedekind ERH theorem and concern a single varying prime.",
+        "For k selected Cassels–Tate entries one moving prime of k+O(log k) bits and O(√k) fixed primes suffice. Without GRH the fixed cost is O(k²/log k) bits per prime, or O(k) with (1+ε)k+O(log k) moving bits for fixed ε>0. Dedekind GRH gives both short heights together and relative error O(1/k) at every larger cutoff. The readings use three-cycles or a transposition row detecting 13. With much larger fixed primes the first 2^k eligible primes give exact uniformity at k+log₂ k+O(1) moving bits.",
         "On consecutive primes of a fixed eligible class, at least 1+t(k−1) blocks recur for a fixed k-word reading. Realizing every list is open for fixed multipliers at arbitrary lengths. A pool chosen for a finite horizon achieves the optimal window at full dimension.",
         "At each length one span and finitely many signed prime sums suffice for consecutive lists. Their cancellation and the sharp small-span estimate are separate open routes. Even cancellation with any fixed cap on active characters is insufficient for arbitrary labels.",
         "In the one-moving-prime matching model the optimal pool size is m(h,2) for h>=3 and the optimal number of prime factors per index is 2 ceil(3h/4) for h>=2. Both hold together in dimensions four through eight. At nine and ten the optimal limit costs one extra prime, or the smallest pool costs two extra factors. A constant count requires 16 primes at six and 27 at nine.",
@@ -540468,10 +540767,28 @@
         "sources": [
           {
             "path": "combinatorics/THETA_INTERVALS.md",
-            "sha256": "3aa225f8b01a58d7e01c014ed5c6a16edfb128c853671533931fa4b4891dd105",
+            "sha256": "09c3313ff6ce7654f6e8534ed58d9930a5abcb993b279b798f26d105a87f8b2a",
             "locator": "The analytic input, equation (3)"
           }
         ]
+      },
+      {
+        "id": "EXT-COMB-ZAMAN-HECKE-CONVEXITY",
+        "title": "Convexity for a nonprincipal primitive Hecke character",
+        "scope": "Zaman §2.1 and Lemma 2.1 with δ=1/2, in degree twelve. The Hecke L-function is entire and bounded on the half line Re s=1/2 by an absolute constant times (|D_K| Nf)^(1/2)(1+|s|)^6.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "combinatorics/MINOR_HEIGHTS.md",
+            "sha256": "fd4351cbbdd86c4c931e537ed43cb88f53eb4293bc7a151d979814b1b7520c62",
+            "locator": "An unconditional moment on the right, Mellin shift in (4)"
+          }
+        ],
+        "evidence_type": "external_theorem"
       },
       {
         "id": "SRC-COMB-THETA-COUNTING",
@@ -540485,7 +540802,7 @@
         "sources": [
           {
             "path": "combinatorics/THETA_INTERVALS.md",
-            "sha256": "3aa225f8b01a58d7e01c014ed5c6a16edfb128c853671533931fa4b4891dd105",
+            "sha256": "09c3313ff6ce7654f6e8534ed58d9930a5abcb993b279b798f26d105a87f8b2a",
             "locator": "Counting lower bounds, binomial and systematic counts"
           }
         ]
@@ -593253,7 +593570,7 @@
         "sources": [
           {
             "path": "combinatorics/MINOR_HEIGHTS.md",
-            "sha256": "369d547d4dd3c56da7a3c13cbc9df490e158183b682bc7154effc64b9442bfd4",
+            "sha256": "fd4351cbbdd86c4c931e537ed43cb88f53eb4293bc7a151d979814b1b7520c62",
             "locator": "Choosing the fixed primes, the 215 reduced classes in each part"
           }
         ],
@@ -862783,7 +863100,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/THETA_INTERVALS.md",
-          "sha256": "3aa225f8b01a58d7e01c014ed5c6a16edfb128c853671533931fa4b4891dd105",
+          "sha256": "09c3313ff6ce7654f6e8534ed58d9930a5abcb993b279b798f26d105a87f8b2a",
           "locator": "Lemma (Degree and exact discriminant of a parity field)."
         }
       },
@@ -862799,7 +863116,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/THETA_INTERVALS.md",
-          "sha256": "3aa225f8b01a58d7e01c014ed5c6a16edfb128c853671533931fa4b4891dd105",
+          "sha256": "09c3313ff6ce7654f6e8534ed58d9930a5abcb993b279b798f26d105a87f8b2a",
           "locator": "Theorem (Uniform linear readings)."
         }
       },
@@ -862813,7 +863130,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/THETA_INTERVALS.md",
-          "sha256": "3aa225f8b01a58d7e01c014ed5c6a16edfb128c853671533931fa4b4891dd105",
+          "sha256": "09c3313ff6ce7654f6e8534ed58d9930a5abcb993b279b798f26d105a87f8b2a",
           "locator": "Corollary (A common interval for arbitrary prefixes)."
         }
       },
@@ -862827,7 +863144,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/THETA_INTERVALS.md",
-          "sha256": "3aa225f8b01a58d7e01c014ed5c6a16edfb128c853671533931fa4b4891dd105",
+          "sha256": "09c3313ff6ce7654f6e8534ed58d9930a5abcb993b279b798f26d105a87f8b2a",
           "locator": "Theorem (A prescribed graph with all short witnesses)."
         }
       },
@@ -862844,7 +863161,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/THETA_INTERVALS.md",
-          "sha256": "3aa225f8b01a58d7e01c014ed5c6a16edfb128c853671533931fa4b4891dd105",
+          "sha256": "09c3313ff6ce7654f6e8534ed58d9930a5abcb993b279b798f26d105a87f8b2a",
           "locator": "Corollary (A universal pool with a short moving prime)."
         }
       },
@@ -862858,7 +863175,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/THETA_INTERVALS.md",
-          "sha256": "3aa225f8b01a58d7e01c014ed5c6a16edfb128c853671533931fa4b4891dd105",
+          "sha256": "09c3313ff6ce7654f6e8534ed58d9930a5abcb993b279b798f26d105a87f8b2a",
           "locator": "Proposition (Counting lower bounds)."
         }
       },
@@ -862875,8 +863192,129 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/THETA_INTERVALS.md",
-          "sha256": "3aa225f8b01a58d7e01c014ed5c6a16edfb128c853671533931fa4b4891dd105",
+          "sha256": "09c3313ff6ce7654f6e8534ed58d9930a5abcb993b279b798f26d105a87f8b2a",
           "locator": "Corollary (A single pool for every larger cutoff)."
+        }
+      },
+      {
+        "id": "RULE-COMB-CT-EXTERIOR-FIELD",
+        "premises": [
+          "ARITH-HECKE-JOINT-PAIRINGS"
+        ],
+        "conclusion": "COMB-CT-EXTERIOR-FIELD",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_INTERVALS.md",
+          "sha256": "09c3313ff6ce7654f6e8534ed58d9930a5abcb993b279b798f26d105a87f8b2a",
+          "locator": "Proposition (Field cost of the exterior square), (15)"
+        }
+      },
+      {
+        "id": "RULE-COMB-CT-PRIME-ENTRIES",
+        "premises": [
+          "COMB-CT-EXTERIOR-FIELD",
+          "ARITH-HECKE-RADO-SELMER",
+          "EXT-HECKE-KUMMER-INDUCED-LIFT",
+          "EXT-HECKE-RADO-RELAXED-LIFT",
+          "ARITH-UBC-PAIRING-ROW",
+          "COMB-THETA-PARITY-FIELDS",
+          "EXT-KADIRI-WONG-LEAST-PRIME"
+        ],
+        "conclusion": "COMB-CT-PRIME-ENTRIES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_INTERVALS.md",
+          "sha256": "09c3313ff6ce7654f6e8534ed58d9930a5abcb993b279b798f26d105a87f8b2a",
+          "locator": "Equations (16)–(19) and Corollary (A pivot and a varying marked basis), (22)"
+        }
+      },
+      {
+        "id": "RULE-COMB-CT-FINITE-COUNTS",
+        "premises": [
+          "COMB-CT-PRIME-ENTRIES",
+          "EXT-CM-NEWTON-THORNER-ZAMAN-ABELIAN-SUBGROUP-CHEBOTAREV",
+          "EXT-CM-NEWTON-STARK-SIMPLE-ZERO-DESCENT",
+          "EXT-COMB-GRENIE-MOLTENI-CHEBOTAREV"
+        ],
+        "conclusion": "COMB-CT-FINITE-COUNTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_INTERVALS.md",
+          "sha256": "09c3313ff6ce7654f6e8534ed58d9930a5abcb993b279b798f26d105a87f8b2a",
+          "locator": "Finite counts for a given pool, (20)–(21), and the pivot corollary"
+        }
+      },
+      {
+        "id": "RULE-COMB-CT-REVERSE-CHARACTER",
+        "premises": [
+          "COMB-CT-PRIME-ENTRIES",
+          "COMB-THETA-PARITY-FIELDS",
+          "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT"
+        ],
+        "conclusion": "COMB-CT-REVERSE-CHARACTER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/MINOR_HEIGHTS.md",
+          "sha256": "fd4351cbbdd86c4c931e537ed43cb88f53eb4293bc7a151d979814b1b7520c62",
+          "locator": "Lemma (A quadratic character over a degree-twelve field), (3)"
+        }
+      },
+      {
+        "id": "RULE-COMB-CT-SHORT-WITNESSES",
+        "premises": [
+          "COMB-CT-REVERSE-CHARACTER",
+          "EXT-COMB-ZAMAN-HECKE-CONVEXITY",
+          "COMB-UBC-MINOR-HEIGHT",
+          "EXT-CM-NEWTON-THORNER-ZAMAN-ABELIAN-SUBGROUP-CHEBOTAREV"
+        ],
+        "conclusion": "COMB-CT-SHORT-WITNESSES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/MINOR_HEIGHTS.md",
+          "sha256": "fd4351cbbdd86c4c931e537ed43cb88f53eb4293bc7a151d979814b1b7520c62",
+          "locator": "Theorem (Short witnesses for simultaneous pairings), unconditional (2)–(6) and finite pivot example"
+        }
+      },
+      {
+        "id": "RULE-COMB-CT-ALL-CUTOFFS-GRH",
+        "premises": [
+          "COMB-CT-REVERSE-CHARACTER",
+          "COMB-CT-FINITE-COUNTS",
+          "COMB-UBC-MINOR-HEIGHT",
+          "EXT-COMB-GRENIE-MOLTENI-CHEBOTAREV"
+        ],
+        "conclusion": "COMB-CT-ALL-CUTOFFS-GRH",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/MINOR_HEIGHTS.md",
+          "sha256": "fd4351cbbdd86c4c931e537ed43cb88f53eb4293bc7a151d979814b1b7520c62",
+          "locator": "Shorter fixed primes on Dedekind GRH and All stated cutoffs"
+        },
+        "assumptions": [
+          "Dedekind GRH for the Galois fields used in the forward and reverse prime counts"
+        ]
+      },
+      {
+        "id": "RULE-COMB-CT-EXACT-TABLE",
+        "premises": [
+          "COMB-CT-PRIME-ENTRIES",
+          "EXT-KADIRI-WONG-LEAST-PRIME",
+          "SRC-COMB-THETA-COUNTING",
+          "EXT-CM-NEWTON-THORNER-ZAMAN-ABELIAN-SUBGROUP-CHEBOTAREV"
+        ],
+        "conclusion": "COMB-CT-EXACT-TABLE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/MINOR_HEIGHTS.md",
+          "sha256": "fd4351cbbdd86c4c931e537ed43cb88f53eb4293bc7a151d979814b1b7520c62",
+          "locator": "Proposition (A prescribed finite table), (7) and the cyclic ordering"
         }
       },
       {
@@ -907211,7 +907649,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/MINOR_HEIGHTS.md",
-          "sha256": "369d547d4dd3c56da7a3c13cbc9df490e158183b682bc7154effc64b9442bfd4",
+          "sha256": "fd4351cbbdd86c4c931e537ed43cb88f53eb4293bc7a151d979814b1b7520c62",
           "locator": "A finite supply of columns through Choosing the fixed primes"
         },
         "assessment": "Average shifts of the cubic-field completion box to suppress cross terms in a sixth moment. At every step split all cells using one prime outside the union of exceptional sets."
@@ -907228,7 +907666,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/MINOR_HEIGHTS.md",
-          "sha256": "369d547d4dd3c56da7a3c13cbc9df490e158183b682bc7154effc64b9442bfd4",
+          "sha256": "fd4351cbbdd86c4c931e537ed43cb88f53eb4293bc7a151d979814b1b7520c62",
           "locator": "Uniform sampling up to a finite cutoff and A shorter bound under Dedekind GRH"
         },
         "assessment": "Require smaller bias at each split and bound the logarithm of the correction from sampling without replacement. For the conditional GRH bound use the individual parity fields."
@@ -907245,7 +907683,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/MINOR_HEIGHTS.md",
-          "sha256": "369d547d4dd3c56da7a3c13cbc9df490e158183b682bc7154effc64b9442bfd4",
+          "sha256": "fd4351cbbdd86c4c931e537ed43cb88f53eb4293bc7a151d979814b1b7520c62",
           "locator": "Sharp height orders and circuit depth"
         },
         "assessment": "Transpose the catalogue of affine rows to put the small side in the prime exponent. Count the distinct minors and distinct squarefree indices forced by the complete truth table."
@@ -946190,6 +946628,15 @@
               "nodes": [
                 "EXT-ARITH-CUBIC-KUMMER-CHARACTERS",
                 "ARITH-MAEDA-TWIST-LOGARITHMIC-MOMENTS"
+              ]
+            },
+            {
+              "path": "combinatorics/MINOR_HEIGHTS.md",
+              "locator": "Chapter V, Theorems 3.5 and 3.27 at (3)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+                "COMB-CT-REVERSE-CHARACTER"
               ]
             }
           ],
@@ -989036,6 +989483,15 @@
                 "EXT-CM-NEWTON-THORNER-ZAMAN-ABELIAN-SUBGROUP-CHEBOTAREV",
                 "ARITH-ABELIAN-TORSION-FLAG-COST"
               ]
+            },
+            {
+              "path": "combinatorics/THETA_INTERVALS.md",
+              "locator": "Theorems 1.1 and 1.4 in (20)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CM-NEWTON-THORNER-ZAMAN-ABELIAN-SUBGROUP-CHEBOTAREV",
+                "COMB-CT-FINITE-COUNTS"
+              ]
             }
           ],
           "verification_basis": "Checked Theorem 1.4 with the same abelian subgroup meeting two classes, the conductor parameter (1-11), and Theorem 3.1 on simplicity of a sufficiently close exceptional zero. The cancellation across the two classes is proved in P14."
@@ -989057,6 +989513,15 @@
               "nodes": [
                 "EXT-CM-NEWTON-STARK-SIMPLE-ZERO-DESCENT",
                 "CM-RM-LOGARITHMIC-DISCRIMINANT-COFACTOR"
+              ]
+            },
+            {
+              "path": "combinatorics/THETA_INTERVALS.md",
+              "locator": "Simple-zero descent at (20)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CM-NEWTON-STARK-SIMPLE-ZERO-DESCENT",
+                "COMB-CT-FINITE-COUNTS"
               ]
             }
           ]
@@ -1039547,6 +1040012,15 @@
                 "COMB-UBC-PFAFFIAN-OFFSETS",
                 "COMB-UBC-PFAFFIAN-NR"
               ]
+            },
+            {
+              "path": "combinatorics/THETA_INTERVALS.md",
+              "locator": "Definition 3.2 at (18)–(19) and (22)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-KUMMER-INDUCED-LIFT",
+                "COMB-CT-PRIME-ENTRIES"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1040604,6 +1041078,14 @@
               "role": "context",
               "nodes": [
                 "COMB-UBC-PFAFFIAN-OFFSETS"
+              ]
+            },
+            {
+              "path": "combinatorics/THETA_INTERVALS.md",
+              "locator": "Remark 3.2 and proof of Proposition 3.3, local terms after (19)",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-CT-PRIME-ENTRIES"
               ]
             }
           ],
@@ -1043616,6 +1044098,15 @@
                 "COMB-UBC-PFAFFIAN-OFFSETS",
                 "COMB-UBC-PFAFFIAN-NR"
               ]
+            },
+            {
+              "path": "combinatorics/THETA_INTERVALS.md",
+              "locator": "§8.2, (8.2)–(8.4) and Theorem 8.4 on the common line",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-KUMMER-INDUCED-LIFT",
+                "COMB-CT-PRIME-ENTRIES"
+              ]
             }
           ]
         },
@@ -1044102,6 +1044593,50 @@
               "nodes": [
                 "EXT-COMB-GRENIE-MOLTENI-CHEBOTAREV"
               ]
+            },
+            {
+              "path": "combinatorics/THETA_INTERVALS.md",
+              "locator": "Corollary 1.2 in (21)",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-CT-FINITE-COUNTS",
+                "EXT-COMB-GRENIE-MOLTENI-CHEBOTAREV"
+              ]
+            },
+            {
+              "path": "combinatorics/MINOR_HEIGHTS.md",
+              "locator": "Corollary 1.2 for reverse signs under GRH",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-CT-ALL-CUTOFFS-GRH",
+                "EXT-COMB-GRENIE-MOLTENI-CHEBOTAREV"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-ZAMAN-HECKE-CONVEXITY",
+          "title": "Explicit estimates for the zeros of Hecke L-functions",
+          "citation": "A. Zaman, Journal of Number Theory 162 (2016), 312–375, §2.1 and Lemma 2.1.",
+          "identifiers": {
+            "arxiv": "1502.05679"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1502.05679#page=7"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Inspected §2.1, the completion and the primitive nonprincipal bound for −δ≤Re s≤1+δ.",
+          "uses": [
+            {
+              "path": "combinatorics/MINOR_HEIGHTS.md",
+              "locator": "§2.1 and Lemma 2.1 applied to (4)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-COMB-ZAMAN-HECKE-CONVEXITY",
+                "COMB-CT-SHORT-WITNESSES"
+              ]
             }
           ]
         },
@@ -1044175,6 +1044710,24 @@
               "nodes": [
                 "EXT-KADIRI-WONG-LEAST-PRIME",
                 "ARITH-MAEDA-MOVING-DISCRIMINANTS"
+              ]
+            },
+            {
+              "path": "combinatorics/THETA_INTERVALS.md",
+              "locator": "Theorem 1 following (19)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-KADIRI-WONG-LEAST-PRIME",
+                "COMB-CT-PRIME-ENTRIES"
+              ]
+            },
+            {
+              "path": "combinatorics/MINOR_HEIGHTS.md",
+              "locator": "Theorem 1 at (7)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-KADIRI-WONG-LEAST-PRIME",
+                "COMB-CT-EXACT-TABLE"
               ]
             }
           ]
@@ -1423517,7 +1424070,7 @@
         },
         {
           "path": "combinatorics/THETA_INTERVALS.md",
-          "sha256": "3aa225f8b01a58d7e01c014ed5c6a16edfb128c853671533931fa4b4891dd105",
+          "sha256": "09c3313ff6ce7654f6e8534ed58d9930a5abcb993b279b798f26d105a87f8b2a",
           "role": "proof",
           "claims": [
             "COMB-THETA-PARITY-FIELDS",
@@ -1423528,7 +1424081,10 @@
             "COMB-THETA-ENCODING-COST",
             "COMB-THETA-ALL-CUTOFFS",
             "EXT-COMB-GRENIE-MOLTENI-CHEBOTAREV",
-            "SRC-COMB-THETA-COUNTING"
+            "SRC-COMB-THETA-COUNTING",
+            "COMB-CT-EXTERIOR-FIELD",
+            "COMB-CT-PRIME-ENTRIES",
+            "COMB-CT-FINITE-COUNTS"
           ],
           "dependencies": [
             "ARITH-HECKE-RADO-SELMER",
@@ -1423543,15 +1424099,24 @@
             "SRC-COMB-THETA-COUNTING",
             "COMB-THETA-SHORT-CODEWORDS",
             "COMB-THETA-CUTS",
-            "COMB-THETA-POTTS"
+            "COMB-THETA-POTTS",
+            "ARITH-HECKE-JOINT-PAIRINGS",
+            "COMB-CT-EXTERIOR-FIELD",
+            "EXT-HECKE-KUMMER-INDUCED-LIFT",
+            "EXT-HECKE-RADO-RELAXED-LIFT",
+            "ARITH-UBC-PAIRING-ROW",
+            "COMB-CT-PRIME-ENTRIES",
+            "EXT-CM-NEWTON-THORNER-ZAMAN-ABELIAN-SUBGROUP-CHEBOTAREV",
+            "EXT-CM-NEWTON-STARK-SIMPLE-ZERO-DESCENT",
+            "EXT-KADIRI-WONG-LEAST-PRIME"
           ],
           "gaps": [],
-          "explanation": "Individual S4 discriminants, uniform Chebotarev counts and selection of a common pool by conditional moments. Includes the finite cut-law application and counting bounds.",
+          "explanation": "Individual S4 discriminants, uniform Chebotarev counts and selection of a common pool by conditional moments. Includes the finite cut-law application and counting bounds. Includes simultaneous first pairing fields, ramification and finite counts in two populations.",
           "statements": [
             {
               "locator": "Lemma (Degree and exact discriminant of a parity field).",
               "kind": "lemma",
-              "line": 37,
+              "line": 42,
               "title": "Lemma (Degree and exact discriminant of a parity field).",
               "nodes": [
                 "COMB-THETA-PARITY-FIELDS"
@@ -1423561,7 +1424126,7 @@
             {
               "locator": "Theorem (Uniform linear readings).",
               "kind": "theorem",
-              "line": 164,
+              "line": 169,
               "title": "Theorem (Uniform linear readings).",
               "nodes": [
                 "COMB-THETA-UNIFORM-COUNTS"
@@ -1423571,7 +1424136,7 @@
             {
               "locator": "Corollary (A common interval for arbitrary prefixes).",
               "kind": "corollary",
-              "line": 223,
+              "line": 228,
               "title": "Corollary (A common interval for arbitrary prefixes).",
               "nodes": [
                 "COMB-THETA-COMMON-INTERVAL"
@@ -1423581,7 +1424146,7 @@
             {
               "locator": "Theorem (A prescribed graph with all short witnesses).",
               "kind": "theorem",
-              "line": 255,
+              "line": 260,
               "title": "Theorem (A prescribed graph with all short witnesses).",
               "nodes": [
                 "COMB-THETA-SHORT-WITNESSES"
@@ -1423591,7 +1424156,7 @@
             {
               "locator": "Corollary (A universal pool with a short moving prime).",
               "kind": "corollary",
-              "line": 339,
+              "line": 344,
               "title": "Corollary (A universal pool with a short moving prime).",
               "nodes": [
                 "COMB-THETA-SHORT-CODEWORDS"
@@ -1423601,7 +1424166,7 @@
             {
               "locator": "Proposition (Counting lower bounds).",
               "kind": "proposition",
-              "line": 395,
+              "line": 400,
               "title": "Proposition (Counting lower bounds).",
               "nodes": [
                 "COMB-THETA-ENCODING-COST"
@@ -1423611,10 +1424176,42 @@
             {
               "locator": "Corollary (A single pool for every larger cutoff).",
               "kind": "corollary",
-              "line": 429,
+              "line": 434,
               "title": "Corollary (A single pool for every larger cutoff).",
               "nodes": [
                 "COMB-THETA-ALL-CUTOFFS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Field cost of the exterior square).",
+              "kind": "proposition",
+              "line": 578,
+              "title": "Proposition (Field cost of the exterior square).",
+              "nodes": [
+                "COMB-CT-EXTERIOR-FIELD"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Simultaneous entries without local square tests).",
+              "kind": "theorem",
+              "line": 642,
+              "title": "Theorem (Simultaneous entries without local square tests).",
+              "nodes": [
+                "COMB-CT-PRIME-ENTRIES",
+                "COMB-CT-FINITE-COUNTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (A pivot and a varying marked basis).",
+              "kind": "corollary",
+              "line": 841,
+              "title": "Corollary (A pivot and a varying marked basis).",
+              "nodes": [
+                "COMB-CT-PRIME-ENTRIES",
+                "COMB-CT-FINITE-COUNTS"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -1470741,12 +1471338,17 @@
         },
         {
           "path": "combinatorics/MINOR_HEIGHTS.md",
-          "sha256": "369d547d4dd3c56da7a3c13cbc9df490e158183b682bc7154effc64b9442bfd4",
+          "sha256": "fd4351cbbdd86c4c931e537ed43cb88f53eb4293bc7a151d979814b1b7520c62",
           "role": "proof",
           "claims": [
             "COMB-UBC-MINOR-HEIGHT",
             "COMB-UBC-FINITE-SAMPLING",
-            "COMB-UBC-HEIGHT-ORDER"
+            "COMB-UBC-HEIGHT-ORDER",
+            "COMB-CT-REVERSE-CHARACTER",
+            "COMB-CT-SHORT-WITNESSES",
+            "COMB-CT-ALL-CUTOFFS-GRH",
+            "EXT-COMB-ZAMAN-HECKE-CONVEXITY",
+            "COMB-CT-EXACT-TABLE"
           ],
           "dependencies": [
             "EXT-COMB-UBC-PRIME-CLASSES",
@@ -1470756,15 +1471358,26 @@
             "COMB-THETA-UNIFORM-COUNTS",
             "EXT-COMB-GRENIE-MOLTENI-CHEBOTAREV",
             "COMB-UBC-NONLINEAR-COSTS",
-            "COMB-UBC-NONLINEAR"
+            "COMB-UBC-NONLINEAR",
+            "COMB-CT-PRIME-ENTRIES",
+            "COMB-THETA-PARITY-FIELDS",
+            "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+            "COMB-CT-REVERSE-CHARACTER",
+            "EXT-COMB-ZAMAN-HECKE-CONVEXITY",
+            "COMB-UBC-MINOR-HEIGHT",
+            "EXT-CM-NEWTON-THORNER-ZAMAN-ABELIAN-SUBGROUP-CHEBOTAREV",
+            "COMB-CT-FINITE-COUNTS",
+            "COMB-UBC-SECOND-BIT",
+            "EXT-KADIRI-WONG-LEAST-PRIME",
+            "SRC-COMB-THETA-COUNTING"
           ],
           "gaps": [],
-          "explanation": "Sixth moment, cell splitting, finite sampling and sharp height orders.",
+          "explanation": "Sixth moment, cell splitting, finite sampling and sharp height orders. Includes reverse quadratic characters, ideal moments and simultaneous short pairing witnesses.",
           "statements": [
             {
               "locator": "Theorem.** For integers \\(m,r\\ge1\\) put",
               "kind": "theorem",
-              "line": 17,
+              "line": 21,
               "title": "Theorem.** For integers \\(m,r\\ge1\\) put",
               "nodes": [
                 "COMB-UBC-MINOR-HEIGHT"
@@ -1470774,7 +1471387,7 @@
             {
               "locator": "Proposition (Finite sampling).** For an integer \\(B\\ge1\\) set",
               "kind": "proposition",
-              "line": 147,
+              "line": 151,
               "title": "Proposition (Finite sampling).** For an integer \\(B\\ge1\\) set",
               "nodes": [
                 "COMB-UBC-FINITE-SAMPLING"
@@ -1470784,10 +1471397,41 @@
             {
               "locator": "Theorem (Worst-case bit lengths).** Let \\(N=2^k\\), with \\(k\\) tending to infinity. In the model of",
               "kind": "theorem",
-              "line": 215,
+              "line": 219,
               "title": "Theorem (Worst-case bit lengths).** Let \\(N=2^k\\), with \\(k\\) tending to infinity. In the model of",
               "nodes": [
                 "COMB-UBC-HEIGHT-ORDER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Short witnesses for simultaneous pairings).",
+              "kind": "theorem",
+              "line": 285,
+              "title": "Theorem (Short witnesses for simultaneous pairings).",
+              "nodes": [
+                "COMB-CT-SHORT-WITNESSES",
+                "COMB-CT-ALL-CUTOFFS-GRH"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (A quadratic character over a degree-twelve field).",
+              "kind": "lemma",
+              "line": 354,
+              "title": "Lemma (A quadratic character over a degree-twelve field).",
+              "nodes": [
+                "COMB-CT-REVERSE-CHARACTER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (A prescribed finite table).",
+              "kind": "proposition",
+              "line": 595,
+              "title": "Proposition (A prescribed finite table).",
+              "nodes": [
+                "COMB-CT-EXACT-TABLE"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -1471647,6 +1472291,20 @@
           "dependencies": [],
           "gaps": [],
           "explanation": "Walsh half spectra from polynomial coefficients, derivative kernels, symmetry and cyclically weighted counts.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/replay/check_pairing_heights.py",
+          "sha256": "bed12db14723fdf6655c146ac72741a873b7091373eaa078aeed31659d79c669",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "COMB-CT-REVERSE-CHARACTER",
+            "COMB-CT-SHORT-WITNESSES",
+            "COMB-UBC-SECOND-BIT"
+          ],
+          "gaps": [],
+          "explanation": "Finite lift-group and pivot coefficient controls only.",
           "statements": []
         }
       ]

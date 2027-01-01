@@ -197,6 +197,13 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Every codeword from one moving prime of h + O(log h) bits | Internal result | proved | [Source](THETA_INTERVALS.md) |
 | Counting bounds for prime encodings of words, graphs and codes | Internal result | proved | [Source](THETA_INTERVALS.md) |
 | One pool with uniform relative error at every larger cutoff | Internal result | proved | [Source](THETA_INTERVALS.md) |
+| Degree and ramification for compatible first pairing tuples | Internal result | proved | [Source](THETA_INTERVALS.md) |
+| One prime for all entries of a marked alternating form at 431 | Internal result | proved | [Source](THETA_INTERVALS.md) |
+| Finite counts of simultaneous pairing entries for fixed pools | Internal result | proved | [Source](THETA_INTERVALS.md) |
+| A degree-twelve field for moments of a pairing parity | Internal result | proved | [Source](MINOR_HEIGHTS.md) |
+| Short moving primes for k simultaneous pairing entries without GRH | Internal result | proved | [Source](MINOR_HEIGHTS.md) |
+| Linear fixed heights and all larger pairing cutoffs under Dedekind GRH | Internal result | conditional | [Source](MINOR_HEIGHTS.md) |
+| Exact uniform pairing tables at the counting bound | Internal result | proved | [Source](MINOR_HEIGHTS.md) |
 | Recurrent codeword blocks at consecutive primes | Internal result | proved | [Source](THETA_CONSECUTIVE.md) |
 | An optimal finite window for all codes up to a fixed dimension | Internal result | proved | [Source](THETA_CONSECUTIVE.md) |
 | A sufficient short-interval estimate for consecutive codewords | Internal result | proved | [Source](THETA_CONSECUTIVE.md) |
@@ -328,6 +335,7 @@ Scope limits:
 - A fixed four-prime test modulo eight reads independent uniform cuts. The resulting prime averages give the multivariate Tutte polynomial and exact colouring probabilities. The linear reading estimate also controls the error at finite cutoffs for the chosen vertices.
 - Any fixed list of words occurs on prime progressions with relative frequency |C|^(−t) in an eligible residue class. General finite-complexity systems require compatible abelian residues and positive local factors. The field and complexity stay fixed.
 - At 431 every neighbourhood on h bounded vertices occurs in a common interval. A chosen pool of at most 6h primes gives every word of every code of dimension at most h a moving prime of h+O(log h) bits. Relative errors are O(1/h) from 2^(h+40)h^7 onwards. The estimates use the imported Dedekind ERH theorem and concern a single varying prime.
+- For k selected Cassels–Tate entries one moving prime of k+O(log k) bits and O(√k) fixed primes suffice. Without GRH the fixed cost is O(k²/log k) bits per prime, or O(k) with (1+ε)k+O(log k) moving bits for fixed ε>0. Dedekind GRH gives both short heights together and relative error O(1/k) at every larger cutoff. The readings use three-cycles or a transposition row detecting 13. With much larger fixed primes the first 2^k eligible primes give exact uniformity at k+log₂ k+O(1) moving bits.
 - On consecutive primes of a fixed eligible class, at least 1+t(k−1) blocks recur for a fixed k-word reading. Realizing every list is open for fixed multipliers at arbitrary lengths. A pool chosen for a finite horizon achieves the optimal window at full dimension.
 - At each length one span and finitely many signed prime sums suffice for consecutive lists. Their cancellation and the sharp small-span estimate are separate open routes. Even cancellation with any fixed cap on active characters is insufficient for arbitrary labels.
 - In the one-moving-prime matching model the optimal pool size is m(h,2) for h>=3 and the optimal number of prime factors per index is 2 ceil(3h/4) for h>=2. Both hold together in dimensions four through eight. At nine and ten the optimal limit costs one extra prime, or the smallest pool costs two extra factors. A constant count requires 16 primes at six and 27 at nine.

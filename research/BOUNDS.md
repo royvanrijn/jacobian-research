@@ -1768,6 +1768,19 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | COMB-THETA-ENCODING-COST | proved | Worst-case word-dependent prime length | Any fixed decoder from one prime onto a binary code of dimension b >= 1 | lower: b+log_2 b−O(1) |  |
 | COMB-THETA-ENCODING-COST | proved | Worst-case code-dependent description length | All length-l labelled binary codes of dimension b, 0 <= b <= l, shared pool | lower: b(l−b) |  |
 | COMB-THETA-ALL-CUTOFFS | proved | Sufficient cutoff for uniform O(1/h) relative frequency error | Cumulative and dyadic P_3 samples for all codes of dimension at most h >= 2 under the single pool of (14) | upper: 2^(h+40)h^7 |  |
+| COMB-CT-EXTERIOR-FIELD | proved | Joint governing degree | Marked S₃ family with s odd bad primes, u old classes and b independent parities | exact: 3·2^(s+2+2u+b) |  |
+| COMB-CT-EXTERIOR-FIELD | proved | Root discriminant | Same field of degree n with odd support product P | upper: 2Pn |  |
+| COMB-CT-PRIME-ENTRIES | proved | Governing field degree | Three-cycles 1 mod 8, m nonadjacent vertices and b independent entries | exact: 24·4^m·2^b |  |
+| COMB-CT-PRIME-ENTRIES | proved | Governing field degree | Pivot 13, m other nonadjacent vertices and all rows and entries | upper: 24·8^(m+1)·2^binom(m+1,2) |  |
+| COMB-CT-FINITE-COUNTS | proved | Moving prime bit length | Fixed polynomial bit heights in m, either 431 sample, rank b, relative accuracy 1/B | upper: 2b+O(m+log(mB+2)) | Dedekind GRH |
+| COMB-CT-REVERSE-CHARACTER | proved | Character field degree | A single fixed mask and corrected class in the reverse test | exact: 12 |  |
+| COMB-CT-REVERSE-CHARACTER | proved | Product character conductor times absolute base discriminant | Nonempty support T and left mask J including pivot in the old support when used | upper: (2·431·192 P_J P_T)^24 |  |
+| COMB-CT-SHORT-WITNESSES | proved | Moving prime bit length | Sufficiently large k, 0≤g≤k integral, L=ceil(log₂ k), either pairing sample | upper: k+g+10 log₂ k+O(1) |  |
+| COMB-CT-SHORT-WITNESSES | proved | Largest fixed prime bit length | Sufficiently large k, 0≤g≤k integral, L=ceil(log₂ k), either pairing sample | upper: O(k²/(g+L)) |  |
+| COMB-CT-SHORT-WITNESSES | proved | Fixed prime count | Sufficiently large k, 0≤g≤k integral, L=ceil(log₂ k), either pairing sample | upper: 2 ceil(√k)+O(log k) |  |
+| COMB-CT-ALL-CUTOFFS-GRH | conditional | Largest fixed prime bit length | All cumulative and dyadic cutoffs z≥2^k k^10 for the k selected entries | upper: O(k) | Dedekind GRH for the Galois fields used in the forward and reverse prime counts |
+| COMB-CT-EXACT-TABLE | proved | Moving prime bit length | First 2^k eligible moving primes, least m with binom(m,2)≥k, any k entries, optional pivot 13 | upper: k+log₂ k+O(1) |  |
+| COMB-CT-EXACT-TABLE | proved | Largest fixed prime bit length | First 2^k eligible moving primes, least m with binom(m,2)≥k, any k entries, optional pivot 13 | upper: 2^O(k 2^k) |  |
 | COMB-CUBE-RATE | proved | General position liminf exponent | Binary cubes, liminf as N tends to infinity | lower: log₂(423263232³·56180/5186376144441519575093847)/94 |  |
 | COMB-CUBE-BENT | proved | General position liminf exponent | Binary cubes, liminf as N tends to infinity | lower: 0.21367980292 |  |
 | COMB-CUBE-BENT | proved | Optimized constant-composition deletion exponent | Length 63, three nonquadratic bent classes with one bit shortened | upper: 0.21367980293 |  |
