@@ -203510,7 +203510,7 @@
           "sources": [
             {
               "path": "combinatorics/BINARY_RESIDUALS.md",
-              "sha256": "832df8d2e882c90bef8e3ec02e2408e7e9e740fafe9e4f02309a564b93deeb0b",
+              "sha256": "a0d21a50e5518e01a0163baf9048dbee27198c5de614d3c77377c5a66db773c8",
               "locator": "Minimum words and their residuals, equations (1) through (8)"
             }
           ]
@@ -203536,8 +203536,34 @@
           "sources": [
             {
               "path": "combinatorics/BINARY_RESIDUALS.md",
-              "sha256": "832df8d2e882c90bef8e3ec02e2408e7e9e740fafe9e4f02309a564b93deeb0b",
+              "sha256": "a0d21a50e5518e01a0163baf9048dbee27198c5de614d3c77377c5a66db773c8",
               "locator": "Two isolated vertices cannot coexist"
+            }
+          ]
+        },
+        {
+          "id": "COMB-BINARY-ELEVEN-EDGES",
+          "title": "Second residuals and the maximum number of zero-sum cliques through an edge",
+          "state": "proved",
+          "scope": "Up to permutation, 45351 binary [17,10,≥3] and 1963847 binary [18,10,≥3] codes contain ones. Of these, 33807 and 1305984 have distinct columns and two onto difference maps satisfying (1) with trivial common kernel. In a marked code for a minimal binary code of dimension eleven, the maximum number of zero-sum four-vertex cliques through a minimum-word edge is 2 to 10 at marked length 34 and at most 10 at marked length 35.",
+          "canonical_source": "combinatorics/BINARY_EDGES.md",
+          "checker": "combinatorics/replay/check_binary_edges.cpp",
+          "artifact_hash": "sha256:eba558c22666b56cd35c225b2aeddef62b72e83928f3bdcdeeffbbea5ea9702b",
+          "evidence": [
+            "combinatorics/replay/check_binary_edges.cpp"
+          ],
+          "proof_type": "written with exhaustive computation",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Generate both catalogues by minimum-word residuals, check labelled masses and test the two difference maps on the same quotient. Complete the common-block and partition tests for at least eleven cliques per chosen edge and for maxima zero and one at length 34. No full lift enumeration in the intervening range.",
+          "sources": [
+            {
+              "path": "combinatorics/BINARY_EDGES.md",
+              "sha256": "baa572b4bb7c414f907fdad00bfa5bf0f3d5f4d2107a6444484ed83ef6ed14a6",
+              "locator": "Theorem (Second residuals and the maximum clique count)"
             }
           ]
         },
@@ -210409,7 +210435,7 @@
         "Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.",
         "Direct four-vertex Pfaffian checks on one fixed subset per bit obey a dimension-distance obstruction to expansion. Two-term equalities between different readings of the same bit permit expanding check graphs. The degree-four lift after merging gives rate at least 1/4, relative distance above 1/128 and linear-time correction of a fixed fraction with high probability. No efficiency estimate for finding a prescribed message prime.",
         "When the first bit vanishes identically, the next bit reads every binary linear code directly. Every output belongs to the code, and selection by two adjacencies gives uniform words on three quarters of admissible primes. This is optimal for the parity code under selection by rows and fixed congruences.",
-        "The dimension-eleven minimum lies between 33 and 35. Length 33 requires an odd word. Below 35 a projective example must have trivial coordinate automorphism group. Both marked lengths require a pair of weight-11 words meeting in five positions.",
+        "The dimension-eleven minimum lies between 33 and 35. Length 33 requires an odd word. Below 35 a projective example must have trivial coordinate automorphism group. Both marked lengths require minimum words meeting in five positions. The maximum number of zero-sum cliques through an edge is at most ten, and at least two at marked length 34.",
         "With consecutive prime columns in the 431 graph and independently sampled row primes, the threshold for eventual minimality is log₂(4/3)/2. At equality the limiting relative minimum intersection is zero. This uses the imported Dedekind ERH theorem.",
         "The two deterministic prime constructions at 431 attain limiting rate log₂(4/3)/2. Classical density suffices for termination. Polynomial prime sizes use the 31/32 zero-free region and quantitative Chebotarev. Both selection algorithms take exponential time.",
         "At a degree-five deletion a class can be chosen by the configuration proof. A prescribed trapped class can lose every first bit in its span, even at minimum degree five.",
@@ -589156,11 +589182,16 @@
           },
           {
             "path": "combinatorics/BINARY_RESIDUALS.md",
-            "sha256": "832df8d2e882c90bef8e3ec02e2408e7e9e740fafe9e4f02309a564b93deeb0b",
+            "sha256": "a0d21a50e5518e01a0163baf9048dbee27198c5de614d3c77377c5a66db773c8",
             "locator": "What remains"
+          },
+          {
+            "path": "combinatorics/BINARY_EDGES.md",
+            "sha256": "baa572b4bb7c414f907fdad00bfa5bf0f3d5f4d2107a6444484ed83ef6ed14a6",
+            "locator": "Replay and remaining cases"
           }
         ],
-        "next_action": "Classify the lifts from a binary [N−17,10,≥3] code containing all ones for marked lengths N=34,35. Two weight-11 words must meet in five positions. Test both difference blocks of size six and the common block of size five, then exclude every partition."
+        "next_action": "Choose an edge maximizing the number of zero-sum cliques. At marked length 34 test the remaining maxima 2 through 10, and at 35 test 0 through 10 with distinct columns. Impose the weight-six intersection bound at both endpoints before joining the two difference maps, filling the five common positions and testing partitions."
       },
       {
         "id": "EXT-COMB-CURETON-THORNER",
@@ -909932,7 +909963,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/BINARY_RESIDUALS.md",
-          "sha256": "832df8d2e882c90bef8e3ec02e2408e7e9e740fafe9e4f02309a564b93deeb0b",
+          "sha256": "a0d21a50e5518e01a0163baf9048dbee27198c5de614d3c77377c5a66db773c8",
           "locator": "Minimum words and their residuals, equations (1) through (8)"
         },
         "assessment": "Signed weight counts and quadratic character sums include repeated columns. Triple intersections exclude doubly even parity extensions of residual distance above six. Check the interpolation, numerical bounds and partition criterion on all 174251 quotient lines."
@@ -909947,10 +909978,27 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/BINARY_RESIDUALS.md",
-          "sha256": "832df8d2e882c90bef8e3ec02e2408e7e9e740fafe9e4f02309a564b93deeb0b",
+          "sha256": "a0d21a50e5518e01a0163baf9048dbee27198c5de614d3c77377c5a66db773c8",
           "locator": "Two isolated vertices cannot coexist"
         },
         "assessment": "Enumerate the two extensions of the common second residual at overlaps one through four. Of 7904432 map pairs tested, 88250 reach the common block search and none admit a linear lift. The case of two distance-six residuals meeting along an edge is open."
+      },
+      {
+        "id": "RULE-COMB-BINARY-ELEVEN-EDGES",
+        "premises": [
+          "COMB-BINARY-ELEVEN-LOWER",
+          "COMB-BINARY-ELEVEN-RESIDUALS",
+          "COMB-BINARY-ELEVEN-ISOLATED"
+        ],
+        "conclusion": "COMB-BINARY-ELEVEN-EDGES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/BINARY_EDGES.md",
+          "sha256": "baa572b4bb7c414f907fdad00bfa5bf0f3d5f4d2107a6444484ed83ef6ed14a6",
+          "locator": "Theorem (Second residuals and the maximum clique count)"
+        },
+        "assessment": "Generate both catalogues by minimum-word residuals, check labelled masses and test the two difference maps on the same quotient. Complete the common-block and partition tests for at least eleven cliques per chosen edge and for maxima zero and one at length 34. No full lift enumeration in the intervening range."
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1073113,6 +1073161,32 @@
               "role": "context",
               "nodes": [
                 "COMB-BINARY-23-UPPER"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-SELF-COMPLEMENTARY",
+          "title": "Some Results on Self-Complementary Linear Codes",
+          "citation": "Iliya Bouyukliev and Valentin Bakoev, Mathematics 11 (2023), 4950.",
+          "identifiers": {
+            "doi": "10.3390/math11244950"
+          },
+          "urls": [
+            "https://doi.org/10.3390/math11244950"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Theorem 1 and Section 3 on residual distance and generation. Table 3 gives the two optimal self-complementary distance-four counts. The computation here generates them from scratch.",
+          "uses": [
+            {
+              "path": "combinatorics/BINARY_EDGES.md",
+              "locator": "Generating and counting all bases",
+              "role": "context",
+              "nodes": [
+                "COMB-BINARY-ELEVEN-EDGES"
               ]
             }
           ]
@@ -1468859,7 +1468933,7 @@
         },
         {
           "path": "combinatorics/BINARY_RESIDUALS.md",
-          "sha256": "832df8d2e882c90bef8e3ec02e2408e7e9e740fafe9e4f02309a564b93deeb0b",
+          "sha256": "a0d21a50e5518e01a0163baf9048dbee27198c5de614d3c77377c5a66db773c8",
           "claims": [
             "COMB-BINARY-ELEVEN-RESIDUALS",
             "COMB-BINARY-ELEVEN-ISOLATED"
@@ -1469162,6 +1469236,47 @@
           "gaps": [],
           "explanation": "Direct shortened profile count, six-term polynomial and exact rate comparisons.",
           "statements": []
+        },
+        {
+          "path": "combinatorics/BINARY_EDGES.md",
+          "sha256": "baa572b4bb7c414f907fdad00bfa5bf0f3d5f4d2107a6444484ed83ef6ed14a6",
+          "claims": [
+            "COMB-BINARY-ELEVEN-EDGES"
+          ],
+          "dependencies": [
+            "COMB-BINARY-ELEVEN-LOWER",
+            "COMB-BINARY-ELEVEN-RESIDUALS",
+            "COMB-BINARY-ELEVEN-ISOLATED"
+          ],
+          "gaps": [
+            "GAP-COMB-BINARY-ELEVEN"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem (Second residuals and the maximum clique count).",
+              "kind": "theorem",
+              "line": 13,
+              "title": "Theorem (Second residuals and the maximum clique count).",
+              "nodes": [
+                "COMB-BINARY-ELEVEN-EDGES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "role": "proof",
+          "explanation": "Classification up to coordinate permutation, simultaneous difference maps, and exclusions for selected numbers of zero-sum cliques. The full length problem remains open."
+        },
+        {
+          "path": "combinatorics/replay/check_binary_edges.cpp",
+          "sha256": "eba558c22666b56cd35c225b2aeddef62b72e83928f3bdcdeeffbbea5ea9702b",
+          "claims": [],
+          "dependencies": [
+            "COMB-BINARY-ELEVEN-EDGES"
+          ],
+          "gaps": [],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "Generate the residual catalogues, verify masses and test both maps. Exhaust common-block lifts for the marked edge cases specified in the theorem."
         }
       ]
     },

@@ -134370,7 +134370,7 @@ Direct four-vertex Pfaffian checks on one fixed subset per bit obey a dimension-
 
 When the first bit vanishes identically, the next bit reads every binary linear code directly. Every output belongs to the code, and selection by two adjacencies gives uniform words on three quarters of admissible primes. This is optimal for the parity code under selection by rows and fixed congruences.
 
-The dimension-eleven minimum lies between 33 and 35. Length 33 requires an odd word. Below 35 a projective example must have trivial coordinate automorphism group. Both marked lengths require a pair of weight-11 words meeting in five positions.
+The dimension-eleven minimum lies between 33 and 35. Length 33 requires an odd word. Below 35 a projective example must have trivial coordinate automorphism group. Both marked lengths require minimum words meeting in five positions. The maximum number of zero-sum cliques through an edge is at most ten, and at least two at marked length 34.
 
 With consecutive prime columns in the 431 graph and independently sampled row primes, the threshold for eventual minimality is log₂(4/3)/2. At equality the limiting relative minimum intersection is zero. This uses the imported Dedekind ERH theorem.
 
@@ -135669,6 +135669,20 @@ A shortened length-47 block gives a general position liminf exponent above 0.209
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Enumerate the two extensions of the common second residual at overlaps one through four. Of 7904432 map pairs tested, 88250 reach the common block search and none admit a linear lift. The case of two distance-six residuals meeting along an edge is open.
+
+### COMB-BINARY-ELEVEN-EDGES
+
+[Second residuals and the maximum number of zero-sum cliques through an edge](combinatorics/BINARY_EDGES.md)
+
+**Exact scope:** Up to permutation, 45351 binary [17,10,≥3] and 1963847 binary [18,10,≥3] codes contain ones. Of these, 33807 and 1305984 have distinct columns and two onto difference maps satisfying (1) with trivial common kernel. In a marked code for a minimal binary code of dimension eleven, the maximum number of zero-sum four-vertex cliques through a minimum-word edge is 2 to 10 at marked length 34 and at most 10 at marked length 35.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Generate both catalogues by minimum-word residuals, check labelled masses and test the two difference maps on the same quotient. Complete the common-block and partition tests for at least eleven cliques per chosen edge and for maxima zero and one at length 34. No full lift enumeration in the intervening range.
 
 ### COMB-BINARY-ELEVEN-ODD
 

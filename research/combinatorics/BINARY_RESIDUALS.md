@@ -546,17 +546,14 @@ search domain. Both checks are internal.
 
 ## What remains
 
-At both lengths it suffices to classify lifts from a second residual
-$[N-17,10,\ge3]$ containing all ones. Use the blocks $I,J,K,Z$ above
-and the construction of the two maps in (9), now with sizes $5,6,6,N-17$
-and lower bound six in (9). The same surjectivity and joint injectivity
-arguments apply. Test every lift for distance eleven and for the
-partition condition (2). In (10) the upper intersection limit is
-now five. A full test must compare the other words with one another
-as well. The parity restrictions above apply to every weight-three
-word on $Z$.
+The [second residual classification](BINARY_EDGES.md) gives all
+bases at both lengths and tests the two difference maps on the same
+nine-dimensional quotient. Count the zero-sum four-vertex cliques
+through each edge and choose an edge attaining the maximum. At marked
+length 34 the maximum must lie between two and ten. At marked length
+35 it is at most ten. In these ranges the simultaneous lift to all
+three blocks and the partition test remain unresolved.
 
-No exclusion of all these lifts or shorter construction is supplied here.
 Consequently $33\le m(11,2)\le35$, and the
 [fixed prime pool](THETA_UNIVERSAL_POOLS.md) in the one-moving-prime
 model still costs between 33 and 35 primes at dimension eleven.

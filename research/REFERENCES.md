@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 3567 cited resources; 1314 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 3568 cited resources; 1314 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-353 scoped comparisons name 961 DAG nodes, including 449 of 9314 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+353 scoped comparisons name 961 DAG nodes, including 449 of 9315 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -3210,6 +3210,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Some remarks on Brauer groups of K3 surfaces](https://arxiv.org/pdf/math/0408006#page=5) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-HECKE-KUMMER-RESIDUAL-DETERMINANT |
 | [Some Remarks on the Jacobian Conjecture and Druzkowski mappings](https://arxiv.org/pdf/1302.5864v3) | paper | source_read | [jacobian/subtree-shuffling/sources/yan_de_bondt_1302_5864v3.pdf](jacobian/subtree-shuffling/sources/yan_de_bondt_1302_5864v3.pdf) :: Theorem5.3(ii) printedpp11-12 adds equality of kernel dimensions; power-linear corollary | 1 uses; JAC-CUBIC-CUBE-ZERO-SHARP29 |
 | [Some results on free resolutions](https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1974.1/ICM1974.1.ocr.pdf#page=361) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-GENERIC-DIFFUSE-CHARACTER-NONLIFTING |
+| [Some Results on Self-Complementary Linear Codes](https://doi.org/10.3390/math11244950) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; COMB-BINARY-ELEVEN-EDGES |
 | Some Results on the Vanishing Conjecture of Differential Operators with Constant Coefficients | paper | citation_only | not retained; citation/application boundary recorded | 2 uses;  |
 | [Some Unconventional Problems in Number Theory](https://www.renyi.hu/~p_erdos/1979-22.pdf) | paper | source_read | [arithmetic/sources/erdos-translation-properties-1979.pdf](arithmetic/sources/erdos-translation-properties-1979.pdf) :: Item5 Translation Properties, printedp69; both recurrence questions and the existential prime-partition quantifier | 3 uses; ARITH-ERDOS675-POWER-FREE-RETURN-COUNT, ARITH-ERDOS675-PRIME-PARTITION-RECURRENCE, ARITH-ERDOS675-SUMS-TWO-SQUARES-TRANSLATION, GAP-ARITH-ERDOS675-SQUAREFREE-SHARP-RETURN-GROWTH |
 | [Spacing of zeros of Hecke L-functions and the class number problem](https://arxiv.org/pdf/math/0111012) | paper | source_read | not retained; citation/application boundary recorded | 7 uses; ARITH-HECKE-WATKINS-RAISES-TWO-FORMS, EXT-HECKE-TWO-PRIME-MODULAR-INPUTS, GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER, GAP-ARITH-HECKE-TWIST-GRADING-SQUAREFREE-LEVEL, SRC-HECKE-GENUS-TWIST-DIRECTIONS |

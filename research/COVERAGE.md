@@ -6,7 +6,7 @@ This index maps the retained current research and paper sources to graph stateme
 
 Generated navigation, tooling guides and immutable deposited archives are excluded from this current-source inventory. Archived publication integrity is checked separately.
 
-**Inventory:** 11876/11876 documents; 13576 explicit source declarations indexed. Current mappings pass.
+**Inventory:** 11878/11878 documents; 13577 explicit source declarations indexed. Current mappings pass.
 
 [Dependency graph](DEPENDENCIES.md) · [Exact scopes](SCOPES.md) · [Maintenance guide](DEPENDENCY_GUIDE.md)
 
@@ -3775,6 +3775,7 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [combinatorics/BINARY_22_UPPER.md](combinatorics/BINARY_22_UPPER.md) | proof | 3 | SRC-COMB-BINARY-22-LOCAL, SRC-COMB-BINARY-22-PROFILES, COMB-BINARY-22-UPPER, GAP-COMB-BINARY-22-65 | Weighted triangle counts and third moments exclude 82 words. A separate construction problem asks for 65. |
 | [combinatorics/BINARY_23_UPPER.md](combinatorics/BINARY_23_UPPER.md) | proof | 2 | SRC-COMB-BINARY-23-REDUCTION, COMB-BINARY-23-UPPER, GAP-COMB-BINARY-23-128 | Individual sign congruences at vertices outside the exceptional pairs exclude size 150. A separate distance distribution tests the scope at size 128. |
 | [combinatorics/BINARY_COLUMN_CHANGES.md](combinatorics/BINARY_COLUMN_CHANGES.md) | proof | 1 | COMB-BINARY-ELEVEN-COLUMNS | Exact local minima for the eight-pair generator, two-column elimination, four added columns and the length-36 optimum with 31 retained. |
+| [combinatorics/BINARY_EDGES.md](combinatorics/BINARY_EDGES.md) | proof | 1 | COMB-BINARY-ELEVEN-EDGES, GAP-COMB-BINARY-ELEVEN | Classification up to coordinate permutation, simultaneous difference maps, and exclusions for selected numbers of zero-sum cliques. The full length problem remains open. |
 | [combinatorics/BINARY_ELEVEN.md](combinatorics/BINARY_ELEVEN.md) | proof | 5 | COMB-BINARY-ELEVEN-LOWER, COMB-BINARY-ELEVEN-ODD, COMB-BINARY-ELEVEN-RIGID, COMB-BINARY-ELEVEN-CYCLIC, COMB-BINARY-ELEVEN-REPAIR, GAP-COMB-BINARY-ELEVEN | Quadratic weight obstruction, explicit upper witness, prime-order automorphisms and exclusions for punctured cyclic seeds and a direct length-34 candidate. |
 | [combinatorics/BINARY_MOMENTS.md](combinatorics/BINARY_MOMENTS.md) | proof | 3 | SRC-COMB-BINARY-TRIANGLES, SRC-COMB-BINARY-ENERGIES, SRC-COMB-BINARY-ODD-MARKS, COMB-BINARY-22-EIGHTY, COMB-BINARY-ODD-MOMENTS, GAP-COMB-BINARY-23-149 | Weighted triangles exclude 81 words and signed projections restrict the other two odd sizes. |
 | [combinatorics/BINARY_ONE_COLUMN.md](combinatorics/BINARY_ONE_COLUMN.md) | proof | 3 | COMB-BINARY-BAD-PAIR-INDEPENDENCE, COMB-BINARY-ONE-COLUMN, COMB-THETA-LOG-POOL, COMB-BINARY-TWO-WISE-DAVENPORT | Direct probabilistic proof via minimal dependent families of pairs, one column, and consequences for fixed prime pools and ordinary binary zero sums. The dimension-eleven matrix illustrates the obstruction only. |
@@ -3865,6 +3866,7 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [combinatorics/replay/check_binary_22.cpp](combinatorics/replay/check_binary_22.cpp) | evidence | 0 | SRC-COMB-BINARY-22-LOCAL, SRC-COMB-BINARY-22-PROFILES, COMB-BINARY-22-UPPER | Exhaustion of the two neighborhood lemmas and exact integer verification of the profile and spectral comparisons. |
 | [combinatorics/replay/check_binary_23_upper.py](combinatorics/replay/check_binary_23_upper.py) | evidence | 0 | SRC-COMB-BINARY-23-REDUCTION, COMB-BINARY-23-UPPER, GAP-COMB-BINARY-23-128 | Arithmetic audit of the polynomial, sign residues, budget inequalities and size-128 relaxation. |
 | [combinatorics/replay/check_binary_column_changes.cpp](combinatorics/replay/check_binary_column_changes.cpp) | evidence | 0 |  | Eliminate the last column and test exact residual minima and all sets of up to four new columns that cover the original eight pairs. |
+| [combinatorics/replay/check_binary_edges.cpp](combinatorics/replay/check_binary_edges.cpp) | evidence | 0 |  | Generate the residual catalogues, verify masses and test both maps. Exhaust common-block lifts for the marked edge cases specified in the theorem. |
 | [combinatorics/replay/check_binary_eleven_cyclic.cpp](combinatorics/replay/check_binary_eleven_cyclic.cpp) | evidence | 0 |  | Check all three punctured power graphs by orbit and four-column coverage. |
 | [combinatorics/replay/check_binary_eleven_odd.cpp](combinatorics/replay/check_binary_eleven_odd.cpp) | evidence | 0 |  | Exhaust the surviving odd-prime cycle types and check the positive and punctured controls. |
 | [combinatorics/replay/check_binary_eleven_repair.py](combinatorics/replay/check_binary_eleven_repair.py) | evidence | 0 |  | Test every basis hyperplane and single replacement column, then all possible new rows modulo the retained ten. |

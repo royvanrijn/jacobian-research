@@ -99,6 +99,7 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | At least 33 coordinates for a minimal binary code of dimension eleven | Internal result | proved | [Source](BINARY_ELEVEN.md) |
 | Minimum words and their residuals in dimension eleven | Internal result | proved | [Source](BINARY_RESIDUALS.md) |
 | At most one residual of distance seven at marked length 35 | Internal result | proved | [Source](BINARY_RESIDUALS.md) |
+| Second residuals and the maximum number of zero-sum cliques through an edge | Internal result | proved | [Source](BINARY_EDGES.md) |
 | The shortest projective example with odd-order symmetry has length 35 | Internal result | proved | [Source](BINARY_ELEVEN.md) |
 | One puncture of a cyclic [31,10] seed still cannot give length 34 | Internal result | proved | [Source](BINARY_ELEVEN.md) |
 | Every shorter projective candidate must have trivial automorphism group | Internal result | proved | [Source](BINARY_ELEVEN.md) |
@@ -338,7 +339,7 @@ Scope limits:
 - Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.
 - Direct four-vertex Pfaffian checks on one fixed subset per bit obey a dimension-distance obstruction to expansion. Two-term equalities between different readings of the same bit permit expanding check graphs. The degree-four lift after merging gives rate at least 1/4, relative distance above 1/128 and linear-time correction of a fixed fraction with high probability. No efficiency estimate for finding a prescribed message prime.
 - When the first bit vanishes identically, the next bit reads every binary linear code directly. Every output belongs to the code, and selection by two adjacencies gives uniform words on three quarters of admissible primes. This is optimal for the parity code under selection by rows and fixed congruences.
-- The dimension-eleven minimum lies between 33 and 35. Length 33 requires an odd word. Below 35 a projective example must have trivial coordinate automorphism group. Both marked lengths require a pair of weight-11 words meeting in five positions.
+- The dimension-eleven minimum lies between 33 and 35. Length 33 requires an odd word. Below 35 a projective example must have trivial coordinate automorphism group. Both marked lengths require minimum words meeting in five positions. The maximum number of zero-sum cliques through an edge is at most ten, and at least two at marked length 34.
 - With consecutive prime columns in the 431 graph and independently sampled row primes, the threshold for eventual minimality is log₂(4/3)/2. At equality the limiting relative minimum intersection is zero. This uses the imported Dedekind ERH theorem.
 - The two deterministic prime constructions at 431 attain limiting rate log₂(4/3)/2. Classical density suffices for termination. Polynomial prime sizes use the 31/32 zero-free region and quantitative Chebotarev. Both selection algorithms take exponential time.
 - At a degree-five deletion a class can be chosen by the configuration proof. A prescribed trapped class can lose every first bit in its span, even at minimum degree five.
