@@ -1666,6 +1666,9 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | COMB-UBC-SELECTION-COST | proved | Minimum leading negative log₂ selection density | One moving prime, single second bits, m=O(√n), 0<R≤1−H₂(δ), bₛ<δ≤bₛ₊₁, liminf d/n≥δ | exact: s√(2R) |  |
 | COMB-UBC-SELECTION-COST | proved | Minimum leading negative log₂ selection density | One moving prime, single second bits, m=O(√n), 0<R≤1−H₂(δ), bₛ≤δ<bₛ₊₁, d≥ceil(δn) | exact: s√(2R) |  |
 | COMB-UBC-SELECTION-HALF | proved | Minimum leading negative log₂ selection density | Single second bits, moving GV target, ε=1−2δₙ→0⁺, ε√n/log n→∞ and m=O(√k) | exact: √(2k) log₂(1/ε)/2 |  |
+| COMB-UBC-PFAFFIAN-RANDOM-SELECTION | proved | Optimal leading cost of Pfaffian selection | Random pivot restrictions at fixed order s, qₛ,ⱼ<δ≤qₛ,ⱼ₊₁, 0<R≤Iₛ(δ), limiting distance, S6 | exact: j |  |
+| COMB-UBC-PFAFFIAN-SELECTION-INTERVALS | proved | Optimal leading cost of Pfaffian selection | Arbitrary supports of bounded order ≤s, Uⱼ<δ≤Eₛ,ⱼ₊₁, limiting distance and rates of S9 | exact: j |  |
+| COMB-UBC-PFAFFIAN-AFFINE-SELECTION | proved | Optimal leading cost of Pfaffian selection | Third-bit supports satisfying S10, E₂,ⱼ<δ≤E₂,ⱼ₊₁, limiting distance and rates of S9 | exact: j |  |
 | COMB-UBC-MINOR-HEIGHT | proved | Sufficient maximum prime | m,r≥1 and u=m+ceil(log₂(r+1)), r representatives per column | upper: max(2^(8m+520)u^22, 2^(m+15)ru) |  |
 | COMB-UBC-HEIGHT-ORDER | proved | Worst-case maximum prime bit length | N=2^k, unrestricted lengths at optimal order | upper: O(√(Nk)) |  |
 | COMB-UBC-HEIGHT-ORDER | proved | Worst-case maximum index bit length | N=2^k, unrestricted lengths at optimal order | upper: O(N) |  |

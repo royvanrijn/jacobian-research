@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 25337 claim/source nodes, 19917 implication rules and 157 documented equivalence components. conditional: 316; falsified: 55; open: 1061; proved: 23905.
+The graph contains 25343 claim/source nodes, 19921 implication rules and 157 documented equivalence components. conditional: 316; falsified: 55; open: 1062; proved: 23910.
 
-The complete endpoint inventory contains 1276 records. Curated topic obligation lists omit 162 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 1277 records. Curated topic obligation lists omit 162 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -38,10 +38,10 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Dixmier and Weyl algebras | 33 | 8 | 2 | 23 | 1 | 11 |
 | Meridional rank | 26 | 3 | 3 | 20 | 4 | 4 |
 | Arithmetic fibres, discriminants and restricted-prime sums | 714 | 156 | 3 | 555 | 72 | 342 |
-| Combinatorics | 30 | 1 | 4 | 25 | 3 | 14 |
+| Combinatorics | 31 | 1 | 4 | 26 | 3 | 15 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
 | Set theory and determinacy | 6 | 0 | 0 | 6 | 0 | 3 |
-| **Distinct endpoints** | 1276 | 321 | 34 | 921 | 162 | 521 |
+| **Distinct endpoints** | 1277 | 321 | 34 | 922 | 162 | 522 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -15330,7 +15330,7 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
-**Computed obligation progress:** 3 falsified; 22 open.
+**Computed obligation progress:** 3 falsified; 23 open.
 
 Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.
 
@@ -15452,6 +15452,8 @@ On every negative three-cycle prime at 431, eight translations per four-space at
 
 For zero-offset pools at 431 the good even subproducts have the full labelled interlace law. More than three quarters implies all. The typical fraction has a Gaussian limit after rescaling. At full qualification the multiquadratic group has binary length m·2^(m−1) for m≥2. The invariant-factor formula uses proper-subfield data, with a uniform list through four primes.
 
+For single higher bits with one moving prime and O(√n) fixed primes, random restrictions cost j√(2k) to leading order between successive rank probabilities at the rates of S6. Third bits cost one unit above 105/256 and two above 3885/8192 through the next threshold under S10. A common pair realizes planes, so general third bits reach 63/128 at two units. S9 gives unconditional sharp intervals. The intervening bands remain open for arbitrary selectors.
+
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
 | [COMB-PETERSEN-52](../unpublished/petersen-rigidity/main.tex) | proved | complete | none in declared routes |
@@ -15554,6 +15556,9 @@ For zero-offset pools at 431 the good even subproducts have the full labelled in
 | [COMB-UBC-RESTRICTED-PUNCTURING](combinatorics/THETA_SELECTION.md) | proved | partial | none in declared routes |
 | [COMB-UBC-SELECTION-COST](combinatorics/THETA_SELECTION.md) | proved | partial | none in declared routes |
 | [COMB-UBC-SELECTION-HALF](combinatorics/THETA_SELECTION.md) | proved | partial | none in declared routes |
+| [COMB-UBC-PFAFFIAN-RANDOM-SELECTION](combinatorics/THETA_SELECTION.md) | proved | partial | none in declared routes |
+| [COMB-UBC-PFAFFIAN-SELECTION-INTERVALS](combinatorics/THETA_SELECTION.md) | proved | partial | none in declared routes |
+| [COMB-UBC-PFAFFIAN-AFFINE-SELECTION](combinatorics/THETA_SELECTION.md) | proved | partial | none in declared routes |
 | [COMB-UBC-MINOR-HEIGHT](combinatorics/MINOR_HEIGHTS.md) | proved | partial | none in declared routes |
 | [COMB-UBC-FINITE-SAMPLING](combinatorics/MINOR_HEIGHTS.md) | proved | partial | none in declared routes |
 | [COMB-UBC-HEIGHT-ORDER](combinatorics/MINOR_HEIGHTS.md) | proved | partial | none in declared routes |
@@ -15820,6 +15825,7 @@ For zero-offset pools at 431 the good even subproducts have the full labelled in
 | GAP-COMB-TRIFFERENT-ADDITIVE | mathematical | open | partial | Does some additive C≤(𝔽₃²)^n have F(C)<(25/81)^n for independent uniform draws with replacement? | GAP-COMB-TRIFFERENT-ADDITIVE (open) |
 | GAP-COMB-TRIFFERENT-PROJECTIVE | mathematical | open | partial | Does any ternary projective point set S have mean 3^(−rank of the zero section) below (√5/3)^\|S\| over all functionals including zero? | GAP-COMB-TRIFFERENT-PROJECTIVE (open) |
 | GAP-COMB-UBC-PFAFFIAN-NR-DENSITY | mathematical | open | partial | What is the maximum selection density for uniform Nordstrom–Robinson over all six-factor third-layer supports in the independent pivot model? The labelled unit-hub layout has optimum 2^(-23). | GAP-COMB-UBC-PFAFFIAN-NR-DENSITY (open) |
+| GAP-COMB-UBC-PFAFFIAN-SELECTION | mathematical | open | partial | In the one-moving-prime model with m=O(√n), positive lower rate and bounded orders ≤s, is c≥j√(2k)−o(√k) necessary at limiting distance strictly above Eₛ,ⱼ up to Uⱼ of S9, for arbitrary supports and selection? In particular resolve the bands immediately above 105/256 and 3885/8192 for third bits without the affine input hypothesis. | GAP-COMB-UBC-PFAFFIAN-SELECTION (open) |
 | VERIFY-COMB-CODE-LOCAL-PAIRINGS | verification | open | partial | Independently check the reference curve and local lifts in (3)–(6), the disappearance of quadratic terms on new left coordinates and the noncircular construction (7). | VERIFY-COMB-CODE-LOCAL-PAIRINGS (open) |
 | GAP-COMB-TRIFFERENT-RATE | mathematical | open | partial | Does limsup log₃ T_L(N)/N exceed log₃(9/5)/4 for ternary linear trifferent codes? | GAP-COMB-TRIFFERENT-ADDITIVE (open); GAP-COMB-TRIFFERENT-PROJECTIVE (open) |
 | GAP-COMB-BINARY-23-149 | mathematical | proved / discharged | complete | No binary code of length 23 and minimum distance at least ten has 149 words. | none in declared routes |
@@ -16353,7 +16359,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 86 routes (528 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 86 routes (534 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

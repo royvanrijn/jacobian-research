@@ -204277,7 +204277,7 @@
           "sources": [
             {
               "path": "combinatorics/THETA_SELECTION.md",
-              "sha256": "df3dbff3c54530be6932d9f3c8c548622911b15e81912717feb64e0098e1d33c",
+              "sha256": "1d6b6bc07193e70b18b9c363a840195393ce1670e2793761eb89a73a4429e265",
               "locator": "Proposition S2, equations (2)–(3) and finite checks"
             }
           ],
@@ -204310,7 +204310,7 @@
           "sources": [
             {
               "path": "combinatorics/THETA_SELECTION.md",
-              "sha256": "df3dbff3c54530be6932d9f3c8c548622911b15e81912717feb64e0098e1d33c",
+              "sha256": "1d6b6bc07193e70b18b9c363a840195393ce1670e2793761eb89a73a4429e265",
               "locator": "Theorem S3, (4)–(5) and the small-support exception"
             }
           ],
@@ -204345,7 +204345,7 @@
           "sources": [
             {
               "path": "combinatorics/THETA_SELECTION.md",
-              "sha256": "df3dbff3c54530be6932d9f3c8c548622911b15e81912717feb64e0098e1d33c",
+              "sha256": "1d6b6bc07193e70b18b9c363a840195393ce1670e2793761eb89a73a4429e265",
               "locator": "Theorem S1, Lemma S4 and proof of S1, equations (6)–(10)"
             }
           ],
@@ -204385,7 +204385,7 @@
           "sources": [
             {
               "path": "combinatorics/THETA_SELECTION.md",
-              "sha256": "df3dbff3c54530be6932d9f3c8c548622911b15e81912717feb64e0098e1d33c",
+              "sha256": "1d6b6bc07193e70b18b9c363a840195393ce1670e2793761eb89a73a4429e265",
               "locator": "Corollary S5, (11) and the endpoint argument"
             }
           ],
@@ -204396,6 +204396,114 @@
               "domain": "Single second bits, moving GV target, ε=1−2δₙ→0⁺, ε√n/log n→∞ and m=O(√k)",
               "units": "bits",
               "expression": "√(2k) log₂(1/ε)/2"
+            }
+          ]
+        },
+        {
+          "id": "COMB-UBC-PFAFFIAN-RANDOM-SELECTION",
+          "title": "Sharp selection costs on random Pfaffian restrictions",
+          "state": "proved",
+          "scope": "At each fixed order s≥1 with one moving prime and O(√n) fixed primes, qₛ,ⱼ<δ≤qₛ,ⱼ₊₁ and 0<R≤Iₛ(δ) of (12), the minimum leading cost for liminf d/n≥δ on random pivot restrictions is j√(2k). The simultaneous converse allows adaptive selection and both branches. The sharp pivot mass is (1+o(1))2^(−1−ja), a=binom(t,2)/floor(t/2). Using all offsets per space in the strict interior at the smaller rate in S6 gives exact pivot-only optima 2^(−1−jt) for affine input sets and 2^(−1−ja) for arbitrary sets.",
+          "canonical_source": "combinatorics/THETA_SELECTION.md",
+          "checker": "combinatorics/replay/pfaffian_selection.py",
+          "artifact_hash": "sha256:4caa20c2fd4218c2313bdb5b0e11a94b9c6301920f0e9fc5ad4e324aa60d6ca3",
+          "evidence": [
+            "combinatorics/replay/pfaffian_selection.py",
+            "combinatorics/replay/pfaffian_distance.py"
+          ],
+          "proof_type": "written with finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Cut probabilities checked through order and step twelve. Expurgation, the off-pivot law and the all-offset construction are written arguments. No optimal rate or hard endpoint claim.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_SELECTION.md",
+              "sha256": "1d6b6bc07193e70b18b9c363a840195393ce1670e2793761eb89a73a4429e265",
+              "locator": "Theorem S6, (12)–(14), including exact densities for all offsets"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Optimal leading cost of Pfaffian selection",
+              "sense": "exact",
+              "domain": "Random pivot restrictions at fixed order s, qₛ,ⱼ<δ≤qₛ,ⱼ₊₁, 0<R≤Iₛ(δ), limiting distance, S6",
+              "units": "bits per √(2k)",
+              "expression": "j"
+            }
+          ]
+        },
+        {
+          "id": "COMB-UBC-PFAFFIAN-SELECTION-INTERVALS",
+          "title": "Universal intervals of sharp cost for higher coefficient bits",
+          "state": "proved",
+          "scope": "In the one-moving-prime model with m=O(√n), positive lower rate, orders at most fixed s≥2 and arbitrary selection, liminf d/n>Uⱼ forces c≥j√(2k)−o(√k), with Uⱼ from S9. On Uⱼ<δ≤Eₛ,ⱼ₊₁ this is attained at order s for 0<R≤Iₐ(δ), a maximizing the next rank probability among orders ≤s. Crossing the first ceiling by fixed slack always costs Ω(√k). Common nonsingular pairs realize lower orders, so the raw rank staircase fails for arbitrary supports.",
+          "canonical_source": "combinatorics/THETA_SELECTION.md",
+          "checker": "combinatorics/replay/pfaffian_selection.py",
+          "artifact_hash": "sha256:4caa20c2fd4218c2313bdb5b0e11a94b9c6301920f0e9fc5ad4e324aa60d6ca3",
+          "evidence": [
+            "combinatorics/replay/pfaffian_selection.py",
+            "combinatorics/replay/pfaffian_distance.py"
+          ],
+          "proof_type": "written with finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Exact cut moments, (20) and predictor bounds in finite ranges, with a negative Schur control. The flag and concentration arguments are written. No sharp lower coefficient in all intervening bands.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_SELECTION.md",
+              "sha256": "1d6b6bc07193e70b18b9c363a840195393ce1670e2793761eb89a73a4429e265",
+              "locator": "Corollary S9, (20)–(22), common pairs and the signed plane predictor"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Optimal leading cost of Pfaffian selection",
+              "sense": "exact",
+              "domain": "Arbitrary supports of bounded order ≤s, Uⱼ<δ≤Eₛ,ⱼ₊₁, limiting distance and rates of S9",
+              "units": "bits per √(2k)",
+              "expression": "j"
+            }
+          ]
+        },
+        {
+          "id": "COMB-UBC-PFAFFIAN-AFFINE-SELECTION",
+          "title": "Sharp third-bit costs under affine restrictions with further selection",
+          "state": "proved",
+          "scope": "With positive lower rate and m=O(√n), for arbitrary single readings of orders ≤2 and the affine preimage and atom hypotheses of S10, liminf d/n>E₂,ⱼ forces c≥j√(2k)−o(√k). The exact leading coefficient is j at E₂,ⱼ<δ≤E₂,ⱼ₊₁ and rates of S9. E₂,₁=105/256, E₂,₂=3885/8192 and E₂,ⱼ=(1−4⁻ʲ)/2 thereafter.",
+          "canonical_source": "combinatorics/THETA_SELECTION.md",
+          "checker": "combinatorics/replay/pfaffian_selection.py",
+          "artifact_hash": "sha256:4caa20c2fd4218c2313bdb5b0e11a94b9c6301920f0e9fc5ad4e324aa60d6ca3",
+          "evidence": [
+            "combinatorics/replay/pfaffian_selection.py",
+            "combinatorics/replay/pfaffian_distance.py"
+          ],
+          "proof_type": "written with finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "All 26,386 proper four-space affine sets checked on 15 hyperplanes and 35 planes. The local bounds also have a written proof. The affine hypothesis concerns inputs and is not inferred for arbitrary selectors.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_SELECTION.md",
+              "sha256": "1d6b6bc07193e70b18b9c363a840195393ce1670e2793761eb89a73a4429e265",
+              "locator": "Theorem S10, (23)–(24), local affine variance and conditional density"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Optimal leading cost of Pfaffian selection",
+              "sense": "exact",
+              "domain": "Third-bit supports satisfying S10, E₂,ⱼ<δ≤E₂,ⱼ₊₁, limiting distance and rates of S9",
+              "units": "bits per √(2k)",
+              "expression": "j"
             }
           ]
         },
@@ -212842,6 +212950,12 @@
           "kind": "mathematical",
           "question": "In the all-good case for m≥5, are the two-primary invariant factors over the even-product field determined by m alone? Formula (19) uses additional readings over proper subfields.",
           "source": "combinatorics/ARITHMETIC_INTERLACE.md"
+        },
+        {
+          "node": "GAP-COMB-UBC-PFAFFIAN-SELECTION",
+          "kind": "mathematical",
+          "question": "In the one-moving-prime model with m=O(√n), positive lower rate and bounded orders ≤s, is c≥j√(2k)−o(√k) necessary at limiting distance strictly above Eₛ,ⱼ up to Uⱼ of S9, for arbitrary supports and selection? In particular resolve the bands immediately above 105/256 and 3885/8192 for third bits without the affine input hypothesis.",
+          "source": "combinatorics/THETA_SELECTION.md"
         }
       ],
       "gap_ids": [
@@ -212869,7 +212983,8 @@
         "GAP-COMB-UBC-PFAFFIAN-NR-DENSITY",
         "GAP-COMB-CT-FIXED-COUNTING-HEIGHT",
         "GAP-COMB-THETA-UNSELECTED-LIMIT",
-        "GAP-COMB-INTERLACE-UNIVERSAL-DIVISORS"
+        "GAP-COMB-INTERLACE-UNIVERSAL-DIVISORS",
+        "GAP-COMB-UBC-PFAFFIAN-SELECTION"
       ],
       "scope_notes": [
         "Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.",
@@ -212931,7 +213046,8 @@
         "The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers require at least twelve vertices of degree seven through eleven with at least two high neighbours. Higher leaves are absorbed in the path sum. Among components consisting entirely of sevens, only a seven with three or four high neighbours incident with both triangular and nontriangular high edges can contribute positive charge in the combined bound. If there are no larger degrees, at least twenty-four such sevens are needed. The general charge sum remains open.",
         "Shortening a six-variable bent family gives a general position liminf exponent above 0.21367980292. The length-47 construction gives 0.20901816672 separately. The new unweighted cutoff is impossible at length 14 and size 128. At length 16 and size 256 the cutoff of 7928 remains open. Quadratic encoders attain limsup rate at least 47/225.",
         "On every negative three-cycle prime at 431, eight translations per four-space attain limiting relative distance 105/256 at rate 1/128. Every fixed order s≥2 attains Δₛ at rate 2⁻²¹ with a square-root pool. The infinite product is the supremum. Attainment is proved with any diverging multiplier on √n, and remains open with a bounded multiplier.",
-        "For zero-offset pools at 431 the good even subproducts have the full labelled interlace law. More than three quarters implies all. The typical fraction has a Gaussian limit after rescaling. At full qualification the multiquadratic group has binary length m·2^(m−1) for m≥2. The invariant-factor formula uses proper-subfield data, with a uniform list through four primes."
+        "For zero-offset pools at 431 the good even subproducts have the full labelled interlace law. More than three quarters implies all. The typical fraction has a Gaussian limit after rescaling. At full qualification the multiquadratic group has binary length m·2^(m−1) for m≥2. The invariant-factor formula uses proper-subfield data, with a uniform list through four primes.",
+        "For single higher bits with one moving prime and O(√n) fixed primes, random restrictions cost j√(2k) to leading order between successive rank probabilities at the rates of S6. Third bits cost one unit above 105/256 and two above 3885/8192 through the next threshold under S10. A common pair realizes planes, so general third bits reach 63/128 at two units. S9 gives unconditional sharp intervals. The intervening bands remain open for arbitrary selectors."
       ]
     },
     {
@@ -539367,7 +539483,7 @@
         "sources": [
           {
             "path": "combinatorics/THETA_SELECTION.md",
-            "sha256": "df3dbff3c54530be6932d9f3c8c548622911b15e81912717feb64e0098e1d33c",
+            "sha256": "1d6b6bc07193e70b18b9c363a840195393ce1670e2793761eb89a73a4429e265",
             "locator": "Proposition S2, additive case. Theorems 1.2 and 5.1–5.2, Proposition 5.3 with q=2 and distance 2s+2."
           }
         ],
@@ -539385,10 +539501,64 @@
         "sources": [
           {
             "path": "combinatorics/THETA_SELECTION.md",
-            "sha256": "df3dbff3c54530be6932d9f3c8c548622911b15e81912717feb64e0098e1d33c",
+            "sha256": "1d6b6bc07193e70b18b9c363a840195393ce1670e2793761eb89a73a4429e265",
             "locator": "Lemma S4, equations (6)–(7)"
           }
         ]
+      },
+      {
+        "id": "COMB-UBC-FLAG-INFORMATION",
+        "title": "Information in a nonlinear map along a random flag",
+        "scope": "On uniform inputs in a subset of binary alternating m-matrices of density 2^(−c′), c′=O(m), output entropy ≥k−o(m²), k=Θ(m²), a list of size 2^o(m) from the restriction to a random codimension-j space succeeds with probability 1−o(1) only if c′≥j√(2k)−o(m) for fixed j≥1.",
+        "topic": "combinatorics",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "combinatorics/THETA_SELECTION.md",
+            "sha256": "1d6b6bc07193e70b18b9c363a840195393ce1670e2793761eb89a73a4429e265",
+            "locator": "Lemma S7, (15)–(16), projection and random flag argument"
+          }
+        ]
+      },
+      {
+        "id": "COMB-UBC-PFAFFIAN-PREDICTION",
+        "title": "Selection lower bounds from local Pfaffian predictors",
+        "scope": "For fixed j and bounded orders with arbitrary supports in S8, a fixed distance gap above the worst local doubled squared prediction loss on a j-cut forces c≥j√(2k)−o(√k). A gap above the maximum uniform j-step disagreement costs Ω(√k).",
+        "topic": "combinatorics",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "combinatorics/THETA_SELECTION.md",
+            "sha256": "1d6b6bc07193e70b18b9c363a840195393ce1670e2793761eb89a73a4429e265",
+            "locator": "Theorem S8, (17)–(19), predicting on a slice and the density increment"
+          }
+        ]
+      },
+      {
+        "id": "GAP-COMB-UBC-PFAFFIAN-SELECTION",
+        "title": "Optimal cost between the universal Pfaffian intervals",
+        "scope": "In the one-moving-prime model with m=O(√n), positive lower rate and bounded orders ≤s, is c≥j√(2k)−o(√k) necessary at limiting distance strictly above Eₛ,ⱼ up to Uⱼ of S9, for arbitrary supports and selection? In particular resolve the bands immediately above 105/256 and 3885/8192 for third bits without the affine input hypothesis.",
+        "topic": "combinatorics",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "sources": [
+          {
+            "path": "combinatorics/THETA_SELECTION.md",
+            "sha256": "1d6b6bc07193e70b18b9c363a840195393ce1670e2793761eb89a73a4429e265",
+            "locator": "What remains open for arbitrary supports and the hypothesis of Theorem S10"
+          }
+        ],
+        "next_action": "Bound the slice loss for preimages with order-m entropy deficit outside the affine hypothesis of S10, or construct a selector beating the leading coefficient in one band."
       },
       {
         "id": "EXT-COMB-MAC-LANE-PLANARITY",
@@ -909614,7 +909784,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/THETA_SELECTION.md",
-          "sha256": "df3dbff3c54530be6932d9f3c8c548622911b15e81912717feb64e0098e1d33c",
+          "sha256": "1d6b6bc07193e70b18b9c363a840195393ce1670e2793761eb89a73a4429e265",
           "locator": "Proposition S2, equations (2)–(3) and finite checks"
         },
         "assessment": "Specialize the additive theorem. Use a binary Fourier proof of the Delsarte–Goethals bound and the symmetric trace construction followed by the alternating lift for even t. Apply the pivot law."
@@ -909631,7 +909801,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/THETA_SELECTION.md",
-          "sha256": "df3dbff3c54530be6932d9f3c8c548622911b15e81912717feb64e0098e1d33c",
+          "sha256": "1d6b6bc07193e70b18b9c363a840195393ce1670e2793761eb89a73a4429e265",
           "locator": "Theorem S3, (4)–(5) and the small-support exception"
         },
         "assessment": "Count distinct differences for the first moment and pack from one message for the second moment. All low ranks fail simultaneously in the strict gap. A word unavailable off the pivot controls uniform mass."
@@ -909649,7 +909819,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/THETA_SELECTION.md",
-          "sha256": "df3dbff3c54530be6932d9f3c8c548622911b15e81912717feb64e0098e1d33c",
+          "sha256": "1d6b6bc07193e70b18b9c363a840195393ce1670e2793761eb89a73a4429e265",
           "locator": "Theorem S1, Lemma S4 and proof of S1, equations (6)–(10)"
         },
         "assessment": "In a large affine component, intersect a high contraction rank event with a short support event. Bound separated pairs within each coset. At a hard endpoint force one position to be missed. Attain the bound by selecting an optimal additive message space on the pivot."
@@ -909666,10 +909836,79 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/THETA_SELECTION.md",
-          "sha256": "df3dbff3c54530be6932d9f3c8c548622911b15e81912717feb64e0098e1d33c",
+          "sha256": "1d6b6bc07193e70b18b9c363a840195393ce1670e2793761eb89a73a4429e265",
           "locator": "Corollary S5, (11) and the endpoint argument"
         },
         "assessment": "Use the quantitative hard bound one rank step below the moving cutoff. Above it the mean gap controls every low-rank difference, and an entropy estimate handles the higher ranks."
+      },
+      {
+        "id": "RULE-COMB-UBC-PFAFFIAN-RANDOM-SELECTION",
+        "premises": [
+          "COMB-UBC-ALTERNATING-MESSAGES",
+          "COMB-UBC-PFAFFIAN-FIXED-DISTANCE",
+          "COMB-UBC-PFAFFIAN-GROWING-DISTANCE",
+          "COMB-UBC-PLANE-READINGS"
+        ],
+        "conclusion": "COMB-UBC-PFAFFIAN-RANDOM-SELECTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_SELECTION.md",
+          "sha256": "1d6b6bc07193e70b18b9c363a840195393ce1670e2793761eb89a73a4429e265",
+          "locator": "Theorem S6, (12)–(14), including exact densities for all offsets"
+        },
+        "assessment": "Bound all separated preimages after discarding exponentially few inputs. Use constant-weight pair counts for attainment and the matched-pair insertion for exact offset blocks."
+      },
+      {
+        "id": "RULE-COMB-UBC-PFAFFIAN-PREDICTION",
+        "premises": [
+          "COMB-UBC-FLAG-INFORMATION",
+          "COMB-UBC-PFAFFIAN-DISTANCE-CEILING",
+          "COMB-UBC-PFAFFIAN-FIXED-DISTANCE"
+        ],
+        "conclusion": "COMB-UBC-PFAFFIAN-PREDICTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_SELECTION.md",
+          "sha256": "1d6b6bc07193e70b18b9c363a840195393ce1670e2793761eb89a73a4429e265",
+          "locator": "Theorem S8, (17)–(19), predicting on a slice and the density increment"
+        },
+        "assessment": "Use the pre-Pfaffian component law, centroid lists and local conditional prediction. At sublinear cost regularize two-test marginals by freezing rows."
+      },
+      {
+        "id": "RULE-COMB-UBC-PFAFFIAN-SELECTION-INTERVALS",
+        "premises": [
+          "COMB-UBC-PFAFFIAN-PREDICTION",
+          "COMB-UBC-PFAFFIAN-RANDOM-SELECTION"
+        ],
+        "conclusion": "COMB-UBC-PFAFFIAN-SELECTION-INTERVALS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_SELECTION.md",
+          "sha256": "1d6b6bc07193e70b18b9c363a840195393ce1670e2793761eb89a73a4429e265",
+          "locator": "Corollary S9, (20)–(22), common pairs and the signed plane predictor"
+        },
+        "assessment": "Control the signed plane sums by incident pair counts. Translate by a Schur complement to implement smaller orders."
+      },
+      {
+        "id": "RULE-COMB-UBC-PFAFFIAN-AFFINE-SELECTION",
+        "premises": [
+          "COMB-UBC-FLAG-INFORMATION",
+          "COMB-UBC-PFAFFIAN-PREDICTION",
+          "COMB-UBC-PFAFFIAN-SELECTION-INTERVALS",
+          "COMB-UBC-PFAFFIAN-RANDOM-SELECTION"
+        ],
+        "conclusion": "COMB-UBC-PFAFFIAN-AFFINE-SELECTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_SELECTION.md",
+          "sha256": "1d6b6bc07193e70b18b9c363a840195393ce1670e2793761eb89a73a4429e265",
+          "locator": "Theorem S10, (23)–(24), local affine variance and conditional density"
+        },
+        "assessment": "Control the conditional variance on every proper affine local law. Condition shared entry functionals and retain almost full relative entropy inside the affine space."
       },
       {
         "id": "RULE-COMB-UBC-MINOR-HEIGHT",
@@ -1144217,7 +1144456,10 @@
             "COMB-UBC-PFAFFIAN-DISTANCE-CEILING",
             "COMB-UBC-PFAFFIAN-GROWING-DISTANCE",
             "COMB-THETA-BALANCED-FOUR",
-            "COMB-THETA-BALANCED-ORDERS"
+            "COMB-THETA-BALANCED-ORDERS",
+            "COMB-UBC-PFAFFIAN-RANDOM-SELECTION",
+            "COMB-UBC-PFAFFIAN-SELECTION-INTERVALS",
+            "COMB-UBC-PFAFFIAN-AFFINE-SELECTION"
           ],
           "dependencies": [],
           "gaps": [],
@@ -1474429,29 +1474671,39 @@
         },
         {
           "path": "combinatorics/THETA_SELECTION.md",
-          "sha256": "df3dbff3c54530be6932d9f3c8c548622911b15e81912717feb64e0098e1d33c",
+          "sha256": "1d6b6bc07193e70b18b9c363a840195393ce1670e2793761eb89a73a4429e265",
           "role": "proof",
           "claims": [
             "COMB-UBC-ALTERNATING-MESSAGES",
             "COMB-UBC-RESTRICTED-PUNCTURING",
             "COMB-UBC-SELECTION-COST",
             "COMB-UBC-SELECTION-HALF",
-            "COMB-UBC-CONTRACTION-QUANTILE"
+            "COMB-UBC-CONTRACTION-QUANTILE",
+            "COMB-UBC-PFAFFIAN-RANDOM-SELECTION",
+            "COMB-UBC-FLAG-INFORMATION",
+            "COMB-UBC-PFAFFIAN-PREDICTION",
+            "COMB-UBC-PFAFFIAN-SELECTION-INTERVALS",
+            "COMB-UBC-PFAFFIAN-AFFINE-SELECTION"
           ],
           "dependencies": [
             "EXT-COMB-SANTONASTASO-ALTERNATING",
             "COMB-UBC-PLANE-READINGS",
             "COMB-UBC-PLANE-POOL",
             "COMB-UBC-GRASSMANN-GV",
-            "COMB-UBC-SECOND-BIT-CAPACITY"
+            "COMB-UBC-SECOND-BIT-CAPACITY",
+            "COMB-UBC-PFAFFIAN-FIXED-DISTANCE",
+            "COMB-UBC-PFAFFIAN-GROWING-DISTANCE",
+            "COMB-UBC-PFAFFIAN-DISTANCE-CEILING"
           ],
-          "gaps": [],
-          "explanation": "Exact rank costs, typical restricted distance, a contraction quantile estimate and the sharp density exponent for general uniform selection including moving targets.",
+          "gaps": [
+            "GAP-COMB-UBC-PFAFFIAN-SELECTION"
+          ],
+          "explanation": "Exact rank costs, typical restricted distance, a contraction quantile estimate and the sharp density exponent for general uniform selection including moving targets. Higher-order random costs, information along flags, universal intervals and sharp affine third-bit costs.",
           "statements": [
             {
               "locator": "Theorem S1 (Sharp selection cost).",
               "kind": "theorem",
-              "line": 32,
+              "line": 37,
               "title": "Theorem S1 (Sharp selection cost).",
               "nodes": [
                 "COMB-UBC-SELECTION-COST"
@@ -1474461,7 +1474713,7 @@
             {
               "locator": "Proposition S2 (Exact message counts).",
               "kind": "proposition",
-              "line": 76,
+              "line": 81,
               "title": "Proposition S2 (Exact message counts).",
               "nodes": [
                 "COMB-UBC-ALTERNATING-MESSAGES"
@@ -1474471,7 +1474723,7 @@
             {
               "locator": "Theorem S3 (Typical distance and exact optimal densities).",
               "kind": "theorem",
-              "line": 182,
+              "line": 187,
               "title": "Theorem S3 (Typical distance and exact optimal densities).",
               "nodes": [
                 "COMB-UBC-RESTRICTED-PUNCTURING"
@@ -1474481,7 +1474733,7 @@
             {
               "locator": "Lemma S4 (Contraction ranks).",
               "kind": "lemma",
-              "line": 291,
+              "line": 296,
               "title": "Lemma S4 (Contraction ranks).",
               "nodes": [
                 "COMB-UBC-CONTRACTION-QUANTILE"
@@ -1474491,14 +1474743,78 @@
             {
               "locator": "Corollary S5 (Moving targets).",
               "kind": "corollary",
-              "line": 414,
+              "line": 419,
               "title": "Corollary S5 (Moving targets).",
               "nodes": [
                 "COMB-UBC-SELECTION-HALF"
               ],
               "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem S6 (Random restrictions).",
+              "kind": "theorem",
+              "line": 523,
+              "title": "Theorem S6 (Random restrictions).",
+              "nodes": [
+                "COMB-UBC-PFAFFIAN-RANDOM-SELECTION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma S7 (Information on random slices).",
+              "kind": "lemma",
+              "line": 740,
+              "title": "Lemma S7 (Information on random slices).",
+              "nodes": [
+                "COMB-UBC-FLAG-INFORMATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem S8 (Arbitrary supports).",
+              "kind": "theorem",
+              "line": 880,
+              "title": "Theorem S8 (Arbitrary supports).",
+              "nodes": [
+                "COMB-UBC-PFAFFIAN-PREDICTION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary S9 (Sharp intervals for every bounded order).",
+              "kind": "corollary",
+              "line": 988,
+              "title": "Corollary S9 (Sharp intervals for every bounded order).",
+              "nodes": [
+                "COMB-UBC-PFAFFIAN-SELECTION-INTERVALS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem S10 (Affine restrictions with further selection).",
+              "kind": "theorem",
+              "line": 1159,
+              "title": "Theorem S10 (Affine restrictions with further selection).",
+              "nodes": [
+                "COMB-UBC-PFAFFIAN-AFFINE-SELECTION"
+              ],
+              "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "combinatorics/replay/pfaffian_selection.py",
+          "sha256": "4caa20c2fd4218c2313bdb5b0e11a94b9c6301920f0e9fc5ad4e324aa60d6ca3",
+          "role": "evidence",
+          "claims": [
+            "COMB-UBC-PFAFFIAN-RANDOM-SELECTION",
+            "COMB-UBC-PFAFFIAN-SELECTION-INTERVALS",
+            "COMB-UBC-PFAFFIAN-AFFINE-SELECTION"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Exact cut laws, signed plane moments, common-pair elimination and exhaustive affine conditional variance checks.",
+          "statements": []
         },
         {
           "path": "combinatorics/replay/theta_selection.py",

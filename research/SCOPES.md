@@ -134486,7 +134486,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
-**Computed obligation progress:** 3 falsified; 22 open.
+**Computed obligation progress:** 3 falsified; 23 open.
 
 Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.
 
@@ -134607,6 +134607,8 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 On every negative three-cycle prime at 431, eight translations per four-space attain limiting relative distance 105/256 at rate 1/128. Every fixed order s≥2 attains Δₛ at rate 2⁻²¹ with a square-root pool. The infinite product is the supremum. Attainment is proved with any diverging multiplier on √n, and remains open with a bounded multiplier.
 
 For zero-offset pools at 431 the good even subproducts have the full labelled interlace law. More than three quarters implies all. The typical fraction has a Gaussian limit after rescaling. At full qualification the multiquadratic group has binary length m·2^(m−1) for m≥2. The invariant-factor formula uses proper-subfield data, with a uniform list through four primes.
+
+For single higher bits with one moving prime and O(√n) fixed primes, random restrictions cost j√(2k) to leading order between successive rank probabilities at the rates of S6. Third bits cost one unit above 105/256 and two above 3885/8192 through the next threshold under S10. A common pair realizes planes, so general third bits reach 63/128 at two units. S9 gives unconditional sharp intervals. The intervening bands remain open for arbitrary selectors.
 
 ### COMB-PETERSEN-52
 
@@ -136011,6 +136013,48 @@ For zero-offset pools at 431 the good even subproducts have the full labelled in
 **Current blockers:** none in declared routes.
 
 **Verification limits:** The moving estimate requires ε√n/log n→∞. It makes no claim of uniform prime-height errors.
+
+### COMB-UBC-PFAFFIAN-RANDOM-SELECTION
+
+[Sharp selection costs on random Pfaffian restrictions](combinatorics/THETA_SELECTION.md)
+
+**Exact scope:** At each fixed order s≥1 with one moving prime and O(√n) fixed primes, qₛ,ⱼ<δ≤qₛ,ⱼ₊₁ and 0<R≤Iₛ(δ) of (12), the minimum leading cost for liminf d/n≥δ on random pivot restrictions is j√(2k). The simultaneous converse allows adaptive selection and both branches. The sharp pivot mass is (1+o(1))2^(−1−ja), a=binom(t,2)/floor(t/2). Using all offsets per space in the strict interior at the smaller rate in S6 gives exact pivot-only optima 2^(−1−jt) for affine input sets and 2^(−1−ja) for arbitrary sets.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Cut probabilities checked through order and step twelve. Expurgation, the off-pivot law and the all-offset construction are written arguments. No optimal rate or hard endpoint claim.
+
+### COMB-UBC-PFAFFIAN-SELECTION-INTERVALS
+
+[Universal intervals of sharp cost for higher coefficient bits](combinatorics/THETA_SELECTION.md)
+
+**Exact scope:** In the one-moving-prime model with m=O(√n), positive lower rate, orders at most fixed s≥2 and arbitrary selection, liminf d/n>Uⱼ forces c≥j√(2k)−o(√k), with Uⱼ from S9. On Uⱼ<δ≤Eₛ,ⱼ₊₁ this is attained at order s for 0<R≤Iₐ(δ), a maximizing the next rank probability among orders ≤s. Crossing the first ceiling by fixed slack always costs Ω(√k). Common nonsingular pairs realize lower orders, so the raw rank staircase fails for arbitrary supports.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Exact cut moments, (20) and predictor bounds in finite ranges, with a negative Schur control. The flag and concentration arguments are written. No sharp lower coefficient in all intervening bands.
+
+### COMB-UBC-PFAFFIAN-AFFINE-SELECTION
+
+[Sharp third-bit costs under affine restrictions with further selection](combinatorics/THETA_SELECTION.md)
+
+**Exact scope:** With positive lower rate and m=O(√n), for arbitrary single readings of orders ≤2 and the affine preimage and atom hypotheses of S10, liminf d/n>E₂,ⱼ forces c≥j√(2k)−o(√k). The exact leading coefficient is j at E₂,ⱼ<δ≤E₂,ⱼ₊₁ and rates of S9. E₂,₁=105/256, E₂,₂=3885/8192 and E₂,ⱼ=(1−4⁻ʲ)/2 thereafter.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** All 26,386 proper four-space affine sets checked on 15 hyperplanes and 35 planes. The local bounds also have a written proof. The affine hypothesis concerns inputs and is not inferred for arbitrary selectors.
 
 ### COMB-UBC-MINOR-HEIGHT
 
@@ -139392,6 +139436,7 @@ For zero-offset pools at 431 the good even subproducts have the full labelled in
 | COMB-TRIFFERENT-TILT | claim | proved / complete | For a nonzero dual word of block weight w, (7) bounds the logarithm of its correction relative to (2/25)^w using the codimension and projection ranks of its coordinatewise annihilator in the code. | [combinatorics/LINEAR_TRIFFERENT.md](combinatorics/LINEAR_TRIFFERENT.md): A lower bound on each correction, (6)–(7) |
 | COMB-TRIFFERENT-TRIANGLES | claim | proved / complete | For the indicated triangle caps and minimum evaluation weights, (6) gives N≥86006 for two bases at (7,14), ≥58478 at (7,15), ≥43958 at (7,16) and ≥402762 at (8,16). | [combinatorics/PROJECTIVE_TRIFFERENT.md](combinatorics/PROJECTIVE_TRIFFERENT.md): A lower bound from the number of triangles, (4) and (6); [combinatorics/replay/check_trifferent_weights.py](combinatorics/replay/check_trifferent_weights.py): SMALL and triangles |
 | COMB-UBC-CONTRACTION-QUANTILE | claim | proved / complete | For M a subspace of the exterior square of a binary m-space, if contractions by a fraction ρ>0 of its covectors have rank at most r, then dim M ≤ binom(r+1,2)+(3m/2)(ceil(log₂(1/ρ))+2). | [combinatorics/THETA_SELECTION.md](combinatorics/THETA_SELECTION.md): Lemma S4, equations (6)–(7) |
+| COMB-UBC-FLAG-INFORMATION | claim | proved / partial | On uniform inputs in a subset of binary alternating m-matrices of density 2^(−c′), c′=O(m), output entropy ≥k−o(m²), k=Θ(m²), a list of size 2^o(m) from the restriction to a random codimension-j space succeeds with probability 1−o(1) only if c′≥j√(2k)−o(m) for fixed j≥1. | [combinatorics/THETA_SELECTION.md](combinatorics/THETA_SELECTION.md): Lemma S7, (15)–(16), projection and random flag argument |
 | GAP-COMB-KEMPE-PRESCRIBED | gap | falsified / complete | For every simple sphere triangulation and degree-five vertex, every trapped Kempe class on the deletion supplies at most three cuts whose sum extends to a first bit of a proper four-colouring. | [combinatorics/KEMPE_SPAN.md](combinatorics/KEMPE_SPAN.md): Theorem (Failure of the entire span).; [combinatorics/replay/check_kempe_span.py](combinatorics/replay/check_kempe_span.py): Python 3 checker; [combinatorics/replay/check_kempe_cuts.py](combinatorics/replay/check_kempe_cuts.py): Seed and edge data for order 142 |
 | GAP-COMB-ODD-SIGNED-FORM | gap | open / partial | For each odd prime ℓ find a fixed half-integral-weight form and a cyclic twist prime set as in the localization theorem, with a fixed squarefree multiplier and predetermined separable normalizations satisfying both orientation tests, expansion (5) and conditional balance on every finite pool. | [combinatorics/ODD_PRIME_ORIENTATION.md](combinatorics/ODD_PRIME_ORIENTATION.md): A single-coefficient criterion |
 | GAP-COMB-THETA-SHARP-TUPLES | gap | open / partial | For every fixed t>=2 and every prescribed list with the fixed theta multipliers, does the number of ordered tuples of diameter at most lambda times the mean gap satisfy the liminf lower bound (3) of THETA_CONSECUTIVE with a positive constant independent of lambda along arbitrarily small fixed lambda? | [combinatorics/THETA_SHORT_TUPLES.md](combinatorics/THETA_SHORT_TUPLES.md): What the sharper estimate would cost |
@@ -139401,6 +139446,7 @@ For zero-offset pools at 431 the good even subproducts have the full labelled in
 | GAP-COMB-BINARY-23-149 | gap | proved / complete | No binary code of length 23 and minimum distance at least ten has 149 words. | [combinatorics/BINARY_MOMENTS.md](combinatorics/BINARY_MOMENTS.md): Length 23 and Bounding the number of marks; [combinatorics/BINARY_SLICES.md](combinatorics/BINARY_SLICES.md): What remains at size 149; [../unpublished/binary-contacts/main.tex](../unpublished/binary-contacts/main.tex): Theorem 1, nonexistence of 149 words |
 | COMB-UBC-TWO-VERTICES | claim | proved / partial | For arbitrary real weights of magnitude at most one on the transposition primes up to X, the off-diagonal bilinear sum of the adjacency signs is O(X^(2−1/18)). | [../unpublished/universal-binary-codes/main.tex](../unpublished/universal-binary-codes/main.tex): lem:edges, Section 7.3, cubic characters and ninth moment |
 | COMB-UBC-UNIVERSAL | claim | proved / partial | A common moving prime and one squarefree reading per coordinate realize the uniform law on every labelled binary linear code. Through dimension h the independent costs are m(h,2) fixed primes for h at least three, and 2 ceil(3h/4) factors for h at least two. | [../unpublished/universal-binary-codes/main.tex](../unpublished/universal-binary-codes/main.tex): thm:main, Sections 1–3 |
+| COMB-UBC-PFAFFIAN-PREDICTION | claim | proved / partial | For fixed j and bounded orders with arbitrary supports in S8, a fixed distance gap above the worst local doubled squared prediction loss on a j-cut forces c≥j√(2k)−o(√k). A gap above the maximum uniform j-step disagreement costs Ω(√k). | [combinatorics/THETA_SELECTION.md](combinatorics/THETA_SELECTION.md): Theorem S8, (17)–(19), predicting on a slice and the density increment |
 | COMB-THETA-SIMPLEX-TEST | claim | proved / partial | One bit per odd subset of a fixed 431 prime pool, with one common moving prime. Universality for all binary codes through dimension h is equivalent to containing every row of an h-dimensional binary subspace, including zero, among the Pfaffian cofactor rows, also with prescribed allowed subset sizes. | [combinatorics/THETA_UNIVERSAL_POOLS.md](combinatorics/THETA_UNIVERSAL_POOLS.md): Section 1, simplex test, matching row and adjugate; [../unpublished/universal-binary-codes/main.tex](../unpublished/universal-binary-codes/main.tex): lem:simplex |
 | COMB-THETA-FORCED-COLUMNS | claim | proved / partial | Given the simplex subspace of dimension h, take each active coordinate as a functional and each inactive coordinate of its adjacency image as a functional. For a nonzero parameter the excluded active and included inactive columns span its annihilator for every reading support. | [combinatorics/THETA_UNIVERSAL_POOLS.md](combinatorics/THETA_UNIVERSAL_POOLS.md): Section 2, active vertices and annihilators; [../unpublished/universal-binary-codes/main.tex](../unpublished/universal-binary-codes/main.tex): lem:force |
 
@@ -139431,6 +139477,7 @@ For zero-offset pools at 431 the good even subproducts have the full labelled in
 - **GAP-COMB-CT-FIXED-COUNTING-HEIGHT** (mathematical; open): For k=binom(t,2), can one fixed ordered list of t vertices with O(k) bits per prime realize every actual first pairing matrix among the first O(2^k) eligible primes, with quantitative pointwise balance? The exact matching at the counting bound chooses vertices as a function of the sampled prime.
 - **GAP-COMB-THETA-UNSELECTED-LIMIT** (mathematical; open): Can d/n tend to ∏_{j≥1}(1−2^(1−2j)) at positive lower rate with O(√n) fixed primes, one coefficient per coordinate and the exact uniform limiting law on the whole negative three-cycle family?
 - **GAP-COMB-INTERLACE-UNIVERSAL-DIVISORS** (mathematical; open): In the all-good case for m≥5, are the two-primary invariant factors over the even-product field determined by m alone? Formula (19) uses additional readings over proper subfields.
+- **GAP-COMB-UBC-PFAFFIAN-SELECTION** (mathematical; open): In the one-moving-prime model with m=O(√n), positive lower rate and bounded orders ≤s, is c≥j√(2k)−o(√k) necessary at limiting distance strictly above Eₛ,ⱼ up to Uⱼ of S9, for arbitrary supports and selection? In particular resolve the bands immediately above 105/256 and 3885/8192 for third bits without the affine input hypothesis.
 
 Tracked obligations from the catalogue:
 
@@ -139456,6 +139503,7 @@ Tracked obligations from the catalogue:
 - **GAP-COMB-CT-FIXED-COUNTING-HEIGHT — mathematical; open.** [For k=binom(t,2), can one fixed ordered list of t vertices with O(k) bits per prime realize every actual first pairing matrix among the first O(2^k) eligible primes, with quantitative pointwise balance? The exact matching at the counting bound chooses vertices as a function of the sampled prime.](combinatorics/COMPLETE_PAIRING_HEIGHTS.md)
 - **GAP-COMB-THETA-UNSELECTED-LIMIT — mathematical; open.** [Can d/n tend to ∏_{j≥1}(1−2^(1−2j)) at positive lower rate with O(√n) fixed primes, one coefficient per coordinate and the exact uniform limiting law on the whole negative three-cycle family?](combinatorics/THETA_BALANCED_PFAFFIANS.md)
 - **GAP-COMB-INTERLACE-UNIVERSAL-DIVISORS — mathematical; open.** [In the all-good case for m≥5, are the two-primary invariant factors over the even-product field determined by m alone? Formula (19) uses additional readings over proper subfields.](combinatorics/ARITHMETIC_INTERLACE.md)
+- **GAP-COMB-UBC-PFAFFIAN-SELECTION — mathematical; open.** [In the one-moving-prime model with m=O(√n), positive lower rate and bounded orders ≤s, is c≥j√(2k)−o(√k) necessary at limiting distance strictly above Eₛ,ⱼ up to Uⱼ of S9, for arbitrary supports and selection? In particular resolve the bands immediately above 105/256 and 3885/8192 for third bits without the affine input hypothesis.](combinatorics/THETA_SELECTION.md)
 
 ## Formal verification
 

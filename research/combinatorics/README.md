@@ -108,6 +108,9 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Distance and exact densities for random restricted Grassmann codes | Internal result | proved | [Source](THETA_SELECTION.md) |
 | Sharp selection cost above three eighths | Internal result | proved | [Source](THETA_SELECTION.md) |
 | Selection on the Gilbert–Varshamov curve approaching one half | Internal result | proved | [Source](THETA_SELECTION.md) |
+| Sharp selection costs on random Pfaffian restrictions | Internal result | proved | [Source](THETA_SELECTION.md) |
+| Universal intervals of sharp cost for higher coefficient bits | Internal result | proved | [Source](THETA_SELECTION.md) |
+| Sharp third-bit costs under affine restrictions with further selection | Internal result | proved | [Source](THETA_SELECTION.md) |
 | Explicit prime bounds for every binary matrix on a common pool | Internal result | proved | [Source](MINOR_HEIGHTS.md) |
 | Relative accuracy under arbitrary affine conditioning at a finite cutoff | Internal result | proved | [Source](MINOR_HEIGHTS.md) |
 | Sharp prime and coefficient bit lengths at optimal minor order | Internal result | proved | [Source](MINOR_HEIGHTS.md) |
@@ -348,7 +351,7 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | One positive rate for all fixed Pfaffian orders without rejection | Internal result | proved | [Source](THETA_BALANCED_PFAFFIANS.md) |
 | Sharp distance ceilings and the cost of shared helper rows | Internal result | proved | [Source](THETA_BALANCED_PFAFFIANS.md) |
 
-**Computed obligations:** 22 unresolved; 3 resolved within their exact scope.
+**Computed obligations:** 23 unresolved; 3 resolved within their exact scope.
 
 
 Scope limits:
@@ -413,6 +416,7 @@ Scope limits:
 - Shortening a six-variable bent family gives a general position liminf exponent above 0.21367980292. The length-47 construction gives 0.20901816672 separately. The new unweighted cutoff is impossible at length 14 and size 128. At length 16 and size 256 the cutoff of 7928 remains open. Quadratic encoders attain limsup rate at least 47/225.
 - On every negative three-cycle prime at 431, eight translations per four-space attain limiting relative distance 105/256 at rate 1/128. Every fixed order s≥2 attains Δₛ at rate 2⁻²¹ with a square-root pool. The infinite product is the supremum. Attainment is proved with any diverging multiplier on √n, and remains open with a bounded multiplier.
 - For zero-offset pools at 431 the good even subproducts have the full labelled interlace law. More than three quarters implies all. The typical fraction has a Gaussian limit after rescaling. At full qualification the multiquadratic group has binary length m·2^(m−1) for m≥2. The invariant-factor formula uses proper-subfield data, with a uniform list through four primes.
+- For single higher bits with one moving prime and O(√n) fixed primes, random restrictions cost j√(2k) to leading order between successive rank probabilities at the rates of S6. Third bits cost one unit above 105/256 and two above 3885/8192 through the next threshold under S10. A common pair realizes planes, so general third bits reach 63/128 at two units. S9 gives unconditional sharp intervals. The intervening bands remain open for arbitrary selectors.
 
 Tracked obligations (computed states):
 
@@ -438,5 +442,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [For k=binom(t,2), can one fixed ordered list of t vertices with O(k) bits per prime realize every actual first pairing matrix among the first O(2^k) eligible primes, with quantitative pointwise balance? The exact matching at the counting bound chooses vertices as a function of the sampled prime.](COMPLETE_PAIRING_HEIGHTS.md) — GAP-COMB-CT-FIXED-COUNTING-HEIGHT
 - **mathematical / open:** [Can d/n tend to ∏_{j≥1}(1−2^(1−2j)) at positive lower rate with O(√n) fixed primes, one coefficient per coordinate and the exact uniform limiting law on the whole negative three-cycle family?](THETA_BALANCED_PFAFFIANS.md) — GAP-COMB-THETA-UNSELECTED-LIMIT
 - **mathematical / open:** [In the all-good case for m≥5, are the two-primary invariant factors over the even-product field determined by m alone? Formula (19) uses additional readings over proper subfields.](ARITHMETIC_INTERLACE.md) — GAP-COMB-INTERLACE-UNIVERSAL-DIVISORS
+- **mathematical / open:** [In the one-moving-prime model with m=O(√n), positive lower rate and bounded orders ≤s, is c≥j√(2k)−o(√k) necessary at limiting distance strictly above Eₛ,ⱼ up to Uⱼ of S9, for arbitrary supports and selection? In particular resolve the bands immediately above 105/256 and 3885/8192 for third bits without the affine input hypothesis.](THETA_SELECTION.md) — GAP-COMB-UBC-PFAFFIAN-SELECTION
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.
