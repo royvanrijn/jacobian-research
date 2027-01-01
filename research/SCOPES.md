@@ -72064,7 +72064,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 480 open; 108 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 481 open; 108 proved / discharged.
 
 **Authored scope assessment:** The primitive elliptic period detects the genus-nine product modulo the rank-one normal class. For every g ≥ 2 the periods give full rank modulo tautological classes. Cohomological modularity gives the elliptic Noether–Lefschetz dimension. The level-one Satake bound gives a basis of W_{2g−2}H^{2g−2}(A_g,Q) and shows restriction from intersection cohomology is an isomorphism in that degree. Independent mathematical review remains open.
 
@@ -72787,6 +72787,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** At 431, for the nonedge 13,137 and any other nonedge in P₁, one infinite sequence supports every finite second-pairing word with a shared varying prime. Two increasing sequences realize any countable binary matrix. A stop gives rank zero and two-primary group (ℤ/4)². Survival allows a zero coefficient. Near-uniform absolute frequencies hold along common subsequences on a selected sequence. The base −91 gives every countable graph on one sequence.
 
 **Authored scope assessment:** The four-prime second pairing encodes all countable binary matrices throughout the height construction. Selecting between each base and its −7 twist also gives every countable graph on one sequence for a positive lower proportion by height. Only the normalized central valuations use a general BSD input. A zero bit allows a zero central value.
+
+**Authored scope assessment:** Every height output, including the optional −7 twist, has the signed uniform pairing, simultaneous Pfaffians and universal binary linear codes. With the accepted corank-zero converse a single integral weight-3/2 form per curve reads all linear codes at indices mᵥ q². Squarefree digits reading the actual Pfaffians use the separate relative two-part comparison.
 
 **Authored scope assessment:** A positive lower proportion of curves by height realize every countable graph on subsequences of one prime sequence. Each pair twist has rank zero and Sha[2∞] trivial on edges or (ℤ/2)² on nonedges. Differences of first pairings are uniform on a prescribed row. Two candidate bases suffice for finite graphs by induced Ramsey, and four suffice for countable graphs by Milliken’s tree theorem. The prescribed base and row problems at 431 remain separate.
 
@@ -118964,6 +118966,78 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Uses Theorem 1.1 at rank zero and rank equality for vanishing. Sutherland reports eight successful StrongBSD checks with two author patches. No local formal replay or formal verification of this application.
 
+### ARITH-HECKE-HEIGHT-SIGNED-PAIRINGS
+
+[Uniform signed first pairings on the height family](arithmetic/HECKE_PFAFFIANS_HEIGHT.md)
+
+**Exact scope:** For each height output and its optional −7 twist, signed three-cycle primes preserve all marked graph kernels and give compatible changes of first pairings. On an edgeless m-set all pair entries are uniform in each compatible fixed progression. One can choose the vertices so every support has exactly the corresponding principal matrix. The negative family has absolute prime density 1/6.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The switched lines persist at 3 and 5. Check split and inert induced conditions separately at every multiplicative prime. Commutators prescribe the later and earlier insertions. No central values.
+
+### ARITH-HECKE-HEIGHT-PFAFFIAN-CODES
+
+[Every binary linear code and simultaneous Cassels–Tate Pfaffians by height](arithmetic/HECKE_PFAFFIANS_HEIGHT.md)
+
+**Exact scope:** A positive lower proportion of rational curves by naive height support all principal Pfaffian tests on one moving negative three-cycle prime. The pairing on any plane can be read on one twist. For h≥2 at most 6h+1 fixed primes suffice for every linear code of dimension at most h with 2h+1 factors per test. Affine selection on entries also gives Boolean maps.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The first pairing radical is the image of four-Selmer. Helpers impose annihilators while preserving the common form. The zero column uses the dimension test. The uniform law fixes the finite pool before taking the limit.
+
+### ARITH-HECKE-HEIGHT-THETA-RATIOS
+
+[One integral weight-3/2 form per height output and exact ratios](arithmetic/HECKE_PFAFFIANS_HEIGHT.md)
+
+**Exact scope:** For each height output G, also after the optional −7 twist, there is one integral cusp form on Γ₁(32 rad(N_G)²). Each admissible negative sign type has primitive content on squarefree indices and squared coefficient ratios equal the corresponding ratios of central values divided by real minimal periods. Uses the accepted corank-zero converse. No two-part leading coefficient assumed.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use Theorem B behind Theorem 9.2 with l=1, phase removal by residue, the integral neighbour recurrence and nonvanishing at a reference in each type. No eigenvector claim for the assembled series.
+
+### ARITH-HECKE-HEIGHT-SQUAREFREE-BITS
+
+[Squarefree coefficient Pfaffians and universal codes under relative two-part comparison](arithmetic/HECKE_PFAFFIANS_HEIGHT.md)
+
+**Exact scope:** Under the December rank-zero elliptic quotient or strong elliptic BSD, 2v₂(c(n)) equals the fresh Tamagawa exponent plus full two-primary Selmer length on every admissible squarefree index. Three- and five-prime bits give entries and quadratic Pfaffians, simultaneously in every size. One form per curve reads all binary linear codes by height. For at least four labels the raw matrix has sharp prime density 1/6.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** OpenAI elliptic quotient, 25 December 2026, Theorem 1.8 (open).
+
+**Conditional assumptions:** OpenAI elliptic quotient, 25 December 2026, Theorem 1.8.
+
+**Verification limits:** Apply the quotient only to geometrically isomorphic finite-length rank-zero twists. The old 2^s cancels. Content makes the reference odd. This route remains conditional. No formal replay.
+
+### ARITH-HECKE-HEIGHT-SQUARE-CODES
+
+[Universal coefficient coding by height with one moving prime squared](arithmetic/HECKE_PFAFFIANS_HEIGHT.md)
+
+**Exact scope:** For a positive lower proportion of rational elliptic curves, one integral weight-3/2 form supports all binary linear codes. For each h a fixed multiplier table and a common digit read every binary linear functional on a uniform h-bit input from c(mᵥ q²) on a prime set of absolute density 1/6. Uses the accepted corank-zero converse without a leading-term input.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Good three-cycle factors preserve zero two-Selmer. The neighbour recurrence and separate ramification normalize the finite table. The moving prime is squared, the prime set differs from the negative family and the size of the padding is unbounded by this argument.
+
 ### ARITH-HECKE-TWO-DIFFERENCE-ROW
 
 [Simultaneous differences of first Cassels–Tate pairings on a prime row](arithmetic/HECKE_TWO_HEIGHT.md)
@@ -133713,6 +133787,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-RADO-COMMON-BUDGET** (mathematical; open): For each fixed finite graph on primes 13 modulo 3448, is there a bound depending only on those primes for the number of admissible three-cycle factors of one common m realizing every assignment of positive heights on the nonedges in (4), with d_ij=1?
 - **GAP-ARITH-HECKE-RADO-HEIGHT-VALUES** (mathematical; open): Can the full central-value Rado graph on all transposition primes be proved for a positive lower proportion of rational elliptic curves by naive height without assuming a general rank-zero two-part formula?
 - **GAP-ARITH-HECKE-FOUR-HEIGHT-VALUES** (mathematical; open): Can the four-prime matrix and graph constructions give normalized central valuations 4 versus at least 6 for a positive lower proportion of rational elliptic curves by height without general BSD?
+- **GAP-ARITH-HECKE-HEIGHT-PFAFFIAN-COMPARISON** (mathematical; open): Can the squarefree two-adic length identity (8) be proved on a positive lower proportion of the height outputs without assuming general BSD or its relative quotient formula?
 - **GAP-ARITH-HECKE-CENTRAL-VALUATION-SUM** (mathematical; proved / discharged): At 431, uniformly on the central λ fibres and for bounded normalized finite valuation on the even lattice, the absolute local errors summed over all groups at the same valuation tend to zero in the normalization of (9). This is (15), proved in the wider ranges of (17).
 - **GAP-ARITH-HECKE-HIGHER-SELMER-DETECTS-TORSION** (mathematical; proved / discharged): For a number field, full residual S3 and Galois isomorphism at 2^k but not 2^(k+1), k>=2, prove failure of 2^k-Selmer near-companionship. Includes k=2 outside the rationals.
 - **VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS** (verification; open): Independently review the strict lower lifts in (1), Morgan’s support at height one, and the finite averaging argument, including orthogonal lifts in (3) and the projection of each Fourier character for a list of curves with prescribed nonzero histories. No independent or external review is recorded.
@@ -134136,6 +134211,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-RADO-PRIME-COLOURS — mathematical; open.** [Can every finite symmetric array of nonnegative off-diagonal integers k_ij occur with normalized valuation 2k_ij at all bare pair twists D=p_i p_j, using distinct primes 13 modulo 3448 and no auxiliary factors?](arithmetic/HECKE_RADO_COLOURS.md)
 - **GAP-ARITH-HECKE-RADO-HEIGHT-VALUES — mathematical; open.** [Can the full central-value Rado graph on all transposition primes be proved for a positive lower proportion of rational elliptic curves by naive height without assuming a general rank-zero two-part formula?](arithmetic/HECKE_RADO_FAMILY.md)
 - **GAP-ARITH-HECKE-FOUR-HEIGHT-VALUES — mathematical; open.** [Can the four-prime matrix and graph constructions give normalized central valuations 4 versus at least 6 for a positive lower proportion of rational elliptic curves by height without general BSD?](arithmetic/HECKE_FOUR_HEIGHT.md)
+- **GAP-ARITH-HECKE-HEIGHT-PFAFFIAN-COMPARISON — mathematical; open.** [Can the squarefree two-adic length identity (8) be proved on a positive lower proportion of the height outputs without assuming general BSD or its relative quotient formula?](arithmetic/HECKE_PFAFFIANS_HEIGHT.md)
 - **VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS — verification; open.** [Independently review the strict lower lifts in (1), Morgan’s support at height one, and the finite averaging argument, including orthogonal lifts in (3) and the projection of each Fourier character for a list of curves with prescribed nonzero histories. No independent or external review is recorded.](arithmetic/HECKE_TWO_POWER_SELMER_NEAR_COMPANIONS.md)
 - **VERIFY-ARITH-HECKE-CYCLIC-TWO-POWER-NEAR-COMPANIONS — verification; open.** [Independently audit the cyclic cubic proof, especially the ray quotient, conditional translation on successive radicals, change of marking, strict self-comparison and bounded losses at the three-prime block.](arithmetic/HECKE_CYCLIC_CUBIC_SELMER.md)
 - **VERIFY-ARITH-HECKE-REDUCIBLE-SELMER — verification; open.** [Independently audit the reciprocal arrays, bounded losses through the auxiliary prime pool, adjoint identity, constrained completions, extra radical spaces and final matrix rank argument.](arithmetic/HECKE_REDUCIBLE_HIGHER_SELMER.md)

@@ -173811,6 +173811,161 @@
           ]
         },
         {
+          "id": "ARITH-HECKE-HEIGHT-SIGNED-PAIRINGS",
+          "title": "Uniform signed first pairings on the height family",
+          "state": "proved",
+          "scope": "For each height output and its optional −7 twist, signed three-cycle primes preserve all marked graph kernels and give compatible changes of first pairings. On an edgeless m-set all pair entries are uniform in each compatible fixed progression. One can choose the vertices so every support has exactly the corresponding principal matrix. The negative family has absolute prime density 1/6.",
+          "canonical_source": "arithmetic/HECKE_PFAFFIANS_HEIGHT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The switched lines persist at 3 and 5. Check split and inert induced conditions separately at every multiplicative prime. Commutators prescribe the later and earlier insertions. No central values.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_PFAFFIANS_HEIGHT.md",
+              "sha256": "488b7a369c4e169742a2626b68ecfc71cd0980fde979b43fd431b8de693935be",
+              "locator": "Theorem 1 and Section 1, (1)–(3), including all three insertion orders"
+            },
+            {
+              "path": "arithmetic/HECKE_FOUR_HEIGHT.md",
+              "sha256": "91ffe1bc8505ad10fc4064b2bad379bc2d53bb86c10768f2d650e40d452aad06",
+              "locator": "Section 1, old conditions for both bases"
+            },
+            {
+              "path": "arithmetic/HECKE_SHA_PROGRAMMING.md",
+              "sha256": "845196116ed6ba17b8e7322ef4e35f54fb7743ae5cf14ffadf5e252720a05629",
+              "locator": "Local comparison (5)–(6) and conjugation"
+            },
+            {
+              "path": "combinatorics/THETA_THREE_CYCLES.md",
+              "sha256": "65191618d8e424429706c790e75cd92d7f18b85c2dbd57063b5e10616c473320",
+              "locator": "Signed three-cycle twists, (2) and the joint distribution at 431"
+            },
+            {
+              "path": "combinatorics/ONE_PRIME_PFAFFIANS.md",
+              "sha256": "862edd5bada1e3c67770ee184b4149b8d5c42d0da759f4853b13ffd95a26c51e",
+              "locator": "Independent changes at a third vertex, induction adapted in Section 1"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-HEIGHT-PFAFFIAN-CODES",
+          "title": "Every binary linear code and simultaneous Cassels–Tate Pfaffians by height",
+          "state": "proved",
+          "scope": "A positive lower proportion of rational curves by naive height support all principal Pfaffian tests on one moving negative three-cycle prime. The pairing on any plane can be read on one twist. For h≥2 at most 6h+1 fixed primes suffice for every linear code of dimension at most h with 2h+1 factors per test. Affine selection on entries also gives Boolean maps.",
+          "canonical_source": "arithmetic/HECKE_PFAFFIANS_HEIGHT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The first pairing radical is the image of four-Selmer. Helpers impose annihilators while preserving the common form. The zero column uses the dimension test. The uniform law fixes the finite pool before taking the limit.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_PFAFFIANS_HEIGHT.md",
+              "sha256": "488b7a369c4e169742a2626b68ecfc71cd0980fde979b43fd431b8de693935be",
+              "locator": "Theorem 2, helper insertions, hyperplane list and affine path construction"
+            },
+            {
+              "path": "combinatorics/THETA_GRAPH.md",
+              "sha256": "886738aecc18baac3674c94f79f43f234be527ede692c456721c614759a36625",
+              "locator": "One varying prime, hyperplane spanning list"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-HEIGHT-THETA-RATIOS",
+          "title": "One integral weight-3/2 form per height output and exact ratios",
+          "state": "proved",
+          "scope": "For each height output G, also after the optional −7 twist, there is one integral cusp form on Γ₁(32 rad(N_G)²). Each admissible negative sign type has primitive content on squarefree indices and squared coefficient ratios equal the corresponding ratios of central values divided by real minimal periods. Uses the accepted corank-zero converse. No two-part leading coefficient assumed.",
+          "canonical_source": "arithmetic/HECKE_PFAFFIANS_HEIGHT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Use Theorem B behind Theorem 9.2 with l=1, phase removal by residue, the integral neighbour recurrence and nonvanishing at a reference in each type. No eigenvector claim for the assembled series.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_PFAFFIANS_HEIGHT.md",
+              "sha256": "488b7a369c4e169742a2626b68ecfc71cd0980fde979b43fd431b8de693935be",
+              "locator": "Theorem 3 and Section 3, (5)–(7), signs, projection, content and single constituent"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-HEIGHT-SQUAREFREE-BITS",
+          "title": "Squarefree coefficient Pfaffians and universal codes under relative two-part comparison",
+          "state": "proved",
+          "scope": "Under the December rank-zero elliptic quotient or strong elliptic BSD, 2v₂(c(n)) equals the fresh Tamagawa exponent plus full two-primary Selmer length on every admissible squarefree index. Three- and five-prime bits give entries and quadratic Pfaffians, simultaneously in every size. One form per curve reads all binary linear codes by height. For at least four labels the raw matrix has sharp prime density 1/6.",
+          "canonical_source": "arithmetic/HECKE_PFAFFIANS_HEIGHT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Apply the quotient only to geometrically isomorphic finite-length rank-zero twists. The old 2^s cancels. Content makes the reference odd. This route remains conditional. No formal replay.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_PFAFFIANS_HEIGHT.md",
+              "sha256": "488b7a369c4e169742a2626b68ecfc71cd0980fde979b43fd431b8de693935be",
+              "locator": "Theorem 4, Section 4, (8)–(10) and the split-prime obstruction"
+            },
+            {
+              "path": "arithmetic/HECKE_FOUR_HEIGHT.md",
+              "sha256": "91ffe1bc8505ad10fc4064b2bad379bc2d53bb86c10768f2d650e40d452aad06",
+              "locator": "Section 5, normalization of the absolute alternative"
+            },
+            {
+              "path": "combinatorics/THETA_THREE_CYCLES.md",
+              "sha256": "65191618d8e424429706c790e75cd92d7f18b85c2dbd57063b5e10616c473320",
+              "locator": "Sharp prime density and split-prime obstruction adapted in Section 4"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-HECKE-HEIGHT-SQUARE-CODES",
+          "title": "Universal coefficient coding by height with one moving prime squared",
+          "state": "proved",
+          "scope": "For a positive lower proportion of rational elliptic curves, one integral weight-3/2 form supports all binary linear codes. For each h a fixed multiplier table and a common digit read every binary linear functional on a uniform h-bit input from c(mᵥ q²) on a prime set of absolute density 1/6. Uses the accepted corank-zero converse without a leading-term input.",
+          "canonical_source": "arithmetic/HECKE_PFAFFIANS_HEIGHT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Good three-cycle factors preserve zero two-Selmer. The neighbour recurrence and separate ramification normalize the finite table. The moving prime is squared, the prime set differs from the negative family and the size of the padding is unbounded by this argument.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_PFAFFIANS_HEIGHT.md",
+              "sha256": "488b7a369c4e169742a2626b68ecfc71cd0980fde979b43fd431b8de693935be",
+              "locator": "Theorem 5, (11)–(12), simultaneous padding and independence over the four-division field"
+            }
+          ]
+        },
+        {
           "id": "ARITH-HECKE-TWO-DIFFERENCE-ROW",
           "title": "Simultaneous differences of first Cassels–Tate pairings on a prime row",
           "state": "proved",
@@ -198455,6 +198610,12 @@
           "source": "arithmetic/HECKE_FOUR_HEIGHT.md"
         },
         {
+          "node": "GAP-ARITH-HECKE-HEIGHT-PFAFFIAN-COMPARISON",
+          "kind": "mathematical",
+          "question": "Can the squarefree two-adic length identity (8) be proved on a positive lower proportion of the height outputs without assuming general BSD or its relative quotient formula?",
+          "source": "arithmetic/HECKE_PFAFFIANS_HEIGHT.md"
+        },
+        {
           "node": "VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS",
           "kind": "verification",
           "question": "Independently review the strict lower lifts in (1), Morgan’s support at height one, and the finite averaging argument, including orthogonal lifts in (3) and the projection of each Fourier character for a list of curves with prescribed nonzero histories. No independent or external review is recorded.",
@@ -200167,6 +200328,7 @@
         "With four transposition factors at 431 and an old nonedge a,b, the second stopping event and survival past it each have relative upper density at least 1/64 except possibly at one third vertex per first type. At least two of 73,181,193 work for 13,137. The individual spin formula gives density 1/4 at r=2 under the short character sum conjecture, including for 181. Unconditional infinitude there remains open.",
         "At 431, for the nonedge 13,137 and any other nonedge in P₁, one infinite sequence supports every finite second-pairing word with a shared varying prime. Two increasing sequences realize any countable binary matrix. A stop gives rank zero and two-primary group (ℤ/4)². Survival allows a zero coefficient. Near-uniform absolute frequencies hold along common subsequences on a selected sequence. The base −91 gives every countable graph on one sequence.",
         "The four-prime second pairing encodes all countable binary matrices throughout the height construction. Selecting between each base and its −7 twist also gives every countable graph on one sequence for a positive lower proportion by height. Only the normalized central valuations use a general BSD input. A zero bit allows a zero central value.",
+        "Every height output, including the optional −7 twist, has the signed uniform pairing, simultaneous Pfaffians and universal binary linear codes. With the accepted corank-zero converse a single integral weight-3/2 form per curve reads all linear codes at indices mᵥ q². Squarefree digits reading the actual Pfaffians use the separate relative two-part comparison.",
         "A positive lower proportion of curves by height realize every countable graph on subsequences of one prime sequence. Each pair twist has rank zero and Sha[2∞] trivial on edges or (ℤ/2)² on nonedges. Differences of first pairings are uniform on a prescribed row. Two candidate bases suffice for finite graphs by induced Ramsey, and four suffice for countable graphs by Milliken’s tree theorem. The prescribed base and row problems at 431 remain separate.",
         "For every finite real polynomial certificate in Wang v2 Proposition 7.1, the integrated cost on a concentric copy of scale t is 42t^9. The loss on E star is at least 6π/715, and at least (6π/715)(12/17)^(9/2) survives removing all dominant shapes and their reflections. These are method bounds. Internal written argument using six-slot symmetry and an explicit spherical integral. No optimality claim, independent review or formal verification.",
         "Every concentric chamber deletion of width u in [0,1] leaves a genuine joint sixth moment on all real shifts. With Wang v2 symmetry, trace, support and projection tests (P2)–(P3), a filtered positive representation allows the larger deficit 557223601558/27572864474169. Even all nonnegative sextics together with these tests cannot force 42. Whether they can improve on the polynomial ceiling 42−6π/715 remains open. Internal written proof with exact polynomial integration and a rational quadrature check. No zeta upper bound, independent replay, formal verification or external review.",
@@ -200537,6 +200699,7 @@
         "GAP-ARITH-HECKE-RADO-COMMON-BUDGET",
         "GAP-ARITH-HECKE-RADO-HEIGHT-VALUES",
         "GAP-ARITH-HECKE-FOUR-HEIGHT-VALUES",
+        "GAP-ARITH-HECKE-HEIGHT-PFAFFIAN-COMPARISON",
         "GAP-ARITH-HECKE-CENTRAL-VALUATION-SUM",
         "GAP-ARITH-HECKE-HIGHER-SELMER-DETECTS-TORSION",
         "VERIFY-ARITH-HECKE-TWO-POWER-NEAR-COMPANIONS",
@@ -564745,6 +564908,45 @@
         "next_action": "Obtain a two-part comparison on a positive proportion of the selected bases and their required twists, or prove the two thresholds directly. A unit test alone does not distinguish them."
       },
       {
+        "id": "EXT-HECKE-SIROLLI-TORNARIA-THETA",
+        "title": "Sirolli–Tornaría theta series for nonsquare level",
+        "scope": "For a weight-two newform of trivial character and odd nonsquare level over Q, a negative type satisfying (9.1) has a weight-3/2 lift with (9.3) at fundamental discriminants. Theorem B allows auxiliary l=1 for a matching definite order when the base central value is nonzero. Use the quaternionic eigenline, local weight formulas and absolute square, without assuming rational coefficients or a common scale across types.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/sirolli-tornaria-2107.04483v2.pdf",
+            "sha256": "c2abc936cc36124bac1ba12ce28876e700c5a7494bcdaf1bbb4b48c91fc837ed",
+            "locator": "Theorems A, B and 9.2, (9.1)–(9.3), pp. 2–4 and 24–25. Proposition 2.3 and (2.7), (3.1), (3.4)–(3.5), (4.5), Remark 4.10, (4.13), (5.2), (5.10), Remark 5.14, §6 before Lemma 6.7 and the proof on pp. 18–19."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "GAP-ARITH-HECKE-HEIGHT-PFAFFIAN-COMPARISON",
+        "title": "Squarefree coefficient digits by height without a leading-term input",
+        "scope": "Can the squarefree two-adic length identity (8) be proved on a positive lower proportion of the height outputs without assuming general BSD or its relative quotient formula?",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "mathematical_obligation",
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_PFAFFIANS_HEIGHT.md",
+            "sha256": "488b7a369c4e169742a2626b68ecfc71cd0980fde979b43fd431b8de693935be",
+            "locator": "Open question (Squarefree comparison without a leading-term input)."
+          }
+        ],
+        "next_action": "Show the two-adic discrepancy is constant on finite-length twists of each local type. For just the Pfaffian bit, prove the valuation floor and its equality criterion in (10). The rank converse and square-index coding do not provide this comparison."
+      },
+      {
         "id": "EXT-HECKE-NEAR-COMPANION-SUFFICIENCY",
         "title": "One extra power of two suffices for near-companionship",
         "scope": "Mazur–Rubin, arXiv:1203.0620 §7.3 Theorem 7.12 (print 7.13), p=2. A Galois isomorphism at 2^(k+1) gives 2^k-Selmer near-companionship over every finite extension of the number field. Only the base field is needed here.",
@@ -885985,6 +886187,126 @@
         "assessment": "Use rank equality and finiteness, then apply (1.1) with empty regulator at rank zero."
       },
       {
+        "id": "RULE-ARITH-HECKE-HEIGHT-SIGNED-PAIRINGS",
+        "premises": [
+          "ARITH-HECKE-RADO-FAMILY-HEIGHT",
+          "ARITH-HECKE-RADO-FAMILY-TYPES",
+          "EXT-HECKE-RADO-TATE-CUBIC",
+          "EXT-HECKE-RADO-UNCHANGED-PLACES",
+          "EXT-HECKE-SHA-TWIST-LINES",
+          "EXT-HECKE-ISOTROPIC-SWITCH",
+          "EXT-HECKE-CT-SUM-INTERSECTION",
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "EXT-HECKE-ELLIPTIC-ALTERNATION",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-HEIGHT-SIGNED-PAIRINGS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_PFAFFIANS_HEIGHT.md",
+          "sha256": "488b7a369c4e169742a2626b68ecfc71cd0980fde979b43fd431b8de693935be",
+          "locator": "Theorem 1 and Section 1, (1)–(3), including all three insertion orders"
+        },
+        "assessment": "The switched lines persist at 3 and 5. Check split and inert induced conditions separately at every multiplicative prime. Commutators prescribe the later and earlier insertions. No central values."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-HEIGHT-PFAFFIAN-CODES",
+        "premises": [
+          "ARITH-HECKE-HEIGHT-SIGNED-PAIRINGS",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-CT-SUM-INTERSECTION"
+        ],
+        "conclusion": "ARITH-HECKE-HEIGHT-PFAFFIAN-CODES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_PFAFFIANS_HEIGHT.md",
+          "sha256": "488b7a369c4e169742a2626b68ecfc71cd0980fde979b43fd431b8de693935be",
+          "locator": "Theorem 2, helper insertions, hyperplane list and affine path construction"
+        },
+        "assessment": "The first pairing radical is the image of four-Selmer. Helpers impose annihilators while preserving the common form. The zero column uses the dimension test. The uniform law fixes the finite pool before taking the limit."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-HEIGHT-THETA-RATIOS",
+        "premises": [
+          "ARITH-HECKE-HEIGHT-SIGNED-PAIRINGS",
+          "EXT-HECKE-SIROLLI-TORNARIA-THETA",
+          "EXT-ABC-RATIONAL-ELLIPTIC-MODULARITY",
+          "EXT-Q-ELLIPTIC-ALL-PRIME-SELMER-PARITY",
+          "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
+          "EXT-HECKE-SHA-KATO",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-HEIGHT-THETA-RATIOS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_PFAFFIANS_HEIGHT.md",
+          "sha256": "488b7a369c4e169742a2626b68ecfc71cd0980fde979b43fd431b8de693935be",
+          "locator": "Theorem 3 and Section 3, (5)–(7), signs, projection, content and single constituent"
+        },
+        "assessment": "Use Theorem B behind Theorem 9.2 with l=1, phase removal by residue, the integral neighbour recurrence and nonvanishing at a reference in each type. No eigenvector claim for the assembled series."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-HEIGHT-SQUAREFREE-BITS",
+        "premises": [
+          "ARITH-HECKE-HEIGHT-PFAFFIAN-CODES",
+          "ARITH-HECKE-HEIGHT-THETA-RATIOS",
+          "EXT-HECKE-RADO-TATE-CUBIC",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-ARITH-OPENAI-ELLIPTIC-QUOTIENT"
+        ],
+        "conclusion": "ARITH-HECKE-HEIGHT-SQUAREFREE-BITS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_PFAFFIANS_HEIGHT.md",
+          "sha256": "488b7a369c4e169742a2626b68ecfc71cd0980fde979b43fd431b8de693935be",
+          "locator": "Theorem 4, Section 4, (8)–(10) and the split-prime obstruction"
+        },
+        "assessment": "Apply the quotient only to geometrically isomorphic finite-length rank-zero twists. The old 2^s cancels. Content makes the reference odd. This route remains conditional. No formal replay."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-HEIGHT-SQUAREFREE-BITS-BSD",
+        "premises": [
+          "ARITH-HECKE-HEIGHT-PFAFFIAN-CODES",
+          "ARITH-HECKE-HEIGHT-THETA-RATIOS",
+          "EXT-HECKE-RADO-TATE-CUBIC",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-ARITH-OPENAI-STRONG-ELLIPTIC-BSD"
+        ],
+        "conclusion": "ARITH-HECKE-HEIGHT-SQUAREFREE-BITS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_PFAFFIANS_HEIGHT.md",
+          "sha256": "488b7a369c4e169742a2626b68ecfc71cd0980fde979b43fd431b8de693935be",
+          "locator": "Theorem 4, Section 4, (8)–(10) and the split-prime obstruction"
+        },
+        "assessment": "Divide the two rank-zero specializations of the full leading-term formula to obtain (9). This route retains the December strong elliptic assumption."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-HEIGHT-SQUARE-CODES",
+        "premises": [
+          "ARITH-HECKE-HEIGHT-THETA-RATIOS",
+          "ARITH-HECKE-HEIGHT-SIGNED-PAIRINGS",
+          "EXT-CM-SERRE-TATE-GOOD-REDUCTION",
+          "EXT-ARITH-LONG-ELLIPTIC-FROBENIUS",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-HEIGHT-SQUARE-CODES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_PFAFFIANS_HEIGHT.md",
+          "sha256": "488b7a369c4e169742a2626b68ecfc71cd0980fde979b43fd431b8de693935be",
+          "locator": "Theorem 5, (11)–(12), simultaneous padding and independence over the four-division field"
+        },
+        "assessment": "Good three-cycle factors preserve zero two-Selmer. The neighbour recurrence and separate ramification normalize the finite table. The moving prime is squared, the prime set differs from the negative family and the size of the padding is unbounded by this argument."
+      },
+      {
         "id": "RULE-ARITH-HECKE-TWO-DIFFERENCE-ROW",
         "premises": [
           "ARITH-HECKE-RADO-FAMILY-HEIGHT",
@@ -949292,6 +949614,14 @@
                 "EXT-Q-ELLIPTIC-ALL-PRIME-SELMER-PARITY",
                 "ARITH-HECKE-DYADIC-LOG-PRIME-TOWER"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_PFAFFIANS_HEIGHT.md",
+              "locator": "Section 3, Theorem 1.4 at 2 fixes the base sign",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-HEIGHT-THETA-RATIOS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -951633,6 +951963,16 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_PFAFFIANS_HEIGHT.md",
+              "locator": "Sections 1, 3 and 5, Theorem 3.1 applied to finite Galois quotients",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-HEIGHT-SIGNED-PAIRINGS",
+                "ARITH-HECKE-HEIGHT-THETA-RATIOS",
+                "ARITH-HECKE-HEIGHT-SQUARE-CODES"
               ]
             }
           ],
@@ -977073,6 +977413,14 @@
                 "EXT-ARITH-MILNE-WEIL-ABELIAN-FROBENIUS-BOUNDS",
                 "EXT-ARITH-LONG-ELLIPTIC-FROBENIUS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_PFAFFIANS_HEIGHT.md",
+              "locator": "Section 5, elliptic Frobenius polynomial at good odd primes on the 2-adic Tate module",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-HEIGHT-SQUARE-CODES"
+              ]
             }
           ],
           "resource_type": "book",
@@ -993946,6 +994294,14 @@
                 "ARITH-SERRE-MARKED-SUPPORT-ORBIT",
                 "ARITH-SERRE-MARKED-SUPPORT-FAMILIES"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_PFAFFIANS_HEIGHT.md",
+              "locator": "Section 5, good reduction at odd primes implies unramified four-division field",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-HEIGHT-SQUARE-CODES"
+              ]
             }
           ],
           "local_sources": [
@@ -1003673,6 +1004029,14 @@
               "nodes": [
                 "ARITH-HECKE-WATKINS-DEFINITE-FORMS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_PFAFFIANS_HEIGHT.md",
+              "locator": "Section 3, Theorem A for all rational twists",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-HEIGHT-THETA-RATIOS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1008092,6 +1008456,15 @@
                 "EXT-CREMONA-TWO-ISOGENY-SQUAREFREE-DIVISOR-RANK",
                 "ARITH-LONG-ODD-DEGREE-EXCLUSION"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_PFAFFIANS_HEIGHT.md",
+              "locator": "Sections 1 and 4, §3.2 steps 19–37 for I₁ and the distinct-root cubic",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-HEIGHT-SIGNED-PAIRINGS",
+                "ARITH-HECKE-HEIGHT-SQUAREFREE-BITS"
+              ]
             }
           ]
         },
@@ -1011277,6 +1011650,15 @@
                 "COMB-CT-SIGNED-THREE-CYCLES",
                 "COMB-THETA-THREE-CYCLE-DENSITY"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_PFAFFIANS_HEIGHT.md",
+              "locator": "Sections 1 and 4, Lemmas 2.10 and 2.11 on old and split local conditions",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-HEIGHT-SIGNED-PAIRINGS",
+                "ARITH-HECKE-HEIGHT-SQUAREFREE-BITS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1014341,6 +1014723,16 @@
                 "ARITH-HECKE-DYADIC-ANALYTIC-MOMENTS",
                 "ARITH-HECKE-DYADIC-SUBPOWER-MOMENTS",
                 "ARITH-HECKE-DYADIC-JOINT-ZEROS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_PFAFFIANS_HEIGHT.md",
+              "locator": "Sections 3–5, accepted Theorem 1.1 at p=2 and full Selmer corank zero",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-HEIGHT-THETA-RATIOS",
+                "ARITH-HECKE-HEIGHT-SQUAREFREE-BITS",
+                "ARITH-HECKE-HEIGHT-SQUARE-CODES"
               ]
             }
           ],
@@ -1039519,6 +1039911,14 @@
               "nodes": [
                 "ARITH-UBC-ORDINARY-RATIO"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_PFAFFIANS_HEIGHT.md",
+              "locator": "Section 3, §14.1 and Corollary 14.3 over Q for nonzero central values",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-HEIGHT-THETA-RATIOS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1039897,6 +1040297,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "COMB-CT-SIGNED-THREE-CYCLES"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_PFAFFIANS_HEIGHT.md",
+              "locator": "Section 1, local transverse line from Lemmas 3.7, 5.2, 5.4 and Proposition 5.9",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-HEIGHT-SIGNED-PAIRINGS"
               ]
             }
           ],
@@ -1041451,6 +1041859,15 @@
                 "COMB-THETA-THREE-CYCLE-PFAFFIANS",
                 "COMB-THETA-THREE-CYCLE-DENSITY"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_PFAFFIANS_HEIGHT.md",
+              "locator": "Sections 1–2, Definition 3.2 and Theorem 1.3 with Example 1.4",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-HEIGHT-SIGNED-PAIRINGS",
+                "ARITH-HECKE-HEIGHT-PFAFFIAN-CODES"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1041965,6 +1042382,15 @@
               "nodes": [
                 "ARITH-HECKE-SHA-PROGRAMMING",
                 "ARITH-HECKE-FOUR-EXCEPTIONS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_PFAFFIANS_HEIGHT.md",
+              "locator": "Sections 1–2, elliptic alternation on common lines and planes",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-HEIGHT-SIGNED-PAIRINGS",
+                "ARITH-HECKE-HEIGHT-PFAFFIAN-CODES"
               ]
             }
           ],
@@ -1045563,6 +1045989,51 @@
               "nodes": [
                 "ARITH-HECKE-SHA-SHAPE-SPINS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_PFAFFIANS_HEIGHT.md",
+              "locator": "Sections 1–2, Example 4.6, (8.2)–(8.4) and Theorem 8.4 for simultaneous insertions",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-HEIGHT-SIGNED-PAIRINGS",
+                "ARITH-HECKE-HEIGHT-PFAFFIAN-CODES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HECKE-SIROLLI-TORNARIA-2107-04483",
+          "title": "Effective construction of Hilbert modular forms of half-integral weight",
+          "citation": "Nicolás Sirolli and Gonzalo Tornaría, arXiv:2107.04483v2, 13 October 2022, Theorems B and 9.2.",
+          "identifiers": {
+            "arxiv": "2107.04483v2"
+          },
+          "urls": [
+            "https://arxiv.org/abs/2107.04483",
+            "https://arxiv.org/pdf/2107.04483v2",
+            "https://arxiv.org/pdf/2107.04483"
+          ],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/sirolli-tornaria-2107.04483v2.pdf",
+              "sha256": "c2abc936cc36124bac1ba12ce28876e700c5a7494bcdaf1bbb4b48c91fc837ed",
+              "locator": "Theorems A, B and 9.2, (9.1)–(9.3), pp. 2–4 and 24–25. Proposition 2.3 and (2.7), (3.1), (3.4)–(3.5), (4.5), Remark 4.10, (4.13), (5.2), (5.10), Remark 5.14, §6 before Lemma 6.7 and the proof on pp. 18–19."
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected the type, level, weight functions, lift, eigenline, proof of Theorem B and specialization. Use u=−1 for negative indices by (2.7), as in Remark 5.14. No replay of the underlying Waldspurger theorem.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_PFAFFIANS_HEIGHT.md",
+              "locator": "Theorems A, B and 9.2, (9.1)–(9.3), pp. 2–4 and 24–25. Proposition 2.3 and (2.7), (3.1), (3.4)–(3.5), (4.5), Remark 4.10, (4.13), (5.2), (5.10), Remark 5.14, §6 before Lemma 6.7 and the proof on pp. 18–19.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-SIROLLI-TORNARIA-THETA",
+                "ARITH-HECKE-HEIGHT-THETA-RATIOS",
+                "ARITH-HECKE-HEIGHT-SQUARE-CODES"
+              ]
             }
           ]
         },
@@ -1046477,6 +1046948,16 @@
               "nodes": [
                 "EXT-ARITH-OPENAI-STRONG-ELLIPTIC-BSD",
                 "ARITH-HECKE-DYADIC-SIGNED-BROAD"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_PFAFFIANS_HEIGHT.md",
+              "locator": "Section 4, Theorem 1.8 on rank-zero pairs, alternatively Theorem 1.1, both conditional",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-HEIGHT-SQUAREFREE-BITS",
+                "EXT-ARITH-OPENAI-ELLIPTIC-QUOTIENT",
+                "EXT-ARITH-OPENAI-STRONG-ELLIPTIC-BSD"
               ]
             }
           ]
@@ -1465962,6 +1466443,118 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "arithmetic/HECKE_PFAFFIANS_HEIGHT.md",
+          "sha256": "488b7a369c4e169742a2626b68ecfc71cd0980fde979b43fd431b8de693935be",
+          "role": "proof",
+          "claims": [
+            "ARITH-HECKE-HEIGHT-SIGNED-PAIRINGS",
+            "ARITH-HECKE-HEIGHT-PFAFFIAN-CODES",
+            "ARITH-HECKE-HEIGHT-THETA-RATIOS",
+            "ARITH-HECKE-HEIGHT-SQUAREFREE-BITS",
+            "ARITH-HECKE-HEIGHT-SQUARE-CODES"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-RADO-FAMILY-HEIGHT",
+            "ARITH-HECKE-RADO-FAMILY-TYPES",
+            "EXT-HECKE-RADO-TATE-CUBIC",
+            "EXT-HECKE-RADO-UNCHANGED-PLACES",
+            "EXT-HECKE-SHA-TWIST-LINES",
+            "EXT-HECKE-ISOTROPIC-SWITCH",
+            "EXT-HECKE-CT-SUM-INTERSECTION",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "EXT-HECKE-ELLIPTIC-ALTERNATION",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "EXT-HECKE-SIROLLI-TORNARIA-THETA",
+            "EXT-ABC-RATIONAL-ELLIPTIC-MODULARITY",
+            "EXT-Q-ELLIPTIC-ALL-PRIME-SELMER-PARITY",
+            "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
+            "EXT-HECKE-SHA-KATO",
+            "EXT-ARITH-OPENAI-ELLIPTIC-QUOTIENT",
+            "EXT-ARITH-OPENAI-STRONG-ELLIPTIC-BSD",
+            "EXT-CM-SERRE-TATE-GOOD-REDUCTION",
+            "EXT-ARITH-LONG-ELLIPTIC-FROBENIUS"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-HEIGHT-PFAFFIAN-COMPARISON"
+          ],
+          "explanation": "Height transfer of signed first pairings, simultaneous tests, integral theta ratios, relative squarefree comparison and separate prime-square coding.",
+          "statements": [
+            {
+              "locator": "Theorem 1 (Signed uniformity and simultaneous restrictions).",
+              "kind": "theorem",
+              "line": 65,
+              "title": "Theorem 1 (Signed uniformity and simultaneous restrictions).",
+              "nodes": [
+                "ARITH-HECKE-HEIGHT-SIGNED-PAIRINGS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 2 (Simultaneous Pfaffians and planes by height).",
+              "kind": "theorem",
+              "line": 275,
+              "title": "Theorem 2 (Simultaneous Pfaffians and planes by height).",
+              "nodes": [
+                "ARITH-HECKE-HEIGHT-PFAFFIAN-CODES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 3 (An integral form and its ratios).",
+              "kind": "theorem",
+              "line": 371,
+              "title": "Theorem 3 (An integral form and its ratios).",
+              "nodes": [
+                "ARITH-HECKE-HEIGHT-THETA-RATIOS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 4 (Relative comparison and coefficient readings).",
+              "kind": "theorem",
+              "line": 667,
+              "title": "Theorem 4 (Relative comparison and coefficient readings).",
+              "nodes": [
+                "ARITH-HECKE-HEIGHT-SQUAREFREE-BITS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question (Squarefree comparison without a leading-term input).",
+              "kind": "open question",
+              "line": 787,
+              "title": "Open question (Squarefree comparison without a leading-term input).",
+              "nodes": [
+                "GAP-ARITH-HECKE-HEIGHT-PFAFFIAN-COMPARISON"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 5 (One common digit without the quotient formula).",
+              "kind": "theorem",
+              "line": 810,
+              "title": "Theorem 5 (One common digit without the quotient formula).",
+              "nodes": [
+                "ARITH-HECKE-HEIGHT-SQUARE-CODES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/sources/sirolli-tornaria-2107.04483v2.pdf",
+          "sha256": "c2abc936cc36124bac1ba12ce28876e700c5a7494bcdaf1bbb4b48c91fc837ed",
+          "role": "imported-source",
+          "claims": [
+            "EXT-HECKE-SIROLLI-TORNARIA-THETA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Sirolli–Tornaría v2. Theorem 9.2, its construction and the phase of the local weights.",
+          "statements": []
         },
         {
           "path": "arithmetic/HECKE_FOUR_QUARTER.md",

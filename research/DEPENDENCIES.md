@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 25318 claim/source nodes, 19901 implication rules and 157 documented equivalence components. conditional: 314; falsified: 55; open: 1059; proved: 23890.
+The graph contains 25325 claim/source nodes, 19907 implication rules and 157 documented equivalence components. conditional: 315; falsified: 55; open: 1060; proved: 23895.
 
-The complete endpoint inventory contains 1274 records. Curated topic obligation lists omit 162 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 1275 records. Curated topic obligation lists omit 162 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -37,11 +37,11 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Factorial moments and rigidity | 207 | 84 | 2 | 121 | 34 | 34 |
 | Dixmier and Weyl algebras | 33 | 8 | 2 | 23 | 1 | 11 |
 | Meridional rank | 26 | 3 | 3 | 20 | 4 | 4 |
-| Arithmetic fibres, discriminants and restricted-prime sums | 713 | 156 | 3 | 554 | 72 | 341 |
+| Arithmetic fibres, discriminants and restricted-prime sums | 714 | 156 | 3 | 555 | 72 | 342 |
 | Combinatorics | 29 | 1 | 4 | 24 | 3 | 13 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
 | Set theory and determinacy | 6 | 0 | 0 | 6 | 0 | 3 |
-| **Distinct endpoints** | 1274 | 321 | 34 | 919 | 162 | 519 |
+| **Distinct endpoints** | 1275 | 321 | 34 | 920 | 162 | 520 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -9327,7 +9327,7 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 2 conditional; 2 falsified; 480 open; 108 proved / discharged.
+**Computed obligation progress:** 2 conditional; 2 falsified; 481 open; 108 proved / discharged.
 
 **Authored scope assessment:** The primitive elliptic period detects the genus-nine product modulo the rank-one normal class. For every g ≥ 2 the periods give full rank modulo tautological classes. Cohomological modularity gives the elliptic Noether–Lefschetz dimension. The level-one Satake bound gives a basis of W_{2g−2}H^{2g−2}(A_g,Q) and shows restriction from intersection cohomology is an isomorphism in that degree. Independent mathematical review remains open.
 
@@ -10050,6 +10050,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 **Authored scope assessment:** At 431, for the nonedge 13,137 and any other nonedge in P₁, one infinite sequence supports every finite second-pairing word with a shared varying prime. Two increasing sequences realize any countable binary matrix. A stop gives rank zero and two-primary group (ℤ/4)². Survival allows a zero coefficient. Near-uniform absolute frequencies hold along common subsequences on a selected sequence. The base −91 gives every countable graph on one sequence.
 
 **Authored scope assessment:** The four-prime second pairing encodes all countable binary matrices throughout the height construction. Selecting between each base and its −7 twist also gives every countable graph on one sequence for a positive lower proportion by height. Only the normalized central valuations use a general BSD input. A zero bit allows a zero central value.
+
+**Authored scope assessment:** Every height output, including the optional −7 twist, has the signed uniform pairing, simultaneous Pfaffians and universal binary linear codes. With the accepted corank-zero converse a single integral weight-3/2 form per curve reads all linear codes at indices mᵥ q². Squarefree digits reading the actual Pfaffians use the separate relative two-part comparison.
 
 **Authored scope assessment:** A positive lower proportion of curves by height realize every countable graph on subsequences of one prime sequence. Each pair twist has rank zero and Sha[2∞] trivial on edges or (ℤ/2)² on nonedges. Differences of first pairings are uniform on a prescribed row. Two candidate bases suffice for finite graphs by induced Ramsey, and four suffice for countable graphs by Milliken’s tree theorem. The prescribed base and row problems at 431 remain separate.
 
@@ -13369,6 +13371,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-FOUR-OPPOSITE-BASES](arithmetic/HECKE_FOUR_HEIGHT.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-FOUR-HEIGHT-GRAPHS](arithmetic/HECKE_FOUR_HEIGHT.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-FOUR-HEIGHT-VALUES](arithmetic/HECKE_FOUR_HEIGHT.md) | conditional | partial | OpenAI strong elliptic BSD, 25 December 2026, Theorem 1.1 (open) |
+| [ARITH-HECKE-HEIGHT-SIGNED-PAIRINGS](arithmetic/HECKE_PFAFFIANS_HEIGHT.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-HEIGHT-PFAFFIAN-CODES](arithmetic/HECKE_PFAFFIANS_HEIGHT.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-HEIGHT-THETA-RATIOS](arithmetic/HECKE_PFAFFIANS_HEIGHT.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-HEIGHT-SQUAREFREE-BITS](arithmetic/HECKE_PFAFFIANS_HEIGHT.md) | conditional | partial | OpenAI elliptic quotient, 25 December 2026, Theorem 1.8 (open) |
+| [ARITH-HECKE-HEIGHT-SQUARE-CODES](arithmetic/HECKE_PFAFFIANS_HEIGHT.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-TWO-DIFFERENCE-ROW](arithmetic/HECKE_TWO_HEIGHT.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-TWO-HEIGHT-FINITE](arithmetic/HECKE_TWO_HEIGHT.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-TWO-FOUR-BASES](arithmetic/HECKE_TWO_HEIGHT.md) | proved | partial | none in declared routes |
@@ -14258,6 +14265,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | GAP-ARITH-HECKE-FOUR-HEIGHT-VALUES | mathematical | open | partial | Can the four-prime matrix and graph constructions give normalized central valuations 4 versus at least 6 for a positive lower proportion of rational elliptic curves by height without general BSD? | GAP-ARITH-HECKE-FOUR-HEIGHT-VALUES (open) |
 | GAP-ARITH-HECKE-FOUR-OPTIMAL-BITS | mathematical | open | partial | Determine the optimal leading coefficients limsup b₂(m)/m and limsup b₃(m)/m for increasing vertex primes at −91. Does each equal one? The coefficient 4 for continuing quarter-sized choices under (4) alone need not be optimal for arithmetic embeddings. | GAP-ARITH-HECKE-FOUR-OPTIMAL-BITS (open) |
 | GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT | mathematical | open | partial | Among rational elliptic curves by naive height, does a positive lower proportion have odd squarefree conductor, good ordinary reduction at two, S3 image, negative minimal discriminant with odd bad valuations and 1+dim B_2<4? Does the analogous bound hold for some fixed layer n? | GAP-ARITH-HECKE-GREENBERG-TWO-HEIGHT (open) |
+| GAP-ARITH-HECKE-HEIGHT-PFAFFIAN-COMPARISON | mathematical | open | partial | Can the squarefree two-adic length identity (8) be proved on a positive lower proportion of the height outputs without assuming general BSD or its relative quotient formula? | GAP-ARITH-HECKE-HEIGHT-PFAFFIAN-COMPARISON (open) |
 | GAP-ARITH-HECKE-HIDDEN-ODD-ROWS | mathematical | open | partial | Determine whether the odd harmonic prime shifts in the optimal permutation test cross the scan threshold with nonvanishing probability for the actual 431 graph in the typical conductor range, without the short character sum hypothesis. | GAP-ARITH-HECKE-HIDDEN-ODD-ROWS (open) |
 | GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS | mathematical | open | partial | Prove infinitude and half-density of both second bits on the first-zero admissible primes of the first opposite 431 plane without a short-sum hypothesis. Decide finite governability unconditionally and determine the first failure distribution at all heights. | GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS (open) |
 | GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY | mathematical | open | partial | For the 431 and 228442499 Kummer surface, prove density in the full Brauer–Manin set or find a further obstruction. Both complete diagonals, infinity and one fixed set of full local factors of natural prime density one are covered. Can the omitted places also be included? | GAP-ARITH-HECKE-KUMMER-431-ADELIC-DENSITY (open) |
@@ -15311,7 +15319,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (9633 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (9640 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
