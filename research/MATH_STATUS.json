@@ -205424,6 +205424,76 @@
           ]
         },
         {
+          "id": "COMB-BINARY-27-UPPER",
+          "title": "At most 168 binary words of length 27 and minimum distance twelve",
+          "state": "proved",
+          "scope": "Every binary code of length 27 with minimum distance at least twelve has size at most 168. Equivalently A(26,11) = A(27,12) ≤ 168.",
+          "canonical_source": "combinatorics/BINARY_SLICES.md",
+          "checker": "combinatorics/replay/binary_slices.py",
+          "artifact_hash": "sha256:fc99322b35cedacbf4cf7471e58230a4d22525a111ca5fc3f5d601b34a9a154e",
+          "evidence": [
+            "combinatorics/replay/binary_slices.py",
+            "combinatorics/replay/binary_moments.py"
+          ],
+          "proof_type": "written with finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal integer replay of 144 degree lists and 3,375 budgets. Opposite slices leave 161 cases before the final link tests. No independent review, formal verification or priority determination.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/BINARY_SLICES.md",
+              "sha256": "7bdd16d10f800a0497fd74df2d0952f4ccafceef161cf03727b081fcd1f8f4f8",
+              "locator": "Theorem (Length 27) through Short sums and the last links"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Maximum size of a binary code",
+              "sense": "upper",
+              "domain": "Length 27, minimum distance at least 12",
+              "units": "words",
+              "value": 168
+            },
+            {
+              "quantity": "Maximum size of a binary code",
+              "sense": "upper",
+              "domain": "Length 26, minimum distance at least 11",
+              "units": "words",
+              "value": 168
+            }
+          ]
+        },
+        {
+          "id": "COMB-BINARY-23-FIVE-CLASSES",
+          "title": "Five possible column classes at 149 words",
+          "state": "proved",
+          "scope": "At length 23, size 149 and minimum distance at least ten, a normalized even binary code can have 0, 1, 2, 22 or 23 column sign sums equal to one modulo eight. This necessary condition leaves the size question open.",
+          "canonical_source": "combinatorics/BINARY_SLICES.md",
+          "checker": "combinatorics/replay/binary_slices.py",
+          "artifact_hash": "sha256:fc99322b35cedacbf4cf7471e58230a4d22525a111ca5fc3f5d601b34a9a154e",
+          "evidence": [
+            "combinatorics/replay/binary_slices.py",
+            "combinatorics/replay/binary_moments.py"
+          ],
+          "proof_type": "written with finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal integer search on switching, triple cells and displacement costs rules out 3, 19, 20 and 21 after the earlier nine-class restriction. No independent replay or external review.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/BINARY_SLICES.md",
+              "sha256": "7bdd16d10f800a0497fd74df2d0952f4ccafceef161cf03727b081fcd1f8f4f8",
+              "locator": "Theorem (Five classes) through What remains at size 149"
+            }
+          ]
+        },
+        {
           "checker": "combinatorics/replay/check_extension.py",
           "artifact_hash": "sha256:ceb0e5447f7b099bc2307a0278be17ded37d162ac434b6d0db2da7d5e3c4ddd0",
           "independent_replay": false,
@@ -210539,7 +210609,7 @@
         "Reusing columns as rows gives uniform exact two-primary groups at every rate below 1−H₂(δ) with at most 2√n+O(1) primes and four factors per data twist. This uses edges among moving primes and 2(n−k)+O(√n) affine equations. Pairings on auxiliary twists at ones change the conditional mass from 2^(−Z) to 2^(−n) in the pivot-ordered iterated limit.",
         "At length 22 three inequivalent codes of size 64 and distance ten match the unrestricted lower record and exceed the linear distance bound of nine. In the original prime classes with five factors allowed, the ranks 9, 10 and 11 examples require 7, 11 and 13 five-factor readings respectively.",
         "At length 22 and minimum distance ten, 64 to 80 words remain possible for the maximum. Weighted triangles and odd column products exclude size 81. The construction question at size 65 remains open.",
-        "At sizes 149 and 169 for the (23,10) and (27,12) entries, signed projections restrict the column residues. At (27,12) all 27 normalized sign sums must equal one modulo eight. Neither size is excluded.",
+        "At length 27 and minimum distance twelve, opposite slices and pair congruences exclude 169 words, giving an upper bound of 168. At length 23 and distance ten, size 149 remains open in the five normalized column classes 0, 1, 2, 22 and 23.",
         "At length 23 the unrestricted upper bound for minimum distance ten is 149. The formal 128-word distribution (1,74,22,14,17) would force trivial translation kernel and at least eight common words at distances divisible by four for every distance-12 or distance-16 pair. Neither its realizability nor the unrestricted size-128 question is settled.",
         "At binary length 23 and distance at least ten, 64 words is the exact maximum if the translation kernel has dimension at least four. For uniform quadratic outputs, dimension at least two suffices.",
         "Each of the three length-22 examples has covering radius eight, ruling out a distance-ten extension preserving all 64 projected words at length 23. At length 22 and distance nine, allowing a single-mask quadratic change to the third example gives a maximum of 76 words.",
@@ -592142,9 +592212,60 @@
             "path": "combinatorics/BINARY_MOMENTS.md",
             "sha256": "8ba77e1ba33f0729217712d62074135bee6c35cc05ac88a88c38891959f1de14",
             "locator": "Open question (Length 23) and Bounding the number of marks"
+          },
+          {
+            "path": "combinatorics/BINARY_SLICES.md",
+            "sha256": "7bdd16d10f800a0497fd74df2d0952f4ccafceef161cf03727b081fcd1f8f4f8",
+            "locator": "What remains at size 149"
           }
         ],
-        "next_action": "Impose the signed equations at actual rows using the same single, pair and triple sums throughout. The surviving normalized column classes are 0–3 and 19–23. A consistent residue class alone gives no code."
+        "next_action": "Impose simultaneous link equations on the surviving profiles in normalized column classes 0, 1, 2, 22 and 23. A profile passing the opposite-slice tests alone gives no code."
+      },
+      {
+        "id": "SRC-COMB-BINARY-27-SLICES",
+        "title": "Coverage of degree lists and opposite slices",
+        "scope": "The integer constraints (1) through (7) for 169 normalized rows with all singleton sums one modulo eight have no surviving budget. The enumeration checks 7,848 final link cases.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/BINARY_SLICES.md",
+            "sha256": "7bdd16d10f800a0497fd74df2d0952f4ccafceef161cf03727b081fcd1f8f4f8",
+            "locator": "From characters to opposite slices through Short sums and the last links"
+          },
+          {
+            "path": "combinatorics/replay/binary_slices.py",
+            "sha256": "fc99322b35cedacbf4cf7471e58230a4d22525a111ca5fc3f5d601b34a9a154e",
+            "locator": "even_lists, pair_cost, slice_cases, link_cost, generate27 and controls"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-COMB-BINARY-23-MIXED",
+        "title": "Coverage of four mixed column classes",
+        "scope": "At size 149, equations (5), (8) and (9) with the switching and mask bounds exclude classes 3, 19, 20 and 21. The counts before the terminal comparisons are 65, 0, 3 and 100.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/BINARY_SLICES.md",
+            "sha256": "7bdd16d10f800a0497fd74df2d0952f4ccafceef161cf03727b081fcd1f8f4f8",
+            "locator": "Length 23 through Finishing four classes"
+          },
+          {
+            "path": "combinatorics/replay/binary_slices.py",
+            "sha256": "fc99322b35cedacbf4cf7471e58230a4d22525a111ca5fc3f5d601b34a9a154e",
+            "locator": "wedges, switched, mixed, masses, small_three, large_class and generate23"
+          }
+        ],
+        "evidence_type": "exact_certificate"
       },
       {
         "id": "SRC-COMB-FIVE-KERNEL-TEST",
@@ -904877,6 +904998,38 @@
         "assessment": "Normalization preserves even row weights. The excesses exceed the two cubic slacks of 32,560 and 18,144 respectively, excluding the stated classes."
       },
       {
+        "id": "RULE-COMB-BINARY-27-UPPER",
+        "premises": [
+          "COMB-BINARY-ODD-MOMENTS",
+          "SRC-COMB-BINARY-27-SLICES"
+        ],
+        "conclusion": "COMB-BINARY-27-UPPER",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/BINARY_SLICES.md",
+          "sha256": "7bdd16d10f800a0497fd74df2d0952f4ccafceef161cf03727b081fcd1f8f4f8",
+          "locator": "Theorem (Length 27), From characters to opposite slices and Short sums and the last links"
+        },
+        "assessment": "Select 169 rows and normalize by parity. Every column sum is one modulo eight by the earlier restriction. The degree, slice and link bounds exclude all remaining budgets."
+      },
+      {
+        "id": "RULE-COMB-BINARY-23-FIVE-CLASSES",
+        "premises": [
+          "COMB-BINARY-ODD-MOMENTS",
+          "SRC-COMB-BINARY-23-MIXED"
+        ],
+        "conclusion": "COMB-BINARY-23-FIVE-CLASSES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/BINARY_SLICES.md",
+          "sha256": "7bdd16d10f800a0497fd74df2d0952f4ccafceef161cf03727b081fcd1f8f4f8",
+          "locator": "Theorem (Five classes) and Finishing four classes"
+        },
+        "assessment": "The mixed-profile tests remove four of the nine column classes permitted by the earlier restriction."
+      },
+      {
         "id": "RULE-COMB-SEVEN-EXTENSION",
         "premises": [
           "COMB-FIVE-22"
@@ -1072670,6 +1072823,14 @@
                 "COMB-BINARY-22-EIGHTY",
                 "COMB-BINARY-ODD-MOMENTS"
               ]
+            },
+            {
+              "path": "combinatorics/BINARY_SLICES.md",
+              "locator": "Opening comparison",
+              "role": "context",
+              "nodes": [
+                "COMB-BINARY-27-UPPER"
+              ]
             }
           ]
         },
@@ -1072686,7 +1072847,7 @@
           "verification": "source_read",
           "resource_type": "paper",
           "title_status": "source_title",
-          "verification_basis": "The definition and Table 1 give 47 at length 21 and 84 at length 22 for minimum distance ten. The first number guides the heuristic split range only.",
+          "verification_basis": "The definition and Table 1 give 47 at length 21 and 84 at length 22 for minimum distance ten. The first number guides the heuristic split range only. Proposition 1 and Table 1 also give the quadruple comparison at length 27 and minimum distance twelve.",
           "uses": [
             {
               "path": "combinatorics/BINARY_22_UPPER.md",
@@ -1072712,6 +1072873,14 @@
               "role": "context",
               "nodes": [
                 "COMB-BINARY-22-EIGHTY"
+              ]
+            },
+            {
+              "path": "combinatorics/BINARY_SLICES.md",
+              "locator": "Opening comparison",
+              "role": "context",
+              "nodes": [
+                "COMB-BINARY-27-UPPER"
               ]
             }
           ]
@@ -1468398,6 +1468567,63 @@
           "dependencies": [],
           "gaps": [],
           "explanation": "Optional floating point search followed by exact coverage tests. The retained multipliers suffice without the search.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/BINARY_SLICES.md",
+          "sha256": "7bdd16d10f800a0497fd74df2d0952f4ccafceef161cf03727b081fcd1f8f4f8",
+          "role": "proof",
+          "claims": [
+            "SRC-COMB-BINARY-27-SLICES",
+            "SRC-COMB-BINARY-23-MIXED",
+            "COMB-BINARY-27-UPPER",
+            "COMB-BINARY-23-FIVE-CLASSES"
+          ],
+          "dependencies": [
+            "COMB-BINARY-ODD-MOMENTS"
+          ],
+          "gaps": [
+            "GAP-COMB-BINARY-23-149"
+          ],
+          "explanation": "Opposite slices exclude 169 words at length 27. Mixed classes narrow length 23.",
+          "statements": [
+            {
+              "locator": "Theorem (Length 27).** Every binary code of length 27 and minimum",
+              "kind": "theorem",
+              "line": 2,
+              "title": "Theorem (Length 27).** Every binary code of length 27 and minimum",
+              "nodes": [
+                "COMB-BINARY-27-UPPER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Five classes).** In a normalized even binary code of size",
+              "kind": "theorem",
+              "line": 263,
+              "title": "Theorem (Five classes).** In a normalized even binary code of size",
+              "nodes": [
+                "COMB-BINARY-23-FIVE-CLASSES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/binary_slices.py",
+          "sha256": "fc99322b35cedacbf4cf7471e58230a4d22525a111ca5fc3f5d601b34a9a154e",
+          "role": "evidence",
+          "claims": [
+            "SRC-COMB-BINARY-27-SLICES",
+            "SRC-COMB-BINARY-23-MIXED",
+            "COMB-BINARY-27-UPPER",
+            "COMB-BINARY-23-FIVE-CLASSES"
+          ],
+          "dependencies": [
+            "COMB-BINARY-ODD-MOMENTS"
+          ],
+          "gaps": [],
+          "explanation": "Exact generation, profile bounds and exhaustive small graph controls.",
           "statements": []
         },
         {

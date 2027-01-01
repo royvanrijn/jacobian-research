@@ -134344,7 +134344,7 @@ At length 22 three inequivalent codes of size 64 and distance ten match the unre
 
 At length 22 and minimum distance ten, 64 to 80 words remain possible for the maximum. Weighted triangles and odd column products exclude size 81. The construction question at size 65 remains open.
 
-At sizes 149 and 169 for the (23,10) and (27,12) entries, signed projections restrict the column residues. At (27,12) all 27 normalized sign sums must equal one modulo eight. Neither size is excluded.
+At length 27 and minimum distance twelve, opposite slices and pair congruences exclude 169 words, giving an upper bound of 168. At length 23 and distance ten, size 149 remains open in the five normalized column classes 0, 1, 2, 22 and 23.
 
 At length 23 the unrestricted upper bound for minimum distance ten is 149. The formal 128-word distribution (1,74,22,14,17) would force trivial translation kernel and at least eight common words at distances divisible by four for every distance-12 or distance-16 pair. Neither its realizability nor the unrestricted size-128 question is settled.
 
@@ -136313,6 +136313,34 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal exact integer bounds on marked triples and signed projection costs. Neither existence question is settled. No independent replay or external review.
+
+### COMB-BINARY-27-UPPER
+
+[At most 168 binary words of length 27 and minimum distance twelve](combinatorics/BINARY_SLICES.md)
+
+**Exact scope:** Every binary code of length 27 with minimum distance at least twelve has size at most 168. Equivalently A(26,11) = A(27,12) ≤ 168.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal integer replay of 144 degree lists and 3,375 budgets. Opposite slices leave 161 cases before the final link tests. No independent review, formal verification or priority determination.
+
+### COMB-BINARY-23-FIVE-CLASSES
+
+[Five possible column classes at 149 words](combinatorics/BINARY_SLICES.md)
+
+**Exact scope:** At length 23, size 149 and minimum distance at least ten, a normalized even binary code can have 0, 1, 2, 22 or 23 column sign sums equal to one modulo eight. This necessary condition leaves the size question open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal integer search on switching, triple cells and displacement costs rules out 3, 19, 20 and 21 after the earlier nine-class restriction. No independent replay or external review.
 
 ### COMB-SEVEN-EXTENSION
 

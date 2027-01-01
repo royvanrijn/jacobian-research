@@ -145,6 +145,8 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Common neighbours and repeated differences in the 128-word profile | Internal result | proved | [Source](BINARY_23_UPPER.md) |
 | At most 80 binary words of length 22 and minimum distance ten | Unpublished; independent review pending | proved | [Source](../../unpublished/binary-distance-ten/README.md) |
 | Column congruences at sizes 149 and 169 | Internal result | proved | [Source](BINARY_MOMENTS.md) |
+| At most 168 binary words of length 27 and minimum distance twelve | Internal result | proved | [Source](BINARY_SLICES.md) |
+| Five possible column classes at 149 words | Internal result | proved | [Source](BINARY_SLICES.md) |
 | Covering radii and a sharp limit on extensions of the length-22 examples | Internal result | proved | [Source](SEVEN_BIT_CODES.md) |
 | At least nine nonlinear coordinates in the even seven-bit problem with trivial kernel | Internal result | proved | [Source](SEVEN_BIT_CODES.md) |
 | Exact two-primary Tate–Shafarevich group patterns with four prime factors | Internal result | proved | [Source](SEVEN_BIT_CODES.md) |
@@ -328,7 +330,7 @@ Scope limits:
 - Reusing columns as rows gives uniform exact two-primary groups at every rate below 1−H₂(δ) with at most 2√n+O(1) primes and four factors per data twist. This uses edges among moving primes and 2(n−k)+O(√n) affine equations. Pairings on auxiliary twists at ones change the conditional mass from 2^(−Z) to 2^(−n) in the pivot-ordered iterated limit.
 - At length 22 three inequivalent codes of size 64 and distance ten match the unrestricted lower record and exceed the linear distance bound of nine. In the original prime classes with five factors allowed, the ranks 9, 10 and 11 examples require 7, 11 and 13 five-factor readings respectively.
 - At length 22 and minimum distance ten, 64 to 80 words remain possible for the maximum. Weighted triangles and odd column products exclude size 81. The construction question at size 65 remains open.
-- At sizes 149 and 169 for the (23,10) and (27,12) entries, signed projections restrict the column residues. At (27,12) all 27 normalized sign sums must equal one modulo eight. Neither size is excluded.
+- At length 27 and minimum distance twelve, opposite slices and pair congruences exclude 169 words, giving an upper bound of 168. At length 23 and distance ten, size 149 remains open in the five normalized column classes 0, 1, 2, 22 and 23.
 - At length 23 the unrestricted upper bound for minimum distance ten is 149. The formal 128-word distribution (1,74,22,14,17) would force trivial translation kernel and at least eight common words at distances divisible by four for every distance-12 or distance-16 pair. Neither its realizability nor the unrestricted size-128 question is settled.
 - At binary length 23 and distance at least ten, 64 words is the exact maximum if the translation kernel has dimension at least four. For uniform quadratic outputs, dimension at least two suffices.
 - Each of the three length-22 examples has covering radius eight, ruling out a distance-ten extension preserving all 64 projected words at length 23. At length 22 and distance nine, allowing a single-mask quadratic change to the third example gives a maximum of 76 words.

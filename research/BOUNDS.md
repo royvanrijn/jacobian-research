@@ -1695,6 +1695,8 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | COMB-BINARY-23-PROFILE | proved | Multiplicity of a fixed difference | Binary length 23, size 128 with counts 1,74,22,14,17 at 0,10,12,14,16 and difference weight 16 | upper: 42 |  |
 | COMB-BINARY-22-EIGHTY | proved | Maximum size of a binary code | Length 22, minimum distance at least 10 | upper: 80 |  |
 | COMB-BINARY-22-EIGHTY | proved | Maximum size of a binary code | Length 21, minimum distance at least 9 | upper: 80 |  |
+| COMB-BINARY-27-UPPER | proved | Maximum size of a binary code | Length 27, minimum distance at least 12 | upper: 168 |  |
+| COMB-BINARY-27-UPPER | proved | Maximum size of a binary code | Length 26, minimum distance at least 11 | upper: 168 |  |
 | COMB-SEVEN-EXTENSION | proved | Covering radius | Each of the three displayed binary (22,64,10) codes | exact: 8 |  |
 | COMB-SEVEN-EXTENSION | proved | Maximum code size | Binary length 23 and distance at least ten containing a displayed 64-word code with any one position appended | exact: 64 |  |
 | COMB-SEVEN-EXTENSION | proved | Maximum code size | Binary length 23 and distance at least ten containing 64 words whose projections are quadratic functions of six bits agreeing with f₂ on at least 41 labelled inputs | exact: 76 |  |
