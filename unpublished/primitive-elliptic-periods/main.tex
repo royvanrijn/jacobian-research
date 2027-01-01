@@ -7,7 +7,7 @@
 \usepackage[colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=ink]{hyperref}
 \hypersetup{pdftitle={Elliptic Noether-Lefschetz classes and the pure cohomology of A\string_g in degree 2g-2},pdfauthor={Roy van Rijn},
   pdfsubject={Lowest weight cohomology of the moduli space of principally polarized abelian varieties},
-  pdfkeywords={Noether-Lefschetz cycles, Siegel modular varieties, modular symbols, Hecke operators, intersection cohomology}}
+  pdfkeywords={Noether-Lefschetz cycles, Siegel modular varieties, modular symbols, Hecke operators, intersection cohomology, Chow groups}}
 \newtheorem{theorem}{Theorem}
 \newtheorem{lemma}[theorem]{Lemma}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -28,9 +28,9 @@
 cohomology of \(\mathcal A_g\) in degree \(2g-2\)}
 \author{Roy van Rijn}
 \urladdr{https://orcid.org/0009-0000-2808-0645}
-\subjclass[2020]{Primary 14K10; Secondary 11F67, 14C30, 11F46}
+\subjclass[2020]{Primary 14K10; Secondary 11F67, 14C30, 11F46, 14C25}
 \keywords{Noether--Lefschetz cycles, Siegel modular varieties, modular symbols,
-Hecke operators, intersection cohomology}
+Hecke operators, intersection cohomology, Chow groups}
 \begin{document}
 \begin{abstract}
 We prove the dimension conjecture of Garc\'ia, Greer and Iribar L\'opez
@@ -39,12 +39,17 @@ polarized abelian varieties in every genus \(g\ge2\). Let \(s\) be the
 dimension of the space of level-one cusp forms of weight \(2g\).
 The classes counting elliptic homomorphisms of degrees \(1,\ldots,s\)
 and the square-free Hodge monomials of codimension \(g-1\) form a basis
-of the lowest weight part of rational cohomology in degree \(2g-2\). Restriction from Satake intersection
+of the lowest weight part of rational cohomology in degree \(2g-2\).
+Restriction from Satake intersection
 cohomology is an isomorphism onto this space. We construct compact tests
 in a rank-two cusp that turn the elliptic classes into Hecke periods at
 \(2g-2\). Absolute convergence of the Euler product there gives independence
-modulo tautological classes in both parities. In genus four we also prove
-modularity in the rational Chow ring. Quartic theta expansions give the product class \(20\lambda_3\).
+modulo tautological classes in both parities. We also prove modularity in the
+rational Chow ring in genera four and five. Quartic theta expansions
+give the genus-four product class \(20\lambda_3\). In genus five,
+using finite generation on an open set due to Carasca and Redigolo,
+we prove injectivity of the cycle map through codimension four and
+obtain the product class \(11\lambda_4\).
 \end{abstract}
 \maketitle
 
@@ -114,7 +119,9 @@ including the odd-genus sign, in Section~\ref{sec:upper}.
 For the Chow question in \cite[Conjecture 1]{GGL}, periods alone
 cannot distinguish rational equivalence from homological equivalence.
 In Section~\ref{sec:chow} we give a separate algebraic proof in genus
-four. It uses the geometry of the complement of the Jacobian locus.
+four using quartics off the Jacobian locus. Section~\ref{sec:five}
+proves the genus-five case by a decomposition of the diagonal
+and explains why this finiteness argument cannot work in all genera.
 
 \subsection*{The period that detects every eigenform}
 The main point is to separate the cusp forms without any assumption
@@ -906,12 +913,7 @@ gives \(C_{4,d}=20\lambda_3\sum_{b\mid d}b^7\), since the divisor
 sums satisfy the same prime recurrence. This proves the theorem.
 \end{proof}
 
-\subsection*{What remains in higher genus}
-On indecomposable fivefolds \(\Gamma_{00}\) has rank sixteen.
-The same top Chern class would push down from a projective
-four-space bundle to codimension at least twelve, too high to give
-the needed relation in codimension four.
-
+\subsection*{A prime test for Chow modularity}
 For \(s=\dim S_{2g}>0\), define \(B:M_{2g}(\Q)^\vee\to
 \mathrm{CH}^{g-1}(\A_g)_{\Q}\) by \(B(a_j)=C_{g,j}\) for \(0\le j\le s\).
 Modularity is equivalent to \(B(a_d)=C_{g,d}\) for all \(d\).
@@ -928,13 +930,245 @@ one prime factor of \(j\) at a time. Thus \(D_pB=BT_p^\vee\) for
 every prime. Induction from \(d=1\) now gives all coefficients.
 When \(s=0\) the first positive coefficient alone suffices.
 Theorem~\ref{thm:main} shows the differences are homologically trivial.
-Their vanishing in rational Chow in general remains open.
+
+\section{The product locus in genus five}\label{sec:five}
+
+On indecomposable
+fivefolds \(\Gamma_{00}\) has rank sixteen, so its top Chern class
+on the projectivized tangent bundle would push down to codimension
+at least twelve. Instead we use a theorem of Carasca and Redigolo
+on an open set from which the product locus itself has been removed.
+The key is that this locus has exactly the dimension of the cycles
+we want to compare. Canning, Oprea and Pandharipande prove the product
+identity after pullback to curves of compact type \cite[Proposition 38]{COP}.
+We prove it on the ambient moduli stack.
+
+\begin{theorem}\label{thm:five}
+For \(0\le k\le4\) the cycle map induces an isomorphism
+\[
+ \mathrm{CH}^k(\A_5)_{\Q}\ \xrightarrow{\ \sim\ }\ W_{2k}H^{2k}(\A_5,\Q).
+\]
+In particular \(\mathrm{CH}^4(\A_5)_{\Q}=\Q\lambda_1\lambda_3\oplus
+\Q\lambda_4\), and in this group
+\[
+ [\A_1\times\A_4]=11\lambda_4,\qquad
+ \sum_{d\ge0} C_{5,d}q^d=-\frac{\lambda_4}{24}E_{10}(q).
+\]
+\end{theorem}
+
+\subsection{A diagonal argument with an omitted locus}
+We use rational coefficients throughout. Take a smooth projective
+complex variety \(Y\) of dimension \(n\), a finite group \(G\) acting
+on it, and \(\bar X=Y/G\). Let \(V\subset X\subset\bar X\) be dense
+opens. We distinguish the boundary \(F=\bar X\setminus X\) from
+the omitted locus \(D=X\setminus V\). Write \(H^{\rm BM}_i\) for
+Borel--Moore homology in degree \(i\).
+
+\begin{lemma}\label{lem:diagonal}
+Let \(1\le k\le n\), \(m=n-k\). Suppose
+\begin{enumerate}
+\item \(\dim D\le m\) and \(\mathrm{CH}_i(V)\) is finite-dimensional
+ for \(0\le i\le m\),
+\item \(W_{-2m}H^{\rm BM}_{2m}(F)\) is spanned by cycle classes.
+\end{enumerate}
+Then \(\mathrm{CH}_m(X)\to H^{\rm BM}_{2m}(X)\) is injective.
+\end{lemma}
+
+\begin{proof}
+Let \(\alpha\) lie in the kernel. Close a representative in \(\bar X\).
+Its class comes from \(H^{\rm BM}_{2m}(F)\) by localization. As
+\(\bar X\) is a finite quotient of \(Y\), its homology in degree
+\(2m\) is pure of weight \(-2m\). Strictness for weights lets us take
+the preimage in \(W_{-2m}\). By (2) we can subtract a cycle on \(F\),
+getting a homologically trivial lift \(\bar\alpha\) on \(\bar X\).
+
+Write \(f:Y\to\bar X\) for the quotient map. Lift \(\bar\alpha\)
+to \(Y\) by choosing components over its cycles and dividing by
+their degrees, then average over \(G\). This gives \(a\in
+\mathrm{CH}^k(Y)\) with \(f_*a=\bar\alpha\) and \({\rm cl}(a)=0\),
+since pushforward identifies invariant rational homology with the
+homology of the quotient.
+
+Apply the Bloch--Srinivas argument to the graph of \(f\), with the
+second factor restricted to \(V\), as in \cite[Lemmas 1--3]{L}.
+In \(\mathrm{CH}_n(Y\times\bar X)\) this gives
+\begin{equation}\label{eq:graph}
+ [\Gamma_f]=\sum_j [T_j]\times z_j + R + S,
+ \qquad
+ \begin{cases}
+  \operatorname{supp} R\subset T\times\bar X,\quad \dim T<k,\\
+  \operatorname{supp} S\subset Y\times(\bar X\setminus V).
+ \end{cases}
+\end{equation}
+Here are details of the truncation. Work over a countable algebraically
+closed field \(K\subset\C\) defining the data and representatives
+of bases in (1). For any integral \(K\)-subvariety \(T'\subset Y\)
+of codimension \(i\le m\), the same representatives span
+\(\mathrm{CH}_i(V_{K(T')})\). Indeed, embed \(K(T')\) in \(\C\)
+over \(K\). Extension is injective with rational coefficients,
+by spreading a rational equivalence over a smooth model and
+specializing at a closed point, then taking the finite norm.
+Starting with \(T'=Y\), restrict a remaining \(n\)-cycle on
+\(T'\times V\) to the generic point of \(T'\). Subtract products
+with the indicated \(i\)-cycles. The difference vanishes over an open
+of \(T'\) and hence comes from lower-dimensional supports. Iterating
+through \(i=m\) leaves first supports of dimension at most \(k-1\).
+Take closures and use localization on the second factor to get
+\eqref{eq:graph}.
+
+Act on \(a\) by intersecting on the first factor and pushing to the
+second, then restrict to \(X\). Products give zero, since the only
+possible coefficients are degrees against \(a\). The term \(R\)
+gives zero by moving \(a\) off \(T\). For the last term choose a cycle \(S_D\) on \(Y\times D\)
+representing the restriction of \(S\) over \(X\) by pushforward.
+For the two projections \(p_1,p_2\), form
+\[
+ b=(p_2)_*\big(p_1^*a\cap S_D\big)\in\mathrm{CH}_m(D).
+\]
+Here \(a\) acts as an operational class since \(Y\) is smooth,
+and \(p_2\) is proper. Thus \({\rm cl}(b)=0\) in
+\(H^{\rm BM}_{2m}(D)\) by compatibility with cap product and proper
+pushforward. As \(\dim D\le m\), the \(m\)-dimensional components
+are independent in top homology of \(D\). Thus \(b\) vanishes
+even before pushforward to \(X\). The graph gives \(\alpha\), as desired.
+\end{proof}
+
+\subsection{The boundary in low codimension}
+Take \(X\) to be the coarse space of \(\A_g\) and \(n=g(g+1)/2\).
+Use a projective toroidal compactification with a regular fan,
+obtained by projective subdivision. With the same fan at sufficiently
+deep principal level one gets a smooth projective \(Y\), with quotient
+\(\bar X\) at level one \cite[\S4]{HT}, \cite[\S3.1]{CPT}.
+The central cusp lattices at principal level are scaled by the level,
+so regularity is preserved. We use the usual rational identifications
+for finite quotients. In particular coarse pushforward identifies
+rational Chow groups of the stack and coarse space, compatibly with
+homology. On the smooth stack the target in the lemma is identified
+by duality with \(H^{2k}\).
+
+\begin{lemma}\label{lem:boundary}
+Condition (2) holds for every \(g\) and \(1\le k\le\min(5,n)\).
+\end{lemma}
+
+\begin{proof}
+Stratify \(F\) by cones. For a stratum of codimension \(c\) in
+\(\bar X\), only \(1\le c\le k\) matters by dimension. By duality
+it suffices on this stratum to generate lowest weight cohomology in
+degree \(2(k-c)\le8\) by algebraic cycles. Indeed one can then
+close the cycles from an open stratum and continue on the complement
+by the Borel--Moore exact sequence and strictness for weights.
+
+For a cone of rank \(r\), put \(h=g-r\). The stratum is a finite
+quotient of a split torus bundle over the \(r\)-fold fibre power
+\(P\) of the universal abelian variety over \(\A_h\)
+\cite[\S3.1]{CPT}, with a point as base for \(h=0\).
+Finite pushforward and averaging preserve algebraicity. Lowest weight
+on the bundle is pulled back from \(P\). Indeed for a punctured line
+bundle in degree \(t\), the next term of the Gysin sequence is
+\(H^{t-1}(P)(-1)\) of weights at least \(t+1\). Iterate for the torus.
+
+For local systems on these stacks one can pass to neat level and
+take finite-group invariants, also for the intermediate extension.
+For \(\pi:P\to\A_h\) the summands of \(R^q\pi_*\Q\) are
+\(\mathbb V_\mu(-b)\) with \(|\mu|+2b=q\), \(b\ge0\), by the exterior
+algebra of \(r\) copies of the standard symplectic system
+\cite[Lemma 4.1]{CPT}. The lowest weight of
+\(H^p(\A_h,\mathbb V_\mu)\) is a quotient of
+\(\IH^p(\A_h^{\Sat},\mathbb V_\mu)\) by the same weight argument
+as in Section~\ref{sec:upper}, applied to the intermediate extension
+of the pure variation. Equivalently, dualize the argument of
+\cite[Proposition 4.4]{CPT}. For \(p+q\le8\) and \(\mu\ne0\)
+this intersection cohomology is zero. Indeed \(p+|\mu|\le8\),
+whereas the first exceptional weight in \cite[Theorem 2.4,
+Tables 2--4]{CPT} is ten. We use Betti comparison for this vanishing
+and the classification inputs discussed in Section~\ref{sec:upper}.
+
+For \(\mu=0\) the lowest weight on \(\A_h\) in this range is generated
+by Hodge Chern classes. For \(h\le5\) this follows from
+\cite[Proposition 2 and Theorem 17]{HT}, since the entire Satake
+intersection cohomology is the compact-dual summand, restricting to
+the Hodge polynomials. For \(h\ge6\) use \(p<2h-2\).
+The invariant fibre classes are generated by the polarizations and
+pairwise Poincar\'e classes. Indeed the symplectic first fundamental
+theorem spans the invariant tensors by pairings, and alternating gives
+exactly these products. Each pairing lifts to an algebraic divisor on
+\(P\), using half the pullback along the polarization for a diagonal
+pair. Products with pullbacks of the base classes therefore realize
+all lowest weight Leray pieces. Here Leray degenerates since fibrewise
+multiplication by two acts by \(2^q\) on row \(q\). Strictness and the
+finite filtration give the assertion.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:five}]
+Remove the image of \(\A_1\times\A_4\) and the closure of the
+following Prym locus. Take a smooth genus-six curve \(C\) admitting
+a double cover of an elliptic curve. A nonzero point of
+\(\operatorname{Pic}^0(C)[2]\) defines a second, connected \'etale
+double cover \(\widetilde C\to C\). Take the Prym of this second cover.
+On the remaining open \(V\), finite generation of rational Chow
+follows from Carasca--Redigolo \cite[Theorem I.2]{CR} by restriction. We use their preprint in this
+precise form. The extra hypothesis on \(\A_4\) in their Corollary 9.3
+is used for the product locus, which has been removed here.
+Finite generation implies finite dimension by bounded grading and
+\(\mathrm{CH}^0(V)=\Q\).
+
+The product locus has dimension \(1+10=11\). The second locus has
+dimension at most ten. A double cover of an elliptic curve in genus
+six has ten branch points, giving one modulus and ten points modulo
+translation, with finitely many square roots and Prym structures.
+Thus \(n=15\) and \(\dim D\le11\le15-k\) for \(k\le4\).
+Lemmas~\ref{lem:diagonal} and~\ref{lem:boundary} give injectivity
+for \(1\le k\le4\), and \(k=0\) is clear. Surjectivity onto lowest
+weight follows from the Hodge monomials as above. The square-free
+basis in codimension four gives the two displayed generators.
+Finally \(M_{10}=\C E_{10}\), with
+\(E_{10}=1-264\sum_{d>0}(\sum_{b\mid d} b^9)q^d\).
+Cohomological modularity \cite[Theorem A]{GGL} and the constant
+term \(-\lambda_4/24\) determine every coefficient. Injectivity
+gives \(C_{5,d}=11(\sum_{b\mid d}b^9)\lambda_4\) for \(d>0\).
+\end{proof}
+
+\subsection{How far can the argument go?}
+For \(k=g-1\), the two conditions of Lemma~\ref{lem:diagonal}
+would imply Chow modularity in any genus by \cite[Theorem A]{GGL}.
+In genus six only the first remains to be supplied for this method.
+It asks for a dense open with complement of codimension at least
+five and finite-dimensional rational Chow groups in dimensions
+zero through sixteen.
+
+There is an obstruction to doing this uniformly. For \(g=7\) or
+\(g\ge9\), put \(p=4g-6\). Every dense open \(V\subset\A_g\)
+has an infinite-dimensional rational Chow group in some dimension
+\(i\le n-p\). Indeed \(\bar X\) has a nonzero class of type \((p,0)\)
+by \cite[\S6.1, proof of Theorem 1.10]{CPT}. If the indicated groups
+were finite-dimensional, \eqref{eq:graph} would hold with \(\dim T<p\)
+by stopping at \(i=n-p\). Pull the class back to \(Y\) and apply
+the graph. The products kill it by type, and \(R\) kills it by
+restriction to a resolution of its first support. The action of \(S\)
+factors in homology through \(H_{2n-p}(\bar X\setminus V)\).
+It cannot yield a class of type \((p-n,-n)\), dual to type \((p,0)\),
+as both Hodge indices on the homology of a proper variety of dimension
+less than \(n\) are greater than \(-n\). Yet the graph returns the
+original class times the degree of \(f\), a contradiction.
+This rules out the finiteness hypothesis in these genera. The argument
+does not decide the Chow identities for \(g\ge6\).
+
+For example, the prime test of Section~\ref{sec:chow} gives a narrower
+target in genus six. Write \(\Delta=\sum_{d\ge1}\tau(d)q^d\).
+Using the basis \(E_4^3,\Delta\) of \(M_{12}\), the necessary and
+sufficient identities, one for each prime \(p\), are
+\[
+ C_{6,p}=\tau(p)C_{6,1}+
+ \frac{a_p(E_4^3)-720\tau(p)}{24}\lambda_5 .
+\]
+Already at \(p=2\) this asks whether
+\(C_{6,2}+24C_{6,1}=8190\lambda_5\) in rational Chow.
 
 \paragraph{AI assistance and review.}
 ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
 exposition, proof review and verification code.
-OpenAI Codex also assisted with the direct period argument, the genus-four
-Chow calculation and manuscript revision. The proof uses no computer calculation.
+OpenAI Codex also assisted with the direct period argument, the Chow arguments
+in genera four and five and manuscript revision. The proof uses no computer calculation.
 
 \begin{thebibliography}{CMOP}\raggedright
 \bibitem[CMOP]{CMOP}
@@ -951,6 +1185,11 @@ S.~Canning, D.~Oprea and R.~Pandharipande,
 S.~Canning, D.~Petersen and O.~Ta\"ibi,
 \emph{The low degree cohomology of compactifications of \(A_g\)},
 \href{https://arxiv.org/pdf/2601.05888v1}{arXiv:2601.05888v1} (2026).
+
+\bibitem[CR]{CR}
+B.~Carasca and R.~Redigolo,
+\emph{The rational Chow ring of \(\mathcal R_6\)},
+\href{https://arxiv.org/pdf/2612.21938v1}{arXiv:2612.21938v1} (2026).
 
 \bibitem[DL]{DL}
 A.~Di Lorenzo, \emph{Intersection theory on moduli of smooth complete intersections},
@@ -991,6 +1230,10 @@ E.~Izadi, \emph{The geometric structure of \(\A_4\), the structure of
 the Prym map, double solids and \(\Gamma_{00}\)-divisors},
 \href{https://doi.org/10.1515/crll.1995.462.93}{J. Reine Angew. Math.
 \textbf{462} (1995), 93--158}.
+
+\bibitem[L]{L}
+R.~Laterveer, \emph{Correspondences and singular varieties},
+\href{https://arxiv.org/pdf/1507.04484v1}{arXiv:1507.04484v1} (2015).
 
 \bibitem[P]{P}
 D.~Petersen, \emph{Tautological rings of spaces of pointed genus two

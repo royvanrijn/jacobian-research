@@ -14,7 +14,9 @@ Only the ZIP goes in the source field.
 ## Scope and build
 
 Theorem 1 concerns ordinary rational cohomology of the complex moduli stack
-at full level. It determines the lowest weight in degree \(2g-2\). Theorem 6 proves Chow modularity in genus four. Higher weights,
+at full level. It determines the lowest weight in degree \(2g-2\). Theorems 6 and 7 prove
+Chow modularity in genera four and five. In genus five the rational
+cycle map is injective through codimension four. Higher weights,
 general Chow modularity and Torelli nonvanishing are outside these claims.
 
 Run in this directory or in a clean extraction of the ZIP with TeX Live
@@ -25,10 +27,10 @@ SOURCE_DATE_EPOCH=1798761600 FORCE_SOURCE_DATE=1 latexmk -pdf -jobname=paper -in
 ```
 
 The ZIP contains only `main.tex` with the bibliography included. The clean
-build reproduced the reviewed eleven-page PDF byte for byte. The default
+build reproduced the final fourteen-page PDF byte for byte. The default
 job name also gave identical extracted text. The logs had no unresolved
-references, warnings or box diagnostics. All eleven rendered pages were
-inspected, including the orientation calculation, spin weights, quartic evaluation, Hecke counts and references.
+references, warnings or box diagnostics. All fourteen rendered pages were
+inspected, including the orientation calculation, spin weights, quartic evaluation, Hecke counts, graph decomposition, boundary weights and references.
 [Metadata](metadata.json) pins the current source, PDF and local package.
 
 ## Argument and sources
@@ -151,10 +153,64 @@ power sum on the grid \(\{0,1,2,3\}^4\) and the normalized counts
 against \(E_4^2\) through degree 64. These are algebra checks only.
 
 
+## Genus-five argument and review
+
+Theorem 7 uses the preprint of Carasca and Redigolo v1, Theorem I.2
+on p. 2. We inspected the definitions of the Prym data, Notation 6.4,
+the strata used in §§6–8, and the proof of Corollary 9.3 on pp. 95–96.
+The assumption on the Chow ring of A₄ concerns the product locus,
+which is absent from the open theorem. The proof here imports Theorem
+I.2. We have not independently verified the full Prym calculation.
+Canning–Oprea–Pandharipande v3, Proposition 38, gives the earlier
+Torelli pullback. Laterveer v1, Lemmas 1–3, gives the diagonal method
+and the two field arguments. We checked the restrictions to the
+smaller open, the bound on the residual first support and the
+separate roles of the compactification boundary and omitted locus.
+
+For Lemma 9 the external inputs are CPT v1, §3.1, Lemma 4.1,
+Proposition 4.4 and Theorem 2.4, Tables 2–4, and Hulek–Tommasi v3,
+§4, Proposition 2, Theorems 17 and 33. The exceptional contributions
+start at weight ten. Algebraicity in total degrees through eight
+also needs the polarizations, Poincaré classes and Hodge classes.
+The obstruction uses CPT §6.1, proof of Theorem 1.10. Their genus-eight
+argument about non-Tate cohomology does not furnish the holomorphic
+form used here. The genus-six coefficient test is open. Its coefficient
+at two is (179280 + 720 × 24)/24 = 8190. The checker also compared
+the genus-five rank recurrence with the negative of E₄E₆/24 and
+11σ₉ through degree 64. These computations do not test cycle equivalence.
+
+A fresh isolated OpenAI AI reader received only the fourteen-page PDF
+with SHA-256
+`95ef0965dfdf22d938d0c0682f540f56b043ad4c0873a5ead7aaa9086fb87e4a`
+and the review questions. It read all pages by text extraction, with
+no access to the repository, earlier discussion or external sources.
+
+1. It identified the cohomology basis in every genus, the two Chow
+   series and cycle map injectivity through codimension four on A₅.
+2. It recovered the flat restriction, the Hecke period and the upper
+   bound. It explained why the dimension of the omitted locus suffices.
+3. It singled out the normal determinant and multiplicities in §§4.2–4.4
+   and the action on the omitted locus in Lemma 8.
+4. It distinguished the missing finiteness input in genus six from
+   the obstruction in genus seven and genera at least nine.
+5. It found no internal contradiction. The PDF alone did not establish
+   priority or the imported theorems. It requested explicit Prym data,
+   the cap product on the omitted locus, the Hodge index argument for
+   singular supports and the passage to neat level.
+
+The revision on pp. 12–13 gives all four clarifications and states the
+prime criterion in weight twelve. We rechecked the two covers against
+Carasca–Redigolo pp. 1–2 and §8.1, the action before pushforward to the
+ambient variety, and the Hodge type after duality. The final PDF hash
+is in the metadata.
+
+
 ## Outstanding review
 
 Obtain independent specialist review of the parabolic current, pullback
 of the labelled immersion and lattice densities. Separately check the
 all-rank formula, classification and half-spin conventions against the
 primary proofs. Independently audit the quartic jet bundle, the two localization steps and the Chow recurrence.
+Check Theorem I.2 of Carasca and Redigolo and the application of
+the two support bounds in Lemmas 8 and 9.
 There has been no external review or formal verification.

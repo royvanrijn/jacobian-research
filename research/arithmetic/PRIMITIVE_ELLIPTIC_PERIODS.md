@@ -829,7 +829,96 @@ does not give the equality.
   \(p^{g-1}+p^g\) after normalization. The coefficient of the
   lower index is \(p^{2g-1}\), including imprimitive maps.
 
+## Rational Chow in genus five
+
+**Theorem N6 (Cycle map and elliptic modularity in genus five).**
+At complex level one and for \(0\le k\le4\), the cycle map identifies
+\(\mathrm{CH}^k(\mathcal A_5)_{\mathbb Q}\) with
+\(W_{2k}H^{2k}(\mathcal A_5,\mathbb Q)\). In codimension four the
+basis is \(\lambda_1\lambda_3,\lambda_4\). Using the all-map convention
+of N5 we obtain
+\[
+ [\mathcal A_1\times\mathcal A_4]=11\lambda_4,\qquad
+ \sum_{d\ge0}C_{5,d}q^d=-\lambda_4 E_{10}/24,\qquad
+ C_{5,d}=11\sigma_9(d)\lambda_4\quad(d>0).
+\]
+
+The [article, Theorem 7 and Lemmas 8–9](../../unpublished/primitive-elliptic-periods/main.tex)
+contains the proof. [Canning–Oprea–Pandharipande, Proposition 38](https://arxiv.org/pdf/2408.08718v3#page=45)
+prove the identity after Torelli pullback. To prove it on the ambient
+stack we use the following inputs.
+
+* [Carasca–Redigolo v1, Theorem I.2](https://arxiv.org/pdf/2612.21938v1#page=2)
+  gives finite generation on the open obtained by removing the product
+  and Pryms of bielliptic genus-six curves. Passing to the complement
+  of the closures preserves this by localization. The extra assumption
+  on the Chow ring of \(\mathcal A_4\) in
+  [Corollary 9.3](https://arxiv.org/pdf/2612.21938v1#page=95)
+  treats the removed product. We use the open theorem as a preprint
+  input. Finite generation gives finite-dimensional rational Chow groups
+  by bounded grading. The product has dimension eleven. The second
+  locus has dimension at most ten from the ten branch points on a
+  varying elliptic curve modulo translation and the finite choices of
+  root and connected étale double cover of the genus-six curve.
+* Let \(X\subset\bar X=Y/G\), with \(Y\) smooth projective
+  of dimension \(n\), \(G\) finite, \(F=\bar X\setminus X\). Take a
+  dense open \(V\subset X\), \(D=X\setminus V\), \(m=n-k\).
+  Suppose \(W_{-2m}H_{2m}^{BM}(F)\) is algebraic,
+  \(\dim D\le m\), and \(\mathrm{CH}_i(V)_{\mathbb Q}\) is
+  finite-dimensional for \(0\le i\le m\). A homologically trivial
+  \(m\)-cycle on \(X\) lifts by strictness and subtraction of a boundary
+  cycle to a homologically trivial cycle on \(\bar X\), then by transfer
+  to a homologically trivial \(a\in\mathrm{CH}^k(Y)_{\mathbb Q}\).
+  Apply the [Bloch–Srinivas method as in Laterveer, Lemmas 1–3](https://arxiv.org/pdf/1507.04484v1#page=3)
+  to the graph over \(V\). Generic restriction in first codimensions
+  \(0,\ldots,m\) leaves products, support over a first factor of
+  dimension \(<k\), and support over \(\bar X\setminus V\) in the
+  second factor. The first two terms kill \(a\) by degrees and moving.
+  Over \(X\) the last term gives a homologically trivial top cycle
+  **on \(D\)** by cap product and proper pushforward. It is zero there,
+  regardless of any dependence among the images of the components in
+  \(X\). This proves injectivity even at equality \(\dim D=m\).
+* For any \(g\) and \(1\le k\le\min(5,n)\) the boundary condition holds
+  for a regular projective toroidal compactification. By strictness
+  and duality it suffices to realize lowest cohomology in degrees
+  \(2(k-c)\le8\) on every stratum of codimension \(1\le c\le k\).
+  [CPT, §3.1 and Lemma 4.1](https://arxiv.org/pdf/2601.05888v1#page=17)
+  reduce this via finite transfer, punctured line bundles and Leray
+  to the base and symplectic systems. Lowest weight is a quotient of
+  Satake intersection cohomology by the intermediate extension argument
+  dual to CPT Proposition 4.4. The nonconstant systems have no such
+  contribution by [CPT, Theorem 2.4 and Tables 2–4](https://arxiv.org/pdf/2601.05888v1#page=11)
+  since the first exceptional weight is ten. We use the classification
+  inputs of N4. The trivial summands are realized by polarizations
+  and Poincaré classes by symplectic invariant theory, times Hodge
+  monomials from the base by [HT, Proposition 2, Theorems 17 and 33](https://arxiv.org/pdf/1712.03771v3#page=15).
+  No inference from Tate type alone to algebraicity is needed.
+
+Now \(n=15\) and \(m\ge11\). This proves injectivity in the claimed
+range, with codimension zero immediate. Hodge monomials realize the
+pure image, and GGL Theorem A with the negative constant term gives
+the stated series because \(M_{10}=\mathbb C E_{10}\).
+
 ### Remaining Chow question
+
+At \(k=g-1\) these conditions imply modularity in any genus.
+For \(g=6\) the boundary condition holds. The other would follow from
+a dense open with complement of codimension at least five and
+finite-dimensional rational Chow groups in dimensions zero through
+sixteen. No such input is established here.
+
+For \(g=7\) or \(g\ge9\), put \(n=g(g+1)/2\), \(p=4g-6\). On **every**
+dense open some rational Chow group of dimension index \(i\le n-p\)
+is infinite-dimensional. Otherwise the same graph decomposition
+truncated at \(n-p\) kills the pullback of a nonzero holomorphic
+\(p\)-class from the toroidal compactification, which exists by
+[CPT, §6.1, proof of Theorem 1.10](https://arxiv.org/pdf/2601.05888v1#page=26).
+The first support has dimension less than \(p\) and the proper second
+support has no homology of type \((p-n,-n)\). The graph instead returns
+the degree times the original class. This excludes uniform finiteness.
+It says nothing against Chow modularity, and the argument makes no
+finiteness assertion for genus eight.
+
 
 For \(s=\dim S_{2g}>0\), let \(B(a_i)=C_{g,i}\) on the coefficient
 basis \(0\le i\le s\). Section 6 reduces Chow modularity to
@@ -842,13 +931,10 @@ the proposed differences.
 
 For \(s=0\) the degree-one identity suffices. Genera two and three
 already have tautological Chow by Canning–Oprea–Pandharipande,
-Theorem 1(iii). The next target is
-\([\mathcal A_1\times\mathcal A_4]=11\lambda_4\) on \(\mathcal A_5\).
-Their Proposition 38 gives a Torelli pullback identity. Pullback
-does not prove the identity on the ambient space. The rank of
-\(\Gamma_{00}\) is sixteen in genus five and (14) would land in
-codimension at least twelve. No higher-genus Chow solution is claimed.
-
+Theorem 1(iii). In genus six the basis \(E_4^3,\Delta\) gives the
+first open test \(C_{6,2}+24C_{6,1}=8190\lambda_5\).
+In genus seven the test is \([\mathcal A_1\times\mathcal A_6]=\lambda_6\).
+Chow modularity for \(g\ge6\) remains unresolved here.
 
 ## Evidence and review
 
@@ -898,7 +984,11 @@ Review of (18) should check the level-one packet restrictions, spin weights,
 the exceptional size-four case and the sign against the primary sources.
 For N5, audit the quartic evaluation, localization and Hecke normalization.
 The same checker tests the symmetric-square cubic identity on 256 tuples
-and compares the rank counts with the coefficients of E₄² through 64.
+and compares the rank counts for genera four and five with the signed
+coefficients of E₄²/24 and −E₄E₆/24 and divisor sums through degree 64.
+For N6, independently check the open theorem of Carasca–Redigolo,
+the two different supports, the cap product on the omitted locus,
+and algebraicity on the boundary strata.
 See the [manuscript review record](../../unpublished/primitive-elliptic-periods/README.md).
 There is no claim of external review,
 independent replay, formal verification, priority, all-genus Chow modularity or

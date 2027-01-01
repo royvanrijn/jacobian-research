@@ -1,4 +1,4 @@
-"""Rational controls for the elliptic periods and genus-four Chow formulas."""
+"""Rational controls for the elliptic periods and genus-four and genus-five Chow formulas."""
 
 from fractions import Fraction as Q
 from math import comb, gcd
@@ -177,22 +177,28 @@ def chow_controls():
     def sigma(n, k):
         return sum(b**k for b in range(1, n+1) if n % b == 0)
 
-    # E4^2 compared with the series from the three Lagrangian counts.
+    # Reconstruct the coefficients from the Lagrangian counts, including
+    # maps divisible by p, then compare with independent Fourier products.
     e4 = [1]+[240*sigma(d, 3) for d in range(1, 65)]
-    chow = [Q(1, 24), 20]
-    for d in range(2, 65):
-        p = next(k for k in range(2, d+1) if d % k == 0)
-        j = d//p
-        r0 = chow[j//p] if j % p == 0 else 0
-        r1 = (p+1)*(chow[j]-r0)
-        lagrangians = (1+p**3)*(1+p**4)
-        r2 = lagrangians*(chow[j]-r0)-(1+p**3)*r1
-        require(lagrangians-(p**3+p**4) == 1+p**7, ("Hodge eigenvalue", p))
-        chow.append(r0+r1+r2)
-    for d, value in enumerate(chow):
-        require(24*value == sum(e4[i]*e4[d-i] for i in range(d+1)), ("E8", d))
-    print("Cubic power sums on 256 tuples and genus-four Hecke counts against E4^2 through 64 passed.")
-
+    e6 = [1]+[-504*sigma(d, 5) for d in range(1, 65)]
+    for g, first, factor in [(4, 20, e4), (5, 11, e6)]:
+        chow = [Q((-1)**g, 24), first]
+        for d in range(2, 65):
+            p = next(k for k in range(2, d+1) if d % k == 0)
+            j = d//p
+            r0 = chow[j//p] if j % p == 0 else 0
+            r1 = (p+1)*(chow[j]-r0)
+            low, high = p**(g-1), p**g
+            lagrangians = (1+low)*(1+high)
+            r2 = lagrangians*(chow[j]-r0)-(1+low)*r1
+            require(lagrangians-low-high == 1+p**(2*g-1), ("Hodge eigenvalue", g, p))
+            chow.append(r0+r1+r2)
+        for d, value in enumerate(chow):
+            coeff = sum(e4[i]*factor[d-i] for i in range(d+1))
+            require(24*value == (-1)**g*coeff, ("Eisenstein product", g, d))
+            if d:
+                require(value == first*sigma(d, 2*g-1), ("divisor sum", g, d))
+    print("Cubic power sums on 256 tuples and genus 4 and 5 Hecke counts against E4^2 and E4 E6 through 64 passed.")
 
 
 def main():

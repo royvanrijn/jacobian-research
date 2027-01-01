@@ -4,29 +4,30 @@
     "name": "Roy van Rijn",
     "orcid": "0009-0000-2808-0645"
   },
-  "summary": "For every g ≥ 2 the lowest weight in degree 2g−2 has a basis of square-free Hodge monomials and the first dim S_{2g} elliptic homomorphism classes. Direct periods at 2g−2 give independence. Satake intersection cohomology restricts isomorphically to this space. In genus four, the rational Chow kernel off the Jacobian locus is spanned by λ₁³ and λ₃, and the elliptic series is λ₃ E₈/24.",
+  "summary": "For every g ≥ 2 the lowest weight in degree 2g−2 has a basis of square-free Hodge monomials and the first dim S_{2g} elliptic homomorphism classes. Direct periods at 2g−2 give independence. Satake intersection cohomology restricts isomorphically to this space. In genus four, the rational Chow kernel off the Jacobian locus is spanned by λ₁³ and λ₃, and the elliptic series is λ₃ E₈/24. In genus five the rational cycle map is injective through codimension four by an open-set theorem of Carasca and Redigolo and a diagonal argument. The elliptic series is −λ₄ E₁₀/24.",
   "status": "ready-for-review",
   "published": false,
   "catalogued_on": "2026-12-30",
   "source": "main.tex",
   "pdf": "paper.pdf",
   "build": "SOURCE_DATE_EPOCH=1798761600 FORCE_SOURCE_DATE=1 latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex",
-  "abstract": "We prove the dimension conjecture of Garc\\'ia, Greer and Iribar L\\'opez\nfor elliptic Noether--Lefschetz classes on the moduli space of principally\npolarized abelian varieties in every genus \\(g\\ge2\\). Let \\(s\\) be the\ndimension of the space of level-one cusp forms of weight \\(2g\\).\nThe classes counting elliptic homomorphisms of degrees \\(1,\\ldots,s\\)\nand the square-free Hodge monomials of codimension \\(g-1\\) form a basis\nof the lowest weight part of rational cohomology in degree \\(2g-2\\). Restriction from Satake intersection\ncohomology is an isomorphism onto this space. We construct compact tests\nin a rank-two cusp that turn the elliptic classes into Hecke periods at\n\\(2g-2\\). Absolute convergence of the Euler product there gives independence\nmodulo tautological classes in both parities. In genus four we also prove\nmodularity in the rational Chow ring. Quartic theta expansions give the product class \\(20\\lambda_3\\).",
+  "abstract": "We prove the dimension conjecture of Garc\\'ia, Greer and Iribar L\\'opez\nfor elliptic Noether--Lefschetz classes on the moduli space of principally\npolarized abelian varieties in every genus \\(g\\ge2\\). Let \\(s\\) be the\ndimension of the space of level-one cusp forms of weight \\(2g\\).\nThe classes counting elliptic homomorphisms of degrees \\(1,\\ldots,s\\)\nand the square-free Hodge monomials of codimension \\(g-1\\) form a basis\nof the lowest weight part of rational cohomology in degree \\(2g-2\\).\nRestriction from Satake intersection\ncohomology is an isomorphism onto this space. We construct compact tests\nin a rank-two cusp that turn the elliptic classes into Hecke periods at\n\\(2g-2\\). Absolute convergence of the Euler product there gives independence\nmodulo tautological classes in both parities. We also prove modularity in the\nrational Chow ring in genera four and five. Quartic theta expansions\ngive the genus-four product class \\(20\\lambda_3\\). In genus five,\nusing finite generation on an open set due to Carasca and Redigolo,\nwe prove injectivity of the cycle map through codimension four and\nobtain the product class \\(11\\lambda_4\\).",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification": {
     "scope": "Internal proof and reference audit, isolated PDF-only AI reading with revisions, rational coefficient, Hecke and determinant checks, visual review and clean archive rebuild. See README.md.",
     "sha256": {
-      "main.tex": "bdde101686614cbb4e93461e536f8d449ba522d34e968a39fddfdb91c600ccf7",
-      "paper.pdf": "4dc1b5b1947ed1f29827b67d976c9ac48691cddca3adf1279e1ec6805b4ee942",
-      "primitive-elliptic-periods-hexagon-source.zip": "a2715aae8982042961be40f471631974ca28f2a61f25f0b21ae05ce3a45591b7",
-      "hexagon-metadata.json": "a88548f2393368a60150ef2bcc8880a0c7c1d01aec0a6d57aa0f2da67988a58a",
-      "HEXAGON.txt": "98541f6a95e39a1ed60a48ec264e6770f9ebed93085d8a79bf80ec792406c0d1"
+      "main.tex": "2fba6b9cb4a566bebb11160270e4d86b1cfb294ac25824ca6cf4983edbda0601",
+      "paper.pdf": "2b2e49e8467d963ace3f037b2965e90c8647bca59113af410b128c95c0ffd03f",
+      "primitive-elliptic-periods-hexagon-source.zip": "075e433b25a8525cc3774eba85b235793b9b850707efbce3e56db6399def1b04",
+      "hexagon-metadata.json": "c4a119af92a2dcd3ce104d6760f33a079b0daeafda8dced67e5111559eba903a",
+      "HEXAGON.txt": "63f94a5595b7b19c6dd44ef339c39e25e028652f2c1160dd15aa87b7f6595965"
     },
-    "limits": "Level one, lowest weight in ordinary rational cohomology. Chow modularity is proved here in genus four only. No general Chow modularity, Torelli nonvanishing, independent specialist review, formal verification or priority determination."
+    "limits": "Level one, lowest weight in ordinary rational cohomology. Chow modularity is proved here in genera four and five. The genus-five argument relies on Carasca–Redigolo v1, Theorem I.2. No general Chow modularity, Torelli nonvanishing, independent specialist review, formal verification or priority determination."
   },
   "next_steps": [
     "Seek specialist review of the rank-two current, the imprimitive lattice densities, the all-rank spin formula, and the quartic evaluation and Chow localization in genus four.",
+    "Check the open theorem of Carasca and Redigolo, the boundary weights and the graph action on the omitted locus in genus five.",
     "At submission the contributor must choose the human-understanding declaration and confirm the intellectual responsibilities and distribution rights."
   ],
   "revised_on": "2027-01-01",

@@ -7,8 +7,8 @@
   "formChecked": "2027-01-01",
   "fields": {
     "title": "Elliptic Noether–Lefschetz classes and the pure cohomology of $\\mathcal A_g$ in degree $2g-2$",
-    "abstract": "We prove the dimension conjecture of García, Greer and Iribar López for elliptic Noether–Lefschetz classes on the moduli space of principally polarized abelian varieties in every genus $g\\ge2$. Let $s$ be the dimension of the space of level-one cusp forms of weight $2g$. The classes counting elliptic homomorphisms of degrees $1,\\ldots,s$ and the square-free Hodge monomials of codimension $g-1$ form a basis of the lowest weight part of rational cohomology in degree $2g-2$. Restriction from Satake intersection cohomology is an isomorphism onto this space. We construct compact tests in a rank-two cusp that turn the elliptic classes into Hecke periods at $2g-2$. Absolute convergence of the Euler product there gives independence modulo tautological classes in both parities. In genus four we also prove modularity in the rational Chow ring. Quartic theta expansions give the product class $20\\lambda_3$.",
-    "comments": "11 pages. Sections 3 and 4 give the direct period formula. Section 5 treats the Satake bound and the half-spin sign in odd genus. Section 6 proves Chow modularity in genus four using quartic theta expansions and localization.",
+    "abstract": "We prove the dimension conjecture of García, Greer and Iribar López for elliptic Noether–Lefschetz classes on the moduli space of principally polarized abelian varieties in every genus $g\\ge2$. Let $s$ be the dimension of the space of level-one cusp forms of weight $2g$. The classes counting elliptic homomorphisms of degrees $1,\\ldots,s$ and the square-free Hodge monomials of codimension $g-1$ form a basis of the lowest weight part of rational cohomology in degree $2g-2$. Restriction from Satake intersection cohomology is an isomorphism onto this space. We construct compact tests in a rank-two cusp that turn the elliptic classes into Hecke periods at $2g-2$. Absolute convergence of the Euler product there gives independence modulo tautological classes in both parities. We also prove modularity in the rational Chow ring in genera four and five. Quartic theta expansions give the genus-four product class $20\\lambda_3$. In genus five, using finite generation on an open set due to Carasca and Redigolo, we prove injectivity of the cycle map through codimension four and obtain the product class $11\\lambda_4$.",
+    "comments": "14 pages. Sections 3 and 4 give the direct period formula. Section 5 treats the Satake bound and the half-spin sign in odd genus. Sections 6 and 7 prove Chow modularity in genera four and five. The genus-five proof uses the open-set theorem of Carasca and Redigolo (arXiv:2612.21938v1). Section 7 also gives a criterion in arbitrary genus and an obstruction to uniform finiteness.",
     "subject": "math.AG",
     "tags": [
       "Noether–Lefschetz cycles",
@@ -16,7 +16,8 @@
       "Siegel modular varieties",
       "modular symbols",
       "Hecke operators",
-      "intersection cohomology"
+      "intersection cohomology",
+      "Chow groups"
     ],
     "crossListSubjects": [
       "math.NT"
@@ -25,7 +26,8 @@
       "14K10",
       "11F67",
       "14C30",
-      "11F46"
+      "11F46",
+      "14C25"
     ],
     "arxivId": null,
     "authors": [
@@ -37,7 +39,7 @@
     ],
     "textOrigin": "Primarily AI-generated",
     "humanUnderstanding": null,
-    "provenance": "OpenAI ChatGPT and Codex assisted with the arguments, literature checks, writing, revision and internal proof review, including a PDF-only reading. Python was used for finite checks of the period coefficients and local determinants. The proof does not depend on these checks.",
+    "provenance": "OpenAI ChatGPT and Codex assisted with the arguments, literature checks, writing, revision and internal proof review, including a PDF-only reading. Python was used for finite checks of period coefficients, local determinants and Hecke recurrences. The proof does not depend on these checks.",
     "tools": [
       {
         "provider": "OpenAI",
@@ -70,11 +72,11 @@
       "main.tex"
     ],
     "engine": "pdfLaTeX",
-    "bytes": 18907,
-    "sha256": "a2715aae8982042961be40f471631974ca28f2a61f25f0b21ae05ce3a45591b7",
-    "sourceSha256": "bdde101686614cbb4e93461e536f8d449ba522d34e968a39fddfdb91c600ccf7",
-    "pdfSha256": "4dc1b5b1947ed1f29827b67d976c9ac48691cddca3adf1279e1ec6805b4ee942",
-    "pages": 11,
+    "bytes": 23149,
+    "sha256": "075e433b25a8525cc3774eba85b235793b9b850707efbce3e56db6399def1b04",
+    "sourceSha256": "2fba6b9cb4a566bebb11160270e4d86b1cfb294ac25824ca6cf4983edbda0601",
+    "pdfSha256": "2b2e49e8467d963ace3f037b2965e90c8647bca59113af410b128c95c0ffd03f",
+    "pages": 14,
     "buildCommand": "SOURCE_DATE_EPOCH=1798761600 FORCE_SOURCE_DATE=1 latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex",
     "localBuild": "Clean extraction with TeX Live 2023/Debian and latexmk 4.83 produced a byte-identical PDF. The default main.pdf build had identical extracted text."
   }
