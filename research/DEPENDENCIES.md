@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 25290 claim/source nodes, 19878 implication rules and 157 documented equivalence components. conditional: 313; falsified: 55; open: 1058; proved: 23864.
+The graph contains 25296 claim/source nodes, 19882 implication rules and 157 documented equivalence components. conditional: 313; falsified: 55; open: 1058; proved: 23870.
 
 The complete endpoint inventory contains 1272 records. Curated topic obligation lists omit 162 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -15404,6 +15404,8 @@ When the first bit vanishes identically, the next bit reads every binary linear 
 
 For codes chosen by puncturing the binary Grassmannian, a single pivot gives the Gilbert–Varshamov rate through limiting distance 3/8 with O(√n) fixed primes and one moving prime. In this positive-rate regime half the admissible primes is optimal for uniform linear codes. The 3/8 ceiling allows nonlinear codes at any selection density bounded below.
 
+For single second bits with one moving prime and O(√n) fixed primes, put bⱼ=(1−4⁻ʲ)/2. At bₛ<δ≤bₛ₊₁ and any positive rate R≤1−H₂(δ), the least leading cost −log₂(density) is s√(2Rn) for limiting distance at least δ. Requiring d≥ceil(δn) shifts equality to the next step. The converse allows nonlinear uniform outputs and arbitrary selectors.
+
 The dimension-eleven minimum lies between 33 and 35. Length 33 requires an odd word. Below 35 a projective example must have trivial coordinate automorphism group. Both marked lengths require minimum words meeting in five positions. The maximum number of zero-sum cliques through an edge is at most ten, and at least two at marked length 34.
 
 With consecutive prime columns in the 431 graph and independently sampled row primes, the threshold for eventual minimality is log₂(4/3)/2. At equality the limiting relative minimum intersection is zero. This uses the imported Dedekind ERH theorem.
@@ -15521,6 +15523,10 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 | [COMB-UBC-SECOND-BIT-CAPACITY](combinatorics/THETA_GRASSMANN.md) | proved | partial | none in declared routes |
 | [COMB-UBC-SECOND-BIT-DISTANCE](combinatorics/THETA_GRASSMANN.md) | proved | partial | none in declared routes |
 | [COMB-UBC-SECOND-BIT-PIVOT](combinatorics/THETA_GRASSMANN.md) | proved | partial | none in declared routes |
+| [COMB-UBC-ALTERNATING-MESSAGES](combinatorics/THETA_SELECTION.md) | proved | partial | none in declared routes |
+| [COMB-UBC-RESTRICTED-PUNCTURING](combinatorics/THETA_SELECTION.md) | proved | partial | none in declared routes |
+| [COMB-UBC-SELECTION-COST](combinatorics/THETA_SELECTION.md) | proved | partial | none in declared routes |
+| [COMB-UBC-SELECTION-HALF](combinatorics/THETA_SELECTION.md) | proved | partial | none in declared routes |
 | [COMB-UBC-MINOR-HEIGHT](combinatorics/MINOR_HEIGHTS.md) | proved | partial | none in declared routes |
 | [COMB-UBC-FINITE-SAMPLING](combinatorics/MINOR_HEIGHTS.md) | proved | partial | none in declared routes |
 | [COMB-UBC-HEIGHT-ORDER](combinatorics/MINOR_HEIGHTS.md) | proved | partial | none in declared routes |
@@ -16293,7 +16299,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 86 routes (494 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 86 routes (500 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

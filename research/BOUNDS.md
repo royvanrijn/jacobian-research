@@ -1657,6 +1657,11 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | COMB-UBC-SECOND-BIT-DISTANCE | proved | Minimum leading fixed pool constant | Positive rate and limiting distance 3/8 in the square-root pool model with density bounded below | exact: 4 |  |
 | COMB-UBC-SECOND-BIT-DISTANCE | proved | Minimum leading maximum factor constant | Positive rate and limiting distance 3/8 in the square-root pool model with density bounded below | exact: 3/2 |  |
 | COMB-UBC-SECOND-BIT-PIVOT | proved | Selection density | Linear second-bit outputs with k/m→∞, eventually, with an arbitrary selector | upper: 1/2 |  |
+| COMB-UBC-ALTERNATING-MESSAGES | proved | Maximum alternating message bits | Binary t by t matrices at rank distance ≥2s+2, 0≤s<floor(t/2) | exact: binom(t,2)−st additive, binom(t,2)−s·binom(t,2)/floor(t/2) unrestricted |  |
+| COMB-UBC-RESTRICTED-PUNCTURING | proved | Optimal selection density with high probability | Random pivot design, K≤n(1−H₂(δ)), K/n→R>0, bₛ<δ<bₛ₊₁, more than 2^(2t) words, d≥ceil(δn) | exact: 2^(−1−st) linear, 2^(−1−sa) unrestricted, a=K/floor(t/2) |  |
+| COMB-UBC-SELECTION-COST | proved | Minimum leading negative log₂ selection density | One moving prime, single second bits, m=O(√n), 0<R≤1−H₂(δ), bₛ<δ≤bₛ₊₁, liminf d/n≥δ | exact: s√(2R) |  |
+| COMB-UBC-SELECTION-COST | proved | Minimum leading negative log₂ selection density | One moving prime, single second bits, m=O(√n), 0<R≤1−H₂(δ), bₛ≤δ<bₛ₊₁, d≥ceil(δn) | exact: s√(2R) |  |
+| COMB-UBC-SELECTION-HALF | proved | Minimum leading negative log₂ selection density | Single second bits, moving GV target, ε=1−2δₙ→0⁺, ε√n/log n→∞ and m=O(√k) | exact: √(2k) log₂(1/ε)/2 |  |
 | COMB-UBC-MINOR-HEIGHT | proved | Sufficient maximum prime | m,r≥1 and u=m+ceil(log₂(r+1)), r representatives per column | upper: max(2^(8m+520)u^22, 2^(m+15)ru) |  |
 | COMB-UBC-HEIGHT-ORDER | proved | Worst-case maximum prime bit length | N=2^k, unrestricted lengths at optimal order | upper: O(√(Nk)) |  |
 | COMB-UBC-HEIGHT-ORDER | proved | Worst-case maximum index bit length | N=2^k, unrestricted lengths at optimal order | upper: O(N) |  |

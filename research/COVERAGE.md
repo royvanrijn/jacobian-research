@@ -6,7 +6,7 @@ This index maps the retained current research and paper sources to graph stateme
 
 Generated navigation, tooling guides and immutable deposited archives are excluded from this current-source inventory. Archived publication integrity is checked separately.
 
-**Inventory:** 11892/11892 documents; 13615 explicit source declarations indexed. Current mappings pass.
+**Inventory:** 11894/11894 documents; 13620 explicit source declarations indexed. Current mappings pass.
 
 [Dependency graph](DEPENDENCIES.md) · [Exact scopes](SCOPES.md) · [Maintenance guide](DEPENDENCY_GUIDE.md)
 
@@ -3864,6 +3864,7 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [combinatorics/THETA_PATTERNS.md](combinatorics/THETA_PATTERNS.md) | proof | 4 | COMB-THETA-WORD-CLASSES, COMB-THETA-PRIME-PATTERNS, COMB-THETA-WORD-PROGRESSIONS, COMB-THETA-WORD-SUMS | The fixed word classes and their conductor, the prime-pattern count and the progression and ternary sum specializations. |
 | [combinatorics/THETA_PFAFFIAN_CODES.md](combinatorics/THETA_PFAFFIAN_CODES.md) | proof | 4 | COMB-PFAFFIAN-LOCALITY, COMB-PFAFFIAN-EQUAL-READINGS, COMB-PFAFFIAN-QUARTETS, COMB-PFAFFIAN-EXPANDERS | Obstruction to direct expansion, equality certificates, four-term checks, two random lift families, decoders and exact arithmetic example. |
 | [combinatorics/THETA_PRIME_CODES.md](combinatorics/THETA_PRIME_CODES.md) | proof | 1 | COMB-THETA-PRIME-CODES | Consecutive column primes with sparse and dense message estimates, matching second moments and a finite rectangle. |
+| [combinatorics/THETA_SELECTION.md](combinatorics/THETA_SELECTION.md) | proof | 5 | COMB-UBC-ALTERNATING-MESSAGES, COMB-UBC-RESTRICTED-PUNCTURING, COMB-UBC-SELECTION-COST, COMB-UBC-SELECTION-HALF, COMB-UBC-CONTRACTION-QUANTILE | Exact rank costs, typical restricted distance, a contraction quantile estimate and the sharp density exponent for general uniform selection including moving targets. |
 | [combinatorics/THETA_SHORT_TUPLES.md](combinatorics/THETA_SHORT_TUPLES.md) | proof | 4 | COMB-THETA-ORDINARY-GAP-COST, COMB-THETA-FINITE-SIGNED-CRITERION, COMB-THETA-FACTORIAL-MOMENTS, COMB-THETA-FIXED-ORDER-OBSTRUCTION, GAP-COMB-THETA-CONSECUTIVE, GAP-COMB-THETA-SHARP-TUPLES, GAP-COMB-THETA-SIGNED-TESTS | The cost of the sharp pair bound, the finite signed criterion, a sieve estimate and the fixed-order obstruction for artificial labels. |
 | [combinatorics/THETA_UNIVERSAL_POOLS.md](combinatorics/THETA_UNIVERSAL_POOLS.md) | proof | 5 | COMB-THETA-SIMPLEX-TEST, COMB-THETA-FORCED-COLUMNS, COMB-THETA-MINIMUM-POOL, COMB-THETA-MINIMUM-FACTORS, COMB-THETA-SMALL-OPTIMA, GAP-COMB-THETA-COMMON-WIDTH-POOL | Exact separate minima, first four joint examples and the higher-dimensional line test, bounds and remaining questions from the paper. |
 | [combinatorics/data/steinberger_rings.txt](combinatorics/data/steinberger_rings.txt) | evidence | 0 |  | Ordered ring sizes and all graph edges from Steinberger’s free completions with earlier rank-zero counts for comparison. |
@@ -3999,6 +4000,7 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [combinatorics/replay/search_seven.cpp](combinatorics/replay/search_seven.cpp) | evidence | 0 | COMB-SEVEN-COST | Replay a finite heuristic search for even length-23 codes. No exclusion or optimality result follows from this search. |
 | [combinatorics/replay/theta_grassmann.py](combinatorics/replay/theta_grassmann.py) | evidence | 0 | COMB-UBC-PLANE-READINGS, COMB-UBC-PLANE-POOL, COMB-UBC-GRASSMANN-GV | Binary plane support, row, wedge and spectrum checks through dimension five and a length-15 puncturing. |
 | [combinatorics/replay/theta_pfaffian_codes.py](combinatorics/replay/theta_pfaffian_codes.py) | evidence | 0 |  | Permutation lifts, Pfaffian graph construction, local equality paths, encoder, two decoders and finite tests. |
+| [combinatorics/replay/theta_selection.py](combinatorics/replay/theta_selection.py) | evidence | 0 | COMB-UBC-ALTERNATING-MESSAGES, COMB-UBC-SELECTION-COST | Exact Walsh transforms and trace constructions through dimension six, and contraction increments and supports for two four-dimensional lists. |
 | [combinatorics/replay/trifferent_dual.txt](combinatorics/replay/trifferent_dual.txt) | evidence | 0 |  | Scaled integer multipliers for the pair bound, with independent cases at lengths 20 and 24. |
 | [combinatorics/replay/trifferent_joint.txt](combinatorics/replay/trifferent_joint.txt) | evidence | 0 |  | Integer multipliers for lengths 28 through 39 including three Gram prices at length 36. |
 | [combinatorics/replay/trifferent_projection.txt](combinatorics/replay/trifferent_projection.txt) | evidence | 0 |  | Rational disjoint-support array at length 28 and rank ten. The full joint weight distribution excludes this array. |

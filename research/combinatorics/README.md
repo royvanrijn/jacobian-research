@@ -101,6 +101,10 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Quadratic information capacity of single second bits | Internal result | proved | [Source](THETA_GRASSMANN.md) |
 | A distance ceiling and sharp prime costs at three eighths | Internal result | proved | [Source](THETA_GRASSMANN.md) |
 | A common pivot direction is forced at half density | Internal result | proved | [Source](THETA_GRASSMANN.md) |
+| Exact message counts after imposing alternating rank distance | Internal result | proved | [Source](THETA_SELECTION.md) |
+| Distance and exact densities for random restricted Grassmann codes | Internal result | proved | [Source](THETA_SELECTION.md) |
+| Sharp selection cost above three eighths | Internal result | proved | [Source](THETA_SELECTION.md) |
+| Selection on the Gilbert–Varshamov curve approaching one half | Internal result | proved | [Source](THETA_SELECTION.md) |
 | Explicit prime bounds for every binary matrix on a common pool | Internal result | proved | [Source](MINOR_HEIGHTS.md) |
 | Relative accuracy under arbitrary affine conditioning at a finite cutoff | Internal result | proved | [Source](MINOR_HEIGHTS.md) |
 | Sharp prime and coefficient bit lengths at optimal minor order | Internal result | proved | [Source](MINOR_HEIGHTS.md) |
@@ -370,6 +374,7 @@ Scope limits:
 - Direct four-vertex Pfaffian checks on one fixed subset per bit obey a dimension-distance obstruction to expansion. Two-term equalities between different readings of the same bit permit expanding check graphs. The degree-four lift after merging gives rate at least 1/4, relative distance above 1/128 and linear-time correction of a fixed fraction with high probability. No efficiency estimate for finding a prescribed message prime.
 - When the first bit vanishes identically, the next bit reads every binary linear code directly. Every output belongs to the code, and selection by two adjacencies gives uniform words on three quarters of admissible primes. This is optimal for the parity code under selection by rows and fixed congruences.
 - For codes chosen by puncturing the binary Grassmannian, a single pivot gives the Gilbert–Varshamov rate through limiting distance 3/8 with O(√n) fixed primes and one moving prime. In this positive-rate regime half the admissible primes is optimal for uniform linear codes. The 3/8 ceiling allows nonlinear codes at any selection density bounded below.
+- For single second bits with one moving prime and O(√n) fixed primes, put bⱼ=(1−4⁻ʲ)/2. At bₛ<δ≤bₛ₊₁ and any positive rate R≤1−H₂(δ), the least leading cost −log₂(density) is s√(2Rn) for limiting distance at least δ. Requiring d≥ceil(δn) shifts equality to the next step. The converse allows nonlinear uniform outputs and arbitrary selectors.
 - The dimension-eleven minimum lies between 33 and 35. Length 33 requires an odd word. Below 35 a projective example must have trivial coordinate automorphism group. Both marked lengths require minimum words meeting in five positions. The maximum number of zero-sum cliques through an edge is at most ten, and at least two at marked length 34.
 - With consecutive prime columns in the 431 graph and independently sampled row primes, the threshold for eventual minimality is log₂(4/3)/2. At equality the limiting relative minimum intersection is zero. This uses the imported Dedekind ERH theorem.
 - The two deterministic prime constructions at 431 attain limiting rate log₂(4/3)/2. Classical density suffices for termination. Polynomial prime sizes use the 31/32 zero-free region and quantitative Chebotarev. Both selection algorithms take exponential time.

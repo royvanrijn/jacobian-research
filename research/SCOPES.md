@@ -134410,6 +134410,8 @@ When the first bit vanishes identically, the next bit reads every binary linear 
 
 For codes chosen by puncturing the binary Grassmannian, a single pivot gives the Gilbert–Varshamov rate through limiting distance 3/8 with O(√n) fixed primes and one moving prime. In this positive-rate regime half the admissible primes is optimal for uniform linear codes. The 3/8 ceiling allows nonlinear codes at any selection density bounded below.
 
+For single second bits with one moving prime and O(√n) fixed primes, put bⱼ=(1−4⁻ʲ)/2. At bₛ<δ≤bₛ₊₁ and any positive rate R≤1−H₂(δ), the least leading cost −log₂(density) is s√(2Rn) for limiting distance at least δ. Requiring d≥ceil(δn) shifts equality to the next step. The converse allows nonlinear uniform outputs and arbitrary selectors.
+
 The dimension-eleven minimum lies between 33 and 35. Length 33 requires an odd word. Below 35 a projective example must have trivial coordinate automorphism group. Both marked lengths require minimum words meeting in five positions. The maximum number of zero-sum cliques through an edge is at most ten, and at least two at marked length 34.
 
 With consecutive prime columns in the 431 graph and independently sampled row primes, the threshold for eventual minimality is log₂(4/3)/2. At equality the limiting relative minimum intersection is zero. This uses the imported Dedekind ERH theorem.
@@ -135737,6 +135739,62 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 **Current blockers:** none in declared routes.
 
 **Verification limits:** The forced direction may be a linear combination of prime vertices. The exact density upper bound uses a linear target.
+
+### COMB-UBC-ALTERNATING-MESSAGES
+
+[Exact message counts after imposing alternating rank distance](combinatorics/THETA_SELECTION.md)
+
+**Exact scope:** For t≥2, K=binom(t,2), a=K/floor(t/2) and 0≤s<floor(t/2), minimum rank distance 2s+2 permits exactly K−st additive message bits or K−sa arbitrary message bits at maximum. One pivot selects the corresponding uniform forms at costs 1+st and 1+sa.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The rank bounds are classical. Integer Walsh transforms and trace constructions through t=6 check finite identities only.
+
+### COMB-UBC-RESTRICTED-PUNCTURING
+
+[Distance and exact densities for random restricted Grassmann codes](combinatorics/THETA_SELECTION.md)
+
+**Exact scope:** For fixed s≥0, K=binom(t,2) with K/n→R in (0,1), and predetermined sets of K−o(n) bits with rank distance 2s+2, the relative distance of a random distinct-plane puncturing tends in probability to min(bₛ₊₁,H₂⁻¹(1−R)), bⱼ=(1−4⁻ʲ)/2. If bₛ<δ<bₛ₊₁ and K≤n(1−H₂(δ)), the optimal densities in this pivot design for d≥ceil(δn) and more than 2^(2t) words are 2^(−1−st) linear and 2^(−1−sa) unrestricted with high probability, a=K/floor(t/2).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The distance limit fixes the restriction before the random planes. The density maximum permits adaptive selection. Odd t at s=1 admits a small nonlinear exception without the size cutoff.
+
+### COMB-UBC-SELECTION-COST
+
+[Sharp selection cost above three eighths](combinatorics/THETA_SELECTION.md)
+
+**Exact scope:** For uniform binary single second-bit outputs, globally zero first bits, one moving prime and m=O(√n), put bⱼ=(1−4⁻ʲ)/2. At k/n→R>0 and liminf d/n≥δ with bₛ<δ≤bₛ₊₁, −log₂ β≥s√(2k)−O(1). For d≥ceil(δn) use bₛ≤δ<bₛ₊₁ with O(log n) loss at equality. For 0<R≤1−H₂(δ) both leading costs are attained by linear codes with loss O(1).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The converse permits arbitrary selectors and nonlinear supports. The checker tests contraction increments and support averages in dimension four. No universal rate upper bound by Gilbert–Varshamov is inferred.
+
+### COMB-UBC-SELECTION-HALF
+
+[Selection on the Gilbert–Varshamov curve approaching one half](combinatorics/THETA_SELECTION.md)
+
+**Exact scope:** For ε=1−2δₙ→0⁺ with ε√n/log n→∞, k∼n(1−H₂(δₙ)), d≥ceil(δₙn) and m=O(√k), the optimal cost for uniform single second-bit codes with one moving prime is asymptotic to √(2k) log₂(1/ε)/2. At limiting distance 1/2 every binary code sequence has vanishing rate.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The moving estimate requires ε√n/log n→∞. It makes no claim of uniform prime-height errors.
 
 ### COMB-UBC-MINOR-HEIGHT
 
@@ -138851,6 +138909,7 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 | COMB-TRIFFERENT-RANK-SIX | claim | proved / complete | In rank 2 through 6, for lengths left by the collision bound and minimum evaluation weight at least three, the ordered failure count is at least ceil(9^k (√5/3)^m). | [combinatorics/PROJECTIVE_TRIFFERENT.md](combinatorics/PROJECTIVE_TRIFFERENT.md): Searching all sections through rank six, lift costs and coverage; [combinatorics/replay/check_projective_trifferent.cpp](combinatorics/replay/check_projective_trifferent.cpp): price_six, lift, profile, finish and exhaustive section generation |
 | COMB-TRIFFERENT-TILT | claim | proved / complete | For a nonzero dual word of block weight w, (7) bounds the logarithm of its correction relative to (2/25)^w using the codimension and projection ranks of its coordinatewise annihilator in the code. | [combinatorics/LINEAR_TRIFFERENT.md](combinatorics/LINEAR_TRIFFERENT.md): A lower bound on each correction, (6)–(7) |
 | COMB-TRIFFERENT-TRIANGLES | claim | proved / complete | For the indicated triangle caps and minimum evaluation weights, (6) gives N≥86006 for two bases at (7,14), ≥58478 at (7,15), ≥43958 at (7,16) and ≥402762 at (8,16). | [combinatorics/PROJECTIVE_TRIFFERENT.md](combinatorics/PROJECTIVE_TRIFFERENT.md): A lower bound from the number of triangles, (4) and (6); [combinatorics/replay/check_trifferent_weights.py](combinatorics/replay/check_trifferent_weights.py): SMALL and triangles |
+| COMB-UBC-CONTRACTION-QUANTILE | claim | proved / complete | For M a subspace of the exterior square of a binary m-space, if contractions by a fraction ρ>0 of its covectors have rank at most r, then dim M ≤ binom(r+1,2)+(3m/2)(ceil(log₂(1/ρ))+2). | [combinatorics/THETA_SELECTION.md](combinatorics/THETA_SELECTION.md): Lemma S4, equations (6)–(7) |
 | GAP-COMB-KEMPE-PRESCRIBED | gap | falsified / complete | For every simple sphere triangulation and degree-five vertex, every trapped Kempe class on the deletion supplies at most three cuts whose sum extends to a first bit of a proper four-colouring. | [combinatorics/KEMPE_SPAN.md](combinatorics/KEMPE_SPAN.md): Theorem (Failure of the entire span).; [combinatorics/replay/check_kempe_span.py](combinatorics/replay/check_kempe_span.py): Python 3 checker; [combinatorics/replay/check_kempe_cuts.py](combinatorics/replay/check_kempe_cuts.py): Seed and edge data for order 142 |
 | GAP-COMB-ODD-SIGNED-FORM | gap | open / partial | For each odd prime ℓ find a fixed half-integral-weight form and a cyclic twist prime set as in the localization theorem, with a fixed squarefree multiplier and predetermined separable normalizations satisfying both orientation tests, expansion (5) and conditional balance on every finite pool. | [combinatorics/ODD_PRIME_ORIENTATION.md](combinatorics/ODD_PRIME_ORIENTATION.md): A single-coefficient criterion |
 | GAP-COMB-THETA-SHARP-TUPLES | gap | open / partial | For every fixed t>=2 and every prescribed list with the fixed theta multipliers, does the number of ordered tuples of diameter at most lambda times the mean gap satisfy the liminf lower bound (3) of THETA_CONSECUTIVE with a positive constant independent of lambda along arbitrarily small fixed lambda? | [combinatorics/THETA_SHORT_TUPLES.md](combinatorics/THETA_SHORT_TUPLES.md): What the sharper estimate would cost |

@@ -203830,6 +203830,149 @@
           ]
         },
         {
+          "checker": "combinatorics/replay/theta_selection.py",
+          "artifact_hash": "sha256:072a40a08d90a0a31c06b8ba116b80cf8551a2b4930d942b8f0e92e256bf2374",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/THETA_SELECTION.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/theta_selection.py"
+          ],
+          "id": "COMB-UBC-ALTERNATING-MESSAGES",
+          "title": "Exact message counts after imposing alternating rank distance",
+          "scope": "For t≥2, K=binom(t,2), a=K/floor(t/2) and 0≤s<floor(t/2), minimum rank distance 2s+2 permits exactly K−st additive message bits or K−sa arbitrary message bits at maximum. One pivot selects the corresponding uniform forms at costs 1+st and 1+sa.",
+          "proof_type": "written with finite checks",
+          "verification_note": "The rank bounds are classical. Integer Walsh transforms and trace constructions through t=6 check finite identities only.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_SELECTION.md",
+              "sha256": "df3dbff3c54530be6932d9f3c8c548622911b15e81912717feb64e0098e1d33c",
+              "locator": "Proposition S2, equations (2)–(3) and finite checks"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Maximum alternating message bits",
+              "sense": "exact",
+              "domain": "Binary t by t matrices at rank distance ≥2s+2, 0≤s<floor(t/2)",
+              "units": "bits",
+              "expression": "binom(t,2)−st additive, binom(t,2)−s·binom(t,2)/floor(t/2) unrestricted"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/THETA_SELECTION.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-UBC-RESTRICTED-PUNCTURING",
+          "title": "Distance and exact densities for random restricted Grassmann codes",
+          "scope": "For fixed s≥0, K=binom(t,2) with K/n→R in (0,1), and predetermined sets of K−o(n) bits with rank distance 2s+2, the relative distance of a random distinct-plane puncturing tends in probability to min(bₛ₊₁,H₂⁻¹(1−R)), bⱼ=(1−4⁻ʲ)/2. If bₛ<δ<bₛ₊₁ and K≤n(1−H₂(δ)), the optimal densities in this pivot design for d≥ceil(δn) and more than 2^(2t) words are 2^(−1−st) linear and 2^(−1−sa) unrestricted with high probability, a=K/floor(t/2).",
+          "proof_type": "written",
+          "verification_note": "The distance limit fixes the restriction before the random planes. The density maximum permits adaptive selection. Odd t at s=1 admits a small nonlinear exception without the size cutoff.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_SELECTION.md",
+              "sha256": "df3dbff3c54530be6932d9f3c8c548622911b15e81912717feb64e0098e1d33c",
+              "locator": "Theorem S3, (4)–(5) and the small-support exception"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Optimal selection density with high probability",
+              "sense": "exact",
+              "domain": "Random pivot design, K≤n(1−H₂(δ)), K/n→R>0, bₛ<δ<bₛ₊₁, more than 2^(2t) words, d≥ceil(δn)",
+              "units": "relative density",
+              "expression": "2^(−1−st) linear, 2^(−1−sa) unrestricted, a=K/floor(t/2)"
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/theta_selection.py",
+          "artifact_hash": "sha256:072a40a08d90a0a31c06b8ba116b80cf8551a2b4930d942b8f0e92e256bf2374",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/THETA_SELECTION.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/theta_selection.py"
+          ],
+          "id": "COMB-UBC-SELECTION-COST",
+          "title": "Sharp selection cost above three eighths",
+          "scope": "For uniform binary single second-bit outputs, globally zero first bits, one moving prime and m=O(√n), put bⱼ=(1−4⁻ʲ)/2. At k/n→R>0 and liminf d/n≥δ with bₛ<δ≤bₛ₊₁, −log₂ β≥s√(2k)−O(1). For d≥ceil(δn) use bₛ≤δ<bₛ₊₁ with O(log n) loss at equality. For 0<R≤1−H₂(δ) both leading costs are attained by linear codes with loss O(1).",
+          "proof_type": "written with finite checks",
+          "verification_note": "The converse permits arbitrary selectors and nonlinear supports. The checker tests contraction increments and support averages in dimension four. No universal rate upper bound by Gilbert–Varshamov is inferred.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_SELECTION.md",
+              "sha256": "df3dbff3c54530be6932d9f3c8c548622911b15e81912717feb64e0098e1d33c",
+              "locator": "Theorem S1, Lemma S4 and proof of S1, equations (6)–(10)"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Minimum leading negative log₂ selection density",
+              "sense": "exact",
+              "domain": "One moving prime, single second bits, m=O(√n), 0<R≤1−H₂(δ), bₛ<δ≤bₛ₊₁, liminf d/n≥δ",
+              "units": "bits per √n",
+              "expression": "s√(2R)"
+            },
+            {
+              "quantity": "Minimum leading negative log₂ selection density",
+              "sense": "exact",
+              "domain": "One moving prime, single second bits, m=O(√n), 0<R≤1−H₂(δ), bₛ≤δ<bₛ₊₁, d≥ceil(δn)",
+              "units": "bits per √n",
+              "expression": "s√(2R)"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/THETA_SELECTION.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-UBC-SELECTION-HALF",
+          "title": "Selection on the Gilbert–Varshamov curve approaching one half",
+          "scope": "For ε=1−2δₙ→0⁺ with ε√n/log n→∞, k∼n(1−H₂(δₙ)), d≥ceil(δₙn) and m=O(√k), the optimal cost for uniform single second-bit codes with one moving prime is asymptotic to √(2k) log₂(1/ε)/2. At limiting distance 1/2 every binary code sequence has vanishing rate.",
+          "proof_type": "written",
+          "verification_note": "The moving estimate requires ε√n/log n→∞. It makes no claim of uniform prime-height errors.",
+          "sources": [
+            {
+              "path": "combinatorics/THETA_SELECTION.md",
+              "sha256": "df3dbff3c54530be6932d9f3c8c548622911b15e81912717feb64e0098e1d33c",
+              "locator": "Corollary S5, (11) and the endpoint argument"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Minimum leading negative log₂ selection density",
+              "sense": "exact",
+              "domain": "Single second bits, moving GV target, ε=1−2δₙ→0⁺, ε√n/log n→∞ and m=O(√k)",
+              "units": "bits",
+              "expression": "√(2k) log₂(1/ε)/2"
+            }
+          ]
+        },
+        {
           "checker": null,
           "artifact_hash": null,
           "independent_replay": false,
@@ -211653,6 +211796,7 @@
         "Direct four-vertex Pfaffian checks on one fixed subset per bit obey a dimension-distance obstruction to expansion. Two-term equalities between different readings of the same bit permit expanding check graphs. The degree-four lift after merging gives rate at least 1/4, relative distance above 1/128 and linear-time correction of a fixed fraction with high probability. No efficiency estimate for finding a prescribed message prime.",
         "When the first bit vanishes identically, the next bit reads every binary linear code directly. Every output belongs to the code, and selection by two adjacencies gives uniform words on three quarters of admissible primes. This is optimal for the parity code under selection by rows and fixed congruences.",
         "For codes chosen by puncturing the binary Grassmannian, a single pivot gives the Gilbert–Varshamov rate through limiting distance 3/8 with O(√n) fixed primes and one moving prime. In this positive-rate regime half the admissible primes is optimal for uniform linear codes. The 3/8 ceiling allows nonlinear codes at any selection density bounded below.",
+        "For single second bits with one moving prime and O(√n) fixed primes, put bⱼ=(1−4⁻ʲ)/2. At bₛ<δ≤bₛ₊₁ and any positive rate R≤1−H₂(δ), the least leading cost −log₂(density) is s√(2Rn) for limiting distance at least δ. Requiring d≥ceil(δn) shifts equality to the next step. The converse allows nonlinear uniform outputs and arbitrary selectors.",
         "The dimension-eleven minimum lies between 33 and 35. Length 33 requires an odd word. Below 35 a projective example must have trivial coordinate automorphism group. Both marked lengths require minimum words meeting in five positions. The maximum number of zero-sum cliques through an edge is at most ten, and at least two at marked length 34.",
         "With consecutive prime columns in the 431 graph and independently sampled row primes, the threshold for eventual minimality is log₂(4/3)/2. At equality the limiting relative minimum intersection is zero. This uses the imported Dedekind ERH theorem.",
         "The two deterministic prime constructions at 431 attain limiting rate log₂(4/3)/2. Classical density suffices for termination. Polynomial prime sizes use the 31/32 zero-free region and quantitative Chebotarev. Both selection algorithms take exponential time.",
@@ -538086,6 +538230,41 @@
           }
         ],
         "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-COMB-SANTONASTASO-ALTERNATING",
+        "title": "Maximum additive alternating codes over the binary field",
+        "scope": "Santonastaso, arXiv:2611.22622v1, Theorem 1.2. For t≥2 and 0≤s<floor(t/2), an additive subgroup of binary alternating t by t matrices with minimum rank distance at least 2s+2 has at most 2^(binom(t,2)−st) members. Linear equality holds for both parities.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "combinatorics/THETA_SELECTION.md",
+            "sha256": "df3dbff3c54530be6932d9f3c8c548622911b15e81912717feb64e0098e1d33c",
+            "locator": "Proposition S2, additive case. Theorems 1.2 and 5.1–5.2, Proposition 5.3 with q=2 and distance 2s+2."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "COMB-UBC-CONTRACTION-QUANTILE",
+        "title": "Lower tail of the dimension of a contraction",
+        "scope": "For M a subspace of the exterior square of a binary m-space, if contractions by a fraction ρ>0 of its covectors have rank at most r, then dim M ≤ binom(r+1,2)+(3m/2)(ceil(log₂(1/ρ))+2).",
+        "topic": "combinatorics",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/THETA_SELECTION.md",
+            "sha256": "df3dbff3c54530be6932d9f3c8c548622911b15e81912717feb64e0098e1d33c",
+            "locator": "Lemma S4, equations (6)–(7)"
+          }
+        ]
       },
       {
         "id": "EXT-COMB-MAC-LANE-PLANARITY",
@@ -907637,6 +907816,74 @@
         "assessment": "Use all-ones probabilities on information positions with independent kernels and then on independent quotient planes. Off-pivot support is small. Matching masses on cosets of the common evaluation space gives exact equality."
       },
       {
+        "id": "RULE-COMB-UBC-ALTERNATING-MESSAGES",
+        "premises": [
+          "EXT-COMB-SANTONASTASO-ALTERNATING",
+          "COMB-UBC-PLANE-READINGS"
+        ],
+        "conclusion": "COMB-UBC-ALTERNATING-MESSAGES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_SELECTION.md",
+          "sha256": "df3dbff3c54530be6932d9f3c8c548622911b15e81912717feb64e0098e1d33c",
+          "locator": "Proposition S2, equations (2)–(3) and finite checks"
+        },
+        "assessment": "Specialize the additive theorem. Use a binary Fourier proof of the Delsarte–Goethals bound and the symmetric trace construction followed by the alternating lift for even t. Apply the pivot law."
+      },
+      {
+        "id": "RULE-COMB-UBC-RESTRICTED-PUNCTURING",
+        "premises": [
+          "COMB-UBC-ALTERNATING-MESSAGES",
+          "COMB-UBC-GRASSMANN-GV",
+          "COMB-UBC-PLANE-READINGS"
+        ],
+        "conclusion": "COMB-UBC-RESTRICTED-PUNCTURING",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_SELECTION.md",
+          "sha256": "df3dbff3c54530be6932d9f3c8c548622911b15e81912717feb64e0098e1d33c",
+          "locator": "Theorem S3, (4)–(5) and the small-support exception"
+        },
+        "assessment": "Count distinct differences for the first moment and pack from one message for the second moment. All low ranks fail simultaneously in the strict gap. A word unavailable off the pivot controls uniform mass."
+      },
+      {
+        "id": "RULE-COMB-UBC-SELECTION-COST",
+        "premises": [
+          "COMB-UBC-RESTRICTED-PUNCTURING",
+          "COMB-UBC-CONTRACTION-QUANTILE",
+          "COMB-UBC-SECOND-BIT-CAPACITY",
+          "COMB-UBC-PLANE-POOL"
+        ],
+        "conclusion": "COMB-UBC-SELECTION-COST",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_SELECTION.md",
+          "sha256": "df3dbff3c54530be6932d9f3c8c548622911b15e81912717feb64e0098e1d33c",
+          "locator": "Theorem S1, Lemma S4 and proof of S1, equations (6)–(10)"
+        },
+        "assessment": "In a large affine component, intersect a high contraction rank event with a short support event. Bound separated pairs within each coset. At a hard endpoint force one position to be missed. Attain the bound by selecting an optimal additive message space on the pivot."
+      },
+      {
+        "id": "RULE-COMB-UBC-SELECTION-HALF",
+        "premises": [
+          "COMB-UBC-SELECTION-COST",
+          "COMB-UBC-ALTERNATING-MESSAGES",
+          "COMB-UBC-PLANE-READINGS"
+        ],
+        "conclusion": "COMB-UBC-SELECTION-HALF",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/THETA_SELECTION.md",
+          "sha256": "df3dbff3c54530be6932d9f3c8c548622911b15e81912717feb64e0098e1d33c",
+          "locator": "Corollary S5, (11) and the endpoint argument"
+        },
+        "assessment": "Use the quantitative hard bound one rank step below the moving cutoff. Above it the mean gap controls every low-rank difference, and an entropy estimate handles the higher ranks."
+      },
+      {
         "id": "RULE-COMB-UBC-MINOR-HEIGHT",
         "premises": [
           "EXT-COMB-UBC-PRIME-CLASSES",
@@ -1071738,6 +1071985,80 @@
               "role": "context",
               "nodes": [
                 "COMB-UBC-GRASSMANN-GV"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-SANTONASTASO-ALTERNATING",
+          "title": "The Cooperstein conjecture and additive alternating d-codes",
+          "citation": "Paolo Santonastaso, arXiv:2611.22622v1, 17 November 2026, Theorem 1.2 and §5.",
+          "urls": [
+            "https://arxiv.org/pdf/2611.22622v1#page=3",
+            "https://arxiv.org/pdf/2611.22622v1#page=19"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected the additive bound, the Pfaffian shift and indicator argument, the final parity deduction and the trace construction in both parities. The binary specialization imports the theorem. No independent audit of the resolution inputs.",
+          "uses": [
+            {
+              "path": "combinatorics/THETA_SELECTION.md",
+              "locator": "Proposition S2, additive case. Theorems 1.2, 4.6, 5.1–5.2 and Propositions 3.1, 5.3.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-COMB-SANTONASTASO-ALTERNATING",
+                "COMB-UBC-ALTERNATING-MESSAGES"
+              ]
+            }
+          ],
+          "identifiers": {
+            "arxiv": "2611.22622"
+          }
+        },
+        {
+          "id": "REF-COMB-SCHMIDT-BILINEAR-EVEN",
+          "title": "Symmetric bilinear forms over finite fields of even characteristic",
+          "citation": "Kai-Uwe Schmidt, revised 15 May 2010, §2, Theorems 6 and 12 and §4.1.",
+          "urls": [
+            "https://math.uni-paderborn.de/fileadmin-eim/mathematik/AG-Diskrete_Mathematik/Publications-schmidt/bilinear.pdf#page=8"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read the alternating lift, its rank comparison, the restated unrestricted bound and the odd-dimensional trace construction. The binary argument including the bound is given in full. Delsarte and Goethals are cited via Schmidt.",
+          "uses": [
+            {
+              "path": "combinatorics/THETA_SELECTION.md",
+              "locator": "Proposition S2, arbitrary sets, the Delsarte–Goethals bound and the symmetric trace lift.",
+              "role": "context",
+              "nodes": [
+                "COMB-UBC-ALTERNATING-MESSAGES"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-PARTIAL-SPREADS",
+          "title": "Partial spreads and vector space partitions",
+          "citation": "Thomas Honold, Michael Kiermaier and Sascha Kurz, Corollary 1, p. 8.",
+          "urls": [
+            "https://epub.uni-bayreuth.de/id/eprint/3244/3/partial_spreads_and_vsp_rev_arxiv.pdf#page=8"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected the Beutelspacher bound for dimension congruent to one and its line case. The binary count and construction are proved directly.",
+          "uses": [
+            {
+              "path": "combinatorics/THETA_SELECTION.md",
+              "locator": "Theorem S3, why the size condition matters, maximum partial line spreads.",
+              "role": "context",
+              "nodes": [
+                "COMB-UBC-RESTRICTED-PUNCTURING"
               ]
             }
           ]
@@ -1471334,6 +1471655,92 @@
           "dependencies": [],
           "gaps": [],
           "explanation": "Binary plane support, row, wedge and spectrum checks through dimension five and a length-15 puncturing.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/THETA_SELECTION.md",
+          "sha256": "df3dbff3c54530be6932d9f3c8c548622911b15e81912717feb64e0098e1d33c",
+          "role": "proof",
+          "claims": [
+            "COMB-UBC-ALTERNATING-MESSAGES",
+            "COMB-UBC-RESTRICTED-PUNCTURING",
+            "COMB-UBC-SELECTION-COST",
+            "COMB-UBC-SELECTION-HALF",
+            "COMB-UBC-CONTRACTION-QUANTILE"
+          ],
+          "dependencies": [
+            "EXT-COMB-SANTONASTASO-ALTERNATING",
+            "COMB-UBC-PLANE-READINGS",
+            "COMB-UBC-PLANE-POOL",
+            "COMB-UBC-GRASSMANN-GV",
+            "COMB-UBC-SECOND-BIT-CAPACITY"
+          ],
+          "gaps": [],
+          "explanation": "Exact rank costs, typical restricted distance, a contraction quantile estimate and the sharp density exponent for general uniform selection including moving targets.",
+          "statements": [
+            {
+              "locator": "Theorem S1 (Sharp selection cost).",
+              "kind": "theorem",
+              "line": 32,
+              "title": "Theorem S1 (Sharp selection cost).",
+              "nodes": [
+                "COMB-UBC-SELECTION-COST"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition S2 (Exact message counts).",
+              "kind": "proposition",
+              "line": 76,
+              "title": "Proposition S2 (Exact message counts).",
+              "nodes": [
+                "COMB-UBC-ALTERNATING-MESSAGES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem S3 (Typical distance and exact optimal densities).",
+              "kind": "theorem",
+              "line": 182,
+              "title": "Theorem S3 (Typical distance and exact optimal densities).",
+              "nodes": [
+                "COMB-UBC-RESTRICTED-PUNCTURING"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma S4 (Contraction ranks).",
+              "kind": "lemma",
+              "line": 291,
+              "title": "Lemma S4 (Contraction ranks).",
+              "nodes": [
+                "COMB-UBC-CONTRACTION-QUANTILE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary S5 (Moving targets).",
+              "kind": "corollary",
+              "line": 414,
+              "title": "Corollary S5 (Moving targets).",
+              "nodes": [
+                "COMB-UBC-SELECTION-HALF"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/theta_selection.py",
+          "sha256": "072a40a08d90a0a31c06b8ba116b80cf8551a2b4930d942b8f0e92e256bf2374",
+          "role": "evidence",
+          "claims": [
+            "COMB-UBC-ALTERNATING-MESSAGES",
+            "COMB-UBC-SELECTION-COST"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Exact Walsh transforms and trace constructions through dimension six, and contraction increments and supports for two four-dimensional lists.",
           "statements": []
         },
         {
