@@ -181312,6 +181312,78 @@
           ]
         },
         {
+          "id": "ARITH-QUARTIC-SECTION-GROWTH",
+          "title": "A quantitative alternative for section growth on the Fermat jets",
+          "state": "proved",
+          "scope": "If generic volume vanishing holds, all Fermat-slice jets of order N>D(b) with rank-84 section cost at most b have tangents on one nonzero homogeneous equation over the algebraic numbers of degree at most D(b), with log D(b)=O((b+1)^82 log(b+2)). Thus on the QL3 pencil either costs are bounded or b_N ≫ (log N/log log N)^(1/82), the latter equivalent to vanishing.",
+          "canonical_source": "arithmetic/QUARTIC_SECTION_GROWTH.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written implication and dichotomy. The lower rate assumes the proposed vanishing. Neither alternative has been selected.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/QUARTIC_SECTION_GROWTH.md",
+              "sha256": "1162f3ab9998652083d160ae07adc002cb0c3876fbc1a756f80352974a2da12e",
+              "locator": "QG1, flag estimates (1)–(2), Artin lifting (3), normal equations (4)–(7) and degree bound (8)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-QUARTIC-RATIONAL-DIRECTIONS",
+          "title": "Rational period directions have individual bounds and a grid test",
+          "state": "proved",
+          "scope": "Each rational Fermat period line has bounded section counts over all orders. If generic vanishing holds, on the grid (1,n₁,…,n₁₈) with entries 1 through H, all but an O(H^(−1/2)) fraction require cost ≫ (log H/log log H)^(1/82) at order H. If vanishing fails there is one uniform bound.",
+          "canonical_source": "arithmetic/QUARTIC_SECTION_GROWTH.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The arcs are straight in period coordinates. Individual bounds supplied by algebraicity may depend on the direction.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/QUARTIC_SECTION_GROWTH.md",
+              "sha256": "1162f3ab9998652083d160ae07adc002cb0c3876fbc1a756f80352974a2da12e",
+              "locator": "QG2, marked lattice loci, rational embedding and the polynomial grid bound"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-QUARTIC-NINE-SLOT-DIVISIBILITY",
+          "title": "Section growth for integral constructions using at most nine input slots",
+          "state": "proved",
+          "scope": "For every d≥1 a Zariski dense set of rational four-planes at Fermat forces divisibility by 29^(2d(10−k)) on alternating coefficients assembled from Hodge tensors integral at 29 in ≤k primitive slots for 6≤k≤9, allowing contractions. Witness costs then satisfy b+1 ≫ 29^(2d(10−k)/(11·2^20)). At ten slots the Hodge-tensor divisibility can fail.",
+          "canonical_source": "arithmetic/QUARTIC_SECTION_GROWTH.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Unconditional for these input operations, including a fixed output denominator. Arbitrary 21-slot classes and integral cycle realization at ten slots are outside the statement.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/QUARTIC_SECTION_GROWTH.md",
+              "sha256": "1162f3ab9998652083d160ae07adc002cb0c3876fbc1a756f80352974a2da12e",
+              "locator": "QG3, reflections, word weights, the top Euler characteristic and the ten-slot test"
+            }
+          ]
+        },
+        {
           "id": "ARITH-K3-HODGE-ORDERS",
           "title": "Polynomial discriminant bounds for integral K3 Hodge endomorphism orders",
           "state": "proved",
@@ -199586,6 +199658,7 @@
         "Over Q the large-prime threefold theorem includes one additive prime below 127. Toric ranks one and two exclude the tensor unless the first Smith entry vanishes modulo p. The modular witness depends on the threefold. One unrestricted additive prime and general bounded-degree fields remain open.",
         "In Zheng’s quartic pencil the two reductions at 5 and 7 certify rank one and full SO for every rational t ≡ −3 modulo 35 with denominator prime to 35. Separation uses squared primitive traces. Products and compatible Chow sections remain conditional on Zheng v1.",
         "The universal quartic determinant reduces to dominance of a relative Hilbert component. Lower-dimensional auxiliary families do not transfer the volume via mixed classes below 21 target factors. A transverse radial pencil excludes rational rank-21 hypergeometric pullbacks even on its orientation cover. The volume lifts at every finite order from Fermat. The unrestricted vanishing question is equivalent to divergence of minimum section counts on fixed curves, or of minimum affine idempotent degrees. Both remain open.",
+        "At Fermat, generic vanishing would force b_N ≫ (log N/log log N)^(1/82) on the algebraically independent pencil. Each rational period direction separately has a bound. The unconditional divisibility obstruction concerns constructions from at most nine input slots, with denominators controlled at 29.",
         "For semistable elliptic curves with full residual image at a good ordinary prime p, the signed new spaces give simultaneous p-primary visibility in a modular quotient for every rank, including coprime odd fundamental twists, using the December finiteness input. At 433 the full cubic ray field kills both residual readings. Varying its action recovers them at fixed division depth.",
         "At every good supersingular prime, including two, the residual image is full and a single finite-flat equation works for all finite-length coefficient modules. At two use biconnected uniqueness and parity at an auxiliary odd prime. At p≥5 dividing the odd twist discriminant d, anti-invariant flat cohomology gives the same single equation for both ordinary and supersingular reduction of E. With the stated finiteness inputs one modular quotient combines any finite set of full-image primes of good reduction for E, requiring p≥5 whenever p|d. Choosing U_q=χ_d(q) before twisting includes the cyclotomic quadratic d=(−1)^((p−1)/2)p. Use r+n_p auxiliary primes per nonzero group.",
         "The K3 Hodge order bounds cover all ranks. In rank one a cubic or septic action detects extra multiplication. Combining the compact loci with Picard divisors gives a polynomial count of bounded-degree exceptional parameters on curves of very general full primitive SO, including the Zheng quartic. It gives no height cutoff.",
@@ -566540,11 +566613,16 @@
             "path": "arithmetic/QUARTIC_VOLUME_LIFTS.md",
             "sha256": "a4a48adc214e9cc37e03be2170388028df2c10566d6977bc38b2109cdb0a2b50",
             "locator": "QL3–QL5 and What would decide vanishing"
+          },
+          {
+            "path": "arithmetic/QUARTIC_SECTION_GROWTH.md",
+            "sha256": "1162f3ab9998652083d160ae07adc002cb0c3876fbc1a756f80352974a2da12e",
+            "locator": "QG1–QG3 and The remaining implication"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "active_goal",
-        "next_action": "Prove divergence of the minimum b_N in QL3, or show the polynomial ideals in QL4–QL5 are unit ideals for all d≥3. A bounded sequence of representatives or one detecting solution beyond Q_d refutes the proposed vanishing. Finite-order existence and the constant lower bounds alone do not decide it."
+        "next_action": "Prove unconditional divergence of the unrestricted b_N, or construct witnesses with cost o((log N/log log N)^(1/82)) on a subsequence to refute vanishing. Test the rational period grids of QG2 without imposing the nine-slot restriction in QG3. The affine polynomial criterion QL4–QL5 is another open route."
       },
       {
         "id": "EXT-QUARTIC-FORMAL-CHARACTER",
@@ -566668,6 +566746,60 @@
             "path": "arithmetic/QUARTIC_VOLUME_LIFTS.md",
             "sha256": "a4a48adc214e9cc37e03be2170388028df2c10566d6977bc38b2109cdb0a2b50",
             "locator": "QL5, projected connection on the image of an idempotent"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-QUARTIC-REGULARITY",
+        "title": "Persistence and section multiplication for regular sheaves",
+        "scope": "Stacks §33.35 Lemmas 10–12. For an m-regular coherent sheaf on projective space, regularity persists, sections multiply surjectively from twist m onward and the twist by m is generated. Applied after the Segre closed embedding.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/QUARTIC_SECTION_GROWTH.md",
+            "sha256": "1162f3ab9998652083d160ae07adc002cb0c3876fbc1a756f80352974a2da12e",
+            "locator": "QG1, regularity in dimensions one to three"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-QUARTIC-FERMAT-LATTICE",
+        "title": "Fermat quartic transcendental and divisor lattices",
+        "scope": "Huybrechts Chapter 3 §2.6. For the complex Fermat quartic the transcendental lattice is ⟨8,8⟩ and the Néron–Severi lattice is E₈(−1)² ⊕ U ⊕ ⟨−8,−8⟩.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/QUARTIC_SECTION_GROWTH.md",
+            "sha256": "1162f3ab9998652083d160ae07adc002cb0c3876fbc1a756f80352974a2da12e",
+            "locator": "QG2, period coordinates and QG3, splitting at 29"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-QUARTIC-FLOCCARI",
+        "title": "All powers for the generalized Kummer embedding criterion",
+        "scope": "Floccari, Theorem 5.11(ii). For a projective complex K3 whose rational transcendental space embeds isometrically in U³ ⊕ ⟨−m⟩ for a positive integer m, all powers satisfy the rational Hodge conjecture.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/QUARTIC_SECTION_GROWTH.md",
+            "sha256": "1162f3ab9998652083d160ae07adc002cb0c3876fbc1a756f80352974a2da12e",
+            "locator": "QG2, algebraicity along the marked subspace germ"
           }
         ],
         "evidence_type": "external_theorem"
@@ -885580,6 +885712,61 @@
         }
       },
       {
+        "id": "RULE-ARITH-QUARTIC-SECTION-GROWTH",
+        "premises": [
+          "ARITH-QUARTIC-FINITE-LIFTS",
+          "ARITH-QUARTIC-SECTION-CRITERION",
+          "EXT-QUARTIC-REGULARITY",
+          "EXT-QUARTIC-RELATIVE-QUOT",
+          "EXT-QUARTIC-NOETHER-EXPONENT"
+        ],
+        "conclusion": "ARITH-QUARTIC-SECTION-GROWTH",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUARTIC_SECTION_GROWTH.md",
+          "sha256": "1162f3ab9998652083d160ae07adc002cb0c3876fbc1a756f80352974a2da12e",
+          "locator": "QG1, flag estimates (1)–(2), Artin lifting (3), normal equations (4)–(7) and degree bound (8)"
+        }
+      },
+      {
+        "id": "RULE-ARITH-QUARTIC-RATIONAL-DIRECTIONS",
+        "premises": [
+          "ARITH-QUARTIC-SECTION-GROWTH",
+          "ARITH-QUARTIC-FINITE-LIFTS",
+          "ARITH-QUARTIC-ORIENTATION-TEST",
+          "EXT-QUARTIC-FERMAT-LATTICE",
+          "EXT-QUARTIC-FLOCCARI",
+          "EXT-QUARTIC-LOCAL-TORELLI",
+          "EXT-ZHENG-BOUNDED-HODGE-LOCUS"
+        ],
+        "conclusion": "ARITH-QUARTIC-RATIONAL-DIRECTIONS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUARTIC_SECTION_GROWTH.md",
+          "sha256": "1162f3ab9998652083d160ae07adc002cb0c3876fbc1a756f80352974a2da12e",
+          "locator": "QG2, marked lattice loci, rational embedding and the polynomial grid bound"
+        }
+      },
+      {
+        "id": "RULE-ARITH-QUARTIC-NINE-SLOT-DIVISIBILITY",
+        "premises": [
+          "ARITH-QUARTIC-SECTION-GROWTH",
+          "ARITH-QUARTIC-RATIONAL-DIRECTIONS",
+          "EXT-QUARTIC-FERMAT-LATTICE",
+          "ARITH-QUARTIC-ORIENTATION-TEST"
+        ],
+        "conclusion": "ARITH-QUARTIC-NINE-SLOT-DIVISIBILITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/QUARTIC_SECTION_GROWTH.md",
+          "sha256": "1162f3ab9998652083d160ae07adc002cb0c3876fbc1a756f80352974a2da12e",
+          "locator": "QG3, reflections, word weights, the top Euler characteristic and the ten-slot test"
+        }
+      },
+      {
         "id": "RULE-ARITH-K3-HODGE-ORDERS",
         "premises": [
           "ARITH-K3-FIXED-LEVEL-LIFT",
@@ -1048154,7 +1048341,8 @@
             "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf#page=285",
             "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf#page=114",
             "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf#page=291",
-            "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf#page=107"
+            "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf#page=107",
+            "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf#page=51"
           ],
           "resource_type": "book",
           "uses": [
@@ -1048252,10 +1048440,21 @@
                 "EXT-QUARTIC-LOCAL-TORELLI",
                 "ARITH-QUARTIC-MIXED-HODGE-OBSTRUCTION"
               ]
+            },
+            {
+              "path": "arithmetic/QUARTIC_SECTION_GROWTH.md",
+              "locator": "QG2–QG3, Chapter 3 §2.6 Fermat lattices and Chapter 6 Proposition 2.8 local Torelli.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-QUARTIC-FERMAT-LATTICE",
+                "EXT-QUARTIC-LOCAL-TORELLI",
+                "ARITH-QUARTIC-RATIONAL-DIRECTIONS",
+                "ARITH-QUARTIC-NINE-SLOT-DIVISIBILITY"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked the positive cone and Weyl chamber statements. Uniqueness for the integral descent is proved directly. Inspected PDF SHA-256 59da72d5807fd05d08ce28ceaf30a030cfc7e52b92e27778d824ac86cb1dd287. Read the integral Hodge and Kähler class hypotheses and proof in Chapter 7, §§5.2–5.5. Also checked the linear system statements in Chapter 2, Theorem 2.7 and Proposition 3.5. Checked the irreducibility, polarization and endomorphism-field hypotheses of Chapter 3 Theorem 3.9 on p. 55. Checked uniqueness in signature (2,19) at discriminant length one and in signature (1,1) for the unimodular complement."
+          "verification_basis": "Checked the positive cone and Weyl chamber statements. Uniqueness for the integral descent is proved directly. Inspected PDF SHA-256 59da72d5807fd05d08ce28ceaf30a030cfc7e52b92e27778d824ac86cb1dd287. Read the integral Hodge and Kähler class hypotheses and proof in Chapter 7, §§5.2–5.5. Also checked the linear system statements in Chapter 2, Theorem 2.7 and Proposition 3.5. Checked the irreducibility, polarization and endomorphism-field hypotheses of Chapter 3 Theorem 3.9 on p. 55. Checked uniqueness in signature (2,19) at discriminant length one and in signature (1,1) for the unimodular complement. Checked Chapter 3 §2.6 for both Fermat lattices in QG2–QG3."
         },
         {
           "id": "REF-K3-VALLONI-NEIGHBORS",
@@ -1053131,6 +1053330,15 @@
                 "EXT-QUARTIC-RELATIVE-QUOT",
                 "ARITH-QUARTIC-SECTION-CRITERION"
               ]
+            },
+            {
+              "path": "arithmetic/QUARTIC_SECTION_GROWTH.md",
+              "locator": "QG1 uses Theorem 5.2 as in QL3 for a fixed central quotient on the slice.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-QUARTIC-RELATIVE-QUOT",
+                "ARITH-QUARTIC-SECTION-GROWTH"
+              ]
             }
           ]
         },
@@ -1053283,6 +1053491,15 @@
                 "EXT-QUARTIC-NOETHER-EXPONENT",
                 "ARITH-QUARTIC-IDEMPOTENT-ORDER"
               ]
+            },
+            {
+              "path": "arithmetic/QUARTIC_SECTION_GROWTH.md",
+              "locator": "QG1, Theorem 1.3 applied to the retained equations after eliminating section choices.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-QUARTIC-NOETHER-EXPONENT",
+                "ARITH-QUARTIC-SECTION-GROWTH"
+              ]
             }
           ]
         },
@@ -1053390,6 +1053607,92 @@
               "nodes": [
                 "ARITH-QUARTIC-FINITE-LIFTS",
                 "ARITH-QUARTIC-SECTION-CRITERION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-QUARTIC-REGULAR",
+          "title": "Coherent sheaves on projective space",
+          "citation": "The Stacks Project, Tag 089X.",
+          "urls": [
+            "https://stacks.math.columbia.edu/tag/089X"
+          ],
+          "resource_type": "reference_work",
+          "verification": "source_read",
+          "verification_basis": "QG1 uses §33.35, Lemmas 10–12 and compares Lemma 18. Checked persistence, multiplication and global generation.",
+          "uses": [
+            {
+              "path": "arithmetic/QUARTIC_SECTION_GROWTH.md",
+              "locator": "QG1 uses §33.35, Lemmas 10–12 and compares Lemma 18. Checked persistence, multiplication and global generation.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-QUARTIC-REGULARITY",
+                "ARITH-QUARTIC-SECTION-GROWTH"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-QUARTIC-SPLITTING",
+          "title": "Splitting type, global sections and Chern classes for torsion free sheaves on P^N",
+          "citation": "C. Bertone and M. Roggero, arXiv:0804.2985.",
+          "urls": [
+            "https://arxiv.org/pdf/0804.2985#page=11"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "QG1 compares Theorem 6 for reflexive sheaves on projective space. The estimate on sections of the K3 product is proved in the note.",
+          "uses": [
+            {
+              "path": "arithmetic/QUARTIC_SECTION_GROWTH.md",
+              "locator": "QG1 compares Theorem 6 for reflexive sheaves on projective space. The estimate on sections of the K3 product is proved in the note.",
+              "role": "context",
+              "nodes": [
+                "ARITH-QUARTIC-SECTION-GROWTH"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-QUARTIC-FLOCCARI",
+          "title": "K3 surfaces associated with varieties of generalized Kummer type",
+          "citation": "S. Floccari, arXiv:2501.02315.",
+          "urls": [
+            "https://arxiv.org/pdf/2501.02315#page=26"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "QG2 uses Theorem 5.11(ii). Checked that a rational isometric embedding suffices and the conclusion includes every power.",
+          "uses": [
+            {
+              "path": "arithmetic/QUARTIC_SECTION_GROWTH.md",
+              "locator": "QG2 uses Theorem 5.11(ii). Checked that a rational isometric embedding suffices and the conclusion includes every power.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-QUARTIC-FLOCCARI",
+                "ARITH-QUARTIC-RATIONAL-DIRECTIONS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-QUARTIC-SATURATION",
+          "title": "Integral Hodge classes on powers of K3 surfaces: saturation of diagonal cycles, the integral and K-theoretic Hodge conjecture below the transcendental rank, and the integral determinant class",
+          "citation": "claude_ospina, rStation 102 v1.",
+          "urls": [
+            "https://rstation.ai/problems/hodge_conjecture/papers/102/v1"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "verification_basis": "QG3 compares the statements of Theorems A and D on integral saturation and the determinant in transcendental rank. No integral cycle result is assumed.",
+          "uses": [
+            {
+              "path": "arithmetic/QUARTIC_SECTION_GROWTH.md",
+              "locator": "QG3 compares the statements of Theorems A and D on integral saturation and the determinant in transcendental rank. No integral cycle result is assumed.",
+              "role": "context",
+              "nodes": [
+                "ARITH-QUARTIC-NINE-SLOT-DIVISIBILITY"
               ]
             }
           ]
@@ -1053514,6 +1053817,15 @@
               "nodes": [
                 "EXT-ZHENG-BOUNDED-HODGE-LOCUS",
                 "ARITH-QUARTIC-MIXED-HODGE-OBSTRUCTION"
+              ]
+            },
+            {
+              "path": "arithmetic/QUARTIC_SECTION_GROWTH.md",
+              "locator": "QG2, Theorem 1.1 on marked integral tuples of bounded norm in the twisted primitive variation.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ZHENG-BOUNDED-HODGE-LOCUS",
+                "ARITH-QUARTIC-RATIONAL-DIRECTIONS"
               ]
             }
           ]
@@ -1438682,6 +1438994,64 @@
               "title": "Proposition QL5 (explicit central test).",
               "nodes": [
                 "ARITH-QUARTIC-DETECTING-POLYNOMIAL"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/QUARTIC_SECTION_GROWTH.md",
+          "sha256": "1162f3ab9998652083d160ae07adc002cb0c3876fbc1a756f80352974a2da12e",
+          "role": "proof",
+          "claims": [
+            "ARITH-QUARTIC-SECTION-GROWTH",
+            "ARITH-QUARTIC-RATIONAL-DIRECTIONS",
+            "ARITH-QUARTIC-NINE-SLOT-DIVISIBILITY"
+          ],
+          "dependencies": [
+            "ARITH-QUARTIC-ORIENTATION-TEST",
+            "ARITH-QUARTIC-FINITE-LIFTS",
+            "ARITH-QUARTIC-SECTION-CRITERION",
+            "EXT-QUARTIC-REGULARITY",
+            "EXT-QUARTIC-RELATIVE-QUOT",
+            "EXT-QUARTIC-NOETHER-EXPONENT",
+            "EXT-QUARTIC-FERMAT-LATTICE",
+            "EXT-QUARTIC-FLOCCARI",
+            "EXT-QUARTIC-LOCAL-TORELLI",
+            "EXT-ZHENG-BOUNDED-HODGE-LOCUS"
+          ],
+          "gaps": [
+            "GAP-ARITH-QUARTIC-VOLUME"
+          ],
+          "explanation": "Quantitative alternative for all witnesses and a separate unconditional lower bound on restricted input tensors. The unrestricted vanishing question remains open.",
+          "statements": [
+            {
+              "locator": "Theorem QG1 (finite order and exceptional directions).",
+              "kind": "theorem",
+              "line": 52,
+              "title": "Theorem QG1 (finite order and exceptional directions).",
+              "nodes": [
+                "ARITH-QUARTIC-SECTION-GROWTH"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem QG2 (pointwise bounds and a quantitative test).",
+              "kind": "theorem",
+              "line": 505,
+              "title": "Theorem QG2 (pointwise bounds and a quantitative test).",
+              "nodes": [
+                "ARITH-QUARTIC-RATIONAL-DIRECTIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition QG3 (a denominator required in arity at most nine).",
+              "kind": "proposition",
+              "line": 592,
+              "title": "Proposition QG3 (a denominator required in arity at most nine).",
+              "nodes": [
+                "ARITH-QUARTIC-NINE-SLOT-DIVISIBILITY"
               ],
               "mapping_kind": "exact-statement"
             }

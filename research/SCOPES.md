@@ -72568,6 +72568,8 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** The universal quartic determinant reduces to dominance of a relative Hilbert component. Lower-dimensional auxiliary families do not transfer the volume via mixed classes below 21 target factors. A transverse radial pencil excludes rational rank-21 hypergeometric pullbacks even on its orientation cover. The volume lifts at every finite order from Fermat. The unrestricted vanishing question is equivalent to divergence of minimum section counts on fixed curves, or of minimum affine idempotent degrees. Both remain open.
 
+**Authored scope assessment:** At Fermat, generic vanishing would force b_N ≫ (log N/log log N)^(1/82) on the algebraically independent pencil. Each rational period direction separately has a bound. The unconditional divisibility obstruction concerns constructions from at most nine input slots, with denominators controlled at 29.
+
 **Authored scope assessment:** For semistable elliptic curves with full residual image at a good ordinary prime p, the signed new spaces give simultaneous p-primary visibility in a modular quotient for every rank, including coprime odd fundamental twists, using the December finiteness input. At 433 the full cubic ray field kills both residual readings. Varying its action recovers them at fixed division depth.
 
 **Authored scope assessment:** At every good supersingular prime, including two, the residual image is full and a single finite-flat equation works for all finite-length coefficient modules. At two use biconnected uniqueness and parity at an auxiliary odd prime. At p≥5 dividing the odd twist discriminant d, anti-invariant flat cohomology gives the same single equation for both ordinary and supersingular reduction of E. With the stated finiteness inputs one modular quotient combines any finite set of full-image primes of good reduction for E, requiring p≥5 whenever p|d. Choosing U_q=χ_d(q) before twisting includes the cyclotomic quadratic d=(−1)^((p−1)/2)p. Use r+n_p auxiliary primes per nonzero group.
@@ -122507,6 +122509,48 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** The calculation is symbolic. Feasibility in arbitrary degrees remains open.
+
+### ARITH-QUARTIC-SECTION-GROWTH
+
+[A quantitative alternative for section growth on the Fermat jets](arithmetic/QUARTIC_SECTION_GROWTH.md)
+
+**Exact scope:** If generic volume vanishing holds, all Fermat-slice jets of order N>D(b) with rank-84 section cost at most b have tangents on one nonzero homogeneous equation over the algebraic numbers of degree at most D(b), with log D(b)=O((b+1)^82 log(b+2)). Thus on the QL3 pencil either costs are bounded or b_N ≫ (log N/log log N)^(1/82), the latter equivalent to vanishing.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written implication and dichotomy. The lower rate assumes the proposed vanishing. Neither alternative has been selected.
+
+### ARITH-QUARTIC-RATIONAL-DIRECTIONS
+
+[Rational period directions have individual bounds and a grid test](arithmetic/QUARTIC_SECTION_GROWTH.md)
+
+**Exact scope:** Each rational Fermat period line has bounded section counts over all orders. If generic vanishing holds, on the grid (1,n₁,…,n₁₈) with entries 1 through H, all but an O(H^(−1/2)) fraction require cost ≫ (log H/log log H)^(1/82) at order H. If vanishing fails there is one uniform bound.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The arcs are straight in period coordinates. Individual bounds supplied by algebraicity may depend on the direction.
+
+### ARITH-QUARTIC-NINE-SLOT-DIVISIBILITY
+
+[Section growth for integral constructions using at most nine input slots](arithmetic/QUARTIC_SECTION_GROWTH.md)
+
+**Exact scope:** For every d≥1 a Zariski dense set of rational four-planes at Fermat forces divisibility by 29^(2d(10−k)) on alternating coefficients assembled from Hodge tensors integral at 29 in ≤k primitive slots for 6≤k≤9, allowing contractions. Witness costs then satisfy b+1 ≫ 29^(2d(10−k)/(11·2^20)). At ten slots the Hodge-tensor divisibility can fail.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Unconditional for these input operations, including a fixed output denominator. Arbitrary 21-slot classes and integral cycle realization at ten slots are outside the statement.
 
 ### ARITH-K3-HODGE-ORDERS
 
