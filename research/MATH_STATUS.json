@@ -203207,6 +203207,118 @@
           "bounds": []
         },
         {
+          "id": "COMB-UBC-PFAFFIAN-FIXED-DISTANCE",
+          "title": "Positive rate above three eighths from four-space Pfaffians",
+          "state": "proved",
+          "scope": "For every fixed order s≥2 put Δₛ=(1−2^(−2s))∏_{j=1}^s(1−2^(1−2j)). Restrictions of one uniform alternating form, read by single bits at layer s+1 with one moving prime and O(√n) fixed primes, give uniform codes at any 0<δ<Δₛ and 0<R<(Δₛ−δ)²/log(2) with d≥ceil(δn) using a pivot and rank threshold. Additional tests on the same first and second bits give limiting rate 1/1000 and liminf d/n≥Δₛ. Densities tend to 1/2. For four-spaces Δ₂=105/256.",
+          "canonical_source": "combinatorics/PFAFFIAN_DISTANCE.md",
+          "checker": "combinatorics/replay/pfaffian_distance.py",
+          "artifact_hash": "sha256:2c76455638a096aa4445ce49ca1c51cc5f2a3d30d2a97d3ff9988b35a1eb2b15",
+          "evidence": [
+            "combinatorics/replay/pfaffian_distance.py"
+          ],
+          "proof_type": "written with finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Internal check of the one- and two-step counts through dimension six. The random coding argument and arithmetic realization are written. No optimal rate claim. The ordinary comparison retains the manuscript review boundary.",
+          "sources": [
+            {
+              "path": "combinatorics/PFAFFIAN_DISTANCE.md",
+              "sha256": "dc41fdb835e2743cd4bf7a8999006b1c52786dbea7f3da3ecc3ad572c5902700",
+              "locator": "Theorem F, The local calculation and Fixed order construction, (1) and (3)–(9)"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Attainable limiting relative distance",
+              "sense": "lower",
+              "domain": "Uniform positive-rate third-bit codes at 431 with a square-root pool and density bounded below",
+              "units": "fraction",
+              "expression": "105/256"
+            }
+          ]
+        },
+        {
+          "id": "COMB-UBC-PFAFFIAN-DISTANCE-CEILING",
+          "title": "Sharp Hamming distance ceilings for single Pfaffian readings",
+          "state": "proved",
+          "scope": "In the one-moving-prime model at 431 with global divisibility, m=O(√n), positive lower rate and selection density, uniform codes obey d/n≤meanᵢ Δ_{sᵢ}+o(1) even for mixed, growing orders and arbitrary selection. Here Δₛ=(1−2^(−2s))∏_{j=1}^s(1−2^(1−2j)). Each fixed ceiling is attained, including 3/8 for planes and 105/256 for four-spaces.",
+          "canonical_source": "combinatorics/PFAFFIAN_DISTANCE.md",
+          "checker": "combinatorics/replay/pfaffian_distance.py",
+          "artifact_hash": "sha256:2c76455638a096aa4445ce49ca1c51cc5f2a3d30d2a97d3ff9988b35a1eb2b15",
+          "evidence": [
+            "combinatorics/replay/pfaffian_distance.py"
+          ],
+          "proof_type": "written with finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Finite checks of the derivative and two graph transformations in dimension four. Selection may inspect outputs. No finite-length endpoint equality is required. The ordinary comparison retains the manuscript review boundary.",
+          "sources": [
+            {
+              "path": "combinatorics/PFAFFIAN_DISTANCE.md",
+              "sha256": "dc41fdb835e2743cd4bf7a8999006b1c52786dbea7f3da3ecc3ad572c5902700",
+              "locator": "Theorem C, Affine families in a dense selection through Orders growing with length, (2) and (10)–(15)"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Sharp limiting relative distance",
+              "sense": "exact",
+              "domain": "Uniform positive-rate third-bit codes at 431 with a square-root pool and density bounded below",
+              "units": "fraction",
+              "expression": "105/256"
+            },
+            {
+              "quantity": "Sharp limiting relative distance",
+              "sense": "exact",
+              "domain": "Uniform positive-rate codes from fixed Pfaffian order s≥1 at 431 with a square-root pool and density bounded below",
+              "units": "fraction",
+              "expression": "(1−2^(−2s))∏_{j=1}^s(1−2^(1−2j))"
+            }
+          ]
+        },
+        {
+          "id": "COMB-UBC-PFAFFIAN-GROWING-DISTANCE",
+          "title": "Attaining the infinite product with a growing Pfaffian order",
+          "state": "proved",
+          "scope": "One globally admissible order s=Θ(√n) at each length, O(√n) fixed primes, one moving prime and selection by first and second bits suffice for uniform codes of limiting rate 1/1000 and d/n→∏_{j≥1}(1−2^(1−2j))=0.419422441795… at density tending to 1/2. This limit is optimal even over mixed orders with positive lower rate and density.",
+          "canonical_source": "combinatorics/PFAFFIAN_DISTANCE.md",
+          "checker": "combinatorics/replay/pfaffian_distance.py",
+          "artifact_hash": "sha256:2c76455638a096aa4445ce49ca1c51cc5f2a3d30d2a97d3ff9988b35a1eb2b15",
+          "evidence": [
+            "combinatorics/replay/pfaffian_distance.py"
+          ],
+          "proof_type": "written with finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Internal moment checks with a negative control in dimension six. The growing construction uses translated pairings. No numerical prime witnesses or simultaneous height estimate. The ordinary comparison retains the manuscript review boundary.",
+          "sources": [
+            {
+              "path": "combinatorics/PFAFFIAN_DISTANCE.md",
+              "sha256": "dc41fdb835e2743cd4bf7a8999006b1c52786dbea7f3da3ecc3ad572c5902700",
+              "locator": "Theorem G, Covariance of two tests and Attaining the limit with a growing order, (14) and (16)–(18)"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Sharp limiting relative distance",
+              "sense": "exact",
+              "domain": "Uniform positive-rate codes of unrestricted Pfaffian orders at 431 with a square-root pool and density bounded below",
+              "units": "fraction",
+              "expression": "∏_{j≥1}(1−2^(1−2j))"
+            }
+          ]
+        },
+        {
           "id": "COMB-UBC-PFAFFIAN-NR",
           "title": "Nordstrom–Robinson from one moving prime and six factors per output",
           "state": "proved",
@@ -211943,6 +212055,7 @@
         "One moving prime gives asymptotically good nonlinear codes without selection. The second bits evaluate z ∧ B on fixed three-spaces. Rate 1/4 and relative distance 1/10 are attainable with full span, trivial translation kernel and total variation (1+o(1))2^(−m) from uniform on the support. Exact uniformity fails. First take prime densities for each fixed design.",
         "When the first two bits vanish identically, a nonzero third bit is one with frequency 217/512. Rows and congruences cannot give a fair bit. With a common pairing or calibrated lower-bit probes the sharp selected density is 217/256, with m(h,2)+4 fixed primes for h≥3.",
         "One moving prime gives Nordstrom–Robinson with six factors at density 2^(-23), sharp for the displayed unit-hub layout. Independent pivot probes give exactly affine Pfaffians. Other raw second probes permit all Boolean maps at six factors. The worst selection costs differ between these models.",
+        "In the one-moving-prime model with O(√n) fixed primes, positive rate and density bounded below, the sharp limiting distance rises from 3/8 at the second bit to 105/256 at the third. The order-s ceiling is (1−2^(−2s))∏_{j=1}^s(1−2^(1−2j)). Growing orders attain 0.419422441795… using matched pairs. The selectors use only lower coefficient bits.",
         "At optimal worst-case minor order on N=2^k words of arbitrary length the largest prime needs Θ(√(Nk)) bits and the largest index Θ(N). A finite cutoff also gives multiplicative control under every affine restriction without GRH.",
         "For k≥64 one additional column gives m(k,2) ≤ 1 + ceil((2k−log₂ k+1)/log₂(4/3)). The same bound holds for universal pools chosen separately in each dimension. For r≥256 the two-wise Davenport constant of C₂^r exceeds (2r+log₂ r−4)/log₂ 3. No change to the limiting rate or the dimension-eleven question.",
         "Dimension ten needs 29 fixed primes. They can all be retained indefinitely in a family of asymptotic lower rate log2(4/3)/2. This rate concerns length and gives no bound on prime sizes or search time.",
@@ -907825,6 +907938,71 @@
         "assessment": "Lift through the common Selmer line for each ordered pair. Independent commutator translations adjust the two older insertions while fixing the newest. The binary offset check does not verify the arithmetic existence proof."
       },
       {
+        "id": "RULE-COMB-UBC-PFAFFIAN-FIXED-DISTANCE",
+        "premises": [
+          "COMB-UBC-LAYER-LAW",
+          "ARITH-UBC-PAIRING-ROW",
+          "COMB-UBC-MATCHINGS",
+          "COMB-UBC-PFAFFIAN-OFFSETS",
+          "ARITH-UBC-KEEP-PAIRING",
+          "COMB-UBC-PLANE-READINGS"
+        ],
+        "conclusion": "COMB-UBC-PFAFFIAN-FIXED-DISTANCE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/PFAFFIAN_DISTANCE.md",
+          "sha256": "dc41fdb835e2743cd4bf7a8999006b1c52786dbea7f3da3ecc3ad572c5902700",
+          "locator": "Theorem F, The local calculation and Fixed order construction, (1) and (3)–(9)"
+        },
+        "assessment": "Pull high-rank pairs back to random frames, control the entire rank spectrum by wedge convolution and delete rare messages with a short rank-two neighbour at the endpoint. The entry probes use zero insertion changes."
+      },
+      {
+        "id": "RULE-COMB-UBC-PFAFFIAN-DISTANCE-CEILING",
+        "premises": [
+          "COMB-UBC-LAYER-LAW",
+          "ARITH-UBC-PAIRING-ROW",
+          "COMB-UBC-MATCHINGS",
+          "COMB-UBC-SECOND-BIT-CAPACITY",
+          "COMB-UBC-GRASSMANN-GV",
+          "COMB-UBC-PFAFFIAN-FIXED-DISTANCE"
+        ],
+        "conclusion": "COMB-UBC-PFAFFIAN-DISTANCE-CEILING",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/PFAFFIAN_DISTANCE.md",
+          "sha256": "dc41fdb835e2743cd4bf7a8999006b1c52786dbea7f3da3ecc3ad572c5902700",
+          "locator": "Theorem C, Affine families in a dense selection through Orders growing with length, (2) and (10)–(15)"
+        },
+        "assessment": "Bound repeated selected words on rank-two slices by Fourier orthogonality. Condition on frequently used directions for bounded tests. For arbitrary orders, separate weakly correlated tests and transform close groups to bounded dimension with one extra equation per centre."
+      },
+      {
+        "id": "RULE-COMB-UBC-PFAFFIAN-GROWING-DISTANCE",
+        "premises": [
+          "COMB-UBC-LAYER-LAW",
+          "ARITH-UBC-PAIRING-ROW",
+          "COMB-UBC-MATCHINGS",
+          "COMB-UBC-PFAFFIAN-OFFSETS",
+          "ARITH-UBC-KEEP-PAIRING",
+          "COMB-UBC-PLANE-READINGS",
+          "COMB-UBC-PFAFFIAN-FIXED-DISTANCE",
+          "COMB-UBC-PFAFFIAN-DISTANCE-CEILING",
+          "EXT-HECKE-CT-SUM-INTERSECTION",
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "ARITH-UBC-GRAPH-KERNEL"
+        ],
+        "conclusion": "COMB-UBC-PFAFFIAN-GROWING-DISTANCE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/PFAFFIAN_DISTANCE.md",
+          "sha256": "dc41fdb835e2743cd4bf7a8999006b1c52786dbea7f3da3ecc3ad572c5902700",
+          "locator": "Theorem G, Covariance of two tests and Attaining the limit with a growing order, (14) and (16)–(18)"
+        },
+        "assessment": "Realize subset sums of offsets by matched auxiliary pairs. Match bounded joint kernel moments on every coset to control large differences, and use pairwise independence and deletion for the rank-two error."
+      },
+      {
         "id": "RULE-COMB-UBC-PFAFFIAN-NR",
         "premises": [
           "COMB-UBC-PFAFFIAN-OFFSETS",
@@ -1072303,6 +1072481,67 @@
               "nodes": [
                 "COMB-UBC-GRASSMANN-GV"
               ]
+            },
+            {
+              "path": "combinatorics/PFAFFIAN_DISTANCE.md",
+              "locator": "The local calculation, comparison with Theorem 3 for planes",
+              "role": "context",
+              "nodes": [
+                "COMB-UBC-PFAFFIAN-FIXED-DISTANCE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-ALT-EIGENVALUES",
+          "title": "Eigenvalue bounds and alternating rank-metric codes",
+          "citation": "Aida Abiad, Gianira N. Alfarano and Alberto Ravagnani, Lemma 3.7, arXiv:2405.09254.",
+          "identifiers": {
+            "arxiv": "2405.09254"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2405.09254#page=5"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read Definition 3.1 and Lemma 3.7 on the alternating forms graph. The walk here allows zero steps and the character estimate is proved directly.",
+          "uses": [
+            {
+              "path": "combinatorics/PFAFFIAN_DISTANCE.md",
+              "locator": "The local calculation, (5) and the difference from the exact rank-two graph",
+              "role": "context",
+              "nodes": [
+                "COMB-UBC-PFAFFIAN-FIXED-DISTANCE",
+                "COMB-UBC-PFAFFIAN-DISTANCE-CEILING"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-RANK-MOMENTS",
+          "title": "Rank-metric codes and their duality theory",
+          "citation": "Alberto Ravagnani, Lemma 30 and Theorem 31, arXiv:1410.1333.",
+          "identifiers": {
+            "arxiv": "1410.1333"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1410.1333#page=9"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read the column-space count and moment identities for linear rectangular matrix codes. The joint shifted alternating moment estimate is established separately.",
+          "uses": [
+            {
+              "path": "combinatorics/PFAFFIAN_DISTANCE.md",
+              "locator": "A small space of translations, comparison with Lemma 30 and Theorem 31",
+              "role": "context",
+              "nodes": [
+                "COMB-UBC-PFAFFIAN-GROWING-DISTANCE"
+              ]
             }
           ]
         },
@@ -1072419,6 +1072658,14 @@
               "role": "context",
               "nodes": [
                 "COMB-UBC-GRASSMANN-GV"
+              ]
+            },
+            {
+              "path": "combinatorics/PFAFFIAN_DISTANCE.md",
+              "locator": "The local calculation, comparison with Theorem 1 for low-bias linear codes",
+              "role": "context",
+              "nodes": [
+                "COMB-UBC-PFAFFIAN-FIXED-DISTANCE"
               ]
             }
           ]
@@ -1142058,6 +1142305,77 @@
           ],
           "gaps": [],
           "explanation": "Finite alternating-matrix checks of the octacode, offset identity, bordered construction and raw triple gate.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/PFAFFIAN_DISTANCE.md",
+          "sha256": "dc41fdb835e2743cd4bf7a8999006b1c52786dbea7f3da3ecc3ad572c5902700",
+          "role": "proof",
+          "claims": [
+            "COMB-UBC-PFAFFIAN-FIXED-DISTANCE",
+            "COMB-UBC-PFAFFIAN-DISTANCE-CEILING",
+            "COMB-UBC-PFAFFIAN-GROWING-DISTANCE"
+          ],
+          "dependencies": [
+            "COMB-UBC-LAYER-LAW",
+            "ARITH-UBC-PAIRING-ROW",
+            "COMB-UBC-MATCHINGS",
+            "COMB-UBC-PFAFFIAN-OFFSETS",
+            "ARITH-UBC-KEEP-PAIRING",
+            "COMB-UBC-PLANE-READINGS",
+            "COMB-UBC-SECOND-BIT-CAPACITY",
+            "COMB-UBC-GRASSMANN-GV",
+            "EXT-HECKE-CT-SUM-INTERSECTION",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "ARITH-UBC-GRAPH-KERNEL"
+          ],
+          "gaps": [],
+          "explanation": "Sharp Pfaffian distance ceilings, uniform high-rank codes, arbitrary translated restrictions and matched auxiliary pairs for growing orders.",
+          "statements": [
+            {
+              "locator": "Theorem F (Fixed order).",
+              "kind": "theorem",
+              "line": 63,
+              "title": "Theorem F (Fixed order).",
+              "nodes": [
+                "COMB-UBC-PFAFFIAN-FIXED-DISTANCE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem C (Converse for arbitrary supports).",
+              "kind": "theorem",
+              "line": 81,
+              "title": "Theorem C (Converse for arbitrary supports).",
+              "nodes": [
+                "COMB-UBC-PFAFFIAN-DISTANCE-CEILING"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem G (Growing order).",
+              "kind": "theorem",
+              "line": 92,
+              "title": "Theorem G (Growing order).",
+              "nodes": [
+                "COMB-UBC-PFAFFIAN-GROWING-DISTANCE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/pfaffian_distance.py",
+          "sha256": "2c76455638a096aa4445ce49ca1c51cc5f2a3d30d2a97d3ff9988b35a1eb2b15",
+          "role": "evidence",
+          "claims": [
+            "COMB-UBC-PFAFFIAN-FIXED-DISTANCE",
+            "COMB-UBC-PFAFFIAN-DISTANCE-CEILING",
+            "COMB-UBC-PFAFFIAN-GROWING-DISTANCE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Exact flip counts and Fourier identities through dimension six, two changes of reference space in dimension four and a joint moment check with a negative control.",
           "statements": []
         },
         {

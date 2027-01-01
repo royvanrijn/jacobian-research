@@ -1631,6 +1631,10 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | COMB-UBC-LAYER-LAW | proved | Frequency of one | Nonzero third bit with the first two bits identically zero | exact: 217/512 |  |
 | COMB-UBC-LAYER-POOL | proved | Maximum relative density | Third layer, positive dimension with common pairing selection | exact: 217/256 |  |
 | COMB-UBC-LAYER-POOL | proved | Least universal fixed pool | h≥3, k≥2 at the optimal density with common pairing access | exact: 2k−2+m(h,2) |  |
+| COMB-UBC-PFAFFIAN-FIXED-DISTANCE | proved | Attainable limiting relative distance | Uniform positive-rate third-bit codes at 431 with a square-root pool and density bounded below | lower: 105/256 |  |
+| COMB-UBC-PFAFFIAN-DISTANCE-CEILING | proved | Sharp limiting relative distance | Uniform positive-rate third-bit codes at 431 with a square-root pool and density bounded below | exact: 105/256 |  |
+| COMB-UBC-PFAFFIAN-DISTANCE-CEILING | proved | Sharp limiting relative distance | Uniform positive-rate codes from fixed Pfaffian order s≥1 at 431 with a square-root pool and density bounded below | exact: (1−2^(−2s))∏_{j=1}^s(1−2^(1−2j)) |  |
+| COMB-UBC-PFAFFIAN-GROWING-DISTANCE | proved | Sharp limiting relative distance | Uniform positive-rate codes of unrestricted Pfaffian orders at 431 with a square-root pool and density bounded below | exact: ∏_{j≥1}(1−2^(1−2j)) |  |
 | COMB-UBC-PFAFFIAN-NR | proved | Minimum maximum factors per index | Uniform Nordstrom–Robinson with one moving prime in the original classes, global divisibility and affine lower-layer selection | exact: 6 |  |
 | COMB-UBC-PFAFFIAN-NR | proved | Maximum density | Specified labelled two-hub layout (2), common unit and zero offsets, affine pivot model | exact: 2^(-23) |  |
 | COMB-UBC-PFAFFIAN-NR | proved | Sufficient fixed pool | Third-layer Nordstrom–Robinson in (2) | upper: 10 |  |

@@ -134356,6 +134356,8 @@ When the first two bits vanish identically, a nonzero third bit is one with freq
 
 One moving prime gives Nordstrom–Robinson with six factors at density 2^(-23), sharp for the displayed unit-hub layout. Independent pivot probes give exactly affine Pfaffians. Other raw second probes permit all Boolean maps at six factors. The worst selection costs differ between these models.
 
+In the one-moving-prime model with O(√n) fixed primes, positive rate and density bounded below, the sharp limiting distance rises from 3/8 at the second bit to 105/256 at the third. The order-s ceiling is (1−2^(−2s))∏_{j=1}^s(1−2^(1−2j)). Growing orders attain 0.419422441795… using matched pairs. The selectors use only lower coefficient bits.
+
 At optimal worst-case minor order on N=2^k words of arbitrary length the largest prime needs Θ(√(Nk)) bits and the largest index Θ(N). A finite cutoff also gives multiplicative control under every affine restriction without GRH.
 
 For k≥64 one additional column gives m(k,2) ≤ 1 + ceil((2k−log₂ k+1)/log₂(4/3)). The same bound holds for universal pools chosen separately in each dimension. For r≥256 the two-wise Davenport constant of C₂^r exceeds (2r+log₂ r−4)/log₂ 3. No change to the limiting rate or the dimension-eleven question.
@@ -135531,6 +135533,48 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Lift through the common Selmer line for each ordered pair. Independent commutator translations adjust the two older insertions while fixing the newest. The binary offset check does not verify the arithmetic existence proof.
+
+### COMB-UBC-PFAFFIAN-FIXED-DISTANCE
+
+[Positive rate above three eighths from four-space Pfaffians](combinatorics/PFAFFIAN_DISTANCE.md)
+
+**Exact scope:** For every fixed order s≥2 put Δₛ=(1−2^(−2s))∏_{j=1}^s(1−2^(1−2j)). Restrictions of one uniform alternating form, read by single bits at layer s+1 with one moving prime and O(√n) fixed primes, give uniform codes at any 0<δ<Δₛ and 0<R<(Δₛ−δ)²/log(2) with d≥ceil(δn) using a pivot and rank threshold. Additional tests on the same first and second bits give limiting rate 1/1000 and liminf d/n≥Δₛ. Densities tend to 1/2. For four-spaces Δ₂=105/256.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal check of the one- and two-step counts through dimension six. The random coding argument and arithmetic realization are written. No optimal rate claim. The ordinary comparison retains the manuscript review boundary.
+
+### COMB-UBC-PFAFFIAN-DISTANCE-CEILING
+
+[Sharp Hamming distance ceilings for single Pfaffian readings](combinatorics/PFAFFIAN_DISTANCE.md)
+
+**Exact scope:** In the one-moving-prime model at 431 with global divisibility, m=O(√n), positive lower rate and selection density, uniform codes obey d/n≤meanᵢ Δ_{sᵢ}+o(1) even for mixed, growing orders and arbitrary selection. Here Δₛ=(1−2^(−2s))∏_{j=1}^s(1−2^(1−2j)). Each fixed ceiling is attained, including 3/8 for planes and 105/256 for four-spaces.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Finite checks of the derivative and two graph transformations in dimension four. Selection may inspect outputs. No finite-length endpoint equality is required. The ordinary comparison retains the manuscript review boundary.
+
+### COMB-UBC-PFAFFIAN-GROWING-DISTANCE
+
+[Attaining the infinite product with a growing Pfaffian order](combinatorics/PFAFFIAN_DISTANCE.md)
+
+**Exact scope:** One globally admissible order s=Θ(√n) at each length, O(√n) fixed primes, one moving prime and selection by first and second bits suffice for uniform codes of limiting rate 1/1000 and d/n→∏_{j≥1}(1−2^(1−2j))=0.419422441795… at density tending to 1/2. This limit is optimal even over mixed orders with positive lower rate and density.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal moment checks with a negative control in dimension six. The growing construction uses translated pairings. No numerical prime witnesses or simultaneous height estimate. The ordinary comparison retains the manuscript review boundary.
 
 ### COMB-UBC-PFAFFIAN-NR
 

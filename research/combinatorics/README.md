@@ -86,6 +86,9 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Optimal density and smallest universal pool from a common first pairing | Internal result | proved | [Source](HIGHER_BITS.md) |
 | Optimal higher-layer selection using first and second coefficient bits | Internal result | proved | [Source](HIGHER_BITS.md) |
 | Independent pairing offsets on overlapping prime supports | Internal result | proved | [Source](ONE_PRIME_PFAFFIANS.md) |
+| Positive rate above three eighths from four-space Pfaffians | Internal result | proved | [Source](PFAFFIAN_DISTANCE.md) |
+| Sharp Hamming distance ceilings for single Pfaffian readings | Internal result | proved | [Source](PFAFFIAN_DISTANCE.md) |
+| Attaining the infinite product with a growing Pfaffian order | Internal result | proved | [Source](PFAFFIAN_DISTANCE.md) |
 | Nordstrom–Robinson from one moving prime and six factors per output | Internal result | proved | [Source](ONE_PRIME_PFAFFIANS.md) |
 | Exact third-layer quadratic criterion and optimal worst quadratic order | Internal result | proved | [Source](ONE_PRIME_PFAFFIANS.md) |
 | Worst factor counts and affine selection costs for one-prime Pfaffians | Internal result | proved | [Source](ONE_PRIME_PFAFFIANS.md) |
@@ -352,6 +355,7 @@ Scope limits:
 - One moving prime gives asymptotically good nonlinear codes without selection. The second bits evaluate z ∧ B on fixed three-spaces. Rate 1/4 and relative distance 1/10 are attainable with full span, trivial translation kernel and total variation (1+o(1))2^(−m) from uniform on the support. Exact uniformity fails. First take prime densities for each fixed design.
 - When the first two bits vanish identically, a nonzero third bit is one with frequency 217/512. Rows and congruences cannot give a fair bit. With a common pairing or calibrated lower-bit probes the sharp selected density is 217/256, with m(h,2)+4 fixed primes for h≥3.
 - One moving prime gives Nordstrom–Robinson with six factors at density 2^(-23), sharp for the displayed unit-hub layout. Independent pivot probes give exactly affine Pfaffians. Other raw second probes permit all Boolean maps at six factors. The worst selection costs differ between these models.
+- In the one-moving-prime model with O(√n) fixed primes, positive rate and density bounded below, the sharp limiting distance rises from 3/8 at the second bit to 105/256 at the third. The order-s ceiling is (1−2^(−2s))∏_{j=1}^s(1−2^(1−2j)). Growing orders attain 0.419422441795… using matched pairs. The selectors use only lower coefficient bits.
 - At optimal worst-case minor order on N=2^k words of arbitrary length the largest prime needs Θ(√(Nk)) bits and the largest index Θ(N). A finite cutoff also gives multiplicative control under every affine restriction without GRH.
 - For k≥64 one additional column gives m(k,2) ≤ 1 + ceil((2k−log₂ k+1)/log₂(4/3)). The same bound holds for universal pools chosen separately in each dimension. For r≥256 the two-wise Davenport constant of C₂^r exceeds (2r+log₂ r−4)/log₂ 3. No change to the limiting rate or the dimension-eleven question.
 - Dimension ten needs 29 fixed primes. They can all be retained indefinitely in a family of asymptotic lower rate log2(4/3)/2. This rate concerns length and gives no bound on prime sizes or search time.

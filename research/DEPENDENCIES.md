@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 25301 claim/source nodes, 19887 implication rules and 157 documented equivalence components. conditional: 313; falsified: 55; open: 1058; proved: 23875.
+The graph contains 25304 claim/source nodes, 19890 implication rules and 157 documented equivalence components. conditional: 313; falsified: 55; open: 1058; proved: 23878.
 
 The complete endpoint inventory contains 1272 records. Curated topic obligation lists omit 162 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -15350,6 +15350,8 @@ When the first two bits vanish identically, a nonzero third bit is one with freq
 
 One moving prime gives Nordstrom–Robinson with six factors at density 2^(-23), sharp for the displayed unit-hub layout. Independent pivot probes give exactly affine Pfaffians. Other raw second probes permit all Boolean maps at six factors. The worst selection costs differ between these models.
 
+In the one-moving-prime model with O(√n) fixed primes, positive rate and density bounded below, the sharp limiting distance rises from 3/8 at the second bit to 105/256 at the third. The order-s ceiling is (1−2^(−2s))∏_{j=1}^s(1−2^(1−2j)). Growing orders attain 0.419422441795… using matched pairs. The selectors use only lower coefficient bits.
+
 At optimal worst-case minor order on N=2^k words of arbitrary length the largest prime needs Θ(√(Nk)) bits and the largest index Θ(N). A finite cutoff also gives multiplicative control under every affine restriction without GRH.
 
 For k≥64 one additional column gives m(k,2) ≤ 1 + ceil((2k−log₂ k+1)/log₂(4/3)). The same bound holds for universal pools chosen separately in each dimension. For r≥256 the two-wise Davenport constant of C₂^r exceeds (2r+log₂ r−4)/log₂ 3. No change to the limiting rate or the dimension-eleven question.
@@ -15510,6 +15512,9 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 | [COMB-UBC-LAYER-POOL](combinatorics/HIGHER_BITS.md) | proved | partial | none in declared routes |
 | [COMB-UBC-LAYER-PROBES](combinatorics/HIGHER_BITS.md) | proved | partial | none in declared routes |
 | [COMB-UBC-PFAFFIAN-OFFSETS](combinatorics/ONE_PRIME_PFAFFIANS.md) | proved | partial | none in declared routes |
+| [COMB-UBC-PFAFFIAN-FIXED-DISTANCE](combinatorics/PFAFFIAN_DISTANCE.md) | proved | partial | none in declared routes |
+| [COMB-UBC-PFAFFIAN-DISTANCE-CEILING](combinatorics/PFAFFIAN_DISTANCE.md) | proved | partial | none in declared routes |
+| [COMB-UBC-PFAFFIAN-GROWING-DISTANCE](combinatorics/PFAFFIAN_DISTANCE.md) | proved | partial | none in declared routes |
 | [COMB-UBC-PFAFFIAN-NR](combinatorics/ONE_PRIME_PFAFFIANS.md) | proved | partial | none in declared routes |
 | [COMB-UBC-PFAFFIAN-QUADRATICS](combinatorics/ONE_PRIME_PFAFFIANS.md) | proved | partial | none in declared routes |
 | [COMB-UBC-PFAFFIAN-COSTS](combinatorics/ONE_PRIME_PFAFFIANS.md) | proved | partial | none in declared routes |
@@ -16308,7 +16313,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 86 routes (505 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 86 routes (508 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
