@@ -134290,7 +134290,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
-**Computed obligation progress:** 3 falsified; 15 open.
+**Computed obligation progress:** 3 falsified; 17 open.
 
 Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.
 
@@ -134383,6 +134383,8 @@ A strict projective witness requires at least 40 points, rank at least twelve an
 At degrees five and five or five and six a prescribed transfer can lie in a bad exterior class even when a transfer with identical contacts succeeds. A single deletion class can fail at both low neighbours. Bad classes containing transfers have at least 72 and 104 members respectively. Choosing a successful class without a catalogue remains open.
 
 The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers require at least twelve vertices of degree seven through eleven with at least two high neighbours. Higher leaves are absorbed in the path sum. Among components consisting entirely of sevens, only a seven with three or four high neighbours incident with both triangular and nontriangular high edges can contribute positive charge in the combined bound. If there are no larger degrees, at least twenty-four such sevens are needed. The general charge sum remains open.
+
+A shortened length-47 block gives a general position liminf exponent above 0.20901816672 by weighted deletion. Separately, quadratic encoders attain limsup rate at least 47/225. The finite upper bounds leave the 169-word and 256-word separation targets in dimensions 16 and 17 open here.
 
 ### COMB-PETERSEN-52
 
@@ -138196,6 +138198,62 @@ The rank-four weights give a strict comparison at every positively charged verte
 
 **Verification limits:** Internal enumeration of subspaces and independent local criteria on each split. No independent review or formal verification.
 
+### COMB-CUBE-RATE
+
+[General position in the hypercube from sixteen pairs of layers](combinatorics/HYPERCUBE.md)
+
+**Exact scope:** The liminf of log₂ gp(Q_N)/N exceeds 0.20901816672. The length-47 set has 423263232 words and 92319716532523576320 ordered interval triples. Unweighted deletion already gives 0.209017736. Weights 7 and 12 in length 20 suffice to beat (3/50)log₂ 11.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Exact internal profile count and rational logarithm bounds. Apply weighted deletion and zero padding. No priority claim.
+
+### COMB-CUBE-QUADRATIC
+
+[Quadratic encoders in general position over 128 outer symbols](combinatorics/HYPERCUBE.md)
+
+**Exact scope:** Binary encoders of degree at most two with general position image attain limsup rate at least 47/225, using the full once-shortened Nordstrom–Robinson alphabet.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Intersect outer differences over the field of order 128 and substitute the checked inner map. The two imported theorems supply the outer rate.
+
+### COMB-CUBE-FINITE
+
+[General position upper bounds in dimensions 12 through 16](combinatorics/HYPERCUBE.md)
+
+**Exact scope:** The respective upper bounds are 49, 73, 110, 164 and 248. At sizes 64, 81, 128 and 256 in lengths 12, 13, 14 and 16 every set has at least 277, 99, 367 and 136 distinct interval triples counting endpoints once.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Conditional squares give a lower bound for each code. Exact rational evaluation and heredity give the finite upper bounds.
+
+### COMB-CUBE-COSETS
+
+[Minimal interval counts for eight cosets of two fixed kernels](combinatorics/HYPERCUBE.md)
+
+**Exact scope:** For the translation kernels of the full Nordstrom–Robinson code and of its specified shortening and puncturing, eight distinct cosets have minimum distinct triple counts 32512 and 5376 respectively, with endpoints unordered.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Enumerate all quotient triangle types, then check equality for each given set of eight labels. No claim for a different kernel.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -138203,6 +138261,8 @@ The rank-four weights give a strict comparison at every positively charged verte
 | COMB-BINARY-BAD-PAIR-INDEPENDENCE | claim | proved / complete | For k≥64 and n=ceil((2k−log₂ k+1)/log₂(4/3)), a uniform binary k by n matrix has rank k and linearly independent endpoint occurrences over all unordered disjoint pairs of distinct nonzero messages with positive probability and with failure probability at most (6), exponentially small in k. The pair count divided by its mean tends to one in probability. | [combinatorics/BINARY_ONE_COLUMN.md](combinatorics/BINARY_ONE_COLUMN.md): Counting dependent families and Summing the probabilities, (2)–(6) and variance estimate |
 | COMB-BINARY-MINIMAL-SPANS | claim | proved / partial | In a rank-k generator matrix of a minimal binary code, for each nonzero word the columns on its support span the entire space and the columns off its support span a hyperplane. Each nonzero weight lies between k and n−k+1. | [../unpublished/universal-binary-codes/main.tex](../unpublished/universal-binary-codes/main.tex): Section 4, proof of Lemma 4.2, the support and zero columns; [combinatorics/THETA_DIMENSION_TEN.md](combinatorics/THETA_DIMENSION_TEN.md): Section 1, the two spanning conditions |
 | COMB-BINARY-RADIUS-28 | claim | proved / partial | Every even binary linear code of length 28, dimension ten and distance at least ten containing the all-ones vector has covering radius at most eight. | [combinatorics/THETA_DIMENSION_TEN.md](combinatorics/THETA_DIMENSION_TEN.md): Section 2, covering radius by two shortenings and coset enumeration; [combinatorics/replay/check_binary_ten.cpp](combinatorics/replay/check_binary_ten.cpp): Seed, run and check24 including the final coset test |
+| COMB-CUBE-DELETION | claim | proved / complete | For any nonempty binary n-block C, integer statistic h and r>0, the general position liminf exponent is at least log₂(\|C\|³/V(r))/(2n), weighting each interval triple by r to the power h(x)+h(y)−2h(z). | [combinatorics/HYPERCUBE.md](combinatorics/HYPERCUBE.md): Lemma (Weighted deletion) |
+| COMB-CUBE-PROFILE-FORMULA | claim | proved / complete | At length 48 require distance 20 or 28 to each repeated linear-function word, then shorten one bit. The product of local interval counts, summed with a marked position, gives 96 times the shortened polynomial. | [combinatorics/HYPERCUBE.md](combinatorics/HYPERCUBE.md): Proposition (Block counts), profile inversion and marked position |
 | COMB-TRIFFERENT-AFFINE-FIBRES | claim | proved / complete | For b distinct points spanning a ternary affine space of dimension r, 1≤b≤7, the geometric mean of the three-shift rank bound exceeds β^b(3^(1/3)β)^(b/20). | [combinatorics/PROJECTIVE_TRIFFERENT.md](combinatorics/PROJECTIVE_TRIFFERENT.md): Disjoint short supports in arbitrary dimension, affine basis and product comparison; [combinatorics/replay/check_trifferent_joint.py](combinatorics/replay/check_trifferent_joint.py): geometric_products and check_disjoint |
 | COMB-TRIFFERENT-BASIS | claim | proved / complete | For simple ternary projective sets of m≥1 points and rank k≥2m/3, the mean of 3 to the negative zero-section rank is greater than (√5/3)^m. | [combinatorics/PROJECTIVE_TRIFFERENT.md](combinatorics/PROJECTIVE_TRIFFERENT.md): Rank and short dependencies, basis law and redundant rank increments |
 | COMB-TRIFFERENT-CIRCUITS | claim | proved / complete | For any sequence of strict ternary projective witnesses with m tending to infinity, relations of weight at most 0.0152m span dimension Ω(m). | [combinatorics/PROJECTIVE_TRIFFERENT.md](combinatorics/PROJECTIVE_TRIFFERENT.md): Proposition (Short dependencies), truncated product and deletion of pivot positions |
@@ -138254,6 +138314,8 @@ The rank-four weights give a strict comparison at every positively charged verte
 - **GAP-COMB-ODD-SINGLE-COEFFICIENT** (mathematical; open): For odd prime ℓ, can one fixed half-integral-weight form give uniform words of all labelled linear codes through single normalized squarefree coefficients at fixed multipliers times one moving prime?
 - **GAP-COMB-BINARY-23-128** (mathematical; open): Can a binary code of length 23 and minimum distance at least ten contain 128 words?
 - **GAP-COMB-KERNEL-AFFINE** (mathematical; open): Can uniform four-prime readings on one affine restriction and O(√n) primes attain every 0<R<min(1/2,1−H₂(δ)) for 0<δ<1/2 with full affine span and trivial translation kernel?
+- **GAP-COMB-CUBE-SMALL-INTERVALS** (mathematical; open): Is there a length-14 set of 128 words with at most 2346 distinct interval triples or a length-16 set of 256 with at most 18579, counting endpoint order once?
+- **GAP-COMB-CUBE-SMALL-SEPARATION** (mathematical; open): Is gp(Q₁₆) at least 169 or gp(Q₁₇) at least 256?
 
 Tracked obligations from the catalogue:
 
@@ -138272,6 +138334,8 @@ Tracked obligations from the catalogue:
 - **GAP-COMB-ODD-SINGLE-COEFFICIENT — mathematical; open.** [For odd prime ℓ, can one fixed half-integral-weight form give uniform words of all labelled linear codes through single normalized squarefree coefficients at fixed multipliers times one moving prime?](combinatorics/ODD_PRIME_CODES.md)
 - **GAP-COMB-BINARY-23-128 — mathematical; open.** [Can a binary code of length 23 and minimum distance at least ten contain 128 words?](combinatorics/BINARY_23_UPPER.md)
 - **GAP-COMB-KERNEL-AFFINE — mathematical; open.** [Can uniform four-prime readings on one affine restriction and O(√n) primes attain every 0<R<min(1/2,1−H₂(δ)) for 0<δ<1/2 with full affine span and trivial translation kernel?](combinatorics/KERNEL_DISTANCE.md)
+- **GAP-COMB-CUBE-SMALL-INTERVALS — mathematical; open.** [Is there a length-14 set of 128 words with at most 2346 distinct interval triples or a length-16 set of 256 with at most 18579, counting endpoint order once?](combinatorics/HYPERCUBE.md)
+- **GAP-COMB-CUBE-SMALL-SEPARATION — mathematical; open.** [Is gp(Q₁₆) at least 169 or gp(Q₁₇) at least 256?](combinatorics/HYPERCUBE.md)
 
 ## Formal verification
 

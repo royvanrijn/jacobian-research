@@ -1726,6 +1726,13 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | COMB-THETA-ENCODING-COST | proved | Worst-case word-dependent prime length | Any fixed decoder from one prime onto a binary code of dimension b >= 1 | lower: b+log_2 b−O(1) |  |
 | COMB-THETA-ENCODING-COST | proved | Worst-case code-dependent description length | All length-l labelled binary codes of dimension b, 0 <= b <= l, shared pool | lower: b(l−b) |  |
 | COMB-THETA-ALL-CUTOFFS | proved | Sufficient cutoff for uniform O(1/h) relative frequency error | Cumulative and dyadic P_3 samples for all codes of dimension at most h >= 2 under the single pool of (14) | upper: 2^(h+40)h^7 |  |
+| COMB-CUBE-RATE | proved | General position liminf exponent | Binary cubes, liminf as N tends to infinity | lower: log₂(423263232³·56180/5186376144441519575093847)/94 |  |
+| COMB-CUBE-QUADRATIC | proved | General position limsup exponent | Injective binary encoders of degree at most two | lower: 47/225 |  |
+| COMB-CUBE-FINITE | proved | General position number | Binary cube Q_12 | upper: 49 |  |
+| COMB-CUBE-FINITE | proved | General position number | Binary cube Q_13 | upper: 73 |  |
+| COMB-CUBE-FINITE | proved | General position number | Binary cube Q_14 | upper: 110 |  |
+| COMB-CUBE-FINITE | proved | General position number | Binary cube Q_15 | upper: 164 |  |
+| COMB-CUBE-FINITE | proved | General position number | Binary cube Q_16 | upper: 248 |  |
 | HOPF-THREE-HEIGHT-QUINTIC-SAFETY | proved | length of ordinary initial moment prefix sufficient for purity | Regular three-height phases t*(C+t^2*D+t^4*E)/x with coefficient degree bounds 5,3,1, uniformly over characteristic-zero fields | upper: 650 |  |
 | HOPF-THREE-HEIGHT-QUINTIC-SAFETY | proved | number of selected moments sufficient for purity | Regular three-height phases t*(C+t^2*D+t^4*E)/x with coefficient degree bounds 5,3,1, uniformly over characteristic-zero fields | upper: 12 |  |
 | CM-RM-DICKSON-DELANNOY-DENSITY | proved | Relative lower natural density of p∤D_{⌊p^s/14⌋} | Primes p≡±1 mod 14, s≥1, central Delannoy numbers | lower: (13−3C)/14 > 0.01525 |  |

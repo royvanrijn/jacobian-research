@@ -9390,7 +9390,7 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 
 [Topic guide](combinatorics/README.md)
 
-**Computed obligations:** 15 unresolved; 3 resolved within their exact scope.
+**Computed obligations:** 17 unresolved; 3 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -9666,6 +9666,10 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | [Four fixed binary sums are necessary and sufficient](combinatorics/SPLIT_READINGS.md) | proved | proved | Four suitably chosen fixed binary sums of the six matching complements recover the ten counts, even when some edge labels collide. No three fixed sums decide whether any split passes. |
 | [Four binary queries remain optimal under adaptive choice](combinatorics/SPLIT_READINGS.md) | proved | proved | For every prescribed radius there is one cyclically four-edge-connected snark on which no deterministic algorithm using at most three adaptive binary sums of the six matching complements can distinguish no passing split from exactly one. All vertex names and balls with separately permuted slot names are available. Four fixed sums recover all ten witness counts. |
 | [Census of the 374 binary observation kernels](combinatorics/SPLIT_READINGS.md) | proved | proved | The maximum numbers of individually recoverable split tests in ranks zero through five are 0, 1, 2, 4, 10 and 10. The full census counts kernels, not matrices. |
+| [General position in the hypercube from sixteen pairs of layers](combinatorics/HYPERCUBE.md) | proved | proved | The liminf of log₂ gp(Q_N)/N exceeds 0.20901816672. The length-47 set has 423263232 words and 92319716532523576320 ordered interval triples. Unweighted deletion already gives 0.209017736. Weights 7 and 12 in length 20 suffice to beat (3/50)log₂ 11. |
+| [Quadratic encoders in general position over 128 outer symbols](combinatorics/HYPERCUBE.md) | proved | proved | Binary encoders of degree at most two with general position image attain limsup rate at least 47/225, using the full once-shortened Nordstrom–Robinson alphabet. |
+| [General position upper bounds in dimensions 12 through 16](combinatorics/HYPERCUBE.md) | proved | proved | The respective upper bounds are 49, 73, 110, 164 and 248. At sizes 64, 81, 128 and 256 in lengths 12, 13, 14 and 16 every set has at least 277, 99, 367 and 136 distinct interval triples counting endpoints once. |
+| [Minimal interval counts for eight cosets of two fixed kernels](combinatorics/HYPERCUBE.md) | proved | proved | For the translation kernels of the full Nordstrom–Robinson code and of its specified shortening and puncturing, eight distinct cosets have minimum distinct triple counts 32512 and 5376 respectively, with endpoints unordered. |
 
 Tracked obligations (computed states):
 
@@ -9684,6 +9688,8 @@ Tracked obligations (computed states):
 - **mathematical / open:** [For odd prime ℓ, can one fixed half-integral-weight form give uniform words of all labelled linear codes through single normalized squarefree coefficients at fixed multipliers times one moving prime?](combinatorics/ODD_PRIME_CODES.md) — GAP-COMB-ODD-SINGLE-COEFFICIENT
 - **mathematical / open:** [Can a binary code of length 23 and minimum distance at least ten contain 128 words?](combinatorics/BINARY_23_UPPER.md) — GAP-COMB-BINARY-23-128
 - **mathematical / open:** [Can uniform four-prime readings on one affine restriction and O(√n) primes attain every 0<R<min(1/2,1−H₂(δ)) for 0<δ<1/2 with full affine span and trivial translation kernel?](combinatorics/KERNEL_DISTANCE.md) — GAP-COMB-KERNEL-AFFINE
+- **mathematical / open:** [Is there a length-14 set of 128 words with at most 2346 distinct interval triples or a length-16 set of 256 with at most 18579, counting endpoint order once?](combinatorics/HYPERCUBE.md) — GAP-COMB-CUBE-SMALL-INTERVALS
+- **mathematical / open:** [Is gp(Q₁₆) at least 169 or gp(Q₁₇) at least 256?](combinatorics/HYPERCUBE.md) — GAP-COMB-CUBE-SMALL-SEPARATION
 
 ## Formal verification
 

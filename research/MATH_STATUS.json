@@ -209718,6 +209718,166 @@
               "locator": "Proposition (Census of fixed linear observations)."
             }
           ]
+        },
+        {
+          "id": "COMB-CUBE-RATE",
+          "title": "General position in the hypercube from sixteen pairs of layers",
+          "state": "proved",
+          "scope": "The liminf of log₂ gp(Q_N)/N exceeds 0.20901816672. The length-47 set has 423263232 words and 92319716532523576320 ordered interval triples. Unweighted deletion already gives 0.209017736. Weights 7 and 12 in length 20 suffice to beat (3/50)log₂ 11.",
+          "canonical_source": "combinatorics/HYPERCUBE.md",
+          "checker": "combinatorics/replay/check_hypercube.py",
+          "artifact_hash": "sha256:b5697696a0150df1c2cbab921e00355b974548d7eae788baccd4ad4318c63ca6",
+          "evidence": [
+            "combinatorics/replay/check_hypercube.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "verification_note": "Exact internal profile count and rational logarithm bounds. Apply weighted deletion and zero padding. No priority claim.",
+          "sources": [
+            {
+              "path": "combinatorics/HYPERCUBE.md",
+              "sha256": "f12aace7df39afd46e819eb1669d868788c424b023092df097d0b005a75fe0d4",
+              "locator": "Theorem (Hypercube rate), Two layers suffice and V(160/159)"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "General position liminf exponent",
+              "domain": "Binary cubes, liminf as N tends to infinity",
+              "sense": "lower",
+              "expression": "log₂(423263232³·56180/5186376144441519575093847)/94",
+              "units": "bits per coordinate"
+            }
+          ]
+        },
+        {
+          "id": "COMB-CUBE-QUADRATIC",
+          "title": "Quadratic encoders in general position over 128 outer symbols",
+          "state": "proved",
+          "scope": "Binary encoders of degree at most two with general position image attain limsup rate at least 47/225, using the full once-shortened Nordstrom–Robinson alphabet.",
+          "canonical_source": "combinatorics/HYPERCUBE.md",
+          "checker": "combinatorics/replay/check_hypercube_small.py",
+          "artifact_hash": "sha256:d6b74a7e6ff54533e0404596a16500a09bd74e9961de3333c00ddf423cdb94b1",
+          "evidence": [
+            "combinatorics/replay/check_hypercube_small.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Intersect outer differences over the field of order 128 and substitute the checked inner map. The two imported theorems supply the outer rate.",
+          "sources": [
+            {
+              "path": "combinatorics/HYPERCUBE.md",
+              "sha256": "f12aace7df39afd46e819eb1669d868788c424b023092df097d0b005a75fe0d4",
+              "locator": "Proposition (Quadratic encoders)"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "General position limsup exponent",
+              "domain": "Injective binary encoders of degree at most two",
+              "sense": "lower",
+              "expression": "47/225",
+              "units": "bits per coordinate"
+            }
+          ]
+        },
+        {
+          "id": "COMB-CUBE-FINITE",
+          "title": "General position upper bounds in dimensions 12 through 16",
+          "state": "proved",
+          "scope": "The respective upper bounds are 49, 73, 110, 164 and 248. At sizes 64, 81, 128 and 256 in lengths 12, 13, 14 and 16 every set has at least 277, 99, 367 and 136 distinct interval triples counting endpoints once.",
+          "canonical_source": "combinatorics/HYPERCUBE.md",
+          "checker": "combinatorics/replay/check_hypercube_small.py",
+          "artifact_hash": "sha256:d6b74a7e6ff54533e0404596a16500a09bd74e9961de3333c00ddf423cdb94b1",
+          "evidence": [
+            "combinatorics/replay/check_hypercube_small.py",
+            "combinatorics/replay/hypercube_squares.json"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "verification_note": "Conditional squares give a lower bound for each code. Exact rational evaluation and heredity give the finite upper bounds.",
+          "sources": [
+            {
+              "path": "combinatorics/HYPERCUBE.md",
+              "sha256": "f12aace7df39afd46e819eb1669d868788c424b023092df097d0b005a75fe0d4",
+              "locator": "Proposition (Unrestricted triple bounds)"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "General position number",
+              "domain": "Binary cube Q_12",
+              "sense": "upper",
+              "expression": "49",
+              "units": "words"
+            },
+            {
+              "quantity": "General position number",
+              "domain": "Binary cube Q_13",
+              "sense": "upper",
+              "expression": "73",
+              "units": "words"
+            },
+            {
+              "quantity": "General position number",
+              "domain": "Binary cube Q_14",
+              "sense": "upper",
+              "expression": "110",
+              "units": "words"
+            },
+            {
+              "quantity": "General position number",
+              "domain": "Binary cube Q_15",
+              "sense": "upper",
+              "expression": "164",
+              "units": "words"
+            },
+            {
+              "quantity": "General position number",
+              "domain": "Binary cube Q_16",
+              "sense": "upper",
+              "expression": "248",
+              "units": "words"
+            }
+          ]
+        },
+        {
+          "id": "COMB-CUBE-COSETS",
+          "title": "Minimal interval counts for eight cosets of two fixed kernels",
+          "state": "proved",
+          "scope": "For the translation kernels of the full Nordstrom–Robinson code and of its specified shortening and puncturing, eight distinct cosets have minimum distinct triple counts 32512 and 5376 respectively, with endpoints unordered.",
+          "canonical_source": "combinatorics/HYPERCUBE.md",
+          "checker": "combinatorics/replay/check_hypercube_small.py",
+          "artifact_hash": "sha256:d6b74a7e6ff54533e0404596a16500a09bd74e9961de3333c00ddf423cdb94b1",
+          "evidence": [
+            "combinatorics/replay/check_hypercube_small.py"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "verification_note": "Enumerate all quotient triangle types, then check equality for each given set of eight labels. No claim for a different kernel.",
+          "sources": [
+            {
+              "path": "combinatorics/HYPERCUBE.md",
+              "sha256": "f12aace7df39afd46e819eb1669d868788c424b023092df097d0b005a75fe0d4",
+              "locator": "Proposition (Eight cosets)"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -209810,6 +209970,18 @@
           "kind": "mathematical",
           "question": "Can uniform four-prime readings on one affine restriction and O(√n) primes attain every 0<R<min(1/2,1−H₂(δ)) for 0<δ<1/2 with full affine span and trivial translation kernel?",
           "source": "combinatorics/KERNEL_DISTANCE.md"
+        },
+        {
+          "node": "GAP-COMB-CUBE-SMALL-INTERVALS",
+          "kind": "mathematical",
+          "question": "Is there a length-14 set of 128 words with at most 2346 distinct interval triples or a length-16 set of 256 with at most 18579, counting endpoint order once?",
+          "source": "combinatorics/HYPERCUBE.md"
+        },
+        {
+          "node": "GAP-COMB-CUBE-SMALL-SEPARATION",
+          "kind": "mathematical",
+          "question": "Is gp(Q₁₆) at least 169 or gp(Q₁₇) at least 256?",
+          "source": "combinatorics/HYPERCUBE.md"
         }
       ],
       "gap_ids": [
@@ -209830,7 +210002,9 @@
         "GAP-COMB-TRIFFERENT-PROJECTIVE",
         "GAP-COMB-ODD-SINGLE-COEFFICIENT",
         "GAP-COMB-BINARY-23-128",
-        "GAP-COMB-KERNEL-AFFINE"
+        "GAP-COMB-KERNEL-AFFINE",
+        "GAP-COMB-CUBE-SMALL-INTERVALS",
+        "GAP-COMB-CUBE-SMALL-SEPARATION"
       ],
       "scope_notes": [
         "Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.",
@@ -209878,7 +210052,8 @@
         "The repair polynomial counts disjoint alternating cycles. Its least exponent is unbounded even at minimum degree five without separating triangles. The examples still have separating quadrilaterals. They do not bound the number of successive exchanges using intermediate matchings.",
         "A strict projective witness requires at least 40 points, rank at least twelve and nullity at least fourteen. Pairwise independence detects the fractional family even in projection. Disjoint supports of weights at most seven covering 20/21 of the positions exclude a gain in every dimension. At rank seven and length sixteen N≥43543. The two-basis minima at ranks seven and eight are 85291 and 390625.",
         "At degrees five and five or five and six a prescribed transfer can lie in a bad exterior class even when a transfer with identical contacts succeeds. A single deletion class can fail at both low neighbours. Bad classes containing transfers have at least 72 and 104 members respectively. Choosing a successful class without a catalogue remains open.",
-        "The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers require at least twelve vertices of degree seven through eleven with at least two high neighbours. Higher leaves are absorbed in the path sum. Among components consisting entirely of sevens, only a seven with three or four high neighbours incident with both triangular and nontriangular high edges can contribute positive charge in the combined bound. If there are no larger degrees, at least twenty-four such sevens are needed. The general charge sum remains open."
+        "The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers require at least twelve vertices of degree seven through eleven with at least two high neighbours. Higher leaves are absorbed in the path sum. Among components consisting entirely of sevens, only a seven with three or four high neighbours incident with both triangular and nontriangular high edges can contribute positive charge in the combined bound. If there are no larger degrees, at least twenty-four such sevens are needed. The general charge sum remains open.",
+        "A shortened length-47 block gives a general position liminf exponent above 0.20901816672 by weighted deletion. Separately, quadratic encoders attain limsup rate at least 47/225. The finite upper bounds leave the 169-word and 256-word separation targets in dimensions 16 and 17 open here."
       ]
     },
     {
@@ -591492,6 +591667,177 @@
           }
         ],
         "evidence_type": "external_theorem"
+      },
+      {
+        "id": "COMB-CUBE-DELETION",
+        "title": "Deletion on a common level of the block statistic",
+        "scope": "For any nonempty binary n-block C, integer statistic h and r>0, the general position liminf exponent is at least log₂(|C|³/V(r))/(2n), weighting each interval triple by r to the power h(x)+h(y)−2h(z).",
+        "topic": "combinatorics",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/HYPERCUBE.md",
+            "sha256": "f12aace7df39afd46e819eb1669d868788c424b023092df097d0b005a75fe0d4",
+            "locator": "Lemma (Weighted deletion)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "SRC-COMB-CUBE-PROFILES",
+        "title": "Ordered interval counts by marked position",
+        "scope": "All 14336 signed Walsh profiles, 62 second-profile orbits and all third profiles give the five coefficients of V. Lengths 20, 36 and 43 pass the exact layer inequality.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_hypercube.py",
+            "sha256": "b5697696a0150df1c2cbab921e00355b974548d7eae788baccd4ad4318c63ca6",
+            "locator": "layers, profiles, count and rate"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "COMB-CUBE-PROFILE-FORMULA",
+        "title": "Sixteen simultaneous distance constraints",
+        "scope": "At length 48 require distance 20 or 28 to each repeated linear-function word, then shorten one bit. The product of local interval counts, summed with a marked position, gives 96 times the shortened polynomial.",
+        "topic": "combinatorics",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/HYPERCUBE.md",
+            "sha256": "f12aace7df39afd46e819eb1669d868788c424b023092df097d0b005a75fe0d4",
+            "locator": "Proposition (Block counts), profile inversion and marked position"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "EXT-COMB-CUBE-TOWER",
+        "title": "A tower over the field of order 128",
+        "scope": "Bassa, Beelen, Garcia and Stichtenoth, arXiv:1202.5922, Theorem 1.2 with q=2 and coprime j=3,k=4, give growing genera and limiting rational point count per genus at least 105/11.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "combinatorics/HYPERCUBE.md",
+            "sha256": "f12aace7df39afd46e819eb1669d868788c424b023092df097d0b005a75fe0d4",
+            "locator": "A quadratic alternative over 128 symbols, Theorems 1.1–1.2 and equation (26)"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-COMB-CUBE-INTERSECTION",
+        "title": "Linear intersecting codes from rational points",
+        "scope": "Randriambololona, arXiv:1010.5764v7, Corollary 11 over a perfect field with N>4g rational points gives a length-N linear intersecting code of dimension at least (N−g)/2.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "combinatorics/HYPERCUBE.md",
+            "sha256": "f12aace7df39afd46e819eb1669d868788c424b023092df097d0b005a75fe0d4",
+            "locator": "A quadratic alternative over 128 symbols, Lemma 9 and Corollary 11"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "SRC-COMB-CUBE-OCTACODE",
+        "title": "Octacode distances and eight-coset minima",
+        "scope": "The 128 shortened words have distances 6, 8 and 10. For the length-14 and length-16 translation kernels the minima of J over nonzero distinct quotient labels are 132 and 288, with equality in the triangle bound for the generating codes.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_hypercube_small.py",
+            "sha256": "d6b74a7e6ff54533e0404596a16500a09bd74e9961de3333c00ddf423cdb94b1",
+            "locator": "nordstrom_robinson, quotient, disjoint and cosets"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-COMB-CUBE-SQUARES",
+        "title": "Nine lower certificates for binary interval triples",
+        "scope": "Integer rows scaled by ten to the ninth power certify symmetrized minima over every ordered-coordinate histogram up to permutations at the nine specified length and size pairs.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_hypercube_small.py",
+            "sha256": "d6b74a7e6ff54533e0404596a16500a09bd74e9961de3333c00ddf423cdb94b1",
+            "locator": "bound and squares"
+          },
+          {
+            "path": "combinatorics/replay/hypercube_squares.json",
+            "sha256": "83895b5a3c1ca745039212612faa4e5378cb8b2090daaa845f9a147b66d95b6c",
+            "locator": "All nine row families and distance multipliers"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "GAP-COMB-CUBE-SMALL-INTERVALS",
+        "title": "Unrestricted small inner blocks",
+        "scope": "Is there a length-14 set of 128 words with at most 2346 distinct interval triples or a length-16 set of 256 with at most 18579, counting endpoint order once?",
+        "topic": "combinatorics",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "sources": [
+          {
+            "path": "combinatorics/HYPERCUBE.md",
+            "sha256": "f12aace7df39afd46e819eb1669d868788c424b023092df097d0b005a75fe0d4",
+            "locator": "Finite obstructions and Changing the Nordstrom–Robinson cosets"
+          }
+        ],
+        "next_action": "Vary the translation kernel or strengthen the triple certificates. These are targets for the survey benchmark only."
+      },
+      {
+        "id": "GAP-COMB-CUBE-SMALL-SEPARATION",
+        "title": "Larger separating alphabets",
+        "scope": "Is gp(Q₁₆) at least 169 or gp(Q₁₇) at least 256?",
+        "topic": "combinatorics",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "sources": [
+          {
+            "path": "combinatorics/HYPERCUBE.md",
+            "sha256": "f12aace7df39afd46e819eb1669d868788c424b023092df097d0b005a75fe0d4",
+            "locator": "Finite obstructions"
+          }
+        ],
+        "next_action": "Test other inner alphabets. A length-16 subset containing an antipodal pair and any third word fails."
       }
     ],
     "implications": [
@@ -908831,6 +909177,70 @@
           "sha256": "f7ebf12effe17d2a5eab47a2115b3a31814cdf9f1234be77478eb41174d22490",
           "locator": "H3, (11)–(12) and the odd coefficient basis of HS1"
         }
+      },
+      {
+        "id": "RULE-COMB-CUBE-RATE",
+        "premises": [
+          "COMB-CUBE-DELETION",
+          "COMB-CUBE-PROFILE-FORMULA",
+          "SRC-COMB-CUBE-PROFILES"
+        ],
+        "conclusion": "COMB-CUBE-RATE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/HYPERCUBE.md",
+          "sha256": "f12aace7df39afd46e819eb1669d868788c424b023092df097d0b005a75fe0d4",
+          "locator": "Theorem (Hypercube rate), Two layers suffice and V(160/159)"
+        },
+        "assessment": "Exact internal profile count and rational logarithm bounds. Apply weighted deletion and zero padding. No priority claim."
+      },
+      {
+        "id": "RULE-COMB-CUBE-QUADRATIC",
+        "premises": [
+          "SRC-COMB-CUBE-OCTACODE",
+          "EXT-COMB-CUBE-TOWER",
+          "EXT-COMB-CUBE-INTERSECTION"
+        ],
+        "conclusion": "COMB-CUBE-QUADRATIC",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/HYPERCUBE.md",
+          "sha256": "f12aace7df39afd46e819eb1669d868788c424b023092df097d0b005a75fe0d4",
+          "locator": "Proposition (Quadratic encoders)"
+        },
+        "assessment": "Intersect outer differences over the field of order 128 and substitute the checked inner map. The two imported theorems supply the outer rate."
+      },
+      {
+        "id": "RULE-COMB-CUBE-FINITE",
+        "premises": [
+          "SRC-COMB-CUBE-SQUARES"
+        ],
+        "conclusion": "COMB-CUBE-FINITE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/HYPERCUBE.md",
+          "sha256": "f12aace7df39afd46e819eb1669d868788c424b023092df097d0b005a75fe0d4",
+          "locator": "Proposition (Unrestricted triple bounds)"
+        },
+        "assessment": "Conditional squares give a lower bound for each code. Exact rational evaluation and heredity give the finite upper bounds."
+      },
+      {
+        "id": "RULE-COMB-CUBE-COSETS",
+        "premises": [
+          "SRC-COMB-CUBE-OCTACODE"
+        ],
+        "conclusion": "COMB-CUBE-COSETS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/HYPERCUBE.md",
+          "sha256": "f12aace7df39afd46e819eb1669d868788c424b023092df097d0b005a75fe0d4",
+          "locator": "Proposition (Eight cosets)"
+        },
+        "assessment": "Enumerate all quotient triangle types, then check equality for each given set of eight labels. No claim for a different kernel."
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1068647,6 +1069057,14 @@
                 "COMB-TRIFFERENT-SHORT",
                 "GAP-COMB-TRIFFERENT-ADDITIVE"
               ]
+            },
+            {
+              "path": "combinatorics/HYPERCUBE.md",
+              "locator": "Deletion with repetitions, comparison with perfect hashing",
+              "role": "context",
+              "nodes": [
+                "COMB-CUBE-DELETION"
+              ]
             }
           ]
         },
@@ -1071449,6 +1071867,143 @@
               "role": "mathematical_input",
               "nodes": [
                 "COMB-ODD-THETA-TESTS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-CUBE-SURVEY",
+          "title": "The General Position Problem: A Survey",
+          "citation": "Ullas Chandran S.V., Sandi Klavžar and James Tuite, arXiv:2501.19385v5, p. 19.",
+          "identifiers": {
+            "arxiv": "2501.19385"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2501.19385#page=19"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Checked the hypercube exponent and the statement of Theorem 2.32.",
+          "uses": [
+            {
+              "path": "combinatorics/HYPERCUBE.md",
+              "locator": "Hypercube rate, comparison with the survey",
+              "role": "context",
+              "nodes": [
+                "COMB-CUBE-RATE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-CUBE-SEPARATION",
+          "title": "(2,1)-separating systems beyond the probabilistic bound",
+          "citation": "Hugues Randriambololona, arXiv:1010.5764v7, Theorems 1 and 2, Lemma 9 and Corollary 11.",
+          "identifiers": {
+            "arxiv": "1010.5764"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1010.5764#page=2",
+            "https://arxiv.org/pdf/1010.5764#page=11"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Checked the 121-symbol construction, the perfect-field hypothesis and the doubled-divisor estimate in positive characteristic.",
+          "uses": [
+            {
+              "path": "combinatorics/HYPERCUBE.md",
+              "locator": "Hypercube rate, comparison with Theorem 1",
+              "role": "context",
+              "nodes": [
+                "COMB-CUBE-RATE"
+              ]
+            },
+            {
+              "path": "combinatorics/HYPERCUBE.md",
+              "locator": "A quadratic alternative over 128 symbols, Corollary 11",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-COMB-CUBE-INTERSECTION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-CUBE-TOWER",
+          "title": "Towers of Function Fields over Non-prime Finite Fields",
+          "citation": "Alp Bassa, Peter Beelen, Arnaldo Garcia and Henning Stichtenoth, arXiv:1202.5922v2, Theorems 1.1 and 1.2.",
+          "identifiers": {
+            "arxiv": "1202.5922"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1202.5922#page=4"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Checked the coprime split, harmonic mean and deduction from Corollary 3.2 and equation (26).",
+          "uses": [
+            {
+              "path": "combinatorics/HYPERCUBE.md",
+              "locator": "A quadratic alternative over 128 symbols, split 3+4",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-COMB-CUBE-TOWER"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-CUBE-CARTESIAN",
+          "title": "On general position sets in Cartesian products",
+          "citation": "Sandi Klavžar, Balázs Patkós, Gregor Rus and Ismael G. Yero, arXiv:1907.04535v4, Theorem 5.1.",
+          "identifiers": {
+            "arxiv": "1907.04535"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1907.04535#page=17"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected Cartesian-power sampling with repetitions, deletion and the example of restricting to the leaves of a star.",
+          "uses": [
+            {
+              "path": "combinatorics/HYPERCUBE.md",
+              "locator": "Deletion with repetitions, ordinary sampling",
+              "role": "context",
+              "nodes": [
+                "COMB-CUBE-DELETION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-CUBE-SCHRIJVER",
+          "title": "New code upper bounds from the Terwilliger algebra and semidefinite programming",
+          "citation": "Alexander Schrijver, New code upper bounds from the Terwilliger algebra and semidefinite programming, equations (19) and (24).",
+          "identifiers": {},
+          "urls": [
+            "https://homepages.cwi.nl/~lex/files/codes.pdf"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Three-point positive semidefinite constraints for distance bounds. The interval certificates have a direct conditional-square proof.",
+          "uses": [
+            {
+              "path": "combinatorics/HYPERCUBE.md",
+              "locator": "Finite obstructions, three-point method",
+              "role": "context",
+              "nodes": [
+                "COMB-CUBE-FINITE"
               ]
             }
           ]
@@ -1084899,6 +1085454,69 @@
               "locator": "HS1–HS2, (1)–(11)"
             }
           ]
+        },
+        {
+          "id": "REVIEW-COMB-CUBE-SAMPLING",
+          "title": "Sampling in Cartesian powers",
+          "nodes": [
+            "COMB-CUBE-DELETION",
+            "COMB-CUBE-RATE"
+          ],
+          "relation": "classical_method",
+          "proof_sources": [
+            {
+              "path": "combinatorics/HYPERCUBE.md",
+              "sha256": "f12aace7df39afd46e819eb1669d868788c424b023092df097d0b005a75fe0d4",
+              "locator": "Deletion with repetitions and Sixteen simultaneous pairs of layers"
+            }
+          ],
+          "references": [
+            {
+              "paper_id": "REF-COMB-CUBE-CARTESIAN",
+              "locator": "Theorem 5.1 and the star example",
+              "statement": "Independent draws and deletion give the inverse square root of the interval probability as a growth factor."
+            },
+            {
+              "paper_id": "REF-COMB-TRIFFERENT-PARITY",
+              "locator": "Lemmas 2.1 and 3.1",
+              "statement": "A restriction by parity can reduce the failure probability in perfect hashing."
+            }
+          ],
+          "inspection_scope": "Compared the two failure events, repetition conventions and product arguments.",
+          "application": "Constant statistic sums allow opposite weights for the two endpoints and the middle. The profile counts supply a binary interval example.",
+          "novelty_limit": "The unweighted deletion method is classical. Neither cited comparison establishes priority for the weighted calculation.",
+          "remaining_obligation": "Compare further with constant composition bounds for separating systems before making a priority claim."
+        },
+        {
+          "id": "REVIEW-COMB-CUBE-OUTER",
+          "title": "The nonsquare outer alphabet",
+          "nodes": [
+            "COMB-CUBE-QUADRATIC"
+          ],
+          "relation": "classical_corollary",
+          "proof_sources": [
+            {
+              "path": "combinatorics/HYPERCUBE.md",
+              "sha256": "f12aace7df39afd46e819eb1669d868788c424b023092df097d0b005a75fe0d4",
+              "locator": "A quadratic alternative over 128 symbols"
+            }
+          ],
+          "references": [
+            {
+              "paper_id": "REF-COMB-CUBE-SEPARATION",
+              "locator": "Pages 3–4 and Corollary 11",
+              "statement": "The outer dimension is at least half the length minus half the genus when all N>4g points are used."
+            },
+            {
+              "paper_id": "REF-COMB-CUBE-TOWER",
+              "locator": "Theorem 1.2",
+              "statement": "For q=2 and the coprime split 3+4 the limiting number of rational points per genus is at least 105/11."
+            }
+          ],
+          "inspection_scope": "Checked the finite-field hypotheses, positive characteristic step and tower limit.",
+          "application": "All shortened words can be used, with binary degree at most two under an appropriate labeling.",
+          "novelty_limit": "The rate follows by combining published inputs and does not establish a first use of this combination.",
+          "remaining_obligation": "Independent audit of the characteristic-two application and literature comparison remain."
         }
       ]
     },
@@ -1466726,6 +1467344,135 @@
           "dependencies": [],
           "gaps": [],
           "explanation": "Evaluate the four-prime half sum in unsigned 64-bit arithmetic with tables from the Sage driver.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/HYPERCUBE.md",
+          "sha256": "f12aace7df39afd46e819eb1669d868788c424b023092df097d0b005a75fe0d4",
+          "role": "proof",
+          "claims": [
+            "COMB-CUBE-RATE",
+            "COMB-CUBE-DELETION",
+            "COMB-CUBE-PROFILE-FORMULA",
+            "COMB-CUBE-QUADRATIC",
+            "COMB-CUBE-FINITE",
+            "COMB-CUBE-COSETS"
+          ],
+          "dependencies": [
+            "SRC-COMB-CUBE-PROFILES",
+            "EXT-COMB-CUBE-TOWER",
+            "EXT-COMB-CUBE-INTERSECTION",
+            "SRC-COMB-CUBE-OCTACODE",
+            "SRC-COMB-CUBE-SQUARES"
+          ],
+          "gaps": [
+            "GAP-COMB-CUBE-SMALL-INTERVALS",
+            "GAP-COMB-CUBE-SMALL-SEPARATION"
+          ],
+          "explanation": "Weighted interval counting, quadratic concatenation and small binary obstructions.",
+          "statements": [
+            {
+              "locator": "Theorem (Hypercube rate).** For the largest size $gp(Q_N)$ of a set",
+              "kind": "theorem",
+              "line": 2,
+              "title": "Theorem (Hypercube rate).** For the largest size $gp(Q_N)$ of a set",
+              "nodes": [
+                "COMB-CUBE-RATE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Weighted deletion).** For any integer statistic $h$ on $C$",
+              "kind": "lemma",
+              "line": 35,
+              "title": "Lemma (Weighted deletion).** For any integer statistic $h$ on $C$",
+              "nodes": [
+                "COMB-CUBE-DELETION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Block counts).** This code has $M=423263232$ and",
+              "kind": "proposition",
+              "line": 117,
+              "title": "Proposition (Block counts).** This code has $M=423263232$ and",
+              "nodes": [
+                "COMB-CUBE-PROFILE-FORMULA"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Quadratic encoders).** Injective Boolean encoders of",
+              "kind": "proposition",
+              "line": 192,
+              "title": "Proposition (Quadratic encoders).** Injective Boolean encoders of",
+              "nodes": [
+                "COMB-CUBE-QUADRATIC"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Unrestricted triple bounds).** For every binary set",
+              "kind": "proposition",
+              "line": 233,
+              "title": "Proposition (Unrestricted triple bounds).** For every binary set",
+              "nodes": [
+                "COMB-CUBE-FINITE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Eight cosets).** Let $K$ be the translation kernel",
+              "kind": "proposition",
+              "line": 290,
+              "title": "Proposition (Eight cosets).** Let $K$ be the translation kernel",
+              "nodes": [
+                "COMB-CUBE-COSETS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_hypercube.py",
+          "sha256": "b5697696a0150df1c2cbab921e00355b974548d7eae788baccd4ad4318c63ca6",
+          "role": "evidence",
+          "claims": [
+            "SRC-COMB-CUBE-PROFILES",
+            "COMB-CUBE-RATE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Walsh profile enumeration, marked triple counts, layers and rate arithmetic.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/replay/check_hypercube_small.py",
+          "sha256": "d6b74a7e6ff54533e0404596a16500a09bd74e9961de3333c00ddf423cdb94b1",
+          "role": "evidence",
+          "claims": [
+            "SRC-COMB-CUBE-SQUARES",
+            "SRC-COMB-CUBE-OCTACODE",
+            "COMB-CUBE-QUADRATIC",
+            "COMB-CUBE-COSETS",
+            "COMB-CUBE-FINITE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Exact checks of the square bounds, distances, cosets and thresholds.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/replay/hypercube_squares.json",
+          "sha256": "83895b5a3c1ca745039212612faa4e5378cb8b2090daaa845f9a147b66d95b6c",
+          "role": "evidence",
+          "claims": [
+            "SRC-COMB-CUBE-SQUARES",
+            "COMB-CUBE-FINITE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Rational distance multipliers and square vectors for nine pairs of parameters.",
           "statements": []
         }
       ]
