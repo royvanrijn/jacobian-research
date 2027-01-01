@@ -134322,7 +134322,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
-**Computed obligation progress:** 3 falsified; 20 open.
+**Computed obligation progress:** 3 falsified; 21 open.
 
 Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.
 
@@ -134341,6 +134341,8 @@ Any fixed list of words occurs on prime progressions with relative frequency |C|
 At 431 every neighbourhood on h bounded vertices occurs in a common interval. A chosen pool of at most 6h primes gives every word of every code of dimension at most h a moving prime of h+O(log h) bits. Relative errors are O(1/h) from 2^(h+40)h^7 onwards. The estimates use the imported Dedekind ERH theorem and concern a single varying prime.
 
 For k selected Cassels–Tate entries one moving prime of k+O(log k) bits and O(√k) fixed primes suffice. Without GRH the fixed cost is O(k²/log k) bits per prime, or O(k) with (1+ε)k+O(log k) moving bits for fixed ε>0. Dedekind GRH gives both short heights together and relative error O(1/k) at every larger cutoff. The readings use three-cycles or a transposition row detecting 13. With much larger fixed primes the first 2^k eligible primes give exact uniformity at k+log₂ k+O(1) moving bits.
+
+For k=binom(t,2) the complete matrix occurs exactly once per message in the first 2^k eligible primes using O(t) fixed primes of O(k) bits and a deterministic choice of t vertices depending on the prime. One fixed list costs an additional ceil(εt) moving bits for exponentially small relative error. The growing plane and three-space codes inherit their respective laws, including the unequal exterior fibres. These results use the imported Dedekind ERH theorem.
 
 On consecutive primes of a fixed eligible class, at least 1+t(k−1) blocks recur for a fixed k-word reading. Realizing every list is open for fixed multipliers at arbitrary lengths. A pool chosen for a finite horizon achieves the optimal window at full dimension.
 
@@ -137356,6 +137358,48 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 
 **Verification limits:** Explicit recurrence (7) using a joint reverse field for the entire table. This bound permits very large fixed heights and gives no discrepancy guarantee beyond the list.
 
+### COMB-CT-ADAPTIVE-MATRICES
+
+[All first pairing matrices at the counting bound with adaptive vertices](combinatorics/COMPLETE_PAIRING_HEIGHTS.md)
+
+**Exact scope:** For large t and k=binom(t,2) one edgeless O(t)-vertex pool with O(k) bits per fixed prime serves the first 2^k primes of the three-cycle or pivot population. A deterministic ordered t-subset per sampled prime gives each complete actual alternating matrix exactly once, with 13 added on the pivot sample. The same pool and selector give count error below one per matrix in each prefix through 2^(4k) primes. A separate construction works for changes.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof using the imported Dedekind zeta input. The prefix choices and last matching depend on the sampled prime. The bounded count discrepancy ends at the stated horizon. Larger cumulative and dyadic samples use a relative estimate. No assertion for a fixed list at this height or running time.
+
+### COMB-CT-FIXED-MATRICES
+
+[Every complete first pairing matrix on one fixed list with εt extra bits](combinatorics/COMPLETE_PAIRING_HEIGHTS.md)
+
+**Exact scope:** For every fixed ε>0 and large t, k=binom(t,2), g=ceil(εt), a fixed ordered t-set with O_ε(k) bits per prime gives each complete matrix mass 2^(−k)(1+O_ε(2^(−g/8))) on the first 2^(k+g) eligible primes. The estimate includes longer prefixes and dyadic intervals with at least that sample size. The transposition version adds 13.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof by joint column moments using the imported Dedekind zeta theorem. The fixed height constant depends on ε.
+
+### COMB-CT-FINITE-CODES
+
+[Finite prime laws for growing Grassmann and exterior codes](combinatorics/COMPLETE_PAIRING_HEIGHTS.md)
+
+**Exact scope:** With k=binom(t,2) and m=t+1, the adaptive construction gives the exact uniform evaluation law for planes on the first 2^k pivot primes and the exact E3 fibre law on the first 2^(k+m) transposition primes in P3. Arbitrary puncturings are allowed. Fixed supports give relative error O_ε(2^(−ceil(εt)/8)) with ceil(εt) extra bits. Both use O(t) fixed primes and factors per index and linear fixed bit lengths.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof including the zero-row allocation, helper height and synchronized restrictions. Adaptive supports vary with the prime. Uses the ordinary comparison at 431. The exterior masses are unequal.
+
 ### COMB-THETA-RECURRENT-BLOCKS
 
 [Recurrent codeword blocks at consecutive primes](combinatorics/THETA_CONSECUTIVE.md)
@@ -139062,6 +139106,7 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 - **GAP-COMB-BINARY-22-65** (mathematical; open): Can a binary code of length 22 and minimum distance at least ten contain 65 words?
 - **GAP-COMB-BINARY-23-149** (mathematical; open): Can a binary code of length 23 and minimum distance at least ten have 149 words?
 - **GAP-COMB-UBC-PFAFFIAN-NR-DENSITY** (mathematical; open): What is the maximum selection density for uniform Nordstrom–Robinson over all six-factor third-layer supports in the independent pivot model? The labelled unit-hub layout has optimum 2^(-23).
+- **GAP-COMB-CT-FIXED-COUNTING-HEIGHT** (mathematical; open): For k=binom(t,2), can one fixed ordered list of t vertices with O(k) bits per prime realize every actual first pairing matrix among the first O(2^k) eligible primes, with quantitative pointwise balance? The exact matching at the counting bound chooses vertices as a function of the sampled prime.
 
 Tracked obligations from the catalogue:
 
@@ -139085,6 +139130,7 @@ Tracked obligations from the catalogue:
 - **GAP-COMB-BINARY-22-65 — mathematical; open.** [Can a binary code of length 22 and minimum distance at least ten contain 65 words?](combinatorics/BINARY_22_UPPER.md)
 - **GAP-COMB-BINARY-23-149 — mathematical; open.** [Can a binary code of length 23 and minimum distance at least ten have 149 words?](combinatorics/BINARY_MOMENTS.md)
 - **GAP-COMB-UBC-PFAFFIAN-NR-DENSITY — mathematical; open.** [What is the maximum selection density for uniform Nordstrom–Robinson over all six-factor third-layer supports in the independent pivot model? The labelled unit-hub layout has optimum 2^(-23).](combinatorics/ONE_PRIME_PFAFFIANS.md)
+- **GAP-COMB-CT-FIXED-COUNTING-HEIGHT — mathematical; open.** [For k=binom(t,2), can one fixed ordered list of t vertices with O(k) bits per prime realize every actual first pairing matrix among the first O(2^k) eligible primes, with quantitative pointwise balance? The exact matching at the counting bound chooses vertices as a function of the sampled prime.](combinatorics/COMPLETE_PAIRING_HEIGHTS.md)
 
 ## Formal verification
 

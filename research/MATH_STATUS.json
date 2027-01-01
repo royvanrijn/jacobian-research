@@ -203541,7 +203541,7 @@
           "sources": [
             {
               "path": "combinatorics/EXTERIOR_CODES.md",
-              "sha256": "e446f0d09009f1924008e58c0f4b9d0073239d8ef1aaedf22375c9ea0324c165",
+              "sha256": "0405b616c10675be8e1312497454ec44f4d77dfc47396d3ecab00a4412cb3914",
               "locator": "E1, The joint law and synchronization including Both residue classes"
             }
           ],
@@ -203586,7 +203586,7 @@
           "sources": [
             {
               "path": "combinatorics/EXTERIOR_CODES.md",
-              "sha256": "e446f0d09009f1924008e58c0f4b9d0073239d8ef1aaedf22375c9ea0324c165",
+              "sha256": "0405b616c10675be8e1312497454ec44f4d77dfc47396d3ecab00a4412cb3914",
               "locator": "E2, Why independent triples alone can fail, and Exact replay"
             }
           ],
@@ -203627,7 +203627,7 @@
           "sources": [
             {
               "path": "combinatorics/EXTERIOR_CODES.md",
-              "sha256": "e446f0d09009f1924008e58c0f4b9d0073239d8ef1aaedf22375c9ea0324c165",
+              "sha256": "0405b616c10675be8e1312497454ec44f4d77dfc47396d3ecab00a4412cb3914",
               "locator": "E3, Fibres and exact weights through How close to uniform"
             }
           ],
@@ -203662,7 +203662,7 @@
           "sources": [
             {
               "path": "combinatorics/EXTERIOR_CODES.md",
-              "sha256": "e446f0d09009f1924008e58c0f4b9d0073239d8ef1aaedf22375c9ea0324c165",
+              "sha256": "0405b616c10675be8e1312497454ec44f4d77dfc47396d3ecab00a4412cb3914",
               "locator": "E4, Ordered distances, including differences without a factor, and Exact replay"
             }
           ],
@@ -203695,7 +203695,7 @@
           "sources": [
             {
               "path": "combinatorics/EXTERIOR_CODES.md",
-              "sha256": "e446f0d09009f1924008e58c0f4b9d0073239d8ef1aaedf22375c9ea0324c165",
+              "sha256": "0405b616c10675be8e1312497454ec44f4d77dfc47396d3ecab00a4412cb3914",
               "locator": "E5, Positive rate without discarding words through Full span and deterministic obstructions"
             }
           ],
@@ -203737,7 +203737,7 @@
           "sources": [
             {
               "path": "combinatorics/THETA_GRASSMANN.md",
-              "sha256": "5898a0961fa496a63e5ef3066784d8d1bd4d9a251aecb0bc40bf738c5d3f6cd7",
+              "sha256": "612f9f339dd0fa82fa45fb57cf9370102e0352abce29a50aee689d6de18cea0a",
               "locator": "Model and arithmetic inputs and Theorem 1 (One pivot)"
             }
           ],
@@ -203772,7 +203772,7 @@
           "sources": [
             {
               "path": "combinatorics/THETA_GRASSMANN.md",
-              "sha256": "5898a0961fa496a63e5ef3066784d8d1bd4d9a251aecb0bc40bf738c5d3f6cd7",
+              "sha256": "612f9f339dd0fa82fa45fb57cf9370102e0352abce29a50aee689d6de18cea0a",
               "locator": "Theorem 2, Deleting any core vertices, Counting helpers and factors and A finite puncturing and replay"
             }
           ],
@@ -203814,7 +203814,7 @@
           "sources": [
             {
               "path": "combinatorics/THETA_GRASSMANN.md",
-              "sha256": "5898a0961fa496a63e5ef3066784d8d1bd4d9a251aecb0bc40bf738c5d3f6cd7",
+              "sha256": "612f9f339dd0fa82fa45fb57cf9370102e0352abce29a50aee689d6de18cea0a",
               "locator": "Theorem 3 (Random puncturing) and A finite puncturing and replay"
             }
           ],
@@ -203847,7 +203847,7 @@
           "sources": [
             {
               "path": "combinatorics/THETA_GRASSMANN.md",
-              "sha256": "5898a0961fa496a63e5ef3066784d8d1bd4d9a251aecb0bc40bf738c5d3f6cd7",
+              "sha256": "612f9f339dd0fa82fa45fb57cf9370102e0352abce29a50aee689d6de18cea0a",
               "locator": "Proposition 4 (A finite mixture) and the coordinate-plane construction"
             }
           ],
@@ -203880,7 +203880,7 @@
           "sources": [
             {
               "path": "combinatorics/THETA_GRASSMANN.md",
-              "sha256": "5898a0961fa496a63e5ef3066784d8d1bd4d9a251aecb0bc40bf738c5d3f6cd7",
+              "sha256": "612f9f339dd0fa82fa45fb57cf9370102e0352abce29a50aee689d6de18cea0a",
               "locator": "Theorem 5 (Distance and costs), with endpoint attainment by Theorems 2–3"
             }
           ],
@@ -203927,7 +203927,7 @@
           "sources": [
             {
               "path": "combinatorics/THETA_GRASSMANN.md",
-              "sha256": "5898a0961fa496a63e5ef3066784d8d1bd4d9a251aecb0bc40bf738c5d3f6cd7",
+              "sha256": "612f9f339dd0fa82fa45fb57cf9370102e0352abce29a50aee689d6de18cea0a",
               "locator": "Theorem 6 (A common direction is forced)"
             }
           ],
@@ -204103,7 +204103,7 @@
           "sources": [
             {
               "path": "combinatorics/MINOR_HEIGHTS.md",
-              "sha256": "fd4351cbbdd86c4c931e537ed43cb88f53eb4293bc7a151d979814b1b7520c62",
+              "sha256": "a29046a3ad67efe129bd14d9c3c73a09390f01e82a86e788482b2b56e16ba94c",
               "locator": "A finite supply of columns through Choosing the fixed primes"
             }
           ],
@@ -204136,7 +204136,7 @@
           "sources": [
             {
               "path": "combinatorics/MINOR_HEIGHTS.md",
-              "sha256": "fd4351cbbdd86c4c931e537ed43cb88f53eb4293bc7a151d979814b1b7520c62",
+              "sha256": "a29046a3ad67efe129bd14d9c3c73a09390f01e82a86e788482b2b56e16ba94c",
               "locator": "Uniform sampling up to a finite cutoff and A shorter bound under Dedekind GRH"
             }
           ],
@@ -204161,7 +204161,7 @@
           "sources": [
             {
               "path": "combinatorics/MINOR_HEIGHTS.md",
-              "sha256": "fd4351cbbdd86c4c931e537ed43cb88f53eb4293bc7a151d979814b1b7520c62",
+              "sha256": "a29046a3ad67efe129bd14d9c3c73a09390f01e82a86e788482b2b56e16ba94c",
               "locator": "Sharp height orders and circuit depth"
             }
           ],
@@ -208302,7 +208302,7 @@
           "sources": [
             {
               "path": "combinatorics/MINOR_HEIGHTS.md",
-              "sha256": "fd4351cbbdd86c4c931e537ed43cb88f53eb4293bc7a151d979814b1b7520c62",
+              "sha256": "a29046a3ad67efe129bd14d9c3c73a09390f01e82a86e788482b2b56e16ba94c",
               "locator": "Lemma (A quadratic character over a degree-twelve field), (3)"
             }
           ],
@@ -208347,7 +208347,7 @@
           "sources": [
             {
               "path": "combinatorics/MINOR_HEIGHTS.md",
-              "sha256": "fd4351cbbdd86c4c931e537ed43cb88f53eb4293bc7a151d979814b1b7520c62",
+              "sha256": "a29046a3ad67efe129bd14d9c3c73a09390f01e82a86e788482b2b56e16ba94c",
               "locator": "Theorem (Short witnesses for simultaneous pairings), unconditional (2)–(6) and finite pivot example"
             }
           ],
@@ -208411,7 +208411,7 @@
           "sources": [
             {
               "path": "combinatorics/MINOR_HEIGHTS.md",
-              "sha256": "fd4351cbbdd86c4c931e537ed43cb88f53eb4293bc7a151d979814b1b7520c62",
+              "sha256": "a29046a3ad67efe129bd14d9c3c73a09390f01e82a86e788482b2b56e16ba94c",
               "locator": "Shorter fixed primes on Dedekind GRH and All stated cutoffs"
             }
           ],
@@ -208444,7 +208444,7 @@
           "sources": [
             {
               "path": "combinatorics/MINOR_HEIGHTS.md",
-              "sha256": "fd4351cbbdd86c4c931e537ed43cb88f53eb4293bc7a151d979814b1b7520c62",
+              "sha256": "a29046a3ad67efe129bd14d9c3c73a09390f01e82a86e788482b2b56e16ba94c",
               "locator": "Proposition (A prescribed finite table), (7) and the cyclic ordering"
             }
           ],
@@ -208462,6 +208462,140 @@
               "domain": "First 2^k eligible moving primes, least m with binom(m,2)≥k, any k entries, optional pivot 13",
               "units": "bits",
               "expression": "2^O(k 2^k)"
+            }
+          ]
+        },
+        {
+          "id": "COMB-CT-ADAPTIVE-MATRICES",
+          "title": "All first pairing matrices at the counting bound with adaptive vertices",
+          "state": "proved",
+          "scope": "For large t and k=binom(t,2) one edgeless O(t)-vertex pool with O(k) bits per fixed prime serves the first 2^k primes of the three-cycle or pivot population. A deterministic ordered t-subset per sampled prime gives each complete actual alternating matrix exactly once, with 13 added on the pivot sample. The same pool and selector give count error below one per matrix in each prefix through 2^(4k) primes. A separate construction works for changes.",
+          "canonical_source": "combinatorics/COMPLETE_PAIRING_HEIGHTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof using the imported Dedekind zeta input. The prefix choices and last matching depend on the sampled prime. The bounded count discrepancy ends at the stated horizon. Larger cumulative and dyadic samples use a relative estimate. No assertion for a fixed list at this height or running time.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "combinatorics/COMPLETE_PAIRING_HEIGHTS.md",
+              "sha256": "8e07c4bffb93ddb9064e70463abd6f312ecd4bd4cefdfef42b90870b47dbc22f",
+              "locator": "Theorem (Complete matrices with adaptive vertices), joint prime count, (1)–(8), exceptional rows, assembly and Beyond the blocks"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Moving prime bit length",
+              "sense": "upper",
+              "domain": "Large t, k=binom(t,2), first 2^k primes in either sample, deterministic adaptive ordered lists",
+              "units": "bits",
+              "expression": "k+log₂ k+O(1)"
+            },
+            {
+              "quantity": "Largest fixed prime bit length",
+              "sense": "upper",
+              "domain": "Large t, k=binom(t,2), first 2^k primes in either sample, deterministic adaptive ordered lists",
+              "units": "bits",
+              "expression": "O(k)"
+            },
+            {
+              "quantity": "Fixed prime count",
+              "sense": "upper",
+              "domain": "Large t, k=binom(t,2), first 2^k primes in either sample, deterministic adaptive ordered lists",
+              "units": "primes",
+              "expression": "O(t)"
+            },
+            {
+              "quantity": "Multiplicity per complete matrix",
+              "sense": "exact",
+              "domain": "Large t, k=binom(t,2), first 2^k primes in either sample, deterministic adaptive ordered lists",
+              "units": "primes",
+              "expression": "1"
+            }
+          ]
+        },
+        {
+          "id": "COMB-CT-FIXED-MATRICES",
+          "title": "Every complete first pairing matrix on one fixed list with εt extra bits",
+          "state": "proved",
+          "scope": "For every fixed ε>0 and large t, k=binom(t,2), g=ceil(εt), a fixed ordered t-set with O_ε(k) bits per prime gives each complete matrix mass 2^(−k)(1+O_ε(2^(−g/8))) on the first 2^(k+g) eligible primes. The estimate includes longer prefixes and dyadic intervals with at least that sample size. The transposition version adds 13.",
+          "canonical_source": "combinatorics/COMPLETE_PAIRING_HEIGHTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof by joint column moments using the imported Dedekind zeta theorem. The fixed height constant depends on ε.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "combinatorics/COMPLETE_PAIRING_HEIGHTS.md",
+              "sha256": "8e07c4bffb93ddb9064e70463abd6f312ecd4bd4cefdfef42b90870b47dbc22f",
+              "locator": "Proposition (One fixed ordered list), joint prime count, (1)–(2), Prefix counts and Beyond the blocks"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Moving prime bit length",
+              "sense": "upper",
+              "domain": "Large t, k=binom(t,2), g=ceil(εt) for fixed ε>0, first 2^(k+g) primes in either sample, one fixed ordered list",
+              "units": "bits",
+              "expression": "k+log₂ k+g+O(1)"
+            },
+            {
+              "quantity": "Largest fixed prime bit length",
+              "sense": "upper",
+              "domain": "Large t, k=binom(t,2), g=ceil(εt) for fixed ε>0, first 2^(k+g) primes in either sample, one fixed ordered list",
+              "units": "bits",
+              "expression": "O_ε(k)"
+            },
+            {
+              "quantity": "Pointwise relative error",
+              "sense": "upper",
+              "domain": "Large t, k=binom(t,2), g=ceil(εt) for fixed ε>0, first 2^(k+g) primes in either sample, one fixed ordered list",
+              "units": "ratio",
+              "expression": "O_ε(2^(−g/8))"
+            }
+          ]
+        },
+        {
+          "id": "COMB-CT-FINITE-CODES",
+          "title": "Finite prime laws for growing Grassmann and exterior codes",
+          "state": "proved",
+          "scope": "With k=binom(t,2) and m=t+1, the adaptive construction gives the exact uniform evaluation law for planes on the first 2^k pivot primes and the exact E3 fibre law on the first 2^(k+m) transposition primes in P3. Arbitrary puncturings are allowed. Fixed supports give relative error O_ε(2^(−ceil(εt)/8)) with ceil(εt) extra bits. Both use O(t) fixed primes and factors per index and linear fixed bit lengths.",
+          "canonical_source": "combinatorics/COMPLETE_PAIRING_HEIGHTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof including the zero-row allocation, helper height and synchronized restrictions. Adaptive supports vary with the prime. Uses the ordinary comparison at 431. The exterior masses are unequal.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "combinatorics/COMPLETE_PAIRING_HEIGHTS.md",
+              "sha256": "8e07c4bffb93ddb9064e70463abd6f312ecd4bd4cefdfef42b90870b47dbc22f",
+              "locator": "Corollary (Growing Grassmann and exterior codes), prefix counts, assembly, Beyond the blocks and Single coefficient readings"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Moving prime bit length",
+              "sense": "upper",
+              "domain": "Large m, b=m+binom(m−1,2), first 2^b P3 primes, adaptive exterior code",
+              "units": "bits",
+              "expression": "b+log₂ b+O(1)"
             }
           ]
         },
@@ -212011,6 +212145,12 @@
           "kind": "mathematical",
           "question": "What is the maximum selection density for uniform Nordstrom–Robinson over all six-factor third-layer supports in the independent pivot model? The labelled unit-hub layout has optimum 2^(-23).",
           "source": "combinatorics/ONE_PRIME_PFAFFIANS.md"
+        },
+        {
+          "node": "GAP-COMB-CT-FIXED-COUNTING-HEIGHT",
+          "kind": "mathematical",
+          "question": "For k=binom(t,2), can one fixed ordered list of t vertices with O(k) bits per prime realize every actual first pairing matrix among the first O(2^k) eligible primes, with quantitative pointwise balance? The exact matching at the counting bound chooses vertices as a function of the sampled prime.",
+          "source": "combinatorics/COMPLETE_PAIRING_HEIGHTS.md"
         }
       ],
       "gap_ids": [
@@ -212036,7 +212176,8 @@
         "GAP-COMB-CUBE-SMALL-SEPARATION",
         "GAP-COMB-BINARY-22-65",
         "GAP-COMB-BINARY-23-149",
-        "GAP-COMB-UBC-PFAFFIAN-NR-DENSITY"
+        "GAP-COMB-UBC-PFAFFIAN-NR-DENSITY",
+        "GAP-COMB-CT-FIXED-COUNTING-HEIGHT"
       ],
       "scope_notes": [
         "Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.",
@@ -212048,6 +212189,7 @@
         "Any fixed list of words occurs on prime progressions with relative frequency |C|^(−t) in an eligible residue class. General finite-complexity systems require compatible abelian residues and positive local factors. The field and complexity stay fixed.",
         "At 431 every neighbourhood on h bounded vertices occurs in a common interval. A chosen pool of at most 6h primes gives every word of every code of dimension at most h a moving prime of h+O(log h) bits. Relative errors are O(1/h) from 2^(h+40)h^7 onwards. The estimates use the imported Dedekind ERH theorem and concern a single varying prime.",
         "For k selected Cassels–Tate entries one moving prime of k+O(log k) bits and O(√k) fixed primes suffice. Without GRH the fixed cost is O(k²/log k) bits per prime, or O(k) with (1+ε)k+O(log k) moving bits for fixed ε>0. Dedekind GRH gives both short heights together and relative error O(1/k) at every larger cutoff. The readings use three-cycles or a transposition row detecting 13. With much larger fixed primes the first 2^k eligible primes give exact uniformity at k+log₂ k+O(1) moving bits.",
+        "For k=binom(t,2) the complete matrix occurs exactly once per message in the first 2^k eligible primes using O(t) fixed primes of O(k) bits and a deterministic choice of t vertices depending on the prime. One fixed list costs an additional ceil(εt) moving bits for exponentially small relative error. The growing plane and three-space codes inherit their respective laws, including the unequal exterior fibres. These results use the imported Dedekind ERH theorem.",
         "On consecutive primes of a fixed eligible class, at least 1+t(k−1) blocks recur for a fixed k-word reading. Realizing every list is open for fixed multipliers at arbitrary lengths. A pool chosen for a finite horizon achieves the optimal window at full dimension.",
         "At each length one span and finitely many signed prime sums suffice for consecutive lists. Their cancellation and the sharp small-span estimate are separate open routes. Even cancellation with any fixed cap on active characters is insufficient for arbitrary labels.",
         "In the one-moving-prime matching model the optimal pool size is m(h,2) for h>=3 and the optimal number of prime factors per index is 2 ceil(3h/4) for h>=2. Both hold together in dimensions four through eight. At nine and ten the optimal limit costs one extra prime, or the smallest pool costs two extra factors. A constant count requires 16 primes at six and 27 at nine.",
@@ -541251,7 +541393,7 @@
         "sources": [
           {
             "path": "combinatorics/MINOR_HEIGHTS.md",
-            "sha256": "fd4351cbbdd86c4c931e537ed43cb88f53eb4293bc7a151d979814b1b7520c62",
+            "sha256": "a29046a3ad67efe129bd14d9c3c73a09390f01e82a86e788482b2b56e16ba94c",
             "locator": "An unconditional moment on the right, Mellin shift in (4)"
           }
         ],
@@ -594037,7 +594179,7 @@
         "sources": [
           {
             "path": "combinatorics/MINOR_HEIGHTS.md",
-            "sha256": "fd4351cbbdd86c4c931e537ed43cb88f53eb4293bc7a151d979814b1b7520c62",
+            "sha256": "a29046a3ad67efe129bd14d9c3c73a09390f01e82a86e788482b2b56e16ba94c",
             "locator": "Choosing the fixed primes, the 215 reduced classes in each part"
           }
         ],
@@ -594336,6 +594478,26 @@
           }
         ],
         "evidence_type": "written_proof"
+      },
+      {
+        "id": "GAP-COMB-CT-FIXED-COUNTING-HEIGHT",
+        "title": "Counting height on fixed labelled vertices",
+        "scope": "For k=binom(t,2), can one fixed ordered list of t vertices with O(k) bits per prime realize every actual first pairing matrix among the first O(2^k) eligible primes, with quantitative pointwise balance? The exact matching at the counting bound chooses vertices as a function of the sampled prime.",
+        "topic": "combinatorics",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "endpoint_role": "stronger_theorem",
+        "sources": [
+          {
+            "path": "combinatorics/COMPLETE_PAIRING_HEIGHTS.md",
+            "sha256": "8e07c4bffb93ddb9064e70463abd6f312ecd4bd4cefdfef42b90870b47dbc22f",
+            "locator": "A comparison with fixed vertices"
+          }
+        ],
+        "next_action": "Remove the εt slack with one ordered list throughout the sample, controlling integer occupancies in the last column without a choice of alternative vertices."
       }
     ],
     "implications": [
@@ -863823,7 +863985,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/MINOR_HEIGHTS.md",
-          "sha256": "fd4351cbbdd86c4c931e537ed43cb88f53eb4293bc7a151d979814b1b7520c62",
+          "sha256": "a29046a3ad67efe129bd14d9c3c73a09390f01e82a86e788482b2b56e16ba94c",
           "locator": "Lemma (A quadratic character over a degree-twelve field), (3)"
         }
       },
@@ -863840,7 +864002,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/MINOR_HEIGHTS.md",
-          "sha256": "fd4351cbbdd86c4c931e537ed43cb88f53eb4293bc7a151d979814b1b7520c62",
+          "sha256": "a29046a3ad67efe129bd14d9c3c73a09390f01e82a86e788482b2b56e16ba94c",
           "locator": "Theorem (Short witnesses for simultaneous pairings), unconditional (2)–(6) and finite pivot example"
         }
       },
@@ -863857,7 +864019,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/MINOR_HEIGHTS.md",
-          "sha256": "fd4351cbbdd86c4c931e537ed43cb88f53eb4293bc7a151d979814b1b7520c62",
+          "sha256": "a29046a3ad67efe129bd14d9c3c73a09390f01e82a86e788482b2b56e16ba94c",
           "locator": "Shorter fixed primes on Dedekind GRH and All stated cutoffs"
         },
         "assumptions": [
@@ -863877,8 +864039,65 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/MINOR_HEIGHTS.md",
-          "sha256": "fd4351cbbdd86c4c931e537ed43cb88f53eb4293bc7a151d979814b1b7520c62",
+          "sha256": "a29046a3ad67efe129bd14d9c3c73a09390f01e82a86e788482b2b56e16ba94c",
           "locator": "Proposition (A prescribed finite table), (7) and the cyclic ordering"
+        }
+      },
+      {
+        "id": "RULE-COMB-CT-ADAPTIVE-MATRICES",
+        "premises": [
+          "COMB-CT-PRIME-ENTRIES",
+          "COMB-UBC-PFAFFIAN-OFFSETS",
+          "ARITH-UBC-PAIRING-ROW",
+          "EXT-COMB-GRENIE-MOLTENI-CHEBOTAREV",
+          "EXT-CM-OAI-DEDEKIND-ERH",
+          "SRC-COMB-THETA-COUNTING"
+        ],
+        "conclusion": "COMB-CT-ADAPTIVE-MATRICES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/COMPLETE_PAIRING_HEIGHTS.md",
+          "sha256": "8e07c4bffb93ddb9064e70463abd6f312ecd4bd4cefdfef42b90870b47dbc22f",
+          "locator": "Theorem (Complete matrices with adaptive vertices), joint prime count, (1)–(8), exceptional rows, assembly and Beyond the blocks"
+        }
+      },
+      {
+        "id": "RULE-COMB-CT-FIXED-MATRICES",
+        "premises": [
+          "COMB-CT-PRIME-ENTRIES",
+          "COMB-UBC-PFAFFIAN-OFFSETS",
+          "ARITH-UBC-PAIRING-ROW",
+          "EXT-COMB-GRENIE-MOLTENI-CHEBOTAREV",
+          "EXT-CM-OAI-DEDEKIND-ERH",
+          "SRC-COMB-THETA-COUNTING"
+        ],
+        "conclusion": "COMB-CT-FIXED-MATRICES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/COMPLETE_PAIRING_HEIGHTS.md",
+          "sha256": "8e07c4bffb93ddb9064e70463abd6f312ecd4bd4cefdfef42b90870b47dbc22f",
+          "locator": "Proposition (One fixed ordered list), joint prime count, (1)–(2), Prefix counts and Beyond the blocks"
+        }
+      },
+      {
+        "id": "RULE-COMB-CT-FINITE-CODES",
+        "premises": [
+          "COMB-CT-ADAPTIVE-MATRICES",
+          "COMB-CT-FIXED-MATRICES",
+          "ARITH-UBC-KEEP-PAIRING",
+          "COMB-UBC-PLANE-READINGS",
+          "COMB-EXTERIOR-SYNCHRONIZATION",
+          "COMB-EXTERIOR-FIBRES"
+        ],
+        "conclusion": "COMB-CT-FINITE-CODES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/COMPLETE_PAIRING_HEIGHTS.md",
+          "sha256": "8e07c4bffb93ddb9064e70463abd6f312ecd4bd4cefdfef42b90870b47dbc22f",
+          "locator": "Corollary (Growing Grassmann and exterior codes), prefix counts, assembly, Beyond the blocks and Single coefficient readings"
         }
       },
       {
@@ -908091,7 +908310,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/EXTERIOR_CODES.md",
-          "sha256": "e446f0d09009f1924008e58c0f4b9d0073239d8ef1aaedf22375c9ea0324c165",
+          "sha256": "0405b616c10675be8e1312497454ec44f4d77dfc47396d3ecab00a4412cb3914",
           "locator": "E1, The joint law and synchronization including Both residue classes"
         },
         "assessment": "Cut each three-space by independent helper rows. The preserving insertion lemma gives an actual common pairing, and restriction to the kernel of a uniform row gives the exterior law."
@@ -908107,7 +908326,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/EXTERIOR_CODES.md",
-          "sha256": "e446f0d09009f1924008e58c0f4b9d0073239d8ef1aaedf22375c9ea0324c165",
+          "sha256": "0405b616c10675be8e1312497454ec44f4d77dfc47396d3ecab00a4412cb3914",
           "locator": "E2, Why independent triples alone can fail, and Exact replay"
         },
         "assessment": "Compute the six core edges, four row entries and four complementary readings directly. Wedging the resulting form with the row gives the volume form."
@@ -908122,7 +908341,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/EXTERIOR_CODES.md",
-          "sha256": "e446f0d09009f1924008e58c0f4b9d0073239d8ef1aaedf22375c9ea0324c165",
+          "sha256": "0405b616c10675be8e1312497454ec44f4d77dfc47396d3ecab00a4412cb3914",
           "locator": "E3, Fibres and exact weights through How close to uniform"
         },
         "assessment": "Count nonzero linear divisors and the special zero row separately. Count paired planes and bound all nonzero differences by contraction. Compare the resulting law to uniform on its support."
@@ -908137,7 +908356,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/EXTERIOR_CODES.md",
-          "sha256": "e446f0d09009f1924008e58c0f4b9d0073239d8ef1aaedf22375c9ea0324c165",
+          "sha256": "0405b616c10675be8e1312497454ec44f4d77dfc47396d3ecab00a4412cb3914",
           "locator": "E4, Ordered distances, including differences without a factor, and Exact replay"
         },
         "assessment": "Classify a difference by the three ranks and common radical. Use alternating character sums and weight each endpoint by reciprocal divisor multiplicity. Check the shorter list by autocorrelation."
@@ -908154,7 +908373,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/EXTERIOR_CODES.md",
-          "sha256": "e446f0d09009f1924008e58c0f4b9d0073239d8ef1aaedf22375c9ea0324c165",
+          "sha256": "0405b616c10675be8e1312497454ec44f4d77dfc47396d3ecab00a4412cb3914",
           "locator": "E5, Positive rate without discarding words through Full span and deterministic obstructions"
         },
         "assessment": "Condition on the projections to two rows. Separate differences with small ranks in the union bound and correlated pairs in the second moment. Use character orthogonality for span and shorten a sum of two row codes for the universal upper bound."
@@ -908172,7 +908391,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/THETA_GRASSMANN.md",
-          "sha256": "5898a0961fa496a63e5ef3066784d8d1bd4d9a251aecb0bc40bf738c5d3f6cd7",
+          "sha256": "612f9f339dd0fa82fa45fb57cf9370102e0352abce29a50aee689d6de18cea0a",
           "locator": "Model and arithmetic inputs and Theorem 1 (One pivot)"
         },
         "assessment": "Cut each old kernel down to a pivot plus a plane using shared helpers. Pull back the preserved pairing by the row correction. On the complementary rows evaluate the wedge of the row and a uniform extension."
@@ -908194,7 +908413,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/THETA_GRASSMANN.md",
-          "sha256": "5898a0961fa496a63e5ef3066784d8d1bd4d9a251aecb0bc40bf738c5d3f6cd7",
+          "sha256": "612f9f339dd0fa82fa45fb57cf9370102e0352abce29a50aee689d6de18cea0a",
           "locator": "Theorem 2, Deleting any core vertices, Counting helpers and factors and A finite puncturing and replay"
         },
         "assessment": "Maintain the single-deletion identities at all vertices by simultaneous local vanishing of the global lifts. Use them with helpers and the moving prime present. Random basis supports and shared annihilators bound both costs."
@@ -908209,7 +908428,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/THETA_GRASSMANN.md",
-          "sha256": "5898a0961fa496a63e5ef3066784d8d1bd4d9a251aecb0bc40bf738c5d3f6cd7",
+          "sha256": "612f9f339dd0fa82fa45fb57cf9370102e0352abce29a50aee689d6de18cea0a",
           "locator": "Theorem 3 (Random puncturing) and A finite puncturing and replay"
         },
         "assessment": "Separate low ranks using the binary Grassmann weight formula. Use near-fair high ranks for a first moment bound, then pack forms of large pairwise rank distance for the matching typical upper limit."
@@ -908226,7 +908445,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/THETA_GRASSMANN.md",
-          "sha256": "5898a0961fa496a63e5ef3066784d8d1bd4d9a251aecb0bc40bf738c5d3f6cd7",
+          "sha256": "612f9f339dd0fa82fa45fb57cf9370102e0352abce29a50aee689d6de18cea0a",
           "locator": "Proposition 4 (A finite mixture) and the coordinate-plane construction"
         },
         "assessment": "The split-place comparison and every residual quadratic character in a wedge relation depend only on the row, the residue modulo eight and the old quadratic signs. Count the resulting affine images."
@@ -908243,7 +908462,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/THETA_GRASSMANN.md",
-          "sha256": "5898a0961fa496a63e5ef3066784d8d1bd4d9a251aecb0bc40bf738c5d3f6cd7",
+          "sha256": "612f9f339dd0fa82fa45fb57cf9370102e0352abce29a50aee689d6de18cea0a",
           "locator": "Theorem 5 (Distance and costs), with endpoint attainment by Theorems 2–3"
         },
         "assessment": "Find a dense subset of a large affine component. Count distances on subcodes from contraction by a functional. The common kernel of the small contractions controls both the support deficit and the number of available equations per vertex."
@@ -908260,7 +908479,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/THETA_GRASSMANN.md",
-          "sha256": "5898a0961fa496a63e5ef3066784d8d1bd4d9a251aecb0bc40bf738c5d3f6cd7",
+          "sha256": "612f9f339dd0fa82fa45fb57cf9370102e0352abce29a50aee689d6de18cea0a",
           "locator": "Theorem 6 (A common direction is forced)"
         },
         "assessment": "Use all-ones probabilities on information positions with independent kernels and then on independent quotient planes. Off-pivot support is small. Matching masses on cosets of the common evaluation space gives exact equality."
@@ -908346,7 +908565,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/MINOR_HEIGHTS.md",
-          "sha256": "fd4351cbbdd86c4c931e537ed43cb88f53eb4293bc7a151d979814b1b7520c62",
+          "sha256": "a29046a3ad67efe129bd14d9c3c73a09390f01e82a86e788482b2b56e16ba94c",
           "locator": "A finite supply of columns through Choosing the fixed primes"
         },
         "assessment": "Average shifts of the cubic-field completion box to suppress cross terms in a sixth moment. At every step split all cells using one prime outside the union of exceptional sets."
@@ -908363,7 +908582,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/MINOR_HEIGHTS.md",
-          "sha256": "fd4351cbbdd86c4c931e537ed43cb88f53eb4293bc7a151d979814b1b7520c62",
+          "sha256": "a29046a3ad67efe129bd14d9c3c73a09390f01e82a86e788482b2b56e16ba94c",
           "locator": "Uniform sampling up to a finite cutoff and A shorter bound under Dedekind GRH"
         },
         "assessment": "Require smaller bias at each split and bound the logarithm of the correction from sampling without replacement. For the conditional GRH bound use the individual parity fields."
@@ -908380,7 +908599,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/MINOR_HEIGHTS.md",
-          "sha256": "fd4351cbbdd86c4c931e537ed43cb88f53eb4293bc7a151d979814b1b7520c62",
+          "sha256": "a29046a3ad67efe129bd14d9c3c73a09390f01e82a86e788482b2b56e16ba94c",
           "locator": "Sharp height orders and circuit depth"
         },
         "assessment": "Transpose the catalogue of affine rows to put the small side in the prime exponent. Count the distinct minors and distinct squarefree indices forced by the complete truth table."
@@ -1011894,6 +1012113,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-EVEN-SECOND"
+              ]
+            },
+            {
+              "path": "combinatorics/COMPLETE_PAIRING_HEIGHTS.md",
+              "locator": "Comparison with Notation 3.1 and Theorem 3.2 on three height balls",
+              "role": "context",
+              "nodes": [
+                "COMB-CT-ADAPTIVE-MATRICES",
+                "COMB-CT-FIXED-MATRICES"
               ]
             }
           ],
@@ -1472199,7 +1472427,7 @@
         },
         {
           "path": "combinatorics/EXTERIOR_CODES.md",
-          "sha256": "e446f0d09009f1924008e58c0f4b9d0073239d8ef1aaedf22375c9ea0324c165",
+          "sha256": "0405b616c10675be8e1312497454ec44f4d77dfc47396d3ecab00a4412cb3914",
           "role": "proof",
           "claims": [
             "COMB-EXTERIOR-SYNCHRONIZATION",
@@ -1472294,7 +1472522,7 @@
         },
         {
           "path": "combinatorics/THETA_GRASSMANN.md",
-          "sha256": "5898a0961fa496a63e5ef3066784d8d1bd4d9a251aecb0bc40bf738c5d3f6cd7",
+          "sha256": "612f9f339dd0fa82fa45fb57cf9370102e0352abce29a50aee689d6de18cea0a",
           "role": "proof",
           "claims": [
             "COMB-UBC-PLANE-READINGS",
@@ -1472482,7 +1472710,7 @@
         },
         {
           "path": "combinatorics/MINOR_HEIGHTS.md",
-          "sha256": "fd4351cbbdd86c4c931e537ed43cb88f53eb4293bc7a151d979814b1b7520c62",
+          "sha256": "a29046a3ad67efe129bd14d9c3c73a09390f01e82a86e788482b2b56e16ba94c",
           "role": "proof",
           "claims": [
             "COMB-UBC-MINOR-HEIGHT",
@@ -1473450,6 +1473678,66 @@
           "gaps": [],
           "explanation": "Finite lift-group and pivot coefficient controls only.",
           "statements": []
+        },
+        {
+          "path": "combinatorics/COMPLETE_PAIRING_HEIGHTS.md",
+          "sha256": "8e07c4bffb93ddb9064e70463abd6f312ecd4bd4cefdfef42b90870b47dbc22f",
+          "role": "proof",
+          "claims": [
+            "COMB-CT-ADAPTIVE-MATRICES",
+            "COMB-CT-FIXED-MATRICES",
+            "COMB-CT-FINITE-CODES"
+          ],
+          "dependencies": [
+            "COMB-CT-PRIME-ENTRIES",
+            "COMB-UBC-PFAFFIAN-OFFSETS",
+            "ARITH-UBC-PAIRING-ROW",
+            "EXT-COMB-GRENIE-MOLTENI-CHEBOTAREV",
+            "EXT-CM-OAI-DEDEKIND-ERH",
+            "SRC-COMB-THETA-COUNTING",
+            "COMB-CT-ADAPTIVE-MATRICES",
+            "COMB-CT-FIXED-MATRICES",
+            "ARITH-UBC-KEEP-PAIRING",
+            "COMB-UBC-PLANE-READINGS",
+            "COMB-EXTERIOR-SYNCHRONIZATION",
+            "COMB-EXTERIOR-FIBRES"
+          ],
+          "gaps": [
+            "GAP-COMB-CT-FIXED-COUNTING-HEIGHT"
+          ],
+          "explanation": "Joint finite column estimates and integral matching for actual first forms, with fixed and adaptive height bounds and transfer to the plane and exterior laws.",
+          "statements": [
+            {
+              "locator": "Theorem (Complete matrices with adaptive vertices).",
+              "kind": "theorem",
+              "line": 15,
+              "title": "Theorem (Complete matrices with adaptive vertices).",
+              "nodes": [
+                "COMB-CT-ADAPTIVE-MATRICES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Growing Grassmann and exterior codes).",
+              "kind": "corollary",
+              "line": 42,
+              "title": "Corollary (Growing Grassmann and exterior codes).",
+              "nodes": [
+                "COMB-CT-FINITE-CODES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (One fixed ordered list).",
+              "kind": "proposition",
+              "line": 82,
+              "title": "Proposition (One fixed ordered list).",
+              "nodes": [
+                "COMB-CT-FIXED-MATRICES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
         }
       ]
     },

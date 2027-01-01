@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 25304 claim/source nodes, 19890 implication rules and 157 documented equivalence components. conditional: 313; falsified: 55; open: 1058; proved: 23878.
+The graph contains 25308 claim/source nodes, 19893 implication rules and 157 documented equivalence components. conditional: 313; falsified: 55; open: 1059; proved: 23881.
 
-The complete endpoint inventory contains 1272 records. Curated topic obligation lists omit 162 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 1273 records. Curated topic obligation lists omit 162 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -38,10 +38,10 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Dixmier and Weyl algebras | 33 | 8 | 2 | 23 | 1 | 11 |
 | Meridional rank | 26 | 3 | 3 | 20 | 4 | 4 |
 | Arithmetic fibres, discriminants and restricted-prime sums | 713 | 156 | 3 | 554 | 72 | 341 |
-| Combinatorics | 27 | 0 | 4 | 23 | 3 | 12 |
+| Combinatorics | 28 | 0 | 4 | 24 | 3 | 13 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
 | Set theory and determinacy | 6 | 0 | 0 | 6 | 0 | 3 |
-| **Distinct endpoints** | 1272 | 320 | 34 | 918 | 162 | 518 |
+| **Distinct endpoints** | 1273 | 320 | 34 | 919 | 162 | 519 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -15316,7 +15316,7 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
-**Computed obligation progress:** 3 falsified; 20 open.
+**Computed obligation progress:** 3 falsified; 21 open.
 
 Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.
 
@@ -15335,6 +15335,8 @@ Any fixed list of words occurs on prime progressions with relative frequency |C|
 At 431 every neighbourhood on h bounded vertices occurs in a common interval. A chosen pool of at most 6h primes gives every word of every code of dimension at most h a moving prime of h+O(log h) bits. Relative errors are O(1/h) from 2^(h+40)h^7 onwards. The estimates use the imported Dedekind ERH theorem and concern a single varying prime.
 
 For k selected Cassels–Tate entries one moving prime of k+O(log k) bits and O(√k) fixed primes suffice. Without GRH the fixed cost is O(k²/log k) bits per prime, or O(k) with (1+ε)k+O(log k) moving bits for fixed ε>0. Dedekind GRH gives both short heights together and relative error O(1/k) at every larger cutoff. The readings use three-cycles or a transposition row detecting 13. With much larger fixed primes the first 2^k eligible primes give exact uniformity at k+log₂ k+O(1) moving bits.
+
+For k=binom(t,2) the complete matrix occurs exactly once per message in the first 2^k eligible primes using O(t) fixed primes of O(k) bits and a deterministic choice of t vertices depending on the prime. One fixed list costs an additional ceil(εt) moving bits for exponentially small relative error. The growing plane and three-space codes inherit their respective laws, including the unequal exterior fibres. These results use the imported Dedekind ERH theorem.
 
 On consecutive primes of a fixed eligible class, at least 1+t(k−1) blocks recur for a fixed k-word reading. Realizing every list is open for fixed multipliers at arbitrary lengths. A pool chosen for a finite horizon achieves the optimal window at full dimension.
 
@@ -15642,6 +15644,9 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 | [COMB-CT-SHORT-WITNESSES](combinatorics/MINOR_HEIGHTS.md) | proved | partial | none in declared routes |
 | [COMB-CT-ALL-CUTOFFS-GRH](combinatorics/MINOR_HEIGHTS.md) | conditional | partial | Dedekind GRH for the Galois fields used in the forward and reverse prime counts (open) |
 | [COMB-CT-EXACT-TABLE](combinatorics/MINOR_HEIGHTS.md) | proved | partial | none in declared routes |
+| [COMB-CT-ADAPTIVE-MATRICES](combinatorics/COMPLETE_PAIRING_HEIGHTS.md) | proved | partial | none in declared routes |
+| [COMB-CT-FIXED-MATRICES](combinatorics/COMPLETE_PAIRING_HEIGHTS.md) | proved | partial | none in declared routes |
+| [COMB-CT-FINITE-CODES](combinatorics/COMPLETE_PAIRING_HEIGHTS.md) | proved | partial | none in declared routes |
 | [COMB-THETA-RECURRENT-BLOCKS](combinatorics/THETA_CONSECUTIVE.md) | proved | partial | none in declared routes |
 | [COMB-THETA-UNIVERSAL-WINDOW](combinatorics/THETA_CONSECUTIVE.md) | proved | partial | none in declared routes |
 | [COMB-THETA-SHORT-TUPLE-CRITERION](combinatorics/THETA_CONSECUTIVE.md) | proved | partial | none in declared routes |
@@ -15767,6 +15772,7 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 | GAP-COMB-BINARY-23-149 | mathematical | open | partial | Can a binary code of length 23 and minimum distance at least ten have 149 words? | GAP-COMB-BINARY-23-149 (open) |
 | GAP-COMB-BINARY-ELEVEN | mathematical | open | partial | Is there a minimal binary linear code of dimension 11 and length 33 or 34? | GAP-COMB-BINARY-ELEVEN (open) |
 | GAP-COMB-CODE-LINEAR-CUBE | mathematical | open | partial | Can O(m+1) distinct primes in disjoint blocks realise all the prescribed elementary groups simultaneously at rank zero on the full cube for every length-m code? | GAP-COMB-CODE-LINEAR-CUBE (open) |
+| GAP-COMB-CT-FIXED-COUNTING-HEIGHT | mathematical | open | partial | For k=binom(t,2), can one fixed ordered list of t vertices with O(k) bits per prime realize every actual first pairing matrix among the first O(2^k) eligible primes, with quantitative pointwise balance? The exact matching at the counting bound chooses vertices as a function of the sampled prime. | GAP-COMB-CT-FIXED-COUNTING-HEIGHT (open) |
 | GAP-COMB-CUBE-SMALL-INTERVALS | mathematical | open | partial | Is there a length-16 set of 256 words with at most 7928 distinct interval triples, counting endpoint order once? | GAP-COMB-CUBE-SMALL-INTERVALS (open) |
 | GAP-COMB-CUBE-SMALL-SEPARATION | mathematical | open | partial | Is gp(Q₁₆) at least 169 or gp(Q₁₇) at least 256? | GAP-COMB-CUBE-SMALL-SEPARATION (open) |
 | GAP-COMB-KEMPE-ADJACENT | mathematical | open | partial | Without a catalogue or the Four Colour Theorem, on every simple sphere triangulation after the small separator reductions with four-colourable contractions, find some edge of type 5,5 or 5,6 and a Kempe class of the double deletion containing both a transfer and a filling. | GAP-COMB-KEMPE-ADJACENT (open) |
@@ -15828,123 +15834,123 @@ flowchart LR
   class n16 proved
   n17["COMB-CDC-PENROSE<br/>proved"]
   class n17 proved
-  n18["COMB-DYADIC-PACKING<br/>proved"]
+  n18["COMB-AFFINE-SLICES<br/>proved"]
   class n18 proved
-  n19["COMB-AFFINE-SLICES<br/>proved"]
+  n19["COMB-BINARY-TWO-WISE-DAVENPORT<br/>proved"]
   class n19 proved
-  n20["COMB-BINARY-TWO-WISE-DAVENPORT<br/>proved"]
+  n20["COMB-BINARY-ELEVEN-LOWER<br/>proved"]
   class n20 proved
-  n21["COMB-BINARY-ELEVEN-LOWER<br/>proved"]
+  n21["COMB-BINARY-MARKED-WEIGHTS<br/>proved"]
   class n21 proved
-  n22["COMB-BINARY-MARKED-WEIGHTS<br/>proved"]
+  n22["COMB-BINARY-MARKER-TABLE<br/>proved"]
   class n22 proved
-  n23["COMB-BINARY-MARKER-TABLE<br/>proved"]
+  n23["COMB-BINARY-ELEVEN-COLUMNS<br/>proved"]
   class n23 proved
-  n24["COMB-BINARY-ELEVEN-COLUMNS<br/>proved"]
+  n24["COMB-CUBE-BENT<br/>proved"]
   class n24 proved
-  n25["COMB-CUBE-BENT<br/>proved"]
+  n25["COMB-BINARY-23-FIVE-CLASSES<br/>proved"]
   class n25 proved
-  n26["COMB-BINARY-23-FIVE-CLASSES<br/>proved"]
+  n26["COMB-BINARY-27-UPPER<br/>proved"]
   class n26 proved
-  n27["COMB-BINARY-27-UPPER<br/>proved"]
+  n27["COMB-CDC-LIFT<br/>proved"]
   class n27 proved
-  n28["COMB-CDC-LIFT<br/>proved"]
+  n28["COMB-AFFINE-DIRECTIONS<br/>proved"]
   class n28 proved
-  n29["COMB-AFFINE-DIRECTIONS<br/>proved"]
+  n29["COMB-ADJACENT-HEPTAGON<br/>proved"]
   class n29 proved
-  n30["COMB-ADJACENT-HEPTAGON<br/>proved"]
+  n30["COMB-CODE-THETA-FORM<br/>proved"]
   class n30 proved
-  n31["COMB-CODE-THETA-FORM<br/>proved"]
+  n31["COMB-BINARY-ELEVEN-ODD<br/>proved"]
   class n31 proved
-  n32["COMB-BINARY-ELEVEN-ODD<br/>proved"]
+  n32["COMB-BINARY-ELEVEN-RESIDUALS<br/>proved"]
   class n32 proved
-  n33["COMB-BINARY-ELEVEN-RESIDUALS<br/>proved"]
+  n33["COMB-BINARY-MINIMAL-TEN<br/>proved<br/>OR routes"]
   class n33 proved
-  n34["COMB-BINARY-MINIMAL-TEN<br/>proved<br/>OR routes"]
+  n34["ARITH-UBC-PAIRING-ROW<br/>proved"]
   class n34 proved
-  n35["ARITH-UBC-PAIRING-ROW<br/>proved"]
+  n35["COMB-ADJACENT-EXAMPLES<br/>proved"]
   class n35 proved
-  n36["COMB-ADJACENT-EXAMPLES<br/>proved"]
+  n36["COMB-CODE-THETA-UNITS<br/>proved"]
   class n36 proved
-  n37["COMB-CODE-THETA-UNITS<br/>proved"]
+  n37["COMB-CT-EXTERIOR-FIELD<br/>proved"]
   class n37 proved
-  n38["COMB-CT-EXTERIOR-FIELD<br/>proved"]
+  n38["COMB-CODE-PAIRS-EXAMPLE<br/>proved"]
   class n38 proved
-  n39["COMB-CODE-PAIRS-EXAMPLE<br/>proved"]
+  n39["COMB-BINARY-ELEVEN-RIGID<br/>proved"]
   class n39 proved
-  n40["COMB-BINARY-ELEVEN-RIGID<br/>proved"]
+  n40["COMB-BINARY-ELEVEN-ISOLATED<br/>proved"]
   class n40 proved
-  n41["COMB-BINARY-ELEVEN-ISOLATED<br/>proved"]
+  n41["ARITH-UBC-KEEP-PAIRING<br/>proved"]
   class n41 proved
-  n42["ARITH-UBC-KEEP-PAIRING<br/>proved"]
+  n42["COMB-ADJACENT-HEXAGON<br/>proved"]
   class n42 proved
-  n43["COMB-ADJACENT-HEXAGON<br/>proved"]
+  n43["COMB-CODE-THETA-SYNDROME<br/>proved"]
   class n43 proved
-  n44["COMB-CODE-THETA-SYNDROME<br/>proved"]
+  n44["COMB-CT-PRIME-ENTRIES<br/>proved"]
   class n44 proved
-  n45["COMB-CT-PRIME-ENTRIES<br/>proved"]
+  n45["COMB-BINARY-ELEVEN-EDGES<br/>proved"]
   class n45 proved
-  n46["COMB-BINARY-ELEVEN-EDGES<br/>proved"]
+  n46["COMB-CODE-THETA-TABLES<br/>proved"]
   class n46 proved
-  n47["COMB-CODE-THETA-TABLES<br/>proved"]
+  n47["COMB-CT-EXACT-TABLE<br/>proved"]
   class n47 proved
-  n48["COMB-CT-EXACT-TABLE<br/>proved"]
+  n48["COMB-CT-FINITE-COUNTS<br/>proved"]
   class n48 proved
-  n49["COMB-CT-FINITE-COUNTS<br/>proved"]
+  n49["COMB-CT-REVERSE-CHARACTER<br/>proved"]
   class n49 proved
-  n50["COMB-CT-REVERSE-CHARACTER<br/>proved"]
+  n50["COMB-CT-ADAPTIVE-MATRICES<br/>proved"]
   class n50 proved
-  n51["COMB-CT-SIGNED-THREE-CYCLES<br/>proved"]
+  n51["COMB-CT-FIXED-MATRICES<br/>proved"]
   class n51 proved
-  n52["COMB-CT-ALL-CUTOFFS-GRH<br/>conditional"]
-  class n52 conditional
-  n53["COMB-CT-SHORT-WITNESSES<br/>proved"]
-  class n53 proved
-  n54["COMB-CODE-PAIRS<br/>proved"]
+  n52["COMB-CT-SIGNED-THREE-CYCLES<br/>proved"]
+  class n52 proved
+  n53["COMB-CT-ALL-CUTOFFS-GRH<br/>conditional"]
+  class n53 conditional
+  n54["COMB-CT-SHORT-WITNESSES<br/>proved"]
   class n54 proved
-  n55["COMB-CUTS-CODES<br/>proved"]
+  n55["COMB-CT-FINITE-CODES<br/>proved"]
   class n55 proved
-  n56["COMB-CODE-PAIRS-VALUES<br/>proved<br/>OR routes"]
+  n56["COMB-CODE-PAIRS<br/>proved"]
   class n56 proved
-  n57["COMB-CODE-THETA-PAIRS<br/>proved"]
+  n57["COMB-CUTS-CODES<br/>proved"]
   class n57 proved
-  n58["COMB-CDC-SELMER<br/>proved"]
+  n58["COMB-CODE-PAIRS-VALUES<br/>proved<br/>OR routes"]
   class n58 proved
-  n59["COMB-CUTS-CHROMATIC<br/>proved"]
+  n59["COMB-CODE-THETA-PAIRS<br/>proved"]
   class n59 proved
-  n60["COMB-CDC-PRIMARY<br/>proved"]
+  n60["COMB-CDC-SELMER<br/>proved"]
   class n60 proved
-  n61["COMB-CUTS-FIVE<br/>proved"]
+  n61["COMB-CUTS-CHROMATIC<br/>proved"]
   class n61 proved
-  n62["COMB-CUTS-UNIVERSAL<br/>proved"]
+  n62["COMB-CDC-PRIMARY<br/>proved"]
   class n62 proved
-  n63["COMB-CDC-INVERSE<br/>proved"]
+  n63["COMB-CUTS-FIVE<br/>proved"]
   class n63 proved
-  n64["COMB-CODE-THETA-NEGATIVE<br/>proved"]
+  n64["COMB-CUTS-UNIVERSAL<br/>proved"]
   class n64 proved
-  n65["COMB-CUTS-FOUR-COLOUR<br/>proved"]
+  n65["COMB-CDC-INVERSE<br/>proved"]
   class n65 proved
-  n66["COMB-BF-COUNTS<br/>proved"]
+  n66["COMB-CODE-THETA-NEGATIVE<br/>proved"]
   class n66 proved
-  n67["COMB-CDC-431<br/>proved"]
+  n67["COMB-CUTS-FOUR-COLOUR<br/>proved"]
   class n67 proved
-  n68["COMB-CODE-LINEAR-PRIMES<br/>proved"]
+  n68["COMB-BF-COUNTS<br/>proved"]
   class n68 proved
-  n69["COMB-CODE-POLYNOMIAL-CUBE<br/>proved"]
+  n69["COMB-CDC-431<br/>proved"]
   class n69 proved
-  n70["COMB-CODE-UNIT-BASES<br/>conditional"]
-  class n70 conditional
-  n71["COMB-CODE-THETA-SQUAREFREE<br/>proved<br/>OR routes"]
+  n70["COMB-CODE-LINEAR-PRIMES<br/>proved"]
+  class n70 proved
+  n71["COMB-CODE-POLYNOMIAL-CUBE<br/>proved"]
   class n71 proved
-  n72["COMB-BF-SPLIT<br/>proved"]
-  class n72 proved
-  n73["COMB-CODE-L-VALUES<br/>conditional<br/>OR routes"]
-  class n73 conditional
-  n74["COMB-CODE-TRIANGLE<br/>proved"]
+  n72["COMB-CODE-UNIT-BASES<br/>conditional"]
+  class n72 conditional
+  n73["COMB-CODE-THETA-SQUAREFREE<br/>proved<br/>OR routes"]
+  class n73 proved
+  n74["COMB-BF-SPLIT<br/>proved"]
   class n74 proved
-  n75["COMB-DYADIC-FIXED<br/>proved"]
-  class n75 proved
-  n76["COMB-DYADIC-ROWS<br/>proved"]
+  n75["COMB-CODE-L-VALUES<br/>conditional<br/>OR routes"]
+  class n75 conditional
+  n76["COMB-CODE-TRIANGLE<br/>proved"]
   class n76 proved
   n77["COMB-BF-PETERSEN<br/>proved"]
   class n77 proved
@@ -15954,57 +15960,57 @@ flowchart LR
   class n79 proved
   r0{"AND<br/>RULE-ARITH-UBC-KEEP-PAIRING<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
   class r0 proved
-  n35 --> r0
-  r0 --> n42
+  n34 --> r0
+  r0 --> n41
   r1{"AND<br/>RULE-ARITH-UBC-PAIRING-ROW<br/>+2 pinned sources<br/>+3 omitted proof premises<br/>proved"}
   class r1 proved
-  r1 --> n35
+  r1 --> n34
   r2{"AND<br/>RULE-COMB-ADJACENT-EXAMPLES<br/>+2 pinned sources<br/>+2 omitted proof premises<br/>proved"}
   class r2 proved
-  r2 --> n36
+  r2 --> n35
   r3{"AND<br/>RULE-COMB-ADJACENT-HEPTAGON<br/>+3 pinned sources<br/>+2 omitted proof premises<br/>proved"}
   class r3 proved
-  r3 --> n30
+  r3 --> n29
   r4{"AND<br/>RULE-COMB-ADJACENT-HEXAGON<br/>+3 pinned sources<br/>+3 omitted proof premises<br/>proved"}
   class r4 proved
-  r4 --> n43
+  r4 --> n42
   r5{"AND<br/>RULE-COMB-ADJACENT-TRANSFER<br/>+1 pinned source<br/>proved"}
   class r5 proved
   r5 --> n4
   r6{"AND<br/>RULE-COMB-AFFINE-DIRECTIONS<br/>+1 omitted proof premise<br/>proved"}
   class r6 proved
-  n19 --> r6
-  r6 --> n29
+  n18 --> r6
+  r6 --> n28
   r7{"AND<br/>RULE-COMB-AFFINE-SLICES<br/>+1 pinned source<br/>proved"}
   class r7 proved
-  r7 --> n19
+  r7 --> n18
   r8{"AND<br/>RULE-COMB-BF-COUNTS<br/>proved"}
   class r8 proved
-  n55 --> r8
-  n58 --> r8
-  n63 --> r8
-  r8 --> n66
+  n57 --> r8
+  n60 --> r8
+  n65 --> r8
+  r8 --> n68
   r9{"AND<br/>RULE-COMB-BF-PETERSEN<br/>+2 pinned sources<br/>proved"}
   class r9 proved
-  n72 --> r9
-  n28 --> r9
-  n67 --> r9
+  n74 --> r9
+  n27 --> r9
+  n69 --> r9
   r9 --> n77
   r10{"AND<br/>RULE-COMB-BF-SPLIT<br/>proved"}
   class r10 proved
-  n66 --> r10
+  n68 --> r10
   n16 --> r10
-  r10 --> n72
+  r10 --> n74
   r11{"AND<br/>RULE-COMB-BF-TRANSFER<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r11 proved
   n77 --> r11
-  n72 --> r11
-  n55 --> r11
+  n74 --> r11
+  n57 --> r11
   r11 --> n78
   r12{"AND<br/>RULE-COMB-BF-TWENTY-TWO<br/>+1 pinned source<br/>proved"}
   class r12 proved
   n77 --> r12
-  n72 --> r12
+  n74 --> r12
   r12 --> n79
   r13{"AND<br/>RULE-COMB-BINARY-22-EIGHTY<br/>+2 pinned sources<br/>proved"}
   class r13 proved
@@ -16015,7 +16021,7 @@ flowchart LR
   r15{"AND<br/>RULE-COMB-BINARY-23-FIVE-<br/>CLASSES<br/>+1 pinned source<br/>proved"}
   class r15 proved
   n8 --> r15
-  r15 --> n26
+  r15 --> n25
   r16{"AND<br/>RULE-COMB-BINARY-23-PROFILE<br/>+1 pinned source<br/>proved"}
   class r16 proved
   r16 --> n6
@@ -16025,61 +16031,61 @@ flowchart LR
   r18{"AND<br/>RULE-COMB-BINARY-27-UPPER<br/>+1 pinned source<br/>proved"}
   class r18 proved
   n8 --> r18
-  r18 --> n27
+  r18 --> n26
   r19{"AND<br/>RULE-COMB-BINARY-COMPLEMENT-<br/>MARKER<br/>+1 omitted proof premise<br/>proved"}
   class r19 proved
   r19 --> n1
   r20{"AND<br/>RULE-COMB-BINARY-ELEVEN-<br/>COLUMNS<br/>+1 omitted proof premise<br/>proved"}
   class r20 proved
   n3 --> r20
-  r20 --> n24
+  r20 --> n23
   r21{"AND<br/>RULE-COMB-BINARY-ELEVEN-CYCLIC<br/>+1 omitted proof premise<br/>proved"}
   class r21 proved
   r21 --> n2
   r22{"AND<br/>RULE-COMB-BINARY-ELEVEN-EDGES<br/>proved"}
   class r22 proved
-  n21 --> r22
-  n33 --> r22
-  n41 --> r22
-  r22 --> n46
+  n20 --> r22
+  n32 --> r22
+  n40 --> r22
+  r22 --> n45
   r23{"AND<br/>RULE-COMB-BINARY-ELEVEN-<br/>ISOLATED<br/>proved"}
   class r23 proved
-  n33 --> r23
-  r23 --> n41
+  n32 --> r23
+  r23 --> n40
   r24{"AND<br/>RULE-COMB-BINARY-ELEVEN-LOWER<br/>proved"}
   class r24 proved
   n1 --> r24
-  r24 --> n21
+  r24 --> n20
   r25{"AND<br/>RULE-COMB-BINARY-ELEVEN-ODD<br/>+1 omitted proof premise<br/>proved"}
   class r25 proved
-  n21 --> r25
-  r25 --> n32
+  n20 --> r25
+  r25 --> n31
   r26{"AND<br/>RULE-COMB-BINARY-ELEVEN-REPAIR<br/>+1 omitted proof premise<br/>proved"}
   class r26 proved
   r26 --> n3
   r27{"AND<br/>RULE-COMB-BINARY-ELEVEN-<br/>RESIDUALS<br/>proved"}
   class r27 proved
-  n21 --> r27
-  r27 --> n33
+  n20 --> r27
+  r27 --> n32
   r28{"AND<br/>RULE-COMB-BINARY-ELEVEN-RIGID<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r28 proved
-  n32 --> r28
-  r28 --> n40
+  n31 --> r28
+  r28 --> n39
   r29{"AND<br/>RULE-COMB-BINARY-MARKED-<br/>WEIGHTS<br/>proved"}
   class r29 proved
   n1 --> r29
-  r29 --> n22
+  r29 --> n21
   r30{"AND<br/>RULE-COMB-BINARY-MARKER-TABLE<br/>proved"}
   class r30 proved
   n1 --> r30
-  r30 --> n23
+  r30 --> n22
   r31{"AND<br/>RULE-COMB-BINARY-MINIMAL-TEN<br/>+1 omitted proof premise<br/>proved"}
   class r31 proved
-  r31 --> n34
+  r31 --> n33
   r32{"AND<br/>RULE-COMB-BINARY-TEN-WEIGHTS<br/>proved"}
   class r32 proved
-  n22 --> r32
-  r32 --> n34
+  n21 --> r32
+  r32 --> n33
   r33{"AND<br/>RULE-COMB-BINARY-ODD-MOMENTS<br/>+1 pinned source<br/>proved"}
   class r33 proved
   r33 --> n8
@@ -16089,40 +16095,40 @@ flowchart LR
   r35{"AND<br/>RULE-COMB-BINARY-TWO-WISE-<br/>DAVENPORT<br/>proved"}
   class r35 proved
   n0 --> r35
-  r35 --> n20
+  r35 --> n19
   r36{"AND<br/>RULE-COMB-CDC-431<br/>+4 pinned sources<br/>proved"}
   class r36 proved
-  n58 --> r36
   n60 --> r36
-  n28 --> r36
-  n63 --> r36
-  r36 --> n67
+  n62 --> r36
+  n27 --> r36
+  n65 --> r36
+  r36 --> n69
   r37{"AND<br/>RULE-COMB-CDC-AFFINE<br/>+1 pinned source<br/>proved"}
   class r37 proved
   r37 --> n16
   r38{"AND<br/>RULE-COMB-CDC-INVERSE<br/>proved"}
   class r38 proved
+  n62 --> r38
   n60 --> r38
-  n58 --> r38
   n16 --> r38
-  r38 --> n63
+  r38 --> n65
   r39{"AND<br/>RULE-COMB-CDC-LIFT<br/>+1 pinned source<br/>proved"}
   class r39 proved
   n16 --> r39
-  r39 --> n28
+  r39 --> n27
   r40{"AND<br/>RULE-COMB-CDC-PENROSE<br/>+1 pinned source<br/>proved"}
   class r40 proved
   r40 --> n17
   r41{"AND<br/>RULE-COMB-CDC-PRIMARY<br/>+3 omitted proof premises<br/>proved"}
   class r41 proved
-  n58 --> r41
-  r41 --> n60
+  n60 --> r41
+  r41 --> n62
   r42{"AND<br/>RULE-COMB-CDC-SELMER<br/>+2 omitted proof premises<br/>proved"}
   class r42 proved
   n17 --> r42
   n16 --> r42
-  n55 --> r42
-  r42 --> n58
+  n57 --> r42
+  r42 --> n60
   r43{"AND<br/>RULE-COMB-CHOICE-SPOKES<br/>+2 pinned sources<br/>proved"}
   class r43 proved
   r43 --> n10
@@ -16131,180 +16137,186 @@ flowchart LR
   r44 --> n11
   r45{"AND<br/>RULE-COMB-CODE-L-VALUES<br/>+1 omitted proof premise<br/>conditional"}
   class r45 conditional
-  n60 --> r45
-  n63 --> r45
+  n62 --> r45
+  n65 --> r45
   n17 --> r45
-  n66 --> r45
-  n59 --> r45
-  r45 --> n73
+  n68 --> r45
+  n61 --> r45
+  r45 --> n75
   r46{"AND<br/>RULE-COMB-CODE-L-VALUES-LOW-<br/>CORANK<br/>+1 omitted proof premise<br/>conditional"}
   class r46 conditional
-  n60 --> r46
-  n63 --> r46
+  n62 --> r46
+  n65 --> r46
   n17 --> r46
-  n66 --> r46
-  n59 --> r46
-  r46 --> n73
+  n68 --> r46
+  n61 --> r46
+  r46 --> n75
   r47{"AND<br/>RULE-COMB-CODE-LINEAR-PRIMES<br/>+3 omitted proof premises<br/>proved"}
   class r47 proved
-  n58 --> r47
-  n63 --> r47
-  r47 --> n68
+  n60 --> r47
+  n65 --> r47
+  r47 --> n70
   r48{"AND<br/>RULE-COMB-CODE-PAIRS<br/>+4 omitted proof premises<br/>proved"}
   class r48 proved
-  r48 --> n54
+  r48 --> n56
   r49{"AND<br/>RULE-COMB-CODE-PAIRS-EXAMPLE<br/>+4 pinned sources<br/>+1 omitted proof premise<br/>proved"}
   class r49 proved
-  r49 --> n39
+  r49 --> n38
   r50{"AND<br/>RULE-COMB-CODE-PAIRS-VALUES<br/>+1 omitted proof premise<br/>conditional"}
   class r50 conditional
-  n54 --> r50
-  r50 --> n56
+  n56 --> r50
+  r50 --> n58
   r51{"AND<br/>RULE-COMB-CODE-PAIRS-VALUES-<br/>LOW-CORANK<br/>+1 omitted proof premise<br/>conditional"}
   class r51 conditional
-  n54 --> r51
-  r51 --> n56
+  n56 --> r51
+  r51 --> n58
   r52{"AND<br/>RULE-COMB-CODE-PAIRS-VALUES-<br/>ORDINARY<br/>+1 omitted proof premise<br/>proved"}
   class r52 proved
-  n54 --> r52
-  r52 --> n56
+  n56 --> r52
+  r52 --> n58
   r53{"AND<br/>RULE-COMB-CODE-POLYNOMIAL-CUBE<br/>+4 pinned sources<br/>+3 omitted proof premises<br/>proved"}
   class r53 proved
-  n58 --> r53
-  n63 --> r53
-  r53 --> n69
+  n60 --> r53
+  n65 --> r53
+  r53 --> n71
   r54{"AND<br/>RULE-COMB-CODE-THETA-FORM<br/>+3 pinned sources<br/>+1 omitted proof premise<br/>proved"}
   class r54 proved
-  r54 --> n31
+  r54 --> n30
   r55{"AND<br/>RULE-COMB-CODE-THETA-NEGATIVE<br/>+2 pinned sources<br/>+2 omitted proof premises<br/>proved"}
   class r55 proved
-  n31 --> r55
-  n60 --> r55
-  r55 --> n64
+  n30 --> r55
+  n62 --> r55
+  r55 --> n66
   r56{"AND<br/>RULE-COMB-CODE-THETA-PAIRS<br/>+3 omitted proof premises<br/>proved"}
   class r56 proved
-  n31 --> r56
-  n54 --> r56
-  r56 --> n57
+  n30 --> r56
+  n56 --> r56
+  r56 --> n59
   r57{"AND<br/>RULE-COMB-CODE-THETA-<br/>SQUAREFREE<br/>+1 omitted proof premise<br/>proved"}
   class r57 proved
-  n64 --> r57
-  n63 --> r57
-  r57 --> n71
+  n66 --> r57
+  n65 --> r57
+  r57 --> n73
   r58{"AND<br/>RULE-COMB-CODE-THETA-<br/>SQUAREFREE-LOW-CORANK<br/>+1 omitted proof premise<br/>conditional"}
   class r58 conditional
-  n64 --> r58
-  n63 --> r58
-  r58 --> n71
+  n66 --> r58
+  n65 --> r58
+  r58 --> n73
   r59{"AND<br/>RULE-COMB-CODE-THETA-<br/>SQUAREFREE-STRONG-BSD<br/>+1 omitted proof premise<br/>conditional"}
   class r59 conditional
-  n64 --> r59
-  n63 --> r59
-  r59 --> n71
+  n66 --> r59
+  n65 --> r59
+  r59 --> n73
   r60{"AND<br/>RULE-COMB-CODE-THETA-SYNDROME<br/>+1 omitted proof premise<br/>proved"}
   class r60 proved
-  n37 --> r60
-  n31 --> r60
-  r60 --> n44
+  n36 --> r60
+  n30 --> r60
+  r60 --> n43
   r61{"AND<br/>RULE-COMB-CODE-THETA-TABLES<br/>proved"}
   class r61 proved
-  n44 --> r61
-  r61 --> n47
+  n43 --> r61
+  r61 --> n46
   r62{"AND<br/>RULE-COMB-CODE-THETA-UNITS<br/>+2 pinned sources<br/>+2 omitted proof premises<br/>proved"}
   class r62 proved
-  n31 --> r62
-  r62 --> n37
+  n30 --> r62
+  r62 --> n36
   r63{"AND<br/>RULE-COMB-CODE-TRIANGLE<br/>+1 pinned source<br/>proved"}
   class r63 proved
-  n67 --> r63
-  r63 --> n74
+  n69 --> r63
+  r63 --> n76
   r64{"AND<br/>RULE-COMB-CODE-UNIT-BASES<br/>+3 omitted proof premises<br/>conditional"}
   class r64 conditional
-  n58 --> r64
-  n63 --> r64
-  r64 --> n70
-  r65{"AND<br/>RULE-COMB-CT-ALL-CUTOFFS-GRH<br/>+1 pinned source<br/>+1 omitted proof premise<br/>conditional"}
-  class r65 conditional
-  n50 --> r65
-  n49 --> r65
-  r65 --> n52
-  r66{"AND<br/>RULE-COMB-CT-EXACT-TABLE<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
-  class r66 proved
-  n45 --> r66
-  r66 --> n48
-  r67{"AND<br/>RULE-COMB-CT-EXTERIOR-FIELD<br/>+1 omitted proof premise<br/>proved"}
+  n60 --> r64
+  n65 --> r64
+  r64 --> n72
+  r65{"AND<br/>RULE-COMB-CT-ADAPTIVE-MATRICES<br/>+2 pinned sources<br/>+2 omitted proof premises<br/>proved"}
+  class r65 proved
+  n44 --> r65
+  n34 --> r65
+  r65 --> n50
+  r66{"AND<br/>RULE-COMB-CT-ALL-CUTOFFS-GRH<br/>+1 pinned source<br/>+1 omitted proof premise<br/>conditional"}
+  class r66 conditional
+  n49 --> r66
+  n48 --> r66
+  r66 --> n53
+  r67{"AND<br/>RULE-COMB-CT-EXACT-TABLE<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
   class r67 proved
-  r67 --> n38
-  r68{"AND<br/>RULE-COMB-CT-FINITE-COUNTS<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  n44 --> r67
+  r67 --> n47
+  r68{"AND<br/>RULE-COMB-CT-EXTERIOR-FIELD<br/>+1 omitted proof premise<br/>proved"}
   class r68 proved
-  n45 --> r68
-  r68 --> n49
-  r69{"AND<br/>RULE-COMB-CT-PRIME-ENTRIES<br/>+3 pinned sources<br/>+2 omitted proof premises<br/>proved"}
+  r68 --> n37
+  r69{"AND<br/>RULE-COMB-CT-FINITE-CODES<br/>+3 omitted proof premises<br/>proved"}
   class r69 proved
-  n38 --> r69
-  n35 --> r69
-  r69 --> n45
-  r70{"AND<br/>RULE-COMB-CT-REVERSE-CHARACTER<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
+  n50 --> r69
+  n51 --> r69
+  n41 --> r69
+  r69 --> n55
+  r70{"AND<br/>RULE-COMB-CT-FINITE-COUNTS<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r70 proved
-  n45 --> r70
-  r70 --> n50
-  r71{"AND<br/>RULE-COMB-CT-SHORT-WITNESSES<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  n44 --> r70
+  r70 --> n48
+  r71{"AND<br/>RULE-COMB-CT-FIXED-MATRICES<br/>+2 pinned sources<br/>+2 omitted proof premises<br/>proved"}
   class r71 proved
-  n50 --> r71
-  r71 --> n53
-  r72{"AND<br/>RULE-COMB-CT-SIGNED-THREE-<br/>CYCLES<br/>+6 pinned sources<br/>+2 omitted proof premises<br/>proved"}
+  n44 --> r71
+  n34 --> r71
+  r71 --> n51
+  r72{"AND<br/>RULE-COMB-CT-PRIME-ENTRIES<br/>+3 pinned sources<br/>+2 omitted proof premises<br/>proved"}
   class r72 proved
-  n45 --> r72
-  n49 --> r72
-  r72 --> n51
-  r73{"AND<br/>RULE-COMB-CUBE-BENT<br/>+2 pinned sources<br/>+2 omitted proof premises<br/>proved"}
+  n37 --> r72
+  n34 --> r72
+  r72 --> n44
+  r73{"AND<br/>RULE-COMB-CT-REVERSE-CHARACTER<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r73 proved
-  r73 --> n25
-  r74{"AND<br/>RULE-COMB-CUBE-COSETS<br/>+1 pinned source<br/>proved"}
+  n44 --> r73
+  r73 --> n49
+  r74{"AND<br/>RULE-COMB-CT-SHORT-WITNESSES<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r74 proved
-  r74 --> n12
-  r75{"AND<br/>RULE-COMB-CUBE-FINITE<br/>+1 pinned source<br/>proved"}
+  n49 --> r74
+  r74 --> n54
+  r75{"AND<br/>RULE-COMB-CT-SIGNED-THREE-<br/>CYCLES<br/>+6 pinned sources<br/>+2 omitted proof premises<br/>proved"}
   class r75 proved
-  r75 --> n15
-  r76{"AND<br/>RULE-COMB-CUBE-QUADRATIC<br/>+3 pinned sources<br/>proved"}
+  n44 --> r75
+  n48 --> r75
+  r75 --> n52
+  r76{"AND<br/>RULE-COMB-CUBE-BENT<br/>+2 pinned sources<br/>+2 omitted proof premises<br/>proved"}
   class r76 proved
-  r76 --> n13
-  r77{"AND<br/>RULE-COMB-CUBE-RATE<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  r76 --> n24
+  r77{"AND<br/>RULE-COMB-CUBE-COSETS<br/>+1 pinned source<br/>proved"}
   class r77 proved
-  r77 --> n14
-  r78{"AND<br/>RULE-COMB-CUTS-CHROMATIC<br/>proved"}
+  r77 --> n12
+  r78{"AND<br/>RULE-COMB-CUBE-FINITE<br/>+1 pinned source<br/>proved"}
   class r78 proved
-  n55 --> r78
-  r78 --> n59
-  r79{"AND<br/>RULE-COMB-CUTS-CODES<br/>+3 omitted proof premises<br/>proved"}
+  r78 --> n15
+  r79{"AND<br/>RULE-COMB-CUBE-QUADRATIC<br/>+3 pinned sources<br/>proved"}
   class r79 proved
-  r79 --> n55
-  r80{"AND<br/>RULE-COMB-CUTS-FIVE<br/>+3 pinned sources<br/>proved"}
+  r79 --> n13
+  r80{"AND<br/>RULE-COMB-CUBE-RATE<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r80 proved
-  n55 --> r80
-  n59 --> r80
-  r80 --> n61
-  r81{"AND<br/>RULE-COMB-CUTS-FOUR-COLOUR<br/>+1 pinned source<br/>proved"}
+  r80 --> n14
+  r81{"AND<br/>RULE-COMB-CUTS-CHROMATIC<br/>proved"}
   class r81 proved
-  n55 --> r81
-  n59 --> r81
-  n62 --> r81
-  r81 --> n65
-  r82{"AND<br/>RULE-COMB-CUTS-UNIVERSAL<br/>+2 omitted proof premises<br/>proved"}
+  n57 --> r81
+  r81 --> n61
+  r82{"AND<br/>RULE-COMB-CUTS-CODES<br/>+3 omitted proof premises<br/>proved"}
   class r82 proved
-  n55 --> r82
-  n59 --> r82
-  r82 --> n62
-  r83{"AND<br/>RULE-COMB-DYADIC-FIXED<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
+  r82 --> n57
+  r83{"AND<br/>RULE-COMB-CUTS-FIVE<br/>+3 pinned sources<br/>proved"}
   class r83 proved
-  r83 --> n75
-  r84{"AND<br/>RULE-COMB-DYADIC-PACKING<br/>+1 pinned source<br/>proved"}
+  n57 --> r83
+  n61 --> r83
+  r83 --> n63
+  r84{"AND<br/>RULE-COMB-CUTS-FOUR-COLOUR<br/>+1 pinned source<br/>proved"}
   class r84 proved
-  r84 --> n18
-  r85{"AND<br/>RULE-COMB-DYADIC-ROWS<br/>+2 omitted proof premises<br/>proved"}
+  n57 --> r84
+  n61 --> r84
+  n64 --> r84
+  r84 --> n67
+  r85{"AND<br/>RULE-COMB-CUTS-UNIVERSAL<br/>+2 omitted proof premises<br/>proved"}
   class r85 proved
-  n18 --> r85
-  r85 --> n76
+  n57 --> r85
+  n61 --> r85
+  r85 --> n64
   classDef proved fill:#e6f4ea,stroke:#2e7d32
   classDef conditional fill:#fff8e1,stroke:#a66b00
   classDef open fill:#fff4e5,stroke:#bf6a00
@@ -16313,7 +16325,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 86 routes (508 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 86 routes (512 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

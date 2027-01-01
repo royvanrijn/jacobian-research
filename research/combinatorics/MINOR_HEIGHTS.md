@@ -311,9 +311,9 @@ unconditional fixed cost. The [prime counting lower bound](THETA_INTERVALS.md#co
 is \(k+\log_2 k-O(1)\). With \(s\) marked basis vertices there are
 at most \(\binom s2\) independent entries, so the order of the number
 of vertices is sharp in this model. The extra entries of the full
-form are left free at the short cutoff. For arbitrary full matrices
-use (17)–(21) of the linked note, with the larger cutoff specified
-there. No claim concerns secondary pairings on successive radicals.
+form are left free at this cutoff. For [complete matrices](COMPLETE_PAIRING_HEIGHTS.md)
+see the separate fixed-list bound and the exact law with adaptive
+vertices. No claim concerns secondary pairings on successive radicals.
 The [finite table construction](#exact-uniformity-at-the-counting-bound)
 below attains the counting bound with much larger fixed primes.
 

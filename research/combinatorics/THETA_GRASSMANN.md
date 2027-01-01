@@ -25,8 +25,8 @@ Theorem 2.1, §§5–6 and §8. All primes are odd nonsquares modulo 431.
 The \(m\) fixed primes are \(1\bmod4\), the single moving prime \(q\)
 is \(3\bmod4\). Densities are relative natural densities among these
 moving primes, **at fixed finite length and fixed pool**. The construction
-also works in each compatible fixed reduced progression. There is no
-bound here on prime sizes or a simultaneous error estimate as \(n\) grows.
+also works in each compatible fixed reduced progression. See the separate
+[finite laws for growing dimension](COMPLETE_PAIRING_HEIGHTS.md#single-coefficient-readings) for both fixed and adaptive supports.
 
 Use a fixed odd subset \(S\) of the pool for each coordinate. With the
 manuscript's integral weight-\(3/2\) form of level 1724, require the first

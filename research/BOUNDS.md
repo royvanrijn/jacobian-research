@@ -1793,6 +1793,14 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | COMB-CT-ALL-CUTOFFS-GRH | conditional | Largest fixed prime bit length | All cumulative and dyadic cutoffs z≥2^k k^10 for the k selected entries | upper: O(k) | Dedekind GRH for the Galois fields used in the forward and reverse prime counts |
 | COMB-CT-EXACT-TABLE | proved | Moving prime bit length | First 2^k eligible moving primes, least m with binom(m,2)≥k, any k entries, optional pivot 13 | upper: k+log₂ k+O(1) |  |
 | COMB-CT-EXACT-TABLE | proved | Largest fixed prime bit length | First 2^k eligible moving primes, least m with binom(m,2)≥k, any k entries, optional pivot 13 | upper: 2^O(k 2^k) |  |
+| COMB-CT-ADAPTIVE-MATRICES | proved | Moving prime bit length | Large t, k=binom(t,2), first 2^k primes in either sample, deterministic adaptive ordered lists | upper: k+log₂ k+O(1) |  |
+| COMB-CT-ADAPTIVE-MATRICES | proved | Largest fixed prime bit length | Large t, k=binom(t,2), first 2^k primes in either sample, deterministic adaptive ordered lists | upper: O(k) |  |
+| COMB-CT-ADAPTIVE-MATRICES | proved | Fixed prime count | Large t, k=binom(t,2), first 2^k primes in either sample, deterministic adaptive ordered lists | upper: O(t) |  |
+| COMB-CT-ADAPTIVE-MATRICES | proved | Multiplicity per complete matrix | Large t, k=binom(t,2), first 2^k primes in either sample, deterministic adaptive ordered lists | exact: 1 |  |
+| COMB-CT-FIXED-MATRICES | proved | Moving prime bit length | Large t, k=binom(t,2), g=ceil(εt) for fixed ε>0, first 2^(k+g) primes in either sample, one fixed ordered list | upper: k+log₂ k+g+O(1) |  |
+| COMB-CT-FIXED-MATRICES | proved | Largest fixed prime bit length | Large t, k=binom(t,2), g=ceil(εt) for fixed ε>0, first 2^(k+g) primes in either sample, one fixed ordered list | upper: O_ε(k) |  |
+| COMB-CT-FIXED-MATRICES | proved | Pointwise relative error | Large t, k=binom(t,2), g=ceil(εt) for fixed ε>0, first 2^(k+g) primes in either sample, one fixed ordered list | upper: O_ε(2^(−g/8)) |  |
+| COMB-CT-FINITE-CODES | proved | Moving prime bit length | Large m, b=m+binom(m−1,2), first 2^b P3 primes, adaptive exterior code | upper: b+log₂ b+O(1) |  |
 | COMB-CUBE-RATE | proved | General position liminf exponent | Binary cubes, liminf as N tends to infinity | lower: log₂(423263232³·56180/5186376144441519575093847)/94 |  |
 | COMB-CUBE-BENT | proved | General position liminf exponent | Binary cubes, liminf as N tends to infinity | lower: 0.21367980292 |  |
 | COMB-CUBE-BENT | proved | Optimized constant-composition deletion exponent | Length 63, three nonquadratic bent classes with one bit shortened | upper: 0.21367980293 |  |

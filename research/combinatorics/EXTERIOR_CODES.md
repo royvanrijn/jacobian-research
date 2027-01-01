@@ -12,8 +12,8 @@ kernel. Every eligible prime gives a word directly. The limiting prime law
 has total variation distance \((1+o(1))2^{-m}\) from uniform on the code,
 where the length is of order \(m^2\). Both the fixed pool size and the
 factor count per index are \(O(m)\). We first take natural densities for
-each fixed design, then let \(m\) grow. No simultaneous prime-height
-estimate is used.
+each fixed design, then let \(m\) grow. For simultaneous prime heights see
+[the finite E3 laws with fixed or adaptive supports](COMPLETE_PAIRING_HEIGHTS.md#single-coefficient-readings).
 
 ## The joint law and synchronization
 

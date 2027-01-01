@@ -6,7 +6,7 @@ This index maps the retained current research and paper sources to graph stateme
 
 Generated navigation, tooling guides and immutable deposited archives are excluded from this current-source inventory. Archived publication integrity is checked separately.
 
-**Inventory:** 11898/11898 documents; 13628 explicit source declarations indexed. Current mappings pass.
+**Inventory:** 11899/11899 documents; 13631 explicit source declarations indexed. Current mappings pass.
 
 [Dependency graph](DEPENDENCIES.md) · [Exact scopes](SCOPES.md) · [Maintenance guide](DEPENDENCY_GUIDE.md)
 
@@ -3786,6 +3786,7 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [combinatorics/BINARY_SLICES.md](combinatorics/BINARY_SLICES.md) | proof | 2 | SRC-COMB-BINARY-27-SLICES, SRC-COMB-BINARY-23-MIXED, COMB-BINARY-27-UPPER, COMB-BINARY-23-FIVE-CLASSES, GAP-COMB-BINARY-23-149 | Opposite slices exclude 169 words at length 27. Mixed classes narrow length 23. |
 | [combinatorics/CODE_L_VALUES.md](combinatorics/CODE_L_VALUES.md) | proof | 8 | COMB-CODE-PAIRS, COMB-CODE-PAIRS-VALUES, COMB-CODE-PAIRS-EXAMPLE, COMB-CODE-L-VALUES, COMB-CODE-UNIT-BASES, COMB-CODE-LINEAR-PRIMES, COMB-CODE-POLYNOMIAL-CUBE, COMB-CODE-TRIANGLE, GAP-COMB-CODE-LINEAR-CUBE, VERIFY-COMB-CODE-LOCAL-PAIRINGS | Marked coordinate graph with a common prime on all pairs, sharp two-round decoder and six calibrated values. Separate Penrose cube, unit tests, alternating completions and polynomial construction. |
 | [combinatorics/CODE_THETA.md](combinatorics/CODE_THETA.md) | proof | 7 | COMB-CODE-THETA-FORM, COMB-CODE-THETA-UNITS, COMB-CODE-THETA-SYNDROME, COMB-CODE-THETA-TABLES, COMB-CODE-THETA-NEGATIVE, COMB-CODE-THETA-SQUAREFREE, COMB-CODE-THETA-PAIRS | The 431 theta lift, unit discriminants, prescribed binary syndromes and arbitrary integer tables. Separate negative Selmer family and conditional squarefree decoder. |
+| [combinatorics/COMPLETE_PAIRING_HEIGHTS.md](combinatorics/COMPLETE_PAIRING_HEIGHTS.md) | proof | 3 | COMB-CT-ADAPTIVE-MATRICES, COMB-CT-FIXED-MATRICES, COMB-CT-FINITE-CODES, GAP-COMB-CT-FIXED-COUNTING-HEIGHT | Joint finite column estimates and integral matching for actual first forms, with fixed and adaptive height bounds and transfer to the plane and exterior laws. |
 | [combinatorics/CONSTANT_POOLS.md](combinatorics/CONSTANT_POOLS.md) | proof | 5 | COMB-UBC-CONSTANT-NINE, COMB-UBC-ACTIVE-LISTS, COMB-UBC-COMMON-WIDTH-BOUND, GAP-COMB-THETA-COMMON-WIDTH-POOL | Exact constant width at nine, higher certificates, active sets, helper rank obstructions and the random extension bound. |
 | [combinatorics/CYCLE_COVERS.md](combinatorics/CYCLE_COVERS.md) | evidence | 7 | COMB-CDC-PENROSE, COMB-CDC-AFFINE, COMB-CDC-LIFT, COMB-CDC-SELMER, COMB-CDC-PRIMARY, COMB-CDC-INVERSE, COMB-CDC-431 | Five ordered even subgraphs covering each edge twice. Penrose evaluation, affine tests and obstructions, a joint family of rank-zero twists of 431 and exact small examples. Strict positivity for every bridgeless graph is left open. |
 | [combinatorics/EXTERIOR_CODES.md](combinatorics/EXTERIOR_CODES.md) | proof | 5 | COMB-EXTERIOR-SYNCHRONIZATION, COMB-EXTERIOR-RAW-TRIPLES, COMB-EXTERIOR-FIBRES, COMB-EXTERIOR-DISTANCES, COMB-EXTERIOR-THRESHOLD | Prime synchronization and its obstruction, exact nonlinear spectra, asymptotic law and random distance threshold. |

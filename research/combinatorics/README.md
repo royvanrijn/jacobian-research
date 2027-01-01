@@ -216,6 +216,9 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Short moving primes for k simultaneous pairing entries without GRH | Internal result | proved | [Source](MINOR_HEIGHTS.md) |
 | Linear fixed heights and all larger pairing cutoffs under Dedekind GRH | Internal result | conditional | [Source](MINOR_HEIGHTS.md) |
 | Exact uniform pairing tables at the counting bound | Internal result | proved | [Source](MINOR_HEIGHTS.md) |
+| All first pairing matrices at the counting bound with adaptive vertices | Internal result | proved | [Source](COMPLETE_PAIRING_HEIGHTS.md) |
+| Every complete first pairing matrix on one fixed list with εt extra bits | Internal result | proved | [Source](COMPLETE_PAIRING_HEIGHTS.md) |
+| Finite prime laws for growing Grassmann and exterior codes | Internal result | proved | [Source](COMPLETE_PAIRING_HEIGHTS.md) |
 | Recurrent codeword blocks at consecutive primes | Internal result | proved | [Source](THETA_CONSECUTIVE.md) |
 | An optimal finite window for all codes up to a fixed dimension | Internal result | proved | [Source](THETA_CONSECUTIVE.md) |
 | A sufficient short-interval estimate for consecutive codewords | Internal result | proved | [Source](THETA_CONSECUTIVE.md) |
@@ -334,7 +337,7 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | General position upper bounds in dimensions 12 through 16 | Internal result | proved | [Source](HYPERCUBE.md) |
 | Minimal interval counts for eight cosets of two fixed kernels | Internal result | proved | [Source](HYPERCUBE.md) |
 
-**Computed obligations:** 20 unresolved; 3 resolved within their exact scope.
+**Computed obligations:** 21 unresolved; 3 resolved within their exact scope.
 
 
 Scope limits:
@@ -348,6 +351,7 @@ Scope limits:
 - Any fixed list of words occurs on prime progressions with relative frequency |C|^(−t) in an eligible residue class. General finite-complexity systems require compatible abelian residues and positive local factors. The field and complexity stay fixed.
 - At 431 every neighbourhood on h bounded vertices occurs in a common interval. A chosen pool of at most 6h primes gives every word of every code of dimension at most h a moving prime of h+O(log h) bits. Relative errors are O(1/h) from 2^(h+40)h^7 onwards. The estimates use the imported Dedekind ERH theorem and concern a single varying prime.
 - For k selected Cassels–Tate entries one moving prime of k+O(log k) bits and O(√k) fixed primes suffice. Without GRH the fixed cost is O(k²/log k) bits per prime, or O(k) with (1+ε)k+O(log k) moving bits for fixed ε>0. Dedekind GRH gives both short heights together and relative error O(1/k) at every larger cutoff. The readings use three-cycles or a transposition row detecting 13. With much larger fixed primes the first 2^k eligible primes give exact uniformity at k+log₂ k+O(1) moving bits.
+- For k=binom(t,2) the complete matrix occurs exactly once per message in the first 2^k eligible primes using O(t) fixed primes of O(k) bits and a deterministic choice of t vertices depending on the prime. One fixed list costs an additional ceil(εt) moving bits for exponentially small relative error. The growing plane and three-space codes inherit their respective laws, including the unequal exterior fibres. These results use the imported Dedekind ERH theorem.
 - On consecutive primes of a fixed eligible class, at least 1+t(k−1) blocks recur for a fixed k-word reading. Realizing every list is open for fixed multipliers at arbitrary lengths. A pool chosen for a finite horizon achieves the optimal window at full dimension.
 - At each length one span and finitely many signed prime sums suffice for consecutive lists. Their cancellation and the sharp small-span estimate are separate open routes. Even cancellation with any fixed cap on active characters is insufficient for arbitrary labels.
 - In the one-moving-prime matching model the optimal pool size is m(h,2) for h>=3 and the optimal number of prime factors per index is 2 ceil(3h/4) for h>=2. Both hold together in dimensions four through eight. At nine and ten the optimal limit costs one extra prime, or the smallest pool costs two extra factors. A constant count requires 16 primes at six and 27 at nine.
@@ -419,5 +423,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Can a binary code of length 22 and minimum distance at least ten contain 65 words?](BINARY_22_UPPER.md) — GAP-COMB-BINARY-22-65
 - **mathematical / open:** [Can a binary code of length 23 and minimum distance at least ten have 149 words?](BINARY_MOMENTS.md) — GAP-COMB-BINARY-23-149
 - **mathematical / open:** [What is the maximum selection density for uniform Nordstrom–Robinson over all six-factor third-layer supports in the independent pivot model? The labelled unit-hub layout has optimum 2^(-23).](ONE_PRIME_PFAFFIANS.md) — GAP-COMB-UBC-PFAFFIAN-NR-DENSITY
+- **mathematical / open:** [For k=binom(t,2), can one fixed ordered list of t vertices with O(k) bits per prime realize every actual first pairing matrix among the first O(2^k) eligible primes, with quantitative pointwise balance? The exact matching at the counting bound chooses vertices as a function of the sampled prime.](COMPLETE_PAIRING_HEIGHTS.md) — GAP-COMB-CT-FIXED-COUNTING-HEIGHT
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.
