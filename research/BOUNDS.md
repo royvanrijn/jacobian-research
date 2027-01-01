@@ -1654,6 +1654,21 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | COMB-UBC-GRAY | proved | Minimum of the maximum minor order over free bases | Quaternary Preparata-like dual with extended Hamming residue, n=2^d columns, odd d≥5 | exact: 3 |  |
 | COMB-UBC-GRAY | proved | Least total number of fixed and moving primes | Quaternary Kerdock generator with first-order Reed–Muller residue, n=2^d columns, odd d≥3, uniform Gray image in the affine minor model as d tends to infinity | range: Θ(d) |  |
 | COMB-UBC-GRAY | proved | Least total number of fixed and moving primes | Quaternary Preparata-like dual with extended Hamming residue, n=2^d columns, odd d≥5, uniform Gray image in the affine minor model as d tends to infinity | range: Θ(√n) |  |
+| COMB-FIVE-ASYMPTOTIC | proved | Minimum distance | Uniform length n codes of size 2^k from affine restrictions of codimension e with k>0 and minors of order at most two | upper: (e+1) floor(4n/k) |  |
+| COMB-FIVE-ASYMPTOTIC | proved | Number of inequivalent codes | Full-span systematic five-factor family, k=floor(Rn), 0<R<1−H₂(δ), 0<δ<1/2, minimum distance at least ceil(δn) | lower: (1−o(1)) 2^(k(n−k))/(2^n n!) |  |
+| COMB-FIVE-ASYMPTOTIC | proved | Minimum distance | Nordstrom–Robinson concatenation of a linear [N,K,D] outer code over the field of 256 elements with K>0 | lower: 6D |  |
+| COMB-FIVE-ASYMPTOTIC | proved | Achievable asymptotic rate | Supremum for full-span nonlinear binary codes of relative distance at least δ, 0<δ<1/2, in the affine minor model with at most five factors | lower: 1−H₂(δ) |  |
+| COMB-FIVE-ASYMPTOTIC | proved | Largest dimension of a linear subspace in the difference set | Systematic binary encoders with parity bits equal to linear forms plus one edge product of the message graph | exact: maximum number of vertices inducing a bipartite graph |  |
+| COMB-FIVE-22 | proved | Maximum number of outside words | Even length-22 codes of distance at least ten containing at least 54 words of any one displayed code, relative to that code | exact: 6 |  |
+| COMB-FIVE-22 | proved | Least possible maximum factor count | Binary length 22, 64 words and distance ten in the uniform affine minor model | exact: 5 |  |
+| COMB-FIVE-22 | proved | Optimal minimum distance | Binary length 22 and 64 words | exact: 10 |  |
+| COMB-FIVE-22 | proved | Optimal minimum distance | Binary linear length 22 and dimension six | upper: 9 |  |
+| COMB-FIVE-22 | proved | Maximum power-of-two code size | Binary length 22 and minimum distance at least ten | exact: 64 |  |
+| COMB-FIVE-22 | proved | Least number of five-factor readings | The displayed binary (22,64,10) code of rank 9 in the affine minor model with at most five factors per index | exact: 7 |  |
+| COMB-FIVE-22 | proved | Least number of five-factor readings | The displayed binary (22,64,10) code of rank 10 in the affine minor model with at most five factors per index | exact: 11 |  |
+| COMB-FIVE-22 | proved | Least number of five-factor readings | The displayed binary (22,64,10) code of rank 11 in the affine minor model with at most five factors per index | exact: 13 |  |
+| COMB-FIVE-23 | proved | Maximum size of a uniformly quadratically encoded binary code | Length 23 with minimum distance at least ten or length 22 with minimum distance at least nine, translation kernel dimension at least two | exact: 64 |  |
+| COMB-FIVE-23 | proved | Maximum size of a binary code | Length 23, minimum distance at least ten and translation kernel of dimension at least four | exact: 64 |  |
 | COMB-THETA-PARITY-FIELDS | proved | Governing field degree | Nonempty parity support T in the transposition graph at 431, product P_T and dyadic ramification indicator eta_T | exact: 24 |  |
 | COMB-THETA-PARITY-FIELDS | proved | Absolute governing field discriminant | Nonempty parity support T in the transposition graph at 431, product P_T and dyadic ramification indicator eta_T | exact: 2^(24 eta_T)(431 P_T)^12 |  |
 | COMB-THETA-UNIFORM-COUNTS | proved | Euclidean deviation of word counts from M/2^b | Eligible primes in (z,2z] with parameters M, m, S and z as in (4), any binary linear map | upper: 4 M d_m log(2z) (R_m(S)+log(2z))/sqrt(z) |  |

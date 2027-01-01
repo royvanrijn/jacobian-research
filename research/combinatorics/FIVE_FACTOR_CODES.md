@@ -1,0 +1,678 @@
+# Nonlinear binary codes with five prime factors
+
+Five prime factors per Fourier coefficient suffice for positive rate and
+positive relative distance. Concatenation gives a first example. A direct
+construction with quadratic coordinates reaches the binary Gilbert–Varshamov
+rate and has full affine span. At length 22 a search gives three inequivalent
+codes of size 64 and distance ten. They beat the linear distance bound and
+match the unrestricted size record. We give exact costs for those codes
+and an obstruction to improving the next length.
+
+## Concatenation
+
+Use the fixed weight-\(3/2\) form of level 1724, with coefficients \(c(n)\),
+from [Universal Binary Codes in One Modular Form](../../unpublished/universal-binary-codes/main.tex).
+We use its simultaneous minors theorem and its systematic octacode
+construction, labelled **thm:minors** and **prop:octacode** in the source.
+Here are the conventions needed below.
+
+* Take an \(m\) by \(r\) matrix \(M\) of bits \(c(p_iq_j)/2\bmod 2\).
+  The fixed primes \(p_i\) are 1 modulo four with no edges between them,
+  meaning \(c(3p_i p_j)\equiv0\bmod4\) for distinct indices. The moving
+  primes \(q_j\) are distinct and 3 modulo four. All have Legendre
+  symbol \(-1\) modulo 431.
+* The input matrix is asymptotically uniform as the individual prime
+  bounds tend to infinity. An affine restriction of codimension \(e\)
+  has relative density \(2^{-e}\). Equivalently, prescribe the matrix
+  by affine forms in independent uniform bits. Its parametrization has
+  equal fibres. No output is tested.
+* A reading is one fixed minor. For rows \(i,h\) and columns \(j,l\)
+  of a two by two minor its value is
+  \[
+                 c(3p_i p_h q_j q_l)/4 \pmod 2 .
+  \]
+  An entry uses two factors, and the empty minor is one. Order three
+  already uses six. The number \(m+r\) counts the pool without the
+  fixed multiplier 3. Each density limit is taken at fixed code length.
+
+**Proposition (Concatenation).** A linear \([N,K,D]\) outer code over
+\(\mathbb F_{256}\), with \(K>0\), gives a uniform, nonaffine binary
+code with parameters
+\[
+            n=16N,\qquad M_{\rm words}=2^{8K},\qquad d\ge 6D .
+\]
+Each index may be required to have exactly five prime factors. One can
+take rate \(1/4\) and relative distance at least \(3/32\) for arbitrarily
+large \(N\).
+
+**Proof.** Choose a binary basis for the field. The \(8N\) outer symbol
+bits are linear forms in the \(8K\) message bits. Use them as the
+message digits of the systematic Nordstrom–Robinson map, in the same
+order at each symbol. Its eight systematic outputs are linear, and
+its eight other outputs are two by two minors with affine entries.
+Substitution preserves affinity. Replace a linear reading \(L\) by the
+determinant of \(\operatorname{diag}(1,L)\) if desired. All blocks fit
+in one matrix, for instance in disjoint rectangles in a square array
+of \(\lceil\sqrt N\rceil^2\) slots. Both encoders are injective. Every
+differing symbol contributes at least six binary differences. Some outer
+coordinate is nonzero as a linear functional and hence surjective.
+The corresponding block projection is the full Nordstrom–Robinson code.
+An affine image could only have affine projections.
+
+For even \(N\), take a uniformly random \(N/2\) by \(N\) generator over
+the field. A fixed nonzero input gives a uniform word, so the probability
+that any such input has weight below \(\lceil N/4\rceil\) is at most
+\[
+       256^{-N/2}\,2^N\,255^{N/4}<2^{-N}.
+\]
+Indeed, sum over supports and then over nonzero inputs. Success also
+forces injectivity. This proves the claimed parameters. Searching
+generators in a fixed order and checking all messages gives a finite
+deterministic construction at each length.
+
+The pairing of an eight-bit outer symbol with an inner word has a
+[finite Reed–Solomon precedent](https://patents.google.com/patent/US20030221156A1/en)
+in the discussion of Fig. 2 and paragraph 0034, before puncturing. The
+argument here uses unbounded outer lengths over a fixed field.
+
+## Direct construction
+
+Write \(H_2(t)=-t\log_2 t-(1-t)\log_2(1-t)\). The benchmark is the
+[Gilbert–Varshamov bound, Theorem 4.2.1 of Guruswami, Rudra and Sudan](https://cse.buffalo.edu/faculty/atri/courses/coding-theory/book/prev-ver/web-coding-book-Jan31-2022.pdf).
+The estimate below proves the rate directly within the minor model.
+
+**Theorem (Full span with five factors).** Fix \(0<\delta<1/2\) and
+\(0<R<1-H_2(\delta)\). For all sufficiently large \(n\), put
+\(k=\lfloor Rn\rfloor\). There are systematic codes with \(2^k\) words,
+minimum distance at least \(\lceil\delta n\rceil\), and affine span
+\(\mathbb F_2^n\). They admit uniform readings with exactly five factors
+per index and \(2\sqrt n+O(1)\) fixed and moving primes in total.
+There are at least
+\[
+        (1-o(1))\,2^{k(n-k)}/(2^n n!)
+\]
+inequivalent such codes under binary Hamming isometries.
+
+**Proof.** Use a graph \(G\) with \(k\) vertices and \(n-k\) distinct
+edges meeting only \(s=O(\sqrt n)\) vertices. Write
+\(Q(x)_{ij}=x_i x_j\) on the edges. For a binary \(k\) by \(n-k\)
+matrix \(B\) take the encoder
+\[
+                        x\longmapsto (x,xB+Q(x)).
+\]
+It is injective and contains zero. A linear dependence of its
+coordinates would have to cancel each distinct quadratic monomial,
+and then the systematic coordinates. Squarefree monomials are independent
+as functions on the cube, for instance by successive binary differences.
+Thus the span is full. This also distinguishes the construction from
+any blockwise Nordstrom–Robinson concatenation. Each of the latter's
+length-16 blocks has span at most twelve by the four products in the
+systematic generator.
+
+For \(u\ne0\) the possible differences are
+\[
+                (u,uB+Q(x+u)+Q(x)).
+\]
+There are at most \(2^s\) offsets for fixed \(u\), regardless of \(B\).
+Taking the entries of \(B\) independently uniform makes \(uB\) uniform.
+For \(d=\lceil\delta n\rceil\), summing first over \(u\) by weight
+bounds the probability of a short difference by
+\[
+  2^{s-(n-k)}
+  \sum_{j=1}^k {k\choose j}\sum_{h=0}^{d-1-j}{n-k\choose h}
+  \ \le\ 2^{s-(n-k)}\sum_{i<d}{n\choose i}
+  \ \le\ 2^{s-(n-k)+nH_2(\delta)}=o(1).
+\]
+In the binomial expansion of \((\delta+(1-\delta))^n\), the multiplier
+of each binomial coefficient with \(i<d\) is at least
+\(2^{-nH_2(\delta)}\). For fixed \(G\) the systematic positions determine
+the input, so distinct \(B\)'s give distinct sets. Divide by the order
+of the Hamming isometry group. Indeed, after a translation fixes zero,
+the images of the unit vectors determine all coordinates by distances.
+
+Here is a common matrix, including a triangle useful below. Put
+\[
+ a=\lceil\sqrt n\rceil,\quad b=\lceil k/a\rceil,\quad
+ c=\lceil(n-k+1)/a\rceil .
+\]
+Use an \((a+1)\) by \((b+c+1)\) array with top left entry one,
+left boundary \(x_1,\ldots,x_a\), and top boundary consisting of \(b\)
+zeros followed by \(x_2,x_{a+1},\ldots,x_{a+c-1}\). There are enough
+input bits eventually. In the first \(b\) interior columns place the
+\(k\) systematic bits. In the other \(c\) columns omit the cell with
+both labels \(x_2\). Choose \(n-k\) cells, including the three for
+the triangle on \(1,2,a+1\). Their unordered label pairs are distinct.
+They define \(G\). Place the corresponding entries of \(xB\) in them.
+Leave unused cells free. The minor on each occupied cell and the
+top left pivot gives exactly the desired bit. The affine codimension
+is \(n-k+a+b+c+1\). This proves the theorem.
+
+**Cost of the restriction.** The order of growth in the total pool is
+optimal since \(mr\ge k\). Positive rate and relative distance also
+force exponentially small selection density in this model. In fact
+\[
+                  d\le (e+1)\lfloor 4n/k\rfloor
+\]
+for any uniform \(2^k\)-word code with \(k>0\) and minor orders at most
+two. Count for each cell the readings using it. Freeze the \(k-1\)
+busiest cells at any admitted values. Each remaining cell occurs in at
+most \(\lfloor4n/k\rfloor\) readings. If the original affine space had
+dimension \(h\), this slice has dimension at least \(h-k+1\).
+Its directions are generated by vectors of weight at most \(e+1\),
+by solving the original \(e\) equations on the remaining cells with
+one free coordinate active at a time. If the inequality failed, each
+such step would leave the output unchanged, since fewer than \(d\)
+positions could change. The slice would then exceed the common fibre
+size \(2^{h-k}\). In particular the linear order of the codimension
+is also optimal. Nothing here bounds prime heights or search time.
+
+## Linear subspaces of the difference set
+
+A search using just products between two disjoint groups of variables
+cannot improve on the best linear distance for the same size and length.
+
+**Proposition (Bipartite induced subgraphs).** For the systematic
+construction with any simple graph, the largest dimension of a linear
+subspace of \(C+C\) is the maximum size of a vertex set inducing a
+bipartite subgraph of \(G\).
+
+**Proof.** Subtract \(uB\) in the parity positions by a linear shear.
+The remaining coordinates on an edge \(ij\) are
+\[
+                 u_i x_j+u_j x_i+u_i u_j .
+\]
+If \(u\) is supported on an induced bipartite graph, take \(x\) equal
+to \(u\) on one side and zero elsewhere. All these coordinates vanish.
+This gives the lower bound.
+
+Conversely, projection to \(u\) is injective on any linear subspace
+of the difference set, because \(u=0\) forces the zero difference.
+Choose independent systematic positions \(I\) of size its dimension.
+On this subspace \(u_I\) ranges over the whole cube and the sheared
+edge coordinates are linear in \(u_I\). For \(i,j\in I\) the edge
+coordinate vanishes whenever \(u_i=u_j=0\), so uses only those two
+bits. The coefficient of \(u_i\) is common to all neighbours \(i\)
+of \(j\) in \(I\). Indeed, set \(u_j=0\) and all these neighbours to
+one, when every such edge reads the same \(x_j\). Call this coefficient
+\(c_j\). At \(u_I=\mathbf1\) we get
+\(c_i+c_j=x_i+x_j+1\) on every induced edge. Thus \(c_i+x_i\)
+gives a two-colouring, with isolated vertices arbitrary.
+
+Consequently, a bipartite graph gives a linear code of dimension \(k\)
+and distance at least \(d(C)\), since every nonzero difference has
+weight at least \(d(C)\). A triangle removes this particular obstruction.
+It does not guarantee a distance gain.
+
+## Three codes at length 22
+
+**Theorem (Three systematic codes).** The following codes have length
+22, size 64 and minimum distance ten. They are pairwise inequivalent.
+Each is uniform in the affine minor model. The last column gives the
+minimum number of coordinates needing five factors when all indices
+have at most five.
+
+| Code | Binary rank | Translation kernel dimension | Five-factor readings |
+| --- | ---: | ---: | ---: |
+| \(C_0\) | 9 | 3 | 7 |
+| \(C_1\) | 10 | 1 | 11 |
+| \(C_2\) | 11 | 0 | 13 |
+
+In particular the last two are inequivalent to the parity extension
+of the 64-word construction described in the [abstract of Östergård,
+*Two New Four-Error-Correcting Binary Codes*](https://link.springer.com/article/10.1007/s10623-004-1723-3).
+That construction is a union of cosets of a three-dimensional space.
+Parity extension preserves this action. The comparison uses only this
+public description. It does not classify the known examples.
+
+The [unrestricted record table](https://aeb.win.tue.nl/codes/binary-1.html)
+and the [entry for length 22 and distance ten](https://leapsinbounds.org/constants/binary-code-22-10/)
+give \(64\le A(22,10)\le84\). The construction matches that lower
+bound. It exceeds the maximum linear distance nine, as tabulated by
+[Grassl](https://www.codetables.de/BKLC/BKLC.php?q=2&n=22&k=6).
+The following comparisons are proved here.
+
+### Words and search
+
+Number positions from zero, least significant bit first. Use the
+following 22-bit masks, written in decimal.
+\[
+\begin{aligned}
+(A,B,C)&=(3982095,4129776,4193280),\\
+(X,Y,Z)&=(265198,620646,1174154),\\
+(P,Q,R)&=(41504,163880,133582),\\
+(S,T)&=(2098193,81937).
+\end{aligned}
+\]
+For \(a,b,c,x,y,z\in\mathbb F_2\) use bitwise addition modulo two and set
+\[
+\begin{aligned}
+ f_0&=aA+bB+cC+xX+yY+zZ+xyP+xzQ+yzR,\\
+ f_1&=f_0+(a+b)(a+c)S,\\
+ f_2&=f_1+(c+y+z)(1+a+b)T .
+\end{aligned}
+\]
+Take all 64 inputs. As a check, \(a=1\) with all other bits zero
+gives \(A,A+S,A+S\). The supports of \(S,T\) avoid those of \(P,Q,R\).
+Their two products share the factor \(a+b\) after removing linear
+terms. Each quadratic on three bits is one product plus an affine
+form, as follows also from the polar test below. Thus each coordinate
+already has a reading of order at most two.
+
+The [binary checker](replay/check_five_factor_codes.py) reconstructs
+the search. It starts with the linear part on \(a,b,c\). Its three
+rows have column multiplicities \(0,4,4,2,4,2,2,4\) in binary order.
+Of the even cosets, 18,616 have minimum weight at least ten. Use
+representatives zero at positions 0, 4 and 10. Join two representatives
+when their sum is admissible. Starting with zero, find the first
+increasing list of seven mutually adjacent candidates whose sum is
+zero. This is equivalent to searching the quadratic coefficients on
+\(x,y,z\), since the sum of the eight values is exactly the cubic
+coefficient. The resulting eight representatives in binary order are
+\[
+0,\ 265198,\ 620646,\ 905640,\ 1174154,\ 1532236,\ 1743650,\ 1880772 .
+\]
+
+For each of \(f_0,f_1\) test all four-position changes on all affine
+codimension-two flats of the six input bits avoiding zero. There are
+\({22\choose4}\) masks and 1,953 flats, the latter obtained as products
+of two independent affine forms taking value one on the flat. A change
+preserves the minimum distance exactly when it separates no pair whose
+difference plus the mask has weight below ten. Retain the coordinates
+with polar ranks at most two. The first search gives 15 switches with
+kernel size two and nine with size four. The second gives nine each
+with sizes one and two, and three with size eight. The displayed choices
+are among these. This finite search fixes the starting linear part.
+
+For each resulting code the numbers of unordered pairs at distances
+\(10,12,14,16,18\) are \(1376,192,384,32,32\), accounting for all
+2,016 pairs. The checker spans each set and tests every possible
+period \(v\) by \(C_i+v=C_i\). Since zero is present it suffices to
+try the words themselves. The rank is the affine dimension here.
+Both that dimension and the dimension of the translation kernel are
+invariant under isometry.
+
+### Parameter comparisons
+
+If a binary linear code has minimum weight \(d\), delete the support of
+a minimum word. The dimension drops by one by minimality and the new
+distance is at least \(\lceil d/2\rceil\) by comparing the two lifts.
+Iterating bounds length below by the sum of the successive ceilings
+of \(d/2^i\), starting with \(i=0\).
+
+A linear \([22,6,\ge10]\) must have distance exactly ten. Deletion gives
+a \([12,5,\ge5]\) code and parity extension gives a \([13,5,\ge6]\)
+code. The same length inequality forces distance six there. Deleting
+six positions gives a \([7,4,3]\) code. Its three-row check matrix
+contains all seven nonzero columns. The even subcode \(E\) has dimension
+three and all seven nonzero words of weight four, since the seven
+zero-sum triples are the lines and their complements have weight four.
+The odd words are these triples and the all-ones word.
+
+Lifting the seven positions gives a linear map to
+\(\mathbb F_2^6/\langle\mathbf1\rangle\) on the deleted positions.
+It preserves parity and is injective on \(E\) by distance six. Thus
+the image of \(E\) has codimension one among the even classes.
+The eight odd images form a coset of this three-space and at most
+one can be a unit class, because each triple needs weight three
+on both lifts. But the six unit classes split between the two odd
+cosets in nonzero even counts. Indeed, extend a separating functional
+to the whole quotient. Its six binary values sum to zero, and they
+cannot be constant since unit differences span the even classes.
+This contradiction proves the linear exclusion.
+
+For general binary codes replace the last coordinate by the parity of
+the others. At distance at least ten this preserves size and the distance
+bound, since distances become even and drop by at most one. For a pair
+of words at distance \(t\), let \(X=22-2t\). Write \(K_j\) for the
+degree-\(j\) elementary symmetric function in the 22 coordinate signs
+of their difference. The [Delsarte convention in Cohn and Zhao,
+Section II](https://arxiv.org/abs/1212.1913) gives
+\[
+        (X-2)(X+6)(X+10)=188+92K_1+28K_2+6K_3 .
+\]
+Each \(K_j\) has nonnegative sum over ordered pairs, a sum of squares
+of sign sums. The left side is nonpositive at every allowed off-diagonal
+value \(2,-2,-6,-10,-14,-18,-22\), and is 17920 on the diagonal.
+Thus the size is at most \(17920/188<96\). In particular 64 is optimal
+among power-of-two sizes, which include all uniform affine readings.
+Distance eleven at size 64 would give distance twelve after adding
+a parity position. The sum of unordered distances would be at least
+\(12{64\choose2}>23\cdot32^2\), impossible by counting per position.
+This proves optimality of the distance and of the maximum factor count
+at these parameters. With fewer than five factors all readings are
+affine and translation would give a linear code.
+
+### Testing improvements without a size restriction
+
+Even allowing nonuniform supports and unrestricted encoders, no
+larger code of distance ten can retain at least 54 words of any of
+the three sets. To see the exact scope, first replace the last bit
+by parity, fixing every retained word. Enumerate the even outside
+words and record, for each, the mask of old words at distance below
+ten. An admissible set of replacements has pairwise distances at
+least ten and the union of its masks is contained in the deleted set.
+
+The [integer search](replay/check_five_factor_kernel.cpp) tests the
+outside words in increasing order. After every addition keep only
+later candidates compatible with every choice so far and with mask
+union of size at most ten. Every feasible set occurs along this
+recursion because the union only grows. At every node the number
+inserted is at most the size of the union. For the three codes the
+initial lists contain 261760, 283776 and 294192 words respectively.
+At most six outside words fit and there are 864, 480 and 344 such
+six-sets. Thus an unrestricted improvement would need a more extensive
+change. The test does not assert global optimality.
+
+## How many coefficients need five factors
+
+Fix a code and arrange its 64 words in rows. Every column is balanced
+and every pair has the four patterns equally often. For a quadratic
+function \(q\) on six independent bits define the polar matrix by
+the mixed coefficients, with diagonal zero. The following criterion
+uses equality of functions on the binary cube.
+
+* A balanced two by two determinant of affine forms has polar rank
+  at most two. If the four linear parts are independent, their four
+  affine values are uniform and the determinant is one in exactly
+  six of the sixteen cases. Otherwise the alternating rank is at most
+  three and hence at most two.
+* Conversely a quadratic of polar rank two is \(L+uv\) with \(u,v\)
+  independent linear forms and \(L\) affine. Choose any basis of the
+  polar row space. In those two forms the only nonzero alternating
+  form is their polar product. Subtracting the product leaves an affine
+  function. Use the determinant with rows \((1,u),(v,L)\).
+
+Suppose some output coordinates are affine readings. Their column
+rank is at most six, since we can choose an input above the zero word
+as origin and the image has only 64 words. For rank at most five,
+enumerating the spans of five of the 22 columns shows that at most
+nine columns can lie in any such span, for each code. Every smaller
+choice extends to one of size five.
+
+For rank six, six independent such positions are an information set,
+meaning they project the code bijectively to the binary six-cube.
+Any additional input bits cause no problem. Take an affine section
+of that projection on the input space. All outputs then have degree
+at most two in the six bits and every polar rank is at most two.
+The checker tests all \({22\choose6}=74613\) choices by binary
+differences. The counts in the last three columns refer to the
+successively restricted choices.
+
+| Code | Information sets | All degrees at most two | All polar ranks at most two | Most affine outputs |
+| --- | ---: | ---: | ---: | ---: |
+| \(C_0\) | 10184 | 10184 | 10184 | 15 |
+| \(C_1\) | 4862 | 342 | 246 | 11 |
+| \(C_2\) | 3307 | 57 | 48 | 9 |
+
+The sets \((0,1,2,4,7,10)\) for \(C_0\) and \((1,2,6,7,8,11)\) for
+both other codes attain the maxima. Taking the complement of the
+last column in 22 proves the three factor counts, even with redundant
+inputs and arbitrary uniform labellings.
+
+The checker packs the optimal readings of each code into a six by
+seven matrix. As an explicit example for \(C_2\), an integer in the
+array denotes the parity of the indicated subset of the six information
+bits, with bit 6 of the mask indicating a constant one. The rows are
+\[
+\begin{pmatrix}
+64&3&12&15&64&6&6\\
+3&2&41&53&17&43&45\\
+21&36&7&54&33&58&60\\
+22&4&34&19&48&29&27\\
+25&14&16&51&0&0&0\\
+1&8&32&63&0&0&0
+\end{pmatrix}.
+\]
+For example, output zero uses rows \(0,1\) and columns \(4,5\),
+so it reads form 43 plus the product of forms 6 and 17.
+The function **layout** specifies and evaluates every minor on every
+input. The three arrays with unused cells fixed at zero have dimension
+six in 42 cells and relative density \(2^{-36}\).
+
+With fixed primes \(13,181,241,401,557,577\), take the least unused
+admissible moving prime for each column in order, restarting for each
+word. The largest moving primes are 16703, 15647 and 15647 respectively.
+The arithmetic replay counts 4011 pair coefficients directly, including
+the fifteen fixed-pair tests. It checks all 4224 output bits using the
+minor identity for five-factor indices. The finite lists witness existence.
+The density assertion uses the theorem on all prime tuples.
+
+## The next length
+
+[Brouwer's table](https://aeb.win.tue.nl/codes/binary-1.html) lists
+\(96\le A(23,10)\le150\). A uniform output beating 96 must have at
+least 128 words. Translation by a word \(w\) preserves the code exactly
+when \(w\) belongs to its translation kernel. We call such \(w\) a period.
+
+**Theorem (Restrictions at length 23).** Let \(C\) be a binary code
+of length 23 and minimum distance at least ten.
+
+1. If \(C\) is the uniform output of a quadratic Boolean map on any
+   number of independent bits and has at least 128 words, its translation
+   kernel has dimension at most one. After replacing the last bit by
+   parity of the others and translating a word to zero, every nonzero
+   period of the resulting code has weight twelve and is orthogonal
+   to every word.
+2. With translation kernel dimension at least two the maximum size for
+   such uniform quadratic outputs is 64. With dimension at least four
+   the maximum is 64 even without any encoding hypothesis.
+
+Both size bounds hold at length 22 and minimum distance nine as well.
+They leave open the existence of a 128-word five-factor example with
+trivial kernel or with a single nonzero period.
+
+**Proof.** Replace the last bit as stated, or append parity at length
+22. Distances are now even and at least ten. The operation is linear
+and injective on the code, hence also injective on its kernel with
+image in the new kernel. Translate by a word. We have an even code
+containing zero. A uniform quadratic encoding remains one under both
+operations. Its size divides a power of two.
+
+### A consequence of quadratic encoding
+
+Form the matrix \(A\) indexed by codewords whose \(u,v\) entry is one
+if \(d(u,v)\) is divisible by four and zero otherwise. On even words
+\[
+           A_{uv}=1+q(u+v)\pmod2,\qquad
+           q(z)=\sum_{i<j}z_i z_j .
+\]
+Thus a difference of two rows over the binary field is affine in the
+column word. It pulls back to a function of degree at most two on
+the uniform input cube. If nonzero it has weight at least a quarter.
+Fix all variables outside a highest-degree monomial. On the remaining
+cube the sum modulo two is one. Uniformity transfers the weight bound
+to the rows themselves.
+
+Write \(\beta\) for the density of ones and \(p_v\) for the column
+densities. Equal rows imply \(A_{uv}=1\) by the diagonal. The mean
+relative distance of two independent uniform rows therefore gives
+\[
+       (1-\beta)/4\ \le\ \mathop{\rm mean}_v 2p_v(1-p_v)
+                    \ \le\ 2\beta(1-\beta).
+\]
+In particular \(\beta\ge1/8\). Equality at \(1/8\) forces all column
+densities to be equal and the probability of equal rows to be
+\(\beta\). Then \(A_{uv}=1\) exactly on pairs of equal rows. These
+classes have equal size, so there are eight of them.
+
+### Testing a single period
+
+Suppose now that the size is at least 128. For a nonzero period of
+weight \(W\) choose one representative of each of the \(M\ge64\)
+two-word cosets. Between distinct representatives let \(a,b\) be
+the distances outside and inside the support. Necessarily
+\[
+                  a+b\ \text{is even},\qquad a+\min(b,W-b)\ge10 .
+\]
+For blocks of sizes \(n_i\) and distances \(t_i\) consider the polynomials
+\[
+ F(t)=\sum_j c_j\prod_i K_{j_i}(t_i;n_i),\qquad
+ K_l(x;n)=\sum_{h=0}^l(-1)^h{x\choose h}{n-x\choose l-h}.
+\]
+With all \(c_j\ge0\), the sum of \(F\) over ordered representative
+pairs is at least \(c_0M^2\). For each product choose coordinate
+subsets of the specified sizes in each block. Summing its character
+expansion gives a sum of squares, as in the length-22 argument.
+
+The integer coefficients in **bound23** of the
+[checker](replay/check_five_factor_codes.py) satisfy
+\[
+       F(a,b)+B(b\bmod 2)\le0\quad\text{off the diagonal},
+       \qquad F(0,0)<64c_0+24B.
+\]
+The following are all the tests, with the slack in the strict inequality.
+
+| \(W\) | \(B\) | \(c_0\) | Admissible profiles | Slack |
+| ---: | ---: | ---: | ---: | ---: |
+| 10 | 0 | 78 | 37 | 384 |
+| 12 | 10 | 53 | 34 | 48 |
+| 14 | 0 | 6 | 28 | 128 |
+| 16 | 10 | 4 | 21 | 16 |
+| 18 | 0 | 1 | 15 | 32 |
+| 20 | 0 | 34 | 10 | 176 |
+| 22 | 0 | 6 | 5 | 144 |
+
+For \(B=0\) summation gives an immediate contradiction. For \(B>0\)
+the parity of intersection with the period is constant on each coset.
+If it varies, each value occurs on at least a quarter of the cosets
+by the quadratic weight bound applied to both values. At least \(3/8\)
+of ordered pairs then have odd \(b\). Summing forces
+\(MF(0,0)\ge M^2(c_0+3B/8)\), again impossible. Consequently all
+words are orthogonal to the period, since zero is present.
+
+### Ruling out weight sixteen
+
+Here the outside seven positions are even. No two representatives
+can agree there, since \(\min(b,16-b)\le8\). Thus \(M=64\) and the
+projections give every even seven-bit word. From any representative
+the outside distances \(2,4,6\) occur \(21,35,7\) times. Put
+\(T=8-b\), even with \(|T|\le a-2\) for distinct representatives.
+Let \(r,u,v\) be the mean numbers per row in the cases
+\((a,|T|)=(4,0),(6,2),(6,0)\), respectively. Write \(s=3u+4v\).
+
+Sum over the second representative and average over the first.
+The mean row sum of \(T^2\) is at least \(4M\), since \(T\) is half
+the sum of the sixteen inside signs and its square has constant
+term four and nonnegative character coefficients. The mean row sum
+of \((7-2a)T^2\) is nonnegative by multiplying by the outside sign sum.
+Counting the allowed values gives
+\[
+      316-4(r+s)\ge256,\qquad -252+4r+20s\ge0.
+\]
+Indeed the two constant terms here are \(64+35\cdot4+7\cdot16\)
+and \(7\cdot64-35\cdot4-5\cdot7\cdot16\). Hence \(r+s\le15\)
+and \(r+5s\ge63\), giving \(r\le3\).
+
+Complementing all inside positions preserves distance modulo four,
+since \(b\) is even. The cases divisible by four are the diagonal
+coset and those counted by \(r,u\). It follows that
+\[
+     64\beta=1+r+u\le1+r+(15-r)/3\le8 .
+\]
+Equality is necessary, so \(r=3,u=4,v=0\). The eight equal-row
+classes each consist of eight whole cosets. Within each class the
+eight outside words have minimum distance at least four, since
+\(a=2\) forces total distance ten. Their unordered distance sum is
+at least \(4{8\choose2}=112\) and at most \(7\cdot4^2=112\).
+Every pair must therefore have outside distance four, contradicting
+\(u=4\).
+
+### Ruling out two independent periods
+
+The three nonzero periods in a two-space must all have weight twelve.
+Grouping positions by their two generator bits \(00,10,01,11\)
+gives block sizes \(5,6,6,6\), since each pair of nonzero block sizes
+sums to twelve. Take \(M=|C|/4\ge32\) representatives. In each
+distance profile \(t=(a,b,c,e)\) the sum is even and \(b,c,e\) have
+the same parity by orthogonality. Complementing none or two of the
+last three blocks gives four distances between cosets. All must be
+at least ten off the diagonal. Let \(h(t)\) count those divisible
+by four with multiplicities. Each distance occurs four times in the
+corresponding ordered coset pair, so
+\(\sum h=4\beta M^2\ge M^2/2\).
+
+The last coefficient list in **bound23** has \(c_0=83\). On all
+63 admissible off-diagonal profiles it gives \(F(t)+24h(t)\le0\),
+while \(F(0)+24h(0)=32\cdot83+16\cdot24-32\). Summing gives
+\((83+12)M^2\le M(F(0)+24h(0))\), impossible. This proves the
+quadratic exclusion, including every uniform affine restriction with
+minors of order at most two.
+
+### Four independent periods without an encoding assumption
+
+Choose a four-dimensional subspace \(K\) of periods. The
+[coset checker](replay/check_five_factor_kernel.cpp) tests whether
+five cosets of \(K\) can coexist. Write the nonzero weights of its
+generator map as \(10+2h_u\) for \(0\ne u\in\mathbb F_2^4\).
+If \(m\) columns are zero then
+\[
+  \sum_{u\ne0} h_u=(8(23-m)-150)/2,\qquad
+  m_i=\frac{10-2\sum_{u\ne0}h_u(-1)^{i\cdot u}}8
+                  \quad(i\ne0).
+\]
+Here \(m_i\) is the multiplicity of column \(i\). Each nonzero
+column contributes eight times to the weight sum. The second formula
+follows by summing the weights against the indicated character,
+which gives \(-8m_i\).
+
+Choose basis messages successively maximizing \(h_u\) outside the
+span so far. The checker enumerates all compositions subject to
+these upper bounds, discards nonintegral or negative multiplicities
+and removes changes of basis using the 20160 ordered bases. This gives
+519 types, with coordinates sorted by column type.
+
+Translate one coset to zero. Each even coset has a unique representative
+zero at the four pivot positions. One more position fixes parity, so
+the representatives are linearly indexed by 18 bits. Keep nonzero
+cosets of minimum weight at least ten. Two kept cosets are compatible
+exactly when their sum is kept. To choose the second coset we may
+permute positions in each equal-column block to sort its representative
+there, fixing \(K\). For each such choice search its compatible
+neighbours for three mutually compatible cosets. This is equivalent
+to fitting five cosets including zero. Across the 519 types the totals
+are 5607866 kept cosets, 550396 choices of second coset and 43136592
+neighbour incidences. There is no triangle. Thus at most four cosets,
+or 64 words, fit.
+
+Both bounds are attained. Six binary generator rows in the same
+integer convention are
+\[
+  7989669,\quad8286662,\quad8356344,\quad8388096,\quad4372884,\quad5102836 .
+\]
+The first four generate \(K\). The last two represent compatible
+nonzero cosets, so including their sum gives 64 words. This linear
+map is also quadratic in the degree-at-most-two convention.
+Puncturing gives the stated length-22 example.
+
+## Reproduction
+
+Run at the repository root with assertions enabled. The Python check
+uses only the standard library unless prime counts are requested.
+The separate C++ search checks the two finite exclusions involving
+unrestricted encoders.
+
+~~~sh
+python3 research/combinatorics/replay/check_five_factor_codes.py
+mkdir -p .scratch
+g++ -std=c++17 -O3 -march=native -Wall -Wextra \
+  research/combinatorics/replay/check_five_factor_kernel.cpp \
+  -o .scratch/check_five_factor_kernel
+.scratch/check_five_factor_kernel
+sage -python research/combinatorics/replay/check_five_factor_codes.py --primes
+~~~
+
+For the 192 prime witnesses replace **--primes** with **--csv** and
+a fresh output path. Each row gives the code number, the six-bit
+information mask, the fixed and moving primes, the 22 indices and
+the corresponding bits in position order. The SageMath 10.9 replay
+uses [the form construction](../../unpublished/universal-binary-codes/verify.py)
+and [the lattice counter](../arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp)
+compiled with GCC 13.3. The CSV has SHA-256
+~~~
+afe51b05c9480bcb891e4db1c8f78d9131f1ddd7902f917dc8b9395918c9e8ab
+~~~
+
+These are internal finite checks. The prime law and the asymptotic
+existence proofs do not follow from the finite lists. The comparisons
+with published codes do not settle priority or improve the unrestricted
+table entries.

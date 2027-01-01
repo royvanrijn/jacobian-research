@@ -204485,6 +204485,217 @@
           "external_review": false,
           "review_status": "internal_only",
           "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/FIVE_FACTOR_CODES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "COMB-FIVE-ASYMPTOTIC",
+          "title": "Asymptotically good nonlinear codes with five prime factors",
+          "scope": "Concatenating a positive-dimensional linear [N,K,D] code over the field of 256 elements with Nordstrom–Robinson gives a nonlinear binary code of length 16N, size 2^(8K) and distance at least 6D. Direct systematic quadratic constructions of full binary span attain every rate 0<R<1−H₂(δ) for fixed 0<δ<1/2. Both constructions admit uniform readings by minors of order at most two under affine restrictions. For systematic parity coordinates given by linear forms plus edge products, the largest dimension of a linear subspace in the difference set is the maximum order of an induced bipartite subgraph on the message coordinates. The full-span family uses 2√n+O(1) primes and codimension n−k+O(√n). Positive rate and relative distance require codimension at least linear in length.",
+          "proof_type": "written",
+          "verification_note": "The asymptotic claims follow from counting and an affine substitution in the simultaneous minors theorem. The graph formula concerns the specified systematic monomial family.",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FACTOR_CODES.md",
+              "sha256": "7859834470e0af1f722f556f31f66e1e87ea6278a3a37878024f591d094dd69a",
+              "locator": "Concatenation, Direct construction, Linear subspaces of the difference set"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Minimum distance",
+              "sense": "upper",
+              "domain": "Uniform length n codes of size 2^k from affine restrictions of codimension e with k>0 and minors of order at most two",
+              "units": "bits",
+              "expression": "(e+1) floor(4n/k)"
+            },
+            {
+              "quantity": "Number of inequivalent codes",
+              "sense": "lower",
+              "domain": "Full-span systematic five-factor family, k=floor(Rn), 0<R<1−H₂(δ), 0<δ<1/2, minimum distance at least ceil(δn)",
+              "units": "isometry classes",
+              "expression": "(1−o(1)) 2^(k(n−k))/(2^n n!)"
+            },
+            {
+              "quantity": "Minimum distance",
+              "sense": "lower",
+              "domain": "Nordstrom–Robinson concatenation of a linear [N,K,D] outer code over the field of 256 elements with K>0",
+              "units": "bits",
+              "expression": "6D"
+            },
+            {
+              "quantity": "Achievable asymptotic rate",
+              "sense": "lower",
+              "domain": "Supremum for full-span nonlinear binary codes of relative distance at least δ, 0<δ<1/2, in the affine minor model with at most five factors",
+              "units": "bits per position",
+              "expression": "1−H₂(δ)"
+            },
+            {
+              "quantity": "Largest dimension of a linear subspace in the difference set",
+              "sense": "exact",
+              "domain": "Systematic binary encoders with parity bits equal to linear forms plus one edge product of the message graph",
+              "units": "dimensions",
+              "expression": "maximum number of vertices inducing a bipartite graph"
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_five_factor_codes.py",
+          "artifact_hash": "sha256:5e7aad5a8b2de97febcdfc19f83877ccbd7bc418363c467d874bc3a2437e564a",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "combinatorics/FIVE_FACTOR_CODES.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_five_factor_codes.py",
+            "combinatorics/replay/check_five_factor_kernel.cpp",
+            "../unpublished/universal-binary-codes/verify.py",
+            "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp"
+          ],
+          "id": "COMB-FIVE-22",
+          "title": "Three inequivalent binary codes of length 22 and distance ten",
+          "scope": "Three binary codes of length 22, size 64 and minimum distance ten have respective ranks 9, 10 and 11 and translation kernel dimensions 3, 1 and 0. With at most five prime factors per reading the minimum numbers of five-factor readings for these codes are respectively 7, 11 and 13. At this length and size ten is the optimal distance and the binary linear upper bound is nine. At distance ten the maximum power-of-two size is 64. No larger code of distance ten retains at least 54 words of any of the three codes.",
+          "proof_type": "written with finite checks",
+          "verification_note": "The Python checker tests the three binary constructions and the obstructions to using fewer five-factor readings. The arithmetic realization uses the simultaneous minors theorem. The size matches the unrestricted lower record. No unrestricted size optimum or classification of all codes is claimed.",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FACTOR_CODES.md",
+              "sha256": "7859834470e0af1f722f556f31f66e1e87ea6278a3a37878024f591d094dd69a",
+              "locator": "Three codes at length 22, How many coefficients need five factors"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Maximum number of outside words",
+              "sense": "exact",
+              "domain": "Even length-22 codes of distance at least ten containing at least 54 words of any one displayed code, relative to that code",
+              "units": "words",
+              "value": 6
+            },
+            {
+              "quantity": "Least possible maximum factor count",
+              "sense": "exact",
+              "domain": "Binary length 22, 64 words and distance ten in the uniform affine minor model",
+              "units": "prime factors",
+              "value": 5
+            },
+            {
+              "quantity": "Optimal minimum distance",
+              "sense": "exact",
+              "domain": "Binary length 22 and 64 words",
+              "units": "bits",
+              "value": 10
+            },
+            {
+              "quantity": "Optimal minimum distance",
+              "sense": "upper",
+              "domain": "Binary linear length 22 and dimension six",
+              "units": "bits",
+              "value": 9
+            },
+            {
+              "quantity": "Maximum power-of-two code size",
+              "sense": "exact",
+              "domain": "Binary length 22 and minimum distance at least ten",
+              "units": "words",
+              "value": 64
+            },
+            {
+              "quantity": "Least number of five-factor readings",
+              "sense": "exact",
+              "domain": "The displayed binary (22,64,10) code of rank 9 in the affine minor model with at most five factors per index",
+              "units": "coordinates",
+              "value": 7
+            },
+            {
+              "quantity": "Least number of five-factor readings",
+              "sense": "exact",
+              "domain": "The displayed binary (22,64,10) code of rank 10 in the affine minor model with at most five factors per index",
+              "units": "coordinates",
+              "value": 11
+            },
+            {
+              "quantity": "Least number of five-factor readings",
+              "sense": "exact",
+              "domain": "The displayed binary (22,64,10) code of rank 11 in the affine minor model with at most five factors per index",
+              "units": "coordinates",
+              "value": 13
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "combinatorics/replay/check_five_factor_kernel.cpp",
+              "sha256": "3f7c555f4db656872a7c4d47bcb45ccf9765f5971f2c115735ea5906924e0f31"
+            },
+            {
+              "path": "../unpublished/universal-binary-codes/verify.py",
+              "sha256": "bc745f26244482ea37587871507af32a494ad511d63daa83bc2c88aa5e2850b6"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
+              "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe"
+            }
+          ]
+        },
+        {
+          "checker": "combinatorics/replay/check_five_factor_kernel.cpp",
+          "artifact_hash": "sha256:3f7c555f4db656872a7c4d47bcb45ccf9765f5971f2c115735ea5906924e0f31",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "combinatorics/FIVE_FACTOR_CODES.md",
+          "state": "proved",
+          "evidence": [
+            "combinatorics/replay/check_five_factor_kernel.cpp",
+            "combinatorics/replay/check_five_factor_codes.py"
+          ],
+          "id": "COMB-FIVE-23",
+          "title": "Translation kernels at length 23 and distance ten",
+          "scope": "The maximum size of a binary length-23 code with minimum distance at least ten and translation kernel of dimension at least four is exactly 64. For uniform quadratic outputs dimension at least two already gives this maximum. With 128 or more such words, the even code after parity replacement and translation to contain zero has only weight-twelve nonzero periods, orthogonal to the code. The size bounds also hold at length 22 and distance nine.",
+          "proof_type": "written with finite checks",
+          "verification_note": "The C++ checker excludes five mutually compatible cosets of an even four-dimensional kernel and supplies a witness for 64 words. The Python checker verifies integer inequalities on 213 block profiles. The written reduction handles codes of either parity and larger translation kernels. No unrestricted length-23 upper bound of 64 follows.",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FACTOR_CODES.md",
+              "sha256": "7859834470e0af1f722f556f31f66e1e87ea6278a3a37878024f591d094dd69a",
+              "locator": "The next length"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Maximum size of a uniformly quadratically encoded binary code",
+              "sense": "exact",
+              "domain": "Length 23 with minimum distance at least ten or length 22 with minimum distance at least nine, translation kernel dimension at least two",
+              "units": "words",
+              "value": 64
+            },
+            {
+              "quantity": "Maximum size of a binary code",
+              "sense": "exact",
+              "domain": "Length 23, minimum distance at least ten and translation kernel of dimension at least four",
+              "units": "words",
+              "value": 64
+            }
+          ],
+          "additional_checkers": [
+            {
+              "path": "combinatorics/replay/check_five_factor_codes.py",
+              "sha256": "5e7aad5a8b2de97febcdfc19f83877ccbd7bc418363c467d874bc3a2437e564a"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
           "canonical_source": "combinatorics/THETA_GRAPH.md",
           "state": "proved",
           "evidence": [],
@@ -208414,6 +208625,9 @@
         "For uniform sets of N=2^k words of unrestricted finite length, the separate worst-case costs in this affine minor model have orders N for total primes and √(N/k) for factors per reading. At the second scale the required logarithm of the prime count has order √(Nk). Prime heights, selection densities and running times are separate questions.",
         "The Nordstrom–Robinson code has 256 words, the maximum at length 16 and distance six. It exceeds the linear bound. An affine restriction of an 8 by 3 or 6 by 4 matrix reads the uniform code with at most five prime factors per index, optimal in the minor model.",
         "For Gray images over ℤ/4ℤ the number of odd generator entries in a column determines its least minor order in the given digits. For odd d≥5 and n=2^d the optimal maximum orders over free bases are (d+1)/2 for Kerdock and 3 for the Preparata-like dual. Separately, the total numbers of primes have optimal orders d and √n.",
+        "With five prime factors per index, concatenation gives asymptotically good nonlinear codes. Direct quadratic constructions of full binary span attain every rate below the binary Gilbert–Varshamov rate for fixed relative distance between zero and one half.",
+        "At length 22 three inequivalent codes of size 64 and distance ten match the unrestricted lower record and exceed the linear distance bound of nine. With five factors allowed, the ranks 9, 10 and 11 examples require 7, 11 and 13 five-factor readings respectively.",
+        "At binary length 23 and distance at least ten, 64 words is the exact maximum if the translation kernel has dimension at least four. For uniform quadratic outputs, dimension at least two suffices.",
         "Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.",
         "Direct four-vertex Pfaffian checks on one fixed subset per bit obey a dimension-distance obstruction to expansion. Two-term equalities between different readings of the same bit permit expanding check graphs. The degree-four lift after merging gives rate at least 1/4, relative distance above 1/128 and linear-time correction of a fixed fraction with high probability. No efficiency estimate for finding a prescribed message prime.",
         "When the first bit vanishes identically, the next bit reads every binary linear code directly. Every output belongs to the code, and selection by two adjacencies gives uniform words on three quarters of admissible primes. This is optimal for the parity code under selection by rows and fixed congruences.",
@@ -589665,6 +589879,24 @@
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
         "next_action": "Reconstruct (5)–(9) from the two individual recurrences and check the integral block specialization and change of basis in (10)–(11)."
+      },
+      {
+        "id": "SRC-COMB-FIVE-KERNEL-TEST",
+        "title": "Compatibility test for five cosets at length 23",
+        "scope": "For even binary four-dimensional subspaces of length 23 and minimum distance at least ten, no five distinct even cosets have pairwise distance at least ten. The enumeration also finds a pair of nonzero cosets compatible with each other and with zero.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "exact_certificate",
+        "sources": [
+          {
+            "path": "combinatorics/replay/check_five_factor_kernel.cpp",
+            "sha256": "3f7c555f4db656872a7c4d47bcb45ccf9765f5971f2c115735ea5906924e0f31",
+            "locator": "Four-dimensional kernel enumeration and coset compatibility test in main and its callees"
+          }
+        ]
       }
     ],
     "implications": [
@@ -901696,6 +901928,52 @@
         "assessment": "The carry has polar rank 2⌊w/2⌋. A sum of products gives the upper bound, and an affine space of zeros forced by a kernel vector gives the converse. Use the affine hyperplane of Kerdock residue columns and a basis of affine planes with at most four incidences per point for the extended Hamming residue. Compare shared matrix constructions with lower bounds on the matrix size and use the simultaneous minors theorem."
       },
       {
+        "id": "RULE-COMB-FIVE-ASYMPTOTIC",
+        "premises": [
+          "COMB-UBC-MINORS",
+          "COMB-UBC-OCTACODE"
+        ],
+        "conclusion": "COMB-FIVE-ASYMPTOTIC",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/FIVE_FACTOR_CODES.md",
+          "sha256": "7859834470e0af1f722f556f31f66e1e87ea6278a3a37878024f591d094dd69a",
+          "locator": "Concatenation, Direct construction, Linear subspaces of the difference set"
+        },
+        "assessment": "Binary expansion of the outer encoder preserves affinity and a nonzero symbol projection recovers the whole inner code. In the direct construction count the possible quadratic differences before averaging over the linear coefficients. On a linear subspace of differences, independent systematic positions force a bipartition of their induced graph."
+      },
+      {
+        "id": "RULE-COMB-FIVE-22",
+        "premises": [
+          "COMB-UBC-MINORS"
+        ],
+        "conclusion": "COMB-FIVE-22",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/FIVE_FACTOR_CODES.md",
+          "sha256": "7859834470e0af1f722f556f31f66e1e87ea6278a3a37878024f591d094dd69a",
+          "locator": "Three codes at length 22, How many coefficients need five factors"
+        },
+        "assessment": "Use the explicit order-one and order-two readings and the finite checks of the code invariants and of possible affine coordinates. Combine the size and distance comparisons with the affine minor law for the arithmetic interpretation."
+      },
+      {
+        "id": "RULE-COMB-FIVE-23",
+        "premises": [
+          "SRC-COMB-FIVE-KERNEL-TEST"
+        ],
+        "conclusion": "COMB-FIVE-23",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/FIVE_FACTOR_CODES.md",
+          "sha256": "7859834470e0af1f722f556f31f66e1e87ea6278a3a37878024f591d094dd69a",
+          "locator": "The next length"
+        },
+        "assessment": "Parity extension after puncturing preserves size and a four-dimensional translation subgroup. For this subgroup a code is a union of cosets, and the compatibility check bounds their number by four. For quadratic outputs the density of distances divisible by four and split character inequalities exclude two independent periods at size 128 or larger. A six-dimensional linear example attains both bounds."
+      },
+      {
         "id": "RULE-ARITH-LEHMER-E8-SHARING",
         "premises": [
           "EXT-ARITH-LEHMER-DAVIDSON",
@@ -1065541,13 +1065819,14 @@
             "https://www.codetables.de/BKLC/BKLC.php?q=2&n=46&k=16",
             "https://www.codetables.de/BKLC/BKLC.php?q=2&n=48&k=17",
             "https://www.codetables.de/BKLC/BKLC.php?q=2&n=52&k=18",
-            "https://www.codetables.de/BKLC/BKLC.php?q=2&n=35&k=17"
+            "https://www.codetables.de/BKLC/BKLC.php?q=2&n=35&k=17",
+            "https://www.codetables.de/BKLC/BKLC.php?q=2&n=22&k=6"
           ],
           "local_sources": [],
           "verification": "source_read",
           "resource_type": "database",
           "title_status": "source_title",
-          "verification_basis": "Read the binary entries at each lower endpoint plus one. The entry for [52,18] follows from the one for [35,17], which cites Jaffe. The preprint behind this latter entry was not inspected.",
+          "verification_basis": "Read the binary entries at each lower endpoint plus one. The entry for [52,18] follows from the one for [35,17], which cites Jaffe. The preprint behind this latter entry was not inspected. The [22,6] entry gives both bounds nine. The five-factor note proves the upper bound directly.",
           "uses": [
             {
               "path": "../unpublished/universal-binary-codes/main.tex",
@@ -1065563,6 +1065842,14 @@
               "role": "context",
               "nodes": [
                 "COMB-BINARY-MARKER-TABLE"
+              ]
+            },
+            {
+              "path": "combinatorics/FIVE_FACTOR_CODES.md",
+              "locator": "Three codes at length 22, binary [22,6] distance table",
+              "role": "context",
+              "nodes": [
+                "COMB-FIVE-22"
               ]
             }
           ]
@@ -1068309,6 +1068596,15 @@
               "nodes": [
                 "COMB-UBC-OCTACODE"
               ]
+            },
+            {
+              "path": "combinatorics/FIVE_FACTOR_CODES.md",
+              "locator": "Parameter comparisons and The next length, Krawtchouk convention",
+              "role": "context",
+              "nodes": [
+                "COMB-FIVE-22",
+                "COMB-FIVE-23"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1068434,6 +1068730,127 @@
           "resource_type": "paper",
           "title_status": "source_title",
           "verification_basis": "The discussion of Corollary 1 treats minimum-weight bases for binary Reed–Muller codes by the Plotkin construction. Row weight alone does not bound the number of basis vectors through each coordinate. The manuscript proves that bound directly."
+        },
+        {
+          "id": "REF-FIVE-BERGER-MUNOZ",
+          "title": "Method and apparatus for concatenated punctured encoding and decoding of a communications signal",
+          "citation": "H. Berger and M. Munoz, US20030221156A1, 2003.",
+          "identifiers": {},
+          "urls": [
+            "https://patents.google.com/patent/US20030221156A1/en"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "webpage",
+          "title_status": "source_title",
+          "verification_basis": "Paragraph 0034 and Figure 2 give a finite Reed–Solomon and Nordstrom–Robinson concatenation prior to puncturing.",
+          "uses": [
+            {
+              "path": "combinatorics/FIVE_FACTOR_CODES.md",
+              "locator": "Concatenation, finite Reed–Solomon precedent",
+              "role": "context",
+              "nodes": [
+                "COMB-FIVE-ASYMPTOTIC"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-FIVE-GRS",
+          "title": "Essential Coding Theory",
+          "citation": "V. Guruswami, A. Rudra and M. Sudan, draft of 31 January 2022.",
+          "identifiers": {},
+          "urls": [
+            "https://cse.buffalo.edu/faculty/atri/courses/coding-theory/book/prev-ver/web-coding-book-Jan31-2022.pdf"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "book",
+          "title_status": "source_title",
+          "verification_basis": "Theorem 4.2.1 gives the comparison rate. The note counts the short differences of a specific nonlinear family.",
+          "uses": [
+            {
+              "path": "combinatorics/FIVE_FACTOR_CODES.md",
+              "locator": "Direct construction, Gilbert–Varshamov rate",
+              "role": "context",
+              "nodes": [
+                "COMB-FIVE-ASYMPTOTIC"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-FIVE-OSTERGARD",
+          "title": "Two New Four-Error-Correcting Binary Codes",
+          "citation": "P. R. J. Östergård, Designs, Codes and Cryptography 36 (2005), 327–329.",
+          "identifiers": {},
+          "urls": [
+            "https://link.springer.com/article/10.1007/s10623-004-1723-3"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "The publisher abstract states the length, cardinality and dimension-three coset structure. Only the abstract is used.",
+          "uses": [
+            {
+              "path": "combinatorics/FIVE_FACTOR_CODES.md",
+              "locator": "Three codes at length 22, kernel comparison",
+              "role": "context",
+              "nodes": [
+                "COMB-FIVE-22"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-FIVE-BROUWER",
+          "title": "Table of general binary codes",
+          "citation": "A. E. Brouwer, Small binary codes, Table 1.",
+          "identifiers": {},
+          "urls": [
+            "https://aeb.win.tue.nl/codes/binary-1.html"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "database",
+          "title_status": "source_title",
+          "verification_basis": "Read the distance-ten entries at lengths 22 and 23 for unrestricted benchmarks.",
+          "uses": [
+            {
+              "path": "combinatorics/FIVE_FACTOR_CODES.md",
+              "locator": "Three codes at length 22 and The next length",
+              "role": "context",
+              "nodes": [
+                "COMB-FIVE-22",
+                "COMB-FIVE-23"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-FIVE-LEAPS",
+          "title": "Binary codes A(22,10)",
+          "citation": "Leaps in Bounds, binary codes, length 22 and distance ten.",
+          "identifiers": {},
+          "urls": [
+            "https://leapsinbounds.org/constants/binary-code-22-10/"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "database",
+          "title_status": "source_title",
+          "verification_basis": "The entry gives the lower bound 64 and upper bound 84. The note proves a separate power-of-two optimum.",
+          "uses": [
+            {
+              "path": "combinatorics/FIVE_FACTOR_CODES.md",
+              "locator": "Three codes at length 22, unrestricted record",
+              "role": "context",
+              "nodes": [
+                "COMB-FIVE-22"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1462690,6 +1463107,102 @@
           "dependencies": [],
           "statements": [],
           "explanation": "Finite combinatorial checks for simultaneous two-primary tables. Run python3 arithmetic/hecke-slice-profiles/replay/check_sha_tables.py from research."
+        },
+        {
+          "path": "combinatorics/FIVE_FACTOR_CODES.md",
+          "sha256": "7859834470e0af1f722f556f31f66e1e87ea6278a3a37878024f591d094dd69a",
+          "role": "proof",
+          "claims": [
+            "COMB-FIVE-ASYMPTOTIC",
+            "COMB-FIVE-22",
+            "COMB-FIVE-23"
+          ],
+          "dependencies": [
+            "COMB-UBC-MINORS",
+            "COMB-UBC-OCTACODE",
+            "SRC-COMB-FIVE-KERNEL-TEST"
+          ],
+          "gaps": [],
+          "explanation": "Five-factor readings of asymptotically good nonlinear codes, a difference-set criterion, three optimal-distance examples of length 22 and a length-23 bound under a kernel hypothesis.",
+          "statements": [
+            {
+              "locator": "Proposition (Concatenation).** A linear \\([N,K,D]\\) outer code over",
+              "kind": "proposition",
+              "line": 37,
+              "title": "Proposition (Concatenation).** A linear \\([N,K,D]\\) outer code over",
+              "nodes": [
+                "COMB-FIVE-ASYMPTOTIC"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Full span with five factors).** Fix \\(0<\\delta<1/2\\) and",
+              "kind": "theorem",
+              "line": 83,
+              "title": "Theorem (Full span with five factors).** Fix \\(0<\\delta<1/2\\) and",
+              "nodes": [
+                "COMB-FIVE-ASYMPTOTIC"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Bipartite induced subgraphs).** For the systematic",
+              "kind": "proposition",
+              "line": 173,
+              "title": "Proposition (Bipartite induced subgraphs).** For the systematic",
+              "nodes": [
+                "COMB-FIVE-ASYMPTOTIC"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Three systematic codes).** The following codes have length",
+              "kind": "theorem",
+              "line": 207,
+              "title": "Theorem (Three systematic codes).** The following codes have length",
+              "nodes": [
+                "COMB-FIVE-22"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Restrictions at length 23).** Let \\(C\\) be a binary code",
+              "kind": "theorem",
+              "line": 446,
+              "title": "Theorem (Restrictions at length 23).** Let \\(C\\) be a binary code",
+              "nodes": [
+                "COMB-FIVE-23"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_five_factor_codes.py",
+          "sha256": "5e7aad5a8b2de97febcdfc19f83877ccbd7bc418363c467d874bc3a2437e564a",
+          "role": "evidence",
+          "claims": [
+            "COMB-FIVE-22",
+            "COMB-FIVE-23"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Verify the three length-22 codes, their arithmetic readings and optimal costs, and the length-23 split polynomial inequalities.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/replay/check_five_factor_kernel.cpp",
+          "sha256": "3f7c555f4db656872a7c4d47bcb45ccf9765f5971f2c115735ea5906924e0f31",
+          "role": "evidence",
+          "claims": [
+            "COMB-FIVE-22"
+          ],
+          "dependencies": [
+            "SRC-COMB-FIVE-KERNEL-TEST"
+          ],
+          "gaps": [],
+          "explanation": "Enumerate possible even four-dimensional translation subgroups and test whether five cosets fit. Check all local changes through ten deletions at length 22.",
+          "statements": []
         }
       ]
     },

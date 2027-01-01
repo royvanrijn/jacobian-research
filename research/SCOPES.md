@@ -134328,6 +134328,12 @@ The Nordstrom–Robinson code has 256 words, the maximum at length 16 and distan
 
 For Gray images over ℤ/4ℤ the number of odd generator entries in a column determines its least minor order in the given digits. For odd d≥5 and n=2^d the optimal maximum orders over free bases are (d+1)/2 for Kerdock and 3 for the Preparata-like dual. Separately, the total numbers of primes have optimal orders d and √n.
 
+With five prime factors per index, concatenation gives asymptotically good nonlinear codes. Direct quadratic constructions of full binary span attain every rate below the binary Gilbert–Varshamov rate for fixed relative distance between zero and one half.
+
+At length 22 three inequivalent codes of size 64 and distance ten match the unrestricted lower record and exceed the linear distance bound of nine. With five factors allowed, the ranks 9, 10 and 11 examples require 7, 11 and 13 five-factor readings respectively.
+
+At binary length 23 and distance at least ten, 64 words is the exact maximum if the translation kernel has dimension at least four. For uniform quadratic outputs, dimension at least two suffices.
+
 Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.
 
 Direct four-vertex Pfaffian checks on one fixed subset per bit obey a dimension-distance obstruction to expansion. Two-term equalities between different readings of the same bit permit expanding check graphs. The degree-four lift after merging gives rate at least 1/4, relative distance above 1/128 and linear-time correction of a fixed fraction with high probability. No efficiency estimate for finding a prescribed message prime.
@@ -135967,6 +135973,48 @@ The rank-four weights give a strict comparison at every positively charged verte
 **Current blockers:** none in declared routes.
 
 **Verification limits:** The lower bounds for minor order concern the specified generator digits. The total prime bounds use a separate optimization. The family names refer to quaternary generators and their duals with the indicated binary residues. The Preparata-like family is the Gray image of the quaternary dual. The checks include all message and column pairs through four symbols, the plane bases through dimension ten and the two binary codes of length 64.
+
+### COMB-FIVE-ASYMPTOTIC
+
+[Asymptotically good nonlinear codes with five prime factors](combinatorics/FIVE_FACTOR_CODES.md)
+
+**Exact scope:** Concatenating a positive-dimensional linear [N,K,D] code over the field of 256 elements with Nordstrom–Robinson gives a nonlinear binary code of length 16N, size 2^(8K) and distance at least 6D. Direct systematic quadratic constructions of full binary span attain every rate 0<R<1−H₂(δ) for fixed 0<δ<1/2. Both constructions admit uniform readings by minors of order at most two under affine restrictions. For systematic parity coordinates given by linear forms plus edge products, the largest dimension of a linear subspace in the difference set is the maximum order of an induced bipartite subgraph on the message coordinates. The full-span family uses 2√n+O(1) primes and codimension n−k+O(√n). Positive rate and relative distance require codimension at least linear in length.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The asymptotic claims follow from counting and an affine substitution in the simultaneous minors theorem. The graph formula concerns the specified systematic monomial family.
+
+### COMB-FIVE-22
+
+[Three inequivalent binary codes of length 22 and distance ten](combinatorics/FIVE_FACTOR_CODES.md)
+
+**Exact scope:** Three binary codes of length 22, size 64 and minimum distance ten have respective ranks 9, 10 and 11 and translation kernel dimensions 3, 1 and 0. With at most five prime factors per reading the minimum numbers of five-factor readings for these codes are respectively 7, 11 and 13. At this length and size ten is the optimal distance and the binary linear upper bound is nine. At distance ten the maximum power-of-two size is 64. No larger code of distance ten retains at least 54 words of any of the three codes.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The Python checker tests the three binary constructions and the obstructions to using fewer five-factor readings. The arithmetic realization uses the simultaneous minors theorem. The size matches the unrestricted lower record. No unrestricted size optimum or classification of all codes is claimed.
+
+### COMB-FIVE-23
+
+[Translation kernels at length 23 and distance ten](combinatorics/FIVE_FACTOR_CODES.md)
+
+**Exact scope:** The maximum size of a binary length-23 code with minimum distance at least ten and translation kernel of dimension at least four is exactly 64. For uniform quadratic outputs dimension at least two already gives this maximum. With 128 or more such words, the even code after parity replacement and translation to contain zero has only weight-twelve nonzero periods, orthogonal to the code. The size bounds also hold at length 22 and distance nine.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The C++ checker excludes five mutually compatible cosets of an even four-dimensional kernel and supplies a witness for 64 words. The Python checker verifies integer inequalities on 213 block profiles. The written reduction handles codes of either parity and larger translation kernels. No unrestricted length-23 upper bound of 64 follows.
 
 ### COMB-THETA-NONZERO-LAWS
 
