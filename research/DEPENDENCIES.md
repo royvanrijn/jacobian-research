@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 25276 claim/source nodes, 19866 implication rules and 157 documented equivalence components. conditional: 312; falsified: 55; open: 1057; proved: 23852.
+The graph contains 25282 claim/source nodes, 19871 implication rules and 157 documented equivalence components. conditional: 312; falsified: 55; open: 1058; proved: 23857.
 
-The complete endpoint inventory contains 1271 records. Curated topic obligation lists omit 162 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 1272 records. Curated topic obligation lists omit 162 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -38,10 +38,10 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Dixmier and Weyl algebras | 33 | 8 | 2 | 23 | 1 | 11 |
 | Meridional rank | 26 | 3 | 3 | 20 | 4 | 4 |
 | Arithmetic fibres, discriminants and restricted-prime sums | 713 | 156 | 3 | 554 | 72 | 341 |
-| Combinatorics | 26 | 0 | 4 | 22 | 3 | 11 |
+| Combinatorics | 27 | 0 | 4 | 23 | 3 | 12 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
 | Set theory and determinacy | 6 | 0 | 0 | 6 | 0 | 3 |
-| **Distinct endpoints** | 1271 | 320 | 34 | 917 | 162 | 517 |
+| **Distinct endpoints** | 1272 | 320 | 34 | 918 | 162 | 518 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -15316,7 +15316,7 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
-**Computed obligation progress:** 3 falsified; 19 open.
+**Computed obligation progress:** 3 falsified; 20 open.
 
 Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.
 
@@ -15345,6 +15345,8 @@ At the optimal common width of 18, the fixed pool size lies in 33–36 at eleven
 One moving prime gives asymptotically good nonlinear codes without selection. The second bits evaluate z ∧ B on fixed three-spaces. Rate 1/4 and relative distance 1/10 are attainable with full span, trivial translation kernel and total variation (1+o(1))2^(−m) from uniform on the support. Exact uniformity fails. First take prime densities for each fixed design.
 
 When the first two bits vanish identically, a nonzero third bit is one with frequency 217/512. Rows and congruences cannot give a fair bit. With a common pairing or calibrated lower-bit probes the sharp selected density is 217/256, with m(h,2)+4 fixed primes for h≥3.
+
+One moving prime gives Nordstrom–Robinson with six factors at density 2^(-23), sharp for the displayed unit-hub layout. Independent pivot probes give exactly affine Pfaffians. Other raw second probes permit all Boolean maps at six factors. The worst selection costs differ between these models.
 
 At optimal worst-case minor order on N=2^k words of arbitrary length the largest prime needs Θ(√(Nk)) bits and the largest index Θ(N). A finite cutoff also gives multiplicative control under every affine restriction without GRH.
 
@@ -15501,6 +15503,11 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 | [COMB-UBC-LAYER-LAW](combinatorics/HIGHER_BITS.md) | proved | partial | none in declared routes |
 | [COMB-UBC-LAYER-POOL](combinatorics/HIGHER_BITS.md) | proved | partial | none in declared routes |
 | [COMB-UBC-LAYER-PROBES](combinatorics/HIGHER_BITS.md) | proved | partial | none in declared routes |
+| [COMB-UBC-PFAFFIAN-OFFSETS](combinatorics/ONE_PRIME_PFAFFIANS.md) | proved | partial | none in declared routes |
+| [COMB-UBC-PFAFFIAN-NR](combinatorics/ONE_PRIME_PFAFFIANS.md) | proved | partial | none in declared routes |
+| [COMB-UBC-PFAFFIAN-QUADRATICS](combinatorics/ONE_PRIME_PFAFFIANS.md) | proved | partial | none in declared routes |
+| [COMB-UBC-PFAFFIAN-COSTS](combinatorics/ONE_PRIME_PFAFFIANS.md) | proved | partial | none in declared routes |
+| [COMB-UBC-PFAFFIAN-RAW](combinatorics/ONE_PRIME_PFAFFIANS.md) | proved | partial | none in declared routes |
 | [COMB-EXTERIOR-SYNCHRONIZATION](combinatorics/EXTERIOR_CODES.md) | proved | partial | none in declared routes |
 | [COMB-EXTERIOR-RAW-TRIPLES](combinatorics/EXTERIOR_CODES.md) | proved | partial | none in declared routes |
 | [COMB-EXTERIOR-FIBRES](combinatorics/EXTERIOR_CODES.md) | proved | partial | none in declared routes |
@@ -15749,6 +15756,7 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 | GAP-COMB-THETA-SIGNED-TESTS | mathematical | open | partial | For each fixed t>=2 with the same code, multipliers and residue, can one choose a fixed J as in the one-span theorem so that its simultaneous inequalities (2) hold at arbitrarily large X? | GAP-COMB-THETA-SIGNED-TESTS (open) |
 | GAP-COMB-TRIFFERENT-ADDITIVE | mathematical | open | partial | Does some additive C≤(𝔽₃²)^n have F(C)<(25/81)^n for independent uniform draws with replacement? | GAP-COMB-TRIFFERENT-ADDITIVE (open) |
 | GAP-COMB-TRIFFERENT-PROJECTIVE | mathematical | open | partial | Does any ternary projective point set S have mean 3^(−rank of the zero section) below (√5/3)^\|S\| over all functionals including zero? | GAP-COMB-TRIFFERENT-PROJECTIVE (open) |
+| GAP-COMB-UBC-PFAFFIAN-NR-DENSITY | mathematical | open | partial | What is the maximum selection density for uniform Nordstrom–Robinson over all six-factor third-layer supports in the independent pivot model? The labelled unit-hub layout has optimum 2^(-23). | GAP-COMB-UBC-PFAFFIAN-NR-DENSITY (open) |
 | VERIFY-COMB-CODE-LOCAL-PAIRINGS | verification | open | partial | Independently check the reference curve and local lifts in (3)–(6), the disappearance of quadratic terms on new left coordinates and the noncircular construction (7). | VERIFY-COMB-CODE-LOCAL-PAIRINGS (open) |
 | GAP-COMB-TRIFFERENT-RATE | mathematical | open | partial | Does limsup log₃ T_L(N)/N exceed log₃(9/5)/4 for ternary linear trifferent codes? | GAP-COMB-TRIFFERENT-ADDITIVE (open); GAP-COMB-TRIFFERENT-PROJECTIVE (open) |
 | GAP-COMB-KEMPE-TRIPLE | mathematical | open | partial | Without invoking the Four Colour Theorem or a catalogue of unavoidable configurations, give a direct argument at a degree-five vertex of a simple sphere triangulation with four-colourable deletion finding some Kempe class and at most three of its cuts whose sum lifts to a first bit with bipartite equal-bit graph. | GAP-COMB-KEMPE-ADJACENT (open); GAP-COMB-PARITY-FIVE (open) |
@@ -16277,7 +16285,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 86 routes (480 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 86 routes (486 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

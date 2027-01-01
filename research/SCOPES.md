@@ -134322,7 +134322,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
-**Computed obligation progress:** 3 falsified; 19 open.
+**Computed obligation progress:** 3 falsified; 20 open.
 
 Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.
 
@@ -134351,6 +134351,8 @@ At the optimal common width of 18, the fixed pool size lies in 33–36 at eleven
 One moving prime gives asymptotically good nonlinear codes without selection. The second bits evaluate z ∧ B on fixed three-spaces. Rate 1/4 and relative distance 1/10 are attainable with full span, trivial translation kernel and total variation (1+o(1))2^(−m) from uniform on the support. Exact uniformity fails. First take prime densities for each fixed design.
 
 When the first two bits vanish identically, a nonzero third bit is one with frequency 217/512. Rows and congruences cannot give a fair bit. With a common pairing or calibrated lower-bit probes the sharp selected density is 217/256, with m(h,2)+4 fixed primes for h≥3.
+
+One moving prime gives Nordstrom–Robinson with six factors at density 2^(-23), sharp for the displayed unit-hub layout. Independent pivot probes give exactly affine Pfaffians. Other raw second probes permit all Boolean maps at six factors. The worst selection costs differ between these models.
 
 At optimal worst-case minor order on N=2^k words of arbitrary length the largest prime needs Θ(√(Nk)) bits and the largest index Θ(N). A finite cutoff also gives multiplicative control under every affine restriction without GRH.
 
@@ -135509,6 +135511,76 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 **Current blockers:** none in declared routes.
 
 **Verification limits:** The table is existential and independent of the requested outputs. Congruence thinning need not give the same conditional law within progressions fixing the thinning residue.
+
+### COMB-UBC-PFAFFIAN-OFFSETS
+
+[Independent pairing offsets on overlapping prime supports](combinatorics/ONE_PRIME_PFAFFIANS.md)
+
+**Exact scope:** In the edgeless pool at 431 one can prescribe all insertion changes d(k;ij) for distinct vertices, symmetric in i,j. They restrict to the same changes after adding the moving prime on classes killed by its row. Conditional on one pivot row bit, the other row bits and all pivot-triple second bits are jointly uniform. Equation (1) gives the affine offsets on every even subset.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Lift through the common Selmer line for each ordered pair. Independent commutator translations adjust the two older insertions while fixing the newest. The binary offset check does not verify the arithmetic existence proof.
+
+### COMB-UBC-PFAFFIAN-NR
+
+[Nordstrom–Robinson from one moving prime and six factors per output](combinatorics/ONE_PRIME_PFAFFIANS.md)
+
+**Exact scope:** Ten fixed primes suffice for the systematic Gray encoding at the third layer with one moving prime. A pivot and 22 further independent equations on lower probes give all 256 words uniformly. This cost is sharp for (2) with the displayed supports, labelling, unit hub and zero offsets. Four factors are impossible even for first and second readings on one affine row selection in the original prime classes.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The common four-spaces implement the octacode carries. Mixed differences bound the allowed fibre dimension. Binary elimination checks 8192 readings and 512 negative controls. No numerical density optimum over other layouts or numerical prime witness.
+
+### COMB-UBC-PFAFFIAN-QUADRATICS
+
+[Exact third-layer quadratic criterion and optimal worst quadratic order](combinatorics/ONE_PRIME_PFAFFIANS.md)
+
+**Exact scope:** With one affine restriction in independent pivot coordinates, a third bit gives precisely the quadratics of polar rank at most four or the split rank-six type. For h labelled bits and s≥2 the worst minimum Pfaffian order over quadratic encoders is max(2,1+ceil(floor(h/2)/2)). Finite tests determine the individual order. A single representable quadratic has exact selection cost with external inputs and zero offsets.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The bordered matching gives 2s−2 products plus an affine form. A kernel vector forces a flat of zeros. The split odd half-rank case above three retains one finite decision test. Orders two through four were checked internally.
+
+### COMB-UBC-PFAFFIAN-COSTS
+
+[Worst factor counts and affine selection costs for one-prime Pfaffians](combinatorics/ONE_PRIME_PFAFFIANS.md)
+
+**Exact scope:** All Boolean maps occur on one affine space of independent pivot probes, with the input fibre law. For N=2^h words of any finite length, worst minimum maximum factors are Θ(√(N/h)), worst minimum additional codimension is Θ(N²), and log₂(1+codimension) at optimal factor scale has order √(Nh). The bounds allow uniform unlabelled codes. At fixed s≥2 the worst additional codimension over lists of affine Pfaffians of size 2s on h labelled bits is Θ_s(2^((2s−1)h)).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The pivot edges supply a matching for every nonzero column. Each new set of k vertices on a nonsingular support forces at least k²/8 further independent constraints. The costs optimize separately at fixed size before taking limits.
+
+### COMB-UBC-PFAFFIAN-RAW
+
+[Six-factor Boolean universality with affine tests on raw lower probes](combinatorics/ONE_PRIME_PFAFFIANS.md)
+
+**Exact scope:** Using arbitrary first and second probes from the edgeless pool, a private triple implements an AND gate with four fresh conditions. Six factors are universally optimal with a common output layer and selection strictly below it. In the pivot model at fixed order s≥2, worst negative log₂ admitted fraction after the pivot is Θ_s(2^(d/s)) for d=1+h+binom(h,2) on labelled quadratics or d=2^h for Boolean maps and uniform codes. Unrestricted orders give Θ(d²).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Fixing the row makes all lower tests affine in the pairing entries. Share the monomial basis and expand at a centre for the upper bound. Only first and second tests are allowed, even at higher order. Binary gate check on 64 cases.
 
 ### COMB-EXTERIOR-SYNCHRONIZATION
 
@@ -138712,6 +138784,7 @@ Shortening a six-variable bent family gives a general position liminf exponent a
 - **GAP-COMB-CUBE-SMALL-SEPARATION** (mathematical; open): Is gp(Q₁₆) at least 169 or gp(Q₁₇) at least 256?
 - **GAP-COMB-BINARY-22-65** (mathematical; open): Can a binary code of length 22 and minimum distance at least ten contain 65 words?
 - **GAP-COMB-BINARY-23-149** (mathematical; open): Can a binary code of length 23 and minimum distance at least ten have 149 words?
+- **GAP-COMB-UBC-PFAFFIAN-NR-DENSITY** (mathematical; open): What is the maximum selection density for uniform Nordstrom–Robinson over all six-factor third-layer supports in the independent pivot model? The labelled unit-hub layout has optimum 2^(-23).
 
 Tracked obligations from the catalogue:
 
@@ -138734,6 +138807,7 @@ Tracked obligations from the catalogue:
 - **GAP-COMB-CUBE-SMALL-SEPARATION — mathematical; open.** [Is gp(Q₁₆) at least 169 or gp(Q₁₇) at least 256?](combinatorics/HYPERCUBE.md)
 - **GAP-COMB-BINARY-22-65 — mathematical; open.** [Can a binary code of length 22 and minimum distance at least ten contain 65 words?](combinatorics/BINARY_22_UPPER.md)
 - **GAP-COMB-BINARY-23-149 — mathematical; open.** [Can a binary code of length 23 and minimum distance at least ten have 149 words?](combinatorics/BINARY_MOMENTS.md)
+- **GAP-COMB-UBC-PFAFFIAN-NR-DENSITY — mathematical; open.** [What is the maximum selection density for uniform Nordstrom–Robinson over all six-factor third-layer supports in the independent pivot model? The labelled unit-hub layout has optimum 2^(-23).](combinatorics/ONE_PRIME_PFAFFIANS.md)
 
 ## Formal verification
 

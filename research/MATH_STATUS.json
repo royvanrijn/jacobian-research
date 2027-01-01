@@ -203175,6 +203175,240 @@
           "bounds": []
         },
         {
+          "id": "COMB-UBC-PFAFFIAN-OFFSETS",
+          "title": "Independent pairing offsets on overlapping prime supports",
+          "state": "proved",
+          "scope": "In the edgeless pool at 431 one can prescribe all insertion changes d(k;ij) for distinct vertices, symmetric in i,j. They restrict to the same changes after adding the moving prime on classes killed by its row. Conditional on one pivot row bit, the other row bits and all pivot-triple second bits are jointly uniform. Equation (1) gives the affine offsets on every even subset.",
+          "canonical_source": "combinatorics/ONE_PRIME_PFAFFIANS.md",
+          "checker": "combinatorics/replay/one_prime_pfaffians.py",
+          "artifact_hash": "sha256:bb033317c4fc636ebc76f0e6f95db3201295db92506f4527d6359d3877d2f476",
+          "evidence": [
+            "combinatorics/replay/one_prime_pfaffians.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Lift through the common Selmer line for each ordered pair. Independent commutator translations adjust the two older insertions while fixing the newest. The binary offset check does not verify the arithmetic existence proof.",
+          "sources": [
+            {
+              "path": "combinatorics/ONE_PRIME_PFAFFIANS.md",
+              "sha256": "862edd5bada1e3c67770ee184b4149b8d5c42d0da759f4853b13ffd95a26c51e",
+              "locator": "Readings and cost and Prescribing changes of pairing, equation (1)"
+            },
+            {
+              "path": "combinatorics/replay/one_prime_pfaffians.py",
+              "sha256": "bb033317c4fc636ebc76f0e6f95db3201295db92506f4527d6359d3877d2f476",
+              "locator": "check_offsets"
+            }
+          ],
+          "bounds": []
+        },
+        {
+          "id": "COMB-UBC-PFAFFIAN-NR",
+          "title": "Nordstrom–Robinson from one moving prime and six factors per output",
+          "state": "proved",
+          "scope": "Ten fixed primes suffice for the systematic Gray encoding at the third layer with one moving prime. A pivot and 22 further independent equations on lower probes give all 256 words uniformly. This cost is sharp for (2) with the displayed supports, labelling, unit hub and zero offsets. Four factors are impossible even for first and second readings on one affine row selection in the original prime classes.",
+          "canonical_source": "combinatorics/ONE_PRIME_PFAFFIANS.md",
+          "checker": "combinatorics/replay/one_prime_pfaffians.py",
+          "artifact_hash": "sha256:bb033317c4fc636ebc76f0e6f95db3201295db92506f4527d6359d3877d2f476",
+          "evidence": [
+            "combinatorics/replay/one_prime_pfaffians.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "The common four-spaces implement the octacode carries. Mixed differences bound the allowed fibre dimension. Binary elimination checks 8192 readings and 512 negative controls. No numerical density optimum over other layouts or numerical prime witness.",
+          "sources": [
+            {
+              "path": "combinatorics/ONE_PRIME_PFAFFIANS.md",
+              "sha256": "862edd5bada1e3c67770ee184b4149b8d5c42d0da759f4853b13ffd95a26c51e",
+              "locator": "Nordstrom–Robinson, Excluding four factors for Nordstrom–Robinson, Finite checks"
+            },
+            {
+              "path": "combinatorics/replay/one_prime_pfaffians.py",
+              "sha256": "bb033317c4fc636ebc76f0e6f95db3201295db92506f4527d6359d3877d2f476",
+              "locator": "check_nr, probes, gray_word and reading"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Minimum maximum factors per index",
+              "domain": "Uniform Nordstrom–Robinson with one moving prime in the original classes, global divisibility and affine lower-layer selection",
+              "sense": "exact",
+              "expression": "6",
+              "units": "prime factors"
+            },
+            {
+              "quantity": "Maximum density",
+              "domain": "Specified labelled two-hub layout (2), common unit and zero offsets, affine pivot model",
+              "sense": "exact",
+              "expression": "2^(-23)",
+              "units": "relative density"
+            },
+            {
+              "quantity": "Sufficient fixed pool",
+              "domain": "Third-layer Nordstrom–Robinson in (2)",
+              "sense": "upper",
+              "expression": "10",
+              "units": "primes"
+            }
+          ]
+        },
+        {
+          "id": "COMB-UBC-PFAFFIAN-QUADRATICS",
+          "title": "Exact third-layer quadratic criterion and optimal worst quadratic order",
+          "state": "proved",
+          "scope": "With one affine restriction in independent pivot coordinates, a third bit gives precisely the quadratics of polar rank at most four or the split rank-six type. For h labelled bits and s≥2 the worst minimum Pfaffian order over quadratic encoders is max(2,1+ceil(floor(h/2)/2)). Finite tests determine the individual order. A single representable quadratic has exact selection cost with external inputs and zero offsets.",
+          "canonical_source": "combinatorics/ONE_PRIME_PFAFFIANS.md",
+          "checker": "combinatorics/replay/one_prime_pfaffians.py",
+          "artifact_hash": "sha256:bb033317c4fc636ebc76f0e6f95db3201295db92506f4527d6359d3877d2f476",
+          "evidence": [
+            "combinatorics/replay/one_prime_pfaffians.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "The bordered matching gives 2s−2 products plus an affine form. A kernel vector forces a flat of zeros. The split odd half-rank case above three retains one finite decision test. Orders two through four were checked internally.",
+          "sources": [
+            {
+              "path": "combinatorics/ONE_PRIME_PFAFFIANS.md",
+              "sha256": "862edd5bada1e3c67770ee184b4149b8d5c42d0da759f4853b13ffd95a26c51e",
+              "locator": "Quadratics and exact factor tests, including Selection for one quadratic"
+            },
+            {
+              "path": "combinatorics/replay/one_prime_pfaffians.py",
+              "sha256": "bb033317c4fc636ebc76f0e6f95db3201295db92506f4527d6359d3877d2f476",
+              "locator": "check_border"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Worst minimum maximum factors",
+              "domain": "All labelled quadratic encoders on h bits with affine entries and s≥2",
+              "sense": "exact",
+              "expression": "2 max(2,1+ceil(floor(h/2)/2))+2",
+              "units": "prime factors"
+            },
+            {
+              "quantity": "Additional codimension for one coordinate",
+              "domain": "Six entries, external inputs, zero offsets, representable polar rank 2r",
+              "sense": "exact",
+              "expression": "3+r for split, 4+r otherwise",
+              "units": "equations"
+            }
+          ]
+        },
+        {
+          "id": "COMB-UBC-PFAFFIAN-COSTS",
+          "title": "Worst factor counts and affine selection costs for one-prime Pfaffians",
+          "state": "proved",
+          "scope": "All Boolean maps occur on one affine space of independent pivot probes, with the input fibre law. For N=2^h words of any finite length, worst minimum maximum factors are Θ(√(N/h)), worst minimum additional codimension is Θ(N²), and log₂(1+codimension) at optimal factor scale has order √(Nh). The bounds allow uniform unlabelled codes. At fixed s≥2 the worst additional codimension over lists of affine Pfaffians of size 2s on h labelled bits is Θ_s(2^((2s−1)h)).",
+          "canonical_source": "combinatorics/ONE_PRIME_PFAFFIANS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "The pivot edges supply a matching for every nonzero column. Each new set of k vertices on a nonsingular support forces at least k²/8 further independent constraints. The costs optimize separately at fixed size before taking limits.",
+          "sources": [
+            {
+              "path": "combinatorics/ONE_PRIME_PFAFFIANS.md",
+              "sha256": "862edd5bada1e3c67770ee184b4149b8d5c42d0da759f4853b13ffd95a26c51e",
+              "locator": "Arbitrary maps and the cost of selection, including Counting nonsingular restrictions and the finite minimum"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Worst minimum maximum factors",
+              "domain": "N=2^h words of unrestricted length, independent pivot coordinates",
+              "sense": "range",
+              "expression": "Θ(√(N/h))",
+              "units": "prime factors"
+            },
+            {
+              "quantity": "Worst minimum additional codimension",
+              "domain": "N=2^h words, unrestricted order and length, independent pivot coordinates",
+              "sense": "range",
+              "expression": "Θ(N²)",
+              "units": "equations"
+            },
+            {
+              "quantity": "Worst minimum additional codimension",
+              "domain": "All quadratic encoders on h labelled bits, unrestricted order and length, independent pivot coordinates",
+              "sense": "range",
+              "expression": "Θ(h⁴)",
+              "units": "equations"
+            },
+            {
+              "quantity": "Worst minimum additional codimension",
+              "domain": "Lists of order s affine Pfaffians on h bits at fixed s≥2",
+              "sense": "range",
+              "expression": "Θ_s(2^((2s−1)h))",
+              "units": "equations"
+            }
+          ]
+        },
+        {
+          "id": "COMB-UBC-PFAFFIAN-RAW",
+          "title": "Six-factor Boolean universality with affine tests on raw lower probes",
+          "state": "proved",
+          "scope": "Using arbitrary first and second probes from the edgeless pool, a private triple implements an AND gate with four fresh conditions. Six factors are universally optimal with a common output layer and selection strictly below it. In the pivot model at fixed order s≥2, worst negative log₂ admitted fraction after the pivot is Θ_s(2^(d/s)) for d=1+h+binom(h,2) on labelled quadratics or d=2^h for Boolean maps and uniform codes. Unrestricted orders give Θ(d²).",
+          "canonical_source": "combinatorics/ONE_PRIME_PFAFFIANS.md",
+          "checker": "combinatorics/replay/one_prime_pfaffians.py",
+          "artifact_hash": "sha256:bb033317c4fc636ebc76f0e6f95db3201295db92506f4527d6359d3877d2f476",
+          "evidence": [
+            "combinatorics/replay/one_prime_pfaffians.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Fixing the row makes all lower tests affine in the pairing entries. Share the monomial basis and expand at a centre for the upper bound. Only first and second tests are allowed, even at higher order. Binary gate check on 64 cases.",
+          "sources": [
+            {
+              "path": "combinatorics/ONE_PRIME_PFAFFIANS.md",
+              "sha256": "862edd5bada1e3c67770ee184b4149b8d5c42d0da759f4853b13ffd95a26c51e",
+              "locator": "If affine equations may use all lower probes, equations (5) and (6)"
+            },
+            {
+              "path": "combinatorics/replay/one_prime_pfaffians.py",
+              "sha256": "bb033317c4fc636ebc76f0e6f95db3201295db92506f4527d6359d3877d2f476",
+              "locator": "check_gate"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Worst minimum maximum factors",
+              "domain": "Arbitrary Boolean maps, common layer, affine lower first and second probe conditions only",
+              "sense": "exact",
+              "expression": "6",
+              "units": "prime factors"
+            },
+            {
+              "quantity": "Worst minimum additional selection cost",
+              "domain": "Fixed s≥2 on labelled quadratics with d=1+h+binom(h,2), or Boolean maps with d=2^h, arbitrary raw first and second probes in the pivot model",
+              "sense": "range",
+              "expression": "Θ_s(2^(d/s))",
+              "units": "bits"
+            }
+          ]
+        },
+        {
           "checker": "combinatorics/replay/exterior_codes.py",
           "artifact_hash": "sha256:679a593c1ead3405495f5692f9250537b38d06cad34108b5e5a7a6b8fd5999f8",
           "independent_replay": false,
@@ -211044,6 +211278,12 @@
           "kind": "mathematical",
           "question": "Can a binary code of length 23 and minimum distance at least ten have 149 words?",
           "source": "combinatorics/BINARY_MOMENTS.md"
+        },
+        {
+          "node": "GAP-COMB-UBC-PFAFFIAN-NR-DENSITY",
+          "kind": "mathematical",
+          "question": "What is the maximum selection density for uniform Nordstrom–Robinson over all six-factor third-layer supports in the independent pivot model? The labelled unit-hub layout has optimum 2^(-23).",
+          "source": "combinatorics/ONE_PRIME_PFAFFIANS.md"
         }
       ],
       "gap_ids": [
@@ -211068,7 +211308,8 @@
         "GAP-COMB-CUBE-SMALL-INTERVALS",
         "GAP-COMB-CUBE-SMALL-SEPARATION",
         "GAP-COMB-BINARY-22-65",
-        "GAP-COMB-BINARY-23-149"
+        "GAP-COMB-BINARY-23-149",
+        "GAP-COMB-UBC-PFAFFIAN-NR-DENSITY"
       ],
       "scope_notes": [
         "Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.",
@@ -211085,6 +211326,7 @@
         "At the optimal common width of 18, the fixed pool size lies in 33–36 at eleven and 35–41 at twelve. In general width 2 ceil(3h/4) is possible on at most 4.883h+O(1) fixed primes.",
         "One moving prime gives asymptotically good nonlinear codes without selection. The second bits evaluate z ∧ B on fixed three-spaces. Rate 1/4 and relative distance 1/10 are attainable with full span, trivial translation kernel and total variation (1+o(1))2^(−m) from uniform on the support. Exact uniformity fails. First take prime densities for each fixed design.",
         "When the first two bits vanish identically, a nonzero third bit is one with frequency 217/512. Rows and congruences cannot give a fair bit. With a common pairing or calibrated lower-bit probes the sharp selected density is 217/256, with m(h,2)+4 fixed primes for h≥3.",
+        "One moving prime gives Nordstrom–Robinson with six factors at density 2^(-23), sharp for the displayed unit-hub layout. Independent pivot probes give exactly affine Pfaffians. Other raw second probes permit all Boolean maps at six factors. The worst selection costs differ between these models.",
         "At optimal worst-case minor order on N=2^k words of arbitrary length the largest prime needs Θ(√(Nk)) bits and the largest index Θ(N). A finite cutoff also gives multiplicative control under every affine restriction without GRH.",
         "For k≥64 one additional column gives m(k,2) ≤ 1 + ceil((2k−log₂ k+1)/log₂(4/3)). The same bound holds for universal pools chosen separately in each dimension. For r≥256 the two-wise Davenport constant of C₂^r exceeds (2r+log₂ r−4)/log₂ 3. No change to the limiting rate or the dimension-eleven question.",
         "Dimension ten needs 29 fixed primes. They can all be retained indefinitely in a family of asymptotic lower rate log2(4/3)/2. This rate concerns length and gives no bound on prime sizes or search time.",
@@ -592912,6 +593154,26 @@
         "next_action": "Compare one proposed coefficient to the marked localization (2) on the required rows. Test support, alternating cycle products and the moving scalar separately. The level-44 and level-108 examples exclude specific comparisons only."
       },
       {
+        "id": "GAP-COMB-UBC-PFAFFIAN-NR-DENSITY",
+        "title": "Optimal one-prime Nordstrom–Robinson selection across layouts",
+        "scope": "What is the maximum selection density for uniform Nordstrom–Robinson over all six-factor third-layer supports in the independent pivot model? The labelled unit-hub layout has optimum 2^(-23).",
+        "topic": "combinatorics",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "sources": [
+          {
+            "path": "combinatorics/ONE_PRIME_PFAFFIANS.md",
+            "sha256": "862edd5bada1e3c67770ee184b4149b8d5c42d0da759f4853b13ffd95a26c51e",
+            "locator": "Nordstrom–Robinson and A finite selection minimum for any fixed list"
+          }
+        ],
+        "next_action": "Reduce the finite affine projection test by the support symmetries and use the minimum distance to exclude variations affecting fewer than six coordinates."
+      },
+      {
         "id": "CERT-COMB-ODD-THETA-TESTS",
         "title": "Exact 11a1 ternary sums and lattice counts",
         "scope": "The generator and curve checks, comparison of the Manin path at 67·757, the pair and theta tables and the four-prime sum at 4,554,767,017 in the two ternary tests.",
@@ -906652,6 +906914,98 @@
         "assessment": "Read each surviving basis plane by a triple and correct its fixed offset in the simultaneous pairing law. Thin the row-zero stratum, where every output is zero, by a dyadic congruence."
       },
       {
+        "id": "RULE-COMB-UBC-PFAFFIAN-OFFSETS",
+        "premises": [
+          "ARITH-UBC-PAIRING-ROW",
+          "ARITH-UBC-KEEP-PAIRING",
+          "ARITH-UBC-GRAPH-KERNEL",
+          "COMB-UBC-MATCHINGS",
+          "EXT-HECKE-CT-SUM-INTERSECTION",
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "COMB-UBC-LAYER-LAW"
+        ],
+        "conclusion": "COMB-UBC-PFAFFIAN-OFFSETS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/ONE_PRIME_PFAFFIANS.md",
+          "sha256": "862edd5bada1e3c67770ee184b4149b8d5c42d0da759f4853b13ffd95a26c51e",
+          "locator": "Readings and cost and Prescribing changes of pairing, equation (1)"
+        },
+        "assessment": "Lift through the common Selmer line for each ordered pair. Independent commutator translations adjust the two older insertions while fixing the newest. The binary offset check does not verify the arithmetic existence proof."
+      },
+      {
+        "id": "RULE-COMB-UBC-PFAFFIAN-NR",
+        "premises": [
+          "COMB-UBC-PFAFFIAN-OFFSETS",
+          "COMB-UBC-OCTACODE",
+          "COMB-UBC-LAYER-LAW",
+          "COMB-UBC-SECOND-BIT",
+          "ARITH-UBC-PAIRING-ROW",
+          "EXT-HECKE-CT-SUM-INTERSECTION"
+        ],
+        "conclusion": "COMB-UBC-PFAFFIAN-NR",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/ONE_PRIME_PFAFFIANS.md",
+          "sha256": "862edd5bada1e3c67770ee184b4149b8d5c42d0da759f4853b13ffd95a26c51e",
+          "locator": "Nordstrom–Robinson, Excluding four factors for Nordstrom–Robinson, Finite checks"
+        },
+        "assessment": "The common four-spaces implement the octacode carries. Mixed differences bound the allowed fibre dimension. Binary elimination checks 8192 readings and 512 negative controls. No numerical density optimum over other layouts or numerical prime witness."
+      },
+      {
+        "id": "RULE-COMB-UBC-PFAFFIAN-QUADRATICS",
+        "premises": [
+          "COMB-UBC-PFAFFIAN-OFFSETS",
+          "COMB-UBC-LAYER-LAW"
+        ],
+        "conclusion": "COMB-UBC-PFAFFIAN-QUADRATICS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/ONE_PRIME_PFAFFIANS.md",
+          "sha256": "862edd5bada1e3c67770ee184b4149b8d5c42d0da759f4853b13ffd95a26c51e",
+          "locator": "Quadratics and exact factor tests, including Selection for one quadratic"
+        },
+        "assessment": "The bordered matching gives 2s−2 products plus an affine form. A kernel vector forces a flat of zeros. The split odd half-rank case above three retains one finite decision test. Orders two through four were checked internally."
+      },
+      {
+        "id": "RULE-COMB-UBC-PFAFFIAN-COSTS",
+        "premises": [
+          "COMB-UBC-PFAFFIAN-QUADRATICS",
+          "COMB-UBC-NONLINEAR",
+          "COMB-UBC-NONLINEAR-COSTS"
+        ],
+        "conclusion": "COMB-UBC-PFAFFIAN-COSTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/ONE_PRIME_PFAFFIANS.md",
+          "sha256": "862edd5bada1e3c67770ee184b4149b8d5c42d0da759f4853b13ffd95a26c51e",
+          "locator": "Arbitrary maps and the cost of selection, including Counting nonsingular restrictions and the finite minimum"
+        },
+        "assessment": "The pivot edges supply a matching for every nonzero column. Each new set of k vertices on a nonsingular support forces at least k²/8 further independent constraints. The costs optimize separately at fixed size before taking limits."
+      },
+      {
+        "id": "RULE-COMB-UBC-PFAFFIAN-RAW",
+        "premises": [
+          "COMB-UBC-PFAFFIAN-OFFSETS",
+          "COMB-UBC-PFAFFIAN-COSTS",
+          "COMB-UBC-SECOND-BIT"
+        ],
+        "conclusion": "COMB-UBC-PFAFFIAN-RAW",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "combinatorics/ONE_PRIME_PFAFFIANS.md",
+          "sha256": "862edd5bada1e3c67770ee184b4149b8d5c42d0da759f4853b13ffd95a26c51e",
+          "locator": "If affine equations may use all lower probes, equations (5) and (6)"
+        },
+        "assessment": "Fixing the row makes all lower tests affine in the pairing entries. Share the monomial basis and expand at a centre for the upper bound. Only first and second tests are allowed, even at higher order. Binary gate check on 64 cases."
+      },
+      {
         "id": "RULE-COMB-EXTERIOR-SYNCHRONIZATION",
         "premises": [
           "COMB-UBC-MATCHINGS",
@@ -1039184,6 +1039538,15 @@
                 "COMB-UBC-PLANE-POOL",
                 "EXT-HECKE-RADO-RELAXED-LIFT"
               ]
+            },
+            {
+              "path": "combinatorics/ONE_PRIME_PFAFFIANS.md",
+              "locator": "Prescribing changes of pairing, Definition 3.2 and local lift discrepancies",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-UBC-PFAFFIAN-OFFSETS",
+                "COMB-UBC-PFAFFIAN-NR"
+              ]
             }
           ],
           "verification": "source_read",
@@ -1040233,6 +1040596,14 @@
               "role": "context",
               "nodes": [
                 "COMB-EXTERIOR-SYNCHRONIZATION"
+              ]
+            },
+            {
+              "path": "combinatorics/ONE_PRIME_PFAFFIANS.md",
+              "locator": "Prescribing changes of pairing, fixed-vector hypothesis in Proposition 3.3",
+              "role": "context",
+              "nodes": [
+                "COMB-UBC-PFAFFIAN-OFFSETS"
               ]
             }
           ],
@@ -1042811,7 +1043182,8 @@
             "https://arxiv.org/pdf/2206.13403#page=14",
             "https://arxiv.org/pdf/2206.13403#page=35",
             "https://arxiv.org/abs/2206.13403",
-            "https://arxiv.org/pdf/2206.13403#page=12"
+            "https://arxiv.org/pdf/2206.13403#page=12",
+            "https://arxiv.org/pdf/2206.13403#page=36"
           ],
           "local_sources": [],
           "verification": "source_read",
@@ -1043234,6 +1043606,15 @@
                 "COMB-UBC-PLANE-POOL",
                 "EXT-HECKE-CT-SUM-INTERSECTION",
                 "EXT-HECKE-SHAPIRO-PAIRING"
+              ]
+            },
+            {
+              "path": "combinatorics/ONE_PRIME_PFAFFIANS.md",
+              "locator": "Prescribing changes of pairing, Example 4.6, equations (8.2)–(8.4) and Theorem 8.4",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-UBC-PFAFFIAN-OFFSETS",
+                "COMB-UBC-PFAFFIAN-NR"
               ]
             }
           ]
@@ -1073232,6 +1073613,32 @@
           "verification_basis": "Sections 1–3, pp. 249–252. Theorem 1 states a projection bound of formula size plus two, using constants and variables. Proposition 2 gives the polynomial simulation of Boolean formulas. Section 7.4 gives its own path argument allowing affine entries over the binary field. The arithmetic realization uses the simultaneous minors theorem."
         },
         {
+          "id": "REF-UBC-TRIVIAL-SPECTRUM",
+          "title": "Large affine spaces of non-singular matrices",
+          "citation": "Clément de Seguins Pazzis, Large affine spaces of non-singular matrices, arXiv:1102.2493v5, Theorem 1.",
+          "identifiers": {
+            "arxiv": "1102.2493v5"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1102.2493#page=3"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "combinatorics/ONE_PRIME_PFAFFIANS.md",
+              "locator": "Counting nonsingular restrictions, Theorem 1 on trivial spectrum",
+              "role": "context",
+              "nodes": [
+                "COMB-UBC-PFAFFIAN-COSTS"
+              ]
+            }
+          ],
+          "verification_basis": "Theorem 1 gives the dimension bound over arbitrary fields. The later classification assumes more than two elements. The binary dimension argument is given directly here."
+        },
+        {
           "id": "REF-UBC-BORALEVI-UNIFORM",
           "title": "Uniform determinantal representations",
           "citation": "A. Boralevi, J. van Doornmalen, J. Draisma, M. E. Hochstenbach and B. Plestenjak, arXiv:1607.04873v1 (2016).",
@@ -1073241,7 +1073648,8 @@
           "urls": [
             "https://arxiv.org/abs/1607.04873v1",
             "https://arxiv.org/pdf/1607.04873v1",
-            "https://doi.org/10.1137/16M108565"
+            "https://doi.org/10.1137/16M108565",
+            "https://arxiv.org/pdf/1607.04873#page=10"
           ],
           "local_sources": [],
           "uses": [
@@ -1073259,6 +1073667,14 @@
               "role": "context",
               "nodes": [
                 "COMB-UBC-NONLINEAR-COSTS"
+              ]
+            },
+            {
+              "path": "combinatorics/ONE_PRIME_PFAFFIANS.md",
+              "locator": "Upper bounds, comparison with Proposition 5.2",
+              "role": "context",
+              "nodes": [
+                "COMB-UBC-PFAFFIAN-COSTS"
               ]
             }
           ],
@@ -1073385,7 +1073801,8 @@
           },
           "urls": [
             "https://arxiv.org/abs/math/0207208v1",
-            "https://arxiv.org/pdf/math/0207208v1"
+            "https://arxiv.org/pdf/math/0207208v1",
+            "https://arxiv.org/pdf/math/0207208v1#page=23"
           ],
           "local_sources": [],
           "uses": [
@@ -1073405,6 +1073822,14 @@
               "nodes": [
                 "COMB-UBC-OCTACODE",
                 "COMB-UBC-GRAY"
+              ]
+            },
+            {
+              "path": "combinatorics/ONE_PRIME_PFAFFIANS.md",
+              "locator": "Nordstrom–Robinson, equation (51) and Theorem 12",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-UBC-PFAFFIAN-NR"
               ]
             }
           ],
@@ -1140336,6 +1140761,113 @@
           "gaps": [],
           "statements": [],
           "explanation": "Current canonical moonshot proof, finite control, source import, or exact open scope. Written quantifiers, software/classification imports and review assurances remain separate."
+        },
+        {
+          "path": "combinatorics/ONE_PRIME_PFAFFIANS.md",
+          "sha256": "862edd5bada1e3c67770ee184b4149b8d5c42d0da759f4853b13ffd95a26c51e",
+          "role": "proof",
+          "claims": [
+            "COMB-UBC-PFAFFIAN-OFFSETS",
+            "COMB-UBC-PFAFFIAN-NR",
+            "COMB-UBC-PFAFFIAN-QUADRATICS",
+            "COMB-UBC-PFAFFIAN-COSTS",
+            "COMB-UBC-PFAFFIAN-RAW"
+          ],
+          "dependencies": [
+            "ARITH-UBC-PAIRING-ROW",
+            "ARITH-UBC-KEEP-PAIRING",
+            "ARITH-UBC-GRAPH-KERNEL",
+            "COMB-UBC-MATCHINGS",
+            "EXT-HECKE-CT-SUM-INTERSECTION",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "COMB-UBC-LAYER-LAW",
+            "COMB-UBC-OCTACODE",
+            "COMB-UBC-SECOND-BIT",
+            "COMB-UBC-NONLINEAR",
+            "COMB-UBC-NONLINEAR-COSTS"
+          ],
+          "gaps": [
+            "GAP-COMB-UBC-PFAFFIAN-NR-DENSITY"
+          ],
+          "explanation": "Pairing changes, one-prime octacode, labelled Pfaffians and counting arguments for two lower-probe models.",
+          "statements": [
+            {
+              "locator": "Lemma (Independent changes at a third vertex).",
+              "kind": "lemma",
+              "line": 72,
+              "title": "Lemma (Independent changes at a third vertex).",
+              "nodes": [
+                "COMB-UBC-PFAFFIAN-OFFSETS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Six factors).** Ten fixed primes suffice. Every admitted",
+              "kind": "theorem",
+              "line": 193,
+              "title": "Theorem (Six factors).** Ten fixed primes suffice. Every admitted",
+              "nodes": [
+                "COMB-UBC-PFAFFIAN-NR"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Affine Pfaffian order).** For labelled inputs in the",
+              "kind": "theorem",
+              "line": 279,
+              "title": "Theorem (Affine Pfaffian order).** For labelled inputs in the",
+              "nodes": [
+                "COMB-UBC-PFAFFIAN-QUADRATICS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Higher layers and worst costs).** In the main model",
+              "kind": "theorem",
+              "line": 380,
+              "title": "Theorem (Higher layers and worst costs).** In the main model",
+              "nodes": [
+                "COMB-UBC-PFAFFIAN-COSTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Counting nonsingular restrictions).** On an affine space",
+              "kind": "lemma",
+              "line": 527,
+              "title": "Lemma (Counting nonsingular restrictions).** On an affine space",
+              "nodes": [
+                "COMB-UBC-PFAFFIAN-COSTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Fixed order with raw probes).** Retain the pivot, (1),",
+              "kind": "theorem",
+              "line": 699,
+              "title": "Theorem (Fixed order with raw probes).** Retain the pivot, (1),",
+              "nodes": [
+                "COMB-UBC-PFAFFIAN-RAW"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/one_prime_pfaffians.py",
+          "sha256": "bb033317c4fc636ebc76f0e6f95db3201295db92506f4527d6359d3877d2f476",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "COMB-UBC-PFAFFIAN-OFFSETS",
+            "COMB-UBC-PFAFFIAN-NR",
+            "COMB-UBC-PFAFFIAN-QUADRATICS",
+            "COMB-UBC-PFAFFIAN-RAW"
+          ],
+          "gaps": [],
+          "explanation": "Finite alternating-matrix checks of the octacode, offset identity, bordered construction and raw triple gate.",
+          "statements": []
         },
         {
           "path": "dixmier/dixmier-audit/verify_long_pbw.py",

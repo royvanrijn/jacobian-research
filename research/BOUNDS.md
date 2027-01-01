@@ -1631,6 +1631,17 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | COMB-UBC-LAYER-LAW | proved | Frequency of one | Nonzero third bit with the first two bits identically zero | exact: 217/512 |  |
 | COMB-UBC-LAYER-POOL | proved | Maximum relative density | Third layer, positive dimension with common pairing selection | exact: 217/256 |  |
 | COMB-UBC-LAYER-POOL | proved | Least universal fixed pool | h≥3, k≥2 at the optimal density with common pairing access | exact: 2k−2+m(h,2) |  |
+| COMB-UBC-PFAFFIAN-NR | proved | Minimum maximum factors per index | Uniform Nordstrom–Robinson with one moving prime in the original classes, global divisibility and affine lower-layer selection | exact: 6 |  |
+| COMB-UBC-PFAFFIAN-NR | proved | Maximum density | Specified labelled two-hub layout (2), common unit and zero offsets, affine pivot model | exact: 2^(-23) |  |
+| COMB-UBC-PFAFFIAN-NR | proved | Sufficient fixed pool | Third-layer Nordstrom–Robinson in (2) | upper: 10 |  |
+| COMB-UBC-PFAFFIAN-QUADRATICS | proved | Worst minimum maximum factors | All labelled quadratic encoders on h bits with affine entries and s≥2 | exact: 2 max(2,1+ceil(floor(h/2)/2))+2 |  |
+| COMB-UBC-PFAFFIAN-QUADRATICS | proved | Additional codimension for one coordinate | Six entries, external inputs, zero offsets, representable polar rank 2r | exact: 3+r for split, 4+r otherwise |  |
+| COMB-UBC-PFAFFIAN-COSTS | proved | Worst minimum maximum factors | N=2^h words of unrestricted length, independent pivot coordinates | range: Θ(√(N/h)) |  |
+| COMB-UBC-PFAFFIAN-COSTS | proved | Worst minimum additional codimension | N=2^h words, unrestricted order and length, independent pivot coordinates | range: Θ(N²) |  |
+| COMB-UBC-PFAFFIAN-COSTS | proved | Worst minimum additional codimension | All quadratic encoders on h labelled bits, unrestricted order and length, independent pivot coordinates | range: Θ(h⁴) |  |
+| COMB-UBC-PFAFFIAN-COSTS | proved | Worst minimum additional codimension | Lists of order s affine Pfaffians on h bits at fixed s≥2 | range: Θ_s(2^((2s−1)h)) |  |
+| COMB-UBC-PFAFFIAN-RAW | proved | Worst minimum maximum factors | Arbitrary Boolean maps, common layer, affine lower first and second probe conditions only | exact: 6 |  |
+| COMB-UBC-PFAFFIAN-RAW | proved | Worst minimum additional selection cost | Fixed s≥2 on labelled quadratics with d=1+h+binom(h,2), or Boolean maps with d=2^h, arbitrary raw first and second probes in the pivot model | range: Θ_s(2^(d/s)) |  |
 | COMB-EXTERIOR-SYNCHRONIZATION | proved | Fixed pool size | Every three-space of a binary m-space, m≥3, simultaneous second bits by E1 | upper: 45m |  |
 | COMB-EXTERIOR-SYNCHRONIZATION | proved | Factors per index | E1 construction with m≥3 and q in the 3 modulo 4 class | exact: 2m−2 |  |
 | COMB-EXTERIOR-FIBRES | proved | Minimum distance | All three-spaces, trilinear forms with a linear factor over F₂, m≥3 | exact: 2^(3(m−3)) |  |
