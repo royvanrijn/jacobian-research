@@ -1,15 +1,23 @@
 # General position in the binary cube
 
-**Theorem (Hypercube rate).** For the largest size $gp(Q_N)$ of a set
-with no three distinct words on a geodesic,
+**Theorem (Bent block rate).** Write $gp(Q_N)$ for the largest number
+of binary words of length $N$ with no three distinct words on a geodesic.
+Then
 $$
- \liminf_{N\to\infty}\frac{\log_2 gp(Q_N)}{N}
- \ \ge\ \frac{1}{94}\log_2
- \frac{423263232^3\cdot56180}{5186376144441519575093847}
- \ >\ 0.20901816672.
+ \liminf_{N\to\infty}\frac{\log_2 gp(Q_N)}N
+ \ \ge\ R_*=\frac{\log_2 P}{126}>0.21367980292.
 $$
-This bounds the limsup $\alpha$ as well. A simpler two-layer construction
-already gives $0.20761981$ without a computer search or algebraic geometry.
+Here $P$ is the rational ratio in the [three-class certificate](#the-three-class-certificate).
+This also bounds the limsup $\alpha$ from below. The proof uses all
+64 Walsh centres on six variables, drops the quadratic words and
+shortens at one position. Conditioning on the frequencies of three
+classes lets us give a different weight to a word when it is the middle
+of a triple. Within this three-class calculation the supremum is below
+$0.21367980293$. **The target $0.22$ remains open here.**
+
+The simpler [sixteen-centre construction](#sixteen-simultaneous-pairs-of-layers)
+gives $0.20901816672$ and [two layers](#two-layers-suffice) already
+give $0.20761981$ without a computer search or algebraic geometry.
 
 The benchmark in [the general position survey, p. 19](https://arxiv.org/pdf/2501.19385#page=19)
 is $\beta=(3/50)\log_2 11=0.207565897\ldots$, from
@@ -71,6 +79,256 @@ use a related failure probability and parity restriction for perfect
 hashing. Here the role of the middle is distinguished, which allows the
 asymmetric weights in the lemma.
 
+## Constant compositions and triple entropy
+
+Partition a binary block of length $n$ into nonempty classes $C_i$
+of sizes $m_i$. Let $T_{ijk}$ count **ordered** interval triples
+with endpoints in $C_i,C_j$ and middle in $C_k$, including coincidences.
+For positive per-word masses $q_i$ and tilts $r_i$ set
+$$
+ Z=\sum_i m_iq_i,\qquad
+ V=\sum_{ijk}T_{ijk} q_iq_jq_k\,r_i r_j/r_k^2.
+ \tag{2}
+$$
+The liminf is at least $\log_2(Z^3/V)/(2n)$. Indeed sample a block
+word in class $i$ with probability $q_i/Z$ per word. In $b$ blocks
+condition each draw on the same most probable vector of class counts.
+The conditioning event has probability at least $(b+1)^{-s}$ for $s$
+classes. The tilt product on any triple of this composition is one.
+The conditional interval probability is thus at most
+$(b+1)^{3s}(V/Z^3)^b$. The index deletion and padding proof above
+applies without any uniformity assumption on the draws. In particular
+one can mark several blocks with a vector of integer statistics and
+take $r_i$ to be a product of powers of separate variables. Keeping
+all class counts permits every such tilt at once.
+
+Here is the entropy optimization underlying (2). All logarithms in
+entropies are binary. For a common class distribution $p$ let
+$$
+ H_1(p)=H(p)+\sum_i p_i\log_2 m_i,\qquad
+ H_3(p)=\max_{\pi}\left[H(\pi)+\sum_{ijk}\pi_{ijk}\log_2 T_{ijk}\right],
+$$
+where $\pi$ is supported on positive entries of $T$ and has each
+of its three marginals equal to $p$. Uniformly distributing each cell
+mass among its $T_{ijk}$ triples gives precisely the maximum entropy
+of an admissible triple with these class marginals. The deletion
+exponent for fixed composition is $(3H_1-H_3)/(2n)$. In fact the type
+class has size $2^{bH_1+O(\log b)}$ by the multinomial formula, and
+summing the analogous triple counts over polynomially many types
+gives the entropy upper bound for the bad count. For rational $p$,
+rational feasible tables are dense in this rational polytope
+(triangulate using rational vertices). Repeating any such table over
+multiples of its denominator realizes its entropy exponent. Rounding
+the length down to a fixed multiple and padding costs bounded length.
+The upper bound on the bad count alone suffices for deletion.
+
+For the positive tensors used below, optimizing this entropy expression
+over compositions gives exactly the supremum from (2). Restrict to
+the support of $p$. An entropy maximizer has all cells positive since
+mixing with $p^{\otimes3}$ would otherwise gain a term of order
+$-\epsilon\log\epsilon$ at the zeros. At a maximum the gradient
+annihilates the kernel of the marginal constraints, so is a sum of
+three one-index functions. Endpoint symmetry and strict concavity
+then give $\pi_{ijk}\propto T_{ijk}a_i a_j b_k$ for some positive
+$a,b$ (average the endpoint log multipliers). Equivalently
+$$
+ H_3(p)=\inf_{a,b>0}\left\{\log_2\sum T_{ijk}a_i a_j b_k
+       -\sum_i p_i\log_2(a_i^2 b_i)\right\}.
+$$
+Every trial is an upper bound by nonnegativity of relative entropy
+(or $\ln t\le t-1$), with equality for the displayed maximizer.
+In $3H_1-H_3$ we now take two suprema, in either order. For fixed
+$a,b$, the best $p_i$ is proportional to $m_i(a_i^2 b_i)^{1/3}$,
+again by relative entropy. This gives (2) with $q_i=(a_i^2 b_i)^{1/3}$
+and $r_i=a_i/q_i$. Boundary supports follow by limits, and rational
+compositions suffice by approximating the positive maximizing $p$
+for any fixed trial. In the once-shortened example the group is
+transitive within each class, so the uniform cell fillings also have
+uniform individual word marginals within classes.
+
+## Sixty-four Walsh centres
+
+Index the coordinates by $u\in\mathbb F_2^6$ and use the linear words
+$u\mapsto v\cdot u$ as centres. Require distance 28 or 36 to each.
+Equivalently the Walsh transform of $(-1)^f$ has entries $\pm8$.
+These are the six-variable Boolean bent functions.
+[Polujan and Pott, Table IV.1 and Appendix A](https://arxiv.org/pdf/2003.12308#page=8)
+give the total 5,425,430,528 and four extended-affine classes for
+scalar output. We recover the counts needed here directly. Classification
+alone gives no interval count.
+
+To see the effect of the centre system, write the sign word in halves
+$X,Y$ of length 32. The 32 centres independent of the last bit only
+test $H_{32}(X+Y)$. Thus $(X+Y)/2=H_{32}e/8$ for a sign vector $e$
+whose transform has entries $0,\pm8$. There are 16 zeros by Parseval,
+each giving two choices for opposite signs. This repeated-pair
+system therefore has $14054656\cdot2^{16}$ words. Adding the other
+32 centres tests $H_{32}(X-Y)$ as well. In the resulting system the
+two half spectra must have complementary supports, each with values
+$\pm8$ there, since their sum and difference must both take values
+$\pm8$. We use the latter description for counting.
+
+Every retained word has Boolean degree at most three, checked below.
+The rank of $v\mapsto$ the quadratic part of $f(u+v)+f(u)$ is invariant
+under affine changes of argument and addition of affine functions.
+Indeed the map is linear by expanding cubic monomials, and coordinate
+changes act invertibly on both the directions and the space of
+quadratics modulo lower degree. These transformations preserve the
+Walsh test and act on the cube by isometries. Discard rank zero and
+number ranks $3,5,6$ by $1,2,3$ respectively. For the representative
+column, bit $u$ of each hexadecimal integer is $f(u)$, starting with
+the least significant bit.
+
+| Class | Representative | Size before shortening | Stabilizer | Words at distance $\le20$ | Nonzero difference orbits |
+|---:|---|---:|---:|---:|---:|
+| 1 | 693c5af066ccaa00 | 239984640 | 688128 | 15622869 | 97 |
+| 2 | 5a963cf066ccaa00 | 1343913984 | 122880 | 15733077 | 279 |
+| 3 | 5a963c66f0ccaa00 | 3839754240 | 43008 | 15617173 | 523 |
+
+The last two columns include all ranks in the search. Pair positions
+that differ in the last bit of the argument. Fix a bit to
+zero in each of $s$ distinct pairs of positions (one bit per pair),
+then erase just those fixed bits. For $0\le s\le3$ every such choice
+is equivalent. Distinct lists of at most three points are affinely
+independent, so an affine permutation matches any two lists and an
+affine function prescribes any bit pattern on them. Each class
+therefore loses a factor $2^s$. For $s=1$ the stabilizer of each
+representative is transitive on the 64 coordinates, as checked by
+the images of zero. Given two shortened words of one class, first
+map their full words to each other, then correct the marked position
+in the target stabilizer. The resulting isometry fixes the prescribed
+bit and induces the asserted class transitivity.
+
+**Shortening matters.** Simply erasing an arbitrary bit can create
+an interval. For example, take $z$ equal to the class 3 representative
+and the two endpoints 4a973de045cd0189 and 79c2a41ffe76ba32.
+All three pass the Walsh test, lie in class 3 and satisfy
+$(x\oplus z)\mathbin{\&}(y\oplus z)=2^{26}$. In particular, even
+though the weights are multiples of four, pair distances need not be.
+The class 1 representative has 4096 words of its own class at distance
+14. With shortening, no erased coordinate could have been a violation.
+
+### Counting by the smallest part
+
+**Proposition (Shortened bent counts).** For $s=1$, divide every entry
+of $T$ by 23998464 to obtain the following table. Only one order of
+the class indices $i,j$ is shown. The reverse order has the same
+entry, with no doubling on the diagonal.
+
+| $ij$ | $k=1$ | $k=2$ | $k=3$ |
+|---|---:|---:|---:|
+| 11 | 2671573295 | 5177774000 | 8901921280 |
+| 12 | 8795952200 | 24445230320 | 47297550720 |
+| 13 | 20489571200 | 52848942720 | 136238569600 |
+| 22 | 22837898720 | 131535348532 | 260837483200 |
+| 23 | 50799114240 | 313803628320 | 782463166240 |
+| 33 | 121045084160 | 723871861440 | 2397863140720 |
+
+**Proof and enumeration.** Before shortening, replace $(x,y,z)$ by
+$(x,y,\bar z)$. The interval condition now means that every column has
+an odd one out. Complementation preserves the classes. The three
+numbers of positions with the respective odd words are
+$$
+ (\ell,h,d)=(d_H(y,z),d_H(x,z),64-h-\ell).
+$$
+In particular $d$ counts original all-equal positions. The three
+class-count pairs $(i,\ell),(j,h),(k,d)$ are interchangeable. All
+counts are even, since every word has even weight. Some count is at
+most 20. This permits the following exhaustive calculation in the
+[integer enumerator](replay/check_hypercube_bent.cpp).
+
+1. Split a 32-bit half into two 16-bit quarters with spectra $S,T$.
+   To have $S+T,S-T\in\{0,\pm8\}$ pointwise, both entries must be
+   multiples of four, equal modulo eight, with absolute values summing
+   to at most eight. Conversely these tests suffice. Enumerate all
+   $2^{16}$ quarters, group by residue vector and form every passing
+   ordered pair. This gives 14054656 halves in 36518 support buckets
+   of size at most 896. Join each bucket to the complementary one,
+   in both orders. The split is unique.
+2. The Boolean coefficient on a monomial is the sum modulo two of
+   values on all subsets of its index set, by expanding and cancelling
+   proper subsets. Compute by the six successive subset sums. In each
+   bucket pair the two zero-extended halves have identical coefficient
+   vectors above degree three, so these cancel in every concatenation.
+   The cubic coefficients add by XOR. Row reduction on the six
+   quadratic differences gives the three displayed sizes and 1777664
+   rank-zero words. The distance pass checks every concatenation.
+3. For each representative $z$, enumerate affine permutations $p$ for
+   which $z(p(u))+z(u)$ is affine, the unique required bit flip.
+   Choose $p(0)$ and successively the image of each basis vector outside
+   the affine span already filled. The new half of the span and its
+   flip values are forced, so reject immediately on disagreement.
+   The stabilizer orders times the corresponding class sizes all equal
+   $128\cdot64\prod_{j=0}^5(64-2^j)$, the full group order. Since the
+   representatives belong to their classes, each is a single orbit.
+4. Fix $z$ in turn and list the words $x$ with $h\le20$. Partition
+   nonzero $x\oplus z$ by applying the entire stabilizer, which acts
+   on differences by permutation alone. For one difference per orbit
+   join the half buckets for $y$, keeping precisely those halves of
+   $y\oplus z$ disjoint from the corresponding half of $x\oplus z$.
+   Require $h\le\ell,d$. Multiply by the orbit size. For $h=0$ take
+   $x=z$ and all $y$ directly, using the distance pass. Ignore rank zero
+   in the final counts. The C++ accumulators per fixed middle are bounded
+   by $6\cdot15733077\cdot5425430528<2^{64}$.
+5. Give each retained triple the integer multiplier $6/t$, where
+   $t$ counts occurrences of the minimum among $h,\ell,d$. Multiply by
+   the size of the middle class. Restore all six permutations of the
+   class-count pairs and divide by 12. Indeed for any output triple,
+   exactly $2t$ inverse permutations put a minimum in the required
+   slot. Count permutations with multiplicity even for repeated words.
+   Finally multiply by $(d)_s/(2^s(64)_s)$, with falling factorials.
+   This is the fraction of ordered marks at which all three agree
+   times the fraction giving zeros, by the affine symmetries above.
+   The [rational checker](replay/check_hypercube_rate.py) carries out
+   this step and tests the permutation rule on all triples in $Q_3$.
+
+### The three-class certificate
+
+Set $m_i$ equal to half the displayed class sizes. Take
+$$
+ q=(422998,830999,1000000),\qquad r=(986342,995871,1000000).
+$$
+In (2) this gives $Z=2529029219770368$ and $P=Z^3/V$.
+The checker bounds $\log_2 P/126$ by the rational series below.
+For comparison, here are four exact trials. The table gives the
+first two entries of each vector with last entry 1000000 and the
+rate rounded down. The unweighted column counts ordered triples.
+
+| Marked blocks $s$ | Length | Unweighted count | $q_1,q_2$ | $r_1,r_2$ | Rate |
+|---:|---:|---:|---|---|---:|
+| 0 | 64 | 943010840694623920128 | 423435,832668 | 1000000,1000000 | 0.21358334282 |
+| 1 | 63 | 157168473449103986688 | 422998,830999 | 986342,995871 | 0.21367980292 |
+| 2 | 62 | 28215200501749696512 | 513780,854873 | 982980,994774 | 0.21290996855 |
+| 3 | 61 | 5253495109417755648 | 580183,873383 | 980073,993822 | 0.21168543761 |
+
+**Why the optimization stops here.** For the length-63 tensor write
+$D_k(a)=\sum_{ij}T_{ijk}a_i a_j$. With $a_i=q_i r_i$ fixed,
+$V=\sum D_i(a)q_i^3/a_i^2$. Hölder gives
+$$
+ \max_q Z^3/V=\left(\sum_i m_i^{3/2}a_i/\sqrt{D_i(a)}\right)^2,
+$$
+attained for $q_i$ proportional to $a_i\sqrt{m_i/D_i(a)}$.
+Numerically maximizing this scale-invariant expression suggested
+the integer trial above. A global bound needs no assumption about
+the numerical search. Fix $r$ at the displayed trial **only as an
+auxiliary vector**. By Cauchy–Schwarz the last square is at most
+$$
+ L(a)\sum_i m_i^2 a_i r_i/D_i(a),\qquad L(a)=\sum_i m_i a_i/r_i.
+$$
+The checker verifies that this is at most $P(1+10^{-11})$ on the
+whole nonnegative simplex. Multiply the difference by $\prod D_i$
+to get a homogeneous sextic. Substitute the vertices of a triangle
+as columns acting on nonnegative variables. Nonnegative coefficients
+certify that triangle. Otherwise split at the three edge midpoints
+and test all four children. Doubling all three new columns avoids
+fractions without changing signs. Starting at the coordinate simplex
+the test succeeds in 189 visits through depth 16. Every $D_i$ is
+positive on the simplex. Thus optimizing the common class composition
+and triple entropy for these three classes gives a rate strictly
+between $0.21367980292$ and $0.21367980293$. This upper bound concerns
+only that deletion calculation. Finer partitions or different centre
+systems could change it.
+
 ## Two layers suffice
 
 Take all 20-bit words of weight 7 or 12. For weights in a set $S$, the
@@ -105,6 +363,15 @@ the low three bits of $w$, by factoring $(1+T)^w$ over $\mathbb F_2$.
 Fix their values to $0,1,0$.
 
 ## Sixteen simultaneous pairs of layers
+
+**Theorem (Hypercube rate).** For the largest size $gp(Q_N)$ of a set
+with no three distinct words on a geodesic,
+$$
+ \liminf_{N\to\infty}\frac{\log_2 gp(Q_N)}{N}
+ \ \ge\ \frac{1}{94}\log_2
+ \frac{423263232^3\cdot56180}{5186376144441519575093847}
+ \ >\ 0.20901816672.
+$$
 
 The two-layer idea can be imposed from several centres at once.
 Index sixteen blocks of three bits by $a\in\mathbb F_2^4$.
@@ -184,7 +451,7 @@ Substitution gives
 $$
  V(160/159)=5186376144441519575093847/56180 < U.
 $$
-The weighted deletion lemma proves the theorem. The checker bounds
+The weighted deletion lemma proves the length-47 bound. The checker bounds
 logarithms by the odd-power series for $2\operatorname{arctanh}((x-1)/(x+1))$
 on $1\le x\le2$ with a geometric tail bound.
 
@@ -244,10 +511,30 @@ bounds on $B$, counting endpoint order only once.
 | 16 | 249 | 10 | 256 | 136 |
 
 Thus $gp(Q_n)\le 49,73,110,164,248$ respectively for $12\le n\le16$
-by heredity. At $(12,64),(14,128),(16,256)$ the largest $B$ allowed
-by (1) is respectively $84,2346,18579$. The first is impossible.
-The other two unrestricted deletion targets and separation at
-$(16,169),(17,256)$ are not resolved by these certificates.
+by heredity. To beat a comparison rate $\log_2 A/(2L)$ by ordinary
+deletion one needs
+$$
+ (2M^2-M+2B)^L A^n<M^{3L}.
+$$
+The table gives the **largest** admissible $B$. A dash means even
+$B=0$ fails. Each entry uses the exact comparison, including the
+weighted length-47 ratio and $(A,L)=(P,63)$.
+
+| $(n,M)$ | Survey $\beta$ | Length 47 | $0.21$ | $R_*$ | $0.22$ |
+|---|---:|---:|---:|---:|---:|
+| 12, 64 | 84 | — | — | — | — |
+| 14, 128 | 2346 | 1827 | 1485 | 257 | — |
+| 16, 256 | 18579 | 15917 | 14165 | 7928 | — |
+
+The minimum $M$ passing with $B=0$ is respectively $70,127,229$
+against $R_*$ and $78,143,263$ against $0.22$. These are necessary
+size tests since $(2M-1)/M^2$ decreases for $M\ge1$. At length 14
+the universal lower bound $367$ rules out the new cutoff $257$.
+At length 16 the lower bound $136$ leaves $7928$ open, though the
+eight-coset obstruction
+below rules it out for the indicated kernel. This does not decide
+the older unrestricted targets $1827,15917$ or separation at
+$(16,169),(17,256)$.
 
 **Proof.** The three-point method is related to
 [Schrijver, equations (19) and (24)](https://homepages.cwi.nl/~lex/files/codes.pdf).
@@ -329,16 +616,27 @@ and tests equality for the actual eight labels of each $D$.
 
 ## Replay
 
-From the repository root with standard Python (internal run on CPython 3.12.3)
+From the repository root, with assertions enabled. Internal replay
+used GCC 13.3.0 and CPython 3.12.3 on 64-bit Linux. The C++20 program
+uses OpenMP only to distribute finite sums. The two Python checkers
+for the older results and the new rational checker use the standard
+library.
 
 ~~~sh
-python3 research/combinatorics/replay/check_hypercube.py
-python3 research/combinatorics/replay/check_hypercube_small.py
+set -eo pipefail
+mkdir -p .scratch
+d=research/combinatorics/replay
+g++ -std=c++20 -O3 -march=native -fopenmp "$d/check_hypercube_bent.cpp" -o .scratch/check_hypercube_bent
+OMP_NUM_THREADS=8 .scratch/check_hypercube_bent | python3 "$d/check_hypercube_rate.py"
+python3 "$d/check_hypercube.py"
+python3 "$d/check_hypercube_small.py"
 ~~~
 
-The first checks the layer examples, profile enumeration, ordered
-triple polynomial, threshold and rate. The second checks the nine
-universal bounds, integer cutoffs, inner distances and both complete
-coset comparisons. All inputs are generated in the checkers except
-the linked square certificates. These are internal checks. Independent
-replay, formal verification and external review are outstanding.
+The pipeline regenerates 1811 nonzero rows from the three representatives
+and the Walsh test, restores all orders, checks the marked tensors,
+bounds the optimized ratio and tests the integer cutoffs. The other
+commands check the layers, length-47 polynomial, nine universal bounds,
+survey cutoffs, inner distances and both complete coset comparisons.
+The linked square certificates are the only separate data input.
+These are internal checks. Independent replay, formal verification
+and external review are outstanding.

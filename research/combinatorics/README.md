@@ -291,6 +291,7 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Four binary queries remain optimal under adaptive choice | Internal result | proved | [Source](SPLIT_READINGS.md) |
 | Census of the 374 binary observation kernels | Internal result | proved | [Source](SPLIT_READINGS.md) |
 | General position in the hypercube from sixteen pairs of layers | Unpublished; independent review pending | proved | [Source](../../unpublished/hypercube-general-position/README.md) |
+| General position in the hypercube from shortened bent functions | Internal result | proved | [Source](HYPERCUBE.md) |
 | Quadratic encoders in general position over 128 outer symbols | Internal result | proved | [Source](HYPERCUBE.md) |
 | General position upper bounds in dimensions 12 through 16 | Internal result | proved | [Source](HYPERCUBE.md) |
 | Minimal interval counts for eight cosets of two fixed kernels | Internal result | proved | [Source](HYPERCUBE.md) |
@@ -349,7 +350,7 @@ Scope limits:
 - A strict projective witness requires at least 40 points, rank at least twelve and nullity at least fourteen. Pairwise independence detects the fractional family even in projection. Disjoint supports of weights at most seven covering 20/21 of the positions exclude a gain in every dimension. At rank seven and length sixteen N≥43543. The two-basis minima at ranks seven and eight are 85291 and 390625.
 - At degrees five and five or five and six a prescribed transfer can lie in a bad exterior class even when a transfer with identical contacts succeeds. A single deletion class can fail at both low neighbours. Bad classes containing transfers have at least 72 and 104 members respectively. Choosing a successful class without a catalogue remains open.
 - The rank-four weights give a strict comparison at every positively charged vertex with a unique high neighbour under the initial rule. High-edge transfers require at least twelve vertices of degree seven through eleven with at least two high neighbours. Higher leaves are absorbed in the path sum. Among components consisting entirely of sevens, only a seven with three or four high neighbours incident with both triangular and nontriangular high edges can contribute positive charge in the combined bound. If there are no larger degrees, at least twenty-four such sevens are needed. The general charge sum remains open.
-- A shortened length-47 block gives a general position liminf exponent above 0.20901816672 by weighted deletion. Separately, quadratic encoders attain limsup rate at least 47/225. The finite upper bounds leave the 169-word and 256-word separation targets in dimensions 16 and 17 open here.
+- Shortening a six-variable bent family gives a general position liminf exponent above 0.21367980292. The length-47 construction gives 0.20901816672 separately. The new unweighted cutoff is impossible at length 14 and size 128. At length 16 and size 256 the cutoff of 7928 remains open. Quadratic encoders attain limsup rate at least 47/225.
 
 Tracked obligations (computed states):
 
@@ -368,7 +369,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [For odd prime ℓ, can one fixed half-integral-weight form give uniform words of all labelled linear codes through single normalized squarefree coefficients at fixed multipliers times one moving prime?](ODD_PRIME_CODES.md) — GAP-COMB-ODD-SINGLE-COEFFICIENT
 - **mathematical / open:** [Can a binary code of length 23 and minimum distance at least ten contain 128 words?](BINARY_23_UPPER.md) — GAP-COMB-BINARY-23-128
 - **mathematical / open:** [Can uniform four-prime readings on one affine restriction and O(√n) primes attain every 0<R<min(1/2,1−H₂(δ)) for 0<δ<1/2 with full affine span and trivial translation kernel?](KERNEL_DISTANCE.md) — GAP-COMB-KERNEL-AFFINE
-- **mathematical / open:** [Is there a length-14 set of 128 words with at most 2346 distinct interval triples or a length-16 set of 256 with at most 18579, counting endpoint order once?](HYPERCUBE.md) — GAP-COMB-CUBE-SMALL-INTERVALS
+- **mathematical / open:** [Is there a length-16 set of 256 words with at most 7928 distinct interval triples, counting endpoint order once?](HYPERCUBE.md) — GAP-COMB-CUBE-SMALL-INTERVALS
 - **mathematical / open:** [Is gp(Q₁₆) at least 169 or gp(Q₁₇) at least 256?](HYPERCUBE.md) — GAP-COMB-CUBE-SMALL-SEPARATION
 - **mathematical / open:** [Can a binary code of length 22 and minimum distance at least ten contain 65 words?](BINARY_22_UPPER.md) — GAP-COMB-BINARY-22-65
 - **mathematical / open:** [Can a binary code of length 23 and minimum distance at least ten have 149 words?](BINARY_MOMENTS.md) — GAP-COMB-BINARY-23-149

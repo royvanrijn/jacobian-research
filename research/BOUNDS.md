@@ -1736,6 +1736,8 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | COMB-THETA-ENCODING-COST | proved | Worst-case code-dependent description length | All length-l labelled binary codes of dimension b, 0 <= b <= l, shared pool | lower: b(l−b) |  |
 | COMB-THETA-ALL-CUTOFFS | proved | Sufficient cutoff for uniform O(1/h) relative frequency error | Cumulative and dyadic P_3 samples for all codes of dimension at most h >= 2 under the single pool of (14) | upper: 2^(h+40)h^7 |  |
 | COMB-CUBE-RATE | proved | General position liminf exponent | Binary cubes, liminf as N tends to infinity | lower: log₂(423263232³·56180/5186376144441519575093847)/94 |  |
+| COMB-CUBE-BENT | proved | General position liminf exponent | Binary cubes, liminf as N tends to infinity | lower: 0.21367980292 |  |
+| COMB-CUBE-BENT | proved | Optimized constant-composition deletion exponent | Length 63, three nonquadratic bent classes with one bit shortened | upper: 0.21367980293 |  |
 | COMB-CUBE-QUADRATIC | proved | General position limsup exponent | Injective binary encoders of degree at most two | lower: 47/225 |  |
 | COMB-CUBE-FINITE | proved | General position number | Binary cube Q_12 | upper: 49 |  |
 | COMB-CUBE-FINITE | proved | General position number | Binary cube Q_13 | upper: 73 |  |
