@@ -171612,7 +171612,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SHA_SHAPE_CODES.md",
-              "sha256": "1fd6105962d1e54e63cef5bfb6a7c3b88a4d7f6dba76dee5db6dfe700c7db51a",
+              "sha256": "b6a334b9b07dc2664596b831037fa0c433ec1ee8b033b7b178e6de66408a8acd",
               "locator": "Theorem 1, (1)–(3), equal probabilities and the uniform preliminary message at order 256"
             }
           ],
@@ -171645,7 +171645,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SHA_SHAPE_CODES.md",
-              "sha256": "1fd6105962d1e54e63cef5bfb6a7c3b88a4d7f6dba76dee5db6dfe700c7db51a",
+              "sha256": "b6a334b9b07dc2664596b831037fa0c433ec1ee8b033b7b178e6de66408a8acd",
               "locator": "Theorem 2 and (4)–(8), bin estimate, balancing and positive natural density criterion"
             }
           ]
@@ -171671,7 +171671,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SHA_SHAPE_CODES.md",
-              "sha256": "1fd6105962d1e54e63cef5bfb6a7c3b88a4d7f6dba76dee5db6dfe700c7db51a",
+              "sha256": "b6a334b9b07dc2664596b831037fa0c433ec1ee8b033b7b178e6de66408a8acd",
               "locator": "Theorem 3, matching, (9)–(10) and the two Frobenius counts"
             }
           ]
@@ -171697,7 +171697,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SHA_SHAPE_CODES.md",
-              "sha256": "1fd6105962d1e54e63cef5bfb6a7c3b88a4d7f6dba76dee5db6dfe700c7db51a",
+              "sha256": "b6a334b9b07dc2664596b831037fa0c433ec1ee8b033b7b178e6de66408a8acd",
               "locator": "Theorem 4, local corrections, directed symbols (11), (12) and the absolute sign obstruction"
             }
           ]
@@ -171721,8 +171721,84 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SHA_SHAPE_CODES.md",
-              "sha256": "1fd6105962d1e54e63cef5bfb6a7c3b88a4d7f6dba76dee5db6dfe700c7db51a",
+              "sha256": "b6a334b9b07dc2664596b831037fa0c433ec1ee8b033b7b178e6de66408a8acd",
               "locator": "Theorem 5, uniform first tuples and estimate (13) on worst representatives"
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_sha_absolute.py",
+          "artifact_hash": "sha256:58f9f7167fefc50e218f93bb5caed768a490c0461b07bd6c0a3336ca60115e44",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_SHA_SHAPE_CODES.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_sha_absolute.py"
+          ],
+          "id": "ARITH-HECKE-SHA-ABSOLUTE",
+          "title": "Absolute higher pairing signs from two local evaluations",
+          "scope": "For the prepared transposition and signed three-cycle rows at 431, fix one support and a pair of surviving inputs at two primes in the same local part. At every height the local sum (15) recovers the individual sign from one reference value. At height three, (18)–(20) use three quadratic norm equations per residual choice and descent in degree at most 128 over a fixed field for each passing test. For independent inputs this degree is exactly 128 and the moving fields are jointly linearly disjoint over the reference field. Formula (20a) gives the simultaneous group at all heights. Equations (21)–(22) give sufficient prime estimates for fixed-support selection and exact laws.",
+          "proof_type": "written with finite examples",
+          "verification_note": "Internal proof and finite cochain controls through height five. The checks cover the differential, local terms and residual orbits. Global descent and prime cancellation are outside the checks. The interval and word estimates are open.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SHA_SHAPE_CODES.md",
+              "sha256": "b6a334b9b07dc2664596b831037fa0c433ec1ee8b033b7b178e6de66408a8acd",
+              "locator": "Theorem 6, (14)–(20a), and the fixed-support implications (21)–(22)"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_SHA_SHAPE_CODES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SHA-SIGNED-SECOND",
+          "title": "Joint second forms on fixed supports with one negative three-cycle prime under (C)",
+          "scope": "On an edgeless pool of 431 transpositions with pairwise private wedges, the second forms conditional on the first are jointly uniform in natural prime density on the entire negative three-cycle family under (C), including fixed positive-density Frobenius refinements. Type B has relative density 7/1024 for four fixed vertices. Type A still needs a third-sign estimate.",
+          "proof_type": "written",
+          "verification_note": "Internal conditional argument. The order-256 word mass 256^(−m) for the restricted tests additionally requires (22) at height three.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SHA_SHAPE_CODES.md",
+              "sha256": "b6a334b9b07dc2664596b831037fa0c433ec1ee8b033b7b178e6de66408a8acd",
+              "locator": "Theorem 7 and the interval test following (21)"
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_sha_absolute.py",
+          "artifact_hash": "sha256:58f9f7167fefc50e218f93bb5caed768a490c0461b07bd6c0a3336ca60115e44",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_SHA_SHAPE_CODES.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_sha_absolute.py"
+          ],
+          "id": "ARITH-HECKE-SHA-ORDER-256-WITNESSES",
+          "title": "Both order-256 types on the fixed vertices 13, 181, 241 and 653",
+          "scope": "For the twist by −13·181·241·653·q, q=887 gives (ℤ/2)² ⊕ (ℤ/8)² and q=463 gives (ℤ/4)⁴ in two-primary Sha. Both have rank zero, two-Selmer dimension four and normalized valuation eight. At q=23 the third bit vanishes and the length is ten.",
+          "proof_type": "written with finite examples",
+          "verification_note": "Internal direct lattice counts for 21 indices with Sage 10.9 and g++ 13.3.0. The zero-offset certificate was also replayed. No frequency claim.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SHA_SHAPE_CODES.md",
+              "sha256": "b6a334b9b07dc2664596b831037fa0c433ec1ee8b033b7b178e6de66408a8acd",
+              "locator": "Two groups on one explicit support and finite checks"
             }
           ]
         },
@@ -200172,7 +200248,7 @@
         "At 431, moving first pairings on bare prime rows have a quartic residue formula. The joint first-bit law and arbitrary graphs with valuation-two nonedges use (C). All nine rows through weight two against 13 and 3461 are certified without (C). Disjoint finite graphs need at most ceil(H/2) auxiliary factors per vertex for H≥1. For the original countable sequence the accepted Selmer converse gives ranks 0 and 1 on every subproduct of both signs. The exact leading terms use a separate conditional BSD input.",
         "For coded minors at 431 with a private cell of unit cofactor, a bit b gives two-Selmer dimension 2(1−b), regardless of the moving edges. For each fixed tuple, admissible common squarefree twists by three-cycle primes give independent geometric exponents on the zero bits and trivial two-primary groups on the ones, with simultaneous rank zero in relative density one.",
         "For a whole finite table at 431 one varying transposition prime realizes simultaneous two-primary groups at rank zero with positive upper density at fixed height H. The Nordstrom–Robinson table uses 104 old primes plus 2H−1 auxiliaries to prescribe 2,048 exponents. The full group at −77,797,239 is (ℤ/8ℤ)² under the elliptic quotient hypothesis. Its two-primary part needs no such hypothesis.",
-        "At 431 one moving prime realizes any finite code in two-primary groups with rank, two-Selmer dimension, order and normalized valuation fixed coordinatewise. At order 256 the two raw model masses are in ratio 20 to 1. Equal model masses occur at two-rank six. Deterministic thinning gives exact uniform relative frequencies at all cutoffs and positive upper prime density. In every sufficiently late fixed proportional interval one of fourteen products supplies both order-256 types. A finite list with the product selected per prime gives all words at every prime of a positive-density Frobenius set. Natural density after thinning with a single fixed product remains open.",
+        "At 431 one moving prime realizes any finite code in two-primary groups with rank, two-Selmer dimension, order and normalized valuation fixed coordinatewise. At order 256 the two raw model masses are in ratio 20 to 1. Equal model masses occur at two-rank six. Deterministic thinning gives exact uniform relative frequencies at all cutoffs and positive upper prime density. In every sufficiently late fixed proportional interval one of fourteen products supplies both order-256 types. A finite list with the product selected per prime gives all words at every prime of a positive-density Frobenius set. A scalar lift now reads absolute signs at every height from one reference on each local part. On four fixed vertices the primes 887 and 463 give both types. Their positive interval frequencies and positive natural density for uniform words with fixed supports remain open.",
         "At odd semistable conductor with S3 two-torsion, the Rado test is exactly base two-Selmer vanishing, negative discriminant and odd Tamagawa numbers. The full Selmer construction has positive lower density by height. One layer detects μ=0 with bounded λ. The six models have μ=0 on all odd fundamental twists of both signs. The exact λ formula and central comparison here use coprime twists. Five models give the graph. Smith gives positive density within their twist families on base-dependent progressions. The central result by height is conditional.",
         "The integral cyclotomic main conjecture at 2 holds for the six specified models at 307, 431, 433, 503, 537 and 741 and every odd fundamental twist prime to the respective conductor. The algebraic layer bound alone gives Burungale–Tian (RF). For these six residual modules the strict dyadic kernel vanishes throughout the tower. Uniform determinant denominators use Theorem 4.8 only for admissible families.",
         "For full S3 image over a number field, finite averages prescribe any fixed sequence of higher alternating pairings when the exterior squares inject jointly. With even initial two-Selmer dimension this gives rank zero and arbitrary doubled finite two-primary groups on every nonempty finite product. Smith already gives unrestricted single-curve existence. The support bound and common multipliers here are internal arguments without a density claim.",
@@ -591231,11 +591307,11 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_SHA_SHAPE_CODES.md",
-            "sha256": "1fd6105962d1e54e63cef5bfb6a7c3b88a4d7f6dba76dee5db6dfe700c7db51a",
-            "locator": "Criterion (8), Theorems 3–5 and the missing absolute sign after (12)"
+            "sha256": "b6a334b9b07dc2664596b831037fa0c433ec1ee8b033b7b178e6de66408a8acd",
+            "locator": "Criterion (8), Theorems 3–7, interval disagreement (21) and the word test (22)"
           }
         ],
-        "next_action": "Fix one product across all proportional intervals. Theorem 3 supplies both types on one of fourteen products per interval. For the two supports of Theorem 4, seek the simple-wedge and comparison spin margins and exclude the required oscillation of one absolute third sign. Adding a common form pointwise preserves all the stated differences. Theorem 5 allows selection of the product per prime."
+        "next_action": "On one fixed support bound the proportion of unequal third bits in (21) away from zero in every fixed proportional interval. Use (15) with (19)–(20), retaining descent and the local correction. Without (C) also bound the second-form plane mean and the survival frequency. For multiple coordinates control the sums (22)."
       },
       {
         "id": "GAP-ARITH-HECKE-FOUR-181",
@@ -908854,7 +908930,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_SHA_SHAPE_CODES.md",
-          "sha256": "1fd6105962d1e54e63cef5bfb6a7c3b88a4d7f6dba76dee5db6dfe700c7db51a",
+          "sha256": "b6a334b9b07dc2664596b831037fa0c433ec1ee8b033b7b178e6de66408a8acd",
           "locator": "Theorem 1, (1)–(3), equal probabilities and the uniform preliminary message at order 256"
         },
         "assessment": "Index the private pairs of the table by coordinate, fix the sum of exponents and count all histories with the required radical dimensions. The first-form Frobenius test equalizes preliminary words and their model probability of attaining the prescribed common length."
@@ -908872,7 +908948,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_SHA_SHAPE_CODES.md",
-          "sha256": "1fd6105962d1e54e63cef5bfb6a7c3b88a4d7f6dba76dee5db6dfe700c7db51a",
+          "sha256": "b6a334b9b07dc2664596b831037fa0c433ec1ee8b033b7b178e6de66408a8acd",
           "locator": "Theorem 2 and (4)–(8), bin estimate, balancing and positive natural density criterion"
         },
         "assessment": "Apply fixed-field effective Chebotarev at the first step of the weighted induction in each bin. Select a single path by the weighted error up to dyadic endpoints. Capping the equal counts per bin controls incomplete bins while losing negligible weight. The greedy count proves the natural-density criterion."
@@ -908893,7 +908969,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_SHA_SHAPE_CODES.md",
-          "sha256": "1fd6105962d1e54e63cef5bfb6a7c3b88a4d7f6dba76dee5db6dfe700c7db51a",
+          "sha256": "b6a334b9b07dc2664596b831037fa0c433ec1ee8b033b7b178e6de66408a8acd",
           "locator": "Theorem 3, matching, (9)–(10) and the two Frobenius counts"
         },
         "assessment": "Internal proof. Matching the first forms gives common lifts on the proper radical. The mixed third sum is a biquadratic first evaluation. The finite check covers 1,001 four-cell choices at n=7, the active rectangles and all translates of 2,016 polar pairs. It does not construct the fields."
@@ -908914,7 +908990,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_SHA_SHAPE_CODES.md",
-          "sha256": "1fd6105962d1e54e63cef5bfb6a7c3b88a4d7f6dba76dee5db6dfe700c7db51a",
+          "sha256": "b6a334b9b07dc2664596b831037fa0c433ec1ee8b033b7b178e6de66408a8acd",
           "locator": "Theorem 4, local corrections, directed symbols (11), (12) and the absolute sign obstruction"
         },
         "assessment": "Internal conditional proof. A diagonal and a lift of the last fixed vertex span the two unramified coordinates. Asymmetry of the directed symbol gives cancellation under (C). The plane test is finite and no control of an individual third sign follows.",
@@ -908936,10 +909012,71 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_SHA_SHAPE_CODES.md",
-          "sha256": "1fd6105962d1e54e63cef5bfb6a7c3b88a4d7f6dba76dee5db6dfe700c7db51a",
+          "sha256": "b6a334b9b07dc2664596b831037fa0c433ec1ee8b033b7b178e6de66408a8acd",
           "locator": "Theorem 5, uniform first tuples and estimate (13) on worst representatives"
         },
         "assessment": "Internal written proof. Cauchy–Schwarz removes the label weight before comparison. Maximizing over actual arrays within each finite first-form label gives the Frobenius subset. This allows different products at different primes."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-SHA-ABSOLUTE",
+        "premises": [
+          "ARITH-HECKE-SHA-SHAPE-CODES",
+          "ARITH-HECKE-SHA-UNIFORM-SELECTION",
+          "COMB-CT-SIGNED-THREE-CYCLES",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-RADO-RELAXED-LIFT",
+          "EXT-HECKE-SQUAREFREE-BRAUER",
+          "ARITH-HECKE-SHA-ROW"
+        ],
+        "conclusion": "ARITH-HECKE-SHA-ABSOLUTE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_SHA_SHAPE_CODES.md",
+          "sha256": "b6a334b9b07dc2664596b831037fa0c433ec1ee8b033b7b178e6de66408a8acd",
+          "locator": "Theorem 6, (14)–(20a), and the fixed-support implications (21)–(22)"
+        },
+        "assessment": "Compare lifts against the same residual input. The right sign in the differential makes the scalar obstruction a binary primitive. Lower survival and the character of −1 permit simultaneous normalization at both ramified places. Restriction over the reference field reduces the next lift to three norm equations, with descent and Kummer conditions retained."
+      },
+      {
+        "id": "RULE-ARITH-HECKE-SHA-SIGNED-SECOND",
+        "premises": [
+          "ARITH-HECKE-SHA-ABSOLUTE",
+          "COMB-CT-SIGNED-THREE-CYCLES",
+          "ARITH-HECKE-RADO-SELMER",
+          "EXT-ARITH-RAY-CLASS-ARTIN-AND-CONDUCTOR-KERNEL",
+          "SRC-HECKE-RADO-DIRECTED-SPIN"
+        ],
+        "conclusion": "ARITH-HECKE-SHA-SIGNED-SECOND",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_SHA_SHAPE_CODES.md",
+          "sha256": "b6a334b9b07dc2664596b831037fa0c433ec1ee8b033b7b178e6de66408a8acd",
+          "locator": "Theorem 7 and the interval test following (21)"
+        },
+        "assessment": "Normalize residual representatives on three-cycles before choosing the reference in each marked ray class. Apply (15) at height two. The remaining directed symbol has an asymmetric edge by joint evaluation on the old pool.",
+        "assumptions": [
+          "HYP-ARITH-HECKE-SHORT-REAL-SUMS"
+        ]
+      },
+      {
+        "id": "RULE-ARITH-HECKE-SHA-ORDER-256-WITNESSES",
+        "premises": [
+          "COMB-THETA-THREE-CYCLE-CERTIFICATE",
+          "COMB-THETA-THREE-CYCLE-PFAFFIANS",
+          "ARITH-HECKE-431-ORDINARY-TWO-PART",
+          "EXT-HECKE-FOUR-SELMER-RADICAL"
+        ],
+        "conclusion": "ARITH-HECKE-SHA-ORDER-256-WITNESSES",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_SHA_SHAPE_CODES.md",
+          "sha256": "b6a334b9b07dc2664596b831037fa0c433ec1ee8b033b7b178e6de66408a8acd",
+          "locator": "Two groups on one explicit support and finite checks"
+        },
+        "assessment": "Compute the radical from the six pair coefficients by the certified zero offset. Combine its dimension with the length from the full coefficient to recover the two paired exponents."
       },
       {
         "id": "RULE-ARITH-UBC-PAIRING-ROW",
@@ -1042235,6 +1042372,14 @@
               "nodes": [
                 "COMB-INTERLACE-TWISTS",
                 "COMB-INTERLACE-FIELD"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_SHA_SHAPE_CODES.md",
+              "locator": "Theorem 6, Definition 3.2 and Theorem 1.3 with Example 1.4 for the two Kummer sequences in (17)",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-SHA-ABSOLUTE"
               ]
             }
           ],
@@ -1472870,7 +1473015,7 @@
         },
         {
           "path": "arithmetic/HECKE_SHA_SHAPE_CODES.md",
-          "sha256": "1fd6105962d1e54e63cef5bfb6a7c3b88a4d7f6dba76dee5db6dfe700c7db51a",
+          "sha256": "b6a334b9b07dc2664596b831037fa0c433ec1ee8b033b7b178e6de66408a8acd",
           "gaps": [
             "GAP-ARITH-HECKE-SHA-SHAPE-DENSITY"
           ],
@@ -1472880,7 +1473025,10 @@
             "ARITH-HECKE-SHA-UNIFORM-SELECTION",
             "ARITH-HECKE-SHA-SHAPE-INTERVALS",
             "ARITH-HECKE-SHA-SHAPE-SPINS",
-            "ARITH-HECKE-SHA-SHAPE-ALL-WORDS"
+            "ARITH-HECKE-SHA-SHAPE-ALL-WORDS",
+            "ARITH-HECKE-SHA-ABSOLUTE",
+            "ARITH-HECKE-SHA-SIGNED-SECOND",
+            "ARITH-HECKE-SHA-ORDER-256-WITNESSES"
           ],
           "dependencies": [
             "ARITH-HECKE-SHA-TABLES",
@@ -1472900,13 +1473048,18 @@
             "EXT-HECKE-KUMMER-INDUCED-LIFT",
             "EXT-ARITH-RAY-CLASS-ARTIN-AND-CONDUCTOR-KERNEL",
             "SRC-HECKE-RADO-DIRECTED-SPIN",
-            "HYP-ARITH-HECKE-SHORT-REAL-SUMS"
+            "HYP-ARITH-HECKE-SHORT-REAL-SUMS",
+            "COMB-CT-SIGNED-THREE-CYCLES",
+            "EXT-HECKE-RADO-RELAXED-LIFT",
+            "EXT-HECKE-SQUAREFREE-BRAUER",
+            "COMB-THETA-THREE-CYCLE-CERTIFICATE",
+            "COMB-THETA-THREE-CYCLE-PFAFFIANS"
           ],
           "statements": [
             {
               "locator": "Theorem 1 (Codes at constant valuation).",
               "kind": "theorem",
-              "line": 48,
+              "line": 58,
               "title": "Theorem 1 (Codes at constant valuation).",
               "nodes": [
                 "ARITH-HECKE-SHA-SHAPE-CODES"
@@ -1472916,7 +1473069,7 @@
             {
               "locator": "Theorem 2 (Uniform words at all cutoffs after thinning).",
               "kind": "theorem",
-              "line": 250,
+              "line": 260,
               "title": "Theorem 2 (Uniform words at all cutoffs after thinning).",
               "nodes": [
                 "ARITH-HECKE-SHA-UNIFORM-SELECTION"
@@ -1472926,7 +1473079,7 @@
             {
               "locator": "Open question (Positive natural density).",
               "kind": "open question",
-              "line": 383,
+              "line": 393,
               "title": "Open question (Positive natural density).",
               "nodes": [
                 "GAP-ARITH-HECKE-SHA-SHAPE-DENSITY"
@@ -1472936,7 +1473089,7 @@
             {
               "locator": "Theorem 3 (Simultaneous supply on a finite array).",
               "kind": "theorem",
-              "line": 427,
+              "line": 437,
               "title": "Theorem 3 (Simultaneous supply on a finite array).",
               "nodes": [
                 "ARITH-HECKE-SHA-SHAPE-INTERVALS"
@@ -1472946,7 +1473099,7 @@
             {
               "locator": "Theorem 4 (Individual second forms and a relative third sign).",
               "kind": "theorem",
-              "line": 602,
+              "line": 612,
               "title": "Theorem 4 (Individual second forms and a relative third sign).",
               "nodes": [
                 "ARITH-HECKE-SHA-SHAPE-SPINS"
@@ -1472956,15 +1473109,35 @@
             {
               "locator": "Theorem 5 (All words at each prime of a Frobenius set).",
               "kind": "theorem",
-              "line": 848,
+              "line": 858,
               "title": "Theorem 5 (All words at each prime of a Frobenius set).",
               "nodes": [
                 "ARITH-HECKE-SHA-SHAPE-ALL-WORDS"
               ],
               "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 6 (Two local evaluations at every height).",
+              "kind": "theorem",
+              "line": 988,
+              "title": "Theorem 6 (Two local evaluations at every height).",
+              "nodes": [
+                "ARITH-HECKE-SHA-ABSOLUTE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 7 (Second forms and the remaining prime test).",
+              "kind": "theorem",
+              "line": 1352,
+              "title": "Theorem 7 (Second forms and the remaining prime test).",
+              "nodes": [
+                "ARITH-HECKE-SHA-SIGNED-SECOND"
+              ],
+              "mapping_kind": "exact-statement"
             }
           ],
-          "explanation": "Fixed-order group codes, fixed-support thinning and the interval criterion. Comparison fields give simultaneous interval bounds with a changing cell, a conditional spin law and a finite choice of products at each prime."
+          "explanation": "Fixed-order codes, fixed-support thinning, comparisons, absolute higher pairings, the norm equations at height three, conditional signed second law and order-256 witnesses. The interval estimate is open."
         },
         {
           "path": "arithmetic/hecke-slice-profiles/replay/check_sha_shape_codes.py",
@@ -1472979,6 +1473152,21 @@
           "dependencies": [],
           "statements": [],
           "explanation": "Exact checks of history masses, the first tests, polar pairs, planes and four-cell patterns. No prime estimates."
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_sha_absolute.py",
+          "sha256": "58f9f7167fefc50e218f93bb5caed768a490c0461b07bd6c0a3336ca60115e44",
+          "gaps": [],
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-SHA-ABSOLUTE",
+            "ARITH-HECKE-SHA-ORDER-256-WITNESSES"
+          ],
+          "dependencies": [
+            "COMB-THETA-THREE-CYCLE-CERTIFICATE"
+          ],
+          "statements": [],
+          "explanation": "Finite cochain and norm composition checks in Python. With sage -python and --examples also checks direct counts for the two groups and the control at 23."
         },
         {
           "path": "combinatorics/FIVE_FACTOR_CODES.md",

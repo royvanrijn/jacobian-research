@@ -44,6 +44,16 @@ individual density of \(B\) and isolates a remaining third sign for
 prime, [Theorem 5](#uniform-words-if-the-common-product-may-be-selected)
 gives all words at each prime in a positive-density Frobenius set.
 
+[Theorem 6](#reading-the-absolute-third-sign) reads an individual
+third sign with one initial value per local part. The new scalar
+lift uses three quadratic norm equations and finite descent tests.
+For an independent pair the moving field has degree 128 over
+the fixed reference field, with joint linear disjointness for
+distinct moving primes. On the [signed three-cycle family](#fixed-supports-on-the-signed-three-cycle-family)
+the primes 887 and 463 give \(A\) and \(B\) on the same four
+fixed vertices. Theorem 7 gives the second law under the short-sum
+hypothesis. The prime estimate for the third sign remains open.
+
 ## Fixed supports
 
 **Theorem 1 (Codes at constant valuation).**
@@ -945,6 +955,579 @@ representatives. The quantifiers still allow the witnessing
 product to depend on \(q\). The fixed-product question (8)
 remains open.
 
+## Reading the absolute third sign
+
+Keep **one** support and change the moving prime from \(w\) to \(q\).
+This detects a shift depending on the prime, invisible in (10).
+It costs a lift of a scalar cochain from two to four. The extra digit
+of that cochain at the two ramified primes is the missing observable.
+At height three it can be obtained by quadratic norm equations over
+one fixed field. The field in which one evaluates Frobenius still
+depends on \(q\).
+
+Use either of the following families.
+
+* Fix one output of Theorem 1. The moving primes are transpositions
+  on the prepared row.
+* Take an edgeless pool as in the
+  [signed three-cycle theorem](../combinatorics/THETA_THREE_CYCLES.md#signed-three-cycle-twists).
+  For each output fix \(2d\) vertices \(I\) and use
+  \(D(q)=-q\prod_{p\in I}p\) on the entire negative three-cycle
+  family \(\mathcal Q_-\). Its density is \(1/6\). The marked space
+  is again fixed, now without auxiliary edges. For these supports
+  replace the last valuation in (1) by \(d+T\) by
+  [the signed coefficient identity (3)](../combinatorics/THETA_THREE_CYCLES.md#reading-one-form-on-many-supports).
+
+For comparing two primes use the same local square classes of
+\(-q,-w\) at \(\Sigma\), consisting of two, infinity, 431 and
+the fixed primes. This is a finite partition by progressions.
+Write \(C_j^r,F_j^r\) for the form and its domain at \(r\).
+All residual classes are locally zero at the moving prime.
+In the first family this follows from isolation of the last edge.
+In the second it follows from the three-cycle action.
+
+**Theorem 6 (Two local evaluations at every height).**
+Let \(q\ne w\) belong to the same part and take
+\(x,y\in F_h^w\cap F_h^q\), \(h\ge1\). Put \(N=2^h,\ m=N/2\),
+\(A_0=E_{D(w)},\ V=E[2]\), \(\chi=\chi_{q/w}\) with values lifted to \(0,1\),
+and \(\varepsilon=1-2\chi\). Use the reference action on \(A_0[N]\) and write
+scalar values in \(\mu_N\) additively. Subscripts indicating reduction of
+the level are suppressed. Use the Weil pairing in vector cups.
+Choose the following data.
+
+1. Take \(N\)-Selmer cocycles \(X,Y\) on \(A_0\) lifting \(x,y\),
+   both identically zero at \(w\), and an \(N\)-Selmer cocycle
+   \(X'\) on the \(q\)-twist with the same residual cocycle as \(X\).
+   Write \(X'(g)=\varepsilon(g)gP-P\) at \(q\).
+   Put
+   \[
+        u=(\varepsilon X'-X)/2,\qquad
+        Df=df-2f\smile\chi\quad\text{for one-cochains }f.
+   \]
+   The first product is pointwise. Division by two of an even
+   coordinate at level \(N\) gives a coordinate at level \(m\).
+2. Choose a level-\(N\) primitive \(\Gamma\) and a level-\(m\)
+   scalar cochain \(z\) satisfying
+   \[
+    d\Gamma=Y\smile X,\qquad
+    Du=X\smile\chi,\qquad
+    Dz=-Y\smile u-\Gamma\smile\chi .                             \tag{14}
+   \]
+   Take \(\Gamma\) unramified outside \(\Sigma\), and \(z\)
+   unramified outside \(\Sigma\) as well, including at \(q,w\).
+   Unramified here means inflated from the residue group.
+   The choices are joint. The construction below adjusts one
+   binary digit at a time.
+
+Set \(\lambda_w=\Gamma,\ \lambda_q=\Gamma+Y\smile P\) locally.
+Then each numerator below is divisible by \(m\), and
+\[
+ \boxed{\quad C_h^q(x,y)=C_h^w(x,y)+
+     \sum_{\ell=q,w}
+       \frac{\lambda_\ell(\operatorname{Fr}_\ell)-
+                    2z(\operatorname{Fr}_\ell)}{m}\pmod 2 .\quad} \tag{15}
+\]
+Here and below use arithmetic Frobenius. The scalar term involving
+\(P\) uses the cup with a **zero**-cochain, hence \(gP\) on the
+right of the pairing. In particular with \(h=3\) the denominator
+is four and \(z\) takes values in \(\mu_4\). One initial bit per
+nonempty part for the specified inputs suffices. No survival
+assumption is needed on the complement of the two inputs.
+
+### The differential and the local terms
+
+**Proof.** At a ramified twist of an odd good prime the local group
+modulo \(N\) is generated by its rational two-torsion. Indeed the
+open pro-odd subgroup is uniquely two-divisible and inertia acting
+by \(-1\) excludes a rational point of order four. A Kummer class
+reducing to zero is therefore a coboundary. This gives the two
+normalizations at \(w\), and \(P\) after matching the residual
+cocycle of \(X'\) by a global coboundary. A primitive for the first
+equation of (14) exists by Kummer isotropy and the Brauer injection.
+At an extra odd place, including \(w\), its inertia is a homomorphism
+since the cup is unramified. Subtract the appropriate multiple of
+the \(N\)-th root Kummer cocycle of that prime. This kills the tame
+inertia and makes the primitive unramified there. These are the
+same corrections as for the
+[four-torsion primitive](HECKE_FOUR_SPIN.md#3-evaluating-the-pairing).
+
+Use normalized inhomogeneous cochains. With \(A_0[N]\) and
+\(\mu_N\) written in coordinates, reduction from level \(2N\)
+to \(N\) means doubling on points and squaring on roots.
+Inclusion in the opposite direction multiplies coordinates by
+two. The right action in (14) comes from
+\((\varepsilon X')(gs)=\varepsilon(s)(\varepsilon X')(g)
++g(\varepsilon X')(s)\). Subtract \(X\) and divide by two to
+get the middle equation. At \(q\) put \(n=u-P\chi\), so that
+\[
+       2n=dP-X,\qquad
+       dz+Y\smile n+(\lambda_q-2z)\smile\chi=0\pmod m .          \tag{16}
+\]
+The cochain \(n\) is unramified. At \(w\) the second equation
+holds with \(n=0,\lambda_w=\Gamma\) since \(Y=0\).
+For unramified \(z\), evaluate on \((g,\tau)\) with
+\(\chi(\tau)=1\) on inertia. This forces
+\(\lambda_\ell=2z\bmod m\). In particular \(dz=-Y\smile n\)
+there. Also \(d\lambda_\ell=-2Y\smile n\) at level \(N\),
+so \((\lambda_\ell-2z)/m\) is an unramified binary character.
+
+We first prove (15) whenever the data exist. Lift \(u,z\)
+arbitrarily to cochains \(U,Z\) at level \(N\), and put
+\[
+  b_*=(DU-X\smile\chi)/m,\qquad
+  e_*=(DZ+Y\smile U+\Gamma\smile\chi)/m .                       \tag{17}
+\]
+Here \(b_*\) is \(V\)-valued and \(e_*\) is binary. If \(f\) lifts
+\(X\) to level \(2N\), use \(f'=\varepsilon(f+2U)\) there for
+\(X'\), writing \(2U\) for inclusion in level \(2N\).
+With \(d'\) the twisted differential, expansion gives
+\[
+ d'f'(g,s)=\varepsilon(gs)
+     \left(df(g,s)+2(DU-X\smile\chi)(g,s)\right).
+\]
+Thus the two binary lift defects differ by \(b_*\).
+Moreover \(de_*=y\smile b_*\). Indeed \(d\chi=2\chi\smile\chi\),
+\(d(DZ)=-2DZ\smile\chi\), and the differential of the other
+two terms in the numerator of \(e_*\) is
+\[
+ -Y\smile(DU-X\smile\chi)
+       -2(Y\smile U+\Gamma\smile\chi)\smile\chi .
+\]
+This proves the primitive identity after division, including the
+twist term on \(Z\).
+
+Apply [Morgan–Smith, Definition 3.2, Theorem 1.3 and Example 1.4](https://arxiv.org/pdf/2103.08530v3#page=11)
+to \(0\to V\to E[2N]\to E[N]\to0\) on each twist, with
+Kummer conditions and other input \(y\). Use the
+[cup interchange in the central evaluation](HECKE_PRIME_SPIN.md#a-four-coordinate-lift)
+to put \(y\) on the left. Explicitly for a binary vector two-cocycle
+\(b\), the differential of \(e(b(g,s),y(gs))\) is the sum of the
+two cup orders. For \(b=dl\) locally this cochain differs from
+\(l\smile y+y\smile l\) by \(d(e(l(g),y(g)))\).
+Thus (17) supplies the primitive for the **sum** of the two
+pairings. Taking local Kummer lifts \(f_v,f'_v\) of \(X,X'\)
+as cocycles replaces \(U\) in \(e_*\) by
+\(U_v=(\varepsilon f'_v-f_v)/2\). Indeed the sum of the two
+local discrepancies is \((U-U_v)/m\) in binary coordinates.
+We can use any local lift of \(z\) for \(Z\), since a change
+adds a binary coboundary after division.
+
+At the split places in \(\Sigma\), \(U_v\) is Kummer by
+compatibility with inclusion of torsion. The numerator becomes
+\(dZ+Y\smile U_v\), zero in local \(H^2(\mu_N)\) by isotropy.
+Its quotient gives zero by injectivity of
+\(H^2(\mu_2)\to H^2(\mu_N)\) into the same Brauer group.
+At good places away from \(q,w,\Sigma\) take unramified lifts.
+
+At \(q\) lift \(P\) to \(\widetilde P\) at level \(2N\), take
+its twisted coboundary and take \(f_q\) unramified. Then
+\(U_q=n_*+\widetilde P\chi\) with
+\(2n_*=d\widetilde P-f_q\), and \(n_*\) unramified. At \(w\)
+we again use \(Y=0\). Taking \(Z\) unramified, the local numerator
+in both cases is
+\[
+       dZ+Y\smile n_*+(\lambda_\ell-2Z)\smile\chi ,
+\]
+where the middle term is zero at \(w\). The first two terms
+together are divisible by \(m\) by (16) and give an unramified
+binary two-cocycle after division. Their invariant vanishes.
+The last term gives precisely the Frobenius bit in (15) since
+the second character is ramified. This proves the formula.
+
+### Constructing the scalar lift
+
+Reduce the chosen \(X,Y,X',P,\Gamma\) to each lower level.
+For \(j=1\) the level-one scalar is vacuous. Suppose we have
+\(z\) modulo \(t=2^{j-1}\) and want to reach \(2t\), with \(j<h\).
+At height \(j\) both pairings vanish by survival through \(h\).
+By the formula just proved the two local bits agree. If both are
+one, reverse both as follows.
+
+* At \(j=1\) add the \(N\)-th root Kummer cocycle of \(-1\)
+  to \(\Gamma\).
+* At \(j>1\) add \((t/2)\chi_{-1}\) to \(z\bmod t\).
+
+These changes preserve the equations already imposed. Both primes
+are \(3\bmod4\), so the changes make
+\(\lambda_\ell-2z=0\bmod 2t\) at both places, as unramified
+cochains. This simultaneous correction is where the signs of the
+prime discriminants enter.
+
+Lift \(z\) arbitrarily to \(Z\) modulo \(2t\), taking an
+unramified lift wherever \(z\) is unramified. Now the obstruction
+\[
+           (DZ+Y\smile u+\Gamma\smile\chi)/t\bmod2
+\]
+is a binary two-cocycle by the differential calculation with
+\(U=u\bmod 2t\). At the split places \(u\) is Kummer by the
+same inclusion argument, so the binary class vanishes there by
+isotropy and the injection into \(H^2(\mu_{2t})\). At \(q,w\) the potentially ramified
+term just vanished. Everywhere else the cocycle is unramified.
+Hence it is globally exact by Brauer injectivity. Correct \(Z\)
+by \(t\) times a binary primitive, killing its extra odd inertia
+by quadratic characters of the corresponding rational primes.
+This includes \(q,w\), since the obstruction there is inflated
+from the residue group. This proves existence by induction.
+The terminal sum is independent of every allowed choice by (15).
+\(\square\)
+
+### Three norm equations for the third bit
+
+There is a description of (15) using only fixed reference data,
+ordinary Kummer extensions and three norm equations per residual
+choice. In particular there is no need to supply a moving
+eight-Selmer cocycle as an oracle. We spell out the descent checks
+because just picking three norm solutions independently would not
+give the sign.
+
+Set \(h=3\). On the reference side fix \(X,Y\), and include both
+possible choices of \(\Gamma\) above. Take a fixed finite Galois
+field \(K\) carrying the level-eight actions, cocycles and primitives,
+including \(\mu_8\). It may be chosen unramified outside
+\(\Sigma,w\). Keep \(w\) fixed for all \(q\) on this part with the
+given surviving inputs. To compute the bit, seek a pair \(u,z\)
+modulo four satisfying (14), unramified off \(\Sigma,q,w\), with
+\(z\) unramified also at \(q,w\). At \(\Sigma\) impose just
+the four-Kummer condition on \(u\). Form
+\[
+                         X'=\varepsilon(X+2u).
+\]
+Require \(X'\) to be unramified at \(w\) and a coboundary
+at \(q\), retaining \(P\). Then \(X'\) is an eight-Selmer
+cocycle. Indeed (14) gives the cocycle equation. At \(\Sigma\)
+use splitting and inclusion, and at the remaining good places
+use unramifiedness. Conversely the proof of Theorem 6 supplies
+such a choice.
+
+On \(G_K\) the three coordinates \(f_i\) of \((u,z)\) in fixed
+bases satisfy
+\[
+           f_i(gs)=\varepsilon(s) f_i(g)+f_i(s)\pmod4 .           \tag{18}
+\]
+Write \(f_i\bmod2=\chi_{a_i}\), \(a_i\in K^\times/K^{\times2}\).
+Only classes of even valuation off the primes over
+\(\Sigma,q,w\) occur. This is a finite list of bounded size
+independent of \(q\). In fact the kernel of all valuation parities
+maps into the two-torsion of the ideal class group by halving
+the divisor, with kernel the units modulo squares. At most
+\([K:\mathbb Q]\) new parities are allowed at \(q\).
+
+Let \(d=q/w\), so \(L=K(\sqrt d)\) is quadratic by ramification
+at \(q\). For each coordinate solve
+\[
+                N_{L/K}\alpha_i=a_i .                            \tag{19}
+\]
+To see necessity, let \(k_i\) be the Kummer cocycle of a fourth
+root of \(a_i\) in \(\mathbb Z/4\) using a primitive fourth root of unity in \(K\).
+Then \(d((f_i-k_i)/2)=\chi_{a_i}\smile\chi\) in binary cochains.
+Thus the quaternion algebra \((a_i,d)\) splits. Here we use
+the elementary cup interpretation of the norm criterion.
+The coboundary of
+\((\sqrt{a_i})^{\chi(g)}\) in multiplicative notation is the
+cup sign times \(a_i^{\chi(g)\chi(s)}\). The latter factor set
+on the quadratic quotient splits exactly for a norm. To check
+necessity on the absolute group, trivialize the
+splitting cochain on \(G_L\) by Hilbert 90. Its value on the
+other coset then lies in \(L^\times\) and has norm \(a_i\).
+
+Conversely define \(t_i(g)\) by
+\[
+ g\sqrt{\alpha_i}=(-1)^{t_i(g)}
+       (\sqrt{\alpha_i})^{\varepsilon(g)}
+       (\sqrt{a_i})^{\chi(g)} .
+\]
+Composition gives \(dt_i=\chi_{a_i}\smile\chi\). All solutions of
+(18) with that reduction are exactly
+\[
+       f_i=k_i+2t_i+2\chi_{\beta_i},\qquad
+                  \beta_i\in K^\times/K^{\times2}.               \tag{20}
+\]
+The correction classes again range over a bounded list. Outside the
+allowed places their inertia must cancel the inertia of the first
+two terms, prescribing all those valuation parities. The list is
+empty or a coset of the earlier finite group. This handles extra
+primes of a norm solution without an assumption about its support.
+
+For clarity, the following finite procedure enforces descent.
+On \(\mathbb Z/4\oplus A_0[4]\oplus\mu_4\) use
+\[
+ g(a,v,c)=(a,gv-aX(g),\,gc+e_4(Y(g),gv)+a\Gamma(g)).
+\]
+The first equation of (14) gives the group law. For
+\(T=(\chi,u,z)\), (14) is equivalent to
+\(T(gs)=\varepsilon(s)T(g)+gT(s)\).
+The simultaneous kernel of \(\chi,f_1,f_2,f_3\) on \(G_K\)
+is normal there by (18), of index at most \(2\cdot4^3=128\).
+It must be normal over \(\mathbb Q\) too for a global solution,
+since \(G_K\) acts trivially on the displayed module. Discard
+failures. On the resulting finite quotient try the values on
+one representative of each coset of \(G_K\), extend by the
+displayed rule and check it on all products, fixing the first
+coordinate to \(\chi\). Check the stated local conditions on the
+decomposition and inertia groups, using the fixed Kummer images
+at \(\Sigma\). Every global solution occurs, and any passing
+choice gives (15). Thus the moving extension over \(K\) needed
+for a passing test has degree at most 128. This bound concerns
+one test, with no bound of 128 on the degree of \(K\).
+
+At unramified places (20) reads the action on fourth and square
+roots by residue field powering, and (15) takes the indicated
+unramified local values even above the two ramified primes.
+This describes the extra arithmetic beyond (11). The norm
+solutions vary with the prime. A fixed-field Chebotarev argument
+on the reference data does not estimate their contributions.
+
+### Exact degree and independent local choices
+
+The varying field has additional structure. For independent
+\(x,y\) the bound 128 above is **attained for every passing test**.
+More generally fix \(h\ge2,\ m=2^{h-1}\), and compare \(q,w\)
+simultaneously in any list of outputs in the same family. Use
+\(l\) independent left inputs in \(H^1(\mathbb Q,V)\) and
+\(b\) evaluations with linearly independent wedges there.
+A left input may be used several times on one output, with
+identical \(X,X',u\). Use one \(z\) per evaluation. For example
+on a surviving space of dimension \(k\ge2\) take the entries
+\(i<j\) in a basis. Then \(l=k-1,\ b=\binom k2\).
+Disjoint supports allow concatenation. Let \(K\) carry all the
+fixed data at level \(2^h\) as above, including the two possible
+primitives for each evaluation. The field \(L_q\) over \(K\) cut
+out by the common kernel of \(\chi\), the \(u\)'s and the \(z\)'s
+satisfies
+\[
+  \operatorname{Gal}(L_q/K)\simeq
+      (\mathbb Z/m)^{2l+b}\rtimes\{\pm1\},                         \tag{20a}
+\]
+with inversion action. For fixed reference data these fields
+are jointly linearly disjoint over \(K\) for distinct \(q\).
+
+Indeed the module after (20) works modulo \(m\) with one first
+coordinate, one middle block per left input and one last coordinate
+per wedge. The group law follows coordinatewise. On \(G_K\) the
+rule for \(T\) is the right version of the indicated semidirect
+product law, converted to the usual left one by multiplying the
+vector by \(\varepsilon\). Its kernel is normal over \(\mathbb Q\).
+Take a tame inertia generator \(\tau\) at \(q\). Since \(K\) is
+unramified there, \(\tau\in G_K\) and its first coordinate is one.
+For any absolute Galois element \(s\),
+\[
+         T(s\tau s^{-1})=\varepsilon(s)(sT(\tau)-2T(s)).
+\]
+Modulo two the conjugates therefore give the orbit of \(T(\tau)\)
+under the fixed binary module. This is the entire affine slice
+with first coordinate one. On elements fixing \(V\), the middle
+translations are arbitrary by
+[joint evaluation](HECKE_SHA_PROGRAMMING.md#relations-and-uniformity).
+Commutators fix these coordinates and translate the last ones
+by the evaluations of simple dual wedges on the \(b\) given
+wedges. They span all \(b\) bits by independence. This proves
+the orbit assertion even with repeated left inputs.
+
+Products of two such conjugates give translations spanning
+\(\mathbb F_2^{2l+b}\) on reduction. Any lifts of a basis give
+an invertible matrix over \(\mathbb Z/m\), proving (20a).
+In particular the inertia groups over \(q\) generate the whole
+relative group. For any other moving prime the resulting field is unramified
+over \(q\) since all cochains are unramified away from the
+fixed places and their own moving prime. The intersection with
+their compositum is therefore trivial over \(K\). Induction
+gives the joint assertion.
+
+This also exhibits a precise local freedom. In the quotient over
+\(\mathbb Q\), fix the inertia image at \(q\) and the image of
+a Frobenius lift in the quotient forgetting the last digits
+of all \(z\)'s. The \(2^b\) possible lifts are obtained by
+multiplication by the last-coordinate vectors with entries in
+\(\{0,m/2\}\) in (20a). They are central by the module action.
+They preserve the tame relation, \(\chi,X'\), the local
+coboundary choices \(P\) and the unramified condition on \(z\).
+They change the \(q\)-terms of (15) by all binary vectors, once
+each. This is a count of **labelled local lifts**. For an actual
+prime only its own Frobenius is available. Disjointness permits
+Chebotarev tests at a fresh prime in any finite collection of
+these fields. It gives no such distribution at the prime defining
+each field.
+
+## Fixed supports on the signed three-cycle family
+
+**Theorem 7 (Second forms and the remaining prime test).**
+Use the second family of Theorem 6 with the coordinate sets of
+Theorem 1 on an edgeless pool, so distinct coordinates share at
+most one vertex. The first forms are independent uniform forms
+on \(\mathcal Q_-\), also in each compatible fixed progression.
+Under (C), given these first forms, the second forms are jointly
+uniform on their respective radicals in natural density. The latter
+conclusion persists on any fixed positive-density Frobenius
+refinement of the first stratum. Thus already with just four
+fixed primes the relative natural density of \(B\) under (C)
+is \(7/1024\).
+
+**Proof.** The signed first theorem gives the first assertion by
+privacy of every pair of vertices. For the second, take a nontrivial
+Fourier character of the tuple of second forms and write it as
+a sum on simple wedges \(x\wedge y\), using a separate copy for
+each evaluation. Its total wedge in the old space is nonzero.
+Partition by the square classes at \(\Sigma\), using the union
+of the fixed supports. We apply (15) at \(h=2\).
+
+First make a finite Galois field \(M\) containing all residual
+actions, first tests, refinements, \(i=\sqrt{-1}\), all binary
+representatives of the inputs up to coboundary, and primitives
+\(d\gamma=y\smile x\) for these choices. The primitives exist
+by Kummer isotropy on the old twists. Remove extra odd inertia as
+above. For each Frobenius representative \(g\) normalize the inputs
+to vanish at \(g\) by invertibility of \(g-1\) on \(V\). Add
+\(\chi_{-1}\) as necessary to make every \(\gamma(g)=0\).
+These choices vanish on the preimage of \(\langle g\rangle\).
+
+In \(J=M^{\langle g\rangle}\) take marked degree-one primes with
+symbol \(g\) in \(M/J\), partitioned by narrow ray class as for
+(11). Choose a reference \(\mathfrak w\) in each occurring class
+**after** this partition. Four-Selmer lifts \(X,Y\) at \(w\) exist
+by the first tests and can be made zero there with the prescribed
+reductions. Indeed a local primitive of either lift reduces to an
+invariant, hence to zero. Arrange \(\Gamma\bmod2=\gamma\) by
+adding a fourth-root Kummer cocycle. The binary discrepancy is
+unramified off \(\Sigma\) and thus has such a lift supported there.
+
+For \((\alpha)=\mathfrak q/\mathfrak w\) with the ray and sign
+conditions use the permutation Kummer construction of (11),
+mapping the basis element at \(a\langle g\rangle\) to
+\((1,x(a),\gamma(a))\) in the binary reduction of the module
+above. This gives \((\chi,u,z)\) in (14) since
+\(N_{J/\mathbb Q}\alpha=q/w\). At the two marked primes the
+only odd valuation is at the identity embedding, so \(u,z\)
+are unramified there in the normalized local frame. At \(\Sigma\)
+the permutation cocycle is a coboundary, so \(u\) is locally
+Kummer modulo a multiple of \(x\), itself Kummer. Consequently
+\(X'=\varepsilon(X+2u)\) is four-Selmer, using local vanishing
+at \(q,w\) by the filtration with factors \(V\).
+At \(q\), \(P\bmod2=0\) by the same absence of invariants,
+and \(Y\bmod2=0\) there. Thus \(Y\smile P=0\bmod4\).
+
+Formula (15) now gives (11) with row \(\sum\gamma(a)\), up to
+the initial bit, a fixed character and a residue test at \(w\).
+Indeed \(\Gamma/2\) is a character over \(J\) since the two
+four-lifts there take values in the isotropic two-torsion.
+At either marking \(z\) multiplies the square-root signs on
+the indicated embeddings. The identity embedding is excluded.
+A change of generator leaves the corrected evaluation unchanged
+by (15). On elements fixing \(V\) the inverse sum of the row is
+\(\sum e(y(a),x(a))\). Joint evaluation on the old space makes
+this one somewhere, since two linear functionals detect the
+nonzero total wedge. The [directed estimate under (C)](HECKE_PRIME_SPIN.md#the-relation-on-embeddings)
+applies with the fixed residue, sign and class weights just as
+for (11). Undo the constant marking multiplicities and sum over
+the finite partition. Fourier inversion proves the claim.
+\(\square\)
+
+### A test without an initial bit
+
+For two primes \(q,r\) on the same support in a single local
+part, denote the sum of the two quotients in (15) by
+\(D_h(q,r;x,y)\), taking \(w=r\). Set the diagonal to zero.
+Equivalently add the evaluations with any common fixed reference
+on which the inputs survive. This lets one use a fixed \(K\)
+in (19)–(20) on each part. In a finite nonempty sample of survivors
+put \(p=\Pr(C_h^q(x,y)=1)\). Sampling twice with replacement gives
+\[
+             \Pr(D_h=1)=2p(1-p),\qquad
+             \mathbb E(-1)^{D_h}=(1-2p)^2 .                       \tag{21}
+\]
+The two primes vary on the **same support**. This removes the
+unknown reference bit while retaining sensitivity to the
+prime-dependent change after (12).
+
+Here is a sufficient interval test with explicit losses.
+Fix a compatible progression giving one local part and take all
+frequencies relative to its row. Use \(d=2,T=4\), fix **one**
+rank-two first matrix and a basis \(x,y\) of its radical.
+Require the following bounds in the liminf sense of (8), with
+positive constants independent of \(s\).
+
+* On the zero first matrix the mean number of planes with nonzero
+  second bit is at least \(16+\delta\).
+* The specified rank-two matrix with zero second bit has frequency
+  at least \(\alpha\) in the row. Among pairs of these primes in
+  the interval the proportion giving one in the sum in (15) for \(h=3\)
+  is at least \(\eta\).
+
+Then the same support supplies \(B\) with interval lower bound
+\(\delta/256\) and \(A\) with bound \(\alpha\eta/2\).
+Use the plane count after (11), the \(1/64\) first mass, and
+\(2p(1-p)\le2p\) in (21). Criterion (8) gives a uniform selection
+of positive natural density. Under (C) one can take
+\(\delta=3/2,\ \alpha=1/128\) by Theorem 7. Only the positive
+disagreement bound on the norm evaluations is then needed in this
+test. The bound asks for no particular bias or limiting value.
+
+### A sufficient estimate for exact word laws
+
+On the same signed family the following stronger estimate would
+suffice for all fixed alphabets of Theorem 1. In one compatible
+progression fixing the old local data, take any prescribed history
+of forms through height \(j-1\), \(2\le j\le H\), having positive
+lower relative density. For each nonzero tuple of bivectors on
+the surviving spaces, sum the two local quotients of (15) at height
+\(j\) over a simple-wedge decomposition of the tuple. Write
+\(D_j^*(q,r)\) for this bit. The required estimate is
+\[
+              \sum_{q,r\in R_N}(-1)^{D_j^*(q,r)}=o(|R_N|^2),       \tag{22}
+\]
+where \(R_N\) consists of the primes with this history among the
+first \(N\) row primes. All supports stay fixed. By (21) the sum
+is exactly the square of the corresponding Fourier sum. Thus (22)
+at each step gives the independent uniform transition by Fourier
+inversion, and every child has positive density. Induction from
+the signed first theorem gives the precise masses (2) in natural
+density. Thinning by (8) gives exact uniform words for any code
+at any common relative mass up to the least word mass.
+
+At order 256 one can reduce the number of tests. Return to
+\(m\) for the word length. For each binary
+word prescribe in each \(A\)-position the specified rank-two
+first matrix and zero second bit. In each \(B\)-position prescribe
+zero first matrix and allow a fixed list of **16** of the 28
+nonsingular second matrices. Under (C) these tests have joint
+relative mass \(64^{-m}2^{-\#A}4^{-\#B}\) for word length \(m\).
+Use (22) at height three only on this union of histories, for
+each nonempty subset of the \(A\)-positions. Uniformity of those
+third bits gives a factor \(2^{-\#A}\) for all ones, so every
+successful word has relative mass **\(256^{-m}\)**. These events
+are disjoint by the first matrices. Every code is then exactly
+uniform on their union, with rank zero, two-Selmer dimension four,
+order 256 and \(b(D)=8\) in each position. This last assertion is
+conditional on the stated estimates. Even the one-coordinate
+positive disagreement bound is open here. Formula (21) explains
+why simply averaging the two-prime expression cannot by itself
+prove cancellation.
+
+### Two groups on one explicit support
+
+Take \(I=(13,181,241,653)\) and \(D(q)=-q\prod_{p\in I}p\).
+Use the [zero-offset certificate](../combinatorics/THETA_THREE_CYCLES.md#an-explicit-four-prime-pool)
+for the first form. The columns list the raw pair coefficients
+in lexicographic order, the full coefficient and the dimension
+of the first radical.
+
+| \(q\) | 12 | 13 | 14 | 23 | 24 | 34 | 1234 | \(\dim F_2\) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 23 | 4 | 24 | 20 | 28 | −8 | 4 | −128 | 2 |
+| 463 | 0 | 0 | 0 | 8 | 96 | −48 | −704 | 4 |
+| 887 | 44 | −16 | 4 | 0 | −12 | −8 | −320 | 2 |
+
+The pair entries divided by four give the first matrix modulo
+two. The length is twice the valuation of the full entry minus
+four. Thus \(q=463,887\) both give length eight, with types
+\(B,A\) respectively, rank zero and \(b(D)=8\). At 23 length
+ten and first radical dimension two force \(G_1\oplus G_4\),
+so the third bit is zero. At 887 it is one. The rows need
+not have matching local classes or radical planes. These are
+individual witnesses obtained by the coefficient comparison.
+They do not evaluate the norm equations or prove an interval
+bound.
+
+
 ## Finite checks
 
 Run the [exact model check](hecke-slice-profiles/replay/check_sha_shape_codes.py)
@@ -967,3 +1550,27 @@ It checked both origins and all odd third-bit assignments on the
 active rectangle for each of the three passing patterns among the
 64 offset and parity choices. These finite checks neither compute
 a prime preparation nor establish a density.
+
+For (14)–(20) and the [single-support examples](#two-groups-on-one-explicit-support)
+run the [cochain and lattice checks](hecke-slice-profiles/replay/check_sha_absolute.py).
+
+~~~sh
+python3 research/arithmetic/hecke-slice-profiles/replay/check_sha_absolute.py
+sage -python research/arithmetic/hecke-slice-profiles/replay/check_sha_absolute.py --examples
+~~~
+
+The internal Python 3.12.3 run tested 10,240 tetrahedra with
+vertex potentials and independent lift choices (seed 431, heights
+one through five). It checked 18,720 local expressions including
+680 reversals on dropping the correction, and 256 products and
+4,096 associativity tests for the root signs in (20). It
+also generated the full binary orbits of sizes 8, 128 and 4,096
+for basis sizes two through four, and checked all 512 lifts of a
+three-vector translation basis modulo four. The second
+run with Sage 10.9 and g++ 13.3.0 repeated these checks and used
+the [direct lattice counts](../combinatorics/replay/check_code_theta.py)
+at the 21 indices in the table. The largest was 328,454,919,403. The separate
+[67-index offset check](../combinatorics/replay/check_theta_three_cycles.py)
+was replayed with the same tools.
+These finite tests do not check global descent, compute a moving
+norm solution or supply a prime estimate.

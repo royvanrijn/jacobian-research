@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 25334 claim/source nodes, 19914 implication rules and 157 documented equivalence components. conditional: 315; falsified: 55; open: 1061; proved: 23903.
+The graph contains 25337 claim/source nodes, 19917 implication rules and 157 documented equivalence components. conditional: 316; falsified: 55; open: 1061; proved: 23905.
 
 The complete endpoint inventory contains 1276 records. Curated topic obligation lists omit 162 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -9739,7 +9739,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** For a whole finite table at 431 one varying transposition prime realizes simultaneous two-primary groups at rank zero with positive upper density at fixed height H. The Nordstrom–Robinson table uses 104 old primes plus 2H−1 auxiliaries to prescribe 2,048 exponents. The full group at −77,797,239 is (ℤ/8ℤ)² under the elliptic quotient hypothesis. Its two-primary part needs no such hypothesis.
 
-**Authored scope assessment:** At 431 one moving prime realizes any finite code in two-primary groups with rank, two-Selmer dimension, order and normalized valuation fixed coordinatewise. At order 256 the two raw model masses are in ratio 20 to 1. Equal model masses occur at two-rank six. Deterministic thinning gives exact uniform relative frequencies at all cutoffs and positive upper prime density. In every sufficiently late fixed proportional interval one of fourteen products supplies both order-256 types. A finite list with the product selected per prime gives all words at every prime of a positive-density Frobenius set. Natural density after thinning with a single fixed product remains open.
+**Authored scope assessment:** At 431 one moving prime realizes any finite code in two-primary groups with rank, two-Selmer dimension, order and normalized valuation fixed coordinatewise. At order 256 the two raw model masses are in ratio 20 to 1. Equal model masses occur at two-rank six. Deterministic thinning gives exact uniform relative frequencies at all cutoffs and positive upper prime density. In every sufficiently late fixed proportional interval one of fourteen products supplies both order-256 types. A finite list with the product selected per prime gives all words at every prime of a positive-density Frobenius set. A scalar lift now reads absolute signs at every height from one reference on each local part. On four fixed vertices the primes 887 and 463 give both types. Their positive interval frequencies and positive natural density for uniform words with fixed supports remain open.
 
 **Authored scope assessment:** At odd semistable conductor with S3 two-torsion, the Rado test is exactly base two-Selmer vanishing, negative discriminant and odd Tamagawa numbers. The full Selmer construction has positive lower density by height. One layer detects μ=0 with bounded λ. The six models have μ=0 on all odd fundamental twists of both signs. The exact λ formula and central comparison here use coprime twists. Five models give the graph. Smith gives positive density within their twist families on base-dependent progressions. The central result by height is conditional.
 
@@ -13294,6 +13294,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-SHA-SHAPE-INTERVALS](arithmetic/HECKE_SHA_SHAPE_CODES.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-SHA-SHAPE-SPINS](arithmetic/HECKE_SHA_SHAPE_CODES.md) | conditional | partial | HYP-ARITH-HECKE-SHORT-REAL-SUMS (open) |
 | [ARITH-HECKE-SHA-SHAPE-ALL-WORDS](arithmetic/HECKE_SHA_SHAPE_CODES.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-SHA-ABSOLUTE](arithmetic/HECKE_SHA_SHAPE_CODES.md) | proved | partial | none in declared routes |
+| [ARITH-HECKE-SHA-SIGNED-SECOND](arithmetic/HECKE_SHA_SHAPE_CODES.md) | conditional | partial | HYP-ARITH-HECKE-SHORT-REAL-SUMS (open) |
+| [ARITH-HECKE-SHA-ORDER-256-WITNESSES](arithmetic/HECKE_SHA_SHAPE_CODES.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-FOUR-COMPARISON](arithmetic/HECKE_FIXED_FOUR.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-FOUR-TRANSLATIONS](arithmetic/HECKE_FIXED_FOUR.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-FOUR-UNIFORM](arithmetic/HECKE_FOUR_QUARTER.md) | proved | partial | none in declared routes |
@@ -15319,7 +15322,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (9640 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (9643 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

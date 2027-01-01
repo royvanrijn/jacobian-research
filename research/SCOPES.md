@@ -72476,7 +72476,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** For a whole finite table at 431 one varying transposition prime realizes simultaneous two-primary groups at rank zero with positive upper density at fixed height H. The Nordstrom–Robinson table uses 104 old primes plus 2H−1 auxiliaries to prescribe 2,048 exponents. The full group at −77,797,239 is (ℤ/8ℤ)² under the elliptic quotient hypothesis. Its two-primary part needs no such hypothesis.
 
-**Authored scope assessment:** At 431 one moving prime realizes any finite code in two-primary groups with rank, two-Selmer dimension, order and normalized valuation fixed coordinatewise. At order 256 the two raw model masses are in ratio 20 to 1. Equal model masses occur at two-rank six. Deterministic thinning gives exact uniform relative frequencies at all cutoffs and positive upper prime density. In every sufficiently late fixed proportional interval one of fourteen products supplies both order-256 types. A finite list with the product selected per prime gives all words at every prime of a positive-density Frobenius set. Natural density after thinning with a single fixed product remains open.
+**Authored scope assessment:** At 431 one moving prime realizes any finite code in two-primary groups with rank, two-Selmer dimension, order and normalized valuation fixed coordinatewise. At order 256 the two raw model masses are in ratio 20 to 1. Equal model masses occur at two-rank six. Deterministic thinning gives exact uniform relative frequencies at all cutoffs and positive upper prime density. In every sufficiently late fixed proportional interval one of fourteen products supplies both order-256 types. A finite list with the product selected per prime gives all words at every prime of a positive-density Frobenius set. A scalar lift now reads absolute signs at every height from one reference on each local part. On four fixed vertices the primes 887 and 463 give both types. Their positive interval frequencies and positive natural density for uniform words with fixed supports remain open.
 
 **Authored scope assessment:** At odd semistable conductor with S3 two-torsion, the Rado test is exactly base two-Selmer vanishing, negative discriminant and odd Tamagawa numbers. The full Selmer construction has positive lower density by height. One layer detects μ=0 with bounded λ. The six models have μ=0 on all odd fundamental twists of both signs. The exact λ formula and central comparison here use coprime twists. Five models give the graph. Smith gives positive density within their twist families on base-dependent progressions. The central result by height is conditional.
 
@@ -117821,6 +117821,50 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal written proof. Cauchy–Schwarz removes the label weight before comparison. Maximizing over actual arrays within each finite first-form label gives the Frobenius subset. This allows different products at different primes.
+
+### ARITH-HECKE-SHA-ABSOLUTE
+
+[Absolute higher pairing signs from two local evaluations](arithmetic/HECKE_SHA_SHAPE_CODES.md)
+
+**Exact scope:** For the prepared transposition and signed three-cycle rows at 431, fix one support and a pair of surviving inputs at two primes in the same local part. At every height the local sum (15) recovers the individual sign from one reference value. At height three, (18)–(20) use three quadratic norm equations per residual choice and descent in degree at most 128 over a fixed field for each passing test. For independent inputs this degree is exactly 128 and the moving fields are jointly linearly disjoint over the reference field. Formula (20a) gives the simultaneous group at all heights. Equations (21)–(22) give sufficient prime estimates for fixed-support selection and exact laws.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof and finite cochain controls through height five. The checks cover the differential, local terms and residual orbits. Global descent and prime cancellation are outside the checks. The interval and word estimates are open.
+
+### ARITH-HECKE-SHA-SIGNED-SECOND
+
+[Joint second forms on fixed supports with one negative three-cycle prime under (C)](arithmetic/HECKE_SHA_SHAPE_CODES.md)
+
+**Exact scope:** On an edgeless pool of 431 transpositions with pairwise private wedges, the second forms conditional on the first are jointly uniform in natural prime density on the entire negative three-cycle family under (C), including fixed positive-density Frobenius refinements. Type B has relative density 7/1024 for four fixed vertices. Type A still needs a third-sign estimate.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** HYP-ARITH-HECKE-SHORT-REAL-SUMS (open).
+
+**Conditional assumptions:** HYP-ARITH-HECKE-SHORT-REAL-SUMS.
+
+**Verification limits:** Internal conditional argument. The order-256 word mass 256^(−m) for the restricted tests additionally requires (22) at height three.
+
+### ARITH-HECKE-SHA-ORDER-256-WITNESSES
+
+[Both order-256 types on the fixed vertices 13, 181, 241 and 653](arithmetic/HECKE_SHA_SHAPE_CODES.md)
+
+**Exact scope:** For the twist by −13·181·241·653·q, q=887 gives (ℤ/2)² ⊕ (ℤ/8)² and q=463 gives (ℤ/4)⁴ in two-primary Sha. Both have rank zero, two-Selmer dimension four and normalized valuation eight. At q=23 the third bit vanishes and the length is ten.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal direct lattice counts for 21 indices with Sage 10.9 and g++ 13.3.0. The zero-offset certificate was also replayed. No frequency claim.
 
 ### ARITH-HECKE-FOUR-COMPARISON
 
