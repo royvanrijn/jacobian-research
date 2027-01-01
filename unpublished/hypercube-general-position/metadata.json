@@ -1,32 +1,32 @@
 {
-  "title": "An improved exponential lower bound for general position sets in the hypercube",
+  "title": "Weighted probabilistic constructions for separating codes and general position in the hypercube",
   "author": {
     "name": "Roy van Rijn",
     "orcid": "0009-0000-2808-0645"
   },
-  "summary": "The lower limit of the binary hypercube general position exponent exceeds 0.21368717814 using shortened bent words and two unions of spheres. The corresponding five-class deletion calculation is bounded above by 0.21368717815. Lengths 47 and 20 give separate improvements over the survey benchmark.",
+  "summary": "Fixed block counts let sources and targets carry different weights. The hypercube lower limit exceeds 0.21368717814 bits per coordinate and the ternary four-frameproof lower limit exceeds 0.05515468 trits. For fixed alphabet and fixed outsider group size, the leading coefficient of this deletion bound for blocks of length o(s) equals the single-coordinate coefficient as the coalition size s grows.",
   "status": "ready-for-review",
   "published": false,
   "catalogued_on": "2027-01-01",
   "source": "main.tex",
   "pdf": "hypercube-general-position.pdf",
   "build": "SOURCE_DATE_EPOCH=1798761600 FORCE_SOURCE_DATE=1 latexmk -pdf -jobname=hypercube-general-position -interaction=nonstopmode -halt-on-error main.tex",
-  "abstract": "Let $\\operatorname{gp}(Q_N)$ be the largest size of a set of binary words of length $N$\nwith no three distinct members on a shortest path. We prove that\n$\\liminf_{N\\to\\infty}N^{-1}\\log_2\\operatorname{gp}(Q_N)>0.21368717814$.\nWe sample blocks of length 63 from three classes of shortened bent\nfunctions and two unions of Hamming spheres. Fixing the class counts\nallows different weights for a middle word and an endpoint. The\nspheres improve on every choice of weights for the three bent\nclasses alone. A separate elementary construction using the layers of\nweights 7 and 12 in length 20 gives a rate above $0.20761981$,\nexceeding $(3/50)\\log_2 11$.",
+  "abstract": "A binary word lies between two others in the hypercube precisely when\nit can be assembled by copying one of their bits at each position.\nWe exploit this connection with frameproof codes by sampling blocks\nwith fixed counts. The counts let us assign different weights to a target\nand the words supplying its symbols. For general position\nsets we obtain a lower limit above $0.21368717814$ bits per coordinate\nusing shortened bent functions and two unions of Hamming spheres.\nFor ternary four-frameproof codes we obtain a lower limit above\n$0.05515468$ trits per coordinate. We also determine the leading\ncoefficient of the optimized deletion bound for separating two groups\nof sizes $s$ and $\\ell$ as $s$ grows with the alphabet and $\\ell$\nfixed. For every block length $n=o(s)$ this coefficient equals the\none-coordinate coefficient, even with arbitrary dependence inside\neach block.",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification": {
-    "scope": "Internal proof and reference audit. Two implementations of the profile sums, bent counts, sphere extensions and logarithm bounds. All 125 ordered counts agree. Three-class and five-class upper certificates, three-bit controls, corrupted input rejection, clean reproducible build and inspection of ten pages.",
+    "scope": "Internal proof and citation audit, exact ternary and coefficient comparisons, 512 small witness tests, full cube replay, three- and five-class certificates, reproducible clean build and visual inspection of all 17 pages. The two cube implementations agree on all 125 entries. The asymptotic ceilings are analytic and specific to the stated deletion exponent.",
     "sha256": {
-      "main.tex": "2bbf7b564ee98a9df8a242dcc0b2a6a00629f1b1e01f1f02b64f9549ae9f46a2",
-      "hypercube-general-position.pdf": "96e2df4a9b16cecf84ec1271efabbcc1dd26ce582a927b013b78baf0e9ac1816",
+      "main.tex": "d002f2f9f264bb0f24abb72a2fe360fb1ccfa07f8bd94c2bfa55a05107f295de",
+      "hypercube-general-position.pdf": "ba37aa13be8950e93641012198ad972eade14fa059c34612c78079552f617efb",
       "bent.cpp": "dda8d86741fb182a94aa30b42cd68887edd992694435a5f1b9950d47bbfa16f0",
       "intervals.py": "875e493b8207d1d42355baea6e7e1f9cb69c9d77bcfaf62affe693c4482e6bcf"
     },
-    "limits": "The two implementations share the mathematical reductions. No independent external replay, formal verification, external review, global priority claim, submission or deposit."
+    "limits": "The two cube implementations share the mathematical reductions. PDF-only blind reading is outstanding. No independent external replay, formal verification, external review, global priority claim, submission or deposit."
   },
   "next_steps": [
-    "Check deletion with repetitions, conditioning on class counts and padding to all lengths.",
-    "Recompute the profiles, full pair histograms and all 125 entries independently. Check the mixed sphere counts and the degree-six and degree-ten subdivision certificates.",
-    "Recheck comparisons in separation and general position, including concatenation over the full 128-symbol alphabet."
+    "Obtain a PDF-only reading of the combined edition and independent mathematical review.",
+    "Check block deletion, the exact common-type exponent, uniformity of (13) and the optimizing law in Theorem 16.",
+    "Recompute the profiles, full pair histograms, 125 entries and both subdivision certificates. Recheck the comparison formulas and priority before submission."
   ]
 }

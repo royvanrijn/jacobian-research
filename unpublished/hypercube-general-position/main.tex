@@ -12,122 +12,334 @@
 \raggedbottom
 \clubpenalty=10000
 \widowpenalty=10000
-\hypersetup{pdftitle={An improved exponential lower bound for general position sets in the hypercube},pdfauthor={Roy van Rijn}}
+\hypersetup{pdftitle={Weighted probabilistic constructions for separating codes and general position in the hypercube},pdfauthor={Roy van Rijn}}
 \DeclareMathOperator{\gp}{gp}
-\title[General position in the hypercube]{An improved exponential lower bound for\\
-general position sets in the hypercube}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\title[Separating codes and general position in the hypercube]{Weighted probabilistic constructions for separating codes and general position in the hypercube}
 \author{Roy van Rijn}
-\subjclass[2020]{05C12, 05D40, 94B65}
-\keywords{Hypercube, general position, separating system, bent function, probabilistic method}
+\subjclass[2020]{94B65, 05D40, 05C12}
+\keywords{Separating code, frameproof code, general position, hypercube, bent function, constant composition}
 \begin{document}
 \begin{abstract}
-Let $\operatorname{gp}(Q_N)$ be the largest size of a set of binary words of length $N$
-with no three distinct members on a shortest path. We prove that
-$\liminf_{N\to\infty}N^{-1}\log_2\operatorname{gp}(Q_N)>0.21368717814$.
-We sample blocks of length 63 from three classes of shortened bent
-functions and two unions of Hamming spheres. Fixing the class counts
-allows different weights for a middle word and an endpoint. The
-spheres improve on every choice of weights for the three bent
-classes alone. A separate elementary construction using the layers of
-weights 7 and 12 in length 20 gives a rate above $0.20761981$,
-exceeding $(3/50)\log_2 11$.
+A binary word lies between two others in the hypercube precisely when
+it can be assembled by copying one of their bits at each position.
+We exploit this connection with frameproof codes by sampling blocks
+with fixed counts. The counts let us assign different weights to a target
+and the words supplying its symbols. For general position
+sets we obtain a lower limit above $0.21368717814$ bits per coordinate
+using shortened bent functions and two unions of Hamming spheres.
+For ternary four-frameproof codes we obtain a lower limit above
+$0.05515468$ trits per coordinate. We also determine the leading
+coefficient of the optimized deletion bound for separating two groups
+of sizes $s$ and $\ell$ as $s$ grows with the alphabet and $\ell$
+fixed. For every block length $n=o(s)$ this coefficient equals the
+one-coordinate coefficient, even with arbitrary dependence inside
+each block.
 \end{abstract}
 \maketitle
 
-\section{Choosing where to sample}
+\section{When can a coalition imitate another word?}
 
-In the cube $Q_N=\{0,1\}^N$ edges change one bit. A shortest path
-changes each differing bit once and leaves every other bit alone.
-Consequently $z$ lies on some shortest path from $x$ to $y$, written
-$z\in[x,y]$, precisely when
+Suppose that two binary words $x,y$ are available and we try to
+reproduce a third word $z$ by copying a bit from either source at
+each position. This is possible exactly when
 \[
              x_i=y_i\quad\Longrightarrow\quad z_i=x_i
              \qquad(1\le i\le N).
 \]
-Thus a set is in general position if for every choice of three different
-words, with one designated as the middle, there is a coordinate where
-the endpoints agree and the middle differs. This is also the binary
-$(2,1)$-separation condition.
-
-Write $\gamma$ and $\alpha$ for the lower and upper limits of
-$N^{-1}\log_2\gp(Q_N)$, respectively. Three independent fair bits
-satisfy the interval condition with probability $3/4$. Sampling words
-independently and deleting violations gives the familiar exponent
-$\tfrac12\log_2(4/3)$. Randriambololona \cite[Theorem~1]{R} proved
-$\alpha\ge\beta=(3/50)\log_2 11=0.207565897\ldots$ by concatenation,
-the bound quoted in \cite[p.~19]{survey}. There is a stronger comparison
-available by using all 128 inner words in that argument. We explain
-in Section~\ref{comparison} why published results give
-$\alpha\ge47/225=0.208888\ldots$.
+In the hypercube $Q_N$ a shortest path changes each differing
+bit once. It can therefore pass through precisely the words that
+can be copied in this way. Write $z\in[x,y]$ for this relation.
+A code in which no two members can reproduce a third is a general
+position set. Let $\gp(Q_N)$ denote its maximum possible size.
 
 \begin{theorem}\label{main}
-Let $P_*$ be the ratio \eqref{ratio} for the five classes of
-Section~\ref{classes} at the weights \eqref{trial}.
-Then
+The lower exponential rate of general position in the hypercube satisfies
 \[
-  \gamma\ \ge\ \frac{1}{126}\log_2 P_*\ >\ 0.21368717814 .
+ \gamma=\liminf_{N\to\infty}\frac{\log_2\gp(Q_N)}N
+ \ \ge\ \frac{\log_2 \Pi_*}{126}>0.21368717814,
 \]
+where $\Pi_*$ is the ratio in \eqref{ratio} at the five-class choice
+\eqref{trial}.
 \end{theorem}
 
-The aim is to make the interval event rarer per bit. A useful sampling
-set can itself contain many collinear triples. For example, take just
-two layers of the cube. If both endpoints have weight 7, a middle of
-weight 12 requires their supports to overlap in at most two places.
-The exact count below shows that the saving survives averaging over
-all endpoint layers. Section~\ref{sixteen} imposes two possible
-distances from each of sixteen centres simultaneously, giving
-$\gamma>0.20901816672$. For Theorem~\ref{main} we use 64 centres
-and first take words whose distances to all the centres are close
-to half the length. Rotating a triple until one difference has
-weight at most 20 makes the count tractable. The last gain comes
-from adding words very close to a centre or its complement. These added words
-are particularly unlikely to lie between two of the original words.
-Their combined sampling probability is less than $0.15\%$.
+The word to be reproduced plays a different role from the two
+sources. This matters even in a simple example. If both sources
+have weight 7 and the target has weight 12, their supports can
+intersect in at most two places. Sources of weights 7 and 12,
+however, can share six ones and still reproduce a different word
+of weight 7. We can make use of this asymmetry even though every word
+of the final code must be safe in every role.
 
-\section{An elementary proof using twenty bits}\label{elementary}
+Here is the idea. Cut a long word into blocks and prescribe how
+often each block occurs. For example, give a block $x$ a factor
+$r_x$ when it supplies bits and $r_x^{-2}$ when it is the target.
+Over three whole words the factors cancel exactly. On a single
+block they can substantially change the cost of a failed separation.
+The fixed counts cost only a polynomial factor in the number of
+blocks. A reduction in the single-block cost compounds exponentially.
 
-For a nonempty $C\subseteq Q_n$ put $M_C=|C|$ and let $U_C$ count
-ordered $(x,y,z)\in C^3$ with $z\in[x,y]$, including repetitions.
-These repetitions matter even in triples of distinct long words,
-which can coincide in entire blocks.
+\subsection{Separation and rates}
+Write $[q]=\{1,\ldots,q\}$ and fix integers $q,s\ge2$ and $\ell\ge1$.
+A code in $[q]^N$ is
+\emph{$(s,\ell)$-separating} if for any two disjoint nonempty groups
+of at most $s$ and $\ell$ codewords there is a coordinate where their
+sets of symbols are disjoint. Call such a coordinate a witness.
+We call the first group the coalition and the second the outsiders.
+For $\ell=1$ this is the usual narrow-sense $s$-frameproof condition.
+The case $q=s=2$, $\ell=1$ is exactly the problem above.
 
-\begin{lemma}\label{delete}
-Suppose $L_m$ words of length $nm$ contain at most $T_m$ ordered
-interval triples, including repetitions. If $L_m^3/T_m$ grows
-exponentially in $m$, then
+Let $R_q(s,\ell)$ be the lower limit of $N^{-1}\log_q M$ for the
+largest possible code size $M$. For binary \emph{cover-free} codes,
+with alphabet $\{0,1\}$, require a witness with every coalition
+bit zero and every outsider bit one. For one outsider this is the
+disjunct matrix condition in group testing. We measure rates in
+nats per coordinate in the general argument and divide by $\ln q$
+to obtain alphabet symbols per coordinate. The limit in $N$ always
+comes first.
+
+\subsection{Three comparisons}
+For the cube the independent fair-bit calculation gives
+$\frac12\log_2(4/3)$. For the corresponding upper limit
+$\overline\gamma$, Randriambololona \cite[Theorem~1]{R} proved
+$\overline\gamma\ge\beta=(3/50)\log_2 11=0.207565897\ldots$,
+the benchmark in \cite[p.~19]{survey}. Using all 128 inner words in
+that argument gives $\overline\gamma\ge47/225=0.208888\ldots$,
+as explained in Section~\ref{comparison}. Already two layers of
+$Q_{20}$ beat $\beta$. Blocks of lengths 47 and 63 beat both
+comparisons.
+
+For a ternary coalition of four we obtain $R_3(4,1)>0.05515468$.
+Even the best symbol distribution in the independent-entry calculation
+of \cite[Remark V.1]{SWGM} gives less than $0.050078$. Here the weights
+alone help, with blocks of length one.
+
+Finally let $s$ grow with $q,\ell$ fixed. For one outsider we obtain
 \[
- \gamma\ge\liminf_{m\to\infty}
-     \frac{\log_2(L_m^3/T_m)}{2nm}.
+ \liminf_{s\to\infty}s^2 R_q(s,1)
+ \ \ge\ \frac{(q-1)(\ln2)^2}{\ln q}.
 \]
-In particular $\gamma\ge(2n)^{-1}\log_2(M_C^3/U_C)$.
-\end{lemma}
+This improves the independent-entry coefficient by a factor
+$e(\ln2)^2=1.30600\ldots$. The binary coefficient is already
+known from constant-weight coding \cite[Theorem~3]{SLD}.
+For several outsiders the gain over \cite[Theorem~3]{Vor} comes
+from counting repeated symbols exactly. In both regimes we prove a
+matching upper bound \emph{on the deletion calculation} for every
+sequence of block lengths $n=o(s)$. Thus the gain from correlations
+in Theorem~\ref{main} raises a specific question for large coalitions.
+Can blocks of length comparable to $s$ improve the leading coefficient?
 
+\section{Deletion with different weights for the two groups}\label{method}
+
+Take a nonempty block support $C\subseteq[q]^n$ and two positive
+probability laws $u,v$ on $C$. Set $m=s+\ell$, $\alpha=\ell/m$ and
+\[
+ H=\sum_{x\in C}u_x^{1-\alpha}v_x^\alpha,\qquad
+ P=\Prob_{u^{\otimes s}\otimes v^{\otimes\ell}}
+       (\text{no witness in the block}).
+\]
+The draws in $P$ are independent and include repetitions. Distinct
+long words can still agree in entire blocks.
+
+\begin{theorem}\label{blockbound}
+For either witness condition a lower bound on the rate in nats is
+\begin{equation}\label{blockrate}
+ B_n(u,v)=\frac{\ln(H^m/P)}{n(m-1)} .
+\end{equation}
+One may scale the two weight vectors independently without changing
+the ratio, interpreting $P$ as the sum of products of weights on
+failing tuples.
+\end{theorem}
 \begin{proof}
-Draw $K=\lfloor\sqrt{L_m^3/T_m}\rfloor$ words uniformly and
-independently, with replacement. Among triples of distinct sample
-indices, the expected number having an interval relation in some
-order is at most
+Scaling cancels by homogeneity. Sample each of $b$ blocks with
+probability $r_x=u_x^{1-\alpha}v_x^\alpha/H$ and condition each word
+on the same most probable vector of block counts. The conditioning
+event has probability at least $(b+1)^{-|C|}$. In every ordered
+tuple of this composition, each block occurs equally often in
+every word. Multiplication of the $mb$ sampling probabilities thus
+gives $H^{-mb}$ times the product of the $u$ weights on the first
+$s$ words and the $v$ weights on the last $\ell$. Consequently
+the conditional failure probability is at most
 \[
-             3\binom K3\, T_m/L_m^3\le K/2 .
+             p_b=(b+1)^{m|C|}(P/H^m)^b.
 \]
-There are three choices of the middle. Fix a sample meeting this bound
-and discard one index from each offending triple, taking the union
-of the discards. At least $K/2$ indices remain. For large $m$ this is
-at least three, so the surviving words are distinct. Indeed a repeated
-pair together with any third index would have been an offending triple.
-Appending fewer than $n$ fixed bits preserves all distances and covers
-all intervening lengths. This proves the first assertion. For $C^m$
-the two counts are $M_C^m$ and $U_C^m$ by the coordinate criterion.
-If $U_C=M_C^3$, the asserted bound is zero.
+Only a positive bound needs proof. Take
+$K=\lfloor(2p_b)^{-1/(m-1)}\rfloor$ independent conditioned words.
+The expected number of failing ordered tuples of distinct indices
+is at most $K^m p_b\le K/2$. Fix a sample meeting this bound and
+discard one index per failure. At least $K/2$ indices survive.
+For large $b$ there are at least $m$ survivors, so their words are
+distinct. Two equal words would give a failure by placing them on
+opposite sides. Smaller groups can be extended to full size, and
+appending fewer than $n$ fixed symbols covers every intervening length.
 \end{proof}
 
-This is the Cartesian power argument of Klav\v zar, Patk\'os, Rus and
-Yero \cite[Theorem~5.1 and the star example]{K}, with the sampling
-distribution supported on a subset of the ambient cube. In particular
-the interval is always taken in the cube. For a related use of failure
-probabilities and a parity restriction in perfect hashing see Yuan
-and Zhu \cite[Lemmas 2.1 and 3.1]{YZ}. In that problem a separating
-coordinate must show all three symbols distinct.
+The proof still works if $u_x/v_x$ is constant within each class
+of a partition and we fix only the class counts. Indeed, the
+cancellation uses only this ratio. For the cube we need just five
+counts even though the block support has more than a trillion words.
+
+Write $B_n^*$ for the supremum of \eqref{blockrate} over supports
+and laws, with the witness condition understood. Appendix~\ref{types}
+shows that this supremum also gives the exact optimized exponent
+from counting failing tuples in a common composition.
+
+\subsection{When do different weights help?}
+Suppose each slot has its own positive weight vector, with $H$ the
+sum of the pointwise geometric means of the $m$ vectors. Replacing
+the vectors within each group by their pointwise geometric mean
+preserves $H$. Averaging the cost over permutations within each
+group and applying the arithmetic--geometric mean inequality to
+each tuple shows that the new cost is no larger. More generally, if
+the symmetries of failure act transitively on the slots, averaging
+over that group makes all weights equal across slots. This applies
+to ordinary separation when $s=\ell$ and to perfect hashing.
+The block distribution can still matter. For related uses of
+Cartesian powers and restrictions on the sampling support see
+\cite[Theorem~5.1 and the star example]{K} and
+\cite[Lemmas 2.1 and 3.1]{YZ}.
+
+\section{Frameproof codes}\label{frame}
+
+For one outsider we can eliminate one of the two laws completely.
+For a fixed target $z$ write $D(z)$ for the probability that $s$
+independent sources of law $u$ can reproduce it. In cover-free
+testing replace reproduction by coverage of its ones.
+
+\begin{proposition}\label{outsider}
+For $\ell=1$ and fixed $u$,
+\begin{equation}\label{inverse}
+       \max_v B_n(u,v)=\frac1n\ln\sum_{z\in C}u_zD(z)^{-1/s}.
+\end{equation}
+\end{proposition}
+\begin{proof}
+The first source can equal $z$, so $D(z)>0$. Apply H\"older to
+\[
+ H=\sum_z\big(u_zD(z)^{-1/s}\big)^{s/(s+1)}
+             \big(v_zD(z)\big)^{1/(s+1)}.
+\]
+The sum of the second factors raised to $s+1$ is $P$. Equality
+holds at $v_z\propto u_zD(z)^{-1-1/s}$. Substitution in
+\eqref{blockrate} proves \eqref{inverse}.
+\end{proof}
+
+\subsection{One coordinate}
+At length one, $D(z)=1-(1-u_z)^s$ for ordinary separation. Put
+$f_s(p)=p[1-(1-p)^s]^{-1/s}$ for $p>0$ and $f_s(0)=0$.
+
+\begin{corollary}\label{letters}
+For ordinary separation,
+\begin{equation}\label{single}
+ R_q(s,1)\ge\frac{B_1^*}{\ln q}=
+ \log_q\max_{0\le p\le1/q}\big[(q-1)f_s(p)+f_s(1-(q-1)p)\big].
+\end{equation}
+For binary cover-free testing the expression to maximize is
+$1-p+f_s(p)$ on $[0,1]$.
+\end{corollary}
+\begin{proof}
+In \eqref{inverse} maximize $\sum_i f_s(p_i)$ on the probability
+simplex. A maximum is interior since $f_s'(0+)=+\infty$.
+Writing $y=1-p$ gives
+\[
+ f_s'(p)=\frac{1-y^{s-1}}{(1-y^s)^{1+1/s}},\qquad
+ \operatorname{sign}f_s''(p)=
+ \operatorname{sign}\big[(s-1)-(s+1)y+2y^s\big].
+\]
+The bracket is strictly convex in $y$, positive at zero and zero
+with positive derivative at one. Thus $f_s'$ first decreases and
+then increases. Equal first derivatives give at most two distinct
+probabilities. If two entries were strictly on the convex branch,
+an opposite perturbation of them would improve the sum. Hence at
+most one entry exceeds the smallest. In the cover-free case $D(0)=1$.
+\end{proof}
+
+\begin{proposition}\label{four}
+The ternary rate satisfies $R_3(4,1)>0.05515468$. The optimal
+one-coordinate bound with $u=v$ is $\tfrac14\log_3(81/65)<0.050078$.
+\end{proposition}
+\begin{proof}
+Take $u=(82,82,461)/625$ in \eqref{single}. Writing $S=\sum_i f_4(u_i)$,
+one obtains $1.06246705052<S<1.06246705053$ by bounding each
+fourth root between consecutive multiples of $10^{-14}$ by fourth
+powers. This gives $0.05515468<\log_3 S<0.05515469$. For example,
+to enclose $\ln x$ for $1\le x\le3$, sum $2t^j/j$ over odd $j$
+through 49 for $t=(x-1)/(x+1)$. The remaining sum is at most
+$2t^{51}/(51(1-t^2))$.
+
+With $u=v$ we instead maximize $\sum_i g(u_i)$ for $g(x)=x(1-x)^4$,
+the success probability in \cite[Remark V.1]{SWGM}. The maximum
+is interior since $g'(0)=1>g'(x)$ for $x>0$. As
+$g''(x)=4(1-x)^2(5x-2)$ the derivative argument above again reduces
+to $(x,x,1-2x)$. Now
+\[
+ (2/3)^4-2g(x)-g(1-2x)
+ =\tfrac{2}{81}(3x-1)^2(135x^3+54x^2-33x+8)\ge0
+\]
+since $54x^2-33x+8>0$. Thus the uniform law attains the best
+independent-entry bound.
+\end{proof}
+
+\subsection{Many sources}
+Let $q$ be fixed and let $s$ grow. A letter of probability $c/s$,
+$c>0$ fixed, is missed by the coalition with probability tending to
+$e^{-c}$. Its contribution in excess of its mass in \eqref{single}
+is therefore
+\[
+ f_s(c/s)-c/s=\frac{g_0(c)+o(1)}{s^2},\qquad
+ g_0(c)=-c\ln(1-e^{-c}).
+\]
+At $c=\ln2$ this gives $(\ln2)^2/s^2$ to leading order. Give
+$q-1$ letters this small probability and the remaining mass to the
+last letter. Taking the logarithm proves the claimed one-outsider
+lower bound. For cover-free testing make the letter 1 rare, recovering
+the coefficient $\ln2$ in bits from \cite[(4)--(8)]{DVPS}.
+For binary frameproof codes the list parameter in
+\cite[Theorem~3]{SLD} is one.
+
+In comparison, the best independent-entry success probability
+$\sum_i p_i(1-p_i)^s$ is $(q-1+o(1))/(es)$. One letter has mass
+at least $1/q$ and contributes exponentially little. Each other
+term is maximized at $1/(s+1)$, a choice attainable simultaneously
+as in \cite[Theorem V.1]{SWGM} for $q\le s+1$.
+Taking $-1/s$ times the logarithm of the failure probability gives
+the coefficient $(q-1)/e$ in nats. Section~\ref{limits} will show
+that the weighted result is optimal for \eqref{blockrate} even with
+arbitrary dependence inside blocks of length $o(s)$.
+
+\section{General position in the binary cube}\label{classes}
+
+For two sources and a binary alphabet, changing the symbol
+probabilities cannot improve the fair-bit bound. Indeed,
+$f_2(p)=\sqrt{p/(2-p)}$ and the derivative of
+$f_2(p)+f_2(1-p)$ on $(0,1)$ has the sign of
+\[
+            (1-p)(1+p)^3-p(2-p)^3=(1-2p)^3 .
+\]
+Thus even after optimizing the outsider law, the best rate from
+one coordinate is $\frac12\log_2(4/3)$ bits. We now change the
+distribution \emph{within} a block.
+
+\subsection{Two layers}
+For a nonempty $C\subseteq Q_n$ put $M_C=|C|$ and let $U_C$ count
+ordered $(x,y,z)\in C^3$ with $z\in[x,y]$, including repetitions.
+Here the outsider is the middle word.
+
+\begin{lemma}\label{delete}
+We have $\gamma\ge(2n)^{-1}\log_2(M_C^3/U_C)$. More generally,
+if $L_b$ words of length $nb$ contain at most $T_b$ ordered interval
+triples, including repetitions, then
+$\gamma\ge\liminf_{b\to\infty}\log_2(L_b^3/T_b)/(2nb)$.
+\end{lemma}
+\begin{proof}
+For the first statement take both laws uniform in \eqref{blockrate}.
+For the second, only a positive lower limit needs proof. Take
+$K=\lfloor\sqrt{L_b^3/T_b}\rfloor$ uniform independent samples.
+The three possible middles give at most $3\binom K3T_b/L_b^3\le K/2$
+expected failing triples of indices. Deletion and padding as in
+Section~\ref{method} give the result.
+\end{proof}
 
 \begin{proposition}\label{small}
 The words of weights $7$ and $12$ in $Q_{20}$ give
@@ -170,9 +382,632 @@ Taking logarithms and using Lemma~\ref{delete} proves the assertion.
 The rate in Proposition~\ref{small} is $0.20761981069\ldots$.
 It improves on $\beta$ but falls short of $47/225$.
 
-\section{Distinguishing the middle word}\label{sixteen}
 
-Fix $h:C\to\Z$. For $r>0$ define
+\subsection{From two layers to simultaneous distance conditions}
+The two layers constrain the distance to one centre. In
+Appendix~\ref{sixteen} we prescribe two possible distances to each
+of sixteen centres. After fixing one bit and deleting it, the resulting
+length-47 block gives $\gamma>0.20901816672$. For the strongest
+bound we use 64 centres and optimize two weights per class.
+One weight specifies a sampling mass, the other how strongly a word
+is favoured as an endpoint relative to its use as a middle.
+
+\begin{lemma}\label{composition}
+Partition $C\subseteq Q_n$ into nonempty classes of sizes $m_i$.
+Let $T_{ijk}$ count interval triples with endpoints in classes $i,j$
+in that order and middle in class $k$, including repetitions. For
+positive vectors $w,r$ put
+\begin{equation}\label{ratio}
+ Z=\sum_i m_iw_i,\qquad
+ V=\sum_{i,j,k}T_{ijk}w_iw_jw_k\frac{r_i r_j}{r_k^2},\qquad
+ \Pi(w,r)=Z^3/V .
+\end{equation}
+Then $\gamma\ge(2n)^{-1}\log_2 \Pi(w,r)$.
+\end{lemma}
+
+\begin{proof}
+In Theorem~\ref{blockbound} put $s=2$, $\ell=1$ and use the
+unnormalized weights $u_x=w_i r_i$, $v_x=w_i/r_i^2$ for
+$x$ in class $i$. Then $H=Z$ and $P=V$.
+\end{proof}
+
+\subsection{The length-63 block}
+Identify a word of length 64 with a Boolean function $f$ on $\F_2^6$.
+Use the words $u\mapsto v\cdot u$ as centres and allow distances
+28 and 36 to each. In other words, the Walsh sums
+\[
+       W_f(v)=\sum_{u\in\F_2^6}(-1)^{f(u)+u\cdot v}
+\]
+all have magnitude eight. Such functions are called bent.
+Polujan and Pott \cite[Table IV.1]{PP} list $5\,425\,430\,528$
+scalar bent functions in six variables in four extended-affine
+classes. We derive the counts needed here directly.
+
+Use squarefree polynomials over $\F_2$ for the functions.
+This representation is unique since the value at a subset of
+variables is the sum of the coefficients indexed by its subsets,
+a triangular system with diagonal one. Use functions of degree
+at most three. For each direction $v$ take the quadratic part of
+$f(u+v)+f(u)$. This is a linear map of $v$, as seen by expanding
+each cubic monomial. Use its ranks $3,5,6$ to define classes
+$1,2,3$ respectively, discarding the quadratic functions. Require
+$f(0)=0$ and delete this fixed bit, giving a block of length 63.
+Fixing the bit ensures that erasure neither creates nor destroys
+any interval relation.
+
+An affine permutation of the argument followed by addition of an
+affine function preserves the Walsh condition, by change of variables
+in the sum. It also preserves the rank, since the maps on directions
+and on quadratic forms modulo lower terms are invertible. It acts
+by a cube isometry. Before shortening, each class is therefore
+closed under complementation, so exactly half its words remain.
+The isometries also permute the positions transitively.
+
+\begin{proposition}\label{bent}
+For this shortened block
+\[
+ (m_1,m_2,m_3)=(119992320,671956992,1919877120).
+\]
+The following entries are $T_{ijk}/23998464$. Interchanging $i,j$
+leaves each entry unchanged. Diagonal rows are counted once.
+\begin{center}\normalfont
+\begin{tabular}{crrr}
+\toprule
+$ij$ & $k=1$ & $k=2$ & $k=3$\\\midrule
+11&2671573295&5177774000&8901921280\\
+12&8795952200&24445230320&47297550720\\
+13&20489571200&52848942720&136238569600\\
+22&22837898720&131535348532&260837483200\\
+23&50799114240&313803628320&782463166240\\
+33&121045084160&723871861440&2397863140720\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{proposition}
+
+
+The enumeration is given in Appendix~\ref{enumeration}. The key
+saving is geometric. Complement the middle of an interval triple
+before shortening. In each of the 64 coordinates exactly one of
+the three bits is exceptional. The three exceptional counts are
+even and sum to 64, so one is at most 20. Rotating that word into
+a prescribed slot lets us enumerate short differences and restore
+all orderings with their exact multiplicities.
+
+\subsection{Two unions of spheres}\label{shells}
+First consider the three classes of Proposition~\ref{bent} alone.
+Take
+\begin{equation}\label{three}
+ w=(422998,830999,1000000),\qquad r=(986342,995871,1000000).
+\end{equation}
+Substitution in \eqref{ratio} gives $Z=2529029219770368$ and
+$0.21367980292<\log_2 \Pi(w,r)/126<0.21367980293$. We will see that
+changing these weights can do very little. Instead we enlarge the
+block while retaining the same centres.
+
+Let $L$ be the 64 linear words restricted to the nonzero points of
+$\F_2^6$. Take as class 4 all words at distance 9 from some member
+of $L$, and as class 5 all words at distance 8 from some member of
+$\overline L$. Different centres in $L\cup\overline L$ are at
+distance 31, 32 or 63. Consequently all these spheres are disjoint.
+The first three classes have distances 28 or 36 to $L$ and 35 or 27
+to $\overline L$, so we have added
+\[
+ m_4=64\binom{63}{9}=1514732148160,\qquad
+ m_5=64\binom{63}{8}=247865260608
+\]
+new words in the two classes respectively.
+
+\smallskip\noindent\textit{Why a small admixture helps.}
+Add class $h=4$ or 5 alone to \eqref{three} with $r_h=10^6$ and
+$w_h=t/m_h$. Then $Z$ becomes $Z+t$. Write the new cost as
+$V+tW_h+O(t^2)$. Only triples with one new word contribute to $W_h$.
+The count below gives
+\[
+       0.749 < \frac{ZW_h}{3V} < 0.750 \qquad(h=4,5).
+\]
+Thus $\ln\Pi$ has positive right derivative at zero for either addition.
+The terms involving two or three new words limit the useful mass.
+We include all of them in the following calculation.
+
+\smallskip\noindent\textit{Counting the mixed triples.}
+Regard each bent word as its own centre of radius zero. The other
+radii are 9 and 8. For three ordered centres $u,v,w$ let $a,b,c$
+be their distances in the order $uv,uw,vw$ and put $p=(a+b+c)/2$.
+There are $63-p$ constant columns. In $p-c,p-b,p-a$ columns,
+respectively, just the first, second or third bit differs.
+Complement each column if necessary to make its majority bit zero.
+For the resulting pattern $e$ define
+\[
+ G_e(X,Y,Z)=\sum_{\substack{x,y,z\in\{0,1\}\\ x\ne y\ \mathrm{or}\ y=z}}
+          X^{x\oplus e_1}Y^{y\oplus e_2}Z^{z\oplus e_3},
+\]
+where $\oplus$ denotes binary addition. The number of interval
+triples from these spheres is the coefficient at the three radii in
+\begin{equation}\label{spheres}
+ G_{000}^{63-p}G_{100}^{p-c}G_{010}^{p-b}G_{001}^{p-a}.
+\end{equation}
+Indeed each exponent counts bit changes from its own centre, and
+the sum runs over the six legal columns. For example, if the third
+centre alone has positive radius $r$, the first two words are fixed.
+The third must flip the $p-a$ disagreement bits on their agreements
+and can flip any further bits on their differences, giving
+$\binom a{r-p+a}$.
+
+It remains to count the centre triples by distances. Use the
+following three rules, putting the slots in the requested order.
+Start with linear centres for both sphere classes. Finally replace
+each distance $d$ incident with exactly one class-5 slot by $63-d$.
+
+\begin{enumerate}
+\item For two bent words in classes $i,j$ at distance $d$, take the
+number of class-$j$ words at distance $d$ from the full representative
+of class $i$ in Step 4 of Appendix~\ref{enumeration}. Multiply by
+$2m_i(64-d)/128$ to count shortened ordered pairs, by the same marking
+argument as in Step 3. Each shortened word has distances 28 and 36
+to respectively 36 and 28 linear centres. Indeed $\sum_v W_f(v)=64$
+since $f(0)=0$. For a pair $f,g$ the identity
+\[
+ \sum_v W_f(v)W_g(v)=64\sum_u(-1)^{f(u)+g(u)}=64(64-2d)
+\]
+follows by character orthogonality. Hence the signs differ at $d$
+frequencies. Of these, $d/2$ have each ordering of the unequal
+signs. The two distances are both 28 at $36-d/2$ centres and both
+36 at $28-d/2$ centres.
+\item For one bent word choose the two linear centres independently
+from its lists of sizes 36 and 28. Within either list of size $s$
+there are $s$ equal pairs and $s(s-1)$ different ordered pairs.
+Across lists all pairs are different. Their mutual distance is zero
+for equal centres and 32 otherwise. Multiply by the bent class size.
+\item For three linear centres the counts are 64 for all equal,
+$64\cdot63$ for each specified equal pair with a different third,
+and $64\cdot63\cdot62$ for all different. Again unequal indices give
+distance 32.
+\end{enumerate}
+
+The distance histogram and a worked example are in
+Appendix~\ref{histogram}.
+For each distance triple multiply its count by the coefficient in
+\eqref{spheres}, obtainable by multiplying one column at a time and
+discarding powers above the radii. Together with Proposition~\ref{bent}
+this gives all 125 entries. Two entries illustrating the effect of the middle are
+\[
+ T_{334}=17942918213279133204480,\qquad
+ T_{433}=41342740899381494415360,
+\]
+and the full table sums to $12017617171428112281628402180096$.
+For the derivative test above, sum the terms of \eqref{ratio} with
+exactly one index $h$ using $w_h=1/m_h$ to obtain $W_h$.
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+Use the entries of Proposition~\ref{bent} and Section~\ref{shells} in
+Lemma~\ref{composition}. Take
+\begin{equation}\label{trial}
+ \begin{aligned}
+ w&=(42254700000,83091300000,10^{11},199585,302377),\\
+ r&=(986359,995878,1000000,822350,858479).
+ \end{aligned}
+\end{equation}
+This gives $Z=253268998062970978816$. Substituting in \eqref{ratio}
+and using the logarithm calculation of Appendix~\ref{sixteen} gives
+$0.21368717814<\log_2 \Pi_*/126<0.21368717815$.
+\end{proof}
+
+\subsection{How much can the weights improve?}
+\begin{proposition}\label{ceiling}
+Fix either the three classes of Proposition~\ref{bent} or the five
+classes of Section~\ref{shells}. Let $\Pi_0$ be the ratio at
+\eqref{three} or \eqref{trial}, respectively. For all positive
+vectors $w,r$ on the same classes,
+\[
+ \Pi(w,r)\le B=\Pi_0(1+10^{-11}).
+\]
+In the two cases $\log_2 B/126$ is below $0.21367980293$ and
+$0.21368717815$, respectively.
+\end{proposition}
+
+The proof in Appendix~\ref{cert} optimizes the middle weights by
+the same H\"older inequality as \eqref{inverse}, then certifies an
+upper bound on the remaining simplex. In particular the five-class
+trial beats every choice of weights on the three bent classes alone.
+Neither ceiling bounds the unrestricted rate $\gamma$.
+
+\subsection{Comparison with concatenation}\label{comparison}
+
+Randriambololona \cite[pp.~3--4]{R} takes 121 of the 128 words
+of a once-shortened Nordstrom--Robinson code of length 15. Its
+nonzero distances are $6,8,10$, so $10<6+6$ excludes a third
+word on any interval. Using the full alphabet gives the following
+consequence of the same method.
+
+Write $A(q)$ for the limsup of the maximum number of rational
+points divided by the genus of a curve over $\F_q$ as the genus
+tends to infinity. Bassa, Beelen, Garcia and Stichtenoth
+\cite[Theorem~1.2]{BBGS} with the coprime split $7=3+4$ over
+the base field of order two give
+\[
+             A(128)\ge 2(1/7+1/15)^{-1}=105/11>4 .
+\]
+Thus \cite[Theorem~2]{R} gives linear intersecting codes over
+$\F_{128}$ with asymptotic rate at least
+$(1-11/105)/2=47/105$. In such a code any two nonzero words have
+intersecting supports. For three distinct outer words $x,y,z$,
+some position therefore has both $x-z$ and $y-z$ nonzero.
+Replacing symbols by the 128 inner words separates the middle there,
+whether the endpoints have equal or unequal symbols. Hence
+$\overline\gamma\ge(7/15)(47/105)=47/225$.
+
+This comparison uses an asymptotic sequence of lengths. Theorem~\ref{main}
+holds for the lower limit and uses no algebraic geometry. It gives
+existence by sampling, with no assertion of an efficient deterministic
+construction or of equality of the two limits.
+
+\section{Several outsiders}\label{multiple}
+
+When $\ell\ge2$ an outsider may share a symbol with another
+outsider. To see the effect, take $q=3$, $\ell=2$ and let two
+symbols each have probability $c/s$, the rest going to the third.
+The chance that both outsiders use the \emph{same} rare symbol
+and all the sources avoid it is $2(c/s)^2(1-c/s)^s$. For different
+rare symbols the corresponding expression is $2(c/s)^2(1-2c/s)^s$.
+The two terms have the same order, but their limiting coefficients
+differ by a factor $e^c$.
+
+For a tuple $I=(i_1,\ldots,i_\ell)$ write $A(I)$ for the set of its
+distinct letters. Define, with $h=q-1$,
+\begin{equation}\label{constant}
+ C_{q,\ell}=\max_{c_1,\ldots,c_h\ge0}
+       \sum_{I\in[h]^\ell}
+       \left(\prod_{j=1}^\ell c_{i_j}\right)
+       \exp\left(-\sum_{i\in A(I)}c_i\right).
+\end{equation}
+The maximum exists. Each term is a product of functions
+$c^d e^{-c}$ for the positive multiplicities $d$. It extends
+continuously to $[0,\infty]^h$, and replacing infinite entries by
+zero preserves the objective.
+
+\begin{proposition}\label{many}
+For fixed $q$ and $\ell\ge2$,
+\[
+       \liminf_{s\to\infty}s^{\ell+1}R_q(s,\ell)
+        \ge C_{q,\ell}/\ln q.
+\]
+For binary cover-free testing replace $C_{q,\ell}$ by $(\ell/e)^\ell$.
+Both coefficients in nats are attained by the independent-entry
+deletion calculation to leading order.
+\end{proposition}
+\begin{proof}
+At one coordinate with law $p$, the probability of a witness is
+\begin{equation}\label{success}
+ \sum_{I\in[q]^\ell}
+ \left(\prod_{j=1}^\ell p_{i_j}\right)
+ \left(1-\sum_{i\in A(I)}p_i\right)^s.
+\end{equation}
+Label a most frequent symbol $q$. The sum of terms with this symbol
+is at most $(1-1/q)^s$. For all other terms put $c_i=sp_i$ and
+use $1-x\le e^{-x}$. After multiplication by $s^\ell$, these terms
+sum to at most $C_{q,\ell}$. Conversely any fixed $c$ in
+\eqref{constant} gives the corresponding limit by assigning
+$p_i=c_i/s$ for $i<q$ and the remaining mass to $q$. For cover-free
+testing the exact probability is $p^\ell(1-p)^s$, maximized at
+$p=\ell/(s+\ell)$. In each case use $u=v$ in \eqref{blockrate}
+and $-\ln(1-x)\sim x$ at zero.
+\end{proof}
+
+Vorob'ev \cite[Theorem~3, (13) and (20)--(22)]{Vor} uses the bound
+$|A(I)|\le\ell$ when all the outsiders choose rare symbols of equal
+mass. Taking all $c_i=1$ in \eqref{constant} already gives strictly
+more than his coefficient $(q-1)^\ell e^{-\ell}$ in nats. Every term
+is at least $e^{-\ell}$ and tuples with a repeated letter give more.
+
+\begin{corollary}\label{pair}
+For a pair of outsiders and $h=q-1$,
+\[
+ C_{q,2}=h c^2\big(e^{-c}+(h-1)e^{-2c}\big),\quad
+ 2-c=2(h-1)(c-1)e^{-c},\quad 1<c\le2 .
+\]
+In particular $C_{3,2}>1.2493>2.30\cdot4/e^2$.
+\end{corollary}
+\begin{proof}
+The objective is $\sum_i c_i^2e^{-c_i}
++2\sum_{i<j}c_i c_j e^{-c_i-c_j}$. A zero entry can be increased
+profitably. For $h=1$ the optimum has $c=2$. Otherwise the partial
+derivative has the sign of
+\[
+ c_i(2-c_i)+2(1-c_i)\sum_{j\ne i}c_j e^{-c_j},
+\]
+so every maximizing entry lies in $(1,2)$. At a critical point
+$c_i(2-c_i)/(2(c_i-1))+c_i e^{-c_i}$ is independent of $i$.
+This function is strictly decreasing there, so all entries agree.
+The equation has a unique solution since its left side decreases
+and its right side is nondecreasing on $[1,2]$. For $h=2$ even
+the trial $c=7/4$ gives the asserted inequalities. To check them,
+bound $e^x$ for $0\le x\le4$ by its degree-30 Taylor sum with
+remainder between zero and $x^{31}/(31!(1-x/32))$.
+\end{proof}
+
+\section{Limits of the method for growing coalitions}\label{limits}
+
+The cube constructions exploit correlations inside a block. We now
+allow arbitrary such correlations and ask how long a block has to
+be to improve the leading coefficient. In this section $n=n(s)$,
+with $1\le n=o(s)$. Every supremum $B_n^*$ uses the parameters at
+that $s$, and the underlying code length still tends to infinity
+first. We first prove the estimate that controls the effect of
+dependence inside a block.
+
+\begin{lemma}\label{retention}
+For $s$ independent draws with the same law, consider $n\le s$
+sets of individual outcomes with probabilities $p_1,\ldots,p_n$.
+The probability of hitting every set at least once is at least
+\begin{equation}\label{retained}
+              \prod_{j=1}^n[1-(1-p_j)^{s-j+1}].
+\end{equation}
+\end{lemma}
+\begin{proof}
+A zero probability gives a trivial bound. Suppose $E$ is the event
+of hitting the first $j-1$ sets and $A$ the next set, of probability
+$p<1$. Generate draws conditional on all missing $A$. At each
+position independently replace the draw with probability $p$ by
+a fresh one conditional on $A$. This restores the original product
+law. In a sample satisfying $E$ select at most $j-1$ positions
+witnessing it. They all survive with probability at least $(1-p)^{j-1}$.
+Thus
+\[
+ \Prob(E)\ge (1-p)^{j-1}\Prob(E\mid\text{all miss }A).
+\]
+By Bayes' formula the conditional probability of missing $A$ given
+$E$ is at most $(1-p)^{s-j+1}$. Multiply the successive conditional
+hit probabilities, taking a sure hit when $p=1$.
+\end{proof}
+
+\subsection{One outsider}
+The loss of at most $n-1$ draws in \eqref{retained} is small compared
+with $s$. We need this observation even for targets whose individual
+symbols are extremely rare, since \eqref{inverse} involves an inverse
+power of the failure probability.
+
+\begin{theorem}\label{singlelimit}
+For fixed $q$ and $\ell=1$,
+\[
+ \lim_{s\to\infty} s^2 B_n^*=(q-1)(\ln2)^2.
+\]
+The binary cover-free limit is $(\ln2)^2$.
+\end{theorem}
+\begin{proof}
+Given $z$ in the support of $u$, let $p_j(z)$ be the marginal
+probability of matching $z_j$ at position $j$ in a single draw.
+For cover-free testing put $p_j(z)=1$ at $z_j=0$. Failure against
+$z$ means hitting all these sets. Put $k=s-n+1$, $d(p)=1-(1-p)^k$.
+By Lemma~\ref{retention} and H\"older, for any fixed $a>0$,
+\begin{equation}\label{moment}
+ \E_u D(z)^{-a/s}\le
+ \prod_{j=1}^n\left(\E_u d(p_j(z))^{-an/s}\right)^{1/n}.
+\end{equation}
+Here $z$ itself has law $u$. Put $t=an/s$ and
+$L(x)=-\ln(1-e^{-x})$. A letter of probability $p>0$ contributes
+an excess over its mass of at most
+\[
+ p(d(p)^{-t}-1)\le\frac{t}{k}\phi_t(kp),\qquad
+ \phi_t(x)=x\frac{\exp(tL(x))-1}{t}.
+\]
+As $t\downarrow0$, $\phi_t$ converges uniformly on $x>0$ to
+$g_0(x)=xL(x)$. Indeed convergence on compact subintervals is
+uniform, and $xL(x)\exp(L(x)/2)$ bounds $\phi_t$ for $t\le1/2$
+and tends to zero at both ends. The maximum of $g_0$ is $(\ln2)^2$
+at $\ln2$. To see this put $y=e^{-x}$. The function
+$\ln y\ln(1-y)$ is symmetric and increasing up to $1/2$, since
+$(1-y)\ln(1-y)-y\ln y$ is concave on $(0,1/2)$ and vanishes at
+both ends of that interval.
+
+In each marginal one letter has probability at least $1/q$ and
+contributes $o(t/k)$. In cover-free testing only the letter 1 can
+contribute at all. Thus uniformly in $u$,
+\begin{equation}\label{uniform}
+ \E_u D(z)^{-a/s}\le
+ 1+(q-1)\frac{an}{sk}\big((\ln2)^2+o(1)\big).
+\end{equation}
+Use $a=1$ in \eqref{inverse}, with $\ln(1+x)\le x$ and $k\sim s$.
+For the matching lower bound use the rare letters in
+Section~\ref{frame}. Product laws across the $n$ positions preserve
+the one-coordinate value of \eqref{blockrate} exactly.
+\end{proof}
+
+\begin{corollary}\label{growing}
+For ordinary separation with $\ell=1$ and $q/s\to\rho\in(0,\infty)$,
+\[
+       \lim_{s\to\infty}s B_n^*
+          =\rho\,g_0(\min\{\ln2,1/\rho\}).
+\]
+\end{corollary}
+\begin{proof}
+Continue $g_0$ constantly after its maximum and set $g_0(0)=0$
+for this argument. The resulting function is concave since
+$g_0''(x)=((x-2)e^x+2)/(e^x-1)^2<0$ up to $\ln2$.
+In \eqref{moment} take $a=1$ and average the uniform bound on
+$\phi_t(kp)$ over all $q$ letters, including zero masses by
+continuity. Jensen's inequality gives at most
+$g_0(\min\{\ln2,k/q\})+o(1)$ for this average. Multiply by $qt/k$,
+then divide by $n$ and multiply by $s$ as in the preceding proof.
+For $\rho<1/\ln2$ use $q-1$ letters of mass $(\ln2)/s$.
+Otherwise take uniform letters, giving $sB_n$ after optimizing the
+outsider law equal to $-\ln(1-(1-1/q)^s)$ for product blocks.
+\end{proof}
+
+\subsection{Two or more outsiders}
+Here the main issue is that an optimized law for the outsiders could
+concentrate on blocks that are almost never drawn by the coalition.
+We will first bound the probability of failure from below by a
+constant and then show that the two laws agree to leading order
+even on rare blocks.
+
+\begin{theorem}\label{grouplimit}
+For fixed $q$ and $\ell\ge2$,
+\[
+       \lim_{s\to\infty}s^{\ell+1}B_n^*=C_{q,\ell}.
+\]
+For binary cover-free testing the limit is $(\ell/e)^\ell$.
+\end{theorem}
+\begin{proof}
+The independent-entry lower bound of Proposition~\ref{many}
+extends to product blocks. For the upper bound fix the support
+and $u$. Maximize $H^m/P$ over the closed simplex of $v$ on this
+support. Failure is possible for every tuple of outsiders since
+the coalition can match its first member, so $P>0$. The maximum
+is interior since giving a missing entry mass $\epsilon$ gains
+order $\epsilon^\alpha$ in $H$ and changes $P$ by at most order
+$\epsilon$. Also $H^m\ge P$ at the maximum by comparison with $v=u$.
+
+\smallskip\noindent\textit{Conditioning on failure.}
+Write $U=u^{\otimes\ell}$, $V=v^{\otimes\ell}$. Let $D_\ell$
+be the failure probability conditional on the tuple of outsiders.
+It is at least $D(z)$ for any one member $z$ of the tuple.
+By \eqref{uniform} with $a=\ell$,
+\[
+             1\le Z=\E_U D_\ell^{-\ell/s}\le1+O(n/s^2).
+\]
+Define laws $W=U D_\ell^{-\ell/s}/Z$ and $Q=V D_\ell/P$.
+The exponents of $D_\ell$ cancel, giving
+\[
+ \sum W^{1-\alpha}Q^\alpha
+       =\frac{H^\ell}{Z^{1-\alpha}P^\alpha}\ge Z^{-(1-\alpha)} .
+\]
+For $\alpha\le1/2$, as holds eventually, the summands are at most
+$(1-2\alpha)W+2\alpha\sqrt{WQ}$ by the arithmetic--geometric
+mean inequality. Hence
+\[
+ \alpha\sum(\sqrt W-\sqrt Q)^2
+ \le 1-Z^{-(1-\alpha)}=O(n/s^2).
+\]
+By Cauchy--Schwarz $\sum|W-Q|=O(\sqrt{n/s})=o(1)$.
+Also $\sum|W-U|\le 2(Z-1)$ since $D_\ell^{-\ell/s}\ge1$.
+
+\smallskip\noindent\textit{A lower bound on failure.}
+Take $T=\{z:D(z)\ge1/2\}$. By the one-outsider independent-entry
+estimate in Section~\ref{frame} and a union bound over the $n$
+coordinates, $u(T^c)\le2\E_u(1-D)=O(n/s)$. Consequently
+$Q(T^\ell)=1-o(1)$. Now
+\[
+       \tfrac12 v(T)\le P,\qquad (1-o(1))P\le v(T)^\ell .
+\]
+The first inequality uses just the first outsider, the second the
+definition of $Q$. Since $\ell\ge2$ and $v(T)>0$, both $v(T)$ and
+$P$ are bounded below by positive constants. Given a fixed first
+outsider $z$, let $D_v(z)$ average $D_\ell$ over the remaining
+$\ell-1$ outsiders drawn from $v$. By looking at the second outsider,
+$D_v(z)\ge\E_v D\ge v(T)/2$.
+
+\smallskip\noindent\textit{Stationarity.}
+Differentiate $m\ln H-\ln P$ in $v$. The multiplier for the sum
+constraint is zero by homogeneity. The derivative of $P$ in $v_z$
+is $\ell D_v(z)$ by symmetry, so
+\[
+       \frac{v_z}{u_z}
+       =\left(\frac{P}{H D_v(z)}\right)^{1/(1-\alpha)}.
+\]
+Since $H\ge P^{1/m}$ this ratio is uniformly bounded. Even with $z$
+fixed, success requires separating the other $\ell-1$ outsiders.
+Replacing their laws by $u$ therefore costs at most a constant
+factor in the probability upper bound. Applying \eqref{success}
+with $\ell-1$ outsiders at each coordinate, or the corresponding
+cover-free probability, gives
+$1-D_v(z)=O(n/s^{\ell-1})=o(1)$ uniformly. This forces $P,H\to1$
+and then $v_z/u_z=1+o(1)$ uniformly.
+
+Finally a union bound with all $\ell$ outsiders gives
+$1-P\le(C_{q,\ell}+o(1))n/s^\ell$, with the indicated replacement
+for cover-free testing. Since $H\le1$, equation \eqref{blockrate}
+gives the desired upper bound. All estimates are uniform in the
+support and its positive law.
+\end{proof}
+
+For example, even exact common-weight counting at $n=1$ for binary
+cover-free codes with fixed $\ell\ge2$ gives only
+$((\ell/e)^\ell+o(1))/s^{\ell+1}$ in nats after deletion, by
+Appendix~\ref{types}. The extra factor $\ln s$ in
+\cite[Theorem~4, (26)]{DVPS} cannot arise from this calculation.
+The authors' correction \cite{erratum} identifies an error in (69)
+and leaves Theorems 2, 4 and 5 there unproved. Our result places
+no such restriction on codes obtained by other means.
+
+The two uses of a block now give different conclusions. For a fixed
+pair of sources, the cube calculation strictly improves on every
+one-coordinate choice. As $s$ grows, retaining witnesses costs at
+most $n-1$ of the $s$ draws. This is precisely where the proof
+needs $n=o(s)$. It leaves open whether blocks of length proportional
+to $s$ can give a larger leading coefficient.
+
+\appendix
+\section{The exponent for a common composition}\label{types}
+
+Theorem~\ref{blockbound} uses a convenient choice of composition.
+Here we check how much could be gained by counting failures exactly
+for any choice of the common counts.
+
+\begin{proposition}\label{entropy}
+Fix $q,n,s,\ell$ and a block support. Let $F(r)$ denote the largest
+entropy of a law on failing block tuples with every marginal $r$.
+If the common empirical distribution of the $b$ blocks tends to $r$,
+the failure probability $p_b'$ for $m$ independent uniform words of
+that composition satisfies
+\[
+ \lim_{b\to\infty}\frac{-\ln p_b'}{bn(m-1)}
+       =\frac{m\mathcal H(r)-F(r)}{n(m-1)}
+\]
+where $\mathcal H$ denotes entropy in nats. The supremum over limiting
+compositions and supports is $B_n^*$ for either witness condition.
+\end{proposition}
+\begin{proof}
+Multinomial counts give the single-word log size $b\mathcal H(r)+o(b)$.
+The log number of failing tuples is $bF(r)+o(b)$. For the upper
+estimate use the polynomial number of joint types and compactness of
+their limits. For the lower estimate approximate a maximizing joint law
+on the support of $r$ by rational laws with all marginals equal to one
+another. This is possible by writing a point of the polytope defined
+by these rational constraints as a convex combination of rational
+vertices. For any $\epsilon>0$ choose the approximation so close
+that its marginal times $1-\epsilon$ is strictly below $r$ on its
+support. Repeat the integer table to fill as many positions as
+possible up to $(1-\epsilon)b$. For large $b$ the unfilled counts
+are nonnegative and common to all slots. Fill them with diagonal
+tuples, which always fail. Letting $\epsilon$ decrease to zero and
+using continuity of entropy proves the lower estimate, even when
+some limiting masses vanish.
+
+Restrict to the positive support of $r$. There is a feasible law
+positive on every failing tuple. Start with the diagonal law $r$ and
+mix in a sufficiently small amount of the uniform law on all failing
+tuples. Correct a surplus at $x$ and deficit at $y$ in a single
+marginal by moving diagonal mass from $(x,\ldots,x)$ to a tuple
+changing only that slot to $y$. This is a failure whenever another
+slot on that side remains at $x$. If $\ell=1$, first correct the
+outsider by changing it together with one coalition member to $y$,
+then correct all coalition slots individually. All moves together
+cost at most a constant times the mixture mass, so the positive
+diagonal reserve suffices.
+
+The entropy maximizer is therefore positive by the infinite one-sided
+entropy derivative at zero. Its log probabilities are sums of functions
+of individual slots, since at a maximum the gradient is in the row
+span of the marginal constraints. By uniqueness and symmetry one can
+average these functions within each group. Exponentiating and
+normalizing shows that the maximizer is the product of some laws
+$u,v$ on the two groups conditioned on failure. Consequently
+\[
+ F(r)=\ln P-s\sum_x r_x\ln u_x-\ell\sum_x r_x\ln v_x .
+\]
+The right side is an upper bound for $F(r)$ for arbitrary $u,v$ by
+nonnegativity of relative entropy. Thus $m\mathcal H(r)-F(r)$ is the
+supremum over $u,v$ of
+$m\mathcal H(r)+\sum_x r_x\ln(u_x^s v_x^\ell)-\ln P$.
+Maximizing also over $r$ gives $m\ln H-\ln P$ by the same entropy
+inequality, attained for fixed weights by the sampling law in
+Section~\ref{method}.
+\end{proof}
+
+\section{Sixteen simultaneous pairs of layers}\label{sixteen}
+
+For a nonempty $C\subseteq Q_n$ fix $h:C\to\Z$. For $r>0$ define
 \[
  V_C(r)=\sum_{\substack{x,y,z\in C\\z\in[x,y]}}
                      r^{h(x)+h(y)-2h(z)}.
@@ -185,12 +1020,12 @@ For every such $h$ and $r$,
 $\gamma\ge(2n)^{-1}\log_2(M_C^3/V_C(r))$.
 \end{lemma}
 \begin{proof}
-In $C^m$ retain a largest class of words with the same sum of $h$
-over their $m$ blocks. Its size is at least
-$M_C^m/(1+m(\max h-\min h))$. On a triple from this class the sum
+In $C^b$ retain a largest class of words with the same sum of $h$
+over their $b$ blocks. Its size is at least
+$M_C^b/(1+b(\max h-\min h))$. On a triple from this class the sum
 of the exponents is zero. Summing the positive weights over all
-interval triples of $C^m$ therefore bounds the number in the class
-by $V_C(r)^m$. Apply Lemma~\ref{delete} when $V_C(r)<M_C^3$,
+interval triples of $C^b$ therefore bounds the number in the class
+by $V_C(r)^b$. Apply Lemma~\ref{delete} when $V_C(r)<M_C^3$,
 since the polynomial loss contributes zero to the rate. Otherwise
 the conclusion follows from $\gamma\ge0$.
 \end{proof}
@@ -320,98 +1155,10 @@ settles all 48 comparisons in the supplement and puts the weighted
 rate strictly between $0.20901816672$ and $0.20901816673$.
 \end{proof}
 
-\section{Sampling from five classes}\label{classes}
 
-The preceding construction used sixteen repeated linear patterns
-as centres. We now use 64 different linear patterns, each on 64
-coordinates. We first give a bound for an arbitrary partition.
-This gives two freedoms. We can sample the classes with different
-probabilities, and we can count a word differently according to
-whether it is a middle or an endpoint.
+\section{Enumerating the shortened bent classes}\label{enumeration}
 
-\begin{lemma}\label{composition}
-Partition $C\subseteq Q_n$ into $s$ nonempty classes of sizes $m_i$.
-Let $T_{ijk}$ count interval triples with endpoints in classes $i,j$
-in that order and middle in class $k$, including repetitions. For
-positive vectors $q,r$ put
-\begin{equation}\label{ratio}
- Z=\sum_i m_iq_i,\qquad
- V=\sum_{i,j,k}T_{ijk}q_iq_jq_k\frac{r_i r_j}{r_k^2},\qquad
- P(q,r)=Z^3/V .
-\end{equation}
-Then $\gamma\ge(2n)^{-1}\log_2 P(q,r)$.
-\end{lemma}
-
-\begin{proof}
-Give each individual word in class $i$ probability $q_i/Z$.
-In $m$ independent blocks choose a most probable vector of class
-counts and condition on it. Its probability is at least $(m+1)^{-s}$
-since there are at most $(m+1)^s$ possible vectors. All words with
-these counts are equiprobable. Take three such conditioned words
-independently. The product of the factors $r_i r_j/r_k^2$ across
-their blocks is one, since each word has the same class counts.
-For three unconditioned words the expectation of the interval
-indicator times this product is $(V/Z^3)^m$, by independence.
-The conditional interval probability is therefore at most
-$(m+1)^{3s}(V/Z^3)^m$. Apply Lemma~\ref{delete} to the chosen
-set when $P(q,r)>1$. Otherwise the assertion is trivial.
-\end{proof}
-
-\subsection{Choice of the block}
-Identify a word of length 64 with a Boolean function $f$ on $\F_2^6$.
-Use the words $u\mapsto v\cdot u$ as centres and allow distances
-28 and 36 to each. In other words, the Walsh sums
-\[
-       W_f(v)=\sum_{u\in\F_2^6}(-1)^{f(u)+u\cdot v}
-\]
-all have magnitude eight. Such functions are called bent.
-Polujan and Pott \cite[Table IV.1]{PP} list $5\,425\,430\,528$
-scalar bent functions in six variables in four extended-affine
-classes. We derive the counts needed here directly.
-
-Use squarefree polynomials over $\F_2$ for the functions.
-This representation is unique since the value at a subset of
-variables is the sum of the coefficients indexed by its subsets,
-a triangular system with diagonal one. Use functions of degree
-at most three. For each direction $v$ take the quadratic part of
-$f(u+v)+f(u)$. This is a linear map of $v$, as seen by expanding
-each cubic monomial. Use its ranks $3,5,6$ to define classes
-$1,2,3$ respectively, discarding the quadratic functions. Require
-$f(0)=0$ and delete this fixed bit, giving a block of length 63.
-Fixing the bit ensures that erasure neither creates nor destroys
-any interval relation.
-
-An affine permutation of the argument followed by addition of an
-affine function preserves the Walsh condition, by change of variables
-in the sum. It also preserves the rank, since the maps on directions
-and on quadratic forms modulo lower terms are invertible. It acts
-by a cube isometry. Before shortening, each class is therefore
-closed under complementation, so exactly half its words remain.
-The isometries also permute the positions transitively.
-
-\begin{proposition}\label{bent}
-For this shortened block
-\[
- (m_1,m_2,m_3)=(119992320,671956992,1919877120).
-\]
-The following entries are $T_{ijk}/23998464$. Interchanging $i,j$
-leaves each entry unchanged. Diagonal rows are counted once.
-\begin{center}\normalfont
-\begin{tabular}{crrr}
-\toprule
-$ij$ & $k=1$ & $k=2$ & $k=3$\\\midrule
-11&2671573295&5177774000&8901921280\\
-12&8795952200&24445230320&47297550720\\
-13&20489571200&52848942720&136238569600\\
-22&22837898720&131535348532&260837483200\\
-23&50799114240&313803628320&782463166240\\
-33&121045084160&723871861440&2397863140720\\
-\bottomrule
-\end{tabular}
-\end{center}
-\end{proposition}
-
-\begin{proof}[Finite calculation]
+\begin{proof}[Proof of Proposition~\ref{bent}]
 We describe the enumeration in four steps. The first two generate
 the words and reduce the choice of a middle. The last two avoid
 enumerating all pairs of endpoints.
@@ -532,98 +1279,8 @@ and summing uses 128-bit unsigned integers. Even the full ordered
 triple count times $6\cdot64$ is less than $2^{108}$.
 \end{proof}
 
-\subsection{Two unions of spheres}\label{shells}
-First consider the three classes of Proposition~\ref{bent} alone.
-Take
-\begin{equation}\label{three}
- q=(422998,830999,1000000),\qquad r=(986342,995871,1000000).
-\end{equation}
-Substitution in \eqref{ratio} gives $Z=2529029219770368$ and
-$0.21367980292<\log_2 P(q,r)/126<0.21367980293$. We will see that
-changing these weights can do very little. Instead we enlarge the
-block while retaining the same centres.
-
-Let $L$ be the 64 linear words restricted to the nonzero points of
-$\F_2^6$. Take as class 4 all words at distance 9 from some member
-of $L$, and as class 5 all words at distance 8 from some member of
-$\overline L$. Different centres in $L\cup\overline L$ are at
-distance 31, 32 or 63. Consequently all these spheres are disjoint.
-The first three classes have distances 28 or 36 to $L$ and 35 or 27
-to $\overline L$, so we have added
-\[
- m_4=64\binom{63}{9}=1514732148160,\qquad
- m_5=64\binom{63}{8}=247865260608
-\]
-new words in the two classes respectively.
-
-\smallskip\noindent\textit{Why a small admixture helps.}
-Add class $h=4$ or 5 alone to \eqref{three} with $r_h=10^6$ and
-$q_h=t/m_h$. Then $Z$ becomes $Z+t$. Write the new cost as
-$V+tW_h+O(t^2)$. Only triples with one new word contribute to $W_h$.
-The count below gives
-\[
-       0.749 < \frac{ZW_h}{3V} < 0.750 \qquad(h=4,5).
-\]
-Thus $\log P$ has positive right derivative at zero for either addition.
-The terms involving two or three new words limit the useful mass.
-We include all of them in the following calculation.
-
-\smallskip\noindent\textit{Counting the mixed triples.}
-Regard each bent word as its own centre of radius zero. The other
-radii are 9 and 8. For three ordered centres $u,v,w$ let $a,b,c$
-be their distances in the order $uv,uw,vw$ and put $p=(a+b+c)/2$.
-There are $63-p$ constant columns. In $p-c,p-b,p-a$ columns,
-respectively, just the first, second or third bit differs.
-Complement each column if necessary to make its majority bit zero.
-For the resulting pattern $e$ define
-\[
- G_e(X,Y,Z)=\sum_{\substack{x,y,z\in\{0,1\}\\ x\ne y\ \mathrm{or}\ y=z}}
-          X^{x\oplus e_1}Y^{y\oplus e_2}Z^{z\oplus e_3},
-\]
-where $\oplus$ denotes binary addition. The number of interval
-triples from these spheres is the coefficient at the three radii in
-\begin{equation}\label{spheres}
- G_{000}^{63-p}G_{100}^{p-c}G_{010}^{p-b}G_{001}^{p-a}.
-\end{equation}
-Indeed each exponent counts bit changes from its own centre, and
-the sum runs over the six legal columns. For example, if the third
-centre alone has positive radius $r$, the first two words are fixed.
-The third must flip the $p-a$ disagreement bits on their agreements
-and can flip any further bits on their differences, giving
-$\binom a{r-p+a}$.
-
-It remains to count the centre triples by distances. Use the
-following three rules, putting the slots in the requested order.
-Start with linear centres for both sphere classes. Finally replace
-each distance $d$ incident with exactly one class-5 slot by $63-d$.
-
-\begin{enumerate}
-\item For two bent words in classes $i,j$ at distance $d$, take the
-number of class-$j$ words at distance $d$ from the full representative
-of class $i$ in Step 4 of Proposition~\ref{bent}. Multiply by
-$2m_i(64-d)/128$ to count shortened ordered pairs, by the same marking
-argument as in Step 3. Each shortened word has distances 28 and 36
-to respectively 36 and 28 linear centres. Indeed $\sum_v W_f(v)=64$
-since $f(0)=0$. For a pair $f,g$ the identity
-\[
- \sum_v W_f(v)W_g(v)=64\sum_u(-1)^{f(u)+g(u)}=64(64-2d)
-\]
-follows by character orthogonality. Hence the signs differ at $d$
-frequencies. Of these, $d/2$ have each ordering of the unequal
-signs. The two distances are both 28 at $36-d/2$ centres and both
-36 at $28-d/2$ centres.
-\item For one bent word choose the two linear centres independently
-from its lists of sizes 36 and 28. Within either list of size $s$
-there are $s$ equal pairs and $s(s-1)$ different ordered pairs.
-Across lists all pairs are different. Their mutual distance is zero
-for equal centres and 32 otherwise. Multiply by the bent class size.
-\item For three linear centres the counts are 64 for all equal,
-$64\cdot63$ for each specified equal pair with a different third,
-and $64\cdot63\cdot62$ for all different. Again unequal indices give
-distance 32.
-\end{enumerate}
-For convenience the following table supplies the only extra input
-to these rules. Entry $N_{ij}(d)$ in column $ij$ counts class-$j$
+\subsection{Pair histogram for the two sphere classes}\label{histogram}
+The table below supplies the distance counts used in Section~\ref{shells}. Entry $N_{ij}(d)$ in column $ij$ counts class-$j$
 words at distance $d$ from the class-$i$ representative before
 shortening. Omitted rows up to 32 vanish. Complementation gives
 $N_{ij}(64-d)=N_{ij}(d)$, and reversing ordered pairs gives
@@ -657,55 +1314,20 @@ middle no such centre contributes, since the two bent words
 agree in 24 places where the centre differs from them. Nine flips
 cannot repair all these positions.
 
-For each distance triple multiply its count by the coefficient in
-\eqref{spheres}, obtainable by multiplying one column at a time and
-discarding powers above the radii. Together with Proposition~\ref{bent}
-this gives all 125 entries. Two entries illustrating the effect of the middle are
-\[
- T_{334}=17942918213279133204480,\qquad
- T_{433}=41342740899381494415360,
-\]
-and the full table sums to $12017617171428112281628402180096$.
-For the derivative test above, sum the terms of \eqref{ratio} with
-exactly one index $h$ using $q_h=1/m_h$ to obtain $W_h$.
 
-\begin{proof}[Proof of Theorem~\ref{main}]
-Use the entries of Proposition~\ref{bent} and Section~\ref{shells} in
-Lemma~\ref{composition}. Take
-\begin{equation}\label{trial}
- \begin{aligned}
- q&=(42254700000,83091300000,10^{11},199585,302377),\\
- r&=(986359,995878,1000000,822350,858479).
- \end{aligned}
-\end{equation}
-This gives $Z=253268998062970978816$. Substituting in \eqref{ratio}
-and using the logarithm calculation of Section~\ref{sixteen} gives
-$0.21368717814<\log_2 P_*/126<0.21368717815$.
-\end{proof}
+\section{Certifying the two weight optimizations}\label{cert}
 
-\subsection{How much can the weights improve?}
-\begin{proposition}\label{ceiling}
-Fix either the three classes of Proposition~\ref{bent} or the five
-classes of Section~\ref{shells}. Let $P_0$ be the ratio at
-\eqref{three} or \eqref{trial}, respectively. For all positive
-vectors $q,r$ on the same classes,
-\[
- P(q,r)\le B=P_0(1+10^{-11}).
-\]
-In the two cases $\log_2 B/126$ is below $0.21367980293$ and
-$0.21368717815$, respectively.
-\end{proposition}
-\begin{proof}
-Put $y_i=m_i q_i r_i$ and
+\begin{proof}[Proof of Proposition~\ref{ceiling}]
+Put $y_i=m_i w_i r_i$ and
 $D_k(y)=\sum_{ij}T_{ijk}y_i y_j/(m_i m_j m_k)$.
-Writing $u_i=m_i q_i$ gives $Z=\sum_i u_i$ and
+Writing $u_i=m_i w_i$ gives $Z=\sum_i u_i$ and
 $V=\sum_i D_i(y) u_i^3/y_i^2$. H\"older's inequality gives
 \[
- P(q,r)\le\left(\sum_i\frac{y_i}{\sqrt{D_i(y)}}\right)^2
+ \Pi(w,r)\le\left(\sum_i\frac{y_i}{\sqrt{D_i(y)}}\right)^2
  \le L(y)\sum_i\frac{y_i s_i}{D_i(y)},\qquad L(y)=\sum_i y_i/s_i .
 \]
 The last step uses Cauchy--Schwarz with $s$ fixed at the trial
-vector $r$. The variables $q,r$ remain free. All entries of $T$
+vector $r$. The variables $w,r$ remain free. All entries of $T$
 are positive, so each $D_i$ is positive on the coordinate simplex.
 By homogeneity it suffices to check there that
 \[
@@ -731,47 +1353,28 @@ Every terminal simplex passes. The logarithm test gives the stated
 upper endpoints.
 \end{proof}
 
-\section{Comparison with concatenation}\label{comparison}
-
-Randriambololona \cite[pp.~3--4]{R} takes 121 of the 128 words
-of a once-shortened Nordstrom--Robinson code of length 15. Its
-nonzero distances are $6,8,10$, so $10<6+6$ excludes a third
-word on any interval. Using the full alphabet gives the following
-consequence of the same method.
-
-Write $A(q)$ for the limsup of the maximum number of rational
-points divided by the genus of a curve over $\F_q$ as the genus
-tends to infinity. Bassa, Beelen, Garcia and Stichtenoth
-\cite[Theorem~1.2]{BBGS} with the coprime split $7=3+4$ over
-the base field of order two give
-\[
-             A(128)\ge 2(1/7+1/15)^{-1}=105/11>4 .
-\]
-Thus \cite[Theorem~2]{R} gives linear intersecting codes over
-$\F_{128}$ with asymptotic rate at least
-$(1-11/105)/2=47/105$. In such a code any two nonzero words have
-intersecting supports. For three distinct outer words $x,y,z$,
-some position therefore has both $x-z$ and $y-z$ nonzero.
-Replacing symbols by the 128 inner words separates the middle there,
-whether the endpoints have equal or unequal symbols. Hence
-$\alpha\ge(7/15)(47/105)=47/225$.
-
-This comparison uses an asymptotic sequence of lengths. Theorem~\ref{main}
-holds for the lower limit and uses no algebraic geometry. It gives
-existence by sampling, with no assertion of an efficient deterministic
-construction or of equality of the two limits.
-
 \paragraph{AI assistance and review.}
 ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
 exposition, proof review and verification code.
 
-\begin{thebibliography}{9}\raggedright
+\begin{thebibliography}{99}\raggedright
 \bibitem{BBGS} A. Bassa, P. Beelen, A. Garcia and H. Stichtenoth,
 \emph{Towers of function fields over non-prime finite fields},
 \href{https://arxiv.org/abs/1202.5922v2}{arXiv:1202.5922v2} (2013).
 \bibitem{survey} U. Chandran S.V., S. Klav\v zar and J. Tuite,
 \emph{The general position problem: a survey},
 \href{https://arxiv.org/abs/2501.19385v5}{arXiv:2501.19385v5} (2026).
+\bibitem{DVPS} A. G. D'yachkov, I. V. Vorob'ev, N. A. Polyansky and
+V. Yu. Shchukin, \emph{Bounds on the rate of disjunctive codes},
+\href{https://doi.org/10.1134/S0032946014010037}{Problems Inform. Transmission
+\textbf{50} (2014), 27--56}.
+\bibitem{erratum} A. G. D'yachkov, I. V. Vorob'ev, N. A. Polyansky and
+V. Yu. Shchukin, \emph{Erratum to \textquotedblleft Bounds on the rate of disjunctive codes\textquotedblright},
+\href{https://doi.org/10.1134/S0032946016020083}{Problems Inform. Transmission
+\textbf{52} (2016), 200}.
+\bibitem{SLD} A. G. D'yachkov, I. V. Vorobyev, N. A. Polyanskii and
+V. Yu. Shchukin, \emph{Symmetric disjunctive list-decoding codes},
+\href{https://arxiv.org/abs/1410.8385v5}{arXiv:1410.8385v5} (2015).
 \bibitem{K} S. Klav\v zar, B. Patk\'os, G. Rus and I. G. Yero,
 \emph{On general position sets in Cartesian products},
 \href{https://arxiv.org/abs/1907.04535v4}{arXiv:1907.04535v4} (2021).
@@ -781,6 +1384,12 @@ exposition, proof review and verification code.
 \bibitem{R} H. Randriambololona,
 \emph{$(2,1)$-separating systems beyond the probabilistic bound},
 \href{https://arxiv.org/abs/1010.5764v7}{arXiv:1010.5764v7} (2012).
+\bibitem{SWGM} C. Shangguan, X. Wang, G. Ge and Y. Miao,
+\emph{New bounds for frameproof codes},
+\href{https://arxiv.org/abs/1411.5782v1}{arXiv:1411.5782v1} (2014).
+\bibitem{Vor} I. V. Vorob'ev, \emph{Bounds on the rate of separating codes},
+\href{https://doi.org/10.1134/S0032946017010021}{Problems Inform. Transmission
+\textbf{53} (2017), 30--41}.
 \bibitem{YZ} C. Yuan and R. Zhu,
 \emph{Improving the trifference lower bound via non-perfect hashing},
 \href{https://arxiv.org/abs/2611.11262v2}{arXiv:2611.11262v2} (2026).

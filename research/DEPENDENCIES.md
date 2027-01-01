@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 25478 claim/source nodes, 20013 implication rules and 158 documented equivalence components. conditional: 316; falsified: 56; open: 1067; proved: 24039.
+The graph contains 25478 claim/source nodes, 20014 implication rules and 158 documented equivalence components. conditional: 316; falsified: 56; open: 1067; proved: 24039.
 
 The complete endpoint inventory contains 1283 records. Curated topic obligation lists omit 162 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -15905,11 +15905,11 @@ For three-row MR grids over GF(256) the upper bound 63 allows arbitrary global c
 | [COMB-SPLIT-READINGS-ADAPTIVE](combinatorics/SPLIT_READINGS.md) | proved | complete | none in declared routes |
 | [COMB-SPLIT-READINGS-CENSUS](combinatorics/SPLIT_READINGS.md) | proved | complete | none in declared routes |
 | [COMB-CUBE-RATE](../unpublished/hypercube-general-position/main.tex) | proved | complete | none in declared routes |
-| [COMB-CUBE-BENT](combinatorics/HYPERCUBE.md) | proved | complete | none in declared routes |
+| [COMB-CUBE-BENT](../unpublished/hypercube-general-position/main.tex) | proved | complete | none in declared routes |
 | [COMB-CUBE-QUADRATIC](combinatorics/HYPERCUBE.md) | proved | partial | none in declared routes |
 | [COMB-CUBE-FINITE](combinatorics/HYPERCUBE.md) | proved | complete | none in declared routes |
 | [COMB-CUBE-COSETS](combinatorics/HYPERCUBE.md) | proved | complete | none in declared routes |
-| [COMB-SEPARATING-RATES](combinatorics/SEPARATING.md) | proved | complete | none in declared routes |
+| [COMB-SEPARATING-RATES](../unpublished/hypercube-general-position/main.tex) | proved | complete | none in declared routes |
 | [COMB-THETA-BALANCED-FOUR](combinatorics/THETA_BALANCED_PFAFFIANS.md) | proved | partial | none in declared routes |
 | [COMB-THETA-BALANCED-ORDERS](combinatorics/THETA_BALANCED_PFAFFIANS.md) | proved | partial | none in declared routes |
 | [COMB-THETA-BALANCED-CEILING](combinatorics/THETA_BALANCED_PFAFFIANS.md) | proved | partial | none in declared routes |

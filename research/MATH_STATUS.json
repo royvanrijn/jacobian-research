@@ -215357,8 +215357,8 @@
             },
             {
               "path": "../unpublished/hypercube-general-position/main.tex",
-              "sha256": "2bbf7b564ee98a9df8a242dcc0b2a6a00629f1b1e01f1f02b64f9549ae9f46a2",
-              "locator": "fortyseven, small and count in Sections 2–3"
+              "sha256": "d002f2f9f264bb0f24abb72a2fe360fb1ccfa07f8bd94c2bfa55a05107f295de",
+              "locator": "small, count and fortyseven, Section 4.1 and Appendix B"
             }
           ],
           "bounds": [
@@ -215382,7 +215382,7 @@
           "title": "General position in the hypercube from bent functions and Hamming spheres",
           "state": "proved",
           "scope": "The liminf of log₂ gp(Q_N)/N exceeds 0.21368717814. For constant-composition deletion at length 63 the three bent classes alone give less than 0.21367980293 and the specified five classes give less than 0.21368717815. The unrestricted target 0.22 remains open here.",
-          "canonical_source": "combinatorics/HYPERCUBE.md",
+          "canonical_source": "../unpublished/hypercube-general-position/main.tex",
           "checker": "combinatorics/replay/check_hypercube_rate.py",
           "artifact_hash": "sha256:748688f765ee53bebf47806bcdb6b358b60b14a9385aa22a9e9c1c510c6ce17a",
           "evidence": [
@@ -215407,8 +215407,8 @@
             },
             {
               "path": "../unpublished/hypercube-general-position/main.tex",
-              "sha256": "2bbf7b564ee98a9df8a242dcc0b2a6a00629f1b1e01f1f02b64f9549ae9f46a2",
-              "locator": "main and ceiling, Theorem 1 and Proposition 9 in Sections 1 and 4, explicit three- and five-class ratios"
+              "sha256": "d002f2f9f264bb0f24abb72a2fe360fb1ccfa07f8bd94c2bfa55a05107f295de",
+              "locator": "main and ceiling, Theorem 1 and Proposition 10, Sections 1 and 4 and Appendices C and D"
             }
           ],
           "bounds": [
@@ -215576,7 +215576,7 @@
           "scope": "The base-3 liminf rate for ternary (4,1) separation exceeds 0.05515468. For fixed q and ℓ, the optimal common-type deletion exponent for any n = o(s) has leading coefficient (q−1)(ln 2)² for ℓ = 1 or C(q,ℓ) in (7) for ℓ ≥ 2, in nats at scale s^(−ℓ−1). Binary cover-free testing gives (ln 2)² or (ℓ/e)^ℓ respectively. The ceilings concern this method only.",
           "state": "proved",
           "proof_type": "written+exact_certificate",
-          "canonical_source": "combinatorics/SEPARATING.md",
+          "canonical_source": "../unpublished/hypercube-general-position/main.tex",
           "checker": "combinatorics/replay/check_separating.py",
           "artifact_hash": "sha256:ddacfe4f76e14546f785888627fcea6a79eb19e206856a5bd1e090827c5dfdff",
           "evidence": [
@@ -215593,6 +215593,11 @@
               "path": "combinatorics/SEPARATING.md",
               "sha256": "b82a7a7217c596138fec93251342cb5a5c8684d6cfaec45f76317c373b653622",
               "locator": "One outsider, How long must the blocks be?, Several outsiders and What the ceiling covers"
+            },
+            {
+              "path": "../unpublished/hypercube-general-position/main.tex",
+              "sha256": "d002f2f9f264bb0f24abb72a2fe360fb1ccfa07f8bd94c2bfa55a05107f295de",
+              "locator": "four, Proposition 5, Sections 3, 5 and 6 and Appendix A"
             }
           ],
           "bounds": [
@@ -599072,8 +599077,8 @@
           },
           {
             "path": "../unpublished/hypercube-general-position/main.tex",
-            "sha256": "2bbf7b564ee98a9df8a242dcc0b2a6a00629f1b1e01f1f02b64f9549ae9f46a2",
-            "locator": "delete and weight, Lemmas 2 and 4"
+            "sha256": "d002f2f9f264bb0f24abb72a2fe360fb1ccfa07f8bd94c2bfa55a05107f295de",
+            "locator": "delete and weight, Lemmas 6 and 18"
           }
         ],
         "evidence_type": "written_proof"
@@ -599113,8 +599118,8 @@
           },
           {
             "path": "../unpublished/hypercube-general-position/main.tex",
-            "sha256": "2bbf7b564ee98a9df8a242dcc0b2a6a00629f1b1e01f1f02b64f9549ae9f46a2",
-            "locator": "composition, Lemma 7, class-count conditioning and lower bound"
+            "sha256": "d002f2f9f264bb0f24abb72a2fe360fb1ccfa07f8bd94c2bfa55a05107f295de",
+            "locator": "composition, Lemma 8, class weights in the block deletion formula"
           }
         ],
         "evidence_type": "written_proof"
@@ -599136,8 +599141,8 @@
           },
           {
             "path": "../unpublished/hypercube-general-position/main.tex",
-            "sha256": "2bbf7b564ee98a9df8a242dcc0b2a6a00629f1b1e01f1f02b64f9549ae9f46a2",
-            "locator": "bent, Proposition 8, one fixed bit and three cyclic rotations"
+            "sha256": "d002f2f9f264bb0f24abb72a2fe360fb1ccfa07f8bd94c2bfa55a05107f295de",
+            "locator": "bent, Proposition 9 and Appendix C, one fixed bit and three cyclic rotations"
           }
         ],
         "evidence_type": "written_proof"
@@ -599893,7 +599898,7 @@
         "title": "Constant composition for two groups of words",
         "scope": "For q,s ≥ 2 and ℓ ≥ 1, common block counts give (1) for separation and binary cover-free testing. Symmetrizing the slot weights within each side loses nothing.",
         "topic": "combinatorics",
-        "kind": "source",
+        "kind": "claim",
         "status": "proved",
         "origin": "internal",
         "dependency_coverage": "complete",
@@ -599902,6 +599907,11 @@
             "path": "combinatorics/SEPARATING.md",
             "sha256": "b82a7a7217c596138fec93251342cb5a5c8684d6cfaec45f76317c373b653622",
             "locator": "Lemma (Block deletion)"
+          },
+          {
+            "path": "../unpublished/hypercube-general-position/main.tex",
+            "sha256": "d002f2f9f264bb0f24abb72a2fe360fb1ccfa07f8bd94c2bfa55a05107f295de",
+            "locator": "blockbound, Theorem 2 and Section 2.1"
           }
         ],
         "evidence_type": "written_proof"
@@ -599911,7 +599921,7 @@
         "title": "Retaining witnesses under resampling",
         "scope": "For n ≤ s sets of individual outcomes, the probability of hitting all with s independent draws of one law satisfies (4), with no independence hypothesis on the sets.",
         "topic": "combinatorics",
-        "kind": "source",
+        "kind": "claim",
         "status": "proved",
         "origin": "internal",
         "dependency_coverage": "complete",
@@ -599920,6 +599930,11 @@
             "path": "combinatorics/SEPARATING.md",
             "sha256": "b82a7a7217c596138fec93251342cb5a5c8684d6cfaec45f76317c373b653622",
             "locator": "Lemma (Retaining witnesses)"
+          },
+          {
+            "path": "../unpublished/hypercube-general-position/main.tex",
+            "sha256": "d002f2f9f264bb0f24abb72a2fe360fb1ccfa07f8bd94c2bfa55a05107f295de",
+            "locator": "retention, Lemma 13"
           }
         ],
         "evidence_type": "written_proof"
@@ -599938,6 +599953,11 @@
             "path": "combinatorics/SEPARATING.md",
             "sha256": "b82a7a7217c596138fec93251342cb5a5c8684d6cfaec45f76317c373b653622",
             "locator": "Proposition (Optimal outsider weight)"
+          },
+          {
+            "path": "../unpublished/hypercube-general-position/main.tex",
+            "sha256": "d002f2f9f264bb0f24abb72a2fe360fb1ccfa07f8bd94c2bfa55a05107f295de",
+            "locator": "outsider and letters, Proposition 3 and Corollary 4"
           }
         ],
         "evidence_type": "written_proof"
@@ -599956,6 +599976,11 @@
             "path": "combinatorics/SEPARATING.md",
             "sha256": "b82a7a7217c596138fec93251342cb5a5c8684d6cfaec45f76317c373b653622",
             "locator": "Theorem (Sharp coefficient for one outsider) and Corollary (Growing alphabet)"
+          },
+          {
+            "path": "../unpublished/hypercube-general-position/main.tex",
+            "sha256": "d002f2f9f264bb0f24abb72a2fe360fb1ccfa07f8bd94c2bfa55a05107f295de",
+            "locator": "singlelimit and growing, Section 3.2, Theorem 14 and Corollary 15"
           }
         ],
         "evidence_type": "written_proof"
@@ -599974,6 +599999,11 @@
             "path": "combinatorics/SEPARATING.md",
             "sha256": "b82a7a7217c596138fec93251342cb5a5c8684d6cfaec45f76317c373b653622",
             "locator": "Theorem (Sharp coefficient for two groups) and Corollary (A pair of outsiders)"
+          },
+          {
+            "path": "../unpublished/hypercube-general-position/main.tex",
+            "sha256": "d002f2f9f264bb0f24abb72a2fe360fb1ccfa07f8bd94c2bfa55a05107f295de",
+            "locator": "many, pair and grouplimit, Proposition 11, Corollary 12 and Theorem 16"
           }
         ],
         "evidence_type": "written_proof"
@@ -599992,6 +600022,11 @@
             "path": "combinatorics/SEPARATING.md",
             "sha256": "b82a7a7217c596138fec93251342cb5a5c8684d6cfaec45f76317c373b653622",
             "locator": "Proposition (Exact common-type exponent)"
+          },
+          {
+            "path": "../unpublished/hypercube-general-position/main.tex",
+            "sha256": "d002f2f9f264bb0f24abb72a2fe360fb1ccfa07f8bd94c2bfa55a05107f295de",
+            "locator": "entropy, Proposition 17 in Appendix A"
           }
         ],
         "evidence_type": "written_proof"
@@ -920658,6 +920693,22 @@
           "locator": "Theorem 1"
         },
         "assessment": "Combine the certified construction, unrestricted upper bound and separate restriction on sharing columns."
+      },
+      {
+        "id": "RULE-COMB-CUBE-COMPOSITIONS-SEPARATION",
+        "premises": [
+          "COMB-SEPARATING-DELETION",
+          "COMB-CUBE-DELETION"
+        ],
+        "conclusion": "COMB-CUBE-COMPOSITIONS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "../unpublished/hypercube-general-position/main.tex",
+          "sha256": "d002f2f9f264bb0f24abb72a2fe360fb1ccfa07f8bd94c2bfa55a05107f295de",
+          "locator": "Theorem 2, its class-count specialization and Lemma 8, with the entropy calculation in HYPERCUBE.md, Constant compositions and triple entropy"
+        },
+        "assessment": "Use the two-group theorem with two sources and one outsider to obtain the weighted bound. The common-marginal entropy identification on positive class tensors uses the class proof in the research note."
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1085558,7 +1085609,7 @@
             },
             {
               "path": "../unpublished/hypercube-general-position/main.tex",
-              "locator": "Section 5, Theorem 2 for q=128",
+              "locator": "Section 4.6, Theorem 2 for q=128",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-COMB-CUBE-INTERSECTION"
@@ -1086675,7 +1086726,8 @@
             "arxiv": "1411.5782"
           },
           "urls": [
-            "https://arxiv.org/pdf/1411.5782#page=5"
+            "https://arxiv.org/pdf/1411.5782#page=5",
+            "https://arxiv.org/abs/1411.5782v1"
           ],
           "local_sources": [],
           "verification": "source_read",
@@ -1086686,6 +1086738,15 @@
             {
               "path": "combinatorics/SEPARATING.md",
               "locator": "Comparisons and scope, independent-entry objective",
+              "role": "context",
+              "nodes": [
+                "COMB-SEPARATING-RATES",
+                "COMB-SEPARATING-OUTSIDER"
+              ]
+            },
+            {
+              "path": "../unpublished/hypercube-general-position/main.tex",
+              "locator": "bibitem SWGM",
               "role": "context",
               "nodes": [
                 "COMB-SEPARATING-RATES",
@@ -1086702,7 +1086763,8 @@
             "doi": "10.1134/S0032946017010021"
           },
           "urls": [
-            "https://www.mathnet.ru/php/archive.phtml?jrnid=ppi&option_lang=eng&paperid=2225&wshow=paper"
+            "https://www.mathnet.ru/php/archive.phtml?jrnid=ppi&option_lang=eng&paperid=2225&wshow=paper",
+            "https://doi.org/10.1134/S0032946017010021"
           ],
           "local_sources": [],
           "verification": "source_read",
@@ -1086718,6 +1086780,15 @@
                 "COMB-SEPARATING-SINGLE",
                 "COMB-SEPARATING-GROUPS"
               ]
+            },
+            {
+              "path": "../unpublished/hypercube-general-position/main.tex",
+              "locator": "bibitem Vor",
+              "role": "context",
+              "nodes": [
+                "COMB-SEPARATING-SINGLE",
+                "COMB-SEPARATING-GROUPS"
+              ]
             }
           ]
         },
@@ -1086725,9 +1086796,12 @@
           "id": "REF-COMB-SEPARATING-DISJUNCTIVE",
           "title": "Bounds on the Rate of Disjunctive Codes",
           "citation": "A. G. D’yachkov, I. V. Vorobyev, N. A. Polyanskii and V. Yu. Shchukin, Problems of Information Transmission 50 (2014), 27–56.",
-          "identifiers": {},
+          "identifiers": {
+            "doi": "10.1134/S0032946014010037"
+          },
           "urls": [
-            "https://nikitapolyanskii.com/writings/2014-25-bounds-disjunctive/paper.pdf#page=2"
+            "https://nikitapolyanskii.com/writings/2014-25-bounds-disjunctive/paper.pdf#page=2",
+            "https://doi.org/10.1134/S0032946014010037"
           ],
           "local_sources": [],
           "verification": "source_read",
@@ -1086738,6 +1086812,15 @@
             {
               "path": "combinatorics/SEPARATING.md",
               "locator": "Comparisons and scope, (4)–(8) and Theorem 4",
+              "role": "context",
+              "nodes": [
+                "COMB-SEPARATING-SINGLE",
+                "COMB-SEPARATING-TYPES"
+              ]
+            },
+            {
+              "path": "../unpublished/hypercube-general-position/main.tex",
+              "locator": "bibitem DVPS",
               "role": "context",
               "nodes": [
                 "COMB-SEPARATING-SINGLE",
@@ -1086754,7 +1086837,8 @@
             "doi": "10.1134/S0032946016020083"
           },
           "urls": [
-            "https://www.mathnet.ru/php/archive.phtml?jrnid=ppi&option_lang=eng&paperid=2208&wshow=paper"
+            "https://www.mathnet.ru/php/archive.phtml?jrnid=ppi&option_lang=eng&paperid=2208&wshow=paper",
+            "https://doi.org/10.1134/S0032946016020083"
           ],
           "local_sources": [],
           "verification": "source_read",
@@ -1086765,6 +1086849,14 @@
             {
               "path": "combinatorics/SEPARATING.md",
               "locator": "Comparisons and scope, 2016 correction at (69)",
+              "role": "context",
+              "nodes": [
+                "COMB-SEPARATING-TYPES"
+              ]
+            },
+            {
+              "path": "../unpublished/hypercube-general-position/main.tex",
+              "locator": "bibitem erratum",
               "role": "context",
               "nodes": [
                 "COMB-SEPARATING-TYPES"
@@ -1086780,7 +1086872,8 @@
             "arxiv": "1410.8385"
           },
           "urls": [
-            "https://arxiv.org/pdf/1410.8385#page=6"
+            "https://arxiv.org/pdf/1410.8385#page=6",
+            "https://arxiv.org/abs/1410.8385v5"
           ],
           "local_sources": [],
           "verification": "source_read",
@@ -1086791,6 +1086884,14 @@
             {
               "path": "combinatorics/SEPARATING.md",
               "locator": "Comparisons and scope, Theorem 3 and Table 1",
+              "role": "context",
+              "nodes": [
+                "COMB-SEPARATING-SINGLE"
+              ]
+            },
+            {
+              "path": "../unpublished/hypercube-general-position/main.tex",
+              "locator": "bibitem SLD",
               "role": "context",
               "nodes": [
                 "COMB-SEPARATING-SINGLE"
@@ -1106810,14 +1106911,15 @@
             "ARITH-NL-PRIMITIVE-PERIOD",
             "ARITH-NL-DIMENSION",
             "ARITH-NL-PURE",
-            "ARITH-NL-DIRECT-PERIOD"
+            "ARITH-NL-DIRECT-PERIOD",
+            "COMB-SEPARATING-RATES"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
           "role": "documentation",
           "explanation": "Index of manuscripts in preparation with links to their current bundles.",
-          "sha256": "4f06e67d401d6ae08af857b9f2381eca42b0d4c195b8a8593745e5ee0aae06f0",
+          "sha256": "d78f0dfbc913f124f2bbf233a31974bf5d70f0968cb41de6010751f961149247",
           "unmapped_statements": []
         },
         {
@@ -1485391,11 +1485493,12 @@
         },
         {
           "path": "../unpublished/hypercube-general-position/main.tex",
-          "sha256": "2bbf7b564ee98a9df8a242dcc0b2a6a00629f1b1e01f1f02b64f9549ae9f46a2",
+          "sha256": "d002f2f9f264bb0f24abb72a2fe360fb1ccfa07f8bd94c2bfa55a05107f295de",
           "role": "manuscript",
           "claims": [
             "COMB-CUBE-BENT",
-            "COMB-CUBE-RATE"
+            "COMB-CUBE-RATE",
+            "COMB-SEPARATING-RATES"
           ],
           "dependencies": [
             "COMB-CUBE-DELETION",
@@ -1485404,15 +1485507,22 @@
             "COMB-CUBE-COMPOSITIONS",
             "COMB-CUBE-SHORT-SIDES",
             "SRC-COMB-CUBE-BENT-ENUMERATION",
-            "SRC-COMB-CUBE-BENT-RATIO"
+            "SRC-COMB-CUBE-BENT-RATIO",
+            "COMB-SEPARATING-DELETION",
+            "COMB-SEPARATING-OUTSIDER",
+            "COMB-SEPARATING-HITS",
+            "COMB-SEPARATING-SINGLE",
+            "COMB-SEPARATING-GROUPS",
+            "COMB-SEPARATING-TYPES",
+            "SRC-COMB-SEPARATING-TRIAL"
           ],
           "gaps": [],
-          "explanation": "The lower limit of the binary hypercube general position exponent exceeds 0.21368717814 using shortened bent words and two unions of spheres. The corresponding five-class deletion calculation is bounded above by 0.21368717815. Lengths 47 and 20 give separate improvements over the survey benchmark.",
+          "explanation": "Fixed block counts let sources and targets carry different weights. The hypercube lower limit exceeds 0.21368717814 bits per coordinate and the ternary four-frameproof lower limit exceeds 0.05515468 trits. For fixed alphabet and fixed outsider group size, the leading coefficient of this deletion bound for blocks of length o(s) equals the single-coordinate coefficient as the coalition size s grows.",
           "statements": [
             {
               "locator": "main",
               "kind": "theorem",
-              "line": 63,
+              "line": 58,
               "title": "main",
               "nodes": [
                 "COMB-CUBE-BENT"
@@ -1485420,9 +1485530,49 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "blockbound",
+              "kind": "theorem",
+              "line": 146,
+              "title": "blockbound",
+              "nodes": [
+                "COMB-SEPARATING-DELETION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "outsider",
+              "kind": "proposition",
+              "line": 211,
+              "title": "outsider",
+              "nodes": [
+                "COMB-SEPARATING-OUTSIDER"
+              ],
+              "mapping_kind": "proof-step"
+            },
+            {
+              "locator": "letters",
+              "kind": "corollary",
+              "line": 232,
+              "title": "letters",
+              "nodes": [
+                "COMB-SEPARATING-OUTSIDER"
+              ],
+              "mapping_kind": "proof-step"
+            },
+            {
+              "locator": "four",
+              "kind": "proposition",
+              "line": 258,
+              "title": "four",
+              "nodes": [
+                "COMB-SEPARATING-RATES"
+              ],
+              "mapping_kind": "proof-step"
+            },
+            {
               "locator": "delete",
               "kind": "lemma",
-              "line": 94,
+              "line": 329,
               "title": "delete",
               "nodes": [
                 "COMB-CUBE-DELETION"
@@ -1485432,7 +1485582,7 @@
             {
               "locator": "small",
               "kind": "proposition",
-              "line": 132,
+              "line": 344,
               "title": "small",
               "nodes": [
                 "COMB-CUBE-RATE"
@@ -1485440,40 +1485590,9 @@
               "mapping_kind": "proof-step"
             },
             {
-              "locator": "weight",
-              "kind": "lemma",
-              "line": 183,
-              "title": "weight",
-              "nodes": [
-                "COMB-CUBE-DELETION"
-              ],
-              "mapping_kind": "exact-statement"
-            },
-            {
-              "locator": "count",
-              "kind": "proposition",
-              "line": 222,
-              "title": "count",
-              "nodes": [
-                "COMB-CUBE-RATE",
-                "SRC-COMB-CUBE-PROFILES"
-              ],
-              "mapping_kind": "proof-step"
-            },
-            {
-              "locator": "fortyseven",
-              "kind": "proposition",
-              "line": 297,
-              "title": "fortyseven",
-              "nodes": [
-                "COMB-CUBE-RATE"
-              ],
-              "mapping_kind": "exact-statement"
-            },
-            {
               "locator": "composition",
               "kind": "lemma",
-              "line": 332,
+              "line": 395,
               "title": "composition",
               "nodes": [
                 "COMB-CUBE-COMPOSITIONS"
@@ -1485483,7 +1485602,7 @@
             {
               "locator": "bent",
               "kind": "proposition",
-              "line": 392,
+              "line": 446,
               "title": "bent",
               "nodes": [
                 "COMB-CUBE-SHORT-SIDES",
@@ -1485494,23 +1485613,125 @@
             {
               "locator": "ceiling",
               "kind": "proposition",
-              "line": 687,
+              "line": 597,
               "title": "ceiling",
               "nodes": [
                 "COMB-CUBE-BENT",
                 "SRC-COMB-CUBE-BENT-RATIO"
               ],
               "mapping_kind": "proof-step"
+            },
+            {
+              "locator": "many",
+              "kind": "proposition",
+              "line": 669,
+              "title": "many",
+              "nodes": [
+                "COMB-SEPARATING-GROUPS"
+              ],
+              "mapping_kind": "proof-step"
+            },
+            {
+              "locator": "pair",
+              "kind": "corollary",
+              "line": 703,
+              "title": "pair",
+              "nodes": [
+                "COMB-SEPARATING-GROUPS"
+              ],
+              "mapping_kind": "proof-step"
+            },
+            {
+              "locator": "retention",
+              "kind": "lemma",
+              "line": 739,
+              "title": "retention",
+              "nodes": [
+                "COMB-SEPARATING-HITS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "singlelimit",
+              "kind": "theorem",
+              "line": 770,
+              "title": "singlelimit",
+              "nodes": [
+                "COMB-SEPARATING-SINGLE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "growing",
+              "kind": "corollary",
+              "line": 816,
+              "title": "growing",
+              "nodes": [
+                "COMB-SEPARATING-SINGLE"
+              ],
+              "mapping_kind": "proof-step"
+            },
+            {
+              "locator": "grouplimit",
+              "kind": "theorem",
+              "line": 844,
+              "title": "grouplimit",
+              "nodes": [
+                "COMB-SEPARATING-GROUPS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "entropy",
+              "kind": "proposition",
+              "line": 947,
+              "title": "entropy",
+              "nodes": [
+                "COMB-SEPARATING-TYPES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "weight",
+              "kind": "lemma",
+              "line": 1018,
+              "title": "weight",
+              "nodes": [
+                "COMB-CUBE-DELETION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "count",
+              "kind": "proposition",
+              "line": 1057,
+              "title": "count",
+              "nodes": [
+                "COMB-CUBE-RATE",
+                "SRC-COMB-CUBE-PROFILES"
+              ],
+              "mapping_kind": "proof-step"
+            },
+            {
+              "locator": "fortyseven",
+              "kind": "proposition",
+              "line": 1132,
+              "title": "fortyseven",
+              "nodes": [
+                "COMB-CUBE-RATE"
+              ],
+              "mapping_kind": "exact-statement"
             }
           ]
         },
         {
           "path": "../unpublished/hypercube-general-position/hypercube-general-position.pdf",
-          "sha256": "96e2df4a9b16cecf84ec1271efabbcc1dd26ce582a927b013b78baf0e9ac1816",
+          "sha256": "ba37aa13be8950e93641012198ad972eade14fa059c34612c78079552f617efb",
           "role": "manuscript",
           "claims": [
             "COMB-CUBE-BENT",
-            "COMB-CUBE-RATE"
+            "COMB-CUBE-RATE",
+            "COMB-SEPARATING-RATES"
           ],
           "dependencies": [
             "COMB-CUBE-DELETION",
@@ -1485522,16 +1485743,17 @@
             "SRC-COMB-CUBE-BENT-RATIO"
           ],
           "gaps": [],
-          "explanation": "Review edition of An improved exponential lower bound for general position sets in the hypercube.",
+          "explanation": "Review edition of Weighted probabilistic constructions for separating codes and general position in the hypercube.",
           "statements": []
         },
         {
           "path": "../unpublished/hypercube-general-position/README.md",
-          "sha256": "c8b689ba8c298bcd69e89a2dc93d1c2dedb6c3ecca65519b9401f71e6727f4d1",
+          "sha256": "ba41dc6558e556b80431b4fdfe339d973f008a41abd857c5dacbcc48d115e768",
           "role": "documentation",
           "claims": [
             "COMB-CUBE-BENT",
-            "COMB-CUBE-RATE"
+            "COMB-CUBE-RATE",
+            "COMB-SEPARATING-RATES"
           ],
           "dependencies": [],
           "gaps": [],
@@ -1485540,11 +1485762,12 @@
         },
         {
           "path": "../unpublished/hypercube-general-position/metadata.json",
-          "sha256": "4241153244a73e24d8bbcc1609648f8ef8cd85a85c5edec410960e11da4bd0d5",
+          "sha256": "1c5670adfbb478f58fa04f1c3fb5f5a0007a888f0f73259ea350c0e8034e2186",
           "role": "documentation",
           "claims": [
             "COMB-CUBE-BENT",
-            "COMB-CUBE-RATE"
+            "COMB-CUBE-RATE",
+            "COMB-SEPARATING-RATES"
           ],
           "dependencies": [],
           "gaps": [],
@@ -1505070,90 +1505293,6 @@
           ]
         },
         {
-          "entrypoint": "../unpublished/hypercube-general-position/main.tex",
-          "source_path": "../unpublished/hypercube-general-position/main.tex",
-          "locator": "proof of main; reference composition at line 674",
-          "conclusion": "COMB-CUBE-BENT",
-          "conclusion_path": "../unpublished/hypercube-general-position/main.tex",
-          "dependency": "COMB-CUBE-COMPOSITIONS",
-          "dependency_path": "../unpublished/hypercube-general-position/main.tex",
-          "reference": "composition",
-          "proof_locator": "proof of main beginning at ../unpublished/hypercube-general-position/main.tex:672",
-          "routes": [
-            "RULE-COMB-CUBE-BENT"
-          ]
-        },
-        {
-          "entrypoint": "../unpublished/hypercube-general-position/main.tex",
-          "source_path": "../unpublished/hypercube-general-position/main.tex",
-          "locator": "proof of main; reference bent at line 673",
-          "conclusion": "COMB-CUBE-BENT",
-          "conclusion_path": "../unpublished/hypercube-general-position/main.tex",
-          "dependency": "COMB-CUBE-SHORT-SIDES",
-          "dependency_path": "../unpublished/hypercube-general-position/main.tex",
-          "reference": "bent",
-          "proof_locator": "proof of main beginning at ../unpublished/hypercube-general-position/main.tex:672",
-          "routes": [
-            "RULE-COMB-CUBE-BENT"
-          ]
-        },
-        {
-          "entrypoint": "../unpublished/hypercube-general-position/main.tex",
-          "source_path": "../unpublished/hypercube-general-position/main.tex",
-          "locator": "proof of composition; reference delete at line 356",
-          "conclusion": "COMB-CUBE-COMPOSITIONS",
-          "conclusion_path": "../unpublished/hypercube-general-position/main.tex",
-          "dependency": "COMB-CUBE-DELETION",
-          "dependency_path": "../unpublished/hypercube-general-position/main.tex",
-          "reference": "delete",
-          "proof_locator": "proof of composition beginning at ../unpublished/hypercube-general-position/main.tex:345",
-          "routes": [
-            "RULE-COMB-CUBE-COMPOSITIONS"
-          ]
-        },
-        {
-          "entrypoint": "../unpublished/hypercube-general-position/main.tex",
-          "source_path": "../unpublished/hypercube-general-position/main.tex",
-          "locator": "proof of fortyseven; reference delete at line 306",
-          "conclusion": "COMB-CUBE-RATE",
-          "conclusion_path": "../unpublished/hypercube-general-position/main.tex",
-          "dependency": "COMB-CUBE-DELETION",
-          "dependency_path": "../unpublished/hypercube-general-position/main.tex",
-          "reference": "delete",
-          "proof_locator": "proof of fortyseven beginning at ../unpublished/hypercube-general-position/main.tex:304",
-          "routes": [
-            "RULE-COMB-CUBE-RATE"
-          ]
-        },
-        {
-          "entrypoint": "../unpublished/hypercube-general-position/main.tex",
-          "source_path": "../unpublished/hypercube-general-position/main.tex",
-          "locator": "proof of fortyseven; reference weight at line 313",
-          "conclusion": "COMB-CUBE-RATE",
-          "conclusion_path": "../unpublished/hypercube-general-position/main.tex",
-          "dependency": "COMB-CUBE-DELETION",
-          "dependency_path": "../unpublished/hypercube-general-position/main.tex",
-          "reference": "weight",
-          "proof_locator": "proof of fortyseven beginning at ../unpublished/hypercube-general-position/main.tex:304",
-          "routes": [
-            "RULE-COMB-CUBE-RATE"
-          ]
-        },
-        {
-          "entrypoint": "../unpublished/hypercube-general-position/main.tex",
-          "source_path": "../unpublished/hypercube-general-position/main.tex",
-          "locator": "proof of small; reference delete at line 167",
-          "conclusion": "COMB-CUBE-RATE",
-          "conclusion_path": "../unpublished/hypercube-general-position/main.tex",
-          "dependency": "COMB-CUBE-DELETION",
-          "dependency_path": "../unpublished/hypercube-general-position/main.tex",
-          "reference": "delete",
-          "proof_locator": "proof of small beginning at ../unpublished/hypercube-general-position/main.tex:139",
-          "routes": [
-            "RULE-COMB-CUBE-RATE"
-          ]
-        },
-        {
           "entrypoint": "../unpublished/quantum-entanglement-sha/main.tex",
           "source_path": "../unpublished/quantum-entanglement-sha/main.tex",
           "locator": "proof of jointgv; reference gv at line 1129",
@@ -1505263,6 +1505402,104 @@
           "proof_locator": "proof of main beginning at ../unpublished/quantum-entanglement-sha/main.tex:391",
           "routes": [
             "RULE-COMB-STABILIZER-ENTROPY-ARTICLE"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/hypercube-general-position/main.tex",
+          "source_path": "../unpublished/hypercube-general-position/main.tex",
+          "locator": "proof of main; reference composition at line 584",
+          "conclusion": "COMB-CUBE-BENT",
+          "conclusion_path": "../unpublished/hypercube-general-position/main.tex",
+          "dependency": "COMB-CUBE-COMPOSITIONS",
+          "dependency_path": "../unpublished/hypercube-general-position/main.tex",
+          "reference": "composition",
+          "proof_locator": "proof of main beginning at ../unpublished/hypercube-general-position/main.tex:582",
+          "routes": [
+            "RULE-COMB-CUBE-BENT"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/hypercube-general-position/main.tex",
+          "source_path": "../unpublished/hypercube-general-position/main.tex",
+          "locator": "proof of main; reference bent at line 583",
+          "conclusion": "COMB-CUBE-BENT",
+          "conclusion_path": "../unpublished/hypercube-general-position/main.tex",
+          "dependency": "COMB-CUBE-SHORT-SIDES",
+          "dependency_path": "../unpublished/hypercube-general-position/main.tex",
+          "reference": "bent",
+          "proof_locator": "proof of main beginning at ../unpublished/hypercube-general-position/main.tex:582",
+          "routes": [
+            "RULE-COMB-CUBE-BENT"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/hypercube-general-position/main.tex",
+          "source_path": "../unpublished/hypercube-general-position/main.tex",
+          "locator": "proof of composition; reference blockbound at line 409",
+          "conclusion": "COMB-CUBE-COMPOSITIONS",
+          "conclusion_path": "../unpublished/hypercube-general-position/main.tex",
+          "dependency": "COMB-SEPARATING-DELETION",
+          "dependency_path": "../unpublished/hypercube-general-position/main.tex",
+          "reference": "blockbound",
+          "proof_locator": "proof of composition beginning at ../unpublished/hypercube-general-position/main.tex:408",
+          "routes": [
+            "RULE-COMB-CUBE-COMPOSITIONS-SEPARATION"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/hypercube-general-position/main.tex",
+          "source_path": "../unpublished/hypercube-general-position/main.tex",
+          "locator": "proof of fortyseven; reference delete at line 1141",
+          "conclusion": "COMB-CUBE-RATE",
+          "conclusion_path": "../unpublished/hypercube-general-position/main.tex",
+          "dependency": "COMB-CUBE-DELETION",
+          "dependency_path": "../unpublished/hypercube-general-position/main.tex",
+          "reference": "delete",
+          "proof_locator": "proof of fortyseven beginning at ../unpublished/hypercube-general-position/main.tex:1139",
+          "routes": [
+            "RULE-COMB-CUBE-RATE"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/hypercube-general-position/main.tex",
+          "source_path": "../unpublished/hypercube-general-position/main.tex",
+          "locator": "proof of fortyseven; reference weight at line 1148",
+          "conclusion": "COMB-CUBE-RATE",
+          "conclusion_path": "../unpublished/hypercube-general-position/main.tex",
+          "dependency": "COMB-CUBE-DELETION",
+          "dependency_path": "../unpublished/hypercube-general-position/main.tex",
+          "reference": "weight",
+          "proof_locator": "proof of fortyseven beginning at ../unpublished/hypercube-general-position/main.tex:1139",
+          "routes": [
+            "RULE-COMB-CUBE-RATE"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/hypercube-general-position/main.tex",
+          "source_path": "../unpublished/hypercube-general-position/main.tex",
+          "locator": "proof of small; reference delete at line 379",
+          "conclusion": "COMB-CUBE-RATE",
+          "conclusion_path": "../unpublished/hypercube-general-position/main.tex",
+          "dependency": "COMB-CUBE-DELETION",
+          "dependency_path": "../unpublished/hypercube-general-position/main.tex",
+          "reference": "delete",
+          "proof_locator": "proof of small beginning at ../unpublished/hypercube-general-position/main.tex:351",
+          "routes": [
+            "RULE-COMB-CUBE-RATE"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/hypercube-general-position/main.tex",
+          "source_path": "../unpublished/hypercube-general-position/main.tex",
+          "locator": "proof of singlelimit; reference retention at line 782",
+          "conclusion": "COMB-SEPARATING-SINGLE",
+          "conclusion_path": "../unpublished/hypercube-general-position/main.tex",
+          "dependency": "COMB-SEPARATING-HITS",
+          "dependency_path": "../unpublished/hypercube-general-position/main.tex",
+          "reference": "retention",
+          "proof_locator": "proof of singlelimit beginning at ../unpublished/hypercube-general-position/main.tex:777",
+          "routes": [
+            "RULE-COMB-SEPARATING-SINGLE"
           ]
         }
       ],
