@@ -205272,6 +205272,76 @@
           ]
         },
         {
+          "id": "COMB-BINARY-22-EIGHTY",
+          "title": "At most 80 binary words of length 22 and minimum distance ten",
+          "state": "proved",
+          "scope": "Every binary code of length 22 with minimum distance at least ten has at most 80 words. Equivalently A(21,9) = A(22,10) ≤ 80. The proof excludes size 81 directly.",
+          "canonical_source": "combinatorics/BINARY_MOMENTS.md",
+          "checker": "combinatorics/replay/binary_moments.py",
+          "artifact_hash": "sha256:2206ced7ec37a9b355920fe2d1e691d4a4ec5a476526f7402dafbe2e885511a9",
+          "evidence": [
+            "combinatorics/replay/binary_moments.py",
+            "combinatorics/replay/check_binary_triangles.cpp",
+            "combinatorics/replay/generate_binary_moments.py"
+          ],
+          "proof_type": "written with finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal exact checks of 15 incidence types, all triangle charges and six rational comparisons over 41,006 profiles and 6,505 energies. Only discovery uses a numerical solver. No independent review, formal verification or priority determination.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/BINARY_MOMENTS.md",
+              "sha256": "8ba77e1ba33f0729217712d62074135bee6c35cc05ac88a88c38891959f1de14",
+              "locator": "Theorem (Eighty words), A common test through Six rational comparisons"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Maximum size of a binary code",
+              "sense": "upper",
+              "domain": "Length 22, minimum distance at least 10",
+              "units": "words",
+              "value": 80
+            },
+            {
+              "quantity": "Maximum size of a binary code",
+              "sense": "upper",
+              "domain": "Length 21, minimum distance at least 9",
+              "units": "words",
+              "value": 80
+            }
+          ]
+        },
+        {
+          "id": "COMB-BINARY-ODD-MOMENTS",
+          "title": "Column congruences at sizes 149 and 169",
+          "state": "proved",
+          "scope": "Switch odd columns of an even binary code of odd size. At (length, size, minimum distance at least) = (23,149,10) the number of column sign sums equal to 1 modulo 8 is 0–3 or 19–23. At (27,169,12) every column sign sum equals 1 modulo 8.",
+          "canonical_source": "combinatorics/BINARY_MOMENTS.md",
+          "checker": "combinatorics/replay/binary_moments.py",
+          "artifact_hash": "sha256:2206ced7ec37a9b355920fe2d1e691d4a4ec5a476526f7402dafbe2e885511a9",
+          "evidence": [
+            "combinatorics/replay/binary_moments.py"
+          ],
+          "proof_type": "written with finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal exact integer bounds on marked triples and signed projection costs. Neither existence question is settled. No independent replay or external review.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/BINARY_MOMENTS.md",
+              "sha256": "8ba77e1ba33f0729217712d62074135bee6c35cc05ac88a88c38891959f1de14",
+              "locator": "Theorem (Odd sizes), The character test at odd sizes through Bounding the number of marks"
+            }
+          ]
+        },
+        {
           "checker": "combinatorics/replay/check_extension.py",
           "artifact_hash": "sha256:ceb0e5447f7b099bc2307a0278be17ded37d162ac434b6d0db2da7d5e3c4ddd0",
           "independent_replay": false,
@@ -210267,6 +210337,12 @@
           "kind": "mathematical",
           "question": "Can a binary code of length 22 and minimum distance at least ten contain 65 words?",
           "source": "combinatorics/BINARY_22_UPPER.md"
+        },
+        {
+          "node": "GAP-COMB-BINARY-23-149",
+          "kind": "mathematical",
+          "question": "Can a binary code of length 23 and minimum distance at least ten have 149 words?",
+          "source": "combinatorics/BINARY_MOMENTS.md"
         }
       ],
       "gap_ids": [
@@ -210290,7 +210366,8 @@
         "GAP-COMB-KERNEL-AFFINE",
         "GAP-COMB-CUBE-SMALL-INTERVALS",
         "GAP-COMB-CUBE-SMALL-SEPARATION",
-        "GAP-COMB-BINARY-22-65"
+        "GAP-COMB-BINARY-22-65",
+        "GAP-COMB-BINARY-23-149"
       ],
       "scope_notes": [
         "Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.",
@@ -210318,7 +210395,8 @@
         "At the Gilbert–Varshamov rate, trivial kernel and full span hold together with one extra quadratic test on the input entries. Under affine selection alone a matching reaches all rates below min(2/3,T(δ)), including every rate below one half through δ=0.09. The strict gap to the full rate for random graph encoders leaves exceptional linear parts open.",
         "Reusing columns as rows gives uniform exact two-primary groups at every rate below 1−H₂(δ) with at most 2√n+O(1) primes and four factors per data twist. This uses edges among moving primes and 2(n−k)+O(√n) affine equations. Pairings on auxiliary twists at ones change the conditional mass from 2^(−Z) to 2^(−n) in the pivot-ordered iterated limit.",
         "At length 22 three inequivalent codes of size 64 and distance ten match the unrestricted lower record and exceed the linear distance bound of nine. In the original prime classes with five factors allowed, the ranks 9, 10 and 11 examples require 7, 11 and 13 five-factor readings respectively.",
-        "At length 22 and minimum distance ten the unrestricted upper bound is 81. A weighted count of triangles excludes size 82. The construction question at size 65 remains open.",
+        "At length 22 and minimum distance ten, 64 to 80 words remain possible for the maximum. Weighted triangles and odd column products exclude size 81. The construction question at size 65 remains open.",
+        "At sizes 149 and 169 for the (23,10) and (27,12) entries, signed projections restrict the column residues. At (27,12) all 27 normalized sign sums must equal one modulo eight. Neither size is excluded.",
         "At length 23 the unrestricted upper bound for minimum distance ten is 149. The size-128 question remains open even though the averaged projection and capacity tests admit an integer distance distribution.",
         "At binary length 23 and distance at least ten, 64 words is the exact maximum if the translation kernel has dimension at least four. For uniform quadratic outputs, dimension at least two suffices.",
         "Each of the three length-22 examples has covering radius eight, ruling out a distance-ten extension preserving all 64 projected words at length 23. At length 22 and distance nine, allowing a single-mask quadratic change to the third example gives a maximum of 76 words.",
@@ -591814,6 +591892,95 @@
         "next_action": "Couple the per-coordinate counts at pairs of centers and pairs of coordinates. The formal distribution supported at 0, 10, 12, 14 and 16 survives the averaged inequalities. Excluding that one distribution would still leave other profiles."
       },
       {
+        "id": "SRC-COMB-BINARY-TRIANGLES",
+        "title": "Triangle credits from four through seven six-sets",
+        "scope": "For binary even codes of length 22 and minimum distance ten the weighted sum in (3) dominates 8u times the sum of the listed row credits for every u≥0 and y≥2u. Seven six-sets allow at most nine eight-sets.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/BINARY_MOMENTS.md",
+            "sha256": "8ba77e1ba33f0729217712d62074135bee6c35cc05ac88a88c38891959f1de14",
+            "locator": "Allocating a triangle and Incidence and clique bounds"
+          },
+          {
+            "path": "combinatorics/replay/check_binary_triangles.cpp",
+            "sha256": "48cf9fe7cefc6699dbf18a7ef7382a7d788626a7ef4812ad7eda7a9306fb6920",
+            "locator": "patterns, extend, seven, tens and check"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-COMB-BINARY-ENERGIES",
+        "title": "Coverage of all energies for 81 words",
+        "scope": "Using the row table in (3), the six exact rational tuples satisfy (4) collectively for every integer energy 462 through 6966. Each minimum is over 41,006 integer profiles.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/BINARY_MOMENTS.md",
+            "sha256": "8ba77e1ba33f0729217712d62074135bee6c35cc05ac88a88c38891959f1de14",
+            "locator": "Six rational comparisons"
+          },
+          {
+            "path": "combinatorics/replay/binary_moments.py",
+            "sha256": "2206ced7ec37a9b355920fe2d1e691d4a4ec5a476526f7402dafbe2e885511a9",
+            "locator": "profiles, energy_range, covered, CERTIFICATES and replay"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-COMB-BINARY-ODD-MARKS",
+        "title": "Signed costs and cut counts on column residues",
+        "scope": "For the two cubics with roots 3, −5 and −9 at (23,149,10) and (27,169,12), the signed cost beyond the least representatives is at least 544. Including marks, the excess is at least 32,864 in classes 4–18 of the first case and 18,336 in classes 1–27 of the second.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/BINARY_MOMENTS.md",
+            "sha256": "8ba77e1ba33f0729217712d62074135bee6c35cc05ac88a88c38891959f1de14",
+            "locator": "Signed cost beyond the least representatives and Bounding the number of marks"
+          },
+          {
+            "path": "combinatorics/replay/binary_moments.py",
+            "sha256": "2206ced7ec37a9b355920fe2d1e691d4a4ec5a476526f7402dafbe2e885511a9",
+            "locator": "signed_cost, graph_cost, odd_screen and replay"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "GAP-COMB-BINARY-23-149",
+        "title": "149 words of length 23 and distance ten",
+        "scope": "Can a binary code of length 23 and minimum distance at least ten have 149 words?",
+        "topic": "combinatorics",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "sources": [
+          {
+            "path": "combinatorics/BINARY_MOMENTS.md",
+            "sha256": "8ba77e1ba33f0729217712d62074135bee6c35cc05ac88a88c38891959f1de14",
+            "locator": "Open question (Length 23) and Bounding the number of marks"
+          }
+        ],
+        "next_action": "Impose the signed equations at actual rows using the same single, pair and triple sums throughout. The surviving normalized column classes are 0–3 and 19–23. A consistent residue class alone gives no code."
+      },
+      {
         "id": "SRC-COMB-FIVE-KERNEL-TEST",
         "title": "Compatibility test for five cosets at length 23",
         "scope": "For even binary four-dimensional subspaces of length 23 and minimum distance at least ten, no five distinct even cosets have pairwise distance at least ten. The enumeration also finds a pair of nonzero cosets compatible with each other and with zero.",
@@ -904416,6 +904583,37 @@
         "assessment": "Puncture and extend by parity. With three even columns, five odd columns agree too often for the length-18 capacity. With one even column, row parity leaves zero or two switched edges. Two sparse columns force at least 86 positive values of a triple with only 79. In the two-edge case the regular plus rows give incompatible ranks."
       },
       {
+        "id": "RULE-COMB-BINARY-22-EIGHTY",
+        "premises": [
+          "SRC-COMB-BINARY-TRIANGLES",
+          "SRC-COMB-BINARY-ENERGIES"
+        ],
+        "conclusion": "COMB-BINARY-22-EIGHTY",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/BINARY_MOMENTS.md",
+          "sha256": "8ba77e1ba33f0729217712d62074135bee6c35cc05ac88a88c38891959f1de14",
+          "locator": "The row test at length 22, Six rational comparisons"
+        },
+        "assessment": "The signed first moment bounds the total weighted credits by the spectral energy. Odd singleton and pair floors and the complementary pair cancellation put every size-81 candidate in the excluded range."
+      },
+      {
+        "id": "RULE-COMB-BINARY-ODD-MOMENTS",
+        "premises": [
+          "SRC-COMB-BINARY-ODD-MARKS"
+        ],
+        "conclusion": "COMB-BINARY-ODD-MOMENTS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/BINARY_MOMENTS.md",
+          "sha256": "8ba77e1ba33f0729217712d62074135bee6c35cc05ac88a88c38891959f1de14",
+          "locator": "The character test at odd sizes, equation (5) and final comparison"
+        },
+        "assessment": "Normalization preserves even row weights. The excesses exceed the two cubic slacks of 32,560 and 18,144 respectively, excluding the stated classes."
+      },
+      {
         "id": "RULE-COMB-SEVEN-EXTENSION",
         "premises": [
           "COMB-FIVE-22"
@@ -1072149,6 +1072347,15 @@
                 "COMB-BINARY-22-UPPER",
                 "COMB-BINARY-23-UPPER"
               ]
+            },
+            {
+              "path": "combinatorics/BINARY_MOMENTS.md",
+              "locator": "Table tests and replay",
+              "role": "context",
+              "nodes": [
+                "COMB-BINARY-22-EIGHTY",
+                "COMB-BINARY-ODD-MOMENTS"
+              ]
             }
           ]
         },
@@ -1072183,6 +1072390,14 @@
               "nodes": [
                 "COMB-BINARY-22-UPPER",
                 "COMB-BINARY-23-UPPER"
+              ]
+            },
+            {
+              "path": "combinatorics/BINARY_MOMENTS.md",
+              "locator": "A common test",
+              "role": "context",
+              "nodes": [
+                "COMB-BINARY-22-EIGHTY"
               ]
             }
           ]
@@ -1072248,6 +1072463,14 @@
               "role": "context",
               "nodes": [
                 "COMB-BINARY-22-UPPER"
+              ]
+            },
+            {
+              "path": "combinatorics/BINARY_MOMENTS.md",
+              "locator": "A common test",
+              "role": "context",
+              "nodes": [
+                "COMB-BINARY-22-EIGHTY"
               ]
             }
           ]
@@ -1072317,6 +1072540,39 @@
               "role": "context",
               "nodes": [
                 "COMB-BINARY-23-UPPER"
+              ]
+            },
+            {
+              "path": "combinatorics/BINARY_MOMENTS.md",
+              "locator": "A common test",
+              "role": "context",
+              "nodes": [
+                "COMB-BINARY-22-EIGHTY",
+                "COMB-BINARY-ODD-MOMENTS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-BINARY-MOMENTS-TABLE",
+          "title": "Binary codes",
+          "citation": "Leaps in Bounds, binary codes family and recent progress, consulted 1 January 2027.",
+          "identifiers": {},
+          "urls": [
+            "https://leapsinbounds.org/families/binary-code/"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "database",
+          "title_status": "source_title",
+          "verification_basis": "The updates list upper bounds of 45, 53 and 286 at (21,10), (25,12) and (28,12). Used to select test sizes only.",
+          "uses": [
+            {
+              "path": "combinatorics/BINARY_MOMENTS.md",
+              "locator": "Table tests and replay",
+              "role": "context",
+              "nodes": [
+                "COMB-BINARY-ODD-MOMENTS"
               ]
             }
           ]
@@ -1467650,6 +1467906,96 @@
             "GAP-COMB-BINARY-23-128"
           ],
           "explanation": "Arithmetic audit of the polynomial, sign residues, budget inequalities and size-128 relaxation.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/BINARY_MOMENTS.md",
+          "sha256": "8ba77e1ba33f0729217712d62074135bee6c35cc05ac88a88c38891959f1de14",
+          "role": "proof",
+          "claims": [
+            "SRC-COMB-BINARY-TRIANGLES",
+            "SRC-COMB-BINARY-ENERGIES",
+            "SRC-COMB-BINARY-ODD-MARKS",
+            "COMB-BINARY-22-EIGHTY",
+            "COMB-BINARY-ODD-MOMENTS"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-COMB-BINARY-23-149"
+          ],
+          "explanation": "Weighted triangles exclude 81 words and signed projections restrict the other two odd sizes.",
+          "statements": [
+            {
+              "locator": "Theorem (Eighty words).** Every binary code of length 22 and minimum",
+              "kind": "theorem",
+              "line": 2,
+              "title": "Theorem (Eighty words).** Every binary code of length 22 and minimum",
+              "nodes": [
+                "COMB-BINARY-22-EIGHTY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Odd sizes).** Normalize an even code of odd size by switching",
+              "kind": "theorem",
+              "line": 11,
+              "title": "Theorem (Odd sizes).** Normalize an even code of odd size by switching",
+              "nodes": [
+                "COMB-BINARY-ODD-MOMENTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question (Length 23).** Can a binary code of length 23 and minimum",
+              "kind": "open question",
+              "line": 18,
+              "title": "Open question (Length 23).** Can a binary code of length 23 and minimum",
+              "nodes": [
+                "GAP-COMB-BINARY-23-149"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/binary_moments.py",
+          "sha256": "2206ced7ec37a9b355920fe2d1e691d4a4ec5a476526f7402dafbe2e885511a9",
+          "role": "evidence",
+          "claims": [
+            "SRC-COMB-BINARY-ENERGIES",
+            "SRC-COMB-BINARY-ODD-MARKS",
+            "COMB-BINARY-22-EIGHTY",
+            "COMB-BINARY-ODD-MOMENTS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Exact rational spectral verification and integer graph costs, with small controls.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/replay/check_binary_triangles.cpp",
+          "sha256": "48cf9fe7cefc6699dbf18a7ef7382a7d788626a7ef4812ad7eda7a9306fb6920",
+          "role": "evidence",
+          "claims": [
+            "SRC-COMB-BINARY-TRIANGLES",
+            "COMB-BINARY-22-EIGHTY"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Exhaustive local incidence types and weighted clique bounds.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/replay/generate_binary_moments.py",
+          "sha256": "f025b5bef0219a2a2f475c80c5ef7c2db46adf0bc90a41f6feb50742d57333e6",
+          "role": "evidence",
+          "claims": [
+            "SRC-COMB-BINARY-ENERGIES",
+            "COMB-BINARY-22-EIGHTY"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Optional floating point search followed by exact coverage tests. The retained multipliers suffice without the search.",
           "statements": []
         },
         {

@@ -9390,7 +9390,7 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 
 [Topic guide](combinatorics/README.md)
 
-**Computed obligations:** 18 unresolved; 3 resolved within their exact scope.
+**Computed obligations:** 19 unresolved; 3 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -9527,6 +9527,8 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | [Translation kernels at length 23 and distance ten](combinatorics/FIVE_FACTOR_CODES.md) | proved | proved | The maximum size of a binary length-23 code with minimum distance at least ten and translation kernel of dimension at least four is exactly 64. For uniform quadratic outputs dimension at least two already gives this maximum. With 128 or more such words, the even code after parity replacement and translation to contain zero has only weight-twelve nonzero periods, orthogonal to the code. The size bounds also hold at length 22 and distance nine. |
 | [At most 81 binary words of length 22 and minimum distance ten](../unpublished/binary-distance-ten/main.tex) | proved | proved | Every binary code of length 22 and minimum Hamming distance at least ten has at most 81 words. Equivalently A(21,9) = A(22,10) ≤ 81. No linearity, prescribed encoder or symmetry is required. |
 | [At most 149 binary words of length 23 and minimum distance ten](../unpublished/binary-distance-ten/main.tex) | proved | proved | Every binary code of length 23 and minimum Hamming distance at least ten has at most 149 words. Equivalently A(22,9) = A(23,10) ≤ 149. There is no assumption on linearity, encoding, parity or translation kernel. |
+| [At most 80 binary words of length 22 and minimum distance ten](combinatorics/BINARY_MOMENTS.md) | proved | proved | Every binary code of length 22 with minimum distance at least ten has at most 80 words. Equivalently A(21,9) = A(22,10) ≤ 80. The proof excludes size 81 directly. |
+| [Column congruences at sizes 149 and 169](combinatorics/BINARY_MOMENTS.md) | proved | proved | Switch odd columns of an even binary code of odd size. At (length, size, minimum distance at least) = (23,149,10) the number of column sign sums equal to 1 modulo 8 is 0–3 or 19–23. At (27,169,12) every column sign sum equals 1 modulo 8. |
 | [Covering radii and a sharp limit on extensions of the length-22 examples](combinatorics/SEVEN_BIT_CODES.md) | proved | proved | All three displayed binary (22,64,10) codes have covering radius eight. With any one of these codes kept after puncturing, no word can be added at length 23 and distance ten. Among binary codes of length 22 and minimum distance at least nine containing 64 distinct words f₂(x)+w h(x) with a fixed binary mask w and a Boolean polynomial h of degree at most two on the six original bits, the maximum size is 76. The same sharp bound holds for quadratic projections agreeing with f₂ on at least 41 labelled inputs, also after parity extension to length 23. |
 | [At least nine nonlinear coordinates in the even seven-bit problem with trivial kernel](combinatorics/SEVEN_BIT_CODES.md) | proved | proved | A seven-variable quadratic encoder for an even binary code of length 23, size 128, minimum distance at least ten and trivial translation kernel, with polar rank at most two in every coordinate, requires at least nine genuinely quadratic coordinates. The unrestricted existence question remains open. |
 | [Exact two-primary Tate–Shafarevich group patterns with four prime factors](combinatorics/SEVEN_BIT_CODES.md) | proved | proved | A fixed table of ten primes realizes every affine minor reading of order at most two by a twist with four distinct prime factors. The rank is zero and the complete two-primary Tate–Shafarevich group is trivial for a one and (ℤ/2)² for a zero. The resulting group lists preserve all Hamming distances, including distance ten in the three length-22 examples. The finite table permits repeated twists. For affine products plus an affine form fresh column choices also give distinct indices within each word. |
@@ -9698,6 +9700,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Is there a length-14 set of 128 words with at most 2346 distinct interval triples or a length-16 set of 256 with at most 18579, counting endpoint order once?](combinatorics/HYPERCUBE.md) — GAP-COMB-CUBE-SMALL-INTERVALS
 - **mathematical / open:** [Is gp(Q₁₆) at least 169 or gp(Q₁₇) at least 256?](combinatorics/HYPERCUBE.md) — GAP-COMB-CUBE-SMALL-SEPARATION
 - **mathematical / open:** [Can a binary code of length 22 and minimum distance at least ten contain 65 words?](combinatorics/BINARY_22_UPPER.md) — GAP-COMB-BINARY-22-65
+- **mathematical / open:** [Can a binary code of length 23 and minimum distance at least ten have 149 words?](combinatorics/BINARY_MOMENTS.md) — GAP-COMB-BINARY-23-149
 
 ## Formal verification
 

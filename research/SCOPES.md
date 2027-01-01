@@ -134290,7 +134290,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series. A marked graph recovers binary codes from pair valuations by the ordinary comparison at 431. One fixed weight-3/2 cusp form encodes every binary linear code without a BSD hypothesis.
 
-**Computed obligation progress:** 3 falsified; 18 open.
+**Computed obligation progress:** 3 falsified; 19 open.
 
 Rigidity at 52 does not settle the minimum order. The larger examples are existential and do not classify all replacement choices.
 
@@ -134342,7 +134342,9 @@ Reusing columns as rows gives uniform exact two-primary groups at every rate bel
 
 At length 22 three inequivalent codes of size 64 and distance ten match the unrestricted lower record and exceed the linear distance bound of nine. In the original prime classes with five factors allowed, the ranks 9, 10 and 11 examples require 7, 11 and 13 five-factor readings respectively.
 
-At length 22 and minimum distance ten the unrestricted upper bound is 81. A weighted count of triangles excludes size 82. The construction question at size 65 remains open.
+At length 22 and minimum distance ten, 64 to 80 words remain possible for the maximum. Weighted triangles and odd column products exclude size 81. The construction question at size 65 remains open.
+
+At sizes 149 and 169 for the (23,10) and (27,12) entries, signed projections restrict the column residues. At (27,12) all 27 normalized sign sums must equal one modulo eight. Neither size is excluded.
 
 At length 23 the unrestricted upper bound for minimum distance ten is 149. The size-128 question remains open even though the averaged projection and capacity tests admit an integer distance distribution.
 
@@ -136255,6 +136257,34 @@ A shortened length-47 block gives a general position liminf exponent above 0.209
 **Current blockers:** none in declared routes.
 
 **Verification limits:** The self-contained proof counts signed distance-16 neighbors at regular rows. The internal arithmetic replay checks character expansions, integer budgets, congruences, 234 tuples in the rank bound and a formal size-128 distribution. It does not construct a code or formally verify the proof. The review edition checks the cell residues by enumerating tables modulo four and verifies the rank estimate by a single weighted Cauchy–Schwarz bound.
+
+### COMB-BINARY-22-EIGHTY
+
+[At most 80 binary words of length 22 and minimum distance ten](combinatorics/BINARY_MOMENTS.md)
+
+**Exact scope:** Every binary code of length 22 with minimum distance at least ten has at most 80 words. Equivalently A(21,9) = A(22,10) ≤ 80. The proof excludes size 81 directly.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal exact checks of 15 incidence types, all triangle charges and six rational comparisons over 41,006 profiles and 6,505 energies. Only discovery uses a numerical solver. No independent review, formal verification or priority determination.
+
+### COMB-BINARY-ODD-MOMENTS
+
+[Column congruences at sizes 149 and 169](combinatorics/BINARY_MOMENTS.md)
+
+**Exact scope:** Switch odd columns of an even binary code of odd size. At (length, size, minimum distance at least) = (23,149,10) the number of column sign sums equal to 1 modulo 8 is 0–3 or 19–23. At (27,169,12) every column sign sum equals 1 modulo 8.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal exact integer bounds on marked triples and signed projection costs. Neither existence question is settled. No independent replay or external review.
 
 ### COMB-SEVEN-EXTENSION
 
@@ -138419,6 +138449,7 @@ A shortened length-47 block gives a general position liminf exponent above 0.209
 - **GAP-COMB-CUBE-SMALL-INTERVALS** (mathematical; open): Is there a length-14 set of 128 words with at most 2346 distinct interval triples or a length-16 set of 256 with at most 18579, counting endpoint order once?
 - **GAP-COMB-CUBE-SMALL-SEPARATION** (mathematical; open): Is gp(Q₁₆) at least 169 or gp(Q₁₇) at least 256?
 - **GAP-COMB-BINARY-22-65** (mathematical; open): Can a binary code of length 22 and minimum distance at least ten contain 65 words?
+- **GAP-COMB-BINARY-23-149** (mathematical; open): Can a binary code of length 23 and minimum distance at least ten have 149 words?
 
 Tracked obligations from the catalogue:
 
@@ -138440,6 +138471,7 @@ Tracked obligations from the catalogue:
 - **GAP-COMB-CUBE-SMALL-INTERVALS — mathematical; open.** [Is there a length-14 set of 128 words with at most 2346 distinct interval triples or a length-16 set of 256 with at most 18579, counting endpoint order once?](combinatorics/HYPERCUBE.md)
 - **GAP-COMB-CUBE-SMALL-SEPARATION — mathematical; open.** [Is gp(Q₁₆) at least 169 or gp(Q₁₇) at least 256?](combinatorics/HYPERCUBE.md)
 - **GAP-COMB-BINARY-22-65 — mathematical; open.** [Can a binary code of length 22 and minimum distance at least ten contain 65 words?](combinatorics/BINARY_22_UPPER.md)
+- **GAP-COMB-BINARY-23-149 — mathematical; open.** [Can a binary code of length 23 and minimum distance at least ten have 149 words?](combinatorics/BINARY_MOMENTS.md)
 
 ## Formal verification
 
