@@ -2,7 +2,7 @@
 
 Roy van Rijn · [Paper](paper.pdf) · [LaTeX](main.tex) · [Metadata and hashes](metadata.json)
 
-Unpublished draft for mathematical review. No submission or deposit. The review below is internal. Independent arithmetic replay, formal verification and external review remain open.
+Hexagon submission `hexagon:2701.00748v2` is pending. The moderator requested that Appendix A include the data directly. The [corrected source ZIP](quantum-sha-hexagon-2701.00748-appendix.zip) is ready for resubmission. The review below is internal. Independent arithmetic replay, formal verification and external review remain open.
 
 ## What is proved
 
@@ -16,7 +16,7 @@ For a fixed number of qubits the paper constructs one real quadratic field befor
 
 ## Build and verification
 
-Run in this directory with TeX Live 2023/Debian, pdfTeX 1.40.25 and latexmk 4.83. The source inputs are `main.tex` and [certificate.txt](certificate.txt). The latter is printed directly in Appendix A.
+Run in this directory with TeX Live 2023/Debian, pdfTeX 1.40.25 and latexmk 4.83. The ZIP contains only `main.tex`, which includes both data blocks in Appendix A. [certificate.txt](certificate.txt) remains the local input for the separate verification script.
 
 ```sh
 SOURCE_DATE_EPOCH=1798761600 FORCE_SOURCE_DATE=1 latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex
@@ -33,7 +33,7 @@ The descents support the explicit examples. The group conclusions use the writte
 
 ## Verification and review record
 
-The edition identified in [metadata.json](metadata.json) was rebuilt from the stated TeX inputs with identical PDF bytes. All twenty-one pages were rendered and visually inspected. The compiler reported no unresolved references, citations, font warnings or bad boxes. The two tables, transition diagram, Appendix A and bibliography were checked after revision.
+Two clean builds of the ZIP identified in [metadata.json](metadata.json) produced identical PDF bytes. The data on page 20 matched all 67 masks and 220 witness indices in `certificate.txt` row by row. Both blocks were visually checked on that page. All 21 pages rendered identically at 120 dpi to the previously inspected local PDF. The compiler reported no unresolved references, citations, font warnings or bad boxes. The two tables, transition diagram, Appendix A and bibliography were checked after revision.
 
 **Mathematical audit.** The trace argument uses injectivity on two-torsion, the exact sum/intersection sequence and the left kernel at every level. The point Kummer part splits off by divisibility. This checks the exact-order subtraction even in the presence of higher or divisible summands. The prime argument separates old-pair changes from ordered mixed changes, checks the nonsplit places and handles empty, singleton and odd supports. The balanced-cut argument uses the even-site hypothesis. The deficiency bounds in Section 5 are marginal, with no independence assumed between the overlapping cuts. These are internal written checks.
 

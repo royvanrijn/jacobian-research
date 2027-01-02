@@ -5,7 +5,7 @@
     "orcid": "0009-0000-2808-0645"
   },
   "summary": "For pure qubit stabilizer states, exact order-four multiplicities over one real quadratic field recover all cut entropies. Applications include erasure recovery, error weights, balanced rank inequalities, two-primary saturation, a conditioned prime-density transition, quantum Gilbert–Varshamov distance with separate prime-height bounds and explicit twists for three codes.",
-  "status": "draft",
+  "status": "submission-pending",
   "published": false,
   "catalogued_on": "2027-01-01",
   "source": "main.tex",
@@ -17,15 +17,28 @@
   "verification": {
     "scope": "Internal proof and literature checks, two PDF-only AI readings before revision, byte-identical build and visual review of all 21 pages. Internal replay of 4,642 certificate descents, five composite controls, ten separate q=3 descents, all 1,344 example subsets, 1,719 full-rank graphs with reference sizes and 21,306 erasure patterns.",
     "sha256": {
-      "main.tex": "ac355512bfb21dc254749579f89060cd3216a55d42ed25f6b83d7da59f9109a6",
-      "paper.pdf": "8cb9b8afbb4a59864af8e038b972f7bc50aedaf26c5c5f1a506563ec3cf9b074",
+      "main.tex": "5dfbb5b22857dceaa7df5fb902c3ea558270ac30c6917d4e36a193847e7267aa",
+      "paper.pdf": "d7984e32b336727b4e37601fe18336eb5d08886ce3cdc6b5971de553e6b7c8f4",
       "verify.py": "c118ce7683a88fa1b4983ec99e2d4bbce6f6a18f12273f95f1f7183610b410a3",
-      "certificate.txt": "c2df71254a83c843890a7858e1bdfba1e9506ff6a314f72a14916ac387886c32"
+      "certificate.txt": "c2df71254a83c843890a7858e1bdfba1e9506ff6a314f72a14916ac387886c32",
+      "quantum-sha-hexagon-2701.00748-appendix.zip": "5d9f69cac6388647d068065d468e77e49920777a1e68e16c4c6a4681b7cac8c9"
     },
-    "limits": "Finite descents support Sections 7.2 and 8. The general theorems rely on written arguments. The shorter direct sampling bound assumes Dedekind GRH. No independent replay, formal verification or external review."
+    "limits": "Finite descents support Sections 7.2 and 8. The general theorems rely on written arguments. The shorter direct sampling bound assumes Dedekind GRH. No independent replay, formal verification or external review.",
+    "appendix": "Two clean builds from the single-file ZIP produced identical PDFs. All 67 hexadecimal masks and 220 decimal witness indices on page 20 matched certificate.txt in order. All 21 rendered pages matched the previous local PDF at 120 dpi."
   },
   "next_steps": [
+    "Resubmit the corrected source ZIP to Hexagon and check Appendix A in the platform preview.",
     "Seek specialist review of the signed trace, simultaneous pairing construction and the bounded-degree prime estimates.",
     "Independently replay the twelve-prime descent certificate."
-  ]
+  ],
+  "submission": {
+    "venue": "Hexagon",
+    "reserved_identifier": "hexagon:2701.00748v2",
+    "status": "changes-requested",
+    "source": "Moderator note supplied by the author. The corrected archive is prepared locally."
+  },
+  "source_bundle": "quantum-sha-hexagon-2701.00748-appendix.zip",
+  "source_bundle_members": {
+    "main.tex": "main.tex"
+  }
 }

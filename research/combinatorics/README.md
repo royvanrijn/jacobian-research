@@ -276,13 +276,13 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Stabilizer entropies from order-four factors over one quadratic field | Internal result | proved | [Source](STABILIZER_ERASURES.md) |
 | Exact erasure correction and optimal fidelity from three Sha multiplicities | Internal result | proved | [Source](STABILIZER_ERASURES.md) |
 | Supported logical classes and the sum of two eight-Selmer images | Internal result | proved | [Source](STABILIZER_ERASURES.md) |
-| Balanced rank inequalities for order-four multiplicities | Unpublished; independent review pending | proved | [Source](../../unpublished/quantum-entanglement-sha/README.md) |
-| Maximal entanglement determines the whole two-primary group | Unpublished; independent review pending | proved | [Source](../../unpublished/quantum-entanglement-sha/README.md) |
-| Exact Pauli error support and weight distributions from Sha | Unpublished; independent review pending | proved | [Source](../../unpublished/quantum-entanglement-sha/README.md) |
-| Two thresholds for a difference of three Sha multiplicities | Unpublished; independent review pending | proved | [Source](../../unpublished/quantum-entanglement-sha/README.md) |
-| Minimum distance and the erasure transition in one Sha ensemble | Unpublished; independent review pending | proved | [Source](../../unpublished/quantum-entanglement-sha/README.md) |
-| Affine correction for complementary rational pairings | Unpublished; independent review pending | proved | [Source](../../unpublished/quantum-entanglement-sha/README.md) |
-| Five-qubit, Steane and Shor twists over one explicit field | Unpublished; independent review pending | proved | [Source](../../unpublished/quantum-entanglement-sha/README.md) |
+| Balanced rank inequalities for order-four multiplicities | Submission pending at Hexagon | proved | [Source](../../results/quantum-entanglement-sha/README.md) |
+| Maximal entanglement determines the whole two-primary group | Submission pending at Hexagon | proved | [Source](../../results/quantum-entanglement-sha/README.md) |
+| Exact Pauli error support and weight distributions from Sha | Submission pending at Hexagon | proved | [Source](../../results/quantum-entanglement-sha/README.md) |
+| Two thresholds for a difference of three Sha multiplicities | Submission pending at Hexagon | proved | [Source](../../results/quantum-entanglement-sha/README.md) |
+| Minimum distance and the erasure transition in one Sha ensemble | Submission pending at Hexagon | proved | [Source](../../results/quantum-entanglement-sha/README.md) |
+| Affine correction for complementary rational pairings | Submission pending at Hexagon | proved | [Source](../../results/quantum-entanglement-sha/README.md) |
+| Five-qubit, Steane and Shor twists over one explicit field | Submission pending at Hexagon | proved | [Source](../../results/quantum-entanglement-sha/README.md) |
 | Sharp three-quarter rigidity and the masses of all extremizers | Internal result | proved | [Source](ARITHMETIC_INTERLACE.md) |
 | Gaussian fluctuations for the interlace count of a uniform graph | Internal result | proved | [Source](ARITHMETIC_INTERLACE.md) |
 | Growing zero-offset pools in a simultaneous prime limit | Internal result | proved | [Source](ARITHMETIC_INTERLACE.md) |

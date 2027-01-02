@@ -2,6 +2,12 @@
 
 Each title links to the current paper, its main results and its sources. The edition links identify the original public versions. A later repository revision can differ from the deposited text.
 
+## Pending submissions
+
+| Paper | Submission |
+|---|---|
+| [Quantum Entanglement and Error Correction in Tate–Shafarevich Groups](quantum-entanglement-sha/) | Hexagon changes requested · `hexagon:2701.00748v2` |
+
 ## Public editions
 
 | Paper | Public version | Archived files |
