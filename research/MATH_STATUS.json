@@ -1111084,6 +1111084,44 @@
           ]
         },
         {
+          "path": "../unpublished/four-strand-burau/four-strand-burau-hexagon-source.zip",
+          "sha256": "7c19f4b7b5a8828debb7a7b43db28192f84058896363a1f972259adf85c9f832",
+          "role": "manuscript",
+          "claims": [
+            "JONES-FOUR-BRAID-SALTER",
+            "JONES-FOUR-BRAID-FREE-APPROXIMATION",
+            "JONES-FOUR-BRAID-SMALL-ORDERS",
+            "JONES-FOUR-BRAID-LARGE-ORDERS",
+            "JONES-FOUR-BRAID-ORDER-TEN",
+            "JONES-FOUR-BRAID-SALTER-PRODUCT",
+            "JONES-FOUR-BRAID-PROFINITE-SEPARATION",
+            "JONES-SALTER-LATTICES",
+            "JONES-FOUR-BRAID-TWELVE-FACTORS",
+            "JONES-FOUR-BRAID-FREE-KERNEL-QUOTIENT",
+            "JONES-FOUR-BRAID-CONGRUENCE-OPEN",
+            "JONES-FOUR-BRAID-CLOSURE-DISCREPANCY",
+            "JONES-FOUR-BRAID-SEPARABILITY-REDUCTION",
+            "JONES-SALTER-VIRTUAL-ALTERNATING",
+            "JONES-SALTER-EXCEPTIONAL-TEST",
+            "JONES-SALTER-BRAID-KERNEL",
+            "JONES-FOUR-BRAID-FRAME-CENTRALIZER",
+            "JONES-FOUR-BRAID-APARTMENT-ORBIT",
+            "JONES-FOUR-BRAID-FINITE-ORBIT-SEPARATION"
+          ],
+          "dependencies": [
+            "JONES-FOUR-BRAID-PAPER-CALCULATIONS",
+            "JONES-BURAU-SPECIALIZED-KERNEL",
+            "JONES-FINITE-REFLECTION-CLASSIFICATION",
+            "JONES-SALTER-TRIANGLES",
+            "JONES-SALTER-ORBIFOLDS"
+          ],
+          "gaps": [
+            "GAP-JONES-FOUR-BRAID-SEPARABILITY"
+          ],
+          "explanation": "Eight pdfLaTeX sources and the self-contained SymPy checker in anc/verify.py for the 47-page review edition.",
+          "statements": []
+        },
+        {
           "path": "../unpublished/four-strand-burau/four-strand-burau.pdf",
           "sha256": "44812605ab65da963ac085b92fbe581267a0f5ba8a8206170d23da8d2b0727a4",
           "role": "manuscript",
@@ -1111135,7 +1111173,7 @@
         },
         {
           "path": "../unpublished/four-strand-burau/README.md",
-          "sha256": "efbefb7ef19fbeec5aee4cc0d16fe7f6e263a3c2ff478c95ff713998d2256436",
+          "sha256": "4b92b8eb72da7d348c4e2e893bb2411379bd70a11c59f673bbb237339768abd3",
           "role": "documentation",
           "claims": [
             "JONES-FOUR-BRAID-SALTER",
@@ -1111162,7 +1111200,7 @@
         },
         {
           "path": "../unpublished/four-strand-burau/metadata.json",
-          "sha256": "0f322b60a019cbd8f6976d8440634e0577f9409b7398034f97e7dd53b3bdc834",
+          "sha256": "25052057083796c0025a79bae65583db7e462c2cd74e66dfeda2543f668a14d0",
           "role": "documentation",
           "claims": [
             "JONES-FOUR-BRAID-SALTER",

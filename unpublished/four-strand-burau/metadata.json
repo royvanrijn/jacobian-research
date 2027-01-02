@@ -10,6 +10,18 @@
   "catalogued_on": "2026-12-30",
   "source": "main.tex",
   "pdf": "four-strand-burau.pdf",
+  "source_bundle": "four-strand-burau-hexagon-source.zip",
+  "source_bundle_members": {
+    "main.tex": "main.tex",
+    "exceptional.tex": "exceptional.tex",
+    "ordinary.tex": "ordinary.tex",
+    "modular.tex": "modular.tex",
+    "comparison.tex": "comparison.tex",
+    "separation.tex": "separation.tex",
+    "frame.tex": "frame.tex",
+    "orbit.tex": "orbit.tex",
+    "verify.py": "anc/verify.py"
+  },
   "build": "SOURCE_DATE_EPOCH=1798588800 FORCE_SOURCE_DATE=1 latexmk -pdf -jobname=four-strand-burau -interaction=nonstopmode -halt-on-error main.tex",
   "abstract": "We compare the profinite and Laurent congruence closures of the\nBurau image in Salter's four-strand targets, also modulo the centre.\nOne explicit finite ring determines the congruence closure, which\nis open. The profinite closure has infinite index. The congruence\nkernel and its intersection with the profinite braid closure each\nmap onto the free profinite group of countably infinite rank.\nTo distinguish these two kernels we compute their joint images\nunder a modular fold and a triangle group comparison. Their coset\nspace maps onto the profinite completion of \\(\\Delta(5,5,5)\\),\nand a rank-two abelian quotient of the larger kernel kills the\nsmaller one. An explicit free subgroup of rank four meets the\nprofinite braid closure trivially, yet a single injective braid\napproximation works for all its words at any prescribed finite\nlist of Laurent reductions and integral Taylor orders at \\(1\\).\nWe reduce braid separability to a simultaneous kernel and give\na sufficient condition involving one conjugacy orbit. We describe\nthis orbit in the building at infinity. A single finite group\nquotient distinguishes \\(15\\,625\\) conjugacy orbits under the\nimage of the kernel of the fold from four to three strands.\nTheir representatives lie in one such orbit in every finite\nLaurent reduction. Full braid separability remains open.",
   "abstract_format": "latex",
@@ -26,7 +38,8 @@
       "frame.tex": "774da0c3b7836e21f12972a156293437b07a3d74c011a4c7837d454cf6c284b5",
       "orbit.tex": "1954517cbbf7e67d1c468cc168bd49ae4770385d7e7d26654800e9a5ba4783b9",
       "verify.py": "3726c45b76a88e802d626fd621bf9e6ddf92be12c6210b247031de253e451da3",
-      "four-strand-burau.pdf": "44812605ab65da963ac085b92fbe581267a0f5ba8a8206170d23da8d2b0727a4"
+      "four-strand-burau.pdf": "44812605ab65da963ac085b92fbe581267a0f5ba8a8206170d23da8d2b0727a4",
+      "four-strand-burau-hexagon-source.zip": "7c19f4b7b5a8828debb7a7b43db28192f84058896363a1f972259adf85c9f832"
     },
     "limits": "External inputs include Dlugie, Funar and Kohno, Thurston and the classification stated by Brunat and Marin. No independent replay, formal verification, external review, submission or deposit. The joint comparison describes a quotient of the coset space. The building criterion supplies no stopping rule for a negative search. The order-ten quotient kills the remaining simultaneous kernel. Full separability remains open."
   },

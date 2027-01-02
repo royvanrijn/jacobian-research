@@ -39,6 +39,24 @@ faithfulness assumption. They do not establish minimality of the
 finite test, maximality of the twelve factors or integral Taylor
 density in the whole target.
 
+## Hexagon source ZIP
+
+[Download the source ZIP](four-strand-burau-hexagon-source.zip). Select `main.tex` as the pdfLaTeX
+entry point. The eight TeX files at the archive root contain the full
+paper, including the diagram and bibliography. The only ancillary file
+is the self-contained Python supplement. To run it after extraction
+with Python 3.12.3 and SymPy 1.14.0, use
+
+~~~sh
+python3 -I anc/verify.py
+~~~
+
+On 2 January 2027 the extracted supplement passed all its exact checks
+locally. With `anc/` omitted and shell escape disabled, the recorded
+build reproduced the 47-page PDF byte for byte. Three plain pdfLaTeX
+passes with the default job name also produced identical text and page
+renders. The final logs had no unresolved references or box warnings.
+
 ## Build and verification
 
 Run in this directory with latexmk 4.83, pdfTeX 1.40.25 and TeX Live
