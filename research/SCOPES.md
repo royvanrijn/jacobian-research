@@ -134875,6 +134875,8 @@ For two independent paired sums a circular flow below 14/3 suffices. Failure for
 
 A smallest cubic counterexample would give at least 24 three-edge paths whose outer deletions suppress to cyclically six-edge-connected graphs of girth at least ten and circular flow number five. A marked edge count forces at least 1/15 of flows on each such deletion to require a blocking cut of size at least nine for some shift. The larger cuts are unresolved.
 
+For a prescribed matching orientation and cyclic factor directions, only cuts with all matching exits directed outwards need testing. For a factor with six odd cycles at cyclic connectivity at least eight, four marks with tips opposite throughout the four sign tests suffice. For a specified factor at nine all markings in both phases can fall short even on a graph with a five-flow.
+
 One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.
 
 For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.
@@ -138100,6 +138102,62 @@ For three-row MR grids over GF(256) the upper bound 63 allows arbitrary global c
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Written deduction from the marked edge bound, cut classification and girth.
+
+### COMB-FIVE-FLOW-MATCHING-ORIENTATION
+
+[A matching orientation criterion using only one direction across each cut](combinatorics/FIVE_FLOW_LABELS.md)
+
+**Exact scope:** Connected bridgeless loopless cubic graph with a spanning 2-factor. Orient the complementary matching and sign its tails positively and heads negatively. The maximum balanced valuation defect in half units equals the maximum number of outgoing matching edges minus three halves the factor boundary on shores with no incoming matching edge. Zero is equivalent to integer five-flow feasibility with the matching orientation and any cyclic orientation on each factor cycle.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof with an internal Python 3.12.3 check of all 32 matching orientations and both directions on each Petersen factor cycle.
+
+### COMB-FIVE-FLOW-LABEL-DISTANCE
+
+[A Hamming distance inequality for simultaneous failures of matching orientations](combinatorics/FIVE_FLOW_LABELS.md)
+
+**Exact scope:** Connected bridgeless loopless cubic graph with a spanning 2-factor. For 2m odd cycles, m at least three, and cyclic edge-connectivity at least 5m−8, consider q tests as in Theorem 2 with q divisible by four. If all fail, the forced sets at distinct marks are disjoint and their sizes obey (2).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof with internal Python 3.12.3 checks of the word-distance argument for four and eight tests.
+
+### COMB-FIVE-FLOW-FOUR-TIPS
+
+[Four marks with opposite tips suffice for six odd cycles at cyclic connectivity eight or more](combinatorics/FIVE_FLOW_LABELS.md)
+
+**Exact scope:** Connected bridgeless loopless cubic graph with a spanning 2-factor. For six odd cycles and cyclic edge-connectivity at least eight, a nowhere-zero integer five-flow exists if some marking and alternating choices admit four distinct marks each with a tip opposite throughout the four tests. With three covered marks and all tests failing, at least two of the other marks have membership cells equal to their triples. A 108-vertex example of girth and cyclic edge-connectivity eight has no direct matching edge between odd cycles and attains this condition in one phase, with maximum coverage three in the other. No minimum oddness is claimed.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof of the sufficient condition. Internal Python 3.12.3 checks of 10,773 disjoint neighborhood pairs, 81 mark pairs per repeated component, coverage and all four successful routings.
+
+### COMB-FIVE-FLOW-COVERAGE-LIMIT
+
+[Neither alternating phase covers four marks for a prescribed factor at cyclic connectivity nine](combinatorics/FIVE_FLOW_LABELS.md)
+
+**Exact scope:** A simple cubic graph of order 108, girth and cyclic edge-connectivity nine has a specified factor with six 9-cycles and one 54-cycle. No edge of the complementary matching joins odd cycles. The maximum number of covered marks over all markings and both phases on the long cycle is three. The graph admits a five-flow. No minimum oddness or other factor claim is made.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written reduction with internal Python 3.12.3 checks of both virtual matchings, 81 pairs of marks per repeated component, girth, 37,260 disjoint neighborhood pairs and one successful routing in each phase.
 
 ### COMB-ODD-ORIENTATION
 

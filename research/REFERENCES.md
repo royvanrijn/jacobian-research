@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 3645 cited resources; 1360 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 3646 cited resources; 1360 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-357 scoped comparisons name 975 DAG nodes, including 454 of 9476 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+357 scoped comparisons name 975 DAG nodes, including 454 of 9480 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -2116,6 +2116,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Malle's conjecture for S_n times A for n=3,4,5](https://doi.org/10.1112/S0010437X20007587) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ABC-BALANCED-JOINT-CLASS-MOMENTS-REDUCE-TO-DEGREE-36-AND-54-MALLE-COUNTS |
 | [Malle’s conjecture for S_n times A for n=3,4,5](https://wangjiuya.github.io/research/malle.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-TWISTED-DIHEDRAL-COMPOSITA-THREE-FIVE-COUNTS |
 | [Malle’s conjecture for S_n × A for n = 3, 4, 5](https://wangjiuya.github.io/research/malle.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-UNRESTRICTED-MALLE-QUADRATIC-THREE-TORSION-COUNTS |
+| [Manhattan and Chebyshev flows](https://arxiv.org/pdf/2510.22234#page=19) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; COMB-FIVE-FLOW-MATCHING-ORIENTATION |
 | [Manji-Jung's Erdős 939 search](https://github.com/joaquimmj/erdos-939) | software | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [manuscript2611.00156v1](https://hexagonmath.org/2611.00156v1) | paper | citation_only | not retained; citation/application boundary recorded | 2 uses; OWN-TANG-STRUCTURAL-AUDIT |
 | [Marcinkiewicz–Zygmund measures on manifolds](https://arxiv.org/pdf/1006.5123) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-RM-SPLIT-ONE-FAILURE-MOMENT-MATCHING |
@@ -2337,7 +2338,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Notes on the Bombieri asymptotic sieve](https://terrytao.wordpress.com/2016/07/17/notes-on-the-bombieri-asymptotic-sieve) | webpage | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [Notes on the parity conjecture](https://arxiv.org/pdf/1009.5389) | paper | source_read | [arithmetic/sources/dokchitser-parity-notes-1009.5389v2.pdf](arithmetic/sources/dokchitser-parity-notes-1009.5389v2.pdf) :: §§3.3–3.4, Theorem 3.12, Proposition 3.17 and Examples 3.20–3.22, pp. 20–22 | 1 uses; EXT-ARITH-DOKCHITSER-LOCAL-SIGNS |
 | [Notes on Topological Stability](https://webhomes.maths.ed.ac.uk/~v1ranick/surgery/mather.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-SPHERE-CONDUCTOR-18-FIXED-BOUNDARY-STRATUM |
-| [Nowhere-zero 5-flows on cubic graphs with oddness 4](https://iris.univr.it/retrieve/e14ff6e5-5f7a-0209-e053-6605fe0ad24c/18_11_2015_5_Flow_odd_4_revised.pdf#page=2) | paper | source_read | not retained; citation/application boundary recorded | 8 uses; COMB-FIVE-FLOW-CONTACTS, COMB-FIVE-FLOW-DIRECT-NINE, COMB-FIVE-FLOW-DIRECTED, COMB-FIVE-FLOW-FOUR-CUTS, COMB-FIVE-FLOW-FOUR-PAIRS, COMB-FIVE-FLOW-NINE, COMB-FIVE-FLOW-ODD-SIX, COMB-FIVE-FLOW-ORTHOGONAL, COMB-FIVE-FLOW-OVERLAPS, COMB-FIVE-FLOW-PAIR-COUNT, COMB-FIVE-FLOW-PAIRINGS, COMB-FIVE-FLOW-PARTITIONS, COMB-FIVE-FLOW-SIGNS, COMB-FIVE-FLOW-TAIL, COMB-FIVE-FLOW-TANGENT-MOMENTS, COMB-FIVE-FLOW-THREE-EDGES, GAP-COMB-TUTTE-FIVE-FLOW, SRC-COMB-FIVE-FLOW-SEPARATED, SRC-COMB-FIVE-FLOW-SHORES, SRC-COMB-FIVE-FLOW-SIX-TYPES |
+| [Nowhere-zero 5-flows on cubic graphs with oddness 4](https://iris.univr.it/retrieve/e14ff6e5-5f7a-0209-e053-6605fe0ad24c/18_11_2015_5_Flow_odd_4_revised.pdf#page=2) | paper | source_read | not retained; citation/application boundary recorded | 9 uses; COMB-FIVE-FLOW-CONTACTS, COMB-FIVE-FLOW-DIRECT-NINE, COMB-FIVE-FLOW-DIRECTED, COMB-FIVE-FLOW-FOUR-CUTS, COMB-FIVE-FLOW-FOUR-PAIRS, COMB-FIVE-FLOW-LABEL-DISTANCE, COMB-FIVE-FLOW-NINE, COMB-FIVE-FLOW-ODD-SIX, COMB-FIVE-FLOW-ORTHOGONAL, COMB-FIVE-FLOW-OVERLAPS, COMB-FIVE-FLOW-PAIR-COUNT, COMB-FIVE-FLOW-PAIRINGS, COMB-FIVE-FLOW-PARTITIONS, COMB-FIVE-FLOW-SIGNS, COMB-FIVE-FLOW-TAIL, COMB-FIVE-FLOW-TANGENT-MOMENTS, COMB-FIVE-FLOW-THREE-EDGES, GAP-COMB-TUTTE-FIVE-FLOW, SRC-COMB-FIVE-FLOW-SEPARATED, SRC-COMB-FIVE-FLOW-SHORES, SRC-COMB-FIVE-FLOW-SIX-TYPES |
 | [Nowhere-Zero Flow Polynomials](https://arxiv.org/pdf/math/0309347#page=3) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; COMB-FIVE-FLOW-CUBICS |
 | [Nowhere-zero flow reconfiguration](https://arxiv.org/pdf/2512.17342v4#page=9) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; COMB-FIVE-FLOW-REPAIR, SRC-COMB-FIVE-FLOW-CUTS |
 | [Null-homotopic knots have Property R](https://arxiv.org/pdf/2201.10613) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; JONES-LINKING-ONE-TOP-RANK |

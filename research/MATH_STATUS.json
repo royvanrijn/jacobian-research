@@ -210378,6 +210378,164 @@
           "evidence": []
         },
         {
+          "id": "COMB-FIVE-FLOW-MATCHING-ORIENTATION",
+          "title": "A matching orientation criterion using only one direction across each cut",
+          "state": "proved",
+          "scope": "Connected bridgeless loopless cubic graph with a spanning 2-factor. Orient the complementary matching and sign its tails positively and heads negatively. The maximum balanced valuation defect in half units equals the maximum number of outgoing matching edges minus three halves the factor boundary on shores with no incoming matching edge. Zero is equivalent to integer five-flow feasibility with the matching orientation and any cyclic orientation on each factor cycle.",
+          "canonical_source": "combinatorics/FIVE_FLOW_LABELS.md",
+          "proof_type": "written proof with internal finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof with an internal Python 3.12.3 check of all 32 matching orientations and both directions on each Petersen factor cycle.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_LABELS.md",
+              "sha256": "2be1e918aed6f7dabf7441bb1670120748b19ebb15924782ebe3184a3c3c1fe3",
+              "locator": "Theorem 1, A criterion for all cut sizes and (1)"
+            },
+            {
+              "path": "combinatorics/replay/check_five_flow_labels.py",
+              "sha256": "c28a48c773ee6e323ea67101b8d8c1e8b57bcf11be70bcd2d56354e5631024e7",
+              "locator": "petersen and five_flow"
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_SIGNS.md",
+              "sha256": "c2a9cca8cb219af104f9c78852ffc820d125f9eea38d2c722c0c4d177db6e1f6",
+              "locator": "From signs to flows, unit augmentation argument"
+            }
+          ],
+          "bounds": [],
+          "checker": "combinatorics/replay/check_five_flow_labels.py",
+          "artifact_hash": "sha256:c28a48c773ee6e323ea67101b8d8c1e8b57bcf11be70bcd2d56354e5631024e7",
+          "evidence": [
+            "combinatorics/replay/check_five_flow_labels.py"
+          ]
+        },
+        {
+          "id": "COMB-FIVE-FLOW-LABEL-DISTANCE",
+          "title": "A Hamming distance inequality for simultaneous failures of matching orientations",
+          "state": "proved",
+          "scope": "Connected bridgeless loopless cubic graph with a spanning 2-factor. For 2m odd cycles, m at least three, and cyclic edge-connectivity at least 5m−8, consider q tests as in Theorem 2 with q divisible by four. If all fail, the forced sets at distinct marks are disjoint and their sizes obey (2).",
+          "canonical_source": "combinatorics/FIVE_FLOW_LABELS.md",
+          "proof_type": "written proof with internal finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof with internal Python 3.12.3 checks of the word-distance argument for four and eight tests.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_LABELS.md",
+              "sha256": "2be1e918aed6f7dabf7441bb1670120748b19ebb15924782ebe3184a3c3c1fe3",
+              "locator": "Theorem 2, Comparing several orientations through The simultaneous count, (2)"
+            },
+            {
+              "path": "combinatorics/replay/check_five_flow_labels.py",
+              "sha256": "c28a48c773ee6e323ea67101b8d8c1e8b57bcf11be70bcd2d56354e5631024e7",
+              "locator": "word_bound"
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_PAIRS.md",
+              "sha256": "754e4df281a4531a9ae8a5cd555bf3d3c626052d082169469fb9358493f7781f",
+              "locator": "A separated pair in each failed cut"
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_LABELS.md",
+              "sha256": "2be1e918aed6f7dabf7441bb1670120748b19ebb15924782ebe3184a3c3c1fe3",
+              "locator": "Theorem 1, A criterion for all cut sizes and (1)"
+            }
+          ],
+          "bounds": [],
+          "checker": "combinatorics/replay/check_five_flow_labels.py",
+          "artifact_hash": "sha256:c28a48c773ee6e323ea67101b8d8c1e8b57bcf11be70bcd2d56354e5631024e7",
+          "evidence": [
+            "combinatorics/replay/check_five_flow_labels.py"
+          ]
+        },
+        {
+          "id": "COMB-FIVE-FLOW-FOUR-TIPS",
+          "title": "Four marks with opposite tips suffice for six odd cycles at cyclic connectivity eight or more",
+          "state": "proved",
+          "scope": "Connected bridgeless loopless cubic graph with a spanning 2-factor. For six odd cycles and cyclic edge-connectivity at least eight, a nowhere-zero integer five-flow exists if some marking and alternating choices admit four distinct marks each with a tip opposite throughout the four tests. With three covered marks and all tests failing, at least two of the other marks have membership cells equal to their triples. A 108-vertex example of girth and cyclic edge-connectivity eight has no direct matching edge between odd cycles and attains this condition in one phase, with maximum coverage three in the other. No minimum oddness is claimed.",
+          "canonical_source": "combinatorics/FIVE_FLOW_LABELS.md",
+          "proof_type": "written proof with internal finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof of the sufficient condition. Internal Python 3.12.3 checks of 10,773 disjoint neighborhood pairs, 81 mark pairs per repeated component, coverage and all four successful routings.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_LABELS.md",
+              "sha256": "2be1e918aed6f7dabf7441bb1670120748b19ebb15924782ebe3184a3c3c1fe3",
+              "locator": "Theorem 3, Four marks suffice at eight, Testing coverage for a fixed marking and Checking the example"
+            },
+            {
+              "path": "combinatorics/replay/check_five_flow_labels.py",
+              "sha256": "c28a48c773ee6e323ea67101b8d8c1e8b57bcf11be70bcd2d56354e5631024e7",
+              "locator": "graph, connectivity, phase_zero and phase_one"
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_LABELS.md",
+              "sha256": "2be1e918aed6f7dabf7441bb1670120748b19ebb15924782ebe3184a3c3c1fe3",
+              "locator": "Theorem 2, Comparing several orientations through The simultaneous count, (2)"
+            }
+          ],
+          "bounds": [],
+          "checker": "combinatorics/replay/check_five_flow_labels.py",
+          "artifact_hash": "sha256:c28a48c773ee6e323ea67101b8d8c1e8b57bcf11be70bcd2d56354e5631024e7",
+          "evidence": [
+            "combinatorics/replay/check_five_flow_labels.py"
+          ]
+        },
+        {
+          "id": "COMB-FIVE-FLOW-COVERAGE-LIMIT",
+          "title": "Neither alternating phase covers four marks for a prescribed factor at cyclic connectivity nine",
+          "state": "proved",
+          "scope": "A simple cubic graph of order 108, girth and cyclic edge-connectivity nine has a specified factor with six 9-cycles and one 54-cycle. No edge of the complementary matching joins odd cycles. The maximum number of covered marks over all markings and both phases on the long cycle is three. The graph admits a five-flow. No minimum oddness or other factor claim is made.",
+          "canonical_source": "combinatorics/FIVE_FLOW_LABELS.md",
+          "proof_type": "written proof with internal finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written reduction with internal Python 3.12.3 checks of both virtual matchings, 81 pairs of marks per repeated component, girth, 37,260 disjoint neighborhood pairs and one successful routing in each phase.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_LABELS.md",
+              "sha256": "2be1e918aed6f7dabf7441bb1670120748b19ebb15924782ebe3184a3c3c1fe3",
+              "locator": "Theorem 4, A fixed factor on which every choice falls short and Connectivity at nine"
+            },
+            {
+              "path": "combinatorics/replay/check_five_flow_labels.py",
+              "sha256": "c28a48c773ee6e323ea67101b8d8c1e8b57bcf11be70bcd2d56354e5631024e7",
+              "locator": "both_phases, connectivity and phase_zero"
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_NINE.md",
+              "sha256": "5a876bac920925d216219328e70368fd8222b2ebb5faeed6ba438226bfedee4f",
+              "locator": "Sizes of shores"
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_LABELS.md",
+              "sha256": "2be1e918aed6f7dabf7441bb1670120748b19ebb15924782ebe3184a3c3c1fe3",
+              "locator": "Theorem 3, Four marks suffice at eight, Testing coverage for a fixed marking and Checking the example"
+            }
+          ],
+          "bounds": [],
+          "checker": "combinatorics/replay/check_five_flow_labels.py",
+          "artifact_hash": "sha256:c28a48c773ee6e323ea67101b8d8c1e8b57bcf11be70bcd2d56354e5631024e7",
+          "evidence": [
+            "combinatorics/replay/check_five_flow_labels.py"
+          ]
+        },
+        {
           "checker": null,
           "artifact_hash": null,
           "independent_replay": false,
@@ -216848,6 +217006,7 @@
         "For the general five-flow conjecture it suffices to find one passing ball at every fixed radius on sufficiently large cubic graphs of cyclic connectivity exactly six and girth at least twelve. Radius six passes. A minimal failure needs at least 250 vertices and internally separated exits. Arbitrary rounded partial signs can already obstruct completion with four holes. Equivalently, exclude the two paired-sum hyperplanes covering all full-support words on the graphs of Theorem 4. Each pair separately has a nonzero witness.",
         "For two independent paired sums a circular flow below 14/3 suffices. Failure forces exact conditional boundary counts and a unit triangle in every strict orientation. Every two-edge path in a smallest cubic counterexample would contract to circular flow number five. The unrestricted simultaneous test is open.",
         "A smallest cubic counterexample would give at least 24 three-edge paths whose outer deletions suppress to cyclically six-edge-connected graphs of girth at least ten and circular flow number five. A marked edge count forces at least 1/15 of flows on each such deletion to require a blocking cut of size at least nine for some shift. The larger cuts are unresolved.",
+        "For a prescribed matching orientation and cyclic factor directions, only cuts with all matching exits directed outwards need testing. For a factor with six odd cycles at cyclic connectivity at least eight, four marks with tips opposite throughout the four sign tests suffice. For a specified factor at nine all markings in both phases can fall short even on a graph with a five-flow.",
         "One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.",
         "For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.",
         "Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.",
@@ -599839,9 +599998,14 @@
             "path": "combinatorics/FIVE_FLOW_PATHS.md",
             "sha256": "2f545ab670513d6746cdc38b8bc95f2c1e58381bb8e3b7681d2bdc79c8f6290b",
             "locator": "Theorems 1 to 6 and What is left"
+          },
+          {
+            "path": "combinatorics/FIVE_FLOW_LABELS.md",
+            "sha256": "2be1e918aed6f7dabf7441bb1670120748b19ebb15924782ebe3184a3c3c1fe3",
+            "locator": "Theorems 1 to 4 and Remaining implication"
           }
         ],
-        "next_action": "On one of the selected three-edge paths seek a flow after the outer deletions that avoids every blocking cut for one shift. The small cuts alone cannot cover all flows by Theorem 6. In the two-pair criterion exclude the boundary decomposition (2) for actual graphs, or find an orientation escaping the grid obstruction. Every two-edge path contraction of a smallest cubic counterexample must have circular flow number five. Rule out a cover of full-support words by the two paired-sum hyperplanes in Theorem 4, each with a separate witness. For each fixed radius find one ball passing the local tests in all sufficiently large cubic graphs of cyclic connectivity exactly six and girth at least twelve. Focus on dense patches satisfying (7). In the reduced class apply the four-cut and pairing bounds. At oddness six and connectivity nine, handle the case with no direct adjacency between odd cycles of any minimum factor. At seven and eight also treat nonempty stars and triangles, including small cyclic cuts. At six handle the exceptional six-cuts."
+        "next_action": "Find a matching orientation passing (1) on an appropriate factor or handle failures that no choice of labels separates. Four opposite tips suffice with six odd cycles at cyclic connectivity at least eight. On one of the selected three-edge paths seek a flow after the outer deletions that avoids every blocking cut for one shift. The small cuts alone cannot cover all flows by Theorem 6. In the two-pair criterion exclude the boundary decomposition (2) for actual graphs, or find an orientation escaping the grid obstruction. Every two-edge path contraction of a smallest cubic counterexample must have circular flow number five. Rule out a cover of full-support words by the two paired-sum hyperplanes in Theorem 4, each with a separate witness. For each fixed radius find one ball passing the local tests in all sufficiently large cubic graphs of cyclic connectivity exactly six and girth at least twelve. Focus on dense patches satisfying (7). In the reduced class apply the four-cut and pairing bounds. At oddness six and connectivity nine, handle the case with no direct adjacency between odd cycles of any minimum factor. At seven and eight also treat nonempty stars and triangles, including small cyclic cuts. At six handle the exceptional six-cuts."
       },
       {
         "id": "GAP-COMB-FIVE-FLOW-DENSITY",
@@ -599934,9 +600098,14 @@
             "path": "combinatorics/FIVE_FLOW_PATHS.md",
             "sha256": "2f545ab670513d6746cdc38b8bc95f2c1e58381bb8e3b7681d2bdc79c8f6290b",
             "locator": "Theorems 1 to 6 and What is left"
+          },
+          {
+            "path": "combinatorics/FIVE_FLOW_LABELS.md",
+            "sha256": "2be1e918aed6f7dabf7441bb1670120748b19ebb15924782ebe3184a3c3c1fe3",
+            "locator": "Theorems 1 to 4 and Remaining implication"
           }
         ],
-        "next_action": "On one of the selected three-edge paths seek a flow after the outer deletions that avoids every blocking cut for one shift. The small cuts alone cannot cover all flows by Theorem 6. In the two-pair criterion exclude the boundary decomposition (2) for actual graphs, or find an orientation escaping the grid obstruction. Every two-edge path contraction of a smallest cubic counterexample must have circular flow number five. Rule out a cover of full-support words by the two paired-sum hyperplanes in Theorem 4, each with a separate witness. For each fixed radius find one ball passing the local tests in all sufficiently large cubic graphs of cyclic connectivity exactly six and girth at least twelve. Focus on dense patches satisfying (7). Prove positive density below the four-cut and pairing bounds. With six odd cycles, address the case without a direct edge at nine and the remaining configurations at six through eight. For larger oddness control the joint failures or force a nonzero cubic remainder."
+        "next_action": "Find a matching orientation passing (1) on an appropriate factor or handle failures that no choice of labels separates. Four opposite tips suffice with six odd cycles at cyclic connectivity at least eight. On one of the selected three-edge paths seek a flow after the outer deletions that avoids every blocking cut for one shift. The small cuts alone cannot cover all flows by Theorem 6. In the two-pair criterion exclude the boundary decomposition (2) for actual graphs, or find an orientation escaping the grid obstruction. Every two-edge path contraction of a smallest cubic counterexample must have circular flow number five. Rule out a cover of full-support words by the two paired-sum hyperplanes in Theorem 4, each with a separate witness. For each fixed radius find one ball passing the local tests in all sufficiently large cubic graphs of cyclic connectivity exactly six and girth at least twelve. Focus on dense patches satisfying (7). Prove positive density below the four-cut and pairing bounds. With six odd cycles, address the case without a direct edge at nine and the remaining configurations at six through eight. For larger oddness control the joint failures or force a nonzero cubic remainder."
       },
       {
         "id": "GAP-COMB-KERNEL-AFFINE",
@@ -915584,6 +915753,69 @@
         "assessment": "A blocking cut with fewer than nine edges must isolate a four-vertex tree at one outer vertex. Its suppression gives a uniform three-vertex path at one of two marked edges. The expected number of shifts with such cuts is at most 14/5."
       },
       {
+        "id": "RULE-COMB-FIVE-FLOW-MATCHING-ORIENTATION",
+        "premises": [
+          "SRC-COMB-FIVE-FLOW-ROUTING"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-MATCHING-ORIENTATION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_LABELS.md",
+          "sha256": "2be1e918aed6f7dabf7441bb1670120748b19ebb15924782ebe3184a3c3c1fe3",
+          "locator": "Theorem 1, A criterion for all cut sizes and (1)"
+        },
+        "assessment": "Removing a head of an entering matching edge raises the defect. In a cyclic orientation the factor contributes equally in both directions. The integer flow feasibility inequalities are precisely the resulting cut test."
+      },
+      {
+        "id": "RULE-COMB-FIVE-FLOW-LABEL-DISTANCE",
+        "premises": [
+          "COMB-FIVE-FLOW-MATCHING-ORIENTATION",
+          "SRC-COMB-FIVE-FLOW-SEPARATED"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-LABEL-DISTANCE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_LABELS.md",
+          "sha256": "2be1e918aed6f7dabf7441bb1670120748b19ebb15924782ebe3184a3c3c1fe3",
+          "locator": "Theorem 2, Comparing several orientations through The simultaneous count, (2)"
+        },
+        "assessment": "The cut arithmetic forces correct marks, no crossing unpaired factor edge and only positive exits. Membership words propagate to the indicated sets. Sum the boundaries of disjoint Hamming balls over all levels, charging an edge at most its Hamming distance."
+      },
+      {
+        "id": "RULE-COMB-FIVE-FLOW-FOUR-TIPS",
+        "premises": [
+          "COMB-FIVE-FLOW-LABEL-DISTANCE"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-FOUR-TIPS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_LABELS.md",
+          "sha256": "2be1e918aed6f7dabf7441bb1670120748b19ebb15924782ebe3184a3c3c1fe3",
+          "locator": "Theorem 3, Four marks suffice at eight, Testing coverage for a fixed marking and Checking the example"
+        },
+        "assessment": "Each opposite tip forces two additional factor pairs by girth, giving at least nine exits at four marks and five at the other two. This exceeds the budget of 44. Verify the two phases of the example by parity on paths and cycles, shortest paths and integral routing."
+      },
+      {
+        "id": "RULE-COMB-FIVE-FLOW-COVERAGE-LIMIT",
+        "premises": [
+          "COMB-FIVE-FLOW-FOUR-TIPS",
+          "COMB-FIVE-FLOW-NINE",
+          "COMB-FIVE-FLOW-MATCHING-ORIENTATION"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-COVERAGE-LIMIT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_LABELS.md",
+          "sha256": "2be1e918aed6f7dabf7441bb1670120748b19ebb15924782ebe3184a3c3c1fe3",
+          "locator": "Theorem 4, A fixed factor on which every choice falls short and Connectivity at nine"
+        },
+        "assessment": "Contract the three-edge paths across the long cycle to a virtual matching in each phase. In each of three independent components the maximum is one by a check over 81 pairs of marks. A short walk bound reduces the connectivity test to pairs of neighborhoods of three-vertex paths. Integral routing verifies the flow."
+      },
+      {
         "id": "RULE-COMB-ODD-ORIENTATION",
         "premises": [
           "COMB-ODD-TWIST-GRAPH",
@@ -1087057,8 +1087289,40 @@
               "nodes": [
                 "COMB-FIVE-FLOW-DIRECT-NINE"
               ]
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_LABELS.md",
+              "locator": "Comparing several orientations, alternating signs",
+              "role": "context",
+              "nodes": [
+                "COMB-FIVE-FLOW-LABEL-DISTANCE"
+              ]
             }
           ]
+        },
+        {
+          "id": "REF-COMB-MANHATTAN-CHEBYSHEV-FLOWS",
+          "title": "Manhattan and Chebyshev flows",
+          "title_status": "source_title",
+          "citation": "Lukáš Gáborik, Sascha Kurz, Giuseppe Mazzuoccolo, Jozef Rajník and Florian Rieg, Definition 21 and Corollary 24.",
+          "identifiers": {},
+          "urls": [
+            "https://arxiv.org/pdf/2510.22234#page=19"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "combinatorics/FIVE_FLOW_LABELS.md",
+              "locator": "A criterion for all cut sizes, comparison with half-flow pairs",
+              "role": "context",
+              "nodes": [
+                "COMB-FIVE-FLOW-MATCHING-ORIENTATION"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Definition 21 and Corollary 24 describe t-flow-pairs and a matching condition for snarks. At t equal to one half the second circulation scaled by one half has the same upper bound on the matching and factor. Theorem 1 here permits larger matching values."
         },
         {
           "id": "REF-COMB-STEFFEN-INTERSECTING",
@@ -1487220,6 +1487484,85 @@
           "dependencies": [],
           "gaps": [],
           "explanation": "Checks the shifts, projection systems, example, cut counts and the integer identity for all partitions in (6).",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/FIVE_FLOW_LABELS.md",
+          "sha256": "2be1e918aed6f7dabf7441bb1670120748b19ebb15924782ebe3184a3c3c1fe3",
+          "role": "proof",
+          "claims": [
+            "COMB-FIVE-FLOW-MATCHING-ORIENTATION",
+            "COMB-FIVE-FLOW-LABEL-DISTANCE",
+            "COMB-FIVE-FLOW-FOUR-TIPS",
+            "COMB-FIVE-FLOW-COVERAGE-LIMIT"
+          ],
+          "dependencies": [
+            "SRC-COMB-FIVE-FLOW-ROUTING",
+            "SRC-COMB-FIVE-FLOW-SEPARATED",
+            "COMB-FIVE-FLOW-LOCAL",
+            "COMB-FIVE-FLOW-NINE"
+          ],
+          "gaps": [
+            "GAP-COMB-TUTTE-FIVE-FLOW",
+            "GAP-COMB-FIVE-FLOW-DENSITY"
+          ],
+          "explanation": "Characterizes cyclically oriented factor feasibility and bounds simultaneous failures by distances between sign labels.",
+          "statements": [
+            {
+              "locator": "Theorem 1 (matching orientation).** One has",
+              "kind": "theorem",
+              "line": 36,
+              "title": "Theorem 1 (matching orientation).** One has",
+              "nodes": [
+                "COMB-FIVE-FLOW-MATCHING-ORIENTATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 2 (separating the labels).** Suppose every cyclic cut",
+              "kind": "theorem",
+              "line": 114,
+              "title": "Theorem 2 (separating the labels).** Suppose every cyclic cut",
+              "nodes": [
+                "COMB-FIVE-FLOW-LABEL-DISTANCE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 3 (six odd cycles).** Let \\(m=3\\) and \\(\\lambda\\ge8\\).",
+              "kind": "theorem",
+              "line": 186,
+              "title": "Theorem 3 (six odd cycles).** Let \\(m=3\\) and \\(\\lambda\\ge8\\).",
+              "nodes": [
+                "COMB-FIVE-FLOW-FOUR-TIPS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 4 (two unsuccessful phases).** There is a simple",
+              "kind": "theorem",
+              "line": 330,
+              "title": "Theorem 4 (two unsuccessful phases).** There is a simple",
+              "nodes": [
+                "COMB-FIVE-FLOW-COVERAGE-LIMIT"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_five_flow_labels.py",
+          "sha256": "c28a48c773ee6e323ea67101b8d8c1e8b57bcf11be70bcd2d56354e5631024e7",
+          "role": "evidence",
+          "claims": [
+            "COMB-FIVE-FLOW-MATCHING-ORIENTATION",
+            "COMB-FIVE-FLOW-LABEL-DISTANCE",
+            "COMB-FIVE-FLOW-FOUR-TIPS",
+            "COMB-FIVE-FLOW-COVERAGE-LIMIT"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Checks the Petersen orientations, word-distance count and the two phases and cyclic connectivity of two 108-vertex examples.",
           "statements": []
         },
         {
