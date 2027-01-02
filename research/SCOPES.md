@@ -130434,6 +130434,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal Sage and PARI checks with geometry.py --all --sample. The independence proof uses specialization at smooth branch fibres and separate sign changes. The enumerator supplies candidates only.
 
+### ARITH-X1020-INTEGRAL-28
+
+[Two X1020 fibres with 28 independent integral points each](arithmetic/x1020-raise/FIBRES.md)
+
+**Exact scope:** At r = −13029/1165 and −2777/8489 the compact X1020 pencil gives elliptic curves over Q of Mordell–Weil rank at least 28 with 28 independent integral witnesses on each global minimal Weierstrass model. The two displayed models have at least 1,422 and 1,426 affine integral points respectively. No saturation or upper bound.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal exact curve, group law, reduction, integral lift and determinant checks. Floating-point heights and ICARM placements play no role in the lower bounds.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

@@ -198677,6 +198677,67 @@
               "locator": "Short trace candidates in the compact Gram matrix"
             }
           ]
+        },
+        {
+          "id": "ARITH-X1020-INTEGRAL-28",
+          "title": "Two X1020 fibres with 28 independent integral points each",
+          "state": "proved",
+          "scope": "At r = −13029/1165 and −2777/8489 the compact X1020 pencil gives elliptic curves over Q of Mordell–Weil rank at least 28 with 28 independent integral witnesses on each global minimal Weierstrass model. The two displayed models have at least 1,422 and 1,426 affine integral points respectively. No saturation or upper bound.",
+          "canonical_source": "arithmetic/x1020-raise/FIBRES.md",
+          "checker": "arithmetic/x1020-raise/fibres.py",
+          "artifact_hash": "sha256:37b1875f386aed972e17fe4881f29c9cd7e7a9e70980537d2f70d27c7257e70e",
+          "evidence": [
+            "arithmetic/x1020/model.json",
+            "arithmetic/x1020-search/verify.py",
+            "arithmetic/x1020-search/score.py",
+            "arithmetic/x1020-search/icarm.py",
+            "arithmetic/x1020-raise/fibres.py",
+            "arithmetic/x1020-raise/fibres.json"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Internal exact curve, group law, reduction, integral lift and determinant checks. Floating-point heights and ICARM placements play no role in the lower bounds.",
+          "sources": [
+            {
+              "path": "arithmetic/x1020-raise/FIBRES.md",
+              "sha256": "090f0eba9cf240a567d02a9df522ba824ccd01231bf8c3bb027cd17f649d374e",
+              "locator": "Two rank-28 lower bounds with integral witnesses on X1020"
+            },
+            {
+              "path": "arithmetic/x1020/model.json",
+              "sha256": "f29f38fc2834875ea883477e2440bced08fd0c112f24947c535c779100f5222f",
+              "locator": "Compact Weierstrass coefficients"
+            },
+            {
+              "path": "arithmetic/x1020-search/verify.py",
+              "sha256": "11fe512e72b4c46223a9535d8b9d3d35a37d4b56a37d9e2d40fc31dc5002d5ef",
+              "locator": "Good reduction and binary independence certificate"
+            },
+            {
+              "path": "arithmetic/x1020-search/score.py",
+              "sha256": "6c4553968562f1bcb57e6018af5a23bf0b973cd7d3e7a6ec50cbcac74a0d213c",
+              "locator": "Homogeneous fibre coefficients"
+            },
+            {
+              "path": "arithmetic/x1020-search/icarm.py",
+              "sha256": "1118d5f0f8d33678fdd5b7cad93047f728a0f50db3eaae862c6ae9896df8dc05",
+              "locator": "Minimal model and size conventions"
+            },
+            {
+              "path": "arithmetic/x1020-raise/fibres.py",
+              "sha256": "37b1875f386aed972e17fe4881f29c9cd7e7a9e70980537d2f70d27c7257e70e",
+              "locator": "Independence, integral lifts, unimodular changes, minimal curves, local signs and size comparisons"
+            },
+            {
+              "path": "arithmetic/x1020-raise/fibres.json",
+              "sha256": "6faec9c9f9a6aba356d52f6192527b69d271ed2a2ac4bbfca3a7a03002f66258",
+              "locator": "Frozen sets of 25 to 28 rational points, integral witnesses, local data and ICARM minima"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -602181,6 +602242,59 @@
           }
         ],
         "evidence_type": "written_proof"
+      },
+      {
+        "id": "SRC-ARITH-X1020-INTEGRAL-DATA",
+        "title": "Integral points and independent sets in the X1020 multi-cover sample",
+        "scope": "127 stored sets pass the good-reduction independence test. On two global minimal models, 711 and 713 distinct integral abscissas give two lifts each. Integer word matrices of determinant 1 and −1 give 28 integral points from the respective certified sets. Size comparisons are contextual.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "finite_exact_computation",
+        "sources": [
+          {
+            "path": "arithmetic/x1020-raise/FIBRES.md",
+            "sha256": "090f0eba9cf240a567d02a9df522ba824ccd01231bf8c3bb027cd17f649d374e",
+            "locator": "Two rank-28 lower bounds with integral witnesses on X1020"
+          },
+          {
+            "path": "arithmetic/x1020/model.json",
+            "sha256": "f29f38fc2834875ea883477e2440bced08fd0c112f24947c535c779100f5222f",
+            "locator": "Compact Weierstrass coefficients"
+          },
+          {
+            "path": "arithmetic/x1020-search/verify.py",
+            "sha256": "11fe512e72b4c46223a9535d8b9d3d35a37d4b56a37d9e2d40fc31dc5002d5ef",
+            "locator": "Good reduction and binary independence certificate"
+          },
+          {
+            "path": "arithmetic/x1020-search/score.py",
+            "sha256": "6c4553968562f1bcb57e6018af5a23bf0b973cd7d3e7a6ec50cbcac74a0d213c",
+            "locator": "Homogeneous fibre coefficients"
+          },
+          {
+            "path": "arithmetic/x1020-search/icarm.py",
+            "sha256": "1118d5f0f8d33678fdd5b7cad93047f728a0f50db3eaae862c6ae9896df8dc05",
+            "locator": "Minimal model and size conventions"
+          },
+          {
+            "path": "arithmetic/x1020-raise/fibres.py",
+            "sha256": "37b1875f386aed972e17fe4881f29c9cd7e7a9e70980537d2f70d27c7257e70e",
+            "locator": "Independence, integral lifts, unimodular changes, minimal curves, local signs and size comparisons"
+          },
+          {
+            "path": "arithmetic/x1020-raise/fibres.json",
+            "sha256": "6faec9c9f9a6aba356d52f6192527b69d271ed2a2ac4bbfca3a7a03002f66258",
+            "locator": "Frozen sets of 25 to 28 rational points, integral witnesses, local data and ICARM minima"
+          },
+          {
+            "path": "arithmetic/x1020-raise/sizes.csv",
+            "sha256": "c01159b1f3a68bbf839a0544bc52e9da986eafc17124b3ced3b98c1843913630",
+            "locator": "Numerical sizes and places at the attained lower bounds against the 2 January 2027 ICARM snapshot"
+          }
+        ]
       }
     ],
     "implications": [
@@ -923253,6 +923367,21 @@
           "locator": "Is 27 a record? and What would length 26 require?"
         },
         "assessment": "The conversion matches length 27. Each length-26 obstruction has its own support, fixed-subcode or symmetry hypotheses."
+      },
+      {
+        "id": "RULE-ARITH-X1020-INTEGRAL-28",
+        "premises": [
+          "ARITH-X1020-ALTERNATE-FIBRATION",
+          "SRC-ARITH-X1020-INTEGRAL-DATA"
+        ],
+        "conclusion": "ARITH-X1020-INTEGRAL-28",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/x1020-raise/FIBRES.md",
+          "sha256": "090f0eba9cf240a567d02a9df522ba824ccd01231bf8c3bb027cd17f649d374e",
+          "locator": "Two rank-28 lower bounds with integral witnesses on X1020"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1089819,7 +1089948,7 @@
         {
           "id": "REF-ARITH-ICARM-X1020-SIZE",
           "title": "Elliptic Curve Rank Leaderboard",
-          "citation": "ICARM, NSF DMS 2425401. Overall size records in the 1 January 2027 database, with verifier and placement source at 3a00184c9531346e15c31a33354174ab60c9eb1d.",
+          "citation": "ICARM, NSF DMS 2425401. Overall size records in the 1 and 2 January 2027 database snapshots, with verifier and placement source at 3a00184c9531346e15c31a33354174ab60c9eb1d.",
           "urls": [
             "https://elliptic-rank.icarm.cloud/database.json",
             "https://elliptic-rank.icarm.cloud/curve/8519",
@@ -1089832,7 +1089961,7 @@
           "resource_type": "database",
           "verification": "source_read",
           "title_status": "source_title",
-          "verification_basis": "Compared all 9,449 entries by rank threshold. Checked the metric definitions and four example rows. This supplies context only.",
+          "verification_basis": "Compared all 9,449 entries by rank threshold. Checked the metric definitions and four example rows. This supplies context only. The 2 January comparison checks 127 further curves against 9,456 entries using the same definitions.",
           "local_sources": [],
           "uses": [
             {
@@ -1089842,6 +1089971,15 @@
               "nodes": [
                 "ARITH-X1020-SPECIALIZATION-SEARCH",
                 "SRC-ARITH-X1020-SPECIALIZATION-DATA"
+              ]
+            },
+            {
+              "path": "arithmetic/x1020-raise/FIBRES.md",
+              "locator": "Search sample and ICARM comparison",
+              "role": "context",
+              "nodes": [
+                "ARITH-X1020-INTEGRAL-28",
+                "SRC-ARITH-X1020-INTEGRAL-DATA"
               ]
             }
           ]
@@ -1491594,6 +1491732,45 @@
           "gaps": [],
           "explanation": "Point pairing checks of the 52- and 54-point tables and all legal five-mark candidates for the 27 punctured cores.",
           "statements": []
+        },
+        {
+          "path": "arithmetic/x1020-raise/FIBRES.md",
+          "sha256": "090f0eba9cf240a567d02a9df522ba824ccd01231bf8c3bb027cd17f649d374e",
+          "role": "proof",
+          "claims": [
+            "ARITH-X1020-INTEGRAL-28",
+            "SRC-ARITH-X1020-INTEGRAL-DATA"
+          ],
+          "dependencies": [
+            "ARITH-X1020-ALTERNATE-FIBRATION"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Two rank-28 lower bounds with integral witnesses on X1020."
+        },
+        {
+          "path": "arithmetic/x1020-raise/fibres.py",
+          "sha256": "37b1875f386aed972e17fe4881f29c9cd7e7a9e70980537d2f70d27c7257e70e",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X1020-INTEGRAL-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Independence, integral lifts, unimodular changes, minimal curves, local signs and size comparisons."
+        },
+        {
+          "path": "arithmetic/x1020-raise/fibres.json",
+          "sha256": "6faec9c9f9a6aba356d52f6192527b69d271ed2a2ac4bbfca3a7a03002f66258",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X1020-INTEGRAL-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Frozen sets of 25 to 28 rational points, integral witnesses, local data and ICARM minima."
         }
       ]
     },
