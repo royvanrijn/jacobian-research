@@ -2,6 +2,8 @@
 
 [Review PDF](hypercube-general-position.pdf) · [LaTeX source](main.tex) · [Edition and checksums](metadata.json) · [Bent enumeration](bent.cpp) · [Cube arithmetic](intervals.py) · [Separating-code checks](../../research/combinatorics/replay/check_separating.py)
 
+[Hexagon form draft](HEXAGON.txt) · [Source ZIP for review](source.zip)
+
 **Ready for mathematical review.** Theorem 2 gives the common
 composition argument. The same codeword can serve as source and
 target because its block counts are fixed. The following results
@@ -19,6 +21,31 @@ Theorems 14 and 16 concern the deletion calculation, even with exact
 common-type counts. The unrestricted exponent, efficient deterministic
 constructions and global priority remain unsettled here. No submission
 or deposit has been made.
+
+## Hexagon files
+
+The ZIP contains a standalone `main.tex` with its bibliography. After
+extracting it, run the two commands below from the extraction directory.
+
+~~~sh
+python3 anc/intervals.py < anc/bent.log
+python3 anc/check_separating.py
+~~~
+
+The log is the standard output of the [C++20 enumerator](https://github.com/royvanrijn/jacobian-research/blob/a5cde85f008bda298ba8571c3f0d7a50aedc3d0e/unpublished/hypercube-general-position/bent.cpp)
+for this edition. It contains 198 distance rows and 27 ordered triple
+counts. The first command checks those inputs against the printed
+tables, computes the remaining 98 entries and verifies both subdivision
+certificates. The second checks the separating-code calculations.
+The generator is linked in the public comments because Hexagon does
+not accept C++ in `anc/`. To reproduce the log, use the compilation
+command below and redirect the executable’s standard output to a
+separate file for comparison with `anc/bent.log`.
+
+On 2 January 2027 the full enumeration and both Python checks passed
+locally. A clean extraction reproduced the 17-page PDF byte for byte
+with the recorded build command. Both extracted checks reproduced the
+outputs of the local runs byte for byte. This was an internal replay.
 
 ## Standalone build and replay
 

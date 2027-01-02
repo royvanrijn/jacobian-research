@@ -1,0 +1,66 @@
+HEXAGON   /   FORM DRAFT                                      Roy van Rijn
+https://hexagonmath.org/submit
+
+01   THE WORK
+
+Title
+Weighted probabilistic constructions for separating codes and general position in the hypercube
+
+Abstract
+A binary word lies between two others in the hypercube precisely when it can be assembled by copying one of their bits at each position. We exploit this connection with frameproof codes by sampling blocks with fixed counts. The counts let us assign different weights to a target and the words supplying its symbols. For general position sets we obtain a lower limit above $0.21368717814$ bits per coordinate using shortened bent functions and two unions of Hamming spheres. For ternary four-frameproof codes we obtain a lower limit above $0.05515468$ trits per coordinate. We also determine the leading coefficient of the optimized deletion bound for separating two groups of sizes $s$ and $\ell$ as $s$ grows with the alphabet and $\ell$ fixed. For every block length $n=o(s)$ this coefficient equals the one-coordinate coefficient, even with arbitrary dependence inside each block.
+
+Author comments   ·   optional and public
+17 pages. The ancillary files contain two Python checkers and the enumeration data for the length-63 construction. From the extracted source directory, run python3 anc/intervals.py < anc/bent.log and python3 anc/check_separating.py. The C++20 program that generated the data is available at https://github.com/royvanrijn/jacobian-research/blob/a5cde85f008bda298ba8571c3f0d7a50aedc3d0e/unpublished/hypercube-general-position/bent.cpp
+
+Primary subject
+math.CO — Combinatorics
+
+Tags
+separating codes, frameproof codes, general position, hypercube, bent functions, constant composition
+
+Cross-list subject
+cs.IT — Information Theory
+
+MSC2020 classifications
+94B65, 05D40, 05C12
+
+arXiv identifier
+Leave empty unless a matching arXiv record exists.
+
+02   CONTRIBUTORS
+
+Submitting contributor
+Roy van Rijn
+ORCID 0009-0000-2808-0645
+Affiliation optional. No affiliation is listed in the paper.
+
+Text origin   ·   proposed for contributor confirmation
+Primarily AI-generated
+
+Human understanding   ·   contributor to select
+Choose according to what a human has actually checked and understood at submission. The internal checks do not establish human understanding.
+
+Provenance statement   ·   optional
+OpenAI ChatGPT assisted with mathematical arguments, literature checks, exposition, proof review and verification code. The C++20 enumeration generated the distance and triple counts. Python checked the resulting tables, the rational bounds and both subdivision certificates. OpenAI Codex reran the checks and tested the source archive.
+
+03   TOOLS USED
+
+OpenAI                   ChatGPT
+OpenAI                   Codex
+Python Software Foundation   Python 3.12.3
+GNU Project              GCC 13.3.0 (g++, C++20)
+
+04   FORMALIZATION
+
+Leave empty. No formalization is claimed.
+
+05   FILES AND LICENSE
+
+Source ZIP               source.zip
+Entry point              main.tex (pdfLaTeX, inline bibliography)
+AI provenance files      None supplied
+Proposed license         CC BY 4.0, subject to contributor approval for all files
+
+FINAL REVIEW   /   NOT FOR THE PUBLIC COMMENTS
+
+The text and human-understanding declarations, license, distribution rights and the assessments of correctness, mathematical interest and citation diligence are the contributor’s decisions. Check the preview and the ancillary file list before submitting.

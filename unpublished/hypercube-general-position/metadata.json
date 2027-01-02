@@ -10,6 +10,16 @@
   "catalogued_on": "2027-01-01",
   "source": "main.tex",
   "pdf": "hypercube-general-position.pdf",
+  "source_bundle": "source.zip",
+  "source_bundle_members": {
+    "main.tex": "main.tex",
+    "intervals.py": "anc/intervals.py"
+  },
+  "ancillary_sha256": {
+    "anc/intervals.py": "875e493b8207d1d42355baea6e7e1f9cb69c9d77bcfaf62affe693c4482e6bcf",
+    "anc/bent.log": "337732553fde4da88c068f3509fe1ddad1043a4dafe7f4a1df1feb00e3570ab3",
+    "anc/check_separating.py": "ddacfe4f76e14546f785888627fcea6a79eb19e206856a5bd1e090827c5dfdff"
+  },
   "build": "SOURCE_DATE_EPOCH=1798761600 FORCE_SOURCE_DATE=1 latexmk -pdf -jobname=hypercube-general-position -interaction=nonstopmode -halt-on-error main.tex",
   "abstract": "A binary word lies between two others in the hypercube precisely when\nit can be assembled by copying one of their bits at each position.\nWe exploit this connection with frameproof codes by sampling blocks\nwith fixed counts. The counts let us assign different weights to a target\nand the words supplying its symbols. For general position\nsets we obtain a lower limit above $0.21368717814$ bits per coordinate\nusing shortened bent functions and two unions of Hamming spheres.\nFor ternary four-frameproof codes we obtain a lower limit above\n$0.05515468$ trits per coordinate. We also determine the leading\ncoefficient of the optimized deletion bound for separating two groups\nof sizes $s$ and $\\ell$ as $s$ grows with the alphabet and $\\ell$\nfixed. For every block length $n=o(s)$ this coefficient equals the\none-coordinate coefficient, even with arbitrary dependence inside\neach block.",
   "abstract_format": "latex",
@@ -20,7 +30,8 @@
       "main.tex": "d002f2f9f264bb0f24abb72a2fe360fb1ccfa07f8bd94c2bfa55a05107f295de",
       "hypercube-general-position.pdf": "ba37aa13be8950e93641012198ad972eade14fa059c34612c78079552f617efb",
       "bent.cpp": "dda8d86741fb182a94aa30b42cd68887edd992694435a5f1b9950d47bbfa16f0",
-      "intervals.py": "875e493b8207d1d42355baea6e7e1f9cb69c9d77bcfaf62affe693c4482e6bcf"
+      "intervals.py": "875e493b8207d1d42355baea6e7e1f9cb69c9d77bcfaf62affe693c4482e6bcf",
+      "source.zip": "da0692babaf7724885d2b99e769d4a7151be1f11b421ceeea81506881a79c17a"
     },
     "limits": "The two cube implementations share the mathematical reductions. PDF-only blind reading is outstanding. No independent external replay, formal verification, external review, global priority claim, submission or deposit."
   },

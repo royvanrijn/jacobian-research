@@ -1489525,6 +1489525,28 @@
           ]
         },
         {
+          "path": "../unpublished/hypercube-general-position/source.zip",
+          "sha256": "da0692babaf7724885d2b99e769d4a7151be1f11b421ceeea81506881a79c17a",
+          "role": "manuscript",
+          "claims": [
+            "COMB-CUBE-BENT",
+            "COMB-CUBE-RATE",
+            "COMB-SEPARATING-RATES"
+          ],
+          "dependencies": [
+            "COMB-CUBE-DELETION",
+            "COMB-CUBE-PROFILE-FORMULA",
+            "SRC-COMB-CUBE-PROFILES",
+            "COMB-CUBE-COMPOSITIONS",
+            "COMB-CUBE-SHORT-SIDES",
+            "SRC-COMB-CUBE-BENT-ENUMERATION",
+            "SRC-COMB-CUBE-BENT-RATIO"
+          ],
+          "gaps": [],
+          "explanation": "Standalone pdfLaTeX source, two Python checkers and 225 rows of enumeration data for the review edition.",
+          "statements": []
+        },
+        {
           "path": "../unpublished/hypercube-general-position/hypercube-general-position.pdf",
           "sha256": "ba37aa13be8950e93641012198ad972eade14fa059c34612c78079552f617efb",
           "role": "manuscript",
@@ -1489547,8 +1489569,22 @@
           "statements": []
         },
         {
+          "path": "../unpublished/hypercube-general-position/HEXAGON.txt",
+          "sha256": "f0f04f3bb3e0fa03f76f1f85e5f763c4c9e355b9d2f14e68618d4bc83c3a29e6",
+          "role": "documentation",
+          "claims": [
+            "COMB-CUBE-BENT",
+            "COMB-CUBE-RATE",
+            "COMB-SEPARATING-RATES"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Proposed Hexagon fields, software, disclosures and supplement instructions for the review edition.",
+          "statements": []
+        },
+        {
           "path": "../unpublished/hypercube-general-position/README.md",
-          "sha256": "ba41dc6558e556b80431b4fdfe339d973f008a41abd857c5dacbcc48d115e768",
+          "sha256": "0df0eb2346a816345849523e3712ee3f3342e9cb6dd133d2587db73774a39dfb",
           "role": "documentation",
           "claims": [
             "COMB-CUBE-BENT",
@@ -1489562,7 +1489598,7 @@
         },
         {
           "path": "../unpublished/hypercube-general-position/metadata.json",
-          "sha256": "1c5670adfbb478f58fa04f1c3fb5f5a0007a888f0f73259ea350c0e8034e2186",
+          "sha256": "bb4a7346bd54fc85bf14caee6c30cac52ba3271e33db481ec338d63d4308f184",
           "role": "documentation",
           "claims": [
             "COMB-CUBE-BENT",
