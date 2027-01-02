@@ -6,7 +6,7 @@ This index maps the retained current research and paper sources to graph stateme
 
 Generated navigation, tooling guides and immutable deposited archives are excluded from this current-source inventory. Archived publication integrity is checked separately.
 
-**Inventory:** 12048/12048 documents; 13802 explicit source declarations indexed. Current mappings pass.
+**Inventory:** 12051/12051 documents; 13802 explicit source declarations indexed. Current mappings pass.
 
 [Dependency graph](DEPENDENCIES.md) · [Exact scopes](SCOPES.md) · [Maintenance guide](DEPENDENCY_GUIDE.md)
 
@@ -3804,10 +3804,13 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [arithmetic/verify_zheng_periods.py](arithmetic/verify_zheng_periods.py) | evidence | 0 | ARITH-ZHENG-PERIOD-FIELDS, ARITH-ZHENG-PERIOD-COORDINATES, ARITH-ZHENG-PERIOD-VALUES, VERIFY-ARITH-ZHENG-PERIODS | Finite rational checks of the Euler vectors, cancelled lists, two series intervals and non-CM test. No numerical inference of independence. |
 | [arithmetic/verify_zheng_quartic.py](arithmetic/verify_zheng_quartic.py) | evidence | 0 | ARITH-ZHENG-FROBENIUS, ARITH-ZHENG-SEPARATION, VERIFY-ARITH-ZHENG-QUARTIC | Exact Artin–Hasse walk sums, small-field counts, Newton and cyclotomic checks, separation at 37 and the first four sequence terms. |
 | [arithmetic/x1020-raise/FIBRES.md](arithmetic/x1020-raise/FIBRES.md) | proof | 0 | ARITH-X1020-INTEGRAL-28, SRC-ARITH-X1020-INTEGRAL-DATA | Two rank-28 lower bounds with integral witnesses on X1020. |
+| [arithmetic/x1020-raise/INTEGRAL.md](arithmetic/x1020-raise/INTEGRAL.md) | proof | 0 | ARITH-X1020-MANY-INTEGRAL, SRC-ARITH-X1020-MANY-INTEGRAL-DATA | Six X1020 fibres with more than 6,000 integral points each. |
 | [arithmetic/x1020-raise/README.md](arithmetic/x1020-raise/README.md) | proof | 0 | ARITH-X1020-BASE-CHANGES, SRC-ARITH-X1020-BASE-CHANGE-DATA | Rank-raising base changes of X1020. |
 | [arithmetic/x1020-raise/fibres.json](arithmetic/x1020-raise/fibres.json) | evidence | 0 | SRC-ARITH-X1020-INTEGRAL-DATA | Frozen sets of 25 to 28 rational points, integral witnesses, local data and ICARM minima. |
 | [arithmetic/x1020-raise/fibres.py](arithmetic/x1020-raise/fibres.py) | evidence | 0 | SRC-ARITH-X1020-INTEGRAL-DATA | Independence, integral lifts, unimodular changes, minimal curves, local signs and size comparisons. |
 | [arithmetic/x1020-raise/geometry.py](arithmetic/x1020-raise/geometry.py) | evidence | 0 | SRC-ARITH-X1020-BASE-CHANGE-DATA | Exact identities, rational conic points, disjoint branch pairs, infinite-order tests and specialization certificates. |
+| [arithmetic/x1020-raise/integral.json](arithmetic/x1020-raise/integral.json) | evidence | 0 | SRC-ARITH-X1020-MANY-INTEGRAL-DATA | Six minimal models, distinct abscissas and independent rational point sets. |
+| [arithmetic/x1020-raise/integral.py](arithmetic/x1020-raise/integral.py) | evidence | 0 | SRC-ARITH-X1020-MANY-INTEGRAL-DATA | Exact minimality, integer lifts and rational point ranks. |
 | [arithmetic/x1020-raise/traces.cpp](arithmetic/x1020-raise/traces.cpp) | evidence | 0 | SRC-ARITH-X1020-BASE-CHANGE-DATA | Short trace candidates in the compact Gram matrix. |
 | [arithmetic/x1020-search/README.md](arithmetic/x1020-search/README.md) | proof | 0 | ARITH-X1020-SPECIALIZATION-SEARCH, ARITH-X1020-ANALYTIC-GRH, SRC-ARITH-X1020-SPECIALIZATION-DATA, SRC-ARITH-X1020-ANALYTIC-DATA | Rational point certificates, ICARM size comparison, bounded search and conditional analytic bounds. |
 | [arithmetic/x1020-search/analytic.json](arithmetic/x1020-search/analytic.json) | evidence | 0 | SRC-ARITH-X1020-ANALYTIC-DATA | Conductors, test windows, coefficients, prime block digests and interval enclosures. |

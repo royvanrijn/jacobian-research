@@ -198738,6 +198738,55 @@
               "locator": "Frozen sets of 25 to 28 rational points, integral witnesses, local data and ICARM minima"
             }
           ]
+        },
+        {
+          "id": "ARITH-X1020-MANY-INTEGRAL",
+          "title": "Six fibres of X1020 with more than 6,000 integral points each",
+          "state": "proved",
+          "scope": "The compact fibres at −198/5, −5713/2297, −25/26, −13/2, −85/54 and −1585/254 have at least 8788, 7912, 7774, 7286, 6742 and 6588 affine integral points respectively on global minimal models. Both signs count. The respective rational rank lower bounds are 24, 26, 22, 18, 22 and 24. No completeness or record claim.",
+          "canonical_source": "arithmetic/x1020-raise/INTEGRAL.md",
+          "checker": "arithmetic/x1020-raise/integral.py",
+          "artifact_hash": "sha256:8a9adf179f1c9945b3c53ebf1e3643fa4989ed4d1e11635c3fff61880860b10f",
+          "evidence": [
+            "arithmetic/x1020/model.json",
+            "arithmetic/x1020-search/verify.py",
+            "arithmetic/x1020-raise/integral.py",
+            "arithmetic/x1020-raise/integral.json"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Internal exact model, minimality, point, and finite reduction checks. Numerical enumeration does not enter the proof.",
+          "sources": [
+            {
+              "path": "arithmetic/x1020-raise/INTEGRAL.md",
+              "sha256": "45fc068c09db68c52a128dfe4967bfbc8e1b29a896f71822eaf999ec7b3945ef",
+              "locator": "Six X1020 fibres with more than 6,000 integral points each"
+            },
+            {
+              "path": "arithmetic/x1020/model.json",
+              "sha256": "f29f38fc2834875ea883477e2440bced08fd0c112f24947c535c779100f5222f",
+              "locator": "Compact Weierstrass coefficients"
+            },
+            {
+              "path": "arithmetic/x1020-search/verify.py",
+              "sha256": "11fe512e72b4c46223a9535d8b9d3d35a37d4b56a37d9e2d40fc31dc5002d5ef",
+              "locator": "Good reduction and binary independence certificate"
+            },
+            {
+              "path": "arithmetic/x1020-raise/integral.py",
+              "sha256": "8a9adf179f1c9945b3c53ebf1e3643fa4989ed4d1e11635c3fff61880860b10f",
+              "locator": "Exact minimality, integer lifts and rational point ranks"
+            },
+            {
+              "path": "arithmetic/x1020-raise/integral.json",
+              "sha256": "0627c1d658c7784e3c19b307ab53d46006821f29e8e85465c602dc3ed303b6d3",
+              "locator": "Six minimal models, distinct abscissas and independent rational point sets"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -602295,6 +602344,44 @@
             "locator": "Numerical sizes and places at the attained lower bounds against the 2 January 2027 ICARM snapshot"
           }
         ]
+      },
+      {
+        "id": "SRC-ARITH-X1020-MANY-INTEGRAL-DATA",
+        "title": "Integer lifts on six minimal X1020 models",
+        "scope": "Six lists of distinct abscissas on minimal models each have two distinct integral lifts per entry. The separate rational point sets have full binary reduction rank and a good prime with odd group order.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "finite_exact_computation",
+        "sources": [
+          {
+            "path": "arithmetic/x1020-raise/INTEGRAL.md",
+            "sha256": "45fc068c09db68c52a128dfe4967bfbc8e1b29a896f71822eaf999ec7b3945ef",
+            "locator": "Six X1020 fibres with more than 6,000 integral points each"
+          },
+          {
+            "path": "arithmetic/x1020/model.json",
+            "sha256": "f29f38fc2834875ea883477e2440bced08fd0c112f24947c535c779100f5222f",
+            "locator": "Compact Weierstrass coefficients"
+          },
+          {
+            "path": "arithmetic/x1020-search/verify.py",
+            "sha256": "11fe512e72b4c46223a9535d8b9d3d35a37d4b56a37d9e2d40fc31dc5002d5ef",
+            "locator": "Good reduction and binary independence certificate"
+          },
+          {
+            "path": "arithmetic/x1020-raise/integral.py",
+            "sha256": "8a9adf179f1c9945b3c53ebf1e3643fa4989ed4d1e11635c3fff61880860b10f",
+            "locator": "Exact minimality, integer lifts and rational point ranks"
+          },
+          {
+            "path": "arithmetic/x1020-raise/integral.json",
+            "sha256": "0627c1d658c7784e3c19b307ab53d46006821f29e8e85465c602dc3ed303b6d3",
+            "locator": "Six minimal models, distinct abscissas and independent rational point sets"
+          }
+        ]
       }
     ],
     "implications": [
@@ -923382,6 +923469,21 @@
           "locator": "Two rank-28 lower bounds with integral witnesses on X1020"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "RULE-ARITH-X1020-MANY-INTEGRAL",
+        "premises": [
+          "ARITH-X1020-ALTERNATE-FIBRATION",
+          "SRC-ARITH-X1020-MANY-INTEGRAL-DATA"
+        ],
+        "conclusion": "ARITH-X1020-MANY-INTEGRAL",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/x1020-raise/INTEGRAL.md",
+          "sha256": "45fc068c09db68c52a128dfe4967bfbc8e1b29a896f71822eaf999ec7b3945ef",
+          "locator": "Six X1020 fibres with more than 6,000 integral points each"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1090179,6 +1090281,30 @@
               ]
             }
           ]
+        },
+        {
+          "id": "REF-ARITH-ELKIES-OWR-INTEGRAL",
+          "title": "Elliptic curves and surfaces of high rank, I, II, III",
+          "citation": "Noam D. Elkies, Oberwolfach Report 34/2007, PDF page 48.",
+          "urls": [
+            "https://publications.mfo.de/bitstream/handle/mfo/3020/OWR_2007_34.pdf?isAllowed=y&sequence=1"
+          ],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/x1020-raise/INTEGRAL.md",
+              "locator": "Six X1020 fibres with more than 6,000 integral points each",
+              "role": "context",
+              "nodes": [
+                "ARITH-X1020-MANY-INTEGRAL",
+                "SRC-ARITH-X1020-MANY-INTEGRAL-DATA"
+              ]
+            }
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "title_status": "source_title",
+          "verification_basis": "Read the concluding discussion of integral points, including the lower bound of 2810 pairs on a minimal model. Historical context only."
         }
       ],
       "internal_citations": [
@@ -1491807,6 +1491933,45 @@
           "gaps": [],
           "statements": [],
           "explanation": "Frozen sets of 25 to 28 rational points, integral witnesses, local data and ICARM minima."
+        },
+        {
+          "path": "arithmetic/x1020-raise/INTEGRAL.md",
+          "sha256": "45fc068c09db68c52a128dfe4967bfbc8e1b29a896f71822eaf999ec7b3945ef",
+          "role": "proof",
+          "claims": [
+            "ARITH-X1020-MANY-INTEGRAL",
+            "SRC-ARITH-X1020-MANY-INTEGRAL-DATA"
+          ],
+          "dependencies": [
+            "ARITH-X1020-ALTERNATE-FIBRATION"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Six X1020 fibres with more than 6,000 integral points each."
+        },
+        {
+          "path": "arithmetic/x1020-raise/integral.py",
+          "sha256": "8a9adf179f1c9945b3c53ebf1e3643fa4989ed4d1e11635c3fff61880860b10f",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X1020-MANY-INTEGRAL-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact minimality, integer lifts and rational point ranks."
+        },
+        {
+          "path": "arithmetic/x1020-raise/integral.json",
+          "sha256": "0627c1d658c7784e3c19b307ab53d46006821f29e8e85465c602dc3ed303b6d3",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-X1020-MANY-INTEGRAL-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Six minimal models, distinct abscissas and independent rational point sets."
         }
       ]
     },

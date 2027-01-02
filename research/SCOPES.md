@@ -130448,6 +130448,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal exact curve, group law, reduction, integral lift and determinant checks. Floating-point heights and ICARM placements play no role in the lower bounds.
 
+### ARITH-X1020-MANY-INTEGRAL
+
+[Six fibres of X1020 with more than 6,000 integral points each](arithmetic/x1020-raise/INTEGRAL.md)
+
+**Exact scope:** The compact fibres at −198/5, −5713/2297, −25/26, −13/2, −85/54 and −1585/254 have at least 8788, 7912, 7774, 7286, 6742 and 6588 affine integral points respectively on global minimal models. Both signs count. The respective rational rank lower bounds are 24, 26, 22, 18, 22 and 24. No completeness or record claim.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal exact model, minimality, point, and finite reduction checks. Numerical enumeration does not enter the proof.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
