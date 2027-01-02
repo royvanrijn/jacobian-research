@@ -198787,6 +198787,43 @@
               "locator": "Six minimal models, distinct abscissas and independent rational point sets"
             }
           ]
+        },
+        {
+          "id": "ARITH-ICARM-8073-INTEGRAL",
+          "title": "At least 17,938 affine integral points on ICARM curve 8073",
+          "state": "proved",
+          "scope": "The displayed global minimal model of ICARM curve 8073 has at least 17,938 distinct affine integral points. No completeness or record claim.",
+          "canonical_source": "arithmetic/icarm-integral/README.md",
+          "checker": "arithmetic/icarm-integral/check.py",
+          "artifact_hash": "sha256:b2ca909797622869c414c3e65352245bee50a2250a618d959314ba6192460687",
+          "evidence": [
+            "arithmetic/icarm-integral/check.py",
+            "arithmetic/icarm-integral/abscissas.json"
+          ],
+          "proof_type": "written+exact_certificate",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Internal integer verification of the lower bound. No rank computation, numerical search or database completeness is needed for the proof.",
+          "sources": [
+            {
+              "path": "arithmetic/icarm-integral/README.md",
+              "sha256": "823f67dd3cd653fc5aa2a00a61c3e290995bda7f0502d34bbee4fb2541161f0e",
+              "locator": "At least 17,938 integral points on ICARM curve 8073"
+            },
+            {
+              "path": "arithmetic/icarm-integral/check.py",
+              "sha256": "b2ca909797622869c414c3e65352245bee50a2250a618d959314ba6192460687",
+              "locator": "Direct verification of coprime invariants and the two lifts of each abscissa"
+            },
+            {
+              "path": "arithmetic/icarm-integral/abscissas.json",
+              "sha256": "62f525a991c5b466d8c426ef03be41e8845c5707005ee853f1413f99e0b7eaea",
+              "locator": "8969 distinct integer abscissas"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -602382,6 +602419,34 @@
             "locator": "Six minimal models, distinct abscissas and independent rational point sets"
           }
         ]
+      },
+      {
+        "id": "SRC-ARITH-ICARM-8073-INTEGRAL-DATA",
+        "title": "Two integral lifts for each of 8969 abscissas",
+        "scope": "For the displayed Weierstrass equation the invariants are coprime, the discriminant is nonzero and both distinct integer lifts pass substitution at each listed integer abscissa.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "finite_exact_computation",
+        "sources": [
+          {
+            "path": "arithmetic/icarm-integral/README.md",
+            "sha256": "823f67dd3cd653fc5aa2a00a61c3e290995bda7f0502d34bbee4fb2541161f0e",
+            "locator": "At least 17,938 integral points on ICARM curve 8073"
+          },
+          {
+            "path": "arithmetic/icarm-integral/check.py",
+            "sha256": "b2ca909797622869c414c3e65352245bee50a2250a618d959314ba6192460687",
+            "locator": "Direct verification of coprime invariants and the two lifts of each abscissa"
+          },
+          {
+            "path": "arithmetic/icarm-integral/abscissas.json",
+            "sha256": "62f525a991c5b466d8c426ef03be41e8845c5707005ee853f1413f99e0b7eaea",
+            "locator": "8969 distinct integer abscissas"
+          }
+        ]
       }
     ],
     "implications": [
@@ -923484,6 +923549,20 @@
           "locator": "Six X1020 fibres with more than 6,000 integral points each"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "RULE-ARITH-ICARM-8073-INTEGRAL",
+        "premises": [
+          "SRC-ARITH-ICARM-8073-INTEGRAL-DATA"
+        ],
+        "conclusion": "ARITH-ICARM-8073-INTEGRAL",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/icarm-integral/README.md",
+          "sha256": "823f67dd3cd653fc5aa2a00a61c3e290995bda7f0502d34bbee4fb2541161f0e",
+          "locator": "At least 17,938 integral points on ICARM curve 8073"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1090305,6 +1090384,30 @@
           "verification": "source_read",
           "title_status": "source_title",
           "verification_basis": "Read the concluding discussion of integral points, including the lower bound of 2810 pairs on a minimal model. Historical context only."
+        },
+        {
+          "id": "REF-ARITH-ICARM-8073",
+          "title": "curve #8073 (rank ≥ 25) — Elliptic Curve Rank Leaderboard",
+          "citation": "ICARM, entry 8073 submitted by FNacc, 24 November 2026.",
+          "urls": [
+            "https://elliptic-rank.icarm.cloud/curve/8073"
+          ],
+          "resource_type": "database",
+          "uses": [
+            {
+              "path": "arithmetic/icarm-integral/README.md",
+              "locator": "At least 17,938 integral points on ICARM curve 8073",
+              "role": "context",
+              "nodes": [
+                "ARITH-ICARM-8073-INTEGRAL",
+                "SRC-ARITH-ICARM-8073-INTEGRAL-DATA"
+              ]
+            }
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "title_status": "source_title",
+          "verification_basis": "Read the equation, coefficients, submitter and date, and checked the coefficients against the database. The point count comes from the present certificate."
         }
       ],
       "internal_citations": [
@@ -1492010,6 +1492113,43 @@
           "gaps": [],
           "statements": [],
           "explanation": "Six minimal models, distinct abscissas and independent rational point sets."
+        },
+        {
+          "path": "arithmetic/icarm-integral/README.md",
+          "sha256": "823f67dd3cd653fc5aa2a00a61c3e290995bda7f0502d34bbee4fb2541161f0e",
+          "role": "proof",
+          "claims": [
+            "ARITH-ICARM-8073-INTEGRAL",
+            "SRC-ARITH-ICARM-8073-INTEGRAL-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "At least 17,938 integral points on ICARM curve 8073."
+        },
+        {
+          "path": "arithmetic/icarm-integral/check.py",
+          "sha256": "b2ca909797622869c414c3e65352245bee50a2250a618d959314ba6192460687",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-ICARM-8073-INTEGRAL-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Direct verification of coprime invariants and the two lifts of each abscissa."
+        },
+        {
+          "path": "arithmetic/icarm-integral/abscissas.json",
+          "sha256": "62f525a991c5b466d8c426ef03be41e8845c5707005ee853f1413f99e0b7eaea",
+          "role": "evidence",
+          "claims": [
+            "SRC-ARITH-ICARM-8073-INTEGRAL-DATA"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "8969 distinct integer abscissas."
         }
       ]
     },

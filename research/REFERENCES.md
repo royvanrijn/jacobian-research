@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 3650 cited resources; 1360 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 3651 cited resources; 1360 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-357 scoped comparisons name 975 DAG nodes, including 454 of 9491 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+357 scoped comparisons name 975 DAG nodes, including 454 of 9492 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -1159,6 +1159,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Crosscap numbers and the Jones polynomial](https://doi.org/10.1016/j.aim.2015.09.017) | paper | source_read | [meridional-rank/representations/sources/kalfagianni-lee-crosscaps-1408.4493v3.pdf](meridional-rank/representations/sources/kalfagianni-lee-crosscaps-1408.4493v3.pdf) :: Theorem1.1 and scoped Menasco diagram criterion,printedpp1-2 | 1 uses; EXT-KL-CROSSCAP-BOUND |
 | [Cube-full numbers with a powerful neighbour up to 10^31: an exhaustive search for Erdős problems #366, #364 and #137](https://doi.org/10.5281/zenodo.25139770) | preprint | source_read | not retained; citation/application boundary recorded | 1 uses; GAP-ARITH-ERDOS137-WIDTH-THREE-EXISTENCE, GAP-ARITH-ERDOS366-POWERFUL-BEFORE-CUBEFULL |
 | [Cubic points on cubic curves and the Brauer–Manin obstruction on K3 surfaces](https://arxiv.org/pdf/0708.2752) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-ABC-COHERENT-NORM-DIAGONAL-CUBIC-LINE-AND-CLASS-SUM, ARITH-ABC-UNIT-NORM-HERON-IRREDUCIBILITY-ON-PRIME-LINE-SLICES, ARITH-FERMAT-CUBIC-RANK-GROWTH-IN-REFLECTED-PRIME-PROGRESSION-FIELDS |
+| [curve #8073 (rank ≥ 25) — Elliptic Curve Rank Leaderboard](https://elliptic-rank.icarm.cloud/curve/8073) | database | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ICARM-8073-INTEGRAL, SRC-ARITH-ICARM-8073-INTEGRAL-DATA |
 | [Curve counting on abelian surfaces and threefolds](https://arxiv.org/pdf/1506.00841#page=79) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-OBERDIECK-RANKS, EXT-ARITH-GW-BOPY |
 | [Curve periods, approximation and subspace theorem](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Transcendence/CurvePeriods/ApproximationAndSubspace.lean#L60-L65) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-COLLATZ-PERIOD-FIXED-FORMS, ARITH-COLLATZ-PERIOD-MINIMUM, EXT-ARITH-CURVE-PERIOD-EXPONENT, EXT-ARITH-CURVE-PERIOD-SUBSPACE |
 | [Curves of genus 2 covering elliptic curves](https://www.queensu.ca/academia/kani/sites/acadkaniwww/files/uploaded_files/Papers/FreyKani1989.pdf#page=2) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-HECKE-KUMMER-OPTIMAL-GLUING, ARITH-LONG-SEXTIC-NEIGHBOURS |

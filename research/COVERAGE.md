@@ -6,7 +6,7 @@ This index maps the retained current research and paper sources to graph stateme
 
 Generated navigation, tooling guides and immutable deposited archives are excluded from this current-source inventory. Archived publication integrity is checked separately.
 
-**Inventory:** 12052/12052 documents; 13802 explicit source declarations indexed. Current mappings pass.
+**Inventory:** 12055/12055 documents; 13802 explicit source declarations indexed. Current mappings pass.
 
 [Dependency graph](DEPENDENCIES.md) · [Exact scopes](SCOPES.md) · [Maintenance guide](DEPENDENCY_GUIDE.md)
 
@@ -2737,6 +2737,9 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [arithmetic/heegner_core_sumset_checks.json](arithmetic/heegner_core_sumset_checks.json) | evidence | 0 | SRC-HEEGNER-CORE-EXACT-SCAN, SRC-HEEGNER-CORE-RATIONAL-CERTIFICATES | Current scan and rational certificate outcomes. |
 | [arithmetic/hurwitz_leaf_distance_source_ledger.json](arithmetic/hurwitz_leaf_distance_source_ledger.json) | evidence | 0 | SRC-UNBOUNDED-HURWITZ-LEAF-DISTANCE | Current canonical moonshot proof, finite control, source import, or exact open scope. Written quantifiers, software/classification imports and review assurances remain separate. |
 | [arithmetic/hurwitz_leaf_distance_verification.json](arithmetic/hurwitz_leaf_distance_verification.json) | evidence | 0 | SRC-UNBOUNDED-HURWITZ-LEAF-DISTANCE | Current canonical moonshot proof, finite control, source import, or exact open scope. Written quantifiers, software/classification imports and review assurances remain separate. |
+| [arithmetic/icarm-integral/README.md](arithmetic/icarm-integral/README.md) | proof | 0 | ARITH-ICARM-8073-INTEGRAL, SRC-ARITH-ICARM-8073-INTEGRAL-DATA | At least 17,938 integral points on ICARM curve 8073. |
+| [arithmetic/icarm-integral/abscissas.json](arithmetic/icarm-integral/abscissas.json) | evidence | 0 | SRC-ARITH-ICARM-8073-INTEGRAL-DATA | 8969 distinct integer abscissas. |
+| [arithmetic/icarm-integral/check.py](arithmetic/icarm-integral/check.py) | evidence | 0 | SRC-ARITH-ICARM-8073-INTEGRAL-DATA | Direct verification of coprime invariants and the two lifts of each abscissa. |
 | [arithmetic/imprimitive_leaf_normal_form_source_ledger.json](arithmetic/imprimitive_leaf_normal_form_source_ledger.json) | evidence | 0 | SRC-IMPRIMITIVE-LEAF-NORMAL-FORM | Current canonical moonshot proof, finite control, source import, or exact open scope. Written quantifiers, software/classification imports and review assurances remain separate. |
 | [arithmetic/imprimitive_leaf_normal_form_verification.json](arithmetic/imprimitive_leaf_normal_form_verification.json) | evidence | 0 | SRC-IMPRIMITIVE-LEAF-NORMAL-FORM | Current canonical moonshot proof, finite control, source import, or exact open scope. Written quantifiers, software/classification imports and review assurances remain separate. |
 | [arithmetic/index_two_hurwitz_mixtures_source_ledger.json](arithmetic/index_two_hurwitz_mixtures_source_ledger.json) | evidence | 0 | SRC-INDEX-TWO-MIXTURE-EXACT-CONTROLS, ARITH-INDEX-TWO-COMPLETE-SMALL-DOMAINS, ARITH-NONMINIMAL-THREE-CYCLE-SPIN-SPLIT, VERIFY-ARITH-INDEX-TWO-MIXTURE-PROOF | Deterministic finite controls, exact inputs, source hypotheses and current internal replay; no independent-review or formal assurance. |

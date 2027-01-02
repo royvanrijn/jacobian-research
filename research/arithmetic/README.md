@@ -4109,6 +4109,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Rank at least 18 and 19 by base change on X1020 | Internal result | proved | [Source](x1020-raise/README.md) |
 | Two X1020 fibres with 28 independent integral points each | Internal result | proved | [Source](x1020-raise/FIBRES.md) |
 | Six fibres of X1020 with more than 6,000 integral points each | Internal result | proved | [Source](x1020-raise/INTEGRAL.md) |
+| At least 17,938 affine integral points on ICARM curve 8073 | Internal result | proved | [Source](icarm-integral/README.md) |
 
 **Computed obligations:** 486 unresolved; 110 resolved within their exact scope.
 

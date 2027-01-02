@@ -130462,6 +130462,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal exact model, minimality, point, and finite reduction checks. Numerical enumeration does not enter the proof.
 
+### ARITH-ICARM-8073-INTEGRAL
+
+[At least 17,938 affine integral points on ICARM curve 8073](arithmetic/icarm-integral/README.md)
+
+**Exact scope:** The displayed global minimal model of ICARM curve 8073 has at least 17,938 distinct affine integral points. No completeness or record claim.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal integer verification of the lower bound. No rank computation, numerical search or database completeness is needed for the proof.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
