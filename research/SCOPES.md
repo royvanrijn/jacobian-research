@@ -134871,6 +134871,8 @@ At cyclic connectivity nine a single complementary matching edge joining differe
 
 For the general five-flow conjecture it suffices to find one passing ball at every fixed radius on sufficiently large cubic graphs of cyclic connectivity exactly six and girth at least twelve. Radius six passes. A minimal failure needs at least 250 vertices and internally separated exits. Arbitrary rounded partial signs can already obstruct completion with four holes. Equivalently, exclude the two paired-sum hyperplanes covering all full-support words on the graphs of Theorem 4. Each pair separately has a nonzero witness.
 
+For two independent paired sums a circular flow below 14/3 suffices. Failure forces exact conditional boundary counts and a unit triangle in every strict orientation. Every two-edge path in a smallest cubic counterexample would contract to circular flow number five. The unrestricted simultaneous test is open.
+
 One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.
 
 For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.
@@ -137956,6 +137958,62 @@ For three-row MR grids over GF(256) the upper bound 63 allows arbitrary global c
 **Current blockers:** none in declared routes.
 
 **Verification limits:** The proof uses the minimum failed patch and star contractions. Excluding this reducible quadratic on the indicated class remains open.
+
+### COMB-FIVE-FLOW-BOUNDARY-COUNTS
+
+[A quantitative test on two paired sums using the full boundary table](combinatorics/FIVE_FLOW_TWO_SUMS.md)
+
+**Exact scope:** Finite connected loopless graph with two disjoint pairs of incidences at one vertex. The squared mass with both paired sums nonzero is between one third and one times the squared norm after removing the two cancelling-pair averages. Failure is equivalent to the nonnegative integer decomposition (2), imposing uniform single cancellations and zero alternating rectangle sums on double cancellations.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Python 3.12.3 checks cover a basis of fifteen trace-zero matrices with zero row and column sums and sixteen boundary tables. The uniform bound is a written proof.
+
+### COMB-FIVE-FLOW-CIRCULAR-PAIRS
+
+[Simultaneous nonvanishing below circular flow parameter 14/3](combinatorics/FIVE_FLOW_TWO_SUMS.md)
+
+**Exact scope:** Finite connected loopless graph with two disjoint pairs of incidences at one vertex. The paired sums are independent on the mod-five cycle space. A circular r-flow for r < 14/3 suffices for a full-support word with both sums nonzero. Failure forces the unit triangle (4) in every orientation with a circulation in the open box (1,4).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Python 3.12.3 checks cover the grid triangles and consecutive triples modulo five. The projection and cut bound are written proofs.
+
+### COMB-FIVE-FLOW-FOUR-REGIONS
+
+[Three disjoint cuts forced in each strict orientation](combinatorics/FIVE_FLOW_TWO_SUMS.md)
+
+**Exact scope:** Finite connected loopless graph with two disjoint pairs of incidences at one vertex. Under independence and failure of simultaneous nonvanishing, every strict orientation admits the four regions of Theorem 3 with all one-exception boundary patterns. The margin bound is attained in a fixed orientation on a 19-vertex graph that succeeds in another orientation.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written cut argument. The Python 3.12.3 example check tests incidence, degrees, branch flows and the successful mod-five word.
+
+### COMB-FIVE-FLOW-PATH-CONTRACTION
+
+[Every two-edge path of a minimum cubic counterexample contracts to circular flow number five](combinatorics/FIVE_FLOW_TWO_SUMS.md)
+
+**Exact scope:** In any smallest bridgeless cubic counterexample by order, every two-edge path contraction has circular flow number exactly five. Each single cancellation type at the degree-five vertex has equal positive counts on all 48 corresponding boundary words.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deduction from the minimum graph argument, boundary counts and triangle restriction.
 
 ### COMB-ODD-ORIENTATION
 

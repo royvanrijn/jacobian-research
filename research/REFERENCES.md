@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 3642 cited resources; 1360 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 3643 cited resources; 1360 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-357 scoped comparisons name 975 DAG nodes, including 454 of 9466 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+357 scoped comparisons name 975 DAG nodes, including 454 of 9470 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -2055,6 +2055,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Lifts of modular forms coming from mod 2 Galois representations](https://knowledge.uchicago.edu/records/hk2aq-fnz66) | thesis | source_read | not retained; citation/application boundary recorded | 4 uses; ARITH-HECKE-MS-FULL-TYPE, ARITH-HECKE-MS-PRIME-BOUNDARIES, ARITH-HECKE-MS-PRIME-NORMAL-FORM |
 | [Likely intersections](https://math.berkeley.edu/~scanlon/papers/Likely_intersections.pdf#page=13) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-PRESCRIBED-QUOTIENT-DENSITY |
 | Linear Algebraic Groups | book | citation_only | not retained; citation/application boundary recorded | 2 uses;  |
+| [Linear Algebraic Relations among Cardinalities of Sets of Matroid Functions](https://www.mdpi.com/2227-7390/11/11/2570) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; COMB-FIVE-FLOW-BOUNDARY-COUNTS |
 | [Linear codes exceeding the Gilbert–Varshamov bound](https://arxiv.org/pdf/2612.08065#page=2) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; COMB-BINARY-BAD-PAIR-INDEPENDENCE, COMB-BINARY-ONE-COLUMN |
 | [Linear constellations in primes with arithmetic restrictions](https://arxiv.org/pdf/2408.17441v3) | paper | source_read | [arithmetic/sources/frei-tinkova-prime-constellations-2408.17441v3.pdf](arithmetic/sources/frei-tinkova-prime-constellations-2408.17441v3.pdf) :: Theorem 1.4, pp. 4-5, equation (1.15); Remark 1.5; Example 1.7 and Section 11.1 | 7 uses; ARITH-ABC-CUBIC-TANGENT-SQUARE-PRESCRIBED-MOVING-PRIME-SPLITTING, ARITH-ABC-HIGHER-PRIME-PATH-REFLECTED-MOVING-MARKS-FROBENIUS, ARITH-ABC-REFLECTED-PRIME-PROGRESSION-PRESCRIBED-SPLITTING, ARITH-ABC-SYMMETRIC-PRIME-LINES-VARYING-CYCLIC-OUTER-FIELDS, ARITH-PRIME-PRINCIPAL-NORM-DECOMPOSITIONS, COMB-THETA-PRIME-PATTERNS, EXT-PRIME-CHEBOTAREV-CONSTELLATIONS |
 | [Linear correlations amongst numbers represented by positive definite binary quadratic forms](https://arxiv.org/html/1106.4690v3) | paper | source_read | [arithmetic/sources/matthiesen-1106.4690v3.pdf](arithmetic/sources/matthiesen-1106.4690v3.pdf) :: Theorem1.1: pairwise affine independence. The fixed-target pair n,N-n is affinely dependent; averaging targets does not imply uniformity on one target. | 4 uses; ARITH-COUPLED-PRIMITIVE-GAUSSIAN, ARITH-COUPLED-SPLITTING-LOCAL-GLOBAL, ARITH-HEIMRATH-GENUS-LOGARITHMIC-PAIRS, ARITHMETIC-SIMULTANEOUS-NORM-SUMS, GAP-ARITH-M12-GLOBAL-COUNTING, SRC-PAIR-PRIMITIVE-NOVELTY-COMPARISON |

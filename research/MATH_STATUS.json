@@ -209987,6 +209987,157 @@
           "bounds": []
         },
         {
+          "id": "COMB-FIVE-FLOW-BOUNDARY-COUNTS",
+          "title": "A quantitative test on two paired sums using the full boundary table",
+          "state": "proved",
+          "scope": "Finite connected loopless graph with two disjoint pairs of incidences at one vertex. The squared mass with both paired sums nonzero is between one third and one times the squared norm after removing the two cancelling-pair averages. Failure is equivalent to the nonnegative integer decomposition (2), imposing uniform single cancellations and zero alternating rectangle sums on double cancellations.",
+          "canonical_source": "combinatorics/FIVE_FLOW_TWO_SUMS.md",
+          "proof_type": "written proof with internal finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal Python 3.12.3 checks cover a basis of fifteen trace-zero matrices with zero row and column sums and sixteen boundary tables. The uniform bound is a written proof.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_TWO_SUMS.md",
+              "sha256": "2b915349b80f2ec614c76d1d37a9d27721af72511943f660e8701a9af49bcec9",
+              "locator": "Theorem 1 and The six cyclic groups, (1)–(3)"
+            },
+            {
+              "path": "combinatorics/replay/check_five_flow_two_sums.py",
+              "sha256": "616e65397aea884e654959fe6e92cffc65eab44df4ec51d79275f2d14797a4c1",
+              "locator": "five_cycles and tables"
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_CYCLE.md",
+              "sha256": "bcb32999f3eed3632fe326c38b1ecb8914d493f2f10cd0040983c22e41fccb5b",
+              "locator": "The Fourier projection"
+            }
+          ],
+          "bounds": [],
+          "checker": "combinatorics/replay/check_five_flow_two_sums.py",
+          "artifact_hash": "sha256:616e65397aea884e654959fe6e92cffc65eab44df4ec51d79275f2d14797a4c1",
+          "evidence": [
+            "combinatorics/replay/check_five_flow_two_sums.py"
+          ]
+        },
+        {
+          "id": "COMB-FIVE-FLOW-CIRCULAR-PAIRS",
+          "title": "Simultaneous nonvanishing below circular flow parameter 14/3",
+          "state": "proved",
+          "scope": "Finite connected loopless graph with two disjoint pairs of incidences at one vertex. The paired sums are independent on the mod-five cycle space. A circular r-flow for r < 14/3 suffices for a full-support word with both sums nonzero. Failure forces the unit triangle (4) in every orientation with a circulation in the open box (1,4).",
+          "canonical_source": "combinatorics/FIVE_FLOW_TWO_SUMS.md",
+          "proof_type": "written proof with internal finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal Python 3.12.3 checks cover the grid triangles and consecutive triples modulo five. The projection and cut bound are written proofs.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_TWO_SUMS.md",
+              "sha256": "2b915349b80f2ec614c76d1d37a9d27721af72511943f660e8701a9af49bcec9",
+              "locator": "Theorem 2, Circular flows and a unit triangle, (4)–(6)"
+            },
+            {
+              "path": "combinatorics/replay/check_five_flow_two_sums.py",
+              "sha256": "616e65397aea884e654959fe6e92cffc65eab44df4ec51d79275f2d14797a4c1",
+              "locator": "grid"
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_SIGNS.md",
+              "sha256": "c2a9cca8cb219af104f9c78852ffc820d125f9eea38d2c722c0c4d177db6e1f6",
+              "locator": "From signs to flows"
+            }
+          ],
+          "bounds": [],
+          "checker": "combinatorics/replay/check_five_flow_two_sums.py",
+          "artifact_hash": "sha256:616e65397aea884e654959fe6e92cffc65eab44df4ec51d79275f2d14797a4c1",
+          "evidence": [
+            "combinatorics/replay/check_five_flow_two_sums.py"
+          ]
+        },
+        {
+          "id": "COMB-FIVE-FLOW-FOUR-REGIONS",
+          "title": "Three disjoint cuts forced in each strict orientation",
+          "state": "proved",
+          "scope": "Finite connected loopless graph with two disjoint pairs of incidences at one vertex. Under independence and failure of simultaneous nonvanishing, every strict orientation admits the four regions of Theorem 3 with all one-exception boundary patterns. The margin bound is attained in a fixed orientation on a 19-vertex graph that succeeds in another orientation.",
+          "canonical_source": "combinatorics/FIVE_FLOW_TWO_SUMS.md",
+          "proof_type": "written proof with internal finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written cut argument. The Python 3.12.3 example check tests incidence, degrees, branch flows and the successful mod-five word.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_TWO_SUMS.md",
+              "sha256": "2b915349b80f2ec614c76d1d37a9d27721af72511943f660e8701a9af49bcec9",
+              "locator": "Theorem 3, The three cuts fit together and Why a change of orientation matters"
+            },
+            {
+              "path": "combinatorics/replay/check_five_flow_two_sums.py",
+              "sha256": "616e65397aea884e654959fe6e92cffc65eab44df4ec51d79275f2d14797a4c1",
+              "locator": "example"
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_TWO_SUMS.md",
+              "sha256": "2b915349b80f2ec614c76d1d37a9d27721af72511943f660e8701a9af49bcec9",
+              "locator": "Theorem 2, Circular flows and a unit triangle, (4)–(6)"
+            }
+          ],
+          "bounds": [],
+          "checker": "combinatorics/replay/check_five_flow_two_sums.py",
+          "artifact_hash": "sha256:616e65397aea884e654959fe6e92cffc65eab44df4ec51d79275f2d14797a4c1",
+          "evidence": [
+            "combinatorics/replay/check_five_flow_two_sums.py"
+          ]
+        },
+        {
+          "id": "COMB-FIVE-FLOW-PATH-CONTRACTION",
+          "title": "Every two-edge path of a minimum cubic counterexample contracts to circular flow number five",
+          "state": "proved",
+          "scope": "In any smallest bridgeless cubic counterexample by order, every two-edge path contraction has circular flow number exactly five. Each single cancellation type at the degree-five vertex has equal positive counts on all 48 corresponding boundary words.",
+          "canonical_source": "combinatorics/FIVE_FLOW_TWO_SUMS.md",
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deduction from the minimum graph argument, boundary counts and triangle restriction.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_TWO_SUMS.md",
+              "sha256": "2b915349b80f2ec614c76d1d37a9d27721af72511943f660e8701a9af49bcec9",
+              "locator": "Corollary 4, Contractions of two-edge paths"
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_LOCAL.md",
+              "sha256": "d3b54ccd04cdef1a571d377f76376d990d6bab47c8b02a875e9a5ec186e58328",
+              "locator": "The small-cut reduction"
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_TWO_SUMS.md",
+              "sha256": "2b915349b80f2ec614c76d1d37a9d27721af72511943f660e8701a9af49bcec9",
+              "locator": "Theorem 1 and The six cyclic groups, (1)–(3)"
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_TWO_SUMS.md",
+              "sha256": "2b915349b80f2ec614c76d1d37a9d27721af72511943f660e8701a9af49bcec9",
+              "locator": "Theorem 2, Circular flows and a unit triangle, (4)–(6)"
+            }
+          ],
+          "bounds": [],
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": []
+        },
+        {
           "checker": null,
           "artifact_hash": null,
           "independent_replay": false,
@@ -216455,6 +216606,7 @@
         "At oddness six and cyclic connectivity seven through nine, failure requires at least four pairs of marks isolated by cyclic cuts of size eight or ten for every marking of the four-pair theorem. At seven and eight a direct edge forces a four-cycle of ten-cuts. Repeated contacts along one factor cycle give a separate sufficient condition.",
         "At cyclic connectivity nine a single complementary matching edge joining different odd cycles of a factor with six odd cycles suffices for a five-flow. This excludes every nonempty star and triangle. At nine the case of no direct adjacency in any minimum factor remains open. At seven and eight the difference theorem still gives a large nine-cut under its extra girth and cut conditions.",
         "For the general five-flow conjecture it suffices to find one passing ball at every fixed radius on sufficiently large cubic graphs of cyclic connectivity exactly six and girth at least twelve. Radius six passes. A minimal failure needs at least 250 vertices and internally separated exits. Arbitrary rounded partial signs can already obstruct completion with four holes. Equivalently, exclude the two paired-sum hyperplanes covering all full-support words on the graphs of Theorem 4. Each pair separately has a nonzero witness.",
+        "For two independent paired sums a circular flow below 14/3 suffices. Failure forces exact conditional boundary counts and a unit triangle in every strict orientation. Every two-edge path in a smallest cubic counterexample would contract to circular flow number five. The unrestricted simultaneous test is open.",
         "One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.",
         "For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.",
         "Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.",
@@ -599413,9 +599565,14 @@
             "path": "combinatorics/FIVE_FLOW_LOCAL.md",
             "sha256": "d3b54ccd04cdef1a571d377f76376d990d6bab47c8b02a875e9a5ec186e58328",
             "locator": "Theorem 4, A quadratic test at one vertex"
+          },
+          {
+            "path": "combinatorics/FIVE_FLOW_TWO_SUMS.md",
+            "sha256": "2b915349b80f2ec614c76d1d37a9d27721af72511943f660e8701a9af49bcec9",
+            "locator": "Theorems 1 to 3, Corollary 4 and Remaining implication"
           }
         ],
-        "next_action": "Rule out a cover of full-support words by the two paired-sum hyperplanes in Theorem 4, each with a separate witness. For each fixed radius find one ball passing the local tests in all sufficiently large cubic graphs of cyclic connectivity exactly six and girth at least twelve. Focus on dense patches satisfying (7). In the reduced class apply the four-cut and pairing bounds. At oddness six and connectivity nine, handle the case with no direct adjacency between odd cycles of any minimum factor. At seven and eight also treat nonempty stars and triangles, including small cyclic cuts. At six handle the exceptional six-cuts."
+        "next_action": "In the two-pair criterion exclude the boundary decomposition (2) for actual graphs, or find an orientation escaping the grid obstruction. Every two-edge path contraction of a smallest cubic counterexample must have circular flow number five. Rule out a cover of full-support words by the two paired-sum hyperplanes in Theorem 4, each with a separate witness. For each fixed radius find one ball passing the local tests in all sufficiently large cubic graphs of cyclic connectivity exactly six and girth at least twelve. Focus on dense patches satisfying (7). In the reduced class apply the four-cut and pairing bounds. At oddness six and connectivity nine, handle the case with no direct adjacency between odd cycles of any minimum factor. At seven and eight also treat nonempty stars and triangles, including small cyclic cuts. At six handle the exceptional six-cuts."
       },
       {
         "id": "GAP-COMB-FIVE-FLOW-DENSITY",
@@ -599498,9 +599655,14 @@
             "path": "combinatorics/FIVE_FLOW_LOCAL.md",
             "sha256": "d3b54ccd04cdef1a571d377f76376d990d6bab47c8b02a875e9a5ec186e58328",
             "locator": "Theorem 4, A quadratic test at one vertex"
+          },
+          {
+            "path": "combinatorics/FIVE_FLOW_TWO_SUMS.md",
+            "sha256": "2b915349b80f2ec614c76d1d37a9d27721af72511943f660e8701a9af49bcec9",
+            "locator": "Theorems 1 to 3, Corollary 4 and Remaining implication"
           }
         ],
-        "next_action": "Rule out a cover of full-support words by the two paired-sum hyperplanes in Theorem 4, each with a separate witness. For each fixed radius find one ball passing the local tests in all sufficiently large cubic graphs of cyclic connectivity exactly six and girth at least twelve. Focus on dense patches satisfying (7). Prove positive density below the four-cut and pairing bounds. With six odd cycles, address the case without a direct edge at nine and the remaining configurations at six through eight. For larger oddness control the joint failures or force a nonzero cubic remainder."
+        "next_action": "In the two-pair criterion exclude the boundary decomposition (2) for actual graphs, or find an orientation escaping the grid obstruction. Every two-edge path contraction of a smallest cubic counterexample must have circular flow number five. Rule out a cover of full-support words by the two paired-sum hyperplanes in Theorem 4, each with a separate witness. For each fixed radius find one ball passing the local tests in all sufficiently large cubic graphs of cyclic connectivity exactly six and girth at least twelve. Focus on dense patches satisfying (7). Prove positive density below the four-cut and pairing bounds. With six odd cycles, address the case without a direct edge at nine and the remaining configurations at six through eight. For larger oddness control the joint failures or force a nonzero cubic remainder."
       },
       {
         "id": "GAP-COMB-KERNEL-AFFINE",
@@ -914977,6 +915139,70 @@
         "assessment": "Contract the exterior of a minimal failed patch. Boundary edge contractions give a cover with single-zero witnesses. Retain all but two star readings to get two independent linear factors. In reverse, splitting the pairs gives a bridgeless graph by the witnesses."
       },
       {
+        "id": "RULE-COMB-FIVE-FLOW-BOUNDARY-COUNTS",
+        "premises": [
+          "COMB-FIVE-FLOW-CYCLE"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-BOUNDARY-COUNTS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_TWO_SUMS.md",
+          "sha256": "2b915349b80f2ec614c76d1d37a9d27721af72511943f660e8701a9af49bcec9",
+          "locator": "Theorem 1 and The six cyclic groups, (1)–(3)"
+        },
+        "assessment": "The table is invariant in the Fourier basis. The six cyclic subgroup projections have average at most one third off the invariant line in each pair. Project away those lines and bound the simultaneous mass by averaging."
+      },
+      {
+        "id": "RULE-COMB-FIVE-FLOW-CIRCULAR-PAIRS",
+        "premises": [
+          "SRC-COMB-FIVE-FLOW-ROUTING"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-CIRCULAR-PAIRS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_TWO_SUMS.md",
+          "sha256": "2b915349b80f2ec614c76d1d37a9d27721af72511943f660e8701a9af49bcec9",
+          "locator": "Theorem 2, Circular flows and a unit triangle, (4)–(6)"
+        },
+        "assessment": "Separate the incidence groups into three terminals. Integer cut bounds tile the divergence projection by unit triangles. Avoidance leaves only one triangle in the full-dimensional case. Its three side cuts have total slack one on at least fourteen edges."
+      },
+      {
+        "id": "RULE-COMB-FIVE-FLOW-FOUR-REGIONS",
+        "premises": [
+          "COMB-FIVE-FLOW-CIRCULAR-PAIRS",
+          "SRC-COMB-FIVE-FLOW-COUNT"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-FOUR-REGIONS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_TWO_SUMS.md",
+          "sha256": "2b915349b80f2ec614c76d1d37a9d27721af72511943f660e8701a9af49bcec9",
+          "locator": "Theorem 3, The three cuts fit together and Why a change of orientation matters"
+        },
+        "assessment": "Sum slacks by membership level. Strictness leaves only one nontrivial level. Connectivity forces disjoint shores and one connected remainder. Integral rounding places the single unit of slack anywhere on the frontier."
+      },
+      {
+        "id": "RULE-COMB-FIVE-FLOW-PATH-CONTRACTION",
+        "premises": [
+          "COMB-FIVE-FLOW-LOCAL",
+          "COMB-FIVE-FLOW-BOUNDARY-COUNTS",
+          "COMB-FIVE-FLOW-CIRCULAR-PAIRS",
+          "SRC-COMB-FIVE-FLOW-COUNT"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-PATH-CONTRACTION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_TWO_SUMS.md",
+          "sha256": "2b915349b80f2ec614c76d1d37a9d27721af72511943f660e8701a9af49bcec9",
+          "locator": "Corollary 4, Contractions of two-edge paths"
+        },
+        "assessment": "Contraction produces a fifth nonzero reading precluding double cancellation. The triangle is impossible and edge deletion gives single-cancellation witnesses. Projecting one pair leaves an invariant tensor on three positions."
+      },
+      {
         "id": "RULE-COMB-ODD-ORIENTATION",
         "premises": [
           "COMB-ODD-TWIST-GRAPH",
@@ -1086273,6 +1086499,32 @@
           ],
           "verification": "citation_only",
           "verification_basis": "The publisher abstract states the minimum-counterexample reduction, also given in Theorem 1.13 of the author’s dissertation theses. The proof in the local note is self-contained."
+        },
+        {
+          "id": "REF-COMB-KOCHOL-MATROID-FUNCTIONS",
+          "title": "Linear Algebraic Relations among Cardinalities of Sets of Matroid Functions",
+          "title_status": "source_title",
+          "citation": "Martin Kochol, Mathematics 11 (2023), 2570, Corollary 2.",
+          "identifiers": {
+            "doi": "10.3390/math11112570"
+          },
+          "urls": [
+            "https://www.mdpi.com/2227-7390/11/11/2570"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "combinatorics/FIVE_FLOW_TWO_SUMS.md",
+              "locator": "The six cyclic groups, boundary method",
+              "role": "context",
+              "nodes": [
+                "COMB-FIVE-FLOW-BOUNDARY-COUNTS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Section 4, Lemma 2 and Corollary 2 give linear relations for prescribed nowhere-zero flow values in a B-class. The partition expansion and two-pair estimate are proved in the note."
         },
         {
           "id": "REF-COMB-FIVE-FLOW-ODDNESS",
@@ -1486344,6 +1486596,85 @@
           "dependencies": [],
           "gaps": [],
           "explanation": "Checks the small boundary patterns, two cut identities on small graphs and the terminal witness construction for ten path parameters.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/FIVE_FLOW_TWO_SUMS.md",
+          "sha256": "2b915349b80f2ec614c76d1d37a9d27721af72511943f660e8701a9af49bcec9",
+          "role": "proof",
+          "claims": [
+            "COMB-FIVE-FLOW-BOUNDARY-COUNTS",
+            "COMB-FIVE-FLOW-CIRCULAR-PAIRS",
+            "COMB-FIVE-FLOW-FOUR-REGIONS",
+            "COMB-FIVE-FLOW-PATH-CONTRACTION"
+          ],
+          "dependencies": [
+            "COMB-FIVE-FLOW-TWO-PAIRS",
+            "COMB-FIVE-FLOW-CYCLE",
+            "COMB-FIVE-FLOW-LOCAL",
+            "SRC-COMB-FIVE-FLOW-ROUTING",
+            "SRC-COMB-FIVE-FLOW-COUNT"
+          ],
+          "gaps": [
+            "GAP-COMB-TUTTE-FIVE-FLOW",
+            "GAP-COMB-FIVE-FLOW-DENSITY"
+          ],
+          "explanation": "Bounds the interaction of two sums and specifies the simultaneous obstruction in each orientation. Applies it to path contractions.",
+          "statements": [
+            {
+              "locator": "Theorem 1 (boundary counts).** We have",
+              "kind": "theorem",
+              "line": 44,
+              "title": "Theorem 1 (boundary counts).** We have",
+              "nodes": [
+                "COMB-FIVE-FLOW-BOUNDARY-COUNTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 2 (circular threshold).** Suppose \\(P,Q\\) are",
+              "kind": "theorem",
+              "line": 168,
+              "title": "Theorem 2 (circular threshold).** Suppose \\(P,Q\\) are",
+              "nodes": [
+                "COMB-FIVE-FLOW-CIRCULAR-PAIRS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 3 (four regions).** Under the failure and strictness",
+              "kind": "theorem",
+              "line": 264,
+              "title": "Theorem 3 (four regions).** Under the failure and strictness",
+              "nodes": [
+                "COMB-FIVE-FLOW-FOUR-REGIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary 4 (degree five).** In a smallest bridgeless cubic",
+              "kind": "corollary",
+              "line": 367,
+              "title": "Corollary 4 (degree five).** In a smallest bridgeless cubic",
+              "nodes": [
+                "COMB-FIVE-FLOW-PATH-CONTRACTION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_five_flow_two_sums.py",
+          "sha256": "616e65397aea884e654959fe6e92cffc65eab44df4ec51d79275f2d14797a4c1",
+          "role": "evidence",
+          "claims": [
+            "COMB-FIVE-FLOW-BOUNDARY-COUNTS",
+            "COMB-FIVE-FLOW-CIRCULAR-PAIRS",
+            "COMB-FIVE-FLOW-FOUR-REGIONS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Checks the cyclic group average, sixteen norm comparisons, the grid alternatives and the example at 14/3.",
           "statements": []
         },
         {
