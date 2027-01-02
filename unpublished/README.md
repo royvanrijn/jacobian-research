@@ -8,7 +8,6 @@ Drafts and standalone notes with their current review status.
 |---|---|
 | [Weighted probabilistic constructions for separating codes and general position in the hypercube](hypercube-general-position/) | ready for review |
 | [The profinite and congruence closures of the four-strand Burau image](four-strand-burau/) | ready for review |
-| [The Buzzard–Calegari polygon and classical slopes at two](buzzard-calegari/) | ready for review |
 | [Rigidity of the two Petersen colouring counterexamples of order 52](petersen-rigidity/) | ready for review |
 | [Transcendental Frobenius traces and the limits of algebraic reciprocity](transcendental-frobenius-traces/) | draft |
 | [The Gorenstein kernel in genus two and the classification for curves of compact type](compact-type-gorenstein/) | draft |
@@ -26,6 +25,7 @@ Drafts and standalone notes with their current review status.
 
 | Paper | Status |
 |---|---|
+| [The Buzzard–Calegari polygon and classical slopes at two](buzzard-calegari/) | parked |
 | [Cubic sphere moments and the two-pair Image problem](cubic-sphere-image/) | parked |
 | [Over Characteristic Zero, Every Finite Etale Algebra of Rank at Least Three Is a Full Keller Fiber](common-arithmetic-fibers/) | parked |
 | [Quantitative Hasse-Principle Failures in the Fibers of a Fixed Keller Map](fixed-map-hasse-failures/) | parked |

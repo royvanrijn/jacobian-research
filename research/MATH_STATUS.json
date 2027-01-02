@@ -1110119,7 +1110119,7 @@
           "statements": [],
           "role": "documentation",
           "explanation": "Index of manuscripts in preparation with links to their current bundles.",
-          "sha256": "27a9768dac3251acb1d7bd6b89216b24417287ca36d0196347c61392d79f404a",
+          "sha256": "1c507ed1375e3138bcb15e6156da5f02f1c788d1fe5f8729d50387e456bed3de",
           "unmapped_statements": []
         },
         {
@@ -1111063,7 +1111063,7 @@
         },
         {
           "path": "../unpublished/buzzard-calegari/README.md",
-          "sha256": "9e687e9336b5ac4c2483af8f686370daa0227d903c59aae38b36a627ab1ee564",
+          "sha256": "73f39327a88ca72435837e36b02650191f8216f877099c0dc19601484855c691",
           "role": "documentation",
           "claims": [
             "ARITH-BUZZARD-CALEGARI-CLASSICAL",
@@ -1111174,7 +1111174,7 @@
         },
         {
           "path": "../unpublished/buzzard-calegari/metadata.json",
-          "sha256": "c7e8a021977ff61ba41f4d87788c0a95887ac513e37fa6c1a3a2976f2bfee3d3",
+          "sha256": "020687f6b4945ee7b918fe9f5cf36d974d63be68e7a28ec460529c90c69c9c90",
           "role": "documentation",
           "claims": [
             "ARITH-BUZZARD-CALEGARI-CLASSICAL",

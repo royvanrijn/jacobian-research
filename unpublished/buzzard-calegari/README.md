@@ -2,6 +2,8 @@
 
 [Paper](paper.pdf) · [LaTeX bundle](source.zip) · [Edition record](metadata.json)
 
+**Parked at the author’s request.** No submission is planned.
+
 Theorem 1.1 identifies the whole classical level-one Hecke polygon for
 every even weight at least 12. In weight 148 the increments 12 and 6
 produce a repeated slope of 9. Section 6.7 illustrates why two previously
@@ -107,7 +109,7 @@ are now explicit. The abstract distinguishes the uniform discrepancy
 bound from its sharp limsup. These passages were rechecked in the
 rendered paper. The second reader reported no further obstruction.
 
-Prepared for specialist review. The checks and readings are internal.
+The checks and readings are internal.
 External mathematical review of BC1–BC4 remains open, particularly
 for the cuts, residues, specialization, suffix argument and sharpness
 family. No independent replay, formal verification, submission or

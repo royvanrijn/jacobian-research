@@ -5,7 +5,7 @@
     "orcid": "0009-0000-2808-0645"
   },
   "summary": "The classical Buzzard–Calegari Newton polygon for level-one T₂ in all even weights at least 12, integral slopes, a sharp maximum in each weight class modulo 12, sharp limsups for multiplicity and discrepancy, and the complete classical level-two slope law with trivial character.",
-  "status": "ready-for-review",
+  "status": "parked",
   "published": false,
   "catalogued_on": "2026-12-30",
   "source": "main.tex",
@@ -27,7 +27,7 @@
     "limits": "No independent computational replay, formal verification, external mathematical review, submission, deposit or priority claim."
   },
   "next_steps": [
-    "Obtain specialist review of the factorization, exterior cuts, reflected block residues, strict bounds on later rows and specialization through column 2d.",
-    "Have the suffix pairing, equality cases, long-segment construction, signs at level two and two modes of convergence checked independently."
+    "If the author reopens the manuscript, obtain specialist review of the factorization, exterior cuts, reflected block residues, strict bounds on later rows and specialization through column 2d.",
+    "In that review, have the suffix pairing, equality cases, long-segment construction, signs at level two and two modes of convergence checked independently."
   ]
 }
