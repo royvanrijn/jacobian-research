@@ -134877,6 +134877,8 @@ A smallest cubic counterexample would give at least 24 three-edge paths whose ou
 
 For a prescribed matching orientation and cyclic factor directions, only cuts with all matching exits directed outwards need testing. For a factor with six odd cycles at cyclic connectivity at least eight, four marks with tips opposite throughout the four sign tests suffice. For a specified factor at nine all markings in both phases can fall short even on a graph with a five-flow.
 
+For six odd cycles at cyclic connectivity nine, three covered marks on different paths suffice. At eight it suffices to attain at least one transversal from each complementary pair. Minimum oddness constrains every cycle switch. It remains to force sufficient coverage or find flows without it. All three examples limiting coverage have oddness zero.
+
 One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.
 
 For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.
@@ -138158,6 +138160,62 @@ For three-row MR grids over GF(256) the upper bound 63 allows arbitrary global c
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Written reduction with internal Python 3.12.3 checks of both virtual matchings, 81 pairs of marks per repeated component, girth, 37,260 disjoint neighborhood pairs and one successful routing in each phase.
+
+### COMB-FIVE-FLOW-TRANSVERSAL-NINE
+
+[One covered mark on each path gives a five-flow at cyclic connectivity nine](combinatorics/FIVE_FLOW_TRANSVERSALS.md)
+
+**Exact scope:** Connected bridgeless loopless cubic graph of cyclic edge-connectivity at least eight with six odd cycles in a specified spanning 2-factor. With one covered mark on each path for a fixed marking and factor matching, failure to admit a five-flow requires a cyclic eight-cut closed on R with at least ten vertices on the shore isolating two marks of the opposite transversal. In particular at nine one attainable transversal suffices.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof with an internal Python 3.12.3 check of 120 word pairs and the tip constraints.
+
+### COMB-FIVE-FLOW-TRANSVERSALS-EIGHT
+
+[A matching of obstructing pairs at cyclic connectivity eight](combinatorics/FIVE_FLOW_TRANSVERSALS.md)
+
+**Exact scope:** Connected bridgeless loopless cubic graph of cyclic edge-connectivity at least eight with six odd cycles in a specified spanning 2-factor. The mark pairs isolated on shores of order at least ten by cyclic eight-cuts closed on R form a matching for fixed F and N. One attainable transversal in each complementary pair suffices for a five-flow. This includes a virtual matching internal to three pairs of odd cycles.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof with internal integer checks of the overlap bounds.
+
+### COMB-FIVE-FLOW-MINIMUM-SWITCHES
+
+[Path costs under switches of a minimum factor at oddness six](combinatorics/FIVE_FLOW_TRANSVERSALS.md)
+
+**Exact scope:** Connected bridgeless loopless cubic graph of cyclic edge-connectivity at least eight with six odd cycles in a specified spanning 2-factor. If oddness is six, every cycle switch of M and N preserves one mark on each odd cycle. The minimum path cost (2) is at least one, and at least two at connectivity nine in a counterexample. At eight a counterexample excludes two paths between four marks of cost one in the same switch.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof by parity and independent switches. The internal checker exercises the switch operation on the examples of Theorem 4.
+
+### COMB-FIVE-FLOW-TWO-MARK-LIMIT
+
+[A fixed factor with only two coverable marks at cyclic connectivity nine](combinatorics/FIVE_FLOW_TRANSVERSALS.md)
+
+**Exact scope:** The two graphs from the four-mark test have oddness zero. Another simple cubic graph of order 108, girth and cyclic edge-connectivity nine has oddness zero and a specified factor with six 9-cycles and one 54-cycle for which at most two marks can be covered, with equality, over both phases and all markings.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Python 3.12.3 checks of three even factors, girth, 37,260 disjoint neighborhood pairs, phase isomorphism and 531,441 markings.
 
 ### COMB-ODD-ORIENTATION
 

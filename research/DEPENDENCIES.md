@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 25515 claim/source nodes, 20044 implication rules and 158 documented equivalence components. conditional: 316; falsified: 56; open: 1067; proved: 24076.
+The graph contains 25519 claim/source nodes, 20048 implication rules and 158 documented equivalence components. conditional: 316; falsified: 56; open: 1067; proved: 24080.
 
 The complete endpoint inventory contains 1283 records. Curated topic obligation lists omit 162 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -15465,6 +15465,8 @@ A smallest cubic counterexample would give at least 24 three-edge paths whose ou
 
 For a prescribed matching orientation and cyclic factor directions, only cuts with all matching exits directed outwards need testing. For a factor with six odd cycles at cyclic connectivity at least eight, four marks with tips opposite throughout the four sign tests suffice. For a specified factor at nine all markings in both phases can fall short even on a graph with a five-flow.
 
+For six odd cycles at cyclic connectivity nine, three covered marks on different paths suffice. At eight it suffices to attain at least one transversal from each complementary pair. Minimum oddness constrains every cycle switch. It remains to force sufficient coverage or find flows without it. All three examples limiting coverage have oddness zero.
+
 One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.
 
 For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.
@@ -15755,6 +15757,10 @@ For three-row MR grids over GF(256) the upper bound 63 allows arbitrary global c
 | [COMB-FIVE-FLOW-LABEL-DISTANCE](combinatorics/FIVE_FLOW_LABELS.md) | proved | complete | none in declared routes |
 | [COMB-FIVE-FLOW-FOUR-TIPS](combinatorics/FIVE_FLOW_LABELS.md) | proved | complete | none in declared routes |
 | [COMB-FIVE-FLOW-COVERAGE-LIMIT](combinatorics/FIVE_FLOW_LABELS.md) | proved | complete | none in declared routes |
+| [COMB-FIVE-FLOW-TRANSVERSAL-NINE](combinatorics/FIVE_FLOW_TRANSVERSALS.md) | proved | complete | none in declared routes |
+| [COMB-FIVE-FLOW-TRANSVERSALS-EIGHT](combinatorics/FIVE_FLOW_TRANSVERSALS.md) | proved | complete | none in declared routes |
+| [COMB-FIVE-FLOW-MINIMUM-SWITCHES](combinatorics/FIVE_FLOW_TRANSVERSALS.md) | proved | complete | none in declared routes |
+| [COMB-FIVE-FLOW-TWO-MARK-LIMIT](combinatorics/FIVE_FLOW_TRANSVERSALS.md) | proved | complete | none in declared routes |
 | [COMB-ODD-ORIENTATION](combinatorics/ODD_PRIME_ORIENTATION.md) | proved | partial | none in declared routes |
 | [COMB-ODD-THETA-TESTS](combinatorics/ODD_PRIME_ORIENTATION.md) | proved | partial | none in declared routes |
 | [COMB-THETA-NONZERO-LAWS](combinatorics/THETA_GRAPH.md) | proved | partial | none in declared routes |
@@ -16507,7 +16513,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 86 routes (653 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 86 routes (657 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
