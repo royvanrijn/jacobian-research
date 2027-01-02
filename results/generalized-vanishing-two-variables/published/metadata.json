@@ -39,5 +39,9 @@
     "title": "Preprint",
     "type": "publication",
     "subtype": "preprint"
-  }
+  },
+  "hexagon_publication_date": "2026-10-27",
+  "hexagon_version_date": "2026-10-28",
+  "hexagon_archive": "hexagon-v2/deposited-files.json",
+  "hexagon_record_checked": "2027-01-02"
 }

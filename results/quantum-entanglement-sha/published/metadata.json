@@ -1,0 +1,37 @@
+{
+  "title": "Quantum Entanglement and Error Correction in Tate–Shafarevich Groups",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "summary": "For pure qubit stabilizer states, exact order-four multiplicities over one real quadratic field recover all cut entropies. Applications include erasure recovery, error weights, balanced rank inequalities, two-primary saturation, a conditioned prime-density transition, quantum Gilbert–Varshamov distance with separate prime-height bounds and explicit twists for three codes.",
+  "status": "published-preprint",
+  "publication_date": "2027-01-02",
+  "hexagon": "https://hexagonmath.org/2701.00748v3",
+  "license": "CC-BY-4.0",
+  "pdf": "paper.pdf",
+  "source": "source.zip",
+  "source_bundle": "source.zip",
+  "original_upload": "uploaded-source.zip",
+  "source_member_sha256": {
+    "main.tex": "5dfbb5b22857dceaa7df5fb902c3ea558270ac30c6917d4e36a193847e7267aa"
+  },
+  "verification": {
+    "scope": "The public PDF and main.tex match the sizes and SHA-256 digests in the Hexagon version record. The original upload matches the recorded archive digest. All 67 masks and 220 indices in Appendix A on page 20 of the public PDF match certificate.txt in order.",
+    "limits": "These checks establish file identity only. Independent mathematical review remains open.",
+    "evidence": [
+      "hexagon-metadata.json",
+      "deposited-files.json",
+      "../certificate.txt"
+    ]
+  },
+  "publication_record_checked": "2027-01-02",
+  "current_edition": "../",
+  "abstract": "For every pure qubit stabilizer state we realize four times the entropy of each subsystem, in bits, as the multiplicity of the cyclic factor of order four in a two-primary Tate–Shafarevich group modulo its divisible subgroup. All subsystems use twists of one elliptic curve over one real quadratic field. The key step is a signed trace formula that raises two complementary rational Selmer problems by one level. Applied to an encoding, the multiplicities determine the optimal entanglement fidelity after each known erasure and the support distribution of undetected Pauli errors. We prove a transition law for these multiplicities in a specified prime ensemble. The same ensemble attains the quantum Gilbert–Varshamov rate with probability tending to one. Direct sampling of the physical graph by one prime gives finite height bounds, unconditional and under the generalized Riemann hypothesis for Dedekind zeta functions. A separate construction with auxiliary twist factors gives explicit realizations of the five-qubit, Steane and Shor codes over the same field. In the five-qubit example every balanced cut forces rank zero and twelve cyclic factors of order four, exhausting the two-primary group.",
+  "abstract_format": "latex",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  }
+}

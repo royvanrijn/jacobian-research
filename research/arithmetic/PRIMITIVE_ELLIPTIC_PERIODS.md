@@ -1,7 +1,7 @@
 # Primitive elliptic periods and the Noether–Lefschetz dimension
 
 For the dimension and pure cohomology the shortest proof is the
-[direct period on the unmarked space](../../unpublished/primitive-elliptic-periods/main.tex)
+[direct period on the unmarked space](../../results/primitive-elliptic-periods/main.tex)
 (Theorem 2 and Proposition 3). The marked argument below also determines
 the primitive coefficient on the universal abelian variety. The two
 periods have different exponents.
@@ -119,7 +119,7 @@ gives
 \[
   \mathcal P_f(Z_{g,d})=\int_0^{i\infty}(T_df)(z)z^{2g-3}\,dz .
 \]
-See the [complete construction and proof](../../unpublished/primitive-elliptic-periods/paper.pdf),
+See the [complete construction and proof](../../results/primitive-elliptic-periods/paper.pdf),
 §§3–4. This holds for \(g\ge4\), \(d>0\), \(f\in S_{2g}\).
 A relation modulo Hodge polynomials makes the period vanish on the
 image of the same linear combination of Hecke operators. A nonzero
@@ -793,7 +793,7 @@ and \(C_{g,d}\) the Chow lift given by the defining pushforward of
 In particular the product class is \(20\lambda_3\) and for \(d>0\)
 the coefficient is \(20\sigma_7(d)\lambda_3\), counting all maps.
 
-The [complete proof](../../unpublished/primitive-elliptic-periods/main.tex)
+The [complete proof](../../results/primitive-elliptic-periods/main.tex)
 is Theorem 6, §6, (14)–(15). It is independent of the cohomology and
 classification arguments. The issue raised in [Canning–Oprea–Pandharipande,
 v3, p. 45](https://arxiv.org/pdf/2408.08718v3#page=45) is the class
@@ -843,7 +843,7 @@ of N5 we obtain
  C_{5,d}=11\sigma_9(d)\lambda_4\quad(d>0).
 \]
 
-The [article, Theorem 7 and Lemmas 8–9](../../unpublished/primitive-elliptic-periods/main.tex)
+The [article, Theorem 7 and Lemmas 8–9](../../results/primitive-elliptic-periods/main.tex)
 contains the proof. [Canning–Oprea–Pandharipande, Proposition 38](https://arxiv.org/pdf/2408.08718v3#page=45)
 prove the identity after Torelli pullback. To prove it on the ambient
 stack we use the following inputs.
@@ -989,7 +989,7 @@ coefficients of E₄²/24 and −E₄E₆/24 and divisor sums through degree 64.
 For N6, independently check the open theorem of Carasca–Redigolo,
 the two different supports, the cap product on the omitted locus,
 and algebraicity on the boundary strata.
-See the [manuscript review record](../../unpublished/primitive-elliptic-periods/README.md).
+See the [manuscript review record](../../results/primitive-elliptic-periods/README.md).
 There is no claim of external review,
 independent replay, formal verification, priority, all-genus Chow modularity or
 Torelli nonvanishing.

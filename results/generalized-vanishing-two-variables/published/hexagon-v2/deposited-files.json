@@ -1,0 +1,26 @@
+{
+  "record": "https://hexagonmath.org/2610.00580v2",
+  "retrieved": "2027-01-02",
+  "pdf_download": "https://hexagonmath.org/pdf/2610.00580v2",
+  "source_download": "https://hexagonmath.org/src/2610.00580v2",
+  "metadata_download": "https://hexagonmath.org/api/v1/works/2610.00580v2",
+  "source_tree": "https://hexagonmath.org/api/v1/works/2610.00580v2/source",
+  "source_bundle_note": "The public ZIP contains main.tex and references.bib. Both match the Zenodo source files byte for byte.",
+  "files": [
+    {
+      "file": "paper.pdf",
+      "md5": "3987d3343c1112b0249e5369cdeebf7f",
+      "sha256": "5b7afc781e51b64bd5d7d0a5669766ce695b31a049823b2ae727e2e986456cf9"
+    },
+    {
+      "file": "source.zip",
+      "md5": "dbbe2cdae6095c81fdca7c25d3af6547",
+      "sha256": "9de08462a70cc03e08f5f8396795e22b5e4e9bc704b785e8d0173cecb90ae307"
+    },
+    {
+      "file": "hexagon-metadata.json",
+      "md5": "b4fb78df7fd5d87e839a694f4a45610e",
+      "sha256": "6d8f39e41f37e7e7c71d9f2d574383f3e058d0f814f11e7b857d47d3139177cd"
+    }
+  ]
+}

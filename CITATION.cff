@@ -16,6 +16,39 @@ url: "https://github.com/royvanrijn/jacobian-research"
 references:
   - type: article
     status: preprint
+    title: "Quantum Entanglement and Error Correction in Tate–Shafarevich Groups"
+    authors:
+      - family-names: van Rijn
+        given-names: Roy
+        orcid: "https://orcid.org/0009-0000-2808-0645"
+    year: 2027
+    version: "2701.00748v3"
+    url: "https://hexagonmath.org/2701.00748v3"
+
+  - type: article
+    status: preprint
+    title: "Elliptic Noether–Lefschetz classes and the pure cohomology of $\\mathcal A_g$ in degree $2g-2$"
+    authors:
+      - family-names: van Rijn
+        given-names: Roy
+        orcid: "https://orcid.org/0009-0000-2808-0645"
+    year: 2027
+    version: "2701.00731v1"
+    url: "https://hexagonmath.org/2701.00731v1"
+
+  - type: article
+    status: preprint
+    title: "Improved upper bounds for binary codes of lengths 22 and 23"
+    authors:
+      - family-names: van Rijn
+        given-names: Roy
+        orcid: "https://orcid.org/0009-0000-2808-0645"
+    year: 2027
+    version: "2701.00714v1"
+    url: "https://hexagonmath.org/2701.00714v1"
+
+  - type: article
+    status: preprint
     title: "Exact growth of Brauer invariants of a fixed K3 surface"
     authors:
       - family-names: van Rijn
@@ -67,6 +100,28 @@ references:
     year: 2026
     url: "https://hexagonmath.org/2612.11065v1"
 
+  - type: article
+    status: preprint
+    title: "Sharp multiplicity one for K3 point counts modulo p"
+    authors:
+      - family-names: van Rijn
+        given-names: Roy
+        orcid: "https://orcid.org/0009-0000-2808-0645"
+    year: 2026
+    version: "2612.11048v1"
+    url: "https://hexagonmath.org/2612.11048v1"
+
+  - type: article
+    status: preprint
+    title: "Modular degree and two-Selmer groups"
+    authors:
+      - family-names: van Rijn
+        given-names: Roy
+        orcid: "https://orcid.org/0009-0000-2808-0645"
+    year: 2026
+    version: "2612.11038v1"
+    url: "https://hexagonmath.org/2612.11038v1"
+
   - type: book
     title: "Hecke Algebras and Arithmetic at 2"
     authors:
@@ -86,6 +141,17 @@ references:
     year: 2026
     version: "2612.07214v1"
     url: "https://hexagonmath.org/2612.07214v1"
+
+  - type: article
+    status: preprint
+    title: "Erdős Problem 943 and the Asymptotics of Square-Full Triples"
+    authors:
+      - family-names: van Rijn
+        given-names: Roy
+        orcid: "https://orcid.org/0009-0000-2808-0645"
+    year: 2026
+    version: "2612.02061v1"
+    url: "https://hexagonmath.org/2612.02061v1"
 
   - type: article
     status: preprint
@@ -215,12 +281,34 @@ references:
 
   - type: article
     status: preprint
+    title: "Counterexamples to the Mathieu Property: From Explicit Quotient Constructions to a General Classification"
+    authors:
+      - family-names: van Rijn
+        given-names: Roy
+        orcid: "https://orcid.org/0009-0000-2808-0645"
+    year: 2026
+    version: "2611.00556v1"
+    url: "https://hexagonmath.org/2611.00556v1"
+
+  - type: article
+    status: preprint
     title: "The Generalized Vanishing Conjecture: The Two-Variable Theorem and the First Failing Dimension"
     authors:
       - family-names: van Rijn
         given-names: Roy
     year: 2026
     doi: "10.5281/zenodo.21803325"
+
+  - type: article
+    status: preprint
+    title: "The Generalized Vanishing Conjecture: The Two-Variable Theorem and the First Failing Dimension"
+    authors:
+      - family-names: van Rijn
+        given-names: Roy
+        orcid: "https://orcid.org/0009-0000-2808-0645"
+    year: 2026
+    version: "2610.00580v2"
+    url: "https://hexagonmath.org/2610.00580v2"
 
   - type: article
     status: preprint

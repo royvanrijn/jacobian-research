@@ -2,14 +2,9 @@
 
 [Article](paper.pdf) · [LaTeX](main.tex) · [Mathematical record](../../research/arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md)
 
-[Hexagon source ZIP](primitive-elliptic-periods-hexagon-source.zip) · [Copy-ready form](HEXAGON.txt) · [Form data and checksums](hexagon-metadata.json)
+**Roy van Rijn** · [Hexagon preprint v1](https://hexagonmath.org/2701.00731v1) · 1 January 2027 · [Deposited files](published/)
 
-Ready for mathematical review. The local package has not been submitted.
-The [submission form](https://hexagonmath.org/submit), [source requirements](https://hexagonmath.org/about)
-and [guidelines](https://hexagonmath.org/guidelines) were checked on 1 January 2027.
-The author selected CC BY 4.0 and reserved the human-understanding declaration
-for submission. The contributor must confirm the declarations and preview.
-Only the ZIP goes in the source field.
+The [local ZIP](primitive-elliptic-periods-hexagon-source.zip) contains the same TeX as the public source. The [form](HEXAGON.txt) and [field values](hexagon-metadata.json) describe the local preparation. See the [public record](published/hexagon-metadata.json) for the submitted declarations.
 
 ## Scope and build
 

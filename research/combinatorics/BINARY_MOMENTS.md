@@ -16,7 +16,7 @@ belong to \(\{0,1,2,3,19,20,21,22,23\}\). At length 27, size 169 and
 minimum distance at least twelve, **every** column must have sign sum
 \(1\bmod8\). These are necessary conditions.
 
-**Length 23.** The [contact argument](../../unpublished/binary-distance-ten/main.tex)
+**Length 23.** The [contact argument](../../results/binary-distance-ten/main.tex)
 excludes all 149-word cases and gives \(A(23,10)\le148\). The
 [exclusion of 150](BINARY_23_UPPER.md) is a separate argument.
 

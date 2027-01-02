@@ -5,7 +5,7 @@
     "orcid": "0009-0000-2808-0645"
   },
   "summary": "For pure qubit stabilizer states, exact order-four multiplicities over one real quadratic field recover all cut entropies. Applications include erasure recovery, error weights, balanced rank inequalities, two-primary saturation, a conditioned prime-density transition, quantum Gilbert–Varshamov distance with separate prime-height bounds and explicit twists for three codes.",
-  "status": "submission-pending",
+  "status": "draft",
   "published": false,
   "catalogued_on": "2027-01-01",
   "source": "main.tex",
@@ -27,18 +27,24 @@
     "appendix": "Two clean builds from the single-file ZIP produced identical PDFs. All 67 hexadecimal masks and 220 decimal witness indices on page 20 matched certificate.txt in order. All 21 rendered pages matched the previous local PDF at 120 dpi."
   },
   "next_steps": [
-    "Resubmit the corrected source ZIP to Hexagon and check Appendix A in the platform preview.",
     "Seek specialist review of the signed trace, simultaneous pairing construction and the bounded-degree prime estimates.",
     "Independently replay the twelve-prime descent certificate."
   ],
   "submission": {
     "venue": "Hexagon",
-    "reserved_identifier": "hexagon:2701.00748v2",
-    "status": "changes-requested",
-    "source": "Moderator note supplied by the author. The corrected archive is prepared locally."
+    "identifier": "hexagon:2701.00748v3",
+    "status": "published",
+    "url": "https://hexagonmath.org/2701.00748v3",
+    "publication_date": "2027-01-02",
+    "public_record_verified": true,
+    "verified_on": "2027-01-02"
   },
   "source_bundle": "quantum-sha-hexagon-2701.00748-appendix.zip",
   "source_bundle_members": {
     "main.tex": "main.tex"
-  }
+  },
+  "submitted": true,
+  "hexagon": "https://hexagonmath.org/2701.00748v3",
+  "published_edition": "published/",
+  "publication_record_checked": "2027-01-02"
 }

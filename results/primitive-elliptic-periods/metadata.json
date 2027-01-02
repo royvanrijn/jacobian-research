@@ -27,10 +27,22 @@
   },
   "next_steps": [
     "Seek specialist review of the rank-two current, the imprimitive lattice densities, the all-rank spin formula, and the quartic evaluation and Chow localization in genus four.",
-    "Check the open theorem of Carasca and Redigolo, the boundary weights and the graph action on the omitted locus in genus five.",
-    "At submission the contributor must choose the human-understanding declaration and confirm the intellectual responsibilities and distribution rights."
+    "Check the open theorem of Carasca and Redigolo, the boundary weights and the graph action on the omitted locus in genus five."
   ],
   "revised_on": "2027-01-01",
   "source_bundle": "primitive-elliptic-periods-hexagon-source.zip",
-  "hexagon_fields": "hexagon-metadata.json"
+  "hexagon_fields": "hexagon-metadata.json",
+  "submission": {
+    "venue": "Hexagon",
+    "identifier": "hexagon:2701.00731v1",
+    "status": "published",
+    "url": "https://hexagonmath.org/2701.00731v1",
+    "publication_date": "2027-01-01",
+    "public_record_verified": true,
+    "verified_on": "2027-01-02"
+  },
+  "submitted": true,
+  "hexagon": "https://hexagonmath.org/2701.00731v1",
+  "published_edition": "published/",
+  "publication_record_checked": "2027-01-02"
 }

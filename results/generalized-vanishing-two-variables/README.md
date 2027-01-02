@@ -1,6 +1,6 @@
 # The Generalized Vanishing Conjecture: The Two-Variable Theorem and the First Failing Dimension
 
-[Paper](generalized-vanishing-two-variables.pdf) · [LaTeX](main.tex) · [Source archive](source.zip) · [Deposited edition](published/)
+[Paper](generalized-vanishing-two-variables.pdf) · [LaTeX](main.tex) · [Source archive](source.zip) · [Deposited editions](published/) · [Hexagon v2](https://hexagonmath.org/2610.00580v2)
 
 Let $\Lambda$ be a constant-coefficient differential operator over a characteristic-zero field. In two variables, suppose $\Lambda^m(P^m)=0$ for every positive integer $m$. Then for every polynomial $Q$,
 

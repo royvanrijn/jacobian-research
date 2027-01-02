@@ -15692,10 +15692,10 @@ For three-row MR grids over GF(256) the upper bound 63 allows arbitrary global c
 | [COMB-FIVE-22](combinatorics/FIVE_FACTOR_CODES.md) | proved | partial | none in declared routes |
 | [COMB-FIVE-23](combinatorics/FIVE_FACTOR_CODES.md) | proved | complete | none in declared routes |
 | [COMB-BINARY-22-UPPER](combinatorics/BINARY_22_UPPER.md) | proved | complete | none in declared routes |
-| [COMB-BINARY-23-CONTACTS](../unpublished/binary-distance-ten/main.tex) | proved | complete | none in declared routes |
-| [COMB-BINARY-23-UPPER](../unpublished/binary-distance-ten/main.tex) | proved | complete | none in declared routes |
+| [COMB-BINARY-23-CONTACTS](../results/binary-distance-ten/main.tex) | proved | complete | none in declared routes |
+| [COMB-BINARY-23-UPPER](../results/binary-distance-ten/main.tex) | proved | complete | none in declared routes |
 | [COMB-BINARY-23-PROFILE](combinatorics/BINARY_23_UPPER.md) | proved | complete | none in declared routes |
-| [COMB-BINARY-22-EIGHTY](../unpublished/binary-distance-ten/main.tex) | proved | complete | none in declared routes |
+| [COMB-BINARY-22-EIGHTY](../results/binary-distance-ten/main.tex) | proved | complete | none in declared routes |
 | [COMB-BINARY-ODD-MOMENTS](combinatorics/BINARY_MOMENTS.md) | proved | complete | none in declared routes |
 | [COMB-BINARY-27-UPPER](combinatorics/BINARY_SLICES.md) | proved | complete | none in declared routes |
 | [COMB-BINARY-23-FIVE-CLASSES](combinatorics/BINARY_SLICES.md) | proved | complete | none in declared routes |

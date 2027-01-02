@@ -1,0 +1,35 @@
+{
+  "title": "Elliptic Noether–Lefschetz classes and the pure cohomology of $\\mathcal A_g$ in degree $2g-2$",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "summary": "For every g ≥ 2 the lowest weight in degree 2g−2 has a basis of square-free Hodge monomials and the first dim S_{2g} elliptic homomorphism classes. Direct periods at 2g−2 give independence. Satake intersection cohomology restricts isomorphically to this space. In genus four, the rational Chow kernel off the Jacobian locus is spanned by λ₁³ and λ₃, and the elliptic series is λ₃ E₈/24. In genus five the rational cycle map is injective through codimension four by an open-set theorem of Carasca and Redigolo and a diagonal argument. The elliptic series is −λ₄ E₁₀/24.",
+  "status": "published-preprint",
+  "publication_date": "2027-01-01",
+  "hexagon": "https://hexagonmath.org/2701.00731v1",
+  "license": "CC-BY-4.0",
+  "pdf": "paper.pdf",
+  "source": "source.zip",
+  "source_bundle": "source.zip",
+  "source_member_sha256": {
+    "main.tex": "2fba6b9cb4a566bebb11160270e4d86b1cfb294ac25824ca6cf4983edbda0601"
+  },
+  "verification": {
+    "scope": "The public PDF and main.tex match the sizes and SHA-256 digests in the Hexagon version record.",
+    "limits": "These checks establish file identity only. Independent mathematical review remains open.",
+    "evidence": [
+      "hexagon-metadata.json",
+      "deposited-files.json"
+    ]
+  },
+  "publication_record_checked": "2027-01-02",
+  "current_edition": "../",
+  "abstract": "We prove the dimension conjecture of García, Greer and Iribar López for elliptic Noether–Lefschetz classes on the moduli space of principally polarized abelian varieties in every genus $g\\ge2$. Let $s$ be the dimension of the space of level-one cusp forms of weight $2g$. The classes counting elliptic homomorphisms of degrees $1,\\ldots,s$ and the square-free Hodge monomials of codimension $g-1$ form a basis of the lowest weight part of rational cohomology in degree $2g-2$. Restriction from Satake intersection cohomology is an isomorphism onto this space. We construct compact tests in a rank-two cusp that turn the elliptic classes into Hecke periods at $2g-2$. Absolute convergence of the Euler product there gives independence modulo tautological classes in both parities. We also prove modularity in the rational Chow ring in genera four and five. Quartic theta expansions give the genus-four product class $20\\lambda_3$. In genus five, using finite generation on an open set due to Carasca and Redigolo, we prove injectivity of the cycle map through codimension four and obtain the product class $11\\lambda_4$.",
+  "abstract_format": "latex",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  }
+}

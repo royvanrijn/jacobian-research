@@ -167,10 +167,10 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Three inequivalent binary codes of length 22 and distance ten | Internal result | proved | [Source](FIVE_FACTOR_CODES.md) |
 | Translation kernels at length 23 and distance ten | Internal result | proved | [Source](FIVE_FACTOR_CODES.md) |
 | At most 81 binary words of length 22 and minimum distance ten | Internal result | proved | [Source](BINARY_22_UPPER.md) |
-| At most 148 binary words of length 23 and minimum distance ten | Unpublished; independent review pending | proved | [Source](../../unpublished/binary-distance-ten/README.md) |
-| At most 149 binary words of length 23 and minimum distance ten | Unpublished; independent review pending | proved | [Source](../../unpublished/binary-distance-ten/README.md) |
+| At most 148 binary words of length 23 and minimum distance ten | Published preprints | proved | [Source](../../results/README.md) |
+| At most 149 binary words of length 23 and minimum distance ten | Published preprints | proved | [Source](../../results/README.md) |
 | Common neighbours and repeated differences in the 128-word profile | Internal result | proved | [Source](BINARY_23_UPPER.md) |
-| At most 80 binary words of length 22 and minimum distance ten | Unpublished; independent review pending | proved | [Source](../../unpublished/binary-distance-ten/README.md) |
+| At most 80 binary words of length 22 and minimum distance ten | Published preprints | proved | [Source](../../results/README.md) |
 | Column congruences at sizes 149 and 169 | Internal result | proved | [Source](BINARY_MOMENTS.md) |
 | At most 168 binary words of length 27 and minimum distance twelve | Internal result | proved | [Source](BINARY_SLICES.md) |
 | Five possible column classes at 149 words | Internal result | proved | [Source](BINARY_SLICES.md) |
@@ -279,13 +279,13 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Stabilizer entropies from order-four factors over one quadratic field | Internal result | proved | [Source](STABILIZER_ERASURES.md) |
 | Exact erasure correction and optimal fidelity from three Sha multiplicities | Internal result | proved | [Source](STABILIZER_ERASURES.md) |
 | Supported logical classes and the sum of two eight-Selmer images | Internal result | proved | [Source](STABILIZER_ERASURES.md) |
-| Balanced rank inequalities for order-four multiplicities | Submission pending at Hexagon | proved | [Source](../../results/quantum-entanglement-sha/README.md) |
-| Maximal entanglement determines the whole two-primary group | Submission pending at Hexagon | proved | [Source](../../results/quantum-entanglement-sha/README.md) |
-| Exact Pauli error support and weight distributions from Sha | Submission pending at Hexagon | proved | [Source](../../results/quantum-entanglement-sha/README.md) |
-| Two thresholds for a difference of three Sha multiplicities | Submission pending at Hexagon | proved | [Source](../../results/quantum-entanglement-sha/README.md) |
-| Minimum distance and the erasure transition in one Sha ensemble | Submission pending at Hexagon | proved | [Source](../../results/quantum-entanglement-sha/README.md) |
-| Affine correction for complementary rational pairings | Submission pending at Hexagon | proved | [Source](../../results/quantum-entanglement-sha/README.md) |
-| Five-qubit, Steane and Shor twists over one explicit field | Submission pending at Hexagon | proved | [Source](../../results/quantum-entanglement-sha/README.md) |
+| Balanced rank inequalities for order-four multiplicities | Published preprints | proved | [Source](../../results/README.md) |
+| Maximal entanglement determines the whole two-primary group | Published preprints | proved | [Source](../../results/README.md) |
+| Exact Pauli error support and weight distributions from Sha | Published preprints | proved | [Source](../../results/README.md) |
+| Two thresholds for a difference of three Sha multiplicities | Published preprints | proved | [Source](../../results/README.md) |
+| Minimum distance and the erasure transition in one Sha ensemble | Published preprints | proved | [Source](../../results/README.md) |
+| Affine correction for complementary rational pairings | Published preprints | proved | [Source](../../results/README.md) |
+| Five-qubit, Steane and Shor twists over one explicit field | Published preprints | proved | [Source](../../results/README.md) |
 | Sharp three-quarter rigidity and the masses of all extremizers | Internal result | proved | [Source](ARITHMETIC_INTERLACE.md) |
 | Gaussian fluctuations for the interlace count of a uniform graph | Internal result | proved | [Source](ARITHMETIC_INTERLACE.md) |
 | Growing zero-offset pools in a simultaneous prime limit | Internal result | proved | [Source](ARITHMETIC_INTERLACE.md) |

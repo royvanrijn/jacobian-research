@@ -2,16 +2,13 @@
 
 Each title links to the current paper, its main results and its sources. The edition links identify the original public versions. A later repository revision can differ from the deposited text.
 
-## Pending submissions
-
-| Paper | Submission |
-|---|---|
-| [Quantum Entanglement and Error Correction in Tate–Shafarevich Groups](quantum-entanglement-sha/) | Hexagon changes requested · `hexagon:2701.00748v2` |
-
 ## Public editions
 
 | Paper | Public version | Archived files |
 |---|---|---|
+| [Quantum Entanglement and Error Correction in Tate–Shafarevich Groups](quantum-entanglement-sha/) | [Hexagon v3 · 2 January 2027](https://hexagonmath.org/2701.00748v3) | [Files](quantum-entanglement-sha/published/) |
+| [Elliptic Noether–Lefschetz classes and the pure cohomology of \(\mathcal A_g\) in degree \(2g-2\)](primitive-elliptic-periods/) | [Hexagon v1 · 1 January 2027](https://hexagonmath.org/2701.00731v1) | [Files](primitive-elliptic-periods/published/) |
+| [Improved upper bounds for binary codes of lengths 22 and 23](binary-distance-ten/) | [Hexagon v1 · 1 January 2027](https://hexagonmath.org/2701.00714v1) | [Files](binary-distance-ten/published/) |
 | [Exact growth of Brauer invariants of a fixed K3 surface](k3-brauer-growth/) | [Hexagon v1 · 30 December 2026](https://hexagonmath.org/2612.12599v1) | [Files](k3-brauer-growth/published/) |
 | [Prescribing Two-Primary Tate–Shafarevich Groups with One Varying Prime](prescribing-sha/) | [Hexagon v1 · 30 December 2026](https://hexagonmath.org/2612.12593v1) | [Files](prescribing-sha/published/) |
 | [Universal Binary Codes in One Modular Form](universal-binary-codes/) | [Hexagon v1 · 30 December 2026](https://hexagonmath.org/2612.12589v1) | [Files](universal-binary-codes/published/) |

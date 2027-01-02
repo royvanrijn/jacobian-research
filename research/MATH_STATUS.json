@@ -191467,7 +191467,7 @@
           "sources": [
             {
               "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-              "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+              "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
               "locator": "N1–N2, (1)–(16) and the genus-nine polynomial"
             }
           ],
@@ -191503,7 +191503,7 @@
           "sources": [
             {
               "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-              "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+              "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
               "locator": "N3, The full rank argument, (16)–(17)"
             }
           ],
@@ -191527,7 +191527,7 @@
           "sources": [
             {
               "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-              "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+              "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
               "locator": "N4, (18), Pure cohomology in degree 2g−2"
             }
           ],
@@ -191551,11 +191551,11 @@
           "sources": [
             {
               "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-              "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+              "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
               "locator": "N5, Rational Chow in genus four"
             },
             {
-              "path": "../unpublished/primitive-elliptic-periods/main.tex",
+              "path": "../results/primitive-elliptic-periods/main.tex",
               "sha256": "2fba6b9cb4a566bebb11160270e4d86b1cfb294ac25824ca6cf4983edbda0601",
               "locator": "thm:chow, §6, (14)–(15)"
             }
@@ -191580,11 +191580,11 @@
           "sources": [
             {
               "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-              "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+              "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
               "locator": "N6, Rational Chow in genus five"
             },
             {
-              "path": "../unpublished/primitive-elliptic-periods/main.tex",
+              "path": "../results/primitive-elliptic-periods/main.tex",
               "sha256": "2fba6b9cb4a566bebb11160270e4d86b1cfb294ac25824ca6cf4983edbda0601",
               "locator": "thm:five, §7 and (16)"
             }
@@ -207735,11 +207735,11 @@
           "title": "At most 148 binary words of length 23 and minimum distance ten",
           "state": "proved",
           "scope": "Every binary code of length 23 with minimum distance at least ten has at most 148 words. Equivalently A(22,9) = A(23,10) ≤ 148. No restriction on linearity, parity or symmetry is required.",
-          "canonical_source": "../unpublished/binary-distance-ten/main.tex",
-          "checker": "../unpublished/binary-distance-ten/contacts.py",
+          "canonical_source": "../results/binary-distance-ten/main.tex",
+          "checker": "../results/binary-distance-ten/contacts.py",
           "artifact_hash": "sha256:605c1cd5548a807d0f7554356914ad76c0cc7c484557d3f411fa55fc410a9f69",
           "evidence": [
-            "../unpublished/binary-distance-ten/contacts.py"
+            "../results/binary-distance-ten/contacts.py"
           ],
           "proof_type": "written with finite checks",
           "independent_replay": false,
@@ -207750,7 +207750,7 @@
           "dependency_coverage": "complete",
           "sources": [
             {
-              "path": "../unpublished/binary-distance-ten/main.tex",
+              "path": "../results/binary-distance-ten/main.tex",
               "sha256": "b72b6d7f52d1f13a5271f9344a5ce6c855e21f8b7e23a5bff314ea26d32450ea",
               "locator": "Theorem 1 (main) at length 23, Sections 1 and 3–7, including Lemmas 4 (ind) and 5 (support)"
             }
@@ -207777,12 +207777,12 @@
           "title": "At most 149 binary words of length 23 and minimum distance ten",
           "state": "proved",
           "scope": "Every binary code of length 23 and minimum Hamming distance at least ten has at most 149 words. Equivalently A(22,9) = A(23,10) ≤ 149. There is no assumption on linearity, encoding, parity or translation kernel.",
-          "canonical_source": "../unpublished/binary-distance-ten/main.tex",
+          "canonical_source": "../results/binary-distance-ten/main.tex",
           "checker": "combinatorics/replay/check_binary_23_upper.py",
           "artifact_hash": "sha256:9d411589ee4651e086077be3c80aaff696bf78ebf3979b743fe76c3a319aac84",
           "evidence": [
             "combinatorics/replay/check_binary_23_upper.py",
-            "../unpublished/binary-distance-ten/arithmetic.py"
+            "../results/binary-distance-ten/arithmetic.py"
           ],
           "proof_type": "written",
           "independent_replay": false,
@@ -207798,7 +207798,7 @@
               "locator": "Theorem (Length 23), through Two edges after switching"
             },
             {
-              "path": "../unpublished/binary-distance-ten/main.tex",
+              "path": "../results/binary-distance-ten/main.tex",
               "sha256": "b72b6d7f52d1f13a5271f9344a5ce6c855e21f8b7e23a5bff314ea26d32450ea",
               "locator": "Proposition 6 (direct), Appendix A, using equations (6) and (7) of Section 3"
             }
@@ -207821,7 +207821,7 @@
           ],
           "additional_checkers": [
             {
-              "path": "../unpublished/binary-distance-ten/arithmetic.py",
+              "path": "../results/binary-distance-ten/arithmetic.py",
               "sha256": "4c194ea6207a062ab38e550ee638499879f4704fd187a11b6183faf6967d0dc2"
             }
           ]
@@ -207887,15 +207887,15 @@
           "title": "At most 80 binary words of length 22 and minimum distance ten",
           "state": "proved",
           "scope": "Every binary code of length 22 with minimum distance at least ten has at most 80 words. Equivalently A(21,9) = A(22,10) ≤ 80. The proof excludes size 81 directly.",
-          "canonical_source": "../unpublished/binary-distance-ten/main.tex",
+          "canonical_source": "../results/binary-distance-ten/main.tex",
           "checker": "combinatorics/replay/binary_moments.py",
           "artifact_hash": "sha256:2206ced7ec37a9b355920fe2d1e691d4a4ec5a476526f7402dafbe2e885511a9",
           "evidence": [
             "combinatorics/replay/binary_moments.py",
             "combinatorics/replay/check_binary_triangles.cpp",
             "combinatorics/replay/generate_binary_moments.py",
-            "../unpublished/binary-distance-ten/incidence.cpp",
-            "../unpublished/binary-distance-ten/arithmetic.py"
+            "../results/binary-distance-ten/incidence.cpp",
+            "../results/binary-distance-ten/arithmetic.py"
           ],
           "proof_type": "written with finite checks",
           "independent_replay": false,
@@ -207907,11 +207907,11 @@
           "sources": [
             {
               "path": "combinatorics/BINARY_MOMENTS.md",
-              "sha256": "81cd083f00bf062fe2d819ce2079dd39d066e36f9d8b376c111d4fee5c086ed4",
+              "sha256": "b54989358530a98c12163771915a285dc8464c0d1e2797077542fbf63cf38c6d",
               "locator": "Theorem (Eighty words), A common test through Six rational comparisons"
             },
             {
-              "path": "../unpublished/binary-distance-ten/main.tex",
+              "path": "../results/binary-distance-ten/main.tex",
               "sha256": "b72b6d7f52d1f13a5271f9344a5ce6c855e21f8b7e23a5bff314ea26d32450ea",
               "locator": "Theorem 1 at length 22, Section 2, charge and local"
             }
@@ -207934,11 +207934,11 @@
           ],
           "additional_checkers": [
             {
-              "path": "../unpublished/binary-distance-ten/incidence.cpp",
+              "path": "../results/binary-distance-ten/incidence.cpp",
               "sha256": "b994650d4468e2754f2aca57902c490984a571fe87426cf33d2ae2932db649fc"
             },
             {
-              "path": "../unpublished/binary-distance-ten/arithmetic.py",
+              "path": "../results/binary-distance-ten/arithmetic.py",
               "sha256": "4c194ea6207a062ab38e550ee638499879f4704fd187a11b6183faf6967d0dc2"
             }
           ]
@@ -207964,7 +207964,7 @@
           "sources": [
             {
               "path": "combinatorics/BINARY_MOMENTS.md",
-              "sha256": "81cd083f00bf062fe2d819ce2079dd39d066e36f9d8b376c111d4fee5c086ed4",
+              "sha256": "b54989358530a98c12163771915a285dc8464c0d1e2797077542fbf63cf38c6d",
               "locator": "Theorem (Odd sizes), The character test at odd sizes through Bounding the number of marks"
             }
           ]
@@ -207991,7 +207991,7 @@
           "sources": [
             {
               "path": "combinatorics/BINARY_SLICES.md",
-              "sha256": "4a82a5b7813fb53242a5d04228ed7bb8f4ee44c7e02923a7795e1df982bb6fed",
+              "sha256": "317c8cfe37ae6e5f3acf003bc6f73812da68950191c81e3b229b0cc81aaff4b4",
               "locator": "Theorem (Length 27) through Short sums and the last links"
             }
           ],
@@ -208034,7 +208034,7 @@
           "sources": [
             {
               "path": "combinatorics/BINARY_SLICES.md",
-              "sha256": "4a82a5b7813fb53242a5d04228ed7bb8f4ee44c7e02923a7795e1df982bb6fed",
+              "sha256": "317c8cfe37ae6e5f3acf003bc6f73812da68950191c81e3b229b0cc81aaff4b4",
               "locator": "Theorem (Five classes) through What remains at size 149"
             }
           ]
@@ -589675,7 +589675,7 @@
         "sources": [
           {
             "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-            "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+            "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
             "locator": "N1, (4)–(7), metric bound, lift criterion and contraction"
           }
         ],
@@ -589693,7 +589693,7 @@
         "sources": [
           {
             "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-            "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+            "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
             "locator": "A compact current on the rank-two parabolic, (8)–(12)"
           }
         ],
@@ -589711,7 +589711,7 @@
         "sources": [
           {
             "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-            "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+            "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
             "locator": "Elliptic lattices and the signed wall, (13)–(14)"
           }
         ],
@@ -589729,7 +589729,7 @@
         "sources": [
           {
             "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-            "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+            "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
             "locator": "N3, odd genera, including the zero cusp spaces in genera 3, 5 and 7"
           }
         ],
@@ -589748,7 +589748,7 @@
         "sources": [
           {
             "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-            "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+            "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
             "locator": "N4, S. Canning, D. Petersen and O. Taïbi, arXiv:2601.05888v1, §2, pp. 6 and 11, and §7, Theorem 7.1"
           }
         ],
@@ -589766,7 +589766,7 @@
         "sources": [
           {
             "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-            "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+            "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
             "locator": "N4, A. H. Durfee, arXiv:alg-geom/9302004v1, Lemma 2(2)"
           }
         ],
@@ -589784,7 +589784,7 @@
         "sources": [
           {
             "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-            "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+            "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
             "locator": "N4, J. Giansiracusa, A. Kupers and B. Tshishiku, arXiv:1907.07782v2, Theorem 13"
           }
         ],
@@ -589802,7 +589802,7 @@
         "sources": [
           {
             "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-            "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+            "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
             "locator": "N4, C. Halleck-Dubé, arXiv:2611.26750v1, Theorems 1.1 and 1.4 and §1.14"
           }
         ],
@@ -589820,7 +589820,7 @@
         "sources": [
           {
             "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-            "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+            "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
             "locator": "N4, K. Hulek and O. Tommasi, appendix by O. Taïbi, arXiv:1712.03771v3, Appendix, Remark 4, Definitions 4–5 and Theorem 32"
           }
         ],
@@ -589838,7 +589838,7 @@
         "sources": [
           {
             "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-            "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+            "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
             "locator": "N4, O. Taïbi, arXiv:2510.00656v2, Definition 3.1.3, Remark 3.1.4, (4.7.3) and Propositions 3.5.2 and 6.2.1"
           }
         ],
@@ -589856,11 +589856,11 @@
         "sources": [
           {
             "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-            "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+            "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
             "locator": "N2 and The full rank argument, (16)–(17), invertibility and the initial cusp coefficients"
           },
           {
-            "path": "../unpublished/primitive-elliptic-periods/main.tex",
+            "path": "../results/primitive-elliptic-periods/main.tex",
             "sha256": "2fba6b9cb4a566bebb11160270e4d86b1cfb294ac25824ca6cf4983edbda0601",
             "locator": "prop:rank"
           }
@@ -589878,13 +589878,13 @@
         "dependency_coverage": "partial",
         "sources": [
           {
-            "path": "../unpublished/primitive-elliptic-periods/main.tex",
+            "path": "../results/primitive-elliptic-periods/main.tex",
             "sha256": "2fba6b9cb4a566bebb11160270e4d86b1cfb294ac25824ca6cf4983edbda0601",
             "locator": "lem:direct, §3 and (5)–(7)"
           },
           {
             "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-            "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+            "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
             "locator": "Direct proof of independence"
           }
         ],
@@ -589901,13 +589901,13 @@
         "dependency_coverage": "partial",
         "sources": [
           {
-            "path": "../unpublished/primitive-elliptic-periods/main.tex",
+            "path": "../results/primitive-elliptic-periods/main.tex",
             "sha256": "2fba6b9cb4a566bebb11160270e4d86b1cfb294ac25824ca6cf4983edbda0601",
             "locator": "thm:direct, (3), §§3–4, the signed determinant and unfolding"
           },
           {
             "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-            "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+            "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
             "locator": "Direct proof of independence"
           }
         ],
@@ -589924,13 +589924,13 @@
         "dependency_coverage": "partial",
         "sources": [
           {
-            "path": "../unpublished/primitive-elliptic-periods/main.tex",
+            "path": "../results/primitive-elliptic-periods/main.tex",
             "sha256": "2fba6b9cb4a566bebb11160270e4d86b1cfb294ac25824ca6cf4983edbda0601",
             "locator": "§6, I, §1.1, Theorem 4(ii), Corollary 6.20, pp. 94–96 and 146–147"
           },
           {
             "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-            "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+            "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
             "locator": "N5, The geometric structure of A₄, the structure of the Prym map, double solids and Γ₀₀-divisors, §1.1, Theorem 4(ii), Corollary 6.20, pp. 94–96 and 146–147"
           }
         ],
@@ -589947,13 +589947,13 @@
         "dependency_coverage": "partial",
         "sources": [
           {
-            "path": "../unpublished/primitive-elliptic-periods/main.tex",
+            "path": "../results/primitive-elliptic-periods/main.tex",
             "sha256": "2fba6b9cb4a566bebb11160270e4d86b1cfb294ac25824ca6cf4983edbda0601",
             "locator": "§6, DL, Theorem 4.2, §4.5 and Corollary 4.4"
           },
           {
             "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-            "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+            "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
             "locator": "N5, Intersection theory on moduli of smooth complete intersections, Theorem 4.2, §4.5 and Corollary 4.4"
           }
         ],
@@ -589970,13 +589970,13 @@
         "dependency_coverage": "partial",
         "sources": [
           {
-            "path": "../unpublished/primitive-elliptic-periods/main.tex",
+            "path": "../results/primitive-elliptic-periods/main.tex",
             "sha256": "2fba6b9cb4a566bebb11160270e4d86b1cfb294ac25824ca6cf4983edbda0601",
             "locator": "§6, COP, v3, Theorem 1 and proof of Proposition 37, p. 45"
           },
           {
             "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-            "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+            "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
             "locator": "N5, Tautological and non-tautological cycles on the moduli space of abelian varieties, v3, Theorem 1 and proof of Proposition 37, p. 45"
           }
         ],
@@ -589993,13 +589993,13 @@
         "dependency_coverage": "partial",
         "sources": [
           {
-            "path": "../unpublished/primitive-elliptic-periods/main.tex",
+            "path": "../results/primitive-elliptic-periods/main.tex",
             "sha256": "2fba6b9cb4a566bebb11160270e4d86b1cfb294ac25824ca6cf4983edbda0601",
             "locator": "§6, IL, v2, §1.6 and Proposition 18(b)"
           },
           {
             "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-            "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+            "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
             "locator": "N5, Noether–Lefschetz cycles on the moduli space of abelian varieties, v2, §1.6 and Proposition 18(b)"
           }
         ],
@@ -590016,13 +590016,13 @@
         "dependency_coverage": "partial",
         "sources": [
           {
-            "path": "../unpublished/primitive-elliptic-periods/main.tex",
+            "path": "../results/primitive-elliptic-periods/main.tex",
             "sha256": "2fba6b9cb4a566bebb11160270e4d86b1cfb294ac25824ca6cf4983edbda0601",
             "locator": "§6, GGL, v1, Conjecture 1, (38)–(39), pp. 24–25"
           },
           {
             "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-            "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+            "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
             "locator": "N5, Symplectic Noether–Lefschetz modularity, v1, Conjecture 1, (38)–(39), pp. 24–25"
           }
         ],
@@ -590039,13 +590039,13 @@
         "dependency_coverage": "partial",
         "sources": [
           {
-            "path": "../unpublished/primitive-elliptic-periods/main.tex",
+            "path": "../results/primitive-elliptic-periods/main.tex",
             "sha256": "2fba6b9cb4a566bebb11160270e4d86b1cfb294ac25824ca6cf4983edbda0601",
             "locator": "§6, Quartics at the origin and (14)"
           },
           {
             "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-            "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+            "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
             "locator": "N5 and Remaining Chow question"
           }
         ],
@@ -590062,13 +590062,13 @@
         "dependency_coverage": "partial",
         "sources": [
           {
-            "path": "../unpublished/primitive-elliptic-periods/main.tex",
+            "path": "../results/primitive-elliptic-periods/main.tex",
             "sha256": "2fba6b9cb4a566bebb11160270e4d86b1cfb294ac25824ca6cf4983edbda0601",
             "locator": "§6, All degrees, (15) and A prime test for Chow modularity"
           },
           {
             "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-            "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+            "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
             "locator": "N5 and Remaining Chow question"
           }
         ],
@@ -590085,13 +590085,13 @@
         "dependency_coverage": "partial",
         "sources": [
           {
-            "path": "../unpublished/primitive-elliptic-periods/main.tex",
+            "path": "../results/primitive-elliptic-periods/main.tex",
             "sha256": "2fba6b9cb4a566bebb11160270e4d86b1cfb294ac25824ca6cf4983edbda0601",
             "locator": "§7, CR, Theorem I.2, p. 2 and proof of Corollary 9.3, pp. 95–96"
           },
           {
             "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-            "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+            "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
             "locator": "N6 and Remaining Chow question, CR, Theorem I.2, p. 2 and proof of Corollary 9.3, pp. 95–96"
           }
         ],
@@ -590108,13 +590108,13 @@
         "dependency_coverage": "partial",
         "sources": [
           {
-            "path": "../unpublished/primitive-elliptic-periods/main.tex",
+            "path": "../results/primitive-elliptic-periods/main.tex",
             "sha256": "2fba6b9cb4a566bebb11160270e4d86b1cfb294ac25824ca6cf4983edbda0601",
             "locator": "§7, L, Lemmas 1–3, §2"
           },
           {
             "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-            "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+            "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
             "locator": "N6 and Remaining Chow question, L, Lemmas 1–3, §2"
           }
         ],
@@ -590131,13 +590131,13 @@
         "dependency_coverage": "partial",
         "sources": [
           {
-            "path": "../unpublished/primitive-elliptic-periods/main.tex",
+            "path": "../results/primitive-elliptic-periods/main.tex",
             "sha256": "2fba6b9cb4a566bebb11160270e4d86b1cfb294ac25824ca6cf4983edbda0601",
             "locator": "§7, CPT, §3.1, Lemma 4.1, Proposition 4.4 and Theorem 2.4, Tables 2–4"
           },
           {
             "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-            "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+            "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
             "locator": "N6 and Remaining Chow question, CPT, §3.1, Lemma 4.1, Proposition 4.4 and Theorem 2.4, Tables 2–4"
           }
         ],
@@ -590154,13 +590154,13 @@
         "dependency_coverage": "partial",
         "sources": [
           {
-            "path": "../unpublished/primitive-elliptic-periods/main.tex",
+            "path": "../results/primitive-elliptic-periods/main.tex",
             "sha256": "2fba6b9cb4a566bebb11160270e4d86b1cfb294ac25824ca6cf4983edbda0601",
             "locator": "§7, CPT, §6.1, proof of Theorem 1.10, p. 26"
           },
           {
             "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-            "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+            "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
             "locator": "N6 and Remaining Chow question, CPT, §6.1, proof of Theorem 1.10, p. 26"
           }
         ],
@@ -590177,13 +590177,13 @@
         "dependency_coverage": "partial",
         "sources": [
           {
-            "path": "../unpublished/primitive-elliptic-periods/main.tex",
+            "path": "../results/primitive-elliptic-periods/main.tex",
             "sha256": "2fba6b9cb4a566bebb11160270e4d86b1cfb294ac25824ca6cf4983edbda0601",
             "locator": "§7, HT, §4, Proposition 2 and Theorems 17, 33"
           },
           {
             "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-            "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+            "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
             "locator": "N6 and Remaining Chow question, HT, §4, Proposition 2 and Theorems 17, 33"
           }
         ],
@@ -590200,13 +590200,13 @@
         "dependency_coverage": "partial",
         "sources": [
           {
-            "path": "../unpublished/primitive-elliptic-periods/main.tex",
+            "path": "../results/primitive-elliptic-periods/main.tex",
             "sha256": "2fba6b9cb4a566bebb11160270e4d86b1cfb294ac25824ca6cf4983edbda0601",
             "locator": "lem:diagonal, Lemma 8, §7.1, (16) and the cap product on D"
           },
           {
             "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-            "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+            "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
             "locator": "N6 and Remaining Chow question"
           }
         ],
@@ -590223,13 +590223,13 @@
         "dependency_coverage": "partial",
         "sources": [
           {
-            "path": "../unpublished/primitive-elliptic-periods/main.tex",
+            "path": "../results/primitive-elliptic-periods/main.tex",
             "sha256": "2fba6b9cb4a566bebb11160270e4d86b1cfb294ac25824ca6cf4983edbda0601",
             "locator": "lem:boundary, Lemma 9, §7.2, cone strata and Leray"
           },
           {
             "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-            "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+            "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
             "locator": "N6 and Remaining Chow question"
           }
         ],
@@ -590246,13 +590246,13 @@
         "dependency_coverage": "partial",
         "sources": [
           {
-            "path": "../unpublished/primitive-elliptic-periods/main.tex",
+            "path": "../results/primitive-elliptic-periods/main.tex",
             "sha256": "2fba6b9cb4a566bebb11160270e4d86b1cfb294ac25824ca6cf4983edbda0601",
             "locator": "§7.3, truncation at n−p and Hodge indices"
           },
           {
             "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-            "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+            "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
             "locator": "N6 and Remaining Chow question"
           }
         ],
@@ -590270,11 +590270,11 @@
         "sources": [
           {
             "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-            "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+            "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
             "locator": "N4, (19), spin weights and the equality case"
           },
           {
-            "path": "../unpublished/primitive-elliptic-periods/main.tex",
+            "path": "../results/primitive-elliptic-periods/main.tex",
             "sha256": "2fba6b9cb4a566bebb11160270e4d86b1cfb294ac25824ca6cf4983edbda0601",
             "locator": "prop:upper"
           }
@@ -590293,7 +590293,7 @@
         "sources": [
           {
             "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-            "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+            "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
             "locator": "N4, half-spin sign and the comparison with Appendix Remark 6(ii)"
           }
         ],
@@ -590310,7 +590310,7 @@
         "dependency_coverage": "partial",
         "sources": [
           {
-            "path": "../unpublished/primitive-elliptic-periods/main.tex",
+            "path": "../results/primitive-elliptic-periods/main.tex",
             "sha256": "2fba6b9cb4a566bebb11160270e4d86b1cfb294ac25824ca6cf4983edbda0601",
             "locator": "thm:main"
           }
@@ -590329,7 +590329,7 @@
         "sources": [
           {
             "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-            "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+            "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
             "locator": "Evidence and review"
           }
         ],
@@ -590350,7 +590350,7 @@
         "sources": [
           {
             "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-            "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+            "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
             "locator": "Remaining Chow question"
           }
         ],
@@ -599653,7 +599653,7 @@
         "sources": [
           {
             "path": "combinatorics/BINARY_MOMENTS.md",
-            "sha256": "81cd083f00bf062fe2d819ce2079dd39d066e36f9d8b376c111d4fee5c086ed4",
+            "sha256": "b54989358530a98c12163771915a285dc8464c0d1e2797077542fbf63cf38c6d",
             "locator": "Allocating a triangle and Incidence and clique bounds"
           },
           {
@@ -599676,7 +599676,7 @@
         "sources": [
           {
             "path": "combinatorics/BINARY_MOMENTS.md",
-            "sha256": "81cd083f00bf062fe2d819ce2079dd39d066e36f9d8b376c111d4fee5c086ed4",
+            "sha256": "b54989358530a98c12163771915a285dc8464c0d1e2797077542fbf63cf38c6d",
             "locator": "Six rational comparisons"
           },
           {
@@ -599699,7 +599699,7 @@
         "sources": [
           {
             "path": "combinatorics/BINARY_MOMENTS.md",
-            "sha256": "81cd083f00bf062fe2d819ce2079dd39d066e36f9d8b376c111d4fee5c086ed4",
+            "sha256": "b54989358530a98c12163771915a285dc8464c0d1e2797077542fbf63cf38c6d",
             "locator": "Signed cost beyond the least representatives and Bounding the number of marks"
           },
           {
@@ -599721,12 +599721,12 @@
         "dependency_coverage": "complete",
         "sources": [
           {
-            "path": "../unpublished/binary-distance-ten/main.tex",
+            "path": "../results/binary-distance-ten/main.tex",
             "sha256": "b72b6d7f52d1f13a5271f9344a5ce6c855e21f8b7e23a5bff314ea26d32450ea",
             "locator": "Sections 4 and 5, including Lemmas 4 and 5"
           },
           {
-            "path": "../unpublished/binary-distance-ten/contacts.py",
+            "path": "../results/binary-distance-ten/contacts.py",
             "sha256": "605c1cd5548a807d0f7554356914ad76c0cc7c484557d3f411fa55fc410a9f69",
             "locator": "cert, potential, obstruction and controls"
           }
@@ -599744,12 +599744,12 @@
         "dependency_coverage": "complete",
         "sources": [
           {
-            "path": "../unpublished/binary-distance-ten/main.tex",
+            "path": "../results/binary-distance-ten/main.tex",
             "sha256": "b72b6d7f52d1f13a5271f9344a5ce6c855e21f8b7e23a5bff314ea26d32450ea",
             "locator": "Sections 3, 6 and 7"
           },
           {
-            "path": "../unpublished/binary-distance-ten/contacts.py",
+            "path": "../results/binary-distance-ten/contacts.py",
             "sha256": "605c1cd5548a807d0f7554356914ad76c0cc7c484557d3f411fa55fc410a9f69",
             "locator": "coarse_profiles, mixed, even_lists, slice_possible, short_impossible, zero and replay"
           }
@@ -599770,16 +599770,16 @@
         "sources": [
           {
             "path": "combinatorics/BINARY_MOMENTS.md",
-            "sha256": "81cd083f00bf062fe2d819ce2079dd39d066e36f9d8b376c111d4fee5c086ed4",
+            "sha256": "b54989358530a98c12163771915a285dc8464c0d1e2797077542fbf63cf38c6d",
             "locator": "Length 23 and Bounding the number of marks"
           },
           {
             "path": "combinatorics/BINARY_SLICES.md",
-            "sha256": "4a82a5b7813fb53242a5d04228ed7bb8f4ee44c7e02923a7795e1df982bb6fed",
+            "sha256": "317c8cfe37ae6e5f3acf003bc6f73812da68950191c81e3b229b0cc81aaff4b4",
             "locator": "What remains at size 149"
           },
           {
-            "path": "../unpublished/binary-distance-ten/main.tex",
+            "path": "../results/binary-distance-ten/main.tex",
             "sha256": "b72b6d7f52d1f13a5271f9344a5ce6c855e21f8b7e23a5bff314ea26d32450ea",
             "locator": "Theorem 1, nonexistence of 149 words"
           }
@@ -599799,7 +599799,7 @@
         "sources": [
           {
             "path": "combinatorics/BINARY_SLICES.md",
-            "sha256": "4a82a5b7813fb53242a5d04228ed7bb8f4ee44c7e02923a7795e1df982bb6fed",
+            "sha256": "317c8cfe37ae6e5f3acf003bc6f73812da68950191c81e3b229b0cc81aaff4b4",
             "locator": "From characters to opposite slices through Short sums and the last links"
           },
           {
@@ -599822,7 +599822,7 @@
         "sources": [
           {
             "path": "combinatorics/BINARY_SLICES.md",
-            "sha256": "4a82a5b7813fb53242a5d04228ed7bb8f4ee44c7e02923a7795e1df982bb6fed",
+            "sha256": "317c8cfe37ae6e5f3acf003bc6f73812da68950191c81e3b229b0cc81aaff4b4",
             "locator": "Length 23 through Finishing four classes"
           },
           {
@@ -907732,7 +907732,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-          "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+          "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
           "locator": "N1–N2, (12)–(16), coefficient Gysin, labelled unfolding and substitution"
         }
       },
@@ -907748,7 +907748,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-          "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+          "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
           "locator": "N3, (16)–(17), invertible Hecke series, primitive restriction, top Hodge pairing and the low genera"
         }
       },
@@ -907763,7 +907763,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-          "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+          "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
           "locator": "N2, (16)–(17) and the triangular cusp basis"
         }
       },
@@ -907776,7 +907776,7 @@
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
-          "path": "../unpublished/primitive-elliptic-periods/main.tex",
+          "path": "../results/primitive-elliptic-periods/main.tex",
           "sha256": "2fba6b9cb4a566bebb11160270e4d86b1cfb294ac25824ca6cf4983edbda0601",
           "locator": "Theorem 2, §4, equations (8)–(10) and the adjugate substitution"
         }
@@ -907791,7 +907791,7 @@
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
-          "path": "../unpublished/primitive-elliptic-periods/main.tex",
+          "path": "../results/primitive-elliptic-periods/main.tex",
           "sha256": "2fba6b9cb4a566bebb11160270e4d86b1cfb294ac25824ca6cf4983edbda0601",
           "locator": "§6, even jets, GRR and (14)"
         }
@@ -907805,7 +907805,7 @@
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
-          "path": "../unpublished/primitive-elliptic-periods/main.tex",
+          "path": "../results/primitive-elliptic-periods/main.tex",
           "sha256": "2fba6b9cb4a566bebb11160270e4d86b1cfb294ac25824ca6cf4983edbda0601",
           "locator": "§6, (15), the three rank counts and induction on indices"
         }
@@ -907824,7 +907824,7 @@
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
-          "path": "../unpublished/primitive-elliptic-periods/main.tex",
+          "path": "../results/primitive-elliptic-periods/main.tex",
           "sha256": "2fba6b9cb4a566bebb11160270e4d86b1cfb294ac25824ca6cf4983edbda0601",
           "locator": "thm:chow, §6, the two localizations, product projection and divisor sums"
         }
@@ -907838,7 +907838,7 @@
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
-          "path": "../unpublished/primitive-elliptic-periods/main.tex",
+          "path": "../results/primitive-elliptic-periods/main.tex",
           "sha256": "2fba6b9cb4a566bebb11160270e4d86b1cfb294ac25824ca6cf4983edbda0601",
           "locator": "lem:diagonal, Lemma 8, §7.1, generic restrictions and the cap product on D"
         }
@@ -907855,7 +907855,7 @@
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
-          "path": "../unpublished/primitive-elliptic-periods/main.tex",
+          "path": "../results/primitive-elliptic-periods/main.tex",
           "sha256": "2fba6b9cb4a566bebb11160270e4d86b1cfb294ac25824ca6cf4983edbda0601",
           "locator": "lem:boundary, Lemma 9, §7.2, the Gysin and Leray arguments"
         }
@@ -907871,7 +907871,7 @@
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
-          "path": "../unpublished/primitive-elliptic-periods/main.tex",
+          "path": "../results/primitive-elliptic-periods/main.tex",
           "sha256": "2fba6b9cb4a566bebb11160270e4d86b1cfb294ac25824ca6cf4983edbda0601",
           "locator": "§7.3, proof using (16) with first support of dimension less than p"
         }
@@ -907890,7 +907890,7 @@
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
-          "path": "../unpublished/primitive-elliptic-periods/main.tex",
+          "path": "../results/primitive-elliptic-periods/main.tex",
           "sha256": "2fba6b9cb4a566bebb11160270e4d86b1cfb294ac25824ca6cf4983edbda0601",
           "locator": "thm:five, §7, the two deleted dimensions and cohomological modularity"
         }
@@ -907904,7 +907904,7 @@
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
-          "path": "../unpublished/primitive-elliptic-periods/main.tex",
+          "path": "../results/primitive-elliptic-periods/main.tex",
           "sha256": "2fba6b9cb4a566bebb11160270e4d86b1cfb294ac25824ca6cf4983edbda0601",
           "locator": "prop:rank, §2, common eigenform in the Hecke image and nonvanishing at 2g−2"
         }
@@ -907922,7 +907922,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-          "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+          "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
           "locator": "N4, the spin degree bound, the level-one equality cases and the minimum degree for GL₄"
         }
       },
@@ -907938,7 +907938,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-          "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+          "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
           "locator": "N4, the root number exponent, half-spin sign, SO₄ exclusion and vanishing in degree 2g−1"
         }
       },
@@ -907955,7 +907955,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-          "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+          "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
           "locator": "N4, comparison of the period lower bound and Satake upper bound via weight restriction"
         }
       },
@@ -907972,7 +907972,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-          "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+          "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
           "locator": "N3 and the primitive restriction after (17), with the square-free basis in N4 and the coefficient map in manuscript §2"
         }
       },
@@ -907988,7 +907988,7 @@
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
-          "path": "../unpublished/primitive-elliptic-periods/main.tex",
+          "path": "../results/primitive-elliptic-periods/main.tex",
           "sha256": "2fba6b9cb4a566bebb11160270e4d86b1cfb294ac25824ca6cf4983edbda0601",
           "locator": "thm:main, comparison of the two bases and intersection with the tautological subspace"
         }
@@ -908006,7 +908006,7 @@
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
-          "path": "../unpublished/primitive-elliptic-periods/main.tex",
+          "path": "../results/primitive-elliptic-periods/main.tex",
           "sha256": "2fba6b9cb4a566bebb11160270e4d86b1cfb294ac25824ca6cf4983edbda0601",
           "locator": "thm:main, The coefficient map in §2 and the dimension comparison at the end of §5"
         }
@@ -908021,7 +908021,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-          "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+          "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
           "locator": "N3 restricted to odd g ≥ 3"
         }
       },
@@ -915073,7 +915073,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/BINARY_MOMENTS.md",
-          "sha256": "81cd083f00bf062fe2d819ce2079dd39d066e36f9d8b376c111d4fee5c086ed4",
+          "sha256": "b54989358530a98c12163771915a285dc8464c0d1e2797077542fbf63cf38c6d",
           "locator": "The row test at length 22, Six rational comparisons"
         },
         "assessment": "The signed first moment bounds the total weighted credits by the spectral energy. Odd singleton and pair floors and the complementary pair cancellation put every size-81 candidate in the excluded range."
@@ -915088,7 +915088,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/BINARY_MOMENTS.md",
-          "sha256": "81cd083f00bf062fe2d819ce2079dd39d066e36f9d8b376c111d4fee5c086ed4",
+          "sha256": "b54989358530a98c12163771915a285dc8464c0d1e2797077542fbf63cf38c6d",
           "locator": "The character test at odd sizes, equation (5) and final comparison"
         },
         "assessment": "Normalization preserves even row weights. The excesses exceed the two cubic slacks of 32,560 and 18,144 respectively, excluding the stated classes."
@@ -915103,7 +915103,7 @@
         "status": "proved",
         "dependency_coverage": "complete",
         "proof": {
-          "path": "../unpublished/binary-distance-ten/main.tex",
+          "path": "../results/binary-distance-ten/main.tex",
           "sha256": "b72b6d7f52d1f13a5271f9344a5ce6c855e21f8b7e23a5bff314ea26d32450ea",
           "locator": "Theorem 1 at length 23 and Sections 1 and 3–7"
         },
@@ -915118,7 +915118,7 @@
         "status": "proved",
         "dependency_coverage": "complete",
         "proof": {
-          "path": "../unpublished/binary-distance-ten/main.tex",
+          "path": "../results/binary-distance-ten/main.tex",
           "sha256": "b72b6d7f52d1f13a5271f9344a5ce6c855e21f8b7e23a5bff314ea26d32450ea",
           "locator": "Theorem 1"
         },
@@ -915135,7 +915135,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/BINARY_SLICES.md",
-          "sha256": "4a82a5b7813fb53242a5d04228ed7bb8f4ee44c7e02923a7795e1df982bb6fed",
+          "sha256": "317c8cfe37ae6e5f3acf003bc6f73812da68950191c81e3b229b0cc81aaff4b4",
           "locator": "Theorem (Length 27), From characters to opposite slices and Short sums and the last links"
         },
         "assessment": "Select 169 rows and normalize by parity. Every column sum is one modulo eight by the earlier restriction. The degree, slice and link bounds exclude all remaining budgets."
@@ -915151,7 +915151,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/BINARY_SLICES.md",
-          "sha256": "4a82a5b7813fb53242a5d04228ed7bb8f4ee44c7e02923a7795e1df982bb6fed",
+          "sha256": "317c8cfe37ae6e5f3acf003bc6f73812da68950191c81e3b229b0cc81aaff4b4",
           "locator": "Theorem (Five classes) and Finishing four classes"
         },
         "assessment": "The mixed-profile tests remove four of the nine column classes permitted by the earlier restriction."
@@ -1077234,7 +1077234,7 @@
               ]
             },
             {
-              "path": "../unpublished/primitive-elliptic-periods/main.tex",
+              "path": "../results/primitive-elliptic-periods/main.tex",
               "locator": "bibitem CMOP — v4, Definition 4, Theorem 6, (9)",
               "role": "mathematical_input",
               "nodes": [
@@ -1077304,7 +1077304,7 @@
               ]
             },
             {
-              "path": "../unpublished/primitive-elliptic-periods/main.tex",
+              "path": "../results/primitive-elliptic-periods/main.tex",
               "locator": "bibitem IL — v2, §1.6 and Proposition 18(b)",
               "role": "mathematical_input",
               "nodes": [
@@ -1077666,7 +1077666,7 @@
               ]
             },
             {
-              "path": "../unpublished/primitive-elliptic-periods/main.tex",
+              "path": "../results/primitive-elliptic-periods/main.tex",
               "locator": "bibitem GGL — Theorem A, (2) and Conjecture 2",
               "role": "mathematical_input",
               "nodes": [
@@ -1077683,7 +1077683,7 @@
               ]
             },
             {
-              "path": "../unpublished/primitive-elliptic-periods/main.tex",
+              "path": "../results/primitive-elliptic-periods/main.tex",
               "locator": "bibitem GGL — v1, Conjecture 1, (38)–(39), pp. 24–25",
               "role": "mathematical_input",
               "nodes": [
@@ -1077701,7 +1077701,7 @@
               ]
             },
             {
-              "path": "../unpublished/primitive-elliptic-periods/main.tex",
+              "path": "../results/primitive-elliptic-periods/main.tex",
               "locator": "bibitem GGL — v1, Theorem A",
               "role": "mathematical_input",
               "nodes": [
@@ -1077731,7 +1077731,7 @@
           "verification_basis": "Read the complete intersection calculation for type (2,3) in P³ and the localization on p. 32. Only the open vanishing and irreducibility of the codimension-two complement are used, avoiding the hyperelliptic exponent misprint.",
           "uses": [
             {
-              "path": "../unpublished/primitive-elliptic-periods/main.tex",
+              "path": "../results/primitive-elliptic-periods/main.tex",
               "locator": "bibitem DL — Theorem 4.2, §4.5 and Corollary 4.4",
               "role": "mathematical_input",
               "nodes": [
@@ -1077764,7 +1077764,7 @@
           "verification_basis": "Read §1.1 and §§6.16–6.20, including degree 128, multiplicity 256 at zero and the quartic base locus. The hypothesis allows theta-nulls.",
           "uses": [
             {
-              "path": "../unpublished/primitive-elliptic-periods/main.tex",
+              "path": "../results/primitive-elliptic-periods/main.tex",
               "locator": "bibitem I — §1.1, Theorem 4(ii), Corollary 6.20, pp. 94–96 and 146–147",
               "role": "mathematical_input",
               "nodes": [
@@ -1077796,7 +1077796,7 @@
           "verification_basis": "Inspected the generic restriction, norm and localization steps. The graph version with two different omitted loci is proved in the manuscript.",
           "uses": [
             {
-              "path": "../unpublished/primitive-elliptic-periods/main.tex",
+              "path": "../results/primitive-elliptic-periods/main.tex",
               "locator": "bibitem L — Lemmas 1–3, §2",
               "role": "mathematical_input",
               "nodes": [
@@ -1077829,7 +1077829,7 @@
           "verification_basis": "Read Theorem I.2, the definitions of the opens, selected strata in §§6–8 and the deduction on pp. 95–96. The extra hypothesis on the Chow of A₄ in Corollary 9.3 is used for the removed product. The open theorem is an imported preprint result.",
           "uses": [
             {
-              "path": "../unpublished/primitive-elliptic-periods/main.tex",
+              "path": "../results/primitive-elliptic-periods/main.tex",
               "locator": "bibitem CR — Theorem I.2, p. 2 and proof of Corollary 9.3, pp. 95–96",
               "role": "mathematical_input",
               "nodes": [
@@ -1077940,7 +1077940,7 @@
               ]
             },
             {
-              "path": "../unpublished/primitive-elliptic-periods/main.tex",
+              "path": "../results/primitive-elliptic-periods/main.tex",
               "locator": "bibitem P — §§5.4–5.5, Theorem 5.1",
               "role": "context",
               "nodes": [
@@ -1078077,7 +1078077,7 @@
               ]
             },
             {
-              "path": "../unpublished/primitive-elliptic-periods/main.tex",
+              "path": "../results/primitive-elliptic-periods/main.tex",
               "locator": "bibitem COP — v3, Theorem 1 and proof of Proposition 37, p. 45",
               "role": "mathematical_input",
               "nodes": [
@@ -1078095,7 +1078095,7 @@
               ]
             },
             {
-              "path": "../unpublished/primitive-elliptic-periods/main.tex",
+              "path": "../results/primitive-elliptic-periods/main.tex",
               "locator": "bibitem COP — v3, Proposition 38, pp. 45–46",
               "role": "context",
               "nodes": [
@@ -1081012,7 +1081012,7 @@
               ]
             },
             {
-              "path": "../unpublished/primitive-elliptic-periods/main.tex",
+              "path": "../results/primitive-elliptic-periods/main.tex",
               "locator": "bibitem CPT — §2, pp. 6 and 11, and §7, Theorem 7.1",
               "role": "mathematical_input",
               "nodes": [
@@ -1081020,7 +1081020,7 @@
               ]
             },
             {
-              "path": "../unpublished/primitive-elliptic-periods/main.tex",
+              "path": "../results/primitive-elliptic-periods/main.tex",
               "locator": "bibitem CPT — §3.1, Lemma 4.1, Proposition 4.4 and Theorem 2.4, Tables 2–4",
               "role": "mathematical_input",
               "nodes": [
@@ -1081038,7 +1081038,7 @@
               ]
             },
             {
-              "path": "../unpublished/primitive-elliptic-periods/main.tex",
+              "path": "../results/primitive-elliptic-periods/main.tex",
               "locator": "bibitem CPT — §6.1, proof of Theorem 1.10, p. 26",
               "role": "mathematical_input",
               "nodes": [
@@ -1081228,7 +1081228,7 @@
               ]
             },
             {
-              "path": "../unpublished/primitive-elliptic-periods/main.tex",
+              "path": "../results/primitive-elliptic-periods/main.tex",
               "locator": "bibitem Y — Theorem 1.1",
               "role": "context",
               "nodes": [
@@ -1086077,7 +1086077,7 @@
               ]
             },
             {
-              "path": "../unpublished/primitive-elliptic-periods/main.tex",
+              "path": "../results/primitive-elliptic-periods/main.tex",
               "locator": "bibitem D — Lemma 2(2)",
               "role": "mathematical_input",
               "nodes": [
@@ -1086108,7 +1086108,7 @@
               ]
             },
             {
-              "path": "../unpublished/primitive-elliptic-periods/main.tex",
+              "path": "../results/primitive-elliptic-periods/main.tex",
               "locator": "bibitem GKT — Theorem 13",
               "role": "mathematical_input",
               "nodes": [
@@ -1086139,7 +1086139,7 @@
               ]
             },
             {
-              "path": "../unpublished/primitive-elliptic-periods/main.tex",
+              "path": "../results/primitive-elliptic-periods/main.tex",
               "locator": "bibitem HD — Theorems 1.1 and 1.4 and §1.14",
               "role": "mathematical_input",
               "nodes": [
@@ -1086182,7 +1086182,7 @@
               ]
             },
             {
-              "path": "../unpublished/primitive-elliptic-periods/main.tex",
+              "path": "../results/primitive-elliptic-periods/main.tex",
               "locator": "bibitem HT — Appendix, Remark 4, Definitions 4–5 and Theorem 32",
               "role": "mathematical_input",
               "nodes": [
@@ -1086190,7 +1086190,7 @@
               ]
             },
             {
-              "path": "../unpublished/primitive-elliptic-periods/main.tex",
+              "path": "../results/primitive-elliptic-periods/main.tex",
               "locator": "The sign in odd genus, Appendix, Remark 6(ii), p. 46",
               "role": "context",
               "nodes": [
@@ -1086198,7 +1086198,7 @@
               ]
             },
             {
-              "path": "../unpublished/primitive-elliptic-periods/main.tex",
+              "path": "../results/primitive-elliptic-periods/main.tex",
               "locator": "bibitem HT — §4, Proposition 2 and Theorems 17, 33",
               "role": "mathematical_input",
               "nodes": [
@@ -1086241,7 +1086241,7 @@
               ]
             },
             {
-              "path": "../unpublished/primitive-elliptic-periods/main.tex",
+              "path": "../results/primitive-elliptic-periods/main.tex",
               "locator": "bibitem T — Definition 3.1.3, Remark 3.1.4, (4.7.3) and Propositions 3.5.2 and 6.2.1",
               "role": "mathematical_input",
               "nodes": [
@@ -1087195,7 +1087195,7 @@
               ]
             },
             {
-              "path": "../unpublished/binary-distance-ten/main.tex",
+              "path": "../results/binary-distance-ten/main.tex",
               "locator": "bibitem Brouwer",
               "role": "context",
               "nodes": [
@@ -1087248,7 +1087248,7 @@
               ]
             },
             {
-              "path": "../unpublished/binary-distance-ten/main.tex",
+              "path": "../results/binary-distance-ten/main.tex",
               "locator": "bibitem GMS",
               "role": "context",
               "nodes": [
@@ -1087299,7 +1087299,7 @@
               ]
             },
             {
-              "path": "../unpublished/binary-distance-ten/main.tex",
+              "path": "../results/binary-distance-ten/main.tex",
               "locator": "bibitem Luo",
               "role": "context",
               "nodes": [
@@ -1087331,7 +1087331,7 @@
               ]
             },
             {
-              "path": "../unpublished/binary-distance-ten/main.tex",
+              "path": "../results/binary-distance-ten/main.tex",
               "locator": "bibitem Shoal",
               "role": "context",
               "nodes": [
@@ -1087373,7 +1087373,7 @@
               ]
             },
             {
-              "path": "../unpublished/binary-distance-ten/main.tex",
+              "path": "../results/binary-distance-ten/main.tex",
               "locator": "bibitem Best",
               "role": "context",
               "nodes": [
@@ -1087409,7 +1087409,7 @@
               ]
             },
             {
-              "path": "../unpublished/binary-distance-ten/main.tex",
+              "path": "../results/binary-distance-ten/main.tex",
               "locator": "bibitem TY",
               "role": "context",
               "nodes": [
@@ -1088617,7 +1088617,7 @@
           "verification_basis": "Inspected the scan of Table 1, printed p. 23, reporting 64–150 for (23,10).",
           "uses": [
             {
-              "path": "../unpublished/binary-distance-ten/main.tex",
+              "path": "../results/binary-distance-ten/main.tex",
               "locator": "bibitem Best76",
               "role": "context",
               "nodes": [
@@ -1088642,7 +1088642,7 @@
           "verification_basis": "Read the fixed-size coset-count inequality and proof. The listed distance-ten improvement concerns length 21.",
           "uses": [
             {
-              "path": "../unpublished/binary-distance-ten/main.tex",
+              "path": "../results/binary-distance-ten/main.tex",
               "locator": "bibitem CZL",
               "role": "context",
               "nodes": [
@@ -1088690,7 +1088690,7 @@
           "verification_basis": "The IBM Research abstract states the degree-sum lower bound and recurrence for triangle-free graphs. This is context only. Lemma 4 proves the variant allowing a matching directly.",
           "uses": [
             {
-              "path": "../unpublished/binary-distance-ten/main.tex",
+              "path": "../results/binary-distance-ten/main.tex",
               "locator": "bibitem Shearer",
               "role": "context",
               "nodes": [
@@ -1090717,7 +1090717,7 @@
           "bibitems": 12
         },
         {
-          "path": "../unpublished/primitive-elliptic-periods/main.tex",
+          "path": "../results/primitive-elliptic-periods/main.tex",
           "sha256": "2fba6b9cb4a566bebb11160270e4d86b1cfb294ac25824ca6cf4983edbda0601",
           "bibitems": 16
         }
@@ -1103346,11 +1103346,11 @@
           "proof_sources": [
             {
               "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-              "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+              "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
               "locator": "N1–N4, Direct proof of independence, (4)–(19)"
             },
             {
-              "path": "../unpublished/primitive-elliptic-periods/main.tex",
+              "path": "../results/primitive-elliptic-periods/main.tex",
               "sha256": "2fba6b9cb4a566bebb11160270e4d86b1cfb294ac25824ca6cf4983edbda0601",
               "locator": "Theorem 2, Proposition 3 and §§3–4"
             }
@@ -1103405,11 +1103405,11 @@
           "proof_sources": [
             {
               "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-              "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+              "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
               "locator": "N5 and Remaining Chow question"
             },
             {
-              "path": "../unpublished/primitive-elliptic-periods/main.tex",
+              "path": "../results/primitive-elliptic-periods/main.tex",
               "sha256": "2fba6b9cb4a566bebb11160270e4d86b1cfb294ac25824ca6cf4983edbda0601",
               "locator": "Theorem 6 and §6"
             }
@@ -1103465,11 +1103465,11 @@
           "proof_sources": [
             {
               "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-              "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+              "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
               "locator": "N6 and Remaining Chow question"
             },
             {
-              "path": "../unpublished/primitive-elliptic-periods/main.tex",
+              "path": "../results/primitive-elliptic-periods/main.tex",
               "sha256": "2fba6b9cb4a566bebb11160270e4d86b1cfb294ac25824ca6cf4983edbda0601",
               "locator": "Theorem 7 and §7"
             }
@@ -1103772,6 +1103772,13 @@
         {
           "path": "../results/README.md",
           "claims": [
+            "COMB-BINARY-23-CONTACTS",
+            "COMB-BINARY-22-EIGHTY",
+            "COMB-BINARY-23-UPPER",
+            "ARITH-NL-PRIMITIVE-PERIOD",
+            "ARITH-NL-DIMENSION",
+            "ARITH-NL-PURE",
+            "ARITH-NL-DIRECT-PERIOD",
             "COMB-SHA-RANK-INEQUALITIES",
             "COMB-SHA-BALANCED-SATURATION",
             "COMB-SHA-ERROR-WEIGHTS",
@@ -1103787,8 +1103794,8 @@
           "gaps": [],
           "statements": [],
           "role": "documentation",
-          "explanation": "Paper catalogue with pending submissions, public edition links and deposit archives.",
-          "sha256": "94ea67586f5b4b30667dab3b54fc05557f41856c55fde95cb2bf1ef4eb1dc3ac"
+          "explanation": "Paper catalogue with public edition links and deposit archives.",
+          "sha256": "09a93adcc9434a31c024d39d5827483909b635a385f9d414eae8b22984c6140a"
         },
         {
           "path": "../results/eisenstein-pointwise-counts/README.md",
@@ -1106586,7 +1106593,7 @@
           "statements": [],
           "role": "scope",
           "explanation": "Guide to the main results, their scope and the paper sources.",
-          "sha256": "780aac95773e121448a6dea2115f422f6ae63f6d2991d491c20a1c7813b5f34c"
+          "sha256": "17a9778f694a85877772241ef1adb3de530b58d28a0bf02684be5dc76a2f2c8c"
         },
         {
           "path": "../results/generalized-vanishing-two-variables/VERIFICATION.md",
@@ -1109941,9 +1109948,6 @@
         {
           "path": "../unpublished/README.md",
           "claims": [
-            "COMB-BINARY-23-CONTACTS",
-            "COMB-BINARY-22-EIGHTY",
-            "COMB-BINARY-23-UPPER",
             "COMB-CUBE-BENT",
             "COMB-CUBE-RATE",
             "IMAGE2-PRIMITIVE-BALANCED-DEGREE-SPECTRUM",
@@ -1109970,10 +1109974,6 @@
             "JONES-SALTER-LATTICES",
             "JONES-FOUR-BRAID-TWELVE-FACTORS",
             "ARITH-K3-BRAUER-GROWTH",
-            "ARITH-NL-PRIMITIVE-PERIOD",
-            "ARITH-NL-DIMENSION",
-            "ARITH-NL-PURE",
-            "ARITH-NL-DIRECT-PERIOD",
             "COMB-SEPARATING-RATES"
           ],
           "dependencies": [],
@@ -1109981,11 +1109981,11 @@
           "statements": [],
           "role": "documentation",
           "explanation": "Index of manuscripts in preparation with links to their current bundles.",
-          "sha256": "bd4f61119c3495420a8908bbaed2bc445b31e68b5e2bad32dd6a2cd2a77908f5",
+          "sha256": "27a9768dac3251acb1d7bd6b89216b24417287ca36d0196347c61392d79f404a",
           "unmapped_statements": []
         },
         {
-          "path": "../unpublished/primitive-elliptic-periods/main.tex",
+          "path": "../results/primitive-elliptic-periods/main.tex",
           "sha256": "2fba6b9cb4a566bebb11160270e4d86b1cfb294ac25824ca6cf4983edbda0601",
           "role": "manuscript",
           "claims": [
@@ -1110112,7 +1110112,7 @@
           "explanation": "Direct Hecke periods on A_g, the modular dual, the Satake parameter calculation and the pure cohomology basis. Genus-four Chow modularity by quartic theta evaluation and localization. Genus-five Chow modularity by a graph decomposition and algebraic boundary classes."
         },
         {
-          "path": "../unpublished/primitive-elliptic-periods/paper.pdf",
+          "path": "../results/primitive-elliptic-periods/paper.pdf",
           "sha256": "2b2e49e8467d963ace3f037b2965e90c8647bca59113af410b128c95c0ffd03f",
           "role": "manuscript",
           "claims": [
@@ -1110148,8 +1110148,8 @@
           "explanation": "Current article PDF built from main.tex."
         },
         {
-          "path": "../unpublished/primitive-elliptic-periods/README.md",
-          "sha256": "d3ae162007e8067513815de8cfe8f09277a189c746f2eb39f8482cf3f02ef531",
+          "path": "../results/primitive-elliptic-periods/README.md",
+          "sha256": "4d9891dc4aa182554d9b792b2f58910c3f97a6274d189eff922522b228c2b78c",
           "role": "documentation",
           "claims": [
             "ARITH-NL-DIRECT-PERIOD",
@@ -1110166,8 +1110166,8 @@
           "explanation": "Inputs, build, verification scope and review obligations."
         },
         {
-          "path": "../unpublished/primitive-elliptic-periods/metadata.json",
-          "sha256": "d90df8f15eb0af4909209cb4245da70eeb25c7e3f1bca0972aa2d84e447d75da",
+          "path": "../results/primitive-elliptic-periods/metadata.json",
+          "sha256": "20add6b9eceb54c6a67ce73784acc17811b8fd1e9968b8956afeff5e1139b228",
           "role": "documentation",
           "claims": [
             "ARITH-NL-DIRECT-PERIOD",
@@ -1110184,7 +1110184,7 @@
           "explanation": "Current edition metadata for the unpublished manuscript."
         },
         {
-          "path": "../unpublished/primitive-elliptic-periods/HEXAGON.txt",
+          "path": "../results/primitive-elliptic-periods/HEXAGON.txt",
           "sha256": "63f94a5595b7b19c6dd44ef339c39e25e028652f2c1160dd15aa87b7f6595965",
           "role": "documentation",
           "claims": [
@@ -1110200,7 +1110200,7 @@
           "explanation": "Copy-ready submission fields. Human understanding reserved for contributor."
         },
         {
-          "path": "../unpublished/primitive-elliptic-periods/hexagon-metadata.json",
+          "path": "../results/primitive-elliptic-periods/hexagon-metadata.json",
           "sha256": "c4a119af92a2dcd3ce104d6760f33a079b0daeafda8dced67e5111559eba903a",
           "role": "documentation",
           "claims": [
@@ -1110216,7 +1110216,7 @@
           "explanation": "Local Hexagon form, build and file checksums."
         },
         {
-          "path": "../unpublished/primitive-elliptic-periods/primitive-elliptic-periods-hexagon-source.zip",
+          "path": "../results/primitive-elliptic-periods/primitive-elliptic-periods-hexagon-source.zip",
           "sha256": "075e433b25a8525cc3774eba85b235793b9b850707efbce3e56db6399def1b04",
           "role": "documentation",
           "claims": [
@@ -1470271,7 +1470271,7 @@
         },
         {
           "path": "arithmetic/PRIMITIVE_ELLIPTIC_PERIODS.md",
-          "sha256": "9dbfb6327f6ca9f0ea4acafbed843d3110b4732328076b75a9499a42f21226df",
+          "sha256": "044dfed0be8bbc1a679e1d1ff470aa68dce37ae1da8994e387423fdebd12b07c",
           "role": "proof",
           "claims": [
             "SRC-ARITH-NL-RANK-ONE",
@@ -1486074,7 +1486074,7 @@
         },
         {
           "path": "combinatorics/BINARY_MOMENTS.md",
-          "sha256": "81cd083f00bf062fe2d819ce2079dd39d066e36f9d8b376c111d4fee5c086ed4",
+          "sha256": "b54989358530a98c12163771915a285dc8464c0d1e2797077542fbf63cf38c6d",
           "role": "proof",
           "claims": [
             "SRC-COMB-BINARY-TRIANGLES",
@@ -1486152,7 +1486152,7 @@
         },
         {
           "path": "combinatorics/BINARY_SLICES.md",
-          "sha256": "4a82a5b7813fb53242a5d04228ed7bb8f4ee44c7e02923a7795e1df982bb6fed",
+          "sha256": "317c8cfe37ae6e5f3acf003bc6f73812da68950191c81e3b229b0cc81aaff4b4",
           "role": "proof",
           "claims": [
             "SRC-COMB-BINARY-27-SLICES",
@@ -1488968,7 +1488968,7 @@
           "explanation": "Generate the common second residuals and exhaust the two difference maps and common-block lifts for two isolated vertices."
         },
         {
-          "path": "../unpublished/binary-distance-ten/contacts.py",
+          "path": "../results/binary-distance-ten/contacts.py",
           "sha256": "605c1cd5548a807d0f7554356914ad76c0cc7c484557d3f411fa55fc410a9f69",
           "role": "evidence",
           "claims": [
@@ -1488982,7 +1488982,7 @@
           "statements": []
         },
         {
-          "path": "../unpublished/binary-distance-ten/generate.py",
+          "path": "../results/binary-distance-ten/generate.py",
           "sha256": "69e7e16436626ace91dc3f14c09b5480310be4f985ff5b579f4bba8e67b21c02",
           "role": "evidence",
           "claims": [
@@ -1488994,7 +1488994,7 @@
           "statements": []
         },
         {
-          "path": "../unpublished/binary-distance-ten/main.tex",
+          "path": "../results/binary-distance-ten/main.tex",
           "sha256": "b72b6d7f52d1f13a5271f9344a5ce6c855e21f8b7e23a5bff314ea26d32450ea",
           "role": "manuscript",
           "claims": [
@@ -1489078,7 +1489078,7 @@
           ]
         },
         {
-          "path": "../unpublished/binary-distance-ten/binary-distance-ten.pdf",
+          "path": "../results/binary-distance-ten/binary-distance-ten.pdf",
           "sha256": "bdc47d4cf33dea75f290729a3b27a90b072a7d98e06d59645e10a767aaa51c6b",
           "role": "manuscript",
           "claims": [
@@ -1489098,8 +1489098,8 @@
           "statements": []
         },
         {
-          "path": "../unpublished/binary-distance-ten/README.md",
-          "sha256": "649fd814546ebfda79101d371dd50fdce8f445663b5966b4c129c36f5ce8224a",
+          "path": "../results/binary-distance-ten/README.md",
+          "sha256": "36770dba8a304356ba57d923daa6ce48d6b7faf1078452477ac77a68ce18053b",
           "role": "documentation",
           "claims": [
             "COMB-BINARY-22-EIGHTY",
@@ -1489112,8 +1489112,8 @@
           "statements": []
         },
         {
-          "path": "../unpublished/binary-distance-ten/metadata.json",
-          "sha256": "f5559c350f862ad3958fe5a12391cb52b58a0e73cfd3bd6ad7a4f2e13b63fbc7",
+          "path": "../results/binary-distance-ten/metadata.json",
+          "sha256": "e7409169014275cb346fea06f4cb4c2aa1458ed465b87b89a0e4a4e4868da622",
           "role": "documentation",
           "claims": [
             "COMB-BINARY-22-EIGHTY",
@@ -1489126,7 +1489126,7 @@
           "statements": []
         },
         {
-          "path": "../unpublished/binary-distance-ten/incidence.cpp",
+          "path": "../results/binary-distance-ten/incidence.cpp",
           "sha256": "b994650d4468e2754f2aca57902c490984a571fe87426cf33d2ae2932db649fc",
           "role": "evidence",
           "claims": [
@@ -1489139,7 +1489139,7 @@
           "statements": []
         },
         {
-          "path": "../unpublished/binary-distance-ten/arithmetic.py",
+          "path": "../results/binary-distance-ten/arithmetic.py",
           "sha256": "4c194ea6207a062ab38e550ee638499879f4704fd187a11b6183faf6967d0dc2",
           "role": "evidence",
           "claims": [
@@ -1490489,7 +1490489,7 @@
         },
         {
           "path": "../results/quantum-entanglement-sha/metadata.json",
-          "sha256": "a95148e19404a1b67da575510ca3ec72f4ab7b9749dd1af3a6669cb7c1252ec6",
+          "sha256": "48c8000ea3403a3ed4b63041dcb90c348d1b5245fb22ef6e3d114bcf1a3bbb86",
           "role": "documentation",
           "claims": [],
           "dependencies": [
@@ -1490513,7 +1490513,7 @@
         },
         {
           "path": "../results/quantum-entanglement-sha/README.md",
-          "sha256": "f816f02e6cffb899d4bc6beca723726c164c2713d7bbfc6409aa561bd941761c",
+          "sha256": "9ddca232b2e0b59040513265681c9f2f0d4fe575eefcd4ec87d53c810c7db1be",
           "role": "documentation",
           "claims": [],
           "dependencies": [
@@ -1509303,72 +1509303,72 @@
           ]
         },
         {
-          "entrypoint": "../unpublished/primitive-elliptic-periods/main.tex",
-          "source_path": "../unpublished/primitive-elliptic-periods/main.tex",
+          "entrypoint": "../results/primitive-elliptic-periods/main.tex",
+          "source_path": "../results/primitive-elliptic-periods/main.tex",
           "locator": "proof of thm:five; reference lem:boundary at line 1120",
           "conclusion": "ARITH-NL-CHOW-FIVE",
-          "conclusion_path": "../unpublished/primitive-elliptic-periods/main.tex",
+          "conclusion_path": "../results/primitive-elliptic-periods/main.tex",
           "dependency": "ARITH-NL-CHOW-BOUNDARY",
-          "dependency_path": "../unpublished/primitive-elliptic-periods/main.tex",
+          "dependency_path": "../results/primitive-elliptic-periods/main.tex",
           "reference": "lem:boundary",
-          "proof_locator": "proof of thm:five beginning at ../unpublished/primitive-elliptic-periods/main.tex:1102",
+          "proof_locator": "proof of thm:five beginning at ../results/primitive-elliptic-periods/main.tex:1102",
           "routes": [
             "RULE-ARITH-NL-CHOW-FIVE"
           ]
         },
         {
-          "entrypoint": "../unpublished/primitive-elliptic-periods/main.tex",
-          "source_path": "../unpublished/primitive-elliptic-periods/main.tex",
+          "entrypoint": "../results/primitive-elliptic-periods/main.tex",
+          "source_path": "../results/primitive-elliptic-periods/main.tex",
           "locator": "proof of thm:five; reference lem:diagonal at line 1120",
           "conclusion": "ARITH-NL-CHOW-FIVE",
-          "conclusion_path": "../unpublished/primitive-elliptic-periods/main.tex",
+          "conclusion_path": "../results/primitive-elliptic-periods/main.tex",
           "dependency": "ARITH-NL-CHOW-DIAGONAL",
-          "dependency_path": "../unpublished/primitive-elliptic-periods/main.tex",
+          "dependency_path": "../results/primitive-elliptic-periods/main.tex",
           "reference": "lem:diagonal",
-          "proof_locator": "proof of thm:five beginning at ../unpublished/primitive-elliptic-periods/main.tex:1102",
+          "proof_locator": "proof of thm:five beginning at ../results/primitive-elliptic-periods/main.tex:1102",
           "routes": [
             "RULE-ARITH-NL-CHOW-FIVE"
           ]
         },
         {
-          "entrypoint": "../unpublished/primitive-elliptic-periods/main.tex",
-          "source_path": "../unpublished/primitive-elliptic-periods/main.tex",
+          "entrypoint": "../results/primitive-elliptic-periods/main.tex",
+          "source_path": "../results/primitive-elliptic-periods/main.tex",
           "locator": "proof of prop:rank; reference thm:direct at line 200",
           "conclusion": "ARITH-NL-CUSP-RANK",
-          "conclusion_path": "../unpublished/primitive-elliptic-periods/main.tex",
+          "conclusion_path": "../results/primitive-elliptic-periods/main.tex",
           "dependency": "ARITH-NL-DIRECT-PERIOD",
-          "dependency_path": "../unpublished/primitive-elliptic-periods/main.tex",
+          "dependency_path": "../results/primitive-elliptic-periods/main.tex",
           "reference": "thm:direct",
-          "proof_locator": "proof of prop:rank beginning at ../unpublished/primitive-elliptic-periods/main.tex:170",
+          "proof_locator": "proof of prop:rank beginning at ../results/primitive-elliptic-periods/main.tex:170",
           "routes": [
             "RULE-ARITH-NL-CUSP-RANK-DIRECT"
           ]
         },
         {
-          "entrypoint": "../unpublished/primitive-elliptic-periods/main.tex",
-          "source_path": "../unpublished/primitive-elliptic-periods/main.tex",
+          "entrypoint": "../results/primitive-elliptic-periods/main.tex",
+          "source_path": "../results/primitive-elliptic-periods/main.tex",
           "locator": "proof of thm:main; reference prop:rank at line 750",
           "conclusion": "ARITH-NL-PERIODS-AND-PURITY",
-          "conclusion_path": "../unpublished/primitive-elliptic-periods/main.tex",
+          "conclusion_path": "../results/primitive-elliptic-periods/main.tex",
           "dependency": "ARITH-NL-CUSP-RANK",
-          "dependency_path": "../unpublished/primitive-elliptic-periods/main.tex",
+          "dependency_path": "../results/primitive-elliptic-periods/main.tex",
           "reference": "prop:rank",
-          "proof_locator": "proof of thm:main beginning at ../unpublished/primitive-elliptic-periods/main.tex:734",
+          "proof_locator": "proof of thm:main beginning at ../results/primitive-elliptic-periods/main.tex:734",
           "routes": [
             "RULE-ARITH-NL-PERIODS-AND-PURITY",
             "RULE-ARITH-NL-PERIODS-AND-PURITY-DIRECT"
           ]
         },
         {
-          "entrypoint": "../unpublished/primitive-elliptic-periods/main.tex",
-          "source_path": "../unpublished/primitive-elliptic-periods/main.tex",
+          "entrypoint": "../results/primitive-elliptic-periods/main.tex",
+          "source_path": "../results/primitive-elliptic-periods/main.tex",
           "locator": "proof of thm:main; reference prop:upper at line 751",
           "conclusion": "ARITH-NL-PERIODS-AND-PURITY",
-          "conclusion_path": "../unpublished/primitive-elliptic-periods/main.tex",
+          "conclusion_path": "../results/primitive-elliptic-periods/main.tex",
           "dependency": "ARITH-NL-SATAKE",
-          "dependency_path": "../unpublished/primitive-elliptic-periods/main.tex",
+          "dependency_path": "../results/primitive-elliptic-periods/main.tex",
           "reference": "prop:upper",
-          "proof_locator": "proof of thm:main beginning at ../unpublished/primitive-elliptic-periods/main.tex:734",
+          "proof_locator": "proof of thm:main beginning at ../results/primitive-elliptic-periods/main.tex:734",
           "routes": [
             "RULE-ARITH-NL-PERIODS-AND-PURITY",
             "RULE-ARITH-NL-PERIODS-AND-PURITY-DIRECT"

@@ -1,0 +1,35 @@
+{
+  "title": "Improved upper bounds for binary codes of lengths 22 and 23",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "summary": "For unrestricted binary codes of minimum distance at least ten, the upper bounds are 80 words at length 22 and 148 at length 23. An appendix gives a separate proof of the bound 149 at length 23 without the contact graph certificate.",
+  "status": "published-preprint",
+  "publication_date": "2027-01-01",
+  "hexagon": "https://hexagonmath.org/2701.00714v1",
+  "license": "CC-BY-4.0",
+  "pdf": "paper.pdf",
+  "source": "source.zip",
+  "source_bundle": "source.zip",
+  "source_member_sha256": {
+    "main.tex": "b72b6d7f52d1f13a5271f9344a5ce6c855e21f8b7e23a5bff314ea26d32450ea"
+  },
+  "verification": {
+    "scope": "The public PDF and main.tex match the sizes and SHA-256 digests in the Hexagon version record.",
+    "limits": "These checks establish file identity only. Independent mathematical review remains open.",
+    "evidence": [
+      "hexagon-metadata.json",
+      "deposited-files.json"
+    ]
+  },
+  "publication_record_checked": "2027-01-02",
+  "current_edition": "../",
+  "abstract": "We prove $A(22,10)\\le80$ and $A(23,10)\\le148$ for arbitrary binary codes by excluding codes of sizes 81 and 149, respectively. At length 22 we count triangles of codewords and use the parity of column sums to obtain incompatible bounds on a third spectral moment. At length 23 we join words at distances divisible by four. A cubic moment limits the number of edges, forcing a large independent set in many cases. A binary orthogonal representation then forces more edges incident to this set than the first two character moments allow. Signed sums on opposite coordinate slices exclude the remaining cases. Both proofs use finite integer checks.",
+  "abstract_format": "latex",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  }
+}

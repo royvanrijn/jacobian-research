@@ -12,7 +12,8 @@ Each title opens a guide to the result, its proof and its sources. The [catalogu
 
 | Paper | Main result | Read |
 |---|---|---|
-| [Quantum Entanglement and Error Correction in Tate–Shafarevich Groups](results/quantum-entanglement-sha/) | Realizes the subsystem entropies of qubit stabilizer states through order-four multiplicities over one real quadratic field and recovers error weights and erasure fidelity. | [PDF](results/quantum-entanglement-sha/paper.pdf) · Hexagon pending · `hexagon:2701.00748v2` |
+| [Quantum Entanglement and Error Correction in Tate–Shafarevich Groups](results/quantum-entanglement-sha/) | Realizes the subsystem entropies of qubit stabilizer states through order-four multiplicities over one real quadratic field and recovers error weights and erasure fidelity. | [PDF](results/quantum-entanglement-sha/paper.pdf) · [Hexagon v3](https://hexagonmath.org/2701.00748v3) |
+| [Elliptic Noether–Lefschetz classes and the pure cohomology of \(\mathcal A_g\) in degree \(2g-2\)](results/primitive-elliptic-periods/) | Determines the lowest weight cohomology in degree \(2g-2\) for every genus \(g\ge 2\) and proves Chow modularity in genera four and five. | [PDF](results/primitive-elliptic-periods/paper.pdf) · [Hexagon v1](https://hexagonmath.org/2701.00731v1) |
 | [Exact growth of Brauer invariants of a fixed K3 surface](results/k3-brauer-growth/) | Determines the leading constants for geometric Brauer invariants and the arithmetic transcendental quotient over extensions of bounded degree. On the Fermat quartic over $\mathbb Q(\mu_8)$ the arithmetic maximum is $1/64$ of the geometric maximum. | [PDF](results/k3-brauer-growth/k3-brauer-growth.pdf) · [Hexagon v1](https://hexagonmath.org/2612.12599v1) |
 | [Prescribing Two-Primary Tate–Shafarevich Groups with One Varying Prime](results/prescribing-sha/) | For twists of an elliptic curve of conductor 431, varying one common prime realizes prescribed pairs of cyclic two-primary factors simultaneously. The auxiliary primes depend on the chosen height bound. | [PDF](results/prescribing-sha/paper.pdf) · [Hexagon v1](https://hexagonmath.org/2612.12593v1) |
 | [Universal Binary Codes in One Modular Form](results/universal-binary-codes/) | Reads every binary linear code uniformly from coefficients of one weight-$3/2$ cusp form by varying a single prime. The current revision also treats nonlinear codes and two-primary groups of elliptic curve twists. | [Current PDF](results/universal-binary-codes/paper.pdf) · [Hexagon v1](https://hexagonmath.org/2612.12589v1) |
@@ -31,6 +32,12 @@ Each title opens a guide to the result, its proof and its sources. The [catalogu
 | [Pointwise representation counts for Eisenstein restricted sums](results/eisenstein-pointwise-counts/) | Bounds the number of representations of each sufficiently large admissible target when one summand must lie in a prescribed interval. | [PDF](results/eisenstein-pointwise-counts/paper.pdf) |
 | [Pointwise Correlations of Quadratic Form Values and Splitting Semigroups](results/pointwise-binary-splitting-semigroups/) | Derives fixed-shift correlations under zero-free and graph estimates, including consecutive sums of two squares. Gives a separate classical genus comparison for primitive forms in one imaginary quadratic field. | [PDF](results/pointwise-binary-splitting-semigroups/paper.pdf) |
 | [Additive basis thresholds for random prime semigroups](results/random-prime-semigroups/) | Determines the least additive basis order and the critical multiplier. At the threshold the probability of missing only finitely many integers lies strictly between zero and one. | [PDF](results/random-prime-semigroups/paper.pdf) |
+
+### Coding theory
+
+| Paper | Main result | Read |
+|---|---|---|
+| [Improved upper bounds for binary codes of lengths 22 and 23](results/binary-distance-ten/) | At minimum Hamming distance ten, a binary code has at most 80 words at length 22 and 148 at length 23. Both bounds apply without a linearity assumption. | [PDF](results/binary-distance-ten/binary-distance-ten.pdf) · [Hexagon v1](https://hexagonmath.org/2701.00714v1) |
 
 ### Geometric measure theory
 

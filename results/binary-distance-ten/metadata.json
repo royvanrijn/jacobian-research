@@ -24,11 +24,24 @@
       "contacts.py": "605c1cd5548a807d0f7554356914ad76c0cc7c484557d3f411fa55fc410a9f69",
       "generate.py": "69e7e16436626ace91dc3f14c09b5480310be4f985ff5b579f4bba8e67b21c02"
     },
-    "limits": "The programs depend on the written reductions. No PDF-only blind reading, independent replay, formal verification, external review, global priority claim, submission or deposit."
+    "limits": "The programs depend on the written reductions. No PDF-only blind reading, independent replay, formal verification, external review or global priority claim."
   },
   "next_steps": [
     "Request a PDF-only reading of the incidence and support lemmas, the five-term slice estimate and the appendix rank argument.",
     "Independently replay both exclusions, particularly the triangle allocations, degree lists and all-marked singleton budgets.",
-    "Refresh the comparison with the distance-ten tables and any newer certificates before submission."
-  ]
+    "Refresh the comparison with the distance-ten tables and any newer certificates before a future revision."
+  ],
+  "submission": {
+    "venue": "Hexagon",
+    "identifier": "hexagon:2701.00714v1",
+    "status": "published",
+    "url": "https://hexagonmath.org/2701.00714v1",
+    "publication_date": "2027-01-01",
+    "public_record_verified": true,
+    "verified_on": "2027-01-02"
+  },
+  "submitted": true,
+  "hexagon": "https://hexagonmath.org/2701.00714v1",
+  "published_edition": "published/",
+  "publication_record_checked": "2027-01-02"
 }

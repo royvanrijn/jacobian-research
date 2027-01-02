@@ -2,7 +2,11 @@
 
 Roy van Rijn · [Paper](paper.pdf) · [LaTeX](main.tex) · [Metadata and hashes](metadata.json)
 
-Hexagon submission `hexagon:2701.00748v2` is pending. The moderator requested that Appendix A include the data directly. The [corrected source ZIP](quantum-sha-hexagon-2701.00748-appendix.zip) is ready for resubmission. The review below is internal. Independent arithmetic replay, formal verification and external review remain open.
+**Roy van Rijn** · [Hexagon preprint v3](https://hexagonmath.org/2701.00748v3) · 2 January 2027 · [Deposited files](published/)
+
+The [original upload](quantum-sha-hexagon-2701.00748-appendix.zip) matches the ZIP digest in the public record. Page 20 of the [Hexagon PDF](published/paper.pdf#page=20) contains all 67 masks and 220 witness indices in the order given in the local certificate.
+
+The review below is internal. Independent arithmetic replay, formal verification and external review remain open.
 
 ## What is proved
 

@@ -6,9 +6,7 @@ Drafts and standalone notes with their current review status.
 
 | Paper | Status |
 |---|---|
-| [Improved upper bounds for binary codes of lengths 22 and 23](binary-distance-ten/) | draft |
 | [Weighted probabilistic constructions for separating codes and general position in the hypercube](hypercube-general-position/) | ready for review |
-| [Elliptic Noether–Lefschetz classes and the pure cohomology of \(\mathcal A_g\) in degree \(2g-2\)](primitive-elliptic-periods/) | ready for review |
 | [The profinite and congruence closures of the four-strand Burau image](four-strand-burau/) | ready for review |
 | [The Buzzard–Calegari polygon and classical slopes at two](buzzard-calegari/) | ready for review |
 | [Rigidity of the two Petersen colouring counterexamples of order 52](petersen-rigidity/) | ready for review |

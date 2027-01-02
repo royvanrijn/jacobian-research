@@ -8,7 +8,9 @@ Proves GVC in two variables and gives a homogeneous counterexample in dimension 
 
 The PDF and deposited bundle files are the exact Zenodo edition. [Checksums](deposited-files.json) record their provenance.
 
-A [working revision](../) is kept separately; it is not the deposited edition.
+[Hexagon v2](https://hexagonmath.org/2610.00580v2) · 28 October 2026 · [PDF](hexagon-v2/paper.pdf) · [Source ZIP](hexagon-v2/source.zip) · [Record](hexagon-v2/hexagon-metadata.json) · [Checksums](hexagon-v2/deposited-files.json)
+
+The two deposits contain identical TeX and bibliography files. Hexagon compiled its own PDF. The [working revision](../) includes later results.
 
 ## Verification
 

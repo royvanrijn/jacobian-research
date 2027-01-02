@@ -2,7 +2,9 @@
 
 [Review PDF](binary-distance-ten.pdf) · [LaTeX source](main.tex) · [Edition and checksums](metadata.json)
 
-**Draft for mathematical review.** Theorem 1 gives
+**Roy van Rijn** · [Hexagon preprint v1](https://hexagonmath.org/2701.00714v1) · 1 January 2027 · [Deposited files](published/)
+
+Theorem 1 gives
 \(A(21,9)=A(22,10)\le80\) and \(A(22,9)=A(23,10)\le148\)
 for unrestricted binary codes. Neither maximum is determined. The two
 exclusions use no previous numerical upper bound.
@@ -176,6 +178,5 @@ slice estimate in Section 7.3 and the rank argument in Appendix A.
 
 Then supply the programs for a separate replay. Check the triangle
 multiplicities, six spectral comparisons, degree lists and all-marked
-singleton budgets independently. Refresh the table comparison and
-venue requirements before submission. No independent replay, formal
-verification, external review, submission or deposit has occurred.
+singleton budgets independently. Refresh the table comparison before a future revision.
+Independent replay, formal verification and external review remain open.
