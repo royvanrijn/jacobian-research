@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 25521 claim/source nodes, 20050 implication rules and 158 documented equivalence components. conditional: 316; falsified: 56; open: 1067; proved: 24082.
+The graph contains 25524 claim/source nodes, 20053 implication rules and 158 documented equivalence components. conditional: 316; falsified: 56; open: 1067; proved: 24085.
 
 The complete endpoint inventory contains 1283 records. Curated topic obligation lists omit 162 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -15471,6 +15471,8 @@ At cyclic connectivity nine with six odd factor cycles, a counterexample needs a
 
 At connectivity eight with six odd factor cycles, a five-flow exists if every cyclic eight- or nine-cut has a side of order equal to its cost and no cyclic ten-cut has a side of order 12, 14, 16 or 18. The theorem gives more specific restrictions for chosen marks.
 
+For simple cubic graphs at cyclic connectivity at least seven, resistance at most four or a spanning cover by disjoint even cycles and at most two paths suffices for a five-flow. At oddness six this leaves resistance five or six and requires every colour switch to miss the two repairs. At connectivity six and resistance four a counterexample requires a cut separating four whole induced cycles.
+
 One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.
 
 For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.
@@ -15767,6 +15769,9 @@ For three-row MR grids over GF(256) the upper bound 63 allows arbitrary global c
 | [COMB-FIVE-FLOW-TWO-MARK-LIMIT](combinatorics/FIVE_FLOW_TRANSVERSALS.md) | proved | complete | none in declared routes |
 | [COMB-FIVE-FLOW-SINGLETON](combinatorics/FIVE_FLOW_SINGLETON.md) | proved | complete | none in declared routes |
 | [COMB-FIVE-FLOW-EIGHT-CUT-SIZES](combinatorics/FIVE_FLOW_SINGLETON.md) | proved | complete | none in declared routes |
+| [COMB-FIVE-FLOW-TWO-PATH-COVER](combinatorics/FIVE_FLOW_RESISTANCE.md) | proved | complete | none in declared routes |
+| [COMB-FIVE-FLOW-RESISTANCE-FOUR](combinatorics/FIVE_FLOW_RESISTANCE.md) | proved | complete | none in declared routes |
+| [COMB-FIVE-FLOW-TIP-SWITCHES](combinatorics/FIVE_FLOW_RESISTANCE.md) | proved | complete | none in declared routes |
 | [COMB-ODD-ORIENTATION](combinatorics/ODD_PRIME_ORIENTATION.md) | proved | partial | none in declared routes |
 | [COMB-ODD-THETA-TESTS](combinatorics/ODD_PRIME_ORIENTATION.md) | proved | partial | none in declared routes |
 | [COMB-THETA-NONZERO-LAWS](combinatorics/THETA_GRAPH.md) | proved | partial | none in declared routes |
@@ -16519,7 +16524,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 86 routes (659 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 86 routes (662 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

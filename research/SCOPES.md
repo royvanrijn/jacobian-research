@@ -134883,6 +134883,8 @@ At cyclic connectivity nine with six odd factor cycles, a counterexample needs a
 
 At connectivity eight with six odd factor cycles, a five-flow exists if every cyclic eight- or nine-cut has a side of order equal to its cost and no cyclic ten-cut has a side of order 12, 14, 16 or 18. The theorem gives more specific restrictions for chosen marks.
 
+For simple cubic graphs at cyclic connectivity at least seven, resistance at most four or a spanning cover by disjoint even cycles and at most two paths suffices for a five-flow. At oddness six this leaves resistance five or six and requires every colour switch to miss the two repairs. At connectivity six and resistance four a counterexample requires a cut separating four whole induced cycles.
+
 One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.
 
 For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.
@@ -138248,6 +138250,48 @@ For three-row MR grids over GF(256) the upper bound 63 allows arbitrary global c
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal Python 3.12.3 checks of 223 cut coefficients in the three direct-edge rows, sign constraints and changes of order bounds.
+
+### COMB-FIVE-FLOW-TWO-PATH-COVER
+
+[Five-flows from two paths and even cycles or resistance at most four](combinatorics/FIVE_FLOW_RESISTANCE.md)
+
+**Exact scope:** Connected bridgeless simple cubic graph. At cyclic edge-connectivity at least seven, a spanning collection of disjoint even cycles and at most two paths, counting isolated vertices as paths, suffices for a nowhere-zero integer five-flow. This includes resistance at most four without an oddness bound.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof with an internal Python 3.12.3 check of deficiency and cut counts.
+
+### COMB-FIVE-FLOW-RESISTANCE-FOUR
+
+[A cyclic six-cut separating four entire induced cycles at resistance four](combinatorics/FIVE_FLOW_RESISTANCE.md)
+
+**Exact scope:** Connected bridgeless simple cubic graph. At cyclic edge-connectivity at least six and resistance four, a counterexample has two even-length paths and even cycles covering the vertices, with independent path ends. Every such choice, alternation and omitted edge per marked triple gives four disjoint induced odd cycles paired by type and a cyclic six-cut separating both whole pairs, missing the complement of the path and cycle collection.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof with internal checks of the virtual contact parities.
+
+### COMB-FIVE-FLOW-TIP-SWITCHES
+
+[Two colour repairs for a factor with six odd cycles](combinatorics/FIVE_FLOW_RESISTANCE.md)
+
+**Exact scope:** Connected bridgeless simple cubic graph. At cyclic edge-connectivity at least seven with a factor having six odd cycles, after interchanging colours 1 and 2 on components, two switched marks whose chosen tips are paired to tips by alternating colours 1 and 3 suffice for resistance at most four and a five-flow. Includes the two-phase path conditions.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof with internal Python 3.12.3 checks of the colour interchanges and 583 choices across three fixed examples, plus a control for a single path.
 
 ### COMB-ODD-ORIENTATION
 

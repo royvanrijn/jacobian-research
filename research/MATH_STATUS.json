@@ -210797,6 +210797,132 @@
           ]
         },
         {
+          "id": "COMB-FIVE-FLOW-TWO-PATH-COVER",
+          "title": "Five-flows from two paths and even cycles or resistance at most four",
+          "state": "proved",
+          "scope": "Connected bridgeless simple cubic graph. At cyclic edge-connectivity at least seven, a spanning collection of disjoint even cycles and at most two paths, counting isolated vertices as paths, suffices for a nowhere-zero integer five-flow. This includes resistance at most four without an oddness bound.",
+          "canonical_source": "combinatorics/FIVE_FLOW_RESISTANCE.md",
+          "proof_type": "written proof with internal finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof with an internal Python 3.12.3 check of deficiency and cut counts.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_RESISTANCE.md",
+              "sha256": "a4b8a38bedef0a6cafe973817e444a1c8959a5ec82387652a231e7a474f20ed5",
+              "locator": "Theorem 1, Rearranging the paths and The only failure including (1)"
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_SIGNS.md",
+              "sha256": "c2a9cca8cb219af104f9c78852ffc820d125f9eea38d2c722c0c4d177db6e1f6",
+              "locator": "From signs to flows"
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW.md",
+              "sha256": "1991c573d39e9221bd484fd02e490ff4a6d4c32d652b006351090d0058946d3c",
+              "locator": "Counting and lifting"
+            },
+            {
+              "path": "combinatorics/replay/check_five_flow_resistance.py",
+              "sha256": "80181dfdb3720d539a1ead255cbab982a8edac432b20d277015b8cdcd5ee3163",
+              "locator": "bounds"
+            }
+          ],
+          "bounds": [],
+          "checker": "combinatorics/replay/check_five_flow_resistance.py",
+          "artifact_hash": "sha256:80181dfdb3720d539a1ead255cbab982a8edac432b20d277015b8cdcd5ee3163",
+          "evidence": [
+            "combinatorics/replay/check_five_flow_resistance.py"
+          ]
+        },
+        {
+          "id": "COMB-FIVE-FLOW-RESISTANCE-FOUR",
+          "title": "A cyclic six-cut separating four entire induced cycles at resistance four",
+          "state": "proved",
+          "scope": "Connected bridgeless simple cubic graph. At cyclic edge-connectivity at least six and resistance four, a counterexample has two even-length paths and even cycles covering the vertices, with independent path ends. Every such choice, alternation and omitted edge per marked triple gives four disjoint induced odd cycles paired by type and a cyclic six-cut separating both whole pairs, missing the complement of the path and cycle collection.",
+          "canonical_source": "combinatorics/FIVE_FLOW_RESISTANCE.md",
+          "proof_type": "written proof with internal finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof with internal checks of the virtual contact parities.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_RESISTANCE.md",
+              "sha256": "a4b8a38bedef0a6cafe973817e444a1c8959a5ec82387652a231e7a474f20ed5",
+              "locator": "Theorem 2, Four odd cycles at connectivity six through Passing from marks to whole cycles"
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_RESISTANCE.md",
+              "sha256": "a4b8a38bedef0a6cafe973817e444a1c8959a5ec82387652a231e7a474f20ed5",
+              "locator": "Theorem 1, Rearranging the paths and The only failure including (1)"
+            },
+            {
+              "path": "combinatorics/replay/check_five_flow_resistance.py",
+              "sha256": "80181dfdb3720d539a1ead255cbab982a8edac432b20d277015b8cdcd5ee3163",
+              "locator": "bounds"
+            }
+          ],
+          "bounds": [],
+          "checker": "combinatorics/replay/check_five_flow_resistance.py",
+          "artifact_hash": "sha256:80181dfdb3720d539a1ead255cbab982a8edac432b20d277015b8cdcd5ee3163",
+          "evidence": [
+            "combinatorics/replay/check_five_flow_resistance.py"
+          ]
+        },
+        {
+          "id": "COMB-FIVE-FLOW-TIP-SWITCHES",
+          "title": "Two colour repairs for a factor with six odd cycles",
+          "state": "proved",
+          "scope": "Connected bridgeless simple cubic graph. At cyclic edge-connectivity at least seven with a factor having six odd cycles, after interchanging colours 1 and 2 on components, two switched marks whose chosen tips are paired to tips by alternating colours 1 and 3 suffice for resistance at most four and a five-flow. Includes the two-phase path conditions.",
+          "canonical_source": "combinatorics/FIVE_FLOW_RESISTANCE.md",
+          "proof_type": "written proof with internal finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof with internal Python 3.12.3 checks of the colour interchanges and 583 choices across three fixed examples, plus a control for a single path.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_RESISTANCE.md",
+              "sha256": "a4b8a38bedef0a6cafe973817e444a1c8959a5ec82387652a231e7a474f20ed5",
+              "locator": "Theorem 3, Reducing six uncoloured edges to four and A test using just the even factor cycles"
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_RESISTANCE.md",
+              "sha256": "a4b8a38bedef0a6cafe973817e444a1c8959a5ec82387652a231e7a474f20ed5",
+              "locator": "Theorem 1, Rearranging the paths and The only failure including (1)"
+            },
+            {
+              "path": "combinatorics/replay/check_five_flow_resistance.py",
+              "sha256": "80181dfdb3720d539a1ead255cbab982a8edac432b20d277015b8cdcd5ee3163",
+              "locator": "inputs, trials and recolour"
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_TRANSVERSALS.md",
+              "sha256": "6b3100f51134cb55719c11d81860f16c7aa5cf8022cf1c4b52b3380a4a7f7bd0",
+              "locator": "Theorem 4, Testing the need for minimum oddness"
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_LABELS.md",
+              "sha256": "2be1e918aed6f7dabf7441bb1670120748b19ebb15924782ebe3184a3c3c1fe3",
+              "locator": "A phase that fails on a graph where the other phase works"
+            }
+          ],
+          "bounds": [],
+          "checker": "combinatorics/replay/check_five_flow_resistance.py",
+          "artifact_hash": "sha256:80181dfdb3720d539a1ead255cbab982a8edac432b20d277015b8cdcd5ee3163",
+          "evidence": [
+            "combinatorics/replay/check_five_flow_resistance.py"
+          ]
+        },
+        {
           "checker": null,
           "artifact_hash": null,
           "independent_replay": false,
@@ -217271,6 +217397,7 @@
         "For six odd cycles at cyclic connectivity nine, three covered marks on different paths suffice. At eight it suffices to attain at least one transversal from each complementary pair. Minimum oddness constrains every cycle switch. It remains to force sufficient coverage or find flows without it. All three examples limiting coverage have oddness zero.",
         "At cyclic connectivity nine with six odd factor cycles, a counterexample needs a nine-cut with at least 33 vertices on each side isolating one mark for every successive path construction. A graph with only nine-vertex shores on the smaller side of cyclic nine-cuts therefore has a five-flow. The case with persistent large one-mark cuts remains open.",
         "At connectivity eight with six odd factor cycles, a five-flow exists if every cyclic eight- or nine-cut has a side of order equal to its cost and no cyclic ten-cut has a side of order 12, 14, 16 or 18. The theorem gives more specific restrictions for chosen marks.",
+        "For simple cubic graphs at cyclic connectivity at least seven, resistance at most four or a spanning cover by disjoint even cycles and at most two paths suffices for a five-flow. At oddness six this leaves resistance five or six and requires every colour switch to miss the two repairs. At connectivity six and resistance four a counterexample requires a cut separating four whole induced cycles.",
         "One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.",
         "For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.",
         "Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.",
@@ -600282,9 +600409,14 @@
             "path": "combinatorics/FIVE_FLOW_SINGLETON.md",
             "sha256": "01df1c98bb8e80e35a652cf75fbd7883ab3944c0e161982480ece080cfeab331",
             "locator": "Theorem 2, A cut criterion at eight through When the first path is one edge"
+          },
+          {
+            "path": "combinatorics/FIVE_FLOW_RESISTANCE.md",
+            "sha256": "a4b8a38bedef0a6cafe973817e444a1c8959a5ec82387652a231e7a474f20ed5",
+            "locator": "Theorems 1 to 3 and Scope of the reduction"
           }
         ],
-        "next_action": "At oddness six use the switch constraints to obtain a transversal at nine, or one from each complementary pair at eight, or find flows without coverage. Find a matching orientation passing (1) on an appropriate factor or handle failures that no choice of labels separates. Four opposite tips suffice with six odd cycles at cyclic connectivity at least eight. On one of the selected three-edge paths seek a flow after the outer deletions that avoids every blocking cut for one shift. The small cuts alone cannot cover all flows by Theorem 6. In the two-pair criterion exclude the boundary decomposition (2) for actual graphs, or find an orientation escaping the grid obstruction. Every two-edge path contraction of a smallest cubic counterexample must have circular flow number five. Rule out a cover of full-support words by the two paired-sum hyperplanes in Theorem 4, each with a separate witness. For each fixed radius find one ball passing the local tests in all sufficiently large cubic graphs of cyclic connectivity exactly six and girth at least twelve. Focus on dense patches satisfying (7). In the reduced class apply the four-cut and pairing bounds. At oddness six and connectivity nine, exclude large one-mark nine-cuts persisting for every admissible marking of every minimum factor without direct adjacencies, or construct flows in their presence. At eight exclude the alternatives of the three-cut-size criterion, and at seven also treat nonempty stars and triangles. At six handle the exceptional six-cuts."
+        "next_action": "At oddness six and connectivity seven through nine the two-path bound leaves deficiency three and resistance five or six. Combine the restrictions on tip switches with the small cyclic cuts. At connectivity six test the whole-cycle obstruction at resistance four. At oddness six use the switch constraints to obtain a transversal at nine, or one from each complementary pair at eight, or find flows without coverage. Find a matching orientation passing (1) on an appropriate factor or handle failures that no choice of labels separates. Four opposite tips suffice with six odd cycles at cyclic connectivity at least eight. On one of the selected three-edge paths seek a flow after the outer deletions that avoids every blocking cut for one shift. The small cuts alone cannot cover all flows by Theorem 6. In the two-pair criterion exclude the boundary decomposition (2) for actual graphs, or find an orientation escaping the grid obstruction. Every two-edge path contraction of a smallest cubic counterexample must have circular flow number five. Rule out a cover of full-support words by the two paired-sum hyperplanes in Theorem 4, each with a separate witness. For each fixed radius find one ball passing the local tests in all sufficiently large cubic graphs of cyclic connectivity exactly six and girth at least twelve. Focus on dense patches satisfying (7). In the reduced class apply the four-cut and pairing bounds. At oddness six and connectivity nine, exclude large one-mark nine-cuts persisting for every admissible marking of every minimum factor without direct adjacencies, or construct flows in their presence. At eight exclude the alternatives of the three-cut-size criterion, and at seven also treat nonempty stars and triangles. At six handle the exceptional six-cuts."
       },
       {
         "id": "GAP-COMB-FIVE-FLOW-DENSITY",
@@ -600397,9 +600529,14 @@
             "path": "combinatorics/FIVE_FLOW_SINGLETON.md",
             "sha256": "01df1c98bb8e80e35a652cf75fbd7883ab3944c0e161982480ece080cfeab331",
             "locator": "Theorem 2, A cut criterion at eight through When the first path is one edge"
+          },
+          {
+            "path": "combinatorics/FIVE_FLOW_RESISTANCE.md",
+            "sha256": "a4b8a38bedef0a6cafe973817e444a1c8959a5ec82387652a231e7a474f20ed5",
+            "locator": "Theorems 1 to 3 and Scope of the reduction"
           }
         ],
-        "next_action": "At oddness six use the switch constraints to obtain a transversal at nine, or one from each complementary pair at eight, or find flows without coverage. Find a matching orientation passing (1) on an appropriate factor or handle failures that no choice of labels separates. Four opposite tips suffice with six odd cycles at cyclic connectivity at least eight. On one of the selected three-edge paths seek a flow after the outer deletions that avoids every blocking cut for one shift. The small cuts alone cannot cover all flows by Theorem 6. In the two-pair criterion exclude the boundary decomposition (2) for actual graphs, or find an orientation escaping the grid obstruction. Every two-edge path contraction of a smallest cubic counterexample must have circular flow number five. Rule out a cover of full-support words by the two paired-sum hyperplanes in Theorem 4, each with a separate witness. For each fixed radius find one ball passing the local tests in all sufficiently large cubic graphs of cyclic connectivity exactly six and girth at least twelve. Focus on dense patches satisfying (7). Prove positive density below the four-cut and pairing bounds. With six odd cycles, address the case without a direct edge at nine and the remaining configurations at six through eight. For larger oddness control the joint failures or force a nonzero cubic remainder."
+        "next_action": "At oddness six and connectivity seven through nine the two-path bound leaves deficiency three and resistance five or six. Combine the restrictions on tip switches with the small cyclic cuts. At connectivity six test the whole-cycle obstruction at resistance four. At oddness six use the switch constraints to obtain a transversal at nine, or one from each complementary pair at eight, or find flows without coverage. Find a matching orientation passing (1) on an appropriate factor or handle failures that no choice of labels separates. Four opposite tips suffice with six odd cycles at cyclic connectivity at least eight. On one of the selected three-edge paths seek a flow after the outer deletions that avoids every blocking cut for one shift. The small cuts alone cannot cover all flows by Theorem 6. In the two-pair criterion exclude the boundary decomposition (2) for actual graphs, or find an orientation escaping the grid obstruction. Every two-edge path contraction of a smallest cubic counterexample must have circular flow number five. Rule out a cover of full-support words by the two paired-sum hyperplanes in Theorem 4, each with a separate witness. For each fixed radius find one ball passing the local tests in all sufficiently large cubic graphs of cyclic connectivity exactly six and girth at least twelve. Focus on dense patches satisfying (7). Prove positive density below the four-cut and pairing bounds. With six odd cycles, address the case without a direct edge at nine and the remaining configurations at six through eight. For larger oddness control the joint failures or force a nonzero cubic remainder."
       },
       {
         "id": "GAP-COMB-KERNEL-AFFINE",
@@ -916211,6 +916348,52 @@
         "assessment": "Replace the large-shore bounds by the three cut exclusions. For a direct edge, use the intersections of the four ten-cuts and three coefficient inequalities. Otherwise the three partition cases apply with modified size bounds."
       },
       {
+        "id": "RULE-COMB-FIVE-FLOW-TWO-PATH-COVER",
+        "premises": [
+          "SRC-COMB-FIVE-FLOW-ROUTING",
+          "SRC-COMB-FIVE-FLOW-COUNT"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-TWO-PATH-COVER",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_RESISTANCE.md",
+          "sha256": "a4b8a38bedef0a6cafe973817e444a1c8959a5ec82387652a231e7a474f20ed5",
+          "locator": "Theorem 1, Rearranging the paths and The only failure including (1)"
+        },
+        "assessment": "Maximize the size of the two-colourable subgraph. Eliminate isolates and adjacent ends by rearranging paths. The balanced signs on two even-length paths admit only cyclic six-cut failures."
+      },
+      {
+        "id": "RULE-COMB-FIVE-FLOW-RESISTANCE-FOUR",
+        "premises": [
+          "COMB-FIVE-FLOW-TWO-PATH-COVER"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-RESISTANCE-FOUR",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_RESISTANCE.md",
+          "sha256": "a4b8a38bedef0a6cafe973817e444a1c8959a5ec82387652a231e7a474f20ed5",
+          "locator": "Theorem 2, Four odd cycles at connectivity six through Passing from marks to whole cycles"
+        },
+        "assessment": "Use the minimum partial colouring and independently move the marks on four disjoint induced cycles. Parity forces the virtual contacts into two pairs. Successive unions and intersections of minimum cuts preserve the cost while including whole cycles."
+      },
+      {
+        "id": "RULE-COMB-FIVE-FLOW-TIP-SWITCHES",
+        "premises": [
+          "COMB-FIVE-FLOW-TWO-PATH-COVER"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-TIP-SWITCHES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_RESISTANCE.md",
+          "sha256": "a4b8a38bedef0a6cafe973817e444a1c8959a5ec82387652a231e7a474f20ed5",
+          "locator": "Theorem 3, Reducing six uncoloured edges to four and A test using just the even factor cycles"
+        },
+        "assessment": "Each chosen tip misses colour 3. Switching on the specified paths frees colour 1 at two tips and therefore colours two more edges. Apply the two-path result to the two largest colour classes."
+      },
+      {
         "id": "RULE-COMB-ODD-ORIENTATION",
         "premises": [
           "COMB-ODD-TWIST-GRAPH",
@@ -1087708,6 +1087891,15 @@
               "nodes": [
                 "COMB-FIVE-FLOW-SINGLETON"
               ]
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_RESISTANCE.md",
+              "locator": "Theorem 1 and Rearranging the paths, the case of oddness at most four",
+              "role": "mathematical_input",
+              "nodes": [
+                "COMB-FIVE-FLOW-TWO-PATH-COVER",
+                "COMB-FIVE-FLOW-RESISTANCE-FOUR"
+              ]
             }
           ]
         },
@@ -1089767,6 +1089959,85 @@
               "role": "context",
               "nodes": [
                 "COMB-SEPARATING-EIGHT-MARKS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-DISJOINT-MATCHINGS",
+          "title": "Graphs, Disjoint Matchings and Some Inequalities",
+          "citation": "L. Hambardzumyan and V. Mkrtchyan, arXiv:1512.02546, Proposition 2.1.",
+          "identifiers": {
+            "arxiv": "1512.02546"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1512.02546#page=3"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected the lower bound on the maximum two-edge-colourable subgraph by taking the two largest colour classes. The note includes this argument.",
+          "uses": [
+            {
+              "path": "combinatorics/FIVE_FLOW_RESISTANCE.md",
+              "locator": "Proposition 2.1",
+              "role": "context",
+              "nodes": [
+                "COMB-FIVE-FLOW-TWO-PATH-COVER"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-INDUCED-CYCLES",
+          "title": "Weak oddness to resistance ratios in snarks",
+          "citation": "I. Allie, arXiv:2611.32276, Lemma 2(i) and (ii).",
+          "identifiers": {
+            "arxiv": "2611.32276"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2611.32276#page=3"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Checked the minimum colouring hypothesis, alternating paths of the two missing colours and disjointness of induced cycles attributed to Steffen. The argument is given in the note.",
+          "uses": [
+            {
+              "path": "combinatorics/FIVE_FLOW_RESISTANCE.md",
+              "locator": "Lemma 2(i) and (ii)",
+              "role": "context",
+              "nodes": [
+                "COMB-FIVE-FLOW-RESISTANCE-FOUR"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-COMB-MODULAR-NASH-WILLIAMS",
+          "title": "The Modular Nash–Williams Theorem",
+          "citation": "A. Jafari, arXiv:2610.07034, Theorem 1 and the fractional packing discussion.",
+          "identifiers": {
+            "arxiv": "2610.07034"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2610.07034#page=2"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read the modular orientation statement for compatible prescriptions and the tree threshold. The comparison uses the parameters q=5 and k=1 and the edge count in the tripled cubic graph.",
+          "uses": [
+            {
+              "path": "combinatorics/FIVE_FLOW_RESISTANCE.md",
+              "locator": "Theorem 1 and the fractional packing discussion",
+              "role": "context",
+              "nodes": [
+                "COMB-FIVE-FLOW-TWO-PATH-COVER",
+                "COMB-FIVE-FLOW-TIP-SWITCHES"
               ]
             }
           ]
@@ -1488132,6 +1488403,75 @@
           "dependencies": [],
           "gaps": [],
           "explanation": "Checks pair graphs, words, orientations, triple deletions, attachment counts and three rows of cut inequalities.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/FIVE_FLOW_RESISTANCE.md",
+          "sha256": "a4b8a38bedef0a6cafe973817e444a1c8959a5ec82387652a231e7a474f20ed5",
+          "role": "proof",
+          "claims": [
+            "COMB-FIVE-FLOW-TWO-PATH-COVER",
+            "COMB-FIVE-FLOW-RESISTANCE-FOUR",
+            "COMB-FIVE-FLOW-TIP-SWITCHES"
+          ],
+          "dependencies": [
+            "SRC-COMB-FIVE-FLOW-ROUTING",
+            "SRC-COMB-FIVE-FLOW-COUNT",
+            "COMB-FIVE-FLOW-TWO-MARK-LIMIT",
+            "COMB-FIVE-FLOW-EIGHT-CUT-SIZES"
+          ],
+          "gaps": [
+            "GAP-COMB-TUTTE-FIVE-FLOW",
+            "GAP-COMB-FIVE-FLOW-DENSITY"
+          ],
+          "explanation": "Bounds failures for two even paths, forces a six-cut separating two pairs of induced cycles, and uses colour switches on six odd cycles. The earlier examples and cut sizes enter the discussion of scope.",
+          "statements": [
+            {
+              "locator": "Theorem 1 (two paths).** If \\(\\lambda_c\\ge7\\) and \\(p\\le2\\),",
+              "kind": "theorem",
+              "line": 17,
+              "title": "Theorem 1 (two paths).** If \\(\\lambda_c\\ge7\\) and \\(p\\le2\\),",
+              "nodes": [
+                "COMB-FIVE-FLOW-TWO-PATH-COVER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 2 (a whole-cycle obstruction).** Suppose \\(\\lambda_c\\ge6\\),",
+              "kind": "theorem",
+              "line": 139,
+              "title": "Theorem 2 (a whole-cycle obstruction).** Suppose \\(\\lambda_c\\ge6\\),",
+              "nodes": [
+                "COMB-FIVE-FLOW-RESISTANCE-FOUR"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 3 (two repairs by interchanging colours).** Let",
+              "kind": "theorem",
+              "line": 276,
+              "title": "Theorem 3 (two repairs by interchanging colours).** Let",
+              "nodes": [
+                "COMB-FIVE-FLOW-TIP-SWITCHES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_five_flow_resistance.py",
+          "sha256": "80181dfdb3720d539a1ead255cbab982a8edac432b20d277015b8cdcd5ee3163",
+          "role": "evidence",
+          "claims": [
+            "COMB-FIVE-FLOW-TWO-PATH-COVER",
+            "COMB-FIVE-FLOW-RESISTANCE-FOUR",
+            "COMB-FIVE-FLOW-TIP-SWITCHES"
+          ],
+          "dependencies": [
+            "COMB-FIVE-FLOW-TWO-MARK-LIMIT"
+          ],
+          "gaps": [],
+          "explanation": "Checks the failure and contact counts and verifies the colour repairs on three earlier inputs and a control.",
           "statements": []
         },
         {
