@@ -210138,6 +210138,246 @@
           "evidence": []
         },
         {
+          "id": "COMB-FIVE-FLOW-TRAIL",
+          "title": "Restoring missing edges along one trail from a strict circulation",
+          "state": "proved",
+          "scope": "For a connected spanning subgraph with a strict circulation, a trail covering all missing edges and satisfying (1) on the retained edges suffices for a nowhere-zero integer five-flow on the full finite loopless graph.",
+          "canonical_source": "combinatorics/FIVE_FLOW_PATHS.md",
+          "proof_type": "written proof with internal finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof with an internal Python 3.12.3 check of the single retained edge direction test.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_PATHS.md",
+              "sha256": "2f545ab670513d6746cdc38b8bc95f2c1e58381bb8e3b7681d2bdc79c8f6290b",
+              "locator": "Theorem 1, Restoring edges along a trail, (1)"
+            },
+            {
+              "path": "combinatorics/replay/check_five_flow_paths.py",
+              "sha256": "86061849fd98d25b9130382ecb2728ec6a1ebc6ad51b161217df567e46fa61d7",
+              "locator": "shifts"
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_TWO_SUMS.md",
+              "sha256": "2b915349b80f2ec614c76d1d37a9d27721af72511943f660e8701a9af49bcec9",
+              "locator": "Circular flows and a unit triangle"
+            }
+          ],
+          "bounds": [],
+          "checker": "combinatorics/replay/check_five_flow_paths.py",
+          "artifact_hash": "sha256:86061849fd98d25b9130382ecb2728ec6a1ebc6ad51b161217df567e46fa61d7",
+          "evidence": [
+            "combinatorics/replay/check_five_flow_paths.py"
+          ]
+        },
+        {
+          "id": "COMB-FIVE-FLOW-OUTER-DELETIONS",
+          "title": "Outer deletions have circular flow number five and three prescribed blocking cuts",
+          "state": "proved",
+          "scope": "In any smallest bridgeless cubic counterexample by order, deleting the two outer edges of any three-edge path, with or without suppression, leaves circular flow number five. Each full-support mod-five flow before suppression has the three connected-shore cuts of Theorem 2 after normalization.",
+          "canonical_source": "combinatorics/FIVE_FLOW_PATHS.md",
+          "proof_type": "written proof with internal finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof with an internal Python 3.12.3 check of the three shifts.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_PATHS.md",
+              "sha256": "2f545ab670513d6746cdc38b8bc95f2c1e58381bb8e3b7681d2bdc79c8f6290b",
+              "locator": "Theorem 2, Three shifts and their cuts"
+            },
+            {
+              "path": "combinatorics/replay/check_five_flow_paths.py",
+              "sha256": "86061849fd98d25b9130382ecb2728ec6a1ebc6ad51b161217df567e46fa61d7",
+              "locator": "shifts"
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_LOCAL.md",
+              "sha256": "d3b54ccd04cdef1a571d377f76376d990d6bab47c8b02a875e9a5ec186e58328",
+              "locator": "The small-cut reduction"
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_PATHS.md",
+              "sha256": "2f545ab670513d6746cdc38b8bc95f2c1e58381bb8e3b7681d2bdc79c8f6290b",
+              "locator": "Theorem 1, Restoring edges along a trail, (1)"
+            }
+          ],
+          "bounds": [],
+          "checker": "combinatorics/replay/check_five_flow_paths.py",
+          "artifact_hash": "sha256:86061849fd98d25b9130382ecb2728ec6a1ebc6ad51b161217df567e46fa61d7",
+          "evidence": [
+            "combinatorics/replay/check_five_flow_paths.py"
+          ]
+        },
+        {
+          "id": "COMB-FIVE-FLOW-PATH-OVERLAP",
+          "title": "Three-edge path contractions have circular flow number at least 14/3 in a minimum cubic counterexample",
+          "state": "proved",
+          "scope": "In any smallest bridgeless cubic counterexample by order, the contraction of every three-edge path has circular flow number between 14/3 and five. In a strict orientation three terminal cut slacks sum to one on at least fourteen edges. The endpoint example concerns only a fixed orientation outside the minimum graph assumptions.",
+          "canonical_source": "combinatorics/FIVE_FLOW_PATHS.md",
+          "proof_type": "written proof with internal finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal Python 3.12.3 checks of the normalized grid systems, signed branches and full-support assignment. The cut geometry is a written proof.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_PATHS.md",
+              "sha256": "2f545ab670513d6746cdc38b8bc95f2c1e58381bb8e3b7681d2bdc79c8f6290b",
+              "locator": "Theorem 3, The contraction of three edges, (2)–(3) through An endpoint check in one orientation"
+            },
+            {
+              "path": "combinatorics/replay/check_five_flow_paths.py",
+              "sha256": "86061849fd98d25b9130382ecb2728ec6a1ebc6ad51b161217df567e46fa61d7",
+              "locator": "projections and endpoint"
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_TWO_SUMS.md",
+              "sha256": "2b915349b80f2ec614c76d1d37a9d27721af72511943f660e8701a9af49bcec9",
+              "locator": "Contractions of two-edge paths and Why a change of orientation matters"
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_PATHS.md",
+              "sha256": "2f545ab670513d6746cdc38b8bc95f2c1e58381bb8e3b7681d2bdc79c8f6290b",
+              "locator": "Theorem 2, Three shifts and their cuts"
+            }
+          ],
+          "bounds": [],
+          "checker": "combinatorics/replay/check_five_flow_paths.py",
+          "artifact_hash": "sha256:86061849fd98d25b9130382ecb2728ec6a1ebc6ad51b161217df567e46fa61d7",
+          "evidence": [
+            "combinatorics/replay/check_five_flow_paths.py"
+          ]
+        },
+        {
+          "id": "COMB-FIVE-FLOW-INTERNAL-PATHS",
+          "title": "Six middle edges each give four cyclically six-edge-connected reductions",
+          "state": "proved",
+          "scope": "In any smallest bridgeless cubic counterexample by order, at least six middle edges each give all four three-edge paths with the following property. Deleting the two outer edges and suppressing gives a cubic graph of girth at least ten, cyclic edge-connectivity at least six and circular flow number five.",
+          "canonical_source": "combinatorics/FIVE_FLOW_PATHS.md",
+          "proof_type": "written proof with internal finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof with internal Python 3.12.3 checks of cell and layer counts.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_PATHS.md",
+              "sha256": "2f545ab670513d6746cdc38b8bc95f2c1e58381bb8e3b7681d2bdc79c8f6290b",
+              "locator": "Theorem 4, Preserving cyclic connectivity for overlapping paths, (4)–(5) and Counting the middle edges"
+            },
+            {
+              "path": "combinatorics/replay/check_five_flow_paths.py",
+              "sha256": "86061849fd98d25b9130382ecb2728ec6a1ebc6ad51b161217df567e46fa61d7",
+              "locator": "overlap"
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_LOCAL.md",
+              "sha256": "d3b54ccd04cdef1a571d377f76376d990d6bab47c8b02a875e9a5ec186e58328",
+              "locator": "A necessary density for a failed ball"
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_PATHS.md",
+              "sha256": "2f545ab670513d6746cdc38b8bc95f2c1e58381bb8e3b7681d2bdc79c8f6290b",
+              "locator": "Theorem 2, Three shifts and their cuts"
+            }
+          ],
+          "bounds": [],
+          "checker": "combinatorics/replay/check_five_flow_paths.py",
+          "artifact_hash": "sha256:86061849fd98d25b9130382ecb2728ec6a1ebc6ad51b161217df567e46fa61d7",
+          "evidence": [
+            "combinatorics/replay/check_five_flow_paths.py"
+          ]
+        },
+        {
+          "id": "COMB-FIVE-FLOW-MARKED-EDGE",
+          "title": "An upper bound of 7/5 for the mean number of paths with equal exits meeting a marked edge",
+          "state": "proved",
+          "scope": "In any cubic graph of girth at least six admitting a nowhere-zero mod-five flow, under the uniform measure on these flows the expected number of three-vertex paths meeting either end of a fixed edge with all five outward readings equal is at most 7/5.",
+          "canonical_source": "combinatorics/FIVE_FLOW_PATHS.md",
+          "proof_type": "written proof with internal finite checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof with an internal Python 3.12.3 integer replay of (6) on 52,429 normalized tuples and 17,722 partitions. A unit change to the first weight was rejected.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_PATHS.md",
+              "sha256": "2f545ab670513d6746cdc38b8bc95f2c1e58381bb8e3b7681d2bdc79c8f6290b",
+              "locator": "Theorem 5, A bound for five equal exits and An integer certificate, (6)"
+            },
+            {
+              "path": "combinatorics/replay/check_five_flow_paths.py",
+              "sha256": "86061849fd98d25b9130382ecb2728ec6a1ebc6ad51b161217df567e46fa61d7",
+              "locator": "WEIGHTS, score and certificate"
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_CYCLE.md",
+              "sha256": "bcb32999f3eed3632fe326c38b1ecb8914d493f2f10cd0040983c22e41fccb5b",
+              "locator": "Exterior counts"
+            }
+          ],
+          "bounds": [],
+          "checker": "combinatorics/replay/check_five_flow_paths.py",
+          "artifact_hash": "sha256:86061849fd98d25b9130382ecb2728ec6a1ebc6ad51b161217df567e46fa61d7",
+          "evidence": [
+            "combinatorics/replay/check_five_flow_paths.py"
+          ]
+        },
+        {
+          "id": "COMB-FIVE-FLOW-LARGE-CUTS",
+          "title": "Small cuts cannot block all three shifts on every flow",
+          "state": "proved",
+          "scope": "In any smallest bridgeless cubic counterexample by order, for each selected path of Theorem 4 at least 1/15 of the full-support words on the outer deletion have a shift whose every blocking cut costs at least nine before restoring the edges and at least eleven after. Nine gives a cyclic eleven-edge cut in the original graph.",
+          "canonical_source": "combinatorics/FIVE_FLOW_PATHS.md",
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deduction from the marked edge bound, cut classification and girth.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "combinatorics/FIVE_FLOW_PATHS.md",
+              "sha256": "2f545ab670513d6746cdc38b8bc95f2c1e58381bb8e3b7681d2bdc79c8f6290b",
+              "locator": "Theorem 6, How often the blocking cuts must be large"
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_PATHS.md",
+              "sha256": "2f545ab670513d6746cdc38b8bc95f2c1e58381bb8e3b7681d2bdc79c8f6290b",
+              "locator": "Theorem 2, Three shifts and their cuts"
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_PATHS.md",
+              "sha256": "2f545ab670513d6746cdc38b8bc95f2c1e58381bb8e3b7681d2bdc79c8f6290b",
+              "locator": "Theorem 4, Preserving cyclic connectivity for overlapping paths, (4)–(5) and Counting the middle edges"
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_PATHS.md",
+              "sha256": "2f545ab670513d6746cdc38b8bc95f2c1e58381bb8e3b7681d2bdc79c8f6290b",
+              "locator": "Theorem 5, A bound for five equal exits and An integer certificate, (6)"
+            }
+          ],
+          "bounds": [],
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": []
+        },
+        {
           "checker": null,
           "artifact_hash": null,
           "independent_replay": false,
@@ -216607,6 +216847,7 @@
         "At cyclic connectivity nine a single complementary matching edge joining different odd cycles of a factor with six odd cycles suffices for a five-flow. This excludes every nonempty star and triangle. At nine the case of no direct adjacency in any minimum factor remains open. At seven and eight the difference theorem still gives a large nine-cut under its extra girth and cut conditions.",
         "For the general five-flow conjecture it suffices to find one passing ball at every fixed radius on sufficiently large cubic graphs of cyclic connectivity exactly six and girth at least twelve. Radius six passes. A minimal failure needs at least 250 vertices and internally separated exits. Arbitrary rounded partial signs can already obstruct completion with four holes. Equivalently, exclude the two paired-sum hyperplanes covering all full-support words on the graphs of Theorem 4. Each pair separately has a nonzero witness.",
         "For two independent paired sums a circular flow below 14/3 suffices. Failure forces exact conditional boundary counts and a unit triangle in every strict orientation. Every two-edge path in a smallest cubic counterexample would contract to circular flow number five. The unrestricted simultaneous test is open.",
+        "A smallest cubic counterexample would give at least 24 three-edge paths whose outer deletions suppress to cyclically six-edge-connected graphs of girth at least ten and circular flow number five. A marked edge count forces at least 1/15 of flows on each such deletion to require a blocking cut of size at least nine for some shift. The larger cuts are unresolved.",
         "One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.",
         "For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.",
         "Marking the complement gives m(k,2) ≥ n₂(k+1,k)−1. Direct weight proofs give 29, 33 and 35 as lower bounds in dimensions 10–12. A published exclusion gives 40 and 42 in dimensions 13 and 14. The bound 52 in dimension 17 uses Grassl’s tabulated distance bound at length 35 and dimension 17.",
@@ -599390,6 +599631,29 @@
         "evidence_type": "exact_certificate"
       },
       {
+        "id": "CERT-COMB-FIVE-FLOW-MARK",
+        "title": "Ten-terminal integer identity for seven paths at a marked edge",
+        "scope": "For every partition of the ten boundary positions the weighted sum in (6) vanishes exactly. The 85 listed weights are positive integers and missing keys carry zero.",
+        "topic": "combinatorics",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "combinatorics/FIVE_FLOW_PATHS.md",
+            "sha256": "2f545ab670513d6746cdc38b8bc95f2c1e58381bb8e3b7681d2bdc79c8f6290b",
+            "locator": "An integer certificate, (6) and Replay"
+          },
+          {
+            "path": "combinatorics/replay/check_five_flow_paths.py",
+            "sha256": "86061849fd98d25b9130382ecb2728ec6a1ebc6ad51b161217df567e46fa61d7",
+            "locator": "WEIGHTS through certificate"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
         "id": "CERT-COMB-FIVE-FLOW-SIX",
         "title": "Two disjoint six-terminal tables and the forest tests",
         "scope": "Two disjoint nonnegative real tables in the zero-sum partition span on six nonzero F₅ readings of sum zero, each meeting all 175 trivalent forest supports, force an equation from P or T and an equation from P or S as defined in Lemma 2. P alone is insufficient even for integer expansions. The refutations rely on the solver.",
@@ -599570,9 +599834,14 @@
             "path": "combinatorics/FIVE_FLOW_TWO_SUMS.md",
             "sha256": "2b915349b80f2ec614c76d1d37a9d27721af72511943f660e8701a9af49bcec9",
             "locator": "Theorems 1 to 3, Corollary 4 and Remaining implication"
+          },
+          {
+            "path": "combinatorics/FIVE_FLOW_PATHS.md",
+            "sha256": "2f545ab670513d6746cdc38b8bc95f2c1e58381bb8e3b7681d2bdc79c8f6290b",
+            "locator": "Theorems 1 to 6 and What is left"
           }
         ],
-        "next_action": "In the two-pair criterion exclude the boundary decomposition (2) for actual graphs, or find an orientation escaping the grid obstruction. Every two-edge path contraction of a smallest cubic counterexample must have circular flow number five. Rule out a cover of full-support words by the two paired-sum hyperplanes in Theorem 4, each with a separate witness. For each fixed radius find one ball passing the local tests in all sufficiently large cubic graphs of cyclic connectivity exactly six and girth at least twelve. Focus on dense patches satisfying (7). In the reduced class apply the four-cut and pairing bounds. At oddness six and connectivity nine, handle the case with no direct adjacency between odd cycles of any minimum factor. At seven and eight also treat nonempty stars and triangles, including small cyclic cuts. At six handle the exceptional six-cuts."
+        "next_action": "On one of the selected three-edge paths seek a flow after the outer deletions that avoids every blocking cut for one shift. The small cuts alone cannot cover all flows by Theorem 6. In the two-pair criterion exclude the boundary decomposition (2) for actual graphs, or find an orientation escaping the grid obstruction. Every two-edge path contraction of a smallest cubic counterexample must have circular flow number five. Rule out a cover of full-support words by the two paired-sum hyperplanes in Theorem 4, each with a separate witness. For each fixed radius find one ball passing the local tests in all sufficiently large cubic graphs of cyclic connectivity exactly six and girth at least twelve. Focus on dense patches satisfying (7). In the reduced class apply the four-cut and pairing bounds. At oddness six and connectivity nine, handle the case with no direct adjacency between odd cycles of any minimum factor. At seven and eight also treat nonempty stars and triangles, including small cyclic cuts. At six handle the exceptional six-cuts."
       },
       {
         "id": "GAP-COMB-FIVE-FLOW-DENSITY",
@@ -599660,9 +599929,14 @@
             "path": "combinatorics/FIVE_FLOW_TWO_SUMS.md",
             "sha256": "2b915349b80f2ec614c76d1d37a9d27721af72511943f660e8701a9af49bcec9",
             "locator": "Theorems 1 to 3, Corollary 4 and Remaining implication"
+          },
+          {
+            "path": "combinatorics/FIVE_FLOW_PATHS.md",
+            "sha256": "2f545ab670513d6746cdc38b8bc95f2c1e58381bb8e3b7681d2bdc79c8f6290b",
+            "locator": "Theorems 1 to 6 and What is left"
           }
         ],
-        "next_action": "In the two-pair criterion exclude the boundary decomposition (2) for actual graphs, or find an orientation escaping the grid obstruction. Every two-edge path contraction of a smallest cubic counterexample must have circular flow number five. Rule out a cover of full-support words by the two paired-sum hyperplanes in Theorem 4, each with a separate witness. For each fixed radius find one ball passing the local tests in all sufficiently large cubic graphs of cyclic connectivity exactly six and girth at least twelve. Focus on dense patches satisfying (7). Prove positive density below the four-cut and pairing bounds. With six odd cycles, address the case without a direct edge at nine and the remaining configurations at six through eight. For larger oddness control the joint failures or force a nonzero cubic remainder."
+        "next_action": "On one of the selected three-edge paths seek a flow after the outer deletions that avoids every blocking cut for one shift. The small cuts alone cannot cover all flows by Theorem 6. In the two-pair criterion exclude the boundary decomposition (2) for actual graphs, or find an orientation escaping the grid obstruction. Every two-edge path contraction of a smallest cubic counterexample must have circular flow number five. Rule out a cover of full-support words by the two paired-sum hyperplanes in Theorem 4, each with a separate witness. For each fixed radius find one ball passing the local tests in all sufficiently large cubic graphs of cyclic connectivity exactly six and girth at least twelve. Focus on dense patches satisfying (7). Prove positive density below the four-cut and pairing bounds. With six odd cycles, address the case without a direct edge at nine and the remaining configurations at six through eight. For larger oddness control the joint failures or force a nonzero cubic remainder."
       },
       {
         "id": "GAP-COMB-KERNEL-AFFINE",
@@ -915203,6 +915477,113 @@
         "assessment": "Contraction produces a fifth nonzero reading precluding double cancellation. The triangle is impossible and edge deletion gives single-cancellation witnesses. Projecting one pair leaves an invariant tensor on three positions."
       },
       {
+        "id": "RULE-COMB-FIVE-FLOW-TRAIL",
+        "premises": [
+          "SRC-COMB-FIVE-FLOW-ROUTING",
+          "COMB-FIVE-FLOW-CIRCULAR-PAIRS"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-TRAIL",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_PATHS.md",
+          "sha256": "2f545ab670513d6746cdc38b8bc95f2c1e58381bb8e3b7681d2bdc79c8f6290b",
+          "locator": "Theorem 1, Restoring edges along a trail, (1)"
+        },
+        "assessment": "Push one unit on the trail. The remaining endpoint imbalance fits because each nontrivial cut retains strictly positive integer slack in both directions. Integral box routing concludes."
+      },
+      {
+        "id": "RULE-COMB-FIVE-FLOW-OUTER-DELETIONS",
+        "premises": [
+          "COMB-FIVE-FLOW-TRAIL",
+          "COMB-FIVE-FLOW-LOCAL",
+          "COMB-FIVE-FLOW-BOUNDARY",
+          "SRC-COMB-FIVE-FLOW-COUNT"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-OUTER-DELETIONS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_PATHS.md",
+          "sha256": "2f545ab670513d6746cdc38b8bc95f2c1e58381bb8e3b7681d2bdc79c8f6290b",
+          "locator": "Theorem 2, Three shifts and their cuts"
+        },
+        "assessment": "Minimality gives a flow after suppressing, and the trail lemma excludes strictness. For each of three shifts, failure of a return path gives a connected-shore cut with prescribed readings."
+      },
+      {
+        "id": "RULE-COMB-FIVE-FLOW-PATH-OVERLAP",
+        "premises": [
+          "COMB-FIVE-FLOW-OUTER-DELETIONS",
+          "COMB-FIVE-FLOW-LOCAL",
+          "COMB-FIVE-FLOW-BOUNDARY",
+          "COMB-FIVE-FLOW-PATH-CONTRACTION",
+          "COMB-FIVE-FLOW-CIRCULAR-PAIRS",
+          "COMB-FIVE-FLOW-FOUR-REGIONS",
+          "SRC-COMB-FIVE-FLOW-COUNT"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-PATH-OVERLAP",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_PATHS.md",
+          "sha256": "2f545ab670513d6746cdc38b8bc95f2c1e58381bb8e3b7681d2bdc79c8f6290b",
+          "locator": "Theorem 3, The contraction of three edges, (2)–(3) through An endpoint check in one orientation"
+        },
+        "assessment": "Both shorter contractions confine the translated divergences. Integral projection and failure of simultaneous extension leave two cases. Connectivity and girth exclude a size-three cut in the second case."
+      },
+      {
+        "id": "RULE-COMB-FIVE-FLOW-INTERNAL-PATHS",
+        "premises": [
+          "COMB-FIVE-FLOW-OUTER-DELETIONS",
+          "COMB-FIVE-FLOW-BOUNDARY",
+          "COMB-FIVE-FLOW-LOCAL"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-INTERNAL-PATHS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_PATHS.md",
+          "sha256": "2f545ab670513d6746cdc38b8bc95f2c1e58381bb8e3b7681d2bdc79c8f6290b",
+          "locator": "Theorem 4, Preserving cyclic connectivity for overlapping paths, (4)–(5) and Counting the middle edges"
+        },
+        "assessment": "Inside a minimum cyclic shore of boundary at most seven the overlap equations force any small splitting cut to leave a small tree. It cannot split both outer edges of an internal path. Count the eligible middle edges using the first layers of a shortest cycle."
+      },
+      {
+        "id": "RULE-COMB-FIVE-FLOW-MARKED-EDGE",
+        "premises": [
+          "SRC-COMB-FIVE-FLOW-PARTITIONS",
+          "CERT-COMB-FIVE-FLOW-MARK"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-MARKED-EDGE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_PATHS.md",
+          "sha256": "2f545ab670513d6746cdc38b8bc95f2c1e58381bb8e3b7681d2bdc79c8f6290b",
+          "locator": "Theorem 5, A bound for five equal exits and An integer certificate, (6)"
+        },
+        "assessment": "Group seven paths at each end of the edge. For each group the ten-terminal count lies in the partition span. The nonnegative dual weights in (6) bound its expectation by 7/10."
+      },
+      {
+        "id": "RULE-COMB-FIVE-FLOW-LARGE-CUTS",
+        "premises": [
+          "COMB-FIVE-FLOW-OUTER-DELETIONS",
+          "COMB-FIVE-FLOW-INTERNAL-PATHS",
+          "COMB-FIVE-FLOW-MARKED-EDGE",
+          "COMB-FIVE-FLOW-BOUNDARY",
+          "COMB-FIVE-FLOW-LOCAL"
+        ],
+        "conclusion": "COMB-FIVE-FLOW-LARGE-CUTS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "combinatorics/FIVE_FLOW_PATHS.md",
+          "sha256": "2f545ab670513d6746cdc38b8bc95f2c1e58381bb8e3b7681d2bdc79c8f6290b",
+          "locator": "Theorem 6, How often the blocking cuts must be large"
+        },
+        "assessment": "A blocking cut with fewer than nine edges must isolate a four-vertex tree at one outer vertex. Its suppression gives a uniform three-vertex path at one of two marked edges. The expected number of shifts with such cuts is at most 14/5."
+      },
+      {
         "id": "RULE-COMB-ODD-ORIENTATION",
         "premises": [
           "COMB-ODD-TWIST-GRAPH",
@@ -1086521,10 +1086902,66 @@
               "nodes": [
                 "COMB-FIVE-FLOW-BOUNDARY-COUNTS"
               ]
+            },
+            {
+              "path": "combinatorics/FIVE_FLOW_PATHS.md",
+              "locator": "An integer certificate, partition span",
+              "role": "context",
+              "nodes": [
+                "COMB-FIVE-FLOW-MARKED-EDGE"
+              ]
             }
           ],
           "verification": "source_read",
           "verification_basis": "Section 4, Lemma 2 and Corollary 2 give linear relations for prescribed nowhere-zero flow values in a B-class. The partition expansion and two-pair estimate are proved in the note."
+        },
+        {
+          "id": "REF-COMB-CIRCULAR-EMT",
+          "title": "The structure of graphs with Circular flow number 5 or more, and the complexity of their recognition problem",
+          "title_status": "source_title",
+          "citation": "Louis Esperet, Giuseppe Mazzuoccolo and Michael Tarsi, Section 7.2.",
+          "identifiers": {},
+          "urls": [
+            "https://arxiv.org/pdf/1501.03774#page=27"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "combinatorics/FIVE_FLOW_PATHS.md",
+              "locator": "Background and conventions",
+              "role": "context",
+              "nodes": [
+                "COMB-FIVE-FLOW-PATH-OVERLAP"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Section 7.2 discusses integer polygons for three-terminal capacities. The four-terminal projection and lower bound here are proved directly."
+        },
+        {
+          "id": "REF-COMB-CIRCULAR-GMM",
+          "title": "A unified approach to construct snarks with circular flow number 5",
+          "title_status": "source_title",
+          "citation": "Jan Goedgebeur, Davide Mattiolo and Giuseppe Mazzuoccolo, Proposition 2.3.",
+          "identifiers": {},
+          "urls": [
+            "https://arxiv.org/pdf/1804.00957#page=3"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "combinatorics/FIVE_FLOW_PATHS.md",
+              "locator": "Background and conventions",
+              "role": "context",
+              "nodes": [
+                "COMB-FIVE-FLOW-PATH-OVERLAP"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Proposition 2.3 gives strict modular feasibility below the parameter. The needed conversion is included in the proof."
         },
         {
           "id": "REF-COMB-FIVE-FLOW-ODDNESS",
@@ -1486675,6 +1487112,114 @@
           "dependencies": [],
           "gaps": [],
           "explanation": "Checks the cyclic group average, sixteen norm comparisons, the grid alternatives and the example at 14/3.",
+          "statements": []
+        },
+        {
+          "path": "combinatorics/FIVE_FLOW_PATHS.md",
+          "sha256": "2f545ab670513d6746cdc38b8bc95f2c1e58381bb8e3b7681d2bdc79c8f6290b",
+          "role": "proof",
+          "claims": [
+            "COMB-FIVE-FLOW-TRAIL",
+            "COMB-FIVE-FLOW-OUTER-DELETIONS",
+            "COMB-FIVE-FLOW-PATH-OVERLAP",
+            "COMB-FIVE-FLOW-INTERNAL-PATHS",
+            "COMB-FIVE-FLOW-MARKED-EDGE",
+            "COMB-FIVE-FLOW-LARGE-CUTS",
+            "CERT-COMB-FIVE-FLOW-MARK"
+          ],
+          "dependencies": [
+            "COMB-FIVE-FLOW-PATH-CONTRACTION",
+            "COMB-FIVE-FLOW-LOCAL",
+            "COMB-FIVE-FLOW-BOUNDARY",
+            "SRC-COMB-FIVE-FLOW-ROUTING",
+            "COMB-FIVE-FLOW-CIRCULAR-PAIRS",
+            "COMB-FIVE-FLOW-FOUR-REGIONS",
+            "SRC-COMB-FIVE-FLOW-COUNT",
+            "SRC-COMB-FIVE-FLOW-PARTITIONS"
+          ],
+          "gaps": [
+            "GAP-COMB-TUTTE-FIVE-FLOW",
+            "GAP-COMB-FIVE-FLOW-DENSITY"
+          ],
+          "explanation": "Restricts path contractions and outer deletions, then uses a ten-terminal estimate to force large blocking cuts on selected paths.",
+          "statements": [
+            {
+              "locator": "Theorem 1 (restoration).** Let \\(L\\) be a connected spanning",
+              "kind": "theorem",
+              "line": 69,
+              "title": "Theorem 1 (restoration).** Let \\(L\\) be a connected spanning",
+              "nodes": [
+                "COMB-FIVE-FLOW-TRAIL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 2 (outer deletions).** For \\(G\\) and \\(a b c d\\) as",
+              "kind": "theorem",
+              "line": 114,
+              "title": "Theorem 2 (outer deletions).** For \\(G\\) and \\(a b c d\\) as",
+              "nodes": [
+                "COMB-FIVE-FLOW-OUTER-DELETIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 3 (overlap).** For \\(K=G/(a b c d)\\) as above,",
+              "kind": "theorem",
+              "line": 161,
+              "title": "Theorem 3 (overlap).** For \\(K=G/(a b c d)\\) as above,",
+              "nodes": [
+                "COMB-FIVE-FLOW-PATH-OVERLAP"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 4 (an internal family).** In \\(G\\) there are at least",
+              "kind": "theorem",
+              "line": 319,
+              "title": "Theorem 4 (an internal family).** In \\(G\\) there are at least",
+              "nodes": [
+                "COMB-FIVE-FLOW-INTERNAL-PATHS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 5 (a marked edge).** In a cubic graph of girth at",
+              "kind": "theorem",
+              "line": 450,
+              "title": "Theorem 5 (a marked edge).** In a cubic graph of girth at",
+              "nodes": [
+                "COMB-FIVE-FLOW-MARKED-EDGE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 6 (large cuts).** Take any one of the paths selected",
+              "kind": "theorem",
+              "line": 526,
+              "title": "Theorem 6 (large cuts).** Take any one of the paths selected",
+              "nodes": [
+                "COMB-FIVE-FLOW-LARGE-CUTS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "combinatorics/replay/check_five_flow_paths.py",
+          "sha256": "86061849fd98d25b9130382ecb2728ec6a1ebc6ad51b161217df567e46fa61d7",
+          "role": "evidence",
+          "claims": [
+            "COMB-FIVE-FLOW-TRAIL",
+            "COMB-FIVE-FLOW-OUTER-DELETIONS",
+            "COMB-FIVE-FLOW-PATH-OVERLAP",
+            "COMB-FIVE-FLOW-INTERNAL-PATHS",
+            "COMB-FIVE-FLOW-MARKED-EDGE",
+            "CERT-COMB-FIVE-FLOW-MARK"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Checks the shifts, projection systems, example, cut counts and the integer identity for all partitions in (6).",
           "statements": []
         },
         {

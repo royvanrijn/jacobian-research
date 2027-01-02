@@ -134873,6 +134873,8 @@ For the general five-flow conjecture it suffices to find one passing ball at eve
 
 For two independent paired sums a circular flow below 14/3 suffices. Failure forces exact conditional boundary counts and a unit triangle in every strict orientation. Every two-edge path in a smallest cubic counterexample would contract to circular flow number five. The unrestricted simultaneous test is open.
 
+A smallest cubic counterexample would give at least 24 three-edge paths whose outer deletions suppress to cyclically six-edge-connected graphs of girth at least ten and circular flow number five. A marked edge count forces at least 1/15 of flows on each such deletion to require a blocking cut of size at least nine for some shift. The larger cuts are unresolved.
+
 One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.
 
 For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.
@@ -138014,6 +138016,90 @@ For three-row MR grids over GF(256) the upper bound 63 allows arbitrary global c
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Written deduction from the minimum graph argument, boundary counts and triangle restriction.
+
+### COMB-FIVE-FLOW-TRAIL
+
+[Restoring missing edges along one trail from a strict circulation](combinatorics/FIVE_FLOW_PATHS.md)
+
+**Exact scope:** For a connected spanning subgraph with a strict circulation, a trail covering all missing edges and satisfying (1) on the retained edges suffices for a nowhere-zero integer five-flow on the full finite loopless graph.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof with an internal Python 3.12.3 check of the single retained edge direction test.
+
+### COMB-FIVE-FLOW-OUTER-DELETIONS
+
+[Outer deletions have circular flow number five and three prescribed blocking cuts](combinatorics/FIVE_FLOW_PATHS.md)
+
+**Exact scope:** In any smallest bridgeless cubic counterexample by order, deleting the two outer edges of any three-edge path, with or without suppression, leaves circular flow number five. Each full-support mod-five flow before suppression has the three connected-shore cuts of Theorem 2 after normalization.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof with an internal Python 3.12.3 check of the three shifts.
+
+### COMB-FIVE-FLOW-PATH-OVERLAP
+
+[Three-edge path contractions have circular flow number at least 14/3 in a minimum cubic counterexample](combinatorics/FIVE_FLOW_PATHS.md)
+
+**Exact scope:** In any smallest bridgeless cubic counterexample by order, the contraction of every three-edge path has circular flow number between 14/3 and five. In a strict orientation three terminal cut slacks sum to one on at least fourteen edges. The endpoint example concerns only a fixed orientation outside the minimum graph assumptions.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Python 3.12.3 checks of the normalized grid systems, signed branches and full-support assignment. The cut geometry is a written proof.
+
+### COMB-FIVE-FLOW-INTERNAL-PATHS
+
+[Six middle edges each give four cyclically six-edge-connected reductions](combinatorics/FIVE_FLOW_PATHS.md)
+
+**Exact scope:** In any smallest bridgeless cubic counterexample by order, at least six middle edges each give all four three-edge paths with the following property. Deleting the two outer edges and suppressing gives a cubic graph of girth at least ten, cyclic edge-connectivity at least six and circular flow number five.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof with internal Python 3.12.3 checks of cell and layer counts.
+
+### COMB-FIVE-FLOW-MARKED-EDGE
+
+[An upper bound of 7/5 for the mean number of paths with equal exits meeting a marked edge](combinatorics/FIVE_FLOW_PATHS.md)
+
+**Exact scope:** In any cubic graph of girth at least six admitting a nowhere-zero mod-five flow, under the uniform measure on these flows the expected number of three-vertex paths meeting either end of a fixed edge with all five outward readings equal is at most 7/5.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof with an internal Python 3.12.3 integer replay of (6) on 52,429 normalized tuples and 17,722 partitions. A unit change to the first weight was rejected.
+
+### COMB-FIVE-FLOW-LARGE-CUTS
+
+[Small cuts cannot block all three shifts on every flow](combinatorics/FIVE_FLOW_PATHS.md)
+
+**Exact scope:** In any smallest bridgeless cubic counterexample by order, for each selected path of Theorem 4 at least 1/15 of the full-support words on the outer deletion have a shift whose every blocking cut costs at least nine before restoring the edges and at least eleven after. Nine gives a cyclic eleven-edge cut in the original graph.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deduction from the marked edge bound, cut classification and girth.
 
 ### COMB-ODD-ORIENTATION
 
