@@ -134879,6 +134879,10 @@ For a prescribed matching orientation and cyclic factor directions, only cuts wi
 
 For six odd cycles at cyclic connectivity nine, three covered marks on different paths suffice. At eight it suffices to attain at least one transversal from each complementary pair. Minimum oddness constrains every cycle switch. It remains to force sufficient coverage or find flows without it. All three examples limiting coverage have oddness zero.
 
+At cyclic connectivity nine with six odd factor cycles, a counterexample needs a nine-cut with at least 33 vertices on each side isolating one mark for every successive path construction. A graph with only nine-vertex shores on the smaller side of cyclic nine-cuts therefore has a five-flow. The case with persistent large one-mark cuts remains open.
+
+At connectivity eight with six odd factor cycles, a five-flow exists if every cyclic eight- or nine-cut has a side of order equal to its cost and no cyclic ten-cut has a side of order 12, 14, 16 or 18. The theorem gives more specific restrictions for chosen marks.
+
 One localization of a marked rank-zero class per coordinate gives the signed linear readings on the full moving-prime set. Pair and quadruple zeros determine the orientations up to scalar and vertex factors on that set. Uniformity also needs control of the moving factor. Two ternary theta tests exclude specific comparisons at levels 44 and 108.
 
 For signed Pfaffians the minimum universal pool through dimension h≥3 is m(h,q) with all coordinate units free. In ternary dimension three the minimum is nine with these units and eleven without them in fixed order. Determinants square the Pfaffians.
@@ -138216,6 +138220,34 @@ For three-row MR grids over GF(256) the upper bound 63 allows arbitrary global c
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal Python 3.12.3 checks of three even factors, girth, 37,260 disjoint neighborhood pairs, phase isomorphism and 531,441 markings.
+
+### COMB-FIVE-FLOW-SINGLETON
+
+[A large cyclic nine-cut isolating one mark with six odd factor cycles](combinatorics/FIVE_FLOW_SINGLETON.md)
+
+**Exact scope:** Connected bridgeless loopless cubic graph of cyclic edge-connectivity at least nine with six odd cycles in a specified spanning 2-factor. Without a five-flow, every marking and matching satisfying both path tip conditions in Theorem 1 requires a cyclic nine-cut closed on R with at least 33 vertices per shore isolating one mark. Such markings exist for every even-cycle phase choice. The filtered sum of phase probabilities for large nine-cuts is at least one.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Python 3.12.3 checks of 4,096 possible pair graphs, eight orientations, 120 word pairs and deletion and attachment bounds. The graph reduction is written.
+
+### COMB-FIVE-FLOW-EIGHT-CUT-SIZES
+
+[Three possible cyclic cut sizes for the obstruction at connectivity eight](combinatorics/FIVE_FLOW_SINGLETON.md)
+
+**Exact scope:** Connected bridgeless loopless cubic graph of cyclic edge-connectivity at least eight with six odd cycles in a specified spanning 2-factor. Without a five-flow the choices in Theorem 2 force an eight-cut with both sides of order at least ten, a one-mark nine-cut with both sides of order at least eleven, or a ten-cut isolating two marks on 12, 14, 16 or 18 vertices, with the stated restrictions on intersections with R.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Python 3.12.3 checks of 223 cut coefficients in the three direct-edge rows, sign constraints and changes of order bounds.
 
 ### COMB-ODD-ORIENTATION
 
