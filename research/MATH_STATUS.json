@@ -99480,7 +99480,7 @@
           "graph_scope_note": "Every nonzero power of x=CA⁻¹ has centralizer ⟨A,C,t⁴I⟩ in the reduced Salter target and ⟨x⟩ in J₀=ker(τ,ω). The latter cyclic group is malnormal there. Relative closedness of the L-conjugates inside the J₀-conjugates suffices for braid separability.",
           "sources": [
             {
-              "path": "../unpublished/four-strand-burau/frame.tex",
+              "path": "../results/four-strand-burau/frame.tex",
               "sha256": "774da0c3b7836e21f12972a156293437b07a3d74c011a4c7837d454cf6c284b5",
               "locator": "thm:frame"
             }
@@ -99505,7 +99505,7 @@
           "graph_scope_note": "For the standard vertex o of the building at infinity, the distance-two graph on J₀o has neighbours x and x⁻¹, z and z⁻¹ with z=x⁻¹y. The component of o is Lo. Each J₀-translate of the marked apartment meets J₀o precisely on its translated x-line, giving an exact orbit criterion and a two-loop quotient.",
           "sources": [
             {
-              "path": "../unpublished/four-strand-burau/frame.tex",
+              "path": "../results/four-strand-burau/frame.tex",
               "sha256": "774da0c3b7836e21f12972a156293437b07a3d74c011a4c7837d454cf6c284b5",
               "locator": "thm:apartment"
             }
@@ -99530,7 +99530,7 @@
           "graph_scope_note": "One finite quotient of the reduced target, also after dividing by the centre, distinguishes exactly 5⁷ orbits of the J₀-conjugates of x under the image of L. Exactly 5⁶ are attained by conjugators in J₀ passing all Laurent tests for L. This separates the D_* conjugate from the L-orbit, but is trivial on the remaining simultaneous kernel U₀.",
           "sources": [
             {
-              "path": "../unpublished/four-strand-burau/orbit.tex",
+              "path": "../results/four-strand-burau/orbit.tex",
               "sha256": "1954517cbbf7e67d1c468cc168bd49ae4770385d7e7d26654800e9a5ba4783b9",
               "locator": "thm:finite-orbit"
             }
@@ -202284,7 +202284,7 @@
           "external_review": false,
           "review_status": "internal_only",
           "dependency_coverage": "complete",
-          "canonical_source": "../unpublished/petersen-rigidity/main.tex",
+          "canonical_source": "../results/petersen-rigidity/main.tex",
           "state": "proved",
           "evidence": [
             "combinatorics/replay/check_petersen_52.cpp",
@@ -202302,16 +202302,16 @@
           "sources": [
             {
               "path": "combinatorics/PETERSEN_52.md",
-              "sha256": "4f0b0728fbf64e1d5d66b61c89a8f756278a60ed9aae55c4bfc83ec2bae7047e",
+              "sha256": "4b0754354f6daaf943fb99be51017a2597a91558ebf350b215a41e570b5a41f6",
               "locator": "Theorem (The two graphs of order 52)."
             },
             {
-              "path": "../unpublished/petersen-rigidity/main.tex",
+              "path": "../results/petersen-rigidity/main.tex",
               "sha256": "2a87b2e1ecb09c16c1b5a726df27f97f4724d21c91a5f0a37fc52b0212cb0b12",
               "locator": "rigid"
             },
             {
-              "path": "../unpublished/petersen-rigidity/main.tex",
+              "path": "../results/petersen-rigidity/main.tex",
               "sha256": "2a87b2e1ecb09c16c1b5a726df27f97f4724d21c91a5f0a37fc52b0212cb0b12",
               "locator": "region"
             }
@@ -202347,7 +202347,7 @@
           "external_review": false,
           "review_status": "internal_only",
           "dependency_coverage": "complete",
-          "canonical_source": "../unpublished/petersen-rigidity/main.tex",
+          "canonical_source": "../results/petersen-rigidity/main.tex",
           "state": "proved",
           "evidence": [
             "combinatorics/replay/check_petersen_poles.py"
@@ -202360,11 +202360,11 @@
           "sources": [
             {
               "path": "combinatorics/PETERSEN_52.md",
-              "sha256": "4f0b0728fbf64e1d5d66b61c89a8f756278a60ed9aae55c4bfc83ec2bae7047e",
+              "sha256": "4b0754354f6daaf943fb99be51017a2597a91558ebf350b215a41e570b5a41f6",
               "locator": "Proposition (Nonrigid replacements)."
             },
             {
-              "path": "../unpublished/petersen-rigidity/main.tex",
+              "path": "../results/petersen-rigidity/main.tex",
               "sha256": "2a87b2e1ecb09c16c1b5a726df27f97f4724d21c91a5f0a37fc52b0212cb0b12",
               "locator": "folds"
             }
@@ -216793,12 +216793,12 @@
           "title": "General position in the hypercube from sixteen pairs of layers",
           "state": "proved",
           "scope": "The liminf of log₂ gp(Q_N)/N exceeds 0.20901816672. The length-47 set has 423263232 words and 92319716532523576320 ordered interval triples. Unweighted deletion already gives 0.209017736. Weights 7 and 12 in length 20 suffice to beat (3/50)log₂ 11.",
-          "canonical_source": "../unpublished/hypercube-general-position/main.tex",
+          "canonical_source": "../results/hypercube-general-position/main.tex",
           "checker": "combinatorics/replay/check_hypercube.py",
           "artifact_hash": "sha256:b5697696a0150df1c2cbab921e00355b974548d7eae788baccd4ad4318c63ca6",
           "evidence": [
             "combinatorics/replay/check_hypercube.py",
-            "../unpublished/hypercube-general-position/intervals.py"
+            "../results/hypercube-general-position/intervals.py"
           ],
           "proof_type": "written+exact_certificate",
           "independent_replay": false,
@@ -216810,11 +216810,11 @@
           "sources": [
             {
               "path": "combinatorics/HYPERCUBE.md",
-              "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
+              "sha256": "368ec8a0b320e6cb7a84e10986483c3eb4e12e8d6cb2f5f010bb20d916c2f68d",
               "locator": "Theorem (Hypercube rate), Two layers suffice and V(160/159)"
             },
             {
-              "path": "../unpublished/hypercube-general-position/main.tex",
+              "path": "../results/hypercube-general-position/main.tex",
               "sha256": "d002f2f9f264bb0f24abb72a2fe360fb1ccfa07f8bd94c2bfa55a05107f295de",
               "locator": "small, count and fortyseven, Section 4.1 and Appendix B"
             }
@@ -216830,7 +216830,7 @@
           ],
           "additional_checkers": [
             {
-              "path": "../unpublished/hypercube-general-position/intervals.py",
+              "path": "../results/hypercube-general-position/intervals.py",
               "sha256": "875e493b8207d1d42355baea6e7e1f9cb69c9d77bcfaf62affe693c4482e6bcf"
             }
           ]
@@ -216840,15 +216840,15 @@
           "title": "General position in the hypercube from bent functions and Hamming spheres",
           "state": "proved",
           "scope": "The liminf of log₂ gp(Q_N)/N exceeds 0.21368717814. For constant-composition deletion at length 63 the three bent classes alone give less than 0.21367980293 and the specified five classes give less than 0.21368717815. The unrestricted target 0.22 remains open here.",
-          "canonical_source": "../unpublished/hypercube-general-position/main.tex",
+          "canonical_source": "../results/hypercube-general-position/main.tex",
           "checker": "combinatorics/replay/check_hypercube_rate.py",
           "artifact_hash": "sha256:748688f765ee53bebf47806bcdb6b358b60b14a9385aa22a9e9c1c510c6ce17a",
           "evidence": [
             "combinatorics/replay/check_hypercube_rate.py",
             "combinatorics/replay/check_hypercube_bent.cpp",
             "combinatorics/replay/check_hypercube.py",
-            "../unpublished/hypercube-general-position/bent.cpp",
-            "../unpublished/hypercube-general-position/intervals.py"
+            "../results/hypercube-general-position/bent.cpp",
+            "../results/hypercube-general-position/intervals.py"
           ],
           "proof_type": "written+exact_certificate",
           "independent_replay": false,
@@ -216860,11 +216860,11 @@
           "sources": [
             {
               "path": "combinatorics/HYPERCUBE.md",
-              "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
+              "sha256": "368ec8a0b320e6cb7a84e10986483c3eb4e12e8d6cb2f5f010bb20d916c2f68d",
               "locator": "Theorem (Bent block rate), The three-class certificate and Two unions of spheres"
             },
             {
-              "path": "../unpublished/hypercube-general-position/main.tex",
+              "path": "../results/hypercube-general-position/main.tex",
               "sha256": "d002f2f9f264bb0f24abb72a2fe360fb1ccfa07f8bd94c2bfa55a05107f295de",
               "locator": "main and ceiling, Theorem 1 and Proposition 10, Sections 1 and 4 and Appendices C and D"
             }
@@ -216894,11 +216894,11 @@
           ],
           "additional_checkers": [
             {
-              "path": "../unpublished/hypercube-general-position/bent.cpp",
+              "path": "../results/hypercube-general-position/bent.cpp",
               "sha256": "dda8d86741fb182a94aa30b42cd68887edd992694435a5f1b9950d47bbfa16f0"
             },
             {
-              "path": "../unpublished/hypercube-general-position/intervals.py",
+              "path": "../results/hypercube-general-position/intervals.py",
               "sha256": "875e493b8207d1d42355baea6e7e1f9cb69c9d77bcfaf62affe693c4482e6bcf"
             }
           ]
@@ -216924,7 +216924,7 @@
           "sources": [
             {
               "path": "combinatorics/HYPERCUBE.md",
-              "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
+              "sha256": "368ec8a0b320e6cb7a84e10986483c3eb4e12e8d6cb2f5f010bb20d916c2f68d",
               "locator": "Proposition (Quadratic encoders)"
             }
           ],
@@ -216960,7 +216960,7 @@
           "sources": [
             {
               "path": "combinatorics/HYPERCUBE.md",
-              "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
+              "sha256": "368ec8a0b320e6cb7a84e10986483c3eb4e12e8d6cb2f5f010bb20d916c2f68d",
               "locator": "Proposition (Unrestricted triple bounds)"
             }
           ],
@@ -217023,7 +217023,7 @@
           "sources": [
             {
               "path": "combinatorics/HYPERCUBE.md",
-              "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
+              "sha256": "368ec8a0b320e6cb7a84e10986483c3eb4e12e8d6cb2f5f010bb20d916c2f68d",
               "locator": "Proposition (Eight cosets)"
             }
           ]
@@ -217034,7 +217034,7 @@
           "scope": "The base-3 liminf rate for ternary (4,1) separation exceeds 0.05515468. For fixed q and ℓ, the optimal common-type deletion exponent for any n = o(s) has leading coefficient (q−1)(ln 2)² for ℓ = 1 or C(q,ℓ) in (7) for ℓ ≥ 2, in nats at scale s^(−ℓ−1). Binary cover-free testing gives (ln 2)² or (ℓ/e)^ℓ respectively. The ceilings concern this method only.",
           "state": "proved",
           "proof_type": "written+exact_certificate",
-          "canonical_source": "../unpublished/hypercube-general-position/main.tex",
+          "canonical_source": "../results/hypercube-general-position/main.tex",
           "checker": "combinatorics/replay/check_separating.py",
           "artifact_hash": "sha256:ddacfe4f76e14546f785888627fcea6a79eb19e206856a5bd1e090827c5dfdff",
           "evidence": [
@@ -217053,7 +217053,7 @@
               "locator": "One outsider, How long must the blocks be?, Several outsiders and What the ceiling covers"
             },
             {
-              "path": "../unpublished/hypercube-general-position/main.tex",
+              "path": "../results/hypercube-general-position/main.tex",
               "sha256": "d002f2f9f264bb0f24abb72a2fe360fb1ccfa07f8bd94c2bfa55a05107f295de",
               "locator": "four, Proposition 5, Sections 3, 5 and 6 and Appendix A"
             }
@@ -414059,7 +414059,7 @@
             "locator": "A short route from the twelve factors"
           },
           {
-            "path": "../unpublished/four-strand-burau/modular.tex",
+            "path": "../results/four-strand-burau/modular.tex",
             "sha256": "eacd3e6baf02581e5e03418f2482dab3c37051e99e083aea1cb6fc90f6e33af2",
             "locator": "lem:alternating and the two product arguments in Section 15"
           }
@@ -414156,7 +414156,7 @@
         "dependency_coverage": "partial",
         "sources": [
           {
-            "path": "../unpublished/four-strand-burau/verify.py",
+            "path": "../results/four-strand-burau/verify.py",
             "sha256": "3726c45b76a88e802d626fd621bf9e6ddf92be12c6210b247031de253e451da3",
             "locator": "check_targets through check_orbit_ranks, including check_frame, check_neighbours, fifth and rank"
           }
@@ -414173,12 +414173,12 @@
         "dependency_coverage": "partial",
         "sources": [
           {
-            "path": "../unpublished/four-strand-burau/exceptional.tex",
+            "path": "../results/four-strand-burau/exceptional.tex",
             "sha256": "792ebdc1a30803388b0fdb6740dd6ee6abea9cadcef6e1387c068851fdaa68d4",
             "locator": "prop:small with lem:smallP, lem:smallfour and lem:smalltwo"
           },
           {
-            "path": "../unpublished/four-strand-burau/main.tex",
+            "path": "../results/four-strand-burau/main.tex",
             "sha256": "78da944a32ea9556ec191179d517e53600b39b1331811d99375a129253432d6c",
             "locator": "Section 9, folding kernel, local tests and leading coefficients"
           }
@@ -414195,12 +414195,12 @@
         "dependency_coverage": "partial",
         "sources": [
           {
-            "path": "../unpublished/four-strand-burau/ordinary.tex",
+            "path": "../results/four-strand-burau/ordinary.tex",
             "sha256": "036378a9a5cdece6600ab7c65e7eb694ac4794ff88398b0b9f7a761ee07840c5",
             "locator": "prop:large with lem:ordinary-groups, lem:ordinary-residue and lem:ordinary-additive"
           },
           {
-            "path": "../unpublished/four-strand-burau/main.tex",
+            "path": "../results/four-strand-burau/main.tex",
             "sha256": "78da944a32ea9556ec191179d517e53600b39b1331811d99375a129253432d6c",
             "locator": "Section 9, folding kernel and local tests"
           }
@@ -546931,7 +546931,7 @@
         "sources": [
           {
             "path": "combinatorics/PETERSEN_52.md",
-            "sha256": "4f0b0728fbf64e1d5d66b61c89a8f756278a60ed9aae55c4bfc83ec2bae7047e",
+            "sha256": "4b0754354f6daaf943fb99be51017a2597a91558ebf350b215a41e570b5a41f6",
             "locator": "Reduction to odd fibres"
           }
         ],
@@ -546949,7 +546949,7 @@
         "sources": [
           {
             "path": "combinatorics/PETERSEN_52.md",
-            "sha256": "4f0b0728fbf64e1d5d66b61c89a8f756278a60ed9aae55c4bfc83ec2bae7047e",
+            "sha256": "4b0754354f6daaf943fb99be51017a2597a91558ebf350b215a41e570b5a41f6",
             "locator": "Census through order 34"
           }
         ],
@@ -546967,7 +546967,7 @@
         "sources": [
           {
             "path": "combinatorics/PETERSEN_52.md",
-            "sha256": "4f0b0728fbf64e1d5d66b61c89a8f756278a60ed9aae55c4bfc83ec2bae7047e",
+            "sha256": "4b0754354f6daaf943fb99be51017a2597a91558ebf350b215a41e570b5a41f6",
             "locator": "Reduction to odd fibres"
           }
         ],
@@ -594516,7 +594516,7 @@
         "sources": [
           {
             "path": "combinatorics/PETERSEN_52.md",
-            "sha256": "4f0b0728fbf64e1d5d66b61c89a8f756278a60ed9aae55c4bfc83ec2bae7047e",
+            "sha256": "4b0754354f6daaf943fb99be51017a2597a91558ebf350b215a41e570b5a41f6",
             "locator": "Odd fibres in the infinite construction"
           }
         ],
@@ -600735,11 +600735,11 @@
         "sources": [
           {
             "path": "combinatorics/HYPERCUBE.md",
-            "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
+            "sha256": "368ec8a0b320e6cb7a84e10986483c3eb4e12e8d6cb2f5f010bb20d916c2f68d",
             "locator": "Lemma (Weighted deletion)"
           },
           {
-            "path": "../unpublished/hypercube-general-position/main.tex",
+            "path": "../results/hypercube-general-position/main.tex",
             "sha256": "d002f2f9f264bb0f24abb72a2fe360fb1ccfa07f8bd94c2bfa55a05107f295de",
             "locator": "delete and weight, Lemmas 6 and 18"
           }
@@ -600776,11 +600776,11 @@
         "sources": [
           {
             "path": "combinatorics/HYPERCUBE.md",
-            "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
+            "sha256": "368ec8a0b320e6cb7a84e10986483c3eb4e12e8d6cb2f5f010bb20d916c2f68d",
             "locator": "Constant compositions and triple entropy"
           },
           {
-            "path": "../unpublished/hypercube-general-position/main.tex",
+            "path": "../results/hypercube-general-position/main.tex",
             "sha256": "d002f2f9f264bb0f24abb72a2fe360fb1ccfa07f8bd94c2bfa55a05107f295de",
             "locator": "composition, Lemma 8, class weights in the block deletion formula"
           }
@@ -600799,11 +600799,11 @@
         "sources": [
           {
             "path": "combinatorics/HYPERCUBE.md",
-            "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
+            "sha256": "368ec8a0b320e6cb7a84e10986483c3eb4e12e8d6cb2f5f010bb20d916c2f68d",
             "locator": "Sixty-four Walsh centres and Proposition (Shortened bent counts)"
           },
           {
-            "path": "../unpublished/hypercube-general-position/main.tex",
+            "path": "../results/hypercube-general-position/main.tex",
             "sha256": "d002f2f9f264bb0f24abb72a2fe360fb1ccfa07f8bd94c2bfa55a05107f295de",
             "locator": "bent, Proposition 9 and Appendix C, one fixed bit and three cyclic rotations"
           }
@@ -600858,7 +600858,7 @@
         "sources": [
           {
             "path": "combinatorics/HYPERCUBE.md",
-            "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
+            "sha256": "368ec8a0b320e6cb7a84e10986483c3eb4e12e8d6cb2f5f010bb20d916c2f68d",
             "locator": "Proposition (Block counts), profile inversion and marked position"
           }
         ],
@@ -600876,7 +600876,7 @@
         "sources": [
           {
             "path": "combinatorics/HYPERCUBE.md",
-            "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
+            "sha256": "368ec8a0b320e6cb7a84e10986483c3eb4e12e8d6cb2f5f010bb20d916c2f68d",
             "locator": "A quadratic alternative over 128 symbols, Theorems 1.1–1.2 and equation (26)"
           }
         ],
@@ -600894,7 +600894,7 @@
         "sources": [
           {
             "path": "combinatorics/HYPERCUBE.md",
-            "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
+            "sha256": "368ec8a0b320e6cb7a84e10986483c3eb4e12e8d6cb2f5f010bb20d916c2f68d",
             "locator": "A quadratic alternative over 128 symbols, Lemma 9 and Corollary 11"
           }
         ],
@@ -600955,7 +600955,7 @@
         "sources": [
           {
             "path": "combinatorics/HYPERCUBE.md",
-            "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
+            "sha256": "368ec8a0b320e6cb7a84e10986483c3eb4e12e8d6cb2f5f010bb20d916c2f68d",
             "locator": "Finite obstructions and Changing the Nordstrom–Robinson cosets"
           }
         ],
@@ -600975,7 +600975,7 @@
         "sources": [
           {
             "path": "combinatorics/HYPERCUBE.md",
-            "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
+            "sha256": "368ec8a0b320e6cb7a84e10986483c3eb4e12e8d6cb2f5f010bb20d916c2f68d",
             "locator": "Finite obstructions"
           }
         ],
@@ -601572,7 +601572,7 @@
             "locator": "Lemma (Block deletion)"
           },
           {
-            "path": "../unpublished/hypercube-general-position/main.tex",
+            "path": "../results/hypercube-general-position/main.tex",
             "sha256": "d002f2f9f264bb0f24abb72a2fe360fb1ccfa07f8bd94c2bfa55a05107f295de",
             "locator": "blockbound, Theorem 2 and Section 2.1"
           }
@@ -601595,7 +601595,7 @@
             "locator": "Lemma (Retaining witnesses)"
           },
           {
-            "path": "../unpublished/hypercube-general-position/main.tex",
+            "path": "../results/hypercube-general-position/main.tex",
             "sha256": "d002f2f9f264bb0f24abb72a2fe360fb1ccfa07f8bd94c2bfa55a05107f295de",
             "locator": "retention, Lemma 13"
           }
@@ -601618,7 +601618,7 @@
             "locator": "Proposition (Optimal outsider weight)"
           },
           {
-            "path": "../unpublished/hypercube-general-position/main.tex",
+            "path": "../results/hypercube-general-position/main.tex",
             "sha256": "d002f2f9f264bb0f24abb72a2fe360fb1ccfa07f8bd94c2bfa55a05107f295de",
             "locator": "outsider and letters, Proposition 3 and Corollary 4"
           }
@@ -601641,7 +601641,7 @@
             "locator": "Theorem (Sharp coefficient for one outsider) and Corollary (Growing alphabet)"
           },
           {
-            "path": "../unpublished/hypercube-general-position/main.tex",
+            "path": "../results/hypercube-general-position/main.tex",
             "sha256": "d002f2f9f264bb0f24abb72a2fe360fb1ccfa07f8bd94c2bfa55a05107f295de",
             "locator": "singlelimit and growing, Section 3.2, Theorem 14 and Corollary 15"
           }
@@ -601664,7 +601664,7 @@
             "locator": "Theorem (Sharp coefficient for two groups) and Corollary (A pair of outsiders)"
           },
           {
-            "path": "../unpublished/hypercube-general-position/main.tex",
+            "path": "../results/hypercube-general-position/main.tex",
             "sha256": "d002f2f9f264bb0f24abb72a2fe360fb1ccfa07f8bd94c2bfa55a05107f295de",
             "locator": "many, pair and grouplimit, Proposition 11, Corollary 12 and Theorem 16"
           }
@@ -601687,7 +601687,7 @@
             "locator": "Proposition (Exact common-type exponent)"
           },
           {
-            "path": "../unpublished/hypercube-general-position/main.tex",
+            "path": "../results/hypercube-general-position/main.tex",
             "sha256": "d002f2f9f264bb0f24abb72a2fe360fb1ccfa07f8bd94c2bfa55a05107f295de",
             "locator": "entropy, Proposition 17 in Appendix A"
           }
@@ -753771,7 +753771,7 @@
         "conclusion": "JONES-FOUR-BRAID-SMALL-ORDERS",
         "status": "proved",
         "proof": {
-          "path": "../unpublished/four-strand-burau/exceptional.tex",
+          "path": "../results/four-strand-burau/exceptional.tex",
           "sha256": "792ebdc1a30803388b0fdb6740dd6ee6abea9cadcef6e1387c068851fdaa68d4",
           "locator": "prop:small, all subsections"
         },
@@ -753785,7 +753785,7 @@
         "conclusion": "JONES-FOUR-BRAID-LARGE-ORDERS",
         "status": "proved",
         "proof": {
-          "path": "../unpublished/four-strand-burau/ordinary.tex",
+          "path": "../results/four-strand-burau/ordinary.tex",
           "sha256": "036378a9a5cdece6600ab7c65e7eb694ac4794ff88398b0b9f7a761ee07840c5",
           "locator": "prop:large, all subsections"
         },
@@ -753800,7 +753800,7 @@
         "conclusion": "JONES-FOUR-BRAID-SALTER",
         "status": "proved",
         "proof": {
-          "path": "../unpublished/four-strand-burau/main.tex",
+          "path": "../results/four-strand-burau/main.tex",
           "sha256": "78da944a32ea9556ec191179d517e53600b39b1331811d99375a129253432d6c",
           "locator": "thm:index, Sections 2 through 4"
         },
@@ -753817,7 +753817,7 @@
         "conclusion": "JONES-FOUR-BRAID-FREE-APPROXIMATION",
         "status": "proved",
         "proof": {
-          "path": "../unpublished/four-strand-burau/main.tex",
+          "path": "../results/four-strand-burau/main.tex",
           "sha256": "78da944a32ea9556ec191179d517e53600b39b1331811d99375a129253432d6c",
           "locator": "thm:approx, Sections 9, 12 and 13 with the two local propositions"
         },
@@ -753831,7 +753831,7 @@
         "conclusion": "JONES-FOUR-BRAID-ORDER-TEN",
         "status": "proved",
         "proof": {
-          "path": "../unpublished/four-strand-burau/main.tex",
+          "path": "../results/four-strand-burau/main.tex",
           "sha256": "78da944a32ea9556ec191179d517e53600b39b1331811d99375a129253432d6c",
           "locator": "prop:ten, Section 5 with the integral lift in Section 2"
         },
@@ -753849,7 +753849,7 @@
         "conclusion": "JONES-FOUR-BRAID-SALTER-PRODUCT",
         "status": "proved",
         "proof": {
-          "path": "../unpublished/four-strand-burau/main.tex",
+          "path": "../results/four-strand-burau/main.tex",
           "sha256": "78da944a32ea9556ec191179d517e53600b39b1331811d99375a129253432d6c",
           "locator": "thm:product, Sections 3 through 7 including the cyclic shift presentations"
         },
@@ -753865,7 +753865,7 @@
         "conclusion": "JONES-FOUR-BRAID-PROFINITE-SEPARATION",
         "status": "proved",
         "proof": {
-          "path": "../unpublished/four-strand-burau/main.tex",
+          "path": "../results/four-strand-burau/main.tex",
           "sha256": "78da944a32ea9556ec191179d517e53600b39b1331811d99375a129253432d6c",
           "locator": "thm:closures, Section 8 using thm:product and thm:approx"
         },
@@ -753880,7 +753880,7 @@
         "conclusion": "JONES-SALTER-LATTICES",
         "status": "proved",
         "proof": {
-          "path": "../unpublished/four-strand-burau/main.tex",
+          "path": "../results/four-strand-burau/main.tex",
           "sha256": "78da944a32ea9556ec191179d517e53600b39b1331811d99375a129253432d6c",
           "locator": "prop:lattice, Section 14.1, the other embeddings and the collision kernel"
         },
@@ -753898,7 +753898,7 @@
         "conclusion": "JONES-FOUR-BRAID-TWELVE-FACTORS",
         "status": "proved",
         "proof": {
-          "path": "../unpublished/four-strand-burau/main.tex",
+          "path": "../results/four-strand-burau/main.tex",
           "sha256": "78da944a32ea9556ec191179d517e53600b39b1331811d99375a129253432d6c",
           "locator": "thm:twelve, Sections 14.2 through 14.4 using the square and cyclic presentations in Sections 4, 6 and 7"
         },
@@ -753913,7 +753913,7 @@
         "conclusion": "JONES-SALTER-VIRTUAL-ALTERNATING",
         "status": "proved",
         "proof": {
-          "path": "../unpublished/four-strand-burau/modular.tex",
+          "path": "../results/four-strand-burau/modular.tex",
           "sha256": "eacd3e6baf02581e5e03418f2482dab3c37051e99e083aea1cb6fc90f6e33af2",
           "locator": "Section 15, lem:alternating, independence of kernels and the tower of modular levels"
         },
@@ -753929,7 +753929,7 @@
         "conclusion": "JONES-SALTER-EXCEPTIONAL-TEST",
         "status": "proved",
         "proof": {
-          "path": "../unpublished/four-strand-burau/modular.tex",
+          "path": "../results/four-strand-burau/modular.tex",
           "sha256": "eacd3e6baf02581e5e03418f2482dab3c37051e99e083aea1cb6fc90f6e33af2",
           "locator": "Section 16.1, eq:test, using the local arguments in Sections 9 through 12"
         },
@@ -753944,7 +753944,7 @@
         "conclusion": "JONES-SALTER-BRAID-KERNEL",
         "status": "proved",
         "proof": {
-          "path": "../unpublished/four-strand-burau/modular.tex",
+          "path": "../results/four-strand-burau/modular.tex",
           "sha256": "eacd3e6baf02581e5e03418f2482dab3c37051e99e083aea1cb6fc90f6e33af2",
           "locator": "Sections 15.2 and 16.2 through 16.4, eq:exponents and eq:sandwich"
         },
@@ -753958,7 +753958,7 @@
         "conclusion": "JONES-FOUR-BRAID-FREE-KERNEL-QUOTIENT",
         "status": "proved",
         "proof": {
-          "path": "../unpublished/four-strand-burau/modular.tex",
+          "path": "../results/four-strand-burau/modular.tex",
           "sha256": "eacd3e6baf02581e5e03418f2482dab3c37051e99e083aea1cb6fc90f6e33af2",
           "locator": "Section 17, lifting through finite fibre products and the countable inverse limit"
         },
@@ -753974,7 +753974,7 @@
         "conclusion": "JONES-FOUR-BRAID-CONGRUENCE-OPEN",
         "status": "proved",
         "proof": {
-          "path": "../unpublished/four-strand-burau/comparison.tex",
+          "path": "../results/four-strand-burau/comparison.tex",
           "sha256": "8875a21fb7a9b8a21f3e0bdac58e3c82dd0b9300b81d5e901c5789aeefb5f50d",
           "locator": "Section 18, eq:correctiontable, reduction to eq:test and the correction of the reflection"
         },
@@ -753993,7 +753993,7 @@
         "conclusion": "JONES-FOUR-BRAID-CLOSURE-DISCREPANCY",
         "status": "proved",
         "proof": {
-          "path": "../unpublished/four-strand-burau/comparison.tex",
+          "path": "../results/four-strand-burau/comparison.tex",
           "sha256": "8875a21fb7a9b8a21f3e0bdac58e3c82dd0b9300b81d5e901c5789aeefb5f50d",
           "locator": "Sections 19 and 20, eq:modularimage, eq:jointimage and eq:relative"
         },
@@ -754012,7 +754012,7 @@
         "conclusion": "JONES-FOUR-BRAID-SEPARABILITY-REDUCTION",
         "status": "proved",
         "proof": {
-          "path": "../unpublished/four-strand-burau/separation.tex",
+          "path": "../results/four-strand-burau/separation.tex",
           "sha256": "b17788a41cc0a2ae527a4793c81c628f4d86ae3c88c08e44a0e33bbe1da9f374",
           "locator": "Section 21, the three specializations and simultaneous matching through eq:reduction"
         },
@@ -754027,7 +754027,7 @@
         "conclusion": "JONES-FOUR-BRAID-FRAME-CENTRALIZER",
         "status": "proved",
         "proof": {
-          "path": "../unpublished/four-strand-burau/frame.tex",
+          "path": "../results/four-strand-burau/frame.tex",
           "sha256": "774da0c3b7836e21f12972a156293437b07a3d74c011a4c7837d454cf6c284b5",
           "locator": "Section 22, thm:frame and eq:orbit-closure"
         },
@@ -754043,7 +754043,7 @@
         "conclusion": "JONES-FOUR-BRAID-APARTMENT-ORBIT",
         "status": "proved",
         "proof": {
-          "path": "../unpublished/four-strand-burau/frame.tex",
+          "path": "../results/four-strand-burau/frame.tex",
           "sha256": "774da0c3b7836e21f12972a156293437b07a3d74c011a4c7837d454cf6c284b5",
           "locator": "Sections 22.1 and 22.2, thm:apartment and the ambient finite covers"
         },
@@ -754062,7 +754062,7 @@
         "conclusion": "JONES-FOUR-BRAID-FINITE-ORBIT-SEPARATION",
         "status": "proved",
         "proof": {
-          "path": "../unpublished/four-strand-burau/orbit.tex",
+          "path": "../results/four-strand-burau/orbit.tex",
           "sha256": "1954517cbbf7e67d1c468cc168bd49ae4770385d7e7d26654800e9a5ba4783b9",
           "locator": "Section 23, thm:finite-orbit, eq:orbit-fold through eq:orbit-test and the two counts"
         },
@@ -872761,7 +872761,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/PETERSEN_52.md",
-          "sha256": "4f0b0728fbf64e1d5d66b61c89a8f756278a60ed9aae55c4bfc83ec2bae7047e",
+          "sha256": "4b0754354f6daaf943fb99be51017a2597a91558ebf350b215a41e570b5a41f6",
           "locator": "Theorem (The two graphs of order 52)."
         }
       },
@@ -914119,7 +914119,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/PETERSEN_52.md",
-          "sha256": "4f0b0728fbf64e1d5d66b61c89a8f756278a60ed9aae55c4bfc83ec2bae7047e",
+          "sha256": "4b0754354f6daaf943fb99be51017a2597a91558ebf350b215a41e570b5a41f6",
           "locator": "Proposition (Nonrigid replacements)."
         }
       },
@@ -922270,7 +922270,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/HYPERCUBE.md",
-          "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
+          "sha256": "368ec8a0b320e6cb7a84e10986483c3eb4e12e8d6cb2f5f010bb20d916c2f68d",
           "locator": "Theorem (Hypercube rate), Two layers suffice and V(160/159)"
         },
         "assessment": "Exact internal profile count and rational logarithm bounds. Apply weighted deletion and zero padding. No priority claim."
@@ -922288,7 +922288,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/HYPERCUBE.md",
-          "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
+          "sha256": "368ec8a0b320e6cb7a84e10986483c3eb4e12e8d6cb2f5f010bb20d916c2f68d",
           "locator": "Theorem (Bent block rate), The three-class certificate and Two unions of spheres"
         },
         "assessment": "Constant-composition deletion with the shortened Walsh counts and two unions of spheres. Upper bounds apply only to the corresponding partitions. Internal C++ and exact Python replay."
@@ -922305,7 +922305,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "combinatorics/HYPERCUBE.md",
-          "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
+          "sha256": "368ec8a0b320e6cb7a84e10986483c3eb4e12e8d6cb2f5f010bb20d916c2f68d",
           "locator": "Proposition (Quadratic encoders)"
         },
         "assessment": "Intersect outer differences over the field of order 128 and substitute the checked inner map. The two imported theorems supply the outer rate."
@@ -922320,7 +922320,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/HYPERCUBE.md",
-          "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
+          "sha256": "368ec8a0b320e6cb7a84e10986483c3eb4e12e8d6cb2f5f010bb20d916c2f68d",
           "locator": "Proposition (Unrestricted triple bounds)"
         },
         "assessment": "Conditional squares give a lower bound for each code. Exact rational evaluation and heredity give the finite upper bounds."
@@ -922335,7 +922335,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/HYPERCUBE.md",
-          "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
+          "sha256": "368ec8a0b320e6cb7a84e10986483c3eb4e12e8d6cb2f5f010bb20d916c2f68d",
           "locator": "Proposition (Eight cosets)"
         },
         "assessment": "Enumerate all quotient triangle types, then check equality for each given set of eight labels. No claim for a different kernel."
@@ -922397,7 +922397,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "combinatorics/HYPERCUBE.md",
-          "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
+          "sha256": "368ec8a0b320e6cb7a84e10986483c3eb4e12e8d6cb2f5f010bb20d916c2f68d",
           "locator": "Constant compositions and triple entropy"
         },
         "assessment": "Apply deletion with repetitions after conditioning on common class counts. The entropy identification uses the additional argument on positive tensors in the same section."
@@ -923337,7 +923337,7 @@
         "status": "proved",
         "dependency_coverage": "complete",
         "proof": {
-          "path": "../unpublished/hypercube-general-position/main.tex",
+          "path": "../results/hypercube-general-position/main.tex",
           "sha256": "d002f2f9f264bb0f24abb72a2fe360fb1ccfa07f8bd94c2bfa55a05107f295de",
           "locator": "Theorem 2, its class-count specialization and Lemma 8, with the entropy calculation in HYPERCUBE.md, Constant compositions and triple entropy"
         },
@@ -995924,7 +995924,7 @@
               ]
             },
             {
-              "path": "../unpublished/four-strand-burau/main.tex",
+              "path": "../results/four-strand-burau/main.tex",
               "locator": "bibitem BBB",
               "role": "context",
               "nodes": [
@@ -995992,7 +995992,7 @@
               ]
             },
             {
-              "path": "../unpublished/four-strand-burau/main.tex",
+              "path": "../results/four-strand-burau/main.tex",
               "locator": "bibitem L",
               "role": "context",
               "nodes": [
@@ -996034,7 +996034,7 @@
               ]
             },
             {
-              "path": "../unpublished/four-strand-burau/main.tex",
+              "path": "../results/four-strand-burau/main.tex",
               "locator": "bibitem Da",
               "role": "mathematical_input",
               "nodes": [
@@ -996067,7 +996067,7 @@
               ]
             },
             {
-              "path": "../unpublished/four-strand-burau/main.tex",
+              "path": "../results/four-strand-burau/main.tex",
               "locator": "bibitem Min",
               "role": "context",
               "nodes": [
@@ -996100,7 +996100,7 @@
               ]
             },
             {
-              "path": "../unpublished/four-strand-burau/main.tex",
+              "path": "../results/four-strand-burau/main.tex",
               "locator": "bibitem Ev",
               "role": "context",
               "nodes": [
@@ -996133,7 +996133,7 @@
               ]
             },
             {
-              "path": "../unpublished/four-strand-burau/main.tex",
+              "path": "../results/four-strand-burau/main.tex",
               "locator": "bibitem Mel",
               "role": "context",
               "nodes": [
@@ -996167,7 +996167,7 @@
               ]
             },
             {
-              "path": "../unpublished/four-strand-burau/main.tex",
+              "path": "../results/four-strand-burau/main.tex",
               "locator": "bibitem L3",
               "role": "mathematical_input",
               "nodes": [
@@ -996216,7 +996216,7 @@
               ]
             },
             {
-              "path": "../unpublished/four-strand-burau/main.tex",
+              "path": "../results/four-strand-burau/main.tex",
               "locator": "bibitem D",
               "role": "mathematical_input",
               "nodes": [
@@ -996274,7 +996274,7 @@
               ]
             },
             {
-              "path": "../unpublished/four-strand-burau/main.tex",
+              "path": "../results/four-strand-burau/main.tex",
               "locator": "bibitem FK",
               "role": "mathematical_input",
               "nodes": [
@@ -996329,7 +996329,7 @@
               ]
             },
             {
-              "path": "../unpublished/four-strand-burau/main.tex",
+              "path": "../results/four-strand-burau/main.tex",
               "locator": "bibitem Th",
               "role": "mathematical_input",
               "nodes": [
@@ -996363,7 +996363,7 @@
               ]
             },
             {
-              "path": "../unpublished/four-strand-burau/main.tex",
+              "path": "../results/four-strand-burau/main.tex",
               "locator": "bibitem Koi",
               "role": "context",
               "nodes": [
@@ -996396,7 +996396,7 @@
               ]
             },
             {
-              "path": "../unpublished/four-strand-burau/main.tex",
+              "path": "../results/four-strand-burau/main.tex",
               "locator": "bibitem BM",
               "role": "mathematical_input",
               "nodes": [
@@ -996454,7 +996454,7 @@
               ]
             },
             {
-              "path": "../unpublished/four-strand-burau/main.tex",
+              "path": "../results/four-strand-burau/main.tex",
               "locator": "bibitem CLT",
               "role": "context",
               "nodes": [
@@ -996495,7 +996495,7 @@
               ]
             },
             {
-              "path": "../unpublished/four-strand-burau/main.tex",
+              "path": "../results/four-strand-burau/main.tex",
               "locator": "bibitem S",
               "role": "context",
               "nodes": [
@@ -1061353,7 +1061353,7 @@
               ]
             },
             {
-              "path": "../unpublished/petersen-rigidity/main.tex",
+              "path": "../results/petersen-rigidity/main.tex",
               "locator": "bibitem G",
               "role": "mathematical_input",
               "nodes": [
@@ -1061389,7 +1061389,7 @@
               ]
             },
             {
-              "path": "../unpublished/petersen-rigidity/main.tex",
+              "path": "../results/petersen-rigidity/main.tex",
               "locator": "bibitem B",
               "role": "mathematical_input",
               "nodes": [
@@ -1061424,7 +1061424,7 @@
               ]
             },
             {
-              "path": "../unpublished/petersen-rigidity/main.tex",
+              "path": "../results/petersen-rigidity/main.tex",
               "locator": "bibitem M",
               "role": "mathematical_input",
               "nodes": [
@@ -1071524,7 +1071524,7 @@
               ]
             },
             {
-              "path": "../unpublished/four-strand-burau/main.tex",
+              "path": "../results/four-strand-burau/main.tex",
               "locator": "bibitem LP",
               "role": "context",
               "nodes": [
@@ -1084879,7 +1084879,7 @@
               ]
             },
             {
-              "path": "../unpublished/hypercube-general-position/main.tex",
+              "path": "../results/hypercube-general-position/main.tex",
               "locator": "bibitem YZ",
               "role": "context",
               "nodes": [
@@ -1088615,7 +1088615,7 @@
               ]
             },
             {
-              "path": "../unpublished/hypercube-general-position/main.tex",
+              "path": "../results/hypercube-general-position/main.tex",
               "locator": "bibitem survey",
               "role": "context",
               "nodes": [
@@ -1088660,7 +1088660,7 @@
               ]
             },
             {
-              "path": "../unpublished/hypercube-general-position/main.tex",
+              "path": "../results/hypercube-general-position/main.tex",
               "locator": "bibitem R",
               "role": "context",
               "nodes": [
@@ -1088669,7 +1088669,7 @@
               ]
             },
             {
-              "path": "../unpublished/hypercube-general-position/main.tex",
+              "path": "../results/hypercube-general-position/main.tex",
               "locator": "Section 4.6, Theorem 2 for q=128",
               "role": "mathematical_input",
               "nodes": [
@@ -1088705,7 +1088705,7 @@
               ]
             },
             {
-              "path": "../unpublished/hypercube-general-position/main.tex",
+              "path": "../results/hypercube-general-position/main.tex",
               "locator": "bibitem PP",
               "role": "context",
               "nodes": [
@@ -1088740,7 +1088740,7 @@
               ]
             },
             {
-              "path": "../unpublished/hypercube-general-position/main.tex",
+              "path": "../results/hypercube-general-position/main.tex",
               "locator": "bibitem BBGS",
               "role": "mathematical_input",
               "nodes": [
@@ -1088775,7 +1088775,7 @@
               ]
             },
             {
-              "path": "../unpublished/hypercube-general-position/main.tex",
+              "path": "../results/hypercube-general-position/main.tex",
               "locator": "bibitem K",
               "role": "context",
               "nodes": [
@@ -1089815,7 +1089815,7 @@
               ]
             },
             {
-              "path": "../unpublished/hypercube-general-position/main.tex",
+              "path": "../results/hypercube-general-position/main.tex",
               "locator": "bibitem SWGM",
               "role": "context",
               "nodes": [
@@ -1089852,7 +1089852,7 @@
               ]
             },
             {
-              "path": "../unpublished/hypercube-general-position/main.tex",
+              "path": "../results/hypercube-general-position/main.tex",
               "locator": "bibitem Vor",
               "role": "context",
               "nodes": [
@@ -1089889,7 +1089889,7 @@
               ]
             },
             {
-              "path": "../unpublished/hypercube-general-position/main.tex",
+              "path": "../results/hypercube-general-position/main.tex",
               "locator": "bibitem DVPS",
               "role": "context",
               "nodes": [
@@ -1089925,7 +1089925,7 @@
               ]
             },
             {
-              "path": "../unpublished/hypercube-general-position/main.tex",
+              "path": "../results/hypercube-general-position/main.tex",
               "locator": "bibitem erratum",
               "role": "context",
               "nodes": [
@@ -1089960,7 +1089960,7 @@
               ]
             },
             {
-              "path": "../unpublished/hypercube-general-position/main.tex",
+              "path": "../results/hypercube-general-position/main.tex",
               "locator": "bibitem SLD",
               "role": "context",
               "nodes": [
@@ -1104008,7 +1104008,7 @@
           "proof_sources": [
             {
               "path": "combinatorics/HYPERCUBE.md",
-              "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
+              "sha256": "368ec8a0b320e6cb7a84e10986483c3eb4e12e8d6cb2f5f010bb20d916c2f68d",
               "locator": "Deletion with repetitions and Sixteen simultaneous pairs of layers"
             }
           ],
@@ -1104039,7 +1104039,7 @@
           "proof_sources": [
             {
               "path": "combinatorics/HYPERCUBE.md",
-              "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
+              "sha256": "368ec8a0b320e6cb7a84e10986483c3eb4e12e8d6cb2f5f010bb20d916c2f68d",
               "locator": "A quadratic alternative over 128 symbols"
             }
           ],
@@ -1104162,7 +1104162,7 @@
           "statements": [],
           "role": "documentation",
           "explanation": "Paper catalogue with public edition links and deposit archives.",
-          "sha256": "09a93adcc9434a31c024d39d5827483909b635a385f9d414eae8b22984c6140a"
+          "sha256": "bcc0f03bbe09b13f9e26cc0e2575a85dab336d0edd2aef95bfd46335efdb68ff"
         },
         {
           "path": "../results/eisenstein-pointwise-counts/README.md",
@@ -1110348,7 +1110348,7 @@
           "statements": [],
           "role": "documentation",
           "explanation": "Index of manuscripts in preparation with links to their current bundles.",
-          "sha256": "1c507ed1375e3138bcb15e6156da5f02f1c788d1fe5f8729d50387e456bed3de",
+          "sha256": "2115faa363c3378979ee4b88c292531b7212ae294fffec5c865a8a81c49ba7a4",
           "unmapped_statements": []
         },
         {
@@ -1110788,7 +1110788,7 @@
           "unmapped_statements": []
         },
         {
-          "path": "../unpublished/four-strand-burau/main.tex",
+          "path": "../results/four-strand-burau/main.tex",
           "sha256": "78da944a32ea9556ec191179d517e53600b39b1331811d99375a129253432d6c",
           "role": "manuscript",
           "claims": [
@@ -1110935,7 +1110935,7 @@
           ]
         },
         {
-          "path": "../unpublished/four-strand-burau/exceptional.tex",
+          "path": "../results/four-strand-burau/exceptional.tex",
           "sha256": "792ebdc1a30803388b0fdb6740dd6ee6abea9cadcef6e1387c068851fdaa68d4",
           "role": "manuscript",
           "claims": [
@@ -1110990,7 +1110990,7 @@
           ]
         },
         {
-          "path": "../unpublished/four-strand-burau/ordinary.tex",
+          "path": "../results/four-strand-burau/ordinary.tex",
           "sha256": "036378a9a5cdece6600ab7c65e7eb694ac4794ff88398b0b9f7a761ee07840c5",
           "role": "manuscript",
           "claims": [
@@ -1111045,7 +1111045,7 @@
           ]
         },
         {
-          "path": "../unpublished/four-strand-burau/modular.tex",
+          "path": "../results/four-strand-burau/modular.tex",
           "sha256": "eacd3e6baf02581e5e03418f2482dab3c37051e99e083aea1cb6fc90f6e33af2",
           "role": "manuscript",
           "explanation": "Alternating quotients, the exceptional test for completed points, the braid kernel image and the free profinite lifting argument.",
@@ -1111076,7 +1111076,7 @@
           ]
         },
         {
-          "path": "../unpublished/four-strand-burau/comparison.tex",
+          "path": "../results/four-strand-burau/comparison.tex",
           "sha256": "8875a21fb7a9b8a21f3e0bdac58e3c82dd0b9300b81d5e901c5789aeefb5f50d",
           "role": "manuscript",
           "explanation": "Finite congruence criterion and the exact joint images of both kernels under the modular and order-ten comparisons.",
@@ -1111095,7 +1111095,7 @@
           "statements": []
         },
         {
-          "path": "../unpublished/four-strand-burau/separation.tex",
+          "path": "../results/four-strand-burau/separation.tex",
           "sha256": "b17788a41cc0a2ae527a4793c81c628f4d86ae3c88c08e44a0e33bbe1da9f374",
           "role": "manuscript",
           "explanation": "Simultaneous matching by one braid and the remaining ambient closure question inside the folding kernel.",
@@ -1111116,7 +1111116,7 @@
           "statements": []
         },
         {
-          "path": "../unpublished/four-strand-burau/frame.tex",
+          "path": "../results/four-strand-burau/frame.tex",
           "sha256": "774da0c3b7836e21f12972a156293437b07a3d74c011a4c7837d454cf6c284b5",
           "role": "manuscript",
           "explanation": "Centralizer, apartment, distance-two graph, conjugacy criterion and the restriction on finite covers.",
@@ -1111155,7 +1111155,7 @@
           ]
         },
         {
-          "path": "../unpublished/four-strand-burau/orbit.tex",
+          "path": "../results/four-strand-burau/orbit.tex",
           "sha256": "1954517cbbf7e67d1c468cc168bd49ae4770385d7e7d26654800e9a5ba4783b9",
           "role": "manuscript",
           "explanation": "Order-ten quotient, centralizer estimate via the Artin action and exact counts of the orbits of conjugates.",
@@ -1111187,7 +1111187,7 @@
           ]
         },
         {
-          "path": "../unpublished/four-strand-burau/four-strand-burau-hexagon-source.zip",
+          "path": "../results/four-strand-burau/four-strand-burau-hexagon-source.zip",
           "sha256": "7c19f4b7b5a8828debb7a7b43db28192f84058896363a1f972259adf85c9f832",
           "role": "manuscript",
           "claims": [
@@ -1111225,7 +1111225,7 @@
           "statements": []
         },
         {
-          "path": "../unpublished/four-strand-burau/four-strand-burau.pdf",
+          "path": "../results/four-strand-burau/four-strand-burau.pdf",
           "sha256": "44812605ab65da963ac085b92fbe581267a0f5ba8a8206170d23da8d2b0727a4",
           "role": "manuscript",
           "claims": [
@@ -1111263,7 +1111263,7 @@
           "statements": []
         },
         {
-          "path": "../unpublished/four-strand-burau/verify.py",
+          "path": "../results/four-strand-burau/verify.py",
           "sha256": "3726c45b76a88e802d626fd621bf9e6ddf92be12c6210b247031de253e451da3",
           "role": "evidence",
           "claims": [
@@ -1111275,8 +1111275,8 @@
           "statements": []
         },
         {
-          "path": "../unpublished/four-strand-burau/README.md",
-          "sha256": "4b92b8eb72da7d348c4e2e893bb2411379bd70a11c59f673bbb237339768abd3",
+          "path": "../results/four-strand-burau/README.md",
+          "sha256": "98771625de4b57aebb218f7753af33a7ddfece6dcfea192fae08946f63ed20fc",
           "role": "documentation",
           "claims": [
             "JONES-FOUR-BRAID-SALTER",
@@ -1111302,8 +1111302,8 @@
           "statements": []
         },
         {
-          "path": "../unpublished/four-strand-burau/metadata.json",
-          "sha256": "25052057083796c0025a79bae65583db7e462c2cd74e66dfeda2543f668a14d0",
+          "path": "../results/four-strand-burau/metadata.json",
+          "sha256": "1e7f225d7e4d8b3f87d11e43ae368e3e7caf6c9977a189b0cce32231b1ce9209",
           "role": "documentation",
           "claims": [
             "JONES-FOUR-BRAID-SALTER",
@@ -1441052,7 +1441052,7 @@
         },
         {
           "path": "combinatorics/PETERSEN_52.md",
-          "sha256": "4f0b0728fbf64e1d5d66b61c89a8f756278a60ed9aae55c4bfc83ec2bae7047e",
+          "sha256": "4b0754354f6daaf943fb99be51017a2597a91558ebf350b215a41e570b5a41f6",
           "role": "evidence",
           "claims": [
             "COMB-PETERSEN-52",
@@ -1477636,7 +1477636,7 @@
           "statements": []
         },
         {
-          "path": "../unpublished/petersen-rigidity/main.tex",
+          "path": "../results/petersen-rigidity/main.tex",
           "sha256": "2a87b2e1ecb09c16c1b5a726df27f97f4724d21c91a5f0a37fc52b0212cb0b12",
           "role": "manuscript",
           "claims": [
@@ -1477687,7 +1477687,7 @@
           ]
         },
         {
-          "path": "../unpublished/petersen-rigidity/petersen-rigidity.pdf",
+          "path": "../results/petersen-rigidity/petersen-rigidity.pdf",
           "sha256": "7580116d8e516a679b3b5c50458812625050e6c8dda895775035a0530463f538",
           "role": "manuscript",
           "claims": [
@@ -1477707,8 +1477707,8 @@
           "statements": []
         },
         {
-          "path": "../unpublished/petersen-rigidity/README.md",
-          "sha256": "544bc46ac707cee4706d396093c82d3341094316a3808368a903c2a2f9780372",
+          "path": "../results/petersen-rigidity/README.md",
+          "sha256": "64e19f333fee835a1589a4e6df591504d9fd72faa78675dba673864de6c92668",
           "role": "documentation",
           "claims": [
             "COMB-PETERSEN-52",
@@ -1477720,8 +1477720,8 @@
           "statements": []
         },
         {
-          "path": "../unpublished/petersen-rigidity/metadata.json",
-          "sha256": "ab845bd091658ca21b930510da660338e801959a2672973c487851c5a46dd562",
+          "path": "../results/petersen-rigidity/metadata.json",
+          "sha256": "919b2c3594d62d5fd294d8b9fcc787ab7c1b54f88229c118c3698dd459e67ac1",
           "role": "documentation",
           "claims": [
             "COMB-PETERSEN-52",
@@ -1478633,7 +1478633,7 @@
         },
         {
           "path": "../results/universal-binary-codes/metadata.json",
-          "sha256": "68825266a7ba36c576b8f226887d9ce266bd22f31858ca43b205207197c8da4c",
+          "sha256": "5a0d3f99f806997d6e2b93d6857af8ec319d934b0cd58265bea2d202bd132968",
           "claims": [],
           "dependencies": [
             "COMB-UBC-UNIVERSAL",
@@ -1478652,7 +1478652,7 @@
         },
         {
           "path": "../results/universal-binary-codes/README.md",
-          "sha256": "c0533cd31819f91d9cbc11b13ddfeec329a26516dba5335ccad9b35987d93568",
+          "sha256": "db21fe99ccd6c788e454a7b2194b92e357483469cf41eb02d446f29425707006",
           "claims": [],
           "dependencies": [
             "COMB-UBC-UNIVERSAL",
@@ -1489002,7 +1489002,7 @@
         },
         {
           "path": "combinatorics/HYPERCUBE.md",
-          "sha256": "39e116c8f857865764613ee12620a361250b0672786372316f68605400b6d693",
+          "sha256": "368ec8a0b320e6cb7a84e10986483c3eb4e12e8d6cb2f5f010bb20d916c2f68d",
           "role": "proof",
           "claims": [
             "COMB-CUBE-RATE",
@@ -1489559,7 +1489559,7 @@
           "statements": []
         },
         {
-          "path": "../unpublished/hypercube-general-position/main.tex",
+          "path": "../results/hypercube-general-position/main.tex",
           "sha256": "d002f2f9f264bb0f24abb72a2fe360fb1ccfa07f8bd94c2bfa55a05107f295de",
           "role": "manuscript",
           "claims": [
@@ -1489792,7 +1489792,7 @@
           ]
         },
         {
-          "path": "../unpublished/hypercube-general-position/source.zip",
+          "path": "../results/hypercube-general-position/source.zip",
           "sha256": "da0692babaf7724885d2b99e769d4a7151be1f11b421ceeea81506881a79c17a",
           "role": "manuscript",
           "claims": [
@@ -1489814,7 +1489814,7 @@
           "statements": []
         },
         {
-          "path": "../unpublished/hypercube-general-position/hypercube-general-position.pdf",
+          "path": "../results/hypercube-general-position/hypercube-general-position.pdf",
           "sha256": "ba37aa13be8950e93641012198ad972eade14fa059c34612c78079552f617efb",
           "role": "manuscript",
           "claims": [
@@ -1489836,8 +1489836,8 @@
           "statements": []
         },
         {
-          "path": "../unpublished/hypercube-general-position/HEXAGON.txt",
-          "sha256": "f0f04f3bb3e0fa03f76f1f85e5f763c4c9e355b9d2f14e68618d4bc83c3a29e6",
+          "path": "../results/hypercube-general-position/HEXAGON.txt",
+          "sha256": "1a11ec509511427a820f298b2931523a7d43849a95eb8858b817778601057ca0",
           "role": "documentation",
           "claims": [
             "COMB-CUBE-BENT",
@@ -1489846,12 +1489846,12 @@
           ],
           "dependencies": [],
           "gaps": [],
-          "explanation": "Proposed Hexagon fields, software, disclosures and supplement instructions for the review edition.",
+          "explanation": "Pre-deposit form draft with a link to the public record and a note on the local supplement.",
           "statements": []
         },
         {
-          "path": "../unpublished/hypercube-general-position/README.md",
-          "sha256": "0df0eb2346a816345849523e3712ee3f3342e9cb6dd133d2587db73774a39dfb",
+          "path": "../results/hypercube-general-position/README.md",
+          "sha256": "31306cdcc1a4fe315676f40038a70c8f57e8d1f61ec38391ecd01cc051bdce1c",
           "role": "documentation",
           "claims": [
             "COMB-CUBE-BENT",
@@ -1489864,8 +1489864,8 @@
           "statements": []
         },
         {
-          "path": "../unpublished/hypercube-general-position/metadata.json",
-          "sha256": "bb4a7346bd54fc85bf14caee6c30cac52ba3271e33db481ec338d63d4308f184",
+          "path": "../results/hypercube-general-position/metadata.json",
+          "sha256": "c7d112449e11e3ba07d845af8e06419ab1aa7b5dca31b7f260c2a7a9f550e25a",
           "role": "documentation",
           "claims": [
             "COMB-CUBE-BENT",
@@ -1489874,11 +1489874,11 @@
           ],
           "dependencies": [],
           "gaps": [],
-          "explanation": "Source, computation and PDF hashes for the unpublished review edition.",
+          "explanation": "Local source, computation and PDF hashes with the verified Hexagon record.",
           "statements": []
         },
         {
-          "path": "../unpublished/hypercube-general-position/intervals.py",
+          "path": "../results/hypercube-general-position/intervals.py",
           "sha256": "875e493b8207d1d42355baea6e7e1f9cb69c9d77bcfaf62affe693c4482e6bcf",
           "role": "evidence",
           "claims": [
@@ -1489934,7 +1489934,7 @@
           "explanation": "Generate the residual catalogues, verify masses and test both maps. Exhaust common-block lifts for the marked edge cases specified in the theorem."
         },
         {
-          "path": "../unpublished/hypercube-general-position/bent.cpp",
+          "path": "../results/hypercube-general-position/bent.cpp",
           "sha256": "dda8d86741fb182a94aa30b42cd68887edd992694435a5f1b9950d47bbfa16f0",
           "role": "evidence",
           "claims": [
@@ -1509649,15 +1509649,15 @@
           ]
         },
         {
-          "entrypoint": "../unpublished/four-strand-burau/main.tex",
-          "source_path": "../unpublished/four-strand-burau/frame.tex",
+          "entrypoint": "../results/four-strand-burau/main.tex",
+          "source_path": "../results/four-strand-burau/frame.tex",
           "locator": "proof of thm:apartment; reference thm:frame at line 171",
           "conclusion": "JONES-FOUR-BRAID-APARTMENT-ORBIT",
-          "conclusion_path": "../unpublished/four-strand-burau/frame.tex",
+          "conclusion_path": "../results/four-strand-burau/frame.tex",
           "dependency": "JONES-FOUR-BRAID-FRAME-CENTRALIZER",
-          "dependency_path": "../unpublished/four-strand-burau/frame.tex",
+          "dependency_path": "../results/four-strand-burau/frame.tex",
           "reference": "thm:frame",
-          "proof_locator": "proof of thm:apartment beginning at ../unpublished/four-strand-burau/frame.tex:113",
+          "proof_locator": "proof of thm:apartment beginning at ../results/four-strand-burau/frame.tex:113",
           "routes": [
             "PAPER-JONES-FOUR-BRAID-APARTMENT-ORBIT"
           ]
@@ -1510043,99 +1510043,99 @@
           ]
         },
         {
-          "entrypoint": "../unpublished/hypercube-general-position/main.tex",
-          "source_path": "../unpublished/hypercube-general-position/main.tex",
+          "entrypoint": "../results/hypercube-general-position/main.tex",
+          "source_path": "../results/hypercube-general-position/main.tex",
           "locator": "proof of main; reference composition at line 584",
           "conclusion": "COMB-CUBE-BENT",
-          "conclusion_path": "../unpublished/hypercube-general-position/main.tex",
+          "conclusion_path": "../results/hypercube-general-position/main.tex",
           "dependency": "COMB-CUBE-COMPOSITIONS",
-          "dependency_path": "../unpublished/hypercube-general-position/main.tex",
+          "dependency_path": "../results/hypercube-general-position/main.tex",
           "reference": "composition",
-          "proof_locator": "proof of main beginning at ../unpublished/hypercube-general-position/main.tex:582",
+          "proof_locator": "proof of main beginning at ../results/hypercube-general-position/main.tex:582",
           "routes": [
             "RULE-COMB-CUBE-BENT"
           ]
         },
         {
-          "entrypoint": "../unpublished/hypercube-general-position/main.tex",
-          "source_path": "../unpublished/hypercube-general-position/main.tex",
+          "entrypoint": "../results/hypercube-general-position/main.tex",
+          "source_path": "../results/hypercube-general-position/main.tex",
           "locator": "proof of main; reference bent at line 583",
           "conclusion": "COMB-CUBE-BENT",
-          "conclusion_path": "../unpublished/hypercube-general-position/main.tex",
+          "conclusion_path": "../results/hypercube-general-position/main.tex",
           "dependency": "COMB-CUBE-SHORT-SIDES",
-          "dependency_path": "../unpublished/hypercube-general-position/main.tex",
+          "dependency_path": "../results/hypercube-general-position/main.tex",
           "reference": "bent",
-          "proof_locator": "proof of main beginning at ../unpublished/hypercube-general-position/main.tex:582",
+          "proof_locator": "proof of main beginning at ../results/hypercube-general-position/main.tex:582",
           "routes": [
             "RULE-COMB-CUBE-BENT"
           ]
         },
         {
-          "entrypoint": "../unpublished/hypercube-general-position/main.tex",
-          "source_path": "../unpublished/hypercube-general-position/main.tex",
+          "entrypoint": "../results/hypercube-general-position/main.tex",
+          "source_path": "../results/hypercube-general-position/main.tex",
           "locator": "proof of composition; reference blockbound at line 409",
           "conclusion": "COMB-CUBE-COMPOSITIONS",
-          "conclusion_path": "../unpublished/hypercube-general-position/main.tex",
+          "conclusion_path": "../results/hypercube-general-position/main.tex",
           "dependency": "COMB-SEPARATING-DELETION",
-          "dependency_path": "../unpublished/hypercube-general-position/main.tex",
+          "dependency_path": "../results/hypercube-general-position/main.tex",
           "reference": "blockbound",
-          "proof_locator": "proof of composition beginning at ../unpublished/hypercube-general-position/main.tex:408",
+          "proof_locator": "proof of composition beginning at ../results/hypercube-general-position/main.tex:408",
           "routes": [
             "RULE-COMB-CUBE-COMPOSITIONS-SEPARATION"
           ]
         },
         {
-          "entrypoint": "../unpublished/hypercube-general-position/main.tex",
-          "source_path": "../unpublished/hypercube-general-position/main.tex",
+          "entrypoint": "../results/hypercube-general-position/main.tex",
+          "source_path": "../results/hypercube-general-position/main.tex",
           "locator": "proof of fortyseven; reference delete at line 1141",
           "conclusion": "COMB-CUBE-RATE",
-          "conclusion_path": "../unpublished/hypercube-general-position/main.tex",
+          "conclusion_path": "../results/hypercube-general-position/main.tex",
           "dependency": "COMB-CUBE-DELETION",
-          "dependency_path": "../unpublished/hypercube-general-position/main.tex",
+          "dependency_path": "../results/hypercube-general-position/main.tex",
           "reference": "delete",
-          "proof_locator": "proof of fortyseven beginning at ../unpublished/hypercube-general-position/main.tex:1139",
+          "proof_locator": "proof of fortyseven beginning at ../results/hypercube-general-position/main.tex:1139",
           "routes": [
             "RULE-COMB-CUBE-RATE"
           ]
         },
         {
-          "entrypoint": "../unpublished/hypercube-general-position/main.tex",
-          "source_path": "../unpublished/hypercube-general-position/main.tex",
+          "entrypoint": "../results/hypercube-general-position/main.tex",
+          "source_path": "../results/hypercube-general-position/main.tex",
           "locator": "proof of fortyseven; reference weight at line 1148",
           "conclusion": "COMB-CUBE-RATE",
-          "conclusion_path": "../unpublished/hypercube-general-position/main.tex",
+          "conclusion_path": "../results/hypercube-general-position/main.tex",
           "dependency": "COMB-CUBE-DELETION",
-          "dependency_path": "../unpublished/hypercube-general-position/main.tex",
+          "dependency_path": "../results/hypercube-general-position/main.tex",
           "reference": "weight",
-          "proof_locator": "proof of fortyseven beginning at ../unpublished/hypercube-general-position/main.tex:1139",
+          "proof_locator": "proof of fortyseven beginning at ../results/hypercube-general-position/main.tex:1139",
           "routes": [
             "RULE-COMB-CUBE-RATE"
           ]
         },
         {
-          "entrypoint": "../unpublished/hypercube-general-position/main.tex",
-          "source_path": "../unpublished/hypercube-general-position/main.tex",
+          "entrypoint": "../results/hypercube-general-position/main.tex",
+          "source_path": "../results/hypercube-general-position/main.tex",
           "locator": "proof of small; reference delete at line 379",
           "conclusion": "COMB-CUBE-RATE",
-          "conclusion_path": "../unpublished/hypercube-general-position/main.tex",
+          "conclusion_path": "../results/hypercube-general-position/main.tex",
           "dependency": "COMB-CUBE-DELETION",
-          "dependency_path": "../unpublished/hypercube-general-position/main.tex",
+          "dependency_path": "../results/hypercube-general-position/main.tex",
           "reference": "delete",
-          "proof_locator": "proof of small beginning at ../unpublished/hypercube-general-position/main.tex:351",
+          "proof_locator": "proof of small beginning at ../results/hypercube-general-position/main.tex:351",
           "routes": [
             "RULE-COMB-CUBE-RATE"
           ]
         },
         {
-          "entrypoint": "../unpublished/hypercube-general-position/main.tex",
-          "source_path": "../unpublished/hypercube-general-position/main.tex",
+          "entrypoint": "../results/hypercube-general-position/main.tex",
+          "source_path": "../results/hypercube-general-position/main.tex",
           "locator": "proof of singlelimit; reference retention at line 782",
           "conclusion": "COMB-SEPARATING-SINGLE",
-          "conclusion_path": "../unpublished/hypercube-general-position/main.tex",
+          "conclusion_path": "../results/hypercube-general-position/main.tex",
           "dependency": "COMB-SEPARATING-HITS",
-          "dependency_path": "../unpublished/hypercube-general-position/main.tex",
+          "dependency_path": "../results/hypercube-general-position/main.tex",
           "reference": "retention",
-          "proof_locator": "proof of singlelimit beginning at ../unpublished/hypercube-general-position/main.tex:777",
+          "proof_locator": "proof of singlelimit beginning at ../results/hypercube-general-position/main.tex:777",
           "routes": [
             "RULE-COMB-SEPARATING-SINGLE"
           ]

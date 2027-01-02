@@ -15536,8 +15536,8 @@ For three-row MR grids over GF(256) the upper bound 63 allows arbitrary global c
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
-| [COMB-PETERSEN-52](../unpublished/petersen-rigidity/main.tex) | proved | complete | none in declared routes |
-| [COMB-PETERSEN-FOLDS](../unpublished/petersen-rigidity/main.tex) | proved | complete | none in declared routes |
+| [COMB-PETERSEN-52](../results/petersen-rigidity/main.tex) | proved | complete | none in declared routes |
+| [COMB-PETERSEN-FOLDS](../results/petersen-rigidity/main.tex) | proved | complete | none in declared routes |
 | [COMB-CUTS-CODES](combinatorics/SELMER_CUTS.md) | proved | complete | none in declared routes |
 | [COMB-CUTS-CHROMATIC](combinatorics/SELMER_CUTS.md) | proved | complete | none in declared routes |
 | [COMB-CUTS-UNIVERSAL](combinatorics/SELMER_CUTS.md) | proved | complete | none in declared routes |
@@ -15952,12 +15952,12 @@ For three-row MR grids over GF(256) the upper bound 63 allows arbitrary global c
 | [COMB-SPLIT-READINGS-FOUR](combinatorics/SPLIT_READINGS.md) | proved | complete | none in declared routes |
 | [COMB-SPLIT-READINGS-ADAPTIVE](combinatorics/SPLIT_READINGS.md) | proved | complete | none in declared routes |
 | [COMB-SPLIT-READINGS-CENSUS](combinatorics/SPLIT_READINGS.md) | proved | complete | none in declared routes |
-| [COMB-CUBE-RATE](../unpublished/hypercube-general-position/main.tex) | proved | complete | none in declared routes |
-| [COMB-CUBE-BENT](../unpublished/hypercube-general-position/main.tex) | proved | complete | none in declared routes |
+| [COMB-CUBE-RATE](../results/hypercube-general-position/main.tex) | proved | complete | none in declared routes |
+| [COMB-CUBE-BENT](../results/hypercube-general-position/main.tex) | proved | complete | none in declared routes |
 | [COMB-CUBE-QUADRATIC](combinatorics/HYPERCUBE.md) | proved | partial | none in declared routes |
 | [COMB-CUBE-FINITE](combinatorics/HYPERCUBE.md) | proved | complete | none in declared routes |
 | [COMB-CUBE-COSETS](combinatorics/HYPERCUBE.md) | proved | complete | none in declared routes |
-| [COMB-SEPARATING-RATES](../unpublished/hypercube-general-position/main.tex) | proved | complete | none in declared routes |
+| [COMB-SEPARATING-RATES](../results/hypercube-general-position/main.tex) | proved | complete | none in declared routes |
 | [COMB-SEPARATING-128](combinatorics/TERNARY_FINGERPRINTS.md) | proved | complete | none in declared routes |
 | [COMB-SEPARATING-26](combinatorics/TERNARY_FINGERPRINTS.md) | proved | complete | none in declared routes |
 | [COMB-THETA-BALANCED-FOUR](combinatorics/THETA_BALANCED_PFAFFIANS.md) | proved | partial | none in declared routes |

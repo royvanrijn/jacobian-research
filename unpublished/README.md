@@ -6,9 +6,6 @@ Drafts and standalone notes with their current review status.
 
 | Paper | Status |
 |---|---|
-| [Weighted probabilistic constructions for separating codes and general position in the hypercube](hypercube-general-position/) | ready for review |
-| [The profinite and congruence closures of the four-strand Burau image](four-strand-burau/) | ready for review |
-| [Rigidity of the two Petersen colouring counterexamples of order 52](petersen-rigidity/) | ready for review |
 | [Transcendental Frobenius traces and the limits of algebraic reciprocity](transcendental-frobenius-traces/) | draft |
 | [The Gorenstein kernel in genus two and the classification for curves of compact type](compact-type-gorenstein/) | draft |
 | [Greenberg's conjectures in cubic families and inheritance in multiple ℤₚ-extensions](greenberg-complex-cubics/) | draft |

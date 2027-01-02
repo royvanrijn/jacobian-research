@@ -1,26 +1,26 @@
 {
-  "record": "https://hexagonmath.org/2612.12589v1",
-  "retrieved": "2027-01-01",
-  "pdf_download": "https://hexagonmath.org/pdf/2612.12589v1",
-  "source_download": "https://hexagonmath.org/src/2612.12589v1",
-  "metadata_download": "https://hexagonmath.org/api/v1/works/2612.12589v1",
-  "source_tree": "https://hexagonmath.org/api/v1/works/2612.12589v1/source",
-  "source_bundle_note": "Hexagon packages the source download separately. The public ZIP contains only main.tex. The version record lists the original upload and its digest without a download link.",
+  "record": "https://hexagonmath.org/2612.12589v2",
+  "retrieved": "2027-01-02",
+  "pdf_download": "https://hexagonmath.org/pdf/2612.12589v2",
+  "source_download": "https://hexagonmath.org/src/2612.12589v2",
+  "metadata_download": "https://hexagonmath.org/api/v1/works/2612.12589v2",
+  "source_tree": "https://hexagonmath.org/api/v1/works/2612.12589v2/source",
+  "source_bundle_note": "The public ZIP contains only main.tex. Hexagon records the original upload digest without a download link.",
   "files": [
     {
       "file": "paper.pdf",
-      "md5": "6eb24c05053d013e79db003253f43fbe",
-      "sha256": "dfcb1e1225961b39919bbab925bc20f7af16d144fae49064134fed1305b1d149"
+      "md5": "a821d90ddf78f7039afde04de6967db0",
+      "sha256": "adad706b716f633121276818626b2314d91bddbd088c4581c81c31176e238619"
     },
     {
       "file": "source.zip",
-      "md5": "9f575aa0e5611a49266111b06a867f67",
-      "sha256": "40bdf94440cda17d3f769a2cab13e58837be0c21695a22bfd1fe2f51c4e460a5"
+      "md5": "91c2e571b32442f3e836f7193538ccb1",
+      "sha256": "d0fe27722ccbb80d4622d10ae4dfcbe8da99a879382d063b8a1836f16ea43633"
     },
     {
       "file": "hexagon-metadata.json",
-      "md5": "19e1fb903e2126ea53d22079597098bf",
-      "sha256": "43abe98805655c7c1865d1951e9e4b84378612538f3323315c89599f700e9d1a"
+      "md5": "a7c513b213f789478480e041eff4cc3c",
+      "sha256": "6577a97a4a5de80269bd6546098d80ef8e3f1cc385d61bc3897a1055500d8e70"
     }
   ]
 }

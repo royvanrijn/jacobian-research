@@ -266,6 +266,10 @@ def render_topic(topic: dict, evaluation: dict | None = None) -> str:
             elif paper_meta.get("status") == "revision" and paper_meta.get("hexagon"):
                 state = f"Local revision of [Hexagon preprint]({paper_meta['hexagon']})"
                 source = str(paper / "README.md")
+            elif (paper_meta.get("submission", {}).get("status") == "published"
+                  and paper_meta["submission"].get("public_record_verified") and paper_meta.get("hexagon")):
+                state = f"[Hexagon preprint]({paper_meta['hexagon']})"
+                source = str(paper / "README.md")
             else:
                 state = "Published preprints"
                 source = "../results/README.md"
@@ -561,6 +565,8 @@ def check_portfolio() -> tuple[int, int]:
                 assert meta.get("published_edition") == "published/", f"missing published archive: {path.parent}"
                 archive = reference("published/", path.parent, directory=True)
                 check_deposited_edition(reference("metadata.json", archive))
+                for earlier in archive.glob("hexagon-v*/metadata.json"):
+                    check_deposited_edition(earlier)
             elif meta.get("published_edition") and "://" not in meta["published_edition"]:
                 reference(meta["published_edition"], path.parent, directory=meta["published_edition"].endswith("/"))
     return tuple(counts)

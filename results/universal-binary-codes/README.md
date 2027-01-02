@@ -1,12 +1,14 @@
 # Universal Binary Codes in One Modular Form
 
-**Roy van Rijn** · [Hexagon preprint v1](https://hexagonmath.org/2612.12589v1) · 30 December 2026 · [Deposited files](published/)
+**Roy van Rijn** · [Hexagon preprint v2](https://hexagonmath.org/2612.12589v2) · 2 January 2027 · [Deposited files](published/)
 
 [Current PDF](paper.pdf) · [LaTeX source](main.tex) · [Source and supplement](source.zip) · [Literature review](LITERATURE.md) · [Reproduction instructions](REPRODUCE.md)
 
-**Local revision · 1 January 2027** · 40 pages · Ready for mathematical review
-
-The [31-page Hexagon edition](published/paper.pdf) covers linear codes, prime costs, matrix minors and the next coefficient bit. The local revision adds Sections 7.4–7.8 on nonlinear codes, Gray images and two-primary groups. The review record below describes the local revision.
+The [31-page v1](published/hexagon-v1/) covers linear codes, prime costs,
+matrix minors and the next coefficient bit. The [40-page v2](published/paper.pdf)
+adds Sections 7.4–7.8 on nonlinear codes, Gray images and two-primary
+groups. The local TeX matches v2. The review record covers the local
+build and the accompanying verification programs.
 
 Theorem 1.1 constructs uniform binary linear codes by reading a single bit
 per coordinate with a common moving prime. It determines two separate

@@ -1,5 +1,10 @@
 HEXAGON   /   FORM DRAFT                                      Roy van Rijn
-https://hexagonmath.org/submit
+Published 2 January 2027   https://hexagonmath.org/2701.01864v1
+
+These proposed fields predate the deposit. See published/hexagon-metadata.json
+for the public record. The submitted version has no author comments. Only
+main.tex appears in the public source ZIP. The scripts and enumeration data
+are available in the local source.zip.
 
 01   THE WORK
 

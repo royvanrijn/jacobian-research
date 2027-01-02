@@ -1,17 +1,20 @@
 # Released and submitted papers
 
-Each title links to the current paper, its main results and its sources. The edition links identify the original public versions. A later repository revision can differ from the deposited text.
+Each title links to the current paper, its main results and its sources. The edition links identify the public versions archived here. A later repository revision can differ from the deposited text.
 
 ## Public editions
 
 | Paper | Public version | Archived files |
 |---|---|---|
+| [The profinite and congruence closures of the four-strand Burau image](four-strand-burau/) | [Hexagon v1 · 2 January 2027](https://hexagonmath.org/2701.01876v1) | [Files](four-strand-burau/published/) |
+| [Rigidity of the two Petersen colouring counterexamples of order 52](petersen-rigidity/) | [Hexagon v1 · 2 January 2027](https://hexagonmath.org/2701.01869v1) | [Files](petersen-rigidity/published/) |
+| [Weighted probabilistic constructions for separating codes and general position in the hypercube](hypercube-general-position/) | [Hexagon v1 · 2 January 2027](https://hexagonmath.org/2701.01864v1) | [Files](hypercube-general-position/published/) |
+| [Universal Binary Codes in One Modular Form](universal-binary-codes/) | [Hexagon v2 · 2 January 2027](https://hexagonmath.org/2612.12589v2) | [Files](universal-binary-codes/published/) |
 | [Quantum Entanglement and Error Correction in Tate–Shafarevich Groups](quantum-entanglement-sha/) | [Hexagon v3 · 2 January 2027](https://hexagonmath.org/2701.00748v3) | [Files](quantum-entanglement-sha/published/) |
 | [Elliptic Noether–Lefschetz classes and the pure cohomology of \(\mathcal A_g\) in degree \(2g-2\)](primitive-elliptic-periods/) | [Hexagon v1 · 1 January 2027](https://hexagonmath.org/2701.00731v1) | [Files](primitive-elliptic-periods/published/) |
 | [Improved upper bounds for binary codes of lengths 22 and 23](binary-distance-ten/) | [Hexagon v1 · 1 January 2027](https://hexagonmath.org/2701.00714v1) | [Files](binary-distance-ten/published/) |
 | [Exact growth of Brauer invariants of a fixed K3 surface](k3-brauer-growth/) | [Hexagon v1 · 30 December 2026](https://hexagonmath.org/2612.12599v1) | [Files](k3-brauer-growth/published/) |
 | [Prescribing Two-Primary Tate–Shafarevich Groups with One Varying Prime](prescribing-sha/) | [Hexagon v1 · 30 December 2026](https://hexagonmath.org/2612.12593v1) | [Files](prescribing-sha/published/) |
-| [Universal Binary Codes in One Modular Form](universal-binary-codes/) | [Hexagon v1 · 30 December 2026](https://hexagonmath.org/2612.12589v1) | [Files](universal-binary-codes/published/) |
 | [A weight-four counterexample to the local congruence conjecture of Conti and Gräf](conti-graf-local/) | [Hexagon v1 · 30 December 2026](https://hexagonmath.org/2612.12583v1) | [Files](conti-graf-local/published/) |
 | [Minimal cones and interior regularity for planar fractional perimeter](planar-fractional-perimeter-cones/) | [Hexagon v1 · 29 December 2026](https://hexagonmath.org/2612.11065v1) | [Files](planar-fractional-perimeter-cones/published/) |
 | [Sharp multiplicity one for K3 point counts modulo p](k3-multiplicity-one/) | [Hexagon v1 · 29 December 2026](https://hexagonmath.org/2612.11048v1) | [Files](k3-multiplicity-one/published/) |

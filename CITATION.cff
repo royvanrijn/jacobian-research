@@ -16,6 +16,39 @@ url: "https://github.com/royvanrijn/jacobian-research"
 references:
   - type: article
     status: preprint
+    title: "The profinite and congruence closures of the four-strand Burau image"
+    authors:
+      - family-names: van Rijn
+        given-names: Roy
+        orcid: "https://orcid.org/0009-0000-2808-0645"
+    year: 2027
+    version: "2701.01876v1"
+    url: "https://hexagonmath.org/2701.01876v1"
+
+  - type: article
+    status: preprint
+    title: "Rigidity of the two Petersen colouring counterexamples of order 52"
+    authors:
+      - family-names: van Rijn
+        given-names: Roy
+        orcid: "https://orcid.org/0009-0000-2808-0645"
+    year: 2027
+    version: "2701.01869v1"
+    url: "https://hexagonmath.org/2701.01869v1"
+
+  - type: article
+    status: preprint
+    title: "Weighted probabilistic constructions for separating codes and general position in the hypercube"
+    authors:
+      - family-names: van Rijn
+        given-names: Roy
+        orcid: "https://orcid.org/0009-0000-2808-0645"
+    year: 2027
+    version: "2701.01864v1"
+    url: "https://hexagonmath.org/2701.01864v1"
+
+  - type: article
+    status: preprint
     title: "Quantum Entanglement and Error Correction in Tate–Shafarevich Groups"
     authors:
       - family-names: van Rijn
@@ -77,8 +110,8 @@ references:
         given-names: Roy
         orcid: "https://orcid.org/0009-0000-2808-0645"
     year: 2026
-    version: "2612.12589v1"
-    url: "https://hexagonmath.org/2612.12589v1"
+    version: "2612.12589v2"
+    url: "https://hexagonmath.org/2612.12589v2"
 
   - type: article
     status: preprint

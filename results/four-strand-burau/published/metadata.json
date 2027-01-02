@@ -1,0 +1,44 @@
+{
+  "title": "The profinite and congruence closures of the four-strand Burau image",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "summary": "One finite Laurent test determines the open four-strand congruence braid closure. The ambient profinite braid closure has infinite index. Both congruence kernels have free profinite quotients of countable rank. The marked apartment gives a membership criterion. A finite quotient separates 78,125 orbits of conjugates, 15,625 with representatives in one orbit in every finite Laurent reduction. Full braid separability remains open.",
+  "status": "published-preprint",
+  "publication_date": "2027-01-02",
+  "hexagon": "https://hexagonmath.org/2701.01876v1",
+  "license": "CC-BY-4.0",
+  "pdf": "paper.pdf",
+  "source": "source.zip",
+  "source_bundle": "source.zip",
+  "original_upload": "uploaded-source.zip",
+  "source_member_sha256": {
+    "main.tex": "78da944a32ea9556ec191179d517e53600b39b1331811d99375a129253432d6c",
+    "exceptional.tex": "792ebdc1a30803388b0fdb6740dd6ee6abea9cadcef6e1387c068851fdaa68d4",
+    "ordinary.tex": "036378a9a5cdece6600ab7c65e7eb694ac4794ff88398b0b9f7a761ee07840c5",
+    "modular.tex": "eacd3e6baf02581e5e03418f2482dab3c37051e99e083aea1cb6fc90f6e33af2",
+    "comparison.tex": "8875a21fb7a9b8a21f3e0bdac58e3c82dd0b9300b81d5e901c5789aeefb5f50d",
+    "separation.tex": "b17788a41cc0a2ae527a4793c81c628f4d86ae3c88c08e44a0e33bbe1da9f374",
+    "frame.tex": "774da0c3b7836e21f12972a156293437b07a3d74c011a4c7837d454cf6c284b5",
+    "orbit.tex": "1954517cbbf7e67d1c468cc168bd49ae4770385d7e7d26654800e9a5ba4783b9",
+    "anc/verify.py": "3726c45b76a88e802d626fd621bf9e6ddf92be12c6210b247031de253e451da3"
+  },
+  "verification": {
+    "scope": "The public PDF, original ZIP and all nine public source members match the sizes and SHA-256 digests in the Hexagon version record. Both archives contain the same files as the working edition.",
+    "limits": "These checks establish file identity only. Independent replay and specialist review remain open.",
+    "evidence": [
+      "hexagon-metadata.json",
+      "deposited-files.json"
+    ]
+  },
+  "publication_record_checked": "2027-01-02",
+  "current_edition": "../",
+  "abstract": "We compare the profinite and Laurent congruence closures of the Burau image in Salter's four-strand targets, also modulo the centre. One explicit finite ring determines the congruence closure, which is open. The profinite closure has infinite index. The congruence kernel and its intersection with the profinite braid closure each map onto the free profinite group of countably infinite rank. To distinguish these two kernels we compute their joint images under a modular fold and a triangle group comparison. Their coset space maps onto the profinite completion of $\\Delta(5,5,5)$, and a rank-two abelian quotient of the larger kernel kills the smaller one. An explicit free subgroup of rank four meets the profinite braid closure trivially, yet a single injective braid approximation works for all its words at any prescribed finite list of Laurent reductions and integral Taylor orders at $1$. We reduce braid separability to a simultaneous kernel and give a sufficient condition involving one conjugacy orbit. We describe this orbit in the building at infinity. A single finite group quotient distinguishes $15\\,625$ conjugacy orbits under the image of the kernel of the fold from four to three strands. Their representatives lie in one such orbit in every finite Laurent reduction. Full braid separability remains open.",
+  "abstract_format": "latex",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  }
+}

@@ -370,5 +370,5 @@ and bridgeless by the cited construction. The parity and connected
 region argument still applies, but its final exclusion at order 52
 uses the actual source graph.
 
-The [short paper and review record](../../unpublished/petersen-rigidity/)
+The [short paper and review record](../../results/petersen-rigidity/)
 give the standalone argument and its verification limits.

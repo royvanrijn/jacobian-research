@@ -2,10 +2,10 @@
 
 [Review PDF](hypercube-general-position.pdf) · [LaTeX source](main.tex) · [Edition and checksums](metadata.json) · [Bent enumeration](bent.cpp) · [Cube arithmetic](intervals.py) · [Separating-code checks](../../research/combinatorics/replay/check_separating.py)
 
-[Hexagon form draft](HEXAGON.txt) · [Source ZIP for review](source.zip)
+**Roy van Rijn** · [Hexagon preprint v1](https://hexagonmath.org/2701.01864v1) · 2 January 2027 · [Deposited files](published/)
 
-**Ready for mathematical review.** Theorem 2 gives the common
-composition argument. The same codeword can serve as source and
+Theorem 2 gives the common composition argument. The same
+codeword can serve as source and
 target because its block counts are fixed. The following results
 concern lower limits over code lengths.
 
@@ -19,13 +19,14 @@ concern lower limits over code lengths.
 The ceilings in Proposition 10 concern only the specified partitions.
 Theorems 14 and 16 concern the deletion calculation, even with exact
 common-type counts. The unrestricted exponent, efficient deterministic
-constructions and global priority remain unsettled here. No submission
-or deposit has been made.
+constructions and global priority remain unsettled here.
 
-## Hexagon files
+## Computational supplement
 
-The ZIP contains a standalone `main.tex` with its bibliography. After
-extracting it, run the two commands below from the extraction directory.
+The [Hexagon source ZIP](published/source.zip) contains only the article
+source. The [local ZIP](source.zip) also includes the two Python checkers
+and the enumeration data. Extract the local ZIP and run both checks
+from the extraction directory.
 
 ~~~sh
 python3 anc/intervals.py < anc/bent.log
@@ -37,8 +38,7 @@ for this edition. It contains 198 distance rows and 27 ordered triple
 counts. The first command checks those inputs against the printed
 tables, computes the remaining 98 entries and verifies both subdivision
 certificates. The second checks the separating-code calculations.
-The generator is linked in the public comments because Hexagon does
-not accept C++ in `anc/`. To reproduce the log, use the compilation
+To reproduce the log, use the compilation
 command below and redirect the executable’s standard output to a
 separate file for comparison with `anc/bent.log`.
 
@@ -240,5 +240,4 @@ certificates, and check the uniformity of the bounds in Section 6.
 
 The recorded checks were internal, with access to the source and
 research notes. No external replay, formal verification or human review
-is claimed. Refresh comparisons and check the chosen venue's
-requirements before submission.
+is claimed. Refresh the literature comparisons before any revision.

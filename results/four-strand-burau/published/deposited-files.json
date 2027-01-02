@@ -1,0 +1,31 @@
+{
+  "record": "https://hexagonmath.org/2701.01876v1",
+  "retrieved": "2027-01-02",
+  "pdf_download": "https://hexagonmath.org/pdf/2701.01876v1",
+  "source_download": "https://hexagonmath.org/src/2701.01876v1",
+  "metadata_download": "https://hexagonmath.org/api/v1/works/2701.01876v1",
+  "source_tree": "https://hexagonmath.org/api/v1/works/2701.01876v1/source",
+  "source_bundle_note": "The original upload matches the recorded archive digest. Hexagon’s public ZIP contains the same eight TeX files and anc/verify.py.",
+  "files": [
+    {
+      "file": "paper.pdf",
+      "md5": "a8c6162d0ca4986e6dd90660e4fd2cd3",
+      "sha256": "ca3e1b0c58717b508f922dd2ab4caf71bcb78df5de8c34ec3191756feab80c0f"
+    },
+    {
+      "file": "source.zip",
+      "md5": "0e9dba2a0daa3443b0b84abba837898b",
+      "sha256": "3fa2fb6e1f73ced656dae60f563ca53bcff6da50f66158aa63380ef1fcbbbae5"
+    },
+    {
+      "file": "hexagon-metadata.json",
+      "md5": "8f0cb470cbbc78e25c0c3c92f9c31ec4",
+      "sha256": "76a02c8e9c727f481cc95345791e82c498b53dcfcf47a9621b29477ed67147a7"
+    },
+    {
+      "file": "uploaded-source.zip",
+      "md5": "720e59afa7b30b81ee8ea4da72711e89",
+      "sha256": "7c19f4b7b5a8828debb7a7b43db28192f84058896363a1f972259adf85c9f832"
+    }
+  ]
+}

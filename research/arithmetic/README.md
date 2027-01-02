@@ -17,7 +17,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Generic Discriminants of Polynomial Tangent Pencils | Unpublished; independent review pending | proved | [Source](../../unpublished/discriminant-pencils/README.md) |
 | Exact Real Chamber Spectra of Explicit Keller Maps | Unpublished; independent review pending | proved | [Source](../../unpublished/exact-real-chamber-spectra/README.md) |
 | Fixed-map local classification and stronger arithmetic counts | Internal result | proved | [Source](FIXED_MAP_AMBIENT_LOCAL_CLASSIFICATION.md) |
-| From Euler's restricted-prime sums to Eisenstein norms | Published preprints | proved | [Source](../../results/README.md) |
+| From Euler's restricted-prime sums to Eisenstein norms | [Hexagon preprint](https://hexagonmath.org/2611.00673v1) | proved | [Source](../../results/eisenstein-restricted-prime-sums/README.md) |
 | Simultaneous Gaussian-Eisenstein eventual binary sums and quantitative C12 counts | Internal result | proved | [Source](SIMULTANEOUS_GAUSSIAN_EISENSTEIN_SUMS.md) |
 | Uniform fixed-modulus binary sums at the semigroup scale (open) | Partial result | open | [Source](BINARY_SUMS_WITH_PRESCRIBED_PRIME_FACTORS.md) |
 | Positive-proportion Frobenian binary sums in fixed power windows | Internal result | proved | [Source](BINARY_SUMS_WITH_PRESCRIBED_PRIME_FACTORS.md) |
@@ -3205,11 +3205,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | The ordinary two-part for all odd twists away from 431 | Internal result | proved | [Source](HECKE_431_ORDINARY.md) |
 | Exact geometric valuations from one common auxiliary twist | Internal result | proved | [Source](HECKE_RADO_COLOURS.md) |
 | Simultaneous next bits at a fixed transposition row | Internal result | proved | [Source](HECKE_SHA_PROGRAMMING.md) |
-| Affine binary codes in the first Cassels–Tate pairings | Published preprints | proved | [Source](../../results/README.md) |
+| Affine binary codes in the first Cassels–Tate pairings | [Hexagon preprint](https://hexagonmath.org/2612.12593v1) | proved | [Source](../../results/prescribing-sha/README.md) |
 | An edge preserving Selmer spaces under Weil restriction | Internal result | proved | [Source](HECKE_SHA_PROGRAMMING.md) |
 | Higher pairing cancellation with finite choices before a final prime | Internal result | proved | [Source](HECKE_SHA_PROGRAMMING.md) |
 | Prescribing two-primary Sha with one moving vertex | Internal result | proved | [Source](HECKE_SHA_PROGRAMMING.md) |
-| Selmer dimensions and two-primary groups for nonlinear code readings | Local revision of [Hexagon preprint](https://hexagonmath.org/2612.12589v1) | proved | [Source](../../results/universal-binary-codes/README.md) |
+| Selmer dimensions and two-primary groups for nonlinear code readings | [Hexagon preprint](https://hexagonmath.org/2612.12589v2) | proved | [Source](../../results/universal-binary-codes/README.md) |
 | One varying prime for a finite table of two-primary Tate–Shafarevich groups | Internal result | proved | [Source](HECKE_SHA_TABLES.md) |
 | Whole groups for a twist and a finite array under the elliptic quotient hypothesis | Internal result | conditional | [Source](HECKE_SHA_TABLES.md) |
 | Fixed-support codes in two-primary Tate–Shafarevich groups at constant BSD valuation | Internal result | proved | [Source](HECKE_SHA_SHAPE_CODES.md) |
@@ -3697,8 +3697,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Integral cusp comparison with a sign variable | Internal result | proved | [Source](HECKE_WATKINS_WILD_TWO.md) |
 | Watkins bound for cyclic cubic image at split two with defect 24 | Internal result | proved | [Source](HECKE_WATKINS_WILD_TWO.md) |
 | Watkins rank divisibility at split two with defect 24 | Internal result | proved | [Source](HECKE_WATKINS_WILD_TWO.md) |
-| Fixed-determinant cycles at five and seven | Published preprints | proved | [Source](../../results/README.md) |
-| Wild component divisibilities for the integral functional | Published preprints | proved | [Source](../../results/README.md) |
+| Fixed-determinant cycles at five and seven | [Hexagon preprint](https://hexagonmath.org/2612.11038v1) | proved | [Source](../../results/watkins/README.md) |
+| Wild component divisibilities for the integral functional | [Hexagon preprint](https://hexagonmath.org/2612.11038v1) | proved | [Source](../../results/watkins/README.md) |
 | Component lengths and parity for wild types at two | Partial result | open | [Source](HECKE_WATKINS_STRICT.md) |
 | Monodromy in the retained charts | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
 | The ramified quaternionic self-twist from three-division | Internal result | proved | [Source](HECKE_WATKINS_QUATERNIONIC.md) |
@@ -3711,11 +3711,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Hecke action on the quotient of differential lattices at two | Internal result | proved | [Source](HECKE_WATKINS_STRICT.md) |
 | Conditional Watkins bound for global S3 at all wild dyadic defects | Internal result | proved | [Source](HECKE_WATKINS_STRICT.md) |
 | Two-isogeny descent and positive quadratic twists | Internal result | proved | [Source](HECKE_WATKINS_ADDITIVE.md) |
-| Proposed Selmer estimate for transitive two-division | Published preprints | proved | [Source](../../results/README.md) |
+| Proposed Selmer estimate for transitive two-division | [Hexagon preprint](https://hexagonmath.org/2612.11038v1) | proved | [Source](../../results/watkins/README.md) |
 | Proposed Watkins rank divisibility for all elliptic curves over Q | Internal result | proved | [Source](HECKE_WATKINS_STRICT.md) |
-| Two-isogeny descent and integral twist estimates before the Fricke case split | Published preprints | proved | [Source](../../results/README.md) |
-| The adjusted two-Selmer bound with rational two-torsion at all conductors | Published preprints | proved | [Source](../../results/README.md) |
-| Proposed universal two-Selmer bound for the modular degree | Published preprints | proved | [Source](../../results/README.md) |
+| Two-isogeny descent and integral twist estimates before the Fricke case split | [Hexagon preprint](https://hexagonmath.org/2612.11038v1) | proved | [Source](../../results/watkins/README.md) |
+| The adjusted two-Selmer bound with rational two-torsion at all conductors | [Hexagon preprint](https://hexagonmath.org/2612.11038v1) | proved | [Source](../../results/watkins/README.md) |
+| Proposed universal two-Selmer bound for the modular degree | [Hexagon preprint](https://hexagonmath.org/2612.11038v1) | proved | [Source](../../results/watkins/README.md) |
 | A degree-two elliptic quotient for Jacobians isogenous to the square or cube of Long’s curve | Internal result | proved | [Source](LONG_TWIST_OBSTRUCTIONS.md) |
 | A rank-five ceiling and rigidity for Long’s four characters | Internal result | proved | [Source](LONG_TWIST_OBSTRUCTIONS.md) |
 | Uniqueness of the hyperelliptic cube and a genus-one base change obstruction | Internal result | proved | [Source](LONG_TWIST_OBSTRUCTIONS.md) |

@@ -8,8 +8,8 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 
 | Current result | Evidence / publication | Graph status | Main source |
 |---|---|---|---|
-| Rigidity of the two Petersen counterexamples of order 52 | Unpublished; independent review pending | proved | [Source](../../unpublished/petersen-rigidity/README.md) |
-| Odd-fibre colourings of larger Petersen counterexamples by smaller graphs | Unpublished; independent review pending | proved | [Source](../../unpublished/petersen-rigidity/README.md) |
+| Rigidity of the two Petersen counterexamples of order 52 | [Hexagon preprint](https://hexagonmath.org/2701.01869v1) | proved | [Source](../../results/petersen-rigidity/README.md) |
+| Odd-fibre colourings of larger Petersen counterexamples by smaller graphs | [Hexagon preprint](https://hexagonmath.org/2701.01869v1) | proved | [Source](../../results/petersen-rigidity/README.md) |
 | Every binary code as a marked Selmer ramification space | Internal result | proved | [Source](SELMER_CUTS.md) |
 | The chromatic polynomial from Selmer supports | Internal result | proved | [Source](SELMER_CUTS.md) |
 | One rank-zero twist for all edge subsets | Internal result | proved | [Source](SELMER_CUTS.md) |
@@ -72,13 +72,13 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | The smallest universal prime pool equals the shortest minimal binary code length | Internal result | proved | [Source](THETA_UNIVERSAL_POOLS.md) |
 | Optimal number of prime factors per universal coefficient | Internal result | proved | [Source](THETA_UNIVERSAL_POOLS.md) |
 | Nine primes and one bit modulo sixteen for dimension four | Internal result | proved | [Source](THETA_UNIVERSAL_POOLS.md) |
-| Reading a hyperplane basis split between active columns and helpers | Local revision of [Hexagon preprint](https://hexagonmath.org/2612.12589v1) | proved | [Source](../../results/universal-binary-codes/README.md) |
-| Rank criterion for simultaneous attainment on a shortest blocking set | Local revision of [Hexagon preprint](https://hexagonmath.org/2612.12589v1) | proved | [Source](../../results/universal-binary-codes/README.md) |
-| Exclusion of three independent lines at lengths 26 and 29 | Local revision of [Hexagon preprint](https://hexagonmath.org/2612.12589v1) | proved | [Source](../../results/universal-binary-codes/README.md) |
-| Jointly optimal fixed primes and factor limits through dimension ten | Local revision of [Hexagon preprint](https://hexagonmath.org/2612.12589v1) | proved | [Source](../../results/universal-binary-codes/README.md) |
-| First pairing restrictions for any transposition row | Local revision of [Hexagon preprint](https://hexagonmath.org/2612.12589v1) | proved | [Source](../../results/universal-binary-codes/README.md) |
-| Fixed auxiliary primes preserving an actual pairing | Local revision of [Hexagon preprint](https://hexagonmath.org/2612.12589v1) | proved | [Source](../../results/universal-binary-codes/README.md) |
-| Uniform binary codes from the next coefficient bit | Local revision of [Hexagon preprint](https://hexagonmath.org/2612.12589v1) | proved | [Source](../../results/universal-binary-codes/README.md) |
+| Reading a hyperplane basis split between active columns and helpers | [Hexagon preprint](https://hexagonmath.org/2612.12589v2) | proved | [Source](../../results/universal-binary-codes/README.md) |
+| Rank criterion for simultaneous attainment on a shortest blocking set | [Hexagon preprint](https://hexagonmath.org/2612.12589v2) | proved | [Source](../../results/universal-binary-codes/README.md) |
+| Exclusion of three independent lines at lengths 26 and 29 | [Hexagon preprint](https://hexagonmath.org/2612.12589v2) | proved | [Source](../../results/universal-binary-codes/README.md) |
+| Jointly optimal fixed primes and factor limits through dimension ten | [Hexagon preprint](https://hexagonmath.org/2612.12589v2) | proved | [Source](../../results/universal-binary-codes/README.md) |
+| First pairing restrictions for any transposition row | [Hexagon preprint](https://hexagonmath.org/2612.12589v2) | proved | [Source](../../results/universal-binary-codes/README.md) |
+| Fixed auxiliary primes preserving an actual pairing | [Hexagon preprint](https://hexagonmath.org/2612.12589v2) | proved | [Source](../../results/universal-binary-codes/README.md) |
+| Uniform binary codes from the next coefficient bit | [Hexagon preprint](https://hexagonmath.org/2612.12589v2) | proved | [Source](../../results/universal-binary-codes/README.md) |
 | Exactly fourteen factors on a smallest eligible pool of 27 primes | Internal result | proved | [Source](CONSTANT_POOLS.md) |
 | Active configurations and a test for common width on helper relations | Internal result | proved | [Source](CONSTANT_POOLS.md) |
 | A common optimal factor count with fewer than 4.883h plus boundedly many primes | Internal result | proved | [Source](CONSTANT_POOLS.md) |
@@ -118,9 +118,9 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Two-term Pfaffian identities for equal readings | Internal result | proved | [Source](THETA_PFAFFIAN_CODES.md) |
 | Simultaneous four-term checks on distinct coefficient readings | Internal result | proved | [Source](THETA_PFAFFIAN_CODES.md) |
 | Asymptotically good expander codes with Pfaffian checks | Internal result | proved | [Source](THETA_PFAFFIAN_CODES.md) |
-| A complement marker for minimal binary codes | Local revision of [Hexagon preprint](https://hexagonmath.org/2612.12589v1) | proved | [Source](../../results/universal-binary-codes/README.md) |
-| Weight proofs for binary minimal lengths in dimensions ten through twelve | Local revision of [Hexagon preprint](https://hexagonmath.org/2612.12589v1) | proved | [Source](../../results/universal-binary-codes/README.md) |
-| Consequences of ordinary distance exclusions for minimal lengths | Local revision of [Hexagon preprint](https://hexagonmath.org/2612.12589v1) | proved | [Source](../../results/universal-binary-codes/README.md) |
+| A complement marker for minimal binary codes | [Hexagon preprint](https://hexagonmath.org/2612.12589v2) | proved | [Source](../../results/universal-binary-codes/README.md) |
+| Weight proofs for binary minimal lengths in dimensions ten through twelve | [Hexagon preprint](https://hexagonmath.org/2612.12589v2) | proved | [Source](../../results/universal-binary-codes/README.md) |
+| Consequences of ordinary distance exclusions for minimal lengths | [Hexagon preprint](https://hexagonmath.org/2612.12589v2) | proved | [Source](../../results/universal-binary-codes/README.md) |
 | The shortest minimal binary code of dimension ten has length 29 | Internal result | proved | [Source](THETA_DIMENSION_TEN.md) |
 | At least 33 coordinates for a minimal binary code of dimension eleven | Internal result | proved | [Source](BINARY_ELEVEN.md) |
 | Minimum words and their residuals in dimension eleven | Internal result | proved | [Source](BINARY_RESIDUALS.md) |
@@ -154,23 +154,23 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Twenty-nine fixed primes are optimal through dimension ten | Internal result | proved | [Source](THETA_DIMENSION_TEN.md) |
 | A growing family of minimal codes and universal prime pools | Internal result | proved | [Source](THETA_DIMENSION_TEN.md) |
 | All bases of any binary matroid from one coefficient bit per subset | Internal result | proved | [Source](THETA_GRAPH.md) |
-| All minors of a uniform binary matrix in one Fourier expansion | Local revision of [Hexagon preprint](https://hexagonmath.org/2612.12589v1) | proved | [Source](../../results/universal-binary-codes/README.md) |
-| Simultaneous two-Selmer dimensions for binary submatrices | Local revision of [Hexagon preprint](https://hexagonmath.org/2612.12589v1) | proved | [Source](../../results/universal-binary-codes/README.md) |
-| A common prime bound for the full matrix and moving edges | Local revision of [Hexagon preprint](https://hexagonmath.org/2612.12589v1) | proved | [Source](../../results/universal-binary-codes/README.md) |
-| Boolean maps and uniform nonlinear codes from coefficient bits | Local revision of [Hexagon preprint](https://hexagonmath.org/2612.12589v1) | proved | [Source](../../results/universal-binary-codes/README.md) |
-| Worst-case prime and factor counts for uniform nonlinear codes | Local revision of [Hexagon preprint](https://hexagonmath.org/2612.12589v1) | proved | [Source](../../results/universal-binary-codes/README.md) |
-| The Nordstrom–Robinson code with five prime factors per index | Local revision of [Hexagon preprint](https://hexagonmath.org/2612.12589v1) | proved | [Source](../../results/universal-binary-codes/README.md) |
-| Optimal minor orders and prime counts for Gray images | Local revision of [Hexagon preprint](https://hexagonmath.org/2612.12589v1) | proved | [Source](../../results/universal-binary-codes/README.md) |
+| All minors of a uniform binary matrix in one Fourier expansion | [Hexagon preprint](https://hexagonmath.org/2612.12589v2) | proved | [Source](../../results/universal-binary-codes/README.md) |
+| Simultaneous two-Selmer dimensions for binary submatrices | [Hexagon preprint](https://hexagonmath.org/2612.12589v2) | proved | [Source](../../results/universal-binary-codes/README.md) |
+| A common prime bound for the full matrix and moving edges | [Hexagon preprint](https://hexagonmath.org/2612.12589v2) | proved | [Source](../../results/universal-binary-codes/README.md) |
+| Boolean maps and uniform nonlinear codes from coefficient bits | [Hexagon preprint](https://hexagonmath.org/2612.12589v2) | proved | [Source](../../results/universal-binary-codes/README.md) |
+| Worst-case prime and factor counts for uniform nonlinear codes | [Hexagon preprint](https://hexagonmath.org/2612.12589v2) | proved | [Source](../../results/universal-binary-codes/README.md) |
+| The Nordstrom–Robinson code with five prime factors per index | [Hexagon preprint](https://hexagonmath.org/2612.12589v2) | proved | [Source](../../results/universal-binary-codes/README.md) |
+| Optimal minor orders and prime counts for Gray images | [Hexagon preprint](https://hexagonmath.org/2612.12589v2) | proved | [Source](../../results/universal-binary-codes/README.md) |
 | Full-span nonlinear codes up to the binary Gilbert–Varshamov rate with four prime factors | Internal result | proved | [Source](FIVE_FACTOR_CODES.md) |
 | Full span and trivial translation kernel at the Gilbert–Varshamov rate with one quadratic input test | Internal result | proved | [Source](KERNEL_DISTANCE.md) |
 | A sharp random graph threshold for four-prime codes with trivial kernel | Internal result | proved | [Source](KERNEL_DISTANCE.md) |
 | Three inequivalent binary codes of length 22 and distance ten | Internal result | proved | [Source](FIVE_FACTOR_CODES.md) |
 | Translation kernels at length 23 and distance ten | Internal result | proved | [Source](FIVE_FACTOR_CODES.md) |
 | At most 81 binary words of length 22 and minimum distance ten | Internal result | proved | [Source](BINARY_22_UPPER.md) |
-| At most 148 binary words of length 23 and minimum distance ten | Published preprints | proved | [Source](../../results/README.md) |
-| At most 149 binary words of length 23 and minimum distance ten | Published preprints | proved | [Source](../../results/README.md) |
+| At most 148 binary words of length 23 and minimum distance ten | [Hexagon preprint](https://hexagonmath.org/2701.00714v1) | proved | [Source](../../results/binary-distance-ten/README.md) |
+| At most 149 binary words of length 23 and minimum distance ten | [Hexagon preprint](https://hexagonmath.org/2701.00714v1) | proved | [Source](../../results/binary-distance-ten/README.md) |
 | Common neighbours and repeated differences in the 128-word profile | Internal result | proved | [Source](BINARY_23_UPPER.md) |
-| At most 80 binary words of length 22 and minimum distance ten | Published preprints | proved | [Source](../../results/README.md) |
+| At most 80 binary words of length 22 and minimum distance ten | [Hexagon preprint](https://hexagonmath.org/2701.00714v1) | proved | [Source](../../results/binary-distance-ten/README.md) |
 | Column congruences at sizes 149 and 169 | Internal result | proved | [Source](BINARY_MOMENTS.md) |
 | At most 168 binary words of length 27 and minimum distance twelve | Internal result | proved | [Source](BINARY_SLICES.md) |
 | Five possible column classes at 149 words | Internal result | proved | [Source](BINARY_SLICES.md) |
@@ -279,13 +279,13 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Stabilizer entropies from order-four factors over one quadratic field | Internal result | proved | [Source](STABILIZER_ERASURES.md) |
 | Exact erasure correction and optimal fidelity from three Sha multiplicities | Internal result | proved | [Source](STABILIZER_ERASURES.md) |
 | Supported logical classes and the sum of two eight-Selmer images | Internal result | proved | [Source](STABILIZER_ERASURES.md) |
-| Balanced rank inequalities for order-four multiplicities | Published preprints | proved | [Source](../../results/README.md) |
-| Maximal entanglement determines the whole two-primary group | Published preprints | proved | [Source](../../results/README.md) |
-| Exact Pauli error support and weight distributions from Sha | Published preprints | proved | [Source](../../results/README.md) |
-| Two thresholds for a difference of three Sha multiplicities | Published preprints | proved | [Source](../../results/README.md) |
-| Minimum distance and the erasure transition in one Sha ensemble | Published preprints | proved | [Source](../../results/README.md) |
-| Affine correction for complementary rational pairings | Published preprints | proved | [Source](../../results/README.md) |
-| Five-qubit, Steane and Shor twists over one explicit field | Published preprints | proved | [Source](../../results/README.md) |
+| Balanced rank inequalities for order-four multiplicities | [Hexagon preprint](https://hexagonmath.org/2701.00748v3) | proved | [Source](../../results/quantum-entanglement-sha/README.md) |
+| Maximal entanglement determines the whole two-primary group | [Hexagon preprint](https://hexagonmath.org/2701.00748v3) | proved | [Source](../../results/quantum-entanglement-sha/README.md) |
+| Exact Pauli error support and weight distributions from Sha | [Hexagon preprint](https://hexagonmath.org/2701.00748v3) | proved | [Source](../../results/quantum-entanglement-sha/README.md) |
+| Two thresholds for a difference of three Sha multiplicities | [Hexagon preprint](https://hexagonmath.org/2701.00748v3) | proved | [Source](../../results/quantum-entanglement-sha/README.md) |
+| Minimum distance and the erasure transition in one Sha ensemble | [Hexagon preprint](https://hexagonmath.org/2701.00748v3) | proved | [Source](../../results/quantum-entanglement-sha/README.md) |
+| Affine correction for complementary rational pairings | [Hexagon preprint](https://hexagonmath.org/2701.00748v3) | proved | [Source](../../results/quantum-entanglement-sha/README.md) |
+| Five-qubit, Steane and Shor twists over one explicit field | [Hexagon preprint](https://hexagonmath.org/2701.00748v3) | proved | [Source](../../results/quantum-entanglement-sha/README.md) |
 | Sharp three-quarter rigidity and the masses of all extremizers | Internal result | proved | [Source](ARITHMETIC_INTERLACE.md) |
 | Gaussian fluctuations for the interlace count of a uniform graph | Internal result | proved | [Source](ARITHMETIC_INTERLACE.md) |
 | Growing zero-offset pools in a simultaneous prime limit | Internal result | proved | [Source](ARITHMETIC_INTERLACE.md) |
@@ -424,12 +424,12 @@ Graph colourings, perfect matchings and cycle double covers. The arithmetic cons
 | Four fixed binary sums are necessary and sufficient | Internal result | proved | [Source](SPLIT_READINGS.md) |
 | Four binary queries remain optimal under adaptive choice | Internal result | proved | [Source](SPLIT_READINGS.md) |
 | Census of the 374 binary observation kernels | Internal result | proved | [Source](SPLIT_READINGS.md) |
-| General position in the hypercube from sixteen pairs of layers | Unpublished; independent review pending | proved | [Source](../../unpublished/hypercube-general-position/README.md) |
-| General position in the hypercube from bent functions and Hamming spheres | Unpublished; independent review pending | proved | [Source](../../unpublished/hypercube-general-position/README.md) |
+| General position in the hypercube from sixteen pairs of layers | [Hexagon preprint](https://hexagonmath.org/2701.01864v1) | proved | [Source](../../results/hypercube-general-position/README.md) |
+| General position in the hypercube from bent functions and Hamming spheres | [Hexagon preprint](https://hexagonmath.org/2701.01864v1) | proved | [Source](../../results/hypercube-general-position/README.md) |
 | Quadratic encoders in general position over 128 outer symbols | Internal result | proved | [Source](HYPERCUBE.md) |
 | General position upper bounds in dimensions 12 through 16 | Internal result | proved | [Source](HYPERCUBE.md) |
 | Minimal interval counts for eight cosets of two fixed kernels | Internal result | proved | [Source](HYPERCUBE.md) |
-| Separating codes, frameproof rates and the limits of short blocks | Unpublished; independent review pending | proved | [Source](../../unpublished/hypercube-general-position/README.md) |
+| Separating codes, frameproof rates and the limits of short blocks | [Hexagon preprint](https://hexagonmath.org/2701.01864v1) | proved | [Source](../../results/hypercube-general-position/README.md) |
 | Ternary fingerprints for 128 recipients | Internal result | proved | [Source](TERNARY_FINGERPRINTS.md) |
 | Length 26 obstructions for ternary 4-frameproof codes | Internal result | proved | [Source](TERNARY_FINGERPRINTS.md) |
 | Eight translations attain 105/256 on all negative three-cycle primes | Internal result | proved | [Source](THETA_BALANCED_PFAFFIANS.md) |

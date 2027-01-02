@@ -1,0 +1,35 @@
+{
+  "title": "Weighted probabilistic constructions for separating codes and general position in the hypercube",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "summary": "Fixed block counts let sources and targets carry different weights. The hypercube lower limit exceeds 0.21368717814 bits per coordinate and the ternary four-frameproof lower limit exceeds 0.05515468 trits. For fixed alphabet and fixed outsider group size, the leading coefficient of this deletion bound for blocks of length o(s) equals the single-coordinate coefficient as the coalition size s grows.",
+  "status": "published-preprint",
+  "publication_date": "2027-01-02",
+  "hexagon": "https://hexagonmath.org/2701.01864v1",
+  "license": "CC-BY-4.0",
+  "pdf": "paper.pdf",
+  "source": "source.zip",
+  "source_bundle": "source.zip",
+  "source_member_sha256": {
+    "main.tex": "d002f2f9f264bb0f24abb72a2fe360fb1ccfa07f8bd94c2bfa55a05107f295de"
+  },
+  "verification": {
+    "scope": "The public PDF and main.tex match the sizes and SHA-256 digests in the Hexagon version record. The local main.tex is identical to the deposited source.",
+    "limits": "These checks establish file identity only. Independent mathematical review remains open.",
+    "evidence": [
+      "hexagon-metadata.json",
+      "deposited-files.json"
+    ]
+  },
+  "publication_record_checked": "2027-01-02",
+  "current_edition": "../",
+  "abstract": "A binary word lies between two others in the hypercube precisely when it can be assembled by copying one of their bits at each position. We exploit this connection with frameproof codes by sampling blocks with fixed counts. The counts let us assign different weights to a target and the words supplying its symbols. For general position sets we obtain a lower limit above $0.21368717814$ bits per coordinate using shortened bent functions and two unions of Hamming spheres. For ternary four-frameproof codes we obtain a lower limit above $0.05515468$ trits per coordinate. We also determine the leading coefficient of the optimized deletion bound for separating two groups of sizes $s$ and $\\ell$ as $s$ grows with the alphabet and $\\ell$ fixed. For every block length $n=o(s)$ this coefficient equals the one-coordinate coefficient, even with arbitrary dependence inside each block.",
+  "abstract_format": "latex",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  }
+}

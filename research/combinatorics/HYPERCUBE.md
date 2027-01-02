@@ -398,7 +398,7 @@ triples, incrementing three exponents by the three bits flipped from
 the centre pattern. Multiply these local polynomials, discarding powers
 above the requested radii, and take the coefficient at the radii.
 The flip counts are exactly the three sphere conditions. This also
-gives an alternative calculation for one sphere. The [manuscript](../../unpublished/hypercube-general-position/main.tex)
+gives an alternative calculation for one sphere. The [manuscript](../../results/hypercube-general-position/main.tex)
 prints all required pair counts, so the additional calculation can
 be checked without repeating the bent enumeration.
 

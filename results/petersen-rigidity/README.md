@@ -2,11 +2,13 @@
 
 [Five-page paper](petersen-rigidity.pdf) · [LaTeX source](main.tex) · [Computational supplement and replay instructions](../../research/combinatorics/PETERSEN_52.md)
 
-**Ready for mathematical review.** Theorem 1 answers the bridgeless-target
+**Roy van Rijn** · [Hexagon preprint v1](https://hexagonmath.org/2701.01869v1) · 2 January 2027 · [Deposited files](published/)
+
+Theorem 1 answers the bridgeless-target
 question of Goedgebeur et al., §5.4. Proposition 3 gives explicit
 odd-fibre maps to smaller graphs for some choices in their infinite
 construction. The minimum counterexample order and the remaining
-replacement choices are separate questions. No submission or deposit.
+replacement choices are separate questions.
 
 ## Build and evidence
 
@@ -66,4 +68,4 @@ edition received layout and source review by the authoring assistant.
 No independent replay, formal verification or human review is claimed.
 A specialist should check the lifting hypotheses and singleton-exit
 argument, replay the enumeration against the two drawings, and inspect
-the port order in Figure 9 before any submission decision.
+the port order in Figure 9.

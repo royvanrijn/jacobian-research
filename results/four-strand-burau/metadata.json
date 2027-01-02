@@ -41,10 +41,23 @@
       "four-strand-burau.pdf": "44812605ab65da963ac085b92fbe581267a0f5ba8a8206170d23da8d2b0727a4",
       "four-strand-burau-hexagon-source.zip": "7c19f4b7b5a8828debb7a7b43db28192f84058896363a1f972259adf85c9f832"
     },
-    "limits": "External inputs include Dlugie, Funar and Kohno, Thurston and the classification stated by Brunat and Marin. No independent replay, formal verification, external review, submission or deposit. The joint comparison describes a quotient of the coset space. The building criterion supplies no stopping rule for a negative search. The order-ten quotient kills the remaining simultaneous kernel. Full separability remains open."
+    "limits": "External inputs include Dlugie, Funar and Kohno, Thurston and the classification stated by Brunat and Marin. No independent replay, formal verification or external review. The joint comparison describes a quotient of the coset space. The building criterion supplies no stopping rule for a negative search. The order-ten quotient kills the remaining simultaneous kernel. Full separability remains open."
   },
   "next_steps": [
     "Obtain specialist review of the descent, folds and deletions, simultaneous local approximation, profinite lifting, finite closure criterion, separability reduction, apartment and nilpotent centralizer calculation.",
-    "Independently replay the finite inputs, then review the author disclosure and venue requirements before release."
-  ]
+    "Obtain an independent replay of the finite inputs and calculations."
+  ],
+  "submission": {
+    "venue": "Hexagon",
+    "identifier": "hexagon:2701.01876v1",
+    "status": "published",
+    "url": "https://hexagonmath.org/2701.01876v1",
+    "publication_date": "2027-01-02",
+    "public_record_verified": true,
+    "verified_on": "2027-01-02"
+  },
+  "submitted": true,
+  "hexagon": "https://hexagonmath.org/2701.01876v1",
+  "published_edition": "published/",
+  "publication_record_checked": "2027-01-02"
 }

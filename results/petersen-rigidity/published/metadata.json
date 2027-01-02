@@ -1,0 +1,35 @@
+{
+  "title": "Rigidity of the two Petersen colouring counterexamples of order 52",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "summary": "Every colouring of either order-52 example by a connected bridgeless cubic graph comes from an isomorphism. The replacement construction admits nonrigid examples with odd fibres at 64, 68, 72 and all even orders from 76.",
+  "status": "published-preprint",
+  "publication_date": "2027-01-02",
+  "hexagon": "https://hexagonmath.org/2701.01869v1",
+  "license": "CC-BY-4.0",
+  "pdf": "paper.pdf",
+  "source": "source.zip",
+  "source_bundle": "source.zip",
+  "source_member_sha256": {
+    "main.tex": "2a87b2e1ecb09c16c1b5a726df27f97f4724d21c91a5f0a37fc52b0212cb0b12"
+  },
+  "verification": {
+    "scope": "The public PDF and main.tex match the sizes and SHA-256 digests in the Hexagon version record. The local main.tex is identical to the deposited source.",
+    "limits": "These checks establish file identity only. Independent mathematical review remains open.",
+    "evidence": [
+      "hexagon-metadata.json",
+      "deposited-files.json"
+    ]
+  },
+  "publication_record_checked": "2027-01-02",
+  "current_edition": "../",
+  "abstract": "Goedgebeur and coauthors asked whether their two counterexamples of order 52 to the Petersen Colouring Conjecture are colourable only by themselves among connected bridgeless cubic graphs. We prove that every such colouring is induced by an isomorphism. The census through order 34 and a parity argument confine a possible obstruction to a connected set of at most 24 source vertices. An exhaustive search leaves three partitions per graph, each ruled out by two incompatible matchings. In the same authors' infinite construction we exhibit non-isomorphic colourings with odd fibres at orders 64, 68, 72 and every even order at least 76.",
+  "abstract_format": "latex",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  }
+}

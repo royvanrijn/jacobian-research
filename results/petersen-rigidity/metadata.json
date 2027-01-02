@@ -20,10 +20,23 @@
       "main.tex": "2a87b2e1ecb09c16c1b5a726df27f97f4724d21c91a5f0a37fc52b0212cb0b12",
       "petersen-rigidity.pdf": "7580116d8e516a679b3b5c50458812625050e6c8dda895775035a0530463f538"
     },
-    "limits": "Census completeness remains external. No independent replay, formal verification, external review, priority claim, submission or deposit."
+    "limits": "Census completeness remains external. No independent replay, formal verification, external review or priority claim."
   },
   "next_steps": [
     "Have a specialist check the lifting and connected region proof and the port order of both folds.",
-    "Obtain an independent replay of Table 1 and the input isomorphisms before deciding on submission."
-  ]
+    "Obtain an independent replay of Table 1 and the input isomorphisms."
+  ],
+  "submission": {
+    "venue": "Hexagon",
+    "identifier": "hexagon:2701.01869v1",
+    "status": "published",
+    "url": "https://hexagonmath.org/2701.01869v1",
+    "publication_date": "2027-01-02",
+    "public_record_verified": true,
+    "verified_on": "2027-01-02"
+  },
+  "submitted": true,
+  "hexagon": "https://hexagonmath.org/2701.01869v1",
+  "published_edition": "published/",
+  "publication_record_checked": "2027-01-02"
 }

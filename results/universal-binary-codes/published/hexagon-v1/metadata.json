@@ -1,0 +1,35 @@
+{
+  "title": "Universal Binary Codes in One Modular Form",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "summary": "One integral weight-3/2 cusp form realizes the uniform law on every binary linear code with a shared moving prime. The minimum fixed pool size equals the shortest minimal code length for dimension h at least three. By marking the complement coset we obtain the exact minimum 29 for dimension ten and lower bounds 32 and 35 for dimensions eleven and twelve. The separate optimal factor count is twice the ceiling of 3h/4 for h at least two. These minima are jointly attainable in dimensions four through eight. The optimal factor limit costs one extra fixed prime in dimensions nine and ten. Several moving primes realize every binary matrix and all its minors, with simultaneous two-Selmer dimensions and a joint distribution under a common bound. If the first bit always vanishes, the next bit realizes all codes uniformly on a set of relative density 3/4, sharp for adjacency and congruence selection.",
+  "status": "published-preprint",
+  "publication_date": "2026-12-30",
+  "hexagon": "https://hexagonmath.org/2612.12589v1",
+  "license": "CC-BY-4.0",
+  "pdf": "paper.pdf",
+  "source": "source.zip",
+  "source_bundle": "source.zip",
+  "source_member_sha256": {
+    "main.tex": "f7d7d019fc6190cec2d39b64aca7d0194e8604ea088b0c2569c82f265f00210e"
+  },
+  "verification": {
+    "scope": "The public PDF and main.tex in the downloaded source ZIP match the sizes and SHA-256 digests in the Hexagon v1 record.",
+    "limits": "These checks establish file identity only. Independent mathematical review remains open.",
+    "evidence": [
+      "hexagon-metadata.json",
+      "deposited-files.json"
+    ]
+  },
+  "publication_record_checked": "2027-01-01",
+  "current_edition": "../../",
+  "abstract": "Every binary linear code is hidden in the Fourier coefficients of a single modular form. We prove that one integral cusp form of weight $3/2$ and level $1724$ realizes every binary linear code with its uniform probability law, by varying just one prime. The arithmetic cost of this universality is governed by a classical coding-theoretic invariant: for dimension $h\\ge3$, the minimum number of fixed primes is exactly the shortest length of a minimal binary code. We determine $m(10,2)=29$, improve lower bounds in higher dimensions, and prove that the optimal maximum number of prime factors per coefficient index is $2\\lceil3h/4\\rceil$. With several moving primes, the construction realizes arbitrary binary matrices and all their minors, simultaneously encoding two-Selmer dimensions. Universality persists at the next binary digit, on a set of primes of relative density $3/4$. These results establish a quantitative connection between modular forms, coding theory and elliptic-curve arithmetic.",
+  "abstract_format": "latex",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  }
+}

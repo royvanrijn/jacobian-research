@@ -33,11 +33,24 @@
       "intervals.py": "875e493b8207d1d42355baea6e7e1f9cb69c9d77bcfaf62affe693c4482e6bcf",
       "source.zip": "da0692babaf7724885d2b99e769d4a7151be1f11b421ceeea81506881a79c17a"
     },
-    "limits": "The two cube implementations share the mathematical reductions. PDF-only blind reading is outstanding. No independent external replay, formal verification, external review, global priority claim, submission or deposit."
+    "limits": "The two cube implementations share the mathematical reductions. PDF-only blind reading is outstanding. No independent external replay, formal verification, external review or global priority claim."
   },
   "next_steps": [
     "Obtain a PDF-only reading of the combined edition and independent mathematical review.",
     "Check block deletion, the exact common-type exponent, uniformity of (13) and the optimizing law in Theorem 16.",
-    "Recompute the profiles, full pair histograms, 125 entries and both subdivision certificates. Recheck the comparison formulas and priority before submission."
-  ]
+    "Recompute the profiles, full pair histograms, 125 entries and both subdivision certificates. Recheck the comparison formulas and priority before any revision."
+  ],
+  "submission": {
+    "venue": "Hexagon",
+    "identifier": "hexagon:2701.01864v1",
+    "status": "published",
+    "url": "https://hexagonmath.org/2701.01864v1",
+    "publication_date": "2027-01-02",
+    "public_record_verified": true,
+    "verified_on": "2027-01-02"
+  },
+  "submitted": true,
+  "hexagon": "https://hexagonmath.org/2701.01864v1",
+  "published_edition": "published/",
+  "publication_record_checked": "2027-01-02"
 }

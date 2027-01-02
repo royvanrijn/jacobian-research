@@ -2,7 +2,9 @@
 
 [Article](four-strand-burau.pdf) · [Main source](main.tex) · [Small orders](exceptional.tex) · [Large orders](ordinary.tex) · [Kernel](modular.tex) · [Closure comparison](comparison.tex) · [Separability](separation.tex) · [Marked apartment](frame.tex) · [Finite orbit quotient](orbit.tex) · [Exact calculations](verify.py) · [Edition metadata](metadata.json)
 
-**Ready for mathematical review.** In Salter’s four-strand targets
+**Roy van Rijn** · [Hexagon preprint v1](https://hexagonmath.org/2701.01876v1) · 2 January 2027 · [Deposited files](published/)
+
+In Salter’s four-strand targets
 one finite Laurent test determines the open congruence braid closure
 \(Q\). The profinite braid closure \(P\) has infinite index. The
 congruence kernel \(\mathcal C\) and its braid part
@@ -284,13 +286,11 @@ is \(U\), whereas \(W_0\) is the normalized conjugator. The final
 heading was corrected and the page rechecked. Only p. 36 changed
 in the rendered comparison. The final digest is in the metadata.
 
-## Before submission
+## Open review tasks
 
 Obtain specialist review of the descent, folds and deletions, profinite
 section, the lifting and independence arguments of §§10–11, the extension
 to completed points, the finite criterion and §§17–23, including (25),
 the neighbour exhaustion and the passage from (27) to (28). Obtain an
-independent replay of the finite inputs. The author should review the
-arguments and disclosure and check the chosen venue’s requirements before
-release. No external human review, independent replay, formal verification,
-submission or deposit is recorded.
+independent replay of the finite inputs. No external human review,
+independent replay or formal verification is recorded.
